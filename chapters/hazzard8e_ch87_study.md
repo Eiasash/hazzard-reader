@@ -694,68 +694,148 @@ no: Hard impaction: clear firm rectal impaction manually plus tap-water enemas (
 
 <h2 id="hams-8e">From Ham's Primary Care Geriatrics 8e</h2>
 <div class="hams-notes" data-non-hazzard="1">
+
 <p class="hams-notes-intro" data-grouped-units="" data-reader-metadata="hams-label">Notes, tables and figures from Ham's Primary Care Geriatrics, 8th edition (2027): what it adds to this chapter (newer guidance, doses, tools, cut-offs and visual references). Where the two books disagree, the exam follows Hazzard.</p>
-<h3 id="hams-ch20">Ham's chapter 20: Constipation and Fecal Incontinence</h3>
-<table class="hams-compare-table">
-<thead data-grouped-units="" data-reader-metadata="hams-label"><tr><th>Topic</th><th>Hazzard</th><th>Ham's</th></tr></thead>
-<tbody>
-<tr><td>Rome IV constipation criteria</td><td><strong>≥12 weeks</strong> in 12 months; <strong>≤2 stools</strong> weekly (p. 1354)</td><td><strong>3 consecutive months</strong> (onset ≥<strong>6 months</strong>); under 3 stools weekly (Ham's p. 200–201)</td></tr>
-<tr><td>IBS-C pain threshold</td><td>Abdominal pain ≥<strong>1 day weekly</strong> over 3 months (p. 1354)</td><td>Pain ≥<strong>3 days monthly</strong> over 3 months; onset ≥<strong>6 months</strong> (Ham's p. 200)</td></tr>
-</tbody>
-</table>
-<p class="hams-visual-caption" data-grouped-units="" data-reader-metadata="hams-label"><strong>Bulk-fiber contraindication and PEG dosing flow (From Ham's 8e, p. 204–205)</strong></p>
-<pre data-reader-metadata="hams-visual"><code class="language-flow">Screen for dysphagia, obstruction, colectomy, immobility, low fluids, or high-dose opioids? (Ham's 8e, p. 204–205)
-yes: Avoid bulk fiber; choose PEG 17 g/day (Ham's 8e, p. 205)
-no: Space fiber 1 h before, 2 h after meds (Ham's 8e, p. 204)</code></pre>
-<p data-grouped-units="" data-reader-metadata="hams-label"><strong>Tables and figures</strong></p>
-<figure><img src="hams8e_ch20_box-20-1_3651d646.webp" alt="Box 20.1"><figcaption>Box 20.1 (Ham's p. 201)</figcaption></figure>
-<figure><img src="hams8e_ch20_table-20-1_c603e7f9.webp" alt="Table 20.1"><figcaption>Table 20.1 (Ham's p. 201)</figcaption></figure>
-<figure><img src="hams8e_ch20_table-20-2_a40a69c9.webp" alt="Table 20.2"><figcaption>Table 20.2 (Ham's p. 201)</figcaption></figure>
-<figure><img src="hams8e_ch20_box-20-2_f43ed1f0.webp" alt="Box 20.2"><figcaption>Box 20.2 (Ham's p. 202)</figcaption></figure>
-<figure><img src="hams8e_ch20_table-20-3_c528abc0.webp" alt="Table 20.3"><figcaption>Table 20.3 (Ham's p. 204)</figcaption></figure>
-<p data-grouped-units="" data-reader-metadata="hams-label"><strong>Definitions · p. 200</strong></p>
-<ul>
-<li>Primary types of constipation are categorized into three broad subtypes: slow transit constipation, dyssynergic defecation, and IBS-C.</li>
-<li>Differentiating symptoms of chronic idiopathic constipation (CIC) from irritable bowel syndrome with constipation (IBS-C) and diarrhea (IBS-D) may not be as important in older adults because those aged ≥50 years are associated with lower rates of IBS.</li>
-</ul>
-<p data-grouped-units="" data-reader-metadata="hams-label"><strong>Evaluation · pp. 202–203</strong></p>
-<ul>
-<li>In most cases, patients with constipation and FI do not warrant extensive diagnostic evaluation. Older patients with a change in bowel symptoms who meet criteria for the warning or alarm symptoms (hematochezia, positive fecal occult blood test, obstructive bowel symptoms, acute onset of constipation, severe persistent constipation that is unresponsive to treatment, weight loss ≥10 lbs., a change in stool caliber, family history of colon cancer or inflammatory bowel disease) should consider the benefits and risks of evaluation with colonoscopy or other invasive testing.</li>
-<li>The American College of Gastroenterology guidelines state that inadequate evidence exists to perform routine laboratory tests in patients with CC without alarm symptoms or signs (such as sudden change in bowel habits, blood mixed in the stool, unexpected weight loss, or a strong family history of colon cancer).</li>
-<li>Most major gastrointestinal societies recommend a complete blood cell count as a screening test because the finding of iron deficiency with anemia would prompt further testing. New-onset iron-deficiency anemia in the setting of bowel symptoms may indicate the need for further evaluation with colonoscopy.</li>
-<li>Patients with slow transit and dyssynergic defecation should receive treatment for the dyssynergia first before other measures.</li>
-</ul>
-<p data-grouped-units="" data-reader-metadata="hams-label"><strong>Fiber and fluids · pp. 202–204</strong></p>
-<ul>
-<li>‘Constipation recipes’ mixing high-fiber cereal (bran) and prune or pear juice (1 to 2 tablespoons of the mixture daily) with a warm beverage or oatmeal can be beneficial.</li>
-<li>Although recommendations for plain water intake vary in the literature, consensus recommendations support taking in 91 ounces of total fluid from all beverages and food.</li>
-<li>Patients taking fiber need to increase fluid intake to 30 mL/kg of body weight daily to avoid worsening of constipation or creating impaction.</li>
-<li>Fiber may also inhibit the absorption of some drugs and should be taken 1 hour before or 2 hours after other medications.</li>
-<li>Bulk-forming agents are considered first-line agents for constipation.</li>
-<li>Instances when bulk-forming agents may not be the first-line agent for older adults include patients taking high doses of narcotic medications, those with difficulty swallowing or dysphagia (because of the consistency of certain types of fiber when mixed with water), anyone with surgical resection of the majority of the colon, patients who have a suspected rectal mass or possible bowel obstruction, and older adults with limited mobility, as well as those who do not consume adequate amounts of fluid.</li>
-<li>Like bulking agents, stool softeners alone are not good treatments for older adults on narcotic medications who have constipation.</li>
-</ul>
-<p data-grouped-units="" data-reader-metadata="hams-label"><strong>Laxatives · p. 205</strong></p>
-<ul>
-<li>Low-dose PEG (17 g/day) increases stool frequency and is well tolerated in older adults. Higher-dose PEG (34 g/day) may cause abdominal bloating, cramping, and flatulence.</li>
-<li>Lactulose increases stool frequency and reduces the need for other laxatives in older adults compared with placebo, but is less effective than low-dose PEG for constipation symptoms.</li>
-<li>Common use of PEG- or magnesium hydroxide-containing preparations (Milk of Magnesia) in patients with congestive heart failure or chronic renal disease should be done with extreme caution, as they can cause electrolyte imbalances, such as hypokalemia and diarrhea, further worsening fluid/electrolyte balances.</li>
-<li>Two large phase 3 trials of linaclotide in patients with constipation showed the treated groups had significantly higher rates of three or more complete spontaneous bowel movements per week and an increase in one or more complete spontaneous bowel movements from baseline during 9 of 12 weeks compared with placebo.</li>
-<li>The most common adverse event was diarrhea, which led to discontinuation in 4% of patients. The long-term risks and benefits of linaclotide in constipation are unknown. 5-HT(serotonin) agonists. 5-HTreceptors are found in the colon and mediate the release of other neurotransmitters that enhance motility by increasing intestinal contractions.</li>
-</ul>
-<p data-grouped-units="" data-reader-metadata="hams-label"><strong>Enemas and fecal impaction · p. 205</strong></p>
-<ul>
-<li>Enemas (tap water and soapsuds) should be used sparingly in older adults.</li>
-<li>Sodium phosphate enemas should not be used in older adults, given evidence on complications with use, including hypotension and volume depletion, electrolyte abnormalities, renal failure, and prolonged QT interval.</li>
-<li>Impacted stool may not have a hard consistency, and the key finding is a large amount of stool in the rectum. Fecal impaction can also occur in the proximal rectum or sigmoid colon, which would not be detected on digital rectal examination.</li>
-<li>Following digital disimpaction, a warm-water enema with mineral oil may be used to soften the impaction and assist with evacuating the impacted area.</li>
-<li>However, if digital disimpaction and enemas fail, local anesthesia to relax the anal Type Description 1 Separate hard lumps like nuts (difficult to pass) 2 Sausage shaped but lumpy 3 Like a sausage but with cracks on surface 4 Like a sausage or snake, smooth and soft 5 Soft blobs with clear-cut edges (passes easily) 6 Fluffy pieces with ragged edges, a mushy stool 7 Watery, no solid pieces, entirely liquid canal, along with abdominal massage, may be useful.</li>
-<li>In rare cases, colonoscopy with a snare to fragment fecal material in the distal colon may be needed.</li>
-<li>Abdominal tenderness or bleeding may indicate bowel perforation or ischemia, and surgery may be necessary.</li>
-</ul>
-<h3 id="hams-ch45">Ham's chapter 45: Geriatric Gastroenterology: A Case-Based Approach</h3>
-<p data-grouped-units="" data-reader-metadata="hams-label"><strong>Constipation · p. 477</strong></p>
-<ul>
-<li>Medications like fiber supplementation or osmotic laxatives such as polyethylene glycol are commonly used. Stimulant laxatives such as senna or bisacodyl should be avoided if possible.</li>
-</ul>
+
+### Definitions and epidemiology
+
+**Where Hazzard and Ham's differ**
+
+| Topic | Hazzard | Ham's |
+| --- | --- | --- |
+| **Rome IV functional constipation criteria** | **≥12 weeks** in 12 months; **≤2 stools/week** | **Last 3 consecutive months** with onset **≥6 months** prior (Table 20.1: at least 3 months in a 6-month period); **<3 bowel movements/week** |
+| **IBS-C pain threshold** | Abdominal pain **≥1 day/week** over 3 months | Recurrent abdominal pain or discomfort **≥3 days/month** over the prior 3 months (onset **≥6 months** prior) with ≥2 features: relief with defecation, frequency change, or stool-form change |
+| **Community prevalence (age ≥65)** | **26%** women, **16%** men | Chapter 20 cites **~40%** (women up to **3×** more often than men), with **10%–18%** of community older adults taking daily laxatives; Chapter 45 cites **20%–30%** |
+
+- **IBS-C vs chronic idiopathic constipation (CIC):** Distinguishing CIC from IBS-C is often less critical after age **50** because IBS rates decline with age, though prominent abdominal pain points toward IBS-C and may shift management.
+
+**Rome IV criteria for functional constipation**
+
+| Criterion | Diagnostic requirement |
+| --- | --- |
+| **Stool frequency** | Fewer than 3 bowel movements per week (need ≥2 of the 6 symptom criteria) |
+| **Straining** | Straining during >25% of bowel movements |
+| **Stool consistency** | Lumpy or hard stools >25% of bowel movements |
+| **Anorectal obstruction** | Sensation of anorectal obstruction >25% of bowel movements |
+| **Incomplete evacuation** | Sensation of incomplete evacuation >25% of bowel movements |
+| **Manual maneuvers** | Manual maneuvers required to aid defecation >25% of bowel movements |
+| **Loose stools** | Rarely present without laxative use (required) |
+| **IBS exclusion** | Insufficient criteria for irritable bowel syndrome (required) |
+| **Duration** | Present for at least 3 months in a period of 6 months (text: last 3 consecutive months, onset ≥6 months prior) |
+
+<p class="section-sources">Sources: Ham's 8e, pp. 200–201, 476</p>
+
+### Colonic and anorectal pathophysiology
+
+- **Primary subtype sequencing:** Ham's divides primary chronic constipation into **slow-transit constipation**, **dyssynergic defecation**, and **IBS-C**. When slow transit and dyssynergic defecation coexist, **treat dyssynergia first** before other interventions.
+
+**Primary pathophysiologic types of chronic constipation and fecal incontinence**
+
+| Condition | Subtype | Key characteristics |
+| --- | --- | --- |
+| **Chronic constipation** | **Slow transit** | Increased intestinal transit time; reduced colonic motility via myopathy or neuropathy; multiple gut, cellular, and protein-level mechanisms |
+| **Chronic constipation** | **Dyssynergic defecation** | Difficulty or inability to expel stool from the anorectum; may coexist with slow transit; abnormal pressure/expulsion on manometry and inability to evacuate barium on defecography; pathogenesis poorly understood in older adults |
+| **Chronic constipation** | **IBS-C** | May or may not have slow transit or dyssynergia, but may involve visceral hypersensitivity; abdominal pain with altered bowel habits (pain increases likelihood of IBS-C) |
+| **Fecal incontinence** | **Urgency FI** | Strong urgency sensation before defecation; often liquid stool or diarrhea with inability to retain stool in the rectal vault |
+| **Fecal incontinence** | **Passive FI** | Bowel leakage without sensation of need to defecate; may not distinguish gas from stool; may include post-defecation seepage |
+| **Fecal incontinence** | **Overflow FI** | Commoner with impaired mobility or function (e.g., long-term care); seepage or small stool loss around an impaction with constipation symptoms; treat constipation to improve FI |
+
+<p class="section-sources">Sources: Ham's 8e, pp. 200–201, 203</p>
+
+### Risk factors
+
+- **Additional psychosocial and drug contributors:** Beyond standard neurologic and drug risks, Ham's notes **low education and income**, **physical or sexual abuse**, **stressful life events**, **anabolic steroids**, **anticonvulsants**, **systemic sclerosis** and connective tissue disorders, **eating disorders**, **alcohol or substance misuse**, and **malignancy treatments** (bowel resection or radiation).
+
+**Secondary causes of chronic constipation and fecal incontinence**
+
+| Category | Examples |
+| --- | --- |
+| **Malignancy** | Colonic or abdominal tumors and cancer treatments (surgical bowel resection, radiation) |
+| **Medications and polypharmacy** | Prescription and nonprescription drugs, including opioids |
+| **Endocrine and metabolic** | Diabetes mellitus, hyper- or hypothyroidism, hypercalcemia, hypokalemia |
+| **Neurologic disorders** | Parkinson disease, diabetic autonomic neuropathy, spinal cord injury, dementia, stroke |
+| **Nutritional** | Malabsorption syndromes, food sensitivities, low fluid and fiber intake |
+| **Rheumatologic disorders** | Systemic sclerosis and other connective tissue disorders |
+| **Psychological disorders** | Depression, eating disorders, alcohol or substance misuse |
+| **Anatomic dysfunction** | Strictures, postsurgical changes, anal fissures, megacolon, hemorrhoids, fistulas, rectal prolapse, occult obstetric sphincter tears |
+| **Immobility** | Decreased mobility or sedentary lifestyle |
+
+<p class="section-sources">Sources: Ham's 8e, pp. 200–202</p>
+
+### Complications and acute colonic emergencies
+
+- **Constipation and incontinence overlap:** In one cited long-term care study, up to **81%** of residents had overlapping constipation and fecal incontinence symptoms. Because frail older adults frequently have coexisting **urinary incontinence**, evaluate urinary and bowel symptoms together.
+- **Impaction red flags:** Abdominal tenderness or rectal bleeding in suspected fecal impaction may signal **bowel perforation or ischemia**, requiring surgical evaluation.
+
+<p class="section-sources">Sources: Ham's 8e, pp. 200, 205–206</p>
+
+### Evaluation
+
+**Where Hazzard and Ham's differ**
+
+| Topic | Hazzard | Ham's |
+| --- | --- | --- |
+| **Routine baseline laboratory tests** | Orders targeted baseline labs (CBC, electrolytes, calcium, glucose, liver, thyroid) in every constipated older adult | Chapter 20 cites ACG guidance that **insufficient evidence** supports routine labs without alarm signs, though most GI societies recommend a **CBC** to screen for iron-deficiency anemia (selectively adding TSH, calcium, glucose); Chapter 45 lists CBC, electrolytes, thyroid tests, and HbA1c |
+
+- **Alarm triggers and shared decision-making:** Ham's lists **weight loss ≥10 lb**, **hematochezia**, **positive fecal occult blood test**, **obstructive symptoms**, **acute-onset** or **severe treatment-unresponsive constipation**, **stool-caliber change**, **new-onset iron-deficiency anemia**, and **family history of colon cancer or IBD** as triggers to weigh colonoscopy via shared decision-making in multimorbid older adults.
+- **Selected imaging and testing notes:** Consider **abdominal ultrasound** if acute or chronic cholecystitis is suspected as a cause of altered bowel habits. When colonoscopy is indicated, mucosal biopsy can also detect **microscopic colitis**. Specialized transit and anorectal physiology tests have rarely been evaluated for cost-effectiveness and are reserved for patients failing lifestyle measures and laxatives.
+
+<p class="section-sources">Sources: Ham's 8e, pp. 202–203, 477</p>
+
+### Nonpharmacologic management
+
+**Where Hazzard and Ham's differ**
+
+| Topic | Hazzard | Ham's |
+| --- | --- | --- |
+| **Fiber titration and target** | Start **3–4 g/day**, titrating to **20–35 g/day** (Fig. 87-6 prints 20–30 g/day) | Increase by **5 g/day at 1-week intervals** up to **25–30 g/day** (Box 20.2) or **20–35 g/day** (text) |
+| **Fluid target** | **1.5–2 L/day** (8–10 glasses) alongside fiber | Cites consensus total fluid intake of **91 oz/day** from beverages and food (~2.7 L), and **30 mL/kg/day** when taking supplemental fiber to prevent impaction |
+
+- **Core lifestyle steps (LOE C):** Establish a regular bowel pattern using morning waking and the postprandial gastrocolic reflex, encourage appropriate exercise, maintain adequate fluid and gradual fiber intake, and **avoid excessive straining**.
+- **Constipation recipes and probiotics:** Mixing **1–2 tablespoons/day** of high-fiber bran cereal with **prune or pear juice** (natural cathartic effect) in oatmeal or a warm drink can help. Chronic constipation is linked to low colonic *Lactobacillus* and *Bifidobacterium*; prospective data suggest *Lactobacillus* probiotics may help nursing-home residents, though controlled trials are lacking and commercial products are not standardized.
+- **Bowel retraining and biofeedback:** Multicomponent **scheduled toileting** can improve bowel frequency in cognitively impaired nursing-home residents. In **dyssynergic defecation**, biofeedback outperformed continuous PEG, standard laxatives, sham relaxation, and diazepam across 4 RCTs, though dedicated older-adult trials remain limited and cognition must be assessed.
+
+<p class="section-sources">Sources: Ham's 8e, pp. 202–204</p>
+
+### Pharmacologic management and stepwise regimens
+
+**Where Hazzard and Ham's differ**
+
+| Topic | Hazzard | Ham's |
+| --- | --- | --- |
+| **Laxative evidence grades** | Gives **PEG** Level 1, lactulose/psyllium Level 2, discourages **docusate**, and rates **senna/bisacodyl** evidence poor in older adults | Table 20.3 rates **psyllium, lactulose, PEG, senna, bisacodyl, lubiprostone, linaclotide, plecanatide, and prucalopride** Grade A, and **docusate** Grade B (while noting limited clinical efficacy data in text) |
+| **Stimulant laxatives** | Uses bedtime **senna** routinely in ambulant and high-risk regimens | Chapter 20 notes scant evidence on long-term safety/harm of stimulants; Chapter 45 advises **avoiding stimulant laxatives** (senna, bisacodyl) if possible |
+| **Sodium phosphate and soapsuds enemas** | Forbids **soapsuds** enemas and cautions against regular phosphate enemas in CKD | Advises using tap-water and soapsuds enemas sparingly (noting soapsuds mucosal damage) and states **sodium phosphate enemas should not be used in older adults** (hypotension, volume depletion, electrolyte disorders, renal failure, QT prolongation) |
+
+<p class="hams-visual-caption" data-grouped-units="" data-reader-metadata="hams-label"><strong>Bulk-fiber contraindication and PEG dosing flow (From Ham's 8e, pp. 204–205)</strong></p>
+<pre data-reader-metadata="hams-visual"><code class="language-flow">Screen for high-dose opioids, dysphagia, major colectomy, suspected rectal mass/obstruction, limited mobility, or inadequate fluid intake?
+yes: Avoid bulk fiber as first-line; prefer low-dose PEG 17 g/day
+no: Trial bulk fiber (titrate weekly, drink 30 mL/kg/day, and space 1 h before or 2 h after other medications)</code></pre>
+
+- **Bulk fiber, softeners, and osmotics:** Fiber may impair drug absorption and should be separated **1 hour before or 2 hours after** other medications. Stool softeners are well tolerated without drug interactions, but neither bulking agents nor stool softeners alone are effective for **opioid-induced constipation**. Low-dose **PEG 17 g/day** is well tolerated and more effective than lactulose, whereas **34 g/day** increases bloating, cramping, and flatulence. Use PEG or **magnesium hydroxide** with extreme caution in **heart failure or CKD** due to diarrhea, hypokalemia, and fluid/electrolyte shifts.
+- **Secretagogues and prokinetics:** Pooled retrospective data (**n = 57**) in healthier older adults showed **lubiprostone** improved frequency, consistency, and straining without altering serum electrolytes. In two large phase 3 trials of **linaclotide**, treated patients had significantly higher rates of ≥3 CSBMs/week and ≥1 CSBM/week above baseline during 9 of 12 weeks (**4%** discontinued for diarrhea; long-term older-adult risks/benefits remain unknown). **Prucalopride** has subgroup efficacy data in adults ≥65 years.
+- **Fecal impaction escalation:** After digital disimpaction, a **warm-water enema with mineral oil** may help soften and evacuate remaining stool. If digital disimpaction and enemas fail, **local anesthesia** to relax the anal canal plus abdominal massage may help; rarely, **colonoscopy with a snare** is required to fragment distal colonic fecalomas.
+
+**Evidence-based pharmacologic options for chronic constipation**
+
+| Class | Agent | Recommendation grade |
+| --- | --- | --- |
+| **Bulking agent** | **Psyllium** | Grade A |
+| **Bulking agent** | **Calcium polycarbophil** | Grade B |
+| **Bulking agent** | **Methylcellulose** | Grade B |
+| **Stool softener / emollient** | **Docusate calcium or sodium** | Grade B |
+| **Stool softener / emollient** | **Mineral oil** (aspiration risk in older adults) | Grade C |
+| **Osmotic laxative** | **Lactulose** | Grade A |
+| **Osmotic laxative** | **Sorbitol** | Grade B |
+| **Osmotic laxative** | **Polyethylene glycol (PEG)** | Grade A |
+| **Osmotic laxative** | **Magnesium hydroxide** | Grade C |
+| **Stimulant** | **Senna** | Grade A |
+| **Stimulant** | **Bisacodyl** | Grade A |
+| **Chloride channel activator** | **Lubiprostone** | Grade A |
+| **Guanylate cyclase-C agent** | **Linaclotide** | Grade A |
+| **Guanylate cyclase-C agent** | **Plecanatide** | Grade A |
+| **5-HT4 agonist** | **Prucalopride** | Grade A |
+
+<p class="section-sources">Sources: Ham's 8e, pp. 204–206, 477</p>
+
 </div>

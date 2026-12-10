@@ -719,90 +719,150 @@ Past-exam questions linked to this chapter (31): [June 2026 Q6](?chapter=bank&q=
 
 <h2 id="hams-8e">From Ham's Primary Care Geriatrics 8e</h2>
 <div class="hams-notes" data-non-hazzard="1">
+
 <p class="hams-notes-intro" data-grouped-units="" data-reader-metadata="hams-label">Notes, tables and figures from Ham's Primary Care Geriatrics, 8th edition (2027): what it adds to this chapter (newer guidance, doses, tools, cut-offs and visual references). Where the two books disagree, the exam follows Hazzard.</p>
-<h3 id="hams-ch43">Ham's chapter 43: Diabetes Mellitus</h3>
-<table class="hams-compare-table">
-<thead data-grouped-units="" data-reader-metadata="hams-label"><tr><th>Topic</th><th>Hazzard</th><th>Ham's</th></tr></thead>
-<tbody>
-<tr><td>Screening interval and OGTT</td><td>Screens every <strong>2 to 3 years</strong> (annual if high-risk) (p. 1561).</td><td>Screens <strong>yearly</strong>; up to <strong>30%</strong> have fasting glucose <strong>&lt;126 mg/dL</strong> with 2-h OGTT <strong>&gt;200 mg/dL</strong>, most with HbA1C <strong>&lt;7.0%</strong> (Ham's p. 452).</td></tr>
-</tbody>
-</table>
-<p class="hams-visual-caption" data-grouped-units="" data-reader-metadata="hams-label"><strong>Metformin pause around contrast imaging (From Ham's 8e, p. 455)</strong></p>
-<pre data-reader-metadata="hams-visual"><code class="language-flow">Iodinated contrast imaging planned: assess baseline eGFR (Ham's 8e, p. 455)
-Is eGFR &lt;45 mL/min/1.73 m² or intra-arterial contrast planned (Ham's 8e, p. 455)?
-yes: Pause metformin beforehand (label cutoffs span 30 to &gt;45) -&gt; recheck eGFR before restarting (Ham's 8e, p. 455)
-no: Proceed with contrast and follow label renal monitoring guidance (Ham's 8e, p. 455)</code></pre>
-<p data-grouped-units="" data-reader-metadata="hams-label"><strong>Tables and figures</strong></p>
-<figure><img src="hams8e_ch43_figure-43-1_0a716fa0.webp" alt="Figure 43.1"><figcaption>Figure 43.1 (Ham's p. 451)</figcaption></figure>
-<figure><img src="hams8e_ch43_table-43-1_26a5d33f.webp" alt="Table 43.1"><figcaption>Table 43.1 (Ham's p. 451)</figcaption></figure>
-<figure><img src="hams8e_ch43_box-43-1_6d69b0c9.webp" alt="Box 43.1"><figcaption>Box 43.1 (Ham's p. 452)</figcaption></figure>
-<figure><img src="hams8e_ch43_box-43-2_6cbe2876.webp" alt="Box 43.2"><figcaption>Box 43.2 (Ham's p. 452)</figcaption></figure>
-<figure><img src="hams8e_ch43_table-43-2_f6d561cd.webp" alt="Table 43.2"><figcaption>Table 43.2 (Ham's p. 454)</figcaption></figure>
-<figure><img src="hams8e_ch43_table-43-3_d86991be.webp" alt="Table 43.3"><figcaption>Table 43.3 (Ham's p. 456)</figcaption></figure>
-<p data-grouped-units="" data-reader-metadata="hams-label"><strong>How diabetes looks in old age · pp. 451–452</strong></p>
-<ul>
-<li>Older persons have fewer abnormalities in fasting hepatic glucose output compared with middle-aged persons.</li>
-<li>Older adults can have classic features of type 1 with rapid onset and dramatic presentation with weight loss and ketonuria, but may present with gradual onset and may not be recognized as such until it is found that they have a poor response to oral hypoglycemics.</li>
-<li>A separate category, latent autoimmune diabetes in Glucose-induced insulin release Very low Low Increased but insufficient to overcome insulin resistance Insulin-mediated glucose disposal Normal Mildly decreased Markedly decreased adults (LADA), has been established and is characterized by immunologic features of type 1, including antibodies to glutamic acid decarboxylase, insulin, zinc, or islet cells.</li>
-<li>Much debate also exists about the diagnosis and rates of type 1 versus T2D in older adults. Although the vast majority of DM in older adults is related to insulin resistance and classic features of type 2, type 1 diabetes with islet cell dysfunction occurs and may be difficult to distinguish.</li>
-<li>Up to 30% of undiagnosed patients do not have the ‘3 Ps’ (polyphagia, polydipsia, and polyuria).</li>
-<li>The renal threshold for glucose increases with age because older persons often have a higher thirst threshold; thus, glycosuria may not occur. Instead of classic polydipsia, the presentation may be dehydration with altered thirst perception and delayed fluid supplementation.</li>
-<li>More often, changes such as dry eyes, dry mouth, confusion, incontinence, or diabetic complications are the presenting symptoms. Older patients may occasionally present with weight loss or hyperosmolar nonketotic coma.</li>
-</ul>
-<p data-grouped-units="" data-reader-metadata="hams-label"><strong>Assessment · pp. 452–459</strong></p>
-<ul>
-<li>Blood pressure should also be measured when not at the physician’s office because ‘white coat’ hypertension occurs in 25% of patients.</li>
-<li>Given 20% of older adults with diabetes have decreased regulation of the autonomic nervous system, they should all have orthostatic blood pressure and heart rate measured at every visit.</li>
-<li>Many persons with DM have autonomic neuropathy, which can be detected by examining the failure of the R–R interval to change during the Valsalva maneuver or by the squat test.</li>
-<li>Persons with autonomic neuropathy often also have a prolonged corrected QT interval, and this combination results in a markedly increased risk of arrhythmias, syncope, and sudden death.</li>
-<li>The risk of Alzheimer’s dementia directly attributable to hyperinsulinemia or diabetes is as high as 39%.Whether glycemic control decreases cognitive decline is speculative at present.</li>
-</ul>
-<p data-grouped-units="" data-reader-metadata="hams-label"><strong>Targets by health status · p. 459</strong></p>
-<ul>
-<li>The number one goal for patients in LTC facilities should be avoiding hypoglycemia.</li>
-<li>The highest rates of hypoglycemia were noted in patients with prandial insulin, sliding-scale-only regimens, and those on sulfonylureas.</li>
-<li>Because of the need to avoid hypoglycemia, the American Diabetes Association recommends target blood glucose ranges in LTC facilities of 140–180 mg/dL, which are similar to acute care settings.</li>
-</ul>
-<p data-grouped-units="" data-reader-metadata="hams-label"><strong>Diet and exercise · p. 455</strong></p>
-<ul>
-<li>Extremely low-carbohydrate diets (&lt;130 g/day), however, are not recommended because carbohydrates are important for energy, water-soluble vitamins and minerals, and fiber.</li>
-<li>In fact, 45%–65% of daily calories should be carbohydrates.</li>
-<li>Weight loss by diet should be undertaken only with caution in older persons as it has been shown to increase mortality rate in persons with diabetes.</li>
-</ul>
-<p data-grouped-units="" data-reader-metadata="hams-label"><strong>Drug cautions · pp. 455–457</strong></p>
-<ul>
-<li>Metformin should also be avoided in situations of potential hypoxemic stress (cardiovascular collapse, respiratory failure, acute myocardial infarction [MI], and septicemia), or impaired liver function because of the rare but real risk of lactic acidosis.</li>
-<li>Dipeptidyl peptidase 4 (DPP-4) inhibitors block the breakdown of GLP-1 and should not be used in combination with GLP-1 receptor agonists.</li>
-<li>These drugs can cause a severe skin rash. In combination with angiotensin-converting enzyme (ACE) inhibitors, they can produce angioedema.</li>
-<li>Patients must also have consistent and adequate oral intake to prevent euglycemic diabetic ketoacidosis, which can occur in persons fasting or not taking in adequate carbohydrates while taking SGLT-2 inhibitors.</li>
-<li>Patients should be educated to hold this medication for 3 days prior to surgical procedures or during illness.</li>
-<li>They can, however, also result in orthostatic hypotension, as well as increased rates of both genital yeast and urinary tract infections.</li>
-<li>Sodium Glucose Transport 2 Inhibitors Sodium glucose transport 2 (SGLT-2) inhibitors are oral agents that increase urinary excretion of glucose and can be used once daily with less risk of hypoglycemia.</li>
-<li>These include liver dysfunction, heart failure with fluid retention, and increases in bone loss and fracture rates.</li>
-<li>Given side effects and safer alternatives, this class has fallen out of favor for use in older diabetics.</li>
-<li>Flatulence and diarrhea are common side effects and often prohibitive for use in older adults.</li>
-<li>Acarbose and miglitol are not recommended in chronic kidney disease and are contraindicated in diabetic ketoacidosis, cirrhosis, and many intestinal diseases.</li>
-<li>Particular caution should be taken in transitioning from a sulfonylurea to insulin with a clear plan for tapering and discontinuing the oral agent.</li>
-<li>Particular care should be taken to assess for nocturnal hypoglycemia in older adults, especially patients taking larger doses of basal insulin.</li>
-<li>If a need for control of postprandial glucose spikes exists, a rapidacting insulin, such as aspart or lispro, with shorter onset and duration of action is preferred.</li>
-</ul>
-<p data-grouped-units="" data-reader-metadata="hams-label"><strong>Blood pressure and complications · pp. 457–458</strong></p>
-<ul>
-<li>Systolic pressure should be initially lowered by no more than 20 mm Hg; if this is well tolerated, further reduction may be made.</li>
-<li>Patients with a blood pressure of &gt;160/100 mm Hg should be offered pharmacologic and behavioral interventions within 1 month.ACE inhibitors and angiotensin receptor-blocking agents (ARBs) are preferred in diabetic hypertension because of their efficacy in lowering blood pressure and slowing the progression of proteinuria and nephropathy.</li>
-<li>Because ACE inhibitors and ARBs are associated with renal impairment and hyperkalemia, renal function and serum potassium should be tested within 1–2 weeks of starting the drugs, once a year, and at dose increases.</li>
-<li>Little evidence exists to support withholding beta-blockers from diabetic patients because of metabolic concerns or fears of masking hypoglycemia.</li>
-<li>A goal of &lt;140/80 mm Hg is recommended if tolerated; lowering below 130/80 mm Hg may have additional benefit in those patients with elevated 10-year cardiovascular risk but has the potential to cause more adverse effects in older adults and those with chronic kidney disease. Gradual reduction is preferred.</li>
-<li>Older patients with new-onset diabetes should have an initial screening, dilated-eye examination performed by an eye-care specialist, and a dilated-eye examination annually if they are at high risk for eye disease (e.g., those with symptoms of retinopathy, glaucoma, or cataracts; HbA1C &gt;8%; type 1 DM; or blood pressure &gt;140/ 80 mm Hg).</li>
-<li>At lower risk, the dilated-eye examination can occur every 2 years.</li>
-<li>Diabetic nephropathy is the leading cause of end-stage renal disease; it occurs in 20%–40% of patients with diabetes.</li>
-<li>In the absence of previously demonstrated macroalbuminuria or microalbuminuria, an annual microalbumin screening test should be performed; it should also be done at the time of diagnosis of T2D.</li>
-<li>Painful peripheral neuropathy from diabetes affects up to 50% of older type 2 diabetic patients.</li>
-<li>Although patients with T2D have greater bone mineral density than those without diabetes, the bone is porous and more fragile; this puts such patients at increased risk for developing fractures.</li>
-</ul>
-<p data-grouped-units="" data-reader-metadata="hams-label"><strong>Heat and disasters · p. 459</strong></p>
-<ul>
-<li>Reduced ability to sweat during heat stress is also notable in those living with diabetes due to disease-related damage to the microvasculature and sweat gland nerves, further exacerbating the ability of aging individuals to thermoregulate their body temperature within a physiologically safe range.</li>
-<li>Natural disasters like hurricanes, floods, and wildfires add another layer of complexity for older adults managing diabetes; these events often lead to power outages and displacement, disrupting meal and snack schedules, adequate hydration, regular blood glucose monitoring, and medication management (including access to refrigerated medications like insulin and GLP-1 receptor agonists).</li>
-</ul>
+
+### Definition, diagnosis, and screening
+
+**Where Hazzard and Ham's differ**
+
+| Topic | Hazzard | Ham's |
+| --- | --- | --- |
+| **Screening interval in older adults** | Every **2–3 years** in adults >65 yr (annually if high risk) | **Annually**, with fasting plasma glucose (FPG) as the preferred screening test |
+
+- **LADA and late-onset type 1 diabetes:** Older adults with type 1 diabetes may present gradually rather than with dramatic ketonuria and go unrecognized until oral agents fail; C-peptide is undetectable or inappropriately low relative to blood glucose. **Latent autoimmune diabetes in adults (LADA)** carries type 1 autoantibodies (anti-GAD, insulin, zinc, or islet cell), clusters with other autoimmune disorders, and is often distinguished from classic T2D only by an early need for insulin.
+- **Discordant screening results:** Up to **30%** of older adults with diabetes have an FPG **<126 mg/dL** despite a 2-hour OGTT **>200 mg/dL**, and the vast majority of this group also has an **HbA1C <7.0%**. If a repeat FPG falls below 126 mg/dL, checking 2-hour postprandial glucose after the largest meal (**≥200 mg/dL**) can help confirm diabetes.
+- **Diagnostic assay and SI thresholds (Box 43.1):** HbA1C ≥6.5% requires an **NGSP-certified** laboratory method standardized to the DCCT assay. Equivalent SI glucose thresholds are **≥7.0 mmol/L** (FPG) and **≥11.1 mmol/L** (2-hour 75-g OGTT or symptomatic random plasma glucose).
+
+<p class="section-sources">Sources: Ham's 8e, pp. 451–453</p>
+
+### Epidemiology and complication burden
+
+- **Age-related prevalence and sex difference:** Prevalence rises to **40%** in adults older than **80 years**, and tends to be higher in men than in women.
+- **Survival and active life expectancy:** Multiple studies indicate diabetes can shorten life expectancy by a **decade or more**. In a British cohort of adults aged **>85 years**, diabetes reduced **active life expectancy by nearly 25%** compared with peers without diabetes.
+
+<figure><img src="hams8e_ch43_figure-43-1_0a716fa0.webp" alt="Figure 43.1"><figcaption>Increasing age-adjusted prevalence of diabetes by age group, 1980–2010 (Ham's 8e, Fig. 43.1, p. 451)</figcaption></figure>
+
+<p class="section-sources">Sources: Ham's 8e, p. 451</p>
+
+### Pathophysiology and prevention
+
+- **Aging mechanisms in muscle and liver:** Resistance to insulin-mediated glucose disposal in older adults stems partly from **triglyceride infiltration into muscle** and **muscle mitochondrial defects**, compounded by reduced **noninsulin-mediated glucose uptake** and rising relative adiposity even without weight gain. Unlike middle-aged T2D, older adults generally show **normal (fewer abnormalities in) fasting hepatic glucose output**.
+
+**Diabetes in old age compared with "classical" types 1 and 2**
+
+| Feature | Young | Old | Middle-aged |
+| --- | --- | --- | --- |
+| **Body habitus** | Thin | Thin or mild visceral obesity | Obese |
+| **Acute presentation** | Ketoacidotic | Mixed / lactic acidosis | Hyperosmolar |
+| **Glucose-induced insulin release** | Very low | Low | Increased but insufficient to overcome insulin resistance |
+| **Insulin-mediated glucose disposal** | Normal | Mildly decreased | Markedly decreased |
+| **Fasting hepatic glucose output** | Increased | Normal | Increased |
+
+<p class="section-sources">Sources: Ham's 8e, p. 451</p>
+
+### Presentation and comprehensive evaluation
+
+- **Atypical symptoms and altered thresholds:** Up to **30%** of undiagnosed older patients lack the classic "3 Ps" (polyphagia, polydipsia, polyuria). Because the **renal threshold for glucose rises** and **thirst perception is blunted** with aging, glycosuria may be absent and polydipsia is replaced by dehydration; dry eyes, dry mouth, incontinence, confusion, or persistent pain are frequent presenting clues.
+- **Blood pressure and autonomic evaluation:** Measure out-of-office BP because **"white coat" hypertension occurs in ~25%** of patients. Because **~20%** of older adults with diabetes have impaired autonomic regulation, check **orthostatic BP and heart rate at every visit**, and evaluate for **postprandial hypotension** when dizziness or falls occur within **2 hours of a meal**. Autonomic neuropathy can be detected by failure of the **R–R interval** to vary during the **Valsalva maneuver** or **squat test**, and frequently coexists with a **prolonged QTc interval**—markedly raising risk of arrhythmias, syncope, and sudden death (warranting an event monitor or implantable loop recorder in selected patients).
+- **Geriatric syndromes, safety, and cognition:** Screen for geriatric syndromes (persistent pain, urinary incontinence, cognitive decline, depression, injurious falls, polypharmacy) **within 3–6 months of diagnosis** and regularly thereafter. Include home-safety screening (driving, power tools, heat-generating appliances, firearms) and proactive advance care planning. One estimate attributes up to **39%** of Alzheimer's dementia risk to hyperinsulinemia or diabetes, though whether glycemic control reduces cognitive decline remains speculative.
+
+<p class="section-sources">Sources: Ham's 8e, pp. 452–453, 458–460</p>
+
+### Management approach and individualized glycemic goals
+
+**Where Hazzard and Ham's differ**
+
+| Topic | Hazzard | Ham's |
+| --- | --- | --- |
+| **Poor-health A1C and BP ceilings** | Poor health: A1C **<8.5%** (lower floor **≥8.0%** on hypoglycemia-risk drugs); BP **<140/90 mm Hg** (**<130/80** high risk) | Very complex / poor health: A1C **<8.5% or higher** (no lower A1C floor listed) and BP **<150/90 mm Hg** in Table 43.2 (hypertension prose advises **<140/80 mm Hg**, or **<130/80** in high 10-year CV risk) |
+
+**Treatment goals for blood glucose and blood pressure based on health status**
+
+| Health status / function | Implications for survival | Suggested HbA1C goal (%) | Fasting or preprandial glucose (mg/dL) | Blood pressure (mm Hg) |
+| --- | --- | --- | --- | --- |
+| **Healthy** (few, if any, coexisting chronic illnesses; intact cognitive and functional status) | Longer remaining life expectancy | <7.5 | 90–130 | <140/90 |
+| **Moderately complex** (multiple chronic illnesses, or ≥2 IADL impairments, or mild-to-moderate cognitive impairment) | Intermediate remaining life expectancy (potential for high treatment burden, hypoglycemia, falls, and other adverse events) | <8.0 | 90–150 | <140/90 |
+| **Very complex or poor health** (LTC needs, end-stage chronic illnesses, moderate-to-severe cognitive impairment, or ≥2 ADL dependencies) | Limited remaining life expectancy makes benefit uncertain | <8.5 or higher | 100–180 | <150/90 |
+
+- **Education and deintensification:** Account for small-print package inserts, language, and health literacy barriers, and recheck self-monitoring technique as functional status changes. Actively look for opportunities to **deintensify or deprescribe** at hospital follow-up (after acute stress hyperglycemia or glucocorticoid use resolves) and as cognitive decline progresses.
+
+<p class="section-sources">Sources: Ham's 8e, pp. 453–454, 457</p>
+
+### Cardiovascular risk reduction and microvascular complications
+
+**Where Hazzard and Ham's differ**
+
+| Topic | Hazzard | Ham's |
+| --- | --- | --- |
+| **Beta-blockers in diabetes** | Avoid combining β-blockers with insulin or sulfonylureas when possible (hypoglycemia masking) | Little evidence supports withholding β-blockers for metabolic concerns or hypoglycemia masking; diabetes is not a barrier to cardioprotective β-blockers in MI or HF |
+| **Dilated eye exam interval** | Annually for all older adults with diabetes | At diagnosis, then **annually if high risk** (retinopathy, glaucoma, cataracts, HbA1C >8%, T1D, or BP >140/80 mm Hg) and **every 2 years** if lower risk |
+| **Diabetic nephropathy prevalence** | ~**50%** of adults >65 yr with diabetes | **20%–40%** of patients with diabetes overall |
+
+- **Hypertension titration and RAS monitoring:** Aim for **<140/80 mm Hg** if tolerated (or **<130/80 mm Hg** in elevated 10-year CV risk, weighing higher adverse-event risk in older adults and CKD). Lower systolic BP **gradually—initially by no more than 20 mm Hg**—before advancing further, and initiate pharmacologic plus behavioral therapy **within 1 month** if BP is **>160/100 mm Hg**. Check renal function and serum potassium **within 1–2 weeks** of starting an ACE inhibitor or ARB, after dose increases, and annually.
+- **Smoking cessation:** About **12%** of adults older than 65 smoke; quitting may lower macrovascular and microvascular complication risks toward presmoking levels.
+- **Neuropathy, falls, and bone fragility:** Foot and nerve complication risk is highest with **>10 years** of diabetes, male sex, poor control, or concurrent CV/retinal/renal disease; painful peripheral neuropathy affects up to **50%** of older T2D patients. **Gabapentin** requires renal dose adjustment in CKD and often needs higher daily doses than initial targets; add physical therapy (gait training, TENS) and podiatry when needed. Diabetes promotes falls through reduced **ankle dorsiflexion and step length**, vestibular and vibration deficits, orthostasis, neuropathy, and hypoglycemia. Despite **higher bone mineral density** in T2D than in nondiabetics, bone quality is **more porous and fragile**, increasing **fracture risk**.
+
+<p class="section-sources">Sources: Ham's 8e, pp. 457–458</p>
+
+### Monitoring, exercise, and nutrition
+
+**Where Hazzard and Ham's differ**
+
+| Topic | Hazzard | Ham's |
+| --- | --- | --- |
+| **Dietary weight loss in older adults** | Target **5%–7%** weight loss in healthier overweight or obese adults (never restrict calories in frail or poor health) | Advises caution with dietary weight loss in older adults with diabetes because observational data link it to **increased mortality** |
+
+- **Carbohydrate floors:** Avoid extremely low-carbohydrate diets (**<130 g/day**), as carbohydrates supply energy, water-soluble vitamins, minerals, and fiber; **45%–65%** of daily calories should come from carbohydrates.
+- **CGM and insulin pumps:** CGMs remove finger-stick barriers for patients with poor dexterity, assisted-living residents, or caregiver-managed monitoring; Bluetooth-linked pumps can suspend insulin for predicted hypoglycemia. Older adults already using **insulin pumps** should continue pump therapy with specialist support as long as appropriate.
+
+<p class="section-sources">Sources: Ham's 8e, pp. 454–455</p>
+
+### Glucose-lowering medications and insulin therapy
+
+<p class="hams-visual-caption" data-grouped-units="" data-reader-metadata="hams-label"><strong>Metformin pause around iodinated contrast imaging (From Ham's 8e, p. 455)</strong></p>
+<pre data-reader-metadata="hams-visual"><code class="language-flow">Iodinated contrast imaging planned: check baseline eGFR
+Is eGFR &lt;45 mL/min/1.73 m²?
+yes: Hold metformin before contrast administration -&gt; reassess eGFR before restarting
+no: Proceed with contrast and follow standard renal monitoring</code></pre>
+
+**Choices of pharmacotherapy in diabetes mellitus**
+
+| Class / agents | Pharmacologic activity | Pros | Cons |
+| --- | --- | --- | --- |
+| **Biguanide** (metformin) | ↓Hepatic glucose production; ↑insulin-mediated glucose uptake in muscles | No weight gain; minimal hypoglycemia; likely ↓micro- and macrovascular events | GI side effects (diarrhea, abdominal discomfort); lactic acidosis; contraindicated in renal insufficiency and liver failure |
+| **GLP-1 receptor agonists** (liraglutide, dulaglutide, albiglutide, lixisenatide) | ↑Glucose-dependent insulin secretion; ↓glucagon slowing gastric emptying; ↑satiety | Minimal hypoglycemia; weight reduction; ↓postprandial glucose excursions | GI adverse effects (nausea, vomiting); ↑heart rate; acute pancreatitis; C-cell hyperplasia / medullary thyroid tumors in animals |
+| **SGLT-2 inhibitors** (canagliflozin, empagliflozin, dapagliflozin) | ↓Renal glucose reabsorption; ↑urinary glucose excretion | Minimal hypoglycemia; weight reduction; ↓BP; effective at all T2D stages; once-daily dosing; improved HF outcomes; slower DKD progression | Caution in renal insufficiency; genitourinary and genital yeast infections; polyuria; hyperkalemia; orthostatic hypotension; pancreatitis; euglycemic DKA |
+| **DPP-4 inhibitors** (sitagliptin, saxagliptin, vildagliptin, linagliptin, alogliptin) | ↑Glucose-dependent insulin secretion; ↓glucose-dependent glucagon secretion | Minimal hypoglycemia; well tolerated; once-daily dosing | Urticaria / angioedema; possible ↑pancreatitis risk; ↑HF hospitalization; high cost |
+| **TZDs** (pioglitazone, rosiglitazone) | ↑Insulin sensitivity | Minimal hypoglycemia; ↑HDL-C; ↓triglycerides (pioglitazone) | Weight gain; edema / heart failure; bone fractures; ↑LDL-C (rosiglitazone); possible ↑MI |
+| **Sulfonylureas** (glipizide, glimepiride, glyburide) | ↑Insulin secretion from pancreatic β-cells | ↓Microvascular events | Hypoglycemia (especially longer half-life: glyburide); weight gain; skin rash (including photosensitivity) |
+| **Meglitinides** (repaglinide, nateglinide) | ↑Insulin secretion from pancreatic β-cells | ↓Postprandial glucose excursions; dosing flexibility before meals | Hypoglycemia; weight gain; frequent dosing schedule |
+| **α-Glucosidase inhibitors** (acarbose, miglitol) | Slows intestinal carbohydrate digestion or absorption | Minimal hypoglycemia; ↓postprandial glucose excursions; possible ↓CVD events | Modest A1C reduction; flatulence and abdominal discomfort; contraindicated in cirrhosis; frequent dosing with meals |
+
+- **Biguanides and α-glucosidase inhibitors:** Avoid metformin during **hypoxemic stress** (cardiovascular collapse, respiratory failure, acute MI, septicemia) or hepatic impairment. Acarbose and miglitol also raise GLP-1, are **not recommended in CKD**, and are contraindicated in DKA, cirrhosis, and many intestinal diseases.
+- **GLP-1 agonists and DPP-4 inhibitors:** GLP-1 receptor agonists have been shown to **lower dementia risk** alongside CV events, and **once-weekly** injections suit patients requiring intermittent medication help. **Never combine a DPP-4 inhibitor with a GLP-1 agonist**; DPP-4 inhibitors can cause severe skin rash and **angioedema with ACE inhibitors**, and **saxagliptin** should be avoided because of increased heart failure incidence.
+- **SGLT-2 inhibitors:** Ensure consistent, adequate carbohydrate intake to prevent **euglycemic DKA**, and counsel patients to **hold SGLT-2 inhibitors for 3 days** before surgery or during acute illness.
+- **Insulin transitions:** When moving from a **sulfonylurea to insulin**, establish a clear plan to taper and stop the sulfonylurea, and actively assess for **nocturnal hypoglycemia**—particularly with larger basal insulin doses.
+
+<p class="section-sources">Sources: Ham's 8e, pp. 455–457</p>
+
+### Hypoglycemia and hyperglycemic crises
+
+- **Additional predisposing factors (Box 43.2):** Beyond renal/hepatic impairment, erratic intake, polypharmacy, and mental-status changes, Ham's highlights **dependence or social isolation** delaying rescue, **other endocrine disorders** (such as **adrenal insufficiency**), and **comorbid conditions that mask or mimic hypoglycemia**—including dementia, delirium, depression, sleep abnormalities, seizures, myocardial infarction, and stroke.
+
+<p class="section-sources">Sources: Ham's 8e, p. 452</p>
+
+### Long-term care and end-of-life care
+
+**Where Hazzard and Ham's differ**
+
+| Topic | Hazzard | Ham's |
+| --- | --- | --- |
+| **Long-term care blood glucose target** | Poor health: fasting **100–180 mg/dL**, bedtime **110–200** (**150–250** on hypo-risk drugs); postacute rehab **100–200 mg/dL** | Recommends **140–180 mg/dL** in LTC facilities (matching acute-care targets) to prioritize hypoglycemia avoidance |
+
+- **LTC hypoglycemia risks:** Avoiding hypoglycemia is the top priority in LTC; the highest hypoglycemia rates occur with **prandial insulin**, **sliding-scale-only regimens**, and **sulfonylureas**, compounded by meal-timing mismatches, irregular eating, limited staff diabetes training, and lack of CGM access.
+- **Extreme heat and disaster preparedness:** Diabetes damages microvasculature and **sweat-gland nerves**, impairing sweating and thermoregulation during heat waves—compounded by **diuretics**, dehydration, hyperglycemia, heat stroke, acute renal failure, and heat-related severe hypoglycemia in insulin users. Natural disasters (floods, wildfires, storms) cause power outages and displacement that disrupt meals, hydration, glucose checks, and **refrigerated storage for insulin and GLP-1 agonists**, while temperature extremes can impair meters and test strips. Build disaster plans covering emergency supplies, closer glucose monitoring, cooling centers, and telemedicine continuity.
+
+<p class="section-sources">Sources: Ham's 8e, pp. 459–460</p>
+
 </div>

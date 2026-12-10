@@ -536,20 +536,60 @@ Past-exam questions linked to this chapter (9):
 
 <h2 id="hams-8e">From Ham's Primary Care Geriatrics 8e</h2>
 <div class="hams-notes" data-non-hazzard="1">
+
 <p class="hams-notes-intro" data-grouped-units="" data-reader-metadata="hams-label">Notes, tables and figures from Ham's Primary Care Geriatrics, 8th edition (2027): what it adds to this chapter (newer guidance, doses, tools, cut-offs and visual references). Where the two books disagree, the exam follows Hazzard.</p>
-<h3 id="hams-ch50">Ham's chapter 50: Chronic Kidney Disease in the Geriatric Population</h3>
-<p class="hams-visual-caption" data-grouped-units="" data-reader-metadata="hams-label"><strong>Age-related nephron and GFR loss timeline (From Ham's 8e, p. 555–556)</strong></p>
-<pre data-reader-metadata="hams-visual"><code class="language-flow">Age 30: renal volume and nephrons begin to fall (Ham's 8e, p. 555–556)
-Age 45–50: nephron loss accelerates (Ham's 8e, p. 555–556)
-Age 65–70: GFR loss may quicken (Ham's 8e, p. 555–556)
-Age 70: &gt;40 mL/min/1.73 m² lost; single-nephron GFR stays steady (Ham's 8e, p. 555–556)</code></pre>
-<p data-grouped-units="" data-reader-metadata="hams-label"><strong>Normal aging versus CKD · pp. 555–556</strong></p>
-<ul>
-<li>Kidney volume and nephron number start to decrease after 30 years of age, with acceleration after age 45–50.</li>
-<li>Of note, with the loss of muscle mass due to aging, the spot urine ACR can be slightly falsely elevated due to low urinary creatinine secretion due to sarcopenia.</li>
-<li>It is important to distinguish between the effects of normal aging (normal UA and general absence of albuminuria) and chronic kidney disease.</li>
-<li>Despite these risks, age-related declines in GFR do not typically increase the risk of ESKD or significantly impact life expectancy.</li>
-<li>For example, older adults with reduced kidney function are more susceptible to acute kidney injury and may require medication dose adjustments.</li>
-<li>Nephron endowment is related to term birth, and prematurity leads to low nephron endowment with an increased risk of lifetime CKD.The kidneys undergo structural changes as people age, including decreased nephron number, kidney cortical volume, nephrosclerosis, and the development of kidney cysts.</li>
-</ul>
+
+### Physiologic changes and estimating glomerular filtration rate
+
+**Where Hazzard and Ham's differ**
+
+| Topic | Hazzard | Ham's |
+| --- | --- | --- |
+| **Onset and trajectory of age-related GFR loss** | Kidney mass shrinks and GFR/RBF fall **~10% per decade after the fourth decade**, with **~30%** showing no measurable decline | Kidney volume and nephron loss begin after **age 30** (accelerating after **45–50**); normal GFR (**125 mL/min** or **180 L/day** at age 30) falls roughly **1 mL/min/1.73 m²/year** from the third decade, may quicken after **65–70**, and exceeds **40 mL/min/1.73 m²** lost by age 70 while **single-nephron GFR stays steady** |
+
+<p class="hams-visual-caption" data-grouped-units="" data-reader-metadata="hams-label"><strong>Age-related nephron and GFR loss timeline (From Ham's 8e, pp. 555–556)</strong></p>
+<pre data-reader-metadata="hams-visual"><code class="language-flow">Age 30: normal GFR ~125 mL/min (180 L/day); renal volume and nephron count begin to decline (~1 mL/min/1.73 m²/year)
+Age 45–50: nephron loss accelerates
+Age 65–70: rate of GFR decline may quicken
+Age 70: &gt;40 mL/min/1.73 m² total GFR lost, while single-nephron GFR remains steady</code></pre>
+
+- **Confirming borderline CKD and cystatin C triggers:** When expected renal senescence places **eGFR at 45–59 mL/min/1.73 m²**, a urinary creatinine clearance or direct GFR measurement may be needed to confirm true CKD. Consider **cystatin C–based eGFR** whenever creatinine-based estimates are unreliable—specifically old age, sarcopenia, or **eGFR 60–90 mL/min/1.73 m²**.
+- **Sarcopenia bias on spot urine ACR:** Because age-related muscle loss reduces urinary creatinine excretion, the **spot urine albumin-to-creatinine ratio (ACR) can be slightly falsely elevated** in sarcopenic older adults.
+- **Normal senescence versus disease:** Healthy kidney aging shows slow eGFR decline with a **normal urinalysis and general absence of albuminuria**; while reduced reserve raises AKI risk, necessitates renal dose adjustments, and worsens any superimposed nephropathy, age-related GFR loss **does not typically increase ESKD risk or significantly shorten life expectancy**.
+- **Red flags against simple aging:** Sudden or rapid creatinine rises point to AKI or subacute pathology rather than senescence. Always evaluate for **obstructive nephropathy** (commonly prostatic hyperplasia in men—assess with postvoid residual and/or renal ultrasound), **ANCA-associated vasculitis** (most common over age 65), and **monoclonal gammopathies/myeloma** (which can cause kidney injury even without systemic symptoms or a high paraprotein burden).
+
+<p class="section-sources">Sources: Ham's 8e, pp. 555–557</p>
+
+### Chronic kidney disease staging, proteinuria, and tubular function
+
+- **Highest progression-risk threshold and diabetic screening:** Patients at **CKD stage G3b or worse (eGFR <44 mL/min/1.73 m²)** with **albuminuria >30 mg/g (A2–A3)** carry the highest progression risk. Screen with yearly urine ACR starting at diagnosis in **type 2 diabetes** (and 5 years post-diagnosis in type 1), noting diabetic kidney disease can occasionally progress without albuminuria when non-glomerular compartments are affected.
+- **Mechanism of albuminuria-driven tubular fibrosis:** Normally only **1%** of plasma albumin enters the urinary space and is reabsorbed and recycled by proximal tubular cells (PCTs); persistent albuminuria overloads PCTs into an inflammatory/fibrotic phenotype, while filtered complement proteins form membrane attack complexes on PCTs lacking complement regulatory proteins.
+
+<p class="section-sources">Sources: Ham's 8e, pp. 555–556, 558</p>
+
+### Potassium homeostasis: hypokalemia and hyperkalemia
+
+- **Chronic hyperkalemia and dietary nuance in CKD:** **SGLT2 inhibitors** lower hyperkalemia risk in patients taking RAAS blockers, while **patiromer** and **sodium zirconium cyclosilicate (SZC)** allow maintaining RAAS blockers and MRAs without the chronic bowel-necrosis risk of sodium polystyrene sulfonate (SPS). Because potassium-rich plant-based diets may slow CKD and cardiovascular disease progression, **low-potassium diets are not universally recommended** unless hyperkalemia is frequent or severe.
+
+<p class="section-sources">Sources: Ham's 8e, p. 560</p>
+
+### Structural, genetic, and environmental mechanisms of kidney aging
+
+- **Prematurity and structural aging:** Nephron endowment depends on term birth—**prematurity** causes low nephron endowment and higher lifetime CKD risk. Structural aging includes declining nephron number, cortical volume loss, nephrosclerosis, and **development of kidney cysts**.
+- **Protein restriction, smoking, and exercise:** High-protein diets trigger afferent arteriolar vasodilation and hyperfiltration chiefly in animal models (inconsistent in human observational studies); in **frail or sarcopenic older adults** with poor intake, preserving calorie intake and quality of life may outweigh strict protein restriction. **Smoking** accelerates nephrosclerosis and CKD progression, whereas quitting slows decline. Moderate-intensity **exercise** may slow eGFR decline in sedentary older adults, though resulting muscle-mass gains can raise serum creatinine without reflecting true GFR loss.
+
+<p class="section-sources">Sources: Ham's 8e, pp. 556, 559–561</p>
+
+### Consequences of impaired kidney function, kidney protection, and transplantation
+
+- **Cardiovascular mortality, frailty, and polypharmacy:** Cardiovascular disease is the **leading cause of death** when eGFR is <60 mL/min/1.73 m²—most older CKD patients die of cardiovascular events rather than progressing to kidney failure. **Polypharmacy** in CKD independently raises all-cause mortality and cardiovascular events, making deprescribing and renal dose adjustment (accounting for creatinine-based eGFR overestimation) essential.
+- **SGLT2 inhibitors, nonsteroidal MRAs, and GLP-1 RAs:**
+  - **SGLT2 inhibitors** (empagliflozin, dapagliflozin) slow proteinuric CKD and ESKD **with or without diabetes** (recommended at eGFR ≥20 mL/min and continued until KRT or transplant). Expect an initial **3–6 mL/min** hemodynamic eGFR dip from afferent vasoconstriction alongside modest reductions in SBP (3–4 mm Hg), weight (3–4 kg), and uric acid, plus slight rises in hemoglobin and magnesium (monitor for yeast vaginitis, UTIs, and euglycemic ketoacidosis).
+  - **Finerenone** (nonsteroidal MRA) demonstrated renal protection in diabetic kidney disease (**FIDELIO-DKD**) with higher receptor affinity and less fibrosis in animal models than spironolactone (monitor potassium with RAAS blockers).
+  - **GLP-1 receptor agonists:** In the 2024 **FLOW** trial, **semaglutide** significantly reduced CKD progression in diabetic CKD (consistent with post hoc renal reductions in LEADER, AWARD-7, REWIND, and AMPLITUDE-O). In a 2024 cohort study of older adults (aged ≥70, CKD stage 3A), **stopping SGLT2i or GLP-1 RA therapy for ≥180 days** was associated with higher mortality, heart failure hospitalizations, and cardiovascular events—supporting continuation unless a compelling reason warrants stopping.
+- **Blood-pressure target caveats:** Although KDIGO 2021 recommends **SBP <120 mm Hg** when tolerated (SPRINT benefits including potential cognitive protection), evidence is **uncertain** in diabetes, CKD stages 4–5, significant proteinuria, baseline SBP 120–129 mm Hg, and **age >90 years**—personalize gradually when orthostatic hypotension or fall risk limits tolerability.
+- **Prognosis tools, dialysis vs conservative kidney management (CKM), and transplant:** Estimate 2- and 5-year kidney failure risk with the online **Kidney Failure Risk Equation** (using eGFR and albuminuria). After starting dialysis over **age 85**, **30-day mortality approaches 30%**; a 2024 target-trial emulation (mean age 78) showed similar 3-year mortality (**~44%**) between dialysis and CKM (though dialysis extended survival in those closest to overt failure). **CKM** provides symptom-directed medical care without dialysis—such as diuretics, alkali therapy targeting **bicarbonate 18 mmol/L**, and EPO for symptomatic anemia (start Hb <10, target 10–12, stop >12 g/dL)—often preserving stable quality of life for years without foreclosing a later switch to dialysis. Kidney transplantation carries no strict upper age cutoff, though atherosclerosis, heart failure, and poor functional status commonly limit candidacy.
+
+<p class="section-sources">Sources: Ham's 8e, pp. 555, 558–562</p>
+
 </div>

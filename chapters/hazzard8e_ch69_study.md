@@ -424,35 +424,59 @@ Clear goals guide both starting and stopping burdensome care. At follow-up, ask 
 
 <h2 id="hams-8e">From Ham's Primary Care Geriatrics 8e</h2>
 <div class="hams-notes" data-non-hazzard="1">
+
 <p class="hams-notes-intro" data-grouped-units="" data-reader-metadata="hams-label">Notes, tables and figures from Ham's Primary Care Geriatrics, 8th edition (2027): what it adds to this chapter (newer guidance, doses, tools, cut-offs and visual references). Where the two books disagree, the exam follows Hazzard.</p>
-<h3 id="hams-ch14">Ham's chapter 14: Palliative Care</h3>
-<p data-grouped-units="" data-reader-metadata="hams-label"><strong>Tables and figures</strong></p>
-<figure><img src="hams8e_ch14_table-14-1_a273d7b5.webp" alt="Table 14.1"><figcaption>Table 14.1 (Ham's p. 129)</figcaption></figure>
-<p data-grouped-units="" data-reader-metadata="hams-label"><strong>First- and second-line drugs by symptom · p. 129</strong></p>
-<ul>
-<li>Symptom First-Line Agent Second-Line Agent Mild pain Acetaminophen Low-potency opioids Adjuvants Moderate pain Low-potency opioids Higher doses of low-potency opioids High-potency opioids Adjuvants Severe pain High-potency opioids Higher doses of high-potency opioids Adjuvants Dyspnea Moderate-potency opioids High-potency opioids Cough Moderate-potency opioids High-potency opioids Benzodiazepines Typical antipsychotics Delirium Trazodone Typical and atypical antipsychotics Atypical antipsychotics Itching Antihistamines Steroids Anorexia Mirtazapine Steroids Fatigue Methylphenidate Steroids Typical antipsychotics The treatment of pain begins with a thorough and complete assessment.</li>
-<li>Note that apart from these agents, attention should always be given to nonpharmacologic interventions and treatment of the underlying cause of the symptom in question.</li>
-</ul>
-<p data-grouped-units="" data-reader-metadata="hams-label"><strong>Nausea · p. 130</strong></p>
-<ul>
-<li>The three main areas related to the sensation of nausea are the brain’s chemoreceptor trigger zone, the vomiting center, and the gastrointestinal (GI) tract. The main classes of medications used for nausea and vomiting are the dopaminergic antagonists, anticholinergics, antihistamines, and serotonin antagonists.</li>
-<li>Anticholinergic agents, such as scopolamine, work in the vestibular system and in the vomiting center, but these agents should be used with caution in older patients because of their numerous side effects.</li>
-<li>Serotonin agents, such as ondansetron and granisetron, are particularly good for patients with chemotherapy-induced nausea and, unlike many antinausea medications, are not typically sedating.</li>
-<li>Other agents used in the treatment of nausea are steroids (which act by reducing edema in the bowel wall and brain), octreotide (which reduces GI secretions by reducing blood flow), and benzodiazepines and antipsychotics (which reduce stimulation of the vomiting center).</li>
-</ul>
-<p data-grouped-units="" data-reader-metadata="hams-label"><strong>Depression in serious illness · p. 130</strong></p>
-<ul>
-<li>Characteristics of depression, such as insomnia, weight loss, anorexia, and fatigue, may not be reliable indicators because they often accompany underlying diseases.</li>
-<li>A question such as ‘How are your spirits?’ is often the best way to determine if there is cause for concern.</li>
-<li>Serotonin reuptake inhibitors (SSRIs) can be very effective but may generally take 4 to 6 weeks before an effect is seen.</li>
-<li>If a patient has a shorter life expectancy, a stimulant, such as methylphenidate, can demonstrate improvement within days, although the risk of adverse effects with these agents is greater than with SSRIs.</li>
-</ul>
-<p data-grouped-units="" data-reader-metadata="hams-label"><strong>Dyspnea · p. 131</strong></p>
-<ul>
-<li>Small doses of morphine (2–4 mg by mouth in an opioid-naïve patient) can be very effective in relieving dyspnea.</li>
-<li>Benzodiazepines can relieve the anxiety that frequently accompanies a sense of breathlessness.</li>
-<li>Opioids and benzodiazepines should be used with caution to avoid oversedation and apnea.</li>
-<li>Nonpharmacologic therapies, such as reducing room temperature, repositioning the patient, introducing humidity, using a bedside fan, and supplemental oxygen, are low risk and often helpful.</li>
-<li>Regardless of the cause of dyspnea, several interventions can be helpful in providing relief to patients.</li>
-</ul>
+
+### Symptom burden in older adults
+
+- **Pharmacologic quick reference across serious-illness symptoms:** Alongside nonpharmacologic care and treating underlying causes, Ham's summarizes first- and second-line pharmacologic options for common pain and nonpain symptoms (including cough, nausea, delirium, anxiety, pruritus, anorexia, fatigue, and hiccups).
+
+**Pharmacologic management of common symptoms in serious illness (Ham's 8e, Table 14.1)**
+
+| Symptom | First-line agent | Second-line agent |
+| --- | --- | --- |
+| **Mild pain** | Acetaminophen | Low-potency opioids, adjuvants |
+| **Moderate pain** | Low-potency opioids | Higher doses of low-potency opioids, high-potency opioids, adjuvants |
+| **Severe pain** | High-potency opioids | Higher doses of high-potency opioids, adjuvants |
+| **Dyspnea** | Moderate-potency opioids | High-potency opioids |
+| **Cough** | Moderate-potency opioids | High-potency opioids |
+| **Nausea/vomiting** | Promethazine, prochlorperazine, ondansetron | Benzodiazepines, typical antipsychotics |
+| **Delirium** | Trazodone | Typical and atypical antipsychotics |
+| **Fear/anxiety** | Lorazepam, SSRIs | Atypical antipsychotics |
+| **Itching** | Antihistamines | Steroids |
+| **Anorexia** | Mirtazapine | Steroids |
+| **Fatigue** | Methylphenidate | Steroids |
+| **Hiccups** | Chlorpromazine, metoclopramide | Typical antipsychotics |
+
+- **Nausea and vomiting (mechanism-targeted therapy):** Nausea originates from three main sites—the **chemoreceptor trigger zone**, the **vomiting center**, and the **gastrointestinal tract**. Core antiemetic classes include dopaminergic antagonists, anticholinergics, antihistamines, and serotonin (5-HT3) antagonists:
+  - **Serotonin antagonists** (ondansetron, granisetron): particularly effective for chemotherapy-induced nausea and typically **non-sedating**.
+  - **Anticholinergics** (e.g., scopolamine): act on the vestibular system and vomiting center, but require caution in older adults due to frequent adverse effects.
+  - **Additional targeted options:** **steroids** (reduce bowel-wall and cerebral edema), **octreotide** (lowers GI secretions by reducing blood flow), and **benzodiazepines or antipsychotics** (reduce vomiting-center stimulation).
+- **Depression in serious illness:** Somatic symptoms such as insomnia, weight loss, anorexia, and fatigue often reflect underlying medical disease rather than depression; asking **"How are your spirits?"** is frequently the most useful screening question. Pair multifocal nonpharmacologic support (counseling, spiritual care, exercise, meaningful activity) with pharmacotherapy matched to prognosis: **SSRIs** are effective but generally take **4–6 weeks** to act, whereas when life expectancy is shorter, a stimulant such as **methylphenidate** can improve mood within **days**, though with a higher adverse-effect risk than SSRIs.
+
+<p class="section-sources">Sources: Ham's 8e, pp. 129–130</p>
+
+### Managing fatigue
+
+**Where Hazzard and Ham's differ**
+
+| Topic | Hazzard | Ham's |
+| --- | --- | --- |
+| **Fatigue pharmacotherapy** | Emphasizes multicomponent nonpharmacologic therapy; notes mixed evidence and cardiovascular restrictions for methylphenidate/modafinil (steroids not recommended in text) | Lists **methylphenidate** first-line and **steroids** second-line for fatigue in serious illness (Table 14.1), alongside nonpharmacologic care and treating underlying causes |
+
+<p class="section-sources">Sources: Ham's 8e, p. 129</p>
+
+### Managing breathlessness
+
+**Where Hazzard and Ham's differ**
+
+| Topic | Hazzard | Ham's |
+| --- | --- | --- |
+| **Opioid starting regimen** | Advises a weak opioid if opioid-naive or cautious titration of a strong opioid (no starting dose stated) | Lists moderate-potency opioids first-line and specifies **oral morphine 2–4 mg** in an opioid-naive patient |
+| **Benzodiazepines and oxygen** | Warns against combining opioids with benzodiazepines; notes nonhypoxic patients gain no extra relief from nasal oxygen over room air | Notes benzodiazepines can relieve breathlessness-related anxiety (cautioning with opioids for oversedation and apnea) and lists supplemental oxygen among low-risk supportive measures regardless of cause |
+
+- **Additional low-risk environmental measures and reversible triggers:** Beyond a bedside fan and repositioning, Ham's includes **lowering room temperature** and **introducing humidity** as low-risk comfort measures. In the reversible differential, Ham's also highlights **inability to clear airway secretions** alongside pulmonary edema, anemia, bronchospasm, bronchial obstruction, anxiety, pulmonary embolism, and pneumonia.
+
+<p class="section-sources">Sources: Ham's 8e, pp. 129–131</p>
+
 </div>

@@ -519,73 +519,119 @@ Monitor progress via CGA team or primary care (p. 130) -> Reevaluate and revise 
 
 <h2 id="hams-8e">From Ham's Primary Care Geriatrics 8e</h2>
 <div class="hams-notes" data-non-hazzard="1">
+
 <p class="hams-notes-intro" data-grouped-units="" data-reader-metadata="hams-label">Notes, tables and figures from Ham's Primary Care Geriatrics, 8th edition (2027): what it adds to this chapter (newer guidance, doses, tools, cut-offs and visual references). Where the two books disagree, the exam follows Hazzard.</p>
-<h3 id="hams-ch07">Ham's chapter 7: Geriatric Assessment</h3>
-<table class="hams-compare-table">
-<thead data-grouped-units="" data-reader-metadata="hams-label"><tr><th>Topic</th><th>Hazzard</th><th>Ham's</th></tr></thead>
-<tbody>
-<tr><td>Nutritional assessment trigger</td><td><strong>&gt;4%</strong> loss in <strong>1 year</strong></td><td>Unintended weight loss <strong>more than 5% in 6 months</strong> (or low body mass index) (Ham's p. 58)</td></tr>
-</tbody>
-</table>
-<p data-grouped-units="" data-reader-metadata="hams-label"><strong>Tables and figures</strong></p>
-<figure><img src="hams8e_ch07_table-7-1_5cd6009c.webp" alt="Table 7.1"><figcaption>Table 7.1 (Ham's p. 54)</figcaption></figure>
-<figure><img src="hams8e_ch07_box-7-1_f06e61b5.webp" alt="Box 7.1"><figcaption>Box 7.1 (Ham's p. 55)</figcaption></figure>
-<figure><img src="hams8e_ch07_box-7-2_6a861f60.webp" alt="Box 7.2"><figcaption>Box 7.2 (Ham's p. 60)</figcaption></figure>
-<p data-grouped-units="" data-reader-metadata="hams-label"><strong>When and how to assess · p. 54</strong></p>
-<ul>
-<li>In general, geriatric assessments should be completed on stable patients, which allows for a more accurate evaluation of one’s baseline. Patients who are acutely ill or hospitalized may be delirious or temporarily unable to perform their activities of daily living (ADLs) or instrumental activities of daily living (IADLs).</li>
-<li>A complete geriatric assessment will require planning and organization across a series of visits.</li>
-<li>If the patient is cognitively impaired, it is critical for the assessment to be done with a care partner to provide collateral history. If this cannot be done, the provider could consider options such as scheduling a close follow-up visit when the care partner can be present, calling the care partner to join the visit on speakerphone, or contacting the care partner separately after the visit.</li>
-</ul>
-<p data-grouped-units="" data-reader-metadata="hams-label"><strong>Function, nutrition and frailty tools · p. 54</strong></p>
-<ul>
-<li>Bathing is the ADL with the highest prevalence of disability and the reason for bath aides through home healthcare.</li>
-<li>Difficulty in IADLs may precede a decline in cognitive screening tests in adults with developing cognitive dysfunction. Such a decline should prompt more thorough cognitive testing.</li>
-</ul>
-<p data-grouped-units="" data-reader-metadata="hams-label"><strong>The 5Ms framework · p. 55</strong></p>
-<ul>
-<li>Mind encompasses reviewing memory and mood, both of which can significantly affect functional status.</li>
-<li>Finally, the last M, ‘What Matters Most,’ identifies what patients value and how to structure care around the patient’s priorities.</li>
-</ul>
-<p data-grouped-units="" data-reader-metadata="hams-label"><strong>Mind and mobility · pp. 55–56</strong></p>
-<ul>
-<li>You may also ask if the patient has ever experienced delirium during any previous illnesses or hospitalizations.</li>
-<li>There are several ways to evaluate fall risk, including the Timed Up and Go (TUG) test and the 30-second chair stand test. Low performance on the TUG may be associated with falls risk, long-term care use, and even mortality.</li>
-</ul>
-<p data-grouped-units="" data-reader-metadata="hams-label"><strong>Medications · p. 56</strong></p>
-<ul>
-<li>In performing a medication review, you will learn if the patient is experiencing polypharmacy, or regular use of five or more medications. Polypharmacy is associated with physical impairment, cognitive impairment, falls, and hospitalization, among other adverse events. During a review, you can also identify if the patient has experienced a prescribing cascade, whereby an adverse drug reaction from one medication has led to the prescription of a separate medication to treat that adverse reaction.</li>
-<li>If the provider normalizes that many people forget or skip their medications a few times a week, then asks the patient how often they skip their medications, they might be able to uncover issues related to financial barriers or self-management.</li>
-<li>There is not a widely accepted method of performing this screening; based on their pilot project, Fiscella et al. recommend using one question, ‘Is the cost of any of your medications a burden for you?’</li>
-<li>You ask AG about any other vitamins, supplements, or over-the-counter medications that are not on the list, and she notes occasionally taking acetaminophen, vitamin D, and vitamin C. When you ask specifically about any products that contain ‘PM’ in their name, she reports she does occasionally take an acetaminophen product with ‘PM’ in the name.</li>
-</ul>
-<p data-grouped-units="" data-reader-metadata="hams-label"><strong>Multicomplexity: caregiver, social, alcohol · p. 57</strong></p>
-<ul>
-<li>While being a care partner may be rewarding and positive, it has also been shown to have a high prevalence of mental health disorders, such as depression and anxiety. Increasing signs of burnout, which can be evaluated formally by assessments such as the Zarit Burden Interview,may indicate the need for stepping up care, whether it’s through additional care partners (family members, friends, etc.), paid in-home aides, or a care facility.</li>
-<li>The volume of distribution for alcohol declines with age, and the regular consumption of alcohol should be modified accordingly. The typical amount of substances used regularly should be quantified, particularly as patients may be at risk of withdrawal and associated delirium.</li>
-</ul>
-<p data-grouped-units="" data-reader-metadata="hams-label"><strong>Geriatric review of systems · p. 58</strong></p>
-<ul>
-<li>Hearing impairment most often occurs when people are over the age of 75 years. Hearing loss is most common in the high-frequency range and is usually bilateral.</li>
-<li>Hearing loss can lead to isolation, depression, and miscommunication, and is a risk factor for dementia. Having a pocket talker or auditory amplifier available for patient use may improve communication during visits (see Chapter 30).</li>
-</ul>
-<p data-grouped-units="" data-reader-metadata="hams-label"><strong>What matters most · p. 58</strong></p>
-<ul>
-<li>The Institute for Healthcare Improvement (IHI) also has a toolkitthat can be used by health systems to implement ‘What Matters’ into patient care.</li>
-<li>In the absence of full implementation of a structured approach, simply asking questions such as ‘What matters to you?’ or ‘What brings you joy?’ is an initial start.</li>
-</ul>
-<p data-grouped-units="" data-reader-metadata="hams-label"><strong>Physical examination · p. 59</strong></p>
-<ul>
-<li>Blood pressure should be obtained in the sitting or supine position, then at 1 and 3 minutes after standing. The prevalence of orthostatic hypotension (a drop in systolic blood pressure &gt;20 mmHg, or a drop in diastolic blood pressure &gt;10 mmHg with standing) significantly increases with age. This reflects altered baroreceptor sensitivity and could inform why a patient may feel unsteady or dizzy.</li>
-<li>Using a Snellen chart or Rosenbaum card, and scoring worse than 20/40 is the cutoff for visual impairment. There are several methods by which to quickly screen for hearing deficits.</li>
-<li>Ensure cerumen is not occluding the ear canal. The whisper test is an accurate screen for hearing loss, as it detects the inability to hear speech.</li>
-<li>A rectal exam is helpful if there is concern for bowel incontinence (assessment of sphincter tone, for stool impaction, and perirectal hygiene).</li>
-<li>Abdominal palpation may detect fullness in the colon as a sign of impaction that points to the etiology of fecal soiling.</li>
-<li>With the patient in a standing position, and with the arms fully extended, the top of the cane or walker should be at the bend of the wrist.</li>
-</ul>
-<p data-grouped-units="" data-reader-metadata="hams-label"><strong>Tests · p. 59</strong></p>
-<ul>
-<li>There are no standard lab tests or imaging studies that must be ordered during the geriatric assessment.</li>
-<li>Given the possible risks associated with testing, including false-positive studies, incidental findings, and financial burden, it is important to weigh the risks and benefits of testing and to consider how the results of testing would change the care plan.</li>
-</ul>
+
+### Scope of geriatric assessment and settings
+
+- **The 5Ms framework:** Organizes whole-person geriatric assessment around **Mind** (memory and mood), **Mobility** (falls, balance, walking), **Medications** (high-risk drugs, polypharmacy, deprescribing), **Multicomplexity** (comorbidities, social support, access, geriatric review of systems), and **What Matters Most** (patient values and care priorities).
+- **Timing, staging, and collateral history:** Perform baseline assessments when patients are **clinically stable** (acute illness or hospitalization causes delirium or transient ADL loss that distorts baseline), and plan completion **across a series of visits**. If a cognitively impaired patient arrives alone, arrange a close follow-up with a care partner, invite them via **speakerphone** during the visit, or call afterward.
+- **Age-friendly communication (Ham's Box 7.1):** Ask how the patient prefers to be addressed; focus attention first on the patient rather than the care partner; speak in a normal tone (do not shout unless asked); offer a **hearing amplifier** when needed and remind the patient to wear glasses; avoid age-cutoff phrasing such as *"still"* (e.g., *"Are you still driving?"*); and use neutral terms like **"older adults"** instead of "elderly."
+- **Geriatric physical examination nuances:** Check **orthostatic vitals** sitting or supine, then at **1 and 3 minutes** after standing (orthostatic hypotension: **SBP drop >20 mm Hg** or **DBP drop >10 mm Hg**, increasingly prevalent with altered baroreceptor sensitivity). Dry bibasilar crackles, atrial/ventricular ectopy, benign systolic murmurs (e.g., aortic sclerosis), and an **S4** are common in older adults without necessarily indicating disease, whereas an **S3** is often pathologic (suggesting heart failure). Inspect skin over pressure sites (**sacrum, heels**) for early ulceration, tears, malignancy, and bruising (falls vs mistreatment); test hip, shoulder, and hand ROM, rapid alternating movements and finger tapping (bradykinesia), and cranial nerves (facial droop, tongue deviation).
+
+**Important physical examination findings in older adults**
+
+| Body system | Key findings to assess |
+| --- | --- |
+| **Eyes** | Cataracts; decreased visual acuity |
+| **Ears** | Decreased hearing; excess cerumen blocking ear canals |
+| **Mouth** | Poor dentition; dry mucous membranes |
+| **Neck** | Elevated jugular venous pressure; carotid bruits; limited cervical spine range of motion |
+| **Chest** | Kyphosis or scoliosis |
+| **Cardiovascular** | Irregular heart rhythm or rate; systolic murmurs and S4 (common) |
+| **Abdomen** | Palpable aorta; abdominal bruit; colonic fullness (fecal impaction) |
+| **Genitourinary** | Male: prostatic enlargement or nodules; Female: cystocele, rectocele |
+| **Musculoskeletal** | Gait abnormalities; strength asymmetry |
+| **Neurologic** | Apraxia; loss of coordination or balance; tremor; bradykinesia |
+
+- **Diagnostic testing:** No standard laboratory panel or imaging study is mandatory during a geriatric assessment; weigh false positives, incidental findings, and cost against whether results will change management.
+
+<p class="section-sources">Sources: Ham's 8e, pp. 53–55, 58–60</p>
+
+### Vision and hearing
+
+- **Screening nuances and clinic tools:** A **Rosenbaum near card** (like a Snellen chart, using corrective lenses) flags visual impairment at worse than **20/40**. Always verify that **cerumen** is not occluding the ear canal before hearing screening. Hearing impairment most commonly arises **over age 75**, is typically **bilateral and high-frequency**, and keeping a **pocket talker or auditory amplifier** available improves clinic communication.
+
+<p class="section-sources">Sources: Ham's 8e, pp. 58–59</p>
+
+### Malnutrition and weight loss
+
+**Where Hazzard and Ham's differ**
+
+| Topic | Hazzard | Ham's |
+| --- | --- | --- |
+| **Outpatient weight-loss trigger** | **>4%** loss over **1 year** | Unintentional weight loss **>5% in 6 months** (or low BMI) triggers a nutritional assessment |
+
+- **Nutrition screens and bedside clues:** Structured tools include the **Mini-Nutritional Assessment (MNA)** and **Simplified Nutritional Appetite Questionnaire (SNAQ)**. Ask about chewing or swallowing trouble (ill-fitting dentures, dry mouth, dysphagia) and who shops and cooks (which also clues cognitive change), inspect for **temporal wasting**, clothing fit, and poor dentition, and check use of community meal-delivery programs.
+
+<p class="section-sources">Sources: Ham's 8e, pp. 54, 58–59</p>
+
+### Urinary incontinence
+
+- **Focused exam and symptom tools:** For urinary incontinence, observe the urethral meatus during a **cough stress test** and check for **cystocele**; in men with LUTS, the **International Prostate Symptom Score (IPSS)** helps evaluate prostatic obstruction (noting a high false-positive rate) alongside rectal exam for prostate enlargement. For bowel incontinence, perform a **rectal exam** (sphincter tone, impaction, perirectal hygiene) and **abdominal palpation** (colonic fullness suggesting impaction/soiling).
+
+<p class="section-sources">Sources: Ham's 8e, pp. 58–59</p>
+
+### Falls, balance and gait
+
+- **TUG prognosis and assistive-device fit:** Beyond predicting falls, poor **Timed Up and Go (TUG)** performance associates with **long-term care use and mortality**. Check proper fit of every cane or walker: with the patient standing and arms fully extended, the top of the device should align with the **bend of the wrist**.
+
+<p class="section-sources">Sources: Ham's 8e, pp. 56, 59</p>
+
+### Medicines and polypharmacy
+
+- **Polypharmacy definition and practical interview probes:** Ham's defines **polypharmacy** as regular use of **≥5 medications**. Ask the patient the indication for each drug, how they organize doses (pillbox, presorted pack, bottles), and specifically ask about over-the-counter products with **"PM"** in the name (often containing sedating anticholinergics). Normalize occasional missed doses (*"many people forget or skip a few times a week"*) to reveal adherence or financial barriers, or screen routinely with one question: **"Is the cost of any of your medications a burden for you?"** Always give the patient an **updated medication list** before leaving, or book a dedicated medication/pharmacist visit for lengthy regimens.
+
+<p class="section-sources">Sources: Ham's 8e, pp. 56–57</p>
+
+### Cognition and delirium
+
+- **Targeted history:** Ask specifically whether the patient has ever experienced **delirium during prior illnesses or hospitalizations**, and ask the patient's permission before inviting a companion to share memory concerns. Interpret normative cognitive-screen cutoffs alongside clinical history rather than diagnosing from scores alone.
+
+<p class="section-sources">Sources: Ham's 8e, p. 55</p>
+
+### Function
+
+- **Disability patterns and validated tools:** **Bathing** has the highest prevalence of ADL disability (the commonest reason for home bath aides). **Difficulty with IADLs can precede decline on cognitive screening tests** and should prompt fuller cognitive testing; because self-report tends to overestimate ability, confirm with care partners when cognition is impaired. Named tools include the **Katz Index** (ADLs), **Lawton scale** (IADLs), and **Functional Activities Questionnaire (FAQ)**.
+
+**Activities and instrumental activities of daily living**
+
+| Basic ADLs | Instrumental ADLs |
+| --- | --- |
+| Bathing | Managing finances |
+| Dressing | Driving |
+| Toileting / continence | Shopping |
+| Transferring | Preparing meals |
+| Feeding | Medication management |
+| Grooming | Technology use (texting or internet) |
+| — | Housekeeping / laundry |
+
+<p class="section-sources">Sources: Ham's 8e, p. 54</p>
+
+### Frailty
+
+- **Primary-care frailty screening:** The **FRAIL scale** provides a brief primary-care screen that predicts mortality, whereas the Fried Frailty Phenotype and Rockwood Clinical Frailty Scale may be harder to complete in routine primary care due to length.
+
+<p class="section-sources">Sources: Ham's 8e, pp. 54–55</p>
+
+### Social support, finances, environment and spirituality
+
+- **Care-partner burnout and structural vulnerability:** Care partners carry a high prevalence of depression and anxiety; formally assess rising burnout with the **Zarit Burden Interview**, which may signal the need to step up care (additional family/friends, paid in-home aides, or a care facility). The **Structural Vulnerability Checklist** offers a concise screen for social drivers of health and disparities.
+- **Home safety, substance use, sexual health, and driving:** Ask specifically about **firearms in the home and safe storage** along with stairs and neighborhood safety. Because **volume of distribution for alcohol declines with age**, quantify regular alcohol and substance use (fall risk, cognitive slowing, and withdrawal delirium). Include a brief **sexual history** (and trauma history when relevant), and discuss graded **driving modifications** (daytime or local driving) or occupational-therapy driving assessment when cognition or physical function declines.
+
+<p class="section-sources">Sources: Ham's 8e, pp. 57–58</p>
+
+### Goals of care and advance directives
+
+- **Structured "What Matters Most" tools:** Structured frameworks include **Patient Priorities Care (PPC)** and the **Institute for Healthcare Improvement (IHI) "What Matters" toolkit**; when not implemented formally, asking *"What matters to you?"* or *"What brings you joy?"* provides a practical starting point alongside reviewing healthcare proxy and living-will documents.
+
+<p class="section-sources">Sources: Ham's 8e, p. 58</p>
+
+### Assessment in the office and by telehealth
+
+- **Previsit preparation and visit wrap-up:** Ask patients to bring **medications in original containers** (including OTCs and supplements), **assistive devices, glasses, dentures, and hearing aids**, and compile a list of involved specialists during previsit chart review. Plan wheelchair accessibility, close parking, and rooms large enough for care partners. Conclude with **written or electronic recommendations**, clinic contact details, and a clear follow-up plan for items deferred to subsequent visits.
+- **Telemedicine:** Geriatric assessments can also be performed via **telemedicine**, improving access and convenience for patients and care partners when practical accommodations are made.
+
+<p class="section-sources">Sources: Ham's 8e, pp. 54–55, 59–60</p>
+
 </div>

@@ -499,30 +499,38 @@ Past-exam questions linked to this chapter (2): [December 2021 Q39](?chapter=ban
 
 <h2 id="hams-8e">From Ham's Primary Care Geriatrics 8e</h2>
 <div class="hams-notes" data-non-hazzard="1">
+
 <p class="hams-notes-intro" data-grouped-units="" data-reader-metadata="hams-label">Notes, tables and figures from Ham's Primary Care Geriatrics, 8th edition (2027): what it adds to this chapter (newer guidance, doses, tools, cut-offs and visual references). Where the two books disagree, the exam follows Hazzard.</p>
-<h3 id="hams-ch45">Ham's chapter 45: Geriatric Gastroenterology: A Case-Based Approach</h3>
-<p data-grouped-units="" data-reader-metadata="hams-label"><strong>Drug-induced liver injury · p. 479</strong></p>
-<ul>
-<li>Studies indicate that DILI accounts for approximately 10%–20% of acute liver injury cases in the general population, and its incidence may be higher in older adults due to altered drug metabolism and comorbidities.</li>
-<li>Documenting the onset of symptoms relative to drug use is crucial for diagnosing DILI.DILI does not always have to immediately follow the use of an offending agent; there can be as much as a six-month lag between the offending agent and detection of liver injury. Furthermore, DILI is not always dose-dependent, and even one dose can cause a DILI.</li>
-<li>This case emphasizes that no antibiotic, even for a short course, is completely benign, and adverse effects should be considered even after a significant delay.</li>
-</ul>
-<p data-grouped-units="" data-reader-metadata="hams-label"><strong>MASLD · p. 480</strong></p>
-<ul>
-<li>MASLD affects about 25%–30% of the general population globally, with even higher rates in individuals aged 65 years and older.</li>
-<li>MASH is a more severe form of MASLD characterized by inflammation and fibrosis, and occurs in about 20%–30% of MASLD patients.</li>
-<li>Serum fibrosis markers like FIB-4, AST-to-Platelet Ratio Index (APRI), or enhanced liver fibrosis (ELF) scores can provide information on fibrosis severity.</li>
-<li>Ultrasound is the first-line imaging modality for detecting hepatic steatosis. Transient elastography provides a high-quality noninvasive estimate of liver stiffness and fibrosis severity.</li>
-<li>Even 5% weight loss focused on a decrease in visceral adiposity can reverse liver stress significantly.</li>
-<li>Therefore, in the modern era, pharmacologic options, such as glucagon-like peptide-1 (GLP-1) receptor agonists or pioglitazone, should be considered for patients with type 2 diabetes and evidence of liver inflammation.</li>
-<li>Monitoring of MASH should also involve assessment for progression, especially in older adults, where fibrosis progression may be accelerated, but monthly checks of LFTs are not necessary. For patients with advanced fibrosis, metabolic therapies like resmetirom may be used with increased frequency, but referral to a hepatologist would be advised for consideration.</li>
-</ul>
-<p data-grouped-units="" data-reader-metadata="hams-label"><strong>Obstructive jaundice · p. 481</strong></p>
-<ul>
-<li>In this age group, malignancies such as cholangiocarcinoma and pancreatic cancer account for the majority of cases of obstructive jaundice.</li>
-<li>Gallstones are also a frequent cause, with studies indicating that up to 10%–15% of older adults with symptomatic gallstone disease may develop obstructive jaundice.</li>
-<li>Weight loss and anorexia may point toward malignancy, while intermittent jaundice is more characteristic of gallstones. Primary biliary cirrhosis is an autoimmune etiology that should be considered in an older woman with cholestasis; however, it often presents with fatigue and pruritus, and not obstructive jaundice.</li>
-<li>On physical examination, findings such as icterus, hepatomegaly, or a palpable gallbladder (Courvoisier’s sign) may suggest malignancy.</li>
-<li>In the case of suspected malignancy, tumor markers such as CA 19-9 (for pancreatic cancer) may be assessed.</li>
-</ul>
+
+### Fatty liver disease
+
+**Where Hazzard and Ham's differ**
+
+| Topic | Hazzard | Ham's |
+| --- | --- | --- |
+| **Weight-loss target** | **>10%** weight loss improves insulin sensitivity, normalizes liver tests, and may reverse fibrosis | Even **5%** weight loss targeting visceral adiposity can significantly reverse liver stress |
+| **Pharmacotherapy for steatohepatitis** | Focuses on lifestyle weight loss and bariatric surgery in selected patients | Recommends considering **GLP-1 receptor agonists** or **pioglitazone** in type 2 diabetes with liver inflammation, and hepatology referral for **resmetirom** in advanced fibrosis |
+
+- **Global burden and progression:** Metabolic dysfunction-associated steatotic liver disease (**MASLD**) affects **25%–30%** of the global general population, with even higher rates at age **≥65**. Steatohepatitis (**MASH**), marked by inflammation and fibrosis, develops in **20%–30%** of patients with MASLD.
+- **Noninvasive fibrosis markers and imaging:** Alongside FIB-4, Ham's highlights the **AST-to-Platelet Ratio Index (APRI)** and **enhanced liver fibrosis (ELF)** score to gauge fibrosis severity, plus CBC and coagulation studies to screen for portal hypertension and synthetic dysfunction. Abdominal ultrasound is first-line for detecting steatosis, **transient elastography** estimates stiffness and fibrosis, and **magnetic resonance elastography (MRE)** or CT-based fat quantification adds precision when needed (liver biopsy remains the gold standard for confirming MASH).
+- **Monitoring and statin continuity:** Older adults warrant monitoring for accelerated fibrosis progression, but **monthly LFT checks are unnecessary**. In patients with metabolic syndrome and mild MASLD transaminase elevation, prioritize medical weight-loss evaluation rather than discontinuing stable statin therapy.
+
+<p class="section-sources">Sources: Ham's 8e, p. 480</p>
+
+### Drug-induced liver injury
+
+- **Burden in acute liver injury:** Studies indicate that DILI accounts for **10%–20%** of acute liver injury cases in the general population, with potentially higher incidence in older adults owing to polypharmacy, comorbidities, and altered metabolism.
+- **Delayed latency and dose independence:** Liver injury need not appear immediately after exposure—up to a **6-month lag** can separate an offending drug from DILI detection (for example, cholestatic injury presenting **2–3 months** after a short 5-day course of amoxicillin–clavulanate). DILI is also not always dose-dependent; even a **single dose** or brief antibiotic course can trigger toxicity.
+- **Evaluation and severe-case management:** Order liver ultrasound first-line to assess for hepatomegaly, posthepatic thrombosis, or ascites, along with coagulation studies and electrolytes to gauge severity. Stable delayed cholestatic DILI (such as post-amoxicillin–clavulanate jaundice) warrants close LFT monitoring and exclusion serologies rather than immediate biopsy; **corticosteroids** may be considered in severe DILI with marked inflammation alongside discontinuing the culprit and supportive care.
+
+<p class="section-sources">Sources: Ham's 8e, p. 479</p>
+
+### Biliary disease
+
+- **Malignant versus stone obstruction:** In older adults, pancreaticobiliary malignancies (pancreatic head carcinoma, cholangiocarcinoma) cause the **majority** of obstructive jaundice cases, whereas studies indicate up to **10%–15%** of older adults with symptomatic gallstone disease may develop obstructive jaundice.
+- **Bedside clues:** Weight loss and anorexia point toward malignancy, whereas **intermittent jaundice** and biliary colic favor choledocholithiasis. Primary biliary cholangitis (referred to as primary biliary cirrhosis in Ham's) is an autoimmune cholestatic etiology to consider in older women, though it typically presents with fatigue and pruritus rather than obstructive jaundice. On examination, icterus with hepatomegaly or a palpable gallbladder (**Courvoisier sign**) suggests malignant obstruction.
+- **Markers and biliary decompression:** When malignancy is suspected, check **CA 19-9** (for pancreatic cancer) and coagulation studies to assess synthetic function. Beyond ERCP stone extraction for choledocholithiasis, benign biliary strictures can be treated with **endoscopic dilation**, and malignant obstruction with **ERCP stent placement** prior to stage-appropriate resection or chemotherapy.
+
+<p class="section-sources">Sources: Ham's 8e, pp. 480–481</p>
+
 </div>

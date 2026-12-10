@@ -575,72 +575,116 @@ Classic: <strong>>38.3°C for ≥3 weeks</strong> (undiagnosed after 1 week); Ha
 
 <h2 id="hams-8e">From Ham's Primary Care Geriatrics 8e</h2>
 <div class="hams-notes" data-non-hazzard="1">
+
 <p class="hams-notes-intro" data-grouped-units="" data-reader-metadata="hams-label">Notes, tables and figures from Ham's Primary Care Geriatrics, 8th edition (2027): what it adds to this chapter (newer guidance, doses, tools, cut-offs and visual references). Where the two books disagree, the exam follows Hazzard.</p>
-<h3 id="hams-ch49">Ham's chapter 49: Infectious Diseases</h3>
-<p data-grouped-units="" data-reader-metadata="hams-label"><strong>Tables and figures</strong></p>
-<figure><img src="hams8e_ch49_table-49-1_74f6d0bc.webp" alt="Table 49.1"><figcaption>Table 49.1 (Ham's p. 539)</figcaption></figure>
-<figure><img src="hams8e_ch49_table-49-5_17890e8f.webp" alt="Table 49.5"><figcaption>Table 49.5 (Ham's p. 551)</figcaption></figure>
-<p data-grouped-units="" data-reader-metadata="hams-label"><strong>Recognising infection in an older adult · pp. 537–538</strong></p>
-<ul>
-<li>In one study, 48% of infected older adults were afebrile and 58% did not demonstrate significant leukocytosis.</li>
-<li>Consequently, older adults are more likely to die from their infections; their mortality is twofold to twentyfold higher than in young adults.</li>
-<li>Fever A temperature of 101°F or higher is a highly specific indication of infection, but many older adults will not achieve this definition for fever.</li>
-<li>It has been shown that a fever threshold of 100°F or higher detects 70% of infections in nursing home residents with a specificity of 90%.</li>
-<li>Other definitions of fever in older adults include a 2.4°F increase over baseline temperature or higher than 99°F orally or 99.5°F rectally.</li>
-<li>Changes in Functional Status An acute change in the ability to perform basic activities of daily living (ADLs) might be predictive of infection 77% of the time in nursing home residents.</li>
-<li>The presence of leukocytosis, neutrophilia, and a left shift may be useful if present when evaluating the older adult patient with suspected infection (neutrophilia is present with &gt;14,000 leukocytes/mm ; left shift is present with &gt;6% bands or ≥1500 bands/mm ).</li>
-</ul>
-<p data-grouped-units="" data-reader-metadata="hams-label"><strong>Starting, choosing and not starting antibiotics · pp. 538–539</strong></p>
-<ul>
-<li>Cystocele, cerebrovascular accident, and diabetic neuropathy may impair suprapubic pain, gross hematuria, CVA tenderness, urinary incontinence Fever or new or increasing redness, tenderness, warmth, or swelling at the affected site c Fever and one of the following: new-onset delirium or rigors COPDChronicobstructivepulmonarydisease;CVAcostovertebralangle. aFeverisdefinedasasingletemperatureof&gt;°F(&gt;37.9◦C)or&gt;2.4°F(&gt;1.5◦C)unlessotherwisestated. bDeliriumisdefinedbytheDiagnosticandStatisticalManualofMentalDisordersfourthedition. cDoesnotincludenonbacterialinfections(herpes),deeptissue,orboneinfection;noninfectiouscauses,suchasburns,thromboembolicdisease,andgout,canbemistakenforskin/softtissue infection.</li>
-<li>In general, treatment of asymptomatic colonization with these bacteria will not permanently eradicate the organism, prevent infections, or improve patient outcomes.</li>
-<li>Oral therapy can be considered for some severe infections if the medication is 100% bioavailable, the patient is clinically stable, and he or she has a functional GI tract.</li>
-</ul>
-<p data-grouped-units="" data-reader-metadata="hams-label"><strong>Skin and soft tissue · pp. 546–549</strong></p>
-<ul>
-<li>SSTIs are the third most common infection seen in older adults.</li>
-<li>It has been estimated that ~20% of nursing home residents will develop a pressure ulcer within 2 years of their stay, and 6% will develop a secondary wound infection.</li>
-<li>Unfortunately, MRSA is no longer confined to hospitals and now accounts for &gt;50% of primary bacterial SSTIs seen in the community, and decisions regarding empiric treatment of less severe infections with oral agents are no longer simple.</li>
-<li>In that instance, a β-lactam antibiotic is recommended for cellulitis alone, and clindamycin or trimethoprim-sulfamethoxazole when abscesses or drainage are present.</li>
-<li>Still others note that the choice of antibiotic has little impact on CA-MRSA and surgical incision and drainage are most important.</li>
-<li>Increasing pain and worsening symptoms out of proportion with findings on skin examination must prompt urgent evaluation for deeper soft tissue infection.</li>
-<li>The diagnosis is frequently made when pruritus and more typical rash are seen in family members, visitors, or healthcare workers.</li>
-<li>The cream should be applied from the neck to toes and left in place for up to 12 hours, and nails should be trimmed.</li>
-<li>Oral ivermectin should be considered for patients with crusted scabies.</li>
-<li>Per the International Working Group on the Diabetic Foot (IWGDF) and IDSA Classification, antibiotics should not be given if there are no systemic or localized signs of diabetic foot infection on examination.</li>
-<li>For mild infection, at least two signs or symptoms of the following must be present: including swelling or induration, 0.5 to ≤2 cm of erythema, increasing localized pain or tenderness, increasing localized warmth, or purulent drainage without alternative explanation such as gout, fracture/trauma, thrombosis, venous stasis, or acute Charcot neuropathy.</li>
-<li>Moderate infection is defined by the classification presence of erythema ≥2 cm and/or involvement of structures deeper than skin and subcutaneous tissue.</li>
-<li>Severe infection includes the presence of fever and hemodynamic instability or osteomyelitis.</li>
-<li>If the wound is large, improving on therapy, or the patient has arterial disease, then treatment can be continued for up to 3–4 weeks.</li>
-<li>In the pressure ulcer, confirmation of osteomyelitis by histopathology on bone biopsy is the gold standard, but sampling error is an issue.</li>
-<li>The most sensitive and specific imaging study for the diagnosis of osteomyelitis is magnetic resonance imaging (MRI).</li>
-<li>In the patient with a pressure ulcer, radiography and radionuclide scintigraphy are not helpful because they cannot differentiate osteomyelitis from pressurerelated heterotopic bone formation.</li>
-<li>In contrast, CT is relatively insensitive to detect osteomyelitis; its use should be limited to evaluation of the soft tissues.</li>
-<li>Superficial swab culture of the exposed surface of the wound does not reflect the cause of infection.</li>
-</ul>
-<p data-grouped-units="" data-reader-metadata="hams-label"><strong>Clostridioides difficile and other gut infections · pp. 549–551</strong></p>
-<ul>
-<li>More than one-third of nursing home residents will acquire C. difficile within 2 weeks of receiving antibiotic therapy, illustrating how pathogens that cause diarrhea easily spread in closed environments of group homes and chronic healthcare facilities.</li>
-<li>Clinically significant diarrhea is typically defined as more than three watery, loose, or unformed stools per day for 48 hours or more.</li>
-<li>A negative NAAT excludes the possibility that C. difficile is the cause of diarrhea.</li>
-<li>It is important to recognize that the antigen test is only 70%–80% sensitive to detect toxin, and some strains might be falsely negative, so the patient should be followed carefully to see if diarrhea persists and if a trial of treatment is warranted.</li>
-<li>Repeat use of the NAAT and antigen tests for ‘test-of-cure’ should not be done as the asymptomatic carrier state persists despite treatment.</li>
-<li>ModifiedfromJohnsonS,LavergneV,SkinnerAM,Gonzales-LunaAJ,GareyKW,KellyCP,WilcoxMH.ClinicalpracticeguidelinebytheInfectiousDiseasesSocietyofAmerica(IDSA)andSociety forHealthcareEpidemiologyofAmerica(SHEA):focusedupdateguidelinesonmanagementofClostridioidesdifficileinfectioninadults. ClinInfectDis.2021;73:755757. catheter-related, genitourinary, and GI tract infections.</li>
-<li>For Shiga toxin–producing strains of E. coli, antibiotic treatment is not recommended because of increased risk of development of hemolytic uremic syndrome.</li>
-<li>Avoid administering antimotility agents with bloody diarrhea and proven infection with Shiga toxin–producing E. coli.</li>
-<li>However, metastatic seeding to extraintestinal sites, such as vascular and musculoskeletal systems, has been re-ported following gastroenteritis with Salmonella spp. in older adults; many experts recommend treatment for this age group.</li>
-<li>Older adults with shigellosis are at greater risk of bacteremia and death.</li>
-</ul>
-<p data-grouped-units="" data-reader-metadata="hams-label"><strong>Bloodstream infection and endocarditis · pp. 551–552</strong></p>
-<ul>
-<li>There are some BSIs without an obvious source (primary BSI) that are found predominantly in older adults; these include Listeria monocytogenes, miliary TB, and extraintestinal nontyphoidal salmonellosis.</li>
-<li>The poorest survival is found among older adult patients with pneumonia complicated by BSI.</li>
-<li>Older adults are almost fivefold more likely to acquire IE than younger patients.</li>
-<li>Common bacterial causes of IE in adults age ≥65 years include MRSA (36%), S. aureus (28%), enterococci (17%), coagulase-negative staphylococci (14%), viridans streptococci (14%), and Streptococcus bovis (8%).</li>
-<li>IE caused by enterococci and S. bovis are seen in the older adult population related to increased genitourinary and GI disorders, including neoplasms.</li>
-<li>Older adults are twice as likely to die from their infection as younger persons, with an overall infection-related mortality rate of 25%.</li>
-<li>Infection infrequently complicates the placement of 1%–2% of hip and knee arthroplasties caused by inoculation of the implantation site at the time of surgery or hematogenous seeding.</li>
-<li>In older adults, &gt;60% of prosthetic hip infections are caused by staphylococci.</li>
-<li>It is estimated that 8% of older adults die because of this infection.</li>
-</ul>
+
+### Predisposition to infection, immunosenescence, and nutrition
+
+- **Infection epidemiology and mortality:** Urinary tract infection (UTI), lower respiratory tract infection (LRTI), and skin and soft tissue infection (SSTI) are the top three infectious syndromes across community, nursing-home, and hospital settings; bloodstream infections predominate in hospitals, whereas GI infections are more diverse in the community and long-term care. Infections are typically classified as facility-acquired after **≥72 hours** in a nursing home or hospital (and healthcare-associated infections can also arise from outpatient dialysis or home infusion). Overall infection mortality in older adults is **2- to 20-fold higher** than in younger adults.
+- **Malignancy and humoral immunity:** Beyond age-related T-cell and innate declines, the higher prevalence of neoplasms in older adults depresses antibody production and function needed to opsonize encapsulated bacteria.
+
+<p class="section-sources">Sources: Ham's 8e, pp. 536–537</p>
+
+### Clinical presentation and diagnostic evaluation
+
+**Where Hazzard and Ham's differ**
+
+| Topic | Hazzard | Ham's |
+| --- | --- | --- |
+| **Afebrile infection rate and fever cutoffs** | Conventional fever (≥38 °C) is absent in **up to one-third** of older adults with serious infection | In one study, **48%** of infected older adults were afebrile and **58%** lacked significant leukocytosis; a threshold of **≥37.8 °C (100 °F)** detects **70%** of nursing-home infections with **90%** specificity (versus **≥38.3 °C / 101 °F**, which is specific but often missed; alternatives: **+2.4 °F** over baseline, **>99 °F** oral, or **>99.5 °F** rectal) |
+
+- **Functional, cognitive, and medication confounders:** An acute decline in basic ADLs may predict infection **77%** of the time in nursing-home residents. Because vague "confusion" cannot separate acute delirium from baseline dementia, use the **Confusion Assessment Method (CAM)** (>94% sensitivity, 90%–100% specificity). Dehydration clues (reduced oral intake, dry mucosa, furrowed tongue) may accompany occult infection, while anti-inflammatory drugs (aspirin, acetaminophen, NSAIDs, steroids, cytokine inhibitors, antineoplastics) can mask fever and laboratory signs.
+- **CBC thresholds:** When present, **neutrophilia (>14,000 WBC/mm³)** and a **left shift (>6% bands or ≥1,500 bands/mm³)** strongly support bacterial infection.
+- **Urinalysis and asymptomatic bacteriuria (ASB):** About **30%** of asymptomatic older adults have persistent pyuria (≥10 WBC/LPF), and odiferous or cloudy urine does not indicate UTI—yet **absence of pyuria is 99% predictive against bacteriuria/UTI**. In a multicenter cohort of ~12,000 hospitalized adults with bacteriuria and altered mental status lacking physical signs of infection, urinary-source bacteremia occurred in **0.7%** (and remained ≤2% even with hemodynamic instability or leukocytosis). Only **10%** of isolated fevers in nursing homes stem from a urinary source, whereas **50%** of febrile catheterized patients have secondary bacteremia with the same urinary organism.
+- **Pneumonia bedside clues:** Only **56%** of nursing-home residents with pneumonia show the triad of cough, dyspnea, and fever, and **45%** lack rales. **Tachypnea (≥25 breaths/min)** with tachycardia appears in **66%** and, combined with **SpO₂ <90%**, predicts impending respiratory failure; chest radiographs confirm LRTI in **>90%** of nursing-home residents despite technical limits.
+
+<p class="section-sources">Sources: Ham's 8e, pp. 537–540, 543</p>
+
+### Antimicrobial pharmacology, dosing, adherence, and stewardship
+
+- **Oral therapy in severe infection:** Oral antibiotics may be considered for selected severe infections only if the agent is **100% bioavailable**, the patient is **clinically stable**, and the **GI tract is functional**.
+- **Asymptomatic MDRO colonization and *Candida auris*:** Treating asymptomatic colonization with MRSA, VRE, or ESBL-producing gram-negative bacilli neither permanently eradicates carriage nor improves outcomes. Antifungal-resistant ***Candida auris*** has emerged in hospitals and nursing homes.
+- **LTC stewardship and catheter-culture rules:** Applying Loeb minimum criteria (below) in nursing homes reduced antibiotic prescribing with similar clinical outcomes. When empiric antibiotics are trialed for uncertain UTI in long-term care, **stop at 72 hours** if cultures are negative, the patient fails to improve, or an alternative diagnosis emerges. Always **change or remove a chronic urinary catheter before collecting a urine culture**, and avoid enhanced meatal care, routine catheter changes, antimicrobial irrigation, and routine prophylaxis.
+
+**Minimum criteria for initiating antibiotics in long-term care residents (Loeb criteria)**
+
+| Suspected syndrome | Clinical category | Minimum criteria |
+| --- | --- | --- |
+| **Urinary tract infection** | Fever, no catheter | At least one of: new or worsening urgency, frequency, suprapubic pain, gross hematuria, CVA tenderness, or urinary incontinence |
+| **Urinary tract infection** | Fever, chronic indwelling catheter | New CVA tenderness *and* rigors without other cause, *or* new-onset delirium |
+| **Respiratory tract infection** | High fever (>38.9 °C / >102 °F) | Respiratory rate >25 breaths/min *or* productive cough |
+| **Respiratory tract infection** | Fever ≤38.9 °C (≤102 °F) | Cough *plus* at least one of: tachycardia >100 beats/min, delirium, rigors, or respiratory rate >25 breaths/min |
+| **Respiratory tract infection** | Afebrile with COPD | New or increased cough *and* purulent sputum production |
+| **Respiratory tract infection** | Afebrile without COPD | New cough with purulent sputum *plus* respiratory rate >25 breaths/min *or* delirium |
+| **Skin / soft tissue infection** | Intact skin, devices, or ulcers | Fever, *or* new or increasing redness, tenderness, warmth, or swelling at the site (excludes viral, deep tissue, or bone infection and mimics like burns, VTE, or gout) |
+| **Fever / focus unknown** | Any resident | Fever *and* either new-onset delirium *or* rigors |
+
+*Fever in the Loeb criteria is a single temperature >37.9 °C (>100 °F) or >1.5 °C (>2.4 °F) above baseline unless otherwise stated.*
+
+<p class="section-sources">Sources: Ham's 8e, pp. 538–542</p>
+
+### Major infections and empiric antimicrobial regimens
+
+**Where Hazzard and Ham's differ**
+
+| Topic | Hazzard | Ham's |
+| --- | --- | --- |
+| **Nitrofurantoin renal cutoff** | Current practice avoids nitrofurantoin below **CrCl 30 mL/min** | Contraindicated below **CrCl 40 mL/min** |
+| **Outpatient CAP without comorbidities** | Lists macrolide + β-lactam (or respiratory fluoroquinolone) | Drops the **HCAP** category (same comorbidity-driven approach in nursing homes and outpatients); healthy outpatients without comorbidities can receive monotherapy with **amoxicillin, doxycycline, or a macrolide** (if local macrolide resistance <20%) |
+
+- **Bloodstream infections (BSI) and endocarditis:**
+  - **Primary BSIs** (without an obvious focus) seen predominantly in older adults include ***Listeria monocytogenes***, **miliary TB**, and **extraintestinal nontyphoidal salmonellosis** (associated with vascular disease, gallstones, malignancy, and cirrhosis). Survival is best for catheter, GU, and GI sources and **poorest for pneumonia complicated by BSI**.
+  - Older adults are nearly **5-fold** more likely to acquire **infective endocarditis** (mostly on degenerative valves) and **twice as likely to die** (**25%** overall mortality). In adults ≥65 years, leading pathogens are **MRSA (36%)**, ***S. aureus* (28%)**, **enterococci (17%)**, **coagulase-negative staphylococci (14%)**, **viridans streptococci (14%)**, and ***Streptococcus bovis* (8%)** (enterococci and *S. bovis* reflect GU/GI disease including neoplasms); splenomegaly is present in only **20%**.
+  - **Prosthetic joint infections** complicate **1%–2%** of hip and knee arthroplasties; **>60%** of prosthetic hip infections in older adults are staphylococcal, with an estimated **8%** mortality.
+- **Skin and soft tissue infections (SSTIs) and infected ulcers:**
+  - SSTIs are the third most common infection in older adults; roughly **20%** of nursing-home residents develop a pressure ulcer within 2 years and **6%** develop a secondary wound infection.
+  - Community-associated **MRSA** causes **>50%** of primary bacterial SSTIs in the community. Use a β-lactam for nonpurulent cellulitis, clindamycin or TMP-SMX when abscesses or drainage are present, and prioritize **surgical incision and drainage** for large MRSA abscesses. **Pain and symptoms out of proportion** to skin findings require urgent evaluation for deep soft tissue infection.
+  - **IWGDF/IDSA diabetic foot infection grading:** Withhold antibiotics if no local or systemic signs are present. **Mild** requires ≥2 signs (swelling/induration, erythema 0.5 to ≤2 cm, localized pain/tenderness, warmth, or purulence) without noninfectious mimics (gout, fracture/trauma, thrombosis, venous stasis, acute Charcot)—treat orally for **1–2 weeks** (up to **3–4 weeks** if large, improving, or arterial disease is present); **moderate** adds erythema **≥2 cm** or deeper-than-subcutaneous involvement; **severe** includes fever/hemodynamic instability or osteomyelitis. Empiric *Pseudomonas* coverage is rarely needed.
+  - **Osteomyelitis diagnosis:** **MRI** is the most sensitive and specific imaging modality (PET-CT is an alternative when therapy fails) and guides **bone biopsy** (histopathology/culture gold standard, though subject to sampling error). In pressure ulcers, plain radiographs and radionuclide scintigraphy cannot distinguish osteomyelitis from pressure-related heterotopic bone, and CT is insensitive for bone (limit CT to soft tissues). In diabetic foot ulcers, palpable bone on **probe-to-bone** correlates well with osteomyelitis.
+  - **Atypical scabies in LTC:** Debilitated older adults may lack pruritus and burrows and present with hyperkeratosis (**crusted/Norwegian scabies**), often diagnosed when staff or visitors develop typical pruritic rashes. Prefer **permethrin 5% cream** neck-to-toes for up to **12 hours** with trimmed nails (avoiding lindane CNS toxicity), and consider **oral ivermectin** for crusted scabies.
+- **Intraabdominal emergencies, COVID-19 antivirals, and HIV:**
+  - **Diverticular abscess** complicates **10%–20%** of diverticulitis cases; appendicitis is uncommon in older adults (5%–10% of all cases), yet mortality exceeds **50%** for both appendicitis and diverticular abscess.
+  - For mild-to-moderate **COVID-19**, start **nirmatrelvir/ritonavir** (reduces hospitalization and death; check ritonavir drug interactions) or **molnupiravir** within **5 days** of symptom onset, and stop empiric antibacterials once COVID-19 is confirmed.
+  - **50%** of people living with **HIV** are aged ≥50 years; delayed diagnosis leads to higher progression to AIDS or death (**53% vs 39%** in younger adults). Exclude HIV in older adults with unexplained **wasting syndrome or encephalopathy/dementia**, offer PrEP to high-risk individuals, and consult HIV specialists before medication changes to avoid polypharmacy interactions.
+
+<p class="section-sources">Sources: Ham's 8e, pp. 540–541, 544–549, 551–553</p>
+
+### Gastrointestinal infections and Clostridioides difficile infection
+
+**Where Hazzard and Ham's differ**
+
+| Topic | Hazzard | Ham's |
+| --- | --- | --- |
+| **First-line CDI drug and severe creatinine cutoff** | Lists oral vancomycin 125 mg QID × 10 d or fidaxomicin; severe CDI defined at **Cr ≥1.5 mg/dL** | Explicitly prefers **fidaxomicin** 200 mg BID × 10 d (vancomycin if cost is an issue); defines severe CDI at **Cr >1.5 mg/dL**; lists **bezlotoxumab 10 mg/kg IV × 1** for recurrences |
+
+- **Diarrhea criteria, LTC spread, and lab clues:** Clinically significant diarrhea is **>3 watery, loose, or unformed stools/day for ≥48 hours**, and nearly **20%** of nursing-home deaths are associated with dehydration. **More than one-third** of nursing-home residents acquire *C. difficile* within **2 weeks** of antibiotic therapy (spores spread via hands and devices such as feeding tubes and thermometers). Peripheral **WBC >30,000/mm³** suggests (though is not specific for) CDI.
+- **Two-step CDI testing algorithm:** Test only new-onset loose stools conforming to the container (not laxative-induced). Begin with **NAAT** (a negative NAAT excludes CDI, whereas a positive NAAT cannot distinguish active disease from asymptomatic carriage), followed by a **toxin A/B antigen test**—a positive toxin supports active CDI, while a negative toxin suggests carriage, though antigen sensitivity is only **70%–80%** (monitor clinically if diarrhea persists). Endoscopy is not a substitute (pseudomembranes are frequently absent and right-sided disease may be missed).
+- **Invasive and toxin-mediated bacterial diarrhea:** Treat **shigellosis** in older adults (elevated risk of bacteremia and death), and many experts recommend treating **nontyphoidal *Salmonella*** gastroenteritis in older adults because of **metastatic vascular and musculoskeletal seeding**. Avoid antimotility agents in bloody diarrhea and proven Shiga toxin–producing *E. coli*.
+
+**Recommendations for the treatment of Clostridioides difficile infection (CDI)**
+
+| CDI category | Supportive clinical data | Recommended treatment |
+| --- | --- | --- |
+| **Initial episode, mild or moderate** | WBC <15,000/µL (printed /mL) and Cr <1.5 mg/dL | Fidaxomicin 200 mg BID × 10 days (preferred) or oral vancomycin 125 mg QID × 10 days (if cost is an issue); metronidazole not recommended for older adults |
+| **Severe episode** | WBC ≥15,000/µL (printed /mL) or Cr >1.5 mg/dL | Consider transfer to monitored setting; fidaxomicin 200 mg BID × 10 days (preferred) or oral vancomycin 125 mg QID × 10 days (if cost is an issue) |
+| **Severe episode, complicated** | Hypotension, shock, ileus, or megacolon | Transfer to hospital immediately for ICU care and surgical consultation |
+| **First recurrence** | — | Consider subspecialty consult; preferred: fidaxomicin 200 mg BID × 10 days or 20-day fidaxomicin pulse; alternative: 20-day vancomycin pulse/taper; consider bezlotoxumab 10 mg/kg IV × 1 |
+| **Second recurrence** | — | Subspecialty consult recommended; preferred: fidaxomicin 200 mg BID × 10 days, 20-day fidaxomicin pulse, or 20-day vancomycin pulse/taper; consider fecal microbiota transplantation; alternative: consider bezlotoxumab 10 mg/kg IV × 1 |
+
+<p class="section-sources">Sources: Ham's 8e, pp. 549–551</p>
+
+### Tuberculosis testing and atypical presentation
+
+- **False-negative screening and imaging patterns:** In older adults with active TB, **25% of tuberculin skin tests (TSTs) are negative**, and negative TST or IGRA testing never excludes active disease; radiographic manifestations can include lower-lobe infiltrates, adenopathy, and pleural effusions alongside upper-lobe reactivation.
+- **Latent TB (LTBI) regimens:** Prophylaxis options include weekly isoniazid plus a rifamycin for **3 months**, daily isoniazid plus rifampin for **3 months**, daily rifampin for **4 months**, or daily isoniazid alone for **6–9 months**.
+
+<p class="section-sources">Sources: Ham's 8e, p. 546</p>
+
+### Immunizations, cocooning, and travel medicine
+
+- **Pneumococcal and RSV updates:** Ham's recommends a single dose of **PCV15, PCV20, or PCV21** in older adults regardless of prior older pneumococcal vaccines (giving PPSV23 ≥1 year later if only PCV15 was received), and a single **RSV vaccine** dose for all adults **≥75 years** and those aged **60–74 years** with risk factors for severe RSV (including nursing-home residents).
+- **Recombinant zoster vaccine (RZV) in immunocompromised adults:** Two doses of RZV are recommended for immunocompromised patients, ideally completed prior to starting immunosuppressive therapy.
+
+<p class="section-sources">Sources: Ham's 8e, pp. 546, 548</p>
+
 </div>

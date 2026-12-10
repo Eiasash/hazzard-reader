@@ -413,73 +413,82 @@ Physical activity, a low-meat, vegetable-rich diet, and managing obesity and dia
 
 <h2 id="hams-8e">From Ham's Primary Care Geriatrics 8e</h2>
 <div class="hams-notes" data-non-hazzard="1">
+
 <p class="hams-notes-intro" data-grouped-units="" data-reader-metadata="hams-label">Notes, tables and figures from Ham's Primary Care Geriatrics, 8th edition (2027): what it adds to this chapter (newer guidance, doses, tools, cut-offs and visual references). Where the two books disagree, the exam follows Hazzard.</p>
-<h3 id="hams-ch28">Ham's chapter 28: Genitourinary Disorders in Older Men and Sexual Health in Older Adults</h3>
-<table class="hams-compare-table">
-<thead data-grouped-units="" data-reader-metadata="hams-label"><tr><th>Topic</th><th>Hazzard</th><th>Ham's</th></tr></thead>
-<tbody>
-<tr><td>Antimuscarinics with α-blockers</td><td>Combination trials mostly included PVR &lt; 200 mL; retention risk with monotherapy (p. 567)</td><td>With α-blockers, about <strong>3%</strong> retention risk when PVR <strong>&lt; 250 mL</strong>; monotherapy lacks benefit (Ham's p. 282)</td></tr>
-<tr><td>Simple prostatectomy gland size</td><td>Open surgery cited for &gt; 60 mL (p. 569)</td><td>Simple prostatectomy (open or robot-assisted) is reserved for glands <strong>&gt; 80–150 g</strong> (Ham's p. 284)</td></tr>
-</tbody>
-</table>
-<p data-grouped-units="" data-reader-metadata="hams-label"><strong>Tables and figures</strong></p>
-<figure><img src="hams8e_ch28_figure-28-1_57cf6537.webp" alt="Figure 28.1"><figcaption>Figure 28.1 (Ham's p. 280)</figcaption></figure>
-<figure><img src="hams8e_ch28_table-28-1_b2bf2195.webp" alt="Table 28.1"><figcaption>Table 28.1 (Ham's p. 283)</figcaption></figure>
-<p data-grouped-units="" data-reader-metadata="hams-label"><strong>LUTS epidemiology · p. 279</strong></p>
-<ul>
-<li>LUTS increase in prevalence with age, with up to 62.5% of men over age 40 and 80.7% of those 60 years and older affected.</li>
-<li>More men report storage symptoms (51.3%) than voiding (25.7%) or postvoiding (16.9%) symptoms.</li>
-<li>Community-dwelling older men with LUTS have an increased prevalence of phenotypic frailty, mobility, and activity of daily living (ADL) limitations, life-space restriction, falls with or without fractures, and death.</li>
-<li>The temporal direction of this association and the benefit of interventions for LUTS or frailty is unclear.</li>
-</ul>
-<p data-grouped-units="" data-reader-metadata="hams-label"><strong>OAB drugs in men · p. 282</strong></p>
-<ul>
-<li>Beta-3 Agonist Beta-3 agonists (e.g., mirabegron), when used as monotherapy, appear to have similar efficacy to the antimuscarinic monotherapies with lower rates of bothersome side effects, including dry mouth, constipation, and urinary retention.</li>
-<li>In patients with an inadequate response to monotherapy, solifenacin 5 mg and mirabegron 25 or 50 mg have been shown to provide enhanced efficacy with expected side effects of individual antimuscarinics.</li>
-<li>Onabotulinumtoxin A Patients refractory to treatment with antimuscarinics and beta-3 agonists may be referred to a specialist for intradetrusor onabotulinumtoxin A. (see Chapter 37) Patients determine the level of bother from lower urinary symptoms and guide treatment initiation and selection between medications versus surgery.</li>
-</ul>
-<p data-grouped-units="" data-reader-metadata="hams-label"><strong>BPH drugs · pp. 282–284</strong></p>
-<ul>
-<li>Moreover, it has been shown that IFIS can occur more than 1 year after tamsulosin has been discontinued.</li>
-<li>It is suggested that men with plans for cataract surgery delay initiation of alpha-blockers until surgery is completed.</li>
-<li>The five long-acting alpha-1 selective blockers, terazosin, doxazosin, tamsulosin, alfuzosin, and silodosin, are approved by the US Food and Drug Administration (FDA) for the treatment of symptomatic LUTS caused by BPH and are considered to have equal clinical effectiveness.</li>
-<li>All five of these medications have the convenience of once-daily dosing.</li>
-<li>Side effect profiles are generally similar except that alfuzosin appears less likely to cause ejaculatory dysfunction. 5-Alpha-Reductase Inhibitors The enzyme 5-alpha-reductase is required for the conversion of testosterone to the more active dihydrotestosterone.</li>
-<li>The 5-alpha-reductase inhibitors are most effective in men with larger prostates (&gt;30 g).</li>
-<li>Finasteride has been shown to suppress prostatic vascular endothelial growth factor (VEGF) and reduce or cease recurrent hematuria related to BPH.</li>
-<li>Data are inconclusive as to whether the 5-alpha-reductase inhibitors can be used preoperatively to reduce bleeding associated with BPH surgery.</li>
-<li>Because 5-alpha-reductase inhibitors reduce serum PSA levels by an average of 50%, after 6 months of therapy, men receiving prostate cancer surveillance will need a new baseline serum PSA determination.</li>
-<li>These medications are not to be handled by pregnant women because of the possibility of absorption and subsequent risk to a male fetus.</li>
-<li>Compared to placebo, the daily use of tadalafil improves both erectile function and IPSS scores.</li>
-<li>Although relief of urinary symptoms was reported, no improvement in peak urinary flow rate was demonstrated. When PDE5i were used in combination with alpha-blockers, peak urinary flow rate increased beyond that achieved with alpha-blockers alone.</li>
-<li>However, a 2024 Cochrane review that included 27 randomized controlled studies involving 4656 men found that compared to placebo, Serenoa repens monotherapy does not improve urinary symptoms or maximum urinary flow rate.</li>
-</ul>
-<p data-grouped-units="" data-reader-metadata="hams-label"><strong>BPH surgery · p. 284</strong></p>
-<ul>
-<li>These risks can be reduced by using less invasive robot-assisted techniques for simple prostatectomy.</li>
-<li>Prostatic urethral lift (PUL) places tissueretracting implants into the lateral lobes to open an anterior channel; a protruding medial lobe is a contraindication. PUL does not impact erectile or ejaculatory function and does not limit any future surgical approaches such as TURP.</li>
-<li>The 2021 AUA guideline for surgical approaches to BPH advises that the use of prostatic artery embolization occur within the context of clinical trials.</li>
-</ul>
-<p data-grouped-units="" data-reader-metadata="hams-label"><strong>Prostatitis: classification and diagnosis · pp. 278–285</strong></p>
-<ul>
-<li>The lifetime reported rate of prostatitis approaches 25% in men over 65 years old.</li>
-<li>Acute and chronic bacterial prostatitis are the most easily recognized but the least common (10%) of the prostatitis syndromes.</li>
-<li>An overwhelming majority (90%) of symptomatic patients have chronic prostatitis/chronic pelvic pain syndrome (CP/ CPPS).</li>
-<li>Acute prostatitis lacks the clinical features of pyelonephritis (flank/back pain, nausea, and vomiting).</li>
-<li>Patients with chronic bacterial prostatitis have a more indolent course that may include recurring episodes of bacterial urinary tract infection caused by the same organism, usually Escherichia coli (E. coli), another gram-negative organism, or enterococcus.</li>
-<li>Chronic bacterial prostatitis is the most frequent cause of recurrent urinary tract infections in men.</li>
-<li>The two-glass preprostatic and postprostatic massage urine evaluation test is simpler and considered a reasonable alternative with similar accuracy to the four-glass test for diagnosing prostatitis.</li>
-<li>Prostatic massage and expression of prostatic secretions are contraindicated due to the risk of bacteremia and sepsis.</li>
-</ul>
-<p data-grouped-units="" data-reader-metadata="hams-label"><strong>Prostatitis: treatment · p. 286</strong></p>
-<ul>
-<li>Acute bacterial prostatitis, when presenting as a serious infection, may require parenteral administration of high doses of a bactericidal anti-biotic, which may include a broad-spectrum penicillin, a third-generation cephalosporin, or a fluoroquinolone. An aminoglycoside may be added to the initial therapy.</li>
-<li>If acute bacterial prostatitis occurs posturologic procedure, coverage for multidrug-resistant organisms is considered since the patient has often received preprocedural antibiotics.</li>
-<li>Duration of treatment, typically 2–4 weeks, is based on the timing of systemic symptom relief and normalization of infection parameters.</li>
-<li>A 2-week course of oral fluoroquinolone or trimethoprim-sulfamethoxazole may be pre-scribed after the initial diagnosis of chronic bacterial prostatitis if infection is strongly suspected.</li>
-<li>After reassessment, the antibiotics should be continued only if pretreatment cultures are positive and/or the patient reports desirable effects from the therapy. The recommended total period of treatment is 4–6 weeks.</li>
-<li>The National Institutes of Health chronic prostatitis symptom index (NIH–CPSI) is one of the symptom questionnaires used for the quantification of symptoms in CP/CPPS.</li>
-<li>The UPOINT system classifies patients into six domains: urinary, psychosocial, organ-specific, infection, neurologic/systemic, and tenderness of muscles, and facilitates the selection of a treatment approach.</li>
-<li>Pharmacologic approaches include analgesics, antiinflammatory agents, antibiotics, and alpha-blockers. Nonpharmacologic approaches include physiotherapy, acupuncture, cognitive behavioral therapy, and extracorporeal shockwave therapy.</li>
-</ul>
+
+### Prostate growth, definitions and natural course
+
+- **LUTS prevalence and symptom pattern:** LUTS increase with age, affecting up to **62.5%** of men over age 40 and **80.7%** of men aged ≥60. More men report **storage symptoms (51.3%)** than **voiding (25.7%)** or **postvoiding (16.9%)** symptoms, and urinary urgency may be the most bothersome LUTS in men.
+- **Association with frailty:** Community-dwelling older men with LUTS have higher rates of **phenotypic frailty**, mobility and ADL limitations, life-space restriction, falls (with or without fractures), and death. Although the temporal direction and impact of treating either condition remain unclear, co-occurrence can prompt earlier frailty recognition and guide management choices.
+- **Static vs. dynamic obstruction:** Obstructive symptoms reflect both a **static component** (prostate enlargement encroaching inward on the urethra when the capsule restricts outward expansion—explaining why DRE-estimated outward size correlates poorly with flow) and a **dynamic component** (prostatic and bladder-neck smooth muscle tone, which can impair flow even without gland enlargement).
+
+<p class="section-sources">Sources: Ham's 8e, pp. 278–279, 281</p>
+
+### Symptoms, bother and the initial workup
+
+- **Bother-weighted questionnaires and PVR:** In addition to the IPSS, the **ICIQ-MLUTS** (International Consultation on Incontinence Questionnaire for Male LUTS) weights each symptom against its degree of bother to focus therapy on the most troubling complaints. Portable **bladder-scanner PVR** measurement is comparable in accuracy to catheterization.
+
+<figure><img src="hams8e_ch28_figure-28-1_57cf6537.webp" alt="Figure 28.1"><figcaption>International Prostate Symptom Score (IPSS) questionnaire (Ham's 8e, Fig. 28.1, p. 280)</figcaption></figure>
+
+<p class="section-sources">Sources: Ham's 8e, pp. 279–280</p>
+
+### Watchful waiting and indications for referral
+
+- **Structured self-management (LOE A):** Self-management interventions—combining education and reassurance (including reassurance that LUTS usually occur without cancer), lifestyle modification (limiting fluids **2 hours before bedtime**, eliminating caffeine and alcohol, timing diuretics, and planning medication timing during travel), and **bladder retraining** to reverse prematurely short voiding intervals—are often sufficient alone for mild symptoms and complement medication in moderate-to-severe LUTS.
+
+<p class="section-sources">Sources: Ham's 8e, pp. 281, 283</p>
+
+### Choosing medication by the patient's aim
+
+**Where Hazzard and Ham's differ**
+
+| Topic | Hazzard | Ham's |
+| --- | --- | --- |
+| **Antimuscarinics with α-blockers** | Combination trials mostly enrolled men with PVR **<200 mL**; antimuscarinics carry retention and cognitive risks | Combined with α-blockers, urinary retention risk is low (**~3%**) when PVR is **<250 mL** (LOE A); antimuscarinic monotherapy has not shown clinical benefit for BPH-LUTS |
+| **PDE5 inhibitor + α-blocker on peak flow** | Adding a PDE5 inhibitor adds ~1.7 IPSS points (below clinical threshold) and increases hypotension | Daily tadalafil alone does not improve peak urinary flow, but combining a PDE5 inhibitor with an α-blocker **increased peak flow rate** beyond α-blockers alone |
+
+**Management options for benign prostatic hyperplasia**
+
+| Category | Intervention | Rationale | Clinical comments | LOE |
+| --- | --- | --- | --- | --- |
+| **Self-management** | Education, reassurance, fluid/caffeine/alcohol adjustments, and bladder retraining | Empowers self-management and addresses extraurinary contributors | Often sufficient for mild LUTS; complements therapy in moderate-to-severe LUTS | A |
+| **Pharmacologic** | **α1-Blockers:** terazosin, doxazosin, tamsulosin, silodosin, alfuzosin | Dynamic component: relaxes prostate and bladder-neck smooth muscle to lower outlet resistance | All five once-daily agents have equal clinical effectiveness | A |
+| **Pharmacologic** | **5α-Reductase inhibitors:** finasteride, dutasteride | Static component: lowers tissue dihydrotestosterone to shrink prostate volume | Most effective in large prostates (**>40 g** in table; **>30 g** in text); benefits may take up to 6 months | A |
+| **Pharmacologic** | **Combination:** α-blocker + 5-ARI | Slows clinical BPH progression over several years more than monotherapy | Most effective for large prostates (>40 g); higher adverse-effect rate than monotherapy | A |
+| **Pharmacologic** | **Combination:** α-blocker + antimuscarinic | Inhibits bladder muscarinic receptors to relieve frequency, urgency, and nocturia | Low (~3%) urinary retention risk when PVR **<250 mL** | A |
+| **Pharmacologic** | **PDE5 inhibitors** (tadalafil) | Treats LUTS in men with or without erectile dysfunction | Only approved PDE5i for BPH-LUTS; can be combined with α-blockers | A |
+| **Phytotherapy** | *Serenoa repens*, *Urticae radix*, *Secale cereale*, *Pygeum africanum* | Widely used complementary/alternative preparations | Well tolerated but comparable to placebo | *S. repens*: X; others: C |
+| **Surgery** | TURP, TUIP, open/simple prostatectomy, microwave thermotherapy, or laser | Removes or expands periurethral prostate tissue to relieve obstruction | Broadly equivalent clinical efficacy; indicated for obstruction complications (recurrent UTIs, hematuria, bladder stones, renal insufficiency) | A |
+
+- *LOE grades:* **A** = supported by ≥1 high-quality RCT; **C** = case series or lower-quality cohort/case-control studies; **X** = evidence supports treatment being ineffective or harmful.
+- **OAB therapy in men:** **Beta-3 agonists** (e.g., mirabegron) as monotherapy show similar efficacy to antimuscarinics with lower rates of dry mouth, constipation, and urinary retention. For inadequate monotherapy response, **solifenacin 5 mg + mirabegron 25 or 50 mg** improves efficacy (with expected antimuscarinic side effects). Patients refractory to both classes can be referred for **intradetrusor onabotulinumtoxin A**.
+- **α1-Blocker pearls:** **Alfuzosin** appears less likely to cause **ejaculatory dysfunction** than other α1-blockers. **IFIS** (sudden intraoperative iris prolapse and pupil constriction) can occur **more than 1 year after discontinuing tamsulosin**, so delay starting α-blockers until after planned cataract surgery whenever feasible.
+- **5-ARI pearls:** **Finasteride** suppresses prostatic **VEGF** and reduces or stops **recurrent BPH-related hematuria** (dutasteride likely acts similarly), though preoperative use to reduce BPH surgical bleeding remains inconclusive. **Pregnant women must not handle** 5-ARI medications because of possible absorption and risk to a male fetus.
+- **Phytotherapy evidence:** A **2024 Cochrane review** (27 RCTs, 4,656 men) confirmed ***Serenoa repens*** (saw palmetto) monotherapy does not improve urinary symptoms or maximum urinary flow rate compared with placebo.
+
+<p class="section-sources">Sources: Ham's 8e, pp. 282–284</p>
+
+### Surgical options and their trade-offs
+
+**Where Hazzard and Ham's differ**
+
+| Topic | Hazzard | Ham's |
+| --- | --- | --- |
+| **Simple prostatectomy gland size** | Cited for glands **>60 mL** (current guidelines >80 mL) | Reserved for large (**>80–150 g**) to very large (**>150 g**) prostates; robot-assisted techniques reduce incisional morbidity, stay, and ED risk |
+
+- **Procedure nuances:** Surgeons prefer **bipolar TURP** for larger glands because isotonic irrigation eliminates dilutional hyponatremia (TUR syndrome). **TUIP** (glands ~30 g) lowers retrograde ejaculation risk but has higher secondary-procedure rates. **Prostatic urethral lift (PUL)** retracts the lateral lobes—a **protruding medial lobe is a contraindication**—preserves erectile and ejaculatory function, and does **not** preclude future surgery such as TURP. The 2021 AUA guideline advises limiting **prostatic artery embolization** to clinical trials.
+
+<p class="section-sources">Sources: Ham's 8e, p. 284</p>
+
+### Prostatitis
+
+- **Epidemiology and NIH classification:** Lifetime reported prostatitis approaches **25%** in men over age 65. **Acute and chronic bacterial prostatitis** (NIH Categories I and II; chronic defined as **≥3 months**) are most easily recognized yet account for only **10%** of cases, whereas **90%** of symptomatic men have **chronic prostatitis/chronic pelvic pain syndrome (CP/CPPS, Category III)** (inflammatory vs. noninflammatory based on leukocytes in prostatic secretions, post-massage urine, or semen). **Category IV** (asymptomatic inflammatory prostatitis found incidentally on biopsy or semen analysis) requires **no treatment**.
+- **Diagnosis and safety caveats:** **Acute bacterial prostatitis** presents with acute dysuria, frequency, fever/chills, possible sepsis, and a swollen, tender prostate, but lacks pyelonephritis signs (flank/back pain, nausea, vomiting); **prostatic massage and expression of prostatic secretions are contraindicated** due to bacteremia and sepsis risk. **Chronic bacterial prostatitis** is the **most frequent cause of recurrent UTIs in men**, typically from the same organism (*E. coli*, other gram-negatives, or *Enterococcus*); cultures between episodes help confirm the prostate as the nidus. The simpler **two-glass test** (pre- and post-prostatic massage urine) has similar diagnostic accuracy to the **four-glass test**. Quantify CP/CPPS symptoms with the **NIH-CPSI** (4 pain, 2 urinary, and 3 quality-of-life items).
+- **Management by subtype:**
+  - **Acute bacterial prostatitis:** Severe infection may require high-dose parenteral bactericidal therapy (broad-spectrum penicillin, third-generation cephalosporin, or fluoroquinolone, ± initial aminoglycoside); oral therapy typically uses a fluoroquinolone or TMP-SMX. After urologic procedures, consider **multidrug-resistant organism** coverage. Treat for **2–4 weeks** based on systemic recovery and normalization of infection markers.
+  - **Chronic bacterial prostatitis:** If strongly suspected, start a **2-week** oral fluoroquinolone or TMP-SMX course and reassess; continue to a **total of 4–6 weeks** only if pretreatment cultures are positive and/or symptoms respond.
+  - **CP/CPPS:** Use the **UPOINT** system (**U**rinary, **P**sychosocial, **O**rgan-specific, **I**nfection, **N**eurologic/systemic, **T**enderness of muscles) to guide multimodal care combining pharmacologic options (analgesics, anti-inflammatories, antibiotics, α-blockers) with nonpharmacologic therapies (physiotherapy, acupuncture, cognitive behavioral therapy, extracorporeal shockwave therapy).
+
+<p class="section-sources">Sources: Ham's 8e, pp. 278, 285–286</p>
+
 </div>

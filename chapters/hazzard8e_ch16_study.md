@@ -651,73 +651,104 @@ Past-exam questions linked to this chapter (1): [June 2025 Q87](?chapter=bank&q=
 
 <h2 id="hams-8e">From Ham's Primary Care Geriatrics 8e</h2>
 <div class="hams-notes" data-non-hazzard="1">
+
 <p class="hams-notes-intro" data-grouped-units="" data-reader-metadata="hams-label">Notes, tables and figures from Ham's Primary Care Geriatrics, 8th edition (2027): what it adds to this chapter (newer guidance, doses, tools, cut-offs and visual references). Where the two books disagree, the exam follows Hazzard.</p>
-<h3 id="hams-ch13">Ham's chapter 13: Long-Term Care</h3>
-<p data-grouped-units="" data-reader-metadata="hams-label"><strong>Tables and figures</strong></p>
-<figure><img src="hams8e_ch13_table-13-1_98331849.webp" alt="Table 13.1"><figcaption>Table 13.1 (Ham's p. 110)</figcaption></figure>
-<figure><img src="hams8e_ch13_table-13-2_388bb506.webp" alt="Table 13.2"><figcaption>Table 13.2 (Ham's p. 113)</figcaption></figure>
-<figure><img src="hams8e_ch13_table-13-3_357fa0ac.webp" alt="Table 13.3"><figcaption>Table 13.3 (Ham's p. 120)</figcaption></figure>
-<p data-grouped-units="" data-reader-metadata="hams-label"><strong>Who needs long-term care · pp. 109–111</strong></p>
-<ul>
-<li>In fact, by age 80, 75% of people with AD will be living in a nursing home (NH) compared with only 4% for the general population. Furthermore, two-thirds of older adults dying of dementia do so in an NH, a much higher figure than for other chronic diseases.</li>
-<li>The percent of older adults living in NHs increases with age—1% for persons age 65 to 74 years, to 3% for persons age 75 to 84 years, and 8% for persons age 85 years and over.</li>
-<li>NH residents often have multiple chronic illnesses, including high rates of hypertension (74%), depression (50%), dementia (46%), heart disease (46%), and diabetes (35%).</li>
-<li>For example, in 2020, 88% to 97% needed assistance with bathing, dressing, walking, toileting, or transferring in and out of bed.</li>
-<li>A major driver of this is serious mental illness.</li>
-<li>The majority of RC/AL residents need assistance with three or more activities of daily living (ADLs, 62%).</li>
-</ul>
-<p data-grouped-units="" data-reader-metadata="hams-label"><strong>PACE and nursing-home clinicians · p. 114</strong></p>
-<ul>
-<li>The problems most frequently reported by phone include falls, pain, agitation, abnormal blood glucose, and fever, with calls typically prompting a clinical action, such as ordering a medication or treatment, clinical observation by the nursing staff, or diagnostic studies.</li>
-<li>A consistent communication framework, like situation, background, assessment, recommendation (SBAR), can ensure effective and efficient communication.</li>
-</ul>
-<p data-grouped-units="" data-reader-metadata="hams-label"><strong>Delirium, depression and cognition · p. 115</strong></p>
-<ul>
-<li>Delirium often goes unrecognized—one study of long-stay LTC residents found that 21.3% developed delirium over 6 months, but nursing staff identified only half of the cases.</li>
-<li>Delirium that began during a hospitalization can persist for weeks or months and predispose to geriatric syndromes such as dehydration, pressure injury, urinary retention, malnutrition, aspiration, and falls.</li>
-<li>Antipsychotics are commonly pre-scribed for delirium; however, a systematic review of hospitalized patients found that there was no difference in length of stay, delirium duration, or mortality between patients treated with a placebo and those given antipsychotics, including haloperidol or second-generation antipsychotics.</li>
-<li>Antipsychotics should be reserved for the treatment of severe agitation that poses a safety risk.</li>
-<li>Instead, nonpharmacologic programs consisting of orientation activities, hydration and snacks, and evening relaxation strategies (including hand or foot massage, quiet music, and a warm drink to aid in sleep) are feasible in the NH and are effective at reducing rates of delirium and related complications, including falls and costs of care.</li>
-</ul>
-<p data-grouped-units="" data-reader-metadata="hams-label"><strong>Behavioral symptoms and pain · pp. 116–117</strong></p>
-<ul>
-<li>Since its inception, the prevalence of antipsychotic use has decreased from 23.9% in 2012 to 14.5% in 2022, a 39.1% decrease.</li>
-<li>A systematic review of interventions for aggressive and agitated behaviors found that nonpharmacologic interventions are more efficacious than pharmacologic interventions.</li>
-<li>Clinically effective treatments include multidisciplinary assessments and care addressing unmet needs, massage and touch therapy, and music combined with massage and touch therapy.</li>
-<li>Individualized music through headphones allows a heterogeneous group of residents to listen to music that connects to their long-term memories and resonates with positive emotions without adding to background noise that may agitate others.</li>
-<li>There is no evidence that persons with dementia have less pain, although they are less likely to report it.</li>
-<li>Empirically treating pain in residents with moderate to severe dementia has been shown to reduce neuropsychiatric symptoms.</li>
-</ul>
-<p data-grouped-units="" data-reader-metadata="hams-label"><strong>Infections · pp. 116–117</strong></p>
-<ul>
-<li>For example, fever as typically defined is absent in more than half of LTC residents with a serious infection, prompting the Infectious Diseases Society of America to define fever in LTC as a single oral temperature &gt;100 ◦F (37.8 ◦C); or repeated oral temperatures &gt;99 ◦F (37.2 ◦C) or rectal temperatures &gt;99.5 ◦F (&gt;37.5 ◦C); or an increase in temperature of &gt;2 ◦F (&gt;1.1 ◦C) over the resident’s baseline temperature.</li>
-<li>Infection should be suspected in residents with a decline in functional status, new or increasing confusion, new incontinence, falling or deteriorating mobility, reduced food intake, or failure to cooperate with staff.</li>
-<li>Hypodermoclysis is the infusion of fluid into the subcutaneous tissue of the leg, abdomen, or chest. It should be considered as an alternative to intravenous (IV) hydration for treating mild to moderate dehydration because it causes no more complications than IV fluid administration, is cheaper, more comfortable, can be easily done in people with poor veins, and requires less nursing time.</li>
-<li>Pyuria, likewise, is not a helpful diagnostic finding as it is present in 90% of cases of asymptomatic bacteriuria and 34% of persons without bacteriuria.</li>
-<li>Treating asymptomatic bacteriuria results in antibiotic resistance, drug side effects, increased cost, and no improvement in morbidity or mortality.</li>
-<li>Norovirus Noroviruses are the most common cause of outbreaks of acute gastroenteritis in LTC.</li>
-<li>Norovirus occurs year-round, but most outbreaks occur between December and February.</li>
-<li>The incubation period is 24 to 48 hours, and symptoms often last for 24 to 72 hours, but in frail older adults, symptoms can be prolonged, often leading to dehydration.</li>
-<li>Prevention measures are critical and include isolation of infected people; using gowns, masks, gloves, and hand hygiene with soap and water when caring for affected people; minimizing staff working at multiple facilities; requiring affected staff to stay out of work for at least 48 hours after symptoms resolve; and disinfection and sterilization of fomites.</li>
-<li>A high prevalence of LTC residents has asymptomatic colonization with C. difficile (up to 51%), and the incidence of C. difficile infection unrelated to recent hospitalization is as high as 50%.</li>
-<li>To prevent and control C. difficile, the CDC recommends that clinicians prescribe antibiotics judiciously, test for C. difficile when LTC residents have diarrhea (defined as three or more unformed stools in &lt;24 hours) without an obvious alternative explanation (laxative use or a norovirus outbreak), isolate residents with C. difficile immediately, wear gloves and gowns when caring for residents with C. difficile, and clean room surfaces with bleach or another Environmental Protection Agency-approved, spore-killing disinfectant after a resident with C. difficile has been treated.</li>
-<li>Residents who do not meet the criteria for diarrhea should not be tested, as this can lead to false-positive diagnoses in the setting of high prevalence of asymptomatic carriage.</li>
-<li>Recurrence of C. difficile infection after treatment is at least 25%.</li>
-<li>Pneumonia Pneumonia is the most common infection leading to hospitalization and death among LTC residents.</li>
-</ul>
-<p data-grouped-units="" data-reader-metadata="hams-label"><strong>Falls · pp. 117–118</strong></p>
-<ul>
-<li>Conditions contributing to increased risk include impairment of gait, balance, or vision; medications such as benzodiazepines, selective serotonin reuptake inhibitors, and antipsychotics; orthostatic hypotension; arthritis; Parkinson disease; and cognitive impairment.</li>
-<li>Most studies are of low quality; therefore, it is unclear if fall-prevention interventions are effective. For residents with low vitamin D, the prescription of vitamin D can reduce the rate of falls.</li>
-<li>After a resident has fallen, the resident should be evaluated with vital signs (including orthostatic blood pressure) and examined for possible musculoskeletal or neurologic injury, and the resident’s medical provider should be notified. The resident should be observed for at least 72 hours for delayed signs or symptoms of injury and for complications such as a subdural hematoma.</li>
-</ul>
-<p data-grouped-units="" data-reader-metadata="hams-label"><strong>Abuse and care models · pp. 118–121</strong></p>
-<ul>
-<li>There are six types of elder abuse in long-term care in descending order of prevalence: psychological, resident-to-resident, physical, financial, neglect, and sexual abuse.</li>
-<li>Core elements include private rooms for 10 to 12 residents (called elders) with private full baths, a personal (locked) medicine cabinet, a communal hearth area (with open living room, dining room, and kitchen), a dining table that seats all elders and caregivers, fenced outdoor space, and lots of windows.</li>
-<li>There is 24-hour access to food.</li>
-<li>The care is provided by self-managed universal workers called Shahbazim, who are consistently assigned rather than by CNAs and LPNs.</li>
-<li>A nurse is available 24 hours a day. There is relatively little research on the outcomes of the Green House model, but existing evidence has shown positive results related to privacy, dignity, autonomy, food enjoyment, and improved resident and family satisfaction.</li>
-<li>This program is known for bringing plants and animals into the NH environment, along with an appreciation for a homelike community that considers both residents and caregivers.</li>
-</ul>
+
+### Goals of nursing home care and resident subgroups
+
+- **Dementia and institutionalization:** By age 80, **75%** of people with Alzheimer disease live in a nursing home compared with **4%** of the general older population, and **two-thirds** of older adults dying of dementia do so in a nursing home—far higher than for other chronic diseases. Behavioral symptoms and poor caregiver health are leading triggers for placement.
+- **Resident profile and overlap across settings:** Nursing home residence rises sharply with age (**1%** at ages 65–74, **3%** at 75–84, **8%** at ≥85). Common comorbidities include hypertension (**74%**), depression (**50%**), dementia (**46%**), heart disease (**46%**), and diabetes (**35%**), and **88%–97%** need assistance with bathing, dressing, walking, toileting, or transferring. Assisted living (RC/AL) populations overlap heavily (**62%** require help with ≥3 ADLs; **44%** have dementia). A growing share of residents are **under age 65**, driven largely by **serious mental illness** alongside chronic neurologic or developmental disabilities.
+
+**Spectrum of long-term care settings and typical physician involvement**
+
+| Care setting | Core services and structure | Typical physician involvement |
+| --- | --- | --- |
+| **Nursing homes (NH)** | Room, meals, personal care, 24-hour nursing care, medication management, activities, and chronic medical care | Moderate (every 30 days for the first 90 days, then every 60 days and as medically necessary) |
+| **Residential care / assisted living (RC/AL)** | Nonmedical hospitality-origin model offering room, meals, supervision, medication assistance, personal care, and variable nursing oversight (often base rate plus service fees) | Low (typically yearly and as medically necessary) |
+| **Adult daycare / day service centers** | Group meals, recreation, health monitoring (medications, weight, blood pressure, glucose), transportation, ADL help, and exercise during business hours; categorized as social, medical/health, or specialized (e.g., dementia) | Minimal (often initial medical summary required) |
+| **Program of All-Inclusive Care for the Elderly (PACE)** | Comprehensive capitated medical and long-term care for NH-eligible adults aged ≥55 living safely in the community, coordinated by an interprofessional day-center team | Variable; physician is often on site and may make home visits |
+| **Specialized dementia units** | Dedicated, often secured unit within RC/AL or NH with trained staff, tailored programming, modified physical environment, and family involvement | Variable depending on RC/AL or NH setting |
+| **Home care / personal care** | Nonmedical aides or homemakers assisting with ADLs, cooking, shopping, and laundry to support aging at home | Minimal |
+
+- **Alternative homelike care models:**
+  - **Green House model:** Small neighborhood homes housing **10–12** residents ("elders") in private rooms with full baths, locked personal medicine cabinets, an open communal hearth/kitchen, 24-hour food access, fenced outdoor space, and 24-hour nurse availability. Care is delivered by consistently assigned, self-managed universal workers (**Shahbazim**) who handle caregiving, cooking, laundry, and scheduling; limited evidence shows gains in privacy, dignity, autonomy, food enjoyment, and satisfaction.
+  - **Eden Alternative:** Incorporates plants, animals, and homelike community practices supporting both residents and caregivers.
+  - **Continuing care retirement communities (Life Plan Communities):** Single-campus continuum spanning independent living, assisted living, and nursing care; linked to greater life satisfaction and social engagement, balanced against high cost, age-segregated exposure to disability/death, and reduced autonomy over moves to higher care levels.
+
+<p class="section-sources">Sources: Ham's 8e, pp. 109–112, 114–115, 121</p>
+
+### Clinical aspects of nursing home care
+
+- **Delirium recognition and nonpharmacologic prevention:** Delirium is frequently missed—in one long-stay LTC study, **21.3%** of residents developed delirium over 6 months, but nursing staff recognized only **half** of cases. Post-hospital delirium can persist for weeks to months, predisposing to dehydration, pressure injury, urinary retention, malnutrition, aspiration, falls, and subsequent dementia. A systematic review showed **antipsychotics** (haloperidol or second-generation) do **not** improve delirium duration, length of stay, or mortality compared with placebo; reserve them strictly for severe agitation posing a safety risk. Feasible NH nonpharmacologic bundles (orientation, hydration/snacks, evening hand or foot massage, quiet music, and warm drinks) reduce delirium, falls, and care costs.
+- **Behavioral symptoms of dementia and DICE:** A systematic review found **nonpharmacologic interventions** are more efficacious than medications for aggression and agitation—specifically multidisciplinary unmet-needs care, massage/touch therapy, and music combined with touch. **Individualized music via headphones** connects to long-term memories without creating background noise that agitates nearby residents; other beneficial strategies include lavender or lemon balm aromatherapy, pet therapy, light therapy, Snoezelen multisensory therapy, simulated presence (family recordings), and person-centered bathing. Apply the **DICE** framework (**Describe** context, **Investigate** triggers such as pain, hunger, constipation, urinary retention, infection, or routines, **Create** a nonpharmacologic plan, **Evaluate** response); when psychotropics are used, document target behaviors and perform **gradual dosage reductions**.
+- **Pain in dementia:** Residents with dementia do **not** feel less pain despite reporting it less; assess verbal cues, signs of inflammation (erythema, tenderness, swelling), and nonverbal cues (grimacing). Empirically treating pain in moderate-to-severe dementia reduces neuropsychiatric symptoms.
+- **Urinary tract infection criteria vs. asymptomatic bacteriuria:** **Pyuria** is not diagnostically useful (present in **90%** of asymptomatic bacteriuria and **34%** of residents without bacteriuria), and treating asymptomatic bacteriuria increases resistance, adverse drug effects, and cost without improving morbidity or mortality. Minimum criteria for initiating antibiotics require a positive (>10⁵ CFU/mL) or pending urine culture plus:
+  - *Without an indwelling catheter:* **dysuria alone**, OR **≥2** of fever (IDSA LTC criteria), new/worsening urgency, frequency, suprapubic pain, gross hematuria, costovertebral angle tenderness, urinary incontinence, or shaking chills.
+  - *With an indwelling or suprapubic catheter:* **≥1** of fever, new costovertebral tenderness, rigors, or **new-onset delirium**.
+- **Gastrointestinal infections in LTC:**
+  - **Norovirus:** Most common cause of acute LTC gastroenteritis outbreaks (peaking December–February; incubation **24–48 hours**, symptoms **24–72 hours** or longer in frail residents, often causing dehydration). Control requires isolation, gowns/masks/gloves, **soap-and-water** hand hygiene, limiting multi-facility staffing, keeping ill staff off work for **≥48 hours** after symptom resolution, and fomite disinfection.
+  - ***Clostridioides difficile*:** Asymptomatic colonization reaches **up to 51%** of LTC residents, up to **50%** of cases occur without recent hospitalization, and recurrence after treatment is **≥25%**. Test **only** when diarrhea (**≥3 unformed stools in <24 hours**) lacks another obvious cause (laxatives, norovirus) to avoid false positives from carriage; isolate immediately with gloves/gowns and clean rooms with **bleach or another spore-killing disinfectant**.
+- **Pneumonia and subcutaneous hydration:** Pneumonia is the leading infectious cause of hospitalization and death in LTC; poor oral care contributes to **up to half** of cases, and controlling gingivitis and plaque reduces incidence. Use the **Pneumonia Severity Index** alongside goals of care to guide hospital transfer, and run a rapid influenza molecular assay during community influenza activity. For mild-to-moderate dehydration, **hypodermoclysis** (subcutaneous fluid into leg, abdomen, or chest) carries no more complications than IV therapy while being cheaper, more comfortable, practical with poor venous access, and less nursing-intensive.
+- **Falls and 72-hour post-fall monitoring:** Most LTC fall-prevention trials are low quality, leaving overall program efficacy uncertain, though **vitamin D supplementation** lowers fall rates in residents with **low vitamin D**. After any fall, check vital signs including **orthostatic blood pressure**, examine for musculoskeletal and neurologic injury, notify the medical clinician, and **observe for at least 72 hours** for delayed injury or subdural hematoma.
+- **Opioid use disorder in LTC:** Increasingly seen in residents maintained on buprenorphine, methadone, or naltrexone; key facility barriers include staff training deficits, regulatory oversight, cost, and stigma.
+
+<p class="section-sources">Sources: Ham's 8e, pp. 115–118</p>
+
+### Process of care and interdisciplinary assessment
+
+- **Standardized LTC bedside screens:** Three validated tools routinely assess residents across neuropsychiatric domains: **PHQ-9** (depression), **BIMS** (Brief Interview for Mental Status, cognition), and **CAM** (Confusion Assessment Method, delirium).
+- **Telephone medicine and SBAR:** More care is delivered by phone in LTC than in other settings—most calls report **falls, pain, agitation, abnormal blood glucose, or fever**, typically prompting medication/treatment orders, nursing observation, or diagnostics. Using **SBAR** (Situation, Background, Assessment, Recommendation) improves call accuracy and efficiency.
+- **Admission family contact and prognostic tools:** Engage family members at admission (with resident consent even when cognitively intact). Prognostic tools (such as **ePrognosis**) and the **Serious Illness Conversation Guide** help identify limited life expectancy and align goals early.
+- **Dedicated nursing home specialists ("SNFists"):** Clinicians focusing substantially on NH practice have been associated in observational studies with fewer hospital transfers in the last 3 days of life, lower rehospitalization rates, and reduced antipsychotic and indwelling urinary catheter use.
+- **Workforce turnover:** Licensed nurse turnover hovers around **30%** (and is often far higher for nursing assistants), directly driving quality problems; retention improves with training, compensation, supportive supervisor–CNA relationships, workplace respect, and advancement pathways.
+
+<p class="section-sources">Sources: Ham's 8e, pp. 113–115</p>
+
+### Strategies to improve nursing home care
+
+**Functions and duties of a nursing home medical director**
+
+| Function | Core duties |
+| --- | --- |
+| **Administrative** | Communicate regularly with the administrator and director of nursing; participate in administrative decisions, policy approval/communication, and licensure or compliance surveys |
+| **Professional service** | Organize and coordinate physician and multidisciplinary clinical services to ensure quality and appropriateness |
+| **Quality assurance and performance improvement (QAPI)** | Monitor and improve care quality (effective, efficient, safe, timely, patient-centered, equitable); guide QAPI self-evaluation and translate findings into updated policies and practices |
+| **Staff and personnel education** | Educate facility staff and maintain own continuing medical education |
+| **Employee health** | Support employee health, safety, and welfare surveillance, especially infectious disease control |
+| **Community relations** | Articulate the facility's mission to the community |
+| **Resident rights** | Establish policies safeguarding resident rights, including requests to limit, withhold, or withdraw treatment |
+| **Contextual factors** | Apply social, regulatory, political, and economic knowledge relevant to resident care |
+| **Person-directed care** | Actively support and promote person-directed care |
+
+**Core short-stay and long-stay nursing home quality metrics**
+
+| Population | Quality domain | Tracked clinical indicators |
+| --- | --- | --- |
+| **Short-stay (post-acute)** | Hospital transfers & discharge | Rehospitalization rate, outpatient ED visits, successful return to home/community, 30-day potentially preventable readmissions, and infections causing hospitalization |
+| **Short-stay (post-acute)** | Function & mobility | Discharge Function Score, documented functional goals, attaining expected self-care/mobility at discharge, and change in self-care and mobility |
+| **Short-stay (post-acute)** | Safety, prevention & drugs | Falls with major injury, new or worsened pressure injuries, resident/staff influenza vaccination, staff COVID-19 primary series, resident pneumococcal vaccination, medication review with follow-up, and new antipsychotic use without a psychotic or related diagnosis |
+| **Long-stay** | Clinical harms & syndromes | Falls with major injury, urinary tract infections, self-reported moderate-to-severe pain, high-risk pressure injuries, low-risk bowel/bladder incontinence, indwelling bladder catheters, and daily physical restraints |
+| **Long-stay** | Function, nutrition & mood | Increased need for ADL help, worsened independent mobility, weight loss ≥5% in 1 month or ≥10% over two quarters, and depressive symptoms |
+| **Long-stay** | Prevention, drugs & utilization | Influenza and pneumococcal vaccination, new antipsychotic use without a psychotic or related diagnosis (schizophrenia, bipolar disorder, Tourette or Huntington disease, hallucinations, or delusions), antianxiety/hypnotic use, and hospitalizations or outpatient ED visits per 1,000 resident days |
+
+- **Antibiotic stewardship and quality of life:** Dedicated infection prevention and antibiotic stewardship programs curb MRSA, VRE, and *C. difficile*. Quality-of-life evaluation should capture choice and control over ADLs, outdoor access, interpersonal relationships, privacy, physical activity, and participation in care planning.
+
+<p class="section-sources">Sources: Ham's 8e, pp. 112–113, 116, 119–120</p>
+
+### Post-acute care and the hospital interface
+
+- **INTERACT frontline tools:** Beyond clinical care paths, INTERACT pairs the **Stop and Watch** early warning tool (prompting direct-care staff to report subtle daily changes to nurses immediately) with SBAR communication notes and clinician notification guides.
+- **Six essential transition elements:** Transfers into or out of a nursing home should always transmit: (1) reason for transfer or discharge summary, (2) contact details for facility, PCP, legal surrogate, and home/equipment services, (3) updated medication and allergy lists, (4) physical and cognitive functional status, (5) advance directives, and (6) patient, family, and clinician goals and expectations—supported by direct clinician-to-clinician and nurse-to-nurse contact.
+
+<p class="section-sources">Sources: Ham's 8e, p. 121</p>
+
+### Ethical issues and outbreak preparedness
+
+- **Four-part capacity evaluation:** Decision-making capacity is decision-specific and rests on four abilities: (1) **express a choice**, (2) **understand** the decision, (3) **appreciate** one's own situation and consequences, and (4) **rationally manipulate** information to compare options. Informed decisions also require adequate information, alternatives, and freedom from coercion.
+- **Surrogate decision-making standards:** Encourage families to designate one primary spokesperson while using family meetings to build consensus; guide surrogates to apply **substituted judgment** (what the resident would have wanted) first, using **best interest** only when wishes are unknown.
+- **Elder abuse and neglect in LTC:** The WHO defines elder abuse as a single or repeated act—or lack of appropriate action—in a relationship of trust causing harm or distress; institutional prevalence exceeds community rates because residents depend on others and frequently have neuropsychiatric conditions. In **descending order of prevalence**, the **six types of elder abuse in LTC** are: **psychological**, **resident-to-resident** (verbal or physical altercations between residents), **physical**, **financial**, **neglect**, and **sexual abuse**. Warning signs include unexplained bruises on the extremities or back, personality changes, anxiety or depression, and unexplained fear or flinching.
+- **Respiratory virus outbreak response (influenza, COVID-19, RSV):** Because frail residents often present atypically without fever, conduct active surveillance of residents, staff, and visitors during community viral activity, test promptly with a **respiratory viral panel**, vaccinate both residents and staff (staff vaccination lowers resident morbidity and mortality), and apply cohorting, distancing, and transmission-based precautions.
+
+<p class="section-sources">Sources: Ham's 8e, pp. 117–119</p>
+
 </div>
