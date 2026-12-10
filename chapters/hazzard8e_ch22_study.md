@@ -161,7 +161,7 @@ Over 100 medications have been implicated in DIL. Alongside hydralazine and proc
 - Anti-infectives and anti-inflammatory agents: isoniazid, minocycline, sulfasalazine, penicillamine
 - Biologics: tumor necrosis factor (TNF) antagonists and interferon-alpha
 
-<p class="section-sources">Sources: <a href="?chapter=22#p303">Hazzard pp. 303–304</a> (Table 22-1), <a href="?chapter=60#p928">Ch. 60 p. 928</a> (Table 60-8), <a href="?chapter=83#p1287">Ch. 83 p. 1287</a>, <a href="?chapter=85#p1322">Ch. 85 pp. 1322–1323</a>, <a href="?chapter=101#p1624">Ch. 101 pp. 1624–1625</a>; AGS Beers Criteria (2023); AGS Beers Alternatives (2025); AGA PPI Deprescribing Update (2022); STOPP/START v3 (O'Mahony et al. 2023)</p>
+<p class="section-sources">Sources: <a href="?chapter=22#p303">Hazzard pp. 303–304</a> (Table 22-1), <a href="?chapter=60#p928">Ch. 60 p. 928</a> (Table 60-8), <a href="?chapter=83#p1287">Ch. 83 p. 1287</a>, <a href="?chapter=85#p1322">Ch. 85 pp. 1322–1323</a>, <a href="?chapter=101#p1624">Ch. 101 pp. 1624–1625</a></p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-1003c2e78dcf195a31c9d5a2,mcq-a542a3a627e208dabd1e6265,mcq-2d928ababba95770cc9cd5c7,mcq-5148c45e20a14edc6b3c205b,mcq-55806966640834d88ff96fbd,mcq-13327a29535d18ffb684c32a,mcq-d9dad11b70ff02c71e9f53e4,mcq-96e73d093ad671f5ad7ae40e">Asked 8x · 2026, 2025, 2022, 2021, 2020</a></p>
 
 ## Prescribing cascades
@@ -239,7 +239,7 @@ Applying `<120 mm Hg` broadly without assessing frailty risks harm. Exercise cau
 - Orthostatic hypotension or labile blood pressure
 - Syncope or falls
 
-<p class="section-sources">Sources: <a href="?chapter=22#p306">Hazzard pp. 306–307</a>; Harrison's 22e</p>
+<p class="section-sources">Sources: <a href="?chapter=22#p306">Hazzard pp. 306–307</a></p>
 
 ## Long-term care prescribing and preventable adverse drug events
 
@@ -329,7 +329,7 @@ Chronic **digoxin** in normal systolic function exemplifies risk without benefit
 
 A 2021 meta-analysis of 5 RCTs (1,305 adults aged ≥65 years) tested stopping fall-risk increasing drugs (FRIDs) alone. Sole FRID deprescribing did not reduce falls over 6–12 months (rate ratio 0.98, 95% confidence interval [CI] 0.63–1.51). Fall injuries also did not change (rate ratio 0.89, 95% CI 0.57–1.39). Deprescribing works best within multifactorial fall prevention.
 
-<p class="section-sources">Sources: <a href="?chapter=22#p311">Hazzard pp. 311–313</a> (Table 22-4); ACR Osteoarthritis Guideline (2026); AGS Beers Alternatives (2025); Lee et al. (2021); Israeli MoH Medicines and Copayments (Kol Habriut)</p>
+<p class="section-sources">Sources: <a href="?chapter=22#p311">Hazzard pp. 311–313</a> (Table 22-4)</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;q=mcq-6394b74a1a69f2de3bcda7b2">Asked 1x · 2026</a></p>
 
 ## Practical approach to optimizing medications: the DRUGS guide
@@ -383,7 +383,7 @@ Individualized HbA1c targets reflect health status and life expectancy. The **20
 - **Pre-prescribing regimen review:** Never add a drug without reviewing the full list for interactions, expired indications, and underuse. Perform annual reviews in vulnerable older adults.
 - **Physical restraints in delirium:** Avoid restraints, which risk injury, death, and worse agitation. Treat discomfort, reorient once only, hide unnecessary lines, involve family, and use continuous observation.
 
-<p class="section-sources">Sources: <a href="?chapter=22#p313">Hazzard pp. 313–315</a> (Figure 22-3); ADA Standards of Care (2026, Section 13, Table 13.2)</p>
+<p class="section-sources">Sources: <a href="?chapter=22#p313">Hazzard pp. 313–315</a> (Figure 22-3)</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-5f5bd52885b3e44f366df72b,mcq-0763892c4fe5cc16609cece1">Asked 2x · 2020</a></p>
 
 ## Book quirks

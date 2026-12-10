@@ -44,8 +44,6 @@ UV radiation is part of the electromagnetic radiation that is released by the su
 
 ![Table 93-1](hazzard8e_ch93_table-93-1_p1456.webp)
 
-*Table 93-1, printed p. 1456.*
-
 Not every patient with the same history of UV exposure has an equal risk of developing skin cancer. The risk is greatest in patients who are most sensitive to UV radiation, that is, light-skinned individuals with blue or green eyes and red, blonde, or light brown hair. Light-colored skin is more likely to burn than tan on UV exposure, and as epidermal melanin increases, individuals instead tend to tan and are less likely to burn. This association between UV sensitivity and skin pigmentation is illustrated by the Fitzpatrick Phototyping Scale, which categorizes skin into six phototypes, with each successive type having increased UV resistance and epidermal melanin. Individuals with darker skin tones therefore have reduced skin cancer risk compared to those with lighter skin. For example, in the case of melanoma, while non-Hispanic Whites have an annual incidence rate of 28 cases of melanoma per 100,000 individuals, and this decreases to 5 per 100,000 for Hispanics and 1 per 100,000 in non-Hispanic Blacks and Asians/Pacific Islanders.
 
 Chronic solar damage from UV exposure leads to “photoaging” of the skin. The skin changes of photoaging are distinct from changes caused by chronologic aging. In photoaging, UV radiation induces an inflammatory cytokine cascade that leads to collagen degradation. Over time, this degradation manifests as cutaneous atrophy, mottled pigmentation, wrinkling, dryness, telangiectasia, and decreased skin elasticity. In comparison, chronologic aging is characterized by fine lines and decreased skin elasticity. Given that darker pigmentation attenuates the effect of UV radiation on skin, patients with darker skin tend to experience delayed and less severe photoaging.
@@ -68,8 +66,6 @@ face, upper chest, and dorsum of the hands and forearms. They can coalesce to fo
 
 ![Figure 93-1](hazzard8e_ch93_figure-93-1_p1457.webp)
 
-*Figure 93-1, printed p. 1457.*
-
 AKs are diagnosed clinically and do not require biopsy. A biopsy should be obtained, however, to rule out keratinocyte carcinoma if the lesion is thick, indurated, or has not responded to appropriate treatment.
 
 Differential diagnosis Several lesions may present similarly to an AK. Of these, it is most important to differentiate AKs from SCCs and superficial BCCs. It is clinically difficult to make this distinction with certainty if the lesion is indurated or hypertrophic, in which case a biopsy should be performed to confirm the diagnosis. Other common confounders include seborrheic keratoses (differentiated by well-defined borders and a “stuck on” appearance) and solar lentigo (a dark brown macule with an irregular outline). AKs can also be confused with eczema, dry skin, or guttate psoriasis.
@@ -88,8 +84,6 @@ Nodular The most common BCC subtype is the well circumscribed or nodular variant
 
 ![Figure 93-2](hazzard8e_ch93_figure-93-2_p1457.webp)
 
-*Figure 93-2, printed p. 1457.*
-
 **Superficial** Superficial BCCs are the second most common BCC subtype. They present as ill-defined pink to red, flat, scaly lesions, sometimes with a fine, thread-like translucent border (Figure 93-3). The middle of the lesion can erode over time, leaving an atrophic central clearing. As their name suggests, superficial BCCs grow with peripheral extension,
 
 <a id="p1458"></a>**[p. 1458]**
@@ -98,13 +92,9 @@ which can lead to significant superficial subclinical involvement. BCC of the tr
 
 ![Figure 93-3](hazzard8e_ch93_figure-93-3_p1458.webp)
 
-*Figure 93-3, printed p. 1458.*
-
 Morpheaform The morpheaform BCC subtype is also referred to as aggressive, infiltrating, sclerosing, sclerotic, or fibrotic. It usually presents as a flat, firm, indurated, pale, white-to-yellow papule or plaque with ulceration, indistinct clinical borders, and a “scar-like” appearance (Figure 93-4). Morpheaform BCCs may exhibit subclinical extension widely beyond (> 1 cm) their apparent borders with distant, small finger-like projections of tumor cells that may invade deep into the dermis, subcutis, and muscle, skating along fascial planes, cartilage, and bone. These projections can be missed with standard histologic margin control and therefore morpheaform BCCs have a higher rate of recurrence following standard treatment modalities.
 
 ![Figure 93-4](hazzard8e_ch93_figure-93-4_p1458.webp)
-
-*Figure 93-4, printed p. 1458.*
 
 Differential diagnosis There are several dermatologic lesions that can present similarly to BCCs. Sebaceous hyperplasia can be confused with a nodular BCC due to its presentation as a yellow papule with overlaying telangiectasias and a central pore. Other lesions on the differential for BCCs include skin-colored nevi and benign hair follicle tumors of the face. Of note, superficial BCCs can be mistaken for eczema or other erythematous, well demarcated rashes, which should be considered if a patient has a plaque that is not responsive to standard therapies. It is most important, however, to ensure differentiation between the three main types of skin cancer: BCCs, SCCs, and melanoma. Any lesion suspicious for cutaneous carcinoma should be biopsied. Histologic processing will be able to differentiate between the three.
 
@@ -128,15 +118,9 @@ Clinical presentation A majority of cutaneous SCCs (80%) develop in chronically 
 
 ![Figure 93-5](hazzard8e_ch93_figure-93-5_p1459.webp)
 
-*Figure 93-5, printed p. 1459.*
-
 ![Figure 93-6](hazzard8e_ch93_figure-93-6_p1459.webp)
 
-*Figure 93-6, printed p. 1459.*
-
 ![Figure 93-7](hazzard8e_ch93_figure-93-7_p1459.webp)
-
-*Figure 93-7, printed p. 1459.*
 
 Several clinical and histologic SCC subtypes exist, of which perhaps the subtype of the most consequence is keratoacanthoma. Keratoacanthomas tend to grow rapidly, usually over the course of 4 to 6 weeks. They present as a flesh-colored nodule with a central hyperkeratotic crater (Figure 93-8). Although they may spontaneously involute, excision is often recommended for keratoacanthomas since their clinical course is difficult to predict.
 
@@ -148,15 +132,11 @@ macule), and BCC. Any lesion suspicious for cancer, including persistent ulcers,
 
 ![Figure 93-8](hazzard8e_ch93_figure-93-8_p1460.webp)
 
-*Figure 93-8, printed p. 1460.*
-
 Course and complications Although the majority of cutaneous SCCs are low-risk lesions that have high cure rates when treated, SCCs do have the potential to metastasize. Lesions that are more likely to metastasize tend to have a diameter > 2 cm, invade deep into the dermis and can have perineural involvement, are recurrent or occur at high-risk sites (eg, ear, lips), develop in scarred skin, or are in immunosuppressed patients. The regional lymph nodes are often the first site of metastasis, involved in approximately 85% to 90% of metastatic cases. Around 10% to 15% of metastases involve distant sites such as the lungs, liver, brain, bone, and skin. The prognosis for patients with metastatic SCC is poor, with 10-year survival rates of less than 20% for patients with advanced regional lymph node involvement and less than 10% for patients with distant metastases.
 
 Treatment for AKs and Keratinocyte Carcinoma AKs do not require biopsy. Biopsy is, however, mandatory to confirm the diagnosis in lesions suspicious for keratinocyte carcinoma. Numerous surgical and nonsurgical modalities are effective in treating BCC and SCC. The selection of therapy is based on several clinical and histologic risk factors noted in Table 93-2. The majority of lesions are relatively low-risk and can be treated effectively with control rates greater than 90% for low-risk tumors treated by techniques such as cryosurgery, topical chemotherapy, electrodessication and curettage (ED&C), surgical excision, or radiation. Additional field destruction procedures such as photodynamic therapy (PDT) can also be used. For lesions complicated by high-risk factors, noted in Table 93-2, the control (cure) rate drops precipitously. High-risk lesions are usually treated with Mohs micrographic surgery (MMS) or surgical excision with comprehensive margin control.
 
 ![Table 93-2](hazzard8e_ch93_table-93-2_p1460.webp)
-
-*Table 93-2, printed p. 1460.*
 
 **Cryotherapy** Cryotherapy with liquid nitrogen is the gold standard treatment for isolated AKs. Liquid nitrogen (–196°C) is directly sprayed on the lesion, destroying it via intracellular and extracellular ice formation. The spraying, or “freezing,” should last about 10 seconds, during which the patient will feel a burning or stinging at the site. The lesion is then allowed to thaw, and a repeat freeze-thaw cycle should be performed. Although generally reserved for AKs, cryotherapy can be a highly effective treatment for BCCs or SCCs when timed and performed under local anesthesia or done with thermocouples to measure temperature. Cryotherapy is generally well tolerated by older adults.
 
@@ -222,11 +202,7 @@ The earliest clinical features of melanoma include a change in the size, shape, 
 
 ![Table 93-3](hazzard8e_ch93_table-93-3_p1464.webp)
 
-*Table 93-3, printed p. 1464.*
-
 ![Figure 93-9](hazzard8e_ch93_figure-93-9_p1464.webp)
-
-*Figure 93-9, printed p. 1464.*
 
 Providers, however, should be aware that not all melanomas will display every ABCD characteristic, and that early melanomas can even lack all of these classic features. Therefore, any changing pigmented lesion or new atypical lesion should be evaluated with a low threshold for biopsy,
 
@@ -236,23 +212,15 @@ especially if the patient has risk factors for melanoma. Since only 33% of melan
 
 ![Figure 93-10](hazzard8e_ch93_figure-93-10_p1465.webp)
 
-*Figure 93-10, printed p. 1465.*
-
 Superficial spreading (low cumulative sun damage) Superficial spreading melanoma, also known as low cumulative sun damage melanoma, is the most common melanoma subtype, representing approximately 60% to 70% of melanomas. It typically develops as a spreading pigmented plaque with irregular borders and variation in color and surface contour (Figures 93-11 to 93-13). Regression might result in pink to white areas within the black or brown tumor. As its name suggests, this subset of melanoma initially grows horizontally, and invasion is typically not seen until the lesion is 2.5 cm in diameter.
 
 > **[sic]** Diameter cannot rule out dermal invasion. Invasive melanomas have been documented at diameters of 6 mm or less. A smaller suspicious lesion still warrants evaluation. [Small-diameter invasive melanomas, 1996](https://pubmed.ncbi.nlm.nih.gov/8721446/).
 
 ![Figure 93-11](hazzard8e_ch93_figure-93-11_p1465.webp)
 
-*Figure 93-11, printed p. 1465.*
-
 ![Figure 93-12](hazzard8e_ch93_figure-93-12_p1465.webp)
 
-*Figure 93-12, printed p. 1465.*
-
 ![Figure 93-13](hazzard8e_ch93_figure-93-13_p1465.webp)
-
-*Figure 93-13, printed p. 1465.*
 
 Lentigo maligna (high cumulative sun damage melanoma) Approximately 10% to 15% of all melanomas are categorized under the lentigo maligna, or high cumulative sun damage, subtype. This type of melanoma is particularly common in older adults and is most often located on sun-damaged skin, for example, the head and neck. It usually begins as a pigmented macular lesion with variation in black and brown color. It typically has an irregular outline, and over the course of several years it can darken and enlarge (Figures 93-14 and 93-15). The in situ phase of this lesion is known as lentigo maligna. Once histologic invasion is documented, it is termed lentigo maligna
 
@@ -262,23 +230,15 @@ melanoma. Malignant cells may asymmetrically reach several centimeters beyond th
 
 ![Figure 93-14](hazzard8e_ch93_figure-93-14_p1466.webp)
 
-*Figure 93-14, printed p. 1466.*
-
 ![Figure 93-15](hazzard8e_ch93_figure-93-15_p1466.webp)
-
-*Figure 93-15, printed p. 1466.*
 
 **Nodular** Nodular melanoma constitutes approximately 15% to 30% of melanomas. It often arises without evidence of a preexisting lesion. Nodular melanoma has a minimal lateral growth phase, and instead grows vertically early in the course of the disease. Due to this early vertical growth, nodular melanoma typically has invaded substantially by the time of detection, leading to a worse prognosis. Clinically, nodular melanoma appears as a raised, nodular, or polypoid lesion with relatively uniform color and regular borders (Figure 93-16). Nodular melanoma may ulcerate with rapid growth and can lack classic melanoma features.
 
 ![Figure 93-16](hazzard8e_ch93_figure-93-16_p1466.webp)
 
-*Figure 93-16, printed p. 1466.*
-
 **Acral lentiginous** Acral lentiginous melanoma represents approximately 2% to 8% of melanomas in Caucasians, but 35% to 60% in people of color. As its name suggests, it usually occurs in acral sites, that is, the hands, feet, fingers, toes, and under the nails. It presents as a brown or black macule or patch with irregular borders (Figures 93-17 and 93-18). Subungual melanoma may present as an irregular, tan-brown longitudinal streak in the nail without a visible tumor. It is generally under the proximal nailfold in the nail matrix (Figure 93-19). Unfortunately, given this presentation, subungual melanomas are often misdiagnosed as subungual hematomas.
 
 ![Figure 93-17](hazzard8e_ch93_figure-93-17_p1466.webp)
-
-*Figure 93-17, printed p. 1466.*
 
 Differential Diagnosis The differential diagnosis of melanoma encompasses several benign etiologies. For superficial spreading melanoma
 
@@ -288,13 +248,9 @@ that list includes atypical nevi, pigmented BCC, and seborrheic keratoses; for n
 
 ![Figure 93-18](hazzard8e_ch93_figure-93-18_p1467.webp)
 
-*Figure 93-18, printed p. 1467.*
-
 Course and Complications The American Joint Committee on Cancer (AJCC) classifies melanoma based on the tumor thickness (T), nodal status (N), and metastatic disease (M) staging system. There are five stages, with each successive stage associated with a worse prognosis and deeper invasion into the dermis (Breslow depth): stage 0 (in situ melanoma), stage I (local disease with no evidence of spread), stage II (local disease with deeper invasion into the dermis but still no evidence of spread), stage III (evidence of spread to regional lymph nodes or skin), and stage IV (distant metastases). The more distal the metastases, the poorer the prognosis. Frequent sites of metastases include the lymph nodes, skin, and subcutaneous tissue. Visceral metastases most commonly involve the lungs, liver, brain, bone, and intestines, though they may occur in any organ.
 
 ![Figure 93-19](hazzard8e_ch93_figure-93-19_p1467.webp)
-
-*Figure 93-19, printed p. 1467.*
 
 Clinically, node-negative patients with significant risk of regional nodal disease at the time of diagnosis are staged via a sentinel lymph node biopsy (SLNB), ideally performed at the time of definitive treatment of the primary site. The lymph node status and nodal tumor burden (based on SLNB) are incorporated into the current AJCC staging system. A thorough description of prognosis based on Breslow depth and other prognostic factors is found in a seminal article by Balch et al.
 
@@ -358,13 +314,9 @@ Clinical presentation and histology MCC commonly occurs on the sun-exposed skin 
 
 ![Figure 93-20](hazzard8e_ch93_figure-93-20_p1469.webp)
 
-*Figure 93-20, printed p. 1469.*
-
 <a id="p1470"></a>**[p. 1470]**
 
 ![Figure 93-21](hazzard8e_ch93_figure-93-21_p1470.webp)
-
-*Figure 93-21, printed p. 1470.*
 
 Differential diagnosis Initially, MCC may be misdiagnosed as an inflamed hair follicle, boil, or cyst. Rapid growth of the lesion often prompts biopsy and accurate diagnosis.
 

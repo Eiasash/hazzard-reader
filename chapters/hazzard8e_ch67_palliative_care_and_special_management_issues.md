@@ -44,8 +44,6 @@ The Medicare hospice benefit employs an interdisciplinary team of professionals 
 
 ![Figure 67-1](hazzard8e_ch67_figure-67-1_p1046.webp)
 
-*Figure 67-1, printed p. 1046.*
-
 <span id="ch67-hospice" data-reader-metadata="exam"></span>aides, social workers, and spiritual care coordinators to address the patient’s physical, emotional, social, and spiritual needs. Under the Medicare hospice benefit, a patient is eligible for hospice care when the patient’s attending physician and the hospice medical director certify that she or he is terminally ill with an expected prognosis of less than 6 months “if the disease runs its usual and expected course.” The Centers for Medicare and Medicaid Services (CMS) has guidelines entitled local coverage determinations (LCDs) to help physicians determine a prognosis of 6 months or less. These LCDs are available on the CMS website and are guidelines to help determine prognosis, they are not rules or requirements for hospice admission. Once a patient is admitted, the hospice agency is required to provide services that are reasonable and necessary for the palliation and management of a patient’s terminal illness and related conditions, including doctor and nursing visits, hospice aide and counseling services, medications, medical equipment and supplies, and short-term respite and inpatient stays to manage pain and symptoms.
 
 ## PALLIATIVE CARE NEEDS OF AN AGING POPULATION
@@ -112,8 +110,6 @@ While the exact definition of frailty remains a subject of debate (see Chapter 4
 
 ![Table 67-1](hazzard8e_ch67_table-67-1_p1048.webp)
 
-*Table 67-1, printed p. 1048.*
-
 <a id="p1049"></a>**[p. 1049]**
 
 managing the palliative needs of frailty is determining goals and recognizing the patient with poor potential to improve. When in doubt, a therapeutic trial of improving performance status is always appropriate, but if not achieved should prompt a repeat discussion of goals and prognosis.
@@ -131,8 +127,6 @@ Providing optimal care for older adults with multiple chronic conditions, or mul
 The US population is ethnically diverse and there may be differences on perceptions and readiness for palliative care based on race and socioeconomic factors. Ornstein’s 2020
 
 ![Table 67-2](hazzard8e_ch67_table-67-2_p1049.webp)
-
-*Table 67-2, printed p. 1049.*
 
 <a id="p1050"></a>**[p. 1050]**
 
@@ -162,8 +156,6 @@ Prognostication can be broken into three general steps: (1) estimating the proba
 
 ![Table 67-3](hazzard8e_ch67_table-67-3_p1051.webp)
 
-*Table 67-3, printed p. 1051.*
-
 ### Step 1: Estimating Prognosis
 
 Estimating prognosis in geriatric populations is more complicated than in younger populations, as older adults are more likely to have more than one chronic progressive illness that impacts life expectancy. Estimation of prognosis in multimorbid older adults requires clinicians to account for interaction of their medical problems, clinical and laboratory findings, and functional and cognitive status. While prognostication based on clinician judgment is correlated with actual survival, it is subject to numerous biases, most importantly that clinicians tend to overestimate patient survival by a factor of 3 to 5. Prognostic indices that incorporate age and clinical characteristics such as multimorbidity and functional status may improve the accuracy of prognostication compared to clinician judgment alone. A helpful repository of published geriatric prognostic indices can be found at www.ePrognosis.org.
@@ -188,8 +180,6 @@ Patients’ and surrogates’ personal estimates of prognosis are often differen
 
 ![Table 67-4](hazzard8e_ch67_table-67-4_p1052.webp)
 
-*Table 67-4, printed p. 1052.*
-
 Priorities in ACP discussions vary depending on the setting. In a relatively healthy person, the focus may be on making goals of care choices based on hypothetical situations or choosing a health care proxy. If a health care proxy is not chosen, the surrogate decision maker authorized to make health care decisions for an incapacitated patient is based on a hierarchy of closeness to the patient (eg, spouse, adult children, parents, etc), which may vary based on the state. In someone with a predictable progressive condition who is likely to lose functional or cognitive abilities, such as ALS or dementia, the conversation should include information on treatment options with significant long-term impact, such as tracheostomy or hemodialysis, as well as prognosis. In a seriously ill person, the choices are less hypothetical and an actual decision regarding treatment may be needed. In this circumstance, it is important to inform patients (or their proxies) of the risks, benefits, and alternative treatments available. Consideration should
 
 <a id="p1053"></a>**[p. 1053]**
@@ -207,8 +197,6 @@ Comprehensive palliative care attends to the whole needs of the patient. The fou
 While patients with serious illness wish to have spiritual needs addressed as part of their care, most physicians report discomfort doing so. Screening for spiritual needs allows for referral for support, which can be in the form of pastoral support of a health care team or within the patient’s own spiritual support network. A screening tool that has been well validated is FICA Spiritual History Tool. FICA asks questions about Faith, Importance, Community, and how to Address these issues. Additional questions for communication within the FICA framework can be found at https&#58;//smhs.gwu.edu/spirituality-health/.
 
 ![Table 67-5](hazzard8e_ch67_table-67-5_p1053.webp)
-
-*Table 67-5, printed p. 1053.*
 
 <a id="p1054"></a>**[p. 1054]**
 

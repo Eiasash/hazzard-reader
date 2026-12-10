@@ -52,7 +52,7 @@ Delayed pill transit is especially dangerous alongside acid reflux, as reported 
 
 *Table 85-2. Drugs that may increase the risk of severe GERD.*
 
-<p class="section-sources">Sources: <a href="?chapter=85#p1315">Hazzard p. 1315–1318</a> (Tables 85-1 and 85-2); Harrison's Principles of Internal Medicine, 22nd ed. pp. 300, 2510–2513, 2874.</p>
+<p class="section-sources">Sources: <a href="?chapter=85#p1315">Hazzard p. 1315–1318</a> (Tables 85-1 and 85-2).</p>
 
 ## How reflux presents in older people
 
@@ -119,7 +119,7 @@ The Los Angeles classification grades mucosal erosions by length and circumferen
 
 A patient eating normally despite mild heartburn can still harbor severe erosive disease. Baseline endoscopic grade determines treatment dose, course duration, and need for maintenance therapy.
 
-<p class="section-sources">Sources: <a href="?chapter=85#p1315">Hazzard p. 1315, 1317–1318, 1321–1324</a> (Key Clinical Point 1, Figure 85-3); <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC8754510/">American College of Gastroenterology (ACG) GERD guideline, 2022</a>; Harrison's Principles of Internal Medicine, 22nd ed. pp. 2510–2512.</p>
+<p class="section-sources">Sources: <a href="?chapter=85#p1315">Hazzard p. 1315, 1317–1318, 1321–1324</a> (Key Clinical Point 1, Figure 85-3).</p>
 
 ## Treating reflux
 
@@ -199,7 +199,7 @@ Laparoscopic fundoplication has lowered surgical morbidity and mortality in olde
 
 > Current practice (not the book): For Barrett esophagus with high-grade dysplasia, guidelines endorse endoscopic mucosal ablation rather than esophagectomy, which carries 3%–10% mortality; Barrett metaplasia progresses to cancer at 0.1%–0.3% per year.
 
-<p class="section-sources">Sources: <a href="?chapter=85#p1315">Hazzard p. 1315–1316, 1318–1324</a> (Key Clinical Points 1 and 4, Figures 85-4 to 85-9, Table 85-4); <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC8754510/">ACG GERD guideline, 2022</a>; <a href="https://pubmed.ncbi.nlm.nih.gov/35183361/">American Gastroenterological Association (AGA) PPI deprescribing update, 2022</a>; <a href="https://pharmaceuticalreg.health.gov.il/api/pharmaregistration/IsraelDrugs/Rishum01_10_517322323.pdf#page=2">Israeli MoH Pramin label</a>; Harrison's Principles of Internal Medicine, 22nd ed. pp. 301, 2510–2511.</p>
+<p class="section-sources">Sources: <a href="?chapter=85#p1315">Hazzard p. 1315–1316, 1318–1324</a> (Key Clinical Points 1 and 4, Figures 85-4 to 85-9, Table 85-4).</p>
 
 ## Long-term PPI safety
 
@@ -228,7 +228,7 @@ Pantoprazole, rabeprazole, and lansoprazole lack formal contraindication with cl
 
 In one study of 946 PPI users, 35% had a documented upper GI disorder. Another 10% received empirical symptom therapy and 18% gastroprotection, while **up to 36%** lacked an appropriate indication. PPIs are frequently started in hospital, and up to 50% continue after discharge without a clear indication. Review every older long-term user periodically.
 
-<p class="section-sources">Sources: <a href="?chapter=85#p1316">Hazzard p. 1316, 1322–1324, 1329–1331</a> (Key Clinical Point 4, Figure 85-10); Harrison's Principles of Internal Medicine, 22nd ed. p. 2511; <a href="https://pubmed.ncbi.nlm.nih.gov/35183361/">AGA PPI deprescribing update, 2022</a>.</p>
+<p class="section-sources">Sources: <a href="?chapter=85#p1316">Hazzard p. 1316, 1322–1324, 1329–1331</a> (Key Clinical Point 4, Figure 85-10).</p>
 
 ## Peptic ulcer disease
 
@@ -287,7 +287,7 @@ With antisecretory therapy or atrophic gastritis, *H. pylori* may persist only i
 
 Serum pepsinogen I and II rise in nonatrophic *H. pylori* gastritis. Pepsinogen II then falls significantly after cure in older adults. A low pepsinogen I level or I/II ratio suggests corpus atrophy, whereas gastrin-17 reflects antral mucosa.
 
-<p class="section-sources">Sources: <a href="?chapter=85#p1315">Hazzard p. 1315, 1327–1328</a> (Key Clinical Point 2, Table 85-5); <a href="https://doi.org/10.14309/ajg.0000000000002968">ACG <em>H. pylori</em> guideline, 2024</a>; Harrison's Principles of Internal Medicine, 22nd ed. p. 2524.</p>
+<p class="section-sources">Sources: <a href="?chapter=85#p1315">Hazzard p. 1315, 1327–1328</a> (Key Clinical Point 2, Table 85-5).</p>
 
 ## H. pylori eradication
 
@@ -316,7 +316,7 @@ Other regimens used tinidazole 500 mg twice daily or tetracycline 500 mg. Bismut
 
 Poor adherence and antibiotic resistance drive treatment failure. Primary amoxicillin resistance is rare, whereas metronidazole resistance runs 20%–30% and clarithromycin resistance exceeds 50%–70% in several countries. Use clarithromycin only where local resistance is **below 15%**, and metronidazole below 40%. After first-line failure, refer to a specialist for susceptibility-guided retreatment.
 
-<p class="section-sources">Sources: <a href="?chapter=85#p1328">Hazzard p. 1328–1329</a> (Table 85-6); <a href="https://doi.org/10.14309/ajg.0000000000002968">ACG <em>H. pylori</em> guideline, 2024</a>; Harrison's Principles of Internal Medicine, 22nd ed. pp. 2527–2528.</p>
+<p class="section-sources">Sources: <a href="?chapter=85#p1328">Hazzard p. 1328–1329</a> (Table 85-6).</p>
 
 ## Preventing NSAID ulcers and treating idiopathic ulcers
 
@@ -354,7 +354,7 @@ Specific PPI regimens apply across gastric indications. **Steroids alone need no
 
 > Current practice (not the book): Give stress-ulcer PPI prophylaxis to critically ill patients with at least 4% bleeding risk, including mechanical ventilation without enteral feeding, cirrhosis, platelets below 50 × 10⁹/L, or international normalized ratio above 1.5.
 
-<p class="section-sources">Sources: <a href="?chapter=85#p1329">Hazzard p. 1329–1331, 1334</a> (Figures 85-17 to 85-19); Harrison's Principles of Internal Medicine, 22nd ed. pp. 317–318, 2527.</p>
+<p class="section-sources">Sources: <a href="?chapter=85#p1329">Hazzard p. 1329–1331, 1334</a> (Figures 85-17 to 85-19).</p>
 
 ## Upper GI bleeding: causes, presentation and first assessment
 
@@ -394,7 +394,7 @@ Document prior UGIB, abdominal surgery, and signs of chronic liver disease. Reco
 
 Life-threatening peptic ulcer bleeding on NOACs carries all-cause mortality up to **12%**, particularly with cardiovascular disease or heart failure. Higher UGIB risk than warfarin occurs with dabigatran 150 mg twice daily, rivaroxaban, and edoxaban 60 mg daily. Risk increases further with ulcerogenic co-medications, older age, renal impairment, *H. pylori*, and prior UGIB.
 
-<p class="section-sources">Sources: <a href="?chapter=85#p1315">Hazzard p. 1315, 1331–1332</a> (Key Clinical Point 3, Table 85-7); Harrison's Principles of Internal Medicine, 22nd ed. p. 318.</p>
+<p class="section-sources">Sources: <a href="?chapter=85#p1315">Hazzard p. 1315, 1331–1332</a> (Key Clinical Point 3, Table 85-7).</p>
 
 ## Managing a bleeding ulcer
 
@@ -486,7 +486,7 @@ For NOAC-related UGIB, the book withholds the anticoagulant and delays endoscopy
 
 > Current practice (not the book): Against routine PCC, idarucizumab, or andexanet alfa in GI bleeding on direct oral anticoagulants; reserve selective reversal for life-threatening bleeding within 24 hours of drug intake.
 
-<p class="section-sources">Sources: <a href="?chapter=85#p1333">Hazzard p. 1333–1334</a> (Figure 85-20, Table 85-8); <a href="https://pubmed.ncbi.nlm.nih.gov/33929377/">ACG upper GI bleeding guideline, 2021</a>; <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC8966740/">ACG/Canadian Association of Gastroenterology (CAG) antithrombotic guideline, 2022</a>; Harrison's Principles of Internal Medicine, 22nd ed. pp. 317–319.</p>
+<p class="section-sources">Sources: <a href="?chapter=85#p1333">Hazzard p. 1333–1334</a> (Figure 85-20, Table 85-8).</p>
 
 ## Variceal bleeding
 
@@ -506,7 +506,7 @@ Selected high-risk patients may qualify for early (within 72 hours) transjugular
 
 > Current practice (not the book): Combine a nonselective beta-blocker with endoscopic band ligation to prevent variceal rebleeding, reserving TIPS for failure; reduce or stop beta-blockers in ascites if systolic pressure falls below 90 mm Hg or hepatorenal injury occurs.
 
-<p class="section-sources">Sources: <a href="?chapter=85#p1333">Hazzard p. 1333–1335</a>; <a href="https://doi.org/10.1016/j.jhep.2021.12.022">Baveno VII consensus, 2022</a>; Harrison's Principles of Internal Medicine, 22nd ed. pp. 317, 319, 2714.</p>
+<p class="section-sources">Sources: <a href="?chapter=85#p1333">Hazzard p. 1333–1335</a></p>
 
 ## Prognostic scores and preventing the next bleed
 
@@ -538,7 +538,7 @@ For bleeding ulcers on low-dose aspirin, clarify the indication. The book resume
 
 > Current practice (not the book): Continue secondary-prevention aspirin during GI bleeding (or resume immediately once endoscopic hemostasis is confirmed, lowering 8-week mortality from 13% to 1%); stop aspirin used solely for primary prevention.
 
-<p class="section-sources">Sources: <a href="?chapter=85#p1334">Hazzard p. 1334–1335</a> (Table 85-9); <a href="https://pubmed.ncbi.nlm.nih.gov/33929377/">ACG upper GI bleeding guideline, 2021</a>; <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC8966740/">ACG/CAG antithrombotic guideline, 2022</a>; Harrison's Principles of Internal Medicine, 22nd ed. pp. 317, 319.</p>
+<p class="section-sources">Sources: <a href="?chapter=85#p1334">Hazzard p. 1334–1335</a> (Table 85-9).</p>
 
 ## Autoimmune atrophic gastritis
 

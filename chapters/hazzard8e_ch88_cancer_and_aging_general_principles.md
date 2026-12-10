@@ -136,8 +136,6 @@ be an important assessment of biological aging in cancer. Individuals with epige
 
 ![Table 88-1](hazzard8e_ch88_table88-1_p1387.webp)
 
-> *Table 88-1 (p. 1387).*
-
 ### Clinical Markers of Aging
 
 In the absence of an easily measurable or precise marker of aging, clinical tools remain the gold standard for evaluating an individual’s functional and physiologic status in older patients with cancer. The multidimensional CGA (as described in detail in Chapter 8) has been demonstrated to be feasible in both daily clinical practice and oncology clinical trials, and the American Society of Clinical Oncology (ASCO), the National Comprehensive Cancer Network (NCCN), and the International Society of Geriatric Oncology (SIOG) have all recommended performing a CGA in all older patients with cancer receiving systemic therapy.
@@ -169,8 +167,6 @@ Surgery and other invasive procedures are frequently involved in initial diagnos
 <a id="p1389"></a>**[p. 1389]**
 
 ![Table 88-2](hazzard8e_ch88_table88-2_p1389.webp)
-
-> *Table 88-2 (p. 1389).*
 
 of older patients for surgery as well as to guide postoperative management. Geriatric comanagement can lead to improved 90-day postoperative mortality. The American Geriatrics Society Task Force and the American College of Surgeons provide general guidelines for older adults undergoing surgery and these may be applied to older patients with cancer undergoing surgery.
 

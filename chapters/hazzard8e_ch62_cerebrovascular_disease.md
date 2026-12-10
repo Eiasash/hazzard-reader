@@ -64,8 +64,6 @@ When transient or sustained focal neurologic symptoms or signs develop in a pati
 
 ![Figure 62-1](hazzard8e_ch62_figure-62-1_p955.webp)
 
-*Figure 62-1, printed p. 955.*
-
 with CTA of head and neck, is mandatory to look for vessel pathology that could be responsible for the ischemic changes suggested by the neurological examination. Only with the precise knowledge of parent vessel pathology, or its absence, can therapy be properly considered. Also, given the well-defined role for mechanical thrombectomy (MT) in select patients with a large vessel occlusion (LVO) demonstrated on CTA, such imaging modality is essential part of the acute stroke evaluation. Even though MRI is the gold standard for identification of an ischemic stroke, its role in the hyperacute evaluation is limited given the longer examination time. Brain MRI, however, is indicated for most ischemic stroke patients early on after hospital admission, and other vascular imaging modalities that can be considered include a combination of MRA, carotid duplex ultrasound, and transcranial Doppler (TCD) (see Figure 62-2). A combination of these imaging modalities is often necessary before a definite etiology can be determined and an appropriate preventive strategy can be devised. The following sections outline each of the four ischemic stroke and TIA subtypes, and intracerebral and SAH, in terms of their pathophysiologic process and clinical presentation. A discussion of a focused diagnostic approach to confirm that clinically presumed diagnosis follows. Based on the particular TIA or stroke subtype and its causative pathologic process, acute, subacute, and preventive management strategies can then be addressed.
 
 ### Definition
@@ -75,8 +73,6 @@ The classical definition of a TIA is that of sudden focal neurological symptoms 
 <a id="p956"></a>**[p. 956]**
 
 ![Figure 62-2](hazzard8e_ch62_figure-62-2_p956.webp)
-
-*Figure 62-2, printed p. 956.*
 
 <a id="p957"></a>**[p. 957]**
 
@@ -187,8 +183,6 @@ On clinical grounds, it is usually diagnosed when a sudden deficit, reaching a p
 
 ![Table 62-1](hazzard8e_ch62_table-62-1_p961.webp)
 
-*Table 62-1, printed p. 961.*
-
 been dissolved by the endogenous fibrinolytic system, but not before significant ischemia has occurred.
 
 The clinical presentations of embolism in the anterior and posterior cerebral circulation are similar to that of artery-to-artery embolism. The nature and severity of the symptoms depend entirely on the location of the embolic fragment occluding the artery and the spared collateral circulation to its cerebral territory. Which intracranial artery or arteries that get occluded will depend on the size of the embolic fragment and the extracranial artery it enters.
@@ -289,8 +283,6 @@ After the pathophysiologic diagnosis has been determined and the patient has bee
 
 ![Figure 62-3](hazzard8e_ch62_figure-62-3_p966.webp)
 
-*Figure 62-3, printed p. 966.*
-
 are directed at preventing common complications, such as DVT and aspiration pneumonia, and assisting with neurologic recovery through rehabilitation.
 
 #### Acute reperfusion therapies
@@ -329,8 +321,6 @@ The penumbra concept for patient selection: An intracranial occlusion causing co
 
 ![Figure 62-4](hazzard8e_ch62_figure-62-4_p969.webp)
 
-*Figure 62-4, printed p. 969.*
-
 failure and inability to conduct the electrical impulses, but the cell structure is still intact. However, when this flow reduces below a critical level between 10 and 20 mL/100 g/min, there is loss of ATP function of the cell resulting in cell membrane damage, swelling, and subsequent cell death. Because of a close interplay of these phenomena, an intracranial occlusion leads to the formation of three zones of brain injury (see Figure 62-4): the ischemic core (tissue irreversibly injured), the ischemic penumbra (tissue with very slow blood flow, with cessation of neuronal functions but intact cell structure allowing for slow functional recovery if adequate blood flow is rapidly restored), and the zone of benign oligemia (tissue with milder reduction in the blood flow that does not lead to tissue at risk). Over the last few years, neuroimaging techniques with CT perfusion and MRI perfusion have been developed that can rapidly provide a reliable estimate of these zones of ischemia, penumbra, and benign oligemia. Although both the modalities have their pros and cons, they have been increasingly used in acute stroke imaging and form the basis of DAWN (DWI or CTP assessment with clinical mismatch in the triage of wake-up and late presenting strokes undergoing neurointervention) and DEFUSE 3 (endovascular therapy following imaging evaluation for ischemic stroke 3) trials published in 2018, which allowed for expansion of MT in patients who presented with acute disabling stroke symptoms beyond 6 hours of LKW time and had a salvageable penumbra measured by the automated quantitative perfusion on CT perfusion or an MR perfusion study (see Figure 62-5). There were some differences in the clinical and imaging selection between the two trials, but essentially DAWN enrolled patients between 6 and 24 hours of their LKW time and DEFUSE 3 enrolled patients within 6 to 16 hours of their LKW time. DAWN enrolled 207 patients and showed the largest treatment effect size in terms of functional outcome with 49% of the patients undergoing MT achieving functional independence at 3 months versus only 13% patients in the medical management arm. Similarly, in DEFUSE, enrollment was terminated early for efficacy after 182 patients were randomized and showed the rate of return to functional independence in 41% patients undergoing MT versus only 15% in the medical management arm. The findings from these trials have shifted the paradigm of stroke treatment from being a strictly time-based approach toward a more inclusive salvageable tissue-based approach and expanded its eligibility to a much broader population. Like in the early time window, the efficacy for MT has been unequivocally accepted for all adult age groups, including octogenarians. Although these trials established the benefit of MT among patients in the extended time window, it is very important to understand that the patients who fulfill these criteria are relatively few and the survivability of the brain tissue depends upon the collateral circulation status of a patient. With time, this collateral circulation may fail, although definite timepoints at which this may happen are almost impossible to predict. Thus, even when dealing with a patient with favorable core/perfusion mismatch showing salvageable penumbra, it is crucial that these patients receive MT without any additional delay to harness the maximal benefit from reperfusion.
 
 Post-reperfusion management: After the completion of the acute reperfusion therapies, patients should be admitted to a dedicated neurological care unit to monitor for neurological deterioration and cardiovascular or systemic complications and to complete investigations to determine the ischemic stroke mechanism. Upon successful reperfusion, the goal is to maintain hemodynamic stability, targeting gradual normotension. Severe resistant hypertension has been shown to increase the risk of ICH and so, after IVT, the widely accepted routine practice is to maintain blood pressure ranges < 180/105 mm Hg for at least 24 hours while avoiding rapid fluctuations, followed by a 24-hour CT scan or an MRI of the brain to rule out intracranial hemorrhage. To achieve this goal, intravenous antihypertensive medications such as labetalol, as needed, or continuous infusions of medications such as nicardipine are generally used. Typically, until the 24-hour CT/MRI scan rules out an ICH, pharmacological DVT prophylaxis and antithrombotic agents are avoided unless there is a strong indication to do so. There are no clear guidelines regarding optimal blood pressure goals after successful MT but depending on the degree of reperfusion, targeting normotension is a widely accepted routine practice until there
@@ -338,8 +328,6 @@ Post-reperfusion management: After the completion of the acute reperfusion thera
 <a id="p970"></a>**[p. 970]**
 
 ![Figure 62-5](hazzard8e_ch62_figure-62-5_p970.webp)
-
-*Figure 62-5, printed p. 970.*
 
 is more robust data available. Similarly, hyperglycemia has been shown to be associated with poor stroke outcomes, and the patients admitted to the hospital who have severe hyperglycemia should be on standardized insulin protocols to treat and closely monitor their regular blood sugars. The Stroke Hyperglycemia Insulin Network Effort (SHINE) randomized controlled trial enrolled 1151 acute ischemic stroke patients and randomized nearly half of them to an interventional protocol with IV insulin to maintain blood sugar between 80 and 130 mg/dL and did not find any benefit in this group of patients when compared to the other half of the patients in the group that received standard care with subcutaneous insulin to maintain blood glucose between 80 and 179 mg/dL. Subsequently, intensive lowering of blood sugar is not currently recommended in routine practice caring for acute stroke patients. For patients who do not receive acute reperfusion therapies, maintaining cerebral perfusion pressures is critical, and the blood pressure is allowed to autoregulate with permissible systolic blood pressure (SBP) up to 220 mm Hg in the first 24 to 48 hours, subsequently aiming to gently lower blood pressure (with SBP goals of 160–180 mm Hg) within 24 to 72 hours of ischemic stroke onset. Close attention must be paid to the neurologic examination, as abrupt blood pressure drops may lead to hypoperfusion of an arterial territory at risk of infarction.
 

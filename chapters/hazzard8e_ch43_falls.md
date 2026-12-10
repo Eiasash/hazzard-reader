@@ -59,8 +59,6 @@ Both community and institutional studies have demonstrated consistent associatio
 
 ![Table 43-1](hazzard8e_ch43_table43-1_p635.webp)
 
-> *Table 43-1 (p. 635).*
-
 \*\*\*Strong evidence (consistently found in high-quality studies); \*\*moderate evidence (usually but not always found); \*weak evidence (occasionally but not usually found); and - little or no evidence (not found in published studies despite research to examine the issue).
 
 <a id="p636"></a>**[p. 636]**
@@ -94,8 +92,6 @@ Best practice guidelines recommend the Timed Up and Go (TUG) Test as a simple sc
 **Table 43-2 — Examples of validated fall-risk screening tools**
 
 ![Table 43-2](hazzard8e_ch43_table43-2_p637.webp)
-
-> *Table 43-2 (p. 637).*
 
 > *[sic — the study behind these cut-offs (Tiedemann 2008, the chapter's own reference) set them at 10 seconds or more for the Alternate Step Test and 12 seconds or more for five chair rises, and rated the tests' sensitivity and specificity for multiple falls poor to fair (55–69%); it did not test the Short Physical Performance Battery.]*
 
@@ -132,8 +128,6 @@ Most activities of daily life require concurrent motor execution together with a
 **Table 43-3 — Examples of effective exercise fall prevention strategies**
 
 ![Table 43-3](hazzard8e_ch43_table43-3_p638.webp)
-
-> *Table 43-3 (p. 638).*
 
 Exercise as a single intervention in certain high-risk populations, however, may not be an effective fall prevention strategy. Systematic review findings indicate that while exercise interventions are effective among <a id="p639"></a>**[p. 639]** people with Parkinson disease and those with cognitive impairment, they do not reduce fall rates among long-term stroke survivors or older people recently discharged from hospital.
 

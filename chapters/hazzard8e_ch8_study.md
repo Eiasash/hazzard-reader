@@ -43,7 +43,7 @@ Geriatric assessment extends the disease-oriented medical evaluation to cognitiv
 
 > Current practice (not the book): The Israeli Ministry of Health advises evaluating hearing as needed; the family physician can refer to an ear, nose and throat specialist or an audiologist.
 
-<p class="section-sources">Sources: <a href="?chapter=8#p118">Hazzard p. 118–119</a>; <a href="?chapter=8#book-table-8-1">Table 8-1</a>; <a href="https://me.health.gov.il/older-adult/services-rights/benefits-and-eligibilities/checkups/">Israeli Ministry of Health</a>.</p>
+<p class="section-sources">Sources: <a href="?chapter=8#p118">Hazzard p. 118–119</a>; <a href="?chapter=8#book-table-8-1">Table 8-1</a></p>
 
 ## Malnutrition and weight loss
 
@@ -61,7 +61,7 @@ Geriatric assessment extends the disease-oriented medical evaluation to cognitiv
 
 > Current practice (not the book): Albumin and prealbumin are negative acute-phase reactants with poor sensitivity and specificity and are not recommended as malnutrition indicators.
 
-<p class="section-sources">Sources: <a href="?chapter=8#p119">Hazzard p. 119–120</a>; Harrison 22e, pp. 2617–2618.</p>
+<p class="section-sources">Sources: <a href="?chapter=8#p119">Hazzard p. 119–120</a></p>
 
 ## Urinary incontinence
 
@@ -132,7 +132,7 @@ Unable to reach | 8.1 | p. 121
 
 **Abnormal mobility tests require diagnostic follow-up and treatment.** Detecting gait and balance disorders enables targeted interventions against falls, frailty, and disability. A 0.1-meter-per-second gait speed gain links to 12% lower mortality (hazard ratio 0.88, 95% CI 0.87–0.90). Acting on validated mobility screens is central to age-friendly care.
 
-<p class="section-sources">Sources: <a href="?chapter=8#p120">Hazzard p. 120–121</a>; <a href="?chapter=8#book-table-8-3">Table 8-3</a>; <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC9523684/">World Falls Guidelines, Age Ageing 2022</a>; James et al. <em>New England Journal of Medicine</em> 2021;385:e22 (https://doi.org/10.1056/NEJMvcm2009406; Reply 385:e76, PMC9671394); Studenski et al. <em>JAMA</em> 2011.</p>
+<p class="section-sources">Sources: <a href="?chapter=8#p120">Hazzard p. 120–121</a>; <a href="?chapter=8#book-table-8-3">Table 8-3</a></p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;q=mcq-04264ad2870fe33fb2ff62e0">Asked 1x · 2023</a></p>
 
 ## Medicines and polypharmacy
@@ -143,7 +143,7 @@ Unable to reach | 8.1 | p. 121
 
 > Current practice (not the book): Use Screening Tool of Older Persons' Prescriptions (STOPP)/Screening Tool to Alert to Right Treatment (START) version 3 and AGS Beers Criteria (2023) to reconcile medicines; avoid anticholinergics, especially oxybutynin, in dementia.
 
-<p class="section-sources">Sources: <a href="?chapter=8#p121">Hazzard p. 121</a>; <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC10447584/">STOPP/START version 3, 2023</a>; <a href="https://doi.org/10.1111/jgs.18372">AGS Beers Criteria, 2023</a>.</p>
+<p class="section-sources">Sources: <a href="?chapter=8#p121">Hazzard p. 121</a></p>
 
 ## Cognition and delirium
 
@@ -188,7 +188,7 @@ Unable to reach | 8.1 | p. 121
 
 **Use the Cornell Scale for Depression in Dementia.** Clinicians score this 19-item scale after interviewing both the patient and a caregiver or nurse. A Cornell score of 6 or more gives 93% sensitivity and 97% specificity for depression in dementia.
 
-<p class="section-sources">Sources: <a href="?chapter=8#p123">Hazzard p. 123</a>; <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC1495268/">Kroenke et al. 2001</a>; <a href="https://pubmed.ncbi.nlm.nih.gov/3337862/">Alexopoulos et al. 1988</a>.</p>
+<p class="section-sources">Sources: <a href="?chapter=8#p123">Hazzard p. 123</a></p>
 
 ## Function
 
@@ -275,7 +275,7 @@ Unable to reach | 8.1 | p. 121
 - Six physical tasks give up to 2 points: stooping, lifting 4.5 kg, reaching, small objects, 400-meter walk, heavy housework.
 - Health-related difficulty with shopping, money, walking across a room, light housework, or bathing scores 4 points.
 
-<p class="section-sources">Sources: <a href="?chapter=8#p123">Hazzard p. 123–126</a>; <a href="?chapter=8#book-figure-8-2">Figure 8-2</a>; <a href="?chapter=8#book-table-8-5">Table 8-5</a>; <a href="?chapter=8#book-table-8-6">Table 8-6</a>; Dalhousie CFS guidance, 2020; Saliba et al. 2001.</p>
+<p class="section-sources">Sources: <a href="?chapter=8#p123">Hazzard p. 123–126</a>; <a href="?chapter=8#book-figure-8-2">Figure 8-2</a>; <a href="?chapter=8#book-table-8-5">Table 8-5</a>; <a href="?chapter=8#book-table-8-6">Table 8-6</a></p>
 
 ## Social support, finances, environment and spirituality
 
@@ -360,7 +360,7 @@ Monitor progress via CGA team or primary care (p. 130) -> Reevaluate and revise 
 
 > Current practice (not the book): American Society of Clinical Oncology recommends geriatric assessment for all patients over 65 with cancer to guide systemic therapy, reducing grade 3–5 toxicity (51% versus 71%; relative risk 0.74) and falls.
 
-<p class="section-sources">Sources: <a href="?chapter=8#p118">Hazzard p. 118, 130–131</a>; <a href="?chapter=88#p1388">p. 1388, 1393</a>; <a href="https://doi.org/10.1002/14651858.CD006211.pub3">Ellis et al. Cochrane 2017</a>; <a href="https://pubmed.ncbi.nlm.nih.gov/29385235/">Cochrane 2018</a>; <a href="https://doi.org/10.1200/JCO.23.00933">ASCO 2023</a>; <a href="https://pubmed.ncbi.nlm.nih.gov/34741815/">GAP70+, Lancet 2021</a>.</p>
+<p class="section-sources">Sources: <a href="?chapter=8#p118">Hazzard p. 118, 130–131</a>; <a href="?chapter=88#p1388">p. 1388, 1393</a>; <a href="https://doi.org/10.1002/14651858.CD006211.pub3">Ellis et al. Cochrane 2017</a></p>
 
 ## Book quirks
 
@@ -422,8 +422,6 @@ Monitor progress via CGA team or primary care (p. 130) -> Reevaluate and revise 
 <p class="study-question-row"><a href="?chapter=bank&amp;q=mcq-04264ad2870fe33fb2ff62e0"><span>June 2023 Q50</span> Recognizing the chair-stand test</a> <a class="study-source-link" href="?chapter=8#p121" aria-label="8e teaching passage, p121">p121</a></p>
 
 <p class="study-question-row"><a href="?chapter=bank&amp;q=mcq-d197b64bdd5cccc4cb77d9b4"><span>June 2022 Q27</span> Assessment after cancer staging</a> <a class="study-source-link" href="?chapter=8#p128" aria-label="8e teaching passage, p128">p128</a></p>
-
-
 
 <details class="study-self-check" data-check-key="8s:1"><summary>How is office vision screening performed with a Snellen chart, and what defines failure?</summary>
 

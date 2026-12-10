@@ -110,7 +110,7 @@ yes: Request inpatient palliative care consultation on day 1 alongside active me
 no: Deliver primary palliative care and rescreen on subsequent days for surprise question, refractory symptoms, ICU stay >7 days, or goals and prognosis needs (p. 1082)
 ```
 
-<p class="section-sources">Sources: <a href="?chapter=70#p1080">Hazzard p. 1080–1082</a>, Figure 70-3; Harrison 22e p. 88; Weissman &amp; Meier, <em>J Palliat Med</em> 2011;14:17–23.</p>
+<p class="section-sources">Sources: <a href="?chapter=70#p1080">Hazzard p. 1080–1082</a>, Figure 70-3.</p>
 
 ## Community and outpatient palliative care
 
@@ -154,7 +154,7 @@ Access to outpatient clinics remains limited. Four operational barriers restrict
 
 > **Current practice (not the book):** 2024 ASCO guidelines extend early referral to hematologic cancers, phase I trials, and caregivers. Noncancer trials show fewer emergency visits (20% vs 24%) and hospitalizations (38% vs 42%).
 
-<p class="section-sources">Sources: <a href="?chapter=70#p1082">Hazzard p. 1082–1084</a>; <a href="https://pubmed.ncbi.nlm.nih.gov/38748941/">Sanders et al. <em>J Clin Oncol</em> 2024</a>; <a href="https://pubmed.ncbi.nlm.nih.gov/33048152/">Quinn et al. <em>JAMA</em> 2020</a>; Kluger et al. <em>JAMA Neurol</em> 2020.</p>
+<p class="section-sources">Sources: <a href="?chapter=70#p1082">Hazzard p. 1082–1084</a>; Kluger et al. <em>JAMA Neurol</em> 2020.</p>
 
 ## Home-based palliative care
 
@@ -191,7 +191,7 @@ Widespread adoption still faces four systemic obstacles. Funding and workforce g
 - Workforce and staffing shortages
 - Lack of standardized quality metrics
 
-<p class="section-sources">Sources: <a href="?chapter=70#p1084">Hazzard p. 1084</a>; Soones et al. 2017.</p>
+<p class="section-sources">Sources: <a href="?chapter=70#p1084">Hazzard p. 1084</a></p>
 
 ## Long-term care facilities and hospice
 
@@ -238,7 +238,7 @@ In Israel, end-of-life decisions follow the **Dying Patient Law (2005)**. The la
 | **Prohibited vs permitted actions** | Prohibits active euthanasia, assisted suicide, and stopping continuous treatment (such as mechanical ventilation); permits withholding new treatment and non-renewal of cyclic treatment |
 | **Advance directives and proxy** | Valid for **5 years** and renewable |
 
-<p class="section-sources">Sources: <a href="?chapter=70#p1084">Hazzard p. 1084–1086</a>; Miller et al. 2016; <a href="https://pubmed.ncbi.nlm.nih.gov/27893131/">Kavalieratos et al. <em>JAMA</em> 2016</a>; <a href="https://pubmed.ncbi.nlm.nih.gov/20818875/">Temel et al. <em>NEJM</em> 2010</a>; <a href="https://pubmed.ncbi.nlm.nih.gov/25800768/">Bakitas et al. <em>J Clin Oncol</em> 2015</a>; Harrison 22e pp. 76, 88; Israeli Dying Patient Law (2005).</p>
+<p class="section-sources">Sources: <a href="?chapter=70#p1084">Hazzard p. 1084–1086</a>; Miller et al. 2016.</p>
 
 ## Book quirks
 

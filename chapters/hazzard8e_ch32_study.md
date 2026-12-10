@@ -41,7 +41,7 @@ Treat **mild oropharyngeal candidiasis** for 7 to 14 days with topical agents. U
 
 Moderate-to-severe disease requires oral fluconazole 100 to 200 mg daily for 7 to 14 days. Always disinfect dentures alongside antifungal therapy for denture-related candidiasis.
 
-<p class="section-sources">Sources: Hazzard 8e, <a href="?chapter=32#p453">pp. 453–454</a>, <a href="?chapter=32#p458">p. 458</a>; Harrison 22e, pp. 260, 262–267; <a href="https://www.idsociety.org/practice-guideline/candidiasis/">Infectious Diseases Society of America (IDSA) Candidiasis Guideline, 2016</a>.</p>
+<p class="section-sources">Sources: Hazzard 8e, <a href="?chapter=32#p453">pp. 453–454</a>, <a href="?chapter=32#p458">p. 458</a></p>
 
 ## Tooth loss and dental caries
 
@@ -78,7 +78,7 @@ Untreated lesions appear orange to dark brown. They cause pain, chewing difficul
 
 Clinicians debride and restore early lesions using amalgam, composite resin, or fluoride-releasing glass ionomers. Missing teeth are replaced with dentures, crowns, bridges, or implants. Match every prosthesis to what the patient can reliably wear and clean.
 
-<p class="section-sources">Sources: Hazzard 8e, <a href="?chapter=32#p454">pp. 454–456</a>; Harrison 22e, pp. 260–261, 267.</p>
+<p class="section-sources">Sources: Hazzard 8e, <a href="?chapter=32#p454">pp. 454–456</a></p>
 
 ## Periodontium and periodontal diseases
 
@@ -123,7 +123,7 @@ Postsurgical healing is slower in older adults, but long-term outcomes match you
 
 > Current practice (not the book): Subgingival minocycline microspheres and subantimicrobial doxycycline (20 mg twice daily) are periodontitis adjuncts. Chlorhexidine 0.12% rinse treats gingivitis only. Systemic clindamycin and metronidazole are not routine; clindamycin carries substantial *Clostridioides difficile* risk.
 
-<p class="section-sources">Sources: Hazzard 8e, <a href="?chapter=32#p456">pp. 456–457</a>; Harrison 22e, pp. 260–261, 267, 1082, 1086; <a href="https://pubmed.ncbi.nlm.nih.gov/29926952/">Tonetti et al. 2018</a>; <a href="https://pubmed.ncbi.nlm.nih.gov/36383760/">Cao et al. Cochrane 2022</a>; Peridex, Arestin, and doxycycline prescribing information.</p>
+<p class="section-sources">Sources: Hazzard 8e, <a href="?chapter=32#p456">pp. 456–457</a></p>
 
 ## Salivary glands, hypofunction, and xerostomia
 
@@ -171,7 +171,7 @@ Protect teeth and mucosa with topical fluoride, at least twice-daily hygiene, li
 
 > Current practice (not the book): Pilocarpine treats radiation (5 mg three times daily) and Sjögren xerostomia (four times daily). Cevimeline treats Sjögren dry mouth only. Both are contraindicated in uncontrolled asthma, narrow-angle glaucoma, and acute iritis.
 
-<p class="section-sources">Sources: Hazzard 8e, <a href="?chapter=32#p457">pp. 457–458</a>; Harrison 22e, pp. 266–267, 2876–2879; Salagen and Evoxac prescribing information; American College of Rheumatology/European League Against Rheumatism (ACR/EULAR) 2016; <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC12013823/">British Society for Rheumatology Sjögren Guideline, 2025</a>.</p>
+<p class="section-sources">Sources: Hazzard 8e, <a href="?chapter=32#p457">pp. 457–458</a></p>
 
 ## Taste and smell
 
@@ -185,7 +185,7 @@ Clinicians must distinguish acute neurologic or infectious red flags from gradua
 
 Olfaction can be measured with the University of Pennsylvania Smell Identification Test. Management coordinates dental, medication, olfactory, and nutritional evaluation.
 
-<p class="section-sources">Sources: Hazzard 8e, <a href="?chapter=32#p457">pp. 457–459</a>; Harrison 22e, pp. 266, 315.</p>
+<p class="section-sources">Sources: Hazzard 8e, <a href="?chapter=32#p457">pp. 457–459</a></p>
 
 ## Oral mucosa, vesiculobullous diseases, and oral cancer
 
@@ -246,7 +246,7 @@ Oral squamous cell carcinoma carries the highest morbidity and mortality among m
 
 **Early tumors are often painless**, underscoring the 2- to 3-week biopsy rule. Tumors frequently hide in the floor of mouth, soft palate, retromolar pad, and ventral or lateral tongue. Before cancer surgery, radiation, or chemotherapy, clear all focal dental infections. Counsel patients about mucositis, salivary hypofunction, immunosuppression, and osteoradionecrosis.
 
-<p class="section-sources">Sources: Hazzard 8e, <a href="?chapter=32#p459">pp. 459–461</a>; Harrison 22e, pp. 261, 263, 266–267, 410–413; <a href="https://pubmed.ncbi.nlm.nih.gov/31329513/">Multinational Association of Supportive Care in Cancer/International Society of Oral Oncology/American Society of Clinical Oncology (MASCC/ISOO/ASCO), 2019</a>; <a href="https://pubmed.ncbi.nlm.nih.gov/35300956/">American Association of Oral and Maxillofacial Surgeons (AAOMS), 2022</a>; <a href="https://doi.org/10.1001/jamadermatol.2018.5049">Kridin & Bergman, 2019</a>.</p>
+<p class="section-sources">Sources: Hazzard 8e, <a href="?chapter=32#p459">pp. 459–461</a></p>
 
 ## Oral motor function and temporomandibular disorders
 
@@ -266,7 +266,7 @@ Evaluate painful jaw movement systematically before starting treatment. Distingu
 
 Start with reversible conservative measures. Options include analgesics, anti-inflammatories, muscle relaxants, physical therapy, and oral bite splints. Reserve surgery only for refractory painful joints.
 
-<p class="section-sources">Sources: Hazzard 8e, <a href="?chapter=32#p461">pp. 461–462</a>; Harrison 22e, pp. 265, 267.</p>
+<p class="section-sources">Sources: Hazzard 8e, <a href="?chapter=32#p461">pp. 461–462</a></p>
 
 ## Oral health, quality of life, and disparities
 
@@ -285,7 +285,7 @@ Under Israel's National Health Insurance Law, residents aged **72 years and olde
 | Prosthetics and mobile care (age 72+) | Immediate dentures; complete dentures every 7 years per jaw (up to 9 adjustments, up to 4 mandibular support implants); partial dentures every 4 years per jaw (up to 3 abutment crowns); mobile clinics for centers with 150 or more older adults |
 | Oncology dental preparation | Covered pre-treatment dental clearance before oncology therapy and oncologic antiresorptive therapy |
 
-<p class="section-sources">Sources: Hazzard 8e, <a href="?chapter=32#p453">p. 453</a>, <a href="?chapter=32#p462">pp. 462–464</a>; Harrison 22e, pp. 261, 267; Israeli National Health Insurance Law (1994), Second Addendum (age 72+ and oncology dental basket).</p>
+<p class="section-sources">Sources: Hazzard 8e, <a href="?chapter=32#p453">p. 453</a>, <a href="?chapter=32#p462">pp. 462–464</a></p>
 
 ## Nondental oral screening, referral, and dental premedication
 
@@ -315,7 +315,7 @@ Hazzard notes that antibiotic premedication is often considered for endocarditis
 | Unable to take oral (30–60 min prior) | Ampicillin 2 g, or cefazolin/ceftriaxone 1 g intramuscularly or intravenously |
 | Penicillin-allergic oral (30–60 min prior) | Cephalexin 2 g (avoid if anaphylaxis, angioedema, or urticaria), azithromycin or clarithromycin 500 mg, or doxycycline 100 mg (never clindamycin) |
 
-<p class="section-sources">Sources: Hazzard 8e, <a href="?chapter=32#p463">pp. 463–465</a>; Harrison 22e, p. 266; <a href="https://pubmed.ncbi.nlm.nih.gov/33853363/">American Heart Association (AHA) Scientific Statement, 2021</a> & AHA Wallet Card, 2026; <a href="https://pubmed.ncbi.nlm.nih.gov/25569493/">American Dental Association (ADA) Prosthetic Joints Guideline, 2015</a>.</p>
+<p class="section-sources">Sources: Hazzard 8e, <a href="?chapter=32#p463">pp. 463–465</a></p>
 
 ## Oral health in long-term care
 
@@ -330,7 +330,7 @@ Ideal oral hygiene occurs on waking, after meals, and at bedtime. When assistanc
 
 Schedule routine dental follow-up every 3 to 6 months, or annually for edentulous patients. Physicians should alert dental teams whenever major health changes occur. Facilities must provide dedicated space, time, and staff in-service training.
 
-<p class="section-sources">Sources: Hazzard 8e, <a href="?chapter=32#p465">pp. 465–466</a>; Harrison 22e, pp. 261, 267.</p>
+<p class="section-sources">Sources: Hazzard 8e, <a href="?chapter=32#p465">pp. 465–466</a></p>
 
 ## Book quirks
 

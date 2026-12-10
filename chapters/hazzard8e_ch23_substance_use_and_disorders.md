@@ -62,8 +62,6 @@ amount of cannabis use considered at-risk among adults is not clear in light of 
 
 <sup>a</sup>SUD is defined as a medical disorder in which two or more of the aforementioned listed symptoms are occurring in the last 12 months. The severity of the SUD diagnosis is defined by the number of the criteria met: mild 2–3, moderate 4–5, and severe 6 or more.
 
-*Data from Barry KL, Blow FC, Oslin DW. Substance abuse in older adults: review and recommendations for education and practice in medical settings. Subst Abus. 2002;23(Suppl 3): 105–131 and American Psychiatric Association. Diagnostic and Statistical Manual of Mental Disorders. 5th ed. Arlington (VA): American Psychiatric Publishing; 2013.*
-
 <a id="p319"></a>**[p. 319]**
 
 **Tobacco** Tobacco is the second most commonly used substance among older adults and is used primarily via smoking cigarettes. While over the last decade, cigarette smoking rates have gone down in the general adult population, they have remained stable in older adults. Data from NSDUH show the past-year use of tobacco has remained stable over the past 10 years among adults age 65 and older, with the past-year prevalence estimated to be 13% in 2019.

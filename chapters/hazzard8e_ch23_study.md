@@ -45,7 +45,7 @@ Unintentional misuse often stems from clinical and prescribing pitfalls. Key dri
 - Mixing prescriptions with over-the-counter (OTC) products
 - Continued long-term benzodiazepine prescribing despite contraindications (estimated prevalence 13% among older adults, with up to one-third using them long term)
 
-<p class="section-sources">Sources: <a href="?chapter=23#p317">Hazzard p. 317–319</a>; <a href="https://www.realfood.gov/documents/DGA.pdf">Dietary Guidelines for Americans, 2025–2030</a>.</p>
+<p class="section-sources">Sources: <a href="?chapter=23#p317">Hazzard p. 317–319</a></p>
 
 ## Risk factors, age-related vulnerability, and clinical presentation
 
@@ -108,7 +108,7 @@ Physical dependence develops within weeks of regular benzodiazepine use and is d
 
 > Current practice (not the book): With physical dependence, the 2025 American Society of Addiction Medicine (ASAM) guideline advises against abrupt benzodiazepine cessation. Taper by 5%–10% every 2–4 weeks (≤25% every 2 weeks) with psychosocial support.
 
-<p class="section-sources">Sources: <a href="?chapter=23#p319">Hazzard p. 319–321</a>; <a href="?chapter=11#p169">Hazzard Ch. 11 p. 169</a>; Harrison 22e; AGS Beers Criteria (2023); <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC12463801/">Brunner et al. J Gen Intern Med 2025</a>.</p>
+<p class="section-sources">Sources: <a href="?chapter=23#p319">Hazzard p. 319–321</a>; <a href="?chapter=11#p169">Hazzard Ch. 11 p. 169</a></p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;q=mcq-a542a3a627e208dabd1e6265">Asked 1x · 2026</a></p>
 
 ## Nonstigmatizing communication, screening, and diagnosis
@@ -176,7 +176,7 @@ Several clinical pitfalls further obscure the diagnosis. Clinicians must watch f
 - Withdrawal can be subtle and protracted
 - Appropriately prescribed benzodiazepines or opioids cause physical dependence without SUD
 
-<p class="section-sources">Sources: <a href="?chapter=23#p318">Hazzard p. 318</a>, <a href="?chapter=23#p321">p. 321–323</a>; Harrison 22e.</p>
+<p class="section-sources">Sources: <a href="?chapter=23#p318">Hazzard p. 318</a>, <a href="?chapter=23#p321">p. 321–323</a></p>
 
 ## Psychosocial interventions, withdrawal care, and pharmacotherapy
 
@@ -254,7 +254,7 @@ Varenicline is the most effective single cessation agent. Varenicline plus NRT i
 
 Starting varenicline 1–2 weeks before the quit date increases quit rates. Give 0.5 mg daily on days 1–3, then 0.5 mg twice daily on days 4–7. Continue with 1 mg twice daily for 12 weeks.
 
-<p class="section-sources">Sources: <a href="?chapter=23#p323">Hazzard p. 323–326</a>; Harrison 22e; <a href="https://me.health.gov.il/mental-health/therapy-rehabilitation/public-care/addiction-treatment/substitution-centers/">Israel Ministry of Health (Substitution Centers)</a>; <a href="https://pharmaceuticalreg.health.gov.il/api/pharmaregistration/IsraelDrugs/Rishum01_19_702105524.pdf">Israel Ministry of Health (Nyxoid label)</a>.</p>
+<p class="section-sources">Sources: <a href="?chapter=23#p323">Hazzard p. 323–326</a></p>
 
 ## Follow-up and long-term outcomes
 

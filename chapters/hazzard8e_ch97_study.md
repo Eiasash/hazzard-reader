@@ -24,7 +24,7 @@ Weigh multimorbidity, polypharmacy, and functional goals before escalating thera
 
 > Current practice (not the book): Routine testosterone prescribing is not recommended for all men aged 65 years or older solely for low testosterone concentrations.
 
-<p class="section-sources">Sources: <a href="?chapter=97#p1525">Hazzard p. 1525–1527</a>; Endocrine Society testosterone guideline, 2018, recommendation 2.4.</p>
+<p class="section-sources">Sources: <a href="?chapter=97#p1525">Hazzard p. 1525–1527</a></p>
 
 ## Anterior pituitary: prolactin, incidentalomas, and hypopituitarism
 
@@ -114,7 +114,7 @@ Central diabetes insipidus is rare, and impaired thirst makes desmopressin diffi
 
 > Current practice (not the book): Central diabetes insipidus is now termed arginine vasopressin deficiency (AVP-D). Nephrogenic diabetes insipidus is termed arginine vasopressin resistance (AVP-R).
 
-<p class="section-sources">Sources: <a href="?chapter=97#p1529">Hazzard p. 1529–1530</a>; <a href="?chapter=39#p586">ch. 39 p. 586</a>; <a href="?chapter=82#p1270">ch. 82 p. 1270</a>; Harrison 22e, p. 3016.</p>
+<p class="section-sources">Sources: <a href="?chapter=97#p1529">Hazzard p. 1529–1530</a>; <a href="?chapter=39#p586">ch. 39 p. 586</a>; <a href="?chapter=82#p1270">ch. 82 p. 1270</a></p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;q=mcq-0f379d4cc1e8545a79a292fb">Asked 1x · 2020</a></p>
 
 ## Cushing syndrome
@@ -146,7 +146,7 @@ Screen every patient thoroughly for hidden exogenous glucocorticoids. Ask specif
 
 Endogenous Cushing syndrome (pituitary adenoma, adrenal tumor, or ectopic ACTH) is rare and requires endocrinology evaluation. Collaborate with prescribers to discontinue unnecessary corticosteroids or minimize doses while assessing bone protection. Always taper chronic therapy rather than stopping abruptly to prevent acute adrenal crisis.
 
-<p class="section-sources">Sources: <a href="?chapter=97#p1530">Hazzard p. 1530–1531</a>; Harrison 22e, pp. 3054, 3069.</p>
+<p class="section-sources">Sources: <a href="?chapter=97#p1530">Hazzard p. 1530–1531</a></p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;q=mcq-755606bb446afd8eb85ee844">Asked 1x · 2025</a></p>
 
 ## Adrenal insufficiency and stress-dose steroids
@@ -201,7 +201,7 @@ yes: Give 100 mg IM hydrocortisone immediately for NPO/vomiting, or parenteral s
 no: Oral sick-day rule: if fever ≥38.6 °C on maintenance hydrocortisone or chronic prednisone ≤10 mg/day, triple oral hydrocortisone (60 mg/day) for 3 days and seek care if unimproved; chronic prednisone >10 mg/day needs no sick-day increase (taper >1 mo courses slowly) (p. 1532)
 ```
 
-<p class="section-sources">Sources: <a href="?chapter=97#p1531">Hazzard p. 1531–1532</a>; <a href="?chapter=97#book-table-97-3">Table 97-3</a>; <a href="?chapter=51#p769">ch. 51 p. 769</a>; <a href="https://www.endocrine.org/clinical-practice-guidelines/primary-adrenal-insufficiency">Endocrine Society, 2016</a>; <a href="https://doi.org/10.1210/clinem/dgae250">ESE/Endocrine Society, 2024</a>; Harrison 22e, pp. 3068–3070.</p>
+<p class="section-sources">Sources: <a href="?chapter=97#p1531">Hazzard p. 1531–1532</a>; <a href="?chapter=97#book-table-97-3">Table 97-3</a>; <a href="?chapter=51#p769">ch. 51 p. 769</a></p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-0dd3353be9d7e981544cb1cf,mcq-76624b03e2c62f9093ab0142,mcq-d7379922f12176eafcb6759f,mcq-bbadbe9e5282d5e1d70af0eb">Asked 4x · 2026, 2023, 2022, 2020</a></p>
 
 ## Adrenal incidentaloma
@@ -229,7 +229,7 @@ Check 24-hour urine catecholamine metabolites or plasma free metanephrines when 
 
 > Current practice (not the book): Non-frail patients get a 1-mg overnight dexamethasone suppression test. Cortisol above 1.8 µg/dL (50 nmol/L) without Cushing signs defines mild autonomous cortisol secretion. Screen these patients for metabolic comorbidities.
 
-<p class="section-sources">Sources: <a href="?chapter=97#p1532">Hazzard p. 1532</a>; <a href="https://pubmed.ncbi.nlm.nih.gov/37318239/">ESE/ENSAT, 2023</a>; Harrison 22e, pp. 3063–3064.</p>
+<p class="section-sources">Sources: <a href="?chapter=97#p1532">Hazzard p. 1532</a></p>
 
 ## Endocrine hypertension: primary aldosteronism and pheochromocytoma
 
@@ -259,7 +259,7 @@ Because older adults benefit less reliably from surgery, starting **spironolacto
 
 **Pheochromocytoma** is very rare (under 5 per million yearly), though seen more often after age 50. Suspect it with new severe headaches or paroxysmal tachycardia, diaphoresis, and chest pain. Screen with 24-hour urine catecholamines or plasma free metanephrines only at baseline health without acute stress. Refer positive screens promptly for localization and surgery.
 
-<p class="section-sources">Sources: <a href="?chapter=97#p1532">Hazzard p. 1532–1533</a>; <a href="?chapter=82#p1270">ch. 82 p. 1270–1271</a>; <a href="https://pubmed.ncbi.nlm.nih.gov/40658480/">Endocrine Society, 2025</a>; Harrison 22e, pp. 3060–3062.</p>
+<p class="section-sources">Sources: <a href="?chapter=97#p1532">Hazzard p. 1532–1533</a>; <a href="?chapter=82#p1270">ch. 82 p. 1270–1271</a></p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;q=mcq-f7f1da57f641c281b8dd1d40">Asked 1x · 2024</a></p>
 
 ## Male hypogonadism and ovarian aging
@@ -314,7 +314,7 @@ Universal ovarian failure causes rapid BMD loss during the **first 3 to 5 years*
 
 > Current practice (not the book): Bone Health and Osteoporosis Foundation guidelines trigger vertebral imaging at 4 cm height loss. That replaces the 10-cm cutoff.
 
-<p class="section-sources">Sources: <a href="?chapter=97#p1533">Hazzard p. 1533–1536</a>; <a href="?chapter=97#book-table-97-4">Table 97-4</a>; <a href="?chapter=97#book-table-97-5">Table 97-5</a>; <a href="?chapter=97#book-table-97-6">Table 97-6</a>; <a href="?chapter=97#book-table-97-7">Table 97-7</a>; <a href="?chapter=36#p540">ch. 36 p. 540</a>; <a href="?chapter=51#p769">ch. 51 p. 769</a>; <a href="https://www.nejm.org/doi/10.1056/NEJMoa2215025">TRAVERSE, 2023</a>; Snyder et al. 2024; <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC9546973/">Bone Health and Osteoporosis Foundation, 2022</a>; Endocrine Society, 2018; Harrison 22e, pp. 3121–3122.</p>
+<p class="section-sources">Sources: <a href="?chapter=97#p1533">Hazzard p. 1533–1536</a>; <a href="?chapter=97#book-table-97-4">Table 97-4</a>; <a href="?chapter=97#book-table-97-5">Table 97-5</a>; <a href="?chapter=97#book-table-97-6">Table 97-6</a>; <a href="?chapter=97#book-table-97-7">Table 97-7</a>; <a href="?chapter=36#p540">ch. 36 p. 540</a>; <a href="?chapter=51#p769">ch. 51 p. 769</a></p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;q=mcq-f4c9254576a742f22bfe7d34">Asked 1x · 2025</a></p>
 
 ## Calcium homeostasis and primary hyperparathyroidism
@@ -374,7 +374,7 @@ yes: PTH-dependent: check 24-h urine Ca/Cr and 25-OH vitamin D -> for confirmed 
 no: Suppressed PTH (non-parathyroid hypercalcemia): evaluate for malignancy, multiple myeloma, vitamin D/calcitriol excess, or culprit drugs (p. 1538)
 ```
 
-<p class="section-sources">Sources: <a href="?chapter=97#p1536">Hazzard p. 1536–1539</a>; <a href="?chapter=97#book-figure-97-1">Figure 97-1</a>; <a href="?chapter=97#book-table-97-8">Table 97-8</a>; <a href="?chapter=97#book-table-97-9">Table 97-9</a>; <a href="?chapter=97#book-table-97-10">Table 97-10</a>; <a href="https://doi.org/10.1002/jbmr.4677">Fifth International Workshop, 2022</a>; Harrison 22e, pp. 364, 3268, 3278.</p>
+<p class="section-sources">Sources: <a href="?chapter=97#p1536">Hazzard p. 1536–1539</a>; <a href="?chapter=97#book-figure-97-1">Figure 97-1</a>; <a href="?chapter=97#book-table-97-8">Table 97-8</a>; <a href="?chapter=97#book-table-97-9">Table 97-9</a>; <a href="?chapter=97#book-table-97-10">Table 97-10</a></p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-474c586de9e8dcfbda4ad496,mcq-22e94436a9815853eed097a3,mcq-d0fbd7b7469793665d39657d,mcq-dda6ac411f9ab187b0ed6d34,mcq-cbefe6f6ea86d7a584e4cf49">Asked 5x · 2025, 2024, 2023</a></p>
 
 ## Vitamin D deficiency
@@ -432,7 +432,7 @@ Early biochemical toxicity (>90) | 90 | p. 1540
 Severe vitamin D toxicity (>150) | 150 | p. 1540
 ```
 
-<p class="section-sources">Sources: <a href="?chapter=97#p1539">Hazzard p. 1539–1540</a>; <a href="?chapter=97#book-table-97-11">Table 97-11</a>; <a href="https://doi.org/10.1111/jgs.12631">AGS, 2014</a>; <a href="https://doi.org/10.1210/clinem/dgae322">Endocrine Society, 2024</a>.</p>
+<p class="section-sources">Sources: <a href="?chapter=97#p1539">Hazzard p. 1539–1540</a>; <a href="?chapter=97#book-table-97-11">Table 97-11</a></p>
 
 ## Paget disease of bone
 
@@ -485,7 +485,7 @@ Skull (approx.) | 40% | p. 1541
 Proximal tibia and humerus (approx.) | 30% | p. 1541
 ```
 
-<p class="section-sources">Sources: <a href="?chapter=97#p1540">Hazzard p. 1540–1542</a>; <a href="?chapter=97#book-figure-97-2">Figure 97-2</a>; <a href="?chapter=97#book-figure-97-3">Figure 97-3</a>; <a href="?chapter=97#book-table-97-12">Table 97-12</a>; <a href="https://pubmed.ncbi.nlm.nih.gov/30806474/">Ralston et al. 2019</a>; Reclast prescribing information, sections 2.6–2.9 and 4; Harrison 22e, p. 3312.</p>
+<p class="section-sources">Sources: <a href="?chapter=97#p1540">Hazzard p. 1540–1542</a>; <a href="?chapter=97#book-figure-97-2">Figure 97-2</a>; <a href="?chapter=97#book-figure-97-3">Figure 97-3</a>; <a href="?chapter=97#book-table-97-12">Table 97-12</a></p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;q=mcq-f37f1403dad31e7fe082843a">Asked 1x · 2024</a></p>
 
 ## Book quirks

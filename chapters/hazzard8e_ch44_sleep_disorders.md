@@ -69,8 +69,6 @@ Many of the risk factors for OSA increase with age ( **Table 44-1** ). Estimates
 
 ![Table 44-1](hazzard8e_ch44_table44-1_p646.webp)
 
-> *Table 44-1 (p. 646).*
-
 A cohort between 2007 and 2010 of middle-aged adults has estimated moderate to severe SDB to occur in 6% of women and 13% men. Evidence suggests that OSA is underdiagnosed in the general population, particularly in women. If the rate of obesity and overweight continues to increase, the rates of SDB will also increase. Less is known about the epidemiology of SDB in an older population; however, most studies have shown that the risk of OSA increases with increasing age until the age of 70 at which time there is a plateau (Figure 44-4). Furthermore, premenopausal status appears to protect against OSA meaning that the gender discrepancy between men and women narrows in the older population. OSA may be more severe in African-American and Asian populations compared to the Caucasian population.
 
 The risk of CSA increases substantially with aging. CSA is two to three times more prevalent in those aged 65 to 90 than in those aged 39 to 64. Most likely this is due to the accrual of conditions that predispose to CSA such as congestive heart failure, atrial fibrillation, chronic kidney disease, and chronic pain conditions requiring opiates. It is estimated that upwards of 50% of patients with stable heart failure have some form of SDB. Many of these patients have a combination of CSA and OSA.
@@ -231,7 +229,7 @@ The primary long-acting dopamine agonists that are used for persistent RLS inclu
 
 ![Table 44-2](hazzard8e_ch44_table44-2_p653.webp)
 
-> *TABLE 44-2. Pharmacologic Treatment of PLMS/RLS (printed p. 653; book misprints "Gabapentin encarbil" [sic - enacarbil] and "Roxycodone" [sic - Roxicodone]).*
+> *[sic — book misprints "Gabapentin encarbil" [sic - enacarbil] and "Roxycodone" [sic - Roxicodone]]*
 
 Augmentation can sometimes be managed by giving an additional dose of dopamine agonist earlier in the day, switching to a different dopamine agonist, or preferably switching to a different class of medication. Other important side effects of dopamine agonists include daytime sleepiness, headaches, and nausea. Behavioral disinhibition is a potentially dangerous side effect that can threaten a patient’s livelihood. There is no evidence that tolerability of these agents changes with ageing.
 
@@ -429,8 +427,6 @@ Behavioral and nonpharmacologic interventions appear to have better long-term ef
 
 ![Table 44-4](hazzard8e_ch44_table44-4_p659.webp)
 
-> *Table 44-4 (p. 659).*
-
 <p class="caption-in-image"><sup>a</sup>1 = excellent to 5 = very poor; <sup>b</sup>1 = not tired to 5 = very tired.</p>
 
 Cognitive behavioral therapy for insomnia (CBT-I) has been recommended as the first-line treatment for all insomnia in adults by multiple practice guidelines.
@@ -446,8 +442,6 @@ Cognitive behavioral therapy for insomnia (CBT-I) has been recommended as the fi
 _Melatonin receptor agonists_ (eg, ramelteon) are approved for insomnia. Rather than activating GABA receptors, ramelteon is selective for the MT1/MT2 melatonin receptors. Ramelteon has been shown to reduce total sleep latency and increase sleep time in older adults, with fewer <a id="p660"></a>**[p. 660]** side effects.
 
 ![Table 44-5](hazzard8e_ch44_table44-5_p660.webp)
-
-> *Table 44-5 (p. 660).*
 
 However, somnolence, dizziness, headache, and fatigue can be side effects of this agent. Ramelteon does not seem to be associated with significant withdrawal or rebound insomnia effects. The major downside of ramelteon is that its lack of amnestic properties makes it somewhat less effective for subjective improvement in sleep.
 

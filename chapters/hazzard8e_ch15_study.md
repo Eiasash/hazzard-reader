@@ -51,7 +51,7 @@ Under GEDA, case discussions about a new drug or device do not qualify as geriat
 - Medication safety
 - Vulnerability
 
-<p class="section-sources">Sources: <a href="?chapter=15#p207">Hazzard p. 207–208</a>; <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC12476112/">GED Guidelines 2.0 development (2025)</a>; <a href="https://pubmed.ncbi.nlm.nih.gov/41146403/">GED Guidelines 2.0 Delirium (Feb 2026)</a>; APA Delirium Guideline (2025); <a href="https://brookdale.jdc.org.il/wp-content/uploads/2025/02/shnaton-2024-internet.pdf#page=137">Brookdale 2024, p. 135</a>; <a href="https://brookdale.jdc.org.il/wp-content/uploads/2025/12/Chapter2_2025.pdf">Brookdale 2025</a>.</p>
+<p class="section-sources">Sources: <a href="?chapter=15#p207">Hazzard p. 207–208</a></p>
 
 ## Delirium and cognitive screening
 
@@ -173,7 +173,7 @@ no: Screen for underlying cognitive impairment (AMT4, O3DY, or informant cAD8) a
 
 <div hidden data-study-aid="AMT4 orientation items" data-reader-metadata="study-aid"></div>
 
-<p class="section-sources">Sources: <a href="?chapter=15#p209">Hazzard p. 209–213</a>; <a href="?chapter=58#p880">Hazzard Ch 58 p. 880–884</a> (UB-CAM/3D-CAM); Han et al. <em>Ann Emerg Med</em> 2013 (DTS/bCAM); Han et al. 2015 (RASS); Sessler et al. 2002 (RASS); official 4AT v1.2.</p>
+<p class="section-sources">Sources: <a href="?chapter=15#p209">Hazzard p. 209–213</a>; <a href="?chapter=58#p880">Hazzard Ch 58 p. 880–884</a> (UB-CAM/3D-CAM).</p>
 
 ## Safeguarding and falls
 
@@ -298,7 +298,7 @@ no: Apply targeted delirium and fall safety measures rather than relying on gene
 Use an ED observation unit or transitional care nurse when extra testing, consults, or transition planning are needed (pp. 218–219)
 ```
 
-<p class="section-sources">Sources: <a href="?chapter=15#p214">Hazzard p. 214</a>, <a href="?chapter=15#p217">p. 217–218</a>; Carpenter et al. 2015 (ISAR/TRST/VIP meta-analysis); McCusker et al. 1999 (ISAR); Meldon et al. 2003 (TRST); Rockwood et al. 2005 and <a href="https://pubmed.ncbi.nlm.nih.gov/32336486/">Kaeppeli et al. 2020 (CFS)</a>; AGS Beers Criteria (2023) and AGS Alternatives (2025).</p>
+<p class="section-sources">Sources: <a href="?chapter=15#p214">Hazzard p. 214</a>, <a href="?chapter=15#p217">p. 217–218</a>; Carpenter et al. 2015 (ISAR/TRST/VIP meta-analysis); Rockwood et al. 2005 and <a href="https://pubmed.ncbi.nlm.nih.gov/32336486/">Kaeppeli et al. 2020 (CFS)</a></p>
 
 ## Geriatric emergency care alternatives
 
@@ -417,8 +417,6 @@ Improving emergency care for older adults does not require building a dedicated 
 <strong>Clinician education, individual prescribing feedback, and electronic clinical decision support</strong> to reduce potentially inappropriate medications; communicate deprescribing plans to usual clinicians. (<a href="?chapter=15#p218">p. 218</a>)
 
 </details>
-
-
 
 <details class="study-self-check" data-check-key="15s:recall-1"><summary>Which seven domains does geriatric emergency care evaluate at presentation and again at disposition?</summary>
 

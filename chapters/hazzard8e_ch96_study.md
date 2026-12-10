@@ -149,7 +149,7 @@ Qualitative platelet dysfunction impairs activation, adhesion, or aggregation de
 
 Underlying chronic liver disease and acute or chronic kidney disease also impair platelet function independently of platelet count. Renal dysfunction impairs platelet adhesion and aggregation mediated by adenosine diphosphate (ADP) and epinephrine.
 
-<p class="section-sources">Sources: <a href="?chapter=96#p1509">Hazzard p. 1509–1515</a>; Harrison 22e.</p>
+<p class="section-sources">Sources: <a href="?chapter=96#p1509">Hazzard p. 1509–1515</a></p>
 
 ## Venous thromboembolism
 
@@ -339,7 +339,7 @@ Active peptic ulcer disease, **platelets `<50 × 10⁹/L`**, and age `>85 years`
 
 Mechanical prophylaxis uses intermittent pneumatic compression (IPC) or graduated compression stockings. Use devices alone when bleeding risk is prohibitive. Combine mechanical and pharmacologic prophylaxis in high-risk orthopedic surgery.
 
-<p class="section-sources">Sources: <a href="?chapter=96#p1515">Hazzard p. 1515–1522</a>; Harrison 22e; <a href="https://pubmed.ncbi.nlm.nih.gov/37635643/">2023 ACR/EULAR APS Criteria</a>; <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC11034817/">EULAR APS 2019</a>; <a href="https://pubmed.ncbi.nlm.nih.gov/41490105/">ADJUST-DVT, JAMA 2026</a>; <a href="https://pubmed.ncbi.nlm.nih.gov/35964704/">CHEST 2022</a>; <a href="https://pubmed.ncbi.nlm.nih.gov/33007077/">ASH 2020 VTE</a>; <a href="https://pubmed.ncbi.nlm.nih.gov/33570602/">ASH 2021 Cancer VTE</a>; <a href="https://pubmed.ncbi.nlm.nih.gov/31380891/">PAUSE 2019</a>; <a href="https://pubmed.ncbi.nlm.nih.gov/38749032/">ANNEXA-I, NEJM 2024</a>.</p>
+<p class="section-sources">Sources: <a href="?chapter=96#p1515">Hazzard p. 1515–1522</a></p>
 
 ## Book quirks
 
@@ -442,8 +442,6 @@ Mechanical prophylaxis uses intermittent pneumatic compression (IPC) or graduate
 <strong>Padua ≥4 points defines high risk</strong> (32-fold higher VTE); active peptic ulcer, platelets &lt;50 × 10⁹/L, or age &gt;85 favor IPC or stockings alone. (<a href="?chapter=96#p1522">p. 1522</a>)
 
 </details>
-
-
 
 <details class="study-self-check" data-check-key="96s:recall-8"><summary>How do fibrinogen, von Willebrand factor, and PAI-1 change with normal aging?</summary>
 

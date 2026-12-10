@@ -68,7 +68,7 @@ Victim disability relates inconsistently to mistreatment. Instead, **perpetrator
 - Shared living arrangements and social isolation
 - External stress and prior family violence
 
-<p class="section-sources">Sources: <a href="?chapter=48#p720">Hazzard p. 720–722</a> (<a href="?chapter=48#book-table-48-2">Table 48-2</a>); <a href="https://pubmed.ncbi.nlm.nih.gov/28104184/">Yon et al. Lancet Glob Health, 2017</a></p>
+<p class="section-sources">Sources: <a href="?chapter=48#p720">Hazzard p. 720–722</a> (<a href="?chapter=48#book-table-48-2">Table 48-2</a>)</p>
 
 ## Why it happens: three theories
 
@@ -172,7 +172,7 @@ no: Rely on private history, collateral observations, multidisciplinary assessme
 
 Suppose a dehydrated patient with dementia arrives with hypernatremia, renal impairment, and hyperglycemia. Improved alertness after fluids does not resolve safety concerns. Reassess the patient directly and record who supplied each piece of history. Separate medical disposition from protection and mandatory reporting.
 
-<p class="section-sources">Sources: <a href="?chapter=48#p722">Hazzard p. 722–725</a> (<a href="?chapter=48#ch48-missed-care">missed care</a>, <a href="?chapter=48#ch48-easi">Figure 48-1</a>, <a href="?chapter=48#ch48-interview">interview</a>, <a href="?chapter=48#ch48-assessment">Table 48-3</a>); <a href="?chapter=15#p213">Hazzard ch. 15, p. 213</a>; <a href="https://pubmed.ncbi.nlm.nih.gov/19558476/">Wiglesworth et al. 2009</a>; <a href="https://pubmed.ncbi.nlm.nih.gov/32534832/">Rosen et al. 2020</a>; <a href="https://www.gov.il/BlobFolder/reports/preventing-elder-abuse-in-hospitals-and-hmo-training-manual/he/files_tutorials_preventing-elder-abuse-in-hospitals-and-hmo-training-manual_preventing-elder-abuse-in-hospitals-and-hmo-training-manual-d5.pdf#page=2">MoH training manual</a></p>
+<p class="section-sources">Sources: <a href="?chapter=48#p722">Hazzard p. 722–725</a> (<a href="?chapter=48#ch48-missed-care">missed care</a>, <a href="?chapter=48#ch48-easi">Figure 48-1</a>, <a href="?chapter=48#ch48-interview">interview</a>, <a href="?chapter=48#ch48-assessment">Table 48-3</a>); <a href="?chapter=15#p213">Hazzard ch. 15, p. 213</a>; <a href="https://pubmed.ncbi.nlm.nih.gov/19558476/">Wiglesworth et al. 2009</a>; <a href="https://pubmed.ncbi.nlm.nih.gov/32534832/">Rosen et al. 2020</a></p>
 
 ## Management: safety, capacity and support
 
@@ -237,7 +237,7 @@ Trauma-informed care maximizes patient control and limits re-traumatization. Emp
 
 The social worker forwards the report with a recommendation to the police. Police consult the social worker first unless immediate action is urgent. Hospitals must not discharge suspected victims until a safe plan is secured.
 
-<p class="section-sources">Sources: <a href="?chapter=48#p723">Hazzard p. 723–725</a> (<a href="?chapter=48#ch48-safety-plan">Table 48-4</a>, <a href="?chapter=48#ch48-capacity">capacity</a>); <a href="https://pubmed.ncbi.nlm.nih.gov/9701077/">Lachs et al. JAMA, 1998</a>; Israeli Penal Law 1977 (Sections 337, 362, 368A–368D, Amendment 152); MoH Circular 22/03 (2003); Public Health Regulations (1975); Protected Persons Law (1966); Prevention of Family Violence Law (1991); Legal Capacity and Guardianship Law (1962)</p>
+<p class="section-sources">Sources: <a href="?chapter=48#p723">Hazzard p. 723–725</a> (<a href="?chapter=48#ch48-safety-plan">Table 48-4</a>, <a href="?chapter=48#ch48-capacity">capacity</a>); <a href="https://pubmed.ncbi.nlm.nih.gov/9701077/">Lachs et al. JAMA, 1998</a></p>
 
 ## Mistreatment in long-term care
 

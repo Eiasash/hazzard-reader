@@ -62,13 +62,11 @@ Fibromyalgia patients are likely to describe a wide variety of nonmusculoskeleta
 
 ![Figure 103-1](hazzard8e_ch103_figure-103-1_p1645.webp)
 
-*Figure 103-1 — printed p. 1645.*
-
 <a id="p1646"></a>**[p. 1646]**
 
 ![Table 103-1](hazzard8e_ch103_table-103-1_p1646.webp)
 
-*Table 103-1 — printed p. 1646.* *[sic — the book's own Figures 103-1 (p1645) and 103-2 (p1652), like the 2010 original (Wolfe 2010), give WPI 3–6 with SS ≥ 9 for the 2010/2011 criteria; the 4–6 band belongs to the 2016 revision only]*
+*[sic — the book's own Figures 103-1 (p1645) and 103-2 (p1652), like the 2010 original (Wolfe 2010), give WPI 3–6 with SS ≥ 9 for the 2010/2011 criteria; the 4–6 band belongs to the 2016 revision only]*
 
 Studies demonstrate that fibromyalgia may coexist in 17% of patients with osteoarthritis, 21% of patients with rheumatoid arthritis, and 37% of patients with systemic lupus erythematosus. Table 103-2 lists the symptoms and syndromes commonly associated with fibromyalgia.
 
@@ -85,8 +83,6 @@ The practitioner should review all medications when assessing the older adult wi
 <a id="p1647"></a>**[p. 1647]**
 
 ![Table 103-2](hazzard8e_ch103_table-103-2_p1647.webp)
-
-*Table 103-2 — printed p. 1647.*
 
 ## TREATMENT
 
@@ -106,13 +102,9 @@ Practitioners may favor SNRIs compared to TCAs for fibromyalgia as they have few
 
 ![Table 103-3](hazzard8e_ch103_table-103-3_p1648.webp)
 
-*Table 103-3 — printed p. 1648.*
-
 <a id="p1649"></a>**[p. 1649]**
 
 ![Table 103-4](hazzard8e_ch103_table-103-4_p1649.webp)
-
-*Table 103-4 — printed p. 1649.*
 
 We recommend starting duloxetine at 20 mg daily and increasing to 60 mg slowly over at least several weeks. If the practitioner decides to discontinue the drug, this also must be done slowly to avoid SNRI withdrawal syndrome. We recommend slowly decreasing the dose by no more than 50% at 1 to 2 weeks intervals. Standard recommendations for milnacipran are to start with 12.5 mg daily and slowly titrate to 50 mg bid. The authors of this chapter do not prescribe milnacipran for older adults because of lack of data in this age group.
 > Current practice (not the book): the duloxetine label starts fibromyalgia treatment at 30 mg once daily for 1 week, then 60 mg, and advises avoiding duloxetine with glomerular filtration rate below 30 mL/min (Beers: creatinine clearance below 30 mL/min); the milnacipran label halves the maintenance dose to 25 mg twice daily at creatinine clearance 5–29 mL/min and does not recommend it in end-stage renal disease — Cymbalta label, 2023; Savella label, 2025; AGS Beers Criteria, 2023.
@@ -137,25 +129,18 @@ Nonpharmacologic therapies for fibromyalgia include cognitive-behavioral techniq
 
 ![Table 103-5](hazzard8e_ch103_table-103-5_p1650.webp)
 
-*Table 103-5 — printed p. 1650.*
-
 <a id="p1651"></a>**[p. 1651]**
 
 ![Table 103-5 continued](hazzard8e_ch103_table-103-5-continued_p1651.webp)
-
-*Table 103-5 continued — printed p. 1651.*
 
 <a id="p1652"></a>**[p. 1652]**
 
 ![Figure 103-2](hazzard8e_ch103_figure-103-2_p1652.webp)
 
-*Figure 103-2 — printed p. 1652.*
-
 <a id="p1653"></a>**[p. 1653]**
 
 ![Table 103-6](hazzard8e_ch103_table-103-6_p1653.webp)
 
-*Table 103-6 — printed p. 1653.*
 > Current practice (not the book): citalopram is limited to 20 mg/day over 60 years (dose-dependent QT prolongation); fluoxetine to 80 mg/day, lower or less often in the elderly; venlafaxine doses are cut by 25%–50% at creatinine clearance 30–89 mL/min and by 50% or more in severe renal impairment or dialysis — Celexa label, 2023; Prozac label, 2026; Effexor XR label, 2023.
 
 Most therapists recommend individualizing programs based on patient abilities and symptoms. During pain flares, which may occur after physical exertion, exercise and daily routines should be modified but not ceased. Water aerobics may benefit those who have difficulty with traditional physical therapy. The evidence supporting strength training is not as robust as that for aerobic exercise. Strength training is beneficial for fibromyalgia patients who may be deconditioned and up to 30% weaker than control subjects.
@@ -163,8 +148,6 @@ Most therapists recommend individualizing programs based on patient abilities an
 Data support the benefits of coupling exercise programs with educational sessions and cognitive-behavioral techniques. Lectures on fibromyalgia and the benefits of exercise improve treatment outcomes.
 
 ![Table 103-7](hazzard8e_ch103_table-103-7_p1653.webp)
-
-*Table 103-7 — printed p. 1653.*
 
 <a id="p1654"></a>**[p. 1654]**
 
@@ -196,13 +179,9 @@ While substantial advances have been made, a full understanding of the etiology 
 
 ![Figure 103-3](hazzard8e_ch103_figure-103-3_p1655.webp)
 
-*Figure 103-3 — printed p. 1655.*
-
 <a id="p1656"></a>**[p. 1656]**
 
 ![Figure 103-4](hazzard8e_ch103_figure-103-4_p1656.webp)
-
-*Figure 103-4 — printed p. 1656.*
 
 Other hypotheses that emphasize dysfunctional recruitment of muscle fibers, such as prolonged contraction periods of small fibers due to submaximal loads (Cinderella hypothesis) or decreased relaxation times for postural muscles working in “shifts” (Shift hypothesis), have been proposed as well. Table 103-8 expands on the underlying mechanisms elucidated by the prevailing hypotheses on MPS pathogenesis.
 
@@ -224,8 +203,6 @@ Diagnosing MPS requires an accurate physical examination that relies on palpatio
 
 ![Table 103-8](hazzard8e_ch103_table-103-8_p1657.webp)
 
-*Table 103-8 — printed p. 1657.*
-
 Accurate diagnosis of MPS requires the use of precise physical examination technique, summarized in Table 103-9. Before examining the painful muscles, a general physical examination including comprehensive musculoskeletal, neurologic, and mobility examinations must be performed. These examinations must be carried out with an eye toward identifying abnormalities that create muscular dysfunction. Examples in the musculoskeletal examination include decreased motor strength, abnormal muscle tone, decreased range of motion of the hips, knees, cervical spine, and shoulders; congenital or acquired deformities such as scoliosis; kyphosis; and functional or actual leg length discrepancy. Inspection of the patient’s gait allows for an integrated assessment of body mechanics.
 
 Prior to palpating the musculature, the examiner should assess the movement of the skin over the subcutaneous tissues using very light palpation and simply gliding the skin in a direction that is perpendicular to the orientation of the involved muscle fibers. Patients with chronic MPS commonly have reduced skin movement over the involved region. After palpating the skin, the muscles should be examined. MTrPs are associated with the finding of a “nodule.” The MTrP may be large and easily palpable or small and difficult to identify; regardless, the muscle should be palpated thoroughly to search for the area of greatest tenderness. Sweeping hand motion is needed to appreciate taut bands and better elicits the radiating pain that is a pathognomonic feature of MTrPs.
@@ -233,8 +210,6 @@ Prior to palpating the musculature, the examiner should assess the movement of t
 <a id="p1658"></a>**[p. 1658]**
 
 ![Figure 103-5](hazzard8e_ch103_figure-103-5_p1658.webp)
-
-*Figure 103-5 — printed p. 1658.*
 
 While physical examination remains the procedure of choice for diagnosing MPS, it is difficult to standardize, and a number of other techniques have been evaluated. Intramuscular needling, surface electromyography-guided assessment, infrared thermography, ultrasound imaging, elastography, color Doppler, and laser Doppler flowmetry have been examined but all have drawbacks, and none is routinely used in clinical practice for the diagnosis of MPS.
 
@@ -247,8 +222,6 @@ Common presentations of MPS include cervicogenic headaches, piriformis MPS, trap
 Cervicogenic headaches are characterized by neck and pericranial pain and are often associated with structural abnormalities of the cervical spine, including osteoarthritis and facet arthrosis. Typically, cervicogenic headaches are unilateral in location and range from moderate to severe in intensity. While cervicogenic headaches lack the pulsating quality of migraine headaches, they may have migraine-associated features such as photophobia, phonophobia, nausea, vomiting, and dizziness.
 
 ![Table 103-9](hazzard8e_ch103_table-103-9_p1658.webp)
-
-*Table 103-9 — printed p. 1658.*
 
 Triggers include specific neck postures and movements especially in extension, extension with rotation toward the side of pain, on applying digital pressure to the involved facet regions, over the ipsilateral greater occipital nerve, or pressure applied to the cervical spine. Palpation of these neck muscles including paraspinal muscles, suboccipital muscles, and trapezius also may produce pain, which usually radiates through the head and may extend to the ipsilateral shoulder. MTrPs are usually found in the suboccipital, cervical, and shoulder musculature, and can also refer pain to the head when manually or physically stimulated. There are no neurologic findings of cervical radiculopathy, though the patient might report scalp paresthesia or dysesthesia.
 
@@ -278,7 +251,7 @@ These syndromes may be caused by MPS in the thoracolumbar paraspinal musculature
 
 ![Table 103-10](hazzard8e_ch103_table-103-10_p1660.webp)
 
-*Table 103-10 — printed p. 1660.* *[sic — the ACR clinical criteria for hip osteoarthritis (Altman 1991) are hip pain plus either internal rotation ≥ 15°, pain on internal rotation, morning hip stiffness ≤ 60 min and age > 50 years, or internal rotation < 15° with ESR ≤ 45 mm/h (hip flexion ≤ 115° if no ESR)]*
+*[sic — the ACR clinical criteria for hip osteoarthritis (Altman 1991) are hip pain plus either internal rotation ≥ 15°, pain on internal rotation, morning hip stiffness ≤ 60 min and age > 50 years, or internal rotation < 15° with ESR ≤ 45 mm/h (hip flexion ≤ 115° if no ESR)]*
 
 <a id="p1661"></a>**[p. 1661]**
 
@@ -312,8 +285,6 @@ An overview of MPS treatment is provided in Table 103-11 and Figure 103-6. Effec
 
 ![Table 103-11](hazzard8e_ch103_table-103-11_p1662.webp)
 
-*Table 103-11 — printed p. 1662.*
-
 ### Addressing Precipitating and Perpetuating Factors
 
 The factors that perpetuate MPS are typically multiple and develop over a long period of time, and each should be addressed to afford an optimal treatment. Lower back pain, for example, could be perpetuated by lumbar spondylosis, degenerative scoliosis, and hip arthritis. The physical factors that precipitate MPS may be overt such as a fall with direct trauma to the piriformis that causes piriformis syndrome or may be more subtle, such as a flare of knee osteoarthritis that alters gait and initiates TFL pain. Psychological stressors may also precipitate flares of MPS or act as perpetuating factors.
@@ -325,8 +296,6 @@ Patients who spend prolonged periods resting in static positions (eg, sitting, r
 <a id="p1663"></a>**[p. 1663]**
 
 ![Figure 103-6](hazzard8e_ch103_figure-103-6_p1663.webp)
-
-*Figure 103-6 — printed p. 1663.*
 
 <a id="p1664"></a>**[p. 1664]**
 

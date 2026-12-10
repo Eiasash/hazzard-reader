@@ -76,8 +76,6 @@ Selection of treatment for patients with MDS depends not only on disease risk st
 
 > *[sic — Table 95-1 prints the lowest marrow-blast band as “< 2” and the hemoglobin band scoring 0 as “> 10”, so a value of exactly 2% or 10 g/dL falls in no band; the IPSS-R bands are ≤ 2% blasts and ≥ 10 g/dL hemoglobin (Harrison 22e, Table 107-7, p. 817).]*
 
-*Table 95-1, printed p. 1485.*
-
 requiring assistance with instrumental activities of daily living (IADLs), impaired cognition, or mobility limitation were associated with higher likelihood to discontinue therapy early. Studies evaluating strategies for assessing frailty among MDS patients are presented in Table 95-3. Use of geriatric assessment and frailty screening can assist in treatment decision-making and guide supportive care.
 
 ### Treatment
@@ -88,21 +86,17 @@ Treatment strategies emphasize targeting higher-risk MDS and subgroups defined b
 
 > **[sic]** Table 95-2 prints "< 1.5–3.0" for the Low risk group; in the original IPSS-R scoring system the Low risk score range is > 1.5–3.0 (Very low is ≤ 1.5). [Greenberg et al., 2012](https://pubmed.ncbi.nlm.nih.gov/22740453/).
 
-*Table 95-2, printed p. 1485.* Many MDS patients are also at risk for iron overload due to transfusion dependence. Iron chelation therapy should be initiated for those with lower-risk MDS, ongoing transfusion dependence, and expected survival greater than 1 year.
+Many MDS patients are also at risk for iron overload due to transfusion dependence. Iron chelation therapy should be initiated for those with lower-risk MDS, ongoing transfusion dependence, and expected survival greater than 1 year.
 
 Patients in the higher-risk IPSS categories are more likely to experience morbidity related to cytopenias and to progress to acute leukemia in a shorter time interval from diagnosis. Hypomethylating agents which inhibit DNA methyltransferases (azacitidine and decitabine) represent the mainstay of treatment for most patients. Randomized studies with azacitidine compared to placebo have shown improvements in survival, quality of life, and a longer time to progression to acute leukemia, in patients with MDS. A survival advantage exists even for those greater than 75 years. The Food and Drug Administration (FDA) also approved decitabine for the treatment of higher-risk MDS. Decitabine decreases transfusion requirements and symptoms although has not shown a definitive survival benefit in randomized trials. A challenge for older adults using hypomethylating agents is myelosuppression which often worsens for several months before response is detectable. The duration of treatment can be challenging as well with most clinical trials treating for more than 6 months for all patients and more than 12 months for responders.
 
 ![Table 95-3](hazzard8e_ch95_table-95-3_p1485.webp)
-
-*Table 95-3, printed p. 1485.*
 
 *[sic — the book’s own [Figure 8-2, p124](?chapter=8#book-figure-8-2), gives nine grades; the clinician selects one.]*
 
 <a id="p1486"></a>**[p. 1486]**
 
 ![Table 95-4](hazzard8e_ch95_table-95-4_p1486.webp)
-
-*Table 95-4, printed p. 1486.*
 
 Patients with the 5q– syndrome, defined by a deletion of the long arm of chromosome 5 as the sole abnormality, tend to present with refractory, severe anemia, and a relatively normal platelet count. It is considered a more favorable MDS subset because a large percentage of patients do not progress to acute leukemia. Lenalidomide, an oral immunomodulatory drug, significantly decreases transfusion requirements and demonstrates reversal of cytogenetic abnormalities in patients with 5q– syndrome, which may translate into improved quality of life. The primary toxicity is myelosuppression which can result in dose reductions and dose delays. Careful attention to dosing is required with adjustments needed for mild impairment in renal function which is common among older adults. This drug is a standard of care treatment for transfusion-dependent patients with 5q– syndrome and reinforces the clinical and therapeutic importance of cytogenetic evaluation in MDS. Studies suggest it also has efficacy in patients with low-risk MDS without 5q deletion and may be considered for these patients as well if they are transfusion dependent.
 
@@ -117,8 +111,6 @@ AML is a disease of older adults, with a median age at diagnosis between 68 and 
 <a id="p1487"></a>**[p. 1487]**
 
 ![Figure 95-1](hazzard8e_ch95_figure-95-1_p1487.webp)
-
-*Figure 95-1, printed p. 1487.*
 
 The clinical signs and symptoms of AML can be varied and nonspecific. Patients usually present with evidence of bone marrow failure: anemia, thrombocytopenia, granulocytopenia. Fatigue, dyspnea, bleeding, fever, and infection are common upon presentation. Leukemic infiltration of tissues outside the bone marrow such as liver, spleen, skin, lymph nodes, and central nervous system (CNS) can produce a variety of other symptoms specific to the site of involvement. Some patients present with severe leukocytosis, which can produce symptoms of leukostasis as a result of a large blast fraction in the peripheral blood. Peripheral blood findings range from pancytopenia with or without circulating blasts cells to severe leukocytosis with circulating blasts typically with anemia and thrombocytopenia.
 
@@ -137,8 +129,6 @@ Age-related treatment disparity is due to both disease and patient-related facto
 <a id="p1488"></a>**[p. 1488]**
 
 ![Figure 95-2](hazzard8e_ch95_figure-95-2_p1488.webp)
-
-*Figure 95-2, printed p. 1488.*
 
 AML have a higher percentage of unfavorable cytogenetic abnormalities and a lower percentage of favorable cytogenetic abnormalities compared to younger patients. Unfavorable cytogenetic abnormalities are associated with decreased rates of remission and shortened overall survival. In addition, expression of MDR1, which confers resistance to chemotherapeutic agents, is more common in older AML patients. Older patients are more likely to have a secondary AML arising from underlying MDS, which is less responsive to standard therapy. Finally, age-related changes in the bone marrow microenvironment influence outcomes for older adults. Overall, AML in older patients is more resistant to available therapies, resulting in lower remission rates and higher chance of relapse after achieving remission. In addition, patient-factors such as comorbidity and functional limitations influence treatment tolerance. While older age (particularly > 75 years) is consistently associated with worse outcomes, treatment toxicity and benefit are inadequately predicted by age alone.
 
@@ -170,8 +160,6 @@ The disease characteristically proceeds through three phases: chronic (present i
 
 ![Table 95-5](hazzard8e_ch95_table-95-5_p1489.webp)
 
-*Table 95-5, printed p. 1489.*
-
 > **[sic]** Table 95-5 prints "Peripheral basophilia > 20%" and omits "unrelated to therapy" for thrombocytopenia < 100,000/µL; standard accelerated-phase criteria use ≥ 20% basophils and persistent thrombocytopenia < 100 × 10⁹/L unrelated to therapy (Harrison 22e, p. 838). Note also that the 2022 WHO 5th edition proposed removing accelerated phase in favor of high-risk chronic phase and blast phase.
 
 <a id="p1490"></a>**[p. 1490]**
@@ -196,8 +184,6 @@ The diagnosis of CLL requires presence of monoclonal B lymphocytes greater than 
 
 ![Table 95-6](hazzard8e_ch95_table-95-6_p1491.webp)
 
-*Table 95-6, printed p. 1491.*
-
 The differential diagnosis for B-CLL includes other mature B-lymphoproliferative disorders such as mantle cell lymphoma, prolymphocytic leukemia, hairy cell leukemia, and splenic lymphoma with villous lymphocytes. The clinical course and treatments differ widely for these disorders, particularly mantle cell lymphoma. Evaluation of clinical presentation, morphology, and immunophenotype is necessary to arrive at the correct diagnosis (Table 95-6). Inclusion of flow cytometric evaluation for cyclin D1 or FISH analysis for t(11:14) is essential to rule out mantle cell lymphoma.
 
 The original Rai classification (Table 95-7) implied an orderly progression from lymphocytosis alone to the successive development of adenopathy, organomegaly, and, eventually, anemia and thrombocytopenia. The prognostic importance of these variables has been confirmed although survival patterns differ primarily by the low-, intermediate-, and high-risk categories. Specific cytogenetic abnormalities correlate with prognosis. A 13q deletion is associated with a better prognosis, compared to deletions of 11q and 17p, which confer a worse prognosis.
@@ -205,8 +191,6 @@ The original Rai classification (Table 95-7) implied an orderly progression from
 Therapy for B-cell CLL is not considered curative and therefore has been reserved for patients who are symptomatic or who progress to develop cytopenias. Leukocytosis alone (stage 0) does not require therapy, because the prognosis of these patients is excellent in the absence of the other poor prognostic factors. The rate of increase of leukocytosis is a better indicator of disease activity than the absolute count. Leukostasis, associated with high circulating blast counts in acute leukemias, does not generally occur in this condition because most of the lymphocytes are mature, small cells.
 
 ![Table 95-7](hazzard8e_ch95_table-95-7_p1491.webp)
-
-*Table 95-7, printed p. 1491.*
 
 Treatment with systemic therapy or local radiation can be used to control symptoms in patients with stage I or II disease; however, symptomatic improvement does not appear to prolong survival. In contrast, patients with stage III or IV CLL have an improved survival with treatment.
 
@@ -250,8 +234,6 @@ World health organization classification system Although lymphoma classification
 
 ![Table 95-8](hazzard8e_ch95_table-95-8_p1493.webp)
 
-*Table 95-8, printed p. 1493.*
-
 and HTLV1), as well as increased the use of genetic features in diagnosis, such as cytogenetics and FISH in defining specific NHL entities.
 
 Etiology Despite an increasing understanding of biology, the cause of most lymphomas remains unknown. Mutational events inherent in the normal cell division process of lymphocytes are expected to result in a continuous random event rate. Increased incidences are associated with a personal family history of lymphoma, past radiation or chemotherapy treatment, immunosuppressive agents, smoking, and obesity. Environmental exposures to agricultural pesticides, hair dyes (prior to the 1980s), agent orange, and other dioxins accounted for an increased incidence of lymphoma in the central United States. Dysregulation of the immune system may precede a lymphoma diagnosis, with increased risk associated with autoimmune diseases (eg, rheumatoid arthritis, lupus, Sjögren syndrome, Hashimoto thyroiditis), solid organ transplantation, chronic immunosuppression, and celiac sprue. A number of infections have also been implicated in the pathogenesis of lymphomas, either as a consequence of immune dysregulation or chronic antigenic drive. Examples include human immunodeficiency virus (HIV), human T lymphoma atrophic virus *[sic — human T-lymphotropic virus]*
@@ -268,8 +250,6 @@ Evaluation and staging Evaluation of a patient with suspected lymphoma includes 
 
 ![Table 95-9](hazzard8e_ch95_table-95-9_p1494.webp)
 
-*Table 95-9, printed p. 1494.*
-
 > **[sic]** In the MALT lymphoma row, Table 95-9 prints "AP12/MALT, BCL-10" for t(11;18)(q21;q21); the fusion is API2/MALT1 (with the letter I, not numeral 1), whereas BCL10/IgH results from a separate t(1;14) translocation (Harrison 22e, Table 113-4, p. 860). Also note typographical slips "t(8;14)(q24;32)" (missing q before 32) and "t(14;18))(q32;q21)" (extra parenthesis).
 
 A biopsy is required for diagnosis and classification of NHL and HL. Generally, an excisional or incisional core lymph node biopsy is preferred given the requirements for increasingly complex pathologic diagnostic evaluations. Fine-needle aspiration is often helpful as an initial discriminator between reactive adenopathy, carcinoma, and lymphoma but is not adequate for identifying lymphoma subtype. Studies needed include morphologic assessment, immunohistochemical (IHC) staining, flow cytometry, FISH testing, cytogenetics, polymerase chain reaction (PCR) studies for clonality (immunoglobulin gene rearrangement studies for B-cell clonality, T-cell receptor gene rearrangements for T-cell lymphomas), and increasingly gene expression profiling (GEP). Functional imaging (eg, positron emission tomography [PET] scan) may direct the site of biopsy when discordant fluorodeoxyglucose (FDG) avidity is present, with the most metabolically active lesions generally representing the most aggressive biology.
@@ -285,8 +265,6 @@ Updated Lugano Classification 2015 The Lugano classification was published in 20
 recommendations for evaluation, staging, and response assessment for patients with HL and NHL (Table 95-10). The most salient changes included formal integration of PET scanning into initial staging for FDG-avid lymphomas, modification of the Ann Arbor terminology eliminating A/B qualifiers except for HL, and departure from routine bone marrow biopsy in DLBCL and HL based on functional imaging. FDG-PET utilizing the Deauville 5-point scale was integrated into response assessment. The Lugano revision of the staging criteria has suggested that bone marrow biopsy may not be necessary in most DLBCL or any HL if functional imaging fails to identify osseous lesions. One must acknowledge, however, that bone marrow involvement with indolent lymphoma is generally not evident on FDG-PET. A bone marrow biopsy should be performed if this knowledge alters clinical management (eg, identification of transformed biology).
 
 ![Table 95-10](hazzard8e_ch95_table-95-10_p1495.webp)
-
-*Table 95-10, printed p. 1495.*
 
 Clinical Risk Prognostic Models
 
@@ -307,8 +285,6 @@ Recently, a predictive model for DLBCL risk of CNS relapse was reported. This va
 ![Table 95-11](hazzard8e_ch95_table-95-11_p1496.webp)
 
 > **[sic]** Table 95-11 prints hemoglobin thresholds in g/L (< 12 g/L for FLIPI/FLIPI2 and < 10.5 g/L for IPS); the standard clinical units are g/dL (< 12 g/dL and < 10.5 g/dL). Table 95-11 also prints IPI extranodal sites as "ENS > 2" (classic IPI is > 1 extranodal site, i.e., ≥ 2 sites; Harrison 22e, Table 113-7, p. 861) and IPS white blood cell count as "WBC > 15" without units (standard IPS is ≥ 15,000/µL; Harrison 22e, p. 869).
-
-*Table 95-11, printed p. 1496.*
 
 Treatment In the older patient, establishing clinical and disease-associated risk predictors is an essential part of the assessment, but this evaluation still represents an incomplete clinical picture for the treating oncologist. With increasing age, the patient may have aging-associated risk factors that may be equally or more profound than the aforementioned lymphoma factors and ultimately define the range of therapeutic options. The oncogeriatric factors of life expectancy, comorbidity, frailty, and geriatric syndromes independently predict treatment-associated morbidity and mortality, and consequently become essential considerations when deriving a treatment strategy. Ultimately, these clinical concerns are most weighty when there is an aggressive histology that is potentially curable, but therapy is associated with very real risks. In recent years, several studies have identified frailty as a predictor of chemotherapy tolerance and survival. Geriatric assessments provide physicians with a tool to individualize decision-making based on factors beyond age and documented comorbidity. Further, there are modified chemotherapy regimens geared toward older or more frail patients, with the goal of reducing toxicity while optimizing survival. One example is a reduced dose version of the common combination of cyclophosphamide, doxorubicin hydrochloride (hydroxydaunorubicin), vincristine sulfate (Oncovin), and prednisone, or CHOP.
 
@@ -362,8 +338,6 @@ It is important to recognize the potential toxicity for CAR-T infusions. The com
 
 ![Table 95-12](hazzard8e_ch95_table-95-12_p1498.webp)
 
-*Table 95-12, printed p. 1498.*
-
 <a id="p1499"></a>**[p. 1499]**
 
 refractory DLBCL found that outcomes of response and survival were similar to slightly better for older versus younger patients (patients 65 years or older made up one-quarter of the trial cohort). However, the incidence of grade more than or equal to 3 neurologic toxicity was higher (44% vs 28%) in the older age cohort. Future studies are needed to identify which older patients are optimal candidates for CAR-T therapy through understanding of patient preferences, risk of toxicity, and functional status.
@@ -385,8 +359,6 @@ Chemoimmunotherapy Therapy for advanced-stage FL is generally indicated when the
 ![Table 95-13](hazzard8e_ch95_table-95-13_p1499.webp)
 
 > **[sic]** Table 95-13 prints β2-microglobulin as "B2M ≥ 3 g/dL"; the GELF criterion threshold is ≥ 3 mg/L (and the GELF cytopenia threshold is absolute neutrophil count [ANC] < 1.0 × 10⁹/L rather than total WBC < 1 × 10⁹/L).
-
-*Table 95-13, printed p. 1499.*
 
 Relapsed Disease At relapse, the selection of salvage regimens depends on the efficacy and tolerability of prior therapies. Rituximab is generally included if the benefit from initial therapy was more than 6 months, and data support maintenance rituximab in the relapsed setting as well. Radioimmunotherapy with <sup>90</sup>Y-ibritumomab tiuxetan and <sup>131</sup>I-tositumumab represents an effective approach and is a particular consideration in older patients with comorbidities not appropriate for chemotherapy. The oral phosphatidylinositol 3-kinase (PI3K) inhibitor idelalisib has proven safety and efficacy in relapsed indolent NHL refractory to rituximab and alkylators. Other aggressive options as used in relapsed/refractory DLBCL, such as ASCT or CAR-T therapy may be considered for select patients with short remission duration (< 2 years) from initial chemoimmunotherapy induction.
 
@@ -451,8 +423,6 @@ Definition MGUS is an asymptomatic premalignant condition characterized by the p
 ![Table 95-14](hazzard8e_ch95_table-95-14_p1502.webp)
 
 > **[sic]** In the Light chain MGUS row, Table 95-14 prints "Urinary monoclonal protein 500 mg/24 h" without the "<" symbol; IMWG criteria specify < 500 mg/24 h (whereas Smoldering myeloma is ≥ 500 mg/24 h). Table 95-14 and p. 1503 also print smoldering myeloma marrow plasma cells as "10%–60%" and myeloma as "> 60%" ("more than 60%"); 2014 IMWG criteria use non-overlapping ranges of 10% to < 60% for smoldering myeloma and ≥ 60% for multiple myeloma, plus additional SLiM myeloma-defining biomarkers (involved/uninvolved serum FLC ratio ≥ 100 with involved FLC ≥ 100 mg/L, or > 1 MRI focal lesion ≥ 5 mm; Harrison 22e, Table 116-1, p. 888).
-
-*Table 95-14, printed p. 1502.*
 
 <a id="p1503"></a>**[p. 1503]**
 

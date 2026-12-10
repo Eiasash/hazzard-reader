@@ -60,8 +60,6 @@ Healthy aging is associated with structural and functional changes in the lungs 
 
 **Table 81-1 — Respiratory impairments of the aging lung and COPD**
 
-> *Table 81-1 (p. 1238).*
-
 DLCO, diffusing capacity of the lung for carbon monoxide; FEV1, forced expiratory volume in 1 second; FRC, functional residual capacity; FVC, forced vital capacity; PA, pulmonary arterial; PEEPi, intrinsic positive end-expiratory pressure; RV, residual volume; TLC, total lung capacity; V̇a/Q̇, ventilation to perfusion ratio; V̇Emax, minute ventilation at maximal exercise.
 
 <sup>a</sup>The noted impairments occur in an otherwise healthy older person.
@@ -94,8 +92,6 @@ The pathogenesis of COPD is incompletely understood, especially in the context o
 Most of these studies addressed the early, initiating phases of COPD development. However, COPD develops over decades despite smoking cessation, thought to be due to “progression” and “consolidation” phases of disease in genetically susceptible hosts. **Table 81-2** summarizes current understanding of COPD pathogenesis, in which, in addition to the three key mechanisms noted above, accelerated aging, aberrant immune responses, dysregulated tissue repair, and chronic viral infection have emerging
 
 ![Table 81-2](hazzard8e_ch81_table81-2_p1239.webp)
-
-> *Table 81-2 (p. 1239).*
 
 CCL, chemokine (C-C motif) ligand; FOXO3, forkhead box O3; γ-H2AX, phosphorylated Histone 2A family member X; HDAC, histone deacetylase; HGF, hepatocyte growth factor; HMOX, heme-oxygenase; IL, interleukin; MCP, monocyte chemoattractant protein; MIF, macrophage migration inhibitory factor; MIP, macrophage inflammatory protein; MMP, matrix metalloproteases; MTOR, mammalian target of rapamycin; NRF-2, nuclear factor erythroid 2–related factor 2; RORα, retinoid orphan receptor alpha; Serpine, serpin peptidase inhibitor; SOD, superoxide dismutase; TIMP, tissue inhibitors of MMPs; TNF, tumor necrosis factor; VEGF, vascular endothelial growth factor.
 
@@ -145,8 +141,6 @@ Accordingly, the impairments imposed by advancing age and COPD (see **Tables 81-
 ![Table 81-3](hazzard8e_ch81_table81-3_p1242.webp)
 
 **Table 81-3 — Cardiovascular and musculoskeletal impairments of the aging person and COPD**
-
-> *Table 81-3 (p. 1242).*
 
 ## Diagnosis
 
@@ -206,8 +200,6 @@ FEV1/FVC. The ATS/ERS approach currently defines the LLN as the fifth percentile
 
 **Table 81-5 — Spirometric criteria for establishing and staging chronic airflow obstruction**
 
-> *Table 81-5 (p. 1244).*
-
 FEV1/FVC, ratio of forced expiratory volume in 1 second (FEV1) to forced vital capacity (FVC); LLN, lower limit of normal; NHANES III, Third National Health and Nutrition Examination Survey; %Pred, percent predicted (measured/predicted × 100). <sup>a</sup>Airflow obstruction is first established by FEV1/FVC, with severity thereafter staged by FEV1. <sup>b</sup>The use of prebronchodilator spirometric measures provides a more reasonable approach when establishing and staging airflow obstruction in older persons, with reversibility best evaluated by serial spirometry over time. <sup>c</sup>Defined by the fifth percentile distribution of reference values. <sup>d</sup>Calculated as: [(measured FEV1/FVC ÷ median FEV1/FVC)<sup>Lambda</sup> – 1] ÷ (lambda × sigma), wherein (1) median represents how the spirometric variable changes with a predictor variable (age and height); (2) sigma is the coefficient of variation, which models the spread of spirometric reference values; and (3) lambda, which models the departure from normality (skewness). GLI equations provide values for the median, lambda, and skewness, and are specific to sex and ethnicity. An FEV1/FVC Z-score of –1.64 defines the LLN as the fifth percentile distribution of Z-scores. <sup>e</sup>Calculated as: [(measured FEV1 ÷ median FEV1)<sup>Lambda</sup> – 1] ÷ (lambda × sigma). An FEV1 Z-score of –1.64 defines the LLN (fifth percentile), whereas –2.55 corresponds to the 0.5th percentile distribution of Z-scores. *[sic — the GOLD row merges GOLD grades 3 (30%–49%) and 4 (below 30%) into "< 50 %Pred"; the book's own p1262 uses very severe obstruction, FEV1 < 30% predicted.]*
 
 persons, however, this approach has two disadvantages. First, older persons have limited capacity to perform multiple FVC maneuvers, and may have an adverse response to an inhaled BD. Second, post-BD values have limited clinical relevance in distinguishing COPD from asthma, and have low reproducibility over time. Hence, the use of pre-BD values provides a reasonable approach when diagnosing and staging COPD in older persons where necessary, with limited reversibility best established by serial spirometry over time.
@@ -226,8 +218,6 @@ Given the limitations of spirometry alone in establishing the diagnosis of COPD,
 
 **Table 81-6 — Respiratory impairments that are commonly evaluated to establish a diagnosis of COPD**
 
-> *Table 81-6 (p. 1245).*
-
 relevant exposures, spirometry, and radiologic (CT scan) features all play a key role (see Further Reading). Use of such an approach leads to establishment of the diagnosis in a much larger population of people as compared with use of lung function testing alone. It would also have major implications for identification/selection/inclusion of participants for clinical trials of therapeutic interventions in COPD. Further research is needed to determine the impact of current therapies for COPD among those with chronic bronchitis and/or radiologic features of COPD without airflow obstruction, and those with PRISm. Currently, the diagnostic evaluation should assess additional respiratory impairments, as these further confirm COPD and are associated with adverse outcomes ( **Table 81-6** ).
 
 Lastly, several subgroups (“phenotypes”) of COPD with distinct features are recognized ( **Table 81-7** ). While the pathobiologic processes underlying these different groups is incompletely understood, combining the physiologic respiratory impairments with clinical and radiologic features further establishes clinical phenotypes and informs more personalized COPD-related treatment options and prognosis ( **Table 81-7** ). Additional assessments that should be made routinely include measurement of peripheral blood eosinophil count and serum α1-AT level (and phenotype), because these features both characterize patients and inform specific aspects of disease management.
@@ -241,8 +231,6 @@ Because of shared risk factors (eg, tobacco smoke) and sequelae of progressive c
 ![Table 81-7](hazzard8e_ch81_table81-7_p1246.webp)
 
 **Table 81-7 — COPD clinical subgroups (phenotypes)**
-
-> *Table 81-7 (p. 1246).*
 
 DLCO, diffusing capacity of the lung for carbon monoxide; OSA, obstructive sleep apnea.
 
@@ -303,27 +291,19 @@ The anticholinergic ipratropium is a short-acting inhaled bronchodilator, with l
 
 ![Table 81-10](hazzard8e_ch81_table81-10_p1249.webp)
 
-> *Table 81-10 (p. 1249).*
-
 <a id="p1250"></a>**[p. 1250]**
 
 ![Table 81-10](hazzard8e_ch81_table81-10_p1250.webp)
 
-> *Table 81-10 (p. 1250).*
-
 <a id="p1251"></a>**[p. 1251]**
 
 ![Table 81-10](hazzard8e_ch81_table81-10_p1251.webp)
-
-> *Table 81-10 (p. 1251).*
 
 <a id="p1252"></a>**[p. 1252]**
 
 <span id="exam-p1252-mcq-d70f2a703a025f91d3f9a0c2" data-exam-ids="mcq-d70f2a703a025f91d3f9a0c2" data-exam-read-page="1252" data-reader-metadata="exam"></span>
 
 ![Table 81-10](hazzard8e_ch81_table81-10_p1252.webp)
-
-> *Table 81-10 (p. 1252).*
 
 DPI, dry powder inhaler; HFA, hydrofluoroalkane; LABA, long-acting β2-selective agonist; LAMA, long-acting muscarinic antagonist; pMDI, pressurized metered-dose inhaler; PIF, peak inspiratory flow; SABA, short acting β2-agonist; SMI, soft-mist inhaler.
 
@@ -574,8 +554,6 @@ Inhaled BD, inhaled and systemic corticosteroids (where appropriate), and other 
 ![Table 81-14](hazzard8e_ch81_table81-14_p1263.webp)
 
 **Table 81-14 — Symptom burden and management in advanced COPD**
-
-> *Table 81-14 (p. 1263).*
 
 <sup>a</sup>Z-meds include eszopiclone, zaleplon, and zolpidem (nonbenzodiazepine GABA receptor agonists). *[sic — "Mucolytics (glycopyrrolate)": the book's own Table 81-10, p1250, lists glycopyrrolate as a long-acting anticholinergic (LAMA), not a mucolytic.]*
 

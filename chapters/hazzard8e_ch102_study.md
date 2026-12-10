@@ -47,7 +47,7 @@ yes: Treat duration >6 weeks as an ACR red flag for possible systemic disease an
 no: Recovery on expected benign timeline; focus on episodic recurrence and secondary osteoporotic fracture prevention (pp. 1630–1631)
 ```
 
-<p class="section-sources">Sources: <a href="?chapter=102#p1629">Hazzard pp. 1629–1630</a>; <a href="https://www.who.int/publications/i/item/9789240081789">WHO Chronic Primary LBP Guideline, 2023</a>.</p>
+<p class="section-sources">Sources: <a href="?chapter=102#p1629">Hazzard pp. 1629–1630</a></p>
 
 ## Etiology and clinical presentation
 
@@ -138,7 +138,7 @@ Mechanical pain ("unstable lumbar spine") causes **intermittent sharp lumbar pai
 
 Most studies show no link to back pain, though stiffness and spinal immobility can occur. Cervical dysphagia is rare, and no disease-modifying therapy is needed.
 
-<p class="section-sources">Sources: <a href="?chapter=102#p1630">Hazzard pp. 1630–1636</a>; <a href="?chapter=102#p1638">p. 1638</a>; <a href="?chapter=102#p1639">p. 1639</a>; <a href="?chapter=78#p1210">Hazzard Ch. 78 p. 1210</a>; <a href="https://pubmed.ncbi.nlm.nih.gov/26229122/">IDSA Native Vertebral Osteomyelitis Guideline, 2015</a>; Harrison 22e pp. 119–120, 128, 2172, 3292, 3297.</p>
+<p class="section-sources">Sources: <a href="?chapter=102#p1630">Hazzard pp. 1630–1636</a>; <a href="?chapter=102#p1638">p. 1638</a>; <a href="?chapter=102#p1639">p. 1639</a>; <a href="?chapter=78#p1210">Hazzard Ch. 78 p. 1210</a></p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-1524e05c07475dd26f840cbe,mcq-60e7630654ad0fc27ec35f4e,mcq-79bfe3e8ec7ff4a5fc6fbe82,mcq-8a514bfc5ba51ab24031b86b,mcq-e2a9158c86980c885a07c5d2,mcq-9512d5398ddbd032e93d9aa1">Asked 6x · 2026, 2025, 2023, 2022, 2020</a></p>
 
 ## Clinical evaluation, red flags, and imaging
@@ -241,7 +241,7 @@ Herniated nucleus pulposus (age > 60) | 36% | p. 1636
 Spinal stenosis (age > 60) | 21% | p. 1636
 ```
 
-<p class="section-sources">Sources: <a href="?chapter=102#p1631">Hazzard p. 1631</a>; <a href="?chapter=102#p1633">pp. 1633–1637</a>; Harrison 22e pp. 120–121, Table 18-4.</p>
+<p class="section-sources">Sources: <a href="?chapter=102#p1631">Hazzard p. 1631</a>; <a href="?chapter=102#p1633">pp. 1633–1637</a></p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-084128e675755a60218e946b,mcq-5499a1a5873a040ffca8d896,mcq-a41da8d2368fbd84594bf843,mcq-1dbdcd14969d75c22327d1d7">Asked 4x · 2024, 2022, 2021</a></p>
 
 ## Management, prevention, and therapeutic alliance
@@ -329,7 +329,7 @@ yes: Use cautious analgesics, optional 2- to 4-week calcitonin, and secondary an
 no: For lumbar spinal stenosis or mechanical back pain, continue PT, cautious analgesics, trigger modification, mood care, and a 5-element therapeutic alliance (epidural steroid trials show inconsistent results) -> if moderate-to-severe neurogenic claudication fails maximal conservative care, consider surgical decompression (best outcomes with good baseline health and low cardiovascular comorbidity) (pp. 1639–1640)
 ```
 
-<p class="section-sources">Sources: <a href="?chapter=102#p1637">Hazzard pp. 1637–1641</a>; <a href="https://pubmed.ncbi.nlm.nih.gov/30677181/">American Society for Bone and Mineral Research (ASBMR) Task Force, 2019</a>; <a href="https://www.who.int/publications/i/item/9789240081789">WHO Chronic Primary LBP Guideline, 2023</a>; American Geriatrics Society (AGS) Beers Criteria 2023; Harrison 22e pp. 126, 128, 3310; Friedly et al. N Engl J Med 2014; Weinstein et al. 2006/2008; Lurie et al. 2015.</p>
+<p class="section-sources">Sources: <a href="?chapter=102#p1637">Hazzard pp. 1637–1641</a></p>
 
 ## Book quirks
 

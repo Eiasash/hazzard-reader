@@ -10,7 +10,7 @@ Study summary of Chapter 34; the book and the full chapter are the reference.
 - Which Hebrew word loses the most distinctive consonant cues in high-frequency loss — [June 2025 Q26](?chapter=34#exam-p495-mcq-ca570710752bad38efb708ba). High-frequency loss particularly affects consonant discrimination.
 - When poor speech understanding despite well-fitted hearing aids warrants a cochlear implant evaluation — [June 2026 Q39](?chapter=34#ch34-implant-referral). A four-frequency pure-tone average (PTA4) of **60 decibels (dB) or higher** with inadequate aided speech understanding warrants referral to a cochlear implant center.
 
-<p class="section-sources">Sources: <a href="?chapter=34#p495">Hazzard p. 495</a>; <a href="https://doi.org/10.1056/NEJMcp2306778">Lin, NEJM 2024</a></p>
+<p class="section-sources">Sources: <a href="?chapter=34#p495">Hazzard p. 495</a></p>
 
 ## Family history and assessment
 
@@ -24,7 +24,7 @@ Bedside screening uses a whispered-voice test or audioscope, and otoscopy checks
 
 > Current practice (not the book): Sudden sensorineural hearing loss warrants urgent otolaryngology (ENT) evaluation within 3 days for early glucocorticoids; also refer for ear drainage, abnormal otoscopy, unremitting tinnitus, vertigo, or fluctuating or asymmetric loss.
 
-<p class="section-sources">Sources: <a href="?chapter=34#p489">Hazzard Ch. 34 pp. 489–491, 493</a>; <a href="?chapter=45#p673">Ch. 45 p. 673</a>; <a href="https://doi.org/10.1056/NEJMcp2306778">Lin, NEJM 2024, pp. 1506–1507</a></p>
+<p class="section-sources">Sources: <a href="?chapter=34#p489">Hazzard Ch. 34 pp. 489–491, 493</a>; <a href="?chapter=45#p673">Ch. 45 p. 673</a></p>
 
 ## Recognizing speech in noise
 
@@ -62,7 +62,7 @@ no: Optimize aid fit and compliance, use QuickSIN, slow speech, and reduce backg
 
 > Current practice (not the book): Over-the-counter (OTC) hearing aids suit adults with mild-to-moderate loss (PTA4 ≤60 dB) without clinician fitting; severe, sudden, unilateral, or red-flag loss still requires clinical evaluation and prescription devices.
 
-<p class="section-sources">Sources: <a href="?chapter=34#p499">Hazzard pp. 499–500, Fig. 34-6</a>; <a href="https://doi.org/10.1056/NEJMcp2306778">Lin, NEJM 2024, pp. 1509–1511</a></p>
+<p class="section-sources">Sources: <a href="?chapter=34#p499">Hazzard pp. 499–500, Fig. 34-6</a></p>
 
 ## Inner ear, brain and cognition
 
@@ -74,7 +74,7 @@ Observational studies link hearing loss to faster cognitive decline. One cohort 
 
 > Current practice (not the book): The ACHIEVE trial showed no overall 3-year cognitive benefit. Slower decline appeared only in higher-risk participants. Offer hearing care for communication, not dementia prevention.
 
-<p class="section-sources">Sources: <a href="?chapter=34#p492">Hazzard pp. 492–497, 500, Figs. 34-1–34-5</a>; <a href="https://doi.org/10.1016/S0140-6736(23)01406-X">ACHIEVE trial, 2023</a>; <a href="https://doi.org/10.1056/NEJMcp2306778">Lin, NEJM 2024, p. 1511</a></p>
+<p class="section-sources">Sources: <a href="?chapter=34#p492">Hazzard pp. 492–497, 500, Figs. 34-1–34-5</a></p>
 
 ## Prevention and emerging treatments
 
@@ -164,7 +164,6 @@ A Cochrane review found that hearing aids improve hearing-specific and health-re
 
 Results differed in a prespecified analysis of higher-risk participants. In that subgroup, hearing intervention slowed 3-year cognitive decline by 48%. Mean changes were −0.211 versus −0.402 standard deviation units.
 
-<p class="section-sources">Sources: <a href="https://doi.org/10.1056/NEJMcp2306778">Lin FR, N Engl J Med 2024;390(16):1505–1512</a></p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;q=mcq-4c92ab23f4ca6e471480cf69">Asked 1x · 2026</a></p>
 
 ## Summary
@@ -275,7 +274,7 @@ When well-fitted aids leave speech unintelligible, consider cochlear implantatio
 
 Improved hearing supports immediate communication, safety, and participation regardless of long-term cognitive effects. Observational studies linking hearing aids to delayed dementia diagnoses cannot exclude care-seeking confounding. Regenerative hair-cell therapy remains investigational because new cells must integrate precisely and form functional synapses.
 
-<p class="section-sources">Sources: <a href="?chapter=34#p489">Hazzard pp. 489–501, Tables 34-1–34-2, Figs. 34-1–34-6</a>; <a href="https://doi.org/10.1177/0194599816671491">American Academy of Otolaryngology–Head and Neck Surgery Foundation (AAO-HNSF), 2017</a></p>
+<p class="section-sources">Sources: <a href="?chapter=34#p489">Hazzard pp. 489–501, Tables 34-1–34-2, Figs. 34-1–34-6</a></p>
 
 ## Exam traps
 
@@ -291,7 +290,7 @@ Improved hearing supports immediate communication, safety, and participation reg
 - Antioxidant evidence is inconsistent. Small low-frequency folate gains in one Dutch trial do not prove **high-frequency hearing preservation**.
 - "I hear but cannot understand" may reflect central auditory dysfunction that amplification alone cannot fix.
 
-<p class="section-sources">Sources: <a href="?chapter=34#p489">Hazzard pp. 489–500</a>; <a href="https://doi.org/10.1056/NEJMcp2306778">Lin, NEJM 2024</a></p>
+<p class="section-sources">Sources: <a href="?chapter=34#p489">Hazzard pp. 489–500</a></p>
 
 ## Past exam questions
 

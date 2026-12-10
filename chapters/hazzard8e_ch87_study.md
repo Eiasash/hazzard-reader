@@ -54,7 +54,7 @@ Female excess equalizes after age 80. In long-term care, 50% to 74% of residents
 
 Asking only about frequency misses most cases because difficult evacuation dominates complaints. Always ask directly about straining, stool consistency, and rectal outlet delay. Review daily laxative users objectively.
 
-<p class="section-sources">Sources: <a href="?chapter=87#p1353">Hazzard p. 1353–1355</a>, <a href="?chapter=87#p1363">p. 1363</a>, <a href="?chapter=87#p1380">p. 1380</a>; <a href="?chapter=87#book-figure-87-1">Figure 87-1</a>; <a href="?chapter=87#book-table-87-1">Table 87-1</a>; <a href="?chapter=87#book-table-87-2">Table 87-2</a>; Rome IV/V.</p>
+<p class="section-sources">Sources: <a href="?chapter=87#p1353">Hazzard p. 1353–1355</a>, <a href="?chapter=87#p1363">p. 1363</a>, <a href="?chapter=87#p1380">p. 1380</a>; <a href="?chapter=87#book-figure-87-1">Figure 87-1</a>; <a href="?chapter=87#book-table-87-1">Table 87-1</a>; <a href="?chapter=87#book-table-87-2">Table 87-2</a></p>
 
 ## Colonic and anorectal pathophysiology
 
@@ -105,7 +105,7 @@ Pelvic floor dyssynergia is another common cause of outlet delay. History alone 
 
 Confirm the diagnosis with a targeted physical examination. For refractory cases, order anorectal manometry and a balloon expulsion test.
 
-<p class="section-sources">Sources: <a href="?chapter=87#p1356">Hazzard p. 1356–1358</a>, <a href="?chapter=87#p1364">p. 1364–1365</a>; <a href="?chapter=84#p1301">Ch. 84 p. 1301</a>, <a href="?chapter=84#p1304">p. 1304</a>; <a href="?chapter=87#book-table-87-4">Table 87-4</a>; <a href="?chapter=87#book-figure-87-2">Figure 87-2</a>; Harrison 22e.</p>
+<p class="section-sources">Sources: <a href="?chapter=87#p1356">Hazzard p. 1356–1358</a>, <a href="?chapter=87#p1364">p. 1364–1365</a>; <a href="?chapter=84#p1301">Ch. 84 p. 1301</a>, <a href="?chapter=84#p1304">p. 1304</a>; <a href="?chapter=87#book-table-87-4">Table 87-4</a>; <a href="?chapter=87#book-figure-87-2">Figure 87-2</a></p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-a106c2e93b7ced5d12e16004,mcq-6830feff40ac5bbc0903e834,mcq-4e388b7f6e0adb26bcb83894">Asked 3x · 2026, 2024</a></p>
 
 ## Risk factors
@@ -185,7 +185,7 @@ Stroke rehabilitation patients | 60% | p. 1360
 Hemodialysis patients | 63% | p. 1361
 ```
 
-<p class="section-sources">Sources: <a href="?chapter=87#p1357">Hazzard p. 1357–1361</a>, <a href="?chapter=87#p1370">p. 1370</a>, <a href="?chapter=87#p1375">p. 1375</a>; <a href="?chapter=87#book-table-87-5">Table 87-5</a>; AGS Beers Criteria 2023; Harrison 22e; <a href="https://pharmaceuticalreg.health.gov.il/api/pharmaregistration/IsraelDrugs/Rishum01_10_518598923.pdf#page=2">Israeli Pramin label</a>.</p>
+<p class="section-sources">Sources: <a href="?chapter=87#p1357">Hazzard p. 1357–1361</a>, <a href="?chapter=87#p1370">p. 1370</a>, <a href="?chapter=87#p1375">p. 1375</a>; <a href="?chapter=87#book-table-87-5">Table 87-5</a></p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-c35e64bb9f1ba0dc91fc878d,mcq-da57058ee45d9336a52750e4,mcq-e4acb3e9acd387f3ab55774a">Asked 3x · 2025, 2024, 2023</a></p>
 
 ## Complications and acute colonic emergencies
@@ -274,7 +274,7 @@ no: Perform endoscopic decompression if dilatation persists (p. 1362)
 After initial resolution: give PEG to reduce recurrence (p. 1362)
 ```
 
-<p class="section-sources">Sources: <a href="?chapter=87#p1356">Hazzard p. 1356</a>, <a href="?chapter=87#p1361">p. 1361–1363</a>, <a href="?chapter=87#p1365">p. 1365</a>, <a href="?chapter=87#p1376">p. 1376–1377</a>; <a href="?chapter=84#p1310">Ch. 84 p. 1310–1311</a>; <a href="?chapter=87#book-table-87-3">Table 87-3</a>; ASGE 2020; Harrison 22e p. 2590.</p>
+<p class="section-sources">Sources: <a href="?chapter=87#p1356">Hazzard p. 1356</a>, <a href="?chapter=87#p1361">p. 1361–1363</a>, <a href="?chapter=87#p1365">p. 1365</a>, <a href="?chapter=87#p1376">p. 1376–1377</a>; <a href="?chapter=84#p1310">Ch. 84 p. 1310–1311</a>; <a href="?chapter=87#book-table-87-3">Table 87-3</a></p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-811bbe2e4f19b983c1f44c2d,mcq-98debcd301b2d91929e937da,mcq-e4acb3e9acd387f3ab55774a,mcq-4aa2c99dfcccf398fd3aa8c9,mcq-9569f2b9b5070fcbd3eb7175">Asked 5x · 2025, 2024, 2023, 2022, 2020</a></p>
 
 ## Evaluation
@@ -344,7 +344,7 @@ Age, dementia, stroke, and tricyclics can impair bowel cleansing. Split-dose pre
 
 Never skip a digital rectal examination in dementia with apparent diarrhea. Always remember that an empty rectum never excludes proximal colonic loading.
 
-<p class="section-sources">Sources: <a href="?chapter=87#p1363">Hazzard p. 1363–1368</a>; <a href="?chapter=87#book-table-87-6">Table 87-6</a>; <a href="?chapter=87#book-figure-87-3">Figure 87-3</a>; <a href="?chapter=87#book-figure-87-4">Figure 87-4</a>; <a href="?chapter=87#book-figure-87-5">Figure 87-5</a>; Harrison 22e p. 313.</p>
+<p class="section-sources">Sources: <a href="?chapter=87#p1363">Hazzard p. 1363–1368</a>; <a href="?chapter=87#book-table-87-6">Table 87-6</a>; <a href="?chapter=87#book-figure-87-3">Figure 87-3</a>; <a href="?chapter=87#book-figure-87-4">Figure 87-4</a>; <a href="?chapter=87#book-figure-87-5">Figure 87-5</a></p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;q=mcq-9569f2b9b5070fcbd3eb7175">Asked 1x · 2020</a></p>
 
 ## Nonpharmacologic management
@@ -400,7 +400,7 @@ EMG biofeedback (6–12 months) | 80% | p. 1371
 Laxative control (6–12 months) | 22% | p. 1371
 ```
 
-<p class="section-sources">Sources: <a href="?chapter=87#p1366">Hazzard p. 1366–1371</a>; <a href="?chapter=87#book-table-87-7">Table 87-7</a>; <a href="?chapter=87#book-table-87-8">Table 87-8</a>; <a href="?chapter=87#book-figure-87-6">Figure 87-6</a>; AGA-ACG 2023.</p>
+<p class="section-sources">Sources: <a href="?chapter=87#p1366">Hazzard p. 1366–1371</a>; <a href="?chapter=87#book-table-87-7">Table 87-7</a>; <a href="?chapter=87#book-table-87-8">Table 87-8</a>; <a href="?chapter=87#book-figure-87-6">Figure 87-6</a></p>
 
 ## Pharmacologic management and stepwise regimens
 
@@ -507,7 +507,7 @@ yes: Step from glycerin to bisacodyl suppositories 15–30 min after breakfast (
 no: Hard impaction: clear firm rectal impaction manually plus tap-water enemas (never soapsuds), or clear proximal colonic impaction with oral PEG 0.5–2 L/day when toilet access is easy -> maintain with senna plus an osmotic laxative (pp. 1376, 1378)
 ```
 
-<p class="section-sources">Sources: <a href="?chapter=87#p1372">Hazzard p. 1372–1380</a>, <a href="?chapter=87#p1355">p. 1355</a>, <a href="?chapter=87#p1367">p. 1367–1368</a>; <a href="?chapter=87#book-table-87-7">Table 87-7</a>; <a href="?chapter=87#book-table-87-9">Table 87-9</a>; <a href="?chapter=87#book-table-87-10">Table 87-10</a>; <a href="?chapter=87#book-table-87-11">Table 87-11</a>; <a href="?chapter=87#book-figure-87-6">Figure 87-6</a>; AGA-ACG 2023; AGS Beers Criteria 2023; AGA 2019; Harrison 22e p. 98.</p>
+<p class="section-sources">Sources: <a href="?chapter=87#p1372">Hazzard p. 1372–1380</a>, <a href="?chapter=87#p1355">p. 1355</a>, <a href="?chapter=87#p1367">p. 1367–1368</a>; <a href="?chapter=87#book-table-87-7">Table 87-7</a>; <a href="?chapter=87#book-table-87-9">Table 87-9</a>; <a href="?chapter=87#book-table-87-10">Table 87-10</a>; <a href="?chapter=87#book-table-87-11">Table 87-11</a>; <a href="?chapter=87#book-figure-87-6">Figure 87-6</a></p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-9ae66d685bd288df1e1dae42,mcq-0b3a1e91eb40ee076419243b,mcq-0b0784b75b4373eb612a632d,mcq-a7ce378a3066d828eaecb394">Asked 4x · 2024, 2023, 2021</a></p>
 
 ## Book quirks

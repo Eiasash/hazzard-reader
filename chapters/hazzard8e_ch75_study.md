@@ -134,7 +134,7 @@ Severe AS average (5-yr) | 50% | p. 1151
 
 ![Echocardiographic classification of mild, moderate, and severe aortic stenosis (p. 1150)](hazzard8e_ch75_table75-1_p1150.webp)
 
-<p class="section-sources">Sources: <a href="?chapter=75#p1149">Hazzard p. 1149–1153</a> (<a href="?chapter=75#book-table-75-1">Table 75-1</a>, <a href="?chapter=75#book-table-75-2">Table 75-2</a>, <a href="?chapter=75#book-table-75-3">Table 75-3</a>, <a href="?chapter=75#book-figure-75-1">Figure 75-1</a>); 2020 ACC/AHA valvular heart disease guideline (Table 13); 2025 ESC/EACTS guideline (Section 8.5); NOTION 10-year trial (Eur Heart J 2024).</p>
+<p class="section-sources">Sources: <a href="?chapter=75#p1149">Hazzard p. 1149–1153</a> (<a href="?chapter=75#book-table-75-1">Table 75-1</a>, <a href="?chapter=75#book-table-75-2">Table 75-2</a>, <a href="?chapter=75#book-table-75-3">Table 75-3</a>, <a href="?chapter=75#book-figure-75-1">Figure 75-1</a>); 2020 ACC/AHA valvular heart disease guideline (Table 13).</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-92f1bc01da4974c018371e81,mcq-4f72edde12c83ecaea816428,mcq-65b34859cab672fc287d6c20,mcq-6773688c3c44df05d7ecb0b5,mcq-a48ff09dba8d7490a501c290,mcq-3e9b544b729728bac5b28c1c,mcq-d2c5ea7ebee8dc1b114cfb92,mcq-76fb4ce0edbbab9f1ac529f2,mcq-451247c9890caf3f339aeb4d,mcq-e4cde6058ec0e9998ca3d55c">Asked 10x · 2026, 2025, 2024, 2023, 2020</a></p>
 
 ## Aortic insufficiency
@@ -210,7 +210,7 @@ Asymptomatic chronic AI with normal LV carries 0.2% sudden death and about 3.5% 
 
 Once LV dysfunction begins, >25% per year develop symptoms, and adults >75 years deteriorate earlier. Without surgery, symptomatic mortality exceeds 10% yearly with angina and 20% yearly with heart failure. Heart failure mortality reaches 25% in NYHA III–IV versus 6% in NYHA II. Severe LV dysfunction carries ≥10% operative mortality and persistent postoperative dysfunction, favoring earlier referral.
 
-<p class="section-sources">Sources: <a href="?chapter=75#p1153">Hazzard p. 1153–1155</a>, <a href="?chapter=75#p1149">p. 1149</a> (<a href="?chapter=75#book-table-75-4">Table 75-4</a>, <a href="?chapter=75#book-table-75-5">Table 75-5</a>, <a href="?chapter=75#book-table-75-6">Table 75-6</a>); 2020 ACC/AHA valvular heart disease guideline; 2025 ESC/EACTS guideline (Section 7.4); Harrison's Principles of Internal Medicine (22e, p. 2046).</p>
+<p class="section-sources">Sources: <a href="?chapter=75#p1153">Hazzard p. 1153–1155</a>, <a href="?chapter=75#p1149">p. 1149</a> (<a href="?chapter=75#book-table-75-4">Table 75-4</a>, <a href="?chapter=75#book-table-75-5">Table 75-5</a>, <a href="?chapter=75#book-table-75-6">Table 75-6</a>); 2020 ACC/AHA valvular heart disease guideline.</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-8b25bc06ab666f9e2b1a5628,mcq-1ca54bc9605d926030d7d932">Asked 2x · 2024, 2021</a></p>
 
 ## Mitral stenosis
@@ -454,7 +454,7 @@ Specialized surgical and transcatheter valve options fit selected older patients
 - **Sutureless aortic valves:** speed implantation with larger orifices, yet still require open cardiopulmonary bypass
 - **Aortic valve repair:** suits normal leaflets (85% 10-year freedom from reoperation) rather than calcific disease
 
-<p class="section-sources">Sources: <a href="?chapter=75#p1160">Hazzard p. 1160–1163</a> (<a href="?chapter=75#book-table-75-12">Table 75-12</a>, <a href="?chapter=75#book-table-75-13">Table 75-13</a>, <a href="?chapter=75#book-table-75-14">Table 75-14</a>, <a href="?chapter=75#book-table-75-15">Table 75-15</a>); 2026 AHA prevention of infective endocarditis wallet card; 2020 ACC/AHA valvular heart disease guideline; 2025 ESC/EACTS guideline (Section 14.3.1.2); 2022/2023 CHEST perioperative anticoagulation guideline; Harrison's Principles of Internal Medicine (22e, p. 952); 2017 FRAILTY-AVR cohort.</p>
+<p class="section-sources">Sources: <a href="?chapter=75#p1160">Hazzard p. 1160–1163</a> (<a href="?chapter=75#book-table-75-12">Table 75-12</a>, <a href="?chapter=75#book-table-75-13">Table 75-13</a>, <a href="?chapter=75#book-table-75-14">Table 75-14</a>, <a href="?chapter=75#book-table-75-15">Table 75-15</a>); 2020 ACC/AHA valvular heart disease guideline; 2017 FRAILTY-AVR cohort.</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-de92a386e0ddf092e78f5d24,mcq-ca4ef9243406c07cf8276806,mcq-c1702190897fa5c2a444d31c">Asked 3x · 2025, 2021</a></p>
 
 ## Book quirks

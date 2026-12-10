@@ -35,8 +35,6 @@ Primary or idiopathic osteoporosis has been historically classified as postmenop
 
 ![Table 51-1](hazzard8e_ch51_table51-1_p760.webp)
 
-> *Table 51-1 (p. 760).*
-
 > *[sic — The osteopenia cell prints “≤1 but >−2.5”, with a missing minus sign in the upper boundary. Low bone mass has a T-score below −1.0 and above −2.5.]* [DXA practice guideline, 2024](https://pmc.ncbi.nlm.nih.gov/articles/PMC11732917/).
 
 ## Epidemiology
@@ -104,8 +102,6 @@ osteoclast/osteoblast interaction depends on the expression by osteoclast precur
 RANKL is mainly a cytoplasmic membrane-bound molecule; to a lesser extent, it is secreted. Mature osteoblasts and osteocytes also produce a decoy receptor for RANKL called osteoprotegerin (OPG). OPG competitively binds to RANKL and prevents the interaction between RANK and RANKL, thus decreasing osteoclastogenesis and osteoclastic bone resorption and increasing osteoclast apoptosis. More recently, a group of molecules known as ephrins has been identified as key players in regulating osteoblast/osteoclast interaction. This cellular communication is bidirectional and involves a trans-membrane ligand known as ephrinB2, expressed by osteoclasts, and its receptor EphB4 expressed by osteoblasts (see **Figure 51-4** ). This signaling seems to limit osteoclast activity while enhancing osteoblast differentiation. Consequently, osteoblastogenesis and osteoclastogenesis, along with corresponding bone formation and resorption, are tightly and ineluctably coupled. The differentiation and activation of both osteoblasts and osteoclasts depend critically on each other; however, recent evidence indicates that osteocytes also play an essential role in bone turnover by regulating osteoblast function and survival as well as osteoclast function; all modulated by hormones, growth factors, and mechanical forces.
 
 ![Table 51-2](hazzard8e_ch51_table51-2_p764.webp)
-
-> *Table 51-2 — Local factors regulating bone cell interaction and activity (p. 764).*
 
 ## Genetics
 
@@ -207,11 +203,7 @@ In most cases, secondary osteoporosis can be either prevented or treated if susp
 
 ![Table 51-3](hazzard8e_ch51_table51-3_p769.webp)
 
-> *Table 51-3 — Recommendations for evaluation of secondary causes of osteoporosis (p. 769).*
-
 ![Table 51-4](hazzard8e_ch51_table51-4_p769.webp)
-
-> *Table 51-4 — Risk factors for osteoporotic fracture (printed p. 769).*
 
 ## Evaluation
 
@@ -308,13 +300,9 @@ Bisphosphonates decrease bone resorption by inhibiting osteoclast action and sur
 
 ![Table 51-5](hazzard8e_ch51_table51-5_p774.webp)
 
-> *Table 51-5 (p. 774).*
-
 <a id="p775"></a>**[p. 775]**
 
 ![Table 51-5 continued](hazzard8e_ch51_table51-5b_p775.webp)
-
-> *Table 51-5 (continued) — Pharmacologic agents for the treatment of osteoporosis: hormone replacement therapy and SERMs (raloxifene, bazedoxifene) (p. 775). (Reproduced with permission from Zanker J, Duque G. Osteoporosis in Older Persons: old and New Players. J Am Geriatr Soc. 2019;67(4):831–840.)*
 
 Additionally, a subanalysis showed a decrease in the risk of nonvertebral fractures in those with femoral neck BMD ≤ −2.5. Alendronate treatment was equally effective in those ≤ 75 and those > 75 and reduced the risk of vertebral fracture by 51% and 38%, respectively after 12 months. There was not enough power to conduct subgroup analyses to determine if alendronate prevented hip fracture in older people (aged ≥ 75). The time to therapeutic benefit for alendronate in individuals ≥ 70 was calculated to be 8 months. Therefore, limited life expectancy in older and frail people should not delay the clinical decision to commence treatment. Furthermore, in a study of older women with osteoporosis living in residential aged care, alendronate treatment for 2 years was well tolerated and increased BMD at all sites.
 

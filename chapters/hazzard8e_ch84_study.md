@@ -116,7 +116,7 @@ Initial care prioritizes intravenous fluids and blood products. Once stabilized,
 
 Consider surgery for refractory bleeding, instability, or transfusion over **3 units** of packed red cells in 24 hours. Preoperative localization allows limited resection instead of blind total colectomy.
 
-<p class="section-sources">Sources: <a href="?chapter=84#p1302">Hazzard p. 1302–1303, 1306, 1314</a>; Harrison 22e p. 318, 2578–2580; American Gastroenterological Association (AGA) Clinical Practice Update (2021).</p>
+<p class="section-sources">Sources: <a href="?chapter=84#p1302">Hazzard p. 1302–1303, 1306, 1314</a></p>
 
 ## Diarrhea
 
@@ -193,7 +193,7 @@ Hazzard presents bezlotoxumab, a monoclonal antibody against toxin B, for refrac
 
 > Current practice (not the book): Bezlotoxumab was studied as an antibiotic adjunct in high-risk patients to reduce recurrence. It is not a treatment for refractory infection.
 
-<p class="section-sources">Sources: <a href="?chapter=84#p1304">Hazzard p. 1304–1305</a>; Harrison 22e p. 1082–1085; Infectious Diseases Society of America / Society for Healthcare Epidemiology of America (IDSA/SHEA) Update (2021); AGA Guidelines (2024, 2026).</p>
+<p class="section-sources">Sources: <a href="?chapter=84#p1304">Hazzard p. 1304–1305</a></p>
 
 ## Microscopic colitis
 
@@ -212,7 +212,7 @@ Roughly one-third respond to bulking agents or antidiarrheals like bismuth subsa
 
 Second-line options include mesalamine, sulfasalazine, immunomodulators, and anti-tumor necrosis factor (TNF) agents. Prednisone is poorly tolerated, and surgery is a last resort.
 
-<p class="section-sources">Sources: <a href="?chapter=84#p1305">Hazzard p. 1305–1306</a>; Harrison 22e p. 2561.</p>
+<p class="section-sources">Sources: <a href="?chapter=84#p1305">Hazzard p. 1305–1306</a></p>
 
 ## Inflammatory bowel disease late in life
 
@@ -280,7 +280,7 @@ Perform surveillance colonoscopy with random pancolonic biopsies **every 1 to 3 
 
 > Current practice (not the book): Perform annual or biennial surveillance starting 8 to 10 years after extensive colitis, or 12 to 15 years after proctosigmoiditis. Prefer chromoendoscopy in high-risk patients such as primary sclerosing cholangitis.
 
-<p class="section-sources">Sources: <a href="?chapter=84#p1306">Hazzard p. 1306–1309</a>; Harrison 22e p. 2555, 2565, 2568, 2570.</p>
+<p class="section-sources">Sources: <a href="?chapter=84#p1306">Hazzard p. 1306–1309</a></p>
 
 ## Small bowel ischemia
 
@@ -370,7 +370,7 @@ yes: Give neostigmine 1-2 mg IV or SC if no absolute contraindications (repeat o
 no: Continue conservative support and treat underlying illness (most recover, though overall in-hospital mortality approaches 30%) (p. 1311)
 ```
 
-<p class="section-sources">Sources: <a href="?chapter=84#p1310">Hazzard p. 1310–1311</a>; Harrison 22e p. 2487, 2593; American Society for Gastrointestinal Endoscopy (ASGE) Guideline (2020).</p>
+<p class="section-sources">Sources: <a href="?chapter=84#p1310">Hazzard p. 1310–1311</a></p>
 
 ## Lower gastrointestinal bleeding
 
@@ -398,7 +398,7 @@ Vascular ectasias are age-related degenerated submucosal veins caused by chronic
 
 Bleeding is painless and often chronic, though occasionally brisk. Endoscopic options include electrocoagulation, injection, heater probe, and argon plasma coagulation. Patients with bleeding ectasias and aortic stenosis (**Heyde syndrome**) often improve after aortic valve replacement.
 
-<p class="section-sources">Sources: <a href="?chapter=84#p1311">Hazzard p. 1311–1313</a>; Harrison 22e p. 318–320; ACG Lower GI Bleeding Guideline (2023).</p>
+<p class="section-sources">Sources: <a href="?chapter=84#p1311">Hazzard p. 1311–1313</a></p>
 
 ## Book quirks
 

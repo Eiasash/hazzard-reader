@@ -120,7 +120,7 @@ Movement disorders are classified by speed, regularity, and relation to posture 
 | **Tics** | Sudden coordinated movements or vocalizations | Tourette syndrome, drugs |
 | **Akathisia** | Inner restlessness with an urge to move | Drugs, encephalopathy, Parkinson disease, restless legs syndrome |
 
-<p class="section-sources">Sources: <a href="?chapter=9#p135">Hazzard pp. 135–137</a>; Harrison 22e, pp. 3508–3509; Bhatia et al. Mov Disord, 2018</p>
+<p class="section-sources">Sources: <a href="?chapter=9#p135">Hazzard pp. 135–137</a></p>
 
 ## Speech, mutism and aphasia
 
@@ -178,7 +178,7 @@ Confirm vision and object recognition before diagnosing anomia or alexia. Failin
 
 Most aphasias include alexia, though alexia with or without agraphia can occur in isolation. Mechanical agraphia results from paresis, apraxia, tremor, or chorea. Aphasic or disconnection agraphia reflects **Gerstmann syndrome** or corpus callosum injury. Gerstmann syndrome combines acalculia, agraphia, finger agnosia, and right–left disorientation.
 
-<p class="section-sources">Sources: <a href="?chapter=9#p133">Hazzard pp. 133</a>, <a href="?chapter=9#p137">137–140</a>; Harrison 22e, pp. 201–202</p>
+<p class="section-sources">Sources: <a href="?chapter=9#p133">Hazzard pp. 133</a>, <a href="?chapter=9#p137">137–140</a></p>
 
 ## Cognitive assessment
 
@@ -256,7 +256,7 @@ Hazzard's chapter lists no performance screens, though <a href="?chapter=8#book-
 
 > Current practice (not the book): A MoCA score ≥26/30 is normal (18–25 mild impairment; +1 point if ≤12 school years). For noticed cognitive decline, the Israeli Ministry of Health advises starting evaluation with the family physician.
 
-<p class="section-sources">Sources: <a href="?chapter=9#p136">Hazzard pp. 136</a>, <a href="?chapter=9#p139">139–142</a>; <a href="?chapter=8#p122">Ch. 8 p. 122</a>; Harrison 22e, p. 208; Galvin et al. Neurology, 2005; Nasreddine et al. J Am Geriatr Soc, 2005; <a href="https://me.health.gov.il/older-adult/keep-me-healthy/common-conditions/dementia-and-alzheimer/diagnosis/diagnosis/">Israeli Ministry of Health</a></p>
+<p class="section-sources">Sources: <a href="?chapter=9#p136">Hazzard pp. 136</a>, <a href="?chapter=9#p139">139–142</a>; <a href="?chapter=8#p122">Ch. 8 p. 122</a>; Galvin et al. Neurology, 2005</p>
 
 ## Neuropsychiatric assessment
 
@@ -297,7 +297,7 @@ Patients with Alzheimer disease typically lack insight into their deficits. By c
 
 Personality changes include egocentricity, rigidity, apathy, and poor emotional control. No brief personality scale exists, so clinicians use the **Neuroticism-Extroversion-Openness Five-Factor Inventory (NEO-FFI)**. Assess behavioral symptoms (irritability, depression, anxiety, hallucinations, delusions) with the long or short Neuropsychiatric Inventory (NPI).
 
-<p class="section-sources">Sources: <a href="?chapter=9#p141">Hazzard pp. 141–142</a>, <a href="?chapter=9#p148">148–149</a>; <a href="?chapter=61#p942">Ch. 61 p. 942</a>; Dinarvand et al. Diseases, 2026; Christoph et al. Brain Res Bull, 2025</p>
+<p class="section-sources">Sources: <a href="?chapter=9#p141">Hazzard pp. 141–142</a>, <a href="?chapter=9#p148">148–149</a>; <a href="?chapter=61#p942">Ch. 61 p. 942</a></p>
 
 ## Cranial nerves
 
@@ -395,7 +395,7 @@ The **spinal accessory nerve (XI)** supplies the upper trapezius and sternocleid
 
 The **hypoglossal nerve (XII)** innervates the tongue, which deviates toward the weak side on protrusion. Lateral tongue atrophy or fasciculations signal lower motor neuron disease. Bilateral spastic tongue weakness occurs in pseudobulbar palsy.
 
-<p class="section-sources">Sources: <a href="?chapter=9#p142">Hazzard pp. 142–146</a>; Harrison 22e, pp. 168, 221, 235, 3551, 3554–3556</p>
+<p class="section-sources">Sources: <a href="?chapter=9#p142">Hazzard pp. 142–146</a></p>
 
 ## Motor examination
 
@@ -430,7 +430,7 @@ The **Hoover test** is the most useful bedside sign of functional weakness or ma
 
 Tremor is categorized as rest (disappearing with action) or action and postural (<a href="?chapter=9#book-table-9-3">Table 9-3</a>). **Essential tremor** is a usually benign hereditary postural and action tremor affecting arms, legs, head, chin, or voice. It often improves with small amounts of alcohol and worsens with stress. Roughly half of patients have a family history, and standard treatments are beta-blockers (propranolol) and primidone.
 
-<p class="section-sources">Sources: <a href="?chapter=9#p137">Hazzard pp. 137</a>, <a href="?chapter=9#p146">146</a>; Harrison 22e, pp. 121, 3509</p>
+<p class="section-sources">Sources: <a href="?chapter=9#p137">Hazzard pp. 137</a>, <a href="?chapter=9#p146">146</a></p>
 
 ## Sensory, cerebellar and gait examination
 
@@ -462,7 +462,7 @@ Observe walking straight for at least **9 m**, turning, and passing through a na
 | **Myopathic** | Uses arms to rise from chair or climb stairs (Gowers sign) | Proximal myopathy, myasthenia gravis |
 | **Astasia-abasia** | Wildly lurching movements without falling | Psychosis, malingering |
 
-<p class="section-sources">Sources: <a href="?chapter=9#p134">Hazzard pp. 134</a>, <a href="?chapter=9#p146">146–148</a>; Harrison 22e, p. 172</p>
+<p class="section-sources">Sources: <a href="?chapter=9#p134">Hazzard pp. 134</a>, <a href="?chapter=9#p146">146–148</a></p>
 
 ## Reflexes and higher cortical function
 
@@ -484,7 +484,7 @@ Pathologic and primitive (frontal release) reflexes help localize cerebral disea
 
 Complete every neurologic examination with a **neurovascular assessment**. Auscultate for cranial and carotid bruits, palpate peripheral pulses, and measure lying, sitting, and standing blood pressure.
 
-<p class="section-sources">Sources: <a href="?chapter=9#p133">Hazzard pp. 133–134</a>, <a href="?chapter=9#p147">147–148</a>; Harrison 22e, pp. 208, 3381</p>
+<p class="section-sources">Sources: <a href="?chapter=9#p133">Hazzard pp. 133–134</a>, <a href="?chapter=9#p147">147–148</a></p>
 
 ## Dementia versus delirium
 
@@ -521,7 +521,7 @@ Nearly one-third of delirium cases are medication-related, most often from antic
 - **Psychotropics and neurologic agents:** antipsychotics, dopaminergic agents, lithium, phenytoin, and steroids
 - **Cardiovascular and other drugs:** histamine-2 (H2) blockers, digoxin, furosemide, clonidine, alpha-methyldopa, reserpine, nifedipine, propranolol, theophylline, cocaine, and phencyclidine
 
-<p class="section-sources">Sources: <a href="?chapter=9#p148">Hazzard pp. 148–149</a>; <a href="?chapter=58#p879">Ch. 58 p. 879</a>; Harrison 22e, p. 183</p>
+<p class="section-sources">Sources: <a href="?chapter=9#p148">Hazzard pp. 148–149</a>; <a href="?chapter=58#p879">Ch. 58 p. 879</a></p>
 
 ## Book quirks
 
@@ -642,8 +642,6 @@ Nearly one-third of delirium cases are medication-related, most often from antic
 <strong>Up to 20%–40% overall; 7%–80% prevalence and 8%–82% incidence by setting</strong>, because risk varies sharply across hospital units. (<a href="?chapter=9#p148">p. 148</a>)
 
 </details>
-
-
 
 <details class="study-self-check" data-check-key="9s:1"><summary>Which neurologic exam findings can be explained by normal aging alone?</summary>
 

@@ -83,7 +83,7 @@ AMDA is the Society for Post-Acute and Long-Term Care Medicine. Both AMDA and th
 
 Do not use ASB culture definitions as an invitation to screen asymptomatic patients. Likewise, never apply a voided threshold uncritically to a catheter specimen.
 
-<p class="section-sources">Sources: <a href="?chapter=106#p1699">Hazzard pp. 1699–1701</a>, <a href="?chapter=106#p1704">p. 1704</a>, <a href="?chapter=106#p1707">pp. 1707–1708</a> · <a href="?chapter=106#book-table-106-1">Table 106-1</a> · <a href="?chapter=106#book-table-106-5">Table 106-5</a> · <a href="?chapter=106#book-figure-106-1">Figure 106-1</a> · Harrison 22e pp. 1089–1092</p>
+<p class="section-sources">Sources: <a href="?chapter=106#p1699">Hazzard pp. 1699–1701</a>, <a href="?chapter=106#p1704">p. 1704</a>, <a href="?chapter=106#p1707">pp. 1707–1708</a> · <a href="?chapter=106#book-table-106-1">Table 106-1</a> · <a href="?chapter=106#book-table-106-5">Table 106-5</a> · <a href="?chapter=106#book-figure-106-1">Figure 106-1</a></p>
 
 ## Pathophysiology and risk factors
 
@@ -115,7 +115,7 @@ Diabetes mellitus has the strongest comorbid association across all ages. It inc
 | High PVR alone | Does not reliably predict UTI, never treat without symptoms |
 | *Staphylococcus aureus* or *Salmonella* without catheter | Suspect hematogenous seeding from bacteremia |
 
-<p class="section-sources">Sources: <a href="?chapter=106#p1701">Hazzard pp. 1701–1702</a> · Harrison 22e p. 1088</p>
+<p class="section-sources">Sources: <a href="?chapter=106#p1701">Hazzard pp. 1701–1702</a></p>
 
 ## Asymptomatic bacteriuria: whom to screen and treat
 
@@ -150,7 +150,7 @@ High-risk procedures include transurethral prostate or bladder surgery, ureteros
 
 > Current practice (not the book): Before routine nephrostomy tube exchange, check a urinalysis and reserve culture for suspected infection. Routine antibiotic prophylaxis remains debated.
 
-<p class="section-sources">Sources: <a href="?chapter=106#p1702">Hazzard pp. 1702–1703</a>, <a href="?chapter=106#p1707">pp. 1707–1708</a> · <a href="?chapter=106#book-table-106-2">Table 106-2</a> · Harrison 22e pp. 1086, 1092 · <a href="https://www.idsociety.org/practice-guideline/asymptomatic-bacteriuria/">IDSA ASB Guideline 2019</a> · <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC12963180/">Cardiovascular and Interventional Radiological Society of Europe (CIRSE) Standards 2026</a></p>
+<p class="section-sources">Sources: <a href="?chapter=106#p1702">Hazzard pp. 1702–1703</a>, <a href="?chapter=106#p1707">pp. 1707–1708</a> · <a href="?chapter=106#book-table-106-2">Table 106-2</a> · <a href="https://www.idsociety.org/practice-guideline/asymptomatic-bacteriuria/">IDSA ASB Guideline 2019</a></p>
 
 ## Community-dwelling older adults: presentation and evaluation
 
@@ -271,7 +271,7 @@ yes: Remove unnecessary catheter (if indwelling >2 wk, replace before culturing)
 no: Do not screen or treat catheter-associated asymptomatic bacteriuria (CA-ASB) unless traumatic urologic procedure is planned (p. 1707)
 ```
 
-<p class="section-sources">Sources: <a href="?chapter=106#p1700">Hazzard p. 1700</a>, <a href="?chapter=106#p1704">p. 1704</a>, <a href="?chapter=106#p1706">pp. 1706–1708</a> · <a href="?chapter=106#book-table-106-4">Table 106-4</a> · <a href="?chapter=106#book-table-106-5">Table 106-5</a> · <a href="?chapter=106#book-figure-106-1">Figure 106-1</a> · Harrison 22e pp. 1090, 1094 · SHEA, IDSA, and Association for Professionals in Infection Control and Epidemiology (APIC) CAUTI Update 2022</p>
+<p class="section-sources">Sources: <a href="?chapter=106#p1700">Hazzard p. 1700</a>, <a href="?chapter=106#p1704">p. 1704</a>, <a href="?chapter=106#p1706">pp. 1706–1708</a> · <a href="?chapter=106#book-table-106-4">Table 106-4</a> · <a href="?chapter=106#book-table-106-5">Table 106-5</a> · <a href="?chapter=106#book-figure-106-1">Figure 106-1</a></p>
 
 ## Microbiology
 
@@ -370,7 +370,7 @@ Amoxicillin-clavulanate (up to, second-line) | 7 | p. 1709
 High-risk cystitis (≤72 h response) | 7 | p. 1710
 ```
 
-<p class="section-sources">Sources: <a href="?chapter=106#p1708">Hazzard pp. 1708–1711</a> · <a href="?chapter=106#book-table-106-6">Table 106-6</a> · <a href="?chapter=106#book-table-106-7">Table 106-7</a> · Harrison 22e pp. 1089, 1093–1094 · <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC12478568/">AGS Beers Criteria 2023</a> · <a href="https://www.idsociety.org/practice-guideline/amr-guidance/">IDSA Resistant Gram-Negative Guidance 2026</a> · <a href="https://www.idsociety.org/practice-guideline/complicated-urinary-tract-infections/">IDSA Complicated UTI 2025</a></p>
+<p class="section-sources">Sources: <a href="?chapter=106#p1708">Hazzard pp. 1708–1711</a> · <a href="?chapter=106#book-table-106-6">Table 106-6</a> · <a href="?chapter=106#book-table-106-7">Table 106-7</a></p>
 
 ## Treating complicated UTI
 
@@ -406,7 +406,7 @@ yes: Hospitalize, relieve obstruction, and start IV ceftriaxone or ertapenem -> 
 no: Manage hemodynamically stable patient with support as outpatient: start oral fluoroquinolone for 5–7 days if local resistance ≤10%, or give 1 long-acting parenteral dose before a non-fluoroquinolone oral drug (or when local resistance >10%) -> narrow to culture susceptibilities (pp. 1711–1712)
 ```
 
-<p class="section-sources">Sources: <a href="?chapter=106#p1709">Hazzard p. 1709</a>, <a href="?chapter=106#p1711">pp. 1711–1712</a> · <a href="?chapter=106#book-table-106-6">Table 106-6</a> · Harrison 22e p. 1094 · <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC12478568/">AGS Beers Criteria 2023</a> · <a href="https://www.idsociety.org/practice-guideline/complicated-urinary-tract-infections/">IDSA Complicated UTI 2025</a></p>
+<p class="section-sources">Sources: <a href="?chapter=106#p1709">Hazzard p. 1709</a>, <a href="?chapter=106#p1711">pp. 1711–1712</a> · <a href="?chapter=106#book-table-106-6">Table 106-6</a></p>
 
 ## Postacute and long-term care residents: treatment
 
@@ -439,7 +439,7 @@ When warning signs match UTI, send urinalysis and cultures and start broad-spect
 
 For low-risk acute simple cystitis, AMDA recommends fewer than 7 days. Give 7 days for complicated UTI responding within 72 hours. Reserve 10 to 14 days for bacteremia or delayed response.
 
-<p class="section-sources">Sources: <a href="?chapter=106#p1711">Hazzard pp. 1711–1712</a> · <a href="?chapter=106#book-table-106-4">Table 106-4</a> · <a href="?chapter=106#book-figure-106-2">Figure 106-2</a> · <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC12478568/">AGS Beers Criteria 2023</a></p>
+<p class="section-sources">Sources: <a href="?chapter=106#p1711">Hazzard pp. 1711–1712</a> · <a href="?chapter=106#book-table-106-4">Table 106-4</a> · <a href="?chapter=106#book-figure-106-2">Figure 106-2</a></p>
 
 ## Preventing recurrent UTI
 
@@ -468,7 +468,7 @@ Cranberry proanthocyanidin (PAC) may block bacterial adherence, but clinical evi
 
 > Current practice (not the book): Daily D-mannose failed to reduce recurrent UTI in primary care. Methenamine hippurate was non-inferior to daily low-dose antibiotic prophylaxis in women, though frail-elderly data remain limited.
 
-<p class="section-sources">Sources: <a href="?chapter=106#p1713">Hazzard pp. 1713–1714</a> · Harrison 22e pp. 1088, 1095 · <a href="https://doi.org/10.1136/bmj-2021-0068229">ALTAR Trial 2022</a> · <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC11002776/">D-Mannose Trial 2024</a></p>
+<p class="section-sources">Sources: <a href="?chapter=106#p1713">Hazzard pp. 1713–1714</a></p>
 
 ## Preventing catheter-associated UTI
 

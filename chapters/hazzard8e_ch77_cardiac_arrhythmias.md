@@ -263,7 +263,7 @@ The available anticoagulation drugs include vitamin K antagonist (warfarin) and 
 
 ![Table 77-7](hazzard8e_ch77_table77-7_p1202.webp)
 
-> *Note (Table 77-7A, printed p. 1202): under Vascular disease, the table prints "primary MI" [sic - prior MI]; age tiers print "Age ≥ 65" (1 point) and "Age ≥ 75" (2 points) with maximum score 9 (mutually exclusive bands).*
+> *Note (Table 77-7A): under Vascular disease, the table prints "primary MI" [sic - prior MI]; age tiers print "Age ≥ 65" (1 point) and "Age ≥ 75" (2 points) with maximum score 9 (mutually exclusive bands).*
 
 A bleeding risk assessment using the HAS-BLED score has been shown to be clinically useful. Older patients with high-risk bleeding should be followed up frequently with routine labs such as cell count, liver, and renal function tests. With the use of DOAC, renal function should be evaluated before initiation and should be reevaluated at least annually or every 6 months or more frequently in those with renal insufficiency. To reduce the bleeding risk, modifiable risk factors must be addressed such as reduction of alcohol use, proper blood pressure control, and avoidance of NSAIDs and elimination of antiplatelet agents if possible. DOACs are contraindicated in advanced liver disease or liver failure with coagulopathy and should not be
 
@@ -286,7 +286,7 @@ The synopsis of recommendations for stroke prevention in AF is described in **Ta
 
 ![Table 77-8](hazzard8e_ch77_table77-8_p1203.webp)
 
-> *Note (Table 77-8, printed p. 1203): bullet 3 prints "CHA2D2-VASc" [sic - CHA2DS2-VASc].*
+> *Note (Table 77-8): bullet 3 prints "CHA2D2-VASc" [sic - CHA2DS2-VASc].*
 
 > *[sic — Table 77-8 gives a target INR of 2–3 for all valvular AF, mechanical valves included; the book's own Table 75-15, p. 1161, gives 2.5–3.5 for a mechanical mitral valve and for a mechanical aortic valve with atrial fibrillation.]*
 
@@ -304,7 +304,7 @@ Older patients without a history of AF frequently have implanted cardiac devices
 
 ![Table 77-9](hazzard8e_ch77_table77-9_p1204.webp)
 
-> *Table 77-9 (printed p. 1204). Note: column header prints "RTC" [sic - RCT]; dabigatran 150 mg prints "1.115%" [sic - 1.11% in RE-LY].*
+> *Note: column header prints "RTC" [sic - RCT]; dabigatran 150 mg prints "1.115%" [sic - 1.11% in RE-LY].*
 
 > Current practice (not the book): For stroke prevention in nonvalvular atrial fibrillation, the Israeli dabigatran label specifies 110 mg twice daily from age 80 and contraindicates treatment below a creatinine clearance of 30 mL/min. <span class="inline-cite-group">(<a href="https://pharmaceuticalreg.health.gov.il/api/pharmaregistration/IsraelDrugs/Rishum01_2_303937322.pdf#page=3">MoH label</a>)</span>
 
@@ -314,7 +314,7 @@ Older patients without a history of AF frequently have implanted cardiac devices
 
 ![Table 77-9](hazzard8e_ch77_table77-9_p1205.webp)
 
-> *Table 77-9 (continued, printed p. 1205). Note: table prints "Endoxaban" [sic - Edoxaban] and, under Apixaban major bleeding, "2.13% vs 2.09% per year" [sic - 3.09% per year in ARISTOTLE, consistent with HR 0.69 / 31% reduction].*
+> *Note: table prints "Endoxaban" [sic - Edoxaban] and, under Apixaban major bleeding, "2.13% vs 2.09% per year" [sic - 3.09% per year in ARISTOTLE, consistent with HR 0.69 / 31% reduction].*
 
 <a id="p1206"></a>**[p. 1206]**
 ### Atrial Flutter

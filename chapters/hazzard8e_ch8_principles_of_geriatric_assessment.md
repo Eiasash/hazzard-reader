@@ -54,8 +54,6 @@ Geriatric assessment (Figure 8-1) by the individual clinician extends beyond the
 
 ![Figure 8-1](hazzard8e_ch8_figure-8-1_p118.webp)
 
-*Figure 8-1 — printed p. 118.*
-
 Geriatric assessment differs according to the setting where the patient is being evaluated. In the hospital setting, the initial assessment is usually directed at the acute medical problem that precipitated the hospitalization and change from baseline. As the patient begins to recover and plans are initiated for discharge, other components (eg, social support, environment) assume increasing importance in the assessment. The inpatient setting can be problematic for geriatric assessment because of the rapidly changing status of several key dimensions. For example, a patient may temporarily become “dependent” on all measures of functional status when acutely ill and gradually improve prior to discharge. Because patients may overestimate their functional status based on their previous level of functioning, direct observational methods (eg, by nurses or rehabilitation therapists) provide a more accurate assessment. The patient’s full potential to participate in rehabilitation may not be known until near the time of discharge.
 
 Nursing home geriatric assessment requires that attention be directed to selected aspects of assessment such as nutritional status and self-care activities. Other components such as functional status at the instrumental activities of daily living level (eg, shopping, meal preparation) are less relevant in this setting. Geriatric assessment conducted in the patient’s home provides an opportunity for assessment of environmental factors (eg, home safety) and may yield different insights into functional status (eg, cleanliness of the home).
@@ -100,8 +98,6 @@ Malnutrition is a global term that encompasses many different nutritional proble
 
 ![Table 8-1](hazzard8e_ch8_table-8-1_p119.webp)
 
-*Table 8-1 — printed p. 119.*
-
 <a id="p120"></a>**[p. 120]**
 
 On their initial visit, patients should be asked about weight loss within the previous year (> 4% should trigger further evaluation) and patients should be weighed at every subsequent office visit. Height should also be measured on the initial visit to allow calculation of body mass index (weight in kg/[height in meters]<sup>2</sup>). Although screening for specific nutrients and vitamins is not recommended, older persons should be asked about intake of calcium and vitamin D, which are recommended for prevention of osteoporosis.
@@ -121,8 +117,6 @@ The Women’s Preventative Screening Initiative (WPSI) recommends annual screeni
 
 ![Table 8-2](hazzard8e_ch8_table-8-2_p120.webp)
 
-*Table 8-2 — printed p. 120.*
-
 ### Balance and Gait Impairments and Falling
 
 Over one-third of community-dwelling persons older than 65 fall every year. Falls are independently associated with functional and mobility decline.
@@ -138,8 +132,6 @@ pressures; assessment of feet and footwear; and a home safety evaluation. Their 
 Observing patients walking and performing balance maneuvers best assesses balance and gait disorders. Once the clinician is trained to assess gait, this evaluation can be performed while the patient is entering or leaving the examining room. Several simple tests of balance and mobility (Table 8-3) can also be performed quickly in the office setting, including the ability to maintain a side-by-side, semi-tandem, and full-tandem stance for 10 seconds; resistance to a nudge; and stability during a 360-degree turn. <span id="ch8-chair-stand" data-practice-ids="mcq-04264ad2870fe33fb2ff62e0" data-reader-metadata="exam"></span>Quadriceps strength can be briefly assessed by observing an older person arising from a hard armless chair without the use of his or her hands. The timed “up and go” test is a timed measure of the patient’s ability to rise from an arm chair, walk 3 m (10 ft), turn, walk back, and sit down again; those who take longer than 12 seconds to complete the test should receive further evaluation. *[sic — the book's own p331 gives "≥ 12 seconds" (CDC STEADI: 12 seconds or more); Table 8-3 reports accuracy at > 15 s.]* Gait speed is also a helpful marker for recurrent falls. Patients who take more than 13 seconds to walk 10 m are more likely to have recurrent falls. The Short Physical Performance Battery incorporates
 
 ![Table 8-3](hazzard8e_ch8_table-8-3_p121.webp)
-
-*Table 8-3 — printed p. 121.*
 
 chair stands; side-by-side, semi-tandem, and full-tandem stance; and gait speed to calculate a summary score that assesses quadriceps strength, balance, and gait speed.
 
@@ -158,7 +150,7 @@ Because the prevalence of Alzheimer disease, other dementias, and cognitive impa
 
 ![Table 8-4](hazzard8e_ch8_table-8-4_p122.webp)
 
-*Table 8-4 — printed p. 122.* *[sic — the table prints "GPCOC", whereas the chapter text on p. 121 and the URL inside Table 8-4 give "GPCOG".]*
+*[sic — the table prints "GPCOC", whereas the chapter text on p. 121 and the URL inside Table 8-4 give "GPCOG".]*
 
 receive more in-depth evaluation of memory, language, visual–spatial, and executive function.
 
@@ -200,8 +192,6 @@ Effective preventative strategies for decreasing frailty have been identified in
 
 ![Figure 8-2](hazzard8e_ch8_figure-8-2_p124.webp)
 
-*Figure 8-2 — printed p. 124.*
-
 ### Assessment of Social Support
 
 The composition of the older patient’s social support structure can be assessed by asking about their relationships, such as with family, friends, neighbors, and caregivers, as well as the quality of these relationships in the social history. For frail older persons, the availability of assistance from family and friends is frequently the determining factor of whether a functionally dependent older person remains at home or is institutionalized. If dependency is noted during functional assessment, then the clinician should inquire as to who provides help for specific BADL and IADL functions and whether these persons are paid or voluntary help. Even in healthier older persons, it is valuable to raise the question of who would be available to help if the patient becomes ill. Early identification of social support needs may prompt planning to develop resources when the necessity arises. For vulnerable older adults, clinicians should be mindful of signs of elder abuse, neglect, or exploitation, and if suspected, are mandated to report cases to Adult Protective Services.
@@ -216,7 +206,7 @@ Many older adults live on fixed incomes, and the rising costs of medical expense
 
 ![Table 8-5](hazzard8e_ch8_table-8-5_p125.webp)
 
-*Table 8-5 — printed p. 125.* *[sic — under Slowness ("Slowest 20% by gender, height" per 15 ft [4.6 m]), the book prints reversed inequality signs (≤ instead of ≥) and "≤ 0.7 s" for males ≤ 173 cm instead of ≥ 7 s; the superscript "a" on "Requires hand dynamometer" also has no matching footnote.]*
+*[sic — under Slowness ("Slowest 20% by gender, height" per 15 ft [4.6 m]), the book prints reversed inequality signs (≤ instead of ≥) and "≤ 0.7 s" for males ≤ 173 cm instead of ≥ 7 s; the superscript "a" on "Requires hand dynamometer" also has no matching footnote.]*
 
 clinicians feel uncomfortable assessing the economic status of their patients, inquiring about financial stress including food insecurities may prompt referral to social work or other agencies and help prevent the associated poor health outcomes.
 
@@ -231,8 +221,6 @@ Environmental assessment encompasses two dimensions, the safety of the home envi
 <a id="p126"></a>**[p. 126]**
 
 ![Table 8-6](hazzard8e_ch8_table-8-6_p126.webp)
-
-*Table 8-6 — printed p. 126.*
 
 to fall risk. Although most physicians do not personally conduct environmental assessments, the Centers for Disease Control and Prevention has developed a home safety checklist ([https://www.cdc.gov/steadi/pdf/check_for_safety_brochure-a.pdf](<https://stacks.cdc.gov/view/cdc/59197>)) that patients and their families can complete. For those receiving home health services, in-home safety inspections can be performed, including recommendations for installation of adaptive devices such as shower bars and raised toilet seats. The benefits of such services was further supported by the CAPABLE trial, which showed that home visits provided by occupational therapists and registered nurses and home modifications to address functional goals led to decreases in disability in low-income community-dwelling older adults compared to those who received home visits solely for social purposes by a research assistant.
 
@@ -274,8 +262,6 @@ During the COVID-19 pandemic, most health care systems transitioned to telehealt
 
 ![Table 8-7](hazzard8e_ch8_table-8-7_p128.webp)
 
-*Table 8-7 — printed p. 128.*
-
 video visits, and digital messaging. Yet, approximately 38% of older adults are simply not ready for telehealth.
 
 Many older adults have difficulties with technology including not having adequate access to telephones or internet, poor hearing and vision, as well as having dementia or cognitive impairment. Thus, it is important to screen for the capabilities to utilize telehealth. A social work referral may provide additional state or locally funded resources such as a free phone or cellphone plan.
@@ -295,8 +281,6 @@ Within this broad conceptualization, CGA has been implemented using many differe
 <a id="p129"></a>**[p. 129]**
 
 ![Table 8-8](hazzard8e_ch8_table-8-8_p129.webp)
-
-*Table 8-8 — printed p. 129.*
 
 and community-based assessment. Furthermore, most of the early programs focused on restorative or rehabilitative goals (tertiary prevention), whereas many newer programs are aimed at primary and secondary prevention.
 

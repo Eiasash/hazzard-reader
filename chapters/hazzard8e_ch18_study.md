@@ -32,7 +32,7 @@ Poorly managed transitions cause predictable, measurable harms. The table below 
 | Medication discrepancies | **30%–50%** of posthospital patients; causes ED visits, readmission, or death | Incomplete reconciliation or inadequate caregiver preparation |
 | Early 30-day rehospitalization | Often before first outpatient visit; nearly half avoidable per Hazzard (~25% in systematic reviews) | Fragmented follow-up in complex older adults |
 
-<p class="section-sources">Sources: <a href="?chapter=18#p249">Hazzard p. 249–250</a>, <a href="?chapter=18#p252">p. 252–254</a>; Forster et al. 2003 (Harrison's 22e); Ham's 8e.</p>
+<p class="section-sources">Sources: <a href="?chapter=18#p249">Hazzard p. 249–250</a>, <a href="?chapter=18#p252">p. 252–254</a></p>
 
 ## Post-acute and long-term care clinical continuum
 
@@ -85,7 +85,7 @@ Third, **delayed and incomplete inter-provider communication** leaves receiving 
 
 Modern National Institute for Health and Care Excellence (NICE) guidelines recommend assigning a single **discharge coordinator**. This coordinator anchors accountability across care settings.
 
-<p class="section-sources">Sources: <a href="?chapter=18#p252">Hazzard p. 252–255</a>; Kripalani et al. 2007; National Institute for Health and Care Excellence (NICE) NG27.</p>
+<p class="section-sources">Sources: <a href="?chapter=18#p252">Hazzard p. 252–255</a></p>
 
 ## High-quality transitional care and discharge communication
 
@@ -166,7 +166,7 @@ no: Confirm appropriateness of each medication and dose for the receiving settin
 Communicate the unified reconciled medication list to the patient, caregiver, and next clinical team (p. 257)
 ```
 
-<p class="section-sources">Sources: <a href="?chapter=18#p257">Hazzard p. 257</a>; World Health Organization (WHO) 2019 (Harrison's 22e).</p>
+<p class="section-sources">Sources: <a href="?chapter=18#p257">Hazzard p. 257</a></p>
 
 ## Evidence-based transitional care models
 
@@ -195,7 +195,7 @@ Observational studies suggest benefit in engaged facilities. Full-time on-site n
 
 > Current practice (not the book): An 85-nursing-home randomized trial found **INTERACT training alone did not cut hospitalizations** (*P* = 0.25). Readmissions (*P* = 0.36) and ED visits (*P* = 0.83) also stayed unchanged without embedded on-site clinicians.
 
-<p class="section-sources">Sources: <a href="?chapter=18#p257">Hazzard p. 257–259</a>, <a href="?chapter=18#p261">p. 261</a>; Coleman et al. 2006; Naylor et al. 2004; Kind et al. 2012; Jack et al. 2009; Hansen et al. 2013; <a href="https://pubmed.ncbi.nlm.nih.gov/28672291/">Kane et al. <em>JAMA Intern Med</em> 2017</a>; <a href="https://pubmed.ncbi.nlm.nih.gov/28757334/">Rantz et al. <em>JAMDA</em> 2017</a>; Harrison's 22e; Ham's 8e.</p>
+<p class="section-sources">Sources: <a href="?chapter=18#p257">Hazzard p. 257–259</a>, <a href="?chapter=18#p261">p. 261</a>; Coleman et al. 2006; Naylor et al. 2004; Kind et al. 2012; <a href="https://pubmed.ncbi.nlm.nih.gov/28757334/">Rantz et al. <em>JAMDA</em> 2017</a></p>
 
 ## Cognitive impairment and end-of-life transitions
 

@@ -97,8 +97,6 @@ Diagnostic criteria for DLB assist in identification of disease and are particul
 
 CT, computed tomography; DLB, dementia with Lewy bodies; EEG, electroencephalogram; MIBG, metaiodobenzylguanidine scintigraphy; MRI, magnetic resonance imaging; PET, positron emission tomography; SPECT, single-photon emission computed tomography.
 
-_Data from McKeith IG, Dickson DW, Lowe J, et al. Diagnosis and management of dementia with Lewy bodies: third report of the DLB Consortium. Neurology. 2005;65(12):1863–1872._
-
 > Current practice (not the book): Table 63-3 reproduces the 2005 criteria; in the 2017 criteria REM sleep behavior disorder is a core clinical feature, severe sensitivity to antipsychotic agents is a supportive clinical feature, and reduced dopamine transporter uptake and low uptake on MIBG myocardial scintigraphy are indicative biomarkers — McKeith et al., DLB Consortium fourth consensus report, 2017.
 
 The pathologic hallmark of DLB is the presence of neuronal spherical intracytoplasmic inclusions of α-synuclein, termed Lewy bodies ( **Figure 63-1** ). The Lewy bodies seen in DLB are very similar in appearance to those that are seen in Parkinson disease; however, in DLB, the distribution extends beyond the substantia nigra and locus coeruleus to involve the neocortex and limbic system. Cortical Lewy bodies lack the typical dense core with pale halo appearance that is seen in Parkinson disease. Other intraneuronal aggregates of α-synuclein (Lewy neurites), cortical senile plaques, and sparse tau pathology are all described in DLB. As described above, AD copathology is frequently encountered.
@@ -297,7 +295,7 @@ Clinical diagnosis of neurodegenerative disorders can be difficult and requires 
 
 ![Table 63-5](hazzard8e_ch63_table63-5_p993.webp)
 
-> *TABLE 63-5. Neurodegenerative disorders (p. 993). [Book misprint in bvFTD Underlying Pathology cell: "Tau, TDP-43, less commonly" omits "FUS" — see text, p. 987.] [Row "Logogenic variant": the book's own text, p987, gives logopenic.] [lvPPA "poor comprehension": the book's own text, p987, specifies impaired syntactic comprehension.] [MSA "T2 pontomedullary hyperintensity": the book's own text, p986, and Harrison 22e, p3549, place the hot cross bun sign in the pons.]*
+> *[Book misprint in bvFTD Underlying Pathology cell: "Tau, TDP-43, less commonly" omits "FUS" — see text, p. 987.] [Row "Logogenic variant": the book's own text, p987, gives logopenic.] [lvPPA "poor comprehension": the book's own text, p987, specifies impaired syntactic comprehension.] [MSA "T2 pontomedullary hyperintensity": the book's own text, p986, and Harrison 22e, p3549, place the hot cross bun sign in the pons.]*
 
 ## Epilepsy
 

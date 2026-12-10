@@ -17,7 +17,7 @@ Globally, roughly 56.2 million people live with HF, and lifetime risk has reache
 
 Prevalence doubles each decade after age 40 and **exceeds 10%** in both sexes after age 80. HF is the leading cause of hospitalization above age 65. Among cardiovascular clinic visits, it trails only hypertension (HTN). Most patients under 65 are men, whereas women account for over half of hospitalizations after 65.
 
-<p class="section-sources">Sources: <a href="?chapter=76#p1165">Hazzard pp. 1165–1168</a> (<a href="?chapter=76#book-table-76-1">Table 76-1</a>) · Harrison 22e</p>
+<p class="section-sources">Sources: <a href="?chapter=76#p1165">Hazzard pp. 1165–1168</a> (<a href="?chapter=76#book-table-76-1">Table 76-1</a>)</p>
 
 ## Pathophysiology of cardiovascular and organ aging
 
@@ -131,7 +131,7 @@ Roughly **30% to 50%** of older patients with HF take a drug that worsens cardia
 | Fluid-retaining agents | Corticosteroids, estrogens, thiazolidinediones, minoxidil | Expand intravascular volume and trigger congestion |
 | Negative inotropes and antiarrhythmics | Clonidine, excessive beta blockers (including eye drops), calcium channel blockers (CCBs), Class Ia/Ic drugs | Depress contractility or conduction (quinidine, procainamide, disopyramide, flecainide, propafenone) |
 
-<p class="section-sources">Sources: <a href="?chapter=76#p1170">Hazzard pp. 1170–1173</a> (<a href="?chapter=76#book-table-76-3">Tables 76-3</a>, <a href="?chapter=76#book-table-76-4">76-4</a>) · Harrison 22e · European Society of Cardiology (ESC) 2026</p>
+<p class="section-sources">Sources: <a href="?chapter=76#p1170">Hazzard pp. 1170–1173</a> (<a href="?chapter=76#book-table-76-3">Tables 76-3</a>, <a href="?chapter=76#book-table-76-4">76-4</a>)</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-3b316d09c1a5d91bc326475c,mcq-38f357fdf35289d175b07a3e,mcq-6109da3d3d42107aafeb13c6,mcq-0081f896ab2a7645732697e6,mcq-e21515dd83a262fc0568e173,mcq-ad8f9b04acffdb6278c04c33">Asked 6x · 2024, 2023, 2022</a></p>
 
 ## Clinical features and diagnostic evaluation
@@ -225,7 +225,7 @@ yes: Weigh contrast kidney risk and patient goals before coronary angiography (p
 no: Avoid routine angiography and guide medical therapy by LVEF and care goals (p. 1175)
 ```
 
-<p class="section-sources">Sources: <a href="?chapter=76#p1173">Hazzard pp. 1173–1176</a> (<a href="?chapter=76#book-table-76-5">Tables 76-5</a>, <a href="?chapter=76#book-table-76-6">76-6</a>, <a href="?chapter=76#book-table-76-7">76-7</a>) · <a href="https://pubmed.ncbi.nlm.nih.gov/35363499/">AHA/ACC/HFSA 2022</a> · <a href="https://doi.org/10.1093/eurheartj/ehag100">ESC 2026</a></p>
+<p class="section-sources">Sources: <a href="?chapter=76#p1173">Hazzard pp. 1173–1176</a> (<a href="?chapter=76#book-table-76-5">Tables 76-5</a>, <a href="?chapter=76#book-table-76-6">76-6</a>, <a href="?chapter=76#book-table-76-7">76-7</a>)</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-551b3101ea16a79edb40dc20,mcq-1464838102c98ff3a34184c7,mcq-b2813530d13478a3f7078dae">Asked 3x · 2024, 2023, 2020</a></p>
 
 ## Nonpharmacologic management, nutrition, and exercise
@@ -272,7 +272,7 @@ All-cause readmissions (33 trials) | 24% | p. 1176
 All-cause mortality (33 trials) | 20% | p. 1176
 ```
 
-<p class="section-sources">Sources: <a href="?chapter=76#p1176">Hazzard pp. 1176–1179</a> (<a href="?chapter=76#book-table-76-8">Tables 76-8</a>, <a href="?chapter=76#book-table-76-9">76-9</a>, <a href="?chapter=76#book-table-76-10">76-10</a>) · <a href="https://pubmed.ncbi.nlm.nih.gov/35381194/">Ezekowitz et al. Lancet, 2022 (SODIUM-HF)</a></p>
+<p class="section-sources">Sources: <a href="?chapter=76#p1176">Hazzard pp. 1176–1179</a> (<a href="?chapter=76#book-table-76-8">Tables 76-8</a>, <a href="?chapter=76#book-table-76-9">76-9</a>, <a href="?chapter=76#book-table-76-10">76-10</a>)</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-d034cd9715f2f2dd845cca98,mcq-df621afa3901e0520fadaaf0">Asked 2x · 2023, 2022</a></p>
 
 ## Pharmacologic treatment of heart failure with reduced ejection fraction
@@ -366,7 +366,7 @@ PARADIGM-HF ARNI vs enalapril: CV death/admit | 20% | p. 1180
 EPHESUS eplerenone post-MI: mortality | 15% | p. 1181
 ```
 
-<p class="section-sources">Sources: <a href="?chapter=76#p1179">Hazzard pp. 1179–1184</a> · <a href="https://pharmaceuticalreg.health.gov.il/api/pharmaregistration/IsraelDrugs/Rishum01_25_358806525.pdf#page=3">Israeli MoH eplerenone label</a> · <a href="https://pubmed.ncbi.nlm.nih.gov/35363499/">AHA/ACC/HFSA 2022</a> · KDIGO 2024 · <a href="https://doi.org/10.1093/eurheartj/ehag100">ESC 2026</a> · Harrison 22e</p>
+<p class="section-sources">Sources: <a href="?chapter=76#p1179">Hazzard pp. 1179–1184</a></p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-538cb2dab0c6ea72540a81e9,mcq-777d91eb7840ca302219d066,mcq-65f1b2348078e99a77093d23,mcq-d6f42ab8d1be3a2ddc5790b8,mcq-cb7d90148e8999fdf9097145,mcq-d034cd9715f2f2dd845cca98,mcq-df621afa3901e0520fadaaf0,mcq-81577a261d274597c2f04b65">Asked 8x · 2026, 2025, 2024, 2023, 2022, 2021</a></p>
 
 ## Device and transcatheter therapy
@@ -431,7 +431,7 @@ Tafamidis meglumine 80 mg daily (four 20-mg capsules) and free acid 61 mg daily 
 
 > Current practice (not the book): For NYHA I–III TTR cardiac amyloidosis, use stabilizers (tafamidis, acoramidis) or the silencer vutrisiran. Anticoagulate AF regardless of thromboembolic risk (CHA2DS2-VA) and avoid digoxin.
 
-<p class="section-sources">Sources: <a href="?chapter=76#p1184">Hazzard pp. 1184–1189</a> (<a href="?chapter=76#book-table-76-11">Table 76-11</a>) · <a href="https://academic.oup.com/eurheartj/article/47/38/5346/8766302">ESC 2026</a> · Harrison 22e</p>
+<p class="section-sources">Sources: <a href="?chapter=76#p1184">Hazzard pp. 1184–1189</a> (<a href="?chapter=76#book-table-76-11">Table 76-11</a>)</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-edd8a3bd4e1d30138e1e61de,mcq-ad8f9b04acffdb6278c04c33,mcq-84d3d5742962924755e8f0b3">Asked 3x · 2024, 2022</a></p>
 
 ## Isolated right heart failure and advanced heart failure

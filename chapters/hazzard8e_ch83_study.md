@@ -111,7 +111,7 @@ Dialysis talks (<~) | 20 | p. 1280
 ESKD cutoff (<) | 15 | p. 1278
 ```
 
-<p class="section-sources">Sources: <a href="?chapter=83#p1277">Hazzard p. 1277–1280</a>, <a href="?chapter=83#p1286">p. 1286</a>, <a href="?chapter=83#p1290">p. 1290</a>; <a href="https://kdigo.org/wp-content/uploads/2024/03/KDIGO-2024-CKD-Guideline.pdf">KDIGO CKD Guideline (2024)</a>; <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC6340919/">KDIGO CKD–MBD Guideline (2017)</a>.</p>
+<p class="section-sources">Sources: <a href="?chapter=83#p1277">Hazzard p. 1277–1280</a>, <a href="?chapter=83#p1286">p. 1286</a>, <a href="?chapter=83#p1290">p. 1290</a></p>
 
 ## Acute kidney injury
 
@@ -220,7 +220,7 @@ yes: give isotonic fluids while monitoring respiratory status and urine output (
 no: monitor volume and electrolytes; dialyze for refractory overload, hyperkalemia, acidosis, or uremia (p. 1283)
 ```
 
-<p class="section-sources">Sources: <a href="?chapter=83#p1280">Hazzard p. 1280–1283</a>, <a href="?chapter=83#book-table-83-1">Table 83-1</a>; Harrison 22e pp. 2373–2375, 2380; <a href="https://kdigo.org/wp-content/uploads/2016/10/KDIGO-2012-AKI-Guideline-English.pdf">KDIGO AKI Guideline (2012)</a>; <a href="https://pubmed.ncbi.nlm.nih.gov/31961246/">ACR–NKF Contrast Consensus (2020)</a>; <a href="https://ukkidney.org/health-professionals/guidelines/guidelines-commentaries">UK Kidney Association Hyperkalemia Guideline (2026)</a>.</p>
+<p class="section-sources">Sources: <a href="?chapter=83#p1280">Hazzard p. 1280–1283</a>, <a href="?chapter=83#book-table-83-1">Table 83-1</a></p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-37ef49b08af5012046c10790,mcq-7f71419177e54d446b41de5d,mcq-7e475d72d1c6b9b8c726614b,mcq-9534df35cf56acbc6bcb3f35">Asked 4x · 2026, 2024, 2022, 2021</a></p>
 
 ## Glomerular and diabetic disease
@@ -303,7 +303,7 @@ Progression to ESKD (about) | 30% | p. 1283
 Complete recovery (about) | 20% | p. 1283
 ```
 
-<p class="section-sources">Sources: <a href="?chapter=83#p1283">Hazzard p. 1283–1287</a>, <a href="?chapter=83#book-table-83-2">Table 83-2</a>; Harrison 22e pp. 2357, 2421, 2423; <a href="https://diabetesjournals.org/care">ADA Standards of Care, Section 11 (2026)</a>.</p>
+<p class="section-sources">Sources: <a href="?chapter=83#p1283">Hazzard p. 1283–1287</a>, <a href="?chapter=83#book-table-83-2">Table 83-2</a></p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;q=mcq-8d91e921a4f3e6b38cc30ba0">Asked 1x · 2024</a></p>
 
 ## Interstitial and renovascular disease
@@ -354,7 +354,7 @@ In bilateral non-occlusive or solitary-kidney stenosis, surgery improves functio
 
 Nearly half of occluded cases with creatinine below 3 mg/dL (265 µmol/L) achieve over 20% creatinine reduction. Collateral clues include retrograde angiographic filling, preserved glomeruli, and scintigraphic uptake. Use percutaneous transluminal renal angioplasty (PTRA) with stenting for ostial lesions. Reserve surgery for complex anatomy or failed angioplasty.
 
-<p class="section-sources">Sources: <a href="?chapter=83#p1278">Hazzard p. 1278</a>, <a href="?chapter=83#p1287">p. 1287–1289</a>, <a href="?chapter=83#book-table-83-3">Table 83-3</a>; <a href="https://pubmed.ncbi.nlm.nih.gov/30648921/">International Fibromuscular Dysplasia Consensus (2019)</a>.</p>
+<p class="section-sources">Sources: <a href="?chapter=83#p1278">Hazzard p. 1278</a>, <a href="?chapter=83#p1287">p. 1287–1289</a>, <a href="?chapter=83#book-table-83-3">Table 83-3</a></p>
 
 ## Dialysis, complications and goals of care
 
@@ -463,7 +463,7 @@ yes: Start dialysis (uremia takes 3–4 weeks to clear in a time-limited trial) 
 no: Deliver comprehensive conservative kidney care with symptom relief and palliative support; nutritional therapy may add 6 to 12 dialysis-free months (p. 1294)
 ```
 
-<p class="section-sources">Sources: <a href="?chapter=83#p1278">Hazzard p. 1278</a>, <a href="?chapter=83#p1289">p. 1289–1297</a>; <a href="?chapter=51#p774">Ch. 51 p. 774</a>; <a href="?chapter=99#p1577">Ch. 99 p. 1576–1577</a>, <a href="?chapter=99#book-table-99-11">Table 99-11</a>; <a href="?chapter=83#ch83-harrison-burr">Harrison burr-cell note (22e pp. 440, 445–446)</a>; <a href="?chapter=83#ch83-harrison-oxalate">Harrison oxalate note (22e p. 2962)</a>; Harrison 22e pp. 2391, 2393–2394, 3304; <a href="https://kdigo.org/wp-content/uploads/2026/04/KDIGO-2026-Anemia-in-CKD-Guideline.pdf">KDIGO Anemia in CKD Guideline (2026)</a>; <a href="https://pubmed.ncbi.nlm.nih.gov/33283264/">Cochrane Uremic Pruritus Review (2020)</a>.</p>
+<p class="section-sources">Sources: <a href="?chapter=83#p1278">Hazzard p. 1278</a>, <a href="?chapter=83#p1289">p. 1289–1297</a>; <a href="?chapter=51#p774">Ch. 51 p. 774</a>; <a href="?chapter=99#p1577">Ch. 99 p. 1576–1577</a>, <a href="?chapter=99#book-table-99-11">Table 99-11</a>; <a href="?chapter=83#ch83-harrison-burr">Harrison burr-cell note (22e pp. 440, 445–446)</a>; <a href="?chapter=83#ch83-harrison-oxalate">Harrison oxalate note (22e p. 2962)</a></p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-5cc3bcb961bbfb9897e8af66,mcq-34b4e39adec6e653936a4380,mcq-56a930970c2bcf04fdd39deb,mcq-39fad91c5b4510f05efdb072,mcq-eb4176cd70d5d177aafe8cc6,mcq-28b6d2af7cf87462379ebe90,mcq-7bd5c333fb742a1192c41f33">Asked 7x · 2026, 2025, 2024, 2023</a></p>
 
 ## Book quirks

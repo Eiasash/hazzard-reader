@@ -87,8 +87,6 @@ For example, lifting a heavy book overhead tests shoulder range of motion and st
 | Life space assessment<sup>b</sup> | Mobility within the home and community in the 4 weeks prior to assessment | Addresses factors in addition to physical function that might impair mobility |
 | Rhomberg *[sic — Romberg]*; standing with eyes closed and assess sway or loss of balance | Proprioception | Ability to balance without visual input |
 
-_Data from_ <sup>a</sup>_Studenski SA, Perera S, Wallace D, et al. Physical performance measures in the clinical setting. J Am Geriatr Soc. 2003;51(3):314;_ <sup>b</sup>_Peel C, Sawyer-Baker P, Roth DL, et al. Assessing mobility in older adults: the UAB Study of Aging Life-Space Assessment. Phys Ther. 2005;85:1008–1019._
-
 Many of the screening tests listed have normative values and have been well validated for the geriatric population. The short physical performance battery includes three of the screening tests, gait speed, timed chair stands, and static balance with worse scores being associated with falls, nursing home placement, and mortality. The University of Alabama at Birmingham (UAB) Study of Aging Life-Space Assessment is a validated instrument that measures a person’s mobility in the home and community during the month preceding the assessment. Importantly, the Study of Aging Life-Space Assessment goes beyond measuring the individual’s ability to perform specific tasks by assessing <a id="p821"></a>**[p. 821]** the person’s actual pattern of mobility, which may help identify factors other than physical impairment, such as emotional or socioeconomic factors, which might be limiting mobility.
 
 In addition to the history and physical examination, an evaluation should include assessments of cognition, motivation, depression, social support, and financial resources, as these factors can have a significant impact on rehabilitation outcomes. A variety of validated assessment tools can be used to screen for cognition and depression, such as the Montreal Cognitive Assessment (MoCA) and the Geriatric Depression Scale, respectively. Assessment of current methods utilized by the patient for coping with disability, including use of ambulatory or assistive devices, level of assistance needed, and any limitation of activities, should also be explored.
@@ -163,8 +161,6 @@ Key members of this interdisciplinary team are the patient and the family. Indee
 A variety of interventions are available to treat physical impairments and disability. The selection of intervention strategy is determined by the results of the assessment. All interventions should either directly or indirectly lead to an improvement in activity and/or participation. Major categories of interventions include (1) exercise/physical <a id="p823"></a>**[p. 823]** activity; (2) modalities including thermal agents and electrotherapy; (3) adaptive aids such as walkers, canes, and devices to improve ADLs; and (4) orthotics (splints and braces) and prosthetics (artificial limbs).
 
 ![Table 55-4](hazzard8e_ch55_table55-4_p823.webp)
-
-> *Table 55-4 — Rehabilitation team members, typical roles, and methods used for evaluation and treatment (p. 823).*
 
 | Team member | Primary methods of evaluation and treatment |
 | --- | --- |
@@ -264,8 +260,6 @@ Prescribing a wheelchair for use is an important decision, and the advantages an
 **Table 55-5** illustrates some of the commonly prescribed types of canes, walkers, and power chairs and describes some of the benefits and drawbacks of using the different mobility aids as well as clinical situations in which the device might be useful.
 
 ![Table 55-5](hazzard8e_ch55_table55-5_p828.webp)
-
-> *Table 55-5 — Key features and clinical situations where ambulatory devices might be beneficial (p. 828).*
 
 | Ambulatory device | Support provided | Device benefits | Device drawbacks | Clinical situations where device might be beneficial |
 | --- | --- | --- | --- | --- |

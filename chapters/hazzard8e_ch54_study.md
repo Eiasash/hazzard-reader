@@ -90,7 +90,7 @@ In Hazzard, progressive resistance training cut SBP and DBP by ~3 mm Hg overall.
 
 > Current practice (not the book): Stage 1 hypertension is 130–139/80–89 mm Hg (stage 2 ≥140/≥90 mm Hg). Aerobic (~5 mm Hg systolic drop), dynamic resistance (+1.5–2 mm Hg), and isometric resistance are endorsed with pharmacotherapy.
 
-<p class="section-sources">Sources: <a href="?chapter=54#p807">Hazzard pp. 807–808</a>, <a href="?chapter=54#p809">809</a>; American Heart Association / American College of Cardiology / Heart Failure Society of America (AHA/ACC/HFSA) Heart Failure Guideline, 2022; AHA/ACC Acute Coronary Syndrome Guideline, 2025; AHA/ACC High Blood Pressure Guideline, 2025; ACC/AHA Valvular Heart Disease Guideline, 2020; Harrison's Principles of Internal Medicine, 22nd ed. pp. 1997, 2137, 2142.</p>
+<p class="section-sources">Sources: <a href="?chapter=54#p807">Hazzard pp. 807–808</a>, <a href="?chapter=54#p809">809</a></p>
 
 ## Obesity, Osteoporosis, and Cancer
 
@@ -130,7 +130,7 @@ Prospective cohorts show ~50% lower hip fracture risk in the top activity quinti
 
 After cancer diagnosis, exercise improves surgical outcomes, treatment side effects, function, and psychological health. However, **avoid high-impact loading** with primary or metastatic bone involvement due to fracture risk.
 
-<p class="section-sources">Sources: <a href="?chapter=54#p810">Hazzard pp. 810–811</a>; Bone Health and Osteoporosis Foundation (BHOF) Clinician's Guide, 2022; International Conference on Frailty and Sarcopenia Research (ICFSR) Global Consensus, 2025.</p>
+<p class="section-sources">Sources: <a href="?chapter=54#p810">Hazzard pp. 810–811</a></p>
 
 ## Mood, Cognition, Sleep, Parkinson Disease, and Stroke
 
@@ -189,7 +189,7 @@ yes: Defer exercise training and evaluate medically before initiating activity (
 no: Asymptomatic adults starting moderate exercise need no routine stress test; review medications, start low and go slow, and counsel diabetic patients on 24 to 48 hour delayed hypoglycemia, foot care, and avoiding Valsalva with proliferative retinopathy (p. 813–814)
 ```
 
-<p class="section-sources">Sources: <a href="?chapter=54#p813">Hazzard pp. 813–814</a>; American College of Sports Medicine (ACSM) Preparticipation Screening (Riebe et al. 2015); Kidney Disease: Improving Global Outcomes (KDIGO) CKD Guideline, 2024 (Rec 3.2.2.1); ICFSR Global Consensus, 2025; Harrison's Principles of Internal Medicine, 22nd ed. p. 3206.</p>
+<p class="section-sources">Sources: <a href="?chapter=54#p813">Hazzard pp. 813–814</a></p>
 
 ## Exercise Prescription, Progression, and Adherence
 
@@ -236,7 +236,7 @@ no: Stay as active as chronic conditions allow, judge effort relative to persona
 Prevent injury and recidivism: use warm-ups, slow progression, flexible time-based goals, family support, and regular praise (pp. 813–814)
 ```
 
-<p class="section-sources">Sources: <a href="?chapter=54#p813">Hazzard pp. 813–814</a>; World Health Organization (WHO) Physical Activity Guidelines, 2020; World Falls Guidelines, 2022; ICFSR Global Consensus, 2025.</p>
+<p class="section-sources">Sources: <a href="?chapter=54#p813">Hazzard pp. 813–814</a></p>
 
 ## Book quirks
 

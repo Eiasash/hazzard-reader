@@ -148,8 +148,6 @@ The phenotypic approach to frailty is appealing because it can be assessed easil
 
 ![Table 42-2](hazzard8e_ch42_table42-2.webp)
 
-> *TABLE 42-2. Criteria for Frailty Syndrome According to Fried and Colleagues (printed p. 620). Adapted with permission from Fried LP, Tangen CM, Walston J, et al. Frailty in older adults: evidence for a phenotype. J Gerontol A Biol Sci Med Sci. 2001;56(3):M146–M156.*
-
 ## Frailty As A Deficit Accumulation
 
 Another major school of thought that has been a mainstream in frailty research is the approach developed by Ken Rockwood and colleagues. In this approach, frailty is considered an accumulation of illnesses, signs, symptoms, and laboratory abnormalities, based on the observation that “the more things individuals have wrong with them, the higher the likelihood that they will be frail.” Using data from two population-based Canadian studies, Rockwood and his collaborators combined a series of 70 measurements (jointly referred to as “deficits”) in order to generate a multisystem, broad, graded, and conceptually simple
@@ -158,13 +156,9 @@ Another major school of thought that has been a mainstream in frailty research i
 
 ![Table 42-3](hazzard8e_ch42_table42-3_p621.webp)
 
-> *Table 42-3 (p. 621).*
-
 <a id="p622"></a>**[p. 622]**
 
 ![Table 42-3](hazzard8e_ch42_table42-3_p622.webp)
-
-> *Table 42-3 (p. 622).*
 
 <a id="p623"></a>**[p. 623]**
 
