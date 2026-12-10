@@ -1,10 +1,4 @@
 /* Reading surfaces share the palette and text-size settings of the app shell. */
-#reader.page {max-inline-size:min(100%,74ch);padding-inline:clamp(16px,3vw,32px)}
-@media(min-width:1024px){
-  #reader.page {max-inline-size:min(100%,calc(860px * var(--fs,1)))}
-  #reader.page:has(#copy.drug-index) {max-inline-size:min(100%,calc(940px * var(--fs,1)))}
-  #copy.drug-index {max-width:100%}
-}
 #copy .chapter-context,.chapter-row-context {
   display:block;color:var(--accent);font:600 var(--type-label)/1.35 var(--ui);letter-spacing:.035em;
 }
@@ -25,14 +19,7 @@
 #copy .read-inline-question {display:block;background:var(--surface);border:1px solid var(--rule);border-inline-start:3px solid var(--accent);border-radius:8px;padding:4px 12px;margin-block:1.1em}
 #copy .read-inline-question>summary {font-weight:600;min-block-size:44px;align-content:center}
 #copy .reader-plate,#copy figure:not(.point-rail) {margin:1.25em 0;padding:12px;background:var(--surface);border:1px solid var(--rule);border-radius:12px}
-#copy figure img {display:block;max-inline-size:100%;height:auto;margin-inline:auto;cursor:zoom-in}
-@media (min-width:900px) {
-  #reader #copy {--reading-measure:760px}
-  #reader #copy figure:has(img):not(.printed-table-source) {
-    box-sizing:border-box;max-inline-size:min(100%,var(--reading-measure));margin-inline:auto;
-  }
-  #reader #copy img {max-inline-size:min(100%,var(--reading-measure))}
-}
+#copy img {display:block;max-inline-size:100%;height:auto;margin-inline:auto}
 #copy .reader-plate>p {margin:0}
 #copy .reader-plate figcaption :is(p,blockquote) {border:0;padding:0;background:transparent;font:inherit;color:inherit}
 #copy .open-table {min-block-size:44px;min-height:44px;padding:3px 4px;margin:0 0 2px auto;border:0;background:transparent;color:var(--accent);font:600 var(--type-label)/1.35 var(--ui);text-decoration:none}
@@ -86,7 +73,6 @@ body.reader-section-mode #chapterHeaderTitle::before,#readerSectionStrip::before
 #chapterHeader.study-header .chapter-switch button {width:100%!important;min-width:0;border:0;border-radius:8px;min-block-size:44px!important;min-height:44px;height:44px;padding:2px 6px;font:600 var(--type-label)/1.1 var(--ui)}
 #chapterHeader.study-header .chapter-switch button[aria-current] {background:var(--accent-soft);box-shadow:inset 0 -2px var(--accent);color:var(--accent)}
 #readerSectionStrip {display:none}
-body:has(> #chapterHeader.study-header) #readerViewport #mcqViewport:not(.bars-hidden) {inset-block-start:var(--active-header-height,92px)}
 @media(min-width:600px){
   body:not(.nav-page-open):not(.flashcards-open) {
     --header-fallback-height:48px;
@@ -102,7 +88,6 @@ body:has(> #chapterHeader.study-header) #readerViewport #mcqViewport:not(.bars-h
   #chapterHeader.study-header .chapter-switch button {padding:4px 10px}
   #chapterHeader.study-header #findToggle {grid-row:1;grid-column:4}
   #chapterHeader.study-header #headerNotebook {grid-row:1;grid-column:5}
-  body:has(> #chapterHeader.study-header) #readerViewport #mcqViewport:not(.bars-hidden) {inset-block-start:var(--active-header-height,48px)}
 }
 @media(max-height:460px){
   #findBar:not([hidden]) {display:flex!important;flex-wrap:nowrap!important;align-items:center;height:48px;min-height:48px;padding:2px 6px!important;gap:2px!important}
@@ -119,12 +104,9 @@ body.finding.keyboard-open #reader {padding-top:104px}
 #readerSectionOutline .reader-section-link {padding:9px 5px;font:600 var(--type-control)/1.4 var(--ui)}
 #readerSectionOutline .reader-section-link bdi,.section-picker-list .reader-section-link bdi {min-width:0;overflow-wrap:break-word}
 /* Chapters keep the user's sort and expose one searchable list. */
-#library.page {max-width:760px;padding-inline:clamp(16px,4vw,28px)}
 #library .library-search {display:grid;gap:8px;padding-top:12px;min-inline-size:0;max-inline-size:100%;box-sizing:border-box}
 #library #chapterSearch {box-sizing:border-box;width:100%;min-inline-size:0;max-inline-size:100%;height:auto;min-height:48px;padding:10px 13px;margin:0;border:1px solid var(--control);border-radius:8px;background:var(--surface);font:600 var(--type-body)/1.35 var(--ui)}
 #library .chapter-sort-field {display:flex;align-items:center;gap:8px;margin:0;min-height:36px;min-inline-size:0;max-inline-size:100%;box-sizing:border-box;color:var(--muted);font:600 var(--type-label)/1.2 var(--ui)}
-#chapterSortChoices {display:flex;flex-wrap:nowrap;gap:4px}
-#chapterSortChoices button {min-inline-size:0;min-block-size:40px;padding-inline:7px;white-space:nowrap;font:500 max(13px,var(--type-small))/1.2 var(--ui)}
 #panel .notebook-saved-questions .rows a {
   display:flex;flex-direction:column;min-height:44px;gap:3px;padding:10px 0;color:var(--ink);text-decoration:none;
 }
@@ -162,7 +144,6 @@ body.finding.keyboard-open #reader {padding-top:104px}
 #copy.drug-index .drug-entry {border:0;border-bottom:1px solid var(--rule);background:transparent;padding:.45em 0}
 #copy.drug-index .drug-entry>summary {display:flex;flex-direction:column;align-items:flex-start;gap:3px;font-size:var(--type-body);min-height:44px}
 /* Personal notes and Settings remain genuine reader data and controls. */
-#panel[open][data-primary=true] > :is([data-pane=notebook],[data-pane=tools]) {max-width:760px;margin-inline:auto;width:100%;padding-inline:clamp(14px,4vw,28px)}
 #panel[data-primary=true] [data-pane=notebook] .nb-group,#panel[data-primary=true] [data-pane=tools] .settings-group {
   border:1px solid var(--rule);border-radius:8px;background:var(--surface);padding:0 12px;margin:8px 0;
 }

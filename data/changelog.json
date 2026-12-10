@@ -2,6 +2,13 @@
   "schema": 1,
   "releases": [
     {
+      "version": "v617",
+      "date": "2026-12-10",
+      "changes": [
+        "Pages share a desktop reading column; phone controls fit without covering questions, and Asked chips count the questions they open."
+      ]
+    },
+    {
       "version": "v616",
       "date": "2026-12-10",
       "changes": [

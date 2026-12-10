@@ -102,24 +102,19 @@ body:has(#mcqViewport.asked-practice:not([hidden])) #chapterHeader .chapter-head
 #readerSectionOutline .reader-section-link bdi {flex:1 1 auto;min-width:0}
 #readerSectionOutline button.is-active {background:var(--accent-soft);color:var(--accent)}
 .panel-resizer {position:absolute;right:0;top:0;bottom:0;width:8px;cursor:col-resize;touch-action:none}
-#chapterCompanion .panel-resizer {left:0;right:auto}
+#readerSectionOutline .panel-resizer {left:0;right:auto}
 .panel-resizer:is(:focus-visible,:hover) {background:var(--accent-soft)}
 body #panel[open][data-primary=true] .settings-controls {
-  display:grid!important;grid-template-columns:max-content minmax(0,1fr);gap:8px 12px;align-items:center;
+  display:grid;grid-template-columns:max-content minmax(0,1fr);gap:8px 12px;align-items:center;margin:0;
 }
-#panel .settings-controls :is(#sizeChoices,#fontChoices,#themeChoices) {
-  display:flex!important;flex-wrap:nowrap;align-items:center;justify-content:flex-start;gap:4px;
-  border:0!important;box-shadow:none!important;background:none!important;grid-column:2!important;
+#panel .settings-controls .settings-label {white-space:nowrap;margin:0}
+@media (max-width:430px) {
+  body #panel[open][data-primary=true] .settings-controls {grid-template-columns:minmax(0,1fr);gap:3px}
+  #panel .settings-controls .settings-label:not(:first-child) {margin-block-start:4px}
 }
-#panel .settings-controls .settings-label {grid-column:1!important;margin:0}
-body #panel [data-pane=tools] .settings-controls :is(#fontChoices,#sizeChoices,#themeChoices) {justify-self:start;margin-inline:0}
-body #panel .settings-controls :is(#sizeChoices,#fontChoices,#themeChoices) button {
-  width:auto!important; min-width:0!important; flex:none; padding:4px 8px; min-height:38px!important;
-  border:0!important;border-radius:0!important;background:transparent!important;box-shadow:none!important;color:var(--muted);
-}
-body #panel .settings-controls button[aria-pressed=true] {color:var(--accent)!important;text-decoration:underline;text-underline-offset:.35em}
 body #panel #notebookChapterList .nb-chapter-preview,body #panel #notebookChapterList .nb-chapter-open {display:none}
 body #panel #notebookChapterList .nb-chapter-summary {display:flex;gap:10px;align-items:center}
+body #panel #notebookChapterList .nb-chapter-summary .nb-counts {margin-inline-start:auto;text-align:end}
 .nb-chapter-summary>strong {flex:1}
 #notebookChapterList .nb-chapter-summary>.ic {color:var(--accent)}
 body #panel :is(#notebookChapterList,#notebookSearchResults) :is(.nb-highlight,.nb-place-row) > .nb-quote {
@@ -151,10 +146,8 @@ body #panel [data-pane=whatsNew][hidden] {display:none}
    font-size:max(13px,.9em); line-height:1.4; padding:4px 6px; height:auto;min-height:0;vertical-align:top;
  }
  @media(width < 700px){
-   body :is(#reader,#mcqViewport,#tableViewer,#panel) table {max-inline-size:100%;min-inline-size:0;table-layout:fixed}
-   body :is(#reader,#mcqViewport,#tableViewer,#panel) table :is(td,th) {min-inline-size:0;white-space:normal;overflow-wrap:anywhere;font-size:max(13px,.9em)}
-   body #reader #copy .table-wrap>table:not(.phone-records) {table-layout:fixed;inline-size:100%;max-inline-size:100%;min-inline-size:0}
-   body #reader #copy .table-wrap>table:not(.phone-records) :is(td,th):nth-child(n) {overflow-wrap:anywhere}
+    body :is(#reader,#mcqViewport,#tableViewer,#panel) table {max-inline-size:100%;min-inline-size:0;table-layout:auto}
+    body :is(#reader,#mcqViewport,#tableViewer,#panel) table :is(td,th) {min-inline-size:0;white-space:normal;overflow-wrap:normal;font-size:max(13px,.9em)}
    body :is(#reader,#mcqViewport,#panel) :is(.table-wrap,.table-content-scroll,.mcq-lab-scroll,.private-table-scroll):has(>table.phone-records) {overflow:visible;border:0}
    body :is(#reader,#mcqViewport,#tableViewer,#panel) table.phone-records,
    body :is(#reader,#mcqViewport,#tableViewer,#panel) table.phone-records :is(tbody,tfoot,tr,td,th) {
@@ -230,7 +223,6 @@ body #mcqViewport .mcq-option-row:has(.wrong) {background:color-mix(in srgb,#d95
  .directory-filter-fields {display:flex;flex-wrap:wrap;gap:8px;padding-block:8px}
  .directory-filter-fields label {display:grid;gap:2px}
  .directory-source-status {color:var(--muted);font-size:var(--type-label);margin-block-end:0}
- #mcqViewport .mcq-docked-actions>#markUndoToast {grid-column:1/-1;min-block-size:44px;background:var(--surface);border-block-end:1px solid var(--rule)}
  body #mcqViewport .mcq-explanation .answer-sources a[href] {
    display:inline-flex;align-items:center;min-inline-size:44px;min-block-size:44px!important;padding-inline:6px;
    font:500 max(13px,var(--type-label))/1.4 var(--ui);overflow-wrap:anywhere;vertical-align:middle
@@ -251,32 +243,23 @@ body #mcqViewport .mcq-option-row:has(.wrong) {background:color-mix(in srgb,#d95
  .note-sheet-open.note-save-failed [data-note-editor] {position:static;inline-size:100%;box-shadow:none}
  .sim-submit-sheet::backdrop {background:#0006}
  .exam-start-card label {display:flex;align-items:center;flex-wrap:wrap;gap:8px}
- body #panel #sizeChoices {display:flex;gap:4px}
- @media(width < 700px){
-   body #panel[open][data-primary=true] .settings-controls {grid-template-columns:minmax(0,1fr)!important}
-   body #panel .settings-controls #sizeChoices {display:grid;grid-template-columns:repeat(3,minmax(0,1fr))}
- }
- body #panel .settings-controls #sizeChoices button[data-size] {min-inline-size:44px!important;min-block-size:44px!important;min-height:44px!important;padding-inline:8px;font:600 var(--type-control)/1.2 var(--ui)}
  #storageProtectionHelp {display:block;margin-block:6px}
  #storageProtectionHelp[hidden] {display:none}
  .home-ring>span>small {display:block;font-size:var(--type-small)}
 .mcq-options[dir=rtl] .mcq-option .mcq-mixed {text-align:right}
-#mcqViewport .mcq-page>.mcq-docked-actions {
-  display:grid;grid-template-columns:repeat(2,minmax(0,1fr));align-items:stretch;
-}
-#mcqViewport .mcq-docked-actions>button:is([data-mcq=prev],[data-mcq=next],[data-sim=prev],[data-sim=next]) {
+#mcqViewport :is(.mcq-actions,.sim-actions)>button:is([data-mcq=prev],[data-mcq=next],[data-sim=prev],[data-sim=next]) {
   min-height:48px;padding-inline:8px;margin:0;border:1px solid var(--control);border-radius:8px;
   background:var(--surface);color:var(--accent);font:600 var(--type-label)/1.25 var(--ui);
 }
-#mcqViewport .mcq-docked-actions>button:is([data-mcq=prev],[data-mcq=next])::before {content:none}
-#mcqViewport .mcq-docked-actions>button:disabled {color:var(--muted);opacity:1}
-#mcqViewport .mcq-docked-actions>button:is([data-mcq=next],[data-sim=next]):disabled {background:var(--soft)}
+#mcqViewport .mcq-actions>button:is([data-mcq=prev],[data-mcq=next])::before {content:none}
+#mcqViewport :is(.mcq-actions,.sim-actions)>button:disabled {color:var(--muted);opacity:1}
+#mcqViewport :is(.mcq-actions,.sim-actions)>button:is([data-mcq=next],[data-sim=next]):disabled {background:var(--soft)}
 #mcqViewport .sim-tools>[data-sim=flag] {font-size:1.25em}
 #mcqViewport .sim-tools>[data-sim=flag][aria-pressed=true] {color:var(--exam)}
 body #mcqViewport .question-counter,body #mcqViewport .mcq-question-tools button,
 body #mcqViewport .sim-tools button {border:0!important;background:transparent!important;box-shadow:none!important;color:var(--accent);padding:4px}
 body #mcqViewport :is(.question-topline,.review-session:has(.review-progress)) {
-  position:sticky;top:0;z-index:4;margin:0;padding:3px 0;background:var(--page);border-bottom:1px solid var(--rule);
+  margin:0;padding:3px 0;
 }
 body #mcqViewport .review-progress {margin:0;align-items:center}
 body #mcqViewport .mcq-question-tools button {display:inline-flex;gap:4px;align-items:center}
@@ -349,18 +332,12 @@ body #mcqViewport .today-complete .practice-result-actions > .primary {
 }
 body #reader #copy .reading-sources>summary {font-weight:600!important}
 @media(min-width:900px){
-  #readerViewport #readerScroll>#reader.page {width:min(100%,max(62.5vw,800px));max-inline-size:none;margin-inline:auto}
-  #readerViewport #reader #copy {width:100%;max-width:none;max-inline-size:none}
-  #reader #copy :is(p,ul,ol,section,table,.table-wrap) {max-inline-size:100%}
   body #panel[open][data-current-pane=tools] [data-pane=tools]>.settings-exam-date {
     grid-template-columns:auto minmax(8rem,12rem) auto;justify-content:start;
   }
-  body #panel #notebookChapterList {display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 24px;align-items:start}
-  #panel #notebookChapterList>details[open]{grid-column:1/-1}
 }
 @media(min-width:1200px){
-  html body.with-section-outline {--reader-outline-width:clamp(180px,var(--preferred-sections,18vw),35vw)}
-  html body.with-chapter-companion,html body:has(#chapterCompanion:not([hidden])) {--companion-width:clamp(180px,var(--preferred-companion,21vw),35vw)}
+  html body.with-section-outline {--reader-outline-width:clamp(180px,var(--preferred-sections,min(12.5vw,240px)),35vw)}
   #edgeSections {inset:calc(var(--active-header-height) + 6px) auto auto 6px}
 }
 
