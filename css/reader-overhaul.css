@@ -15,7 +15,6 @@
 [data-mark-key] .book-heading-prefix,.book-heading-prefix:has([data-mark-key]),.book-heading-prior:has([data-mark-key]) {display:inline}
 .book-heading-prior:has([data-mark-key])+[data-reader-metadata=canonical-title] {display:none}
 #copy :is(h2,h3,h4) {text-wrap:pretty;overflow-wrap:break-word}
-#copy :is(h2,h3,h4,h5,h6):not(summary *) {scroll-margin-block-start:calc(var(--reading-top-clearance,var(--active-header-height,50px)) + 8px)}
 #copy>h2,#copy.study-v2>h2 {margin:1.45em 0 .58em;padding-top:.78em;border-block-start:1px solid var(--rule);font-weight:600}
 #copy h3 {margin-block:1em .45em;font-weight:600}
 #copy li::marker {color:var(--accent)}
@@ -80,7 +79,7 @@ body.reader-section-mode #chapterHeaderTitle::before,#readerSectionStrip::before
 #chapterHeader.study-header .chapter-switch button {width:100%!important;min-width:0;border:0;border-radius:8px;min-block-size:44px!important;min-height:44px;height:44px;padding:2px 6px;font:600 var(--type-label)/1.1 var(--ui)}
 #chapterHeader.study-header .chapter-switch button[aria-current] {background:var(--accent-soft);box-shadow:inset 0 -2px var(--accent);color:var(--accent)}
 #readerSectionStrip {display:none}
-body:has(#chapterHeader.study-header):not(.top-bar-hidden) #readerViewport #mcqViewport {inset-block-start:var(--active-header-height,92px)}
+body:has(> #chapterHeader.study-header) #readerViewport #mcqViewport:not(.bars-hidden) {inset-block-start:var(--active-header-height,92px)}
 @media(min-width:600px){
   body:not(.nav-page-open):not(.flashcards-open) {
     --header-fallback-height:48px;
@@ -96,7 +95,7 @@ body:has(#chapterHeader.study-header):not(.top-bar-hidden) #readerViewport #mcqV
   #chapterHeader.study-header .chapter-switch button {padding:4px 10px}
   #chapterHeader.study-header #findToggle {grid-row:1;grid-column:4}
   #chapterHeader.study-header #headerNotebook {grid-row:1;grid-column:5}
-  body:has(#chapterHeader.study-header):not(.top-bar-hidden) #readerViewport #mcqViewport {inset-block-start:var(--active-header-height,48px)}
+  body:has(> #chapterHeader.study-header) #readerViewport #mcqViewport:not(.bars-hidden) {inset-block-start:var(--active-header-height,48px)}
 }
 @media(max-height:460px){
   #findBar:not([hidden]) {display:flex!important;flex-wrap:nowrap!important;align-items:center;height:48px;min-height:48px;padding:2px 6px!important;gap:2px!important}
@@ -155,7 +154,6 @@ body.finding.keyboard-open #reader {padding-top:104px}
 #chapterRows .asked-question-links a,.exam-count-list .asked-question-links a,.asked-question-links a {display:inline-flex;align-items:center;justify-content:center;min-height:44px;min-block-size:44px;min-width:44px;min-inline-size:44px;margin:0;padding:2px 4px;border:0;border-radius:0;background:transparent;color:var(--accent);font:600 var(--type-label)/1.2 var(--ui);text-decoration:none}
 #copy.drug-index .drug-entry {border:0;border-bottom:1px solid var(--rule);background:transparent;padding:.45em 0}
 #copy.drug-index .drug-entry>summary {display:flex;flex-direction:column;align-items:flex-start;gap:3px;font-size:var(--type-body);min-height:44px}
-#copy.drug-index .drug-links {margin:.45em 0;background:var(--surface);border:1px solid var(--rule);border-radius:8px;padding:6px 10px}
 /* Personal notes and Settings remain genuine reader data and controls. */
 #panel[open][data-primary=true] > :is([data-pane=notebook],[data-pane=tools]) {max-width:760px;margin-inline:auto;width:100%;padding-inline:clamp(14px,4vw,28px)}
 #panel[data-primary=true] [data-pane=notebook] .nb-group,#panel[data-primary=true] [data-pane=tools] .settings-group {

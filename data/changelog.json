@@ -2,6 +2,13 @@
   "schema": 1,
   "releases": [
     {
+      "version": "v607",
+      "date": "2026-12-10",
+      "changes": [
+        "Book and chapter navigation, clearer exam and source links, and refreshed search for Harrison, articles and Israeli law."
+      ]
+    },
+    {
       "version": "v606",
       "date": "2026-12-10",
       "changes": [

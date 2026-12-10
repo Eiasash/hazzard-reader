@@ -61,12 +61,12 @@ window.HazzardRouter=(()=>{
     }
     persistTrail();
   }
-  function saveCurrentSnapshot(explicitUrl){
+  function saveCurrentSnapshot(explicitUrl,prepared){
     if(!trail.entries.length)return null;
     const entry=trail.entries[trail.cursor];
     if(!entry)return null;
     try{
-      const snap=capture?.(explicitUrl||entry.url||location.href);
+      const snap=prepared??capture?.(explicitUrl||entry.url||location.href);
       if(snap){
         entry.snapshot=snap;
         persistTrail();
@@ -74,7 +74,7 @@ window.HazzardRouter=(()=>{
       return snap||null;
     }catch{return null;}
   }
-  function recordTransition(targetUrl,state={},replace=false){
+  function recordTransition(targetUrl,state={},replace=false,snapshot=null){
     const href=typeof targetUrl==='string'?new URL(targetUrl,location.href).href:targetUrl.href;
     if(!trail.entries.length)ensureInitialEntry();
     if(replace){
@@ -87,7 +87,7 @@ window.HazzardRouter=(()=>{
       return nextState;
     }
     const outgoing=trail.entries[trail.cursor];
-    const snap=saveCurrentSnapshot(outgoing?.url||location.href);
+    const snap=saveCurrentSnapshot(outgoing?.url||location.href,snapshot);
     if(outgoing){
       try{
         history.replaceState({...history.state,hazzardSnapshot:snap||history.state?.hazzardSnapshot||null,hazzardTrail:{sessionId:trail.sessionId,index:trail.cursor,id:outgoing.id}},'');
@@ -106,8 +106,8 @@ window.HazzardRouter=(()=>{
     persistTrail();
     return nextState;
   }
-  function commitUI(targetUrl,state={},replace=false){
-    return recordTransition(targetUrl,state,replace);
+  function commitUI(targetUrl,state={},replace=false,snapshot=null){
+    return recordTransition(targetUrl,state,replace,snapshot);
   }
   const navChannel=typeof BroadcastChannel==='function'?new BroadcastChannel('hazzard-nav-busy'):null;
   function signalBusy(busy){
@@ -161,8 +161,7 @@ window.HazzardRouter=(()=>{
     if(!force&&!pushSameUrl&&url.href===location.href)return tail;
     let activeState=history.state;
     if(url.href!==location.href||pushSameUrl){
-      leave?.();
-      activeState=recordTransition(url,state,replace);
+      activeState=recordTransition(url,state,replace,leave?.());
     }else if(state&&Object.keys(state).length){
       activeState=recordTransition(url,{...history.state,...state},true);
     }
@@ -180,16 +179,14 @@ window.HazzardRouter=(()=>{
     const host=document.querySelector('#mcqViewport:is([data-timed-paper],[data-timed-exam]):not([hidden])');
     if(host){host.querySelector('[data-sim="exit"]')?.click();return;}
     if(trail.cursor<=0)return;
-    leave?.();
-    saveCurrentSnapshot(trail.entries[trail.cursor]?.url);
+    saveCurrentSnapshot(trail.entries[trail.cursor]?.url,leave?.());
     traversing=true;
     history.back();
   }
   function forward(){
     if(document.querySelector('#mcqViewport[data-timed-exam]:not([hidden])'))return;
     if(trail.cursor>=trail.entries.length-1)return;
-    leave?.();
-    saveCurrentSnapshot(trail.entries[trail.cursor]?.url);
+    saveCurrentSnapshot(trail.entries[trail.cursor]?.url,leave?.());
     traversing=true;
     history.forward();
   }
@@ -256,6 +253,17 @@ window.HazzardScreenResume = (() => {
   }
   const detailKey=detail=>detail.id||detail.dataset.notebookChapter||detail.dataset.cramChapter||detail.dataset.chapter||
     detail.querySelector(':scope > summary')?.textContent.trim().slice(0,48);
+  function detailEntries(host){
+    const seen=new Map(),entries=[];
+    for(const detail of host.querySelectorAll('details')){
+      const label=detailKey(detail);
+      if(!label)continue;
+      const occurrence=(seen.get(label)||0)+1;
+      seen.set(label,occurrence);
+      entries.push([occurrence===1?label:label+'\u0000'+occurrence,detail,label]);
+    }
+    return entries;
+  }
   return {
     get(name,store){return read(store)[name];},
     set(name,value){try{write(key,name,value,80);}catch{}},
@@ -268,15 +276,13 @@ window.HazzardScreenResume = (() => {
       if(!host)return null;
       const scrollTop=host.scrollTop;
       if(scrollOnly)return {scrollTop};
-      return {scrollTop,details:Object.fromEntries(
-        [...host.querySelectorAll('details')].map(detail=>[detailKey(detail),detail.open]).filter(([id])=>id)
-      )};
+      return {scrollTop,details:Object.fromEntries(detailEntries(host).map(([id,detail])=>[id,detail.open]))};
     },
     restoreSurface(host,snapshot){
       if(!host||!snapshot)return;
-      if(snapshot.details)for(const detail of host.querySelectorAll('details')){
-        const id=detailKey(detail);
-        if(Object.hasOwn(snapshot.details,id))detail.open=snapshot.details[id];
+      if(snapshot.details)for(const [id,detail,label] of detailEntries(host)){
+        const saved=Object.hasOwn(snapshot.details,id)?id:label;
+        if(Object.hasOwn(snapshot.details,saved)&&detail.open!==snapshot.details[saved])detail.open=snapshot.details[saved];
       }
       if(Number.isFinite(snapshot.scrollTop))host.scrollTop=snapshot.scrollTop;
     }

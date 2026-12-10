@@ -327,8 +327,6 @@ body #chapterRows,body #panel [data-pane=whatsNew] .release-list {height:auto;ma
 @media(prefers-reduced-motion:reduce){#statsViewport .stats-arc{animation:none}}
 
 .mcq-terminal-phrase{display:inline-block;max-inline-size:100%;vertical-align:baseline;unicode-bidi:isolate;overflow-wrap:anywhere}
-#reader #copy .drug-entry>summary,#reader #copy .drug-links>summary{display:flex;width:100%;max-width:none;align-items:center;min-height:44px;list-style:none;border-block-start:1px solid var(--rule)}
-#reader #copy .drug-entry>summary::after,#reader #copy .drug-links>summary::after{content:none}
 
 body #reader #copy[data-chapter-id=laws] details[data-reading-extra]>summary{direction:rtl;text-align:right}
 
@@ -337,7 +335,6 @@ body #reader .reading-copy .reading-finished [aria-pressed=true],body #reader .r
 
 #library,[data-pane=whatsNew]{scrollbar-width:thin}
 #library::-webkit-scrollbar-button,[data-pane=whatsNew]::-webkit-scrollbar-button{display:none;height:0;width:0}
-#copy p.section-sources{font:400 var(--type-small)/1.5 var(--ui)!important;color:var(--muted)}
 @media(min-width:900px){body #mcqViewport .sim-actions.mcq-docked-actions .mcq-key-hints{display:none}}
 
 body #flashcardView :is(#flashcardLearnNew,#flashcardReveal[aria-expanded=false],[data-flash-grade=know]:enabled){background:var(--primary-blue)!important;color:var(--primary-text)!important;border-color:var(--primary-blue)}
@@ -350,45 +347,7 @@ body #flashcardView :is(#flashcardLearnNew,#flashcardReveal[aria-expanded=false]
 body #chapterHeader>#readerConnection:not([hidden]) {position:absolute;display:flex!important;align-items:center;justify-content:center;inset-inline:0;top:100%;height:var(--reader-offline-band);box-sizing:border-box;border-bottom:1px solid var(--rule);background:var(--surface);color:var(--muted);font:500 var(--type-small)/1.25 var(--ui);white-space:nowrap}
 
 
-/* A single disclosure marker for content and settings. The reserved leading space
-   keeps it out of the score, count and title columns, including in RTL. */
-:is(#reader #copy,#panel #notebookChapterList,#panel,#library,#mcqViewport,#statsViewport,#flashcardView)
-  details:where(.reading-extra,.study-numbers,.study-cram,.study-test,.study-current-practice,.memory-hook,
-     .book-section-notes,.read-references,.read-editorial-notes,.settings-group,
-    .nb-chapter,.nb-group,.cram-card,.stats-more,.stats-disclosure,.answer-sources,.mock-extra,
-     .sim-result-chapter,.sim-all-chapters,.weak-concept-group,.mcq-error-rule-row,.flash-mode,.sim-duration,
-     .library-result-group,.reading-sources,.law-sources,.drug-links,.drug-entry,.study-group,
-     .chapter-exam-membership,.stats-category,.sim-history)>summary,
-#library #offSyllabusGroup>details>summary,
-#whatsNewList details>summary {
-  position:relative;list-style:none;padding-inline-start:1.35em;
-  &::-webkit-details-marker {display:none}
-  &::marker {content:""}
-  &::before {
-    content:"";display:block;position:absolute;inset-inline-start:.32em;top:50%;box-sizing:border-box;
-    width:.45em;height:.45em;margin:0;border:solid var(--accent);border-width:0 2px 2px 0;
-    transform:translateY(-50%) rotate(var(--fold-angle,-45deg));pointer-events:none
-  }
-}
-#copy.drug-index details.drug-entry>summary {padding-inline-start:1.35em;padding-inline-end:0}
 #statsViewport .stats-category>summary {grid-template-columns:minmax(0,1fr) auto auto}
-#mcqViewport .sim-duration>summary,#whatsNewList details>summary {align-content:center;cursor:pointer}
-body #reader #copy details.reading-sources>summary::before {
-  display:inline-block;position:static;margin-inline-end:.5em;vertical-align:.18em;
-  transform:rotate(var(--fold-angle,-45deg));
-}
-details:dir(rtl)>summary {--fold-angle:135deg}
-details[open]>summary {--fold-angle:45deg}
-#panel #notebookChapterList .nb-chapter-summary {padding-inline-start:1.35em}
-#panel #notebookChapterList .nb-chapter-summary::after {content:none}
-
-body :is(#mcqViewport,#reader,#library,#flashcardView,#panel)
-  :is(.choice-chips,.test-chips,.directory-types,.mcq-filters,.mcq-source-choices,.sim-nav-filters,.mcq-quick-filters,
-      .collection-head nav,#sizeChoices,#fontChoices,#themeChoices)
-  :is(button,a):is([aria-pressed=true],[aria-current=page]) {
-  background:var(--accent-soft)!important;color:var(--ink)!important;border-radius:6px;
-  box-shadow:inset 0 -3px var(--accent)!important
-}
 #mcqViewport :is(a.mcq-list-practice,.practice-empty .practice-result-actions>a:only-child) {
   display:flex;align-items:center;justify-content:center;box-sizing:border-box;min-height:44px;
   margin-block:.45em;padding:.45em .9em;border-radius:8px;

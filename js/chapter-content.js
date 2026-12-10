@@ -689,5 +689,24 @@ function wrapInlineCitations(root,opts={}){
     if(opts.studySources)sizeStudyCitations(block,inNested,skipBlock);
   }
 }
-  return {nonProseSelector,isProseNode,isProseRange,proseWalker,formatHebrewReferences,isolateMixedText,renderMarkdown,smoothPageMarkers,searchText,searchBlocks,textKey,applyLayout,formatReadEndMatter,placeOpeningPage,presentChapter,headingLabel,wrapInlineCitations,isCitationAside,withoutCitationAsides};
+  function moveParagraphCitations(root){
+    wrapInlineCitations(root,{plain:'p,li'});
+    const lines=new Map();
+    for(const group of root.querySelectorAll('.inline-cite-group')){
+      const block=group.closest('p,li');
+      if(!block||!isCitationAside(group.textContent))continue;
+      if(!lines.has(block)){
+        const line=document.createElement('span');
+        line.className='harrison-source-line';line.dataset.readerMetadata='citation';
+        lines.set(block,line);
+      }
+      // Keep the source coordinates for Search. Only the rendered reading line moves.
+      group.hidden=true;
+      const item=document.createElement('span');item.className='harrison-source-item';
+      item.textContent=group.textContent.slice(1,-1);
+      lines.get(block).append(item);
+    }
+    for(const [block,line] of lines)block.insertBefore(line,block.querySelector(':scope > ul,:scope > ol'));
+  }
+  return {nonProseSelector,isProseNode,isProseRange,proseWalker,formatHebrewReferences,isolateMixedText,renderMarkdown,smoothPageMarkers,searchText,searchBlocks,textKey,applyLayout,formatReadEndMatter,placeOpeningPage,presentChapter,headingLabel,wrapInlineCitations,isCitationAside,withoutCitationAsides,moveParagraphCitations};
 })();

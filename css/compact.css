@@ -71,8 +71,6 @@ button.tip:active{background:var(--tint)}
 #mcqViewport .practice-directory{padding-block-start:6px}
 /* Official / Practice / All: one slim segmented control. */
 #mcqViewport .directory-types{flex-wrap:nowrap;gap:2px;margin:6px 0 2px;padding:2px;border-radius:8px;background:var(--soft)}
-#mcqViewport .directory-types button{min-block-size:var(--tap-min)!important;block-size:var(--tap-min)!important;padding:0 6px;border:0;border-radius:6px;background:transparent;color:var(--muted);font:600 var(--chrome)/1 var(--ui)}
-#mcqViewport .directory-types button[aria-pressed="true"]{background:var(--surface);color:var(--ink);box-shadow:0 0 0 1px var(--rule)}
 #mcqViewport .directory-tools{margin:0;padding:0;border:0}
 #mcqViewport :is(.directory-tools a,.directory-more,.practice-question-nav a,.practice-empty a){min-block-size:var(--tap-min)!important;font:600 var(--chrome-strong)/1.3 var(--ui);text-decoration:none}
 #mcqViewport .directory-more{margin:2px 0;border:0;background:transparent;color:var(--accent)}
@@ -244,9 +242,6 @@ html body #copy#copy .revision-switch>[aria-current],html body.revision-focus #c
 #panel .nb-answer-rows .nb-answer-text{font:400 var(--type-body)/1.5 var(--reading)}
 
 /* ---------- Buttons, site-wide: one filled main action per screen; the rest are plain links or borderless chips ---------- */
-/* Choice chips (Study material | My notes, Drugs All/Drugs/Classes, mock builder choices, collection tabs): no boxes, a faint tint when chosen. */
-:is(.choice-chips,.mcq-filters,.mcq-source-choices,.sim-nav-filters) button,.collection-head nav :is(a,button),.mcq-quick-filters button{min-block-size:var(--tap-min)!important;min-height:0!important;block-size:auto!important;padding:0 10px!important;border:0!important;border-radius:6px;background:transparent;color:var(--accent);font:600 var(--chrome)/1.2 var(--ui)}
-:is(.choice-chips,.mcq-filters,.mcq-source-choices,.sim-nav-filters) button[aria-pressed="true"],.collection-head nav :is([aria-current="page"],[aria-expanded="true"]),.mcq-quick-filters button[aria-pressed="true"]{background:var(--tint)!important;color:var(--ink)!important;box-shadow:none}
 .collection-head nav{gap:2px;padding-block:0;border:0}
 /* Practice: Daily review is the main action; Flashcards and Weakest chapters are plain rows like the tools under them. */
 #panel [data-pane="practice"] .practice-due{min-block-size:36px!important;padding:5px 12px}
@@ -337,11 +332,9 @@ html body #copy#copy .revision-switch>[aria-current],html body.revision-focus #c
 #copy.drug-index .drug-body :is(.drug-links>summary,a)>.ic{margin-inline-end:6px}
 #copy.drug-index .drug-row-caption small>.ic{inline-size:13px;block-size:13px;margin-inline:6px 3px;vertical-align:-2px}
 #copy.drug-index .drug-row-caption small>.ic:first-child{margin-inline-start:0}
-#copy.drug-index .drug-body .drug-links>summary{min-block-size:var(--tap-min)!important;min-height:0;padding:0;border:0;color:var(--muted);font:600 var(--chrome-strong)/1.3 var(--ui)}
-#copy.drug-index details.drug-links{border:0;border-block-start:1px solid var(--rule);background:none}
 #copy.drug-index .drug-body li{margin:0}
 #copy.drug-index .drug-body a{display:block;min-block-size:var(--tap-min)!important;min-height:0;padding:7px 0;border:0;color:var(--accent);font:400 var(--chrome-strong)/1.4 var(--ui);text-decoration:none;align-content:center}
-#copy.drug-index .drug-body :is(.drug-excerpt,.drug-aliases){margin:0 0 6px;font:400 var(--type-body)/1.6 var(--reading)}
+#copy.drug-index .drug-body .drug-aliases{margin:0 0 6px;font:400 var(--type-body)/1.6 var(--reading)}
 #copy.drug-index .drug-more-passages{min-block-size:var(--tap-min)!important;min-height:0;margin:0;padding:0;border:0;background:none;color:var(--accent);font:600 var(--chrome-strong)/1.3 var(--ui)}
 #copy.drug-index .drug-letter-heading{margin:10px 0 0}
 #drugKind button{min-block-size:var(--tap-min)!important;min-inline-size:var(--tap-min)!important;min-height:0;min-width:0}
