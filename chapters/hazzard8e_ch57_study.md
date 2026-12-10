@@ -436,14 +436,14 @@ Cognitive test gain at 5 years (under 10%) | 10% | p. 876
 | Normal aging delayed recall | 15–30 min delay (retained proportion generally stays stable) | [p. 855](?chapter=57#p855) |
 | Cardiac surgery postoperative decline | 30%–70% at discharge; 15%–25% at 12-mo follow-up | [p. 859](?chapter=57#p859) |
 | Chronic kidney disease (CKD) | 10%–40% cognitive impairment (varies with duration and severity) | [p. 860](?chapter=57#p860) |
-| Vitamin E in mild-to-moderate Alzheimer disease (AD) | 2,000 international units (IU)/day slowed functional decline in one trial (risk–benefit unclear) | [p. 860](?chapter=57#p860) |
+| Vitamin E in mild-to-moderate Alzheimer disease (AD) | 2,000 international units (IU)/day slowed functional decline in one trial (risk–benefit unclear) | [p. 860](?chapter=57#p860), [p. 861](?chapter=57#p861) |
 | Thyroid disease dementia risk | Does not appear to extend to older adults aged ≥75 yr | [p. 861](?chapter=57#p861) |
 | Late-life depression prevalence | 11%–30% (may mimic or precede dementia) | [p. 861](?chapter=57#p861) |
 | AD pathology lead time | Often begins ≥20 yr before clinical dementia | [p. 862](?chapter=57#p862) |
 | AD dementia domain threshold | ≥2 cognitive domains impairing daily independence | [p. 862](?chapter=57#p862) |
 | Early recognition vs remote memory | Recognition impaired in AD and Wernicke–Korsakoff; remote impaired in Wernicke–Korsakoff alone | [p. 863](?chapter=57#p863), [p. 865](?chapter=57#p865) |
 | AD memory list-learning test | ≥10-item list with recognition plus story recall | [p. 867](?chapter=57#p867) |
-| AD semantic language deficit | >50% at diagnosis (phonemic cues do not help naming) | [p. 867](?chapter=57#p867) |
+| AD semantic language deficit | >50% at diagnosis (phonemic cues unlikely to help naming) | [p. 867](?chapter=57#p867) |
 | MCI progression & reversion | 80% convert in 5–8 yr (~10%–15%/yr vs 1%–2% general); up to 15%–40% may revert | [p. 869](?chapter=57#p869) |
 | AD symptomatic drug staging | Cholinesterase inhibitors early–moderate (donepezil & rivastigmine patch also severe); memantine moderate–severe | [p. 870](?chapter=57#p870) |
 | Parkinson disease cognitive decline | 10%–30% at diagnosis; ~30%–40% PD mild cognitive impairment (PD-MCI); upwards of 80% PDD at ≥20 yr | [p. 870](?chapter=57#p870) |
@@ -451,7 +451,7 @@ Cognitive test gain at 5 years (under 10%) | 10% | p. 876
 | Vascular cognitive impairment (VCI) | ≥1 domain; vascular dementia (VaD) impairs daily activities; mixed AD+VaD in 20%–40% | [p. 872](?chapter=57#p872) |
 | FTLD rank, onset & AD overlap | 2nd under age 65 (onset late 50s–early 60s); up to 75% appear to meet probable AD criteria | [p. 873](?chapter=57#p873) |
 | Corticobasal syndrome (CBS) features | Asymmetric rigidity, tremor, incoordination, myoclonus, alien limb, and unilateral apraxia | [p. 874](?chapter=57#p874) · 2025 |
-| Progressive nonfluent/agrammatic aphasia (PNFA) | Tau pathology; speech apraxia and loss of complex comprehension | [p. 874](?chapter=57#p874) · 2024, 2023 |
+| Progressive nonfluent/agrammatic aphasia (PNFA) | Often tau-associated; speech apraxia and loss of complex comprehension | [p. 873](?chapter=57#p873) · 2024, 2023 |
 
 <p class="section-sources">Sources: <a href="?chapter=57#p853">Hazzard pp. 853–856</a>, <a href="?chapter=57#p856">pp. 856–862</a>, <a href="?chapter=57#p862">pp. 862–877</a> · <a href="?chapter=61#p948">Ch. 61, p. 948</a>.</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-8e48e83c0431ef1068a73da5,mcq-2a3ea14e94c9dbd28fcf1c08,mcq-d6cc2532e17ec18447c17651,mcq-10163f2b99f5abe875d7d917,mcq-2123175e42ed252688cfa361,mcq-2c222ff05e233d6a6fe09f61,mcq-fd46d1f8dfade18bbb3c4376,mcq-bdc90ebe3c1c31ceaf06284d,mcq-84574748534649bfe7575675,mcq-d916d6ad3dc4260447e9cfc6,mcq-6e959b7192d8e122edb0cdea,mcq-7b2b812163373e9d00543031,mcq-4f1b671f9d13f1ba7f55b9b9,mcq-de043ba5e122226b81f19afc">Asked 14x · 2026, 2025, 2024, 2023, 2020</a></p>

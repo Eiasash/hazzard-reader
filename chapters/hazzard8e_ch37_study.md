@@ -223,11 +223,11 @@ no: Eugonadal man, testosterone does NOT improve libido, activity, or ED, treat 
 | Up to 6 months | Resolution time for thyroid-related ED after euthyroidism | — |
 | ≤ 30 min | Maximum ring time for vacuum erection device | — |
 | 45%–90% | Oral PDE-5 inhibitor efficacy (avoid nitrates; caution alpha-blockers) | — |
-| 65%–90% | Intracavernous injection efficacy (safe with nitrates; 10%–15% mild pain) | — |
+| 65%–90% | Intracavernous injection efficacy (avoids PDE-5/nitrate interaction; 10%–15% mild pain) | — |
 | 45%–65% | Transurethral alprostadil efficacy | — |
 | 75%–90% | Vacuum erection device erection rate (65%–70% satisfaction) | — |
 | < 1%–16% | Penile prosthesis infection rate (low 5-year failure) | — |
-| ≥ 2 morning samples | Low fasting testosterone levels needed before diagnosing hypogonadism | — |
+| ≥ 2 morning samples | Consistently low morning (preferably fasting) testosterone plus symptoms/signs to diagnose hypogonadism | — |
 | < 10.5 nmol/L | EMAS total testosterone threshold for incident hypogonadism | — |
 | ≤ 300 ng/dL (≈ ≤ 10.4 nmol/L, calculated) | Hypogonadal trial cutoff (treat ≥ 12 weeks) | — |
 | < 275 ng/dL (≈ < 9.5 nmol/L, calculated) | Testosterone Trials entry total testosterone threshold | — |

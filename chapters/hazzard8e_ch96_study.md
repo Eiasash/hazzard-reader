@@ -361,7 +361,7 @@ Mechanical prophylaxis uses intermittent pneumatic compression (IPC) or graduate
 | 3 pts / 2 pts (Padua) | Cancer, prior VTE, immobility ≥3 d (3); surgery ≤1 mo (2) | 2021 |
 | <24 h / >2 wk | DITP: preexisting antibody (<24 h) or marrow suppression (>2 wk) | — |
 | <100 × 10⁹/L | Isolated platelet threshold defining primary ITP | — |
-| <30 × 10⁹/L | ITP threshold with minor bleeding to start steroids | — |
+| <30 × 10⁹/L | Newly diagnosed ITP threshold (asymptomatic or minor bleeding) to start steroids | — |
 | 0.5–2.0 mg/kg/d | First-line ITP prednisone (or dexamethasone 40 mg/d × 4 d) | — |
 | Age × 10 µg/L (≥50 y) | Age-adjusted D-dimer cutoff (500 µg/L assay) | — |
 | Wells DVT <2 / PE ≤4 | Unlikely cutoffs (DVT ≥2 likely; PE >4 likely) | — |
@@ -374,7 +374,7 @@ Mechanical prophylaxis uses intermittent pneumatic compression (IPC) or graduate
 | 15 mg BID × 21 d → 20 mg/d | Rivaroxaban acute VTE (avoid CrCl <30 mL/min; extended 10 mg/d) | — |
 | 150 mg BID (after 5 d) | Dabigatran VTE after parenteral lead-in (avoid CrCl ≤30 mL/min) | — |
 | 60 mg/d (after 5 d) | Edoxaban VTE (30 mg/d if CrCl 15–50; avoid <15 mL/min) | — |
-| 3 mo / >3 mo | Provoked VTE duration (3 mo); unprovoked (>3 mo; ~20% 2-y recurrence) | — |
+| 3 mo / >3 mo | Transiently provoked VTE (3 mo); unprovoked (>3 mo if low–moderate bleed risk; ~20% 2-y recurrence) | — |
 
 <p class="section-sources">Sources: <a href="?chapter=96#p1509">Hazzard pp. 1509–1522</a></p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-08ad58cb588514eb5cb52bcb,mcq-3906ed2ba944bc31f884ba0c,mcq-531c47b20663cad65778d880,mcq-b80e76fc9d76538fb9789ac7,mcq-367e30a2ed9b80657da3ed48,mcq-d45a5cf2195ae867feb692a3,mcq-15cb6cf6f024d61f71bb1c94">Asked 7x · 2026, 2025, 2023, 2022, 2021</a></p>

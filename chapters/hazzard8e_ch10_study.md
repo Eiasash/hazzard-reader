@@ -289,7 +289,7 @@ An *adam karov* is a devoted relative or close friend with ongoing contact with 
 | 1 year | Expiration of undeposited medical-only enduring POA | — |
 | 6 months | Temporary medical decision-maker validity (24-hour court stay) | — |
 | 45 days / monthly | Supported decision-making pre-filing info and review interval | — |
-| 3 physicians (2 witnesses) | First-Schedule emergency care without consent if unable to sign | — |
+| 3 physicians / 2 witnesses | First-Schedule care: 3 physicians for emergency without consent (if feasible); 2 witnesses for consent if unable to sign | — |
 
 <p class="section-sources">Sources: <a href="?chapter=10#p151">Hazzard pp. 151–155</a> (<a href="?chapter=10#book-table-10-1">Table 10-1</a>); Israeli Legal Capacity, Patient's Rights, and Dying Patient Laws</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-9976242ecf825d241593f4bd,mcq-ecd64ab60c729ac9474151bc,mcq-3cb7ddba4d5a84d56620fbae,mcq-e72e8a76b8db84bd613defc5,mcq-b548e0a478043a7ca7d21e89,mcq-34851c7f12c60ea021445215,mcq-30ca809d5327e7a3f40fa96f,mcq-46770db589a259ce0b35d4b0,mcq-25977eff884454c1df2ec0a8">Asked 9x · 2026, 2024, 2023, 2022, 2021, 2020</a></p>

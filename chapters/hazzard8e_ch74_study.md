@@ -323,8 +323,8 @@ Inpatient palliative care use in acute MI rose from 0.2% (2002) to 3.0% (2016). 
 | Number | What it means | Asked? |
 | --- | --- | --- |
 | ≥75 yr | Avoid prasugrel in PCI; pair aspirin, heparin, ticagrelor or clopidogrel | 2024 |
-| 100 mg | ASCEND aspirin: fewer CV events, major bleeding 4.1% vs 3.2% | 2024 |
-| >70 yr | ASPREE primary aspirin: no survival gain; clopidogrel bleeds less | 2024 |
+| 100 mg/day | ASCEND aspirin (diabetes primary prevention): fewer CV events, major bleeding 4.1% vs 3.2% | 2024 |
+| >70 yr | ASPREE primary aspirin: no disability-free survival gain, more hemorrhage; POPular AGE (≥70 NSTE-ACS): clopidogrel bleeds less than ticagrelor/prasugrel | 2024 |
 | >2 yr post-PCI | Repeat ischemia workup needs stress imaging (case: 3 yr) | 2024 |
 | 3 flights / 10 min | Fit 82-year-old with normal ECG: start with exercise ECG | 2023 |
 | LVEF 45% | Post-NSTEMI systolic dysfunction: start ACE inhibitor (ramipril) | 2020 |
@@ -340,10 +340,10 @@ Inpatient palliative care use in acute MI rose from 0.2% (2002) to 3.0% (2016). 
 | CrCl <30 mL/min | Reduce enoxaparin to 1 mg/kg SC once daily | — |
 | 10 mg/day | Target ramipril dose for post-MI or CHD prevention | — |
 | 1 yr; LVEF 40%–49% | Beta-blocker duration post-MI; no gain if LVEF ≥50% | — |
-| <55 / <70 mg/dL | Secondary LDL-C goals; statin time to benefit ~2.5 yr | — |
-| LVEF <35%; FFR ≤0.80 | Favor CABG (or left main/multivessel diabetes); defer if ≥35% | — |
+| <55 / <70 mg/dL | Secondary LDL-C goals (very high-risk / other ASCVD); primary statin time to benefit ≥2.5 yr | — |
+| LVEF <35%; FFR ≤0.80 | Favor CABG (viable myocardium, left main, or diabetes); FFR guides PCI; safe to defer cath in stable IHD if ≥35% (no left main) | — |
 | >6 h; ~8% | Most MI patients >65 arrive late; ≥80 in-hospital mortality | — |
-| 15% vs 2.1%–3% | Fibrinolysis ≥75 yr: mortality cut vs intracranial hemorrhage risk | — |
+| 15% RRR vs 0.7%–2.1% (~3% >85) | Fibrinolysis: mortality RRR ≥75 yr vs absolute ICH risk (>70 yr / >85 yr) | — |
 
 <p class="section-sources">Sources: <a href="?chapter=74#p1133">Hazzard pp. 1133–1148</a></p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-92fb4b43790e0815a2591e91,mcq-50a8d3094541c315ba9859cf,mcq-a4e3d6ba430e0534aff9d3e6,mcq-fa33b286f3d03d33e2242529,mcq-13e618f70748ac4d528540ae">Asked 5x · 2024, 2023, 2020</a></p>

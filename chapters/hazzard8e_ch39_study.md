@@ -288,9 +288,9 @@ Medication challenges unmask reduced cognitive, bladder, and motor reserve. Anti
 
 | Number | What it means | Asked? |
 |---|---|---|
-| 1 L 0.9% NaCl | Initial fluid for hypovolemic hypernatremia before water | 2025 |
+| 0.9% NaCl (e.g., 1 L) | Initial fluid for hypotensive/shocked hypernatremia before hypotonic fluid | 2025 |
 | 0.45 × kg × (Na/140 − 1) | Hypernatremia free water deficit in liters | 2025 |
-| <3 L | Max deficit for oral water (else IV 5% dextrose) | 2025 |
+| <3 L | Max deficit for oral water if able to drink safely (else IV 5% dextrose) | 2025 |
 | <35°C | Hypothermia core temperature diagnostic cutoff | 2025 |
 | ≤100 mOsm/kg | Suppressed ADH in hyponatremia (polydipsia or low solute) | 2021 |
 | <32°C | Advanced hypothermia; start active core rewarming | — |
@@ -305,10 +305,10 @@ Medication challenges unmask reduced cognitive, bladder, and motor reserve. Anti
 | 8–10 mmol/L per 24 h | Maximum hypernatremia sodium fall rate | — |
 | <20 mL/h; >600 mOsm/kg | Hypernatremia urine profile in extrarenal water loss | — |
 | >50–100 mL/h; ≤300 mOsm/kg | Hypernatremia urine profile in renal water loss | — |
-| ≤20 mmol/L; FENa <1% | Volume depletion clues (blunted by aging kidneys) | — |
+| Urine Na ≤20 mmol/L; FENa <1% | Volume depletion clues (may be lost in aging kidneys) | — |
 | >20:1 | BUN:creatinine ratio in dehydration (misleads in sarcopenia) | — |
 | 0.1 mg daily | Fludrocortisone dose for isolated mineralocorticoid deficiency | — |
-| 5%/week; 40% at 6 weeks | Bed-rest muscle mass loss and strength decline | — |
+| Up to 5%/week; may approach 40% by 6 weeks | Bed-rest muscle mass loss and strength decline | — |
 
 <p class="section-sources">Sources: <a href="?chapter=39#p575">Hazzard pp. 575–590</a></p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-4c7f1796411e5742b15b4aea,mcq-8d25a66a3df7ec66e248a685,mcq-28f16301f638acf0121222dd,mcq-e3d703443b76b9de6cb9b9b3,mcq-a607490c61c3576b8a25b473">Asked 5x · 2026, 2025, 2021</a></p>

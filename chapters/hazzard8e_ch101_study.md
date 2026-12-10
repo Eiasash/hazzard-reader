@@ -461,11 +461,11 @@ Continue **hydroxychloroquine** uninterrupted around vaccination. Hold acetamino
 | LOL ratio and excess features | ~4:1 female (vs 9:1 younger); cytopenias 45%, interstitial pneumonitis 41%, serositis 32% | [p. 1621](?chapter=101#p1621) · 2023 |
 | RA prevalence and ratio | ~0.8% Western (0.2%–0.3% East Asia, Greece, Africa; up to 7% indigenous); 2–3:1 female (~5% women >55 years) | [p. 1608](?chapter=101#p1608) |
 | Inflammatory synovial fluid | 2,000–20,000 white blood cells/µL (printed /mL) | [p. 1608](?chapter=101#p1608) |
-| Benign polyarthritis and RS3PE | Benign polyarthritis up to 1/3 LORA (most remit ≤1 year); remitting seronegative symmetric synovitis with pitting edema (RS3PE) 2–3:1 male, RF/antinuclear antibody (ANA) negative | [p. 1610](?chapter=101#p1610) |
+| Benign polyarthritis and RS3PE | Benign polyarthritis up to 1/3 LORA (most remit ≤1 year); remitting seronegative symmetric synovitis with pitting edema (RS3PE) 2–3:1 male, generally RF/antinuclear antibody (ANA) negative | [p. 1610](?chapter=101#p1610), [p. 1611](?chapter=101#p1611) |
 | Anti-CCP: LORA vs polymyalgia rheumatica | 65% LORA vs 0% polymyalgia rheumatica (one small study) | [p. 1611](?chapter=101#p1611) |
 | Atlantoaxial (C1–C2) instability | RA >10 years; cervical radiographs pre-intubation | [p. 1612](?chapter=101#p1612) |
 | RA nodules and serositis | Nodules up to 40% (seropositive White patients); pleuritis/pericarditis 20%–30% | [p. 1613](?chapter=101#p1613) |
-| Hydroxychloroquine and leflunomide | Hydroxychloroquine 5 mg/kg (annual optical coherence tomography); leflunomide 14-day half-life (cholestyramine washout) | [p. 1614](?chapter=101#p1614) |
+| Hydroxychloroquine and leflunomide | Hydroxychloroquine 5 mg/kg/day (annual optical coherence tomography); leflunomide 14-day half-life (cholestyramine washout) | [p. 1614](?chapter=101#p1614) |
 | Disease-modifying antirheumatic drugs | Continue ≥6 months at target; avoid biologics if serious infection within 12 months; avoid anti-TNF in class III–IV heart failure | [p. 1616](?chapter=101#p1616) |
 | Glucocorticoid infection risk | Short-term <3 months; prednisolone 5 mg/day serious infection +30% (3 months), +46% (6 months), +100% (3 years) | [p. 1618](?chapter=101#p1618) |
 | Tetanus after rituximab | Tetanus immunoglobulin if rituximab within prior 24 weeks | [p. 1619](?chapter=101#p1619) |
@@ -474,7 +474,7 @@ Continue **hydroxychloroquine** uninterrupted around vaccination. Hold acetamino
 | Sjögren prevalence and cutoffs | 0.04%–4.8% (9:1 female; ~60% extraglandular; 1/3 parotid swelling); Schirmer <5 mm/5 min; biopsy >1 focus (≥50 lymphocytes)/4 mm²; normal saliva ≥1.5 mL/15 min | [p. 1622](?chapter=101#p1622) |
 | Sjögren organ rates and serology | 13%–45% thyroid; ~10% renal; ANA >75%, RF >66%, anti-Ro 70%, anti-La 40% | [p. 1623](?chapter=101#p1623) |
 | Drug-induced lupus | 100% ANA+; >90% antihistone+ (procainamide/hydralazine); procainamide 1/3 symptomatic >1 year; hydralazine <20% (>200 mg/day or >100 g) | [p. 1625](?chapter=101#p1625) |
-| Myeloma and metastatic arthritis | Myeloma amyloidosis 15%; metastatic arthritis 2–5 large joints | [p. 1625](?chapter=101#p1625) |
+| Myeloma and metastatic arthritis | Myeloma amyloidosis 15%; metastatic arthritis usually 1–5 joints (most commonly large) | [p. 1625](?chapter=101#p1625) |
 
 <p class="section-sources">Sources: <a href="?chapter=101#p1607">Hazzard pp. 1607–1628</a>; <a href="?chapter=101#book-table-101-1">Table 101-1</a>; <a href="?chapter=101#book-table-101-2">Table 101-2</a>; <a href="?chapter=101#book-table-101-4">Table 101-4</a>; <a href="?chapter=101#book-table-101-5">Table 101-5</a>; <a href="?chapter=101#book-table-101-7">Table 101-7</a>; <a href="?chapter=101#book-table-101-8">Table 101-8</a>; <a href="?chapter=101#book-table-101-11">Table 101-11</a>.</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-dc6cb801b618efb366d202a9,mcq-0102d7d6e5b1cbbe232c2184,mcq-089f5e7bee6ff0439beb7058,mcq-dd417a7bb5968ba747380bb0,mcq-345208681a53f5565b36e6b5,mcq-cfab57b8fd5040313f58e263,mcq-1e0a386f06ead1859e01f5c4,mcq-5e98e5b4f20aeaa91b485dcd,mcq-5bd556826b1d81bb1416aceb,mcq-01e5bcbd23cbdd830e31b724">Asked 10x · 2026, 2024, 2023, 2021</a></p>

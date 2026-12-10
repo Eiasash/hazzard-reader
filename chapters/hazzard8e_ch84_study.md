@@ -412,15 +412,15 @@ Bleeding is painless and often chronic, though occasionally brisk. Endoscopic op
 
 | Number | What it means | Asked? |
 |---|---|---|
-| >10 years | UC duration triggering surveillance colonoscopy (start at 8–10 years) | 2024 |
+| 8–10 years | UC duration after onset to start surveillance colonoscopy | 2024 |
 | 1–3 years | UC surveillance colonoscopy interval until life expectancy <10 years | 2024 |
 | 2% at 10 y; 18% at 30 y | Cumulative colorectal cancer risk in ulcerative colitis | 2024 |
 | ≥10 cm (≥12 cm) | Ogilvie syndrome cecal dilation (megacolon cutoff; ~30% mortality) | — |
 | 1–2 mg IV/SC | Neostigmine for Ogilvie syndrome (2 mg over 3–5 min; atropine ready) | — |
 | 48–72 hours | Diverticulitis improvement window (surgery if failed; colonoscopy 6–8 wk) | — |
-| >3 units / 24 h | Diverticular bleed surgery threshold (70%–90% stop spontaneously) | — |
+| >3 units / 24 h | Diverticular bleed: may need surgery (70%–80% stop spontaneously) | — |
 | ≥0.5 vs >0.1 mL/min | Lower GI bleed detection rate: angiography vs scintigraphy | — |
-| >20:1 | BUN-to-creatinine ratio suggesting upper GI bleed (12% of cases) | — |
+| >20:1 | BUN-to-creatinine ratio suggesting upper GI bleed (~12% of presumed lower GI bleeds) | — |
 | ≤3 vs >3 criteria | Moderate vs severe colon ischemia (SBP <90, HR >100, Hb <12) | — |
 | <24 hours | Colon ischemia pain precedes bloody diarrhea (>90% spares rectum) | — |
 | 125 mg QID × 10 d | Initial *C. difficile* oral vancomycin (or fidaxomicin 200 mg BID) | — |

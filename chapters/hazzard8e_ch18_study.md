@@ -242,7 +242,7 @@ Burdensome transfers correlate with feeding tubes, ICU stays, and stage IV press
 | Number | What it means | Asked? |
 | --- | --- | --- |
 | ≤24 hours | Deliver discharge summary to primary care; patient gets copy | — |
-| 24–72 hours | Postdischarge phone or clinic follow-up (≤24 hours if palliative) | — |
+| 24–72 hours | Postdischarge phone or visit follow-up if at readmission risk (≤24 hours if palliative) | — |
 | 2–4 days | Pharmacist follow-up call after discharge (Project RED) | — |
 | 3 sources | Medication reconciliation: interview, prior records, community pharmacy | — |
 | ≥3 h/day, 5 days/wk | Intensive inpatient rehab therapy; physician ≥3 days/wk (~12-day stay) | — |
@@ -252,16 +252,16 @@ Burdensome transfers correlate with feeding tubes, ICU stays, and stage IV press
 | ~28 months | Assisted living stay; minimal nursing, no on-site physician | — |
 | ≤6 months | Hospice survival eligibility prognosis (~72-day typical stay) | — |
 | 19% (≤3 weeks) | Medical patients with postdischarge adverse event (two-thirds drug events) | — |
-| >50% | Avoidable postdischarge adverse events caused by poor communication | — |
+| >50% | Avoidable postdischarge adverse events related to poor inter-provider communication | — |
 | 30%–50% | Patients affected by posthospital medication discrepancies | — |
 | ~1/3 (≥10% actionable) | Discharged patients with uncommunicated pending laboratory tests | — |
 | ~25%–50% | Early rehospitalizations considered preventable (Hazzard ~50%; reviews ~25%) | — |
 | ~40% | Higher rehospitalization risk associated with dementia | — |
 | 8P | BOOST readmission risk screen domains (plus teach-back, 72-hour call) | — |
-| ~1/3 fewer | Readmissions cut by CTI, TCM, C-TraC (durable to 180 days) | — |
-| 30% | Hospitalization drop in INTERACT when clinicians are embedded | — |
-| >80% | Older adults having ≥1 transition in last 6 months | — |
-| ~1/3 | Older adults having ≥4 transitions in last 6 months | — |
+| ~1/3 fewer | Readmissions cut by CTI/TCM (up to 180 days); preliminary 30-day drop in C-TraC | — |
+| 30% | All-cause hospitalization drop at one INTERACT site with embedded NPs/APRNs | — |
+| >80% | Older adults having ≥1 transition in the last 6 months of life | — |
+| ~1/3 | Older adults having ≥4 transitions in the last 6 months of life | — |
 
 <p class="section-sources">Sources: <a href="?chapter=18#p249">Hazzard pp. 249–261</a></p>
 

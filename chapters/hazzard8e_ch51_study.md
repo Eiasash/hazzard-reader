@@ -26,7 +26,7 @@ Classify older adults by T-score rather than Z-score. A Z-score compares BMD wit
 **How to read WHO DXA T-score categories (Table 51-1)**
 
 - **Cutoffs:** **≥−1.0** = normal; **between −1.0 and −2.5** = osteopenia; **≤−2.5** = osteoporosis (at lumbar spine L2–L4, femoral neck, or total hip); **≤−2.5 plus fragility fracture** = severe osteoporosis.
-- **Exam traps:** use **T-score** (not Z-score) in older adults, remember **>50% of hip fractures occur in osteopenia** (T-score better than −2.5), and exclude fingers, toes, face, and skull when defining fragility fractures.
+- **Exam traps:** use **T-score** (not Z-score) in older adults, remember **>50% of hip fractures occur at T-scores better than −2.5** (non-osteoporotic BMD, mostly osteopenia), and exclude fingers, toes, face, and skull when defining fragility fractures.
 
 ### Fracture burden and primary types
 
@@ -425,10 +425,10 @@ Risk factors or prior fractures strongly justify drug therapy in long-term care.
 | Measure | Value | Page / Asked |
 | --- | --- | --- |
 | Glucocorticoid sick-day rule | Chronic (>1 mo): fever ≥38.6 °C triples dose 3 d (>10 mg/d prednisone exempt); 100 mg IM if oral fails | [Ch. 97, p. 1532](?chapter=97#p1532) · 2026 |
-| Atypical femoral fracture (AFF) | 3.2–50/100,000 person-yr (long-term may exceed 100); >5 yr use, falls post-stop; image thigh pain | [p. 774](?chapter=51#p774), [p. 777](?chapter=51#p777) · 2026 |
+| Atypical femoral fracture (AFF) | 3.2–50/100,000 person-yr (long-term may exceed 100); >5 yr use, falls post-stop; image thigh pain | [p. 774](?chapter=51#p774), [p. 776](?chapter=51#p776), [p. 777](?chapter=51#p777) · 2026 |
 | Denosumab (60 mg SC q6mo) | 68% vertebral, 40% hip, 20% nonvertebral (3 yr); effect lost by 12 mo; rare ONJ | [p. 774](?chapter=51#p774), [p. 776](?chapter=51#p776) · 2026, 2022 |
-| Glucocorticoid osteoporosis (GIOP) | ~30% prevalence; loss first 6 mo, usually ≥7.5 mg/d >3 mo | [p. 769](?chapter=51#p769) · 2026, 2025 |
-| Teriparatide (20 mcg SC/d) | 65% vertebral, 53% nonvertebral (18 mo); max 2 yr (rat osteosarcoma); T-score <−3.5 or fracture <−2.5; antiresorptive next | [p. 776](?chapter=51#p776) · 2024 |
+| Glucocorticoid osteoporosis (GIOP) | ~30% prevalence; loss typically first 6 mo, usually ≥7.5 mg/d >3 mo | [p. 769](?chapter=51#p769) · 2026, 2025 |
+| Teriparatide (20 mcg SC/d) | 65% vertebral, 53% nonvertebral (18 mo); max 2 yr (rat osteosarcoma); T-score <−3.5 or fracture <−2.5; antiresorptive next | [p. 774](?chapter=51#p774), [p. 776](?chapter=51#p776) · 2024 |
 | Calcium & vitamin D | Calcium 1,200–1,500 mg/d (men >65, postmenopausal); vitamin D ≥800 IU/d (up to 2,000+ IU/d for ≥75 nmol/L) | [p. 772](?chapter=51#p772) · 2023, 2020 |
 | Osteonecrosis of jaw (ONJ) | Unhealed at 8 wk; 0.001%–0.01% (IV), 0.02%–0.06% (oral); do not delay therapy | [p. 776](?chapter=51#p776), [p. 777](?chapter=51#p777) · 2022 |
 | Repeat fracture risk | 20% at 1 yr; 50% in 10 yr (half in 2 yr); equals 10 yr aging | [p. 768](?chapter=51#p768), [p. 770](?chapter=51#p770) · 2022 |
@@ -436,14 +436,14 @@ Risk factors or prior fractures strongly justify drug therapy in long-term care.
 | WHO DXA T-scores | Normal >−1.0; osteopenia −1.0 to −2.5; osteoporosis ≤−2.5; severe + fracture | [p. 760](?chapter=51#p760) · 2020 |
 | Alendronate (70 mg oral/wk) | ~50% hip & vertebral (3 yr); 8-mo onset (≥70 yr); avoid eGFR <35 mL/min | [p. 774](?chapter=51#p774), [p. 775](?chapter=51#p775) · 2021, 2020 |
 | Fractures >−2.5 & age | >50% hip fractures; age 80 >2× risk vs 50; −1 SD ~1.5–2× | [p. 759](?chapter=51#p759), [p. 771](?chapter=51#p771) |
-| Lifetime burden | Age 90: 1/3 women, 1/6 men hip; 12% vertebral; 20%–25% 1-yr mortality; ~50% incomplete recovery | [p. 760](?chapter=51#p760) |
-| Secondary & X-ray clue | Men, compression fracture, Z-score ≤−2.0; ≥1/3 X-ray osteopenia <−2.5; LHRH up to 3–4× | [p. 768](?chapter=51#p768) |
+| Lifetime burden | Age 90: 1/3 women, 1/6 men hip; 12% vertebral; 20%–25% 1-yr mortality; ~50% of women incomplete recovery | [p. 760](?chapter=51#p760) |
+| Secondary & X-ray clue | Men, compression fracture, Z-score <−2.0; up to ≥1/3 X-ray osteopenia may be <−2.5; LHRH up to 3–4× | [p. 768](?chapter=51#p768) |
 | Risks & calculators | <57.6 kg, >2 drinks/d, menopause <45 yr, amenorrhea >1 yr; FRAX 10-yr (no falls); Garvan 5-/10-yr (+ falls) | [p. 769](?chapter=51#p769), [p. 770](?chapter=51#p770) |
 | Falls & sarcopenia | SARC-F ≥4 (~95% specificity; 4.5 kg); gait <0.8 m/s; TUG >14 s; semi-tandem <10 s; one-leg <5 s; POMA <19 | [p. 771](?chapter=51#p771) |
-| DXA & bone markers | Screen women >65 yr (−36% hip); repeat 2 yr; resorption markers ≥6 wk | [p. 771](?chapter=51#p771), [p. 772](?chapter=51#p772) |
-| Vitamin D & boluses | <35 nmol/L: +30% falls (goal >80); ≤30: 50,000 IU load, 1,000–4,000 IU/d; avoid 500,000/yr, 60,000/mo | [p. 767](?chapter=51#p767), [p. 773](?chapter=51#p773) |
-| Nursing-home care | Calcium 1,200 mg/d + vitamin D ≥800 IU/d; ≤50 nmol/L: 2,000 IU/d; ≤30: 50,000 load, 3,000–4,000 IU/d; 6-mo benefit | [p. 778](?chapter=51#p778) |
-| Risedronate (35 mg/wk; 150 mg/mo) | 41%–49% vertebral, 36% nonvertebral (3 yr); 44% >80 yr; GIOP-approved | [p. 774](?chapter=51#p774), [p. 775](?chapter=51#p775) |
+| DXA & bone markers | Screen women >65 yr (−36% hip in one study); usually repeat 2 yr; resorption markers ≥6 wk | [p. 771](?chapter=51#p771), [p. 772](?chapter=51#p772) |
+| Vitamin D & boluses | <35 nmol/L: +30% falls (goal >80 nmol/L); ≤30 nmol/L: 50,000 IU load, others 1,000–4,000 IU/d; avoid 500,000 IU/yr, 60,000 IU/mo | [p. 767](?chapter=51#p767), [p. 773](?chapter=51#p773) |
+| Nursing-home care | Calcium 1,200 mg/d + vitamin D ≥800 IU/d; ≤50 nmol/L: 2,000 IU/d; ≤30 nmol/L: 50,000 IU load, 3,000–4,000 IU/d; 6-mo benefit | [p. 778](?chapter=51#p778) |
+| Risedronate (35 mg/wk; 150 mg/mo) | 41%–49% vertebral, 36% nonvertebral (3 yr); 44% vertebral in women >80 yr; GIOP-approved | [p. 774](?chapter=51#p774), [p. 775](?chapter=51#p775) |
 | Ibandronate (150 mg/mo; 3 mg IV q3mo) | ~50% vertebral (3 yr); no hip gain | [p. 774](?chapter=51#p774) |
 | Zoledronic acid (5 mg IV/yr) | 70% vertebral, 41% hip, 25% nonvertebral (3 yr); post-hip mortality 9.6% vs 13% | [p. 774](?chapter=51#p774), [p. 776](?chapter=51#p776) |
 | Raloxifene (60 mg/d) | 30%–55% vertebral (3 yr); no nonvertebral gain; uncommon DVT | [p. 775](?chapter=51#p775) |

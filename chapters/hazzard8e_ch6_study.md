@@ -192,10 +192,9 @@ No past exam questions are mapped to this chapter in the 2020–2026 reference l
 
 | Number | What it means | Asked? |
 | --- | --- | --- |
-| 80% | Estimated share of health outcomes driven by SDOH | — |
+| 80% | Estimated share of health outcomes in which SDOH play a role | — |
 | 5 domains; 5 levels | SDOH domains and Social Ecological Model action levels | — |
-| Age ≥50 years | Incarcerated older-adult cutoff; 10–15 years accelerated aging | — |
-| Age ≥60 years | Aging coordinating center eligibility threshold | — |
+| Age ≥50 years | Often-cited incarcerated older-adult cutoff; incarceration may accelerate aging by 10–15 years | — |
 
 <p class="section-sources">Sources: <a href="?chapter=6#p95">Hazzard pp. 95–105</a></p>
 

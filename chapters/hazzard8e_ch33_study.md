@@ -355,18 +355,18 @@ For the **Human Guide** technique, ask the patient's preferred side first. Touch
 
 | Number | What it means | Asked? |
 |---|---|---|
-| Age 45 | Presbyopia onset in healthy aging; requires plus near lenses | 2020 |
-| **<6/15** | Visual acuity cutoff for low-vision rehabilitation referral | — |
-| 6/9 vs 6/48 | Healthy age-82 acuity: high-contrast (6/9) vs glare (6/48) | — |
+| ~Age 45 | Presbyopia onset in healthy aging; requires plus near lenses | 2020 |
+| **<6/15** | Better-eye visual acuity threshold likely to benefit from low-vision rehabilitation | — |
+| 6/9 vs 6/48 | Median age-82 acuity (n = 900): high-contrast (6/9) vs low-contrast with glare (6/48) | — |
 | 2–3x | Extra illumination older adults need versus younger adults | — |
 | ~6/12 | Acuity target required to read standard newsprint | — |
 | ≥70 words/min | Fluent reading speed target after low-vision rehabilitation | — |
 | OR 2.29 | Multifocal glasses more than double fall risk | — |
-| 40% reduction | Outdoor fall drop using single-vision distance glasses (active walkers) | — |
+| 40% reduction | All-fall drop with single-vision distance glasses in regular outdoor walkers (increased outdoor falls in frail indoor wearers) | — |
 | 20%–40% | Stroke patients with visual disorders; screen with perimetry | — |
 | 1 in 4 (>85 yr) | Visual impairment prevalence after age 85 (rises after 75) | — |
-| Up to 50% | Long-term care residents visually impaired (only 25% referred) | — |
-| 1–2 years | Device-use persistence window predicted best by caregiver support | — |
+| Up to 50% | Long-term care residents visually impaired (one study estimated only 25% of eligible residents referred) | — |
+| 1–2 years | Post-prescription device-use window most strongly predicted by caregiver support (in one study) | — |
 
 <p class="section-sources">Sources: <a href="?chapter=33#p469">Hazzard pp. 469–485</a></p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;q=mcq-e1d465c64af524a488a79aac">Asked 1x · 2020</a></p>

@@ -235,7 +235,7 @@ Social, cognitive, and functional risk factors drive substantial preventable hea
 | <77 years | Preventive home visits cut mortality (no benefit >80 years) | — |
 | 5 months | CAPABLE home intervention duration improving ADLs | — |
 | 4 tasks | Late-loss ADLs (bed mobility, toileting, transferring, eating) | — |
-| >16–18 years | Adult threshold where Hospital at Home reduces mortality | — |
+| >16 or >18 years | Adult inclusion ages in earlier Hospital at Home reviews showing lower mortality (neutral in 2024 update) | — |
 
 <p class="section-sources">Sources: <a href="?chapter=17#p238">Hazzard pp. 238–245</a></p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-f236daa600ddb2c31e2d699f,mcq-ff5dff1131122d86e4378271,mcq-a02930b506592f438ff8cb02,mcq-3743629a1b555477421d2cd9,mcq-ab246d8a80dcfd2a5a047994,mcq-4b44b39c5b0c8af6453401f9,mcq-971cda5e21170c33b0d0b53a,mcq-693f1143542d4d4e9cf87a06,mcq-ddef9cf1f78256b78075c984,mcq-f5025ceee46f239e675bf3b4,mcq-e67fa2aa6374604736fbf3dd,mcq-914ae4da60a23fa3609f9656,mcq-265a3f4cda33cedc748cb1e7,mcq-9af80dd50d3021366172470f,mcq-64017e896e68192670a11fe2,mcq-08f6970a2d4d053f15197beb">Asked 16x · 2026, 2025, 2024, 2023, 2022, 2021, 2020</a></p>

@@ -375,7 +375,7 @@ Future priorities include drugs targeting vascular stiffness directly and clarif
 | Number | What it means | Asked? |
 | --- | --- | --- |
 | ≥140 / ≥90 mm Hg | Stage 2 hypertension; start two drugs at reduced doses | 2025 |
-| 2 drugs | Initial regimen for stage 2 or lifestyle-refractory hypertension | 2025 |
+| 2 drugs | Initial reduced-dose regimen for stage 2 hypertension (≥140 or ≥90 mm Hg) | 2025 |
 | 6 months | Initial lifestyle trial in stage 1 hypertension without diabetes | 2025, 2023 |
 | 130–139 / 80–89 mm Hg | Stage 1 hypertension; assign higher category if readings differ | 2023 |
 | 150/110 mm Hg | Abrupt marked diastolic hypertension; order renal artery duplex | 2023 |
@@ -391,7 +391,7 @@ Future priorities include drugs targeting vascular stiffness directly and clarif
 | Half usual dose | Starting thiazide dose (e.g. chlorthalidone) in non-diabetic stage 1 | — |
 | Age ≥60 years | Avoid first-line β-blockers without a compelling indication | — |
 | SBP <130 mm Hg | General older adult goal; individualize if frail or high comorbidity | — |
-| 150/80 mm Hg | HYVET goal (age ≥80); cut stroke 39%, HF 64%, death 21% | — |
+| 150/80 mm Hg | HYVET goal (age ≥80); cut fatal stroke 39%, HF 64%, death 21% | — |
 | SBP <120 vs <140 mm Hg | SPRINT (age ≥75): cut CV events 34%, death 33% | — |
 | >3 years / <1 year | Life expectancy: >3 yr favors intensive therapy; <1 yr caution | — |
 

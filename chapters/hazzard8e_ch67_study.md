@@ -279,14 +279,14 @@ Pooled oropharyngeal secretions near death ("death rattle") do not cause choking
 | 11.6 vs 8.9 mo | Median survival in metastatic NSCLC with early palliative vs usual care | 2026 |
 | 0–10 (5 items) | PAINAD observational pain score for nonverbal severe dementia | 2023 |
 | SpO2 ≤88% | Resting hypoxemia cutoff for long-term O2 in COPD (≤89% cor pulmonale) | 2022 |
-| 70%–100% | Constipation prevalence in palliative care; screen daily on opioids | 2021 |
+| Up to 70%–100% | Constipation prevalence in palliative care; screen daily on opioids | 2021 |
 | >30 days | Hospice enrollment duration associated with the highest-quality outcomes (tend to occur in patients enrolled >30 days) | — |
-| 3–5x | Clinician survival overestimation factor; use validated prognostic indices | — |
+| 3–5x | Clinicians tend to overestimate survival by this factor; prognostic indices may improve estimates | — |
 | 1 year | Surprise question horizon to trigger goals-of-care discussion | — |
 | 5 steps | Structured evaluation of dementia behavioral symptoms before antipsychotics | — |
-| -17% | Dementia agitation reduction after stepwise analgesia (acetaminophen, then opioids) | — |
+| -17% | Average dementia agitation reduction in one nursing-home RCT of stepwise analgesia (acetaminophen, then opioids) | — |
 | 1–2 / 3 / 4–5 | Frailty stages: pre-frail (prevent), frail (exercise), end-stage (palliate) | — |
-| 6–12 mo | High mortality window in stage 4–5 frailty with low albumin/cholesterol | — |
+| 6–12 mo | High mortality window in end-stage frailty (4–5 criteria) with low albumin/cholesterol | — |
 | 17% / 7% | In-hospital CPR (>65 yr): survive to discharge / discharged home | — |
 | ≤12 hours | Reassessment interval for terminal secretions (death rattle) on treatment | — |
 

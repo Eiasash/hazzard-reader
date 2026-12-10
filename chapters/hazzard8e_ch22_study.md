@@ -413,7 +413,7 @@ Individualized HbA1c targets reflect health status and life expectancy. The **20
 | 7.0%–7.5% HbA1c | Glycemic target for healthy older adults | — |
 | <8.0% / 8%–9% HbA1c | Complex-adult target; relaxed range (avoid HbA1c in LTC) | — |
 | 12 weeks | Cholinesterase inhibitor trial period before reassessing response | — |
-| 90 days | Antipsychotic window raising anti-Parkinson starts >5-fold | — |
+| 90 days | Typical antipsychotic or clozapine window raising anti-Parkinson starts >5-fold | — |
 | <10 years | Life expectancy below which cancer screening is discouraged | — |
 | ≥9 medications/day | Daily drug burden in nearly half of LTC residents | — |
 | Weight loss | Stop appetite-suppressing drugs first; avoid megestrol and prefer hand feeding in advanced dementia | 2020 |

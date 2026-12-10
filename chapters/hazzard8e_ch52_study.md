@@ -282,7 +282,7 @@ Consider surgery when **significant pain and disability persist** despite maxima
 | Up to 2 months | Pain relief duration after intra-articular knee glucocorticoid injection | 2024 |
 | eGFR <30 mL/min/1.73 m² | CKD stage IV–V; avoid oral NSAIDs (exam vignette: eGFR 28) | 2024 |
 | <2,000 WBC/mm³ | Synovial fluid limit for OA (≈ <2.0 × 10⁹/L, calculated), with no crystals | — |
-| >2 MCP joints | Hand involvement suggesting non-OA inflammatory arthritis | — |
+| >2 MCP joints | Hand involvement suggesting a type of arthritis other than OA | — |
 | >5% weight loss | Weight reduction over 20 weeks that improves knee/hip OA | — |
 | ≥150 / ≥75 min/wk | Weekly moderate or vigorous activity for OA prevention | — |
 | 15°–20° | Elbow flexion for opposite-hand cane at greater trochanter height | — |

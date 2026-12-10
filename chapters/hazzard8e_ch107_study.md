@@ -393,9 +393,9 @@ Hematopoietic stem cell transplant (prospective) | 68% | p. 1730
 | ≥90 days | Pain duration after rash onset defining postherpetic neuralgia (PHN) | 2021 |
 | 2 doses, 2–6 mo apart | Recombinant zoster vaccine (RZV) schedule from age ≥50 yr | 2020 |
 | Age 13–65 yr | Routine one-time HIV screening (test any age if indicator condition) | — |
-| 5–7 days | HIV-1 RNA PCR detects acute HIV earlier than p24 antigen | — |
+| ~5–7 days | HIV-1 RNA PCR detects acute HIV earlier than p24 antigen | — |
 | >500 cells/µL | Target CD4+ count on ART (start ART at any CD4) | — |
-| 6 mo / 12 mo | Viral load / CD4 check interval once suppressed (>350–500 cells/µL) | — |
+| ~6 mo / ≥12 mo | Viral load / CD4 check interval once suppressed 6–12 mo (>350–500 cells/µL) | — |
 | Age 50 yr | Clinical HIV aging onset (~5 yr biologically older; screen bone/frailty) | — |
 | Age 40–75 yr (<5%) | Offer moderate-intensity statin in HIV unless 10-year CVD risk <5% | — |
 | >800% | Atorvastatin exposure rise with protease inhibitors (avoid co-administration) | — |
@@ -403,10 +403,10 @@ Hematopoietic stem cell transplant (prospective) | 68% | p. 1730
 | CrCl 30–49 / 10–25 mL/min | Renal dosing cutoffs for valacyclovir q12h / oral acyclovir q8h | — |
 | CrCl 25–50 / 10–25 mL/min | IV acyclovir spaced to q12h / q24h; infuse over 1 h | — |
 | 40 mg/kg IV q8h | Foscarnet until healed for acyclovir-resistant zoster (nephrotoxic; hydrate) | — |
-| 60 → 30 → 15 mg | Prednisone 21-day taper (7 d each) + antiviral for severe neuritis | — |
-| 97% / 91% | RZV efficacy at 50–69 / ≥70 yr (4-wk pre-immunosuppression gap) | — |
+| 60 → 30 → 15 mg/d | Prednisone 21-day taper (7 d each) + antiviral for severe neuritis | — |
+| 97% / 91% | RZV efficacy at 50–69 / ≥70 yr (≥4-wk min dose interval before immunosuppression) | — |
 | 24 h / 7–10 d / 2–4 wk | Zoster rash course: vesicles appear / crust / heal | — |
-| 10–14 / 1000/yr | Zoster incidence above age 65 (30% lifetime; 50% by 85) | — |
+| ~10–14 / 1000/yr | Zoster incidence above age 65 (~30% lifetime; up to 50% at ≥85) | — |
 | Risk-based (adult) | Adult meningococcal vaccination is risk-based, unlike age-based influenza, pneumococcal, and zoster vaccines | 2022 |
 | PHN risk factors | Prodromal/severe pain, severe rash, ophthalmic zoster—not intercostal location | 2021 |
 

@@ -272,11 +272,11 @@ Phosphodiesterase (PDE) inhibitors lack proven benefit or geriatric safety in wo
 | ~2.1%/year over 15 years | Ongoing postmenopausal skin collagen decline | 2021 |
 | ~51 years | Median age at natural menopause | — |
 | Within 1 week | Resuming sexual activity after uncomplicated AMI | — |
-| ≥6 months | Minimum symptom duration with distress for DSM-5 sexual dysfunction | — |
+| ≥~6 months | Minimum symptom duration with distress for DSM-5 sexual dysfunction | — |
 | ≥3 of 6 symptoms | Threshold for female sexual interest/arousal disorder | — |
-| 75%–100% of occasions | Frequency needed for arousal or female orgasmic disorder | — |
+| ~75%–100% of occasions | Frequency for orgasmic disorder and arousal/sensation criteria of interest/arousal disorder | — |
 | ≥1 of 4 difficulties | Threshold for genito-pelvic pain/penetration disorder | — |
-| 2–3 times/week | First-line nonhormonal vaginal moisturizer schedule | — |
+| 2–3 times/week | Routine nonhormonal vaginal moisturizer schedule | — |
 | 4 µg or 10 µg | Vaginal estradiol daily × 2 weeks, then twice weekly (GSM) | — |
 | 7.5 µg/day every 90 days | Low-dose vaginal estradiol ring schedule | — |
 | 0.5 g vaginally | Conjugated equine estrogen cream dose | — |

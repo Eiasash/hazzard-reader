@@ -57,7 +57,7 @@ Include CSM in routine syncope evaluation unless a **carotid bruit** is present.
 
 - **OH timing:** initial **≤15 s**, classic **≤3 min**, delayed **>3 min** after standing — stop culprits first, then salt/fluids/compression or midodrine/fludrocortisone.
 - **Pacing vs counterpressure:** **cardioinhibitory VVS** (pause ≥3 s or HR <40 for >10 s) and **carotid sinus syndrome** (pause ≥3 s or SBP drop ≥50 mm Hg on CSM with syncope) respond to dual-chamber pacing; **vasodepressor VVS** uses counterpressure and fluids.
-- **Safety trap:** never perform carotid sinus massage with a **carotid bruit** or within **3 months** of TIA, stroke, or MI.
+- **Safety trap:** avoid carotid sinus massage with a **carotid bruit** or within **3 months** of TIA, stroke, or MI.
 
 ### Cardiogenic syncope
 
@@ -381,17 +381,17 @@ Age alone should not bar an ICD, though octogenarian survival data remain limite
 | Warfarin INR (valvular AF) | Target **INR 2–3** regardless of CHA₂DS₂-VASc (moderate-to-severe mitral stenosis or mechanical valve) | [p. 1203](?chapter=77#p1203) · 2024, 2023 |
 | Primary ischemic defibrillator (ICD) | On guideline therapy: **>40 days** post-myocardial infarction (MI) or **>90 days** post-revascularization; left ventricular ejection fraction (LVEF) **≤35%** in New York Heart Association (NYHA) II–III or **<30%** in NYHA I | [p. 1206](?chapter=77#p1206) · 2023 |
 | Syncope & orthostasis | Syncope rises >70 yr; orthostatic hypotension (OH) affects 30% (>75 yr) and up to 50% in frail nursing homes | [p. 1193](?chapter=77#p1193) |
-| OH blood pressure cut-offs | Sustained drop ≥20 mm Hg systolic or ≥10 diastolic: initial ≤15 s, classic ≤3 min, delayed >3 min; postprandial 30–90 min | [p. 1193](?chapter=77#p1193), [p. 1194](?chapter=77#p1194) |
-| Vasovagal syncope | Cardioinhibitory: pause ≥3 s or heart rate (HR) <40 beats per minute (bpm) >10 s (pace >40 yr); vasodepressor: systolic fall ≥50 mm Hg (or 30–50 + symptoms), HR ≤10% | [p. 1194](?chapter=77#p1194) |
-| Carotid sinus syndrome | Up to 30% in unexplained falls; pause ≥3 s or systolic drop ≥50 mm Hg on massage; avoid if bruit or stroke/TIA/MI ≤3 mo | [p. 1195](?chapter=77#p1195) |
+| OH blood pressure cut-offs | Sustained drop ≥20 mm Hg systolic or ≥10 mm Hg diastolic: classic ≤3 min, delayed >3 min (initial OH: transient BP decrease ≤15 s); postprandial 30–90 min | [p. 1193](?chapter=77#p1193), [p. 1194](?chapter=77#p1194) |
+| Vasovagal syncope | Cardioinhibitory: pause ≥3 s or heart rate (HR) <40 beats per minute (bpm) >10 s (dual-chamber pacing reasonable >40 yr if recurrent with spontaneous pauses); vasodepressor: systolic fall ≥50 mm Hg (or 30–50 + symptoms), HR drop ≤10% | [p. 1194](?chapter=77#p1194) |
+| Carotid sinus hypersensitivity / syndrome | CSH estimated up to 30% in older adults with unexplained falls; pause ≥3 s or systolic drop ≥50 mm Hg on massage (+ syncope/presyncope = CSS); avoid massage if bruit or stroke/TIA/MI ≤3 mo | [p. 1195](?chapter=77#p1195) |
 | Pacemaker age & frailty | >80% placed at ≥65 yr (SND leading); single-chamber ventricular pacing may be considered if infrequent, frail, or survival <1 yr | [p. 1193](?chapter=77#p1193), [p. 1197](?chapter=77#p1197) |
-| Bradycardia & AV block | Sinus <60 bpm; 1st-degree PR >200 ms; high-grade ≥2 blocked P waves; pace acquired Mobitz II, high-grade, or 3rd-degree | [p. 1195](?chapter=77#p1195), [p. 1198](?chapter=77#p1198), [p. 1199](?chapter=77#p1199) |
+| Bradycardia & AV block | Sinus <60 bpm; 1st-degree PR >200 ms; high-grade ≥2 consecutive blocked P waves; pace nonreversible acquired Mobitz II, high-grade, or 3rd-degree (Table 77-4 prints symptomatic) | [p. 1195](?chapter=77#p1195), [p. 1198](?chapter=77#p1198), [p. 1199](?chapter=77#p1199) |
 | Pacing burden & AV-block CRT | Right ventricular pacing ≥40% raises HF hospitalization 2.6-fold; cardiac resynchronization therapy (CRT) reasonable in AV block if LVEF <50% and pacing >40% | [p. 1199](?chapter=77#p1199) |
-| Heart-failure CRT | Best: LVEF ≤35%, sinus, left bundle branch block (LBBB), QRS ≥150 ms, NYHA II–IV; no benefit if non-LBBB <150 ms (NYHA I–II) or survival <1 yr | [p. 1199](?chapter=77#p1199) |
+| Heart-failure CRT | Best: LVEF ≤35%, sinus, left bundle branch block (LBBB), QRS ≥150 ms, NYHA II–ambulatory IV; no benefit if non-LBBB <150 ms (NYHA I–II) or survival <1 yr | [p. 1199](?chapter=77#p1199) |
 | Transcatheter valve (TAVR) block | New LBBB 19%–55%, high-degree AV block 10% (half may resolve); up to 30% with new LBBB develop delayed block | [p. 1200](?chapter=77#p1200) |
-| AF rate & age caution | Resting HR goal 80–110 bpm; CCBs raise mortality if LVEF <40%; AFFIRM >70 yr had higher mortality on antiarrhythmics | [p. 1201](?chapter=77#p1201) |
+| AF rate & age caution | Resting HR goal 80–110 bpm; non-dihydropyridine CCBs linked to higher mortality if LVEF <40%; AFFIRM subgroup >70 yr had higher all-cause mortality on antiarrhythmics | [p. 1201](?chapter=77#p1201) |
 | AF cardioversion & ablation | Acute drug conversion 30%–75% vs cardioversion 75%–90%; CABANA 5-yr primary neutral (HF benefit <65 yr, not >75 yr) | [p. 1201](?chapter=77#p1201) |
-| AF stroke & renal checks | 5-fold stroke risk (<two-thirds octogenarians treated, almost 40% in DOAC trials ≥75 yr); check renal function ≥yearly (≥every 6 mo if impaired) | [p. 1202](?chapter=77#p1202) |
+| AF stroke & renal checks | 5-fold stroke risk (<two-thirds octogenarians treated, almost 40% in DOAC trials ≥75 yr); check renal function at least yearly (every 6 mo or more frequently if impaired) | [p. 1202](?chapter=77#p1202) |
 
 <p class="section-sources">Sources: <a href="?chapter=77#p1193">Hazzard pp. 1193–1207</a> · <a href="?chapter=77#book-table-77-1">Tables 77-1</a>–<a href="?chapter=77#book-table-77-10">77-10</a></p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-2f108a771e027a49d0986f2e,mcq-102e4ab82b9fd8d644e4dbbb,mcq-9cf3a3d46c26e13809d224e1,mcq-0cd20cd280f46d0acf25449c,mcq-ef2bb73ec06eb89fbd6291e8,mcq-cdc9bd78706bb7538460a9ec,mcq-f2071d46927ab12d9f43632b,mcq-93e0cbe108de9a8412f0af06,mcq-52e0e246a50af6e23d65cdc9,mcq-80487577b314a49f9eb9ccb2,mcq-eea29e0984ea5088b834d159,mcq-85190c8c8b3e355b84d145cd">Asked 12x · 2026, 2025, 2024, 2023, 2020</a></p>

@@ -26,9 +26,9 @@ Essentially 100% of chronically catheterized older adults develop bacteriuria wi
 
 ### Symptomatic infection and diagnostic trap
 
-Symptomatic UTI incidence rises with age in both sexes. Annual rates are 0.07 per person-year after menopause. In PALTC, annual rates are 0.15 per patient-year in women and 0.11 in men. In one study, 27% of residents with advanced dementia received a UTI diagnosis over 2 years.
+Symptomatic UTI incidence rises with age in both sexes. Annual rates are 0.07 per person-year after menopause. In PALTC, estimated annual rates are 0.15 per patient-year in women and 0.11 in men. In one study, 27% of residents with advanced dementia received a UTI diagnosis over 2 years.
 
-Guidelines reject foul-smelling urine as a diagnostic criterion. Because colonization is so common, a **positive culture alone never explains nonspecific decline**.
+Guidelines reject foul-smelling urine as a diagnostic criterion. Because colonization is so common, a **positive culture alone should not be assumed to explain nonspecific decline**.
 
 ```chart
 type: bar
@@ -252,7 +252,7 @@ Diagnosing CAUTI requires catheter exposure, compatible symptoms without another
 **How to read CAUTI diagnostic guidelines (Table 106-5)**
 
 - **Three mandatory elements:** qualifying catheter (indwelling, suprapubic, intermittent, or removed **≤48 h** — never a surgical drain) + compatible clinical signs without another source + qualifying culture (**≥10³ cfu/mL** IDSA; **≥10⁵ cfu/mL** AMDA/SHEA, though AMDA notes ≥10² possible).
-- **Exam traps:** cloudy or foul-smelling urine and pyuria **never** distinguish CAUTI from colonization (CA-ASB), and any catheter in place **>2 weeks** must be replaced *before* collecting the culture.
+- **Exam traps:** cloudy or foul-smelling urine and pyuria should not be used to distinguish CAUTI from colonization (CA-ASB), and any catheter in place **>2 weeks** should be replaced (or discontinued if no longer needed) *before* collecting the culture.
 
 ![Table 106-5: Definitions for urinary tract infection in residents with an indwelling catheter (p. 1708)](hazzard8e_ch106_table-106-5_p1708.webp)
 
@@ -294,7 +294,7 @@ When **MRSA or *Staphylococcus aureus*** grows without an indwelling catheter, e
 
 | Setting or scenario | Leading organisms | Key clinical note |
 | --- | --- | --- |
-| Ambulatory older women | *E. coli* (75%–95%), occasional *Klebsiella*, *Proteus*, *Enterococcus* | >95% single organism, mixed skin flora means contamination |
+| Ambulatory older women | *E. coli* (75%–95%), occasional *Klebsiella*, *Proteus*, *Enterococcus* | >95% single organism, mixed skin flora usually means contamination |
 | LTCF surveillance (243 homes) | *E. coli* (41%), *Proteus* (14%), *Klebsiella* (13%) | 36% resistant, *E. coli* 50% fluoroquinolone-resistant |
 | Chronic catheter or LTC | Polymicrobial in 10%–25% of bacteriuric residents | Catheter-related urosepsis is often polymicrobial |
 | MRSA without catheter | *Staphylococcus aureus* in urine | Evaluate for hematogenous bacteremia elsewhere |
@@ -593,29 +593,29 @@ If preferences remain unclear, review infection severity and life expectancy wit
 
 | Measure | Value | Page / Asked |
 | --- | --- | --- |
-| Nitrofurantoin renal cutoff | Avoid if creatinine clearance (CrCl) <30 mL/min, for suppression, or in complicated UTI | [p. 1709](?chapter=106#p1709) · 2025, 2020 |
+| Nitrofurantoin renal cutoff | Avoid if creatinine clearance (CrCl) <30 mL/min, for long-term suppression, or in complicated UTI | [p. 1708](?chapter=106#p1708), [p. 1709](?chapter=106#p1709) · 2025, 2020 |
 | CAUTI catheter window | Catheter in place or removed ≤48 hours earlier | [p. 1700](?chapter=106#p1700) · 2024 |
 | CAUTI culture cutoff | Infectious Diseases Society of America (IDSA): ≥10³ colony-forming units (cfu)/mL; AMDA/Society for Healthcare Epidemiology of America (SHEA): ≥10⁵ cfu/mL (may present ≥10² cfu/mL) | [p. 1707](?chapter=106#p1707) · 2024 |
 | ASB in kidney transplant | Do not screen or treat >1 month posttransplant | [p. 1703](?chapter=106#p1703) · 2023 |
 | Pre-procedure ASB prophylaxis | 1–2 targeted doses 30–60 minutes before mucosal-trauma urologic procedures | [p. 1707](?chapter=106#p1707), [p. 1708](?chapter=106#p1708) · 2023, 2022, 2021 |
 | Nitrofurantoin (simple cystitis) | 100 mg twice daily, 5 days (first-line; *E. coli* resistance <10%) | [p. 1708](?chapter=106#p1708), [p. 1709](?chapter=106#p1709) · 2020 |
 | Trimethoprim-sulfamethoxazole (TMP-SMX, simple cystitis) | 160/800 mg twice daily, 3 days (first-line; avoid empiric if resistance >20%) | [p. 1708](?chapter=106#p1708) · 2020 |
-| Fosfomycin (simple cystitis, reserve) | 3 g single dose (repeat every 2–3 days if >3 days; never complicated UTI) | [p. 1708](?chapter=106#p1708), [p. 1709](?chapter=106#p1709) · 2020 |
+| Fosfomycin (simple cystitis, reserve) | 3 g single dose (repeat every 2–3 days if >3 days; not for complicated UTI) | [p. 1708](?chapter=106#p1708), [p. 1709](?chapter=106#p1709) · 2020 |
 | Ciprofloxacin (simple cystitis, second-line) | 250 mg twice daily, 3 days (avoid first-line) | [p. 1709](?chapter=106#p1709) · 2020 |
 | Pyuria cutoff | ≥10 white blood cells per high-power field; accompanies colonization and UTI | [p. 1699](?chapter=106#p1699) |
-| ASB culture cutoffs | Women: 2 voided ≥10⁵ cfu/mL; men: 1 voided ≥10⁵ cfu/mL (≤2 species voided); catheter: ≥10² cfu/mL | [p. 1700](?chapter=106#p1700), [p. 1701](?chapter=106#p1701) |
+| ASB culture cutoffs | Women: 2 consecutive voided ≥10⁵ cfu/mL; men: 1 voided ≥10⁵ cfu/mL (≤2 species voided); catheter: ≥10² cfu/mL | [p. 1700](?chapter=106#p1700), [p. 1701](?chapter=106#p1701) |
 | Recurrent UTI | ≥3 symptomatic UTIs in 12 months or ≥2 in 6 months after resolution | [p. 1700](?chapter=106#p1700) |
-| ASB prevalence | Women 65–90 years: ~5%–20% (>90 years: nearly 45%); men: ~5% (>80 years: 20%); LTC: ~15%–50%; chronic catheter: ~100% by 1 month | [p. 1700](?chapter=106#p1700) |
+| ASB prevalence | Women 65–90 years: ~5%–20% (>90 years: nearly 45%); men: ~5% (>80 years: 20%); LTC: ~15%–50%; chronic catheter: ~100% by 1 month | [p. 1700](?chapter=106#p1700), [p. 1701](?chapter=106#p1701) |
 | Non-triggers for UTI testing | Isolated behavioral change (except delirium), falls, anorexia, or cloudy/odorous urine | [p. 1705](?chapter=106#p1705) |
 | Vague symptoms & negative dipstick | Defer antibiotics up to 1 week if stable; stop work-up if leukocyte esterase and nitrite negative | [p. 1704](?chapter=106#p1704), [p. 1707](?chapter=106#p1707) |
 | Treating ASB in delirium | Linked to poor functional recovery (relative risk 1.30 in one study) | [p. 1703](?chapter=106#p1703) |
 | Postvoid residual & catheter swap | Postvoid residual >200 mL (women) or ≥100 mL (LTC) not consistently linked; replace/remove catheter >2 weeks before culture | [p. 1702](?chapter=106#p1702), [p. 1704](?chapter=106#p1704) |
-| Surveillance fever & leukocytosis | Oral >37.8 °C, repeated >37.2 °C, rectal >37.5 °C, or >1.1 °C above baseline; neutrophils >14,000/mm³, >6% or ≥1,500 bands/mm³ | [p. 1705](?chapter=106#p1705) |
+| Surveillance fever & leukocytosis | Oral >37.8 °C, repeated >37.2 °C, rectal >37.5 °C, or >1.1 °C above baseline; >14,000 leukocytes/mm³, >6% or ≥1,500 bands/mm³ | [p. 1705](?chapter=106#p1705) |
 | Noncatheter surveillance cutoff | ≥10⁵ cfu/mL (≤2 species voided) or ≥10² cfu/mL (in-and-out catheter) | [p. 1705](?chapter=106#p1705) |
-| Microbiology & LTC resistance | Ambulatory women: 75%–95% *E. coli* (>95% single organism); LTC/catheter: 10%–25% polymicrobial; LTC UTIs: 36% resistant (*E. coli* 50% fluoroquinolone-resistant) | [p. 1707](?chapter=106#p1707) |
+| Microbiology & LTC resistance | Ambulatory women: 75%–95% *E. coli* (>95% single organism); LTC/catheter: 10%–25% polymicrobial; LTC surveillance UTIs (243 homes): 36% resistant (*E. coli* 50% fluoroquinolone-resistant) | [p. 1707](?chapter=106#p1707) |
 | Second-line cystitis (CrCl >60 mL/min) | Amoxicillin-clavulanate 500/125 mg or cefpodoxime 100 mg twice daily, or cefixime 400 mg, 5–7 days | [p. 1709](?chapter=106#p1709) |
 | Complicated UTI: ciprofloxacin | 500 mg twice daily, 5–7 days (avoid empiric without parenteral start if resistance >10%) | [p. 1709](?chapter=106#p1709), [p. 1711](?chapter=106#p1711) |
-| Nitrofurantoin pulmonary toxicity | Avoid long-term suppression (pulmonary toxicity: insidious dyspnea, basal crackles) | [p. 1709](?chapter=106#p1709) · 2021 |
+| Nitrofurantoin pulmonary toxicity | Avoid long-term suppression (pulmonary toxicity: insidious dyspnea, basal crackles) | [p. 1708](?chapter=106#p1708), [p. 1709](?chapter=106#p1709) · 2021 |
 
 <p class="section-sources">Sources: <a href="?chapter=106#p1699">Hazzard pp. 1699–1717</a> · <a href="?chapter=106#book-table-106-1">Tables 106-1</a>–<a href="?chapter=106#book-table-106-7">106-7</a> · <a href="?chapter=106#book-figure-106-1">Figures 106-1</a>–<a href="?chapter=106#book-figure-106-2">106-2</a></p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-f7b82a0ad50cab63832650a2,mcq-60d358f39722f9df5a3990cc,mcq-81abf0ac32298245ce5a44eb,mcq-d4b7c6cbda3fa63a7b531e1f,mcq-526291ef04bcef123eab45db,mcq-3cb8fac0718a2905aacae94c,mcq-ae154a823b266b763176fd45,mcq-88049e9258702f86458e6b46,mcq-c2587af5add4e2fcc0bfd570,mcq-6cd2288bce5f4bc9856bf941">Asked 10x · 2026, 2025, 2024, 2023, 2022, 2021, 2020</a></p>
