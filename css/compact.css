@@ -63,8 +63,6 @@ button.tip:active{background:var(--tint)}
 #mcqViewport .mcq-citations .law-question-links a{border:0;background:none}
 /* Why did you miss it? stays folded and small; chips without boxes, one slim line for the rule. */
 /* Question actions sit directly above the main navigation. */
-#mcqViewport .mcq-page>.mcq-docked-actions{gap:8px;padding:6px 0 max(6px,env(safe-area-inset-bottom));background:var(--page);border-block-start:1px solid var(--rule)}
-#mcqViewport .mcq-docked-actions>button{min-block-size:36px!important;min-height:0;padding:0 12px;font:600 var(--chrome-strong)/1.2 var(--ui)}
 /* Header on a question: back, title, search and Notebook. */
 
 /* ---------- Question bank list ---------- */
