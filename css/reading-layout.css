@@ -104,7 +104,6 @@ body #reader .reading-end-actions .reading-toggle {margin:0;min-width:0;white-sp
 /* Allow room for outside list markers at every Hebrew reading size. */
 #copy [dir=rtl] > :is(ul,ol) {padding-inline-start:1.5em}
 
-#copy pre:has(>code:is(.language-flow,.language-chart)) {max-inline-size:100%;overflow-x:auto}
 #copy figure.study-diagram {
   width:fit-content;max-inline-size:100%;box-sizing:border-box;margin-inline:auto;
   padding:.6em;border:1px solid var(--rule);border-radius:8px;background:var(--surface);
@@ -122,7 +121,6 @@ body #reader .reading-end-actions .reading-toggle {margin:0;min-width:0;white-sp
 :is(.study-diagram,#imageZoom) .diagram-track{fill:var(--soft)}
 :is(.study-diagram,#imageZoom) .diagram-bar{fill:var(--accent)}
 :is(.study-diagram,#imageZoom) :is(.diagram-branch,.diagram-index){font-size:14px;font-weight:600;fill:var(--ink)}
-#copy pre.diagram-fallback{white-space:pre-wrap;overflow-wrap:anywhere}
 
 #copy p.reading-source-authored{display:block;margin:.4em 0;font:inherit!important;color:inherit}
 #copy .reading-source-authored *{font:inherit!important}

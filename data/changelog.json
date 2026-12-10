@@ -2,6 +2,13 @@
   "schema": 1,
   "releases": [
     {
+      "version": "v618",
+      "date": "2026-12-10",
+      "changes": [
+        "Choose chapters in a vertical Topics sheet and start each new day with refreshed practice."
+      ]
+    },
+    {
       "version": "v617",
       "date": "2026-12-10",
       "changes": [

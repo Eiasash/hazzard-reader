@@ -217,17 +217,18 @@ body .question-list-entry>.directory-question {
   font:400 var(--type-body)/1.4 var(--reading);text-align:start;
 }
 body .question-list-entry>.directory-question:is(a,button):is(:hover,:focus-visible,[aria-current]) {background:var(--accent-soft)}
+body .question-list-entry>.directory-question[data-question-id] {
+  grid-template-columns:minmax(0,1fr);gap:var(--s1);padding-block:var(--s2);
+}
 .directory-stem {
-  display:block;overflow:hidden;white-space:nowrap;text-overflow:ellipsis;text-align:start;
-  min-inline-size:0;font:inherit;unicode-bidi:plaintext;
+  display:block;text-align:start;min-inline-size:0;
+  font:inherit;unicode-bidi:plaintext;white-space:normal;overflow-wrap:normal;word-break:normal;
 }
 .directory-meta,.question-list-entry small {
   color:var(--muted);font:400 var(--type-small)/1.25 var(--ui);
 }
-.directory-meta {display:flex;align-items:center;gap:var(--s1);max-inline-size:9em}
-.directory-meta .directory-source {
-  min-inline-size:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;margin:0;font:inherit;
-}
+.directory-meta {display:flex;align-items:center;flex-wrap:wrap;gap:var(--s1)}
+.directory-meta .directory-source {min-inline-size:0;margin:0;font:inherit}
 .directory-mark {flex:none;display:grid;place-items:center;inline-size:1.2em;block-size:1.2em}
 .directory-mark .ic {inline-size:100%;block-size:100%}
 .directory-mark.directory-missed {color:var(--stop)}
