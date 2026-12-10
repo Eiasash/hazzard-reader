@@ -975,7 +975,7 @@ window.HazzardMCQView = function({chapter,viewport,readerScroll,onShow,onNotes,o
       if(reviewMode){
         const progress=todayMode&&!bonusMode&&loaded?publishTodayProgress(items):{done:list.filter(q=>stateFor(q).checked).length,total:list.length};
         const {done,total}=progress;
-        const reset=showTodayReset()&&!todayResetConfirm&&position>=list.length?todayResetLink:'';
+        const reset=showTodayReset()&&!todayResetConfirm?todayResetLink:'';
         const confirm=showTodayReset()&&todayResetConfirm
           ? '<div class="today-reset"><span id="today-reset-note">Draw a new set? Answers stay saved.</span> <button type="button" data-mcq="today-reset-confirm" aria-describedby="today-reset-note">Start again</button> <button type="button" data-mcq="today-reset-cancel">Cancel</button></div>' : '';
          return storageAlertHTML()+'<div class="review-session"><h1 class="practice-sr-title">'+collectionName()+'</h1>'+
@@ -1308,7 +1308,6 @@ window.HazzardMCQView = function({chapter,viewport,readerScroll,onShow,onNotes,o
           '<div class="mcq-actions"><button class="mcq-pill" data-mcq="prev" '+(position===0?'disabled':'')+'>Prev</button><button class="mcq-pill" data-mcq="next" '+((reviewMode&&!state.checked||!weakTopic&&!mockMode&&!reviewMode&&nextPosition(list)<0||weakTopic&&position===list.length-1&&!state.checked)?'disabled':'')+'>'+((mockMode||weakTopic)&&position===list.length-1?(paperReview?'Back to score':'Finish'):'Next')+'</button></div>'+
           (state.checked&&!host.classList.contains('mcq-bank')&&!mockMode&&!reviewMode?'<button class="mcq-pill" data-mcq="next-unanswered" '+(!list.some((other,i)=>i!==position&&!stateFor(other).checked)?'disabled':'')+'>Next unanswered</button>':'')+
         (shown?'<p class="mcq-result'+(resultClass?' '+resultClass:'')+'" dir="ltr" lang="en" role="status">'+resultMessage+'</p>'+(q.kind==='past'&&order.some((n,i)=>n!==i)?'<p class="mcq-source-note mcq-official-order" dir="auto">'+(questionScript({q:q.explanation}).lang==='he'?'האפשרויות עורבבו. התשובה לפי הסדר המקורי: ':'Options shuffled. Official paper order: answer ')+accepted.map(i=>letters[i]).join(', ')+'</p>':'')+(q.label&&q.kind!=='past'?'<p class="mcq-source-note" data-answer-citation role="note">'+sourceHTML(sourceTitle(q.label),questionScript({q:q.explanation}).lang==='he')+'</p>':''):state.checked?'<p class="meta mcq-result-saved" role="status">Answer saved. You can change it until the paper ends.</p>':'')+((shown||savedArrival||tableArrival)?'<section class="mcq-explanation" dir="auto" lang="'+questionScript({q:q.explanation}).lang+'"><div class="mcq-mixed" dir="auto">'+explanationHTML(q,order)+'</div>'+explanationReviewHTML(q)+'</section>':'')+(shown||savedArrival||tableArrival?citationHTML(q):'')+(!timedRun()?notes.html(q,atErrorNote(q)):'');
-      if(showTodayReset()&&!todayResetConfirm)content.querySelector('.mcq-topic-label').insertAdjacentHTML('beforeend',todayResetLink);
       if(controller.active&&!host.hidden){
         displayedQuestionId=q.id;
         if(previousQuestionId===q.id&&failedEditor?.dataset.errorLog===q.id){

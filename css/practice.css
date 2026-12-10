@@ -53,6 +53,9 @@ body :is(#mcqViewport,#statsViewport) .directory-types button:disabled {opacity:
 .review-progress {display:flex;gap:.65em;align-items:center;margin:.35em 0 .2em;font:400 var(--type-label)/1.35 var(--ui)}
 .review-progress span {flex:none;font-variant-numeric:tabular-nums;color:var(--ink)}
 .review-progress progress {flex:1;min-width:0;height:.45em;accent-color:var(--accent)}
+#mcqViewport .review-progress:has(>.today-reset) {flex-wrap:wrap;row-gap:0}
+#mcqViewport .review-progress:has(>.today-reset)>progress {min-inline-size:1.25rem}
+#mcqViewport .review-progress:has(>.today-reset)>.question-counter {white-space:nowrap}
 #mcqViewport .today-reset {font:400 var(--type-small)/1.4 var(--ui)}
 body #mcqViewport .today-reset button {
   border:0;background:none;box-shadow:none;padding:0 4px;min-block-size:var(--tap-min);

@@ -2,6 +2,13 @@
   "schema": 1,
   "releases": [
     {
+      "version": "v623",
+      "date": "2026-12-10",
+      "changes": [
+        "Question navigation stays visible, Today has one restart link, and table cards group repeated labels."
+      ]
+    },
+    {
       "version": "v622",
       "date": "2026-12-10",
       "changes": [
