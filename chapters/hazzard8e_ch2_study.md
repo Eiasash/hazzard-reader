@@ -200,7 +200,7 @@ Education, income, neighborhood safety, and social networks strongly shape healt
 
 Racial and ethnic comparisons reflect lifelong exposures, migration histories, and healthcare barriers rather than group identity. In clinical care, ask what concrete obstacle limits participation. In population research, define exposures and denominators clearly. That separates social barriers from age structure and survival bias.
 
-<p class="section-sources">Sources: <a href="?chapter=2#p23">Hazzard p. 23–44</a> (Fries 1980; Verbrugge & Jette 1994</p>
+<p class="section-sources">Sources: <a href="?chapter=2#p23">Hazzard p. 23–44</a> (Verbrugge & Jette 1994)</p>
 
 ## Common pitfalls
 

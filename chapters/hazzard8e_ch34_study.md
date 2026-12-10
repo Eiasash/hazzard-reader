@@ -86,8 +86,6 @@ Practical prevention focuses on reducing avoidable noise, smoking, and ototoxic 
 
 ## Age-Related Hearing Loss (Lin, NEJM 2024) — not from Hazzard
 
-*Not from Hazzard. Source: Lin FR. Age-Related Hearing Loss. N Engl J Med. 2024;390(16):1505–1512.*
-
 ### Epidemiology, risk factors, and the four components of speech perception
 
 Age-related hearing loss stems from progressive, irreversible loss of cochlear sensory hair cells. Prevalence nearly doubles each decade, affecting **more than two-thirds** of adults aged 60 years or older.
