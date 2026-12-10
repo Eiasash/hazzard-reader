@@ -2,6 +2,20 @@
   "schema": 1,
   "releases": [
     {
+      "version": "v606",
+      "date": "2026-12-10",
+      "changes": [
+        "Ham's notes rewritten as study notes with clean tables"
+      ]
+    },
+    {
+      "version": "v605",
+      "date": "2026-12-10",
+      "changes": [
+        "Study pages for the 69 Harrison 22e chapters on the exam syllabus"
+      ]
+    },
+    {
       "version": "v604",
       "date": "2026-12-10",
       "changes": [
