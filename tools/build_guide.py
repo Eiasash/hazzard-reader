@@ -81,9 +81,11 @@ def steps(page, url):
     go('?practice=1')
     page.locator('[data-review-link]').scroll_into_view_if_needed()
     today = box(page, '[data-review-link]')
+    create_test = box(page, '[data-pane="practice"] a[href*="chapter=mock"][href*="&n="]')
+    past_exam = box(page, '[data-pane="practice"] a[href*="simulation=1"]')
     yield ('Today',
            'Tap Today in Practice for your daily review and new questions. When the questions are complete, continue with the day’s flashcards and memory hook. Bonus practice is optional.',
-           400, [today], [])
+           530, [today, create_test, past_exam], None)
     go('?chapter=bank&review=1&today=1')
     for _ in range(50):
         page.locator('.today-complete h2,.mcq-stem').first.wait_for()
@@ -191,12 +193,9 @@ def steps(page, url):
            'Revision opens with Key numbers and Memory hooks expanded when available. Tap Open table to enlarge a reference, or tap its bookmark icon to save it in Notebook.',
            HEIGHT, [box(page, key_controls)], [])
 
-    go('?practice=1', 1200)
-    create_test = box(page, '[data-pane="practice"] a[href*="chapter=mock"][href*="&n="]')
-    past_exam = box(page, '[data-pane="practice"] a[href*="simulation=1"]')
     yield ('Create a test or sit a past exam',
            'In Practice, choose Create a test. Find questions with search or Filters, then choose the length and mode. In Past exams, choose a sitting before tapping Start exam.',
-           400, [create_test, past_exam], [])
+           0, [], 2)
     go('?chapter=mock&simulation=1')
     page.locator('[data-exam-sitting]').first.click()
     yield (None,'Confirm the sitting, track and duration',HEIGHT,[box(page,'.exam-start-card [type="submit"]')],[])
@@ -342,6 +341,8 @@ def main():
     parser.add_argument('sections',type=int,nargs='*')
     args=parser.parse_args()
     only=set(args.sections)
+    if 2 in only:
+        only.add(9)
     kept = (ROOT / 'guide.html').read_text(encoding='utf-8') if only else ''
     out = ROOT / 'guide'
     out.mkdir(exist_ok=True)
@@ -360,7 +361,7 @@ def main():
             page.locator('[data-theme-choice='+theme+']').click()
             page.locator('[data-size=medium]').click()
             number=0
-            for title, text, height, targets, _ in steps(page, url):
+            for title, text, height, targets, reuse in steps(page, url):
                 if title is not None:
                     number+=1
                     suffix=''
@@ -375,25 +376,14 @@ def main():
                     suffix='b' if not suffix else chr(ord(suffix)+1)
                 if only and number not in only:
                     continue
-                name='guide/%02d%s%s.webp' % (number,suffix,'-dark' if theme=='dark' else '')
-                boxes=metrics(page,targets)
-                first=min(y for _,y,_,_ in boxes)
-                last=max(y+h for _,y,_,h in boxes)
-                bottom=min(HEIGHT,max(height,int(last+15)))
-                top=max(0,min(int(first-18),bottom-height))
-                # No visible personal notes may intersect the crop.
-                bottom=int(page.evaluate("""([top,bottom]) => {
-                    const notes=[...document.querySelectorAll(
-                        '.nb-error-note,.nb-quote>small:not(.nb-short-context),[data-note-text],[data-error-rule],#markNote'
-                    )].filter(el=>el.checkVisibility()&&(el.value||el.textContent.trim())).map(el=>el.getBoundingClientRect());
-                    return Math.min(bottom,...notes.filter(r=>r.width&&r.height&&r.bottom>top).map(r=>r.top-4));
-                }""",[top,bottom]))
-                assert bottom>top+8 and last+4<=bottom, f'{name}: crop would cut a target or expose a personal note'
-                try:
-                    data,(w,h)=webp(page.screenshot(),bottom-top,top,boxes)
-                except AssertionError as exc:
-                    raise AssertionError(f'{name}: outline outside capture: {exc}') from exc
-                pictures[name]=data
+                name='guide/%02d%s%s.webp' % (reuse or number,suffix,'-dark' if theme=='dark' else '')
+                if reuse:
+                    data = pictures.get(name) or (ROOT / name).read_bytes()
+                    with Image.open(io.BytesIO(data)) as image:
+                        w, h = image.size
+                else:
+                    data, (w, h) = capture(page, name, height, targets)
+                    pictures[name]=data
                 alt=title or text
                 figures.setdefault((number,suffix),[]).append('<img class="guide-%s" src="%s" alt="%s" width="%d" height="%d" loading="lazy" decoding="async">' % (theme,name,html.escape(alt),w,h))
                 if theme=='dark':
@@ -411,6 +401,26 @@ def main():
         (ROOT/name).write_bytes(data)
     (ROOT / 'guide.html').write_text(page_html, encoding='utf-8', newline='\n')
     print('guide.html %d bytes; generated %d bytes in %d pictures' % (len(page_html.encode('utf-8')), total, len(pictures)))
+
+
+def capture(page, name, height, targets):
+    boxes=metrics(page,targets)
+    first=min(y for _,y,_,_ in boxes)
+    last=max(y+h for _,y,_,h in boxes)
+    bottom=min(HEIGHT,max(height,int(last+15)))
+    top=max(0,min(int(first-18),bottom-height))
+    # No visible personal notes may intersect the crop.
+    bottom=int(page.evaluate("""([top,bottom]) => {
+        const notes=[...document.querySelectorAll(
+            '.nb-error-note,.nb-quote>small:not(.nb-short-context),[data-note-text],[data-error-rule],#markNote'
+        )].filter(el=>el.checkVisibility()&&(el.value||el.textContent.trim())).map(el=>el.getBoundingClientRect());
+        return Math.min(bottom,...notes.filter(r=>r.width&&r.height&&r.bottom>top).map(r=>r.top-4));
+    }""",[top,bottom]))
+    assert bottom>top+8 and last+4<=bottom, f'{name}: crop would cut a target or expose a personal note'
+    try:
+        return webp(page.screenshot(),bottom-top,top,boxes)
+    except AssertionError as exc:
+        raise AssertionError(f'{name}: outline outside capture: {exc}') from exc
 
 
 if __name__ == '__main__':
