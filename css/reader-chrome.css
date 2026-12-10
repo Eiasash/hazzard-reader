@@ -98,7 +98,7 @@ body :is(#reader #copy,#panel,#library,#mcqViewport,#statsViewport,#flashcardVie
   }
 }
 body :is(#reader #copy,#panel,#library,#mcqViewport,#statsViewport,#flashcardView,.reader-standalone)
-  details>summary:dir(rtl):not([hidden]) {--fold-angle:135deg}
+  details:not(.answer-sources)>summary:dir(rtl):not([hidden]) {--fold-angle:135deg}
 body :is(#reader #copy,#panel,#library,#mcqViewport,#statsViewport,#flashcardView,.reader-standalone)
   details[open]>summary:not([hidden]),#desk details[open]>summary:not([hidden]) {--fold-angle:45deg}
 body #reader #copy .reading-sources>summary {display:block}
