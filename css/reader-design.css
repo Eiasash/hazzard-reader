@@ -385,7 +385,9 @@ body #flashcardView:not([hidden]),
 body #chapterHeader[data-tab-root] {
   padding-inline:max(var(--app-gutter),calc((100% - var(--app-column)) / 2 + var(--app-gutter)))!important;
 }
-body #panel[open][data-primary=true][data-current-pane=notebook]>[data-pane=notebook]:not([hidden]) {
+/* Keep the scroll position steady as the temporary arrow gutter changes line wraps. */
+body #panel > [data-pane=notebook] {overflow-anchor:none}
+body:has(#fastScroll.notebook-scroll-tools.is-visible:not([hidden])) #panel[open][data-primary=true][data-current-pane=notebook]>[data-pane=notebook]:not([hidden]) {
   padding-right:max(calc(54px + env(safe-area-inset-right,0px)),calc((100% - var(--app-column)) / 2 + var(--app-gutter)))!important;
 }
 body #reader.page:has(>#copy.drug-index) {padding-block-start:0}
