@@ -196,6 +196,11 @@ window.HazzardTip = (id, label, text) => '<button type="button" class="tip" popo
 <link rel="preload" href="fonts/noto-sans-latin-400.woff2" as="font" type="font/woff2" crossorigin>
 <script defer src="js/study-home.js"></script>
 <link rel="stylesheet" href="css/reader-fonts.css">
+<link rel="stylesheet" href="css/mcq.css" media="print" onload="this.media='all'">
+<link rel="stylesheet" href="css/law-cards.css" media="print" onload="this.media='all'">
+<link rel="stylesheet" href="css/memory-aids.css" media="print" onload="this.media='all'">
+<link rel="stylesheet" href="css/flashcards.css" media="print" onload="this.media='all'">
+<link rel="stylesheet" href="css/drug-index.css" media="print" onload="this.media='all'">
 
 <link rel="stylesheet" href="css/reader-tools.css">
 <link rel="manifest" href="app.webmanifest">
@@ -608,10 +613,12 @@ body:has(#reader:not([hidden])):not(:has(#panel[open],#statsViewport)) #chapterH
 }
 </style>
 <link rel="stylesheet" href="css/reading-companion.css" media="(min-width: 1200px)">
+<link rel="stylesheet" href="css/reader-sections.css" media="print" onload="this.media='all'">
 <link rel="stylesheet" href="css/reader-accessibility.css">
 <link rel="stylesheet" href="css/site.css">
 <link rel="stylesheet" href="css/reader-overhaul.css">
 <link rel="stylesheet" href="css/practice.css">
+<link rel="stylesheet" href="css/study-plan.css" media="print" onload="this.media='all'">
 <link rel="stylesheet" href="css/compact.css">
 <link rel="stylesheet" href="css/reading-layout.css">
 <link rel="stylesheet" href="css/reader-theme.css">
@@ -693,7 +700,7 @@ window.HazzardBootFailure=error=>{
   }
 };
 </script>
-<template id="readerBoot"><script src="js/reader-app.js?release=v626" integrity="sha256-2/zWko8wB0nEyA8Lz/Fl9TfY5pHF3gWfhN0VXoG1xek="></script></template>
+<template id="readerBoot"><script src="js/reader-app.js?release=v626" integrity="sha256-GNpXmVEMeUbu2Xdv5LpP55dcPfThi3XFfNj0e4Y5TK0="></script></template>
 <script>
 {
   const spec=document.querySelector('#readerBoot').content.firstElementChild;

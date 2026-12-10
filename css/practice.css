@@ -111,6 +111,12 @@ body:has(#mcqViewport:not([hidden]) .review-session) #findToggle {display:none!i
 #flashcardView .flashcard-actions {
   display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:var(--s2);margin:var(--s2) 0 var(--s3);
 }
+/* Flashcards: the card takes the height; Show answer and the grades sit at the bottom, full width, in thumb reach. */
+#flashcardView:not([hidden]) {display:flex;flex-direction:column}
+#flashcardView #flashcardArticle:not([hidden]) {flex:1 0 auto;display:flex;flex-direction:column}
+#flashcardView #flashcardReveal {order:2;margin-block-start:auto;inline-size:100%;min-block-size:48px;text-align:center}
+#flashcardView #flashcardArticle .flashcard-actions {order:3}
+#flashcardView :is(#flashcardReveal,#flashcardArticle .flashcard-actions) {position:sticky;bottom:0;z-index:1;background:var(--surface)}
 /* The Practice destinations and their detail pages use the same cards. */
 .practice-card, #statsViewport #stats-weak.practice-card {
   padding:.75em;border:1px solid var(--rule);border-radius:8px;background:var(--surface);color:var(--ink);
