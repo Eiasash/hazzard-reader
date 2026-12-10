@@ -63,8 +63,6 @@ button.tip:active{background:var(--tint)}
 #mcqViewport .mcq-citations .law-question-links a{border:0;background:none}
 /* Why did you miss it? stays folded and small; chips without boxes, one slim line for the rule. */
 /* Question actions sit directly above the main navigation. */
-#mcqViewport .mcq-page>.mcq-docked-actions{gap:8px;padding:6px 0 max(6px,env(safe-area-inset-bottom));background:var(--page);border-block-start:1px solid var(--rule)}
-#mcqViewport .mcq-docked-actions>button{min-block-size:36px!important;min-height:0;padding:0 12px;font:600 var(--chrome-strong)/1.2 var(--ui)}
 /* Header on a question: back, title, search and Notebook. */
 
 /* ---------- Question bank list ---------- */
@@ -136,11 +134,6 @@ button.tip:active{background:var(--tint)}
 #desk .home-ring{flex:none;display:grid;justify-items:center;gap:1px;color:var(--muted);font:var(--secondary-weight,400) var(--chrome)/1.2 var(--ui)}
 #desk .home-ring svg{inline-size:52px;block-size:52px}
 #desk .home-ring text{fill:var(--ink);font:600 var(--type-title) var(--ui)}
-#desk .home-bars{flex:1 1 auto;min-inline-size:0;display:grid;gap:3px}
-#desk .home-bars-title{color:var(--muted);font-weight:600}
-#desk .home-bar{display:grid;grid-template-columns:auto minmax(0,1fr) auto;align-items:center;gap:1px 6px}
-#desk .home-bar .ic{inline-size:14px;block-size:14px;color:var(--muted)}
-#desk .home-bar>span:last-of-type{color:var(--accent);font-weight:600;font-variant-numeric:tabular-nums}
 #desk .home-bar progress{grid-column:1 / -1;appearance:none;inline-size:100%;block-size:4px;border:0;border-radius:2px;background:var(--rule);overflow:hidden}
 #desk .home-bar progress::-webkit-progress-bar{background:var(--rule)}
 #desk .home-bar progress::-webkit-progress-value{background:var(--accent)}
@@ -276,12 +269,6 @@ html body #copy#copy .revision-switch>[aria-current],html body.revision-focus #c
 #markBar .mark-more button{display:inline-flex;align-items:center;gap:5px;height:auto;min-block-size:var(--tap-min)!important;min-inline-size:0!important;padding:0 2px;border:0;background:transparent;color:var(--accent);font:600 var(--chrome)/1.2 var(--ui)}
 #markBar .mark-more #penNumbers{color:var(--ink)}
 /* ---------- Settings (v488): icon toggles, one line per setting, sentences behind (i) ---------- */
-#panel[open][data-primary="true"] .settings-controls{display:grid!important;grid-template-columns:minmax(0,1fr) auto;align-items:center;gap:6px 10px;margin:0}
-#panel :is(#sizeChoices,#themeChoices){display:inline-flex!important;gap:2px;padding:2px;border-radius:8px;background:var(--soft)}
-#panel :is(#sizeChoices,#themeChoices) button{display:inline-flex;align-items:center;justify-content:center;flex:none!important;inline-size:44px;min-inline-size:44px!important;block-size:var(--tap-min)!important;min-block-size:var(--tap-min)!important;padding:0;border:0;border-radius:6px;background:transparent;color:var(--muted);font:600 var(--type-small)/1 var(--ui)}
-#panel :is(#sizeChoices,#themeChoices) button[aria-pressed="true"]{background:var(--action-fill,var(--accent));color:var(--on-accent);box-shadow:none}
-#panel #sizeChoices [data-size="small"]{font-size:var(--type-small)}
-#panel #sizeChoices [data-size="large"]{font-size:var(--type-heading)}
 #panel[open][data-primary="true"] [data-pane="tools"] .settings-appearance{gap:4px;padding:8px 12px}
 #panel[open][data-primary="true"] [data-pane="tools"] .settings-appearance>h2{display:flex;align-items:center;gap:8px;min-block-size:var(--tap-min);font:600 var(--type-body)/1.3 var(--ui)}
 #panel[open][data-primary="true"] [data-pane="tools"] .settings-group{padding-block:0}

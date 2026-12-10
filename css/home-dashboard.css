@@ -30,7 +30,8 @@ body #desk a.home-coverage {display:flex;align-items:center;gap:12px;margin:6px 
 #desk .home-ring text {fill:var(--ink);font:600 23px var(--ui)}
 #desk .home-bars {flex:1;display:grid;gap:clamp(4px,1.2dvh,12px);min-width:0}
 #desk .home-bars-title {font:600 var(--type-small)/1.35 var(--ui);color:var(--muted)}
-#desk .home-bar {display:grid;grid-template-columns:auto minmax(0,1fr) auto;gap:1px 6px;align-items:center}
+#desk .home-bar {display:grid;grid-template-columns:auto minmax(min-content,1fr) auto;gap:1px 6px;align-items:center}
+#desk .home-bar>span {overflow-wrap:normal;word-break:normal}
 #desk .home-bar .ic {width:14px;height:14px;color:var(--muted)}
 #desk .home-bar [id$="Count"] {font-variant-numeric:tabular-nums;font-weight:600;color:var(--accent)}
 #desk .home-bar .home-meter {display:block;grid-column:1/-1;max-width:none;width:100%;height:4px;line-height:0;background:var(--rule);border-radius:3px;overflow:hidden}
@@ -64,8 +65,8 @@ body #desk .dashboard-resume, body #desk a.home-coverage {padding-block:12px;mar
   text-decoration:none;font:600 var(--type-small)/1.3 var(--ui)}
 #desk .home-help a:focus-visible {outline:2px solid var(--accent);outline-offset:2px}
 
-#desk #homeRecent {padding:10px 14px}
-#desk #homeRecent h2 {font:600 var(--type-small)/1.4 var(--ui);margin:0 0 3px}
+#desk #homeRecent {padding:6px 0}
+#desk #homeRecent h2 {font:600 var(--type-small)/1.4 var(--ui);margin:4px var(--row-pad-inline) 3px}
 #desk #homeRecent ul {list-style:none;padding:0;margin:0}
 #desk #homeRecent a {display:block;padding:5px 0;min-block-size:clamp(44px,6.7dvh,64px);font:500 var(--type-body)/1.35 var(--ui);color:var(--accent);text-decoration:none}
 @media (min-width:900px) {
