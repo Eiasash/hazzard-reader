@@ -607,6 +607,9 @@ const retired=id=>RETIRED_IDS.has(currentId(id));
         }
         continue;
       }
+      // A bare label already printed inside another source line is not a source of its own.
+      const words=text=>' '+citationKey(text).replace(/[^\p{L}\p{N}.]+/gu,' ').trim()+' ';
+      if(!href&&words(fold.textContent).includes(words(entry.label)))continue;
       const row=document.createElement('p');row.dir='auto';
       const existing=book&&books.get(book);
       if(existing){
@@ -629,6 +632,17 @@ const retired=id=>RETIRED_IDS.has(currentId(id));
       if(unique.length)objects.textContent=unique.join(', ');else objects.remove();
     }
     if(order)fold.append(order);
+    // Every builder above can add a line another line already says (the question's own citation, a source note).
+    // Hide a line whose words, page ranges included, all appear in a longer line, unless it carries a link of its own.
+    const words=el=>new Set(citationKey(el.textContent).replace(/(\d+)-(\d+)/g,(m,a,b)=>b-a>0&&b-a<=40?Array.from({length:b-a+1},(_,i)=>+a+i).join(' '):m)
+      .replace(/[^\p{L}\p{N}.]+/gu,' ').trim().split(' ').filter(Boolean));
+    const lines=[...fold.children].filter(el=>!el.matches('summary')&&!el.hidden&&el.textContent.trim()).map(el=>[el,words(el)]);
+    for(const [el,mine] of lines){
+      if(!mine.size||el.querySelector('.answer-study-link'))continue;
+      const longer=lines.find(([other,theirs])=>other!==el&&!other.hidden&&theirs.size>mine.size&&[...mine].every(w=>theirs.has(w)));
+      const ownLink=[...el.querySelectorAll('a[href]')].some(a=>![...fold.querySelectorAll('a[href]')].some(b=>!el.contains(b)&&b.href===a.href));
+      if(longer&&!ownLink)el.hidden=true;
+    }
     label.textContent='Sources'+(works.size?' ('+works.size+')':'');
     section.append(fold);
   }
@@ -643,9 +657,11 @@ const retired=id=>RETIRED_IDS.has(currentId(id));
     }
     let link=fold.querySelector('.answer-study-link');
     if(!link){
+      // One more line of the Sources list, not a separate link under it.
+      const row=document.createElement('p');row.dir=section.dir||'auto';
       link=document.createElement('a');link.className='answer-study-link';link.dataset.standaloneLink='1';
       link.dataset.readerMetadata='summary-passage';link.dir=section.dir;link.lang=section.lang;
-      link.textContent=section.lang==='he'?'סיכום הפרק':'Chapter summary';fold.append(link);
+      link.textContent=section.lang==='he'?'סיכום הפרק':'Chapter summary';row.append(link);fold.append(row);
     }
     link.href=href;
   }
@@ -663,7 +679,7 @@ const retired=id=>RETIRED_IDS.has(currentId(id));
   function revealAnswerMark(mark){
     mark.closest('.answer-source-original,.answer-option-original,.reading-source-former')?.classList.add('show-saved-reference','reading-revealed-target');
   }
-  const answerDirection=text=>/[\u0590-\u05ff]/u.test(text.match(/\p{L}/u)?.[0]||'')?'rtl':'ltr';
+  const answerDirection=text=>HazzardChapterContent.textDir(text);
   function answerOverview(section,q,order,accepted=q.accepted||[q.c]){
     if(!section||section.dataset.answerLayout)return;
     const body=section.querySelector(':scope > .mcq-mixed');
@@ -729,9 +745,8 @@ const retired=id=>RETIRED_IDS.has(currentId(id));
   function explanationHTML(q,order=optionOrder(q)){
     const box=document.createElement('div');
     const lines=explanationLines(q,order),acceptedOptions=q.accepted||[q.c];
-    const guidance=String.raw`(Trap|מלכודת|Current practice(?: \(not the book\))?|נוהג עדכני(?: \(לא לפי הספר\))?|פרקטיקה עדכנית(?: \(לא לפי הספר\))?)\s*[:：]`;
-    const guidanceLead=new RegExp('^\\s*'+guidance,'iu');
-    const guidanceBreak=new RegExp('(?<!\\n)\\n(?=[ \\t]*(?:> *)?(?:\\*\\*)?'+guidance+')','giu');
+    // Each labelled line (Trap, Current practice) starts its own paragraph so the shared block renderer can set it apart.
+    const guidanceBreak=new RegExp('(?<!\\n)\\n(?=[ \\t]*(?:> *)?(?:\\*\\*)?(?:'+HazzardChapterContent.BLOCK_LABEL+')\\s*[:：])','giu');
     const prose=text=>rich(text.replace(/(?<!\n)\n(?=["\u201c\u201e\u05f4']|Key note: )/gu,'\n\n').replace(guidanceBreak,'\n\n'));
     let pending=[];
     const flush=()=>{if(pending.length){box.insertAdjacentHTML('beforeend',prose(pending.join('\n')));pending=[];}};
@@ -748,21 +763,7 @@ const retired=id=>RETIRED_IDS.has(currentId(id));
     }
     flush();
     const finish=()=>{
-      for(const block of [...box.children]){
-        if(!block.matches('p,blockquote'))continue;
-        const lead=block.textContent.match(guidanceLead);
-        if(!lead)continue;
-        block.dir=answerDirection(lead[1]);block.lang=block.dir==='rtl'?'he':'en';
-        if(/^(?:Trap|מלכודת)$/iu.test(lead[1])){block.classList.add('mistake-trap');continue;}
-        const boundary=lead[0].length,walker=document.createTreeWalker(block,NodeFilter.SHOW_TEXT);
-        let node,offset=boundary;
-        while((node=walker.nextNode())&&offset>node.length)offset-=node.length;
-        if(!node)continue;
-        const range=document.createRange();range.setStart(block,0);range.setEnd(node,offset);
-        const fold=document.createElement('details'),summary=document.createElement('summary');
-        fold.className='study-current-practice';fold.open=true;fold.dir=block.dir;fold.lang=block.lang;
-        summary.append(range.extractContents());block.before(fold);fold.append(summary,block);
-      }
+      HazzardChapterContent.decorateBlocks(box);
       for(const block of box.querySelectorAll('.mcq-option-explanation')){
         const icon=document.createElement('span');icon.className='mcq-explanation-icon';icon.setAttribute('aria-hidden','true');
         icon.textContent=block.classList.contains('correct')?'\u2713':'\u2717';

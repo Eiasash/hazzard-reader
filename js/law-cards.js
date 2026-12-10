@@ -184,7 +184,7 @@ window.HazzardLawCards = (() => {
     return cited?[locator,'']:[fileWords(doc),locator];
   }
   // A Hebrew citation stays right-to-left even when it opens with "PDF".
-  const primaryDir=text=>{const t=String(text||''),he=(t.match(/[\u05d0-\u05ea]/g)||[]).length,en=(t.match(/[A-Za-z]/g)||[]).length;return he&&(he>=en||/^[^A-Za-z\u05d0-\u05ea]*[\u05d0-\u05ea]/.test(t))?'rtl':'auto';};
+  const primaryDir=text=>HazzardChapterContent.textDir(text)==='rtl'?'rtl':'auto';
   function sourcesFor(card,layout,he){
     const details=document.createElement('details');details.className='law-sources';details.dataset.readerMetadata='source';
     const label=document.createElement('summary');label.textContent='Sources';label.lang='en';details.append(label);

@@ -2026,7 +2026,7 @@ function notebookPreview(text,limit,fromEnd=false){
    action.onclick=()=>update();
    li.append(go);if(open)li.append(open);li.append(action);return li;
 }
-function snippetDirection(text){return (String(text).match(/[\u0590-\u05ff]/g)||[]).length>(String(text).match(/[A-Za-z]/g)||[]).length?'rtl':'ltr'}
+const snippetDirection=text=>HazzardChapterContent.textDir(text);
 let notebookCache, notebookRenderTicket=0, notebookPlacedAnswers=null, notebookRendering=false, suppressNotebookRefresh=false, notebookBusyDepth=0;
 let notebookOrder='latest';
 $('#notebookOrder').onclick=event=>{
@@ -6100,7 +6100,7 @@ async function decorateArticle(stale){
 // Units are registered by now; show the topic order before the Cram, evidence and practice decorations.
 if(/^\d+s$/.test(cid))HazzardStudyPage.applyTopicOrder(copy,cid);
 HazzardChapterContent.formatReadEndMatter(copy,cid);
-if(/^(?:\d+s|laws|articles)$/.test(cid))HazzardStudyPage.foldPractice(copy,part=>{
+if(/^(?:\d+s?|laws|articles)$/.test(cid))HazzardChapterContent.foldPractice(copy,part=>{
   const unit=unitMap.get(part.dataset.unit);
   if(unit&&!unit.parts.includes(part))unit.parts.push(part);
 });
@@ -6861,7 +6861,7 @@ function collectOrderedPages(pageLinks,chapter){
 function prepareStudyCompanionDoc(target,html){
   const doc=document.createElement('article');
   doc.innerHTML=html;doc.dataset.chapterId=target;
-  HazzardStudyPage.foldPractice(doc,()=>{});
+  HazzardChapterContent.foldPractice(doc);
   HazzardStudyPage.mount(doc,target);
   if(/^\d+s$/.test(target))HazzardStudyPage.linkifyCitations(doc,target);
   const base=target.replace(/s$/,''),items=[];
