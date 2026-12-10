@@ -3,22 +3,20 @@
 #copy[data-summary-mode=full] [data-reading-quick-only],
 #copy .reading-past-list:not(.reading-revealed-target),
 .reading-tested-former:not(.reading-revealed-target),
-.reading-source-former:not(.reading-revealed-target),
-#copy .study-flashcards.reading-flash-proxy {display:none!important}
+.reading-source-former:not(.reading-revealed-target){display:none!important}
 .reading-copy .reading-revealed-target {display:revert!important}
 /* Both chapter navigation levels use text tabs; the active label alone is underlined. */
-body #chapterHeader.study-header .chapter-switch,#reader #copy .reading-switch {
+body #chapterHeader.study-header .chapter-switch{
   display:flex;align-items:center;justify-content:flex-start;gap:8px;margin:0;padding:0;
   background:transparent!important;border:0!important;border-radius:0!important;box-shadow:none!important
 }
-#reader #copy .reading-switch {margin:0 0 .65em}
-:root[data-text-size] body #chapterHeader.study-header .chapter-switch button,#reader #copy .reading-switch .reading-mode-link {
+:root[data-text-size] body #chapterHeader.study-header .chapter-switch button{
   display:inline-flex;align-items:center;justify-content:center;flex:0 0 auto!important;width:auto;
   min-inline-size:44px!important;min-block-size:44px!important;min-height:44px!important;height:auto!important;width:auto!important;padding:0 5px;margin:0;
   color:var(--muted)!important;background:transparent!important;border:0!important;border-radius:0!important;
   box-shadow:none!important;font:400 var(--type-control)/1.35 var(--ui);text-decoration:none!important
 }
-:root[data-text-size] body #chapterHeader.study-header .chapter-switch button[aria-current],#reader #copy .reading-switch .reading-mode-link[aria-current] {
+:root[data-text-size] body #chapterHeader.study-header .chapter-switch button[aria-current]{
   color:var(--ink)!important;font-weight:600;text-decoration-line:underline!important;
   text-decoration-color:var(--accent)!important;text-decoration-thickness:1.5px!important;text-underline-offset:.38em
 }
@@ -29,8 +27,7 @@ body #chapterHeader.study-header .chapter-switch,#reader #copy .reading-switch {
 :is(#copy,#cramBody,#revisionCards) .reading-sources :is(a,span) {display:inline;font:inherit;vertical-align:baseline}
 :is(#copy,#cramBody,#revisionCards) .reading-sources a.source-item {color:var(--accent);text-decoration:underline;text-underline-offset:.15em}
 body #reader #copy[data-reading-book] :is(.exam-page-badge,.exam-missed) {display:none!important}
-body #reader #copy p:has(>.reading-source-former:only-child):not(:has(.reading-revealed-target)) {display:none}
-.reading-extra-intro,.reading-byline {color:var(--muted);font:400 var(--type-small)/1.45 var(--ui)}
+body #reader #copy p:has(>.reading-source-former:only-child):not(:has(.reading-revealed-target)) {display:none}.reading-byline{color:var(--muted);font:400 var(--type-small)/1.45 var(--ui)}
 #copy .reading-byline {margin:0 0 .85em}
 #copy .reading-byline>p {display:inline;font:inherit;margin:0}
 #copy .reading-number-table,#cramBody .reading-number-table {width:100%;table-layout:auto;border-collapse:collapse;margin:.55em 0;font:400 var(--type-body)/1.45 var(--ui)}
@@ -39,7 +36,6 @@ body #reader #copy p:has(>.reading-source-former:only-child):not(:has(.reading-r
 #reader #copy :is(.memory-aids-body,.study-cram-body) {padding-inline:0}
 #reader #copy :is(.memory-aid,.memory-hook,.study-cram) {margin-inline:0}
 body #reader .chapter-nav.reading-finished {display:flex;flex-wrap:wrap;align-items:center;gap:7px 14px;margin:1.5em 0 .7em;padding:1em 0 .3em;border-block-start:1px solid var(--rule);direction:inherit}
-.reading-finished .reading-end-heading {flex-basis:100%;font:600 var(--type-heading)/1.35 var(--ui);margin:0}
 body #reader .reading-finished .reading-toggle {color:var(--muted);font-weight:400}
 #copy .reading-end-test:not([open]) {display:none}
 #copy .reading-end-test[open]>summary {color:var(--ink);font-weight:600}
@@ -50,8 +46,6 @@ html body :is(#copy,#cramBody,#revisionCards,.mcq-explanation) :is(p,li,td,dd,bl
 }
 :where(#panel,#readerSectionOutline) .section-picker-list .reader-section-link {text-align:start;justify-content:space-between}
 #panel .sections-recent {clear:both;margin:1em 0 0;padding:.75em 0 0;border-block-start:1px solid var(--rule);font:400 var(--type-small)/1.4 var(--ui)}
-#panel .sections-recent-list {display:flex;flex-wrap:wrap;gap:0 .7em}
-#panel .sections-recent-link {padding:.2em 0;min-height:32px}
 
 #copy.reading-copy .reading-attribution {font:inherit}
 
@@ -63,7 +57,7 @@ body #fastScroll.reading-scroll-tools {
 .reading-scroll-tools #fastScrollTrack {display:none}
 body #fastScroll:is(.reading-scroll-tools,.notebook-scroll-tools) :is(#fastScrollTop,#fastScrollBottom) {
   min-width:44px!important;min-height:40px!important;width:44px;height:40px;padding:0;text-align:center;
-  font:600 var(--type-control)/1 var(--ui);background:var(--surface);border:1px solid var(--control);border-radius:6px;
+  font:600 var(--type-control)/1 var(--ui);background:none;border:0;border-radius:6px;box-shadow:none;color:var(--accent);
 }
 body #fastScroll:is(.reading-scroll-tools,.notebook-scroll-tools) :is(#fastScrollTop,#fastScrollBottom)::before {content:none}
 body #fastScroll.notebook-scroll-tools {right:max(4px,env(safe-area-inset-right,0px));width:44px}
@@ -112,9 +106,6 @@ body #reader #copy .reading-sources .reading-page-trigger,#panel .reading-source
 .reading-copy figure {margin-inline:0}
 .reading-copy figure>img,.reading-copy .reader-plate img {display:block;max-inline-size:100%;height:auto;margin-inline:auto;cursor:zoom-in}
 
-body #reader .reading-end-actions {display:flex;align-items:center;justify-content:space-between;gap:12px;flex-basis:100%;min-width:0}
-body #reader .reading-end-actions .reading-toggle {margin:0;min-width:0;white-space:normal;text-align:end}
-
 /* Allow room for outside list markers at every Hebrew reading size. */
 #copy [dir=rtl] > :is(ul,ol) {padding-inline-start:1.5em}
 
@@ -135,9 +126,6 @@ body #reader .reading-end-actions .reading-toggle {margin:0;min-width:0;white-sp
 :is(.study-diagram,#imageZoom) .diagram-track{fill:var(--soft)}
 :is(.study-diagram,#imageZoom) .diagram-bar{fill:var(--accent)}
 :is(.study-diagram,#imageZoom) :is(.diagram-branch,.diagram-index){font-size:14px;font-weight:600;fill:var(--ink)}
-
-#copy p.reading-source-authored{display:block;margin:.4em 0;font:inherit!important;color:inherit}
-#copy .reading-source-authored *{font:inherit!important}
 #copy .legal-citation, #copy .legal-citation [data-unit]{direction:ltr;unicode-bidi:isolate;white-space:nowrap}
 #copy .book-table-footnote{margin:.4em 0 0;font:400 var(--type-small)/1.4 var(--ui)}
 

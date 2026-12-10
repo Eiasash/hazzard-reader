@@ -109,7 +109,6 @@ html:not([data-keyboard-navigation]) :focus-visible:not(input, textarea), [tabin
   }
 }
 
-
 #chapterHeader #headerNotebook { display:inline-flex; align-items:center; justify-content:center; flex:0 0 44px; width:44px; padding:0; }
 #headerNotebook svg { width:22px; height:22px; fill:none; stroke:currentColor; stroke-width:1.7; stroke-linecap:round; stroke-linejoin:round; }
 #chapterHeader .library-header, #chapterHeader .nav-page-title { flex:1; width:auto; min-inline-size:0; }
@@ -144,12 +143,11 @@ html.browser-text-selection :is(#copy,.mcq-explanation) :is(button,summary) {
 @media (max-width:599px) {
   #reader.page,.mcq-explanation { padding-inline:16px; }
   /* The 44px scroll handle sits on the physical right, including on Hebrew rows. */
-  #copy .study-question-row:has(.study-source-link),
-  #library #chapterRows .chapter-actions:has(.reading-toggle) {
+  #copy .study-question-row:has(.study-source-link){
     margin-right:calc(max(4px, env(safe-area-inset-right, 0px)) + 46px - var(--gutter));
   }
-  #reader.page:has(#copy.points-left),.mcq-explanation.points-left { padding-left:50px; }
-  #reader.page:has(#copy.points-right),.mcq-explanation.points-right { padding-right:50px; }
+  #reader.page:has(#copy.points-left){ padding-left:50px; }
+  #reader.page:has(#copy.points-right){ padding-right:50px; }
 }
 
 #copy a[href]:not(.pg) { max-inline-size:100%; overflow-wrap:anywhere; }
@@ -169,18 +167,7 @@ body:not(.reading-exam-links) #copy a.pg-integrated:has(~ .exam-count[data-case-
 #copy p.read-opening-page-source{height:0;margin:0;padding:0;border:0;line-height:0}
 #copy .read-opening-page-label{white-space:nowrap;margin-inline-start:.3em;color:var(--muted);font:400 var(--type-label)/1.4 var(--ui)}
 #copy .note.book-media-caption {border:0;background:transparent;padding:0;color:var(--muted)}
-#chapterRows .chapter-name .chapter-p005-note { display:inline-block; width:fit-content; margin-inline-start:.4em; }
 #chapterRows .chapter-name::after { content:none; }
-#chapterRows .chapter-actions { display:flex; gap:4px; align-items:center; }
-#chapterRows .chapter-actions button { padding-inline:9px; min-width:44px; }
-#chapterRows .library-exams:not([hidden]) {
-  grid-column:1/-1; display:grid; grid-template-columns:minmax(0,1fr) auto;
-  align-items:center; column-gap:8px; margin:0;
-}
-#chapterRows .library-exams[hidden] { display:none; }
-#chapterRows .library-exams .library-status { margin:0; }
-#chapterRows .library-exams .exam-count { display:contents; }
-#chapterRows .library-exams .exam-count-list { grid-column:1/-1; }
 .law-card .exam-count { display:inline-flex; flex-wrap:wrap; align-items:center; }
 .exam-count .exam-count-toggle, #chapterRows .exam-count-toggle {
   display:inline-flex; min-height:44px; align-items:center; width:auto; padding:3px 8px;
@@ -192,8 +179,8 @@ body:not(.reading-exam-links) #copy a.pg-integrated:has(~ .exam-count[data-case-
 .exam-count-list a { display:inline-flex; min-height:44px; align-items:center; width:fit-content; }
 
 #chapterHeader .library-header strong, #chapterHeader .nav-page-title strong,
-#chapterHeader .nav-page-title, #chapterHeaderTitle, #chapterHeaderTitle .title-text { font-size:var(--type-subhead); }
-#copy h1, .mcq-page h1, #desk h1, #chapterList h1, #panelTitle { font-size:var(--type-title); }
+#chapterHeader .nav-page-title, #chapterHeaderTitle{ font-size:var(--type-subhead); }
+#copy h1, .mcq-page h1, #desk h1, #panelTitle{ font-size:var(--type-title); }
 #copy h2, #copy.study-v2>h2, #chapterCompanion h2, .mcq-page h2 { font-size:var(--type-heading); }
 #copy h3, #copy.study-v2>h3, #copy h4, .law-lesson>h2 { font-size:var(--type-subhead); }
 #chapterRows .library-row>.chapter-name, .mcq-stem, .mcq-option, #flashcardFront { font-size:var(--type-body); }
@@ -231,9 +218,6 @@ body:not(.reading-exam-links) #copy a.pg-integrated:has(~ .exam-count[data-case-
 #statsViewport .stats-weak-link { flex-wrap:wrap; gap:.3em .7em; }
 #statsViewport .stats-section h2 { font-size:var(--type-heading); }
 #statsViewport .stats-section h3 { font-size:var(--type-body); }
-
-#chapterRows .chapter-actions { min-inline-size:0; }
-#chapterRows .chapter-actions>button { white-space:nowrap; width:auto; min-inline-size:44px; flex-shrink:0; padding-inline:8px; }
 
 /* Only explicit Home can paint before the full controller has attached.
    These are ordinary working links; numeric counts populate from the notebook. */

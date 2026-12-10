@@ -197,13 +197,11 @@ window.HazzardPracticeDirectory = (() => {
     ].map(([id,name])=>['ch:'+id,name,[...(members?.get(id)||[])].filter(q=>ids.has(q)).length]);
   }
   function sourceToggle(rows,state,onChange){
-    const types=element('div','directory-types');
+    const types=element('div','directory-types choice-chips');
     types.setAttribute('role','group');types.setAttribute('aria-label','Question source');
     for(const [key,label] of kinds){
       const button=element('button','');button.type='button';
-      const check=element('span','directory-source-check','\u2713');
-      check.setAttribute('aria-hidden','true');
-      button.append(check,document.createTextNode(label));
+      button.append(document.createTextNode(label));
       button.disabled=!rows.some(q=>q.kind===key);
       button.dataset.kind=key;
       button.onclick=()=>{

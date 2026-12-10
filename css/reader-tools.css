@@ -49,7 +49,6 @@ body:has(#readerUpdateButton:not([hidden])) #readerViewport{--reader-bottom:calc
 .nb-answer-text{white-space:pre-wrap;overflow-wrap:anywhere;box-decoration-break:clone;-webkit-box-decoration-break:clone;background:var(--mark-colour);color:var(--hl-ink)}
 .nb-answer-text[data-marked="green"]{background:transparent;color:inherit;text-decoration:underline 2px var(--underline-red);text-underline-offset:.18em}
 .nb-answer-highlight small{display:block;margin-block-start:calc(3px*var(--fs,1));line-height:1.4;overflow-wrap:anywhere}
-.nb-answer-list{margin-block:calc(4px*var(--fs,1)) calc(8px*var(--fs,1))}
 
 #panel[open][data-current-pane="tools"] { max-block-size:calc(var(--vv-height) * .45); }
 
@@ -60,7 +59,6 @@ body:has(#readerUpdateButton:not([hidden])) #readerViewport{--reader-bottom:calc
 #panel[open][data-current-pane="tools"] { height:auto; }
 #panel [data-pane="backup"] .notebook-backup { margin:0; border:0; padding:0; }
 #dismissRecovery { float:right; min-height:44px; }
-
 
 .table-actions { display:flex; align-items:center; justify-content:flex-end; gap:4px; }
 .table-wrap > .table-actions { position:sticky; inset-inline-start:0; }
@@ -86,7 +84,6 @@ body :is(.table-actions,#tableViewer header) :is(.open-table,.table-bookmark) {
 #tableViewer .table-scroll { flex:1; overflow:auto; overscroll-behavior:contain; }
 #tableViewer table :is(td,th) { min-inline-size:10em; }
 #tableViewer[dir="rtl"] table :is(td,th) { min-inline-size:0; padding-inline:var(--s2); }
-
 
 /* One fixed footer. Question actions stay in their question, so the six
    destinations (including Text and Notebook) remain reachable there. */
@@ -164,9 +161,7 @@ body:has(#chapterHeader.is-collapsed):not(:has(#readerUpdateButton:not([hidden])
 ::highlight(reader-blue){background-color:var(--hl-blue);color:var(--hl-ink)}
 ::highlight(reader-pink){background-color:var(--hl-pink);color:var(--hl-ink)}
 ::highlight(reader-purple){background-color:var(--hl-purple);color:var(--hl-ink)}
-::highlight(reader-green){text-decoration:underline 2px var(--underline-red)}
-
-#bottomSlot #markNumber:focus,#bottomSlot #markNote:focus{outline:1px solid var(--accent);outline-offset:0;border-color:var(--accent)}
+::highlight(reader-green){text-decoration:underline 2px var(--underline-red)}#bottomSlot #markNote:focus{outline:1px solid var(--accent);outline-offset:0;border-color:var(--accent)}
 
 #chapterHeader:is([data-library="home"],[data-library="chapters"],[data-library="drugs"]){display:flex!important;height:46px!important;padding:1px 4px!important;gap:2px}
 #chapterHeader[data-library="drugs"]{height:52px!important;padding:4px 4px!important}
@@ -181,11 +176,9 @@ body:has(#chapterHeader.is-collapsed):not(:has(#readerUpdateButton:not([hidden])
 #chapterRows .library-row{position:relative;grid-template-columns:minmax(0,1fr) auto;gap:8px;min-height:0;padding:5px 0}
 #chapterRows .library-row>.chapter-name{border:0;background:transparent;padding:6px 0;text-align:start;align-self:stretch;color:var(--ink);font:600 var(--type-control)/1.3 var(--ui)}
 #chapterRows .chapter-name::after{content:"";position:absolute;inset:0}
-.library-status,.library-exams{display:block;margin-block-start:3px;color:var(--muted);font:400 var(--type-small)/1.35 var(--ui)}
-.library-exams{font-weight:400}
+.library-status{display:block;margin-block-start:3px;color:var(--muted);font:400 var(--type-small)/1.35 var(--ui)}
 
 #chapterHeader.study-header:not([data-library=home]):not([data-library=chapters]):not([data-library=drugs]){display:flex!important;height:52px!important;gap:4px;padding-inline:8px!important}
-#chapterHeader.study-header #headerHome{display:none}
 #chapterHeader.study-header .chapter-heading{flex:1;min-inline-size:0}
 #chapterHeader.study-header #chapterHeaderTitle{display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:2;align-content:center;white-space:normal;text-wrap:balance;overflow:hidden;font:600 var(--type-control)/1.2 var(--ui)}
 #chapterHeader.study-header .chapter-switch:not([hidden]){flex:0 0 auto!important;width:auto;gap:0}
@@ -195,8 +188,6 @@ body:has(dialog:modal,.question-search:not([hidden])) #chapterHeader .chapter-sw
   #chapterHeader.study-header:not([data-library=home]):not([data-library=chapters]):not([data-library=drugs]){padding-inline:0!important;gap:0}
   #chapterHeader.study-header #chapterHeaderTitle{letter-spacing:-.02em}
 }
-#chapterHeader.study-header .study-header-views{display:flex;align-items:center}
-#chapterHeader .study-header-views button[aria-selected=true]{background:var(--accent-soft);color:var(--accent);box-shadow:inset 0 -2px var(--accent)}
 #readerViewport.has-study-views #reader{padding-top:calc(50px + var(--s4))}
 #chapterHeader .flash-header{display:none}
 body.flashcards-open #chapterHeader>:not(#navBack,.flash-header,#headerNotebook){display:none!important}
@@ -210,7 +201,6 @@ body.flashcards-open #chapterHeader .flash-header{display:flex!important;align-i
 #flashcardView #flashcardAnswer summary{min-height:44px;align-content:center;cursor:pointer}
 .study-page{display:flex;flex-direction:column}
 .study-group[data-study-continuation]>summary{display:none}
-.study-practice-reference{min-height:44px;align-content:center;cursor:pointer;color:var(--accent);font:600 var(--type-control)/1.3 var(--ui)}
 
 #copy.study-page>.eyebrow:not(:has([data-marked])){display:none}
 #copy.study-page>h1{margin-block:0 .35em}
@@ -236,7 +226,7 @@ body.nav-page-open #chapterHeader>:not(#navBack,.nav-page-title,#headerNotebook)
 body.nav-page-open #chapterHeader>.nav-page-title{display:block!important;font:600 var(--type-body)/1.2 var(--ui);color:var(--ink)}
 body.nav-page-open #bottomSlot{z-index:10}
 body.nav-page-open.keyboard-open #panel[data-primary=true]{inset-block-end:var(--vv-bottom-gap,0px)}
-#resumeNotice:not(.drug-resume-notice){position:fixed;left:50%;bottom:calc(var(--tabs-height,52px) + 8px);transform:translateX(-50%);z-index:11;pointer-events:none;white-space:nowrap;padding:5px 12px;border:1px solid var(--rule);border-radius:12px;background:var(--surface);color:var(--ink);font:500 var(--type-label)/1.3 var(--ui)}
+#resumeNotice:not(.drug-resume-notice){position:fixed;left:50%;top:calc(var(--vv-top,0px) + var(--active-header-height,52px) + 8px);transform:translateX(-50%);z-index:11;pointer-events:none;white-space:nowrap;padding:5px 12px;border:1px solid var(--rule);border-radius:12px;background:var(--surface);color:var(--ink);font:500 var(--type-label)/1.3 var(--ui)}
 @media(prefers-reduced-motion:no-preference){
   #resumeNotice:not(.drug-resume-notice){animation:resume-notice-fade .25s ease-out 2.75s forwards}
   @keyframes resume-notice-fade{to{opacity:0}}
@@ -263,7 +253,7 @@ button:disabled[data-unavailable]::after{content:attr(data-unavailable);display:
 #panel button:disabled[data-unavailable]{height:auto;white-space:normal}
 
 #markUndoToast:not([hidden]){display:flex;min-block-size:44px;align-items:center;justify-content:center;gap:8px;color:var(--ink);font:400 var(--type-label)/1.25 var(--ui)}
-body>#markUndoToast:not([hidden]){position:fixed;z-index:11;inset:auto;left:50%;transform:translateX(-50%);bottom:calc(var(--vv-bottom-gap,0px) + var(--tabs-height,52px) + var(--update-gap,0px) + 8px);width:max-content;max-inline-size:calc(var(--vv-width,100vw) - 24px);padding:0 8px 0 14px;background:var(--surface);border:1px solid var(--control);border-radius:999px;box-shadow:0 3px 12px rgb(0 0 0 / .16)}
+body>#markUndoToast:not([hidden]){position:fixed;z-index:11;inset:auto;left:50%;transform:translateX(-50%);top:calc(var(--vv-top,0px) + var(--active-header-height,52px) + 8px);width:max-content;max-inline-size:calc(var(--vv-width,100vw) - 24px);padding:0 8px 0 14px;background:var(--surface);border:1px solid var(--control);border-radius:999px;box-shadow:0 3px 12px rgb(0 0 0 / .16)}
 body>#markUndoToast[data-place="top"]:not([hidden]){bottom:auto;top:calc(var(--vv-top,0px) + var(--active-header-height,52px) + 8px)}
 #highlightEditor:has(>#markUndoToast:not([hidden])){display:flex;flex-direction:column}
 #highlightEditor>#markUndoToast{order:-1;color:var(--muted)}
@@ -276,14 +266,10 @@ body>#markUndoToast[data-place="top"]:not([hidden]){bottom:auto;top:calc(var(--v
 @media(max-width:280px){
   #bottomSlot #appTabs button,#bottomSlot #appTabs button>span:not(.review-due-count){font-size:var(--type-small);white-space:normal;line-height:1.05}
 }
-
-.mcq-review-back{display:inline-flex;align-items:center;min-height:44px;color:var(--accent);font-weight:600}
 .mcq-explanation [data-prior-excerpt]{border-inline-start:2px solid var(--control);padding-inline-start:.7em;margin-block:.7em}
 .mcq-explanation [data-prior-excerpt]>small{display:block;color:var(--muted);font:600 var(--type-small)/1.5 var(--ui);margin-bottom:.25em}
 .mcq-explanation [data-prior-excerpt] [data-marked]{background:var(--mark-colour);color:var(--hl-ink);box-decoration-break:clone;-webkit-box-decoration-break:clone}
 .mcq-explanation [data-prior-excerpt] [data-marked="green"]{background:transparent;color:var(--ink);text-decoration:underline var(--underline-red)}
-
-.study-recall-number{font-weight:600;margin-inline-end:.2em}
 body.nav-page-open #readerViewport,body.nav-page-open #library,body.nav-page-open #desk{display:none}
 
 [data-bidi-edge="both"]{direction:ltr;unicode-bidi:isolate}
@@ -314,8 +300,6 @@ body.nav-page-open #readerViewport,body.nav-page-open #library,body.nav-page-ope
 .study-question-row:has(.study-source-link ~ .study-source-link) a:first-child{flex-basis:100%}
 .study-question-row a span{font-weight:600}
 .study-question-row .study-source-link{flex:none;color:var(--muted)}
-.study-v2 .drill-score,.study-v2 .mock-actions{display:none!important}
-.study-v2 .drill-q .practice-controls{display:block}
 .study-self-check>summary{cursor:pointer;min-height:44px;align-content:center}
 .study-v2 .study-flashcards{display:block;width:fit-content;margin:.8em 0}
 .book-reference-target{scroll-margin-block-start:var(--active-header-height,50px)}
@@ -464,7 +448,6 @@ body.mark-bar-open #fastScroll, body:has(#highlightEditor:not([hidden])) #fastSc
 #panel .nb-search-list { margin: 0; padding: 0; list-style: none; }
 #panel .nb-search-entry { border-block-end: 1px solid var(--rule); padding-block: 3px; }
 #panel .nb-search-entry .nb-highlight, #panel .nb-search-entry .nb-place-row, #panel .nb-search-entry .nb-question { border-block-end: 0 !important; }
-#panel .nb-result-chapter { display: block; margin: 4px 1px 0; color: var(--accent); font: 600 var(--type-label)/1.3 var(--ui); }
 
 /* Keep front-of-chapter opening compact so first book paragraph appears on arrival. */
 #copy h1.chapter-canonical-title { margin-block-end: .4em; }
@@ -494,7 +477,6 @@ body:has(#panel[open])>.reader-selection-hint,body>.reader-selection-hint[hidden
 .library-row .reading-toggle {white-space:nowrap;color:var(--accent);background:transparent}
 
 #highlightEditor>select:not([hidden]){display:block;max-inline-size:100%;width:min(100%,32em);margin-inline:auto;font:inherit}
-
 
 #copy cite.study-locator {display:block;color:var(--muted);font:400 var(--type-small)/1.45 var(--ui);margin-block:.25em}
 #copy cite.study-locator a[href] {font-size:inherit}
