@@ -81,7 +81,7 @@ function smoothPageMarkers(copy){
 
  const searchText=node=>node.textContent.replace(/\s+/g,' ').trim();
  const mixedRuns=/(?:\p{Script=Latin}[\p{Script=Latin}\p{M}\d]*|(?:[<>≤≥±≈][ \t]*)?\d+(?:[.,/]\d+)*[%‰+]?)(?:(?:[ \t]*[–—−:&/’'-][ \t]*|[ \t]+(?=\p{Script=Latin})|,[ \t]+(?=\p{Script=Latin}))[\p{Script=Latin}\d][\p{Script=Latin}\p{M}\d]*[%‰+]?)*/gu;
- function isolateMixedText(root){
+ function isolateMixedText(root,{stem=false}={}){
    const walker=proseWalker(root),nodes=[];
    while(walker.nextNode()){
      const node=walker.currentNode;
@@ -92,8 +92,11 @@ function smoothPageMarkers(copy){
    for(const node of nodes){
      const fragment=document.createDocumentFragment();let at=0;
      for(const match of node.data.matchAll(mixedRuns)){
-       const run=document.createElement('bdi');run.dir='ltr';run.textContent=match[0];
-       fragment.append(node.data.slice(at,match.index),run);at=match.index+match[0].length;
+       const end=match.index+match[0].length;
+       const questionMark=stem&&node===root.lastChild&&/\p{Script=Latin}[\p{Script=Latin}\p{M}\d]*$/u.test(match[0])
+         ? node.data.slice(end).match(/^[ \t]*\?(?=\s*$)/u)?.[0]||'' : '';
+       const run=document.createElement('bdi');run.dir='ltr';run.textContent=match[0]+questionMark;
+       fragment.append(node.data.slice(at,match.index),run);at=end+questionMark.length;
      }
      if(at){fragment.append(node.data.slice(at));node.replaceWith(fragment);}
    }

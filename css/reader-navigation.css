@@ -22,6 +22,7 @@ html body #chapterHeader #headerNotebook[hidden] {display:none!important}
 html body #chapterHeader #navBack.nav-trail-btn:not([hidden]) {border:0!important;border-radius:0!important}
 body #chapterHeader #findToggle {left:auto;right:48px}
 body #chapterHeader.study-header .chapter-heading {inset-inline:max(92px,var(--title-gutter))}
+body:has(#panel[open][data-current-pane=contents]) #chapterHeader.study-header .chapter-heading {grid-area:auto}
 body:has(#mcqViewport[data-timed-exam]:not([hidden])) #chapterHeader .chapter-heading {inset-inline:48px}
 body #chapterHeader #navBack:disabled {opacity:.35}
 body:not(.nav-page-open):not(.flashcards-open):not(.statistics-open) #chapterHeader.study-header:not([data-library=home]):not([data-library=chapters]):not([data-library=drugs]):has(.chapter-switch:not([hidden])) {
@@ -358,6 +359,7 @@ body #mcqViewport .mock-builder .test-outline {color:var(--accent)}
 #mcqViewport .mock-builder .test-skip input {width:18px;height:18px;margin:0;flex:none;accent-color:var(--accent)}
 #mcqViewport .mock-builder .mock-extra > .mcq-multi {margin-block-start:12px}
 
+#mcqViewport .mcq-page:has(.today-complete) {display:grid;align-content:safe center;min-block-size:100%}
 #mcqViewport .today-complete {margin-block:0;padding:12px}
 #mcqViewport .today-complete h2 {margin-block:0 8px}
 body #mcqViewport .today-complete .practice-result-actions > :is(a,button) {

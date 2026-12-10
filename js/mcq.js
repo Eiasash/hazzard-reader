@@ -946,7 +946,7 @@ const retired=id=>RETIRED_IDS.has(currentId(id));
     return new RegExp(`${atom}(?:(?:[.,;:]?[ \\t]+(?:[<>=≤≥±×→←]+[ \\t]*)?|${connector}|${plus}|(?<=[\\p{Script=Latin}0-9+-])(?=\\()|(?<=\\))[;:]?(?=[\\p{Script=Latin}0-9]))${atom})*${terminal?'[.,;:!?]?':''}`, 'gu');
   }
   const plainText=value=>String(value??'');
-  function rich(value) {
+  function rich(value, {stem = false} = {}) {
     const box = document.createElement('div');
     const decoder = document.createElement('textarea');
     let text = String(value).replace(/\\n/g, '\n').replace(/\\t/g, ' ');
@@ -1095,10 +1095,16 @@ const retired=id=>RETIRED_IDS.has(currentId(id));
           if(clause){const number=/^\d+(?:[.,\u2013-]\u2060?\d+)*/u.exec(matchText)[0].length,bdi=document.createElement('bdi');bdi.dir='ltr';bdi.className='mcq-latin-run';if(/[\u05d0-\u05ea]/.test(text[start-1]||''))bdi.classList.add('mcq-gap-before');output.append(slice(end,start));bdi.append(slice(start,start+number));output.append(bdi);end=start+number;}
           start+=clause;matchText=matchText.slice(clause);}
         output.append(slice(end,start));
-        // A terminal English parenthetical and its sentence punctuation read together in Hebrew.
         const following=start+matchText.length;
-        if(/\([^()]*[A-Za-z][^()]*\)$/.test(matchText)){
-          matchText+=text.slice(following).match(/^[ \t]*[?!.:;,…]+(?=\s*$)/u)?.[0]||'';
+        // Keep a Hebrew stem's final question mark with the last Latin word.
+        // The isolate can still wrap between words, and the Hebrew block stays RTL.
+        const tail=text.slice(following);
+        const terminalQuestion=stem&&/\p{Script=Latin}[\p{Script=Latin}\p{M}\d)]*$/u.test(matchText)
+          ? tail.match(/^[ \t]*\?(?=\s*$)/u)?.[0] : null;
+        if(terminalQuestion){
+          matchText+=terminalQuestion;
+        }else if(/\([^()]*[A-Za-z][^()]*\)$/.test(matchText)){
+          matchText+=tail.match(/^[ \t]*[?!.:;,…]+(?=\s*$)/u)?.[0]||'';
         }
         for(const [from,to,isRun] of numberListParts(matchText)||[[0,matchText.length,true]]){
           const runStart=start+from,runEnd=start+to;
@@ -1211,9 +1217,9 @@ const retired=id=>RETIRED_IDS.has(currentId(id));
   function stemHTML(q){
     const table=q.labTable;
     const stem=text=>{
-      if(!text.includes('•'))return rich(text);
+      if(!text.includes('•'))return rich(text,{stem:true});
       const [intro,...points]=text.split('•');
-      return rich(intro)+'<ul class="mcq-stem-points" dir="'+questionScript(q).dir+'">'+points.filter(p=>p.trim()).map(p=>'<li>'+rich(p.trim())+'</li>').join('')+'</ul>';
+      return rich(intro,{stem:true})+'<ul class="mcq-stem-points" dir="'+questionScript(q).dir+'">'+points.filter(p=>p.trim()).map(p=>'<li>'+rich(p.trim(),{stem:true})+'</li>').join('')+'</ul>';
     };
     if(!table||!table.span||!q.q.includes(table.span))return stem(table?q.q:boldLabResults(q.q));
     const at=q.q.indexOf(table.span);

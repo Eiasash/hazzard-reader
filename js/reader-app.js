@@ -4587,14 +4587,16 @@ async function refreshLibraryMarks(){
       const firstTry=HazzardStats.firstTry(measured);
       const status=row.querySelector('.library-status');
       const n=measured.ids.filter(id=>evidence.questions[id]).length;
-      const accuracy=firstTry.enough?firstTry.percent+'% right first time':'';
-      status.textContent=[n?n+' exam question'+(n===1?'':'s'):'',accuracy].filter(Boolean).join(' · ');
+      const accuracy=model.ready&&firstTry.enough?' · '+firstTry.label:'';
+      status.textContent=weak
+        ? 'Chapter past exams · '+measured.answered+' / '+measured.total+' answered'+accuracy
+        : [n?n+' exam question'+(n===1?'':'s'):'',model.ready&&firstTry.enough?firstTry.label:''].filter(Boolean).join(' · ');
       const ring=row.querySelector('.chapter-row-context');
       ring.style.setProperty('--chapter-progress',String(measured.total?100*measured.answered/measured.total:0));
       ring.title=measured.answered+' of '+measured.total+' exam questions answered';
-      const weakHere=firstTry.enough&&firstTry.percent<80;
+      const weakHere=model.ready&&firstTry.enough&&firstTry.percent<80;
       row.toggleAttribute('data-weak',weakHere);
-      row.querySelector('.chapter-name').setAttribute('aria-label','Read '+row.querySelector('.chapter-row-title').textContent+(weakHere?', weak topic':''));
+      row.querySelector('.chapter-name').setAttribute('aria-label','Read '+row.querySelector('.chapter-row-title').textContent+(weakHere?', below 80% right first time':''));
       if(weak)weakItems.push({row,id:key,answered:measured.answered,clean:measured.clean});
     }
     if(weak&&model.ready){
@@ -4607,9 +4609,6 @@ async function refreshLibraryMarks(){
          const group=document.createElement('li'),list=document.createElement('ul'),title=document.createElement('h2');
          group.id='unratedChapterRows';list.className='rows';title.textContent='Fewer than 5 answers · '+pending.length+' chapters';
          group.append(title,list);list.append(...pending.map(x=>x.row));$('#offSyllabusGroup').before(group);
-       }
-       for(const {row,scored,answered} of ordered){
-         if(scored)row.querySelector('.library-status').append(' · '+answered+' answered');
        }
     }
   }catch{for(const row of rows)row.querySelector('.library-status').textContent='Question history unavailable';}
@@ -5143,13 +5142,6 @@ document.addEventListener('reader-question-navigation',()=>{syncTrailButtons();i
 {
   const fastScroll=$('#fastScroll'),fastScrollTrack=$('#fastScrollTrack'),fastScrollThumb=$('#fastScrollThumb');
   let fastScrollHideTimer=0,fastScrollDragging=false;
-  let readingGesture=0,readingStart=0,readingStartAt=0,fastReading=false;
-  const recordScrollIntent=()=>{
-    const now=performance.now();
-    if(now-readingGesture>350){readingStart=readerScroll.scrollTop;readingStartAt=now;fastReading=false;}
-    readingGesture=now;
-  };
-  for(const type of ['wheel','touchmove'])readerScroll.addEventListener(type,recordScrollIntent,{passive:true});
   function fastScrollTarget(){
     if(document.querySelector('dialog[open]:not(#panel),#imageZoom[open],#tableViewer[open],#chapterInfo[open]'))return null;
     if(panel.open&&panel.dataset.primary!=='true'){
@@ -5176,6 +5168,7 @@ document.addEventListener('reader-question-navigation',()=>{syncTrailButtons();i
     const target=fastScrollTarget(),m=fastScrollMetrics(target);
     const reading=target?.el===readerScroll&&/^\d+s?$|^laws?$|^articles$/.test(cid);
     fastScroll.classList.toggle('reading-scroll-tools',reading);
+    fastScroll.classList.toggle('notebook-scroll-tools',target?.el?.dataset.pane==='notebook');
     if(!m){fastScroll.hidden=true;fastScroll.classList.remove('is-visible');return;}
     fastScroll.hidden=false;
     const trackH=reading?0:fastScrollTrack.clientHeight;
@@ -5197,27 +5190,20 @@ document.addEventListener('reader-question-navigation',()=>{syncTrailButtons();i
       else if(src!==target.el)return;
       clearTimeout(fastScrollHideTimer);
       fastScroll.classList.remove('is-visible');
-      if(target.el===readerScroll&&readingPage&&!fastReading){
-        const now=performance.now();
-        if(now-readingGesture>=500)return;
-        const dy=Math.abs(readerScroll.scrollTop-readingStart),dt=Math.max(16,now-readingStartAt);
-        fastReading=dy>=Math.min(240,innerHeight*.4)&&dy/dt>=0.85;
-        if(!fastReading)return;
-      }
       // The handle is hidden during movement; measure its thumb only when it returns.
       fastScrollHideTimer=setTimeout(()=>showFastScroll(),160);
       return;
     }
     clearTimeout(fastScrollHideTimer);
     if(!fastScrollDragging&&(touchActive||nativeScrollTouch)){
-      if(fastReading)fastScrollHideTimer=setTimeout(()=>showFastScroll(),160);
+      fastScrollHideTimer=setTimeout(()=>showFastScroll(),160);
       return;
     }
     syncFastScroll();
     if(fastScroll.hidden)return;
     fastScroll.classList.add('is-visible');
     if(!fastScrollDragging){
-      fastScrollHideTimer=setTimeout(()=>{if(!fastScrollDragging){fastScroll.classList.remove('is-visible');fastReading=false;}},1200);
+      fastScrollHideTimer=setTimeout(()=>{if(!fastScrollDragging)fastScroll.classList.remove('is-visible');},1200);
     }
   }
   function scrubFastScroll(clientY){
@@ -5234,7 +5220,7 @@ document.addEventListener('reader-question-navigation',()=>{syncTrailButtons();i
   }
   document.addEventListener('scroll',showFastScroll,{capture:true,passive:true});
   window.addEventListener('scroll',showFastScroll,{passive:true});
-  document.addEventListener('reader-route-ready',()=>{fastReading=false;readingGesture=0;fastScroll.classList.remove('is-visible');requestAnimationFrame(syncFastScroll);});
+  document.addEventListener('reader-route-ready',()=>{clearTimeout(fastScrollHideTimer);fastScroll.classList.remove('is-visible');requestAnimationFrame(syncFastScroll);});
   fastScrollTrack.addEventListener('pointerdown',e=>{
     if(e.button!==0&&e.pointerType!=='touch')return;
     fastScrollDragging=true;clearTimeout(fastScrollHideTimer);
@@ -5384,7 +5370,7 @@ function bookmarkContext(){
 }
 function syncBookmark(){
   const p=bookmarkContext(),button=$('#bookmark');button.hidden=!p;if(!p)return;
-  const saved=!!bookmarkAtPlace(p);button.innerHTML=HazzardIcon('bookmark')+(saved?'Remove bookmark':'Bookmark this spot');button.setAttribute('aria-pressed',String(saved));
+  const saved=!!bookmarkAtPlace(p);button.textContent=saved?'Remove bookmark':'Bookmark this spot';button.setAttribute('aria-pressed',String(saved));
 }
 function savePlaceNow(){
   const p=bookmarkContext();if(!p)return;
