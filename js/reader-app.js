@@ -5429,7 +5429,7 @@ function resumeTodayBonus(){
 function paintTodayProgress(daily){
    const left=daily?.left??null;
    const done=left===0;
-   const label=left===null?'Questions could not load':left+(left===1?' question left':' questions left');
+   const label=left===null?'Questions could not load':done&&daily.total?'Done · '+daily.right+' / '+daily.total+' right':left+(left===1?' question left':' questions left');
   for(const link of $$('[data-review-link]')){
     const count=link.querySelector('[data-practice-due]');
     if(count.textContent!==label)count.textContent=label;

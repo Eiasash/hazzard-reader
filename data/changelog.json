@@ -2,6 +2,13 @@
   "schema": 1,
   "releases": [
     {
+      "version": "v627",
+      "date": "2026-12-11",
+      "changes": [
+        "Every question list ends on a finish screen, Today shows the day's score when done, weak spots use one rule, and the day follows Israel time."
+      ]
+    },
+    {
       "version": "v626",
       "date": "2026-12-11",
       "changes": [

@@ -105,7 +105,7 @@ window.HazzardMistakeCards = (() => {
     return saved;
   }
   async function weakSpots(){
-    return (await HazzardStats.missedTopics()).filter(topic=>topic.missed.length>=HazzardStats.MIN_TOPIC_MISSES);
+    return (await HazzardStats.missedTopics()).filter(HazzardStats.isWeak);
   }
 
   async function renderList(host){
@@ -114,7 +114,7 @@ window.HazzardMistakeCards = (() => {
       const [data,topics,{all}]=await Promise.all([load(),HazzardStats.missedTopics(),HazzardStats.files()]);
       if(!host.isConnected)return;
       const directory=HazzardPracticeDirectory,sessions=savedPractice();
-      const weak=topics.filter(topic=>topic.missed.length>=HazzardStats.MIN_TOPIC_MISSES);
+      const weak=topics.filter(HazzardStats.isWeak);
       const missedQuestions=topic=>{
         const missed=new Set(topic.missed);
         return topic.list.filter(q=>missed.has(q.id));
@@ -145,9 +145,9 @@ window.HazzardMistakeCards = (() => {
             .sort((a,b)=>a.card.lang.localeCompare(b.card.lang)||b.ids.size-a.ids.size||a.card.title.localeCompare(b.card.title));
           const id=escape(topic.id),open=opened.has(topic.id),target='weak-concepts-'+id;
           const name='<bdi dir="auto">'+escape(topic.name)+'</bdi><small>'+topic.missed.length+' missed</small>';
-          const label=concepts.length?'<button type="button" class="directory-question weak-topic-toggle" data-weak-topic="'+id+'" aria-expanded="'+open+'" aria-controls="'+target+'">'+name+'</button>':'<div class="directory-question weak-topic-label">'+name+'</div>';
-          return '<li class="weak-topic"><div class="question-list-entry">'+label+
-            '<a class="weak-topic-practice" href="'+escape(practice(topic,key,pending?sessions[key].ids:ids))+'">Practice</a></div>'+
+          const start='<a class="directory-question weak-topic-start" href="'+escape(practice(topic,key,pending?sessions[key].ids:ids))+'">'+name+'</a>';
+          const toggle=concepts.length?'<button type="button" class="weak-topic-toggle" data-weak-topic="'+id+'" aria-expanded="'+open+'" aria-controls="'+target+'" aria-label="Concepts in '+escape(topic.name)+'"></button>':'';
+          return '<li class="weak-topic"><div class="question-list-entry">'+start+toggle+'</div>'+
             (concepts.length?'<ul class="directory-list weak-concepts" id="'+target+'"'+(open?'':' hidden')+'>'+
               concepts.map(({card,ids})=>'<li class="question-list-entry"><a class="directory-question" href="?chapter=bank&amp;concept='+encodeURIComponent(card.id)+'"><bdi dir="auto" lang="'+escape(card.lang)+'">'+escape(card.title)+'</bdi><small>'+ids.size+' missed</small></a></li>').join('')+'</ul>':'')+'</li>';
         }).filter(Boolean);
@@ -159,7 +159,7 @@ window.HazzardMistakeCards = (() => {
           return topic?'<li class="question-list-entry"><a class="directory-question" href="'+escape(practice(topic,key,session.ids))+'"><bdi>'+escape(topic.name)+'</bdi><small>Resume</small></a></li>':'';
         }).filter(Boolean);
         results.innerHTML=(rows.length?'<ul class="directory-list weak-topics">'+rows.join('')+'</ul>':
-          '<section class="practice-card weak-empty"><p>'+(weak.length?'No weak topics for this question source.':'No topic has '+HazzardStats.MIN_TOPIC_MISSES+' misses yet.')+'</p><a href="?chapter=bank&amp;browse=1">Browse questions</a></section>')+
+          '<section class="practice-card weak-empty"><p>'+(weak.length?'No weak topics for this question source.':'No topic has 20 answers and '+HazzardStats.MIN_TOPIC_MISSES+' misses yet.')+'</p><a href="?chapter=bank&amp;browse=1">Browse questions</a></section>')+
           (continuing.length?'<h2>Practice in progress</h2><ul class="directory-list">'+continuing.join('')+'</ul>':'');
       }
       host.replaceChildren(toggle,results);

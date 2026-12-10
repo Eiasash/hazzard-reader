@@ -70,6 +70,12 @@ body #mcqViewport .directory-tools :is(a,button) {
   background:none;color:var(--accent);font:600 var(--type-label)/1.25 var(--ui);
 }
 body #mcqViewport .directory-tools .directory-start {padding-inline:12px;border-radius:6px;background:var(--primary-blue);color:var(--primary-text)}
+/* The one Start action stays at the bottom of the screen while the list scrolls (thumb reach). */
+body #mcqViewport .practice-directory>.directory-tools {position:sticky;bottom:0;z-index:2;display:flex;align-items:center;gap:8px;
+  margin:0;padding-block:8px;background:var(--page)}
+body #mcqViewport .practice-directory>.directory-tools .directory-start {flex:1 1 auto;justify-content:center;min-height:48px}
+/* A list row previews the stem in two lines; the full stem opens with the question. */
+body #mcqViewport .practice-directory .directory-stem {display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
 body #mcqViewport .directory-tools [aria-disabled=true] {color:var(--muted)}
 body #mcqViewport .directory-tools .directory-start[aria-disabled=true] {background:var(--soft)}
 .directory-exam-filter[hidden] {display:none}
@@ -292,10 +298,11 @@ body #panel [data-pane=notebook] .nb-quote[aria-expanded=true] .nb-quote-text {w
 #weak-spots {scroll-margin-block-start:calc(var(--active-header-height,46px) + 8px)}
  .weak-topic+.weak-topic {border-block-start:1px solid var(--rule)}
  .weak-topic>.question-list-entry {border-block-end:0}
- .weak-topic-practice {display:grid;place-items:center;min-block-size:var(--tap-min);padding-inline:var(--s2);font-size:var(--type-label)}
- body .question-list-entry>:is(.weak-topic-toggle,.weak-topic-label) {grid-template-columns:auto minmax(0,1fr) auto}
- :is(.weak-topic-toggle,.weak-topic-label)::before {content:"";inline-size:.45em;block-size:.45em;border:solid var(--accent);border-width:0 2px 2px 0;rotate:-45deg}
- .weak-topic-label::before {border-color:transparent}
+ .weak-topic>.question-list-entry {display:flex;align-items:stretch}
+ .weak-topic-start {flex:1 1 auto;min-inline-size:0}
+ .weak-topic-toggle {flex:none;display:grid;place-items:center;inline-size:var(--tap-min);min-block-size:var(--tap-min);padding:0;border:0;background:none}
+ .weak-topic-toggle::before {content:"";inline-size:.45em;block-size:.45em;border:solid var(--accent);border-width:0 2px 2px 0;rotate:-45deg}
+ .weak-topic-toggle:dir(rtl)::before {rotate:135deg}
  .weak-topic-toggle[aria-expanded=true]::before {rotate:45deg}
  .weak-concepts {padding-inline-start:var(--s3)}
  .weak-topic small {white-space:nowrap}

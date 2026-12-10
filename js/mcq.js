@@ -136,7 +136,7 @@ window.HazzardMCQ = (() => {
   }
   function revisionButtons(q){
     const id=currentId(q.id),marked=isSaved(id,readSaved().questions,HazzardReview.read().items);
-    return '<button type="button" data-revision="questions" data-review-later data-revision-ids="'+id+'" aria-pressed="'+marked+'">'+(marked?'<span aria-hidden="true">&#10003; </span>Saved':'Save')+'</button>';
+    return '<button type="button" data-revision="questions" data-review-later data-revision-ids="'+id+'" aria-pressed="'+marked+'">'+(marked?'Saved':'Save')+'</button>';
   }
   function mountQuestionTools(page){
     const mark=page.querySelector('[data-review-later]'),note=page.querySelector('[data-question-note-toggle]');
@@ -151,7 +151,7 @@ window.HazzardMCQ = (() => {
   }
   function mountQuestionControls(host){
     const page=host.querySelector('.mcq-page'),bar=page?.querySelector('.mcq-actions,.sim-actions');
-    host.classList.toggle('question-run',!!bar&&!!page?.querySelector('.mcq-stem'));
+    host.classList.toggle('question-run',!!bar&&!!page?.querySelector('.mcq-stem,.practice-result'));
     document.dispatchEvent(new Event('reader-question-navigation'));
     if(!bar)return;
     const stem=page.querySelector('.mcq-stem');
@@ -166,7 +166,9 @@ window.HazzardMCQ = (() => {
         const counter=question.querySelector(':scope > .question-counter');
         const meter=question.querySelector(':scope > .question-position');
         const controls=[clock,meter,counter].filter(Boolean);
-        if(controls.length){
+        // The list control alone shares the source line; a clock or meter keeps the row above.
+        if(controls.length===1&&counter)heading.prepend(counter);
+        else if(controls.length){
           const strip=document.createElement('div');strip.className='question-topline';
           strip.append(...controls);heading.before(strip);
         }
@@ -1479,10 +1481,14 @@ const retired=id=>RETIRED_IDS.has(currentId(id));
       const due=new Set(daily.dueIds);
       const ownedNew=[...daily.ownedNew].filter(id=>!due.has(id)&&daily.available(daily.byId.get(id)));
       const checked=(id,answer)=>HazzardChanged.priorAnswer(daily.byId.get(id),answer)?.checked===true;
-      const done=ownedNew.filter(id=>checked(id,daily.answers[id])).length+
-        daily.dueIds.filter(id=>daily.ownedDue.has(id)&&checked(id,batch.answers[id]?.checked?batch.answers[id]:daily.answers[id])).length;
+      const answerFor=id=>due.has(id)&&batch.answers[id]?.checked?batch.answers[id]:daily.answers[id];
+      const doneIds=[...ownedNew.filter(id=>checked(id,daily.answers[id])),
+        ...daily.dueIds.filter(id=>daily.ownedDue.has(id)&&checked(id,answerFor(id)))];
+      const done=doneIds.length;
+      // Right first time in today's run, the same rule as the finish screen.
+      const right=doneIds.filter(id=>{const q=daily.byId.get(id),a=HazzardChanged.priorAnswer(q,answerFor(id));return !!a&&(q.accepted||[q.c]).includes(a.selected);}).length;
       const total=due.size+ownedNew.length+Math.min(daily.quota,daily.candidates.length);
-      todayProgressValue={day:stamp[0],done,total,left:total-done,answered:daily.answered};
+      todayProgressValue={day:stamp[0],done,right,total,left:total-done,answered:daily.answered};
       todayCatalog=items;todayProgressStamp=stamp;
     }
     dispatchEvent(new CustomEvent('hazzard-today-progress',{detail:todayProgressValue}));
