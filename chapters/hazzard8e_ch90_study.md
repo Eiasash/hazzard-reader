@@ -423,14 +423,14 @@ Systemic radioisotopes palliate widespread painful bone metastases refractory to
 | PSA < 10 ng/mL; < 3 cores | Very low risk (with T1c, grade group 1, ≤ 50%/core) | — |
 | < 0.15 ng/mL/cc | PSA density cutoff for very-low-risk prostate cancer | — |
 | PSA > 20 ng/mL | High-risk cutoff (or T3a+, grade group 4–5) | — |
-| PSA ≤ q6 mo | Active surveillance PSA interval (DRE every 1–2 years) | — |
+| PSA ≥ q6 mo | Active surveillance PSA interval (no more often than q6 mo; DRE every 1–2 years) | — |
 | PSA ≥ 0.2 ng/mL | Biochemical recurrence threshold after prostatectomy (if rising) | — |
 | ≥ 2 ng/mL above nadir | Biochemical recurrence threshold after external beam radiotherapy | — |
 | 4–6 mo / 18–36 mo | EBRT + ADT duration: unfavorable intermediate / high risk | — |
 | Testosterone < 50 ng/dL | Castrate level defining castration-resistant prostate cancer (CRPC) | — |
 | 1000–1200 mg / 800–1000 IU | Daily calcium and vitamin D during ADT | — |
 | Denosumab 60 mg q6 mo | High-fracture-risk osteoporosis prophylaxis during ADT (or bisphosphonate) | — |
-| Denosumab 120 mg | CRPC bone-metastasis dose; fatal hypocalcemia if eGFR < 30 mL/min | — |
+| Denosumab 120 mg q4 wk | CRPC bone-metastasis dose; severe/fatal hypocalcemia risk if eGFR < 30 mL/min | — |
 | eGFR < 30 mL/min | Avoid zoledronic acid (adjust dose at 30–60 mL/min) | — |
 | 1–10 fractions | Palliative EBRT for bone pain (80–90% pain relief) | — |
 

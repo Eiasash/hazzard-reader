@@ -367,7 +367,7 @@ AGS Choosing Wisely Recommendation 8 advises against prescription appetite stimu
 | ≈ 90 mL (calculated) | Bedside water swallow screening test volume | — |
 | ≤2 seconds | Normal swallow duration | — |
 | >65 years | Age when senescent swallow timing delays appear | — |
-| ≥70 years | Dysphagia age threshold predicting pneumonia readmission | — |
+| ≥70 years | Dysphagia independently predicts pneumonia readmission in patients ≥70 discharged from an acute geriatric unit | — |
 | ~15% / >40% | Dysphagia prevalence in community vs institutional older adults | — |
 | 55%–86% | Dysphagia prevalence in older adults hospitalized for pneumonia | — |
 | 50%–75% | Eating or swallowing problems after acute stroke | — |

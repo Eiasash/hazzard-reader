@@ -311,17 +311,17 @@ Minimally invasive office ablation (sclerotherapy, chemical sealing, or thermal 
 | 80% (>70%–80%) | Asymptomatic ICA stenosis for CEA in fit patients | 2021 |
 | **≤0.90** | Abnormal resting ABI (0.91–0.99 borderline; 1.00–1.40 normal) | — |
 | >1.40 / ≤0.70 | Noncompressible ABI (>1.40); check TBI (abnormal ≤0.70) | — |
-| ≈ 150–300 m (calculated) | Fixed walking distance triggering vascular claudication | — |
+| ≈ 150–300 m (calculated) | Common fixed walking distance triggering vascular claudication (2–3 blocks) | — |
 | 15 min–hours | Neurogenic claudication relief time (improves leaning forward) | — |
 | ≤14 days | Target CEA timing for symptomatic ≥70% ICA stenosis | — |
 | >5 yr | Minimum life expectancy needed for carotid revascularization | — |
-| ≥80 yr | Prefer CEA over transfemoral carotid stenting (CAS) | — |
+| >80 yr (ESVS ≥70 yr) | Prefer CEA over transfemoral carotid stenting (CAS) | — |
 | <3% / <6% | Max 30-day stroke/death limit (asymptomatic / symptomatic CEA) | — |
 | >3.0 cm | Infrarenal AAA diagnostic diameter threshold | — |
 | ≥5.5 cm / ≥5.0 cm | AAA elective repair diameter (men / women) or symptomatic | — |
 | ≥0.5 cm/6 mo; ≥1.0 cm/yr | Rapid AAA growth rate prompting elective repair | — |
 | 3 yr / 1 yr / 6 mo | AAA ultrasound: 3.0–3.9 / 4.0–4.9 / 5.0–5.4 cm (≥4.5 women) | — |
-| 1 mo / annual | Post-EVAR follow-up: 1-month CT, then annual DUS | — |
+| 1 mo / annual | Post-EVAR follow-up: 1-month CT, then annual DUS if no endoleak/sac growth | — |
 | ≥0.5 s | Superficial venous reflux threshold on duplex ultrasound | — |
 | 20–40 mm Hg | Venous compression pressure after confirming arterial perfusion | — |
 

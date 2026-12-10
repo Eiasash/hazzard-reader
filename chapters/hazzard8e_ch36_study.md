@@ -554,26 +554,26 @@ Treat rectal prolapse surgically by reduction, fixation, or excision. Prescribe 
 
 | Number | What it means | Asked? |
 |---|---|---|
-| 2 months | Reassess patient-felt, nonpalpable breast lump | — |
-| 20% | Malignancy risk: single-duct bloody/serous nipple discharge | — |
+| 2 months | Reassess prior patient-felt lump when both patient and physician agree it is no longer palpable | — |
+| ~20% | Malignancy risk: spontaneous single-duct bloody/serous nipple discharge in older women | — |
 | ≥6 months | Chronic pelvic pain; rarely gynecologic after menopause | — |
-| 4%–5% | Vulvar lichen sclerosus cancer risk; inspect annually | — |
-| 3 months | Ultrapotent topical steroid course for lichen sclerosus | — |
+| Up to 4%–5% | Debated vulvar lichen sclerosus cancer risk; inspect at least annually | — |
+| About 3 months | Initial ultrapotent/potent topical steroid course for lichen sclerosus before maintenance (current practice; Hazzard: ≥4 wk) | — |
 | ≥3 months | Unexplained pain duration for vulvodynia diagnosis | — |
 | pH >4.5 | Vaginal pH in genitourinary syndrome of menopause (GSM) | — |
 | 10 mcg | Vaginal estradiol tablet: nightly 2 wk, then twice weekly | — |
 | 7.5 mcg/day | Estradiol 2-mg vaginal ring release for 90 days | — |
 | <20 pg/mL | Serum estradiol ceiling on low-dose vaginal therapy (≈ 73 pmol/L, calculated) | — |
-| Age 65 | Stop cervical screening after 3 Pap or 2 cotests/10 yr | — |
-| ≥25 years | Continue cervical screening after CIN 2+ (annual if HIV) | — |
+| Age ≥65 | Stop cervical screening only if low-risk with 3 consecutive negative Pap or 2 negative cotests/10 yr (latest ≤5 yr) | — |
+| ≥25 years | Continue cervical screening after CIN 2+ (annual indefinitely if HIV) | — |
 | ≤4 mm | Endometrial stripe cutoff for ultrasound alone (one low-risk bleed) | — |
-| <4 cm³ | Normal postmenopausal ovarian volume | — |
-| 3–6 months | Repeat ultrasound and CA-125 for simple cyst <10 cm | — |
+| <4 cm³ | Average postmenopausal ovarian volume | — |
+| 3–6 months | Usual repeat TVUS and CA-125 for asymptomatic simple cyst <10 cm with normal CA-125 | — |
 | ≥10 cm | Ovarian cyst urgent referral threshold (or complex/high CA-125) | — |
-| 12 months | Amenorrhea defining menopause (estradiol <20 pg/mL, FSH >70 mU/mL) | — |
-| ≥60 yr / >10 yr | Age or post-menopause threshold raising systemic HT risk | — |
-| 6%–9% | Malignancy risk in urethral diverticulum | — |
-| 1–3 months | Pessary reassessment in cognitively impaired patients | — |
+| 12 months | Amenorrhea defining menopause (postmenopausal estradiol usually <20 pg/mL, FSH most often >70 mU/mL) | — |
+| ≥60 yr / >10 yr | Threshold for starting systemic HT with higher absolute risk (current practice; Hazzard: >65 yr contraindicated) | — |
+| ~6%–9% | Malignancy risk in urethral diverticulum | — |
+| 1–3 months | Close pessary follow-up that less mobile or cognitively impaired patients may need | — |
 | 6 months | Maximum interval between pessary removal and inspection | — |
 
 <p class="section-sources">Sources: <a href="?chapter=36#p527">Hazzard pp. 527–545</a></p>

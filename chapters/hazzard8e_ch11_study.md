@@ -34,7 +34,7 @@ yes: Encourage preventive intervention when aligned with patient goals and willi
 no: Avoid if shorter than time-to-benefit; let patient values guide close calls (p. 160)
 ```
 
-**Pitfall.** Detecting more asymptomatic disease does not guarantee net benefit during a patient's lifetime. The timing of immediate harms versus delayed benefits is always decisive.
+**Pitfall.** Detecting more asymptomatic disease does not guarantee net benefit during a patient's lifetime. Weigh immediate harms against delayed benefits alongside life expectancy and patient values.
 
 <p class="section-sources">Sources: <a href="?chapter=11#p157">Hazzard pp. 157–160</a>, <a href="?chapter=11#p164">164</a>; <a href="?chapter=11#book-figure-11-1">Figures 11-1</a> and <a href="?chapter=11#book-figure-11-2">11-2</a>; ePrognosis (eprognosis.ucsf.edu)</p>
 
@@ -312,7 +312,7 @@ In nursing homes, over half of residents need help with toileting, bathing, or t
 
 Prevention in this setting shifts toward **immediate comfort** and function, including nutrition, manageable activity, and vaccination. De-intensify preventive drugs whose immediate burdens outweigh delayed benefits, such as tight glycemic control. Offer families anticipatory guidance, and align goals with the patient or surrogate.
 
-**Pitfall.** Continuing routine preventive care automatically in serious illness or nursing-home residents ignores near-term harms. Always reassess competing clinical priorities before continuing preventive interventions.
+**Pitfall.** Continuing routine preventive care automatically in serious illness or nursing-home residents ignores near-term harms. Regularly reassess competing clinical priorities before continuing preventive interventions.
 
 <p class="section-sources">Sources: <a href="?chapter=11#p169">Hazzard pp. 169–170</a></p>
 
@@ -329,7 +329,7 @@ Prevention in this setting shifts toward **immediate comfort** and function, inc
 | Number | What it means | Asked? |
 | :--- | :--- | :--- |
 | 0.5 mg 3x/day | Clonazepam regimen in 2026 stem; avoid benzodiazepines per Beers Criteria | 2026 |
-| >9.5 years | Life expectancy for cost-effective biennial mammography | 2024 |
+| ≥9.5 years | Life expectancy where modeling suggests cost-effective biennial mammography | 2024 |
 | 40 dB | Pure-tone audioscope level for hearing screening | 2024 |
 | >10 years | Minimum life expectancy for colorectal/cancer screening benefit | 2024, 2022 |
 | ≥65 years | Continue diabetes screening; routine pneumococcal and Tdap age cutoff | 2024, 2023 |
@@ -345,7 +345,7 @@ Prevention in this setting shifts toward **immediate comfort** and function, inc
 | 24.2% | Higher efficacy of high-dose influenza vaccine at age ≥65 | — |
 | Every 10 years | Td booster interval after single Tdap at age ≥65 | — |
 | ≥5% in 6–12 months | Unintentional weight loss warranting clinical evaluation | — |
-| BMI <19 kg/m² | Carries higher mortality at age >70 than BMI >35 | — |
+| BMI <19 kg/m² | Associated with higher mortality at age >70 than BMI >35 | — |
 | >7 drinks/week | Exceeds moderate alcohol intake in older adults | — |
 
 <p class="section-sources">Sources: <a href="?chapter=11#p157">Hazzard pp. 157–170</a></p>

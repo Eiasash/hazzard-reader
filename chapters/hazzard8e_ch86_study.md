@@ -357,23 +357,23 @@ Pseudocyst (amylase > 250 U/L, drain only if symptomatic) | 0% | p. 1350
 | 20–60 yr | Pancreatic CT volume plateaus before declining afterward | 2022 |
 | After 7th decade | Pancreas develops fat, fibrosis, and reduced gland weight | 2022 |
 | After 4th / 5th decade | Stimulated bicarbonate (4th) and juice volume (5th) decline | 2022 |
-| 30%–40% | Starting dose reduction for hepatically cleared drugs | — |
+| 30%–40% | Starting dose reduction for drugs heavily metabolized by the liver | — |
 | 35%–40% | Normal aging reduction in liver blood flow | — |
 | Up to 50% | Aging drop in phase I CYP450 metabolism | — |
 | >5% | Hepatic steatosis cutoff defining fatty liver disease | — |
-| >10% | Weight loss target for liver fibrosis | — |
+| >10% | Weight loss improving insulin sensitivity and liver tests in NASH (may reverse fibrosis) | — |
 | Every 6 mo | Liver ultrasound and alpha-fetoprotein surveillance in cirrhosis | — |
 | 15–25 g | Fatal acetaminophen overdose threshold | — |
 | ≤12 h | Thiol antidote window for acetaminophen toxicity | — |
-| Annual | MRI surveillance interval in primary sclerosing cholangitis | — |
-| >70 yr | Age above which TIPS is hazardous in PSC | — |
-| >50% | Acute cholecystitis presenting without fever or emesis | — |
+| Annual | Suggested MRI/MRCP cholangiocarcinoma surveillance option in PSC (no established guideline) | — |
+| >70 yr | Age above which TIPS is more hazardous in cirrhosis (and comorbidities often preclude liver transplant) | — |
+| >50% | Older patients with acute cholecystitis presenting without fever, nausea, or vomiting | — |
 | 20%–38% vs 94% | CBD stone sensitivity: ultrasound vs endoscopic ultrasound | — |
 | 57%–100% | MRCP sensitivity for common bile duct stones | — |
-| >80 yr | ERCP complication rate 6.8%; stone recurrence 20% | — |
+| >80 yr | Therapeutic ERCP complication rate 6.8% in one study (vs 5.1% if <80 yr); symptomatic CBD stone recurrence 20% | — |
 | ≥3× ULN | Lipase or amylase cutoff for acute pancreatitis | — |
 | 24–48 h | Early feeding window in mild acute pancreatitis | — |
-| <250 U/L | Cyst amylase cutoff favoring serous cystadenoma | — |
+| <250 U/L | Pancreatic cyst amylase typical of SCN, MCN, or IPMN (vs >250 U/L in pseudocyst) | — |
 | <10 ng/mL | Cyst CEA cutoff favoring serous cystadenoma | — |
 | >192 ng/mL | Cyst CEA cutoff suggesting mucinous neoplasm or IPMN | — |
 | Up to 20% / 50% | Malignancy risk in mucinous cyst vs main-duct IPMN | — |

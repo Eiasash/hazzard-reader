@@ -429,7 +429,7 @@ Treat Ménière disease initially with salt restriction and diuretics, adding in
 | Orthostatic hypotension (OH) cutoff | ≥20 mm Hg systolic and/or ≥10 mm Hg diastolic BP drop on standing | [p. 667](?chapter=45#p667) · 2024 |
 | OH head-up sleeping | 30°–45° head-up position (may help) | [p. 675](?chapter=45#p675) · 2024 |
 | Episodic vertigo duration | <1 min (BPPV, positional); 20–120 min (TIA/migraine); >120 min–2 days (Ménière/recurrent vestibulopathy) | [p. 670](?chapter=45#p670) · 2021 |
-| Syncope rates and 1-year ED outcomes | Up to 47% lifetime; 0.6%/y (2%–6% older); 3% ED visits; 1-y: 7% mortality, 16% readmission, 6.0% device insertion | [p. 665](?chapter=45#p665) |
+| Syncope rates and 1-year ED outcomes | Up to 47% lifetime (healthy adults); 0.6%/y (2%–6% older); 3% ED visits; 1-y: 7% mortality, 16% recurrence requiring hospitalization, 6.0% device insertion | [p. 665](?chapter=45#p665) |
 | Syncope admissions and unexplained | 1% admissions (7th emergency >65 y); up to 40% unexplained; young peak 10–30 y | [p. 666](?chapter=45#p666) |
 | Dizziness prevalence and venous pooling | 4%–30% at ≥65 y (higher in women); standing pools 500–1,000 mL | [p. 666](?chapter=45#p666) |
 | Cardiac syncope share (older adults) | About one-third of cases | [p. 667](?chapter=45#p667) |
@@ -439,12 +439,12 @@ Treat Ménière disease initially with salt restriction and diuretics, adding in
 | Lookback and meal/drug BP check | 1–2 h pre-event; BP before, 30, and 60 min post-meal/drug | [p. 671](?chapter=45#p671) |
 | Known heart disease (cardiac syncope) | 95% sensitivity, 45% specificity | [p. 671](?chapter=45#p671) |
 | MACE biomarkers (post-ED syncope) | Abnormal troponin, BNP ≥300 pg/mL, NT-proBNP >156 pg/mL | [p. 671](?chapter=45#p671) |
-| Arrhythmia prevalence (EF / AF) | Up to 50% if EF <40%; AF 1 in 5 men >80 y (pause >3 s) | [p. 671](?chapter=45#p671) |
+| Arrhythmia prevalence (EF / AF) | Up to 50% if EF <40%; AF in 1 in 5 men >80 y; diagnostic asystole >3 s on monitoring | [p. 671](?chapter=45#p671) |
 | 24-hour Holter yield | 1%–2% (unselected) | [p. 672](?chapter=45#p672) |
 | Orthostatic vitals and hospital yield | 2 supine (5 min), then 1 and 3 min standing; checked 38% in one review (yield: 18%–26% diagnosis, 25%–30% management, 15%–21% etiology) | [p. 672](?chapter=45#p672) |
 | Electrophysiologic study (EPS) target | Sinus bradycardia ≤50/min, bifascicular block, inducible post-MI VT, hypotensive SVT | [p. 672](?chapter=45#p672) |
-| ED risk and admission cutoffs | ~10% serious 7–30 day event; admit Hct <30%, bradycardia/slow AF <40/min, long QT, Brugada, VT, or ≥24 h if recurrent/alone | [p. 673](?chapter=45#p673) |
-| Dix-Hallpike maneuver (BPPV) | 45° head turn, 1–5 s latency, 10–20 s torsional nystagmus/vertigo, fatigues | [p. 674](?chapter=45#p674) |
+| ED risk and admission cutoffs | ~10% serious 7–30 day event; admit acute Hct <30%, persistent bradycardia/slow AF <40/min, long QT, Brugada, VT, or ≥24 h if recurrent/alone | [p. 673](?chapter=45#p673) |
+| Dix-Hallpike maneuver (BPPV) | 45° head turn, 1–5 s latency, 10–20 s torsional nystagmus/vertigo, fatigues | [p. 673](?chapter=45#p673), [p. 674](?chapter=45#p674) |
 | Severe OH/PPH drugs | Midodrine 2.5–10 mg TID; fludrocortisone 0.1–0.5 mg/day; morning caffeine 250 mg (480 mL); octreotide 50 micrograms SC 30 min pre-meal (misprinted 50 mg; non-routine) | [p. 675](?chapter=45#p675) |
 | CSS pacing and VT ICD | Dual-chamber pacing abolishes syncope in 85%–90% (cardioinhibitory CSS); ICD if VT syncope with EF <35% (or prior MI/inducible VT; consider EF >35% if refractory) | [p. 675](?chapter=45#p675) |
 | Vestibular rehab and Epley maneuver | Rehab usually improves in 6–8 wk; Epley: 5 positions (45° turns, ~20° chin down), hold 10–15 s with vibrator, avoid lying flat 24–48 h, repeat weekly | [p. 676](?chapter=45#p676) |

@@ -480,24 +480,24 @@ no: Deliver comprehensive conservative kidney care with symptom relief and palli
 | Measure | Value | Page / Asked |
 | :--- | :--- | :--- |
 | Alendronate cutoff | Estimated glomerular filtration rate (eGFR) <35 mL/min | [Ch. 51, p. 774](?chapter=51#p774) · 2025 |
-| Adult nephrotic syndrome | Diabetic nephropathy leads clinically; older biopsies (~60%): membranous 30%–40%, minimal change ~15% (>50 y peak), primary amyloid ~10% | [p. 1285](?chapter=83#p1285), [p. 1286](?chapter=83#p1286) · 2024 |
+| Adult nephrotic syndrome | Diabetic nephropathy may lead clinically; older biopsies (~60%): membranous 30%–40%, minimal change ~15% (>50 y peak), amyloidosis ~10% (most often primary) | [p. 1285](?chapter=83#p1285) · 2024 |
 | NSAID AKI risk (>65 y) | Doubles (2×) AKI risk | [p. 1282](?chapter=83#p1282) · 2022 |
 | Urgent AKI dialysis | Refractory overload, hyperkalemia, acidosis, or uremia — never creatinine alone | [p. 1283](?chapter=83#p1283) · 2021 |
-| Chronic kidney disease (CKD) | >3 mo: eGFR <60 mL/min/1.73 m², albumin-to-creatinine ratio (ACR) >30 mg/g, or damage markers; symptoms below ~15–20; <30% drop in 2 y predicts ESKD/death | [p. 1278](?chapter=83#p1278) |
-| CKD stages (G1–G5, A1–A3) | G1 ≥90, G2 60–89, G3a 45–59, G3b 30–44, G4 15–29, G5 <15; A1 <30, A2 30–300, A3 >300 mg/g | [p. 1279](?chapter=83#p1279) |
-| CKD prevalence & referral | ~10%–13% worldwide; untreated loss 7–10 mL/min/y; refer <30 | [p. 1290](?chapter=83#p1290) |
-| Planning, ACP & metformin | Discuss dialysis below ~20; advance care planning (ACP) stages 4–5; stop metformin <30 | [p. 1280](?chapter=83#p1280), [p. 1297](?chapter=83#p1297), [Ch. 99, p. 1577](?chapter=99#p1577) |
-| CKD BP, statins & protein | 120–130/<90 mm Hg (avoid ACEI+ARB); statin <60; stages 4–5: 0.5–0.6 or 0.3–0.4 g/kg/day may slow ESKD | [p. 1279](?chapter=83#p1279), [p. 1280](?chapter=83#p1280) |
-| AKI urine & mild rise | Nonoliguric >400 mL/day (better), oliguric 100–400, anuric <100; most >65 y; <50% creatinine rise raises CKD risk | [p. 1280](?chapter=83#p1280) |
-| IgA nephropathy | ~30%–40% ESKD in 20 y; incidence ~2× higher >50 y | [p. 1283](?chapter=83#p1283) |
+| Chronic kidney disease (CKD) | >3 mo: eGFR <60 mL/min/1.73 m², albumin-to-creatinine ratio (ACR) >30 mg/g, or damage markers; symptoms usually <~15–20; even <30% eGFR drop in 2 y associated with ESKD/death | [p. 1278](?chapter=83#p1278) |
+| CKD stages (G1–G5, A1–A3) | G1 ≥90, G2 60–89, G3a 45–59, G3b 30–44, G4 15–29, G5 <15 mL/min/1.73 m²; A1 <30, A2 30–300, A3 >300 mg/g | [p. 1279](?chapter=83#p1279) |
+| CKD prevalence & referral | ~10%–13% estimated (adults in North America, Europe, Asia); historical untreated loss ~7–10 mL/min/y; refer eGFR <30 mL/min/1.73 m² | [p. 1290](?chapter=83#p1290) |
+| Planning, ACP & metformin | Discuss dialysis below eGFR ~20 mL/min/1.73 m²; advance care planning (ACP) stages 4–5; stop metformin eGFR <30 mL/min/1.73 m² | [p. 1280](?chapter=83#p1280), [p. 1297](?chapter=83#p1297), [Ch. 99, p. 1577](?chapter=99#p1577) |
+| CKD BP, statins & protein | 120–130/<90 mm Hg (avoid ACEI+ARB); statin eGFR <60 mL/min/1.73 m²; stages 4–5: 0.5–0.6 or 0.3–0.4 g/kg/day may slow ESKD | [p. 1279](?chapter=83#p1279), [p. 1280](?chapter=83#p1280) |
+| AKI urine & mild rise | Nonoliguric >400 mL/day (better), oliguric 100–400, anuric <100; most >65 y; even <50% creatinine rise associated with higher CKD risk | [p. 1280](?chapter=83#p1280) |
+| IgA nephropathy | ~30%–40% ESKD in 20 y; ESKD incidence almost 2× higher >50 y | [p. 1283](?chapter=83#p1283) |
 | Postinfectious glomerulonephritis | 10–14 days post-infection; >70% low complement; ~50% dialysis; ~20% complete recovery, ~50% persistent, ~30% ESKD | [p. 1283](?chapter=83#p1283) |
-| Nephrotic & diabetic kidney | Proteinuria >3 g/day; sodium <2 g/day; diabetic ~30% (<45 faster, BP <130/80, biopsy <5 y onset) | [p. 1285](?chapter=83#p1285), [p. 1286](?chapter=83#p1286) |
-| Acute interstitial nephritis | 80% partial/complete recovery in 6 mo (studies); fractional excretion of sodium (FENa) >1%; steroids ≤14 days | [p. 1287](?chapter=83#p1287) |
+| Nephrotic & diabetic kidney | Proteinuria >3 g/day; sodium <2 g/day; diabetic ~30% (eGFR <45 mL/min/1.73 m² often faster, BP <130/80 mm Hg, biopsy <5 y onset) | [p. 1285](?chapter=83#p1285), [p. 1286](?chapter=83#p1286) |
+| Acute interstitial nephritis | 80% of older patients partial/complete recovery in 6 mo (studies); fractional excretion of sodium (FENa) >1% may occur; steroids started ≤14 days | [p. 1287](?chapter=83#p1287) |
 | Renovascular clues & duplex | 2%–3% hypertension (up to 40% refractory); ~90% atherosclerosis; onset >50 y; pulmonary edema 23% (some series); proteinuria <1 g/day; duplex low-to-mid 90% | [p. 1287](?chapter=83#p1287), [p. 1288](?chapter=83#p1288) |
 | Renovascular repair & CORAL | Renin ratio ≥1.5; up to 50% progress (up to 5%/y); CORAL: no stent benefit; bilateral surgery helps 75%–89% (unless creatinine >4 mg/dL); occlusion >9 cm (nearly half >20% drop if creatinine <3) | [p. 1289](?chapter=83#p1289) |
-| Dialysis start, HD & trial | Early (10–15 vs 7) no benefit; HD 3×/wk (~4 h), fistula ~3 mo; trial 4–6 wk (uremia clears 3–4 wk) | [p. 1291](?chapter=83#p1291), [p. 1292](?chapter=83#p1292), [p. 1293](?chapter=83#p1293) |
-| Diet, anemia, iron & CV | Diet may add 6–12 mo; anemia ~GFR 35, hemoglobin ~11.5 g/dL; IV iron ferritin <500 ng/mL or iron saturation <30%; cardiovascular death 10–100× | [p. 1294](?chapter=83#p1294) |
-| PTH & malnutrition B6 | Parathyroid hormone (PTH) rises ~GFR 40; pyridoxine 50 mg/day may help | [p. 1295](?chapter=83#p1295) |
+| Dialysis start, HD & trial | Early (GFR 10–15 vs 7 mL/min/1.73 m²) no benefit; HD 3×/wk (~4 h), fistula ~3 mo; trial 4–6 wk (uremia clears 3–4 wk) | [p. 1291](?chapter=83#p1291), [p. 1292](?chapter=83#p1292), [p. 1293](?chapter=83#p1293) |
+| Diet, anemia, iron & CV | Diet may add 6–12 mo; anemia ~GFR 35 mL/min, hemoglobin ~11.5 g/dL; IV iron ferritin <500 ng/mL or iron saturation <30%; dialysis cardiovascular death 10–100× | [p. 1294](?chapter=83#p1294) |
+| PTH & malnutrition B6 | Parathyroid hormone (PTH) can rise at GFR ~40 mL/min; pyridoxine 50 mg/day may help | [p. 1295](?chapter=83#p1295) |
 | Pruritus, survival & stopping | Pruritus up to 40%; 1-y survival 54% (≥80 y), 87% nursing-home decline/death; surprise question 6 mo; up to 1/3 stop yearly | [p. 1296](?chapter=83#p1296) |
 
 <p class="section-sources">Sources: <a href="?chapter=83#p1277">Hazzard pp. 1277–1297</a>; <a href="?chapter=83#book-table-83-1">Table 83-1</a>; <a href="?chapter=83#book-table-83-2">Table 83-2</a>; <a href="?chapter=83#book-table-83-3">Table 83-3</a>; <a href="?chapter=51#p774">Ch. 51, p. 774</a>; <a href="?chapter=99#p1577">Ch. 99, p. 1577</a>.</p>

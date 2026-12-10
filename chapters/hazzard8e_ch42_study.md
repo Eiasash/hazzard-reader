@@ -29,7 +29,7 @@ The **Fried physical phenotype** scores **5 criteria (0–5)**: **≥3 = frail**
 
 - **Score bands:** **0** = robust, **1–2** = prefrail, and **≥3** = frail (there is **no "very frail"** Fried tier).
 - **Clinical order:** **exhaustion** usually appears earliest; **weight loss is not mandatory** if 3 other criteria are met.
-- **Exam trap:** age, BMI alone, falls, walker use, dementia/MMSE/MoCA, depression, and ADL/IADL disability score **0 Fried points** — Fried misses cognition and sarcopenic obesity.
+- **Exam trap:** age, BMI alone, falls, walker use, dementia/MMSE/MoCA, depression, and ADL/IADL disability score **0 Fried points** — Fried omits cognition and may miss sarcopenic obesity.
 
 **High-yield exam trap — NOT Fried criteria:** age, BMI alone, falls, fear of falling, cane/walker use, unsteady gait, dementia/MMSE/MoCA, depression, ejection fraction, hospitalizations, and IADL/ADL disability do **not** score Fried points. Key limitations: misses **cognition**, requires in-person dynamometry/walk testing, and can miss **sarcopenic obesity**.
 
@@ -96,10 +96,10 @@ Three complementary models explain frailty: **deficit accumulation**, the **Frie
 |---|---|---|
 | Fried score & 3 history items | 0–5: ≥3 frail (weight loss optional; no "very frail"; order not required), 1–2 prefrail, 0 robust; >4.5 kg unintentional loss/yr, self-reported exhaustion (often earliest), activity <383 men / <270 women kcal/wk | [p. 620](?chapter=42#p620), [p. 621](?chapter=42#p621), [p. 626](?chapter=42#p626) · 2026–2020 |
 | Fried 2 physical tests | Slowness: timed ≈ 4.6-m walk slowest 20% (sex/height); weakness: handgrip dynamometry lowest 20% (sex/BMI) | [p. 620](?chapter=42#p620) · 2026–2020 |
-| CFS tiers (1–9) | 1–3 fit/well; 4 vulnerable; 5 mild (IADL help); 6 moderate (outside, housework, bathing, minimal dressing); 7 severe (total personal care, stable); v2.0 adds 8 very severe, 9 terminal (<6 mo) | [p. 621](?chapter=42#p621), [Ch. 8, p. 124](?chapter=8#p124) · 2026, 2024 |
+| CFS tiers (1–9) | 1–3 fit/well; 4 vulnerable; 5 mild (IADL help); 6 moderate (outside, housework, bathing, ±minimal dressing); 7 severe (total personal care, stable); v2.0 adds 8 very severe, 9 terminal (<6 mo) | [p. 621](?chapter=42#p621), [Ch. 8, p. 124](?chapter=8#p124) · 2026, 2024 |
 | Cognitive frailty | Physical frailty + MCI (CDR 0.5), excluding dementia and neurologic disease | [p. 627](?chapter=42#p627) · 2024 |
 | RMR trajectory | 60%–70% of daily expenditure; may rise initially, declines in established frailty | [p. 619](?chapter=42#p619), [p. 626](?chapter=42#p626) · 2025 |
-| FI, FRAIL & other scales | FI: deficits ÷ considered (ceiling ~0.7); FRAIL ≥3/5 self-report; EFS 9 domains (0–17); VES-13 ≥3/10; Gill 3-m walk >10 s or chair stand | [p. 620](?chapter=42#p620), [p. 621](?chapter=42#p621), [p. 622](?chapter=42#p622), [p. 623](?chapter=42#p623) · 2025 |
+| FI, FRAIL & other scales | FI: deficits ÷ considered (ceiling ~0.7); FRAIL ≥3/5 self-report; EFS 9 domains (0–17); VES-13 ≥3/10; Gill rapid walk back & forth over 3-m (10-ft) course >10 s or chair stand | [p. 620](?chapter=42#p620), [p. 621](?chapter=42#p621), [p. 622](?chapter=42#p622), [p. 623](?chapter=42#p623) · 2025 |
 | Prevalence & screening | Community ≥65 yr: 11% avg (16% at 80–84, 26% at ≥85; higher in women); hospital 27%–80%, NH 30%–70%; 2012 consensus ≥70 yr (no RCT proves reversal) | [p. 617](?chapter=42#p617), [p. 626](?chapter=42#p626) |
 
 <p class="section-sources">Sources: <a href="?chapter=42#p616">Hazzard pp. 616–630</a>, <a href="?chapter=42#book-table-42-2">Table 42-2</a>, <a href="?chapter=42#book-table-42-3">Table 42-3</a>, <a href="?chapter=42#book-table-42-4">Table 42-4</a>; <a href="?chapter=8#p124">Ch. 8, p. 124</a>.</p>

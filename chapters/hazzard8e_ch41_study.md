@@ -276,11 +276,11 @@ Programs succeed best when integrated into existing health systems and targeted 
 | ≥ 1 year | Minimum duration defining a chronic condition (ongoing care or ADL limit) | — |
 | ≥ 2 conditions | Diagnostic threshold defining multiple chronic conditions (MCC) | — |
 | > 4 drugs | Medication count threshold where injurious fall risk increases | — |
-| ≥ 5 drugs | Polypharmacy threshold (~50% of adults ≥ 65; 91% long-term care) | — |
+| > 5 / ≥ 5 drugs | Polypharmacy (~50% of adults ≥ 65 take > 5; up to 91% in long-term care take ≥ 5) | — |
 | 10 questions | Medication Appropriateness Index (MAI) structured review items | — |
 | 12 drugs / 19 doses | Regimen from applying single-disease guidelines to 5 chronic conditions | — |
 | 2–3 years | Antihypertensive treatment lag time to clinical benefit | — |
-| ~10 years | Cancer screening lag time to clinical benefit | — |
+| ~10 years | Estimated lag time to clinical benefit for many cancer screenings | — |
 | 1–2, 2–5, 6–10, 10+ years | Prognostic time horizons for weighing treatment lag time | — |
 | 1% ARR (50% RRR) | 2% to 1% risk drop; use ARR over RRR in decisions | — |
 

@@ -334,10 +334,10 @@ Improving emergency care for older adults does not require building a dedicated 
 
 | Number | What it means | Asked? |
 | --- | --- | --- |
-| ≥24 h | Minimum admission for suspected neglect needing inpatient care | 2026 |
-| ~2.5× | ED visit rate at age ≥85 vs 65–74 | 2026 |
-| 23.3% | Share of all ED visits by adults ≥65 | 2026 |
-| 22.2% | ED visits (≥65) returning within 1 month | 2026 |
+| ≥24 h | Minimum admission for suspected abuse/neglect needing inpatient care (Israel MoH) | 2026 |
+| ~2.5× | ED visit rate at age ≥85 vs 65–74 (Israel) | 2026 |
+| 23.3% | Share of all ED visits by adults ≥65 (Israel) | 2026 |
+| 22.2% | ED visits (≥65) returning within 1 month (Israel) | 2026 |
 | <4 (≥1 error) | AMT4 positive ED dementia screen (4 orientation items) | 2024, 2023 |
 | ≥4 (of 12) | 4AT possible delirium; 1–3 possible cognitive impairment | 2024, 2023 |
 | <10 s | 4AT alertness: mild sleepiness clearing quickly scores 0 | 2024, 2023 |
@@ -352,10 +352,10 @@ Improving emergency care for older adults does not require building a dedicated 
 | ≥2 | Caregiver-administered AD8 (cAD8) positive dementia screen | — |
 | 6 questions (6 mo) | Senior Aid Tool elder-abuse screen (+ AMT4); 94.1% sensitivity | — |
 | ≥2 (5 items, ≥5 drugs) | TRST risk cutoff; ISAR/TRST/VIP LR+ only 0.98–1.40 | — |
-| CFS ≥5 | Clinical Frailty Scale cutoff predicting 30-day mortality (AUC 0.81) | — |
+| CFS ≥5 | Clinical Frailty Scale frailty cutoff; CFS appears to predict 30-day mortality (AUC 0.81) | — |
 | 25% | Trauma admissions occurring in adults >65 | — |
-| 33% (>65); 50% (>80) | Annual fall incidence in older adults | — |
-| 36%–50% | 1-year recurrent fall, ED revisit, or death post-fall | — |
+| 33% (>65); 50% (>80) | Annual fall incidence in community-dwelling older adults | — |
+| 36%–50% | 1-year recurrent fall, ED revisit, or death after an ED fall visit | — |
 | CAM (2 core + 1) | Requires acute fluctuating course and inattention; disorientation alone cannot diagnose delirium | 2024 |
 
 <p class="section-sources">Sources: <a href="?chapter=15#p207">Hazzard pp. 207–219</a></p>

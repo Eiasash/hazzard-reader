@@ -377,7 +377,7 @@ A 5-domain frailty index assesses nutrition, activity, mobility, strength, and e
 **How to read cardiac surgical risk tiers (Table 75-12)**
 
 - **Escalation rule (worst column drives tier):** **Low** (<4% STS-PROM AND 0 frailty/organ limits), **Intermediate** (4%–8% OR 1 frailty/1 organ system), **High** (>8% or ≥2 frailty, ≤2 organ systems), **Prohibitive** (>50% morbidity/mortality, ≥3 organ systems, or severe impediment).
-- **Exam trap:** STS-PROM and EuroSCORE-II derive **only from operated patients** — never use them alone to judge conservative-care outcomes without a geriatric heart valve team.
+- **Exam trap:** STS-PROM and EuroSCORE-II derive **only from operated patients** — they do not reflect conservative-care outcomes and should not be relied on as the sole indicator for surgery without a multidisciplinary heart valve team.
 
 ### Endocarditis prophylaxis
 
@@ -481,13 +481,13 @@ Specialized surgical and transcatheter valve options fit selected older patients
 | Severe AS bleeding (vWF loss) | Impaired platelets; may cause epistaxis or ecchymoses in 20%; Heyde colonic angiodysplasia | [p. 1151](?chapter=75#p1151) · 2024 |
 | AS severity (area / velocity / mean grad) | Mild >1.5 cm², <3 m/s, <25 mm Hg; mod 1.0–1.5, 3–4, 25–40; severe <1.0, >4, >40 | [p. 1150](?chapter=75#p1150) · 2023, 2020 |
 | AS valve replacement triggers | Symptomatic severe (or low-gradient if LVEF >50% fits obstruction); asymptomatic LVEF <50% or cardiac surgery | [p. 1152](?chapter=75#p1152) · 2023, 2020 |
-| AS angina and CAD | Angina in two-thirds; CAD top cause, though 40% lack significant CAD | [p. 1150](?chapter=75#p1150), [p. 1151](?chapter=75#p1151) · 2023 |
+| AS angina and CAD | Angina in two-thirds; may be from concomitant CAD, though 40% lack significant CAD | [p. 1150](?chapter=75#p1150), [p. 1151](?chapter=75#p1151) · 2023 |
 | IE prophylaxis eligibility | Dental gingival/mucosal perforation in prosthetic valve, prior IE, transplant valvulopathy, complex congenital heart disease; none for native MS or bronchoscopy | [p. 1161](?chapter=75#p1161) · 2021 |
-| Valve & AS epidemiology | Mod/severe <1% (18–44 yr) vs 13% (≥75 yr); AS 2%–9% (>65 yr: 90% calcific tricuspid; bicuspid ~2%) | [p. 1149](?chapter=75#p1149) |
-| Aortic sclerosis & AS progression | Sclerosis 25% (>65 yr), 48% (>75 yr), ~10% in 5 yr; AS average +0.3 m/s/yr, −0.1 cm²/yr; sudden death <1% | [p. 1150](?chapter=75#p1150) |
+| Valve & AS epidemiology | Mod/severe <1% (18–44 yr) vs 13% (≥75 yr); AS 2%–9% (>65 yr: 90% calcific tricuspid); bicuspid ~2% of population | [p. 1149](?chapter=75#p1149) |
+| Aortic sclerosis & AS progression | Sclerosis 25% (>65 yr), 48% (>75 yr), ~10% in 5 yr; AS average +0.3 m/s/yr, −0.1 cm²/yr; asymptomatic sudden death <1% | [p. 1150](?chapter=75#p1150) |
 | Untreated symptomatic AS 50% | 50% 5-yr survival (angina); 50% 3-yr mortality (syncope); 50% 2-yr mortality (heart failure) | [p. 1151](?chapter=75#p1151) |
 | Asymptomatic AS exercise test | May unmask symptoms in up to 1/3; abnormal (BP rise <20 mm Hg, ST change, symptoms): 19% vs 85% 2-yr symptom-free survival | [p. 1151](?chapter=75#p1151) |
-| AS low-risk AVR considerations | Consider if exercise BP drop/intolerance, velocity ≥5 m/s, BNP >3× normal, or rapid progression | [p. 1152](?chapter=75#p1152) |
+| AS low-risk AVR considerations | Consider in asymptomatic severe AS if exercise BP drop/intolerance, velocity ≥5 m/s, BNP >3× normal, or rapid progression | [p. 1152](?chapter=75#p1152) |
 | Balloon aortic valvuloplasty (BAV) | Area rarely >1.0 cm²; 10% complications, 6–12 mo restenosis, 35%–50% 1-yr mortality | [p. 1152](?chapter=75#p1152) |
 | SAVR mortality & TAVR durability | SAVR mortality 3%–4% up to 24% (deterioration ~10% at 15–20 yr); TAVR >5-yr durability unknown | [p. 1152](?chapter=75#p1152), [p. 1153](?chapter=75#p1153) |
 | AI prevalence & mortality | 20%–30% (>65 yr); symptomatic >10%/yr (NYHA II 6%/yr, III–IV 25%/yr) | [p. 1153](?chapter=75#p1153) |

@@ -548,20 +548,20 @@ The Systolic Blood Pressure Intervention Trial (SPRINT) tested intensive systoli
 | HFpEF trial mortality | No drug trial significantly cut all-cause mortality alone | [p. 1186](?chapter=76#p1186) · 2024, 2022 |
 | Nonadherence precipitant | May cause up to two-thirds of exacerbations | [p. 1172](?chapter=76#p1172) · 2023 |
 | MRA criteria & doses | NYHA II–IV, LVEF ≤35% (≤40% post-infarction); spironolactone 12.5–50, eplerenone 25–50 mg/d; avoid creatinine ≥2.5 mg/dL, hyperkalemia; check 3–14 d | [p. 1181](?chapter=76#p1181) · 2022 |
-| Sodium & fluid limits | Avoid >2–3 g/d sodium, >2 L/d fluids (sodium <130 mEq/L) | [p. 1177](?chapter=76#p1177) · 2022 |
+| Sodium & fluid limits | Avoid >2–3 g/d sodium, >2 L/d fluids (especially if sodium <130 mEq/L) | [p. 1177](?chapter=76#p1177) · 2022 |
 | Digoxin target & dose | 0.5–0.9 ng/mL (may improve survival); 0.125 mg/d (lower in renal impairment); check 2–4 wk; toxic even at therapeutic levels | [p. 1182](?chapter=76#p1182), [p. 1183](?chapter=76#p1183) · 2021 |
-| 5-year HF survival | <50% overall; <25% if hospitalized ≥80 y | [p. 1190](?chapter=76#p1190) · 2021 |
+| 5-year HF survival | <50% among older adults overall; <25% if hospitalized ≥80 y | [p. 1190](?chapter=76#p1190) · 2021 |
 | Prevalence & admissions | Doubles per decade >40 y (>10% after 80 y); women >half of admissions >65 y | [p. 1166](?chapter=76#p1166) |
-| Restrictive Doppler | A-wave <50% of E-wave (advanced disease, not aging) | [p. 1169](?chapter=76#p1169) |
+| Restrictive Doppler | A-wave <50% of E-wave (almost always advanced cardiac disease, not aging alone) | [p. 1169](?chapter=76#p1169), [p. 1170](?chapter=76#p1170) |
 | Etiology & drug triggers | Hypertension/coronary disease >70%; ~30%–50% take ≥1 offending drug | [p. 1170](?chapter=76#p1170), [p. 1173](?chapter=76#p1173) |
 | Wild-type TTR amyloid | Diagnosed >60 y; 13% of hospitalized HFpEF (LV wall >12 mm) | [p. 1171](?chapter=76#p1171) |
 | BNP diagnostic cutoffs | >500 pg/mL likely; <100 pg/mL unlikely (nonobese) | [p. 1174](?chapter=76#p1174) |
 | LVEF phenotype cutoff | Working cutoff <45% vs ≥45% (range <40%–50%) | [p. 1175](?chapter=76#p1175) |
 | Multidisciplinary care | −42% HF readmissions, −20% mortality (33 trials) | [p. 1176](?chapter=76#p1176) |
-| Exercise prescription | ≥3×/wk, 2–5→20–30 min (+1–2 min/wk); max HR 208 − 0.7 × age; defer ≤2 wk post-infarction | [p. 1178](?chapter=76#p1178) |
+| Exercise prescription | ≥3×/wk, 2–5→20–30 min (+1–2 min/wk); max HR 208 − 0.7 × age (off HR-lowering drugs); defer ≤2 wk post-infarction | [p. 1178](?chapter=76#p1178) |
 | Beta blockers (HFrEF) | Carvedilol 3.125–6.25→25–50 mg 2×/d; metoprolol succinate 12.5–25→100–200, bisoprolol 1.25–2.5→10 mg/d; hold HR <50/min, systolic blood pressure (BP) <90–100 mm Hg, >1st° AV block | [p. 1179](?chapter=76#p1179) |
-| ACE inhibitors (HFrEF) | Captopril 6.25–12.5→50 mg 3×/d; enalapril 2.5–5→10–20 mg 2×/d; lisinopril 20–40, ramipril 10, fosinopril 40, trandolapril 4 mg/d, quinapril 40 mg 2×/d; stop creatinine +≥1 mg/dL, potassium >5.5 mEq/L (5%–10% cough) | [p. 1179](?chapter=76#p1179), [p. 1180](?chapter=76#p1180) |
-| ARBs (HFrEF) | Valsartan 20–40→160 mg 2×/d; candesartan 4–8→32, losartan 25–50→150 mg/d (−30% CV death/admission with candesartan); no ACE-inhibitor combo | [p. 1180](?chapter=76#p1180) |
+| ACE inhibitors (HFrEF) | Captopril 6.25–12.5→50 mg 3×/d; enalapril 2.5–5→10–20 mg 2×/d; lisinopril 20–40, ramipril 10, fosinopril 40, trandolapril 4 mg/d, quinapril 40 mg 2×/d; reduce/stop if persistent creatinine +≥1 mg/dL, potassium >5.5 mEq/L (5%–10% cough) | [p. 1179](?chapter=76#p1179), [p. 1180](?chapter=76#p1180) |
+| ARBs (HFrEF) | Valsartan 20–40→160 mg 2×/d; candesartan 4–8→32, losartan 25–50→150 mg/d (−30% CV death/admission with candesartan vs placebo in ACEi-intolerant); no ACE-inhibitor combo | [p. 1180](?chapter=76#p1180) |
 
 <p class="section-sources">Sources: <a href="?chapter=76#p1166">Hazzard pp. 1166–1191</a></p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-538cb2dab0c6ea72540a81e9,mcq-777d91eb7840ca302219d066,mcq-78efef2ee60d19f031350bbc,mcq-65f1b2348078e99a77093d23,mcq-d6f42ab8d1be3a2ddc5790b8,mcq-3b316d09c1a5d91bc326475c,mcq-551b3101ea16a79edb40dc20,mcq-61c1dacfc6182349c975f40d,mcq-edd8a3bd4e1d30138e1e61de,mcq-38f357fdf35289d175b07a3e,mcq-6109da3d3d42107aafeb13c6,mcq-cb7d90148e8999fdf9097145,mcq-1464838102c98ff3a34184c7,mcq-d034cd9715f2f2dd845cca98,mcq-0081f896ab2a7645732697e6,mcq-e21515dd83a262fc0568e173,mcq-df621afa3901e0520fadaaf0,mcq-ad8f9b04acffdb6278c04c33,mcq-84d3d5742962924755e8f0b3,mcq-df5594e108f43358e8380f42,mcq-81577a261d274597c2f04b65,mcq-eb45fa8e6fd33a1b05b2b1d4,mcq-b2813530d13478a3f7078dae">Asked 23x · 2026, 2025, 2024, 2023, 2022, 2021, 2020</a></p>

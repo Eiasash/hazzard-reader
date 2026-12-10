@@ -351,11 +351,11 @@ Schedule routine dental follow-up every 3 to 6 months, or annually for edentulou
 | ≥ 2×/day | Assisted long-term care mouth hygiene; remove dentures overnight | — |
 | 3–6 months | Routine dental visit interval (yearly if edentulous) | — |
 | 10 mg, 5×/day | Clotrimazole for mild oral candidiasis, 7–14 days (or miconazole 50 mg/day) | — |
-| 100–200 mg/day | Fluconazole for severe oral candidiasis (7–14 days) | — |
+| 100–200 mg/day | Fluconazole for moderate-to-severe oral candidiasis (7–14 days) | — |
 | 5 mg, 3–4×/day | Pilocarpine for xerostomia with residual glands (or cevimeline 30 mg 3×/day) | — |
-| 2 g, 30–60 min prior | Amoxicillin endocarditis prophylaxis for highest-risk lesions (never clindamycin) | — |
-| 500 mg / 100 mg / 2 g | Penicillin-allergic prophylaxis: azithromycin/clarithromycin, doxycycline, or cephalexin (no anaphylaxis) | — |
-| 17.1% mucosal | Bullous pemphigoid mucosal involvement (can also involve oral and ocular mucosa; often spared) | 2024, 2022 |
+| 2 g, 30–60 min prior | Amoxicillin endocarditis prophylaxis for highest-risk cardiac conditions (clindamycin no longer recommended) | — |
+| 500 mg / 100 mg / 2 g | Penicillin-allergic prophylaxis: azithromycin/clarithromycin, doxycycline, or cephalexin (no anaphylaxis, angioedema, or urticaria) | — |
+| 17.1% mucosal | Bullous pemphigoid mucosal involvement in one Israeli cohort (oral/laryngeal/genital; can also involve ocular mucosa; often spared) | 2024, 2022 |
 
 <p class="section-sources">Sources: <a href="?chapter=32#p453">Hazzard pp. 453–466</a></p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-2035d983cbbeddc401646b0e,mcq-b53c26359f2994f24955cccd">Asked 2x · 2024, 2022</a></p>

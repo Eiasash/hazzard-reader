@@ -409,14 +409,14 @@ Determine care level and setting, and implement a mobilization plan. Train famil
 | SPPB <10 / ≤8 | Disability risk (<10), low performance (≤8); MCID 0.5–1.0 | — |
 | TUG >15 s / >30 s | Elevated fall risk (>15 s); needs help (>30 s) | — |
 | 6MWT ≥300 m | Community ambulation (>450–500 m vigorous) | — |
-| 400-m walk ≥6 min | Low performance; +1 min raises disability risk 52% (HR 1.52) | — |
+| 400-m walk ≥6 min | Low performance; +1 min associated with 52% higher disability risk (HR 1.52) | — |
 | 1.0–1.3 m/s (360–480 m) | 2.7–3.5 METs (normal threshold to climbing stairs) | — |
-| Barthel 100 (<16/20) | Independent = 100 (MCID 9.8); <16/20 mandates inpatient rehab | — |
-| FIM 18–126 (<75) | Rehab disability (18 items); <75 mandates inpatient rehab | — |
+| Barthel 100 (<16/20) | Independent = 100 (MCID 9.8); <16/20 mandates inpatient rehab (post-stroke/neurologic) | — |
+| FIM 18–126 (<75) | Rehab disability (18 items); <75 mandates inpatient rehab (post-stroke/neurologic) | — |
 | FES >80 / FES-I 28–64 | High fear of falling (higher score = worse concern) | — |
 | ABC 0–100 / mGES 10–100 | Balance and gait confidence (higher score = better) | — |
-| 1%–5% / day | Muscle strength loss during enforced bed rest | — |
-| 2 / 5 business days | Post-discharge community assessment (2 d) and tailored plan (5 d) | — |
+| 1%–5% / day | Potential muscle strength loss during enforced bed rest | — |
+| 2 / 5 business days | Community assessment ≤2 d post-discharge; tailored plan ≤5 d from referral | — |
 
 <p class="section-sources">Sources: <a href="?chapter=50#p743">Hazzard pp. 743–756</a></p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-0e7c860e8f2e9076d408c9f1,mcq-e04066f84a3a95a8b9aab699,mcq-7025f4162f1dd6a89f317d36,mcq-04264ad2870fe33fb2ff62e0">Asked 4x · 2025, 2024, 2023</a></p>

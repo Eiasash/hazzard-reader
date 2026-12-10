@@ -447,11 +447,11 @@ Most insomnia drugs are relatively contraindicated in significant dementia becau
 | RBD episode onset | Usually ≥90 min after sleep onset | [p. 654](?chapter=44#p654) · 2024 |
 | Normal sleep cycle | Every 90 min (nonrapid eye movement [NREM] N1–N3, REM) | [p. 643](?chapter=44#p643) |
 | Poor sleep (multimorbidity) | >2/3 of multimorbid older adults | [p. 643](?chapter=44#p643) |
-| Sleep-disordered breathing (SDB) event | Airflow cessation ≥10 s | [p. 644](?chapter=44#p644) |
+| Sleep-disordered breathing (SDB) event | Complete or partial airflow cessation ≥10 s | [p. 644](?chapter=44#p644) |
 | SDB / OSA apnea-hypopnea index (AHI) | >15/h, or >5/h with symptoms or comorbidities (>30/h generally severe) | [p. 645](?chapter=44#p645) |
 | OSA age plateau | Risk rises until ~age 70, then plateaus (most studies) | [p. 646](?chapter=44#p646) |
-| Central sleep apnea (CSA) | 2–3× commoner at ages 65–90; upwards of 50% in stable heart failure (any SDB) | [p. 646](?chapter=44#p646) |
-| OSA exam predictors | Neck >43 cm (men), >41 cm (women); Friedman palate III–IV (weaker with age) | [p. 647](?chapter=44#p647) |
+| Central sleep apnea (CSA) | 2–3× more prevalent at ages 65–90 vs 39–64; estimated upwards of 50% in stable heart failure (any SDB) | [p. 646](?chapter=44#p646) |
+| OSA exam predictors | Neck >43 cm (men), >41 cm (women) (weaker with age); Friedman palate III–IV | [p. 647](?chapter=44#p647) |
 | Continuous positive airway pressure (CPAP) | Usually 5–20 cm H2O; estimated 50%–70% 1-year adherence | [p. 649](?chapter=44#p649) |
 | CPAP age and dementia | Cost-effective >65 y; tolerated >80 y and in mild-to-moderate dementia | [p. 649](?chapter=44#p649) |
 | Adaptive servo-ventilation (ASV) in heart failure CSA | Generally not recommended if ejection fraction <45% | [p. 649](?chapter=44#p649) |
@@ -468,8 +468,8 @@ Most insomnia drugs are relatively contraindicated in significant dementia becau
 | RBD synucleinopathy conversion | Up to 90% over 10–15 years | [p. 654](?chapter=44#p654) |
 | Irregular circadian sleep | Bouts generally <4 h across 24 h | [p. 657](?chapter=44#p657) |
 | Chronic insomnia duration | >3 months (<3 months short-term) | [p. 657](?chapter=44#p657) |
-| Insomnia prevalence | ~30%–48% >65 y (up to 10% young adults); >80% women >85 y; 1/3 severe at 4 y (one study) | [p. 658](?chapter=44#p658) |
-| Sleep diary | 1–2 weeks (insomnia or circadian evaluation) | [p. 658](?chapter=44#p658) |
+| Insomnia prevalence | ~30%–48% >65 y (up to 10% young adults); >80% women >85 y report sleeping difficulties; 1/3 severe at 4 y (one study) | [p. 658](?chapter=44#p658) |
+| Sleep diary | 1–2 weeks (insomnia or circadian evaluation) | [p. 657](?chapter=44#p657), [p. 658](?chapter=44#p658) |
 | Benzodiazepine sleep gain | Shortens onset ~10 min; adds 30–60 min total sleep | [p. 659](?chapter=44#p659) |
 | Temazepam (insomnia) | Start 7.5 mg, usual 7.5–30 mg (half-life 8.8 h) | [p. 660](?chapter=44#p660) |
 | Z-drugs (insomnia) | Zolpidem 5 mg (3 h older, 10 h cirrhosis); zaleplon 5–10 mg (1 h); eszopiclone 1–2 mg (6 h) | [p. 660](?chapter=44#p660) |

@@ -91,9 +91,9 @@ Apply in adults aged ≥65 across ambulatory, acute, and institutional care (exc
 - **Five table sections inside this list:** general potentially inappropriate drugs (top rows), drug–disease/syndrome interactions (`Heart failure` through `Falls/fractures`), drugs to use with caution (`Dabigatran` to `TMP-SMX + RASi`), high-risk drug–drug interactions (`Opioids + benzodiazepines` to `Warfarin`), and kidney-function limits (`Nitrofurantoin` to `Apixaban`).
 - **Key 2023 exam shifts:** avoid starting **warfarin** and avoid long-term **rivaroxaban** (prefer apixaban); **apixaban** was **removed** from the kidney-function avoidance table; avoid **primary-prevention aspirin**, **all sulfonylureas**, **scheduled PPIs >8 wk**, **≥3 CNS-active drugs**, and **baclofen** at eGFR <60.
 **Memory hook:** **B-WARP** catches the big 2023 Beers shifts — **B**aclofen (<60), **W**arfarin (do not start), **A**pixaban (off renal ban, beats rivaroxaban), **R**educed **P**PIs (>8 weeks) and **P**rimary-prevention aspirin.
-- Avoid starting warfarin or long-term rivaroxaban for nonvalvular atrial fibrillation or venous thromboembolism; prefer apixaban.
-- Avoid all sulfonylureas first- or second-line, scheduled proton-pump inhibitors beyond 8 weeks without clear indication, and 3 or more central nervous system-active drugs.
-- Avoid baclofen at estimated glomerular filtration rate (eGFR) <60 mL/min/1.73 m² and nitrofurantoin at creatinine clearance <30 mL/min.
+- Avoid starting warfarin or long-term rivaroxaban for nonvalvular atrial fibrillation or venous thromboembolism in favor of safer DOAC alternatives (e.g., apixaban).
+- Avoid all sulfonylureas first- or second-line (unless substantial barriers prevent safer agents), scheduled proton-pump inhibitors beyond 8 weeks without clear indication, and concurrent use of 3 or more central nervous system-active drugs.
+- Avoid baclofen at estimated glomerular filtration rate (eGFR) <60 mL/min and nitrofurantoin at creatinine clearance <30 mL/min.
 
 **Exam trap:** Do not stop well-controlled warfarin just because it is on the Beers list — the recommendation is to avoid *initiating* warfarin when a suitable direct oral anticoagulant exists. Low-dose vaginal estrogen and doxepin ≤6 mg/day remain acceptable exceptions.
 
@@ -138,11 +138,11 @@ The six consensus cognitive domains mirror DSM-5 with two refinements: **attenti
 - **Mixed pathology rule:** positive AD biomarkers (e.g., CSF p-tau or APOE ε4 homozygosity) do **not** erase coexisting vascular lesions — diagnose **mixed VCID + AD** and name the more salient cause.
 
 **Memory hook:** **2 Lacunes, 3 Months, 2-3 Fazekas** — VasCog-2 counts the vascular proof.
-- **2** non-brainstem lacunes (or ≥2 hemorrhages) satisfy imaging criterion B; a single non-strategic lacune does not.
-- **3 months** of persistent poststroke deficits define temporal linkage (retained from VasCog-1).
-- **Fazekas 2–3** defines extensive confluent WMHs; gait, urinary urgency, and major depression are **out** of the core criteria.
+- **≥2** non-brainstem lacunes (or ≥2 intracerebral hemorrhages) satisfy imaging criterion B; a single isolated non-strategic lacune does not (unless paired with extensive WMHs).
+- **>3 months** of persistent poststroke deficits define temporal linkage (guidance retained from VasCog-1).
+- **Fazekas 2–3** may correspond to extensive confluent WMHs; gait disturbance and urinary frequency are **out** of supportive diagnostic criteria, and major depression is **out** of exclusions.
 
-**Exam trap:** Major depression is **no longer** an exclusion criterion in VasCog-2-WSO, and urinary frequency or gait disturbance are **no longer** diagnostic criteria. Likewise, a single non-strategic lacune without IADL loss is neither VaD nor sufficient for criterion B, whereas multiple lacunes plus CSF tau positivity indicate **mixed vascular + AD dementia** rather than pure AD.
+**Exam trap:** Major depression is **no longer** an exclusion criterion in VasCog-2-WSO, and urinary frequency or gait disturbance are **no longer** diagnostic criteria. Likewise, a single isolated non-strategic lacune without IADL loss is neither VaD nor sufficient for criterion B, whereas multiple lacunes plus positive CSF AD biomarkers (e.g., p-tau/Aβ) indicate **mixed vascular + AD dementia** rather than pure AD.
 
 <p class="section-sources">Sources: Sachdev et al., VasCog-2-WSO Criteria Consortium (JAMA Neurol 2025;82(11):1103–1112, pp. 1103–1109, Boxes 1–3, Table)</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-5df16a1d0d61c7ad67f08df6,mcq-a27bfbe9359d6d1da40dbdc6">Asked 2x · 2026</a></p>
@@ -180,11 +180,11 @@ Why does this distinction matter on the ward? Labeling a healthy person with iso
 - **Probabilistic amyloid cascade:** penetrance falls from autosomal dominant mutations (~100%) to `APOE ε4` carriers (intermediate) to noncarriers (lowest) because copathologies (vascular, Lewy bodies, TDP-43) and resilience modify expression.
 - **No routine screening:** IWG recommends **against** routine diagnostic biomarker testing in cognitively normal adults (including subjective cognitive decline) outside research or dedicated nondiagnostic risk-counseling pathways.
 
-**Memory hook:** **D-A-N** defines IWG **Presymptomatic AD** — **D**own syndrome, **A**utosomal dominant (`APP`/`PSEN1`/`PSEN2`, or `APOE4/4 + SORL1`), and **N**eocortical tau PET+ (with amyloid PET+).
+**Memory hook:** **D-A-N** defines IWG **Presymptomatic AD** — **D**own syndrome, **A**utosomal dominant (`APP`/`PSEN1`/`PSEN2`) or `APOE4/4 + SORL1` loss of function, and **N**eocortical tau PET+ (with amyloid PET+).
 - Any other cognitively normal biomarker-positive person (isolated amyloid, positive CSF/plasma p-tau, or medial temporal tau only) is **asymptomatic at risk**, not AD.
-- **Clinical + Biological = IWG AD**; **Biomarker alone = At Risk**.
+- **Clinical + Biological = IWG AD**; **Most biomarker-only = At Risk** (except presymptomatic AD).
 
-**Exam trap:** A cognitively normal 72-year-old with positive CSF tau is **not** presymptomatic AD under IWG 2024 — fluid p-tau (`T1`) carries only modest progression risk (HR 1.08–1.31) and stays in **asymptomatic at risk**. Likewise, unstratified tau-PET positivity yields ~35% progression at 7 years; only **neocortical** tau-PET spread (with amyloid PET+) or deterministic genetics qualifies as presymptomatic AD.
+**Exam trap:** A cognitively normal 72-year-old with positive CSF p-tau is **not** presymptomatic AD under IWG 2024 — even combined amyloid + fluid p-tau (`T1`) carries only modest progression risk (HR 1.08–1.31) and stays in **asymptomatic at risk**. Likewise, combined amyloid + unstratified tau-PET positivity yields 35% progression at 7 years; only **neocortical** tau-PET spread (with amyloid PET+) or near-deterministic genetics qualifies as presymptomatic AD.
 
 <p class="section-sources">Sources: Dubois et al., International Working Group (JAMA Neurol, Nov 1, 2024; doi:10.1001/jamaneurol.2024.3770, pp. E1–E5, Box, Table)</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-892f3ac99385c931f627310d">Asked 1x · 2026</a></p>
@@ -239,9 +239,9 @@ Three structural changes drive every exam question from this paper. First, **T**
 
 **Memory hook:** **Core 1 = Come in (Diagnose), Core 2 = Count severity (Stage A–D); 0-Gene, 1-Silent, 2-Subtle, 3-MCI, 4-IADL, 5-BADL, 6-Complete.**
 - **Core 1** = Amyloid PET, CSF ratios, and plasma **`p-tau217`** (≥90% accuracy). **Core 2** = **Tau PET** and late fluid tau (`MTBR-tau243`).
-- **`APOE ε4`** is a **risk allele** (and ARIA risk predictor for anti-amyloid therapy), **never** a diagnostic biomarker or Stage 0.
+- **`APOE ε4`** is a **risk allele** (and ARIA risk predictor for anti-amyloid therapy), **not** a diagnostic biomarker or Stage 0.
 
-**Exam trap:** Three classic traps appear on exams: (1) **Tau PET** is **Core 2**, NOT Core 1, while **NfL** and **MRI atrophy** are **N** (non-specific), NOT Core; (2) **`APOE ε4`** does NOT place someone in Stage 0 (only deterministic ADAD or Down syndrome does); and (3) a patient with 1–3 years of memory complaints who still drives, manages medications, and volunteers with intact daily function fits **Stage 2 transitional decline** (not Stage 1, which has no symptoms, and not Stage 4, which requires IADL impairment).
+**Exam trap:** Three classic traps appear on exams: (1) **Tau PET** is **Core 2**, NOT Core 1, while **NfL** and **MRI atrophy** are **N** (non-specific), NOT Core; (2) **`APOE ε4`** does NOT place someone in Stage 0 (only asymptomatic, biomarker-negative deterministic ADAD or Down syndrome does); and (3) a Core 1-positive patient with 1–3 years of memory complaints (persistent ≥6 months) and normal objective cognitive tests who still drives, manages medications, and volunteers with intact daily function fits **Stage 2 transitional decline** (not Stage 1, which has no symptoms, and not Stage 4, which requires IADL impairment).
 
 <p class="section-sources">Sources: Jack et al., Alzheimer's Association Workgroup (Alzheimers Dement 2024;20:5143–5169, pp. 5144–5161, Boxes 1–4, Tables 1–7)</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-50913261c9d08f2875dc46ce,mcq-a1dae018a6c6f55cc5b317e8">Asked 2x · 2026</a></p>
@@ -288,7 +288,7 @@ The central clinical lesson is calibrated realism across all three pillars. **Pr
 - **BPSD deprescribing rule:** if severe BPSD persists on psychotropics, do a medication cleanup first (taper ineffective BPSD drugs, keep CIs/memantine) and avoid valproic acid and reflex quetiapine.
 
 **Memory hook:** **40% Known, 0% Proven Alone; Clean Up BPSD Before You Add.**
-- **39.7% (~40%)** attributable to 12 modifiable risk factors (top two: **hearing loss 8.2%**, **less education 7.1%**), **no single RR >1.9**, **no conclusive single-factor RCT**.
+- An **estimated 39.7% (~40%)** of dementia risk is attributable to 12 modifiable risk factors (top two: **hearing loss 8.2%**, **less education 7.1%**), **no single RR >1.9**, **no conclusive single-factor RCT**.
 - **CIs + memantine** stay on during a BPSD medication cleanup; **valproate** and **antidepressants for dementia depression** fail Cochrane reviews.
 
 **Exam trap:** Do not pick "SPRINT MIND significantly prevented dementia," "MIND diet RCT prevented dementia at 3 years," or "hearing aids unequivocally prevented 3-year cognitive decline" — all three failed their primary dementia/overall-cohort RCT endpoints. Also remember **CIs and memantine are NOT recommended in frontotemporal dementia (FTD)**, and **valproic acid** is recommended *against* for BPSD despite frequent long-term care prescribing.
@@ -349,10 +349,10 @@ Clinically, mild hearing loss is often blamed by the patient on others "mumbling
 | --- | --- | --- |
 | **Beers 2023 cutoffs** | Adults **≥65** (not hospice); PPI >**8 wk**; digoxin >**0.125 mg/day**; doxepin >**6 mg/day**; **≥3** CNS drugs; baclofen eGFR **<60**; nitrofurantoin CrCl **<30**; apixaban **removed** from renal ban | Beers 2023, Tables 2–8 · 2026, 2025, 2024, 2022, 2020 |
 | **VasCog-2-WSO thresholds** | VaD **15%–20%** of dementia (CeVD up to **75%**); vaMCI **1–2 SD** (3rd–16th pct), VaD **≥2 SD** (<3rd pct); poststroke **>3 mo**; **≥2** non-brainstem lacunes; **Fazekas 2–3** WMHs; ≥**75%** Delphi consensus | JAMA Neurol 2025, pp. 1103–1108 · 2026 |
-| **IWG 2024 progression risk** | Amyloid+ 65-yr man lifetime AD risk **21.9%** (1.7×); isolated amyloid → MCI **17%** at **6 yr**; fluid p-tau HR **1.08–1.31**; unstratified tau PET **35%** at **7 yr** | JAMA Neurol 2024, p. E3 · 2026 |
-| **AA 2024 diagnostic & staging thresholds** | Core 1 accuracy **≥90%** (plasma **p-tau217**); Stage 2 decline **1–3 yr**, persistent **≥6 mo**, fully independent; PET progression HR **1.5** (A), **5.6** (B), **39.9** (C/D); DS lifetime dementia **95%** | Alzheimers Dement 2024, pp. 5148–5157 · 2026 |
-| **Reuben 2024 prevention & therapy** | 12 risk factors = **39.7%** (~40%, top: hearing **8.2%**, education **7.1%**; no RR >**1.9**); SPRINT MIND **17%** dementia reduction (NS); anti-amyloid slows **27%–40%** (~**5 mo**), **70%** ARIA asymptomatic, exclude ≥**1** macro- or **>4** microhemorrhages | JAMA Intern Med 2024, pp. E2–E6 · 2026 |
-| **NEJM 2024 hearing loss** | **>2/3** of adults ≥60 affected; **8%** dementia risk; SSNHL urgent ENT **≤3 days** (1/10,000/yr); WHO PTA4 (500–4000 Hz): normal **<20**, mild **20–<35**, mod **35–<50**, mod-sev **50–<65**, sev **65–<80**, prof **80–<95**, complete **≥95 dB**; OTC **≤60 dB** (90%–95%); cochlear implant **≥60 dB** (~**2 h** surgery, **6–12 mo** adapt); ACHIEVE high-risk **−48%** 3-yr decline (overall null) | N Engl J Med 2024, pp. 1505–1511 · 2026 |
+| **IWG 2024 progression risk** | Amyloid+ 65-yr man est. lifetime AD dementia risk **21.9%** (1.7×); isolated amyloid → MCI **17%** at **6 yr** (research cohorts); combined A+ & fluid p-tau HR **1.08–1.31**; A+ & unstratified tau PET **35%** at **7 yr** | JAMA Neurol 2024, p. 1306 · 2026 |
+| **AA 2024 diagnostic & staging thresholds** | Core 1 accuracy **≥90%** (plasma **p-tau217**); Stage 2 decline **1–3 yr**, persistent **≥6 mo**, normal objective tests & fully independent; PET progression HR **1.5** (A), **5.6** (B), **39.9** (C/D); DS lifetime dementia est. **95%** (1 study) | Alzheimers Dement 2024, pp. 5148–5157 · 2026 |
+| **Reuben 2024 prevention & therapy** | 12 risk factors = est. **39.7%** (~40%, top: hearing **8.2%**, education **7.1%**; no RR >**1.9**); SPRINT MIND **17%** probable dementia reduction (NS); lecanemab/donanemab (early AD) slow **27%–40%** (est. ~**5 mo**), ~**70%** ARIA asymptomatic, exclude ≥**1** macro- or **>4** microhemorrhages | JAMA Intern Med 2024, pp. E2–E6 · 2026 |
+| **NEJM 2024 hearing loss** | **>2/3** of adults ≥60 affected; **8%** dementia risk; SSNHL urgent ENT ideally **≤3 days** (1/10,000/yr); WHO PTA4 better ear (500–4000 Hz): normal **<20**, mild **20–<35**, mod **35–<50**, mod-sev **50–<65**, sev **65–<80**, prof **80–<95**, complete **≥95 dB**; OTC **≤60 dB** (90%–95%); cochlear implant **≥60 dB** in ≥1 ear (~**2 h** surgery, **6–12 mo** adapt); ACHIEVE high-risk **−48%** 3-yr decline (overall null) | N Engl J Med 2024, pp. 1505–1511 · 2026 |
 
 ## Test yourself
 

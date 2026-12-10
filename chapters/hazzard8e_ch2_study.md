@@ -291,12 +291,8 @@ Racial and ethnic comparisons reflect lifelong exposures, migration histories, a
 | 30% (30.2%) | Older adults (65+) registered in municipal social services | 2020 |
 | 26% → 34% (by 2035) | Share of 65+ cohort aged 80+ (internal aging) | 2020 |
 | 12% couple / 5% single | 65+ living with children (48.9% couple only, 23.1% alone) | 2020 |
-| <0.6 m/s (or <400 m walk) | Objective dismobility cutoff; SPPB uses 4 m walk | — |
-| ≥3 (~67%) / ≥5 (40%) | Polypharmacy medication burden at 65+; prompts deprescribing review | — |
-| 64% (65+) vs 33% (45–64) | Multimorbidity prevalence without assigning an index disease | — |
-| ~20% reduction (2.6 yr) | Major mobility disability cut by structured exercise (LIFE trial) | — |
-| >30% M / >25% W (80+) | CHD prevalence; sensory loss doubles after age 80 | — |
-| 18 yr M / 21 yr W | Remaining life expectancy at 65 (5.9 M / 7 W at 85) | — |
+| <0.6 m/s (or unable to walk 400 m) | Proposed dismobility cutoff (some experts); SPPB uses 4 m walk | — |
+| ~20% reduction (2.6 yr) | Major mobility disability risk cut by structured exercise in at-risk older adults (LIFE trial) | — |
 | 21.8% (rising) | Older-adult (65+) employment rose (21.8% in 2025) as income-supplement receipt fell | 2021 |
 
 <p class="section-sources">Sources: <a href="?chapter=2#p23">Hazzard pp. 23–44</a>; <a href="https://brookdale.jdc.org.il/wp-content/uploads/2025/02/shnaton-2024-internet.pdf">Brookdale 2024</a>; <a href="https://www.cbs.gov.il/he/mediarelease/DocLib/2026/344/11_26_344b.pdf">CBS 2026</a></p>

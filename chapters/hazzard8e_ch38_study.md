@@ -289,14 +289,14 @@ Physical activity, a low-meat, vegetable-rich diet, and managing obesity and dia
 | 5 mg/day | Finasteride daily dose (inhibits type II 5α-reductase) | 2022 |
 | 0.5 mg/day | Dutasteride daily dose (inhibits types I and II 5α-reductase) | 2022 |
 | ≤ 30% | Maximum prostate shrinkage from 5-ARIs | 2022 |
-| 6–10 months | Time to full 5-ARI symptom relief (shrinks over 6 months) | 2022 |
-| 8% excess | Sexual dysfunction rate above placebo with 5-ARIs | 2022 |
+| 6–10 months | LUTS improvement with 5-ARIs may take 6–10 months (shrinks over 6 months) | 2022 |
+| 8% excess | Sexual dysfunction rate above placebo with finasteride (absolute difference) | 2022 |
 | > 250–300 mL | PVR threshold for prompt referral (urinary retention) | — |
 | > 12 mL/s | Normal peak flow (voided ≥ 150 mL); excludes obstruction | — |
 | 0–7 / 8–19 / 20–35 | IPSS/AUASI mild, moderate, and severe LUTS scores | — |
 | AUASI ≥ 8 | Moderate-to-severe LUTS; consider surgery if medical therapy fails | — |
 | > 33% (> 65 y) | Overnight share of 24-h urine defining nocturnal polyuria | — |
-| 2–4 weeks | α1-blocker onset; no shrinkage, retention prevention, or nocturia benefit | — |
+| 2–4 weeks | α1-blocker onset; do not shrink prostate or prevent retention, not very effective for nocturia | — |
 | 0.4–0.8 mg / 8 mg / 10 mg | Daily doses: tamsulosin / silodosin / alfuzosin (IFIS, orthostasis risk) | — |
 | 40%–60% (≥ 6 months) | 5-ARI PSA reduction; rebaseline PSA after ≥ 6 months | — |
 | 5 mg/day | Tadalafil daily dose (avoid nitrates; hypotension with α-blockers) | — |

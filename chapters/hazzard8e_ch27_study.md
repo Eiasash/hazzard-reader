@@ -457,18 +457,18 @@ Chronologic age never defines operative risk alone. Disease burden, baseline fun
 | Direct oral anticoagulant (DOAC) | Stop **1–4 days** preoperatively by bleeding, thrombosis, and renal risk (no heparin bridging) | [p. 380](?chapter=27#p380) · 2024 |
 | DVT or PE surgery timing | Wait **≥3 months** after deep vein thrombosis (DVT) or pulmonary embolism (PE), or bridge urgent warfarin with low-molecular-weight heparin (LMWH) at international normalized ratio (INR) <2.0 (stop 24 h, consider restart 24–48 h) | [p. 380](?chapter=27#p380) · 2024 |
 | Left ventricular ejection fraction (LVEF) | **<40%** raises death risk, while preserved-LVEF heart failure (2/3 of cases) also raises MACE | [p. 375](?chapter=27#p375) · 2023 |
-| Clopidogrel hold | Stop **5–7 days** (or continue monotherapy), never substitute enoxaparin, keep aspirin unless catastrophic bleeding | [p. 382](?chapter=27#p382) · 2022 |
-| Stress-testing cutoff | **<4 metabolic equivalents (METs)** or unknown + elevated risk: pharmacologic imaging only if altering care (<1% MACE or ≥4 METs proceeds) | [p. 382](?chapter=27#p382) · 2022 |
+| Clopidogrel hold | After coronary stenting: stop **5–7 days** if interrupted (or continue in selected patients), do not substitute enoxaparin, keep aspirin unless catastrophic bleeding | [p. 382](?chapter=27#p382) · 2022 |
+| Stress-testing cutoff | **<4 metabolic equivalents (METs)** or unknown + elevated risk: pharmacologic imaging only if altering care (<1% MACE or ≥4 METs proceeds) | [pp. 381](?chapter=27#p381)–[382](?chapter=27#p382) · 2022 |
 | Revised Cardiac Risk Index (RCRI) | Creatinine **>2.0 mg/dL** (≈ 177 µmol/L, calculated) = 1 of 6 points, prediabetes and isolated right bundle-branch block = 0 | [p. 382](?chapter=27#p382) · 2021 |
-| Padua venous thromboembolism (VTE) score | **≥4** = high risk (32-fold VTE): cancer, prior VTE, immobility ≥3 d, thrombophilia (**3**), trauma or surgery ≤1 mo (**2**), age ≥70, cardiorespiratory failure, myocardial infarction or stroke, infection or rheumatologic, body mass index ≥30 (printed >30), hormones (**1**) | [p. 1522](?chapter=96#p1522) · 2021 |
+| Padua venous thromboembolism (VTE) score | **≥4** = high risk (32-fold VTE) in hospitalized medical patients: cancer, prior VTE, immobility ≥3 d, thrombophilia (**3**), trauma or surgery ≤1 mo (**2**), age ≥70, cardiorespiratory failure, myocardial infarction or stroke, infection or rheumatologic, body mass index ≥30 (printed >30), hormones (**1**) | [p. 1522](?chapter=96#p1522) · 2021 |
 | Cardiac deaths | Estimated **25%–30%** of perioperative deaths | [p. 375](?chapter=27#p375) · 2020 |
 | Adverse-event timing | Half occur within **3 weeks** of surgery | [p. 376](?chapter=27#p376) · 2020 |
-| Age >80 y mortality | **26%** 30-day noncardiac mortality with complication vs 4% without | [p. 372](?chapter=27#p372) |
-| Fried frailty | **≥3 of 5** criteria (1–2 prefrail), weight loss >4.5 kg/yr (≈ 4.5 kg, calculated) | [p. 372](?chapter=27#p372), [pp. 619](?chapter=42#p619)–[620](?chapter=42#p620) |
+| Age >80 y mortality | **26%** 30-day all-cause mortality after major noncardiac surgery with any complication vs 4% without | [p. 372](?chapter=27#p372) |
+| Fried frailty | **≥3 of 5** criteria (1–2 prefrail), unintentional weight loss >10 lb/yr (≈ 4.5 kg, calculated) | [p. 372](?chapter=27#p372), [pp. 619](?chapter=42#p619)–[620](?chapter=42#p620) |
 | Frailty scales | Edmonton max **17**, Clinical Frailty Scale 9-pt, Risk Analysis 14-item (1 yr), Frailty Index ≥30 items | [p. 373](?chapter=27#p373) |
-| Malnutrition & weight loss | **>10%** (6 mo) or >5% (1 mo) prompts Mini Nutritional Assessment (~1/3 community, 86% inpatient) | [p. 373](?chapter=27#p373) |
-| Functional dependency | **1 basic activity of daily living (ADL)** raises death odds 75%, 4-item Short Simple Screening Test | [pp. 373](?chapter=27#p373)–[374](?chapter=27#p374) |
-| Preoperative fall | **≥1 fall** in 6 mo (colorectal or cardiac) raises complications, 30-day readmission, facility discharge | [p. 374](?chapter=27#p374) |
+| Malnutrition & weight loss | **>10%** (6 mo) or >5% (1 mo) prompts Mini Nutritional Assessment (~1/3 community, 86% inpatient malnourished or at risk) | [p. 373](?chapter=27#p373) |
+| Functional dependency | **1 basic activity of daily living (ADL)** associated with 75% greater postoperative death odds, 4-item Short Simple Screening Test | [pp. 373](?chapter=27#p373)–[374](?chapter=27#p374) |
+| Preoperative fall | **≥1 fall** in 6 mo (elective colorectal or cardiac) associated with ≥1 complication, higher 30-day readmission, facility discharge | [p. 374](?chapter=27#p374) |
 | Mini-Cog dementia | Predicts complications, longer stay, facility discharge, mortality **up to 4.5 yr** | [p. 374](?chapter=27#p374) |
 | Stroke age risk | Age **>65 years** independently predicts perioperative stroke | [p. 375](?chapter=27#p375) |
 | Pulmonary risk | Estimated **14%** major complications, 15%–20% pneumonia mortality | [p. 375](?chapter=27#p375) |

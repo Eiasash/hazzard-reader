@@ -367,11 +367,11 @@ The 2012 AGS Beers Criteria list both megestrol acetate and cyproheptadine to av
 | BMI < 19 kg/m² | Underweight cutoff linked to higher mortality in old age | 2021 |
 | Albumin ~20 d; prealbumin 2–3 d | Half-lives; both drop with inflammation alone | — |
 | > 20% weight loss; albumin < 21 g/L | Severe malnutrition (transferrin < 1 g/L, lymphocytes < 800/µL) | — |
-| 5–7 days poor intake | Start nutritional support (or if > 10% weight loss) | — |
+| 5–7 days severely limited intake | One approach to start hospital nutritional support (or > 10% preillness weight loss) | — |
 | 25–30 kcal/kg/day | Daily maintenance energy target | — |
 | 0.8–1.5 g/kg/day protein | Baseline 0.8; older adults ≥ 1.0; acute illness ≥ 1.5 | — |
 | 1.5–2.0 kcal/mL | Oral nutritional supplements given between meals | — |
-| ≥ 75 yr | Hospitalized malnourished age group with supplement mortality benefit | — |
+| ≥ 75 yr | Hospitalized malnourished age group where supplements may reduce mortality | — |
 | 600–800 IU/day vitamin D | 600 IU (≤ 70 yr); 800 IU (> 70 yr) | — |
 | 1000–1200 mg/day calcium | Daily target; upper limit 2000 mg/day (> 50 yr) | — |
 | Vitamin B12 < 200 pg/mL | Exclude B12 deficiency before giving folate alone | — |

@@ -399,21 +399,21 @@ Most tumors are infiltrating ductal carcinomas, and 70% to 80% express ER. Stage
 | >75 yr | No trial mortality benefit from routine screening mammography | 2020 |
 | 50–74 yr | Biennial screening mammography age range (Israel Ministry of Health) | — |
 | >10 yr | Life expectancy needed to consider screening at ≥75 yr | — |
-| 15% | Palpable cancers mammogram-negative; biopsy every new postmenopausal mass | — |
-| <2.5 cm; >1 cm | DCIS excision alone when margins exceed 1 cm | — |
+| Up to 15% | Palpable cancers mammogram-negative; biopsy every new postmenopausal mass | — |
+| <2.5 cm; >1 cm | DCIS excision alone may be appropriate when margins >1 cm | — |
 | <1% | Axillary node positivity in DCIS; staging usually omitted | — |
 | >5 cm; ≥2 quadrants | Breast-conserving surgery contraindicated (relative to breast size) | — |
-| 1–2 vs ≥3 nodes | Sentinel nodes: omit dissection if 1–2; dissect if ≥3 | — |
-| ≥70 yr; ≤2 cm | Omit axillary staging if cN0, ER+, 5 yr endocrine therapy | — |
+| 1–2 vs ≥3 nodes | Positive sentinel nodes: can omit dissection if 1–2; dissect if ≥3 | — |
+| ≥70 yr; ≤2 cm | May omit axillary staging if cN0, ER+, ≥5 yr endocrine therapy | — |
 | ≥65–70 yr; ≤3 cm | May omit post-lumpectomy radiation if N0, ER+, on endocrine | — |
 | >5 cm or ≥4 nodes | Standard post-mastectomy radiation indication (cuts local recurrence 70%) | — |
 | >70 yr | Screen with G8 or VES-13 before geriatric assessment | — |
 | 0–5 / 6–11 / ≥12 | CARG-BC chemo toxicity risk (low / intermediate / high; ≥65 yr) | — |
-| 18–24 mo | Disease control with primary endocrine therapy (40%–70% response) | — |
+| 18–24 mo | Usual disease control with primary endocrine therapy (40%–70% shrinkage) | — |
 | CrCl <30 mL/min | Denosumab hypocalcemia risk; monitor serum calcium | — |
 | Every 1–2 yr | Follow-up mammography if life expectancy ≥5–10 yr | — |
-| 5–10 yr; yearly | Tamoxifen duration (including men); annual gynecologic exam | — |
-| Cyclophosphamide | Acrolein causes cystitis and myelosuppression; maintain vigorous hydration and consider mesna | 2025 |
+| 5–10 yr; yearly | Tamoxifen duration (including men); annual gynecologic exam if intact uterus | — |
+| Cyclophosphamide | Causes myelosuppression and acrolein-induced cystitis; maintain vigorous hydration and consider mesna | 2025 |
 
 <p class="section-sources">Sources: <a href="?chapter=89#p1395">Hazzard pp. 1395–1406</a></p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-550fdfd2885a7718c788d9b9,mcq-6b33c388396f05e09b68141c,mcq-e761fdbaf9a3e692c91a5d37,mcq-754300e4e14e133ec8506c3d">Asked 4x · 2026, 2025, 2024, 2020</a></p>

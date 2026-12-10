@@ -270,7 +270,7 @@ Geriatricians must build **geroscience fluency** today to counsel patients accur
 | 2 prerequisites | Biomarker mediation step: accepted clinical outcome plus proven effective intervention | — |
 | 2 models | Geroscience trial designs: healthspan (chronic decline) vs. resilience (acute stress) | — |
 | 25% (11.7%–11.9%) | CALERIE 2-year calorie restriction: prescribed target vs. actual human achieved | — |
-| 21.9–28.0 kg/m² | CALERIE baseline BMI eligibility in adults aged 21–51 years | — |
+| 21.9–28.0 kg/m² | CALERIE observed baseline BMI range in adults aged 21–51 years (eligibility 22.0–27.9 kg/m²) | — |
 | 65–79 years; 6 yr | Planned TAME metformin trial: nondiabetic age range and follow-up | — |
 | 10 mg/day | RTB101 phase 3 trial dose; negative (26% vs. 25% illness) | — |
 | 0 drugs | Approved anti-aging drugs; counsel patients against unproven commercial regimens | — |

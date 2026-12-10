@@ -316,10 +316,10 @@ During surgery, protect cardiac rhythm devices with strict precautions. Follow t
 | Within 20% | Target intraoperative BP range relative to baseline | — |
 | MAP ≥65 mm Hg | Intraoperative floor; aim higher in chronic hypertension | — |
 | SBP ≥100 mm Hg | Minimum intraoperative systolic blood pressure floor | — |
-| ≥10 minutes | Hypotension below BP floors increases cardiac risk | — |
+| ≥10 minutes | Hypotension below BP floors is associated with adverse cardiac events | — |
 | 50% dose cut | Recommended opioid reduction at age ≥80 years | — |
 | 100× morphine | Relative potency of fentanyl for opioid conversion | — |
-| >4 mg | Dexamethasone dose threshold raising delirium or toxicity risk | — |
+| >4 mg | Dexamethasone dose to especially avoid (steroids are associated with delirium risk) | — |
 | TOF ratio ≥0.9 | Adductor pollicis threshold required before extubation | — |
 | 30%–70% renal | Pancuronium excretion; avoid in renal disease (use cisatracurium) | — |
 | ≥36 h / ≥72 h | Neuraxial apixaban hold: prophylaxis vs AF or high dose | — |
@@ -329,12 +329,12 @@ During surgery, protect cardiac rhythm devices with strict precautions. Follow t
 | ≤30 days | Diagnostic window for delayed neurocognitive recovery | — |
 | >30 days–12 months | Diagnostic window for postoperative neurocognitive disorder | — |
 | 4 mg IV q6h | Ondansetron dosing for postoperative nausea and vomiting | — |
-| 0.5–1 mg IV q6h | Haloperidol dosing; use continuous ECG monitoring | — |
+| 0.5–1 mg q6h | Haloperidol PONV dosing (route unspecified; monitor ECG continuously if given IV) | — |
 | 5 mg IV once | Single-dose metoclopramide for postoperative nausea and vomiting | — |
 | GFR <60 mL/min | Renal threshold requiring gabapentin dose reduction | — |
 | Age >75 years | Age threshold for heightened NSAID bleeding risk | — |
 | ACT 250 seconds | Target activated clotting time in left atrium | — |
-| 90% in LAA | Proportion of atrial fibrillation thrombi in left atrial appendage | — |
+| 90% in LAA | Proportion of left atrial thrombi in AF located in the left atrial appendage | — |
 
 <p class="section-sources">Sources: <a href="?chapter=28#p383">Hazzard pp. 383–396</a></p>
 

@@ -51,7 +51,7 @@ Aging, chronic disease, and drugs disrupt sensorimotor and balance pathways keep
 
 - **★★★ Strong:** prior falls, age, ADL limits, stroke/Parkinson/dementia, depression/fear of falling, psychoactive drugs or ≥4 meds, impaired gait/stepping/strength/reaction time, and poor visual contrast or peripheral sensation.
 - **★★ Moderate vs ★ Weak:** moderate factors include female sex, living alone, incontinence, arthritis, dizziness, acute antihypertensive changes, and acuity loss; weak factors include orthostatic hypotension, home hazards, and poor footwear.
-- **Exam trap (— Little or none):** alcohol and NSAIDs show little direct prospective cohort evidence for falls (due to underreporting/bias), though heavy alcohol still doubles post-fall TBI risk.
+- **Exam trap (— Little or none):** alcohol (which may reflect underreporting/selection bias) and NSAIDs (no increased risk in adjusted analysis) show little or no prospective cohort evidence for falls, though prior alcohol use doubles TBI prevalence in ED fall presentations.
 
 ### Demographics, lifestyle, and medical conditions
 
@@ -287,10 +287,10 @@ Community exercise (64 RCTs) | 23% | p. 638
 | --- | --- | --- |
 | Timed Up and Go (TUG) | Rise, walk 3 m (usual aid), turn, return, sit (time and gait quality); limited community prediction, no cut-point (25 studies) | [p. 637](?chapter=43#p637) · 2026, 2023 |
 | Expedited cataract surgery | First eye: 34% fewer falls; second eye: 32% (nonsignificant); keep operated-eye lens change <0.75 diopter in either direction | [p. 639](?chapter=43#p639) · 2025, 2021 |
-| Single-lens glasses & vision updates | Single-lens distance glasses + counseling (regular outdoor multifocal users): 40% fewer falls; general vision updates: nonsignificant or ~50% rise in one trial | [p. 639](?chapter=43#p639) · 2025 |
+| Single-lens glasses & vision updates | Single-lens distance glasses + counseling (regular outdoor multifocal users): 40% fewer falls in subgroup regularly active outdoors; general vision updates: nonsignificant or ~50% rise in one trial | [p. 639](?chapter=43#p639) · 2025 |
 | Psychoactive medications | Benzodiazepines, antidepressants, antipsychotics: 2–3× falls, 2× hip fracture | [p. 634](?chapter=43#p634) · 2025, 2024, 2020 |
 | Occupational therapy (OT) home safety | Intensive OT home visits: 21% fewer falls overall, 39% fewer in high-risk groups | [p. 640](?chapter=43#p640) · 2024, 2022 |
-| Alternate Step Test | 8 rapid steps onto 18-cm step: >10 s impaired (≥10 s in source study; 55%–69% sensitivity/specificity; 17 s predicted falls) | [p. 637](?chapter=43#p637) · 2024 |
+| Alternate Step Test | 8 rapid steps onto 18-cm step: >10 s impaired (≥10 s in source study; 55%–69% sensitivity/specificity) | [p. 637](?chapter=43#p637) · 2024 |
 | Multiple medications (≥4 drugs) | Strong cohort evidence (★★★) for falls | [p. 635](?chapter=43#p635) · 2024 |
 | Community exercise | 23% fewer falls across 64 randomized controlled trials (RCTs); greater effect with high balance challenge and ≥3 hours/week (works at ≥75 years) | [p. 638](?chapter=43#p638) · 2023 |
 | Community fall incidence | 32%–40% at age ≥65 years (no stated time frame); 40%–50% beyond age 75 | [p. 633](?chapter=43#p633) |
@@ -298,7 +298,7 @@ Community exercise (64 RCTs) | 23% | p. 638
 | Fall injuries & admissions | 10%–15% major injury, 37%–56% minor injury; 14% of emergency admissions and 4% of all admissions (age ≥65 years) | [p. 633](?chapter=43#p633) |
 | Alcohol & traumatic brain injury | 2× traumatic brain injury prevalence in emergency department (ED) falls with prior alcohol use (despite little cohort fall evidence) | [p. 634](?chapter=43#p634) |
 | Antihypertensive dose-change window | Fall risk rises significantly within 24 hours of start or dose change (some angiotensin-system blockers may protect) | [p. 636](?chapter=43#p636) |
-| Extrinsic & away-from-home risk | Extrinsic factors: 35%–45% of injurious falls; 25%–50% of falls occur away from home | [p. 636](?chapter=43#p636) |
+| Extrinsic & away-from-home risk | Extrinsic factors: estimated 35%–45% of injurious falls; ~25%–50% of falls occur away from home | [p. 636](?chapter=43#p636) |
 | Stair falls | 2× increase in injury risk | [p. 637](?chapter=43#p637) |
 | Community annual screen | Ask all older adults about falls in past 12 months plus balance and mobility status | [p. 637](?chapter=43#p637) |
 | Sit to Stand Test | 5 rapid chair rises: >12 s impaired (≥12 s in source study; 55%–69% sensitivity/specificity) | [p. 637](?chapter=43#p637) |
@@ -306,7 +306,7 @@ Community exercise (64 RCTs) | 23% | p. 638
 | Hospital inpatient assessment | National Institute for Health and Care Excellence (NICE) assesses all inpatients ≥65 years, or 50–64 with risk factors (e.g. recent stroke) | [p. 637](?chapter=43#p637) |
 | Care Home Falls Risk Screen (CaHFRiS) | Mini-Mental State Examination (MMSE) <17 plus impulsivity, poor balance, walking frame, prior-year fall, or antidepressant/hypnotic/anxiolytic: 6-month risk 0% (0 items) to 100% (≥6 items) | [p. 637](?chapter=43#p637) |
 | Rapid stepping training | 52% fewer falls (meta-analysis of 7 RCTs) | [p. 638](?chapter=43#p638) |
-| Subacute & post-discharge exercise | Subacute hospital balance/mobility programs prevent falls (3 RCTs); unsupervised post-discharge home program increased falls by 43% in one trial; single exercise ineffective in long-term stroke | [p. 639](?chapter=43#p639) |
+| Subacute & post-discharge exercise | Subacute hospital balance/mobility programs can prevent falls (3 RCTs); a post-discharge home-based program increased falls by 43% in one trial; single exercise did not reduce falls in long-term stroke | [p. 639](?chapter=43#p639) |
 
 <p class="section-sources">Sources: <a href="?chapter=43#p633">Hazzard pp. 633–641</a> (<a href="?chapter=43#book-table-43-1">Tables 43-1</a>–<a href="?chapter=43#book-table-43-3">43-3</a>); <a href="?chapter=45#p669">Ch. 45, pp. 669–670</a>, <a href="?chapter=45#p675">p. 675</a>; <a href="?chapter=74#p1147">Ch. 74, p. 1147</a>.</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-2fdd846e83242323d98210d5,mcq-3929e741ee0d01c333a58865,mcq-ebb48fc2c1941aee8ce92d21,mcq-a95e9c5ca09aca36f108c948,mcq-ff953c4f5cde2966a8ac98cc,mcq-172d42c25d100b9c49976bb4,mcq-041747d2188be93271d452d3,mcq-e71329f82512960352dd33a0,mcq-1075f6c0fed2b86a8c672639,mcq-ea5d2390c7896a41cfa7e3a6,mcq-c24f583e2f83fe771a93990b,mcq-8bb3225a8c4eb0919527c5c1,mcq-57c4cc79fa07a7e570f0a73b,mcq-7a1406b4b7eebfa0139f33f4,mcq-4cd9324a98a56ce5a20d1d9d,mcq-5324b8a6225029bff2dabcee">Asked 16x · 2026, 2025, 2024, 2023, 2022, 2021, 2020</a></p>

@@ -326,7 +326,7 @@ Risk-adjustment algorithms typically incorporate age, sex, and documented chroni
 | Age ≥75 years | Emergency hypoglycemia visits double; tight glucose benefit takes 5–10 years | — |
 | 90 days | Typical postdischarge bundled-payment window expanding diagnosis-related group (DRG) payment | — |
 | 30 days | Standard hospital readmission outcome interval in Donabedian quality measurement | — |
-| 10 AGS items | Choosing Wisely: avoid dementia feeding tubes, antipsychotics, sedative-hypnotics, asymptomatic bacteriuria treatment | — |
+| 10 AGS items | Choosing Wisely: avoid advanced-dementia feeding tubes, first-choice antipsychotics/sedative-hypnotics, asymptomatic bacteriuria antibiotics | — |
 | 1.5–2.5 | Loss-aversion ratio: financial penalties motivate change more strongly than equal bonuses | — |
 | 3 / 5 domains | Donabedian (structure, process, outcomes) and CFIR (5 implementation framework domains) | — |
 | 4 core elements | Value-based payment: risk sharing, quality metrics, care coordination, population health | — |

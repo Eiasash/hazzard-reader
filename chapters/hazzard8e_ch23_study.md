@@ -138,7 +138,7 @@ Clinicians often miss unhealthy substance use during routine visits. Common barr
 
 - **Lower geriatric cutoffs:** **AUDIT ≥5** (vs ≥8 general adult), **AUDIT-C ≥3**, **MAST-G ≥5** (SMAST-G ≥2), and **CAGE ≥1** flag risky drinking in older adults.
 - **Best sensitivity vs clinical context:** MAST-G (95% sens) targets late-life stressors, while CARET (91% sens) captures alcohol–drug and comorbidity interactions even at lower intake.
-- **Exam trap:** CAGE misses binge drinking, cannot separate past from current drinking, and CAGE-AID is unvalidated in older adults.
+- **Exam trap:** CAGE does poorly at identifying binge drinking, cannot separate past from current drinking, and CAGE-AID has not been studied in older adults.
 
 ```chart
 type: bar
@@ -281,14 +281,14 @@ Stay supportive for patients not yet ready to change. Reinforce progress in thos
 | ≥2 of 11 criteria (12 mo) | DSM-5 SUD diagnosis (2–3 mild, 4–5 moderate, ≥6 severe) | — |
 | AUDIT ≥5 (AUDIT-C ≥3) | Older-adult unhealthy alcohol use (≥8 adult AUD) | — |
 | MAST-G ≥5 (Short ≥2) | Positive geriatric alcohol screen (95% sensitivity, 78% specificity) | — |
-| CAGE ≥1 | Positive screen in older adults/women (86% sensitivity; misses binge use) | — |
-| 50–100 mg/d | Oral thiamine in acute alcohol/benzodiazepine withdrawal (avoid antipsychotics) | — |
-| 5%–10% q2–4 wk | Chronic benzodiazepine taper rate (max 25% q2 wk; never abrupt) | — |
-| 50 mg/d (380 mg IM/mo) | Naltrexone (AUD/OUD); ≥7–10 opioid-free days (14 if methadone/buprenorphine) | — |
-| 666 mg TID | Acamprosate (AUD); halve to 333 mg TID if CrCl 30–50 mL/min | — |
-| CrCl <30 mL/min | Acamprosate contraindicated (safe in liver disease and with opioids) | — |
+| CAGE ≥1 | Positive screen in older adults/women (86% sensitivity for lifetime AUD; poor for binge use) | — |
+| 50–100 mg/d | Oral thiamine in acute alcohol withdrawal (avoid antipsychotics) | — |
+| 5%–10% q2–4 wk | Typical chronic benzodiazepine taper (generally ≤25% q2 wk; avoid abrupt stop) | — |
+| 50–100 mg/d PO (AUD); 380 mg IM/mo (AUD/OUD) | Naltrexone; ≥7–10 opioid-free days (up to 14 after methadone/buprenorphine) | — |
+| 666 mg TID | Acamprosate (AUD); halve to 333 mg TID if CrCl 30–50 mL/min (>30–50 per label) | — |
+| CrCl <30 mL/min (≤30 per label) | Avoid acamprosate (contraindicated ≤30 per label; usable in liver disease and with opioids) | — |
 | 250 mg/d (≥12 h abstinent) | Disulfiram (avoid in liver/heart disease and generally in older adults) | — |
-| 16–24 mg/d | Buprenorphine–naloxone (4:1) maintenance; start 4/1–8/2 mg in objective withdrawal | — |
+| 16–24 mg/d | Typical buprenorphine–naloxone (4:1) maintenance; start 4/1 mg (total 8/2 mg day 1) in objective withdrawal | — |
 | 1 mg BID × 12 wk | Varenicline target (titrate 0.5 mg d1–7); start 1–2 wk pre-quit | — |
 
 <p class="section-sources">Sources: <a href="?chapter=23#p317">Hazzard pp. 317–326</a></p>

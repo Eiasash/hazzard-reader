@@ -254,25 +254,25 @@ Older adults vary widely in health status and priorities, making surgical qualit
 
 | Number | What it means | Asked? |
 | :--- | :--- | :--- |
-| 6–12 months | Functional recovery window defining surgical success in older adults | — |
-| 3–6 months | Time for QOL to return to baseline without severe complications | — |
+| 6–12 months | Window in which most patients recover close to presurgery function (most cohorts); surgical success is ≥1 year | — |
+| 3–6 months | QOL recovery to baseline or better in older colorectal/gastric cancer surgery cohort (by 6 months in pancreatic resection) | — |
 | Up to 50% | Older surgical patients who develop postoperative delirium | — |
 | Up to 40% | Delirium cases preventable with structured multicomponent nonpharmacologic bundles | — |
 | 5 inpatient harms | Delirium, dehydration, falls or fractures, failure to thrive, pressure ulcers | — |
 | 6 predictors / 4 outcomes | Risk inputs (residence, falls, mobility, cognition, surrogate, palliative) forecasting 4 harms | — |
 | 4Ms / 5Ms | Age-Friendly Health System framework (5Ms in Figure 29-1) | — |
 | 32 standards | American College of Surgeons geriatric surgical quality standards | — |
-| >1% inpatient mortality | High-risk surgery cutoff (age ≥65): 4.6% mortality, 5.4-day stay, 28.8% facility | — |
-| 4.3% vs 8.9% | 90-day cancer surgery mortality (age ≥75): geriatric co-management vs surgery alone | — |
-| 23% vs 5% | Postoperative gastric cancer mortality: frail vs fit patients | — |
+| >1% inpatient mortality | High-risk surgery cutoff (age ≥65); one study (>500,000): 4.6% mortality, 5.4-day median postop stay, 28.8% nursing facility | — |
+| 4.3% vs 8.9% | 90-day mortality probability after elective cancer surgery (age ≥75, one retrospective study): geriatric co-management vs surgery alone | — |
+| 23% vs 5% | Postoperative gastric cancer mortality in one study (n = 180): frail vs fit patients | — |
 | OR 1.4–8.33 / 1.1–4.97 | Frailty mortality odds ratios at 30 days and 1 year | — |
-| >75 yr or >210 min | Age or anesthesia cutoff raising 3-month cognitive decline to 18% | — |
-| 37% | 3-month postoperative cognitive decline risk if low baseline MMSE | — |
-| 65.4% / 25% | PEP: recovered at 6 months / still unrecovered at 1 year | — |
-| 45% | SAGES (age ≥70): readmitted within 18 months (36% unrelated) | — |
+| >75 yr or >210 min | PICNIC cancer surgery (age ≥65): age or anesthesia cutoff with 18% 3-month cognitive decline | — |
+| 37% | PICNIC cancer surgery: 3-month cognitive decline if age >75 yr or anesthesia >210 min plus lower baseline MMSE | — |
+| 65.4% / 25% | PEP (age ≥70, major surgery with initial decline): recovered at 6 months / still unrecovered at 1 year | — |
+| 45% | SAGES (age ≥70, major elective noncardiac surgery): readmitted within 18 months (36% of cohort had unrelated readmissions) | — |
 | RR 1.9 / 1.5 / 2.3 | Delirium alone (age ≥70): stay, facility discharge, readmission relative risks | — |
 | RR 1.8 / 3.0 | Delirium plus major complication: facility discharge and readmission relative risks | — |
-| >98% / ≤14 days/yr | 5-year cancer surgery home time (years 1–4); 50% >14 year 5 | — |
+| >98% / ≤14 days/yr | 5-year cancer surgery time at home / institution days per year for most survivors (years 1–4; 50% >14 institution days in year 5) | — |
 
 <p class="section-sources">Sources: <a href="?chapter=29#p399">Hazzard pp. 399–404</a></p>
 

@@ -414,12 +414,12 @@ The **coronavirus disease 2019 (`COVID-19`)** pandemic exposed widespread NH vul
 
 | Number | What it means | Asked? |
 |---|---|---|
-| Stage 3–4 or unstageable ulcer | Complex nursing if permanently dependent; never bars rehab | 2026, 2025, 2022 |
-| 2–4+/day; <300–400 mL residual | Intermittent catheterization schedule and residual target preventing CAUTI | 2025 |
+| Stage 3–4 or unstageable ulcer | Complex nursing if permanently dependent; does not bar rehab unless preventing therapy | 2026, 2025, 2022 |
+| 2–4+/day; <300–400 mL residual | Intermittent catheterization schedule and residual target lowering symptomatic UTI risk vs chronic catheter | 2025 |
 | ≥40% mental disability (age ≥18) | Community mental-health rehab eligibility (*Neche Nefesh*) | 2024 |
 | Stage ≤2 pressure ulcer | Managed in regular nursing (סיעודי) ward | 2023 |
 | 24 h/day safety supervision | Ambulatory dementia criterion for cognitively frail (תשוש נפש) | 2022, 2020 |
-| First 1–2 months | Peak window for adverse events after admission | — |
+| First 1–2 months | High-frequency window for adverse events after admission | — |
 | Within 72 h (table: 72 h–1 wk) | Initial medical evaluation, med reconciliation, baseline status | — |
 | Monthly × 90 d, then q1–2 mo | Periodic medical visits; major reassessment annually | — |
 | Within 1–2 wk, then q3 mo | Interdisciplinary care-plan meeting and quarterly updates | — |

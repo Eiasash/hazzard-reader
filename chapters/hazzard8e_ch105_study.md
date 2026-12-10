@@ -521,7 +521,7 @@ no: Finish 6-month total course (positive culture at 4-5 months = failure) (p. 1
 | Discharge criteria | HR <100/min, RR <24/min, axillary temp <37.2 °C, SBP >90 mm Hg, SpO₂ >90%, baseline awareness, oral intake | [p. 1687](?chapter=105#p1687) · 2022 |
 | SCAP score | Major: pH <7.30 (13), SBP <90 (11); minor (5–9): RR >30, PaO₂ <54, PaO₂/FiO₂ <250, confusion, BUN >30, multilobar, ≥80 y; high >20 | [p. 1686](?chapter=105#p1686) · 2021 |
 | *P. aeruginosa* risk | COPD FEV₁ <35%, >4 antibiotic courses/yr, bronchiectasis, nasogastric feeding, ICU | [p. 1682](?chapter=105#p1682) · 2021 |
-| Burden & outcomes | 2–10/1,000/yr (25–40 >65 y); 30-d mortality 23% (3× >85 vs 65–74 y); registry 7%–35%; ICU 10%–20%; readmission ~20%; microaspiration up to 50% | [p. 1680](?chapter=105#p1680) |
+| Burden & outcomes | Estimated 2–10/1,000/yr (25–40 >65 y; registry mortality 7%–35%); hospitalized: 30-d mortality 23% (3× >85 vs 65–74 y), ICU 10%–20%, 30-d readmission ~20%, silent microaspiration up to 50% | [p. 1680](?chapter=105#p1680) |
 | Pathogens | *S. pneumoniae* 20%–65%; viruses 12%–18% (influenza/RSV/HMPV may cause 8%–14%) | [p. 1681](?chapter=105#p1681) |
 | MDRO, MRSA, ESBL | Shorr MDRO 4/3/2/1 (0 = 84% NPV); severe + ≥2 risks (Barthel <50): 27% vs 2%; MRSA ≤1 low risk; *P. aeruginosa* 1%–2%; ESBL *Klebsiella* 35% (Europe) | [p. 1682](?chapter=105#p1682), [p. 1683](?chapter=105#p1683) |
 | CXR, sputum, antigens | CXR may miss up to 30% (repeat 24–48 h); sputum ~1/3; pneumococcal antigen >60% sens / >90% spec (up to 3 mo); *Legionella* I >90% sens; lactate ≥2 mmol/L | [p. 1684](?chapter=105#p1684), [p. 1685](?chapter=105#p1685) |
