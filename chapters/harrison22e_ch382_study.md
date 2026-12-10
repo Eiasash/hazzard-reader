@@ -11,7 +11,7 @@ Start every encounter by checking for **red-flag conditions**—**septic arthrit
 Narrow the differential by answering four clinical questions (Table 382-1; Fig. 382-1, pp. 2938–2940):
 
 1. **Articular or nonarticular (periarticular)?** Most complaints ascribed to joints actually arise from periarticular structures (tendons, bursae, extraarticular ligaments, muscle, fascia, nerve, bone, overlying skin) rather than the synovium, cartilage, joint capsule, or juxtaarticular bone (p. 2938).
-2. **Inflammatory or noninflammatory?** Look for the four cardinal signs (erythema, warmth, pain, swelling), systemic features (fever, rash, weight loss), prolonged morning stiffness, or elevated ESR/CRP, thrombocytosis, anemia of chronic disease, or hypoalbuminemia (p. 2938).
+2. **Inflammatory or noninflammatory?** Look for the four cardinal signs (erythema, warmth, pain, swelling), systemic features (fever, rash, weight loss), elevated ESR/CRP, thrombocytosis, anemia of chronic disease, or hypoalbuminemia — and separate **stiffness duration and response to movement**: **inflammatory stiffness** (e.g., RA, PMR) is prolonged (**hours**) in the morning and **improves with activity**, whereas **noninflammatory stiffness** (gel phenomenon, e.g., OA) is brief (**≤45 min**), intermittent, and **exacerbated by activity** (p. 2938).
 3. **Acute (≤6 weeks) or chronic (>6 weeks)?** Acute arthropathies favor infectious, crystal-induced, or reactive disease; chronic patterns favor osteoarthritis (OA), rheumatoid arthritis (RA), spondyloarthritis, myositis, or fibromyalgia (p. 2940).
 4. **Distribution and chronology:** Monoarticular (1 joint), oligoarticular/pauciarticular (2–3 joints), or polyarticular (≥4 joints); focal vs widespread; chronic (OA), additive (RA, psoriatic arthritis), intermittent (crystal, Lyme), or migratory (rheumatic fever, gonococcal, viral) (p. 2940).
 
@@ -21,10 +21,10 @@ Narrow the differential by answering four clinical questions (Table 382-1; Fig. 
 | Range of motion (ROM) | Limited and painful on **both active and passive** ROM | Painful on **active** ROM; **passive (assisted) ROM exceeds active ROM** |
 | Structural signs | Swelling (effusion, synovial or bony), crepitus, instability, locking, deformity | Seldom demonstrates joint swelling, crepitus, instability, or deformity |
 
-<p data-content-block="how-to-read"><strong>How to read inflammatory vs noninflammatory stiffness</strong></p>
+<p data-content-block="how-to-read"><strong>How to read articular vs nonarticular (periarticular) disorders</strong></p>
 
-- **Inflammatory stiffness (e.g., RA, PMR):** prolonged (hours) in the morning and **improves with activity** (p. 2938).
-- **Noninflammatory stiffness (gel phenomenon, e.g., OA):** brief (**≤45 min**), intermittent, and **exacerbated by activity** (p. 2938).
+- **Active vs passive ROM (key bedside test):** articular disorders limit and hurt on **both active and passive** movement, whereas periarticular disorders hurt on **active** movement while **passive (assisted) ROM exceeds active ROM** (p. 2938).
+- **Pain location & structural signs:** articular pain is deep and diffuse with swelling, crepitus, instability, locking, or deformity; periarticular pain is point/focal adjacent to or remote from the joint capsule and seldom shows joint swelling or deformity (p. 2938).
 
 An age-stratified shortcut considers common conditions first (Fig. 382-2, pp. 2939–2940). After considering trauma/fracture, low back pain, overuse syndromes, and fibromyalgia across all ages, prioritize by age:
 

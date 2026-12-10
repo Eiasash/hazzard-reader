@@ -238,7 +238,7 @@ Husebo BS, Ballard C, Sandvik R, Nilsen OB, Aarsland D. Efficacy of treating pai
 
 IOM (Institute of Medicine). *Dying in America: Improving Quality and Honoring Individual Preferences Near the End of Life*. Washington, DC: The National Academies Press; 2014. https://www.nap.edu/catalog/18748/dying-in-america-improving-quality-and-honoring-individual-preferences-near [nap.edu]. Accessed February 18, 2022.
 
-IOM (Institute of Medicine). *Unequal Treatment: Confronting Racial and Ethnic Disparities in Health Care*, 2002. http://nationalacademies.org/hmd/reports/2002/unequal-treatment-confronting-racial-and-ethnic-disparities-in-health-care.aspx. Accessed May 10, 2016.
+IOM (Institute of Medicine). *Unequal Treatment: Confronting Racial and Ethnic Disparities in Health Care*, 2002. [http://nationalacademies.org/hmd/reports/2002/unequal-treatment-confronting-racial-and-ethnic-disparities-in-health-care.aspx](<https://www.nationalacademies.org/publications/10260>). Accessed May 10, 2016.
 
 IOM (Institute of Medicine). (US) Committee on Lesbian, Gay, Bisexual, and Transgender Health Issues and Research Gaps and Opportunities. *The Health of Lesbian, Gay, Bisexual, and Transgender People: Building a Foundation for Better Understanding*. Washington, DC: The National Academies Press; 2011. https://nationalacademies.org/hmd/reports/2011/the-health-of-lesbian-gay-bisexual-and-transgender-people.aspx. Accessed May 10, 2016.
 
@@ -246,7 +246,7 @@ Johnson KS. Racial and ethnic disparities in palliative care. *J Palliat Med*. 2
 
 Mitchell SL, Teno JM, Kiely DK, et al. The clinical course of advanced dementia. *N Engl J Med*. 2009;361:1529–1538.
 
-National Hospice and Palliative Care Organization. NHPCOs Facts and Figures. Hospice Care in America. http://www.nhpco.org/hospice-statistics-research-press-room/facts-hospice-and-palliative-care. Accessed May 10, 2021.
+National Hospice and Palliative Care Organization. NHPCOs Facts and Figures. Hospice Care in America. [http://www.nhpco.org/hospice-statistics-research-press-room/facts-hospice-and-palliative-care](<https://allianceforcareathome.org/resource/facts-and-figures-report-2024-edition/>). Accessed May 10, 2021.
 
 Quinn KL, Shurrab M, Gitau K, et al. Association of receipt of palliative care interventions with health care use, quality of life, and symptom burden among adults with chronic noncancer illness: a systematic review and meta-analysis. *JAMA*. 2020;324:1439–1450.
 

@@ -252,7 +252,7 @@ Falls dominate late-life TBI; anticoagulant/antiplatelet use raises intracranial
 
 <details class="study-self-check" data-check-key="63s:recall-15"><summary>How is mild TBI (concussion) defined, and what are the prevalence and injury-severity relationship of postconcussive syndrome?</summary>
 
-<strong>LOC <30 min, PTA <24 h, GCS 13–15</strong> define mild TBI; PCS affects 30–80% (headache, vertigo, mood, fatigue), unrelated to severity, managed supportively. (<a href="?chapter=63#p994">pp. 994–995</a>)
+<strong>LOC <30 min, PTA <24 h, GCS 13–15</strong> define mild TBI; PCS affects 30%–80% (headache, vertigo, mood, fatigue), managed supportively; Hazzard states injury severity does not directly correlate with developing PCS (the May 2024 exam key also accepted severity correlation). (<a href="?chapter=63#p994">pp. 994–995</a>)
 
 </details>
 

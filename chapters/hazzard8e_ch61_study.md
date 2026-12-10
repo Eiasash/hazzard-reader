@@ -154,7 +154,7 @@ Early **multidisciplinary rehabilitation** preserves mobility and independence: 
 | Antiparkinsonian taper | Stepwise 3-day taper (avoids neuroleptic-malignant-like syndrome) | [p. 946](?chapter=61#p946) · 2026 |
 | PDD vs DLB (1-year rule) | Dementia before or ≤1 yr of motor onset = DLB; >1 yr after = PDD (~50% by 10 yr) | [p. 939](?chapter=61#p939), [p. 942](?chapter=61#p942) · 2026 |
 | Early freezing / falls | Freezing ≤3 yr is a relative exclusion (red flag) against PD; year-1 falls favor PSP; PSP/MSA/CBS prevalence ~5%–10% of PD prevalence | [p. 938](?chapter=61#p938), [p. 941](?chapter=61#p941) · 2026, 2024 |
-| MDS established PD | Bradykinesia, no exclusions, ≥2 of 4 supportive criteria | [p. 940](?chapter=61#p940) · 2024, 2023 |
+| MDS established PD | Parkinsonism (bradykinesia + rest tremor and/or rigidity), zero absolute exclusions, zero red flags, and ≥2 of 4 supportive criteria | [p. 940](?chapter=61#p940); MDS 2015 · 2024, 2023 |
 | Duodenal infusion / DBS | Consider when ≥6 levodopa doses/day fail | [p. 945](?chapter=61#p945) · 2022 |
 | Psychosis & clozapine | Start quetiapine 25 mg QHS (after dose cut); clozapine ~1%–2% agranulocytosis (weekly CBC) | [p. 946](?chapter=61#p946) · 2021 |
 | Nigral loss & Braak | >60%–80% loss of posterior putamen dopaminergic terminals at motor onset; Braak 1–2 premotor, 3 nigra, 5–6 cortex; >90% sporadic | [p. 937](?chapter=61#p937), [p. 938](?chapter=61#p938), [p. 939](?chapter=61#p939) |
