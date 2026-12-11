@@ -1545,21 +1545,15 @@ function handleTab(button){
   const tab=button.dataset.tab;
   if(!Object.hasOwn(tabRoots,tab))return;
   const currentTab=activeTab();
-  if(tab==='notebook'&&currentView==='reader'&&readingPage&&!panel.open&&copy.dataset.chapterId){
-    router.go(tabRoots.notebook);
-    return;
+  // Every tab returns to the last screen open in it (same chapter, view and scroll; same question set, question
+  // and answer state; same Settings panel). The tab already open goes to its top level.
+  if(currentTab===tab){router.go(tabRoots[tab],{force:true});return;}
+  if(openTabVisit(tabVisits[tab]))return;
+  // A reopened app has no visits yet: Chapters starts from the saved reading place, as Resume does.
+  const last=readJSON(PLACE_KEY,{}).last?.chapter;
+  if(tab==='chapters'&&last&&manifestChapters.some(c=>String(c.number)===String(last))){
+    router.go('?chapter='+encodeURIComponent(last)+(/^(?:\d+s|laws|articles)$/.test(last)&&!manualRead(last)?'&resume=1':''));return;
   }
-  if(tab==='chapters'){
-    router.go(tabRoots.chapters);return;
-  }
-  if(tab==='tools'){
-    // A saved Settings visit can name a subsection, including What's new in older releases.
-    const rootOpen=panel.open&&panel.dataset.currentPane==='tools'&&!settingsPage.hidden&&!settingsPage.classList.contains('settings-subpage');
-    router.go(tabRoots.tools,{force:!rootOpen});return;
-  }
-  if(tab==='practice'||tab==='home'){router.go(tabRoots[tab]);return;}
-  const visit=currentTab!==tab?tabVisits[tab]:null;
-  if(openTabVisit(visit))return;
   router.go(tabRoots[tab]);
 }
 
@@ -3675,7 +3669,7 @@ async function refreshLibraryMarks(){
       const measured=HazzardStats.chapterMeasure(key,evidence,model,law,articles);
       const firstTry=HazzardStats.firstTry(measured);
       const status=row.querySelector('.library-status');
-      const n=measured.ids.filter(id=>evidence.questions[id]).length;
+      const n=measured.total;
       const accuracy=model.ready&&firstTry.enough?' · '+firstTry.label:'';
       status.textContent=weak
         ? 'Chapter past exams · '+measured.answered+' / '+measured.total+' answered'+accuracy
@@ -4356,44 +4350,66 @@ document.addEventListener('reader-question-navigation',()=>{syncTrailButtons();i
     showFastScroll();
   };
 }
-if(matchMedia('(display-mode: standalone) and (pointer: coarse)').matches){
+// Pull down at the top of any screen to reload, in the installed reader and in a browser tab alike.
+// Chrome's own pull-to-refresh stays off (html,body overscroll-behavior-y:none), so one pull reloads once.
+if(matchMedia('(pointer: coarse)').matches){
   const indicator=document.createElement('div');
   indicator.id='pullRefresh';
   indicator.setAttribute('role','status');
   indicator.hidden=true;
   document.body.append(indicator);
   const threshold=70;
-  let pull=null,blockedAtContact=false;
+  let pull=null,blockedAtContact=false,refreshing=false,swallowClick=false;
   function blocked(){
-    return questionScreenOpen() || readerInputState.stroke?.selecting || window.browserSelectsReaderText?.() ||
+    return refreshing || readerInputState.stroke?.selecting || window.browserSelectsReaderText?.() ||
       !window.getSelection()?.isCollapsed || !!document.querySelector(
-        'dialog[open],[popover]:popover-open,#highlightEditor:not([hidden]),#mcqViewport[data-timed-exam]:not([hidden]),body.marking');
+        'dialog[open]:not(#panel),[popover]:popover-open,#highlightEditor:not([hidden]),.note-sheet-open,'+
+        '#mcqViewport:is([data-timed-exam],[data-timed-paper]):not([hidden]),body.marking');
+  }
+  // The screen's own scroller: the nearest ancestor that scrolls vertically, then the page itself.
+  function atTop(target){
+    for(let element=target;element&&element!==document.body;element=element.parentElement){
+      const style=getComputedStyle(element);
+      if(element.scrollWidth>element.clientWidth+1&&/auto|scroll/.test(style.overflowX))return false;
+      if(element.scrollHeight>element.clientHeight+1&&/auto|scroll/.test(style.overflowY)&&element.scrollTop>0)return false;
+    }
+    return (document.scrollingElement?.scrollTop||0)===0;
   }
   function reset(){
     pull=null;
-    indicator.hidden=true;
+    if(!refreshing)indicator.hidden=true;
+  }
+  async function refresh(){
+    refreshing=true;
+    indicator.textContent='Refreshing…';
+    indicator.hidden=false;
+    try{
+      // The Update button's save path: notes, the open question and its answer state, the place and snapshots.
+      await window.HazzardPrepareUpdate?.();
+    }catch(error){
+      refreshing=false;
+      indicator.textContent='Not refreshed · '+HazzardHealth.plain(error,'Your changes could not be saved.');
+      setTimeout(()=>{if(!refreshing)indicator.hidden=true;},4000);
+      return;
+    }
+    location.reload();
   }
   // The reader can close a mark editor on pointerdown, before touchstart.
   addEventListener('pointerdown',event=>{
     if(event.pointerType==='touch'&&event.isPrimary)blockedAtContact=blocked();
   },true);
   addEventListener('touchstart',event=>{
-    reset();
+    reset();swallowClick=false;
     const target=event.target;
-    if(event.touches.length!==1||blockedAtContact||blocked()||!target.closest?.('main')||
-       target.closest('button,a[href],summary,label,input,textarea,select,table,.table-wrap,.rehab-table,.mcq-lab-scroll'))return;
-    const scroller=target.closest('#readerScroll,#mcqViewport,#statsViewport')||document.scrollingElement;
-    if(scroller.scrollTop!==0)return;
-    for(let element=target;element&&element!==scroller&&element!==document.body;element=element.parentElement){
-      if(element.scrollWidth>element.clientWidth&&/auto|scroll/.test(getComputedStyle(element).overflowX))return;
-    }
+    if(event.touches.length!==1||blockedAtContact||blocked()||!target.closest?.('main,#panel')||
+       target.closest('input,textarea,select,table,.table-wrap,.rehab-table,.mcq-lab-scroll,#appTabs')||!atTop(target))return;
     const finger=event.touches[0];
-    pull={scroller,id:finger.identifier,x:finger.clientX,y:finger.clientY,dragging:false,ready:false};
+    pull={target,id:finger.identifier,x:finger.clientX,y:finger.clientY,dragging:false,ready:false};
   },{capture:true,passive:true});
   addEventListener('touchmove',event=>{
     if(!pull)return;
     const finger=event.touches[0];
-    if(event.touches.length!==1||finger.identifier!==pull.id||pull.scroller.scrollTop!==0||blocked()){
+    if(event.touches.length!==1||finger.identifier!==pull.id||blocked()||!atTop(pull.target)){
       reset();return;
     }
     const dx=Math.abs(finger.clientX-pull.x),dy=finger.clientY-pull.y;
@@ -4402,7 +4418,8 @@ if(matchMedia('(display-mode: standalone) and (pointer: coarse)').matches){
       reset();return;
     }
     event.preventDefault();
-    pull.dragging=true;
+    // A drag past 6 px is a pull, not a tap on the card, row or link it started on.
+    pull.dragging=true;swallowClick=true;
     pull.ready=dy>=threshold;
     if(pull.ready&&indicator.hidden){
       indicator.textContent='Release to refresh';
@@ -4411,16 +4428,14 @@ if(matchMedia('(display-mode: standalone) and (pointer: coarse)').matches){
   },{capture:true,passive:false});
   addEventListener('touchend',event=>{
     const finger=event.changedTouches[0];
-    const refresh=pull?.ready&&finger.identifier===pull.id&&finger.clientY-pull.y>=threshold&&
-      pull.scroller.scrollTop===0&&!blocked();
+    const ready=pull?.ready&&finger.identifier===pull.id&&finger.clientY-pull.y>=threshold&&atTop(pull.target)&&!blocked();
     reset();
-    if(refresh){
-      event.preventDefault();
-      indicator.textContent='Refreshing…';
-      indicator.hidden=false;
-      location.reload();
-    }
+    if(ready){event.preventDefault();refresh();}
   },{capture:true,passive:false});
+  addEventListener('click',event=>{
+    if(!swallowClick)return;
+    swallowClick=false;event.preventDefault();event.stopImmediatePropagation();
+  },true);
   addEventListener('touchcancel',reset,{capture:true,passive:true});
 }
 // Horizontal swipe left/right on a chapter page to switch between Read, Study and Questions.

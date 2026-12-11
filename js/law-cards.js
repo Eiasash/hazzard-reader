@@ -275,7 +275,7 @@ window.HazzardLawCards = (() => {
         const ids=card.questions.filter(q=>q.sitting!=='Practice'&&valveChapter.has(q.id)).map(q=>q.id);
         if(!ids.length)return;
         const link=document.createElement('a');
-        link.className='reading-related-exams';link.href=HazzardMCQ.sessionURL(ids);
+        link.className='reading-related-exams';link.href=HazzardMCQ.setURL(ids);
         link.textContent='Past exams on valve disease (Chapter 75)';
         const row=document.createElement('div');row.dataset.readerMetadata='reading-layout';row.append(link);list.after(row);
       }).catch(()=>{});
