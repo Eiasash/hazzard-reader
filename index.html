@@ -295,7 +295,7 @@ window.HazzardBootFailure=error=>{
   }
 };
 </script>
-<template id="readerBoot"><script src="js/reader-app.js?release=v643" integrity="sha256-sLw3gfFpGNGWBDOb71AXjRiBU5NcrRB/Rnj1wSXo7+Q="></script></template>
+<template id="readerBoot"><script src="js/reader-app.js?release=v644" integrity="sha256-EbeHdbNuMzFWnl8loEFPbB5zs8ouAyyzDO1Cb/KBBGs="></script></template>
 <script>
 {
   const spec=document.querySelector('#readerBoot').content.firstElementChild;
@@ -685,7 +685,7 @@ body.finding #findToggle,#findBar [hidden]{display:none!important}
 #appTabs button,#appTabs [data-tab="tools"]{position:relative;gap:2px;padding:2px 0;font:600 var(--type-label)/1.2 var(--ui);white-space:nowrap;letter-spacing:0}
 #appTabs button>span{overflow:visible;text-overflow:clip}
 /* What's new dot now lives on #settingsGear in css/reader-tools.css */
-#library[data-searching] :is(#chapterRows,.chapter-sort-field,#chapterSortStatus){display:none!important}
+#library[data-searching] :is(#chapterRows,.chapter-sort-field,#chapterPool,#chapterSortStatus){display:none!important}
 
 #chapterSortStatus{font:var(--type-label)/1.3 var(--ui);margin:4px 0}
 
@@ -871,7 +871,7 @@ body:has(#reader:not([hidden])):not(:has(#panel[open],#statsViewport)) #chapterH
   <form class="settings-exam-date" novalidate><label for="examDateInput">Exam date</label><small id="examDatePurpose" class="exam-date-purpose">Sets your daily study pace.</small><input id="examDateInput" type="text" inputmode="numeric" autocomplete="off" maxlength="10" placeholder="DD/MM/YYYY" aria-describedby="examDateNote examDatePurpose"><button type="button" id="examDateClear" class="quiet" hidden>Clear</button><p class="meta" id="examDateNote"></p><button type="submit" id="examDateSave" class="primary" hidden>Save</button></form>
 
 
-<div id="releaseStatus" hidden></div><section id="readerDebug" class="settings-group" hidden><small id="settingsVersion">Version v643</small></section>
+<div id="releaseStatus" hidden></div><section id="readerDebug" class="settings-group" hidden><small id="settingsVersion">Version v644</small></section>
 
 <p id="offlineReady" class="meta" role="status" hidden></p>
 

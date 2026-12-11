@@ -35,6 +35,30 @@ window.HazzardDrugs = (() => {
     if(!item)throw Error('Drug references unavailable.');
     return item;
   }
+  let titles;
+  function chapterTitles(){
+    titles ||= fetch('data/mcq/hazzard8e-toc.json').then(response=>response.ok?response.json():{chapters:[]})
+      .then(data=>new Map((data.chapters||[]).map(c=>[String(c.chapter),c.title])))
+      .catch(()=>{titles=null;return new Map();});
+    return titles;
+  }
+  // A drug's passages by relevance (display only): one that names the drug in its heading or a table entry, then
+  // passages in the chapter of its main indication (the chapter title shares a word with its class, or the chapter that
+  // mentions it most), in chapters on drug therapy or pain, and on a printed page with a table; ties in book order.
+  const THERAPY=/pharmac|prescrib|medication|drug|pain|analges|opioid/i;
+  const CLASS_FILLER=new Set(['agents','agent','drugs','inhibitors','inhibitor','antagonists','agonists','blockers','other','nonopioid','opioid']);
+  const stems=text=>new Set((String(text||'').toLowerCase().replace(/anti/g,' ').match(/[a-z]{5,}/g)||[]).filter(word=>!CLASS_FILLER.has(word)).map(word=>word.slice(0,6)));
+  function byRelevance(entry,passages,titleOf){
+    const names=[entry.name,...(entry.aliases||[])].filter(Boolean).map(name=>name.replace(/[.*+?^${}()|[\]\\]/g,'\\$&'));
+    const named=new RegExp('\\b(?:'+names.join('|')+')\\b','i'),startsNamed=new RegExp('^(?:'+names.join('|')+')\\b','i');
+    const perChapter=new Map();for(const p of passages)perChapter.set(p.chapter,(perChapter.get(p.chapter)||0)+1);
+    const most=Math.max(0,...perChapter.values()),classWords=stems(entry.class);
+    const title=p=>titleOf.get(String(p.chapter).replace(/s$/,''))||'';
+    const score=p=>4*(named.test(p.section||'')||startsNamed.test(p.excerpt||'')||!!p.image)+
+      3*([...stems(title(p))].some(word=>classWords.has(word))||most>=2&&perChapter.get(p.chapter)===most)+
+      THERAPY.test(title(p))+(p.pageArt||[]).some(asset=>/_(?:table|figure)/i.test(asset));
+    return passages.map((p,i)=>({p,i,s:score(p)})).sort((a,b)=>b.s-a.s||a.i-b.i).map(x=>x.p);
+  }
   function passageURL(p) {
     const anchor=p.target?'search-'+encodeURIComponent(JSON.stringify({excerpt:p.excerpt,...p.target})):encodeURIComponent(p.anchor);
     return '?chapter='+encodeURIComponent(p.chapter)+(anchor?'#'+anchor:'');
@@ -121,9 +145,9 @@ window.HazzardDrugs = (() => {
       loading.style.minHeight=Math.min(Math.max(window.innerHeight||640,480),Math.max(140,est))+'px';
       body.replaceChildren(loading);
       const saved=history.state?.hazzardDrugState?.drugId===entry.id?history.state.hazzardDrugState:null;
-      const promise=loadEntry(entry).then(item=>{
+      const promise=Promise.all([loadEntry(entry),chapterTitles()]).then(([item,titleOf])=>{
         if(!row.isConnected)return;
-        body.replaceChildren();detailsFor(item,body,saved);
+        body.replaceChildren();detailsFor(item,body,saved,titleOf);
         if(saved){
           if(Array.isArray(saved.openSummaries)){
             const wanted=new Set(saved.openSummaries);
@@ -157,9 +181,9 @@ window.HazzardDrugs = (() => {
       if(row.open){if(!suppressRemember)remember(id);populateRow(row);}
       else if(!suppressRemember&&new URL(location.href).searchParams.get('drug')===id)remember('');
     },true);
-    function detailsFor(entry, body, saved = null) {
-      const chapterPassages = entry.passages.filter(p => p.kind === 'chapter');
-      const studyPassages = entry.passages.filter(p => p.kind === 'study');
+    function detailsFor(entry, body, saved = null, titleOf = new Map()) {
+      const chapterPassages = byRelevance(entry, entry.passages.filter(p => p.kind === 'chapter'), titleOf);
+      const studyPassages = byRelevance(entry, entry.passages.filter(p => p.kind === 'study'), titleOf);
       function renderPassageItem(p) {
         const row = el('li'), link = el('a', locationLabel(p)); link.href = passageURL(p);
         row.append(link);
