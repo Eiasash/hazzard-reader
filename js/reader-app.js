@@ -1986,40 +1986,43 @@ function notebookPreview(text,limit,fromEnd=false){
   if(!pre&&!suf)return '';
   return (pre?'…'+pre+' ':'')+shown.trim()+(suf?' '+suf+'…':'');
  }
- function notebookQuoteActions(toggle,text,full,href,open){
+ function toggleNotebookQuote(toggle,text,full){
    toggle.type='button';toggle.setAttribute('aria-expanded','false');
    let preview;
    toggle.onclick=()=>{
      const expanded=toggle.getAttribute('aria-expanded')==='true';
      if(!expanded)preview=text.textContent;
      toggle.setAttribute('aria-expanded',String(!expanded));
-     text.textContent=expanded?preview:typeof full==='function'?full():full;
+     text.textContent=expanded?preview:full;
    };
-   if(!href)return null;
-   const link=notebookElement('a','nb-open','Open');
+ }
+ function notebookQuoteLink(href,open){
+   const link=notebookElement('a','nb-quote');
    link.href=href;
    link.onclick=event=>{
-     if(event.button!==0||event.metaKey||event.ctrlKey||event.shiftKey||event.altKey)return;
+     if(!link.hasAttribute('href')||event.button!==0||event.metaKey||event.ctrlKey||event.shiftKey||event.altKey)return;
      event.preventDefault();open();
    };
    return link;
  }
  function notebookHighlightRow(ch,item,heading=''){
-    const li=document.createElement('li'),go=document.createElement('button'),action=document.createElement('button');
+   const li=document.createElement('li');
    li.className='nb-item nb-highlight';li.dataset.notebookMark=item.id;if(markColours.includes(item.colour))li.style.setProperty('--quote-colour','var(--hl-'+item.colour+')');
+   const go=item.unplaced?notebookElement('button','nb-quote'):notebookQuoteLink(
+     '?chapter='+encodeURIComponent(ch)+'#hl-'+encodeURIComponent(item.id),
+     ()=>{rememberNotebookRow(li,ch,item.id);openChapter(ch,{hash:'hl-'+item.id});});
   const shown=notebookQuoteText(item,heading),text=notebookElement('span','nb-quote-text');
    setNotebookPreview(text,shown||'…');
     go.append(text);
   const ctx=shortContextText(item,shown);
   if(ctx){const small=document.createElement('small');small.className='nb-short-context';small.dir='auto';small.textContent=ctx;go.append(small);}
-  if(item.note){const note=document.createElement('small');note.textContent=item.note;go.append(note);}go.dir='auto';go.className='nb-quote';
-    if(item.unplaced)go.title='Text changed since you highlighted';
-    const open=notebookQuoteActions(go,text,item.text,
-     item.unplaced?null:'?chapter='+encodeURIComponent(ch)+'#hl-'+encodeURIComponent(item.id),
-     ()=>{rememberNotebookRow(li,ch,item.id);openChapter(ch,{hash:'hl-'+item.id});});
+  if(item.note){const note=document.createElement('small');note.textContent=item.note;go.append(note);}go.dir='auto';
+   li.append(go);
+   if(!item.unplaced)return li;
+   toggleNotebookQuote(go,text,item.text);
   const snippet=String(shown||'').replace(/\s+/g,' ').trim().slice(0,40);
   const labelDetail=snippet+(ctx&&snippet.length<6?' ('+ctx.slice(0,32)+')':'');
-   action.className='nb-highlight-remove';action.type='button';action.textContent='×';
+   const action=notebookElement('button','nb-quiet-remove','Remove highlight');action.type='button';
    action.setAttribute('aria-label','Remove highlight'+(labelDetail?': '+labelDetail:''));
    const update=(undo=null)=>{
     try{
@@ -2049,7 +2052,7 @@ function notebookPreview(text,limit,fromEnd=false){
     }catch(error){notebookStatus(error.message||'This highlight change could not be saved. Try again.');}
    };
    action.onclick=()=>update();
-   li.append(go);if(open)li.append(open);li.append(action);return li;
+   li.append(action);return li;
 }
 const snippetDirection=text=>HazzardChapterContent.textDir(text);
 let notebookCache, notebookRenderTicket=0, notebookPlacedAnswers=null, notebookRendering=false, suppressNotebookRefresh=false, notebookBusyDepth=0;
@@ -2093,7 +2096,7 @@ function notebookEarlierRow(ch,item){
   const full=[item.text,item.note].filter(Boolean).join(' — ');
   text.dir='auto';setNotebookPreview(text,notebookQuoteText(item));
    go.append(text);
-  notebookQuoteActions(go,text,full);
+  toggleNotebookQuote(go,text,full);
   row.append(go);
   return row;
 }
@@ -2116,18 +2119,23 @@ addEventListener('hazzard-answer-highlights-change',()=>{notebookPlacedAnswers=n
 for(const ev of ['hazzard-saved-change','hazzard-review-change','hazzard-bad-change','hazzard-practice-settings-change','hazzard-standout-change'])addEventListener(ev,notebookRefresh);
 addEventListener('storage',e=>{if(!e.key||e.key===HazzardAnswerHighlights.KEY){notebookPlacedAnswers=null;}if(!e.key||[HazzardAnswerHighlights.KEY,HazzardMCQ.SAVED_KEY,HazzardReview.KEY,HazzardMCQ.BAD_KEY,HazzardMCQ.SETTINGS_KEY].includes(e.key)||e.key.startsWith('stage-a-highlights-v1:'))notebookRefresh();});
 function notebookAnswerRow(item,chapter,q){
-  const li=notebookElement('li','nb-item nb-highlight nb-answer-highlight'),go=notebookElement('button','nb-quote'),text=notebookElement('span','nb-answer-text nb-quote-text'),remove=notebookElement('button','nb-highlight-remove');
-  li.dataset.answerHighlight=item.id;if(markColours.includes(item.colour))li.style.setProperty('--quote-colour','var(--hl-'+item.colour+')');go.type=remove.type='button';
+  const li=notebookElement('li','nb-item nb-highlight nb-answer-highlight'),text=notebookElement('span','nb-answer-text nb-quote-text');
+  const href=HazzardEvidence.questionURL(item.questionId)+'&answerHighlight='+encodeURIComponent(item.id);
+  const unplaced=item.unplaced||!q||q.retired;
+  const go=unplaced?notebookElement('button','nb-quote'):notebookQuoteLink(href,
+    ()=>{rememberNotebookRow(li,chapter,item.id,'answer');router.go(href);});
+  li.dataset.answerHighlight=item.id;if(markColours.includes(item.colour))li.style.setProperty('--quote-colour','var(--hl-'+item.colour+')');
   const shown=notebookQuoteText(item);
    setNotebookPreview(text,shown);text.dir=snippetDirection(shown);go.append(text);
   const ctx=shortContextText(item,shown);
   if(ctx){const small=notebookElement('small','nb-short-context',ctx);small.dir='auto';go.append(small);}
   if(item.note){const note=notebookElement('small','nb-typed-note',item.note);note.dir='auto';go.append(note);}
-   const href=HazzardEvidence.questionURL(item.questionId)+'&answerHighlight='+encodeURIComponent(item.id);
-   const open=notebookQuoteActions(go,text,item.text,href,
-     ()=>{rememberNotebookRow(li,chapter,item.id,'answer');router.go(href);});
+  li.append(go);
+  if(!unplaced)return li;
+  toggleNotebookQuote(go,text,item.text);
   const snippet=String(shown||'').replace(/\s+/g,' ').trim().slice(0,40);
-  remove.textContent='×';remove.setAttribute('aria-label','Remove highlight'+(snippet?': '+snippet:''));
+  const remove=notebookElement('button','nb-quiet-remove','Remove highlight');remove.type='button';
+  remove.setAttribute('aria-label','Remove highlight'+(snippet?': '+snippet:''));
   remove.onclick=()=>{
     try{
       HazzardAnswerHighlights.setRemoved(item.id,true);
@@ -2138,18 +2146,17 @@ function notebookAnswerRow(item,chapter,q){
       },focus);
     }catch(error){notebookStatus(error.message||'The highlight could not be removed.');}
   };
-   li.append(go,open,remove);return li;
+  li.append(remove);return li;
 }
  function notebookPlaceRow(bm,ch,onCountChange){
-  const li=notebookElement('li','nb-item nb-place-row'),go=notebookElement('button','nb-quote'),del=notebookElement('button','nb-remove','×');
+  const li=notebookElement('li','nb-item nb-place-row');
   const isTable=bm.kind==='table',snippet=String((isTable?tableDisplayTitle(bm):bm.snippet)||'');
-   let fullText=snippet||'Saved place';
     let preview=cleanNotebookSnippet(snippet).replace(/^(\S+(?: \S+){0,7}?) \1(?=\s|[.,;:!?]|$)/iu,'$1');
   // Saved reading places have historically stored only the first 100 characters.
   if(!isTable&&snippet.length===100&&!/\s$/u.test(snippet))preview=preview.replace(/\s+\S+$/u,'')+'…';
   const text=notebookElement('span','nb-quote-text');
   setNotebookPreview(text,preview||'Saved place');
-   go.type=del.type='button';go.append(text);go.dir='auto';li.dataset.bookmarkAt=String(bm.at);
+  li.dataset.bookmarkAt=String(bm.at);
   if(!isTable&&bm.unit&&preview&&preview.length<50){
     const chapter=bm.targetChapter||bm.chapter;
     const article=chapter===cid&&readingPage?Promise.resolve(copy):chapterArticle(chapter,true);
@@ -2158,20 +2165,17 @@ function notebookAnswerRow(item,chapter,q){
       const passage=headings.length===1&&headings[0].nextElementSibling;
       if(passage?.matches('p:not([data-reader-metadata])')){
         const context=cleanNotebookSnippet(passage.textContent);
-         if(context){
-           fullText=snippet+' — '+context;
-           setNotebookPreview(text,preview+' — '+context);
-           if(go.getAttribute('aria-expanded')==='true')text.textContent=fullText;
-         }
+         if(context)setNotebookPreview(text,preview+' — '+context);
       }
     }).catch(()=>{});
   }
   const label=isTable?'saved table':'saved place',placeSnippet=(snippet||label).replace(/\s+/g,' ').trim().slice(0,40);
+  const del=notebookElement('button','nb-quiet-remove','Remove '+label);del.type='button';
   del.setAttribute('aria-label','Remove '+label+': '+placeSnippet);
   const signature=HazzardStorage.removals.bookmarkSignature(bm),same=x=>HazzardStorage.removals.bookmarkSignature(x)===signature;
    const destination=current=>isTable?'?'+current.route+'&savedTable='+current.tableId:
      '?chapter='+encodeURIComponent(bm.targetChapter||current.chapter)+(bm.readingLayout==='quick'?'&focus=revision':bm.readingLayout==='full'?'&focus=full':'')+'#bm-'+current.at;
-   const open=notebookQuoteActions(go,text,()=>fullText,destination(bm),()=>{
+   const go=notebookQuoteLink(destination(bm),()=>{
     const current=readJSON(BOOKMARK_KEY,[]).find(same);
     if(!current){notebookStatus('This bookmark is no longer saved.');return;}
     rememberNotebookRow(li,ch,String(current.at),'place');
@@ -2187,13 +2191,15 @@ function notebookAnswerRow(item,chapter,q){
      }else if(isTable)router.go(destination(current),{state:{fromTableNotebook:true}});
      else router.go(destination(current));
    });
+  go.append(text);go.dir='auto';
   del.onclick=()=>{
     const prior=readJSON(BOOKMARK_KEY,[]),present=prior.some(same),again={...bm,at:Date.now()},next=present?prior.filter(x=>!same(x)):[again,...prior];
     if(!writeJSON(BOOKMARK_KEY,next)){notebookStatus('The '+label+' could not be changed.');return;}
-     if(!present){li.dataset.bookmarkAt=String(again.at);open.href=destination(again);}
-    li.classList.toggle('nb-removed',present);go.disabled=present;del.textContent=present?'Undo':'×';del.setAttribute('aria-label',(present?'Undo remove ':'Remove ')+label+': '+placeSnippet);syncBookmark();paintTableBookmarks();onCountChange(present?-1:1);li.dispatchEvent(new Event('notebook-count',{bubbles:true}));showSaved(present?'✓ Removed':'✓ Saved');
+    if(present)go.removeAttribute('href');
+    else{li.dataset.bookmarkAt=String(again.at);go.href=destination(again);}
+    li.classList.toggle('nb-removed',present);del.textContent=present?'Undo':'Remove '+label;del.setAttribute('aria-label',(present?'Undo remove ':'Remove ')+label+': '+placeSnippet);syncBookmark();paintTableBookmarks();onCountChange(present?-1:1);li.dispatchEvent(new Event('notebook-count',{bubbles:true}));showSaved(present?'✓ Removed':'✓ Saved');
   };
-   li.append(go,open,del);return li;
+   li.append(go,del);return li;
 }
 function notebookQuestionGroup(q,articles,sources){
   if(!q)return ['unassigned','Questions without a chapter'];

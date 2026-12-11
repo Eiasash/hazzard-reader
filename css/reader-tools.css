@@ -47,7 +47,6 @@ body:has(#readerUpdateButton:not([hidden])):not(:has(#readerViewport:not([hidden
 #panelExpand:focus:not(:focus-visible){outline:none}
 
 /* Answer-key excerpts use the existing Notebook rows and actions. */
-.nb-answer-highlight>.nb-highlight-remove{margin-inline-start:calc(8px*var(--fs,1))}
 .nb-answer-text{white-space:pre-wrap;overflow-wrap:anywhere;box-decoration-break:clone;-webkit-box-decoration-break:clone;background:var(--mark-colour);color:var(--hl-ink)}
 .nb-answer-text[data-marked="green"]{background:transparent;color:inherit;text-decoration:underline 2px var(--underline-red);text-underline-offset:.18em}
 .nb-answer-highlight small{display:block;margin-block-start:calc(3px*var(--fs,1));line-height:1.4;overflow-wrap:anywhere}
@@ -394,7 +393,7 @@ body.mark-bar-open #fastScroll, body:has(#highlightEditor:not([hidden])) #fastSc
 }
 
 /* Keep inline page-citation links flowing naturally in prose at 65% size with a 40px tap height. */
-:is(#reader #copy, #mcqViewport) a[href*="#p"]:not(.pg):not(.mcq-ref-link):not(.mcq-ref-page):not(.mcq-page-link):not(.memory-aid-source a):not(.study-question-row a):not(.clinical-sources a):not(.drug-index a):not([data-card-passage]) {
+:is(#reader #copy, #mcqViewport) a[href*="#p"]:not(.pg,.reading-page-trigger):not(.mcq-ref-link):not(.mcq-ref-page):not(.mcq-page-link):not(.memory-aid-source a):not(.study-question-row a):not(.clinical-sources a):not(.drug-index a):not([data-card-passage]) {
   display: inline !important;
   min-inline-size: 0 !important;
   min-block-size: 0 !important;
