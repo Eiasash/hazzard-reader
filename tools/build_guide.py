@@ -111,10 +111,11 @@ def steps(page, url):
         page.wait_for_function("""id => !document.querySelector('#flashcardCompletion').hidden ||
             document.querySelector('#flashcardArticle').dataset.cardId !== id""",arg=card)
     finish=page.get_by_role('button', name='Finish today')
-    if not page.get_by_text('Today complete', exact=True).is_visible():
+    if finish.is_visible():
         finish.click()
-    page.get_by_text('Today complete', exact=True).wait_for()
-    yield (None, 'Today complete', 420, [box(page,'#flashcardDone:visible')], [])
+    page.locator('.today-complete .mcq-score-value').wait_for()
+    yield (None, 'Finish today returns to the day’s finish screen: your score, the questions you missed and what is left to do.', 420,
+           [box(page,'.today-complete h2'), box(page,'.today-complete .mcq-score-value')], [])
 
     go('?chapter=50s', 1500)
     yield ('Read a chapter',
