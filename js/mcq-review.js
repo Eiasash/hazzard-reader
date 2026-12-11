@@ -83,12 +83,13 @@ window.HazzardReview = (() => {
     }
     return last;
   }
-  function due(v=read(),today=day(),includeHidden=false){
+  // overdue: only the questions due before today.
+  function due(v=read(),today=day(),includeHidden=false,overdue=false){
     const exam=window.HazzardPlan?.examDate(),answers=examDayAnswers(today,exam),bad=HazzardMCQ.badItems();
     return Object.entries(v.items).map(([id,r])=>{
       const s=scheduled(r);
       return [id,s.active?{...s,due:capReviewDate(s.due,s.at,today,withGradeTime(s,answers[id]).gradedAt,exam)}:s];
-    }).filter(([id,r])=>!HazzardMCQ.retired(id)&&!bad[HazzardMCQ.currentId(id)]?.bad&&!HazzardMCQ.excluded(id)&&(includeHidden||!HazzardMCQ.standoutHidden(id))&&r.active&&r.due<=today)
+    }).filter(([id,r])=>!HazzardMCQ.retired(id)&&!bad[HazzardMCQ.currentId(id)]?.bad&&!HazzardMCQ.excluded(id)&&(includeHidden||!HazzardMCQ.standoutHidden(id))&&r.active&&(overdue?r.due<today:r.due<=today))
       .sort((a,b)=>a[1].due.localeCompare(b[1].due)||a[1].at-b[1].at||a[0].localeCompare(b[0])).map(([id])=>id);
   }
   // A due question answered right outside Review counts as its review.
@@ -123,20 +124,31 @@ window.HazzardReview = (() => {
     }
     return {...v,items,seed:{count,at:now}};
   }
-  function catalogDue(all, now=Date.now()){
+  // overdue: only the questions due before today (the count on Today's "Overdue reviews" line).
+  function catalogDue(all, now=Date.now(), overdue=false){
     let v=canonical(HazzardMCQ.rawValue(KEY,valid,empty));
     if(!v.seed){
       const saved=HazzardMCQ.rawValue(HazzardMCQ.KEY,HazzardMCQ.validStore,()=>({version:1,answers:{}}));
       v=initialQueue(v,all,HazzardMCQ.currentAnswers(saved.answers),now);
     }
     const live=new Set(all.filter(q=>!q.retired).map(q=>HazzardMCQ.currentId(q.id)));
-    return due(v,day(now)).filter(id=>live.has(id));
+    return due(v,day(now),false,overdue).filter(id=>live.has(id));
   }
   function officialDue(all, now=Date.now()) {
     const past = new Set(all.filter(q=>q.kind==='past').map(q=>HazzardMCQ.currentId(q.id)));
     return catalogDue(all, now).filter(id=>past.has(id));
   }
-  function dailySize(){try{const s=read().settings;return s.at>0?s.size:15;}catch{return 15;}}
+  // Reviews a day: 15, or 30 while reviews are overdue (due before today), so a backlog clears 30 a day, oldest first.
+  // A day keeps the size it started with: today's set, built at 30, keeps 30 after its overdue questions are answered.
+  const DAY_REVIEWS=15,BACKLOG_REVIEWS=30;
+  function dailySize(){
+    try{
+      const v=read(),today=day();
+      if(v.settings.at>0)return v.settings.size;
+      if(v.batch?.day===today&&!v.batch.extra&&v.batch.ids.length>DAY_REVIEWS)return BACKLOG_REVIEWS;
+      return due(v,today,false,true).length?BACKLOG_REVIEWS:DAY_REVIEWS;
+    }catch{return DAY_REVIEWS;}
+  }
   function cleanBatchAnswers(ids, rawAnswers){
     const idSet=new Set(ids),out={};
     for(const [rawId,a] of Object.entries(rawAnswers||{})){
@@ -148,16 +160,32 @@ window.HazzardReview = (() => {
     }
     return out;
   }
-  function nextBatch(all, official=false){
-    const today=day(),dueIds=official?officialDue(all):catalogDue(all),scope=official?'official':'today';
-    const size=dailySize(), yesterday=plus(today,-1), review=read();
+  // Due questions answered wrong yesterday: every review set serves them first.
+  function yesterdayMisses(all, dueIds, today=day()){
+    const yesterday=plus(today,-1), review=read();
     const answers=HazzardMCQ.readStore().answers, byId=new Map(all.map(q=>[q.id,q]));
-    const fresh=dueIds.filter(id=>{
+    return dueIds.filter(id=>{
       const r=review.items[id],q=byId.get(id);
       if(!r||!q||day(r.at)!==yesterday)return false;
       const a=HazzardChanged.priorAnswer(q,answers[id]);
       return a?.checked&&!q.accepted.includes(a.selected);
     });
+  }
+  // Clear overdue: while any review is overdue, every overdue review plus yesterday's misses (first), then oldest due
+  // first, no daily cap. One list for the set and for N on Today's line, so each answer in the set takes N down by one.
+  function overdueSet(all){
+    const today=day(),overdue=catalogDue(all,Date.now(),true);
+    return overdue.length?[...new Set([...yesterdayMisses(all,catalogDue(all),today),...overdue])]:[];
+  }
+  // Served as a Bonus set (fresh, kept in its history entry); its answers count as Today review answers.
+  function overdueBatch(all){
+    const ids=overdueSet(all);
+    return {scope:'today',day:day(),ids,totalDue:ids.length,position:0,answers:{},extra:true,overdue:true};
+  }
+  function nextBatch(all, official=false){
+    const today=day(),dueIds=official?officialDue(all):catalogDue(all),scope=official?'official':'today';
+    const size=dailySize();
+    const fresh=yesterdayMisses(all,dueIds,today);
     // Leave a place for an older due item even on a day with a full batch of new misses.
     const priority=fresh.slice(0, fresh.length<dueIds.length ? size-1 : size);
     const selected=new Set(priority);
@@ -323,5 +351,5 @@ window.HazzardReview = (() => {
     }catch{}
     return [...wrong.entries()].filter(([id])=>!corrected.has(id)||wrong.has(id)).sort((a,b)=>b[1]-a[1]).map(([id])=>id);
   }
-  return {KEY,STEPS,advance,day,plus,blank,withGradeTime,valid,canonical,read,merge,write,due,isDue,effectiveDue,dailySize,catalogDue,officialDue,todayBatch,nextBatch,rememberToday,batchStatus,remainingToday,nextDueDate,todaysMistakes,result,set};
+  return {KEY,STEPS,advance,day,plus,blank,withGradeTime,valid,canonical,read,merge,write,due,isDue,effectiveDue,dailySize,catalogDue,officialDue,todayBatch,nextBatch,overdueSet,overdueBatch,rememberToday,batchStatus,remainingToday,nextDueDate,todaysMistakes,result,set};
 })();

@@ -2,6 +2,13 @@
   "schema": 1,
   "releases": [
     {
+      "version": "v647",
+      "date": "2026-12-12",
+      "changes": [
+        "While reviews are overdue, Today has 40 questions (30 reviews, oldest first, and 10 new), and an 'Overdue reviews · N' line under Today opens Clear them, one set of every overdue review; an explanation's opening answer is bold again; a key note naming an option uses its on-screen letter."
+      ]
+    },
+    {
       "version": "v646",
       "date": "2026-12-11",
       "changes": [
