@@ -26,7 +26,9 @@ window.HazzardExamAttempts=(()=>{
     const size=sittingSize(s?.sitting),expected=basicIds(s?.sitting);
     if(!record(s)||!runOK(s.id)||!sittingOK(s.sitting)||!['running','submitting','submitted'].includes(s.status)||!stamp(s.at)||!stamp(s.startedAt)||!stamp(s.deadline)||s.deadline<=s.startedAt||s.deadline-s.startedAt>86400000||!Number.isInteger(s.position)||s.position<0||s.position>=size||!Array.isArray(s.ids)||s.ids.length!==size||new Set(s.ids).size!==size||!s.ids.every(idOK)||expected&&s.ids.some((id,i)=>id!==expected[i])||!record(s.answers)||!Object.entries(s.answers).every(([id,n])=>s.ids.includes(id)&&Number.isInteger(n)&&n>=0&&n<=4)||!Array.isArray(s.flags)||new Set(s.flags).size!==s.flags.length||!s.flags.every(id=>s.ids.includes(id)))return false;
     if(s.status==='running')return s.commit===null;
-    return validResult(v.history[s.id])&&record(s.commit)&&HazzardMCQ.validStore({version:1,answers:s.commit.answers})&&Object.keys(s.commit.answers).length===size&&Object.keys(s.commit.answers).every(id=>s.ids.includes(id))&&HazzardReview.valid(s.commit.review);
+    // Removing a blank result leaves its completed session untouched.
+    const result=v.history[s.id],removedBlank=s.status==='submitted'&&!Object.hasOwn(v.history,s.id)&&!Object.keys(s.answers).length;
+    return (validResult(result)||removedBlank)&&record(s.commit)&&HazzardMCQ.validStore({version:1,answers:s.commit.answers})&&Object.keys(s.commit.answers).length===size&&Object.keys(s.commit.answers).every(id=>s.ids.includes(id))&&HazzardReview.valid(s.commit.review);
   }
   function read(){const v=HazzardStorage.readProtected(KEY,empty);if(!valid(v))throw Error('Saved exam simulation is unreadable. Existing data has been kept.');return v;}
   function merge(a,b){
