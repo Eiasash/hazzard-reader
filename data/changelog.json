@@ -2,6 +2,13 @@
   "schema": 1,
   "releases": [
     {
+      "version": "v641",
+      "date": "2026-12-11",
+      "changes": [
+        "Pull down at the top of the installed reader to refresh. Reloading can apply a fully downloaded update."
+      ]
+    },
+    {
       "version": "v640",
       "date": "2026-12-11",
       "changes": [

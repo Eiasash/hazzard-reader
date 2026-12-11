@@ -4356,6 +4356,73 @@ document.addEventListener('reader-question-navigation',()=>{syncTrailButtons();i
     showFastScroll();
   };
 }
+if(matchMedia('(display-mode: standalone) and (pointer: coarse)').matches){
+  const indicator=document.createElement('div');
+  indicator.id='pullRefresh';
+  indicator.setAttribute('role','status');
+  indicator.hidden=true;
+  document.body.append(indicator);
+  const threshold=70;
+  let pull=null,blockedAtContact=false;
+  function blocked(){
+    return questionScreenOpen() || readerInputState.stroke?.selecting || window.browserSelectsReaderText?.() ||
+      !window.getSelection()?.isCollapsed || !!document.querySelector(
+        'dialog[open],[popover]:popover-open,#highlightEditor:not([hidden]),#mcqViewport[data-timed-exam]:not([hidden]),body.marking');
+  }
+  function reset(){
+    pull=null;
+    indicator.hidden=true;
+  }
+  // The reader can close a mark editor on pointerdown, before touchstart.
+  addEventListener('pointerdown',event=>{
+    if(event.pointerType==='touch'&&event.isPrimary)blockedAtContact=blocked();
+  },true);
+  addEventListener('touchstart',event=>{
+    reset();
+    const target=event.target;
+    if(event.touches.length!==1||blockedAtContact||blocked()||!target.closest?.('main')||
+       target.closest('button,a[href],summary,label,input,textarea,select,table,.table-wrap,.rehab-table,.mcq-lab-scroll'))return;
+    const scroller=target.closest('#readerScroll,#mcqViewport,#statsViewport')||document.scrollingElement;
+    if(scroller.scrollTop!==0)return;
+    for(let element=target;element&&element!==scroller&&element!==document.body;element=element.parentElement){
+      if(element.scrollWidth>element.clientWidth&&/auto|scroll/.test(getComputedStyle(element).overflowX))return;
+    }
+    const finger=event.touches[0];
+    pull={scroller,id:finger.identifier,x:finger.clientX,y:finger.clientY,dragging:false,ready:false};
+  },{capture:true,passive:true});
+  addEventListener('touchmove',event=>{
+    if(!pull)return;
+    const finger=event.touches[0];
+    if(event.touches.length!==1||finger.identifier!==pull.id||pull.scroller.scrollTop!==0||blocked()){
+      reset();return;
+    }
+    const dx=Math.abs(finger.clientX-pull.x),dy=finger.clientY-pull.y;
+    if(!pull.dragging&&Math.max(dx,Math.abs(dy))<6)return;
+    if(!event.cancelable||dy<=dx){
+      reset();return;
+    }
+    event.preventDefault();
+    pull.dragging=true;
+    pull.ready=dy>=threshold;
+    if(pull.ready&&indicator.hidden){
+      indicator.textContent='Release to refresh';
+      indicator.hidden=false;
+    }else if(!pull.ready)indicator.hidden=true;
+  },{capture:true,passive:false});
+  addEventListener('touchend',event=>{
+    const finger=event.changedTouches[0];
+    const refresh=pull?.ready&&finger.identifier===pull.id&&finger.clientY-pull.y>=threshold&&
+      pull.scroller.scrollTop===0&&!blocked();
+    reset();
+    if(refresh){
+      event.preventDefault();
+      indicator.textContent='Refreshing…';
+      indicator.hidden=false;
+      location.reload();
+    }
+  },{capture:true,passive:false});
+  addEventListener('touchcancel',reset,{capture:true,passive:true});
+}
 // Horizontal swipe left/right on a chapter page to switch between Read, Study and Questions.
 {
   let tabSwipe=null;
