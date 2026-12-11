@@ -1200,7 +1200,7 @@ window.HazzardMCQView = function({chapter,viewport,readerScroll,onShow,onNotes,o
           return;
         }
       }
-      if(browsing)return;
+      if(browsing){directoryRemember?.refresh();return;}
       const turn=++bodyTurn;
       window.HazzardAnswerHighlights?.attach(null);
       recoveringPlace ||= HazzardStorage.blocked(PLACE_KEY);
