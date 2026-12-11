@@ -350,7 +350,7 @@ window.HazzardPracticeDirectory = (() => {
     const prior=HazzardScreenResume.get(routeKey)||history.state?.hazzardDirectory||history.state?.hazzardSnapshot?.mcq?.directory||{};
     const selection=restoreFilters(chapter,params,prior);
     let interacted=false;
-    const page=element('div','mcq-page practice-directory'),results=element('div');
+    const page=element('div','mcq-page practice-directory'),results=element('div','directory-results');
     const status=element('p','directory-count');status.setAttribute('role','status');
     const tools=element('div','directory-tools'),start=element('a','directory-start','Start questions');
     const time=element('a','directory-time','Time this set');
