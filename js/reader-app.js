@@ -4616,16 +4616,21 @@ document.addEventListener('visibilitychange',()=>{if(!document.hidden)refreshSav
 // Home follows the last chapter actually read, across chapters.
 function resumeTodayBonus(){
   const visit=tabVisits.bonus,batch=visit?.state?.bonusBatch;
-  return batch?.day===HazzardReview.day()&&batch.ids.some(id=>!batch.answers[id]?.checked)&&openTabVisit(visit);
+  return batch?.day===HazzardReview.day()&&!batch.overdue&&batch.ids.some(id=>!batch.answers[id]?.checked)&&openTabVisit(visit);
 }
 function paintTodayProgress(daily){
    const left=daily?.left??null;
    const done=left===0;
    const label=left===null?'Questions could not load':done&&daily.total?'Done · '+daily.right+' / '+daily.total+' right':left+(left===1?' question left':' questions left');
+  const overdue=window.HazzardMCQ?.overdueLine?.(daily?.overdue||0)||'';
   for(const link of $$('[data-review-link]')){
     const count=link.querySelector('[data-practice-due]');
     if(count.textContent!==label)count.textContent=label;
     link.classList.toggle('nothing-due',done);
+    // Under each Today card: "Overdue reviews · N" with Clear them, gone when nothing is overdue.
+    const line=link.nextElementSibling?.matches('[data-today-overdue]')?link.nextElementSibling:null;
+    if(line&&line.dataset.todayOverdue!==String(daily?.overdue||0))line.remove();
+    if(overdue&&!link.nextElementSibling?.matches('[data-today-overdue]'))link.insertAdjacentHTML('afterend',overdue);
   }
   const answered=$('#homeAnsweredToday');
   answered.hidden=!daily?.answered;
