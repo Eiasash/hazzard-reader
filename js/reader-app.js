@@ -5481,6 +5481,11 @@ function paintTodayProgress(daily){
 }
 addEventListener('hazzard-today-progress',event=>paintTodayProgress(event.detail));
 let todayProgressLoad;
+let reviewRefreshTimer=0;
+function scheduleReviewRefresh(){
+  clearTimeout(reviewRefreshTimer);
+  reviewRefreshTimer=setTimeout(()=>window.requestIdleCallback?requestIdleCallback(refreshReview,{timeout:400}):refreshReview(),0);
+}
 function refreshReview(){
   try{
     if(HazzardMCQ.publishTodayProgress())return;
@@ -5490,7 +5495,7 @@ function refreshReview(){
       .catch(()=>paintTodayProgress(null)).finally(()=>{todayProgressLoad=null;});
   }catch{paintTodayProgress(null);}
 }
-for(const eventName of ['hazzard-reader-ready','focus','pageshow','hazzard-review-day','hazzard-practice-settings-change','hazzard-review-change','hazzard-bad-change','hazzard-plan-change'])addEventListener(eventName,()=>queueMicrotask(refreshReview));
+for(const eventName of ['hazzard-reader-ready','focus','pageshow','hazzard-review-day','hazzard-practice-settings-change','hazzard-review-change','hazzard-bad-change','hazzard-plan-change'])addEventListener(eventName,scheduleReviewRefresh);
 addEventListener('storage',event=>{if(!event.key||[HazzardReview.KEY,HazzardMCQ.KEY,HazzardMCQ.LOG_KEY,HazzardMCQ.BAD_KEY,HazzardMCQ.SETTINGS_KEY,HazzardMCQ.CURSORS_KEY].includes(event.key))refreshReview();});
 
 function refreshResume(){

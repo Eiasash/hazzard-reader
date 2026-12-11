@@ -1,4 +1,4 @@
-const CACHE_VERSION = 'v630';
+const CACHE_VERSION = 'v631';
 const freshLoader = !self.registration && new URL(self.location.href).searchParams.get('fresh') === '1';
 if (!freshLoader) importScripts('./js/reader-health.js');
 let activationMethod = 'last older tab closed';
@@ -254,6 +254,7 @@ async function populate(scope,cache,release,notify,{fresh=false,coreOnly=false,r
 
 // A tab-owned worker performs cold downloads. The serving slot never doubles as manual staging.
 async function prepareRelease(scope, notify, options={}){
+  verifiedCopy = null;
   const {fresh=false,cacheMode='no-store',control=null,recent=[]}=options;
   const prepare=async()=>{
     const release=await readRelease(scope,cacheMode);
@@ -342,7 +343,16 @@ async function verifyCoreHashes(cache) {
     if (await fingerprint(stored) !== file.sha256) throw new Error('Hash mismatch: ' + file.url);
   }
 }
-async function offlineStatus() {
+// The startup burst of status requests shares one check (4.7 MB of hashing) for two minutes; a download clears it.
+let verifiedCopy = null, verifiedAt = 0;
+function offlineStatus() {
+  if (!verifiedCopy || Date.now() - verifiedAt > 120000) {
+    verifiedAt = Date.now();
+    verifiedCopy = checkOfflineCopy().catch(error => { verifiedCopy = null; throw error; });
+  }
+  return verifiedCopy;
+}
+async function checkOfflineCopy() {
   const cache = await openShellCache();
   const ready = await cache.match(READY_URL);
   const status = ready && await ready.json();
