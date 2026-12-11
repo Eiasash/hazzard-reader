@@ -43,6 +43,7 @@ window.HazzardStudyHome = (() => {
   let homeSummary;
   function summary(){
     return homeSummary ||= (window.HazzardEarlyFetch?.get(window.HazzardHomeSummary)||fetch(window.HazzardHomeSummary)).then(async response=>{
+      await HazzardLoadScript('js/changed-questions.js');
       if(!response.ok)throw Error('Home data unavailable');
       const data=await response.json();
       const catalog=data.questions.map(([id,past,accepted,flags])=>({id,kind:past?'past':'practice',accepted,retired:!!(flags&1),content_changed:!!(flags&2)}));
@@ -113,6 +114,7 @@ window.HazzardStudyHome = (() => {
       HazzardMCQ.loadAliases()
     ]);
     if (ticket !== generation || element('desk').hidden) return;
+    await HazzardLoadScript('js/stats.js');
     const stores = HazzardStats.snapshot();
     const hasCatalog = catalog.status === 'fulfilled' && aliases.status === 'fulfilled';
     let answered = null, total = 0;

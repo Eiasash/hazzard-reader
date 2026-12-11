@@ -1,4 +1,12 @@
 #appTabs [data-tab="tools"], #headerNotebook { position:relative; }
+#chapterHeaderTitle:disabled{opacity:1;cursor:default}
+.exam-evidence{display:inline-flex;flex-wrap:wrap;gap:3px;max-width:100%;vertical-align:middle;margin:2px 4px;font:600 var(--type-small)/1.25 var(--ui)}
+.exam-evidence a{display:inline-flex;align-items:center;min-height:44px;padding:4px 7px;border:1px solid var(--exam);border-radius:8px;background:var(--exam-soft);color:var(--exam);text-decoration:none;box-sizing:border-box}
+.exam-return{flex:0 0 auto;z-index:5;padding:4px 12px;background:var(--page);border-top:1px solid var(--rule)}
+body #readerViewport>.exam-return{margin-block-end:var(--tabs-height,52px)}
+#readerViewport.has-exam-return>#readerScroll{padding-block-end:calc(16px * var(--fs,1))}
+.exam-return button{min-height:44px;font:600 var(--type-label) var(--ui)}
+.has-exam-return #readerScroll{scroll-padding-top:calc(var(--active-header-height,48px) + 8px)}
 #appTabs [data-tab="tools"].has-new-release::after { content:""; position:absolute; inset-block-start:4px; inset-inline-start:calc(50% + 7px); width:8px; height:8px; border-radius:50%; background:var(--action-fill,var(--accent)); box-shadow:0 0 0 2px var(--surface); }
 #panel[open][data-current-pane="tools"] { height:auto; max-block-size:calc(var(--vv-height) * .25); }
 #panel[open][data-current-pane="tools"] [data-pane="tools"] { display:grid; grid-template-columns:minmax(0,1fr) auto; align-content:start; column-gap:8px; }

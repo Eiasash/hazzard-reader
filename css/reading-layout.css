@@ -1,4 +1,9 @@
 /* Shared reading rhythm for Book, Summary and Key numbers. */
+.study-flashcards {
+  margin-block: .4em .7em;
+  min-block-size: 44px;
+}
+
 #copy[data-summary-mode=quick] [data-reading-full-only],
 #copy[data-summary-mode=full] [data-reading-quick-only],
 #copy .reading-past-list:not(.reading-revealed-target),
