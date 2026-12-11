@@ -2,6 +2,13 @@
   "schema": 1,
   "releases": [
     {
+      "version": "v633",
+      "date": "2026-12-11",
+      "changes": [
+        "Finishing the day's flashcards returns to Today's finish screen with your score and next step."
+      ]
+    },
+    {
       "version": "v632",
       "date": "2026-12-11",
       "changes": [
