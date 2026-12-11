@@ -21,14 +21,14 @@
 body :is(#mcqViewport,#statsViewport) .directory-types {margin-block:var(--s2)}
 body :is(#mcqViewport,#statsViewport) .directory-types button:disabled {opacity:.55}
 /* Questions sources are two toggles: on is a tinted pill with a check, off a plain outline. */
-body #mcqViewport .directory-types.source-toggles {gap:8px}
+body #mcqViewport .directory-types.source-toggles {display:flex;flex-wrap:wrap;align-items:center;gap:8px}
 body #mcqViewport .directory-types.source-toggles button {
-  display:inline-flex;align-items:center;gap:6px;padding:0 14px;border:1px solid var(--control);border-radius:999px;color:var(--ink);font-weight:400;
+  box-sizing:border-box;display:inline-flex;align-items:center;gap:6px;flex:0 0 auto;min-block-size:44px;margin:0;padding:0 14px;
+  border:1px solid var(--control);border-radius:999px;background:none;box-shadow:none;color:var(--ink);
+  font:400 var(--type-control)/1.2 var(--ui);white-space:nowrap;
 }
-body #mcqViewport .directory-types.source-toggles button[aria-pressed=true] {
-  background:var(--accent-soft)!important;border-color:var(--accent);color:var(--ink)!important;font-weight:700;box-shadow:none!important;
-}
-body #mcqViewport .directory-types.source-toggles .ic {stroke-width:2.6;color:var(--accent)}
+body #mcqViewport .directory-types.source-toggles button[aria-pressed=true] {background:var(--accent-soft);border-color:var(--accent);font-weight:700}
+body #mcqViewport .directory-types.source-toggles .ic {inline-size:18px;block-size:18px;fill:none;stroke:var(--accent);stroke-width:2.6}
 body #mcqViewport .directory-types.source-toggles [aria-pressed=false] .ic {display:none}
 .directory-count{font:400 var(--type-label)/1.45 var(--ui);color:var(--muted)}
 .directory-count {margin:1em 0 .4em}
