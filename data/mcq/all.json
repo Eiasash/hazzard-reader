@@ -229756,7 +229756,7 @@
       0
     ],
     "t": "2026-Jun-Subspec",
-    "explanation": "**Older adults with poor health meet target at HbA1c below 8.5% on empagliflozin.** Poor health includes nursing-home residence, moderate-to-severe dementia, end-stage illness, or at least two ADL impairments. Management prioritizes avoiding hypoglycemia and symptomatic hyperglycemia over strict glycemic control.\n\n**A. Continue current treatment.** HbA1c 8.1% meets target, and empagliflozin gives cardiorenal protection without hypoglycemia (p. 1571).\n**B. Add long-acting insulin.** An HbA1c of 8.1% already meets the poor-health target below 8.5%.\n**C. Stop Jardiance.** Stopping empagliflozin forfeits proven cardiovascular and renal protection in heart failure and CKD. SGLT-2 inhibitors are recommended at eGFR >=20 mL/min/1.73 m² and continued even lower.\n**D. Switch to metformin.** Metformin risks lactic acidosis in heart failure and is contraindicated below eGFR 30.\n\nReference · Hazzard 8e, pp. 1269, 1571, 1576, 1578, 1580, Tables 82-1, 99-6 and 99-11. ADA Standards of Care 2026. KDIGO CKD guideline 2024.",
+    "explanation": "**Older adults with poor health meet target at HbA1c below 8.5% on empagliflozin.** Poor health includes nursing-home residence, moderate-to-severe dementia, end-stage illness, or at least two ADL impairments. Management prioritizes avoiding hypoglycemia and symptomatic hyperglycemia over strict glycemic control.\n\n**A. Continue current treatment.** HbA1c 8.1% meets target, and empagliflozin gives cardiorenal protection without hypoglycemia (p. 1571).\n**B. Add long-acting insulin.** An HbA1c of 8.1% already meets the poor-health target below 8.5%.\n**C. Stop Jardiance.** Stopping empagliflozin forfeits proven cardiovascular and renal protection in heart failure and CKD. SGLT-2 inhibitors are recommended at eGFR >=20 mL/min/1.73 m² and continued even lower.\n**D. Switch to metformin.** Metformin risks lactic acidosis in heart failure and is contraindicated below eGFR 30.\n\nTrap: An HbA1c of 8.1% looks high enough to intensify, but in poor health the target is below 8.5%; adding insulin only raises hypoglycemia risk while empagliflozin protects heart and kidneys.\n\nReference · Hazzard 8e, pp. 1269, 1571, 1576, 1578, 1580, Tables 82-1, 99-6 and 99-11. ADA Standards of Care 2026. KDIGO CKD guideline 2024.",
     "ref": "Hazzard 8e · p. 1571 · Table 99-6",
     "images": [],
     "topic": 22,
@@ -229824,6 +229824,9 @@
         ]
       },
       {
+        "text": "\nTrap: An HbA1c of 8.1% looks high enough to intensify, but in poor health the target is below 8.5%; adding insulin only raises hypoglycemia risk while empagliflozin protects heart and kidneys."
+      },
+      {
         "text": "\nReference · Hazzard 8e, pp. 1269, 1571, 1576, 1578, 1580, Tables 82-1, 99-6 and 99-11. ADA Standards of Care 2026. KDIGO CKD guideline 2024."
       }
     ]
@@ -229844,7 +229847,7 @@
       2
     ],
     "t": "2026-Jun-Subspec",
-    "explanation": "**Clinical Frailty Scale grade 6 denotes needing help with outside activities, housekeeping, and bathing.** The nine-level scale ranges from 1 (very fit) to 9 (terminally ill) using activity, dependence, and prognosis. Minimal dressing help may occur at grade 6, whereas complete personal-care dependence begins at grade 7.\n\n**A. Clinical Frailty Scale 2.** Grade 2 describes fit adults without active disease who exercise or stay active.\n**B. Clinical Frailty Scale 4.** Grade 4 indicates very mild frailty, where symptoms slow activities without daily dependence.\n**C. Clinical Frailty Scale 6.** Needing help outside, with housework, bathing, and shoes defines moderate frailty (grade 6) (p. 124,621). Requiring assistance with bathing marks the key transition into Clinical Frailty Scale grade 6.\n**D. Clinical Frailty Scale 8.** Grade 8 denotes complete personal-care dependence approaching the end of life. Partial help with bathing and shoes stops short of severe dependence.",
+    "explanation": "**Clinical Frailty Scale grade 6 denotes needing help with outside activities, housekeeping, and bathing.** The nine-level scale ranges from 1 (very fit) to 9 (terminally ill) using activity, dependence, and prognosis. Minimal dressing help may occur at grade 6, whereas complete personal-care dependence begins at grade 7.\n\n**A. Clinical Frailty Scale 2.** Grade 2 describes fit adults without active disease who exercise or stay active.\n**B. Clinical Frailty Scale 4.** Grade 4 indicates very mild frailty, where symptoms slow activities without daily dependence.\n**C. Clinical Frailty Scale 6.** Needing help outside, with housework, bathing, and shoes defines moderate frailty (grade 6) (p. 124,621). Requiring assistance with bathing marks the key transition into Clinical Frailty Scale grade 6.\n**D. Clinical Frailty Scale 8.** Grade 8 denotes complete personal-care dependence approaching the end of life. Partial help with bathing and shoes stops short of severe dependence.\n\nTrap: Living alone and walking independently suggest very mild frailty, but level 4 means no daily dependence; needing help outdoors, with housework and with bathing is level 6.",
     "ref": "Hazzard 8e · p. 124,621 · Figure 8-2, Table 42-3",
     "images": [],
     "topic": 3,
@@ -229910,6 +229913,9 @@
             0
           ]
         ]
+      },
+      {
+        "text": "\nTrap: Living alone and walking independently suggest very mild frailty, but level 4 means no daily dependence; needing help outdoors, with housework and with bathing is level 6."
       }
     ]
   },
@@ -230547,7 +230553,7 @@
       2
     ],
     "t": "2026-Jun-Subspec",
-    "explanation": "**במקרה דחוף ללא כשירות להסכמה, מיופה הכוח המתמשך רשאי להסכים זמנית לפני אישור הפעלה.** האישה מציגה את ייפוי הכוח ומתחייבת להגיש בהקדם הצהרה להפעלתו לאפוטרופוס הכללי, תוך תיעוד ברשומה הרפואית. תנאי לכך הוא שייפוי הכוח חל על עניינים רפואיים ותואם את רצון הממנה.\n\n**א. החתמת שלושה רופאים.** הסכמת שלושה רופאים מיועדת למצב חירום כשאין אפשרות לקבל הסכמה ממטופל או ממיופה כוח.\n**ב. מינוי האישה כאפוטרופוס.** בית המשפט לא ימנה אפוטרופוס לבגיר שהפקיד ייפוי כוח מתמשך באותם עניינים.\n**ג. בקשת הפעלה והחתמת האישה.** מגישים בקשה להפעלת ייפוי הכוח ומסתמכים זמנית על הסכמת האישה והתחייבותה (סעיפים 32י).\n**ד. מינוי מקבלת החלטות זמנית.** מינוי מקבל החלטות זמני משמש חלופה במצב דחוף רק כשאין ייפוי כוח מתמשך.\n\nאסמכתא · חוק הכשרות המשפטית והאפוטרופסות (סעיפים 32י, 32יט, 33א) וחוק זכויות החולה (סעיפים 13–15 והתוספת הראשונה).",
+    "explanation": "**במקרה דחוף ללא כשירות להסכמה, מיופה הכוח המתמשך רשאי להסכים זמנית לפני אישור הפעלה.** האישה מציגה את ייפוי הכוח ומתחייבת להגיש בהקדם הצהרה להפעלתו לאפוטרופוס הכללי, תוך תיעוד ברשומה הרפואית. תנאי לכך הוא שייפוי הכוח חל על עניינים רפואיים ותואם את רצון הממנה.\n\n**א. החתמת שלושה רופאים.** הסכמת שלושה רופאים מיועדת למצב חירום כשאין אפשרות לקבל הסכמה ממטופל או ממיופה כוח.\n**ב. מינוי האישה כאפוטרופוס.** בית המשפט לא ימנה אפוטרופוס לבגיר שהפקיד ייפוי כוח מתמשך באותם עניינים.\n**ג. בקשת הפעלה והחתמת האישה.** מגישים בקשה להפעלת ייפוי הכוח ומסתמכים זמנית על הסכמת האישה והתחייבותה (סעיפים 32י).\n**ד. מינוי מקבלת החלטות זמנית.** מינוי מקבל החלטות זמני משמש חלופה במצב דחוף רק כשאין ייפוי כוח מתמשך.\n\nמלכודת: הסכמת שלושה רופאים נראית כפתרון למצב דחוף, אך היא מיועדת למצב שבו אין גם מיופה כוח; כאן האישה מסכימה זמנית ומתחייבת להגיש בקשה להפעלת ייפוי הכוח.\n\nאסמכתא · חוק הכשרות המשפטית והאפוטרופסות (סעיפים 32י, 32יט, 33א) וחוק זכויות החולה (סעיפים 13–15 והתוספת הראשונה).",
     "ref": "חוזר משרד הבריאות — הפעלת ייפוי כוח מתמשך",
     "images": [],
     "topic": 32,
@@ -230612,6 +230618,9 @@
             0
           ]
         ]
+      },
+      {
+        "text": "\nמלכודת: הסכמת שלושה רופאים נראית כפתרון למצב דחוף, אך היא מיועדת למצב שבו אין גם מיופה כוח; כאן האישה מסכימה זמנית ומתחייבת להגיש בקשה להפעלת ייפוי הכוח."
       },
       {
         "text": "\nאסמכתא · חוק הכשרות המשפטית והאפוטרופסות (סעיפים 32י, 32יט, 33א) וחוק זכויות החולה (סעיפים 13–15 והתוספת הראשונה)."
@@ -230989,7 +230998,7 @@
       2
     ],
     "t": "2026-Jun-Subspec",
-    "explanation": "**Initial amiodarone-induced thyrotoxicosis therapy often combines corticosteroids, methimazole, and a beta blocker.** Corticosteroids treat destructive thyroiditis, while methimazole blocks hormone synthesis when etiology is uncertain. Beta blockers rapidly control adrenergic symptoms, and amiodarone is usually continued initially.\n\n**A. Corticosteroids.** Glucocorticoids treat destructive thyroiditis releasing preformed hormone from a normal gland (p. 1547). Destructive thyroiditis is likely when no prior thyroid disease is known.\n**B. Methimazole.** Methimazole blocks hormone synthesis when iodine overload triggers overproduction in nodular goiter (p. 1547).\n**C. Beta blocker.** Beta blockers rapidly control tachycardia and adrenergic symptoms regardless of subtype (p. 1547). Beta blockade also protects against thyrotoxic atrial fibrillation before antithyroid drugs act.\n**D. Total thyroidectomy.** Surgery rapidly achieves euthyroidism, but high operative risk reserves thyroidectomy for refractory cases.",
+    "explanation": "**Initial amiodarone-induced thyrotoxicosis therapy often combines corticosteroids, methimazole, and a beta blocker.** Corticosteroids treat destructive thyroiditis, while methimazole blocks hormone synthesis when etiology is uncertain. Beta blockers rapidly control adrenergic symptoms, and amiodarone is usually continued initially.\n\n**A. Corticosteroids.** Glucocorticoids treat destructive thyroiditis releasing preformed hormone from a normal gland (p. 1547). Destructive thyroiditis is likely when no prior thyroid disease is known.\n**B. Methimazole.** Methimazole blocks hormone synthesis when iodine overload triggers overproduction in nodular goiter (p. 1547).\n**C. Beta blocker.** Beta blockers rapidly control tachycardia and adrenergic symptoms regardless of subtype (p. 1547). Beta blockade also protects against thyrotoxic atrial fibrillation before antithyroid drugs act.\n**D. Total thyroidectomy.** Surgery rapidly achieves euthyroidism, but high operative risk reserves thyroidectomy for refractory cases.\n\nTrap: Thyroidectomy promises a quick cure, but its operative risk reserves it for refractory cases; initial therapy combines a beta blocker with corticosteroids and methimazole when the type is uncertain.",
     "ref": "Hazzard 8e · p. 1547",
     "images": [],
     "topic": 23,
@@ -231067,6 +231076,9 @@
             0
           ]
         ]
+      },
+      {
+        "text": "\nTrap: Thyroidectomy promises a quick cure, but its operative risk reserves it for refractory cases; initial therapy combines a beta blocker with corticosteroids and methimazole when the type is uncertain."
       }
     ]
   },
@@ -231086,7 +231098,7 @@
       0
     ],
     "t": "2026-Jun-Subspec",
-    "explanation": "**SSRIs such as sertraline are first-line antidepressants for older adults with coronary disease.** Antidepressant classes share similar efficacy, so SSRIs are chosen to avoid tricyclic cardiac conduction delays and anticholinergic toxicity. Therapy starts low and titrates slowly while monitoring for hyponatremia.\n\n**A. Sertraline.** Sertraline is a well-tolerated first-line SSRI with fewer drug interactions than fluoxetine (p. 929).\n**B. Quetiapine.** Quetiapine is an atypical antipsychotic reserved as an add-on for resistant depression.\n**C. Bupropion.** Bupropion is a second-line antidepressant rather than first-line choice in cardiac disease.\n**D. Amitriptyline.** Tricyclic antidepressants are avoided in older adults, especially with ischemic heart disease.",
+    "explanation": "**SSRIs such as sertraline are first-line antidepressants for older adults with coronary disease.** Antidepressant classes share similar efficacy, so SSRIs are chosen to avoid tricyclic cardiac conduction delays and anticholinergic toxicity. Therapy starts low and titrates slowly while monitoring for hyponatremia.\n\n**A. Sertraline.** Sertraline is a well-tolerated first-line SSRI with fewer drug interactions than fluoxetine (p. 929).\n**B. Quetiapine.** Quetiapine is an atypical antipsychotic reserved as an add-on for resistant depression.\n**C. Bupropion.** Bupropion is a second-line antidepressant rather than first-line choice in cardiac disease.\n**D. Amitriptyline.** Tricyclic antidepressants are avoided in older adults, especially with ischemic heart disease.\n\nTrap: Low energy and psychomotor slowing tempt toward an activating drug such as bupropion, but it is second-line in cardiac disease; sertraline is the first-line SSRI.",
     "ref": "Hazzard 8e · p. 929",
     "images": [],
     "topic": 7,
@@ -231160,6 +231172,9 @@
             0
           ]
         ]
+      },
+      {
+        "text": "\nTrap: Low energy and psychomotor slowing tempt toward an activating drug such as bupropion, but it is second-line in cardiac disease; sertraline is the first-line SSRI."
       }
     ]
   },
@@ -231270,7 +231285,7 @@
       3
     ],
     "t": "2026-Jun-Subspec",
-    "explanation": "**Proximal weakness with hyporeflexia and small-cell lung cancer indicates Lambert–Eaton myasthenic syndrome (LEMS).** LEMS results from autoantibodies against presynaptic P/Q-type voltage-gated calcium channels, impairing acetylcholine release and causing autonomic symptoms like dry mouth and orthostasis. Treatment targets the underlying tumor alongside 3,4-diaminopyridine and pyridostigmine.\n\n**A. Acetylcholine-receptor antibodies.** Acetylcholine-receptor antibodies occur in generalized myasthenia gravis, which features fluctuating ocular or bulbar weakness.\n**B. Travel and market food.** Foodborne botulism causes acute descending bulbar paralysis within days with dilated pupils or ileus.\n**C. Exophthalmos and low TSH.** Proptosis and suppressed TSH indicate Graves thyrotoxic myopathy rather than paraneoplastic LEMS.\n**D. Orthostasis and dry mouth.** Autonomic dysfunction such as dry mouth and orthostasis is a classic hallmark of LEMS (p. 3628).",
+    "explanation": "**Proximal weakness with hyporeflexia and small-cell lung cancer indicates Lambert–Eaton myasthenic syndrome (LEMS).** LEMS results from autoantibodies against presynaptic P/Q-type voltage-gated calcium channels, impairing acetylcholine release and causing autonomic symptoms like dry mouth and orthostasis. Treatment targets the underlying tumor alongside 3,4-diaminopyridine and pyridostigmine.\n\n**A. Acetylcholine-receptor antibodies.** Acetylcholine-receptor antibodies occur in generalized myasthenia gravis, which features fluctuating ocular or bulbar weakness.\n**B. Travel and market food.** Foodborne botulism causes acute descending bulbar paralysis within days with dilated pupils or ileus.\n**C. Exophthalmos and low TSH.** Proptosis and suppressed TSH indicate Graves thyrotoxic myopathy rather than paraneoplastic LEMS.\n**D. Orthostasis and dry mouth.** Autonomic dysfunction such as dry mouth and orthostasis is a classic hallmark of LEMS (p. 3628).\n\nTrap: Proximal weakness suggests myasthenia and its acetylcholine-receptor antibodies, but hyporeflexia with small-cell lung cancer points to Lambert-Eaton syndrome, where dry mouth and orthostasis are hallmarks.",
     "ref": "Harrison · ch. 459 · p. 3628",
     "images": [],
     "topic": 26,
@@ -231335,6 +231350,9 @@
             0
           ]
         ]
+      },
+      {
+        "text": "\nTrap: Proximal weakness suggests myasthenia and its acetylcholine-receptor antibodies, but hyporeflexia with small-cell lung cancer points to Lambert-Eaton syndrome, where dry mouth and orthostasis are hallmarks."
       }
     ]
   },
@@ -231354,7 +231372,7 @@
       2
     ],
     "t": "2026-Jun-Subspec",
-    "explanation": "**Duloxetine can elevate blood pressure and requires baseline and periodic blood pressure monitoring.** Clinicians should avoid duloxetine in patients with uncontrolled hypertension. Other neuropathic pain drugs require distinct checks: sodium for carbamazepine, anticholinergic burden for tricyclics, and renal dosing for pregabalin.\n\n**A. Amitriptyline: heart rate monitoring.** Amitriptyline causes anticholinergic tachycardia, dry mouth, constipation, and urinary retention rather than bradycardia.\n**B. Carbamazepine: potassium monitoring.** Carbamazepine primarily causes hyponatremia through SIADH rather than hypokalemia. Recommended monitoring includes serum sodium, blood counts, drug levels, and hepatic and renal tests.\n**C. Duloxetine: blood pressure monitoring.** Duloxetine and other SNRIs raise systolic and diastolic blood pressure dose-dependently (p. 1064-1065). Blood pressure should be measured before initiating duloxetine and periodically during treatment.\n**D. Pregabalin: liver function tests.** Pregabalin requires renal dose adjustment rather than routine hepatic monitoring. Pregabalin mainly causes sedation, dizziness, and peripheral edema, whereas carbamazepine requires liver testing.",
+    "explanation": "**Duloxetine can elevate blood pressure and requires baseline and periodic blood pressure monitoring.** Clinicians should avoid duloxetine in patients with uncontrolled hypertension. Other neuropathic pain drugs require distinct checks: sodium for carbamazepine, anticholinergic burden for tricyclics, and renal dosing for pregabalin.\n\n**A. Amitriptyline: heart rate monitoring.** Amitriptyline causes anticholinergic tachycardia, dry mouth, constipation, and urinary retention rather than bradycardia.\n**B. Carbamazepine: potassium monitoring.** Carbamazepine primarily causes hyponatremia through SIADH rather than hypokalemia. Recommended monitoring includes serum sodium, blood counts, drug levels, and hepatic and renal tests.\n**C. Duloxetine: blood pressure monitoring.** Duloxetine and other SNRIs raise systolic and diastolic blood pressure dose-dependently (p. 1064-1065). Blood pressure should be measured before initiating duloxetine and periodically during treatment.\n**D. Pregabalin: liver function tests.** Pregabalin requires renal dose adjustment rather than routine hepatic monitoring. Pregabalin mainly causes sedation, dizziness, and peripheral edema, whereas carbamazepine requires liver testing.\n\nTrap: Carbamazepine does need electrolyte monitoring, but for hyponatremia from SIADH, not hypokalemia; duloxetine is the drug whose blood pressure must be checked.",
     "ref": "Hazzard 8e · p. 1064-1065",
     "images": [],
     "topic": 14,
@@ -231420,6 +231438,9 @@
             0
           ]
         ]
+      },
+      {
+        "text": "\nTrap: Carbamazepine does need electrolyte monitoring, but for hyponatremia from SIADH, not hypokalemia; duloxetine is the drug whose blood pressure must be checked."
       }
     ]
   },
@@ -231619,7 +231640,7 @@
       0
     ],
     "t": "2026-Jun-Subspec",
-    "explanation": "**In end-of-life delirium, reserve benzodiazepines as add-on sedation for severe agitation refractory to antipsychotics.** Haloperidol remains the typical first-line pharmacologic agent when medication is needed. Because palliative sedation reduces meaningful family interaction and risks respiratory depression, the decision is made together with the family.\n\n**A. Add-on for extreme refractory agitation.** When first- and second-line neuroleptics fail against terminal agitation, benzodiazepine sedation is added (p. 889).\n**B. Avoid for anticholinergic burden.** Benzodiazepines cause sedation and worsen confusion, but they are not anticholinergic drugs.\n**C. Only without background dementia.** Background dementia does not bar benzodiazepine sedation when care goals prioritize comfort.\n**D. First-line before haloperidol.** Haloperidol is the standard first-line medication for terminal delirium, not benzodiazepines.",
+    "explanation": "**In end-of-life delirium, reserve benzodiazepines as add-on sedation for severe agitation refractory to antipsychotics.** Haloperidol remains the typical first-line pharmacologic agent when medication is needed. Because palliative sedation reduces meaningful family interaction and risks respiratory depression, the decision is made together with the family.\n\n**A. Add-on for extreme refractory agitation.** When first- and second-line neuroleptics fail against terminal agitation, benzodiazepine sedation is added (p. 889).\n**B. Avoid for anticholinergic burden.** Benzodiazepines cause sedation and worsen confusion, but they are not anticholinergic drugs.\n**C. Only without background dementia.** Background dementia does not bar benzodiazepine sedation when care goals prioritize comfort.\n**D. First-line before haloperidol.** Haloperidol is the standard first-line medication for terminal delirium, not benzodiazepines.\n\nTrap: Avoiding benzodiazepines in delirium is the usual rule, but they are not anticholinergic, and at the end of life they serve as add-on sedation for agitation refractory to antipsychotics.",
     "ref": "Hazzard 8e · p. 889",
     "images": [],
     "topic": 8,
@@ -231685,6 +231706,9 @@
             0
           ]
         ]
+      },
+      {
+        "text": "\nTrap: Avoiding benzodiazepines in delirium is the usual rule, but they are not anticholinergic, and at the end of life they serve as add-on sedation for agitation refractory to antipsychotics."
       }
     ]
   },
@@ -232313,7 +232337,7 @@
       1
     ],
     "t": "2026-Jun-Subspec",
-    "explanation": "**Meeting both vascular impairment and Alzheimer criteria establishes a diagnosis of mixed dementia.** Under VasCog-2-WSO, lateralizing signs and four lacunes fulfill vascular clinical and imaging criteria. Positive CSF tau confirms Alzheimer pathology, whereas one APOE ε4 allele only raises risk.\n\n**A. Alzheimer dementia.** Substantial cerebrovascular disease precludes diagnosing probable Alzheimer dementia alone. Four lacunes and focal lateralizing signs indicate vascular involvement.\n**B. Mixed vascular and Alzheimer dementia.** Vascular criteria and an Alzheimer CSF tau biomarker are present together. Clinical lateralizing signs, multiple lacunes, and positive tau reflect mixed causation.\n**C. Mixed Lewy body and vascular.** Lewy body dementia requires core features such as parkinsonism or visual hallucinations. Fluctuations, REM sleep behavior disorder, and parkinsonism are absent in this patient.\n**D. Vascular dementia.** Positive CSF tau shows vascular disease is not the sole etiology.",
+    "explanation": "**Meeting both vascular impairment and Alzheimer criteria establishes a diagnosis of mixed dementia.** Under VasCog-2-WSO, lateralizing signs and four lacunes fulfill vascular clinical and imaging criteria. Positive CSF tau confirms Alzheimer pathology, whereas one APOE ε4 allele only raises risk.\n\n**A. Alzheimer dementia.** Substantial cerebrovascular disease precludes diagnosing probable Alzheimer dementia alone. Four lacunes and focal lateralizing signs indicate vascular involvement.\n**B. Mixed vascular and Alzheimer dementia.** Vascular criteria and an Alzheimer CSF tau biomarker are present together. Clinical lateralizing signs, multiple lacunes, and positive tau reflect mixed causation.\n**C. Mixed Lewy body and vascular.** Lewy body dementia requires core features such as parkinsonism or visual hallucinations. Fluctuations, REM sleep behavior disorder, and parkinsonism are absent in this patient.\n**D. Vascular dementia.** Positive CSF tau shows vascular disease is not the sole etiology.\n\nTrap: Four lacunes with lateralizing signs make vascular dementia tempting, but positive CSF tau shows vascular disease is not the sole cause; meeting both sets of criteria means mixed dementia.",
     "ref": "Revised Diagnostic Criteria for Vascular Cognitive Impairment and Dementia—The VasCog-2-WSO Criteria. JAMA Neurology (supplied article 2)",
     "images": [],
     "topic": 6,
@@ -232378,6 +232402,9 @@
             0
           ]
         ]
+      },
+      {
+        "text": "\nTrap: Four lacunes with lateralizing signs make vascular dementia tempting, but positive CSF tau shows vascular disease is not the sole cause; meeting both sets of criteria means mixed dementia."
       }
     ]
   },
@@ -232664,7 +232691,7 @@
       3
     ],
     "t": "2026-Jun-Subspec",
-    "explanation": "**Hold a cane opposite the weak leg and advance the cane with that leg.** With mild left hip abductor weakness and turning instability without weight-bearing deficits, a single-point cane belongs in the right hand. Widening the base of support improves balance and proprioception.\n\n**A. No assistive device.** Instability on turns demonstrates a clear need for balance support. A cane enhances postural stability by widening the base of support.\n**B. Single-point cane, left hand.** Holding a cane on the weak left side produces an abnormal gait pattern. Same-side cane use restricts hip and knee motion while unloading the wrong leg.\n**C. Quad cane, left hand.** A heavier quad cane increases tripping risk and suits heavy weight-bearing deficits. Holding any cane in the ipsilateral left hand also disrupts normal gait.\n**D. Single-point cane, right hand.** Held in the right hand, a single-point cane compensates for left hip weakness (p. 827-828). Advancing the cane together with the left leg preserves normal gait and balance.",
+    "explanation": "**Hold a cane opposite the weak leg and advance the cane with that leg.** With mild left hip abductor weakness and turning instability without weight-bearing deficits, a single-point cane belongs in the right hand. Widening the base of support improves balance and proprioception.\n\n**A. No assistive device.** Instability on turns demonstrates a clear need for balance support. A cane enhances postural stability by widening the base of support.\n**B. Single-point cane, left hand.** Holding a cane on the weak left side produces an abnormal gait pattern. Same-side cane use restricts hip and knee motion while unloading the wrong leg.\n**C. Quad cane, left hand.** A heavier quad cane increases tripping risk and suits heavy weight-bearing deficits. Holding any cane in the ipsilateral left hand also disrupts normal gait.\n**D. Single-point cane, right hand.** Held in the right hand, a single-point cane compensates for left hip weakness (p. 827-828). Advancing the cane together with the left leg preserves normal gait and balance.\n\nTrap: Putting the cane on the weak left side feels intuitive, but it produces an abnormal gait; the cane goes in the right hand and advances with the left leg.",
     "ref": "Hazzard 8e · p. 827-828 · Table 55-5",
     "images": [],
     "topic": 36,
@@ -232730,6 +232757,9 @@
             0
           ]
         ]
+      },
+      {
+        "text": "\nTrap: Putting the cane on the weak left side feels intuitive, but it produces an abnormal gait; the cane goes in the right hand and advances with the left leg."
       }
     ]
   },
@@ -232837,7 +232867,7 @@
       3
     ],
     "t": "2026-Jun-Subspec",
-    "explanation": "**Concomitant severe coronary disease favors surgical valve replacement to allow simultaneous bypass grafting.** Choosing between SAVR and TAVR weighs life expectancy, frailty, anatomy, and comorbidities. Higher surgical risk or prior chest irradiation favors TAVR, whereas three-vessel disease favors SAVR.\n\n**A. TAVR for heart failure.** SAVR and TAVR similarly improve heart failure symptoms and quality of life.\n**B. SAVR after chest irradiation.** Prior chest irradiation favors TAVR because mediastinal scarring raises surgical operative risk.\n**C. TAVR to avoid pacemaker.** Severe comorbidities do favor TAVR, but the pacemaker rationale is reversed.\n**D. SAVR with three-vessel disease.** Severe aortic stenosis with three-vessel coronary disease favors surgical valve replacement (p. 1153). Surgeons can perform valve replacement and coronary bypass in one operation.",
+    "explanation": "**Concomitant severe coronary disease favors surgical valve replacement to allow simultaneous bypass grafting.** Choosing between SAVR and TAVR weighs life expectancy, frailty, anatomy, and comorbidities. Higher surgical risk or prior chest irradiation favors TAVR, whereas three-vessel disease favors SAVR.\n\n**A. TAVR for heart failure.** SAVR and TAVR similarly improve heart failure symptoms and quality of life.\n**B. SAVR after chest irradiation.** Prior chest irradiation favors TAVR because mediastinal scarring raises surgical operative risk.\n**C. TAVR to avoid pacemaker.** Severe comorbidities do favor TAVR, but the pacemaker rationale is reversed.\n**D. SAVR with three-vessel disease.** Severe aortic stenosis with three-vessel coronary disease favors surgical valve replacement (p. 1153). Surgeons can perform valve replacement and coronary bypass in one operation.\n\nTrap: Prior chest irradiation can sound like a reason for surgery, but mediastinal scarring raises operative risk and favors TAVR; three-vessel coronary disease is what favors surgical replacement.",
     "ref": "Hazzard 8e · p. 1153 · Table 75-3",
     "images": [],
     "topic": 52,
@@ -232904,6 +232934,9 @@
             0
           ]
         ]
+      },
+      {
+        "text": "\nTrap: Prior chest irradiation can sound like a reason for surgery, but mediastinal scarring raises operative risk and favors TAVR; three-vessel coronary disease is what favors surgical replacement."
       }
     ]
   },
@@ -232923,7 +232956,7 @@
       1
     ],
     "t": "2026-Jun-Subspec",
-    "explanation": "**Frailty independently predicts hospitalization, disability, institutionalization, and death beyond chronic disease diagnoses.** Frailty reflects diminished physiologic reserve and evolves with aging rather than solely representing multimorbidity. Assessing frailty helps guide medical and surgical treatment decisions.\n\n**A. Only in advanced disease.** Frailty can arise primarily with aging or in earlier chronic disease stages. Chronic conditions such as early kidney disease double frailty risk before end-stage failure.\n**B. Independent risk for adverse outcomes.** Frailty independently predicts hospitalization, disability, and mortality across chronic illnesses (p. 616-617). Elevated risk persists within single diseases like heart failure and renal failure.\n**C. Unrelated to cognition.** Cognitive impairment occurs more frequently in frail older adults. Frailty also raises the risk of future cognitive decline and dementia.\n**D. No effect on treatment.** Assessing frailty is essential to guide medical and surgical treatment planning. Frail surgical patients face higher complication rates, longer hospital stays, and mortality.\n\nReference · Hazzard 8e, pp. 616–617, 619–620, 626–628, Table 42-4.",
+    "explanation": "**Frailty independently predicts hospitalization, disability, institutionalization, and death beyond chronic disease diagnoses.** Frailty reflects diminished physiologic reserve and evolves with aging rather than solely representing multimorbidity. Assessing frailty helps guide medical and surgical treatment decisions.\n\n**A. Only in advanced disease.** Frailty can arise primarily with aging or in earlier chronic disease stages. Chronic conditions such as early kidney disease double frailty risk before end-stage failure.\n**B. Independent risk for adverse outcomes.** Frailty independently predicts hospitalization, disability, and mortality across chronic illnesses (p. 616-617). Elevated risk persists within single diseases like heart failure and renal failure.\n**C. Unrelated to cognition.** Cognitive impairment occurs more frequently in frail older adults. Frailty also raises the risk of future cognitive decline and dementia.\n**D. No effect on treatment.** Assessing frailty is essential to guide medical and surgical treatment planning. Frail surgical patients face higher complication rates, longer hospital stays, and mortality.\n\nTrap: Frailty is easily seen as end-stage disease, but it can arise with aging or early in chronic disease, such as early kidney disease, and independently predicts hospitalization, disability and death.\n\nReference · Hazzard 8e, pp. 616–617, 619–620, 626–628, Table 42-4.",
     "ref": "Hazzard 8e · p. 616-617",
     "images": [],
     "topic": 3,
@@ -232991,6 +233024,9 @@
         ]
       },
       {
+        "text": "\nTrap: Frailty is easily seen as end-stage disease, but it can arise with aging or early in chronic disease, such as early kidney disease, and independently predicts hospitalization, disability and death."
+      },
+      {
         "text": "\nReference · Hazzard 8e, pp. 616–617, 619–620, 626–628, Table 42-4."
       }
     ]
@@ -233012,7 +233048,7 @@
       2
     ],
     "t": "2026-Jun-Subspec",
-    "explanation": "**Revised Alzheimer criteria distinguish stages 2 and 3 by normal versus impaired cognitive testing.** Three years of memory decline with preserved daily independence and positive CSF p-tau181 place him in stage 2 or 3. A MoCA of 23/30 falls below the 26 cutoff (stage 3) yet may fit age- and education-adjusted norms (stage 2).\n\n**A. Alzheimer stage 1.** Stage 1 requires biomarker positivity without subjective or objective cognitive decline.\n**B. Alzheimer stage 2.** Stage 2 features transitional decline with full independence and expected-range cognitive testing (pp. 122, 895, 906–907, 909).\n**C. Alzheimer stage 3.** Stage 3 pairs cognitive decline and preserved independence with impaired objective testing (pp. 122, 895, 906–907, 909). Stage 3 applies when MoCA 23/30 is judged below the 26 cutoff.\n**D. Alzheimer stage 4.** Stage 4 represents mild dementia with impaired instrumental daily activities. Preserved independence in medications, driving, and volunteering rules out stage 4.\n\nReference · Hazzard 8e, pp. 122, 895, 906–907, 909, Table 8-4. Alzheimer's Association Workgroup, Revised criteria for diagnosis and stagi. MoCA scoring: mocacognition.com FAQ; Nasreddine et al. J Am Geriatr Soc 20.",
+    "explanation": "**Revised Alzheimer criteria distinguish stages 2 and 3 by normal versus impaired cognitive testing.** Three years of memory decline with preserved daily independence and positive CSF p-tau181 place him in stage 2 or 3. A MoCA of 23/30 falls below the 26 cutoff (stage 3) yet may fit age- and education-adjusted norms (stage 2).\n\n**A. Alzheimer stage 1.** Stage 1 requires biomarker positivity without subjective or objective cognitive decline.\n**B. Alzheimer stage 2.** Stage 2 features transitional decline with full independence and expected-range cognitive testing (pp. 122, 895, 906–907, 909).\n**C. Alzheimer stage 3.** Stage 3 pairs cognitive decline and preserved independence with impaired objective testing (pp. 122, 895, 906–907, 909). Stage 3 applies when MoCA 23/30 is judged below the 26 cutoff.\n**D. Alzheimer stage 4.** Stage 4 represents mild dementia with impaired instrumental daily activities. Preserved independence in medications, driving, and volunteering rules out stage 4.\n\nTrap: Memory loss with a MoCA of 23 suggests mild dementia, but stage 4 needs impaired instrumental activities; managing medications, driving and volunteering keep him at stage 2 or 3.\n\nReference · Hazzard 8e, pp. 122, 895, 906–907, 909, Table 8-4. Alzheimer's Association Workgroup, Revised criteria for diagnosis and stagi. MoCA scoring: mocacognition.com FAQ; Nasreddine et al. J Am Geriatr Soc 20.",
     "ref": "Revised criteria for diagnosis and staging of Alzheimer’s disease (supplied article 4; Table 6 for Q73)",
     "images": [],
     "topic": 6,
@@ -233088,6 +233124,9 @@
             0
           ]
         ]
+      },
+      {
+        "text": "\nTrap: Memory loss with a MoCA of 23 suggests mild dementia, but stage 4 needs impaired instrumental activities; managing medications, driving and volunteering keep him at stage 2 or 3."
       },
       {
         "text": "\nReference · Hazzard 8e, pp. 122, 895, 906–907, 909, Table 8-4. Alzheimer's Association Workgroup, Revised criteria for diagnosis and stagi. MoCA scoring: mocacognition.com FAQ; Nasreddine et al. J Am Geriatr Soc 20."
@@ -233198,7 +233237,7 @@
       2
     ],
     "t": "2026-Jun-Subspec",
-    "explanation": "**Drug-induced Parkinson hallucinations require stepwise reduction of dopaminergic therapy, withdrawing dopamine agonists before levodopa.** Dopamine agonists provoke hallucinations more frequently than levodopa, especially in patients over age 70. Clinicians should also stop deliriogenic drugs and consider quetiapine, pimavanserin, or clozapine only if psychosis persists.\n\n**A. Start haloperidol.** Haloperidol severely worsens parkinsonism through potent central dopamine receptor blockade. Clinicians use quetiapine, pimavanserin, or clozapine only if psychosis persists after medication reduction.\n**B. Start entacapone.** Entacapone increases central dopaminergic stimulation and worsens visual hallucinations and confusion. COMT inhibitors prolong levodopa duration and intensify peak dopaminergic neurotoxicity in susceptible older patients.\n**C. Reduce dopaminergic burden.** Gradually tapering the dopamine agonist first removes the main trigger for hallucinations (p. 946). Levodopa provides stronger motor control and is lowered next only if psychotic symptoms persist.\n**D. Stop all Parkinson drugs.** Abrupt cessation of all dopaminergic drugs can precipitate a neuroleptic malignant-like syndrome. Even severe Parkinson psychosis requires gradual, stepwise dose tapering rather than sudden withdrawal.",
+    "explanation": "**Drug-induced Parkinson hallucinations require stepwise reduction of dopaminergic therapy, withdrawing dopamine agonists before levodopa.** Dopamine agonists provoke hallucinations more frequently than levodopa, especially in patients over age 70. Clinicians should also stop deliriogenic drugs and consider quetiapine, pimavanserin, or clozapine only if psychosis persists.\n\n**A. Start haloperidol.** Haloperidol severely worsens parkinsonism through potent central dopamine receptor blockade. Clinicians use quetiapine, pimavanserin, or clozapine only if psychosis persists after medication reduction.\n**B. Start entacapone.** Entacapone increases central dopaminergic stimulation and worsens visual hallucinations and confusion. COMT inhibitors prolong levodopa duration and intensify peak dopaminergic neurotoxicity in susceptible older patients.\n**C. Reduce dopaminergic burden.** Gradually tapering the dopamine agonist first removes the main trigger for hallucinations (p. 946). Levodopa provides stronger motor control and is lowered next only if psychotic symptoms persist.\n**D. Stop all Parkinson drugs.** Abrupt cessation of all dopaminergic drugs can precipitate a neuroleptic malignant-like syndrome. Even severe Parkinson psychosis requires gradual, stepwise dose tapering rather than sudden withdrawal.\n\nTrap: Stopping every Parkinson drug seems the fastest fix, but abrupt cessation can precipitate a neuroleptic malignant-like syndrome; taper the dopamine agonist first.",
     "ref": "Hazzard 8e · p. 946",
     "images": [],
     "topic": 40,
@@ -233264,6 +233303,9 @@
             0
           ]
         ]
+      },
+      {
+        "text": "\nTrap: Stopping every Parkinson drug seems the fastest fix, but abrupt cessation can precipitate a neuroleptic malignant-like syndrome; taper the dopamine agonist first."
       }
     ]
   },
@@ -233283,7 +233325,7 @@
       2
     ],
     "t": "2026-Jun-Subspec",
-    "explanation": "**Avoid clonidine as a first-line antihypertensive in older adults because of CNS toxicity and orthostasis.** First-step hypertension options are thiazide-type diuretics, ACE inhibitors, angiotensin receptor blockers, and calcium channel blockers. Although an eGFR of 28 is below the traditional thiazide threshold, clonidine carries the explicit avoid recommendation.\n\n**A. Lisinopril (ACE inhibitor).** Lisinopril is a first-step ACE inhibitor omitted from the Beers hypertension avoid list.\n**B. Hydrochlorothiazide (thiazide diuretic).** Hydrochlorothiazide is a first-step diuretic omitted from the Beers hypertension avoid list.\n**C. Clonidine (central alpha-agonist).** Clonidine causes bradycardia, CNS depression, and orthostatic hypotension, explaining near-syncope. Taper clonidine over 2 to 4 days to prevent rebound hypertensive crisis.\n**D. All drugs equally.** Lisinopril, hydrochlorothiazide, and clonidine all lower blood pressure, yet their geriatric risks differ.",
+    "explanation": "**Avoid clonidine as a first-line antihypertensive in older adults because of CNS toxicity and orthostasis.** First-step hypertension options are thiazide-type diuretics, ACE inhibitors, angiotensin receptor blockers, and calcium channel blockers. Although an eGFR of 28 is below the traditional thiazide threshold, clonidine carries the explicit avoid recommendation.\n\n**A. Lisinopril (ACE inhibitor).** Lisinopril is a first-step ACE inhibitor omitted from the Beers hypertension avoid list.\n**B. Hydrochlorothiazide (thiazide diuretic).** Hydrochlorothiazide is a first-step diuretic omitted from the Beers hypertension avoid list.\n**C. Clonidine (central alpha-agonist).** Clonidine causes bradycardia, CNS depression, and orthostatic hypotension, explaining near-syncope. Taper clonidine over 2 to 4 days to prevent rebound hypertensive crisis.\n**D. All drugs equally.** Lisinopril, hydrochlorothiazide, and clonidine all lower blood pressure, yet their geriatric risks differ.\n\nTrap: An eGFR of 28 makes hydrochlorothiazide look like the culprit, but clonidine carries the explicit Beers avoid recommendation and causes bradycardia and orthostasis.",
     "ref": "Beers Criteria",
     "images": [],
     "topic": 8,
@@ -233348,6 +233390,9 @@
             0
           ]
         ]
+      },
+      {
+        "text": "\nTrap: An eGFR of 28 makes hydrochlorothiazide look like the culprit, but clonidine carries the explicit Beers avoid recommendation and causes bradycardia and orthostasis."
       }
     ]
   },
@@ -233547,7 +233592,7 @@
       2
     ],
     "t": "2026-Jun-Subspec",
-    "explanation": "**Long-term bisphosphonate therapy increases atypical femoral fracture risk after 5 to 7 years.** Osteonecrosis of the jaw is the other rare complication of prolonged antiresorptive treatment. Even after long-term therapy (~100 cases per 100,000 person-years), prevented fragility fractures far outnumber atypical fractures.\n\n**A. Secondary hyperparathyroidism.** Secondary hyperparathyroidism typically reflects vitamin D deficiency rather than bisphosphonate toxicity.\n**B. Acute renal failure.** Oral alendronate is avoided when eGFR is below 35 mL/min. Acute kidney injury is not the classic complication of 7-year oral therapy.\n**C. Atypical femoral fracture.** Atypical subtrochanteric or shaft femoral fractures occur with minimal trauma during long-term use (p. 776). Prodromal thigh or groin pain warrants bilateral femur imaging with radiography or MRI.\n**D. Hypercalcemia.** Bisphosphonates inhibit osteoclast bone resorption and actually lower serum calcium levels. Hypocalcemia, rather than hypercalcemia, can follow bisphosphonates when vitamin D is deficient.",
+    "explanation": "**Long-term bisphosphonate therapy increases atypical femoral fracture risk after 5 to 7 years.** Osteonecrosis of the jaw is the other rare complication of prolonged antiresorptive treatment. Even after long-term therapy (~100 cases per 100,000 person-years), prevented fragility fractures far outnumber atypical fractures.\n\n**A. Secondary hyperparathyroidism.** Secondary hyperparathyroidism typically reflects vitamin D deficiency rather than bisphosphonate toxicity.\n**B. Acute renal failure.** Oral alendronate is avoided when eGFR is below 35 mL/min. Acute kidney injury is not the classic complication of 7-year oral therapy.\n**C. Atypical femoral fracture.** Atypical subtrochanteric or shaft femoral fractures occur with minimal trauma during long-term use (p. 776). Prodromal thigh or groin pain warrants bilateral femur imaging with radiography or MRI.\n**D. Hypercalcemia.** Bisphosphonates inhibit osteoclast bone resorption and actually lower serum calcium levels. Hypocalcemia, rather than hypercalcemia, can follow bisphosphonates when vitamin D is deficient.\n\nTrap: Bisphosphonates act on calcium, which makes hypercalcemia tempting, but they lower serum calcium; use beyond 5 to 7 years raises atypical femoral fracture risk.",
     "ref": "Hazzard 8e · p. 776",
     "images": [],
     "topic": 15,
@@ -233613,6 +233658,9 @@
             0
           ]
         ]
+      },
+      {
+        "text": "\nTrap: Bisphosphonates act on calcium, which makes hypercalcemia tempting, but they lower serum calcium; use beyond 5 to 7 years raises atypical femoral fracture risk."
       }
     ],
     "sourceOptionOrder": true
@@ -233896,7 +233944,7 @@
       0
     ],
     "t": "2026-Jun-Subspec",
-    "explanation": "**End-of-dose wearing-off is treated by giving levodopa more frequently or adding a COMT inhibitor.** Wearing-off occurs when an adequate levodopa dose no longer lasts 6 hours as long-duration response fades. An MAO-B inhibitor or dopamine agonist can also be added.\n\n**A. More frequent levodopa or COMT.** Shorter dosing intervals eliminate pre-dose gaps, while COMT inhibitors extend levodopa half-life (p. 945).\n**B. Switch to agonist monotherapy.** Dopamine agonists are weaker than levodopa and are added rather than substituted.\n**C. Quetiapine for motor fluctuations.** Quetiapine treats drug-induced psychosis in Parkinson disease, not motor fluctuations. Antipsychotics do not treat wearing-off and are avoided without psychosis.\n**D. Early deep brain stimulation.** Deep brain stimulation is reserved for complications failing medical therapy adjustments.",
+    "explanation": "**End-of-dose wearing-off is treated by giving levodopa more frequently or adding a COMT inhibitor.** Wearing-off occurs when an adequate levodopa dose no longer lasts 6 hours as long-duration response fades. An MAO-B inhibitor or dopamine agonist can also be added.\n\n**A. More frequent levodopa or COMT.** Shorter dosing intervals eliminate pre-dose gaps, while COMT inhibitors extend levodopa half-life (p. 945).\n**B. Switch to agonist monotherapy.** Dopamine agonists are weaker than levodopa and are added rather than substituted.\n**C. Quetiapine for motor fluctuations.** Quetiapine treats drug-induced psychosis in Parkinson disease, not motor fluctuations. Antipsychotics do not treat wearing-off and are avoided without psychosis.\n**D. Early deep brain stimulation.** Deep brain stimulation is reserved for complications failing medical therapy adjustments.\n\nTrap: Switching to a dopamine agonist seems to smooth fluctuations, but agonists are weaker than levodopa and are added, not substituted; shorten the dosing interval or add a COMT inhibitor.",
     "ref": "Hazzard 8e · p. 945",
     "images": [],
     "topic": 40,
@@ -233962,6 +234010,9 @@
             0
           ]
         ]
+      },
+      {
+        "text": "\nTrap: Switching to a dopamine agonist seems to smooth fluctuations, but agonists are weaker than levodopa and are added, not substituted; shorten the dosing interval or add a COMT inhibitor."
       }
     ]
   },
@@ -234335,7 +234386,7 @@
       2
     ],
     "t": "2026-Jun-Subspec",
-    "explanation": "**Advanced cirrhosis causes prerenal acute kidney injury via splanchnic vasodilation and reduced effective renal perfusion.** Prerenal injury reflects reversible hypoperfusion from volume depletion, hypoalbuminemia, or low cardiac output. Despite ascites and edema, the kidneys sense effective intravascular hypovolemia.\n\n**A. After prolonged seizure.** Prolonged seizures trigger rhabdomyolysis with myoglobin-induced acute tubular necrosis. Rhabdomyolysis causes intrinsic tubular injury rather than prerenal hypoperfusion.\n**B. Severe constipation.** Fecal impaction compresses the bladder neck externally, causing urinary retention and hydronephrosis.\n**C. Advanced cirrhosis.** Splanchnic vasodilation and low oncotic pressure reduce effective renal blood flow (p. 1281).\n**D. Urinary infection for a week.** Uncomplicated lower urinary infection does not reduce renal perfusion. Ascending infection causing acute pyelonephritis produces intrinsic renal injury instead.",
+    "explanation": "**Advanced cirrhosis causes prerenal acute kidney injury via splanchnic vasodilation and reduced effective renal perfusion.** Prerenal injury reflects reversible hypoperfusion from volume depletion, hypoalbuminemia, or low cardiac output. Despite ascites and edema, the kidneys sense effective intravascular hypovolemia.\n\n**A. After prolonged seizure.** Prolonged seizures trigger rhabdomyolysis with myoglobin-induced acute tubular necrosis. Rhabdomyolysis causes intrinsic tubular injury rather than prerenal hypoperfusion.\n**B. Severe constipation.** Fecal impaction compresses the bladder neck externally, causing urinary retention and hydronephrosis.\n**C. Advanced cirrhosis.** Splanchnic vasodilation and low oncotic pressure reduce effective renal blood flow (p. 1281).\n**D. Urinary infection for a week.** Uncomplicated lower urinary infection does not reduce renal perfusion. Ascending infection causing acute pyelonephritis produces intrinsic renal injury instead.\n\nTrap: A prolonged seizure sounds like a perfusion insult, but it causes rhabdomyolysis with intrinsic tubular necrosis; advanced cirrhosis reduces effective renal perfusion despite ascites and edema.",
     "ref": "Hazzard 8e · p. 1281 · Table 83-1",
     "images": [],
     "topic": 24,
@@ -234401,6 +234452,9 @@
             0
           ]
         ]
+      },
+      {
+        "text": "\nTrap: A prolonged seizure sounds like a perfusion insult, but it causes rhabdomyolysis with intrinsic tubular necrosis; advanced cirrhosis reduces effective renal perfusion despite ascites and edema."
       }
     ]
   },
@@ -234508,7 +234562,7 @@
       3
     ],
     "t": "2026-Jun-Subspec",
-    "explanation": "**Vertical supranuclear gaze palsy with slowed vertical saccades is the hallmark of progressive supranuclear palsy.** Early downward gaze limitation with preserved oculocephalic reflexes, square-wave jerks, and executive dysfunction often accompany recent dementia. Unlike REM sleep behavior disorder during sleep, waking saccadic abnormalities point toward PSP.\n\n**A. Vascular dementia.** Vascular dementia causes acute onset and stepwise decline with cerebrovascular imaging changes.\n**B. Lewy body dementia.** Core features include fluctuating cognition, visual hallucinations, parkinsonism, and REM sleep behavior disorder.\n**C. Corticobasal dementia.** Corticobasal degeneration causes asymmetric parkinsonism, dystonia, apraxia, and alien limb phenomenon. Horizontal saccadic latency predominates, and gaze palsy is not a criterion.\n**D. Progressive supranuclear palsy.** Vertical supranuclear gaze palsy and slowed vertical saccades are diagnostic inclusion criteria (p. 992).",
+    "explanation": "**Vertical supranuclear gaze palsy with slowed vertical saccades is the hallmark of progressive supranuclear palsy.** Early downward gaze limitation with preserved oculocephalic reflexes, square-wave jerks, and executive dysfunction often accompany recent dementia. Unlike REM sleep behavior disorder during sleep, waking saccadic abnormalities point toward PSP.\n\n**A. Vascular dementia.** Vascular dementia causes acute onset and stepwise decline with cerebrovascular imaging changes.\n**B. Lewy body dementia.** Core features include fluctuating cognition, visual hallucinations, parkinsonism, and REM sleep behavior disorder.\n**C. Corticobasal dementia.** Corticobasal degeneration causes asymmetric parkinsonism, dystonia, apraxia, and alien limb phenomenon. Horizontal saccadic latency predominates, and gaze palsy is not a criterion.\n**D. Progressive supranuclear palsy.** Vertical supranuclear gaze palsy and slowed vertical saccades are diagnostic inclusion criteria (p. 992).\n\nTrap: Corticobasal degeneration is the other parkinson-plus syndrome, but it brings asymmetric parkinsonism, dystonia, apraxia and alien limb, and gaze palsy is not a criterion; abnormal vertical saccades mark PSP.",
     "ref": "Hazzard 8e · p. 992",
     "images": [],
     "topic": 6,
@@ -234574,6 +234628,9 @@
             0
           ]
         ]
+      },
+      {
+        "text": "\nTrap: Corticobasal degeneration is the other parkinson-plus syndrome, but it brings asymmetric parkinsonism, dystonia, apraxia and alien limb, and gaze palsy is not a criterion; abnormal vertical saccades mark PSP."
       }
     ]
   },
@@ -234593,7 +234650,7 @@
       2
     ],
     "t": "2026-Jun-Subspec",
-    "explanation": "**The colored analog scale suits older adults with cognitive impairment given adequate vision.** Self-report remains the gold standard for pain assessment when matched to sensory and cognitive capacity. Conversely, the visual analog scale has high failure rates in older adults and should be avoided.\n\n**A. VAS, highest reliability.** The visual analog scale has low reliability and high failure rates in older adults.\n**B. VAS, simplest to understand.** Older adults frequently struggle to comprehend the abstract visual analog scale line. Difficulty understanding the visual analog scale makes other pain tools preferable in elders.\n**C. CAS, suited to cognitive decline.** The colored analog scale works reliably in older adults with or without cognitive impairment (p. 1059).\n**D. FPS-R, suited to poor vision.** The Faces Pain Scale-Revised requires adequate visual acuity rather than suiting poor vision.",
+    "explanation": "**The colored analog scale suits older adults with cognitive impairment given adequate vision.** Self-report remains the gold standard for pain assessment when matched to sensory and cognitive capacity. Conversely, the visual analog scale has high failure rates in older adults and should be avoided.\n\n**A. VAS, highest reliability.** The visual analog scale has low reliability and high failure rates in older adults.\n**B. VAS, simplest to understand.** Older adults frequently struggle to comprehend the abstract visual analog scale line. Difficulty understanding the visual analog scale makes other pain tools preferable in elders.\n**C. CAS, suited to cognitive decline.** The colored analog scale works reliably in older adults with or without cognitive impairment (p. 1059).\n**D. FPS-R, suited to poor vision.** The Faces Pain Scale-Revised requires adequate visual acuity rather than suiting poor vision.\n\nTrap: A single line looks like the simplest scale, but older adults often struggle with the abstract visual analog scale and it fails frequently; the colored analog scale works with or without cognitive impairment.",
     "ref": "Hazzard 8e · p. 1059 · Table 68-3",
     "images": [],
     "topic": 14,
@@ -234659,6 +234716,9 @@
             0
           ]
         ]
+      },
+      {
+        "text": "\nTrap: A single line looks like the simplest scale, but older adults often struggle with the abstract visual analog scale and it fails frequently; the colored analog scale works with or without cognitive impairment."
       }
     ],
     "sourceOptionOrder": true
@@ -234679,7 +234739,7 @@
       2
     ],
     "t": "2026-Jun-Subspec",
-    "explanation": "**A FIM profile with walking and stairs at 1 despite improved transfers indicates non-weight-bearing.** Each of the 18 FIM items (13 motor, 5 cognitive) is scored 1 to 7 (total 18–126). Reaching scores of 6 on transfers and cognition rules out severe delirium or aphasia.\n\n**A. Pneumonia with unresolving delirium.** Unresolving delirium impairs attention, awareness, and cognitive performance. Scores of 6 in comprehension, problem solving, and memory exclude persistent delirium.\n**B. Stroke with severe aphasia.** Severe aphasia impairs understanding or expressing language. Scores of 6 on both comprehension and expression rule out severe aphasia.\n**C. Acetabular fracture, non-weight-bearing.** Restricted weight bearing keeps walking and stairs at 1 while transfers recover. Preserved self-care and cognition alongside immobile ambulation match an acetabular weight-bearing restriction.\n**D. Elective left knee replacement.** Elective knee arthroplasty without weight-bearing restrictions does not lock walking at 1.",
+    "explanation": "**A FIM profile with walking and stairs at 1 despite improved transfers indicates non-weight-bearing.** Each of the 18 FIM items (13 motor, 5 cognitive) is scored 1 to 7 (total 18–126). Reaching scores of 6 on transfers and cognition rules out severe delirium or aphasia.\n\n**A. Pneumonia with unresolving delirium.** Unresolving delirium impairs attention, awareness, and cognitive performance. Scores of 6 in comprehension, problem solving, and memory exclude persistent delirium.\n**B. Stroke with severe aphasia.** Severe aphasia impairs understanding or expressing language. Scores of 6 on both comprehension and expression rule out severe aphasia.\n**C. Acetabular fracture, non-weight-bearing.** Restricted weight bearing keeps walking and stairs at 1 while transfers recover. Preserved self-care and cognition alongside immobile ambulation match an acetabular weight-bearing restriction.\n**D. Elective left knee replacement.** Elective knee arthroplasty without weight-bearing restrictions does not lock walking at 1.\n\nTrap: Poor walking scores suggest a neurologic patient, but scores of 6 in comprehension and expression rule out severe aphasia; walking and stairs at 1 with recovered transfers mean a non-weight-bearing order.",
     "ref": "FIM",
     "images": [
       "data/mcq/images/geri_2026_q92.webp"
@@ -234746,6 +234806,9 @@
             0
           ]
         ]
+      },
+      {
+        "text": "\nTrap: Poor walking scores suggest a neurologic patient, but scores of 6 in comprehension and expression rule out severe aphasia; walking and stairs at 1 with recovered transfers mean a non-weight-bearing order."
       }
     ],
     "sourceOptionOrder": true
@@ -235123,7 +235186,7 @@
       3
     ],
     "t": "2026-Jun-Subspec",
-    "explanation": "**Recent guidelines advise against routine oral vancomycin prophylaxis, though earlier geriatric practice supported it.** Clostridioides difficile recurs in 15% to 30% of older patients within 6 months of treatment. Without active diarrhea, empiric full-dose treatment escalation is unwarranted.\n\n**A. Oral vancomycin prophylaxis.** Earlier geriatric practice supported oral vancomycin prophylaxis for high-risk older adults starting systemic antibiotics (p. 1675).\n**B. Fecal microbiota transplantation.** Microbiota-based therapy is reserved for a second recurrence or selected severe refractory cases.\n**C. Metronidazole prophylaxis.** Metronidazole has no role in preventing Clostridioides difficile infection or recurrence.\n**D. No prophylaxis recommended.** Current guidance advises against routine oral vancomycin or probiotics alongside systemic antibiotics (p. 1675).",
+    "explanation": "**Recent guidelines advise against routine oral vancomycin prophylaxis, though earlier geriatric practice supported it.** Clostridioides difficile recurs in 15% to 30% of older patients within 6 months of treatment. Without active diarrhea, empiric full-dose treatment escalation is unwarranted.\n\n**A. Oral vancomycin prophylaxis.** Earlier geriatric practice supported oral vancomycin prophylaxis for high-risk older adults starting systemic antibiotics (p. 1675).\n**B. Fecal microbiota transplantation.** Microbiota-based therapy is reserved for a second recurrence or selected severe refractory cases.\n**C. Metronidazole prophylaxis.** Metronidazole has no role in preventing Clostridioides difficile infection or recurrence.\n**D. No prophylaxis recommended.** Current guidance advises against routine oral vancomycin or probiotics alongside systemic antibiotics (p. 1675).\n\nTrap: Metronidazole is an established C. difficile drug, which makes it tempting, but it has no role in preventing infection or recurrence.",
     "ref": "Hazzard 8e · p. 1675",
     "images": [],
     "topic": 27,
@@ -235196,6 +235259,9 @@
             0
           ]
         ]
+      },
+      {
+        "text": "\nTrap: Metronidazole is an established C. difficile drug, which makes it tempting, but it has no role in preventing infection or recurrence."
       }
     ]
   },
@@ -235303,7 +235369,7 @@
       0
     ],
     "t": "2026-Jun-Subspec",
-    "explanation": "**Splenomegaly is not an IPSS-R disease variable or geriatric prognostic measure in myelodysplastic syndromes.** IPSS-R scores cytogenetics, marrow blast percentage, hemoglobin, platelets, and absolute neutrophil count. Survival is independently modified by comorbidity, frailty (Clinical Frailty Scale), and dependence in activities of daily living (ADLs).\n\n**A. Enlarged spleen.** Organ size is excluded from both the IPSS-R and geriatric MDS assessments (p. 1483-1485).\n**B. Needing help with ADLs.** Dependence in activities of daily living independently predicts shorter survival in MDS.\n**C. Bone marrow blast count.** Marrow blast percentage is a core prognostic variable in the IPSS-R. Higher blast counts strongly correlate with worse survival and leukemic transformation risk.\n**D. Clinical Frailty Scale.** The nine-level Clinical Frailty Scale independently predicts overall survival in MDS.",
+    "explanation": "**Splenomegaly is not an IPSS-R disease variable or geriatric prognostic measure in myelodysplastic syndromes.** IPSS-R scores cytogenetics, marrow blast percentage, hemoglobin, platelets, and absolute neutrophil count. Survival is independently modified by comorbidity, frailty (Clinical Frailty Scale), and dependence in activities of daily living (ADLs).\n\n**A. Enlarged spleen.** Organ size is excluded from both the IPSS-R and geriatric MDS assessments (p. 1483-1485).\n**B. Needing help with ADLs.** Dependence in activities of daily living independently predicts shorter survival in MDS.\n**C. Bone marrow blast count.** Marrow blast percentage is a core prognostic variable in the IPSS-R. Higher blast counts strongly correlate with worse survival and leukemic transformation risk.\n**D. Clinical Frailty Scale.** The nine-level Clinical Frailty Scale independently predicts overall survival in MDS.\n\nTrap: The Clinical Frailty Scale looks like a geriatric add-on rather than a prognostic marker, but it independently predicts survival in MDS; splenomegaly is the item excluded from both the IPSS-R and geriatric assessment.",
     "ref": "Hazzard 8e · p. 1483-1485",
     "images": [],
     "topic": 25,
@@ -235372,6 +235438,9 @@
             0
           ]
         ]
+      },
+      {
+        "text": "\nTrap: The Clinical Frailty Scale looks like a geriatric add-on rather than a prognostic marker, but it independently predicts survival in MDS; splenomegaly is the item excluded from both the IPSS-R and geriatric assessment."
       }
     ]
   },
@@ -235391,7 +235460,7 @@
       1
     ],
     "t": "2026-Jun-Subspec",
-    "explanation": "**Anti-TNF agents are not recommended for treating sicca symptoms in primary Sjögren syndrome.** Clinical trials of anti-TNF biologics showed no clinical or serological benefit for dryness. Standard dry-eye management uses preservative-free tears, topical cyclosporine, punctal plugs, or oral pilocarpine.\n\n**A. Pilocarpine drops.** Oral pilocarpine stimulates tears in Sjögren syndrome, whereas pilocarpine drops treat glaucoma.\n**B. Anti-TNF therapy.** Anti-TNF biologics fail to improve dryness in primary Sjögren syndrome (p. 1623). Clinicians reserve anti-TNF agents for coexisting conditions such as rheumatoid arthritis.\n**C. Cyclosporine.** Topical low-dose cyclosporine is recommended for Sjögren-related ocular surface inflammation. Ophthalmologists also use topical cyclosporine when corneal ulceration complicates severe dry eye.\n**D. Silicone punctal implants.** Silicone punctal plugs block lacrimal drainage to preserve tears on the ocular surface.",
+    "explanation": "**Anti-TNF agents are not recommended for treating sicca symptoms in primary Sjögren syndrome.** Clinical trials of anti-TNF biologics showed no clinical or serological benefit for dryness. Standard dry-eye management uses preservative-free tears, topical cyclosporine, punctal plugs, or oral pilocarpine.\n\n**A. Pilocarpine drops.** Oral pilocarpine stimulates tears in Sjögren syndrome, whereas pilocarpine drops treat glaucoma.\n**B. Anti-TNF therapy.** Anti-TNF biologics fail to improve dryness in primary Sjögren syndrome (p. 1623). Clinicians reserve anti-TNF agents for coexisting conditions such as rheumatoid arthritis.\n**C. Cyclosporine.** Topical low-dose cyclosporine is recommended for Sjögren-related ocular surface inflammation. Ophthalmologists also use topical cyclosporine when corneal ulceration complicates severe dry eye.\n**D. Silicone punctal implants.** Silicone punctal plugs block lacrimal drainage to preserve tears on the ocular surface.\n\nTrap: Pilocarpine sounds like a dry-eye remedy, and orally it does stimulate tears; the treatment that fails for Sjögren dryness is anti-TNF therapy, which trials showed brings no benefit.",
     "ref": "Hazzard 8e · p. 1623",
     "images": [],
     "topic": 54,
@@ -235464,6 +235533,9 @@
             0
           ]
         ]
+      },
+      {
+        "text": "\nTrap: Pilocarpine sounds like a dry-eye remedy, and orally it does stimulate tears; the treatment that fails for Sjögren dryness is anti-TNF therapy, which trials showed brings no benefit."
       }
     ]
   },
