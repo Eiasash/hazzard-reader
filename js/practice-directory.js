@@ -198,7 +198,7 @@ window.HazzardPracticeDirectory = (() => {
   }
   // toggles: each source is on or off by itself, one always stays on and both on is 'all'.
   function sourceToggle(rows,state,onChange,toggles=false){
-    const types=element('div','directory-types choice-chips'+(toggles?' source-toggles':''));
+    const types=element('div','directory-types '+(toggles?'source-toggles':'choice-chips'));
     types.setAttribute('role','group');types.setAttribute('aria-label','Question source');
     for(const [key,label] of kinds){
       const button=element('button','');button.type='button';
@@ -414,7 +414,7 @@ window.HazzardPracticeDirectory = (() => {
         time.hidden=!bank||!filtered.some(canTime);
       }
       status.textContent=!filtered.length?rows.length?'No questions match these filters.':'No questions available.':
-        bank?number(filtered.length)+' questions · '+(open.length?number(open.length)+' not answered yet':'all answered'):filtered.length+' questions';
+        bank?number(filtered.length)+(filtered.length===1?' question · ':' questions · ')+(open.length?number(open.length)+' not answered yet':'all answered'):filtered.length+' questions';
       list(results,filtered,{current:()=>ticket===drawTurn&&!signal.aborted,prepare:async batch=>{
         if(batch.some(q=>q.q==null)){addStems(batch,await startStems());await fullStems(batch);}
       },renderRow:q=>row(q,{href:questionURL(q),answer:HazzardChanged.priorAnswer(q,answers.get(q.id)),saved:saved.questions[q.id]?.saved})});
