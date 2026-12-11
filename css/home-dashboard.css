@@ -11,11 +11,6 @@ body #desk.page {
 }
 #desk .dashboard-intro {margin:0 0 9px;font:400 var(--type-body)/1.5 var(--ui)}
 #desk[data-answered]:not([data-answered="0"]) .dashboard-intro {display:none}
-#desk .home-today {
-  display:flex;align-items:center;justify-content:space-between;gap:.5em;padding:.5em .75em;
-  min-block-size:var(--tap-min);border:1px solid var(--rule);border-radius:8px;
-  background:var(--surface);color:var(--ink);text-decoration:none;font:400 var(--type-control)/1.35 var(--ui);
-}
 body #desk .dashboard-resume {
   position:relative;display:grid;grid-template-columns:minmax(0,1fr) auto;align-items:center;
   gap:0 10px;min-height:0;margin:0;padding:6px 12px;border:0;border-inline-start:3px solid var(--accent);
@@ -49,16 +44,16 @@ body #desk a.home-coverage {display:flex;align-items:center;gap:12px;margin:6px 
   #desk .home-ring .stats-arc,#desk .home-meter i {animation:none;transition:none}
 }
 
-/* Keep the study actions together on desktop; use the available height on phones. */
+/* Keep the study actions together at the top of Home. */
 body #desk.page:not([hidden]) {
-  display:flex;flex-direction:column;justify-content:space-between;gap:clamp(10px,1.8dvh,18px);
+  display:flex;flex-direction:column;justify-content:flex-start;gap:10px;
   min-block-size:calc(var(--vv-height,100dvh) - var(--tabs-height,52px) - var(--update-gap,0px));
   padding-block-end:14px;
 }
 @media (min-width:900px) {
   body #desk.page:not([hidden]) {gap:var(--s3)}
 }
-/* Even spacing between the cards: an empty row (no backup line) takes no share of the gap. */
+/* An empty backup line takes no space between the cards. */
 body #desk.page:not([hidden])>:is(.home-foot:not(:has(:not([hidden]))),[hidden]) {display:none}
 #desk .home-priorities {display:contents}
 body #desk .dashboard-resume, body #desk a.home-coverage {padding-block:12px;margin:0}

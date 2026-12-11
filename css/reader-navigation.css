@@ -334,6 +334,23 @@ body #mcqViewport .mcq-option-explanation :is(h3,h4,strong) {text-indent:0}
 #mcqViewport .sim-leave-actions button {
   width:100%;min-height:44px;box-sizing:border-box;margin:0;padding:8px 12px;
 }
+#mcqViewport .sim-submit-sheet .sim-leave-actions {
+  display:grid;grid-template-columns:minmax(0,1fr);gap:8px;
+}
+#mcqViewport .sim-submit-sheet .sim-leave-actions:has([data-sim=leave-blank]) {
+  grid-template-columns:minmax(0,1fr) minmax(0,1.4fr);
+}
+#mcqViewport .sim-submit-sheet [data-sim=cancel] {grid-column:1/-1}
+#mcqViewport .sim-blank-row {
+  display:grid;grid-template-columns:minmax(0,1fr) auto;align-items:center;gap:8px;
+  border-block-start:1px solid var(--rule);
+}
+#mcqViewport .sim-blank-row + .sitting-row {border-block-start:1px solid var(--rule)}
+#mcqViewport .sim-blank-row small {white-space:normal}
+body #mcqViewport .sim-page .sim-remove {
+  min-block-size:44px;padding-inline:4px;border:0;background:none;
+  color:var(--accent);font:500 var(--type-small)/1.35 var(--ui);text-decoration:underline;
+}
 #mcqViewport .sim-leave-actions [data-sim=discard-exit] {
   color:var(--mcq-wrong);background:transparent;border-color:currentColor;
 }
