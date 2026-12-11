@@ -83,12 +83,13 @@ window.HazzardReview = (() => {
     }
     return last;
   }
-  function due(v=read(),today=day(),includeHidden=false){
+  // overdue: only the questions due before today.
+  function due(v=read(),today=day(),includeHidden=false,overdue=false){
     const exam=window.HazzardPlan?.examDate(),answers=examDayAnswers(today,exam),bad=HazzardMCQ.badItems();
     return Object.entries(v.items).map(([id,r])=>{
       const s=scheduled(r);
       return [id,s.active?{...s,due:capReviewDate(s.due,s.at,today,withGradeTime(s,answers[id]).gradedAt,exam)}:s];
-    }).filter(([id,r])=>!HazzardMCQ.retired(id)&&!bad[HazzardMCQ.currentId(id)]?.bad&&!HazzardMCQ.excluded(id)&&(includeHidden||!HazzardMCQ.standoutHidden(id))&&r.active&&r.due<=today)
+    }).filter(([id,r])=>!HazzardMCQ.retired(id)&&!bad[HazzardMCQ.currentId(id)]?.bad&&!HazzardMCQ.excluded(id)&&(includeHidden||!HazzardMCQ.standoutHidden(id))&&r.active&&(overdue?r.due<today:r.due<=today))
       .sort((a,b)=>a[1].due.localeCompare(b[1].due)||a[1].at-b[1].at||a[0].localeCompare(b[0])).map(([id])=>id);
   }
   // A due question answered right outside Review counts as its review.
@@ -136,7 +137,17 @@ window.HazzardReview = (() => {
     const past = new Set(all.filter(q=>q.kind==='past').map(q=>HazzardMCQ.currentId(q.id)));
     return catalogDue(all, now).filter(id=>past.has(id));
   }
-  function dailySize(){try{const s=read().settings;return s.at>0?s.size:15;}catch{return 15;}}
+  // Reviews a day: 15, or 30 while reviews are overdue (due before today), so a backlog clears 30 a day, oldest first.
+  // A day keeps the size it started with: today's set, built at 30, keeps 30 after its overdue questions are answered.
+  const DAY_REVIEWS=15,BACKLOG_REVIEWS=30;
+  function dailySize(){
+    try{
+      const v=read(),today=day();
+      if(v.settings.at>0)return v.settings.size;
+      if(v.batch?.day===today&&!v.batch.extra&&v.batch.ids.length>DAY_REVIEWS)return BACKLOG_REVIEWS;
+      return due(v,today,false,true).length?BACKLOG_REVIEWS:DAY_REVIEWS;
+    }catch{return DAY_REVIEWS;}
+  }
   function cleanBatchAnswers(ids, rawAnswers){
     const idSet=new Set(ids),out={};
     for(const [rawId,a] of Object.entries(rawAnswers||{})){
