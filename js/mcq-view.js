@@ -58,6 +58,8 @@ window.HazzardMCQView = function({chapter,viewport,readerScroll,onShow,onNotes,o
      const officialReview=reviewMode&&params.get('queue')==='official';
      const todayMode=reviewMode&&params.get('today')==='1';
      const bonusMode=todayMode&&params.get('bonus')==='1';
+     // Clear overdue: a Bonus set of every overdue review (HazzardReview.overdueBatch), answers counted as Today's.
+     const overdueMode=bonusMode&&params.get('overdue')==='1';
      let todayActive=null;
     let todayRun=null,todayResetConfirm=false;
     const conceptsMode=!mockMode&&!reviewMode&&bankMode&&params.get('concepts')==='1';
@@ -963,7 +965,7 @@ window.HazzardMCQView = function({chapter,viewport,readerScroll,onShow,onNotes,o
     }
     function collectionName(){
       if(conceptsMode||conceptCardId)return 'Weak spots';
-       if(todayMode)return bonusMode?'Bonus practice':'Today';
+       if(todayMode)return overdueMode?'Overdue reviews':bonusMode?'Bonus practice':'Today';
       if(listTab||savedView)return 'Saved questions';
       if(flagsView)return 'Questions I reported';
       if(missedOnly)return 'Missed questions';
@@ -1005,7 +1007,8 @@ window.HazzardMCQView = function({chapter,viewport,readerScroll,onShow,onNotes,o
         const confirm=showTodayReset()&&todayResetConfirm
           ? '<div class="today-reset"><span id="today-reset-note">Draw a new set? Answers stay saved.</span> <button type="button" data-mcq="today-reset-confirm" aria-describedby="today-reset-note">Start again</button> <button type="button" data-mcq="today-reset-cancel">Cancel</button></div>' : '';
          return storageAlertHTML()+'<div class="review-session"><h1 class="practice-sr-title">'+collectionName()+'</h1>'+
-           (total?'<div class="review-progress"><progress max="'+total+'" value="'+done+'" aria-label="Questions answered"></progress><button type="button" class="question-counter" data-mcq="navigate" aria-label="'+questionListName(done,total)+'">'+HazzardIcon('list')+'<span>'+questionListLabel(done,total)+'</span></button>'+reset+'</div>':reset)+confirm+'</div>'+
+           (total?'<div class="review-progress"><progress max="'+total+'" value="'+done+'" aria-label="Questions answered"></progress><button type="button" class="question-counter" data-mcq="navigate" aria-label="'+questionListName(done,total)+'">'+HazzardIcon('list')+'<span>'+questionListLabel(done,total)+'</span></button>'+reset+'</div>':reset)+confirm+
+           (todayMode&&!bonusMode?HazzardMCQ.overdueLine(progress.overdue):'')+'</div>'+
           statusBanners(false);
       }
       if((directoryPick||bankMode&&params.has('q'))&&!flagsView&&!savedView&&!missedOnly&&!specialScope()){
@@ -1283,7 +1286,7 @@ window.HazzardMCQView = function({chapter,viewport,readerScroll,onShow,onNotes,o
         if(missed.length){
           mistakesBtn='<button type="button"'+(todayMode?'':' class="primary"')+' data-mcq="review-todays-mistakes">Review mistakes ('+missed.length+')</button> ';
         }
-         const emptyHeading=todayMode?(bonusMode?'Bonus practice complete':'Today questions complete'):weakTopic?'Weak spots practice complete':!list.length?'Nothing due today':reviewMode?'Review complete':'Questions complete';
+         const emptyHeading=todayMode?(overdueMode?'Overdue reviews cleared':bonusMode?'Bonus practice complete':'Today questions complete'):weakTopic?'Weak spots practice complete':!list.length?'Nothing due today':reviewMode?'Review complete':'Questions complete';
          const score=scored.length?'<p class="mcq-score-value">'+(scored.length-missed.length)+' / '+scored.length+' right first time</p>':'';
          const misses=missed.length?'<h3 class="practice-missed-heading">Missed</h3><ul class="practice-missed-list" aria-label="Questions missed"></ul>':'';
          // Prev stays where it always is: the Prev/Next bar.
@@ -1574,7 +1577,8 @@ window.HazzardMCQView = function({chapter,viewport,readerScroll,onShow,onNotes,o
            reviewBatch=todayMode&&!bonusMode?dailyReviewBatch(items):HazzardReview.todayBatch(items,officialReview);
            if(bonusMode){
              const saved=history.state?.bonusBatch;
-             reviewBatch=saved?.day===HazzardReview.day()?saved:{...(reviewBatch.extra?reviewBatch:HazzardReview.nextBatch(items,officialReview)),extra:true};
+             reviewBatch=overdueMode?(saved?.day===HazzardReview.day()&&saved.overdue?saved:HazzardReview.overdueBatch(items)):
+               saved?.day===HazzardReview.day()&&!saved.overdue?saved:{...(reviewBatch.extra?reviewBatch:HazzardReview.nextBatch(items,officialReview)),extra:true};
            }
           if(!todayMode)HazzardReview.rememberToday(reviewBatch);
           if(todayMode){
@@ -2098,7 +2102,8 @@ window.HazzardMCQView = function({chapter,viewport,readerScroll,onShow,onNotes,o
         const unsure=!!previousReview?.unsure;
         const at=Math.max(Date.now(),(answers.get(q.id)?.at||0)+1,(previousAnswer?.at||0)+1,(localNew?.at||0)+1);
         const nextState={selected:chosenIndex,checked:true,at};
-         const eventId=(todayMode?'today:'+(bonusMode?'bonus:':inBatch?'review:':'new:')+(todayRun?todayRun.run+':':''):'')+crypto.randomUUID();
+         const todayTag=overdueMode?'review:'+(todaySession()?.run?todaySession().run+':':''):(bonusMode?'bonus:':inBatch?'review:':'new:')+(todayRun?todayRun.run+':':'');
+         const eventId=(todayMode?'today:'+todayTag:'')+crypto.randomUUID();
         const log=annulledMock?null:logAction(q,'answer',eventId,at);
         if(log)log.entry[1]=isCorrect?'c':'w';
         const undo={id:q.id,previousReview,previousBatchAnswer:inBatch?reviewBatch?.answers[q.id]:todayMode?todayNewAnswers.get(q.id):reviewBatch?.answers[q.id],previousAnswer:previousAnswer?{...previousAnswer}:null,previousRetry:retryAnswers.get(q.id),paperId:mockMode?paperId(q):null,previousPaperAnswer:mockMode?paper.answers[paperId(q)]:null,position,finished:mockMode?paper.finished:false};
