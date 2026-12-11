@@ -2,6 +2,13 @@
   "schema": 1,
   "releases": [
     {
+      "version": "v632",
+      "date": "2026-12-11",
+      "changes": [
+        "The how-to guide shows the current screens with circles and arrows."
+      ]
+    },
+    {
       "version": "v631",
       "date": "2026-12-11",
       "changes": [
