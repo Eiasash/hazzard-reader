@@ -2,6 +2,13 @@
   "schema": 1,
   "releases": [
     {
+      "version": "v640",
+      "date": "2026-12-11",
+      "changes": [
+        "Home is easier to scan, question counts follow the selected tab, and you can leave an unanswered exam without saving a result."
+      ]
+    },
+    {
       "version": "v639",
       "date": "2026-12-11",
       "changes": [
