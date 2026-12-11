@@ -5225,31 +5225,27 @@ document.addEventListener('reader-question-navigation',()=>{syncTrailButtons();i
   let fastScrollHideTimer=0,fastScrollDragging=false;
   function fastScrollTarget(){
     if(document.querySelector('dialog[open]:not(#panel),#imageZoom[open],#tableViewer[open],#chapterInfo[open]'))return null;
-    if(panel.open&&panel.dataset.primary!=='true'){
-      const pane=panel.querySelector(':scope > [data-pane]:not([hidden])');
-      return pane?{el:pane,root:false}:null;
+    if(panel.open){
+      return panel.dataset.primary==='true'?panel.querySelector(':scope > [data-pane=notebook]:not([hidden])'):null;
     }
-    const sc=currentPrimaryScroller();
-    if(sc?.matches('#statsViewport,#mcqViewport.is-directory')||sc===readerScroll&&cid==='drugs')return null;
-    if(sc?.id==='mcqViewport'&&(sc.hasAttribute('data-timed-exam')||sc.querySelector('[data-unavailable-question]')||sc.querySelectorAll('.mcq-question[data-bank-id]').length===1))return null;
-    return sc?{el:sc,root:sc===document.scrollingElement}:null;
+    const chapter=/^(?:\d+s?|laws?|articles)$/.test(cid)||harrisonLesson(cid);
+    return chapter&&document.body.classList.contains('reader-section-mode')&&currentPrimaryScroller()===readerScroll?readerScroll:null;
   }
-  function fastScrollMetrics(target){
-    if(!target)return null;
-    const {el,root}=target;
+  function fastScrollMetrics(el){
+    if(!el)return null;
     const extent=el===readerScroll?readerScrollExtent:null;
-    const scrollH=extent?.height??(root?document.documentElement.scrollHeight:el.scrollHeight);
-    const viewH=extent?.viewport??(root?(window.visualViewport?.height||window.innerHeight):el.clientHeight);
+    const scrollH=extent?.height??el.scrollHeight;
+    const viewH=extent?.viewport??el.clientHeight;
     const maxY=Math.max(0,scrollH-viewH);
     if(maxY<120||scrollH<=viewH*1.35)return null;
-    const y=Math.max(0,Math.min(maxY,root?window.scrollY:el.scrollTop));
-    return {el,root,maxY,y,ratio:y/maxY,viewH,scrollH};
+    const y=Math.max(0,Math.min(maxY,el.scrollTop));
+    return {el,maxY,y,ratio:y/maxY,viewH,scrollH};
   }
   function syncFastScroll(){
     const target=fastScrollTarget(),m=fastScrollMetrics(target);
-    const reading=target?.el===readerScroll&&/^\d+s?$|^laws?$|^articles$/.test(cid);
+    const reading=target===readerScroll;
     fastScroll.classList.toggle('reading-scroll-tools',reading);
-    fastScroll.classList.toggle('notebook-scroll-tools',target?.el?.dataset.pane==='notebook');
+    fastScroll.classList.toggle('notebook-scroll-tools',target?.dataset.pane==='notebook');
     if(!m){fastScroll.hidden=true;fastScroll.classList.remove('is-visible');return;}
     fastScroll.hidden=false;
     const trackH=reading?0:fastScrollTrack.clientHeight;
@@ -5265,10 +5261,7 @@ document.addEventListener('reader-question-navigation',()=>{syncTrailButtons();i
   function showFastScroll(event){
     if(event?.type==='scroll'&&!fastScrollDragging){
       const target=fastScrollTarget();
-      if(!target)return;
-      const src=event.target;
-      if(target.root){if(src!==document&&src!==window&&src!==document.scrollingElement)return;}
-      else if(src!==target.el)return;
+      if(!target||event.target!==target)return;
       clearTimeout(fastScrollHideTimer);
       fastScroll.classList.remove('is-visible');
       // The handle is hidden during movement; measure its thumb only when it returns.
@@ -5296,11 +5289,10 @@ document.addEventListener('reader-question-navigation',()=>{syncTrailButtons();i
     const ratio=Math.max(0,Math.min(1,(clientY-rect.top-thumbH/2)/span));
     expectUserScroll();
     const nextY=Math.round(ratio*m.maxY);
-    if(m.root)window.scrollTo(0,nextY);else m.el.scrollTop=nextY;
+    m.el.scrollTop=nextY;
     showFastScroll();
   }
   document.addEventListener('scroll',showFastScroll,{capture:true,passive:true});
-  window.addEventListener('scroll',showFastScroll,{passive:true});
   document.addEventListener('reader-route-ready',()=>{clearTimeout(fastScrollHideTimer);fastScroll.classList.remove('is-visible');requestAnimationFrame(syncFastScroll);});
   fastScrollTrack.addEventListener('pointerdown',e=>{
     if(e.button!==0&&e.pointerType!=='touch')return;
@@ -5334,12 +5326,12 @@ document.addEventListener('reader-question-navigation',()=>{syncTrailButtons();i
   fastScrollTrack.addEventListener('touchcancel',endFastScrollDrag,{passive:true});
   $('#fastScrollTop').onclick=()=>{
     const m=fastScrollMetrics(fastScrollTarget());if(!m)return;
-    expectUserScroll();if(m.root)window.scrollTo(0,0);else m.el.scrollTop=0;
+    expectUserScroll();m.el.scrollTop=0;
     setHeaderHidden(false);showFastScroll();
   };
   $('#fastScrollBottom').onclick=()=>{
     const m=fastScrollMetrics(fastScrollTarget());if(!m)return;
-    expectUserScroll();if(m.root)window.scrollTo(0,m.maxY);else m.el.scrollTop=m.maxY;
+    expectUserScroll();m.el.scrollTop=m.maxY;
     showFastScroll();
   };
 }
