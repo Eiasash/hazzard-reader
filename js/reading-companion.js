@@ -145,10 +145,11 @@ window.HazzardRouter=(()=>{
     if(exit.getAttribute('aria-expanded')!=='true')exit.click();
     return true;
   }
-  // The phone's Back inside a question set steps to the previous question and keeps the set's own entry.
+  // The phone's Back inside a question set he started steps to the previous question and keeps the set's own entry;
+  // from a question opened from a list row it returns to the list (HazzardMCQ.openedFromList).
   function stepBackInsideSet(url){
     const outgoing=trail.entries[trail.cursor],host=document.querySelector('#readerViewport:not([hidden]) #mcqViewport.question-run:not([hidden])');
-    if(!host||!outgoing?.url||new URL(outgoing.url,location.href).searchParams.has('weakTopic'))return false;
+    if(!host||!outgoing?.url||new URL(outgoing.url,location.href).searchParams.has('weakTopic')||window.HazzardMCQ?.openedFromList(outgoing.url))return false;
     const prev=host.querySelector('.mcq-actions [data-mcq=prev]:not(:disabled)');
     if(!prev)return false;
     history.pushState({...history.state,hazzardPreviousURL:url.href},'',outgoing.url);

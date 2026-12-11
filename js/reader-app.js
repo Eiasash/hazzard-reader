@@ -342,7 +342,7 @@ navBack.onclick=()=>{
   const sittingBack=$('#mcqViewport:not([hidden]) .exam-start-card [data-sim="setup"]');
   if(sittingBack){sittingBack.click();return;}
   const route=new URLSearchParams(location.search);
-  const setPrev=!route.has('weakTopic')&&document.querySelector('#readerViewport:not([hidden]) #mcqViewport.question-run:not([hidden]) .mcq-actions [data-mcq=prev]:not(:disabled)');
+  const setPrev=!route.has('weakTopic')&&!window.HazzardMCQ?.openedFromList(location.href)&&document.querySelector('#readerViewport:not([hidden]) #mcqViewport.question-run:not([hidden]) .mcq-actions [data-mcq=prev]:not(:disabled)');
   if(setPrev){setPrev.click();return;}
   if(route.has('weakTopic')&&Number(route.get('weakStep')||1)===1){
     if(new URL(router.trail().previousURL||location.href).hash==='#weak-spots')router.back();
@@ -447,7 +447,7 @@ function stepExam(delta){if(!examPages.length)return;examIndex=(examIndex+delta+
 $('#examPrevious').onclick=()=>stepExam(-1);$('#examNext').onclick=()=>stepExam(1);$('#examClose').onclick=closePanel;
 function openChapter(chapter,opts={}){
   const url=new URL(location.href);url.search='';url.hash=opts.hash||'';url.searchParams.set('chapter',chapter);
-  for(const key of ['view','source','n','resume','via'])if(opts[key])url.searchParams.set(key,opts[key]);
+  for(const key of ['view','source','n','resume','via','focus'])if(opts[key])url.searchParams.set(key,opts[key]);
   return router.go(url);
 }
 const readerScroll=$('#readerScroll');
@@ -2500,6 +2500,8 @@ function changeBookRange(saved,ix,start,end){
     const chosen=group.find(i=>i.kind==='ranges'&&!reusedIds.has(i.id)&&window.HazzardFlashcardReading?.hasHighlight(HazzardFlashcardReading.highlightId(cid,'ranges',i.id)))
       ||group.find(i=>i.kind==='ranges'&&!reusedIds.has(i.id));
     const fields={colour:strokeColour};
+    // The view it was made in, for the Notebook's grouping (notebookSource): Summary or Revision on a Summary page.
+    if(copy.dataset.summaryMode)fields.view=copy.dataset.summaryMode==='quick'?'revision':'summary';
     if(chosen){fields.at=chosen.mark.at;reusedIds.add(chosen.id);}
     if(piece.notes.length)fields.note=piece.notes.join('\n');
     if(numbering){
@@ -2936,7 +2938,7 @@ $('#penNumbers').onclick=()=>{
 $('#markDelete').onclick=()=>modifyMark(null);
 function caretWord(x,y){
   const c=document.caretPositionFromPoint?.(x,y),f=!c&&document.caretRangeFromPoint?.(x,y),n=c?.offsetNode||f?.startContainer;
-  if(n?.nodeType!==3||!HazzardChapterContent.isProseNode(n)||n.parentElement.closest('[data-reader-metadata]:not([data-reader-metadata="cram-panel"]),button,a.pg,a[data-standalone-link],summary')||!n.length)return null;
+  if(n?.nodeType!==3||!HazzardChapterContent.isProseNode(n)||n.parentElement.closest('[data-reader-metadata]:not([data-reader-metadata="cram-panel"]),button,a.pg,a[data-standalone-link],'+FOLD_HEADER)||!n.length)return null;
   let at=Math.min(c?.offset??f.startOffset,n.length-1),end=at;
   const word=ch=>ch&&/[\p{L}\p{M}\p{N}’'-]/u.test(ch);
   while(at>0&&word(n.data[at-1]))at--;while(end<n.length&&word(n.data[end]))end++;
@@ -2987,7 +2989,7 @@ stopStroke=bindReaderInput({
   },
   begin(event){
     const root=event.target.closest(readingText);
-    if(!root||panel.open||currentView!=='reader'||event.target.closest('button,input,textarea,select,summary,img,svg,a.pg,a[data-standalone-link],[data-reader-metadata]:not([data-reader-metadata="point-label"]):not([data-reader-metadata="cram-panel"])'))return;
+    if(!root||panel.open||currentView!=='reader'||event.target.closest('button,input,textarea,select,'+FOLD_HEADER+',img,svg,a.pg,a[data-standalone-link],[data-reader-metadata]:not([data-reader-metadata="point-label"]):not([data-reader-metadata="cram-panel"])'))return;
     const word=caretWord(event.clientX,event.clientY),book=root===copy;
     const marked='[data-range],[data-answer-highlight],[data-marked]';
     let hit=event.target.closest(marked)||word?.startContainer.parentElement.closest(marked);
@@ -5494,9 +5496,10 @@ const HazzardRevisionFocus=window.HazzardRevisionFocus=(()=>{
        if(target?.closest('[data-reading-quick-only]'))return true;
        if(mark?.closest('[data-reading-full-only]'))return false;
      }
+    // An explicit view wins (a Notebook link to a Revision highlight carries focus=revision).
+    const forced=url.searchParams.get('focus');if(forced==='full')return false;if(forced==='revision')return true;
     if(url.hash?.startsWith('#search-'))return readJSON(PLACE_KEY,{}).chapters?.[chapter]?.summaryMode!=='full';
     if(url.hash&&!url.hash.startsWith('#bm-')||['studyQ','studyP','mark','find'].some(k=>url.searchParams.has(k)))return false;
-    const forced=url.searchParams.get('focus');if(forced==='full')return false;if(forced==='revision')return true;
     const place=readJSON(PLACE_KEY,{}).chapters?.[chapter];
     // A deliberate view preference and the layout of the last saved sentence can differ.
     // Records from before Quick revision could be saved were captured in the full chapter.

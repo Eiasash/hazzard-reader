@@ -215,7 +215,8 @@ window.HazzardStats=(()=>{
   const MIN_TOPIC_MISSES=10;
   // Today's weak draw and the weak-topic mix (Eias): a topic with at least 20 answers and at least 10 first-try misses still open.
   const isWeak=row=>row.answered>=MIN_WEAK&&row.missed.length>=MIN_TOPIC_MISSES;
-  // Topic rows with their first-try misses still open (a Weak spots set clears a miss once answered right).
+  // Topic rows with their first-try misses still open: a miss closes when a later attempt is answered right, read from
+  // the answer record (which backups carry). Clears an older Weak spots set kept only on this device still count.
   function missedTopicRows(data,m){
     if(!m.ready)throw Error('Topic results unavailable.');
     const cleared=new Map();
@@ -225,7 +226,8 @@ window.HazzardStats=(()=>{
         cleared.set(key,Math.max(cleared.get(key)||0,at));
       }
     }
-    const stillMissed=q=>m.missedFirst(q)&&!(cleared.get(q.id)>=Math.max(m.changes.get(q.id)||0,m.s.answers.value[q.id]?.at||0));
+    const answeredRight=q=>{const a=HazzardChanged.priorAnswer(q,m.s.answers.value[q.id]);return !!a?.checked&&q.accepted.includes(a.selected);};
+    const stillMissed=q=>m.missedFirst(q)&&!answeredRight(q)&&!(cleared.get(q.id)>=Math.max(m.changes.get(q.id)||0,m.s.answers.value[q.id]?.at||0));
     return topicRows(data,m).map(row=>({...row,missed:row.list.filter(stillMissed).map(q=>q.id)}));
   }
   // The one topic ranking (Progress and Weak spots). Weakest first: topics with a first-try percentage (ten answers), lowest
