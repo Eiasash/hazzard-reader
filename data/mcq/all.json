@@ -192504,7 +192504,7 @@
     "explanation": "Mainstay anti-inflammatory therapy for acute gout flares consists of glucocorticoids, low-dose colchicine, or full-dose NSAIDs, selected based on comorbidities, renal function, and concurrent medications. **For polyarticular gout flares—especially in older adults with renal, gastrointestinal, or cardiovascular comorbidities—systemic oral glucocorticoids (such as prednisone 30–50 mg/day or at least 0.5 mg/kg/day) are given for 5–10 days or tapered gradually as symptoms resolve.** Urate-lowering drugs such as allopurinol and febuxostat prevent recurrent attacks long term but do not treat acute flare inflammation.\n\nThe question asks for the correct statement about treating an acute gout flare in older adults. Because polyarticular involvement makes intra-articular injection of multiple joints impractical and NSAIDs or high-dose colchicine carry high toxicity in older patients, a 5–10 day systemic steroid course with tapering is the only clinically accurate option.\n\n**A. Steroids 5-10 days with taper.** Oral prednisone or prednisolone provides reliable systemic anti-inflammatory control across multiple inflamed joints when intra-articular injection is impractical. Administering a 5–10 day course with gradual tapering resolves the flare while reducing the risk of rebound arthritis.\n**B. Colchicine four times daily.** Frequent high-dose colchicine titrated to diarrhea is obsolete because it causes severe gastrointestinal and systemic toxicity without added efficacy. Acute gout flares are treated with low-dose colchicine (1.0–1.2 mg initially, then 0.5–0.6 mg 1 hour later, followed by reduced maintenance dosing), with further dose reduction in renal impairment or with CYP3A4/P-glycoprotein inhibitors.\n**C. Febuxostat in ischemic heart disease.** Febuxostat and allopurinol are chronic urate-lowering agents rather than acute flare treatments. Moreover, allopurinol is the first-line urate-lowering drug, whereas febuxostat carries a higher cardiovascular mortality risk than allopurinol in patients with cardiovascular disease.\n**D. Nonselective NSAIDs superior.** Full anti-inflammatory doses of nonselective NSAIDs (such as naproxen, indomethacin, or ibuprofen) and selective COX-2 inhibitors (such as celecoxib) have comparable efficacy in acute gout. Selection among NSAIDs depends on gastrointestinal, renal, and cardiovascular risk rather than superior potency.\n\nTrap: Choosing obsolete high-dose colchicine titrated to diarrhea or confusing chronic urate-lowering therapy (febuxostat vs allopurinol) with acute gout flare management.\n\nReference · Harrison 22e ch. 384, pp. 2959-2960; ACR 2012 & 2020 Gout Guidelines (official ref: GRS — Rheumatology)",
     "ref": "GRS — Rheumatology",
     "images": [],
-    "topic": 16,
+    "topic": 54,
     "law": false,
     "chapter": null,
     "chapterTitle": "",
@@ -192856,7 +192856,7 @@
     "explanation": "**Bullous pemphigoid can involve mucous membranes, most commonly the mouth, alongside tense skin blisters.** This autoimmune subepidermal disease targets BPAG1 and BPAG2 in older adults. It associates with neurologic disorders and triggering medications such as furosemide or DPP-4 inhibitors.\n\n**A. Cardiac conduction block.** Atrioventricular block is unrelated to bullous pemphigoid, which instead associates with neurologic disorders.\n**B. Oral and ocular mucosa.** Autoantibodies against BPAG1 and BPAG2 affect skin and mucosa, primarily oral and rarely ocular.\n**C. Paget-like bone disease.** Bullous pemphigoid targets epidermal basement-membrane antigens and never causes skeletal Paget-like lesions.\n**D. Renal tubular wasting.** Renal tubular potassium and magnesium wasting stems from nephrotoxins like aminoglycosides, not pemphigoid.\n\nTrap: Confusing bullous pemphigoid's mucosal involvement with cardiac, skeletal, or renal disease misleads.",
     "ref": "GRS — Dermatology",
     "images": [],
-    "topic": 24,
+    "topic": 54,
     "law": false,
     "chapter": null,
     "chapterTitle": "",
@@ -200690,7 +200690,7 @@
     "explanation": "**BNP increases with age, female sex, renal impairment, and anemia, while falling in obesity.** Values above 500 pg/mL support heart failure, whereas levels below 100 pg/mL argue against it. Clinicians must interpret confounded BNP levels alongside physical examination and chest imaging.\n\n**A. Male sex.** Mean BNP levels remain higher in women across every age group, especially beyond 75.\n**B. Excess body weight.** Higher body mass index lowers circulating natriuretic peptide levels instead of elevating BNP.\n**C. Chronic renal impairment.** Declining renal function independently elevates BNP, reducing diagnostic specificity for heart failure (p. 1173-1174).\n**D. Polycythemia and high hemoglobin.** BNP increases with worsening anemia, so elevated hemoglobin of 17 cannot explain raised levels.\n\nTrap: Obesity lowers BNP, whereas anemia and kidney disease falsely raise diagnostic thresholds.",
     "ref": "Hazzard 8e · p. 1173-1174",
     "images": [],
-    "topic": 24,
+    "topic": 18,
     "law": false,
     "chapter": "76",
     "chapterTitle": "Heart Failure",
@@ -205923,7 +205923,7 @@
     "explanation": "**Ascending weakness and leg pain after Campylobacter jejuni enteritis strongly indicate Guillain-Barré syndrome.** Roughly 70% of cases follow an infection by 1 to 3 weeks via anti-ganglioside cross-reactivity. Close respiratory and autonomic monitoring alongside prompt IVIg or plasma exchange is essential.\n\n**A. Antibiotic-induced neuropathy.** Fluoroquinolone neuropathy is a distractor because climbing post-Campylobacter weakness indicates immune-mediated Guillain-Barré syndrome.\n**B. Guillain-Barré syndrome.** Campylobacter antibodies cross-react with nerve gangliosides, producing ascending leg weakness and pain weeks later (pp. 3501-3502).\n**C. Myasthenia gravis.** Myasthenia gravis presents with painless fatigable ocular weakness and preserved reflexes rather than post-infectious pain.\n**D. Diabetic neuropathy.** Diabetic polyneuropathy causes gradual distal sensory loss, and diabetic amyotrophy does not follow acute enteritis.\n\nTrap: Blaming recent ciprofloxacin for ascending post-Campylobacter weakness dangerously delays Guillain-Barré immunotherapy.",
     "ref": "Harrison · ch. 447 · pp. 3501-3502",
     "images": [],
-    "topic": 27,
+    "topic": 56,
     "law": false,
     "chapter": "ima-harrison-22e-ch458",
     "chapterTitle": "Harrison 22e ch. 458 – Guillain-Barré Syndrome and Other Immune-Mediated Neuropathies",
@@ -216716,7 +216716,7 @@
     "images": [
       "data/mcq/images/204f19b656d8aef5eb6c.png"
     ],
-    "topic": 0,
+    "topic": 54,
     "law": false,
     "chapter": null,
     "chapterTitle": "Harrison · ch. 59 (printed reference)",
@@ -229679,7 +229679,7 @@
     "explanation": "**Stopping oxybutynin removes the anticholinergic trigger causing overflow urinary retention in prostatic enlargement.** Suprapubic fullness, new constipation, and a postvoid residual of 380 mL indicate urinary retention rather than worsening overactive bladder. Bladder relaxants carry high retention risk in outflow obstruction and require checking baseline residual volume first.\n\n**A. Lower furosemide dose.** Lowering loop diuretics reduces urine production without emptying an obstructed bladder or controlling congestion.\n**B. Stop tamsulosin.** Discontinuing alpha-blockers increases urethral outflow resistance and worsens urinary retention from prostatic enlargement.\n**C. Stop oxybutynin.** Withdrawing anticholinergic oxybutynin reverses detrusor inhibition driving overflow retention above 200 mL PVR (p. 703-704).\n**D. Stop donepezil.** Cholinesterase inhibitors provoke urinary urgency rather than retention, so stopping donepezil leaves obstruction unrelieved.\n\nTrap: Prescribing anticholinergics for urgency without measuring PVR precipitates overflow retention in BPH.",
     "ref": "Hazzard 8e · p. 703-704 · Table 47-4,47-5",
     "images": [],
-    "topic": 14,
+    "topic": 11,
     "law": false,
     "chapter": "47",
     "chapterTitle": "Incontinence",
@@ -232059,7 +232059,7 @@
     "explanation": "**A CURB-65 score of 4 or 5 carries >40% mortality and warrants higher-acuity admission.** This patient scores 4 points for confusion, respiratory rate 32/min, diastolic pressure 50 mm Hg, and age 80. BUN 18 mg/dL, creatinine, and sodium do not add points.\n\n**A. Score 2 outpatient IV.** Age 80 and respiratory rate 32/min give 2 points before adding confusion and hypotension.\n**B. Score 3 medical ward.** Blood pressure 95/50 mm Hg meets diastolic hypotension (≤60 mm Hg), raising CURB-65 to 4.\n**C. Score 4 higher-acuity admission.** Confusion, tachypnea, diastolic hypotension, and age ≥65 total 4 points, predicting >40% mortality (p. 1686).\n**D. Score 5 higher-acuity admission.** BUN 18 mg/dL stays below the >20 mg/dL cutoff, and creatinine or sodium never score.\n\nTrap: Diastolic ≤60 mm Hg scores in CURB-65 even when systolic exceeds 90.",
     "ref": "Hazzard 8e · p. 1686",
     "images": [],
-    "topic": 39,
+    "topic": 27,
     "law": false,
     "chapter": "105",
     "chapterTitle": "Bacterial Pneumonia and Tuberculosis",
@@ -232420,7 +232420,7 @@
     "explanation": "**Acute fluctuating inattention during pneumonia yields a positive CAM and 4AT score ≥ 4.** A positive CAM requires acute fluctuating onset, inattention, and either disorganized thinking or altered consciousness. On the 4AT, acute change or fluctuation alone scores 4 points for possible delirium.\n\n**A. Negative CAM and high 4AT.** Inattention and disorganized thinking make the CAM positive alongside the 4AT threshold of 4.\n**B. Positive CAM and low 4AT.** Acute fluctuating course alone automatically scores 4 points on 4AT, preventing a score under 4.\n**C. Positive CAM, 4AT ≥ 4.** Fluctuating inattention and disorganized thinking confirm CAM, and acute change scores 4 on 4AT (p. 884).\n**D. Both screening tests negative.** Attention stays intact in mild Alzheimer dementia, so acute evening confusion indicates superimposed delirium.\n\nTrap: Mild Alzheimer dementia preserves attention, so acute evening confusion signals superimposed delirium.",
     "ref": "Hazzard 8e · p. 884",
     "images": [],
-    "topic": 6,
+    "topic": 5,
     "law": false,
     "chapter": "58",
     "chapterTitle": "Delirium",
@@ -267717,7 +267717,7 @@
     "chapter": "ima-harrison-22e-ch57",
     "chapterTitle": "Harrison 22e ch. 57 – Hypercalcemia and Hypocalcemia",
     "sourceType": "Harrison",
-    "topic": 39,
+    "topic": 69,
     "law": false,
     "mockEligible": false,
     "israeliSystem": false,
@@ -268035,7 +268035,7 @@
     "chapter": "ima-harrison-22e-ch30",
     "chapterTitle": "Harrison 22e ch. 30 – Coma",
     "sourceType": "Harrison",
-    "topic": 39,
+    "topic": 70,
     "law": false,
     "mockEligible": false,
     "israeliSystem": false,
@@ -268219,7 +268219,7 @@
     "chapter": "ima-harrison-22e-ch51",
     "chapterTitle": "Harrison 22e ch. 51 – Gastrointestinal Bleeding",
     "sourceType": "Harrison",
-    "topic": 39,
+    "topic": 57,
     "law": false,
     "mockEligible": false,
     "israeliSystem": false,
@@ -268760,7 +268760,7 @@
     "chapter": "ima-harrison-22e-ch17",
     "chapterTitle": "Harrison 22e ch. 17 – Headache",
     "sourceType": "Harrison",
-    "topic": 39,
+    "topic": 70,
     "law": false,
     "mockEligible": false,
     "israeliSystem": false,
@@ -269315,7 +269315,7 @@
     "chapter": "ima-harrison-22e-ch347",
     "chapterTitle": "Harrison 22e ch. 347 – Approach to the Patient with Liver Disease",
     "sourceType": "Harrison",
-    "topic": 39,
+    "topic": 57,
     "law": false,
     "mockEligible": false,
     "israeliSystem": false,
@@ -269408,7 +269408,7 @@
     "chapter": "ima-harrison-22e-ch56",
     "chapterTitle": "Harrison 22e ch. 56 – Fluid and Electrolyte Disturbances",
     "sourceType": "Harrison",
-    "topic": 39,
+    "topic": 69,
     "law": false,
     "mockEligible": false,
     "israeliSystem": false,
@@ -269811,7 +269811,7 @@
     "chapter": "ima-harrison-22e-ch30",
     "chapterTitle": "Harrison 22e ch. 30 – Coma",
     "sourceType": "Harrison",
-    "topic": 39,
+    "topic": 70,
     "law": false,
     "mockEligible": false,
     "israeliSystem": false,
@@ -270075,7 +270075,7 @@
     "chapter": "ima-harrison-22e-ch355",
     "chapterTitle": "Harrison 22e ch. 355 – Cirrhosis and Its Complications",
     "sourceType": "Harrison",
-    "topic": 39,
+    "topic": 57,
     "law": false,
     "mockEligible": false,
     "israeliSystem": false,
@@ -270257,7 +270257,7 @@
     "chapter": "ima-harrison-22e-ch58",
     "chapterTitle": "Harrison 22e ch. 58 – Acidosis and Alkalosis",
     "sourceType": "Harrison",
-    "topic": 39,
+    "topic": 69,
     "law": false,
     "mockEligible": false,
     "israeliSystem": false,
@@ -271552,7 +271552,7 @@
     "chapter": "ima-harrison-22e-ch53",
     "chapterTitle": "Harrison 22e ch. 53 – Abdominal Swelling and Ascites",
     "sourceType": "Harrison",
-    "topic": 39,
+    "topic": 57,
     "law": false,
     "mockEligible": false,
     "israeliSystem": false,
@@ -271730,7 +271730,7 @@
     "chapter": "ima-harrison-22e-ch17",
     "chapterTitle": "Harrison 22e ch. 17 – Headache",
     "sourceType": "Harrison",
-    "topic": 39,
+    "topic": 70,
     "law": false,
     "mockEligible": false,
     "israeliSystem": false,
@@ -271817,7 +271817,7 @@
     "chapter": "ima-harrison-22e-ch57",
     "chapterTitle": "Harrison 22e ch. 57 – Hypercalcemia and Hypocalcemia",
     "sourceType": "Harrison",
-    "topic": 39,
+    "topic": 69,
     "law": false,
     "mockEligible": false,
     "israeliSystem": false,
@@ -272498,7 +272498,7 @@
     "chapter": "ima-harrison-22e-ch53",
     "chapterTitle": "Harrison 22e ch. 53 – Abdominal Swelling and Ascites",
     "sourceType": "Harrison",
-    "topic": 39,
+    "topic": 57,
     "law": false,
     "mockEligible": false,
     "israeliSystem": false,
@@ -272852,7 +272852,7 @@
     "chapter": "ima-harrison-22e-ch355",
     "chapterTitle": "Harrison 22e ch. 355 – Cirrhosis and Its Complications",
     "sourceType": "Harrison",
-    "topic": 39,
+    "topic": 57,
     "law": false,
     "mockEligible": false,
     "israeliSystem": false,
@@ -273210,7 +273210,7 @@
     "chapter": "ima-harrison-22e-ch56",
     "chapterTitle": "Harrison 22e ch. 56 – Fluid and Electrolyte Disturbances",
     "sourceType": "Harrison",
-    "topic": 39,
+    "topic": 69,
     "law": false,
     "mockEligible": false,
     "israeliSystem": false,
@@ -273567,7 +273567,7 @@
     "chapter": "ima-harrison-22e-ch51",
     "chapterTitle": "Harrison 22e ch. 51 – Gastrointestinal Bleeding",
     "sourceType": "Harrison",
-    "topic": 39,
+    "topic": 57,
     "law": false,
     "mockEligible": false,
     "israeliSystem": false,
@@ -274109,7 +274109,7 @@
     "chapter": "ima-harrison-22e-ch58",
     "chapterTitle": "Harrison 22e ch. 58 – Acidosis and Alkalosis",
     "sourceType": "Harrison",
-    "topic": 39,
+    "topic": 69,
     "law": false,
     "mockEligible": false,
     "israeliSystem": false,
@@ -275249,7 +275249,7 @@
     "chapter": "39",
     "chapterTitle": "Systems Physiology of Aging and Selected Disorders of Homeostasis",
     "sourceType": "Hazzard",
-    "topic": 39,
+    "topic": 69,
     "law": false,
     "mockEligible": false,
     "israeliSystem": false,
@@ -276369,7 +276369,7 @@
     "chapter": "ima-harrison-22e-ch49",
     "chapterTitle": "Harrison 22e ch. 49 – Diarrhea and Constipation",
     "sourceType": "Harrison",
-    "topic": 39,
+    "topic": 57,
     "t": "2024-Sep-Basic",
     "accepted": [
       0
@@ -276549,7 +276549,7 @@
     "chapter": "ima-harrison-22e-ch58",
     "chapterTitle": "Harrison 22e ch. 58 – Acidosis and Alkalosis",
     "sourceType": "Harrison",
-    "topic": 39,
+    "topic": 69,
     "t": "2024-Sep-Basic",
     "accepted": [
       2
@@ -277049,7 +277049,7 @@
     "chapter": "ima-harrison-22e-ch49",
     "chapterTitle": "Harrison 22e ch. 49 – Diarrhea and Constipation",
     "sourceType": "Harrison",
-    "topic": 39,
+    "topic": 57,
     "t": "2024-Sep-Basic",
     "accepted": [
       2
@@ -277497,7 +277497,7 @@
     "chapter": "ima-harrison-22e-ch332",
     "chapterTitle": "Harrison 22e ch. 332 – Approach to the Patient with Gastrointestinal Disease",
     "sourceType": "Harrison",
-    "topic": 39,
+    "topic": 57,
     "t": "2024-Sep-Basic",
     "accepted": [
       0
@@ -277797,7 +277797,7 @@
     "chapter": "ima-harrison-22e-ch355",
     "chapterTitle": "Harrison 22e ch. 355 – Cirrhosis and Its Complications",
     "sourceType": "Harrison",
-    "topic": 39,
+    "topic": 57,
     "t": "2024-Sep-Basic",
     "accepted": [
       1
@@ -278158,7 +278158,7 @@
     "chapter": "ima-harrison-22e-ch348",
     "chapterTitle": "Harrison 22e ch. 348 – Evaluation of Liver Function",
     "sourceType": "Harrison",
-    "topic": 39,
+    "topic": 57,
     "t": "2024-Sep-Basic",
     "accepted": [
       3
@@ -278248,7 +278248,7 @@
     "chapter": "ima-harrison-22e-ch355",
     "chapterTitle": "Harrison 22e ch. 355 – Cirrhosis and Its Complications",
     "sourceType": "Harrison",
-    "topic": 39,
+    "topic": 57,
     "t": "2024-Sep-Basic",
     "accepted": [
       2
@@ -278695,7 +278695,7 @@
     "chapter": "ima-harrison-22e-ch308",
     "chapterTitle": "Harrison 22e ch. 308 – Sleep Apnea",
     "sourceType": "Harrison",
-    "topic": 21,
+    "topic": 13,
     "t": "2024-Sep-Basic",
     "accepted": [
       2
@@ -278879,7 +278879,7 @@
     "chapter": "ima-harrison-22e-ch51",
     "chapterTitle": "Harrison 22e ch. 51 – Gastrointestinal Bleeding",
     "sourceType": "Harrison",
-    "topic": 39,
+    "topic": 57,
     "t": "2024-Sep-Basic",
     "accepted": [
       3
@@ -279150,7 +279150,7 @@
     "chapter": "ima-harrison-22e-ch355",
     "chapterTitle": "Harrison 22e ch. 355 – Cirrhosis and Its Complications",
     "sourceType": "Harrison",
-    "topic": 39,
+    "topic": 57,
     "t": "2024-Sep-Basic",
     "accepted": [
       2
@@ -279511,7 +279511,7 @@
     "chapter": "ima-harrison-22e-ch58",
     "chapterTitle": "Harrison 22e ch. 58 – Acidosis and Alkalosis",
     "sourceType": "Harrison",
-    "topic": 39,
+    "topic": 69,
     "t": "2024-Sep-Basic",
     "accepted": [
       2
@@ -279738,7 +279738,7 @@
     "chapter": "ima-harrison-22e-ch355",
     "chapterTitle": "Harrison 22e ch. 355 – Cirrhosis and Its Complications",
     "sourceType": "Harrison",
-    "topic": 39,
+    "topic": 57,
     "t": "2024-Sep-Basic",
     "accepted": [
       1
@@ -279915,7 +279915,7 @@
     "chapter": "ima-harrison-22e-ch56",
     "chapterTitle": "Harrison 22e ch. 56 – Fluid and Electrolyte Disturbances",
     "sourceType": "Harrison",
-    "topic": 39,
+    "topic": 69,
     "t": "2024-Sep-Basic",
     "accepted": [
       2
@@ -280042,7 +280042,7 @@
     "chapter": "ima-harrison-22e-ch57",
     "chapterTitle": "Harrison 22e ch. 57 – Hypercalcemia and Hypocalcemia",
     "sourceType": "Harrison",
-    "topic": 39,
+    "topic": 69,
     "t": "2024-Sep-Basic",
     "accepted": [
       1
@@ -280131,7 +280131,7 @@
     "chapter": "ima-harrison-22e-ch56",
     "chapterTitle": "Harrison 22e ch. 56 – Fluid and Electrolyte Disturbances",
     "sourceType": "Harrison",
-    "topic": 39,
+    "topic": 69,
     "t": "2024-Sep-Basic",
     "accepted": [
       0
@@ -280314,7 +280314,7 @@
     "chapter": "ima-harrison-22e-ch30",
     "chapterTitle": "Harrison 22e ch. 30 – Coma",
     "sourceType": "Harrison",
-    "topic": 39,
+    "topic": 70,
     "t": "2024-Sep-Basic",
     "accepted": [
       3
@@ -280859,7 +280859,7 @@
     "chapter": "ima-harrison-22e-ch308",
     "chapterTitle": "Harrison 22e ch. 308 – Sleep Apnea",
     "sourceType": "Harrison",
-    "topic": 21,
+    "topic": 13,
     "t": "2024-May-Basic",
     "accepted": [
       0,
@@ -281399,7 +281399,7 @@
     "chapter": "ima-harrison-22e-ch49",
     "chapterTitle": "Harrison 22e ch. 49 – Diarrhea and Constipation",
     "sourceType": "Harrison",
-    "topic": 39,
+    "topic": 57,
     "t": "2024-May-Basic",
     "accepted": [
       0,
@@ -282203,7 +282203,7 @@
     "chapter": "ima-harrison-22e-ch353",
     "chapterTitle": "Harrison 22e ch. 353 – Alcohol-Associated Liver Disease",
     "sourceType": "Harrison",
-    "topic": 39,
+    "topic": 57,
     "t": "2024-May-Basic",
     "accepted": [
       0
@@ -282835,7 +282835,7 @@
     "chapter": "ima-harrison-22e-ch355",
     "chapterTitle": "Harrison 22e ch. 355 – Cirrhosis and Its Complications",
     "sourceType": "Harrison",
-    "topic": 39,
+    "topic": 57,
     "t": "2024-May-Basic",
     "accepted": [
       1
@@ -282925,7 +282925,7 @@
     "chapter": "ima-harrison-22e-ch56",
     "chapterTitle": "Harrison 22e ch. 56 – Fluid and Electrolyte Disturbances",
     "sourceType": "Harrison",
-    "topic": 39,
+    "topic": 69,
     "t": "2024-May-Basic",
     "accepted": [
       0
@@ -283284,7 +283284,7 @@
     "chapter": "ima-harrison-22e-ch58",
     "chapterTitle": "Harrison 22e ch. 58 – Acidosis and Alkalosis",
     "sourceType": "Harrison",
-    "topic": 39,
+    "topic": 69,
     "t": "2024-May-Basic",
     "accepted": [
       3
@@ -283917,7 +283917,7 @@
     "chapter": "ima-harrison-22e-ch57",
     "chapterTitle": "Harrison 22e ch. 57 – Hypercalcemia and Hypocalcemia",
     "sourceType": "Harrison",
-    "topic": 39,
+    "topic": 69,
     "t": "2024-May-Basic",
     "accepted": [
       2
@@ -284430,7 +284430,7 @@
     "chapter": "ima-harrison-22e-ch48",
     "chapterTitle": "Harrison 22e ch. 48 – Nausea, Vomiting, and Indigestion",
     "sourceType": "Harrison",
-    "topic": 39,
+    "topic": 57,
     "t": "2024-May-Basic",
     "accepted": [
       0
@@ -284976,7 +284976,7 @@
     "chapter": "ima-harrison-22e-ch18",
     "chapterTitle": "Harrison 22e ch. 18 – Low Back Pain",
     "sourceType": "Harrison",
-    "topic": 54,
+    "topic": 55,
     "t": "2024-May-Basic",
     "accepted": [
       0,
@@ -285244,7 +285244,7 @@
     "chapter": "ima-harrison-22e-ch56",
     "chapterTitle": "Harrison 22e ch. 56 – Fluid and Electrolyte Disturbances",
     "sourceType": "Harrison",
-    "topic": 39,
+    "topic": 69,
     "t": "2023-Jun-Basic",
     "accepted": [
       0
@@ -285566,7 +285566,7 @@
     "chapter": "ima-harrison-22e-ch30",
     "chapterTitle": "Harrison 22e ch. 30 – Coma",
     "sourceType": "Harrison",
-    "topic": 39,
+    "topic": 70,
     "t": "2023-Jun-Basic",
     "accepted": [
       2
@@ -285933,7 +285933,7 @@
     "chapter": "ima-harrison-22e-ch17",
     "chapterTitle": "Harrison 22e ch. 17 – Headache",
     "sourceType": "Harrison",
-    "topic": 39,
+    "topic": 54,
     "t": "2023-Jun-Basic",
     "accepted": [
       2
@@ -288306,7 +288306,7 @@
     "chapter": "ima-harrison-22e-ch51",
     "chapterTitle": "Harrison 22e ch. 51 – Gastrointestinal Bleeding",
     "sourceType": "Harrison",
-    "topic": 39,
+    "topic": 57,
     "t": "2023-Jun-Basic",
     "accepted": [
       1
@@ -288670,7 +288670,7 @@
     "chapter": "97",
     "chapterTitle": "Aging of the Endocrine System and Non-Thyroid Endocrine Disorders",
     "sourceType": "Hazzard",
-    "topic": 39,
+    "topic": 69,
     "edition": 8,
     "t": "2023-Jun-Basic",
     "accepted": [
@@ -289484,7 +289484,7 @@
     "chapter": "ima-harrison-22e-ch58",
     "chapterTitle": "Harrison 22e ch. 58 – Acidosis and Alkalosis",
     "sourceType": "Harrison",
-    "topic": 39,
+    "topic": 69,
     "t": "2023-Jun-Basic",
     "accepted": [
       3
@@ -289701,7 +289701,7 @@
     "chapter": "ima-harrison-22e-ch56",
     "chapterTitle": "Harrison 22e ch. 56 – Fluid and Electrolyte Disturbances",
     "sourceType": "Harrison",
-    "topic": 39,
+    "topic": 69,
     "t": "2023-Jun-Basic",
     "accepted": [
       2
@@ -290138,7 +290138,7 @@
     "chapter": "ima-harrison-22e-ch58",
     "chapterTitle": "Harrison 22e ch. 58 – Acidosis and Alkalosis",
     "sourceType": "Unspecified",
-    "topic": 39,
+    "topic": 69,
     "t": "2022-Jun-Basic",
     "accepted": [
       1
@@ -290360,7 +290360,7 @@
     "chapter": "ima-harrison-22e-ch57",
     "chapterTitle": "Harrison 22e ch. 57 – Hypercalcemia and Hypocalcemia",
     "sourceType": "Unspecified",
-    "topic": 39,
+    "topic": 69,
     "t": "2022-Jun-Basic",
     "accepted": [
       3
@@ -292276,7 +292276,7 @@
     "chapter": "ima-harrison-22e-ch355",
     "chapterTitle": "Harrison 22e ch. 355 – Cirrhosis and Its Complications",
     "sourceType": "Unspecified",
-    "topic": 39,
+    "topic": 57,
     "t": "2022-Jun-Basic",
     "accepted": [
       1
@@ -292544,7 +292544,7 @@
     "chapter": "ima-harrison-22e-ch384",
     "chapterTitle": "Harrison 22e ch. 384 – Gout and Other Crystal-Associated Arthropathies",
     "sourceType": "Unspecified",
-    "topic": 16,
+    "topic": 54,
     "t": "2022-Jun-Basic",
     "accepted": [
       0
@@ -293390,7 +293390,7 @@
     "chapter": "ima-harrison-22e-ch335",
     "chapterTitle": "Harrison 22e ch. 335 – Peptic Ulcer Disease and Related Disorders",
     "sourceType": "Unspecified",
-    "topic": 39,
+    "topic": 57,
     "t": "2022-Jun-Basic",
     "accepted": [
       1
@@ -294445,7 +294445,7 @@
     "chapter": "ima-harrison-22e-ch337",
     "chapterTitle": "Harrison 22e ch. 337 – Inflammatory Bowel Disease",
     "sourceType": "Unspecified",
-    "topic": 39,
+    "topic": 57,
     "t": "2022-Jun-Basic",
     "accepted": [
       1

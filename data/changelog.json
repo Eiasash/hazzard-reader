@@ -2,6 +2,13 @@
   "schema": 1,
   "releases": [
     {
+      "version": "v643",
+      "date": "2026-12-11",
+      "changes": [
+        "Tabs return to where you were, every practice start serves unanswered questions in a fresh order, questions that come back open clean, Progress counts match Chapters, and pull down to refresh works on every screen."
+      ]
+    },
+    {
       "version": "v642",
       "date": "2026-12-11",
       "changes": [
