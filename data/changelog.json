@@ -2,6 +2,13 @@
   "schema": 1,
   "releases": [
     {
+      "version": "v645",
+      "date": "2026-12-11",
+      "changes": [
+        "Highlights on reworded text find their words again, overlapping highlights each show, and the rest are listed under their view as text changed; reopening the app after it was closed returns to the same question in a practice set; Chapters' Weakest is now Most marks lost."
+      ]
+    },
+    {
       "version": "v644",
       "date": "2026-12-11",
       "changes": [

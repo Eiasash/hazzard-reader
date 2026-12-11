@@ -253,7 +253,7 @@ window.HazzardStats=(()=>{
     return {answered,weakIds,weakTopics:[...weak]};
   }
   const rankedWeak=(data,m)=>m.ready?weakSpotRows(data,m).filter(isWeak):[];
-  // One rule across Weakest chapters and Cram: off-syllabus chapters last; chapters with enough answers
+  // One rule across Chapters' Most marks lost and Cram: off-syllabus chapters last; chapters with enough answers
   // first by expected exam share lost (65% Bayesian prior); the others follow strictly
   // by their share of past exam questions (2023-26 cited pages, 2020-22 chapter label), highest first.
   function rankChapters(rows,examShares,examShareOrder){
