@@ -1,10 +1,10 @@
 /* Release status is transient UI only; it never writes notebook data. */
 (() => {
-  const VERSION = 'v630', RELEASED = '11.12.2026';
+  const VERSION = 'v631', RELEASED = '11.12.2026';
   window.HazzardRelease = Object.freeze({version:VERSION});
   function isSlowNet() {
     const conn = navigator.connection;
-    if (conn?.saveData) return true;
+    if (conn?.saveData || conn?.type === 'cellular') return true;
     if (conn?.effectiveType === '4g') return false;
     return ['slow-2g', '2g', '3g'].includes(conn?.effectiveType) ||
       (!['127.0.0.1', 'localhost'].includes(location.hostname) && ((conn?.downlink > 0 && conn.downlink < 2.2) || conn?.rtt >= 140));
@@ -182,7 +182,8 @@
             finish(data.version===VERSION && data.complete===true);
           }
         };
-        const timer=setTimeout(()=>finish(false),3000);
+        // No reply in time means unknown (the worker may be busy), not "missing": null never starts a fresh download.
+        const timer=setTimeout(()=>finish(null),3000);
         sw.addEventListener('message',receive);
         try {worker.postMessage({type:'HAZZARD_OFFLINE_STATUS'});} catch {finish(false);}
       });
@@ -233,6 +234,7 @@
       if(starting||!sw)return starting;
       if(!navigator.onLine){requestStatus();return Promise.resolve();}
       prepareError='';offlineUnsupported=false;
+      let step='registration';
       starting=(async()=>{
         const prior=await sw.getRegistration();
         const slowNet=!manual&&isSlowNet();
@@ -240,6 +242,7 @@
           await yieldToReader(true);
           if(!navigator.onLine)return;
         }
+        step='registration';
         const reg=await sw.register('sw.js');
         if(!reg)throw Object.assign(Error('This browser cannot keep an offline copy.'),{offlineUnsupported:true});
         if(reg!==registration){
@@ -250,19 +253,21 @@
         const readyReg=await sw.ready.catch(()=>null);
         const worker=sw.controller||readyReg?.active;
         await handoffFirstVisit?.(worker,slowNet);
+        step='status';
         const alreadyReady=await confirmedOffline(worker);
-        if(!complete&&!alreadyReady&&(!slowNet||manual)&&!reg.waiting&&!(reg.installing&&prior?.active)){
+        if(!complete&&(alreadyReady===false||manual&&!alreadyReady)&&(!slowNet||manual)&&!reg.waiting&&!(reg.installing&&prior?.active)){
           if(prior&&!manual){
             await yieldToReader();
             if(!navigator.onLine||complete||reg.waiting)return;
           }
           preparing=true;progress=0;render();
+          step='download';
           await prepareCold();
           await sw.ready.catch(()=>{});
           requestStatus();
         }
       })().catch(error=>{
-        HazzardHealth.error('offline register',error);
+        HazzardHealth.error('offline '+step,error);
         // An intact earlier copy stays complete; the worker's own status reply decides.
         offlineUnsupported=!!error?.offlineUnsupported;prepareError=friendlyOffline(error);progress=null;
       }).finally(()=>{preparing=false;starting=null;requestStatus();});

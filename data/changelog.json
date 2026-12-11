@@ -2,6 +2,13 @@
   "schema": 1,
   "releases": [
     {
+      "version": "v631",
+      "date": "2026-12-11",
+      "changes": [
+        "Home opens faster on a slow line, taps answer sooner, the offline copy no longer restarts by mistake, and updates wait until you leave a question set."
+      ]
+    },
+    {
       "version": "v630",
       "date": "2026-12-11",
       "changes": [

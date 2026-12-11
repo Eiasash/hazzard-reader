@@ -20,8 +20,10 @@
 #readerUpdateButton[hidden]{display:none}
 :root[data-theme="dark"] #readerUpdateButton{border-color:#78baff}
 /* Reserve the update action's row, including when a sheet is open. */
-body:has(#readerUpdateButton:not([hidden])){--update-gap:60px}
-body:has(#readerUpdateButton:not([hidden])) #readerViewport{--reader-bottom:calc(var(--vv-bottom-gap,0px) + var(--tabs-height) + var(--update-gap))}
+/* Inside a question set the update waits: no offer over the question, no reserved gap. */
+body:has(#readerViewport:not([hidden]):not([inert]) #mcqViewport.question-run:not([hidden])) #readerUpdateButton{display:none!important}
+body:has(#readerUpdateButton:not([hidden])):not(:has(#readerViewport:not([hidden]):not([inert]) #mcqViewport.question-run:not([hidden]))){--update-gap:60px}
+body:has(#readerUpdateButton:not([hidden])):not(:has(#readerViewport:not([hidden]):not([inert]) #mcqViewport.question-run:not([hidden]))) #readerViewport{--reader-bottom:calc(var(--vv-bottom-gap,0px) + var(--tabs-height) + var(--update-gap))}
 /* Floating #markBar sits above or below the active word without shrinking #readerViewport. */
 #panel[open]:not([data-primary="true"]){translate:0 calc(-1 * var(--update-gap,0px))}
 /* One handle for every pane; title/debug taps and Back retain their handlers. */
@@ -139,10 +141,10 @@ body.mark-bar-open #mcqViewport {padding-bottom:0}
 
 #chapterHeader.is-collapsed {visibility:hidden;pointer-events:none}
 body:not(.answer-mark-bar-open):not(:has(#mcqViewport:not([hidden]),#readerUpdateButton:not([hidden]))) #readerViewport {--reader-bottom:var(--vv-bottom-gap,0px)}
-#readerViewport:has(>#mcqViewport.question-run:not([hidden])) {
+#readerViewport:has(>#readerViewport:not([hidden]):not([inert]) #mcqViewport.question-run:not([hidden])) {
   --question-top:var(--active-header-height,48px);
 }
-body:has(#mcqViewport.question-run:not([hidden])) #chapterHeader {transition:none}
+body:has(#readerViewport:not([hidden]):not([inert]) #mcqViewport.question-run:not([hidden])) #chapterHeader {transition:none}
 body:has(#chapterHeader.is-collapsed):not(:has(#readerUpdateButton:not([hidden]),#highlightEditor:not([hidden]),#markBar:not([hidden]),#readerActions #edgeSections:not([hidden]))) #bottomSlot {
   visibility:hidden;
 }

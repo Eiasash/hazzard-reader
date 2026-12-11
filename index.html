@@ -164,7 +164,8 @@ window.HazzardTip = (id, label, text) => '<button type="button" class="tip" popo
   function start(url){
     if(!url||early.has(url))return;
     const secondary=url==='data/home-question-summary.json'||url==='data/mcq/id-aliases.json';
-    const job=fetch(url,{priority:secondary?'low':'auto'});job.catch(()=>{});early.set(url,job);
+    // The question summary (733 KB) waits for the page's own files, so a slow line spends its bandwidth on what opens the screen first.
+    const job=url==='data/home-question-summary.json'?new Promise(r=>document.readyState==='complete'?r():addEventListener('load',r,{once:true})).then(()=>fetch(url,{priority:'low'})):fetch(url,{priority:secondary?'low':'auto'});job.catch(()=>{});early.set(url,job);
   }
   urls.forEach(start);
   window.HazzardManifest=early.get('manifest.json').then(response=>{
@@ -700,7 +701,7 @@ window.HazzardBootFailure=error=>{
   }
 };
 </script>
-<template id="readerBoot"><script src="js/reader-app.js?release=v630" integrity="sha256-0fgvUOEudZAoTYTGkF5oLIRieh7swOCs8DVRvFu692I="></script></template>
+<template id="readerBoot"><script src="js/reader-app.js?release=v631" integrity="sha256-DS271a/fkL0oM16e8LYIVbxpXdMj/3NL18r5dFBIemo="></script></template>
 <script>
 {
   const spec=document.querySelector('#readerBoot').content.firstElementChild;
@@ -807,7 +808,7 @@ window.HazzardBootFailure=error=>{
   <form class="settings-exam-date" novalidate><label for="examDateInput">Exam date</label><small id="examDatePurpose" class="exam-date-purpose">Sets your daily study pace.</small><input id="examDateInput" type="text" inputmode="numeric" autocomplete="off" maxlength="10" placeholder="DD/MM/YYYY" aria-describedby="examDateNote examDatePurpose"><button type="button" id="examDateClear" class="quiet" hidden>Clear</button><p class="meta" id="examDateNote"></p><button type="submit" id="examDateSave" class="primary" hidden>Save</button></form>
 
 
-<div id="releaseStatus" hidden></div><section id="readerDebug" class="settings-group" hidden><small id="settingsVersion">Version v630</small></section>
+<div id="releaseStatus" hidden></div><section id="readerDebug" class="settings-group" hidden><small id="settingsVersion">Version v631</small></section>
 
 <p id="offlineReady" class="meta" role="status" hidden></p>
 
