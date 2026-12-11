@@ -171,6 +171,10 @@ window.HazzardMCQ = (() => {
         else if(controls.length){
           const strip=document.createElement('div');strip.className='question-topline';
           strip.append(...controls);heading.before(strip);
+          // A timed test keeps Pause and Submit on the time row: one row, and Submit far from Next.
+          const paperTools=clock&&page.querySelector('.mock-paper-tools');
+          if(paperTools){strip.append(...paperTools.children);paperTools.remove();}
+          const submit=clock&&page.querySelector('button[data-mcq=end-paper]');if(submit)strip.append(submit);
         }
       }
     }

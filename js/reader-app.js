@@ -33,7 +33,11 @@ if(!location.search&&!location.hash){
 function rememberScreen(){
   const host=document.querySelector('#mcqViewport:not([hidden])'),reading=document.querySelector('#reader:not([hidden]) #readerScroll');
   const scroller=host||reading||document.scrollingElement;
-  try{localStorage.setItem(LAST_SCREEN_KEY,JSON.stringify({url:location.search+location.hash,scroll:Math.round(scroller?.scrollTop||0),at:Date.now()}));}catch{}
+  // Written only when the screen or scroll changed, so an update or reload in place leaves it byte-identical.
+  const url=location.search+location.hash,scroll=Math.round(scroller?.scrollTop||0);
+  let prior=null;try{prior=JSON.parse(localStorage.getItem(LAST_SCREEN_KEY)||'null');}catch{}
+  if(prior?.url===url&&prior?.scroll===scroll)return;
+  try{localStorage.setItem(LAST_SCREEN_KEY,JSON.stringify({url,scroll}));}catch{}
 }
 addEventListener('pagehide',rememberScreen);
 document.addEventListener('visibilitychange',()=>{if(document.hidden)rememberScreen();});

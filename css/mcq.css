@@ -319,6 +319,8 @@ body.statistics-open #readerViewport #statsViewport{padding-top:48px}
 #mcqViewport .question-topline{display:flex;align-items:center;justify-content:space-between;gap:.55rem;margin-block:.3rem}
 #mcqViewport .question-topline .review-progress{flex:1;min-width:3rem}
 #mcqViewport .question-topline .mcq-question-tools{margin-inline-start:auto}
+#mcqViewport .question-topline [data-mcq=leave-ask]{margin-inline-start:auto}
+#mcqViewport .question-topline>button.quiet{flex:none;min-block-size:44px;padding:0 6px;border:0;background:none;color:var(--accent);font:600 var(--type-label)/1.2 var(--ui)}
 #mcqViewport .mcq-topic-label>.question-counter{flex:none;display:inline-flex;align-items:center;gap:4px;margin-inline-end:2px}
 #mcqViewport [data-review-later][aria-pressed=true] .ic{fill:currentColor}
 #mcqViewport.question-run .mcq-topic-label .mcq-topic-text{white-space:nowrap;text-overflow:ellipsis;overflow:hidden;display:block}

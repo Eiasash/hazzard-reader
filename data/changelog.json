@@ -2,6 +2,13 @@
   "schema": 1,
   "releases": [
     {
+      "version": "v630",
+      "date": "2026-12-11",
+      "changes": [
+        "On desktop every page uses one reading column, the Sections list lights only the current section, and a timed test keeps its controls on one row."
+      ]
+    },
+    {
       "version": "v629",
       "date": "2026-12-11",
       "changes": [
