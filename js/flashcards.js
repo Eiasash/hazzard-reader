@@ -373,7 +373,7 @@ window.HazzardFlashcards = (() => {
         return yieldMap.size + 2;
       };
       const cardOrder = new Map(cards.map((card, i) => [card.id, i]));
-      // Chapters off the 2026 syllabus come last, as in Weakest chapters.
+      // Chapters off the 2026 syllabus come last, as in Chapters' Most marks lost.
       const elective = chapter => Number(!!window.HazzardElectiveChapters?.has(String(chapter || '')));
       const grades=gradesFor(cards);
       const deck=cards.filter(card=>(next.scope==='all'||card.chapter===next.scope)&&
