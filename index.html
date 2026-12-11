@@ -343,10 +343,8 @@ input{inline-size:100%;min-block-size:var(--tap);border:var(--line) solid var(--
 #imageZoom .zoom-bar button{background:#222;color:#eee;border-color:#666}
 .nb-highlight>button:first-child{min-inline-size:0;overflow-wrap:anywhere}
 #panel .rows .nb-highlight-remove{flex:none;inline-size:auto;min-inline-size:44px;min-block-size:44px;padding:4px 8px;color:var(--muted)}
-.nb-highlight.nb-removed>button:first-child{opacity:.55}
 .nb-item{display:flex;align-items:stretch}
 .nb-item>button:first-child{flex:1}
-.rows .nb-item .nb-remove{inline-size:auto;flex:none;padding:0 var(--s3);color:var(--muted);font-size:var(--small)}
 .nb-group{margin-block-start:var(--s4)}
 .nb-group h3{font-size:var(--subhead);margin:var(--s4) 0 var(--s1)}
 @media(prefers-reduced-motion:reduce){*{scroll-behavior:auto!important}}
@@ -631,7 +629,7 @@ body:has(#reader:not([hidden])):not(:has(#panel[open],#statsViewport)) #chapterH
 <script>(()=>{const q=new URLSearchParams(location.search),c=q.get('chapter')||'',isReading=/^(?:\d+s?|laws?|articles)$/.test(c)&&q.get('view')!=='questions'&&!q.has('home')&&!q.has('tab')&&!q.has('practice')&&!q.has('stats')&&!q.has('panel');if(isReading&&!c.endsWith('s'))document.documentElement.dataset.initialChapter='1';const isMcq=['bank','mock'].includes(c)||q.get('view')==='questions'||q.get('tab')==='practice'||q.has('practice')||q.has('review')||q.has('simulation')||q.has('stats')||q.has('q');for(const [ok,href]of [[isMcq,'css/mcq.css'],[isReading||q.get('panel')==='contents','css/reader-sections.css'],[/^(?:laws?|articles)$/.test(c),'css/law-cards.css'],[/s$/.test(c)||q.get('panel')==='cram','css/memory-aids.css'],[q.get('tab')==='flashcards','css/flashcards.css'],[c==='drugs','css/drug-index.css'],[q.has('practice')||q.get('panel')==='cram'||['bank','mock'].includes(c)||['settings','notebook'].includes(q.get('tab')),'css/study-plan.css']])if(ok){const l=document.querySelector('link[href="'+href+'"]');if(l)l.media='all';}})();</script>
 <noscript><link rel="stylesheet" href="css/mcq.css"><link rel="stylesheet" href="css/reader-sections.css"><link rel="stylesheet" href="css/law-cards.css"><link rel="stylesheet" href="css/memory-aids.css"><link rel="stylesheet" href="css/flashcards.css"><link rel="stylesheet" href="css/drug-index.css"><link rel="stylesheet" href="css/study-plan.css"></noscript>
 <style>
-#panel #notebookChapterList .nb-highlight-remove,#panel #notebookChapterList .nb-remove{min-width:44px;min-height:44px}
+#panel #notebookChapterList .nb-highlight-remove{min-width:44px;min-height:44px}
 .settings-exam-date input#examDateInput{min-height:44px}
 #panel #notebookChapterList .nb-error-row{display:grid;grid-template-columns:minmax(0,1fr) auto;align-items:center;gap:8px;padding:0 0 2px 1px}
 </style>
@@ -701,7 +699,7 @@ window.HazzardBootFailure=error=>{
   }
 };
 </script>
-<template id="readerBoot"><script src="js/reader-app.js?release=v634" integrity="sha256-DS271a/fkL0oM16e8LYIVbxpXdMj/3NL18r5dFBIemo="></script></template>
+<template id="readerBoot"><script src="js/reader-app.js?release=v635" integrity="sha256-GH1zsLH/Si/44TP+dJLwPydKE9sTiubDwDb3SVntIKU="></script></template>
 <script>
 {
   const spec=document.querySelector('#readerBoot').content.firstElementChild;
@@ -808,7 +806,7 @@ window.HazzardBootFailure=error=>{
   <form class="settings-exam-date" novalidate><label for="examDateInput">Exam date</label><small id="examDatePurpose" class="exam-date-purpose">Sets your daily study pace.</small><input id="examDateInput" type="text" inputmode="numeric" autocomplete="off" maxlength="10" placeholder="DD/MM/YYYY" aria-describedby="examDateNote examDatePurpose"><button type="button" id="examDateClear" class="quiet" hidden>Clear</button><p class="meta" id="examDateNote"></p><button type="submit" id="examDateSave" class="primary" hidden>Save</button></form>
 
 
-<div id="releaseStatus" hidden></div><section id="readerDebug" class="settings-group" hidden><small id="settingsVersion">Version v634</small></section>
+<div id="releaseStatus" hidden></div><section id="readerDebug" class="settings-group" hidden><small id="settingsVersion">Version v635</small></section>
 
 <p id="offlineReady" class="meta" role="status" hidden></p>
 

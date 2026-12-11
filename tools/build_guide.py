@@ -152,9 +152,12 @@ def steps(page, url):
     page.locator('#notebookSearch').wait_for(state='visible')
     for group in page.locator('#notebookChapterList>details[open]>summary').all():
         group.click()
-    mark=box(page,'#notebookChapterList .nb-chapter-summary')
+    chapter=page.locator('#notebookChapterList .nb-chapter-summary').first
+    chapter.click()
+    page.locator('#notebookChapterList .nb-highlight a.nb-quote').first.wait_for()
+    mark=box(page,'#notebookChapterList .nb-highlight a.nb-quote')
     yield ('Find a saved passage',
-           'Open Notebook from the header. Find a chapter and source group or use Search notebook. Open beside a book highlight returns to the chapter; Open beside a saved answer returns to its explanation.',
+           'Open Notebook from the header. Find a chapter and source group or use Search notebook. Tap a highlight to open it in the book, summary or answer explanation.',
            420, [box(page, '#notebookSearch'), mark], [])
 
     go('?chapter=bank&q=mcq-834756aabc08598d8f45a7f5', 1500)

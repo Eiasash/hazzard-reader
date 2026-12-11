@@ -91,8 +91,9 @@ body #reader #copy h1.chapter-canonical-title,body #reader #copy h1.chapter-cano
 @media(max-width:480px){:root[data-text-size=large] #copy :is(p,li,td){letter-spacing:-.012em}}
 
 body #reader #copy .reading-sources .reading-page-trigger,#panel .reading-sources .reading-page-trigger {
-  vertical-align:middle;padding:0 5px;margin:0;background:none;border:0;color:var(--accent);text-decoration:underline;text-underline-offset:.15em;box-shadow:none;cursor:pointer
+  font:inherit;background:none;border:0;color:var(--accent);text-decoration:underline;text-underline-offset:.15em;box-shadow:none;cursor:pointer
 }
+.reading-sources .reading-page-range {white-space:nowrap}
 .reading-page-choice[popover] {max-width:min(310px,88vw);max-height:70dvh;overflow:auto;margin:auto;padding:12px 16px;border:1px solid var(--rule);border-radius:8px;color:var(--ink);background:var(--surface);font:400 var(--type-control)/1.5 var(--reading)}
 .reading-page-choice[popover]::backdrop {background:rgb(0 0 0 / .32)}
 .reading-page-choice .reading-page-choice-title {margin:0 0 .4em;font-weight:600}
