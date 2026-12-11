@@ -51,6 +51,8 @@ html body :is(#copy,#cramBody,#revisionCards,.mcq-explanation) :is(p,li,td,dd,bl
 
 /* Jump controls occupy the right side of the Sections strip on phones,
    and the scroller's reserved right gutter on the large layout. */
+body:not(.reader-section-mode) #fastScroll.reading-scroll-tools,
+body:not(:has(#panel[open][data-primary=true][data-current-pane=notebook])) #fastScroll.notebook-scroll-tools {display:none}
 body #fastScroll.reading-scroll-tools {
   right:max(8px,env(safe-area-inset-right,0px));width:44px;gap:4px;
 }

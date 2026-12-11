@@ -2,6 +2,13 @@
   "schema": 1,
   "releases": [
     {
+      "version": "v636",
+      "date": "2026-12-11",
+      "changes": [
+        "Start questions stays at the bottom while the list loads, and Settings scrolls without jump arrows."
+      ]
+    },
+    {
       "version": "v635",
       "date": "2026-12-11",
       "changes": [
