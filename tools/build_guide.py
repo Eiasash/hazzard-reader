@@ -21,7 +21,7 @@ from playwright.sync_api import sync_playwright
 
 ROOT = Path(__file__).resolve().parents[1]
 CHROME = 'C:/Program Files/Google/Chrome/Application/chrome.exe'
-WIDTH, HEIGHT, SCALE = 412, 820, 2
+WIDTH, HEIGHT, SCALE = 360, 644, 2  # his phone
 LIMIT = 38_000          # bytes per picture
 MARK = '#d9480f'
 
@@ -84,7 +84,7 @@ def steps(page, url):
     create_test = box(page, '[data-pane="practice"] a[href*="chapter=mock"][href*="&n="]')
     questions = box(page, '[data-pane="practice"] .practice-questions')
     yield ('Today',
-           'Tap Today in Practice for your daily review and new questions. When the questions are complete, continue with the day’s flashcards and memory hook. Bonus practice is optional.',
+           'Tap Today on Home or in Practice for your daily review and new questions. When the questions are complete, the finish screen shows your score, the questions you missed and your next step: the day’s flashcards, Bonus practice or Review mistakes.',
            530, [today, questions, create_test], None)
     go('?chapter=bank&review=1&today=1')
     for _ in range(50):
@@ -96,7 +96,7 @@ def steps(page, url):
         page.locator('[data-mcq="next"]:visible').last.click()
     complete=page.locator('.today-complete')
     complete.wait_for()
-    yield (None, 'After the questions, you can start Today again and keep your saved answers.', 380,
+    yield (None, 'After the questions, Home and Practice show the day’s result. You can start Today again and keep your saved answers.', 380,
            [box(page,'.today-complete h2'), box(page,'[data-mcq=today-reset]')], [])
     go('?tab=flashcards&order=due&daily=1')
     page.locator('#flashcardReveal:visible,#flashcardCompletion:visible').first.wait_for()
@@ -165,7 +165,7 @@ def steps(page, url):
     result.evaluate("element => element.scrollIntoView({block: 'center'})")
     result_box = box(page, '.mcq-result')
     yield ('Check an answer',
-           'Tap the crossed-circle icon to cross out or restore an option. Choose an answer, then scroll down for the result and explanation.',
+           'Tap the crossed-circle icon to cross out or restore an option. Choose an answer, then scroll down for the result and explanation. Back takes you to the previous question.',
            420, [result_box], [])
 
     save = page.locator('[data-review-later]').first
@@ -195,7 +195,7 @@ def steps(page, url):
            HEIGHT, [box(page, key_controls)], [])
 
     yield ('Create a test or sit a past exam',
-           'Open Questions to filter by source, topic or sitting and start answering. Choose Create a test for a timed set, or Full past papers for an official sitting.',
+           'Open Questions to filter by source, topic or sitting, then tap Start questions at the bottom. Every list ends on a finish screen with your score. Choose Create a test for a timed set (time left, Pause and Submit sit on one row), or Full past papers for an official sitting.',
            0, [], 2)
     go('?chapter=mock&simulation=1')
     page.locator('[data-exam-sitting]').first.click()
@@ -237,11 +237,11 @@ def steps(page, url):
     topic=page.locator('[data-weak-topic]').first
     if topic.count():
         topic.click()
-        target=box(page,'.weak-topic-practice')
+        target=box(page,'.weak-topic-start')
     else:
         target=box(page,'.weak-empty')
     yield ('Review Weak spots',
-           'Open Weak spots from Practice. Topics appear at 10 misses. Expand a topic for concepts missed more than once, or tap Practice to work through its questions.',
+           'Open Weak spots from Practice. A topic appears once it has 20 answers and 10 misses. Tap the topic to work through its questions, or tap its arrow for concepts missed more than once.',
            580, [box(page,'#weak-spots .directory-types'), target], [])
     if topic.count():
         page.locator('.weak-concepts:visible a').first.click()
@@ -280,13 +280,22 @@ def webp(png, crop_height, top, boxes):
     if margin:
         full=ImageOps.expand(full,border=(margin*SCALE,0,margin*SCALE,0),fill=full.getpixel((0,0)))
     draw = ImageDraw.Draw(full)
+    right, low = WIDTH + 2 * margin, crop_height
     for x, y, w, h in boxes:
         x += margin
         y -= top
-        outline = (x - pad, y - pad, x + w + pad, y + h + pad)
-        assert 0 <= outline[0] < x < x+w < outline[2] <= WIDTH+2*margin, (x, w, outline)
-        assert 0 <= outline[1] < y < y+h < outline[3] <= crop_height, (y, h, outline)
-        draw.rounded_rectangle(tuple(round(n * SCALE) for n in outline),radius=5*SCALE,outline=MARK,width=3*SCALE)
+        assert 0 <= x and x + w <= right and 0 <= y and y + h <= low, (x, y, w, h)
+        # A circle around the control (an ellipse wide enough to take in its corners), kept inside the picture.
+        cx, cy, rx, ry = x + w / 2, y + h / 2, w / 2 * 1.06 + pad, h / 2 + pad + 2
+        ring = (max(2, cx - rx), max(2, cy - ry), min(right - 2, cx + rx), min(low - 2, cy + ry))
+        draw.ellipse(tuple(round(n * SCALE) for n in ring), outline=MARK, width=3 * SCALE)
+        # A short arrow from the upper left, where the picture has room for it.
+        tip = (ring[0] + (ring[2] - ring[0]) * 0.15, ring[1] + (ring[3] - ring[1]) * 0.15)
+        tail = (tip[0] - 18, tip[1] - 18)
+        if tail[0] > 2 and tail[1] > 2:
+            draw.line(tuple(round(n * SCALE) for n in (*tail, *tip)), fill=MARK, width=3 * SCALE)
+            head = [(tip[0], tip[1]), (tip[0] - 9, tip[1] - 2), (tip[0] - 2, tip[1] - 9)]
+            draw.polygon([tuple(round(n * SCALE) for n in pt) for pt in head], fill=MARK)
     # Sharpest first: twice the display width, then 1.5 times, then the display width itself for a text-heavy screen.
     for width in (full.width, full.width * 3 // 4, full.width // 2):
         image = full if width == full.width else full.resize((width, round(full.height * width / full.width)), Image.LANCZOS)
