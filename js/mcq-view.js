@@ -980,8 +980,8 @@ window.HazzardMCQView = function({chapter,viewport,readerScroll,onShow,onNotes,o
         const answered=list.filter(q=>stateFor(q).checked).length,missing=paper.ids.length-list.length;
         const timed=timedRun();if(!timed&&paperConfirm==='leave')paperConfirm=null;
         return storageAlertHTML()+'<h1 class="practice-sr-title">Practice exam</h1><div class="paper-progress"><strong>'+(paper.retry?'Retry · ':'')+'Question '+(position+1)+' of '+list.length+'</strong><span>'+answered+' answered</span>'+(timed?'<span class="mock-clock" data-mock-clock role="timer" aria-label="Time remaining">'+HazzardPlan.clock(timeLeft())+' left</span>':'')+'</div>'+
-           (missing?'<p class="meta">'+missing+' saved questions are unavailable.</p>':'')+(timed?'<div class="mock-paper-tools"><button class="quiet" data-mcq="leave-ask" data-sim="exit" aria-expanded="'+(paperConfirm==='leave')+'">Pause and leave</button></div>':'')+
-           '<button class="quiet" data-mcq="end-paper" aria-expanded="'+(paperConfirm==='end')+'">Submit test</button>'+
+           (missing?'<p class="meta">'+missing+' saved questions are unavailable.</p>':'')+(timed?'<div class="mock-paper-tools"><button class="quiet" data-mcq="leave-ask" data-sim="exit" aria-label="Pause and leave" aria-expanded="'+(paperConfirm==='leave')+'">Pause</button></div>':'')+
+           '<button class="quiet" data-mcq="end-paper" aria-label="Submit test" aria-expanded="'+(paperConfirm==='end')+'">Submit</button>'+
             (paperConfirm?'<dialog class="sim-confirm sim-submit-sheet" aria-labelledby="test-confirm-title">'+(paperConfirm==='leave'?'<h2 id="test-confirm-title">Pause this test?</h2><p>Your answers and remaining time will be saved.</p><div class="sim-leave-actions"><button class="primary" data-mcq="leave-paper">Pause and leave</button>':'<h2 id="test-confirm-title">Submit test?</h2><p>'+ (list.length-answered)+' unanswered.</p><div class="sim-leave-actions"><button class="primary" data-mcq="finish-paper">Submit test</button>')+'<button data-mcq="keep-paper" autofocus>Continue test</button></div></dialog>':'')+statusBanners();
       }
       if(reviewMode){

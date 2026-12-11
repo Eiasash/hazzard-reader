@@ -301,11 +301,9 @@ body #panel [data-pane=tools] .settings-exam-date.settings-active-section>#examD
   :root {--app-gutter:24px}
   body #desk .dashboard-intro {max-width:none}
 }
-@media (1440px < width < 1920px) {
-  :root {--app-column:calc(2436px - 69.1667vw)}
-}
-@media (min-width:1920px) {
-  :root {--app-column:min(1208px,calc(958px + 7.8125vw))}
+/* One reading column on wide screens (Eias: about 1,100-1,200 CSS px), the same for every page. */
+@media (min-width:1200px) {
+  :root {--app-column:1180px}
 }
 
 body :is(#desk,#library).page:not([hidden]),
