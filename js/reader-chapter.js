@@ -207,16 +207,16 @@ for(const block of reader.copy.querySelectorAll(':is(li,p,td,th,dd):has(a[href])
  if(/^laws?$/.test(reader.cid))HazzardReading.prepareLawSources(reader.copy,registerLayoutPart);
  HazzardReading.arrange(reader.copy,reader.cid,registerLayoutPart);
  if(/^\d+$/.test(reader.cid))HazzardReading.prepareBook(reader.copy,reader.cid);
-// Some saved text only has its final whitespace once page markers and source notes move.
-// Paint a late match only if the full original quote is unique in this chapter.
+// Some saved text only has its final whitespace once page markers and source notes move: the same restore match
+// runs again on the arranged page.
 if(reader.unplacedRanges.length||reader.highlightHistory.length){
   const ix=bookTextIndex(),pieces=new Map(),saved=readHighlights();
   function recover(item,kind){
-    const record=saved[kind]?.[item.id],quote=record?.text.replace(/\s+/g,' ').trim();
-    if(!quote||record.text!==item.text)return false;
-    const start=ix.s.indexOf(quote);
-    if(start<0||ix.s.indexOf(quote,start+1)>=0)return false;
-    const spans=wrapIndexRange(ix,start,start+quote.length,item.id,record.colour,pieces);
+    const record=saved[kind]?.[item.id];
+    if(!record?.text.trim()||record.text!==item.text)return false;
+    const match=resolveRangeInIndex(record,ix,reader.cid);
+    if(!match)return false;
+    const spans=wrapIndexRange(ix,match.start,match.end,item.id,record.colour,pieces);
     if(!spans.length)return false;
     reader.rangeMarks.set(item.id,{...record,spans});
     for(const span of spans)span.dataset.recordKind=kind;

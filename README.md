@@ -11,7 +11,7 @@ Personal, phone-first study site for *Hazzard's Geriatric Medicine and Gerontolo
 - **Question bank:** official past papers (exam simulation draws only on these) and practice questions; retired questions are never served.
 - Highlights, notes and saved places are collected in the **Notebook**; reading position is saved per chapter and restored when reopened. Highlights can become flashcards, and the notebook is backed up as a file from Settings.
 - **Small/Medium/Large** text sizes, Light/Dark/Same as phone themes, and previous/next chapter navigation.
-- **Practice**: Daily review, flashcards, a weakest-chapters list, official sittings and a mock builder.
+- **Practice**: Daily review, flashcards, chapters by marks lost, official sittings and a mock builder.
 - Works offline once Home or Settings shows **Available offline**.
 
 ## How it was checked

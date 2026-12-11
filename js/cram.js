@@ -244,7 +244,7 @@ window.HazzardCram = (() => {
       try { order = await HazzardStats.cramOrder(ids); }
       catch { order = ids.map(id => ({id})); note = 'by share of past exam questions (2023–26 cited pages, 2020–22 chapter label), chapters off the 2026 syllabus last (your answers could not be read).'; }
       if (mine !== ticket) return;
-      // Chapters off the 2026 syllabus come last, as in Weakest chapters.
+      // Chapters off the 2026 syllabus come last, as in Chapters' Most marks lost.
       const offSyllabus = r => Number(!!window.HazzardElectiveChapters?.has(r.id));
       rows = [...order].sort((a, b) => offSyllabus(a) - offSyllabus(b)).map(r => ({...r, title: r.id === 'law' ? 'Israeli law' : titles.get(r.id) || 'Chapter ' + r.id, row: numbers.get(r.id), aids: aids[r.id + 's'] || []}));
       statusText = (rows.length - 1) + ' chapters and Israeli law, ' + note;

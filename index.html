@@ -295,7 +295,7 @@ window.HazzardBootFailure=error=>{
   }
 };
 </script>
-<template id="readerBoot"><script src="js/reader-app.js?release=v644" integrity="sha256-NGEjkCxJEntA9dz15GhHWDSTVhVdbmJ6Vhd9xWsTqQo="></script></template>
+<template id="readerBoot"><script src="js/reader-app.js?release=v645" integrity="sha256-BmGSKYcH3s7m6riZ8Po8WqvXNJbiSOiWST/85utBVYo="></script></template>
 <script>
 {
   const spec=document.querySelector('#readerBoot').content.firstElementChild;
@@ -823,7 +823,7 @@ body:has(#reader:not([hidden])):not(:has(#panel[open],#statsViewport)) #chapterH
       <button type="button" data-search-in="question" aria-pressed="false">Questions</button>
       <button type="button" data-search-in="table" aria-pressed="false">Tables</button>
     </div>
-    <div class="chapter-sort-field choice-chips" id="chapterSortChoices" role="group" aria-label="Chapter order"><button type="button" data-order="number" aria-pressed="true">Chapter number</button><button type="button" data-order="yield" aria-pressed="false">Exam yield</button><button type="button" data-order="weak" aria-pressed="false">Weakest</button></div>
+    <div class="chapter-sort-field choice-chips" id="chapterSortChoices" role="group" aria-label="Chapter order"><button type="button" data-order="number" aria-pressed="true">Chapter number</button><button type="button" data-order="yield" aria-pressed="false">Exam yield</button><button type="button" data-order="weak" aria-pressed="false">Most marks lost</button></div>
     <p id="chapterSortStatus" role="status" hidden></p>
   </div>
   <p id="chapterSearchStatus" class="meta" role="status" hidden></p>
@@ -871,7 +871,7 @@ body:has(#reader:not([hidden])):not(:has(#panel[open],#statsViewport)) #chapterH
   <form class="settings-exam-date" novalidate><label for="examDateInput">Exam date</label><small id="examDatePurpose" class="exam-date-purpose">Sets your daily study pace.</small><input id="examDateInput" type="text" inputmode="numeric" autocomplete="off" maxlength="10" placeholder="DD/MM/YYYY" aria-describedby="examDateNote examDatePurpose"><button type="button" id="examDateClear" class="quiet" hidden>Clear</button><p class="meta" id="examDateNote"></p><button type="submit" id="examDateSave" class="primary" hidden>Save</button></form>
 
 
-<div id="releaseStatus" hidden></div><section id="readerDebug" class="settings-group" hidden><small id="settingsVersion">Version v644</small></section>
+<div id="releaseStatus" hidden></div><section id="readerDebug" class="settings-group" hidden><small id="settingsVersion">Version v645</small></section>
 
 <p id="offlineReady" class="meta" role="status" hidden></p>
 
