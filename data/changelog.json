@@ -2,6 +2,13 @@
   "schema": 1,
   "releases": [
     {
+      "version": "v639",
+      "date": "2026-12-11",
+      "changes": [
+        "The reader loads each screen on entry and responds faster when you answer."
+      ]
+    },
+    {
       "version": "v638",
       "date": "2026-12-11",
       "changes": [

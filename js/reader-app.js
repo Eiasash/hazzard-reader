@@ -60,7 +60,8 @@ try{
 }catch(error){HazzardStorage.setError('migration','Saved questions could not be brought up to date. Your answers are unchanged.',error);}
 let examClock;
 function loadPastExams(){
-  return examClock ||= HazzardLoadScript('js/exam-simulation.js').then(()=>HazzardSimulation.startClock()).catch(error=>{examClock=null;throw error;});
+  return examClock ||= Promise.all([HazzardMCQ.loadAliases(),HazzardLoadScript('js/exam-simulation.js')])
+    .then(()=>HazzardSimulation.startClock()).catch(error=>{examClock=null;throw error;});
 }
 function resumeExamClock(){
   try{
@@ -5484,7 +5485,7 @@ async function renderRoute(url,state,back,isCurrent,force,snap,superseded){
   if(questions||stats||hub||pane==='tools'||pane==='backup'||settingsParts.has(pane))styles.push('mcq');
   if(books||pane==='contents')styles.push('reader-sections');
   if(books&&/^(?:laws?|articles)$/.test(routeChapter)||questions)styles.push('law-cards');
-  if(books&&currentMode==='study'||pane==='revision'||pane==='cram')styles.push('memory-aids');
+  if(books&&currentMode==='study'||pane==='revision'||pane==='cram'||pane==='flashcards')styles.push('memory-aids');
   if(pane==='flashcards')styles.push('flashcards');
   if(medicines)styles.push('drug-index');
   if(questions||hub||pane==='tools'||pane==='backup'||pane==='notebook'||settingsParts.has(pane))styles.push('study-plan');
