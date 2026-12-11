@@ -2,6 +2,13 @@
   "schema": 1,
   "releases": [
     {
+      "version": "v646",
+      "date": "2026-12-11",
+      "changes": [
+        "Every past-exam explanation now opens with the answer in bold, and 422 more past-exam explanations end with a trap line."
+      ]
+    },
+    {
       "version": "v645",
       "date": "2026-12-11",
       "changes": [
