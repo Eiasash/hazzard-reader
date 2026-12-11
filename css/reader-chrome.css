@@ -75,7 +75,8 @@ body #mcqViewport .practice-directory>.directory-tools {position:sticky;bottom:0
   margin:0;padding-block:8px;background:var(--page)}
 body #mcqViewport .practice-directory>.directory-tools .directory-start {flex:1 1 auto;justify-content:center;min-height:48px}
 /* A list row previews the stem in two lines; the full stem opens with the question. */
-body #mcqViewport .practice-directory .directory-stem {display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+body #mcqViewport .practice-directory .directory-stem,
+body #mcqViewport .practice-missed-list button > bdi {display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
 body #mcqViewport .directory-tools [aria-disabled=true] {color:var(--muted)}
 body #mcqViewport .directory-tools .directory-start[aria-disabled=true] {background:var(--soft)}
 .directory-exam-filter[hidden] {display:none}
