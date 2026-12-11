@@ -173,6 +173,11 @@ window.HazzardPracticeDirectory = (() => {
       term:params.get('term')??prior.term??''
     };
   }
+  // The filter's questions with no recorded answer, in list order: the same answers as the list's ticks and crosses.
+  // Start questions (count line, first question and the set it serves) uses only this.
+  function unansweredOf(rows,answers){
+    return rows.filter(q=>!HazzardChanged.priorAnswer(q,answers.get(q.id))?.checked);
+  }
   function selected(rows,{kind='all',term='',sitting='',topics=[]},chapterMembers){
     if(topics.includes(NO_TOPICS))return [];
     const scopes=topics.map(id=>id.startsWith('ch:')?chapterMembers?.get(id.slice(3)):Number(id));
@@ -386,7 +391,7 @@ window.HazzardPracticeDirectory = (() => {
       const state={...selection,scroll:host.scrollTop};
       HazzardScreenResume.set(routeKey,state);
     }
-    // unanswered: the set holds only the filter's questions with no recorded answer (Start questions on the bank).
+    // unanswered: the set holds only the filter's questions with no recorded answer (Start questions).
     function questionURL(q,unanswered=false){
       const url=new URL(location.href);
       for(const key of ['browse','startPractice','unanswered'])url.searchParams.delete(key);
@@ -404,17 +409,16 @@ window.HazzardPracticeDirectory = (() => {
       catch{if(ticket===drawTurn&&!signal.aborted)status.textContent='Question text could not load. Try your search again.';return;}
       if(ticket!==drawTurn||signal.aborted)return;
       const filtered=selected(rows,selection,members);
-      const open=filtered.filter(q=>!HazzardChanged.priorAnswer(q,answers.get(q.id))?.checked);
-      const bank=chapter==='bank',number=n=>n.toLocaleString('en-US');
+      const open=unansweredOf(filtered,answers),number=n=>n.toLocaleString('en-US');
       if(filtered.length){
-        start.href=bank?(open.length?questionURL(open[0],true):questionURL(filtered[0])):questionURL(open[0]||filtered[0]);
-        start.textContent=bank&&!open.length?'All answered · Redo these':'Start questions';
+        start.href=open.length?questionURL(open[0],true):questionURL(filtered[0]);
+        start.textContent=open.length?'Start questions':'All answered · Redo these';
         start.hidden=false;
         time.href=writeFilters(new URL('?chapter=mock&n=20',location.href),selection).href;
-        time.hidden=!bank||!filtered.some(canTime);
+        time.hidden=chapter!=='bank'||!filtered.some(canTime);
       }
       status.textContent=!filtered.length?rows.length?'No questions match these filters.':'No questions available.':
-        bank?number(filtered.length)+(filtered.length===1?' question · ':' questions · ')+(open.length?number(open.length)+' not answered yet':'all answered'):filtered.length+' questions';
+        number(filtered.length)+(filtered.length===1?' question · ':' questions · ')+(open.length?number(open.length)+' not answered yet':'all answered');
       list(results,filtered,{current:()=>ticket===drawTurn&&!signal.aborted,prepare:async batch=>{
         if(batch.some(q=>q.q==null)){addStems(batch,await startStems());await fullStems(batch);}
       },renderRow:q=>row(q,{href:questionURL(q),answer:HazzardChanged.priorAnswer(q,answers.get(q.id)),saved:saved.questions[q.id]?.saved})});
@@ -432,5 +436,5 @@ window.HazzardPracticeDirectory = (() => {
     });
     return remember;
   }
-  return {ordered,matches,selected,mount,row,list,sourceToggle,restoreFilters,filterState,writeFilters,chapterMembership,topicOptions,renderGroups,addStems,fullStems,prepareSearch,chapterIds};
+  return {ordered,matches,selected,unansweredOf,mount,row,list,sourceToggle,restoreFilters,filterState,writeFilters,chapterMembership,topicOptions,renderGroups,addStems,fullStems,prepareSearch,chapterIds};
 })();

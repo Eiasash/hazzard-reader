@@ -168,7 +168,7 @@ window.HazzardMCQView = function({chapter,viewport,readerScroll,onShow,onNotes,o
     const freshCollection=bankMode&&(params.has('openFilters')||params.has('startPractice'))&&!params.has('practiceResume')&&!location.hash&&!history.state?.mcqView&&!history.state?.hazzardTabReturn;
     const arrivalId=bankMode&&params.get('answerHighlight');
     const directoryPick=!mockMode&&!reviewMode&&params.get('from')==='questions'&&params.has('q');
-    // Start questions on the bank: the filter's unanswered questions, in list order.
+    // Start questions (Questions screen or a chapter's Questions tab): the filter's unanswered questions, in list order.
     const unansweredRun=directoryPick&&params.get('unanswered')==='1';
     const browsing=!mockMode&&!reviewMode&&!conceptsMode&&!conceptCardId&&!params.has('q')&&!location.hash&&
       (params.has('browse')||!['session','sitting','practiceResume','openFilters','startPractice','focus','quick','statsFilter','saved','concepts','concept','today'].some(k=>params.has(k))&&
@@ -251,7 +251,7 @@ window.HazzardMCQView = function({chapter,viewport,readerScroll,onShow,onNotes,o
       clearFlagToast();flagToast={message,id};HazzardTransient.arm('.mcq-flag-toast',clearFlagToast);
     }
     function nextPosition(list){
-      if(bankMode&&!reviewMode&&(skipAnswered||unansweredRun))return list.findIndex((q,i)=>i>position&&!stateFor(q).checked);
+      if(bankMode&&!reviewMode&&skipAnswered||unansweredRun)return list.findIndex((q,i)=>i>position&&!stateFor(q).checked);
       return position+1<list.length?position+1:-1;
     }
     let answeredIds=new Set();
@@ -1612,8 +1612,8 @@ window.HazzardMCQView = function({chapter,viewport,readerScroll,onShow,onNotes,o
              if(lifetime.signal.aborted)return;
              directoryRows=directory.selected(candidates,selection,directoryMembers);
              if(unansweredRun){
-               const pick=currentId(params.get('q'));
-               directoryRows=directoryRows.filter(q=>q.id===pick||!HazzardChanged.priorAnswer(q,answers.get(q.id))?.checked);
+               const pick=currentId(params.get('q')),open=new Set(directory.unansweredOf(directoryRows,answers).map(q=>q.id));
+               directoryRows=directoryRows.filter(q=>q.id===pick||open.has(q.id));
              }
              history.replaceState({...history.state,directorySession:directoryRows.map(q=>q.id)},'');
            }
