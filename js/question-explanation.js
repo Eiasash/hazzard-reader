@@ -44,7 +44,8 @@ window.HazzardCreateQuestionExplanation=({isProseRange, proseWalker, questionScr
     const book=String.raw`(?:(?:Hazzard|Harrison|Ham[’']s)(?:\s*\d{1,2}(?:e|th(?: ed\\.)?))?[,:\s]*)?`;
     const locator=book+'(?:'+point+'|'+obj+')';
     const sequence=new RegExp('^(?:(?:current practice:|(?:ch(?:apter)?\\.?\\s*\\d+|footnote|Bhandari and Swiontkowski)[,;])\\s*)?'+locator+'(?:[;,· ]+(?:(?:and|or)\\s+)?'+locator+')*$','iu');
-    const chapterAside=chapterBook?/^\s*\*?\s*chaps?\.?\s*[A-Z]?\d{1,3}(?![\dA-Za-z])/iu:null;
+    // A garbled chapter number ("Chap. 8622e-->") is an aside too: it leaves the text and adds no Sources line.
+    const chapterAside=chapterBook?/^\s*\*?\s*chaps?\.?\s*(?:[A-Z]?\d{1,3}(?![\dA-Za-z])|\d+[\w-]*-->\s*$)/iu:null;
     const aside=new RegExp(String.raw`[([]((?:[^()[\]\n]|\([^()\n]*\)){1,${chapterBook?400:180}})[)\]]`,'gu');
     const links='a[href^="https://"],a[href^="http://"],a.mcq-ref-page,a.pg-cite,a.cite-line';
     for(const p of body.querySelectorAll('p,li')){
@@ -79,10 +80,12 @@ window.HazzardCreateQuestionExplanation=({isProseRange, proseWalker, questionScr
           // a web address or another work cited beside the chapters is a line of its own.
           const text=m[1].replace(/\*/g,''),urls=text.match(/(?:https?:\/\/|www\.)[^\s,;)]+/gu)||[];
           let rest=text;for(const url of urls)rest=rest.replace(url,' ');
-          const list=rest.match(/^\s*chaps?\.?\s*(?:[A-Z]?\d{1,3}(?![\dA-Za-z])|,|and|&|chaps?\.?|\s)+/iu)[0];
-          for(const n of list.match(/(?<![A-Za-z])[A-Z]?\d{1,3}/gu)||[])add(chapterBook+' ch. '+n.trim());
-          const other=rest.slice(list.length).replace(/^[\s,;.]+|[\s,;.]+$/gu,'');
-          if(other)add(other);
+          const list=rest.match(/^\s*chaps?\.?\s*(?:[A-Z]?\d{1,3}(?![\dA-Za-z])|,|and|&|chaps?\.?|\s)+/iu)?.[0];
+          if(/\d/.test(list||'')){
+            for(const n of list.match(/(?<![A-Za-z])[A-Z]?\d{1,3}/gu)||[])add(chapterBook+' ch. '+n.trim());
+            const other=rest.slice(list.length).replace(/^[\s,;.]+|[\s,;.]+$/gu,'');
+            if(other)add(other);
+          }
           for(const url of urls){
             const link=[...hidden.querySelectorAll('a[href]')].find(a=>a.textContent.includes(url));
             add(url,link?.getAttribute('href')||(url.startsWith('www.')?'https://'+url:url));
@@ -350,7 +353,8 @@ window.HazzardCreateQuestionExplanation=({isProseRange, proseWalker, questionScr
     const lines=explanationLines(q,order),acceptedOptions=q.accepted||[q.c];
     // Each labelled line (Trap, Current practice) starts its own paragraph so the shared block renderer can set it apart.
     const guidanceBreak=new RegExp('(?<!\\n)\\n(?=[ \\t]*(?:> *)?(?:\\*\\*)?(?:'+HazzardChapterContent.BLOCK_LABEL+')\\s*[:：])','giu');
-    const prose=text=>rich(text.replace(/(?<!\n)\n(?=["\u201c\u201e\u05f4']|Key note: )/gu,'\n\n').replace(guidanceBreak,'\n\n'));
+    // A Harrison review table's lone "||" line (an empty border row of the source) is not shown before its title.
+    const prose=text=>rich(text.replace(/^[ \t]*\|\|[ \t]*$/gmu,'').replace(/(?<!\n)\n(?=["\u201c\u201e\u05f4']|Key note: )/gu,'\n\n').replace(guidanceBreak,'\n\n'));
     let pending=[];
     const flush=()=>{if(pending.length){box.insertAdjacentHTML('beforeend',prose(pending.join('\n')));pending=[];}};
     for(const {line,label} of lines){

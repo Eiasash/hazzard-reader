@@ -173,10 +173,16 @@ window.HazzardPracticeDirectory = (() => {
       term:params.get('term')??prior.term??''
     };
   }
-  // The filter's questions with no recorded answer, in list order: the same answers as the list's ticks and crosses.
-  // Start questions (count line, first question and the set it serves) uses only this.
+  // The questions with no recorded answer (HazzardMCQ.answered, the rule every count uses), in list order.
   function unansweredOf(rows,answers){
-    return rows.filter(q=>!HazzardChanged.priorAnswer(q,answers.get(q.id))?.checked);
+    return rows.filter(q=>!HazzardMCQ.answered(q,answers.get(q.id)));
+  }
+  // The one practice set every start builds (Start questions, a chapter's Questions tab, Asked links, Progress rows,
+  // the weak-topic mix, Weak spots): only the unanswered questions, or all of them for Redo these, in a fresh random
+  // order each start; size caps a drawn set. ids is empty when nothing is left unanswered.
+  function startSet(rows,answers,redo=false,size=0){
+    const open=redo?rows:unansweredOf(rows,answers),ids=HazzardMCQ.shuffle(open).map(q=>q.id);
+    return {ids:size>0?ids.slice(0,size):ids,open:redo?null:open.length};
   }
   function selected(rows,{kind='all',term='',sitting='',topics=[]},chapterMembers){
     if(topics.includes(NO_TOPICS))return [];
@@ -201,21 +207,19 @@ window.HazzardPracticeDirectory = (() => {
       ['law','Israeli law'],['articles','Required articles']
     ].map(([id,name])=>['ch:'+id,name,[...(members?.get(id)||[])].filter(q=>ids.has(q)).length]);
   }
-  // toggles: each source is on or off by itself, one always stays on and both on is 'all'.
-  function sourceToggle(rows,state,onChange,toggles=false){
-    const types=element('div','directory-types '+(toggles?'source-toggles':'choice-chips'));
+  // The one question-source control: each source is a toggle, one always stays on and both on is 'all'.
+  function sourceToggle(rows,state,onChange){
+    const types=element('div','directory-types source-toggles');
     types.setAttribute('role','group');types.setAttribute('aria-label','Question source');
     for(const [key,label] of kinds){
       const button=element('button','');button.type='button';
-      if(toggles)button.innerHTML=HazzardIcon('check');
+      button.innerHTML=HazzardIcon('check');
       button.append(document.createTextNode(label));
       button.disabled=!rows.some(q=>q.kind===key);
       button.dataset.kind=key;
       button.onclick=()=>{
-        if(toggles){
-          if(state.kind===key)return;
-          state.kind=state.kind==='all'?kinds.find(([other])=>other!==key)[0]:'all';
-        }else state.kind=state.kind===key?'all':key;
+        if(state.kind===key)return;
+        state.kind=state.kind==='all'?kinds.find(([other])=>other!==key)[0]:'all';
         refresh();onChange();
       };
       types.append(button);
@@ -310,7 +314,7 @@ window.HazzardPracticeDirectory = (() => {
       if(sittings)select.disabled=state.kind==='practice';
       topicList?.refresh();
       onChange();
-    },sittings));
+    }));
     if(topicList)form.append(topicList.picker);
     const select=element('select','directory-control');
     if(sittings){
@@ -391,12 +395,19 @@ window.HazzardPracticeDirectory = (() => {
       const state={...selection,scroll:host.scrollTop};
       HazzardScreenResume.set(routeKey,state);
     }
-    // unanswered: the set holds only the filter's questions with no recorded answer (Start questions).
-    function questionURL(q,unanswered=false){
+    // A row opens its question in list order; Start questions starts the filter's practice set (startSet).
+    function questionURL(q){
       const url=new URL(location.href);
-      for(const key of ['browse','startPractice','unanswered'])url.searchParams.delete(key);
+      for(const key of ['browse','startPractice','set','redoSet'])url.searchParams.delete(key);
       url.searchParams.set('q',q.id);url.searchParams.set('from','questions');
-      if(unanswered)url.searchParams.set('unanswered','1');
+      writeFilters(url,selection);
+      url.hash='';return url.href;
+    }
+    function setURL(redo){
+      const url=new URL(location.href);
+      for(const key of ['browse','q','from','redoSet'])url.searchParams.delete(key);
+      url.searchParams.set('startPractice','1');url.searchParams.set('set','1');
+      if(redo)url.searchParams.set('redoSet','1');
       writeFilters(url,selection);
       url.hash='';return url.href;
     }
@@ -411,7 +422,7 @@ window.HazzardPracticeDirectory = (() => {
       const filtered=selected(rows,selection,members);
       const open=unansweredOf(filtered,answers),number=n=>n.toLocaleString('en-US');
       if(filtered.length){
-        start.href=open.length?questionURL(open[0],true):questionURL(filtered[0]);
+        start.href=setURL(!open.length);
         start.textContent=open.length?'Start questions':'All answered · Redo these';
         start.hidden=false;
         time.href=writeFilters(new URL('?chapter=mock&n=20',location.href),selection).href;
@@ -436,5 +447,5 @@ window.HazzardPracticeDirectory = (() => {
     });
     return remember;
   }
-  return {ordered,matches,selected,unansweredOf,mount,row,list,sourceToggle,restoreFilters,filterState,writeFilters,chapterMembership,topicOptions,renderGroups,addStems,fullStems,prepareSearch,chapterIds};
+  return {ordered,matches,selected,unansweredOf,startSet,mount,row,list,sourceToggle,restoreFilters,filterState,writeFilters,chapterMembership,topicOptions,renderGroups,addStems,fullStems,prepareSearch,chapterIds};
 })();
