@@ -1,5 +1,5 @@
 window.HazzardCreateNotebook=reader=>{
-const {$, $$, BOOKMARK_KEY, articleCache, bookOffsets, bookTextIndex, chapterArticle, chapterHeader, chapterMarkUnits, cleanSearchSnippet, loadNotebookChunks, macroYield, markColours, matchUnitEntries, notebookBaseChapter, notebookElement, notebookQuestionGroup, notebookStatus, notebookTitle, openChapter, openZoom, paintTableBookmarks, panel, readJSON, readingJSON, registerUnits, removals, resolveRangeInIndex, resyncHighlights, router, scrollPositions, showSaved, showTable, smoothPageMarkers, snippetDirection, syncBookmark, tableById, tableDisplayTitle, viewport, writeHighlights, writeJSON}=reader;
+const {$, $$, BOOKMARK_KEY, REVISION_TEXT, articleCache, bookOffsets, bookTextIndex, chapterArticle, chapterHeader, chapterMarkUnits, cleanSearchSnippet, loadNotebookChunks, macroYield, markColours, matchUnitEntries, notebookBaseChapter, notebookElement, notebookQuestionGroup, notebookStatus, notebookTitle, openChapter, openZoom, paintTableBookmarks, panel, readJSON, readingJSON, registerUnits, removals, resolveRangeInIndex, resyncHighlights, router, scrollPositions, showSaved, showTable, smoothPageMarkers, snippetDirection, syncBookmark, tableById, tableDisplayTitle, viewport, writeHighlights, writeJSON}=reader;
 let notebookUndoTimer;
 panel.append($('#notebookUndo'));
 function hideNotebookUndo(){
@@ -112,7 +112,7 @@ function notebookPlacements(root,units,items,aliases=[]){
       if(pieces.length)displayText=[...pieces,index.s.slice(segment,end)].join(' ');
     }
     const target=index.nodes[start]?.parentElement;
-     const displaySource=target?.closest('[data-reading-quick-only],.study-numbers,#chapter-cram')?'Revision':'';
+     const displaySource=target?.closest(REVISION_TEXT)?'Revision':'';
     placed.push({id:item.id,mark:{...item,displayText,displaySource,...(contextHint?{contextHint}:{})},start,end,group:notebookHeading(root,index,start)});
   }
   placed.sort((a,b)=>a.start-b.start||a.end-b.end||a.id.localeCompare(b.id));
@@ -122,7 +122,7 @@ function notebookPlacements(root,units,items,aliases=[]){
     groups.get(pos.group).push({...pos.mark,number:pos.mark.number||null});
   }
   const sections=[...groups].map(([h,marks])=>({heading:h?HazzardChapterContent.headingLabel(h.textContent.trim().replace(/\s+/g,' '),root.dataset.chapterId):'Chapter opening',marks}));
-  if(unplaced.length)sections.push({heading:'Text was updated',marks:unplaced.map(item=>({...item,unplaced:true})),unplaced:true});
+  if(unplaced.length)sections.push({heading:'Text changed since you highlighted',marks:unplaced.map(item=>({...item,unplaced:true})),unplaced:true});
   return sections;
 }
 async function notebookSections(ch,items){
@@ -146,7 +146,7 @@ async function notebookSections(ch,items){
   HazzardStudyPage.mount(root,ch);
   return notebookPlacements(root,units,items,aliases);
 }
- async function fillNotebookHighlights(host,view,onCountChange,ticket,changed){
+ async function fillNotebookHighlights(host,view,onCountChange,ticket){
   const {ch,marks,places,history:earlier}=view;
   if(marks.length)host.append(notebookElement('p','meta','Loading chapter sections…'));
   setNotebookBusy(true);
@@ -163,13 +163,9 @@ async function notebookSections(ch,items){
     rows.get(heading).push(row);
   }
   for(const bm of places)add(notebookSource(ch,bm),'',notebookPlaceRow(bm,notebookBaseChapter(ch),onCountChange));
+  // Every highlight sits under the view it was made in; one whose text changed is listed there with its saved words.
   for(const section of sections){
-    for(const item of section.marks){
-       const li=notebookHighlightRow(ch,item,section.heading);
-       if(section.unplaced){changed.append(li);continue;}
-       const heading=section.heading;
-      add(notebookSource(ch,item),heading,li);
-    }
+    for(const item of section.marks)add(notebookSource(ch,item),section.heading,notebookHighlightRow(ch,item,section.heading));
   }
   for(const item of earlier)add(notebookSource(ch,item),'Earlier saved highlights',notebookEarlierRow(ch,item));
   host.replaceChildren();
@@ -807,18 +803,12 @@ async function renderNotebook(snap=null){
       }finally{hydratingQuestions=false;setNotebookBusy(false);}
     }
     count();
-     const changed=notebookElement('details','nb-text-changed'),changedTitle=notebookElement('summary'),
-       changedRows=notebookElement('ul','rows nb-chapter-marks');
-     changed.hidden=true;changed.append(changedTitle,changedRows);
      for(const v of g.views.sort((a,b)=>Number(a.ch!==g.id)-Number(b.ch!==g.id))){
       const view=notebookElement('div');view.dataset.notebookView=v.ch;box.append(view);
       let loaded=false;
       const fill=()=>{
         if(!box.open||loaded||!view.isConnected)return;
-         loaded=true;fillNotebookHighlights(view,v,delta=>{placeCount+=delta||0;count();},ticket,changedRows).then(()=>{
-           changed.hidden=!changedRows.childElementCount;
-           changedTitle.textContent='Text changed since you highlighted ('+changedRows.childElementCount+')';
-         });
+         loaded=true;fillNotebookHighlights(view,v,delta=>{placeCount+=delta||0;count();},ticket);
       };
       box.addEventListener('toggle',fill);queueMicrotask(fill);
     }
@@ -829,7 +819,7 @@ async function renderNotebook(snap=null){
        for(const bm of g.tables)list.append(notebookPlaceRow(bm,g.id,delta=>{tableCount+=delta;title.textContent='Tables ('+tableCount+')';count();}));
       box.append(sec);
     }
-     box.append(qWrap,changed);
+     box.append(qWrap);
     box.addEventListener('toggle',()=>{count();fillQuestions();});
     box.open=openGroups.has(g.id);
     if(box.open&&g.questions.size)queueMicrotask(fillQuestions);

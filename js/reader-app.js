@@ -15,8 +15,11 @@ const examYieldRank=new Map(manifestData.shareOrder.map((chapter,index)=>[chapte
 const tabDestinations={chapters:['library',null],notebook:['desk','notebook'],settings:['desk','tools'],flashcards:['desk','flashcards']};
 let requestedChapter=launchParams.get('chapter'),currentMode='read',opensOnHome=false;
 const initialLast=readJSON(PLACE_KEY,{}).last?.chapter;
-// The screen open when the page was last hidden (lock, app switch, kill): device-local, never in backups.
+// The screen open when the page was last hidden (lock, app switch, kill): device-local, never in backups. A question
+// screen's place lives in its history entry (the set's order, question and answers given), which an app kill loses,
+// so the record keeps those entries too and a plain reopen puts them back: the same set, question and answers.
 const LAST_SCREEN_KEY='hazzard-last-screen-v1';
+const SCREEN_STATE=['practiceSet','sessionView','savedDrill','reviewView','todaySession','bonusBatch','hazzardDueQueue','questionSitting','hazzardFreshAttempt'];
 let launchScreen=null;
 if(!location.search&&!location.hash){
   const url=new URL(location.href);
@@ -28,16 +31,19 @@ if(!location.search&&!location.hash){
     if(/^(?:\d+s|laws|articles)$/.test(initialLast)&&!manualRead(initialLast))url.searchParams.set('resume','1');
   }
   else url.searchParams.set('home','1');
-  history.replaceState(history.state,'',url);launchParams=url.searchParams;requestedChapter=url.searchParams.get('chapter');
+  const saved=launchScreen?.state&&typeof launchScreen.state==='object'?Object.fromEntries(SCREEN_STATE.filter(k=>Object.hasOwn(launchScreen.state,k)).map(k=>[k,launchScreen.state[k]])):{};
+  history.replaceState({...history.state,...saved},'',url);launchParams=url.searchParams;requestedChapter=url.searchParams.get('chapter');
 }
 function rememberScreen(){
   const host=document.querySelector('#mcqViewport:not([hidden])'),reading=document.querySelector('#reader:not([hidden]) #readerScroll');
   const scroller=host||reading||document.scrollingElement;
-  // Written only when the screen or scroll changed, so an update or reload in place leaves it byte-identical.
+  // Written only when the screen, its place or its scroll changed, so an update or reload in place leaves it byte-identical.
   const url=location.search+location.hash,scroll=Math.round(scroller?.scrollTop||0);
-  let prior=null;try{prior=JSON.parse(localStorage.getItem(LAST_SCREEN_KEY)||'null');}catch{}
-  if(prior?.url===url&&prior?.scroll===scroll)return;
-  try{localStorage.setItem(LAST_SCREEN_KEY,JSON.stringify({url,scroll}));}catch{}
+  const kept=SCREEN_STATE.filter(k=>history.state?.[k]!=null);
+  const record=kept.length?{url,scroll,state:Object.fromEntries(kept.map(k=>[k,history.state[k]]))}:{url,scroll};
+  const value=JSON.stringify(record);
+  if(localStorage.getItem(LAST_SCREEN_KEY)===value)return;
+  try{localStorage.setItem(LAST_SCREEN_KEY,value);}catch{}
 }
 addEventListener('pagehide',rememberScreen);
 document.addEventListener('visibilitychange',()=>{if(document.hidden)rememberScreen();});
@@ -133,6 +139,8 @@ let manifestChapters=manifestData.chapters,manifestLoaded=manifestData.loaded;Ha
 window.HazzardDeckChapters=manifestLoaded?new Set(manifestChapters.filter(c=>c.kind==='study'&&(c.drillCount>0||String(c.number)==='3s')).map(c=>String(c.number).slice(0,-1))):null;
 
 const MOCK_KEY='hazzard-mock-v1',DRILL_KEY='hazzard-drills-v1',MISSED_KEY='hazzard-missed-v1';
+// Text shown only on a Summary's Revision view (Key numbers, cram and memory hooks); the Notebook files it under Revision.
+const REVISION_TEXT='[data-reading-quick-only],.study-numbers,#chapter-cram';
 const chapterTextPromises=new Map();
 function loadChapterText(entry,options){if(!chapterTextPromises.has(entry.file))chapterTextPromises.set(entry.file,routeFetch('chapters/'+entry.file,options).then(r=>{if(!r.ok)throw Object.assign(new Error('Chapter unavailable'),{network:true});return r.text()}).catch(e=>{chapterTextPromises.delete(entry.file);throw e}));return chapterTextPromises.get(entry.file)}
 // Start the chosen reading while the tap finishes and the router saves the outgoing screen.
@@ -281,7 +289,7 @@ function paintChapterSort(){for(const button of $$('#chapterSortChoices button')
 async function sortChapterRows(){
   ensureChapterRows();
   const mode=chapterSort,rows=$$('#chapterRows [data-chapter-row]');
-  // Exam yield and Weakest are ordered by the counts on the rows (refreshLibraryMarks).
+  // Exam yield and Most marks lost are ordered in refreshLibraryMarks.
   if(mode!=='number')return;
   rows.sort((a,b)=>chapterNumberOrder(a.dataset.chapterRow,b.dataset.chapterRow));
   placeChapterRows(rows);
@@ -1721,7 +1729,7 @@ async function restoreChapterHighlights(stale){
 let notebook;
 function loadNotebook(){
   return notebook || HazzardLoadScript('js/reader-notebook.js').then(()=>notebook ||= HazzardCreateNotebook({
-    $, $$, BOOKMARK_KEY, articleCache, bookOffsets, bookTextIndex, chapterArticle, chapterHeader, chapterMarkUnits, cleanSearchSnippet, loadNotebookChunks, macroYield, markColours, matchUnitEntries, notebookBaseChapter, notebookElement, notebookQuestionGroup, notebookStatus, notebookTitle, openChapter, openZoom, paintTableBookmarks, panel, readJSON, readingJSON, registerUnits, removals, resolveRangeInIndex, resyncHighlights, router, scrollPositions, showSaved, showTable, smoothPageMarkers, snippetDirection, syncBookmark, tableById, tableDisplayTitle, viewport, writeHighlights, writeJSON,
+    $, $$, BOOKMARK_KEY, REVISION_TEXT, articleCache, bookOffsets, bookTextIndex, chapterArticle, chapterHeader, chapterMarkUnits, cleanSearchSnippet, loadNotebookChunks, macroYield, markColours, matchUnitEntries, notebookBaseChapter, notebookElement, notebookQuestionGroup, notebookStatus, notebookTitle, openChapter, openZoom, paintTableBookmarks, panel, readJSON, readingJSON, registerUnits, removals, resolveRangeInIndex, resyncHighlights, router, scrollPositions, showSaved, showTable, smoothPageMarkers, snippetDirection, syncBookmark, tableById, tableDisplayTitle, viewport, writeHighlights, writeJSON,
     get cachedNotebookSummary(){return cachedNotebookSummary;},
     get cid(){return cid;},
     get copy(){return copy;},
@@ -2295,12 +2303,14 @@ function wrapIndexRange(ix,start,end,id,colour,pieces=new Map()){
     while(next<end&&ix.nodes[next]===original)next++;
     const lo=ix.offs[k],hi=ix.offs[next-1]+1;
     const parts=pieces.get(original)||[{node:original,start:0,end:original.length}],after=[];
+    // Text inside another highlight still takes this record's own span (nested), so each placed record paints
+    // and keeps its own tap target where its words are.
     for(const part of parts){
       const left=Math.max(lo,part.start),right=Math.min(hi,part.end);
-      if(part.wrapped||left>=right||!HazzardChapterContent.isProseNode(part.node)||part.node.parentElement?.closest('[data-marked]')){after.push(part);continue;}
+      if(left>=right||!HazzardChapterContent.isProseNode(part.node)){after.push(part);continue;}
       let node=part.node;
       if(left>part.start){after.push({node,start:part.start,end:left});node=node.splitText(left-part.start);}
-      after.push({node,start:left,end:right,wrapped:true});
+      after.push({node,start:left,end:right});
       if(right<part.end)after.push({node:node.splitText(right-left),start:right,end:part.end});
       const span=document.createElement('span');span.className='hl-range';span.draggable=false;
       span.dataset.range=id;span.dataset.marked=colour;span.style.setProperty('--mark-colour','var(--hl-'+colour+')');
@@ -2363,7 +2373,46 @@ function resolveRangeInIndex(mark,index,chapterId){
   const haystack=index.annotationIndex||=(annotationText(index.s,true));
   const normalized={text:annotationText(mark.text).text,prefix:annotationText(mark.prefix||'').text,suffix:annotationText(mark.suffix||'').text};
   const p=uniqueAnnotationOffset(haystack.text,normalized,at=>boundary(haystack.map[at],haystack.map[at+normalized.text.length-1]+1));
-  return p<0?null:{start:haystack.map[p],end:haystack.map[p+normalized.text.length-1]+1,relocated:true};
+  if(p>=0)return {start:haystack.map[p],end:haystack.map[p+normalized.text.length-1]+1,relocated:true};
+  return rewordedQuoteRange(mark,index);
+}
+// Reworded text: at least 4 in 5 of the saved words (5 or more), in order, within one short stretch of the record's
+// chapter view (Revision, or the full Summary for a Summary record without one), and in no other stretch there;
+// otherwise the highlight stays listed as text changed.
+const wordRuns=s=>[...s.matchAll(/[\p{L}\p{N}%]+/gu)];
+function rewordedQuoteRange(mark,index){
+  const quote=wordRuns(mark.text).map(m=>m[0].toLowerCase()),n=quote.length;
+  if(n<5)return null;
+  const words=index.words||=wordRuns(index.s).map(m=>({w:m[0].toLowerCase(),start:m.index,end:m.index+m[0].length}));
+  const need=Math.ceil(n*0.8),width=Math.ceil(n*1.25)+2,want=new Map(),have=new Map(),found=[];
+  for(const w of quote)want.set(w,(want.get(w)||0)+1);
+  let shared=0;
+  for(let i=0;i<words.length;i++){
+    const w=words[i].w,c=have.get(w)||0;
+    if(c<(want.get(w)||0))shared++;
+    have.set(w,c+1);
+    if(i>=width){const old=words[i-width].w,left=have.get(old)-1;have.set(old,left);if(left<(want.get(old)||0))shared--;}
+    if(shared<need)continue;
+    // Longest run of the saved words in order inside this stretch, with its first and last word.
+    const from=Math.max(0,i-width+1),m=i-from+1,dp=Array.from({length:n+1},()=>new Uint16Array(m+1));
+    for(let a=1;a<=n;a++)for(let b=1;b<=m;b++)dp[a][b]=quote[a-1]===words[from+b-1].w?dp[a-1][b-1]+1:Math.max(dp[a-1][b],dp[a][b-1]);
+    if(dp[n][m]<need)continue;
+    let a=n,b=m,first=-1,last=-1;
+    while(a&&b){
+      if(quote[a-1]===words[from+b-1].w&&dp[a][b]===dp[a-1][b-1]+1){if(last<0)last=from+b-1;first=from+b-1;a--;b--;}
+      else if(dp[a-1][b]>=dp[a][b-1])a--;else b--;
+    }
+    const prior=found.at(-1);
+    if(prior&&first<=prior.last){if(dp[n][m]>prior.count||dp[n][m]===prior.count&&last-first<prior.last-prior.first)Object.assign(prior,{first,last,count:dp[n][m]});}
+    else found.push({first,last,count:dp[n][m]});
+  }
+  const revision=mark.view==='revision'||mark.readingLayout==='quick';
+  const inView=hit=>{const el=index.nodes[words[hit.first].start]?.parentElement;return revision?!el?.closest('[data-reading-full-only]'):!el?.closest(REVISION_TEXT);};
+  const here=found.length>1?found.filter(inView):found;
+  if(here.length!==1)return null;
+  const start=words[here[0].first].start,end=words[here[0].last].end;
+  if(!HazzardChapterContent.isProseNode(index.nodes[start])||!HazzardChapterContent.isProseNode(index.nodes[end-1]))return null;
+  return {start,end,relocated:true};
 }
 function placeRange(id,m,ix,pieces){
   let resolved=resolveRangeInIndex(m,ix,cid,unitMap,highlightAliases);
@@ -3657,13 +3706,12 @@ async function refreshLibraryMarks(){
     if(currentView!=='library')return;
     const model=HazzardStats.model(stats),weak=chapterSort==='weak',ranked=chapterSort!=='number',weakItems=[],choice=HazzardStats.poolChoice();
     $('#library').toggleAttribute('data-weakest',weak);
-    // The shared question pool's control shows with the rankings (Exam yield, Weakest); every count follows it.
+    // The shared question pool's control shows with the rankings (Exam yield, Most marks lost); every count follows it.
     $('#chapterPool')?.remove();
     if(ranked){const pool=HazzardStats.poolControl(stats.all,()=>refreshLibraryMarks());pool.id='chapterPool';$('#chapterSortStatus').before(pool);}
-    if(weak){
-      $('#chapterSortStatus').hidden=model.ready;
-      $('#chapterSortStatus').textContent=model.ready?'':'Question history unavailable.';
-    }
+    // Most marks lost says what it ranks, so it is not read as Progress's or Weak spots' lowest % first.
+    $('#chapterSortStatus').hidden=!weak;
+    $('#chapterSortStatus').textContent=!weak?'':model.ready?'Expected exam questions lost: exam share × your chance of a miss.':'Question history unavailable.';
     const counted=[];
     for(const row of rows){
       const key=row.dataset.chapterRow;
