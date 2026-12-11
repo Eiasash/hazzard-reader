@@ -2898,15 +2898,21 @@ function renderLibraryHits(rows,host,groups){
           link.href=row.href;
           const tag=notebookElement('span','search-source',row.source);
           if(row.title){link.title=row.title;tag.setAttribute('aria-label',row.source+' · '+row.title);}
-          const snippet=notebookElement('span','search-snippet');snippet.dir=snippetDirection(row.text);
+          const snippet=notebookElement('span','search-snippet');
           const {at,length}=row.hit,text=row.text;
           if(row.tableCaption){
+            snippet.dir=snippetDirection(text);
             snippet.classList.add('search-table-caption');
             snippet.textContent=text;
           }else{
             const start=Math.max(0,at-14),end=Math.min(text.length,at+length+110);
-            snippet.append((start?'…':'')+text.slice(start,at),notebookElement('mark','',text.slice(at,at+length)),
-              text.slice(at+length,end)+(end<text.length?'…':''));
+            snippet.dir=snippetDirection(text.slice(start,at+length));
+            // Isolate context so bidi reordering cannot move the match behind the ellipsis.
+            const before=notebookElement('bdi','',(start?'…':'')+text.slice(start,at));
+            const after=notebookElement('bdi','',text.slice(at+length,end)+(end<text.length?'…':''));
+            const mark=notebookElement('mark','',text.slice(at,at+length));
+            mark.dir='auto';
+            snippet.append(before,mark,after);
           }
           if(!row.tableCaption||!/^Table\s+\d/i.test(text))link.append(tag);
           link.append(snippet);item.append(link);batch.append(item);
@@ -3014,7 +3020,8 @@ function showLibrarySearch(active){
         found.add(text);
         const lo=Math.max(0,hit.at-65),hi=Math.min(original.length,hit.at+hit.length+100);
         const dest={q:hit.term,excerpt:original.slice(lo,hi),offset:hit.at-lo,partial:hit.partial};
-        add({...info,text,hit:match(text,heading)||hit,heading,number:table||kind==='number',
+        const cleanedHit=match(text,heading);
+        add({...info,text:cleanedHit?text:original,hit:cleanedHit||hit,heading,number:table||kind==='number',
           source:table?'Table':question?'Question':summary?'Summary':'Book',
           href:'?chapter='+encodeURIComponent(id)+'#search-'+encodeURIComponent(JSON.stringify(dest))});
       }
