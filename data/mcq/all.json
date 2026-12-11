@@ -282210,7 +282210,7 @@
     "suppliedArticle": false,
     "explanationIncomplete": false,
     "images": [],
-    "explanation": "**Cardiac troponin typically remains elevated for 7–10 days after ST-elevation myocardial infarction (STEMI).** Troponin leaks first from the cytoplasmic pool and then slowly from disintegrating myofilaments. Because CK-MB clears faster, CK-MB helps detect early reinfarction while troponin stays elevated.\n\n**A. 48 hours.** A 48-hour window is too short because myofilament troponin release lasts days.\n**B. Up to 5 days.** Cardiac troponin remains elevated well past day 5 after STEMI. A falling CK-MB helps judge early reinfarction during this window.\n**C. 7–10 days.** Cardiac troponin typically stays elevated for 7–10 days after STEMI (p. 2055).\n**D. 14 days.** Large infarcts occasionally prolong elevation beyond 10 days, but 14 days is atypical.\n\nTrap: CK-MB clears within days, which makes 5 days feel right, but troponin keeps leaking from disintegrating myofilaments and stays elevated for 7–10 days.",
+    "explanation": "**Cardiac troponin typically remains elevated for 7–10 days after ST-elevation myocardial infarction (STEMI).** Troponin leaks first from the cytoplasmic pool and then slowly from disintegrating myofilaments. Because CK-MB clears faster, CK-MB helps detect early reinfarction while troponin stays elevated.\n\n**A. 48 hours.** A 48-hour window is too short because myofilament troponin release lasts days.\n**B. Up to 5 days.** Cardiac troponin remains elevated well past day 5 after STEMI. A falling CK-MB helps judge early reinfarction during this window.\n**C. 7–10 days.** Cardiac troponin typically stays elevated for 7–10 days after STEMI (p. 2055).\n**D. 14 days.** Large infarcts occasionally prolong elevation beyond 10 days, but 14 days is atypical.\n\nTrap: CK-MB clears faster, which makes 5 days feel right, but troponin keeps leaking from disintegrating myofilaments and stays elevated for 7–10 days.",
     "optionRationales": [
       [
         {
@@ -282266,7 +282266,7 @@
         ]
       },
       {
-        "text": "\nTrap: CK-MB clears within days, which makes 5 days feel right, but troponin keeps leaking from disintegrating myofilaments and stays elevated for 7–10 days."
+        "text": "\nTrap: CK-MB clears faster, which makes 5 days feel right, but troponin keeps leaking from disintegrating myofilaments and stays elevated for 7–10 days."
       }
     ]
   },
