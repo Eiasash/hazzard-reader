@@ -69,7 +69,8 @@ window.HazzardFlashcards = (() => {
     if(!host.isConnected||host.hidden||!dailyRoute()||dailyState()!==plan)return;
     if(hook)host.append(HazzardMemoryAids.render(hook.chapter,[hook.aid],false));
     const finish=document.createElement('button');finish.type='button';finish.className='primary';finish.textContent='Finish today';
-    finish.onclick=()=>{plan.done=true;saveDaily();element('flashcardDone').textContent='Today complete';element('todayBackPractice').hidden=false;host.replaceChildren();host.hidden=true;};
+    // The day ends on the one Today finish screen: score, missed questions and the next step.
+    finish.onclick=()=>{plan.done=true;saveDaily();HazzardRouter.go('?chapter=bank&review=1&today=1');};
     host.append(finish);
   }
   function personalCards(records=progress().cards){
@@ -267,7 +268,6 @@ window.HazzardFlashcards = (() => {
      const daily=dailyRoute(),hookHost=element('dailyMemoryHook');
      pane.querySelector('.flash-screen-title').textContent=daily?'Today':'Flashcards';
      pane.setAttribute('aria-label',daily?'Today':'Flashcards');
-     element('todayBackPractice').hidden=!daily||!!card||!dailyState().done;
     element('flashcardOrder').parentElement.hidden=daily;hookHost.hidden=!daily||!!card;
     if(daily&&!card)showDailyHook(hookHost).catch(error=>showError(error.message||'Memory hook unavailable.'));
     article.hidden = !card;
@@ -355,7 +355,8 @@ window.HazzardFlashcards = (() => {
       element('flashcardDone').textContent=session.ids.length?'Deck complete':session.order==='due'?'No flashcards due today':'No flashcards in this selection';
       element('flashcardRestart').hidden=!session.ids.length;
       if(daily){
-        element('flashcardDone').textContent=dailyState().done?'Today complete':'Memory hook';
+        if(dailyState().done){HazzardRouter.go('?chapter=bank&review=1&today=1',{replace:true});return;}
+        element('flashcardDone').textContent='Memory hook';
         element('flashcardTotals').hidden=true;
         element('flashcardReviewAgain').hidden=true;
       }
@@ -631,7 +632,7 @@ window.HazzardFlashcards = (() => {
        '<button type="button" class="primary" data-flash-grade="know" disabled>Know</button></div><p class="meta flash-schedule-cue">Grading sets the next review date.</p></article>' +
       '<div id="flashcardCompletion" hidden><h2 id="flashcardDone" tabindex="-1">Deck complete</h2><p id="flashcardTotals"></p>' +
       '<div class="flashcard-actions"><button type="button" class="primary" id="flashcardLearnNew" hidden></button><button type="button" id="flashcardBrowseAll" hidden>Browse all</button><button type="button" id="flashcardReviewAgain">Repeat cards marked Again</button><button type="button" id="flashcardRestart">Repeat this deck</button></div></div>' +
-       '<section id="dailyMemoryHook" hidden></section><a id="todayBackPractice" href="?practice=1" hidden>Back to Practice</a><p role="alert" id="flashcardError" hidden></p>';
+       '<section id="dailyMemoryHook" hidden></section><p role="alert" id="flashcardError" hidden></p>';
     document.querySelector('main').append(pane);
     document.addEventListener('keydown',e=>{
       if(!isShowing()||document.querySelector('dialog[open]')||e.repeat||e.altKey||e.target.closest?.('input,select,textarea,[contenteditable]:not([contenteditable="false"])'))return;
