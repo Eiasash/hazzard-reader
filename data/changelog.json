@@ -2,6 +2,13 @@
   "schema": 1,
   "releases": [
     {
+      "version": "v642",
+      "date": "2026-12-11",
+      "changes": [
+        "Questions: Past exams and Practice questions can be on together again, and Start questions serves only the ones you have not answered yet."
+      ]
+    },
+    {
       "version": "v641",
       "date": "2026-12-11",
       "changes": [
