@@ -6,7 +6,7 @@
   background:var(--surface);border-block-start:1px solid var(--rule);
 }
 @media(min-width:900px) {
-  #bottomSlot #appTabs {padding-inline:max(12px,calc((var(--vv-width,100vw) - 960px)/2))}
+  #bottomSlot #appTabs {padding-inline:max(12px,calc((var(--vv-width,100vw) - var(--app-column))/2 + var(--app-gutter)))}
 }
 body #bottomSlot #appTabs > :is(a,button) {
   display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2px;
