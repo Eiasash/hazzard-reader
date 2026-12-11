@@ -187246,7 +187246,7 @@
       2
     ],
     "t": "2022-Jun-Subspec",
-    "explanation": "**Cognitive decline narrows rehabilitation goals without delaying therapy, whereas acute barriers require waiting.** Patients with cognitive impairment can participate using preserved skills when able to follow simple commands. Rehabilitation waits when delirium, acute infection, or fracture risk prevents safe learning or weight bearing.\n\n**A. Hip repair with joint infection.** Acute joint infection causes pain, fatigue, and protective muscle splinting. Rehabilitation must wait until the infection resolves and function is reassessed.\n**B. Femur fracture with bone metastases.** Weight bearing or exercise risks pathologic fractures alongside severe pain. Widespread skeletal metastases with poor prognosis often favor palliative care instead.\n**C. Stroke with cognitive decline.** The patient has no acute barrier and follows simple rehabilitation commands (Hazzard 7e, p. 427). Therapy targets limited goals using preserved skills without requiring new learning.\n**D. Postoperative fluctuating confusion.** Acute fluctuating confusion and poor attention indicate postoperative delirium. Rehabilitation waits because delirium prevents cooperation and learning until confusion resolves.",
+    "explanation": "**Cognitive decline narrows rehabilitation goals without delaying therapy, whereas acute barriers require waiting.** Patients with cognitive impairment can participate using preserved skills when able to follow simple commands. Rehabilitation waits when delirium, acute infection, or fracture risk prevents safe learning or weight bearing.\n\n**A. Hip repair with joint infection.** Acute joint infection causes pain, fatigue, and protective muscle splinting. Rehabilitation must wait until the infection resolves and function is reassessed.\n**B. Femur fracture with bone metastases.** Weight bearing or exercise risks pathologic fractures alongside severe pain. Widespread skeletal metastases with poor prognosis often favor palliative care instead.\n**C. Stroke with cognitive decline.** The patient has no acute barrier and follows simple rehabilitation commands (Hazzard 7e, p. 427). Therapy targets limited goals using preserved skills without requiring new learning.\n**D. Postoperative fluctuating confusion.** Acute fluctuating confusion and poor attention indicate postoperative delirium. Rehabilitation waits because delirium prevents cooperation and learning until confusion resolves.\n\nTrap: The patient who was independent before a repaired fracture looks like the best candidate, but an acute joint infection makes therapy wait; cognitive decline narrows goals without delaying rehabilitation.",
     "ref": "Hazzard 7e · p. 427",
     "images": [],
     "topic": 36,
@@ -187312,6 +187312,9 @@
             0
           ]
         ]
+      },
+      {
+        "text": "\nTrap: The patient who was independent before a repaired fracture looks like the best candidate, but an acute joint infection makes therapy wait; cognitive decline narrows goals without delaying rehabilitation."
       }
     ]
   },
@@ -187516,7 +187519,7 @@
       2
     ],
     "t": "2022-Jun-Subspec",
-    "explanation": "**Alzheimer disease lowers CSF Aβ42 and raises tau, while vascular risks cause chronic ischemic changes.** Nearly half of clinically probable Alzheimer cases harbor mixed Alzheimer and cerebrovascular pathology. Midlife hypertension, diabetes, and ischemic heart disease strongly predispose to small-vessel white-matter disease and infarcts.\n\n**A. GDS score of 11.** A score of 11 indicates prominent depression rather than progressive neurodegenerative dementia.\n**B. Elevated CSF amyloid and tau.** CSF tau rises in Alzheimer disease, whereas CSF Aβ42 falls from plaque deposition (Hazzard 7e, p. 1003-1004).\n**C. Chronic ischemic MRI changes.** Coronary disease, hypertension, and diabetes make small-vessel ischemic MRI changes expected (Hazzard 7e, p. 1003-1004).\n**D. Gamma wave slowing on EMG.** Electromyography records muscle and nerve electrical activity rather than cerebral rhythms.",
+    "explanation": "**Alzheimer disease lowers CSF Aβ42 and raises tau, while vascular risks cause chronic ischemic changes.** Nearly half of clinically probable Alzheimer cases harbor mixed Alzheimer and cerebrovascular pathology. Midlife hypertension, diabetes, and ischemic heart disease strongly predispose to small-vessel white-matter disease and infarcts.\n\n**A. GDS score of 11.** A score of 11 indicates prominent depression rather than progressive neurodegenerative dementia.\n**B. Elevated CSF amyloid and tau.** CSF tau rises in Alzheimer disease, whereas CSF Aβ42 falls from plaque deposition (Hazzard 7e, p. 1003-1004).\n**C. Chronic ischemic MRI changes.** Coronary disease, hypertension, and diabetes make small-vessel ischemic MRI changes expected (Hazzard 7e, p. 1003-1004).\n**D. Gamma wave slowing on EMG.** Electromyography records muscle and nerve electrical activity rather than cerebral rhythms.\n\nTrap: Agitation and behavior change tempt toward a high depression score, but a GDS of 11 signals prominent depression rather than a progressive dementia; EMG records muscle and nerve, not cerebral rhythms.",
     "ref": "Hazzard 7e · p. 1003-1004",
     "images": [],
     "topic": 6,
@@ -187588,6 +187591,9 @@
             0
           ]
         ]
+      },
+      {
+        "text": "\nTrap: Agitation and behavior change tempt toward a high depression score, but a GDS of 11 signals prominent depression rather than a progressive dementia; EMG records muscle and nerve, not cerebral rhythms."
       }
     ]
   },
@@ -187696,7 +187702,7 @@
       1
     ],
     "t": "2022-Jun-Subspec",
-    "explanation": "**Degenerative arthritis (osteoarthritis) is the most common cause of acquired lumbar spinal stenosis.** Disc degeneration, facet hypertrophy, and spondylolisthesis narrow the spinal canal, typically after age 50. Neurogenic claudication causes leg or back pain during walking that improves with sitting or forward flexion.\n\n**A. Ankylosing spondylitis.** Ankylosing spondylitis is an inflammatory spondyloarthropathy causing morning stiffness and reduced mobility.\n**B. Osteoarthritis (degenerative arthritis).** Age-related disc bulging, osteophytes, facet hypertrophy, and spondylolisthesis narrow the lumbar canal (Hazzard 7e, p. 1884).\n**C. Paget disease of bone.** Paget disease is a less common systemic bone disorder screened with alkaline phosphatase.\n**D. Rheumatoid arthritis.** Rheumatoid arthritis primarily affects the cervical spine and risks atlantoaxial instability.",
+    "explanation": "**Degenerative arthritis (osteoarthritis) is the most common cause of acquired lumbar spinal stenosis.** Disc degeneration, facet hypertrophy, and spondylolisthesis narrow the spinal canal, typically after age 50. Neurogenic claudication causes leg or back pain during walking that improves with sitting or forward flexion.\n\n**A. Ankylosing spondylitis.** Ankylosing spondylitis is an inflammatory spondyloarthropathy causing morning stiffness and reduced mobility.\n**B. Osteoarthritis (degenerative arthritis).** Age-related disc bulging, osteophytes, facet hypertrophy, and spondylolisthesis narrow the lumbar canal (Hazzard 7e, p. 1884).\n**C. Paget disease of bone.** Paget disease is a less common systemic bone disorder screened with alkaline phosphatase.\n**D. Rheumatoid arthritis.** Rheumatoid arthritis primarily affects the cervical spine and risks atlantoaxial instability.\n\nTrap: Ankylosing spondylitis is the spine disease that comes to mind, but it is inflammatory, with morning stiffness; pain on standing and walking relieved by sitting or bending forward is neurogenic claudication from degenerative stenosis.",
     "ref": "Hazzard 7e · p. 1884",
     "images": [
       "data/mcq/images/2447fa7b7c6ea1e3c470.png"
@@ -187772,6 +187778,9 @@
             0
           ]
         ]
+      },
+      {
+        "text": "\nTrap: Ankylosing spondylitis is the spine disease that comes to mind, but it is inflammatory, with morning stiffness; pain on standing and walking relieved by sitting or bending forward is neurogenic claudication from degenerative stenosis."
       }
     ]
   },
@@ -187793,7 +187802,7 @@
       2
     ],
     "t": "2022-Jun-Subspec",
-    "explanation": "**Cholinesterase inhibitors should be avoided when syncope may stem from bradycardia.** Donepezil, rivastigmine, and galantamine exert vagotonic effects on cardiac nodes regardless of delivery route. Memantine blocks NMDA receptors without slowing conduction and is the preferred alternative.\n\n**A. Donepezil.** Donepezil causes vagotonic adverse effects including bradycardia, heart block, and syncope (Hazzard 7e, p. 1008). Avoid donepezil in patients presenting with recurrent faints and documented bradycardia.\n**B. Rivastigmine.** Rivastigmine carries the same class-wide vagotonic risk of bradycardia and syncope (Hazzard 7e, p. 1008). Transdermal patch delivery changes absorption kinetics without eliminating cardiac conduction risk.\n**C. Galantamine.** Galantamine is a cholinesterase inhibitor that can worsen sinoatrial or atrioventricular nodal block (Hazzard 7e, p. 1008).\n**D. Memantine.** Memantine is an NMDA-receptor antagonist without vagotonic cardiac conduction effects. Memantine is preferred when bradycardia precludes cholinesterase inhibitors, though mild-stage use is off-label.",
+    "explanation": "**Cholinesterase inhibitors should be avoided when syncope may stem from bradycardia.** Donepezil, rivastigmine, and galantamine exert vagotonic effects on cardiac nodes regardless of delivery route. Memantine blocks NMDA receptors without slowing conduction and is the preferred alternative.\n\n**A. Donepezil.** Donepezil causes vagotonic adverse effects including bradycardia, heart block, and syncope (Hazzard 7e, p. 1008). Avoid donepezil in patients presenting with recurrent faints and documented bradycardia.\n**B. Rivastigmine.** Rivastigmine carries the same class-wide vagotonic risk of bradycardia and syncope (Hazzard 7e, p. 1008). Transdermal patch delivery changes absorption kinetics without eliminating cardiac conduction risk.\n**C. Galantamine.** Galantamine is a cholinesterase inhibitor that can worsen sinoatrial or atrioventricular nodal block (Hazzard 7e, p. 1008).\n**D. Memantine.** Memantine is an NMDA-receptor antagonist without vagotonic cardiac conduction effects. Memantine is preferred when bradycardia precludes cholinesterase inhibitors, though mild-stage use is off-label.\n\nTrap: A rivastigmine patch looks gentler, but transdermal delivery does not remove the class-wide vagotonic risk; every cholinesterase inhibitor can cause bradycardia and syncope, while memantine does not.",
     "ref": "Hazzard 7e · p. 1008 · Table 66-6",
     "images": [],
     "topic": 6,
@@ -187863,6 +187872,9 @@
             0
           ]
         ]
+      },
+      {
+        "text": "\nTrap: A rivastigmine patch looks gentler, but transdermal delivery does not remove the class-wide vagotonic risk; every cholinesterase inhibitor can cause bradycardia and syncope, while memantine does not."
       }
     ]
   },
@@ -188071,7 +188083,7 @@
       3
     ],
     "t": "2022-Jun-Subspec",
-    "explanation": "**Olanzapine has the strongest anticholinergic activity among the listed antipsychotic medications.** Anticholinergic burden causes dry mouth, constipation, urinary retention, confusion, and delirium in older adults. Quetiapine causes anticholinergic effects mainly at higher doses, whereas risperidone and haloperidol lack significant anticholinergic activity.\n\n**A. Olanzapine (atypical antipsychotic).** Olanzapine resembles clozapine structurally and carries strong anticholinergic properties, especially at higher doses (Hazzard 7e, p. 963).\n**B. Risperidone (atypical antipsychotic).** Risperidone causes orthostatic hypotension, extrapyramidal symptoms, tardive dyskinesia, and hyperprolactinemia (Hazzard 7e, p. 963). Significant anticholinergic activity is absent from the adverse-effect profile of risperidone.\n**C. Quetiapine (atypical antipsychotic).** Quetiapine causes sedation, orthostasis, and mild anticholinergic effects at higher doses (Hazzard 7e, p. 963).\n**D. Haloperidol (typical antipsychotic).** Haloperidol is a high-potency first-generation antipsychotic without anticholinergic side effects (Hazzard 7e, p. 963).",
+    "explanation": "**Olanzapine has the strongest anticholinergic activity among the listed antipsychotic medications.** Anticholinergic burden causes dry mouth, constipation, urinary retention, confusion, and delirium in older adults. Quetiapine causes anticholinergic effects mainly at higher doses, whereas risperidone and haloperidol lack significant anticholinergic activity.\n\n**A. Olanzapine (atypical antipsychotic).** Olanzapine resembles clozapine structurally and carries strong anticholinergic properties, especially at higher doses (Hazzard 7e, p. 963).\n**B. Risperidone (atypical antipsychotic).** Risperidone causes orthostatic hypotension, extrapyramidal symptoms, tardive dyskinesia, and hyperprolactinemia (Hazzard 7e, p. 963). Significant anticholinergic activity is absent from the adverse-effect profile of risperidone.\n**C. Quetiapine (atypical antipsychotic).** Quetiapine causes sedation, orthostasis, and mild anticholinergic effects at higher doses (Hazzard 7e, p. 963).\n**D. Haloperidol (typical antipsychotic).** Haloperidol is a high-potency first-generation antipsychotic without anticholinergic side effects (Hazzard 7e, p. 963).\n\nTrap: Quetiapine is the sedating antipsychotic, which makes it look the most anticholinergic, but its anticholinergic effects are mild and dose-related; olanzapine, structurally close to clozapine, is the strongest.",
     "ref": "Hazzard 7e · p. 963",
     "images": [],
     "topic": 8,
@@ -188140,6 +188152,9 @@
             0
           ]
         ]
+      },
+      {
+        "text": "\nTrap: Quetiapine is the sedating antipsychotic, which makes it look the most anticholinergic, but its anticholinergic effects are mild and dose-related; olanzapine, structurally close to clozapine, is the strongest."
       }
     ]
   },
@@ -188602,7 +188617,7 @@
       2
     ],
     "t": "2022-Jun-Subspec",
-    "explanation": "**A previous vertebral fracture strongly predicts future vertebral, hip, and wrist fractures.** Advancing age and low bone density further increase risk, with half of patients refracturing within 10 years. Even asymptomatic vertebral fractures signal fragility, so height loss or kyphosis warrants spine evaluation.\n\n**A. Prior skull fracture.** Osteoporotic fragility fractures exclude the skull, face, fingers, and toes. Prior skull or nasal fractures do not predict osteoporotic vertebral fractures.\n**B. Bone density in men.** Low bone mineral density strongly predicts fractures in both men and women. Men account for 30% of fragility fractures and share substantial vertebral fracture risk.\n**C. Previous vertebral fracture.** Prior vertebral fracture robustly predicts subsequent vertebral, hip, and wrist fractures (p. 404).\n**D. Overweight.** Low body weight under 57.6 kg and low BMI increase osteoporotic fracture risk.",
+    "explanation": "**A previous vertebral fracture strongly predicts future vertebral, hip, and wrist fractures.** Advancing age and low bone density further increase risk, with half of patients refracturing within 10 years. Even asymptomatic vertebral fractures signal fragility, so height loss or kyphosis warrants spine evaluation.\n\n**A. Prior skull fracture.** Osteoporotic fragility fractures exclude the skull, face, fingers, and toes. Prior skull or nasal fractures do not predict osteoporotic vertebral fractures.\n**B. Bone density in men.** Low bone mineral density strongly predicts fractures in both men and women. Men account for 30% of fragility fractures and share substantial vertebral fracture risk.\n**C. Previous vertebral fracture.** Prior vertebral fracture robustly predicts subsequent vertebral, hip, and wrist fractures (p. 404).\n**D. Overweight.** Low body weight under 57.6 kg and low BMI increase osteoporotic fracture risk.\n\nTrap: Extra weight sounds like extra load on the spine, but it is low body weight and low BMI that raise osteoporotic fracture risk.",
     "ref": "Harrison · p. 404",
     "images": [],
     "topic": 15,
@@ -188676,6 +188691,9 @@
             0
           ]
         ]
+      },
+      {
+        "text": "\nTrap: Extra weight sounds like extra load on the spine, but it is low body weight and low BMI that raise osteoporotic fracture risk."
       }
     ]
   },
@@ -188783,7 +188801,7 @@
       0
     ],
     "t": "2022-Jun-Subspec",
-    "explanation": "**Animal studies link a relatively low-protein diet to the longest overall lifespan.** Macronutrient balance outweighs total calories alone, and restricting methionine extends rodent lifespan by 40%. Lower protein intake reduces mTOR signaling and raises FGF21 to promote longevity.\n\n**A. Protein restriction.** Low dietary protein share best predicts maximal lifespan in animal models (Hazzard 7e, p. 5-6).\n**B. Carbohydrate restriction.** Restricting carbohydrate without lowering protein increases protein's relative dietary share. Raising protein proportion shifts metabolism away from the longevity-associated macronutrient balance.\n**C. Fat restriction.** Cutting dietary fat alone raises the relative proportion of protein consumed. Fat restriction fails to achieve the low-protein balance tied to longevity.\n**D. Fat and carbohydrate restriction.** Restricting both fat and carbohydrate maximizes protein's relative dietary share. High protein intake reverses the low-protein balance associated with maximal lifespan.",
+    "explanation": "**Animal studies link a relatively low-protein diet to the longest overall lifespan.** Macronutrient balance outweighs total calories alone, and restricting methionine extends rodent lifespan by 40%. Lower protein intake reduces mTOR signaling and raises FGF21 to promote longevity.\n\n**A. Protein restriction.** Low dietary protein share best predicts maximal lifespan in animal models (Hazzard 7e, p. 5-6).\n**B. Carbohydrate restriction.** Restricting carbohydrate without lowering protein increases protein's relative dietary share. Raising protein proportion shifts metabolism away from the longevity-associated macronutrient balance.\n**C. Fat restriction.** Cutting dietary fat alone raises the relative proportion of protein consumed. Fat restriction fails to achieve the low-protein balance tied to longevity.\n**D. Fat and carbohydrate restriction.** Restricting both fat and carbohydrate maximizes protein's relative dietary share. High protein intake reverses the low-protein balance associated with maximal lifespan.\n\nTrap: Calorie restriction suggests cutting fat or carbohydrate, but doing so raises protein's relative share; animal longevity follows a relatively low-protein balance.",
     "ref": "Hazzard 7e · p. 5-6",
     "images": [],
     "topic": 0,
@@ -188853,6 +188871,9 @@
             0
           ]
         ]
+      },
+      {
+        "text": "\nTrap: Calorie restriction suggests cutting fat or carbohydrate, but doing so raises protein's relative share; animal longevity follows a relatively low-protein balance."
       }
     ]
   },
@@ -188964,7 +188985,7 @@
       0
     ],
     "t": "2022-Jun-Subspec",
-    "explanation": "**Delirium does not preclude decision-making capacity, so assess capacity at the patient's best moment.** Capacity requires understanding facts, appreciating personal consequences, reasoning among options, and expressing a choice. Because delirium fluctuates and this surgery is non-urgent, reassess in the morning before turning to an interim surrogate.\n\n**A. Reassess in the morning.** Delirium fluctuates over 24 hours, and a daytime lucid interval may restore capacity (Hazzard 7e, p. 720).\n**B. Appoint a family guardian.** Delirium causes temporary incapacity, whereas guardianship follows permanent incompetence. Only when non-urgent surgery cannot wait and incapacity persists does an interim surrogate decide.\n**C. Perform a Mini-Cog.** Brief cognitive screens do not establish decision-making capacity. Capacity requires a focused interview on the proposed surgery, alternatives, and consequences.\n**D. Give antipsychotics for consent.** Antipsychotics do not shorten delirium and cannot restore consent capacity. Antipsychotics are reserved strictly for severe agitation endangering safety or essential care.",
+    "explanation": "**Delirium does not preclude decision-making capacity, so assess capacity at the patient's best moment.** Capacity requires understanding facts, appreciating personal consequences, reasoning among options, and expressing a choice. Because delirium fluctuates and this surgery is non-urgent, reassess in the morning before turning to an interim surrogate.\n\n**A. Reassess in the morning.** Delirium fluctuates over 24 hours, and a daytime lucid interval may restore capacity (Hazzard 7e, p. 720).\n**B. Appoint a family guardian.** Delirium causes temporary incapacity, whereas guardianship follows permanent incompetence. Only when non-urgent surgery cannot wait and incapacity persists does an interim surrogate decide.\n**C. Perform a Mini-Cog.** Brief cognitive screens do not establish decision-making capacity. Capacity requires a focused interview on the proposed surgery, alternatives, and consequences.\n**D. Give antipsychotics for consent.** Antipsychotics do not shorten delirium and cannot restore consent capacity. Antipsychotics are reserved strictly for severe agitation endangering safety or essential care.\n\nTrap: A cognitive screen looks like the objective way to judge capacity, but brief screens do not establish it; delirium fluctuates, so capacity is reassessed at the patient's best moment.",
     "ref": "Hazzard 7e · p. 720",
     "images": [],
     "topic": 5,
@@ -189034,6 +189055,9 @@
             0
           ]
         ]
+      },
+      {
+        "text": "\nTrap: A cognitive screen looks like the objective way to judge capacity, but brief screens do not establish it; delirium fluctuates, so capacity is reassessed at the patient's best moment."
       }
     ]
   },
@@ -189230,7 +189254,7 @@
       0
     ],
     "t": "2022-Jun-Subspec",
-    "explanation": "**Inpatient delirium independently increases mortality risk through the entire year following hospital discharge.** Far from a brief, benign state, delirium predicts longer stays, institutionalization, functional and cognitive decline, and later dementia. Symptoms frequently persist for a month or longer, with as few as 20% achieving complete resolution at 6 months.\n\n**A. Higher post-discharge one-year mortality.** In older medical inpatients, delirium independently more than doubled 12-month mortality risk (Hazzard 7e, p. 713).\n**B. Worse prognosis in hyperactive delirium.** Hypoactive delirium is more common in older adults and carries the poorer prognosis.\n**C. Recovery within a few days.** Although treating the trigger can clear delirium quickly, symptoms usually last a month.\n**D. Institutionalization only with dementia.** Delirium increases institutionalization risk regardless of baseline cognitive status. Independent effects on long-term mortality are even stronger without dementia.",
+    "explanation": "**Inpatient delirium independently increases mortality risk through the entire year following hospital discharge.** Far from a brief, benign state, delirium predicts longer stays, institutionalization, functional and cognitive decline, and later dementia. Symptoms frequently persist for a month or longer, with as few as 20% achieving complete resolution at 6 months.\n\n**A. Higher post-discharge one-year mortality.** In older medical inpatients, delirium independently more than doubled 12-month mortality risk (Hazzard 7e, p. 713).\n**B. Worse prognosis in hyperactive delirium.** Hypoactive delirium is more common in older adults and carries the poorer prognosis.\n**C. Recovery within a few days.** Although treating the trigger can clear delirium quickly, symptoms usually last a month.\n**D. Institutionalization only with dementia.** Delirium increases institutionalization risk regardless of baseline cognitive status. Independent effects on long-term mortality are even stronger without dementia.\n\nTrap: The agitated, hyperactive patient looks sicker, but hypoactive delirium is more common in older adults and carries the poorer prognosis.",
     "ref": "Hazzard 7e · p. 713",
     "images": [],
     "topic": 5,
@@ -189300,6 +189324,9 @@
             0
           ]
         ]
+      },
+      {
+        "text": "\nTrap: The agitated, hyperactive patient looks sicker, but hypoactive delirium is more common in older adults and carries the poorer prognosis."
       }
     ]
   },
@@ -190130,7 +190157,7 @@
       1
     ],
     "t": "2022-Jun-Subspec",
-    "explanation": "**Spironolactone and carvedilol both improve survival in HFrEF with ejection fraction 30%.** Mineralocorticoid receptor antagonists reduce mortality in NYHA II–IV heart failure with EF ≤35% when potassium is monitored. Restricting fluids to 1–2 L daily avoids exceeding the recommended 2 L ceiling.\n\n**A. Four cups, spironolactone, potassium check.** Spironolactone improves survival in reduced-EF heart failure when baseline potassium is ≤5.0 mEq/L (pp. 1176–1179, 1181–1182, 1189).\n**B. Eight cups, switch to carvedilol.** Carvedilol provides proven heart-failure survival benefit that nonselective propranolol lacks (pp. 1176–1179, 1181–1182, 1189). Drinking eight cups (~2 L) aligns with avoiding fluid intake above 2 L daily.\n**C. Salt 1 g, avoid exertion.** Limiting sodium to 1 g daily risks hypovolemia below standard 1.5–3 g targets.\n**D. Thrice-weekly home IV furosemide.** Intravenous loop diuretics treat acute decompensation when bowel-wall edema impairs oral absorption.\n\nReference · Hazzard 8e, pp. 1176–1179, 1181–1182, 1189, Table 76-8. SODIUM-HF, Lancet 2022. Key note: Table 76-8 (p. 1177) advises avoiding fluid intake above 2 L/day.",
+    "explanation": "**Spironolactone and carvedilol both improve survival in HFrEF with ejection fraction 30%.** Mineralocorticoid receptor antagonists reduce mortality in NYHA II–IV heart failure with EF ≤35% when potassium is monitored. Restricting fluids to 1–2 L daily avoids exceeding the recommended 2 L ceiling.\n\n**A. Four cups, spironolactone, potassium check.** Spironolactone improves survival in reduced-EF heart failure when baseline potassium is ≤5.0 mEq/L (pp. 1176–1179, 1181–1182, 1189).\n**B. Eight cups, switch to carvedilol.** Carvedilol provides proven heart-failure survival benefit that nonselective propranolol lacks (pp. 1176–1179, 1181–1182, 1189). Drinking eight cups (~2 L) aligns with avoiding fluid intake above 2 L daily.\n**C. Salt 1 g, avoid exertion.** Limiting sodium to 1 g daily risks hypovolemia below standard 1.5–3 g targets.\n**D. Thrice-weekly home IV furosemide.** Intravenous loop diuretics treat acute decompensation when bowel-wall edema impairs oral absorption.\n\nTrap: A 1 g sodium limit sounds protective, but it falls below the standard 1.5–3 g targets and risks hypovolemia.\n\nReference · Hazzard 8e, pp. 1176–1179, 1181–1182, 1189, Table 76-8. SODIUM-HF, Lancet 2022. Key note: Table 76-8 (p. 1177) advises avoiding fluid intake above 2 L/day.",
     "ref": "GRS — Heart Failure",
     "images": [],
     "topic": 18,
@@ -190200,6 +190227,9 @@
             0
           ]
         ]
+      },
+      {
+        "text": "\nTrap: A 1 g sodium limit sounds protective, but it falls below the standard 1.5–3 g targets and risks hypovolemia."
       },
       {
         "text": "\nReference · Hazzard 8e, pp. 1176–1179, 1181–1182, 1189, Table 76-8. SODIUM-HF, Lancet 2022. Key note: Table 76-8 (p. 1177) advises avoiding fluid intake above 2 L/day."
@@ -190682,7 +190712,7 @@
       2
     ],
     "t": "2022-Jun-Subspec",
-    "explanation": "**Meningococcal vaccination in older adults is strictly risk-based rather than recommended by age.** Annual influenza, pneumococcal conjugate, and recombinant zoster vaccines apply to older adults by age alone. Risk indications for meningococcal vaccination include asplenia, complement deficiency, HIV, travel, or outbreaks.\n\n**A. Influenza vaccine.** Annual influenza vaccination is recommended for everyone aged six months and older.\n**B. Pneumococcal vaccine.** Routine pneumococcal conjugate vaccination is recommended by age for older adults. Single-dose PCV20 or PCV21 covers older adults regardless of medical risk factors.\n**C. Meningococcal vaccine.** Older adults receive meningococcal vaccination only for specific risks like asplenia. Other qualifying risks include complement deficiency, eculizumab therapy, HIV, or outbreaks.\n**D. Varicella zoster vaccine.** Two recombinant zoster vaccine doses are recommended by age from 50 onward.",
+    "explanation": "**Meningococcal vaccination in older adults is strictly risk-based rather than recommended by age.** Annual influenza, pneumococcal conjugate, and recombinant zoster vaccines apply to older adults by age alone. Risk indications for meningococcal vaccination include asplenia, complement deficiency, HIV, travel, or outbreaks.\n\n**A. Influenza vaccine.** Annual influenza vaccination is recommended for everyone aged six months and older.\n**B. Pneumococcal vaccine.** Routine pneumococcal conjugate vaccination is recommended by age for older adults. Single-dose PCV20 or PCV21 covers older adults regardless of medical risk factors.\n**C. Meningococcal vaccine.** Older adults receive meningococcal vaccination only for specific risks like asplenia. Other qualifying risks include complement deficiency, eculizumab therapy, HIV, or outbreaks.\n**D. Varicella zoster vaccine.** Two recombinant zoster vaccine doses are recommended by age from 50 onward.\n\nTrap: Pneumococcal vaccine is often linked with chronic disease, but routine conjugate vaccination is recommended by age for all older adults; meningococcal vaccination is the one given only for specific risks such as asplenia.",
     "ref": "GRS — Infectious Diseases",
     "images": [],
     "topic": 44,
@@ -190747,6 +190777,9 @@
             0
           ]
         ]
+      },
+      {
+        "text": "\nTrap: Pneumococcal vaccine is often linked with chronic disease, but routine conjugate vaccination is recommended by age for all older adults; meningococcal vaccination is the one given only for specific risks such as asplenia."
       }
     ]
   },
@@ -190853,7 +190886,7 @@
       2
     ],
     "t": "2022-Jun-Subspec",
-    "explanation": "**Long-term oxygen improves survival and quality of life in COPD with chronic resting hypoxemia.** Resting hypoxemia means saturation <=88%, or <=89% with pulmonary hypertension, right heart failure, or erythrocytosis. Without hypoxemia, oxygen offers no advantage over room air, whereas noninvasive ventilation helps selected COPD and cancer patients.\n\n**A. Oxygen beats air at normoxia.** In nonhypoxemic patients, nasal room air relieves breathlessness as effectively as oxygen.\n**B. BiPAP avoided in advanced COPD.** Noninvasive BiPAP improves quality of life and survival in stable hypercapnic COPD. Clinicians avoid BiPAP mainly when airway protection fails or masks cause distress.\n**C. Oxygen helps hypoxemic COPD.** Long-term oxygen prolongs survival in COPD with chronic resting hypoxemia (Hazzard 7e, p. 865-866). Moderate or exertional desaturation alone does not confer this survival benefit.\n**D. No NIV benefit in cancer.** In advanced cancer with respiratory failure, noninvasive ventilation relieved dyspnea faster than oxygen.",
+    "explanation": "**Long-term oxygen improves survival and quality of life in COPD with chronic resting hypoxemia.** Resting hypoxemia means saturation <=88%, or <=89% with pulmonary hypertension, right heart failure, or erythrocytosis. Without hypoxemia, oxygen offers no advantage over room air, whereas noninvasive ventilation helps selected COPD and cancer patients.\n\n**A. Oxygen beats air at normoxia.** In nonhypoxemic patients, nasal room air relieves breathlessness as effectively as oxygen.\n**B. BiPAP avoided in advanced COPD.** Noninvasive BiPAP improves quality of life and survival in stable hypercapnic COPD. Clinicians avoid BiPAP mainly when airway protection fails or masks cause distress.\n**C. Oxygen helps hypoxemic COPD.** Long-term oxygen prolongs survival in COPD with chronic resting hypoxemia (Hazzard 7e, p. 865-866). Moderate or exertional desaturation alone does not confer this survival benefit.\n**D. No NIV benefit in cancer.** In advanced cancer with respiratory failure, noninvasive ventilation relieved dyspnea faster than oxygen.\n\nTrap: Oxygen feels like the obvious relief for breathlessness, but without hypoxemia nasal room air works as well; the survival benefit is limited to COPD with chronic resting hypoxemia.",
     "ref": "Hazzard 7e · p. 865-866",
     "images": [],
     "topic": 28,
@@ -190923,6 +190956,9 @@
             0
           ]
         ]
+      },
+      {
+        "text": "\nTrap: Oxygen feels like the obvious relief for breathlessness, but without hypoxemia nasal room air works as well; the survival benefit is limited to COPD with chronic resting hypoxemia."
       }
     ]
   },
@@ -190942,7 +190978,7 @@
       2
     ],
     "t": "2022-Jun-Subspec",
-    "explanation": "**Citalopram is capped at 20 mg daily after age 60 due to arrhythmia risk.** Age-related reductions in hepatic metabolism and clearance raise drug exposure in older adults. Doses above 20 mg cause dose-dependent QTc prolongation and torsades de pointes without safe added benefit.\n\n**A. Higher blood pressure.** Dose-dependent hypertension is characteristic of SNRIs such as venlafaxine and desvenlafaxine.\n**B. Fluid retention and appetite.** Marked appetite stimulation and weight gain characterize mirtazapine rather than citalopram. Citalopram can cause SIADH-related hyponatremia, which does not set its 20 mg limit.\n**C. Cardiac arrhythmia risk.** Higher citalopram doses progressively prolong the QTc interval, risking torsades de pointes (Hazzard 7e, p. 956-957).\n**D. Increased fracture risk.** SSRIs are avoided after falls or fractures because of recurrent injury risk. Fracture concern applies across doses and does not explain the 20 mg limit.",
+    "explanation": "**Citalopram is capped at 20 mg daily after age 60 due to arrhythmia risk.** Age-related reductions in hepatic metabolism and clearance raise drug exposure in older adults. Doses above 20 mg cause dose-dependent QTc prolongation and torsades de pointes without safe added benefit.\n\n**A. Higher blood pressure.** Dose-dependent hypertension is characteristic of SNRIs such as venlafaxine and desvenlafaxine.\n**B. Fluid retention and appetite.** Marked appetite stimulation and weight gain characterize mirtazapine rather than citalopram. Citalopram can cause SIADH-related hyponatremia, which does not set its 20 mg limit.\n**C. Cardiac arrhythmia risk.** Higher citalopram doses progressively prolong the QTc interval, risking torsades de pointes (Hazzard 7e, p. 956-957).\n**D. Increased fracture risk.** SSRIs are avoided after falls or fractures because of recurrent injury risk. Fracture concern applies across doses and does not explain the 20 mg limit.\n\nTrap: Fracture risk is a real SSRI concern, but it applies across doses and does not explain the cap; the 20 mg limit exists because higher doses prolong the QTc.",
     "ref": "Hazzard 7e · p. 956-957",
     "images": [],
     "topic": 8,
@@ -191012,6 +191048,9 @@
             0
           ]
         ]
+      },
+      {
+        "text": "\nTrap: Fracture risk is a real SSRI concern, but it applies across doses and does not explain the cap; the 20 mg limit exists because higher doses prolong the QTc."
       }
     ]
   },
@@ -191031,7 +191070,7 @@
       1
     ],
     "t": "2022-Jun-Subspec",
-    "explanation": "**Opioid-induced nausea resolves within days via tolerance, whereas constipation persists and requires a laxative.** Prophylactic antiemetics given at opioid initiation are often stopped after one week. Pure opioid agonists have no analgesic ceiling dose and are titrated until pain control or limiting side effects.\n\n**A. Transient constipation with tolerance.** Tolerance never develops to opioid-induced constipation, which affects nearly all treated patients. Clinicians should prescribe a regular prophylactic laxative from the very first opioid dose.\n**B. Transient nausea with tolerance.** Opioid-induced nausea commonly appears at initiation or dose escalation and fades within days (Hazzard 7e, p. 856). Prophylactic antiemetics such as metoclopramide are frequently discontinued after one week of tolerance.\n**C. No driving during therapy.** Opioid-induced drowsiness during initiation or titration is usually transient rather than permanent. Patients should avoid driving when starting or increasing doses instead of facing lifelong restriction.\n**D. Switch at maximum dose.** Pure opioid agonists have no analgesic ceiling dose limiting escalation. Opioid rotation addresses inadequate analgesia or intolerable side effects rather than a fixed cap.",
+    "explanation": "**Opioid-induced nausea resolves within days via tolerance, whereas constipation persists and requires a laxative.** Prophylactic antiemetics given at opioid initiation are often stopped after one week. Pure opioid agonists have no analgesic ceiling dose and are titrated until pain control or limiting side effects.\n\n**A. Transient constipation with tolerance.** Tolerance never develops to opioid-induced constipation, which affects nearly all treated patients. Clinicians should prescribe a regular prophylactic laxative from the very first opioid dose.\n**B. Transient nausea with tolerance.** Opioid-induced nausea commonly appears at initiation or dose escalation and fades within days (Hazzard 7e, p. 856). Prophylactic antiemetics such as metoclopramide are frequently discontinued after one week of tolerance.\n**C. No driving during therapy.** Opioid-induced drowsiness during initiation or titration is usually transient rather than permanent. Patients should avoid driving when starting or increasing doses instead of facing lifelong restriction.\n**D. Switch at maximum dose.** Pure opioid agonists have no analgesic ceiling dose limiting escalation. Opioid rotation addresses inadequate analgesia or intolerable side effects rather than a fixed cap.\n\nTrap: Both side effects appear at the start, but tolerance develops only to nausea; constipation persists and needs a regular laxative from the first dose.",
     "ref": "Hazzard 7e · p. 856",
     "images": [],
     "topic": 14,
@@ -191097,6 +191136,9 @@
             0
           ]
         ]
+      },
+      {
+        "text": "\nTrap: Both side effects appear at the start, but tolerance develops only to nausea; constipation persists and needs a regular laxative from the first dose."
       }
     ]
   },
@@ -191384,7 +191426,7 @@
       0
     ],
     "t": "2022-Jun-Subspec",
-    "explanation": "**Hip fracture surgery within 24 hours of admission is associated with lower postoperative mortality.** Guidelines recommend operating within 48 hours, while accelerating surgery from 24 to 6 hours adds no survival benefit. Nonoperative bed rest carries the highest early mortality.\n\n**A. Surgery under 24 hours.** Surgery within 24 hours lowers postoperative mortality and pneumonia rates. Accelerated 6-hour surgery offers no extra survival benefit over 24 hours.\n**B. Intramedullary nails vs external fixation.** Intramedullary nails reduce nonunion versus plates in subtrochanteric fractures without changing 1-year mortality.\n**C. Bed rest without surgery.** Nonoperative bed rest carries a 3.8-fold higher 30-day mortality than early mobilization.\n**D. Early bisphosphonate therapy.** Post-fracture zoledronic acid within 90 days reduces repeat fractures and mortality.",
+    "explanation": "**Hip fracture surgery within 24 hours of admission is associated with lower postoperative mortality.** Guidelines recommend operating within 48 hours, while accelerating surgery from 24 to 6 hours adds no survival benefit. Nonoperative bed rest carries the highest early mortality.\n\n**A. Surgery under 24 hours.** Surgery within 24 hours lowers postoperative mortality and pneumonia rates. Accelerated 6-hour surgery offers no extra survival benefit over 24 hours.\n**B. Intramedullary nails vs external fixation.** Intramedullary nails reduce nonunion versus plates in subtrochanteric fractures without changing 1-year mortality.\n**C. Bed rest without surgery.** Nonoperative bed rest carries a 3.8-fold higher 30-day mortality than early mobilization.\n**D. Early bisphosphonate therapy.** Post-fracture zoledronic acid within 90 days reduces repeat fractures and mortality.\n\nTrap: Nonoperative care may seem to affect only function, but bed rest carries a 3.8-fold higher 30-day mortality than early mobilization.",
     "ref": "Management of Acute Hip Fracture",
     "images": [],
     "topic": 38,
@@ -191453,6 +191495,9 @@
             0
           ]
         ]
+      },
+      {
+        "text": "\nTrap: Nonoperative care may seem to affect only function, but bed rest carries a 3.8-fold higher 30-day mortality than early mobilization."
       }
     ]
   },
@@ -191656,7 +191701,7 @@
       3
     ],
     "t": "2022-Jun-Subspec",
-    "explanation": "**A tibiofemoral knee brace stabilizes the joint, relieves pain, and reduces fall risk.** Weight loss begins helping at 5% of body weight, and thermal applications are limited to 20 minutes. A cane belongs in the hand opposite the affected leg.\n\n**A. Weight loss over 10%.** Pain and functional benefits in osteoarthritis begin at 5% body weight loss. Greater weight loss further protects cartilage rather than serving as the minimum threshold.\n**B. Ice for 30 minutes minimum.** Cold and heat applications are limited to 20 minutes to prevent thermal injury.\n**C. Cane in same-side hand.** A walking cane belongs in the hand opposite the affected knee or hip. Proper fitting places the handle at the greater trochanter with slight elbow flexion.\n**D. Knee brace prevents falls.** A knee brace stabilizes varus or valgus instability, relieves pain, and improves walking (Hazzard 7e, p. 1795-1796).",
+    "explanation": "**A tibiofemoral knee brace stabilizes the joint, relieves pain, and reduces fall risk.** Weight loss begins helping at 5% of body weight, and thermal applications are limited to 20 minutes. A cane belongs in the hand opposite the affected leg.\n\n**A. Weight loss over 10%.** Pain and functional benefits in osteoarthritis begin at 5% body weight loss. Greater weight loss further protects cartilage rather than serving as the minimum threshold.\n**B. Ice for 30 minutes minimum.** Cold and heat applications are limited to 20 minutes to prevent thermal injury.\n**C. Cane in same-side hand.** A walking cane belongs in the hand opposite the affected knee or hip. Proper fitting places the handle at the greater trochanter with slight elbow flexion.\n**D. Knee brace prevents falls.** A knee brace stabilizes varus or valgus instability, relieves pain, and improves walking (Hazzard 7e, p. 1795-1796).\n\nTrap: Holding the cane on the painful side feels natural, but it belongs in the hand opposite the affected knee or hip.",
     "ref": "Hazzard 7e · p. 1795-1796",
     "images": [],
     "topic": 16,
@@ -191726,6 +191771,9 @@
             0
           ]
         ]
+      },
+      {
+        "text": "\nTrap: Holding the cane on the painful side feels natural, but it belongs in the hand opposite the affected knee or hip."
       }
     ]
   },
@@ -192115,7 +192163,7 @@
       3
     ],
     "t": "2022-Jun-Subspec",
-    "explanation": "**The ABCD2 score sums age, presenting blood pressure, clinical features, duration, and diabetes.** Age 60 or older, presenting blood pressure 140/90 mm Hg or higher, and diabetes each add 1 point, while unilateral weakness and duration 60 minutes or longer add 2 points each. The 62-year-old scores 7, whereas the 90-year-old scores 5 and ties under strict over-60-minute cutoffs.\n\n**A. Age 70, speech, 50 minutes.** Age, isolated speech disturbance, and 50-minute duration yield 3 points total. Presenting blood pressure of 138/88 mm Hg and past hypertension score zero.\n**B. Age 62, diabetes, 1-hour weakness.** Age, elevated blood pressure, diabetes, weakness, and 60-minute duration score 7 points (p. 3087).\n**C. Age 75, speech, 30 minutes.** Age, systolic pressure 150 mm Hg, speech disturbance, and 30 minutes score 4.\n**D. Age 90, weakness, 2 hours.** Age, unilateral weakness, and 2-hour duration yield 5 points with normal pressure (p. 3087). Under strict over-60-minute criteria, a 1-hour episode drops to 5, tying both.",
+    "explanation": "**The ABCD2 score sums age, presenting blood pressure, clinical features, duration, and diabetes.** Age 60 or older, presenting blood pressure 140/90 mm Hg or higher, and diabetes each add 1 point, while unilateral weakness and duration 60 minutes or longer add 2 points each. The 62-year-old scores 7, whereas the 90-year-old scores 5 and ties under strict over-60-minute cutoffs.\n\n**A. Age 70, speech, 50 minutes.** Age, isolated speech disturbance, and 50-minute duration yield 3 points total. Presenting blood pressure of 138/88 mm Hg and past hypertension score zero.\n**B. Age 62, diabetes, 1-hour weakness.** Age, elevated blood pressure, diabetes, weakness, and 60-minute duration score 7 points (p. 3087).\n**C. Age 75, speech, 30 minutes.** Age, systolic pressure 150 mm Hg, speech disturbance, and 30 minutes score 4.\n**D. Age 90, weakness, 2 hours.** Age, unilateral weakness, and 2-hour duration yield 5 points with normal pressure (p. 3087). Under strict over-60-minute criteria, a 1-hour episode drops to 5, tying both.\n\nTrap: A long history of hypertension and heart disease looks high-risk, but ABCD2 counts only the presenting blood pressure and diabetes; unilateral weakness and a duration of 60 minutes or more carry 2 points each.",
     "ref": "Harrison · p. 3087 · Table 420.5",
     "images": [],
     "topic": 20,
@@ -192185,6 +192233,9 @@
             0
           ]
         ]
+      },
+      {
+        "text": "\nTrap: A long history of hypertension and heart disease looks high-risk, but ABCD2 counts only the presenting blood pressure and diabetes; unilateral weakness and a duration of 60 minutes or more carry 2 points each."
       }
     ],
     "sourceOptionOrder": true
@@ -192205,7 +192256,7 @@
       1
     ],
     "t": "2022-Jun-Subspec",
-    "explanation": "**Dynamic alternating-pressure mattresses protect high-risk septic patients alongside regular repositioning.** Powered air cells periodically shift weight-bearing areas every 2 to 3 hours when sepsis impairs tissue tolerance. Clinicians keep head elevation at 30 degrees or lower when safe and limit sitting rather than banning mobilization.\n\n**A. Avoiding sitting altogether.** Mobilization is balanced against risk rather than banned altogether. Staff limit uninterrupted sitting to 2 hours using pressure-redistributing seat cushions.\n**B. Dynamic mattress use.** Alternating-pressure cells inflate and deflate to shift load and prevent tissue deformation.\n**C. Repositioning once per shift.** Turning once per 8-hour shift is far too infrequent for prevention.\n**D. Head of bed at 45°.** Elevating the head to 45 degrees increases sacral pressure and shear. Keep elevation at 30 degrees or lower unless aspiration risk requires higher.",
+    "explanation": "**Dynamic alternating-pressure mattresses protect high-risk septic patients alongside regular repositioning.** Powered air cells periodically shift weight-bearing areas every 2 to 3 hours when sepsis impairs tissue tolerance. Clinicians keep head elevation at 30 degrees or lower when safe and limit sitting rather than banning mobilization.\n\n**A. Avoiding sitting altogether.** Mobilization is balanced against risk rather than banned altogether. Staff limit uninterrupted sitting to 2 hours using pressure-redistributing seat cushions.\n**B. Dynamic mattress use.** Alternating-pressure cells inflate and deflate to shift load and prevent tissue deformation.\n**C. Repositioning once per shift.** Turning once per 8-hour shift is far too infrequent for prevention.\n**D. Head of bed at 45°.** Elevating the head to 45 degrees increases sacral pressure and shear. Keep elevation at 30 degrees or lower unless aspiration risk requires higher.\n\nTrap: Raising the head of the bed feels like good care in a septic patient, but 45 degrees increases sacral pressure and shear; keep it at 30 degrees or lower unless aspiration risk requires more.",
     "ref": "GRS — Pressure Injuries and Wound Care",
     "images": [],
     "topic": 10,
@@ -192270,6 +192321,9 @@
             0
           ]
         ]
+      },
+      {
+        "text": "\nTrap: Raising the head of the bed feels like good care in a septic patient, but 45 degrees increases sacral pressure and shear; keep it at 30 degrees or lower unless aspiration risk requires more."
       }
     ]
   },
@@ -192562,7 +192616,7 @@
       3
     ],
     "t": "2022-Jun-Subspec",
-    "explanation": "**Bradykinesia, older motor onset, bilateral onset, and nontremor phenotype predict dementia in Parkinson disease.** Declining levodopa response, depression, and visual hallucinations also increase dementia risk. Up to 80% of patients eventually develop dementia.\n\n**A. Unilateral motor onset.** Unilateral onset is typical in early Parkinson disease rather than predicting dementia.\n**B. Young age at diagnosis.** Older age at motor symptom onset, not young diagnosis, predicts dementia.\n**C. Tremor severity.** Nontremor-predominant Parkinson disease, rather than prominent tremor, predicts dementia risk.\n**D. Presence of bradykinesia.** Bradykinesia is an established predictor of dementia in Parkinson disease (Hazzard 7e, p. 1034-1035). Bilateral onset, nontremor phenotype, and waning levodopa response also raise risk.",
+    "explanation": "**Bradykinesia, older motor onset, bilateral onset, and nontremor phenotype predict dementia in Parkinson disease.** Declining levodopa response, depression, and visual hallucinations also increase dementia risk. Up to 80% of patients eventually develop dementia.\n\n**A. Unilateral motor onset.** Unilateral onset is typical in early Parkinson disease rather than predicting dementia.\n**B. Young age at diagnosis.** Older age at motor symptom onset, not young diagnosis, predicts dementia.\n**C. Tremor severity.** Nontremor-predominant Parkinson disease, rather than prominent tremor, predicts dementia risk.\n**D. Presence of bradykinesia.** Bradykinesia is an established predictor of dementia in Parkinson disease (Hazzard 7e, p. 1034-1035). Bilateral onset, nontremor phenotype, and waning levodopa response also raise risk.\n\nTrap: Severe tremor looks like severe disease, but tremor-predominant Parkinson disease is not the dementia-prone form; bradykinesia and a nontremor phenotype predict dementia.",
     "ref": "Hazzard 7e · p. 1034-1035",
     "images": [],
     "topic": 40,
@@ -192632,6 +192686,9 @@
             0
           ]
         ]
+      },
+      {
+        "text": "\nTrap: Severe tremor looks like severe disease, but tremor-predominant Parkinson disease is not the dementia-prone form; bradykinesia and a nontremor phenotype predict dementia."
       }
     ]
   },
@@ -193269,7 +193326,7 @@
       0
     ],
     "t": "2023-Jun-Subspec",
-    "explanation": "**During bladder filling, sympathetic tone closes the bladder neck and relaxes the detrusor.** Somatic nerves (S2–S4) maintain pelvic floor tone while filling pressure stays at 15 cm H2O or less. During voiding, sympathetic tone drops and parasympathetic fibers (S2–S4) contract the detrusor.\n\n**A. Sympathetic activity during filling.** Alpha-adrenergic tone contracts the bladder neck while beta-adrenergic tone relaxes the detrusor (p. 700).\n**B. Parasympathetic relaxation of bladder.** Parasympathetic cholinergic fibers contract the detrusor muscle to empty the bladder.\n**C. Sympathetic pelvic floor control.** Pelvic floor and striated periurethral muscles receive somatic innervation from S2–S4. Striated pelvic floor musculature is not innervated by the sympathetic nervous system.\n**D. Sympathetic cause of urgency.** Urinary urgency arises from sensory afferent volume signals processed in the cortex.",
+    "explanation": "**During bladder filling, sympathetic tone closes the bladder neck and relaxes the detrusor.** Somatic nerves (S2–S4) maintain pelvic floor tone while filling pressure stays at 15 cm H2O or less. During voiding, sympathetic tone drops and parasympathetic fibers (S2–S4) contract the detrusor.\n\n**A. Sympathetic activity during filling.** Alpha-adrenergic tone contracts the bladder neck while beta-adrenergic tone relaxes the detrusor (p. 700).\n**B. Parasympathetic relaxation of bladder.** Parasympathetic cholinergic fibers contract the detrusor muscle to empty the bladder.\n**C. Sympathetic pelvic floor control.** Pelvic floor and striated periurethral muscles receive somatic innervation from S2–S4. Striated pelvic floor musculature is not innervated by the sympathetic nervous system.\n**D. Sympathetic cause of urgency.** Urinary urgency arises from sensory afferent volume signals processed in the cortex.\n\nTrap: Pelvic floor tone sounds autonomic, but the striated pelvic floor is somatic, from S2–S4; during filling the sympathetic system closes the bladder neck and relaxes the detrusor.",
     "ref": "Hazzard 8e · p. 700",
     "images": [],
     "topic": 11,
@@ -193335,6 +193392,9 @@
             0
           ]
         ]
+      },
+      {
+        "text": "\nTrap: Pelvic floor tone sounds autonomic, but the striated pelvic floor is somatic, from S2–S4; during filling the sympathetic system closes the bladder neck and relaxes the detrusor."
       }
     ]
   },
@@ -193442,7 +193502,7 @@
       3
     ],
     "t": "2023-Jun-Subspec",
-    "explanation": "**APP, PSEN1, and PSEN2 cause familial Alzheimer disease, while APOE ε4 increases late-onset risk.** APP resides on chromosome 21, PSEN1 on 14, PSEN2 on 1, and APOE on 19. In sporadic disease, one APOE ε4 allele raises risk roughly threefold to fourfold, whereas ε2 is protective.\n\n**A. LARC on chromosome 12.** None of the established Alzheimer genes reside on chromosome 12.\n**B. NOT3 genetic locus.** NOT3 is neither a familial Alzheimer gene nor an established risk locus.\n**C. APOE ε2 allele.** APOE is the right susceptibility gene, but the ε2 allele is protective.\n**D. APP on chromosome 21.** APP mutations on chromosome 21 cause roughly 18% of early-onset autosomal dominant cases (p. 897).",
+    "explanation": "**APP, PSEN1, and PSEN2 cause familial Alzheimer disease, while APOE ε4 increases late-onset risk.** APP resides on chromosome 21, PSEN1 on 14, PSEN2 on 1, and APOE on 19. In sporadic disease, one APOE ε4 allele raises risk roughly threefold to fourfold, whereas ε2 is protective.\n\n**A. LARC on chromosome 12.** None of the established Alzheimer genes reside on chromosome 12.\n**B. NOT3 genetic locus.** NOT3 is neither a familial Alzheimer gene nor an established risk locus.\n**C. APOE ε2 allele.** APOE is the right susceptibility gene, but the ε2 allele is protective.\n**D. APP on chromosome 21.** APP mutations on chromosome 21 cause roughly 18% of early-onset autosomal dominant cases (p. 897).\n\nTrap: APOE is the right gene, which makes the ε2 allele tempting, but ε2 is protective; ε4 is the allele that raises late-onset risk.",
     "ref": "Hazzard 8e · p. 897",
     "images": [],
     "topic": 6,
@@ -193508,6 +193568,9 @@
             0
           ]
         ]
+      },
+      {
+        "text": "\nTrap: APOE is the right gene, which makes the ε2 allele tempting, but ε2 is protective; ε4 is the allele that raises late-onset risk."
       }
     ]
   },
@@ -285640,7 +285703,7 @@
     "suppliedArticle": false,
     "explanationIncomplete": false,
     "images": [],
-    "explanation": "**Post-influenza bacterial pneumonia is classically caused by Streptococcus pneumoniae and Staphylococcus aureus.** Viral infection denudes airway epithelium and impairs ciliary clearance, causing biphasic respiratory decline. Streptococcus pneumoniae causes most pneumonia in older adults overall, while recent influenza specifically predisposes to Staphylococcus aureus.\n\n**A. Streptococcus pneumoniae.** Pneumococcus is the most common pneumonia pathogen in older adults overall (Harrison 22e, pp. 1681, 1683, 1734). Post-influenza airway damage also classically predisposes patients to secondary pneumococcal superinfection.\n**B. Haemophilus influenzae.** Haemophilus influenzae is unrelated to influenza virus and favors smokers with COPD.\n**C. Staphylococcus aureus.** Recent influenza specifically predisposes patients to secondary Staphylococcus aureus pneumonia alongside pneumococcus (Harrison 22e, pp. 1681, 1683, 1734).\n**D. Pneumocystis carinii.** Pneumocystis is an opportunistic fungus affecting patients with severe cellular immunodeficiency. Recent influenza in a nursing-home resident does not suggest Pneumocystis pneumonia.\n\nReference · Hazzard 8e, pp. 1681, 1683, 1734, Tables 105-1, 105-3. Harrison 22e, pp. 1533, 1547.",
+    "explanation": "**Post-influenza bacterial pneumonia is classically caused by Streptococcus pneumoniae and Staphylococcus aureus.** Viral infection denudes airway epithelium and impairs ciliary clearance, causing biphasic respiratory decline. Streptococcus pneumoniae causes most pneumonia in older adults overall, while recent influenza specifically predisposes to Staphylococcus aureus.\n\n**A. Streptococcus pneumoniae.** Pneumococcus is the most common pneumonia pathogen in older adults overall (Harrison 22e, pp. 1681, 1683, 1734). Post-influenza airway damage also classically predisposes patients to secondary pneumococcal superinfection.\n**B. Haemophilus influenzae.** Haemophilus influenzae is unrelated to influenza virus and favors smokers with COPD.\n**C. Staphylococcus aureus.** Recent influenza specifically predisposes patients to secondary Staphylococcus aureus pneumonia alongside pneumococcus (Harrison 22e, pp. 1681, 1683, 1734).\n**D. Pneumocystis carinii.** Pneumocystis is an opportunistic fungus affecting patients with severe cellular immunodeficiency. Recent influenza in a nursing-home resident does not suggest Pneumocystis pneumonia.\n\nTrap: Haemophilus influenzae sounds linked to influenza, but it is unrelated to the virus and favors smokers with COPD; post-influenza pneumonia is pneumococcal or staphylococcal.\n\nReference · Hazzard 8e, pp. 1681, 1683, 1734, Tables 105-1, 105-3. Harrison 22e, pp. 1533, 1547.",
     "optionRationales": [
       [
         {
@@ -285696,6 +285759,9 @@
         ]
       },
       {
+        "text": "\nTrap: Haemophilus influenzae sounds linked to influenza, but it is unrelated to the virus and favors smokers with COPD; post-influenza pneumonia is pneumococcal or staphylococcal."
+      },
+      {
         "text": "\nReference · Hazzard 8e, pp. 1681, 1683, 1734, Tables 105-1, 105-3. Harrison 22e, pp. 1533, 1547."
       }
     ]
@@ -285730,7 +285796,7 @@
     "suppliedArticle": false,
     "explanationIncomplete": false,
     "images": [],
-    "explanation": "**Pulmonary rehabilitation reduces COPD hospitalizations while improving dyspnea, exercise capacity, and quality of life.** Supervised exercise training and self-management education lower readmissions over 6 to 12 months, even in older adults. Starting rehabilitation within 90 days of an exacerbation also reduces mortality.\n\n**A. Benzodiazepines for anxiety.** Anxiolytics offer no consistent dyspnea relief and do not prevent COPD hospitalizations.\n**B. Oxygen if saturation below 93%.** Long-term oxygen benefits only severe resting hypoxemia with saturation at or below 88%.\n**C. Alpha-1 antitrypsin augmentation.** Augmentation therapy treats selected patients with severe inherited alpha-1 antitrypsin deficiency and emphysema.\n**D. Pulmonary rehabilitation.** Structured exercise training and self-management education reduce urgent visits and COPD hospitalizations.",
+    "explanation": "**Pulmonary rehabilitation reduces COPD hospitalizations while improving dyspnea, exercise capacity, and quality of life.** Supervised exercise training and self-management education lower readmissions over 6 to 12 months, even in older adults. Starting rehabilitation within 90 days of an exacerbation also reduces mortality.\n\n**A. Benzodiazepines for anxiety.** Anxiolytics offer no consistent dyspnea relief and do not prevent COPD hospitalizations.\n**B. Oxygen if saturation below 93%.** Long-term oxygen benefits only severe resting hypoxemia with saturation at or below 88%.\n**C. Alpha-1 antitrypsin augmentation.** Augmentation therapy treats selected patients with severe inherited alpha-1 antitrypsin deficiency and emphysema.\n**D. Pulmonary rehabilitation.** Structured exercise training and self-management education reduce urgent visits and COPD hospitalizations.\n\nTrap: Oxygen seems the natural way to keep a COPD patient out of hospital, but long-term oxygen helps only severe resting hypoxemia at saturation 88% or below; pulmonary rehabilitation is what reduces hospitalizations.",
     "optionRationales": [
       [
         {
@@ -285784,6 +285850,9 @@
             0
           ]
         ]
+      },
+      {
+        "text": "\nTrap: Oxygen seems the natural way to keep a COPD patient out of hospital, but long-term oxygen helps only severe resting hypoxemia at saturation 88% or below; pulmonary rehabilitation is what reduces hospitalizations."
       }
     ]
   },
@@ -286184,7 +286253,7 @@
     "suppliedArticle": false,
     "explanationIncomplete": false,
     "images": [],
-    "explanation": "**Marked scalp tenderness over superficial cranial arteries is a classic hallmark of temporal arteritis.** Temporal arteritis affects adults aged 50 years and older and requires prompt glucocorticoids to prevent irreversible ischemic optic neuropathy. Typical temporal arteritis pain is dull, gradual, and worse at night rather than abrupt or burning.\n\n**A. Onset within minutes.** A thunderclap headache peaking within minutes strongly suggests subarachnoid hemorrhage or vascular dissection.\n**B. Burning pain quality.** Temporal arteritis pain is typically dull and boring with episodic sharp stabs. Burning facial or scalp pain points toward neuropathic conditions like trigeminal neuralgia.\n**C. Scalp tenderness.** Tenderness over inflamed temporal or occipital arteries makes hair brushing painful. Scalp tenderness should prompt urgent evaluation for jaw claudication and visual symptoms.\n**D. Morning headache worsening.** Temporal arteritis headaches classically worsen at night and with cold exposure. Pain that awakens patients or worsens in the morning suggests raised intracranial pressure.",
+    "explanation": "**Marked scalp tenderness over superficial cranial arteries is a classic hallmark of temporal arteritis.** Temporal arteritis affects adults aged 50 years and older and requires prompt glucocorticoids to prevent irreversible ischemic optic neuropathy. Typical temporal arteritis pain is dull, gradual, and worse at night rather than abrupt or burning.\n\n**A. Onset within minutes.** A thunderclap headache peaking within minutes strongly suggests subarachnoid hemorrhage or vascular dissection.\n**B. Burning pain quality.** Temporal arteritis pain is typically dull and boring with episodic sharp stabs. Burning facial or scalp pain points toward neuropathic conditions like trigeminal neuralgia.\n**C. Scalp tenderness.** Tenderness over inflamed temporal or occipital arteries makes hair brushing painful. Scalp tenderness should prompt urgent evaluation for jaw claudication and visual symptoms.\n**D. Morning headache worsening.** Temporal arteritis headaches classically worsen at night and with cold exposure. Pain that awakens patients or worsens in the morning suggests raised intracranial pressure.\n\nTrap: Morning worsening sounds like an inflammatory feature, but temporal arteritis headache classically worsens at night and with cold; pain worse in the morning suggests raised intracranial pressure.",
     "optionRationales": [
       [
         {
@@ -286238,6 +286307,9 @@
             0
           ]
         ]
+      },
+      {
+        "text": "\nTrap: Morning worsening sounds like an inflammatory feature, but temporal arteritis headache classically worsens at night and with cold; pain worse in the morning suggests raised intracranial pressure."
       }
     ]
   },
@@ -286271,7 +286343,7 @@
     "suppliedArticle": false,
     "explanationIncomplete": false,
     "images": [],
-    "explanation": "**Factor VII deficiency selectively prolongs the PT while leaving the aPTT normal.** Factor VII acts exclusively in the extrinsic pathway, whereas aPTT evaluates intrinsic and common factors. Early vitamin K deficiency, warfarin therapy, and mild liver disease also prolong PT in isolation.\n\n**A. Factor VII deficiency.** Factor VII initiates only the extrinsic coagulation pathway measured by the PT.\n**B. Factor XIII deficiency.** Factor XIII cross-links fibrin after clot formation, leaving both PT and aPTT normal.\n**C. Factor V Leiden heterozygosity.** Activated protein C resistance predisposes to venous thrombosis without prolonging clotting times.\n**D. Von Willebrand disease.** Von Willebrand disease impairs platelet adhesion and lowers carrier-stabilized factor VIII levels.",
+    "explanation": "**Factor VII deficiency selectively prolongs the PT while leaving the aPTT normal.** Factor VII acts exclusively in the extrinsic pathway, whereas aPTT evaluates intrinsic and common factors. Early vitamin K deficiency, warfarin therapy, and mild liver disease also prolong PT in isolation.\n\n**A. Factor VII deficiency.** Factor VII initiates only the extrinsic coagulation pathway measured by the PT.\n**B. Factor XIII deficiency.** Factor XIII cross-links fibrin after clot formation, leaving both PT and aPTT normal.\n**C. Factor V Leiden heterozygosity.** Activated protein C resistance predisposes to venous thrombosis without prolonging clotting times.\n**D. Von Willebrand disease.** Von Willebrand disease impairs platelet adhesion and lowers carrier-stabilized factor VIII levels.\n\nTrap: Von Willebrand disease is the bleeding disorder that comes to mind, but it lowers factor VIII, which the aPTT measures; only factor VII deficiency prolongs the PT alone.",
     "optionRationales": [
       [
         {
@@ -286325,6 +286397,9 @@
             0
           ]
         ]
+      },
+      {
+        "text": "\nTrap: Von Willebrand disease is the bleeding disorder that comes to mind, but it lowers factor VIII, which the aPTT measures; only factor VII deficiency prolongs the PT alone."
       }
     ],
     "sourceOptionOrder": true
@@ -286542,7 +286617,7 @@
     "suppliedArticle": false,
     "explanationIncomplete": false,
     "images": [],
-    "explanation": "**Temporal artery biopsy is a targeted test for occult giant cell arteritis in older adults.** Giant cell arteritis frequently presents as prolonged inflammatory fever without headache, jaw claudication, or visual symptoms. When initial workup is unrevealing in an older patient, arterial biopsy identifies vasculitis missed by routine imaging.\n\n**A. Bone marrow biopsy.** Bone marrow biopsy targets unexplained cytopenias, abnormal blood films, or suspected hematologic malignancy.\n**B. Liver biopsy.** Mild transaminase elevation alone is a weak target compared with occult vasculitis.\n**C. Temporal artery biopsy.** Occult giant cell arteritis remains a leading cause of fever despite a bland exam (Harrison 22e, pp. 1675–1676).\n**D. Skin biopsy.** Skin biopsy requires a rash, nodule, or cutaneous lesion to sample. Without skin abnormalities, cutaneous biopsy offers no diagnostic target for prolonged fever.\n\nReference · Hazzard 8e, pp. 1675–1676. Harrison 22e, pp. 152–153, Figure 22-1. Harrison 21e, pp. 147–149, Figure 20-1.",
+    "explanation": "**Temporal artery biopsy is a targeted test for occult giant cell arteritis in older adults.** Giant cell arteritis frequently presents as prolonged inflammatory fever without headache, jaw claudication, or visual symptoms. When initial workup is unrevealing in an older patient, arterial biopsy identifies vasculitis missed by routine imaging.\n\n**A. Bone marrow biopsy.** Bone marrow biopsy targets unexplained cytopenias, abnormal blood films, or suspected hematologic malignancy.\n**B. Liver biopsy.** Mild transaminase elevation alone is a weak target compared with occult vasculitis.\n**C. Temporal artery biopsy.** Occult giant cell arteritis remains a leading cause of fever despite a bland exam (Harrison 22e, pp. 1675–1676).\n**D. Skin biopsy.** Skin biopsy requires a rash, nodule, or cutaneous lesion to sample. Without skin abnormalities, cutaneous biopsy offers no diagnostic target for prolonged fever.\n\nTrap: Bone marrow biopsy is the reflex deep test for prolonged fever, but it targets cytopenias or abnormal films; in an older adult with a bland workup, occult giant cell arteritis is the target.\n\nReference · Hazzard 8e, pp. 1675–1676. Harrison 22e, pp. 152–153, Figure 22-1. Harrison 21e, pp. 147–149, Figure 20-1.",
     "labTable": {
       "header": [
         "מדד ויחידות",
@@ -286673,6 +286748,9 @@
         ]
       },
       {
+        "text": "\nTrap: Bone marrow biopsy is the reflex deep test for prolonged fever, but it targets cytopenias or abnormal films; in an older adult with a bland workup, occult giant cell arteritis is the target."
+      },
+      {
         "text": "\nReference · Hazzard 8e, pp. 1675–1676. Harrison 22e, pp. 152–153, Figure 22-1. Harrison 21e, pp. 147–149, Figure 20-1."
       }
     ]
@@ -286707,7 +286785,7 @@
     "suppliedArticle": false,
     "explanationIncomplete": false,
     "images": [],
-    "explanation": "**Imatinib inhibits the BCR-ABL fusion tyrosine kinase driving chronic myeloid leukemia.** Targeted cancer therapies interrupt specific oncogenic growth signals or recruit antitumor immune responses. Blocking constitutive BCR-ABL signaling halts proliferation of the malignant myeloid clone.\n\n**A. Trastuzumab and the mitotic spindle.** Trastuzumab targets the HER2 receptor on tumor cell surfaces rather than mitotic spindles.\n**B. Bevacizumab and cytochrome c.** Bevacizumab binds vascular endothelial growth factor to inhibit tumor angiogenesis. Cytochrome c release is an intracellular apoptotic step rather than bevacizumab's target.\n**C. Imatinib and BCR-ABL.** Imatinib blocks the ATP-binding site of the abnormal BCR-ABL tyrosine kinase (Harrison 22e, pp. 1489–1490). Kinase inhibition suppresses unchecked proliferation of the chronic myeloid leukemia clone.\n**D. Lenalidomide and the T-cell receptor.** Lenalidomide acts via cereblon-dependent protein degradation and broad immunomodulatory pathways. Direct blockade of the T-cell receptor is not lenalidomide's mechanism.\n\nReference · Hazzard 8e, pp. 1489–1490. Harrison 22e, pp. 558–561, 567, Figure 78-4. Harrison 21e, pp. 537, 543–549.",
+    "explanation": "**Imatinib inhibits the BCR-ABL fusion tyrosine kinase driving chronic myeloid leukemia.** Targeted cancer therapies interrupt specific oncogenic growth signals or recruit antitumor immune responses. Blocking constitutive BCR-ABL signaling halts proliferation of the malignant myeloid clone.\n\n**A. Trastuzumab and the mitotic spindle.** Trastuzumab targets the HER2 receptor on tumor cell surfaces rather than mitotic spindles.\n**B. Bevacizumab and cytochrome c.** Bevacizumab binds vascular endothelial growth factor to inhibit tumor angiogenesis. Cytochrome c release is an intracellular apoptotic step rather than bevacizumab's target.\n**C. Imatinib and BCR-ABL.** Imatinib blocks the ATP-binding site of the abnormal BCR-ABL tyrosine kinase (Harrison 22e, pp. 1489–1490). Kinase inhibition suppresses unchecked proliferation of the chronic myeloid leukemia clone.\n**D. Lenalidomide and the T-cell receptor.** Lenalidomide acts via cereblon-dependent protein degradation and broad immunomodulatory pathways. Direct blockade of the T-cell receptor is not lenalidomide's mechanism.\n\nTrap: Each pairing names a real cellular structure, which makes them look plausible, but each drug has one target: trastuzumab HER2, bevacizumab VEGF, imatinib the BCR-ABL kinase.\n\nReference · Hazzard 8e, pp. 1489–1490. Harrison 22e, pp. 558–561, 567, Figure 78-4. Harrison 21e, pp. 537, 543–549.",
     "optionRationales": [
       [
         {
@@ -286761,6 +286839,9 @@
             0
           ]
         ]
+      },
+      {
+        "text": "\nTrap: Each pairing names a real cellular structure, which makes them look plausible, but each drug has one target: trastuzumab HER2, bevacizumab VEGF, imatinib the BCR-ABL kinase."
       },
       {
         "text": "\nReference · Hazzard 8e, pp. 1489–1490. Harrison 22e, pp. 558–561, 567, Figure 78-4. Harrison 21e, pp. 537, 543–549."
@@ -286890,7 +286971,7 @@
     "suppliedArticle": false,
     "explanationIncomplete": false,
     "images": [],
-    "explanation": "**Severe post-hospitalization pneumonia with sepsis requires intravenous vancomycin plus piperacillin-tazobactam.** Intravenous vancomycin penetrates lung tissue to cover MRSA alongside antipseudomonal beta-lactam coverage. Oral vancomycin stays in the gut lumen, making secondary prophylaxis optional without active diarrhea.\n\n**A. PO metronidazole and IV ceftriaxone.** Oral metronidazole does not prevent Clostridioides difficile recurrence. Ceftriaxone also lacks essential MRSA and Pseudomonas coverage in severe post-hospitalization sepsis.\n**B. PO/IV vancomycin and Tazocin.** Intravenous vancomycin and piperacillin-tazobactam cover severe MRSA and Pseudomonas pneumonia. Adding oral vancomycin offers colonic-lumen prophylaxis after recent Clostridioides difficile hospitalization.\n**C. IV vancomycin and Tazocin.** Intravenous vancomycin plus piperacillin-tazobactam treats severe hospital-associated MRSA and Pseudomonas pneumonia. Omitting oral vancomycin follows current stewardship guidance when no diarrhea is present.\n**D. PO vancomycin and IV ceftriaxone.** Oral vancomycin is poorly absorbed and cannot treat pulmonary MRSA infection.",
+    "explanation": "**Severe post-hospitalization pneumonia with sepsis requires intravenous vancomycin plus piperacillin-tazobactam.** Intravenous vancomycin penetrates lung tissue to cover MRSA alongside antipseudomonal beta-lactam coverage. Oral vancomycin stays in the gut lumen, making secondary prophylaxis optional without active diarrhea.\n\n**A. PO metronidazole and IV ceftriaxone.** Oral metronidazole does not prevent Clostridioides difficile recurrence. Ceftriaxone also lacks essential MRSA and Pseudomonas coverage in severe post-hospitalization sepsis.\n**B. PO/IV vancomycin and Tazocin.** Intravenous vancomycin and piperacillin-tazobactam cover severe MRSA and Pseudomonas pneumonia. Adding oral vancomycin offers colonic-lumen prophylaxis after recent Clostridioides difficile hospitalization.\n**C. IV vancomycin and Tazocin.** Intravenous vancomycin plus piperacillin-tazobactam treats severe hospital-associated MRSA and Pseudomonas pneumonia. Omitting oral vancomycin follows current stewardship guidance when no diarrhea is present.\n**D. PO vancomycin and IV ceftriaxone.** Oral vancomycin is poorly absorbed and cannot treat pulmonary MRSA infection.\n\nTrap: Oral vancomycin seems to cover MRSA, but it stays in the gut lumen and cannot treat lung infection; ceftriaxone also misses MRSA and Pseudomonas in severe post-hospitalization sepsis.",
     "optionRationales": [
       [
         {
@@ -286944,6 +287025,9 @@
             0
           ]
         ]
+      },
+      {
+        "text": "\nTrap: Oral vancomycin seems to cover MRSA, but it stays in the gut lumen and cannot treat lung infection; ceftriaxone also misses MRSA and Pseudomonas in severe post-hospitalization sepsis."
       }
     ]
   },
@@ -286979,7 +287063,7 @@
     "suppliedArticle": false,
     "explanationIncomplete": false,
     "images": [],
-    "explanation": "**Advanced uremia produces burr cells (echinocytes) with small, regular, evenly spaced membrane projections.** Kidney failure also causes hypoproliferative, normocytic anemia due to erythropoietin deficiency. Unlike echinocytes, acanthocytes have fewer, irregular projections and characterize severe liver disease.\n\n**A. Burr cells.** Burr cells have small, uniform projections and characterize severe uremia.\n**B. Reticulocytosis.** Reticulocytosis reflects increased marrow red-cell production during hemolysis or bleeding. Renal anemia is hypoproliferative from erythropoietin lack, keeping reticulocytes low.\n**C. Target cells.** Target cells show a central hemoglobin bull’s-eye appearance on blood smears.\n**D. Howell-Jolly bodies.** Howell-Jolly bodies are nuclear remnants persisting when functional spleen tissue is absent.",
+    "explanation": "**Advanced uremia produces burr cells (echinocytes) with small, regular, evenly spaced membrane projections.** Kidney failure also causes hypoproliferative, normocytic anemia due to erythropoietin deficiency. Unlike echinocytes, acanthocytes have fewer, irregular projections and characterize severe liver disease.\n\n**A. Burr cells.** Burr cells have small, uniform projections and characterize severe uremia.\n**B. Reticulocytosis.** Reticulocytosis reflects increased marrow red-cell production during hemolysis or bleeding. Renal anemia is hypoproliferative from erythropoietin lack, keeping reticulocytes low.\n**C. Target cells.** Target cells show a central hemoglobin bull’s-eye appearance on blood smears.\n**D. Howell-Jolly bodies.** Howell-Jolly bodies are nuclear remnants persisting when functional spleen tissue is absent.\n\nTrap: Anemia invites thinking of reticulocytes, but renal anemia is hypoproliferative from erythropoietin lack, so reticulocytes stay low; burr cells are the uremic smear finding.",
     "optionRationales": [
       [
         {
@@ -287033,6 +287117,9 @@
             0
           ]
         ]
+      },
+      {
+        "text": "\nTrap: Anemia invites thinking of reticulocytes, but renal anemia is hypoproliferative from erythropoietin lack, so reticulocytes stay low; burr cells are the uremic smear finding."
       }
     ]
   },
@@ -287161,7 +287248,7 @@
     "suppliedArticle": false,
     "explanationIncomplete": false,
     "images": [],
-    "explanation": "**Risperidone raises serum prolactin because it blocks dopamine receptors, removing tonic hypothalamic inhibition of anterior pituitary secretion.** Other prolactin-elevating agents include phenothiazines, haloperidol, metoclopramide, domperidone, tricyclic antidepressants, verapamil (but not other calcium channel blockers), opioids, and estrogens. Primary hypothyroidism and kidney injury can also elevate prolactin.\n\n**A. Risperidone.** Dopamine-receptor blockade removes tonic inhibition of prolactin secretion. Most patients taking risperidone develop hyperprolactinemia, sometimes exceeding 200 µg/L (ng/mL).\n**B. Lercanidipine.** Lercanidipine is a dihydropyridine calcium channel blocker without dopaminergic activity. Among calcium channel blockers, only verapamil raises prolactin by inhibiting dopamine release.\n**C. Alendronate.** Alendronate is a bisphosphonate used for osteoporosis that has no action on dopamine pathways.\n**D. Clindamycin.** Clindamycin is an antibiotic without dopaminergic effects. It is not associated with elevated prolactin levels.",
+    "explanation": "**Risperidone raises serum prolactin because it blocks dopamine receptors, removing tonic hypothalamic inhibition of anterior pituitary secretion.** Other prolactin-elevating agents include phenothiazines, haloperidol, metoclopramide, domperidone, tricyclic antidepressants, verapamil (but not other calcium channel blockers), opioids, and estrogens. Primary hypothyroidism and kidney injury can also elevate prolactin.\n\n**A. Risperidone.** Dopamine-receptor blockade removes tonic inhibition of prolactin secretion. Most patients taking risperidone develop hyperprolactinemia, sometimes exceeding 200 µg/L (ng/mL).\n**B. Lercanidipine.** Lercanidipine is a dihydropyridine calcium channel blocker without dopaminergic activity. Among calcium channel blockers, only verapamil raises prolactin by inhibiting dopamine release.\n**C. Alendronate.** Alendronate is a bisphosphonate used for osteoporosis that has no action on dopamine pathways.\n**D. Clindamycin.** Clindamycin is an antibiotic without dopaminergic effects. It is not associated with elevated prolactin levels.\n\nTrap: Calcium channel blockers can look suspect because verapamil raises prolactin, but the dihydropyridine lercanidipine has no dopaminergic activity; dopamine blockade by risperidone is the cause.",
     "optionRationales": [
       [
         {
@@ -287215,6 +287302,9 @@
             0
           ]
         ]
+      },
+      {
+        "text": "\nTrap: Calcium channel blockers can look suspect because verapamil raises prolactin, but the dihydropyridine lercanidipine has no dopaminergic activity; dopamine blockade by risperidone is the cause."
       }
     ]
   },
@@ -287661,7 +287751,7 @@
     "suppliedArticle": false,
     "explanationIncomplete": false,
     "images": [],
-    "explanation": "**Functional ischemia testing is the first diagnostic step for stable angina at age 82.** An active older adult with a normal resting ECG can undergo exercise testing or dipyridamole perfusion imaging before considering invasive angiography. Dense coronary calcification at age 82 limits coronary CT angiography accuracy.\n\n**A. Coronary CT angiography.** Coronary CT angiography depicts anatomy rather than inducible myocardial ischemia. Dense coronary calcification at age 82 reduces CT accuracy and risk stratification.\n**B. Invasive coronary angiography.** Invasive angiography is reserved for high-risk stress findings or refractory angina.\n**C. Exercise stress test.** Exercise testing correlates exertional chest pressure with workload and ischemic ECG changes.\n**D. Dipyridamole perfusion imaging.** Pharmacologic perfusion imaging detects inducible ischemia without requiring maximal treadmill effort. Dipyridamole scanning is a valid alternative if exercise capacity proves inadequate.",
+    "explanation": "**Functional ischemia testing is the first diagnostic step for stable angina at age 82.** An active older adult with a normal resting ECG can undergo exercise testing or dipyridamole perfusion imaging before considering invasive angiography. Dense coronary calcification at age 82 limits coronary CT angiography accuracy.\n\n**A. Coronary CT angiography.** Coronary CT angiography depicts anatomy rather than inducible myocardial ischemia. Dense coronary calcification at age 82 reduces CT accuracy and risk stratification.\n**B. Invasive coronary angiography.** Invasive angiography is reserved for high-risk stress findings or refractory angina.\n**C. Exercise stress test.** Exercise testing correlates exertional chest pressure with workload and ischemic ECG changes.\n**D. Dipyridamole perfusion imaging.** Pharmacologic perfusion imaging detects inducible ischemia without requiring maximal treadmill effort. Dipyridamole scanning is a valid alternative if exercise capacity proves inadequate.\n\nTrap: Coronary CT angiography looks like a gentle anatomic answer, but it shows anatomy rather than inducible ischemia, and dense calcification at 82 degrades it; functional testing comes first.",
     "optionRationales": [
       [
         {
@@ -287715,6 +287805,9 @@
             0
           ]
         ]
+      },
+      {
+        "text": "\nTrap: Coronary CT angiography looks like a gentle anatomic answer, but it shows anatomy rather than inducible ischemia, and dense calcification at 82 degrades it; functional testing comes first."
       }
     ],
     "sourceOptionOrder": true
@@ -287750,7 +287843,7 @@
     "suppliedArticle": false,
     "explanationIncomplete": false,
     "images": [],
-    "explanation": "**Burkitt lymphoma is classically defined by the t(8,14) translocation activating the MYC proto-oncogene.** Variant translocations t(2,8) and t(8,22) account for remaining Burkitt cases under immunoglobulin control. Distinguishing disease-defining hallmarks from secondary or subtype-restricted lesions identifies the classic pairing.\n\n**A. Burkitt lymphoma and t(8,14).** Translocation t(8,14) activates MYC and defines Burkitt lymphoma. Variant translocations t(2,8) and t(8,22) account for the remaining cases.\n**B. Chronic myeloid leukemia and p53.** Chronic myeloid leukemia is defined by t(9,22) producing the BCR-ABL1 fusion. Loss of TP53 instead marks high-risk CLL, myeloma, or aggressive lymphomas.\n**C. Acute lymphoblastic leukemia and BCR-ABL.** Translocation t(9,22) defines one Philadelphia-positive adult B-ALL subtype rather than all ALL.\n**D. Multiple myeloma and c-MYC.** Secondary MYC rearrangements occur later during multiple myeloma progression. Primary initiating events are typically hyperdiploidy or translocations like t(11,14) or t(4,14).",
+    "explanation": "**Burkitt lymphoma is classically defined by the t(8,14) translocation activating the MYC proto-oncogene.** Variant translocations t(2,8) and t(8,22) account for remaining Burkitt cases under immunoglobulin control. Distinguishing disease-defining hallmarks from secondary or subtype-restricted lesions identifies the classic pairing.\n\n**A. Burkitt lymphoma and t(8,14).** Translocation t(8,14) activates MYC and defines Burkitt lymphoma. Variant translocations t(2,8) and t(8,22) account for the remaining cases.\n**B. Chronic myeloid leukemia and p53.** Chronic myeloid leukemia is defined by t(9,22) producing the BCR-ABL1 fusion. Loss of TP53 instead marks high-risk CLL, myeloma, or aggressive lymphomas.\n**C. Acute lymphoblastic leukemia and BCR-ABL.** Translocation t(9,22) defines one Philadelphia-positive adult B-ALL subtype rather than all ALL.\n**D. Multiple myeloma and c-MYC.** Secondary MYC rearrangements occur later during multiple myeloma progression. Primary initiating events are typically hyperdiploidy or translocations like t(11,14) or t(4,14).\n\nTrap: MYC appears in myeloma too, which makes that pairing tempting, but there it is a secondary rearrangement during progression; t(8,14) activating MYC is the defining Burkitt lesion.",
     "optionRationales": [
       [
         {
@@ -287804,6 +287897,9 @@
             0
           ]
         ]
+      },
+      {
+        "text": "\nTrap: MYC appears in myeloma too, which makes that pairing tempting, but there it is a secondary rearrangement during progression; t(8,14) activating MYC is the defining Burkitt lesion."
       }
     ],
     "sourceOptionOrder": true
@@ -287929,7 +288025,7 @@
     "suppliedArticle": false,
     "explanationIncomplete": false,
     "images": [],
-    "explanation": "**Staphylococcus aureus or MRSA in urine can reflect hematogenous seeding from bacteremia.** Although most urinary infections ascend from the periurethral area, clinicians should consider bloodstream dissemination when Staphylococcus aureus appears in urine. Hematogenous seeding is especially important without an indwelling catheter.\n\n**A. Mixed growth in women.** Escherichia coli predominates in ambulatory older women with asymptomatic bacteriuria. Multiple skin organisms in a clean-catch sample usually indicate specimen contamination.\n**B. Enterococcus in institutional residents.** Enterococcus can cause urinary infection among long-term care residents. However, Escherichia coli remains the most frequent urinary isolate.\n**C. MRSA secondary to bacteremia.** The bloodstream can carry MRSA from another infection site to the kidneys (pp. 1701–1702, 1707).\n**D. Polymicrobial catheter infection.** Chronic indwelling catheters make polymicrobial bacteriuria much more likely. However, isolating multiple organisms alone does not confirm symptomatic urinary infection.\n\nReference · Hazzard 8e, pp. 1701–1702, 1707.",
+    "explanation": "**Staphylococcus aureus or MRSA in urine can reflect hematogenous seeding from bacteremia.** Although most urinary infections ascend from the periurethral area, clinicians should consider bloodstream dissemination when Staphylococcus aureus appears in urine. Hematogenous seeding is especially important without an indwelling catheter.\n\n**A. Mixed growth in women.** Escherichia coli predominates in ambulatory older women with asymptomatic bacteriuria. Multiple skin organisms in a clean-catch sample usually indicate specimen contamination.\n**B. Enterococcus in institutional residents.** Enterococcus can cause urinary infection among long-term care residents. However, Escherichia coli remains the most frequent urinary isolate.\n**C. MRSA secondary to bacteremia.** The bloodstream can carry MRSA from another infection site to the kidneys (pp. 1701–1702, 1707).\n**D. Polymicrobial catheter infection.** Chronic indwelling catheters make polymicrobial bacteriuria much more likely. However, isolating multiple organisms alone does not confirm symptomatic urinary infection.\n\nTrap: Enterococcus is a real long-term care urinary pathogen, but Escherichia coli remains the most frequent isolate; Staphylococcus aureus in urine should raise the thought of bloodstream seeding.\n\nReference · Hazzard 8e, pp. 1701–1702, 1707.",
     "optionRationales": [
       [
         {
@@ -287985,6 +288081,9 @@
         ]
       },
       {
+        "text": "\nTrap: Enterococcus is a real long-term care urinary pathogen, but Escherichia coli remains the most frequent isolate; Staphylococcus aureus in urine should raise the thought of bloodstream seeding."
+      },
+      {
         "text": "\nReference · Hazzard 8e, pp. 1701–1702, 1707."
       }
     ],
@@ -288024,7 +288123,7 @@
     "suppliedArticle": false,
     "explanationIncomplete": false,
     "images": [],
-    "explanation": "**New, predominantly diastolic hypertension in older adults points first to renovascular disease.** Over 90% of older hypertensive patients have essential, mostly systolic hypertension. Marked diastolic elevation of 150/110 mm Hg without offending drugs warrants evaluating secondary causes, starting with renal artery duplex ultrasound.\n\n**A. Renal artery duplex.** Renal artery duplex ultrasound noninvasively detects atherosclerotic renal artery stenosis. New marked diastolic hypertension at age 85 warrants evaluating renovascular disease.\n**B. Urinary catecholamines.** Pheochromocytoma screening uses urinary or plasma metanephrines when suggestive symptoms occur.\n**C. Sleep study.** Obstructive sleep apnea is a common secondary hypertension cause in older adults.\n**D. Dexamethasone suppression test.** An overnight 1-mg dexamethasone test screens for hypercortisolism when Cushing features appear.",
+    "explanation": "**New, predominantly diastolic hypertension in older adults points first to renovascular disease.** Over 90% of older hypertensive patients have essential, mostly systolic hypertension. Marked diastolic elevation of 150/110 mm Hg without offending drugs warrants evaluating secondary causes, starting with renal artery duplex ultrasound.\n\n**A. Renal artery duplex.** Renal artery duplex ultrasound noninvasively detects atherosclerotic renal artery stenosis. New marked diastolic hypertension at age 85 warrants evaluating renovascular disease.\n**B. Urinary catecholamines.** Pheochromocytoma screening uses urinary or plasma metanephrines when suggestive symptoms occur.\n**C. Sleep study.** Obstructive sleep apnea is a common secondary hypertension cause in older adults.\n**D. Dexamethasone suppression test.** An overnight 1-mg dexamethasone test screens for hypercortisolism when Cushing features appear.\n\nTrap: Each test screens a real secondary cause, but new, mainly diastolic hypertension at 85 points first to renovascular disease; pheochromocytoma and Cushing screening wait for suggestive features.",
     "label": "All answers accepted after appeal",
     "optionRationales": [
       [
@@ -288079,6 +288178,9 @@
             0
           ]
         ]
+      },
+      {
+        "text": "\nTrap: Each test screens a real secondary cause, but new, mainly diastolic hypertension at 85 points first to renovascular disease; pheochromocytoma and Cushing screening wait for suggestive features."
       }
     ]
   },
@@ -288113,7 +288215,7 @@
     "suppliedArticle": false,
     "explanationIncomplete": false,
     "images": [],
-    "explanation": "**Uncomplicated stage 1 hypertension starts with lifestyle modification rather than immediate medication.** Blood pressure around 135/85 mm Hg defines stage 1 hypertension (130–139 systolic or 80–89 diastolic). Without diabetes, cardiovascular disease, stroke, or chronic kidney disease, a 3–6 month lifestyle trial precedes drug therapy toward a systolic goal below 130 mm Hg.\n\n**A. Start hydrochlorothiazide 12.5 mg.** Low-dose thiazide diuretics follow only if lifestyle changes fail. Starting hydrochlorothiazide immediately skips the required initial non-pharmacologic trial.\n**B. Start ramipril 1.25 mg.** ACE inhibitors treat hypertension when diabetes or heart failure is also present.\n**C. Weight loss, exercise, low-salt diet.** Lifestyle measures like weight loss, exercise, and salt reduction each lower systolic pressure.\n**D. Monthly blood pressure checks.** Monthly monitoring tracks blood pressure trends without treating excess sodium or inactivity.",
+    "explanation": "**Uncomplicated stage 1 hypertension starts with lifestyle modification rather than immediate medication.** Blood pressure around 135/85 mm Hg defines stage 1 hypertension (130–139 systolic or 80–89 diastolic). Without diabetes, cardiovascular disease, stroke, or chronic kidney disease, a 3–6 month lifestyle trial precedes drug therapy toward a systolic goal below 130 mm Hg.\n\n**A. Start hydrochlorothiazide 12.5 mg.** Low-dose thiazide diuretics follow only if lifestyle changes fail. Starting hydrochlorothiazide immediately skips the required initial non-pharmacologic trial.\n**B. Start ramipril 1.25 mg.** ACE inhibitors treat hypertension when diabetes or heart failure is also present.\n**C. Weight loss, exercise, low-salt diet.** Lifestyle measures like weight loss, exercise, and salt reduction each lower systolic pressure.\n**D. Monthly blood pressure checks.** Monthly monitoring tracks blood pressure trends without treating excess sodium or inactivity.\n\nTrap: A low-dose thiazide looks like gentle standard treatment, but uncomplicated stage 1 hypertension starts with a 3–6 month lifestyle trial; drugs follow only if it fails.",
     "optionRationales": [
       [
         {
@@ -288167,6 +288269,9 @@
             0
           ]
         ]
+      },
+      {
+        "text": "\nTrap: A low-dose thiazide looks like gentle standard treatment, but uncomplicated stage 1 hypertension starts with a 3–6 month lifestyle trial; drugs follow only if it fails."
       }
     ]
   },
@@ -288200,7 +288305,7 @@
     "suppliedArticle": false,
     "explanationIncomplete": false,
     "images": [],
-    "explanation": "**Chest CT is recommended for stable moderate hemoptysis with a normal chest radiograph.** Life-threatening hemoptysis involves gas-exchange failure, hemodynamic instability, airway threat, or bleeding over 400 mL in 24 hours. Age over 40 and 120 mL of bleeding require cross-sectional imaging despite nonsmoking.\n\n**A. Urgent bronchoscopy for >100 mL.** Stable bleeding of 120 mL over 24 hours is nonmassive hemoptysis. Life-threatening hemoptysis exceeds 400 mL per 24 hours or 150 mL acutely.\n**B. No further workup needed.** Nonsmoking lowers but does not exclude malignancy, bronchiectasis, or vascular lesions. A normal plain radiograph often misses lesions visible on chest CT.\n**C. Six-monthly clinical follow-up.** Watchful waiting fits mild, self-limited bronchitis in low-risk patients. Hemoptysis of 120 mL at age 70 demands prompt diagnostic evaluation.\n**D. Proceed to chest CT.** Chest CT identifies the bleeding site and underlying parenchymal, endobronchial, or vascular cause.",
+    "explanation": "**Chest CT is recommended for stable moderate hemoptysis with a normal chest radiograph.** Life-threatening hemoptysis involves gas-exchange failure, hemodynamic instability, airway threat, or bleeding over 400 mL in 24 hours. Age over 40 and 120 mL of bleeding require cross-sectional imaging despite nonsmoking.\n\n**A. Urgent bronchoscopy for >100 mL.** Stable bleeding of 120 mL over 24 hours is nonmassive hemoptysis. Life-threatening hemoptysis exceeds 400 mL per 24 hours or 150 mL acutely.\n**B. No further workup needed.** Nonsmoking lowers but does not exclude malignancy, bronchiectasis, or vascular lesions. A normal plain radiograph often misses lesions visible on chest CT.\n**C. Six-monthly clinical follow-up.** Watchful waiting fits mild, self-limited bronchitis in low-risk patients. Hemoptysis of 120 mL at age 70 demands prompt diagnostic evaluation.\n**D. Proceed to chest CT.** Chest CT identifies the bleeding site and underlying parenchymal, endobronchial, or vascular cause.\n\nTrap: Bleeding over 100 mL a day sounds massive, but life-threatening hemoptysis means over 400 mL in 24 hours or instability; stable bleeding of 120 mL with a normal radiograph needs chest CT, not urgent bronchoscopy.",
     "optionRationales": [
       [
         {
@@ -288254,6 +288359,9 @@
             0
           ]
         ]
+      },
+      {
+        "text": "\nTrap: Bleeding over 100 mL a day sounds massive, but life-threatening hemoptysis means over 400 mL in 24 hours or instability; stable bleeding of 120 mL with a normal radiograph needs chest CT, not urgent bronchoscopy."
       }
     ]
   },
@@ -288377,7 +288485,7 @@
     "suppliedArticle": false,
     "explanationIncomplete": false,
     "images": [],
-    "explanation": "**Liver and biliary ultrasound is the preferred initial test for acute cholestatic hyperbilirubinemia.** Predominantly direct hyperbilirubinemia with marked alkaline phosphatase (413 U/L) and GGT (588 U/L) elevation indicates cholestasis rather than hepatocellular injury or hemolysis. Normal albumin (36 g/L) supports acute cholestasis, and ultrasound noninvasively separates extrahepatic ductal obstruction from intrahepatic causes.\n\n**A. Viral hepatitis serology.** Viral hepatitis serology is first-line when hepatocellular transaminases predominate over cholestatic enzymes. In cholestatic jaundice, viral serologies follow only after ultrasound excludes biliary ductal dilation.\n**B. Liver and biliary ultrasound.** Liver and biliary ultrasound is the noninvasive first-line test for cholestatic jaundice (Harrison 22e, pp. 322, 324). Ductal dilation guides urgent MRCP or ERCP, whereas nondilated ducts direct intrahepatic evaluation.\n**C. Hemolysis haptoglobin and smear.** Hemolysis testing evaluates isolated unconjugated hyperbilirubinemia with normal liver enzyme levels. Marked direct hyperbilirubinemia alongside elevated alkaline phosphatase and GGT excludes isolated hemolysis.\n**D. Autoimmune liver serology.** Autoimmune antibodies evaluate intrahepatic cholestasis or hepatitis only after excluding ductal obstruction. Autoimmune serology cannot rule out mechanical extrahepatic biliary obstruction in an older patient.\n\nReference · Harrison 22e, ch. 52, pp. 322, 324, Figure 52-1. Kwo et al. Am J Gastroenterol 2017.",
+    "explanation": "**Liver and biliary ultrasound is the preferred initial test for acute cholestatic hyperbilirubinemia.** Predominantly direct hyperbilirubinemia with marked alkaline phosphatase (413 U/L) and GGT (588 U/L) elevation indicates cholestasis rather than hepatocellular injury or hemolysis. Normal albumin (36 g/L) supports acute cholestasis, and ultrasound noninvasively separates extrahepatic ductal obstruction from intrahepatic causes.\n\n**A. Viral hepatitis serology.** Viral hepatitis serology is first-line when hepatocellular transaminases predominate over cholestatic enzymes. In cholestatic jaundice, viral serologies follow only after ultrasound excludes biliary ductal dilation.\n**B. Liver and biliary ultrasound.** Liver and biliary ultrasound is the noninvasive first-line test for cholestatic jaundice (Harrison 22e, pp. 322, 324). Ductal dilation guides urgent MRCP or ERCP, whereas nondilated ducts direct intrahepatic evaluation.\n**C. Hemolysis haptoglobin and smear.** Hemolysis testing evaluates isolated unconjugated hyperbilirubinemia with normal liver enzyme levels. Marked direct hyperbilirubinemia alongside elevated alkaline phosphatase and GGT excludes isolated hemolysis.\n**D. Autoimmune liver serology.** Autoimmune antibodies evaluate intrahepatic cholestasis or hepatitis only after excluding ductal obstruction. Autoimmune serology cannot rule out mechanical extrahepatic biliary obstruction in an older patient.\n\nTrap: New abnormal liver tests reflexively trigger hepatitis serology, but that fits a hepatocellular pattern; with dominant alkaline phosphatase and GGT the first test is ultrasound for ductal obstruction.\n\nReference · Harrison 22e, ch. 52, pp. 322, 324, Figure 52-1. Kwo et al. Am J Gastroenterol 2017.",
     "labTable": {
       "header": [
         "מדד ויחידות",
@@ -288523,6 +288631,9 @@
         ]
       },
       {
+        "text": "\nTrap: New abnormal liver tests reflexively trigger hepatitis serology, but that fits a hepatocellular pattern; with dominant alkaline phosphatase and GGT the first test is ultrasound for ductal obstruction."
+      },
+      {
         "text": "\nReference · Harrison 22e, ch. 52, pp. 322, 324, Figure 52-1. Kwo et al. Am J Gastroenterol 2017."
       }
     ]
@@ -288557,7 +288668,7 @@
     "suppliedArticle": false,
     "explanationIncomplete": false,
     "images": [],
-    "explanation": "**Actively bleeding peptic ulcers require immediate endoscopic hemostasis followed by high-dose proton pump inhibitors.** Effective endoscopic hemostasis combines thermal coagulation or mechanical clips with epinephrine injection. Endoscopic stigmata and bleeding etiology determine both endoscopic therapy and adjunctive medication.\n\n**A. IV somatostatin for Mallory-Weiss.** Mallory-Weiss tears usually stop bleeding spontaneously and require supportive antiemetics. Intravenous somatostatin or octreotide treats variceal hemorrhage rather than mucosal tears.\n**B. Cautery or injection for ulcer.** Actively bleeding peptic ulcers require endoscopic hemostasis to reduce rebleeding and mortality (Harrison 22e, pp. 1332–1334).\n**C. No endoscopy for adherent clot.** An ulcer with an adherent clot carries roughly a 22% rebleeding risk.\n**D. Calcium-channel blockers for varices.** Acute variceal bleeding requires band ligation, intravenous vasoactive drugs, and antibiotics.\n\nReference · Hazzard 8e, ch. 85, pp. 1332–1334. Harrison 22e, ch. 51, p. 317, Figure 51-1. Laine et al. Am J Gastroenterol 2021.",
+    "explanation": "**Actively bleeding peptic ulcers require immediate endoscopic hemostasis followed by high-dose proton pump inhibitors.** Effective endoscopic hemostasis combines thermal coagulation or mechanical clips with epinephrine injection. Endoscopic stigmata and bleeding etiology determine both endoscopic therapy and adjunctive medication.\n\n**A. IV somatostatin for Mallory-Weiss.** Mallory-Weiss tears usually stop bleeding spontaneously and require supportive antiemetics. Intravenous somatostatin or octreotide treats variceal hemorrhage rather than mucosal tears.\n**B. Cautery or injection for ulcer.** Actively bleeding peptic ulcers require endoscopic hemostasis to reduce rebleeding and mortality (Harrison 22e, pp. 1332–1334).\n**C. No endoscopy for adherent clot.** An ulcer with an adherent clot carries roughly a 22% rebleeding risk.\n**D. Calcium-channel blockers for varices.** Acute variceal bleeding requires band ligation, intravenous vasoactive drugs, and antibiotics.\n\nTrap: An adherent clot looks like bleeding that has stopped, but it carries roughly a 22% rebleeding risk, so it is not simply left alone.\n\nReference · Hazzard 8e, ch. 85, pp. 1332–1334. Harrison 22e, ch. 51, p. 317, Figure 51-1. Laine et al. Am J Gastroenterol 2021.",
     "optionRationales": [
       [
         {
@@ -288611,6 +288722,9 @@
             0
           ]
         ]
+      },
+      {
+        "text": "\nTrap: An adherent clot looks like bleeding that has stopped, but it carries roughly a 22% rebleeding risk, so it is not simply left alone."
       },
       {
         "text": "\nReference · Hazzard 8e, ch. 85, pp. 1332–1334. Harrison 22e, ch. 51, p. 317, Figure 51-1. Laine et al. Am J Gastroenterol 2021."
@@ -288831,7 +288945,7 @@
     "suppliedArticle": false,
     "explanationIncomplete": false,
     "images": [],
-    "explanation": "**Overwhelming post-splenectomy pneumococcal sepsis carries a mortality rate exceeding 50 percent.** Loss of splenic macrophages and anti-polysaccharide antibodies leaves asplenic patients vulnerable to encapsulated bacteria. Streptococcus pneumoniae is the leading culprit, making unexplained fever an emergency requiring immediate empiric antibiotics.\n\n**A. Risk rises with older age.** Children and adults under 20 years carry the highest risk of overwhelming sepsis.\n**B. Risk rises over time.** Post-splenectomy sepsis risk peaks during the first 3 years after surgery.\n**C. Sepsis mortality exceeds 50%.** Impaired bacterial clearance causes rapid shock and DIC with 50% to 80% mortality (Harrison 22e, p. 482).\n**D. Routine penicillin with vaccination.** Routine adult penicillin prophylaxis promotes resistance without replacing vaccination and standby antibiotics. Prevention relies on pneumococcal vaccination plus immediate emergency antibiotics at fever onset.\n\nReference · Harrison 22e, ch. 70, p. 482; ch. 79, p. 579. Davies et al. Br J Haematol 2011.",
+    "explanation": "**Overwhelming post-splenectomy pneumococcal sepsis carries a mortality rate exceeding 50 percent.** Loss of splenic macrophages and anti-polysaccharide antibodies leaves asplenic patients vulnerable to encapsulated bacteria. Streptococcus pneumoniae is the leading culprit, making unexplained fever an emergency requiring immediate empiric antibiotics.\n\n**A. Risk rises with older age.** Children and adults under 20 years carry the highest risk of overwhelming sepsis.\n**B. Risk rises over time.** Post-splenectomy sepsis risk peaks during the first 3 years after surgery.\n**C. Sepsis mortality exceeds 50%.** Impaired bacterial clearance causes rapid shock and DIC with 50% to 80% mortality (Harrison 22e, p. 482).\n**D. Routine penicillin with vaccination.** Routine adult penicillin prophylaxis promotes resistance without replacing vaccination and standby antibiotics. Prevention relies on pneumococcal vaccination plus immediate emergency antibiotics at fever onset.\n\nTrap: Older age sounds like higher risk, but children and young adults carry the highest risk, and it peaks in the first 3 years after surgery rather than growing with time.\n\nReference · Harrison 22e, ch. 70, p. 482; ch. 79, p. 579. Davies et al. Br J Haematol 2011.",
     "optionRationales": [
       [
         {
@@ -288887,6 +289001,9 @@
         ]
       },
       {
+        "text": "\nTrap: Older age sounds like higher risk, but children and young adults carry the highest risk, and it peaks in the first 3 years after surgery rather than growing with time."
+      },
+      {
         "text": "\nReference · Harrison 22e, ch. 70, p. 482; ch. 79, p. 579. Davies et al. Br J Haematol 2011."
       }
     ]
@@ -288922,7 +289039,7 @@
     "suppliedArticle": false,
     "explanationIncomplete": false,
     "images": [],
-    "explanation": "**High PTH during hypercalcemia indicates PTH-dependent disease, whereas low PTH indicates a PTH-independent cause.** Normal parathyroids suppress PTH when serum calcium rises, so PTH levels separate diagnostic pathways. In chronic renal failure, prolonged secondary hyperparathyroidism becomes autonomous and causes tertiary hyperparathyroidism.\n\n**A. High 1,25-(OH)2D excludes malignancy.** Lymphoma and granulomatous diseases produce 1,25-dihydroxyvitamin D with suppressed PTH.\n**B. High PTH in renal failure.** Chronic parathyroid stimulation in kidney failure can become autonomous despite hypercalcemia.\n**C. Milk-alkali syndrome with high PTH.** Excess calcium and absorbable alkali raise serum calcium independently of parathyroid hormone.\n**D. Thiazide hypercalcemia with high PTH.** Thiazides cause PTH-independent hypercalcemia with suppressed PTH levels. High PTH on a thiazide instead points to unmasked primary hyperparathyroidism.",
+    "explanation": "**High PTH during hypercalcemia indicates PTH-dependent disease, whereas low PTH indicates a PTH-independent cause.** Normal parathyroids suppress PTH when serum calcium rises, so PTH levels separate diagnostic pathways. In chronic renal failure, prolonged secondary hyperparathyroidism becomes autonomous and causes tertiary hyperparathyroidism.\n\n**A. High 1,25-(OH)2D excludes malignancy.** Lymphoma and granulomatous diseases produce 1,25-dihydroxyvitamin D with suppressed PTH.\n**B. High PTH in renal failure.** Chronic parathyroid stimulation in kidney failure can become autonomous despite hypercalcemia.\n**C. Milk-alkali syndrome with high PTH.** Excess calcium and absorbable alkali raise serum calcium independently of parathyroid hormone.\n**D. Thiazide hypercalcemia with high PTH.** Thiazides cause PTH-independent hypercalcemia with suppressed PTH levels. High PTH on a thiazide instead points to unmasked primary hyperparathyroidism.\n\nTrap: Thiazides are a known cause of hypercalcemia, so a high PTH alongside them seems to fit, but thiazide hypercalcemia suppresses PTH; a high PTH on a thiazide unmasks primary hyperparathyroidism.",
     "optionRationales": [
       [
         {
@@ -288976,6 +289093,9 @@
             0
           ]
         ]
+      },
+      {
+        "text": "\nTrap: Thiazides are a known cause of hypercalcemia, so a high PTH alongside them seems to fit, but thiazide hypercalcemia suppresses PTH; a high PTH on a thiazide unmasks primary hyperparathyroidism."
       }
     ]
   },
@@ -289009,7 +289129,7 @@
     "suppliedArticle": false,
     "explanationIncomplete": false,
     "images": [],
-    "explanation": "**A right ventricular S3 varies with respiration, intensifying during inspiration as venous return increases.** The third heart sound is a low-pitched early diastolic sound heard during rapid passive ventricular filling. S3 reflects abrupt blood deceleration entering either a compliant young ventricle or a failing volume-overloaded ventricle.\n\n**A. Rapid systolic emptying.** An S3 occurs after S2 during early rapid passive diastolic filling. Ventricular ejection during systole does not generate a third heart sound.\n**B. Normal in some older adults.** A physiologic S3 occurs normally in children and healthy young adults. In older adults, an audible S3 gallop is pathologic and indicates heart failure.\n**C. Right S3 varies with respiration.** A right-sided S3 intensifies during inspiration as systemic venous return increases (Harrison 22e, p. 1173). By contrast, a left-sided S3 is loudest at the apex during end-expiration.\n**D. No prognostic value.** A left-sided S3 in heart failure independently predicts higher hospitalization and mortality.\n\nReference · Hazzard 8e, ch. 76, p. 1173. Harrison 22e, ch. 246, pp. 1859, 1865.",
+    "explanation": "**A right ventricular S3 varies with respiration, intensifying during inspiration as venous return increases.** The third heart sound is a low-pitched early diastolic sound heard during rapid passive ventricular filling. S3 reflects abrupt blood deceleration entering either a compliant young ventricle or a failing volume-overloaded ventricle.\n\n**A. Rapid systolic emptying.** An S3 occurs after S2 during early rapid passive diastolic filling. Ventricular ejection during systole does not generate a third heart sound.\n**B. Normal in some older adults.** A physiologic S3 occurs normally in children and healthy young adults. In older adults, an audible S3 gallop is pathologic and indicates heart failure.\n**C. Right S3 varies with respiration.** A right-sided S3 intensifies during inspiration as systemic venous return increases (Harrison 22e, p. 1173). By contrast, a left-sided S3 is loudest at the apex during end-expiration.\n**D. No prognostic value.** A left-sided S3 in heart failure independently predicts higher hospitalization and mortality.\n\nTrap: A physiologic S3 exists, which makes the normal-finding option tempting, but it belongs to children and young adults; in older adults an S3 is pathologic and signals heart failure.\n\nReference · Hazzard 8e, ch. 76, p. 1173. Harrison 22e, ch. 246, pp. 1859, 1865.",
     "optionRationales": [
       [
         {
@@ -289063,6 +289183,9 @@
             0
           ]
         ]
+      },
+      {
+        "text": "\nTrap: A physiologic S3 exists, which makes the normal-finding option tempting, but it belongs to children and young adults; in older adults an S3 is pathologic and signals heart failure."
       },
       {
         "text": "\nReference · Hazzard 8e, ch. 76, p. 1173. Harrison 22e, ch. 246, pp. 1859, 1865."
@@ -289196,7 +289319,7 @@
     "images": [
       "data/mcq/images/geri_2023jun_basic_q139.webp"
     ],
-    "explanation": "**Local radiotherapy initially relieves superior vena cava obstruction from non-small-cell lung cancer.** Facial swelling with dilated neck and chest veins signals superior vena cava obstruction. Clinicians must immediately assess airway patency and neurologic status before starting tumor-directed therapy.\n\n**A. Prednisone therapy.** Glucocorticoids help steroid-sensitive malignancies such as lymphoma presenting with mediastinal compression. Prednisone is not the primary tumor-directed therapy for non-small-cell lung cancer.\n**B. Systemic chemotherapy.** Chemotherapy serves as initial debulking mainly for chemosensitive small-cell lung cancer or lymphoma.\n**C. Local radiotherapy.** Local radiotherapy shrinks obstructing non-small-cell lung tumors to relieve venous compression (Harrison 22e, p. 1424). Endovascular stenting offers faster relief when severe acute symptoms require immediate decompression.\n**D. Surgical intervention.** Open surgical bypass or tumor resection is rarely indicated initially in malignant SVC obstruction.\n\nReference · Hazzard 8e, p. 1424. Harrison 22e, pp. 585–586, Figure 80-1. Harrison 21e, pp. 565–566.",
+    "explanation": "**Local radiotherapy initially relieves superior vena cava obstruction from non-small-cell lung cancer.** Facial swelling with dilated neck and chest veins signals superior vena cava obstruction. Clinicians must immediately assess airway patency and neurologic status before starting tumor-directed therapy.\n\n**A. Prednisone therapy.** Glucocorticoids help steroid-sensitive malignancies such as lymphoma presenting with mediastinal compression. Prednisone is not the primary tumor-directed therapy for non-small-cell lung cancer.\n**B. Systemic chemotherapy.** Chemotherapy serves as initial debulking mainly for chemosensitive small-cell lung cancer or lymphoma.\n**C. Local radiotherapy.** Local radiotherapy shrinks obstructing non-small-cell lung tumors to relieve venous compression (Harrison 22e, p. 1424). Endovascular stenting offers faster relief when severe acute symptoms require immediate decompression.\n**D. Surgical intervention.** Open surgical bypass or tumor resection is rarely indicated initially in malignant SVC obstruction.\n\nTrap: Steroids are the reflex for mediastinal compression, but they help steroid-sensitive tumors such as lymphoma; non-small-cell lung cancer needs local radiotherapy.\n\nReference · Hazzard 8e, p. 1424. Harrison 22e, pp. 585–586, Figure 80-1. Harrison 21e, pp. 565–566.",
     "optionRationales": [
       [
         {
@@ -289252,6 +289375,9 @@
         ]
       },
       {
+        "text": "\nTrap: Steroids are the reflex for mediastinal compression, but they help steroid-sensitive tumors such as lymphoma; non-small-cell lung cancer needs local radiotherapy."
+      },
+      {
         "text": "\nReference · Hazzard 8e, p. 1424. Harrison 22e, pp. 585–586, Figure 80-1. Harrison 21e, pp. 565–566."
       }
     ]
@@ -289287,7 +289413,7 @@
     "suppliedArticle": false,
     "explanationIncomplete": false,
     "images": [],
-    "explanation": "**Absence of rheumatoid nodules characterizes late-onset rheumatoid arthritis (LORA) at initial presentation.** Presenting after age 60, LORA affects sexes equally and starts acutely as oligoarthritis in 2 to 6 large proximal joints. Constitutional symptoms, sicca complaints, and high ESR often mimic polymyalgia rheumatica.\n\n**A. Absent rheumatoid nodules.** Subcutaneous nodules appear in seropositive RA overall but are characteristically absent in LORA.\n**B. Slow onset over years.** LORA typically begins acutely, often accompanied by fever or weight loss. Insidious progression over years instead characterizes osteoarthritis or primary Sjögren syndrome.\n**C. Mainly small hand joints.** LORA characteristically affects large proximal joints, especially the shoulders, at disease onset.\n**D. Up to 3 joints.** LORA presents as oligoarthritis affecting 2 to 6 joints, not just 3. Involvement of 2 to 5 large joints can alternatively reflect metastatic arthritis.",
+    "explanation": "**Absence of rheumatoid nodules characterizes late-onset rheumatoid arthritis (LORA) at initial presentation.** Presenting after age 60, LORA affects sexes equally and starts acutely as oligoarthritis in 2 to 6 large proximal joints. Constitutional symptoms, sicca complaints, and high ESR often mimic polymyalgia rheumatica.\n\n**A. Absent rheumatoid nodules.** Subcutaneous nodules appear in seropositive RA overall but are characteristically absent in LORA.\n**B. Slow onset over years.** LORA typically begins acutely, often accompanied by fever or weight loss. Insidious progression over years instead characterizes osteoarthritis or primary Sjögren syndrome.\n**C. Mainly small hand joints.** LORA characteristically affects large proximal joints, especially the shoulders, at disease onset.\n**D. Up to 3 joints.** LORA presents as oligoarthritis affecting 2 to 6 joints, not just 3. Involvement of 2 to 5 large joints can alternatively reflect metastatic arthritis.\n\nTrap: Small hand joints are classic rheumatoid arthritis, but late-onset disease characteristically starts acutely in large proximal joints, especially the shoulders.",
     "optionRationales": [
       [
         {
@@ -289341,6 +289467,9 @@
             0
           ]
         ]
+      },
+      {
+        "text": "\nTrap: Small hand joints are classic rheumatoid arthritis, but late-onset disease characteristically starts acutely in large proximal joints, especially the shoulders."
       }
     ]
   },
@@ -289376,7 +289505,7 @@
     "suppliedArticle": false,
     "explanationIncomplete": false,
     "images": [],
-    "explanation": "**Back pain worsening at night is a red flag requiring prompt evaluation.** Nocturnal or rest-unrelieved pain raises suspicion for spinal malignancy, vertebral osteomyelitis, or discitis. Mechanical low back pain typically improves with rest and resolves within 4 weeks.\n\n**A. Pain worsening with movement.** Movement-provoked pain typifies benign mechanical disorders such as strain or facet osteoarthritis.\n**B. Age below 70 years.** The geriatric red flag for back pain is age above 70 years. Younger age becomes a red flag only at 18 years or below.\n**C. Pain worsening at night.** Nocturnal or rest-unrelieved pain strongly suggests spinal malignancy or vertebral infection.\n**D. Pain over two weeks.** Acute mechanical low back pain commonly persists for up to 4 weeks.",
+    "explanation": "**Back pain worsening at night is a red flag requiring prompt evaluation.** Nocturnal or rest-unrelieved pain raises suspicion for spinal malignancy, vertebral osteomyelitis, or discitis. Mechanical low back pain typically improves with rest and resolves within 4 weeks.\n\n**A. Pain worsening with movement.** Movement-provoked pain typifies benign mechanical disorders such as strain or facet osteoarthritis.\n**B. Age below 70 years.** The geriatric red flag for back pain is age above 70 years. Younger age becomes a red flag only at 18 years or below.\n**C. Pain worsening at night.** Nocturnal or rest-unrelieved pain strongly suggests spinal malignancy or vertebral infection.\n**D. Pain over two weeks.** Acute mechanical low back pain commonly persists for up to 4 weeks.\n\nTrap: Pain lasting over two weeks sounds worrying, but acute mechanical back pain commonly persists up to 4 weeks; pain that worsens at night or at rest is the red flag.",
     "optionRationales": [
       [
         {
@@ -289430,6 +289559,9 @@
             0
           ]
         ]
+      },
+      {
+        "text": "\nTrap: Pain lasting over two weeks sounds worrying, but acute mechanical back pain commonly persists up to 4 weeks; pain that worsens at night or at rest is the red flag."
       }
     ]
   },
@@ -289463,7 +289595,7 @@
     "suppliedArticle": false,
     "explanationIncomplete": false,
     "images": [],
-    "explanation": "**Head and neck irradiation can cause cataracts and radiation retinopathy leading to blindness.** Radiation toxicities reflect cellular turnover rates and progressive microvascular injury within the treated field. Rapidly dividing tissues suffer acute damage, whereas late vascular fibrosis drives delayed organ dysfunction.\n\n**A. Heart, bone, and nerve sensitivity.** Rapidly dividing testis, ovary, and bone marrow are the most radiosensitive tissues. Mature heart, bone, skeletal muscle, and nerves have low turnover and resist acute radiation injury.\n**B. Head irradiation and blindness.** Ocular exposure during head-and-neck radiotherapy can produce microvascular retinal injury and cataracts (Harrison 22e, p. 554).\n**C. Acute radiation cystitis.** Classic hemorrhagic or fibrotic radiation cystitis emerges months to years after pelvic irradiation.\n**D. Solid tumors in 20%.** Secondary radiation-induced malignancies arise at roughly 1% yearly starting in the second decade.\n\nReference · Harrison 22e, ch. 78, p. 554. Cancer Institute NSW eviQ, Radiation-induced cystitis (ID 1764).",
+    "explanation": "**Head and neck irradiation can cause cataracts and radiation retinopathy leading to blindness.** Radiation toxicities reflect cellular turnover rates and progressive microvascular injury within the treated field. Rapidly dividing tissues suffer acute damage, whereas late vascular fibrosis drives delayed organ dysfunction.\n\n**A. Heart, bone, and nerve sensitivity.** Rapidly dividing testis, ovary, and bone marrow are the most radiosensitive tissues. Mature heart, bone, skeletal muscle, and nerves have low turnover and resist acute radiation injury.\n**B. Head irradiation and blindness.** Ocular exposure during head-and-neck radiotherapy can produce microvascular retinal injury and cataracts (Harrison 22e, p. 554).\n**C. Acute radiation cystitis.** Classic hemorrhagic or fibrotic radiation cystitis emerges months to years after pelvic irradiation.\n**D. Solid tumors in 20%.** Secondary radiation-induced malignancies arise at roughly 1% yearly starting in the second decade.\n\nTrap: Heart, bone and nerves sound like vital radiosensitive organs, but they have low turnover and resist acute injury; testis, ovary and marrow are the most radiosensitive.\n\nReference · Harrison 22e, ch. 78, p. 554. Cancer Institute NSW eviQ, Radiation-induced cystitis (ID 1764).",
     "optionRationales": [
       [
         {
@@ -289519,6 +289651,9 @@
         ]
       },
       {
+        "text": "\nTrap: Heart, bone and nerves sound like vital radiosensitive organs, but they have low turnover and resist acute injury; testis, ovary and marrow are the most radiosensitive."
+      },
+      {
         "text": "\nReference · Harrison 22e, ch. 78, p. 554. Cancer Institute NSW eviQ, Radiation-induced cystitis (ID 1764)."
       }
     ]
@@ -289555,7 +289690,7 @@
     "images": [
       "data/mcq/images/geri_2023jun_basic_q143.webp"
     ],
-    "explanation": "**Asymptomatic uncontrolled hypertension causes silent left ventricular hypertrophy with lateral repolarization strain.** Chronic pressure overload produces tall left precordial R waves, deep right S waves, and high aVL voltage. Downsloping ST depression and asymmetric T-wave inversions in lateral leads reflect secondary repolarization strain.\n\n**A. Dyspnea and pleuritic pain.** Pleuritic pain and dyspnea suggest acute pulmonary embolism rather than left ventricular hypertrophy.\n**B. Palpitations after syncope.** Palpitations with syncope suggest tachyarrhythmia, conduction block, or channelopathy. Regular sinus rhythm without arrhythmia or QT prolongation excludes those causes.\n**C. Asymptomatic uncontrolled hypertension.** Longstanding elevated arterial pressure drives concentric left ventricular hypertrophy and strain (Harrison 22e, p. 1223). Target-organ cardiac damage often remains clinically silent while signaling high cardiovascular risk.\n**D. Seizure and hand paresthesias.** Seizures and hand paresthesias typify hypocalcemia rather than hypertensive hypertrophy. Hypocalcemia prolongs the QT interval through ST-segment lengthening without high QRS voltage.\n\nReference · Hazzard 8e, ch. 79, p. 1223. Harrison 22e, ch. 247, pp. 1870–1871, 1874–1875, Figures 247-9 and 247-16.",
+    "explanation": "**Asymptomatic uncontrolled hypertension causes silent left ventricular hypertrophy with lateral repolarization strain.** Chronic pressure overload produces tall left precordial R waves, deep right S waves, and high aVL voltage. Downsloping ST depression and asymmetric T-wave inversions in lateral leads reflect secondary repolarization strain.\n\n**A. Dyspnea and pleuritic pain.** Pleuritic pain and dyspnea suggest acute pulmonary embolism rather than left ventricular hypertrophy.\n**B. Palpitations after syncope.** Palpitations with syncope suggest tachyarrhythmia, conduction block, or channelopathy. Regular sinus rhythm without arrhythmia or QT prolongation excludes those causes.\n**C. Asymptomatic uncontrolled hypertension.** Longstanding elevated arterial pressure drives concentric left ventricular hypertrophy and strain (Harrison 22e, p. 1223). Target-organ cardiac damage often remains clinically silent while signaling high cardiovascular risk.\n**D. Seizure and hand paresthesias.** Seizures and hand paresthesias typify hypocalcemia rather than hypertensive hypertrophy. Hypocalcemia prolongs the QT interval through ST-segment lengthening without high QRS voltage.\n\nTrap: A striking ECG suggests a symptomatic patient, but left ventricular hypertrophy with strain from uncontrolled hypertension is often clinically silent.\n\nReference · Hazzard 8e, ch. 79, p. 1223. Harrison 22e, ch. 247, pp. 1870–1871, 1874–1875, Figures 247-9 and 247-16.",
     "optionRationales": [
       [
         {
@@ -289611,6 +289746,9 @@
         ]
       },
       {
+        "text": "\nTrap: A striking ECG suggests a symptomatic patient, but left ventricular hypertrophy with strain from uncontrolled hypertension is often clinically silent."
+      },
+      {
         "text": "\nReference · Hazzard 8e, ch. 79, p. 1223. Harrison 22e, ch. 247, pp. 1870–1871, 1874–1875, Figures 247-9 and 247-16."
       }
     ]
@@ -289645,7 +289783,7 @@
     "suppliedArticle": false,
     "explanationIncomplete": false,
     "images": [],
-    "explanation": "**Sudden chest pain radiating to the back with a pulse deficit typifies acute aortic syndrome.** Intimal disruption extends along the aorta, compromising branch perfusion and requiring urgent CT angiography. Matching pain onset, duration, radiation, and pulse findings separates aortic emergencies from ischemic and esophageal pain.\n\n**A. Gradual pain as pulmonary embolism.** Pulmonary embolism causes sudden pleuritic chest pain, dyspnea, tachypnea, and tachycardia. Gradual unilateral pain with hypertension does not match acute pulmonary embolism.\n**B. Two-minute pain as reflux.** Gastroesophageal reflux causes postprandial burning discomfort lasting 10 to 60 minutes.\n**C. Thirty-minute pain as stable angina.** Stable angina is provoked by exertion or cold and resolves within 10 minutes.\n**D. Back-radiating pain with pulse deficit.** Abrupt chest pain radiating interscapularly with reduced peripheral pulses indicates acute aortic dissection (Harrison 22e, p. 103).\n\nReference · Harrison 22e, ch. 15, p. 103, Table 15-1. Isselbacher et al. Circulation 2022.",
+    "explanation": "**Sudden chest pain radiating to the back with a pulse deficit typifies acute aortic syndrome.** Intimal disruption extends along the aorta, compromising branch perfusion and requiring urgent CT angiography. Matching pain onset, duration, radiation, and pulse findings separates aortic emergencies from ischemic and esophageal pain.\n\n**A. Gradual pain as pulmonary embolism.** Pulmonary embolism causes sudden pleuritic chest pain, dyspnea, tachypnea, and tachycardia. Gradual unilateral pain with hypertension does not match acute pulmonary embolism.\n**B. Two-minute pain as reflux.** Gastroesophageal reflux causes postprandial burning discomfort lasting 10 to 60 minutes.\n**C. Thirty-minute pain as stable angina.** Stable angina is provoked by exertion or cold and resolves within 10 minutes.\n**D. Back-radiating pain with pulse deficit.** Abrupt chest pain radiating interscapularly with reduced peripheral pulses indicates acute aortic dissection (Harrison 22e, p. 103).\n\nTrap: Exertion or cold fits stable angina, but stable angina resolves within 10 minutes; a 30-minute episode does not match it.\n\nReference · Harrison 22e, ch. 15, p. 103, Table 15-1. Isselbacher et al. Circulation 2022.",
     "optionRationales": [
       [
         {
@@ -289701,6 +289839,9 @@
         ]
       },
       {
+        "text": "\nTrap: Exertion or cold fits stable angina, but stable angina resolves within 10 minutes; a 30-minute episode does not match it."
+      },
+      {
         "text": "\nReference · Harrison 22e, ch. 15, p. 103, Table 15-1. Isselbacher et al. Circulation 2022."
       }
     ]
@@ -289735,7 +289876,7 @@
     "suppliedArticle": false,
     "explanationIncomplete": false,
     "images": [],
-    "explanation": "**Furosemide causes metabolic alkalosis via volume contraction, chloride loss, and secondary hyperaldosteronism.** A pH of 7.52 with bicarbonate 32.7 mmol/L and base excess +9.1 mmol/L confirms primary metabolic alkalosis. Because expected compensation would raise PaCO2 near 47 mmHg, a PaCO2 of 40 mmHg indicates concurrent respiratory alkalosis.\n\n**A. Renal failure.** Renal failure impairs acid excretion and ammonia synthesis, causing metabolic acidosis. Kidney dysfunction lowers bicarbonate rather than producing alkalemia with elevated bicarbonate.\n**B. Respiratory failure.** Respiratory failure produces hypoxemia or hypercapnia with respiratory acidosis. Adequate oxygen saturation of 96% and PaCO2 of 40 mmHg exclude respiratory failure.\n**C. Salicylate poisoning.** Salicylate toxicity causes primary respiratory alkalosis plus high-anion-gap metabolic acidosis. Salicylate poisoning lowers serum bicarbonate rather than raising bicarbonate to 32.7 mmol/L.\n**D. Furosemide treatment.** Loop diuretics drive contraction alkalosis alongside renal chloride and potassium wasting.",
+    "explanation": "**Furosemide causes metabolic alkalosis via volume contraction, chloride loss, and secondary hyperaldosteronism.** A pH of 7.52 with bicarbonate 32.7 mmol/L and base excess +9.1 mmol/L confirms primary metabolic alkalosis. Because expected compensation would raise PaCO2 near 47 mmHg, a PaCO2 of 40 mmHg indicates concurrent respiratory alkalosis.\n\n**A. Renal failure.** Renal failure impairs acid excretion and ammonia synthesis, causing metabolic acidosis. Kidney dysfunction lowers bicarbonate rather than producing alkalemia with elevated bicarbonate.\n**B. Respiratory failure.** Respiratory failure produces hypoxemia or hypercapnia with respiratory acidosis. Adequate oxygen saturation of 96% and PaCO2 of 40 mmHg exclude respiratory failure.\n**C. Salicylate poisoning.** Salicylate toxicity causes primary respiratory alkalosis plus high-anion-gap metabolic acidosis. Salicylate poisoning lowers serum bicarbonate rather than raising bicarbonate to 32.7 mmol/L.\n**D. Furosemide treatment.** Loop diuretics drive contraction alkalosis alongside renal chloride and potassium wasting.\n\nTrap: Salicylates are linked with alkalosis, but theirs is a respiratory alkalosis with a high-gap metabolic acidosis that lowers bicarbonate; a bicarbonate of 32.7 mmol/L points to metabolic alkalosis from furosemide.",
     "labTable": {
       "header": [
         "מדד ויחידות",
@@ -289829,6 +289970,9 @@
             0
           ]
         ]
+      },
+      {
+        "text": "\nTrap: Salicylates are linked with alkalosis, but theirs is a respiratory alkalosis with a high-gap metabolic acidosis that lowers bicarbonate; a bicarbonate of 32.7 mmol/L points to metabolic alkalosis from furosemide."
       }
     ]
   },
@@ -289862,7 +290006,7 @@
     "suppliedArticle": false,
     "explanationIncomplete": false,
     "images": [],
-    "explanation": "**Post-infarction papillary muscle rupture causes acute pulmonary edema, hypotension, and cardiogenic shock.** A new short early systolic murmur on day 3 after myocardial infarction signals acute severe mitral regurgitation. Abrupt regurgitation into a noncompliant left atrium spikes pulmonary venous pressure and cuts off the murmur before S2.\n\n**A. Marked blood pressure elevation.** Massive backward flow into the left atrium abruptly lowers forward stroke volume.\n**B. Pulmonary edema.** Sudden volume overload into a stiff left atrium sharply raises pulmonary venous pressure (Harrison 22e, p. 1158).\n**C. Irregular pulse.** Atrial fibrillation classically accompanies chronic mitral regurgitation with longstanding left atrial dilation.\n**D. Fourth heart sound.** An S4 reflects atrial contraction into a stiff ventricle from chronic hypertension. Acute severe mitral regurgitation instead produces pulmonary edema or an S3 gallop.\n\nReference · Hazzard 8e, ch. 75, p. 1158. Harrison 22e, ch. 44, p. 284, Table 44-1.",
+    "explanation": "**Post-infarction papillary muscle rupture causes acute pulmonary edema, hypotension, and cardiogenic shock.** A new short early systolic murmur on day 3 after myocardial infarction signals acute severe mitral regurgitation. Abrupt regurgitation into a noncompliant left atrium spikes pulmonary venous pressure and cuts off the murmur before S2.\n\n**A. Marked blood pressure elevation.** Massive backward flow into the left atrium abruptly lowers forward stroke volume.\n**B. Pulmonary edema.** Sudden volume overload into a stiff left atrium sharply raises pulmonary venous pressure (Harrison 22e, p. 1158).\n**C. Irregular pulse.** Atrial fibrillation classically accompanies chronic mitral regurgitation with longstanding left atrial dilation.\n**D. Fourth heart sound.** An S4 reflects atrial contraction into a stiff ventricle from chronic hypertension. Acute severe mitral regurgitation instead produces pulmonary edema or an S3 gallop.\n\nTrap: An extra heart sound feels expected after infarction, but an S4 reflects atrial contraction into a ventricle stiffened by chronic hypertension; acute severe mitral regurgitation brings pulmonary edema or an S3.\n\nReference · Hazzard 8e, ch. 75, p. 1158. Harrison 22e, ch. 44, p. 284, Table 44-1.",
     "optionRationales": [
       [
         {
@@ -289918,6 +290062,9 @@
         ]
       },
       {
+        "text": "\nTrap: An extra heart sound feels expected after infarction, but an S4 reflects atrial contraction into a ventricle stiffened by chronic hypertension; acute severe mitral regurgitation brings pulmonary edema or an S3."
+      },
+      {
         "text": "\nReference · Hazzard 8e, ch. 75, p. 1158. Harrison 22e, ch. 44, p. 284, Table 44-1."
       }
     ]
@@ -289952,7 +290099,7 @@
     "suppliedArticle": false,
     "explanationIncomplete": false,
     "images": [],
-    "explanation": "**Reduced water intake and dehydration explain hypernatremia when urine osmolality is maximally concentrated.** Despite serum sodium of 155 mmol/L and lithium therapy, urine osmolality is 700 mOsm/kg with specific gravity 1.030. Urine osmolality above 600 mOsm/kg proves intact vasopressin release and preserved renal water conservation.\n\n**A. Central diabetes insipidus.** Central diabetes insipidus causes large volumes of dilute urine around 300 mOsm/kg or lower.\n**B. Hyperglycemia osmotic diuresis.** Hyperglycemia drives osmotic diuresis with polyuric water loss rather than maximal urine concentration.\n**C. Reduced intake and dehydration.** Dementia, frailty, living alone, and acute infection limit water intake in older adults.\n**D. Lithium-induced nephrogenic DI.** Clinically significant nephrogenic diabetes insipidus causes hypotonic polyuria from vasopressin resistance. Lithium-induced nephrogenic DI cannot produce concentrated urine at 1.030 specific gravity.",
+    "explanation": "**Reduced water intake and dehydration explain hypernatremia when urine osmolality is maximally concentrated.** Despite serum sodium of 155 mmol/L and lithium therapy, urine osmolality is 700 mOsm/kg with specific gravity 1.030. Urine osmolality above 600 mOsm/kg proves intact vasopressin release and preserved renal water conservation.\n\n**A. Central diabetes insipidus.** Central diabetes insipidus causes large volumes of dilute urine around 300 mOsm/kg or lower.\n**B. Hyperglycemia osmotic diuresis.** Hyperglycemia drives osmotic diuresis with polyuric water loss rather than maximal urine concentration.\n**C. Reduced intake and dehydration.** Dementia, frailty, living alone, and acute infection limit water intake in older adults.\n**D. Lithium-induced nephrogenic DI.** Clinically significant nephrogenic diabetes insipidus causes hypotonic polyuria from vasopressin resistance. Lithium-induced nephrogenic DI cannot produce concentrated urine at 1.030 specific gravity.\n\nTrap: Lithium in the history points to nephrogenic diabetes insipidus, but that produces dilute urine; a urine osmolality of 700 mOsm/kg proves intact water conservation, so the cause is poor intake.",
     "labTable": {
       "header": [
         "מדד ויחידות",
@@ -290056,6 +290203,9 @@
             0
           ]
         ]
+      },
+      {
+        "text": "\nTrap: Lithium in the history points to nephrogenic diabetes insipidus, but that produces dilute urine; a urine osmolality of 700 mOsm/kg proves intact water conservation, so the cause is poor intake."
       }
     ]
   },
