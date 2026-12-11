@@ -1,11 +1,14 @@
 function browserSelectsReaderText(){return document.documentElement.classList.contains('browser-text-selection');}
+// Fold headers are controls (a tap opens the fold), except a memory hook's header line (title and mnemonic): a hold
+// highlights it like any other Revision line; a plain tap still opens the fold.
+const FOLD_HEADER='summary:not(.memory-hook > summary)';
 /* Finger strokes use Android's touch stream. A swipe before the hold belongs
    to the browser. Once the hold wins, preview and save share the same Range. */
 function isReaderControl(target){
-  return !HazzardChapterContent.isProseNode(target)||!!target?.closest?.('input,textarea,select,option,button,a[href]:not(.study-abbr),label,summary,[contenteditable]:not([contenteditable="false"]),[role="button"]:not([data-mark-key],.study-abbr),[role="link"],dialog,[role="dialog"],#panel');
+  return !HazzardChapterContent.isProseNode(target)||!!target?.closest?.('input,textarea,select,option,button,a[href]:not(.study-abbr),label,'+FOLD_HEADER+',[contenteditable]:not([contenteditable="false"]),[role="button"]:not([data-mark-key],.study-abbr),[role="link"],dialog,[role="dialog"],#panel');
 }
 function isStandaloneControl(target){
-  return !HazzardChapterContent.isProseNode(target)||!!target?.closest?.('input,textarea,select,option,button,a.pg,a[data-standalone-link],label,summary,[contenteditable]:not([contenteditable="false"]),[role="button"]:not([data-mark-key],.study-abbr),dialog,[role="dialog"],#panel');
+  return !HazzardChapterContent.isProseNode(target)||!!target?.closest?.('input,textarea,select,option,button,a.pg,a[data-standalone-link],label,'+FOLD_HEADER+',[contenteditable]:not([contenteditable="false"]),[role="button"]:not([data-mark-key],.study-abbr),dialog,[role="dialog"],#panel');
 }
 function bindReaderInput({state, main, begin, wordAt, paint, commit, edit, close}) {
   const holdDelay=450;

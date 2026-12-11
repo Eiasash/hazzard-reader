@@ -107,74 +107,62 @@ window.HazzardMistakeCards = (() => {
     return saved;
   }
   async function weakSpots(){
-    return (await HazzardStats.missedTopics()).filter(HazzardStats.isWeak);
+    return (await HazzardStats.weakSpots()).rows;
   }
 
+  // Weak spots: the rows Progress ranks under Weakest first (the shared pool, count and row); each opens the topic's
+  // first-try misses still open, drawn as Redo these (weakSession).
   async function renderList(host){
     host.innerHTML='<p role="status">Loading…</p>';
     try{
-      const [data,topics,{all}]=await Promise.all([load(),HazzardStats.missedTopics(),HazzardStats.files()]);
+      const [data,first]=await Promise.all([load(),HazzardStats.weakSpots()]);
       if(!host.isConnected)return;
-      const directory=HazzardPracticeDirectory,sessions=savedPractice();
-      const weak=topics.filter(HazzardStats.isWeak);
-      const missedQuestions=topic=>{
-        const missed=new Set(topic.missed);
-        return topic.list.filter(q=>missed.has(q.id));
-      };
-      const opened=new Set(),prior=HazzardScreenResume.get('weak-spots')||{};
-      for(const id of prior.opened||[])opened.add(id);
-      const selection=directory.filterState(new URLSearchParams(),prior);
+      const sessions=savedPractice(),opened=new Set((HazzardScreenResume.get('weak-spots')||{}).opened||[]);
       const results=document.createElement('div');
-      const toggle=directory.sourceToggle(all,selection,draw);
       const practice=(topic,key,ids)=>HazzardMCQ.sessionURL(ids)+'&retry=1&weakTopic='+encodeURIComponent(key)+'&weakTopics='+encodeURIComponent(topic.name);
-      function remember(){HazzardScreenResume.set('weak-spots',{...selection,opened:[...opened]});}
-      function draw(){
-        remember();
-        const rows=weak.map(topic=>{
-          const ids=missedQuestions(topic).filter(q=>selection.kind==='all'||q.kind===selection.kind).map(q=>q.id);
-          const key=selection.kind==='all'?topic.id:topic.id+':'+selection.kind;
-          const pending=sessions[key]?.ids.length&&!sessions[key].finished;
-          if(!ids.length&&!pending)return '';
-          const missed=new Set(ids),groups=new Map();
-          for(const card of data.cards){
-            const linked=card.questions.map(q=>normId(q.id)).filter(id=>missed.has(id));
-            if(!linked.length)continue;
-            const title=card.lang+'|'+card.title.normalize('NFKC').trim().replace(/\s+/g,' ').toLocaleLowerCase();
-            if(!groups.has(title))groups.set(title,{card,ids:new Set()});
-            for(const id of linked)groups.get(title).ids.add(id);
-          }
-          const concepts=[...groups.values()].filter(group=>group.ids.size>=2)
-            .sort((a,b)=>a.card.lang.localeCompare(b.card.lang)||b.ids.size-a.ids.size||a.card.title.localeCompare(b.card.title));
-          const id=escape(topic.id),open=opened.has(topic.id),target='weak-concepts-'+id;
-          const name='<bdi dir="auto">'+escape(topic.name)+'</bdi><small>'+topic.missed.length+' missed</small>';
-          const start='<a class="directory-question weak-topic-start" href="'+escape(practice(topic,key,pending?sessions[key].ids:ids))+'">'+name+'</a>';
-          const toggle=concepts.length?'<button type="button" class="weak-topic-toggle" data-weak-topic="'+id+'" aria-expanded="'+open+'" aria-controls="'+target+'" aria-label="Concepts in '+escape(topic.name)+'"></button>':'';
-          return '<li class="weak-topic"><div class="question-list-entry">'+start+toggle+'</div>'+
-            (concepts.length?'<ul class="directory-list weak-concepts" id="'+target+'"'+(open?'':' hidden')+'>'+
-              concepts.map(({card,ids})=>'<li class="question-list-entry"><a class="directory-question" href="?chapter=bank&amp;concept='+encodeURIComponent(card.id)+'"><bdi dir="auto" lang="'+escape(card.lang)+'">'+escape(card.title)+'</bdi><small>'+ids.size+' missed</small></a></li>').join('')+'</ul>':'')+'</li>';
-        }).filter(Boolean);
-        const continuing=Object.entries(sessions).filter(([key,session])=>{
-          const [id,scope='all']=key.split(':');
-          return session.ids.length&&!session.finished&&(!weak.some(topic=>topic.id===id)||scope!==selection.kind);
-        }).map(([key,session])=>{
+      function remember(){HazzardScreenResume.set('weak-spots',{opened:[...opened]});}
+      function concepts(ids){
+        const missed=new Set(ids),groups=new Map();
+        for(const card of data.cards){
+          const linked=card.questions.map(q=>normId(q.id)).filter(id=>missed.has(id));
+          if(!linked.length)continue;
+          const title=card.lang+'|'+card.title.normalize('NFKC').trim().replace(/\s+/g,' ').toLocaleLowerCase();
+          if(!groups.has(title))groups.set(title,{card,ids:new Set()});
+          for(const id of linked)groups.get(title).ids.add(id);
+        }
+        return [...groups.values()].filter(group=>group.ids.size>=2)
+          .sort((a,b)=>a.card.lang.localeCompare(b.card.lang)||b.ids.size-a.ids.size||a.card.title.localeCompare(b.card.title));
+      }
+      function draw({rows,topics,choice}){
+        const scope=topic=>topic.id+':'+choice.kind+':'+choice.track;
+        const items=rows.map(topic=>{
+          const key=scope(topic),pending=sessions[key]?.ids.length&&!sessions[key].finished?sessions[key].ids:null;
+          const ids=pending||topic.missed;
+          const note=topic.missed.length?topic.missed.length+' missed':'no misses left';
+          const href=ids.length?practice(topic,key,ids):HazzardMCQ.setURL(topic.ids,topic.name);
+          const cards=concepts(topic.missed);
+          return '<div class="weak-topic">'+HazzardStats.topicRow(topic,href,note)+
+            (cards.length?'<details class="weak-concepts" data-weak-topic="'+escape(topic.id)+'"'+(opened.has(topic.id)?' open':'')+'><summary>Concept cards · '+cards.length+'</summary><ul class="directory-list">'+
+              cards.map(({card,ids})=>'<li class="question-list-entry"><a class="directory-question" href="?chapter=bank&amp;concept='+encodeURIComponent(card.id)+'"><bdi dir="auto" lang="'+escape(card.lang)+'">'+escape(card.title)+'</bdi><small>'+ids.size+' missed</small></a></li>').join('')+'</ul></details>':'')+'</div>';
+        });
+        const shown=new Set(rows.map(scope));
+        const continuing=Object.entries(sessions).filter(([key,session])=>session.ids.length&&!session.finished&&!shown.has(key)).map(([key,session])=>{
           const topic=topics.find(topic=>topic.id===key.split(':')[0]);
           return topic?'<li class="question-list-entry"><a class="directory-question" href="'+escape(practice(topic,key,session.ids))+'"><bdi>'+escape(topic.name)+'</bdi><small>Resume</small></a></li>':'';
         }).filter(Boolean);
-        results.innerHTML=(rows.length?'<ul class="directory-list weak-topics">'+rows.join('')+'</ul>':
-          '<section class="practice-card weak-empty"><p>'+(weak.length?'No weak topics for this question source.':'No topic has 20 answers and '+HazzardStats.MIN_TOPIC_MISSES+' misses yet.')+'</p><a href="?chapter=bank&amp;browse=1">Browse questions</a></section>')+
+        results.innerHTML=(items.length?items.join(''):
+          '<section class="practice-card weak-empty"><p>No topic has '+HazzardStats.MIN_FIRST_TRY+' answers in these questions yet.</p><a href="?chapter=bank&amp;browse=1">Browse questions</a></section>')+
           (continuing.length?'<h2>Practice in progress</h2><ul class="directory-list">'+continuing.join('')+'</ul>':'');
       }
-      host.replaceChildren(toggle,results);
-      results.onclick=event=>{
-        const button=event.target.closest('[data-weak-topic]');
-        if(!button)return;
-        const list=document.getElementById(button.getAttribute('aria-controls'));
-        list.hidden=!list.hidden;
-        button.setAttribute('aria-expanded',String(!list.hidden));
-        if(list.hidden)opened.delete(button.dataset.weakTopic);else opened.add(button.dataset.weakTopic);
+      host.replaceChildren(HazzardStats.poolControl(first.all,async()=>{
+        const next=await HazzardStats.weakSpots();if(host.isConnected)draw(next);
+      }),results);
+      results.addEventListener('toggle',event=>{
+        const fold=event.target.closest?.('[data-weak-topic]');if(!fold)return;
+        if(fold.open)opened.add(fold.dataset.weakTopic);else opened.delete(fold.dataset.weakTopic);
         remember();
-      };
-      draw();
+      },true);
+      draw(first);
     }catch{if(host.isConnected)host.innerHTML='<p role="alert">Weak spots unavailable.</p>';}
   }
 

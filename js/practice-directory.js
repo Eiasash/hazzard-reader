@@ -85,6 +85,15 @@ window.HazzardPracticeDirectory = (() => {
   function sittingName(sitting){
     return HazzardEvidence.sittingLabel(sitting.replace(/-Basic$/, '-Subspec')).replace(/ · Subspecialty$/, '');
   }
+  // A row's tick, cross, saved mark or empty circle.
+  function statusMark(q,{answer,saved,timed=false}){
+    const status=timed&&answer?.selected!=null?['done','Answered']:answer?.checked?q.accepted.includes(answer.selected)?['done','Correct']:['missed','Missed']:saved?['bookmark','Saved']:['','Unanswered'];
+    const mark=element('span','directory-mark directory-'+(status[0]||'unanswered'));
+    mark.title=status[1];
+    if(status[0])mark.innerHTML=HazzardIcon(status[0]);
+    mark.append(element('span','sr-only',status[1]));
+    return mark;
+  }
   function row(q,{href,open,answer,saved,note,grouped=false,timed=false,current=false}={}){
     const li=element('li','question-list-entry'),control=element(href?'a':'button','directory-question');
     const stem=clean(q.q),script=HazzardMCQ.questionScript({q:stem});
@@ -100,11 +109,7 @@ window.HazzardPracticeDirectory = (() => {
     const label=q.kind==='past'&&grouped&&q.examNumber?'Q'+q.examNumber:
       q.kind==='past'?sittingName(q.t)+(q.examNumber?' · Q'+q.examNumber:''):HazzardMCQ.sourceLabel(q);
     const source=element('span','directory-source',label);source.title=label;meta.append(source);
-    const status=timed&&answer?.selected!=null?['done','Answered']:answer?.checked?q.accepted.includes(answer.selected)?['done','Correct']:['missed','Missed']:saved?['bookmark','Saved']:['','Unanswered'];
-    const mark=element('span','directory-mark directory-'+(status[0]||'unanswered'));
-    mark.title=status[1];
-    if(status[0])mark.innerHTML=HazzardIcon(status[0]);
-    mark.append(element('span','sr-only',status[1]));meta.append(mark);
+    meta.append(statusMark(q,{answer,saved,timed}));
     if(note)meta.append(element('span','directory-source',note));
     control.append(text,meta);
     li.append(control);
@@ -419,20 +424,37 @@ window.HazzardPracticeDirectory = (() => {
       try{if(selection.term.trim())await prepareSearch(rows,selection.term);}
       catch{if(ticket===drawTurn&&!signal.aborted)status.textContent='Question text could not load. Try your search again.';return;}
       if(ticket!==drawTurn||signal.aborted)return;
-      const filtered=selected(rows,selection,members);
-      const open=unansweredOf(filtered,answers),number=n=>n.toLocaleString('en-US');
-      if(filtered.length){
+      shown=selected(rows,selection,members);
+      count();
+      if(shown.length){
+        time.href=writeFilters(new URL('?chapter=mock&n=20',location.href),selection).href;
+        time.hidden=chapter!=='bank'||!shown.some(canTime);
+      }
+      list(results,shown,{current:()=>ticket===drawTurn&&!signal.aborted,prepare:async batch=>{
+        if(batch.some(q=>q.q==null)){addStems(batch,await startStems());await fullStems(batch);}
+      },renderRow:q=>row(q,{href:questionURL(q),answer:HazzardChanged.priorAnswer(q,answers.get(q.id)),saved:saved.questions[q.id]?.saved})});
+    }
+    // The count line, Start questions and the row marks read the answers the set is built from (startSet); the view
+    // calls refresh whenever it re-reads them (an answer saved in another window, a return to the page).
+    let shown=null;
+    function count(){
+      const open=unansweredOf(shown,answers),number=n=>n.toLocaleString('en-US');
+      if(shown.length){
         start.href=setURL(!open.length);
         start.textContent=open.length?'Start questions':'All answered · Redo these';
         start.hidden=false;
-        time.href=writeFilters(new URL('?chapter=mock&n=20',location.href),selection).href;
-        time.hidden=chapter!=='bank'||!filtered.some(canTime);
       }
-      status.textContent=!filtered.length?rows.length?'No questions match these filters.':'No questions available.':
-        number(filtered.length)+(filtered.length===1?' question · ':' questions · ')+(open.length?number(open.length)+' not answered yet':'all answered');
-      list(results,filtered,{current:()=>ticket===drawTurn&&!signal.aborted,prepare:async batch=>{
-        if(batch.some(q=>q.q==null)){addStems(batch,await startStems());await fullStems(batch);}
-      },renderRow:q=>row(q,{href:questionURL(q),answer:HazzardChanged.priorAnswer(q,answers.get(q.id)),saved:saved.questions[q.id]?.saved})});
+      status.textContent=!shown.length?rows.length?'No questions match these filters.':'No questions available.':
+        number(shown.length)+(shown.length===1?' question · ':' questions · ')+(open.length?number(open.length)+' not answered yet':'all answered');
+    }
+    function refresh(){
+      if(!shown||signal.aborted||status.textContent==='Searching…')return;
+      count();
+      const byId=new Map(shown.map(q=>[q.id,q]));
+      for(const link of results.querySelectorAll('.directory-question[data-question-id]')){
+        const q=byId.get(link.dataset.questionId);
+        if(q)link.querySelector('.directory-mark')?.replaceWith(statusMark(q,{answer:HazzardChanged.priorAnswer(q,answers.get(q.id)),saved:saved.questions[q.id]?.saved}));
+      }
     }
     for(const type of ['pointerdown','keydown'])page.addEventListener(type,()=>{interacted=true;},true);
     host.addEventListener('scrollend',remember,{signal,passive:true});
@@ -445,6 +467,7 @@ window.HazzardPracticeDirectory = (() => {
     draw().then(()=>{
       if(Number.isFinite(prior.scroll))requestAnimationFrame(()=>{if(!signal.aborted)host.scrollTop=prior.scroll;});
     });
+    remember.refresh=refresh;
     return remember;
   }
   return {ordered,matches,selected,unansweredOf,startSet,mount,row,list,sourceToggle,restoreFilters,filterState,writeFilters,chapterMembership,topicOptions,renderGroups,addStems,fullStems,prepareSearch,chapterIds};

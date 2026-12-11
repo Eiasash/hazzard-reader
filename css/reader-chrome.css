@@ -297,16 +297,8 @@ body #panel [data-pane=notebook] .nb-quote[aria-expanded=true] .nb-quote-text {w
  #notebookChapterList .nb-text-changed>summary {min-block-size:44px;padding-block:10px;color:var(--muted)}
 
 #weak-spots {scroll-margin-block-start:calc(var(--active-header-height,46px) + 8px)}
- .weak-topic+.weak-topic {border-block-start:1px solid var(--rule)}
- .weak-topic>.question-list-entry {border-block-end:0}
- .weak-topic>.question-list-entry {display:flex;align-items:stretch}
- .weak-topic-start {flex:1 1 auto;min-inline-size:0}
- .weak-topic-toggle {flex:none;display:grid;place-items:center;inline-size:var(--tap-min);min-block-size:var(--tap-min);padding:0;border:0;background:none}
- .weak-topic-toggle::before {content:"";inline-size:.45em;block-size:.45em;border:solid var(--accent);border-width:0 2px 2px 0;rotate:-45deg}
- .weak-topic-toggle:dir(rtl)::before {rotate:135deg}
- .weak-topic-toggle[aria-expanded=true]::before {rotate:45deg}
- .weak-concepts {padding-inline-start:var(--s3)}
- .weak-topic small {white-space:nowrap}
+ .weak-concepts {padding-inline-start:var(--s3);border-block-end:1px solid var(--rule)}
+ .weak-concepts>summary {display:flex;align-items:center;min-block-size:var(--tap-min);color:var(--muted);font:400 var(--type-label)/1.3 var(--ui)}
  .topic-unanswered>span {color:var(--muted)}
 #mcqViewport .mistake-heading {display:flex;align-items:center;justify-content:space-between;gap:8px}
  #mcqViewport .mistake-heading>.table-bookmark {flex:none;min-width:44px;min-height:44px}

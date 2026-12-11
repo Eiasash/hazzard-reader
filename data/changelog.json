@@ -2,6 +2,13 @@
   "schema": 1,
   "releases": [
     {
+      "version": "v644",
+      "date": "2026-12-11",
+      "changes": [
+        "Weak spots ranks topics as Progress does; counts use subspecialty past papers unless you choose otherwise; Exam yield follows the counts; every Revision line takes a highlight and Notebook lists highlights by Book, Summary and Revision; Back from a question opened from a list returns to the list."
+      ]
+    },
+    {
       "version": "v643",
       "date": "2026-12-11",
       "changes": [

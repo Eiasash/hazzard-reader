@@ -173,7 +173,8 @@ async function notebookSections(ch,items){
   }
   for(const item of earlier)add(notebookSource(ch,item),'Earlier saved highlights',notebookEarlierRow(ch,item));
   host.replaceChildren();
-  for(const [source,subgroups] of groups){
+  const viewRank=source=>{const i=['Book','Summary','Revision'].indexOf(source);return i<0?9:i;};
+  for(const [source,subgroups] of [...groups].sort(([a],[b])=>viewRank(a)-viewRank(b))){
     const section=notebookElement('section','nb-view');
     const heading=notebookElement('h2','nb-section-title');
     const update=()=>{heading.textContent=source+' ('+section.querySelectorAll('.nb-item:not(.nb-removed)').length+')';};
@@ -280,9 +281,11 @@ function notebookPreview(text,limit,fromEnd=false){
  function notebookHighlightRow(ch,item,heading=''){
    const li=document.createElement('li');
    li.className='nb-item nb-highlight';li.dataset.notebookMark=item.id;if(markColours.includes(item.colour))li.style.setProperty('--quote-colour','var(--hl-'+item.colour+')');
+   // Opens the view the highlight was made in, at the highlight.
+   const focus=notebookSource(ch,item)==='Revision'?'revision':undefined;
    const go=item.unplaced?notebookElement('button','nb-quote'):notebookQuoteLink(
-     '?chapter='+encodeURIComponent(ch)+'#hl-'+encodeURIComponent(item.id),
-     ()=>{rememberNotebookRow(li,ch,item.id);openChapter(ch,{hash:'hl-'+item.id});});
+     '?chapter='+encodeURIComponent(ch)+(focus?'&focus='+focus:'')+'#hl-'+encodeURIComponent(item.id),
+     ()=>{rememberNotebookRow(li,ch,item.id);openChapter(ch,{hash:'hl-'+item.id,focus});});
   const shown=notebookQuoteText(item,heading),text=notebookElement('span','nb-quote-text');
    setNotebookPreview(text,shown||'…');
     go.append(text);
@@ -344,11 +347,15 @@ function setNotebookBusy(busy){
 }
 const notebookRemovedSavedQuestions=new Set(), notebookRemovedSavedTopics=new Set(), notebookRemovedErrorNotes=new Map();
  panel.addEventListener('close',()=>{notebookRemovedSavedQuestions.clear();notebookRemovedSavedTopics.clear();notebookRemovedErrorNotes.clear();});
+// The one grouping of a chapter's Notebook entries by the view they were made in: Book, Summary, Revision (a highlight
+// records its view; a place, its reading layout; an older highlight without one goes by where its text sits), Tables;
+// questions and their explanation highlights have their own Questions section.
 function notebookSource(ch,item={}){
+  if(item.view==='revision'||item.readingLayout==='quick')return 'Revision';
+  if(item.view==='summary')return 'Summary';
   if(item.displaySource)return item.displaySource;
    if(item.kind==='table')return 'Tables';
   if(ch==='drugs')return 'Medicines';
-  if(item.readingLayout==='quick')return 'Revision';
   if(item.readingLayout==='full'||/^(?:\d+|law)s$/.test(ch)||ch==='articles')return 'Summary';
   if(/^(?:\d+|law)$/.test(ch))return 'Book';
   return 'Saved';
