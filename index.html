@@ -150,7 +150,8 @@ window.HazzardTip = (id, label, text) => '<button type="button" class="tip" popo
     try{if(localStorage.getItem('hazzard-answer-highlights-v1'))window.HazzardLoadScript('js/answer-passage-aliases.js').catch(()=>{});}catch{}
   }
   if(window.HazzardEarlyFetch)return;
-  const urls=['manifest.json','data/mcq/id-aliases.json'];
+  const urls=['manifest.json'];
+  if(!isHome)urls.push('data/mcq/id-aliases.json');
   if(isHome||query.get('tab')==='chapters'||query.get('tab')==='notebook'||query.has('stats')||query.get('review')==='1'||id==='bank'||query.get('view')==='questions')urls.push('data/home-question-summary.json');
   if((id==='bank'&&!query.has('practiceResume')&&!query.has('review')&&!query.has('redo')&&!query.has('q')&&!query.has('concepts')&&!query.has('concept'))||query.get('view')==='questions')urls.push('data/mcq/directory-start.json');
   if(query.get('panel')==='revision'||query.get('panel')==='cram'){
@@ -158,7 +159,6 @@ window.HazzardTip = (id, label, text) => '<button type="button" class="tip" popo
   }
   const readingRoute=/^(?:\d+s?|laws?|articles)$/.test(id||'')&&!query.has('tab')&&query.get('view')!=='questions';
   if(readingRoute||id==='bank'||id==='mock'||query.get('view')==='questions')window.HazzardLoadScript('js/image-dimensions.js').catch(()=>{});
-  if(readingRoute&&/^(?:\d+s|laws|articles)$/.test(id))urls.push('data/abbreviations.json');
   const early=window.HazzardEarlyFetch=new Map(),rawEarlyGet=early.get.bind(early);
   early.get=key=>rawEarlyGet(key)?.then(r=>r.clone());
   function start(url){
@@ -195,13 +195,126 @@ window.HazzardTip = (id, label, text) => '<button type="button" class="tip" popo
 <!-- Portable reading specimen. Inline CSS and script; no runtime dependencies. -->
 <!-- The reading font is fetched with the page: when it arrived after the text, paragraphs re-wrapped and the page jumped. -->
 <link rel="preload" href="fonts/noto-sans-latin-400.woff2" as="font" type="font/woff2" crossorigin>
+<template id="readerModules">
+<script defer src="js/reader-health.js"></script>
+<script data-on-demand src="js/reader-debug.js"></script>
+<script defer src="js/reading-companion.js"></script>
+<script data-on-demand src="js/marked.min.js"></script>
+<script data-on-demand src="js/reader-markdown.js"></script>
+<script data-on-demand src="js/chapter-content.js"></script>
+<script data-on-demand src="js/question-data.js"></script>
+<script data-on-demand src="js/exam-evidence.js"></script>
+<script data-on-demand src="js/reader-sections.js"></script>
+<script data-on-demand src="js/reading-layout.js"></script>
+<script data-on-demand src="js/study-diagrams.js"></script>
+<script data-on-demand src="js/memory-aids.js"></script>
+<script data-on-demand src="js/search-terms.js"></script>
+<script data-on-demand src="js/practice-directory.js"></script>
+<script defer src="js/mcq.js"></script>
+<script data-on-demand src="js/mcq-view.js"></script>
+<script data-on-demand src="js/question-explanation.js"></script>
+<script data-on-demand src="js/answer-highlight-view.js"></script>
+<script data-on-demand src="js/reader-chapter.js"></script>
+<script data-on-demand src="js/reader-notebook.js"></script>
+<script data-on-demand src="js/reader-companion.js"></script>
+<script data-on-demand src="js/reader-backup.js"></script>
+<script data-on-demand src="js/mistake-cards.js"></script>
+<script data-on-demand src="js/stats.js"></script>
+<script defer src="js/mcq-review.js"></script>
+<script defer src="js/study-plan.js"></script>
+<script data-on-demand src="js/cram.js"></script>
+<script defer src="js/exam-attempt-store.js"></script>
+<script data-on-demand src="js/exam-simulation.js"></script>
+<script defer src="js/flashcard-store.js"></script>
+<script data-on-demand src="js/flashcard-reading.js"></script>
+<script data-on-demand src="js/flashcards.js"></script>
+<script data-on-demand src="js/reader-input.js"></script>
+<script data-on-demand src="js/study-page.js"></script>
+<script defer src="js/reader-storage.js"></script>
+<script defer src="js/settings-controls.js"></script>
+<script defer src="js/reader-whats-new.js"></script>
+<script data-on-demand src="js/changed-questions.js"></script>
+</template>
+<script>
+const readerModuleNames=Array.from(document.querySelector('#readerModules').content.querySelectorAll('script[defer]'),script=>script.getAttribute('src').slice(3,-3));
+const readerContentNames=['chapter-content','exam-evidence','reader-sections','reader-input'];
+const readerBookNames=['reader-chapter','marked.min','reader-markdown','study-page','reading-layout'];
+const readerQuestionNames=['question-data','question-explanation','answer-highlight-view','search-terms','question-search','practice-directory','mistake-cards'];
+const readerParams=new URLSearchParams(location.search);
+if(!location.search&&!location.hash){
+  try{
+    const last=JSON.parse(localStorage.getItem('hazzard-last-screen-v1')||'null');
+    if(last?.url)for(const [key,value] of new URL(last.url,location.href).searchParams)readerParams.set(key,value);
+    else{
+      const place=JSON.parse(localStorage.getItem('hazzard-place-v1')||'null');
+      if(place?.last?.chapter)readerParams.set('chapter',place.last.chapter);
+    }
+  }catch{}
+}
+const readerChapter=readerParams.get('chapter')||'',readerTab=readerParams.get('tab');
+const readerOpensQuestions=['bank','mock'].includes(readerChapter)||readerParams.get('view')==='questions'||readerParams.has('q');
+const readerOpensBook=/^(?:\d+s?|laws?|articles|H\d+s)$/.test(readerChapter)&&!readerTab;
+const readerOpensNotebook=readerTab==='notebook'||readerParams.get('panel')==='notebook';
+const readerRouteNames=readerOpensQuestions?
+  [...readerContentNames,...readerQuestionNames,...readerBookNames.filter(name=>name!=='reader-chapter'),'flashcard-reading','changed-questions',readerParams.get('simulation')==='1'?'exam-simulation':'mcq-view']:
+  readerOpensBook||readerOpensNotebook?[...readerContentNames,...readerBookNames,'flashcard-reading','changed-questions',
+    ...(readerOpensNotebook?['reader-notebook','search-terms','answer-highlight-view','question-explanation','question-data','changed-questions']:[]),
+    ...(/^(?:\d+s|laws|articles)$/.test(readerChapter)||readerOpensNotebook?['memory-aids','cram']:[])]:
+    readerChapter==='drugs'?['chapter-content','exam-evidence','search-terms','drug-index']:[];
+for(const name of [...readerModuleNames,...readerRouteNames]){
+  const preload=document.createElement('link');
+  preload.rel='preload';preload.as='script';preload.href='js/'+name+'.js';
+  document.head.append(preload);
+}
+</script>
+<script>
+window.HazzardBootFailure=error=>{
+  document.addEventListener('DOMContentLoaded',show,{once:true});
+  if(document.readyState!=='loading')show();
+  function show(){
+    if(document.getElementById('bootFailure'))return;
+    delete document.documentElement.dataset.resolvingRoot;
+    try{window.HazzardHealth?.error('boot',error);}catch{}
+    const box=document.createElement('div');box.id='bootFailure';box.setAttribute('role','alert');
+    box.style.cssText='position:fixed;inset:auto 12px 50% 12px;transform:translateY(50%);z-index:2147483000;max-width:520px;margin:0 auto;padding:16px;border:1px solid #768779;border-radius:12px;background:#fffefa;color:#101419;font:16px/1.45 var(--ui);box-shadow:0 4px 18px rgba(0,0,0,.18)';
+    const message=document.createElement('p');message.style.margin='0 0 12px';
+    message.textContent=navigator.onLine?'Part of the reader could not load. Tap Retry to reload it. Your notebook is safe.':'The reader could not open offline. Reconnect, then tap Retry. Your notebook is safe.';
+    const retry=document.createElement('button');retry.type='button';retry.textContent='Retry';
+    retry.style.cssText='min-height:44px;padding:0 20px;border:0;border-radius:8px;background:#08699c;color:#fff;font:600 16px var(--ui)';
+    retry.onclick=()=>{
+      if(!navigator.onLine){location.reload();return;}
+      const url=new URL(location.href);url.searchParams.set('readerRetry',Date.now());
+      location.replace(url);
+    };
+    box.append(message,retry);document.body.append(box);
+    // Update can still flush any snapshot queue even when the reader failed to boot.
+    window.HazzardPrepareUpdate||=(async()=>{await window.HazzardStorage?.flush();});
+    dispatchEvent(new Event('hazzard-reader-ready'));
+  }
+};
+</script>
+<template id="readerBoot"><script src="js/reader-app.js?release=v637" integrity="sha256-rjH8X3Up30867kuQbidIZ/MCbNHes+2ISVoj6AVHi28="></script></template>
+<script>
+{
+  const spec=document.querySelector('#readerBoot').content.firstElementChild;
+  const script=document.createElement('script'),pageURL=new URL(location.href),scriptURL=new URL(spec.getAttribute('src'),pageURL);
+  if(pageURL.searchParams.has('readerRetry')){
+    scriptURL.searchParams.set('retry',pageURL.searchParams.get('readerRetry'));
+    pageURL.searchParams.delete('readerRetry');
+    history.replaceState(history.state,'',pageURL);
+  }
+  script.src=scriptURL;script.integrity=spec.integrity;script.fetchPriority='high';
+  script.onerror=()=>HazzardBootFailure(Error('Reader script unavailable or release mismatch'));
+  document.head.append(script);
+}
+</script>
 <script defer src="js/study-home.js"></script>
 <link rel="stylesheet" href="css/reader-fonts.css">
-<link rel="stylesheet" href="css/mcq.css" media="print" onload="this.media='all'">
-<link rel="stylesheet" href="css/law-cards.css" media="print" onload="this.media='all'">
-<link rel="stylesheet" href="css/memory-aids.css" media="print" onload="this.media='all'">
-<link rel="stylesheet" href="css/flashcards.css" media="print" onload="this.media='all'">
-<link rel="stylesheet" href="css/drug-index.css" media="print" onload="this.media='all'">
+<link rel="stylesheet" data-screen-href="css/mcq.css">
+<link rel="stylesheet" data-screen-href="css/law-cards.css">
+<link rel="stylesheet" data-screen-href="css/memory-aids.css">
+<link rel="stylesheet" data-screen-href="css/flashcards.css">
+<link rel="stylesheet" data-screen-href="css/drug-index.css">
 
 <link rel="stylesheet" href="css/reader-tools.css">
 <link rel="manifest" href="app.webmanifest">
@@ -612,12 +725,12 @@ body:has(#reader:not([hidden])):not(:has(#panel[open],#statsViewport)) #chapterH
 }
 </style>
 <link rel="stylesheet" href="css/reading-companion.css" media="(min-width: 1200px)">
-<link rel="stylesheet" href="css/reader-sections.css" media="print" onload="this.media='all'">
+<link rel="stylesheet" data-screen-href="css/reader-sections.css">
 <link rel="stylesheet" href="css/reader-accessibility.css">
 <link rel="stylesheet" href="css/site.css">
 <link rel="stylesheet" href="css/reader-overhaul.css">
 <link rel="stylesheet" href="css/practice.css">
-<link rel="stylesheet" href="css/study-plan.css" media="print" onload="this.media='all'">
+<link rel="stylesheet" data-screen-href="css/study-plan.css">
 <link rel="stylesheet" href="css/compact.css">
 <link rel="stylesheet" href="css/reading-layout.css">
 <link rel="stylesheet" href="css/reader-theme.css">
@@ -626,94 +739,40 @@ body:has(#reader:not([hidden])):not(:has(#panel[open],#statsViewport)) #chapterH
 <link rel="stylesheet" href="css/reader-navigation.css">
 <link rel="stylesheet" href="css/reader-chrome.css">
 <link rel="stylesheet" href="css/content-blocks.css">
-<script>(()=>{const q=new URLSearchParams(location.search),c=q.get('chapter')||'',isReading=/^(?:\d+s?|laws?|articles)$/.test(c)&&q.get('view')!=='questions'&&!q.has('home')&&!q.has('tab')&&!q.has('practice')&&!q.has('stats')&&!q.has('panel');if(isReading&&!c.endsWith('s'))document.documentElement.dataset.initialChapter='1';const isMcq=['bank','mock'].includes(c)||q.get('view')==='questions'||q.get('tab')==='practice'||q.has('practice')||q.has('review')||q.has('simulation')||q.has('stats')||q.has('q');for(const [ok,href]of [[isMcq,'css/mcq.css'],[isReading||q.get('panel')==='contents','css/reader-sections.css'],[/^(?:laws?|articles)$/.test(c),'css/law-cards.css'],[/s$/.test(c)||q.get('panel')==='cram','css/memory-aids.css'],[q.get('tab')==='flashcards','css/flashcards.css'],[c==='drugs','css/drug-index.css'],[q.has('practice')||q.get('panel')==='cram'||['bank','mock'].includes(c)||['settings','notebook'].includes(q.get('tab')),'css/study-plan.css']])if(ok){const l=document.querySelector('link[href="'+href+'"]');if(l)l.media='all';}})();</script>
+<script>
+{
+  const styles=new Map();
+  window.HazzardLoadScreenStyles=names=>Promise.all(names.map(name=>{
+    if(!styles.has(name)){
+      const link=document.querySelector('link[data-screen-href="css/'+name+'.css"]');
+      const loaded=new Promise(resolve=>{
+        link.onload=resolve;
+        link.onerror=()=>{styles.delete(name);link.removeAttribute('href');resolve();};
+        link.href=link.dataset.screenHref;
+      });
+      styles.set(name,loaded);
+    }
+    return styles.get(name);
+  }));
+  const reading=readerOpensBook&&!readerOpensQuestions&&!readerParams.has('panel');
+  if(reading&&!readerChapter.endsWith('s'))document.documentElement.dataset.initialChapter='1';
+  const initial=[];
+  if(reading||readerParams.get('panel')==='contents')initial.push('reader-sections');
+  if(/^(?:laws?|articles)$/.test(readerChapter))initial.push('law-cards');
+  if(/s$/.test(readerChapter)||readerParams.get('panel')==='revision')initial.push('memory-aids');
+  if(readerTab==='flashcards')initial.push('flashcards');
+  if(readerChapter==='drugs')initial.push('drug-index');
+  if(readerOpensQuestions||readerParams.has('practice')||readerParams.has('stats')||readerTab==='settings')initial.push('mcq');
+  if(readerOpensNotebook||readerOpensQuestions||readerParams.has('practice')||readerTab==='settings')initial.push('study-plan');
+  HazzardLoadScreenStyles(initial);
+}
+</script>
 <noscript><link rel="stylesheet" href="css/mcq.css"><link rel="stylesheet" href="css/reader-sections.css"><link rel="stylesheet" href="css/law-cards.css"><link rel="stylesheet" href="css/memory-aids.css"><link rel="stylesheet" href="css/flashcards.css"><link rel="stylesheet" href="css/drug-index.css"><link rel="stylesheet" href="css/study-plan.css"></noscript>
 <style>
 #panel #notebookChapterList .nb-highlight-remove{min-width:44px;min-height:44px}
 .settings-exam-date input#examDateInput{min-height:44px}
 #panel #notebookChapterList .nb-error-row{display:grid;grid-template-columns:minmax(0,1fr) auto;align-items:center;gap:8px;padding:0 0 2px 1px}
 </style>
-<template id="readerModules">
-<script defer src="js/reader-health.js"></script>
-<script data-on-demand src="js/reader-debug.js"></script>
-<script defer src="js/reading-companion.js"></script>
-<script data-on-demand src="js/marked.min.js"></script>
-<script data-on-demand src="js/reader-markdown.js"></script>
-<script defer src="js/chapter-content.js"></script>
-<script data-on-demand src="js/question-data.js"></script>
-<script defer src="js/exam-evidence.js"></script>
-<script defer src="js/reader-sections.js"></script>
-<script data-on-demand src="js/reading-layout.js"></script>
-<script data-on-demand src="js/study-diagrams.js"></script>
-<script data-on-demand src="js/memory-aids.js"></script>
-<script defer src="js/search-terms.js"></script>
-<script data-on-demand src="js/practice-directory.js"></script>
-<script defer src="js/mcq.js"></script>
-<script data-on-demand src="js/mcq-view.js"></script>
-<script data-on-demand src="js/mistake-cards.js"></script>
-<script defer src="js/stats.js"></script>
-<script defer src="js/mcq-review.js"></script>
-<script defer src="js/study-plan.js"></script>
-<script data-on-demand src="js/cram.js"></script>
-<script defer src="js/exam-attempt-store.js"></script>
-<script data-on-demand src="js/exam-simulation.js"></script>
-<script defer src="js/flashcard-store.js"></script>
-<script data-on-demand src="js/flashcards.js"></script>
-<script defer src="js/reader-input.js"></script>
-<script data-on-demand src="js/study-page.js"></script>
-<script defer src="js/reader-storage.js"></script>
-<script defer src="js/settings-controls.js"></script>
-<script defer src="js/reader-whats-new.js"></script>
-<script defer src="js/changed-questions.js"></script>
-</template>
-<script>
-for(const script of document.querySelector('#readerModules').content.querySelectorAll('script[defer]')){
-  const preload=document.createElement('link');
-  preload.rel='preload';preload.as='script';preload.href=script.getAttribute('src');
-  document.head.append(preload);
-}
-</script>
-<script>
-window.HazzardBootFailure=error=>{
-  document.addEventListener('DOMContentLoaded',show,{once:true});
-  if(document.readyState!=='loading')show();
-  function show(){
-    if(document.getElementById('bootFailure'))return;
-    delete document.documentElement.dataset.resolvingRoot;
-    try{window.HazzardHealth?.error('boot',error);}catch{}
-    const box=document.createElement('div');box.id='bootFailure';box.setAttribute('role','alert');
-    box.style.cssText='position:fixed;inset:auto 12px 50% 12px;transform:translateY(50%);z-index:2147483000;max-width:520px;margin:0 auto;padding:16px;border:1px solid #768779;border-radius:12px;background:#fffefa;color:#101419;font:16px/1.45 var(--ui);box-shadow:0 4px 18px rgba(0,0,0,.18)';
-    const message=document.createElement('p');message.style.margin='0 0 12px';
-    message.textContent=navigator.onLine?'Part of the reader could not load. Tap Retry to reload it. Your notebook is safe.':'The reader could not open offline. Reconnect, then tap Retry. Your notebook is safe.';
-    const retry=document.createElement('button');retry.type='button';retry.textContent='Retry';
-    retry.style.cssText='min-height:44px;padding:0 20px;border:0;border-radius:8px;background:#08699c;color:#fff;font:600 16px var(--ui)';
-    retry.onclick=()=>{
-      if(!navigator.onLine){location.reload();return;}
-      const url=new URL(location.href);url.searchParams.set('readerRetry',Date.now());
-      location.replace(url);
-    };
-    box.append(message,retry);document.body.append(box);
-    // Update can still flush any snapshot queue even when the reader failed to boot.
-    window.HazzardPrepareUpdate||=(async()=>{await window.HazzardStorage?.flush();});
-    dispatchEvent(new Event('hazzard-reader-ready'));
-  }
-};
-</script>
-<template id="readerBoot"><script src="js/reader-app.js?release=v638" integrity="sha256-L1QYBjfoYDMRYCOqY6wYgqMsq9uYGo56TGfd8Phwsjw="></script></template>
-<script>
-{
-  const spec=document.querySelector('#readerBoot').content.firstElementChild;
-  const script=document.createElement('script'),pageURL=new URL(location.href),scriptURL=new URL(spec.getAttribute('src'),pageURL);
-  if(pageURL.searchParams.has('readerRetry')){
-    scriptURL.searchParams.set('retry',pageURL.searchParams.get('readerRetry'));
-    pageURL.searchParams.delete('readerRetry');
-    history.replaceState(history.state,'',pageURL);
-  }
-  script.src=scriptURL;script.integrity=spec.integrity;script.fetchPriority='high';
-  script.onerror=()=>HazzardBootFailure(Error('Reader script unavailable or release mismatch'));
-  document.head.append(script);
-}
-</script>
 </head>
 <body>
 <main>
@@ -806,7 +865,7 @@ window.HazzardBootFailure=error=>{
   <form class="settings-exam-date" novalidate><label for="examDateInput">Exam date</label><small id="examDatePurpose" class="exam-date-purpose">Sets your daily study pace.</small><input id="examDateInput" type="text" inputmode="numeric" autocomplete="off" maxlength="10" placeholder="DD/MM/YYYY" aria-describedby="examDateNote examDatePurpose"><button type="button" id="examDateClear" class="quiet" hidden>Clear</button><p class="meta" id="examDateNote"></p><button type="submit" id="examDateSave" class="primary" hidden>Save</button></form>
 
 
-<div id="releaseStatus" hidden></div><section id="readerDebug" class="settings-group" hidden><small id="settingsVersion">Version v638</small></section>
+<div id="releaseStatus" hidden></div><section id="readerDebug" class="settings-group" hidden><small id="settingsVersion">Version v637</small></section>
 
 <p id="offlineReady" class="meta" role="status" hidden></p>
 
@@ -836,7 +895,7 @@ window.HazzardBootFailure=error=>{
 
 
 
-<script async type="module" src="js/reader-status.js"></script>
+<script async type="module" fetchpriority="low" src="js/reader-status.js"></script>
 
 
 
