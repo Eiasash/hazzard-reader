@@ -71,6 +71,8 @@ body #mcqViewport .directory-tools :is(a,button) {
 }
 body #mcqViewport .directory-tools .directory-start {padding-inline:12px;border-radius:6px;background:var(--primary-blue);color:var(--primary-text)}
 /* The one Start action stays at the bottom of the screen while the list scrolls (thumb reach). */
+body #mcqViewport .practice-directory {display:flex;flex-direction:column;min-block-size:100%;padding-block-end:0}
+body #mcqViewport .practice-directory>.directory-results {flex:1 0 auto}
 body #mcqViewport .practice-directory>.directory-tools {position:sticky;bottom:0;z-index:2;display:flex;align-items:center;gap:8px;
   margin:0;padding-block:8px;background:var(--page)}
 body #mcqViewport .practice-directory>.directory-tools .directory-start {flex:1 1 auto;justify-content:center;min-height:48px}
@@ -306,9 +308,6 @@ body #panel [data-pane=notebook] .nb-quote[aria-expanded=true] .nb-quote-text {w
  .weak-concepts {padding-inline-start:var(--s3)}
  .weak-topic small {white-space:nowrap}
  .topic-unanswered>span {color:var(--muted)}
-body:has(#library[data-weakest]:not([hidden])) #fastScroll,
-body:has(#statsViewport:not([hidden])) #fastScroll {display:none}
-
 #mcqViewport .mistake-heading {display:flex;align-items:center;justify-content:space-between;gap:8px}
  #mcqViewport .mistake-heading>.table-bookmark {flex:none;min-width:44px;min-height:44px}
  body #mcqViewport .mistake-foot :is(.mistake-redo-link,.mistake-sources li>a) {
@@ -327,6 +326,3 @@ body #mcqViewport .mistake-foot>a.mistake-redo-link {
 #mcqViewport .mistake-sources li {margin:0}
 #mcqViewport .mistake-sources>summary {min-height:44px;align-content:center}
   body #mcqViewport .mistake-foot .mistake-sources a[href] {display:flex;min-block-size:44px!important;font:500 max(13px,var(--type-label))/1.4 var(--ui)}
- @media(width < 700px) {
-   body:has(#mcqViewport:not([hidden]) .mistake-card) #fastScroll {display:none}
- }
