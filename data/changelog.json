@@ -2,6 +2,13 @@
   "schema": 1,
   "releases": [
     {
+      "version": "v638",
+      "date": "2026-12-11",
+      "changes": [
+        "Sources group Ham's pages, and Quick revision lines up on test results."
+      ]
+    },
+    {
       "version": "v637",
       "date": "2026-12-11",
       "changes": [
