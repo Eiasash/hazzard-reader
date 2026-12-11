@@ -171,7 +171,6 @@ button.tip:active{background:var(--tint)}
 #panel .nb-chapter-summary strong{font:600 var(--type-body)/1.3 var(--ui)}
 #panel .nb-chapter-summary .nb-counts{color:var(--muted);font:var(--secondary-weight,400) var(--chrome)/1.3 var(--ui)}
 /* Saved explanation excerpts: one label and one remove per question, the excerpts a plain list. */
-#panel .nb-answer-highlight:not(.nb-removed)>.nb-highlight-remove{display:none}
 #panel .nb-answer-rows>li{border:0}
 #panel .nb-answer-rows .nb-quote{min-block-size:var(--tap-min)!important;padding:3px 0}
 #panel .nb-answer-rows .nb-answer-text{font:400 var(--type-body)/1.5 var(--reading)}

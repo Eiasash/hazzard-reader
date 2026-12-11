@@ -157,31 +157,30 @@ body #reader .reading-finished .reading-toggle input {flex:none;margin:0;width:1
  #flashcardView:has(#flashcardAnswer[hidden]) .flash-schedule-cue {display:none}
 
 body #panel :is(#notebookChapterList,#notebookSearchResults) :is(.nb-highlight,.nb-place-row) {
-  display:grid;grid-template-columns:minmax(0,1fr) auto auto;align-items:center;gap:4px;
-  padding-block:var(--list-row-pad);border-block-start:0;
+  display:grid;grid-template-columns:minmax(0,1fr);align-items:center;gap:0;
+  padding-block:0;border-block-start:0;
 }
 body #panel [data-pane=notebook] :is(.nb-highlight,.nb-place-row) > .nb-quote {
-  grid-column:1;min-height:32px;padding-block:0;
+  display:block;min-height:44px;align-content:center;padding-block:var(--list-row-pad);
+  color:var(--ink);text-decoration:none;
 }
 body #panel [data-pane=notebook] :is(.nb-highlight,.nb-place-row) > .nb-quote::before {
-  inset-block-start:.45em;width:9px;height:9px;
+  inset-block-start:50%;translate:0 -50%;width:9px;height:9px;
 }
  body #panel [data-pane=notebook] .nb-quote[aria-expanded=true] .nb-quote-text {
   display:block;overflow:visible;overflow-wrap:anywhere;
 }
 @media(max-width:380px) {
-  body #panel [data-pane=notebook] .nb-place-row .nb-quote[aria-expanded=false] .nb-quote-text {
+  body #panel [data-pane=notebook] .nb-place-row .nb-quote-text {
     font-size:var(--type-label);
   }
 }
-body #panel [data-pane=notebook] .nb-open {
-  grid-column:2;display:inline-flex;align-items:center;min-height:36px;
-  color:var(--accent);font:600 var(--type-small)/1.25 var(--ui);padding-inline:4px;
+body #panel [data-pane=notebook] :is(.nb-highlight,.nb-place-row) > .nb-quiet-remove {
+  justify-self:start;min-width:44px;min-height:44px;width:auto;margin:0;
+  padding-inline:1.3em .5em;border:0;background:transparent;color:var(--muted);
+  font:400 var(--type-small)/1.3 var(--ui);
 }
-body #panel [data-pane=notebook] .nb-removed .nb-open {display:none}
-body #panel [data-pane=notebook] :is(.nb-highlight,.nb-place-row) > :is(.nb-highlight-remove,.nb-remove) {
-  grid-column:3;grid-row:1;align-self:center;margin:0;
-}
+body #panel [data-pane=notebook] .nb-place-row.nb-removed > .nb-quote {opacity:.55}
 body #panel #notebookChapterList :is(.nb-group,.nb-item,.nb-section) {border-block-end:0}
 body #panel #notebookChapterList :is(.nb-group+.nb-group,.nb-item+.nb-item) {border-block-start:1px solid var(--rule)}
 body #reader #copy #drugResults .drug-entry {border-block-end:0}
@@ -262,7 +261,7 @@ body #panel #notebookChapterList .nb-chapter-summary>.ic {display:none}
 body #panel [data-pane=notebook] #notebookChapterList .nb-chapter {border-block-end:0}
 body #panel [data-pane=notebook] .nb-item[hidden] {display:none!important}
 body #panel [data-pane=notebook] .nb-quote-text {display:block;min-inline-size:0}
-body #panel [data-pane=notebook] .nb-quote[aria-expanded=false] .nb-quote-text,
+body #panel [data-pane=notebook] .nb-quote:not([aria-expanded=true]) .nb-quote-text,
 body #panel [data-pane=notebook] .nb-stem {
   display:block;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;
 }
@@ -282,7 +281,7 @@ body #panel [data-pane=notebook] .nb-quote[aria-expanded=true] .nb-quote-text {w
   width:auto;min-height:44px;margin:0;padding:0 8px;border:0;background:none;color:var(--accent);font-weight:600;
 }
  body #panel .nb-undo-toast button::before {content:'·';margin-inline-end:8px;color:var(--muted)}
- body #panel [data-pane=notebook] :is(.nb-remove,.nb-highlight-remove) {min-inline-size:44px!important;min-block-size:44px;margin-inline-start:6px}
+ body #panel [data-pane=notebook] .nb-highlight-remove {min-inline-size:44px!important;min-block-size:44px;margin-inline-start:6px}
   body #panel [data-pane=notebook] :is(.nb-section-name,.nb-reading-section>h3) {font:500 max(13px,var(--type-small))/1.4 var(--ui);color:var(--muted)}
   body #panel #notebookChapterList .nb-section-title {font:700 var(--type-control)/1.35 var(--ui);border-block-end:1px solid var(--rule);padding-block-end:4px}
   body #panel [data-pane=notebook] .nb-highlight .nb-quote .nb-quote-text {font:500 var(--type-body)/1.4 var(--ui)}
@@ -290,7 +289,7 @@ body #panel [data-pane=notebook] .nb-quote[aria-expanded=true] .nb-quote-text {w
 #notebookSearchResults .nb-search-entry {margin-block:12px 20px}
 #notebookSearchResults :is(select,summary) {min-height:44px;align-content:center}
 #notebookSearchResults .nb-search-entry {scroll-margin-block-start:calc(var(--active-header-height,46px) + 8px)}
- body #panel #notebookSearchResults .nb-quote[aria-expanded=false] .nb-quote-text {
+ body #panel #notebookSearchResults .nb-quote:not([aria-expanded=true]) .nb-quote-text {
    display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:2;white-space:normal
  }
  #notebookChapterList .nb-text-changed>summary {min-block-size:44px;padding-block:10px;color:var(--muted)}
