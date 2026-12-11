@@ -128,8 +128,8 @@ window.HazzardMCQView = function({chapter,viewport,readerScroll,onShow,onNotes,o
     }
     const todayResetLink='<span class="today-reset"><button type="button" data-mcq="today-reset">Start today again</button></span>';
     const showTodayReset=()=>todayMode&&!bonusMode&&loaded;
-    const questionListLabel=(done,total)=>'Question list · '+done+' of '+total+' done';
-    const questionListName=(done,total)=>'Question list, '+done+' answered of '+total;
+    const questionListLabel=(done,total)=>'List · '+done+' of '+total+' done';
+    const questionListName=(done,total)=>'List, '+done+' answered of '+total;
     if(todayMode&&!bonusMode)listen(window,'hazzard-today-progress',({detail:{done,total}})=>{
       // Midnight and another tab can publish before the visible question finishes updating.
       const meter=host.querySelector('.review-progress progress'),button=host.querySelector('.review-progress .question-counter');
@@ -137,8 +137,8 @@ window.HazzardMCQView = function({chapter,viewport,readerScroll,onShow,onNotes,o
       button.hidden=meter.hidden=total===0;
       if(!total)return;
       meter.max=total;meter.value=done;
-      const label=questionListLabel(done,total);
-      if(button.textContent!==label){button.textContent=label;button.setAttribute('aria-label',questionListName(done,total));}
+      const text=button.querySelector('span'),label=questionListLabel(done,total);
+      if(text.textContent!==label){text.textContent=label;button.setAttribute('aria-label',questionListName(done,total));}
     });
     function resetToday(){
       const former=visible(),saved=todaySession();
@@ -923,7 +923,7 @@ window.HazzardMCQView = function({chapter,viewport,readerScroll,onShow,onNotes,o
       if(reuse&&!window.HazzardCheckLists)return kept.list;
       const list=bankList(includeAnswered,allowed);
       // Self-check used by the release proof: with window.HazzardCheckLists set, a reused list is compared with a fresh one.
-      if(reuse&&(list.length!==kept.list.length||list.some((q,i)=>q!==kept.list[i])))console.error('Question list cache differs from a fresh list');
+      if(reuse&&(list.length!==kept.list.length||list.some((q,i)=>q!==kept.list[i])))console.error('Cached questions differ from a fresh list');
       if(bankLists.size>3)bankLists.clear();
       bankLists.set(stamp,{parts,list});
       return list;
@@ -991,7 +991,7 @@ window.HazzardMCQView = function({chapter,viewport,readerScroll,onShow,onNotes,o
         const confirm=showTodayReset()&&todayResetConfirm
           ? '<div class="today-reset"><span id="today-reset-note">Draw a new set? Answers stay saved.</span> <button type="button" data-mcq="today-reset-confirm" aria-describedby="today-reset-note">Start again</button> <button type="button" data-mcq="today-reset-cancel">Cancel</button></div>' : '';
          return storageAlertHTML()+'<div class="review-session"><h1 class="practice-sr-title">'+collectionName()+'</h1>'+
-           (total?'<div class="review-progress"><progress max="'+total+'" value="'+done+'" aria-label="Questions answered"></progress><button type="button" class="question-counter" data-mcq="navigate" aria-label="'+questionListName(done,total)+'">'+questionListLabel(done,total)+'</button>'+reset+'</div>':reset)+confirm+'</div>'+
+           (total?'<div class="review-progress"><progress max="'+total+'" value="'+done+'" aria-label="Questions answered"></progress><button type="button" class="question-counter" data-mcq="navigate" aria-label="'+questionListName(done,total)+'">'+HazzardIcon('list')+'<span>'+questionListLabel(done,total)+'</span></button>'+reset+'</div>':reset)+confirm+'</div>'+
           statusBanners(false);
       }
       if((directoryPick||bankMode&&params.has('q'))&&!flagsView&&!savedView&&!missedOnly&&!specialScope()){
@@ -1261,14 +1261,28 @@ window.HazzardMCQView = function({chapter,viewport,readerScroll,onShow,onNotes,o
         }
          const emptyHeading=todayMode?(bonusMode?'Bonus practice complete':'Today questions complete'):weakTopic?'Weak spots practice complete':!list.length?'Nothing due today':reviewMode?'Review complete':'Questions complete';
          const score=scored.length?'<p class="mcq-score-value">'+(scored.length-missed.length)+' / '+scored.length+' right first time</p>':'';
-         const misses=missed.length?'<h3 class="practice-missed-heading">Missed</h3><ul class="practice-missed-list" aria-label="Questions missed">'+missed.map(q=>{
-           const script=questionScript(q),topic=topicName(topics[q.topic])||chapterLabel(q,chapterTitles)||sourceLabel(q);
-           const stem=document.createElement('template');stem.innerHTML=q.q?stemHTML(q):'';
-           return '<li><button type="button" data-mcq="practice-result-question" data-id="'+q.id+'"><span>'+escape(topic)+'</span><bdi dir="'+script.dir+'" lang="'+script.lang+'">'+escape(preview(stem.content.textContent.trim()||sourceLabel(q),150))+'</bdi></button></li>';
-         }).join('')+'</ul>':'';
+         const misses=missed.length?'<h3 class="practice-missed-heading">Missed</h3><ul class="practice-missed-list" aria-label="Questions missed"></ul>':'';
          // Prev stays where it always is: the Prev/Next bar.
          const bar=list.length?'<div class="mcq-actions"><button class="mcq-pill" data-mcq="prev">Prev</button><button class="mcq-pill" data-mcq="next" disabled>Next</button></div>':'';
          content.innerHTML='<div class="practice-result'+(todayMode?' today-complete':'')+'"><h2>'+emptyHeading+'</h2>'+score+nextNote+'<div class="practice-result-actions">'+moreBtn+mistakesBtn+'</div>'+misses+'</div>'+bar;
+         const missList=content.querySelector('.practice-missed-list');
+         if(missList){
+           const showMisses=()=>{
+             if(turn!==bodyTurn||!missList.isConnected||lifetime.signal.aborted)return;
+             missList.innerHTML=missed.map(q=>{
+               const script=questionScript(q),topic=topicName(topics[q.topic])||chapterLabel(q,chapterTitles)||sourceLabel(q);
+               const stem=document.createElement('template');stem.innerHTML=q.q?stemHTML(q):'';
+               return '<li><button type="button" data-mcq="practice-result-question" data-id="'+q.id+'"><span>'+escape(topic)+'</span><bdi dir="'+script.dir+'" lang="'+script.lang+'">'+escape(preview(stem.content.textContent.trim()||sourceLabel(q),150))+'</bdi></button></li>';
+             }).join('');
+           };
+           if(missed.some(q=>!HazzardQuestionData.ready(q))){
+             missList.innerHTML='<li role="status">Loading missed questions…</li>';
+             HazzardQuestionData.hydrate(missed).then(showMisses).catch(error=>{
+               if(turn!==bodyTurn||!missList.isConnected||lifetime.signal.aborted)return;
+               missList.innerHTML='<li><p role="alert">'+escape(HazzardHealth.plain(error,'Missed questions could not be loaded.'))+'</p><button type="button" data-mcq="retry-body">Try again</button></li>';
+             });
+           }else showMisses();
+         }
         if(todayMode){
           const next=document.createElement('a');next.className='primary';next.href='?tab=flashcards&order=due&daily=1';next.textContent='Continue today';
           content.querySelector('.practice-result-actions').prepend(next);
@@ -1310,8 +1324,8 @@ window.HazzardMCQView = function({chapter,viewport,readerScroll,onShow,onNotes,o
       const resultMessage=(mockUnscored?'Not scored':!state.checked?'Unanswered':'You chose '+(chosen||'—'))+' · '+(accepted.length===1?'Correct answer: ':'Accepted answers: ')+acceptedLabels;
        const fixedSession=mockMode||directoryRun||sessionIds!==null||!!sitting||savedOnly||params.has('weakDrill');
        const numerator=(position+1).toLocaleString('en-GB'),denominator=list.length.toLocaleString('en-GB');
-       const navigatorLabel=HazzardIcon('list')+(fixedSession?numerator+' / '+denominator:'List');
-       const navigatorName=fixedSession?'Question navigator, '+numerator+' of '+denominator:'Question list';
+       const navigatorLabel=HazzardIcon('list')+'List'+(fixedSession?' · '+numerator+' / '+denominator:'');
+       const navigatorName=fixedSession?'List, question '+numerator+' of '+denominator:'List';
        const meter=savedOnly?'<progress class="question-position" max="'+list.length+'" value="'+(position+1)+'" aria-label="Question position"></progress>':'';
         const navigator=reviewMode?'':weakTopic?'<span class="question-counter" aria-label="'+navigatorName+'">'+navigatorLabel+'</span>':meter+'<button type="button" class="question-counter" data-mcq="navigate" aria-label="'+navigatorName+'">'+navigatorLabel+'</button>';
         const shortSource=weakTopic&&q.kind==='past'&&q.examNumber&&/^\d{4}/.test(q.t)?q.t.slice(0,4)+' · Q'+q.examNumber:sourceLabel(q).replace(/ Q(?=\d+$)/,' · Q');
@@ -1394,7 +1408,7 @@ window.HazzardMCQView = function({chapter,viewport,readerScroll,onShow,onNotes,o
         render();saveView();host.scrollTop=0;
         host.querySelector('.mcq-stem')?.focus({preventScroll:true});
       };
-        dialog.innerHTML='<div class="navigator-title"><h2>Question list</h2><button type="button" data-close>Close</button></div><div></div>';
+        dialog.innerHTML='<div class="navigator-title"><h2>Questions</h2><button type="button" data-close>Close</button></div><div></div>';
         const indices=new Map(list.map((q,i)=>[q.id,i]));
         directory.list(dialog.lastElementChild,list,{prepare:directory.fullStems,renderRow:q=>directory.row(q,{
           open:()=>jumpTo(indices.get(q.id)),answer:stateFor(q),timed:timedRun(),current:indices.get(q.id)===position
