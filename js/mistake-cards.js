@@ -93,7 +93,9 @@ window.HazzardMistakeCards = (() => {
     const saved=readPractice()[topic];
     const run=params.get('weakRun');
     if(run||saved?.ids.length&&!saved.finished)return saved;
-    const session={token:crypto.randomUUID(),ids,answers:{},cleared:saved?.cleared||{},resume:0,finished:false};
+    // A weak spot's questions are its misses, all answered: the set is drawn as Redo these, in a fresh order each start.
+    const drawn=HazzardPracticeDirectory.startSet(ids.map(id=>({id})),null,true).ids;
+    const session={token:crypto.randomUUID(),ids:drawn,answers:{},cleared:saved?.cleared||{},resume:0,finished:false};
     writePractice(topic,session);
     return session;
   }

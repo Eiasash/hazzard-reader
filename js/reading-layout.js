@@ -40,7 +40,7 @@ window.HazzardReading = (() => {
   function asked(map,years,keepAll=false){
     const ids=[...new Set([...map.keys()].map(HazzardMCQ.currentId))]
       .filter(id=>!HazzardMCQ.retired(id)&&!HazzardMCQ.excluded(id));
-    const a=makeLink('Exam questions',HazzardMCQ.sessionURL(ids),'reading-asked');a.dir='ltr';a.lang='en';
+    const a=makeLink('Exam questions',HazzardMCQ.setURL(ids),'reading-asked');a.dir='ltr';a.lang='en';
     if(ids.length)labelAsked(a,ids,new Map());
     sittings().then(byId=>{
       const matched=ids.filter(id=>byId.has(id)&&(!years?.size||years.has(byId.get(id).slice(0,4))));

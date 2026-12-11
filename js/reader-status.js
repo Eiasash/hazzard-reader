@@ -1,6 +1,6 @@
 /* Release status is transient UI only; it never writes notebook data. */
 (() => {
-  const VERSION = 'v642', RELEASED = '11.12.2026';
+  const VERSION = 'v643', RELEASED = '11.12.2026';
   window.HazzardRelease = Object.freeze({version:VERSION});
   function isSlowNet() {
     const conn = navigator.connection;
@@ -234,9 +234,14 @@
       }
       await new Promise(r=>window.requestIdleCallback?requestIdleCallback(r,{timeout:3000}):setTimeout(r,200));
     }
+    let registerWhenVisible=false;
     function registerReader(manual=false){
       if(starting||!sw)return starting;
       if(!navigator.onLine){requestStatus();return Promise.resolve();}
+      // Android fires online and connection changes while the installed app is in the background, where a
+      // registration call can fail and log; it waits until the reader is on screen again.
+      if(document.hidden&&!manual){registerWhenVisible=true;return Promise.resolve();}
+      registerWhenVisible=false;
       prepareError='';offlineUnsupported=false;
       let step='registration';
       starting=(async()=>{
@@ -247,7 +252,10 @@
           if(!navigator.onLine)return;
         }
         step='registration';
-        const reg=await sw.register('sw.js');
+        // An existing registration is used as it is. register() would fetch sw.js again, and a phone switching
+        // networks (the online and connection-change calls) fails that fetch for nothing; the visibility check updates it.
+        const reg=prior&&!manual?prior:await sw.register('sw.js');
+        if(reg===prior&&!manual)prior.update().catch(()=>{});
         if(!reg)throw Object.assign(Error('This browser cannot keep an offline copy.'),{offlineUnsupported:true});
         if(reg!==registration){
           registration=reg;
@@ -375,6 +383,7 @@
     addEventListener('hazzard-storage-status', render);
     document.addEventListener('visibilitychange', () => {
       if(document.hidden||applying)return;
+      if(registerWhenVisible)registerReader();
       requestStatus();
       if(navigator.onLine)registration?.update().catch(()=>{});
     });
