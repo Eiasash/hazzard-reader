@@ -2,12 +2,16 @@ window.HazzardCreateQuestionExplanation=({isProseRange, proseWalker, questionScr
   function explanationLines(q,order){
     if(!q.explanationParts||!q.optionRationales)return [{line:q.explanation||'',label:-1}];
     const letters=questionScript(q).letters,display=new Map(order.map((original,i)=>[original,i]));
+    // Prose naming an option by its paper letter ("Option B") names the letter it has on screen when options are shuffled.
+    const source=new Map(q.optionRationales.flatMap((rows,i)=>rows.map(r=>[r.sourceLabel,i])));
+    const onScreen=text=>order.every((n,i)=>n===i)?text:
+      text.replace(/\b(Options?\s+)([A-J])\b/g,(m,word,label)=>source.has(label)&&display.has(source.get(label))?word+letters[display.get(source.get(label))]:m);
     const lines=[];
     for(const part of q.explanationParts){
-      if(Object.hasOwn(part,'text')){lines.push({line:part.text,label:-1});continue;}
+      if(Object.hasOwn(part,'text')){lines.push({line:onScreen(part.text),label:-1});continue;}
       for(const [i,j] of [...part.options].sort((a,b)=>display.get(a[0])-display.get(b[0]))){
         const r=q.optionRationales[i][j],label=display.get(i);
-        lines.push({line:r.prefix+letters[label]+r.body,label});
+        lines.push({line:r.prefix+letters[label]+onScreen(r.body),label});
       }
     }
     // Official key notes may be appended without touching the published rationale fields.
@@ -17,7 +21,7 @@ window.HazzardCreateQuestionExplanation=({isProseRange, proseWalker, questionScr
         : part.options.map(([i,j])=>{const r=q.optionRationales[i][j];return r.prefix+r.sourceLabel+r.body;})).join('\n');
       if(q.explanation.startsWith(original)){
         const addition=q.explanation.slice(original.length).trim();
-        if(addition.startsWith('Key note:'))lines.push({line:addition,label:-1});
+        if(addition.startsWith('Key note:'))lines.push({line:onScreen(addition),label:-1});
       }
     }
     return lines;
@@ -298,6 +302,11 @@ window.HazzardCreateQuestionExplanation=({isProseRange, proseWalker, questionScr
     // Split presentation at sentence boundaries; the canonical explanation used for marks is unchanged.
     if(concept){
       concept.classList.add('answer-brief');
+      // The answer the item states in bold at its opening stays bold; other emphasis in an explanation is plain.
+      let lead=concept;
+      while(lead?.nodeType===Node.ELEMENT_NODE&&(lead===concept||lead.matches('bdi,span'))&&!lead.matches('strong,b'))
+        lead=[...lead.childNodes].find(n=>n.nodeType!==Node.TEXT_NODE||n.data.replace(/[\s✅️]/gu,''));
+      if(lead?.nodeType===Node.ELEMENT_NODE&&lead.matches('strong,b'))lead.classList.add('answer-lead');
       const sentences=[...new Intl.Segmenter(lang.lang,{granularity:'sentence'}).segment(concept.textContent)];
       for(const {index} of sentences.filter((_,i)=>i>0&&i%3===0).reverse()){
         const walker=document.createTreeWalker(concept,NodeFilter.SHOW_TEXT);
