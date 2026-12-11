@@ -99,6 +99,7 @@ const HAZZARD_ICONS = {
   flag: '<path d="M6 21V4M6 5h11l-2 3.5 2 3.5H6"/>',
   missed: '<circle cx="12" cy="12" r="9"/><path d="M9 9l6 6M15 9l-6 6"/>',
   done: '<circle cx="12" cy="12" r="9"/><path d="M8 12.5l3 3 5-6"/>',
+  check: '<path d="M5 12.5l4.5 4.5L19 7.5"/>',
   redo: '<path d="M19 12a7 7 0 1 1-2.1-5M19 4v4h-4"/>',
   calendar: '<rect x="4" y="5" width="16" height="15" rx="2"/><path d="M4 10h16M8 3v4M16 3v4"/>',
   sliders: '<path d="M5 7h9M18 7h1M5 17h1M10 17h9"/><circle cx="16" cy="7" r="2"/><circle cx="8" cy="17" r="2"/>',
@@ -294,7 +295,7 @@ window.HazzardBootFailure=error=>{
   }
 };
 </script>
-<template id="readerBoot"><script src="js/reader-app.js?release=v641" integrity="sha256-fvucW7kYPCbPOQmKii1kmprLLVoz8SxhzSzFRHLGyfU="></script></template>
+<template id="readerBoot"><script src="js/reader-app.js?release=v642" integrity="sha256-fvucW7kYPCbPOQmKii1kmprLLVoz8SxhzSzFRHLGyfU="></script></template>
 <script>
 {
   const spec=document.querySelector('#readerBoot').content.firstElementChild;
@@ -870,7 +871,7 @@ body:has(#reader:not([hidden])):not(:has(#panel[open],#statsViewport)) #chapterH
   <form class="settings-exam-date" novalidate><label for="examDateInput">Exam date</label><small id="examDatePurpose" class="exam-date-purpose">Sets your daily study pace.</small><input id="examDateInput" type="text" inputmode="numeric" autocomplete="off" maxlength="10" placeholder="DD/MM/YYYY" aria-describedby="examDateNote examDatePurpose"><button type="button" id="examDateClear" class="quiet" hidden>Clear</button><p class="meta" id="examDateNote"></p><button type="submit" id="examDateSave" class="primary" hidden>Save</button></form>
 
 
-<div id="releaseStatus" hidden></div><section id="readerDebug" class="settings-group" hidden><small id="settingsVersion">Version v641</small></section>
+<div id="releaseStatus" hidden></div><section id="readerDebug" class="settings-group" hidden><small id="settingsVersion">Version v642</small></section>
 
 <p id="offlineReady" class="meta" role="status" hidden></p>
 

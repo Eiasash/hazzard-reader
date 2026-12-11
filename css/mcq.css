@@ -322,6 +322,7 @@ body.statistics-open #readerViewport #statsViewport{padding-top:48px}
 }
 #mcqViewport .mcq-explanation .mcq-mixed>p{margin:0 0 .75em;line-height:1.5}
 #mcqViewport .mcq-explanation :is(b,strong){font-weight:500}
+#mcqViewport .mcq-explanation .mcq-answer-declaration > strong[style] :is(b,strong){font-weight:inherit}
 #mcqViewport .mcq-explanation .mcq-option-explanation{
   display:block;padding:0;margin:0 0 .65em;background:transparent;border:0;border-radius:0;box-shadow:none;
   color:var(--ink);font:inherit;text-align:start
