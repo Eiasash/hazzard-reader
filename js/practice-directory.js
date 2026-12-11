@@ -173,6 +173,11 @@ window.HazzardPracticeDirectory = (() => {
       term:params.get('term')??prior.term??''
     };
   }
+  // The filter's questions with no recorded answer, in list order: the same answers as the list's ticks and crosses.
+  // Start questions (count line, first question and the set it serves) uses only this.
+  function unansweredOf(rows,answers){
+    return rows.filter(q=>!HazzardChanged.priorAnswer(q,answers.get(q.id))?.checked);
+  }
   function selected(rows,{kind='all',term='',sitting='',topics=[]},chapterMembers){
     if(topics.includes(NO_TOPICS))return [];
     const scopes=topics.map(id=>id.startsWith('ch:')?chapterMembers?.get(id.slice(3)):Number(id));
@@ -196,17 +201,21 @@ window.HazzardPracticeDirectory = (() => {
       ['law','Israeli law'],['articles','Required articles']
     ].map(([id,name])=>['ch:'+id,name,[...(members?.get(id)||[])].filter(q=>ids.has(q)).length]);
   }
-  function sourceToggle(rows,state,onChange,exclusive=false){
-    const types=element('div','directory-types choice-chips');
+  // toggles: each source is on or off by itself, one always stays on and both on is 'all'.
+  function sourceToggle(rows,state,onChange,toggles=false){
+    const types=element('div','directory-types '+(toggles?'source-toggles':'choice-chips'));
     types.setAttribute('role','group');types.setAttribute('aria-label','Question source');
     for(const [key,label] of kinds){
       const button=element('button','');button.type='button';
+      if(toggles)button.innerHTML=HazzardIcon('check');
       button.append(document.createTextNode(label));
       button.disabled=!rows.some(q=>q.kind===key);
       button.dataset.kind=key;
       button.onclick=()=>{
-        if(exclusive&&state.kind===key)return;
-        state.kind=!exclusive&&state.kind===key?'all':key;
+        if(toggles){
+          if(state.kind===key)return;
+          state.kind=state.kind==='all'?kinds.find(([other])=>other!==key)[0]:'all';
+        }else state.kind=state.kind===key?'all':key;
         refresh();onChange();
       };
       types.append(button);
@@ -219,7 +228,7 @@ window.HazzardPracticeDirectory = (() => {
     refresh();
     return types;
   }
-  function topicPicker(topics,state,onChange){
+  function topicPicker(topics,state,onChange,counts){
     const picker=element('div','directory-topics');
     const trigger=element('button','directory-topic-line','Topics');trigger.type='button';
     trigger.setAttribute('aria-haspopup','dialog');
@@ -238,18 +247,20 @@ window.HazzardPracticeDirectory = (() => {
     const list=element('div','directory-topic-list');
     const empty=element('p','directory-topic-empty','No matching topics.');empty.hidden=true;
     const choices=topics.map(([id,name,count])=>{
-      const label=element('label'),checkbox=element('input'),text=element('bdi','',name);
+      const label=element('label'),checkbox=element('input'),text=element('bdi','',name),total=element('small','',String(count));
       checkbox.type='checkbox';checkbox.value=id;text.dir='auto';
-      label.append(checkbox,text,element('small','',String(count)));
+      label.append(checkbox,text,total);
       list.append(label);
       checkbox.onchange=()=>{
         const selected=state.topics.length?state.topics:topics.map(([key])=>key);
         const next=checkbox.checked?[...selected.filter(key=>key!==NO_TOPICS),id]:selected.filter(key=>key!==id);
         change(next);
       };
-      return {label,checkbox,id,name};
+      return {label,checkbox,id,name,total};
     });
     function refresh(){
+      const shown=counts?.(state.kind);
+      if(shown)for(const {id,total} of choices)total.textContent=String(shown.get(id)??0);
       const allSelected=!state.topics.length;
       const count=state.topics.length;
       const only=topics.find(([id])=>count===1&&id===state.topics[0]);
@@ -282,15 +293,25 @@ window.HazzardPracticeDirectory = (() => {
     sheet.addEventListener('click',event=>{if(event.target===sheet)sheet.close();});
     list.append(empty);sheet.append(header,list);picker.append(trigger,sheet);
     refresh();
-    return picker;
+    return {picker,refresh};
   }
-  function controls(rows,state,{topics=[],onChange,search=false,sittings=false}){
+  function controls(rows,state,{topics=[],members,onChange,search=false,sittings=false}){
     const form=element('div','question-filters');
+    // The bank's Topics counts follow the chosen sources.
+    const byKind=new Map(),counts=sittings&&(kind=>{
+      if(!byKind.has(kind)){
+        const ids=new Set(rows.filter(q=>kind==='all'||q.kind===kind).map(q=>q.id));
+        byKind.set(kind,new Map(topics.map(([id])=>[id,[...(members?.get(id.slice(3))||[])].filter(q=>ids.has(q)).length])));
+      }
+      return byKind.get(kind);
+    });
+    const topicList=topics.length?topicPicker(topics,state,onChange,counts||null):null;
     form.append(sourceToggle(rows,state,()=>{
       if(sittings)select.disabled=state.kind==='practice';
+      topicList?.refresh();
       onChange();
     },sittings));
-    if(topics.length)form.append(topicPicker(topics,state,onChange));
+    if(topicList)form.append(topicList.picker);
     const select=element('select','directory-control');
     if(sittings){
       const exam=element('label','directory-sitting','Exam sitting');
@@ -335,7 +356,6 @@ window.HazzardPracticeDirectory = (() => {
   }
   function restoreFilters(chapter,params,prior){
     const state=filterState(params,prior||{});
-    if(chapter==='bank'&&state.kind==='all')state.kind='past';
     if(chapter!=='bank')state.topics=['ch:'+chapter];
     return state;
   }
@@ -358,7 +378,7 @@ window.HazzardPracticeDirectory = (() => {
     const time=element('a','directory-time','Time this set');
     tools.append(start);
     if(chapter==='bank')tools.append(time);
-    const filters=controls(rows,selection,{topics,search:true,sittings:chapter==='bank',onChange:()=>{
+    const filters=controls(rows,selection,{topics,members,search:true,sittings:chapter==='bank',onChange:()=>{
       interacted=true;clearTimeout(searchTimer);remember();drawTurn++;
       start.hidden=time.hidden=true;results.replaceChildren();
       searchTimer=setTimeout(draw,selection.term.trim()?120:0);
@@ -371,10 +391,12 @@ window.HazzardPracticeDirectory = (() => {
       const state={...selection,scroll:host.scrollTop};
       HazzardScreenResume.set(routeKey,state);
     }
-    function questionURL(q){
+    // unanswered: the set holds only the filter's questions with no recorded answer (Start questions).
+    function questionURL(q,unanswered=false){
       const url=new URL(location.href);
-      for(const key of ['browse','startPractice'])url.searchParams.delete(key);
+      for(const key of ['browse','startPractice','unanswered'])url.searchParams.delete(key);
       url.searchParams.set('q',q.id);url.searchParams.set('from','questions');
+      if(unanswered)url.searchParams.set('unanswered','1');
       writeFilters(url,selection);
       url.hash='';return url.href;
     }
@@ -387,13 +409,16 @@ window.HazzardPracticeDirectory = (() => {
       catch{if(ticket===drawTurn&&!signal.aborted)status.textContent='Question text could not load. Try your search again.';return;}
       if(ticket!==drawTurn||signal.aborted)return;
       const filtered=selected(rows,selection,members);
+      const open=unansweredOf(filtered,answers),number=n=>n.toLocaleString('en-US');
       if(filtered.length){
-        start.href=questionURL(filtered.find(q=>!HazzardChanged.priorAnswer(q,answers.get(q.id))?.checked)||filtered[0]);
+        start.href=open.length?questionURL(open[0],true):questionURL(filtered[0]);
+        start.textContent=open.length?'Start questions':'All answered · Redo these';
         start.hidden=false;
         time.href=writeFilters(new URL('?chapter=mock&n=20',location.href),selection).href;
         time.hidden=chapter!=='bank'||!filtered.some(canTime);
       }
-      status.textContent=filtered.length?filtered.length+' questions':rows.length?'No questions match these filters.':'No questions available.';
+      status.textContent=!filtered.length?rows.length?'No questions match these filters.':'No questions available.':
+        number(filtered.length)+(filtered.length===1?' question · ':' questions · ')+(open.length?number(open.length)+' not answered yet':'all answered');
       list(results,filtered,{current:()=>ticket===drawTurn&&!signal.aborted,prepare:async batch=>{
         if(batch.some(q=>q.q==null)){addStems(batch,await startStems());await fullStems(batch);}
       },renderRow:q=>row(q,{href:questionURL(q),answer:HazzardChanged.priorAnswer(q,answers.get(q.id)),saved:saved.questions[q.id]?.saved})});
@@ -411,5 +436,5 @@ window.HazzardPracticeDirectory = (() => {
     });
     return remember;
   }
-  return {ordered,matches,selected,mount,row,list,sourceToggle,restoreFilters,filterState,writeFilters,chapterMembership,topicOptions,renderGroups,addStems,fullStems,prepareSearch,chapterIds};
+  return {ordered,matches,selected,unansweredOf,mount,row,list,sourceToggle,restoreFilters,filterState,writeFilters,chapterMembership,topicOptions,renderGroups,addStems,fullStems,prepareSearch,chapterIds};
 })();
