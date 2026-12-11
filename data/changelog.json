@@ -2,6 +2,13 @@
   "schema": 1,
   "releases": [
     {
+      "version": "v635",
+      "date": "2026-12-11",
+      "changes": [
+        "Sources keep page ranges together, and tapping a Notebook highlight opens its passage."
+      ]
+    },
+    {
       "version": "v634",
       "date": "2026-12-11",
       "changes": [

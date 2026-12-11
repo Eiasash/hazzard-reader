@@ -236,7 +236,7 @@ html:not([data-keyboard-navigation]) :is(#bookmark,.practice-due):focus {outline
 #panel #notebookChapterList .nb-quote>small,#panel #notebookChapterList .nb-question-open>*,#panel #notebookChapterList .nb-topic a>* {display:block}
 #panel #notebookChapterList .nb-answer-text {display:block;border:0;background:transparent;padding:0;color:inherit;text-align:start}
 #panel #notebookChapterList .nb-quote[dir=rtl],#panel #notebookChapterList .nb-answer-text[dir=rtl] {text-align:right}
-#panel #notebookChapterList .nb-highlight-remove,#panel #notebookChapterList .nb-remove {justify-self:end;min-width:44px;min-inline-size:44px;min-height:44px;min-block-size:44px;padding:0 7px;line-height:1.2;color:var(--muted);background:transparent;border:0!important}
+#panel #notebookChapterList .nb-highlight-remove {justify-self:end;min-width:44px;min-inline-size:44px;min-height:44px;min-block-size:44px;padding:0 7px;line-height:1.2;color:var(--muted);background:transparent;border:0!important}
 #panel #notebookChapterList .nb-question,#panel #notebookChapterList .nb-topic {display:block;margin:0;padding:0;border:0;border-block-end:1px solid var(--rule);background:transparent}
 #panel #notebookChapterList .nb-answer-rows {margin-inline-start:10px;padding-inline-start:7px;border-inline-start:2px solid var(--rule)}
 #panel #notebookChapterList .nb-answer-rows>li:last-child {border-block-end:0}

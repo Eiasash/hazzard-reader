@@ -73,11 +73,10 @@ window.HazzardReading = (() => {
         runs.forEach((run,i)=>{
           if(i)book.append(', ');
           const first=run[0],last=run.at(-1);
-          if(run.length<=2){
+          if(run.length===1){
             book.append(makeLink(String(first.page),first.href,'source-item reading-page-trigger'));
-            if(run.length===2)book.append('–',makeLink(String(last.page),last.href,'source-item reading-page-trigger'));
           }else{
-            const button=meta('button','source-item reading-page-trigger',first.page+'–'+last.page);
+            const button=meta('button','source-item reading-page-trigger reading-page-range',first.page+'–'+last.page);
             const popup=meta('div','reading-page-choice');popup.popover='auto';popup.id='reading-page-choice-'+(++nextSourcePopup);
             button.type='button';button.setAttribute('popovertarget',popup.id);button.setAttribute('aria-haspopup','dialog');
             const title=(he?'בחירת עמוד':'Choose a printed page');
@@ -864,6 +863,22 @@ window.HazzardReading = (() => {
       host.append(link);return;
     }
   }
+  function separateSourceItems(row){
+    let previous=false,separators=[];
+    for(const node of [...row.childNodes]){
+      if(node.matches?.('a[href],.reading-book-pages,.source-item')){
+        if(previous){
+          for(const separator of separators)separator.remove();
+          node.before(' · ');
+        }
+        previous=true;separators=[];
+      }else if(node.nodeType===Node.TEXT_NODE&&/^[\s.,;·|]*$/u.test(node.data)){
+        separators.push(node);
+      }else{
+        previous=false;separators=[];
+      }
+    }
+  }
   function finishSources(copy,ch,chapterTitle){
     const harrison=/^H\d+s$/.test(ch);
     if(!harrison&&!/^(?:\d+s?|laws?|articles)$/.test(ch))return;
@@ -912,7 +927,8 @@ window.HazzardReading = (() => {
         const id=JSON.stringify([key,hrefs]);
         if(!seen.has(id)){
           seen.add(id);
-          const row=document.createElement('div');row.dir='auto';row.append(...entries);final.append(row);
+          const row=document.createElement('div');row.dir='auto';row.append(...entries);
+          separateSourceItems(row);final.append(row);
         }
       }
       fold.hidden=true;
@@ -994,10 +1010,14 @@ window.HazzardReading = (() => {
       }
       for(const button of triggers){
         const box=choices.get(button.getAttribute('popovertarget'));
-        if(box&&!box.querySelector('.source-page-choice')){
-          button.replaceWith(document.createTextNode(button.textContent));
-          box.remove();
-        }
+        if(!box)continue;
+        const available=box.querySelectorAll('.source-page-choice');
+        if(available.length>1)continue;
+        const label=button.textContent;
+        const replacement=available.length?makeLink(label,available[0].getAttribute('href'),'source-item reading-page-trigger reading-page-range'):
+          meta('span','reading-page-range',label);
+        if(available.length)replacement.setAttribute('aria-label',label+' · Open page '+available[0].textContent);
+        button.replaceWith(replacement);box.remove();
       }
       copy.append(final);
     }
