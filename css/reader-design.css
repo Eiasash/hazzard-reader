@@ -144,17 +144,19 @@ body:has(#panel[open]:is([data-current-pane=practice],[data-current-pane=tools])
 body #panel[open][data-primary=true]>[data-pane=practice]:not([hidden]){
   padding-block:calc(var(--active-header-height,48px) + 4px) calc(var(--tabs-height) + 14px);
 }
-#panel [data-pane=practice] .practice-due {
+#panel [data-pane=practice] .practice-due,
+#desk .practice-due {
   display:grid!important;grid-template-columns:minmax(0,1fr) auto;align-content:center;align-items:center;gap:2px 8px;
   height:auto;block-size:auto;min-height:48px!important;margin:0 0 4px;padding:5px 12px!important;border:1px solid var(--rule);border-radius:8px;background:var(--surface);color:var(--ink)
 #panel [data-pane=practice] .practice-due[data-review-link]{background:var(--action-fill);border-color:var(--action-fill);color:var(--on-accent)}
 }
-#panel [data-pane=practice] .practice-due strong{grid-column:1;grid-row:1;font:600 var(--type-body)/1.3 var(--ui)}
-#panel [data-pane=practice] .practice-due strong>.ic{width:16px;height:16px;margin-inline-end:8px;color:inherit}
-#panel [data-pane=practice] .practice-due strong [data-practice-due]{font:400 var(--type-body)/1.3 var(--ui);color:inherit}
+#desk .practice-due {margin:0;text-decoration:none}
+:is(#panel [data-pane=practice],#desk) .practice-due strong{grid-column:1;grid-row:1;font:600 var(--type-body)/1.3 var(--ui)}
+:is(#panel [data-pane=practice],#desk) .practice-due strong>.ic{width:16px;height:16px;margin-inline-end:8px;color:inherit}
+:is(#panel [data-pane=practice],#desk) .practice-due strong [data-practice-due]{font:400 var(--type-body)/1.3 var(--ui);color:inherit}
 #panel [data-pane=practice] .practice-due>small,#panel [data-pane=practice] .practice-due>[data-flash-due]{grid-column:1;grid-row:2;font:400 var(--type-small)/1.3 var(--ui);color:inherit}
-#panel [data-pane=practice] .practice-due>span:last-child {grid-column:2;grid-row:1;align-self:center;color:inherit;font-size:0}
-#panel [data-pane=practice] .practice-due>span:last-child::before {
+:is(#panel [data-pane=practice],#desk) .practice-due>span:last-child {grid-column:2;grid-row:1;align-self:center;color:inherit;font-size:0}
+:is(#panel [data-pane=practice],#desk) .practice-due>span:last-child::before {
   content:'';display:block;width:7px;height:7px;border:solid currentColor;
   border-width:2px 2px 0 0;transform:rotate(45deg);
 }
@@ -211,7 +213,7 @@ body #chapterHeader.study-header .chapter-heading #chapterHeaderTitle {
 
 /* Action hierarchy across the reader, question bank and exam modes. */
 body #mcqViewport :is(button.primary,[data-sim-start] button[type=submit]:not(.sitting-row),[data-mcq=next],[data-sim=next]):not(:disabled),
-body #panel [data-pane=practice] .practice-due[data-review-link] {
+body :is(#panel [data-pane=practice],#desk) .practice-due[data-review-link] {
   background:var(--primary-blue)!important;border-color:var(--primary-blue)!important;color:var(--primary-text)!important
 }
 /* After grading, the choices are a list. Their letters and result symbols carry the feedback. */

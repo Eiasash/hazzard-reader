@@ -196,7 +196,7 @@ window.HazzardPracticeDirectory = (() => {
       ['law','Israeli law'],['articles','Required articles']
     ].map(([id,name])=>['ch:'+id,name,[...(members?.get(id)||[])].filter(q=>ids.has(q)).length]);
   }
-  function sourceToggle(rows,state,onChange){
+  function sourceToggle(rows,state,onChange,exclusive=false){
     const types=element('div','directory-types choice-chips');
     types.setAttribute('role','group');types.setAttribute('aria-label','Question source');
     for(const [key,label] of kinds){
@@ -205,7 +205,8 @@ window.HazzardPracticeDirectory = (() => {
       button.disabled=!rows.some(q=>q.kind===key);
       button.dataset.kind=key;
       button.onclick=()=>{
-        state.kind=state.kind===key?'all':key;
+        if(exclusive&&state.kind===key)return;
+        state.kind=!exclusive&&state.kind===key?'all':key;
         refresh();onChange();
       };
       types.append(button);
@@ -288,7 +289,7 @@ window.HazzardPracticeDirectory = (() => {
     form.append(sourceToggle(rows,state,()=>{
       if(sittings)select.disabled=state.kind==='practice';
       onChange();
-    }));
+    },sittings));
     if(topics.length)form.append(topicPicker(topics,state,onChange));
     const select=element('select','directory-control');
     if(sittings){
@@ -334,6 +335,7 @@ window.HazzardPracticeDirectory = (() => {
   }
   function restoreFilters(chapter,params,prior){
     const state=filterState(params,prior||{});
+    if(chapter==='bank'&&state.kind==='all')state.kind='past';
     if(chapter!=='bank')state.topics=['ch:'+chapter];
     return state;
   }
