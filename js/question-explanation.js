@@ -26,7 +26,8 @@ window.HazzardCreateQuestionExplanation=({isProseRange, proseWalker, questionScr
     return explanationLines(q,order).map(item=>item.line).join('\n');
   }
   // Collect source information while retaining the authored text nodes for saved marks.
-  function explanationSources(body){
+  // chapterBook: the book of a review question ("Harrison 22e"), whose "(Chaps. 21 and 191)" names that book's chapters.
+  function explanationSources(body,chapterBook=''){
     const sources=[],seen=new Set(),clean=s=>s.replace(/[\u200e\u200f]/g,'').replace(/^[\s([·]+|[\s)\].;·]+$/g,'').replace(/\s+/g,' ').trim();
     function add(label,href){
       label=clean(label);if(!label)return;
@@ -43,6 +44,8 @@ window.HazzardCreateQuestionExplanation=({isProseRange, proseWalker, questionScr
     const book=String.raw`(?:(?:Hazzard|Harrison|Ham[’']s)(?:\s*\d{1,2}(?:e|th(?: ed\\.)?))?[,:\s]*)?`;
     const locator=book+'(?:'+point+'|'+obj+')';
     const sequence=new RegExp('^(?:(?:current practice:|(?:ch(?:apter)?\\.?\\s*\\d+|footnote|Bhandari and Swiontkowski)[,;])\\s*)?'+locator+'(?:[;,· ]+(?:(?:and|or)\\s+)?'+locator+')*$','iu');
+    const chapterAside=chapterBook?/^\s*\*?\s*chaps?\.?\s*[A-Z]?\d{1,3}(?![\dA-Za-z])/iu:null;
+    const aside=new RegExp(String.raw`[([]((?:[^()[\]\n]|\([^()\n]*\)){1,${chapterBook?400:180}})[)\]]`,'gu');
     const links='a[href^="https://"],a[href^="http://"],a.mcq-ref-page,a.pg-cite,a.cite-line';
     for(const p of body.querySelectorAll('p,li')){
       if(p.closest('.mcq-ref-bar')||p.querySelector('p,li'))continue;
@@ -50,10 +53,13 @@ window.HazzardCreateQuestionExplanation=({isProseRange, proseWalker, questionScr
       if(/^(?:Reference|Sources?|אסמכתא|מקורות?)\s*[:·]/iu.test(raw.trim())){p.classList.add('answer-original-reference');continue;}
       if(/^(?:Key note|הערת מפתח|הערה למפתח)\s*[:·]/iu.test(raw.trim())){p.classList.add('answer-key-note');}
       // Match a parenthesis across emphasis, bidirectional spans and links without changing its text offsets.
-      const spans=[...raw.matchAll(/[([]((?:[^()[\]\n]|\([^()\n]*\)){1,180})[)\]]/gu)]
-        .filter(m=>sequence.test(m[1].trim())||HazzardChapterContent.isCitationAside(m[0]));
+      const spans=[...raw.matchAll(aside)]
+        .filter(m=>sequence.test(m[1].trim())||HazzardChapterContent.isCitationAside(m[0])||chapterAside?.test(m[1]));
       for(const m of spans.reverse()){
-        const end=m.index+m[0].length,following=raw[end]||'';
+        const chapters=chapterAside?.test(m[1]);
+        let end=m.index+m[0].length,following=raw[end]||'';
+        // "The answer is B. (Chap. 231). This ..." keeps one full stop.
+        if(chapters&&following==='.'&&/[.!?]\s*$/.test(raw.slice(0,m.index))){end++;following=raw[end]||'';}
         const start=m.index-(m.index>0&&/\s/.test(raw[m.index-1])&&(!following||/[\s.,;:!?)]/.test(following))?1:0);
         const walker=document.createTreeWalker(p,NodeFilter.SHOW_TEXT);
         let startNode,endNode,startOffset=0,endOffset=0,offset=0;
@@ -67,7 +73,21 @@ window.HazzardCreateQuestionExplanation=({isProseRange, proseWalker, questionScr
         const range=document.createRange();range.setStart(startNode,startOffset);range.setEnd(endNode,endOffset);
         if(!isProseRange(range))continue;
         const hidden=document.createElement('span');hidden.append(range.extractContents());range.insertNode(hidden);hide(hidden);
-        const anchor=hidden.querySelector('a[href]');add(m[1],anchor?.getAttribute('href'));
+        const anchor=hidden.querySelector('a[href]');
+        if(chapters){
+          // One locator per chapter, so the Sources line that already names a chapter is not repeated;
+          // a web address or another work cited beside the chapters is a line of its own.
+          const text=m[1].replace(/\*/g,''),urls=text.match(/(?:https?:\/\/|www\.)[^\s,;)]+/gu)||[];
+          let rest=text;for(const url of urls)rest=rest.replace(url,' ');
+          const list=rest.match(/^\s*chaps?\.?\s*(?:[A-Z]?\d{1,3}(?![\dA-Za-z])|,|and|&|chaps?\.?|\s)+/iu)[0];
+          for(const n of list.match(/(?<![A-Za-z])[A-Z]?\d{1,3}/gu)||[])add(chapterBook+' ch. '+n.trim());
+          const other=rest.slice(list.length).replace(/^[\s,;.]+|[\s,;.]+$/gu,'');
+          if(other)add(other);
+          for(const url of urls){
+            const link=[...hidden.querySelectorAll('a[href]')].find(a=>a.textContent.includes(url));
+            add(url,link?.getAttribute('href')||(url.startsWith('www.')?'https://'+url:url));
+          }
+        }else add(m[1],anchor?.getAttribute('href'));
       }
       // Also remove a page number from a clinical aside without dropping its diagnosis, threshold or qualifier.
       const plainPage=/(?<![\p{L}\d])(?:pp?\.|p(?=\d)|pages?\s+)\s*\d{1,4}(?:[–−—-]\s*\d{1,4})?(?:\s*,\s*\d{1,4}(?:[–−—-]\s*\d{1,4})?)*/giu;
@@ -260,8 +280,16 @@ window.HazzardCreateQuestionExplanation=({isProseRange, proseWalker, questionScr
     const body=section.querySelector(':scope > .mcq-mixed');
     if(!body)return;
     section.dataset.answerLayout='flow';
-    const sources=explanationSources(body);
-    const concept=[...body.children].find(p=>p.matches('p:not(.mcq-ref-bar,.answer-original-reference,.answer-key-note,.mistake-trap)'));
+    const sources=explanationSources(body,String(q.sourceLine||'').match(/^(?:Harrison|Ham[’']s)\s+\d+e\b/u)?.[0]);
+    let concept=[...body.children].find(p=>p.matches('p:not(.mcq-ref-bar,.answer-original-reference,.answer-key-note,.mistake-trap)'));
+    // A whole-sentence answer ("The answer is C.") is the first line by itself; the text after it is the concept.
+    const verdict=concept?.matches('.mcq-answer-declaration')&&concept.querySelector(':scope > strong[style]');
+    if(verdict&&/[.!?]$/u.test(verdict.textContent.trim())){
+      const range=document.createRange();range.setStartAfter(verdict);range.setEnd(concept,concept.childNodes.length);
+      const rest=concept.cloneNode(false);rest.classList.remove('mcq-answer-declaration');rest.append(range.extractContents());
+      if([...rest.childNodes].some(n=>!(n.nodeType===1&&n.matches('.answer-source-original'))&&n.textContent.trim())){concept.after(rest);concept=rest;}
+      else concept.append(...rest.childNodes);
+    }
     const lang=questionScript({q:concept?.textContent||q.explanation}),he=lang.lang==='he';
     section.dir=lang.dir;section.lang=lang.lang;body.dir=lang.dir;
     // Split presentation at sentence boundaries; the canonical explanation used for marks is unchanged.
@@ -413,7 +441,7 @@ window.HazzardCreateQuestionExplanation=({isProseRange, proseWalker, questionScr
       ['ניקוז Foley לטווח קצר','השאר Foley עם monitoring יומי למשך 48-72 שעות']
     ];
     const aliasContent=i=>aliases.some(([he,en])=>content.includes(normalize(he))&&optionTexts[i].includes(normalize(en)));
-    const labels=new Set([...declaration.matchAll(/(?<![\p{L}\p{N}])(?:ו-?)?([א-דA-D])(?=['׳]?(?:[^\p{L}\p{N}]|$))/gu)].map(m=>'אבגד'.includes(m[1])?'אבגד'.indexOf(m[1]):'ABCD'.indexOf(m[1])));
+    const labels=new Set([...declaration.matchAll(/(?<![\p{L}\p{N}])(?:ו-?)?([א-הA-J])(?=['׳]?(?:[^\p{L}\p{N}]|$))/gu)].map(m=>'אבגדה'.includes(m[1])?'אבגדה'.indexOf(m[1]):'ABCDEFGHIJ'.indexOf(m[1])));
     const accepted=q.accepted||[q.c];
     const allAccepted=/^all answers accepted/iu.test(plain)&&accepted.length===q.o.length;
     const covers=explicit&&accepted.every(i=>{
