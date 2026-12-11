@@ -3706,7 +3706,7 @@ async function refreshLibraryMarks(){
     if(currentView!=='library')return;
     const model=HazzardStats.model(stats),weak=chapterSort==='weak',ranked=chapterSort!=='number',weakItems=[],choice=HazzardStats.poolChoice();
     $('#library').toggleAttribute('data-weakest',weak);
-    // The shared question pool's control shows with the rankings (Exam yield, Weakest); every count follows it.
+    // The shared question pool's control shows with the rankings (Exam yield, Most marks lost); every count follows it.
     $('#chapterPool')?.remove();
     if(ranked){const pool=HazzardStats.poolControl(stats.all,()=>refreshLibraryMarks());pool.id='chapterPool';$('#chapterSortStatus').before(pool);}
     // Most marks lost says what it ranks, so it is not read as Progress's or Weak spots' lowest % first.

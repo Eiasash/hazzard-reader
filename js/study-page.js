@@ -891,6 +891,9 @@ window.HazzardStudyPage = (() => {
         }
         return el.closest('li,p,details.study-self-check,.study-question-row')||el;
       };
+      // Every match in priority order; the first one the open view shows wins (a Revision-only memory hook is hidden on
+      // the full Summary, so landing there would leave the reader at the top), else the first match.
+      const found=[];
       if(studyQ){
         const matchesQ=el=>{
           if((el.dataset?.examIds||'').split(/\s+/).includes(studyQ))return true;
@@ -901,10 +904,8 @@ window.HazzardStudyPage = (() => {
           return false;
         };
         const all=[...copy.querySelectorAll('[data-exam-ids],[data-practice-ids],a[href*="q="]')];
-        const clinical=all.find(el=>!el.closest('.chapter-exam-membership,.study-test')&&matchesQ(el));
-        if(clinical)return wrap(clinical);
-        const testHit=all.find(el=>!el.closest('.chapter-exam-membership')&&matchesQ(el));
-        if(testHit)return wrap(testHit);
+        found.push(...all.filter(el=>!el.closest('.chapter-exam-membership,.study-test')&&matchesQ(el)).map(wrap));
+        found.push(...all.filter(el=>!el.closest('.chapter-exam-membership')&&el.closest('.study-test')&&matchesQ(el)).map(wrap));
       }
       if(studyP>0){
         const skip='.chapter-exam-membership,.study-current-practice,.note,[data-non-hazzard="1"]';
@@ -912,20 +913,21 @@ window.HazzardStudyPage = (() => {
           if(aid.matches(skip))continue;
           for(const seg of aid.dataset.studyPages.split(',')){
             const ds=[...seg.matchAll(/\d+/g)].map(x=>Number(x[0]));
-            if(ds.length===1&&ds[0]===studyP||ds.length>=2&&ds[0]<=studyP&&studyP<=ds[1])return resolveMemoryAid(aid,studyP);
+            if(ds.length===1&&ds[0]===studyP||ds.length>=2&&ds[0]<=studyP&&studyP<=ds[1]){found.push(resolveMemoryAid(aid,studyP));break;}
           }
         }
         for(const link of copy.querySelectorAll('a[href*="#p"]')){
           if(link.closest(skip))continue;
           const m=(link.getAttribute('href')||'').match(/#p(\d+)\b/);
-          if(m&&Number(m[1])===studyP)return wrap(link);
+          if(m&&Number(m[1])===studyP)found.push(wrap(link));
         }
         for(const block of copy.querySelectorAll('li,p,.memory-aid')){
           if(block.closest(skip)||block.matches('.memory-aid-source')||block.querySelector('li,p'))continue;
-          if(itemMentionsPage(block,studyP))return wrap(block);
+          if(itemMentionsPage(block,studyP))found.push(wrap(block));
         }
       }
-      return null;
+      const mode=copy.dataset.summaryMode,hiddenHere=mode==='quick'?'[data-reading-full-only]':mode==='full'?'[data-reading-quick-only]':null;
+      return found.find(el=>el&&!(hiddenHere&&el.closest(hiddenHere)))||found[0]||null;
     }
     return {mount, applyTopicOrder, reveal, indexBookObjects, structured, hasNumbers, israelHeading, prepareWording, needsPriorWording, decorateAbbreviations, hideAbbrTip, linkifyCitations, findStudyTarget};
   })();
