@@ -127,6 +127,12 @@ window.HazzardSimulation = (() => {
          selectedSitting=state?.hazzardSittingSetup||'';
          render();
        }
+      // Back from a submitted paper's score to an entry from before the exam: the screen that entry held (the paper's
+      // start card or the list of papers).
+      if(loaded&&controller.active&&!setup&&s?.status==='submitted'&&state?.hazzardExamResults?.session!==s.id){
+        setup=true;reviewing=false;gridOpen=false;selectedSitting=state?.hazzardSittingSetup||'';
+        render();host.scrollTop=0;return;
+      }
       if(!loaded||!controller.active||!s||s.status!=='submitted'||state?.hazzardExamResults?.session!==s.id)return;
       resultPlace=state.hazzardExamResults;
       reviewing=state.hazzardExamReview===s.id;

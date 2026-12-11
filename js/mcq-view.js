@@ -1200,7 +1200,7 @@ window.HazzardMCQView = function({chapter,viewport,readerScroll,onShow,onNotes,o
           return;
         }
       }
-      if(browsing)return;
+      if(browsing){directoryRemember?.refresh();return;}
       const turn=++bodyTurn;
       window.HazzardAnswerHighlights?.attach(null);
       recoveringPlace ||= HazzardStorage.blocked(PLACE_KEY);
@@ -2134,10 +2134,10 @@ window.HazzardMCQView = function({chapter,viewport,readerScroll,onShow,onNotes,o
         const prior=HazzardChanged.priorAnswer(q,previousAnswer);
         if(prior?.checked&&Number.isInteger(prior.selected))lastTimes.set(q.id,{selected:prior.selected,at:prior.at});else lastTimes.delete(q.id);
         rememberSitting();
-        // A Weak spots answer is a new attempt like any other; the set keeps it, and a right one clears the miss.
+        // A Weak spots answer is a new attempt like any other (a right one closes the miss through the answer record);
+        // the set keeps it.
         if(weakTopic&&!updateWeakSession(saved=>{
           saved.answers[q.id]??=nextState;
-          if((q.accepted||[q.c]).includes(saved.answers[q.id].selected))saved.cleared[q.id]=saved.answers[q.id].at;
           saved.resume=Math.max(saved.resume,Math.min(position+1,list.length-1));
         }))return;
         if(reviewMode){

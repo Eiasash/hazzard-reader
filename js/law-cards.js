@@ -290,11 +290,6 @@ window.HazzardLawCards = (() => {
     const source=sourcesFor(card,layout,he);if(source)section.append(source);
     return section;
   }
-  // "Harrison 22e ch. 26 – Title" → edition heading + "Ch. 26 · Title" row label.
-  function harrisonParts(title){
-    const m=/^(Harrison\s+(?:\d+e|edition unconfirmed))\s+ch\.\s*(\d+)\s*(?:[–—-]\s*(.*))?$/i.exec(String(title||'').trim());
-    return m?{edition:m[1],label:'Ch. '+m[2]+(m[3]?' · '+m[3]:''),chapter:Number(m[2])}:{edition:'',label:String(title||''),chapter:0};
-  }
   function sourceIndex(chapters){
     const details=document.createElement('details'),heading=document.createElement('summary');
     details.dataset.readerMetadata='source-index';details.className='law-source-index';heading.textContent='Harrison chapters (P005)';details.append(heading);
@@ -304,7 +299,7 @@ window.HazzardLawCards = (() => {
       for(const {number,title} of [...chapters].sort((a,b)=>a.number.localeCompare(b.number,'en',{numeric:true}))){
         const li=document.createElement('li'),a=document.createElement('a');
         a.href='?chapter='+encodeURIComponent(number);
-        a.textContent=title.replace(/^Harrison 22e · /,'');
+        a.textContent=HazzardChapterLabel(number,title);
         li.append(a);list.append(li);
       }
       details.append(list);
@@ -389,9 +384,8 @@ window.HazzardLawCards = (() => {
       const {cards} = await read();
       harrisonIndex = cards.filter(c => isHarrisonCard(c) && teaches(c)).map(card => {
         const bullets = card.bullets.map(b => formatBulletPart(b.replace(/<[^>]+>/g, ''), true));
-        // Listed under "Harrison lessons": the row names edition and chapter only.
-        const parts = harrisonParts(card.studyTitle || card.title);
-        return {title:parts.edition ? parts.edition.replace(/^Harrison\s+/i, '') + ' · ' + parts.label : parts.label, href:sourceURL(card.id, true),
+        // Listed under "Harrison lessons" with the one chapter label (HazzardChapterLabel, reader-app.js).
+        return {title:HazzardChapterLabel('', card.studyTitle || card.title), href:sourceURL(card.id, true),
            passages:[...new Set([card.studyTitle || card.title,card.title,...bullets])]};
       });
     }

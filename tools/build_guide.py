@@ -238,17 +238,16 @@ def steps(page, url):
            420, [save_button, restore_button], [])
 
     go('?stats=1#weak-spots')
-    topic=page.locator('[data-weak-topic]').first
-    if topic.count():
-        topic.click()
-        target=box(page,'.weak-topic-start')
-    else:
-        target=box(page,'.weak-empty')
+    topic=page.locator('#weak-spots a.topic-performance-row').first
+    fold=page.locator('#weak-spots details.weak-concepts').first
+    if fold.count():
+        fold.locator('summary').click()
+    target=box(page,'#weak-spots a.topic-performance-row') if topic.count() else box(page,'.weak-empty')
     yield ('Review Weak spots',
-           'Open Weak spots from Practice. A topic appears once it has 20 answers and 10 misses. Tap the topic to work through its questions, or tap its arrow for concepts missed more than once.',
-           580, [box(page,'#weak-spots .directory-types'), target], [])
-    if topic.count():
-        page.locator('.weak-concepts:visible a').first.click()
+           'Open Weak spots from Practice. Topics are ranked as in Progress, lowest first-try percentage first, once they have 10 answers. Tap a topic to redo the questions you missed; open Concept cards for concepts missed more than once.',
+           580, [box(page,'#weak-spots .topic-pool'), target], [])
+    if fold.count():
+        page.locator('.weak-concepts[open] a').first.click()
         page.locator('.mistake-card h1').wait_for()
         yield (None,'A Weak spots concept card',HEIGHT,[box(page,'.mistake-card h1')],[])
     else:
