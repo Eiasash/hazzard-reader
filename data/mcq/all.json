@@ -804,7 +804,7 @@
       1
     ],
     "t": "2020-Subspec",
-    "explanation": "**Recombinant zoster vaccine reduces shingles and postherpetic neuralgia in adults aged 50 and older.** Nearly all older adults harbor latent varicella-zoster virus from childhood chickenpox, so risk rises independently of household exposure. Prior chickenpox testing is unnecessary before giving two doses 2 to 6 months apart.\n\n**A. No need after chickenpox.** Childhood chickenpox leaves latent virus that later reactivates as shingles. Prior infection makes zoster vaccination protective rather than unnecessary.\n**B. Reduces postherpetic neuralgia risk.** Recombinant zoster vaccine prevents over 90% of shingles and postherpetic neuralgia (Hazzard 7e, p. 1998). At age 67, the patient's wife qualifies immediately for two vaccine doses.\n**C. More important if immunosuppressed.** Older live zoster vaccines were contraindicated in severe immunosuppression. Current guidelines recommend recombinant zoster vaccine from age 19 for immunocompromised adults.\n**D. Wait until older age.** Herpes zoster incidence already climbs steadily starting around age 50. Delaying vaccination leaves adults unprotected during a period of rising risk.",
+    "explanation": "**Recombinant zoster vaccine reduces shingles and postherpetic neuralgia in adults aged 50 and older.** Nearly all older adults harbor latent varicella-zoster virus from childhood chickenpox, so risk rises independently of household exposure. Prior chickenpox testing is unnecessary before giving two doses 2 to 6 months apart.\n\n**A. No need after chickenpox.** Childhood chickenpox leaves latent virus that later reactivates as shingles. Prior infection makes zoster vaccination protective rather than unnecessary.\n**B. Reduces postherpetic neuralgia risk.** Recombinant zoster vaccine prevents over 90% of shingles and postherpetic neuralgia (Hazzard 7e, p. 1998). At age 67, the patient's wife qualifies immediately for two vaccine doses.\n**C. More important if immunosuppressed.** Older live zoster vaccines were contraindicated in severe immunosuppression. Current guidelines recommend recombinant zoster vaccine from age 19 for immunocompromised adults.\n**D. Wait until older age.** Herpes zoster incidence already climbs steadily starting around age 50. Delaying vaccination leaves adults unprotected during a period of rising risk.\n\nTrap: Past chickenpox looks like a reason to skip the vaccine, but it leaves latent virus that later reactivates as shingles, which is exactly what vaccination protects against.",
     "ref": "Hazzard 7e · p. 1998",
     "images": [],
     "topic": 44,
@@ -876,6 +876,9 @@
             0
           ]
         ]
+      },
+      {
+        "text": "\nTrap: Past chickenpox looks like a reason to skip the vaccine, but it leaves latent virus that later reactivates as shingles, which is exactly what vaccination protects against."
       }
     ]
   },
@@ -895,7 +898,7 @@
       0
     ],
     "t": "2020-Subspec",
-    "explanation": "**The largest absolute GFR drop occurs at low creatinine due to their inverse hyperbolic relationship.** At steady state, each doubling of serum creatinine roughly halves creatinine clearance. Consequently, even a modest creatinine rise from baseline in older adults reflects substantial renal loss.\n\n**A. Creatinine 0.8 to 1.5 mg/dL.** In an 80-year-old weighing 65 kg, clearance drops from 58 to 31 mL/min.\n**B. Creatinine 1.5 to 3 mg/dL.** Doubling creatinine from 1.5 to 3 halves clearance from 31 to 15 mL/min.\n**C. Creatinine 3 to 5.5 mg/dL.** A creatinine jump from 3 to 5.5 lowers clearance from 15 to 8 mL/min.\n**D. Similar GFR drop each time.** Equal relative doublings halve clearance proportionally rather than equally in absolute terms.",
+    "explanation": "**The largest absolute GFR drop occurs at low creatinine due to their inverse hyperbolic relationship.** At steady state, each doubling of serum creatinine roughly halves creatinine clearance. Consequently, even a modest creatinine rise from baseline in older adults reflects substantial renal loss.\n\n**A. Creatinine 0.8 to 1.5 mg/dL.** In an 80-year-old weighing 65 kg, clearance drops from 58 to 31 mL/min.\n**B. Creatinine 1.5 to 3 mg/dL.** Doubling creatinine from 1.5 to 3 halves clearance from 31 to 15 mL/min.\n**C. Creatinine 3 to 5.5 mg/dL.** A creatinine jump from 3 to 5.5 lowers clearance from 15 to 8 mL/min.\n**D. Similar GFR drop each time.** Equal relative doublings halve clearance proportionally rather than equally in absolute terms.\n\nTrap: The biggest creatinine jump looks like the biggest loss, but creatinine and GFR are inversely related: the first rise from 0.8 to 1.5 costs the most clearance (58 to 31 mL/min).",
     "ref": "Hazzard 7e · Figure 86-1",
     "images": [],
     "topic": 24,
@@ -961,6 +964,9 @@
             0
           ]
         ]
+      },
+      {
+        "text": "\nTrap: The biggest creatinine jump looks like the biggest loss, but creatinine and GFR are inversely related: the first rise from 0.8 to 1.5 costs the most clearance (58 to 31 mL/min)."
       }
     ]
   },
@@ -1522,7 +1528,7 @@
       3
     ],
     "t": "2020-Subspec",
-    "explanation": "**Abruptly stopping opioids in dependent patients precipitates withdrawal and severe pain, so taper gradually.** Physical dependence is an expected physiologic adaptation to chronic opioid use, distinct from addiction and tolerance. Pure opioid agonists have no analgesic ceiling, and constipation persists without tolerance.\n\n**A. Tolerance to constipation.** Constipation persists without tolerance in nearly all patients taking chronic strong opioids.\n**B. Analgesic ceiling effect.** Pure opioid agonists such as morphine have no analgesic ceiling dose limiting titration. Dose escalation is limited only by side effects, whereas combination products carry acetaminophen caps.\n**C. Pseudoaddiction from nonorganic causes.** Pseudoaddiction reflects drug-seeking driven by undertreated physical pain rather than nonorganic overuse.\n**D. Withdrawal on abrupt stopping.** Sudden opioid cessation in physically dependent patients triggers withdrawal, worsened pain, and distress (Hazzard 7e, p. 852-853).",
+    "explanation": "**Abruptly stopping opioids in dependent patients precipitates withdrawal and severe pain, so taper gradually.** Physical dependence is an expected physiologic adaptation to chronic opioid use, distinct from addiction and tolerance. Pure opioid agonists have no analgesic ceiling, and constipation persists without tolerance.\n\n**A. Tolerance to constipation.** Constipation persists without tolerance in nearly all patients taking chronic strong opioids.\n**B. Analgesic ceiling effect.** Pure opioid agonists such as morphine have no analgesic ceiling dose limiting titration. Dose escalation is limited only by side effects, whereas combination products carry acetaminophen caps.\n**C. Pseudoaddiction from nonorganic causes.** Pseudoaddiction reflects drug-seeking driven by undertreated physical pain rather than nonorganic overuse.\n**D. Withdrawal on abrupt stopping.** Sudden opioid cessation in physically dependent patients triggers withdrawal, worsened pain, and distress (Hazzard 7e, p. 852-853).\n\nTrap: Constipation is easily assumed to wear off with time, but it persists without tolerance in nearly all patients taking chronic strong opioids.",
     "ref": "Hazzard 7e · p. 852-853",
     "images": [],
     "topic": 14,
@@ -1598,6 +1604,9 @@
             0
           ]
         ]
+      },
+      {
+        "text": "\nTrap: Constipation is easily assumed to wear off with time, but it persists without tolerance in nearly all patients taking chronic strong opioids."
       }
     ]
   },
@@ -1705,7 +1714,7 @@
       3
     ],
     "t": "2020-Subspec",
-    "explanation": "**Digital rectal examination comes first to rule out fecal impaction causing apparent diarrhea.** Impacted stool irritates the rectum so liquid leaks around it, mimicking diarrhea unresponsive to loperamide. Dementia predisposes to fecal impaction, which also causes anorexia and abdominal pain.\n\n**A. Abdominal radiograph.** Plain abdominal radiography evaluates higher colonic fecal loading, obstruction, or distension.\n**B. Clostridioides difficile toxin.** Toxin testing evaluates infectious diarrhea once fecal impaction is excluded. Stool toxin assays miss liquid stool leaking around impacted feces.\n**C. Stool for parasites.** Parasite studies evaluate true chronic diarrhea with relevant exposure history. Parasite testing does not detect overflow incontinence from fecal impaction.\n**D. Digital rectal examination.** Digital rectal examination detects impacted stool with leaking liquid, confirming overflow incontinence (Hazzard 7e, p. 1405).",
+    "explanation": "**Digital rectal examination comes first to rule out fecal impaction causing apparent diarrhea.** Impacted stool irritates the rectum so liquid leaks around it, mimicking diarrhea unresponsive to loperamide. Dementia predisposes to fecal impaction, which also causes anorexia and abdominal pain.\n\n**A. Abdominal radiograph.** Plain abdominal radiography evaluates higher colonic fecal loading, obstruction, or distension.\n**B. Clostridioides difficile toxin.** Toxin testing evaluates infectious diarrhea once fecal impaction is excluded. Stool toxin assays miss liquid stool leaking around impacted feces.\n**C. Stool for parasites.** Parasite studies evaluate true chronic diarrhea with relevant exposure history. Parasite testing does not detect overflow incontinence from fecal impaction.\n**D. Digital rectal examination.** Digital rectal examination detects impacted stool with leaking liquid, confirming overflow incontinence (Hazzard 7e, p. 1405).\n\nTrap: A month of liquid stool unresponsive to loperamide pulls toward C. difficile testing, but in dementia the first step is a rectal examination, because impacted stool leaks liquid around it and mimics diarrhea.",
     "ref": "Hazzard 7e · p. 1405",
     "images": [],
     "topic": 12,
@@ -1771,6 +1780,9 @@
             0
           ]
         ]
+      },
+      {
+        "text": "\nTrap: A month of liquid stool unresponsive to loperamide pulls toward C. difficile testing, but in dementia the first step is a rectal examination, because impacted stool leaks liquid around it and mimics diarrhea."
       }
     ],
     "sourceOptionOrder": true
@@ -1791,7 +1803,7 @@
       3
     ],
     "t": "2020-Subspec",
-    "explanation": "**Persistent nonblanchable maroon or purple intact skin defines a deep tissue pressure injury.** Intense pressure and shear damage muscle at the bone-muscle interface while overlying skin initially stays intact. Formerly termed suspected deep tissue injury, this lesion may evolve rapidly to reveal full depth.\n\n**A. Stage 2 pressure injury.** Stage 2 involves partial-thickness skin loss with exposed dermis or a serum-filled blister.\n**B. Stage 3 pressure injury.** Stage 3 requires an open wound with full-thickness loss and visible fat.\n**C. Unstageable pressure injury.** Unstageable ulcers have full-thickness tissue loss obscured by slough or eschar.\n**D. Suspected deep tissue injury.** Suspected deep tissue injury reflects bone-muscle interface ischemia beneath intact skin (Hazzard 7e, p. 788).",
+    "explanation": "**Persistent nonblanchable maroon or purple intact skin defines a deep tissue pressure injury.** Intense pressure and shear damage muscle at the bone-muscle interface while overlying skin initially stays intact. Formerly termed suspected deep tissue injury, this lesion may evolve rapidly to reveal full depth.\n\n**A. Stage 2 pressure injury.** Stage 2 involves partial-thickness skin loss with exposed dermis or a serum-filled blister.\n**B. Stage 3 pressure injury.** Stage 3 requires an open wound with full-thickness loss and visible fat.\n**C. Unstageable pressure injury.** Unstageable ulcers have full-thickness tissue loss obscured by slough or eschar.\n**D. Suspected deep tissue injury.** Suspected deep tissue injury reflects bone-muscle interface ischemia beneath intact skin (Hazzard 7e, p. 788).\n\nTrap: Dark discoloration suggests an unstageable lesion, but unstageable means full-thickness loss hidden by slough or eschar; intact nonblanchable maroon or purple skin is a deep tissue injury.",
     "ref": "Hazzard 7e · p. 788 · Table 52-1",
     "images": [
       "data/mcq/images/42a4cbc8e274fcbfab5b.png"
@@ -1864,6 +1876,9 @@
             0
           ]
         ]
+      },
+      {
+        "text": "\nTrap: Dark discoloration suggests an unstageable lesion, but unstageable means full-thickness loss hidden by slough or eschar; intact nonblanchable maroon or purple skin is a deep tissue injury."
       }
     ]
   },
@@ -1883,7 +1898,7 @@
       2
     ],
     "t": "2020-Subspec",
-    "explanation": "**Scheduled toileting treats post-hospital incontinence in an ambulatory patient with moderate dementia.** Hospital immobility and diapers often trigger acute incontinence that persists after discharge. Caregiver-led toilet trips every 2 to 3 hours succeed despite cognitive impairment while reversible causes are evaluated.\n\n**A. Pelvic floor muscle training.** Kegel exercises require cognitive capacity, motivation, and repeated practice. Moderate dementia prevents patients from learning and performing this program.\n**B. Oral tolterodine therapy.** Antimuscarinic bladder relaxants can cause urinary retention and delirium in dementia.\n**C. Scheduled toileting.** Staff guide the patient to the toilet regularly without requiring urge recognition (Hazzard 7e, p. 808,815-816).\n**D. External condom catheter.** External catheters increase symptomatic infections and are reserved for intractable incontinence.",
+    "explanation": "**Scheduled toileting treats post-hospital incontinence in an ambulatory patient with moderate dementia.** Hospital immobility and diapers often trigger acute incontinence that persists after discharge. Caregiver-led toilet trips every 2 to 3 hours succeed despite cognitive impairment while reversible causes are evaluated.\n\n**A. Pelvic floor muscle training.** Kegel exercises require cognitive capacity, motivation, and repeated practice. Moderate dementia prevents patients from learning and performing this program.\n**B. Oral tolterodine therapy.** Antimuscarinic bladder relaxants can cause urinary retention and delirium in dementia.\n**C. Scheduled toileting.** Staff guide the patient to the toilet regularly without requiring urge recognition (Hazzard 7e, p. 808,815-816).\n**D. External condom catheter.** External catheters increase symptomatic infections and are reserved for intractable incontinence.\n\nTrap: An antimuscarinic looks like the drug answer for incontinence, but in moderate dementia it can cause urinary retention and delirium; scheduled toileting works without the patient recognizing the urge.",
     "ref": "Hazzard 7e · p. 808,815-816",
     "images": [],
     "topic": 11,
@@ -1954,6 +1969,9 @@
             0
           ]
         ]
+      },
+      {
+        "text": "\nTrap: An antimuscarinic looks like the drug answer for incontinence, but in moderate dementia it can cause urinary retention and delirium; scheduled toileting works without the patient recognizing the urge."
       }
     ]
   },
@@ -2337,7 +2355,7 @@
       0
     ],
     "t": "2020-Subspec",
-    "explanation": "**Frailty independently predicts postoperative pneumonia, delirium, urinary tract infection, institutionalization, and mortality.** Unlike single-organ risk scores, frailty captures reduced multisystem reserve under surgical stress. Preoperative frailty assessment identifies older surgical candidates at high risk for postoperative morbidity.\n\n**A. Postoperative pneumonia risk.** Frailty strongly increases postoperative pneumonia alongside delirium and urinary tract infection (Hazzard 7e, p. 702-703).\n**B. Dialysis at lower GFR.** Frail patients actually initiate dialysis earlier at higher estimated glomerular filtration rates. Earlier dialysis initiation in frail older adults confers no survival or functional benefit.\n**C. Symptomatic cardiovascular events.** Frailty is associated with silent rather than symptomatic cardiovascular disease. Frail older adults frequently harbor subclinical vascular pathology on noninvasive testing.\n**D. Lower glucose and insulin.** Frail older adults exhibit higher baseline and post-load glucose and insulin levels.",
+    "explanation": "**Frailty independently predicts postoperative pneumonia, delirium, urinary tract infection, institutionalization, and mortality.** Unlike single-organ risk scores, frailty captures reduced multisystem reserve under surgical stress. Preoperative frailty assessment identifies older surgical candidates at high risk for postoperative morbidity.\n\n**A. Postoperative pneumonia risk.** Frailty strongly increases postoperative pneumonia alongside delirium and urinary tract infection (Hazzard 7e, p. 702-703).\n**B. Dialysis at lower GFR.** Frail patients actually initiate dialysis earlier at higher estimated glomerular filtration rates. Earlier dialysis initiation in frail older adults confers no survival or functional benefit.\n**C. Symptomatic cardiovascular events.** Frailty is associated with silent rather than symptomatic cardiovascular disease. Frail older adults frequently harbor subclinical vascular pathology on noninvasive testing.\n**D. Lower glucose and insulin.** Frail older adults exhibit higher baseline and post-load glucose and insulin levels.\n\nTrap: Frailty sounds as if it should make every disease louder, but frail older adults more often carry silent cardiovascular disease, and they start dialysis earlier, not later.",
     "ref": "Hazzard 7e · p. 702-703",
     "images": [],
     "topic": 3,
@@ -2408,6 +2426,9 @@
             0
           ]
         ]
+      },
+      {
+        "text": "\nTrap: Frailty sounds as if it should make every disease louder, but frail older adults more often carry silent cardiovascular disease, and they start dialysis earlier, not later."
       }
     ]
   },
@@ -2603,7 +2624,7 @@
       3
     ],
     "t": "2020-Subspec",
-    "explanation": "**A four-point quad cane supports greater weight bearing than a straight cane.** Single-point canes mainly assist balance and partly unload the contralateral leg when held on the opposite side. Non-weight-bearing ambulation requires a standard pick-up walker rather than a rollator.\n\n**A. Straight cane unloading.** A straight cane is held opposite the weak leg to unload it. Holding a cane on the affected side causes an abnormal gait pattern.\n**B. Rollator for non-weight-bearing.** A four-wheeled rollator is unstable and can roll away under full body weight.\n**C. Scooter contraindication.** Active cardiopulmonary disease is actually an indication for a mobility scooter. Motorized scooters restore community mobility for patients who retain upper-extremity control.\n**D. Quad cane weight bearing.** A four-point base increases stability, stands upright alone, and supports greater weight (Hazzard 7e, p. 434).",
+    "explanation": "**A four-point quad cane supports greater weight bearing than a straight cane.** Single-point canes mainly assist balance and partly unload the contralateral leg when held on the opposite side. Non-weight-bearing ambulation requires a standard pick-up walker rather than a rollator.\n\n**A. Straight cane unloading.** A straight cane is held opposite the weak leg to unload it. Holding a cane on the affected side causes an abnormal gait pattern.\n**B. Rollator for non-weight-bearing.** A four-wheeled rollator is unstable and can roll away under full body weight.\n**C. Scooter contraindication.** Active cardiopulmonary disease is actually an indication for a mobility scooter. Motorized scooters restore community mobility for patients who retain upper-extremity control.\n**D. Quad cane weight bearing.** A four-point base increases stability, stands upright alone, and supports greater weight (Hazzard 7e, p. 434).\n\nTrap: A cane does unload the weak leg, but only when held in the opposite hand; holding it on the affected side produces an abnormal gait.",
     "ref": "Hazzard 7e · p. 434 · Table 29-5",
     "images": [],
     "topic": 36,
@@ -2674,6 +2695,9 @@
             0
           ]
         ]
+      },
+      {
+        "text": "\nTrap: A cane does unload the weak leg, but only when held in the opposite hand; holding it on the affected side produces an abnormal gait."
       }
     ]
   },
@@ -2695,7 +2719,7 @@
       3
     ],
     "t": "2020-Subspec",
-    "explanation": "**Fever in a non-catheterized resident suggests urinary infection only with a new localizing sign.** Localizing signs include gross hematuria, urgency, frequency, suprapubic or flank tenderness, and incontinence. Asymptomatic bacteriuria is common, and urinary retention promotes infection while cloudy urine alone is nonspecific.\n\n**A. Gross hematuria.** New visible blood in the urine with fever meets urinary tract infection criteria (Hazzard 7e, p. 1977).\n**B. Prior urosepsis.** Urosepsis three months ago represents past history rather than an acute localizing sign.\n**C. Urinary retention.** Urinary retention causes bladder stasis that strongly predisposes older residents to infection (Hazzard 7e, p. 1977). Relieving obstruction is essential, although retention alone is not a formal antibiotic criterion.\n**D. Cloudy urine.** Changes in urine appearance historically raised clinical suspicion because cloudiness correlates with pyuria (Hazzard 7e, p. 1977).",
+    "explanation": "**Fever in a non-catheterized resident suggests urinary infection only with a new localizing sign.** Localizing signs include gross hematuria, urgency, frequency, suprapubic or flank tenderness, and incontinence. Asymptomatic bacteriuria is common, and urinary retention promotes infection while cloudy urine alone is nonspecific.\n\n**A. Gross hematuria.** New visible blood in the urine with fever meets urinary tract infection criteria (Hazzard 7e, p. 1977).\n**B. Prior urosepsis.** Urosepsis three months ago represents past history rather than an acute localizing sign.\n**C. Urinary retention.** Urinary retention causes bladder stasis that strongly predisposes older residents to infection (Hazzard 7e, p. 1977). Relieving obstruction is essential, although retention alone is not a formal antibiotic criterion.\n**D. Cloudy urine.** Changes in urine appearance historically raised clinical suspicion because cloudiness correlates with pyuria (Hazzard 7e, p. 1977).\n\nTrap: Recent urosepsis raises suspicion, but past history is not an acute localizing sign; fever points to the urinary tract only with a new localizing sign.",
     "ref": "Hazzard 7e · p. 1977",
     "images": [],
     "topic": 27,
@@ -2774,6 +2798,9 @@
             0
           ]
         ]
+      },
+      {
+        "text": "\nTrap: Recent urosepsis raises suspicion, but past history is not an acute localizing sign; fever points to the urinary tract only with a new localizing sign."
       }
     ]
   },
@@ -3065,7 +3092,7 @@
       2
     ],
     "t": "2020-Subspec",
-    "explanation": "**A patient falling while using a rollator should first be observed using the device.** Direct observation checks steering, braking, and whether a safer device or supervision is needed. Four-wheeled rollators are less stable than two-wheeled walkers and can roll forward unexpectedly in severe dementia.\n\n**A. Holter monitor for arrhythmia.** Arrhythmia workup belongs to syncope evaluation rather than mechanical falls. Without loss of consciousness, a 24-hour Holter has low yield.\n**B. Repeat MMSE testing.** Severe dementia is already documented from 3 months ago. Repeating the MMSE cannot show whether rollator use is safe.\n**C. Assess correct rollator use.** Observing walking, turning, and locking checks the likeliest correctable cause of falls (Hazzard 7e, p. 434).\n**D. Brain MRI.** Neuroimaging has low diagnostic utility without focal neurologic deficits. The history describes neither head trauma nor focal signs.",
+    "explanation": "**A patient falling while using a rollator should first be observed using the device.** Direct observation checks steering, braking, and whether a safer device or supervision is needed. Four-wheeled rollators are less stable than two-wheeled walkers and can roll forward unexpectedly in severe dementia.\n\n**A. Holter monitor for arrhythmia.** Arrhythmia workup belongs to syncope evaluation rather than mechanical falls. Without loss of consciousness, a 24-hour Holter has low yield.\n**B. Repeat MMSE testing.** Severe dementia is already documented from 3 months ago. Repeating the MMSE cannot show whether rollator use is safe.\n**C. Assess correct rollator use.** Observing walking, turning, and locking checks the likeliest correctable cause of falls (Hazzard 7e, p. 434).\n**D. Brain MRI.** Neuroimaging has low diagnostic utility without focal neurologic deficits. The history describes neither head trauma nor focal signs.\n\nTrap: Frequent falls invite an arrhythmia workup, but without loss of consciousness a Holter has low yield; first watch him walk, turn and brake with the rollator.",
     "ref": "Hazzard 7e · p. 434",
     "images": [],
     "topic": 4,
@@ -3131,6 +3158,9 @@
             0
           ]
         ]
+      },
+      {
+        "text": "\nTrap: Frequent falls invite an arrhythmia workup, but without loss of consciousness a Holter has low yield; first watch him walk, turn and brake with the rollator."
       }
     ]
   },
@@ -3433,7 +3463,7 @@
       2
     ],
     "t": "2020-Subspec",
-    "explanation": "**A T-score of −3.5 confirms osteoporosis and indicates weekly oral alendronate 70 mg.** Pharmacologic therapy is indicated at any T-score of −2.5 or lower even without prior fractures. Calcium (1200 mg/day total) and vitamin D (at least 800 units/day) provide supportive baseline coverage only.\n\n**A. Calcium 3000 mg daily.** Total recommended calcium intake is about 1200 mg daily, primarily from dietary sources. High supplemental doses above 1200–1500 mg daily raise kidney stone risk without bone benefit.\n**B. Vitamin D 500 units daily.** Adults over age 50 require at least 800–1000 units of vitamin D daily.\n**C. Alendronate 70 mg weekly.** Weekly alendronate 70 mg inhibits osteoclasts and halves hip and vertebral fracture risk (Hazzard 7e, p. 1813-1819).\n**D. No treatment indicated.** Any T-score of −2.5 or lower meets diagnostic criteria for osteoporosis. Osteoporotic bone density requires pharmacologic therapy even without a prior fragility fracture.",
+    "explanation": "**A T-score of −3.5 confirms osteoporosis and indicates weekly oral alendronate 70 mg.** Pharmacologic therapy is indicated at any T-score of −2.5 or lower even without prior fractures. Calcium (1200 mg/day total) and vitamin D (at least 800 units/day) provide supportive baseline coverage only.\n\n**A. Calcium 3000 mg daily.** Total recommended calcium intake is about 1200 mg daily, primarily from dietary sources. High supplemental doses above 1200–1500 mg daily raise kidney stone risk without bone benefit.\n**B. Vitamin D 500 units daily.** Adults over age 50 require at least 800–1000 units of vitamin D daily.\n**C. Alendronate 70 mg weekly.** Weekly alendronate 70 mg inhibits osteoclasts and halves hip and vertebral fracture risk (Hazzard 7e, p. 1813-1819).\n**D. No treatment indicated.** Any T-score of −2.5 or lower meets diagnostic criteria for osteoporosis. Osteoporotic bone density requires pharmacologic therapy even without a prior fragility fracture.\n\nTrap: Calcium and vitamin D feel like the safe first step, but they are supportive only: a T-score of −3.5 needs alendronate, and calcium above 1200–1500 mg daily adds kidney stone risk without bone benefit.",
     "ref": "Hazzard 7e · p. 1813-1819",
     "images": [
       "data/mcq/images/c86f9b50229651697177.png"
@@ -3501,6 +3531,9 @@
             0
           ]
         ]
+      },
+      {
+        "text": "\nTrap: Calcium and vitamin D feel like the safe first step, but they are supportive only: a T-score of −3.5 needs alendronate, and calcium above 1200–1500 mg daily adds kidney stone risk without bone benefit."
       }
     ],
     "sourceOptionOrder": true
@@ -3621,7 +3654,7 @@
       3
     ],
     "t": "2020-Subspec",
-    "explanation": "**Gradual worsening over months to years is a core criterion for probable Alzheimer dementia.** Diagnosis also requires an insidious onset plus initial amnestic or nonamnestic cognitive deficits. Clinicians must exclude substantial cerebrovascular disease, Lewy body features, and other active causes.\n\n**A. Brain atrophy on CT.** Generalized atrophy on CT is common in normal aging and many disorders.\n**B. Depressed affect.** Depressed affect is not a diagnostic criterion for Alzheimer disease. Mood symptoms occur in over 30% of patients and independently impair concentration.\n**C. Impaired attention.** Inattention appears in Alzheimer disease, depression, sleep disorders, and medication effects.\n**D. Gradual cognitive worsening.** Insidious onset with progressive worsening over months to years defines Alzheimer dementia (Hazzard 7e, p. 993,998,999,1011).",
+    "explanation": "**Gradual worsening over months to years is a core criterion for probable Alzheimer dementia.** Diagnosis also requires an insidious onset plus initial amnestic or nonamnestic cognitive deficits. Clinicians must exclude substantial cerebrovascular disease, Lewy body features, and other active causes.\n\n**A. Brain atrophy on CT.** Generalized atrophy on CT is common in normal aging and many disorders.\n**B. Depressed affect.** Depressed affect is not a diagnostic criterion for Alzheimer disease. Mood symptoms occur in over 30% of patients and independently impair concentration.\n**C. Impaired attention.** Inattention appears in Alzheimer disease, depression, sleep disorders, and medication effects.\n**D. Gradual cognitive worsening.** Insidious onset with progressive worsening over months to years defines Alzheimer dementia (Hazzard 7e, p. 993,998,999,1011).\n\nTrap: Atrophy on CT looks like objective support for Alzheimer disease, but it is common in normal aging and many disorders; the diagnostic criterion is gradual worsening over months to years.",
     "ref": "Hazzard 7e · p. 993,998,999,1011",
     "images": [],
     "topic": 6,
@@ -3687,6 +3720,9 @@
             0
           ]
         ]
+      },
+      {
+        "text": "\nTrap: Atrophy on CT looks like objective support for Alzheimer disease, but it is common in normal aging and many disorders; the diagnostic criterion is gradual worsening over months to years."
       }
     ]
   },
@@ -4250,7 +4286,7 @@
       2
     ],
     "t": "2020-Subspec",
-    "explanation": "**Combining venlafaxine with tramadol risks serotonin syndrome, requiring analgesic review before starting antidepressants.** Tramadol inhibits serotonin reuptake and triggers myoclonus, agitation, hyperpyrexia, and hypertension with SSRIs or SNRIs. Clinicians must also directly assess depressed older adults for suicidal ideation, intent, and lethal means.\n\n**A. Renal failure contraindicates mirtazapine.** Reduced GFR lowers mirtazapine clearance by 30%, requiring dose reduction rather than avoidance.\n**B. SSRIs raise geriatric suicide risk.** Antidepressant suicidality warnings apply to children and young adults rather than older adults. Antidepressants actually reduce suicidal thoughts and behaviors in patients aged 65 and older.\n**C. Venlafaxine plus tramadol interaction.** Venlafaxine and tramadol both block serotonin reuptake, increasing serotonin syndrome risk (Hazzard 7e, p. 1077-1078). New agitation, myoclonus, fever, or hypertension after combining them warrants urgent evaluation.\n**D. Psychotherapy lacks significant benefit.** Cognitive behavioral and interpersonal therapies produce lasting mood improvements in older adults.",
+    "explanation": "**Combining venlafaxine with tramadol risks serotonin syndrome, requiring analgesic review before starting antidepressants.** Tramadol inhibits serotonin reuptake and triggers myoclonus, agitation, hyperpyrexia, and hypertension with SSRIs or SNRIs. Clinicians must also directly assess depressed older adults for suicidal ideation, intent, and lethal means.\n\n**A. Renal failure contraindicates mirtazapine.** Reduced GFR lowers mirtazapine clearance by 30%, requiring dose reduction rather than avoidance.\n**B. SSRIs raise geriatric suicide risk.** Antidepressant suicidality warnings apply to children and young adults rather than older adults. Antidepressants actually reduce suicidal thoughts and behaviors in patients aged 65 and older.\n**C. Venlafaxine plus tramadol interaction.** Venlafaxine and tramadol both block serotonin reuptake, increasing serotonin syndrome risk (Hazzard 7e, p. 1077-1078). New agitation, myoclonus, fever, or hypertension after combining them warrants urgent evaluation.\n**D. Psychotherapy lacks significant benefit.** Cognitive behavioral and interpersonal therapies produce lasting mood improvements in older adults.\n\nTrap: The antidepressant suicidality warning comes to mind, but it applies to children and young adults; in patients aged 65 and older antidepressants reduce suicidal thoughts and behaviors.",
     "ref": "Hazzard 7e · p. 1077-1078",
     "images": [],
     "topic": 7,
@@ -4316,6 +4352,9 @@
             0
           ]
         ]
+      },
+      {
+        "text": "\nTrap: The antidepressant suicidality warning comes to mind, but it applies to children and young adults; in patients aged 65 and older antidepressants reduce suicidal thoughts and behaviors."
       }
     ]
   },
@@ -4335,7 +4374,7 @@
       0
     ],
     "t": "2020-Subspec",
-    "explanation": "**SSRIs improve behavioral symptoms of behavioral-variant frontotemporal dementia, including carbohydrate cravings and compulsions.** Onset typically occurs in midlife with disinhibition, hyperorality, loss of empathy, and executive decline. Because verbal memory and visuospatial skills remain spared, MMSE scores often stay high.\n\n**A. Treatment with SSRIs.** Cortical serotonergic innervation is lost in many patients with FTD (Hazzard 7e, p. 1040).\n**B. Cholinesterase inhibitors.** Cholinergic pathways are relatively spared in FTD, so these drugs worsen agitation.\n**C. Atypical antipsychotics.** Atypical antipsychotics are reserved for severe delusions rather than first-line care.\n**D. Psychiatric disorder given normal MMSE.** Behavioral-variant FTD typically begins in midlife and mimics psychiatric illness. High MMSE scores are expected because MMSE barely assesses executive or social cognition.",
+    "explanation": "**SSRIs improve behavioral symptoms of behavioral-variant frontotemporal dementia, including carbohydrate cravings and compulsions.** Onset typically occurs in midlife with disinhibition, hyperorality, loss of empathy, and executive decline. Because verbal memory and visuospatial skills remain spared, MMSE scores often stay high.\n\n**A. Treatment with SSRIs.** Cortical serotonergic innervation is lost in many patients with FTD (Hazzard 7e, p. 1040).\n**B. Cholinesterase inhibitors.** Cholinergic pathways are relatively spared in FTD, so these drugs worsen agitation.\n**C. Atypical antipsychotics.** Atypical antipsychotics are reserved for severe delusions rather than first-line care.\n**D. Psychiatric disorder given normal MMSE.** Behavioral-variant FTD typically begins in midlife and mimics psychiatric illness. High MMSE scores are expected because MMSE barely assesses executive or social cognition.\n\nTrap: Dementia reflexively prompts a cholinesterase inhibitor, but cholinergic pathways are relatively spared in frontotemporal dementia and these drugs worsen agitation; SSRIs target its behavioral symptoms.",
     "ref": "Hazzard 7e · p. 1040",
     "images": [],
     "topic": 6,
@@ -4401,6 +4440,9 @@
             0
           ]
         ]
+      },
+      {
+        "text": "\nTrap: Dementia reflexively prompts a cholinesterase inhibitor, but cholinergic pathways are relatively spared in frontotemporal dementia and these drugs worsen agitation; SSRIs target its behavioral symptoms."
       }
     ]
   },
@@ -4420,7 +4462,7 @@
       1
     ],
     "t": "2020-Subspec",
-    "explanation": "**First-line therapy for simple cystitis includes 5-day nitrofurantoin, 3-day trimethoprim-sulfamethoxazole, or single-dose fosfomycin.** Dysuria with positive leukocytes and nitrites without fever or flank pain indicates lower-tract infection. Send a urine culture in older adults and reserve fluoroquinolones.\n\n**A. Ciprofloxacin for 7 days.** Fluoroquinolones are second-line for simple cystitis because of resistance and serious adverse effects.\n**B. Nitrofurantoin for 5 days.** Nitrofurantoin 100 mg twice daily for five days is first-line against Escherichia coli (Hazzard 7e, p. 1981).\n**C. Trimethoprim-sulfamethoxazole for 7 days.** Trimethoprim-sulfamethoxazole is first-line, but uncomplicated cystitis in women requires only three days. Seven-day courses treat men, and empiric use requires local resistance below 20%.\n**D. Fosfomycin for 3 days.** Fosfomycin treats simple cystitis as a single 3 g oral dose. Multi-dose courses are reserved for resistant organisms or when alternative agents fail.",
+    "explanation": "**First-line therapy for simple cystitis includes 5-day nitrofurantoin, 3-day trimethoprim-sulfamethoxazole, or single-dose fosfomycin.** Dysuria with positive leukocytes and nitrites without fever or flank pain indicates lower-tract infection. Send a urine culture in older adults and reserve fluoroquinolones.\n\n**A. Ciprofloxacin for 7 days.** Fluoroquinolones are second-line for simple cystitis because of resistance and serious adverse effects.\n**B. Nitrofurantoin for 5 days.** Nitrofurantoin 100 mg twice daily for five days is first-line against Escherichia coli (Hazzard 7e, p. 1981).\n**C. Trimethoprim-sulfamethoxazole for 7 days.** Trimethoprim-sulfamethoxazole is first-line, but uncomplicated cystitis in women requires only three days. Seven-day courses treat men, and empiric use requires local resistance below 20%.\n**D. Fosfomycin for 3 days.** Fosfomycin treats simple cystitis as a single 3 g oral dose. Multi-dose courses are reserved for resistant organisms or when alternative agents fail.\n\nTrap: Trimethoprim-sulfamethoxazole and fosfomycin are first-line drugs, but the courses offered are wrong: uncomplicated cystitis needs 3 days of trimethoprim-sulfamethoxazole or a single 3 g dose of fosfomycin.",
     "ref": "Hazzard 7e · p. 1981 · Table 127-6",
     "images": [],
     "topic": 27,
@@ -4492,6 +4534,9 @@
             0
           ]
         ]
+      },
+      {
+        "text": "\nTrap: Trimethoprim-sulfamethoxazole and fosfomycin are first-line drugs, but the courses offered are wrong: uncomplicated cystitis needs 3 days of trimethoprim-sulfamethoxazole or a single 3 g dose of fosfomycin."
       }
     ]
   },
@@ -4599,7 +4644,7 @@
       3
     ],
     "t": "2020-Subspec",
-    "explanation": "**A CURB-65 score of 4 or 5 predicts mortality exceeding 40% in community pneumonia.** CURB-65 scores one point each for confusion, BUN >20 mg/dL, respiratory rate >=30/min, low blood pressure, and age >=65. Scores of 0–1 indicate low risk, 2 intermediate (9.2%), and 3 high (15%).\n\n**A. Less than 5%.** Mortality below 5% corresponds to a CURB-65 score of 0 or 1.\n**B. 5% to 10%.** Mortality between 5% and 10% matches an intermediate CURB-65 score of 2.\n**C. 20%.** A CURB-65 score of 3 carries roughly 15% mortality. Having all five risk factors predicts much higher mortality than 20%.\n**D. More than 40%.** CURB-65 scores of 4 (41.5%) and 5 (57%) both exceed 40% mortality (Hazzard 7e, p. 1964).",
+    "explanation": "**A CURB-65 score of 4 or 5 predicts mortality exceeding 40% in community pneumonia.** CURB-65 scores one point each for confusion, BUN >20 mg/dL, respiratory rate >=30/min, low blood pressure, and age >=65. Scores of 0–1 indicate low risk, 2 intermediate (9.2%), and 3 high (15%).\n\n**A. Less than 5%.** Mortality below 5% corresponds to a CURB-65 score of 0 or 1.\n**B. 5% to 10%.** Mortality between 5% and 10% matches an intermediate CURB-65 score of 2.\n**C. 20%.** A CURB-65 score of 3 carries roughly 15% mortality. Having all five risk factors predicts much higher mortality than 20%.\n**D. More than 40%.** CURB-65 scores of 4 (41.5%) and 5 (57%) both exceed 40% mortality (Hazzard 7e, p. 1964).\n\nTrap: A score of 3 carries about 15% mortality, so 20% looks close, but this patient meets all five CURB-65 criteria, and scores of 4 and 5 predict over 40%.",
     "ref": "Hazzard 7e · p. 1964 · Table 126-4",
     "images": [
       "data/mcq/images/4b9c9677f6c738863c9e.png"
@@ -4674,6 +4719,9 @@
             0
           ]
         ]
+      },
+      {
+        "text": "\nTrap: A score of 3 carries about 15% mortality, so 20% looks close, but this patient meets all five CURB-65 criteria, and scores of 4 and 5 predict over 40%."
       }
     ]
   },
@@ -4968,7 +5016,7 @@
       0
     ],
     "t": "2020-Subspec",
-    "explanation": "**Physical exercise slows brain aging by preserving brain volume and stimulating neurogenesis.** In trials, aerobic training enlarged the hippocampus by 2%, reversing 1 to 2 years of loss. Intellectual leisure and controlling vascular risk factors also protect cognition.\n\n**A. Exercise preserves brain volume.** Aerobic exercise enlarges hippocampal volume and raises BDNF to support neurogenesis (Hazzard 7e, p. 929).\n**B. Mental leisure relieves only loneliness.** Intellectual and outdoor leisure activities stimulate neurogenesis, synaptic plasticity, and cognitive reserve.\n**C. High-protein diet improves brain health.** High-protein diets do not specifically protect the aging brain. Brain health favors modestly reduced calories with produce, unsaturated fats, and polyphenols.\n**D. Vascular control protects only heart.** Treating hypertension, diabetes, and hyperlipidemia protects both heart and brain. Shared vascular risk factors drive stroke, vascular cognitive impairment, and dementia.",
+    "explanation": "**Physical exercise slows brain aging by preserving brain volume and stimulating neurogenesis.** In trials, aerobic training enlarged the hippocampus by 2%, reversing 1 to 2 years of loss. Intellectual leisure and controlling vascular risk factors also protect cognition.\n\n**A. Exercise preserves brain volume.** Aerobic exercise enlarges hippocampal volume and raises BDNF to support neurogenesis (Hazzard 7e, p. 929).\n**B. Mental leisure relieves only loneliness.** Intellectual and outdoor leisure activities stimulate neurogenesis, synaptic plasticity, and cognitive reserve.\n**C. High-protein diet improves brain health.** High-protein diets do not specifically protect the aging brain. Brain health favors modestly reduced calories with produce, unsaturated fats, and polyphenols.\n**D. Vascular control protects only heart.** Treating hypertension, diabetes, and hyperlipidemia protects both heart and brain. Shared vascular risk factors drive stroke, vascular cognitive impairment, and dementia.\n\nTrap: Vascular risk control sounds like heart medicine only, but hypertension, diabetes and hyperlipidemia also drive stroke, vascular cognitive impairment and dementia.",
     "ref": "Hazzard 7e · p. 929 · Table 62-4",
     "images": [],
     "topic": 0,
@@ -5039,6 +5087,9 @@
             0
           ]
         ]
+      },
+      {
+        "text": "\nTrap: Vascular risk control sounds like heart medicine only, but hypertension, diabetes and hyperlipidemia also drive stroke, vascular cognitive impairment and dementia."
       }
     ]
   },
@@ -5146,7 +5197,7 @@
       2
     ],
     "t": "2020-Subspec",
-    "explanation": "**Beers Criteria note Z-drugs offer only minimal reduction in time to fall asleep.** Zolpidem, zaleplon, and eszopiclone carry risks of delirium, falls, fractures, hospitalizations, and motor vehicle crashes in older adults. Cognitive behavioral therapy for insomnia is first-line treatment, with safer pharmacologic options if needed.\n\n**A. Fewer falls and fractures.** The Beers Criteria list falls and fractures among adverse events shared with benzodiazepines.\n**B. Lower delirium risk.** Delirium is a recognized harm of Z-drug use in older adults. Zolpidem, zaleplon, and eszopiclone are explicitly avoided when delirium risk exists.\n**C. Slightly shorter sleep latency.** Beers guidance recognizes only a minimal reduction in sleep onset latency.\n**D. Strong improvement in duration.** Improvement in total sleep duration with Z-drugs is also minimal.",
+    "explanation": "**Beers Criteria note Z-drugs offer only minimal reduction in time to fall asleep.** Zolpidem, zaleplon, and eszopiclone carry risks of delirium, falls, fractures, hospitalizations, and motor vehicle crashes in older adults. Cognitive behavioral therapy for insomnia is first-line treatment, with safer pharmacologic options if needed.\n\n**A. Fewer falls and fractures.** The Beers Criteria list falls and fractures among adverse events shared with benzodiazepines.\n**B. Lower delirium risk.** Delirium is a recognized harm of Z-drug use in older adults. Zolpidem, zaleplon, and eszopiclone are explicitly avoided when delirium risk exists.\n**C. Slightly shorter sleep latency.** Beers guidance recognizes only a minimal reduction in sleep onset latency.\n**D. Strong improvement in duration.** Improvement in total sleep duration with Z-drugs is also minimal.\n\nTrap: Z-drugs are often seen as the safer alternative to benzodiazepines, but the Beers Criteria list falls, fractures and delirium as shared harms; their only gain is a minimal reduction in time to fall asleep.",
     "ref": "2019 AGS Beers Criteria / Pocket Guide",
     "images": [],
     "topic": 13,
@@ -5218,6 +5269,9 @@
             0
           ]
         ]
+      },
+      {
+        "text": "\nTrap: Z-drugs are often seen as the safer alternative to benzodiazepines, but the Beers Criteria list falls, fractures and delirium as shared harms; their only gain is a minimal reduction in time to fall asleep."
       }
     ]
   },
@@ -6978,7 +7032,7 @@
       1
     ],
     "t": "2020-Subspec",
-    "explanation": "**The Norton Scale assesses physical condition, mental condition, activity, mobility, and incontinence.** Each domain scores 1 to 4 for a total of 5 to 20, with scores of 14 or less indicating pressure ulcer risk. By contrast, the Braden Scale uses six subscales including nutrition.\n\n**A. Age, weight, height, protein.** The Norton Scale contains no demographics, body measurements, or laboratory values.\n**B. Physical, mental, activity, mobility, continence.** Physical condition, mental status, activity, mobility, and incontinence form the five Norton items (Hazzard 7e, p. 787).\n**C. Age, weight, protein, function.** Age and body measurements are excluded from the Norton Scale. Nutrition belongs to the Braden Scale, and this choice omits mental condition and incontinence.\n**D. Comorbidities, cognition, lymphocyte count.** Mental condition is a Norton item, whereas comorbidities and blood tests are excluded.",
+    "explanation": "**The Norton Scale assesses physical condition, mental condition, activity, mobility, and incontinence.** Each domain scores 1 to 4 for a total of 5 to 20, with scores of 14 or less indicating pressure ulcer risk. By contrast, the Braden Scale uses six subscales including nutrition.\n\n**A. Age, weight, height, protein.** The Norton Scale contains no demographics, body measurements, or laboratory values.\n**B. Physical, mental, activity, mobility, continence.** Physical condition, mental status, activity, mobility, and incontinence form the five Norton items (Hazzard 7e, p. 787).\n**C. Age, weight, protein, function.** Age and body measurements are excluded from the Norton Scale. Nutrition belongs to the Braden Scale, and this choice omits mental condition and incontinence.\n**D. Comorbidities, cognition, lymphocyte count.** Mental condition is a Norton item, whereas comorbidities and blood tests are excluded.\n\nTrap: Nutrition and function sound like pressure-ulcer risk items, but nutrition belongs to the Braden Scale; Norton scores physical and mental condition, activity, mobility and incontinence.",
     "ref": "Hazzard 7e · p. 787",
     "images": [],
     "topic": 10,
@@ -7044,6 +7098,9 @@
             0
           ]
         ]
+      },
+      {
+        "text": "\nTrap: Nutrition and function sound like pressure-ulcer risk items, but nutrition belongs to the Braden Scale; Norton scores physical and mental condition, activity, mobility and incontinence."
       }
     ]
   },
@@ -7250,7 +7307,7 @@
       1
     ],
     "t": "2020-Subspec",
-    "explanation": "**Over three vascular risk factors accelerated Alzheimer cognitive decline, especially in APOE ε4 carriers.** In Lee et al.'s 3-year cohort of 330 patients, decline showed no significant effect in APOE ε4 non-carriers. No single factor drove progression, as the risk was cumulative across eight vascular factors.\n\n**A. Three factors, only non-carriers.** Faster cognitive decline occurred in APOE ε4 carriers rather than non-carriers. Exactly three risk factors also showed no significant difference from none.\n**B. Faster decline, more in carriers.** Cumulative vascular risk factors sped cognitive decline in Alzheimer disease. APOE ε4 carriers were especially vulnerable and declined faster overall.\n**C. Effect only after 3 years.** Three years was the total follow-up period with yearly cognitive assessments. Study results reflected cumulative change over time rather than delayed onset.\n**D. 13–15 point MMSE drop.** Having over three risk factors added roughly one MMSE point of decline.",
+    "explanation": "**Over three vascular risk factors accelerated Alzheimer cognitive decline, especially in APOE ε4 carriers.** In Lee et al.'s 3-year cohort of 330 patients, decline showed no significant effect in APOE ε4 non-carriers. No single factor drove progression, as the risk was cumulative across eight vascular factors.\n\n**A. Three factors, only non-carriers.** Faster cognitive decline occurred in APOE ε4 carriers rather than non-carriers. Exactly three risk factors also showed no significant difference from none.\n**B. Faster decline, more in carriers.** Cumulative vascular risk factors sped cognitive decline in Alzheimer disease. APOE ε4 carriers were especially vulnerable and declined faster overall.\n**C. Effect only after 3 years.** Three years was the total follow-up period with yearly cognitive assessments. Study results reflected cumulative change over time rather than delayed onset.\n**D. 13–15 point MMSE drop.** Having over three risk factors added roughly one MMSE point of decline.\n\nTrap: The APOE ε4 interaction is easy to reverse: faster decline was in carriers, while non-carriers showed no significant effect.",
     "ref": "Summative Effects of Vascular Risk Factors",
     "images": [],
     "topic": 6,
@@ -7315,6 +7372,9 @@
             0
           ]
         ]
+      },
+      {
+        "text": "\nTrap: The APOE ε4 interaction is easy to reverse: faster decline was in carriers, while non-carriers showed no significant effect."
       }
     ]
   },
@@ -7689,7 +7749,7 @@
       2
     ],
     "t": "2020-Subspec",
-    "explanation": "**Inattention is the hallmark feature of delirium, whereas dementia preserves attention until late stages.** Alongside acute onset, disorganized thinking, and altered consciousness (such as drowsiness), inattention completes the diagnostic CAM algorithm. Because prior cognitive status is unknown here, collateral history from his caregiver is essential to confirm acute onset.\n\n**A. Memory impairment.** Memory loss occurs commonly in delirium, prominently in dementia, and mildly in depression.\n**B. Low mood.** Low mood aligns with his history of depression and often masks hypoactive delirium.\n**C. Impaired concentration.** Losing conversational focus and giving irrelevant answers indicate inattention, the essential delirium feature (Hazzard 7e, p. 713-714).\n**D. Disorientation to place and time.** Disorientation to place and time is common in delirium, but lacks diagnostic specificity.",
+    "explanation": "**Inattention is the hallmark feature of delirium, whereas dementia preserves attention until late stages.** Alongside acute onset, disorganized thinking, and altered consciousness (such as drowsiness), inattention completes the diagnostic CAM algorithm. Because prior cognitive status is unknown here, collateral history from his caregiver is essential to confirm acute onset.\n\n**A. Memory impairment.** Memory loss occurs commonly in delirium, prominently in dementia, and mildly in depression.\n**B. Low mood.** Low mood aligns with his history of depression and often masks hypoactive delirium.\n**C. Impaired concentration.** Losing conversational focus and giving irrelevant answers indicate inattention, the essential delirium feature (Hazzard 7e, p. 713-714).\n**D. Disorientation to place and time.** Disorientation to place and time is common in delirium, but lacks diagnostic specificity.\n\nTrap: Disorientation is common in delirium and feels diagnostic, but it lacks specificity; inattention is the hallmark that separates delirium from dementia.",
     "ref": "Hazzard 7e · p. 713-714",
     "images": [],
     "topic": 5,
@@ -7760,6 +7820,9 @@
             0
           ]
         ]
+      },
+      {
+        "text": "\nTrap: Disorientation is common in delirium and feels diagnostic, but it lacks specificity; inattention is the hallmark that separates delirium from dementia."
       }
     ]
   },
@@ -7779,7 +7842,7 @@
       0
     ],
     "t": "2020-Subspec",
-    "explanation": "**בפרסום ״בני 65+ בישראל 2018״ היו כ-30% מבני 65 ומעלה רשומים בשירותים החברתיים.** מדדי רישום בשירותים חברתיים, גמלת סיעוד, אשפוז מוסדי ומענק חימום נבדלים בקבוצות הייחוס. עם מעבר הטיפול בגמלת הסיעוד לביטוח הלאומי, ירד שיעור הרשומים ל-16.3% בסוף 2023.\n\n**א. 30% רשומים בשירותים חברתיים.** בנתוני 2015 נרשמו כ-283,200 בני 65 ומעלה בשירותים החברתיים, שהם 30.2%.\n**ב. 42% זכאי חוק סיעוד.** בפרסום דווחו כ-16.2% זכאי גמלת סיעוד מקרב גיל הפרישה, ולא 42%.\n**ג. 8% במוסדות סיעודיים.** בפרסום שהו רק כ-2% מבני 65 ומעלה במסגרות מוסדיות מכל הסוגים.\n**ד. 1% מקבלים מענק חימום.** שיעור מקבלי מענק החימום הגיע לכ-4.9% מקבוצת גיל הפרישה, ולא 1%.\n\nאסמכתא · מאיירס־ג׳וינט־ברוקדייל, בני 65+ בישראל: עובדות ומספרים 2018, עמ׳ 2, 6 ו־13.",
+    "explanation": "**בפרסום ״בני 65+ בישראל 2018״ היו כ-30% מבני 65 ומעלה רשומים בשירותים החברתיים.** מדדי רישום בשירותים חברתיים, גמלת סיעוד, אשפוז מוסדי ומענק חימום נבדלים בקבוצות הייחוס. עם מעבר הטיפול בגמלת הסיעוד לביטוח הלאומי, ירד שיעור הרשומים ל-16.3% בסוף 2023.\n\n**א. 30% רשומים בשירותים חברתיים.** בנתוני 2015 נרשמו כ-283,200 בני 65 ומעלה בשירותים החברתיים, שהם 30.2%.\n**ב. 42% זכאי חוק סיעוד.** בפרסום דווחו כ-16.2% זכאי גמלת סיעוד מקרב גיל הפרישה, ולא 42%.\n**ג. 8% במוסדות סיעודיים.** בפרסום שהו רק כ-2% מבני 65 ומעלה במסגרות מוסדיות מכל הסוגים.\n**ד. 1% מקבלים מענק חימום.** שיעור מקבלי מענק החימום הגיע לכ-4.9% מקבוצת גיל הפרישה, ולא 1%.\n\nמלכודת: קל להעריך ביתר את שיעור הזקנים במוסדות ובגמלת סיעוד: בפרסום שהו במסגרות מוסדיות מכל הסוגים רק כ־2%, וזכאי גמלת הסיעוד היו כ־16.2%.\n\nאסמכתא · מאיירס־ג׳וינט־ברוקדייל, בני 65+ בישראל: עובדות ומספרים 2018, עמ׳ 2, 6 ו־13.",
     "ref": "בני 65+ בישראל",
     "images": [],
     "topic": 35,
@@ -7846,6 +7909,9 @@
         ]
       },
       {
+        "text": "\nמלכודת: קל להעריך ביתר את שיעור הזקנים במוסדות ובגמלת סיעוד: בפרסום שהו במסגרות מוסדיות מכל הסוגים רק כ־2%, וזכאי גמלת הסיעוד היו כ־16.2%."
+      },
+      {
         "text": "\nאסמכתא · מאיירס־ג׳וינט־ברוקדייל, בני 65+ בישראל: עובדות ומספרים 2018, עמ׳ 2, 6 ו־13."
       }
     ]
@@ -7866,7 +7932,7 @@
       1
     ],
     "t": "2020-Subspec",
-    "explanation": "**Normal kidney aging causes rising renal vascular resistance and falling renal blood flow.** Renal blood flow declines roughly 10% per decade as afferent and efferent arteriolar resistance rises. Renal mass decreases mainly in the cortex, whereas proteinuria and hematuria are always pathologic.\n\n**A. Proteinuria from tubular damage.** Proteinuria is never a normal finding of human kidney aging. Proteinuria always warrants diagnostic evaluation for underlying glomerular or tubular disease.\n**B. Higher resistance, lower blood flow.** Afferent and efferent arteriolar resistance increases while renal blood flow drops 10% per decade (Hazzard 7e, p. 1276-1277).\n**C. Hematuria from diabetes and hypertension.** Hematuria indicates pathologic kidney damage rather than normal aging. Diabetes and hypertension are diseases that accelerate loss of renal reserve.\n**D. Mass lost mainly in medulla.** Age-related kidney mass loss occurs predominantly in the renal cortex, not the medulla.",
+    "explanation": "**Normal kidney aging causes rising renal vascular resistance and falling renal blood flow.** Renal blood flow declines roughly 10% per decade as afferent and efferent arteriolar resistance rises. Renal mass decreases mainly in the cortex, whereas proteinuria and hematuria are always pathologic.\n\n**A. Proteinuria from tubular damage.** Proteinuria is never a normal finding of human kidney aging. Proteinuria always warrants diagnostic evaluation for underlying glomerular or tubular disease.\n**B. Higher resistance, lower blood flow.** Afferent and efferent arteriolar resistance increases while renal blood flow drops 10% per decade (Hazzard 7e, p. 1276-1277).\n**C. Hematuria from diabetes and hypertension.** Hematuria indicates pathologic kidney damage rather than normal aging. Diabetes and hypertension are diseases that accelerate loss of renal reserve.\n**D. Mass lost mainly in medulla.** Age-related kidney mass loss occurs predominantly in the renal cortex, not the medulla.\n\nTrap: Kidney mass does fall with age, which makes the medulla option tempting, but the loss is predominantly cortical.",
     "ref": "Hazzard 7e · p. 1276-1277",
     "images": [],
     "topic": 24,
@@ -7941,6 +8007,9 @@
             0
           ]
         ]
+      },
+      {
+        "text": "\nTrap: Kidney mass does fall with age, which makes the medulla option tempting, but the loss is predominantly cortical."
       }
     ]
   },
@@ -8054,7 +8123,7 @@
       2
     ],
     "t": "2020-Subspec",
-    "explanation": "**Constant small-volume dribbling with hesitancy in benign prostatic enlargement indicates overflow incontinence.** Bladder outlet obstruction causes chronic, painless overdistension with continuous small-volume leakage. Ultrasound postvoid residual measurement confirms retention when exceeding 200 mL.\n\n**A. Urge incontinence.** Urge incontinence causes larger-volume leakage driven by a sudden uncontrollable voiding desire.\n**B. Stress incontinence.** Stress incontinence causes brief leakage during coughing, laughing, or physical exertion. Continuous dribbling without an abdominal pressure trigger argues against stress leakage.\n**C. Overflow incontinence.** Prostatic outlet obstruction impairs bladder emptying, causing chronic overdistension and continuous dribbling (Hazzard 7e, p. 806).\n**D. Functional incontinence.** Functional incontinence stems from mobility, cognitive, or environmental barriers blocking toilet access.",
+    "explanation": "**Constant small-volume dribbling with hesitancy in benign prostatic enlargement indicates overflow incontinence.** Bladder outlet obstruction causes chronic, painless overdistension with continuous small-volume leakage. Ultrasound postvoid residual measurement confirms retention when exceeding 200 mL.\n\n**A. Urge incontinence.** Urge incontinence causes larger-volume leakage driven by a sudden uncontrollable voiding desire.\n**B. Stress incontinence.** Stress incontinence causes brief leakage during coughing, laughing, or physical exertion. Continuous dribbling without an abdominal pressure trigger argues against stress leakage.\n**C. Overflow incontinence.** Prostatic outlet obstruction impairs bladder emptying, causing chronic overdistension and continuous dribbling (Hazzard 7e, p. 806).\n**D. Functional incontinence.** Functional incontinence stems from mobility, cognitive, or environmental barriers blocking toilet access.\n\nTrap: Being always wet suggests urge incontinence, but urge leakage is larger-volume after a sudden desire; continuous dribbling with hesitancy in a man with prostatic enlargement is overflow from outlet obstruction.",
     "ref": "Hazzard 7e · p. 806",
     "images": [],
     "topic": 11,
@@ -8128,6 +8197,9 @@
             0
           ]
         ]
+      },
+      {
+        "text": "\nTrap: Being always wet suggests urge incontinence, but urge leakage is larger-volume after a sudden desire; continuous dribbling with hesitancy in a man with prostatic enlargement is overflow from outlet obstruction."
       }
     ]
   },
@@ -8619,7 +8691,7 @@
       2
     ],
     "t": "2020-Subspec",
-    "explanation": "**Anticoagulants such as apixaban do not cause falls but worsen bleeding after a fall.** Fall-inducing drugs act mainly through sedation, orthostatic hypotension, or bradycardia. In atrial fibrillation with fall risk, anticoagulation still generally outweighs bleeding risk because stroke prevention remains paramount.\n\n**A. Amiodarone (antiarrhythmic).** Antiarrhythmics such as amiodarone increase fall risk through sinus node dysfunction and bradycardia.\n**B. Furosemide (loop diuretic).** Loop diuretics promote falls via volume depletion, orthostatic hypotension, and dizziness.\n**C. Apixaban (anticoagulant).** Factor Xa inhibitors neither sedate nor lower blood pressure, so apixaban causes no falls (Hazzard 7e, p. 725).\n**D. Escitalopram (SSRI).** Selective serotonin reuptake inhibitors are psychoactive drugs consistently linked to falls. Combining escitalopram with a nightly hypnotic adds substantial central fall risk.",
+    "explanation": "**Anticoagulants such as apixaban do not cause falls but worsen bleeding after a fall.** Fall-inducing drugs act mainly through sedation, orthostatic hypotension, or bradycardia. In atrial fibrillation with fall risk, anticoagulation still generally outweighs bleeding risk because stroke prevention remains paramount.\n\n**A. Amiodarone (antiarrhythmic).** Antiarrhythmics such as amiodarone increase fall risk through sinus node dysfunction and bradycardia.\n**B. Furosemide (loop diuretic).** Loop diuretics promote falls via volume depletion, orthostatic hypotension, and dizziness.\n**C. Apixaban (anticoagulant).** Factor Xa inhibitors neither sedate nor lower blood pressure, so apixaban causes no falls (Hazzard 7e, p. 725).\n**D. Escitalopram (SSRI).** Selective serotonin reuptake inhibitors are psychoactive drugs consistently linked to falls. Combining escitalopram with a nightly hypnotic adds substantial central fall risk.\n\nTrap: Amiodarone does not look like a fall drug, but antiarrhythmics raise fall risk through sinus node dysfunction and bradycardia; apixaban worsens bleeding after a fall without causing one.",
     "ref": "Hazzard 7e · p. 725",
     "images": [],
     "topic": 4,
@@ -8686,6 +8758,9 @@
             0
           ]
         ]
+      },
+      {
+        "text": "\nTrap: Amiodarone does not look like a fall drug, but antiarrhythmics raise fall risk through sinus node dysfunction and bradycardia; apixaban worsens bleeding after a fall without causing one."
       }
     ]
   },
@@ -8708,7 +8783,7 @@
       3
     ],
     "t": "2020-Subspec",
-    "explanation": "**At creatinine clearance 25 mL/min, avoid duloxetine, renally dose gabapentinoids, or use topical capsaicin.** Although some older references list renal failure as a contraindication to gabapentinoids, current labels specify reduced renal dosing. In frail 93-year-old patients with cognitive decline, sedation and falls also limit systemic drugs.\n\n**A. Duloxetine (Cymbalta).** Duloxetine treats neuropathic pain via serotonin and norepinephrine reuptake inhibition (Hazzard 7e, p. 858-859). Guidelines avoid duloxetine when creatinine clearance falls below 30 mL/min.\n**B. Pregabalin (Lyrica).** Pregabalin requires renal dose reduction to 25–150 mg daily at CrCl 25 mL/min (Hazzard 7e, p. 858-859).\n**C. Topical capsaicin (Zostrix).** Topical capsaicin 0.075% depletes substance P locally without systemic renal toxicity (Hazzard 7e, p. 858-859). Initial local burning typically subsides while providing relief for patients avoiding oral drugs.\n**D. Gabapentin for neuropathy.** Gabapentin is renally adjusted to 200–700 mg daily at creatinine clearance 25 mL/min (Hazzard 7e, p. 858-859).",
+    "explanation": "**At creatinine clearance 25 mL/min, avoid duloxetine, renally dose gabapentinoids, or use topical capsaicin.** Although some older references list renal failure as a contraindication to gabapentinoids, current labels specify reduced renal dosing. In frail 93-year-old patients with cognitive decline, sedation and falls also limit systemic drugs.\n\n**A. Duloxetine (Cymbalta).** Duloxetine treats neuropathic pain via serotonin and norepinephrine reuptake inhibition (Hazzard 7e, p. 858-859). Guidelines avoid duloxetine when creatinine clearance falls below 30 mL/min.\n**B. Pregabalin (Lyrica).** Pregabalin requires renal dose reduction to 25–150 mg daily at CrCl 25 mL/min (Hazzard 7e, p. 858-859).\n**C. Topical capsaicin (Zostrix).** Topical capsaicin 0.075% depletes substance P locally without systemic renal toxicity (Hazzard 7e, p. 858-859). Initial local burning typically subsides while providing relief for patients avoiding oral drugs.\n**D. Gabapentin for neuropathy.** Gabapentin is renally adjusted to 200–700 mg daily at creatinine clearance 25 mL/min (Hazzard 7e, p. 858-859).\n\nTrap: Gabapentinoids at a creatinine clearance of 25 mL/min look like the drugs to drop, but they need only renal dose reduction; duloxetine is the one avoided below 30 mL/min.",
     "ref": "Hazzard 7e · p. 858-859",
     "images": [],
     "topic": 14,
@@ -8777,6 +8852,9 @@
             0
           ]
         ]
+      },
+      {
+        "text": "\nTrap: Gabapentinoids at a creatinine clearance of 25 mL/min look like the drugs to drop, but they need only renal dose reduction; duloxetine is the one avoided below 30 mL/min."
       }
     ]
   },
@@ -9165,7 +9243,7 @@
       2
     ],
     "t": "2021-Dec-Subspec",
-    "explanation": "**Angioplasty treats short focal stenoses only when disabling claudication persists despite conservative therapy.** First-line care combines smoking cessation and supervised exercise walking past pain onset three times weekly. Medical therapy adds an antiplatelet, high-intensity statin, and cilostazol if heart failure is absent.\n\n**A. Stopping smoking is too late.** Smoking cessation at any age stabilizes peripheral arterial disease and reduces amputation.\n**B. Walk short distances avoiding pain.** Supervised exercise therapy requires walking past pain onset within safe tolerance.\n**C. Angioplasty if conservative care fails.** Short focal arterial stenoses respond well to angioplasty after failed conservative care (Hazzard 7e, p. 1217-1218).\n**D. Urgent surgical revascularization.** Urgent surgery is reserved for acute or chronic limb-threatening ischemia. Uncomplicated intermittent claudication requires conservative medical and exercise therapy first.",
+    "explanation": "**Angioplasty treats short focal stenoses only when disabling claudication persists despite conservative therapy.** First-line care combines smoking cessation and supervised exercise walking past pain onset three times weekly. Medical therapy adds an antiplatelet, high-intensity statin, and cilostazol if heart failure is absent.\n\n**A. Stopping smoking is too late.** Smoking cessation at any age stabilizes peripheral arterial disease and reduces amputation.\n**B. Walk short distances avoiding pain.** Supervised exercise therapy requires walking past pain onset within safe tolerance.\n**C. Angioplasty if conservative care fails.** Short focal arterial stenoses respond well to angioplasty after failed conservative care (Hazzard 7e, p. 1217-1218).\n**D. Urgent surgical revascularization.** Urgent surgery is reserved for acute or chronic limb-threatening ischemia. Uncomplicated intermittent claudication requires conservative medical and exercise therapy first.\n\nTrap: Avoiding pain sounds kind, but supervised exercise works by walking past pain onset; angioplasty comes only when disabling claudication persists despite this.",
     "ref": "Hazzard 7e · p. 1217-1218",
     "images": [],
     "topic": 17,
@@ -9231,6 +9309,9 @@
             0
           ]
         ]
+      },
+      {
+        "text": "\nTrap: Avoiding pain sounds kind, but supervised exercise works by walking past pain onset; angioplasty comes only when disabling claudication persists despite this."
       }
     ]
   },
@@ -9434,7 +9515,7 @@
       1
     ],
     "t": "2021-Dec-Subspec",
-    "explanation": "**Long-term proton-pump inhibitor therapy with esomeprazole increases the risk of Clostridioides difficile infection.** Gastric acid suppression alters colonic flora and roughly doubles infection risk alongside antibiotics, older age, and hospitalization. Aspirin, bisphosphonates, and probiotics are not established risk factors.\n\n**A. Long-term aspirin.** Aspirin injures gastroduodenal mucosa via COX-1 inhibition and impairs platelet aggregation. Aspirin causes gastrointestinal bleeding and ulcers rather than Clostridioides difficile infection.\n**B. Long-term esomeprazole.** Suppressing gastric acid disrupts gut flora and roughly doubles Clostridioides difficile infection risk (Hazzard 7e, p. 1386).\n**C. Long-term alendronate.** Alendronate is an oral bisphosphonate without an established link to Clostridioides difficile infection.\n**D. Long-term probiotics.** Probiotics aim to restore colonic flora rather than trigger enteric infection. Clinical trials have not proven consistent benefit for preventing or treating Clostridioides difficile.",
+    "explanation": "**Long-term proton-pump inhibitor therapy with esomeprazole increases the risk of Clostridioides difficile infection.** Gastric acid suppression alters colonic flora and roughly doubles infection risk alongside antibiotics, older age, and hospitalization. Aspirin, bisphosphonates, and probiotics are not established risk factors.\n\n**A. Long-term aspirin.** Aspirin injures gastroduodenal mucosa via COX-1 inhibition and impairs platelet aggregation. Aspirin causes gastrointestinal bleeding and ulcers rather than Clostridioides difficile infection.\n**B. Long-term esomeprazole.** Suppressing gastric acid disrupts gut flora and roughly doubles Clostridioides difficile infection risk (Hazzard 7e, p. 1386).\n**C. Long-term alendronate.** Alendronate is an oral bisphosphonate without an established link to Clostridioides difficile infection.\n**D. Long-term probiotics.** Probiotics aim to restore colonic flora rather than trigger enteric infection. Clinical trials have not proven consistent benefit for preventing or treating Clostridioides difficile.\n\nTrap: Aspirin is the familiar gastrointestinal culprit, but it causes bleeding and ulcers; acid suppression with esomeprazole is what roughly doubles Clostridioides difficile risk.",
     "ref": "Hazzard 7e · p. 1386",
     "images": [],
     "topic": 8,
@@ -9505,6 +9586,9 @@
             0
           ]
         ]
+      },
+      {
+        "text": "\nTrap: Aspirin is the familiar gastrointestinal culprit, but it causes bleeding and ulcers; acid suppression with esomeprazole is what roughly doubles Clostridioides difficile risk."
       }
     ],
     "sourceOptionOrder": true
@@ -9805,7 +9889,7 @@
       3
     ],
     "t": "2021-Dec-Subspec",
-    "explanation": "**Manage mild cognitive impairment with multicomponent exercise and vascular risk control, not Alzheimer drugs.** Mild cognitive impairment features objective decline (MoCA 18–25, here 25/30) with preserved functional independence despite slower tasks. Because 12% to 15% progress to dementia yearly, reassess cognition annually.\n\n**A. Cholinesterase inhibitors.** Cholinesterase inhibitors do not delay progression from mild cognitive impairment to dementia.\n**B. Memantine therapy.** Memantine is approved only for moderate-to-severe Alzheimer dementia. Neither memantine nor cholinesterase inhibitors benefit mild cognitive impairment.\n**C. Antidepressant therapy.** Depression can impair concentration, and treating depression improves mood and cognition.\n**D. Exercise and lifestyle change.** Multicomponent exercise including strength training improved cognition in mild cognitive impairment trials (Hazzard 7e, p. 918).",
+    "explanation": "**Manage mild cognitive impairment with multicomponent exercise and vascular risk control, not Alzheimer drugs.** Mild cognitive impairment features objective decline (MoCA 18–25, here 25/30) with preserved functional independence despite slower tasks. Because 12% to 15% progress to dementia yearly, reassess cognition annually.\n\n**A. Cholinesterase inhibitors.** Cholinesterase inhibitors do not delay progression from mild cognitive impairment to dementia.\n**B. Memantine therapy.** Memantine is approved only for moderate-to-severe Alzheimer dementia. Neither memantine nor cholinesterase inhibitors benefit mild cognitive impairment.\n**C. Antidepressant therapy.** Depression can impair concentration, and treating depression improves mood and cognition.\n**D. Exercise and lifestyle change.** Multicomponent exercise including strength training improved cognition in mild cognitive impairment trials (Hazzard 7e, p. 918).\n\nTrap: Memory decline reflexively prompts a cholinesterase inhibitor, but in mild cognitive impairment with preserved function these drugs do not delay progression to dementia.",
     "ref": "Hazzard 7e · p. 918 · Table 66-1,66-2",
     "images": [],
     "topic": 6,
@@ -9871,6 +9955,9 @@
             0
           ]
         ]
+      },
+      {
+        "text": "\nTrap: Memory decline reflexively prompts a cholinesterase inhibitor, but in mild cognitive impairment with preserved function these drugs do not delay progression to dementia."
       }
     ]
   },
@@ -10348,7 +10435,7 @@
       2
     ],
     "t": "2021-Dec-Subspec",
-    "explanation": "**Over 30% of Alzheimer patients develop depression, often heralded by increased irritability.** Early features also include sleep or appetite changes, poor concentration, low energy, and withdrawal. Depression can be the presenting symptom, and mild cases may respond to antidepressants or cholinesterase inhibitors.\n\n**A. Most AD patients depressed.** Depressive symptoms affect over 30% of Alzheimer patients, leaving most patients unaffected.\n**B. Fewer sleep or appetite changes.** Sleep and appetite disturbances are recognized early features of depression in Alzheimer disease.\n**C. Early sign: increased irritability.** Increased irritability is a classic early sign of depression in Alzheimer disease (Hazzard 7e, p. 998-999).\n**D. Suicidal thoughts as early sign.** Suicidal thoughts are not a typical early feature of depression in Alzheimer disease.",
+    "explanation": "**Over 30% of Alzheimer patients develop depression, often heralded by increased irritability.** Early features also include sleep or appetite changes, poor concentration, low energy, and withdrawal. Depression can be the presenting symptom, and mild cases may respond to antidepressants or cholinesterase inhibitors.\n\n**A. Most AD patients depressed.** Depressive symptoms affect over 30% of Alzheimer patients, leaving most patients unaffected.\n**B. Fewer sleep or appetite changes.** Sleep and appetite disturbances are recognized early features of depression in Alzheimer disease.\n**C. Early sign: increased irritability.** Increased irritability is a classic early sign of depression in Alzheimer disease (Hazzard 7e, p. 998-999).\n**D. Suicidal thoughts as early sign.** Suicidal thoughts are not a typical early feature of depression in Alzheimer disease.\n\nTrap: Suicidal thoughts sound like the warning sign to look for, but they are not a typical early feature of depression in Alzheimer disease; irritability is.",
     "ref": "Hazzard 7e · p. 998-999",
     "images": [],
     "topic": 6,
@@ -10414,6 +10501,9 @@
             0
           ]
         ]
+      },
+      {
+        "text": "\nTrap: Suicidal thoughts sound like the warning sign to look for, but they are not a typical early feature of depression in Alzheimer disease; irritability is."
       }
     ]
   },
@@ -10522,7 +10612,7 @@
       2
     ],
     "t": "2021-Dec-Subspec",
-    "explanation": "**An A1C of 6.2% indicates prediabetes, whereas asymptomatic nonfasting glucose 184 mg/dL needs confirmation.** Diabetes requires A1C >=6.5%, fasting glucose >=126 mg/dL, 2-hour glucose >=200 mg/dL, or symptomatic random glucose >=200 mg/dL. Because tests are often discordant in older adults, both prediabetes and confirmatory testing apply.\n\n**A. Prediabetes.** An A1C of 6.2% falls within the 5.7% to 6.4% prediabetes range at any age (Hazzard 7e, p. 1640).\n**B. Diabetes.** An A1C of 6.2% sits below the 6.5% diabetes threshold. Nonfasting glucose of 184 mg/dL without symptoms also falls short of the 200 mg/dL criterion.\n**C. Further testing needed.** Borderline results require confirmatory testing because A1C misses many older adults with diabetes (Hazzard 7e, p. 1640).\n**D. Physiologic change, repeat yearly.** Diagnostic diabetes cutoffs do not change with age, and prediabetes predicts cardiovascular risk.",
+    "explanation": "**An A1C of 6.2% indicates prediabetes, whereas asymptomatic nonfasting glucose 184 mg/dL needs confirmation.** Diabetes requires A1C >=6.5%, fasting glucose >=126 mg/dL, 2-hour glucose >=200 mg/dL, or symptomatic random glucose >=200 mg/dL. Because tests are often discordant in older adults, both prediabetes and confirmatory testing apply.\n\n**A. Prediabetes.** An A1C of 6.2% falls within the 5.7% to 6.4% prediabetes range at any age (Hazzard 7e, p. 1640).\n**B. Diabetes.** An A1C of 6.2% sits below the 6.5% diabetes threshold. Nonfasting glucose of 184 mg/dL without symptoms also falls short of the 200 mg/dL criterion.\n**C. Further testing needed.** Borderline results require confirmatory testing because A1C misses many older adults with diabetes (Hazzard 7e, p. 1640).\n**D. Physiologic change, repeat yearly.** Diagnostic diabetes cutoffs do not change with age, and prediabetes predicts cardiovascular risk.\n\nTrap: A nonfasting glucose of 184 mg/dL looks diagnostic, but without symptoms it falls short of the 200 mg/dL criterion, and an A1C of 6.2% is below 6.5%.",
     "ref": "Hazzard 7e · p. 1640 · Table 110-1",
     "images": [],
     "topic": 22,
@@ -10596,6 +10686,9 @@
             0
           ]
         ]
+      },
+      {
+        "text": "\nTrap: A nonfasting glucose of 184 mg/dL looks diagnostic, but without symptoms it falls short of the 200 mg/dL criterion, and an A1C of 6.2% is below 6.5%."
       }
     ]
   },
@@ -10791,7 +10884,7 @@
       3
     ],
     "t": "2021-Dec-Subspec",
-    "explanation": "**Gallbladder drainage provides safe source control for frail acute cholecystitis patients unfit for anesthesia.** Early laparoscopic cholecystectomy suits stable surgical candidates, whereas worsening sepsis with atrial fibrillation and pulmonary congestion makes surgery hazardous. Percutaneous cholecystostomy decompresses the gallbladder as definitive therapy or a bridge to recovery.\n\n**A. Open cholecystectomy.** Open cholecystectomy is maximally invasive and carries prohibitive operative risk in unstable patients.\n**B. Fluids and antibiotics alone.** Conservative therapy alone is failing as sepsis and cardiopulmonary decompensation progress.\n**C. Laparoscopic cholecystectomy.** Early laparoscopy is preferred only in hemodynamically stable surgical candidates. New atrial fibrillation and pulmonary congestion make general anesthesia too hazardous now.\n**D. Gallbladder drainage.** Percutaneous cholecystostomy decompresses the infected gallbladder without requiring general anesthesia (Hazzard 7e, p. 1532). Drainage serves as definitive source control or a bridge to later surgery.",
+    "explanation": "**Gallbladder drainage provides safe source control for frail acute cholecystitis patients unfit for anesthesia.** Early laparoscopic cholecystectomy suits stable surgical candidates, whereas worsening sepsis with atrial fibrillation and pulmonary congestion makes surgery hazardous. Percutaneous cholecystostomy decompresses the gallbladder as definitive therapy or a bridge to recovery.\n\n**A. Open cholecystectomy.** Open cholecystectomy is maximally invasive and carries prohibitive operative risk in unstable patients.\n**B. Fluids and antibiotics alone.** Conservative therapy alone is failing as sepsis and cardiopulmonary decompensation progress.\n**C. Laparoscopic cholecystectomy.** Early laparoscopy is preferred only in hemodynamically stable surgical candidates. New atrial fibrillation and pulmonary congestion make general anesthesia too hazardous now.\n**D. Gallbladder drainage.** Percutaneous cholecystostomy decompresses the infected gallbladder without requiring general anesthesia (Hazzard 7e, p. 1532). Drainage serves as definitive source control or a bridge to later surgery.\n\nTrap: Early laparoscopic cholecystectomy is standard for acute cholecystitis, but only in stable surgical candidates; new atrial fibrillation and pulmonary congestion make anesthesia too hazardous, so the gallbladder is drained.",
     "ref": "Hazzard 7e · p. 1532",
     "images": [],
     "topic": 38,
@@ -10857,6 +10950,9 @@
             0
           ]
         ]
+      },
+      {
+        "text": "\nTrap: Early laparoscopic cholecystectomy is standard for acute cholecystitis, but only in stable surgical candidates; new atrial fibrillation and pulmonary congestion make anesthesia too hazardous, so the gallbladder is drained."
       }
     ]
   },
@@ -11051,7 +11147,7 @@
       2
     ],
     "t": "2021-Dec-Subspec",
-    "explanation": "**Pelvic floor (Kegel) exercises are first-line treatment for stress urinary incontinence.** Small-volume leakage during coughing or sneezing reflects weakened urethral support rather than bladder overactivity. Contracting the strengthened pelvic floor right before coughing helps prevent stress leakage.\n\n**A. Tolterodine or solifenacin.** Antimuscarinics increase bladder capacity and suppress involuntary contractions in urgency incontinence. Leakage during coughing indicates stress incontinence rather than sudden urinary urgency.\n**B. Topical vaginal estrogen.** Topical vaginal estrogen relieves atrophic vaginitis and associated urgency or dysuria.\n**C. Kegel exercises.** Pelvic floor exercises are first-line therapy for stress incontinence by strengthening urethral support (Hazzard 7e, p. 811).\n**D. Augmentation cystoplasty.** Surgical bladder enlargement with intestine is reserved for severe refractory overactive bladder. Surgical options for stress incontinence include bladder neck suspension or a sling.",
+    "explanation": "**Pelvic floor (Kegel) exercises are first-line treatment for stress urinary incontinence.** Small-volume leakage during coughing or sneezing reflects weakened urethral support rather than bladder overactivity. Contracting the strengthened pelvic floor right before coughing helps prevent stress leakage.\n\n**A. Tolterodine or solifenacin.** Antimuscarinics increase bladder capacity and suppress involuntary contractions in urgency incontinence. Leakage during coughing indicates stress incontinence rather than sudden urinary urgency.\n**B. Topical vaginal estrogen.** Topical vaginal estrogen relieves atrophic vaginitis and associated urgency or dysuria.\n**C. Kegel exercises.** Pelvic floor exercises are first-line therapy for stress incontinence by strengthening urethral support (Hazzard 7e, p. 811).\n**D. Augmentation cystoplasty.** Surgical bladder enlargement with intestine is reserved for severe refractory overactive bladder. Surgical options for stress incontinence include bladder neck suspension or a sling.\n\nTrap: An antimuscarinic is the reflex for incontinence, but it treats urgency; leakage with coughing or sneezing is stress incontinence, which pelvic floor exercises treat first.",
     "ref": "Hazzard 7e · p. 811 · Table 53-9",
     "images": [],
     "topic": 11,
@@ -11122,6 +11218,9 @@
             0
           ]
         ]
+      },
+      {
+        "text": "\nTrap: An antimuscarinic is the reflex for incontinence, but it treats urgency; leakage with coughing or sneezing is stress incontinence, which pelvic floor exercises treat first."
       }
     ]
   },
@@ -11609,7 +11708,7 @@
       0
     ],
     "t": "2021-Dec-Subspec",
-    "explanation": "**Endocarditis prophylaxis is unnecessary for a native rheumatic valve during routine diagnostic bronchoscopy.** Prophylaxis requires both a highest-risk cardiac condition, such as a prosthetic valve or prior endocarditis, and a high-risk mucosal-perforating procedure. Severe native mitral stenosis alone does not warrant antibiotics before nondental bronchoscopy.\n\n**A. No prophylaxis needed.** Prophylaxis requires a highest-risk cardiac lesion and a mucosal-perforating or dental procedure (Hazzard 7e, p. 1173).\n**B. Amoxicillin 1000 mg.** When prophylaxis is truly indicated, the standard oral regimen is amoxicillin 2 g.\n**C. Vancomycin 1 g if allergic.** Vancomycin is not used for routine penicillin-allergic endocarditis prophylaxis. Acceptable alternatives are cephalexin 2 g, azithromycin 500 mg, or doxycycline 100 mg.\n**D. Ampicillin 2 g if NPO.** Parenteral ampicillin 2 g treats patients unable to swallow who actually need prophylaxis.",
+    "explanation": "**Endocarditis prophylaxis is unnecessary for a native rheumatic valve during routine diagnostic bronchoscopy.** Prophylaxis requires both a highest-risk cardiac condition, such as a prosthetic valve or prior endocarditis, and a high-risk mucosal-perforating procedure. Severe native mitral stenosis alone does not warrant antibiotics before nondental bronchoscopy.\n\n**A. No prophylaxis needed.** Prophylaxis requires a highest-risk cardiac lesion and a mucosal-perforating or dental procedure (Hazzard 7e, p. 1173).\n**B. Amoxicillin 1000 mg.** When prophylaxis is truly indicated, the standard oral regimen is amoxicillin 2 g.\n**C. Vancomycin 1 g if allergic.** Vancomycin is not used for routine penicillin-allergic endocarditis prophylaxis. Acceptable alternatives are cephalexin 2 g, azithromycin 500 mg, or doxycycline 100 mg.\n**D. Ampicillin 2 g if NPO.** Parenteral ampicillin 2 g treats patients unable to swallow who actually need prophylaxis.\n\nTrap: Severe rheumatic mitral stenosis sounds high-risk, but prophylaxis needs a highest-risk lesion such as a prosthetic valve or prior endocarditis plus a high-risk mucosal-perforating procedure; a native valve before bronchoscopy needs none.",
     "ref": "Hazzard 7e · p. 1173 · Table 78-7",
     "images": [],
     "topic": 17,
@@ -11683,6 +11782,9 @@
             0
           ]
         ]
+      },
+      {
+        "text": "\nTrap: Severe rheumatic mitral stenosis sounds high-risk, but prophylaxis needs a highest-risk lesion such as a prosthetic valve or prior endocarditis plus a high-risk mucosal-perforating procedure; a native valve before bronchoscopy needs none."
       }
     ]
   },
@@ -11790,7 +11892,7 @@
       1
     ],
     "t": "2021-Dec-Subspec",
-    "explanation": "**Postmenopausal estrogen loss drives rapid skin collagen decline in the first five years.** Nearly one-third of dermal collagen disappears during those five years, dropping roughly 2.1% annually over fifteen years. Time since menopause, rather than chronological age or pigmentation, dictates this dermal change.\n\n**A. Higher risk in dark skin.** Higher melanin in dark skin protects against early ultraviolet photoaging. Postmenopausal collagen loss depends on estrogen depletion rather than skin pigmentation.\n**B. Rapid collagen loss after menopause.** Nearly one-third of dermal collagen disappears during the first five postmenopausal years (Hazzard 7e, p. 601-602).\n**C. Hypoandrogenism.** Natural menopause preserves androgen levels while estrogen falls, creating relative androgen excess.\n**D. More elastin and sweat activity.** Elastin degenerates with aging and menopause, causing skin laxity and wrinkling. Postmenopausal sweating stems from vasomotor hot flashes rather than increased sweat-gland activity.",
+    "explanation": "**Postmenopausal estrogen loss drives rapid skin collagen decline in the first five years.** Nearly one-third of dermal collagen disappears during those five years, dropping roughly 2.1% annually over fifteen years. Time since menopause, rather than chronological age or pigmentation, dictates this dermal change.\n\n**A. Higher risk in dark skin.** Higher melanin in dark skin protects against early ultraviolet photoaging. Postmenopausal collagen loss depends on estrogen depletion rather than skin pigmentation.\n**B. Rapid collagen loss after menopause.** Nearly one-third of dermal collagen disappears during the first five postmenopausal years (Hazzard 7e, p. 601-602).\n**C. Hypoandrogenism.** Natural menopause preserves androgen levels while estrogen falls, creating relative androgen excess.\n**D. More elastin and sweat activity.** Elastin degenerates with aging and menopause, causing skin laxity and wrinkling. Postmenopausal sweating stems from vasomotor hot flashes rather than increased sweat-gland activity.\n\nTrap: Hormonal decline after menopause suggests hypoandrogenism, but androgen levels are preserved while estrogen falls; estrogen loss drives the rapid collagen loss of the first five years.",
     "ref": "Hazzard 7e · p. 601-602",
     "images": [],
     "topic": 0,
@@ -11857,6 +11959,9 @@
             0
           ]
         ]
+      },
+      {
+        "text": "\nTrap: Hormonal decline after menopause suggests hypoandrogenism, but androgen levels are preserved while estrogen falls; estrogen loss drives the rapid collagen loss of the first five years."
       }
     ]
   },
@@ -11876,7 +11981,7 @@
       2
     ],
     "t": "2021-Dec-Subspec",
-    "explanation": "**Refer suspected obstructive sleep apnea for sleep testing, typically attended in-laboratory polysomnography.** Sleep-disordered breathing raises sympathetic tone and atrial natriuretic peptide, causing nocturia, morning headaches, fatigue, and resistant hypertension. Absent snoring and failed antimuscarinic therapy point away from bladder pathology.\n\n**A. Start a benzodiazepine.** Benzodiazepines do not treat the underlying respiratory arousals causing nocturia. Sedatives worsen sleep-disordered breathing and increase confusion, falls, and rebound insomnia.\n**B. Switch to solifenacin.** Nocturia without daytime frequency, urgency, or residual urine argues against overactive bladder.\n**C. Refer for a sleep study.** Polysomnography measures sleep stages, airflow, respiratory effort, and oxygen saturation (Hazzard 7e, p. 736). Sleep testing confirms obstructive sleep apnea underlying nocturia and morning headaches.\n**D. Use a bedside urinal.** A bedside urinal shortens the walk but leaves sleep apnea untreated.",
+    "explanation": "**Refer suspected obstructive sleep apnea for sleep testing, typically attended in-laboratory polysomnography.** Sleep-disordered breathing raises sympathetic tone and atrial natriuretic peptide, causing nocturia, morning headaches, fatigue, and resistant hypertension. Absent snoring and failed antimuscarinic therapy point away from bladder pathology.\n\n**A. Start a benzodiazepine.** Benzodiazepines do not treat the underlying respiratory arousals causing nocturia. Sedatives worsen sleep-disordered breathing and increase confusion, falls, and rebound insomnia.\n**B. Switch to solifenacin.** Nocturia without daytime frequency, urgency, or residual urine argues against overactive bladder.\n**C. Refer for a sleep study.** Polysomnography measures sleep stages, airflow, respiratory effort, and oxygen saturation (Hazzard 7e, p. 736). Sleep testing confirms obstructive sleep apnea underlying nocturia and morning headaches.\n**D. Use a bedside urinal.** A bedside urinal shortens the walk but leaves sleep apnea untreated.\n\nTrap: Nocturia points to the bladder, but without daytime frequency, urgency or residual urine, and with morning headaches and resistant hypertension, it signals sleep apnea that another antimuscarinic would miss.",
     "ref": "Hazzard 7e · p. 736",
     "images": [],
     "topic": 13,
@@ -11942,6 +12047,9 @@
             0
           ]
         ]
+      },
+      {
+        "text": "\nTrap: Nocturia points to the bladder, but without daytime frequency, urgency or residual urine, and with morning headaches and resistant hypertension, it signals sleep apnea that another antimuscarinic would miss."
       }
     ]
   },
@@ -11962,7 +12070,7 @@
       2
     ],
     "t": "2021-Dec-Subspec",
-    "explanation": "**Immune senescence and nutritional deficiencies impair vaccine responses and increase infection risk with aging.** Naive T cells and interleukin-2 decline with age, while mild malnutrition reduces vaccine responses. Low serum vitamin B12 and vitamin D deficiency also weaken host immunity.\n\n**A. Vitamin B12 deficiency.** Low serum vitamin B12 independently predicts weaker responses to pneumococcal polysaccharide vaccination (Hazzard 7e, p. 1943-1945).\n**B. Increased T-cell IL-2 production.** T-cell interleukin-2 production declines rather than increases during normal human aging. Restoring interleukin-2 levels improves lymphocyte function instead of impairing immune responses.\n**C. Albumin below 3 g/dL.** Protein-energy malnutrition impairs vaccine responses when serum albumin falls below 3 g/dL (Hazzard 7e, p. 1943-1945). Mildly malnourished outpatients already show blunted antibody responses at albumin 3.0–3.5 g/dL.\n**D. Excess vitamin D.** Vitamin D deficiency, rather than excess, increases susceptibility to respiratory and mycobacterial infections.",
+    "explanation": "**Immune senescence and nutritional deficiencies impair vaccine responses and increase infection risk with aging.** Naive T cells and interleukin-2 decline with age, while mild malnutrition reduces vaccine responses. Low serum vitamin B12 and vitamin D deficiency also weaken host immunity.\n\n**A. Vitamin B12 deficiency.** Low serum vitamin B12 independently predicts weaker responses to pneumococcal polysaccharide vaccination (Hazzard 7e, p. 1943-1945).\n**B. Increased T-cell IL-2 production.** T-cell interleukin-2 production declines rather than increases during normal human aging. Restoring interleukin-2 levels improves lymphocyte function instead of impairing immune responses.\n**C. Albumin below 3 g/dL.** Protein-energy malnutrition impairs vaccine responses when serum albumin falls below 3 g/dL (Hazzard 7e, p. 1943-1945). Mildly malnourished outpatients already show blunted antibody responses at albumin 3.0–3.5 g/dL.\n**D. Excess vitamin D.** Vitamin D deficiency, rather than excess, increases susceptibility to respiratory and mycobacterial infections.\n\nTrap: Vitamin D is linked to respiratory infection, but through deficiency, not excess; and T-cell interleukin-2 production falls with age rather than rises.",
     "ref": "Hazzard 7e · p. 1943-1945",
     "images": [],
     "topic": 27,
@@ -12040,6 +12148,9 @@
             0
           ]
         ]
+      },
+      {
+        "text": "\nTrap: Vitamin D is linked to respiratory infection, but through deficiency, not excess; and T-cell interleukin-2 production falls with age rather than rises."
       }
     ],
     "sourceOptionOrder": true
@@ -12150,7 +12261,7 @@
       0
     ],
     "t": "2021-Dec-Subspec",
-    "explanation": "**בעיה רפואית חריפה המונעת מאמץ, כאי־ספיקת לב בלתי מאוזנת, דוחה העברה מיידית לשיקום.** קוצר הנשימה במנוחה ואי־היכולת להשלים משפט מחייבים להמתין לחלוף המצב החריף ולהעריך מחדש. לעומת זאת, פצע לחץ, איסור דריכה או ירידה קוגניטיבית משתפת פעולה אינם פוסלים שיקום.\n\n**א. קוצר נשימה במנוחה.** קוצר נשימה במנוחה מבטא מצב קרדיאלי חריף המונע אפילו מאמץ קל. אי־ספיקת לב בלתי מאוזנת מהווה התוויית נגד זמנית עד לייצוב המצב.\n**ב. פצע לחץ דרגה 3.** פצע לחץ שאינו מונע תרגול אינו התוויית נגד לשיקום, בכל דרגה.\n**ג. רקע של ירידה קוגניטיבית.** ירידה קוגניטיבית אינה שוללת שיקום כאשר המטופל מדבר לעניין ומשתף פעולה.\n**ד. איסור דריכה על הרגל.** איסור דריכה זמני אינו מהווה סיבה להימנע מהפניה לשיקום. מטופלים עם מגבלת דריכה מופנים לרוב לשיקום אשפוזי עד לחידוש הדריכה.",
+    "explanation": "**בעיה רפואית חריפה המונעת מאמץ, כאי־ספיקת לב בלתי מאוזנת, דוחה העברה מיידית לשיקום.** קוצר הנשימה במנוחה ואי־היכולת להשלים משפט מחייבים להמתין לחלוף המצב החריף ולהעריך מחדש. לעומת זאת, פצע לחץ, איסור דריכה או ירידה קוגניטיבית משתפת פעולה אינם פוסלים שיקום.\n\n**א. קוצר נשימה במנוחה.** קוצר נשימה במנוחה מבטא מצב קרדיאלי חריף המונע אפילו מאמץ קל. אי־ספיקת לב בלתי מאוזנת מהווה התוויית נגד זמנית עד לייצוב המצב.\n**ב. פצע לחץ דרגה 3.** פצע לחץ שאינו מונע תרגול אינו התוויית נגד לשיקום, בכל דרגה.\n**ג. רקע של ירידה קוגניטיבית.** ירידה קוגניטיבית אינה שוללת שיקום כאשר המטופל מדבר לעניין ומשתף פעולה.\n**ד. איסור דריכה על הרגל.** איסור דריכה זמני אינו מהווה סיבה להימנע מהפניה לשיקום. מטופלים עם מגבלת דריכה מופנים לרוב לשיקום אשפוזי עד לחידוש הדריכה.\n\nמלכודת: פצע לחץ, איסור דריכה או ירידה קוגניטיבית נראים כחסמים לשיקום, אך אינם פוסלים אותו; רק מצב חריף המונע מאמץ, כמו קוצר נשימה במנוחה, דוחה את ההעברה.",
     "ref": "משרד הבריאות — אמות מידה למתן טיפול שיקומי לקשישים",
     "images": [],
     "topic": 36,
@@ -12215,6 +12326,9 @@
             0
           ]
         ]
+      },
+      {
+        "text": "\nמלכודת: פצע לחץ, איסור דריכה או ירידה קוגניטיבית נראים כחסמים לשיקום, אך אינם פוסלים אותו; רק מצב חריף המונע מאמץ, כמו קוצר נשימה במנוחה, דוחה את ההעברה."
       }
     ]
   },
@@ -12421,7 +12535,7 @@
       0
     ],
     "t": "2021-Dec-Subspec",
-    "explanation": "**Nondisplaced femoral neck and intertrochanteric fractures receive internal fixation, while displaced neck fractures need arthroplasty.** Displaced intracapsular femoral neck fractures disrupt retinacular vessels, causing high rates of nonunion and avascular necrosis after fixation. Intertrochanteric bone has rich vascularity and heals reliably with fixation.\n\n**A. Garden I: internal fixation.** Nondisplaced Garden I–II fractures preserve femoral head perfusion and heal with internal fixation.\n**B. Displaced neck: internal fixation.** Fixing displaced femoral neck fractures in older adults causes frequent nonunion and osteonecrosis.\n**C. Intertrochanteric fracture: arthroplasty.** Intertrochanteric fractures preserve femoral head blood supply and heal well with internal fixation. Stable patterns receive a sliding hip screw, while unstable ones need an intramedullary nail.\n**D. Displaced neck: conservative care.** Nonoperative management quadruples 1-year mortality and is reserved for nonambulatory or moribund patients.",
+    "explanation": "**Nondisplaced femoral neck and intertrochanteric fractures receive internal fixation, while displaced neck fractures need arthroplasty.** Displaced intracapsular femoral neck fractures disrupt retinacular vessels, causing high rates of nonunion and avascular necrosis after fixation. Intertrochanteric bone has rich vascularity and heals reliably with fixation.\n\n**A. Garden I: internal fixation.** Nondisplaced Garden I–II fractures preserve femoral head perfusion and heal with internal fixation.\n**B. Displaced neck: internal fixation.** Fixing displaced femoral neck fractures in older adults causes frequent nonunion and osteonecrosis.\n**C. Intertrochanteric fracture: arthroplasty.** Intertrochanteric fractures preserve femoral head blood supply and heal well with internal fixation. Stable patterns receive a sliding hip screw, while unstable ones need an intramedullary nail.\n**D. Displaced neck: conservative care.** Nonoperative management quadruples 1-year mortality and is reserved for nonambulatory or moribund patients.\n\nTrap: Arthroplasty belongs to displaced femoral neck fractures; intertrochanteric bone is well vascularized and heals with internal fixation, as does a nondisplaced Garden I neck fracture.",
     "ref": "Management of Acute Hip Fracture",
     "images": [],
     "topic": 48,
@@ -12495,6 +12609,9 @@
             0
           ]
         ]
+      },
+      {
+        "text": "\nTrap: Arthroplasty belongs to displaced femoral neck fractures; intertrochanteric bone is well vascularized and heals with internal fixation, as does a nondisplaced Garden I neck fracture."
       }
     ]
   },
@@ -21876,7 +21993,7 @@
       0
     ],
     "t": "2021-Dec-Subspec",
-    "explanation": "**Severe COPD (FEV1 <35% predicted) is a major risk factor for Pseudomonas aeruginosa pneumonia.** Bronchiectasis, repeated antibiotics, intensive care admission, and nasogastric feeding also increase pseudomonal risk. MRSA follows wound care or influenza, whereas aspiration drives anaerobes and Enterobacteriaceae.\n\n**A. Severe COPD and Pseudomonas.** Severe COPD with FEV1 <35% predicted strongly raises Pseudomonas aeruginosa pneumonia risk (Hazzard 7e, p. 1961).\n**B. Diabetes and MRSA.** Diabetes in community pneumonia points toward Streptococcus pneumoniae, Haemophilus influenzae, or ESBL Enterobacteriaceae. Major MRSA risks are wound care, prior colonization, influenza, and recent intravenous antibiotics.\n**C. Prior antibiotics and anaerobes.** Recent antibiotics select for resistant Streptococcus pneumoniae, Pseudomonas aeruginosa, and ESBL organisms. Anaerobes instead follow aspiration, poor oral hygiene, decreased consciousness, or airway manipulation.\n**D. Pressure sores and Enterobacteriaceae.** Pressure sore or wound care is a classic risk factor for MRSA pneumonia.",
+    "explanation": "**Severe COPD (FEV1 <35% predicted) is a major risk factor for Pseudomonas aeruginosa pneumonia.** Bronchiectasis, repeated antibiotics, intensive care admission, and nasogastric feeding also increase pseudomonal risk. MRSA follows wound care or influenza, whereas aspiration drives anaerobes and Enterobacteriaceae.\n\n**A. Severe COPD and Pseudomonas.** Severe COPD with FEV1 <35% predicted strongly raises Pseudomonas aeruginosa pneumonia risk (Hazzard 7e, p. 1961).\n**B. Diabetes and MRSA.** Diabetes in community pneumonia points toward Streptococcus pneumoniae, Haemophilus influenzae, or ESBL Enterobacteriaceae. Major MRSA risks are wound care, prior colonization, influenza, and recent intravenous antibiotics.\n**C. Prior antibiotics and anaerobes.** Recent antibiotics select for resistant Streptococcus pneumoniae, Pseudomonas aeruginosa, and ESBL organisms. Anaerobes instead follow aspiration, poor oral hygiene, decreased consciousness, or airway manipulation.\n**D. Pressure sores and Enterobacteriaceae.** Pressure sore or wound care is a classic risk factor for MRSA pneumonia.\n\nTrap: Pressure sores and Enterobacteriaceae sound plausible together, but wound care is a classic MRSA risk, while aspiration drives anaerobes and Enterobacteriaceae.",
     "ref": "Hazzard 7e · p. 1961 · Table 126-2",
     "images": [],
     "topic": 27,
@@ -21948,6 +22065,9 @@
             0
           ]
         ]
+      },
+      {
+        "text": "\nTrap: Pressure sores and Enterobacteriaceae sound plausible together, but wound care is a classic MRSA risk, while aspiration drives anaerobes and Enterobacteriaceae."
       }
     ]
   },
@@ -177198,7 +177318,7 @@
       3
     ],
     "t": "2020-Subspec",
-    "explanation": "**Anemia of inflammation features low iron, low transferrin, and ferritin above 100 ng/mL.** In sepsis, IL-6 induces hepcidin to trap iron in macrophages while cytokines blunt erythropoietin and marrow response. Falling hemoglobin, high CRP (158 mg/L), low iron (32 µg/dL), low transferrin, and ferritin 188 ng/mL match MRSA sepsis.\n\n**A. MDS and erythropoietin.** Myelodysplastic syndrome causes macrocytic anemia and cytopenias, unlike this normocytic anemia with thrombocytosis.\n**B. Iron deficiency, IV iron.** Low iron with low transferrin and ferritin of 188 ng/mL reflects iron sequestration.\n**C. Defer until marrow biopsy.** Bone marrow biopsy is reserved for unexplained cytopenias or suspected hematologic malignancy. Active MRSA sepsis, high CRP, and iron indices already explain this anemia.\n**D. Anemia of chronic disease.** Severe inflammation, acute hemoglobin drop, and trapped-iron indices confirm anemia of inflammation (pp. 629-630).",
+    "explanation": "**Anemia of inflammation features low iron, low transferrin, and ferritin above 100 ng/mL.** In sepsis, IL-6 induces hepcidin to trap iron in macrophages while cytokines blunt erythropoietin and marrow response. Falling hemoglobin, high CRP (158 mg/L), low iron (32 µg/dL), low transferrin, and ferritin 188 ng/mL match MRSA sepsis.\n\n**A. MDS and erythropoietin.** Myelodysplastic syndrome causes macrocytic anemia and cytopenias, unlike this normocytic anemia with thrombocytosis.\n**B. Iron deficiency, IV iron.** Low iron with low transferrin and ferritin of 188 ng/mL reflects iron sequestration.\n**C. Defer until marrow biopsy.** Bone marrow biopsy is reserved for unexplained cytopenias or suspected hematologic malignancy. Active MRSA sepsis, high CRP, and iron indices already explain this anemia.\n**D. Anemia of chronic disease.** Severe inflammation, acute hemoglobin drop, and trapped-iron indices confirm anemia of inflammation (pp. 629-630).\n\nTrap: A low serum iron tempts toward iron deficiency, but with low transferrin and a ferritin of 188 ng/mL it reflects iron trapped by inflammation, not depleted stores.",
     "ref": "Harrison · pp. 629-630",
     "images": [],
     "topic": 25,
@@ -177379,6 +177499,9 @@
             0
           ]
         ]
+      },
+      {
+        "text": "\nTrap: A low serum iron tempts toward iron deficiency, but with low transferrin and a ferritin of 188 ng/mL it reflects iron trapped by inflammation, not depleted stores."
       }
     ]
   },
@@ -177398,7 +177521,7 @@
       2
     ],
     "t": "2020-Subspec",
-    "explanation": "**Asymptomatic early-stage chronic lymphocytic leukemia needs no treatment and is managed with outpatient flow cytometry.** CLL is diagnosed by at least 5 × 10⁹/L clonal mature B lymphocytes on peripheral-blood flow cytometry, often with smudge cells. Here, an 11% neutrophil fraction of 31.2 × 10³/µL white cells represents normal absolute neutrophils.\n\n**A. Admit for sepsis antibiotics.** Leukocytosis here reflects 85% mature lymphocytes rather than neutrophilia. Without fever, hypotension, or an infectious focus, empiric sepsis admission is unwarranted.\n**B. Admit for acute leukemia.** Acute leukemia presents with circulating blasts and marrow failure causing anemia or thrombocytopenia.\n**C. Discharge to hematology clinic.** Peripheral-blood flow cytometry confirms CLL without requiring hospital admission (Hazzard 7e, p. 1542-1543). Asymptomatic stage 0 lymphocytosis carries an excellent prognosis and needs observation only.\n**D. G-CSF for asymptomatic neutropenia.** Low neutrophil percentage is a dilution artifact because absolute neutrophils equal 3,430/µL. Because absolute neutrophil count exceeds 1,000/µL, neutropenia is absent and G-CSF is unnecessary.",
+    "explanation": "**Asymptomatic early-stage chronic lymphocytic leukemia needs no treatment and is managed with outpatient flow cytometry.** CLL is diagnosed by at least 5 × 10⁹/L clonal mature B lymphocytes on peripheral-blood flow cytometry, often with smudge cells. Here, an 11% neutrophil fraction of 31.2 × 10³/µL white cells represents normal absolute neutrophils.\n\n**A. Admit for sepsis antibiotics.** Leukocytosis here reflects 85% mature lymphocytes rather than neutrophilia. Without fever, hypotension, or an infectious focus, empiric sepsis admission is unwarranted.\n**B. Admit for acute leukemia.** Acute leukemia presents with circulating blasts and marrow failure causing anemia or thrombocytopenia.\n**C. Discharge to hematology clinic.** Peripheral-blood flow cytometry confirms CLL without requiring hospital admission (Hazzard 7e, p. 1542-1543). Asymptomatic stage 0 lymphocytosis carries an excellent prognosis and needs observation only.\n**D. G-CSF for asymptomatic neutropenia.** Low neutrophil percentage is a dilution artifact because absolute neutrophils equal 3,430/µL. Because absolute neutrophil count exceeds 1,000/µL, neutropenia is absent and G-CSF is unnecessary.\n\nTrap: The 11% neutrophil fraction looks like neutropenia, but against 31.2 × 10³/µL white cells the absolute count is 3,430/µL, so there is no neutropenia and no role for G-CSF.",
     "ref": "Hazzard 7e · p. 1542-1543",
     "images": [
       "data/mcq/images/313af3323c95d06b3c59.png"
@@ -177515,6 +177638,9 @@
             0
           ]
         ]
+      },
+      {
+        "text": "\nTrap: The 11% neutrophil fraction looks like neutropenia, but against 31.2 × 10³/µL white cells the absolute count is 3,430/µL, so there is no neutropenia and no role for G-CSF."
       }
     ],
     "sourceOptionOrder": true
@@ -177535,7 +177661,7 @@
       2
     ],
     "t": "2020-Subspec",
-    "explanation": "**Add ramipril after NSTEMI with LVEF 45%, while avoiding beta-blockers at pulse 58.** ACE inhibitors improve survival after myocardial infarction with ventricular dysfunction or hypertension alongside dual antiplatelet therapy and a statin. Continuing lercanidipine or starting bisoprolol risks hypotension and profound bradycardia at BP 116/80 mm Hg and pulse 58 beats/min.\n\n**A. Lercanidipine and bisoprolol.** Bisoprolol risks severe bradycardia at pulse 58, while lercanidipine risks hypotension.\n**B. Lercanidipine and ramipril.** Ramipril fits LVEF 45%, but continuing lercanidipine risks hypotension at BP 116/80.\n**C. Ramipril monotherapy.** Ramipril treats reduced ejection fraction and hypertension without slowing heart rate (Hazzard 7e, p. 1161). Clinicians should monitor orthostatic blood pressure, creatinine, and potassium after discharge.\n**D. Bisoprolol monotherapy.** Starting bisoprolol at a resting pulse below 60 risks profound bradycardia. Giving bisoprolol alone also leaves the patient without an ACE inhibitor.",
+    "explanation": "**Add ramipril after NSTEMI with LVEF 45%, while avoiding beta-blockers at pulse 58.** ACE inhibitors improve survival after myocardial infarction with ventricular dysfunction or hypertension alongside dual antiplatelet therapy and a statin. Continuing lercanidipine or starting bisoprolol risks hypotension and profound bradycardia at BP 116/80 mm Hg and pulse 58 beats/min.\n\n**A. Lercanidipine and bisoprolol.** Bisoprolol risks severe bradycardia at pulse 58, while lercanidipine risks hypotension.\n**B. Lercanidipine and ramipril.** Ramipril fits LVEF 45%, but continuing lercanidipine risks hypotension at BP 116/80.\n**C. Ramipril monotherapy.** Ramipril treats reduced ejection fraction and hypertension without slowing heart rate (Hazzard 7e, p. 1161). Clinicians should monitor orthostatic blood pressure, creatinine, and potassium after discharge.\n**D. Bisoprolol monotherapy.** Starting bisoprolol at a resting pulse below 60 risks profound bradycardia. Giving bisoprolol alone also leaves the patient without an ACE inhibitor.\n\nTrap: A beta-blocker is the reflex after myocardial infarction, but at a pulse of 58 bisoprolol risks profound bradycardia; ramipril treats the reduced ejection fraction without slowing the heart.",
     "ref": "Hazzard 7e · p. 1161",
     "images": [],
     "topic": 17,
@@ -177606,6 +177732,9 @@
             0
           ]
         ]
+      },
+      {
+        "text": "\nTrap: A beta-blocker is the reflex after myocardial infarction, but at a pulse of 58 bisoprolol risks profound bradycardia; ramipril treats the reduced ejection fraction without slowing the heart."
       }
     ]
   },
@@ -177870,7 +177999,7 @@
       3
     ],
     "t": "2020-Subspec",
-    "explanation": "**Nonthyroidal illness syndrome requires no thyroid hormone replacement and should be retested after recovery.** Severe illness lowers T3, free T4, and TSH, while high-dose glucocorticoids further suppress TSH. Transient TSH elevation during recovery should not be overtreated in improving critically ill patients.\n\n**A. Central hypothyroidism, IV levothyroxine.** Central hypothyroidism is rare and typically accompanies other pituitary deficiencies. Critical illness and IV steroids fully explain these values without pituitary testing.\n**B. Nonthyroidal illness, IV levothyroxine.** The diagnosis of nonthyroidal illness is right, but hormone replacement offers no benefit.\n**C. Steroids will raise TSH.** Glucocorticoids suppress TSH secretion rather than raising it. TSH rises later only during clinical recovery as pituitary drive resumes.\n**D. No treatment, retest after recovery.** Abnormal thyroid tests reflect critical illness and steroid therapy requiring no treatment (Hazzard 7e, p. 1628).",
+    "explanation": "**Nonthyroidal illness syndrome requires no thyroid hormone replacement and should be retested after recovery.** Severe illness lowers T3, free T4, and TSH, while high-dose glucocorticoids further suppress TSH. Transient TSH elevation during recovery should not be overtreated in improving critically ill patients.\n\n**A. Central hypothyroidism, IV levothyroxine.** Central hypothyroidism is rare and typically accompanies other pituitary deficiencies. Critical illness and IV steroids fully explain these values without pituitary testing.\n**B. Nonthyroidal illness, IV levothyroxine.** The diagnosis of nonthyroidal illness is right, but hormone replacement offers no benefit.\n**C. Steroids will raise TSH.** Glucocorticoids suppress TSH secretion rather than raising it. TSH rises later only during clinical recovery as pituitary drive resumes.\n**D. No treatment, retest after recovery.** Abnormal thyroid tests reflect critical illness and steroid therapy requiring no treatment (Hazzard 7e, p. 1628).\n\nTrap: Recognizing nonthyroidal illness and then giving IV levothyroxine half-solves it: hormone replacement offers no benefit, so the abnormal tests are simply repeated after recovery.",
     "ref": "Hazzard 7e · p. 1628",
     "images": [],
     "topic": 23,
@@ -177970,6 +178099,9 @@
             0
           ]
         ]
+      },
+      {
+        "text": "\nTrap: Recognizing nonthyroidal illness and then giving IV levothyroxine half-solves it: hormone replacement offers no benefit, so the abnormal tests are simply repeated after recovery."
       }
     ]
   },
@@ -178839,7 +178971,7 @@
       1
     ],
     "t": "2021-Dec-Subspec",
-    "explanation": "**Rheumatoid factor and ANA are typically negative in polymyalgia rheumatica (PMR).** PMR presents after age 50 with bilateral shoulder or hip pain, morning stiffness, and elevated inflammatory markers. Positive rheumatoid factor, microcytic anemia, or inflammatory EMG findings point toward alternative diagnoses.\n\n**A. Positive rheumatoid factor.** Polymyalgia rheumatica characteristically presents with negative rheumatoid factor and anti-CCP antibodies.\n**B. Negative ANA.** Negative ANA and negative rheumatoid factor are expected findings in polymyalgia rheumatica (Hazzard 7e, p. 1849-1850).\n**C. Inflammatory myopathy on EMG.** Polymyalgia rheumatica shows normal creatine kinase and lacks true muscle weakness.\n**D. Microcytic anemia.** Polymyalgia rheumatica causes normocytic anemia in roughly two-thirds of patients. An MCV of 65 fL suggests another cause such as iron deficiency.",
+    "explanation": "**Rheumatoid factor and ANA are typically negative in polymyalgia rheumatica (PMR).** PMR presents after age 50 with bilateral shoulder or hip pain, morning stiffness, and elevated inflammatory markers. Positive rheumatoid factor, microcytic anemia, or inflammatory EMG findings point toward alternative diagnoses.\n\n**A. Positive rheumatoid factor.** Polymyalgia rheumatica characteristically presents with negative rheumatoid factor and anti-CCP antibodies.\n**B. Negative ANA.** Negative ANA and negative rheumatoid factor are expected findings in polymyalgia rheumatica (Hazzard 7e, p. 1849-1850).\n**C. Inflammatory myopathy on EMG.** Polymyalgia rheumatica shows normal creatine kinase and lacks true muscle weakness.\n**D. Microcytic anemia.** Polymyalgia rheumatica causes normocytic anemia in roughly two-thirds of patients. An MCV of 65 fL suggests another cause such as iron deficiency.\n\nTrap: Shoulder pain with a positive rheumatoid factor feels like supporting evidence, but polymyalgia rheumatica is characteristically seronegative; a positive rheumatoid factor points to another diagnosis.",
     "ref": "Hazzard 7e · p. 1849-1850",
     "images": [],
     "topic": 54,
@@ -178910,6 +179042,9 @@
             0
           ]
         ]
+      },
+      {
+        "text": "\nTrap: Shoulder pain with a positive rheumatoid factor feels like supporting evidence, but polymyalgia rheumatica is characteristically seronegative; a positive rheumatoid factor points to another diagnosis."
       }
     ]
   },
@@ -178929,7 +179064,7 @@
       2
     ],
     "t": "2021-Dec-Subspec",
-    "explanation": "**Preoperative serum creatinine above 2.0 mg/dL is a Revised Cardiac Risk Index predictor.** The index also scores high-risk surgery, ischemic heart disease, heart failure, cerebrovascular disease, and insulin-treated diabetes. Inguinal hernia repair is low-risk surgery, so his creatinine of 2.2 mg/dL scores alongside ischemic heart disease.\n\n**A. Presence of prediabetes.** The Revised Cardiac Risk Index scores only diabetes requiring insulin therapy. Prediabetes with a glucose of 117 mg/dL adds no perioperative risk points.\n**B. Mild mitral regurgitation.** Valvular heart disease is not among the six Revised Cardiac Risk Index predictors.\n**C. Creatinine above 2 mg/dL.** Serum creatinine exceeding 2.0 mg/dL adds one Revised Cardiac Risk Index point (Hazzard 7e, p. 456-458).\n**D. Abnormal ECG finding.** Right bundle-branch block is not a scored Revised Cardiac Risk Index item. The index counts only pathological Q waves as evidence of ischemic heart disease.",
+    "explanation": "**Preoperative serum creatinine above 2.0 mg/dL is a Revised Cardiac Risk Index predictor.** The index also scores high-risk surgery, ischemic heart disease, heart failure, cerebrovascular disease, and insulin-treated diabetes. Inguinal hernia repair is low-risk surgery, so his creatinine of 2.2 mg/dL scores alongside ischemic heart disease.\n\n**A. Presence of prediabetes.** The Revised Cardiac Risk Index scores only diabetes requiring insulin therapy. Prediabetes with a glucose of 117 mg/dL adds no perioperative risk points.\n**B. Mild mitral regurgitation.** Valvular heart disease is not among the six Revised Cardiac Risk Index predictors.\n**C. Creatinine above 2 mg/dL.** Serum creatinine exceeding 2.0 mg/dL adds one Revised Cardiac Risk Index point (Hazzard 7e, p. 456-458).\n**D. Abnormal ECG finding.** Right bundle-branch block is not a scored Revised Cardiac Risk Index item. The index counts only pathological Q waves as evidence of ischemic heart disease.\n\nTrap: An abnormal ECG seems to add cardiac risk, but right bundle-branch block is not a scored item; the index counts only pathological Q waves, as evidence of ischemic heart disease.",
     "ref": "Hazzard 7e · p. 456-458",
     "images": [],
     "topic": 38,
@@ -179037,6 +179172,9 @@
             0
           ]
         ]
+      },
+      {
+        "text": "\nTrap: An abnormal ECG seems to add cardiac risk, but right bundle-branch block is not a scored item; the index counts only pathological Q waves, as evidence of ischemic heart disease."
       }
     ]
   },
@@ -179693,7 +179831,7 @@
       1
     ],
     "t": "2021-Dec-Subspec",
-    "explanation": "**New tremor and confusion after starting a thiazide on lithium require urgent lithium levels.** Thiazides and ACE inhibitors reduce renal lithium clearance, raising levels from therapeutic (0.8–1.2 mEq/L) into toxic ranges (>=1.5 mEq/L). Measuring serum lithium alongside renal function and electrolytes directly guides hydration or hemodialysis.\n\n**A. Neurology, CT, and lumbar puncture.** Brain imaging and lumbar puncture evaluate structural lesions or central nervous system infection.\n**B. Blood tests including lithium level.** Quantitative serum lithium with creatinine and electrolytes confirms toxicity and grades clinical severity (Hazzard 7e, p. 964).\n**C. Neurologic exam, CT, and EEG.** Head CT and EEG evaluate structural brain lesions or nonconvulsive seizures. Because lithium toxicity itself triggers seizures, checking the serum lithium level takes priority.\n**D. Urine toxicology, gases, ECG.** Qualitative urine toxicology screens miss lithium, even though ECG detects lithium-induced bradycardia.",
+    "explanation": "**New tremor and confusion after starting a thiazide on lithium require urgent lithium levels.** Thiazides and ACE inhibitors reduce renal lithium clearance, raising levels from therapeutic (0.8–1.2 mEq/L) into toxic ranges (>=1.5 mEq/L). Measuring serum lithium alongside renal function and electrolytes directly guides hydration or hemodialysis.\n\n**A. Neurology, CT, and lumbar puncture.** Brain imaging and lumbar puncture evaluate structural lesions or central nervous system infection.\n**B. Blood tests including lithium level.** Quantitative serum lithium with creatinine and electrolytes confirms toxicity and grades clinical severity (Hazzard 7e, p. 964).\n**C. Neurologic exam, CT, and EEG.** Head CT and EEG evaluate structural brain lesions or nonconvulsive seizures. Because lithium toxicity itself triggers seizures, checking the serum lithium level takes priority.\n**D. Urine toxicology, gases, ECG.** Qualitative urine toxicology screens miss lithium, even though ECG detects lithium-induced bradycardia.\n\nTrap: Confusion and tremor invite a neurologic workup with CT and EEG, but on lithium with a new thiazide the first test is the serum lithium level, since toxicity itself can cause seizures.",
     "ref": "Hazzard 7e · p. 964 · Table 64-4",
     "images": [],
     "topic": 8,
@@ -179759,6 +179897,9 @@
             0
           ]
         ]
+      },
+      {
+        "text": "\nTrap: Confusion and tremor invite a neurologic workup with CT and EEG, but on lithium with a new thiazide the first test is the serum lithium level, since toxicity itself can cause seizures."
       }
     ]
   },
@@ -180135,7 +180276,7 @@
       0
     ],
     "t": "2020-Subspec",
-    "explanation": "**Symptomatic severe aortic stenosis warrants valve replacement even with normal left ventricular function.** Severe stenosis is defined by jet velocity at least 4.0 m/s or mean gradient at least 40 mm Hg, typically with valve area 1.0 cm² or less. Symptoms, reduced ejection fraction below 50%, or concomitant cardiac surgery indicate intervention only when stenosis is severe.\n\n**A. Angina with severe stenosis.** Jet velocity 4.5 m/s and area 0.9 cm² confirm severe stenosis requiring replacement (Hazzard 7e, p. 1168-1169).\n**B. Bypass with mild stenosis.** Valve area 1.7 cm² and velocity 2.8 m/s indicate mild aortic stenosis. Concomitant valve replacement during bypass surgery is supported for severe, not mild, stenosis.\n**C. Syncope with mild stenosis.** Area 1.6 cm² and velocity 2.5 m/s show mild stenosis, not severe disease.\n**D. Asymptomatic severe aortic stenosis.** Asymptomatic severe stenosis with preserved ventricular function lacks a standard surgical indication.",
+    "explanation": "**Symptomatic severe aortic stenosis warrants valve replacement even with normal left ventricular function.** Severe stenosis is defined by jet velocity at least 4.0 m/s or mean gradient at least 40 mm Hg, typically with valve area 1.0 cm² or less. Symptoms, reduced ejection fraction below 50%, or concomitant cardiac surgery indicate intervention only when stenosis is severe.\n\n**A. Angina with severe stenosis.** Jet velocity 4.5 m/s and area 0.9 cm² confirm severe stenosis requiring replacement (Hazzard 7e, p. 1168-1169).\n**B. Bypass with mild stenosis.** Valve area 1.7 cm² and velocity 2.8 m/s indicate mild aortic stenosis. Concomitant valve replacement during bypass surgery is supported for severe, not mild, stenosis.\n**C. Syncope with mild stenosis.** Area 1.6 cm² and velocity 2.5 m/s show mild stenosis, not severe disease.\n**D. Asymptomatic severe aortic stenosis.** Asymptomatic severe stenosis with preserved ventricular function lacks a standard surgical indication.\n\nTrap: The tightest valve with a 50 mm Hg gradient looks like the strongest candidate, but severe stenosis without symptoms and with preserved ventricular function lacks a standard indication; symptoms decide.",
     "ref": "Hazzard 7e · p. 1168-1169 · Table 78-1,78-2",
     "images": [],
     "topic": 17,
@@ -180251,6 +180392,9 @@
             0
           ]
         ]
+      },
+      {
+        "text": "\nTrap: The tightest valve with a 50 mm Hg gradient looks like the strongest candidate, but severe stenosis without symptoms and with preserved ventricular function lacks a standard indication; symptoms decide."
       }
     ]
   },
@@ -180270,7 +180414,7 @@
       2
     ],
     "t": "2021-Dec-Subspec",
-    "explanation": "**Overactive bladder with urgency and normal urinalysis responds to bladder training and beta-3 agonists.** Beta-3 agonists like mirabegron relax the detrusor muscle without anticholinergic side effects. Start mirabegron at 25 mg daily and avoid it in severe hypertension (≥180/110 mm Hg).\n\n**A. Alpha antagonist like alfuzosin.** Alpha blockers relax prostatic and urethral smooth muscle in men with obstruction.\n**B. Home toilet access adaptations.** Environmental toilet modifications address functional incontinence from mobility or cognitive barriers.\n**C. Beta-3 agonist like mirabegron.** Once-daily mirabegron relaxes the detrusor muscle alongside behavioral bladder training (Hazzard 7e, p. 810-815). Monitor blood pressure and avoid use in severe hypertension (≥180/110 mm Hg).\n**D. Topical vaginal corticosteroid ointment.** Vaginal corticosteroid ointments have no role in treating urgency urinary incontinence. Topical vaginal estrogen applies only when atrophic vaginitis accompanies urinary urgency.",
+    "explanation": "**Overactive bladder with urgency and normal urinalysis responds to bladder training and beta-3 agonists.** Beta-3 agonists like mirabegron relax the detrusor muscle without anticholinergic side effects. Start mirabegron at 25 mg daily and avoid it in severe hypertension (≥180/110 mm Hg).\n\n**A. Alpha antagonist like alfuzosin.** Alpha blockers relax prostatic and urethral smooth muscle in men with obstruction.\n**B. Home toilet access adaptations.** Environmental toilet modifications address functional incontinence from mobility or cognitive barriers.\n**C. Beta-3 agonist like mirabegron.** Once-daily mirabegron relaxes the detrusor muscle alongside behavioral bladder training (Hazzard 7e, p. 810-815). Monitor blood pressure and avoid use in severe hypertension (≥180/110 mm Hg).\n**D. Topical vaginal corticosteroid ointment.** Vaginal corticosteroid ointments have no role in treating urgency urinary incontinence. Topical vaginal estrogen applies only when atrophic vaginitis accompanies urinary urgency.\n\nTrap: An alpha blocker looks like a bladder drug, but it relaxes the outlet in men with obstruction; urgency with a normal urinalysis in a woman is overactive bladder, treated with a beta-3 agonist.",
     "ref": "Hazzard 7e · p. 810-815",
     "images": [],
     "topic": 11,
@@ -180342,6 +180486,9 @@
             0
           ]
         ]
+      },
+      {
+        "text": "\nTrap: An alpha blocker looks like a bladder drug, but it relaxes the outlet in men with obstruction; urgency with a normal urinalysis in a woman is overactive bladder, treated with a beta-3 agonist."
       }
     ]
   },
