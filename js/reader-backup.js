@@ -1,0 +1,398 @@
+window.HazzardCreateBackup=reader=>{
+const {$, PLACE_KEY, BOOKMARK_KEY, READING_KEY, CHAPTER_SORT_KEY, panel, settingsParts, applyDisplay, readDisplay, applyNoteDraft, flushPendingNote, refreshLibraryMarks, refreshResume, LAST_BACKUP_KEY, BACKUP_SENT_KEY, lastBackup, refreshBackupStatus, refreshMissedCount, removals, deviceFileKeys, isNotebookKey, isRecord, validateNotebookValue, notebookValue, mergeNotebookValue, notebookStatus}=reader;
+function previousNotebookValue(key){return localStorage.getItem(key)??HazzardStorage.archivedValues()[key]??null;}
+// File backups also preserve unreadable device records verbatim.
+function recoveryFileKey(key){
+  const match=/^(.+)-unreadable-[0-9-]+$/.exec(key);
+  return !!match&&(isNotebookKey(match[1])||deviceFileKeys.has(match[1]));
+}
+function validDeviceFileValue(key,raw){
+  if(typeof raw!=='string')return false;
+  // Historical backup files include this opaque device value.
+  if(recoveryFileKey(key)||key==='hazzard-cloud-state-v1')return true;
+  if(key===LAST_BACKUP_KEY)return /^\d+$/.test(raw);
+  if(key===HazzardMCQ.MIGRATION_KEY)return raw==='1';
+  if(key==='hazzard-whats-new-seen-v1')return /^v\d+$/.test(raw);
+  try{const value=JSON.parse(raw);
+    if(key==='hazzard-debug-log-v1')return isRecord(value)&&value.schema===1&&Array.isArray(value.entries);
+  }catch{}
+  return false;
+}
+function downloadableNotebook(){
+  const file=captureNotebook(true);
+  for(const key of Object.keys(localStorage))if(isNotebookKey(key)||deviceFileKeys.has(key)||recoveryFileKey(key))file.storage[key]=localStorage.getItem(key);
+  // A draft that cannot be applied goes beside storage, unchanged, so the file still downloads.
+  // Restore merges these records along with the saved notebook.
+  const pendingNotes=[];
+  for(const job of reader.noteDrafts.values()){
+    try{
+      if(HazzardStorage.blockedKeys().includes(job.storageKey))throw Error('Highlight storage needs recovery.');
+      const store=JSON.parse(file.storage[job.storageKey]);
+      applyNoteDraft(store,job);file.storage[job.storageKey]=JSON.stringify(store);
+    }catch{
+      if(job.storageKey===HazzardAnswerHighlights.KEY){
+        const rawAns=String(file.storage[job.storageKey]||'');
+        let isPack=typeof job.id==='string'&&job.id.startsWith('pq-')||typeof job.prior?.questionId==='string'&&job.prior.questionId.startsWith('pq-');
+        if(!isPack){
+          try{isPack=String(JSON.parse(rawAns)?.items?.[job.id]?.questionId||'').startsWith('pq-');}
+          catch{isPack=true;}
+        }
+        if(isPack)continue;
+      }
+      pendingNotes.push({storageKey:job.storageKey,kind:job.kind,id:job.id,note:job.note,at:job.at,prior:job.prior});
+    }
+  }
+  if(pendingNotes.length)file.pendingNotes=pendingNotes;
+  const unsaved=reader.mcq?.hasUnsaved?reader.mcq.unsavedData?.():null;
+  const errorNotes=HazzardMCQ.failedErrorDrafts;
+  if(Object.keys(errorNotes).length)file.unsaved={...unsaved,errorNotes};
+  else if(unsaved)file.unsaved=unsaved;
+  return file;
+}
+function captureNotebook(allowUnsaved=false){
+  if(reader.mcq?.hasUnsaved&&!allowUnsaved)throw Error('Some changes are not saved yet. Keep this page open.');
+  const storage=HazzardStorage.archivedValues();for(const key of Object.keys(localStorage).filter(isNotebookKey).sort()){const raw=localStorage.getItem(key);if(key===HazzardMCQ.SETTINGS_KEY&&!HazzardMCQ.settingsFromRaw(raw))continue;storage[key]=raw;}
+  return {format:'hazzard-notebook-backup',version:1,exportedAt:new Date().toISOString(),storage};
+}
+const sortedNotebookValue=value=>Array.isArray(value)?value.map(sortedNotebookValue):isRecord(value)?Object.fromEntries(Object.keys(value).sort().map(key=>[key,sortedNotebookValue(value[key])])):value;
+// Compare notebook values as JSON; serialization order is not a change.
+function equalNotebookStorage(a,b){
+  const sorted=value=>Array.isArray(value)?value.map(sorted):isRecord(value)?Object.fromEntries(Object.keys(value).sort().map(key=>[key,sorted(value[key])])):value;
+  const value=(key,raw)=>{try{return key===CHAPTER_SORT_KEY?raw:JSON.parse(raw)}catch{return raw}};
+  const normalized=storage=>Object.fromEntries(Object.keys(storage).sort().map(key=>[key,sorted(value(key,storage[key]))]));
+  return JSON.stringify(normalized(a))===JSON.stringify(normalized(b));
+}
+// Keep raw unreadable preferences in the pre-restore copy, including absent incoming keys.
+function restoreNotebookState(){
+  const previous=captureNotebook().storage,blocked=new Set(HazzardStorage.blockedKeys()),invalid=[];
+  const settingsRaw=localStorage.getItem(HazzardMCQ.SETTINGS_KEY);if(settingsRaw!==null)previous[HazzardMCQ.SETTINGS_KEY]=settingsRaw;
+  for(const [key,raw] of Object.entries(previous)){
+    if(blocked.has(key))continue;
+    try{validateNotebookValue(key,key===CHAPTER_SORT_KEY?raw:JSON.parse(raw));}catch{invalid.push(key);}
+  }
+  return {previous,invalid};
+}
+function restoreSummary(invalid,incoming){return invalid.length?' Unreadable saved items (raw text kept in the local snapshot): '+invalid.map(key=>key+(Object.hasOwn(incoming,key)?' (restored)':' (kept; absent from backup)')).join(', ')+'.':'';}
+// Keep a bounded receipt: one fingerprint per store or saved chapter section.
+function backupGroupFingerprints(storage){
+  const groups={};
+  const put=(key,value)=>{groups[key]=HazzardChapterContent.textKey(JSON.stringify(sortedNotebookValue(value)))};
+  const position=place=>{
+    const {at,sheetAt,sheetTimes,sheetOpen,sheetClosed,...saved}=place;
+    return saved;
+  };
+  for(const [key,raw] of Object.entries(storage)){
+    if(!isNotebookKey(key)||[HazzardMCQ.PLACE_KEY,HazzardMCQ.VIEW_KEY,removals.key].includes(key))continue;
+    let value;try{value=JSON.parse(raw)}catch{put(key,raw);continue}
+    if(key===PLACE_KEY){
+      if(isRecord(value?.last))put('last',position(value.last));
+      for(const [chapter,place] of Object.entries(value?.chapters||{})){
+        if(!isRecord(place))continue;
+        put('place:'+chapter,position(place));
+        const open=place.sheetOpen||[],closed=place.sheetClosed||[];
+        if(open.length||closed.length)put('sections:'+chapter,[[...open].sort(),[...closed].sort()]);
+      }
+    }else if(key===READING_KEY&&isRecord(value?.chapters)){
+      for(const [id,item] of Object.entries(value.chapters))if(item.read||item.readAt)put('read:'+id,[item.read,item.readAt]);
+    }else if(key.startsWith('stage-a-highlights-v1:')&&isRecord(value)){
+      const marks=value.marks||{},ranges=value.ranges||{},history=value.history||[];
+      if(Object.keys(marks).length||Object.keys(ranges).length||history.length)put(key,{marks,ranges,history});
+    }else put(key,value);
+  }
+  return groups;
+}
+function backupDate(at){
+  const parts=new Intl.DateTimeFormat('en-GB',{timeZone:'Asia/Jerusalem',year:'numeric',month:'2-digit',day:'2-digit',hour:'2-digit',minute:'2-digit',hourCycle:'h23'}).formatToParts(at);
+  const {year,month,day,hour,minute}=Object.fromEntries(parts.map(p=>[p.type,p.value]));
+  return {label:day+'.'+month+'.'+year+' '+hour+':'+minute,filename:year+'-'+month+'-'+day+'-'+hour+minute};
+}
+ let restoredBackupFile=0,exportedBackupFile=0;
+ function refreshSentStatus(){
+  const node=$('#backupSentStatus');
+  if(document.hidden||!settingsParts.get('backup').open||!node.getClientRects().length)return;
+  let last='';
+  try{
+    const {at,kind,receipt}=lastBackup();
+    // Changes are counted against the sent backup only, so the count shows only when that is the one on the line.
+     if(kind!=='sent'){
+       const records=[];
+       if(restoredBackupFile)records.push('Backup restored from file dated '+backupDate(restoredBackupFile).label);
+       if(exportedBackupFile)records.push('File saved on this device '+backupDate(exportedBackupFile).label);
+       if(!records.length)records.push(kind?'Backup file dated '+backupDate(at).label:'No backup yet');
+       node.textContent=records.join(' · ');return;
+     }
+    last='Sent '+backupDate(at).label;
+    if(!isRecord(receipt.groups)){node.textContent=last+' · send again to count changes';return}
+    const now=backupGroupFingerprints(downloadableNotebook().storage);
+    const keys=new Set([...Object.keys(now),...Object.keys(receipt.groups)]);
+    let changes=0;for(const key of keys)if(now[key]!==receipt.groups[key])changes++;
+    node.textContent=last+' · '+changes+(changes===1?' change':' changes')+' since';
+  }catch{node.textContent=last?last+' · change count unavailable':'Check backup status'}
+}
+settingsParts.get('backup').addEventListener('toggle',refreshSentStatus);
+addEventListener('hazzard-storage-status',refreshSentStatus);
+addEventListener('storage',refreshSentStatus);
+document.addEventListener('reader-route-ready',refreshSentStatus);
+document.addEventListener('visibilitychange',refreshSentStatus);
+addEventListener('pageshow',refreshSentStatus);
+function downloadBackup(file){
+  const url=URL.createObjectURL(file),link=document.createElement('a');
+  link.href=url;link.download=file.name;panel.append(link);link.click();link.remove();
+  setTimeout(()=>URL.revokeObjectURL(url),60000);
+}
+const confirmSent=$('#confirmBackupSent');
+let pendingSend=null,exportBusy=false;
+function showPendingSend(){
+  confirmSent.hidden=!pendingSend;
+  if(pendingSend)confirmSent.textContent='I sent '+pendingSend.name;
+}
+// The confirmed receipt is device-local. Only this tab owns its unconfirmed handoff.
+try{
+  const saved=JSON.parse(sessionStorage.getItem(BACKUP_SENT_KEY));
+  if(saved&&typeof saved.name==='string'&&Number.isFinite(saved.fileAt)&&(isRecord(saved.groups)||isRecord(saved.records))){
+    // Older pending files can still be confirmed without copying the large item-by-item receipt.
+    pendingSend={name:saved.name,fileAt:saved.fileAt,groups:saved.groups};
+  }
+}catch{}
+showPendingSend();
+function recordSentBackup(receipt,message){
+  try{
+    localStorage.setItem(BACKUP_SENT_KEY,JSON.stringify({at:Date.now(),groups:receipt.groups}));
+  }catch{notebookStatus('The sent date could not be saved. Free some space and confirm again.');return false}
+  let dateNote='';try{HazzardStorage.setItem(LAST_BACKUP_KEY,String(receipt.fileAt))}catch(error){HazzardHealth.error('last backup save',error);dateNote=' The backup date could not be saved on this phone, so the reminder may still show.';}
+  refreshBackupStatus();refreshSentStatus();notebookStatus(message+dateNote);return true;
+}
+confirmSent.onclick=()=>{
+  if(!pendingSend||exportBusy||!recordSentBackup(pendingSend,'Backup marked as sent.'))return;
+  pendingSend=null;try{sessionStorage.removeItem(BACKUP_SENT_KEY)}catch{}showPendingSend();
+};
+ function confirmFailedNotes(send,ids){
+  const dialog=$('#backupNoteWarning'),warning=$('#backupNoteQuestion'),proceed=$('#backupNoteProceed');
+  warning.replaceChildren(ids.length===1?"A question note didn't save (":"Question notes didn't save (");
+  const links=new Map();
+  for(const id of ids){
+    const link=document.createElement('a');link.href=HazzardEvidence.questionURL(id);link.dir='auto';
+    link.textContent='Q…'+id.slice(-8);link.onclick=()=>dialog.close();
+    if(links.size)warning.append(', ');warning.append(link);links.set(id,link);
+  }
+  const action=send?'Send anyway':'Export anyway';
+  warning.append('). '+action+'?');proceed.textContent=action;
+   proceed.onclick=()=>{dialog.close();exportBackup(send,true)};
+  dialog.showModal();
+  // Links and confirmation work immediately, including when the catalogue is unavailable.
+  HazzardQuestionData.catalog().then(rows=>{
+    for(const q of rows){
+      const link=links.get(q.id);if(!link)continue;
+      if(q.examNumber)link.textContent='Q'+q.examNumber+' · '+HazzardEvidence.sittingLabel(q.t);
+      else if(q.q){const stem=String(q.q).replace(/\s+/g,' ').trim();link.textContent=stem.length>60?stem.slice(0,60)+'…':stem;}
+    }
+  }).catch(()=>{});
+}
+ function canShareNotebook(){
+   return !!navigator.share&&!!navigator.canShare?.({files:[new File(['{}'],'notebook.txt',{type:'text/plain'})]});
+ }
+ const sendNotebook=$('#sendNotebook');
+ sendNotebook.hidden=!canShareNotebook();
+ async function exportBackup(send,confirmed=false){
+  if(exportBusy)return;
+  exportBusy=true;
+  const buttons=[$('#backupNotebook'),$('#sendNotebook'),confirmSent];
+  for(const button of buttons)button.disabled=true;
+  try{
+    reader.mcq?.flushErrorRule?.();
+    const failed=HazzardMCQ.failedErrorNoteIds;
+     if(failed.length&&!confirmed){confirmFailedNotes(send,failed);return}
+    if(reader.mcq?.hasUnsaved)try{reader.mcq.save?.()}catch{}
+    flushPendingNote();
+    const notebook=downloadableNotebook(),at=Date.parse(notebook.exportedAt);
+    const kept=(notebook.unsaved?' Some recent practice changes are not saved on this phone yet; the file keeps a separate copy of them.':'')+(notebook.pendingNotes?' '+(notebook.pendingNotes.length===1?'An unsaved note is':notebook.pendingNotes.length+' unsaved notes are')+' kept separately in the file.':'');
+    notebook.storage[LAST_BACKUP_KEY]=String(at);
+    const stem='hazzard-notebook-'+backupDate(at).filename+'-'+crypto.randomUUID().slice(0,6);
+    const json=new Blob([JSON.stringify(notebook,null,2)]);
+     if(send){
+       // Android Chrome accepts plain text attachments; the notebook payload is still JSON.
+       const payload={files:[new File([json],stem+'.txt',{type:'text/plain'})]};
+       try{
+         if(!navigator.canShare?.(payload))throw Error('File sharing is unavailable. Use Save file.');
+         await navigator.share(payload);
+       }catch(error){notebookStatus(error.name==='AbortError'?'Sharing canceled.':'Could not share the backup. Use Save file.');return;}
+     }else{
+       downloadBackup(new File([json],stem+'.json',{type:'application/json'}));exportedBackupFile=at;
+       let dateNote='';try{HazzardStorage.setItem(LAST_BACKUP_KEY,String(at))}catch(error){HazzardHealth.error('last backup save',error);dateNote=' The backup date could not be saved on this phone, so the reminder may still show.';}
+       refreshBackupStatus();refreshSentStatus();notebookStatus('Backup download requested. Keep the JSON file somewhere safe.'+kept+dateNote);return;
+     }
+     const operation='Share sheet opened.';
+     try{pendingSend={name:stem+'.txt',fileAt:at,groups:backupGroupFingerprints(notebook.storage)}}
+    catch{notebookStatus(operation+' The change count could not be recorded.');return}
+    showPendingSend();
+    try{sessionStorage.setItem(BACKUP_SENT_KEY,JSON.stringify(pendingSend))}
+    catch{try{sessionStorage.removeItem(BACKUP_SENT_KEY)}catch{}notebookStatus(operation+' After sending, confirm in this tab before reloading.');return}
+    notebookStatus(operation+' After sending the file, confirm below.'+kept);
+  }catch(error){notebookStatus(error.message||'The notebook could not be backed up. Please try again.')}
+  finally{exportBusy=false;for(const button of buttons)button.disabled=false}
+}
+$('#backupNotebook').onclick=()=>exportBackup(false);
+ sendNotebook.onclick=()=>exportBackup(true);
+// Unsaved practice records use the same timestamped merge as their regular stores.
+function includeUnsavedPractice(backup,unreadableInFile){
+  const drafts=backup.unsaved;
+  if(drafts==null)return;
+  if(!isRecord(drafts))throw Error('The unsaved practice data could not be read. Keep the backup file.');
+  function include(key,value){
+    validateNotebookValue(key,value);
+    const raw=backup.storage[key];
+    let current=null;
+    if(raw!==undefined){
+      try{const value=notebookValue(key,raw);validateNotebookValue(key,value);current=value;}
+      catch{unreadableInFile.add(key);}
+    }
+    backup.storage[key]=JSON.stringify(mergeNotebookValue(key,current,value));
+  }
+  if(drafts.answers)include(HazzardMCQ.KEY,{version:1,answers:drafts.answers});
+  if(drafts.paper){
+    const {settings,paper}=drafts.paper;
+    include(HazzardMCQ.PAPER_KEY,{version:1,settings,paper,at:Math.max(paper.at,...Object.values(paper.answers).map(a=>a.at))});
+  }
+  if(drafts.errorNotes)include(HazzardPlan.KEY,{...HazzardPlan.empty(),errors:drafts.errorNotes});
+}
+// Apply only to a surviving mark. Missing, changed or newer targets stay in the recovery view.
+function restorePendingNotes(notes,storage){
+  const kept=[];
+  for(const draft of notes||[]){
+    if(!draft||typeof draft.note!=='string')throw Error('A pending note could not be read. Keep the backup file.');
+    const {storageKey:key,kind,id,prior}=draft;
+    const answer=kind==='answer'&&key===HazzardAnswerHighlights.KEY;
+    const book=['marks','ranges'].includes(kind)&&/^stage-a-highlights-v1:(?:\d+s?|laws?|articles)$/.test(key);
+    let applied=false;
+    if((answer||book)&&typeof id==='string'&&Number.isFinite(draft.at)&&draft.at>=0&&Object.hasOwn(storage,key)){
+      try{
+        const store=JSON.parse(storage[key]);validateNotebookValue(key,store);
+        const entries=answer?store.items:store[kind];
+        const entry=entries&&Object.hasOwn(entries,id)?entries[id]:null;
+        const time=answer?'updatedAt':'at';
+        if(entry&&!entry.removed&&(!prior||(entry.text===prior.text&&(kind!=='ranges'||removals.rangeSignature(entry)===removals.rangeSignature(prior))))){
+          if((entry.note||'')===draft.note)applied=true;
+          else if((entry[time]||0)<draft.at){
+            entry.note=draft.note;entry[time]=draft.at;
+            validateNotebookValue(key,store);storage[key]=JSON.stringify(store);applied=true;
+          }
+        }
+      }catch{/* Keep the text available when the destination is unreadable. */}
+    }
+    if(!applied)kept.push(draft);
+  }
+  return kept;
+}
+$('#restoreNotebook').onclick=()=>$('#notebookBackupFile').click();
+async function restoreFile(event){
+  const file=event.target.files?.[0];if(!file)return;
+  const restoreButton=$('#restoreNotebook');setButtonUnavailable(restoreButton,'Restoring the selected file…');
+  notebookStatus('Restoring the selected file…');
+  try{
+    let backup;try{backup=JSON.parse(await file.text())}catch{throw new Error('This file is not a readable JSON backup. Nothing was restored.')}
+    if(backup?.format!=='hazzard-notebook-backup'||backup.version!==1||!isRecord(backup.storage))throw new Error('Choose a Hazzard notebook backup file. Nothing was restored.');
+    if(reader.mcq?.hasUnsaved)throw new Error('Some MCQ answers are not saved yet. Save them before restoring a backup.');
+    await HazzardMCQ.loadAliases();
+    HazzardStorage.invalidateStudyValues();
+    const unreadableInFile=new Set();
+    if(backup.pendingNotes!=null&&!Array.isArray(backup.pendingNotes))throw Error('The pending notes could not be read. Keep the backup file.');
+    const noteKeys=new Set((backup.pendingNotes||[]).map(n=>n?.storageKey));
+    includeUnsavedPractice(backup,unreadableInFile);
+    const plan=()=>{
+      const {previous:saved,invalid}=restoreNotebookState(),mergedStorage={...saved},changes=[];
+      // A complete file can recover appearance after device storage is cleared.
+      const hasActiveSaved=Object.entries(saved).some(([k,val])=>{
+        if(k===PLACE_KEY)return false;
+        if(k===READING_KEY){try{const p=JSON.parse(val);return Object.values(p?.chapters||{}).some(c=>c?.read===true);}catch{return false;}}
+        return true;
+      });
+      const restoreAppearance=Object.hasOwn(backup.storage,LAST_BACKUP_KEY)&&
+        !hasActiveSaved&&localStorage.getItem('stage-a-display-v4')===null;
+      for(const [key,raw] of Object.entries(backup.storage)){
+        if(deviceFileKeys.has(key)||recoveryFileKey(key)){
+          if(!validDeviceFileValue(key,raw))throw Error('This backup contains unreadable device settings. Nothing was restored.');
+          const existing=localStorage.getItem(key);
+          // An import can fill a missing device setting, but never replace a newer local value.
+          if(existing===null){saved[key]=null;mergedStorage[key]=raw;}
+          else if(key===LAST_BACKUP_KEY&&Number(raw)>Number(existing))mergedStorage[key]=raw;
+          else if(key==='hazzard-whats-new-seen-v1'&&Number(raw.slice(1))>Number(existing.slice(1)))mergedStorage[key]=raw;
+          continue;
+        }
+        if(!isNotebookKey(key))throw new Error('This file contains data outside the Hazzard notebook. Nothing was restored.');
+        let incoming;
+        try{if(typeof raw!=='string')throw Error();incoming=notebookValue(key,raw);validateNotebookValue(key,incoming);}
+        catch{
+          // The unreadable source can be the very reason the exporter kept its note separately.
+          if(noteKeys.has(key)&&(key===HazzardAnswerHighlights.KEY||/^stage-a-highlights-v1:(?:\d+s?|laws?|articles)$/.test(key))){unreadableInFile.add(key);continue;}
+          throw Error('This backup contains unreadable notebook data. Nothing was restored.');
+        }
+        // A file restores study data. Keep this device's appearance, including its implicit defaults.
+        if(key==='stage-a-display-v4'&&!restoreAppearance&&!invalid.includes(key)&&!HazzardStorage.blockedKeys().includes(key))continue;
+        const previous=previousNotebookValue(key);let current=null;
+        if(previous!==null){try{current=key===CHAPTER_SORT_KEY?previous:JSON.parse(previous);validateNotebookValue(key,current)}catch{if(invalid.includes(key)||HazzardStorage.blockedKeys().includes(key))current=null;else throw new Error('Existing notebook data could not be read safely. Nothing was restored.')}}
+        const merged=mergeNotebookValue(key,current,incoming);
+        const next=key===CHAPTER_SORT_KEY?merged:JSON.stringify(HazzardMCQ.migrateValue(key,merged));
+        mergedStorage[key]=previous===null&&equalNotebookStorage({[key]:next},{[key]:raw})?raw:next;
+      }
+      const unreadable=new Set([...invalid,...HazzardStorage.blockedKeys()]);
+      const pendingRemovals=HazzardStorage.blockedKeys().includes(removals.key)?removals.read():null;
+      if(pendingRemovals&&!Object.hasOwn(backup.storage,removals.key))mergedStorage[removals.key]=JSON.stringify(pendingRemovals);
+      if(mergedStorage[removals.key]!==undefined&&(!unreadable.has(removals.key)||Object.hasOwn(backup.storage,removals.key)||pendingRemovals)){
+        const records=removals.merge(JSON.parse(mergedStorage[removals.key]),pendingRemovals);
+        for(const [key,raw]of Object.entries(mergedStorage)){
+          if(key!==removals.key&&key!==BOOKMARK_KEY&&key!==HazzardMCQ.GENERATED_FLAGS_KEY&&(!key.startsWith('stage-a-highlights-v1:')||recoveryFileKey(key)))continue;
+          if(key!==removals.key&&unreadable.has(key)&&!Object.hasOwn(backup.storage,key))continue;
+          const value=JSON.parse(raw);validateNotebookValue(key,value);
+          const next=JSON.stringify(key===removals.key?records:removals.apply(key,value,records));
+          if(!equalNotebookStorage({[key]:raw},{[key]:next}))mergedStorage[key]=next;
+        }
+      }
+      const keptNotes=restorePendingNotes(backup.pendingNotes,mergedStorage);
+      for(const [key,next]of Object.entries(mergedStorage)){const previous=previousNotebookValue(key);if(next!==previous)changes.push({key,previous,next});}
+      return {changes,invalid,keptNotes};
+    };
+    let result=plan();
+    if(result.changes.length||result.invalid.length){
+      await HazzardStorage.snapshot({preserveInvalid:true});
+      if(HazzardStorage.status.snapshotError&&HazzardStorage.snapshotsAvailable!==false)throw new Error(HazzardStorage.status.snapshotError);
+      // Answers saved while the snapshot was pending belong in both merge and rollback.
+      result=plan();
+    }
+    const {changes,invalid,keptNotes}=result;
+    const written=[];
+    try{for(const change of changes){localStorage.setItem(change.key,change.next);written.push(change)}}
+    catch{
+      let rolledBack=true;for(const change of written.reverse()){try{if(change.previous===null)localStorage.removeItem(change.key);else localStorage.setItem(change.key,change.previous)}catch{rolledBack=false}}
+      throw new Error(rolledBack?'Restore could not be saved. Your previous data is unchanged. Free some storage and try again.':'Restore stopped because storage is unavailable. Some items were restored; keep this backup and try again.');
+    }
+    HazzardStorage.blockedKeys();await HazzardStorage.snapshot();
+    if(changes.some(change=>change.key===HazzardAnswerHighlights.KEY))dispatchEvent(new Event('hazzard-answer-highlights-change'));
+    if(changes.some(change=>change.key===HazzardFlashcardStore.KEY))dispatchEvent(new Event('hazzard-flashcards-change'));
+    if(changes.some(change=>change.key===HazzardPlan.KEY))dispatchEvent(new Event('hazzard-plan-change'));
+    readDisplay();applyDisplay();window.HazzardWhatsNewRefresh?.();
+     restoredBackupFile=Date.parse(backup.exportedAt)||Number(backup.storage[LAST_BACKUP_KEY])||0;
+     dispatchEvent(new Event('hazzard-notebook-restored'));
+    HazzardMCQ.refreshSettings();reader.mcq?.sync();refreshResume();refreshBackupStatus();refreshSentStatus();reader.notebook?.renderNotebook();refreshLibraryMarks();refreshMissedCount();
+    const savedPaper=HazzardMCQ.readPaper();if(savedPaper?.paper){$('#mockResume').hidden=false;$('#mockResume').textContent='Resume current paper ('+savedPaper.paper.ids.length+' questions)'}
+    notebookStatus((changes.length?'Backup merged. Existing highlights, grades and saved places were kept.':keptNotes.length||unreadableInFile.size?'Saved items checked.':'Everything in this backup is already saved.')+(keptNotes.length?' Some notes could not be attached. Their text is shown below.':'')+(unreadableInFile.size?' Some records could not be read. Keep the original backup file.':'')+restoreSummary(invalid,backup.storage)+(changes.some(change=>change.key==='stage-a-display-v4')?' Restored appearance: '+reader.size+' text.':''));
+    showKeptBackupItems(keptNotes);
+  }catch(error){notebookStatus(error.message||'Restore failed. Keep the backup file and try again.')}
+  finally{setButtonUnavailable(restoreButton);event.target.value=''}
+};
+function showKeptBackupItems(notes){
+  document.getElementById('backupKeptItems')?.remove();
+  if(!notes.length)return;
+  const box=document.createElement('details');box.id='backupKeptItems';box.open=true;box.className='backup-kept';
+  const sum=document.createElement('summary');sum.textContent=notes.length===1?'1 note could not be attached':notes.length+' notes could not be attached';
+  box.append(sum);
+  const intro=document.createElement('p');intro.textContent='Copy any note you want to keep. The backup file also keeps the original text.';box.append(intro);
+  for(const n of notes){
+    const ch=String(n.storageKey||'').replace(/^stage-a-highlights-v1:/,'');
+    const p=document.createElement('p');const label=document.createElement('strong');label.textContent=(n.kind==='answer'?'Answer highlight':ch?(/s$/.test(ch)?'Chapter '+ch.slice(0,-1)+' Summary':ch==='law'||ch==='laws'?'Israeli law':ch==='articles'?'Articles':'Chapter '+ch+' Book text'):'Note')+': ';
+    const text=document.createElement('bdi');text.textContent=n.note||'(empty note)';
+    p.append(label,text);box.append(p);
+  }
+  const host=document.getElementById('backupOverview');(host?.parentElement||document.body).append(box);
+}
+return {restoreFile};
+};

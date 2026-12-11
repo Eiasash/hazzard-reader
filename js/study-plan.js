@@ -29,7 +29,7 @@ window.HazzardPlan = (() => {
     return {version: 1, examDate: exam.examDate, examAt: exam.examAt, errors, timer};
   }
   function checkReadable() {
-    if (window.HazzardStorage?.blockedKeys?.().includes(KEY)) throw Error('Study plan could not be read.');
+    if (window.HazzardStorage?.blocked(KEY)) throw Error('Study plan could not be read.');
     const raw = localStorage.getItem(KEY);
     if (raw !== null) {
       let parsed;
