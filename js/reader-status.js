@@ -1,6 +1,6 @@
 /* Release status is transient UI only; it never writes notebook data. */
 (() => {
-  const VERSION = 'v640', RELEASED = '11.12.2026';
+  const VERSION = 'v641', RELEASED = '11.12.2026';
   window.HazzardRelease = Object.freeze({version:VERSION});
   function isSlowNet() {
     const conn = navigator.connection;
@@ -51,6 +51,9 @@
     };
   }
   const handoffFirstVisit=firstVisitHandoff(navigator.serviceWorker);
+  const reloadWaiting=performance.getEntriesByType('navigation')[0]?.type==='reload' &&
+    navigator.serviceWorker?.getRegistration().then(reg=>reg?.waiting).catch(()=>null);
+  const workerIsNewer = version => /^v\d+$/.test(version) && Number(version.slice(1))>Number(VERSION.slice(1));
   // Settings shows plain sentences only; the raw cause goes to HazzardHealth (Diagnostics).
   function friendlyOffline(error){
     const message=String(error?.message||'');
@@ -91,6 +94,7 @@
     window.HazzardOfflineProgress=()=>({version:progressVersion,percent:progress,state:detail.dataset.status,...metrics});
     const versions=new WeakMap();
     const waiting = () => registration?.waiting || (newerController && sw?.controller);
+    let refreshWorker;
     function render() {
       const slowNet = isSlowNet();
       const offline=document.getElementById('readerConnection');
@@ -280,11 +284,11 @@
       worker.addEventListener('statechange', () => { if(worker.state==='redundant')progress=null;render(); requestStatus(); });
       render();
     }
-    async function applyUpdate(event) {
-      if (!waiting()) return;
-      event.preventDefault(); event.stopImmediatePropagation();
+    async function applyUpdate(event, reloadWorker) {
+      if (!reloadWorker && !waiting()) return;
+      event?.preventDefault(); event?.stopImmediatePropagation();
       if (applying) return;
-      window.HazzardStorage?.requestPersistence();
+      if (event) window.HazzardStorage?.requestPersistence();
       applying = true; applyPhase = 'saving'; saveError = ''; updateError = ''; render();
       // Freeze interactions only during the requested save/activation, so a new
       // answer cannot race the snapshot we are about to await.
@@ -303,26 +307,32 @@
       }
       let fellBack = false;
       try {
-        const worker = registration?.waiting;
+        const worker = reloadWorker || registration?.waiting;
+        let activated = true;
         if (worker) {
-          await new Promise((resolve, reject) => {
+          activated = await new Promise((resolve, reject) => {
             const channel = typeof MessageChannel === 'function' ? new MessageChannel() : null;
+            if (reloadWorker && !channel) { resolve(false); return; }
             let settled = false;
             const done = (fn, arg) => {
               if (settled) return;
               settled = true;
               clearTimeout(timeout);
               sw.removeEventListener('controllerchange', changed);
-              if (channel) channel.port1.onmessage = null;
+              channel?.port1.close();
               fn(arg);
             };
             let timeout = setTimeout(() => done(reject, Error('Update did not activate. Tap to try again.')), 15000);
-            function changed() { done(resolve); }
+            function changed() { done(resolve, true); }
             sw.addEventListener('controllerchange', changed);
+            const message = {type:'HAZZARD_APPLY_UPDATE', online:navigator.onLine};
+            if (reloadWorker) Object.assign(message,{via:'refresh',reloadStartedAt:performance.timeOrigin});
             if (channel) {
               channel.port1.onmessage = msg => {
                 const data = msg.data || {};
-                if (data.phase === 'downloading') {
+                if (data.phase === 'skipped') {
+                  done(resolve, false);
+                } else if (data.phase === 'downloading') {
                   applyPhase = 'downloading';
                   if (Number.isFinite(data.progress)) progress = data.progress;
                   if (data.error) console.warn('Waiting update incomplete; re-downloading:', data.error);
@@ -337,11 +347,17 @@
                   done(reject, Error(navigator.onLine ? 'The update is not fully downloaded. Tap Update again in a moment.' : 'The update is not fully downloaded. Reconnect, then tap Update again.'));
                 }
               };
-              worker.postMessage({ type: 'HAZZARD_APPLY_UPDATE', online: navigator.onLine }, [channel.port2]);
+              worker.postMessage(message, [channel.port2]);
             } else {
-              worker.postMessage({ type: 'HAZZARD_APPLY_UPDATE', online: navigator.onLine });
+              worker.postMessage(message);
             }
           });
+        }
+        if (!activated) {
+          applying = false; applyPhase = '';
+          surfaces.forEach((element, i) => { element.inert = previous[i]; });
+          render();
+          return;
         }
         if (fellBack) try { history.replaceState({...history.state, hazzardUpdateFallback: true}, ''); } catch {}
         location.reload();
@@ -372,7 +388,7 @@
         if(Number.isFinite(data.progress)){
           const reg=registration||await sw.getRegistration();
           const current=data.version===VERSION;
-          const update=/^v\d+$/.test(data.version)&&Number(data.version.slice(1))>Number(VERSION.slice(1))&&(source===reg?.installing||source===reg?.waiting);
+          const update=workerIsNewer(data.version)&&(source===reg?.installing||source===reg?.waiting);
           if(!current&&!update)return;
           metrics=data.metrics||null;
           progress=Math.max(0,Math.min(100,Math.floor(data.progress)));progressVersion=data.version;
@@ -383,7 +399,16 @@
           newerController = data.version !== VERSION && data.complete === true;
         }
         render();
+        if(source===refreshWorker&&typeof data.refreshReady==='boolean'){
+          refreshWorker=null;
+          if(data.complete===true&&data.refreshReady&&workerIsNewer(data.version)&&source.state==='installed')applyUpdate(null,source);
+        }
       });
+      if(reloadWaiting)reloadWaiting.then(worker=>{
+        if(worker?.state!=='installed')return;
+        refreshWorker=worker;
+        worker.postMessage({type:'HAZZARD_OFFLINE_STATUS',reloadStartedAt:performance.timeOrigin});
+      }).catch(()=>{refreshWorker=null;});
       sw.addEventListener('controllerchange', () => { complete = false; newerController=false; requestStatus(); });
       document.getElementById('redownloadOffline')?.addEventListener('click',downloadAgain);
       document.getElementById('downloadOffline')?.addEventListener('click',()=>retryRebuild?downloadAgain():registerReader(true));

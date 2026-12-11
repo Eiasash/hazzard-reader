@@ -1,4 +1,4 @@
-const CACHE_VERSION = 'v640';
+const CACHE_VERSION = 'v641';
 const freshLoader = !self.registration && new URL(self.location.href).searchParams.get('fresh') === '1';
 if (!freshLoader) importScripts('./js/reader-health.js');
 let activationMethod = 'last older tab closed';
@@ -16,7 +16,7 @@ async function workerError(stage,error){
 function downloadError(code,url,status){
   const error=new Error(code+': '+url);error.code=code;error.asset=url;error.status=status;return error;
 }
-// Release caches activate only after the reader's update tap.
+// Readers can activate a waiting release by tapping Update or reloading.
 const SHELL_CACHE = 'hazzard-shell-' + CACHE_VERSION + '-sources';
 // The second slot carries its own serving marker. A missing marker selects the
 // original name, including copies installed before the first manual rebuild.
@@ -249,7 +249,7 @@ async function populate(scope,cache,release,notify,{fresh=false,coreOnly=false,r
   await parallel(packs.filter(p=>p!==shell&&!priority.has(p)),2,stage);
   await checkRunning();
   await verifyCachedAssets(cache,assets,scope);
-  await cache.put(READY_URL,new Response(JSON.stringify({version:CACHE_VERSION,complete:true,assets}),{headers:{'Content-Type':'application/json'}}));
+  await cache.put(READY_URL,new Response(JSON.stringify({version:CACHE_VERSION,complete:true,assets,completedAt:Date.now()}),{headers:{'Content-Type':'application/json'}}));
 }
 
 // A tab-owned worker performs cold downloads. The serving slot never doubles as manual staging.
@@ -359,7 +359,13 @@ async function checkOfflineCopy() {
   if (status?.version !== CACHE_VERSION || status.complete !== true || !status.assets?.length) throw new Error('Update incomplete');
   await verifyCachedAssets(cache, status.assets);
   await verifyCoreHashes(cache);
-  return cache;
+  return status;
+}
+async function canRefresh(source, receipt, reloadStartedAt) {
+  if (!(receipt.completedAt <= reloadStartedAt)) return false;
+  const windows = (await self.clients.matchAll({type:'window',includeUncontrolled:true}))
+    .filter(client => client.url.startsWith(self.registration.scope));
+  return windows.length === 1 && windows[0].id === source.id;
 }
 self.addEventListener('message', event => {
   if (!self.registration) {
@@ -385,16 +391,25 @@ self.addEventListener('message', event => {
   if(event.data?.type==='HAZZARD_USER_NAV_BUSY'){noteNavBusy(!!event.data.busy);return;}
   if(event.data?.type==='HAZZARD_VERSION'){event.ports[0]?.postMessage({version:CACHE_VERSION});return;}
   if (event.data?.type === 'HAZZARD_APPLY_UPDATE') {
-    activationMethod='update tap';
+    const refresh = event.data.via === 'refresh';
     const port = event.ports?.[0] || null;
     const online = event.data?.online !== false && self.navigator?.onLine !== false;
     const report = payload => { try { port?.postMessage(payload); } catch {} };
+    const activate = () => {
+      activationMethod = refresh ? 'refresh' : 'update tap';
+      return self.skipWaiting();
+    };
     event.waitUntil((async () => {
       try {
-        await offlineStatus();
-        await self.skipWaiting();
+        const receipt = await (refresh ? checkOfflineCopy() : offlineStatus());
+        if (refresh && !await canRefresh(event.source, receipt, event.data.reloadStartedAt)) {
+          report({phase:'skipped'});
+          return;
+        }
+        await activate();
         return;
       } catch (initialError) {
+        if (refresh) { report({phase:'skipped'}); return; }
         const cache = await openShellCache();
         await cache.delete(READY_URL).catch(() => {});
         if (!online) {
@@ -418,7 +433,7 @@ self.addEventListener('message', event => {
             new Promise((_, reject) => { timer = setTimeout(() => { control.aborted = true; reject(new Error('Offline repair timed out')); }, timeoutMs); }),
           ]);
           clearTimeout(timer);
-          await self.skipWaiting();
+          await activate();
         } catch (repairError) {
           await workerError('update repair',repairError);
           clearTimeout(timer);
@@ -427,7 +442,7 @@ self.addEventListener('message', event => {
           await cache.delete(READY_URL).catch(() => {});
           if (self.navigator?.onLine !== false) {
             report({ phase: 'fallback', error: repairError?.message || 'Offline repair failed' });
-            await self.skipWaiting();
+            await activate();
           } else {
             report({ phase: 'error', error: repairError?.message || 'Update incomplete while offline' });
           }
@@ -438,9 +453,14 @@ self.addEventListener('message', event => {
   }
   if (event.data?.type !== 'HAZZARD_OFFLINE_STATUS') return;
   event.waitUntil((async () => {
-    let complete = false;
-    try { await offlineStatus(); complete = true; } catch {}
-    event.source?.postMessage({ type: 'HAZZARD_OFFLINE_STATUS', version: CACHE_VERSION, complete });
+    const status = {type:'HAZZARD_OFFLINE_STATUS', version:CACHE_VERSION, complete:false};
+    const {reloadStartedAt} = event.data;
+    try {
+      const receipt = await offlineStatus();
+      status.complete = true;
+      if (Number.isFinite(reloadStartedAt)) status.refreshReady = await canRefresh(event.source, receipt, reloadStartedAt);
+    } catch {}
+    event.source?.postMessage(status);
   })());
 });
 self.addEventListener('activate', event => {
