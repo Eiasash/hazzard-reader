@@ -2,6 +2,13 @@
   "schema": 1,
   "releases": [
     {
+      "version": "v637",
+      "date": "2026-12-11",
+      "changes": [
+        "Skip unanswered Today questions and see the highlighted term in chapter search."
+      ]
+    },
+    {
       "version": "v636",
       "date": "2026-12-11",
       "changes": [
