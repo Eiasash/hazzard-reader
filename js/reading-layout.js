@@ -120,6 +120,10 @@ window.HazzardReading = (() => {
     return footer;
   }
   const sourcesSelect='.inline-cite-group,.study-source-cite,.hams-cite,cite.study-locator,.study-source-link,a.cite-line,a.pg-cite,a[href^="http"]';
+  const hamsPage=String.raw`\d+(?:\.e\d+)?`;
+  const hamsRange=String.raw`${hamsPage}(?:\s*[\u2013\u2014\u2212-]\s*${hamsPage})?`;
+  const hamsEdition=/^\(?(?:From\s+)?Ham['’]s\s+8e\b(?:,\s*|\s+)?/i;
+  const hamsCitation=new RegExp(String.raw`^\(?(?:From\s+)?Ham['’]s\s+8e(?:,\s*|\s+\(?)(?:pp?\.)\s+(${hamsRange}(?:,\s*${hamsRange})*)\)*$`,'i');
   function addSource(sources,text,href){
     text=clean(text).replace(/^(?:(?:Sources?|References?|מקור(?:ות)?)\s*:\s*|From\s+(?=Ham['’]s))/iu,'')
       .replace(/^[\s,;·:.]+|[\s,;·:.]+$/g,'');
@@ -407,11 +411,11 @@ window.HazzardReading = (() => {
       tableSources(node,sources,exams);
       collectSources(node,sources);
       for(const code of node.querySelectorAll('code:is(.language-flow,.language-chart)')){
-        HazzardChapterContent.withoutCitationAsides(code.textContent,text=>addSource(sources,text));
-        if(code.matches('.language-chart'))for(const line of code.textContent.split('\n')){
-          const cells=line.split('|');
-          if(cells.length===3)addSource(sources,cells[2]);
-        }
+        const chart=code.matches('.language-chart')?code.textContent.split('\n').map(line=>line.split('|')):[];
+        const prose=chart.length?chart.map(cells=>cells.length===3&&hamsCitation.test(clean(cells[2]))?
+          cells.slice(0,2).join('|'):cells.join('|')).join('\n'):code.textContent;
+        HazzardChapterContent.withoutCitationAsides(prose,text=>addSource(sources,text));
+        for(const cells of chart)if(cells.length===3)addSource(sources,cells[2]);
       }
       if(node.querySelector('.reading-source-former'))cleanSourceGaps(node);
     }
@@ -879,6 +883,52 @@ window.HazzardReading = (() => {
       }
     }
   }
+  function collectHamsSources(fold,hams){
+    const {pages,locators}=hams;
+    const isSeparator=node=>node?.nodeType===Node.TEXT_NODE&&/^\s*·\s*$/.test(node.data);
+    for(const item of fold.querySelectorAll(':scope > span.source-item')){
+      const label=clean(item.textContent),edition=label.match(hamsEdition);
+      if(!edition)continue;
+      const pageList=label.match(hamsCitation)?.[1];
+      if(pageList){
+        const ranges=pageList.split(',').map(group=>{
+          const [first,last=first]=group.trim().split(/\s*[\u2013\u2014\u2212-]\s*/);
+          const [firstPage,firstExtra]=first.split('.e'),[lastPage,lastExtra]=last.split('.e');
+          const prefix=firstExtra&&firstPage===lastPage?firstPage+'.e':'';
+          return {prefix,start:Number(prefix?firstExtra:first),end:Number(prefix?lastExtra:last)};
+        });
+        if(!ranges.every(({start,end})=>Number.isFinite(start)&&Number.isFinite(end)&&end>=start))continue;
+        for(const {prefix,start,end} of ranges){
+          if(!pages.has(prefix))pages.set(prefix,[]);
+          pages.get(prefix).push([start,end]);
+        }
+      }else{
+        const locator=label.slice(edition[0].length).replace(/\)+$/,'').trim();
+        if(/\d/.test(locator))locators.add(locator);
+      }
+      hams.cited=true;
+      if(isSeparator(item.nextSibling))item.nextSibling.remove();
+      else if(isSeparator(item.previousSibling))item.previousSibling.remove();
+      item.remove();
+    }
+  }
+  function hamsPageLabel(pages){
+    const groups=[];
+    for(const [prefix,ranges] of pages){
+      const merged=[];
+      for(const [start,end] of ranges.sort((a,b)=>a[0]-b[0])){
+        const last=merged.at(-1);
+        if(last&&start<=last[1]+1)last[1]=Math.max(end,last[1]);
+        else merged.push([start,end]);
+      }
+      for(const [start,end] of merged)groups.push({
+        page:prefix?parseInt(prefix,10):start,extra:prefix?start:0,
+        label:prefix+start+(end===start?'':'\u2013'+prefix+end),plural:start!==end
+      });
+    }
+    groups.sort((a,b)=>a.page-b.page||a.extra-b.extra);
+    return (groups.length>1||groups[0].plural?'pp. ':'p. ')+groups.map(group=>group.label).join(', ');
+  }
   function finishSources(copy,ch,chapterTitle){
     const harrison=/^H\d+s$/.test(ch);
     if(!harrison&&!/^(?:\d+s?|laws?|articles)$/.test(ch))return;
@@ -918,8 +968,10 @@ window.HazzardReading = (() => {
     const final=references.querySelector('details')||disclosure('Sources','reading-sources');
     final.classList.add('chapter-sources');final.dataset.readerMetadata='chapter-sources';final.dir='ltr';
     if(copy.dataset.readingArranged)final.dataset.readingFullOnly='1';
-    const seen=new Set();
+    const seen=new Set(),hams={pages:new Map(),locators:new Set(),cited:false};
+    collectHamsSources(final,hams);
     for(const fold of folds){
+      collectHamsSources(fold,hams);
       const entries=[...fold.childNodes].filter(node=>!node.matches?.('summary,[hidden],details:is(.reading-sources,.law-sources,.clinical-sources,.read-references)')&&(node.nodeType!==3||node.textContent.trim()));
       if(entries.length){
         const key=entries.map(node=>node.textContent).join(' ');
@@ -932,6 +984,13 @@ window.HazzardReading = (() => {
         }
       }
       fold.hidden=true;
+    }
+    if(hams.cited){
+      const row=document.createElement('div');row.dir='ltr';
+      const label="Ham's 8e"+(hams.pages.size?', '+hamsPageLabel(hams.pages):'');
+      row.append(meta('span','source-item',label));
+      for(const locator of hams.locators)row.append(' · ',meta('span','source-item',locator));
+      final.append(row);
     }
     const title=clean(chapterTitle||copy.querySelector('h1')?.textContent);
     let index=0;

@@ -235,6 +235,9 @@ body #panel [data-pane=practice] .practice-due[data-review-link] {
 #mcqViewport.question-run .mcq-option-row>.mcq-option.selected:not(.correct):not(.wrong) .mcq-letter {background:var(--primary-blue);color:white;border-color:var(--primary-blue)}
 #mcqViewport .result-details ul,#mcqViewport .result-details ol {list-style:none;margin:0;padding:0}
 #mcqViewport .result-details li {padding:.35em 0;border-bottom:1px solid var(--rule)}
+#mcqViewport .result-details ul > li {display:grid;grid-template-columns:minmax(0,1fr) max-content;align-items:center;gap:.75em;min-block-size:44px;padding-block:0}
+#mcqViewport .result-details ul > li > span {overflow-wrap:anywhere}
+#mcqViewport .result-details ul > li > a {display:inline-flex;align-items:center;min-block-size:44px;white-space:nowrap;color:var(--muted);text-decoration:underline;text-underline-offset:.15em}
 #mcqViewport .result-details li button {width:100%;text-align:start;display:block;padding:.4em;border:0;background:none;color:var(--ink)}
 .result-details li small {display:block;color:var(--muted)}
 body #reader .reading-finished {display:grid;gap:8px;grid-template-columns:1fr}
