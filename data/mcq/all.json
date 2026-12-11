@@ -184423,7 +184423,7 @@
       3
     ],
     "t": "2025-Jun-Subspec",
-    "explanation": "**ייפוי כוח רפואי נחתם בפני מטפל מוסמך או עורך דין, ורכוש מחייב עורך דין.** חוק הכשרות המשפטית מסמיך רופא מורשה, עובד סוציאלי, פסיכולוג או אח מוסמך לאשר ייפוי כוח רפואי ללא צורך בהתמחות. מחלות רקע שאינן פוגעות בשיפוט מותירות את כל המסלולים פתוחים לממנה הכשיר.\n\n**א. ייפוי כוח רפואי אצל רופא ועו״ס.** רופא מורשה ועובד סוציאלי מוסמכים בחוק לאשר ייפוי כוח רפואי, ודי באחד מהם.\n**ב. ייפוי כוח מתמשך מלא אצל גריאטר.** רופא, גם מומחה בגריאטריה, מוסמך לאשר ייפוי כוח רפואי בלבד. ייפוי כוח הכולל ענייני רכוש מחייב עורך דין שעבר הכשרה.\n**ג. ייפוי כוח לרכוש אצל פקיד בנק.** פקיד בנק אינו מוסמך לאשר ייפוי כוח מתמשך או רכוש. ענייני רכוש נחתמים בפני עורך דין מוסמך, והבנק רק מוודא תוקף.\n**ד. ייפוי כוח רפואי אצל אחות מומחית.** אחות מוסמכת רשאית לאשר ייפוי כוח רפואי ללא דרישת התמחות. לכן אחות מומחית קלינית בגריאטריה מוסמכת לכך בצירוף הסכמת מיופה הכוח.",
+    "explanation": "**ייפוי כוח רפואי נחתם בפני מטפל מוסמך או עורך דין, ורכוש מחייב עורך דין.** חוק הכשרות המשפטית מסמיך רופא מורשה, עובד סוציאלי, פסיכולוג או אח מוסמך לאשר ייפוי כוח רפואי ללא צורך בהתמחות. מחלות רקע שאינן פוגעות בשיפוט מותירות את כל המסלולים פתוחים לממנה הכשיר.\n\n**א. ייפוי כוח רפואי אצל רופא ועו״ס.** רופא מורשה ועובד סוציאלי מוסמכים בחוק לאשר ייפוי כוח רפואי, ודי באחד מהם.\n**ב. ייפוי כוח מתמשך מלא אצל גריאטר.** רופא, גם מומחה בגריאטריה, מוסמך לאשר ייפוי כוח רפואי בלבד. ייפוי כוח הכולל ענייני רכוש מחייב עורך דין שעבר הכשרה.\n**ג. ייפוי כוח לרכוש אצל פקיד בנק.** פקיד בנק אינו מוסמך לאשר ייפוי כוח מתמשך או רכוש. ענייני רכוש נחתמים בפני עורך דין מוסמך, והבנק רק מוודא תוקף.\n**ד. ייפוי כוח רפואי אצל אחות מומחית.** אחות מוסמכת רשאית לאשר ייפוי כוח רפואי ללא דרישת התמחות. לכן אחות מומחית קלינית בגריאטריה מוסמכת לכך בצירוף הסכמת מיופה הכוח.\n\nמלכודת: גריאטר מומחה נראה מוסמך לכל ייפוי כוח, אך רופא מוסמך לאשר ייפוי כוח רפואי בלבד; ייפוי כוח הכולל ענייני רכוש מחייב עורך דין שעבר הכשרה.",
     "ref": "IMA: חוק (law; title not specified in the reference row)",
     "images": [],
     "topic": 32,
@@ -184500,6 +184500,9 @@
             0
           ]
         ]
+      },
+      {
+        "text": "\nמלכודת: גריאטר מומחה נראה מוסמך לכל ייפוי כוח, אך רופא מוסמך לאשר ייפוי כוח רפואי בלבד; ייפוי כוח הכולל ענייני רכוש מחייב עורך דין שעבר הכשרה."
       }
     ],
     "sourceOptionOrder": true
@@ -226630,7 +226633,7 @@
       3
     ],
     "t": "2026-Jun-Subspec",
-    "explanation": "**Timed Up and Go is a simple screen lacking an agreed community cut-point.** Clinicians time rising, walking 3 meters, turning, and sitting while observing gait quality. Without clear fall history, slow or unsteady performance warrants comprehensive gait and balance evaluation.\n\n**A. Slow time means high risk.** Taking over 12 seconds commonly flags high fall risk needing deeper assessment (p. 637).\n**B. Unsuitable in the community.** The Timed Up and Go is validated for screening community-dwelling older adults.\n**C. Tests mainly thigh strength.** Beyond rising from a chair, the TUG evaluates walking, turning, and sitting.\n**D. Simple screen, limited predictive value.** The TUG flags patients needing balance evaluation despite inconsistent community fall-prediction accuracy (p. 637).\n\nReference · Hazzard 8e, pp. 121, 637, 771, Tables 8-3 and 43-2. Harrison 22e, pp. 180, 3886. World Falls Guidelines 2022.",
+    "explanation": "**Timed Up and Go is a simple screen lacking an agreed community cut-point.** Clinicians time rising, walking 3 meters, turning, and sitting while observing gait quality. Without clear fall history, slow or unsteady performance warrants comprehensive gait and balance evaluation.\n\n**A. Slow time means high risk.** Taking over 12 seconds commonly flags high fall risk needing deeper assessment (p. 637).\n**B. Unsuitable in the community.** The Timed Up and Go is validated for screening community-dwelling older adults.\n**C. Tests mainly thigh strength.** Beyond rising from a chair, the TUG evaluates walking, turning, and sitting.\n**D. Simple screen, limited predictive value.** The TUG flags patients needing balance evaluation despite inconsistent community fall-prediction accuracy (p. 637).\n\nTrap: The TUG's limited predictive value can tempt you to discard it, but it is validated for screening community-dwelling older adults and tests rising, walking, turning and sitting, not just thigh strength.\n\nReference · Hazzard 8e, pp. 121, 637, 771, Tables 8-3 and 43-2. Harrison 22e, pp. 180, 3886. World Falls Guidelines 2022.",
     "ref": "Hazzard 8e · p. 637",
     "images": [],
     "topic": 4,
@@ -226707,6 +226710,9 @@
             0
           ]
         ]
+      },
+      {
+        "text": "\nTrap: The TUG's limited predictive value can tempt you to discard it, but it is validated for screening community-dwelling older adults and tests rising, walking, turning and sitting, not just thigh strength."
       },
       {
         "text": "\nReference · Hazzard 8e, pp. 121, 637, 771, Tables 8-3 and 43-2. Harrison 22e, pp. 180, 3886. World Falls Guidelines 2022."
@@ -226822,7 +226828,7 @@
       3
     ],
     "t": "2026-Jun-Subspec",
-    "explanation": "**Semantic memory, including vocabulary and general knowledge, remains largely preserved during normal aging.** Crystallized abilities, sustained attention, remote memory, procedural memory, and simple construction also stay intact. Processing speed, new learning, verbal fluency, and complex visuospatial skills decline.\n\n**A. Speed of information processing.** Information processing speed and reaction time progressively slow with normal aging.\n**B. Complex visuospatial skills.** Mental rotation, complex figure copying, and mental assembly worsen with normal aging.\n**C. Verbal fluency.** Spontaneous word finding and semantic category fluency decline with normal aging. Phonemic fluency for words starting with a given letter usually stays stable.\n**D. Semantic memory.** Vocabulary and general world knowledge remain stable or grow throughout later life (p. 854).",
+    "explanation": "**Semantic memory, including vocabulary and general knowledge, remains largely preserved during normal aging.** Crystallized abilities, sustained attention, remote memory, procedural memory, and simple construction also stay intact. Processing speed, new learning, verbal fluency, and complex visuospatial skills decline.\n\n**A. Speed of information processing.** Information processing speed and reaction time progressively slow with normal aging.\n**B. Complex visuospatial skills.** Mental rotation, complex figure copying, and mental assembly worsen with normal aging.\n**C. Verbal fluency.** Spontaneous word finding and semantic category fluency decline with normal aging. Phonemic fluency for words starting with a given letter usually stays stable.\n**D. Semantic memory.** Vocabulary and general world knowledge remain stable or grow throughout later life (p. 854).\n\nTrap: Language feels preserved with age, which makes verbal fluency tempting, but spontaneous word finding and category fluency decline; vocabulary and general knowledge are what stay stable.",
     "ref": "Hazzard 8e · p. 854 · Table 57-1",
     "images": [],
     "topic": 6,
@@ -226888,6 +226894,9 @@
             0
           ]
         ]
+      },
+      {
+        "text": "\nTrap: Language feels preserved with age, which makes verbal fluency tempting, but spontaneous word finding and category fluency decline; vocabulary and general knowledge are what stay stable."
       }
     ]
   },
@@ -226907,7 +226916,7 @@
       1
     ],
     "t": "2026-Jun-Subspec",
-    "explanation": "**Cholinesterase inhibitors slow cognitive decline and support quality of life in mild Alzheimer disease.** Although 18% to 48% of patients show modest gains, most stabilize or decline more slowly. Clinicians should counsel families realistically and monitor for anorexia, weight loss, bradycardia, and syncope.\n\n**A. Marked cognitive improvement.** Average benefit is modest, maintaining MMSE scores for about a year versus placebo.\n**B. Slower decline, better quality.** Slowing cognitive decline improves daily quality of life and lowers care needs (p. 911).\n**C. Better appetite and weight gain.** Anorexia, nausea, and diarrhea are common adverse effects of cholinesterase inhibitors.\n**D. Slower decline, unchanged care burden.** Slowing symptom progression helps reduce caregiver burden over time. Cholinesterase inhibitors and memantine both prolong time to institutionalization.\n\nReference · Hazzard 8e, pp. 910–911. Harrison 22e, p. 3480. Reuben 2024, JAMA Intern Med.",
+    "explanation": "**Cholinesterase inhibitors slow cognitive decline and support quality of life in mild Alzheimer disease.** Although 18% to 48% of patients show modest gains, most stabilize or decline more slowly. Clinicians should counsel families realistically and monitor for anorexia, weight loss, bradycardia, and syncope.\n\n**A. Marked cognitive improvement.** Average benefit is modest, maintaining MMSE scores for about a year versus placebo.\n**B. Slower decline, better quality.** Slowing cognitive decline improves daily quality of life and lowers care needs (p. 911).\n**C. Better appetite and weight gain.** Anorexia, nausea, and diarrhea are common adverse effects of cholinesterase inhibitors.\n**D. Slower decline, unchanged care burden.** Slowing symptom progression helps reduce caregiver burden over time. Cholinesterase inhibitors and memantine both prolong time to institutionalization.\n\nTrap: Saying the drug slows decline without changing care burden sounds realistic, but slowing progression helps reduce caregiver burden and delays institutionalization.\n\nReference · Hazzard 8e, pp. 910–911. Harrison 22e, p. 3480. Reuben 2024, JAMA Intern Med.",
     "ref": "Hazzard 8e · p. 911",
     "images": [],
     "topic": 6,
@@ -226973,6 +226982,9 @@
             0
           ]
         ]
+      },
+      {
+        "text": "\nTrap: Saying the drug slows decline without changing care burden sounds realistic, but slowing progression helps reduce caregiver burden and delays institutionalization."
       },
       {
         "text": "\nReference · Hazzard 8e, pp. 910–911. Harrison 22e, p. 3480. Reuben 2024, JAMA Intern Med."
@@ -227180,7 +227192,7 @@
       0
     ],
     "t": "2026-Jun-Subspec",
-    "explanation": "**Men receiving curative pelvic radiation for prostate cancer face higher colorectal cancer risk.** Radiation-associated solid tumors arise dose-dependently within the irradiated bowel field, with roughly 70% excess risk. Regular aspirin reduces colorectal cancer risk, whereas COPD and cesarean deliveries do not increase it.\n\n**A. Men after prostate radiation.** Curative pelvic radiation for localized prostate cancer exposes adjacent bowel to ionizing radiation (p. 1438).\n**B. Women taking regular aspirin.** Regular aspirin use is chemopreventive and lowers colorectal cancer incidence. Aspirin reduces both colorectal adenomas and invasive cancers by roughly one-third.\n**C. Men with uncontrolled COPD.** COPD is not a colorectal cancer risk factor, though smoking increases adenoma formation.\n**D. Women after repeated cesareans.** Prior pelvic surgery such as cesarean delivery does not increase colorectal cancer risk.",
+    "explanation": "**Men receiving curative pelvic radiation for prostate cancer face higher colorectal cancer risk.** Radiation-associated solid tumors arise dose-dependently within the irradiated bowel field, with roughly 70% excess risk. Regular aspirin reduces colorectal cancer risk, whereas COPD and cesarean deliveries do not increase it.\n\n**A. Men after prostate radiation.** Curative pelvic radiation for localized prostate cancer exposes adjacent bowel to ionizing radiation (p. 1438).\n**B. Women taking regular aspirin.** Regular aspirin use is chemopreventive and lowers colorectal cancer incidence. Aspirin reduces both colorectal adenomas and invasive cancers by roughly one-third.\n**C. Men with uncontrolled COPD.** COPD is not a colorectal cancer risk factor, though smoking increases adenoma formation.\n**D. Women after repeated cesareans.** Prior pelvic surgery such as cesarean delivery does not increase colorectal cancer risk.\n\nTrap: Heart disease and long-term drug use look like risks, but regular aspirin lowers colorectal cancer risk by about a third; pelvic radiation for prostate cancer raises it.",
     "ref": "Hazzard 8e · p. 1438",
     "images": [],
     "topic": 26,
@@ -227246,6 +227258,9 @@
             0
           ]
         ]
+      },
+      {
+        "text": "\nTrap: Heart disease and long-term drug use look like risks, but regular aspirin lowers colorectal cancer risk by about a third; pelvic radiation for prostate cancer raises it."
       }
     ]
   },
@@ -227445,7 +227460,7 @@
       1
     ],
     "t": "2026-Jun-Subspec",
-    "explanation": "**Pain relieved by leaning forward on a walker confirms neurogenic claudication.** Spinal flexion widens the lumbar canal, whereas neurogenic claudication has variable walking distance and worsens with extension. Vascular claudication causes fixed-distance pain that improves within minutes of standing still alongside diminished pedal pulses.\n\n**A. Fixed walking distance.** Predictable pain after a fixed walking distance characterizes arterial insufficiency in vascular claudication.\n**B. Relief leaning on walker.** Forward spinal flexion widens the lumbar canal and decompresses irritated nerve roots (p. 1632,1120).\n**C. Resolves standing for minutes.** Rapid relief within 1 to 2 minutes of standing still indicates vascular claudication.\n**D. Improves descending stairs.** Descending stairs extends the lumbar spine and narrows the central spinal canal.",
+    "explanation": "**Pain relieved by leaning forward on a walker confirms neurogenic claudication.** Spinal flexion widens the lumbar canal, whereas neurogenic claudication has variable walking distance and worsens with extension. Vascular claudication causes fixed-distance pain that improves within minutes of standing still alongside diminished pedal pulses.\n\n**A. Fixed walking distance.** Predictable pain after a fixed walking distance characterizes arterial insufficiency in vascular claudication.\n**B. Relief leaning on walker.** Forward spinal flexion widens the lumbar canal and decompresses irritated nerve roots (p. 1632,1120).\n**C. Resolves standing for minutes.** Rapid relief within 1 to 2 minutes of standing still indicates vascular claudication.\n**D. Improves descending stairs.** Descending stairs extends the lumbar spine and narrows the central spinal canal.\n\nTrap: Relief within a minute or two of stopping sounds like spinal pain easing, but rapid relief on standing still is vascular claudication; relief from leaning forward on a walker is neurogenic.",
     "ref": "Hazzard 8e · p. 1632,1120 · Table 102-3",
     "images": [],
     "topic": 55,
@@ -227514,6 +227529,9 @@
             0
           ]
         ]
+      },
+      {
+        "text": "\nTrap: Relief within a minute or two of stopping sounds like spinal pain easing, but rapid relief on standing still is vascular claudication; relief from leaning forward on a walker is neurogenic."
       }
     ]
   },
@@ -227709,7 +227727,7 @@
       3
     ],
     "t": "2026-Jun-Subspec",
-    "explanation": "**Altered level of consciousness best distinguishes delirium from acute psychosis, where consciousness stays normal.** Both conditions start acutely and frequently present with delusions and disorganized speech. Attention is the hallmark deficit in delirium, though it can also vary in acute psychosis.\n\n**A. Presence of delusions.** Delusions are common in both delirium and acute psychosis.\n**B. Acute symptom onset.** Delirium and acute psychosis both begin acutely over hours to days.\n**C. Impaired attention.** Inattention is a hallmark of delirium, but attention also varies in acute psychosis.\n**D. Changing level of consciousness.** Consciousness ranges from hyperarousal to coma in delirium, whereas consciousness stays normal in psychosis (p. 886).",
+    "explanation": "**Altered level of consciousness best distinguishes delirium from acute psychosis, where consciousness stays normal.** Both conditions start acutely and frequently present with delusions and disorganized speech. Attention is the hallmark deficit in delirium, though it can also vary in acute psychosis.\n\n**A. Presence of delusions.** Delusions are common in both delirium and acute psychosis.\n**B. Acute symptom onset.** Delirium and acute psychosis both begin acutely over hours to days.\n**C. Impaired attention.** Inattention is a hallmark of delirium, but attention also varies in acute psychosis.\n**D. Changing level of consciousness.** Consciousness ranges from hyperarousal to coma in delirium, whereas consciousness stays normal in psychosis (p. 886).\n\nTrap: Inattention is the hallmark of delirium, which makes it tempting, but attention also varies in acute psychosis; an altered level of consciousness is what separates them.",
     "ref": "Hazzard 8e · p. 886 · Table 858-4 (as printed)",
     "images": [],
     "topic": 5,
@@ -227775,6 +227793,9 @@
             0
           ]
         ]
+      },
+      {
+        "text": "\nTrap: Inattention is the hallmark of delirium, which makes it tempting, but attention also varies in acute psychosis; an altered level of consciousness is what separates them."
       }
     ]
   },
@@ -227882,7 +227903,7 @@
       2
     ],
     "t": "2026-Jun-Subspec",
-    "explanation": "**Modifiable factors drive roughly 40% of dementia risk, yet no trial conclusively proved prevention.** Most prevention evidence comes from observational cohorts rather than randomized controlled trials. Controlling vascular and lifestyle risks still delivers broad health benefits.\n\n**A. Intensive BP below 120.** In SPRINT MIND, systolic targets below 120 mm Hg reduced mild cognitive impairment.\n**B. Hearing aids for 3 years.** A randomized hearing intervention failed to slow 3-year cognitive decline across all participants.\n**C. 40% risk, inconclusive trials.** Population models attribute about 40% of dementia risk to twelve modifiable factors (p. 413).\n**D. MIND diet for 3 years.** A 3-year randomized trial of the MIND diet showed no global cognitive benefit.\n\nReference · Reuben 2024, JAMA Intern Med. Livingston et al. Lancet Commission 2020, p. 413. Age-related hearing loss, N Engl J Med 2024, p. 1511.",
+    "explanation": "**Modifiable factors drive roughly 40% of dementia risk, yet no trial conclusively proved prevention.** Most prevention evidence comes from observational cohorts rather than randomized controlled trials. Controlling vascular and lifestyle risks still delivers broad health benefits.\n\n**A. Intensive BP below 120.** In SPRINT MIND, systolic targets below 120 mm Hg reduced mild cognitive impairment.\n**B. Hearing aids for 3 years.** A randomized hearing intervention failed to slow 3-year cognitive decline across all participants.\n**C. 40% risk, inconclusive trials.** Population models attribute about 40% of dementia risk to twelve modifiable factors (p. 413).\n**D. MIND diet for 3 years.** A 3-year randomized trial of the MIND diet showed no global cognitive benefit.\n\nTrap: SPRINT MIND makes intensive blood pressure control tempting, but it reduced mild cognitive impairment rather than proving dementia prevention; no single intervention has conclusive randomized evidence.\n\nReference · Reuben 2024, JAMA Intern Med. Livingston et al. Lancet Commission 2020, p. 413. Age-related hearing loss, N Engl J Med 2024, p. 1511.",
     "ref": "Dementia Prevention and Treatment — A Narrative Review (supplied article 5)",
     "images": [],
     "topic": 6,
@@ -227947,6 +227968,9 @@
             0
           ]
         ]
+      },
+      {
+        "text": "\nTrap: SPRINT MIND makes intensive blood pressure control tempting, but it reduced mild cognitive impairment rather than proving dementia prevention; no single intervention has conclusive randomized evidence."
       },
       {
         "text": "\nReference · Reuben 2024, JAMA Intern Med. Livingston et al. Lancet Commission 2020, p. 413. Age-related hearing loss, N Engl J Med 2024, p. 1511."
@@ -228145,7 +228169,7 @@
       1
     ],
     "t": "2026-Jun-Subspec",
-    "explanation": "**Unilateral brainstem lesions cause ipsilateral cranial nerve palsies with contralateral hemiparesis and sensory loss.** Cranial nerve nuclei and fascicles lie beside uncrossed descending motor and ascending sensory tracts in the brainstem. Right oculomotor and facial weakness with left spastic hemiparesis in atrial fibrillation fits an embolic brainstem stroke.\n\n**A. Right parietal lobe lesion.** A right hemispheric lesion causes contralateral left-sided facial and limb deficits.\n**B. Brainstem vascular lesion.** Adjacent cranial nerve nuclei and long tracts in the brainstem produce crossed deficits (p. 3382). Right eye and facial palsy with left hemiparesis localizes directly to the brainstem.\n**C. Spinal cord lesion.** Spinal cord lesions spare cranial nerves and typically cause a sensory level. Absent back pain, sensory level, or sphincter dysfunction argues against cord disease.\n**D. Neuromuscular junction disorder.** Myasthenia causes fatigable ptosis and dysphagia without sensory loss or spasticity. Hyperreflexia, spasticity, and hemisensory loss localize centrally rather than to the neuromuscular junction.",
+    "explanation": "**Unilateral brainstem lesions cause ipsilateral cranial nerve palsies with contralateral hemiparesis and sensory loss.** Cranial nerve nuclei and fascicles lie beside uncrossed descending motor and ascending sensory tracts in the brainstem. Right oculomotor and facial weakness with left spastic hemiparesis in atrial fibrillation fits an embolic brainstem stroke.\n\n**A. Right parietal lobe lesion.** A right hemispheric lesion causes contralateral left-sided facial and limb deficits.\n**B. Brainstem vascular lesion.** Adjacent cranial nerve nuclei and long tracts in the brainstem produce crossed deficits (p. 3382). Right eye and facial palsy with left hemiparesis localizes directly to the brainstem.\n**C. Spinal cord lesion.** Spinal cord lesions spare cranial nerves and typically cause a sensory level. Absent back pain, sensory level, or sphincter dysfunction argues against cord disease.\n**D. Neuromuscular junction disorder.** Myasthenia causes fatigable ptosis and dysphagia without sensory loss or spasticity. Hyperreflexia, spasticity, and hemisensory loss localize centrally rather than to the neuromuscular junction.\n\nTrap: Left-sided weakness and sensory loss point to the right hemisphere, but a right third-nerve palsy with left hemiparesis is a crossed deficit that only a brainstem lesion produces.",
     "ref": "Harrison · ch. 433 · p. 3382 · Table 433-1",
     "images": [],
     "topic": 20,
@@ -228210,6 +228234,9 @@
             0
           ]
         ]
+      },
+      {
+        "text": "\nTrap: Left-sided weakness and sensory loss point to the right hemisphere, but a right third-nerve palsy with left hemiparesis is a crossed deficit that only a brainstem lesion produces."
       }
     ]
   },
@@ -228497,7 +228524,7 @@
       1
     ],
     "t": "2026-Jun-Subspec",
-    "explanation": "**Amyloid PET, approved CSF ratios, or accurate plasma p-tau217 define Core 1 Alzheimer pathology.** Core 1 markers diagnose Alzheimer disease using tests with at least 90% accuracy, including p-tau217, p-tau181, and p-tau231. Core 2 markers like tau PET stage later progression, while N markers reflect nonspecific neurodegeneration.\n\n**A. Abnormal tau PET.** Tau PET is a Core 2 biomarker that changes closer to symptom onset.\n**B. Elevated plasma p-tau217.** Plasma p-tau217 is an early Core 1 biomarker changing alongside amyloid PET.\n**C. Cortical atrophy on MRI.** Anatomic MRI is a nonspecific N marker of general neurodegeneration. Cortical atrophy reflects neuronal injury seen across many brain disorders.\n**D. Elevated neurofilament light.** Neurofilament light chain is a nonspecific N biomarker of axonal injury. Blood or CSF neurofilament rises across diverse neurodegenerative and vascular conditions.",
+    "explanation": "**Amyloid PET, approved CSF ratios, or accurate plasma p-tau217 define Core 1 Alzheimer pathology.** Core 1 markers diagnose Alzheimer disease using tests with at least 90% accuracy, including p-tau217, p-tau181, and p-tau231. Core 2 markers like tau PET stage later progression, while N markers reflect nonspecific neurodegeneration.\n\n**A. Abnormal tau PET.** Tau PET is a Core 2 biomarker that changes closer to symptom onset.\n**B. Elevated plasma p-tau217.** Plasma p-tau217 is an early Core 1 biomarker changing alongside amyloid PET.\n**C. Cortical atrophy on MRI.** Anatomic MRI is a nonspecific N marker of general neurodegeneration. Cortical atrophy reflects neuronal injury seen across many brain disorders.\n**D. Elevated neurofilament light.** Neurofilament light chain is a nonspecific N biomarker of axonal injury. Blood or CSF neurofilament rises across diverse neurodegenerative and vascular conditions.\n\nTrap: Tau PET is an Alzheimer-specific biomarker, which makes it tempting, but it is a Core 2 marker of later progression; plasma p-tau217 is an early Core 1 marker.",
     "ref": "Revised criteria for diagnosis and staging of Alzheimer’s disease (supplied article 4; Table 6 for Q73)",
     "images": [],
     "topic": 6,
@@ -228562,6 +228589,9 @@
             0
           ]
         ]
+      },
+      {
+        "text": "\nTrap: Tau PET is an Alzheimer-specific biomarker, which makes it tempting, but it is a Core 2 marker of later progression; plasma p-tau217 is an early Core 1 marker."
       }
     ]
   },
@@ -228668,7 +228698,7 @@
       0
     ],
     "t": "2026-Jun-Subspec",
-    "explanation": "**Older adults with diabetes need periodic cognitive screening starting at age 65.** Repeat normal baseline screening every 2–3 years, or annually per ADA guidelines, because cognitive decline raises severe hypoglycemia risk. Independent patients already at HbA1c 7.4% without hypoglycemia need screening rather than medication changes.\n\n**A. Cognitive screening every 2–3 years.** Normal baseline cognitive screening is repeated every 2–3 years, or annually per ADA (p. 1568,1571).\n**B. Add mealtime short-acting insulin.** An HbA1c of 7.4% already meets the 7.0%–7.5% target for good health.\n**C. Switch Toujeo to Lantus.** Toujeo and Lantus both contain long-acting insulin glargine, differing only in concentration.\n**D. Target A1C of 8%.** An 8% HbA1c target suits intermediate health or cognitive impairment.",
+    "explanation": "**Older adults with diabetes need periodic cognitive screening starting at age 65.** Repeat normal baseline screening every 2–3 years, or annually per ADA guidelines, because cognitive decline raises severe hypoglycemia risk. Independent patients already at HbA1c 7.4% without hypoglycemia need screening rather than medication changes.\n\n**A. Cognitive screening every 2–3 years.** Normal baseline cognitive screening is repeated every 2–3 years, or annually per ADA (p. 1568,1571).\n**B. Add mealtime short-acting insulin.** An HbA1c of 7.4% already meets the 7.0%–7.5% target for good health.\n**C. Switch Toujeo to Lantus.** Toujeo and Lantus both contain long-acting insulin glargine, differing only in concentration.\n**D. Target A1C of 8%.** An 8% HbA1c target suits intermediate health or cognitive impairment.\n\nTrap: Relaxing the HbA1c target to 8% feels geriatric, but that suits intermediate health or cognitive impairment; an independent 71-year-old at 7.4% without hypoglycemia needs periodic cognitive screening.",
     "ref": "Hazzard 8e · p. 1568,1571",
     "images": [],
     "topic": 22,
@@ -228734,6 +228764,9 @@
             0
           ]
         ]
+      },
+      {
+        "text": "\nTrap: Relaxing the HbA1c target to 8% feels geriatric, but that suits intermediate health or cognitive impairment; an independent 71-year-old at 7.4% without hypoglycemia needs periodic cognitive screening."
       }
     ]
   },
@@ -228753,7 +228786,7 @@
       1
     ],
     "t": "2026-Jun-Subspec",
-    "explanation": "**Tissue injury or ischemia causes nociceptive pain, whereas somatosensory system lesions cause neuropathic pain.** Nociceptive pain includes osteoarthritis, cellulitis, burns, and myocardial ischemia. Neuropathic pain includes diabetic neuropathy, postherpetic neuralgia, and postamputation phantom limb pain.\n\n**A. Neuropathic, osteoarthritis.** Osteoarthritis produces nociceptive pain from synovial inflammation, capsular stretching, and bone marrow lesions.\n**B. Nociceptive, angina.** Myocardial ischemia stimulates cardiac visceral pain receptors, making angina classic nociceptive pain (p. 1056).\n**C. Neuropathic, cellulitis.** Cellulitis activates cutaneous nociceptors via inflammatory mediators such as histamine and bradykinin. Acute skin infections generate somatic nociceptive pain rather than neuropathic nerve pain.\n**D. Nociceptive, phantom limb pain.** Phantom limb pain is neuropathic pain caused by deafferentation and maladaptive cortical plasticity.",
+    "explanation": "**Tissue injury or ischemia causes nociceptive pain, whereas somatosensory system lesions cause neuropathic pain.** Nociceptive pain includes osteoarthritis, cellulitis, burns, and myocardial ischemia. Neuropathic pain includes diabetic neuropathy, postherpetic neuralgia, and postamputation phantom limb pain.\n\n**A. Neuropathic, osteoarthritis.** Osteoarthritis produces nociceptive pain from synovial inflammation, capsular stretching, and bone marrow lesions.\n**B. Nociceptive, angina.** Myocardial ischemia stimulates cardiac visceral pain receptors, making angina classic nociceptive pain (p. 1056).\n**C. Neuropathic, cellulitis.** Cellulitis activates cutaneous nociceptors via inflammatory mediators such as histamine and bradykinin. Acute skin infections generate somatic nociceptive pain rather than neuropathic nerve pain.\n**D. Nociceptive, phantom limb pain.** Phantom limb pain is neuropathic pain caused by deafferentation and maladaptive cortical plasticity.\n\nTrap: Burning skin pain from cellulitis can sound neuropathic, but it activates cutaneous nociceptors through inflammatory mediators; phantom limb pain is the neuropathic one.",
     "ref": "Hazzard 8e · p. 1056",
     "images": [],
     "topic": 14,
@@ -228819,6 +228852,9 @@
             0
           ]
         ]
+      },
+      {
+        "text": "\nTrap: Burning skin pain from cellulitis can sound neuropathic, but it activates cutaneous nociceptors through inflammatory mediators; phantom limb pain is the neuropathic one."
       }
     ]
   },
@@ -229015,7 +229051,7 @@
       1
     ],
     "t": "2026-Jun-Subspec",
-    "explanation": "**Missed denosumab doses trigger rapid rebound bone loss and multiple vertebral fractures.** Denosumab inhibits RANKL via 60 mg subcutaneous injections every 6 months without incorporating into bone matrix. Missing two doses spans one year, returning bone protection to baseline and accelerating bone turnover.\n\n**A. Zoledronic acid.** Intravenous zoledronic acid binds bone matrix and maintains antifracture protection after stopping.\n**B. Denosumab.** Missing denosumab doses unmasks osteoclast precursors and rapidly causes multiple vertebral fractures (p. 774-776). Transitioning to a bisphosphonate is required when discontinuing denosumab to prevent rebound loss.\n**C. Teriparatide.** Daily teriparatide dosing means two missed injections span two days, not one year.\n**D. Romosozumab.** Romosozumab is dosed at 210 mg monthly for a total 12-month course. Missing two doses spans two months rather than the 1-year denosumab rebound pattern.",
+    "explanation": "**Missed denosumab doses trigger rapid rebound bone loss and multiple vertebral fractures.** Denosumab inhibits RANKL via 60 mg subcutaneous injections every 6 months without incorporating into bone matrix. Missing two doses spans one year, returning bone protection to baseline and accelerating bone turnover.\n\n**A. Zoledronic acid.** Intravenous zoledronic acid binds bone matrix and maintains antifracture protection after stopping.\n**B. Denosumab.** Missing denosumab doses unmasks osteoclast precursors and rapidly causes multiple vertebral fractures (p. 774-776). Transitioning to a bisphosphonate is required when discontinuing denosumab to prevent rebound loss.\n**C. Teriparatide.** Daily teriparatide dosing means two missed injections span two days, not one year.\n**D. Romosozumab.** Romosozumab is dosed at 210 mg monthly for a total 12-month course. Missing two doses spans two months rather than the 1-year denosumab rebound pattern.\n\nTrap: Zoledronic acid is also an occasional injection, but it binds bone matrix and keeps protecting after stopping; missed denosumab doses unleash rapid rebound bone loss and multiple vertebral fractures.",
     "ref": "Hazzard 8e · p. 774-776 · Table 51-5",
     "images": [],
     "topic": 15,
@@ -229081,6 +229117,9 @@
             0
           ]
         ]
+      },
+      {
+        "text": "\nTrap: Zoledronic acid is also an occasional injection, but it binds bone matrix and keeps protecting after stopping; missed denosumab doses unleash rapid rebound bone loss and multiple vertebral fractures."
       }
     ]
   },
@@ -229100,7 +229139,7 @@
       0
     ],
     "t": "2026-Jun-Subspec",
-    "explanation": "**In older adults with atrial fibrillation, apixaban is preferred over rivaroxaban and dabigatran.** The 2023 Beers Criteria advise avoiding rivaroxaban and using dabigatran cautiously due to higher major and gastrointestinal bleeding risks. Renal function, indication, and weight guide dosing.\n\n**A. Apixaban over rivaroxaban.** Apixaban causes less major and gastrointestinal bleeding than rivaroxaban during chronic therapy (Harrison 22e, pp. 1202–1203, 1520, 1522). Beers Criteria also removed the apixaban renal restriction given safe use in advanced kidney disease.\n**B. Rivaroxaban for age and dosing.** Older age argues against rivaroxaban because of elevated major and gastrointestinal bleeding risk.\n**C. Rivaroxaban if GFR under 30.** Rivaroxaban lacks robust data below CrCl 30 mL/min and is avoided below 15.\n**D. Dabigatran for its antidote.** Specific reversal agents exist for both dabigatran and factor Xa inhibitors like apixaban.\n\nReference · Hazzard 8e, pp. 1202–1203, 1520, 1522, Tables 77-8 and 96-7. 2023 AGS Beers Criteria, J Am Geriatr Soc 2023, pp. 2058, 2063–2064, 2068. Harrison 22e, pp. 952–953.",
+    "explanation": "**In older adults with atrial fibrillation, apixaban is preferred over rivaroxaban and dabigatran.** The 2023 Beers Criteria advise avoiding rivaroxaban and using dabigatran cautiously due to higher major and gastrointestinal bleeding risks. Renal function, indication, and weight guide dosing.\n\n**A. Apixaban over rivaroxaban.** Apixaban causes less major and gastrointestinal bleeding than rivaroxaban during chronic therapy (Harrison 22e, pp. 1202–1203, 1520, 1522). Beers Criteria also removed the apixaban renal restriction given safe use in advanced kidney disease.\n**B. Rivaroxaban for age and dosing.** Older age argues against rivaroxaban because of elevated major and gastrointestinal bleeding risk.\n**C. Rivaroxaban if GFR under 30.** Rivaroxaban lacks robust data below CrCl 30 mL/min and is avoided below 15.\n**D. Dabigatran for its antidote.** Specific reversal agents exist for both dabigatran and factor Xa inhibitors like apixaban.\n\nTrap: An available antidote makes dabigatran sound safer, but reversal agents exist for factor Xa inhibitors too; Beers prefers apixaban for its lower major and gastrointestinal bleeding.\n\nReference · Hazzard 8e, pp. 1202–1203, 1520, 1522, Tables 77-8 and 96-7. 2023 AGS Beers Criteria, J Am Geriatr Soc 2023, pp. 2058, 2063–2064, 2068. Harrison 22e, pp. 952–953.",
     "ref": "Beers Criteria",
     "images": [],
     "topic": 41,
@@ -229165,6 +229204,9 @@
             0
           ]
         ]
+      },
+      {
+        "text": "\nTrap: An available antidote makes dabigatran sound safer, but reversal agents exist for factor Xa inhibitors too; Beers prefers apixaban for its lower major and gastrointestinal bleeding."
       },
       {
         "text": "\nReference · Hazzard 8e, pp. 1202–1203, 1520, 1522, Tables 77-8 and 96-7. 2023 AGS Beers Criteria, J Am Geriatr Soc 2023, pp. 2058, 2063–2064, 2068. Harrison 22e, pp. 952–953."
@@ -242179,7 +242221,7 @@
       1
     ],
     "t": "2025-Jun-Subspec",
-    "explanation": "**In established physical frailty, energy production becomes limiting and resting metabolic rate declines.** Chronic undernutrition and sarcopenia create negative energy and nitrogen balance, lowering strength and total energy expenditure. Although resting metabolic rate may initially rise during compensation, its later decline marks worsening frailty.\n\n**A. Positive energy balance.** Frailty produces negative energy and nitrogen balance from chronic undernutrition and low expenditure.\n**B. Reduced resting metabolic rate.** Loss of lean muscle mass reduces resting metabolic rate in established frailty (p. 617-619).\n**C. Telomere lengthening.** Telomere shortening, rather than lengthening, accompanies biological aging in frailty.\n**D. Increased anabolic hormone activity.** Frailty involves simultaneous declines in anabolic hormones like testosterone, estrogens, and IGF-1.",
+    "explanation": "**In established physical frailty, energy production becomes limiting and resting metabolic rate declines.** Chronic undernutrition and sarcopenia create negative energy and nitrogen balance, lowering strength and total energy expenditure. Although resting metabolic rate may initially rise during compensation, its later decline marks worsening frailty.\n\n**A. Positive energy balance.** Frailty produces negative energy and nitrogen balance from chronic undernutrition and low expenditure.\n**B. Reduced resting metabolic rate.** Loss of lean muscle mass reduces resting metabolic rate in established frailty (p. 617-619).\n**C. Telomere lengthening.** Telomere shortening, rather than lengthening, accompanies biological aging in frailty.\n**D. Increased anabolic hormone activity.** Frailty involves simultaneous declines in anabolic hormones like testosterone, estrogens, and IGF-1.\n\nTrap: Resting metabolic rate may rise early while the body compensates, which makes a decline look wrong, but in established frailty lost lean mass lowers it.",
     "ref": "Hazzard 8e · p. 617-619",
     "images": [],
     "topic": 3,
@@ -242245,6 +242287,9 @@
             0
           ]
         ]
+      },
+      {
+        "text": "\nTrap: Resting metabolic rate may rise early while the body compensates, which makes a decline look wrong, but in established frailty lost lean mass lowers it."
       }
     ]
   },
@@ -242266,7 +242311,7 @@
       3
     ],
     "t": "2025-Jun-Subspec",
-    "explanation": "**Winter COPD exacerbations warrant influenza testing, whereas positive rhinovirus PCR cannot exclude bacterial infection.** Routine sputum cultures are reserved for failed outpatient therapy or Pseudomonas risk factors, which this patient lacks. Procalcitonin is not recommended to guide antibiotic decisions.\n\n**A. Sputum culture.** Routine sputum culture is unnecessary without failed outpatient therapy or Pseudomonas risk factors (p. 1259).\n**B. Influenza antigen swab.** Seasonal influenza testing guides prompt antiviral treatment in hospitalized COPD patients (p. 1259).\n**C. Rhinovirus PCR.** Stable COPD patients often carry rhinovirus, and bacteria can coinfect the airways.\n**D. Procalcitonin level.** Procalcitonin is not recommended to guide antibiotics because bacterial bronchitis can leave levels low (p. 1259).",
+    "explanation": "**Winter COPD exacerbations warrant influenza testing, whereas positive rhinovirus PCR cannot exclude bacterial infection.** Routine sputum cultures are reserved for failed outpatient therapy or Pseudomonas risk factors, which this patient lacks. Procalcitonin is not recommended to guide antibiotic decisions.\n\n**A. Sputum culture.** Routine sputum culture is unnecessary without failed outpatient therapy or Pseudomonas risk factors (p. 1259).\n**B. Influenza antigen swab.** Seasonal influenza testing guides prompt antiviral treatment in hospitalized COPD patients (p. 1259).\n**C. Rhinovirus PCR.** Stable COPD patients often carry rhinovirus, and bacteria can coinfect the airways.\n**D. Procalcitonin level.** Procalcitonin is not recommended to guide antibiotics because bacterial bronchitis can leave levels low (p. 1259).\n\nTrap: A positive rhinovirus PCR seems to explain the exacerbation and spare antibiotics, but stable COPD patients often carry rhinovirus and bacteria can coinfect, so it cannot exclude bacterial infection.",
     "ref": "Hazzard 8e · p. 1259",
     "images": [],
     "topic": 21,
@@ -242344,6 +242389,9 @@
             0
           ]
         ]
+      },
+      {
+        "text": "\nTrap: A positive rhinovirus PCR seems to explain the exacerbation and spare antibiotics, but stable COPD patients often carry rhinovirus and bacteria can coinfect, so it cannot exclude bacterial infection."
       }
     ]
   },
@@ -242631,7 +242679,7 @@
       3
     ],
     "t": "2025-Jun-Subspec",
-    "explanation": "**Stable chronic incontinence with asymptomatic pyuria in a nursing home resident requires observation only.** Treating asymptomatic bacteriuria does not improve chronic incontinence and adds unnecessary risks and costs. Urine cultures are reserved for new symptoms, acutely worsened leakage, pregnancy, or planned urologic procedures.\n\n**A. Culture and targeted antibiotics.** Sending a culture without symptoms leads to treating asymptomatic bacteriuria. Antibiotic treatment adds harm and cost without improving chronic incontinence.\n**B. Culture and empiric antibiotics.** Empiric antibiotics presume an active infection that this afebrile patient lacks.\n**C. Empiric antibiotics without culture.** Pyuria alone cannot distinguish asymptomatic bacteriuria from true urinary infection.\n**D. Observation only.** Stable chronic incontinence, normal vitals, and baseline well-being indicate asymptomatic pyuria (p. 705). Staff should observe and reassess only if new symptoms or worsened leakage appear.",
+    "explanation": "**Stable chronic incontinence with asymptomatic pyuria in a nursing home resident requires observation only.** Treating asymptomatic bacteriuria does not improve chronic incontinence and adds unnecessary risks and costs. Urine cultures are reserved for new symptoms, acutely worsened leakage, pregnancy, or planned urologic procedures.\n\n**A. Culture and targeted antibiotics.** Sending a culture without symptoms leads to treating asymptomatic bacteriuria. Antibiotic treatment adds harm and cost without improving chronic incontinence.\n**B. Culture and empiric antibiotics.** Empiric antibiotics presume an active infection that this afebrile patient lacks.\n**C. Empiric antibiotics without culture.** Pyuria alone cannot distinguish asymptomatic bacteriuria from true urinary infection.\n**D. Observation only.** Stable chronic incontinence, normal vitals, and baseline well-being indicate asymptomatic pyuria (p. 705). Staff should observe and reassess only if new symptoms or worsened leakage appear.\n\nTrap: A culture first sounds careful, but sending one without symptoms leads to treating asymptomatic bacteriuria, which adds harm without improving chronic incontinence.",
     "ref": "Hazzard 8e · p. 705",
     "images": [],
     "topic": 11,
@@ -242697,6 +242745,9 @@
             0
           ]
         ]
+      },
+      {
+        "text": "\nTrap: A culture first sounds careful, but sending one without symptoms leads to treating asymptomatic bacteriuria, which adds harm without improving chronic incontinence."
       }
     ]
   },
@@ -242979,7 +243030,7 @@
       2
     ],
     "t": "2025-Jun-Subspec",
-    "explanation": "**With months of life expectancy, diabetes regimens are simplified and dietary restrictions relaxed.** No HbA1c target is justified, and keeping glucose between 108 and 270 mg/dL prevents extreme symptoms. Stopping glucose monitoring applies only in the final days for diet- or metformin-treated diabetes.\n\n**A. SGLT-2 for HbA1c 7–7.5%.** No HbA1c target is appropriate near the end of life. Tight control with months to live adds unnecessary burden and risk.\n**B. Stop all drugs and tests.** Stopping monitoring applies only in the final days for diet- or metformin-treated patients.\n**C. Relax dietary restrictions.** Relaxing dietary restrictions and simplifying regimens are primary goals when prognosis is months (p. 1586).\n**D. Fasting glucose 100–130.** End-of-life glucose targets broaden to 108–270 mg/dL rather than normalizing fasting levels.",
+    "explanation": "**With months of life expectancy, diabetes regimens are simplified and dietary restrictions relaxed.** No HbA1c target is justified, and keeping glucose between 108 and 270 mg/dL prevents extreme symptoms. Stopping glucose monitoring applies only in the final days for diet- or metformin-treated diabetes.\n\n**A. SGLT-2 for HbA1c 7–7.5%.** No HbA1c target is appropriate near the end of life. Tight control with months to live adds unnecessary burden and risk.\n**B. Stop all drugs and tests.** Stopping monitoring applies only in the final days for diet- or metformin-treated patients.\n**C. Relax dietary restrictions.** Relaxing dietary restrictions and simplifying regimens are primary goals when prognosis is months (p. 1586).\n**D. Fasting glucose 100–130.** End-of-life glucose targets broaden to 108–270 mg/dL rather than normalizing fasting levels.\n\nTrap: Stopping all diabetes drugs and tests sounds like comfort care, but that applies only in the final days for diet- or metformin-treated patients; with months to live, regimens are simplified and diet relaxed.",
     "ref": "Hazzard 8e · p. 1586 · Table 99-16",
     "images": [],
     "topic": 28,
@@ -243045,6 +243096,9 @@
             0
           ]
         ]
+      },
+      {
+        "text": "\nTrap: Stopping all diabetes drugs and tests sounds like comfort care, but that applies only in the final days for diet- or metformin-treated patients; with months to live, regimens are simplified and diet relaxed."
       }
     ]
   },
@@ -243158,7 +243212,7 @@
       2
     ],
     "t": "2025-Jun-Subspec",
-    "explanation": "**Intermittent catheterization lowers symptomatic urinary infection in neurogenic bladder after paraplegia.** Catheterizing two to four or more times daily keeps bladder volumes below 300–400 mL. Prophylactic antibiotics, monthly surveillance cultures, and routine catheter exchanges are not recommended.\n\n**A. Prophylactic antibiotics.** Continuous systemic antimicrobial prophylaxis is not recommended for preventing catheter-associated urinary infection.\n**B. Monthly routine urine cultures.** Routine monthly screening of catheterized patients for asymptomatic bacteriuria is discouraged.\n**C. Intermittent catheterization.** Clean intermittent catheterization several times daily keeps residuals below 300–400 mL without indwelling tubes (p. 232,715-716).\n**D. Monthly catheter changes.** Routine catheter replacement at fixed monthly intervals does not prevent infection. Replace the catheter and drainage system only when closed sterility is breached.",
+    "explanation": "**Intermittent catheterization lowers symptomatic urinary infection in neurogenic bladder after paraplegia.** Catheterizing two to four or more times daily keeps bladder volumes below 300–400 mL. Prophylactic antibiotics, monthly surveillance cultures, and routine catheter exchanges are not recommended.\n\n**A. Prophylactic antibiotics.** Continuous systemic antimicrobial prophylaxis is not recommended for preventing catheter-associated urinary infection.\n**B. Monthly routine urine cultures.** Routine monthly screening of catheterized patients for asymptomatic bacteriuria is discouraged.\n**C. Intermittent catheterization.** Clean intermittent catheterization several times daily keeps residuals below 300–400 mL without indwelling tubes (p. 232,715-716).\n**D. Monthly catheter changes.** Routine catheter replacement at fixed monthly intervals does not prevent infection. Replace the catheter and drainage system only when closed sterility is breached.\n\nTrap: Regular catheter changes sound hygienic, but fixed monthly replacement does not prevent infection; intermittent catheterization avoids an indwelling tube altogether.",
     "ref": "Hazzard 8e · p. 232,715-716 · Table 16-6",
     "images": [],
     "topic": 11,
@@ -243224,6 +243278,9 @@
             0
           ]
         ]
+      },
+      {
+        "text": "\nTrap: Regular catheter changes sound hygienic, but fixed monthly replacement does not prevent infection; intermittent catheterization avoids an indwelling tube altogether."
       }
     ]
   },
@@ -243243,7 +243300,7 @@
       3
     ],
     "t": "2025-Jun-Subspec",
-    "explanation": "**A postvoid residual below 100 mL without straining reflects adequate bladder emptying.** Residuals of 100–200 mL need clinical correlation, and volumes above 200 mL are abnormal. Normal bladder capacity is 300–600 mL, with first urge at 150–350 mL.\n\n**A. Average capacity 600–800 mL.** Normal adult bladder capacity ranges from 300 to 600 mL. Volumes of 600–800 mL sit at or above the normal upper physiological limit.\n**B. Urge begins at 400 mL.** First urge to void typically occurs between 150 and 350 mL of filling.\n**C. Voiding lasts 2–4 minutes.** Normal urine flow lasts under 2 minutes once detrusor pressure exceeds urethral resistance.\n**D. Normal residual under 100 mL.** A postvoid residual under 100 mL measured promptly after voiding shows adequate emptying (p. 701,707).",
+    "explanation": "**A postvoid residual below 100 mL without straining reflects adequate bladder emptying.** Residuals of 100–200 mL need clinical correlation, and volumes above 200 mL are abnormal. Normal bladder capacity is 300–600 mL, with first urge at 150–350 mL.\n\n**A. Average capacity 600–800 mL.** Normal adult bladder capacity ranges from 300 to 600 mL. Volumes of 600–800 mL sit at or above the normal upper physiological limit.\n**B. Urge begins at 400 mL.** First urge to void typically occurs between 150 and 350 mL of filling.\n**C. Voiding lasts 2–4 minutes.** Normal urine flow lasts under 2 minutes once detrusor pressure exceeds urethral resistance.\n**D. Normal residual under 100 mL.** A postvoid residual under 100 mL measured promptly after voiding shows adequate emptying (p. 701,707).\n\nTrap: A first urge at 400 mL sounds plausible, but it normally comes at 150–350 mL, and capacity is 300–600 mL; a residual under 100 mL is normal.",
     "ref": "Hazzard 8e · p. 701,707",
     "images": [],
     "topic": 11,
@@ -243309,6 +243366,9 @@
             0
           ]
         ]
+      },
+      {
+        "text": "\nTrap: A first urge at 400 mL sounds plausible, but it normally comes at 150–350 mL, and capacity is 300–600 mL; a residual under 100 mL is normal."
       }
     ]
   },
@@ -243328,7 +243388,7 @@
       1
     ],
     "t": "2025-Jun-Subspec",
-    "explanation": "**Active prostate or breast cancer is an absolute contraindication to testosterone therapy.** Testosterone and its metabolite estradiol can stimulate hormone-sensitive tumor growth. Anemia, depression, and osteoporosis may improve with treatment, whereas elevated PSA or hematocrit ≥50% precludes therapy.\n\n**A. Anemia.** Anemia is not a contraindication because testosterone raises hemoglobin levels.\n**B. Metastatic prostate cancer.** Metastatic prostate cancer is active disease and an absolute contraindication (p. 1533-1534).\n**C. Depression.** Depression is not a contraindication and may modestly improve with testosterone.\n**D. Osteoporosis.** Osteoporosis is not a contraindication because testosterone increases bone mineral density.",
+    "explanation": "**Active prostate or breast cancer is an absolute contraindication to testosterone therapy.** Testosterone and its metabolite estradiol can stimulate hormone-sensitive tumor growth. Anemia, depression, and osteoporosis may improve with treatment, whereas elevated PSA or hematocrit ≥50% precludes therapy.\n\n**A. Anemia.** Anemia is not a contraindication because testosterone raises hemoglobin levels.\n**B. Metastatic prostate cancer.** Metastatic prostate cancer is active disease and an absolute contraindication (p. 1533-1534).\n**C. Depression.** Depression is not a contraindication and may modestly improve with testosterone.\n**D. Osteoporosis.** Osteoporosis is not a contraindication because testosterone increases bone mineral density.\n\nTrap: Osteoporosis and anemia sound like reasons for caution, but testosterone raises bone density and hemoglobin; active prostate cancer is the absolute contraindication.",
     "ref": "Hazzard 8e · p. 1533-1534",
     "images": [],
     "topic": 43,
@@ -243394,6 +243454,9 @@
             0
           ]
         ]
+      },
+      {
+        "text": "\nTrap: Osteoporosis and anemia sound like reasons for caution, but testosterone raises bone density and hemoglobin; active prostate cancer is the absolute contraindication."
       }
     ]
   },
@@ -243767,7 +243830,7 @@
       0
     ],
     "t": "2025-Jun-Subspec",
-    "explanation": "**Hyperthyroidism or excessive thyroid hormone replacement accelerates bone remodeling and causes secondary osteoporosis.** Other secondary causes include hyperparathyroidism, hypogonadism, Cushing syndrome, multiple myeloma, malabsorption, and chronic glucocorticoids. Primary risk factors or brief steroid courses do not represent secondary disease-driven osteoporosis.\n\n**A. Hyperthyroidism.** Excess thyroid hormone accelerates bone turnover and causes treatable secondary osteoporosis (p. 768-769). Serum TSH screening identifies overt or iatrogenic thyrotoxicosis during osteoporosis evaluation.\n**B. Female sex.** Female sex is a nonmodifiable risk factor for primary postmenopausal osteoporosis.\n**C. Five-day prednisone course.** Glucocorticoid-induced osteoporosis requires chronic exposure, typically >=7.5 mg daily for over 3 months. Five days of oral prednisone is far too brief to cause bone loss.\n**D. Non-insulin-dependent diabetes.** Type 2 diabetes increases fracture risk through brittle bone quality and falls. Patients with type 2 diabetes typically have normal or elevated bone mineral density.",
+    "explanation": "**Hyperthyroidism or excessive thyroid hormone replacement accelerates bone remodeling and causes secondary osteoporosis.** Other secondary causes include hyperparathyroidism, hypogonadism, Cushing syndrome, multiple myeloma, malabsorption, and chronic glucocorticoids. Primary risk factors or brief steroid courses do not represent secondary disease-driven osteoporosis.\n\n**A. Hyperthyroidism.** Excess thyroid hormone accelerates bone turnover and causes treatable secondary osteoporosis (p. 768-769). Serum TSH screening identifies overt or iatrogenic thyrotoxicosis during osteoporosis evaluation.\n**B. Female sex.** Female sex is a nonmodifiable risk factor for primary postmenopausal osteoporosis.\n**C. Five-day prednisone course.** Glucocorticoid-induced osteoporosis requires chronic exposure, typically >=7.5 mg daily for over 3 months. Five days of oral prednisone is far too brief to cause bone loss.\n**D. Non-insulin-dependent diabetes.** Type 2 diabetes increases fracture risk through brittle bone quality and falls. Patients with type 2 diabetes typically have normal or elevated bone mineral density.\n\nTrap: Prednisone is the classic secondary cause, which makes the steroid course tempting, but glucocorticoid-induced osteoporosis needs chronic exposure, typically 7.5 mg or more daily for over 3 months.",
     "ref": "Hazzard 8e · p. 768-769 · Table 51-3",
     "images": [],
     "topic": 15,
@@ -243833,6 +243896,9 @@
             0
           ]
         ]
+      },
+      {
+        "text": "\nTrap: Prednisone is the classic secondary cause, which makes the steroid course tempting, but glucocorticoid-induced osteoporosis needs chronic exposure, typically 7.5 mg or more daily for over 3 months."
       }
     ]
   },
@@ -243852,7 +243918,7 @@
       2
     ],
     "t": "2025-Jun-Subspec",
-    "explanation": "**REM sleep behavior disorder in dementia points toward an α-synucleinopathy rather than Alzheimer disease.** Acting out vivid dreams during REM sleep occurs in ~85% of dementia with Lewy bodies and may precede cognitive decline. Annual 3-point MMSE loss, lost instrumental skills, and word-finding trouble all occur in Alzheimer disease.\n\n**A. Three-point annual MMSE drop.** Losing three MMSE points per year is typical of Alzheimer disease. Dementia with Lewy bodies often progresses faster at four to five points annually.\n**B. Unable to text recently.** Losing a mastered instrumental activity reflects functional dementia decline of any etiology.\n**C. REM sleep disturbance.** Dream enactment during REM sleep is a core feature of α-synuclein dementias (p. 981,984).\n**D. Word-finding difficulty.** Impaired single-word retrieval characterizes logopenic primary progressive aphasia, usually driven by Alzheimer pathology.\n\nReference · Hazzard 8e, pp. 983–984, 987, 993, Table 63-5. McKeith 2017, DLB Consortium fourth consensus report.",
+    "explanation": "**REM sleep behavior disorder in dementia points toward an α-synucleinopathy rather than Alzheimer disease.** Acting out vivid dreams during REM sleep occurs in ~85% of dementia with Lewy bodies and may precede cognitive decline. Annual 3-point MMSE loss, lost instrumental skills, and word-finding trouble all occur in Alzheimer disease.\n\n**A. Three-point annual MMSE drop.** Losing three MMSE points per year is typical of Alzheimer disease. Dementia with Lewy bodies often progresses faster at four to five points annually.\n**B. Unable to text recently.** Losing a mastered instrumental activity reflects functional dementia decline of any etiology.\n**C. REM sleep disturbance.** Dream enactment during REM sleep is a core feature of α-synuclein dementias (p. 981,984).\n**D. Word-finding difficulty.** Impaired single-word retrieval characterizes logopenic primary progressive aphasia, usually driven by Alzheimer pathology.\n\nTrap: Word-finding difficulty sounds atypical for Alzheimer disease, but single-word retrieval failure marks logopenic aphasia, usually Alzheimer pathology; REM sleep behavior disorder points elsewhere.\n\nReference · Hazzard 8e, pp. 983–984, 987, 993, Table 63-5. McKeith 2017, DLB Consortium fourth consensus report.",
     "ref": "Hazzard 8e · p. 981,984",
     "images": [],
     "topic": 6,
@@ -243918,6 +243984,9 @@
             0
           ]
         ]
+      },
+      {
+        "text": "\nTrap: Word-finding difficulty sounds atypical for Alzheimer disease, but single-word retrieval failure marks logopenic aphasia, usually Alzheimer pathology; REM sleep behavior disorder points elsewhere."
       },
       {
         "text": "\nReference · Hazzard 8e, pp. 983–984, 987, 993, Table 63-5. McKeith 2017, DLB Consortium fourth consensus report."
@@ -244034,7 +244103,7 @@
       0
     ],
     "t": "2025-Jun-Subspec",
-    "explanation": "**Peripheral arterial disease is not a reversible cause of urinary incontinence.** Instead, venous insufficiency with edema and heart failure mobilize fluid nocturnally, causing polyuria. Other reversible causes include infection, atrophic vaginitis, stool impaction, drugs, delirium, immobility, and hypercalcemia.\n\n**A. Peripheral arterial disease.** Peripheral arterial disease is not a reversible cause of urinary incontinence (p. 702). Venous insufficiency with dependent edema is the vascular cause of nocturnal polyuria.\n**B. Atrophic vaginitis.** Atrophic vaginitis and urethritis cause urgency, frequency, and incontinence in postmenopausal women.\n**C. Hypercalcemia.** Hypercalcemia is a metabolic cause of polyuria that precipitates acute urinary incontinence.\n**D. Heart failure with peripheral edema.** Volume overload from heart failure causes nocturnal polyuria and incontinence when recumbent.",
+    "explanation": "**Peripheral arterial disease is not a reversible cause of urinary incontinence.** Instead, venous insufficiency with edema and heart failure mobilize fluid nocturnally, causing polyuria. Other reversible causes include infection, atrophic vaginitis, stool impaction, drugs, delirium, immobility, and hypercalcemia.\n\n**A. Peripheral arterial disease.** Peripheral arterial disease is not a reversible cause of urinary incontinence (p. 702). Venous insufficiency with dependent edema is the vascular cause of nocturnal polyuria.\n**B. Atrophic vaginitis.** Atrophic vaginitis and urethritis cause urgency, frequency, and incontinence in postmenopausal women.\n**C. Hypercalcemia.** Hypercalcemia is a metabolic cause of polyuria that precipitates acute urinary incontinence.\n**D. Heart failure with peripheral edema.** Volume overload from heart failure causes nocturnal polyuria and incontinence when recumbent.\n\nTrap: Heart failure seems unrelated to the bladder, but fluid mobilized at night causes nocturnal polyuria and incontinence; peripheral arterial disease is the one that is not a reversible cause.",
     "ref": "Hazzard 8e · p. 702 · Table 47-3",
     "images": [],
     "topic": 11,
@@ -244100,6 +244169,9 @@
             0
           ]
         ]
+      },
+      {
+        "text": "\nTrap: Heart failure seems unrelated to the bladder, but fluid mobilized at night causes nocturnal polyuria and incontinence; peripheral arterial disease is the one that is not a reversible cause."
       }
     ]
   },
@@ -244119,7 +244191,7 @@
       3
     ],
     "t": "2025-Jun-Subspec",
-    "explanation": "**SSRIs such as escitalopram do not increase deep vein thrombosis risk and instead impair platelets.** Venous thromboembolism arises from Virchow's triad of endothelial injury, venous stasis, and hypercoagulability. Established risk factors include malignancy, estrogenic therapies like tamoxifen, and hypercoagulable conditions such as nephrotic syndrome.\n\n**A. Tamoxifen therapy.** Tamoxifen exerts estrogenic vascular effects that increase venous thromboembolism and stroke risk.\n**B. Nephrotic syndrome.** Nephrotic syndrome induces a hypercoagulable state via urinary loss of anticoagulant proteins.\n**C. Pancreatic cancer.** Malignancy increases venous thromboembolism risk roughly four- to sevenfold through tumor-driven hypercoagulability.\n**D. Escitalopram therapy.** SSRIs inhibit platelet serotonin uptake and aggregation, raising bleeding rather than clotting risk (p. 1516).",
+    "explanation": "**SSRIs such as escitalopram do not increase deep vein thrombosis risk and instead impair platelets.** Venous thromboembolism arises from Virchow's triad of endothelial injury, venous stasis, and hypercoagulability. Established risk factors include malignancy, estrogenic therapies like tamoxifen, and hypercoagulable conditions such as nephrotic syndrome.\n\n**A. Tamoxifen therapy.** Tamoxifen exerts estrogenic vascular effects that increase venous thromboembolism and stroke risk.\n**B. Nephrotic syndrome.** Nephrotic syndrome induces a hypercoagulable state via urinary loss of anticoagulant proteins.\n**C. Pancreatic cancer.** Malignancy increases venous thromboembolism risk roughly four- to sevenfold through tumor-driven hypercoagulability.\n**D. Escitalopram therapy.** SSRIs inhibit platelet serotonin uptake and aggregation, raising bleeding rather than clotting risk (p. 1516).\n\nTrap: Tamoxifen is an anticancer drug, which makes it look harmless here, but its estrogenic effects raise venous thromboembolism risk; SSRIs impair platelets and tilt toward bleeding instead.",
     "ref": "Hazzard 8e · p. 1516",
     "images": [],
     "topic": 17,
@@ -244193,6 +244265,9 @@
             0
           ]
         ]
+      },
+      {
+        "text": "\nTrap: Tamoxifen is an anticancer drug, which makes it look harmless here, but its estrogenic effects raise venous thromboembolism risk; SSRIs impair platelets and tilt toward bleeding instead."
       }
     ]
   },
@@ -244212,7 +244287,7 @@
       3
     ],
     "t": "2025-Jun-Subspec",
-    "explanation": "**Pregabalin is an antiseizure drug that treats neuropathic pain without raising seizure risk.** Many other medications lower the seizure threshold in epilepsy, including quinolones, beta-lactams, tramadol, and bupropion. Start pregabalin low in older adults, adjust for creatinine clearance below 60 mL/min, and monitor for sedation.\n\n**A. Tramadol (serotonergic opioid).** Tramadol combines opioid and serotonin-reuptake activity and can provoke seizures at standard doses.\n**B. Ciprofloxacin (fluoroquinolone antibiotic).** Ciprofloxacin and other fluoroquinolones precipitate seizures, especially in older adults or renal impairment.\n**C. Bupropion (antidepressant).** Bupropion causes dose-related seizures and is contraindicated in seizure disorders.\n**D. Pregabalin (antiseizure medication).** Pregabalin inhibits voltage-gated calcium channels to suppress seizures and relieve neuropathic pain (p. 3311).",
+    "explanation": "**Pregabalin is an antiseizure drug that treats neuropathic pain without raising seizure risk.** Many other medications lower the seizure threshold in epilepsy, including quinolones, beta-lactams, tramadol, and bupropion. Start pregabalin low in older adults, adjust for creatinine clearance below 60 mL/min, and monitor for sedation.\n\n**A. Tramadol (serotonergic opioid).** Tramadol combines opioid and serotonin-reuptake activity and can provoke seizures at standard doses.\n**B. Ciprofloxacin (fluoroquinolone antibiotic).** Ciprofloxacin and other fluoroquinolones precipitate seizures, especially in older adults or renal impairment.\n**C. Bupropion (antidepressant).** Bupropion causes dose-related seizures and is contraindicated in seizure disorders.\n**D. Pregabalin (antiseizure medication).** Pregabalin inhibits voltage-gated calcium channels to suppress seizures and relieve neuropathic pain (p. 3311).\n\nTrap: Tramadol looks like an ordinary opioid, but its serotonin-reuptake activity can provoke seizures at standard doses; pregabalin is itself an antiseizure drug.",
     "ref": "Harrison · ch. 425 · p. 3311 · Table 425-5",
     "images": [],
     "topic": 8,
@@ -244277,6 +244352,9 @@
             0
           ]
         ]
+      },
+      {
+        "text": "\nTrap: Tramadol looks like an ordinary opioid, but its serotonin-reuptake activity can provoke seizures at standard doses; pregabalin is itself an antiseizure drug."
       }
     ]
   },
@@ -267467,7 +267545,7 @@
       "data/mcq/images/geri_2026_basic_q102.webp"
     ],
     "edition": 8,
-    "explanation": "**Donepezil increases vagal tone, provoking symptomatic bradycardia, high-grade atrioventricular block, and syncope.** The ECG shows intermittent 2:1 and 3:1 second-degree AV block near 35 beats/min. Offending negative dromotropes require discontinuation alongside urgent bradyarrhythmia evaluation.\n\n**A. Betmiga (mirabegron).** Mirabegron is a beta-3 adrenergic agonist that relaxes the bladder detrusor.\n**B. Asenta (donepezil).** Donepezil boosts cholinergic vagal tone at the sinoatrial and atrioventricular nodes (pp. 945-946).\n**C. Theotrim (theophylline).** Theophylline is a narrow-therapeutic-index phosphodiesterase inhibitor causing tachyarrhythmias, tremor, and seizures.\n**D. Cerbonin (ginkgo biloba).** Ginkgo biloba carries theoretical antiplatelet bleeding risk with anticoagulants or NSAIDs.\n\nReference · Hazzard 8e, ch. 59, pp. 911–912 (Table 59-7), pp. 335, 712, 1254–1255.",
+    "explanation": "**Donepezil increases vagal tone, provoking symptomatic bradycardia, high-grade atrioventricular block, and syncope.** The ECG shows intermittent 2:1 and 3:1 second-degree AV block near 35 beats/min. Offending negative dromotropes require discontinuation alongside urgent bradyarrhythmia evaluation.\n\n**A. Betmiga (mirabegron).** Mirabegron is a beta-3 adrenergic agonist that relaxes the bladder detrusor.\n**B. Asenta (donepezil).** Donepezil boosts cholinergic vagal tone at the sinoatrial and atrioventricular nodes (pp. 945-946).\n**C. Theotrim (theophylline).** Theophylline is a narrow-therapeutic-index phosphodiesterase inhibitor causing tachyarrhythmias, tremor, and seizures.\n**D. Cerbonin (ginkgo biloba).** Ginkgo biloba carries theoretical antiplatelet bleeding risk with anticoagulants or NSAIDs.\n\nTrap: Theophylline is the classic cardiotoxic drug, but it causes tachyarrhythmias, not block; donepezil raises vagal tone and slows conduction to high-grade AV block.\n\nReference · Hazzard 8e, ch. 59, pp. 911–912 (Table 59-7), pp. 335, 712, 1254–1255.",
     "optionRationales": [
       [
         {
@@ -267521,6 +267599,9 @@
             0
           ]
         ]
+      },
+      {
+        "text": "\nTrap: Theophylline is the classic cardiotoxic drug, but it causes tachyarrhythmias, not block; donepezil raises vagal tone and slows conduction to high-grade AV block."
       },
       {
         "text": "\nReference · Hazzard 8e, ch. 59, pp. 911–912 (Table 59-7), pp. 335, 712, 1254–1255."
@@ -267814,7 +267895,7 @@
     "suppliedArticle": false,
     "explanationIncomplete": false,
     "images": [],
-    "explanation": "**Haemophilus influenzae is a leading bacterial cause of febrile chronic bronchitis exacerbations with hemoptysis.** Chronic bronchitis predisposes patients to bacterial superinfection that intensifies bronchial mucosal inflammation and causes blood-streaked sputum. Streptococcus pneumoniae and Moraxella catarrhalis are the other major bacterial triggers.\n\n**A. Haemophilus influenzae.** Haemophilus influenzae, Streptococcus pneumoniae, and Moraxella catarrhalis drive most bacterial exacerbations of chronic bronchitis (p. 275).\n**B. Pseudomonas aeruginosa.** Pseudomonas aeruginosa typically infects patients with severe airflow obstruction, bronchiectasis, or recent hospitalization. Chronic bronchitis alone without structural lung disease or healthcare exposure rarely involves Pseudomonas.\n**C. Coxiella burnetii.** Coxiella burnetii causes zoonotic Q fever pneumonia after contact with infected livestock. Routine chronic bronchitis exacerbations without animal exposure do not implicate Coxiella burnetii.\n**D. Legionella infection.** Legionella causes atypical water-borne pneumonia with gastrointestinal symptoms, confusion, or hyponatremia. Typical bacterial superinfection of chronic bronchitis favors Haemophilus influenzae over Legionella.\n\nReference · Harrison 22e, ch. 41, pp. 274–275; Hazzard 8e, ch. 81, p. 1259, Table 81-12.",
+    "explanation": "**Haemophilus influenzae is a leading bacterial cause of febrile chronic bronchitis exacerbations with hemoptysis.** Chronic bronchitis predisposes patients to bacterial superinfection that intensifies bronchial mucosal inflammation and causes blood-streaked sputum. Streptococcus pneumoniae and Moraxella catarrhalis are the other major bacterial triggers.\n\n**A. Haemophilus influenzae.** Haemophilus influenzae, Streptococcus pneumoniae, and Moraxella catarrhalis drive most bacterial exacerbations of chronic bronchitis (p. 275).\n**B. Pseudomonas aeruginosa.** Pseudomonas aeruginosa typically infects patients with severe airflow obstruction, bronchiectasis, or recent hospitalization. Chronic bronchitis alone without structural lung disease or healthcare exposure rarely involves Pseudomonas.\n**C. Coxiella burnetii.** Coxiella burnetii causes zoonotic Q fever pneumonia after contact with infected livestock. Routine chronic bronchitis exacerbations without animal exposure do not implicate Coxiella burnetii.\n**D. Legionella infection.** Legionella causes atypical water-borne pneumonia with gastrointestinal symptoms, confusion, or hyponatremia. Typical bacterial superinfection of chronic bronchitis favors Haemophilus influenzae over Legionella.\n\nTrap: Pseudomonas comes to mind in chronic lung disease, but it needs severe obstruction, bronchiectasis or recent hospitalization; chronic bronchitis exacerbations are driven by Haemophilus, pneumococcus and Moraxella.\n\nReference · Harrison 22e, ch. 41, pp. 274–275; Hazzard 8e, ch. 81, p. 1259, Table 81-12.",
     "optionRationales": [
       [
         {
@@ -267870,6 +267951,9 @@
         ]
       },
       {
+        "text": "\nTrap: Pseudomonas comes to mind in chronic lung disease, but it needs severe obstruction, bronchiectasis or recent hospitalization; chronic bronchitis exacerbations are driven by Haemophilus, pneumococcus and Moraxella."
+      },
+      {
         "text": "\nReference · Harrison 22e, ch. 41, pp. 274–275; Hazzard 8e, ch. 81, p. 1259, Table 81-12."
       }
     ]
@@ -267904,7 +267988,7 @@
     "suppliedArticle": false,
     "explanationIncomplete": false,
     "images": [],
-    "explanation": "**Vancomycin, ceftriaxone, and doxycycline empirically treat culture-negative native-valve endocarditis without recent antibiotics.** Vancomycin and ceftriaxone cover fastidious streptococci and HACEK organisms while doxycycline covers Bartonella species. Without recent antibiotic exposure, Staphylococcus aureus, enterococci, and Enterobacterales are unlikely causes.\n\n**A. Doxycycline, vancomycin, and ceftriaxone.** Vancomycin and ceftriaxone cover fastidious streptococci and HACEK organisms in native-valve endocarditis (p. 1045). Doxycycline adds essential coverage for Bartonella species pending serologic and molecular results.\n**B. Gentamicin and ceftriaxone.** Gentamicin plus ceftriaxone omits vancomycin for fastidious gram-positive cocci and doxycycline for Bartonella.\n**C. Rifampin, ceftriaxone, and ampicillin.** Ampicillin plus ceftriaxone specifically targets Enterococcus faecalis infective endocarditis. Rifampin is reserved for staphylococcal prosthetic-valve biofilm infection after bacteremia clears.\n**D. Doxycycline and cefazolin.** Cefazolin targets methicillin-susceptible Staphylococcus aureus rather than culture-negative pathogens. Cefazolin fails to cover HACEK organisms, enterococci, and penicillin-resistant fastidious streptococci.\n\nReference · Harrison 22e, ch. 133, pp. 1044–1045 (Table 133-5).",
+    "explanation": "**Vancomycin, ceftriaxone, and doxycycline empirically treat culture-negative native-valve endocarditis without recent antibiotics.** Vancomycin and ceftriaxone cover fastidious streptococci and HACEK organisms while doxycycline covers Bartonella species. Without recent antibiotic exposure, Staphylococcus aureus, enterococci, and Enterobacterales are unlikely causes.\n\n**A. Doxycycline, vancomycin, and ceftriaxone.** Vancomycin and ceftriaxone cover fastidious streptococci and HACEK organisms in native-valve endocarditis (p. 1045). Doxycycline adds essential coverage for Bartonella species pending serologic and molecular results.\n**B. Gentamicin and ceftriaxone.** Gentamicin plus ceftriaxone omits vancomycin for fastidious gram-positive cocci and doxycycline for Bartonella.\n**C. Rifampin, ceftriaxone, and ampicillin.** Ampicillin plus ceftriaxone specifically targets Enterococcus faecalis infective endocarditis. Rifampin is reserved for staphylococcal prosthetic-valve biofilm infection after bacteremia clears.\n**D. Doxycycline and cefazolin.** Cefazolin targets methicillin-susceptible Staphylococcus aureus rather than culture-negative pathogens. Cefazolin fails to cover HACEK organisms, enterococci, and penicillin-resistant fastidious streptococci.\n\nTrap: Gentamicin with ceftriaxone looks like classic endocarditis cover, but it omits vancomycin for fastidious gram-positive cocci and doxycycline for Bartonella.\n\nReference · Harrison 22e, ch. 133, pp. 1044–1045 (Table 133-5).",
     "optionRationales": [
       [
         {
@@ -267958,6 +268042,9 @@
             0
           ]
         ]
+      },
+      {
+        "text": "\nTrap: Gentamicin with ceftriaxone looks like classic endocarditis cover, but it omits vancomycin for fastidious gram-positive cocci and doxycycline for Bartonella."
       },
       {
         "text": "\nReference · Harrison 22e, ch. 133, pp. 1044–1045 (Table 133-5)."
@@ -268176,7 +268263,7 @@
     "images": [
       "data/mcq/images/geri_2026_basic_q109.webp"
     ],
-    "explanation": "**COPD causes low QRS voltage, vertical axis, P-pulmonale, and poor precordial R-wave progression.** Lung hyperinflation attenuates electrical voltage while downward diaphragmatic shift rotates the QRS axis rightward and delays R-wave transition. Peaked P waves of at least 2.5 mm in inferior leads reflect right atrial overload.\n\n**A. Aortic stenosis on ECG.** Aortic stenosis produces tall left precordial R waves and deep S waves. Left ventricular pressure overload causes voltage hypertrophy and strain rather than low voltage.\n**B. COPD on ECG.** Emphysema and cor pulmonale produce low QRS voltage, vertical axis, and P-pulmonale (p. 1871).\n**C. Mitral stenosis on ECG.** Mitral stenosis causes broad notched P-mitrale waves or atrial fibrillation from left atrial enlargement.\n**D. Acute pericarditis on ECG.** Acute pericarditis causes diffuse concave ST-segment elevations with PR-segment depression.\n\nReference · Harrison 22e, ch. 247, pp. 1870–1871, 1873–1874.",
+    "explanation": "**COPD causes low QRS voltage, vertical axis, P-pulmonale, and poor precordial R-wave progression.** Lung hyperinflation attenuates electrical voltage while downward diaphragmatic shift rotates the QRS axis rightward and delays R-wave transition. Peaked P waves of at least 2.5 mm in inferior leads reflect right atrial overload.\n\n**A. Aortic stenosis on ECG.** Aortic stenosis produces tall left precordial R waves and deep S waves. Left ventricular pressure overload causes voltage hypertrophy and strain rather than low voltage.\n**B. COPD on ECG.** Emphysema and cor pulmonale produce low QRS voltage, vertical axis, and P-pulmonale (p. 1871).\n**C. Mitral stenosis on ECG.** Mitral stenosis causes broad notched P-mitrale waves or atrial fibrillation from left atrial enlargement.\n**D. Acute pericarditis on ECG.** Acute pericarditis causes diffuse concave ST-segment elevations with PR-segment depression.\n\nTrap: Low voltage suggests a pericardial process, but pericarditis gives diffuse ST elevation with PR depression; low voltage with a vertical axis and P-pulmonale is COPD.\n\nReference · Harrison 22e, ch. 247, pp. 1870–1871, 1873–1874.",
     "optionRationales": [
       [
         {
@@ -268232,6 +268319,9 @@
         ]
       },
       {
+        "text": "\nTrap: Low voltage suggests a pericardial process, but pericarditis gives diffuse ST elevation with PR depression; low voltage with a vertical axis and P-pulmonale is COPD."
+      },
+      {
         "text": "\nReference · Harrison 22e, ch. 247, pp. 1870–1871, 1873–1874."
       }
     ]
@@ -268267,7 +268357,7 @@
     "suppliedArticle": false,
     "explanationIncomplete": false,
     "images": [],
-    "explanation": "**Massive tracheostomy hemoptysis requires airway protection, bronchoscopy localization, and bronchial-artery embolization or surgery.** Massive bleeding can obstruct ventilation within minutes and demands immediate emergency airway and surgical support. Clinicians must distinguish intrapulmonary hemorrhage from a life-threatening tracheo-innominate artery fistula requiring urgent vascular repair.\n\n**A. Bronchial artery embolization.** Bronchial-artery embolization is first-line hemostasis for severe intrapulmonary bleeding from bronchial arteries (p. 276).\n**B. Intravenous tranexamic acid.** Intravenous tranexamic acid cannot clear blood clots obstructing a threatened tracheostomy airway. Antifibrinolytic therapy also fails to achieve definitive hemostasis in major arterial bleeding.\n**C. Surgical arterial ligation.** Urgent surgical repair is required specifically when a tracheo-innominate fistula is suspected. Definitive intervention depends on first securing the airway and localizing the bleeding source.\n**D. Bronchoscopy during bleeding.** Flexible bronchoscopy clears obstructing clots, localizes the bleeding site, and protects the unaffected lung (p. 276).",
+    "explanation": "**Massive tracheostomy hemoptysis requires airway protection, bronchoscopy localization, and bronchial-artery embolization or surgery.** Massive bleeding can obstruct ventilation within minutes and demands immediate emergency airway and surgical support. Clinicians must distinguish intrapulmonary hemorrhage from a life-threatening tracheo-innominate artery fistula requiring urgent vascular repair.\n\n**A. Bronchial artery embolization.** Bronchial-artery embolization is first-line hemostasis for severe intrapulmonary bleeding from bronchial arteries (p. 276).\n**B. Intravenous tranexamic acid.** Intravenous tranexamic acid cannot clear blood clots obstructing a threatened tracheostomy airway. Antifibrinolytic therapy also fails to achieve definitive hemostasis in major arterial bleeding.\n**C. Surgical arterial ligation.** Urgent surgical repair is required specifically when a tracheo-innominate fistula is suspected. Definitive intervention depends on first securing the airway and localizing the bleeding source.\n**D. Bronchoscopy during bleeding.** Flexible bronchoscopy clears obstructing clots, localizes the bleeding site, and protects the unaffected lung (p. 276).\n\nTrap: Tranexamic acid is a quick bedside step, but it cannot clear clots from a threatened tracheostomy airway or stop major arterial bleeding; bronchoscopy and embolization can.",
     "optionRationales": [
       [
         {
@@ -268321,6 +268411,9 @@
             0
           ]
         ]
+      },
+      {
+        "text": "\nTrap: Tranexamic acid is a quick bedside step, but it cannot clear clots from a threatened tracheostomy airway or stop major arterial bleeding; bronchoscopy and embolization can."
       }
     ]
   },
@@ -268354,7 +268447,7 @@
     "suppliedArticle": false,
     "explanationIncomplete": false,
     "images": [],
-    "explanation": "**Ceftazidime is an appropriate first-line monotherapy for stable, uncomplicated febrile neutropenia.** Urgent intravenous therapy after blood cultures requires an antipseudomonal beta-lactam such as ceftazidime, cefepime, or piperacillin-tazobactam. Without hemodynamic instability, mucositis, pneumonia, or catheter infection, empiric vancomycin or aminoglycosides are unnecessary.\n\n**A. Ertapenem monotherapy.** Ertapenem lacks reliable antipseudomonal coverage, unlike meropenem or imipenem. Inadequate Pseudomonas activity makes ertapenem unsuitable for empiric febrile neutropenia.\n**B. Amikacin monotherapy.** Amikacin is never routine monotherapy for febrile neutropenia. Aminoglycosides are added to beta-lactams only for septic shock or suspected multidrug-resistant gram-negative infection.\n**C. Empiric vancomycin.** Vancomycin lacks gram-negative coverage and adds nephrotoxicity without routine survival benefit. Absence of instability, mucositis, pneumonia, or catheter-site infection excludes empiric vancomycin.\n**D. Ceftazidime monotherapy.** Ceftazidime is an antipseudomonal cephalosporin recommended as monotherapy for stable febrile neutropenia (p. 580).\n\nReference · Harrison 22e, ch. 79, p. 580.",
+    "explanation": "**Ceftazidime is an appropriate first-line monotherapy for stable, uncomplicated febrile neutropenia.** Urgent intravenous therapy after blood cultures requires an antipseudomonal beta-lactam such as ceftazidime, cefepime, or piperacillin-tazobactam. Without hemodynamic instability, mucositis, pneumonia, or catheter infection, empiric vancomycin or aminoglycosides are unnecessary.\n\n**A. Ertapenem monotherapy.** Ertapenem lacks reliable antipseudomonal coverage, unlike meropenem or imipenem. Inadequate Pseudomonas activity makes ertapenem unsuitable for empiric febrile neutropenia.\n**B. Amikacin monotherapy.** Amikacin is never routine monotherapy for febrile neutropenia. Aminoglycosides are added to beta-lactams only for septic shock or suspected multidrug-resistant gram-negative infection.\n**C. Empiric vancomycin.** Vancomycin lacks gram-negative coverage and adds nephrotoxicity without routine survival benefit. Absence of instability, mucositis, pneumonia, or catheter-site infection excludes empiric vancomycin.\n**D. Ceftazidime monotherapy.** Ceftazidime is an antipseudomonal cephalosporin recommended as monotherapy for stable febrile neutropenia (p. 580).\n\nTrap: A central line tempts toward vancomycin, but without instability, mucositis, pneumonia or catheter-site infection it adds nephrotoxicity without benefit; an antipseudomonal beta-lactam is first-line.\n\nReference · Harrison 22e, ch. 79, p. 580.",
     "optionRationales": [
       [
         {
@@ -268410,6 +268503,9 @@
         ]
       },
       {
+        "text": "\nTrap: A central line tempts toward vancomycin, but without instability, mucositis, pneumonia or catheter-site infection it adds nephrotoxicity without benefit; an antipseudomonal beta-lactam is first-line."
+      },
+      {
         "text": "\nReference · Harrison 22e, ch. 79, p. 580."
       }
     ]
@@ -268444,7 +268540,7 @@
     "suppliedArticle": false,
     "explanationIncomplete": false,
     "images": [],
-    "explanation": "**Sarcoidosis causes PTH-independent hypercalcemia with elevated calcitriol, chronic cough, fatigue, and kidney stones.** True hypercalcemia (11.2 mg/dL with normal albumin) and suppressed PTH (9 pg/mL) exclude primary hyperparathyroidism. Elevated 1,25-dihydroxyvitamin D (80 pg/mL) despite normal 25-hydroxyvitamin D indicates extrarenal granulomatous calcitriol synthesis.\n\n**A. Primary hyperparathyroidism.** Primary hyperparathyroidism is PTH-dependent, showing elevated or inappropriately normal PTH levels. Excess PTH also causes low or low-normal serum phosphorus from renal phosphaturia.\n**B. Granulomatous sarcoidosis.** Sarcoid granuloma macrophages express 1-alpha-hydroxylase, synthesizing excess calcitriol outside feedback control (pp. 362-4). Elevated calcitriol increases gut calcium absorption, suppresses PTH, and promotes nephrolithiasis.\n**C. Malignancy-associated PTHrP hypercalcemia.** PTHrP mimics parathyroid hormone on bone and kidney, suppressing PTH and lowering phosphorus.\n**D. Hypothyroidism vs hyperthyroidism.** Hyperthyroidism, rather than hypothyroidism, causes PTH-independent hypercalcemia through accelerated bone resorption.\n\nReference · Harrison 22e, ch. 57, pp. 362–364; Hazzard 8e, ch. 97, p. 1538, Table 97-9.",
+    "explanation": "**Sarcoidosis causes PTH-independent hypercalcemia with elevated calcitriol, chronic cough, fatigue, and kidney stones.** True hypercalcemia (11.2 mg/dL with normal albumin) and suppressed PTH (9 pg/mL) exclude primary hyperparathyroidism. Elevated 1,25-dihydroxyvitamin D (80 pg/mL) despite normal 25-hydroxyvitamin D indicates extrarenal granulomatous calcitriol synthesis.\n\n**A. Primary hyperparathyroidism.** Primary hyperparathyroidism is PTH-dependent, showing elevated or inappropriately normal PTH levels. Excess PTH also causes low or low-normal serum phosphorus from renal phosphaturia.\n**B. Granulomatous sarcoidosis.** Sarcoid granuloma macrophages express 1-alpha-hydroxylase, synthesizing excess calcitriol outside feedback control (pp. 362-4). Elevated calcitriol increases gut calcium absorption, suppresses PTH, and promotes nephrolithiasis.\n**C. Malignancy-associated PTHrP hypercalcemia.** PTHrP mimics parathyroid hormone on bone and kidney, suppressing PTH and lowering phosphorus.\n**D. Hypothyroidism vs hyperthyroidism.** Hyperthyroidism, rather than hypothyroidism, causes PTH-independent hypercalcemia through accelerated bone resorption.\n\nTrap: Suppressed PTH with hypercalcemia suggests malignancy through PTHrP, but PTHrP lowers phosphorus; normal phosphorus with raised calcitriol and chronic cough point to sarcoidosis.\n\nReference · Harrison 22e, ch. 57, pp. 362–364; Hazzard 8e, ch. 97, p. 1538, Table 97-9.",
     "labTable": {
       "header": [
         "מדד ויחידות מידה",
@@ -268538,6 +268634,9 @@
             0
           ]
         ]
+      },
+      {
+        "text": "\nTrap: Suppressed PTH with hypercalcemia suggests malignancy through PTHrP, but PTHrP lowers phosphorus; normal phosphorus with raised calcitriol and chronic cough point to sarcoidosis."
       },
       {
         "text": "\nReference · Harrison 22e, ch. 57, pp. 362–364; Hazzard 8e, ch. 97, p. 1538, Table 97-9."
@@ -268672,7 +268771,7 @@
     "suppliedArticle": false,
     "explanationIncomplete": false,
     "images": [],
-    "explanation": "**Suspected measles requires immediate negative-pressure airborne isolation and fit-tested N95 respirators.** Airborne pathogens travel on droplet nuclei ≤5 microns that stay suspended over long distances. Isolation rooms must use high-efficiency particulate air filtration or direct outside exhaust without waiting for laboratory confirmation.\n\n**A. Norovirus infection.** Norovirus requires contact precautions, soap-and-water handwashing, and bleach disinfection. Alcohol gels fail against norovirus, and airborne negative-pressure isolation is unnecessary.\n**B. Measles infection.** Measles carries high airborne transmission risk alongside tuberculosis and varicella (p. 1148). Immediate negative-pressure airborne isolation and N95 respirators are mandatory upon suspicion.\n**C. Candida auris infection.** Candida auris persists on surfaces and shared equipment in healthcare facilities. Strict hand hygiene, contact precautions, and surface disinfection control spread without airborne isolation.\n**D. Respiratory syncytial virus.** Respiratory syncytial virus spreads via secretions, fomites, and close-range large droplets.\n\nReference · Harrison 22e, ch. 147, pp. 1148–1150; ch. 204, pp. 1538–1539.",
+    "explanation": "**Suspected measles requires immediate negative-pressure airborne isolation and fit-tested N95 respirators.** Airborne pathogens travel on droplet nuclei ≤5 microns that stay suspended over long distances. Isolation rooms must use high-efficiency particulate air filtration or direct outside exhaust without waiting for laboratory confirmation.\n\n**A. Norovirus infection.** Norovirus requires contact precautions, soap-and-water handwashing, and bleach disinfection. Alcohol gels fail against norovirus, and airborne negative-pressure isolation is unnecessary.\n**B. Measles infection.** Measles carries high airborne transmission risk alongside tuberculosis and varicella (p. 1148). Immediate negative-pressure airborne isolation and N95 respirators are mandatory upon suspicion.\n**C. Candida auris infection.** Candida auris persists on surfaces and shared equipment in healthcare facilities. Strict hand hygiene, contact precautions, and surface disinfection control spread without airborne isolation.\n**D. Respiratory syncytial virus.** Respiratory syncytial virus spreads via secretions, fomites, and close-range large droplets.\n\nTrap: Candida auris is the alarming resistant organism, but it spreads on surfaces and needs contact precautions; measles is airborne and needs a negative-pressure room.\n\nReference · Harrison 22e, ch. 147, pp. 1148–1150; ch. 204, pp. 1538–1539.",
     "optionRationales": [
       [
         {
@@ -268726,6 +268825,9 @@
             0
           ]
         ]
+      },
+      {
+        "text": "\nTrap: Candida auris is the alarming resistant organism, but it spreads on surfaces and needs contact precautions; measles is airborne and needs a negative-pressure room."
       },
       {
         "text": "\nReference · Harrison 22e, ch. 147, pp. 1148–1150; ch. 204, pp. 1538–1539."
@@ -268946,7 +269048,7 @@
     "suppliedArticle": false,
     "explanationIncomplete": false,
     "images": [],
-    "explanation": "**Clean-based peptic ulcers with stable hemoglobin allow discharge on once-daily oral PPI therapy.** A clean ulcer base carries a 0% to 5% rebleeding risk and needs no endoscopic therapy or prolonged hospitalization. Stop ibuprofen, eradicate Helicobacter pylori, and continue low-dose aspirin for ischemic heart disease with PPI gastroprotection.\n\n**A. Avoid all NSAIDs and aspirin.** Stop ibuprofen and nonessential NSAIDs, but continue low-dose aspirin for ischemic heart disease.\n**B. Endoscopic cautery.** Endoscopic hemostasis treats high-risk stigmata such as active bleeding or visible vessels.\n**C. 48 hours IV PPI.** High-dose IV PPI for 72 hours follows endoscopic hemostasis of high-risk lesions.\n**D. Discharge with oral PPI.** Once-daily oral PPI heals the ulcer and protects against continued aspirin therapy (p. 317).\n\nReference · Hazzard 8e, ch. 85, pp. 1333–1334. Harrison 22e, ch. 51, p. 317 (Figure 51-1). ACG 2021 Upper GI Bleeding Guideline.",
+    "explanation": "**Clean-based peptic ulcers with stable hemoglobin allow discharge on once-daily oral PPI therapy.** A clean ulcer base carries a 0% to 5% rebleeding risk and needs no endoscopic therapy or prolonged hospitalization. Stop ibuprofen, eradicate Helicobacter pylori, and continue low-dose aspirin for ischemic heart disease with PPI gastroprotection.\n\n**A. Avoid all NSAIDs and aspirin.** Stop ibuprofen and nonessential NSAIDs, but continue low-dose aspirin for ischemic heart disease.\n**B. Endoscopic cautery.** Endoscopic hemostasis treats high-risk stigmata such as active bleeding or visible vessels.\n**C. 48 hours IV PPI.** High-dose IV PPI for 72 hours follows endoscopic hemostasis of high-risk lesions.\n**D. Discharge with oral PPI.** Once-daily oral PPI heals the ulcer and protects against continued aspirin therapy (p. 317).\n\nTrap: Melena feels as if it warrants admission and IV PPI, but a clean-based ulcer with stable hemoglobin carries a 0% to 5% rebleeding risk; IV PPI follows endoscopic treatment of high-risk lesions.\n\nReference · Hazzard 8e, ch. 85, pp. 1333–1334. Harrison 22e, ch. 51, p. 317 (Figure 51-1). ACG 2021 Upper GI Bleeding Guideline.",
     "optionRationales": [
       [
         {
@@ -269002,6 +269104,9 @@
         ]
       },
       {
+        "text": "\nTrap: Melena feels as if it warrants admission and IV PPI, but a clean-based ulcer with stable hemoglobin carries a 0% to 5% rebleeding risk; IV PPI follows endoscopic treatment of high-risk lesions."
+      },
+      {
         "text": "\nReference · Hazzard 8e, ch. 85, pp. 1333–1334. Harrison 22e, ch. 51, p. 317 (Figure 51-1). ACG 2021 Upper GI Bleeding Guideline."
       }
     ]
@@ -269036,7 +269141,7 @@
     "suppliedArticle": false,
     "explanationIncomplete": false,
     "images": [],
-    "explanation": "**Sharp or stabbing chest pain lowers acute myocardial infarction likelihood, whereas arm radiation raises it.** Stabbing, pleuritic, positional, or palpation-reproducible pain carries a likelihood ratio near 0.3. However, pain descriptors alone never exclude acute infarction, so electrocardiogram and serial troponins remain mandatory.\n\n**A. Associated nausea.** Associated nausea or vomiting increases acute myocardial infarction likelihood. Nausea carries a likelihood ratio near 2 and often reflects inferior vagal activation.\n**B. Right arm and shoulder radiation.** Chest pain radiating to the right arm or shoulder favors myocardial ischemia.\n**C. Bilateral arm radiation.** Bilateral arm or shoulder radiation strongly increases acute myocardial infarction probability. Bilateral radiation carries a likelihood ratio above 4 and warrants urgent ischemic evaluation.\n**D. Stabbing chest pain.** Sharp or stabbing pain lowers acute myocardial infarction probability (pp. 105-6). Atypical chest pain still requires electrocardiogram and troponin testing because descriptors never exclude infarction.\n\nReference · Harrison 22e, ch. 15, pp. 105–106, Figure 15-2.",
+    "explanation": "**Sharp or stabbing chest pain lowers acute myocardial infarction likelihood, whereas arm radiation raises it.** Stabbing, pleuritic, positional, or palpation-reproducible pain carries a likelihood ratio near 0.3. However, pain descriptors alone never exclude acute infarction, so electrocardiogram and serial troponins remain mandatory.\n\n**A. Associated nausea.** Associated nausea or vomiting increases acute myocardial infarction likelihood. Nausea carries a likelihood ratio near 2 and often reflects inferior vagal activation.\n**B. Right arm and shoulder radiation.** Chest pain radiating to the right arm or shoulder favors myocardial ischemia.\n**C. Bilateral arm radiation.** Bilateral arm or shoulder radiation strongly increases acute myocardial infarction probability. Bilateral radiation carries a likelihood ratio above 4 and warrants urgent ischemic evaluation.\n**D. Stabbing chest pain.** Sharp or stabbing pain lowers acute myocardial infarction probability (pp. 105-6). Atypical chest pain still requires electrocardiogram and troponin testing because descriptors never exclude infarction.\n\nTrap: Radiation to the right arm sounds atypical for infarction, but it favors ischemia; sharp or stabbing pain is the descriptor that lowers the likelihood.\n\nReference · Harrison 22e, ch. 15, pp. 105–106, Figure 15-2.",
     "optionRationales": [
       [
         {
@@ -269092,6 +269197,9 @@
         ]
       },
       {
+        "text": "\nTrap: Radiation to the right arm sounds atypical for infarction, but it favors ischemia; sharp or stabbing pain is the descriptor that lowers the likelihood."
+      },
+      {
         "text": "\nReference · Harrison 22e, ch. 15, pp. 105–106, Figure 15-2."
       }
     ]
@@ -269127,7 +269235,7 @@
     "explanationIncomplete": false,
     "images": [],
     "edition": 8,
-    "explanation": "**TSH rises physiologically with healthy aging while free T4 stays normal without thyroid autoimmunity.** In disease-free populations, the upper TSH limit reaches 7.5 mIU/L at age 80 and older. A TSH of 6.1 mIU/L with normal free T4 and negative TPO antibodies needs no treatment.\n\n**A. Sick euthyroid syndrome.** Nonthyroidal illness follows severe systemic disease, lowering T3 first and later free T4.\n**B. Subclinical hyperthyroidism.** Subclinical hyperthyroidism features suppressed TSH with normal free T4 and T3.\n**C. Physiologic change with aging.** Mildly elevated TSH of 6.1 mIU/L sits below the 7.5 mIU/L octogenarian limit (p. 1546).\n**D. Central hypothyroidism.** Central hypothyroidism presents with low or inappropriately normal TSH and low free T4.",
+    "explanation": "**TSH rises physiologically with healthy aging while free T4 stays normal without thyroid autoimmunity.** In disease-free populations, the upper TSH limit reaches 7.5 mIU/L at age 80 and older. A TSH of 6.1 mIU/L with normal free T4 and negative TPO antibodies needs no treatment.\n\n**A. Sick euthyroid syndrome.** Nonthyroidal illness follows severe systemic disease, lowering T3 first and later free T4.\n**B. Subclinical hyperthyroidism.** Subclinical hyperthyroidism features suppressed TSH with normal free T4 and T3.\n**C. Physiologic change with aging.** Mildly elevated TSH of 6.1 mIU/L sits below the 7.5 mIU/L octogenarian limit (p. 1546).\n**D. Central hypothyroidism.** Central hypothyroidism presents with low or inappropriately normal TSH and low free T4.\n\nTrap: Subclinical hyperthyroidism is a mix-up: it means a suppressed TSH; a mildly raised TSH with normal free T4 in a well 82-year-old is physiologic, with the upper limit reaching 7.5 mIU/L at 80 and older.",
     "optionRationales": [
       [
         {
@@ -269181,6 +269289,9 @@
             0
           ]
         ]
+      },
+      {
+        "text": "\nTrap: Subclinical hyperthyroidism is a mix-up: it means a suppressed TSH; a mildly raised TSH with normal free T4 in a well 82-year-old is physiologic, with the upper limit reaching 7.5 mIU/L at 80 and older."
       }
     ]
   },
@@ -269214,7 +269325,7 @@
     "suppliedArticle": false,
     "explanationIncomplete": false,
     "images": [],
-    "explanation": "**Hemodynamic instability in NSTEMI mandates immediate coronary angiography within 2 hours.** Other very-high-risk triggers include refractory angina, acute heart failure, cardiac arrest, life-threatening ventricular arrhythmias, mechanical complications, and recurrent dynamic ST changes. Stable high-risk patients undergo early coronary angiography within 24 hours instead.\n\n**A. Hypotension of 75/45 mm Hg.** Hemodynamic instability and cardiogenic shock are very-high-risk NSTEMI criteria (p. 2111). Emergency coronary catheterization and revascularization must occur within 2 hours.\n**B. Troponin elevation to 20,000.** Marked troponin elevation confirms NSTEMI in a stable high-risk patient. Stable high-risk NSTEMI warrants early angiography within 24 hours rather than 2 hours.\n**C. Transient ST-segment elevation.** A brief resolved ST elevation places a stable patient in the 24-hour pathway.\n**D. New atrial fibrillation.** Atrial fibrillation without hemodynamic compromise or heart failure does not trigger immediate angiography.\n\nReference · Harrison 22e, ch. 285, p. 2111, Figure 285-4.",
+    "explanation": "**Hemodynamic instability in NSTEMI mandates immediate coronary angiography within 2 hours.** Other very-high-risk triggers include refractory angina, acute heart failure, cardiac arrest, life-threatening ventricular arrhythmias, mechanical complications, and recurrent dynamic ST changes. Stable high-risk patients undergo early coronary angiography within 24 hours instead.\n\n**A. Hypotension of 75/45 mm Hg.** Hemodynamic instability and cardiogenic shock are very-high-risk NSTEMI criteria (p. 2111). Emergency coronary catheterization and revascularization must occur within 2 hours.\n**B. Troponin elevation to 20,000.** Marked troponin elevation confirms NSTEMI in a stable high-risk patient. Stable high-risk NSTEMI warrants early angiography within 24 hours rather than 2 hours.\n**C. Transient ST-segment elevation.** A brief resolved ST elevation places a stable patient in the 24-hour pathway.\n**D. New atrial fibrillation.** Atrial fibrillation without hemodynamic compromise or heart failure does not trigger immediate angiography.\n\nTrap: A very high troponin looks like the sickest patient, but in a stable patient it means early angiography within 24 hours; hemodynamic instability is what demands catheterization within 2 hours.\n\nReference · Harrison 22e, ch. 285, p. 2111, Figure 285-4.",
     "optionRationales": [
       [
         {
@@ -269270,6 +269381,9 @@
         ]
       },
       {
+        "text": "\nTrap: A very high troponin looks like the sickest patient, but in a stable patient it means early angiography within 24 hours; hemodynamic instability is what demands catheterization within 2 hours."
+      },
+      {
         "text": "\nReference · Harrison 22e, ch. 285, p. 2111, Figure 285-4."
       }
     ]
@@ -269304,7 +269418,7 @@
     "suppliedArticle": false,
     "explanationIncomplete": false,
     "images": [],
-    "explanation": "**Streptococcus gallolyticus causes subacute late prosthetic-valve endocarditis associated with colonic polyps and colorectal neoplasia.** Prosthetic-valve infections occurring more than 12 months after surgery mirror community-acquired native-valve microbiology. Blood cultures remain mandatory to confirm the causative organism and guide targeted antibiotic therapy.\n\n**A. Staphylococcus aureus.** Staphylococcus aureus typically causes acute endocarditis, healthcare-associated infection, or early prosthetic-valve disease. Staphylococcus aureus causes acute hectic fever and rapid destruction rather than subacute illness.\n**B. Enterococcus faecalis.** Enterococcus faecalis causes roughly 11% of late prosthetic-valve endocarditis in older adults. However, Enterococcus faecalis enters mainly from the genitourinary tract rather than colonic polyps.\n**C. Streptococcus gallolyticus.** Streptococcus gallolyticus originates from the gastrointestinal tract and strongly associates with colonic neoplasia (p. 1037).\n**D. Streptococcus pneumoniae.** Streptococcus pneumoniae accounts for only about 2% of community-acquired endocarditis cases. Pneumococcal endocarditis presents acutely alongside pneumonia or meningitis rather than after polypectomy.\n\nReference · Harrison 22e, ch. 133, p. 1037, Table 133-1.",
+    "explanation": "**Streptococcus gallolyticus causes subacute late prosthetic-valve endocarditis associated with colonic polyps and colorectal neoplasia.** Prosthetic-valve infections occurring more than 12 months after surgery mirror community-acquired native-valve microbiology. Blood cultures remain mandatory to confirm the causative organism and guide targeted antibiotic therapy.\n\n**A. Staphylococcus aureus.** Staphylococcus aureus typically causes acute endocarditis, healthcare-associated infection, or early prosthetic-valve disease. Staphylococcus aureus causes acute hectic fever and rapid destruction rather than subacute illness.\n**B. Enterococcus faecalis.** Enterococcus faecalis causes roughly 11% of late prosthetic-valve endocarditis in older adults. However, Enterococcus faecalis enters mainly from the genitourinary tract rather than colonic polyps.\n**C. Streptococcus gallolyticus.** Streptococcus gallolyticus originates from the gastrointestinal tract and strongly associates with colonic neoplasia (p. 1037).\n**D. Streptococcus pneumoniae.** Streptococcus pneumoniae accounts for only about 2% of community-acquired endocarditis cases. Pneumococcal endocarditis presents acutely alongside pneumonia or meningitis rather than after polypectomy.\n\nTrap: Enterococcus feels like the bowel organism, but it enters mainly from the genitourinary tract; endocarditis after colonic polyps points to Streptococcus gallolyticus.\n\nReference · Harrison 22e, ch. 133, p. 1037, Table 133-1.",
     "optionRationales": [
       [
         {
@@ -269358,6 +269472,9 @@
             0
           ]
         ]
+      },
+      {
+        "text": "\nTrap: Enterococcus feels like the bowel organism, but it enters mainly from the genitourinary tract; endocarditis after colonic polyps points to Streptococcus gallolyticus."
       },
       {
         "text": "\nReference · Harrison 22e, ch. 133, p. 1037, Table 133-1."
@@ -269580,7 +269697,7 @@
     "suppliedArticle": false,
     "explanationIncomplete": false,
     "images": [],
-    "explanation": "**Creatinine rising from 0.4 to 0.8 mg/dL in 24 hours defines acute kidney injury.** Doubling baseline creatinine also meets Stage 2 AKI despite staying within normal reference limits. AKI criteria require creatinine rising by 0.3 mg/dL in 48 hours, 1.5 times baseline in 7 days, or oliguria.\n\n**A. Creatinine rise 0.4 to 0.8.** Creatinine doubles within 24 hours and rises by 0.4 mg/dL, diagnostic for AKI (p. 2372). Older women with low muscle mass have low baselines that mask kidney injury.\n**B. Creatinine 0.9 with albuminuria.** Albuminuria of 300 mg/g reflects chronic structural damage when persistent beyond three months. A single creatinine measurement without a prior baseline cannot establish acute kidney injury.\n**C. 400 mL over six hours.** Output of 400 mL over six hours equals 0.95 mL/kg/h at 70 kg.\n**D. Urea rise 50 to 80.** Rising blood urea alone is never a diagnostic criterion for acute kidney injury.\n\nReference · Harrison 22e, ch. 321, p. 2372, Table 321-1.",
+    "explanation": "**Creatinine rising from 0.4 to 0.8 mg/dL in 24 hours defines acute kidney injury.** Doubling baseline creatinine also meets Stage 2 AKI despite staying within normal reference limits. AKI criteria require creatinine rising by 0.3 mg/dL in 48 hours, 1.5 times baseline in 7 days, or oliguria.\n\n**A. Creatinine rise 0.4 to 0.8.** Creatinine doubles within 24 hours and rises by 0.4 mg/dL, diagnostic for AKI (p. 2372). Older women with low muscle mass have low baselines that mask kidney injury.\n**B. Creatinine 0.9 with albuminuria.** Albuminuria of 300 mg/g reflects chronic structural damage when persistent beyond three months. A single creatinine measurement without a prior baseline cannot establish acute kidney injury.\n**C. 400 mL over six hours.** Output of 400 mL over six hours equals 0.95 mL/kg/h at 70 kg.\n**D. Urea rise 50 to 80.** Rising blood urea alone is never a diagnostic criterion for acute kidney injury.\n\nTrap: A creatinine of 0.8 still sits in the normal range, which makes it look harmless, but doubling within 24 hours meets AKI criteria; low muscle mass in older women masks kidney injury.\n\nReference · Harrison 22e, ch. 321, p. 2372, Table 321-1.",
     "optionRationales": [
       [
         {
@@ -269634,6 +269751,9 @@
             0
           ]
         ]
+      },
+      {
+        "text": "\nTrap: A creatinine of 0.8 still sits in the normal range, which makes it look harmless, but doubling within 24 hours meets AKI criteria; low muscle mass in older women masks kidney injury."
       },
       {
         "text": "\nReference · Harrison 22e, ch. 321, p. 2372, Table 321-1."
@@ -269766,7 +269886,7 @@
     "explanationIncomplete": false,
     "images": [],
     "edition": 8,
-    "explanation": "**Urinary incontinence is a classic manifestation of diabetic autonomic neuropathy from impaired bladder emptying.** Diabetic autonomic neuropathy also causes gastroparesis, bowel dysmotility, erectile dysfunction, orthostatic hypotension, silent ischemia, and distal anhidrosis. Autonomic neuropathy strongly increases mortality risk in older adults.\n\n**A. Resting bradycardia.** Vagal denervation in diabetic autonomic neuropathy causes resting tachycardia, not bradycardia. Cardiovascular autonomic neuropathy also produces a fixed heart rate and exercise intolerance.\n**B. Urinary incontinence.** Diabetic cystopathy impairs bladder sensation and emptying, causing chronic retention and overflow incontinence (p. 1573).\n**C. Lower-limb excessive sweating.** Sudomotor neuropathy causes distal anhidrosis in the feet and legs, not hyperhidrosis.\n**D. Increased heart-rate variability.** Loss of parasympathetic cardiac modulation reduces heart-rate variability rather than increasing it.\n\nReference · Hazzard 8e, ch. 99, p. 1573; Harrison 22e, ch. 417, pp. 3227–3228.",
+    "explanation": "**Urinary incontinence is a classic manifestation of diabetic autonomic neuropathy from impaired bladder emptying.** Diabetic autonomic neuropathy also causes gastroparesis, bowel dysmotility, erectile dysfunction, orthostatic hypotension, silent ischemia, and distal anhidrosis. Autonomic neuropathy strongly increases mortality risk in older adults.\n\n**A. Resting bradycardia.** Vagal denervation in diabetic autonomic neuropathy causes resting tachycardia, not bradycardia. Cardiovascular autonomic neuropathy also produces a fixed heart rate and exercise intolerance.\n**B. Urinary incontinence.** Diabetic cystopathy impairs bladder sensation and emptying, causing chronic retention and overflow incontinence (p. 1573).\n**C. Lower-limb excessive sweating.** Sudomotor neuropathy causes distal anhidrosis in the feet and legs, not hyperhidrosis.\n**D. Increased heart-rate variability.** Loss of parasympathetic cardiac modulation reduces heart-rate variability rather than increasing it.\n\nTrap: Autonomic neuropathy suggests a slow heart, but vagal denervation causes resting tachycardia with a fixed rate; diabetic cystopathy with overflow incontinence is the autonomic feature.\n\nReference · Hazzard 8e, ch. 99, p. 1573; Harrison 22e, ch. 417, pp. 3227–3228.",
     "optionRationales": [
       [
         {
@@ -269820,6 +269940,9 @@
             0
           ]
         ]
+      },
+      {
+        "text": "\nTrap: Autonomic neuropathy suggests a slow heart, but vagal denervation causes resting tachycardia with a fixed rate; diabetic cystopathy with overflow incontinence is the autonomic feature."
       },
       {
         "text": "\nReference · Hazzard 8e, ch. 99, p. 1573; Harrison 22e, ch. 417, pp. 3227–3228."
@@ -270538,7 +270661,7 @@
     "suppliedArticle": false,
     "explanationIncomplete": false,
     "images": [],
-    "explanation": "**Akinetic mutism mimics coma because the patient appears awake yet remains immobile and mute.** Medial frontal, anterior cingulate, or thalamic lesions disrupt motor initiation while preserving awareness. Checking visual tracking and sleep–wake cycles separates awake-appearing states from true coma.\n\n**A. Stupor deeper than coma.** Coma is deeper than stupor, representing complete unarousability. Stuporous patients awaken transiently to vigorous noxious stimuli with purposeful withdrawal.\n**B. Vegetative state autonomic control.** Vegetative patients retain spontaneous breathing, autonomic control, and sleep–wake cycles.\n**C. Coma awakens to stimuli.** Coma is an eyes-closed, unarousable state that does not awaken to vigorous stimuli.\n**D. Akinetic mutism mimics coma.** Preserved wakefulness paired with extreme paucity of movement and speech mimics coma (pp. 186-7).",
+    "explanation": "**Akinetic mutism mimics coma because the patient appears awake yet remains immobile and mute.** Medial frontal, anterior cingulate, or thalamic lesions disrupt motor initiation while preserving awareness. Checking visual tracking and sleep–wake cycles separates awake-appearing states from true coma.\n\n**A. Stupor deeper than coma.** Coma is deeper than stupor, representing complete unarousability. Stuporous patients awaken transiently to vigorous noxious stimuli with purposeful withdrawal.\n**B. Vegetative state autonomic control.** Vegetative patients retain spontaneous breathing, autonomic control, and sleep–wake cycles.\n**C. Coma awakens to stimuli.** Coma is an eyes-closed, unarousable state that does not awaken to vigorous stimuli.\n**D. Akinetic mutism mimics coma.** Preserved wakefulness paired with extreme paucity of movement and speech mimics coma (pp. 186-7).\n\nTrap: Describing coma as deep sleep from which one can be roused confuses it with stupor; coma is unarousable, and stupor is the lighter state that wakes transiently to vigorous stimuli.",
     "optionRationales": [
       [
         {
@@ -270592,6 +270715,9 @@
             0
           ]
         ]
+      },
+      {
+        "text": "\nTrap: Describing coma as deep sleep from which one can be roused confuses it with stupor; coma is unarousable, and stupor is the lighter state that wakes transiently to vigorous stimuli."
       }
     ]
   },
@@ -270715,7 +270841,7 @@
     "suppliedArticle": false,
     "explanationIncomplete": false,
     "images": [],
-    "explanation": "**Colchicine alone treats an infrequent acute gout flare in stage 2 chronic kidney disease.** Low-dose oral colchicine (1.2 mg followed by 0.6 mg one hour later) aborts inflammation without NSAID nephrotoxicity, adjusted for renal function. Indications for urate-lowering therapy—two or more yearly flares, tophi, radiographic damage, or urate stones—are absent.\n\n**A. NSAIDs plus allopurinol.** Full-dose NSAIDs carry renal, gastrointestinal, and cardiovascular risk in diabetes and kidney disease.\n**B. Colchicine plus allopurinol.** Urate-lowering therapy is unnecessary when flares are infrequent and tophi are absent. Stage 2 chronic kidney disease alone without frequent flares does not mandate allopurinol.\n**C. Colchicine alone.** Colchicine suppresses crystal-induced neutrophil inflammation while avoiding NSAID nephrotoxicity in kidney disease (pp. 2959-60). Clinicians should check creatinine clearance and CYP3A4 or P-glycoprotein interactions before dosing.\n**D. Allopurinol alone.** Xanthine oxidase inhibition prevents future flares over weeks without providing acute pain relief.",
+    "explanation": "**Colchicine alone treats an infrequent acute gout flare in stage 2 chronic kidney disease.** Low-dose oral colchicine (1.2 mg followed by 0.6 mg one hour later) aborts inflammation without NSAID nephrotoxicity, adjusted for renal function. Indications for urate-lowering therapy—two or more yearly flares, tophi, radiographic damage, or urate stones—are absent.\n\n**A. NSAIDs plus allopurinol.** Full-dose NSAIDs carry renal, gastrointestinal, and cardiovascular risk in diabetes and kidney disease.\n**B. Colchicine plus allopurinol.** Urate-lowering therapy is unnecessary when flares are infrequent and tophi are absent. Stage 2 chronic kidney disease alone without frequent flares does not mandate allopurinol.\n**C. Colchicine alone.** Colchicine suppresses crystal-induced neutrophil inflammation while avoiding NSAID nephrotoxicity in kidney disease (pp. 2959-60). Clinicians should check creatinine clearance and CYP3A4 or P-glycoprotein interactions before dosing.\n**D. Allopurinol alone.** Xanthine oxidase inhibition prevents future flares over weeks without providing acute pain relief.\n\nTrap: A high uric acid tempts toward starting allopurinol now, but urate-lowering therapy needs two or more flares a year, tophi, radiographic damage or urate stones; a second-ever flare needs colchicine alone.",
     "optionRationales": [
       [
         {
@@ -270769,6 +270895,9 @@
             0
           ]
         ]
+      },
+      {
+        "text": "\nTrap: A high uric acid tempts toward starting allopurinol now, but urate-lowering therapy needs two or more flares a year, tophi, radiographic damage or urate stones; a second-ever flare needs colchicine alone."
       }
     ]
   },
@@ -270802,7 +270931,7 @@
     "suppliedArticle": false,
     "explanationIncomplete": false,
     "images": [],
-    "explanation": "**Intravenous ceftriaxone after diagnostic paracentesis treats community-acquired spontaneous bacterial peritonitis.** Roughly 60% of cases lack abdominal tenderness, so hospitalized cirrhotic patients with ascites need paracentesis within 12 hours. Ascitic neutrophils at or above 250 cells/µL require 5 days of ceftriaxone plus intravenous albumin.\n\n**A. Observe if nontender.** Abdominal tenderness appears in only 40% of spontaneous bacterial peritonitis cases.\n**B. Treat symptomatically without paracentesis.** Spontaneous bacterial peritonitis often presents without fever or leukocytosis. Delaying or skipping admission diagnostic paracentesis increases cirrhosis mortality.\n**C. Ceftriaxone after paracentesis.** Diagnostic paracentesis followed by ceftriaxone covers translocated enteric rods and streptococci (p. 2715).\n**D. Piperacillin-tazobactam for resistance.** Piperacillin-tazobactam and carbapenems are reserved for nosocomial infection or septic shock.",
+    "explanation": "**Intravenous ceftriaxone after diagnostic paracentesis treats community-acquired spontaneous bacterial peritonitis.** Roughly 60% of cases lack abdominal tenderness, so hospitalized cirrhotic patients with ascites need paracentesis within 12 hours. Ascitic neutrophils at or above 250 cells/µL require 5 days of ceftriaxone plus intravenous albumin.\n\n**A. Observe if nontender.** Abdominal tenderness appears in only 40% of spontaneous bacterial peritonitis cases.\n**B. Treat symptomatically without paracentesis.** Spontaneous bacterial peritonitis often presents without fever or leukocytosis. Delaying or skipping admission diagnostic paracentesis increases cirrhosis mortality.\n**C. Ceftriaxone after paracentesis.** Diagnostic paracentesis followed by ceftriaxone covers translocated enteric rods and streptococci (p. 2715).\n**D. Piperacillin-tazobactam for resistance.** Piperacillin-tazobactam and carbapenems are reserved for nosocomial infection or septic shock.\n\nTrap: Resistance concerns tempt toward piperacillin-tazobactam, but that is reserved for nosocomial infection or septic shock; community-acquired SBP is treated with ceftriaxone after paracentesis.",
     "optionRationales": [
       [
         {
@@ -270856,6 +270985,9 @@
             0
           ]
         ]
+      },
+      {
+        "text": "\nTrap: Resistance concerns tempt toward piperacillin-tazobactam, but that is reserved for nosocomial infection or septic shock; community-acquired SBP is treated with ceftriaxone after paracentesis."
       }
     ]
   },
@@ -270893,7 +271025,7 @@
     ],
     "edition": 8,
     "readerReference": "Hazzard 8e · ch. 78 · pp. 1216-1217",
-    "explanation": "**Venous duplex ultrasonography is the diagnostic test of choice for chronic venous insufficiency.** Symmetric brown hemosiderin hyperpigmentation in the gaiter area with forefoot sparing reflects sustained venous hypertension. Duplex ultrasound noninvasively detects obstruction, valvular incompetence, and pathologic superficial reflux lasting at least 0.5 seconds.\n\n**A. Duplex ultrasonography.** Duplex ultrasonography noninvasively demonstrates vein caliber, thrombus, valve incompetence, and venous reflux (pp. 1216-7).\n**B. C-ANCA and p-ANCA.** ANCA antibodies evaluate small-vessel vasculitis rather than chronic venous stasis skin changes. Vasculitis typically causes palpable purpura or pulmonary-renal disease instead of gaiter pigmentation.\n**C. Troponin levels.** Troponin detects acute myocardial injury and cannot evaluate chronic leg pigmentation.\n**D. Rheumatology consultation.** Specialist vasculitis workup is unnecessary for classic bilateral venous stasis hyperpigmentation.",
+    "explanation": "**Venous duplex ultrasonography is the diagnostic test of choice for chronic venous insufficiency.** Symmetric brown hemosiderin hyperpigmentation in the gaiter area with forefoot sparing reflects sustained venous hypertension. Duplex ultrasound noninvasively detects obstruction, valvular incompetence, and pathologic superficial reflux lasting at least 0.5 seconds.\n\n**A. Duplex ultrasonography.** Duplex ultrasonography noninvasively demonstrates vein caliber, thrombus, valve incompetence, and venous reflux (pp. 1216-7).\n**B. C-ANCA and p-ANCA.** ANCA antibodies evaluate small-vessel vasculitis rather than chronic venous stasis skin changes. Vasculitis typically causes palpable purpura or pulmonary-renal disease instead of gaiter pigmentation.\n**C. Troponin levels.** Troponin detects acute myocardial injury and cannot evaluate chronic leg pigmentation.\n**D. Rheumatology consultation.** Specialist vasculitis workup is unnecessary for classic bilateral venous stasis hyperpigmentation.\n\nTrap: Pigmented lower legs raise thoughts of vasculitis, but vasculitis gives palpable purpura; symmetric gaiter-area hemosiderin with forefoot sparing is venous stasis, confirmed by duplex.",
     "optionRationales": [
       [
         {
@@ -270947,6 +271079,9 @@
             0
           ]
         ]
+      },
+      {
+        "text": "\nTrap: Pigmented lower legs raise thoughts of vasculitis, but vasculitis gives palpable purpura; symmetric gaiter-area hemosiderin with forefoot sparing is venous stasis, confirmed by duplex."
       }
     ],
     "sourceOptionOrder": true
@@ -271206,7 +271341,7 @@
     "explanationIncomplete": false,
     "images": [],
     "edition": 8,
-    "explanation": "**Ceftazidime and cefepime share antipseudomonal activity for high-risk hospital-acquired pneumonia.** Ceftazidime is a third-generation antipseudomonal cephalosporin, whereas fourth-generation cefepime covers both Pseudomonas aeruginosa and gram-positive cocci. Neither agent covers anaerobes, MRSA, or atypical pathogens like Legionella.\n\n**A. Anaerobic coverage.** Neither cephalosporin treats anaerobes, which require metronidazole, clindamycin, a carbapenem, or beta-lactamase-inhibitor combinations.\n**B. MRSA coverage.** MRSA resists ceftazidime and cefepime, requiring vancomycin or linezolid when MRSA is suspected.\n**C. Pseudomonas coverage.** Ceftazidime and cefepime are antipseudomonal beta-lactams recommended for high-risk hospital-acquired pneumonia (p. 1688). Standard antipseudomonal dosing for either agent is 2 g intravenously every 8 hours.\n**D. Legionella coverage.** Legionella and atypical pathogens resist all beta-lactams and require macrolides or respiratory fluoroquinolones.",
+    "explanation": "**Ceftazidime and cefepime share antipseudomonal activity for high-risk hospital-acquired pneumonia.** Ceftazidime is a third-generation antipseudomonal cephalosporin, whereas fourth-generation cefepime covers both Pseudomonas aeruginosa and gram-positive cocci. Neither agent covers anaerobes, MRSA, or atypical pathogens like Legionella.\n\n**A. Anaerobic coverage.** Neither cephalosporin treats anaerobes, which require metronidazole, clindamycin, a carbapenem, or beta-lactamase-inhibitor combinations.\n**B. MRSA coverage.** MRSA resists ceftazidime and cefepime, requiring vancomycin or linezolid when MRSA is suspected.\n**C. Pseudomonas coverage.** Ceftazidime and cefepime are antipseudomonal beta-lactams recommended for high-risk hospital-acquired pneumonia (p. 1688). Standard antipseudomonal dosing for either agent is 2 g intravenously every 8 hours.\n**D. Legionella coverage.** Legionella and atypical pathogens resist all beta-lactams and require macrolides or respiratory fluoroquinolones.\n\nTrap: Cefepime's gram-positive cover makes MRSA tempting, but MRSA resists both drugs; what they share is antipseudomonal activity.",
     "optionRationales": [
       [
         {
@@ -271260,6 +271395,9 @@
             0
           ]
         ]
+      },
+      {
+        "text": "\nTrap: Cefepime's gram-positive cover makes MRSA tempting, but MRSA resists both drugs; what they share is antipseudomonal activity."
       }
     ]
   },
@@ -271293,7 +271431,7 @@
     "suppliedArticle": false,
     "explanationIncomplete": false,
     "images": [],
-    "explanation": "**Alongside statins, post-stent LV dysfunction requires DAPT, beta blocker, and ACE inhibitor or ARB.** Dual antiplatelet therapy with aspirin plus clopidogrel prevents stent thrombosis after anterior myocardial infarction. Neurohormonal blockade with a beta blocker and renin-angiotensin inhibitor reduces mortality and adverse remodeling.\n\n**A. Beta blocker, nitrates, aspirin.** Beta blocker, nitrates, and aspirin omit both clopidogrel and renin-angiotensin blockade.\n**B. ARB, beta blocker, clopidogrel.** Clopidogrel monotherapy without aspirin provides incomplete antiplatelet protection after recent coronary stenting.\n**C. Nitrates, ACE inhibitor, DAPT.** Substituting nitrates for a beta blocker omits mortality-reducing therapy in systolic dysfunction.\n**D. Beta blocker, ARB, DAPT.** Beta blocker, ARB, and DAPT protect both the coronary stent and failing ventricle (p. 2126).",
+    "explanation": "**Alongside statins, post-stent LV dysfunction requires DAPT, beta blocker, and ACE inhibitor or ARB.** Dual antiplatelet therapy with aspirin plus clopidogrel prevents stent thrombosis after anterior myocardial infarction. Neurohormonal blockade with a beta blocker and renin-angiotensin inhibitor reduces mortality and adverse remodeling.\n\n**A. Beta blocker, nitrates, aspirin.** Beta blocker, nitrates, and aspirin omit both clopidogrel and renin-angiotensin blockade.\n**B. ARB, beta blocker, clopidogrel.** Clopidogrel monotherapy without aspirin provides incomplete antiplatelet protection after recent coronary stenting.\n**C. Nitrates, ACE inhibitor, DAPT.** Substituting nitrates for a beta blocker omits mortality-reducing therapy in systolic dysfunction.\n**D. Beta blocker, ARB, DAPT.** Beta blocker, ARB, and DAPT protect both the coronary stent and failing ventricle (p. 2126).\n\nTrap: Nitrates with an ACE inhibitor and dual antiplatelet therapy looks complete, but swapping the beta blocker for nitrates drops a mortality-reducing drug in systolic dysfunction.",
     "optionRationales": [
       [
         {
@@ -271347,6 +271485,9 @@
             0
           ]
         ]
+      },
+      {
+        "text": "\nTrap: Nitrates with an ACE inhibitor and dual antiplatelet therapy looks complete, but swapping the beta blocker for nitrates drops a mortality-reducing drug in systolic dysfunction."
       }
     ]
   },
@@ -271471,7 +271612,7 @@
     "explanationIncomplete": false,
     "images": [],
     "edition": 8,
-    "explanation": "**Dofetilide and amiodarone are the antiarrhythmics usable for rhythm control in reduced ejection fraction.** Dronedarone and class Ic agents are contraindicated in ischemic cardiomyopathy with an ejection fraction of 35%. Initiate dofetilide inpatient with ECG, renal, potassium, and magnesium monitoring to limit torsades de pointes.\n\n**A. Dronedarone therapy.** Dronedarone is contraindicated in heart failure or reduced ejection fraction.\n**B. Dofetilide therapy.** Dofetilide is safe in reduced ejection fraction when initiated in hospital (p. 1201).\n**C. Flecainide therapy.** Flecainide is contraindicated in ischemic heart disease and reduced ejection fraction.\n**D. Propafenone therapy.** Propafenone is a class Ic agent contraindicated in structural heart disease.",
+    "explanation": "**Dofetilide and amiodarone are the antiarrhythmics usable for rhythm control in reduced ejection fraction.** Dronedarone and class Ic agents are contraindicated in ischemic cardiomyopathy with an ejection fraction of 35%. Initiate dofetilide inpatient with ECG, renal, potassium, and magnesium monitoring to limit torsades de pointes.\n\n**A. Dronedarone therapy.** Dronedarone is contraindicated in heart failure or reduced ejection fraction.\n**B. Dofetilide therapy.** Dofetilide is safe in reduced ejection fraction when initiated in hospital (p. 1201).\n**C. Flecainide therapy.** Flecainide is contraindicated in ischemic heart disease and reduced ejection fraction.\n**D. Propafenone therapy.** Propafenone is a class Ic agent contraindicated in structural heart disease.\n\nTrap: Dronedarone looks like the safer amiodarone-like choice, but it is contraindicated in heart failure or reduced ejection fraction; dofetilide, started in hospital, is safe.",
     "optionRationales": [
       [
         {
@@ -271525,6 +271666,9 @@
             0
           ]
         ]
+      },
+      {
+        "text": "\nTrap: Dronedarone looks like the safer amiodarone-like choice, but it is contraindicated in heart failure or reduced ejection fraction; dofetilide, started in hospital, is safe."
       }
     ]
   },
@@ -271651,7 +271795,7 @@
     "images": [
       "data/mcq/images/geri_2026_basic_q146.webp"
     ],
-    "explanation": "**Hypercalcemia cannot prolong the QT interval because high calcium shortens ventricular repolarization.** The ECG shows marked QT prolongation near 580 to 600 milliseconds, risking torsades de pointes. Hypothermia, quetiapine, ciprofloxacin, and hypocalcemia all delay repolarization and lengthen the QT interval.\n\n**A. Systemic hypothermia.** Systemic hypothermia slows ventricular repolarization and prolongs the QT interval. Sinus bradycardia and Osborn waves frequently accompany hypothermia on ECG.\n**B. Quetiapine therapy.** Quetiapine blocks cardiac potassium channels and prolongs the QT interval. Higher doses or concurrent electrolyte depletion further increase arrhythmia risk.\n**C. Ciprofloxacin therapy.** Fluoroquinolones like ciprofloxacin cause acquired QT prolongation and torsades de pointes.\n**D. Hypercalcemia shortens QT.** High calcium accelerates phase 2 repolarization and shortens the QT interval (p. 1875).",
+    "explanation": "**Hypercalcemia cannot prolong the QT interval because high calcium shortens ventricular repolarization.** The ECG shows marked QT prolongation near 580 to 600 milliseconds, risking torsades de pointes. Hypothermia, quetiapine, ciprofloxacin, and hypocalcemia all delay repolarization and lengthen the QT interval.\n\n**A. Systemic hypothermia.** Systemic hypothermia slows ventricular repolarization and prolongs the QT interval. Sinus bradycardia and Osborn waves frequently accompany hypothermia on ECG.\n**B. Quetiapine therapy.** Quetiapine blocks cardiac potassium channels and prolongs the QT interval. Higher doses or concurrent electrolyte depletion further increase arrhythmia risk.\n**C. Ciprofloxacin therapy.** Fluoroquinolones like ciprofloxacin cause acquired QT prolongation and torsades de pointes.\n**D. Hypercalcemia shortens QT.** High calcium accelerates phase 2 repolarization and shortens the QT interval (p. 1875).\n\nTrap: Hypothermia looks like the odd one out, but it slows repolarization and prolongs the QT; hypercalcemia does the opposite and shortens it.",
     "optionRationales": [
       [
         {
@@ -271705,6 +271849,9 @@
             0
           ]
         ]
+      },
+      {
+        "text": "\nTrap: Hypothermia looks like the odd one out, but it slows repolarization and prolongs the QT; hypercalcemia does the opposite and shortens it."
       }
     ]
   },
@@ -272009,7 +272156,7 @@
     "suppliedArticle": false,
     "explanationIncomplete": false,
     "images": [],
-    "explanation": "**Pupillary light reactivity is excluded from the standard Glasgow Coma Scale score.** The standard scale sums eye opening (1–4), verbal response (1–5), and motor response (1–6). Eye opening to speech (3), confused speech (4), and localizing pain (5) total 12.\n\n**A. Pupillary light reaction.** Pupil reactivity is a brainstem sign omitted from the standard three-domain GCS sum (p. 2292). Reactive pupils therefore contributed zero points to the rise from 4 to 12.\n**B. Verbal response.** Confused, disoriented conversation scores 4 out of 5 verbal points. Verbal improvement directly raised this patient's total Glasgow Coma Scale score.\n**C. Motor response to pain.** Reaching toward a painful stimulus represents localization and scores 5 of 6 points.\n**D. Eye opening to stimulus.** Opening eyes to verbal command scores 3 out of 4 points. Eye opening combined with verbal and motor scores to reach 12.",
+    "explanation": "**Pupillary light reactivity is excluded from the standard Glasgow Coma Scale score.** The standard scale sums eye opening (1–4), verbal response (1–5), and motor response (1–6). Eye opening to speech (3), confused speech (4), and localizing pain (5) total 12.\n\n**A. Pupillary light reaction.** Pupil reactivity is a brainstem sign omitted from the standard three-domain GCS sum (p. 2292). Reactive pupils therefore contributed zero points to the rise from 4 to 12.\n**B. Verbal response.** Confused, disoriented conversation scores 4 out of 5 verbal points. Verbal improvement directly raised this patient's total Glasgow Coma Scale score.\n**C. Motor response to pain.** Reaching toward a painful stimulus represents localization and scores 5 of 6 points.\n**D. Eye opening to stimulus.** Opening eyes to verbal command scores 3 out of 4 points. Eye opening combined with verbal and motor scores to reach 12.\n\nTrap: Reactive pupils feel like part of a coma score, but the standard GCS sums only eye opening, verbal and motor responses; pupils are a separate brainstem sign.",
     "optionRationales": [
       [
         {
@@ -272063,6 +272210,9 @@
             0
           ]
         ]
+      },
+      {
+        "text": "\nTrap: Reactive pupils feel like part of a coma score, but the standard GCS sums only eye opening, verbal and motor responses; pupils are a separate brainstem sign."
       }
     ]
   },
