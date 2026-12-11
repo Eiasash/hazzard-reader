@@ -454,7 +454,7 @@
       1
     ],
     "t": "2024-May-Subspec",
-    "explanation": "**Diabetic nephropathy is the most common cause of nephrotic syndrome in adults overall.** Biopsy series undercount diabetes because typical diabetic nephropathy rarely undergoes renal biopsy. Among biopsied older adults with isolated nephrotic syndrome, membranous nephropathy predominates.\n\n**A. Minimal change disease.** Minimal change disease causes most childhood nephrotic syndrome but only 10%–15% in adults.\n**B. Diabetic nephropathy.** Diabetic nephropathy is the leading cause of nephrotic syndrome across adults (p. 1285-1286).\n**C. Proliferative glomerulonephritis.** Proliferative glomerulonephritis is an uncommon biopsy finding in older-adult nephrotic syndrome.\n**D. Membranous nephropathy.** Membranous nephropathy is the commonest biopsy finding in older-adult isolated nephrotic syndrome.",
+    "explanation": "**Diabetic nephropathy is the most common cause of nephrotic syndrome in adults overall.** Biopsy series undercount diabetes because typical diabetic nephropathy rarely undergoes renal biopsy. Among biopsied older adults with isolated nephrotic syndrome, membranous nephropathy predominates.\n\n**A. Minimal change disease.** Minimal change disease causes most childhood nephrotic syndrome but only 10%–15% in adults.\n**B. Diabetic nephropathy.** Diabetic nephropathy is the leading cause of nephrotic syndrome across adults (p. 1285-1286).\n**C. Proliferative glomerulonephritis.** Proliferative glomerulonephritis is an uncommon biopsy finding in older-adult nephrotic syndrome.\n**D. Membranous nephropathy.** Membranous nephropathy is the commonest biopsy finding in older-adult isolated nephrotic syndrome.\n\nTrap: Membranous nephropathy is the classic older-adult answer, but it leads only among biopsied isolated nephrotic syndrome; diabetic nephropathy, rarely biopsied, is the most common cause overall.",
     "ref": "Hazzard 8e · p. 1285-1286",
     "images": [],
     "topic": 24,
@@ -520,6 +520,9 @@
             0
           ]
         ]
+      },
+      {
+        "text": "\nTrap: Membranous nephropathy is the classic older-adult answer, but it leads only among biopsied isolated nephrotic syndrome; diabetic nephropathy, rarely biopsied, is the most common cause overall."
       }
     ]
   },
@@ -202352,7 +202355,7 @@
       3
     ],
     "t": "2024-May-Subspec",
-    "explanation": "**Each listed antibiotic fits severe COPD with bronchiectasis depending on severity and resistant pathogens.** Repeated hospitalizations raise risks for Pseudomonas aeruginosa and ESBL-producing Enterobacteriaceae alongside typical COPD pathogens. Because severity, pneumonia status, and prior sputum cultures are unspecified, every listed agent has a valid indication.\n\n**A. Ertapenem (Invanz).** Ertapenem reliably treats ESBL-producing Enterobacteriaceae in frail or hospitalized severe pneumonia patients (p. 1682-1683). Ertapenem lacks activity against Pseudomonas aeruginosa, so cultures should guide ongoing therapy.\n**B. Amoxicillin with clavulanate.** Amoxicillin with clavulanate treats moderate COPD exacerbations without respiratory failure and non-severe pneumonia (p. 1682-1683).\n**C. Ceftriaxone (Rocephine).** Ceftriaxone covers severe COPD exacerbations and inpatient pneumonia alongside a macrolide or fluoroquinolone (p. 1682-1683).\n**D. Ciprofloxacin for Pseudomonas.** Ciprofloxacin provides oral antipseudomonal coverage for COPD exacerbations with Pseudomonas risk factors (p. 1682-1683). Clinicians should obtain sputum cultures and add an antipseudomonal beta-lactam for severe illness.",
+    "explanation": "**Each listed antibiotic fits severe COPD with bronchiectasis depending on severity and resistant pathogens.** Repeated hospitalizations raise risks for Pseudomonas aeruginosa and ESBL-producing Enterobacteriaceae alongside typical COPD pathogens. Because severity, pneumonia status, and prior sputum cultures are unspecified, every listed agent has a valid indication.\n\n**A. Ertapenem (Invanz).** Ertapenem reliably treats ESBL-producing Enterobacteriaceae in frail or hospitalized severe pneumonia patients (p. 1682-1683). Ertapenem lacks activity against Pseudomonas aeruginosa, so cultures should guide ongoing therapy.\n**B. Amoxicillin with clavulanate.** Amoxicillin with clavulanate treats moderate COPD exacerbations without respiratory failure and non-severe pneumonia (p. 1682-1683).\n**C. Ceftriaxone (Rocephine).** Ceftriaxone covers severe COPD exacerbations and inpatient pneumonia alongside a macrolide or fluoroquinolone (p. 1682-1683).\n**D. Ciprofloxacin for Pseudomonas.** Ciprofloxacin provides oral antipseudomonal coverage for COPD exacerbations with Pseudomonas risk factors (p. 1682-1683). Clinicians should obtain sputum cultures and add an antipseudomonal beta-lactam for severe illness.\n\nTrap: Ertapenem looks attractive for a repeatedly hospitalized COPD patient, but it lacks Pseudomonas activity, the very risk that repeated admissions and bronchiectasis raise; sputum cultures should guide therapy.",
     "ref": "Hazzard 8e · p. 1682-1683 · Table 105-2,105-3",
     "images": [],
     "topic": 21,
@@ -202421,6 +202424,9 @@
             0
           ]
         ]
+      },
+      {
+        "text": "\nTrap: Ertapenem looks attractive for a repeatedly hospitalized COPD patient, but it lacks Pseudomonas activity, the very risk that repeated admissions and bronchiectasis raise; sputum cultures should guide therapy."
       }
     ]
   },
@@ -203002,7 +203008,7 @@
       2
     ],
     "t": "2024-May-Subspec",
-    "explanation": "**Clozapine carries roughly a 1% agranulocytosis risk, requiring weekly blood counts for 6 months.** Quetiapine causes sedation and orthostasis, olanzapine causes weight gain, and haloperidol carries high extrapyramidal risk. Aripiprazole causes nausea and sedation with lower extrapyramidal risk.\n\n**A. Quetiapine causing arousal.** Quetiapine causes sedation rather than arousal. Additional key risks include orthostatic hypotension, moderate weight gain, and anticholinergic effects.\n**B. Olanzapine causing weight loss.** Olanzapine carries a high risk of weight gain rather than weight loss.\n**C. Clozapine causing neutropenia.** Clozapine can drop neutrophils to life-threatening agranulocytosis, requiring strict hematologic monitoring (p. 889).\n**D. Haloperidol causing nausea.** Nausea is characteristically listed for aripiprazole rather than haloperidol. Haloperidol primarily causes extrapyramidal symptoms, sedation, orthostatic hypotension, and seizures.",
+    "explanation": "**Clozapine carries roughly a 1% agranulocytosis risk, requiring weekly blood counts for 6 months.** Quetiapine causes sedation and orthostasis, olanzapine causes weight gain, and haloperidol carries high extrapyramidal risk. Aripiprazole causes nausea and sedation with lower extrapyramidal risk.\n\n**A. Quetiapine causing arousal.** Quetiapine causes sedation rather than arousal. Additional key risks include orthostatic hypotension, moderate weight gain, and anticholinergic effects.\n**B. Olanzapine causing weight loss.** Olanzapine carries a high risk of weight gain rather than weight loss.\n**C. Clozapine causing neutropenia.** Clozapine can drop neutrophils to life-threatening agranulocytosis, requiring strict hematologic monitoring (p. 889).\n**D. Haloperidol causing nausea.** Nausea is characteristically listed for aripiprazole rather than haloperidol. Haloperidol primarily causes extrapyramidal symptoms, sedation, orthostatic hypotension, and seizures.\n\nTrap: Each option names a real side-effect domain but reverses it: quetiapine sedates rather than arouses and olanzapine causes weight gain; clozapine's neutropenia is the true pairing.",
     "ref": "Hazzard 8e · p. 889",
     "images": [],
     "topic": 8,
@@ -203073,6 +203079,9 @@
             0
           ]
         ]
+      },
+      {
+        "text": "\nTrap: Each option names a real side-effect domain but reverses it: quetiapine sedates rather than arouses and olanzapine causes weight gain; clozapine's neutropenia is the true pairing."
       }
     ]
   },
@@ -203275,7 +203284,7 @@
       0
     ],
     "t": "2024-May-Subspec",
-    "explanation": "**Benzodiazepines are first-line treatment for alcohol withdrawal delirium, given parenterally when oral therapy fails.** Although usually avoided in general delirium, benzodiazepines treat withdrawal agitation and prevent seizures. Antipsychotics are not recommended here, and dexmedetomidine is reserved for refractory cases.\n\n**A. Intravenous lorazepam.** Intravenous lorazepam is a short-acting benzodiazepine treating alcohol withdrawal when oral dosing fails (p. 889).\n**B. Intravenous dexmedetomidine.** Dexmedetomidine is reserved for withdrawal refractory to high-dose benzodiazepines.\n**C. Intramuscular haloperidol.** Antipsychotics treat ordinary refractory delirium but do not address alcohol withdrawal.\n**D. Intramuscular olanzapine.** Like other antipsychotics, olanzapine is not recommended for alcohol withdrawal. Olanzapine fails to treat the underlying cause and risks seizures.",
+    "explanation": "**Benzodiazepines are first-line treatment for alcohol withdrawal delirium, given parenterally when oral therapy fails.** Although usually avoided in general delirium, benzodiazepines treat withdrawal agitation and prevent seizures. Antipsychotics are not recommended here, and dexmedetomidine is reserved for refractory cases.\n\n**A. Intravenous lorazepam.** Intravenous lorazepam is a short-acting benzodiazepine treating alcohol withdrawal when oral dosing fails (p. 889).\n**B. Intravenous dexmedetomidine.** Dexmedetomidine is reserved for withdrawal refractory to high-dose benzodiazepines.\n**C. Intramuscular haloperidol.** Antipsychotics treat ordinary refractory delirium but do not address alcohol withdrawal.\n**D. Intramuscular olanzapine.** Like other antipsychotics, olanzapine is not recommended for alcohol withdrawal. Olanzapine fails to treat the underlying cause and risks seizures.\n\nTrap: Haloperidol is the reflex for agitated delirium, but it does not treat alcohol withdrawal; parenteral benzodiazepines are first-line and also prevent seizures.",
     "ref": "Hazzard 8e · p. 889",
     "images": [],
     "topic": 5,
@@ -203341,6 +203350,9 @@
             0
           ]
         ]
+      },
+      {
+        "text": "\nTrap: Haloperidol is the reflex for agitated delirium, but it does not treat alcohol withdrawal; parenteral benzodiazepines are first-line and also prevent seizures."
       }
     ]
   },
@@ -203932,7 +203944,7 @@
       2
     ],
     "t": "2024-May-Subspec",
-    "explanation": "**Atrial fibrillation with moderate-to-severe mitral stenosis requires warfarin regardless of CHA₂DS₂-VASc score.** Warfarin targets an INR of 2.0–3.0 in rheumatic mitral stenosis, whereas DOACs are contraindicated. Renal impairment does not override this valve-based contraindication.\n\n**A. Apixaban 5 mg twice daily.** DOACs are contraindicated in moderate-to-severe mitral stenosis despite apixaban renal safety.\n**B. Rivaroxaban 15 mg daily.** Rivaroxaban 15 mg daily applies to nonvalvular atrial fibrillation with reduced renal clearance.\n**C. Warfarin with INR monitoring.** Warfarin targeting INR 2.0–3.0 is indicated for atrial fibrillation with moderate-to-severe mitral stenosis (p. 1203).\n**D. No anticoagulation below 3.** Valvular atrial fibrillation requires anticoagulation regardless of the CHA₂DS₂-VASc score. Female sex, age 65–74, and hypertension already total 3 points.",
+    "explanation": "**Atrial fibrillation with moderate-to-severe mitral stenosis requires warfarin regardless of CHA₂DS₂-VASc score.** Warfarin targets an INR of 2.0–3.0 in rheumatic mitral stenosis, whereas DOACs are contraindicated. Renal impairment does not override this valve-based contraindication.\n\n**A. Apixaban 5 mg twice daily.** DOACs are contraindicated in moderate-to-severe mitral stenosis despite apixaban renal safety.\n**B. Rivaroxaban 15 mg daily.** Rivaroxaban 15 mg daily applies to nonvalvular atrial fibrillation with reduced renal clearance.\n**C. Warfarin with INR monitoring.** Warfarin targeting INR 2.0–3.0 is indicated for atrial fibrillation with moderate-to-severe mitral stenosis (p. 1203).\n**D. No anticoagulation below 3.** Valvular atrial fibrillation requires anticoagulation regardless of the CHA₂DS₂-VASc score. Female sex, age 65–74, and hypertension already total 3 points.\n\nTrap: Apixaban's renal safety at a GFR of 29 makes it attractive, but DOACs are contraindicated in moderate-to-severe mitral stenosis; warfarin is required.",
     "ref": "Hazzard 8e · p. 1203 · Table 77-8",
     "images": [],
     "topic": 41,
@@ -203998,6 +204010,9 @@
             0
           ]
         ]
+      },
+      {
+        "text": "\nTrap: Apixaban's renal safety at a GFR of 29 makes it attractive, but DOACs are contraindicated in moderate-to-severe mitral stenosis; warfarin is required."
       }
     ]
   },
@@ -204017,7 +204032,7 @@
       3
     ],
     "t": "2024-May-Subspec",
-    "explanation": "**Deep, heavily draining wounds with cavities require an absorbent alginate filler under a secondary dressing.** Dressing choice matches exudate volume and wound depth. Alginates absorb heavy exudate, pack dead space without trauma on removal, and are avoided in dry wounds.\n\n**A. Hydrocolloid dressing.** Hydrocolloids handle only low-to-moderate exudate and cannot pack deep cavities.\n**B. Honey dressing.** Medical-grade honey provides antimicrobial activity against bioburden and wound biofilm. Honey dressings neither absorb heavy drainage nor fill deep cavities.\n**C. Hydrogel dressing.** Hydrogels add moisture to dry wounds to promote autolytic debridement.\n**D. Alginate dressing.** Alginate absorbs heavy exudate while maintaining a moist wound bed (p. 693-694). Alginate rope fills deep cavities and lifts out without trauma.",
+    "explanation": "**Deep, heavily draining wounds with cavities require an absorbent alginate filler under a secondary dressing.** Dressing choice matches exudate volume and wound depth. Alginates absorb heavy exudate, pack dead space without trauma on removal, and are avoided in dry wounds.\n\n**A. Hydrocolloid dressing.** Hydrocolloids handle only low-to-moderate exudate and cannot pack deep cavities.\n**B. Honey dressing.** Medical-grade honey provides antimicrobial activity against bioburden and wound biofilm. Honey dressings neither absorb heavy drainage nor fill deep cavities.\n**C. Hydrogel dressing.** Hydrogels add moisture to dry wounds to promote autolytic debridement.\n**D. Alginate dressing.** Alginate absorbs heavy exudate while maintaining a moist wound bed (p. 693-694). Alginate rope fills deep cavities and lifts out without trauma.\n\nTrap: Hydrocolloid is a familiar moist dressing, but it handles only low-to-moderate exudate and cannot pack deep cavities; alginate absorbs heavy drainage and fills dead space.",
     "ref": "Hazzard 8e · p. 693-694 · Table 46-2",
     "images": [],
     "topic": 10,
@@ -204093,6 +204108,9 @@
             0
           ]
         ]
+      },
+      {
+        "text": "\nTrap: Hydrocolloid is a familiar moist dressing, but it handles only low-to-moderate exudate and cannot pack deep cavities; alginate absorbs heavy drainage and fills dead space."
       }
     ]
   },
@@ -204309,7 +204327,7 @@
       3
     ],
     "t": "2024-May-Subspec",
-    "explanation": "**Calcium, oral iron, and proton-pump inhibitors impair levothyroxine absorption, whereas carbamazepine accelerates hepatic clearance.** When TSH rises on a stable dose, assess adherence first and then review interfering drugs. Both impaired intestinal absorption and accelerated hepatic metabolism require higher levothyroxine doses.\n\n**A. Starting carbamazepine.** Carbamazepine raises levothyroxine requirements by inducing hepatic enzymes and accelerating hormone clearance (p. 1553).\n**B. Adding calcium carbonate.** Calcium carbonate binds levothyroxine inside the gastrointestinal tract (p. 1553). Binding impairs absorption, requiring separated dosing or higher levothyroxine doses.\n**C. Adding oral iron.** Oral iron binds levothyroxine in the gut, reducing the absorbed fraction (p. 1553).\n**D. Adding esomeprazole.** Proton-pump inhibitors impair levothyroxine absorption, likely because gastric acid facilitates dissolution (p. 1553).",
+    "explanation": "**Calcium, oral iron, and proton-pump inhibitors impair levothyroxine absorption, whereas carbamazepine accelerates hepatic clearance.** When TSH rises on a stable dose, assess adherence first and then review interfering drugs. Both impaired intestinal absorption and accelerated hepatic metabolism require higher levothyroxine doses.\n\n**A. Starting carbamazepine.** Carbamazepine raises levothyroxine requirements by inducing hepatic enzymes and accelerating hormone clearance (p. 1553).\n**B. Adding calcium carbonate.** Calcium carbonate binds levothyroxine inside the gastrointestinal tract (p. 1553). Binding impairs absorption, requiring separated dosing or higher levothyroxine doses.\n**C. Adding oral iron.** Oral iron binds levothyroxine in the gut, reducing the absorbed fraction (p. 1553).\n**D. Adding esomeprazole.** Proton-pump inhibitors impair levothyroxine absorption, likely because gastric acid facilitates dissolution (p. 1553).\n\nTrap: Carbamazepine does not touch absorption, so it looks out of place, but it raises levothyroxine requirements by speeding hepatic clearance, just as calcium, iron and PPIs do by blocking absorption.",
     "ref": "Hazzard 8e · p. 1553 · Table 98-7",
     "images": [],
     "topic": 23,
@@ -204378,6 +204396,9 @@
             0
           ]
         ]
+      },
+      {
+        "text": "\nTrap: Carbamazepine does not touch absorption, so it looks out of place, but it raises levothyroxine requirements by speeding hepatic clearance, just as calcium, iron and PPIs do by blocking absorption."
       }
     ]
   },
@@ -204485,7 +204506,7 @@
       1
     ],
     "t": "2024-May-Subspec",
-    "explanation": "**Smoking cessation and walking beyond pain onset maximize walking distance in peripheral arterial disease.** Supervised 30-minute sessions three times weekly improve walking distance by 50% to 200%. Antiplatelets and statins prevent cardiovascular events rather than directly increasing ambulation.\n\n**A. Two weeks of leg elevation.** Prolonged rest causes physical deconditioning and never lengthens claudication walking distance.\n**B. Smoking cessation and walking exercise.** Smoking cessation and supervised walking exercise produce the largest sustainable walking gain (p. 1211).\n**C. Aspirin plus atorvastatin.** Aspirin and atorvastatin are mandatory to reduce cardiovascular events in arterial disease.\n**D. Full-dose apixaban.** Full-dose anticoagulation without atrial fibrillation adds bleeding risk without net benefit.",
+    "explanation": "**Smoking cessation and walking beyond pain onset maximize walking distance in peripheral arterial disease.** Supervised 30-minute sessions three times weekly improve walking distance by 50% to 200%. Antiplatelets and statins prevent cardiovascular events rather than directly increasing ambulation.\n\n**A. Two weeks of leg elevation.** Prolonged rest causes physical deconditioning and never lengthens claudication walking distance.\n**B. Smoking cessation and walking exercise.** Smoking cessation and supervised walking exercise produce the largest sustainable walking gain (p. 1211).\n**C. Aspirin plus atorvastatin.** Aspirin and atorvastatin are mandatory to reduce cardiovascular events in arterial disease.\n**D. Full-dose apixaban.** Full-dose anticoagulation without atrial fibrillation adds bleeding risk without net benefit.\n\nTrap: Aspirin and a statin are mandatory in arterial disease, which makes them look like the answer, but they prevent cardiovascular events rather than lengthen walking distance; smoking cessation and walking beyond pain do.",
     "ref": "Hazzard 8e · p. 1211",
     "images": [],
     "topic": 17,
@@ -204559,6 +204580,9 @@
             0
           ]
         ]
+      },
+      {
+        "text": "\nTrap: Aspirin and a statin are mandatory in arterial disease, which makes them look like the answer, but they prevent cardiovascular events rather than lengthen walking distance; smoking cessation and walking beyond pain do."
       }
     ]
   },
@@ -204578,7 +204602,7 @@
       2
     ],
     "t": "2024-May-Subspec",
-    "explanation": "**Normal aging reduces FEV1 more than FVC, causing the FEV1/FVC ratio to decline.** Bronchial thickening, increased smooth-muscle tone, and diaphragmatic weakness lower FEV1 faster than FVC. Total lung capacity remains relatively constant, while residual volume increases and diffusing capacity (DLCO) declines.\n\n**A. Unchanged FEV1.** FEV1 declines steadily after its adult peak from bronchial thickening and diaphragmatic weakness.\n**B. Decreased total lung capacity.** Total lung capacity stays relatively constant with normal aging. Reduced elastic recoil raises total lung capacity, while a stiffer chest wall lowers it.\n**C. Decreased FEV1/FVC ratio.** Aging lowers both lung volumes, but FEV1 falls more steeply than FVC (p. 1231).\n**D. Unchanged DLCO.** Diffusing capacity (DLCO) declines with age from alveolar capillary loss and ventilation-perfusion mismatch.\n\nReference · Hazzard 8e, pp. 1230–1231, 1237–1238, Table 81-1. Harrison 22e, p. 2254, Figure 303-4. Sharma 2006, Clin Interv Aging.",
+    "explanation": "**Normal aging reduces FEV1 more than FVC, causing the FEV1/FVC ratio to decline.** Bronchial thickening, increased smooth-muscle tone, and diaphragmatic weakness lower FEV1 faster than FVC. Total lung capacity remains relatively constant, while residual volume increases and diffusing capacity (DLCO) declines.\n\n**A. Unchanged FEV1.** FEV1 declines steadily after its adult peak from bronchial thickening and diaphragmatic weakness.\n**B. Decreased total lung capacity.** Total lung capacity stays relatively constant with normal aging. Reduced elastic recoil raises total lung capacity, while a stiffer chest wall lowers it.\n**C. Decreased FEV1/FVC ratio.** Aging lowers both lung volumes, but FEV1 falls more steeply than FVC (p. 1231).\n**D. Unchanged DLCO.** Diffusing capacity (DLCO) declines with age from alveolar capillary loss and ventilation-perfusion mismatch.\n\nTrap: Lungs shrinking with age sounds intuitive, but total lung capacity stays relatively constant, as lost elastic recoil offsets a stiffer chest wall.\n\nReference · Hazzard 8e, pp. 1230–1231, 1237–1238, Table 81-1. Harrison 22e, p. 2254, Figure 303-4. Sharma 2006, Clin Interv Aging.",
     "ref": "Hazzard 8e · p. 1231",
     "images": [],
     "topic": 0,
@@ -204644,6 +204668,9 @@
             0
           ]
         ]
+      },
+      {
+        "text": "\nTrap: Lungs shrinking with age sounds intuitive, but total lung capacity stays relatively constant, as lost elastic recoil offsets a stiffer chest wall."
       },
       {
         "text": "\nReference · Hazzard 8e, pp. 1230–1231, 1237–1238, Table 81-1. Harrison 22e, p. 2254, Figure 303-4. Sharma 2006, Clin Interv Aging."
@@ -204938,7 +204965,7 @@
       3
     ],
     "t": "2024-May-Subspec",
-    "explanation": "**Teriparatide was classically limited to two years because high doses caused osteosarcoma in rats.** European and Israeli labeling retains the 24-month limit, whereas some updated labels permit longer courses for persistent high fracture risk. Unlike bisphosphonates, denosumab does not deposit in bone, and raloxifene protects the spine rather than the hip.\n\n**A. Raloxifene hip protection.** Raloxifene reduces vertebral fractures but has no proven hip fracture protection. Hip fracture reduction is demonstrated with zoledronic acid and denosumab rather than selective estrogen modulators.\n**B. Denosumab bone persistence.** Denosumab does not deposit in bone matrix, unlike bisphosphonates. Stopping denosumab triggers rapid rebound bone loss and vertebral fractures unless bridged to a bisphosphonate.\n**C. Zoledronic jaw osteonecrosis.** Osteonecrosis of the jaw is extremely rare at osteoporosis zoledronic acid doses. Jaw osteonecrosis affects under 1 in 10,000 osteoporosis patients and occurs mainly with high-dose oncology regimens.\n**D. Teriparatide two-year limit.** Prolonged high-dose PTH caused rodent osteosarcoma, establishing the classic two-year teriparatide limit (p. 776). After completing teriparatide, patients transition to antiresorptive therapy to preserve gained bone density.",
+    "explanation": "**Teriparatide was classically limited to two years because high doses caused osteosarcoma in rats.** European and Israeli labeling retains the 24-month limit, whereas some updated labels permit longer courses for persistent high fracture risk. Unlike bisphosphonates, denosumab does not deposit in bone, and raloxifene protects the spine rather than the hip.\n\n**A. Raloxifene hip protection.** Raloxifene reduces vertebral fractures but has no proven hip fracture protection. Hip fracture reduction is demonstrated with zoledronic acid and denosumab rather than selective estrogen modulators.\n**B. Denosumab bone persistence.** Denosumab does not deposit in bone matrix, unlike bisphosphonates. Stopping denosumab triggers rapid rebound bone loss and vertebral fractures unless bridged to a bisphosphonate.\n**C. Zoledronic jaw osteonecrosis.** Osteonecrosis of the jaw is extremely rare at osteoporosis zoledronic acid doses. Jaw osteonecrosis affects under 1 in 10,000 osteoporosis patients and occurs mainly with high-dose oncology regimens.\n**D. Teriparatide two-year limit.** Prolonged high-dose PTH caused rodent osteosarcoma, establishing the classic two-year teriparatide limit (p. 776). After completing teriparatide, patients transition to antiresorptive therapy to preserve gained bone density.\n\nTrap: A lasting effect after stopping is true of bisphosphonates, not denosumab; denosumab does not deposit in bone, and stopping it triggers rapid rebound bone loss.",
     "ref": "Hazzard 8e · p. 776",
     "images": [],
     "topic": 15,
@@ -205004,6 +205031,9 @@
             0
           ]
         ]
+      },
+      {
+        "text": "\nTrap: A lasting effect after stopping is true of bisphosphonates, not denosumab; denosumab does not deposit in bone, and stopping it triggers rapid rebound bone loss."
       }
     ]
   },
@@ -205112,7 +205142,7 @@
       2
     ],
     "t": "2024-May-Subspec",
-    "explanation": "**SARS-CoV-2 enters human respiratory cells by binding the angiotensin-converting enzyme 2 receptor.** The enveloped positive-strand RNA coronavirus has a zoonotic origin and spreads mainly via respiratory droplets and aerosols. High upper airway replication drives early peak viral shedding and frequent presymptomatic transmission.\n\n**A. DNA virus family.** Coronaviruses are enveloped positive-sense single-stranded RNA viruses, not DNA viruses.\n**B. Anthroponotic transmission.** Anthroponotic transmission describes pathogens originating in a human reservoir. Pandemic spread is human-to-human, yet SARS-CoV-2 originated from a zoonotic bat reservoir.\n**C. Entry via ACE2 receptors.** Host protease TMPRSS2 primes the spike protein to bind human ACE2 receptors (p. 1737-1738).\n**D. Urine and semen, not stool.** Prolonged SARS-CoV-2 viral shedding occurs frequently in stool samples. Fecal-oral spread, however, has not been established as a major transmission route.",
+    "explanation": "**SARS-CoV-2 enters human respiratory cells by binding the angiotensin-converting enzyme 2 receptor.** The enveloped positive-strand RNA coronavirus has a zoonotic origin and spreads mainly via respiratory droplets and aerosols. High upper airway replication drives early peak viral shedding and frequent presymptomatic transmission.\n\n**A. DNA virus family.** Coronaviruses are enveloped positive-sense single-stranded RNA viruses, not DNA viruses.\n**B. Anthroponotic transmission.** Anthroponotic transmission describes pathogens originating in a human reservoir. Pandemic spread is human-to-human, yet SARS-CoV-2 originated from a zoonotic bat reservoir.\n**C. Entry via ACE2 receptors.** Host protease TMPRSS2 primes the spike protein to bind human ACE2 receptors (p. 1737-1738).\n**D. Urine and semen, not stool.** Prolonged SARS-CoV-2 viral shedding occurs frequently in stool samples. Fecal-oral spread, however, has not been established as a major transmission route.\n\nTrap: Human-to-human spread makes anthroponotic sound right, but the term means a human reservoir, and SARS-CoV-2 originated from a zoonotic bat reservoir.",
     "ref": "Hazzard 8e · p. 1737-1738",
     "images": [],
     "topic": 27,
@@ -205178,6 +205208,9 @@
             0
           ]
         ]
+      },
+      {
+        "text": "\nTrap: Human-to-human spread makes anthroponotic sound right, but the term means a human reservoir, and SARS-CoV-2 originated from a zoonotic bat reservoir."
       }
     ]
   },
@@ -206228,7 +206261,7 @@
       0
     ],
     "t": "2024-May-Subspec",
-    "explanation": "**Empagliflozin lowers cardiovascular death or hospitalization in HFpEF, driven by fewer admissions.** No pharmacologic trial in preserved ejection fraction has conclusively reduced all-cause mortality alone. SGLT2 inhibitors are recommended in HFpEF regardless of diabetes status.\n\n**A. Empagliflozin reduces admissions and mortality.** Empagliflozin 10 mg daily lowered the composite cardiovascular death or hospitalization endpoint (p. 1186-1187).\n**B. Candesartan reduces mortality only.** Candesartan in CHARM-Preserved reduced heart-failure hospitalizations by 16% without lowering cardiovascular death.\n**C. Beta blockers improve prognosis.** Beta blockers showed no prognostic benefit in HFpEF with ejection fraction ≥50%.\n**D. Digoxin reduces admissions and mortality.** Digoxin showed no mortality reduction in HFpEF and only a nonsignificant hospitalization trend.\n\nReference · Hazzard 8e, pp. 1184–1188, Table 76-11. Harrison 22e, pp. 1987–1988. Anker et al. EMPEROR-Preserved, N Engl J Med 2021.",
+    "explanation": "**Empagliflozin lowers cardiovascular death or hospitalization in HFpEF, driven by fewer admissions.** No pharmacologic trial in preserved ejection fraction has conclusively reduced all-cause mortality alone. SGLT2 inhibitors are recommended in HFpEF regardless of diabetes status.\n\n**A. Empagliflozin reduces admissions and mortality.** Empagliflozin 10 mg daily lowered the composite cardiovascular death or hospitalization endpoint (p. 1186-1187).\n**B. Candesartan reduces mortality only.** Candesartan in CHARM-Preserved reduced heart-failure hospitalizations by 16% without lowering cardiovascular death.\n**C. Beta blockers improve prognosis.** Beta blockers showed no prognostic benefit in HFpEF with ejection fraction ≥50%.\n**D. Digoxin reduces admissions and mortality.** Digoxin showed no mortality reduction in HFpEF and only a nonsignificant hospitalization trend.\n\nTrap: Candesartan is easily remembered the wrong way round: in CHARM-Preserved it reduced heart-failure hospitalizations by 16% without lowering cardiovascular death.\n\nReference · Hazzard 8e, pp. 1184–1188, Table 76-11. Harrison 22e, pp. 1987–1988. Anker et al. EMPEROR-Preserved, N Engl J Med 2021.",
     "ref": "Hazzard 8e · p. 1186-1187",
     "images": [],
     "topic": 18,
@@ -206300,6 +206333,9 @@
             0
           ]
         ]
+      },
+      {
+        "text": "\nTrap: Candesartan is easily remembered the wrong way round: in CHARM-Preserved it reduced heart-failure hospitalizations by 16% without lowering cardiovascular death."
       },
       {
         "text": "\nReference · Hazzard 8e, pp. 1184–1188, Table 76-11. Harrison 22e, pp. 1987–1988. Anker et al. EMPEROR-Preserved, N Engl J Med 2021."
@@ -206412,7 +206448,7 @@
       3
     ],
     "t": "2024-May-Subspec",
-    "explanation": "**Screen every patient for latent tuberculosis before starting anti-TNF therapy using Mantoux or IGRA.** TNF blockade disrupts granulomas and risks reactivating latent tuberculosis or fungal infections. Baseline viral hepatitis screening, especially hepatitis B, is also required before initiating therapy.\n\n**A. Echocardiography.** Anti-TNF therapy is contraindicated in severe NYHA class III or IV heart failure.\n**B. Pulmonary function tests.** Spirometry evaluates airflow and restriction, which remain normal in latent tuberculosis. Pulmonary function testing is reserved for dyspnea or suspected interstitial lung disease.\n**C. Coagulation tests.** Clotting studies evaluate bleeding risk rather than latent or reactivating infections. Coagulation testing belongs before invasive procedures or in patients with bleeding histories.\n**D. Mantoux tuberculin skin test.** Mantoux skin testing detects latent tuberculosis before initiating TNF blockade (p. 1617). Positive screening requires chest radiography and at least one month of latent treatment first.",
+    "explanation": "**Screen every patient for latent tuberculosis before starting anti-TNF therapy using Mantoux or IGRA.** TNF blockade disrupts granulomas and risks reactivating latent tuberculosis or fungal infections. Baseline viral hepatitis screening, especially hepatitis B, is also required before initiating therapy.\n\n**A. Echocardiography.** Anti-TNF therapy is contraindicated in severe NYHA class III or IV heart failure.\n**B. Pulmonary function tests.** Spirometry evaluates airflow and restriction, which remain normal in latent tuberculosis. Pulmonary function testing is reserved for dyspnea or suspected interstitial lung disease.\n**C. Coagulation tests.** Clotting studies evaluate bleeding risk rather than latent or reactivating infections. Coagulation testing belongs before invasive procedures or in patients with bleeding histories.\n**D. Mantoux tuberculin skin test.** Mantoux skin testing detects latent tuberculosis before initiating TNF blockade (p. 1617). Positive screening requires chest radiography and at least one month of latent treatment first.\n\nTrap: Heart failure is a real anti-TNF caution, which makes echocardiography tempting, but the mandatory screen is for latent tuberculosis, since TNF blockade disrupts granulomas.",
     "ref": "Hazzard 8e · p. 1617",
     "images": [],
     "topic": 54,
@@ -206487,6 +206523,9 @@
             0
           ]
         ]
+      },
+      {
+        "text": "\nTrap: Heart failure is a real anti-TNF caution, which makes echocardiography tempting, but the mandatory screen is for latent tuberculosis, since TNF blockade disrupts granulomas."
       }
     ]
   },
@@ -206594,7 +206633,7 @@
       0
     ],
     "t": "2024-May-Subspec",
-    "explanation": "**A predominant rest tremor that diminishes with voluntary movement is characteristic of Parkinson disease.** Parkinson disease typically begins asymmetrically, whereas essential tremor is a bilateral, symmetric postural and action tremor at 6–10 Hz. Tremor timing at rest versus during action distinguishes the two conditions.\n\n**A. Tremor at rest.** Rest tremor is a supportive diagnostic criterion for Parkinson disease (p. 940-941).\n**B. Symmetric tremor.** Parkinson disease usually starts asymmetrically, and early symmetry suggests another parkinsonian syndrome.\n**C. Worse with arms outstretched.** Tremor with outstretched arms is a postural tremor typical of essential tremor.\n**D. Worse when writing.** Kinetic tremor worsening during writing characterizes essential tremor, producing large, tremulous script.",
+    "explanation": "**A predominant rest tremor that diminishes with voluntary movement is characteristic of Parkinson disease.** Parkinson disease typically begins asymmetrically, whereas essential tremor is a bilateral, symmetric postural and action tremor at 6–10 Hz. Tremor timing at rest versus during action distinguishes the two conditions.\n\n**A. Tremor at rest.** Rest tremor is a supportive diagnostic criterion for Parkinson disease (p. 940-941).\n**B. Symmetric tremor.** Parkinson disease usually starts asymmetrically, and early symmetry suggests another parkinsonian syndrome.\n**C. Worse with arms outstretched.** Tremor with outstretched arms is a postural tremor typical of essential tremor.\n**D. Worse when writing.** Kinetic tremor worsening during writing characterizes essential tremor, producing large, tremulous script.\n\nTrap: A tremor in both hands seems more convincing, but Parkinson disease usually starts asymmetrically; symmetric postural and action tremor is essential tremor.",
     "ref": "Hazzard 8e · p. 940-941 · Table 61-4",
     "images": [],
     "topic": 40,
@@ -206660,6 +206699,9 @@
             0
           ]
         ]
+      },
+      {
+        "text": "\nTrap: A tremor in both hands seems more convincing, but Parkinson disease usually starts asymmetrically; symmetric postural and action tremor is essential tremor."
       }
     ]
   },
@@ -206679,7 +206721,7 @@
       3
     ],
     "t": "2024-May-Subspec",
-    "explanation": "**CRT treats NYHA class II–IV HFrEF with ejection fraction ≤35% and wide QRS.** Strongest benefit occurs with left bundle branch block and a QRS duration of 150 ms or more. Biventricular pacing resynchronizes ventricular contraction to improve symptoms and survival.\n\n**A. Ejection fraction of 40%.** CRT requires an ejection fraction of 35% or less rather than 40%.\n**B. NYHA IV with preserved EF.** CRT treats reduced rather than preserved ejection fraction heart failure. NYHA class IV candidates still require an ejection fraction of 35% or less.\n**C. QRS duration of 120 ms.** The strongest CRT indication requires a QRS duration of 150 ms or longer. A QRS of 120–149 ms provides moderate benefit only alongside left bundle branch block.\n**D. NYHA III with reduced EF.** NYHA class III HFrEF lies squarely within standard NYHA II–IV CRT criteria (p. 1184).",
+    "explanation": "**CRT treats NYHA class II–IV HFrEF with ejection fraction ≤35% and wide QRS.** Strongest benefit occurs with left bundle branch block and a QRS duration of 150 ms or more. Biventricular pacing resynchronizes ventricular contraction to improve symptoms and survival.\n\n**A. Ejection fraction of 40%.** CRT requires an ejection fraction of 35% or less rather than 40%.\n**B. NYHA IV with preserved EF.** CRT treats reduced rather than preserved ejection fraction heart failure. NYHA class IV candidates still require an ejection fraction of 35% or less.\n**C. QRS duration of 120 ms.** The strongest CRT indication requires a QRS duration of 150 ms or longer. A QRS of 120–149 ms provides moderate benefit only alongside left bundle branch block.\n**D. NYHA III with reduced EF.** NYHA class III HFrEF lies squarely within standard NYHA II–IV CRT criteria (p. 1184).\n\nTrap: A QRS of 120 ms counts as wide, but the strongest CRT indication needs 150 ms or more, and 120–149 ms helps only with left bundle branch block.",
     "ref": "Hazzard 8e · p. 1184",
     "images": [],
     "topic": 18,
@@ -206745,6 +206787,9 @@
             0
           ]
         ]
+      },
+      {
+        "text": "\nTrap: A QRS of 120 ms counts as wide, but the strongest CRT indication needs 150 ms or more, and 120–149 ms helps only with left bundle branch block."
       }
     ]
   },
@@ -206764,7 +206809,7 @@
       2
     ],
     "t": "2024-May-Subspec",
-    "explanation": "**After posterolateral hip replacement, patients must avoid leg crossing, deep flexion, and hip rotation.** Hip precautions limit flexion beyond 90 degrees and adduction across midline to prevent early dislocation. Rehabilitation uses strengthening, gait training, and raised seats to maintain safe positioning.\n\n**A. Sitting on a high chair.** Raised chairs and toilet seats reduce hip flexion during sitting and standing.\n**B. Sitting with legs apart.** Spreading the legs abducts the hip safely away from the midline. Posterolateral hip precautions restrict adduction across the midline rather than abduction.\n**C. Sitting cross-legged.** Crossing the legs adducts the operated hip dangerously across the midline (p. 832). Leg crossing is avoided after posterolateral hip arthroplasty to prevent joint dislocation.\n**D. Walking with full weight bearing.** Posterolateral precautions restrict specific hip positions rather than weight bearing.",
+    "explanation": "**After posterolateral hip replacement, patients must avoid leg crossing, deep flexion, and hip rotation.** Hip precautions limit flexion beyond 90 degrees and adduction across midline to prevent early dislocation. Rehabilitation uses strengthening, gait training, and raised seats to maintain safe positioning.\n\n**A. Sitting on a high chair.** Raised chairs and toilet seats reduce hip flexion during sitting and standing.\n**B. Sitting with legs apart.** Spreading the legs abducts the hip safely away from the midline. Posterolateral hip precautions restrict adduction across the midline rather than abduction.\n**C. Sitting cross-legged.** Crossing the legs adducts the operated hip dangerously across the midline (p. 832). Leg crossing is avoided after posterolateral hip arthroplasty to prevent joint dislocation.\n**D. Walking with full weight bearing.** Posterolateral precautions restrict specific hip positions rather than weight bearing.\n\nTrap: Sitting with the legs apart looks risky for a new hip, but abduction is safe; posterior precautions forbid adduction across the midline, as in crossing the legs.",
     "ref": "Hazzard 8e · p. 832",
     "images": [],
     "topic": 36,
@@ -206830,6 +206875,9 @@
             0
           ]
         ]
+      },
+      {
+        "text": "\nTrap: Sitting with the legs apart looks risky for a new hip, but abduction is safe; posterior precautions forbid adduction across the midline, as in crossing the legs."
       }
     ]
   },
@@ -206849,7 +206897,7 @@
       0
     ],
     "t": "2024-May-Subspec",
-    "explanation": "**Melanosis coli is mucosal pigmentation caused by anthraquinone laxatives like senna or cascara.** Each laxative class carries distinct effects, including gas from fiber and hyperphosphatemia from Fleet enema. Claimed enteric nerve plexus damage from anthraquinones remains unproven.\n\n**A. Senna and melanosis coli.** Anthraquinones like senna and cascara cause benign colonic mucosal pigmentation seen on colonoscopy (p. 1373).\n**B. Fleet enema and hypophosphatemia.** Fleet enema raises serum phosphate, risking severe hyperphosphatemia in patients with renal impairment.\n**C. Psyllium and sweet taste.** Sweet taste comes from nonabsorbed sugars such as lactulose and sorbitol. Psyllium causes bloating, flatulence, and impaction if fluid intake is inadequate.\n**D. Bisacodyl and flatulence.** Bisacodyl causes abdominal cramps, rectal burning, and hypokalemia with habitual use.",
+    "explanation": "**Melanosis coli is mucosal pigmentation caused by anthraquinone laxatives like senna or cascara.** Each laxative class carries distinct effects, including gas from fiber and hyperphosphatemia from Fleet enema. Claimed enteric nerve plexus damage from anthraquinones remains unproven.\n\n**A. Senna and melanosis coli.** Anthraquinones like senna and cascara cause benign colonic mucosal pigmentation seen on colonoscopy (p. 1373).\n**B. Fleet enema and hypophosphatemia.** Fleet enema raises serum phosphate, risking severe hyperphosphatemia in patients with renal impairment.\n**C. Psyllium and sweet taste.** Sweet taste comes from nonabsorbed sugars such as lactulose and sorbitol. Psyllium causes bloating, flatulence, and impaction if fluid intake is inadequate.\n**D. Bisacodyl and flatulence.** Bisacodyl causes abdominal cramps, rectal burning, and hypokalemia with habitual use.\n\nTrap: Fleet enema is right to worry about, but it causes hyperphosphatemia, not hypophosphatemia, especially in renal impairment.",
     "ref": "Hazzard 8e · p. 1373 · Table 87-4",
     "images": [],
     "topic": 12,
@@ -206917,6 +206965,9 @@
             0
           ]
         ]
+      },
+      {
+        "text": "\nTrap: Fleet enema is right to worry about, but it causes hyperphosphatemia, not hypophosphatemia, especially in renal impairment."
       }
     ]
   },
@@ -207217,7 +207268,7 @@
       2
     ],
     "t": "2024-May-Subspec",
-    "explanation": "**Depression, anxiety, and subtle personality change are characteristic behavioral features of postconcussive syndrome.** Following mild traumatic brain injury, patients may also experience prolonged headache, vertigo, insomnia, fatigue, and cognitive impairment. Development and duration correlate with early symptom burden rather than initial injury severity.\n\n**A. Prolonged nausea and vomiting.** Mild nausea can occur, whereas prolonged or repeated vomiting is atypical.\n**B. Severity tracks initial injury.** Initial injury severity does not directly predict developing postconcussive syndrome (p. 994-995). Early post-injury symptom burden, rather than trauma grade, predicts prolonged symptoms.\n**C. Depression, anxiety, personality changes.** Irritability, anxiety, depression, and personality changes are classic postconcussive behavioral symptoms (p. 994-995).\n**D. Uncommon in older adults.** Mild traumatic brain injury occurs frequently in older adults after falls.",
+    "explanation": "**Depression, anxiety, and subtle personality change are characteristic behavioral features of postconcussive syndrome.** Following mild traumatic brain injury, patients may also experience prolonged headache, vertigo, insomnia, fatigue, and cognitive impairment. Development and duration correlate with early symptom burden rather than initial injury severity.\n\n**A. Prolonged nausea and vomiting.** Mild nausea can occur, whereas prolonged or repeated vomiting is atypical.\n**B. Severity tracks initial injury.** Initial injury severity does not directly predict developing postconcussive syndrome (p. 994-995). Early post-injury symptom burden, rather than trauma grade, predicts prolonged symptoms.\n**C. Depression, anxiety, personality changes.** Irritability, anxiety, depression, and personality changes are classic postconcussive behavioral symptoms (p. 994-995).\n**D. Uncommon in older adults.** Mild traumatic brain injury occurs frequently in older adults after falls.\n\nTrap: Postconcussive syndrome sounds like an athlete's problem, but mild traumatic brain injury after falls is frequent in older adults.",
     "ref": "Hazzard 8e · p. 994-995",
     "images": [],
     "topic": 36,
@@ -207295,6 +207346,9 @@
             0
           ]
         ]
+      },
+      {
+        "text": "\nTrap: Postconcussive syndrome sounds like an athlete's problem, but mild traumatic brain injury after falls is frequent in older adults."
       }
     ]
   },
@@ -207403,7 +207457,7 @@
       3
     ],
     "t": "2024-May-Subspec",
-    "explanation": "**Postprandial hypotension results from splanchnic blood pooling combined with blunted aging baroreflex compensation.** Diagnostic criteria require a systolic blood pressure drop of 20 mm Hg or more within 2 hours of eating. Small frequent meals, avoiding alcohol, and spacing antihypertensives between meals help prevent symptoms.\n\n**A. Increased venous return.** Venous return falls rather than rises as blood pools in the gut.\n**B. Reduced parasympathetic activity.** Vagal withdrawal is normal baroreflex compensation that raises heart rate. Postprandial hypotension stems from inadequate sympathetic vasoconstriction rather than reduced parasympathetic tone.\n**C. Insulin constricts gut vessels.** Postprandial insulin and gut peptides cause splanchnic vasodilation, not vasoconstriction. Splanchnic vasoconstriction would preserve blood pressure rather than lower it.\n**D. Splanchnic blood pooling.** Splanchnic blood pooling lowers venous return while impaired sympathetic responses fail to compensate (p. 668).",
+    "explanation": "**Postprandial hypotension results from splanchnic blood pooling combined with blunted aging baroreflex compensation.** Diagnostic criteria require a systolic blood pressure drop of 20 mm Hg or more within 2 hours of eating. Small frequent meals, avoiding alcohol, and spacing antihypertensives between meals help prevent symptoms.\n\n**A. Increased venous return.** Venous return falls rather than rises as blood pools in the gut.\n**B. Reduced parasympathetic activity.** Vagal withdrawal is normal baroreflex compensation that raises heart rate. Postprandial hypotension stems from inadequate sympathetic vasoconstriction rather than reduced parasympathetic tone.\n**C. Insulin constricts gut vessels.** Postprandial insulin and gut peptides cause splanchnic vasodilation, not vasoconstriction. Splanchnic vasoconstriction would preserve blood pressure rather than lower it.\n**D. Splanchnic blood pooling.** Splanchnic blood pooling lowers venous return while impaired sympathetic responses fail to compensate (p. 668).\n\nTrap: Insulin's role after meals makes it tempting, but insulin and gut peptides dilate splanchnic vessels; blood pools in the gut while blunted sympathetic responses fail to compensate.",
     "ref": "Hazzard 8e · p. 668",
     "images": [],
     "topic": 46,
@@ -207470,6 +207524,9 @@
             0
           ]
         ]
+      },
+      {
+        "text": "\nTrap: Insulin's role after meals makes it tempting, but insulin and gut peptides dilate splanchnic vessels; blood pools in the gut while blunted sympathetic responses fail to compensate."
       }
     ]
   },
@@ -207946,7 +208003,7 @@
       3
     ],
     "t": "2024-May-Subspec",
-    "explanation": "**חוסר יכולת לשתף פעולה שולל שיקום, ואילו זונדה, מנוף או תלות קודמת אינם פוסלים.** שיקום מתאפשר גם עם ירידה קוגניטיבית או תלות בסיסית קודמת, כל עוד ניתן לשפר תפקוד ולהחזיר לתפקוד קודם. בעיה חריפה שמונעת מאמץ, כגון דליריום או זיהום אקוטי, דוחה שיקום עד חלוף האירוע.\n\n**א. מגורים קודמים עם מטפל.** מגבלה תפקודית קודמת אינה התוויית נגד כשניתן לשפר תפקוד או לשמרו. המטופל התהלך עצמאית קודם לאירוע, ומטפל זמין אף תומך בהמשך הטיפול.\n**ב. הזנה דרך זונדה.** הזנה אנטרלית בזונדה או בגסטרוסטום אינה מהווה התוויית נגד לשיקום.\n**ג. צורך בהעברות במנוף.** צורך בהעברות במנוף משקף תלות נוכחית שהשיקום נועד לצמצם. ירידה בעצמאות במעברים מהווה התוויה לשיקום ואינה פוסלת קבלה.\n**ד. חוסר יכולת לשתף פעולה.** מטופל שאינו מבין הוראות ואינו מבצע פקודות פשוטות אינו מסוגל לתרגל.",
+    "explanation": "**חוסר יכולת לשתף פעולה שולל שיקום, ואילו זונדה, מנוף או תלות קודמת אינם פוסלים.** שיקום מתאפשר גם עם ירידה קוגניטיבית או תלות בסיסית קודמת, כל עוד ניתן לשפר תפקוד ולהחזיר לתפקוד קודם. בעיה חריפה שמונעת מאמץ, כגון דליריום או זיהום אקוטי, דוחה שיקום עד חלוף האירוע.\n\n**א. מגורים קודמים עם מטפל.** מגבלה תפקודית קודמת אינה התוויית נגד כשניתן לשפר תפקוד או לשמרו. המטופל התהלך עצמאית קודם לאירוע, ומטפל זמין אף תומך בהמשך הטיפול.\n**ב. הזנה דרך זונדה.** הזנה אנטרלית בזונדה או בגסטרוסטום אינה מהווה התוויית נגד לשיקום.\n**ג. צורך בהעברות במנוף.** צורך בהעברות במנוף משקף תלות נוכחית שהשיקום נועד לצמצם. ירידה בעצמאות במעברים מהווה התוויה לשיקום ואינה פוסלת קבלה.\n**ד. חוסר יכולת לשתף פעולה.** מטופל שאינו מבין הוראות ואינו מבצע פקודות פשוטות אינו מסוגל לתרגל.\n\nמלכודת: זונדה, העברות במנוף או מגורים קודמים עם מטפל נראים כחסמים, אך אינם פוסלים שיקום; רק חוסר יכולת להבין הוראות ולשתף פעולה מונע תרגול.",
     "ref": "IMA: source unspecified (X)",
     "images": [],
     "topic": 36,
@@ -208012,6 +208069,9 @@
             0
           ]
         ]
+      },
+      {
+        "text": "\nמלכודת: זונדה, העברות במנוף או מגורים קודמים עם מטפל נראים כחסמים, אך אינם פוסלים שיקום; רק חוסר יכולת להבין הוראות ולשתף פעולה מונע תרגול."
       }
     ]
   },
@@ -208123,7 +208183,7 @@
       0
     ],
     "t": "2024-May-Subspec",
-    "explanation": "**SPIKES stands for Setting, Perception, Invitation, Knowledge, Emotions, and Strategy and summary.** The protocol arranges privacy and checks what the patient knows and wants before sharing clear information. Empathic validation of emotion always precedes summarizing the plan.\n\n**A. Setting to Strategy (SPIKES).** Setting, Perception, Invitation, Knowledge, Emotions, and Strategy form the SPIKES sequence (p. 1102). Each communication stage prepares the patient for clear, compassionate information sharing.\n**B. Percussion and exam terms.** Percussion and examination belong to physical assessment rather than communication protocols. Percussion, examination, and innovation omit checking patient perception, invitation, and emotional response.\n**C. Supervision, Isolation, Sorry.** Supervision, isolation, and sorry omit Perception, Invitation, and Strategy. Moreover, isolating the patient contradicts Setting, which invites supportive family.\n**D. Suggestion, Pity, Independent.** Pity does not constitute empathic validation of a patient's emotions. Suggestion and independent also omit perception, invitation, and shared strategy.\n\nReference · Hazzard 8e, pp. 1101–1102, Table 72-3; p. 1264. Baile WF et al. Oncologist 2000;5:302–311.",
+    "explanation": "**SPIKES stands for Setting, Perception, Invitation, Knowledge, Emotions, and Strategy and summary.** The protocol arranges privacy and checks what the patient knows and wants before sharing clear information. Empathic validation of emotion always precedes summarizing the plan.\n\n**A. Setting to Strategy (SPIKES).** Setting, Perception, Invitation, Knowledge, Emotions, and Strategy form the SPIKES sequence (p. 1102). Each communication stage prepares the patient for clear, compassionate information sharing.\n**B. Percussion and exam terms.** Percussion and examination belong to physical assessment rather than communication protocols. Percussion, examination, and innovation omit checking patient perception, invitation, and emotional response.\n**C. Supervision, Isolation, Sorry.** Supervision, isolation, and sorry omit Perception, Invitation, and Strategy. Moreover, isolating the patient contradicts Setting, which invites supportive family.\n**D. Suggestion, Pity, Independent.** Pity does not constitute empathic validation of a patient's emotions. Suggestion and independent also omit perception, invitation, and shared strategy.\n\nTrap: The distractors keep the S-P-I-K-E-S initials with plausible clinical words, but the protocol checks perception and invitation before giving knowledge, and validates emotion before the strategy.\n\nReference · Hazzard 8e, pp. 1101–1102, Table 72-3; p. 1264. Baile WF et al. Oncologist 2000;5:302–311.",
     "ref": "Hazzard 8e · p. 1102",
     "images": [],
     "topic": 29,
@@ -208189,6 +208249,9 @@
             0
           ]
         ]
+      },
+      {
+        "text": "\nTrap: The distractors keep the S-P-I-K-E-S initials with plausible clinical words, but the protocol checks perception and invitation before giving knowledge, and validates emotion before the strategy."
       },
       {
         "text": "\nReference · Hazzard 8e, pp. 1101–1102, Table 72-3; p. 1264. Baile WF et al. Oncologist 2000;5:302–311."
@@ -208399,7 +208462,7 @@
       0
     ],
     "t": "2024-May-Subspec",
-    "explanation": "**Zoledronic acid is the only bisphosphonate proven to reduce skeletal events in prostate cancer.** Denosumab is noninferior to zoledronic acid in castration-resistant metastatic prostate cancer. Both agents require baseline dental and renal evaluation with monitoring for osteonecrosis of the jaw and hypocalcemia.\n\n**A. Zoledronic acid outperforms others.** Zoledronic acid is the sole bisphosphonate proven to reduce skeletal-related events here (p. 1418).\n**B. Denosumab ineffective for metastases.** Denosumab matches zoledronic acid in preventing skeletal-related events from bone metastases. Denosumab also delayed the first skeletal event longer with similar survival.\n**C. No difference among bisphosphonates.** Bisphosphonates differ substantially in clinical evidence for prostate cancer bone metastases.\n**D. Pamidronate preferred in renal failure.** Pamidronate lacks proven efficacy in prostate cancer bone metastases. Bisphosphonates require renal dose adjustment or avoidance below eGFR 30 mL/min.",
+    "explanation": "**Zoledronic acid is the only bisphosphonate proven to reduce skeletal events in prostate cancer.** Denosumab is noninferior to zoledronic acid in castration-resistant metastatic prostate cancer. Both agents require baseline dental and renal evaluation with monitoring for osteonecrosis of the jaw and hypocalcemia.\n\n**A. Zoledronic acid outperforms others.** Zoledronic acid is the sole bisphosphonate proven to reduce skeletal-related events here (p. 1418).\n**B. Denosumab ineffective for metastases.** Denosumab matches zoledronic acid in preventing skeletal-related events from bone metastases. Denosumab also delayed the first skeletal event longer with similar survival.\n**C. No difference among bisphosphonates.** Bisphosphonates differ substantially in clinical evidence for prostate cancer bone metastases.\n**D. Pamidronate preferred in renal failure.** Pamidronate lacks proven efficacy in prostate cancer bone metastases. Bisphosphonates require renal dose adjustment or avoidance below eGFR 30 mL/min.\n\nTrap: Bisphosphonates look interchangeable, but zoledronic acid is the only one proven to reduce skeletal events in prostate cancer; denosumab matches it.",
     "ref": "Hazzard 8e · p. 1418",
     "images": [],
     "topic": 26,
@@ -208465,6 +208528,9 @@
             0
           ]
         ]
+      },
+      {
+        "text": "\nTrap: Bisphosphonates look interchangeable, but zoledronic acid is the only one proven to reduce skeletal events in prostate cancer; denosumab matches it."
       }
     ]
   },
@@ -208660,7 +208726,7 @@
       3
     ],
     "t": "2024-May-Subspec",
-    "explanation": "**Calcium channel blockers like amlodipine lower esophageal sphincter pressure and worsen reflux.** Aging reduces lower esophageal sphincter tone and slows esophageal clearance, increasing drug-induced reflux risk. Aspirin, NSAIDs, and corticosteroids injure esophageal mucosa directly without weakening the sphincter.\n\n**A. Ibuprofen therapy.** Ibuprofen injures the esophageal mucosa directly and can cause pill esophagitis.\n**B. Prednisone therapy.** Corticosteroids injure the esophageal mucosa directly rather than weakening the sphincter.\n**C. Aspirin therapy.** Aspirin causes direct mucosal injury when exposed to gastric acid.\n**D. Amlodipine therapy.** Calcium channel blockers relax the lower esophageal sphincter and promote reflux (p. 1316).",
+    "explanation": "**Calcium channel blockers like amlodipine lower esophageal sphincter pressure and worsen reflux.** Aging reduces lower esophageal sphincter tone and slows esophageal clearance, increasing drug-induced reflux risk. Aspirin, NSAIDs, and corticosteroids injure esophageal mucosa directly without weakening the sphincter.\n\n**A. Ibuprofen therapy.** Ibuprofen injures the esophageal mucosa directly and can cause pill esophagitis.\n**B. Prednisone therapy.** Corticosteroids injure the esophageal mucosa directly rather than weakening the sphincter.\n**C. Aspirin therapy.** Aspirin causes direct mucosal injury when exposed to gastric acid.\n**D. Amlodipine therapy.** Calcium channel blockers relax the lower esophageal sphincter and promote reflux (p. 1316).\n\nTrap: NSAIDs, aspirin and prednisone are the obvious culprits, but they injure the mucosa directly; amlodipine is the drug that relaxes the lower esophageal sphincter and drives reflux.",
     "ref": "Hazzard 8e · p. 1316 · Table 85-2",
     "images": [],
     "topic": 8,
@@ -208726,6 +208792,9 @@
             0
           ]
         ]
+      },
+      {
+        "text": "\nTrap: NSAIDs, aspirin and prednisone are the obvious culprits, but they injure the mucosa directly; amlodipine is the drug that relaxes the lower esophageal sphincter and drives reflux."
       }
     ]
   },
@@ -208745,7 +208814,7 @@
       3
     ],
     "t": "2024-May-Subspec",
-    "explanation": "**Insomnia and vivid dreams after abrupt SSRI cessation reflect antidepressant withdrawal, not relapse.** Sudden discontinuation of SSRIs or SNRIs also causes dizziness, flu-like symptoms, and paresthesias. Gradual tapering prevents withdrawal symptoms, especially with shorter-acting agents like paroxetine and venlafaxine.\n\n**A. Fever and elevated CK.** Hyperpyrexia, myoclonus, and elevated CK indicate acute serotonin syndrome from drug excess.\n**B. Dry mouth and mucosa.** Dry mouth is an anticholinergic side effect during active tricyclic or paroxetine therapy.\n**C. Urinary retention.** Urinary retention stems from active muscarinic blockade by tricyclics or paroxetine.\n**D. Nightmares and sleep disturbance.** Insomnia and vivid nightmares are classic features of SSRI withdrawal syndrome (p. 1015).\n\nReference · Hazzard 8e, pp. 929, 1015–1016, Table 60-9. Harrison 22e, pp. 3666–3667. NICE NG222 depression guideline 2022.",
+    "explanation": "**Insomnia and vivid dreams after abrupt SSRI cessation reflect antidepressant withdrawal, not relapse.** Sudden discontinuation of SSRIs or SNRIs also causes dizziness, flu-like symptoms, and paresthesias. Gradual tapering prevents withdrawal symptoms, especially with shorter-acting agents like paroxetine and venlafaxine.\n\n**A. Fever and elevated CK.** Hyperpyrexia, myoclonus, and elevated CK indicate acute serotonin syndrome from drug excess.\n**B. Dry mouth and mucosa.** Dry mouth is an anticholinergic side effect during active tricyclic or paroxetine therapy.\n**C. Urinary retention.** Urinary retention stems from active muscarinic blockade by tricyclics or paroxetine.\n**D. Nightmares and sleep disturbance.** Insomnia and vivid nightmares are classic features of SSRI withdrawal syndrome (p. 1015).\n\nTrap: Fever and raised CK sound like a serotonin problem, but they mark serotonin syndrome from drug excess; abrupt SSRI cessation brings insomnia, vivid dreams, dizziness and flu-like symptoms.\n\nReference · Hazzard 8e, pp. 929, 1015–1016, Table 60-9. Harrison 22e, pp. 3666–3667. NICE NG222 depression guideline 2022.",
     "ref": "Hazzard 8e · p. 1015",
     "images": [],
     "topic": 8,
@@ -208811,6 +208880,9 @@
             0
           ]
         ]
+      },
+      {
+        "text": "\nTrap: Fever and raised CK sound like a serotonin problem, but they mark serotonin syndrome from drug excess; abrupt SSRI cessation brings insomnia, vivid dreams, dizziness and flu-like symptoms."
       },
       {
         "text": "\nReference · Hazzard 8e, pp. 929, 1015–1016, Table 60-9. Harrison 22e, pp. 3666–3667. NICE NG222 depression guideline 2022."
@@ -209009,7 +209081,7 @@
       1
     ],
     "t": "2024-May-Subspec",
-    "explanation": "**In patients without hypoxemia, nasal-cannula room air relieves dyspnea as effectively as supplemental oxygen.** Dyspnea is a subjective symptom assessed by patient self-report rather than pulse oximetry. Nonburdensome airflow measures such as a fan come first when patients are not hypoxic.\n\n**A. Severity tracks desaturation.** Dyspnea severity does not correlate reliably with hypoxemia, hypercarbia, or tachypnea.\n**B. Air equals oxygen without hypoxia.** Randomized trials show room air relieves refractory dyspnea as well as supplemental oxygen (p. 1073-1074).\n**C. Neurologic disease causes V/Q mismatch.** Neurologic conditions such as amyotrophic lateral sclerosis cause dyspnea through respiratory muscle weakness.\n**D. Common in COPD, rare in dementia.** Dyspnea is common in heart failure (88%), COPD (97%), and advanced dementia (46%).\n\nReference · Hazzard 8e, pp. 1072–1074, 1082, Figure 69-1. Harrison 22e, p. 83; p. 269, Table 39-2; p. 2256. Abernethy AP et al. Lancet 2010;376:784–793.",
+    "explanation": "**In patients without hypoxemia, nasal-cannula room air relieves dyspnea as effectively as supplemental oxygen.** Dyspnea is a subjective symptom assessed by patient self-report rather than pulse oximetry. Nonburdensome airflow measures such as a fan come first when patients are not hypoxic.\n\n**A. Severity tracks desaturation.** Dyspnea severity does not correlate reliably with hypoxemia, hypercarbia, or tachypnea.\n**B. Air equals oxygen without hypoxia.** Randomized trials show room air relieves refractory dyspnea as well as supplemental oxygen (p. 1073-1074).\n**C. Neurologic disease causes V/Q mismatch.** Neurologic conditions such as amyotrophic lateral sclerosis cause dyspnea through respiratory muscle weakness.\n**D. Common in COPD, rare in dementia.** Dyspnea is common in heart failure (88%), COPD (97%), and advanced dementia (46%).\n\nTrap: Breathlessness seems to follow oxygen saturation, but dyspnea severity does not correlate reliably with hypoxemia; it is judged by the patient's own report.\n\nReference · Hazzard 8e, pp. 1072–1074, 1082, Figure 69-1. Harrison 22e, p. 83; p. 269, Table 39-2; p. 2256. Abernethy AP et al. Lancet 2010;376:784–793.",
     "ref": "Hazzard 8e · p. 1073-1074",
     "images": [],
     "topic": 28,
@@ -209085,6 +209157,9 @@
         ]
       },
       {
+        "text": "\nTrap: Breathlessness seems to follow oxygen saturation, but dyspnea severity does not correlate reliably with hypoxemia; it is judged by the patient's own report."
+      },
+      {
         "text": "\nReference · Hazzard 8e, pp. 1072–1074, 1082, Figure 69-1. Harrison 22e, p. 83; p. 269, Table 39-2; p. 2256. Abernethy AP et al. Lancet 2010;376:784–793."
       }
     ]
@@ -209105,7 +209180,7 @@
       1
     ],
     "t": "2024-May-Subspec",
-    "explanation": "**Escitalopram and most SSRIs have minimal anticholinergic activity, making them safer in older adults.** Among SSRIs, paroxetine is the notable anticholinergic exception. Cumulative anticholinergic burden across tricyclics, first-generation antihistamines, and metoclopramide substantially increases delirium risk.\n\n**A. Metoclopramide.** Metoclopramide carries anticholinergic activity and delirium risk despite antiemetic use.\n**B. Escitalopram.** Escitalopram has minimal anticholinergic activity, unlike tricyclics or sedating antihistamines (p. 922).\n**C. Amitriptyline.** Amitriptyline is strongly anticholinergic, causing dry mouth, constipation, and urinary retention.\n**D. Promethazine.** Promethazine is a sedating first-generation antihistamine with potent anticholinergic properties. First-generation antihistamines markedly increase confusion and delirium in older adults.",
+    "explanation": "**Escitalopram and most SSRIs have minimal anticholinergic activity, making them safer in older adults.** Among SSRIs, paroxetine is the notable anticholinergic exception. Cumulative anticholinergic burden across tricyclics, first-generation antihistamines, and metoclopramide substantially increases delirium risk.\n\n**A. Metoclopramide.** Metoclopramide carries anticholinergic activity and delirium risk despite antiemetic use.\n**B. Escitalopram.** Escitalopram has minimal anticholinergic activity, unlike tricyclics or sedating antihistamines (p. 922).\n**C. Amitriptyline.** Amitriptyline is strongly anticholinergic, causing dry mouth, constipation, and urinary retention.\n**D. Promethazine.** Promethazine is a sedating first-generation antihistamine with potent anticholinergic properties. First-generation antihistamines markedly increase confusion and delirium in older adults.\n\nTrap: Metoclopramide looks like a harmless antiemetic, but it carries anticholinergic activity and delirium risk; escitalopram, like most SSRIs, has minimal anticholinergic effect.",
     "ref": "Hazzard 8e · p. 922 · Table 60-3",
     "images": [],
     "topic": 8,
@@ -209174,6 +209249,9 @@
             0
           ]
         ]
+      },
+      {
+        "text": "\nTrap: Metoclopramide looks like a harmless antiemetic, but it carries anticholinergic activity and delirium risk; escitalopram, like most SSRIs, has minimal anticholinergic effect."
       }
     ]
   },
@@ -209284,7 +209362,7 @@
       3
     ],
     "t": "2024-May-Subspec",
-    "explanation": "**Vitamin C metabolizes to oxalate, raising calcium oxalate arthritis risk in dialysis patients.** Dialysis inadequately clears oxalate, so supplements promote periarticular and synovial crystal deposition. Dialysis programs therefore avoid ascorbic acid supplementation and high-oxalate foods.\n\n**A. Vitamin D.** Vitamin D treats low 25-hydroxyvitamin D in chronic kidney disease; it is not metabolized to oxalate and does not drive calcium oxalate crystal arthritis.\n**B. Sevelamer.** Sevelamer is an oral phosphate binder used to control hyperphosphatemia; it does not generate oxalate or cause calcium oxalate crystal arthritis.\n**C. Lanthanum carbonate.** Lanthanum carbonate is an oral phosphate binder for hyperphosphatemia. Lanthanum does not generate oxalate or cause oxalate crystal arthritis.\n**D. Vitamin C.** Ascorbic acid converts to oxalate, which accumulates during kidney failure and dialysis (pp. 2867).",
+    "explanation": "**Vitamin C metabolizes to oxalate, raising calcium oxalate arthritis risk in dialysis patients.** Dialysis inadequately clears oxalate, so supplements promote periarticular and synovial crystal deposition. Dialysis programs therefore avoid ascorbic acid supplementation and high-oxalate foods.\n\n**A. Vitamin D.** Vitamin D treats low 25-hydroxyvitamin D in chronic kidney disease; it is not metabolized to oxalate and does not drive calcium oxalate crystal arthritis.\n**B. Sevelamer.** Sevelamer is an oral phosphate binder used to control hyperphosphatemia; it does not generate oxalate or cause calcium oxalate crystal arthritis.\n**C. Lanthanum carbonate.** Lanthanum carbonate is an oral phosphate binder for hyperphosphatemia. Lanthanum does not generate oxalate or cause oxalate crystal arthritis.\n**D. Vitamin C.** Ascorbic acid converts to oxalate, which accumulates during kidney failure and dialysis (pp. 2867).\n\nTrap: Vitamin D sounds linked to calcium crystals, but it is not metabolized to oxalate; ascorbic acid is, and dialysis clears oxalate poorly.",
     "ref": "Harrison · ch. 372 · pp. 2867",
     "images": [],
     "topic": 24,
@@ -209356,6 +209434,9 @@
             0
           ]
         ]
+      },
+      {
+        "text": "\nTrap: Vitamin D sounds linked to calcium crystals, but it is not metabolized to oxalate; ascorbic acid is, and dialysis clears oxalate poorly."
       }
     ],
     "sourceOptionOrder": true
@@ -209377,7 +209458,7 @@
       3
     ],
     "t": "2024-May-Subspec",
-    "explanation": "**Left ptosis with right hemiparesis localizes to the left midbrain in Weber syndrome.** Unilateral brainstem infarcts combine ipsilateral cranial nerve signs with contralateral limb weakness. Combined lateral and medial left medullary infarction can also cause partial ptosis, diplopia, and right hemiparesis.\n\n**A. Right midbrain.** A right midbrain lesion produces right ptosis and left limb weakness.\n**B. Left midbrain.** Left midbrain infarction causes Weber syndrome with third nerve palsy and right hemiparesis. Oculomotor injury causes ptosis and diplopia, while cerebral peduncle injury weakens the right limbs.\n**C. Right medulla.** A right medullary infarct causes right Horner ptosis and left limb weakness.\n**D. Left medulla.** Lateral left medullary infarction causes ipsilateral Horner partial ptosis and diplopia.",
+    "explanation": "**Left ptosis with right hemiparesis localizes to the left midbrain in Weber syndrome.** Unilateral brainstem infarcts combine ipsilateral cranial nerve signs with contralateral limb weakness. Combined lateral and medial left medullary infarction can also cause partial ptosis, diplopia, and right hemiparesis.\n\n**A. Right midbrain.** A right midbrain lesion produces right ptosis and left limb weakness.\n**B. Left midbrain.** Left midbrain infarction causes Weber syndrome with third nerve palsy and right hemiparesis. Oculomotor injury causes ptosis and diplopia, while cerebral peduncle injury weakens the right limbs.\n**C. Right medulla.** A right medullary infarct causes right Horner ptosis and left limb weakness.\n**D. Left medulla.** Lateral left medullary infarction causes ipsilateral Horner partial ptosis and diplopia.\n\nTrap: Right-sided weakness tempts toward a right-sided lesion, but brainstem strokes cross: the cranial nerve sign is ipsilateral and the limb weakness contralateral, so left ptosis with right weakness is a left-sided lesion.",
     "ref": "IMA reference list: X (source not specified); see question paper",
     "images": [],
     "topic": 20,
@@ -209448,6 +209529,9 @@
             0
           ]
         ]
+      },
+      {
+        "text": "\nTrap: Right-sided weakness tempts toward a right-sided lesion, but brainstem strokes cross: the cranial nerve sign is ipsilateral and the limb weakness contralateral, so left ptosis with right weakness is a left-sided lesion."
       }
     ]
   },
@@ -209467,7 +209551,7 @@
       0
     ],
     "t": "2024-May-Subspec",
-    "explanation": "**Generalized slowing of cortical alpha rhythm is the characteristic EEG finding in delirium.** This nonspecific pattern reflects diffuse functional brain dysfunction rather than a focal structural lesion. Delirium also involves reduced cholinergic and elevated dopaminergic neurotransmission, while neuroimaging and SPECT findings are variable or non-diagnostic.\n\n**A. EEG alpha background slowing.** Generalized alpha slowing reflects diffuse functional brain disturbance in delirium (p. 880-881). EEG supports the diagnosis and helps exclude subclinical seizures despite modest sensitivity.\n**B. SPECT focal thalamic hypoperfusion.** SPECT typically shows variable decreases in cerebral blood flow. While the thalamus is implicated, isolated thalamic hypoperfusion is not characteristic.\n**C. MRI focal occipital lesions.** Structural imaging may reveal incidental or regional abnormalities in delirious patients.\n**D. LP showing low dopamine.** Low cerebrospinal fluid dopamine reverses the true neurotransmitter pattern of delirium.",
+    "explanation": "**Generalized slowing of cortical alpha rhythm is the characteristic EEG finding in delirium.** This nonspecific pattern reflects diffuse functional brain dysfunction rather than a focal structural lesion. Delirium also involves reduced cholinergic and elevated dopaminergic neurotransmission, while neuroimaging and SPECT findings are variable or non-diagnostic.\n\n**A. EEG alpha background slowing.** Generalized alpha slowing reflects diffuse functional brain disturbance in delirium (p. 880-881). EEG supports the diagnosis and helps exclude subclinical seizures despite modest sensitivity.\n**B. SPECT focal thalamic hypoperfusion.** SPECT typically shows variable decreases in cerebral blood flow. While the thalamus is implicated, isolated thalamic hypoperfusion is not characteristic.\n**C. MRI focal occipital lesions.** Structural imaging may reveal incidental or regional abnormalities in delirious patients.\n**D. LP showing low dopamine.** Low cerebrospinal fluid dopamine reverses the true neurotransmitter pattern of delirium.\n\nTrap: A dopamine change sounds plausible, but delirium involves raised dopaminergic and reduced cholinergic activity; the characteristic finding is generalized slowing on EEG.",
     "ref": "Hazzard 8e · p. 880-881",
     "images": [],
     "topic": 5,
@@ -209533,6 +209617,9 @@
             0
           ]
         ]
+      },
+      {
+        "text": "\nTrap: A dopamine change sounds plausible, but delirium involves raised dopaminergic and reduced cholinergic activity; the characteristic finding is generalized slowing on EEG."
       }
     ]
   },
@@ -209554,7 +209641,7 @@
       3
     ],
     "t": "2024-May-Subspec",
-    "explanation": "**Day-1 palliative consultation targets severe clinical vulnerability and uncontrolled symptoms rather than age.** Explicit triggers include repeated same-problem admissions within months, failure to thrive, complex transitions, or a negative 12-month surprise question. Difficult-to-control pain or delirium also prompts immediate day-1 palliative referral.\n\n**A. Age over 90.** Chronological age alone never triggers an automatic palliative care consultation. Older patients qualify only when meeting clinical triggers like refractory distress.\n**B. Pain requiring opioids.** Opioid-requiring pain triggers day-1 palliative consultation when difficult to control (p. 1082). Palliative specialists help optimize analgesia and prevent opioid-related adverse effects.\n**C. Delirium.** Distressing delirium triggers day-1 palliative consultation alongside evaluating reversible medical causes (p. 1082).\n**D. Same-problem admission last month.** Repeated hospital admissions for the same problem trigger day-1 palliative consultation (p. 1082).",
+    "explanation": "**Day-1 palliative consultation targets severe clinical vulnerability and uncontrolled symptoms rather than age.** Explicit triggers include repeated same-problem admissions within months, failure to thrive, complex transitions, or a negative 12-month surprise question. Difficult-to-control pain or delirium also prompts immediate day-1 palliative referral.\n\n**A. Age over 90.** Chronological age alone never triggers an automatic palliative care consultation. Older patients qualify only when meeting clinical triggers like refractory distress.\n**B. Pain requiring opioids.** Opioid-requiring pain triggers day-1 palliative consultation when difficult to control (p. 1082). Palliative specialists help optimize analgesia and prevent opioid-related adverse effects.\n**C. Delirium.** Distressing delirium triggers day-1 palliative consultation alongside evaluating reversible medical causes (p. 1082).\n**D. Same-problem admission last month.** Repeated hospital admissions for the same problem trigger day-1 palliative consultation (p. 1082).\n\nTrap: Very old age feels like a palliative trigger, but chronological age alone never triggers consultation; clinical vulnerability and uncontrolled symptoms do.",
     "ref": "Hazzard 8e · p. 1082",
     "images": [],
     "topic": 28,
@@ -209632,6 +209719,9 @@
             0
           ]
         ]
+      },
+      {
+        "text": "\nTrap: Very old age feels like a palliative trigger, but chronological age alone never triggers consultation; clinical vulnerability and uncontrolled symptoms do."
       }
     ]
   },
@@ -209831,7 +209921,7 @@
       3
     ],
     "t": "2024-May-Subspec",
-    "explanation": "**Adding clopidogrel to aspirin after NSTEMI reduces major cardiovascular events by 20 percent.** By contrast, primary prevention aspirin increases major bleeding in diabetes and lacks survival benefit at age 70 or older. Prasugrel carries an age 75 or older bleeding restriction, whereas ticagrelor's boxed warning is age-independent.\n\n**A. Aspirin bleeding in diabetes.** In the ASCEND trial, primary prevention aspirin significantly increased major bleeding in diabetes.\n**B. Prasugrel above age 75.** Prasugrel is generally avoided at age 75 or older due to bleeding risk.\n**C. Ticagrelor warning above 85.** Ticagrelor carries an age-independent boxed warning for bleeding risk. The age 75 or older restriction applies to prasugrel instead.\n**D. Clopidogrel plus aspirin post-NSTEMI.** Dual antiplatelet therapy with clopidogrel cut post-NSTEMI cardiovascular events by 20% (p. 1140). Clopidogrel caused only about a 1% absolute increase in major bleeding.",
+    "explanation": "**Adding clopidogrel to aspirin after NSTEMI reduces major cardiovascular events by 20 percent.** By contrast, primary prevention aspirin increases major bleeding in diabetes and lacks survival benefit at age 70 or older. Prasugrel carries an age 75 or older bleeding restriction, whereas ticagrelor's boxed warning is age-independent.\n\n**A. Aspirin bleeding in diabetes.** In the ASCEND trial, primary prevention aspirin significantly increased major bleeding in diabetes.\n**B. Prasugrel above age 75.** Prasugrel is generally avoided at age 75 or older due to bleeding risk.\n**C. Ticagrelor warning above 85.** Ticagrelor carries an age-independent boxed warning for bleeding risk. The age 75 or older restriction applies to prasugrel instead.\n**D. Clopidogrel plus aspirin post-NSTEMI.** Dual antiplatelet therapy with clopidogrel cut post-NSTEMI cardiovascular events by 20% (p. 1140). Clopidogrel caused only about a 1% absolute increase in major bleeding.\n\nTrap: An age-linked bleeding warning exists, but it belongs to prasugrel at 75 or older; ticagrelor's boxed warning is age-independent.",
     "ref": "Hazzard 8e · p. 1140",
     "images": [],
     "topic": 17,
@@ -209897,6 +209987,9 @@
             0
           ]
         ]
+      },
+      {
+        "text": "\nTrap: An age-linked bleeding warning exists, but it belongs to prasugrel at 75 or older; ticagrelor's boxed warning is age-independent."
       }
     ]
   },
@@ -210004,7 +210097,7 @@
       3
     ],
     "t": "2024-May-Subspec",
-    "explanation": "**Pressure injury healing requires 1.3 to 1.5 g/kg of protein daily alongside adequate calories.** For a 60-kg patient, 30 to 35 kcal/kg and 1.5 g/kg protein provide 78 to 90 g of protein daily. Weight loss impairs repair, whereas single vitamins or amino acids lack benefit without deficiency.\n\n**A. Vitamin C 1,000 mg daily.** Supplemental vitamin C lacks proven wound-healing benefit without a specific deficiency.\n**B. Vitamin E 200 mg daily.** Vitamin E shows no proven healing benefit when no deficiency exists. Single vitamins cannot replace protein and energy repletion during weight loss.\n**C. Leucine 400 mg daily.** A 0.4-g amino acid dose supplies only a fraction of needed protein.\n**D. Protein 90 g daily.** At 60 kg, 90 g equals 1.5 g/kg at the target ceiling (p. 692).",
+    "explanation": "**Pressure injury healing requires 1.3 to 1.5 g/kg of protein daily alongside adequate calories.** For a 60-kg patient, 30 to 35 kcal/kg and 1.5 g/kg protein provide 78 to 90 g of protein daily. Weight loss impairs repair, whereas single vitamins or amino acids lack benefit without deficiency.\n\n**A. Vitamin C 1,000 mg daily.** Supplemental vitamin C lacks proven wound-healing benefit without a specific deficiency.\n**B. Vitamin E 200 mg daily.** Vitamin E shows no proven healing benefit when no deficiency exists. Single vitamins cannot replace protein and energy repletion during weight loss.\n**C. Leucine 400 mg daily.** A 0.4-g amino acid dose supplies only a fraction of needed protein.\n**D. Protein 90 g daily.** At 60 kg, 90 g equals 1.5 g/kg at the target ceiling (p. 692).\n\nTrap: Vitamin C is the classic wound-healing vitamin, but without a deficiency it brings no proven benefit; this underweight patient needs protein, 1.5 g/kg or 90 g daily.",
     "ref": "Hazzard 8e · p. 692",
     "images": [],
     "topic": 10,
@@ -210070,6 +210163,9 @@
             0
           ]
         ]
+      },
+      {
+        "text": "\nTrap: Vitamin C is the classic wound-healing vitamin, but without a deficiency it brings no proven benefit; this underweight patient needs protein, 1.5 g/kg or 90 g daily."
       }
     ],
     "sourceOptionOrder": true
@@ -210090,7 +210186,7 @@
       1
     ],
     "t": "2024-May-Subspec",
-    "explanation": "**Empagliflozin lowers cardiovascular events and slows kidney disease when eGFR reaches 20 mL/min.** Cardiorenal protection persists even as glucose-lowering efficacy fades at lower kidney function. Empagliflozin complements ACE inhibitors, statins, and aspirin in older adults with coronary disease.\n\n**A. Stop atorvastatin.** Statins remain indicated in older adults with diabetes and established coronary disease. Discontinuation is reserved only for end-stage illness with very limited life expectancy.\n**B. Start empagliflozin 10 mg.** Empagliflozin lowers cardiovascular events and slows kidney disease alongside an ACE inhibitor (p. 1580). An eGFR of 40 mL/min sits well above the 20 mL/min threshold.\n**C. Add mealtime short-acting insulin.** Short-acting insulin lowers postprandial glucose but adds injections and hypoglycemia risk.\n**D. Add clopidogrel 75 mg.** Aspirin already provides secondary cardiovascular prevention in this patient. Clopidogrel is an aspirin alternative when no acute indication exists for dual antiplatelet therapy.",
+    "explanation": "**Empagliflozin lowers cardiovascular events and slows kidney disease when eGFR reaches 20 mL/min.** Cardiorenal protection persists even as glucose-lowering efficacy fades at lower kidney function. Empagliflozin complements ACE inhibitors, statins, and aspirin in older adults with coronary disease.\n\n**A. Stop atorvastatin.** Statins remain indicated in older adults with diabetes and established coronary disease. Discontinuation is reserved only for end-stage illness with very limited life expectancy.\n**B. Start empagliflozin 10 mg.** Empagliflozin lowers cardiovascular events and slows kidney disease alongside an ACE inhibitor (p. 1580). An eGFR of 40 mL/min sits well above the 20 mL/min threshold.\n**C. Add mealtime short-acting insulin.** Short-acting insulin lowers postprandial glucose but adds injections and hypoglycemia risk.\n**D. Add clopidogrel 75 mg.** Aspirin already provides secondary cardiovascular prevention in this patient. Clopidogrel is an aspirin alternative when no acute indication exists for dual antiplatelet therapy.\n\nTrap: Age over 75 tempts toward stopping the statin, but statins stay indicated with diabetes and established coronary disease; empagliflozin adds cardiorenal protection at an eGFR of 40.",
     "ref": "Hazzard 8e · p. 1580",
     "images": [],
     "topic": 22,
@@ -210197,6 +210293,9 @@
             0
           ]
         ]
+      },
+      {
+        "text": "\nTrap: Age over 75 tempts toward stopping the statin, but statins stay indicated with diabetes and established coronary disease; empagliflozin adds cardiorenal protection at an eGFR of 40."
       }
     ]
   },
@@ -210568,7 +210667,7 @@
       2
     ],
     "t": "2024-May-Subspec",
-    "explanation": "**Corticosteroids are ineffective and not recommended for treating acute Guillain-Barré syndrome.** Standard disease-modifying therapy uses intravenous immunoglobulin or plasma exchange for patients unable to walk unaided. Unlike chronic inflammatory demyelinating polyneuropathy, acute Guillain-Barré syndrome derives no benefit from steroids.\n\n**A. Plasmapheresis (PLEX).** Plasma exchange given within four weeks speeds recovery and lowers ventilation risk.\n**B. IV immunoglobulins (IVIg).** Intravenous immunoglobulin given within two weeks is standard first-line immunotherapy. Combining intravenous immunoglobulin with plasma exchange adds no clear clinical benefit.\n**C. Corticosteroid therapy.** Oral and intravenous corticosteroids fail to improve outcomes in acute Guillain-Barré syndrome (pp. 3504). High oral steroid doses may even worsen recovery, whereas steroids help CIDP.\n**D. Rehabilitation therapy.** Early physiotherapy, occupational therapy, and speech therapy support recovery after acute paralysis.",
+    "explanation": "**Corticosteroids are ineffective and not recommended for treating acute Guillain-Barré syndrome.** Standard disease-modifying therapy uses intravenous immunoglobulin or plasma exchange for patients unable to walk unaided. Unlike chronic inflammatory demyelinating polyneuropathy, acute Guillain-Barré syndrome derives no benefit from steroids.\n\n**A. Plasmapheresis (PLEX).** Plasma exchange given within four weeks speeds recovery and lowers ventilation risk.\n**B. IV immunoglobulins (IVIg).** Intravenous immunoglobulin given within two weeks is standard first-line immunotherapy. Combining intravenous immunoglobulin with plasma exchange adds no clear clinical benefit.\n**C. Corticosteroid therapy.** Oral and intravenous corticosteroids fail to improve outcomes in acute Guillain-Barré syndrome (pp. 3504). High oral steroid doses may even worsen recovery, whereas steroids help CIDP.\n**D. Rehabilitation therapy.** Early physiotherapy, occupational therapy, and speech therapy support recovery after acute paralysis.\n\nTrap: Rehabilitation looks like the odd one out because it does not modify the disease, but it is standard supportive care; corticosteroids are the treatment that fails in Guillain-Barré syndrome, unlike in CIDP.",
     "ref": "Harrison · ch. 447 · pp. 3504",
     "images": [],
     "topic": 56,
@@ -210633,6 +210732,9 @@
             0
           ]
         ]
+      },
+      {
+        "text": "\nTrap: Rehabilitation looks like the odd one out because it does not modify the disease, but it is standard supportive care; corticosteroids are the treatment that fails in Guillain-Barré syndrome, unlike in CIDP."
       }
     ]
   },
@@ -210928,7 +211030,7 @@
       3
     ],
     "t": "2024-May-Subspec",
-    "explanation": "**Upper gastrointestinal bleeding is not an adverse effect of inhaled corticosteroids in COPD.** Oropharyngeal deposition causes hoarseness and candidiasis, while systemic absorption raises pneumonia risk 1.2- to 1.6-fold. Long-term high-dose inhaled steroids can lower bone density and promote cataracts, indirectly raising fall risk.\n\n**A. Increased pneumonia incidence.** Inhaled corticosteroids raise pneumonia risk 1.2- to 1.6-fold in COPD patients. Risk is highest with high doses and blood eosinophils below 100 cells/µL.\n**B. Hoarseness.** Oropharyngeal deposition of up to 90% of inhaled steroids causes dysphonia and candidiasis.\n**C. Upper gastrointestinal bleeding.** Peptic ulcers and upper gastrointestinal bleeding complicate systemic corticosteroids, not inhaled therapy (p. 1253-1254).\n**D. Falls.** Falls are not a direct pharmacologic effect of inhaled corticosteroids (p. 1253-1254). However, steroid-related bone loss and cataracts can indirectly increase injurious falls.",
+    "explanation": "**Upper gastrointestinal bleeding is not an adverse effect of inhaled corticosteroids in COPD.** Oropharyngeal deposition causes hoarseness and candidiasis, while systemic absorption raises pneumonia risk 1.2- to 1.6-fold. Long-term high-dose inhaled steroids can lower bone density and promote cataracts, indirectly raising fall risk.\n\n**A. Increased pneumonia incidence.** Inhaled corticosteroids raise pneumonia risk 1.2- to 1.6-fold in COPD patients. Risk is highest with high doses and blood eosinophils below 100 cells/µL.\n**B. Hoarseness.** Oropharyngeal deposition of up to 90% of inhaled steroids causes dysphonia and candidiasis.\n**C. Upper gastrointestinal bleeding.** Peptic ulcers and upper gastrointestinal bleeding complicate systemic corticosteroids, not inhaled therapy (p. 1253-1254).\n**D. Falls.** Falls are not a direct pharmacologic effect of inhaled corticosteroids (p. 1253-1254). However, steroid-related bone loss and cataracts can indirectly increase injurious falls.\n\nTrap: Pneumonia sounds too serious for an inhaler, but inhaled corticosteroids raise pneumonia risk 1.2- to 1.6-fold in COPD; upper gastrointestinal bleeding belongs to systemic steroids.",
     "ref": "Hazzard 8e · p. 1253-1254",
     "images": [],
     "topic": 21,
@@ -210999,6 +211101,9 @@
             0
           ]
         ]
+      },
+      {
+        "text": "\nTrap: Pneumonia sounds too serious for an inhaler, but inhaled corticosteroids raise pneumonia risk 1.2- to 1.6-fold in COPD; upper gastrointestinal bleeding belongs to systemic steroids."
       }
     ]
   },
@@ -276426,7 +276531,7 @@
     "suppliedArticle": false,
     "explanationIncomplete": false,
     "images": [],
-    "explanation": "**At age ≥75 years, PCI pairs aspirin and an anticoagulant with ticagrelor or clopidogrel.** Prasugrel carries a boxed warning for fatal and intracranial bleeding in adults aged 75 or older. Unfractionated heparin or enoxaparin provides single-agent procedural anticoagulation alongside dual antiplatelet therapy.\n\n**A. Aspirin, heparin, ticagrelor.** Aspirin and ticagrelor provide dual antiplatelet therapy alongside procedural unfractionated heparin during PCI (pp. 2060-2061).\n**B. Aspirin, enoxaparin, clopidogrel.** Aspirin and clopidogrel provide dual antiplatelet therapy alongside procedural enoxaparin during PCI (pp. 2060-2061). Clopidogrel reduces bleeding risk in older adults, while enoxaparin adjusts for renal function.\n**C. Aspirin, heparin, prasugrel.** Prasugrel is generally avoided at age ≥75 due to fatal and intracranial bleeding.\n**D. Aspirin, enoxaparin, fondaparinux.** Aspirin, enoxaparin, and fondaparinux stack two anticoagulants while omitting a required P2Y12 inhibitor.",
+    "explanation": "**At age ≥75 years, PCI pairs aspirin and an anticoagulant with ticagrelor or clopidogrel.** Prasugrel carries a boxed warning for fatal and intracranial bleeding in adults aged 75 or older. Unfractionated heparin or enoxaparin provides single-agent procedural anticoagulation alongside dual antiplatelet therapy.\n\n**A. Aspirin, heparin, ticagrelor.** Aspirin and ticagrelor provide dual antiplatelet therapy alongside procedural unfractionated heparin during PCI (pp. 2060-2061).\n**B. Aspirin, enoxaparin, clopidogrel.** Aspirin and clopidogrel provide dual antiplatelet therapy alongside procedural enoxaparin during PCI (pp. 2060-2061). Clopidogrel reduces bleeding risk in older adults, while enoxaparin adjusts for renal function.\n**C. Aspirin, heparin, prasugrel.** Prasugrel is generally avoided at age ≥75 due to fatal and intracranial bleeding.\n**D. Aspirin, enoxaparin, fondaparinux.** Aspirin, enoxaparin, and fondaparinux stack two anticoagulants while omitting a required P2Y12 inhibitor.\n\nTrap: Prasugrel is a potent P2Y12 inhibitor for PCI, but at 75 or older it carries a boxed warning for fatal and intracranial bleeding; ticagrelor or clopidogrel is used.",
     "optionRationales": [
       [
         {
@@ -276480,6 +276585,9 @@
             0
           ]
         ]
+      },
+      {
+        "text": "\nTrap: Prasugrel is a potent P2Y12 inhibitor for PCI, but at 75 or older it carries a boxed warning for fatal and intracranial bleeding; ticagrelor or clopidogrel is used."
       }
     ]
   },
@@ -277468,7 +277576,7 @@
     "suppliedArticle": false,
     "explanationIncomplete": false,
     "images": [],
-    "explanation": "**Bloody diarrhea with fever two days after a meal points to invasive E. coli.** Preformed bacterial toxins act within hours with prominent vomiting and watery stool. Hemorrhagic E. coli typically presents 12 to 72 hours after exposure and can trigger hemolytic-uremic syndrome.\n\n**A. Staphylococcus aureus.** Staphylococcus aureus produces a preformed toxin causing abrupt vomiting within 1 to 8 hours.\n**B. Rotavirus gastroenteritis.** Rotavirus causes vomiting, fever, and watery diarrhea after 1 to 3 days.\n**C. E. coli infection.** Enterohemorrhagic E (p. 300). coli causes bloody diarrhea 12 to 72 hours after exposure. Enteroinvasive E. coli strains similarly cause dysentery with fever.\n**D. Clostridium perfringens.** Clostridium perfringens enterotoxin causes watery diarrhea 7 to 30 hours after eating.",
+    "explanation": "**Bloody diarrhea with fever two days after a meal points to invasive E. coli.** Preformed bacterial toxins act within hours with prominent vomiting and watery stool. Hemorrhagic E. coli typically presents 12 to 72 hours after exposure and can trigger hemolytic-uremic syndrome.\n\n**A. Staphylococcus aureus.** Staphylococcus aureus produces a preformed toxin causing abrupt vomiting within 1 to 8 hours.\n**B. Rotavirus gastroenteritis.** Rotavirus causes vomiting, fever, and watery diarrhea after 1 to 3 days.\n**C. E. coli infection.** Enterohemorrhagic E (p. 300). coli causes bloody diarrhea 12 to 72 hours after exposure. Enteroinvasive E. coli strains similarly cause dysentery with fever.\n**D. Clostridium perfringens.** Clostridium perfringens enterotoxin causes watery diarrhea 7 to 30 hours after eating.\n\nTrap: A shared meal suggests staphylococcal food poisoning, but its preformed toxin causes abrupt vomiting within 1 to 8 hours; bloody diarrhea with fever two days later is invasive E. coli.",
     "optionRationales": [
       [
         {
@@ -277522,6 +277630,9 @@
             0
           ]
         ]
+      },
+      {
+        "text": "\nTrap: A shared meal suggests staphylococcal food poisoning, but its preformed toxin causes abrupt vomiting within 1 to 8 hours; bloody diarrhea with fever two days later is invasive E. coli."
       }
     ],
     "sourceOptionOrder": true
@@ -277646,7 +277757,7 @@
     "suppliedArticle": false,
     "explanationIncomplete": false,
     "images": [],
-    "explanation": "**Left ventricular aneurysm complications typically emerge weeks to months after acute myocardial infarction.** Primary ventricular fibrillation clusters in the first 24 to 48 hours after infarction. Mechanical ruptures peak within 24 hours and at 3 to 5 days, while Dressler syndrome appears at 1 to 4 weeks.\n\n**A. Left ventricular aneurysm.** True ventricular aneurysms cause complications weeks to months after myocardial infarction (pp. 2065, 2255).\n**B. Ventricular tachycardia.** Ventricular tachyarrhythmias occur predominantly within the first 24 to 48 hours after infarction. Scar-related ventricular tachycardia can appear later, yet VT remains mostly an early complication.\n**C. Papillary muscle rupture.** Papillary muscle rupture peaks within 24 hours and again at 3 to 5 days.\n**D. Postinfarction pericarditis.** Early pericardial inflammation commonly accompanies epicardial infarction within days. Postcardiac injury syndrome develops at 1 to 4 weeks, earlier than aneurysm complications.",
+    "explanation": "**Left ventricular aneurysm complications typically emerge weeks to months after acute myocardial infarction.** Primary ventricular fibrillation clusters in the first 24 to 48 hours after infarction. Mechanical ruptures peak within 24 hours and at 3 to 5 days, while Dressler syndrome appears at 1 to 4 weeks.\n\n**A. Left ventricular aneurysm.** True ventricular aneurysms cause complications weeks to months after myocardial infarction (pp. 2065, 2255).\n**B. Ventricular tachycardia.** Ventricular tachyarrhythmias occur predominantly within the first 24 to 48 hours after infarction. Scar-related ventricular tachycardia can appear later, yet VT remains mostly an early complication.\n**C. Papillary muscle rupture.** Papillary muscle rupture peaks within 24 hours and again at 3 to 5 days.\n**D. Postinfarction pericarditis.** Early pericardial inflammation commonly accompanies epicardial infarction within days. Postcardiac injury syndrome develops at 1 to 4 weeks, earlier than aneurysm complications.\n\nTrap: Dressler syndrome feels like the late complication, but it appears at 1 to 4 weeks; ventricular aneurysm complications emerge weeks to months later.",
     "optionRationales": [
       [
         {
@@ -277700,6 +277811,9 @@
             0
           ]
         ]
+      },
+      {
+        "text": "\nTrap: Dressler syndrome feels like the late complication, but it appears at 1 to 4 weeks; ventricular aneurysm complications emerge weeks to months later."
       }
     ]
   },
@@ -278099,7 +278213,7 @@
     "suppliedArticle": false,
     "explanationIncomplete": false,
     "images": [],
-    "explanation": "**Isolated prolonged PT with normal aPTT and lifelong surgical bleeding indicates factor VII deficiency.** Early vitamin K deficiency and warfarin also prolong PT alone, but not from birth. Prothrombin time is the most sensitive screening test for inherited factor VII deficiency.\n\n**A. Factor VII deficiency.** Factor VII sits exclusively in the extrinsic PT pathway, leaving aPTT normal (p. 456). Acquired causes like warfarin or liver disease do not explain lifelong bleeding.\n**B. Lupus anticoagulant.** Lupus anticoagulant typically prolongs the phospholipid-dependent aPTT without correcting on mixing studies.\n**C. Factor VIII deficiency.** Hemophilia A prolongs the intrinsic aPTT while leaving the PT normal.\n**D. Glanzmann thrombasthenia.** Glanzmann thrombasthenia impairs glycoprotein IIb/IIIa platelet aggregation, causing mucocutaneous bleeding.",
+    "explanation": "**Isolated prolonged PT with normal aPTT and lifelong surgical bleeding indicates factor VII deficiency.** Early vitamin K deficiency and warfarin also prolong PT alone, but not from birth. Prothrombin time is the most sensitive screening test for inherited factor VII deficiency.\n\n**A. Factor VII deficiency.** Factor VII sits exclusively in the extrinsic PT pathway, leaving aPTT normal (p. 456). Acquired causes like warfarin or liver disease do not explain lifelong bleeding.\n**B. Lupus anticoagulant.** Lupus anticoagulant typically prolongs the phospholipid-dependent aPTT without correcting on mixing studies.\n**C. Factor VIII deficiency.** Hemophilia A prolongs the intrinsic aPTT while leaving the PT normal.\n**D. Glanzmann thrombasthenia.** Glanzmann thrombasthenia impairs glycoprotein IIb/IIIa platelet aggregation, causing mucocutaneous bleeding.\n\nTrap: Lifelong surgical bleeding suggests hemophilia A, but factor VIII deficiency prolongs the aPTT; an isolated prolonged PT with a normal aPTT is factor VII deficiency.",
     "labTable": {
       "header": [
         "מדד",
@@ -278183,6 +278297,9 @@
             0
           ]
         ]
+      },
+      {
+        "text": "\nTrap: Lifelong surgical bleeding suggests hemophilia A, but factor VIII deficiency prolongs the aPTT; an isolated prolonged PT with a normal aPTT is factor VII deficiency."
       }
     ]
   },
@@ -278216,7 +278333,7 @@
     "suppliedArticle": false,
     "explanationIncomplete": false,
     "images": [],
-    "explanation": "**A serum-ascites albumin gradient of 1.1 g/dL or higher indicates portal hypertension.** Values below 1.1 g/dL suggest peritoneal carcinomatosis, tuberculosis, pancreatitis, or nephrotic syndrome. Within high-SAAG ascites, ascitic protein of 2.5 g/dL or higher points to cardiac ascites rather than cirrhosis.\n\n**A. Transudate means heart failure.** SAAG has replaced the older transudate classification for ascites evaluation. Cardiac ascites typically shows high protein (2.5 g/dL or more), unlike cirrhosis.\n**B. SAAG above 1.1 g/dL.** A high SAAG reflects elevated hepatic sinusoidal pressure from portal hypertension (p. 2631).\n**C. Cardiac ascites protein <2.5 g/dL.** Intact hepatic sinusoids in heart failure leak protein into ascitic fluid. Cardiac ascites therefore has protein of 2.5 g/dL or higher, unlike cirrhosis.\n**D. High protein and SBP risk.** Low ascitic protein below 1.5 g/dL increases spontaneous bacterial peritonitis risk. Antibiotic prophylaxis targets protein below 1 g/dL, prior SBP, or GI bleeding.",
+    "explanation": "**A serum-ascites albumin gradient of 1.1 g/dL or higher indicates portal hypertension.** Values below 1.1 g/dL suggest peritoneal carcinomatosis, tuberculosis, pancreatitis, or nephrotic syndrome. Within high-SAAG ascites, ascitic protein of 2.5 g/dL or higher points to cardiac ascites rather than cirrhosis.\n\n**A. Transudate means heart failure.** SAAG has replaced the older transudate classification for ascites evaluation. Cardiac ascites typically shows high protein (2.5 g/dL or more), unlike cirrhosis.\n**B. SAAG above 1.1 g/dL.** A high SAAG reflects elevated hepatic sinusoidal pressure from portal hypertension (p. 2631).\n**C. Cardiac ascites protein <2.5 g/dL.** Intact hepatic sinusoids in heart failure leak protein into ascitic fluid. Cardiac ascites therefore has protein of 2.5 g/dL or higher, unlike cirrhosis.\n**D. High protein and SBP risk.** Low ascitic protein below 1.5 g/dL increases spontaneous bacterial peritonitis risk. Antibiotic prophylaxis targets protein below 1 g/dL, prior SBP, or GI bleeding.\n\nTrap: Heart failure ascites sounds like a low-protein transudate, but intact sinusoids leak protein, so cardiac ascites has protein of 2.5 g/dL or more, unlike cirrhosis.",
     "optionRationales": [
       [
         {
@@ -278270,6 +278387,9 @@
             0
           ]
         ]
+      },
+      {
+        "text": "\nTrap: Heart failure ascites sounds like a low-protein transudate, but intact sinusoids leak protein, so cardiac ascites has protein of 2.5 g/dL or more, unlike cirrhosis."
       }
     ]
   },
@@ -278758,7 +278878,7 @@
     "suppliedArticle": false,
     "explanationIncomplete": false,
     "images": [],
-    "explanation": "**Post-splenectomy sepsis risk peaks within 3 years, involving encapsulated and gram-negative bacteria.** About 25% of asplenic patients develop a serious infection during life, with a 7% 10-year sepsis risk. Overwhelming bacterial sepsis remains a lifelong threat, whereas viral infection risk does not increase.\n\n**A. Increased viral infection risk.** Viral infection frequency does not increase following splenectomy. Asplenia primarily impairs encapsulated bacterial clearance and anti-capsular antibody production.\n**B. Highest risk: first 3 years.** Serious bacterial infection risk peaks during the first 3 years after splenectomy (p. 463).\n**C. Increased gram-negative bacterial infections.** Encapsulated Haemophilus influenzae and gram-negative enteric bacilli cause severe post-splenectomy infection (p. 463). Gram-negative pathogens act alongside encapsulated gram-positive organisms such as Streptococcus pneumoniae.\n**D. 3–5% lifetime serious infection.** A 3% to 5% figure markedly underestimates lifetime post-splenectomy serious infection rates. Roughly 25% of asplenic patients develop a serious infection over their lifetime.",
+    "explanation": "**Post-splenectomy sepsis risk peaks within 3 years, involving encapsulated and gram-negative bacteria.** About 25% of asplenic patients develop a serious infection during life, with a 7% 10-year sepsis risk. Overwhelming bacterial sepsis remains a lifelong threat, whereas viral infection risk does not increase.\n\n**A. Increased viral infection risk.** Viral infection frequency does not increase following splenectomy. Asplenia primarily impairs encapsulated bacterial clearance and anti-capsular antibody production.\n**B. Highest risk: first 3 years.** Serious bacterial infection risk peaks during the first 3 years after splenectomy (p. 463).\n**C. Increased gram-negative bacterial infections.** Encapsulated Haemophilus influenzae and gram-negative enteric bacilli cause severe post-splenectomy infection (p. 463). Gram-negative pathogens act alongside encapsulated gram-positive organisms such as Streptococcus pneumoniae.\n**D. 3–5% lifetime serious infection.** A 3% to 5% figure markedly underestimates lifetime post-splenectomy serious infection rates. Roughly 25% of asplenic patients develop a serious infection over their lifetime.\n\nTrap: A lifetime serious infection risk of 3–5% sounds plausible, but it markedly underestimates it: about 25% of asplenic patients develop a serious infection.",
     "optionRationales": [
       [
         {
@@ -278812,6 +278932,9 @@
             0
           ]
         ]
+      },
+      {
+        "text": "\nTrap: A lifetime serious infection risk of 3–5% sounds plausible, but it markedly underestimates it: about 25% of asplenic patients develop a serious infection."
       }
     ]
   },
@@ -279027,7 +279150,7 @@
     "suppliedArticle": false,
     "explanationIncomplete": false,
     "images": [],
-    "explanation": "**Hypertrophic obstructive cardiomyopathy produces a midsystolic murmur at the lower left sternal border.** Valsalva strain or rapid standing shrinks ventricular volume and intensifies dynamic outflow obstruction. Passive leg raising or squatting increases preload or afterload and softens the murmur.\n\n**A. Right second interspace maximum.** A right second interspace systolic murmur radiating to the carotids typifies aortic stenosis.\n**B. Louder with leg elevation.** Passive leg elevation increases venous return and enlarges left ventricular cavity size.\n**C. Harsh midsystolic murmur.** Dynamic outflow tract narrowing generates a harsh, late-peaking midsystolic ejection murmur (pp. 1821-1822). Outflow murmurs intensify during Valsalva or standing and soften with squatting.\n**D. Austin Flint diastolic murmur.** The Austin Flint apical diastolic rumble reflects severe chronic aortic regurgitation.",
+    "explanation": "**Hypertrophic obstructive cardiomyopathy produces a midsystolic murmur at the lower left sternal border.** Valsalva strain or rapid standing shrinks ventricular volume and intensifies dynamic outflow obstruction. Passive leg raising or squatting increases preload or afterload and softens the murmur.\n\n**A. Right second interspace maximum.** A right second interspace systolic murmur radiating to the carotids typifies aortic stenosis.\n**B. Louder with leg elevation.** Passive leg elevation increases venous return and enlarges left ventricular cavity size.\n**C. Harsh midsystolic murmur.** Dynamic outflow tract narrowing generates a harsh, late-peaking midsystolic ejection murmur (pp. 1821-1822). Outflow murmurs intensify during Valsalva or standing and soften with squatting.\n**D. Austin Flint diastolic murmur.** The Austin Flint apical diastolic rumble reflects severe chronic aortic regurgitation.\n\nTrap: A harsh systolic outflow murmur suggests aortic stenosis at the right second interspace, but the HOCM murmur sits at the lower left sternal border and softens, not intensifies, when the legs are raised.",
     "optionRationales": [
       [
         {
@@ -279081,6 +279204,9 @@
             0
           ]
         ]
+      },
+      {
+        "text": "\nTrap: A harsh systolic outflow murmur suggests aortic stenosis at the right second interspace, but the HOCM murmur sits at the lower left sternal border and softens, not intensifies, when the legs are raised."
       }
     ]
   },
@@ -279208,7 +279334,7 @@
     "suppliedArticle": false,
     "explanationIncomplete": false,
     "images": [],
-    "explanation": "**Transcatheter aortic valve replacement carries a higher permanent pacemaker risk than surgical replacement.** Both procedures achieve similar survival across surgical risk groups, but their complication profiles differ. TAVR has more paravalvular leak and vascular complications, whereas surgery has more atrial fibrillation, stroke, and bleeding.\n\n**A. More atrial fibrillation after TAVI.** Postoperative atrial fibrillation occurs less frequently after transcatheter replacement than after surgery.\n**B. More stroke after TAVI.** Postoperative stroke rates are lower after TAVR than after surgical replacement. TAVR causes more strokes only when compared against conservative medical management.\n**C. More pacemakers after TAVI.** TAVR frequently injures conduction tissue near the aortic annulus, causing high-degree AV block (pp. 1152-1153).\n**D. Less paravalvular leak after TAVI.** Paravalvular leak and vascular complications occur more often after TAVR than surgery.",
+    "explanation": "**Transcatheter aortic valve replacement carries a higher permanent pacemaker risk than surgical replacement.** Both procedures achieve similar survival across surgical risk groups, but their complication profiles differ. TAVR has more paravalvular leak and vascular complications, whereas surgery has more atrial fibrillation, stroke, and bleeding.\n\n**A. More atrial fibrillation after TAVI.** Postoperative atrial fibrillation occurs less frequently after transcatheter replacement than after surgery.\n**B. More stroke after TAVI.** Postoperative stroke rates are lower after TAVR than after surgical replacement. TAVR causes more strokes only when compared against conservative medical management.\n**C. More pacemakers after TAVI.** TAVR frequently injures conduction tissue near the aortic annulus, causing high-degree AV block (pp. 1152-1153).\n**D. Less paravalvular leak after TAVI.** Paravalvular leak and vascular complications occur more often after TAVR than surgery.\n\nTrap: A catheter across the aortic arch sounds like more stroke, but stroke rates are lower after TAVR than surgery; its excess is pacemakers, paravalvular leak and vascular complications.",
     "topics": [
       52
     ],
@@ -279265,6 +279391,9 @@
             0
           ]
         ]
+      },
+      {
+        "text": "\nTrap: A catheter across the aortic arch sounds like more stroke, but stroke rates are lower after TAVR than surgery; its excess is pacemakers, paravalvular leak and vascular complications."
       }
     ]
   },
@@ -279388,7 +279517,7 @@
     "suppliedArticle": false,
     "explanationIncomplete": false,
     "images": [],
-    "explanation": "**Hypercalcemia causes acquired nephrogenic diabetes insipidus with polyuria and dilute urine in metastatic cancer.** High calcium activates collecting-duct calcium-sensing receptors, impairing salt reabsorption and aquaporin-2 water channels. Urine osmolality below 250 mosmol/L indicates water diuresis rather than solute diuresis above 300 mosmol/L.\n\n**A. Resolving acute tubular necrosis.** Recovering tubular necrosis causes sodium-wasting solute diuresis after acute kidney injury. Solute diuresis raises urine osmolality above 300 mosmol/L rather than 200 mosmol/L.\n**B. Uncontrolled diabetes mellitus.** Glycosuria produces an osmotic solute diuresis with urine osmolality exceeding 300 mosmol/L. A dilute urine osmolality of 200 mosmol/L points to water diuresis instead.\n**C. Hypercalcemia (nephrogenic DI).** Elevated calcium impairs renal concentrating ability, causing dilute polyuria and volume depletion (p. 337).\n**D. High-dose furosemide.** Loop diuretics drive a natriuretic solute diuresis with high urinary sodium losses.",
+    "explanation": "**Hypercalcemia causes acquired nephrogenic diabetes insipidus with polyuria and dilute urine in metastatic cancer.** High calcium activates collecting-duct calcium-sensing receptors, impairing salt reabsorption and aquaporin-2 water channels. Urine osmolality below 250 mosmol/L indicates water diuresis rather than solute diuresis above 300 mosmol/L.\n\n**A. Resolving acute tubular necrosis.** Recovering tubular necrosis causes sodium-wasting solute diuresis after acute kidney injury. Solute diuresis raises urine osmolality above 300 mosmol/L rather than 200 mosmol/L.\n**B. Uncontrolled diabetes mellitus.** Glycosuria produces an osmotic solute diuresis with urine osmolality exceeding 300 mosmol/L. A dilute urine osmolality of 200 mosmol/L points to water diuresis instead.\n**C. Hypercalcemia (nephrogenic DI).** Elevated calcium impairs renal concentrating ability, causing dilute polyuria and volume depletion (p. 337).\n**D. High-dose furosemide.** Loop diuretics drive a natriuretic solute diuresis with high urinary sodium losses.\n\nTrap: A diabetic with polyuria suggests glycosuria, but osmotic diuresis keeps urine osmolality above 300 mosmol/L; dilute urine at 200 is water diuresis, here from hypercalcemia.",
     "optionRationales": [
       [
         {
@@ -279442,6 +279571,9 @@
             0
           ]
         ]
+      },
+      {
+        "text": "\nTrap: A diabetic with polyuria suggests glycosuria, but osmotic diuresis keeps urine osmolality above 300 mosmol/L; dilute urine at 200 is water diuresis, here from hypercalcemia."
       }
     ]
   },
@@ -284804,7 +284936,7 @@
     "suppliedArticle": false,
     "explanationIncomplete": false,
     "images": [],
-    "explanation": "**Cold extremities, raised JVP, and lung crackles define cardiogenic shock, requiring myocardial ischemia evaluation.** Acute myocardial infarction with left ventricular dysfunction is the most frequent cause, and postoperative pain may be masked by analgesics. Early ECG identifies acute ischemia while perfusion is supported.\n\n**A. Rule out adrenal insufficiency.** Adrenal crisis causes distributive hypotension with low vascular resistance rather than venous congestion.\n**B. Search for infection.** Septic shock typically produces warm extremities and high-output distributive physiology. Cold periphery, elevated JVP, and crackles indicate pump failure instead.\n**C. Search for bleeding.** Hypovolemic hemorrhage lowers JVP and leaves lung fields clear. Raised JVP and basal crackles argue strongly against postoperative bleeding.\n**D. Rule out cardiac ischemia.** Acute myocardial infarction causes most cases of postoperative cardiogenic shock (p. 2219).",
+    "explanation": "**Cold extremities, raised JVP, and lung crackles define cardiogenic shock, requiring myocardial ischemia evaluation.** Acute myocardial infarction with left ventricular dysfunction is the most frequent cause, and postoperative pain may be masked by analgesics. Early ECG identifies acute ischemia while perfusion is supported.\n\n**A. Rule out adrenal insufficiency.** Adrenal crisis causes distributive hypotension with low vascular resistance rather than venous congestion.\n**B. Search for infection.** Septic shock typically produces warm extremities and high-output distributive physiology. Cold periphery, elevated JVP, and crackles indicate pump failure instead.\n**C. Search for bleeding.** Hypovolemic hemorrhage lowers JVP and leaves lung fields clear. Raised JVP and basal crackles argue strongly against postoperative bleeding.\n**D. Rule out cardiac ischemia.** Acute myocardial infarction causes most cases of postoperative cardiogenic shock (p. 2219).\n\nTrap: Postoperative shock invites a search for bleeding, but hemorrhage lowers the JVP and leaves the lungs clear; a raised JVP, crackles and a cold periphery mean pump failure.",
     "optionRationales": [
       [
         {
@@ -284858,6 +284990,9 @@
             0
           ]
         ]
+      },
+      {
+        "text": "\nTrap: Postoperative shock invites a search for bleeding, but hemorrhage lowers the JVP and leaves the lungs clear; a raised JVP, crackles and a cold periphery mean pump failure."
       }
     ]
   },
@@ -284891,7 +285026,7 @@
     "suppliedArticle": false,
     "explanationIncomplete": false,
     "images": [],
-    "explanation": "**Metoclopramide is a prokinetic antiemetic that accelerates gastric emptying and promotes gut motility.** Metoclopramide acts as a 5-HT4 agonist and dopamine D2 antagonist, whereas most other antiemetics act centrally without prokinetic action. In older adults, metoclopramide carries a risk of extrapyramidal symptoms and tardive dyskinesia.\n\n**A. Metoclopramide (prokinetic antiemetic).** Metoclopramide stimulates 5-HT4 receptors and blocks D2 receptors to accelerate gastric emptying (p. 294).\n**B. Ondansetron (5-HT3 antagonist).** Ondansetron blocks 5-HT3 receptors on vagal and central emetic pathways. Ondansetron treats postoperative and chemotherapy-induced nausea without stimulating gut motility.\n**C. Scopolamine (anticholinergic agent).** Scopolamine is a centrally acting anticholinergic targeting vestibular muscarinic receptors for motion sickness.\n**D. Gabapentin (central modulator).** Gabapentin modulates central neural pathways in selected settings such as chemotherapy-induced nausea.",
+    "explanation": "**Metoclopramide is a prokinetic antiemetic that accelerates gastric emptying and promotes gut motility.** Metoclopramide acts as a 5-HT4 agonist and dopamine D2 antagonist, whereas most other antiemetics act centrally without prokinetic action. In older adults, metoclopramide carries a risk of extrapyramidal symptoms and tardive dyskinesia.\n\n**A. Metoclopramide (prokinetic antiemetic).** Metoclopramide stimulates 5-HT4 receptors and blocks D2 receptors to accelerate gastric emptying (p. 294).\n**B. Ondansetron (5-HT3 antagonist).** Ondansetron blocks 5-HT3 receptors on vagal and central emetic pathways. Ondansetron treats postoperative and chemotherapy-induced nausea without stimulating gut motility.\n**C. Scopolamine (anticholinergic agent).** Scopolamine is a centrally acting anticholinergic targeting vestibular muscarinic receptors for motion sickness.\n**D. Gabapentin (central modulator).** Gabapentin modulates central neural pathways in selected settings such as chemotherapy-induced nausea.\n\nTrap: Ondansetron is the familiar antiemetic, but it blocks 5-HT3 receptors without stimulating gut motility; metoclopramide is the prokinetic.",
     "optionRationales": [
       [
         {
@@ -284945,6 +285080,9 @@
             0
           ]
         ]
+      },
+      {
+        "text": "\nTrap: Ondansetron is the familiar antiemetic, but it blocks 5-HT3 receptors without stimulating gut motility; metoclopramide is the prokinetic."
       }
     ]
   },
@@ -284980,7 +285118,7 @@
     "images": [
       "data/mcq/images/geri_2024may_basic_q143.webp"
     ],
-    "explanation": "**Ciprofloxacin prolongs the QTc interval, triggering torsades de pointes alongside amiodarone and antipsychotics.** Adding ciprofloxacin to amiodarone and risperidone explains syncope with marked QT prolongation. Because of QT prolongation and tendinopathy, fluoroquinolones are avoided as first-line cystitis therapy.\n\n**A. Ciprofloxacin therapy.** Ciprofloxacin is a fluoroquinolone that prolongs ventricular repolarization (p. 1709). Combined with amiodarone and risperidone, ciprofloxacin markedly raises QTc prolongation and torsades risk.\n**B. Trimethoprim plus sulfamethoxazole.** Trimethoprim-sulfamethoxazole causes hypersensitivity, hyperkalemia, elevated creatinine, and warfarin or sulfonylurea interactions.\n**C. Amoxicillin plus clavulanate.** Amoxicillin-clavulanate is a beta-lactam associated with hypersensitivity and gastrointestinal upset.\n**D. Cefuroxime therapy.** Cefuroxime is a cephalosporin whose main adverse effects are hypersensitivity and rare neurotoxicity.",
+    "explanation": "**Ciprofloxacin prolongs the QTc interval, triggering torsades de pointes alongside amiodarone and antipsychotics.** Adding ciprofloxacin to amiodarone and risperidone explains syncope with marked QT prolongation. Because of QT prolongation and tendinopathy, fluoroquinolones are avoided as first-line cystitis therapy.\n\n**A. Ciprofloxacin therapy.** Ciprofloxacin is a fluoroquinolone that prolongs ventricular repolarization (p. 1709). Combined with amiodarone and risperidone, ciprofloxacin markedly raises QTc prolongation and torsades risk.\n**B. Trimethoprim plus sulfamethoxazole.** Trimethoprim-sulfamethoxazole causes hypersensitivity, hyperkalemia, elevated creatinine, and warfarin or sulfonylurea interactions.\n**C. Amoxicillin plus clavulanate.** Amoxicillin-clavulanate is a beta-lactam associated with hypersensitivity and gastrointestinal upset.\n**D. Cefuroxime therapy.** Cefuroxime is a cephalosporin whose main adverse effects are hypersensitivity and rare neurotoxicity.\n\nTrap: Trimethoprim-sulfamethoxazole has many interactions, which makes it suspect, but its problems are hyperkalemia, hypersensitivity and warfarin or sulfonylurea interactions; ciprofloxacin adds QT prolongation to amiodarone and risperidone.",
     "optionRationales": [
       [
         {
@@ -285034,6 +285172,9 @@
             0
           ]
         ]
+      },
+      {
+        "text": "\nTrap: Trimethoprim-sulfamethoxazole has many interactions, which makes it suspect, but its problems are hyperkalemia, hypersensitivity and warfarin or sulfonylurea interactions; ciprofloxacin adds QT prolongation to amiodarone and risperidone."
       }
     ]
   },
@@ -285350,7 +285491,7 @@
     "images": [
       "data/mcq/images/geri_2024may_basic_q147.webp"
     ],
-    "explanation": "**Right-sided ECG is the first bedside test for suspected right ventricular myocardial infarction.** Inferior infarction with hypotension, distended neck veins, and clear lungs strongly suggests right ventricular involvement. ST elevation in V4R typically appears within 24 hours and guides preload-preserving fluid therapy without nitrates.\n\n**A. Liver ultrasound.** Right upper quadrant tenderness reflects acute hepatic congestion from right ventricular failure.\n**B. Serum potassium.** Serum potassium monitoring helps prevent arrhythmias after acute myocardial infarction. Potassium measurement does not diagnose right ventricular infarction in inferior STEMI.\n**C. Right-sided ECG.** Right-sided V4R leads detect right ventricular ST elevation at the bedside (p. 2062). Immediate right-sided ECG confirms right ventricular involvement and guides preload preservation.\n**D. CT angiography.** CT angiography evaluates pulmonary embolism or aortic dissection in undifferentiated shock. With inferior ST elevation present, CT angiography would unnecessarily delay reperfusion.",
+    "explanation": "**Right-sided ECG is the first bedside test for suspected right ventricular myocardial infarction.** Inferior infarction with hypotension, distended neck veins, and clear lungs strongly suggests right ventricular involvement. ST elevation in V4R typically appears within 24 hours and guides preload-preserving fluid therapy without nitrates.\n\n**A. Liver ultrasound.** Right upper quadrant tenderness reflects acute hepatic congestion from right ventricular failure.\n**B. Serum potassium.** Serum potassium monitoring helps prevent arrhythmias after acute myocardial infarction. Potassium measurement does not diagnose right ventricular infarction in inferior STEMI.\n**C. Right-sided ECG.** Right-sided V4R leads detect right ventricular ST elevation at the bedside (p. 2062). Immediate right-sided ECG confirms right ventricular involvement and guides preload preservation.\n**D. CT angiography.** CT angiography evaluates pulmonary embolism or aortic dissection in undifferentiated shock. With inferior ST elevation present, CT angiography would unnecessarily delay reperfusion.\n\nTrap: Right upper quadrant tenderness invites a liver ultrasound, but it reflects hepatic congestion from right ventricular failure; a right-sided ECG confirms the right ventricular infarction.",
     "optionRationales": [
       [
         {
@@ -285404,6 +285545,9 @@
             0
           ]
         ]
+      },
+      {
+        "text": "\nTrap: Right upper quadrant tenderness invites a liver ultrasound, but it reflects hepatic congestion from right ventricular failure; a right-sided ECG confirms the right ventricular infarction."
       }
     ]
   },
@@ -285531,7 +285675,7 @@
     "suppliedArticle": false,
     "explanationIncomplete": false,
     "images": [],
-    "explanation": "**Lithium raises the neutrophil count (neutrophilia) and therefore does not cause drug-induced neutropenia.** Most drug-induced neutropenias result from bone marrow suppression or immune destruction of neutrophils. Chloramphenicol, clozapine, and methimazole are all classic causes of neutropenia and agranulocytosis.\n\n**A. Lithium (Licarbium).** Lithium characteristically causes neutrophilia alongside tremor, polyuria, and hypothyroidism (p. 444). Lithium elevates rather than lowers the circulating neutrophil count.\n**B. Chloramphenicol (Synthomycin).** Chloramphenicol suppresses proliferation of myeloid precursors in the bone marrow. Chloramphenicol is a classic antibiotic cause of dose-related neutropenia and aplastic anemia.\n**C. Clozapine (Leponex).** Clozapine causes agranulocytosis in roughly 1% of patients and requires neutrophil monitoring.\n**D. Methimazole (Mercaptizole).** Methimazole causes agranulocytosis in 0.1%–0.5% of treated patients. Fever, sore throat, or mouth ulcers require stopping methimazole and checking blood counts.",
+    "explanation": "**Lithium raises the neutrophil count (neutrophilia) and therefore does not cause drug-induced neutropenia.** Most drug-induced neutropenias result from bone marrow suppression or immune destruction of neutrophils. Chloramphenicol, clozapine, and methimazole are all classic causes of neutropenia and agranulocytosis.\n\n**A. Lithium (Licarbium).** Lithium characteristically causes neutrophilia alongside tremor, polyuria, and hypothyroidism (p. 444). Lithium elevates rather than lowers the circulating neutrophil count.\n**B. Chloramphenicol (Synthomycin).** Chloramphenicol suppresses proliferation of myeloid precursors in the bone marrow. Chloramphenicol is a classic antibiotic cause of dose-related neutropenia and aplastic anemia.\n**C. Clozapine (Leponex).** Clozapine causes agranulocytosis in roughly 1% of patients and requires neutrophil monitoring.\n**D. Methimazole (Mercaptizole).** Methimazole causes agranulocytosis in 0.1%–0.5% of treated patients. Fever, sore throat, or mouth ulcers require stopping methimazole and checking blood counts.\n\nTrap: Lithium is a psychiatric drug like clozapine, which makes it look marrow-toxic, but it raises the neutrophil count; chloramphenicol, clozapine and methimazole all cause neutropenia.",
     "optionRationales": [
       [
         {
@@ -285585,6 +285729,9 @@
             0
           ]
         ]
+      },
+      {
+        "text": "\nTrap: Lithium is a psychiatric drug like clozapine, which makes it look marrow-toxic, but it raises the neutrophil count; chloramphenicol, clozapine and methimazole all cause neutropenia."
       }
     ]
   },
@@ -285618,7 +285765,7 @@
     "suppliedArticle": false,
     "explanationIncomplete": false,
     "images": [],
-    "explanation": "**Cardiopulmonary bypass causes acute kidney injury via inflammation, pigment nephropathy, and atheroembolism, not thrombosis.** Sustained renal hypoperfusion during cardiac surgery also contributes to tubular injury, with dialysis required in roughly 1% of cases. Renal vein thrombosis instead complicates hypercoagulable nephrotic states such as membranous nephropathy.\n\n**A. Inflammation from leukocyte activation.** Blood contact with the bypass circuit activates leukocytes and inflammatory cascades.\n**B. Pigment nephropathy.** Cardiopulmonary bypass induces mechanical red cell hemolysis. Released free hemoglobin injures renal tubules similarly to myoglobin in rhabdomyolysis.\n**C. Aortic atheroembolism.** Aortic cross-clamping or cannulation dislodges cholesterol crystals that occlude small renal arteries.\n**D. Renal vein thrombosis.** Renal vein thrombosis complicates hypercoagulable nephrotic syndrome, especially membranous nephropathy with severe hypoalbuminemia (p. 2299).",
+    "explanation": "**Cardiopulmonary bypass causes acute kidney injury via inflammation, pigment nephropathy, and atheroembolism, not thrombosis.** Sustained renal hypoperfusion during cardiac surgery also contributes to tubular injury, with dialysis required in roughly 1% of cases. Renal vein thrombosis instead complicates hypercoagulable nephrotic states such as membranous nephropathy.\n\n**A. Inflammation from leukocyte activation.** Blood contact with the bypass circuit activates leukocytes and inflammatory cascades.\n**B. Pigment nephropathy.** Cardiopulmonary bypass induces mechanical red cell hemolysis. Released free hemoglobin injures renal tubules similarly to myoglobin in rhabdomyolysis.\n**C. Aortic atheroembolism.** Aortic cross-clamping or cannulation dislodges cholesterol crystals that occlude small renal arteries.\n**D. Renal vein thrombosis.** Renal vein thrombosis complicates hypercoagulable nephrotic syndrome, especially membranous nephropathy with severe hypoalbuminemia (p. 2299).\n\nTrap: Pigment nephropathy sounds like a rhabdomyolysis problem, but the bypass circuit hemolyzes red cells and free hemoglobin injures the tubules; renal vein thrombosis belongs to nephrotic states.",
     "optionRationales": [
       [
         {
@@ -285672,6 +285819,9 @@
             0
           ]
         ]
+      },
+      {
+        "text": "\nTrap: Pigment nephropathy sounds like a rhabdomyolysis problem, but the bypass circuit hemolyzes red cells and free hemoglobin injures the tubules; renal vein thrombosis belongs to nephrotic states."
       }
     ]
   },
