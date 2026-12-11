@@ -1511,7 +1511,12 @@ function rememberTabVisit(snapshot){
   if(snapshot.readingAnchor)state.hazzardReadingAnchor=snapshot.readingAnchor;
   tabVisits[key]={href:location.pathname+location.search+location.hash,state,snapshot,y:snapshot.windowY,inner:snapshot.surfaceY};
    if(!panel.open&&cid==='bank'&&state.bonusBatch&&document.querySelector('#mcqViewport:not([hidden]) .mcq-stem'))tabVisits.bonus=tabVisits[key];
-  try{localStorage.setItem(tabMemoryKey,JSON.stringify(tabVisits));}catch{}
+  // Only this tab's entry is written: another window (the installed app beside a browser tab) keeps its own visits.
+  try{
+    let stored={};try{stored=JSON.parse(localStorage.getItem(tabMemoryKey)||'{}')||{};}catch{}
+    stored[key]=tabVisits[key];if(tabVisits.bonus)stored.bonus=tabVisits.bonus;
+    localStorage.setItem(tabMemoryKey,JSON.stringify(stored));
+  }catch{}
 }
 function restoreTabViewport(visit){
   if(!visit)return;
