@@ -31,7 +31,7 @@ body :is(#mcqViewport,#statsViewport) .directory-types button:disabled {opacity:
 .mcq-explanation .mcq-option-explanation {border-width:0;border-inline-start:3px solid var(--rule);border-radius:0;padding:.4em .6em}
 .review-session {margin-bottom:.6em}
 .review-progress {display:flex;gap:.65em;align-items:center;margin:.35em 0 .2em;font:400 var(--type-label)/1.35 var(--ui)}
-.review-progress span {flex:none;font-variant-numeric:tabular-nums;color:var(--ink)}
+.review-progress > span {flex:none;font-variant-numeric:tabular-nums;color:var(--ink)}
 .review-progress progress {flex:1;min-width:0;height:.45em;accent-color:var(--accent)}
 #mcqViewport .review-progress:has(>.today-reset) {flex-wrap:wrap;row-gap:0}
 #mcqViewport .review-progress:has(>.today-reset)>progress {min-inline-size:1.25rem}

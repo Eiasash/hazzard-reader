@@ -2,6 +2,13 @@
   "schema": 1,
   "releases": [
     {
+      "version": "v634",
+      "date": "2026-12-11",
+      "changes": [
+        "Today shows the missed question previews after flashcards, and every question set uses List."
+      ]
+    },
+    {
       "version": "v633",
       "date": "2026-12-11",
       "changes": [
