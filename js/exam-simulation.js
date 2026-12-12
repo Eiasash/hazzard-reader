@@ -356,7 +356,7 @@ window.HazzardSimulation = (() => {
         (appealHTML(v.session)?'<p class="meta">The exam score follows the Basic-track appeal key. Review scheduling follows the question bank key.</p>':'')+
         '<div class="practice-result-actions"><button class="primary" data-sim="review">'+(blankSubmission(v.session)?'Review questions':'Review answers')+' ('+v.session.ids.length+')</button><button data-sim="practice-missed" '+(!practice.length?'disabled':'')+'>Practice missed, unanswered or flagged ('+practice.length+')</button><button data-sim="setup">Choose another exam</button></div></section>'+chapterResults(v.session)+appealHTML(v.session)+historyHTML(v);
     }
-    let shownRunning=null;
+    let listBehind=null;
     function render(){
       notes.flush();
       const previousResult=renderedResult;
@@ -369,12 +369,13 @@ window.HazzardSimulation = (() => {
         const v=read(),archived=linkedResult&&linkedResult!==v.session?.id?v.history[linkedResult]:null;
         const s=archived?null:currentSession(v);let html='';
         if(s?.status!=='running'||s.id!==confirmAttempt)confirmAttempt=null;
-        if(s?.status==='running'&&!setup)shownRunning=s.id;
-        // The paper this screen showed running is now scored (Finish exam or the deadline): Back from its score goes to
-        // the list of papers on every path. A paper started from its start card already has the list entry behind it; one
-        // resumed from the list, reopened after a kill or opened from elsewhere gets it now.
-        if(s?.status==='submitted'&&shownRunning===s.id){
-          shownRunning=null;
+        if(s?.status==='running'&&!setup)listBehind=s.id;
+        // A paper this screen showed running is now scored (Finish exam or the deadline), or a scored paper's row was
+        // tapped in the list (the last paper sat opens its result in place): Back from its score goes to the list of
+        // papers on every path. A paper started from its start card already has the list entry behind it; one resumed
+        // from the list, reopened after a kill, opened from elsewhere or opened from its list row gets it now.
+        if(s?.status==='submitted'&&listBehind===s.id){
+          listBehind=null;
           if(history.state?.hazzardExamEntry!==s.id){
             HazzardRouter.commitUI(location.href,{...history.state,hazzardSittingSetup:null,hazzardExamResults:null,hazzardExamReview:null},true);
             HazzardRouter.commitUI(location.href,{...history.state,hazzardExamEntry:s.id},false);
@@ -539,7 +540,7 @@ window.HazzardSimulation = (() => {
           host.scrollTop=y;return;
         }
         else if(action==='setup'){if(linkedResult){HazzardRouter.go('?chapter=mock&simulation=1');return;}setup=true;selectedSitting='';}
-        else if(action==='resume'){setup=false;reviewing=false;await check();}
+        else if(action==='resume'){setup=false;reviewing=false;const s=read().session;if(s?.status==='submitted')listBehind=s.id;await check();}
         else if(action==='practice-missed'){const ids=practiceIds(read().session);if(ids.length)HazzardRouter.go(HazzardMCQ.sessionURL(ids)+'&retry=1&from=past-exam');return;}
         else if(action==='review'){enterReview(0);}
         else if(action==='result'){
