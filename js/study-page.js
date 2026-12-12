@@ -897,9 +897,9 @@ window.HazzardStudyPage = (() => {
       };
       // Every match in priority order; the first one the open view shows wins: a passage (text, table row, book figure or
       // diagram) naming the question, then one citing its page, then a section's Asked chip listing the question. Only
-      // teaching text is a target: never
-      // Test yourself, a bare Sources line or page link, a match the open view hides (a Revision-only memory hook) or a
-      // neighbour of one; with none, none (generate_startup_data.py's studyPassages agree, so such a question gets no link).
+      // teaching text is a target: never Test yourself, a bare Sources line or page link, a match the open view hides (a
+      // Revision-only memory hook) or a neighbour of one; with none, none (generate_startup_data.py's studyPassages agree,
+      // so such a question gets no link).
       const found=[],askedIn=[];
       if(studyQ){
         const matchesQ=el=>{
