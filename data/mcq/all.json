@@ -16420,7 +16420,7 @@
     "id": "mcq-9ab87c4570a97da9928617ed",
     "sourceIndex": 209,
     "kind": "practice",
-    "q": "Which nutritional approach to sarcopenia is consistent with the evidence described in Hazzard?",
+    "q": "Which nutritional approach to sarcopenia is supported by the evidence?",
     "o": [
       "Consider vitamin D on the basis of demonstrated improvement in muscle function in sarcopenia",
       "Review food intake and consider high-protein supplements when usual food does not meet requirements",
@@ -16432,7 +16432,7 @@
       1
     ],
     "t": "Hazzard",
-    "explanation": "**Review food intake first and add complete high-protein supplements when diet falls short.** Older adults need 1 to 1.2 g/kg/day of protein when healthy and up to 1.5 g/kg/day in disease. Pairing expert nutritional review with resistance exercise delivers better outcomes than isolated supplements.\n\n**A. Vitamin D for muscle benefit.** Vitamin D has no proven muscle-function benefit in sarcopenia without severe deficiency.\n**B. Review intake and supplement shortfalls.** Expert dietary review identifies protein deficits before adding complete high-protein oral supplements (p. 737).\n**C. Isolated leucine supplementation.** Trials tested leucine and HMB inside complete oral supplements, not in isolation.\n**D. Evenly spread protein timing.** Timing a protein boost near exercise supports muscle synthesis better than spreading evenly.\n\nReference · Hazzard 8e, p. 737. ICFSR sarcopenia guidelines (Dent et al. J Nutr Health Aging 2018). PROT-AGE Study Group position paper (Bauer et al. J Am Med Dir Assoc 2013).",
+    "explanation": "**Most older people do not reach the recommended protein intake (1–1.2 g/kg/day, up to 1.5 g/kg in disease), so food intake is reviewed and high-protein oral supplements are considered when usual food cannot meet the need.** Vitamin D has not improved muscle function except in severe deficiency, and a timed protein boost near exercise seems better than spreading intake.\n\n**A. Vitamin D for muscle function.** Vitamin D has not been shown to improve muscle function in sarcopenia.\n**B. Review intake, add protein supplements.** This follows the evidence.\n**C. Isolated leucine.** Leucine effects came within full oral supplements; isolated use is unproven.\n**D. Spread protein through the day.** A timed boost seems better than spreading it out.\n\nReference · Hazzard 8e, pp. 736–737.",
     "ref": "Hazzard 8e, Ch 49, p. 737",
     "images": [],
     "topic": 9,
@@ -16444,12 +16444,12 @@
       47
     ],
     "sourceChecked": {
-      "release": "v435",
-      "route": "section-I-recheck",
+      "release": "v670",
+      "route": "source-review",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed.",
-      "locator": "p. 737",
+      "locator": "pp. 736–737",
       "outcome": "VERIFIED",
-      "changedAt": "2026-11-28T04:30:00+00:00"
+      "changedAt": "2026-12-12T23:03:11+02:00"
     },
     "label": "Source: Hazzard 8e · 737",
     "optionRationales": [
@@ -16457,34 +16457,34 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Vitamin D for muscle benefit.** Vitamin D has no proven muscle-function benefit in sarcopenia without severe deficiency."
+          "body": ". Vitamin D for muscle function.** Vitamin D has not been shown to improve muscle function in sarcopenia."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Review intake and supplement shortfalls.** Expert dietary review identifies protein deficits before adding complete high-protein oral supplements (p. 737)."
+          "body": ". Review intake, add protein supplements.** This follows the evidence."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Isolated leucine supplementation.** Trials tested leucine and HMB inside complete oral supplements, not in isolation."
+          "body": ". Isolated leucine.** Leucine effects came within full oral supplements; isolated use is unproven."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Evenly spread protein timing.** Timing a protein boost near exercise supports muscle synthesis better than spreading evenly."
+          "body": ". Spread protein through the day.** A timed boost seems better than spreading it out."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Review food intake first and add complete high-protein supplements when diet falls short.** Older adults need 1 to 1.2 g/kg/day of protein when healthy and up to 1.5 g/kg/day in disease. Pairing expert nutritional review with resistance exercise delivers better outcomes than isolated supplements.\n"
+        "text": "**Most older people do not reach the recommended protein intake (1–1.2 g/kg/day, up to 1.5 g/kg in disease), so food intake is reviewed and high-protein oral supplements are considered when usual food cannot meet the need.** Vitamin D has not improved muscle function except in severe deficiency, and a timed protein boost near exercise seems better than spreading intake.\n"
       },
       {
         "options": [
@@ -16507,7 +16507,7 @@
         ]
       },
       {
-        "text": "\nReference · Hazzard 8e, p. 737. ICFSR sarcopenia guidelines (Dent et al. J Nutr Health Aging 2018). PROT-AGE Study Group position paper (Bauer et al. J Am Med Dir Assoc 2013)."
+        "text": "\nReference · Hazzard 8e, pp. 736–737."
       }
     ],
     "sourceOptionOrder": true,
@@ -47909,7 +47909,7 @@
     "id": "mcq-c934f85740cf8a8c28af83b2",
     "sourceIndex": 666,
     "kind": "practice",
-    "q": "An 82-year-old woman reports weakness, difficulty rising from a chair, and falls. Her SARC-F screen is positive. In the stepwise approach described in Hazzard, which parameter should be measured first?",
+    "q": "An 82-year-old woman reports weakness, difficulty rising from a chair, and falls. Her SARC-F screen is positive. In a stepwise diagnostic approach, which parameter should be measured first?",
     "o": [
       "Serum albumin concentration to assess nutritional status",
       "Standardized handgrip strength to assess muscle strength",
@@ -47921,7 +47921,7 @@
       1
     ],
     "t": "Hazzard",
-    "explanation": "**After a positive SARC-F screen, muscle strength via handgrip is the first parameter measured.** The EWGSOP2 pathway follows Find, Assess, Confirm, and Severity, using grip strength before mass confirmation. Low handgrip strength (below 27 kg in men, 16 kg in women) makes sarcopenia likely.\n\n**A. Serum albumin nutritional marker.** Serum albumin is not an EWGSOP2 sarcopenia criterion, and nutritional markers follow confirmed diagnosis.\n**B. Standardized handgrip strength testing.** Handgrip strength proxies leg strength reliably and identifies probable sarcopenia warranting early treatment (p. 734).\n**C. DXA bone mineral density.** DXA confirms appendicular lean mass later, whereas bone density is not a sarcopenia criterion.\n**D. Peripheral nerve conduction velocity.** Nerve conduction velocity is not an EWGSOP2 sarcopenia criterion, which begins by measuring muscle strength.\n\nTrap: EWGSOP2 measures muscle strength before ordering DXA to confirm reduced appendicular lean mass.",
+    "explanation": "**In the EWGSOP2 stepwise approach, the first parameter measured when sarcopenia is suspected (clinically or by a positive SARC-F) is muscle strength, usually handgrip strength.** Muscle mass confirms it, and physical performance grades severity.\n\n**A. Albumin.** It does not measure muscle.\n**B. Handgrip strength.** The first measure.\n**C. DXA bone density.** Bone density does not assess muscle strength.\n**D. Nerve conduction.** It does not assess muscle strength.\n\nReference · Hazzard 8e, pp. 732, 734.",
     "ref": "Hazzard Ch 49 — MUSCLE AGING AND SARCOPENIA",
     "images": [],
     "topic": 3,
@@ -47933,46 +47933,46 @@
       47
     ],
     "sourceChecked": {
-      "release": "v435",
-      "route": "section-I-recheck",
+      "release": "v670",
+      "route": "source-review",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed.",
       "locator": "p. 734",
       "outcome": "VERIFIED",
-      "changedAt": "2026-10-11T17:02:00.731168+03:00"
+      "changedAt": "2026-12-12T23:03:11+02:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Serum albumin nutritional marker.** Serum albumin is not an EWGSOP2 sarcopenia criterion, and nutritional markers follow confirmed diagnosis."
+          "body": ". Albumin.** It does not measure muscle."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Standardized handgrip strength testing.** Handgrip strength proxies leg strength reliably and identifies probable sarcopenia warranting early treatment (p. 734)."
+          "body": ". Handgrip strength.** The first measure."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". DXA bone mineral density.** DXA confirms appendicular lean mass later, whereas bone density is not a sarcopenia criterion."
+          "body": ". DXA bone density.** Bone density does not assess muscle strength."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Peripheral nerve conduction velocity.** Nerve conduction velocity is not an EWGSOP2 sarcopenia criterion, which begins by measuring muscle strength."
+          "body": ". Nerve conduction.** It does not assess muscle strength."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**After a positive SARC-F screen, muscle strength via handgrip is the first parameter measured.** The EWGSOP2 pathway follows Find, Assess, Confirm, and Severity, using grip strength before mass confirmation. Low handgrip strength (below 27 kg in men, 16 kg in women) makes sarcopenia likely.\n"
+        "text": "**In the EWGSOP2 stepwise approach, the first parameter measured when sarcopenia is suspected (clinically or by a positive SARC-F) is muscle strength, usually handgrip strength.** Muscle mass confirms it, and physical performance grades severity.\n"
       },
       {
         "options": [
@@ -47995,15 +47995,16 @@
         ]
       },
       {
-        "text": "\nTrap: EWGSOP2 measures muscle strength before ordering DXA to confirm reduced appendicular lean mass."
+        "text": "\nReference · Hazzard 8e, pp. 732, 734."
       }
-    ]
+    ],
+    "content_changed": true
   },
   {
     "id": "mcq-6ec400f9db9a3a7e95c14d1f",
     "sourceIndex": 667,
     "kind": "practice",
-    "q": "A 78-year-old man screens positive on SARC-F and reports difficulty rising from a chair, climbing stairs, and a recent fall. In the EWGSOP2 approach described by Hazzard, which measurement comes next?",
+    "q": "A 78-year-old man screens positive on SARC-F and reports difficulty rising from a chair, climbing stairs, and a recent fall. In the EWGSOP2 approach, which measurement comes next?",
     "o": [
       "Estimate muscle mass using dual-energy X-ray absorptiometry",
       "Assess physical performance using a standardized gait-speed test",
@@ -48015,7 +48016,7 @@
       2
     ],
     "t": "Hazzard",
-    "explanation": "**Measure handgrip strength next after a positive SARC-F screen in the EWGSOP2 pathway.** EWGSOP2 moves sequentially from case-finding to assessing muscle strength, confirming muscle quantity, and grading severity. Low standardized handgrip strength below 27 kg in men or 16 kg in women establishes probable sarcopenia.\n\n**A. DXA muscle mass estimate.** DXA estimates appendicular lean mass to confirm sarcopenia after detecting low strength.\n**B. Standardized gait-speed test.** Slow gait speed grades sarcopenia severity after low strength and mass are established.\n**C. Validated handgrip strength measurement.** Standardized dynamometer handgrip strength is the recommended next step after positive screening (p. 734).\n**D. Vitamin D and testosterone.** Serum biomarkers and hormones are inconclusive research tools, not EWGSOP2 diagnostic steps.\n\nReference · Hazzard 8e, pp. 732, 734–736, Tables 49-4 and 49-5. Cruz-Jentoft et al. EWGSOP2, Age Ageing 2019.",
+    "explanation": "**After a positive SARC-F, EWGSOP2 measures muscle strength first, usually with a standardized handgrip dynamometer protocol; mass then confirms and performance grades severity.**\n\n**A. DXA muscle mass.** The second step.\n**B. Gait speed.** A severity marker after diagnosis.\n**C. Handgrip strength.** The next step.\n**D. Vitamin D and testosterone.** These look for causes, not the diagnosis.\n\nReference · Hazzard 8e, pp. 732, 734–735.",
     "ref": "Hazzard Ch 49 — MUSCLE AGING AND SARCOPENIA",
     "images": [],
     "topic": 3,
@@ -48027,46 +48028,46 @@
       47
     ],
     "sourceChecked": {
-      "release": "v435",
-      "route": "section-I-recheck",
+      "release": "v670",
+      "route": "source-review",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed.",
       "locator": "p. 734",
       "outcome": "VERIFIED",
-      "changedAt": "2026-10-11T18:46:29.394019+03:00"
+      "changedAt": "2026-12-12T23:03:11+02:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". DXA muscle mass estimate.** DXA estimates appendicular lean mass to confirm sarcopenia after detecting low strength."
+          "body": ". DXA muscle mass.** The second step."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Standardized gait-speed test.** Slow gait speed grades sarcopenia severity after low strength and mass are established."
+          "body": ". Gait speed.** A severity marker after diagnosis."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Validated handgrip strength measurement.** Standardized dynamometer handgrip strength is the recommended next step after positive screening (p. 734)."
+          "body": ". Handgrip strength.** The next step."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Vitamin D and testosterone.** Serum biomarkers and hormones are inconclusive research tools, not EWGSOP2 diagnostic steps."
+          "body": ". Vitamin D and testosterone.** These look for causes, not the diagnosis."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Measure handgrip strength next after a positive SARC-F screen in the EWGSOP2 pathway.** EWGSOP2 moves sequentially from case-finding to assessing muscle strength, confirming muscle quantity, and grading severity. Low standardized handgrip strength below 27 kg in men or 16 kg in women establishes probable sarcopenia.\n"
+        "text": "**After a positive SARC-F, EWGSOP2 measures muscle strength first, usually with a standardized handgrip dynamometer protocol; mass then confirms and performance grades severity.**\n"
       },
       {
         "options": [
@@ -48089,16 +48090,17 @@
         ]
       },
       {
-        "text": "\nReference · Hazzard 8e, pp. 732, 734–736, Tables 49-4 and 49-5. Cruz-Jentoft et al. EWGSOP2, Age Ageing 2019."
+        "text": "\nReference · Hazzard 8e, pp. 732, 734–735."
       }
     ],
-    "sourceOptionOrder": true
+    "sourceOptionOrder": true,
+    "content_changed": true
   },
   {
     "id": "mcq-f51c623cfb0ee12ae40816bd",
     "sourceIndex": 668,
     "kind": "practice",
-    "q": "A 75-year-old woman is evaluated for sarcopenia. Grip strength is low and DXA documents low muscle mass, but physical performance is preserved. Using the EWGSOP2 approach described in Hazzard, how should these findings be interpreted?",
+    "q": "A 75-year-old woman is evaluated for sarcopenia. Grip strength is low and DXA documents low muscle mass, but physical performance is preserved. Using the EWGSOP2 approach, how should these findings be interpreted?",
     "o": [
       "The findings do not meet the criteria for sarcopenia",
       "The findings indicate suspected sarcopenia awaiting confirmation by measurement",
@@ -48110,7 +48112,7 @@
       2
     ],
     "t": "Hazzard",
-    "explanation": "**Low strength with low muscle mass confirms sarcopenia, not severe disease, when performance is preserved.** EWGSOP2 uses low strength for probable sarcopenia, low mass or quality by DXA for confirmation, and low physical performance to grade severity. Milder confirmed sarcopenia may still respond to interventions that fail once disease becomes severe.\n\n**A. Criteria not met.** Low grip strength combined with low DXA muscle mass fulfills EWGSOP2 confirmation criteria. Physical performance is unnecessary for diagnosis and serves only to grade disease severity.\n**B. Suspected sarcopenia awaiting confirmation.** Probable or suspected sarcopenia applies only before muscle quantity is measured by DXA. Because DXA already documented low muscle mass, sarcopenia is confirmed rather than unconfirmed.\n**C. Confirmed non-severe sarcopenia.** Positive strength and DXA mass steps confirm sarcopenia without meeting severity criteria (p. 732). Preserved walking and chair-stand performance keeps her disease below the severe EWGSOP2 threshold.\n**D. Severe sarcopenia.** Severe sarcopenia requires impaired physical performance alongside low strength and low muscle mass. Severity applies when slow gait speed or low SPPB scores confirm impaired physical performance.\n\nReference · Hazzard 8e, pp. 732, 735, Table 49-4. Cruz-Jentoft et al. EWGSOP2, Age Ageing 2019. Key note: Hazzard 8e, p. 732 says EWGSOP2 proposes the term “suspected sarcopenia” for low strength when muscle mass has not been measured; EWGSOP2 itself calls this stage “probable sarcopenia”.",
+    "explanation": "**Under EWGSOP2, low muscle strength suggests sarcopenia, low muscle mass confirms it, and low physical performance marks it as severe.**\n\n**A. Not sarcopenia.** Low strength with low mass meets the criteria.\n**B. Suspected only.** Mass has been measured and confirms it.\n**C. Confirmed, not severe.** This is the interpretation.\n**D. Severe.** Severity needs low physical performance.\n\nReference · Hazzard 8e, pp. 732, 735, Table 49-4.",
     "ref": "Hazzard Ch 49 — MUSCLE AGING AND SARCOPENIA",
     "images": [],
     "topic": 3,
@@ -48122,46 +48124,46 @@
       47
     ],
     "sourceChecked": {
-      "release": "v435",
-      "route": "section-I-recheck",
+      "release": "v670",
+      "route": "source-review",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed.",
-      "locator": "p. 732",
+      "locator": "p. 732; p. 735, Table 49-4",
       "outcome": "VERIFIED",
-      "changedAt": "2026-10-11T19:47:20.364646+03:00"
+      "changedAt": "2026-12-12T23:03:11+02:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Criteria not met.** Low grip strength combined with low DXA muscle mass fulfills EWGSOP2 confirmation criteria. Physical performance is unnecessary for diagnosis and serves only to grade disease severity."
+          "body": ". Not sarcopenia.** Low strength with low mass meets the criteria."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Suspected sarcopenia awaiting confirmation.** Probable or suspected sarcopenia applies only before muscle quantity is measured by DXA. Because DXA already documented low muscle mass, sarcopenia is confirmed rather than unconfirmed."
+          "body": ". Suspected only.** Mass has been measured and confirms it."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Confirmed non-severe sarcopenia.** Positive strength and DXA mass steps confirm sarcopenia without meeting severity criteria (p. 732). Preserved walking and chair-stand performance keeps her disease below the severe EWGSOP2 threshold."
+          "body": ". Confirmed, not severe.** This is the interpretation."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Severe sarcopenia.** Severe sarcopenia requires impaired physical performance alongside low strength and low muscle mass. Severity applies when slow gait speed or low SPPB scores confirm impaired physical performance."
+          "body": ". Severe.** Severity needs low physical performance."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Low strength with low muscle mass confirms sarcopenia, not severe disease, when performance is preserved.** EWGSOP2 uses low strength for probable sarcopenia, low mass or quality by DXA for confirmation, and low physical performance to grade severity. Milder confirmed sarcopenia may still respond to interventions that fail once disease becomes severe.\n"
+        "text": "**Under EWGSOP2, low muscle strength suggests sarcopenia, low muscle mass confirms it, and low physical performance marks it as severe.**\n"
       },
       {
         "options": [
@@ -48184,15 +48186,16 @@
         ]
       },
       {
-        "text": "\nReference · Hazzard 8e, pp. 732, 735, Table 49-4. Cruz-Jentoft et al. EWGSOP2, Age Ageing 2019. Key note: Hazzard 8e, p. 732 says EWGSOP2 proposes the term “suspected sarcopenia” for low strength when muscle mass has not been measured; EWGSOP2 itself calls this stage “probable sarcopenia”."
+        "text": "\nReference · Hazzard 8e, pp. 732, 735, Table 49-4."
       }
-    ]
+    ],
+    "content_changed": true
   },
   {
     "id": "mcq-55b9931a7bf9be5e7bcb255b",
     "sourceIndex": 669,
     "kind": "practice",
-    "q": "An 84-year-old man has had progressive weakness for a year, unintentional weight loss of 10 kg, and three falls in six months. Examination shows marked limb muscle wasting, and thigh imaging demonstrates prominent intra- and intermuscular fat infiltration. Thyroid function and vitamin levels are normal. Which term in Hazzard specifically names this structural change?",
+    "q": "An 84-year-old man has had progressive weakness for a year, unintentional weight loss of 10 kg, and three falls in six months. Examination shows marked limb muscle wasting, and thigh imaging demonstrates prominent intra- and intermuscular fat infiltration. Thyroid function and vitamin levels are normal. Which term names this structural change?",
     "o": [
       "Denervation",
       "Myosteatosis",
@@ -48204,7 +48207,7 @@
       1
     ],
     "t": "Hazzard",
-    "explanation": "**Myosteatosis is the infiltration of extracellular, intermuscular, and intramuscular fat into skeletal muscle.** Aging reduces myofiber size and satellite cells while increasing fat accumulation within and around muscle. Imaging-detected fat infiltration reflects altered muscle composition rather than simple whole-body obesity.\n\n**A. Motor neuron denervation.** Denervation involves motor neuron apoptosis and remodeling into larger motor units.\n**B. Myosteatosis of skeletal muscle.** Myosteatosis names fat infiltrating between and within skeletal muscle fibers (pp. 730, 733–735). Thigh imaging in this patient directly shows this age-related compositional change.\n**C. Coexisting osteosarcopenia.** Osteosarcopenia describes coexisting osteoporosis and sarcopenia that markedly raise adverse-outcome risk.\n**D. Sarcopenic obesity.** Sarcopenic obesity combines excess whole-body fat with low muscle mass and function.\n\nReference · Hazzard 8e, pp. 730, 733–735. ESPEN/EASO sarcopenic obesity consensus (Donini et al. Clin Nutr 2022).",
+    "explanation": "**With aging, extracellular fat increases, as do intra- and intermuscular fat infiltrating muscles, a process named myosteatosis.**\n\n**A. Denervation.** Motor neuron loss, not fat infiltration.\n**B. Myosteatosis.** Fat infiltrating muscle.\n**C. Osteosarcopenia.** Coexisting osteoporosis and sarcopenia.\n**D. Sarcopenic obesity.** High adiposity with low lean mass.\n\nReference · Hazzard 8e, p. 734.",
     "ref": "Hazzard Ch 49 — MUSCLE AGING AND SARCOPENIA",
     "images": [],
     "topic": 0,
@@ -48213,46 +48216,46 @@
     "chapterTitle": "MUSCLE AGING AND SARCOPENIA",
     "sourceType": "Hazzard practice",
     "sourceChecked": {
-      "release": "v393",
-      "route": "audit",
+      "release": "v670",
+      "route": "source-review",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed.",
-      "locator": "pp. 730, 733–735",
+      "locator": "p. 734",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-02"
+      "changedAt": "2026-12-12T23:03:11+02:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Motor neuron denervation.** Denervation involves motor neuron apoptosis and remodeling into larger motor units."
+          "body": ". Denervation.** Motor neuron loss, not fat infiltration."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Myosteatosis of skeletal muscle.** Myosteatosis names fat infiltrating between and within skeletal muscle fibers (pp. 730, 733–735). Thigh imaging in this patient directly shows this age-related compositional change."
+          "body": ". Myosteatosis.** Fat infiltrating muscle."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Coexisting osteosarcopenia.** Osteosarcopenia describes coexisting osteoporosis and sarcopenia that markedly raise adverse-outcome risk."
+          "body": ". Osteosarcopenia.** Coexisting osteoporosis and sarcopenia."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Sarcopenic obesity.** Sarcopenic obesity combines excess whole-body fat with low muscle mass and function."
+          "body": ". Sarcopenic obesity.** High adiposity with low lean mass."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Myosteatosis is the infiltration of extracellular, intermuscular, and intramuscular fat into skeletal muscle.** Aging reduces myofiber size and satellite cells while increasing fat accumulation within and around muscle. Imaging-detected fat infiltration reflects altered muscle composition rather than simple whole-body obesity.\n"
+        "text": "**With aging, extracellular fat increases, as do intra- and intermuscular fat infiltrating muscles, a process named myosteatosis.**\n"
       },
       {
         "options": [
@@ -48275,7 +48278,7 @@
         ]
       },
       {
-        "text": "\nReference · Hazzard 8e, pp. 730, 733–735. ESPEN/EASO sarcopenic obesity consensus (Donini et al. Clin Nutr 2022)."
+        "text": "\nReference · Hazzard 8e, p. 734."
       }
     ],
     "content_changed": true
@@ -48284,7 +48287,7 @@
     "id": "mcq-7d309c3a25c7a401a0757cfc",
     "sourceIndex": 670,
     "kind": "practice",
-    "q": "A 79-year-old woman with sarcopenia is receiving nutritional advice and asks what to add to improve muscle strength and function. Which intervention is the evidence-supported cornerstone described by Hazzard?",
+    "q": "A 79-year-old woman with sarcopenia is receiving nutritional advice and asks what to add to improve muscle strength and function. Which intervention is the evidence-supported cornerstone of treatment?",
     "o": [
       "A regular aerobic walking program as the principal exercise modality",
       "A regular resistance exercise program started with expert supervision",
@@ -48296,7 +48299,7 @@
       1
     ],
     "t": "Hazzard",
-    "explanation": "**Add a progressive resistance exercise program started under expert supervision to improve strength.** Physical activity is the only sarcopenia intervention carrying a strong guideline recommendation, whereas nutrition holds weak recommendations. Training upper and lower limbs twice weekly yields objective gains in about three months.\n\n**A. Aerobic walking as principal exercise.** Usual aerobic walking supports general fitness without reversing sarcopenia on its own.\n**B. Supervised resistance exercise program.** Initial expert supervision teaches safe resistance technique before progressive unsupervised training (pp. 737–738). Resistance work activates muscular and neural pathways that nutrition alone cannot train.\n**C. Vitamin D without deficiency.** Vitamin D supplementation has not improved muscle function in non-deficient sarcopenic patients.\n**D. Scheduled growth hormone therapy.** Growth hormone trials showed negative outcomes, and no sarcopenia drug is approved.\n\nReference · Hazzard 8e, pp. 734, 737–738. Harrison 22e, p. 3875. ICFSR sarcopenia guidelines (Dent et al. J Nutr Health Aging 2018).",
+    "explanation": "**There is compelling evidence that resistance exercise improves skeletal muscle function and mass in sarcopenia; it is best started under an expert or physical therapist, at least twice a week, for about 3 months to see improvement.** Walking and other cardiovascular exercise do not affect sarcopenia.\n\n**A. Aerobic walking.** It does not affect sarcopenia.\n**B. Supervised resistance exercise.** The cornerstone.\n**C. Vitamin D without deficiency.** It has not improved muscle function.\n**D. Growth hormone.** Hormone trials have been negative.\n\nReference · Hazzard 8e, pp. 737–738.",
     "ref": "Hazzard Ch 49 — MUSCLE AGING AND SARCOPENIA",
     "images": [],
     "topic": 3,
@@ -48308,46 +48311,46 @@
       47
     ],
     "sourceChecked": {
-      "release": "v366",
-      "route": "full-treatment-r2",
+      "release": "v670",
+      "route": "source-review",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed.",
-      "locator": "pp. 737–738",
+      "locator": "p. 737",
       "outcome": "VERIFIED",
-      "changedAt": "2026-11-30T02:30:00+00:00"
+      "changedAt": "2026-12-12T23:03:11+02:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Aerobic walking as principal exercise.** Usual aerobic walking supports general fitness without reversing sarcopenia on its own."
+          "body": ". Aerobic walking.** It does not affect sarcopenia."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Supervised resistance exercise program.** Initial expert supervision teaches safe resistance technique before progressive unsupervised training (pp. 737–738). Resistance work activates muscular and neural pathways that nutrition alone cannot train."
+          "body": ". Supervised resistance exercise.** The cornerstone."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Vitamin D without deficiency.** Vitamin D supplementation has not improved muscle function in non-deficient sarcopenic patients."
+          "body": ". Vitamin D without deficiency.** It has not improved muscle function."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Scheduled growth hormone therapy.** Growth hormone trials showed negative outcomes, and no sarcopenia drug is approved."
+          "body": ". Growth hormone.** Hormone trials have been negative."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Add a progressive resistance exercise program started under expert supervision to improve strength.** Physical activity is the only sarcopenia intervention carrying a strong guideline recommendation, whereas nutrition holds weak recommendations. Training upper and lower limbs twice weekly yields objective gains in about three months.\n"
+        "text": "**There is compelling evidence that resistance exercise improves skeletal muscle function and mass in sarcopenia; it is best started under an expert or physical therapist, at least twice a week, for about 3 months to see improvement.** Walking and other cardiovascular exercise do not affect sarcopenia.\n"
       },
       {
         "options": [
@@ -48370,7 +48373,7 @@
         ]
       },
       {
-        "text": "\nReference · Hazzard 8e, pp. 734, 737–738. Harrison 22e, p. 3875. ICFSR sarcopenia guidelines (Dent et al. J Nutr Health Aging 2018)."
+        "text": "\nReference · Hazzard 8e, pp. 737–738."
       }
     ],
     "sourceOptionOrder": true,
@@ -48380,7 +48383,7 @@
     "id": "mcq-ac0abe0cf4c9f1f949a61754",
     "sourceIndex": 671,
     "kind": "practice",
-    "q": "A 73-year-old man with sarcopenia and osteoporosis sustains a hip fracture after a fall. His family asks about the relationship between his bone and muscle conditions. Which description of osteosarcopenia agrees with Hazzard?",
+    "q": "A 73-year-old man with sarcopenia and osteoporosis sustains a hip fracture after a fall. His family asks about the relationship between his bone and muscle conditions. Which description of osteosarcopenia is correct?",
     "o": [
       "Progressive bone loss caused by immobilization after an initial fragility fracture",
       "Coexisting osteoporosis and sarcopenia linked to markedly higher adverse-outcome risk",
@@ -48392,7 +48395,7 @@
       1
     ],
     "t": "Hazzard",
-    "explanation": "**Osteosarcopenia names coexisting osteoporosis and sarcopenia that markedly amplify adverse-outcome risk.** Bone and muscle share anatomical and physical links essential to mobility. Although endocrine cross-talk via myostatin, irisin, and osteocalcin is under study, pathogenesis remains unproven.\n\n**A. Post-fracture immobilization bone loss.** Osteosarcopenia defines coexisting bone and muscle loss rather than post-fracture immobilization alone.\n**B. Coexisting osteoporosis and sarcopenia.** Coexisting osteoporosis and sarcopenia carry higher adverse-outcome risk than either disorder alone (p. 734). Combined bone fragility and muscle weakness predispose older adults to hip fractures.\n**C. Proven osteocalcin endocrine syndrome.** Osteocalcin is a proposed muscle-bone messenger without proven causal pathogenesis in osteosarcopenia. Endocrine cross-talk remains an investigational hypothesis rather than an established syndrome definition.\n**D. Sequential muscle-first atrophy.** Osteosarcopenia specifies simultaneous coexistence without requiring muscle atrophy to precede bone loss.\n\nReference · Hazzard 8e, pp. 734, 736, Table 49-5.",
+    "explanation": "**Osteoporosis and sarcopenia frequently coexist and, when present together, exponentially increase the risk of some adverse outcomes; this is called osteosarcopenia.** Muscle–bone cross-talk through factors such as myostatin and osteocalcin has been found, but its role is not established.\n\n**A. Bone loss after a fracture.** It is coexisting disease, not post-fracture loss.\n**B. Coexisting, higher risk.** This is osteosarcopenia.\n**C. Proven osteocalcin syndrome.** Its role is not established.\n**D. Muscle loss first.** No fixed sequence is described.\n\nReference · Hazzard 8e, p. 734.",
     "ref": "Hazzard Ch 49 — MUSCLE AGING AND SARCOPENIA",
     "images": [],
     "topic": 15,
@@ -48401,46 +48404,46 @@
     "chapterTitle": "MUSCLE AGING AND SARCOPENIA",
     "sourceType": "Hazzard practice",
     "sourceChecked": {
-      "release": "v393",
-      "route": "audit",
+      "release": "v670",
+      "route": "source-review",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed.",
-      "locator": "p. 734, Pathophysiology",
+      "locator": "p. 734",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-02"
+      "changedAt": "2026-12-12T23:03:11+02:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Post-fracture immobilization bone loss.** Osteosarcopenia defines coexisting bone and muscle loss rather than post-fracture immobilization alone."
+          "body": ". Bone loss after a fracture.** It is coexisting disease, not post-fracture loss."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Coexisting osteoporosis and sarcopenia.** Coexisting osteoporosis and sarcopenia carry higher adverse-outcome risk than either disorder alone (p. 734). Combined bone fragility and muscle weakness predispose older adults to hip fractures."
+          "body": ". Coexisting, higher risk.** This is osteosarcopenia."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Proven osteocalcin endocrine syndrome.** Osteocalcin is a proposed muscle-bone messenger without proven causal pathogenesis in osteosarcopenia. Endocrine cross-talk remains an investigational hypothesis rather than an established syndrome definition."
+          "body": ". Proven osteocalcin syndrome.** Its role is not established."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Sequential muscle-first atrophy.** Osteosarcopenia specifies simultaneous coexistence without requiring muscle atrophy to precede bone loss."
+          "body": ". Muscle loss first.** No fixed sequence is described."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Osteosarcopenia names coexisting osteoporosis and sarcopenia that markedly amplify adverse-outcome risk.** Bone and muscle share anatomical and physical links essential to mobility. Although endocrine cross-talk via myostatin, irisin, and osteocalcin is under study, pathogenesis remains unproven.\n"
+        "text": "**Osteoporosis and sarcopenia frequently coexist and, when present together, exponentially increase the risk of some adverse outcomes; this is called osteosarcopenia.** Muscle–bone cross-talk through factors such as myostatin and osteocalcin has been found, but its role is not established.\n"
       },
       {
         "options": [
@@ -48463,7 +48466,7 @@
         ]
       },
       {
-        "text": "\nReference · Hazzard 8e, pp. 734, 736, Table 49-5."
+        "text": "\nReference · Hazzard 8e, p. 734."
       }
     ],
     "content_changed": true
@@ -48484,7 +48487,7 @@
       2
     ],
     "t": "Hazzard",
-    "explanation": "**Aging and sarcopenia selectively reduce the number and size of type II muscle fibers.** Type II fast-twitch fibers and their satellite cells decline faster than type I fibers. Surviving motor neurons sprout to reinnervate larger bundles, shifting fast fibers toward a slower phenotype and reducing power.\n\n**A. Uniform fiber hypertrophy.** Aging reduces muscle fiber number and cross-sectional size across fiber types.\n**B. Fast-twitch fiber expansion.** Fast-twitch fiber area shrinks with aging rather than expanding. Denervation remodeling also shifts remaining fast fibers toward slower contractile phenotypes.\n**C. Type II fiber loss.** Aging causes selective loss and atrophy of type II fast-twitch muscle fibers (pp. 730, 734). Losing fast fibers and satellite cells explains why power falls faster than mass.\n**D. More functioning motor units.** Aging reduces functioning motor units by roughly 40% by age 70. Surviving motor units become larger through reinnervation rather than more numerous.\n\nReference · Hazzard 8e, pp. 730–731, 734, Figure 49-1.",
+    "explanation": "**With age the number of muscle fibers falls, faster in type II than type I fibers; cellular changes reduce fiber size and number, particularly type II fibers, with a partial shift to type I.** Motor units also fall by about 40% by age 70.\n\n**A. Uniform hypertrophy.** Fibers are lost, not enlarged.\n**B. Fast-fiber expansion.** Fast fibers are lost.\n**C. Type II loss.** This is the change.\n**D. More motor units.** Motor units decrease.\n\nReference · Hazzard 8e, pp. 730, 734.",
     "ref": "Hazzard Ch 49 — MUSCLE AGING AND SARCOPENIA",
     "images": [],
     "topic": 0,
@@ -48493,46 +48496,46 @@
     "chapterTitle": "MUSCLE AGING AND SARCOPENIA",
     "sourceType": "Hazzard practice",
     "sourceChecked": {
-      "release": "v393",
-      "route": "audit",
+      "release": "v670",
+      "route": "source-review",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed.",
-      "locator": "pp. 730, 734",
+      "locator": "p. 730; p. 734",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-02"
+      "changedAt": "2026-12-12T23:03:11+02:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Uniform fiber hypertrophy.** Aging reduces muscle fiber number and cross-sectional size across fiber types."
+          "body": ". Uniform hypertrophy.** Fibers are lost, not enlarged."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Fast-twitch fiber expansion.** Fast-twitch fiber area shrinks with aging rather than expanding. Denervation remodeling also shifts remaining fast fibers toward slower contractile phenotypes."
+          "body": ". Fast-fiber expansion.** Fast fibers are lost."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Type II fiber loss.** Aging causes selective loss and atrophy of type II fast-twitch muscle fibers (pp. 730, 734). Losing fast fibers and satellite cells explains why power falls faster than mass."
+          "body": ". Type II loss.** This is the change."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". More functioning motor units.** Aging reduces functioning motor units by roughly 40% by age 70. Surviving motor units become larger through reinnervation rather than more numerous."
+          "body": ". More motor units.** Motor units decrease."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Aging and sarcopenia selectively reduce the number and size of type II muscle fibers.** Type II fast-twitch fibers and their satellite cells decline faster than type I fibers. Surviving motor neurons sprout to reinnervate larger bundles, shifting fast fibers toward a slower phenotype and reducing power.\n"
+        "text": "**With age the number of muscle fibers falls, faster in type II than type I fibers; cellular changes reduce fiber size and number, particularly type II fibers, with a partial shift to type I.** Motor units also fall by about 40% by age 70.\n"
       },
       {
         "options": [
@@ -48555,7 +48558,7 @@
         ]
       },
       {
-        "text": "\nReference · Hazzard 8e, pp. 730–731, 734, Figure 49-1."
+        "text": "\nReference · Hazzard 8e, pp. 730, 734."
       }
     ],
     "content_changed": true
@@ -48564,7 +48567,7 @@
     "id": "mcq-8ba021289aab0877428a7f10",
     "sourceIndex": 673,
     "kind": "practice",
-    "q": "A 76-year-old man with sarcopenia reports little improvement in weakness despite six months of a protein-rich diet and nutritional supplements. His geriatrician recommends structured exercise. Which pair of pathways is named in Hazzard’s explanation of exercise as a treatment for sarcopenia?",
+    "q": "A 76-year-old man with sarcopenia reports little improvement in weakness despite six months of a protein-rich diet and nutritional supplements. His geriatrician recommends structured exercise. Through which pair of pathways does exercise act in sarcopenia?",
     "o": [
       "Muscular and vascular pathways",
       "Neural and endocrine pathways",
@@ -48576,7 +48579,7 @@
       2
     ],
     "t": "Hazzard",
-    "explanation": "**Exercise treats sarcopenia by acting through both muscular and neural pathways.** Aging impairs muscle fibers as well as motor-unit recruitment, firing capacity, and neural excitability. Nutritional interventions alone yield mixed results because diet cannot train neural control.\n\n**A. Muscular and vascular pathways.** Exercise targets muscular tissue, whereas vascular pathways are not the paired mechanism.\n**B. Neural and endocrine pathways.** Neural pathways are involved, whereas endocrine pathways are not the paired mechanism.\n**C. Muscular and neural pathways.** Exercise loads contractile muscle fibers while enhancing motor-unit recruitment and neural firing (p. 734).\n**D. Vascular and endocrine pathways.** Neither vascular nor endocrine pathways represent Hazzard's primary exercise mechanism in sarcopenia.\n\nReference · Hazzard 8e, pp. 730, 734, 737.",
+    "explanation": "**Physical exercise, the best-established treatment for sarcopenia, acts through both muscular and neural pathways; nutrition alone may fail partly because it does not improve neural mechanisms.**\n\n**A. Muscular and vascular.** Not the named pair.\n**B. Neural and endocrine.** Not the named pair.\n**C. Muscular and neural.** This is the pair.\n**D. Vascular and endocrine.** Not the named pair.\n\nReference · Hazzard 8e, p. 734.",
     "ref": "Hazzard 8e (marked) · p. 734, Exercise",
     "images": [],
     "topic": 47,
@@ -48587,46 +48590,46 @@
     "topics": [],
     "label": "Source: Hazzard 8e (marked) · p. 734, Exercise",
     "sourceChecked": {
-      "release": "v366",
-      "route": "full-treatment-r2",
+      "release": "v670",
+      "route": "source-review",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed.",
       "locator": "p. 734",
       "outcome": "VERIFIED",
-      "changedAt": "2026-11-30T02:30:00+00:00"
+      "changedAt": "2026-12-12T23:03:11+02:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Muscular and vascular pathways.** Exercise targets muscular tissue, whereas vascular pathways are not the paired mechanism."
+          "body": ". Muscular and vascular.** Not the named pair."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Neural and endocrine pathways.** Neural pathways are involved, whereas endocrine pathways are not the paired mechanism."
+          "body": ". Neural and endocrine.** Not the named pair."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Muscular and neural pathways.** Exercise loads contractile muscle fibers while enhancing motor-unit recruitment and neural firing (p. 734)."
+          "body": ". Muscular and neural.** This is the pair."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Vascular and endocrine pathways.** Neither vascular nor endocrine pathways represent Hazzard's primary exercise mechanism in sarcopenia."
+          "body": ". Vascular and endocrine.** Not the named pair."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Exercise treats sarcopenia by acting through both muscular and neural pathways.** Aging impairs muscle fibers as well as motor-unit recruitment, firing capacity, and neural excitability. Nutritional interventions alone yield mixed results because diet cannot train neural control.\n"
+        "text": "**Physical exercise, the best-established treatment for sarcopenia, acts through both muscular and neural pathways; nutrition alone may fail partly because it does not improve neural mechanisms.**\n"
       },
       {
         "options": [
@@ -48649,7 +48652,7 @@
         ]
       },
       {
-        "text": "\nReference · Hazzard 8e, pp. 730, 734, 737."
+        "text": "\nReference · Hazzard 8e, p. 734."
       }
     ],
     "content_changed": true
@@ -48658,7 +48661,7 @@
     "id": "mcq-a68de385a542f021e5f4093e",
     "sourceIndex": 674,
     "kind": "practice",
-    "q": "How does Hazzard describe the relationship between sarcopenia and physical frailty?",
+    "q": "What is the relationship between sarcopenia and physical frailty?",
     "o": [
       "Sarcopenia is an obligatory precursor required to diagnose physical frailty",
       "Mild sarcopenia consistently produces physical frailty through gait slowing",
@@ -48670,7 +48673,7 @@
       2
     ],
     "t": "Hazzard",
-    "explanation": "**Sarcopenia and physical frailty are distinct but overlapping geriatric syndromes.** Weight loss, weakness, and slow walking appear in both definitions, making sarcopenia a major determinant of frailty. However, nonmuscular diseases can cause frailty, and mild sarcopenia may not produce frailty.\n\n**A. Sarcopenia as obligatory precursor.** Sarcopenia contributes strongly to frailty without being required for a frailty diagnosis.\n**B. Mild sarcopenia consistently causes frailty.** Mild sarcopenia does not consistently progress to physical frailty. Slow gait overlaps between syndromes without making progression from mild sarcopenia inevitable.\n**C. Distinct but overlapping constructs.** Sarcopenia and physical frailty share three criteria while remaining separate clinical syndromes (p. 736).\n**D. Equivalent five-item clinical syndromes.** Fried frailty uses five criteria, whereas sarcopenia omits exhaustion and low activity.\n\nReference · Hazzard 8e, pp. 619, 734, 736, Table 42-2.",
+    "explanation": "**Three elements of the Fried frailty phenotype (weight loss with muscle loss, weakness, slow gait) reflect sarcopenia, a major determinant of physical frailty; but frailty can arise from nonmuscular disease and mild sarcopenia may not cause frailty, so they are distinct but overlapping constructs.**\n\n**A. Obligatory precursor.** Frailty can come from nonmuscular disease.\n**B. Mild sarcopenia causes frailty.** It may not.\n**C. Distinct but overlapping.** This is the relationship.\n**D. Equivalent syndromes.** They are distinct.\n\nReference · Hazzard 8e, p. 736.",
     "ref": "Hazzard Ch 49 — MUSCLE AGING AND SARCOPENIA",
     "images": [],
     "topic": 3,
@@ -48682,46 +48685,46 @@
       47
     ],
     "sourceChecked": {
-      "release": "v366",
-      "route": "full-treatment-r2",
+      "release": "v670",
+      "route": "source-review",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed.",
       "locator": "p. 736",
       "outcome": "VERIFIED",
-      "changedAt": "2026-11-30T02:30:00+00:00"
+      "changedAt": "2026-12-12T23:03:11+02:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Sarcopenia as obligatory precursor.** Sarcopenia contributes strongly to frailty without being required for a frailty diagnosis."
+          "body": ". Obligatory precursor.** Frailty can come from nonmuscular disease."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Mild sarcopenia consistently causes frailty.** Mild sarcopenia does not consistently progress to physical frailty. Slow gait overlaps between syndromes without making progression from mild sarcopenia inevitable."
+          "body": ". Mild sarcopenia causes frailty.** It may not."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Distinct but overlapping constructs.** Sarcopenia and physical frailty share three criteria while remaining separate clinical syndromes (p. 736)."
+          "body": ". Distinct but overlapping.** This is the relationship."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Equivalent five-item clinical syndromes.** Fried frailty uses five criteria, whereas sarcopenia omits exhaustion and low activity."
+          "body": ". Equivalent syndromes.** They are distinct."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Sarcopenia and physical frailty are distinct but overlapping geriatric syndromes.** Weight loss, weakness, and slow walking appear in both definitions, making sarcopenia a major determinant of frailty. However, nonmuscular diseases can cause frailty, and mild sarcopenia may not produce frailty.\n"
+        "text": "**Three elements of the Fried frailty phenotype (weight loss with muscle loss, weakness, slow gait) reflect sarcopenia, a major determinant of physical frailty; but frailty can arise from nonmuscular disease and mild sarcopenia may not cause frailty, so they are distinct but overlapping constructs.**\n"
       },
       {
         "options": [
@@ -48744,7 +48747,7 @@
         ]
       },
       {
-        "text": "\nReference · Hazzard 8e, pp. 619, 734, 736, Table 42-2."
+        "text": "\nReference · Hazzard 8e, p. 736."
       }
     ],
     "content_changed": true
@@ -48753,7 +48756,7 @@
     "id": "mcq-ee1892ca10ed7e9758967bfe",
     "sourceIndex": 675,
     "kind": "practice",
-    "q": "A 77-year-old man reports weakness and slow walking. Grip strength is below the reference values for his sex and population, but estimated muscle mass is not low. Which approach is appropriate according to Hazzard?",
+    "q": "A 77-year-old man reports weakness and slow walking. Grip strength is below the reference values for his sex and population, but estimated muscle mass is not low. Which approach is appropriate?",
     "o": [
       "Confirm sarcopenia from the normal mass estimate and end broader evaluation",
       "Postpone resistance training until repeat testing confirms reduced skeletal muscle mass",
@@ -48765,7 +48768,7 @@
       2
     ],
     "t": "Hazzard",
-    "explanation": "**Low grip strength predicts adverse outcomes and warrants treatment plus broader evaluation despite normal mass.** Muscle-mass estimates vary across cutoffs and are omitted from some definitions, such as SDOC criteria pairing weak grip with slow gait. Weak grip also carries a wide differential including osteoarthritis, stroke, depression, and vascular disease.\n\n**A. Confirm sarcopenia and stop workup.** Normal estimated muscle mass does not confirm sarcopenia under EWGSOP2 diagnostic criteria. Ending broader evaluation overlooks non-sarcopenic causes of weakness such as neurologic or vascular disease.\n**B. Postpone resistance training pending retesting.** Withholding resistance training until repeat mass testing delays effective functional rehabilitation. Low grip strength independently predicts disability and merits intervention regardless of mass cutoffs.\n**C. Address weakness and broad differential.** Addressing weakness directly while evaluating sarcopenia and alternative causes improves functional outcomes (p. 735). Reviewing neurologic, vascular, articular, and mood disorders covers the wide differential for slow walking and weak grip.\n**D. Prioritize hand osteoarthritis alone.** Focusing solely on hand osteoarthritis neglects systemic causes of slow gait and weakness.\n\nReference · Hazzard 8e, pp. 732, 734–735, Table 49-4. Cruz-Jentoft et al. EWGSOP2, Age Ageing 2019. Bhasin et al. SDOC, J Am Geriatr Soc 2020.",
+    "explanation": "**If grip strength is below the reference values for sex and population, sarcopenia should be suspected, though other causes such as hand osteoarthritis, low motivation or neurologic disorders are considered; low grip strength predicts adverse outcomes and merits therapeutic interventions even when no further tests are available.**\n\n**A. Confirm and stop.** A normal mass does not end the evaluation.\n**B. Postpone training.** Weakness merits treatment now.\n**C. Consider causes and treat weakness.** This is the approach.\n**D. Assume hand arthritis.** It is one cause among several.\n\nReference · Hazzard 8e, p. 735.",
     "ref": "Hazzard Ch 49 — MUSCLE AGING AND SARCOPENIA",
     "images": [],
     "topic": 3,
@@ -48777,46 +48780,46 @@
       47
     ],
     "sourceChecked": {
-      "release": "v558",
-      "route": "v556-h8-option-balance",
+      "release": "v670",
+      "route": "source-review",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed.",
       "locator": "p. 735",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-09T01:00:00+02:00"
+      "changedAt": "2026-12-12T23:03:11+02:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Confirm sarcopenia and stop workup.** Normal estimated muscle mass does not confirm sarcopenia under EWGSOP2 diagnostic criteria. Ending broader evaluation overlooks non-sarcopenic causes of weakness such as neurologic or vascular disease."
+          "body": ". Confirm and stop.** A normal mass does not end the evaluation."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Postpone resistance training pending retesting.** Withholding resistance training until repeat mass testing delays effective functional rehabilitation. Low grip strength independently predicts disability and merits intervention regardless of mass cutoffs."
+          "body": ". Postpone training.** Weakness merits treatment now."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Address weakness and broad differential.** Addressing weakness directly while evaluating sarcopenia and alternative causes improves functional outcomes (p. 735). Reviewing neurologic, vascular, articular, and mood disorders covers the wide differential for slow walking and weak grip."
+          "body": ". Consider causes and treat weakness.** This is the approach."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Prioritize hand osteoarthritis alone.** Focusing solely on hand osteoarthritis neglects systemic causes of slow gait and weakness."
+          "body": ". Assume hand arthritis.** It is one cause among several."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Low grip strength predicts adverse outcomes and warrants treatment plus broader evaluation despite normal mass.** Muscle-mass estimates vary across cutoffs and are omitted from some definitions, such as SDOC criteria pairing weak grip with slow gait. Weak grip also carries a wide differential including osteoarthritis, stroke, depression, and vascular disease.\n"
+        "text": "**If grip strength is below the reference values for sex and population, sarcopenia should be suspected, though other causes such as hand osteoarthritis, low motivation or neurologic disorders are considered; low grip strength predicts adverse outcomes and merits therapeutic interventions even when no further tests are available.**\n"
       },
       {
         "options": [
@@ -48839,7 +48842,7 @@
         ]
       },
       {
-        "text": "\nReference · Hazzard 8e, pp. 732, 734–735, Table 49-4. Cruz-Jentoft et al. EWGSOP2, Age Ageing 2019. Bhasin et al. SDOC, J Am Geriatr Soc 2020."
+        "text": "\nReference · Hazzard 8e, p. 735."
       }
     ],
     "content_changed": true
@@ -69085,7 +69088,7 @@
       2
     ],
     "t": "Hazzard",
-    "explanation": "**Progressive resistance exercise targeting upper and lower limbs best improves muscle function in sarcopenia.** Even frail older adults with weak grip and slow gait gain strength from twice-weekly training with weights or elastic bands. Unintentional weight loss of 8 kg and hypoalbuminemia also warrant nutritional review.\n\n**A. Daily aerobic walking program.** Daily aerobic walking improves general endurance without reversing sarcopenic strength loss. Walking fits inside a multimodal regimen only when paired with resistance and balance training.\n**B. Regular growth hormone therapy.** Growth hormone trials failed to improve clinical strength or function in sarcopenia. Hormonal therapies are not approved for sarcopenia because increasing lean mass alone does not restore function.\n**C. Progressive limb resistance exercise.** Supervised progressive resistance exercise builds strength and muscle mass even in frail older adults (pp. 734, 737–738). Twice-weekly training using weights or elastic bands adapts safely to his walker and fall risk.\n**D. Isolated vitamin D and leucine.** Vitamin D and leucine without exercise have not proven effective for sarcopenic weakness. Nutrition alone cannot train neuromuscular recruitment, though supplements can support nutritional deficits alongside resistance training.\n\nReference · Hazzard 8e, pp. 734–735, 737–738, Table 49-4. Harrison 22e, p. 181.",
+    "explanation": "**There is compelling evidence that resistance exercise, using weights or elastic bands in repetitive movements of the upper and lower limbs, improves skeletal muscle function and mass in sarcopenia.** Hormones have been negative, and vitamin D helps only in severe deficiency.\n\n**A. Aerobic walking.** It does not affect sarcopenia.\n**B. Growth hormone.** Trials have been negative.\n**C. Progressive resistance exercise.** This has compelling evidence.\n**D. Vitamin D and leucine alone.** Their isolated benefit is unproven.\n\nReference · Hazzard 8e, pp. 737–738.",
     "ref": "Hazzard Ch 49 — MUSCLE AGING AND SARCOPENIA",
     "images": [],
     "topic": 3,
@@ -69097,46 +69100,46 @@
       47
     ],
     "sourceChecked": {
-      "release": "v393",
-      "route": "audit",
+      "release": "v670",
+      "route": "source-review",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed.",
-      "locator": "pp. 734, 737–738",
+      "locator": "p. 737",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-02"
+      "changedAt": "2026-12-12T23:03:11+02:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Daily aerobic walking program.** Daily aerobic walking improves general endurance without reversing sarcopenic strength loss. Walking fits inside a multimodal regimen only when paired with resistance and balance training."
+          "body": ". Aerobic walking.** It does not affect sarcopenia."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Regular growth hormone therapy.** Growth hormone trials failed to improve clinical strength or function in sarcopenia. Hormonal therapies are not approved for sarcopenia because increasing lean mass alone does not restore function."
+          "body": ". Growth hormone.** Trials have been negative."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Progressive limb resistance exercise.** Supervised progressive resistance exercise builds strength and muscle mass even in frail older adults (pp. 734, 737–738). Twice-weekly training using weights or elastic bands adapts safely to his walker and fall risk."
+          "body": ". Progressive resistance exercise.** This has compelling evidence."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Isolated vitamin D and leucine.** Vitamin D and leucine without exercise have not proven effective for sarcopenic weakness. Nutrition alone cannot train neuromuscular recruitment, though supplements can support nutritional deficits alongside resistance training."
+          "body": ". Vitamin D and leucine alone.** Their isolated benefit is unproven."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Progressive resistance exercise targeting upper and lower limbs best improves muscle function in sarcopenia.** Even frail older adults with weak grip and slow gait gain strength from twice-weekly training with weights or elastic bands. Unintentional weight loss of 8 kg and hypoalbuminemia also warrant nutritional review.\n"
+        "text": "**There is compelling evidence that resistance exercise, using weights or elastic bands in repetitive movements of the upper and lower limbs, improves skeletal muscle function and mass in sarcopenia.** Hormones have been negative, and vitamin D helps only in severe deficiency.\n"
       },
       {
         "options": [
@@ -69159,7 +69162,7 @@
         ]
       },
       {
-        "text": "\nReference · Hazzard 8e, pp. 734–735, 737–738, Table 49-4. Harrison 22e, p. 181."
+        "text": "\nReference · Hazzard 8e, pp. 737–738."
       }
     ],
     "content_changed": true
@@ -81613,7 +81616,7 @@
       1
     ],
     "t": "Hazzard",
-    "explanation": "**Meeting three Fried criteria defines frailty and calls for comprehensive geriatric assessment.** Fried frailty requires at least three of weight loss, weakness, exhaustion, slowness, and low activity. Comprehensive geriatric assessment evaluates medical, functional, cognitive, and socioenvironmental needs to improve survival and discharge placement.\n\n**A. Prefrail with dietary assessment only.** Prefrailty requires only one or two Fried criteria, whereas she meets three. Limiting evaluation to diet misses her prolonged fall, mild rhabdomyolysis, functional decline, and solo living risks.\n**B. Frail with comprehensive geriatric assessment.** Three positive Fried criteria classify her as frail requiring comprehensive geriatric assessment (p. 619). Multidimensional evaluation across medical, functional, psychological, and social domains guides rehabilitation and safe discharge planning.\n**C. Frail with premature placement decision.** Deciding long-term placement before multidimensional assessment reverses the proper geriatric sequence. Comprehensive geriatric assessment identifies reversible impairments and supports returning home when feasible.\n**D. Sarcopenia instead of frailty.** Sarcopenia and physical frailty overlap clinically, so sarcopenia does not exclude a frailty diagnosis.\n\nReference · Hazzard 8e, pp. 128, 619, 621, 736, Tables 42-2 and 42-3. Fried et al. J Gerontol A Biol Sci Med Sci 2001. Key note: Hazzard 8e, p. 619 defines prefrail as meeting “two criteria out of five”; Table 42-3 (p. 621) and the original Fried phenotype give one or two criteria.",
+    "explanation": "**In the Fried phenotype, meeting three of five criteria (unintentional weight loss, weakness, exhaustion, slowness, low activity) is frailty, and two is prefrailty.** Once a muscle problem is found, a systematic approach with comprehensive geriatric assessment looks for underlying causes.\n\n**A. Prefrail.** Three criteria make her frail.\n**B. Frail; comprehensive assessment.** This is the classification and approach.\n**C. Frail; placement first.** Assessment comes before placement.\n**D. Sarcopenia only.** She meets the frailty criteria.\n\nReference · Hazzard 8e, pp. 619, 736.",
     "ref": "Hazzard Ch 49 — MUSCLE AGING AND SARCOPENIA",
     "images": [],
     "topic": 3,
@@ -81625,46 +81628,46 @@
       47
     ],
     "sourceChecked": {
-      "release": "v435",
-      "route": "section-I-recheck",
+      "release": "v670",
+      "route": "source-review",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed.",
-      "locator": "p. 619 (Ch 42); p. 128 (Ch 8)",
+      "locator": "p. 619; p. 736",
       "outcome": "VERIFIED",
-      "changedAt": "2026-10-11T18:46:29.394019+03:00"
+      "changedAt": "2026-12-12T23:03:11+02:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Prefrail with dietary assessment only.** Prefrailty requires only one or two Fried criteria, whereas she meets three. Limiting evaluation to diet misses her prolonged fall, mild rhabdomyolysis, functional decline, and solo living risks."
+          "body": ". Prefrail.** Three criteria make her frail."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Frail with comprehensive geriatric assessment.** Three positive Fried criteria classify her as frail requiring comprehensive geriatric assessment (p. 619). Multidimensional evaluation across medical, functional, psychological, and social domains guides rehabilitation and safe discharge planning."
+          "body": ". Frail; comprehensive assessment.** This is the classification and approach."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Frail with premature placement decision.** Deciding long-term placement before multidimensional assessment reverses the proper geriatric sequence. Comprehensive geriatric assessment identifies reversible impairments and supports returning home when feasible."
+          "body": ". Frail; placement first.** Assessment comes before placement."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Sarcopenia instead of frailty.** Sarcopenia and physical frailty overlap clinically, so sarcopenia does not exclude a frailty diagnosis."
+          "body": ". Sarcopenia only.** She meets the frailty criteria."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Meeting three Fried criteria defines frailty and calls for comprehensive geriatric assessment.** Fried frailty requires at least three of weight loss, weakness, exhaustion, slowness, and low activity. Comprehensive geriatric assessment evaluates medical, functional, cognitive, and socioenvironmental needs to improve survival and discharge placement.\n"
+        "text": "**In the Fried phenotype, meeting three of five criteria (unintentional weight loss, weakness, exhaustion, slowness, low activity) is frailty, and two is prefrailty.** Once a muscle problem is found, a systematic approach with comprehensive geriatric assessment looks for underlying causes.\n"
       },
       {
         "options": [
@@ -81687,7 +81690,7 @@
         ]
       },
       {
-        "text": "\nReference · Hazzard 8e, pp. 128, 619, 621, 736, Tables 42-2 and 42-3. Fried et al. J Gerontol A Biol Sci Med Sci 2001. Key note: Hazzard 8e, p. 619 defines prefrail as meeting “two criteria out of five”; Table 42-3 (p. 621) and the original Fried phenotype give one or two criteria."
+        "text": "\nReference · Hazzard 8e, pp. 619, 736."
       }
     ]
   },
@@ -84364,7 +84367,7 @@
     "id": "mcq-a0f55cfbfc37629308eebbb8",
     "sourceIndex": 1062,
     "kind": "practice",
-    "q": "A 92-year-old woman with frailty has unintentional weight loss of 7 kg, exhaustion, grip strength of 14 kg, slow walking, and low activity. She lives alone, uses a walker, and has mild cognitive impairment. After hospitalization for a urinary tract infection she declines facility-based rehabilitation; her daughter visits daily but works full-time. Her creatinine clearance is 42 mL/min. Which home exercise component targets the loss of muscle strength described in Hazzard?",
+    "q": "A 92-year-old woman with frailty has unintentional weight loss of 7 kg, exhaustion, grip strength of 14 kg, slow walking, and low activity. She lives alone, uses a walker, and has mild cognitive impairment. After hospitalization for a urinary tract infection she declines facility-based rehabilitation; her daughter visits daily but works full-time. Her creatinine clearance is 42 mL/min. Which home exercise component targets her loss of muscle strength?",
     "o": [
       "A graded aerobic walking program with gradual distance increases.",
       "Progressive resistance exercise with initial therapist guidance.",
@@ -84376,7 +84379,7 @@
       1
     ],
     "t": "Hazzard",
-    "explanation": "**Start home-based progressive resistance exercise with initial physical therapist guidance to restore strength.** Training upper and lower limbs twice weekly with weights or elastic bands builds strength over about three months. Early therapist instruction ensures safe technique before she continues exercising independently at home.\n\n**A. Graded aerobic walking program.** Aerobic walking supports cardiovascular endurance without providing the load needed to rebuild strength.\n**B. Therapist-guided progressive resistance.** Initial therapist guidance teaches safe home resistance technique using weights or bands (p. 737).\n**C. Stretching and range of motion.** Stretching improves joint mobility without providing progressive resistance to restore muscle strength.\n**D. Unscheduled daily activity counseling.** Advice to move more lacks clinical trial evidence as primary sarcopenia therapy.\n\nReference · Hazzard 8e, pp. 735, 737, Table 49-4.",
+    "explanation": "**Resistance exercise improves strength and power and is best started under an expert or physical therapist, then continued unsupervised; usual walking, stretching and general activity do not treat sarcopenia.**\n\n**A. Aerobic walking.** It does not affect sarcopenia.\n**B. Progressive resistance, guided start.** This targets strength.\n**C. Stretching and range of motion.** These may be added but do not build strength.\n**D. More daily activity.** This should not replace a formal program.\n\nReference · Hazzard 8e, pp. 735, 737.",
     "ref": "Hazzard Ch 49 — MUSCLE AGING AND SARCOPENIA",
     "images": [],
     "topic": 3,
@@ -84388,46 +84391,46 @@
       47
     ],
     "sourceChecked": {
-      "release": "v393",
-      "route": "audit",
+      "release": "v670",
+      "route": "source-review",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed.",
-      "locator": "p. 737, Physical Exercise",
+      "locator": "p. 737",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-02"
+      "changedAt": "2026-12-12T23:03:11+02:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Graded aerobic walking program.** Aerobic walking supports cardiovascular endurance without providing the load needed to rebuild strength."
+          "body": ". Aerobic walking.** It does not affect sarcopenia."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Therapist-guided progressive resistance.** Initial therapist guidance teaches safe home resistance technique using weights or bands (p. 737)."
+          "body": ". Progressive resistance, guided start.** This targets strength."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Stretching and range of motion.** Stretching improves joint mobility without providing progressive resistance to restore muscle strength."
+          "body": ". Stretching and range of motion.** These may be added but do not build strength."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Unscheduled daily activity counseling.** Advice to move more lacks clinical trial evidence as primary sarcopenia therapy."
+          "body": ". More daily activity.** This should not replace a formal program."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Start home-based progressive resistance exercise with initial physical therapist guidance to restore strength.** Training upper and lower limbs twice weekly with weights or elastic bands builds strength over about three months. Early therapist instruction ensures safe technique before she continues exercising independently at home.\n"
+        "text": "**Resistance exercise improves strength and power and is best started under an expert or physical therapist, then continued unsupervised; usual walking, stretching and general activity do not treat sarcopenia.**\n"
       },
       {
         "options": [
@@ -84450,7 +84453,7 @@
         ]
       },
       {
-        "text": "\nReference · Hazzard 8e, pp. 735, 737, Table 49-4."
+        "text": "\nReference · Hazzard 8e, pp. 735, 737."
       }
     ],
     "content_changed": true
@@ -108901,7 +108904,7 @@
       2
     ],
     "t": "Hazzard",
-    "explanation": "**Progressive resistance training for upper and lower limbs directly treats weakness in sarcopenia.** Training at least twice weekly with weights or elastic bands builds strength, whereas usual cardiovascular exercise alone lacks impact. Mild dementia and osteoarthritis call for initial supervision rather than avoiding resistance exercise.\n\n**A. Daily brisk walking.** Brisk walking trains aerobic endurance without providing progressive load to weakened muscles.\n**B. Steady-paced swimming sessions.** Steady swimming supports cardiovascular conditioning without applying progressive resistance to restore strength.\n**C. Progressive resistance training.** Tailored resistance loading of upper and lower limbs reverses sarcopenic muscle weakness (pp. 736–737). Initial supervision adapts weights or elastic bands safely for osteoarthritis and dementia.\n**D. Stationary bicycle duration.** Extending stationary cycling builds endurance without providing progressive resistance to weak muscles.\n\nReference · Hazzard 8e, pp. 736–737.",
+    "explanation": "**Resistance exercise is the cornerstone of sarcopenia treatment; usual cardiovascular exercise such as walking, swimming, dancing or cycling does not affect sarcopenia.**\n\n**A. Brisk walking.** Does not affect sarcopenia.\n**B. Swimming.** Does not affect sarcopenia.\n**C. Progressive resistance training.** This addresses her weakness.\n**D. Stationary cycling.** Does not affect sarcopenia.\n\nReference · Hazzard 8e, pp. 736–737.",
     "ref": "Hazzard Ch 49 — MUSCLE AGING AND SARCOPENIA",
     "images": [],
     "topic": 3,
@@ -108913,46 +108916,46 @@
       47
     ],
     "sourceChecked": {
-      "release": "v393",
-      "route": "full-treatment-r2",
+      "release": "v670",
+      "route": "source-review",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed.",
-      "locator": "pp. 736–737",
+      "locator": "p. 737",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-02"
+      "changedAt": "2026-12-12T23:03:11+02:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Daily brisk walking.** Brisk walking trains aerobic endurance without providing progressive load to weakened muscles."
+          "body": ". Brisk walking.** Does not affect sarcopenia."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Steady-paced swimming sessions.** Steady swimming supports cardiovascular conditioning without applying progressive resistance to restore strength."
+          "body": ". Swimming.** Does not affect sarcopenia."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Progressive resistance training.** Tailored resistance loading of upper and lower limbs reverses sarcopenic muscle weakness (pp. 736–737). Initial supervision adapts weights or elastic bands safely for osteoarthritis and dementia."
+          "body": ". Progressive resistance training.** This addresses her weakness."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Stationary bicycle duration.** Extending stationary cycling builds endurance without providing progressive resistance to weak muscles."
+          "body": ". Stationary cycling.** Does not affect sarcopenia."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Progressive resistance training for upper and lower limbs directly treats weakness in sarcopenia.** Training at least twice weekly with weights or elastic bands builds strength, whereas usual cardiovascular exercise alone lacks impact. Mild dementia and osteoarthritis call for initial supervision rather than avoiding resistance exercise.\n"
+        "text": "**Resistance exercise is the cornerstone of sarcopenia treatment; usual cardiovascular exercise such as walking, swimming, dancing or cycling does not affect sarcopenia.**\n"
       },
       {
         "options": [
@@ -109741,7 +109744,7 @@
       3
     ],
     "t": "Hazzard",
-    "explanation": "**Progressive resistance exercise of upper and lower limbs best improves strength in sarcopenia.** Resistance training uses weights or elastic bands at least twice weekly. Expert supervision starts the program, and measurable strength gains take about 3 months.\n\n**A. Weight-bearing walking.** Weight-bearing walking builds aerobic endurance, not skeletal muscle strength. Walking works best alongside resistance training rather than as standalone therapy for sarcopenia.\n**B. Sustained low-impact swimming.** Sustained swimming provides cardiovascular conditioning without loading muscles against progressive resistance. Swimming can complement resistance exercise, but aerobic activity alone cannot restore lost strength.\n**C. Interval stationary cycling.** Interval cycling raises aerobic intensity without delivering progressive muscular overload. Stationary bicycling improves cardiopulmonary fitness rather than treating sarcopenic strength loss.\n**D. Progressive upper- and lower-limb loading.** Progressive resistance loading with weights or bands directly restores muscle strength and mass (p. 737). Repeated movements at least twice weekly under initial therapist guidance produce objective gains.\n\nReference · Hazzard 8e, p. 737.",
+    "explanation": "**Resistance exercise uses weights or elastic bands in repetitive movements to improve strength and power; both lower and upper limbs are trained, at least twice a week.**\n\n**A. Walking.** Does not affect sarcopenia.\n**B. Swimming.** Does not affect sarcopenia.\n**C. Cycling.** Does not affect sarcopenia.\n**D. Load upper and lower limbs.** This builds strength.\n\nReference · Hazzard 8e, p. 737.",
     "ref": "Hazzard Ch 49 — MUSCLE AGING AND SARCOPENIA",
     "images": [],
     "topic": 3,
@@ -109753,46 +109756,46 @@
       47
     ],
     "sourceChecked": {
-      "release": "v366",
-      "route": "full-treatment-r2",
+      "release": "v670",
+      "route": "source-review",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed.",
       "locator": "p. 737",
       "outcome": "VERIFIED",
-      "changedAt": "2026-11-30T02:30:00+00:00"
+      "changedAt": "2026-12-12T23:03:11+02:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Weight-bearing walking.** Weight-bearing walking builds aerobic endurance, not skeletal muscle strength. Walking works best alongside resistance training rather than as standalone therapy for sarcopenia."
+          "body": ". Walking.** Does not affect sarcopenia."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Sustained low-impact swimming.** Sustained swimming provides cardiovascular conditioning without loading muscles against progressive resistance. Swimming can complement resistance exercise, but aerobic activity alone cannot restore lost strength."
+          "body": ". Swimming.** Does not affect sarcopenia."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Interval stationary cycling.** Interval cycling raises aerobic intensity without delivering progressive muscular overload. Stationary bicycling improves cardiopulmonary fitness rather than treating sarcopenic strength loss."
+          "body": ". Cycling.** Does not affect sarcopenia."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Progressive upper- and lower-limb loading.** Progressive resistance loading with weights or bands directly restores muscle strength and mass (p. 737). Repeated movements at least twice weekly under initial therapist guidance produce objective gains."
+          "body": ". Load upper and lower limbs.** This builds strength."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Progressive resistance exercise of upper and lower limbs best improves strength in sarcopenia.** Resistance training uses weights or elastic bands at least twice weekly. Expert supervision starts the program, and measurable strength gains take about 3 months.\n"
+        "text": "**Resistance exercise uses weights or elastic bands in repetitive movements to improve strength and power; both lower and upper limbs are trained, at least twice a week.**\n"
       },
       {
         "options": [
@@ -116734,7 +116737,7 @@
     "id": "mcq-a06a249f42d8488cf43481df",
     "sourceIndex": 1414,
     "kind": "practice",
-    "q": "An 84-year-old man has become slower and weaker over six months, has difficulty rising from chairs, and recently fell. He has lost weight unintentionally and has hypertension, diabetes and mild chronic kidney disease. Examination shows temporal wasting, low grip strength and slow gait. Which approach matches Hazzard's treatment principles for sarcopenia?",
+    "q": "An 84-year-old man has become slower and weaker over six months, has difficulty rising from chairs, and recently fell. He has lost weight unintentionally and has hypertension, diabetes and mild chronic kidney disease. Examination shows temporal wasting, low grip strength and slow gait. Which treatment approach is most appropriate?",
     "o": [
       "Resistance exercise with nutritional and protein support",
       "Daily aerobic walking as the principal exercise intervention",
@@ -116746,7 +116749,7 @@
       0
     ],
     "t": "Hazzard",
-    "explanation": "**Combine resistance exercise with individualized nutritional and protein support to treat sarcopenia.** Resistance training provides the core loading stimulus, while nutrition review raises protein intake toward 1 to 1.5 g/kg/day. Mild chronic kidney disease requires tailoring protein targets rather than strict restriction unless eGFR falls below 30 mL/min/1.73 m².\n\n**A. Resistance exercise and nutrition.** Twice-weekly resistance exercise and tailored protein support target weakness and weight loss (pp. 736–738).\n**B. Aerobic walking as principal exercise.** Aerobic walking supports general fitness without reversing sarcopenic muscle weakness on its own.\n**C. Growth hormone treatment.** Growth hormone trials produced negative results, and no sarcopenia drug is approved.\n**D. Vitamin D as principal treatment.** Vitamin D has not improved muscle function in sarcopenic patients without deficiency.\n\nReference · Hazzard 8e, pp. 733, 736–738. PROT-AGE Study Group position paper (Bauer et al. J Am Med Dir Assoc 2013). KDIGO CKD guideline, 2024.",
+    "explanation": "**Resistance exercise is the cornerstone, and nutrition, particularly adequate protein, supports it; there are no approved drugs for sarcopenia, hormone trials have been negative, and vitamin D helps only in severe deficiency.**\n\n**A. Resistance exercise with protein.** This is the treatment.\n**B. Aerobic walking.** Does not affect sarcopenia.\n**C. Growth hormone.** Trials have been negative.\n**D. Vitamin D as principal.** Not shown to improve muscle function.\n\nReference · Hazzard 8e, pp. 736–738.",
     "ref": "Hazzard Ch 49 — MUSCLE AGING AND SARCOPENIA",
     "images": [],
     "topic": 3,
@@ -116758,46 +116761,46 @@
       47
     ],
     "sourceChecked": {
-      "release": "v393",
-      "route": "audit",
+      "release": "v670",
+      "route": "source-review",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed.",
-      "locator": "pp. 736–738",
+      "locator": "pp. 737–738",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-02"
+      "changedAt": "2026-12-12T23:03:11+02:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Resistance exercise and nutrition.** Twice-weekly resistance exercise and tailored protein support target weakness and weight loss (pp. 736–738)."
+          "body": ". Resistance exercise with protein.** This is the treatment."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Aerobic walking as principal exercise.** Aerobic walking supports general fitness without reversing sarcopenic muscle weakness on its own."
+          "body": ". Aerobic walking.** Does not affect sarcopenia."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Growth hormone treatment.** Growth hormone trials produced negative results, and no sarcopenia drug is approved."
+          "body": ". Growth hormone.** Trials have been negative."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Vitamin D as principal treatment.** Vitamin D has not improved muscle function in sarcopenic patients without deficiency."
+          "body": ". Vitamin D as principal.** Not shown to improve muscle function."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Combine resistance exercise with individualized nutritional and protein support to treat sarcopenia.** Resistance training provides the core loading stimulus, while nutrition review raises protein intake toward 1 to 1.5 g/kg/day. Mild chronic kidney disease requires tailoring protein targets rather than strict restriction unless eGFR falls below 30 mL/min/1.73 m².\n"
+        "text": "**Resistance exercise is the cornerstone, and nutrition, particularly adequate protein, supports it; there are no approved drugs for sarcopenia, hormone trials have been negative, and vitamin D helps only in severe deficiency.**\n"
       },
       {
         "options": [
@@ -116820,7 +116823,7 @@
         ]
       },
       {
-        "text": "\nReference · Hazzard 8e, pp. 733, 736–738. PROT-AGE Study Group position paper (Bauer et al. J Am Med Dir Assoc 2013). KDIGO CKD guideline, 2024."
+        "text": "\nReference · Hazzard 8e, pp. 736–738."
       }
     ],
     "sourceOptionOrder": true,
@@ -117475,7 +117478,7 @@
     "id": "mcq-326dd550869c47d2370c147d",
     "sourceIndex": 1422,
     "kind": "practice",
-    "q": "An older adult meeting GLIM criteria for malnutrition has both reduced muscle mass and reduced muscle function. Which interpretation does Hazzard describe as the most usual scenario?",
+    "q": "An older adult meeting GLIM criteria for malnutrition has both reduced muscle mass and reduced muscle function. What is the most usual interpretation?",
     "o": [
       "Malnutrition has caused secondary sarcopenia",
       "Malnutrition excludes a diagnosis of sarcopenia",
@@ -117487,7 +117490,7 @@
       0
     ],
     "t": "Hazzard",
-    "explanation": "**When malnourished patients have low muscle mass and function, malnutrition usually caused sarcopenia.** Malnutrition and sarcopenia share low muscle mass under GLIM criteria, while impaired function separates them. Preserved muscle function points instead to malnutrition alone.\n\n**A. Malnutrition caused secondary sarcopenia.** Poor intake, especially low protein, causes secondary sarcopenia when function also falls (p. 736).\n**B. Malnutrition excludes sarcopenia.** Malnutrition and sarcopenia frequently coexist rather than excluding one another. Finding low muscle mass should prompt checking both GLIM criteria and muscle function.\n**C. Primary age-associated sarcopenia.** Primary age-associated sarcopenia applies only when no secondary cause is evident.\n**D. Inflammatory cachexia is primary.** Cachexia involves severe wasting from catabolic diseases like cancer or organ failure.\n\nReference · Hazzard 8e, p. 736, Table 49-5. Harrison 22e, p. 2616.",
+    "explanation": "**GLIM includes reduced muscle mass among its malnutrition criteria; when low mass comes without low function, malnutrition is the main diagnosis, and when both are present in a malnourished patient, the usual scenario is that malnutrition has caused sarcopenia.**\n\n**A. Secondary sarcopenia from malnutrition.** The usual scenario.\n**B. Malnutrition excludes sarcopenia.** They often coexist.\n**C. Primary sarcopenia.** Primary sarcopenia is diagnosed when no cause is evident.\n**D. Cachexia.** Cachexia follows cancer, HIV or organ failure with catabolism.\n\nReference · Hazzard 8e, p. 736.",
     "ref": "Hazzard Ch 49 — MUSCLE AGING AND SARCOPENIA",
     "images": [],
     "topic": 3,
@@ -117499,46 +117502,46 @@
       47
     ],
     "sourceChecked": {
-      "release": "v393",
-      "route": "audit",
+      "release": "v670",
+      "route": "source-review",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed.",
-      "locator": "p. 736, Underlying Causes and Differential Diagnosis",
+      "locator": "p. 736",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-02"
+      "changedAt": "2026-12-12T23:03:11+02:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Malnutrition caused secondary sarcopenia.** Poor intake, especially low protein, causes secondary sarcopenia when function also falls (p. 736)."
+          "body": ". Secondary sarcopenia from malnutrition.** The usual scenario."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Malnutrition excludes sarcopenia.** Malnutrition and sarcopenia frequently coexist rather than excluding one another. Finding low muscle mass should prompt checking both GLIM criteria and muscle function."
+          "body": ". Malnutrition excludes sarcopenia.** They often coexist."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Primary age-associated sarcopenia.** Primary age-associated sarcopenia applies only when no secondary cause is evident."
+          "body": ". Primary sarcopenia.** Primary sarcopenia is diagnosed when no cause is evident."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Inflammatory cachexia is primary.** Cachexia involves severe wasting from catabolic diseases like cancer or organ failure."
+          "body": ". Cachexia.** Cachexia follows cancer, HIV or organ failure with catabolism."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**When malnourished patients have low muscle mass and function, malnutrition usually caused sarcopenia.** Malnutrition and sarcopenia share low muscle mass under GLIM criteria, while impaired function separates them. Preserved muscle function points instead to malnutrition alone.\n"
+        "text": "**GLIM includes reduced muscle mass among its malnutrition criteria; when low mass comes without low function, malnutrition is the main diagnosis, and when both are present in a malnourished patient, the usual scenario is that malnutrition has caused sarcopenia.**\n"
       },
       {
         "options": [
@@ -117561,7 +117564,7 @@
         ]
       },
       {
-        "text": "\nReference · Hazzard 8e, p. 736, Table 49-5. Harrison 22e, p. 2616."
+        "text": "\nReference · Hazzard 8e, p. 736."
       }
     ],
     "content_changed": true
@@ -117846,7 +117849,7 @@
     "id": "mcq-d490d53a72d5e5cc71cec638",
     "sourceIndex": 1426,
     "kind": "practice",
-    "q": "Which combination of processes characterizes the pathophysiology of cachexia according to Hazzard?",
+    "q": "Which combination of processes characterizes the pathophysiology of cachexia?",
     "o": [
       "Excess catabolism driven by systemic inflammation with endocrine and neurologic changes",
       "Inadequate caloric intake with preserved protein balance and minimal inflammatory activation",
@@ -117858,7 +117861,7 @@
       0
     ],
     "t": "Hazzard",
-    "explanation": "**Cachexia results from excess catabolism and systemic inflammation with endocrine and neurologic alterations.** Unlike uncomplicated sarcopenia, cachexia accompanies cancer, HIV infection, or organ failure and depletes both fat and muscle. Standard sarcopenia interventions alone cannot reverse inflammation-driven cachexia.\n\n**A. Catabolism and systemic inflammation.** Inflammatory metabolic dysregulation drives excess catabolism, wasting both fat and muscle (pp. 730, 733–734, 736).\n**B. Inadequate intake without inflammation.** Inadequate caloric intake without inflammation describes simple undernutrition, which responds to feeding unlike inflammatory cachexia.\n**C. Gradual age-related motor-unit loss.** Gradual motor-unit loss responding to resistance exercise describes primary sarcopenia rather than severe inflammatory cachexia.\n**D. Type I fiber loss.** Aging preferentially depletes type II fibers, whereas cachexia wastes both adipose tissue and skeletal muscle.\n\nTrap: Unlike starvation, inflammatory cachexia resists feeding alone and wastes both fat and muscle.\n\nReference · Hazzard 8e, pp. 730, 733–734, 736. Harrison 22e, p. 316.",
+    "explanation": "**Cachexia is weight loss and muscle wasting in cancer, HIV or end-stage organ failure, with a complex pathophysiology of excess catabolism, inflammation, and endocrine and neurologic changes that differ from sarcopenia.**\n\n**A. Catabolism, inflammation, endocrine and neurologic changes.** This is cachexia.\n**B. Low intake without inflammation.** This is malnutrition.\n**C. Age-related motor-unit loss.** This is sarcopenia.\n**D. Type I loss with fat preserved.** Cachexia wastes both muscle and fat.\n\nReference · Hazzard 8e, p. 736.",
     "ref": "Hazzard Ch 49 — MUSCLE AGING AND SARCOPENIA",
     "images": [],
     "topic": 26,
@@ -117867,46 +117870,46 @@
     "chapterTitle": "MUSCLE AGING AND SARCOPENIA",
     "sourceType": "Hazzard practice",
     "sourceChecked": {
-      "release": "v552",
-      "route": "carbon-az-audit",
+      "release": "v670",
+      "route": "source-review",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed.",
-      "locator": "pp. 730, 733–734, 736",
+      "locator": "p. 736",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-08T17:35:00+02:00"
+      "changedAt": "2026-12-12T23:03:11+02:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Catabolism and systemic inflammation.** Inflammatory metabolic dysregulation drives excess catabolism, wasting both fat and muscle (pp. 730, 733–734, 736)."
+          "body": ". Catabolism, inflammation, endocrine and neurologic changes.** This is cachexia."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Inadequate intake without inflammation.** Inadequate caloric intake without inflammation describes simple undernutrition, which responds to feeding unlike inflammatory cachexia."
+          "body": ". Low intake without inflammation.** This is malnutrition."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Gradual age-related motor-unit loss.** Gradual motor-unit loss responding to resistance exercise describes primary sarcopenia rather than severe inflammatory cachexia."
+          "body": ". Age-related motor-unit loss.** This is sarcopenia."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Type I fiber loss.** Aging preferentially depletes type II fibers, whereas cachexia wastes both adipose tissue and skeletal muscle."
+          "body": ". Type I loss with fat preserved.** Cachexia wastes both muscle and fat."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Cachexia results from excess catabolism and systemic inflammation with endocrine and neurologic alterations.** Unlike uncomplicated sarcopenia, cachexia accompanies cancer, HIV infection, or organ failure and depletes both fat and muscle. Standard sarcopenia interventions alone cannot reverse inflammation-driven cachexia.\n"
+        "text": "**Cachexia is weight loss and muscle wasting in cancer, HIV or end-stage organ failure, with a complex pathophysiology of excess catabolism, inflammation, and endocrine and neurologic changes that differ from sarcopenia.**\n"
       },
       {
         "options": [
@@ -117929,10 +117932,7 @@
         ]
       },
       {
-        "text": "\nTrap: Unlike starvation, inflammatory cachexia resists feeding alone and wastes both fat and muscle."
-      },
-      {
-        "text": "\nReference · Hazzard 8e, pp. 730, 733–734, 736. Harrison 22e, p. 316."
+        "text": "\nReference · Hazzard 8e, p. 736."
       }
     ],
     "content_changed": true
@@ -118035,7 +118035,7 @@
     "id": "mcq-81d8197c678b6da5aa4f2747",
     "sourceIndex": 1428,
     "kind": "practice",
-    "q": "An 80-year-old man with osteosarcopenia (T-score -2.8, grip strength 20 kg, SARC-F 5) starts a comprehensive exercise program. After three months, grip strength improves to 25 kg and gait speed from 0.65 to 0.85 m/s, but DXA shows unchanged appendicular lean mass. Which interpretation best fits Hazzard's exercise principles?",
+    "q": "An 80-year-old man with osteosarcopenia (T-score -2.8, grip strength 20 kg, SARC-F 5) starts a comprehensive exercise program. After three months, grip strength improves to 25 kg and gait speed from 0.65 to 0.85 m/s, but DXA shows unchanged appendicular lean mass. Which interpretation is correct?",
     "o": [
       "Functional improvement is compatible with adaptations beyond increased muscle mass",
       "Stable muscle mass indicates failure despite the improved functional measurements",
@@ -118047,7 +118047,7 @@
       0
     ],
     "t": "Hazzard",
-    "explanation": "**Exercise improves strength and gait speed through neural adaptations even without measurable mass gains.** A 0.2 m/s gait-speed rise doubles the 0.1 m/s clinically meaningful threshold, whereas muscle-mass gains remain hard to detect on DXA. Continued training is warranted because his 25 kg grip still remains below the 27 kg male cutoff.\n\n**A. Adaptations beyond muscle mass.** Improved strength and gait speed reflect neural adaptation and higher muscle quality (pp. 734, 738). Meaningful functional gains matter more to older patients than unchanged DXA mass.\n**B. Stable mass means failure.** Doubling the meaningful gait-speed threshold represents clear treatment success, not clinical failure. Unchanged DXA mass is common and seldom clinically relevant in older adults.\n**C. Declining muscle quality claim.** Higher force per unit of unchanged mass reflects improved, not declining, muscle quality.\n**D. Replace exercise with supplements.** Resistance exercise uniquely drives neural adaptations that nutritional supplements cannot replicate alone.\n\nReference · Hazzard 8e, pp. 734–735, 737–738, 743–744, Tables 49-4 and 50-2. Perera et al. J Am Geriatr Soc 2006. Key note: Hazzard 8e, p. 738 calls improvements “over 0.1 m/s or over 1 point in the SPPB” clinically relevant; Table 50-2 (pp. 743–744) gives 0.10 m/s and 1.0 point as the substantial meaningful change.",
+    "explanation": "**Exercise acts through both muscular and neural pathways, so function can improve without measurable change in mass; muscle mass measures are poor predictors of outcome, whereas strength and gait speed relate to disability and mortality.**\n\n**A. Function improves beyond mass.** This fits the neural and muscular effects.\n**B. Failure from unchanged mass.** Function, not mass, predicts outcomes.\n**C. Declining quality.** Better performance does not signal decline.\n**D. Supplements instead.** Resistance exercise stays the cornerstone.\n\nReference · Hazzard 8e, pp. 730, 734–735, 737.",
     "ref": "Hazzard Ch 49 — MUSCLE AGING AND SARCOPENIA",
     "images": [],
     "topic": 3,
@@ -118059,46 +118059,46 @@
       47
     ],
     "sourceChecked": {
-      "release": "v435",
-      "route": "section-I-recheck",
+      "release": "v670",
+      "route": "source-review",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed.",
-      "locator": "pp. 734, 738",
+      "locator": "p. 734; p. 735",
       "outcome": "VERIFIED",
-      "changedAt": "2026-10-11T18:22:04.863896+03:00"
+      "changedAt": "2026-12-12T23:03:11+02:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Adaptations beyond muscle mass.** Improved strength and gait speed reflect neural adaptation and higher muscle quality (pp. 734, 738). Meaningful functional gains matter more to older patients than unchanged DXA mass."
+          "body": ". Function improves beyond mass.** This fits the neural and muscular effects."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Stable mass means failure.** Doubling the meaningful gait-speed threshold represents clear treatment success, not clinical failure. Unchanged DXA mass is common and seldom clinically relevant in older adults."
+          "body": ". Failure from unchanged mass.** Function, not mass, predicts outcomes."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Declining muscle quality claim.** Higher force per unit of unchanged mass reflects improved, not declining, muscle quality."
+          "body": ". Declining quality.** Better performance does not signal decline."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Replace exercise with supplements.** Resistance exercise uniquely drives neural adaptations that nutritional supplements cannot replicate alone."
+          "body": ". Supplements instead.** Resistance exercise stays the cornerstone."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Exercise improves strength and gait speed through neural adaptations even without measurable mass gains.** A 0.2 m/s gait-speed rise doubles the 0.1 m/s clinically meaningful threshold, whereas muscle-mass gains remain hard to detect on DXA. Continued training is warranted because his 25 kg grip still remains below the 27 kg male cutoff.\n"
+        "text": "**Exercise acts through both muscular and neural pathways, so function can improve without measurable change in mass; muscle mass measures are poor predictors of outcome, whereas strength and gait speed relate to disability and mortality.**\n"
       },
       {
         "options": [
@@ -118121,9 +118121,10 @@
         ]
       },
       {
-        "text": "\nReference · Hazzard 8e, pp. 734–735, 737–738, 743–744, Tables 49-4 and 50-2. Perera et al. J Am Geriatr Soc 2006. Key note: Hazzard 8e, p. 738 calls improvements “over 0.1 m/s or over 1 point in the SPPB” clinically relevant; Table 50-2 (pp. 743–744) gives 0.10 m/s and 1.0 point as the substantial meaningful change."
+        "text": "\nReference · Hazzard 8e, pp. 730, 734–735, 737."
       }
-    ]
+    ],
+    "content_changed": true
   },
   {
     "id": "mcq-6dbb1d35d8daf508ea401851",
@@ -154700,7 +154701,7 @@
       1
     ],
     "t": "Hazzard",
-    "explanation": "**Combine structured pulmonary rehabilitation with individualized nutritional review once respiratory status stabilizes.** COPD causes secondary sarcopenia, and resistance-based exercise is the core treatment to rebuild strength. Pairing supervised exercise with a diet review addresses dyspnea, weight loss, and energy-protein deficits.\n\n**A. High-protein supplements alone.** Nutritional supplements alone yield inconsistent results in sarcopenia without exercise. Dietary supplementation lacks the mechanical stimulus needed to restore stair-climbing strength.\n**B. Pulmonary rehab and diet.** Pulmonary rehabilitation improves dyspnea and exercise capacity after COPD stabilization (pp. 736–737). Individualized nutrition review targets her 7 kg weight loss and protein needs.\n**C. Walking and vitamin D.** Unsupervised walking without resistance training fails to reverse sarcopenia. Vitamin D does not improve sarcopenic muscle function without severe deficiency.\n**D. Inhalers and steroid burst.** Systemic corticosteroids treat acute COPD exacerbations but worsen iatrogenic muscle loss.\n\nReference · Hazzard 8e, pp. 735–737, Tables 49-4 and 49-5. Harrison 22e, pp. 2258–2259. ATS pulmonary rehabilitation guideline, doi:10.1164/rccm.202306-1066ST.",
+    "explanation": "**COPD causes sarcopenia through inactivity and muscle dysfunction; pulmonary rehabilitation, with supervised aerobic and strength training of the arms and legs, reduces dyspnea and improves exercise tolerance and quality of life.** Sarcopenia treatment pairs resistance exercise with an expert review of food and protein intake.\n\n**A. Supplements alone.** Supplements without exercise do not treat sarcopenia.\n**B. Pulmonary rehabilitation with diet review.** This treats both COPD and sarcopenia.\n**C. Unsupervised walking and vitamin D.** Walking does not treat sarcopenia, and vitamin D helps only in severe deficiency.\n**D. Inhalers and steroids.** Corticosteroids are an iatrogenic cause of sarcopenia.\n\nReference · Hazzard 8e, pp. 736–737, 1257–1258, Table 49-5.",
     "ref": "Hazzard Ch 49 — MUSCLE AGING AND SARCOPENIA",
     "images": [],
     "topic": 3,
@@ -154712,46 +154713,46 @@
       47
     ],
     "sourceChecked": {
-      "release": "v393",
-      "route": "audit",
+      "release": "v670",
+      "route": "source-review",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed.",
-      "locator": "pp. 736–737, Table 49-5 and Treatment",
+      "locator": "pp. 1257–1258; pp. 736–737",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-02"
+      "changedAt": "2026-12-12T23:03:11+02:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". High-protein supplements alone.** Nutritional supplements alone yield inconsistent results in sarcopenia without exercise. Dietary supplementation lacks the mechanical stimulus needed to restore stair-climbing strength."
+          "body": ". Supplements alone.** Supplements without exercise do not treat sarcopenia."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Pulmonary rehab and diet.** Pulmonary rehabilitation improves dyspnea and exercise capacity after COPD stabilization (pp. 736–737). Individualized nutrition review targets her 7 kg weight loss and protein needs."
+          "body": ". Pulmonary rehabilitation with diet review.** This treats both COPD and sarcopenia."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Walking and vitamin D.** Unsupervised walking without resistance training fails to reverse sarcopenia. Vitamin D does not improve sarcopenic muscle function without severe deficiency."
+          "body": ". Unsupervised walking and vitamin D.** Walking does not treat sarcopenia, and vitamin D helps only in severe deficiency."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Inhalers and steroid burst.** Systemic corticosteroids treat acute COPD exacerbations but worsen iatrogenic muscle loss."
+          "body": ". Inhalers and steroids.** Corticosteroids are an iatrogenic cause of sarcopenia."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Combine structured pulmonary rehabilitation with individualized nutritional review once respiratory status stabilizes.** COPD causes secondary sarcopenia, and resistance-based exercise is the core treatment to rebuild strength. Pairing supervised exercise with a diet review addresses dyspnea, weight loss, and energy-protein deficits.\n"
+        "text": "**COPD causes sarcopenia through inactivity and muscle dysfunction; pulmonary rehabilitation, with supervised aerobic and strength training of the arms and legs, reduces dyspnea and improves exercise tolerance and quality of life.** Sarcopenia treatment pairs resistance exercise with an expert review of food and protein intake.\n"
       },
       {
         "options": [
@@ -154774,7 +154775,7 @@
         ]
       },
       {
-        "text": "\nReference · Hazzard 8e, pp. 735–737, Tables 49-4 and 49-5. Harrison 22e, pp. 2258–2259. ATS pulmonary rehabilitation guideline, doi:10.1164/rccm.202306-1066ST."
+        "text": "\nReference · Hazzard 8e, pp. 736–737, 1257–1258, Table 49-5."
       }
     ],
     "content_changed": true
@@ -162603,7 +162604,7 @@
     "id": "mcq-72a136f4a9ba1ace859fd966",
     "sourceIndex": 1914,
     "kind": "practice",
-    "q": "An 82-year-old man with metastatic pancreatic cancer has lost 15% of his body weight over two months. His ECOG performance status is 2, and the oncologist recommends FOLFIRINOX. Assessment shows low grip strength of 18 kg, slow gait speed of 0.6 m/s, and a Mini Nutritional Assessment score of 19. Under the EWGSOP2 approach described in Hazzard, which additional assessment estimates the muscle-mass component needed to support a sarcopenia diagnosis?",
+    "q": "An 82-year-old man with metastatic pancreatic cancer has lost 15% of his body weight over two months. His ECOG performance status is 2, and the oncologist recommends FOLFIRINOX. Assessment shows low grip strength of 18 kg, slow gait speed of 0.6 m/s, and a Mini Nutritional Assessment score of 19. Under the EWGSOP2 approach, which additional assessment estimates the muscle-mass component needed to support a sarcopenia diagnosis?",
     "o": [
       "Short Physical Performance Battery (SPPB)",
       "Dual-energy X-ray absorptiometry (DXA)",
@@ -162615,7 +162616,7 @@
       1
     ],
     "t": "Hazzard",
-    "explanation": "**DXA estimates appendicular lean mass and holds the widest evidence among muscle-mass methods.** With low grip strength and slow gait already documented, muscle quantity is the missing EWGSOP2 diagnostic domain. Routine oncology CT or MRI cross-sections of the psoas or thigh can also estimate muscle mass, while cancer cachexia must be considered alongside sarcopenia.\n\n**A. Short Physical Performance Battery.** The SPPB scores balance, walking, and chair rises to grade physical performance.\n**B. Dual-energy X-ray absorptiometry.** DXA estimates appendicular lean mass to confirm low muscle quantity in sarcopenia (pp. 732, 735–736).\n**C. Five-repetition sit-to-stand test.** The chair-stand test serves as a proxy for lower-limb strength, not muscle quantity.\n**D. Timed Up and Go test.** The Timed Up and Go test evaluates functional mobility and sarcopenia severity.\n\nReference · Hazzard 8e, pp. 732, 735–736, 743–744, Tables 49-4 and 50-2. Cruz-Jentoft et al. EWGSOP2, Age Ageing 2019.",
+    "explanation": "**The most widely used methods to estimate muscle mass are DXA, which has the widest evidence and defines cutoffs using appendicular lean mass, and bioimpedance; CT and MRI can also estimate mass.** The SPPB, chair stands and TUG measure performance.\n\n**A. SPPB.** A performance measure.\n**B. DXA.** It estimates muscle mass.\n**C. Sit-to-stand test.** A proxy for strength.\n**D. TUG.** A performance measure.\n\nReference · Hazzard 8e, pp. 735–736.",
     "ref": "Hazzard Ch 49 — MUSCLE AGING AND SARCOPENIA",
     "images": [],
     "topic": 3,
@@ -162627,46 +162628,46 @@
       47
     ],
     "sourceChecked": {
-      "release": "v393",
-      "route": "audit",
+      "release": "v670",
+      "route": "source-review",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed.",
-      "locator": "pp. 732, 735–736",
+      "locator": "p. 735",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-02"
+      "changedAt": "2026-12-12T23:03:11+02:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Short Physical Performance Battery.** The SPPB scores balance, walking, and chair rises to grade physical performance."
+          "body": ". SPPB.** A performance measure."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Dual-energy X-ray absorptiometry.** DXA estimates appendicular lean mass to confirm low muscle quantity in sarcopenia (pp. 732, 735–736)."
+          "body": ". DXA.** It estimates muscle mass."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Five-repetition sit-to-stand test.** The chair-stand test serves as a proxy for lower-limb strength, not muscle quantity."
+          "body": ". Sit-to-stand test.** A proxy for strength."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Timed Up and Go test.** The Timed Up and Go test evaluates functional mobility and sarcopenia severity."
+          "body": ". TUG.** A performance measure."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**DXA estimates appendicular lean mass and holds the widest evidence among muscle-mass methods.** With low grip strength and slow gait already documented, muscle quantity is the missing EWGSOP2 diagnostic domain. Routine oncology CT or MRI cross-sections of the psoas or thigh can also estimate muscle mass, while cancer cachexia must be considered alongside sarcopenia.\n"
+        "text": "**The most widely used methods to estimate muscle mass are DXA, which has the widest evidence and defines cutoffs using appendicular lean mass, and bioimpedance; CT and MRI can also estimate mass.** The SPPB, chair stands and TUG measure performance.\n"
       },
       {
         "options": [
@@ -162689,7 +162690,7 @@
         ]
       },
       {
-        "text": "\nReference · Hazzard 8e, pp. 732, 735–736, 743–744, Tables 49-4 and 50-2. Cruz-Jentoft et al. EWGSOP2, Age Ageing 2019."
+        "text": "\nReference · Hazzard 8e, pp. 735–736."
       }
     ],
     "content_changed": true
@@ -167115,7 +167116,7 @@
       2
     ],
     "t": "Hazzard",
-    "explanation": "**Low grip strength raises suspicion of sarcopenia and merits early assessment and treatment.** Sarcopenia is the commonest cause, though hand osteoarthritis, low motivation, and neurologic disease remain differentials. Low grip predicts adverse outcomes even without muscle mass confirmation.\n\n**A. Assume sarcopenia before other causes.** Clinicians must evaluate non-sarcopenic causes of weakness alongside suspecting sarcopenia. Hand osteoarthritis, neurologic disorders, and poor motivation can all lower grip strength.\n**B. Wait for muscle mass testing.** Not all experts require muscle mass measurement before treating low grip strength.\n**C. Suspect sarcopenia, assess and treat.** Low grip strength warrants suspecting sarcopenia, checking alternative causes, and starting treatment promptly (p. 735).\n**D. Wait for impaired gait speed.** Slow gait marks severity rather than a prerequisite for starting treatment.\n\nReference · Hazzard 8e, pp. 732, 735, Table 49-4.",
+    "explanation": "**Grip strength below the reference values for sex and population makes sarcopenia suspected, while other causes are considered; low grip strength predicts adverse outcomes and merits therapeutic interventions even without further tests.**\n\n**A. Attribute to sarcopenia first.** Other causes are considered too.\n**B. Wait for mass.** Treatment need not wait.\n**C. Suspect and treat weakness.** This is the interpretation.\n**D. Wait for slow gait.** Gait speed grades severity and is not needed to act.\n\nReference · Hazzard 8e, pp. 732, 735.",
     "ref": "Hazzard Ch 49 — MUSCLE AGING AND SARCOPENIA",
     "images": [],
     "topic": 26,
@@ -167124,46 +167125,46 @@
     "chapterTitle": "MUSCLE AGING AND SARCOPENIA",
     "sourceType": "Hazzard practice",
     "sourceChecked": {
-      "release": "v435",
-      "route": "section-I-recheck",
+      "release": "v670",
+      "route": "source-review",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed.",
       "locator": "p. 735",
       "outcome": "VERIFIED",
-      "changedAt": "2026-10-11T17:25:45.066666+03:00"
+      "changedAt": "2026-12-12T23:03:11+02:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Assume sarcopenia before other causes.** Clinicians must evaluate non-sarcopenic causes of weakness alongside suspecting sarcopenia. Hand osteoarthritis, neurologic disorders, and poor motivation can all lower grip strength."
+          "body": ". Attribute to sarcopenia first.** Other causes are considered too."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Wait for muscle mass testing.** Not all experts require muscle mass measurement before treating low grip strength."
+          "body": ". Wait for mass.** Treatment need not wait."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Suspect sarcopenia, assess and treat.** Low grip strength warrants suspecting sarcopenia, checking alternative causes, and starting treatment promptly (p. 735)."
+          "body": ". Suspect and treat weakness.** This is the interpretation."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Wait for impaired gait speed.** Slow gait marks severity rather than a prerequisite for starting treatment."
+          "body": ". Wait for slow gait.** Gait speed grades severity and is not needed to act."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Low grip strength raises suspicion of sarcopenia and merits early assessment and treatment.** Sarcopenia is the commonest cause, though hand osteoarthritis, low motivation, and neurologic disease remain differentials. Low grip predicts adverse outcomes even without muscle mass confirmation.\n"
+        "text": "**Grip strength below the reference values for sex and population makes sarcopenia suspected, while other causes are considered; low grip strength predicts adverse outcomes and merits therapeutic interventions even without further tests.**\n"
       },
       {
         "options": [
@@ -167186,7 +167187,7 @@
         ]
       },
       {
-        "text": "\nReference · Hazzard 8e, pp. 732, 735, Table 49-4."
+        "text": "\nReference · Hazzard 8e, pp. 732, 735."
       }
     ]
   },
@@ -253002,7 +253003,7 @@
       3
     ],
     "t": "Hazzard",
-    "explanation": "**Sarcopenia requires impaired muscle function alongside low muscle mass rather than low mass alone.** Muscle strength and physical performance such as gait speed predict disability far better than mass estimates alone. Consensus definitions since 2010 therefore combine muscle function with muscle mass.\n\n**A. Defining through physical frailty.** Physical frailty overlaps with sarcopenia yet remains a distinct multidimensional clinical construct. Frailty can arise from nonmuscular disease, whereas sarcopenia is defined by muscle parameters.\n**B. Reduced mass without function.** Measuring mass without function reflects an outdated concept that predicts disability poorly. Low muscle mass with preserved strength and performance points toward malnutrition rather than sarcopenia.\n**C. Defining through inflammatory cachexia.** Inflammatory cachexia is a separate disease-driven wasting syndrome rather than the definition of sarcopenia.\n**D. Muscle function and mass.** Modern sarcopenia definitions pair reduced muscle mass with impaired strength or physical performance (pp. 729–730). Revised European criteria place low muscle strength first and use low mass for confirmation.\n\nReference · Hazzard 8e, pp. 729–734, 736.",
+    "explanation": "**Sarcopenia is a progressive, generalized disease of accelerated loss of muscle mass and function; the concept moved from low mass alone to include function, because strength and gait speed predict outcomes while mass measures do not.**\n\n**A. Through frailty.** Frailty is a separate construct.\n**B. Mass alone.** This is the old definition.\n**C. Through cachexia.** Cachexia is separate.\n**D. Function and mass.** This is the current concept.\n\nReference · Hazzard 8e, pp. 729–730, 732.",
     "ref": "Hazzard 8e Ch 49 · p730",
     "images": [],
     "topic": 47,
@@ -253013,46 +253014,46 @@
     "source": "drill",
     "drillNumber": 1,
     "sourceChecked": {
-      "release": "v435",
-      "route": "section-I-recheck",
+      "release": "v670",
+      "route": "source-review",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed.",
-      "locator": "pp. 729–730",
+      "locator": "p. 730; p. 732",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-02"
+      "changedAt": "2026-12-12T23:03:11+02:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Defining through physical frailty.** Physical frailty overlaps with sarcopenia yet remains a distinct multidimensional clinical construct. Frailty can arise from nonmuscular disease, whereas sarcopenia is defined by muscle parameters."
+          "body": ". Through frailty.** Frailty is a separate construct."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Reduced mass without function.** Measuring mass without function reflects an outdated concept that predicts disability poorly. Low muscle mass with preserved strength and performance points toward malnutrition rather than sarcopenia."
+          "body": ". Mass alone.** This is the old definition."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Defining through inflammatory cachexia.** Inflammatory cachexia is a separate disease-driven wasting syndrome rather than the definition of sarcopenia."
+          "body": ". Through cachexia.** Cachexia is separate."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Muscle function and mass.** Modern sarcopenia definitions pair reduced muscle mass with impaired strength or physical performance (pp. 729–730). Revised European criteria place low muscle strength first and use low mass for confirmation."
+          "body": ". Function and mass.** This is the current concept."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Sarcopenia requires impaired muscle function alongside low muscle mass rather than low mass alone.** Muscle strength and physical performance such as gait speed predict disability far better than mass estimates alone. Consensus definitions since 2010 therefore combine muscle function with muscle mass.\n"
+        "text": "**Sarcopenia is a progressive, generalized disease of accelerated loss of muscle mass and function; the concept moved from low mass alone to include function, because strength and gait speed predict outcomes while mass measures do not.**\n"
       },
       {
         "options": [
@@ -253075,7 +253076,7 @@
         ]
       },
       {
-        "text": "\nReference · Hazzard 8e, pp. 729–734, 736."
+        "text": "\nReference · Hazzard 8e, pp. 729–730, 732."
       }
     ]
   },
@@ -253083,7 +253084,7 @@
     "id": "mcq-6d506de3c9c92a6743c5bcb7",
     "sourceIndex": 4739,
     "kind": "practice",
-    "q": "When evaluating muscle mass in suspected sarcopenia, what limitation of bedside bioimpedance absorptiometry (BIA) does Hazzard highlight?",
+    "q": "When evaluating muscle mass in suspected sarcopenia, what is the main limitation of bedside bioimpedance (BIA)?",
     "o": [
       "Ionizing radiation exposure restricts serial bedside measurements.",
       "Population- and device-specific equations limit standardization.",
@@ -253095,7 +253096,7 @@
       1
     ],
     "t": "Hazzard",
-    "explanation": "**Bedside BIA relies on population- and device-specific equations that limit standardization and accuracy.** Bioelectrical impedance analysis estimates muscle mass from whole-body electrical conductivity calibrated against DXA. Values near diagnostic cutoffs remain equivocal unless corroborated by clearly low grip strength.\n\n**A. Ionizing radiation exposure.** BIA passes a small electrical current without any ionizing radiation. Radiation exposure applies to DXA and CT rather than bedside bioimpedance.\n**B. Population- and device-specific equations.** BIA estimates vary across machines and reference populations, limiting standardization (pp. 732, 735). Borderline BIA readings carry less weight than markedly low values with weak grip.\n**C. Simultaneous bone density scanning.** Measuring bone mineral density during the same scan is an advantage of DXA.\n**D. Isotope equilibration urine test.** Oral isotope tracing with urine collection describes the D3-creatine dilution test.\n\nReference · Hazzard 8e, pp. 735, 771. Cruz-Jentoft et al. EWGSOP2, Age Ageing 2019. Key note: Hazzard 8e, p. 735 calls BIA “bioimpedance absorptiometry”; the method is bioelectrical impedance analysis, which involves no absorptiometry.",
+    "explanation": "**BIA is useful at the bedside, but its equations and cut points are population- and device-specific, and the lack of standardization limits its accuracy.** DXA has the widest evidence.\n\n**A. Radiation.** BIA uses no ionizing radiation.\n**B. Specific equations limit standardization.** This is the limitation.\n**C. Bone scanning confounds.** This relates to DXA, not BIA.\n**D. Isotope collection.** This describes dilution methods.\n\nReference · Hazzard 8e, p. 735.",
     "ref": "Hazzard 8e Ch 49 · p732, p735",
     "images": [],
     "topic": 47,
@@ -253110,34 +253111,34 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Ionizing radiation exposure.** BIA passes a small electrical current without any ionizing radiation. Radiation exposure applies to DXA and CT rather than bedside bioimpedance."
+          "body": ". Radiation.** BIA uses no ionizing radiation."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Population- and device-specific equations.** BIA estimates vary across machines and reference populations, limiting standardization (pp. 732, 735). Borderline BIA readings carry less weight than markedly low values with weak grip."
+          "body": ". Specific equations limit standardization.** This is the limitation."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Simultaneous bone density scanning.** Measuring bone mineral density during the same scan is an advantage of DXA."
+          "body": ". Bone scanning confounds.** This relates to DXA, not BIA."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Isotope equilibration urine test.** Oral isotope tracing with urine collection describes the D3-creatine dilution test."
+          "body": ". Isotope collection.** This describes dilution methods."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Bedside BIA relies on population- and device-specific equations that limit standardization and accuracy.** Bioelectrical impedance analysis estimates muscle mass from whole-body electrical conductivity calibrated against DXA. Values near diagnostic cutoffs remain equivocal unless corroborated by clearly low grip strength.\n"
+        "text": "**BIA is useful at the bedside, but its equations and cut points are population- and device-specific, and the lack of standardization limits its accuracy.** DXA has the widest evidence.\n"
       },
       {
         "options": [
@@ -253160,16 +253161,16 @@
         ]
       },
       {
-        "text": "\nReference · Hazzard 8e, pp. 735, 771. Cruz-Jentoft et al. EWGSOP2, Age Ageing 2019. Key note: Hazzard 8e, p. 735 calls BIA “bioimpedance absorptiometry”; the method is bioelectrical impedance analysis, which involves no absorptiometry."
+        "text": "\nReference · Hazzard 8e, p. 735."
       }
     ],
     "sourceChecked": {
-      "release": "v393",
-      "route": "audit",
+      "release": "v670",
+      "route": "source-review",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed.",
-      "locator": "pp. 732, 735",
+      "locator": "p. 735",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-02"
+      "changedAt": "2026-12-12T23:03:11+02:00"
     },
     "content_changed": true
   },
@@ -253177,7 +253178,7 @@
     "id": "mcq-42b7b6d600c73435d4b0f2bb",
     "sourceIndex": 4740,
     "kind": "practice",
-    "q": "A person has low muscle mass, preserved gait/grip, and low food intake without a catabolic disease. Which diagnosis does this chapter prioritize?",
+    "q": "A person has low muscle mass, preserved gait and grip, and low food intake without a catabolic disease. Which diagnosis fits best?",
     "o": [
       "Malnutrition",
       "Physical frailty",
@@ -253189,7 +253190,7 @@
       0
     ],
     "t": "Hazzard",
-    "explanation": "**Low muscle mass with preserved muscle function makes malnutrition the primary diagnosis.** Low muscle mass and low food intake satisfy GLIM phenotypic and etiologic criteria for malnutrition. Preserved grip and gait argue against sarcopenia, and no catabolic disease excludes cachexia.\n\n**A. Malnutrition under GLIM criteria.** Reduced muscle mass and low intake fulfill GLIM phenotypic and etiologic malnutrition criteria (p. 736).\n**B. Physical frailty criteria.** Low muscle mass is not among the five Fried physical frailty criteria. Preserved grip and gait leave none of the three needed frailty features.\n**C. Cachexia with catabolic illness.** Cachexia requires severe wasting driven by cancer, HIV, or end-stage organ failure.\n**D. Sarcopenia requires low function.** Sarcopenia requires impaired muscle strength or physical performance alongside low muscle mass.\n\nReference · Hazzard 8e, pp. 619, 736. Harrison 22e, p. 2616.",
+    "explanation": "**When low muscle mass is not associated with low muscle function, malnutrition will probably be present and is the main diagnosis; GLIM includes low muscle mass and reduced food intake among its criteria.**\n\n**A. Malnutrition.** The main diagnosis here.\n**B. Frailty.** Gait and grip are preserved.\n**C. Cachexia.** There is no catabolic disease.\n**D. Sarcopenia.** Muscle function is preserved.\n\nReference · Hazzard 8e, p. 736.",
     "ref": "Hazzard 8e Ch 49 · p736",
     "images": [],
     "topic": 47,
@@ -253204,34 +253205,34 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Malnutrition under GLIM criteria.** Reduced muscle mass and low intake fulfill GLIM phenotypic and etiologic malnutrition criteria (p. 736)."
+          "body": ". Malnutrition.** The main diagnosis here."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Physical frailty criteria.** Low muscle mass is not among the five Fried physical frailty criteria. Preserved grip and gait leave none of the three needed frailty features."
+          "body": ". Frailty.** Gait and grip are preserved."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Cachexia with catabolic illness.** Cachexia requires severe wasting driven by cancer, HIV, or end-stage organ failure."
+          "body": ". Cachexia.** There is no catabolic disease."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Sarcopenia requires low function.** Sarcopenia requires impaired muscle strength or physical performance alongside low muscle mass."
+          "body": ". Sarcopenia.** Muscle function is preserved."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Low muscle mass with preserved muscle function makes malnutrition the primary diagnosis.** Low muscle mass and low food intake satisfy GLIM phenotypic and etiologic criteria for malnutrition. Preserved grip and gait argue against sarcopenia, and no catabolic disease excludes cachexia.\n"
+        "text": "**When low muscle mass is not associated with low muscle function, malnutrition will probably be present and is the main diagnosis; GLIM includes low muscle mass and reduced food intake among its criteria.**\n"
       },
       {
         "options": [
@@ -253254,17 +253255,18 @@
         ]
       },
       {
-        "text": "\nReference · Hazzard 8e, pp. 619, 736. Harrison 22e, p. 2616."
+        "text": "\nReference · Hazzard 8e, p. 736."
       }
     ],
     "sourceChecked": {
-      "release": "v393",
-      "route": "g3-audit",
+      "release": "v670",
+      "route": "source-review",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed.",
-      "locator": "p. 736, Differential Diagnosis",
+      "locator": "p. 736",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-02"
-    }
+      "changedAt": "2026-12-12T23:03:11+02:00"
+    },
+    "content_changed": true
   },
   {
     "id": "mcq-1dd24ddb96fdffc26b98b47f",
