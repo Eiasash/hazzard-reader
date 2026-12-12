@@ -385,9 +385,7 @@ window.HazzardMCQ = (() => {
   for(const id of ["mcq-445940e74ca4e81988f72948", "mcq-cfcb08dc21c429cd1042b522", "mcq-9ed22b7ade1cc183850a9d59", "mcq-9f3576cbe0819766129ac2e3", "mcq-d6e4989704d2ecdd8b9bcf09", "mcq-27c9522f7399889d7b6d97f2", "mcq-0f5a41d1ea056cf046c126a8", "mcq-2b057944259328001d2b7de2", "mcq-ab85e9f80243ed93ba23123b", "mcq-035772140143b94b98a3cfcc", "mcq-62185f4e4e3506551c73d2aa", "mcq-e74765c6da8535f2c44c9733"])RETIRED_IDS.add(id);
   for(const id of ["mcq-cd6be951aac49e6e00a15063", "mcq-2c327c2b9f89ad81edc2adb4"])RETIRED_IDS.add(id);
   for(const id of ["mcq-2a0e19fa9b6faf6858428b34", "mcq-8bea8ae54a779d9c3020bb7f", "mcq-b76c93838a260bf35155ca1f", "mcq-c896abd73d775364b49421ad"])RETIRED_IDS.add(id);
-  for(const id of ["pq-e41790f43737ac03"])RETIRED_IDS.add(id);
-  for(const id of ["pq-64bbb64fddb70eea", "pq-dc13c51df95e9a1d"])RETIRED_IDS.add(id);
-  for(const id of ["pq-cb14bd17ee05e7b4", "pq-ae821b7a55192bb9"])RETIRED_IDS.add(id);
+  for(const id of ["pq-64bbb64fddb70eea", "pq-dc13c51df95e9a1d", "pq-cb14bd17ee05e7b4", "pq-ae821b7a55192bb9", "pq-e41790f43737ac03"])RETIRED_IDS.add(id);
 const retired=id=>RETIRED_IDS.has(currentId(id));
   const STANDOUT_IDS=new Set(["mcq-06a15a9053f355094b929a71","mcq-200f8271168f1ad2caf96ecd","mcq-7b70f07311595f68ed7aa9ea","mcq-8e03aa83677e26959c3ac715","mcq-d3b0cdb450de242399ac74be"]);
   const STANDOUT_CHAPTER_COUNTS={"27":1,"31":1,"67":1,"88":1,"law":1};
