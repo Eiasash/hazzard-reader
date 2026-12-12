@@ -25,10 +25,10 @@ body:has(.question-search:not([hidden])) #chapterHeader #findToggle{display:none
 .mcq-actions{display:flex;align-items:center;gap:4px;margin-top:10px}.mcq-actions .meta{font:var(--type-small)/1.4 var(--ui);margin-left:auto}.mcq-pill{position:relative;isolation:isolate;min-height:40px;border:0;background:transparent;padding:5px 12px;font:600 var(--type-label)/1.3 var(--ui)}.mcq-pill::before{content:'';position:absolute;inset:3px 0;border:1px solid var(--control);border-radius:12px;background:var(--surface);z-index:-1}.mcq-pill:disabled{color:var(--muted);cursor:default}.mcq-result{font:600 var(--type-control)/1.5 var(--ui);margin:12px 0 6px}.mcq-result.correct{color:var(--mcq-right)}.mcq-result.wrong{color:var(--mcq-wrong)}
 .mcq-explanation{background:var(--soft);padding:10px 12px;border-radius:8px;font:var(--type-control)/1.65 var(--ui)}.mcq-explanation h3{font:600 var(--type-control)/1.5 var(--ui);margin:0 0 6px}.mcq-explanation p{margin:0 0 10px}.mcq-explanation p:last-child{margin-bottom:0}.mcq-source{font:var(--type-label)/1.6 var(--ui);color:var(--muted);border-top:1px solid var(--rule);padding-top:9px;margin:12px 0 0}.mcq-image{display:block;padding:0;border:0;max-width:100%;margin:10px auto}.mcq-image img{display:block;max-width:100%;max-height:320px;object-fit:contain}.mcq-page>h1{font:600 var(--type-title)/1.2 var(--ui)}.mcq-page>h2{font:600 var(--type-control) var(--ui);margin:20px 0 10px}.mcq-score-value{font:600 var(--type-title) var(--ui)}.mcq-actions{flex-wrap:nowrap}.mcq-actions .mcq-pill{padding-inline:11px}
 
-.mcq-topic-label{display:flex;flex-wrap:wrap;align-items:center;gap:4px}.mcq-flag-row{border-bottom:1px solid var(--rule);padding:10px 0}.mcq-flag-row p{margin:4px 0}.mcq-flag-row>a{display:inline-flex;align-items:center;min-height:44px;box-sizing:border-box;padding:8px 10px;vertical-align:middle}.mcq-flag-row button{font-size:var(--type-label);min-height:44px}
+.mcq-topic-label{display:flex;flex-wrap:wrap;align-items:center;gap:4px}
 
 /* Respect the existing Small/Medium/Large preference for question copy. */
-.mcq-stem{font-size:calc(var(--body) * 1.4166667)}.mcq-option{font-size:calc(var(--body) * 1.1666667)}.mcq-explanation{font-size:calc(var(--body) * 1.25)}.mcq-explanation h3,.mcq-result,.mcq-flag-row>.mcq-mixed{font-size:calc(var(--body) * 1.1666667)}
+.mcq-stem{font-size:calc(var(--body) * 1.4166667)}.mcq-option{font-size:calc(var(--body) * 1.1666667)}.mcq-explanation{font-size:calc(var(--body) * 1.25)}.mcq-explanation h3,.mcq-result{font-size:calc(var(--body) * 1.1666667)}
 
 .mcq-filters{flex-wrap:wrap}.mcq-result{display:flex;align-items:center;gap:8px}.mcq-law-note{border-inline-start:2px solid var(--exam);padding-inline-start:8px}
 
@@ -39,7 +39,7 @@ body:has(.question-search:not([hidden])) #chapterHeader #findToggle{display:none
 .mcq-explanation h3{font:600 var(--type-label)/1.4 var(--ui)}
 
 /* v53: all bank controls and answer copy share the app scale. */
-.mcq-options .mcq-option{font-size:var(--type-control);min-height:calc(48px * var(--fs,1));padding:calc(9px * var(--fs,1)) calc(10px * var(--fs,1))}.mcq-filters button{min-height:calc(44px * var(--fs,1));min-width:44px}.mcq-flag-row button{min-height:44px;min-width:44px}.mcq-actions>*,.mcq-question{min-width:0}
+.mcq-options .mcq-option{font-size:var(--type-control);min-height:calc(48px * var(--fs,1));padding:calc(9px * var(--fs,1)) calc(10px * var(--fs,1))}.mcq-filters button{min-height:calc(44px * var(--fs,1));min-width:44px}.mcq-actions>*,.mcq-question{min-width:0}
 
 /* Confidence is always between the stem and answer options. */
 .mcq-confidence{display:flex;align-items:center;gap:12px;margin:12px 0}
@@ -82,9 +82,6 @@ body:has(.question-search:not([hidden])) #chapterHeader #findToggle{display:none
 
 .mcq-page>nav.mcq-filters{position:sticky;top:0;z-index:3;background:var(--page);padding-block:8px;border-bottom:1px solid var(--rule)}
 
-.mcq-answer-flag-row a{display:grid;gap:4px;color:var(--ink);text-decoration:none;padding:8px 0;overflow-wrap:anywhere}
-.mcq-answer-flag-row a:hover{text-decoration:none}
-.mcq-answer-flag-row button{min-width:40px;min-height:44px}
 
 .mcq-mixed bdi.mcq-terminal-latin{max-width:calc(100% - 1em)}
 
@@ -157,7 +154,6 @@ body:has(.question-search:not([hidden])) #chapterHeader #findToggle{display:none
 .stats-week-line{display:flex;align-items:center;gap:6px;font-size:var(--type-small)}.stats-week-line h3{font-size:var(--type-small);flex:1}.stats-week-line p{flex:1;font-size:var(--type-small)}.stats-week-line .stats-pill{font-size:var(--type-small)}
 
 /* Per-option rationale uses the existing answer palette and unchanged type size. */
-.mcq-option-explanation{display:flex;align-items:flex-start;gap:8px;border:1px solid var(--control);border-radius:8px;padding:9px 10px;margin:10px 0;background:var(--page);color:var(--ink);text-align:start}
 .mcq-option-explanation[dir="rtl"],.mcq-option-explanation:has(.mcq-option-lead[dir="rtl"]){direction:rtl;text-align:start}
 .mcq-explanation-icon{flex:0 0 1.1em;font-weight:600;text-align:center}
 .mcq-option-lead>.mcq-explanation-icon{display:inline-block;width:1.1em;margin-inline-end:4px}
@@ -247,7 +243,6 @@ body.statistics-open #readerViewport #statsViewport{padding-top:48px}
 [data-mcq="end-paper"] { margin-inline-end:8px; }
 .sim-confirm button + button { margin-inline-start:8px; }
 .mcq-explanation p { margin-block-end: .45em; }
-.mcq-option-explanation { margin-block: .4em; padding: 5px 7px; gap: 5px; }
 
 .read-exam-key-reveal { margin:8px 0 4px; }
 .read-exam-key-reveal>summary { display:inline-flex; align-items:center; min-height:44px; padding:4px 10px; border:1px solid var(--control); border-radius:8px; background:var(--surface); color:var(--accent); font:600 var(--type-label)/1.3 var(--ui); cursor:pointer; }
@@ -321,18 +316,24 @@ body.statistics-open #readerViewport #statsViewport{padding-top:48px}
 #mcqViewport .mcq-explanation :is(b,strong){font-weight:500}
 #mcqViewport .mcq-explanation .answer-lead{font-weight:700}
 #mcqViewport .mcq-explanation .mcq-answer-declaration > strong[style] :is(b,strong){font-weight:inherit}
+/* Each option's explanation is its own block: a bold header line (tick or cross, letter, option text) a step above the
+   body text, the tick or cross and the letter larger again, its reasons below at body size. A thin bar marks the right
+   option (green) and the option he picked, if wrong (red); the other blocks keep the same indent. */
 #mcqViewport .mcq-explanation .mcq-option-explanation{
-  display:block;padding:0;margin:0 0 .65em;background:transparent;border:0;border-radius:0;box-shadow:none;
+  display:block;padding:0;padding-inline-start:.7em;margin:0 0 1.15em;background:transparent;
+  border:0;border-inline-start:3px solid transparent;border-radius:0;box-shadow:none;
   color:var(--ink);font:inherit;text-align:start
 }
+#mcqViewport .mcq-explanation .mcq-option-explanation.correct{border-inline-start-color:var(--mcq-right)}
+#mcqViewport .mcq-explanation .mcq-option-explanation.picked{border-inline-start-color:var(--mcq-wrong)}
 #mcqViewport .mcq-explanation .mcq-option-reason>p{margin:0;line-height:1.5}
 #mcqViewport .mcq-explanation :is(.mcq-option-lead,.answer-option-alias){
   display:block;unicode-bidi:isolate;
-  padding:0;margin:0;line-height:inherit;font-size:inherit;font-weight:500
+  padding:0;margin:0 0 .3em;line-height:1.4;font-size:1.1em;font-weight:700
 }
-#mcqViewport .mcq-explanation :is(.mcq-option-lead,.answer-option-alias)>bdi:first-of-type{white-space:nowrap;margin-inline:.2em}
+#mcqViewport .mcq-explanation :is(.mcq-option-lead,.answer-option-alias)>bdi:first-of-type{white-space:nowrap;margin-inline:.2em;font-size:1.15em}
 #mcqViewport .mcq-explanation .mcq-option-explanation .mcq-explanation-icon{
-  position:static;flex:none;width:auto;padding:0;margin:0;border:0;background:none;line-height:inherit;font-size:inherit
+  position:static;flex:none;width:auto;padding:0;margin:0;border:0;background:none;line-height:inherit;font-size:1.15em;font-weight:700
 }
 #mcqViewport .mcq-explanation .mcq-option-rationale{display:block;margin:0;padding:0;line-height:inherit}
 #mcqViewport .mcq-explanation .answer-source-original,

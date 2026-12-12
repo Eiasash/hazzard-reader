@@ -326,18 +326,20 @@ window.HazzardSimulation = (() => {
       for(const [i,q] of questions(s,all).entries()){
         const counts=scored(q,s.sitting);
         const target=reviewTargetFor(q),key=String(q.chapter||target.chapter||'other');
-        if(!groups.has(key))groups.set(key,{key,title:HazzardMCQ.chapterLabel(q,titles)||'Other questions',correct:0,skipped:0,total:0,rows:[]});
+        if(!groups.has(key))groups.set(key,{key,title:HazzardMCQ.chapterLabel(q,titles)||'Other questions',correct:0,skipped:0,unanswered:0,total:0,rows:[]});
         const group=groups.get(key),answer=s.answers[s.ids[i]],right=counts&&scoreAccepted(q,s.sitting).includes(answer),skipped=answer===undefined;
+        if(skipped)group.unanswered++;
         if(counts){group.total++;if(right)group.correct++;else if(skipped)group.skipped++;}
         group.rows.push({q,i,outcome:!counts?'Unscored':skipped?'Unanswered':right?'Correct':'Missed',href:summaryURL(q,target)});
       }
       const wrong=g=>g.total-g.correct-g.skipped;
       const scoreRate=g=>g.total?g.correct/g.total:Infinity;
-      const rows=[...groups.values()].sort((a,b)=>scoreRate(a)-scoreRate(b)||wrong(b)-wrong(a)||b.skipped-a.skipped||a.title.localeCompare(b.title));
+      // Lowest score first, then most missed, then most unanswered (every unanswered row the group lists, scored or not), then title.
+      const rows=[...groups.values()].sort((a,b)=>scoreRate(a)-scoreRate(b)||wrong(b)-wrong(a)||b.unanswered-a.unanswered||a.title.localeCompare(b.title));
       const render=g=>{
         const entries=g.rows.map(({q,i,outcome,href})=>'<li data-result-id="'+q.id+'"><button type="button" data-result-slot="'+i+'">'+(outcome==='Correct'?'✓':outcome==='Missed'?'✕':'○')+' Q'+(i+1)+' · '+outcome+'</button>'+(href&&(outcome==='Missed'||outcome==='Unanswered')?'<a href="'+esc(href)+'">Read summary</a>':'')+'</li>').join('');
         const quick=/^\d+$/.test(g.key)||g.key==='law'?'?chapter='+g.key+'s&amp;focus=revision':g.key==='articles'?'?chapter=articles':'';
-         return '<details class="sim-result-chapter" data-chapter="'+esc(g.key)+'" data-correct="'+g.correct+'" data-total="'+g.total+'" data-missed="'+wrong(g)+'" data-skipped="'+g.skipped+'"><summary><span>'+esc(g.title)+'</span><span>'+(blank?g.rows.length+' unanswered':g.total?g.correct+' / '+g.total:'Not scored')+'</span>'+(!blank&&g.total?'<progress max="'+g.total+'" value="'+g.correct+'" aria-label="Correct answers"></progress>':'')+'</summary>'+(quick?'<a href="'+quick+'">Quick revision</a>':'')+'<ul>'+entries+'</ul></details>';
+         return '<details class="sim-result-chapter" data-chapter="'+esc(g.key)+'" data-correct="'+g.correct+'" data-total="'+g.total+'" data-missed="'+wrong(g)+'" data-skipped="'+g.skipped+'"><summary><span>'+esc(g.title)+'</span><span>'+(blank?g.unanswered+' unanswered':g.total?g.correct+' / '+g.total:'Not scored')+'</span>'+(!blank&&g.total?'<progress max="'+g.total+'" value="'+g.correct+'" aria-label="Correct answers"></progress>':'')+'</summary>'+(quick?'<a href="'+quick+'">Quick revision</a>':'')+'<ul>'+entries+'</ul></details>';
       };
       const first=rows.filter(group=>group.total).slice(0,5),rest=rows.slice(first.length);
        return '<section class="sim-result-breakdown"><h2>'+(blank?'Questions by chapter':'Score by chapter')+'</h2>'+first.map(render).join('')+
