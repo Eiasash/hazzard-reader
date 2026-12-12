@@ -223403,9 +223403,9 @@
     "kind": "practice",
     "q": "A 72-year-old man on testosterone for hypogonadism has a hematocrit of 56%, up from a normal baseline. Besides reducing or holding testosterone, what else should be done?",
     "o": [
-      "Evaluate for disorders that cause hypoxia, such as sleep apnea",
-      "Switch to intramuscular testosterone undecanoate",
-      "Begin routine annual PSA and rectal examination",
+      "Evaluate for a cause of hypoxia, such as sleep apnea",
+      "Switch to intramuscular testosterone undecanoate now",
+      "Begin routine annual PSA and digital rectal checks",
       "Measure prolactin and TSH to exclude pituitary excess"
     ],
     "c": 0,
@@ -223495,7 +223495,7 @@
     "kind": "practice",
     "q": "A 68-year-old man on testosterone for hypogonadism has a hematocrit of 55% at follow-up. How should treatment be adjusted?",
     "o": [
-      "Continue the dose and resume annual checks",
+      "Continue the dose and resume yearly hematocrit checks",
       "Switch to intramuscular testosterone enanthate",
       "Reduce the dose or stop until hematocrit normalizes",
       "Switch to long-acting testosterone undecanoate"
@@ -223866,10 +223866,10 @@
     "kind": "practice",
     "q": "Which combination establishes hypogonadism in an older man?",
     "o": [
-      "Compatible symptoms and signs with two low morning testosterone levels",
-      "Compatible symptoms and signs with one low afternoon level",
-      "No symptoms or signs, with two low morning levels",
-      "No symptoms or signs, with one low afternoon level"
+      "Compatible symptoms with two low morning levels",
+      "Compatible symptoms with one low afternoon level",
+      "No symptoms, with two low morning levels",
+      "No symptoms, with one low afternoon level"
     ],
     "c": 0,
     "accepted": [
@@ -224051,8 +224051,8 @@
     "kind": "practice",
     "q": "A 68-year-old man with reduced libido has a low testosterone on one morning sample. What is needed before hypogonadism is diagnosed?",
     "o": [
-      "A second low morning level and review of other causes",
-      "One repeat afternoon sample after a meal",
+      "A second low morning level and a review of causes",
+      "One repeat afternoon sample taken after a meal",
       "A pituitary MRI before any repeat hormone test",
       "A brief trial of testosterone to test for relief"
     ],
@@ -264242,10 +264242,10 @@
     "kind": "practice",
     "q": "A 79-year-old woman has easy bruising, thin skin, proximal weakness and a low-trauma vertebral fracture. What is the most likely cause of Cushing syndrome in her age group?",
     "o": [
-      "An ACTH-secreting pituitary adenoma",
-      "A cortisol-secreting adrenal adenoma",
-      "Prescribed supraphysiologic corticosteroids",
-      "Ectopic ACTH secretion by a cancer"
+      "An ACTH-secreting pituitary adenoma (Cushing disease)",
+      "A cortisol-secreting adrenal adenoma on one side",
+      "Prescribed corticosteroids at supraphysiologic doses",
+      "Ectopic ACTH secretion by a neuroendocrine cancer"
     ],
     "c": 2,
     "accepted": [
@@ -306837,10 +306837,10 @@
     "kind": "practice",
     "q": "A 66-year-old man has 4–6 weeks of nausea and poor appetite. He is thin, with mild diffuse abdominal tenderness and normal vital signs. Serum calcium is 7.8 mg/dL and albumin 2.0 g/dL; creatinine is 1.2 mg/dL. He has no neuromuscular symptoms. What is the appropriate response to the calcium result?",
     "o": [
-      "Give calcium gluconate 1 g IV",
+      "Give 1 g of calcium gluconate IV now",
       "Check magnesium and replete if low",
       "Check vitamin D and replete if low",
-      "No treatment for the calcium is needed"
+      "No treatment for the calcium"
     ],
     "c": 3,
     "accepted": [
@@ -321464,10 +321464,10 @@
     "kind": "practice",
     "q": "A patient has the pituitary gland resected for a tumor. Which adrenal function is preserved immediately after surgery?",
     "o": [
-      "The morning peak of plasma cortisol",
+      "The early-morning peak of plasma cortisol",
       "Cortisol release in response to stress",
-      "Sodium retention in response to hypovolemia",
-      "None of these functions"
+      "Sodium retention in response to low volume",
+      "None of these adrenal functions at all"
     ],
     "c": 2,
     "accepted": [
@@ -321762,9 +321762,9 @@
     "q": "On pituitary MRI in a nonpregnant adult, which finding is abnormal?",
     "o": [
       "A flat or slightly concave upper surface",
-      "A gland height of 8 mm",
+      "A gland height of 8 mm in a man of 40",
       "Slightly heterogeneous anterior pituitary tissue",
-      "Tissue darker than normal gland on T1 that brightens on T2"
+      "Tissue darker than gland on T1, brighter on T2"
     ],
     "c": 3,
     "accepted": [
@@ -322362,9 +322362,9 @@
     "q": "A 25-year-old Ashkenazi Jewish man has severe groin pain from femoral head necrosis, several vertebral compression fractures, splenomegaly and a normocytic anemia without hemolysis. What is the most likely diagnosis?",
     "o": [
       "Gaucher disease type 1",
-      "Fabry disease",
+      "Fabry disease (X-linked)",
       "Sickle cell anemia",
-      "Tay-Sachs disease"
+      "Tay-Sachs disease, adult form"
     ],
     "c": 0,
     "accepted": [
@@ -322859,7 +322859,7 @@
     "kind": "practice",
     "q": "A tall 37-year-old man evaluated for infertility has azoospermia, small testes, gynecomastia and sparse body hair; karyotype confirms Klinefelter syndrome. Which statement is true?",
     "o": [
-      "Androgen therapy is of little use",
+      "Androgen therapy is usually of little use",
       "His breast cancer risk is not increased",
       "Estradiol is often increased",
       "FSH and LH are decreased"
@@ -323292,10 +323292,10 @@
     "kind": "practice",
     "q": "A 28-year-old man with 5 years of depression and an unexplained episode of hepatitis 2 years ago is admitted with liver failure, hemolysis and dystonia; CT shows a cirrhotic liver without biliary obstruction. Which finding would best confirm the underlying diagnosis?",
     "o": [
-      "High 24-hour urine iron",
-      "Positive HFE genotype",
-      "Schistocytes on blood film",
-      "Kayser-Fleischer rings on slit-lamp exam"
+      "High 24-hour urine iron excretion",
+      "A positive HFE C282Y genotype",
+      "Schistocytes on the blood film",
+      "Kayser-Fleischer rings on slit lamp"
     ],
     "c": 3,
     "accepted": [
@@ -323391,7 +323391,7 @@
     "kind": "practice",
     "q": "Which is the most common clinical feature of multiple endocrine neoplasia type 1?",
     "o": [
-      "Gastrinoma",
+      "Pancreatic gastrinoma",
       "Pituitary adenoma",
       "Pheochromocytoma",
       "Parathyroid adenoma"
@@ -325217,7 +325217,7 @@
     "o": [
       "Beta-blockers are forbidden even after full alpha-blockade",
       "Immediate surgery is needed because of the crisis",
-      "Salt and fluid intake should be restricted",
+      "Salt and fluid intake can be restricted",
       "IV phentolamine can treat the hypertensive crisis"
     ],
     "c": 3,
@@ -325578,8 +325578,8 @@
     "kind": "practice",
     "q": "A 36-year-old man has BP 162/86 mmHg, ankle edema and a potassium of 2.9 mmol/L with normal creatinine. Which test is recommended next?",
     "o": [
-      "Morning cortisol",
-      "Adrenal CT",
+      "Morning serum cortisol",
+      "CT of both adrenals",
       "Plasma renin and aldosterone",
       "Urine metanephrines"
     ],
@@ -326951,9 +326951,9 @@
     "q": "A 40-year-old woman who takes no glucocorticoids has endogenous Cushing syndrome. What is the most likely cause?",
     "o": [
       "An ACTH-producing pituitary adenoma",
-      "An adrenocortical adenoma",
-      "Ectopic ACTH secretion",
-      "Adrenocortical carcinoma"
+      "A cortisol-producing adrenal adenoma",
+      "Ectopic ACTH from a carcinoid tumor",
+      "An adrenocortical carcinoma"
     ],
     "c": 0,
     "accepted": [
@@ -327116,9 +327116,9 @@
     "q": "A 28-year-old woman has 6 months of proximal weakness and orthopnea; strength is reduced in the deltoids and hip flexors, reflexes and sensation are normal, CK is twice normal and muscle biopsy shows glycogen-positive vacuoles. What is the cause?",
     "o": [
       "Amyotrophic lateral sclerosis",
-      "Dermatomyositis",
+      "Dermatomyositis without rash",
       "Guillain-Barré syndrome",
-      "Pompe disease (acid maltase deficiency)"
+      "Pompe disease (acid maltase)"
     ],
     "c": 3,
     "accepted": [
@@ -327714,9 +327714,9 @@
     "q": "A 43-year-old man with episodic severe hypertension, palpitations and anxiety takes sertraline, labetalol, amlodipine and lisinopril. Urine metanephrines are 1.5 times the upper limit of normal. What is the next step?",
     "o": [
       "Stop labetalol and repeat the test",
-      "Refer for surgery at once",
-      "Measure urine VMA",
-      "Obtain an abdominal MRI"
+      "Refer for adrenal surgery at once",
+      "Measure 24-hour urine VMA",
+      "Obtain an MRI of the abdomen"
     ],
     "c": 0,
     "accepted": [
@@ -328143,8 +328143,8 @@
     "q": "A 19-year-old man who had cranial irradiation for a childhood brain tumor has short stature and delayed puberty. Which statement about radiation-induced hypopituitarism is true?",
     "o": [
       "Only 5% develop it after 50 Gy",
-      "Growth hormone loss is the most common",
-      "Older adults are at highest risk",
+      "Growth hormone loss is commonest",
+      "Older adults carry the highest risk",
       "Most cases appear within a year"
     ],
     "c": 1,
@@ -328375,10 +328375,10 @@
     "kind": "practice",
     "q": "A 19-year-old man with short stature, delayed puberty, color blindness and anosmia is diagnosed with Kallmann syndrome. Which treatment is most appropriate?",
     "o": [
-      "Cyclic estrogen",
+      "Cyclic estrogen therapy",
       "Human chorionic gonadotropin",
-      "Thyroid hormone",
-      "Growth hormone"
+      "Thyroid hormone replacement",
+      "Growth hormone injections"
     ],
     "c": 1,
     "accepted": [
@@ -329238,10 +329238,10 @@
     "kind": "practice",
     "q": "A healthy 40-year-old man whose father died of cirrhosis asks to be screened for hemochromatosis. What is the most appropriate first step?",
     "o": [
-      "HFE C282Y genetic testing alone",
-      "Liver MRI",
-      "Screening is not advised",
-      "Transferrin saturation and serum ferritin"
+      "C282Y genetic testing as the first test",
+      "Liver MRI for iron content",
+      "No screening, as it is not advised",
+      "Transferrin saturation and ferritin"
     ],
     "c": 3,
     "accepted": [
@@ -330506,10 +330506,10 @@
     "kind": "practice",
     "q": "Which condition is not a recognized cause of acquired hypopituitarism?",
     "o": [
-      "Amyloidosis",
+      "Systemic amyloidosis",
       "Ipilimumab therapy",
       "Subarachnoid hemorrhage",
-      "Systemic lupus erythematosus"
+      "Systemic lupus"
     ],
     "c": 3,
     "accepted": [
@@ -331299,9 +331299,9 @@
     "kind": "practice",
     "q": "Which pair of features may be found in a 46,XY person with complete androgen insensitivity syndrome?",
     "o": [
-      "Inguinal hernias with testes and primary amenorrhea",
+      "Inguinal testes and primary amenorrhea",
       "A uterus and primary amenorrhea",
-      "Inguinal hernias with testes and a uterus",
+      "Inguinal testes and a uterus",
       "A uterus and no gonadal tumor risk"
     ],
     "c": 0,
