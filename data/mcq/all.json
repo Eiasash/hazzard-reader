@@ -19387,7 +19387,7 @@
       2
     ],
     "t": "Hazzard",
-    "explanation": "**Comprehensive geriatric assessment identifies age-related vulnerabilities that predict chemotherapy toxicity in older adults.** Chronological age and tumor stage alone cannot capture physiologic reserve across heterogeneous older patients. Guidelines recommend multidomain geriatric evaluation of function, cognition, nutrition, polypharmacy, comorbidities, and social support.\n\n**A. Pathologic tumor and margin review.** Histopathology defines tumor grade, nodal stage, and surgical margin status. Pathologic staging guides adjuvant eligibility rather than measuring host reserve or chemotherapy tolerance.\n**B. Pharmacogenomic and tumor-marker review.** Molecular profiling guides targeted therapy selection and specific drug-metabolism toxicity risks. Pharmacogenomic testing misses falls, cognitive impairment, malnutrition, and weak home support.\n**C. Comprehensive geriatric assessment.** Multidomain geriatric assessment detects modifiable aging-related deficits missed by routine oncology visits (pp. 1387–1388). Evaluating function, cognition, nutrition, polypharmacy, and social support guides treatment intensity and supportive care.\n**D. Hereditary pedigree review.** Family cancer history evaluates inherited cancer predisposition syndromes and familial risk. Pedigree review does not measure an older patient's functional reserve or chemotherapy tolerance.\n\nTrap: Tumor staging or genetic profiling alone cannot detect functional or cognitive vulnerabilities.",
+    "explanation": "**A comprehensive geriatric assessment finds the aging-related vulnerabilities that staging and routine tests miss.** It covers functional status, comorbidities, nutrition, polypharmacy, psychological and cognitive status, socioeconomic issues and geriatric syndromes, and it identifies older patients at increased risk of chemotherapy toxicity.\n\n**A. Pathology review.** Grade, nodes and margins describe the tumor, not the patient's reserve.\n**B. Pharmacogenomic review.** Molecular profiling does not assess function, cognition, nutrition or support.\n**C. Comprehensive geriatric assessment.** Its domains uncover problems that routine history, physical and performance status miss.\n**D. Family pedigree.** Hereditary risk does not measure his tolerance of treatment.\n\nReference · Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 88, pp. 1387–1388",
     "ref": "Hazzard 8e · 1388",
     "images": [],
     "topic": 2,
@@ -19396,12 +19396,12 @@
     "chapterTitle": "CANCER AND AGING: GENERAL PRINCIPLES",
     "sourceType": "Hazzard practice",
     "sourceChecked": {
-      "release": "v393",
-      "route": "g6-audit",
+      "release": "v669",
+      "route": "fix70c-source-review",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed.",
       "locator": "pp. 1387–1388",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-02"
+      "changedAt": "2026-12-12T23:07:28+02:00"
     },
     "label": "Source: Hazzard 8e · 1388",
     "optionRationales": [
@@ -19409,34 +19409,34 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Pathologic tumor and margin review.** Histopathology defines tumor grade, nodal stage, and surgical margin status. Pathologic staging guides adjuvant eligibility rather than measuring host reserve or chemotherapy tolerance."
+          "body": ". Pathology review.** Grade, nodes and margins describe the tumor, not the patient's reserve."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Pharmacogenomic and tumor-marker review.** Molecular profiling guides targeted therapy selection and specific drug-metabolism toxicity risks. Pharmacogenomic testing misses falls, cognitive impairment, malnutrition, and weak home support."
+          "body": ". Pharmacogenomic review.** Molecular profiling does not assess function, cognition, nutrition or support."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Comprehensive geriatric assessment.** Multidomain geriatric assessment detects modifiable aging-related deficits missed by routine oncology visits (pp. 1387–1388). Evaluating function, cognition, nutrition, polypharmacy, and social support guides treatment intensity and supportive care."
+          "body": ". Comprehensive geriatric assessment.** Its domains uncover problems that routine history, physical and performance status miss."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Hereditary pedigree review.** Family cancer history evaluates inherited cancer predisposition syndromes and familial risk. Pedigree review does not measure an older patient's functional reserve or chemotherapy tolerance."
+          "body": ". Family pedigree.** Hereditary risk does not measure his tolerance of treatment."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Comprehensive geriatric assessment identifies age-related vulnerabilities that predict chemotherapy toxicity in older adults.** Chronological age and tumor stage alone cannot capture physiologic reserve across heterogeneous older patients. Guidelines recommend multidomain geriatric evaluation of function, cognition, nutrition, polypharmacy, comorbidities, and social support.\n"
+        "text": "**A comprehensive geriatric assessment finds the aging-related vulnerabilities that staging and routine tests miss.** It covers functional status, comorbidities, nutrition, polypharmacy, psychological and cognitive status, socioeconomic issues and geriatric syndromes, and it identifies older patients at increased risk of chemotherapy toxicity.\n"
       },
       {
         "options": [
@@ -19459,7 +19459,7 @@
         ]
       },
       {
-        "text": "\nTrap: Tumor staging or genetic profiling alone cannot detect functional or cognitive vulnerabilities."
+        "text": "\nReference · Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 88, pp. 1387–1388"
       }
     ],
     "content_changed": true
@@ -57262,7 +57262,7 @@
     "kind": "practice",
     "q": "A 78-year-old man with newly diagnosed stage III colon cancer is being assessed for adjuvant chemotherapy. His ECOG performance status is 1, but he reports occasional falls and memory difficulties and takes eight medications. What is the main purpose of comprehensive geriatric assessment in this setting?",
     "o": [
-      "To identify aging-related problems missed by routine assessment and performance status",
+      "To identify aging-related problems missed by routine history, examination and ECOG",
       "To convert tumor stage and histologic findings into an oncologic treatment classification",
       "To confirm the existing performance score through a repeat assessment of exercise ability",
       "To summarize medication burden through a review of prescriptions and drug interactions"
@@ -57272,7 +57272,7 @@
       0
     ],
     "t": "Hazzard",
-    "explanation": "**Comprehensive geriatric assessment primarily uncovers aging-related deficits missed by routine exams and performance scores.** Even patients with ECOG 0 or 1 often harbor falls, memory loss, or polypharmacy. Evaluating all geriatric domains guides adjuvant colon chemotherapy decisions and supportive interventions.\n\n**A. Identify missed aging-related problems.** Geriatric assessment quantifies falls, cognitive impairment, polypharmacy, nutrition, and support missed by ECOG (p. 1388).\n**B. Convert stage into treatment class.** Tumor-node-metastasis staging and histopathology classify tumor extent and cancer biology. Geriatric assessment evaluates host reserve and treatment tolerance rather than restaging the tumor.\n**C. Repeat exercise ability rating.** Repeating a global activity rating still overlooks memory loss, falls, and drug interactions.\n**D. Summarize medication burden alone.** Medication reconciliation addresses only polypharmacy while missing this patient's falls and memory loss.\n\nTrap: Evaluating only medications or repeating exercise scores ignores coexisting falls and cognitive decline.",
+    "explanation": "**ECOG performance status alone is not sufficient in older patients with cancer.** A comprehensive geriatric assessment adds substantial information even when the ECOG score is good, uncovering problems such as falls risk and cognitive impairment that routine history, physical and performance status tools miss.\n\n**A. Find missed aging-related problems.** This is what the assessment adds to performance status.\n**B. Classify the tumor.** Stage and histology classify the cancer; the assessment measures the patient.\n**C. Repeat performance status.** Repeating the same global rating misses the same problems.\n**D. Medication review only.** Polypharmacy is one domain; falls and memory would still be missed.\n\nReference · Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 88, pp. 1387–1388",
     "ref": "Hazzard Ch 88 — CANCER AND AGING: GENERAL PRINCIPLES",
     "images": [],
     "topic": 2,
@@ -57281,46 +57281,46 @@
     "chapterTitle": "Cancer and Aging: General Principles",
     "sourceType": "Hazzard practice",
     "sourceChecked": {
-      "release": "v393",
-      "route": "g6-audit",
+      "release": "v669",
+      "route": "fix70c-source-review",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed.",
-      "locator": "p. 1388",
+      "locator": "pp. 1387–1388",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-02"
+      "changedAt": "2026-12-12T23:07:28+02:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Identify missed aging-related problems.** Geriatric assessment quantifies falls, cognitive impairment, polypharmacy, nutrition, and support missed by ECOG (p. 1388)."
+          "body": ". Find missed aging-related problems.** This is what the assessment adds to performance status."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Convert stage into treatment class.** Tumor-node-metastasis staging and histopathology classify tumor extent and cancer biology. Geriatric assessment evaluates host reserve and treatment tolerance rather than restaging the tumor."
+          "body": ". Classify the tumor.** Stage and histology classify the cancer; the assessment measures the patient."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Repeat exercise ability rating.** Repeating a global activity rating still overlooks memory loss, falls, and drug interactions."
+          "body": ". Repeat performance status.** Repeating the same global rating misses the same problems."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Summarize medication burden alone.** Medication reconciliation addresses only polypharmacy while missing this patient's falls and memory loss."
+          "body": ". Medication review only.** Polypharmacy is one domain; falls and memory would still be missed."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Comprehensive geriatric assessment primarily uncovers aging-related deficits missed by routine exams and performance scores.** Even patients with ECOG 0 or 1 often harbor falls, memory loss, or polypharmacy. Evaluating all geriatric domains guides adjuvant colon chemotherapy decisions and supportive interventions.\n"
+        "text": "**ECOG performance status alone is not sufficient in older patients with cancer.** A comprehensive geriatric assessment adds substantial information even when the ECOG score is good, uncovering problems such as falls risk and cognitive impairment that routine history, physical and performance status tools miss.\n"
       },
       {
         "options": [
@@ -57343,17 +57343,18 @@
         ]
       },
       {
-        "text": "\nTrap: Evaluating only medications or repeating exercise scores ignores coexisting falls and cognitive decline."
+        "text": "\nReference · Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 88, pp. 1387–1388"
       }
-    ]
+    ],
+    "content_changed": true
   },
   {
     "id": "mcq-4b405ad0b8b9e6d303396828",
     "sourceIndex": 768,
     "kind": "practice",
-    "q": "A 72-year-old woman with advanced pancreatic cancer is being considered for chemotherapy. Geriatric assessment identifies mild cognitive impairment, falls, polypharmacy, and poor nutritional status. What is the purpose of the CARG model described in Hazzard?",
+    "q": "A 72-year-old woman with advanced pancreatic cancer is being considered for chemotherapy. Geriatric assessment finds mild cognitive impairment, falls, polypharmacy and poor nutrition. What does the CARG model estimate?",
     "o": [
-      "Estimate the probability of tumor response using patient and treatment variables",
+      "Estimate the probability of tumor response to chemotherapy",
       "Estimate the risk of cancer mortality using patient and treatment variables",
       "Estimate the risk of chemotherapy toxicity using patient and treatment variables",
       "Estimate the probability of surgical recovery using patient and treatment variables"
@@ -57363,7 +57364,7 @@
       2
     ],
     "t": "Hazzard",
-    "explanation": "**The CARG model estimates severe chemotherapy toxicity risk using geriatric, laboratory, and treatment variables.** Its 0-to-19-point score stratifies grade 3 to 5 toxicity into low (30%), intermediate (52%), and high (83%) tiers. For this 72-year-old woman with falls, polypharmacy, and malnutrition, CARG quantifies chemotherapy risk to guide shared decisions.\n\n**A. Estimate tumor response probability.** Radiographic tumor shrinkage depends on tumor histology, molecular targets, and regimen sensitivity.\n**B. Estimate cancer mortality risk.** Cancer mortality and life expectancy are estimated by staging and indices like ePrognosis.\n**C. Estimate chemotherapy toxicity risk.** CARG combines geriatric deficits, labs, sociodemographics, and regimen features to predict severe toxicity (p. 1388).\n**D. Estimate surgical recovery probability.** Postoperative recovery depends on surgical complexity and fitness rather than chemotherapy regimens.\n\nTrap: CARG predicts severe chemotherapy toxicity rather than tumor response, survival, or surgical recovery.",
+    "explanation": "**The CARG model predicts chemotherapy toxicity in older adults.** It combines geriatric assessment variables with sociodemographic, tumor and treatment variables and laboratory results, sorting patients into low (0–5 points, 30%), intermediate (6–9, 52%) and high (10–19, 83%) risk of chemotherapy toxicity.\n\n**A. Tumor response.** CARG does not predict response; it predicts toxicity.\n**B. Cancer mortality.** CARG does not estimate mortality; it predicts toxicity.\n**C. Chemotherapy toxicity.** CARG estimates the risk of chemotherapy toxicity.\n**D. Surgical recovery.** CARG concerns chemotherapy, not surgery.\n\nReference · Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 88, p. 1388",
     "ref": "Hazzard Ch 88 — CANCER AND AGING: GENERAL PRINCIPLES",
     "images": [],
     "topic": 26,
@@ -57372,46 +57373,46 @@
     "chapterTitle": "Cancer and Aging: General Principles",
     "sourceType": "Hazzard practice",
     "sourceChecked": {
-      "release": "v393",
-      "route": "g6-audit",
+      "release": "v669",
+      "route": "fix70c-source-review",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed.",
       "locator": "p. 1388",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-02"
+      "changedAt": "2026-12-12T23:07:28+02:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Estimate tumor response probability.** Radiographic tumor shrinkage depends on tumor histology, molecular targets, and regimen sensitivity."
+          "body": ". Tumor response.** CARG does not predict response; it predicts toxicity."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Estimate cancer mortality risk.** Cancer mortality and life expectancy are estimated by staging and indices like ePrognosis."
+          "body": ". Cancer mortality.** CARG does not estimate mortality; it predicts toxicity."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Estimate chemotherapy toxicity risk.** CARG combines geriatric deficits, labs, sociodemographics, and regimen features to predict severe toxicity (p. 1388)."
+          "body": ". Chemotherapy toxicity.** CARG estimates the risk of chemotherapy toxicity."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Estimate surgical recovery probability.** Postoperative recovery depends on surgical complexity and fitness rather than chemotherapy regimens."
+          "body": ". Surgical recovery.** CARG concerns chemotherapy, not surgery."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**The CARG model estimates severe chemotherapy toxicity risk using geriatric, laboratory, and treatment variables.** Its 0-to-19-point score stratifies grade 3 to 5 toxicity into low (30%), intermediate (52%), and high (83%) tiers. For this 72-year-old woman with falls, polypharmacy, and malnutrition, CARG quantifies chemotherapy risk to guide shared decisions.\n"
+        "text": "**The CARG model predicts chemotherapy toxicity in older adults.** It combines geriatric assessment variables with sociodemographic, tumor and treatment variables and laboratory results, sorting patients into low (0–5 points, 30%), intermediate (6–9, 52%) and high (10–19, 83%) risk of chemotherapy toxicity.\n"
       },
       {
         "options": [
@@ -57434,17 +57435,18 @@
         ]
       },
       {
-        "text": "\nTrap: CARG predicts severe chemotherapy toxicity rather than tumor response, survival, or surgical recovery."
+        "text": "\nReference · Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 88, p. 1388"
       }
-    ]
+    ],
+    "content_changed": true
   },
   {
     "id": "mcq-c585156f3902ef8bdc5bb363",
     "sourceIndex": 769,
     "kind": "practice",
-    "q": "An 85-year-old man with metastatic lung cancer presents with bowel obstruction. He also has diabetes, peripheral vascular disease, and chronic kidney disease. The team is weighing emergency surgery against conservative care. Which surgical principle is supported by Hazzard?",
+    "q": "An 85-year-old man with metastatic lung cancer presents with bowel obstruction. He also has diabetes, peripheral vascular disease and chronic kidney disease. The team is weighing emergency surgery against conservative care. Which surgical principle applies?",
     "o": [
-      "Emergency operations carry higher complication rates and should guide benefit-risk counseling.",
+      "Urgent operations carry higher complication rates and should guide benefit-risk counseling.",
       "Preventive operations should be avoided in advanced cancer even when obstruction is likely.",
       "Aging impairs late collagen remodeling while sparing early inflammatory wound responses.",
       "Geriatric surgical comanagement improves length of stay without affecting 90-day mortality."
@@ -57454,7 +57456,7 @@
       0
     ],
     "t": "Hazzard",
-    "explanation": "**Emergency cancer operations carry higher complication rates and must anchor benefit-risk counseling.** Emergency surgery leaves no time to optimize comorbidities or limited physiologic reserve. Geriatric surgical comanagement is also associated with lower adjusted 90-day postoperative mortality.\n\n**A. Emergency risks guide counseling.** Emergency surgery leaves minimal time to optimize comorbidities and causes more complications (pp.376, 1388). Candid benefit-risk counseling weighs these high operative hazards against conservative goals of care.\n**B. Avoid preventive operations.** Preventive elective operations are often appropriate in advanced cancer to avert emergency obstruction.\n**C. Aging spares early inflammation.** Aging impairs all phases of wound healing, including early inflammation and proliferation. Coexisting diabetes and peripheral vascular disease further compound poor healing across every stage.\n**D. Comanagement lowers 90-day mortality.** Geriatric surgical comanagement lowered adjusted 90-day mortality in older cancer surgery patients. Mortality dropped from 8.9% to 4.3% in a cohort aged 75 years or older.\n\nTrap: Aging impairs all phases of wound healing, and elective preventive surgery prevents emergencies.",
+    "explanation": "**Complications are more common when surgery is done on an emergency basis.** In older people, comorbidity, decreased wound healing and lack of reserve prolong stay and rehabilitation, so a preventive operation is often more appropriate; geriatric comanagement can improve 90-day postoperative mortality.\n\n**A. Emergency surgery, more complications.** The higher complication rate of emergency surgery belongs in his benefit-risk discussion.\n**B. Avoid preventive surgery.** A preventive operation, such as hemicolectomy even in advanced colorectal cancer, is often more appropriate.\n**C. Late remodeling only.** All phases of healing are compromised, including the inflammatory response.\n**D. Comanagement, no mortality effect.** Geriatric comanagement can improve 90-day postoperative mortality.\n\nReference · Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 88, pp. 1388–1389",
     "ref": "Hazzard 8e (marked) · pp.376, 1388",
     "images": [],
     "topic": 26,
@@ -57465,46 +57467,46 @@
     "topics": [],
     "label": "Source: Hazzard 8e · pp. 1388–1389, 376",
     "sourceChecked": {
-      "release": "v393",
-      "route": "g6-audit",
+      "release": "v669",
+      "route": "fix70c-source-review",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed.",
-      "locator": "pp. 1388–1389, Surgery",
+      "locator": "pp. 1388–1389",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-02"
+      "changedAt": "2026-12-12T23:07:28+02:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Emergency risks guide counseling.** Emergency surgery leaves minimal time to optimize comorbidities and causes more complications (pp.376, 1388). Candid benefit-risk counseling weighs these high operative hazards against conservative goals of care."
+          "body": ". Emergency surgery, more complications.** The higher complication rate of emergency surgery belongs in his benefit-risk discussion."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Avoid preventive operations.** Preventive elective operations are often appropriate in advanced cancer to avert emergency obstruction."
+          "body": ". Avoid preventive surgery.** A preventive operation, such as hemicolectomy even in advanced colorectal cancer, is often more appropriate."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Aging spares early inflammation.** Aging impairs all phases of wound healing, including early inflammation and proliferation. Coexisting diabetes and peripheral vascular disease further compound poor healing across every stage."
+          "body": ". Late remodeling only.** All phases of healing are compromised, including the inflammatory response."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Comanagement lowers 90-day mortality.** Geriatric surgical comanagement lowered adjusted 90-day mortality in older cancer surgery patients. Mortality dropped from 8.9% to 4.3% in a cohort aged 75 years or older."
+          "body": ". Comanagement, no mortality effect.** Geriatric comanagement can improve 90-day postoperative mortality."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Emergency cancer operations carry higher complication rates and must anchor benefit-risk counseling.** Emergency surgery leaves no time to optimize comorbidities or limited physiologic reserve. Geriatric surgical comanagement is also associated with lower adjusted 90-day postoperative mortality.\n"
+        "text": "**Complications are more common when surgery is done on an emergency basis.** In older people, comorbidity, decreased wound healing and lack of reserve prolong stay and rehabilitation, so a preventive operation is often more appropriate; geriatric comanagement can improve 90-day postoperative mortality.\n"
       },
       {
         "options": [
@@ -57527,7 +57529,7 @@
         ]
       },
       {
-        "text": "\nTrap: Aging impairs all phases of wound healing, and elective preventive surgery prevents emergencies."
+        "text": "\nReference · Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 88, pp. 1388–1389"
       }
     ],
     "content_changed": true
@@ -57628,7 +57630,7 @@
     "id": "mcq-121b54b84e5152a02d33094b",
     "sourceIndex": 771,
     "kind": "practice",
-    "q": "In the 41-practice community cluster randomized trial of 718 older adults with advanced cancer summarized in Hazzard, serious treatment toxicity fell by an absolute 20%. Which intervention achieved this reduction?",
+    "q": "In a cluster randomized trial in 41 community practices with 718 adults aged 70 or older with advanced cancer, serious treatment toxicity fell by an absolute 20%. Which intervention achieved this?",
     "o": [
       "Providing oncologists with raw CGA scores alone while maintaining usual care management",
       "Replacing oncologist care with an inpatient geriatric service during every chemo cycle",
@@ -57640,7 +57642,7 @@
       2
     ],
     "t": "Hazzard",
-    "explanation": "**Delivering CGA-guided recommendations to treating oncologists reduced serious chemotherapy toxicity by 20 percentage points.** In a 41-practice community trial of 718 adults aged 70 or older with advanced cancer, tailored geriatric management lowered grade 3 to 5 toxicity from 71% to 51%. Active recommendations also reduced falls (12% vs 21%) and increased discontinuation of unnecessary medications.\n\n**A. Raw CGA scores with usual care.** Passive assessment scores without tailored management recommendations leave severe toxicity unchanged. Acting on identified deficits is required to prevent grade 3 to 5 adverse events.\n**B. Inpatient geriatric service replacing oncologists.** Outpatient community oncologists continued managing cancer treatment rather than admitting patients routinely.\n**C. CGA-guided recommendations for oncologists.** Giving oncologists tailored CGA-guided recommendations for vulnerable patients achieved the 20% toxicity drop (p. 1388). Paired summaries and clinical actions lowered grade 3 to 5 toxicity from 71% to 51%.\n**D. Restricting chemotherapy to ECOG 0.** Trial eligibility required geriatric impairment rather than restricting chemotherapy to ECOG 0 patients.\n\nTrap: Supplying raw geriatric scores without actionable recommendations fails to reduce severe chemotherapy toxicity.",
+    "explanation": "**Giving oncologists CGA-guided recommendations reduced toxicity.** Patients aged 70 or older with advanced cancer and at least one geriatric deficit were randomized by practice to the intervention or usual oncologist-directed care; the intervention arm had an absolute 20% reduction in toxicity.\n\n**A. Scores alone.** The trial tested recommendations based on the assessment, not scores without guidance.\n**B. Inpatient geriatric service.** The trial gave recommendations to community oncologists, who kept treating.\n**C. CGA-guided recommendations.** This was the intervention that reduced toxicity by 20%.\n**D. ECOG 0 only.** Patients had at least one geriatric deficit; the trial did not restrict by ECOG.\n\nReference · Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 88, p. 1388",
     "ref": "Hazzard Ch 88 — CANCER AND AGING: GENERAL PRINCIPLES",
     "images": [],
     "topic": 26,
@@ -57649,46 +57651,46 @@
     "chapterTitle": "Cancer and Aging: General Principles",
     "sourceType": "Hazzard practice",
     "sourceChecked": {
-      "release": "v393",
-      "route": "g6-audit",
+      "release": "v669",
+      "route": "fix70c-source-review",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed.",
-      "locator": "p. 1388, CGA-Guided Interventions",
+      "locator": "p. 1388",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-02"
+      "changedAt": "2026-12-12T23:07:28+02:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Raw CGA scores with usual care.** Passive assessment scores without tailored management recommendations leave severe toxicity unchanged. Acting on identified deficits is required to prevent grade 3 to 5 adverse events."
+          "body": ". Scores alone.** The trial tested recommendations based on the assessment, not scores without guidance."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Inpatient geriatric service replacing oncologists.** Outpatient community oncologists continued managing cancer treatment rather than admitting patients routinely."
+          "body": ". Inpatient geriatric service.** The trial gave recommendations to community oncologists, who kept treating."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". CGA-guided recommendations for oncologists.** Giving oncologists tailored CGA-guided recommendations for vulnerable patients achieved the 20% toxicity drop (p. 1388). Paired summaries and clinical actions lowered grade 3 to 5 toxicity from 71% to 51%."
+          "body": ". CGA-guided recommendations.** This was the intervention that reduced toxicity by 20%."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Restricting chemotherapy to ECOG 0.** Trial eligibility required geriatric impairment rather than restricting chemotherapy to ECOG 0 patients."
+          "body": ". ECOG 0 only.** Patients had at least one geriatric deficit; the trial did not restrict by ECOG."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Delivering CGA-guided recommendations to treating oncologists reduced serious chemotherapy toxicity by 20 percentage points.** In a 41-practice community trial of 718 adults aged 70 or older with advanced cancer, tailored geriatric management lowered grade 3 to 5 toxicity from 71% to 51%. Active recommendations also reduced falls (12% vs 21%) and increased discontinuation of unnecessary medications.\n"
+        "text": "**Giving oncologists CGA-guided recommendations reduced toxicity.** Patients aged 70 or older with advanced cancer and at least one geriatric deficit were randomized by practice to the intervention or usual oncologist-directed care; the intervention arm had an absolute 20% reduction in toxicity.\n"
       },
       {
         "options": [
@@ -57711,7 +57713,7 @@
         ]
       },
       {
-        "text": "\nTrap: Supplying raw geriatric scores without actionable recommendations fails to reduce severe chemotherapy toxicity."
+        "text": "\nReference · Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 88, p. 1388"
       }
     ],
     "content_changed": true
@@ -57720,7 +57722,7 @@
     "id": "mcq-696d0992adfba82092b0fe89",
     "sourceIndex": 772,
     "kind": "practice",
-    "q": "A busy oncology clinic plans to use the geriatric assessment tool described in Hazzard, with a median completion time of 22 minutes. Which workflow matches the design of that tool?",
+    "q": "A busy oncology clinic plans to use the cooperative-group geriatric assessment tool, which has a median completion time of 22 minutes. Which workflow matches its design?",
     "o": [
       "Use staff interviews for most measures and patient self-report for a few items.",
       "Use patient self-report for most measures and staff assessment for a few items.",
@@ -57732,7 +57734,7 @@
       1
     ],
     "t": "Hazzard",
-    "explanation": "**The 22-minute geriatric assessment uses patient self-report for most domains plus three clinician items.** In CALGB 360401, 87% of older patients completed their self-administered questionnaires without staff assistance. Covering function, comorbidity, cognition, mood, social support, and nutrition keeps clinic burden low.\n\n**A. Staff interviews for most measures.** Making staff administer most items defeats the feasibility design of this tool. Clinicians complete only three items while reserving help for patients needing assistance.\n**B. Patient self-report plus three staff items.** Mostly self-reported measures plus three clinician items achieved a 22-minute completion time (p. 1388).\n**C. Performance status replacing core domains.** Global performance scores cannot assess nutritional status or instrumental daily activities. Multidomain assessment retains dedicated functional and nutritional measures alongside clinician items.\n**D. Comorbidities replacing cognition and mood.** Listing medical diagnoses fails to detect cognitive impairment or clinical depression. Cognition and psychological state independently influence consent, adherence, and treatment toxicity.\n\nTrap: Reversing staff and patient roles increases clinic workload and contradicts the 22-minute workflow.",
+    "explanation": "**The cooperative-group assessment is mostly self-reported.** It covers the domains of a CGA through measures completed by the patient, with three items completed by the health care professional; the median time was 22 minutes, and 87% of patients completed their part without help.\n\n**A. Mostly staff interview.** The roles are reversed: most measures are self-reported.\n**B. Mostly self-report.** Patient self-report with three professional items is the design.\n**C. Performance status replaces domains.** The tool measures the CGA domains rather than replacing them with performance status.\n**D. Comorbidities replace domains.** Cognition and psychological status remain domains of the assessment.\n\nReference · Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 88, p. 1388",
     "ref": "Hazzard Ch 88 — CANCER AND AGING: GENERAL PRINCIPLES",
     "images": [],
     "topic": 2,
@@ -57741,46 +57743,46 @@
     "chapterTitle": "Cancer and Aging: General Principles",
     "sourceType": "Hazzard practice",
     "sourceChecked": {
-      "release": "v393",
-      "route": "g6-audit",
+      "release": "v669",
+      "route": "fix70c-source-review",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed.",
       "locator": "p. 1388",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-02"
+      "changedAt": "2026-12-12T23:07:28+02:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Staff interviews for most measures.** Making staff administer most items defeats the feasibility design of this tool. Clinicians complete only three items while reserving help for patients needing assistance."
+          "body": ". Mostly staff interview.** The roles are reversed: most measures are self-reported."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Patient self-report plus three staff items.** Mostly self-reported measures plus three clinician items achieved a 22-minute completion time (p. 1388)."
+          "body": ". Mostly self-report.** Patient self-report with three professional items is the design."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Performance status replacing core domains.** Global performance scores cannot assess nutritional status or instrumental daily activities. Multidomain assessment retains dedicated functional and nutritional measures alongside clinician items."
+          "body": ". Performance status replaces domains.** The tool measures the CGA domains rather than replacing them with performance status."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Comorbidities replacing cognition and mood.** Listing medical diagnoses fails to detect cognitive impairment or clinical depression. Cognition and psychological state independently influence consent, adherence, and treatment toxicity."
+          "body": ". Comorbidities replace domains.** Cognition and psychological status remain domains of the assessment."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**The 22-minute geriatric assessment uses patient self-report for most domains plus three clinician items.** In CALGB 360401, 87% of older patients completed their self-administered questionnaires without staff assistance. Covering function, comorbidity, cognition, mood, social support, and nutrition keeps clinic burden low.\n"
+        "text": "**The cooperative-group assessment is mostly self-reported.** It covers the domains of a CGA through measures completed by the patient, with three items completed by the health care professional; the median time was 22 minutes, and 87% of patients completed their part without help.\n"
       },
       {
         "options": [
@@ -57803,9 +57805,10 @@
         ]
       },
       {
-        "text": "\nTrap: Reversing staff and patient roles increases clinic workload and contradicts the 22-minute workflow."
+        "text": "\nReference · Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 88, p. 1388"
       }
-    ]
+    ],
+    "content_changed": true
   },
   {
     "id": "mcq-f6656b0329d3e2ac84597569",
@@ -57815,7 +57818,7 @@
     "o": [
       "Laboratory biomarker testing of cytokines, telomere length, DNA methylation, and epigenetic age",
       "Histologic tumor grading of mitotic rate, cellular differentiation, necrosis, and receptor expression",
-      "Structured multidomain clinical evaluation of falls, cognitive status, nutrition, and social support",
+      "Structured multidomain clinical evaluation of function, cognition, nutrition, and social support",
       "Standardized 0–5 performance rating of activity, work capacity, rest, and bedbound status"
     ],
     "c": 2,
@@ -57823,7 +57826,7 @@
       2
     ],
     "t": "Hazzard",
-    "explanation": "**Comprehensive geriatric assessment adds structured multidomain clinical evaluation missed by standard performance status scales.** An ECOG score of 0 reflects preserved daily activity yet hides fall and memory risks. Because biologic aging markers remain experimental, clinical multidomain assessment guides safe oncology care.\n\n**A. Laboratory aging biomarker testing.** Experimental biomarkers like cytokines and epigenetic clocks lack sensitivity for routine oncology decisions. Geriatric assessment relies on structured clinical domain testing rather than laboratory aging panels.\n**B. Histologic tumor grading.** Tumor biopsy pathology characterizes malignancy grade and receptors rather than patient fitness. Histologic grading offers no information on mobility, cognition, nutrition, or caregiver support.\n**C. Structured multidomain clinical evaluation.** Multidomain evaluation directly assesses her recent falls, forgetfulness, nutritional status, and home support (pp. 1385–1388). Uncovering these deficits guides safe cancer therapy despite an ECOG score of 0.\n**D. Standardized 0–5 performance rating.** Rating activity and bedbound status from 0 to 5 simply repeats the ECOG score.\n\nReference · Hazzard Ch 88 — CANCER AND AGING: GENERAL PRINCIPLES.",
+    "explanation": "**Clinical tools remain the gold standard for assessing an older person's reserve.** No biomarker is sensitive or specific enough, and ECOG alone is insufficient; the multidomain CGA adds information even with a good ECOG score, including falls risk and cognitive impairment.\n\n**A. Aging biomarkers.** No biomarker or combination is sensitive or specific enough to assess physiologic aging.\n**B. Tumor histology.** Grading describes the tumor, not her function.\n**C. Multidomain clinical evaluation.** This is what the CGA adds beyond performance status.\n**D. 0–5 performance rating.** That is the ECOG scale itself.\n\nReference · Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 88, pp. 1386–1388",
     "ref": "Hazzard Ch 88 — CANCER AND AGING: GENERAL PRINCIPLES",
     "images": [],
     "topic": 2,
@@ -57832,46 +57835,46 @@
     "chapterTitle": "Cancer and Aging: General Principles",
     "sourceType": "Hazzard practice",
     "sourceChecked": {
-      "release": "v558",
-      "route": "v556-h8-option-balance",
+      "release": "v669",
+      "route": "fix70c-source-review",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed.",
-      "locator": "pp. 1385–1388",
+      "locator": "pp. 1386–1388",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-09T01:00:00+02:00"
+      "changedAt": "2026-12-12T23:07:28+02:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Laboratory aging biomarker testing.** Experimental biomarkers like cytokines and epigenetic clocks lack sensitivity for routine oncology decisions. Geriatric assessment relies on structured clinical domain testing rather than laboratory aging panels."
+          "body": ". Aging biomarkers.** No biomarker or combination is sensitive or specific enough to assess physiologic aging."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Histologic tumor grading.** Tumor biopsy pathology characterizes malignancy grade and receptors rather than patient fitness. Histologic grading offers no information on mobility, cognition, nutrition, or caregiver support."
+          "body": ". Tumor histology.** Grading describes the tumor, not her function."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Structured multidomain clinical evaluation.** Multidomain evaluation directly assesses her recent falls, forgetfulness, nutritional status, and home support (pp. 1385–1388). Uncovering these deficits guides safe cancer therapy despite an ECOG score of 0."
+          "body": ". Multidomain clinical evaluation.** This is what the CGA adds beyond performance status."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Standardized 0–5 performance rating.** Rating activity and bedbound status from 0 to 5 simply repeats the ECOG score."
+          "body": ". 0–5 performance rating.** That is the ECOG scale itself."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Comprehensive geriatric assessment adds structured multidomain clinical evaluation missed by standard performance status scales.** An ECOG score of 0 reflects preserved daily activity yet hides fall and memory risks. Because biologic aging markers remain experimental, clinical multidomain assessment guides safe oncology care.\n"
+        "text": "**Clinical tools remain the gold standard for assessing an older person's reserve.** No biomarker is sensitive or specific enough, and ECOG alone is insufficient; the multidomain CGA adds information even with a good ECOG score, including falls risk and cognitive impairment.\n"
       },
       {
         "options": [
@@ -57894,7 +57897,7 @@
         ]
       },
       {
-        "text": "\nReference · Hazzard Ch 88 — CANCER AND AGING: GENERAL PRINCIPLES."
+        "text": "\nReference · Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 88, pp. 1386–1388"
       }
     ],
     "content_changed": true
@@ -57903,7 +57906,7 @@
     "id": "mcq-b770bd49be0a78af3fb136d8",
     "sourceIndex": 774,
     "kind": "practice",
-    "q": "A 76-year-old man with gastric cancer has a high CRASH risk score for chemotherapy toxicity. Which approach is supported by the studies described in Hazzard for reducing treatment toxicity by identifying aging-related vulnerabilities?",
+    "q": "A 76-year-old man with gastric cancer has a high CRASH score for chemotherapy toxicity. Which approach reduces his treatment toxicity?",
     "o": [
       "Adapt care using routine medical history and physical examination in oncology.",
       "Adapt care using repeat assessment of the conventional oncology performance status.",
@@ -57915,7 +57918,7 @@
       3
     ],
     "t": "Hazzard",
-    "explanation": "**Team review of geriatric assessment with tailored interventions lowers severe chemotherapy toxicity.** The CRASH score predicts high hematologic and nonhematologic toxicity risk in adults aged 70 or older. Converting high-risk predictions into fewer adverse events requires structured multidisciplinary care modifications.\n\n**A. Routine oncology history and exam.** Standard oncology visits frequently miss falls, cognitive decline, malnutrition, and medication errors. Routine history and physical examination fail to uncover the geriatric deficits driving toxicity.\n**B. Repeat conventional performance status.** Conventional performance status scales often appear normal despite significant multidomain geriatric impairments. Repeating global ECOG ratings cannot resolve the vulnerabilities behind a high CRASH score.\n**C. Usual care with sent results.** Sending geriatric assessment results without team implementation leaves severe toxicity rates elevated. In the randomized trial, usual-care patients experienced 10.1 percentage points more grade 3 toxicity.\n**D. Team review and tailored interventions.** Multidisciplinary geriatric review with tailored interventions reduced grade 3 or higher toxicity (p. 1388). Addressing identified vulnerabilities together converts a high CRASH estimate into safer treatment.\n\nTrap: Predicting high toxicity or sending assessment scores fails without team-implemented geriatric interventions.",
+    "explanation": "**Predicting toxicity does not lower it; acting on the assessment does.** CRASH separates low risk (7% hematologic, 33% nonhematologic toxicity) from high risk (100% and 93%); in a randomized trial, multidisciplinary review of the CGA with tailored interventions reduced chemotherapy toxicity by 10% compared with sending the results to the oncologist.\n\n**A. Routine history and exam.** The CGA finds problems routine history and physical miss.\n**B. Repeat performance status.** Performance status alone is not sufficient.\n**C. Results sent, usual care.** This was the control arm, without interventions.\n**D. Team review, tailored interventions.** This is the approach that reduced toxicity.\n\nReference · Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 88, p. 1388",
     "ref": "Hazzard 8e (marked) · p. 1388, CRASH assessment",
     "images": [],
     "topic": 26,
@@ -57926,46 +57929,46 @@
     "topics": [],
     "label": "Source: Hazzard 8e (marked) · p. 1388, CRASH assessment",
     "sourceChecked": {
-      "release": "v393",
-      "route": "g6-audit",
+      "release": "v669",
+      "route": "fix70c-source-review",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed.",
       "locator": "p. 1388",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-02"
+      "changedAt": "2026-12-12T23:07:28+02:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Routine oncology history and exam.** Standard oncology visits frequently miss falls, cognitive decline, malnutrition, and medication errors. Routine history and physical examination fail to uncover the geriatric deficits driving toxicity."
+          "body": ". Routine history and exam.** The CGA finds problems routine history and physical miss."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Repeat conventional performance status.** Conventional performance status scales often appear normal despite significant multidomain geriatric impairments. Repeating global ECOG ratings cannot resolve the vulnerabilities behind a high CRASH score."
+          "body": ". Repeat performance status.** Performance status alone is not sufficient."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Usual care with sent results.** Sending geriatric assessment results without team implementation leaves severe toxicity rates elevated. In the randomized trial, usual-care patients experienced 10.1 percentage points more grade 3 toxicity."
+          "body": ". Results sent, usual care.** This was the control arm, without interventions."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Team review and tailored interventions.** Multidisciplinary geriatric review with tailored interventions reduced grade 3 or higher toxicity (p. 1388). Addressing identified vulnerabilities together converts a high CRASH estimate into safer treatment."
+          "body": ". Team review, tailored interventions.** This is the approach that reduced toxicity."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Team review of geriatric assessment with tailored interventions lowers severe chemotherapy toxicity.** The CRASH score predicts high hematologic and nonhematologic toxicity risk in adults aged 70 or older. Converting high-risk predictions into fewer adverse events requires structured multidisciplinary care modifications.\n"
+        "text": "**Predicting toxicity does not lower it; acting on the assessment does.** CRASH separates low risk (7% hematologic, 33% nonhematologic toxicity) from high risk (100% and 93%); in a randomized trial, multidisciplinary review of the CGA with tailored interventions reduced chemotherapy toxicity by 10% compared with sending the results to the oncologist.\n"
       },
       {
         "options": [
@@ -57988,9 +57991,10 @@
         ]
       },
       {
-        "text": "\nTrap: Predicting high toxicity or sending assessment scores fails without team-implemented geriatric interventions."
+        "text": "\nReference · Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 88, p. 1388"
       }
-    ]
+    ],
+    "content_changed": true
   },
   {
     "id": "mcq-8d9e81938b00004038e5148f",
@@ -58008,7 +58012,7 @@
       1
     ],
     "t": "Hazzard",
-    "explanation": "**Multidisciplinary review with tailored interventions reduced severe chemotherapy toxicity by 10.1 percentage points.** In a trial of 605 older adults starting solid-tumor chemotherapy, every participant completed baseline geriatric assessment. Team-implemented interventions lowered toxicity from 60.6% to 50.5% and more than doubled advance directive completion.\n\n**A. Send findings for usual care.** Forwarding baseline geriatric findings without team interventions served as the control arm. Passive score sharing resulted in 60.6% grade 3 or higher chemotherapy toxicity.\n**B. Multidisciplinary review and tailored interventions.** Multidisciplinary review paired with tailored interventions separated the active arm from usual care (p. 1388). Acting across geriatric domains lowered grade 3 or higher toxicity from 60.6% to 50.5%.\n**C. Classify risk and send summary.** Risk stratification tools like CARG predict toxicity without correcting modifiable impairments. Sending a risk score alone did not distinguish this intervention program.\n**D. Self-reported assessment with clinician items.** Self-reported questionnaires plus three clinician items describe the cooperative-group data-collection tool. Completing baseline assessment occurred in both trial arms rather than only the intervention.\n\nTrap: Every participant received baseline assessment, so multidisciplinary intervention distinguished the active trial arm.",
+    "explanation": "**In the single-center trial, the difference was what happened after the assessment.** All patients had a CGA; in the intervention arm a multidisciplinary team reviewed it and implemented tailored interventions, while in usual care the oncologist received the results without interventions; among 620 patients, toxicity fell by 10%.\n\n**A. Findings sent for usual care.** This was the usual-care arm.\n**B. Team review, tailored interventions.** This distinguished the intervention arm.\n**C. Risk groups sent to clinicians.** Risk classification predicts toxicity but was not the intervention.\n**D. Self-report plus three items.** This describes the cooperative-group assessment tool, not the trial's intervention.\n\nReference · Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 88, p. 1388",
     "ref": "Hazzard Ch 88 — CANCER AND AGING: GENERAL PRINCIPLES",
     "images": [],
     "topic": 26,
@@ -58017,46 +58021,46 @@
     "chapterTitle": "Cancer and Aging: General Principles",
     "sourceType": "Hazzard practice",
     "sourceChecked": {
-      "release": "v393",
-      "route": "g6-audit",
+      "release": "v669",
+      "route": "fix70c-source-review",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed.",
       "locator": "p. 1388",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-02"
+      "changedAt": "2026-12-12T23:07:28+02:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Send findings for usual care.** Forwarding baseline geriatric findings without team interventions served as the control arm. Passive score sharing resulted in 60.6% grade 3 or higher chemotherapy toxicity."
+          "body": ". Findings sent for usual care.** This was the usual-care arm."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Multidisciplinary review and tailored interventions.** Multidisciplinary review paired with tailored interventions separated the active arm from usual care (p. 1388). Acting across geriatric domains lowered grade 3 or higher toxicity from 60.6% to 50.5%."
+          "body": ". Team review, tailored interventions.** This distinguished the intervention arm."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Classify risk and send summary.** Risk stratification tools like CARG predict toxicity without correcting modifiable impairments. Sending a risk score alone did not distinguish this intervention program."
+          "body": ". Risk groups sent to clinicians.** Risk classification predicts toxicity but was not the intervention."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Self-reported assessment with clinician items.** Self-reported questionnaires plus three clinician items describe the cooperative-group data-collection tool. Completing baseline assessment occurred in both trial arms rather than only the intervention."
+          "body": ". Self-report plus three items.** This describes the cooperative-group assessment tool, not the trial's intervention."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Multidisciplinary review with tailored interventions reduced severe chemotherapy toxicity by 10.1 percentage points.** In a trial of 605 older adults starting solid-tumor chemotherapy, every participant completed baseline geriatric assessment. Team-implemented interventions lowered toxicity from 60.6% to 50.5% and more than doubled advance directive completion.\n"
+        "text": "**In the single-center trial, the difference was what happened after the assessment.** All patients had a CGA; in the intervention arm a multidisciplinary team reviewed it and implemented tailored interventions, while in usual care the oncologist received the results without interventions; among 620 patients, toxicity fell by 10%.\n"
       },
       {
         "options": [
@@ -58079,7 +58083,7 @@
         ]
       },
       {
-        "text": "\nTrap: Every participant received baseline assessment, so multidisciplinary intervention distinguished the active trial arm."
+        "text": "\nReference · Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 88, p. 1388"
       }
     ]
   },
@@ -58087,7 +58091,7 @@
     "id": "mcq-550b00c645f3d14a0a919ef0",
     "sourceIndex": 776,
     "kind": "practice",
-    "q": "A cancer center wants to expand routine comprehensive geriatric assessment across its clinics. Which strategy directly addresses the implementation barriers identified in Hazzard?",
+    "q": "A cancer center wants to expand routine comprehensive geriatric assessment across its clinics. Which strategy addresses the main barriers to implementation?",
     "o": [
       "Replacing clinical tools with inflammatory cytokines, epigenetic clocks, telomeres, and proteomic assays",
       "Limiting evaluations to octogenarians, poor ECOG scores, metastatic cancer, and hospitalized patients",
@@ -58099,7 +58103,7 @@
       2
     ],
     "t": "Hazzard",
-    "explanation": "**Expanding geriatric assessment requires resolving health-system organization, staff training, clinic time, and staffing barriers.** Streamlined practical geriatric workflows help clinics evaluate essential domains within existing time and workforce constraints. Restricting eligibility or substituting unproven biomarkers and brief screens leaves core geriatric deficits unaddressed.\n\n**A. Replace tools with aging biomarkers.** No inflammatory cytokine, epigenetic clock, or proteomic assay replaces clinical geriatric evaluation.\n**B. Restrict evaluations to high-risk subgroups.** Limiting assessment to octogenarians, poor ECOG, or inpatients misses deficits in outpatients.\n**C. Address organization, training, time, staffing.** Targeting organizational hurdles, staff training, appointment time, and staffing directly enables clinic-wide adoption (p. 1388).\n**D. Substitute screens and performance status.** Brief G8 or VES-13 screens triage patients rather than replacing full geriatric evaluation.\n\nReference · Hazzard 8e, (marked) · p. 1388.",
+    "explanation": "**Wider use of geriatric oncology care is held back by practical barriers.** They include health-system organizational issues, lack of time, limited staffing, lack of training and familiarity with the tools, and unclear reimbursement; ASCO, NCCN and SIOG recommend a CGA in all older patients receiving systemic therapy.\n\n**A. Replace with biomarkers.** No biomarker is sensitive or specific enough to replace clinical assessment.\n**B. Limit to high-risk groups.** The recommendation covers all older patients receiving systemic therapy.\n**C. Organization, training, time, staffing.** These are the barriers named.\n**D. Replace with screens.** Screening tools identify who should have a full assessment; they do not replace it.\n\nReference · Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 88, pp. 1386–1388",
     "ref": "Hazzard 8e (marked) · p. 1388",
     "images": [],
     "topic": 26,
@@ -58109,12 +58113,12 @@
     "sourceType": "Hazzard practice",
     "label": "Source: Hazzard 8e (marked) · p. 1388",
     "sourceChecked": {
-      "release": "v558",
-      "route": "v556-h8-option-balance",
+      "release": "v669",
+      "route": "fix70c-source-review",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed.",
-      "locator": "pp. 1386–1389",
+      "locator": "pp. 1386–1388",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-09T01:00:00+02:00"
+      "changedAt": "2026-12-12T23:07:28+02:00"
     },
     "content_changed": true,
     "optionRationales": [
@@ -58122,34 +58126,34 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Replace tools with aging biomarkers.** No inflammatory cytokine, epigenetic clock, or proteomic assay replaces clinical geriatric evaluation."
+          "body": ". Replace with biomarkers.** No biomarker is sensitive or specific enough to replace clinical assessment."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Restrict evaluations to high-risk subgroups.** Limiting assessment to octogenarians, poor ECOG, or inpatients misses deficits in outpatients."
+          "body": ". Limit to high-risk groups.** The recommendation covers all older patients receiving systemic therapy."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Address organization, training, time, staffing.** Targeting organizational hurdles, staff training, appointment time, and staffing directly enables clinic-wide adoption (p. 1388)."
+          "body": ". Organization, training, time, staffing.** These are the barriers named."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Substitute screens and performance status.** Brief G8 or VES-13 screens triage patients rather than replacing full geriatric evaluation."
+          "body": ". Replace with screens.** Screening tools identify who should have a full assessment; they do not replace it."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Expanding geriatric assessment requires resolving health-system organization, staff training, clinic time, and staffing barriers.** Streamlined practical geriatric workflows help clinics evaluate essential domains within existing time and workforce constraints. Restricting eligibility or substituting unproven biomarkers and brief screens leaves core geriatric deficits unaddressed.\n"
+        "text": "**Wider use of geriatric oncology care is held back by practical barriers.** They include health-system organizational issues, lack of time, limited staffing, lack of training and familiarity with the tools, and unclear reimbursement; ASCO, NCCN and SIOG recommend a CGA in all older patients receiving systemic therapy.\n"
       },
       {
         "options": [
@@ -58172,7 +58176,7 @@
         ]
       },
       {
-        "text": "\nReference · Hazzard 8e, (marked) · p. 1388."
+        "text": "\nReference · Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 88, pp. 1386–1388"
       }
     ]
   },
@@ -58376,7 +58380,7 @@
       1
     ],
     "t": "Hazzard",
-    "explanation": "**Long-term androgen-deprivation therapy causes accelerated bone loss and cognitive complaints requiring proactive counseling.** LHRH agonists and antiandrogens reduce hip and spine bone density by 2% to 3% yearly initially and increase dementia diagnoses (21.6% vs 15.8%). Counseling should address baseline cognitive monitoring, calcium, vitamin D, exercise, and bone-density testing.\n\n**A. Hearing loss and sensory neuropathy.** Ototoxicity and distal sensory neuropathy arise from platinum drugs, taxanes, or vincristine. Hormonal androgen deprivation does not typically injure cochlear hair cells or peripheral nerves.\n**B. Cognitive complaints and bone loss.** Androgen suppression accelerates osteoporosis with fracture risk and contributes to memory decline (p. 1390).\n**C. Mucositis and delayed marrow recovery.** Severe mucositis and prolonged cytopenias reflect cytotoxic injury to rapidly dividing cells. Endocrine testosterone blockade causes mild anemia rather than acute mucosal or marrow ablation.\n**D. Phototoxicity and corneal deposits.** Corneal microdeposits and phototoxicity occur with drugs such as amiodarone or targeted agents. Androgen-deprivation therapy instead causes hot flashes, metabolic changes, bone loss, and cognitive symptoms.\n\nTrap: Neuropathy and mucositis follow chemotherapy, whereas androgen blockade causes bone and memory loss.",
+    "explanation": "**Androgen deprivation commonly causes osteoporosis and memory decline.** LHRH agonists and antiandrogens used in older men with prostate cancer also cause impotence, breast tenderness and hot flashes.\n\n**A. Hearing loss, neuropathy.** Neurotoxicity is described with taxanes, platinum agents and vincristine, not androgen deprivation.\n**B. Memory and bone loss.** Memory decline and osteoporosis are common side effects.\n**C. Mucositis, slow marrow recovery.** These follow cytotoxic chemotherapy.\n**D. Phototoxicity, corneal deposits.** These are not side effects of androgen deprivation.\n\nReference · Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 88, p. 1390",
     "ref": "Hazzard Ch 88 — CANCER AND AGING: GENERAL PRINCIPLES",
     "images": [],
     "topic": 26,
@@ -58385,46 +58389,46 @@
     "chapterTitle": "Cancer and Aging: General Principles",
     "sourceType": "Hazzard practice",
     "sourceChecked": {
-      "release": "v369",
-      "route": "round5-audit",
+      "release": "v669",
+      "route": "fix70c-source-review",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed.",
-      "locator": "p. 1390, Hormonal therapy",
+      "locator": "p. 1390",
       "outcome": "VERIFIED",
-      "changedAt": "2026-11-30T07:00:00+00:00"
+      "changedAt": "2026-12-12T23:07:28+02:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Hearing loss and sensory neuropathy.** Ototoxicity and distal sensory neuropathy arise from platinum drugs, taxanes, or vincristine. Hormonal androgen deprivation does not typically injure cochlear hair cells or peripheral nerves."
+          "body": ". Hearing loss, neuropathy.** Neurotoxicity is described with taxanes, platinum agents and vincristine, not androgen deprivation."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Cognitive complaints and bone loss.** Androgen suppression accelerates osteoporosis with fracture risk and contributes to memory decline (p. 1390)."
+          "body": ". Memory and bone loss.** Memory decline and osteoporosis are common side effects."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Mucositis and delayed marrow recovery.** Severe mucositis and prolonged cytopenias reflect cytotoxic injury to rapidly dividing cells. Endocrine testosterone blockade causes mild anemia rather than acute mucosal or marrow ablation."
+          "body": ". Mucositis, slow marrow recovery.** These follow cytotoxic chemotherapy."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Phototoxicity and corneal deposits.** Corneal microdeposits and phototoxicity occur with drugs such as amiodarone or targeted agents. Androgen-deprivation therapy instead causes hot flashes, metabolic changes, bone loss, and cognitive symptoms."
+          "body": ". Phototoxicity, corneal deposits.** These are not side effects of androgen deprivation."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Long-term androgen-deprivation therapy causes accelerated bone loss and cognitive complaints requiring proactive counseling.** LHRH agonists and antiandrogens reduce hip and spine bone density by 2% to 3% yearly initially and increase dementia diagnoses (21.6% vs 15.8%). Counseling should address baseline cognitive monitoring, calcium, vitamin D, exercise, and bone-density testing.\n"
+        "text": "**Androgen deprivation commonly causes osteoporosis and memory decline.** LHRH agonists and antiandrogens used in older men with prostate cancer also cause impotence, breast tenderness and hot flashes.\n"
       },
       {
         "options": [
@@ -58447,7 +58451,7 @@
         ]
       },
       {
-        "text": "\nTrap: Neuropathy and mucositis follow chemotherapy, whereas androgen blockade causes bone and memory loss."
+        "text": "\nReference · Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 88, p. 1390"
       }
     ]
   },
@@ -59288,7 +59292,7 @@
     "id": "mcq-5ce88935d68b9e6531f1c354",
     "sourceIndex": 789,
     "kind": "practice",
-    "q": "A 78-year-old woman with newly diagnosed breast cancer, mild heart failure, and diabetes is being considered for systemic therapy. She is concerned about chemotherapy toxicity. Which pretreatment evaluation is recommended in Hazzard?",
+    "q": "A 78-year-old woman with newly diagnosed breast cancer, mild heart failure and diabetes is being considered for systemic therapy and is worried about toxicity. Which pretreatment evaluation is recommended?",
     "o": [
       "Perform a multidimensional comprehensive geriatric assessment of clinical reserve",
       "Estimate physiologic reserve primarily from chronological age and organ lab tests",
@@ -59300,7 +59304,7 @@
       0
     ],
     "t": "Hazzard",
-    "explanation": "**Guidelines recommend a multidimensional comprehensive geriatric assessment before systemic cancer therapy in older adults.** No single biomarker or chronological age reliably captures functional reserve across physical, cognitive, nutritional, and social domains. For this 78-year-old woman with heart failure and diabetes, multidomain evaluation quantifies reserve and identifies modifiable risks.\n\n**A. Multidimensional comprehensive geriatric assessment.** Multidimensional assessment captures functional, cognitive, nutritional, comorbidity, and social vulnerabilities before systemic therapy (pp. 1387–1388). ASCO, NCCN, and SIOG recommend this evaluation for adults aged 65 or older.\n**B. Chronological age and lab panels.** Chronological age and organ labs miss falls, cognitive impairment, malnutrition, and caregiver limits.\n**C. ECOG score as primary measure.** Global ECOG activity ratings overlook serious geriatric impairments even in high-scoring patients.\n**D. Inflammatory markers and epigenetic age.** Circulating IL-6, TNF-alpha, and epigenetic clocks remain research correlates rather than clinical tools.\n\nTrap: Chronological age, routine labs, and ECOG scores frequently miss modifiable geriatric treatment risks.",
+    "explanation": "**A multidimensional CGA is recommended for all older patients receiving systemic cancer therapy.** ASCO, NCCN and SIOG recommend it; clinical tools remain the gold standard because chronological age, biomarkers and ECOG alone do not capture an individual's functional and physiologic status.\n\n**A. Comprehensive geriatric assessment.** This is the recommended evaluation before systemic therapy.\n**B. Age and organ tests.** Chronological age does not capture the heterogeneity of aging.\n**C. ECOG as the main measure.** ECOG alone is not sufficient in geriatric oncology.\n**D. IL-6, TNF-α, epigenetic age.** These are research markers; none is sensitive or specific enough for practice.\n\nReference · Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 88, pp. 1386–1388",
     "ref": "Hazzard 8e (marked) · pp. 1387–1388",
     "images": [],
     "topic": 26,
@@ -59310,46 +59314,46 @@
     "sourceType": "Hazzard practice",
     "label": "Source: Hazzard 8e · p. 1388 (pp. 1387–1388)",
     "sourceChecked": {
-      "release": "v393",
-      "route": "g6-audit",
+      "release": "v669",
+      "route": "fix70c-source-review",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed.",
       "locator": "pp. 1386–1388",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-02"
+      "changedAt": "2026-12-12T23:07:28+02:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Multidimensional comprehensive geriatric assessment.** Multidimensional assessment captures functional, cognitive, nutritional, comorbidity, and social vulnerabilities before systemic therapy (pp. 1387–1388). ASCO, NCCN, and SIOG recommend this evaluation for adults aged 65 or older."
+          "body": ". Comprehensive geriatric assessment.** This is the recommended evaluation before systemic therapy."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Chronological age and lab panels.** Chronological age and organ labs miss falls, cognitive impairment, malnutrition, and caregiver limits."
+          "body": ". Age and organ tests.** Chronological age does not capture the heterogeneity of aging."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". ECOG score as primary measure.** Global ECOG activity ratings overlook serious geriatric impairments even in high-scoring patients."
+          "body": ". ECOG as the main measure.** ECOG alone is not sufficient in geriatric oncology."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Inflammatory markers and epigenetic age.** Circulating IL-6, TNF-alpha, and epigenetic clocks remain research correlates rather than clinical tools."
+          "body": ". IL-6, TNF-α, epigenetic age.** These are research markers; none is sensitive or specific enough for practice."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Guidelines recommend a multidimensional comprehensive geriatric assessment before systemic cancer therapy in older adults.** No single biomarker or chronological age reliably captures functional reserve across physical, cognitive, nutritional, and social domains. For this 78-year-old woman with heart failure and diabetes, multidomain evaluation quantifies reserve and identifies modifiable risks.\n"
+        "text": "**A multidimensional CGA is recommended for all older patients receiving systemic cancer therapy.** ASCO, NCCN and SIOG recommend it; clinical tools remain the gold standard because chronological age, biomarkers and ECOG alone do not capture an individual's functional and physiologic status.\n"
       },
       {
         "options": [
@@ -59372,7 +59376,7 @@
         ]
       },
       {
-        "text": "\nTrap: Chronological age, routine labs, and ECOG scores frequently miss modifiable geriatric treatment risks."
+        "text": "\nReference · Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 88, pp. 1386–1388"
       }
     ],
     "content_changed": true
@@ -59486,7 +59490,7 @@
       1
     ],
     "t": "Hazzard",
-    "explanation": "**CARG-BC estimates severe chemotherapy toxicity in older adults with early-stage breast cancer.** The score combines eight weighted disease, laboratory, and patient-reported predictors, including falls and limited walking over 1.6 km. In validation, CARG-BC outperformed general toxicity models and physician-rated performance status.\n\n**A. ECOG performance status.** Clinician-rated ECOG scores omit breast cancer stage, regimen duration, and geriatric predictors.\n**B. CARG-BC toxicity tool.** CARG-BC combines stage, labs, falls, and walking limits to predict severe toxicity (pp.1388, 1402). Derived for adults aged 65 or older, CARG-BC classifies grade 3 to 5 toxicity risk.\n**C. G8 screening tool.** G8 is a brief screening tool that identifies patients needing comprehensive geriatric assessment.\n**D. EPrognosis life expectancy calculators.** EPrognosis provides mortality and life-expectancy calculators for general older adult populations.\n\nTrap: G8 and ePrognosis screen for vulnerability or mortality rather than breast-cancer chemotherapy toxicity.",
+    "explanation": "**The CARG-BC score predicts severe chemotherapy toxicity in older women with early breast cancer.** It combines eight disease and patient-reported predictors, including anthracycline use, stage II or III, treatment duration, abnormal liver function, low hemoglobin, falls, limited walking and lack of social support, and it outperformed physician-rated performance status.\n\n**A. ECOG.** Physician-rated performance status was outperformed by CARG-BC.\n**B. CARG-BC.** It is built to classify the risk of severe chemotherapy toxicity in early breast cancer.\n**C. G8.** G8 is a brief screen for who needs a full geriatric assessment.\n**D. ePrognosis.** ePrognosis estimates life expectancy and is not specific to cancer.\n\nReference · Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 89, pp. 1402–1403, Table 89-3",
     "ref": "Hazzard 8e (marked) · pp.1388, 1402",
     "images": [],
     "topic": 2,
@@ -59497,46 +59501,46 @@
     "topics": [],
     "label": "Source: Hazzard 8e (marked) · pp.1388, 1402",
     "sourceChecked": {
-      "release": "v393",
-      "route": "g6-audit",
+      "release": "v669",
+      "route": "fix70c-source-review",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed.",
-      "locator": "pp. 1388–1389; Ch. 89, pp. 1402–1403, Table 89-3",
+      "locator": "Ch. 89, pp. 1402–1403, Table 89-3",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-02"
+      "changedAt": "2026-12-12T23:07:28+02:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". ECOG performance status.** Clinician-rated ECOG scores omit breast cancer stage, regimen duration, and geriatric predictors."
+          "body": ". ECOG.** Physician-rated performance status was outperformed by CARG-BC."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". CARG-BC toxicity tool.** CARG-BC combines stage, labs, falls, and walking limits to predict severe toxicity (pp.1388, 1402). Derived for adults aged 65 or older, CARG-BC classifies grade 3 to 5 toxicity risk."
+          "body": ". CARG-BC.** It is built to classify the risk of severe chemotherapy toxicity in early breast cancer."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". G8 screening tool.** G8 is a brief screening tool that identifies patients needing comprehensive geriatric assessment."
+          "body": ". G8.** G8 is a brief screen for who needs a full geriatric assessment."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". EPrognosis life expectancy calculators.** EPrognosis provides mortality and life-expectancy calculators for general older adult populations."
+          "body": ". ePrognosis.** ePrognosis estimates life expectancy and is not specific to cancer."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**CARG-BC estimates severe chemotherapy toxicity in older adults with early-stage breast cancer.** The score combines eight weighted disease, laboratory, and patient-reported predictors, including falls and limited walking over 1.6 km. In validation, CARG-BC outperformed general toxicity models and physician-rated performance status.\n"
+        "text": "**The CARG-BC score predicts severe chemotherapy toxicity in older women with early breast cancer.** It combines eight disease and patient-reported predictors, including anthracycline use, stage II or III, treatment duration, abnormal liver function, low hemoglobin, falls, limited walking and lack of social support, and it outperformed physician-rated performance status.\n"
       },
       {
         "options": [
@@ -59559,7 +59563,7 @@
         ]
       },
       {
-        "text": "\nTrap: G8 and ePrognosis screen for vulnerability or mortality rather than breast-cancer chemotherapy toxicity."
+        "text": "\nReference · Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 89, pp. 1402–1403, Table 89-3"
       }
     ]
   },
@@ -59755,17 +59759,17 @@
     "kind": "practice",
     "q": "A woman taking an aromatase inhibitor asks why her oncologist is reassessing fracture risk. Which adverse effect motivates this assessment?",
     "o": [
-      "Renal phosphate wasting and osteomalacia",
+      "Renal phosphate wasting with osteomalacia",
       "Focal bone infarction near weight-bearing joints",
-      "Estrogen depletion with accelerated bone loss",
-      "Reduced parathyroid hormone secretion and tetany"
+      "Increased risk of osteoporosis",
+      "Low parathyroid hormone with tetany"
     ],
     "c": 2,
     "accepted": [
       2
     ],
     "t": "Hazzard",
-    "explanation": "**Aromatase inhibitors cause profound estrogen depletion that accelerates bone loss and increases fracture risk.** Guidelines recommend baseline fracture evaluation, weight-bearing exercise, calcium, vitamin D, and antiresorptive therapy when indicated. Antiresorptive treatment is indicated for a T-score below −2.0 SD or elevated risk.\n\n**A. Renal phosphate wasting and osteomalacia.** Hypophosphatemic osteomalacia reflects defective mineralization from renal phosphate loss. Aromatase inhibitors deplete estrogen rather than causing renal phosphate wasting.\n**B. Focal bone infarction near joints.** Avascular necrosis of weight-bearing joints stems from glucocorticoids, alcohol, or sickle cell disease.\n**C. Estrogen depletion and bone loss.** Aromatase inhibitors suppress peripheral estrogen synthesis and accelerate bone resorption in postmenopausal women (p. 1390). Ongoing estrogen depletion drives trabecular and cortical bone loss, requiring regular fracture reassessment.\n**D. Reduced parathyroid hormone and tetany.** Hypoparathyroidism causes hypocalcemia and neuromuscular tetany, typically after neck surgery. Aromatase inhibitors do not suppress parathyroid hormone secretion or induce hypocalcemic tetany.\n\nTrap: Glucocorticoids cause focal avascular necrosis, whereas aromatase inhibitors cause generalized estrogen-deficiency bone loss.",
+    "explanation": "**Aromatase inhibitors increase the risk of osteoporosis and fractures.** Fracture risk should be assessed, with advice on exercise and calcium and vitamin D; bone-directed therapy is given for a T-score below −2.0, below −1.5 with one more risk factor, or with two or more risk factors.\n\n**A. Osteomalacia.** The bone effect of aromatase inhibitors is osteoporosis, not osteomalacia.\n**B. Bone infarction.** The bone effect of aromatase inhibitors is osteoporosis, not focal infarction.\n**C. Osteoporosis and fracture.** This increased risk is why fracture risk is reassessed.\n**D. Hypoparathyroidism.** The concern with aromatase inhibitors is bone loss, not parathyroid suppression.\n\nReference · Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 88, p. 1390",
     "ref": "Hazzard Ch 88 — CANCER AND AGING: GENERAL PRINCIPLES",
     "images": [],
     "topic": 26,
@@ -59774,46 +59778,46 @@
     "chapterTitle": "Cancer and Aging: General Principles",
     "sourceType": "Hazzard practice",
     "sourceChecked": {
-      "release": "v369",
-      "route": "round5-audit",
+      "release": "v669",
+      "route": "fix70c-source-review",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed.",
-      "locator": "p. 1390, Hormonal therapy",
+      "locator": "p. 1390",
       "outcome": "VERIFIED",
-      "changedAt": "2026-11-30T07:00:00+00:00"
+      "changedAt": "2026-12-12T23:07:28+02:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Renal phosphate wasting and osteomalacia.** Hypophosphatemic osteomalacia reflects defective mineralization from renal phosphate loss. Aromatase inhibitors deplete estrogen rather than causing renal phosphate wasting."
+          "body": ". Osteomalacia.** The bone effect of aromatase inhibitors is osteoporosis, not osteomalacia."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Focal bone infarction near joints.** Avascular necrosis of weight-bearing joints stems from glucocorticoids, alcohol, or sickle cell disease."
+          "body": ". Bone infarction.** The bone effect of aromatase inhibitors is osteoporosis, not focal infarction."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Estrogen depletion and bone loss.** Aromatase inhibitors suppress peripheral estrogen synthesis and accelerate bone resorption in postmenopausal women (p. 1390). Ongoing estrogen depletion drives trabecular and cortical bone loss, requiring regular fracture reassessment."
+          "body": ". Osteoporosis and fracture.** This increased risk is why fracture risk is reassessed."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Reduced parathyroid hormone and tetany.** Hypoparathyroidism causes hypocalcemia and neuromuscular tetany, typically after neck surgery. Aromatase inhibitors do not suppress parathyroid hormone secretion or induce hypocalcemic tetany."
+          "body": ". Hypoparathyroidism.** The concern with aromatase inhibitors is bone loss, not parathyroid suppression."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Aromatase inhibitors cause profound estrogen depletion that accelerates bone loss and increases fracture risk.** Guidelines recommend baseline fracture evaluation, weight-bearing exercise, calcium, vitamin D, and antiresorptive therapy when indicated. Antiresorptive treatment is indicated for a T-score below −2.0 SD or elevated risk.\n"
+        "text": "**Aromatase inhibitors increase the risk of osteoporosis and fractures.** Fracture risk should be assessed, with advice on exercise and calcium and vitamin D; bone-directed therapy is given for a T-score below −2.0, below −1.5 with one more risk factor, or with two or more risk factors.\n"
       },
       {
         "options": [
@@ -59836,9 +59840,10 @@
         ]
       },
       {
-        "text": "\nTrap: Glucocorticoids cause focal avascular necrosis, whereas aromatase inhibitors cause generalized estrogen-deficiency bone loss."
+        "text": "\nReference · Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 88, p. 1390"
       }
-    ]
+    ],
+    "content_changed": true
   },
   {
     "id": "mcq-a3c9935c6e8734bbc5ea347d",
@@ -60859,7 +60864,7 @@
     "q": "An 88-year-old man with colon adenocarcinoma, dementia, and functional decline is referred for discussion of cancer treatment. What does a comprehensive geriatric assessment contribute to treatment selection?",
     "o": [
       "It derives functional age from the number of years lived",
-      "It identifies deficits beyond those found in routine oncology assessment",
+      "It identifies deficits beyond those found in a routine oncology visit",
       "It infers absence of deficits from a good oncology performance score",
       "It separates treatment selection from the effects of existing comorbidities"
     ],
@@ -60868,7 +60873,7 @@
       1
     ],
     "t": "Hazzard",
-    "explanation": "**Comprehensive geriatric assessment uncovers functional, cognitive, nutritional, and social deficits missed by routine oncology visits.** Evaluating these domains prevents both undertreatment of fit older adults and overtreatment of vulnerable ones. In this 88-year-old man with dementia and functional decline, geriatric assessment clarifies capacity, caregiver support, and treatment tolerance.\n\n**A. Derive functional age from years lived.** Chronological age cannot define functional age because reserve varies widely among peers.\n**B. Identify deficits beyond routine oncology assessment.** Multidomain assessment uncovers cognitive, functional, nutritional, and caregiver deficits missed routinely (pp. 1386–1388). Identifying these vulnerabilities guides surgical, systemic, and supportive choices for this patient.\n**C. Infer no deficits from good performance.** Favorable oncology performance scores frequently miss cognitive impairment, falls, and daily dependence.\n**D. Separate selection from existing comorbidities.** Existing comorbidities directly alter competing mortality, treatment toxicity, and achievable cancer benefit. Geriatric assessment integrates medical comorbidities into cancer treatment planning rather than ignoring them.\n\nTrap: Chronological age or a good ECOG score often hides severe geriatric vulnerabilities.",
+    "explanation": "**Chronological age does not capture an older person's physiologic and functional status.** The CGA has proved very useful in assessing functional age, uncovering problems such as falls risk and cognitive impairment that routine history, physical and performance status tools would not identify.\n\n**A. Functional age from years lived.** Physicians cannot rely on chronological age alone.\n**B. Finds deficits routine assessment misses.** This is what the CGA contributes.\n**C. No deficits if score is good.** The CGA adds information even with a good ECOG score.\n**D. Ignores comorbidities.** Comorbidities that may interfere with therapy are one of its domains.\n\nReference · Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 88, pp. 1386–1388",
     "ref": "Hazzard 8e Ch88, pp1386–1388, geriatric assessment in oncology.",
     "images": [],
     "topic": 26,
@@ -60877,46 +60882,46 @@
     "chapterTitle": "Cancer and Aging: General Principles",
     "sourceType": "Hazzard practice",
     "sourceChecked": {
-      "release": "v393",
-      "route": "g6-audit",
+      "release": "v669",
+      "route": "fix70c-source-review",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed.",
-      "locator": "pp. 1386–1388.",
+      "locator": "pp. 1386–1388",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-02"
+      "changedAt": "2026-12-12T23:07:28+02:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Derive functional age from years lived.** Chronological age cannot define functional age because reserve varies widely among peers."
+          "body": ". Functional age from years lived.** Physicians cannot rely on chronological age alone."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Identify deficits beyond routine oncology assessment.** Multidomain assessment uncovers cognitive, functional, nutritional, and caregiver deficits missed routinely (pp. 1386–1388). Identifying these vulnerabilities guides surgical, systemic, and supportive choices for this patient."
+          "body": ". Finds deficits routine assessment misses.** This is what the CGA contributes."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Infer no deficits from good performance.** Favorable oncology performance scores frequently miss cognitive impairment, falls, and daily dependence."
+          "body": ". No deficits if score is good.** The CGA adds information even with a good ECOG score."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Separate selection from existing comorbidities.** Existing comorbidities directly alter competing mortality, treatment toxicity, and achievable cancer benefit. Geriatric assessment integrates medical comorbidities into cancer treatment planning rather than ignoring them."
+          "body": ". Ignores comorbidities.** Comorbidities that may interfere with therapy are one of its domains."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Comprehensive geriatric assessment uncovers functional, cognitive, nutritional, and social deficits missed by routine oncology visits.** Evaluating these domains prevents both undertreatment of fit older adults and overtreatment of vulnerable ones. In this 88-year-old man with dementia and functional decline, geriatric assessment clarifies capacity, caregiver support, and treatment tolerance.\n"
+        "text": "**Chronological age does not capture an older person's physiologic and functional status.** The CGA has proved very useful in assessing functional age, uncovering problems such as falls risk and cognitive impairment that routine history, physical and performance status tools would not identify.\n"
       },
       {
         "options": [
@@ -60939,7 +60944,7 @@
         ]
       },
       {
-        "text": "\nTrap: Chronological age or a good ECOG score often hides severe geriatric vulnerabilities."
+        "text": "\nReference · Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 88, pp. 1386–1388"
       }
     ],
     "content_changed": true
@@ -140682,7 +140687,7 @@
       3
     ],
     "t": "Hazzard",
-    "explanation": "**Comprehensive geriatric assessment uncovers occult vulnerabilities missed by routine oncology performance-status scores.** Standard scales like ECOG rate global activity but miss early cognitive decline, falls, and malnutrition. Identifying these hidden deficits guides toxicity prediction and supportive care before chemotherapy starts.\n\n**A. Substitute functional age for tumor.** Validated toxicity tools combine geriatric domains with tumor traits and regimen intensity. Geriatric assessment informs toxicity prediction alongside tumor variables rather than replacing them.\n**B. Confirm performance score is sufficient.** Geriatric oncology guidelines emphasize that ECOG performance status alone is insufficient before chemotherapy.\n**C. Assign status from chronological age.** Chronological age cannot predict physiologic reserve because aging varies widely across individuals.\n**D. Identify vulnerabilities missed by ECOG.** Multidomain assessment reveals occult falls, cognitive decline, weight loss, polypharmacy, and support gaps (p. 1388).\n\nTrap: Favorable ECOG performance status creates false reassurance and overlooks occult geriatric deficits.",
+    "explanation": "**A good performance status can hide geriatric problems.** ECOG alone is not sufficient in older cancer patients; the CGA adds information even with a good ECOG score and can identify patients aged 65 or older at increased risk of chemotherapy toxicity.\n\n**A. Replaces tumor variables.** Toxicity models such as CARG combine geriatric, tumor and treatment variables.\n**B. Confirms the score is enough.** ECOG alone has been shown to be insufficient.\n**C. Status from age.** Chronological age does not capture functional status.\n**D. Finds missed vulnerabilities.** The CGA uncovers problems performance status misses.\n\nReference · Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 88, pp. 1387–1388",
     "ref": "Hazzard Ch 88 — CANCER AND AGING: GENERAL PRINCIPLES",
     "images": [],
     "topic": 26,
@@ -140691,46 +140696,46 @@
     "chapterTitle": "Cancer and Aging: General Principles",
     "sourceType": "Hazzard practice",
     "sourceChecked": {
-      "release": "v393",
-      "route": "g6-audit",
+      "release": "v669",
+      "route": "fix70c-source-review",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed.",
-      "locator": "p. 1388",
+      "locator": "pp. 1387–1388",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-02"
+      "changedAt": "2026-12-12T23:07:28+02:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Substitute functional age for tumor.** Validated toxicity tools combine geriatric domains with tumor traits and regimen intensity. Geriatric assessment informs toxicity prediction alongside tumor variables rather than replacing them."
+          "body": ". Replaces tumor variables.** Toxicity models such as CARG combine geriatric, tumor and treatment variables."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Confirm performance score is sufficient.** Geriatric oncology guidelines emphasize that ECOG performance status alone is insufficient before chemotherapy."
+          "body": ". Confirms the score is enough.** ECOG alone has been shown to be insufficient."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Assign status from chronological age.** Chronological age cannot predict physiologic reserve because aging varies widely across individuals."
+          "body": ". Status from age.** Chronological age does not capture functional status."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Identify vulnerabilities missed by ECOG.** Multidomain assessment reveals occult falls, cognitive decline, weight loss, polypharmacy, and support gaps (p. 1388)."
+          "body": ". Finds missed vulnerabilities.** The CGA uncovers problems performance status misses."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Comprehensive geriatric assessment uncovers occult vulnerabilities missed by routine oncology performance-status scores.** Standard scales like ECOG rate global activity but miss early cognitive decline, falls, and malnutrition. Identifying these hidden deficits guides toxicity prediction and supportive care before chemotherapy starts.\n"
+        "text": "**A good performance status can hide geriatric problems.** ECOG alone is not sufficient in older cancer patients; the CGA adds information even with a good ECOG score and can identify patients aged 65 or older at increased risk of chemotherapy toxicity.\n"
       },
       {
         "options": [
@@ -140753,7 +140758,7 @@
         ]
       },
       {
-        "text": "\nTrap: Favorable ECOG performance status creates false reassurance and overlooks occult geriatric deficits."
+        "text": "\nReference · Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 88, pp. 1387–1388"
       }
     ]
   },
@@ -141130,7 +141135,7 @@
     "id": "mcq-71500a20b53fa4c577311b7b",
     "sourceIndex": 1679,
     "kind": "practice",
-    "q": "An older adult receiving chemotherapy for cancer has nausea. In addition to drug treatment, which dietary adjustment is described in Hazzard?",
+    "q": "An older adult receiving chemotherapy for cancer has nausea. Alongside antiemetic drugs, which dietary advice is appropriate?",
     "o": [
       "Large, widely spaced meals with foods that are high in fat",
       "Large, widely spaced meals with beverages that are served hot",
@@ -141142,7 +141147,7 @@
       2
     ],
     "t": "Hazzard",
-    "explanation": "**Managing chemotherapy nausea favors small frequent meals, clear cool drinks, and low-fat foods.** Even brief vomiting in older adults can rapidly trigger dehydration, acute kidney injury, or treatment interruptions. Minimizing strong food aromas and choosing saltier rather than sweet items further improves tolerance.\n\n**A. Large spaced meals with high fat.** Large meal volumes provoke gastric fullness and high-fat foods delay gastric emptying.\n**B. Large meals with hot beverages.** Large meals distend the stomach while hot beverages release nausea-triggering aromas.\n**C. Small portions with clear cool drinks.** Small frequent portions prevent gastric distension while clear cool drinks limit odors (p. 1391). Sustaining fluid intake prevents dehydration and acute kidney injury in older patients.\n**D. Small portions with high-fat foods.** High-fat foods delay stomach emptying and worsen nausea even in small portions.\n\nTrap: High-fat foods add calories for weight loss yet worsen active chemotherapy nausea.",
+    "explanation": "**Nausea in older adults on chemotherapy is managed with hydration and attention to food and odors.** Patients can try smaller portions more often to meet caloric needs, clear cooler beverages, saltier rather than sweet foods, and foods low in fat for easier digestion.\n\n**A. Large meals, high fat.** Smaller, more frequent portions and low-fat foods are advised.\n**B. Large meals, hot drinks.** Smaller portions and clear, cooler beverages are advised.\n**C. Small portions, clear cool drinks.** This is the advice for nausea.\n**D. Small portions, high fat.** Portions are right, but low-fat foods are advised.\n\nReference · Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 88, p. 1391",
     "ref": "Hazzard Ch 88 — CANCER AND AGING: GENERAL PRINCIPLES",
     "images": [],
     "topic": 28,
@@ -141151,46 +141156,46 @@
     "chapterTitle": "Cancer and Aging: General Principles",
     "sourceType": "Hazzard practice",
     "sourceChecked": {
-      "release": "v393",
-      "route": "g6-audit",
+      "release": "v669",
+      "route": "fix70c-source-review",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed.",
       "locator": "p. 1391",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-02"
+      "changedAt": "2026-12-12T23:07:28+02:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Large spaced meals with high fat.** Large meal volumes provoke gastric fullness and high-fat foods delay gastric emptying."
+          "body": ". Large meals, high fat.** Smaller, more frequent portions and low-fat foods are advised."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Large meals with hot beverages.** Large meals distend the stomach while hot beverages release nausea-triggering aromas."
+          "body": ". Large meals, hot drinks.** Smaller portions and clear, cooler beverages are advised."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Small portions with clear cool drinks.** Small frequent portions prevent gastric distension while clear cool drinks limit odors (p. 1391). Sustaining fluid intake prevents dehydration and acute kidney injury in older patients."
+          "body": ". Small portions, clear cool drinks.** This is the advice for nausea."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Small portions with high-fat foods.** High-fat foods delay stomach emptying and worsen nausea even in small portions."
+          "body": ". Small portions, high fat.** Portions are right, but low-fat foods are advised."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Managing chemotherapy nausea favors small frequent meals, clear cool drinks, and low-fat foods.** Even brief vomiting in older adults can rapidly trigger dehydration, acute kidney injury, or treatment interruptions. Minimizing strong food aromas and choosing saltier rather than sweet items further improves tolerance.\n"
+        "text": "**Nausea in older adults on chemotherapy is managed with hydration and attention to food and odors.** Patients can try smaller portions more often to meet caloric needs, clear cooler beverages, saltier rather than sweet foods, and foods low in fat for easier digestion.\n"
       },
       {
         "options": [
@@ -141213,9 +141218,10 @@
         ]
       },
       {
-        "text": "\nTrap: High-fat foods add calories for weight loss yet worsen active chemotherapy nausea."
+        "text": "\nReference · Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 88, p. 1391"
       }
-    ]
+    ],
+    "content_changed": true
   },
   {
     "id": "mcq-9e56334adc2d0b4017c9c791",
@@ -162036,7 +162042,7 @@
       1
     ],
     "t": "Hazzard",
-    "explanation": "**Older adults with vulnerability signs require a comprehensive geriatric assessment before starting chemotherapy.** This evaluation quantifies functional dependence, falls, cognition, nutrition, polypharmacy, comorbidities, and social support. Identifying modifiable risks like sedating medications guides docetaxel dosing and reduces severe toxicity.\n\n**A. Tumor burden and PSA.** PSA and tumor burden reflect cancer extent rather than host physiologic reserve. Laboratory tumor markers overlook falls, cognitive decline, malnutrition, and lack of home support.\n**B. Comprehensive geriatric assessment.** Comprehensive geriatric assessment captures his falls, financial impairment, malnutrition, polypharmacy, and social isolation (p. 1388).\n**C. Routine oncologic performance status.** Routine performance status scales miss instrumental dependence, fall mechanisms, and medication sedation.\n**D. Chronological age alone.** Chronological age alone fails to distinguish fit older adults from vulnerable patients. Physiological reserve, comorbidities, and functional status determine chemotherapy tolerance better than age.\n\nTrap: Routine oncologic performance status and chronological age overlook falls, polypharmacy, and home support.",
+    "explanation": "**His falls, financial difficulty, low weight, polypharmacy and living alone call for a CGA before treatment is planned.** The CGA covers functional status, comorbidity, nutrition, polypharmacy, cognition, socioeconomic issues and geriatric syndromes, and it identifies older patients at increased risk of chemotherapy toxicity.\n\n**A. Tumor burden and PSA.** These describe the cancer, not his vulnerabilities.\n**B. Comprehensive geriatric assessment.** This captures the aging-related problems relevant to chemotherapy.\n**C. Performance status.** Performance status alone is not sufficient.\n**D. Chronological age.** Age alone does not capture his functional status.\n\nReference · Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 88, pp. 1386–1388",
     "ref": "Hazzard Ch 88 — CANCER AND AGING: GENERAL PRINCIPLES",
     "images": [],
     "topic": 2,
@@ -162045,46 +162051,46 @@
     "chapterTitle": "Cancer and Aging: General Principles",
     "sourceType": "Hazzard practice",
     "sourceChecked": {
-      "release": "v393",
-      "route": "g6-audit",
+      "release": "v669",
+      "route": "fix70c-source-review",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed.",
-      "locator": "p. 1388",
+      "locator": "pp. 1386–1388",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-02"
+      "changedAt": "2026-12-12T23:07:28+02:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Tumor burden and PSA.** PSA and tumor burden reflect cancer extent rather than host physiologic reserve. Laboratory tumor markers overlook falls, cognitive decline, malnutrition, and lack of home support."
+          "body": ". Tumor burden and PSA.** These describe the cancer, not his vulnerabilities."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Comprehensive geriatric assessment.** Comprehensive geriatric assessment captures his falls, financial impairment, malnutrition, polypharmacy, and social isolation (p. 1388)."
+          "body": ". Comprehensive geriatric assessment.** This captures the aging-related problems relevant to chemotherapy."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Routine oncologic performance status.** Routine performance status scales miss instrumental dependence, fall mechanisms, and medication sedation."
+          "body": ". Performance status.** Performance status alone is not sufficient."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Chronological age alone.** Chronological age alone fails to distinguish fit older adults from vulnerable patients. Physiological reserve, comorbidities, and functional status determine chemotherapy tolerance better than age."
+          "body": ". Chronological age.** Age alone does not capture his functional status."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Older adults with vulnerability signs require a comprehensive geriatric assessment before starting chemotherapy.** This evaluation quantifies functional dependence, falls, cognition, nutrition, polypharmacy, comorbidities, and social support. Identifying modifiable risks like sedating medications guides docetaxel dosing and reduces severe toxicity.\n"
+        "text": "**His falls, financial difficulty, low weight, polypharmacy and living alone call for a CGA before treatment is planned.** The CGA covers functional status, comorbidity, nutrition, polypharmacy, cognition, socioeconomic issues and geriatric syndromes, and it identifies older patients at increased risk of chemotherapy toxicity.\n"
       },
       {
         "options": [
@@ -162107,7 +162113,7 @@
         ]
       },
       {
-        "text": "\nTrap: Routine oncologic performance status and chronological age overlook falls, polypharmacy, and home support."
+        "text": "\nReference · Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 88, pp. 1386–1388"
       }
     ]
   },
@@ -162115,7 +162121,7 @@
     "id": "mcq-b1ab2313e3e2afe1687ea87c",
     "sourceIndex": 1909,
     "kind": "practice",
-    "q": "An 81-year-old woman with breast cancer is hospitalized with delirium, hyponatremia, and worsening renal function after her first chemotherapy cycle. Once her acute delirium resolves, how should geriatric assessment be applied to reduce future chemotherapy toxicity based on the randomized trials in Hazzard?",
+    "q": "An 81-year-old woman with breast cancer was hospitalized with delirium, hyponatremia and worsening renal function after her first chemotherapy cycle. Once the delirium resolves, how should geriatric assessment be used to reduce toxicity from further cycles?",
     "o": [
       "Deliver the completed geriatric assessment scores to the oncologist for routine care",
       "Repeat the brief G8 screening questionnaire before each subsequent chemotherapy cycle",
@@ -162127,7 +162133,7 @@
       2
     ],
     "t": "Hazzard",
-    "explanation": "**Multidisciplinary team review with tailored care plans reduces future chemotherapy toxicity in older adults.** Randomized trials showed toxicity fell only when geriatric assessment findings triggered concrete management changes. Adjusting medications, hydration, renal dosing, cognition, nutrition, and support directly addresses toxicity drivers.\n\n**A. Deliver scores for routine care.** Forwarding raw geriatric scores without structured interventions represents usual care. In the randomized solid-tumor trial, usual care produced higher grade 3 or greater toxicity.\n**B. Repeat brief G8 screening.** The G8 questionnaire is a brief screening tool to trigger full assessment. Repeating a screen neither treats existing deficits nor prevents recurrent chemotherapy toxicity.\n**C. Multidisciplinary review and tailored plans.** Multidisciplinary review translates geriatric deficits into actionable care plans that lower toxicity (pp. 1388–1389). Tailored changes to medications, hydration, nutrition, and support cut severe toxicity in trials.\n**D. Document baseline CARG score.** Calculating a CARG score estimates chemotherapy toxicity risk rather than lowering risk. Recording a risk number without tailored interventions fails to address modifiable vulnerabilities.\n\nTrap: Recording assessment scores or repeating brief screens cannot lower toxicity without tailored interventions.",
+    "explanation": "**Toxicity falls when the assessment leads to action.** In randomized trials, CGA-guided recommendations to oncologists and multidisciplinary team review with tailored interventions reduced treatment toxicity, whereas sending the results without interventions did not.\n\n**A. Scores to the oncologist.** Results sent without interventions were the usual-care arm.\n**B. Repeat G8.** G8 is a 2- to 3-minute screen for who needs a full assessment.\n**C. Team review, tailored plans.** This reduced toxicity in the trials.\n**D. Record a CARG score.** CARG predicts toxicity; recording it does not lower it.\n\nReference · Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 88, pp. 1388–1389, Table 88-2",
     "ref": "Hazzard Ch 88 — CANCER AND AGING: GENERAL PRINCIPLES",
     "images": [],
     "topic": 26,
@@ -162136,46 +162142,46 @@
     "chapterTitle": "Cancer and Aging: General Principles",
     "sourceType": "Hazzard practice",
     "sourceChecked": {
-      "release": "v393",
-      "route": "g6-audit",
+      "release": "v669",
+      "route": "fix70c-source-review",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed.",
-      "locator": "pp. 1388–1389",
+      "locator": "pp. 1388–1389, Table 88-2",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-02"
+      "changedAt": "2026-12-12T23:07:28+02:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Deliver scores for routine care.** Forwarding raw geriatric scores without structured interventions represents usual care. In the randomized solid-tumor trial, usual care produced higher grade 3 or greater toxicity."
+          "body": ". Scores to the oncologist.** Results sent without interventions were the usual-care arm."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Repeat brief G8 screening.** The G8 questionnaire is a brief screening tool to trigger full assessment. Repeating a screen neither treats existing deficits nor prevents recurrent chemotherapy toxicity."
+          "body": ". Repeat G8.** G8 is a 2- to 3-minute screen for who needs a full assessment."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Multidisciplinary review and tailored plans.** Multidisciplinary review translates geriatric deficits into actionable care plans that lower toxicity (pp. 1388–1389). Tailored changes to medications, hydration, nutrition, and support cut severe toxicity in trials."
+          "body": ". Team review, tailored plans.** This reduced toxicity in the trials."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Document baseline CARG score.** Calculating a CARG score estimates chemotherapy toxicity risk rather than lowering risk. Recording a risk number without tailored interventions fails to address modifiable vulnerabilities."
+          "body": ". Record a CARG score.** CARG predicts toxicity; recording it does not lower it."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Multidisciplinary team review with tailored care plans reduces future chemotherapy toxicity in older adults.** Randomized trials showed toxicity fell only when geriatric assessment findings triggered concrete management changes. Adjusting medications, hydration, renal dosing, cognition, nutrition, and support directly addresses toxicity drivers.\n"
+        "text": "**Toxicity falls when the assessment leads to action.** In randomized trials, CGA-guided recommendations to oncologists and multidisciplinary team review with tailored interventions reduced treatment toxicity, whereas sending the results without interventions did not.\n"
       },
       {
         "options": [
@@ -162198,7 +162204,7 @@
         ]
       },
       {
-        "text": "\nTrap: Recording assessment scores or repeating brief screens cannot lower toxicity without tailored interventions."
+        "text": "\nReference · Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 88, pp. 1388–1389, Table 88-2"
       }
     ],
     "content_changed": true
@@ -165517,7 +165523,7 @@
     "id": "mcq-c8c88cc2225f0a98231bf72c",
     "sourceIndex": 1946,
     "kind": "practice",
-    "q": "A 79-year-old man with locally advanced prostate cancer has received leuprolide for 18 months. He reports progressive fatigue, poor appetite, and loss of interest in woodworking. His PHQ-9 score is 14; his wife died 8 months ago. Testosterone is below 20 ng/dL and creatinine clearance is 44 mL/min. If depression is confirmed after excluding other causes, which drug belongs to the first-line group described in Hazzard's cancer chapter?",
+    "q": "A 79-year-old man with locally advanced prostate cancer has received leuprolide for 18 months. He reports fatigue, poor appetite and loss of interest in woodworking; his PHQ-9 is 14, and his wife died 8 months ago. If depression is confirmed after other causes are excluded, which drug is a first-line choice?",
     "o": [
       "Sertraline as initial antidepressant treatment",
       "Nortriptyline as initial antidepressant treatment",
@@ -165529,7 +165535,7 @@
       0
     ],
     "t": "Hazzard",
-    "explanation": "**Selective serotonin reuptake inhibitors such as sertraline are first-line antidepressants in older cancer patients.** Clinicians must first exclude medical mimics using TSH, vitamin B12, calcium, and liver tests. Paroxetine is avoided among SSRIs in older adults because of strong anticholinergic effects.\n\n**A. Sertraline first-line treatment.** Sertraline is a first-line SSRI offering strong tolerability in older cancer patients (p. 1392). Unlike paroxetine, sertraline avoids strong anticholinergic toxicity and fits reduced renal clearance.\n**B. Nortriptyline initial treatment.** Nortriptyline is a third-line tricyclic antidepressant reserved for severe melancholic depression. Anticholinergic, orthostatic, and cardiac conduction risks make tricyclics poorly tolerated in older adults.\n**C. Bupropion initial treatment.** Bupropion is classified as a second-line antidepressant rather than first-line initial therapy. Clinicians reserve bupropion for SSRI failure or intolerance while avoiding seizure risk.\n**D. Venlafaxine initial treatment.** Venlafaxine is a second-line antidepressant rather than initial therapy for older patients. Second-line agents such as venlafaxine or mirtazapine follow an inadequate SSRI trial.\n\nTrap: Venlafaxine and bupropion are second-line agents, while tricyclic nortriptyline is third-line.",
+    "explanation": "**SSRIs are the first-line antidepressants in older adults with cancer.** Other causes are excluded first with TSH, B12, calcium and liver tests; citalopram, fluoxetine, paroxetine and sertraline are first-line, venlafaxine, mirtazapine and bupropion second-line, and nortriptyline or desipramine third-line.\n\n**A. Sertraline.** An SSRI is the first-line choice.\n**B. Nortriptyline.** Tricyclics are third-line and can be hard to tolerate.\n**C. Bupropion.** Bupropion is second-line.\n**D. Venlafaxine.** Venlafaxine is second-line.\n\nReference · Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 88, p. 1392",
     "ref": "Hazzard 8e (marked) · p. 1392, Anxiety and depression",
     "images": [],
     "topic": 7,
@@ -165540,46 +165546,46 @@
     "topics": [],
     "label": "Source: Hazzard 8e (marked) · p. 1392, Anxiety and depression",
     "sourceChecked": {
-      "release": "v369",
-      "route": "round5-audit",
+      "release": "v669",
+      "route": "fix70c-source-review",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed.",
-      "locator": "p. 1392, Anxiety and depression",
+      "locator": "p. 1392",
       "outcome": "VERIFIED",
-      "changedAt": "2026-11-30T07:00:00+00:00"
+      "changedAt": "2026-12-12T23:07:28+02:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Sertraline first-line treatment.** Sertraline is a first-line SSRI offering strong tolerability in older cancer patients (p. 1392). Unlike paroxetine, sertraline avoids strong anticholinergic toxicity and fits reduced renal clearance."
+          "body": ". Sertraline.** An SSRI is the first-line choice."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Nortriptyline initial treatment.** Nortriptyline is a third-line tricyclic antidepressant reserved for severe melancholic depression. Anticholinergic, orthostatic, and cardiac conduction risks make tricyclics poorly tolerated in older adults."
+          "body": ". Nortriptyline.** Tricyclics are third-line and can be hard to tolerate."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Bupropion initial treatment.** Bupropion is classified as a second-line antidepressant rather than first-line initial therapy. Clinicians reserve bupropion for SSRI failure or intolerance while avoiding seizure risk."
+          "body": ". Bupropion.** Bupropion is second-line."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Venlafaxine initial treatment.** Venlafaxine is a second-line antidepressant rather than initial therapy for older patients. Second-line agents such as venlafaxine or mirtazapine follow an inadequate SSRI trial."
+          "body": ". Venlafaxine.** Venlafaxine is second-line."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Selective serotonin reuptake inhibitors such as sertraline are first-line antidepressants in older cancer patients.** Clinicians must first exclude medical mimics using TSH, vitamin B12, calcium, and liver tests. Paroxetine is avoided among SSRIs in older adults because of strong anticholinergic effects.\n"
+        "text": "**SSRIs are the first-line antidepressants in older adults with cancer.** Other causes are excluded first with TSH, B12, calcium and liver tests; citalopram, fluoxetine, paroxetine and sertraline are first-line, venlafaxine, mirtazapine and bupropion second-line, and nortriptyline or desipramine third-line.\n"
       },
       {
         "options": [
@@ -165602,9 +165608,10 @@
         ]
       },
       {
-        "text": "\nTrap: Venlafaxine and bupropion are second-line agents, while tricyclic nortriptyline is third-line."
+        "text": "\nReference · Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 88, p. 1392"
       }
-    ]
+    ],
+    "content_changed": true
   },
   {
     "id": "mcq-439d51efbe2a3e1bc488ba94",
@@ -166892,7 +166899,7 @@
     "id": "mcq-f3b482fd71e3f06a9c3e7b2c",
     "sourceIndex": 1961,
     "kind": "practice",
-    "q": "An 80-year-old man receiving pembrolizumab develops severe diarrhea and immune-mediated colitis. Which initial management is most consistent with Hazzard's discussion of severe immune-related adverse events?",
+    "q": "An 80-year-old man receiving pembrolizumab develops severe diarrhea from immune-mediated colitis. Which initial management is appropriate?",
     "o": [
       "Continue pembrolizumab with oral antimotility therapy and outpatient review",
       "Initiate high-dose systemic corticosteroids and evaluate for hospitalization",
@@ -166904,7 +166911,7 @@
       1
     ],
     "t": "Hazzard",
-    "explanation": "**Severe checkpoint-inhibitor colitis requires high-dose systemic corticosteroids, stopping immunotherapy, and hospitalization evaluation.** Immune checkpoint inhibitors reactivate T-cell immunity and can trigger severe autoimmune organ inflammation. Close inpatient monitoring is especially vital in older adults given steroid and dehydration risks.\n\n**A. Continue pembrolizumab with antimotility.** Continuing PD-1 blockade fuels ongoing T-cell mucosal injury in severe colitis. Oral antimotility drugs fail to suppress immune inflammation and risk toxic colonic complications.\n**B. High-dose corticosteroids and hospitalization.** Systemic glucocorticoids are the emergency mainstay to suppress severe checkpoint-inhibitor colitis (p. 1391). Hospital evaluation supports intravenous hydration, close monitoring, and biologic rescue if steroid-refractory.\n**C. Switch to another checkpoint inhibitor.** Switching immediately to another checkpoint inhibitor sustains immune activation and worsens colitis.\n**D. Broad-spectrum antibiotics as definitive care.** Empiric antibiotics cannot resolve autoimmune T-cell colitis as definitive anti-inflammatory therapy. Infection may be excluded, but immunosuppression with high-dose corticosteroids treats severe colitis.\n\nTrap: Continuing immunotherapy or giving antimotility agents worsens severe immune-mediated colitis and risks complications.",
+    "explanation": "**Severe immune-related adverse events need high-dose steroids and often hospitalization.** Checkpoint inhibitors upregulate T-cell activity, and the resulting dysregulation can inflame almost any organ, including the colon; older adults tolerate the steroids and hospitalization less well.\n\n**A. Continue with antimotility drugs.** Severe immune colitis needs immunosuppression, not symptomatic care while the drug continues.\n**B. High-dose steroids, consider admission.** Severe irAEs require high-dose steroids and hospitalization.\n**C. Switch checkpoint inhibitor.** Another checkpoint inhibitor keeps the same immune activation.\n**D. Antibiotics as treatment.** This is immune-mediated inflammation, treated with steroids.\n\nReference · Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 88, p. 1391",
     "ref": "Hazzard 8e Ch 88 — p. 1391",
     "images": [],
     "topic": 26,
@@ -166913,12 +166920,12 @@
     "chapterTitle": "Cancer and Aging: General Principles",
     "sourceType": "Hazzard practice",
     "sourceChecked": {
-      "release": "v393",
-      "route": "g6-audit",
+      "release": "v669",
+      "route": "fix70c-source-review",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed.",
-      "locator": "p. 1391, Immunotherapy",
+      "locator": "p. 1391",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-02"
+      "changedAt": "2026-12-12T23:07:28+02:00"
     },
     "content_changed": true,
     "optionRationales": [
@@ -166926,34 +166933,34 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Continue pembrolizumab with antimotility.** Continuing PD-1 blockade fuels ongoing T-cell mucosal injury in severe colitis. Oral antimotility drugs fail to suppress immune inflammation and risk toxic colonic complications."
+          "body": ". Continue with antimotility drugs.** Severe immune colitis needs immunosuppression, not symptomatic care while the drug continues."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". High-dose corticosteroids and hospitalization.** Systemic glucocorticoids are the emergency mainstay to suppress severe checkpoint-inhibitor colitis (p. 1391). Hospital evaluation supports intravenous hydration, close monitoring, and biologic rescue if steroid-refractory."
+          "body": ". High-dose steroids, consider admission.** Severe irAEs require high-dose steroids and hospitalization."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Switch to another checkpoint inhibitor.** Switching immediately to another checkpoint inhibitor sustains immune activation and worsens colitis."
+          "body": ". Switch checkpoint inhibitor.** Another checkpoint inhibitor keeps the same immune activation."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Broad-spectrum antibiotics as definitive care.** Empiric antibiotics cannot resolve autoimmune T-cell colitis as definitive anti-inflammatory therapy. Infection may be excluded, but immunosuppression with high-dose corticosteroids treats severe colitis."
+          "body": ". Antibiotics as treatment.** This is immune-mediated inflammation, treated with steroids."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Severe checkpoint-inhibitor colitis requires high-dose systemic corticosteroids, stopping immunotherapy, and hospitalization evaluation.** Immune checkpoint inhibitors reactivate T-cell immunity and can trigger severe autoimmune organ inflammation. Close inpatient monitoring is especially vital in older adults given steroid and dehydration risks.\n"
+        "text": "**Severe immune-related adverse events need high-dose steroids and often hospitalization.** Checkpoint inhibitors upregulate T-cell activity, and the resulting dysregulation can inflame almost any organ, including the colon; older adults tolerate the steroids and hospitalization less well.\n"
       },
       {
         "options": [
@@ -166976,7 +166983,7 @@
         ]
       },
       {
-        "text": "\nTrap: Continuing immunotherapy or giving antimotility agents worsens severe immune-mediated colitis and risks complications."
+        "text": "\nReference · Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 88, p. 1391"
       }
     ]
   },
@@ -172063,7 +172070,7 @@
       1
     ],
     "t": "Hazzard",
-    "explanation": "**Comprehensive geriatric assessment evaluates function, cognition, and support to determine AML treatment readiness.** Older adults face worse leukemia outcomes from both resistant biology and induction toxicity. Integrating geriatric domains with cytogenetic and molecular profiling guides intensive versus lower-intensity therapy.\n\n**A. Resting transthoracic echocardiography.** Echocardiography assesses cardiac valves and systolic function prior to anthracycline chemotherapy. Cardiac imaging misses this patient's falls, slow gait, weak grip, and unpaid bills.\n**B. Comprehensive geriatric assessment.** Comprehensive geriatric assessment captures mobility impairment, cognitive clues, comorbidities, and caregiver support (pp. 1385–1388). Combining host fitness with leukemia biology determines tolerance for intensive induction therapy.\n**C. Contrast cranial MRI.** Brain MRI evaluates focal central nervous system leukemia or stroke rather than overall fitness.\n**D. Glycated hemoglobin testing.** Glycated hemoglobin testing measures chronic glycemic control rather than overall physiologic readiness. Metabolic lab testing reveals nothing about physical frailty, cognition, or fall risk.\n\nReference · Hazzard Ch 88 — CANCER AND AGING: GENERAL PRINCIPLES.",
+    "explanation": "**Treatment readiness depends on the host as well as the disease.** Older patients with AML do worse than younger ones partly because of disease biology; the CGA adds the functional, cognitive, nutritional and social picture that performance status and routine tests miss.\n\n**A. Echocardiography.** Cardiac imaging does not assess his falls, gait or cognition.\n**B. Comprehensive geriatric assessment.** This captures his mobility, cognition and support.\n**C. Brain MRI.** Imaging the brain does not measure overall readiness for treatment.\n**D. Glycated hemoglobin.** Glycemic control is one comorbidity, not overall readiness.\n\nReference · Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 88, pp. 1386–1388",
     "ref": "Hazzard Ch 88 — CANCER AND AGING: GENERAL PRINCIPLES",
     "images": [],
     "topic": 2,
@@ -172072,46 +172079,46 @@
     "chapterTitle": "Cancer and Aging: General Principles",
     "sourceType": "Hazzard practice",
     "sourceChecked": {
-      "release": "v558",
-      "route": "v556-h8-option-balance",
+      "release": "v669",
+      "route": "fix70c-source-review",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed.",
-      "locator": "pp. 1385–1388",
+      "locator": "pp. 1386–1388",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-09T01:00:00+02:00"
+      "changedAt": "2026-12-12T23:07:28+02:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Resting transthoracic echocardiography.** Echocardiography assesses cardiac valves and systolic function prior to anthracycline chemotherapy. Cardiac imaging misses this patient's falls, slow gait, weak grip, and unpaid bills."
+          "body": ". Echocardiography.** Cardiac imaging does not assess his falls, gait or cognition."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Comprehensive geriatric assessment.** Comprehensive geriatric assessment captures mobility impairment, cognitive clues, comorbidities, and caregiver support (pp. 1385–1388). Combining host fitness with leukemia biology determines tolerance for intensive induction therapy."
+          "body": ". Comprehensive geriatric assessment.** This captures his mobility, cognition and support."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Contrast cranial MRI.** Brain MRI evaluates focal central nervous system leukemia or stroke rather than overall fitness."
+          "body": ". Brain MRI.** Imaging the brain does not measure overall readiness for treatment."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Glycated hemoglobin testing.** Glycated hemoglobin testing measures chronic glycemic control rather than overall physiologic readiness. Metabolic lab testing reveals nothing about physical frailty, cognition, or fall risk."
+          "body": ". Glycated hemoglobin.** Glycemic control is one comorbidity, not overall readiness."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Comprehensive geriatric assessment evaluates function, cognition, and support to determine AML treatment readiness.** Older adults face worse leukemia outcomes from both resistant biology and induction toxicity. Integrating geriatric domains with cytogenetic and molecular profiling guides intensive versus lower-intensity therapy.\n"
+        "text": "**Treatment readiness depends on the host as well as the disease.** Older patients with AML do worse than younger ones partly because of disease biology; the CGA adds the functional, cognitive, nutritional and social picture that performance status and routine tests miss.\n"
       },
       {
         "options": [
@@ -172134,7 +172141,7 @@
         ]
       },
       {
-        "text": "\nReference · Hazzard Ch 88 — CANCER AND AGING: GENERAL PRINCIPLES."
+        "text": "\nReference · Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 88, pp. 1386–1388"
       }
     ],
     "content_changed": true
@@ -261827,7 +261834,7 @@
     "id": "mcq-396bf7d502bb917e6cdd6cc8",
     "sourceIndex": 4833,
     "kind": "practice",
-    "q": "According to Hazzard, how does the latency period from a mutated cell to a detectable tumor relate to the rising cancer incidence with age?",
+    "q": "One theory of why cancer incidence rises with age concerns the latency from a mutated cell to a detectable tumor. Which statement describes it?",
     "o": [
       "Latency spans a fixed 10 to 30 years across species regardless of maximum lifespan.",
       "Longer life provides time for multistep cellular events to form a clinical neoplasm.",
@@ -261839,7 +261846,7 @@
       1
     ],
     "t": "Hazzard",
-    "explanation": "**Longer life allows sequential multistep carcinogenic events to accumulate into a clinically detectable tumor.** Latency from an initial mutated cell to a detectable neoplasm spans roughly 10% to 30% of a species' maximum lifespan. Impaired DNA repair, telomere attrition, senescence-associated inflammation, and declining immune surveillance further accelerate age-related cancer risk.\n\n**A. Fixed 10 to 30 year latency.** Tumor latency spans 10% to 30% of maximum lifespan, not fixed calendar years.\n**B. Longer life enables multistep accumulation.** Surviving longer provides the extended duration needed for initiation, promotion, and progression events (pp. 1383–1384).\n**C. Latency decreases in longer-lived species.** Longer-lived species experience longer absolute tumor latency periods because latency scales with lifespan.\n**D. Elapsed time substitutes for biologic decline.** Elapsed time acts alongside impaired DNA repair, telomere instability, and immunosenescence during carcinogenesis.\n\nTrap: Tumor latency spans 10% to 30% of maximum lifespan rather than fixed years.",
+    "explanation": "**Aging may simply allow the time needed for the multistep process of carcinogenesis.** The time from a mutated cell to a detectable tumor is estimated at about 10% to 30% of a species' maximum lifespan, but time alone is not likely to explain the whole phenomenon.\n\n**A. Fixed 10 to 30 years.** Latency is 10% to 30% of the maximum lifespan, not a fixed number of years.\n**B. Time for multistep events.** A longer life allows the accumulation of cellular events into a clinical tumor.\n**C. Shorter in long-lived species.** Latency scales with lifespan, from a few years to more than 100.\n**D. Time replaces other mechanisms.** Time alone is not likely to explain the whole phenomenon; DNA repair and other changes also contribute.\n\nReference · Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 88, p. 1383",
     "ref": "Hazzard 8e Ch 88 - p1383",
     "images": [],
     "topic": 26,
@@ -261850,46 +261857,46 @@
     "source": "drill",
     "drillNumber": 3,
     "sourceChecked": {
-      "release": "v393",
-      "route": "g6-audit",
+      "release": "v669",
+      "route": "fix70c-source-review",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed.",
-      "locator": "pp. 1383–1384, Relationship Between Aging and Neoplasia",
+      "locator": "p. 1383",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-02"
+      "changedAt": "2026-12-12T23:07:28+02:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Fixed 10 to 30 year latency.** Tumor latency spans 10% to 30% of maximum lifespan, not fixed calendar years."
+          "body": ". Fixed 10 to 30 years.** Latency is 10% to 30% of the maximum lifespan, not a fixed number of years."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Longer life enables multistep accumulation.** Surviving longer provides the extended duration needed for initiation, promotion, and progression events (pp. 1383–1384)."
+          "body": ". Time for multistep events.** A longer life allows the accumulation of cellular events into a clinical tumor."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Latency decreases in longer-lived species.** Longer-lived species experience longer absolute tumor latency periods because latency scales with lifespan."
+          "body": ". Shorter in long-lived species.** Latency scales with lifespan, from a few years to more than 100."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Elapsed time substitutes for biologic decline.** Elapsed time acts alongside impaired DNA repair, telomere instability, and immunosenescence during carcinogenesis."
+          "body": ". Time replaces other mechanisms.** Time alone is not likely to explain the whole phenomenon; DNA repair and other changes also contribute."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Longer life allows sequential multistep carcinogenic events to accumulate into a clinically detectable tumor.** Latency from an initial mutated cell to a detectable neoplasm spans roughly 10% to 30% of a species' maximum lifespan. Impaired DNA repair, telomere attrition, senescence-associated inflammation, and declining immune surveillance further accelerate age-related cancer risk.\n"
+        "text": "**Aging may simply allow the time needed for the multistep process of carcinogenesis.** The time from a mutated cell to a detectable tumor is estimated at about 10% to 30% of a species' maximum lifespan, but time alone is not likely to explain the whole phenomenon.\n"
       },
       {
         "options": [
@@ -261912,7 +261919,7 @@
         ]
       },
       {
-        "text": "\nTrap: Tumor latency spans 10% to 30% of maximum lifespan rather than fixed years."
+        "text": "\nReference · Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 88, p. 1383"
       }
     ],
     "content_changed": true
@@ -261921,7 +261928,7 @@
     "id": "mcq-716c7aca0db89794cd4c4322",
     "sourceIndex": 4834,
     "kind": "practice",
-    "q": "Why is ECOG performance status alone considered insufficient for evaluating older adults with cancer?",
+    "q": "An 80-year-old woman with cancer has an ECOG performance status of 1. Why is ECOG alone not enough to plan her chemotherapy?",
     "o": [
       "ECOG uses a patient self-report questionnaire rather than clinician assessment.",
       "ECOG excludes patients older than 70 because it lacks validation above age 65.",
@@ -261933,7 +261940,7 @@
       3
     ],
     "t": "Hazzard",
-    "explanation": "**ECOG performance status alone misses major geriatric deficits even in patients with favorable scores.** Major guidelines therefore recommend multidomain geriatric assessment for older adults receiving systemic cancer therapy. Clinician-assigned ECOG ratings evaluate general daily activity in seconds rather than covering cognition, nutrition, or polypharmacy.\n\n**A. Patient self-report rather than clinician rating.** Clinicians assign ECOG scores globally rather than administering a patient self-report questionnaire.\n**B. Excludes patients older than 70.** Oncologists routinely score ECOG in adults older than 70 without age exclusions. The limitation of ECOG is insensitivity to geriatric syndromes across older populations.\n**C. Takes over 20 minutes.** ECOG takes only seconds during a visit rather than over 20 minutes. A 22-minute median completion time describes the full cooperative-group geriatric assessment tool.\n**D. Misses deficits despite favorable score.** Older adults with favorable ECOG scores often harbor falls, malnutrition, or cognitive deficits (pp. 1387–1388).\n\nTrap: Patient self-report and 22-minute timing describe the cooperative-group CGA tool, not ECOG.",
+    "explanation": "**ECOG scores general well-being from 0 to 5 but misses geriatric problems.** In older patients with cancer it has been shown to be insufficient; the CGA adds substantial information even with a good ECOG score.\n\n**A. Self-report questionnaire.** ECOG is a clinician rating; the mostly self-reported tool is the cooperative-group CGA.\n**B. Excludes people over 70.** ECOG is used in older patients; the problem is what it misses.\n**C. Takes over 20 minutes.** The 22-minute median applies to the CGA tool, not ECOG.\n**D. Misses geriatric deficits.** The CGA uncovers problems even when ECOG is good.\n\nReference · Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 88, pp. 1387–1388",
     "ref": "Hazzard 8e Ch 88 - p1388",
     "images": [],
     "topic": 26,
@@ -261948,34 +261955,34 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Patient self-report rather than clinician rating.** Clinicians assign ECOG scores globally rather than administering a patient self-report questionnaire."
+          "body": ". Self-report questionnaire.** ECOG is a clinician rating; the mostly self-reported tool is the cooperative-group CGA."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Excludes patients older than 70.** Oncologists routinely score ECOG in adults older than 70 without age exclusions. The limitation of ECOG is insensitivity to geriatric syndromes across older populations."
+          "body": ". Excludes people over 70.** ECOG is used in older patients; the problem is what it misses."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Takes over 20 minutes.** ECOG takes only seconds during a visit rather than over 20 minutes. A 22-minute median completion time describes the full cooperative-group geriatric assessment tool."
+          "body": ". Takes over 20 minutes.** The 22-minute median applies to the CGA tool, not ECOG."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Misses deficits despite favorable score.** Older adults with favorable ECOG scores often harbor falls, malnutrition, or cognitive deficits (pp. 1387–1388)."
+          "body": ". Misses geriatric deficits.** The CGA uncovers problems even when ECOG is good."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**ECOG performance status alone misses major geriatric deficits even in patients with favorable scores.** Major guidelines therefore recommend multidomain geriatric assessment for older adults receiving systemic cancer therapy. Clinician-assigned ECOG ratings evaluate general daily activity in seconds rather than covering cognition, nutrition, or polypharmacy.\n"
+        "text": "**ECOG scores general well-being from 0 to 5 but misses geriatric problems.** In older patients with cancer it has been shown to be insufficient; the CGA adds substantial information even with a good ECOG score.\n"
       },
       {
         "options": [
@@ -261998,24 +262005,24 @@
         ]
       },
       {
-        "text": "\nTrap: Patient self-report and 22-minute timing describe the cooperative-group CGA tool, not ECOG."
+        "text": "\nReference · Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 88, pp. 1387–1388"
       }
     ],
     "content_changed": true,
     "sourceChecked": {
-      "release": "v393",
-      "route": "g6-audit",
+      "release": "v669",
+      "route": "fix70c-source-review",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed.",
-      "locator": "pp. 1387–1388, Clinical Markers of Aging",
+      "locator": "pp. 1387–1388",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-02"
+      "changedAt": "2026-12-12T23:07:28+02:00"
     }
   },
   {
     "id": "mcq-5e33c7b5c13de2899a3e7d37",
     "sourceIndex": 4835,
     "kind": "practice",
-    "q": "Two randomized clinical trials summarized in Hazzard showed reduced serious toxicity when geriatric assessment was integrated into oncology care. What clinical practice distinguishes the effective intervention model?",
+    "q": "Two randomized trials found less serious toxicity when geriatric assessment was built into oncology care. Which practice distinguished the effective interventions?",
     "o": [
       "Delivering baseline geriatric assessment scores to the oncologist for usual management",
       "Using CARG or CRASH scoring to document toxicity risk tiers in the pretreatment note",
@@ -262027,7 +262034,7 @@
       3
     ],
     "t": "Hazzard",
-    "explanation": "Comprehensive geriatric assessment (CGA) evaluates functional status, comorbidities, nutrition, polypharmacy, cognition, mood, social support, and geriatric syndromes to uncover vulnerabilities missed by routine oncology performance scales. **What reduces serious chemotherapy toxicity in randomized oncology trials is translating CGA-identified deficits into tailored clinical recommendations or multidisciplinary team interventions, not merely generating or forwarding baseline assessment scores.** In a cluster randomized trial of 718 patients aged 70 years or older with advanced cancer, providing oncologists with CGA-guided recommendations reduced treatment-related toxicity by an absolute 20%; in a single-center trial of 620 patients aged 65 years or older, multidisciplinary team implementation of tailored interventions reduced chemotherapy toxicity by 10% compared with usual care in which oncologists still received the baseline CGA results without structured actions.\n\n**A. Delivering baseline scores alone.** Simply giving the treating oncologist baseline geriatric assessment results without structured follow-up actions was the usual-care control arm and did not achieve the toxicity reduction.\n**B. Documenting CARG or CRASH tiers.** CARG (low 0–5, intermediate 6–9, high 10–19 points) and CRASH scores predict severe chemotherapy toxicity risk, but risk documentation alone does not modify underlying geriatric vulnerabilities.\n**C. Replacing CGA with brief screens.** Brief screening tools such as G8 (score 0–14 of 17 indicates risk) and VES-13 (score 3–10 of 10 indicates vulnerability) triage who should undergo a full CGA rather than replacing comprehensive assessment.\n**D. Tailored recommendations or team actions.** Converting identified geriatric deficits into concrete management recommendations or multidisciplinary team interventions directly drove the 10% to 20% absolute reductions in serious treatment toxicity.\n\nTrap: Screening or scoring toxicity risk (G8, VES-13, CARG, CRASH) does not lower chemotherapy toxicity unless deficits trigger concrete clinical interventions.\n\nCurrent practice (not the book): Geriatric assessment plus geriatric assessment–guided management (GAM), including via the Practical Geriatric Assessment, is recommended for all adults aged ≥65 years receiving systemic cancer therapy (ASCO Geriatric Assessment Guideline Update, 2023).\n\nReference · Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 88, pp. 1388–1389, Table 88-2",
+    "explanation": "**What lowered toxicity was acting on the assessment.** In one trial, CGA-guided recommendations to oncologists reduced toxicity by an absolute 20%; in the other, multidisciplinary review with tailored interventions reduced it by 10% compared with usual care, in which the oncologist received the results without interventions.\n\n**A. Scores sent for usual care.** This was the usual-care arm.\n**B. CARG or CRASH documented.** These scores predict toxicity; documenting them does not lower it.\n**C. Brief screen instead of CGA.** Screens such as G8 or VES-13 select who should have a full assessment.\n**D. Deficits turned into actions.** Recommendations or team interventions made the difference.\n\nCurrent practice (not the book): Geriatric assessment with assessment-guided management is recommended for all adults aged 65 or older receiving systemic cancer therapy (ASCO Geriatric Assessment Guideline Update, 2023).\n\nReference · Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 88, pp. 1388–1389, Table 88-2",
     "ref": "Hazzard 8e Ch 88 - p1388",
     "images": [],
     "topic": 26,
@@ -262038,46 +262045,46 @@
     "source": "drill",
     "drillNumber": 10,
     "sourceChecked": {
-      "release": "v393",
-      "route": "g6-audit",
+      "release": "v669",
+      "route": "fix70c-source-review",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed.",
-      "locator": "pp. 1388–1389",
+      "locator": "pp. 1388–1389, Table 88-2",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-02"
+      "changedAt": "2026-12-12T23:07:28+02:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Delivering baseline scores alone.** Simply giving the treating oncologist baseline geriatric assessment results without structured follow-up actions was the usual-care control arm and did not achieve the toxicity reduction."
+          "body": ". Scores sent for usual care.** This was the usual-care arm."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Documenting CARG or CRASH tiers.** CARG (low 0–5, intermediate 6–9, high 10–19 points) and CRASH scores predict severe chemotherapy toxicity risk, but risk documentation alone does not modify underlying geriatric vulnerabilities."
+          "body": ". CARG or CRASH documented.** These scores predict toxicity; documenting them does not lower it."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Replacing CGA with brief screens.** Brief screening tools such as G8 (score 0–14 of 17 indicates risk) and VES-13 (score 3–10 of 10 indicates vulnerability) triage who should undergo a full CGA rather than replacing comprehensive assessment."
+          "body": ". Brief screen instead of CGA.** Screens such as G8 or VES-13 select who should have a full assessment."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Tailored recommendations or team actions.** Converting identified geriatric deficits into concrete management recommendations or multidisciplinary team interventions directly drove the 10% to 20% absolute reductions in serious treatment toxicity."
+          "body": ". Deficits turned into actions.** Recommendations or team interventions made the difference."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "Comprehensive geriatric assessment (CGA) evaluates functional status, comorbidities, nutrition, polypharmacy, cognition, mood, social support, and geriatric syndromes to uncover vulnerabilities missed by routine oncology performance scales. **What reduces serious chemotherapy toxicity in randomized oncology trials is translating CGA-identified deficits into tailored clinical recommendations or multidisciplinary team interventions, not merely generating or forwarding baseline assessment scores.** In a cluster randomized trial of 718 patients aged 70 years or older with advanced cancer, providing oncologists with CGA-guided recommendations reduced treatment-related toxicity by an absolute 20%; in a single-center trial of 620 patients aged 65 years or older, multidisciplinary team implementation of tailored interventions reduced chemotherapy toxicity by 10% compared with usual care in which oncologists still received the baseline CGA results without structured actions.\n"
+        "text": "**What lowered toxicity was acting on the assessment.** In one trial, CGA-guided recommendations to oncologists reduced toxicity by an absolute 20%; in the other, multidisciplinary review with tailored interventions reduced it by 10% compared with usual care, in which the oncologist received the results without interventions.\n"
       },
       {
         "options": [
@@ -262100,7 +262107,7 @@
         ]
       },
       {
-        "text": "\nTrap: Screening or scoring toxicity risk (G8, VES-13, CARG, CRASH) does not lower chemotherapy toxicity unless deficits trigger concrete clinical interventions.\n\nCurrent practice (not the book): Geriatric assessment plus geriatric assessment–guided management (GAM), including via the Practical Geriatric Assessment, is recommended for all adults aged ≥65 years receiving systemic cancer therapy (ASCO Geriatric Assessment Guideline Update, 2023).\n\nReference · Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 88, pp. 1388–1389, Table 88-2"
+        "text": "\nCurrent practice (not the book): Geriatric assessment with assessment-guided management is recommended for all adults aged 65 or older receiving systemic cancer therapy (ASCO Geriatric Assessment Guideline Update, 2023).\n\nReference · Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 88, pp. 1388–1389, Table 88-2"
       }
     ],
     "content_changed": true
@@ -262109,7 +262116,7 @@
     "id": "mcq-3ce0907aae9ca1d614528b1c",
     "sourceIndex": 4836,
     "kind": "practice",
-    "q": "Why does Hazzard emphasize adjusting chemotherapy doses in older adults by creatinine clearance rather than serum creatinine alone?",
+    "q": "Why should chemotherapy doses in an older adult be based on creatinine clearance rather than serum creatinine alone?",
     "o": [
       "Rising lean body mass with age elevates serum creatinine despite preserved GFR",
       "Increased tubular creatinine secretion in older adults falsely lowers serum levels",
@@ -262121,7 +262128,7 @@
       2
     ],
     "t": "Hazzard",
-    "explanation": "**Decreasing lean body mass lowers creatinine production, making serum creatinine underestimate age-related renal decline.** Normal aging reduces nephron number and GFR, increasing toxicity from renally cleared drugs like cisplatin and methotrexate. Adjusting doses by creatinine clearance prevents drug accumulation when serum creatinine appears misleadingly normal.\n\n**A. Rising lean mass elevates creatinine.** Aging decreases lean skeletal muscle mass and increases fat, reducing creatinine generation.\n**B. Increased tubular secretion lowers creatinine.** Misleadingly normal serum creatinine in older adults reflects reduced muscle mass, not hypersecretion.\n**C. Declining lean mass masks renal loss.** Reduced muscle mass produces less creatinine, so normal serum values mask falling GFR (p. 1390).\n**D. Delayed gastric emptying alters absorption.** Serum creatinine derives from endogenous skeletal muscle metabolism rather than gastrointestinal absorption.\n\nTrap: Normal serum creatinine in sarcopenic older adults often conceals clinically significant GFR loss.",
+    "explanation": "**Lean body mass falls with age, so serum creatinine understates the loss of kidney function.** Fewer nephrons and a lower GFR can add to the toxicity of drugs such as methotrexate, bleomycin, cisplatin and ifosfamide, which is why dosing uses creatinine clearance.\n\n**A. Rising lean mass.** Lean body mass decreases with age.\n**B. More tubular secretion.** The issue is lower creatinine production from less lean mass.\n**C. Falling lean mass.** Less lean mass means a serum creatinine that understates renal decline.\n**D. Gastric emptying.** Creatinine is produced by muscle, not absorbed from the gut.\n\nReference · Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 88, p. 1390",
     "ref": "Hazzard 8e Ch 88 - p1390",
     "images": [],
     "topic": 26,
@@ -262136,34 +262143,34 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Rising lean mass elevates creatinine.** Aging decreases lean skeletal muscle mass and increases fat, reducing creatinine generation."
+          "body": ". Rising lean mass.** Lean body mass decreases with age."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Increased tubular secretion lowers creatinine.** Misleadingly normal serum creatinine in older adults reflects reduced muscle mass, not hypersecretion."
+          "body": ". More tubular secretion.** The issue is lower creatinine production from less lean mass."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Declining lean mass masks renal loss.** Reduced muscle mass produces less creatinine, so normal serum values mask falling GFR (p. 1390)."
+          "body": ". Falling lean mass.** Less lean mass means a serum creatinine that understates renal decline."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Delayed gastric emptying alters absorption.** Serum creatinine derives from endogenous skeletal muscle metabolism rather than gastrointestinal absorption."
+          "body": ". Gastric emptying.** Creatinine is produced by muscle, not absorbed from the gut."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Decreasing lean body mass lowers creatinine production, making serum creatinine underestimate age-related renal decline.** Normal aging reduces nephron number and GFR, increasing toxicity from renally cleared drugs like cisplatin and methotrexate. Adjusting doses by creatinine clearance prevents drug accumulation when serum creatinine appears misleadingly normal.\n"
+        "text": "**Lean body mass falls with age, so serum creatinine understates the loss of kidney function.** Fewer nephrons and a lower GFR can add to the toxicity of drugs such as methotrexate, bleomycin, cisplatin and ifosfamide, which is why dosing uses creatinine clearance.\n"
       },
       {
         "options": [
@@ -262186,24 +262193,24 @@
         ]
       },
       {
-        "text": "\nTrap: Normal serum creatinine in sarcopenic older adults often conceals clinically significant GFR loss."
+        "text": "\nReference · Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 88, p. 1390"
       }
     ],
     "content_changed": true,
     "sourceChecked": {
-      "release": "v393",
-      "route": "g6-audit",
+      "release": "v669",
+      "route": "fix70c-source-review",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed.",
-      "locator": "p. 1390, Chemotherapy",
+      "locator": "p. 1390",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-02"
+      "changedAt": "2026-12-12T23:07:28+02:00"
     }
   },
   {
     "id": "mcq-0ee1b103f817cb1b72fd6e9e",
     "sourceIndex": 4837,
     "kind": "practice",
-    "q": "According to Hazzard, what pattern of toxicity and survival was observed among older adults who developed high-grade immune-related adverse events (irAEs) on checkpoint inhibitors?",
+    "q": "A 79-year-old man with metastatic melanoma is starting a checkpoint inhibitor. Compared with younger adults, what pattern of high-grade immune-related adverse events and survival has been observed in older adults?",
     "o": [
       "Higher incidence of high-grade irAEs with similar survival to younger adults",
       "Higher incidence of high-grade irAEs with worse survival than younger adults",
@@ -262215,7 +262222,7 @@
       3
     ],
     "t": "Hazzard",
-    "explanation": "**Older adults on checkpoint inhibitors have equivalent high-grade irAE incidence yet worse post-irAE survival.** In a cohort of 673 adults with advanced cancer, younger patients (<70 years) with high-grade irAEs showed a survival advantage (HR 0.33), whereas older adults did not (HR 0.94). Reduced tolerance to high-dose corticosteroids and hospitalization may explain worse survival in older adults.\n\n**A. Higher incidence with similar survival.** Older and younger adults had similar rates of grade 3 or higher irAEs. Survival after severe irAEs was also worse in older patients rather than equivalent.\n**B. Higher incidence with worse survival.** Despite chronic inflammaging, older adults did not experience more frequent high-grade irAEs. However, older patients who developed severe irAEs indeed had worse overall survival.\n**C. Equivalent incidence with similar survival.** Although high-grade irAE incidence matched younger adults, older adults had worse overall survival.\n**D. Equivalent incidence with worse survival.** Older adults experienced equal rates of severe irAEs yet worse subsequent overall survival (p. 1391). High-dose corticosteroids and hospitalization for severe toxicity are harder for older adults to tolerate.\n\nTrap: Inflammaging suggests higher irAE rates, yet older adults mainly suffer worse post-irAE survival.",
+    "explanation": "**Older adults have the same rate of high-grade irAEs but worse survival after them.** The concern was that \"inflammaging\" would raise the rate, but recent data show equivalent incidence with worse overall survival, perhaps because the steroids and hospitalization that severe irAEs need are less well tolerated.\n\n**A. More irAEs, same survival.** The incidence is equivalent, and survival is worse.\n**B. More irAEs, worse survival.** Survival is worse, but the incidence is equivalent.\n**C. Same irAEs, same survival.** The incidence is equivalent, but survival is worse.\n**D. Same irAEs, worse survival.** This is the pattern observed.\n\nReference · Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 88, p. 1391",
     "ref": "Hazzard 8e Ch 88 - p1391",
     "images": [],
     "topic": 26,
@@ -262230,34 +262237,34 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Higher incidence with similar survival.** Older and younger adults had similar rates of grade 3 or higher irAEs. Survival after severe irAEs was also worse in older patients rather than equivalent."
+          "body": ". More irAEs, same survival.** The incidence is equivalent, and survival is worse."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Higher incidence with worse survival.** Despite chronic inflammaging, older adults did not experience more frequent high-grade irAEs. However, older patients who developed severe irAEs indeed had worse overall survival."
+          "body": ". More irAEs, worse survival.** Survival is worse, but the incidence is equivalent."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Equivalent incidence with similar survival.** Although high-grade irAE incidence matched younger adults, older adults had worse overall survival."
+          "body": ". Same irAEs, same survival.** The incidence is equivalent, but survival is worse."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Equivalent incidence with worse survival.** Older adults experienced equal rates of severe irAEs yet worse subsequent overall survival (p. 1391). High-dose corticosteroids and hospitalization for severe toxicity are harder for older adults to tolerate."
+          "body": ". Same irAEs, worse survival.** This is the pattern observed."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Older adults on checkpoint inhibitors have equivalent high-grade irAE incidence yet worse post-irAE survival.** In a cohort of 673 adults with advanced cancer, younger patients (<70 years) with high-grade irAEs showed a survival advantage (HR 0.33), whereas older adults did not (HR 0.94). Reduced tolerance to high-dose corticosteroids and hospitalization may explain worse survival in older adults.\n"
+        "text": "**Older adults have the same rate of high-grade irAEs but worse survival after them.** The concern was that \"inflammaging\" would raise the rate, but recent data show equivalent incidence with worse overall survival, perhaps because the steroids and hospitalization that severe irAEs need are less well tolerated.\n"
       },
       {
         "options": [
@@ -262280,16 +262287,16 @@
         ]
       },
       {
-        "text": "\nTrap: Inflammaging suggests higher irAE rates, yet older adults mainly suffer worse post-irAE survival."
+        "text": "\nReference · Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 88, p. 1391"
       }
     ],
     "sourceChecked": {
-      "release": "v393",
-      "route": "g6-audit",
+      "release": "v669",
+      "route": "fix70c-source-review",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed.",
-      "locator": "p. 1391, Immunotherapy",
+      "locator": "p. 1391",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-02"
+      "changedAt": "2026-12-12T23:07:28+02:00"
     },
     "content_changed": true
   },
