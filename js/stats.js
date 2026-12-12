@@ -190,8 +190,6 @@ window.HazzardStats=(()=>{
   // from a 65% prior so untried high-yield topics rank beside missed ones.
   // The topic total counts every eligible official question, so answering one never changes it.
   function rowMeasure(m,fixed,r){const row={...r,list:fixed.filter(q=>m.live.has(q.id)),...m.measure(fixed),ids:fixed.map(q=>q.id)};row.frequency=row.total/8;row.risk=row.frequency*(1-(row.clean+1.95)/(row.answered+3));return row;}
-  // A topic is ranked as a weak spot only from 20 answers (Eias, 06.12); from 10 it shows its percentage without being ranked.
-  const MIN_WEAK=20;
   // The book chapter a topic is named after (Delirium, Dementia, Falls, …), from the chapter titles.
   function topicChapters(data){
     if(!data.topicChapters){
@@ -299,7 +297,8 @@ window.HazzardStats=(()=>{
     // A topic with no question in the pool has nothing to count here.
     const sort=topicSort(),performance=rankTopics(topicRows(data,m).filter(r=>r.total>0),sort);
     const row=r=>topicRow(r,M().setURL(r.ids,r.name));
-    const hasWeakTopics=performance.some(r=>r.answered>=MIN_WEAK&&r.rate<.8);
+    // The mix link shows when the mix has topics to draw (the same weak rule as the mix and Today's weak draw).
+    const hasWeakTopics=rankedWeak(data,m).length>0;
     const first=(sort==='weakest'?performance.filter(r=>r.answered>0):performance).slice(0,10);
     const remaining=performance.filter(r=>!first.includes(r));
     const order='<div class="choice-chips stats-topic-sort" role="group" aria-label="Topic order">'+TOPIC_SORTS.map(([key,label])=>'<button type="button" data-topic-sort="'+key+'" aria-pressed="'+(key===sort)+'">'+label+'</button>').join('')+'</div>';
