@@ -21568,19 +21568,19 @@
     "id": "mcq-77053831d3b420e052be4b21",
     "sourceIndex": 265,
     "kind": "practice",
-    "q": "Which statement accurately reflects perioperative cardiac risk assessment in older surgical patients?",
+    "q": "An 82-year-old man is being assessed before coronary bypass surgery, and his cardiac surgical risk score has been calculated. What improves prediction of his postoperative outcomes?",
     "o": [
-      "Chronological age is the primary risk factor determining adverse cardiac outcomes",
-      "Adding frailty measures to cardiac surgical risk models improves outcome discrimination",
-      "Preserved ejection fraction eliminates excess major cardiac event risk in heart failure",
-      "History of stroke predicts recurrent stroke without adding perioperative cardiac risk"
+      "Using his age as the main risk factor",
+      "Adding a frailty measure to the cardiac risk score",
+      "Assuming a preserved ejection fraction removes excess risk",
+      "Counting a past stroke as a risk for another stroke alone"
     ],
     "c": 1,
     "accepted": [
       1
     ],
     "t": "Hazzard",
-    "explanation": "**Adding frailty measures to cardiac surgical risk models improves postoperative outcome discrimination.** Coronary disease, heart failure, and prior stroke predict major adverse cardiac events better than chronological age alone. Frailty captures physiologic reserve that organ-based scores omit.\n\n**A. Chronological age is primary factor.** Chronological age alone is not the primary determinant of perioperative cardiac risk. Comorbid disease burden and physiologic reserve drive complications more than birth date.\n**B. Frailty improves cardiac risk models.** Combining frailty measures with cardiac risk models sharpens postoperative outcome discrimination (pp. 372, 375).\n**C. Preserved ejection removes excess risk.** Heart failure with preserved ejection fraction still carries higher cardiac risk than normal.\n**D. Stroke omits perioperative cardiac risk.** Prior stroke predicts both recurrent stroke and major adverse cardiac events after surgery.\n\nTrap: Chronological age seems decisive, yet organ disease and frailty drive perioperative cardiac risk.",
+    "explanation": "**When cardiac surgery risk models such as the STS score and EuroScore II are combined with frailty measures, discrimination for postoperative outcomes is better.** Age should not be the primary risk factor, because physiologic reserve differs widely between older adults.\n\n**A. Age as main factor.** Advanced age should not be considered the primary risk factor for poor surgical outcomes.\n**B. Add frailty.** Frailty added to cardiac risk models improves discrimination.\n**C. Preserved ejection fraction.** The risk of major adverse cardiac events is higher in heart failure with preserved LVEF than without heart failure.\n**D. Stroke only predicts stroke.** A history of stroke predicts perioperative major adverse cardiac events.\n\nReference · Hazzard 8e, Ch. 27, pp. 372, 375.",
     "ref": "Hazzard Ch 27 — PERIOPERATIVE CARE: EVALUATION AND MANAGEMENT",
     "images": [],
     "topic": 38,
@@ -21589,46 +21589,46 @@
     "chapterTitle": "PERIOPERATIVE CARE: EVALUATION AND MANAGEMENT",
     "sourceType": "Hazzard practice",
     "sourceChecked": {
-      "release": "v369",
-      "route": "round5-audit",
-      "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed.",
+      "release": "v671",
+      "route": "fix70a-book-check",
+      "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 27",
       "locator": "pp. 372, 375",
       "outcome": "VERIFIED",
-      "changedAt": "2026-11-30T07:00:00+00:00"
+      "changedAt": "2026-12-12T22:40:00+02:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Chronological age is primary factor.** Chronological age alone is not the primary determinant of perioperative cardiac risk. Comorbid disease burden and physiologic reserve drive complications more than birth date."
+          "body": ". Age as main factor.** Advanced age should not be considered the primary risk factor for poor surgical outcomes."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Frailty improves cardiac risk models.** Combining frailty measures with cardiac risk models sharpens postoperative outcome discrimination (pp. 372, 375)."
+          "body": ". Add frailty.** Frailty added to cardiac risk models improves discrimination."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Preserved ejection removes excess risk.** Heart failure with preserved ejection fraction still carries higher cardiac risk than normal."
+          "body": ". Preserved ejection fraction.** The risk of major adverse cardiac events is higher in heart failure with preserved LVEF than without heart failure."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Stroke omits perioperative cardiac risk.** Prior stroke predicts both recurrent stroke and major adverse cardiac events after surgery."
+          "body": ". Stroke only predicts stroke.** A history of stroke predicts perioperative major adverse cardiac events."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Adding frailty measures to cardiac surgical risk models improves postoperative outcome discrimination.** Coronary disease, heart failure, and prior stroke predict major adverse cardiac events better than chronological age alone. Frailty captures physiologic reserve that organ-based scores omit.\n"
+        "text": "**When cardiac surgery risk models such as the STS score and EuroScore II are combined with frailty measures, discrimination for postoperative outcomes is better.** Age should not be the primary risk factor, because physiologic reserve differs widely between older adults.\n"
       },
       {
         "options": [
@@ -21651,7 +21651,7 @@
         ]
       },
       {
-        "text": "\nTrap: Chronological age seems decisive, yet organ disease and frailty drive perioperative cardiac risk."
+        "text": "\nReference · Hazzard 8e, Ch. 27, pp. 372, 375."
       }
     ],
     "content_changed": true
@@ -21660,19 +21660,19 @@
     "id": "mcq-cab17152e55e1a2ecdb3bdb6",
     "sourceIndex": 266,
     "kind": "practice",
-    "q": "In Hazzard’s table of physiologic changes of aging and their effects on perioperative care, which pair of endocrine changes is associated with hyperglycemia?",
+    "q": "A 78-year-old man without diabetes develops high blood glucose after major surgery. Which pair of age-related endocrine changes underlies this tendency?",
     "o": [
-      "Reduced insulin resistance and increased insulin secretion",
-      "Insulin resistance together with impaired insulin secretion",
-      "Reduced insulin resistance together with impaired secretion",
-      "Insulin resistance together with increased insulin secretion"
+      "Less insulin resistance and more insulin secretion",
+      "Insulin resistance with impaired insulin secretion",
+      "Less insulin resistance with impaired insulin secretion",
+      "Insulin resistance with more insulin secretion"
     ],
     "c": 1,
     "accepted": [
       1
     ],
     "t": "Hazzard",
-    "explanation": "**Aging combines increased insulin resistance with impaired insulin secretion to cause perioperative hyperglycemia.** Stress hyperglycemia increases surgical infection risk, so perioperative glucose targets generally stay between 100 and 180 mg/dL. Intensive glucose lowering offers no advantage and increases hypoglycemia.\n\n**A. Lower resistance and higher secretion.** Enhanced insulin sensitivity paired with increased secretion lowers blood glucose toward hypoglycemia.\n**B. Insulin resistance and impaired secretion.** Tissue insulin resistance coupled with failing pancreatic insulin secretion produces hyperglycemia (pp. 375–376).\n**C. Lower resistance and impaired secretion.** Insulin resistance rises rather than falls during normal human aging. Improved tissue sensitivity would blunt hyperglycemia instead of worsening it.\n**D. Insulin resistance and higher secretion.** Increased insulin secretion compensates for insulin resistance to keep glucose normal.\n\nTrap: Increased insulin secretion compensates for resistance, whereas hyperglycemia emerges when secretion fails.",
+    "explanation": "**The age-related endocrine changes listed for perioperative care are insulin resistance and impaired insulin secretion, and their significance is hyperglycemia.** Stress hyperglycemia is common in this age group and may increase infection risk, so glucose is monitored carefully.\n\n**A. Less resistance, more secretion.** Both changes run the wrong way.\n**B. Resistance with impaired secretion.** This is the listed pair.\n**C. Less resistance.** Insulin resistance increases, not decreases.\n**D. More secretion.** Insulin secretion is impaired, not increased.\n\nReference · Hazzard 8e, Ch. 27, pp. 375–376, Table 27-3.",
     "ref": "Hazzard Ch 27 — PERIOPERATIVE CARE: EVALUATION AND MANAGEMENT",
     "images": [],
     "topic": 22,
@@ -21681,46 +21681,46 @@
     "chapterTitle": "PERIOPERATIVE CARE: EVALUATION AND MANAGEMENT",
     "sourceType": "Hazzard practice",
     "sourceChecked": {
-      "release": "v369",
-      "route": "round5-audit",
-      "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed.",
-      "locator": "pp. 375–376, Table 27-3",
+      "release": "v671",
+      "route": "fix70a-book-check",
+      "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 27",
+      "locator": "p. 375, Table 27-3",
       "outcome": "VERIFIED",
-      "changedAt": "2026-11-30T07:00:00+00:00"
+      "changedAt": "2026-12-12T22:40:00+02:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Lower resistance and higher secretion.** Enhanced insulin sensitivity paired with increased secretion lowers blood glucose toward hypoglycemia."
+          "body": ". Less resistance, more secretion.** Both changes run the wrong way."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Insulin resistance and impaired secretion.** Tissue insulin resistance coupled with failing pancreatic insulin secretion produces hyperglycemia (pp. 375–376)."
+          "body": ". Resistance with impaired secretion.** This is the listed pair."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Lower resistance and impaired secretion.** Insulin resistance rises rather than falls during normal human aging. Improved tissue sensitivity would blunt hyperglycemia instead of worsening it."
+          "body": ". Less resistance.** Insulin resistance increases, not decreases."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Insulin resistance and higher secretion.** Increased insulin secretion compensates for insulin resistance to keep glucose normal."
+          "body": ". More secretion.** Insulin secretion is impaired, not increased."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Aging combines increased insulin resistance with impaired insulin secretion to cause perioperative hyperglycemia.** Stress hyperglycemia increases surgical infection risk, so perioperative glucose targets generally stay between 100 and 180 mg/dL. Intensive glucose lowering offers no advantage and increases hypoglycemia.\n"
+        "text": "**The age-related endocrine changes listed for perioperative care are insulin resistance and impaired insulin secretion, and their significance is hyperglycemia.** Stress hyperglycemia is common in this age group and may increase infection risk, so glucose is monitored carefully.\n"
       },
       {
         "options": [
@@ -21743,9 +21743,10 @@
         ]
       },
       {
-        "text": "\nTrap: Increased insulin secretion compensates for resistance, whereas hyperglycemia emerges when secretion fails."
+        "text": "\nReference · Hazzard 8e, Ch. 27, pp. 375–376, Table 27-3."
       }
-    ]
+    ],
+    "content_changed": true
   },
   {
     "id": "mcq-a51ab6842992792d49b949f4",
@@ -25331,19 +25332,19 @@
     "id": "mcq-c9592e50929dba1beb796110",
     "sourceIndex": 420,
     "kind": "practice",
-    "q": "Which statement accurately describes cardiac and renal risk factors during perioperative evaluation of an older adult?",
+    "q": "An 80-year-old woman is assessed before major abdominal surgery. Which statement about her cardiac and renal risks is correct?",
     "o": [
-      "Normal systolic ejection fraction predicts tolerance of rapid intraoperative fluid loading",
-      "Preoperative dehydration and intraoperative hypotension predispose to acute tubular necrosis",
-      "Serum creatinine within the reference range indicates preserved glomerular filtration",
-      "Age-related conduction system degeneration primarily predisposes to ventricular tachycardia"
+      "A normal ejection fraction means she tolerates rapid fluid loads",
+      "Dehydration and low intraoperative pressure cause tubular necrosis",
+      "A normal creatinine shows that her filtration is preserved",
+      "Conduction-system aging mainly predisposes to ventricular tachycardia"
     ],
     "c": 1,
     "accepted": [
       1
     ],
     "t": "Hazzard",
-    "explanation": "**Preoperative dehydration and intraoperative hypotension predispose older surgical patients to acute tubular necrosis.** Aging kidneys have reduced glomerular filtration and heightened sensitivity to fluid shifts, hypovolemia, contrast, and nephrotoxic drugs. Aging hearts develop diastolic stiffness with poor volume tolerance and conduction-system bradyarrhythmias.\n\n**A. Normal ejection handles fluid loads.** Normal systolic ejection fraction does not prevent pulmonary congestion from stiff diastolic ventricles.\n**B. Dehydration and hypotension cause ATN.** Preoperative dehydration, intraoperative hypotension, hypovolemia, and fluid shifts precipitate acute tubular necrosis (pp. 374–376).\n**C. Normal creatinine means normal filtration.** Reduced skeletal muscle mass lowers creatinine generation and hides diminished glomerular filtration.\n**D. Conduction aging causes ventricular tachycardia.** Age-related conduction system degeneration predisposes to bradycardia and high-grade atrioventricular block. Ventricular tachycardia typically reflects prior myocardial infarction rather than normal conduction aging.\n\nTrap: Normal ejection fraction or creatinine often masks reduced cardiac and renal reserve.",
+    "explanation": "**Older adults are more susceptible to preoperative dehydration, intraoperative fluid shifts, hypotension and hypovolemia, the factors associated with acute tubular necrosis, the most frequent cause of postoperative renal dysfunction.** A stiff ventricle and reduced muscle mass hide cardiac and renal limits behind normal-looking numbers.\n\n**A. Normal ejection fraction.** Diastolic stiffness means an acute volume load can cause pulmonary congestion.\n**B. Dehydration and hypotension.** These are associated with acute tubular necrosis.\n**C. Normal creatinine.** Reduced muscle mass lowers creatinine production, so serum creatinine may not reflect reduced function.\n**D. Ventricular tachycardia.** Conduction-system decline raises the risk of bradycardia or high-grade AV block; VT relates to prior MI or low LVEF.\n\nReference · Hazzard 8e, Ch. 27, pp. 374–376.",
     "ref": "Hazzard Ch 27 — PERIOPERATIVE CARE: EVALUATION AND MANAGEMENT",
     "images": [],
     "topic": 38,
@@ -25352,46 +25353,46 @@
     "chapterTitle": "PERIOPERATIVE CARE: EVALUATION AND MANAGEMENT",
     "sourceType": "Hazzard practice",
     "sourceChecked": {
-      "release": "v369",
-      "route": "round5-audit",
-      "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed.",
+      "release": "v671",
+      "route": "fix70a-book-check",
+      "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 27",
       "locator": "pp. 374–376",
       "outcome": "VERIFIED",
-      "changedAt": "2026-11-30T07:00:00+00:00"
+      "changedAt": "2026-12-12T22:40:00+02:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Normal ejection handles fluid loads.** Normal systolic ejection fraction does not prevent pulmonary congestion from stiff diastolic ventricles."
+          "body": ". Normal ejection fraction.** Diastolic stiffness means an acute volume load can cause pulmonary congestion."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Dehydration and hypotension cause ATN.** Preoperative dehydration, intraoperative hypotension, hypovolemia, and fluid shifts precipitate acute tubular necrosis (pp. 374–376)."
+          "body": ". Dehydration and hypotension.** These are associated with acute tubular necrosis."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Normal creatinine means normal filtration.** Reduced skeletal muscle mass lowers creatinine generation and hides diminished glomerular filtration."
+          "body": ". Normal creatinine.** Reduced muscle mass lowers creatinine production, so serum creatinine may not reflect reduced function."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Conduction aging causes ventricular tachycardia.** Age-related conduction system degeneration predisposes to bradycardia and high-grade atrioventricular block. Ventricular tachycardia typically reflects prior myocardial infarction rather than normal conduction aging."
+          "body": ". Ventricular tachycardia.** Conduction-system decline raises the risk of bradycardia or high-grade AV block; VT relates to prior MI or low LVEF."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Preoperative dehydration and intraoperative hypotension predispose older surgical patients to acute tubular necrosis.** Aging kidneys have reduced glomerular filtration and heightened sensitivity to fluid shifts, hypovolemia, contrast, and nephrotoxic drugs. Aging hearts develop diastolic stiffness with poor volume tolerance and conduction-system bradyarrhythmias.\n"
+        "text": "**Older adults are more susceptible to preoperative dehydration, intraoperative fluid shifts, hypotension and hypovolemia, the factors associated with acute tubular necrosis, the most frequent cause of postoperative renal dysfunction.** A stiff ventricle and reduced muscle mass hide cardiac and renal limits behind normal-looking numbers.\n"
       },
       {
         "options": [
@@ -25414,7 +25415,7 @@
         ]
       },
       {
-        "text": "\nTrap: Normal ejection fraction or creatinine often masks reduced cardiac and renal reserve."
+        "text": "\nReference · Hazzard 8e, Ch. 27, pp. 374–376."
       }
     ],
     "content_changed": true
@@ -26338,19 +26339,19 @@
     "id": "mcq-dfbcc1e7f5f986311e45a0ec",
     "sourceIndex": 431,
     "kind": "practice",
-    "q": "An 82-year-old woman taking several medications has a serum creatinine of 1.1 mg/dL but an estimated GFR of 38 mL/min/1.73 m². Which age-related change helps explain why serum creatinine may understate reduced kidney function?",
+    "q": "An 82-year-old woman on several medicines has a serum creatinine of 1.1 mg/dL but an estimated GFR of 38 mL/min/1.73 m². Why does her creatinine understate the loss of kidney function?",
     "o": [
-      "Reduced skeletal muscle mass lowering endogenous creatinine production",
-      "Reduced intravascular volume diluting the measured serum creatinine",
-      "Increased skeletal muscle turnover lowering the serum creatinine level",
-      "Increased glomerular sclerosis accelerating urinary creatinine clearance"
+      "Less skeletal muscle produces less creatinine",
+      "Low blood volume dilutes the creatinine",
+      "Higher muscle turnover lowers the creatinine",
+      "Glomerular sclerosis speeds creatinine clearance"
     ],
     "c": 0,
     "accepted": [
       0
     ],
     "t": "Hazzard",
-    "explanation": "**Serum creatinine reflects both production and renal clearance.** For perioperative dosing, estimate kidney function even when the creatinine concentration looks reassuring.\n\n**A. Less skeletal muscle.** Lower muscle mass reduces daily creatinine generation. This can offset reduced filtration, leaving a nearly unchanged serum concentration.\n**B. Low intravascular volume diluting creatinine.** Intravascular volume depletion lowers renal perfusion and raises serum creatinine.\n**C. Higher muscle turnover lowering creatinine.** Greater muscle mass and turnover increase creatinine generation and raise serum levels.\n**D. Glomerular sclerosis accelerating clearance.** Progressive glomerular sclerosis reduces filtration and slows creatinine clearance. Sclerosis explains the low GFR rather than normal creatinine.\n\nTrap: Glomerular sclerosis increases with age, yet sclerosis slows rather than speeds creatinine clearance.",
+    "explanation": "**In the older patient the serum creatinine often does not reflect reduced renal function, because the age-related loss of skeletal muscle reduces creatinine production.** Drug dosing should rest on estimated function rather than the creatinine level alone.\n\n**A. Less muscle.** Less muscle means less creatinine production.\n**B. Dilution.** Volume depletion reduces renal perfusion rather than diluting creatinine.\n**C. Higher turnover.** More muscle turnover would raise, not lower, creatinine.\n**D. Faster clearance.** Glomerular sclerosis reduces, not speeds, filtration.\n\nReference · Hazzard 8e, Ch. 27, p. 376.",
     "ref": "Hazzard 8e (marked) · p.376",
     "images": [],
     "topic": 24,
@@ -26361,46 +26362,46 @@
     "topics": [],
     "label": "Source: Hazzard 8e (marked) · p.376",
     "sourceChecked": {
-      "release": "v369",
-      "route": "round5-audit",
-      "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed.",
+      "release": "v671",
+      "route": "fix70a-book-check",
+      "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 27",
       "locator": "p. 376",
       "outcome": "VERIFIED",
-      "changedAt": "2026-11-30T07:00:00+00:00"
+      "changedAt": "2026-12-12T22:40:00+02:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Less skeletal muscle.** Lower muscle mass reduces daily creatinine generation. This can offset reduced filtration, leaving a nearly unchanged serum concentration."
+          "body": ". Less muscle.** Less muscle means less creatinine production."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Low intravascular volume diluting creatinine.** Intravascular volume depletion lowers renal perfusion and raises serum creatinine."
+          "body": ". Dilution.** Volume depletion reduces renal perfusion rather than diluting creatinine."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Higher muscle turnover lowering creatinine.** Greater muscle mass and turnover increase creatinine generation and raise serum levels."
+          "body": ". Higher turnover.** More muscle turnover would raise, not lower, creatinine."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Glomerular sclerosis accelerating clearance.** Progressive glomerular sclerosis reduces filtration and slows creatinine clearance. Sclerosis explains the low GFR rather than normal creatinine."
+          "body": ". Faster clearance.** Glomerular sclerosis reduces, not speeds, filtration."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Serum creatinine reflects both production and renal clearance.** For perioperative dosing, estimate kidney function even when the creatinine concentration looks reassuring.\n"
+        "text": "**In the older patient the serum creatinine often does not reflect reduced renal function, because the age-related loss of skeletal muscle reduces creatinine production.** Drug dosing should rest on estimated function rather than the creatinine level alone.\n"
       },
       {
         "options": [
@@ -26423,7 +26424,7 @@
         ]
       },
       {
-        "text": "\nTrap: Glomerular sclerosis increases with age, yet sclerosis slows rather than speeds creatinine clearance."
+        "text": "\nReference · Hazzard 8e, Ch. 27, p. 376."
       }
     ],
     "content_changed": true
@@ -45696,19 +45697,19 @@
     "id": "mcq-61d765bd35176cb394ea1d4c",
     "sourceIndex": 642,
     "kind": "practice",
-    "q": "A 78-year-old man with heart failure and preserved left ventricular ejection fraction (LVEF) is preparing for noncardiac surgery. Which statement best characterizes his perioperative cardiac risk?",
+    "q": "A 78-year-old man with heart failure and a preserved ejection fraction is to have noncardiac surgery. Which statement about his cardiac risk is correct?",
     "o": [
-      "His risk of major adverse cardiac events is higher than in patients without heart failure",
-      "His risk of major adverse cardiac events matches that of patients without heart failure",
-      "His normal systolic function protects him from pulmonary congestion during fluid loading",
-      "His normal systolic function places him in a minority of older adults with heart failure"
+      "His risk of major cardiac events is higher than without heart failure",
+      "His risk of major cardiac events equals that without heart failure",
+      "His normal systolic function protects him from congestion with fluids",
+      "His preserved function puts him in a minority of older heart failure patients"
     ],
     "c": 0,
     "accepted": [
       0
     ],
     "t": "Hazzard",
-    "explanation": "**Heart failure with preserved ejection fraction increases perioperative major adverse cardiac event risk.** Two-thirds of older adults with heart failure have normal systolic function yet stiff, noncompliant ventricles. Acute fluid loading precipitates pulmonary congestion, while blood loss or third-spacing causes hypotension.\n\n**A. Higher risk than without failure.** Preserved ejection fraction heart failure raises perioperative cardiac event risk above baseline (pp. 374–375).\n**B. Same risk as without failure.** Normal systolic emptying does not normalize perioperative risk in patients with heart failure.\n**C. Protected during rapid fluid loading.** A stiff left ventricle develops high filling pressures during rapid volume administration.\n**D. Minority of older heart failure.** Preserved systolic function accounts for two-thirds of heart failure in older adults.\n\nTrap: Normal ejection fraction sounds reassuring, yet stiff ventricles still elevate perioperative cardiac risk.",
+    "explanation": "**The risk of major adverse cardiac events is higher in heart failure with preserved LVEF than in patients without heart failure.** Two-thirds of older adults with heart failure have normal systolic function, and their stiff ventricles are sensitive to volume shifts.\n\n**A. Higher risk.** Heart failure with preserved LVEF carries higher risk than no heart failure.\n**B. Equal risk.** The risk is higher, not equal.\n**C. Protected from congestion.** An acute volume load raises filling pressures in a stiff ventricle and can cause pulmonary congestion.\n**D. Minority.** Two-thirds of older adults with heart failure have normal systolic function.\n\nReference · Hazzard 8e, Ch. 27, pp. 374–375.",
     "ref": "Hazzard Ch 27 — PERIOPERATIVE CARE: EVALUATION AND MANAGEMENT",
     "images": [],
     "topic": 38,
@@ -45717,46 +45718,46 @@
     "chapterTitle": "PERIOPERATIVE CARE: EVALUATION AND MANAGEMENT",
     "sourceType": "Hazzard practice",
     "sourceChecked": {
-      "release": "v369",
-      "route": "round5-audit",
-      "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed.",
+      "release": "v671",
+      "route": "fix70a-book-check",
+      "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 27",
       "locator": "pp. 374–375",
       "outcome": "VERIFIED",
-      "changedAt": "2026-11-30T07:00:00+00:00"
+      "changedAt": "2026-12-12T22:40:00+02:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Higher risk than without failure.** Preserved ejection fraction heart failure raises perioperative cardiac event risk above baseline (pp. 374–375)."
+          "body": ". Higher risk.** Heart failure with preserved LVEF carries higher risk than no heart failure."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Same risk as without failure.** Normal systolic emptying does not normalize perioperative risk in patients with heart failure."
+          "body": ". Equal risk.** The risk is higher, not equal."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Protected during rapid fluid loading.** A stiff left ventricle develops high filling pressures during rapid volume administration."
+          "body": ". Protected from congestion.** An acute volume load raises filling pressures in a stiff ventricle and can cause pulmonary congestion."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Minority of older heart failure.** Preserved systolic function accounts for two-thirds of heart failure in older adults."
+          "body": ". Minority.** Two-thirds of older adults with heart failure have normal systolic function."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Heart failure with preserved ejection fraction increases perioperative major adverse cardiac event risk.** Two-thirds of older adults with heart failure have normal systolic function yet stiff, noncompliant ventricles. Acute fluid loading precipitates pulmonary congestion, while blood loss or third-spacing causes hypotension.\n"
+        "text": "**The risk of major adverse cardiac events is higher in heart failure with preserved LVEF than in patients without heart failure.** Two-thirds of older adults with heart failure have normal systolic function, and their stiff ventricles are sensitive to volume shifts.\n"
       },
       {
         "options": [
@@ -45779,7 +45780,7 @@
         ]
       },
       {
-        "text": "\nTrap: Normal ejection fraction sounds reassuring, yet stiff ventricles still elevate perioperative cardiac risk."
+        "text": "\nReference · Hazzard 8e, Ch. 27, pp. 374–375."
       }
     ],
     "content_changed": true
@@ -45880,19 +45881,19 @@
     "id": "mcq-ccae4e6626990979f5fc463e",
     "sourceIndex": 644,
     "kind": "practice",
-    "q": "What is the primary goal of performing a preoperative comprehensive geriatric assessment (CGA) in an older adult?",
+    "q": "An 84-year-old woman with several chronic illnesses is referred for a comprehensive geriatric assessment before elective colectomy. What is its main purpose?",
     "o": [
-      "Creating an integrated patient-centered plan spanning preoperative optimization through recovery",
-      "Calculating a composite numerical score from organ-system laboratory values and comorbidity counts",
-      "Selecting spinal versus general anesthesia and establishing intraoperative hemodynamic monitoring",
-      "Establishing age-based eligibility cutoffs for proceeding with or deferring elective procedures"
+      "An integrated plan from optimization through recovery",
+      "A single score from laboratory values and diagnoses",
+      "The choice between spinal and general anesthesia",
+      "An age cutoff for proceeding with elective surgery"
     ],
     "c": 0,
     "accepted": [
       0
     ],
     "t": "Hazzard",
-    "explanation": "**Preoperative comprehensive geriatric assessment builds an integrated patient-centered plan from optimization through recovery.** Interdisciplinary evaluation examines medical, psychological, functional, and social factors around patient goals. Best practices coordinate mentation, mobility, medications, multimorbidity, and what matters most.\n\n**A. Integrated patient-centered care plan.** Comprehensive geriatric assessment links medical, cognitive, functional, and social findings into coordinated care (pp. 372, 376–377, 379–380).\n**B. Composite laboratory and comorbidity score.** Laboratory counts ignore cognition, function, mood, and home support during surgical planning.\n**C. Anesthetic choice and hemodynamic monitoring.** Comprehensive geriatric assessment extends far beyond selecting regional or general anesthesia. Anesthetic type alone fails to predict outcomes after baseline risk adjustment.\n**D. Age-based surgical eligibility cutoffs.** Chronological age alone cannot reliably predict surgical risk or determine eligibility.\n\nTrap: Geriatric assessment informs risk scores and anesthesia, yet its goal is coordinated care.",
+    "explanation": "**Comprehensive geriatric assessment, the gold standard, uses an interdisciplinary process to assess medical, psychological and functional status within the social and environmental setting.** It allows a patient-centered plan that optimizes targeted areas before surgery and integrates treatment through hospitalization and recovery.\n\n**A. Integrated plan.** This is the purpose of the assessment.\n**B. Single laboratory score.** The assessment covers function, cognition and social support, not just laboratory values.\n**C. Anesthetic choice.** Once preoperative risk factors are controlled for, anesthesia type does not predict outcomes.\n**D. Age cutoff.** Age alone should not decide who has surgery.\n\nReference · Hazzard 8e, Ch. 27, pp. 376–377, 379–380.",
     "ref": "Hazzard Ch 27 — PERIOPERATIVE CARE: EVALUATION AND MANAGEMENT",
     "images": [],
     "topic": 38,
@@ -45901,46 +45902,46 @@
     "chapterTitle": "PERIOPERATIVE CARE: EVALUATION AND MANAGEMENT",
     "sourceType": "Hazzard practice",
     "sourceChecked": {
-      "release": "v369",
-      "route": "round5-audit",
-      "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed.",
-      "locator": "pp. 372, 376–377, 379–380",
+      "release": "v671",
+      "route": "fix70a-book-check",
+      "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 27",
+      "locator": "p. 379",
       "outcome": "VERIFIED",
-      "changedAt": "2026-11-30T07:00:00+00:00"
+      "changedAt": "2026-12-12T22:40:00+02:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Integrated patient-centered care plan.** Comprehensive geriatric assessment links medical, cognitive, functional, and social findings into coordinated care (pp. 372, 376–377, 379–380)."
+          "body": ". Integrated plan.** This is the purpose of the assessment."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Composite laboratory and comorbidity score.** Laboratory counts ignore cognition, function, mood, and home support during surgical planning."
+          "body": ". Single laboratory score.** The assessment covers function, cognition and social support, not just laboratory values."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Anesthetic choice and hemodynamic monitoring.** Comprehensive geriatric assessment extends far beyond selecting regional or general anesthesia. Anesthetic type alone fails to predict outcomes after baseline risk adjustment."
+          "body": ". Anesthetic choice.** Once preoperative risk factors are controlled for, anesthesia type does not predict outcomes."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Age-based surgical eligibility cutoffs.** Chronological age alone cannot reliably predict surgical risk or determine eligibility."
+          "body": ". Age cutoff.** Age alone should not decide who has surgery."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Preoperative comprehensive geriatric assessment builds an integrated patient-centered plan from optimization through recovery.** Interdisciplinary evaluation examines medical, psychological, functional, and social factors around patient goals. Best practices coordinate mentation, mobility, medications, multimorbidity, and what matters most.\n"
+        "text": "**Comprehensive geriatric assessment, the gold standard, uses an interdisciplinary process to assess medical, psychological and functional status within the social and environmental setting.** It allows a patient-centered plan that optimizes targeted areas before surgery and integrates treatment through hospitalization and recovery.\n"
       },
       {
         "options": [
@@ -45963,7 +45964,7 @@
         ]
       },
       {
-        "text": "\nTrap: Geriatric assessment informs risk scores and anesthesia, yet its goal is coordinated care."
+        "text": "\nReference · Hazzard 8e, Ch. 27, pp. 376–377, 379–380."
       }
     ],
     "content_changed": true
@@ -46161,19 +46162,19 @@
     "id": "mcq-b8e17eb6e6ae4a67e9c089bf",
     "sourceIndex": 647,
     "kind": "practice",
-    "q": "An 81-year-old woman develops acute fluctuating inattention and confusion on postoperative day 2 after hip fracture repair. Which statement accurately reflects postoperative delirium in this setting?",
+    "q": "An 81-year-old woman develops fluctuating inattention and confusion on the second day after hip fracture repair. What does this delirium signify?",
     "o": [
-      "It is a marker for worse functional recovery and long-term cognitive decline",
-      "It is transient and does not affect long-term cognition or discharge destination",
-      "It is less common after hip fracture repair than after elective general surgery",
-      "It is best diagnosed by a single physician visit rather than serial family input"
+      "Worse functional recovery and long-term cognitive decline",
+      "A brief state with no effect on cognition or discharge",
+      "A complication rarer after hip fracture than general surgery",
+      "A diagnosis best made at a single physician visit"
     ],
     "c": 0,
     "accepted": [
       0
     ],
     "t": "Hazzard",
-    "explanation": "**Postoperative delirium marks worse functional recovery and elevated risk of long-term cognitive decline.** Delirium occurs frequently after hip fracture repair and leads to falls, aspiration, prolonged hospitalization, institutionalization, and death. Because symptoms fluctuate, serial observations from nurses and family are essential for diagnosis.\n\n**A. Worse functional and cognitive recovery.** In-hospital delirium predicts impaired functional recovery and persistent long-term cognitive decline (pp. 374, 379). Affected patients also face higher risks of prolonged hospitalization and institutionalization.\n**B. Transient without long-term effects.** Although acute confusion resolves, postoperative delirium worsens long-term cognition and discharge destination.\n**C. Less common after hip fracture.** Hip fracture repair carries among the highest postoperative delirium rates in older adults. Incidence reaches up to 50% compared with 10% to 15% after general surgery.\n**D. Diagnosed by single physician visit.** Delirium fluctuates throughout the day and is easily missed during one brief exam.\n\nTrap: Delirium appears temporary, yet its impact on function and cognition lasts beyond discharge.",
+    "explanation": "**Postoperative delirium is a marker for worse functional recovery, and older patients with in-hospital delirium are at risk of significant long-term cognitive decline.** It occurs in up to 50% of hip fracture repairs in one study, compared with 10% to 15% after general surgery.\n\n**A. Worse recovery and cognition.** Delirium marks worse function and risk of long-term cognitive decline.\n**B. No lasting effect.** It is linked to long-term cognitive decline, institutionalization and death.\n**C. Rarer after hip fracture.** Rates after hip fracture repair are among the highest.\n**D. Single visit.** Delirium fluctuates; nurses and family give the most reliable serial assessments.\n\nReference · Hazzard 8e, Ch. 27, pp. 374, 379.",
     "ref": "Hazzard Ch 27 — PERIOPERATIVE CARE: EVALUATION AND MANAGEMENT",
     "images": [],
     "topic": 38,
@@ -46185,46 +46186,46 @@
       48
     ],
     "sourceChecked": {
-      "release": "v369",
-      "route": "round5-audit",
-      "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed.",
-      "locator": "pp. 374, 379",
+      "release": "v671",
+      "route": "fix70a-book-check",
+      "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 27",
+      "locator": "p. 379",
       "outcome": "VERIFIED",
-      "changedAt": "2026-11-30T07:00:00+00:00"
+      "changedAt": "2026-12-12T22:40:00+02:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Worse functional and cognitive recovery.** In-hospital delirium predicts impaired functional recovery and persistent long-term cognitive decline (pp. 374, 379). Affected patients also face higher risks of prolonged hospitalization and institutionalization."
+          "body": ". Worse recovery and cognition.** Delirium marks worse function and risk of long-term cognitive decline."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Transient without long-term effects.** Although acute confusion resolves, postoperative delirium worsens long-term cognition and discharge destination."
+          "body": ". No lasting effect.** It is linked to long-term cognitive decline, institutionalization and death."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Less common after hip fracture.** Hip fracture repair carries among the highest postoperative delirium rates in older adults. Incidence reaches up to 50% compared with 10% to 15% after general surgery."
+          "body": ". Rarer after hip fracture.** Rates after hip fracture repair are among the highest."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Diagnosed by single physician visit.** Delirium fluctuates throughout the day and is easily missed during one brief exam."
+          "body": ". Single visit.** Delirium fluctuates; nurses and family give the most reliable serial assessments."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Postoperative delirium marks worse functional recovery and elevated risk of long-term cognitive decline.** Delirium occurs frequently after hip fracture repair and leads to falls, aspiration, prolonged hospitalization, institutionalization, and death. Because symptoms fluctuate, serial observations from nurses and family are essential for diagnosis.\n"
+        "text": "**Postoperative delirium is a marker for worse functional recovery, and older patients with in-hospital delirium are at risk of significant long-term cognitive decline.** It occurs in up to 50% of hip fracture repairs in one study, compared with 10% to 15% after general surgery.\n"
       },
       {
         "options": [
@@ -46247,7 +46248,7 @@
         ]
       },
       {
-        "text": "\nTrap: Delirium appears temporary, yet its impact on function and cognition lasts beyond discharge."
+        "text": "\nReference · Hazzard 8e, Ch. 27, pp. 374, 379."
       }
     ],
     "content_changed": true
@@ -48953,19 +48954,19 @@
     "id": "mcq-84400a2f0127124768d2d946",
     "sourceIndex": 677,
     "kind": "practice",
-    "q": "An 82-year-old man awaiting elective hip replacement has unintentional weight loss, weak grip, exhaustion, low physical activity, and slow walking speed. What does identifying this phenotypic frailty profile contribute to perioperative planning?",
+    "q": "An 82-year-old man awaiting hip replacement has unintentional weight loss, weak grip, exhaustion, low activity and slow walking. What does this frailty profile add to his planning?",
     "o": [
-      "It establishes that the patient is ineligible for elective orthopedic surgery",
-      "It indicates low reserve with higher risks of delirium and nonhome discharge",
-      "It replaces organ-specific cardiac and pulmonary risk stratification before surgery",
-      "It predicts the same primary outcomes as the Edmonton and Clinical Frailty Scales"
+      "It makes him ineligible for any elective surgery",
+      "It signals low reserve and risk of delirium and nonhome discharge",
+      "It replaces the cardiac and pulmonary risk assessment",
+      "It predicts the same outcomes as every other frailty scale does"
     ],
     "c": 1,
     "accepted": [
       1
     ],
     "t": "Hazzard",
-    "explanation": "**The physical frailty phenotype identifies reduced physiologic reserve.** At least three of five features establish frailty — unintentional loss of more than 4.5 kg in a year, weak grip, exhaustion, slow walking and low activity.\n\n**A. Ineligible for elective hip surgery.** Frailty is a marker of heightened surgical vulnerability that informs shared decision-making and targeted optimization, not an automatic contraindication to elective orthopedic surgery.\n**B. Low reserve, delirium, nonhome discharge.** Preoperative phenotypic frailty reflects diminished physiologic reserve and is strongly associated with postoperative delirium as well as increased complications, longer hospital stay, and discharge to a skilled nursing or assisted-living facility.\n**C. Replaces organ-specific risk stratification.** Frailty assessment improves perioperative risk prediction when combined with conventional cardiac, pulmonary, and functional evaluations rather than substituting for them.\n**D. Predicts identical outcomes across scales.** Frailty instruments differ in their strongest outcome associations: the frailty phenotype is strongly linked to postoperative delirium, the Edmonton Frail Scale better predicts complications, and the Clinical Frailty Scale tends to be more strongly associated with mortality and nonhome discharge.\n\nTrap: Equating a positive frailty screen with surgical ineligibility confuses risk stratification for shared planning with an absolute ban on elective surgery.\n\nReference · Hazzard 8e, Ch. 27, pp. 372–373, Table 27-2; Ch. 42, pp. 619–620, Table 42-2",
+    "explanation": "**Frailty is low physiologic reserve, and preoperative frailty is associated with more complications, longer stay and discharge to a nursing or assisted-living facility; the phenotype scale is most strongly linked to postoperative delirium.** Frailty scales improve risk assessment when combined with other tools.\n\n**A. Ineligible.** Frailty informs shared decisions; it is not an automatic bar to surgery.\n**B. Low reserve, delirium, nonhome discharge.** These are the outcomes associated with the frailty phenotype.\n**C. Replaces other assessment.** Frailty scales work best combined with other risk-assessment tools.\n**D. Same outcomes.** The Edmonton scale better predicts complications and the Clinical Frailty Scale mortality and discharge.\n\nReference · Hazzard 8e, Ch. 27, pp. 372–373, Table 27-2.",
     "ref": "Hazzard 8e (marked) · p. 372",
     "images": [],
     "topic": 3,
@@ -48976,46 +48977,46 @@
     "topics": [],
     "label": "Source: Hazzard 8e (marked) · p. 372",
     "sourceChecked": {
-      "release": "v369",
-      "route": "round5-audit",
-      "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed.",
+      "release": "v671",
+      "route": "fix70a-book-check",
+      "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 27",
       "locator": "pp. 372–373, Table 27-2",
       "outcome": "VERIFIED",
-      "changedAt": "2026-11-30T07:00:00+00:00"
+      "changedAt": "2026-12-12T22:40:00+02:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Ineligible for elective hip surgery.** Frailty is a marker of heightened surgical vulnerability that informs shared decision-making and targeted optimization, not an automatic contraindication to elective orthopedic surgery."
+          "body": ". Ineligible.** Frailty informs shared decisions; it is not an automatic bar to surgery."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Low reserve, delirium, nonhome discharge.** Preoperative phenotypic frailty reflects diminished physiologic reserve and is strongly associated with postoperative delirium as well as increased complications, longer hospital stay, and discharge to a skilled nursing or assisted-living facility."
+          "body": ". Low reserve, delirium, nonhome discharge.** These are the outcomes associated with the frailty phenotype."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Replaces organ-specific risk stratification.** Frailty assessment improves perioperative risk prediction when combined with conventional cardiac, pulmonary, and functional evaluations rather than substituting for them."
+          "body": ". Replaces other assessment.** Frailty scales work best combined with other risk-assessment tools."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Predicts identical outcomes across scales.** Frailty instruments differ in their strongest outcome associations: the frailty phenotype is strongly linked to postoperative delirium, the Edmonton Frail Scale better predicts complications, and the Clinical Frailty Scale tends to be more strongly associated with mortality and nonhome discharge."
+          "body": ". Same outcomes.** The Edmonton scale better predicts complications and the Clinical Frailty Scale mortality and discharge."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**The physical frailty phenotype identifies reduced physiologic reserve.** At least three of five features establish frailty — unintentional loss of more than 4.5 kg in a year, weak grip, exhaustion, slow walking and low activity.\n"
+        "text": "**Frailty is low physiologic reserve, and preoperative frailty is associated with more complications, longer stay and discharge to a nursing or assisted-living facility; the phenotype scale is most strongly linked to postoperative delirium.** Frailty scales improve risk assessment when combined with other tools.\n"
       },
       {
         "options": [
@@ -49038,7 +49039,7 @@
         ]
       },
       {
-        "text": "\nTrap: Equating a positive frailty screen with surgical ineligibility confuses risk stratification for shared planning with an absolute ban on elective surgery.\n\nReference · Hazzard 8e, Ch. 27, pp. 372–373, Table 27-2; Ch. 42, pp. 619–620, Table 42-2"
+        "text": "\nReference · Hazzard 8e, Ch. 27, pp. 372–373, Table 27-2."
       }
     ],
     "content_changed": true
@@ -49698,19 +49699,19 @@
     "id": "mcq-d575e1dd00ec9aee80aa6548",
     "sourceIndex": 685,
     "kind": "practice",
-    "q": "A 74-year-old man with normal left ventricular systolic function is evaluated before cardiac surgery. He walks slowly, has lost skeletal muscle mass, reports exhaustion on minimal exertion, and has reduced daily activity. Which statement best applies to his preoperative risk evaluation?",
+    "q": "A 74-year-old man with normal systolic function is evaluated before cardiac surgery. He walks slowly, has lost muscle mass and tires on minimal exertion. Which statement applies to his risk evaluation?",
     "o": [
-      "Normal ventricular function outweighs slow gait when predicting cardiac surgical outcomes",
-      "Skeletal muscle loss affects mobility without influencing postoperative functional recovery",
-      "Adding frailty and gait measures to cardiac risk scores improves outcome discrimination",
-      "Chronological age under 80 years indicates preserved physiological reserve across organ systems"
+      "His normal ventricle outweighs his slow gait",
+      "His muscle loss affects mobility but not recovery",
+      "Adding frailty and gait measures improves prediction",
+      "His age below 80 shows preserved reserve"
     ],
     "c": 2,
     "accepted": [
       2
     ],
     "t": "Hazzard",
-    "explanation": "**Adding frailty and gait measures to cardiac risk scores improves postoperative outcome discrimination.** Slow gait, sarcopenia, exhaustion, and low activity reflect reduced whole-body physiological reserve even when ejection fraction is normal. Gait speed independently predicts mortality, complications, and facility discharge before cardiac surgery.\n\n**A. Normal ejection fraction outweighs slow gait.** Slow gait predicts surgical mortality and complications independently of ejection fraction.\n**B. Muscle loss spares postoperative recovery.** Sarcopenia impairs postoperative functional recovery and increases care facility discharge.\n**C. Combine frailty with cardiac scores.** Combining frailty and gait measures with cardiac scores improves outcome discrimination (pp. 372–373, 375).\n**D. Age under 80 guarantees reserve.** Physiological reserve varies widely across individuals and organ systems regardless of age.\n\nTrap: Normal systolic function feels reassuring, yet whole-body frailty independently drives surgical risk.",
+    "explanation": "**Slow gait speed measured before cardiac surgery independently predicts in-hospital mortality, major complications and discharge to a facility, and adding frailty measures to cardiac risk models improves discrimination.** Sarcopenia reduces the capacity to make a functional recovery.\n\n**A. Normal ventricle outweighs gait.** Gait speed is an independent predictor regardless of ventricular function.\n**B. Muscle loss spares recovery.** Sarcopenia decreases the capacity to make a functional recovery.\n**C. Add frailty and gait.** Frailty measures added to cardiac risk models improve discrimination.\n**D. Age below 80.** Physiologic reserve differs widely between older adults, whatever their age.\n\nReference · Hazzard 8e, Ch. 27, pp. 372–373, 375.",
     "ref": "Hazzard Ch 27 — PERIOPERATIVE CARE: EVALUATION AND MANAGEMENT",
     "images": [],
     "topic": 3,
@@ -49722,46 +49723,46 @@
       47
     ],
     "sourceChecked": {
-      "release": "v369",
-      "route": "round5-audit",
-      "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed.",
-      "locator": "pp. 372–373, 375",
+      "release": "v671",
+      "route": "fix70a-book-check",
+      "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 27",
+      "locator": "pp. 373, 375",
       "outcome": "VERIFIED",
-      "changedAt": "2026-11-30T07:00:00+00:00"
+      "changedAt": "2026-12-12T22:40:00+02:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Normal ejection fraction outweighs slow gait.** Slow gait predicts surgical mortality and complications independently of ejection fraction."
+          "body": ". Normal ventricle outweighs gait.** Gait speed is an independent predictor regardless of ventricular function."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Muscle loss spares postoperative recovery.** Sarcopenia impairs postoperative functional recovery and increases care facility discharge."
+          "body": ". Muscle loss spares recovery.** Sarcopenia decreases the capacity to make a functional recovery."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Combine frailty with cardiac scores.** Combining frailty and gait measures with cardiac scores improves outcome discrimination (pp. 372–373, 375)."
+          "body": ". Add frailty and gait.** Frailty measures added to cardiac risk models improve discrimination."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Age under 80 guarantees reserve.** Physiological reserve varies widely across individuals and organ systems regardless of age."
+          "body": ". Age below 80.** Physiologic reserve differs widely between older adults, whatever their age."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Adding frailty and gait measures to cardiac risk scores improves postoperative outcome discrimination.** Slow gait, sarcopenia, exhaustion, and low activity reflect reduced whole-body physiological reserve even when ejection fraction is normal. Gait speed independently predicts mortality, complications, and facility discharge before cardiac surgery.\n"
+        "text": "**Slow gait speed measured before cardiac surgery independently predicts in-hospital mortality, major complications and discharge to a facility, and adding frailty measures to cardiac risk models improves discrimination.** Sarcopenia reduces the capacity to make a functional recovery.\n"
       },
       {
         "options": [
@@ -49784,7 +49785,7 @@
         ]
       },
       {
-        "text": "\nTrap: Normal systolic function feels reassuring, yet whole-body frailty independently drives surgical risk."
+        "text": "\nReference · Hazzard 8e, Ch. 27, pp. 372–373, 375."
       }
     ],
     "content_changed": true
@@ -57557,19 +57558,19 @@
     "id": "mcq-b95b36fc494d36bd0f570bda",
     "sourceIndex": 770,
     "kind": "practice",
-    "q": "Which age-related cutaneous change directly accounts for a slower rate of surgical wound healing in older adults?",
+    "q": "An 83-year-old woman's surgical incision is healing slowly. Which age-related skin change directly accounts for this?",
     "o": [
-      "Reduced sebaceous gland secretion and drier epidermal surface",
-      "Reduced melanocyte density and uneven skin pigmentation",
-      "Reduced re-epithelialization and fewer dermal blood vessels",
-      "Reduced eccrine sweat gland activity and slower nail growth"
+      "Less sebum and a drier, rougher skin surface",
+      "Fewer melanocytes and uneven pigment",
+      "Slower re-epithelialization, fewer vessels",
+      "Less sweating and slower growth of the nails"
     ],
     "c": 2,
     "accepted": [
       2
     ],
     "t": "Hazzard",
-    "explanation": "**Slower re-epithelialization and fewer dermal blood vessels directly delay surgical wound healing in aging.** Incision closure requires epidermal resurfacing alongside dermal perfusion for oxygen and nutrient delivery. Preoperative weight loss and malnutrition further impair healing and raise infection and pressure injury risk.\n\n**A. Less sebum and dry skin.** Reduced sebaceous secretion causes surface dryness but does not govern incision closure.\n**B. Fewer melanocytes and uneven pigment.** Melanocyte decline alters skin pigmentation and sun sensitivity rather than tissue repair.\n**C. Slower re-epithelialization and fewer vessels.** Aging slows epidermal resurfacing and reduces dermal vessels needed for wound closure (p. 375).\n**D. Less sweat and nail growth.** Eccrine gland and nail changes affect thermoregulation and appendages rather than incision closure.\n\nTrap: All options describe aging skin, yet only epithelium and blood vessels close wounds.",
+    "explanation": "**Aging skin shows decreased re-epithelialization and fewer dermal blood vessels, and the significance for perioperative care is a slower rate of wound healing.** Weight loss before surgery also slows healing.\n\n**A. Dry skin.** Dryness does not govern incision closure.\n**B. Pigment changes.** Pigment changes do not affect wound repair.\n**C. Re-epithelialization and vessels.** These are the listed changes behind slower healing.\n**D. Sweat and nails.** These do not affect incision closure.\n\nReference · Hazzard 8e, Ch. 27, pp. 373, 375, Table 27-3.",
     "ref": "Hazzard Ch 27 — PERIOPERATIVE CARE: EVALUATION AND MANAGEMENT",
     "images": [],
     "topic": 38,
@@ -57578,46 +57579,46 @@
     "chapterTitle": "PERIOPERATIVE CARE: EVALUATION AND MANAGEMENT",
     "sourceType": "Hazzard practice",
     "sourceChecked": {
-      "release": "v369",
-      "route": "round5-audit",
-      "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed.",
+      "release": "v671",
+      "route": "fix70a-book-check",
+      "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 27",
       "locator": "p. 375, Table 27-3",
       "outcome": "VERIFIED",
-      "changedAt": "2026-11-30T07:00:00+00:00"
+      "changedAt": "2026-12-12T22:40:00+02:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Less sebum and dry skin.** Reduced sebaceous secretion causes surface dryness but does not govern incision closure."
+          "body": ". Dry skin.** Dryness does not govern incision closure."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Fewer melanocytes and uneven pigment.** Melanocyte decline alters skin pigmentation and sun sensitivity rather than tissue repair."
+          "body": ". Pigment changes.** Pigment changes do not affect wound repair."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Slower re-epithelialization and fewer vessels.** Aging slows epidermal resurfacing and reduces dermal vessels needed for wound closure (p. 375)."
+          "body": ". Re-epithelialization and vessels.** These are the listed changes behind slower healing."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Less sweat and nail growth.** Eccrine gland and nail changes affect thermoregulation and appendages rather than incision closure."
+          "body": ". Sweat and nails.** These do not affect incision closure."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Slower re-epithelialization and fewer dermal blood vessels directly delay surgical wound healing in aging.** Incision closure requires epidermal resurfacing alongside dermal perfusion for oxygen and nutrient delivery. Preoperative weight loss and malnutrition further impair healing and raise infection and pressure injury risk.\n"
+        "text": "**Aging skin shows decreased re-epithelialization and fewer dermal blood vessels, and the significance for perioperative care is a slower rate of wound healing.** Weight loss before surgery also slows healing.\n"
       },
       {
         "options": [
@@ -57640,7 +57641,7 @@
         ]
       },
       {
-        "text": "\nTrap: All options describe aging skin, yet only epithelium and blood vessels close wounds."
+        "text": "\nReference · Hazzard 8e, Ch. 27, pp. 373, 375, Table 27-3."
       }
     ],
     "content_changed": true
@@ -72217,19 +72218,19 @@
     "id": "mcq-220259a17e8cb2c80db75649",
     "sourceIndex": 929,
     "kind": "practice",
-    "q": "A 73-year-old man with diabetes, mild cognitive impairment, and newly diagnosed prostate cancer attends a preoperative geriatric assessment before radical prostatectomy. He lives with his working daughter and manages medications using a pillbox. HbA1c is 7.8%, blood pressure is 145/85, and medications are metformin 1000 mg twice daily, glipizide 10 mg daily, and lisinopril 20 mg daily. MMSE is 24/30 with impaired executive function. Which postoperative management plan best mitigates his heightened delirium risk?",
+    "q": "A 73-year-old man with diabetes and mild cognitive impairment (MMSE 24) is to have radical prostatectomy. Which postoperative plan best lowers his delirium risk?",
     "o": [
-      "Give nightly prophylactic benzodiazepines, restrict family visits, and withhold his sensory aids",
-      "Keep the urinary catheter for 72 hours, give as-needed analgesia, and postpone mobilization",
-      "Apply a sleep protocol, provide sensory aids and family visits, and reduce psychoactive drugs",
-      "Give chlorpromazine for mild agitation, enforce extended bed rest, and apply physical restraints"
+      "Nightly benzodiazepine, fewer family visits, no sensory aids",
+      "Catheter for 72 hours, as-needed analgesia, delayed mobilization",
+      "Sleep protocol, sensory aids, family visits, fewer psychoactive drugs",
+      "Chlorpromazine for agitation, bed rest and restraints"
     ],
     "c": 2,
     "accepted": [
       2
     ],
     "t": "Hazzard",
-    "explanation": "**Nonpharmacologic multicomponent bundles prevent postoperative delirium in high-risk older surgical adults.** Key measures include sleep hygiene, accessible sensory aids, family presence, early mobilization, prompt catheter removal, scheduled analgesia, and minimal psychoactive medications. No medication reliably prevents postoperative delirium.\n\n**A. Prophylactic benzodiazepines and isolation.** Benzodiazepines precipitate delirium rather than preventing confusion after surgery. Restricting family visits and withholding glasses or hearing aids worsens disorientation.\n**B. Prolonged catheter and PRN analgesia.** Unnecessary urinary catheters, delayed mobilization, and as-needed analgesia increase pain and delirium risk.\n**C. Multicomponent delirium prevention bundle.** Sleep protocols, sensory aids, family visits, and fewer psychoactive drugs prevent delirium (pp. 374, 378–379). Nonpharmacologic bundles directly reduce perioperative risk in patients with mild cognitive impairment.\n**D. Chlorpromazine, bed rest, and restraints.** Chlorpromazine carries potent anticholinergic effects that worsen confusion in older adults. Extended bed rest and restraints further increase agitation and functional decline.\n\nReference · Hazzard Ch 27 — PERIOPERATIVE CARE: EVALUATION AND MANAGEMENT.",
+    "explanation": "**Daily postoperative care for delirium includes pain control, an optimized environment (sleep protocol, few tethers, family at the bedside), accessible vision and hearing aids, catheter removal and minimizing psychoactive and potentially inappropriate drugs.** Cognitive impairment is a significant risk factor for postoperative delirium.\n\n**A. Benzodiazepine, isolation.** Psychoactive drugs are minimized, and family and sensory aids are encouraged.\n**B. Catheter, as-needed analgesia, delay.** Catheters are removed promptly, analgesia is given for anticipated needs, and mobilization is early.\n**C. Sleep, aids, family, fewer drugs.** These are the listed measures.\n**D. Chlorpromazine, restraints.** Low-potency drugs such as chlorpromazine should be avoided because of anticholinergic and arrhythmogenic effects.\n\nReference · Hazzard 8e, Ch. 27, pp. 374, 378–379, Table 27-4.",
     "ref": "Hazzard Ch 27 — PERIOPERATIVE CARE: EVALUATION AND MANAGEMENT",
     "images": [],
     "topic": 38,
@@ -72238,46 +72239,46 @@
     "chapterTitle": "PERIOPERATIVE CARE: EVALUATION AND MANAGEMENT",
     "sourceType": "Hazzard practice",
     "sourceChecked": {
-      "release": "v558",
-      "route": "v556-h8-option-balance",
-      "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed.",
-      "locator": "pp. 374, 378–379, Table 27-4",
+      "release": "v671",
+      "route": "fix70a-book-check",
+      "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 27",
+      "locator": "p. 378, Table 27-4",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-09T01:00:00+02:00"
+      "changedAt": "2026-12-12T22:40:00+02:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Prophylactic benzodiazepines and isolation.** Benzodiazepines precipitate delirium rather than preventing confusion after surgery. Restricting family visits and withholding glasses or hearing aids worsens disorientation."
+          "body": ". Benzodiazepine, isolation.** Psychoactive drugs are minimized, and family and sensory aids are encouraged."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Prolonged catheter and PRN analgesia.** Unnecessary urinary catheters, delayed mobilization, and as-needed analgesia increase pain and delirium risk."
+          "body": ". Catheter, as-needed analgesia, delay.** Catheters are removed promptly, analgesia is given for anticipated needs, and mobilization is early."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Multicomponent delirium prevention bundle.** Sleep protocols, sensory aids, family visits, and fewer psychoactive drugs prevent delirium (pp. 374, 378–379). Nonpharmacologic bundles directly reduce perioperative risk in patients with mild cognitive impairment."
+          "body": ". Sleep, aids, family, fewer drugs.** These are the listed measures."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Chlorpromazine, bed rest, and restraints.** Chlorpromazine carries potent anticholinergic effects that worsen confusion in older adults. Extended bed rest and restraints further increase agitation and functional decline."
+          "body": ". Chlorpromazine, restraints.** Low-potency drugs such as chlorpromazine should be avoided because of anticholinergic and arrhythmogenic effects."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Nonpharmacologic multicomponent bundles prevent postoperative delirium in high-risk older surgical adults.** Key measures include sleep hygiene, accessible sensory aids, family presence, early mobilization, prompt catheter removal, scheduled analgesia, and minimal psychoactive medications. No medication reliably prevents postoperative delirium.\n"
+        "text": "**Daily postoperative care for delirium includes pain control, an optimized environment (sleep protocol, few tethers, family at the bedside), accessible vision and hearing aids, catheter removal and minimizing psychoactive and potentially inappropriate drugs.** Cognitive impairment is a significant risk factor for postoperative delirium.\n"
       },
       {
         "options": [
@@ -72300,7 +72301,7 @@
         ]
       },
       {
-        "text": "\nReference · Hazzard Ch 27 — PERIOPERATIVE CARE: EVALUATION AND MANAGEMENT."
+        "text": "\nReference · Hazzard 8e, Ch. 27, pp. 374, 378–379, Table 27-4."
       }
     ],
     "content_changed": true
@@ -93829,19 +93830,19 @@
     "id": "mcq-e745d36d822fbba49f2bc43c",
     "sourceIndex": 1165,
     "kind": "practice",
-    "q": "An older woman taking apixaban is preparing for elective surgery. Which three factors guide how long the anticoagulant is withheld before the procedure?",
+    "q": "An older woman taking apixaban is to have elective surgery. Which factors decide how many days before surgery it is stopped?",
     "o": [
-      "Thrombosis risk, duration of therapy, and baseline hemoglobin",
-      "Thrombosis risk, surgical bleeding risk, and renal function",
-      "Surgical bleeding risk, baseline hemoglobin, and chronological age",
-      "Renal function, duration of therapy, and chronological age"
+      "Thrombosis risk, length of therapy and hemoglobin",
+      "Thrombosis risk, bleeding risk and kidney function",
+      "Bleeding risk, hemoglobin level and age",
+      "Kidney function, length of therapy and age"
     ],
     "c": 1,
     "accepted": [
       1
     ],
     "t": "Hazzard",
-    "explanation": "**Thrombosis risk, surgical bleeding risk, and renal function determine preoperative apixaban hold duration.** Direct oral anticoagulants have short half-lives and require no heparin bridging before elective operations. Apixaban is typically held one day for low bleeding risk and two days for high risk.\n\n**A. Thrombosis risk, duration, and hemoglobin.** Treatment duration and baseline hemoglobin never alter apixaban drug clearance.\n**B. Thrombosis, bleeding risk, and kidneys.** Thrombosis risk, procedural bleeding risk, and renal clearance balance clotting against bleeding (p. 380).\n**C. Bleeding risk, hemoglobin, and age.** Hemoglobin and chronological age omit both thrombotic indication and renal clearance.\n**D. Renal function, duration, and age.** Therapy duration and age omit procedural bleeding risk and thrombotic indication.\n\nTrap: Age and hemoglobin seem clinically relevant, yet neither determines anticoagulant washout duration.",
+    "explanation": "**Direct oral anticoagulants such as apixaban need no perioperative bridging because of their short half-lives, and they are stopped 1 to 4 days before surgery depending on the patient's thrombosis risk, the surgical bleeding risk and renal function.**\n\n**A. Includes hemoglobin and duration.** These are not the listed factors.\n**B. Thrombosis, bleeding, kidney.** These are the three listed factors.\n**C. Includes hemoglobin and age.** Thrombosis risk and kidney function are missing.\n**D. Includes duration and age.** Thrombosis and bleeding risk are missing.\n\nTrap: Warfarin is different: four doses are withheld so the INR falls below 1.5, with bridging in some patients.\n\nReference · Hazzard 8e, Ch. 27, p. 380.",
     "ref": "Hazzard Ch 27 — PERIOPERATIVE CARE: EVALUATION AND MANAGEMENT",
     "images": [],
     "topic": 38,
@@ -93850,46 +93851,46 @@
     "chapterTitle": "PERIOPERATIVE CARE: EVALUATION AND MANAGEMENT",
     "sourceType": "Hazzard practice",
     "sourceChecked": {
-      "release": "v369",
-      "route": "round5-audit",
-      "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed.",
+      "release": "v671",
+      "route": "fix70a-book-check",
+      "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 27",
       "locator": "p. 380",
       "outcome": "VERIFIED",
-      "changedAt": "2026-11-30T07:00:00+00:00"
+      "changedAt": "2026-12-12T22:40:00+02:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Thrombosis risk, duration, and hemoglobin.** Treatment duration and baseline hemoglobin never alter apixaban drug clearance."
+          "body": ". Includes hemoglobin and duration.** These are not the listed factors."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Thrombosis, bleeding risk, and kidneys.** Thrombosis risk, procedural bleeding risk, and renal clearance balance clotting against bleeding (p. 380)."
+          "body": ". Thrombosis, bleeding, kidney.** These are the three listed factors."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Bleeding risk, hemoglobin, and age.** Hemoglobin and chronological age omit both thrombotic indication and renal clearance."
+          "body": ". Includes hemoglobin and age.** Thrombosis risk and kidney function are missing."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Renal function, duration, and age.** Therapy duration and age omit procedural bleeding risk and thrombotic indication."
+          "body": ". Includes duration and age.** Thrombosis and bleeding risk are missing."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Thrombosis risk, surgical bleeding risk, and renal function determine preoperative apixaban hold duration.** Direct oral anticoagulants have short half-lives and require no heparin bridging before elective operations. Apixaban is typically held one day for low bleeding risk and two days for high risk.\n"
+        "text": "**Direct oral anticoagulants such as apixaban need no perioperative bridging because of their short half-lives, and they are stopped 1 to 4 days before surgery depending on the patient's thrombosis risk, the surgical bleeding risk and renal function.**\n"
       },
       {
         "options": [
@@ -93912,7 +93913,7 @@
         ]
       },
       {
-        "text": "\nTrap: Age and hemoglobin seem clinically relevant, yet neither determines anticoagulant washout duration."
+        "text": "\nTrap: Warfarin is different: four doses are withheld so the INR falls below 1.5, with bridging in some patients.\n\nReference · Hazzard 8e, Ch. 27, p. 380."
       }
     ],
     "content_changed": true
@@ -94747,19 +94748,19 @@
     "id": "mcq-e5c5254e7779bf98b5272109",
     "sourceIndex": 1175,
     "kind": "practice",
-    "q": "A 79-year-old woman with mild cognitive impairment, hypertension, and osteoarthritis undergoes hip replacement. She takes amlodipine 10 mg daily, acetaminophen 1 g three times daily, and diclofenac 75 mg twice daily. Creatinine is 1.8 mg/dL and creatinine clearance is 28 mL/min. Her preoperative CAM screen was negative; on the first postoperative day she is confused, picks at the sheets, and does not recognize her daughter. Which change follows the renal-function recommendation for NSAIDs in the 2023 AGS Beers Criteria?",
+    "q": "A 79-year-old woman takes diclofenac 75 mg twice daily for osteoarthritis and has a creatinine clearance of 28 mL/min before hip replacement. What should be done with the diclofenac?",
     "o": [
-      "Continue oral diclofenac while reducing each scheduled dose",
-      "Discontinue diclofenac because of its renal adverse effects",
-      "Switch diclofenac from oral to parenteral administration",
-      "Replace diclofenac with an oral COX-2 selective NSAID"
+      "Continue it at a lower dose",
+      "Stop it because of the renal risk",
+      "Switch it to a parenteral form",
+      "Replace it with a COX-2 selective NSAID"
     ],
     "c": 1,
     "accepted": [
       1
     ],
     "t": "AGS Beers 2023",
-    "explanation": "**Systemic NSAIDs like diclofenac must be stopped when creatinine clearance falls below 30 mL/min.** Beers Criteria advise avoiding nonselective NSAIDs and COX-2 inhibitors below that threshold to prevent acute kidney injury. Acetaminophen can continue for pain while clinicians evaluate her new postoperative delirium separately.\n\n**A. Continue diclofenac at lower dose.** Renal criteria require avoiding NSAIDs below 30 mL/min rather than reducing doses.\n**B. Discontinue diclofenac for renal safety.** Her clearance of 28 mL/min requires stopping diclofenac immediately (Harrison 22e, p. 1062).\n**C. Switch to parenteral diclofenac.** Oral and parenteral NSAIDs both carry identical renal avoidance warnings.\n**D. Replace with COX-2 selective NSAID.** COX-2 selective agents remain contraindicated below a clearance of 30 mL/min.\n\nTrap: COX-2 selectivity sounds gentler on organs, yet renal avoidance rules make no exception.",
+    "explanation": "**NSAIDs, nonselective and COX-2 selective, oral and parenteral, are to be avoided when creatinine clearance is below 30 mL/min because they may cause acute kidney injury and further loss of kidney function.**\n\n**A. Lower dose.** The recommendation below 30 mL/min is to avoid, not reduce.\n**B. Stop it.** Avoidance below 30 mL/min is the recommendation.\n**C. Parenteral form.** Parenteral NSAIDs are included in the avoidance.\n**D. COX-2 selective.** COX-2 selective NSAIDs are included in the avoidance.\n\nReference · AGS Beers Criteria 2023, J Am Geriatr Soc 2023;71:2052–2081, Table 6.",
     "ref": "AGS Beers Criteria 2023 — pp 2073",
     "images": [],
     "topic": 38,
@@ -94768,46 +94769,46 @@
     "chapterTitle": "PERIOPERATIVE CARE: EVALUATION AND MANAGEMENT",
     "sourceType": "Hazzard practice",
     "sourceChecked": {
-      "release": "v216",
-      "route": "audit",
-      "source": "American Geriatrics Society 2023 Updated AGS Beers Criteria",
-      "locator": "2073",
+      "release": "v671",
+      "route": "fix70a-book-check",
+      "source": "American Geriatrics Society 2023 Updated AGS Beers Criteria, J Am Geriatr Soc 2023;71(7):2052-2081",
+      "locator": "Beers 2023 Table 6",
       "outcome": "VERIFIED",
-      "changedAt": "2026-10-11T18:22:04.863896+03:00"
+      "changedAt": "2026-12-12T22:40:00+02:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Continue diclofenac at lower dose.** Renal criteria require avoiding NSAIDs below 30 mL/min rather than reducing doses."
+          "body": ". Lower dose.** The recommendation below 30 mL/min is to avoid, not reduce."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Discontinue diclofenac for renal safety.** Her clearance of 28 mL/min requires stopping diclofenac immediately (Harrison 22e, p. 1062)."
+          "body": ". Stop it.** Avoidance below 30 mL/min is the recommendation."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Switch to parenteral diclofenac.** Oral and parenteral NSAIDs both carry identical renal avoidance warnings."
+          "body": ". Parenteral form.** Parenteral NSAIDs are included in the avoidance."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Replace with COX-2 selective NSAID.** COX-2 selective agents remain contraindicated below a clearance of 30 mL/min."
+          "body": ". COX-2 selective.** COX-2 selective NSAIDs are included in the avoidance."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Systemic NSAIDs like diclofenac must be stopped when creatinine clearance falls below 30 mL/min.** Beers Criteria advise avoiding nonselective NSAIDs and COX-2 inhibitors below that threshold to prevent acute kidney injury. Acetaminophen can continue for pain while clinicians evaluate her new postoperative delirium separately.\n"
+        "text": "**NSAIDs, nonselective and COX-2 selective, oral and parenteral, are to be avoided when creatinine clearance is below 30 mL/min because they may cause acute kidney injury and further loss of kidney function.**\n"
       },
       {
         "options": [
@@ -94830,9 +94831,10 @@
         ]
       },
       {
-        "text": "\nTrap: COX-2 selectivity sounds gentler on organs, yet renal avoidance rules make no exception."
+        "text": "\nReference · AGS Beers Criteria 2023, J Am Geriatr Soc 2023;71:2052–2081, Table 6."
       }
-    ]
+    ],
+    "content_changed": true
   },
   {
     "id": "mcq-de9236913574dd00a0387f9f",
@@ -95021,19 +95023,19 @@
     "id": "mcq-21f98b80221ab1624394b3af",
     "sourceIndex": 1178,
     "kind": "practice",
-    "q": "During preoperative evaluation before major elective surgery, an 80-year-old man performs worse than expected on a Mini-Cog screen, suggesting previously unrecognized cognitive impairment. Which next step is most appropriate?",
+    "q": "Before major elective surgery, an 80-year-old man does worse than expected on a Mini-Cog screen, suggesting unrecognized cognitive impairment. What is the next step?",
     "o": [
-      "Select regional rather than general anesthesia to prevent postoperative cognitive complications",
-      "Cancel elective surgery because unrecognized cognitive impairment precludes informed consent",
-      "Conduct in-depth cognitive assessment and align risk discussions with goals and surrogates",
-      "Proceed with standard consent and initiate preoperative low-dose antipsychotic prophylaxis"
+      "Choose regional anesthesia to prevent cognitive problems",
+      "Cancel surgery, since he is unable to consent",
+      "Assess cognition and frame risks with his goals",
+      "Proceed with routine consent and start antipsychotic prophylaxis"
     ],
     "c": 2,
     "accepted": [
       2
     ],
     "t": "Hazzard",
-    "explanation": "**Unexpectedly poor preoperative cognitive screening warrants in-depth evaluation and goal-aligned risk discussion.** Preoperative cognitive impairment increases postoperative delirium, complications, prolonged stay, and mortality. Clinicians should assess decision-making capacity and involve surrogates when discussing surgical risks and benefits.\n\n**A. Regional over general anesthesia.** Neuraxial anesthesia does not prevent postoperative cognitive complications once baseline risks are controlled.\n**B. Cancel elective surgery.** Unrecognized cognitive impairment requires capacity assessment and shared decision-making rather than automatic cancellation. Surgery is canceled only if the patient or surrogate declines after understanding risks.\n**C. In-depth cognitive and goal assessment.** Further cognitive evaluation, capacity verification, and surrogate involvement guide meaningful perioperative risk discussions (pp. 374, 376–377, 379).\n**D. Standard consent and antipsychotics.** Proceeding with routine consent skips essential decision-making capacity verification after an abnormal screen.\n\nTrap: Abnormal preoperative cognitive screening prompts capacity assessment and shared planning, not automatic cancellation.",
+    "explanation": "**People who do worse than expected on cognitive screening, or have unrecognized impairment, need more in-depth assessment, so that surgical risks and benefits can be presented in the context of their health goals with input from any surrogate decision makers.** Dementia-level impairment predicts more complications, longer stay and institutional discharge.\n\n**A. Regional anesthesia.** Once risk factors are controlled for, anesthesia type does not predict outcomes.\n**B. Cancel.** The next step is assessment and shared discussion, not automatic cancellation.\n**C. In-depth assessment with goals.** This is the recommended response.\n**D. Routine consent, antipsychotics.** No single drug has an established record for delirium, and the abnormal screen needs follow-up.\n\nReference · Hazzard 8e, Ch. 27, pp. 374, 376, 379.",
     "ref": "Hazzard Ch 27 — PERIOPERATIVE CARE: EVALUATION AND MANAGEMENT",
     "images": [],
     "topic": 38,
@@ -95042,46 +95044,46 @@
     "chapterTitle": "PERIOPERATIVE CARE: EVALUATION AND MANAGEMENT",
     "sourceType": "Hazzard practice",
     "sourceChecked": {
-      "release": "v369",
-      "route": "round5-audit",
-      "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed.",
-      "locator": "pp. 374, 376–377, 379, Table 27-4",
+      "release": "v671",
+      "route": "fix70a-book-check",
+      "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 27",
+      "locator": "p. 374",
       "outcome": "VERIFIED",
-      "changedAt": "2026-11-30T07:00:00+00:00"
+      "changedAt": "2026-12-12T22:40:00+02:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Regional over general anesthesia.** Neuraxial anesthesia does not prevent postoperative cognitive complications once baseline risks are controlled."
+          "body": ". Regional anesthesia.** Once risk factors are controlled for, anesthesia type does not predict outcomes."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Cancel elective surgery.** Unrecognized cognitive impairment requires capacity assessment and shared decision-making rather than automatic cancellation. Surgery is canceled only if the patient or surrogate declines after understanding risks."
+          "body": ". Cancel.** The next step is assessment and shared discussion, not automatic cancellation."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". In-depth cognitive and goal assessment.** Further cognitive evaluation, capacity verification, and surrogate involvement guide meaningful perioperative risk discussions (pp. 374, 376–377, 379)."
+          "body": ". In-depth assessment with goals.** This is the recommended response."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Standard consent and antipsychotics.** Proceeding with routine consent skips essential decision-making capacity verification after an abnormal screen."
+          "body": ". Routine consent, antipsychotics.** No single drug has an established record for delirium, and the abnormal screen needs follow-up."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Unexpectedly poor preoperative cognitive screening warrants in-depth evaluation and goal-aligned risk discussion.** Preoperative cognitive impairment increases postoperative delirium, complications, prolonged stay, and mortality. Clinicians should assess decision-making capacity and involve surrogates when discussing surgical risks and benefits.\n"
+        "text": "**People who do worse than expected on cognitive screening, or have unrecognized impairment, need more in-depth assessment, so that surgical risks and benefits can be presented in the context of their health goals with input from any surrogate decision makers.** Dementia-level impairment predicts more complications, longer stay and institutional discharge.\n"
       },
       {
         "options": [
@@ -95104,7 +95106,7 @@
         ]
       },
       {
-        "text": "\nTrap: Abnormal preoperative cognitive screening prompts capacity assessment and shared planning, not automatic cancellation."
+        "text": "\nReference · Hazzard 8e, Ch. 27, pp. 374, 376, 379."
       }
     ],
     "content_changed": true
@@ -95572,19 +95574,19 @@
     "id": "mcq-f2ba0ed033d333e9d83ece7d",
     "sourceIndex": 1184,
     "kind": "practice",
-    "q": "An 84-year-old man considering elective surgery states that his main priority is maintaining independence in his daily hobbies at home. Which preoperative counseling approach best reflects geriatric shared decision making?",
+    "q": "An 84-year-old man considering elective surgery says his priority is staying independent in his hobbies at home. Which counseling approach fits?",
     "o": [
-      "Present surgery as restoring normalcy, emphasizing technical repair and anatomic outcomes",
-      "Discuss expected recovery time, everyday lifestyle impact, and potential rehabilitation needs",
-      "Center counseling on five-year survival rates, operative mortality, and long-term longevity",
-      "Limit clinic visits to the patient, deferring family discussions until postoperative care"
+      "Present surgery as fixing the problem and restoring normal",
+      "Discuss recovery time, daily impact and rehabilitation",
+      "Focus on 5-year survival and operative mortality",
+      "See him alone and involve family after surgery"
     ],
     "c": 1,
     "accepted": [
       1
     ],
     "t": "Hazzard",
-    "explanation": "**Geriatric shared decision making links surgical options to personal goals by discussing recovery and function.** Presenting surgery merely as fixing anatomy obscures daily lifestyle trade-offs that matter most to older adults. Involving family early also supports realistic planning for home care and rehabilitation.\n\n**A. Fix-it model emphasizing anatomic repair.** Framing surgery purely as anatomic repair hides daily functional trade-offs.\n**B. Discuss recovery, lifestyle, and rehabilitation.** Discussing recovery time, daily lifestyle impact, and rehabilitation aligns counseling with independence (pp. 371–372, 376–377).\n**C. Center counseling on survival statistics.** Focusing on five-year survival sidelines daily independence and quality of life.\n**D. Defer family discussions until afterward.** Delaying family involvement weakens preoperative shared decision making for major surgery.\n\nReference · Hazzard Ch 27 — PERIOPERATIVE CARE: EVALUATION AND MANAGEMENT.",
+    "explanation": "**The fix-it model, presenting surgery as restoring normalcy, may not explain its real value or its effect on someone's lifestyle; shared decision making discusses longer recovery, quality of life and possible intermediate care.** Having someone accompany the patient to visits is recommended.\n\n**A. Fix-it model.** It may not fully explain the effect of surgery on his lifestyle.\n**B. Recovery, lifestyle, rehabilitation.** This links the surgery to what matters most to him.\n**C. Survival focus.** Shorter-term goals such as quality of life may matter more to older patients.\n**D. Family later.** Having someone accompany him to visits is recommended.\n\nReference · Hazzard 8e, Ch. 27, pp. 372, 376–377.",
     "ref": "Hazzard Ch 27 — PERIOPERATIVE CARE: EVALUATION AND MANAGEMENT",
     "images": [],
     "topic": 38,
@@ -95593,46 +95595,46 @@
     "chapterTitle": "PERIOPERATIVE CARE: EVALUATION AND MANAGEMENT",
     "sourceType": "Hazzard practice",
     "sourceChecked": {
-      "release": "v558",
-      "route": "v556-h8-option-balance",
-      "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed.",
-      "locator": "pp. 371–372, 376–377",
+      "release": "v671",
+      "route": "fix70a-book-check",
+      "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 27",
+      "locator": "pp. 372, 376",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-09T01:00:00+02:00"
+      "changedAt": "2026-12-12T22:40:00+02:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Fix-it model emphasizing anatomic repair.** Framing surgery purely as anatomic repair hides daily functional trade-offs."
+          "body": ". Fix-it model.** It may not fully explain the effect of surgery on his lifestyle."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Discuss recovery, lifestyle, and rehabilitation.** Discussing recovery time, daily lifestyle impact, and rehabilitation aligns counseling with independence (pp. 371–372, 376–377)."
+          "body": ". Recovery, lifestyle, rehabilitation.** This links the surgery to what matters most to him."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Center counseling on survival statistics.** Focusing on five-year survival sidelines daily independence and quality of life."
+          "body": ". Survival focus.** Shorter-term goals such as quality of life may matter more to older patients."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Defer family discussions until afterward.** Delaying family involvement weakens preoperative shared decision making for major surgery."
+          "body": ". Family later.** Having someone accompany him to visits is recommended."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Geriatric shared decision making links surgical options to personal goals by discussing recovery and function.** Presenting surgery merely as fixing anatomy obscures daily lifestyle trade-offs that matter most to older adults. Involving family early also supports realistic planning for home care and rehabilitation.\n"
+        "text": "**The fix-it model, presenting surgery as restoring normalcy, may not explain its real value or its effect on someone's lifestyle; shared decision making discusses longer recovery, quality of life and possible intermediate care.** Having someone accompany the patient to visits is recommended.\n"
       },
       {
         "options": [
@@ -95655,7 +95657,7 @@
         ]
       },
       {
-        "text": "\nReference · Hazzard Ch 27 — PERIOPERATIVE CARE: EVALUATION AND MANAGEMENT."
+        "text": "\nReference · Hazzard 8e, Ch. 27, pp. 372, 376–377."
       }
     ],
     "content_changed": true
@@ -104962,19 +104964,19 @@
     "id": "mcq-e33ee7aeba4e646c8778e4e6",
     "sourceIndex": 1286,
     "kind": "practice",
-    "q": "A 77-year-old man with diabetes is preparing for elective abdominal surgery. Why is careful perioperative blood-glucose monitoring emphasized in older surgical patients?",
+    "q": "A 77-year-old man with diabetes is to have elective abdominal surgery. Why is careful perioperative glucose monitoring stressed?",
     "o": [
-      "Surgical stress commonly triggers excessive insulin release and hypoglycemia",
-      "Hyperglycemia is the primary driver of postoperative atrial fibrillation",
-      "Impaired glucose regulation and stress hyperglycemia increase infection risk",
-      "Elevated perioperative glucose directly accelerates acute tubular necrosis"
+      "Surgical stress usually causes excess insulin and hypoglycemia",
+      "High glucose is the main driver of postoperative atrial fibrillation",
+      "Impaired regulation and stress hyperglycemia may raise infection risk",
+      "High glucose directly causes acute tubular necrosis"
     ],
     "c": 2,
     "accepted": [
       2
     ],
     "t": "Hazzard",
-    "explanation": "**Impaired glucose regulation and surgical stress hyperglycemia increase postoperative infection risk in older adults.** Aging combines insulin resistance with blunted insulin secretion, raising perioperative blood glucose. Practice targets 100 to 180 mg/dL using short-acting insulin because overly tight control causes hypoglycemia.\n\n**A. Surgical stress causes insulin excess.** Surgical stress raises blood glucose by opposing insulin action. Perioperative hypoglycemia usually stems from overly aggressive insulin dosing.\n**B. Hyperglycemia drives atrial fibrillation.** Age and surgical type primarily predict postoperative atrial fibrillation. Infection, hypotension, hypoxia, and electrolyte shifts often trigger arrhythmias.\n**C. Impaired regulation increases infection risk.** Stress hyperglycemia impairs host defenses and increases postoperative infection risk (pp. 375–376, 380).\n**D. Glucose directly drives tubular necrosis.** Dehydration, hypotension, fluid shifts, and nephrotoxins cause postoperative acute tubular necrosis.\n\nTrap: Every option lists real postoperative complications, yet stress hyperglycemia specifically raises infection risk.",
+    "explanation": "**Impaired glucose regulation and a risk of stress hyperglycemia are common in older patients and may increase infection risk, so careful perioperative glucose control may have important benefits.** Age brings insulin resistance and impaired insulin secretion.\n\n**A. Excess insulin.** Insulin secretion is impaired, not excessive.\n**B. Atrial fibrillation.** Age and type of surgery are the strong predictors of postoperative atrial fibrillation.\n**C. Infection risk.** This is the stated reason for careful monitoring.\n**D. Tubular necrosis.** Dehydration, fluid shifts, hypotension and hypovolemia are linked to acute tubular necrosis.\n\nReference · Hazzard 8e, Ch. 27, pp. 375–376, 380, Table 27-3.",
     "ref": "Hazzard Ch 27 — PERIOPERATIVE CARE: EVALUATION AND MANAGEMENT",
     "images": [],
     "topic": 38,
@@ -104983,46 +104985,46 @@
     "chapterTitle": "PERIOPERATIVE CARE: EVALUATION AND MANAGEMENT",
     "sourceType": "Hazzard practice",
     "sourceChecked": {
-      "release": "v369",
-      "route": "round5-audit",
-      "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed.",
-      "locator": "pp. 375–376, 380, Table 27-3",
+      "release": "v671",
+      "route": "fix70a-book-check",
+      "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 27",
+      "locator": "p. 376",
       "outcome": "VERIFIED",
-      "changedAt": "2026-11-30T07:00:00+00:00"
+      "changedAt": "2026-12-12T22:40:00+02:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Surgical stress causes insulin excess.** Surgical stress raises blood glucose by opposing insulin action. Perioperative hypoglycemia usually stems from overly aggressive insulin dosing."
+          "body": ". Excess insulin.** Insulin secretion is impaired, not excessive."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Hyperglycemia drives atrial fibrillation.** Age and surgical type primarily predict postoperative atrial fibrillation. Infection, hypotension, hypoxia, and electrolyte shifts often trigger arrhythmias."
+          "body": ". Atrial fibrillation.** Age and type of surgery are the strong predictors of postoperative atrial fibrillation."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Impaired regulation increases infection risk.** Stress hyperglycemia impairs host defenses and increases postoperative infection risk (pp. 375–376, 380)."
+          "body": ". Infection risk.** This is the stated reason for careful monitoring."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Glucose directly drives tubular necrosis.** Dehydration, hypotension, fluid shifts, and nephrotoxins cause postoperative acute tubular necrosis."
+          "body": ". Tubular necrosis.** Dehydration, fluid shifts, hypotension and hypovolemia are linked to acute tubular necrosis."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Impaired glucose regulation and surgical stress hyperglycemia increase postoperative infection risk in older adults.** Aging combines insulin resistance with blunted insulin secretion, raising perioperative blood glucose. Practice targets 100 to 180 mg/dL using short-acting insulin because overly tight control causes hypoglycemia.\n"
+        "text": "**Impaired glucose regulation and a risk of stress hyperglycemia are common in older patients and may increase infection risk, so careful perioperative glucose control may have important benefits.** Age brings insulin resistance and impaired insulin secretion.\n"
       },
       {
         "options": [
@@ -105045,7 +105047,7 @@
         ]
       },
       {
-        "text": "\nTrap: Every option lists real postoperative complications, yet stress hyperglycemia specifically raises infection risk."
+        "text": "\nReference · Hazzard 8e, Ch. 27, pp. 375–376, 380, Table 27-3."
       }
     ],
     "content_changed": true
@@ -109021,19 +109023,19 @@
     "id": "mcq-ce23df97d229793809472d41",
     "sourceIndex": 1330,
     "kind": "practice",
-    "q": "How should slow gait speed be used in a preoperative assessment?",
+    "q": "A 79-year-old woman walks slowly at her preoperative visit. How should her gait speed be used?",
     "o": [
-      "To identify heart disease as the cause of the walking difficulty",
-      "To determine that the patient is unsuitable for surgery",
-      "To refine surgical risk and identify a need for further assessment",
-      "To replace the remaining assessment of the patient's functional status"
+      "To show that heart disease causes her slowness",
+      "To decide that she is unsuitable for surgery",
+      "To refine her risk and flag further assessment",
+      "To replace the rest of her functional assessment"
     ],
     "c": 2,
     "accepted": [
       2
     ],
     "t": "Hazzard",
-    "explanation": "**Slow gait speed refines surgical risk estimates and flags patients needing deeper presurgical evaluation.** Before cardiac surgery, gait speed independently predicts in-hospital mortality, major complications, and facility discharge. Clinicians still perform direct functional screening for daily activities rather than treating gait alone as diagnostic.\n\n**A. Identify cardiac cause of difficulty.** Musculoskeletal, neurologic, and systemic conditions also slow walking. Slow gait cannot pinpoint heart disease without targeted cardiac testing.\n**B. Declare patient unsuitable for surgery.** No single frailty marker disqualifies an older adult from surgery.\n**C. Refine risk and guide assessment.** Slow gait sharpens preoperative risk estimates and identifies candidates for thorough evaluation (pp. 373–374).\n**D. Replace remaining functional status assessment.** Gait speed does not measure self-care or household independence. Clinicians still ask functional screening questions and assess daily living activities.\n\nTrap: Strong predictors seem decisive, yet gait speed only refines risk and triggers evaluation.",
+    "explanation": "**Because many factors affect walking, gait speed should be used to refine estimates of surgical risk and to identify those who may need more in-depth presurgical evaluation.** Before cardiac surgery it independently predicts mortality, complications and facility discharge.\n\n**A. Heart disease.** Many factors other than heart disease slow walking.\n**B. Unsuitable.** No single measure decides suitability.\n**C. Refine and flag.** This is the recommended use.\n**D. Replace functional review.** Functional status is still assessed, for example with the four-question screen.\n\nReference · Hazzard 8e, Ch. 27, pp. 373–374.",
     "ref": "Hazzard Ch 27 — PERIOPERATIVE CARE: EVALUATION AND MANAGEMENT",
     "images": [],
     "topic": 38,
@@ -109042,46 +109044,46 @@
     "chapterTitle": "PERIOPERATIVE CARE: EVALUATION AND MANAGEMENT",
     "sourceType": "Hazzard practice",
     "sourceChecked": {
-      "release": "v369",
-      "route": "round5-audit",
-      "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed.",
-      "locator": "pp. 373–374",
+      "release": "v671",
+      "route": "fix70a-book-check",
+      "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 27",
+      "locator": "p. 373",
       "outcome": "VERIFIED",
-      "changedAt": "2026-11-30T07:00:00+00:00"
+      "changedAt": "2026-12-12T22:40:00+02:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Identify cardiac cause of difficulty.** Musculoskeletal, neurologic, and systemic conditions also slow walking. Slow gait cannot pinpoint heart disease without targeted cardiac testing."
+          "body": ". Heart disease.** Many factors other than heart disease slow walking."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Declare patient unsuitable for surgery.** No single frailty marker disqualifies an older adult from surgery."
+          "body": ". Unsuitable.** No single measure decides suitability."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Refine risk and guide assessment.** Slow gait sharpens preoperative risk estimates and identifies candidates for thorough evaluation (pp. 373–374)."
+          "body": ". Refine and flag.** This is the recommended use."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Replace remaining functional status assessment.** Gait speed does not measure self-care or household independence. Clinicians still ask functional screening questions and assess daily living activities."
+          "body": ". Replace functional review.** Functional status is still assessed, for example with the four-question screen."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Slow gait speed refines surgical risk estimates and flags patients needing deeper presurgical evaluation.** Before cardiac surgery, gait speed independently predicts in-hospital mortality, major complications, and facility discharge. Clinicians still perform direct functional screening for daily activities rather than treating gait alone as diagnostic.\n"
+        "text": "**Because many factors affect walking, gait speed should be used to refine estimates of surgical risk and to identify those who may need more in-depth presurgical evaluation.** Before cardiac surgery it independently predicts mortality, complications and facility discharge.\n"
       },
       {
         "options": [
@@ -109104,9 +109106,10 @@
         ]
       },
       {
-        "text": "\nTrap: Strong predictors seem decisive, yet gait speed only refines risk and triggers evaluation."
+        "text": "\nReference · Hazzard 8e, Ch. 27, pp. 373–374."
       }
-    ]
+    ],
+    "content_changed": true
   },
   {
     "id": "mcq-a7174befb3bbc104a0f6fe64",
@@ -151806,19 +151809,19 @@
     "id": "mcq-5b70fb1bec45662cb628c01d",
     "sourceIndex": 1794,
     "kind": "practice",
-    "q": "An 82-year-old woman undergoing preoperative evaluation has an elevated Clinical Frailty Scale score. How should this information be used?",
+    "q": "An 82-year-old woman has a high Clinical Frailty Scale score at her preoperative evaluation. How should this be used?",
     "o": [
-      "As a global measure replacing cardiac and pulmonary surgical-risk assessment",
-      "As a measure with uniform predictive performance across surgical outcomes",
-      "As a research measure adding little to clinical surgical-risk assessment",
-      "As additional information on mortality and nonhome discharge risk"
+      "In place of cardiac and pulmonary risk assessment",
+      "As a scale that predicts every outcome equally",
+      "As a research tool of little clinical value",
+      "As added data on mortality and discharge"
     ],
     "c": 3,
     "accepted": [
       3
     ],
     "t": "Hazzard",
-    "explanation": "**The Clinical Frailty Scale adds prognostic information on mortality and nonhome surgical discharge.** Different frailty tools predict distinct outcomes, with the frailty phenotype linked to delirium and the Edmonton Frail Scale to complications. Combining frailty assessment with standard organ-specific tools improves overall surgical risk stratification.\n\n**A. Replaces cardiac and pulmonary assessment.** Frailty tools supplement organ-specific cardiac and pulmonary evaluations rather than replacing them.\n**B. Uniform prediction across outcomes.** Frailty instruments differ in what outcomes they predict best after surgery. Phenotype models emphasize delirium, whereas the Clinical Frailty Scale highlights mortality and disposition.\n**C. Research tool with minimal value.** Any licensed clinician can apply the Clinical Frailty Scale at the bedside.\n**D. Predicts mortality and nonhome discharge.** Elevated Clinical Frailty Scale scores strongly predict postoperative death and facility discharge (p. 373).\n\nTrap: The frailty phenotype is mainly a research tool, not the Clinical Frailty Scale.",
+    "explanation": "**The Clinical Frailty Scale tends to be more strongly associated with mortality and with discharge to places other than home, while the phenotype scale relates to delirium and the Edmonton scale to complications.** Selected frailty scales improve risk assessment when combined with other tools.\n\n**A. Replaces other assessment.** Frailty scales work best combined with other risk tools.\n**B. Equal for all outcomes.** Different scales predict different outcomes best.\n**C. Research tool.** It is the phenotype scale that is used more for research; the Clinical Frailty Scale can be used by licensed clinicians.\n**D. Mortality and nonhome discharge.** These are its associated outcomes.\n\nReference · Hazzard 8e, Ch. 27, pp. 373, 379, Table 27-2.",
     "ref": "Hazzard Ch 27 — PERIOPERATIVE CARE: EVALUATION AND MANAGEMENT",
     "images": [],
     "topic": 38,
@@ -151827,46 +151830,46 @@
     "chapterTitle": "PERIOPERATIVE CARE: EVALUATION AND MANAGEMENT",
     "sourceType": "Hazzard practice",
     "sourceChecked": {
-      "release": "v369",
-      "route": "round5-audit",
-      "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed.",
+      "release": "v671",
+      "route": "fix70a-book-check",
+      "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 27",
       "locator": "p. 373, Table 27-2",
       "outcome": "VERIFIED",
-      "changedAt": "2026-11-30T07:00:00+00:00"
+      "changedAt": "2026-12-12T22:40:00+02:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Replaces cardiac and pulmonary assessment.** Frailty tools supplement organ-specific cardiac and pulmonary evaluations rather than replacing them."
+          "body": ". Replaces other assessment.** Frailty scales work best combined with other risk tools."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Uniform prediction across outcomes.** Frailty instruments differ in what outcomes they predict best after surgery. Phenotype models emphasize delirium, whereas the Clinical Frailty Scale highlights mortality and disposition."
+          "body": ". Equal for all outcomes.** Different scales predict different outcomes best."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Research tool with minimal value.** Any licensed clinician can apply the Clinical Frailty Scale at the bedside."
+          "body": ". Research tool.** It is the phenotype scale that is used more for research; the Clinical Frailty Scale can be used by licensed clinicians."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Predicts mortality and nonhome discharge.** Elevated Clinical Frailty Scale scores strongly predict postoperative death and facility discharge (p. 373)."
+          "body": ". Mortality and nonhome discharge.** These are its associated outcomes."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**The Clinical Frailty Scale adds prognostic information on mortality and nonhome surgical discharge.** Different frailty tools predict distinct outcomes, with the frailty phenotype linked to delirium and the Edmonton Frail Scale to complications. Combining frailty assessment with standard organ-specific tools improves overall surgical risk stratification.\n"
+        "text": "**The Clinical Frailty Scale tends to be more strongly associated with mortality and with discharge to places other than home, while the phenotype scale relates to delirium and the Edmonton scale to complications.** Selected frailty scales improve risk assessment when combined with other tools.\n"
       },
       {
         "options": [
@@ -151889,9 +151892,10 @@
         ]
       },
       {
-        "text": "\nTrap: The frailty phenotype is mainly a research tool, not the Clinical Frailty Scale."
+        "text": "\nReference · Hazzard 8e, Ch. 27, pp. 373, 379, Table 27-2."
       }
-    ]
+    ],
+    "content_changed": true
   },
   {
     "id": "mcq-7919554f728bb3d43c7118a9",
@@ -171581,19 +171585,19 @@
     "id": "mcq-257caaf8b07a067d1ffb5495",
     "sourceIndex": 2011,
     "kind": "practice",
-    "q": "An 85-year-old woman with mild dementia is hemodynamically stable and asymptomatic after hip fracture repair, with a postoperative hemoglobin of 9.2 g/dL. Which transfusion strategy is most appropriate?",
+    "q": "An 85-year-old woman with mild dementia is stable and has no symptoms after hip fracture repair. Her hemoglobin is 9.2 g/dL. What is the right transfusion plan?",
     "o": [
-      "Withhold transfusion and reserve red cells for symptoms or hemoglobin below 7 g/dL",
-      "Withhold transfusion until hemoglobin drops below 5 g/dL even if symptoms develop",
-      "Transfuse red cells now to keep postoperative hemoglobin at or above 10 g/dL",
-      "Transfuse red cells now because hip surgery requires hemoglobin above 9.5 g/dL"
+      "No transfusion unless symptoms or below 7 g/dL",
+      "No transfusion until below 5 g/dL even with symptoms",
+      "Transfuse now to keep hemoglobin at 10 g/dL or more",
+      "Transfuse now to keep hemoglobin above 9.5 g/dL"
     ],
     "c": 0,
     "accepted": [
       0
     ],
     "t": "Hazzard",
-    "explanation": "**Restrictive red cell transfusion is reserved for symptomatic anemia or hemoglobin below 7 g/dL.** Hemodynamically stable orthopedic patients may use a threshold of 8 g/dL, whereas liberal targets of 9 to 10 g/dL show no outcome benefit. An asymptomatic patient at 9.2 g/dL needs observation rather than transfusion.\n\n**A. Withhold unless symptomatic or <7 g/dL.** A stable, asymptomatic patient with hemoglobin of 9.2 g/dL needs no red cells (p. 380).\n**B. Withhold until below 5 g/dL.** Anemic symptoms require transfusion regardless of level, and 5 g/dL is dangerously low.\n**C. Transfuse to keep >=10 g/dL.** Liberal transfusion targets of 10 g/dL add exposure without improving patient-important outcomes.\n**D. Transfuse for hip threshold >9.5 g/dL.** Orthopedic surgery guidelines do not require maintaining hemoglobin above 9.5 g/dL.\n\nTrap: Asymptomatic surgical patients above 8 g/dL need no red cell transfusion.",
+    "explanation": "**Hemoglobin often falls after major surgery, and transfusions should be reserved for patients with symptoms and possibly those with levels below 7 g/dL.** An asymptomatic, stable patient at 9.2 g/dL does not need transfusion.\n\n**A. Reserve for symptoms or below 7.** This follows the restrictive approach.\n**B. Wait until below 5.** Symptoms are an indication for transfusion at any level.\n**C. Keep at 10.** Transfusion is not used to reach a fixed target in asymptomatic patients.\n**D. Keep above 9.5.** No such threshold is recommended.\n\nTrap: Intravenous iron before hip and knee replacement in anemic patients reduced the need for transfusion in small trials.\n\nReference · Hazzard 8e, Ch. 27, p. 380.",
     "ref": "Hazzard Ch 27 — PERIOPERATIVE CARE: EVALUATION AND MANAGEMENT",
     "images": [],
     "topic": 38,
@@ -171605,46 +171609,46 @@
       48
     ],
     "sourceChecked": {
-      "release": "v369",
-      "route": "round5-audit",
-      "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed.",
+      "release": "v671",
+      "route": "fix70a-book-check",
+      "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 27",
       "locator": "p. 380",
       "outcome": "VERIFIED",
-      "changedAt": "2026-11-30T07:00:00+00:00"
+      "changedAt": "2026-12-12T22:40:00+02:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Withhold unless symptomatic or <7 g/dL.** A stable, asymptomatic patient with hemoglobin of 9.2 g/dL needs no red cells (p. 380)."
+          "body": ". Reserve for symptoms or below 7.** This follows the restrictive approach."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Withhold until below 5 g/dL.** Anemic symptoms require transfusion regardless of level, and 5 g/dL is dangerously low."
+          "body": ". Wait until below 5.** Symptoms are an indication for transfusion at any level."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Transfuse to keep >=10 g/dL.** Liberal transfusion targets of 10 g/dL add exposure without improving patient-important outcomes."
+          "body": ". Keep at 10.** Transfusion is not used to reach a fixed target in asymptomatic patients."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Transfuse for hip threshold >9.5 g/dL.** Orthopedic surgery guidelines do not require maintaining hemoglobin above 9.5 g/dL."
+          "body": ". Keep above 9.5.** No such threshold is recommended."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Restrictive red cell transfusion is reserved for symptomatic anemia or hemoglobin below 7 g/dL.** Hemodynamically stable orthopedic patients may use a threshold of 8 g/dL, whereas liberal targets of 9 to 10 g/dL show no outcome benefit. An asymptomatic patient at 9.2 g/dL needs observation rather than transfusion.\n"
+        "text": "**Hemoglobin often falls after major surgery, and transfusions should be reserved for patients with symptoms and possibly those with levels below 7 g/dL.** An asymptomatic, stable patient at 9.2 g/dL does not need transfusion.\n"
       },
       {
         "options": [
@@ -171667,7 +171671,7 @@
         ]
       },
       {
-        "text": "\nTrap: Asymptomatic surgical patients above 8 g/dL need no red cell transfusion."
+        "text": "\nTrap: Intravenous iron before hip and knee replacement in anemic patients reduced the need for transfusion in small trials.\n\nReference · Hazzard 8e, Ch. 27, p. 380."
       }
     ],
     "content_changed": true
@@ -252795,19 +252799,19 @@
     "id": "mcq-7bc64cabbc6021884c23286e",
     "sourceIndex": 4735,
     "kind": "practice",
-    "q": "Why can a serum creatinine value within the reference interval conceal limited renal reserve in a frail older surgical patient?",
+    "q": "A frail 86-year-old surgical patient has a serum creatinine within the normal range. Why can this hide limited renal reserve?",
     "o": [
-      "Higher muscle turnover increases the measured serum level",
-      "Reduced liver albumin production lowers glomerular filtration pressure",
-      "Low skeletal muscle mass reduces endogenous creatinine production",
-      "Chronic diuretic exposure directly suppresses creatinine generation"
+      "Higher muscle turnover raises the creatinine",
+      "Low albumin lowers filtration pressure",
+      "Low muscle mass reduces creatinine production",
+      "Diuretics suppress creatinine production"
     ],
     "c": 2,
     "accepted": [
       2
     ],
     "t": "Hazzard",
-    "explanation": "**Low muscle mass lowers creatinine production, allowing normal serum creatinine to mask renal impairment.** Steady-state serum creatinine reflects both muscle generation and glomerular filtration. Estimated glomerular filtration rate or creatinine clearance should guide perioperative medication dosing rather than serum creatinine alone.\n\n**A. Higher muscle turnover raises creatinine.** Higher muscle turnover raises serum creatinine, revealing rather than hiding kidney dysfunction.\n**B. Low albumin lowers filtration pressure.** Reduced hepatic albumin synthesis does not explain normal creatinine despite poor kidney function.\n**C. Low muscle mass lowers creatinine.** Reduced skeletal muscle mass generates less endogenous creatinine despite declining glomerular filtration (pp. 375–376).\n**D. Diuretics suppress creatinine generation.** Diuretics do not inhibit muscular creatinine synthesis in the body. Volume depletion from diuretics lowers renal perfusion and raises acute tubular necrosis risk.\n\nTrap: A normal serum creatinine reflects low muscle mass as much as healthy kidneys.",
+    "explanation": "**The age-associated reduction in skeletal muscle reduces creatinine production, so the serum creatinine often does not reflect reduced renal function.** A reduced creatinine clearance is therefore not always apparent.\n\n**A. Higher turnover.** More muscle turnover would raise the creatinine, not hide disease.\n**B. Low albumin.** Albumin is not the explanation given.\n**C. Low muscle mass.** Less muscle produces less creatinine.\n**D. Diuretics.** Diuretics do not suppress creatinine production.\n\nReference · Hazzard 8e, Ch. 27, pp. 375–376, Table 27-3.",
     "ref": "Hazzard 8e Ch 27 · p376",
     "images": [],
     "topic": 38,
@@ -252818,12 +252822,12 @@
     "source": "drill",
     "drillNumber": 6,
     "sourceChecked": {
-      "release": "v369",
-      "route": "round5-audit",
-      "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed.",
-      "locator": "pp. 375–376, Table 27-3",
+      "release": "v671",
+      "route": "fix70a-book-check",
+      "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 27",
+      "locator": "p. 376",
       "outcome": "VERIFIED",
-      "changedAt": "2026-11-30T07:00:00+00:00"
+      "changedAt": "2026-12-12T22:40:00+02:00"
     },
     "content_changed": true,
     "optionRationales": [
@@ -252831,34 +252835,34 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Higher muscle turnover raises creatinine.** Higher muscle turnover raises serum creatinine, revealing rather than hiding kidney dysfunction."
+          "body": ". Higher turnover.** More muscle turnover would raise the creatinine, not hide disease."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Low albumin lowers filtration pressure.** Reduced hepatic albumin synthesis does not explain normal creatinine despite poor kidney function."
+          "body": ". Low albumin.** Albumin is not the explanation given."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Low muscle mass lowers creatinine.** Reduced skeletal muscle mass generates less endogenous creatinine despite declining glomerular filtration (pp. 375–376)."
+          "body": ". Low muscle mass.** Less muscle produces less creatinine."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Diuretics suppress creatinine generation.** Diuretics do not inhibit muscular creatinine synthesis in the body. Volume depletion from diuretics lowers renal perfusion and raises acute tubular necrosis risk."
+          "body": ". Diuretics.** Diuretics do not suppress creatinine production."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Low muscle mass lowers creatinine production, allowing normal serum creatinine to mask renal impairment.** Steady-state serum creatinine reflects both muscle generation and glomerular filtration. Estimated glomerular filtration rate or creatinine clearance should guide perioperative medication dosing rather than serum creatinine alone.\n"
+        "text": "**The age-associated reduction in skeletal muscle reduces creatinine production, so the serum creatinine often does not reflect reduced renal function.** A reduced creatinine clearance is therefore not always apparent.\n"
       },
       {
         "options": [
@@ -252881,7 +252885,7 @@
         ]
       },
       {
-        "text": "\nTrap: A normal serum creatinine reflects low muscle mass as much as healthy kidneys."
+        "text": "\nReference · Hazzard 8e, Ch. 27, pp. 375–376, Table 27-3."
       }
     ]
   },
@@ -252889,19 +252893,19 @@
     "id": "mcq-6e25b4e577a28afb4e4b15c3",
     "sourceIndex": 4736,
     "kind": "practice",
-    "q": "In an older adult scheduled for a needed nonemergent operation, what is the principal hazard of excessively prolonging preoperative optimization?",
+    "q": "An 82-year-old man needs a nonemergent operation, and his team proposes months of medical optimization first. What is the main hazard of a long delay?",
     "o": [
-      "Extended delay increases the anesthesia duration needed to complete the procedure",
-      "Extended delay removes the outcome advantage of spinal over general anesthesia",
-      "Extended delay makes anesthesiologist experience the main driver of 7-day mortality",
-      "Extended delay risks turning a needed elective surgery into an emergent procedure"
+      "A longer anesthetic during the operation",
+      "Loss of the benefit of spinal over general anesthesia",
+      "Greater influence of the anesthesiologist's experience",
+      "The needed operation becoming an emergency"
     ],
     "c": 3,
     "accepted": [
       3
     ],
     "t": "Hazzard",
-    "explanation": "**Excessively prolonging preoperative optimization for a needed nonemergent operation risks allowing the surgical condition to progress into a higher-risk emergency procedure.** Although emergency operations raise mortality across all age groups, older adults experience the steepest emergency mortality increase because of greater complication rates, later presentation, and atypical symptoms. Preoperative evaluation should therefore balance targeted medical optimization against timely surgical intervention.\n\n**A. Longer intraoperative anesthesia duration.** Delaying a scheduled operation does not inherently prolong anesthesia time during the procedure, and baseline patient risk factors predict 7-day mortality better than anesthesia duration.\n**B. Loses spinal anesthesia advantage.** Preoperative delay does not eliminate any relative effect of neuraxial versus general anesthesia; once baseline patient risk factors are controlled for, anesthesia type does not independently drive overall surgical outcomes.\n**C. Anesthesiologist experience drives mortality.** Preoperative patient risk factors and comorbidities remain stronger predictors of 7-day perioperative mortality than anesthesiologist experience regardless of surgical timing.\n**D. Elective surgery becomes emergent.** Extended attempts to optimize comorbidities can allow the underlying surgical disease to deteriorate into an acute emergency, exposing the older patient to the markedly higher complication and mortality rates of emergent surgery.\n\nTrap: Focusing exclusively on perfecting chronic comorbidities before surgery overlooks the competing hazard of turning a stable elective operation into a high-mortality emergency.\n\nReference · Hazzard 8e, Ch. 27, p. 376",
+    "explanation": "**Emergency surgery carries the highest mortality in older patients, and a delay in a needed nonemergent operation, for example to optimize comorbidities, may turn it into a higher-risk emergency.** Older patients also present later and more atypically.\n\n**A. Longer anesthetic.** Delay does not lengthen the anesthetic, and duration predicts less than preoperative risk factors.\n**B. Spinal advantage.** Once preoperative risk is controlled for, anesthesia type does not predict outcomes.\n**C. Anesthesiologist experience.** Preoperative risk factors predict 7-day mortality better than the anesthesiologist's experience.\n**D. Becomes an emergency.** This is the stated hazard of extended optimization.\n\nReference · Hazzard 8e, Ch. 27, p. 376.",
     "ref": "Hazzard 8e Ch 27 · p376",
     "images": [],
     "topic": 38,
@@ -252916,34 +252920,34 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Longer intraoperative anesthesia duration.** Delaying a scheduled operation does not inherently prolong anesthesia time during the procedure, and baseline patient risk factors predict 7-day mortality better than anesthesia duration."
+          "body": ". Longer anesthetic.** Delay does not lengthen the anesthetic, and duration predicts less than preoperative risk factors."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Loses spinal anesthesia advantage.** Preoperative delay does not eliminate any relative effect of neuraxial versus general anesthesia; once baseline patient risk factors are controlled for, anesthesia type does not independently drive overall surgical outcomes."
+          "body": ". Spinal advantage.** Once preoperative risk is controlled for, anesthesia type does not predict outcomes."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Anesthesiologist experience drives mortality.** Preoperative patient risk factors and comorbidities remain stronger predictors of 7-day perioperative mortality than anesthesiologist experience regardless of surgical timing."
+          "body": ". Anesthesiologist experience.** Preoperative risk factors predict 7-day mortality better than the anesthesiologist's experience."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Elective surgery becomes emergent.** Extended attempts to optimize comorbidities can allow the underlying surgical disease to deteriorate into an acute emergency, exposing the older patient to the markedly higher complication and mortality rates of emergent surgery."
+          "body": ". Becomes an emergency.** This is the stated hazard of extended optimization."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Excessively prolonging preoperative optimization for a needed nonemergent operation risks allowing the surgical condition to progress into a higher-risk emergency procedure.** Although emergency operations raise mortality across all age groups, older adults experience the steepest emergency mortality increase because of greater complication rates, later presentation, and atypical symptoms. Preoperative evaluation should therefore balance targeted medical optimization against timely surgical intervention.\n"
+        "text": "**Emergency surgery carries the highest mortality in older patients, and a delay in a needed nonemergent operation, for example to optimize comorbidities, may turn it into a higher-risk emergency.** Older patients also present later and more atypically.\n"
       },
       {
         "options": [
@@ -252966,36 +252970,36 @@
         ]
       },
       {
-        "text": "\nTrap: Focusing exclusively on perfecting chronic comorbidities before surgery overlooks the competing hazard of turning a stable elective operation into a high-mortality emergency.\n\nReference · Hazzard 8e, Ch. 27, p. 376"
+        "text": "\nReference · Hazzard 8e, Ch. 27, p. 376."
       }
     ],
     "content_changed": true,
     "sourceChecked": {
-      "release": "v369",
-      "route": "round5-audit",
-      "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed.",
+      "release": "v671",
+      "route": "fix70a-book-check",
+      "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 27",
       "locator": "p. 376",
       "outcome": "VERIFIED",
-      "changedAt": "2026-11-30T07:00:00+00:00"
+      "changedAt": "2026-12-12T22:40:00+02:00"
     }
   },
   {
     "id": "mcq-ccc949a00db4026b27c7fc99",
     "sourceIndex": 4737,
     "kind": "practice",
-    "q": "Which perioperative care plan is supported by Hazzard’s discussion of postoperative risk?",
+    "q": "A team plans care for an 80-year-old woman after a major operation. What should shape their surveillance for complications?",
     "o": [
-      "Use the immediate postoperative period as the priority for complication surveillance.",
-      "Use the anesthetic technique as the primary basis for predicting postoperative outcomes.",
-      "Use the anesthetic duration as the primary basis for predicting seven-day mortality.",
-      "Use extended preoperative optimization as the priority over avoiding emergency surgery."
+      "Risk is greatest immediately after surgery",
+      "Risk is set mainly by the anesthetic technique",
+      "Risk is set mainly by the anesthetic duration",
+      "Risk is greatest after a long optimization delay"
     ],
     "c": 0,
     "accepted": [
       0
     ],
     "t": "Hazzard",
-    "explanation": "**Complication risk peaks immediately after surgery, with half of adverse events occurring within three weeks.** Patient preoperative risk factors predict seven-day mortality better than anesthesia type or duration. Postoperative plans therefore prioritize early surveillance, delirium prevention, and mobilization over delaying needed surgery.\n\n**A. Prioritize immediate postoperative surveillance.** Complication risk is highest immediately after surgery (p. 376). Early monitoring targets ischemia, arrhythmias, thrombosis, and delirium.\n**B. Anesthetic technique as primary predictor.** Spinal and general anesthesia yield similar outcomes once patient risk factors are controlled.\n**C. Anesthetic duration predicting seven-day mortality.** Preoperative patient risk factors predict seven-day mortality better than anesthetic duration.\n**D. Extended optimization over avoiding emergencies.** Prolonged preoperative optimization can turn an elective operation into an emergency.\n\nTrap: Anesthesia feels hazardous, yet patient risk factors and postoperative weeks drive complications.",
+    "explanation": "**The greatest period of risk for complications is the time immediately after surgery, with half of adverse events occurring within 3 weeks.** Preoperative risk factors predict 7-day mortality better than anesthetic duration, and anesthesia type does not predict outcomes once they are controlled for.\n\n**A. Immediately after surgery.** This is the period of greatest risk.\n**B. Anesthetic technique.** Anesthesia type does not predict outcomes once risk factors are controlled for.\n**C. Anesthetic duration.** Preoperative risk factors predict better than duration.\n**D. After long optimization.** Delay is a hazard because surgery may become emergent, not the main risk period.\n\nReference · Hazzard 8e, Ch. 27, p. 376.",
     "ref": "Hazzard 8e Ch 27 · p376",
     "images": [],
     "topic": 38,
@@ -253006,46 +253010,46 @@
     "source": "drill",
     "drillNumber": 9,
     "sourceChecked": {
-      "release": "v369",
-      "route": "round5-audit",
-      "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed.",
+      "release": "v671",
+      "route": "fix70a-book-check",
+      "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 27",
       "locator": "p. 376",
       "outcome": "VERIFIED",
-      "changedAt": "2026-11-30T07:00:00+00:00"
+      "changedAt": "2026-12-12T22:40:00+02:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Prioritize immediate postoperative surveillance.** Complication risk is highest immediately after surgery (p. 376). Early monitoring targets ischemia, arrhythmias, thrombosis, and delirium."
+          "body": ". Immediately after surgery.** This is the period of greatest risk."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Anesthetic technique as primary predictor.** Spinal and general anesthesia yield similar outcomes once patient risk factors are controlled."
+          "body": ". Anesthetic technique.** Anesthesia type does not predict outcomes once risk factors are controlled for."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Anesthetic duration predicting seven-day mortality.** Preoperative patient risk factors predict seven-day mortality better than anesthetic duration."
+          "body": ". Anesthetic duration.** Preoperative risk factors predict better than duration."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Extended optimization over avoiding emergencies.** Prolonged preoperative optimization can turn an elective operation into an emergency."
+          "body": ". After long optimization.** Delay is a hazard because surgery may become emergent, not the main risk period."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Complication risk peaks immediately after surgery, with half of adverse events occurring within three weeks.** Patient preoperative risk factors predict seven-day mortality better than anesthesia type or duration. Postoperative plans therefore prioritize early surveillance, delirium prevention, and mobilization over delaying needed surgery.\n"
+        "text": "**The greatest period of risk for complications is the time immediately after surgery, with half of adverse events occurring within 3 weeks.** Preoperative risk factors predict 7-day mortality better than anesthetic duration, and anesthesia type does not predict outcomes once they are controlled for.\n"
       },
       {
         "options": [
@@ -253068,9 +253072,10 @@
         ]
       },
       {
-        "text": "\nTrap: Anesthesia feels hazardous, yet patient risk factors and postoperative weeks drive complications."
+        "text": "\nReference · Hazzard 8e, Ch. 27, p. 376."
       }
-    ]
+    ],
+    "content_changed": true
   },
   {
     "id": "mcq-e8ac9bf93227257c4c09bb9e",
