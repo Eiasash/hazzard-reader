@@ -148,6 +148,14 @@ The phenotypic approach to frailty is appealing because it can be assessed easil
 
 ![Table 42-2](hazzard8e_ch42_table42-2.webp)
 
+<p data-content-block="how-to-read"><strong>How to read the Fried criteria for the frailty syndrome</strong></p>
+
+- **What it is for:** the physical frailty phenotype from the Cardiovascular Health Study; it screens for physical frailty quickly and points to targets for intervention.
+- **The 5 criteria and their measures:** unintentional weight loss of more than 4.5 kg (10 lb) in the past year; weak grip, lowest 20% by sex and body mass index; self-reported exhaustion; slow walking over 4.6 m (15 ft), slowest 20% by sex and height; low activity, lowest 20% of kcal per week (men under 383, women under 270).
+- **Scoring (Table 42-3):** 3 or more criteria is frail, 1–2 prefrail (intermediate), 0 robust.
+- **Exam trap:** the phenotype is physical only (no cognition, mood or social items, unlike the deficit-based Frailty Index), and grip and gait are judged against population fifths, not a fixed value.
+- **Memory hook:** **FRIED** spells the five: **F**atigue (exhaustion), **R**educed activity, **I**nadequate grip, **E**roding weight, **D**awdling walk; **three** makes frail.
+
 ## Frailty As A Deficit Accumulation
 
 Another major school of thought that has been a mainstream in frailty research is the approach developed by Ken Rockwood and colleagues. In this approach, frailty is considered an accumulation of illnesses, signs, symptoms, and laboratory abnormalities, based on the observation that “the more things individuals have wrong with them, the higher the likelihood that they will be frail.” Using data from two population-based Canadian studies, Rockwood and his collaborators combined a series of 70 measurements (jointly referred to as “deficits”) in order to generate a multisystem, broad, graded, and conceptually simple
@@ -159,6 +167,14 @@ Another major school of thought that has been a mainstream in frailty research i
 <a id="p622"></a>**[p. 622]**
 
 ![Table 42-3](hazzard8e_ch42_table42-3_p622.webp)
+
+<p data-content-block="how-to-read"><strong>How to read the summary of frailty tools</strong></p>
+
+- **What it is for:** compares the main frailty instruments; read each row as what it measures (domains) and how it calls frailty (scoring).
+- **Counting tools:** Physical Frailty Phenotype 0–5 (3 or more frail, 1–2 prefrail); FRAIL scale 0–5 (Fatigue, Resistance, Ambulation, Illnesses over 5, Loss of over 5% weight; 3 or more frail, 1–2 intermediate); Vulnerable Elders Survey (VES-13) 0–10, 3 or more frail; Edmonton Frail Scale 0–17 across 9 domains, higher is frailer.
+- **Proportion and judgment tools:** Frailty Index = deficits present ÷ deficits counted (higher is frailer; the number of deficits may vary); Clinical Frailty Scale, a clinician's grade from 1 very fit to 7 severely frail; Brief Frailty Instrument, levels 0–3 built on mobility, daily activities, continence and cognition; Gill measure, moderately frail with a rapid 3-m (10-ft) back-and-forth walk over 10 seconds or inability to stand from a chair, severely frail with both.
+- **Exam trap:** the FRAIL scale and the Fried phenotype both run 0–5 with the same bands but are different items (FRAIL is self-reported; Fried uses measured grip and gait); the Clinical Frailty Scale here has 7 levels (the current version has 9).
+- **Memory hook:** the **FRAIL** scale spells itself: **F**atigue, **R**esistance (one flight of stairs), **A**mbulation (one block), **I**llnesses, **L**oss of weight.
 
 <a id="p623"></a>**[p. 623]**
 

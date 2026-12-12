@@ -132,6 +132,14 @@ Awaiting a global consensus on the definition of sarcopenia, clinicians will pro
 
 ![Table 49-3](hazzard8e_ch49_table-49-3_p734.webp)
 
+<p data-content-block="how-to-read"><strong>How to read the SARC-F screening test</strong></p>
+
+- **What it is for:** a 5-item, self-administered sarcopenia screen with the strongest evidence among screens; suited to settings where sarcopenia is common (geriatric clinics, hospital wards, rehabilitation, nursing homes).
+- **How it is built:** each item scored 0–2 by difficulty or frequency (total 0–10): strength (lifting about 4.5 kg), assistance in walking, rising from a chair, climbing stairs, falls in the past year.
+- **Cut-offs:** 4 or more is a positive screen (Chapter 51 and the published tool); low cut-offs (over 1) make it sensitive, high cut-offs (over 4) make it specific.
+- **Exam trap:** a positive SARC-F is a screen, not the diagnosis: sarcopenia is then confirmed by grip strength and muscle mass and graded by physical performance; routine screening is not proven cost-effective.
+- **Memory hook:** **SARC-F** spells its own items: **S**trength, **A**ssistance walking, **R**ising from a chair, **C**limbing stairs, **F**alls.
+
 ### Screening
 
 At this time, screening for sarcopenia has not been proved to be cost-effective, either universally or in defined care settings or populations. A screening instrument, the SARC-F questionnaire, which explores five items and can be self-administered, has the strongest evidence, with high sensitivity with low cutoffs (> 1 point) and a good specificity when using high cutoffs (> 4) (Table 49-3). This instrument can be used in clinical scenarios with a high expected prevalence of sarcopenia, including geriatric outpatient clinics, hospitalized older patients, rehabilitation settings, or nursing homes. Some modified versions have been proposed, including other elements such as muscle calf circumference.

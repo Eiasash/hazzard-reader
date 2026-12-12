@@ -103,6 +103,14 @@ When thyroid dysfunction is suspected clinically, the first step is to measure a
 
 > *FIGURE 98-3. Classification of thyroid dysfunction based on thyroid-stimulating hormone (TSH) and free thyroxine (free T4) testing.*
 
+<p data-content-block="how-to-read"><strong>How to read the classification of thyroid dysfunction</strong></p>
+
+- **What it is for:** classifies suspected thyroid dysfunction in two laboratory steps.
+- **Step 1, thyroid-stimulating hormone (TSH):** low points to hyperthyroidism (the pituitary is trying to slow the gland), normal means euthyroid, high points to hypothyroidism (the pituitary is pushing the gland).
+- **Step 2, free thyroxine (free T4), only when TSH is abnormal:** with a low TSH, a high free T4 is overt and a normal free T4 subclinical hyperthyroidism; with a high TSH, a low free T4 is overt and a normal free T4 subclinical hypothyroidism.
+- **Exam trap:** "subclinical" and "overt" are laboratory labels, not symptom labels: a patient with symptoms and a normal free T4 is still "subclinical".
+- **Memory hook:** TSH is the **thermostat**: it reads **opposite** to the gland (low TSH, hot thyroid; high TSH, cold thyroid), and free T4 then says **over** (out of range) or **sub** (still in range).
+
 <a id="p1549"></a>**[p. 1549]**
 ### Hyperthyroidism
 

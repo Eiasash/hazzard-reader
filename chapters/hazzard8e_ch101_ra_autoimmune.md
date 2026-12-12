@@ -64,6 +64,14 @@ ACPA, anti-citrullinated protein antibodies; CRP, C-reactive protein; ESR, eryth
 
 > **[sic]** The 2010 ACR/EULAR criteria score 2–10 large joints as one point, and classify definite RA at a total ≥6/10 in the eligible patient. The table’s “1–3 large joints” overlaps its zero-point row and omits joints four to ten. [ACR/EULAR 2010 classification table](https://rheumatology.org/api/asset/blt88256f51d5771046).
 
+<p data-content-block="how-to-read"><strong>How to read the 2010 ACR/EULAR rheumatoid arthritis classification criteria</strong></p>
+
+- **What it is for:** the American College of Rheumatology/European League Against Rheumatism (ACR/EULAR) score classifies early rheumatoid arthritis (RA) in a patient with at least 1 joint of definite synovitis not better explained by another disease.
+- **How it is built (0–10):** A, joints, 0–5 (more joints and small joints score higher; more than 10 joints with at least 1 small joint is 5); B, serology, 0–3 (rheumatoid factor [RF] or anti-citrullinated protein antibody [ACPA]: negative 0, low-positive 2, high-positive 3); C, acute-phase reactants, 0–1 (abnormal C-reactive protein or erythrocyte sedimentation rate); D, symptoms for 6 weeks or more, 1.
+- **Cut-off:** 6 or more of 10 is definite RA (the printed "> 6" is corrected in the note above); in the original criteria, low-positive is up to 3 times the upper limit of normal and high-positive above that.
+- **Exam trap:** these are classification criteria, not a diagnostic test; seropositivity alone cannot reach 6 without joints, and RF rises with age (up to 30% by age 90), while ACPA (anti-CCP) does not rise with normal aging, is more specific (88–96%) and marks erosive disease.
+- **Memory hook:** the domains run **A-B-C-D**: **A**rticular joints, **B**lood antibodies, **C**RP or sedimentation rate, **D**uration; **six** of ten **sticks** the RA label.
+
 In addition to classification criteria for the diagnosis of RA, the ACR has established criteria for functional status and for determining clinical remission in RA. The usefulness of these classification systems in older patients who often suffer functional disability from concomitant osteoarthritis, soft-tissue rheumatism, and cardiovascular or neurologic diseases is unclear.
 
 ### Epidemiology
@@ -141,6 +149,14 @@ The ACR classification system for assessing the functional status of patients wi
 | Class II | Able to perform usual self-care and vocational activities, but limited in avocational activities |
 | Class III | Able to perform usual self-care activities, but limited in vocational and avocational activities |
 | Class IV | Limited in ability to perform usual self-care, vocational, and avocational activities |
+
+<p data-content-block="how-to-read"><strong>How to read the ACR 1991 global functional status classes in rheumatoid arthritis</strong></p>
+
+- **What it is for:** a quick American College of Rheumatology (ACR) grading of how much rheumatoid arthritis limits daily life; used to describe patients and group them for studies.
+- **The three activity levels:** self-care (dressing, feeding, bathing, grooming, toileting), vocational (work, school, homemaking) and avocational (leisure and recreation).
+- **Classes:** I, all three intact · II, self-care and work intact, leisure limited · III, self-care intact, work and leisure limited · IV, self-care limited as well.
+- **Exam trap:** in older patients the class may reflect osteoarthritis, soft-tissue rheumatism or heart and nerve disease rather than RA, so its use there is uncertain.
+- **Memory hook:** function is lost from the **outside in**: **leisure** first (II), **work** next (III), **self-care** last (IV).
 
 In addition to excluding the diseases mentioned above, a new patient suspected of having RA should be tested for the presence of anemia, cytopenia, liver or renal dysfunction, RF, anti-CCP, and elevated inflammatory markers of ESR and CRP. The presence of extremely high RF should prompt the clinician to consider the possible diagnosis of cryoglobulinemia. Some patients have negative RF but positive ANA. These patients tend to have more severe
 
@@ -358,6 +374,14 @@ The diagnosis of SLE is based on the presence of signs, symptoms, and laboratory
 | Low complement | Low C3 and/or low C4 |
 
 _ANA, antinuclear antibody; dsDNA, double-stranded deoxyribonucleic acid; Sm, Smith (antigen). Data from Aringer M, Costenbader K, Daikh D, et al. 2019 European League Against Rheumatism/American College of Rheumatology Classification Criteria for Systemic Lupus Erythematosus. Arthritis Rheumatol. 2019;71(9):1400–1412._
+
+<p data-content-block="how-to-read"><strong>How to read the 2019 EULAR/ACR classification criteria for systemic lupus erythematosus</strong></p>
+
+- **What it is for:** the European League Against Rheumatism/American College of Rheumatology (EULAR/ACR) criteria classify systemic lupus erythematosus (SLE), mainly for studies.
+- **Entry first:** an antinuclear antibody (ANA) of 1:80 or more on HEp-2 cells (or an equivalent positive test); without it, the rest is not scored.
+- **Then the domains:** clinical (fever over 38.3°C, cytopenias, seizures or psychosis, oral ulcers, cutaneous lupus, serositis, small-joint nonerosive polyarthritis, proteinuria over 0.5 g/day or biopsy-proven nephritis) and immunologic (anti-double-stranded DNA, anti-Smith or antiphospholipid antibodies, low C3 or C4). The book's table lists the items without their weights; the points and the threshold are in the Current practice line below.
+- **Exam trap:** noninfectious fever is a criterion in this version; late-onset lupus is milder, with less malar rash, photosensitivity, ulcers and nephritis, and more cytopenias, serositis and lung disease (Table 101-8).
+- **Memory hook:** the **ANA is the Admission ticket**: no ANA, no entry; inside, the clinical and immunologic items add up.
 
 > Current practice (not the book): Table 101-7 omits the weighted point system of the 2019 EULAR/ACR SLE criteria: classification requires ANA ≥1:80 plus ≥10 weighted points and ≥1 clinical criterion (class III/IV lupus nephritis biopsy alone = 10 points; neuropsychiatric domain includes delirium, psychosis, and seizures; serositis includes pleural/pericardial effusion and acute pericarditis, not peritonitis) — Aringer et al., Arthritis Rheumatol 2019; Harrison 22e, p. 2827.
 

@@ -265,6 +265,15 @@ The available anticoagulation drugs include vitamin K antagonist (warfarin) and 
 
 > *Note (Table 77-7A): under Vascular disease, the table prints "primary MI" [sic - prior MI]; age tiers print "Age ≥ 65" (1 point) and "Age ≥ 75" (2 points) with maximum score 9 (mutually exclusive bands).*
 
+<p data-content-block="how-to-read"><strong>How to read the CHA₂DS₂-VASc and HAS-BLED scores</strong></p>
+
+- **What they are for:** in atrial fibrillation (AF), CHA₂DS₂-VASc estimates the yearly stroke risk that decides anticoagulation; HAS-BLED estimates bleeding risk on anticoagulation.
+- **CHA₂DS₂-VASc (0–9):** 1 point each for congestive heart failure, hypertension, age 65–74, diabetes, female sex and vascular disease (prior myocardial infarction, peripheral artery disease, aortic plaque); 2 points each for age 75 or more and prior stroke, transient ischemic attack or thromboembolism. Adjusted stroke risk rises from 0% a year at 0 to 2.2% at 2 and 4.0% at 4.
+- **Treatment line (Table 77-8):** anticoagulate nonvalvular AF at a score of 2 or more in men or 3 or more in women; valvular AF (moderate to severe mitral stenosis or a mechanical valve) takes warfarin whatever the score.
+- **HAS-BLED (0–9):** 1 point each for hypertension, abnormal kidney and abnormal liver function, stroke, bleeding history, labile international normalized ratio (INR), age over 65, and drugs (antiplatelets or nonsteroidal anti-inflammatory drugs) and alcohol; 0–2 is low, 3 or more high.
+- **Exam trap:** age and stroke count in both scores, so most older patients score high on both; since the benefit of anticoagulation outweighs bleeding risk in most, a high HAS-BLED calls for closer follow-up (blood count, liver and kidney tests), not by itself for withholding the anticoagulant.
+- **Memory hook:** in **CHA₂DS₂** the subscript **2** marks the two **double** items: **A**ge 75 and **S**troke.
+
 A bleeding risk assessment using the HAS-BLED score has been shown to be clinically useful. Older patients with high-risk bleeding should be followed up frequently with routine labs such as cell count, liver, and renal function tests. With the use of DOAC, renal function should be evaluated before initiation and should be reevaluated at least annually or every 6 months or more frequently in those with renal insufficiency. To reduce the bleeding risk, modifiable risk factors must be addressed such as reduction of alcohol use, proper blood pressure control, and avoidance of NSAIDs and elimination of antiplatelet agents if possible. DOACs are contraindicated in advanced liver disease or liver failure with coagulopathy and should not be
 
 <a id="p1203"></a>**[p. 1203]**

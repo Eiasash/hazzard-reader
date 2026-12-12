@@ -39,6 +39,13 @@ Aortic stenosis is present in 2% to 9% of older patients and is the leading clin
 <a id="p1150"></a>**[p. 1150]**
 ![Table 75-1](hazzard8e_ch75_table75-1_p1150.webp)
 
+<p data-content-block="how-to-read"><strong>How to read the echocardiographic grades of aortic stenosis</strong></p>
+
+- **What it is for:** grades aortic stenosis as mild, moderate or severe on echocardiography; read the three measures together (valve area, peak jet velocity, mean gradient).
+- **Grades:** mild, area over 1.5 cm², velocity under 3 m/s, mean gradient under 25 mm Hg · moderate, 1.0–1.5 cm², 3–4 m/s, 25–40 mm Hg · severe, under 1.0 cm², over 4 m/s, over 40 mm Hg.
+- **Exam trap:** the grade alone does not decide valve replacement: once symptoms develop, survival falls and valve replacement is considered; an apparently asymptomatic patient with severe stenosis needs the absence of symptoms confirmed (stress echocardiography can help). The current guideline cut-offs differ slightly (see the Current practice line below).
+- **Memory hook:** severe aortic stenosis is the **1-4-40 rule**: area under **1** cm², jet over **4** m/s, gradient over **40** mm Hg.
+
 > Current practice (not the book): severe AS is velocity ≥4.0 m/s or mean gradient ≥40 mm Hg (valve area typically ≤1.0 cm²); moderate 3.0–3.9 m/s or 20–39 mm Hg; mild 2.0–2.9 m/s or <20 mm Hg — ACC/AHA valvular heart disease guideline, 2020, Table 13.
 
 ### Pathophysiology
@@ -237,6 +244,13 @@ Evaluation of patients with suspected mitral stenosis includes an echocardiogram
 
 ![Table 75-7](hazzard8e_ch75_table75-7_p1156.webp)
 
+<p data-content-block="how-to-read"><strong>How to read the echocardiographic grades of mitral stenosis</strong></p>
+
+- **What it is for:** grades mitral stenosis on echocardiography by valve area, pulmonary artery pressure and mean gradient across the valve.
+- **Grades:** mild, area over 1.5 cm², pulmonary artery pressure under 30 mm Hg, mean gradient under 5 mm Hg · moderate, 1.0–1.5 cm², 30–50 mm Hg, 5–10 mm Hg · severe, under 1.0 cm², over 50 mm Hg, over 10 mm Hg.
+- **Exam trap:** the current guideline calls rheumatic mitral stenosis severe at an area of 1.5 cm² or less and does not use the gradient for severity (see the Current practice line below).
+- **Memory hook:** severe mitral stenosis is **1-10-50**: area under **1** cm², gradient over **10**, pulmonary pressure over **50** mm Hg.
+
 > Current practice (not the book): severe rheumatic MS is a mitral valve area ≤1.5 cm²; the mean gradient is not a severity criterion — ACC/AHA valvular heart disease guideline, 2020, Table 16.
 
 Transesophageal echocardiography is useful when transthoracic echocardiography provides limited images, when the presence of left atrial thrombus needs to be excluded, or when valvuloplasty is contemplated.
@@ -340,6 +354,14 @@ As with other cardiac valvular problems, the diagnosis is best confirmed and qua
 ![Table 75-10](hazzard8e_ch75_table75-10_p1158.webp)
 
 > *[sic — printed "≥ 40" (cm²); the book's own row gives < 0.20 and 0.20–0.39 cm² for mild and moderate, and ACC/AHA 2020 Table 17 gives ERO ≥ 0.40 cm² for severe MR]*
+
+<p data-content-block="how-to-read"><strong>How to read the severity of mitral regurgitation</strong></p>
+
+- **What it is for:** grades mitral regurgitation on echocardiography by the color jet and four measurements; read each row from mild to severe.
+- **Severe:** a large jet filling much of the atrium or impinging on its wall, vena contracta 0.7 cm or more, regurgitant volume 60 mL a beat or more, regurgitant fraction 50% or more, effective regurgitant orifice area 0.40 cm² or more.
+- **Mild:** a small central jet, vena contracta under 0.3 cm, volume under 30 mL, fraction under 30%, orifice under 0.20 cm²; moderate lies between.
+- **Exam trap:** a wall-impinging jet counts as severe even when it does not fill the atrium; the printed "≥ 40" for the orifice is 0.40 cm² (note above).
+- **Memory hook:** severe regurgitation counts down **7-6-5-4**: vena contracta **0.7** cm, volume **60** mL, fraction **50**%, orifice **0.40** cm².
 
 <a id="p1159"></a>**[p. 1159]**
 
