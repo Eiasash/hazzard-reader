@@ -242,11 +242,6 @@ body .question-list-entry>.directory-question[data-question-id] {
   min-height:44px;padding-inline:8px;border:0;background:none;color:var(--accent);font:600 var(--type-label)/1.3 var(--ui);
 }
 
-body #mcqViewport .today-complete .practice-result-actions>:is(button,a):not(.primary) {
-  width:100%;min-height:44px;justify-content:flex-start;margin:0;padding:4px 0;
-  border:0;border-block-start:1px solid var(--rule);border-radius:0;background:transparent;
-  color:var(--accent);text-align:start;
-}
 body #reader #copy[data-summary-mode=full] h2:has(+h3) {margin-block-end:.25em}
 body #reader #copy[data-summary-mode=full] h2+h3 {margin-block-start:0;padding-block-start:0;border-block-start:0}
 body #reader #copy.drug-index {padding-block-start:0}
