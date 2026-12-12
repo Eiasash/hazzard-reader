@@ -66,6 +66,15 @@ There are numerous causes of parkinsonism, almost all of which becoming increasi
     - Frontotemporal dementia on chromosome 17
     - X-linked dystonia parkinsonism
 
+<p data-content-block="how-to-read"><strong>How to read the classification of the parkinsonian states</strong></p>
+
+- **What it is for:** sorts any patient with parkinsonism into one of four causal groups before the label "Parkinson disease" is used.
+- **Primary (Parkinson disease):** sporadic or with a known gene (Table 61-2).
+- **Secondary (an outside cause):** drugs (dopamine receptor blockers, most often antipsychotics; reserpine), encephalitis, toxins (manganese, carbon monoxide, the synthetic-opioid by-product MPTP, cyanide), vascular disease, tumor, head trauma, normal pressure hydrocephalus.
+- **Parkinsonism-plus:** progressive supranuclear palsy, multiple system atrophy, corticobasal syndrome, dementia with Lewy bodies. **Heterodegenerative:** diseases in which parkinsonism is one feature among others (Alzheimer, Wilson and Huntington disease, frontotemporal dementia on chromosome 17, X-linked dystonia parkinsonism).
+- **Exam trap:** parkinsonism from antipsychotics or reserpine is secondary parkinsonism, not Parkinson disease; Lewy body dementia and dementia with Lewy bodies are one disorder, and olivopontocerebellar atrophy is an old name that covered multiple system atrophy.
+- **Memory hook:** **P**rimary is **P**arkinson's own; **S**econdary has **S**omething done to the brain; **Plus** adds **extra** signs; **Hetero**degenerative is **another** disease wearing parkinsonism.
+
 It should be noted that there are a variety of overlapping and often outdated names frequently used to describe certain parkinsonian conditions that can be confusing to the nonspecialist. For example, the term olivopontocerebellar atrophy was formerly used to describe a collection of neurodegenerative conditions including MSA and some other progressive neurodegenerative cerebellar disorders. Similarly, the terms Lewy body dementia (LBD) and DLB are used interchangeably to refer to the same disorder. Finally, the term “diffuse Lewy body disease” is also used loosely by both clinicians and pathologists to describe the topographical distribution of postmortem findings that can be seen in DLB.
 
 ## Epidemiology
@@ -195,6 +204,15 @@ PD begins insidiously and gradually progresses. Three of the most helpful clues 
 | &nbsp;&nbsp;&nbsp;&nbsp;No dyskinesias despite high-dose levodopa | Same as above |
 
 <sub>CBS, corticobasal syndrome; CT, computed tomography; DLB, dementia with Lewy bodies; MRI, magnetic resonance imaging; MSA, multiple system atrophy; NPH, normal pressure hydrocephalus; PSP, progressive supranuclear palsy.</sub>
+
+<p data-content-block="how-to-read"><strong>How to read the criteria that argue against Parkinson disease</strong></p>
+
+- **What it is for:** red flags that move a parkinsonian patient away from Parkinson disease; read the left column as the finding and the right column as the likely alternative.
+- **History and onset:** encephalitis, toxins, recent neuroleptics or metoclopramide (drug induced), onset after head trauma or stroke.
+- **Examination:** downgaze palsy and early falls or freezing point to progressive supranuclear palsy (PSP); cerebellar ataxia, marked postural hypotension, autonomic failure, drooling and dystonia on low-dose levodopa to multiple system atrophy (MSA); marked one-sided rigidity with apraxia, cortical sensory loss or alien limb to corticobasal syndrome; early dementia or hallucinations to dementia with Lewy bodies.
+- **Imaging and treatment response:** lacunes (vascular), large ventricles (normal pressure hydrocephalus), cerebellar or brainstem atrophy (MSA, PSP); a poor response to levodopa, or no dyskinesia even at high doses, argues against Parkinson disease.
+- **Exam trap:** Parkinson disease usually starts on one side, responds well to levodopa and has rest tremor; a symmetrical onset and a poor levodopa response are the strongest clues to another cause, and absent tremor is the least specific.
+- **Memory hook:** **PSP looks Down and falls Back** (downgaze palsy, early falls); **MSA = Many Systems Awry** (cerebellum, blood pressure, bladder).
 
 <span id="exam-mcq-592ed9671a2804086a3079b9" data-exam-ids="mcq-592ed9671a2804086a3079b9" data-exam-read-page="940" data-reader-metadata="exam"></span>
 

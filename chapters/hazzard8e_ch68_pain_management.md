@@ -104,6 +104,15 @@ Age-related organ dysfunction poses significant challenges for nonopioid and opi
 
 ![Table 68-3](hazzard8e_ch68_table68-3_p1059.webp)
 
+<p data-content-block="how-to-read"><strong>How to read the unidimensional pain scales</strong></p>
+
+- **What they are for:** single-item measures of pain intensity in older adults; read the last column for which scale suits whom.
+- **Recommended:** Iowa Pain Thermometer (vertical thermometer with colors, words and numbers; works with cognitive impairment and across ethnic groups) and Faces Pain Scale–Revised (6 faces from no pain to maximum pain); colored analog scales also work with or without cognitive impairment. All three need adequate vision.
+- **Usable with limits:** the Numeric Rating Scale (0–10 or another range, 0 is no pain) can be hard with cognitive impairment, and a vertical layout is preferred over horizontal.
+- **Avoid:** the Visual Analog Scale (a 100-mm line) is hard to understand for older adults, with high failure rates and low reliability.
+- **Exam trap:** the 100-mm visual analog line is the scale to avoid in older adults, and the thermometer is vertical: older adults read pain scales better up and down than across.
+- **Memory hook:** **Think thermometer, not tape measure**: the **I**owa **thermometer** goes **up**, the **VAS** line is **V**ery **A**wkward for **S**eniors.
+
 and intestinal motility lead to altered absorption of certain medications. Aging is also associated with increased body fat and decreased lean body mass, total body water, and serum albumin—all of which affect the distribution of drugs throughout the body. Circulating albumin and other proteins bind analgesic medications, such as nonsteroidal anti-inflammatory drugs (NSAIDs) and tricyclic antidepressants (TCAs). More unbound drug can lead to increased toxicity and drug–drug interactions.
 
 In addition, alterations in hepatic and renal function in older adults can affect drug metabolism and elimination. Hepatic blood volume and blood flow decrease with age. Similarly, increasing age is associated with decreased renal blood flow and glomerular filtration rate, which may lead to increased serum concentrations of renally cleared medications and their metabolites. The resultant decline in hepatic and renal function may lead to increased risk for adverse medication events and drug–drug interactions secondary to elevated serum parent drug and metabolite concentrations.
@@ -111,6 +120,15 @@ In addition, alterations in hepatic and renal function in older adults can affec
 Lastly, changes in the pulmonary systems such as decreased elasticity of the lung and increased chest wall
 
 ![Table 68-4](hazzard8e_ch68_table68-4_p1059.webp)
+
+<p data-content-block="how-to-read"><strong>How to read the multidimensional pain scales</strong></p>
+
+- **What they are for:** measure pain beyond intensity (its quality, location and effect on daily life); choose by length and purpose.
+- **Short and repeatable:** the PEG scale, 3 questions (Pain intensity, interference with Enjoyment of life, and General activity), is given regularly to follow treatment benefit and pain control.
+- **Impact on daily life:** Brief Pain Inventory–Short Form (15 questions: intensity, location, interference, current treatment; also helpful for fall risk) and Geriatric Pain Measure–Short Form (12 mostly yes/no questions on intensity and interference with walking, social life, tasks and sleep).
+- **Long or disease-specific:** McGill Pain Questionnaire (78 words in 20 groups; separates types of pain but long and hard to score) and the Western Ontario and McMaster Universities Arthritis Index (WOMAC; 41 items in 5 domains, specific for arthritis, difficult to use).
+- **Exam trap:** the 3-item PEG is the one built for repeated follow-up; McGill is the one that distinguishes pain types; WOMAC is for arthritis only.
+- **Memory hook:** **PEG** pins the three: **P**ain, **E**njoyment, **G**eneral activity.
 
 > Current practice (not the book): The [Brief Pain Inventory short form](https://www.mdanderson.org/research/departments-labs-institutes/departments-divisions/symptom-research/symptom-assessment-tools/brief-pain-inventory.html) rates pain intensity from 0 to 10 ([Reed et al., J Pain, 2024](https://pubmed.ncbi.nlm.nih.gov/37544394/)). [WOMAC 3.1](https://womac.com/womac/) asks 24 questions about pain, stiffness and physical function.
 

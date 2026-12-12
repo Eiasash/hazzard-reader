@@ -168,15 +168,40 @@ predicting hospital mortality and/or the need for mechanical ventilation or inot
 
 > *[sic — The artwork shows the Pneumonia Severity Index described on p1685. The resistant-pathogen diagram appears in Figure 105-1 on p1684. The printed PSI table also lists “Number of years + 10” for nursing home resident rather than “+ 10”.]*
 
+<p data-content-block="how-to-read"><strong>How to read the Pneumonia Severity Index (PSI)</strong></p>
+
+- **What it is for:** a 30-day mortality score for community-acquired pneumonia (CAP) that, with CURB-65, guides where to treat (home, short-stay unit or ward).
+- **Step 1:** answer the yes/no screen (age over 50, cancer, liver, heart, cerebrovascular or kidney disease, confusion, systolic blood pressure under 90 mm Hg, heart rate 125/min or more, respiratory rate 30/min or more, temperature under 35°C or over 40°C); all "no" is class I.
+- **Step 2:** any "yes" means adding points: the age in years (women minus 10, nursing-home residents plus 10), then comorbidity, examination and laboratory points (arterial pH under 7.35 adds 30).
+- **Classes and 30-day mortality:** I 0.1% · II up to 70 points, 0.6% · III 71–90, 2.8% · IV 91–130, 8.2% · V over 130, 29.2%. Class III or higher meets admission criteria; a short-stay unit is a safe alternative for class III.
+- **Exam trap:** age alone carries the score in older adults (a man of 85 is class III before any finding), hypoxemia counts little, and chronic obstructive pulmonary disease (COPD), function, oral intake and social factors not at all; neither PSI nor CURB-65 is useful for deciding on intensive care unit (ICU) admission.
+- **Memory hook:** PSI = **P**oints **S**tart **I**n years: the patient's age is the opening score.
+
 ![Table 105-4](hazzard8e_ch105_table105-4_p1686.webp)
 
 **Table 105-4 — Prognostic scales: CURB-65**
+
+<p data-content-block="how-to-read"><strong>How to read CURB-65</strong></p>
+
+- **What it is for:** a bedside 30-day mortality score for community-acquired pneumonia that decides home versus hospital, with predictive power similar to the Pneumonia Severity Index.
+- **How it is built:** one point each for confusion; urea over 44 mg/dL, about 7 mmol/L (blood urea nitrogen over 20 mg/dL); respiratory rate 30/min or more; systolic blood pressure under 90 or diastolic 60 mm Hg or less; age 65 or more (0–5).
+- **Bands:** 0–1, mortality 0.7–2.1%, possible outpatient treatment · 2, 9.2%, consider hospital (a short-stay unit is a safe alternative) · 3, 15%, admit · 4–5, over 40%, admit and consider the intensive care unit (ICU).
+- **Exam trap:** every patient of 65 or more starts with a point, oxygenation and function are not scored (oxygenation is the best prognostic sign in older adults), and CURB-65 is not built to decide ICU admission.
+- **Memory hook:** the name is the published mnemonic: **C**onfusion, **U**rea, **R**espiratory rate, **B**lood pressure, **65** years.
 
 The detection of frailty and vulnerability by screening scales, such as Identification of Seniors at Risk (ISAR) or Triage Risk Screening Tool (TRST), or comprehensive geriatric assessment is particularly valuable to predict short-term adverse outcomes and decision making about diagnostic and therapeutic procedures and the most appropriate site of care.
 
 ![Table 105-5](hazzard8e_ch105_table105-5_p1686.webp)
 
 **Table 105-5 — Prognostic scales: severity of community-acquired pneumonia (SCAP)**
+
+<p data-content-block="how-to-read"><strong>How to read SCAP</strong></p>
+
+- **What it is for:** the Severity of Community-Acquired Pneumonia score picks patients who need monitoring and more aggressive treatment; it predicts hospital mortality and the need for mechanical ventilation or inotropic support.
+- **How it is built:** 2 major criteria, arterial pH under 7.30 (13 points) and systolic blood pressure under 90 mm Hg (11 points); 6 minor criteria, confusion (5), blood urea nitrogen over 30 mg/dL (5), respiratory rate over 30/min (9), multilobar or bilateral chest X-ray (5), arterial oxygen under 54 mm Hg or ratio to inspired oxygen under 250 (6), age 80 or more (5).
+- **Bands:** low risk, class 0–1, under 10 points · intermediate, class 2, 10–19 · high, class 3–4, over 20.
+- **Exam trap:** the cut-offs differ from CURB-65 (urea nitrogen over 30 mg/dL, not 20; age 80, not 65), and acidosis outweighs every other item.
+- **Memory hook:** SCAP = **S**our blood and **C**ollapsed **A**rterial **P**ressure, the two heavy majors (pH under 7.30, systolic under 90); the minors spell **C-U-R-X-O-80** in the table.
 
 There are other independent and dynamic factors that influence prognosis regarding the infection itself and
 
@@ -188,6 +213,15 @@ the systemic inflammatory response. Therefore, the probability of bacteremia, th
 
 **Table 105-6 — Prognostic scales: SMART-COP**
 
+<p data-content-block="how-to-read"><strong>How to read SMART-COP</strong></p>
+
+- **What it is for:** predicts the need for intensive respiratory or vasopressor support, so it helps decide on more aggressive treatment; it does not necessarily predict intensive care unit (ICU) admission.
+- **How it is built (0–11):** 2 points each for systolic blood pressure under 90 mm Hg, low oxygenation and pH under 7.35; 1 point each for multilobar involvement, albumin under 3.5 g/dL (35 g/L), high respiratory rate, heart rate 125/min or more and confusion.
+- **Age-adjusted items:** at 50 or older, respiratory rate 30/min or more, and arterial oxygen under 60 mm Hg, saturation 90% or less or ratio to inspired oxygen under 250 (under 50: 25/min; under 70 mm Hg, 93% or less, under 333).
+- **Bands:** 0–2 low · 3–4 moderate · 5–6 high · 7 or more very high risk of needing that support.
+- **Exam trap:** the outcome is intensive respiratory or vasopressor support, not mortality, and it is the only score here with albumin.
+- **Memory hook:** the name is the published mnemonic (**S**ystolic, **M**ultilobar, **A**lbumin, **R**espiratory rate, **T**achycardia, **C**onfusion, **O**xygen, **p**H); the 2-pointers are the **S-O-P** letters: Systolic, Oxygen, pH.
+
 ## Site Of Care
 
 Clinical guidelines recommend the use of prognostic scales, mainly PSI and CURB-65, for admission decision making. Patients with PSI greater than or equal to III or CURB-65 greater than or equal to 2 meet criteria for hospital admission. The SCAP, SMART-COP, or ATS/IDSA scales can be helpful when deciding on ICU admission. In addition, other issues should be considered regarding site of care such as functional, cognitive, and social factors that may affect the final location.
@@ -195,6 +229,13 @@ Clinical guidelines recommend the use of prognostic scales, mainly PSI and CURB-
 ![Table 105-7](hazzard8e_ch105_table105-7_p1687.webp)
 
 **Table 105-7 — Prognostic scales: ATS/IDSA**
+
+<p data-content-block="how-to-read"><strong>How to read the ATS/IDSA severe pneumonia criteria</strong></p>
+
+- **What it is for:** the American Thoracic Society/Infectious Diseases Society of America criteria decide intensive care unit (ICU) admission in community-acquired pneumonia.
+- **How it is read:** ICU if 1 major or 3 minor criteria are met. Major: need for mechanical ventilation, septic shock. Minor (as listed): systolic blood pressure under 90 mm Hg needing fluids, 2 or more lobes or progression, respiratory rate 30/min or more, confusion, urea 45 mg/dL or more, arterial oxygen to inspired oxygen ratio 250 or less, leukocytes under 4 × 10⁹/L, platelets under 100 × 10⁹/L, temperature under 36°C, metabolic acidosis, lactate over 3 mmol/L, hyponatremia, hyperglycemia without diabetes, alcohol intake.
+- **Exam trap:** low white cell count, low platelets and hypothermia are severity signs here, not reassurance; a single major criterion is enough.
+- **Memory hook:** the majors are the two **V**s of ATS/IDSA: **V**entilator and **V**asopressor-level shock; otherwise count three minors.
 
 ## Alternatives To Conventional Hospitalization
 
