@@ -2,6 +2,13 @@
   "schema": 1,
   "releases": [
     {
+      "version": "v654",
+      "date": "2026-12-12",
+      "changes": [
+        "Past-exam explanations are shorter: each wrong answer is explained once, in its own ✗ line, and the bold opening states the answer in a line or two."
+      ]
+    },
+    {
       "version": "v653",
       "date": "2026-12-12",
       "changes": [
