@@ -866,10 +866,10 @@ const sectionTitle=document.createElement('h1');
 sectionHeading.append(sectionTitle);libraryHeader.after(sectionHeading);
 // The Weak spots card's label is in the page's markup; this adds only its topic count.
 function showPracticeWeakSpots(){
-   const count=$('#practiceWeakSpots [data-weak-count]');
+   const label=$('#practiceWeakSpots strong').lastChild;
    HazzardLoadScript('js/mistake-cards.js').then(()=>HazzardMistakeCards.weakSpots()).then(rows=>{
-      count.textContent=' ('+rows.length+(rows.length===1?' topic)':' topics)');
-   }).catch(()=>{count.textContent='';});
+      label.data='Weak spots ('+rows.length+(rows.length===1?' topic)':' topics)');
+   }).catch(()=>{label.data='Weak spots';});
 }
 let requestedFlashcardScope;
 function displayPane(name,snap=null){
