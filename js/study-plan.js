@@ -91,11 +91,12 @@ window.HazzardPlan = (() => {
     v.timer = {paperId: id, limit: Math.max(60, Math.round(questions * pace)), start: now, done: false, at: Math.max(now, (v.timer?.at || 0) + 1)};
     return write(v);
   }
-  function pauseTimer(id,pause){
+  // at: when the pause began (a test left running pauses at its last saved moment); never later than now.
+  function pauseTimer(id,pause,at=Date.now()){
     const v=read(),t=v.timer;
     if(!t||t.paperId!==id||t.done||Boolean(t.pausedAt)===pause)return;
     const now=Date.now();
-    if(pause)t.pausedAt=now;
+    if(pause)t.pausedAt=Math.max(t.start,Math.min(at,now));
     else{t.start+=Math.max(0,now-t.pausedAt);delete t.pausedAt;}
     t.at=Math.max(now,t.at+1);write(v);
   }
