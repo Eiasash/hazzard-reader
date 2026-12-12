@@ -56378,19 +56378,19 @@
     "id": "mcq-732f99b5e51e155790d5574d",
     "sourceIndex": 757,
     "kind": "practice",
-    "q": "A 72-year-old man reports worsening urinary frequency, nocturia four to five times nightly, and a weak stream for six months. His AUASI is 18. He has hypertension, diabetes, and recent falls, takes metformin, lisinopril, and atorvastatin, and lives alone. Which drug treats BPH-related lower urinary tract symptoms through selective alpha-1A blockade?",
+    "q": "A 72-year-old man with hypertension, diabetes and recent falls has 6 months of frequency, nocturia and a weak stream; his symptom score is 18. Which drug treats prostatic symptoms by selective alpha-1A blockade?",
     "o": [
-      "Treatment with tamsulosin",
-      "Treatment with finasteride",
-      "Treatment with dutasteride",
-      "Treatment with tadalafil"
+      "Tamsulosin",
+      "Finasteride",
+      "Dutasteride",
+      "Tadalafil"
     ],
     "c": 0,
     "accepted": [
       0
     ],
     "t": "Hazzard",
-    "explanation": "**Tamsulosin selectively blocks alpha-1A receptors to relieve benign prostatic hyperplasia symptoms within weeks.** Prostatic smooth muscle tone depends largely on alpha-1A receptors, and selective blockade causes less hypotension than nonselective agents. Patients with recent falls still need counseling to rise slowly.\n\n**A. Tamsulosin selective alpha-1A blockade.** Tamsulosin blocks prostatic alpha-1A receptors and eases urinary symptoms within weeks (p. 566). Alpha blockers relieve symptoms without shrinking the prostate or preventing retention.\n**B. Finasteride 5-alpha-reductase inhibition.** Finasteride inhibits type II 5-alpha-reductase rather than blocking alpha-1A adrenergic receptors. Prostate shrinkage and symptom relief take 6 to 10 months to appear.\n**C. Dutasteride dual enzyme inhibition.** Dutasteride blocks types I and II 5-alpha-reductase rather than alpha-1A receptors. Slow gland shrinkage targets long-term retention risk rather than rapid adrenergic relaxation.\n**D. Tadalafil PDE5 inhibition.** Tadalafil inhibits phosphodiesterase type 5 rather than blocking prostatic alpha-1A receptors. Tadalafil treats lower urinary tract symptoms independently without selective adrenergic blockade.\n\nTrap: Prostate drugs differ in target: 5-alpha-reductase inhibitors shrink glands without blocking alpha-1A.",
+    "explanation": "**Selective alpha-blockers such as tamsulosin, alfuzosin and silodosin target alpha-1A receptors in the prostate and cause less dizziness and hypotension than nonselective agents, so they are preferred in older men.**\n\n**A. Tamsulosin.** This is a selective alpha-1A blocker.\n**B. Finasteride.** It is a 5-alpha-reductase inhibitor.\n**C. Dutasteride.** It is a 5-alpha-reductase inhibitor.\n**D. Tadalafil.** It is a PDE-5 inhibitor.\n\nReference · Hazzard 8e, Ch. 38, p. 566, Table 38-7.",
     "ref": "Hazzard Ch 38 — BENIGN PROSTATE DISORDERS",
     "images": [],
     "topic": 11,
@@ -56399,46 +56399,46 @@
     "chapterTitle": "BENIGN PROSTATE DISORDERS",
     "sourceType": "Hazzard practice",
     "sourceChecked": {
-      "release": "v435",
-      "route": "section-I-recheck",
-      "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed.",
+      "release": "v671",
+      "route": "fix70a-book-check",
+      "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 38",
       "locator": "p. 566, Table 38-7",
       "outcome": "VERIFIED",
-      "changedAt": "2026-10-11T18:22:04.863896+03:00"
+      "changedAt": "2026-12-12T22:40:00+02:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Tamsulosin selective alpha-1A blockade.** Tamsulosin blocks prostatic alpha-1A receptors and eases urinary symptoms within weeks (p. 566). Alpha blockers relieve symptoms without shrinking the prostate or preventing retention."
+          "body": ". Tamsulosin.** This is a selective alpha-1A blocker."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Finasteride 5-alpha-reductase inhibition.** Finasteride inhibits type II 5-alpha-reductase rather than blocking alpha-1A adrenergic receptors. Prostate shrinkage and symptom relief take 6 to 10 months to appear."
+          "body": ". Finasteride.** It is a 5-alpha-reductase inhibitor."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Dutasteride dual enzyme inhibition.** Dutasteride blocks types I and II 5-alpha-reductase rather than alpha-1A receptors. Slow gland shrinkage targets long-term retention risk rather than rapid adrenergic relaxation."
+          "body": ". Dutasteride.** It is a 5-alpha-reductase inhibitor."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Tadalafil PDE5 inhibition.** Tadalafil inhibits phosphodiesterase type 5 rather than blocking prostatic alpha-1A receptors. Tadalafil treats lower urinary tract symptoms independently without selective adrenergic blockade."
+          "body": ". Tadalafil.** It is a PDE-5 inhibitor."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Tamsulosin selectively blocks alpha-1A receptors to relieve benign prostatic hyperplasia symptoms within weeks.** Prostatic smooth muscle tone depends largely on alpha-1A receptors, and selective blockade causes less hypotension than nonselective agents. Patients with recent falls still need counseling to rise slowly.\n"
+        "text": "**Selective alpha-blockers such as tamsulosin, alfuzosin and silodosin target alpha-1A receptors in the prostate and cause less dizziness and hypotension than nonselective agents, so they are preferred in older men.**\n"
       },
       {
         "options": [
@@ -56461,27 +56461,28 @@
         ]
       },
       {
-        "text": "\nTrap: Prostate drugs differ in target: 5-alpha-reductase inhibitors shrink glands without blocking alpha-1A."
+        "text": "\nReference · Hazzard 8e, Ch. 38, p. 566, Table 38-7."
       }
-    ]
+    ],
+    "content_changed": true
   },
   {
     "id": "mcq-a9d27e290365a0eff11a0111",
     "sourceIndex": 758,
     "kind": "practice",
-    "q": "An older man with urinary symptoms from benign prostatic enlargement reports improvement with tamsulosin. Which statement distinguishes symptom relief from prevention of urinary retention?",
+    "q": "An older man with prostatic urinary symptoms improves on tamsulosin. What should he understand about urinary retention?",
     "o": [
-      "Symptom improvement shows that treatment reduces the risk of urinary retention",
-      "Alpha blockade improves symptoms but does not prevent urinary retention",
-      "Alpha blockade reduces prostate size through inhibition of androgen action",
-      "Symptom improvement indicates that treatment prevents dizziness and hypotension"
+      "Symptom relief shows a lower retention risk",
+      "Alpha-blockers ease symptoms but do not prevent retention",
+      "Alpha-blockers shrink the prostate by blocking androgens",
+      "Symptom relief shows dizziness will not occur"
     ],
     "c": 1,
     "accepted": [
       1
     ],
     "t": "Hazzard",
-    "explanation": "**Alpha blockers relieve urinary symptoms rapidly, yet they do not prevent urinary retention.** Tamsulosin relaxes outlet smooth muscle without shrinking the prostate or halting gland growth. Only 5-alpha-reductase inhibitors shrink the gland and reduce long-term retention risk.\n\n**A. Symptom improvement lowers retention risk.** Lower symptom scores reflect relaxed smooth muscle rather than a smaller prostate gland.\n**B. Symptom relief without retention prevention.** Alpha blockade eases symptoms within weeks while leaving gland size and retention unchanged (p. 566).\n**C. Prostate shrinkage via androgen blockade.** Finasteride and dutasteride block androgen conversion to shrink prostates, unlike tamsulosin.\n**D. Improvement prevents dizziness and hypotension.** Dizziness and hypotension are adverse effects of alpha blockers rather than prevented outcomes.\n\nTrap: Feeling better on tamsulosin does not shrink the prostate or prevent urinary retention.",
+    "explanation": "**Alpha-blockers are the mainstay of medical treatment for prostatic symptoms, but they do not prevent urinary retention and are not very effective for nocturia.**\n\n**A. Lower retention risk.** They do not prevent retention.\n**B. Ease but not prevent.** This is correct.\n**C. Shrink prostate.** 5-alpha-reductase inhibitors shrink the prostate.\n**D. No dizziness.** Dizziness and hypotension can occur.\n\nReference · Hazzard 8e, Ch. 38, p. 566.",
     "ref": "Hazzard Ch 38 — BENIGN PROSTATE DISORDERS",
     "images": [],
     "topic": 50,
@@ -56491,46 +56492,46 @@
     "sourceType": "Hazzard practice",
     "topics": [],
     "sourceChecked": {
-      "release": "v435",
-      "route": "section-I-recheck",
-      "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed.",
+      "release": "v671",
+      "route": "fix70a-book-check",
+      "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 38",
       "locator": "p. 566",
       "outcome": "VERIFIED",
-      "changedAt": "2026-10-11T17:25:45.066666+03:00"
+      "changedAt": "2026-12-12T22:40:00+02:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Symptom improvement lowers retention risk.** Lower symptom scores reflect relaxed smooth muscle rather than a smaller prostate gland."
+          "body": ". Lower retention risk.** They do not prevent retention."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Symptom relief without retention prevention.** Alpha blockade eases symptoms within weeks while leaving gland size and retention unchanged (p. 566)."
+          "body": ". Ease but not prevent.** This is correct."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Prostate shrinkage via androgen blockade.** Finasteride and dutasteride block androgen conversion to shrink prostates, unlike tamsulosin."
+          "body": ". Shrink prostate.** 5-alpha-reductase inhibitors shrink the prostate."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Improvement prevents dizziness and hypotension.** Dizziness and hypotension are adverse effects of alpha blockers rather than prevented outcomes."
+          "body": ". No dizziness.** Dizziness and hypotension can occur."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Alpha blockers relieve urinary symptoms rapidly, yet they do not prevent urinary retention.** Tamsulosin relaxes outlet smooth muscle without shrinking the prostate or halting gland growth. Only 5-alpha-reductase inhibitors shrink the gland and reduce long-term retention risk.\n"
+        "text": "**Alpha-blockers are the mainstay of medical treatment for prostatic symptoms, but they do not prevent urinary retention and are not very effective for nocturia.**\n"
       },
       {
         "options": [
@@ -56553,27 +56554,28 @@
         ]
       },
       {
-        "text": "\nTrap: Feeling better on tamsulosin does not shrink the prostate or prevent urinary retention."
+        "text": "\nReference · Hazzard 8e, Ch. 38, p. 566."
       }
-    ]
+    ],
+    "content_changed": true
   },
   {
     "id": "mcq-91c67fa287c0724b8c8c181e",
     "sourceIndex": 759,
     "kind": "practice",
-    "q": "A man taking tamsulosin for lower urinary tract symptoms asks about adding daily tadalafil. Which counseling point matches the evidence on combining these agents?",
+    "q": "A man taking tamsulosin for urinary symptoms asks about adding daily tadalafil. What should he be told?",
     "o": [
-      "Risk of additive hypotension without clinically meaningful added symptom relief",
-      "Risk of rebound hypertension alongside complete loss of alpha-blocker efficacy",
-      "Need for concurrent nitrates to sustain urinary flow and erectile improvement",
-      "Predictable prostate volume reduction alongside lower risk of urinary retention"
+      "Added hypotension without meaningful extra relief",
+      "Risk of rebound hypertension and loss of tamsulosin effect",
+      "A need for nitrates to sustain flow and erections",
+      "Predictable prostate shrinkage and less retention"
     ],
     "c": 0,
     "accepted": [
       0
     ],
     "t": "Hazzard",
-    "explanation": "**Adding daily tadalafil to an alpha blocker risks hypotension with minimal added urinary relief.** Combined therapy lowers symptom scores by under two points, below the three-point threshold for meaningful change. Clinicians may still combine them for erectile dysfunction after warning about dizziness.\n\n**A. Additive hypotension, minimal urinary gain.** Combining both vasodilators lowers blood pressure while added urinary relief stays insignificant (pp. 564, 566, 568).\n**B. Rebound hypertension, lost efficacy.** Adding tadalafil lowers blood pressure rather than causing rebound hypertension or blocking tamsulosin.\n**C. Concurrent nitrates required.** Nitrates are strictly contraindicated with tadalafil because combining them causes severe hypotension.\n**D. Prostate shrinkage, lower retention.** Neither tadalafil nor tamsulosin shrinks prostate volume or lowers urinary retention risk.\n\nTrap: Adding tadalafil to tamsulosin gives trivial urinary gain while increasing hypotension risk.",
+    "explanation": "**There is no clear benefit from adding a PDE-5 inhibitor to an alpha-blocker: the reduction in symptom score is statistically but not clinically significant, and the combination can cause dangerous hypotension.**\n\n**A. Hypotension, little gain.** This is the counseling point.\n**B. Rebound hypertension.** The risk is hypotension.\n**C. Nitrates.** Nitrates are not part of this treatment.\n**D. Prostate shrinkage.** Neither drug shrinks the prostate.\n\nReference · Hazzard 8e, Ch. 38, pp. 566, 568.",
     "ref": "Hazzard Ch 38 — BENIGN PROSTATE DISORDERS",
     "images": [],
     "topic": 11,
@@ -56582,46 +56584,46 @@
     "chapterTitle": "BENIGN PROSTATE DISORDERS",
     "sourceType": "Hazzard practice",
     "sourceChecked": {
-      "release": "v367",
-      "route": "full-treatment-r3",
-      "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed.",
-      "locator": "pp. 564, 566, 568",
+      "release": "v671",
+      "route": "fix70a-book-check",
+      "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 38",
+      "locator": "pp. 566, 568",
       "outcome": "VERIFIED",
-      "changedAt": "2026-11-30T03:30:00+00:00"
+      "changedAt": "2026-12-12T22:40:00+02:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Additive hypotension, minimal urinary gain.** Combining both vasodilators lowers blood pressure while added urinary relief stays insignificant (pp. 564, 566, 568)."
+          "body": ". Hypotension, little gain.** This is the counseling point."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Rebound hypertension, lost efficacy.** Adding tadalafil lowers blood pressure rather than causing rebound hypertension or blocking tamsulosin."
+          "body": ". Rebound hypertension.** The risk is hypotension."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Concurrent nitrates required.** Nitrates are strictly contraindicated with tadalafil because combining them causes severe hypotension."
+          "body": ". Nitrates.** Nitrates are not part of this treatment."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Prostate shrinkage, lower retention.** Neither tadalafil nor tamsulosin shrinks prostate volume or lowers urinary retention risk."
+          "body": ". Prostate shrinkage.** Neither drug shrinks the prostate."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Adding daily tadalafil to an alpha blocker risks hypotension with minimal added urinary relief.** Combined therapy lowers symptom scores by under two points, below the three-point threshold for meaningful change. Clinicians may still combine them for erectile dysfunction after warning about dizziness.\n"
+        "text": "**There is no clear benefit from adding a PDE-5 inhibitor to an alpha-blocker: the reduction in symptom score is statistically but not clinically significant, and the combination can cause dangerous hypotension.**\n"
       },
       {
         "options": [
@@ -56644,7 +56646,7 @@
         ]
       },
       {
-        "text": "\nTrap: Adding tadalafil to tamsulosin gives trivial urinary gain while increasing hypotension risk."
+        "text": "\nReference · Hazzard 8e, Ch. 38, pp. 566, 568."
       }
     ],
     "content_changed": true
@@ -56653,19 +56655,19 @@
     "id": "mcq-d5142a000a9fb66c452625c0",
     "sourceIndex": 760,
     "kind": "practice",
-    "q": "A 74-year-old man with progressive lower urinary tract symptoms develops urinary retention with a residual volume of 350 mL. After bladder drainage, which follow-up plan follows Hazzard's guidance?",
+    "q": "A 74-year-old man with progressive urinary symptoms develops retention with 350 mL residual. After drainage, what is the plan?",
     "o": [
-      "Arrange prompt urologic referral to assess the required intervention",
-      "Wait for routine follow-up before deciding whether to refer",
-      "Postpone referral until an initial course of medication has failed",
-      "Defer referral until a further urinary tract infection develops"
+      "Prompt urology referral to decide on intervention",
+      "Routine follow-up before deciding on referral",
+      "Referral after a course of drugs fails",
+      "Referral after another urinary infection"
     ],
     "c": 0,
     "accepted": [
       0
     ],
     "t": "Hazzard",
-    "explanation": "**Urinary retention above 250–300 mL requires prompt urologic referral even after bladder drainage.** Other absolute referral indications include recurrent urinary infections, bladder stones, hematuria, and renal impairment. Draining the bladder treats the acute episode without resolving obstruction or detrusor weakness.\n\n**A. Prompt urologic referral.** A 350 mL residual exceeds referral thresholds and requires specialist assessment after drainage (p. 565).\n**B. Wait for routine follow-up.** Routine watchful waiting suits uncomplicated mild symptoms rather than established urinary retention.\n**C. Postpone until medication fails.** Medication failure prompts referral in uncomplicated symptoms, whereas retention already mandates immediate evaluation.\n**D. Defer until another infection.** Waiting for recurrent urinary tract infection delays care and adds preventable patient harm.\n\nTrap: Successful catheter drainage solves the acute distension, yet retention still mandates urologic referral.",
+    "explanation": "**Urinary retention over 250 to 300 mL, acute or chronic, is an absolute indication for prompt urologic referral and intervention, along with recurrent UTIs, bladder stones and hematuria.**\n\n**A. Prompt referral.** Retention is an absolute indication.\n**B. Routine follow-up.** Referral should be prompt.\n**C. After drugs fail.** Retention itself warrants referral.\n**D. After infection.** Retention itself warrants referral.\n\nReference · Hazzard 8e, Ch. 38, p. 565.",
     "ref": "Hazzard Ch 38 — BENIGN PROSTATE DISORDERS",
     "images": [],
     "topic": 50,
@@ -56675,46 +56677,46 @@
     "sourceType": "Hazzard practice",
     "topics": [],
     "sourceChecked": {
-      "release": "v435",
-      "route": "section-I-recheck",
-      "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed.",
+      "release": "v671",
+      "route": "fix70a-book-check",
+      "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 38",
       "locator": "p. 565",
       "outcome": "VERIFIED",
-      "changedAt": "2026-10-11T17:25:45.066666+03:00"
+      "changedAt": "2026-12-12T22:40:00+02:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Prompt urologic referral.** A 350 mL residual exceeds referral thresholds and requires specialist assessment after drainage (p. 565)."
+          "body": ". Prompt referral.** Retention is an absolute indication."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Wait for routine follow-up.** Routine watchful waiting suits uncomplicated mild symptoms rather than established urinary retention."
+          "body": ". Routine follow-up.** Referral should be prompt."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Postpone until medication fails.** Medication failure prompts referral in uncomplicated symptoms, whereas retention already mandates immediate evaluation."
+          "body": ". After drugs fail.** Retention itself warrants referral."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Defer until another infection.** Waiting for recurrent urinary tract infection delays care and adds preventable patient harm."
+          "body": ". After infection.** Retention itself warrants referral."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Urinary retention above 250–300 mL requires prompt urologic referral even after bladder drainage.** Other absolute referral indications include recurrent urinary infections, bladder stones, hematuria, and renal impairment. Draining the bladder treats the acute episode without resolving obstruction or detrusor weakness.\n"
+        "text": "**Urinary retention over 250 to 300 mL, acute or chronic, is an absolute indication for prompt urologic referral and intervention, along with recurrent UTIs, bladder stones and hematuria.**\n"
       },
       {
         "options": [
@@ -56737,27 +56739,28 @@
         ]
       },
       {
-        "text": "\nTrap: Successful catheter drainage solves the acute distension, yet retention still mandates urologic referral."
+        "text": "\nReference · Hazzard 8e, Ch. 38, p. 565."
       }
-    ]
+    ],
+    "content_changed": true
   },
   {
     "id": "mcq-31abbe68c0111e3db701578e",
     "sourceIndex": 761,
     "kind": "practice",
-    "q": "A 69-year-old man with moderate lower urinary tract symptoms asks about saw palmetto. Which description of the phytotherapy evidence agrees with Hazzard?",
+    "q": "A 69-year-old man with moderate urinary symptoms asks about saw palmetto. How strong is the evidence?",
     "o": [
-      "Published trials show consistent comparisons, standardized preparations, and prolonged follow-up",
-      "Published trials show inconsistent findings, nonstandard products, and limited follow-up",
-      "Published trials show superiority over placebo, uniform potency, and sustained relief",
-      "Published trials show frequent adverse effects, poor tolerability, and early dropout"
+      "Consistent, standardized and long-term",
+      "Inconsistent, unstandardized and short-term",
+      "Better than placebo, uniform and lasting",
+      "Marked by frequent side effects and dropout"
     ],
     "c": 1,
     "accepted": [
       1
     ],
     "t": "Hazzard",
-    "explanation": "**Phytotherapy trials for urinary symptoms show inconsistent findings, nonstandardized preparations, and short follow-up.** Although early reviews suggested benefit, a later randomized trial of saw palmetto found no advantage over placebo. Few adverse effects were reported, but most studies lasted only 4 to 24 weeks.\n\n**A. Consistent comparisons and prolonged follow-up.** Plant extracts lacked standardization across studies, preventing reliable comparisons between commercial products.\n**B. Inconsistent findings and limited follow-up.** Hazzard highlights inconsistent efficacy, unstandardized extracts, and short follow-up across saw palmetto studies (p. 568).\n**C. Superiority over placebo and uniform potency.** Placebo-controlled randomized trials in moderate to severe symptoms showed no saw palmetto benefit.\n**D. Frequent adverse effects and early dropout.** Phytotherapy trials generally reported few adverse effects rather than frequent treatment-limiting toxicities.\n\nReference · Hazzard 8e, (marked) · p. 568, Phytotherapy.",
+    "explanation": "**Most phytotherapy trials are short and use unstandardized preparations; a Cochrane review favored saw palmetto, but a later trial found no difference from placebo.** Few side effects are reported, but rigorous long-term data are lacking.\n\n**A. Consistent.** Results conflict and data are short-term.\n**B. Inconsistent and short.** This describes the evidence.\n**C. Better than placebo.** A trial found no difference from placebo.\n**D. Frequent side effects.** Few side effects are reported.\n\nReference · Hazzard 8e, Ch. 38, p. 568.",
     "ref": "Hazzard 8e (marked) · p. 568, Phytotherapy",
     "images": [],
     "topic": 50,
@@ -56768,46 +56771,46 @@
     "topics": [],
     "label": "Source: Hazzard 8e (marked) · p. 568, Phytotherapy",
     "sourceChecked": {
-      "release": "v558",
-      "route": "v556-h8-option-balance",
-      "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed.",
+      "release": "v671",
+      "route": "fix70a-book-check",
+      "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 38",
       "locator": "p. 568",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-09T01:00:00+02:00"
+      "changedAt": "2026-12-12T22:40:00+02:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Consistent comparisons and prolonged follow-up.** Plant extracts lacked standardization across studies, preventing reliable comparisons between commercial products."
+          "body": ". Consistent.** Results conflict and data are short-term."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Inconsistent findings and limited follow-up.** Hazzard highlights inconsistent efficacy, unstandardized extracts, and short follow-up across saw palmetto studies (p. 568)."
+          "body": ". Inconsistent and short.** This describes the evidence."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Superiority over placebo and uniform potency.** Placebo-controlled randomized trials in moderate to severe symptoms showed no saw palmetto benefit."
+          "body": ". Better than placebo.** A trial found no difference from placebo."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Frequent adverse effects and early dropout.** Phytotherapy trials generally reported few adverse effects rather than frequent treatment-limiting toxicities."
+          "body": ". Frequent side effects.** Few side effects are reported."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Phytotherapy trials for urinary symptoms show inconsistent findings, nonstandardized preparations, and short follow-up.** Although early reviews suggested benefit, a later randomized trial of saw palmetto found no advantage over placebo. Few adverse effects were reported, but most studies lasted only 4 to 24 weeks.\n"
+        "text": "**Most phytotherapy trials are short and use unstandardized preparations; a Cochrane review favored saw palmetto, but a later trial found no difference from placebo.** Few side effects are reported, but rigorous long-term data are lacking.\n"
       },
       {
         "options": [
@@ -56830,7 +56833,7 @@
         ]
       },
       {
-        "text": "\nReference · Hazzard 8e, (marked) · p. 568, Phytotherapy."
+        "text": "\nReference · Hazzard 8e, Ch. 38, p. 568."
       }
     ],
     "content_changed": true
@@ -56839,19 +56842,19 @@
     "id": "mcq-4a67daf896618faf079e1cb0",
     "sourceIndex": 762,
     "kind": "practice",
-    "q": "An 82-year-old man with prostatic symptoms asks how prostatic urethral lift (PUL) and transurethral resection of the prostate (TURP) compare before choosing a procedure. Which comparison is described in Hazzard?",
+    "q": "An 82-year-old man with prostatic symptoms asks how prostatic urethral lift compares with TURP. What did a randomized trial show?",
     "o": [
-      "PUL provides greater symptom relief; TURP better preserves ejaculation",
-      "TURP provides greater symptom relief; PUL better preserves ejaculation",
-      "PUL provides greater symptom relief and a greater improvement in urinary flow",
-      "TURP provides better preservation of ejaculation and overall sexual function"
+      "Lift relieves more symptoms; TURP spares ejaculation",
+      "TURP relieves more symptoms; lift spares ejaculation",
+      "Lift relieves more symptoms and improves flow more",
+      "TURP better preserves ejaculation and sexual function"
     ],
     "c": 1,
     "accepted": [
       1
     ],
     "t": "Hazzard",
-    "explanation": "**TURP provides greater symptom and flow improvement, whereas prostatic urethral lift better preserves ejaculation.** Randomized data show greater IPSS reduction and peak flow after TURP, while retrograde ejaculation occurs in 74%. Urethral lift preserves ejaculatory and erectile function for prostates under 70 mL without a middle lobe, though retreatment is higher.\n\n**A. Lift for relief, TURP for ejaculation.** Comparison outcomes are reversed because TURP achieves superior symptom relief and urinary flow.\n**B. TURP for relief, lift for ejaculation.** Randomized trials show greater symptom relief after TURP and preserved ejaculation after lift (p. 569).\n**C. Lift better for symptoms and flow.** TURP produced larger IPSS reductions and higher peak urinary flow at two years. Urethral lift offers faster office recovery and sexual preservation rather than superior flow.\n**D. TURP better for sexual function.** Retrograde ejaculation follows TURP in roughly 74% of patients. Prostatic urethral lift showed no ejaculatory or erectile dysfunction in the trial.\n\nTrap: Urethral lift preserves sexual function but delivers less symptom relief than TURP.",
+    "explanation": "**In a trial, more men improved with TURP than with urethral lift, and TURP gave greater symptom and flow improvement at 2 years, while the lift was less likely to alter sexual function, with no ejaculatory or erectile dysfunction.**\n\n**A. Lift better.** TURP gave more relief.\n**B. TURP relief, lift spares.** This matches the trial.\n**C. Lift better flow.** TURP gave better flow.\n**D. TURP spares.** The lift spared sexual function.\n\nReference · Hazzard 8e, Ch. 38, p. 569.",
     "ref": "Hazzard Ch 38 — BENIGN PROSTATE DISORDERS",
     "images": [],
     "topic": 11,
@@ -56860,46 +56863,46 @@
     "chapterTitle": "BENIGN PROSTATE DISORDERS",
     "sourceType": "Hazzard practice",
     "sourceChecked": {
-      "release": "v435",
-      "route": "section-I-recheck",
-      "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed.",
+      "release": "v671",
+      "route": "fix70a-book-check",
+      "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 38",
       "locator": "p. 569",
       "outcome": "VERIFIED",
-      "changedAt": "2026-10-11T17:02:00.731168+03:00"
+      "changedAt": "2026-12-12T22:40:00+02:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Lift for relief, TURP for ejaculation.** Comparison outcomes are reversed because TURP achieves superior symptom relief and urinary flow."
+          "body": ". Lift better.** TURP gave more relief."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". TURP for relief, lift for ejaculation.** Randomized trials show greater symptom relief after TURP and preserved ejaculation after lift (p. 569)."
+          "body": ". TURP relief, lift spares.** This matches the trial."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Lift better for symptoms and flow.** TURP produced larger IPSS reductions and higher peak urinary flow at two years. Urethral lift offers faster office recovery and sexual preservation rather than superior flow."
+          "body": ". Lift better flow.** TURP gave better flow."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". TURP better for sexual function.** Retrograde ejaculation follows TURP in roughly 74% of patients. Prostatic urethral lift showed no ejaculatory or erectile dysfunction in the trial."
+          "body": ". TURP spares.** The lift spared sexual function."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**TURP provides greater symptom and flow improvement, whereas prostatic urethral lift better preserves ejaculation.** Randomized data show greater IPSS reduction and peak flow after TURP, while retrograde ejaculation occurs in 74%. Urethral lift preserves ejaculatory and erectile function for prostates under 70 mL without a middle lobe, though retreatment is higher.\n"
+        "text": "**In a trial, more men improved with TURP than with urethral lift, and TURP gave greater symptom and flow improvement at 2 years, while the lift was less likely to alter sexual function, with no ejaculatory or erectile dysfunction.**\n"
       },
       {
         "options": [
@@ -56922,27 +56925,28 @@
         ]
       },
       {
-        "text": "\nTrap: Urethral lift preserves sexual function but delivers less symptom relief than TURP."
+        "text": "\nReference · Hazzard 8e, Ch. 38, p. 569."
       }
-    ]
+    ],
+    "content_changed": true
   },
   {
     "id": "mcq-32ab39584072284434f99951",
     "sourceIndex": 763,
     "kind": "practice",
-    "q": "What feature of bipolar TURP reduces the risk of the classic dilutional TURP syndrome?",
+    "q": "A man is scheduled for TURP. What feature of the bipolar technique removes the risk of dilutional TURP syndrome?",
     "o": [
-      "A shorter urethral resection loop",
-      "Use of isotonic saline for irrigation",
-      "Removal of the transition zone by enucleation",
-      "Avoidance of continuous bladder irrigation"
+      "A shorter resection loop",
+      "Isotonic saline irrigation",
+      "Enucleation of the transition zone",
+      "No continuous bladder irrigation"
     ],
     "c": 1,
     "accepted": [
       1
     ],
     "t": "Hazzard",
-    "explanation": "**Bipolar TURP uses isotonic saline irrigation, eliminating the cause of classic dilutional TUR syndrome.** Monopolar resection requires hypotonic nonconductive fluid such as glycine, whose absorption causes dilutional hyponatremia and hypervolemia. Because bipolar current flows between electrodes on the resectoscope, saline irrigation can be used safely with fewer transfusions.\n\n**A. Shorter urethral resection loop.** Loop geometry does not alter fluid absorption or prevent dilutional hyponatremia. Classic TUR syndrome depends on hypotonic irrigant absorption and operative duration.\n**B. Isotonic saline irrigation.** Bipolar circuits allow isotonic saline irrigation because no nonconductive medium is needed (p. 568). Absorbed isotonic saline does not dilute serum sodium or cause TUR syndrome.\n**C. Transition zone enucleation.** En-bloc enucleation with morcellation describes holmium or thulium laser procedures for large glands.\n**D. Avoidance of continuous irrigation.** Monopolar and bipolar TURP both require continuous irrigation for visibility and tissue clearing.\n\nReference · Hazzard 8e, pp. 568–569. EAU male LUTS guideline, 2026.",
+    "explanation": "**Monopolar TURP needs nonconductive irrigation such as glycine or water, which risks dilutional hyponatremia; the bipolar generator allows isotonic irrigation, eliminating TURP syndrome.**\n\n**A. Shorter loop.** This is not the difference.\n**B. Isotonic saline.** This removes the risk.\n**C. Enucleation.** This describes laser enucleation.\n**D. No irrigation.** Irrigation is still used.\n\nReference · Hazzard 8e, Ch. 38, p. 568.",
     "ref": "Hazzard Ch 38 — BENIGN PROSTATE DISORDERS",
     "images": [],
     "topic": 50,
@@ -56952,46 +56956,46 @@
     "sourceType": "Hazzard practice",
     "topics": [],
     "sourceChecked": {
-      "release": "v367",
-      "route": "full-treatment-r3",
-      "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed.",
+      "release": "v671",
+      "route": "fix70a-book-check",
+      "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 38",
       "locator": "p. 568",
       "outcome": "VERIFIED",
-      "changedAt": "2026-11-30T03:30:00+00:00"
+      "changedAt": "2026-12-12T22:40:00+02:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Shorter urethral resection loop.** Loop geometry does not alter fluid absorption or prevent dilutional hyponatremia. Classic TUR syndrome depends on hypotonic irrigant absorption and operative duration."
+          "body": ". Shorter loop.** This is not the difference."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Isotonic saline irrigation.** Bipolar circuits allow isotonic saline irrigation because no nonconductive medium is needed (p. 568). Absorbed isotonic saline does not dilute serum sodium or cause TUR syndrome."
+          "body": ". Isotonic saline.** This removes the risk."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Transition zone enucleation.** En-bloc enucleation with morcellation describes holmium or thulium laser procedures for large glands."
+          "body": ". Enucleation.** This describes laser enucleation."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Avoidance of continuous irrigation.** Monopolar and bipolar TURP both require continuous irrigation for visibility and tissue clearing."
+          "body": ". No irrigation.** Irrigation is still used."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Bipolar TURP uses isotonic saline irrigation, eliminating the cause of classic dilutional TUR syndrome.** Monopolar resection requires hypotonic nonconductive fluid such as glycine, whose absorption causes dilutional hyponatremia and hypervolemia. Because bipolar current flows between electrodes on the resectoscope, saline irrigation can be used safely with fewer transfusions.\n"
+        "text": "**Monopolar TURP needs nonconductive irrigation such as glycine or water, which risks dilutional hyponatremia; the bipolar generator allows isotonic irrigation, eliminating TURP syndrome.**\n"
       },
       {
         "options": [
@@ -57014,27 +57018,28 @@
         ]
       },
       {
-        "text": "\nReference · Hazzard 8e, pp. 568–569. EAU male LUTS guideline, 2026."
+        "text": "\nReference · Hazzard 8e, Ch. 38, p. 568."
       }
-    ]
+    ],
+    "content_changed": true
   },
   {
     "id": "mcq-547576d656fb8d8bea550882",
     "sourceIndex": 764,
     "kind": "practice",
-    "q": "A 71-year-old man whose urinary symptoms improved after TURP returns years later with renewed voiding difficulty. Which explanation belongs in counseling about long-term outcomes?",
+    "q": "A 71-year-old man whose symptoms improved after TURP returns years later with renewed voiding difficulty. What belongs in counseling?",
     "o": [
-      "Initial improvement typically grows stronger over subsequent years",
-      "Symptomatic benefit often wanes over time and reoperation may be needed",
-      "Late symptom return usually reflects infection acquired during surgery",
-      "Late symptom return usually reflects newly developing prostate cancer"
+      "The benefit usually grows over the years",
+      "The benefit often wanes, and reoperation may be needed",
+      "Late symptoms usually reflect surgical infection",
+      "Late symptoms usually reflect new prostate cancer"
     ],
     "c": 1,
     "accepted": [
       1
     ],
     "t": "Hazzard",
-    "explanation": "**TURP symptom relief often wanes over time, and some men eventually require reoperation.** Symptom reduction declines from 87% at 3 months to 75% at 7 years because residual prostatic tissue remains. Reoperation averages 1% to 2% per year overall and 4% per year in men over 80.\n\n**A. Benefit grows stronger over years.** Symptom improvement peaks early after TURP and gradually declines over subsequent years. Efficacy falls from 87% at three months to 75% by seven years.\n**B. Benefit wanes; reoperation sometimes needed.** Long-term follow-up shows fading relief in some men, with 1% to 2% annual reoperations (pp. 568–569).\n**C. Late perioperative surgical infection.** Perioperative urinary infection presents early with fever or dysuria rather than years later.\n**D. Newly developing prostate cancer.** Benign hyperplasia does not cause prostate cancer, which usually arises peripherally. Clinicians evaluate PSA and exam findings, yet waning TURP relief remains more common.\n\nTrap: Late voiding recurrence usually reflects waning TURP effect rather than infection or cancer.",
+    "explanation": "**TURP efficacy declines over time, from an 87% fall in symptoms at 3 months to 75% at 7 years, and reoperation averages 1% to 2% per year.**\n\n**A. Grows.** The benefit declines over time.\n**B. Wanes, reoperation.** This matches the outcomes.\n**C. Infection.** This is not the explanation given.\n**D. Cancer.** This is not the explanation given.\n\nReference · Hazzard 8e, Ch. 38, p. 568.",
     "ref": "Hazzard Ch 38 — BENIGN PROSTATE DISORDERS",
     "images": [],
     "topic": 11,
@@ -57043,46 +57048,46 @@
     "chapterTitle": "BENIGN PROSTATE DISORDERS",
     "sourceType": "Hazzard practice",
     "sourceChecked": {
-      "release": "v367",
-      "route": "full-treatment-r3",
-      "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed.",
-      "locator": "pp. 568–569",
+      "release": "v671",
+      "route": "fix70a-book-check",
+      "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 38",
+      "locator": "p. 568",
       "outcome": "VERIFIED",
-      "changedAt": "2026-11-30T03:30:00+00:00"
+      "changedAt": "2026-12-12T22:40:00+02:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Benefit grows stronger over years.** Symptom improvement peaks early after TURP and gradually declines over subsequent years. Efficacy falls from 87% at three months to 75% by seven years."
+          "body": ". Grows.** The benefit declines over time."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Benefit wanes; reoperation sometimes needed.** Long-term follow-up shows fading relief in some men, with 1% to 2% annual reoperations (pp. 568–569)."
+          "body": ". Wanes, reoperation.** This matches the outcomes."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Late perioperative surgical infection.** Perioperative urinary infection presents early with fever or dysuria rather than years later."
+          "body": ". Infection.** This is not the explanation given."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Newly developing prostate cancer.** Benign hyperplasia does not cause prostate cancer, which usually arises peripherally. Clinicians evaluate PSA and exam findings, yet waning TURP relief remains more common."
+          "body": ". Cancer.** This is not the explanation given."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**TURP symptom relief often wanes over time, and some men eventually require reoperation.** Symptom reduction declines from 87% at 3 months to 75% at 7 years because residual prostatic tissue remains. Reoperation averages 1% to 2% per year overall and 4% per year in men over 80.\n"
+        "text": "**TURP efficacy declines over time, from an 87% fall in symptoms at 3 months to 75% at 7 years, and reoperation averages 1% to 2% per year.**\n"
       },
       {
         "options": [
@@ -57105,7 +57110,7 @@
         ]
       },
       {
-        "text": "\nTrap: Late voiding recurrence usually reflects waning TURP effect rather than infection or cancer."
+        "text": "\nReference · Hazzard 8e, Ch. 38, p. 568."
       }
     ],
     "content_changed": true
@@ -57114,19 +57119,19 @@
     "id": "mcq-572354876b00f8cddc2fdaba",
     "sourceIndex": 765,
     "kind": "practice",
-    "q": "A 68-year-old man has lower urinary tract symptoms from benign prostatic hyperplasia and erectile dysfunction. He has no cardiovascular contraindication to PDE-5 inhibitors and takes no BPH medication. Which daily PDE-5 inhibitor does Hazzard identify as specifically approved for male LUTS?",
+    "q": "A 68-year-old man has urinary symptoms from prostatic enlargement and erectile dysfunction, with no cardiac contraindication and no current prostate drug. Which daily PDE-5 inhibitor is approved for both?",
     "o": [
-      "Daily tadalafil treatment",
-      "Daily sildenafil treatment",
-      "Daily vardenafil treatment",
-      "Daily avanafil treatment"
+      "Tadalafil",
+      "Sildenafil",
+      "Vardenafil",
+      "Avanafil"
     ],
     "c": 0,
     "accepted": [
       0
     ],
     "t": "Hazzard",
-    "explanation": "**Tadalafil 5 mg daily is the only PDE-5 inhibitor approved for BPH urinary symptoms.** Daily dosing relaxes bladder neck, prostate, and urethral smooth muscle, modestly improving symptom scores without raising peak flow. Nitrates are strictly contraindicated, and combining PDE-5 inhibitors with alpha-blockers risks hypotension.\n\n**A. Daily tadalafil 5 mg.** Daily tadalafil 5 mg treats both benign prostatic hyperplasia symptoms and erectile dysfunction (Harrison 22e, pp. 564, 567).\n**B. Daily sildenafil treatment.** Sildenafil showed modest symptom improvement in trials but lacks approval for urinary symptoms.\n**C. Daily vardenafil treatment.** Vardenafil was studied only in men under 65 and lacks urinary symptom approval.\n**D. Daily avanafil treatment.** Avanafil is a PDE-5 inhibitor approved solely for treating erectile dysfunction. Shared class mechanisms do not grant avanafil an indication for urinary symptoms.\n\nTrap: All PDE-5 inhibitors relax prostatic smooth muscle, yet only tadalafil holds the urinary indication.",
+    "explanation": "**Tadalafil is approved as a single agent for lower urinary tract symptoms and erectile dysfunction, at 5 mg once daily.**\n\n**A. Tadalafil.** This is the approved agent.\n**B. Sildenafil.** It is not the agent listed for urinary symptoms.\n**C. Vardenafil.** It is not the agent listed for urinary symptoms.\n**D. Avanafil.** It is not the agent listed for urinary symptoms.\n\nReference · Hazzard 8e, Ch. 38, pp. 566, 568, Table 38-7.",
     "ref": "Hazzard Ch 38 — BENIGN PROSTATE DISORDERS",
     "images": [],
     "topic": 50,
@@ -57136,46 +57141,46 @@
     "sourceType": "Hazzard practice",
     "topics": [],
     "sourceChecked": {
-      "release": "v393",
-      "route": "audit",
-      "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed.",
-      "locator": "567",
+      "release": "v671",
+      "route": "fix70a-book-check",
+      "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 38",
+      "locator": "p. 568",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-02"
+      "changedAt": "2026-12-12T22:40:00+02:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Daily tadalafil 5 mg.** Daily tadalafil 5 mg treats both benign prostatic hyperplasia symptoms and erectile dysfunction (Harrison 22e, pp. 564, 567)."
+          "body": ". Tadalafil.** This is the approved agent."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Daily sildenafil treatment.** Sildenafil showed modest symptom improvement in trials but lacks approval for urinary symptoms."
+          "body": ". Sildenafil.** It is not the agent listed for urinary symptoms."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Daily vardenafil treatment.** Vardenafil was studied only in men under 65 and lacks urinary symptom approval."
+          "body": ". Vardenafil.** It is not the agent listed for urinary symptoms."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Daily avanafil treatment.** Avanafil is a PDE-5 inhibitor approved solely for treating erectile dysfunction. Shared class mechanisms do not grant avanafil an indication for urinary symptoms."
+          "body": ". Avanafil.** It is not the agent listed for urinary symptoms."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Tadalafil 5 mg daily is the only PDE-5 inhibitor approved for BPH urinary symptoms.** Daily dosing relaxes bladder neck, prostate, and urethral smooth muscle, modestly improving symptom scores without raising peak flow. Nitrates are strictly contraindicated, and combining PDE-5 inhibitors with alpha-blockers risks hypotension.\n"
+        "text": "**Tadalafil is approved as a single agent for lower urinary tract symptoms and erectile dysfunction, at 5 mg once daily.**\n"
       },
       {
         "options": [
@@ -57198,7 +57203,7 @@
         ]
       },
       {
-        "text": "\nTrap: All PDE-5 inhibitors relax prostatic smooth muscle, yet only tadalafil holds the urinary indication."
+        "text": "\nReference · Hazzard 8e, Ch. 38, pp. 566, 568, Table 38-7."
       }
     ],
     "content_changed": true
@@ -101875,19 +101880,19 @@
     "id": "mcq-69e03b307316b91224925641",
     "sourceIndex": 1252,
     "kind": "practice",
-    "q": "A 79-year-old patient develops new nighttime urination after starting gabapentin for neuropathic pain. Under which category of nocturia causes is gabapentin classified?",
+    "q": "A 79-year-old develops new nocturia after starting gabapentin for neuropathic pain. How does gabapentin cause it?",
     "o": [
-      "Nocturnal polyuria via medication-induced peripheral edema",
-      "Sleep disturbance via medication-induced nocturnal arousal",
-      "Lower urinary tract dysfunction via detrusor overactivity",
-      "Lower urinary tract dysfunction via impaired contractility"
+      "Nocturnal polyuria from drug-induced edema",
+      "Sleep disturbance from nighttime arousal",
+      "Detrusor overactivity",
+      "Impaired bladder contraction"
     ],
     "c": 0,
     "accepted": [
       0
     ],
     "t": "Hazzard",
-    "explanation": "**Gabapentin causes nocturia through nocturnal polyuria by inducing daytime peripheral leg edema.** When the patient lies flat at night, pooled leg fluid returns to the circulation and increases urine output. Other edema-causing drugs include pregabalin, thiazolidinediones, NSAIDs, and dihydropyridine calcium channel blockers.\n\n**A. Nocturnal polyuria from edema.** Gabapentin causes peripheral edema that mobilizes into urine when lying flat overnight (pp. 561–562). Nocturnal polyuria means over one-third of 24-hour urine output occurs during sleep.\n**B. Sleep disturbance from arousal.** Stimulants, steroids, beta blockers, and SSRIs disturb sleep, whereas gabapentin causes edema.\n**C. Detrusor overactivity dysfunction.** Detrusor overactivity shrinks functional bladder capacity and causes small voids day and night.\n**D. Impaired detrusor contractility.** Weak bladder contraction raises postvoid residual rather than increasing nighttime urine production.\n\nTrap: New nighttime urination after starting gabapentin reflects mobilized leg edema, not bladder dysfunction.",
+    "explanation": "**Peripheral edema causes nocturnal polyuria because edema fluid mobilizes when the patient lies down; gabapentin, pregabalin, thiazolidinediones, NSAIDs and nifedipine are listed edema-causing drugs.**\n\n**A. Edema, polyuria.** This is its category.\n**B. Sleep disturbance.** Stimulants, beta-blockers and SSRIs are the listed drugs here.\n**C. Overactivity.** This is a bladder cause.\n**D. Poor contraction.** This is a bladder cause.\n\nReference · Hazzard 8e, Ch. 38, pp. 561–562, Table 38-4.",
     "ref": "Hazzard Ch 38 — BENIGN PROSTATE DISORDERS",
     "images": [],
     "topic": 11,
@@ -101896,46 +101901,46 @@
     "chapterTitle": "BENIGN PROSTATE DISORDERS",
     "sourceType": "Hazzard practice",
     "sourceChecked": {
-      "release": "v367",
-      "route": "full-treatment-r3",
-      "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed.",
-      "locator": "pp. 561–562",
+      "release": "v671",
+      "route": "fix70a-book-check",
+      "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 38",
+      "locator": "p. 562, Table 38-4",
       "outcome": "VERIFIED",
-      "changedAt": "2026-11-30T03:30:00+00:00"
+      "changedAt": "2026-12-12T22:40:00+02:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Nocturnal polyuria from edema.** Gabapentin causes peripheral edema that mobilizes into urine when lying flat overnight (pp. 561–562). Nocturnal polyuria means over one-third of 24-hour urine output occurs during sleep."
+          "body": ". Edema, polyuria.** This is its category."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Sleep disturbance from arousal.** Stimulants, steroids, beta blockers, and SSRIs disturb sleep, whereas gabapentin causes edema."
+          "body": ". Sleep disturbance.** Stimulants, beta-blockers and SSRIs are the listed drugs here."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Detrusor overactivity dysfunction.** Detrusor overactivity shrinks functional bladder capacity and causes small voids day and night."
+          "body": ". Overactivity.** This is a bladder cause."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Impaired detrusor contractility.** Weak bladder contraction raises postvoid residual rather than increasing nighttime urine production."
+          "body": ". Poor contraction.** This is a bladder cause."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Gabapentin causes nocturia through nocturnal polyuria by inducing daytime peripheral leg edema.** When the patient lies flat at night, pooled leg fluid returns to the circulation and increases urine output. Other edema-causing drugs include pregabalin, thiazolidinediones, NSAIDs, and dihydropyridine calcium channel blockers.\n"
+        "text": "**Peripheral edema causes nocturnal polyuria because edema fluid mobilizes when the patient lies down; gabapentin, pregabalin, thiazolidinediones, NSAIDs and nifedipine are listed edema-causing drugs.**\n"
       },
       {
         "options": [
@@ -101958,7 +101963,7 @@
         ]
       },
       {
-        "text": "\nTrap: New nighttime urination after starting gabapentin reflects mobilized leg edema, not bladder dysfunction."
+        "text": "\nReference · Hazzard 8e, Ch. 38, pp. 561–562, Table 38-4."
       }
     ],
     "content_changed": true
@@ -104362,19 +104367,19 @@
     "id": "mcq-cd622a8eb755e967e6603da4",
     "sourceIndex": 1279,
     "kind": "practice",
-    "q": "An 84-year-old man with moderate dementia (MMSE 18), diabetes, and benign prostatic hyperplasia has daily urinary leakage for three weeks. He takes donepezil 10 mg, metformin 1000 mg twice daily, and tamsulosin 0.4 mg daily. His bladder is palpable to the umbilicus; anal tone is normal and stool is present in the rectal vault. Postvoid residual is 450 mL and creatinine is 1.8 mg/dL, up from 1.2. Which approach addresses urinary retention?",
+    "q": "An 84-year-old man with moderate dementia, diabetes and prostatic enlargement on tamsulosin has had daily leakage for 3 weeks; his bladder is palpable to the umbilicus. What is the next step?",
     "o": [
-      "Start oxybutynin and manage the leakage as a storage symptom.",
-      "Arrange catheter drainage and prompt urologic evaluation.",
-      "Increase tamsulosin and defer evaluation of the retained urine.",
-      "Stop donepezil and defer evaluation of the retained urine."
+      "Start oxybutynin for storage symptoms",
+      "Drain the bladder and arrange prompt urology review",
+      "Raise tamsulosin and defer the retention workup",
+      "Stop donepezil and defer the retention workup"
     ],
     "c": 1,
     "accepted": [
       1
     ],
     "t": "Hazzard",
-    "explanation": "**Overflow incontinence with a 450 mL residual and rising creatinine needs drainage and urologic referral.** Chronic retention above 250–300 mL with renal impairment signals dangerous back-pressure on the kidneys. Rectal stool impaction and offending medications must also be addressed promptly.\n\n**A. Start oxybutynin for storage leakage.** Oxybutynin weakens detrusor contraction, deepens urinary retention, and worsens cognition in dementia.\n**B. Catheter drainage and urologic evaluation.** Prompt catheter drainage protects the kidneys while urology evaluates obstruction or detrusor failure (p. 565).\n**C. Increase tamsulosin, defer evaluation.** Raising tamsulosin cannot empty an overdistended bladder or protect the kidneys.\n**D. Stop donepezil, defer evaluation.** Stopping donepezil cannot empty 450 mL of retained urine or protect the kidneys.\n\nTrap: Daily leakage mimics overactive bladder, yet a 450 mL residual proves overflow retention.",
+    "explanation": "**A bladder palpable to the umbilicus means retention; retention over 250 to 300 mL is an absolute indication for prompt urologic referral and intervention.** Alpha-blockers do not prevent retention.\n\n**A. Oxybutynin.** An antimuscarinic could worsen retention.\n**B. Drain and refer.** This treats the retention.\n**C. Raise tamsulosin.** Alpha-blockers do not prevent retention.\n**D. Stop donepezil.** This leaves the retention untreated.\n\nReference · Hazzard 8e, Ch. 38, pp. 565–566.",
     "ref": "Hazzard Ch 38 — BENIGN PROSTATE DISORDERS",
     "images": [],
     "topic": 11,
@@ -104386,46 +104391,46 @@
       50
     ],
     "sourceChecked": {
-      "release": "v435",
-      "route": "section-I-recheck",
-      "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed.",
+      "release": "v671",
+      "route": "fix70a-book-check",
+      "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 38",
       "locator": "p. 565",
       "outcome": "VERIFIED",
-      "changedAt": "2026-10-11T18:22:04.863896+03:00"
+      "changedAt": "2026-12-12T22:40:00+02:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Start oxybutynin for storage leakage.** Oxybutynin weakens detrusor contraction, deepens urinary retention, and worsens cognition in dementia."
+          "body": ". Oxybutynin.** An antimuscarinic could worsen retention."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Catheter drainage and urologic evaluation.** Prompt catheter drainage protects the kidneys while urology evaluates obstruction or detrusor failure (p. 565)."
+          "body": ". Drain and refer.** This treats the retention."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Increase tamsulosin, defer evaluation.** Raising tamsulosin cannot empty an overdistended bladder or protect the kidneys."
+          "body": ". Raise tamsulosin.** Alpha-blockers do not prevent retention."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Stop donepezil, defer evaluation.** Stopping donepezil cannot empty 450 mL of retained urine or protect the kidneys."
+          "body": ". Stop donepezil.** This leaves the retention untreated."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Overflow incontinence with a 450 mL residual and rising creatinine needs drainage and urologic referral.** Chronic retention above 250–300 mL with renal impairment signals dangerous back-pressure on the kidneys. Rectal stool impaction and offending medications must also be addressed promptly.\n"
+        "text": "**A bladder palpable to the umbilicus means retention; retention over 250 to 300 mL is an absolute indication for prompt urologic referral and intervention.** Alpha-blockers do not prevent retention.\n"
       },
       {
         "options": [
@@ -104448,27 +104453,28 @@
         ]
       },
       {
-        "text": "\nTrap: Daily leakage mimics overactive bladder, yet a 450 mL residual proves overflow retention."
+        "text": "\nReference · Hazzard 8e, Ch. 38, pp. 565–566."
       }
-    ]
+    ],
+    "content_changed": true
   },
   {
     "id": "mcq-5508470dff13ec7409c790ee",
     "sourceIndex": 1280,
     "kind": "practice",
-    "q": "A 79-year-old man with lower urinary tract symptoms due to benign prostatic enlargement starts tamsulosin. Which counseling point matches Hazzard’s description of alpha-blockers?",
+    "q": "A 79-year-old man starts tamsulosin for prostatic symptoms. What counseling point applies?",
     "o": [
-      "Monitor for dizziness and hypotension during treatment",
-      "Expect prevention of urinary retention with continued treatment",
-      "Prefer the drug as first-line treatment for hypertension",
-      "Start with a high dose to reduce first-dose hypotension"
+      "Watch for dizziness and low blood pressure",
+      "Expect it to prevent urinary retention",
+      "Use it as a first-line blood pressure drug",
+      "Start high to avoid first-dose hypotension"
     ],
     "c": 0,
     "accepted": [
       0
     ],
     "t": "Hazzard",
-    "explanation": "**Even selective alpha-blockers like tamsulosin can cause dizziness and hypotension, requiring postural symptom counseling.** Starting with the lowest dose at bedtime minimizes first-dose hypotension, though blood pressure still requires monitoring. Alpha-blockers do not prevent urinary retention and should not be used as first-line antihypertensives.\n\n**A. Monitor for dizziness and hypotension.** Dizziness and hypotension remain core alpha-blocker adverse effects that increase fall risk (p. 566). Selective agents like tamsulosin reduce but never eliminate postural blood pressure drops.\n**B. Expect urinary retention prevention.** Alpha-blockers improve urinary flow symptoms without preventing future acute urinary retention.\n**C. Use as first-line hypertension drug.** Alpha-blockers are avoided as first-line antihypertensives even when hypertension and BPH coexist. Tamsulosin is not an antihypertensive, and nonselective agents carry Beers list warnings.\n**D. Start high to prevent hypotension.** First-dose hypotension is minimized by starting at the lowest dose taken at bedtime.\n\nReference · Hazzard 8e, pp. 564–566, Tables 38-6 and 38-7. EAU male LUTS guideline, 2026. Flomax (tamsulosin) prescribing information, 2024.",
+    "explanation": "**All alpha-blockers can cause asthenia, headache, dizziness and hypotension, though less with selective agents; slow titration from low doses and nighttime dosing reduce first-dose hypotension.**\n\n**A. Dizziness.** This is the counseling point.\n**B. Prevents retention.** Alpha-blockers do not prevent retention.\n**C. Blood pressure drug.** They should be avoided as first-line antihypertensives.\n**D. Start high.** Low starting doses reduce first-dose hypotension.\n\nReference · Hazzard 8e, Ch. 38, p. 566.",
     "ref": "Hazzard Ch 38 — BENIGN PROSTATE DISORDERS",
     "images": [],
     "topic": 40,
@@ -104477,46 +104483,46 @@
     "chapterTitle": "BENIGN PROSTATE DISORDERS",
     "sourceType": "Hazzard practice",
     "sourceChecked": {
-      "release": "v435",
-      "route": "section-I-recheck",
-      "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed.",
+      "release": "v671",
+      "route": "fix70a-book-check",
+      "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 38",
       "locator": "p. 566",
       "outcome": "VERIFIED",
-      "changedAt": "2026-10-11T17:25:45.066666+03:00"
+      "changedAt": "2026-12-12T22:40:00+02:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Monitor for dizziness and hypotension.** Dizziness and hypotension remain core alpha-blocker adverse effects that increase fall risk (p. 566). Selective agents like tamsulosin reduce but never eliminate postural blood pressure drops."
+          "body": ". Dizziness.** This is the counseling point."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Expect urinary retention prevention.** Alpha-blockers improve urinary flow symptoms without preventing future acute urinary retention."
+          "body": ". Prevents retention.** Alpha-blockers do not prevent retention."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Use as first-line hypertension drug.** Alpha-blockers are avoided as first-line antihypertensives even when hypertension and BPH coexist. Tamsulosin is not an antihypertensive, and nonselective agents carry Beers list warnings."
+          "body": ". Blood pressure drug.** They should be avoided as first-line antihypertensives."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Start high to prevent hypotension.** First-dose hypotension is minimized by starting at the lowest dose taken at bedtime."
+          "body": ". Start high.** Low starting doses reduce first-dose hypotension."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Even selective alpha-blockers like tamsulosin can cause dizziness and hypotension, requiring postural symptom counseling.** Starting with the lowest dose at bedtime minimizes first-dose hypotension, though blood pressure still requires monitoring. Alpha-blockers do not prevent urinary retention and should not be used as first-line antihypertensives.\n"
+        "text": "**All alpha-blockers can cause asthenia, headache, dizziness and hypotension, though less with selective agents; slow titration from low doses and nighttime dosing reduce first-dose hypotension.**\n"
       },
       {
         "options": [
@@ -104539,9 +104545,10 @@
         ]
       },
       {
-        "text": "\nReference · Hazzard 8e, pp. 564–566, Tables 38-6 and 38-7. EAU male LUTS guideline, 2026. Flomax (tamsulosin) prescribing information, 2024."
+        "text": "\nReference · Hazzard 8e, Ch. 38, p. 566."
       }
-    ]
+    ],
+    "content_changed": true
   },
   {
     "id": "mcq-d395c70b56fb704455cf3e08",
@@ -104825,19 +104832,19 @@
     "id": "mcq-4fa7e0b40b9d31b0d449a8e6",
     "sourceIndex": 1284,
     "kind": "practice",
-    "q": "A 90-year-old man with severe COPD on home oxygen, heart failure, and BPH presents with acute urinary retention. Catheterization drains 1.2 liters. His eGFR is 28 mL/min/1.73 m², and he takes furosemide 40 mg twice daily, metoprolol, and finasteride. His urologist proposes GreenLight laser photovaporization (PVP). Which comparison with TURP is supported by Hazzard when discussing the procedure?",
+    "q": "A 90-year-old man with severe COPD, heart failure and CKD has acute urinary retention, and photovaporization (PVP) is proposed. What advantage over TURP applies?",
     "o": [
-      "PVP provides a tissue specimen for pathological examination after vaporization",
-      "PVP has lower transfusion rates in patients at high bleeding risk",
-      "PVP requires longer catheterization and hospitalization than TURP in the cited trial",
-      "PVP has higher reoperation requirements than TURP in the cited multicenter trial"
+      "It provides tissue for pathology review",
+      "Fewer transfusions in high bleeding risk",
+      "Longer catheter and hospital time",
+      "More reoperations than TURP"
     ],
     "c": 1,
     "accepted": [
       1
     ],
     "t": "Hazzard",
-    "explanation": "**GreenLight laser vaporization lowers transfusion rates compared with TURP in high-bleeding-risk patients.** Vaporization coagulates vessels while removing tissue, shortening catheterization and hospital stay with noninferior 24-month outcomes. Because all treated tissue is vaporized, the procedure yields no pathology specimen.\n\n**A. Provides tissue for pathology.** Laser vaporization destroys treated tissue and leaves no specimen for pathological examination. TURP or laser enucleation is required when prostate tissue histology is needed.\n**B. Lower transfusion rates with bleeding risk.** Simultaneous vessel coagulation during vaporization lowers transfusion rates compared with TURP (p. 569). GreenLight PVP suits patients on anticoagulants or antiplatelets who face high bleeding risk.\n**C. Longer catheterization and hospital stay.** Catheterization duration and hospital stay were both shorter after laser vaporization than TURP.\n**D. Higher reoperation rates in trial.** The multicenter trial showed similar 24-month reoperation rates between vaporization and TURP.\n\nTrap: Laser vaporization leaves no pathology specimen yet provides superior hemostasis and shorter recovery.",
+    "explanation": "**PVP should be considered in patients at higher bleeding risk because of lower transfusion rates than TURP; in a multicenter trial it was noninferior to TURP, with similar reoperation and shorter catheterization and stay.**\n\n**A. Tissue.** PVP vaporizes all tissue, leaving none for pathology.\n**B. Fewer transfusions.** This is its advantage.\n**C. Longer stay.** Catheter time and stay were shorter.\n**D. More reoperations.** Reoperation was similar.\n\nReference · Hazzard 8e, Ch. 38, pp. 568–569.",
     "ref": "Hazzard Ch 38 — BENIGN PROSTATE DISORDERS",
     "images": [],
     "topic": 50,
@@ -104847,46 +104854,46 @@
     "sourceType": "Hazzard practice",
     "topics": [],
     "sourceChecked": {
-      "release": "v435",
-      "route": "section-I-recheck",
-      "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed.",
-      "locator": "p. 569",
+      "release": "v671",
+      "route": "fix70a-book-check",
+      "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 38",
+      "locator": "pp. 568–569",
       "outcome": "VERIFIED",
-      "changedAt": "2026-10-11T18:22:04.863896+03:00"
+      "changedAt": "2026-12-12T22:40:00+02:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Provides tissue for pathology.** Laser vaporization destroys treated tissue and leaves no specimen for pathological examination. TURP or laser enucleation is required when prostate tissue histology is needed."
+          "body": ". Tissue.** PVP vaporizes all tissue, leaving none for pathology."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Lower transfusion rates with bleeding risk.** Simultaneous vessel coagulation during vaporization lowers transfusion rates compared with TURP (p. 569). GreenLight PVP suits patients on anticoagulants or antiplatelets who face high bleeding risk."
+          "body": ". Fewer transfusions.** This is its advantage."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Longer catheterization and hospital stay.** Catheterization duration and hospital stay were both shorter after laser vaporization than TURP."
+          "body": ". Longer stay.** Catheter time and stay were shorter."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Higher reoperation rates in trial.** The multicenter trial showed similar 24-month reoperation rates between vaporization and TURP."
+          "body": ". More reoperations.** Reoperation was similar."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**GreenLight laser vaporization lowers transfusion rates compared with TURP in high-bleeding-risk patients.** Vaporization coagulates vessels while removing tissue, shortening catheterization and hospital stay with noninferior 24-month outcomes. Because all treated tissue is vaporized, the procedure yields no pathology specimen.\n"
+        "text": "**PVP should be considered in patients at higher bleeding risk because of lower transfusion rates than TURP; in a multicenter trial it was noninferior to TURP, with similar reoperation and shorter catheterization and stay.**\n"
       },
       {
         "options": [
@@ -104909,9 +104916,10 @@
         ]
       },
       {
-        "text": "\nTrap: Laser vaporization leaves no pathology specimen yet provides superior hemostasis and shorter recovery."
+        "text": "\nReference · Hazzard 8e, Ch. 38, pp. 568–569."
       }
-    ]
+    ],
+    "content_changed": true
   },
   {
     "id": "mcq-0f4378beb94127faa68df328",
@@ -105193,19 +105201,19 @@
     "id": "mcq-538d9ecf8a93eba8c26e4dbf",
     "sourceIndex": 1288,
     "kind": "practice",
-    "q": "An older man with symptoms of benign prostatic enlargement asks about saw palmetto and other plant-derived treatments. How does Hazzard characterize the evidence?",
+    "q": "An older man with prostatic symptoms asks about saw palmetto and other plant remedies. What is known about the evidence?",
     "o": [
-      "The studies provide rigorous evidence of safety over many years",
-      "The studies lack sufficiently rigorous and long-term data",
-      "The controlled studies consistently establish efficacy for saw palmetto",
-      "The studies use preparations with standardized, uniform composition"
+      "It shows long-term safety from rigorous studies",
+      "It lacks rigorous, long-term data",
+      "Controlled studies consistently show benefit",
+      "The products used are standardized"
     ],
     "c": 1,
     "accepted": [
       1
     ],
     "t": "Hazzard",
-    "explanation": "**Phytotherapy for benign prostatic enlargement lacks sufficiently rigorous and long-term efficacy and safety data.** Most trials of saw palmetto, beta-sitosterols, and cernilton lasted only 4 to 24 weeks using unstandardized extracts. Although few short-term side effects occurred, a later placebo-controlled trial showed no benefit from saw palmetto.\n\n**A. Rigorous multiyear safety evidence.** Most phytotherapy studies lasted only weeks and cannot demonstrate multiyear safety. Short-term tolerability does not establish long-term safety for chronic supplement use.\n**B. Lacks rigorous long-term data.** Short follow-up, unstandardized extracts, and small heterogeneous trials leave long-term outcomes uncertain (p. 568). Patients considering prolonged supplementation need to know lasting benefit and safety remain unproven.\n**C. Consistent efficacy for saw palmetto.** Controlled studies conflict because a rigorous randomized trial found no benefit over placebo.\n**D. Standardized, uniform plant preparations.** Nonstandardized preparations across trials mean one extract's results cannot generalize to another product.\n\nReference · Hazzard 8e, p. 568. EAU male LUTS guideline, 2026.",
+    "explanation": "**Phytotherapy trials are mostly short and use unstandardized preparations, with conflicting results; reported side effects are few, but rigorous long-term data are lacking.**\n\n**A. Long-term safety.** Long-term data are lacking.\n**B. Lacks rigor.** This describes the evidence.\n**C. Consistent benefit.** A trial found no difference from placebo.\n**D. Standardized.** Preparations are not standardized.\n\nReference · Hazzard 8e, Ch. 38, p. 568.",
     "ref": "Hazzard Ch 38 — BENIGN PROSTATE DISORDERS",
     "images": [],
     "topic": 50,
@@ -105215,46 +105223,46 @@
     "sourceType": "Hazzard practice",
     "topics": [],
     "sourceChecked": {
-      "release": "v435",
-      "route": "section-I-recheck",
-      "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed.",
+      "release": "v671",
+      "route": "fix70a-book-check",
+      "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 38",
       "locator": "p. 568",
       "outcome": "VERIFIED",
-      "changedAt": "2026-10-11T17:25:45.066666+03:00"
+      "changedAt": "2026-12-12T22:40:00+02:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Rigorous multiyear safety evidence.** Most phytotherapy studies lasted only weeks and cannot demonstrate multiyear safety. Short-term tolerability does not establish long-term safety for chronic supplement use."
+          "body": ". Long-term safety.** Long-term data are lacking."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Lacks rigorous long-term data.** Short follow-up, unstandardized extracts, and small heterogeneous trials leave long-term outcomes uncertain (p. 568). Patients considering prolonged supplementation need to know lasting benefit and safety remain unproven."
+          "body": ". Lacks rigor.** This describes the evidence."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Consistent efficacy for saw palmetto.** Controlled studies conflict because a rigorous randomized trial found no benefit over placebo."
+          "body": ". Consistent benefit.** A trial found no difference from placebo."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Standardized, uniform plant preparations.** Nonstandardized preparations across trials mean one extract's results cannot generalize to another product."
+          "body": ". Standardized.** Preparations are not standardized."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Phytotherapy for benign prostatic enlargement lacks sufficiently rigorous and long-term efficacy and safety data.** Most trials of saw palmetto, beta-sitosterols, and cernilton lasted only 4 to 24 weeks using unstandardized extracts. Although few short-term side effects occurred, a later placebo-controlled trial showed no benefit from saw palmetto.\n"
+        "text": "**Phytotherapy trials are mostly short and use unstandardized preparations, with conflicting results; reported side effects are few, but rigorous long-term data are lacking.**\n"
       },
       {
         "options": [
@@ -105277,9 +105285,10 @@
         ]
       },
       {
-        "text": "\nReference · Hazzard 8e, p. 568. EAU male LUTS guideline, 2026."
+        "text": "\nReference · Hazzard 8e, Ch. 38, p. 568."
       }
-    ]
+    ],
+    "content_changed": true
   },
   {
     "id": "mcq-c818e8c810e2cf203e2b25c6",
@@ -114165,19 +114174,19 @@
     "id": "mcq-1d601d564af4df044b9c49eb",
     "sourceIndex": 1385,
     "kind": "practice",
-    "q": "A 79-year-old man reports nocturia. His bladder diary shows that a large share of daily urine output occurs during sleep, and he has leg edema. What mechanism explains how the edema contributes to nocturia?",
+    "q": "A 79-year-old man has nocturia; his bladder diary shows much of his urine is made during sleep, and he has leg edema. How does the edema contribute?",
     "o": [
-      "Reduced urine production after assuming the recumbent position",
-      "Increased bladder outlet obstruction after assuming the recumbent position",
-      "Reduced bladder volume during mobilization of peripheral fluid",
-      "Increased urine production during mobilization of peripheral fluid"
+      "Less urine is made when he lies down",
+      "Outlet obstruction rises when he lies down",
+      "Bladder volume falls as fluid moves",
+      "More urine is made as edema fluid mobilizes"
     ],
     "c": 3,
     "accepted": [
       3
     ],
     "t": "Hazzard",
-    "explanation": "**Leg edema causes nocturia when recumbent fluid mobilization increases overnight urine production.** Nocturnal polyuria means excreting more than one-third (33%) of 24-hour urine output during sleep in older adults. Venous insufficiency, heart failure, and edema-inducing drugs should be addressed before prostate-specific nocturia treatment.\n\n**A. Less urine when lying down.** Lying flat actually returns interstitial leg fluid into the bloodstream and increases urine production.\n**B. More outlet obstruction when supine.** Outlet obstruction increases residual urine and causes small, frequent voids rather than nocturnal polyuria.\n**C. Smaller bladder volume during mobilization.** Mobilized peripheral fluid increases renal urine volume rather than shrinking bladder capacity.\n**D. More urine from fluid mobilization.** Reabsorbed leg edema returns to the circulation overnight and gets excreted by the kidneys (pp. 561–563).\n\nReference · Hazzard 8e, pp. 561–563, Tables 38-4 and 38-5. EAU male LUTS guideline, 2026. Key note: Hazzard (p. 561) defines nocturnal polyuria as “one-third or greater” of 24-hour output; the EAU guideline (2026) uses more than 33% in people over 65.",
+    "explanation": "**Peripheral edema causes nocturnal polyuria because edema fluid mobilizes when the patient reclines, increasing urine output.**\n\n**A. Less urine.** Urine output rises.\n**B. More obstruction.** Edema does not change obstruction.\n**C. Smaller bladder.** The mechanism is more urine, not a smaller bladder.\n**D. More urine.** This is the mechanism.\n\nReference · Hazzard 8e, Ch. 38, pp. 561–562, Table 38-4.",
     "ref": "Hazzard Ch 38 — BENIGN PROSTATE DISORDERS",
     "images": [],
     "topic": 11,
@@ -114189,46 +114198,46 @@
       50
     ],
     "sourceChecked": {
-      "release": "v367",
-      "route": "full-treatment-r3",
-      "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed.",
-      "locator": "pp. 561–563",
+      "release": "v671",
+      "route": "fix70a-book-check",
+      "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 38",
+      "locator": "p. 561",
       "outcome": "VERIFIED",
-      "changedAt": "2026-11-30T03:30:00+00:00"
+      "changedAt": "2026-12-12T22:40:00+02:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Less urine when lying down.** Lying flat actually returns interstitial leg fluid into the bloodstream and increases urine production."
+          "body": ". Less urine.** Urine output rises."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". More outlet obstruction when supine.** Outlet obstruction increases residual urine and causes small, frequent voids rather than nocturnal polyuria."
+          "body": ". More obstruction.** Edema does not change obstruction."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Smaller bladder volume during mobilization.** Mobilized peripheral fluid increases renal urine volume rather than shrinking bladder capacity."
+          "body": ". Smaller bladder.** The mechanism is more urine, not a smaller bladder."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". More urine from fluid mobilization.** Reabsorbed leg edema returns to the circulation overnight and gets excreted by the kidneys (pp. 561–563)."
+          "body": ". More urine.** This is the mechanism."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Leg edema causes nocturia when recumbent fluid mobilization increases overnight urine production.** Nocturnal polyuria means excreting more than one-third (33%) of 24-hour urine output during sleep in older adults. Venous insufficiency, heart failure, and edema-inducing drugs should be addressed before prostate-specific nocturia treatment.\n"
+        "text": "**Peripheral edema causes nocturnal polyuria because edema fluid mobilizes when the patient reclines, increasing urine output.**\n"
       },
       {
         "options": [
@@ -114251,7 +114260,7 @@
         ]
       },
       {
-        "text": "\nReference · Hazzard 8e, pp. 561–563, Tables 38-4 and 38-5. EAU male LUTS guideline, 2026. Key note: Hazzard (p. 561) defines nocturnal polyuria as “one-third or greater” of 24-hour output; the EAU guideline (2026) uses more than 33% in people over 65."
+        "text": "\nReference · Hazzard 8e, Ch. 38, pp. 561–562, Table 38-4."
       }
     ],
     "content_changed": true
@@ -114813,19 +114822,19 @@
     "id": "mcq-2f3031e84498cec76f67ede4",
     "sourceIndex": 1392,
     "kind": "practice",
-    "q": "An 82-year-old man with benign prostatic enlargement remains catheter-dependent after recurrent retention and failed trials without catheter during appropriate medical therapy. Urodynamics show bladder outlet obstruction with preserved detrusor contraction and no detrusor overactivity. Following surgical-risk assessment, he wants definitive treatment of the persistent obstruction. Which next management step is most appropriate?",
+    "q": "An 82-year-old man with prostatic enlargement remains catheter-dependent after recurrent retention and failed voiding trials on medical therapy. Urodynamics show obstruction with preserved detrusor contraction and no overactivity; surgical risk is acceptable. What is next?",
     "o": [
-      "Transurethral prostate resection",
-      "A bladder cholinergic agonist",
+      "Transurethral resection",
+      "A cholinergic bladder drug",
       "A higher alpha-blocker dose",
-      "A repeat trial without catheter"
+      "Another voiding trial"
     ],
     "c": 0,
     "accepted": [
       0
     ],
     "t": "Hazzard",
-    "explanation": "**Recurrent urinary retention despite medical therapy indicates TURP when detrusor contraction remains intact.** Other firm surgical indications include obstructive renal insufficiency, bladder stones, recurrent infection, and prostatic hematuria. Urodynamics confirming high detrusor pressure with low flow predict the strongest surgical outcome.\n\n**A. Transurethral prostate resection.** TURP removes the obstructing adenoma when a contracting bladder faces fixed outlet obstruction (p. 568).\n**B. Bladder cholinergic agonist.** Cholinergic agonists strengthen a weak detrusor rather than opening a fixed prostatic obstruction.\n**C. Higher alpha-blocker dose.** Alpha-blockers relieve voiding symptoms but cannot prevent recurrent urinary retention. Escalating the dose mainly increases orthostatic hypotension without relieving fixed obstruction.\n**D. Repeat trial without catheter.** A voiding trial suits a first retention episode rather than repeated medical failures.\n\nTrap: Repeating medical therapy or catheter trials after recurrent retention delays definitive TURP surgery.",
+    "explanation": "**Recurrent urinary retention is an indication for surgery, and TURP remains the gold standard; men with obstruction without detrusor overactivity or underactivity have the best outcomes.**\n\n**A. TURP.** This fits his indication and urodynamics.\n**B. Cholinergic.** His detrusor contracts; the problem is obstruction.\n**C. More alpha-blocker.** Alpha-blockers do not prevent retention.\n**D. Another trial.** Trials have already failed.\n\nReference · Hazzard 8e, Ch. 38, pp. 566, 568.",
     "ref": "Hazzard 8e (marked) · p. 568, Surgery for benign prostate disease",
     "images": [],
     "topic": 50,
@@ -114836,46 +114845,46 @@
     "topics": [],
     "label": "Source: Hazzard 8e (marked) · p. 568, Surgery for benign prostate disease",
     "sourceChecked": {
-      "release": "v367",
-      "route": "full-treatment-r3",
-      "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed.",
-      "locator": "pp. 562, 568",
+      "release": "v671",
+      "route": "fix70a-book-check",
+      "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 38",
+      "locator": "p. 568",
       "outcome": "VERIFIED",
-      "changedAt": "2026-11-30T03:30:00+00:00"
+      "changedAt": "2026-12-12T22:40:00+02:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Transurethral prostate resection.** TURP removes the obstructing adenoma when a contracting bladder faces fixed outlet obstruction (p. 568)."
+          "body": ". TURP.** This fits his indication and urodynamics."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Bladder cholinergic agonist.** Cholinergic agonists strengthen a weak detrusor rather than opening a fixed prostatic obstruction."
+          "body": ". Cholinergic.** His detrusor contracts; the problem is obstruction."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Higher alpha-blocker dose.** Alpha-blockers relieve voiding symptoms but cannot prevent recurrent urinary retention. Escalating the dose mainly increases orthostatic hypotension without relieving fixed obstruction."
+          "body": ". More alpha-blocker.** Alpha-blockers do not prevent retention."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Repeat trial without catheter.** A voiding trial suits a first retention episode rather than repeated medical failures."
+          "body": ". Another trial.** Trials have already failed."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Recurrent urinary retention despite medical therapy indicates TURP when detrusor contraction remains intact.** Other firm surgical indications include obstructive renal insufficiency, bladder stones, recurrent infection, and prostatic hematuria. Urodynamics confirming high detrusor pressure with low flow predict the strongest surgical outcome.\n"
+        "text": "**Recurrent urinary retention is an indication for surgery, and TURP remains the gold standard; men with obstruction without detrusor overactivity or underactivity have the best outcomes.**\n"
       },
       {
         "options": [
@@ -114898,7 +114907,7 @@
         ]
       },
       {
-        "text": "\nTrap: Repeating medical therapy or catheter trials after recurrent retention delays definitive TURP surgery."
+        "text": "\nReference · Hazzard 8e, Ch. 38, pp. 566, 568."
       }
     ],
     "content_changed": true
@@ -115183,19 +115192,19 @@
     "id": "mcq-8fd8a599e579acbd411273b9",
     "sourceIndex": 1396,
     "kind": "practice",
-    "q": "An older man with lower urinary tract symptoms is referred for assessment. In which situation does Hazzard recommend cystoscopy?",
+    "q": "An older man with lower urinary tract symptoms is referred for assessment. When is cystoscopy recommended?",
     "o": [
-      "To diagnose bladder outlet obstruction based on reported urinary symptoms",
-      "To measure prostate gland volume during initial clinical assessment",
-      "To investigate hematuria, particularly in men with a smoking history",
-      "To assess voiding symptoms without reviewing systemic diseases or medications"
+      "To diagnose outlet obstruction from symptoms",
+      "To measure prostate volume at first assessment",
+      "To investigate hematuria, especially in smokers",
+      "To assess symptoms without reviewing medicines"
     ],
     "c": 2,
     "accepted": [
       2
     ],
     "t": "Hazzard",
-    "explanation": "**Cystoscopy is indicated in older men with hematuria, especially those with smoking histories.** Direct visualization of the urethra and bladder urothelium also helps evaluate positive urine cytology, pelvic pain, or failed medical therapy. Cystoscopy does not measure voiding pressure or prostate volume.\n\n**A. Diagnose obstruction from symptoms.** Urinary symptoms correlate poorly with urodynamic obstruction, and endoscopy cannot measure pressure.\n**B. Measure prostate gland volume.** Cystoscopy inspects the urethral lumen and mucosa rather than measuring prostate gland volume.\n**C. Investigate hematuria with smoking.** Hematuria in an older smoker raises concern for urothelial malignancy requiring direct visualization (p. 562).\n**D. Assess symptoms without drug review.** Systemic illnesses and drugs like diuretics or anticholinergics often drive urinary symptoms.\n\nReference · Hazzard 8e, pp. 555, 558–559, 561–562. Harrison 22e, p. 704.",
+    "explanation": "**Cystoscopy is recommended for hematuria, especially with risk factors for bladder cancer such as smoking, for positive cytology or pelvic pain, and after inadequate response to medical therapy; it should not be used to diagnose obstruction.**\n\n**A. Diagnose obstruction.** Cystoscopy should not be used for this.\n**B. Prostate volume.** This is not its purpose.\n**C. Hematuria.** This is an indication.\n**D. Skip medicines.** Medicines are always reviewed.\n\nReference · Hazzard 8e, Ch. 38, p. 562.",
     "ref": "Hazzard Ch 38 — BENIGN PROSTATE DISORDERS",
     "images": [],
     "topic": 28,
@@ -115204,46 +115213,46 @@
     "chapterTitle": "BENIGN PROSTATE DISORDERS",
     "sourceType": "Hazzard practice",
     "sourceChecked": {
-      "release": "v558",
-      "route": "v556-h8-option-balance",
-      "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed.",
+      "release": "v671",
+      "route": "fix70a-book-check",
+      "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 38",
       "locator": "p. 562",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-09T01:00:00+02:00"
+      "changedAt": "2026-12-12T22:40:00+02:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Diagnose obstruction from symptoms.** Urinary symptoms correlate poorly with urodynamic obstruction, and endoscopy cannot measure pressure."
+          "body": ". Diagnose obstruction.** Cystoscopy should not be used for this."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Measure prostate gland volume.** Cystoscopy inspects the urethral lumen and mucosa rather than measuring prostate gland volume."
+          "body": ". Prostate volume.** This is not its purpose."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Investigate hematuria with smoking.** Hematuria in an older smoker raises concern for urothelial malignancy requiring direct visualization (p. 562)."
+          "body": ". Hematuria.** This is an indication."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Assess symptoms without drug review.** Systemic illnesses and drugs like diuretics or anticholinergics often drive urinary symptoms."
+          "body": ". Skip medicines.** Medicines are always reviewed."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Cystoscopy is indicated in older men with hematuria, especially those with smoking histories.** Direct visualization of the urethra and bladder urothelium also helps evaluate positive urine cytology, pelvic pain, or failed medical therapy. Cystoscopy does not measure voiding pressure or prostate volume.\n"
+        "text": "**Cystoscopy is recommended for hematuria, especially with risk factors for bladder cancer such as smoking, for positive cytology or pelvic pain, and after inadequate response to medical therapy; it should not be used to diagnose obstruction.**\n"
       },
       {
         "options": [
@@ -115266,7 +115275,7 @@
         ]
       },
       {
-        "text": "\nReference · Hazzard 8e, pp. 555, 558–559, 561–562. Harrison 22e, p. 704."
+        "text": "\nReference · Hazzard 8e, Ch. 38, p. 562."
       }
     ],
     "content_changed": true
@@ -126167,19 +126176,19 @@
     "id": "mcq-be04d5b59eb559879338920a",
     "sourceIndex": 1515,
     "kind": "practice",
-    "q": "A 75-year-old man wakes several times at night to urinate. Before changing medication, the clinician wants to assess whether increased nighttime urine production contributes to the symptom. Which record would help?",
+    "q": "A 75-year-old man wakes several times a night to urinate. To see whether nighttime urine production contributes, what record helps?",
     "o": [
-      "A record of urgency intensity associated with urination throughout the day and night.",
-      "A record of the time and volume of each void throughout the day and night.",
-      "A record of the number of awakenings and the degree of sleep disruption overnight.",
-      "A record of the residual urine volume following a single void during the clinic visit."
+      "Urgency ratings day and night",
+      "Time and volume of each void day and night",
+      "Number of awakenings and sleep disruption",
+      "A single residual volume in clinic"
     ],
     "c": 1,
     "accepted": [
       1
     ],
     "t": "Hazzard",
-    "explanation": "**Recording the time and volume of every void identifies nocturnal polyuria before changing therapy.** A three-day bladder diary separates excessive nighttime urine production from small, frequent voids. Nocturnal polyuria is defined in older adults as over one-third of 24-hour output at night.\n\n**A. Urgency intensity record.** Tracking urgency sensations helps characterize overactive bladder without measuring nighttime urine volume.\n**B. Time and volume bladder diary.** A frequency-volume chart captures 24-hour output, nighttime volume, and largest single voided volume (p. 562).\n**C. Awakenings and sleep disruption log.** Counting awakenings tracks sleep burden without showing how much urine is produced overnight. A sleep log cannot distinguish waking to void from voiding while already awake.\n**D. Single clinic postvoid residual.** A clinic residual checks bladder emptying without measuring total urine made overnight. Nocturnal polyuria assessment requires tracking voided volumes across full days and nights.\n\nReference · Hazzard 8e, pp. 561–563, Tables 38-4 and 38-5. EAU male LUTS guideline, 2026. Key note: Hazzard (p. 561) defines nocturnal polyuria as “one-third or greater” of 24-hour output; the EAU guideline (2026) uses more than 33% in people over 65.",
+    "explanation": "**Frequency-volume charts (bladder diaries), recording the time and volume of every void, show whether polyuria contributes to frequency or nocturia.**\n\n**A. Urgency.** This does not measure volume.\n**B. Time and volume.** This identifies nocturnal polyuria.\n**C. Awakenings.** This does not measure urine output.\n**D. Residual.** This does not measure output.\n\nReference · Hazzard 8e, Ch. 38, p. 562, Table 38-5.",
     "ref": "Hazzard Ch 38 — BENIGN PROSTATE DISORDERS",
     "images": [],
     "topic": 8,
@@ -126188,46 +126197,46 @@
     "chapterTitle": "BENIGN PROSTATE DISORDERS",
     "sourceType": "Hazzard practice",
     "sourceChecked": {
-      "release": "v435",
-      "route": "section-I-recheck",
-      "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed.",
-      "locator": "p. 562, Table 38-5",
+      "release": "v671",
+      "route": "fix70a-book-check",
+      "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 38",
+      "locator": "p. 562",
       "outcome": "VERIFIED",
-      "changedAt": "2026-10-11T17:02:00.731168+03:00"
+      "changedAt": "2026-12-12T22:40:00+02:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Urgency intensity record.** Tracking urgency sensations helps characterize overactive bladder without measuring nighttime urine volume."
+          "body": ". Urgency.** This does not measure volume."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Time and volume bladder diary.** A frequency-volume chart captures 24-hour output, nighttime volume, and largest single voided volume (p. 562)."
+          "body": ". Time and volume.** This identifies nocturnal polyuria."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Awakenings and sleep disruption log.** Counting awakenings tracks sleep burden without showing how much urine is produced overnight. A sleep log cannot distinguish waking to void from voiding while already awake."
+          "body": ". Awakenings.** This does not measure urine output."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Single clinic postvoid residual.** A clinic residual checks bladder emptying without measuring total urine made overnight. Nocturnal polyuria assessment requires tracking voided volumes across full days and nights."
+          "body": ". Residual.** This does not measure output."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Recording the time and volume of every void identifies nocturnal polyuria before changing therapy.** A three-day bladder diary separates excessive nighttime urine production from small, frequent voids. Nocturnal polyuria is defined in older adults as over one-third of 24-hour output at night.\n"
+        "text": "**Frequency-volume charts (bladder diaries), recording the time and volume of every void, show whether polyuria contributes to frequency or nocturia.**\n"
       },
       {
         "options": [
@@ -126250,9 +126259,10 @@
         ]
       },
       {
-        "text": "\nReference · Hazzard 8e, pp. 561–563, Tables 38-4 and 38-5. EAU male LUTS guideline, 2026. Key note: Hazzard (p. 561) defines nocturnal polyuria as “one-third or greater” of 24-hour output; the EAU guideline (2026) uses more than 33% in people over 65."
+        "text": "\nReference · Hazzard 8e, Ch. 38, p. 562, Table 38-5."
       }
-    ]
+    ],
+    "content_changed": true
   },
   {
     "id": "mcq-43cb5bf2bd92d208aafa06e4",
@@ -130041,19 +130051,19 @@
     "id": "mcq-652379db9f9efb1ec8394da7",
     "sourceIndex": 1557,
     "kind": "practice",
-    "q": "An 80-year-old man with lower urinary tract symptoms and postural dizziness takes terazosin. Why might a selective alpha blocker such as tamsulosin be considered?",
+    "q": "An 80-year-old man with urinary symptoms and postural dizziness takes terazosin. Why consider switching to tamsulosin?",
     "o": [
-      "Less dizziness, with less reduction in urinary symptoms",
-      "More dizziness, with similar reduction in urinary symptoms",
-      "Less dizziness, with similar reduction in urinary symptoms",
-      "More dizziness, with less reduction in urinary symptoms"
+      "Less dizziness, but less symptom relief",
+      "More dizziness, with similar relief",
+      "Less dizziness, with similar relief",
+      "More dizziness, with less relief"
     ],
     "c": 2,
     "accepted": [
       2
     ],
     "t": "Hazzard",
-    "explanation": "**Switching from terazosin to tamsulosin keeps similar urinary relief with less postural dizziness.** Nonselective alpha blockers like terazosin and doxazosin block vascular alpha-1 receptors and cause more hypotension. Selective agents like tamsulosin, silodosin, and alfuzosin are preferred in older men, though postural symptoms still require monitoring.\n\n**A. Less dizziness, less relief.** Tamsulosin reduces dizziness, yet urinary symptom relief remains similar across alpha blockers.\n**B. More dizziness, similar relief.** Symptom relief stays comparable across agents, yet selective blockade actually causes less dizziness.\n**C. Less dizziness, similar relief.** Selective tamsulosin spares vascular alpha-1 receptors while delivering comparable urinary symptom improvement (pp. 564, 566).\n**D. More dizziness, less relief.** Tamsulosin causes less postural dizziness and delivers comparable urinary symptom relief.\n\nTrap: Alpha-blocker selectivity reduces vascular side effects without weakening urinary symptom relief.",
+    "explanation": "**Trials show no significant difference in symptom reduction among alpha-blockers, while dizziness and hypotension are less marked with selective agents such as tamsulosin.**\n\n**A. Less relief.** Symptom relief is similar.\n**B. More dizziness.** Selective agents cause less.\n**C. Less dizziness, similar relief.** This is the reason.\n**D. More dizziness, less relief.** Both parts are wrong.\n\nReference · Hazzard 8e, Ch. 38, p. 566.",
     "ref": "Hazzard Ch 38 — BENIGN PROSTATE DISORDERS",
     "images": [],
     "topic": 8,
@@ -130062,46 +130072,46 @@
     "chapterTitle": "BENIGN PROSTATE DISORDERS",
     "sourceType": "Hazzard practice",
     "sourceChecked": {
-      "release": "v367",
-      "route": "full-treatment-r3",
-      "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed.",
-      "locator": "pp. 564, 566",
+      "release": "v671",
+      "route": "fix70a-book-check",
+      "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 38",
+      "locator": "p. 566",
       "outcome": "VERIFIED",
-      "changedAt": "2026-11-30T03:30:00+00:00"
+      "changedAt": "2026-12-12T22:40:00+02:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Less dizziness, less relief.** Tamsulosin reduces dizziness, yet urinary symptom relief remains similar across alpha blockers."
+          "body": ". Less relief.** Symptom relief is similar."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". More dizziness, similar relief.** Symptom relief stays comparable across agents, yet selective blockade actually causes less dizziness."
+          "body": ". More dizziness.** Selective agents cause less."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Less dizziness, similar relief.** Selective tamsulosin spares vascular alpha-1 receptors while delivering comparable urinary symptom improvement (pp. 564, 566)."
+          "body": ". Less dizziness, similar relief.** This is the reason."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". More dizziness, less relief.** Tamsulosin causes less postural dizziness and delivers comparable urinary symptom relief."
+          "body": ". More dizziness, less relief.** Both parts are wrong."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Switching from terazosin to tamsulosin keeps similar urinary relief with less postural dizziness.** Nonselective alpha blockers like terazosin and doxazosin block vascular alpha-1 receptors and cause more hypotension. Selective agents like tamsulosin, silodosin, and alfuzosin are preferred in older men, though postural symptoms still require monitoring.\n"
+        "text": "**Trials show no significant difference in symptom reduction among alpha-blockers, while dizziness and hypotension are less marked with selective agents such as tamsulosin.**\n"
       },
       {
         "options": [
@@ -130124,7 +130134,7 @@
         ]
       },
       {
-        "text": "\nTrap: Alpha-blocker selectivity reduces vascular side effects without weakening urinary symptom relief."
+        "text": "\nReference · Hazzard 8e, Ch. 38, p. 566."
       }
     ],
     "content_changed": true
@@ -133646,19 +133656,19 @@
     "id": "mcq-bedd0dd0b4be5b1ae8b176b3",
     "sourceIndex": 1596,
     "kind": "practice",
-    "q": "An 81-year-old man taking tamsulosin for prostatic urinary symptoms develops urinary retention during hospitalization. After bladder drainage, which principle should guide further management?",
+    "q": "An 81-year-old man on tamsulosin develops urinary retention in hospital. After drainage, what should guide management?",
     "o": [
-      "Arrange urologic assessment of retention despite alpha-blocker treatment",
-      "Increase the alpha-blocker dose to prevent subsequent urinary retention",
-      "Add an antimuscarinic drug to reduce the amount of residual urine",
-      "Substitute finasteride to obtain rapid relief from the urinary retention"
+      "Urology review of retention on the alpha-blocker",
+      "A higher alpha-blocker dose to prevent recurrence",
+      "An antimuscarinic to reduce residual urine",
+      "Finasteride for rapid relief"
     ],
     "c": 0,
     "accepted": [
       0
     ],
     "t": "Hazzard",
-    "explanation": "**Urinary retention while taking an alpha blocker requires prompt urologic referral after bladder drainage.** Alpha blockers do not prevent retention, and retention above 250–300 mL is an absolute referral indication. Hospitalized patients also need review for anticholinergics, opioids, immobility, and fecal impaction.\n\n**A. Urologic assessment despite alpha blockade.** Retention above 250–300 mL requires urologic review because alpha blockers never prevent retention (pp. 565–566).\n**B. Increase alpha-blocker dose.** Higher alpha-blocker doses do not prevent retention and mainly increase postural hypotension. Keeping the existing dose helps a trial without catheter without replacing referral.\n**C. Add an antimuscarinic drug.** Antimuscarinic drugs weaken detrusor contraction and worsen retention when residuals exceed 150 mL.\n**D. Substitute finasteride for rapid relief.** Finasteride takes 6 to 10 months to relieve symptoms and never acts rapidly.\n\nTrap: Retention on tamsulosin invites raising the dose, yet drug failure warrants urologic referral.",
+    "explanation": "**Urinary retention is an absolute indication for prompt urologic referral, and alpha-blockers do not prevent retention.**\n\n**A. Urology.** Retention needs urologic assessment.\n**B. Higher dose.** Alpha-blockers do not prevent retention.\n**C. Antimuscarinic.** This can worsen retention.\n**D. Finasteride.** Its onset takes 6 to 10 months.\n\nReference · Hazzard 8e, Ch. 38, pp. 565–566.",
     "ref": "Hazzard Ch 38 — BENIGN PROSTATE DISORDERS",
     "images": [],
     "topic": 8,
@@ -133667,46 +133677,46 @@
     "chapterTitle": "BENIGN PROSTATE DISORDERS",
     "sourceType": "Hazzard practice",
     "sourceChecked": {
-      "release": "v435",
-      "route": "section-I-recheck",
-      "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed.",
-      "locator": "pp. 565–566",
+      "release": "v671",
+      "route": "fix70a-book-check",
+      "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 38",
+      "locator": "p. 565",
       "outcome": "VERIFIED",
-      "changedAt": "2026-10-11T18:22:04.863896+03:00"
+      "changedAt": "2026-12-12T22:40:00+02:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Urologic assessment despite alpha blockade.** Retention above 250–300 mL requires urologic review because alpha blockers never prevent retention (pp. 565–566)."
+          "body": ". Urology.** Retention needs urologic assessment."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Increase alpha-blocker dose.** Higher alpha-blocker doses do not prevent retention and mainly increase postural hypotension. Keeping the existing dose helps a trial without catheter without replacing referral."
+          "body": ". Higher dose.** Alpha-blockers do not prevent retention."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Add an antimuscarinic drug.** Antimuscarinic drugs weaken detrusor contraction and worsen retention when residuals exceed 150 mL."
+          "body": ". Antimuscarinic.** This can worsen retention."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Substitute finasteride for rapid relief.** Finasteride takes 6 to 10 months to relieve symptoms and never acts rapidly."
+          "body": ". Finasteride.** Its onset takes 6 to 10 months."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Urinary retention while taking an alpha blocker requires prompt urologic referral after bladder drainage.** Alpha blockers do not prevent retention, and retention above 250–300 mL is an absolute referral indication. Hospitalized patients also need review for anticholinergics, opioids, immobility, and fecal impaction.\n"
+        "text": "**Urinary retention is an absolute indication for prompt urologic referral, and alpha-blockers do not prevent retention.**\n"
       },
       {
         "options": [
@@ -133729,9 +133739,10 @@
         ]
       },
       {
-        "text": "\nTrap: Retention on tamsulosin invites raising the dose, yet drug failure warrants urologic referral."
+        "text": "\nReference · Hazzard 8e, Ch. 38, pp. 565–566."
       }
-    ]
+    ],
+    "content_changed": true
   },
   {
     "id": "mcq-721c99d34555030c0063dd8d",
@@ -165113,19 +165124,19 @@
     "id": "mcq-d59b01a4acacabb7c673414b",
     "sourceIndex": 1940,
     "kind": "practice",
-    "q": "An older man with an enlarged prostate and lower urinary tract symptoms asks about finasteride because he wants rapid relief. Which description of its action and onset agrees with Hazzard?",
+    "q": "An older man with an enlarged prostate wants rapid symptom relief and asks about finasteride. What should he be told?",
     "o": [
-      "It relaxes muscle immediately, making symptom relief within hours the expected response",
-      "It increases dihydrotestosterone production, producing a rapid improvement in urinary symptoms",
-      "It improves bladder contraction, providing relief before a change in prostate size",
-      "It decreases prostate size gradually, with a slow onset of symptom improvement"
+      "It relaxes muscle, with relief within hours",
+      "It raises DHT, with rapid improvement",
+      "It strengthens bladder contraction before the prostate shrinks",
+      "It shrinks the prostate slowly, with slow relief"
     ],
     "c": 3,
     "accepted": [
       3
     ],
     "t": "Hazzard",
-    "explanation": "**Finasteride shrinks the prostate gradually, producing slow symptom relief after 6 to 10 months.** Inhibiting type II 5-alpha-reductase lowers dihydrotestosterone and reduces gland volume by up to 30% over months. Finasteride suits men with enlarged glands seeking lower retention risk rather than quick relief.\n\n**A. Immediate smooth-muscle relaxation.** Alpha blockers relax smooth muscle over weeks, whereas finasteride slowly shrinks prostates.\n**B. Increases dihydrotestosterone for rapid relief.** Finasteride lowers dihydrotestosterone production rather than raising it, and symptom benefit develops slowly.\n**C. Improves bladder contraction first.** Finasteride acts on prostatic tissue and has no effect on detrusor muscle contraction.\n**D. Gradual shrinkage, slow improvement.** Lower dihydrotestosterone levels shrink the prostate slowly, delaying symptom improvement for months (p. 566).\n\nTrap: Familiar prostate drugs seem fast-acting, yet finasteride works slowly for long-term risk reduction.",
+    "explanation": "**5-alpha-reductase inhibitors shrink the prostate by blocking conversion of testosterone to dihydrotestosterone, by at most 30% over 6 months; relief may take 6 to 10 months, so they do not suit men wanting rapid improvement.**\n\n**A. Relaxes muscle.** That is the action of alpha-blockers.\n**B. Raises DHT.** It lowers DHT.\n**C. Bladder contraction.** This is not its action.\n**D. Slow shrinkage.** This matches its action.\n\nReference · Hazzard 8e, Ch. 38, p. 566.",
     "ref": "Hazzard Ch 38 — BENIGN PROSTATE DISORDERS",
     "images": [],
     "topic": 26,
@@ -165134,46 +165145,46 @@
     "chapterTitle": "BENIGN PROSTATE DISORDERS",
     "sourceType": "Hazzard practice",
     "sourceChecked": {
-      "release": "v435",
-      "route": "section-I-recheck",
-      "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed.",
+      "release": "v671",
+      "route": "fix70a-book-check",
+      "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 38",
       "locator": "p. 566",
       "outcome": "VERIFIED",
-      "changedAt": "2026-10-11T17:25:45.066666+03:00"
+      "changedAt": "2026-12-12T22:40:00+02:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Immediate smooth-muscle relaxation.** Alpha blockers relax smooth muscle over weeks, whereas finasteride slowly shrinks prostates."
+          "body": ". Relaxes muscle.** That is the action of alpha-blockers."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Increases dihydrotestosterone for rapid relief.** Finasteride lowers dihydrotestosterone production rather than raising it, and symptom benefit develops slowly."
+          "body": ". Raises DHT.** It lowers DHT."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Improves bladder contraction first.** Finasteride acts on prostatic tissue and has no effect on detrusor muscle contraction."
+          "body": ". Bladder contraction.** This is not its action."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Gradual shrinkage, slow improvement.** Lower dihydrotestosterone levels shrink the prostate slowly, delaying symptom improvement for months (p. 566)."
+          "body": ". Slow shrinkage.** This matches its action."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Finasteride shrinks the prostate gradually, producing slow symptom relief after 6 to 10 months.** Inhibiting type II 5-alpha-reductase lowers dihydrotestosterone and reduces gland volume by up to 30% over months. Finasteride suits men with enlarged glands seeking lower retention risk rather than quick relief.\n"
+        "text": "**5-alpha-reductase inhibitors shrink the prostate by blocking conversion of testosterone to dihydrotestosterone, by at most 30% over 6 months; relief may take 6 to 10 months, so they do not suit men wanting rapid improvement.**\n"
       },
       {
         "options": [
@@ -165196,9 +165207,10 @@
         ]
       },
       {
-        "text": "\nTrap: Familiar prostate drugs seem fast-acting, yet finasteride works slowly for long-term risk reduction."
+        "text": "\nReference · Hazzard 8e, Ch. 38, p. 566."
       }
-    ]
+    ],
+    "content_changed": true
   },
   {
     "id": "mcq-72541940bedda98dab309c51",
@@ -166216,19 +166228,19 @@
     "id": "mcq-8ef998b3c87a0ca6df11d3e1",
     "sourceIndex": 1952,
     "kind": "practice",
-    "q": "A man with lower urinary tract symptoms has not improved with empiric treatment. He has low urinary flow and residual urine, but bladder outlet obstruction and impaired detrusor contractility remain possible. Which test is the standard for diagnosing obstruction?",
+    "q": "A man's urinary symptoms have not improved with empiric treatment; he has low flow and residual urine, and obstruction or weak detrusor contraction are both possible. What is the standard test for obstruction?",
     "o": [
-      "Cystoscopic inspection of the bladder outlet",
-      "Cystometric pressure measurement during bladder filling",
-      "Residual-volume measurement after spontaneous voiding",
-      "Pressure-flow measurement during bladder emptying"
+      "Cystoscopy of the outlet",
+      "Cystometry during filling",
+      "Residual volume after voiding",
+      "Pressure-flow study"
     ],
     "c": 3,
     "accepted": [
       3
     ],
     "t": "Hazzard",
-    "explanation": "**A pressure-flow study during voiding is the standard test for diagnosing outlet obstruction.** High detrusor pressure with low urinary flow confirms obstruction, whereas low pressure with low flow indicates a weak detrusor. Urodynamics help after empiric therapy fails or before surgery in selected frail men.\n\n**A. Cystoscopic outlet inspection.** Cystoscopy inspects anatomy for hematuria or mucosal lesions rather than measuring voiding pressure.\n**B. Filling cystometry measurement.** Filling cystometry evaluates bladder storage, compliance, and involuntary contractions during filling. Separating outlet obstruction from weak contractility requires measuring pressure during emptying.\n**C. Postvoid residual measurement.** Postvoid residual detects incomplete emptying without identifying whether obstruction or weakness causes it.\n**D. Voiding pressure-flow study.** Simultaneous pressure and flow measurement during voiding separates obstruction from detrusor underactivity (p. 562).\n\nTrap: Low urinary flow and high residual urine occur with both obstruction and detrusor weakness.",
+    "explanation": "**The standard for diagnosing outlet obstruction is the pressure-flow study, which measures flow against bladder pressure during voiding; high pressure with low flow indicates obstruction.** Low flow alone can also come from weak contraction.\n\n**A. Cystoscopy.** It should not be used to diagnose obstruction.\n**B. Cystometry.** It measures filling, stability and compliance.\n**C. Residual.** It does not separate obstruction from weak contraction.\n**D. Pressure-flow.** This is the standard.\n\nReference · Hazzard 8e, Ch. 38, p. 562.",
     "ref": "Hazzard Ch 38 — BENIGN PROSTATE DISORDERS",
     "images": [],
     "topic": 11,
@@ -166237,46 +166249,46 @@
     "chapterTitle": "BENIGN PROSTATE DISORDERS",
     "sourceType": "Hazzard practice",
     "sourceChecked": {
-      "release": "v435",
-      "route": "section-I-recheck",
-      "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed.",
+      "release": "v671",
+      "route": "fix70a-book-check",
+      "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 38",
       "locator": "p. 562",
       "outcome": "VERIFIED",
-      "changedAt": "2026-10-11T17:02:00.731168+03:00"
+      "changedAt": "2026-12-12T22:40:00+02:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Cystoscopic outlet inspection.** Cystoscopy inspects anatomy for hematuria or mucosal lesions rather than measuring voiding pressure."
+          "body": ". Cystoscopy.** It should not be used to diagnose obstruction."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Filling cystometry measurement.** Filling cystometry evaluates bladder storage, compliance, and involuntary contractions during filling. Separating outlet obstruction from weak contractility requires measuring pressure during emptying."
+          "body": ". Cystometry.** It measures filling, stability and compliance."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Postvoid residual measurement.** Postvoid residual detects incomplete emptying without identifying whether obstruction or weakness causes it."
+          "body": ". Residual.** It does not separate obstruction from weak contraction."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Voiding pressure-flow study.** Simultaneous pressure and flow measurement during voiding separates obstruction from detrusor underactivity (p. 562)."
+          "body": ". Pressure-flow.** This is the standard."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**A pressure-flow study during voiding is the standard test for diagnosing outlet obstruction.** High detrusor pressure with low urinary flow confirms obstruction, whereas low pressure with low flow indicates a weak detrusor. Urodynamics help after empiric therapy fails or before surgery in selected frail men.\n"
+        "text": "**The standard for diagnosing outlet obstruction is the pressure-flow study, which measures flow against bladder pressure during voiding; high pressure with low flow indicates obstruction.** Low flow alone can also come from weak contraction.\n"
       },
       {
         "options": [
@@ -166299,9 +166311,10 @@
         ]
       },
       {
-        "text": "\nTrap: Low urinary flow and high residual urine occur with both obstruction and detrusor weakness."
+        "text": "\nReference · Hazzard 8e, Ch. 38, p. 562."
       }
-    ]
+    ],
+    "content_changed": true
   },
   {
     "id": "mcq-cf090a034453f097379132df",
