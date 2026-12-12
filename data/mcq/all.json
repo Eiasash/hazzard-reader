@@ -15678,10 +15678,10 @@
     "id": "mcq-0baab030e7e3a28421bdef82",
     "sourceIndex": 201,
     "kind": "practice",
-    "q": "A 76-year-old woman with dementia has agitation. In which circumstance should antipsychotic treatment be considered according to the approach in Hazzard?",
+    "q": "A 76-year-old woman with dementia has agitation. In which circumstance should antipsychotic treatment be considered?",
     "o": [
       "Mild symptoms after environmental interventions have been tried",
-      "Severe, dangerous symptoms after a nonpharmacologic treatment trial",
+      "Severe, dangerous symptoms after nonpharmacologic measures fail",
       "Mild symptoms before environmental triggers have been investigated",
       "Stable symptoms to prevent a future behavioral deterioration"
     ],
@@ -15690,7 +15690,7 @@
       1
     ],
     "t": "Hazzard",
-    "explanation": "**Reserve antipsychotics in dementia for severe, dangerous symptoms after nonpharmacologic interventions have failed.** Nonpharmacologic strategies come first after evaluating delirium, pain, medication side effects, and environmental triggers. Antipsychotics carry risks of sedation, parkinsonism, faster cognitive decline, cerebrovascular events, and death.\n\n**A. Mild symptoms after environmental care.** Mild symptoms do not justify the cerebrovascular and mortality risks of antipsychotics.\n**B. Severe symptoms after nonpharmacologic trial.** Severe, dangerous agitation after failed nonpharmacologic care meets both criteria for antipsychotic therapy (p. 927).\n**C. Mild symptoms before trigger search.** Untreated triggers like pain or delirium must be evaluated before starting any antipsychotic.\n**D. Stable symptoms for prevention.** Prophylactic antipsychotic therapy lacks a specific target symptom and exposes patients to harm.\n\nReference · Hazzard 8e, pp. 924, 927, Table 60-7. NICE NG97, 2018. AGS Beers Criteria, 2023.",
+    "explanation": "**Antipsychotics in dementia carry higher risks of death, cardiovascular and cerebrovascular events and cognitive decline for modest benefit; they are reserved for symptoms that are severe and dangerous after nonpharmacologic approaches have been tried.**\n\n**A. Mild, after environmental measures.** Mild symptoms do not justify the risks.\n**B. Severe and dangerous, after a nonpharmacologic trial.** This is when an antipsychotic is considered.\n**C. Mild, before triggers are investigated.** Causes and nonpharmacologic care come first.\n**D. Stable, for prevention.** There is no preventive indication, and use should be time-limited.\n\nReference · Hazzard 8e, p. 927.",
     "ref": "Hazzard Ch 60 — BEHAVIORAL SYMPTOMS OF DEMENTIA AND PSYCHOACTIVE DRUG THERAPY",
     "images": [],
     "topic": 6,
@@ -15702,46 +15702,46 @@
       49
     ],
     "sourceChecked": {
-      "release": "v435",
-      "route": "section-I-recheck",
+      "release": "v670",
+      "route": "source-review",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed.",
       "locator": "p. 927",
       "outcome": "VERIFIED",
-      "changedAt": "2026-10-11T17:02:00.731168+03:00"
+      "changedAt": "2026-12-12T22:40:59+02:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Mild symptoms after environmental care.** Mild symptoms do not justify the cerebrovascular and mortality risks of antipsychotics."
+          "body": ". Mild, after environmental measures.** Mild symptoms do not justify the risks."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Severe symptoms after nonpharmacologic trial.** Severe, dangerous agitation after failed nonpharmacologic care meets both criteria for antipsychotic therapy (p. 927)."
+          "body": ". Severe and dangerous, after a nonpharmacologic trial.** This is when an antipsychotic is considered."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Mild symptoms before trigger search.** Untreated triggers like pain or delirium must be evaluated before starting any antipsychotic."
+          "body": ". Mild, before triggers are investigated.** Causes and nonpharmacologic care come first."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Stable symptoms for prevention.** Prophylactic antipsychotic therapy lacks a specific target symptom and exposes patients to harm."
+          "body": ". Stable, for prevention.** There is no preventive indication, and use should be time-limited."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Reserve antipsychotics in dementia for severe, dangerous symptoms after nonpharmacologic interventions have failed.** Nonpharmacologic strategies come first after evaluating delirium, pain, medication side effects, and environmental triggers. Antipsychotics carry risks of sedation, parkinsonism, faster cognitive decline, cerebrovascular events, and death.\n"
+        "text": "**Antipsychotics in dementia carry higher risks of death, cardiovascular and cerebrovascular events and cognitive decline for modest benefit; they are reserved for symptoms that are severe and dangerous after nonpharmacologic approaches have been tried.**\n"
       },
       {
         "options": [
@@ -15764,9 +15764,10 @@
         ]
       },
       {
-        "text": "\nReference · Hazzard 8e, pp. 924, 927, Table 60-7. NICE NG97, 2018. AGS Beers Criteria, 2023."
+        "text": "\nReference · Hazzard 8e, p. 927."
       }
-    ]
+    ],
+    "content_changed": true
   },
   {
     "id": "mcq-52a83e48dd23f0a9e24f10b4",
@@ -53753,7 +53754,7 @@
       2
     ],
     "t": "Hazzard",
-    "explanation": "**Manage benign sexual disinhibition in dementia through calm redirection and removing provocative media triggers.** Nonpharmacologic interventions come first unless clear major depression, dangerous psychosis, or harmful aggression is present. Caregivers should calmly change the subject and avoid television with sexual or violent content.\n\n**A. SSRI for behavioral disinhibition.** Antidepressants are reserved for clear major depression, which this patient does not have.\n**B. Valproate as a mood stabilizer.** Valproate is ineffective for dementia agitation and causes sedation, ataxia, diarrhea, and thrombocytopenia.\n**C. Redirection and environmental adjustments.** Calmly changing the subject and removing sexual television content safely manage disinhibition (pp. 925–926).\n**D. Antipsychotic for behavioral control.** Antipsychotics offer modest benefit while risking stroke, cognitive decline, and death.\n\nTrap: Distressing sexual comments invite medication, yet non-dangerous disinhibition requires behavioral redirection first.",
+    "explanation": "**Nonpharmacologic interventions are first-line for neuropsychiatric symptoms of dementia.** For disinhibition, caregivers distract from an inappropriate topic by calmly and firmly changing the subject and avoid television with violence or sexual content.\n\n**A. SSRI.** Drugs are not first-line for disinhibition that endangers no one.\n**B. Valproate.** Valproate is ineffective for agitation in dementia and poorly tolerated.\n**C. Family coaching in redirection.** This is the first step.\n**D. Antipsychotic.** Antipsychotics are avoided as much as possible and kept for severe, dangerous symptoms.\n\nReference · Hazzard 8e, pp. 919, 926, 930, Table 60-6.",
     "ref": "Hazzard Ch 60 — BEHAVIORAL SYMPTOMS OF DEMENTIA AND PSYCHOACTIVE DRUG THERAPY",
     "images": [],
     "topic": 6,
@@ -53762,46 +53763,46 @@
     "chapterTitle": "Behavioral Symptoms of Dementia and Psychoactive Drug Therapy",
     "sourceType": "Hazzard practice",
     "sourceChecked": {
-      "release": "v435",
-      "route": "section-I-recheck",
+      "release": "v670",
+      "route": "source-review",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed.",
-      "locator": "pp. 925–926, Table 60-6",
+      "locator": "p. 926, Table 60-6; p. 919",
       "outcome": "VERIFIED",
-      "changedAt": "2026-10-11T17:02:00.731168+03:00"
+      "changedAt": "2026-12-12T22:40:59+02:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". SSRI for behavioral disinhibition.** Antidepressants are reserved for clear major depression, which this patient does not have."
+          "body": ". SSRI.** Drugs are not first-line for disinhibition that endangers no one."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Valproate as a mood stabilizer.** Valproate is ineffective for dementia agitation and causes sedation, ataxia, diarrhea, and thrombocytopenia."
+          "body": ". Valproate.** Valproate is ineffective for agitation in dementia and poorly tolerated."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Redirection and environmental adjustments.** Calmly changing the subject and removing sexual television content safely manage disinhibition (pp. 925–926)."
+          "body": ". Family coaching in redirection.** This is the first step."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Antipsychotic for behavioral control.** Antipsychotics offer modest benefit while risking stroke, cognitive decline, and death."
+          "body": ". Antipsychotic.** Antipsychotics are avoided as much as possible and kept for severe, dangerous symptoms."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Manage benign sexual disinhibition in dementia through calm redirection and removing provocative media triggers.** Nonpharmacologic interventions come first unless clear major depression, dangerous psychosis, or harmful aggression is present. Caregivers should calmly change the subject and avoid television with sexual or violent content.\n"
+        "text": "**Nonpharmacologic interventions are first-line for neuropsychiatric symptoms of dementia.** For disinhibition, caregivers distract from an inappropriate topic by calmly and firmly changing the subject and avoid television with violence or sexual content.\n"
       },
       {
         "options": [
@@ -53824,7 +53825,7 @@
         ]
       },
       {
-        "text": "\nTrap: Distressing sexual comments invite medication, yet non-dangerous disinhibition requires behavioral redirection first."
+        "text": "\nReference · Hazzard 8e, pp. 919, 926, 930, Table 60-6."
       }
     ]
   },
@@ -76035,7 +76036,7 @@
     "id": "mcq-6e01f03eded3d2e73e472d19",
     "sourceIndex": 971,
     "kind": "practice",
-    "q": "An 86-year-old man with moderate dementia, heart failure (EF 40%), and stage 4 CKD (eGFR 24; Cockcroft-Gault CrCl 22 mL/min) physically resists care and has thrown a cup at another resident. He takes donepezil 10 mg, carvedilol 6.25 mg twice daily, and furosemide 20 mg daily. After assessing contributors and trying nonpharmacologic measures, dangerous aggression persists. If the risk-benefit assessment favors risperidone, which prescribing approach matches Hazzard?",
+    "q": "An 86-year-old man with moderate dementia, heart failure (EF 40%), and stage 4 CKD (eGFR 24; Cockcroft-Gault CrCl 22 mL/min) physically resists care and has thrown a cup at another resident. He takes donepezil 10 mg, carvedilol 6.25 mg twice daily, and furosemide 20 mg daily. After assessing contributors and trying nonpharmacologic measures, dangerous aggression persists. If the risk-benefit assessment favors risperidone, which prescribing approach is appropriate?",
     "o": [
       "Start low, monitor adverse effects, and titrate to the effective dose",
       "Start at a high dose, then reduce treatment when behavioral control is established",
@@ -76047,7 +76048,7 @@
       0
     ],
     "t": "Hazzard",
-    "explanation": "**Start dementia antipsychotics at a low dose and titrate slowly while monitoring adverse effects.** Older adults with heart failure and kidney disease face heightened risks of orthostasis, falls, delirium, and reduced clearance. Risperidone is effective for severe agitation, but extrapyramidal symptoms and mortality risk increase with dose.\n\n**A. Start low and titrate cautiously.** Starting low and titrating slowly limits delirium, orthostasis, and falls in frail patients (p. 927). Stage 4 kidney disease and blood-pressure drugs amplify adverse-effect risks in this man.\n**B. High initial dose then taper.** High starting doses increase dose-dependent extrapyramidal symptoms and antipsychotic mortality in older adults.\n**C. Combine several psychotropic drugs.** Starting multiple psychotropics together obscures which agent helps and adds drug interactions. Clinicians should adjust one medication at a time to monitor target symptoms safely.\n**D. Indefinite treatment targeting sedation.** Sedation is a harmful adverse effect rather than a therapeutic target in dementia.\n\nReference · Hazzard 8e, pp. 926–928, Tables 60-7 and 60-8.",
+    "explanation": "**When an antipsychotic is chosen, it is started at a low dose and titrated to the minimum effective dose as tolerated, one medication at a time, while monitoring for delirium, sedation, orthostasis and falls.** Use is time-limited.\n\n**A. Start low, monitor, titrate.** This is the prescribing approach.\n**B. High dose, then reduce.** Treatment starts low.\n**C. Several drugs together.** One medication is changed at a time.\n**D. No stop plan, sedation as target.** Use is time-limited with defined targets, not sedation.\n\nReference · Hazzard 8e, p. 927, Table 60-7.",
     "ref": "Hazzard Ch 60 — BEHAVIORAL SYMPTOMS OF DEMENTIA AND PSYCHOACTIVE DRUG THERAPY",
     "images": [],
     "topic": 6,
@@ -76059,46 +76060,46 @@
       49
     ],
     "sourceChecked": {
-      "release": "v435",
-      "route": "section-I-recheck",
+      "release": "v670",
+      "route": "source-review",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed.",
       "locator": "p. 927, Table 60-7",
       "outcome": "VERIFIED",
-      "changedAt": "2026-10-11T18:22:04.863896+03:00"
+      "changedAt": "2026-12-12T22:40:59+02:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Start low and titrate cautiously.** Starting low and titrating slowly limits delirium, orthostasis, and falls in frail patients (p. 927). Stage 4 kidney disease and blood-pressure drugs amplify adverse-effect risks in this man."
+          "body": ". Start low, monitor, titrate.** This is the prescribing approach."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". High initial dose then taper.** High starting doses increase dose-dependent extrapyramidal symptoms and antipsychotic mortality in older adults."
+          "body": ". High dose, then reduce.** Treatment starts low."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Combine several psychotropic drugs.** Starting multiple psychotropics together obscures which agent helps and adds drug interactions. Clinicians should adjust one medication at a time to monitor target symptoms safely."
+          "body": ". Several drugs together.** One medication is changed at a time."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Indefinite treatment targeting sedation.** Sedation is a harmful adverse effect rather than a therapeutic target in dementia."
+          "body": ". No stop plan, sedation as target.** Use is time-limited with defined targets, not sedation."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Start dementia antipsychotics at a low dose and titrate slowly while monitoring adverse effects.** Older adults with heart failure and kidney disease face heightened risks of orthostasis, falls, delirium, and reduced clearance. Risperidone is effective for severe agitation, but extrapyramidal symptoms and mortality risk increase with dose.\n"
+        "text": "**When an antipsychotic is chosen, it is started at a low dose and titrated to the minimum effective dose as tolerated, one medication at a time, while monitoring for delirium, sedation, orthostasis and falls.** Use is time-limited.\n"
       },
       {
         "options": [
@@ -76121,9 +76122,10 @@
         ]
       },
       {
-        "text": "\nReference · Hazzard 8e, pp. 926–928, Tables 60-7 and 60-8."
+        "text": "\nReference · Hazzard 8e, p. 927, Table 60-7."
       }
-    ]
+    ],
+    "content_changed": true
   },
   {
     "id": "mcq-7b58f76782234650b2b31fd8",
@@ -78243,10 +78245,10 @@
     "id": "mcq-1cefbbe1c52a1fadf2b84188",
     "sourceIndex": 995,
     "kind": "practice",
-    "q": "An 85-year-old woman living independently has stopped hosting family meals and needs help with shopping, cooking, and medication management. Cognitive testing shows recall and clock-drawing difficulties. Examination and laboratory results are normal, and MRI shows mild atrophy. Donepezil has been started. Which additional assessment does Hazzard describe as giving useful data on her care needs?",
+    "q": "An 85-year-old woman living independently has stopped hosting family meals and needs help with shopping, cooking, and medication management. Cognitive testing shows recall and clock-drawing difficulties. Examination and laboratory results are normal, and MRI shows mild atrophy. Donepezil has been started. Which additional assessment gives the most useful data on her care needs at home?",
     "o": [
       "Formal neuropsychological testing to stage her dementia",
-      "Occupational therapy assessment using the AMPS",
+      "An in-home occupational therapy evaluation (AMPS)",
       "Amyloid PET imaging to confirm Alzheimer pathology",
       "A Timed Up and Go test during the clinic visit"
     ],
@@ -78255,7 +78257,7 @@
       1
     ],
     "t": "Hazzard",
-    "explanation": "**In-home occupational therapy assessment using the AMPS directly evaluates care needs and home safety.** Dementia care planning relies on assessing daily function, medication management, driving, wandering, and fall hazards. Cognitive testing and brain imaging characterize the disease rather than practical support needs at home.\n\n**A. Formal neuropsychological testing.** Neuropsychological testing quantifies cognitive deficits but does not clarify daily home care needs.\n**B. Occupational therapy with AMPS.** In-home AMPS testing directly measures daily cooking, shopping, and medication abilities (pp. 924–925).\n**C. Amyloid PET imaging.** Amyloid PET confirms Alzheimer pathology when selecting early-stage patients for anti-amyloid antibodies. Brain imaging provides no practical information about daily care needs or home safety.\n**D. Timed Up and Go test.** Timed Up and Go screens clinic gait and balance for fall risk. Gait timing does not evaluate shopping, cooking, medication management, or home safety.\n\nReference · Hazzard 8e, pp. 924–925, Table 60-5. Harrison 22e, pp. 180–181, 200.",
+    "explanation": "**In-home occupational therapy assessment with a functional method such as the Assessment of Motor and Process Skills (AMPS) gives useful data on a patient's care needs and assesses the safety of the home.**\n\n**A. Neuropsychological staging.** Staging the dementia does not show what help she needs at home.\n**B. Occupational therapy with AMPS.** This measures care needs and home safety.\n**C. Amyloid PET.** Confirming pathology does not change her care needs.\n**D. Timed Up and Go.** A mobility test does not capture her IADL needs.\n\nReference · Hazzard 8e, p. 925.",
     "ref": "Hazzard Ch 60 — BEHAVIORAL SYMPTOMS OF DEMENTIA AND PSYCHOACTIVE DRUG THERAPY",
     "images": [],
     "topic": 6,
@@ -78264,46 +78266,46 @@
     "chapterTitle": "Behavioral Symptoms of Dementia and Psychoactive Drug Therapy",
     "sourceType": "Hazzard practice",
     "sourceChecked": {
-      "release": "v349",
-      "route": "study-review",
+      "release": "v670",
+      "route": "source-review",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed.",
-      "locator": "pp. 924–925, Table 60-5",
+      "locator": "p. 925",
       "outcome": "VERIFIED",
-      "changedAt": "2026-11-28T23:33:51+02:00"
+      "changedAt": "2026-12-12T22:40:59+02:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Formal neuropsychological testing.** Neuropsychological testing quantifies cognitive deficits but does not clarify daily home care needs."
+          "body": ". Neuropsychological staging.** Staging the dementia does not show what help she needs at home."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Occupational therapy with AMPS.** In-home AMPS testing directly measures daily cooking, shopping, and medication abilities (pp. 924–925)."
+          "body": ". Occupational therapy with AMPS.** This measures care needs and home safety."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Amyloid PET imaging.** Amyloid PET confirms Alzheimer pathology when selecting early-stage patients for anti-amyloid antibodies. Brain imaging provides no practical information about daily care needs or home safety."
+          "body": ". Amyloid PET.** Confirming pathology does not change her care needs."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Timed Up and Go test.** Timed Up and Go screens clinic gait and balance for fall risk. Gait timing does not evaluate shopping, cooking, medication management, or home safety."
+          "body": ". Timed Up and Go.** A mobility test does not capture her IADL needs."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**In-home occupational therapy assessment using the AMPS directly evaluates care needs and home safety.** Dementia care planning relies on assessing daily function, medication management, driving, wandering, and fall hazards. Cognitive testing and brain imaging characterize the disease rather than practical support needs at home.\n"
+        "text": "**In-home occupational therapy assessment with a functional method such as the Assessment of Motor and Process Skills (AMPS) gives useful data on a patient's care needs and assesses the safety of the home.**\n"
       },
       {
         "options": [
@@ -78326,7 +78328,7 @@
         ]
       },
       {
-        "text": "\nReference · Hazzard 8e, pp. 924–925, Table 60-5. Harrison 22e, pp. 180–181, 200."
+        "text": "\nReference · Hazzard 8e, p. 925."
       }
     ],
     "content_changed": true
@@ -80248,7 +80250,7 @@
     "id": "mcq-399e93505b020503a5024580",
     "sourceIndex": 1017,
     "kind": "practice",
-    "q": "An 82-year-old woman with moderate Alzheimer disease and osteoporosis becomes more agitated in the evenings, wanders, and tries to leave her assisted-living residence. She recently pushed another resident. She takes donepezil, memantine, vitamin D, and calcium. Vital signs and examination show no acute abnormality. Alongside assessment of triggers and immediate safety, which behavioral-care plan follows Hazzard?",
+    "q": "An 82-year-old woman with moderate Alzheimer disease and osteoporosis becomes more agitated in the evenings, wanders, and tries to leave her assisted-living residence. She recently pushed another resident. She takes donepezil, memantine, vitamin D, and calcium. Vital signs and examination show no acute abnormality. Alongside assessment of triggers and immediate safety, which behavioral-care plan is appropriate?",
     "o": [
       "Offer unplanned activities, unlocked exits, and mealtime supervision",
       "Establish predictable routines, secured exits, and ongoing supervision",
@@ -80260,7 +80262,7 @@
       1
     ],
     "t": "Hazzard",
-    "explanation": "**Manage evening agitation and wandering with predictable routines, secured exits, and ongoing supervision.** Predictable schedules, simple choices, and calm surroundings reduce confusion and evening aggression. Locked exits and continuous supervision protect residents who attempt to leave unattended.\n\n**A. Unplanned activities and unlocked exits.** Unstructured activities worsen disorientation while unlocked exits leave wandering residents exposed to elopement.\n**B. Predictable routines and secured exits.** Predictable routines calm evening confusion while secured exits and supervision prevent unsafe elopement (p. 926).\n**C. Varied schedules and noisy settings.** Changing schedules and noisy group environments worsen confusion and trigger evening agitation.\n**D. Stimulating tasks and morning supervision.** Evening overstimulation and complex choices worsen sundowning rather than calming agitation. Focusing supervision in the morning leaves peak evening exit attempts unaddressed.\n\nReference · Hazzard 8e, p. 926, Table 60-6. Harrison 22e, p. 200.",
+    "explanation": "**For wandering, the strategies are 24-hour supervision, locks on all exits, an emergency plan and medical alert or safe-return ID; for confusion and overwhelm, daily, structured and predictable routines with less noise.**\n\n**A. Unplanned activities, unlocked exits.** Unlocked exits leave her free to leave, and routines should be predictable.\n**B. Predictable routines, secured exits, supervision.** This matches the strategies.\n**C. Varied schedules, noisy settings.** Noise and changing schedules overwhelm her.\n**D. Stimulating evenings, complex choices.** Choices are kept simple and stimulation reduced.\n\nReference · Hazzard 8e, p. 926, Table 60-6.",
     "ref": "Hazzard Ch 60 — BEHAVIORAL SYMPTOMS OF DEMENTIA AND PSYCHOACTIVE DRUG THERAPY",
     "images": [],
     "topic": 6,
@@ -80272,46 +80274,46 @@
       49
     ],
     "sourceChecked": {
-      "release": "v558",
-      "route": "v556-h8-option-balance",
+      "release": "v670",
+      "route": "source-review",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed.",
       "locator": "p. 926, Table 60-6",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-09T01:00:00+02:00"
+      "changedAt": "2026-12-12T22:40:59+02:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Unplanned activities and unlocked exits.** Unstructured activities worsen disorientation while unlocked exits leave wandering residents exposed to elopement."
+          "body": ". Unplanned activities, unlocked exits.** Unlocked exits leave her free to leave, and routines should be predictable."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Predictable routines and secured exits.** Predictable routines calm evening confusion while secured exits and supervision prevent unsafe elopement (p. 926)."
+          "body": ". Predictable routines, secured exits, supervision.** This matches the strategies."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Varied schedules and noisy settings.** Changing schedules and noisy group environments worsen confusion and trigger evening agitation."
+          "body": ". Varied schedules, noisy settings.** Noise and changing schedules overwhelm her."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Stimulating tasks and morning supervision.** Evening overstimulation and complex choices worsen sundowning rather than calming agitation. Focusing supervision in the morning leaves peak evening exit attempts unaddressed."
+          "body": ". Stimulating evenings, complex choices.** Choices are kept simple and stimulation reduced."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Manage evening agitation and wandering with predictable routines, secured exits, and ongoing supervision.** Predictable schedules, simple choices, and calm surroundings reduce confusion and evening aggression. Locked exits and continuous supervision protect residents who attempt to leave unattended.\n"
+        "text": "**For wandering, the strategies are 24-hour supervision, locks on all exits, an emergency plan and medical alert or safe-return ID; for confusion and overwhelm, daily, structured and predictable routines with less noise.**\n"
       },
       {
         "options": [
@@ -80334,7 +80336,7 @@
         ]
       },
       {
-        "text": "\nReference · Hazzard 8e, p. 926, Table 60-6. Harrison 22e, p. 200."
+        "text": "\nReference · Hazzard 8e, p. 926, Table 60-6."
       }
     ],
     "content_changed": true
@@ -82703,7 +82705,7 @@
       3
     ],
     "t": "Hazzard",
-    "explanation": "**Time-limited dementia psychotropic trials require a defined target symptom, cautious titration, and regular reassessment.** Clinicians should monitor actively for sedation, delirium, orthostasis, and falls rather than treating sedation as success. Scheduled reviews allow tapering or stopping if benefit is absent or symptoms stabilize.\n\n**A. Rapid escalation targeting sedation.** Rapid dose escalation increases toxicity, and sedation signals harm rather than treatment success.\n**B. Start two drugs simultaneously.** Starting two psychotropics together makes attributing benefits or adverse effects to either drug impossible.\n**C. Unreviewed fixed-dose continuation.** Continuing a fixed dose without formal reviews hides whether symptoms improved or harms emerged.\n**D. Target symptom and regular reassessment.** Defining a target symptom and titrating slowly clarifies treatment benefit and harm (pp. 927, 932).\n\nReference · Hazzard 8e, pp. 920, 927, 932, Table 60-7. APA practice guideline on antipsychotics 2016. Key note: p. 927 says “after a 4-week period”; the adequate-dose condition is from the APA guideline.",
+    "explanation": "**A psychotropic trial for neuropsychiatric symptoms defines specific targets, starts low, changes one medication at a time and is time-limited, with routine review of risks and benefits.**\n\n**A. Fast escalation, sedation.** Doses start low, and sedation is an adverse effect.\n**B. Two drugs together.** One drug at a time shows what each does.\n**C. Fixed dose, no review.** Benefit and harm are reviewed routinely.\n**D. Target, cautious titration, regular review.** This allows a meaningful assessment.\n\nReference · Hazzard 8e, p. 927, Table 60-7.",
     "ref": "Hazzard Ch 60 — BEHAVIORAL SYMPTOMS OF DEMENTIA AND PSYCHOACTIVE DRUG THERAPY",
     "images": [],
     "topic": 6,
@@ -82715,17 +82717,17 @@
       49
     ],
     "sourceChecked": {
-      "release": "v558",
-      "route": "v556-h8-option-balance",
+      "release": "v670",
+      "route": "source-review",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed.",
-      "locator": "pp. 927, 932, Table 60-7",
+      "locator": "p. 927, Table 60-7",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-09T01:00:00+02:00"
+      "changedAt": "2026-12-12T22:40:59+02:00"
     },
     "content_changed": true,
     "explanationParts": [
       {
-        "text": "**Time-limited dementia psychotropic trials require a defined target symptom, cautious titration, and regular reassessment.** Clinicians should monitor actively for sedation, delirium, orthostasis, and falls rather than treating sedation as success. Scheduled reviews allow tapering or stopping if benefit is absent or symptoms stabilize.\n"
+        "text": "**A psychotropic trial for neuropsychiatric symptoms defines specific targets, starts low, changes one medication at a time and is time-limited, with routine review of risks and benefits.**\n"
       },
       {
         "options": [
@@ -82748,7 +82750,7 @@
         ]
       },
       {
-        "text": "\nReference · Hazzard 8e, pp. 920, 927, 932, Table 60-7. APA practice guideline on antipsychotics 2016. Key note: p. 927 says “after a 4-week period”; the adequate-dose condition is from the APA guideline."
+        "text": "\nReference · Hazzard 8e, p. 927, Table 60-7."
       }
     ],
     "optionRationales": [
@@ -82756,28 +82758,28 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Rapid escalation targeting sedation.** Rapid dose escalation increases toxicity, and sedation signals harm rather than treatment success."
+          "body": ". Fast escalation, sedation.** Doses start low, and sedation is an adverse effect."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Start two drugs simultaneously.** Starting two psychotropics together makes attributing benefits or adverse effects to either drug impossible."
+          "body": ". Two drugs together.** One drug at a time shows what each does."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Unreviewed fixed-dose continuation.** Continuing a fixed dose without formal reviews hides whether symptoms improved or harms emerged."
+          "body": ". Fixed dose, no review.** Benefit and harm are reviewed routinely."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Target symptom and regular reassessment.** Defining a target symptom and titrating slowly clarifies treatment benefit and harm (pp. 927, 932)."
+          "body": ". Target, cautious titration, regular review.** This allows a meaningful assessment."
         }
       ]
     ]
@@ -83066,7 +83068,7 @@
     "o": [
       "Prescribe risperidone for resistance to personal care.",
       "Give a sedative shortly before each bath.",
-      "Offer bathing at a calmer time with reassurance.",
+      "Offer the wash at a calmer time with reassurance.",
       "Increase the nighttime sedative to reduce morning resistance."
     ],
     "c": 2,
@@ -83074,7 +83076,7 @@
       2
     ],
     "t": "Hazzard",
-    "explanation": "**Manage non-dangerous bathing refusal with calm reassurance, simple steps, and flexible timing.** Rejection of care often reflects fear, pain from osteoarthritis, lost control, or rushed caregiving. Offering the bath when she is calm with one- or two-step instructions avoids confrontation and drug risks.\n\n**A. Risperidone for care resistance.** Antipsychotics are not indicated for task-specific care refusal without immediate danger.\n**B. Sedative before each bath.** Pre-bath sedatives increase delirium and falls while leaving her distress unaddressed. Scheduled pre-task dosing applies only after a medication is clearly indicated.\n**C. Calmer timing with reassurance.** Offering the bath at a calm moment with reassurance reduces resistance safely (pp. 925–926). Simple steps, extra time, and checking osteoarthritis pain address the underlying triggers.\n**D. Larger nighttime sedative.** Increasing nighttime sedation worsens confusion and falls without solving daytime bathing refusal.\n\nTrap: Aggression restricted to bathing is care rejection managed behaviorally, not an antipsychotic indication.",
+    "explanation": "**Nonpharmacologic care comes first: for anxiety and irritability a relaxed, reassuring voice and light touch, for confusion simple steps, fewer distractions and predictable routines.** Antipsychotics are avoided as much as possible.\n\n**A. Risperidone.** There is no immediate danger, so an antipsychotic is not indicated.\n**B. Sedative before baths.** Medication is not first-line care.\n**C. Calmer time with reassurance.** This is first-line behavioral care.\n**D. Larger night sedative.** Sedatives add falls and delirium without addressing the trigger.\n\nReference · Hazzard 8e, pp. 919, 926–927, Table 60-6.",
     "ref": "Hazzard Ch 60 — BEHAVIORAL SYMPTOMS OF DEMENTIA AND PSYCHOACTIVE DRUG THERAPY",
     "images": [],
     "topic": 6,
@@ -83083,46 +83085,46 @@
     "chapterTitle": "Behavioral Symptoms of Dementia and Psychoactive Drug Therapy",
     "sourceType": "Hazzard practice",
     "sourceChecked": {
-      "release": "v435",
-      "route": "section-I-recheck",
+      "release": "v670",
+      "route": "source-review",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed.",
-      "locator": "pp. 925–926, Tables 60-4 and 60-6",
+      "locator": "pp. 926–927, Table 60-6",
       "outcome": "VERIFIED",
-      "changedAt": "2026-10-11T18:46:29.394019+03:00"
+      "changedAt": "2026-12-12T22:40:59+02:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Risperidone for care resistance.** Antipsychotics are not indicated for task-specific care refusal without immediate danger."
+          "body": ". Risperidone.** There is no immediate danger, so an antipsychotic is not indicated."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Sedative before each bath.** Pre-bath sedatives increase delirium and falls while leaving her distress unaddressed. Scheduled pre-task dosing applies only after a medication is clearly indicated."
+          "body": ". Sedative before baths.** Medication is not first-line care."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Calmer timing with reassurance.** Offering the bath at a calm moment with reassurance reduces resistance safely (pp. 925–926). Simple steps, extra time, and checking osteoarthritis pain address the underlying triggers."
+          "body": ". Calmer time with reassurance.** This is first-line behavioral care."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Larger nighttime sedative.** Increasing nighttime sedation worsens confusion and falls without solving daytime bathing refusal."
+          "body": ". Larger night sedative.** Sedatives add falls and delirium without addressing the trigger."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Manage non-dangerous bathing refusal with calm reassurance, simple steps, and flexible timing.** Rejection of care often reflects fear, pain from osteoarthritis, lost control, or rushed caregiving. Offering the bath when she is calm with one- or two-step instructions avoids confrontation and drug risks.\n"
+        "text": "**Nonpharmacologic care comes first: for anxiety and irritability a relaxed, reassuring voice and light touch, for confusion simple steps, fewer distractions and predictable routines.** Antipsychotics are avoided as much as possible.\n"
       },
       {
         "options": [
@@ -83145,9 +83147,10 @@
         ]
       },
       {
-        "text": "\nTrap: Aggression restricted to bathing is care rejection managed behaviorally, not an antipsychotic indication."
+        "text": "\nReference · Hazzard 8e, pp. 919, 926–927, Table 60-6."
       }
-    ]
+    ],
+    "content_changed": true
   },
   {
     "id": "mcq-cfd8331377daeb6bc6c8a624",
@@ -84812,7 +84815,7 @@
     "id": "mcq-b56c5272ef1d1ca224d3f186",
     "sourceIndex": 1067,
     "kind": "practice",
-    "q": "A person with dementia has started wandering out of the house. Which strategies does Hazzard's table give for this problem?",
+    "q": "A person with dementia has started wandering out of the house. Which strategies address this problem?",
     "o": [
       "Start low-dose risperidone to reduce the wandering",
       "24-hour supervision, locks on exits, and safe-return ID",
@@ -84824,7 +84827,7 @@
       1
     ],
     "t": "Hazzard",
-    "explanation": "**Manage dementia wandering with 24-hour supervision, exit locks, safe-return ID, and emergency plans.** Wandering is primarily a safety issue requiring environmental barriers and monitoring rather than drugs. Notifying neighbors, police, and fire services ensures rapid response if the person leaves home.\n\n**A. Low-dose risperidone for wandering.** Antipsychotics do not treat wandering and are reserved for harmful psychosis or aggression.\n**B. Supervision, exit locks, and ID.** Continuous supervision, exit locks, and safe-return identification directly protect people who wander (pp. 925–926). An emergency plan alerting neighbors and local responders completes wandering safety management.\n**C. Calendars, labels, and bathroom arrows.** Calendars, labeled containers, and visual cues address disorientation and recognition difficulties inside the home.\n**D. Structured daily schedule and exercise.** Structured daily activities and exercise target daytime boredom and restlessness in dementia. Activity schedules alone cannot secure exits or locate someone who wanders outside.\n\nReference · Hazzard 8e, pp. 925–927, Tables 60-5, 60-6 and 60-7.",
+    "explanation": "**For wandering or inability to respond to an emergency, the strategies are 24-hour supervision, locks on all exits, an emergency plan shared with neighbors and police, and medical alert or safe-return ID bracelets.**\n\n**A. Risperidone.** Antipsychotics do not treat wandering and add risk.\n**B. Supervision, locks, safe-return ID.** These address wandering.\n**C. Calendars, labels, arrows.** These help disorientation.\n**D. Structured schedule with exercise.** This helps boredom and restlessness.\n\nReference · Hazzard 8e, p. 926, Table 60-6.",
     "ref": "Hazzard Ch 60 — BEHAVIORAL SYMPTOMS OF DEMENTIA AND PSYCHOACTIVE DRUG THERAPY",
     "images": [],
     "topic": 8,
@@ -84833,46 +84836,46 @@
     "chapterTitle": "Behavioral Symptoms of Dementia and Psychoactive Drug Therapy",
     "sourceType": "Hazzard practice",
     "sourceChecked": {
-      "release": "v349",
-      "route": "study-review",
+      "release": "v670",
+      "route": "source-review",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed.",
-      "locator": "pp. 925–926, Tables 60-5 and 60-6",
+      "locator": "p. 926, Table 60-6",
       "outcome": "VERIFIED",
-      "changedAt": "2026-11-28T23:33:51+02:00"
+      "changedAt": "2026-12-12T22:40:59+02:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Low-dose risperidone for wandering.** Antipsychotics do not treat wandering and are reserved for harmful psychosis or aggression."
+          "body": ". Risperidone.** Antipsychotics do not treat wandering and add risk."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Supervision, exit locks, and ID.** Continuous supervision, exit locks, and safe-return identification directly protect people who wander (pp. 925–926). An emergency plan alerting neighbors and local responders completes wandering safety management."
+          "body": ". Supervision, locks, safe-return ID.** These address wandering."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Calendars, labels, and bathroom arrows.** Calendars, labeled containers, and visual cues address disorientation and recognition difficulties inside the home."
+          "body": ". Calendars, labels, arrows.** These help disorientation."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Structured daily schedule and exercise.** Structured daily activities and exercise target daytime boredom and restlessness in dementia. Activity schedules alone cannot secure exits or locate someone who wanders outside."
+          "body": ". Structured schedule with exercise.** This helps boredom and restlessness."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Manage dementia wandering with 24-hour supervision, exit locks, safe-return ID, and emergency plans.** Wandering is primarily a safety issue requiring environmental barriers and monitoring rather than drugs. Notifying neighbors, police, and fire services ensures rapid response if the person leaves home.\n"
+        "text": "**For wandering or inability to respond to an emergency, the strategies are 24-hour supervision, locks on all exits, an emergency plan shared with neighbors and police, and medical alert or safe-return ID bracelets.**\n"
       },
       {
         "options": [
@@ -84895,7 +84898,7 @@
         ]
       },
       {
-        "text": "\nReference · Hazzard 8e, pp. 925–927, Tables 60-5, 60-6 and 60-7."
+        "text": "\nReference · Hazzard 8e, p. 926, Table 60-6."
       }
     ],
     "content_changed": true
@@ -106388,7 +106391,7 @@
     "id": "mcq-b9983e94a22844d943f2d0f4",
     "sourceIndex": 1302,
     "kind": "practice",
-    "q": "A 79-year-old man taking sertraline develops confusion and is found to have a low serum sodium concentration. Which interpretation and action concerning the medication are supported by Hazzard?",
+    "q": "A 79-year-old man taking sertraline develops confusion and is found to have a low serum sodium concentration. Which interpretation and action concerning the medication are appropriate?",
     "o": [
       "Regard sertraline as a cause of increased sodium and seek another explanation for hyponatremia.",
       "Regard sertraline as a treatment for low sodium and increase the prescribed medication dose.",
@@ -106400,7 +106403,7 @@
       2
     ],
     "t": "Hazzard",
-    "explanation": "**Low sodium with confusion on sertraline should prompt assessment for SSRI-induced hyponatremia and SIADH.** Every SSRI can cause hyponatremia via SIADH, with older adults facing the highest risk. Clinicians should review timing against recent medication changes while evaluating other causes of delirium.\n\n**A. Assume sertraline raises serum sodium.** Sertraline lowers rather than raises serum sodium by triggering SIADH in older adults.\n**B. Increase sertraline to treat hyponatremia.** Sertraline causes hyponatremia rather than treating low serum sodium levels. Increasing the dose would worsen SIADH and deepen metabolic confusion.\n**C. Assess for SSRI adverse effect.** Hyponatremia and confusion require evaluating sertraline as a likely cause of SIADH-induced delirium (p. 930).\n**D. Exclude sertraline as the cause.** Low serum sodium supports rather than excludes an SSRI adverse drug reaction.\n\nReference · Hazzard 8e, pp. 923, 929–930, Table 60-9. AGS Beers Criteria 2023, Table 4. Escitalopram prescribing information (2025).",
+    "explanation": "**Hyponatremia and SIADH are listed adverse effects of SSRIs, including sertraline, and should be assessed particularly in older adults.**\n\n**A. Raises sodium.** SSRIs lower sodium.\n**B. Treats low sodium.** Sertraline can cause it, so more drug adds risk.\n**C. Assess an SSRI adverse effect.** Low sodium on an SSRI calls for this.\n**D. Evidence against the drug.** Low sodium points toward the SSRI.\n\nReference · Hazzard 8e, pp. 929–930, Table 60-9.",
     "ref": "Hazzard Ch 60 — BEHAVIORAL SYMPTOMS OF DEMENTIA AND PSYCHOACTIVE DRUG THERAPY",
     "images": [],
     "topic": 8,
@@ -106409,46 +106412,46 @@
     "chapterTitle": "Behavioral Symptoms of Dementia and Psychoactive Drug Therapy",
     "sourceType": "Hazzard practice",
     "sourceChecked": {
-      "release": "v435",
-      "route": "section-I-recheck",
+      "release": "v670",
+      "route": "source-review",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed.",
-      "locator": "p. 930, Table 60-9",
+      "locator": "p. 930; p. 929, Table 60-9",
       "outcome": "VERIFIED",
-      "changedAt": "2026-10-11T17:02:00.731168+03:00"
+      "changedAt": "2026-12-12T22:40:59+02:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Assume sertraline raises serum sodium.** Sertraline lowers rather than raises serum sodium by triggering SIADH in older adults."
+          "body": ". Raises sodium.** SSRIs lower sodium."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Increase sertraline to treat hyponatremia.** Sertraline causes hyponatremia rather than treating low serum sodium levels. Increasing the dose would worsen SIADH and deepen metabolic confusion."
+          "body": ". Treats low sodium.** Sertraline can cause it, so more drug adds risk."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Assess for SSRI adverse effect.** Hyponatremia and confusion require evaluating sertraline as a likely cause of SIADH-induced delirium (p. 930)."
+          "body": ". Assess an SSRI adverse effect.** Low sodium on an SSRI calls for this."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Exclude sertraline as the cause.** Low serum sodium supports rather than excludes an SSRI adverse drug reaction."
+          "body": ". Evidence against the drug.** Low sodium points toward the SSRI."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Low sodium with confusion on sertraline should prompt assessment for SSRI-induced hyponatremia and SIADH.** Every SSRI can cause hyponatremia via SIADH, with older adults facing the highest risk. Clinicians should review timing against recent medication changes while evaluating other causes of delirium.\n"
+        "text": "**Hyponatremia and SIADH are listed adverse effects of SSRIs, including sertraline, and should be assessed particularly in older adults.**\n"
       },
       {
         "options": [
@@ -106471,9 +106474,10 @@
         ]
       },
       {
-        "text": "\nReference · Hazzard 8e, pp. 923, 929–930, Table 60-9. AGS Beers Criteria 2023, Table 4. Escitalopram prescribing information (2025)."
+        "text": "\nReference · Hazzard 8e, pp. 929–930, Table 60-9."
       }
-    ]
+    ],
+    "content_changed": true
   },
   {
     "id": "mcq-7429de155600329a3c637350",
@@ -112198,7 +112202,7 @@
     "id": "mcq-f7d35dd38a1848bdd00d204a",
     "sourceIndex": 1365,
     "kind": "practice",
-    "q": "A woman with dementia naps during the day and stays awake at night. Acute precipitants have been excluded and there is no immediate danger. Which behavioral plan matches Hazzard?",
+    "q": "A woman with dementia naps during the day and stays awake at night. Acute precipitants have been excluded and there is no immediate danger. Which behavioral plan is appropriate?",
     "o": [
       "Limit daytime naps and establish a quiet bedtime routine",
       "Encourage prolonged daytime naps and stimulating bedtime activity",
@@ -112210,7 +112214,7 @@
       0
     ],
     "t": "Hazzard",
-    "explanation": "**Manage dementia nighttime wakefulness by limiting daytime naps and keeping a quiet bedtime routine.** Good sleep hygiene also reduces evening caffeine and alcohol while avoiding stimulating bedtime activities. Checking bedroom temperature, noise, light, shadows, and comfort further supports consolidated nighttime sleep.\n\n**A. Limit naps and quiet bedtime.** Limiting daytime naps and establishing a quiet bedtime routine restore sleep-wake rhythm (p. 926). Daytime nap limits and a calm evening routine directly counter reversed sleep patterns.\n**B. Prolonged naps and bedtime stimulation.** Prolonged daytime naps worsen nighttime wakefulness and reverse normal sleep architecture.\n**C. Earlier bedtime and evening caffeine.** Evening caffeine fragments sleep and directly worsens nighttime wakefulness in dementia. Moving bedtime earlier without curbing daytime naps fails to consolidate sleep.\n**D. Keep naps and vary routine.** Continued daytime napping perpetuates insufficient sleep drive at night. Varying the bedtime routine each night prevents predictable cues that help dementia patients settle.\n\nReference · Hazzard 8e, pp. 921, 926, Tables 60-1 and 60-6.",
+    "explanation": "**For nighttime wakefulness, encourage good sleep hygiene (avoid stimulating activity and caffeinated or alcoholic drinks, limit daytime napping), create a quiet bedtime routine and check the environment.**\n\n**A. Limit naps, quiet routine.** This follows the sleep strategies.\n**B. Long naps, stimulating bedtime.** Both worsen night wakefulness.\n**C. Earlier bedtime, caffeine.** Caffeinated drinks are avoided.\n**D. Keep naps, vary routine.** Naps are limited and the routine kept steady.\n\nReference · Hazzard 8e, p. 926, Table 60-6.",
     "ref": "Hazzard Ch 60 — BEHAVIORAL SYMPTOMS OF DEMENTIA AND PSYCHOACTIVE DRUG THERAPY",
     "images": [],
     "topic": 6,
@@ -112219,46 +112223,46 @@
     "chapterTitle": "Behavioral Symptoms of Dementia and Psychoactive Drug Therapy",
     "sourceType": "Hazzard practice",
     "sourceChecked": {
-      "release": "v435",
-      "route": "section-I-recheck",
+      "release": "v670",
+      "route": "source-review",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed.",
       "locator": "p. 926, Table 60-6",
       "outcome": "VERIFIED",
-      "changedAt": "2026-10-11T17:02:00.731168+03:00"
+      "changedAt": "2026-12-12T22:40:59+02:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Limit naps and quiet bedtime.** Limiting daytime naps and establishing a quiet bedtime routine restore sleep-wake rhythm (p. 926). Daytime nap limits and a calm evening routine directly counter reversed sleep patterns."
+          "body": ". Limit naps, quiet routine.** This follows the sleep strategies."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Prolonged naps and bedtime stimulation.** Prolonged daytime naps worsen nighttime wakefulness and reverse normal sleep architecture."
+          "body": ". Long naps, stimulating bedtime.** Both worsen night wakefulness."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Earlier bedtime and evening caffeine.** Evening caffeine fragments sleep and directly worsens nighttime wakefulness in dementia. Moving bedtime earlier without curbing daytime naps fails to consolidate sleep."
+          "body": ". Earlier bedtime, caffeine.** Caffeinated drinks are avoided."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Keep naps and vary routine.** Continued daytime napping perpetuates insufficient sleep drive at night. Varying the bedtime routine each night prevents predictable cues that help dementia patients settle."
+          "body": ". Keep naps, vary routine.** Naps are limited and the routine kept steady."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Manage dementia nighttime wakefulness by limiting daytime naps and keeping a quiet bedtime routine.** Good sleep hygiene also reduces evening caffeine and alcohol while avoiding stimulating bedtime activities. Checking bedroom temperature, noise, light, shadows, and comfort further supports consolidated nighttime sleep.\n"
+        "text": "**For nighttime wakefulness, encourage good sleep hygiene (avoid stimulating activity and caffeinated or alcoholic drinks, limit daytime napping), create a quiet bedtime routine and check the environment.**\n"
       },
       {
         "options": [
@@ -112281,9 +112285,10 @@
         ]
       },
       {
-        "text": "\nReference · Hazzard 8e, pp. 921, 926, Tables 60-1 and 60-6."
+        "text": "\nReference · Hazzard 8e, p. 926, Table 60-6."
       }
-    ]
+    ],
+    "content_changed": true
   },
   {
     "id": "mcq-5e50bd9cd46f472c7e711150",
@@ -117090,7 +117095,7 @@
     "id": "mcq-42375e1111f59b052f3c7885",
     "sourceIndex": 1418,
     "kind": "practice",
-    "q": "An 81-year-old woman with dementia taking mirtazapine reports daytime sleepiness. Dose reduction is being considered to reduce sedation. Which statement matches Hazzard?",
+    "q": "An 81-year-old woman with dementia taking mirtazapine reports daytime sleepiness. Dose reduction is being considered to reduce sedation. Which statement is correct?",
     "o": [
       "Reducing the dose usually relieves sedation because sedation rises with the dose",
       "Mirtazapine can be sedating at lower doses, so the sleepiness may persist",
@@ -117102,7 +117107,7 @@
       1
     ],
     "t": "Hazzard",
-    "explanation": "**Reducing mirtazapine doses may not relieve daytime sleepiness because lower doses remain sedating.** Mirtazapine commonly causes sedation, increased appetite, and weight gain even at low doses used for sleep. In an Alzheimer disease trial, mirtazapine worsened daytime sleepiness without improving nighttime sleep.\n\n**A. Dose reduction relieves sedation.** Lowering mirtazapine does not reliably resolve sedation because low doses remain sedating.\n**B. Lower doses remain sedating.** Mirtazapine causes sedation even at lower doses, so daytime sleepiness may persist (pp. 929–930).\n**C. Trial showed better sleep efficiency.** Placebo-controlled trial data showed no improvement in nighttime sleep duration or efficiency.\n**D. Trial showed less daytime sleepiness.** Mirtazapine actually increased daytime sleepiness compared with placebo in the dementia trial.\n\nReference · Hazzard 8e, pp. 929–930, Table 60-9. Scoralick 2017.",
+    "explanation": "**Mirtazapine can be sedating at lower doses and is sometimes used as a sleep aid; in a randomized placebo-controlled trial in dementia with sleep disturbance it did not improve sleep duration or efficiency and increased daytime sleepiness.**\n\n**A. Lower dose relieves sedation.** Mirtazapine is sedating at lower doses.\n**B. Sedating at low doses.** The sleepiness may persist after a dose cut.\n**C. Better sleep efficiency.** No benefit over placebo was found.\n**D. Less daytime sleepiness.** Daytime sleepiness increased.\n\nReference · Hazzard 8e, pp. 929–930, Table 60-9.",
     "ref": "Hazzard Ch 60 — BEHAVIORAL SYMPTOMS OF DEMENTIA AND PSYCHOACTIVE DRUG THERAPY",
     "images": [],
     "topic": 4,
@@ -117111,46 +117116,46 @@
     "chapterTitle": "Behavioral Symptoms of Dementia and Psychoactive Drug Therapy",
     "sourceType": "Hazzard practice",
     "sourceChecked": {
-      "release": "v349",
-      "route": "study-review",
+      "release": "v670",
+      "route": "source-review",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed.",
-      "locator": "pp. 929–930, Table 60-9",
+      "locator": "p. 930; p. 929, Table 60-9",
       "outcome": "VERIFIED",
-      "changedAt": "2026-11-28T23:33:51+02:00"
+      "changedAt": "2026-12-12T22:40:59+02:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Dose reduction relieves sedation.** Lowering mirtazapine does not reliably resolve sedation because low doses remain sedating."
+          "body": ". Lower dose relieves sedation.** Mirtazapine is sedating at lower doses."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Lower doses remain sedating.** Mirtazapine causes sedation even at lower doses, so daytime sleepiness may persist (pp. 929–930)."
+          "body": ". Sedating at low doses.** The sleepiness may persist after a dose cut."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Trial showed better sleep efficiency.** Placebo-controlled trial data showed no improvement in nighttime sleep duration or efficiency."
+          "body": ". Better sleep efficiency.** No benefit over placebo was found."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Trial showed less daytime sleepiness.** Mirtazapine actually increased daytime sleepiness compared with placebo in the dementia trial."
+          "body": ". Less daytime sleepiness.** Daytime sleepiness increased."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Reducing mirtazapine doses may not relieve daytime sleepiness because lower doses remain sedating.** Mirtazapine commonly causes sedation, increased appetite, and weight gain even at low doses used for sleep. In an Alzheimer disease trial, mirtazapine worsened daytime sleepiness without improving nighttime sleep.\n"
+        "text": "**Mirtazapine can be sedating at lower doses and is sometimes used as a sleep aid; in a randomized placebo-controlled trial in dementia with sleep disturbance it did not improve sleep duration or efficiency and increased daytime sleepiness.**\n"
       },
       {
         "options": [
@@ -117173,7 +117178,7 @@
         ]
       },
       {
-        "text": "\nReference · Hazzard 8e, pp. 929–930, Table 60-9. Scoralick 2017."
+        "text": "\nReference · Hazzard 8e, pp. 929–930, Table 60-9."
       }
     ],
     "content_changed": true
@@ -118683,7 +118688,7 @@
       1
     ],
     "t": "Hazzard",
-    "explanation": "**Taper and stop an antipsychotic after 4 weeks without response, especially with sedation.** Sedation, sleep-wake reversal, and delirium are recognized antipsychotic adverse effects in dementia. Assess symptoms at least monthly during tapering and for at least 4 months after discontinuation.\n\n**A. Extend current dose without target.** Antipsychotic therapy in dementia must target specific symptoms within a time-limited trial.\n**B. Taper and stop with monitoring.** Lack of 4-week response plus sedation requires tapering and discontinuing the antipsychotic (p. 927).\n**C. Switch to long-acting injection.** Long-acting injectable antipsychotics are reserved for patients with co-occurring chronic psychotic disorders. Steady depot exposure to an ineffective drug only sustains sedation and harm.\n**D. Add another sedating sleep drug.** Adding a sedative worsens daytime sleepiness, drug interactions, and delirium risk in dementia.\n\nReference · Hazzard 8e, pp. 927–928, Tables 60-7 and 60-8. APA practice guideline on antipsychotics 2016. Key note: p. 927 says “after a 4-week period”; the adequate-dose condition is from the APA guideline.",
+    "explanation": "**If there is no significant response after a 4-week antipsychotic trial, the drug should be tapered and withdrawn.** Symptoms are assessed at least monthly during the taper and for at least 4 months after.\n\n**A. Maintain without a target.** Use is time-limited with defined targets.\n**B. Taper and stop.** This is the course after 4 weeks without benefit.\n**C. Long-acting injection.** Injectables are only for a co-occurring chronic psychotic disorder.\n**D. Add a sedative.** She is already sleepy, and another drug adds harm.\n\nReference · Hazzard 8e, p. 927.",
     "ref": "Hazzard Ch 60 — BEHAVIORAL SYMPTOMS OF DEMENTIA AND PSYCHOACTIVE DRUG THERAPY",
     "images": [],
     "topic": 4,
@@ -118692,46 +118697,46 @@
     "chapterTitle": "Behavioral Symptoms of Dementia and Psychoactive Drug Therapy",
     "sourceType": "Hazzard practice",
     "sourceChecked": {
-      "release": "v435",
-      "route": "section-I-recheck",
+      "release": "v670",
+      "route": "source-review",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed.",
       "locator": "p. 927",
       "outcome": "VERIFIED",
-      "changedAt": "2026-10-11T17:25:45.066666+03:00"
+      "changedAt": "2026-12-12T22:40:59+02:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Extend current dose without target.** Antipsychotic therapy in dementia must target specific symptoms within a time-limited trial."
+          "body": ". Maintain without a target.** Use is time-limited with defined targets."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Taper and stop with monitoring.** Lack of 4-week response plus sedation requires tapering and discontinuing the antipsychotic (p. 927)."
+          "body": ". Taper and stop.** This is the course after 4 weeks without benefit."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Switch to long-acting injection.** Long-acting injectable antipsychotics are reserved for patients with co-occurring chronic psychotic disorders. Steady depot exposure to an ineffective drug only sustains sedation and harm."
+          "body": ". Long-acting injection.** Injectables are only for a co-occurring chronic psychotic disorder."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Add another sedating sleep drug.** Adding a sedative worsens daytime sleepiness, drug interactions, and delirium risk in dementia."
+          "body": ". Add a sedative.** She is already sleepy, and another drug adds harm."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Taper and stop an antipsychotic after 4 weeks without response, especially with sedation.** Sedation, sleep-wake reversal, and delirium are recognized antipsychotic adverse effects in dementia. Assess symptoms at least monthly during tapering and for at least 4 months after discontinuation.\n"
+        "text": "**If there is no significant response after a 4-week antipsychotic trial, the drug should be tapered and withdrawn.** Symptoms are assessed at least monthly during the taper and for at least 4 months after.\n"
       },
       {
         "options": [
@@ -118754,7 +118759,7 @@
         ]
       },
       {
-        "text": "\nReference · Hazzard 8e, pp. 927–928, Tables 60-7 and 60-8. APA practice guideline on antipsychotics 2016. Key note: p. 927 says “after a 4-week period”; the adequate-dose condition is from the APA guideline."
+        "text": "\nReference · Hazzard 8e, p. 927."
       }
     ]
   },
@@ -121080,7 +121085,7 @@
       3
     ],
     "t": "Hazzard",
-    "explanation": "**Mirtazapine commonly causes increased appetite, weight gain, and increased sleepiness during follow-up.** Additional adverse effects include dry mouth, dizziness, gastrointestinal upset, elevated lipids, and QTc prolongation. Clinicians should monitor weight and daytime sedation alongside depressive symptom response.\n\n**A. Decreased appetite and increased alertness.** Mirtazapine increases appetite and causes sedation rather than suppressing hunger or boosting alertness.\n**B. Weight loss and increased alertness.** Mirtazapine promotes weight gain and sedation rather than weight loss and activation.\n**C. Decreased appetite and increased sleepiness.** Somnolence matches mirtazapine, but the drug stimulates appetite rather than reducing hunger.\n**D. Increased appetite and increased sleepiness.** Increased appetite with weight gain and daytime sleepiness are expected mirtazapine effects (p. 929).\n\nReference · Hazzard 8e, pp. 929–930, Table 60-9. Harrison 22e, p. 3659. Mirtazapine prescribing information (2025).",
+    "explanation": "**Mirtazapine's adverse effects include increased appetite, weight gain and sedation, along with dry mouth, dizziness, QT prolongation and raised lipids.**\n\n**A. Less appetite, more alertness.** Both are reversed.\n**B. Weight loss, more alertness.** Mirtazapine causes weight gain and sedation.\n**C. Less appetite, more sleepiness.** Appetite increases.\n**D. More appetite, more sleepiness.** These are the effects to watch.\n\nReference · Hazzard 8e, p. 929, Table 60-9.",
     "ref": "Hazzard Ch 60 — BEHAVIORAL SYMPTOMS OF DEMENTIA AND PSYCHOACTIVE DRUG THERAPY",
     "images": [],
     "topic": 7,
@@ -121089,46 +121094,46 @@
     "chapterTitle": "Behavioral Symptoms of Dementia and Psychoactive Drug Therapy",
     "sourceType": "Hazzard practice",
     "sourceChecked": {
-      "release": "v435",
-      "route": "section-I-recheck",
+      "release": "v670",
+      "route": "source-review",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed.",
       "locator": "p. 929, Table 60-9",
       "outcome": "VERIFIED",
-      "changedAt": "2026-10-11T17:02:00.731168+03:00"
+      "changedAt": "2026-12-12T22:40:59+02:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Decreased appetite and increased alertness.** Mirtazapine increases appetite and causes sedation rather than suppressing hunger or boosting alertness."
+          "body": ". Less appetite, more alertness.** Both are reversed."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Weight loss and increased alertness.** Mirtazapine promotes weight gain and sedation rather than weight loss and activation."
+          "body": ". Weight loss, more alertness.** Mirtazapine causes weight gain and sedation."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Decreased appetite and increased sleepiness.** Somnolence matches mirtazapine, but the drug stimulates appetite rather than reducing hunger."
+          "body": ". Less appetite, more sleepiness.** Appetite increases."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Increased appetite and increased sleepiness.** Increased appetite with weight gain and daytime sleepiness are expected mirtazapine effects (p. 929)."
+          "body": ". More appetite, more sleepiness.** These are the effects to watch."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Mirtazapine commonly causes increased appetite, weight gain, and increased sleepiness during follow-up.** Additional adverse effects include dry mouth, dizziness, gastrointestinal upset, elevated lipids, and QTc prolongation. Clinicians should monitor weight and daytime sedation alongside depressive symptom response.\n"
+        "text": "**Mirtazapine's adverse effects include increased appetite, weight gain and sedation, along with dry mouth, dizziness, QT prolongation and raised lipids.**\n"
       },
       {
         "options": [
@@ -121151,7 +121156,7 @@
         ]
       },
       {
-        "text": "\nReference · Hazzard 8e, pp. 929–930, Table 60-9. Harrison 22e, p. 3659. Mirtazapine prescribing information (2025)."
+        "text": "\nReference · Hazzard 8e, p. 929, Table 60-9."
       }
     ]
   },
@@ -125299,7 +125304,7 @@
     "id": "mcq-639049ea12e45e22f5ae1938",
     "sourceIndex": 1507,
     "kind": "practice",
-    "q": "A woman with dementia becomes restless and resists care during bathing. Which initial approach fits Hazzard?",
+    "q": "A woman with dementia becomes restless and resists care during bathing. Which initial approach is most appropriate?",
     "o": [
       "Give oral lorazepam half an hour before each bath",
       "Break bathing into simple steps with calm reassurance",
@@ -125311,7 +125316,7 @@
       1
     ],
     "t": "Hazzard",
-    "explanation": "**Manage non-dangerous bathing resistance by breaking tasks into simple steps with calm reassurance.** Rejection of care during bathing is often provoked by rushing or poor communication. Nonpharmacologic measures come first when no dangerous psychosis, harmful aggression, or major depression is present.\n\n**A. Oral lorazepam before bathing.** Benzodiazepines increase delirium, falls, and fractures without treating the trigger of care rejection.\n**B. Simple steps and calm reassurance.** Breaking bathing into simple steps with calm reassurance directly prevents care rejection (pp. 925–926, 928, 931). Nonpharmacologic strategies serve as first-line care because no danger or psychosis exists.\n**C. Timed low-dose risperidone.** Careful dosing does not justify starting risperidone before trying nonpharmacologic bathing strategies.\n**D. Quick washing to shorten baths.** Rushing through bathing commonly triggers fear and worsens resistance in dementia. Patients need extra time and one or two simple steps at once.\n\nTrap: A low, timed risperidone dose sounds careful, yet nonpharmacologic care must come first.",
+    "explanation": "**For a person overwhelmed by a task, break it into very simple steps, give one- or two-step commands and use a relaxed, reassuring voice.** Medication is not the first response.\n\n**A. Lorazepam before baths.** Benzodiazepines are avoided outside emergencies.\n**B. Simple steps with reassurance.** This is the first approach.\n**C. Risperidone before baths.** Antipsychotics are not first-line for resistance to care.\n**D. Wash quickly.** Rushing adds to the overwhelm; extra time is allowed.\n\nReference · Hazzard 8e, pp. 926, 931, Table 60-6.",
     "ref": "Hazzard Ch 60 — BEHAVIORAL SYMPTOMS OF DEMENTIA AND PSYCHOACTIVE DRUG THERAPY",
     "images": [],
     "topic": 6,
@@ -125323,46 +125328,46 @@
       49
     ],
     "sourceChecked": {
-      "release": "v349",
-      "route": "study-review",
+      "release": "v670",
+      "route": "source-review",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed.",
-      "locator": "pp. 925–926, 928, 931, Tables 60-6 and 60-8",
+      "locator": "p. 926, Table 60-6",
       "outcome": "VERIFIED",
-      "changedAt": "2026-11-28T23:33:51+02:00"
+      "changedAt": "2026-12-12T22:40:59+02:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Oral lorazepam before bathing.** Benzodiazepines increase delirium, falls, and fractures without treating the trigger of care rejection."
+          "body": ". Lorazepam before baths.** Benzodiazepines are avoided outside emergencies."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Simple steps and calm reassurance.** Breaking bathing into simple steps with calm reassurance directly prevents care rejection (pp. 925–926, 928, 931). Nonpharmacologic strategies serve as first-line care because no danger or psychosis exists."
+          "body": ". Simple steps with reassurance.** This is the first approach."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Timed low-dose risperidone.** Careful dosing does not justify starting risperidone before trying nonpharmacologic bathing strategies."
+          "body": ". Risperidone before baths.** Antipsychotics are not first-line for resistance to care."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Quick washing to shorten baths.** Rushing through bathing commonly triggers fear and worsens resistance in dementia. Patients need extra time and one or two simple steps at once."
+          "body": ". Wash quickly.** Rushing adds to the overwhelm; extra time is allowed."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Manage non-dangerous bathing resistance by breaking tasks into simple steps with calm reassurance.** Rejection of care during bathing is often provoked by rushing or poor communication. Nonpharmacologic measures come first when no dangerous psychosis, harmful aggression, or major depression is present.\n"
+        "text": "**For a person overwhelmed by a task, break it into very simple steps, give one- or two-step commands and use a relaxed, reassuring voice.** Medication is not the first response.\n"
       },
       {
         "options": [
@@ -125385,7 +125390,7 @@
         ]
       },
       {
-        "text": "\nTrap: A low, timed risperidone dose sounds careful, yet nonpharmacologic care must come first."
+        "text": "\nReference · Hazzard 8e, pp. 926, 931, Table 60-6."
       }
     ],
     "content_changed": true
@@ -126129,7 +126134,7 @@
     "id": "mcq-43cb5bf2bd92d208aafa06e4",
     "sourceIndex": 1516,
     "kind": "practice",
-    "q": "What did the controlled study described by Hazzard find about mirtazapine in patients with dementia and sleep disturbances?",
+    "q": "A randomized placebo-controlled trial tested mirtazapine in patients with dementia and sleep disturbances. What did it find?",
     "o": [
       "Improved sleep duration with decreased daytime sleepiness",
       "No improvement in sleep measures with increased daytime sleepiness",
@@ -126141,7 +126146,7 @@
       1
     ],
     "t": "Hazzard",
-    "explanation": "**In dementia sleep trials, mirtazapine failed to improve sleep and increased daytime sleepiness.** A randomized placebo-controlled trial in Alzheimer disease showed no gains in nighttime sleep duration or efficiency. Daytime sedation represents an adverse effect rather than restorative sleep.\n\n**A. Longer sleep, less sleepiness.** Mirtazapine neither lengthened nighttime sleep nor reduced daytime sleepiness compared with placebo in dementia.\n**B. No sleep gain, more sleepiness.** Mirtazapine failed to improve nighttime sleep duration or efficiency while worsening daytime sedation (p. 930).\n**C. Longer sleep, more sleepiness.** Mirtazapine increased daytime sleepiness, yet nighttime sleep duration and efficiency never improved over placebo.\n**D. No sleep gain, less sleepiness.** Nighttime sleep remained unchanged, while mirtazapine significantly increased rather than reduced daytime sleepiness.\n\nTrap: Sedating antidepressants like mirtazapine worsen daytime sleepiness without improving nighttime sleep.\n\nReference · Hazzard 8e, p. 930. Scoralick 2017.",
+    "explanation": "**Mirtazapine showed no benefit over placebo in sleep duration or efficiency, and the mirtazapine group had more daytime sleepiness, limiting its use.**\n\n**A. Better sleep, less sleepiness.** Neither was found.\n**B. No sleep benefit, more sleepiness.** This was the finding.\n**C. Better sleep, more sleepiness.** Sleep did not improve.\n**D. No sleep benefit, less sleepiness.** Daytime sleepiness increased.\n\nReference · Hazzard 8e, p. 930.",
     "ref": "Hazzard Ch 60 — BEHAVIORAL SYMPTOMS OF DEMENTIA AND PSYCHOACTIVE DRUG THERAPY",
     "images": [],
     "topic": 8,
@@ -126150,46 +126155,46 @@
     "chapterTitle": "Behavioral Symptoms of Dementia and Psychoactive Drug Therapy",
     "sourceType": "Hazzard practice",
     "sourceChecked": {
-      "release": "v435",
-      "route": "section-I-recheck",
+      "release": "v670",
+      "route": "source-review",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed.",
       "locator": "p. 930",
       "outcome": "VERIFIED",
-      "changedAt": "2026-10-11T17:25:45.066666+03:00"
+      "changedAt": "2026-12-12T22:40:59+02:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Longer sleep, less sleepiness.** Mirtazapine neither lengthened nighttime sleep nor reduced daytime sleepiness compared with placebo in dementia."
+          "body": ". Better sleep, less sleepiness.** Neither was found."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". No sleep gain, more sleepiness.** Mirtazapine failed to improve nighttime sleep duration or efficiency while worsening daytime sedation (p. 930)."
+          "body": ". No sleep benefit, more sleepiness.** This was the finding."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Longer sleep, more sleepiness.** Mirtazapine increased daytime sleepiness, yet nighttime sleep duration and efficiency never improved over placebo."
+          "body": ". Better sleep, more sleepiness.** Sleep did not improve."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". No sleep gain, less sleepiness.** Nighttime sleep remained unchanged, while mirtazapine significantly increased rather than reduced daytime sleepiness."
+          "body": ". No sleep benefit, less sleepiness.** Daytime sleepiness increased."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**In dementia sleep trials, mirtazapine failed to improve sleep and increased daytime sleepiness.** A randomized placebo-controlled trial in Alzheimer disease showed no gains in nighttime sleep duration or efficiency. Daytime sedation represents an adverse effect rather than restorative sleep.\n"
+        "text": "**Mirtazapine showed no benefit over placebo in sleep duration or efficiency, and the mirtazapine group had more daytime sleepiness, limiting its use.**\n"
       },
       {
         "options": [
@@ -126212,12 +126217,10 @@
         ]
       },
       {
-        "text": "\nTrap: Sedating antidepressants like mirtazapine worsen daytime sleepiness without improving nighttime sleep."
-      },
-      {
-        "text": "\nReference · Hazzard 8e, p. 930. Scoralick 2017."
+        "text": "\nReference · Hazzard 8e, p. 930."
       }
-    ]
+    ],
+    "content_changed": true
   },
   {
     "id": "mcq-907c10f93ee7a50e89d9071c",
@@ -127052,7 +127055,7 @@
     "id": "mcq-75197ece65eb85212a855619",
     "sourceIndex": 1526,
     "kind": "practice",
-    "q": "A woman with dementia with Lewy bodies develops rigidity and reduced responsiveness after receiving haloperidol. Which susceptibility described in Hazzard warrants concern about an adverse drug reaction?",
+    "q": "A woman with dementia with Lewy bodies develops rigidity and reduced responsiveness after receiving haloperidol. Which susceptibility explains this reaction?",
     "o": [
       "Cholinergic effects",
       "Adrenergic effects",
@@ -127064,7 +127067,7 @@
       2
     ],
     "t": "Hazzard",
-    "explanation": "**Dementia with Lewy bodies causes extreme sensitivity to extrapyramidal effects of dopamine-blocking antipsychotics.** Typical neuroleptics such as haloperidol can trigger severe parkinsonism, acute dystonia, or fatal neuroleptic malignant syndrome. Rigidity and reduced responsiveness after haloperidol require urgent assessment for severe antipsychotic sensitivity.\n\n**A. Cholinergic and anticholinergic effects.** Anticholinergic drugs worsen cognition and hallucinations in dementia with Lewy bodies. Muscarinic blockade does not explain acute rigidity and unresponsiveness after haloperidol.\n**B. Adrenergic autonomic effects.** Alpha-adrenergic blockade from haloperidol causes orthostatic hypotension and falls rather than rigidity.\n**C. Extrapyramidal dopamine-blockade effects.** Patients with Lewy body dementia are exquisitely sensitive to extrapyramidal antipsychotic reactions (p. 928).\n**D. Serotonergic toxicity effects.** Serotonin syndrome follows serotonergic drugs and presents with clonus, hyperreflexia, and autonomic instability.\n\nReference · Hazzard 8e, p. 928, Table 60-8. Harrison 22e, p. 3493. McKeith 2017 DLB consensus criteria.",
+    "explanation": "**Patients with DLB and Parkinson disease are extremely sensitive to extrapyramidal side effects of antipsychotics, except clozapine.** Typical antipsychotics such as haloperidol carry a high risk of extrapyramidal effects.\n\n**A. Cholinergic.** The reaction is extrapyramidal.\n**B. Adrenergic.** The reaction is extrapyramidal.\n**C. Extrapyramidal.** DLB brings marked sensitivity to these effects.\n**D. Serotonergic.** Haloperidol acts on dopamine receptors.\n\nReference · Hazzard 8e, p. 928, Table 60-8.",
     "ref": "Hazzard Ch 60 — BEHAVIORAL SYMPTOMS OF DEMENTIA AND PSYCHOACTIVE DRUG THERAPY",
     "images": [],
     "topic": 6,
@@ -127073,46 +127076,46 @@
     "chapterTitle": "Behavioral Symptoms of Dementia and Psychoactive Drug Therapy",
     "sourceType": "Hazzard practice",
     "sourceChecked": {
-      "release": "v365",
-      "route": "full-treatment-r1",
+      "release": "v670",
+      "route": "source-review",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed.",
-      "locator": "p. 928, Table 60-8",
+      "locator": "p. 928",
       "outcome": "VERIFIED",
-      "changedAt": "2026-11-30T02:00:00+00:00"
+      "changedAt": "2026-12-12T22:40:59+02:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Cholinergic and anticholinergic effects.** Anticholinergic drugs worsen cognition and hallucinations in dementia with Lewy bodies. Muscarinic blockade does not explain acute rigidity and unresponsiveness after haloperidol."
+          "body": ". Cholinergic.** The reaction is extrapyramidal."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Adrenergic autonomic effects.** Alpha-adrenergic blockade from haloperidol causes orthostatic hypotension and falls rather than rigidity."
+          "body": ". Adrenergic.** The reaction is extrapyramidal."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Extrapyramidal dopamine-blockade effects.** Patients with Lewy body dementia are exquisitely sensitive to extrapyramidal antipsychotic reactions (p. 928)."
+          "body": ". Extrapyramidal.** DLB brings marked sensitivity to these effects."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Serotonergic toxicity effects.** Serotonin syndrome follows serotonergic drugs and presents with clonus, hyperreflexia, and autonomic instability."
+          "body": ". Serotonergic.** Haloperidol acts on dopamine receptors."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Dementia with Lewy bodies causes extreme sensitivity to extrapyramidal effects of dopamine-blocking antipsychotics.** Typical neuroleptics such as haloperidol can trigger severe parkinsonism, acute dystonia, or fatal neuroleptic malignant syndrome. Rigidity and reduced responsiveness after haloperidol require urgent assessment for severe antipsychotic sensitivity.\n"
+        "text": "**Patients with DLB and Parkinson disease are extremely sensitive to extrapyramidal side effects of antipsychotics, except clozapine.** Typical antipsychotics such as haloperidol carry a high risk of extrapyramidal effects.\n"
       },
       {
         "options": [
@@ -127135,7 +127138,7 @@
         ]
       },
       {
-        "text": "\nReference · Hazzard 8e, p. 928, Table 60-8. Harrison 22e, p. 3493. McKeith 2017 DLB consensus criteria."
+        "text": "\nReference · Hazzard 8e, p. 928, Table 60-8."
       }
     ],
     "content_changed": true
@@ -127248,7 +127251,7 @@
       2
     ],
     "t": "Hazzard",
-    "explanation": "**Tailored in-home activities reduce dementia-related restlessness and caregiver burden without medication risks.** When acute illness, unmet needs, and danger are absent, nonpharmacologic strategies come first for wandering and boredom. Scheduling structured, enjoyable activities around predictable afternoon restlessness engages preserved abilities.\n\n**A. Prescribe a scheduled antipsychotic.** Antipsychotics are reserved for severe, dangerous, or distressing psychosis after nonpharmacologic failure.\n**B. Give sedative before difficult period.** Sedatives increase delirium, falls, and fractures in older adults with dementia. Timed dosing before difficult periods is considered only after pharmacotherapy is truly indicated.\n**C. Plan enjoyable afternoon activities.** Meaningful, enjoyable activities scheduled for the afternoon directly address predictable boredom and restlessness (p. 926).\n**D. Initiate anticonvulsant mood stabilizer.** Anticonvulsants lack convincing efficacy for wandering and carry significant toxicity in dementia.\n\nReference · Hazzard 8e, pp. 924–927, 930–931, Tables 60-6 and 60-7. Harrison 22e, p. 200. APA practice guideline on antipsychotics 2016.",
+    "explanation": "**For boredom and restlessness, create a structured daily schedule with entertainment and exercise and provide meaningful activities that draw on preserved capabilities.** Nonpharmacologic care comes first.\n\n**A. Scheduled antipsychotic.** There is no danger or psychosis.\n**B. Sedative.** Medication is not first-line.\n**C. Enjoyable activities then.** This matches the strategy.\n**D. Anticonvulsant.** Evidence for anticonvulsants in these symptoms is limited, and harm is possible.\n\nReference · Hazzard 8e, pp. 926, 930, Table 60-6.",
     "ref": "Hazzard Ch 60 — BEHAVIORAL SYMPTOMS OF DEMENTIA AND PSYCHOACTIVE DRUG THERAPY",
     "images": [],
     "topic": 6,
@@ -127260,46 +127263,46 @@
       49
     ],
     "sourceChecked": {
-      "release": "v435",
-      "route": "section-I-recheck",
+      "release": "v670",
+      "route": "source-review",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed.",
       "locator": "p. 926, Table 60-6",
       "outcome": "VERIFIED",
-      "changedAt": "2026-10-11T17:02:00.731168+03:00"
+      "changedAt": "2026-12-12T22:40:59+02:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Prescribe a scheduled antipsychotic.** Antipsychotics are reserved for severe, dangerous, or distressing psychosis after nonpharmacologic failure."
+          "body": ". Scheduled antipsychotic.** There is no danger or psychosis."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Give sedative before difficult period.** Sedatives increase delirium, falls, and fractures in older adults with dementia. Timed dosing before difficult periods is considered only after pharmacotherapy is truly indicated."
+          "body": ". Sedative.** Medication is not first-line."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Plan enjoyable afternoon activities.** Meaningful, enjoyable activities scheduled for the afternoon directly address predictable boredom and restlessness (p. 926)."
+          "body": ". Enjoyable activities then.** This matches the strategy."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Initiate anticonvulsant mood stabilizer.** Anticonvulsants lack convincing efficacy for wandering and carry significant toxicity in dementia."
+          "body": ". Anticonvulsant.** Evidence for anticonvulsants in these symptoms is limited, and harm is possible."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Tailored in-home activities reduce dementia-related restlessness and caregiver burden without medication risks.** When acute illness, unmet needs, and danger are absent, nonpharmacologic strategies come first for wandering and boredom. Scheduling structured, enjoyable activities around predictable afternoon restlessness engages preserved abilities.\n"
+        "text": "**For boredom and restlessness, create a structured daily schedule with entertainment and exercise and provide meaningful activities that draw on preserved capabilities.** Nonpharmacologic care comes first.\n"
       },
       {
         "options": [
@@ -127322,7 +127325,7 @@
         ]
       },
       {
-        "text": "\nReference · Hazzard 8e, pp. 924–927, 930–931, Tables 60-6 and 60-7. Harrison 22e, p. 200. APA practice guideline on antipsychotics 2016."
+        "text": "\nReference · Hazzard 8e, pp. 926, 930, Table 60-6."
       }
     ]
   },
@@ -128067,7 +128070,7 @@
     "id": "mcq-dec78682e7000b9d0b50bb85",
     "sourceIndex": 1537,
     "kind": "practice",
-    "q": "A 92-year-old nursing-home resident with severe Alzheimer disease, heart failure, and chronic kidney disease has persistent aggression during care. Hypokalemia has been corrected and acute medical causes addressed. After nonpharmacologic measures fail, the team considers a nonemergency medication trial. She already takes citalopram 20 mg daily. Which plan follows Hazzard's guidance?",
+    "q": "A 92-year-old nursing-home resident with severe Alzheimer disease, heart failure, and chronic kidney disease has persistent aggression during care. Hypokalemia has been corrected and acute medical causes addressed. After nonpharmacologic measures fail, the team considers a nonemergency medication trial. She already takes citalopram 20 mg daily. Which plan is most appropriate?",
     "o": [
       "Start lorazepam as scheduled maintenance treatment",
       "Start haloperidol 0.5 mg as the first antipsychotic",
@@ -128079,7 +128082,7 @@
       3
     ],
     "t": "Hazzard",
-    "explanation": "**For nonemergency dementia aggression, start risperidone at 0.25 mg daily and titrate slowly.** Risperidone (0.25–1 mg daily) is preferred over typical antipsychotics like haloperidol because of lower extrapyramidal risk. All antipsychotics carry QTc-prolongation and mortality warnings, requiring informed consent and electrolyte monitoring.\n\n**A. Scheduled maintenance lorazepam therapy.** Benzodiazepines are avoided as scheduled maintenance because they worsen cognition, delirium, and falls.\n**B. First-line haloperidol 0.5 mg.** Typical antipsychotics like haloperidol should not be first-line in nonemergency dementia aggression. High extrapyramidal toxicity outweighs starting even at the low 0.5 mg dose.\n**C. Increase citalopram to 40 mg.** Citalopram is capped at 20 mg daily above age 60 for QTc safety. Doubling to 40 mg risks dangerous arrhythmia in a frail patient with heart failure.\n**D. Risperidone 0.25 mg titrated slowly.** Risperidone 0.25 mg starts at the bottom of the 0.25–1 mg dementia range (pp. 927–929, 931). Slow titration minimizes adverse effects while clinicians monitor QTc and electrolytes alongside citalopram.\n\nReference · Hazzard 8e, pp. 926–929, 931, Tables 60-7 to 60-9. Citalopram prescribing information, sections 2.3 and 5.2. Key note: Hazzard Table 60-8 (p. 928) prints the haloperidol daily dose as \"0.5–5\" without a unit; every other dose in that column is in mg, and the book's own p. 923 doses haloperidol in mg.",
+    "explanation": "**If a risk-benefit assessment favors an antipsychotic, it is started low and titrated to the minimum effective dose; risperidone is used at 0.25–1 mg daily.** Haloperidol should not be first-line outside emergencies because of extrapyramidal effects.\n\n**A. Scheduled lorazepam.** Benzodiazepines are avoided except in emergencies.\n**B. Haloperidol first.** Its extrapyramidal risk rules it out as first-line.\n**C. Citalopram 40 mg.** The maximum is 20 mg in older adults because of QTc prolongation.\n**D. Risperidone 0.25 mg, slow titration.** This follows the prescribing principle.\n\nReference · Hazzard 8e, pp. 927–929, 931, Tables 60-8 and 60-9.",
     "ref": "Hazzard Ch 60 — BEHAVIORAL SYMPTOMS OF DEMENTIA AND PSYCHOACTIVE DRUG THERAPY",
     "images": [],
     "topic": 6,
@@ -128091,46 +128094,46 @@
       49
     ],
     "sourceChecked": {
-      "release": "v349",
-      "route": "study-review",
+      "release": "v670",
+      "route": "source-review",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed.",
-      "locator": "pp. 927–929, 931, Tables 60-7 to 60-9",
+      "locator": "pp. 927–929, 931, Tables 60-8 and 60-9",
       "outcome": "VERIFIED",
-      "changedAt": "2026-11-28T23:33:51+02:00"
+      "changedAt": "2026-12-12T22:40:59+02:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Scheduled maintenance lorazepam therapy.** Benzodiazepines are avoided as scheduled maintenance because they worsen cognition, delirium, and falls."
+          "body": ". Scheduled lorazepam.** Benzodiazepines are avoided except in emergencies."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". First-line haloperidol 0.5 mg.** Typical antipsychotics like haloperidol should not be first-line in nonemergency dementia aggression. High extrapyramidal toxicity outweighs starting even at the low 0.5 mg dose."
+          "body": ". Haloperidol first.** Its extrapyramidal risk rules it out as first-line."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Increase citalopram to 40 mg.** Citalopram is capped at 20 mg daily above age 60 for QTc safety. Doubling to 40 mg risks dangerous arrhythmia in a frail patient with heart failure."
+          "body": ". Citalopram 40 mg.** The maximum is 20 mg in older adults because of QTc prolongation."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Risperidone 0.25 mg titrated slowly.** Risperidone 0.25 mg starts at the bottom of the 0.25–1 mg dementia range (pp. 927–929, 931). Slow titration minimizes adverse effects while clinicians monitor QTc and electrolytes alongside citalopram."
+          "body": ". Risperidone 0.25 mg, slow titration.** This follows the prescribing principle."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**For nonemergency dementia aggression, start risperidone at 0.25 mg daily and titrate slowly.** Risperidone (0.25–1 mg daily) is preferred over typical antipsychotics like haloperidol because of lower extrapyramidal risk. All antipsychotics carry QTc-prolongation and mortality warnings, requiring informed consent and electrolyte monitoring.\n"
+        "text": "**If a risk-benefit assessment favors an antipsychotic, it is started low and titrated to the minimum effective dose; risperidone is used at 0.25–1 mg daily.** Haloperidol should not be first-line outside emergencies because of extrapyramidal effects.\n"
       },
       {
         "options": [
@@ -128153,7 +128156,7 @@
         ]
       },
       {
-        "text": "\nReference · Hazzard 8e, pp. 926–929, 931, Tables 60-7 to 60-9. Citalopram prescribing information, sections 2.3 and 5.2. Key note: Hazzard Table 60-8 (p. 928) prints the haloperidol daily dose as \"0.5–5\" without a unit; every other dose in that column is in mg, and the book's own p. 923 doses haloperidol in mg."
+        "text": "\nReference · Hazzard 8e, pp. 927–929, 931, Tables 60-8 and 60-9."
       }
     ],
     "content_changed": true
@@ -129453,7 +129456,7 @@
     "o": [
       "Arrange legal advice about permanent nursing-home placement",
       "Arrange a medication review aimed at the patient's nighttime symptoms",
-      "Arrange substitute care through respite services and caregiver support",
+      "Arrange respite so someone else looks after him for a while",
       "Arrange a psychiatric review aimed at the patient's behavioral symptoms"
     ],
     "c": 2,
@@ -129461,7 +129464,7 @@
       2
     ],
     "t": "Hazzard",
-    "explanation": "**Respite services give exhausted caregivers temporary substitute care without forcing permanent placement.** Supporting caregivers prevents burnout, caregiver illness, and premature institutionalization in dementia care. Adult day care, respite services, and peer support groups help caregivers sustain their own health.\n\n**A. Legal advice on permanent placement.** Legal planning helps long-term decisions but provides no immediate relief from caregiving exhaustion.\n**B. Medication review for nighttime symptoms.** Reviewing medications is good clinical care but leaves the exhausted wife continuously on duty.\n**C. Respite services and caregiver support.** Respite services provide temporary substitute care so the caregiver can sleep and recover (p. 925).\n**D. Psychiatric review of patient behavior.** Psychiatric evaluation addresses delusions and agitation but does not relieve daily caregiving duties.\n\nReference · Hazzard 8e, p. 925, Table 60-5. Harrison 22e, pp. 200, 3482.",
+    "explanation": "**Respite from caregiving provides temporary relief through substitute care, and caregivers are encouraged to use it as needed.** Support groups let caregivers share concerns and feelings.\n\n**A. Legal advice on placement.** This addresses permanent placement, not temporary relief.\n**B. Medication review.** This targets his symptoms, not her rest.\n**C. Respite and support.** This gives her temporary relief.\n**D. Psychiatric review.** This targets his behavior, not her rest.\n\nReference · Hazzard 8e, p. 925.",
     "ref": "Hazzard Ch 60 — BEHAVIORAL SYMPTOMS OF DEMENTIA AND PSYCHOACTIVE DRUG THERAPY",
     "images": [],
     "topic": 6,
@@ -129473,46 +129476,46 @@
       49
     ],
     "sourceChecked": {
-      "release": "v435",
-      "route": "section-I-recheck",
+      "release": "v670",
+      "route": "source-review",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed.",
       "locator": "p. 925",
       "outcome": "VERIFIED",
-      "changedAt": "2026-10-11T18:22:04.863896+03:00"
+      "changedAt": "2026-12-12T22:40:59+02:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Legal advice on permanent placement.** Legal planning helps long-term decisions but provides no immediate relief from caregiving exhaustion."
+          "body": ". Legal advice on placement.** This addresses permanent placement, not temporary relief."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Medication review for nighttime symptoms.** Reviewing medications is good clinical care but leaves the exhausted wife continuously on duty."
+          "body": ". Medication review.** This targets his symptoms, not her rest."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Respite services and caregiver support.** Respite services provide temporary substitute care so the caregiver can sleep and recover (p. 925)."
+          "body": ". Respite and support.** This gives her temporary relief."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Psychiatric review of patient behavior.** Psychiatric evaluation addresses delusions and agitation but does not relieve daily caregiving duties."
+          "body": ". Psychiatric review.** This targets his behavior, not her rest."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Respite services give exhausted caregivers temporary substitute care without forcing permanent placement.** Supporting caregivers prevents burnout, caregiver illness, and premature institutionalization in dementia care. Adult day care, respite services, and peer support groups help caregivers sustain their own health.\n"
+        "text": "**Respite from caregiving provides temporary relief through substitute care, and caregivers are encouraged to use it as needed.** Support groups let caregivers share concerns and feelings.\n"
       },
       {
         "options": [
@@ -129535,9 +129538,10 @@
         ]
       },
       {
-        "text": "\nReference · Hazzard 8e, p. 925, Table 60-5. Harrison 22e, pp. 200, 3482."
+        "text": "\nReference · Hazzard 8e, p. 925."
       }
-    ]
+    ],
+    "content_changed": true
   },
   {
     "id": "mcq-8bea8ae54a779d9c3020bb7f",
@@ -132689,7 +132693,7 @@
       2
     ],
     "t": "Hazzard",
-    "explanation": "**Coach families on environment and activities first because isolated repetitive behaviors rarely respond to medication.** Hoarding and checking often reflect boredom, fear, or loss of control once delirium and pain are excluded. Medications come first only for clear major depression or dangerous psychosis and aggression.\n\n**A. Sertraline for repetitive behavior.** Antidepressants are reserved for clear major depression, which this patient lacks.\n**B. Risperidone with motor monitoring.** Antipsychotics are inappropriate without dangerous psychosis or aggression and rarely improve isolated hoarding.\n**C. Coaching on environment and activities.** Caregiver education, structured routines, and meaningful activities safely address boredom and lost control (p. 925).\n**D. Sedative trial and reassessment.** Sedatives fail to address behavioral triggers and worsen confusion and fall risk.\n\nReference · Hazzard 8e, pp. 922–927, 931, Tables 60-2, 60-4, 60-6 and 60-7.",
+    "explanation": "**Nonpharmacologic interventions are the first-line treatment, and antipsychotics are avoided as much as possible.** Caregivers are coached in strategies such as meaningful activities and environmental change.\n\n**A. Sertraline.** Drugs are not first-line, and SSRI evidence in dementia is weak.\n**B. Risperidone.** Antipsychotics are avoided for nondangerous symptoms.\n**C. Coach the family.** This is the first step.\n**D. Sedative.** Sedatives add falls and delirium.\n\nReference · Hazzard 8e, pp. 919, 925–926, Table 60-6.",
     "ref": "Hazzard Ch 60 — BEHAVIORAL SYMPTOMS OF DEMENTIA AND PSYCHOACTIVE DRUG THERAPY",
     "images": [],
     "topic": 6,
@@ -132701,46 +132705,46 @@
       49
     ],
     "sourceChecked": {
-      "release": "v435",
-      "route": "section-I-recheck",
+      "release": "v670",
+      "route": "source-review",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed.",
-      "locator": "p. 925",
+      "locator": "p. 919; pp. 925–926, Table 60-6",
       "outcome": "VERIFIED",
-      "changedAt": "2026-10-10T21:50:07.469320+03:00"
+      "changedAt": "2026-12-12T22:40:59+02:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Sertraline for repetitive behavior.** Antidepressants are reserved for clear major depression, which this patient lacks."
+          "body": ". Sertraline.** Drugs are not first-line, and SSRI evidence in dementia is weak."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Risperidone with motor monitoring.** Antipsychotics are inappropriate without dangerous psychosis or aggression and rarely improve isolated hoarding."
+          "body": ". Risperidone.** Antipsychotics are avoided for nondangerous symptoms."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Coaching on environment and activities.** Caregiver education, structured routines, and meaningful activities safely address boredom and lost control (p. 925)."
+          "body": ". Coach the family.** This is the first step."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Sedative trial and reassessment.** Sedatives fail to address behavioral triggers and worsen confusion and fall risk."
+          "body": ". Sedative.** Sedatives add falls and delirium."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Coach families on environment and activities first because isolated repetitive behaviors rarely respond to medication.** Hoarding and checking often reflect boredom, fear, or loss of control once delirium and pain are excluded. Medications come first only for clear major depression or dangerous psychosis and aggression.\n"
+        "text": "**Nonpharmacologic interventions are the first-line treatment, and antipsychotics are avoided as much as possible.** Caregivers are coached in strategies such as meaningful activities and environmental change.\n"
       },
       {
         "options": [
@@ -132763,7 +132767,7 @@
         ]
       },
       {
-        "text": "\nReference · Hazzard 8e, pp. 922–927, 931, Tables 60-2, 60-4, 60-6 and 60-7."
+        "text": "\nReference · Hazzard 8e, pp. 919, 925–926, Table 60-6."
       }
     ]
   },
@@ -135074,7 +135078,7 @@
     "id": "mcq-a8403df7df9a19dbc977135a",
     "sourceIndex": 1613,
     "kind": "practice",
-    "q": "An 88-year-old nursing-home resident with moderate Alzheimer disease has become withdrawn over two months, no longer joins activities he used to enjoy, needs prompting to eat and spends much of the day in bed. He has lost weight despite no identified acute illness. He takes donepezil, memantine and docusate. Assessment finds apathy rather than major depression. Which initial approach fits Hazzard?",
+    "q": "An 88-year-old nursing-home resident with moderate Alzheimer disease has become withdrawn over two months, no longer joins activities he used to enjoy, needs prompting to eat and spends much of the day in bed. He has lost weight despite no identified acute illness. He takes donepezil, memantine and docusate. Assessment finds apathy rather than major depression. Which initial approach is most appropriate?",
     "o": [
       "Start methylphenidate each morning for the apathy",
       "Start modafinil each morning for the apathy",
@@ -135086,7 +135090,7 @@
       2
     ],
     "t": "Hazzard",
-    "explanation": "**Manage apathy without major depression first with simple meaningful tasks rather than stimulant drugs.** Psychotropic drugs are reserved for non-responsive symptoms except in major depression or harmful psychosis or aggression. Behavioral strategies for apathy emphasize giving a daily job and focusing on process over results.\n\n**A. Morning methylphenidate for apathy.** Apathy requires nonpharmacologic strategies before medication trials in dementia. Methylphenidate also reduces appetite, posing extra risk for a resident already losing weight.\n**B. Morning modafinil for apathy.** Modafinil showed no significant benefit over placebo for apathy in Alzheimer disease trials.\n**C. Simple daily task like laundry.** Assigning a simple daily job like folding laundry directly addresses dementia apathy first (pp. 925–926, 931).\n**D. Track daily activity goal achievements.** Apathy management focuses on the enjoyment of doing tasks rather than measurable results.\n\nReference · Hazzard 8e, pp. 925–926, 931, Table 60-6.",
+    "explanation": "**For apathy, give the patient a job at home, such as folding laundry, and focus on the process of doing things rather than the results.** Drug options have limited evidence and adverse effects.\n\n**A. Methylphenidate.** It reduced apathy in a trial but brings cardiovascular and psychiatric effects; behavioral care comes first.\n**B. Modafinil.** A small trial found no benefit for apathy.\n**C. Simple daily job.** This is the first-line strategy.\n**D. Goals and tracking.** The focus is on the process, not the results.\n\nReference · Hazzard 8e, pp. 926, 931, Table 60-6.",
     "ref": "Hazzard Ch 60 — BEHAVIORAL SYMPTOMS OF DEMENTIA AND PSYCHOACTIVE DRUG THERAPY",
     "images": [],
     "topic": 6,
@@ -135095,46 +135099,46 @@
     "chapterTitle": "Behavioral Symptoms of Dementia and Psychoactive Drug Therapy",
     "sourceType": "Hazzard practice",
     "sourceChecked": {
-      "release": "v349",
-      "route": "study-review",
+      "release": "v670",
+      "route": "source-review",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed.",
-      "locator": "pp. 925–926, 931, Table 60-6",
+      "locator": "p. 926, Table 60-6; p. 931",
       "outcome": "VERIFIED",
-      "changedAt": "2026-11-28T23:33:51+02:00"
+      "changedAt": "2026-12-12T22:40:59+02:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Morning methylphenidate for apathy.** Apathy requires nonpharmacologic strategies before medication trials in dementia. Methylphenidate also reduces appetite, posing extra risk for a resident already losing weight."
+          "body": ". Methylphenidate.** It reduced apathy in a trial but brings cardiovascular and psychiatric effects; behavioral care comes first."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Morning modafinil for apathy.** Modafinil showed no significant benefit over placebo for apathy in Alzheimer disease trials."
+          "body": ". Modafinil.** A small trial found no benefit for apathy."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Simple daily task like laundry.** Assigning a simple daily job like folding laundry directly addresses dementia apathy first (pp. 925–926, 931)."
+          "body": ". Simple daily job.** This is the first-line strategy."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Track daily activity goal achievements.** Apathy management focuses on the enjoyment of doing tasks rather than measurable results."
+          "body": ". Goals and tracking.** The focus is on the process, not the results."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Manage apathy without major depression first with simple meaningful tasks rather than stimulant drugs.** Psychotropic drugs are reserved for non-responsive symptoms except in major depression or harmful psychosis or aggression. Behavioral strategies for apathy emphasize giving a daily job and focusing on process over results.\n"
+        "text": "**For apathy, give the patient a job at home, such as folding laundry, and focus on the process of doing things rather than the results.** Drug options have limited evidence and adverse effects.\n"
       },
       {
         "options": [
@@ -135157,7 +135161,7 @@
         ]
       },
       {
-        "text": "\nReference · Hazzard 8e, pp. 925–926, 931, Table 60-6."
+        "text": "\nReference · Hazzard 8e, pp. 926, 931, Table 60-6."
       }
     ],
     "content_changed": true
@@ -135169,7 +135173,7 @@
     "q": "During a safety review of lithium in an older patient with dementia, which characteristic explains concern about confusion and falls during treatment?",
     "o": [
       "A wide safety margin with little effect on cognition.",
-      "A narrow safety margin with potential toxicity and confusion.",
+      "A narrow safety margin with a risk of toxicity.",
       "A wide safety margin despite impaired kidney function.",
       "A narrow safety margin limited chiefly by bradycardia."
     ],
@@ -135178,7 +135182,7 @@
       1
     ],
     "t": "Hazzard",
-    "explanation": "**Lithium has a narrow therapeutic window in older adults, risking toxicity, confusion, and falls.** Therapeutic levels of 0.8 to 1.2 mEq/L lie close to toxic concentrations of 1.5 mEq/L or higher, and older patients can develop toxicity at usual levels. Renal impairment, thiazides, and NSAIDs reduce clearance and further raise serum lithium.\n\n**A. Wide margin and minimal cognitive effect.** Lithium has a narrow therapeutic index and commonly causes confusion in dementia.\n**B. Narrow margin with toxicity and confusion.** Lithium's narrow safety margin makes toxicity, confusion, and falls common in dementia (p. 931). Older adults can show neurotoxicity even at serum levels typically tolerated by younger patients.\n**C. Wide margin despite kidney impairment.** Impaired kidney function reduces lithium clearance and narrows its already tight safety margin.\n**D. Narrow margin limited by bradycardia.** Lithium toxicity in dementia manifests mainly as confusion and falls rather than bradycardia.\n\nReference · Hazzard 8e, p. 931. Harrison 22e, p. 3670. Lithium prescribing information (2026), sections 2.3, 2.5, 5.1 and 8.5.",
+    "explanation": "**Lithium use in dementia is limited by its narrow therapeutic window, which leads to adverse effects including toxicity, increased falls and confusion.**\n\n**A. Wide margin.** The window is narrow.\n**B. Narrow margin, toxicity and confusion.** This explains the concern.\n**C. Wide margin in kidney disease.** The window is narrow.\n**D. Narrow margin, bradycardia.** The reported problems are toxicity, falls and confusion.\n\nReference · Hazzard 8e, p. 931.",
     "ref": "Hazzard Ch 60 — BEHAVIORAL SYMPTOMS OF DEMENTIA AND PSYCHOACTIVE DRUG THERAPY",
     "images": [],
     "topic": 8,
@@ -135187,46 +135191,46 @@
     "chapterTitle": "Behavioral Symptoms of Dementia and Psychoactive Drug Therapy",
     "sourceType": "Hazzard practice",
     "sourceChecked": {
-      "release": "v435",
-      "route": "section-I-recheck",
+      "release": "v670",
+      "route": "source-review",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed.",
       "locator": "p. 931",
       "outcome": "VERIFIED",
-      "changedAt": "2026-10-11T17:25:45.066666+03:00"
+      "changedAt": "2026-12-12T22:40:59+02:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Wide margin and minimal cognitive effect.** Lithium has a narrow therapeutic index and commonly causes confusion in dementia."
+          "body": ". Wide margin.** The window is narrow."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Narrow margin with toxicity and confusion.** Lithium's narrow safety margin makes toxicity, confusion, and falls common in dementia (p. 931). Older adults can show neurotoxicity even at serum levels typically tolerated by younger patients."
+          "body": ". Narrow margin, toxicity and confusion.** This explains the concern."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Wide margin despite kidney impairment.** Impaired kidney function reduces lithium clearance and narrows its already tight safety margin."
+          "body": ". Wide margin in kidney disease.** The window is narrow."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Narrow margin limited by bradycardia.** Lithium toxicity in dementia manifests mainly as confusion and falls rather than bradycardia."
+          "body": ". Narrow margin, bradycardia.** The reported problems are toxicity, falls and confusion."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Lithium has a narrow therapeutic window in older adults, risking toxicity, confusion, and falls.** Therapeutic levels of 0.8 to 1.2 mEq/L lie close to toxic concentrations of 1.5 mEq/L or higher, and older patients can develop toxicity at usual levels. Renal impairment, thiazides, and NSAIDs reduce clearance and further raise serum lithium.\n"
+        "text": "**Lithium use in dementia is limited by its narrow therapeutic window, which leads to adverse effects including toxicity, increased falls and confusion.**\n"
       },
       {
         "options": [
@@ -135249,9 +135253,10 @@
         ]
       },
       {
-        "text": "\nReference · Hazzard 8e, p. 931. Harrison 22e, p. 3670. Lithium prescribing information (2026), sections 2.3, 2.5, 5.1 and 8.5."
+        "text": "\nReference · Hazzard 8e, p. 931."
       }
-    ]
+    ],
+    "content_changed": true
   },
   {
     "id": "mcq-85986952168024a2fc642cbe",
@@ -157515,7 +157520,7 @@
     "id": "mcq-4eb066a5e08570b7e9712286",
     "sourceIndex": 1858,
     "kind": "practice",
-    "q": "A woman with Alzheimer disease has dangerous aggression despite assessment of reversible causes and nonpharmacologic treatment. After a risk-benefit assessment, an antipsychotic trial is chosen. Which prescribing principle follows Hazzard?",
+    "q": "A woman with Alzheimer disease has dangerous aggression despite assessment of reversible causes and nonpharmacologic treatment. After a risk-benefit assessment, an antipsychotic trial is chosen. Which prescribing principle is appropriate?",
     "o": [
       "Start at a high dose and reduce it after behavior is controlled",
       "Start at a low dose and titrate to the minimum effective dose",
@@ -157527,7 +157532,7 @@
       1
     ],
     "t": "Hazzard",
-    "explanation": "**When an antipsychotic is needed in dementia, start low and titrate to minimum effect.** Older adults face heightened toxicity from slowed clearance, comorbidities, drug interactions, orthostasis, and delirium. Change one short-acting medication at a time while targeting specific behaviors and side-effect profiles.\n\n**A. High starting dose, tapered later.** High starting doses raise early mortality and extrapyramidal toxicity in older adults.\n**B. Low dose titrated cautiously.** Starting low and titrating to the minimum effective dose limits harms in dementia (p. 927).\n**C. Multiple new drugs together.** Starting multiple psychotropics simultaneously obscures drug efficacy and compounds adverse effects.\n**D. Long-acting injection alone.** Long-acting injectable antipsychotics are avoided unless treating a coexisting chronic psychotic disorder.\n\nReference · Hazzard 8e, pp. 926–928, Tables 60-7 and 60-8. NICE NG97, 2018.",
+    "explanation": "**If a risk-benefit assessment favors an antipsychotic, it is started at a low dose and titrated to the minimum effective dose as tolerated.** Long-acting injectables are not used unless there is a co-occurring chronic psychotic disorder.\n\n**A. High dose, then reduce.** Treatment starts low.\n**B. Low dose, minimum effective dose.** This is the principle.\n**C. Several drugs together.** One medication at a time.\n**D. Long-acting injection.** Not without a co-occurring chronic psychotic disorder.\n\nReference · Hazzard 8e, p. 927.",
     "ref": "Hazzard Ch 60 — BEHAVIORAL SYMPTOMS OF DEMENTIA AND PSYCHOACTIVE DRUG THERAPY",
     "images": [],
     "topic": 8,
@@ -157536,46 +157541,46 @@
     "chapterTitle": "Behavioral Symptoms of Dementia and Psychoactive Drug Therapy",
     "sourceType": "Hazzard practice",
     "sourceChecked": {
-      "release": "v435",
-      "route": "section-I-recheck",
+      "release": "v670",
+      "route": "source-review",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed.",
-      "locator": "p. 927, Table 60-7",
+      "locator": "p. 927",
       "outcome": "VERIFIED",
-      "changedAt": "2026-11-27T22:02:11+00:00"
+      "changedAt": "2026-12-12T22:40:59+02:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". High starting dose, tapered later.** High starting doses raise early mortality and extrapyramidal toxicity in older adults."
+          "body": ". High dose, then reduce.** Treatment starts low."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Low dose titrated cautiously.** Starting low and titrating to the minimum effective dose limits harms in dementia (p. 927)."
+          "body": ". Low dose, minimum effective dose.** This is the principle."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Multiple new drugs together.** Starting multiple psychotropics simultaneously obscures drug efficacy and compounds adverse effects."
+          "body": ". Several drugs together.** One medication at a time."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Long-acting injection alone.** Long-acting injectable antipsychotics are avoided unless treating a coexisting chronic psychotic disorder."
+          "body": ". Long-acting injection.** Not without a co-occurring chronic psychotic disorder."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**When an antipsychotic is needed in dementia, start low and titrate to minimum effect.** Older adults face heightened toxicity from slowed clearance, comorbidities, drug interactions, orthostasis, and delirium. Change one short-acting medication at a time while targeting specific behaviors and side-effect profiles.\n"
+        "text": "**If a risk-benefit assessment favors an antipsychotic, it is started at a low dose and titrated to the minimum effective dose as tolerated.** Long-acting injectables are not used unless there is a co-occurring chronic psychotic disorder.\n"
       },
       {
         "options": [
@@ -157598,7 +157603,7 @@
         ]
       },
       {
-        "text": "\nReference · Hazzard 8e, pp. 926–928, Tables 60-7 and 60-8. NICE NG97, 2018."
+        "text": "\nReference · Hazzard 8e, p. 927."
       }
     ],
     "content_changed": true
@@ -163038,7 +163043,7 @@
     "id": "mcq-510ee90f92b32dece6772d2b",
     "sourceIndex": 1919,
     "kind": "practice",
-    "q": "A 79-year-old woman with Alzheimer dementia becomes restless and irritable while being prepared for cancer treatment in an unfamiliar unit. Which initial approach fits Hazzard?",
+    "q": "A 79-year-old woman with Alzheimer dementia becomes restless and irritable while being prepared for cancer treatment in an unfamiliar unit. Which initial approach is most appropriate?",
     "o": [
       "Give low-dose haloperidol before each treatment session",
       "Give oral lorazepam half an hour before each session",
@@ -163050,7 +163055,7 @@
       2
     ],
     "t": "Hazzard",
-    "explanation": "**Manage irritability in overwhelming clinical settings with calm reassurance, reduced noise, and extra time.** Unfamiliar environments and overstimulation commonly trigger restlessness in dementia. Nonpharmacologic care comes first when no dangerous psychosis, harmful aggression, or major depression is present.\n\n**A. Haloperidol before each session.** Haloperidol is avoided first-line in nonemergent dementia care due to severe extrapyramidal toxicity.\n**B. Lorazepam before each session.** Benzodiazepines worsen cognition and delirium, increasing falls and fractures in dementia.\n**C. Calm reassurance and less noise.** Calm reassurance and reduced noise directly relieve overstimulation in an unfamiliar clinic (pp. 925–926, 928, 931).\n**D. Brisk steps to shorten sessions.** Rushing patients with dementia frequently provokes irritability and behavioral resistance. Breaking tasks into simple steps and allowing extra time prevents escalation.\n\nReference · Hazzard 8e, pp. 922, 925–926, 928, 931, Tables 60-2 and 60-6. Harrison 22e, p. 3482. AGS Beers Criteria, 2023.",
+    "explanation": "**For anxiety and irritability, a relaxed, reassuring voice; for a patient overwhelmed by the environment, eliminate noise and distractions and allow extra time.**\n\n**A. Haloperidol.** Antipsychotics are not first-line, and haloperidol carries high extrapyramidal risk.\n**B. Lorazepam.** Benzodiazepines are avoided except in emergencies.\n**C. Reassurance, less noise.** This is first-line care.\n**D. Move briskly.** Extra time is allowed for tasks.\n\nReference · Hazzard 8e, pp. 926, 928, 931, Table 60-6.",
     "ref": "Hazzard Ch 60 — BEHAVIORAL SYMPTOMS OF DEMENTIA AND PSYCHOACTIVE DRUG THERAPY",
     "images": [],
     "topic": 26,
@@ -163059,46 +163064,46 @@
     "chapterTitle": "Behavioral Symptoms of Dementia and Psychoactive Drug Therapy",
     "sourceType": "Hazzard practice",
     "sourceChecked": {
-      "release": "v349",
-      "route": "study-review",
+      "release": "v670",
+      "route": "source-review",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed.",
-      "locator": "pp. 925–926, 928, 931, Table 60-6",
+      "locator": "p. 926, Table 60-6",
       "outcome": "VERIFIED",
-      "changedAt": "2026-11-28T23:33:51+02:00"
+      "changedAt": "2026-12-12T22:40:59+02:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Haloperidol before each session.** Haloperidol is avoided first-line in nonemergent dementia care due to severe extrapyramidal toxicity."
+          "body": ". Haloperidol.** Antipsychotics are not first-line, and haloperidol carries high extrapyramidal risk."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Lorazepam before each session.** Benzodiazepines worsen cognition and delirium, increasing falls and fractures in dementia."
+          "body": ". Lorazepam.** Benzodiazepines are avoided except in emergencies."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Calm reassurance and less noise.** Calm reassurance and reduced noise directly relieve overstimulation in an unfamiliar clinic (pp. 925–926, 928, 931)."
+          "body": ". Reassurance, less noise.** This is first-line care."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Brisk steps to shorten sessions.** Rushing patients with dementia frequently provokes irritability and behavioral resistance. Breaking tasks into simple steps and allowing extra time prevents escalation."
+          "body": ". Move briskly.** Extra time is allowed for tasks."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Manage irritability in overwhelming clinical settings with calm reassurance, reduced noise, and extra time.** Unfamiliar environments and overstimulation commonly trigger restlessness in dementia. Nonpharmacologic care comes first when no dangerous psychosis, harmful aggression, or major depression is present.\n"
+        "text": "**For anxiety and irritability, a relaxed, reassuring voice; for a patient overwhelmed by the environment, eliminate noise and distractions and allow extra time.**\n"
       },
       {
         "options": [
@@ -163121,7 +163126,7 @@
         ]
       },
       {
-        "text": "\nReference · Hazzard 8e, pp. 922, 925–926, 928, 931, Tables 60-2 and 60-6. Harrison 22e, p. 3482. AGS Beers Criteria, 2023."
+        "text": "\nReference · Hazzard 8e, pp. 926, 928, 931, Table 60-6."
       }
     ],
     "content_changed": true
@@ -245782,7 +245787,7 @@
     "id": "mcq-0fab0a62ed2d40cd490ed1da",
     "sourceIndex": 4661,
     "kind": "practice",
-    "q": "According to Hazzard, how are neuropsychiatric symptoms in dementia associated with disease progression and caregiver burden?",
+    "q": "How are neuropsychiatric symptoms in dementia associated with disease progression and caregiver burden?",
     "o": [
       "More rapid progression and heavier caregiver demands.",
       "A slower functional decline despite greater need for supervision.",
@@ -245794,7 +245799,7 @@
       0
     ],
     "t": "Hazzard",
-    "explanation": "**Neuropsychiatric symptoms in dementia are associated with faster disease progression and heavier caregiver burden.** Up to 98% of dementia patients develop neuropsychiatric symptoms, which raise mortality and care costs. Difficult behaviors and psychosis are major drivers of institutionalization, though the progression link is associative rather than proven causal.\n\n**A. Faster progression and heavier demands.** Neuropsychiatric symptoms correlate with faster decline from mild to severe dementia (p. 919). Affected families also face greater caregiver stress and higher costs of care.\n**B. Slower functional decline.** Behavioral symptoms predict accelerated rather than slower functional decline in dementia.\n**C. Stable functional independence.** Functional independence worsens faster when neuropsychiatric symptoms occur in dementia. Behavioral symptom severity also tends to escalate as cognition declines.\n**D. Lower need for assistance.** Assistance needs rise substantially as dementia advances with worsening behavioral symptoms.\n\nReference · Hazzard 8e, p. 919. Harrison 22e, p. 199.",
+    "explanation": "**Neuropsychiatric symptoms are associated with worse quality of life, higher mortality, accelerated disease progression, higher cost of care and greater caregiver burden; difficult behaviors and psychosis are among the strongest drivers of institutionalization.**\n\n**A. Faster progression, heavier burden.** Both associations are correct.\n**B. Slower decline.** Progression accelerates.\n**C. Stable independence.** Progression accelerates.\n**D. Less need for help.** Needs and institutionalization rise.\n\nReference · Hazzard 8e, p. 919.",
     "ref": "Hazzard 8e Ch 60 · p919",
     "images": [],
     "topic": 6,
@@ -245805,46 +245810,46 @@
     "source": "drill",
     "drillNumber": 1,
     "sourceChecked": {
-      "release": "v435",
-      "route": "section-I-recheck",
+      "release": "v670",
+      "route": "source-review",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed.",
       "locator": "p. 919",
       "outcome": "VERIFIED",
-      "changedAt": "2026-10-10T18:59:20.876573+03:00"
+      "changedAt": "2026-12-12T22:40:59+02:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Faster progression and heavier demands.** Neuropsychiatric symptoms correlate with faster decline from mild to severe dementia (p. 919). Affected families also face greater caregiver stress and higher costs of care."
+          "body": ". Faster progression, heavier burden.** Both associations are correct."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Slower functional decline.** Behavioral symptoms predict accelerated rather than slower functional decline in dementia."
+          "body": ". Slower decline.** Progression accelerates."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Stable functional independence.** Functional independence worsens faster when neuropsychiatric symptoms occur in dementia. Behavioral symptom severity also tends to escalate as cognition declines."
+          "body": ". Stable independence.** Progression accelerates."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Lower need for assistance.** Assistance needs rise substantially as dementia advances with worsening behavioral symptoms."
+          "body": ". Less need for help.** Needs and institutionalization rise."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Neuropsychiatric symptoms in dementia are associated with faster disease progression and heavier caregiver burden.** Up to 98% of dementia patients develop neuropsychiatric symptoms, which raise mortality and care costs. Difficult behaviors and psychosis are major drivers of institutionalization, though the progression link is associative rather than proven causal.\n"
+        "text": "**Neuropsychiatric symptoms are associated with worse quality of life, higher mortality, accelerated disease progression, higher cost of care and greater caregiver burden; difficult behaviors and psychosis are among the strongest drivers of institutionalization.**\n"
       },
       {
         "options": [
@@ -245867,9 +245872,10 @@
         ]
       },
       {
-        "text": "\nReference · Hazzard 8e, p. 919. Harrison 22e, p. 199."
+        "text": "\nReference · Hazzard 8e, p. 919."
       }
-    ]
+    ],
+    "content_changed": true
   },
   {
     "id": "mcq-07e47cfa5ea92afee35500ce",
@@ -245887,7 +245893,7 @@
       1
     ],
     "t": "Hazzard",
-    "explanation": "**Rule out delirium first in any dementia patient with acute or fluctuating behavioral changes.** Delirium develops over hours to days with inattention, disorganized thinking, or altered consciousness. Clinicians must search for treatable triggers like infection, metabolic imbalance, intoxication, or medication withdrawal.\n\n**A. Late-onset schizophrenia.** Late-onset schizophrenia is rare and seldom explains fluctuating attention. New psychotic symptoms in dementia usually reflect the underlying dementia rather than primary schizophrenia.\n**B. Delirium.** An abrupt baseline shift or fluctuating course signals delirium requiring urgent evaluation (pp. 922–923). Identifying and treating the underlying precipitant comes before attributing symptoms to dementia.\n**C. Generalized anxiety disorder.** Generalized anxiety causes restlessness in older adults without fluctuating consciousness or severe inattention. New anxiety in dementia usually stems from the dementia itself rather than acute delirium.\n**D. Major depressive disorder.** Major depression causes apathy and poor concentration over weeks rather than hours. Acute withdrawal or fluctuating attention points to hypoactive delirium rather than primary depression.\n\nTrap: Acute withdrawal and apathy mimic depression, tempting clinicians to overlook hypoactive delirium.",
+    "explanation": "**Excluding delirium is paramount in a sudden drop or fluctuation of cognition or behavior in dementia; delirium may be hyperactive, hypoactive (apathy, lethargy, withdrawal) or mixed.** Medication withdrawal, metabolic imbalance, infection and intoxication are sought.\n\n**A. Schizophrenia.** Late-onset schizophrenia is rare, and acute change points to delirium.\n**B. Delirium.** It must be excluded first.\n**C. Generalized anxiety.** Anxiety does not cause acute fluctuation.\n**D. Major depression.** Depression is considered after delirium is excluded.\n\nReference · Hazzard 8e, pp. 919, 922–923.",
     "ref": "Hazzard 8e Ch 60 · p923",
     "images": [],
     "topic": 6,
@@ -245902,34 +245908,34 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Late-onset schizophrenia.** Late-onset schizophrenia is rare and seldom explains fluctuating attention. New psychotic symptoms in dementia usually reflect the underlying dementia rather than primary schizophrenia."
+          "body": ". Schizophrenia.** Late-onset schizophrenia is rare, and acute change points to delirium."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Delirium.** An abrupt baseline shift or fluctuating course signals delirium requiring urgent evaluation (pp. 922–923). Identifying and treating the underlying precipitant comes before attributing symptoms to dementia."
+          "body": ". Delirium.** It must be excluded first."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Generalized anxiety disorder.** Generalized anxiety causes restlessness in older adults without fluctuating consciousness or severe inattention. New anxiety in dementia usually stems from the dementia itself rather than acute delirium."
+          "body": ". Generalized anxiety.** Anxiety does not cause acute fluctuation."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Major depressive disorder.** Major depression causes apathy and poor concentration over weeks rather than hours. Acute withdrawal or fluctuating attention points to hypoactive delirium rather than primary depression."
+          "body": ". Major depression.** Depression is considered after delirium is excluded."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Rule out delirium first in any dementia patient with acute or fluctuating behavioral changes.** Delirium develops over hours to days with inattention, disorganized thinking, or altered consciousness. Clinicians must search for treatable triggers like infection, metabolic imbalance, intoxication, or medication withdrawal.\n"
+        "text": "**Excluding delirium is paramount in a sudden drop or fluctuation of cognition or behavior in dementia; delirium may be hyperactive, hypoactive (apathy, lethargy, withdrawal) or mixed.** Medication withdrawal, metabolic imbalance, infection and intoxication are sought.\n"
       },
       {
         "options": [
@@ -245952,23 +245958,23 @@
         ]
       },
       {
-        "text": "\nTrap: Acute withdrawal and apathy mimic depression, tempting clinicians to overlook hypoactive delirium."
+        "text": "\nReference · Hazzard 8e, pp. 919, 922–923."
       }
     ],
     "sourceChecked": {
-      "release": "v393",
-      "route": "g4-audit",
+      "release": "v670",
+      "route": "source-review",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed.",
-      "locator": "pp. 922–923",
+      "locator": "p. 919; p. 923",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-02"
+      "changedAt": "2026-12-12T22:40:59+02:00"
     }
   },
   {
     "id": "mcq-a3cf84964cfc7f4f08f0426f",
     "sourceIndex": 4663,
     "kind": "practice",
-    "q": "A clinician is evaluating an older adult with Alzheimer disease for possible major depression. Which approach best reflects how depression presents in dementia according to Hazzard?",
+    "q": "A clinician is evaluating an older adult with Alzheimer disease for possible major depression. Which approach best reflects how depression presents in dementia?",
     "o": [
       "Assess agitation, irritability, and anxiety as prominent manifestations when evaluating depression in dementia.",
       "Attribute new depressive symptoms, tearfulness, and sadness to an independent disorder rather than neurodegeneration.",
@@ -245980,7 +245986,7 @@
       0
     ],
     "t": "Hazzard",
-    "explanation": "**Depression in dementia often presents with agitation, irritability, and anxiety rather than classic sadness.** Depression affects up to half of people with dementia, often arising from underlying neurodegeneration. Validated tools like the Cornell Scale for Depression in Dementia aid recognition when behavioral symptoms predominate.\n\n**A. Assess agitation, irritability, and anxiety.** Depression in dementia frequently manifests with agitation, irritability, and anxiety (p. 923). Assessing these behavioral features improves recognition of comorbid major depression in Alzheimer disease.\n**B. Assume an independent psychiatric disorder.** New depressive symptoms during established dementia generally stem from underlying neurodegeneration. Attributing mood changes solely to an independent disorder overlooks their link to dementia.\n**C. Rely on overlapping cognitive symptoms.** Poor concentration, memory deficits, and anhedonia overlap heavily with Alzheimer disease and apathy.\n**D. Expect cognitively intact presentation.** Depression in dementia diverges markedly from mood presentations in cognitively intact older adults.\n\nReference · Hazzard 8e, p. 923.",
+    "explanation": "**Depression in dementia is more likely to present with agitation, irritability and anxiety than in cognitively intact older adults.** New depressive symptoms in dementia can generally be presumed to come from the neurodegeneration.\n\n**A. Agitation, irritability, anxiety.** These are prominent presentations.\n**B. Independent disorder.** New symptoms are generally attributed to the neurodegeneration.\n**C. Concentration, memory, anhedonia as separators.** These overlap with dementia's own deficits and apathy.\n**D. Same as intact adults.** Presentation differs considerably.\n\nReference · Hazzard 8e, p. 923.",
     "ref": "Hazzard 8e Ch 60 · p923",
     "images": [],
     "topic": 6,
@@ -245991,46 +245997,46 @@
     "source": "drill",
     "drillNumber": 3,
     "sourceChecked": {
-      "release": "v558",
-      "route": "v556-h8-option-balance",
+      "release": "v670",
+      "route": "source-review",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed.",
       "locator": "p. 923",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-09T01:00:00+02:00"
+      "changedAt": "2026-12-12T22:40:59+02:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Assess agitation, irritability, and anxiety.** Depression in dementia frequently manifests with agitation, irritability, and anxiety (p. 923). Assessing these behavioral features improves recognition of comorbid major depression in Alzheimer disease."
+          "body": ". Agitation, irritability, anxiety.** These are prominent presentations."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Assume an independent psychiatric disorder.** New depressive symptoms during established dementia generally stem from underlying neurodegeneration. Attributing mood changes solely to an independent disorder overlooks their link to dementia."
+          "body": ". Independent disorder.** New symptoms are generally attributed to the neurodegeneration."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Rely on overlapping cognitive symptoms.** Poor concentration, memory deficits, and anhedonia overlap heavily with Alzheimer disease and apathy."
+          "body": ". Concentration, memory, anhedonia as separators.** These overlap with dementia's own deficits and apathy."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Expect cognitively intact presentation.** Depression in dementia diverges markedly from mood presentations in cognitively intact older adults."
+          "body": ". Same as intact adults.** Presentation differs considerably."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Depression in dementia often presents with agitation, irritability, and anxiety rather than classic sadness.** Depression affects up to half of people with dementia, often arising from underlying neurodegeneration. Validated tools like the Cornell Scale for Depression in Dementia aid recognition when behavioral symptoms predominate.\n"
+        "text": "**Depression in dementia is more likely to present with agitation, irritability and anxiety than in cognitively intact older adults.** New depressive symptoms in dementia can generally be presumed to come from the neurodegeneration.\n"
       },
       {
         "options": [
@@ -246062,7 +246068,7 @@
     "id": "mcq-97713193f33861de8e07c13f",
     "sourceIndex": 4664,
     "kind": "practice",
-    "q": "The Maximizing Independence at Home (MIND at Home) study surveyed community-dwelling people with dementia and their caregivers. Which domains does Hazzard list among the most common unmet needs of the patients?",
+    "q": "The Maximizing Independence at Home (MIND at Home) study surveyed community-dwelling people with dementia and their caregivers. Which domains were among the most common unmet needs of the patients?",
     "o": [
       "Safety, general medical care, meaningful activities, and advance planning",
       "Resource referrals, caregiver dementia education, and mental health care",
@@ -246074,7 +246080,7 @@
       0
     ],
     "t": "Hazzard",
-    "explanation": "**Common unmet patient needs in dementia involve safety, medical care, activities, and planning.** Legal issues completed the top patient domains in the MIND at Home study, which found unmet needs in 99% of community-dwelling patients. Caregivers instead most often lacked resource referrals, dementia education, and mental health care.\n\n**A. Safety, care, activities, and planning.** Safety, general medical care, meaningful activities, legal issues, and advance planning led patient needs (pp. 924–925).\n**B. Referrals, education, and mental health.** Resource referrals, dementia education, and mental health care were top caregiver unmet needs.\n**C. Nutrition, sleep, continence, and sensory.** Routine dementia care includes nutrition, sleep, continence, and dental or hearing follow-up. However, those areas were not among the most common unmet patient domains.\n**D. Neuropsychiatric symptoms and wakefulness.** Psychosis, aggression, depression, and nighttime wakefulness are neuropsychiatric symptoms rather than care-need domains.\n\nTrap: Caregiver unmet needs like referrals and education sit beside patient needs as distractors.",
+    "explanation": "**In the MIND at Home study, 99% of patients had unmet needs, most commonly safety, general health and medical care, meaningful activities, legal issues and advance care planning.** Caregivers' commonest unmet needs were resource referrals, dementia education, mental health care and general medical care.\n\n**A. Safety, medical care, activities, planning.** These were the patients' commonest unmet needs.\n**B. Referrals, education, mental health.** These were the caregivers' unmet needs.\n**C. Nutrition, sleep, continence, dental.** These were not the leading domains.\n**D. Psychosis, aggression, depression, wakefulness.** These are symptoms, not the unmet need domains.\n\nReference · Hazzard 8e, p. 924.",
     "ref": "Hazzard 8e Ch 60 · p924",
     "images": [],
     "topic": 6,
@@ -246085,46 +246091,46 @@
     "source": "drill",
     "drillNumber": 6,
     "sourceChecked": {
-      "release": "v349",
-      "route": "study-review",
+      "release": "v670",
+      "route": "source-review",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed.",
-      "locator": "pp. 924–925, Table 60-5",
+      "locator": "p. 924",
       "outcome": "VERIFIED",
-      "changedAt": "2026-11-28T23:33:51+02:00"
+      "changedAt": "2026-12-12T22:40:59+02:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Safety, care, activities, and planning.** Safety, general medical care, meaningful activities, legal issues, and advance planning led patient needs (pp. 924–925)."
+          "body": ". Safety, medical care, activities, planning.** These were the patients' commonest unmet needs."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Referrals, education, and mental health.** Resource referrals, dementia education, and mental health care were top caregiver unmet needs."
+          "body": ". Referrals, education, mental health.** These were the caregivers' unmet needs."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Nutrition, sleep, continence, and sensory.** Routine dementia care includes nutrition, sleep, continence, and dental or hearing follow-up. However, those areas were not among the most common unmet patient domains."
+          "body": ". Nutrition, sleep, continence, dental.** These were not the leading domains."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Neuropsychiatric symptoms and wakefulness.** Psychosis, aggression, depression, and nighttime wakefulness are neuropsychiatric symptoms rather than care-need domains."
+          "body": ". Psychosis, aggression, depression, wakefulness.** These are symptoms, not the unmet need domains."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Common unmet patient needs in dementia involve safety, medical care, activities, and planning.** Legal issues completed the top patient domains in the MIND at Home study, which found unmet needs in 99% of community-dwelling patients. Caregivers instead most often lacked resource referrals, dementia education, and mental health care.\n"
+        "text": "**In the MIND at Home study, 99% of patients had unmet needs, most commonly safety, general health and medical care, meaningful activities, legal issues and advance care planning.** Caregivers' commonest unmet needs were resource referrals, dementia education, mental health care and general medical care.\n"
       },
       {
         "options": [
@@ -246147,7 +246153,7 @@
         ]
       },
       {
-        "text": "\nTrap: Caregiver unmet needs like referrals and education sit beside patient needs as distractors."
+        "text": "\nReference · Hazzard 8e, p. 924."
       }
     ],
     "content_changed": true
@@ -246168,7 +246174,7 @@
       0
     ],
     "t": "Hazzard",
-    "explanation": "**Taper and withdraw an antipsychotic after an ineffective 4-week trial for dementia agitation.** Clinicians should reassess target symptoms at least monthly during tapering and for at least 4 months after stopping. Antipsychotics carry risks of cognitive decline, stroke, parkinsonism, QTc prolongation, and death.\n\n**A. Structured taper and monthly review.** An ineffective 4-week trial without chronic psychosis warrants tapering and stopping the antipsychotic (p. 927).\n**B. Further antipsychotic dose escalation.** Escalating after a failed 4-week trial adds dose-dependent risks of parkinsonism, stroke, and death.\n**C. Switch to long-acting injectable.** Long-acting injectable antipsychotics are inappropriate without a co-occurring chronic psychotic disorder requiring maintenance.\n**D. Continue unchanged for months.** Antipsychotics for dementia agitation must remain time-limited trials judged against specific target symptoms.\n\nReference · Hazzard 8e, pp. 927–928, Tables 60-7 and 60-8. APA practice guideline on antipsychotics 2016. Key note: p. 927 says “after a 4-week period”; the adequate-dose condition is from the APA guideline.",
+    "explanation": "**Without significant response after 4 weeks, the antipsychotic is tapered and withdrawn; symptoms are assessed at least monthly during tapering and for at least 4 months after discontinuation.**\n\n**A. Taper and withdraw, monthly checks.** This is the recommendation.\n**B. Escalate.** Lack of response leads to withdrawal, not escalation.\n**C. Long-acting injectable.** Not without a co-occurring chronic psychotic disorder.\n**D. Continue unchanged.** A 4-week non-response calls for tapering.\n\nReference · Hazzard 8e, p. 927.",
     "ref": "Hazzard 8e Ch 60 · p927",
     "images": [],
     "topic": 6,
@@ -246179,46 +246185,46 @@
     "source": "drill",
     "drillNumber": 9,
     "sourceChecked": {
-      "release": "v558",
-      "route": "v556-h8-option-balance",
+      "release": "v670",
+      "route": "source-review",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed.",
       "locator": "p. 927",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-09T01:00:00+02:00"
+      "changedAt": "2026-12-12T22:40:59+02:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Structured taper and monthly review.** An ineffective 4-week trial without chronic psychosis warrants tapering and stopping the antipsychotic (p. 927)."
+          "body": ". Taper and withdraw, monthly checks.** This is the recommendation."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Further antipsychotic dose escalation.** Escalating after a failed 4-week trial adds dose-dependent risks of parkinsonism, stroke, and death."
+          "body": ". Escalate.** Lack of response leads to withdrawal, not escalation."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Switch to long-acting injectable.** Long-acting injectable antipsychotics are inappropriate without a co-occurring chronic psychotic disorder requiring maintenance."
+          "body": ". Long-acting injectable.** Not without a co-occurring chronic psychotic disorder."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Continue unchanged for months.** Antipsychotics for dementia agitation must remain time-limited trials judged against specific target symptoms."
+          "body": ". Continue unchanged.** A 4-week non-response calls for tapering."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Taper and withdraw an antipsychotic after an ineffective 4-week trial for dementia agitation.** Clinicians should reassess target symptoms at least monthly during tapering and for at least 4 months after stopping. Antipsychotics carry risks of cognitive decline, stroke, parkinsonism, QTc prolongation, and death.\n"
+        "text": "**Without significant response after 4 weeks, the antipsychotic is tapered and withdrawn; symptoms are assessed at least monthly during tapering and for at least 4 months after discontinuation.**\n"
       },
       {
         "options": [
@@ -246241,7 +246247,7 @@
         ]
       },
       {
-        "text": "\nReference · Hazzard 8e, pp. 927–928, Tables 60-7 and 60-8. APA practice guideline on antipsychotics 2016. Key note: p. 927 says “after a 4-week period”; the adequate-dose condition is from the APA guideline."
+        "text": "\nReference · Hazzard 8e, p. 927."
       }
     ],
     "content_changed": true
@@ -246250,7 +246256,7 @@
     "id": "mcq-542eb20ceaf650cfd003d162",
     "sourceIndex": 4666,
     "kind": "practice",
-    "q": "In the Alzheimer disease antipsychotic trial discussed by Hazzard, olanzapine and risperidone showed benefit in reducing neuropsychiatric symptoms. Which pairing describes the magnitude of symptom improvement and the cognitive outcome associated with atypical antipsychotic use?",
+    "q": "In the CATIE-AD trial of antipsychotics in outpatients with Alzheimer disease, olanzapine and risperidone showed the most benefit in reducing neuropsychiatric symptoms. Which pairing describes the magnitude of improvement and the cognitive outcome?",
     "o": [
       "Substantial symptom improvement with improved cognitive function",
       "Substantial symptom improvement with worsening cognitive function",
@@ -246262,7 +246268,7 @@
       3
     ],
     "t": "Hazzard",
-    "explanation": "**In CATIE-AD, atypical antipsychotics produced modest symptom improvement alongside significant worsening of cognition.** Olanzapine and risperidone showed the greatest behavioral benefit, yet 36 weeks of atypical antipsychotic use accelerated cognitive decline equivalent to one year on placebo. Target symptom gains did not translate into improved daily functioning.\n\n**A. Substantial improvement, better cognition.** Atypical antipsychotics produced only modest symptom relief and worsened cognition in CATIE-AD.\n**B. Substantial improvement, worse cognition.** Cognition indeed worsened, but behavioral improvement with olanzapine and risperidone remained modest.\n**C. Modest improvement, better cognition.** Symptom improvement was modest, yet atypical antipsychotic use significantly accelerated cognitive decline. Rapid cognitive worsening is an established adverse effect of antipsychotics in dementia.\n**D. Modest improvement, worse cognition.** CATIE-AD demonstrated modest behavioral symptom relief accompanied by worsening cognitive function (pp. 927–928). Functional measures also failed to improve despite mild target symptom gains.\n\nReference · Hazzard 8e, pp. 927–928. Harrison 22e, p. 3482. Zyprexa (olanzapine) prescribing information, 2026.",
+    "explanation": "**In CATIE-AD the improvement was modest, and atypical antipsychotic use over 36 weeks was associated with worsening cognition equal to about a year of decline on placebo, with no functional gains.**\n\n**A. Substantial, better cognition.** Both are reversed.\n**B. Substantial, worse cognition.** The improvement was modest.\n**C. Modest, better cognition.** Cognition worsened.\n**D. Modest, worse cognition.** This matches the trial.\n\nReference · Hazzard 8e, pp. 927–928.",
     "ref": "Hazzard 8e Ch 60 · p928",
     "images": [],
     "topic": 6,
@@ -246273,46 +246279,46 @@
     "source": "drill",
     "drillNumber": 12,
     "sourceChecked": {
-      "release": "v435",
-      "route": "section-I-recheck",
+      "release": "v670",
+      "route": "source-review",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed.",
-      "locator": "pp. 927–928",
+      "locator": "p. 928",
       "outcome": "VERIFIED",
-      "changedAt": "2026-10-10T18:59:20.876573+03:00"
+      "changedAt": "2026-12-12T22:40:59+02:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Substantial improvement, better cognition.** Atypical antipsychotics produced only modest symptom relief and worsened cognition in CATIE-AD."
+          "body": ". Substantial, better cognition.** Both are reversed."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Substantial improvement, worse cognition.** Cognition indeed worsened, but behavioral improvement with olanzapine and risperidone remained modest."
+          "body": ". Substantial, worse cognition.** The improvement was modest."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Modest improvement, better cognition.** Symptom improvement was modest, yet atypical antipsychotic use significantly accelerated cognitive decline. Rapid cognitive worsening is an established adverse effect of antipsychotics in dementia."
+          "body": ". Modest, better cognition.** Cognition worsened."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Modest improvement, worse cognition.** CATIE-AD demonstrated modest behavioral symptom relief accompanied by worsening cognitive function (pp. 927–928). Functional measures also failed to improve despite mild target symptom gains."
+          "body": ". Modest, worse cognition.** This matches the trial."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**In CATIE-AD, atypical antipsychotics produced modest symptom improvement alongside significant worsening of cognition.** Olanzapine and risperidone showed the greatest behavioral benefit, yet 36 weeks of atypical antipsychotic use accelerated cognitive decline equivalent to one year on placebo. Target symptom gains did not translate into improved daily functioning.\n"
+        "text": "**In CATIE-AD the improvement was modest, and atypical antipsychotic use over 36 weeks was associated with worsening cognition equal to about a year of decline on placebo, with no functional gains.**\n"
       },
       {
         "options": [
@@ -246335,9 +246341,10 @@
         ]
       },
       {
-        "text": "\nReference · Hazzard 8e, pp. 927–928. Harrison 22e, p. 3482. Zyprexa (olanzapine) prescribing information, 2026."
+        "text": "\nReference · Hazzard 8e, pp. 927–928."
       }
-    ]
+    ],
+    "content_changed": true
   },
   {
     "id": "mcq-af65114b1a5bad5efb987a9d",
@@ -246355,7 +246362,7 @@
       1
     ],
     "t": "Hazzard",
-    "explanation": "**Avoid paroxetine in older adults because its strong anticholinergic activity increases delirium risk.** Most SSRIs are first-line for late-life depression because they carry minimal anticholinergic burden. Paroxetine also causes troublesome withdrawal symptoms due to its short half-life.\n\n**A. Escitalopram with low anticholinergic activity.** Escitalopram has minimal anticholinergic activity and is widely preferred for older adults. Clinicians still monitor for hyponatremia and gastrointestinal upset rather than muscarinic delirium.\n**B. Paroxetine with strong anticholinergic burden.** Paroxetine carries strong anticholinergic properties that increase delirium, constipation, and urinary retention risks (pp. 929–930).\n**C. Citalopram with QTc dose limit.** Citalopram poses dose-dependent QTc prolongation above 20 mg daily past age 60.\n**D. Sertraline with SIADH risk.** Sertraline more commonly causes gastrointestinal distress and SIADH-related hyponatremia than anticholinergic toxicity.\n\nReference · Hazzard 8e, pp. 929–930, Table 60-9. Harrison 22e, pp. 3482, 3667. AGS Beers Criteria 2023, Table 7.",
+    "explanation": "**Some SSRIs, such as paroxetine, have anticholinergic properties that may increase the risk of delirium and should be avoided in older adults.**\n\n**A. Escitalopram.** It is used at 5–10 mg daily in older adults.\n**B. Paroxetine.** Its anticholinergic effects make it one to avoid.\n**C. Citalopram.** Its limit is QTc prolongation above 20 mg, not anticholinergic action.\n**D. Sertraline.** Its main effects are GI distress, sexual dysfunction and hyponatremia.\n\nReference · Hazzard 8e, pp. 929–930, Table 60-9.",
     "ref": "Hazzard 8e Ch 60 · p929",
     "images": [],
     "topic": 6,
@@ -246370,34 +246377,34 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Escitalopram with low anticholinergic activity.** Escitalopram has minimal anticholinergic activity and is widely preferred for older adults. Clinicians still monitor for hyponatremia and gastrointestinal upset rather than muscarinic delirium."
+          "body": ". Escitalopram.** It is used at 5–10 mg daily in older adults."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Paroxetine with strong anticholinergic burden.** Paroxetine carries strong anticholinergic properties that increase delirium, constipation, and urinary retention risks (pp. 929–930)."
+          "body": ". Paroxetine.** Its anticholinergic effects make it one to avoid."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Citalopram with QTc dose limit.** Citalopram poses dose-dependent QTc prolongation above 20 mg daily past age 60."
+          "body": ". Citalopram.** Its limit is QTc prolongation above 20 mg, not anticholinergic action."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Sertraline with SIADH risk.** Sertraline more commonly causes gastrointestinal distress and SIADH-related hyponatremia than anticholinergic toxicity."
+          "body": ". Sertraline.** Its main effects are GI distress, sexual dysfunction and hyponatremia."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Avoid paroxetine in older adults because its strong anticholinergic activity increases delirium risk.** Most SSRIs are first-line for late-life depression because they carry minimal anticholinergic burden. Paroxetine also causes troublesome withdrawal symptoms due to its short half-life.\n"
+        "text": "**Some SSRIs, such as paroxetine, have anticholinergic properties that may increase the risk of delirium and should be avoided in older adults.**\n"
       },
       {
         "options": [
@@ -246420,16 +246427,16 @@
         ]
       },
       {
-        "text": "\nReference · Hazzard 8e, pp. 929–930, Table 60-9. Harrison 22e, pp. 3482, 3667. AGS Beers Criteria 2023, Table 7."
+        "text": "\nReference · Hazzard 8e, pp. 929–930, Table 60-9."
       }
     ],
     "sourceChecked": {
-      "release": "v393",
-      "route": "g4-audit",
+      "release": "v670",
+      "route": "source-review",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed.",
-      "locator": "pp. 929–930, Table 60-9",
+      "locator": "p. 930; p. 929, Table 60-9",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-02"
+      "changedAt": "2026-12-12T22:40:59+02:00"
     }
   },
   {
