@@ -70,7 +70,7 @@ Abdominal swelling typically causes fullness or increasing belt size; **abdomina
   - **TIPS:** Superior to repeated LVP for preventing ascites reaccumulation, but causes **more hepatic encephalopathy** with **no difference in mortality**. The **Alfapump** (automated peritoneum-to-bladder pump) is limited by technical complications and renal dysfunction.
 - **Noncirrhotic ascites (p. 329):** **Malignant ascites does not respond to sodium restriction or diuretics**—treat with serial LVPs, an indwelling transcutaneous drainage catheter, or rarely a peritoneovenous shunt/Alfapump. Treat TB peritonitis with standard anti-TB therapy and other noncirrhotic causes by correcting the underlying disorder (p. 329).
 
-<div class="mistake-trap"><p><strong>Exam trap:</strong> In refractory cirrhotic ascites, vasoconstrictors that counter splanchnic vasodilation—<strong>midodrine</strong> or <strong>clonidine</strong>—improve ascites control alongside diuretics, whereas <strong>beta blockers may decrease survival</strong> and NSAIDs/ACEIs/ARBs must be avoided (p. 329).</p></div>
+<div class="mistake-trap"><p><strong>Exam trap:</strong> June 2025 Q113 awarded credit for all four choices. Of the drugs offered, the chapter specifically mentions <strong>clonidine</strong> as a possible adjunct to diuretics for refractory ascites. It also discusses midodrine. The chapter cautions that beta blockers used to prevent variceal bleeding may be associated with lower survival in this setting (21e, p. 324 and 22e, p. 329).</p></div>
 
 <p class="section-sources">Sources: Harrison 22e, Ch. 53, p. 329.</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;q=mcq-3f128545fc43247949026d44">Asked 1x · 2025</a></p>

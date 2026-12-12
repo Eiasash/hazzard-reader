@@ -102,9 +102,9 @@ Apply in adults aged ≥65 across ambulatory, acute, and institutional care (exc
 
 Vascular dementia (VaD) is the second most common dementia, accounting for **15% to 20%** of cases. Cerebrovascular disease (CeVD) may contribute to decline in up to **75%** of all patients with dementia. The VasCog-2-WSO criteria (3-round international Delphi consensus, ≥75% agreement, 49–54 experts, endorsed by the World Stroke Organization) establish **vascular cognitive impairment and dementia (VCID)** as the overarching term across preclinical, mild (vaMCI), and dementia (VaD) levels.
 
-Diagnosing VCID is a two-step bedside sequence. First establish acquired mild cognitive impairment (MCI) or dementia across the six harmonized Diagnostic and Statistical Manual of Mental Disorders, Fifth Edition (DSM-5) domains. Second prove **predominantly vascular etiology** using both clinical features (criterion A) and neuroimaging (criterion B), while checking biomarkers for coexisting Alzheimer disease (AD) or Lewy body pathology (criterion C).
+First establish acquired cognitive decline in at least one domain and determine whether it impairs independence. Then assess the clinical vascular pattern (A) and corresponding brain imaging (B). Criterion C identifies clues to another or coexisting cause. Tests for Alzheimer disease (AD) or Lewy body pathology can help when available.
 
-**What the exam asks:** Recognizing a patient who fulfills VaD criteria (attention and processing-speed decline plus ≥2 lacunes rather than a single non-strategic lacune) and diagnosing **mixed vascular + AD dementia** when focal signs and multiple lacunes coexist with positive AD biomarkers.
+**June 2026 Q56 and Q65.** Impaired attention and multiple lacunes favor a vascular cause in Q56. A dementia diagnosis also requires cognitive loss of independence, which the option does not specify. Q65 pairs focal signs and four lacunes with Alzheimer clues. The accepted answer is mixed dementia. In practice, establish evidence for each cause and state which contributes more.
 
 ### Severity levels, cognitive domains, and diagnostic thresholds
 
@@ -140,16 +140,16 @@ The six consensus cognitive domains mirror DSM-5 with two refinements: **attenti
 - **>3 months** of persistent poststroke deficits define temporal linkage (guidance retained from VasCog-1).
 - **Fazekas 2–3** may correspond to extensive confluent WMHs; gait disturbance and urinary frequency are **out** of supportive diagnostic criteria, and major depression is **out** of exclusions.
 
-**Exam trap:** Major depression is **no longer** an exclusion criterion in VasCog-2-WSO, and urinary frequency or gait disturbance are **no longer** diagnostic criteria. Likewise, a single isolated non-strategic lacune without IADL loss is neither VaD nor sufficient for criterion B, whereas multiple lacunes plus positive CSF AD biomarkers (e.g., p-tau/Aβ) indicate **mixed vascular + AD dementia** rather than pure AD.
+**Exam trap.** Gait disturbance and urinary frequency are nonspecific. Major depression is no longer an automatic exclusion. An isolated nonstrategic lacune does not meet the imaging threshold by itself. Alzheimer biomarkers can support a second cause, but the diagnosis of mixed dementia still requires dementia-level functional impairment and evidence for both etiologies.
 
 <p class="section-sources">Sources: Sachdev et al., VasCog-2-WSO Criteria Consortium (JAMA Neurol 2025;82(11):1103–1112, pp. 1103–1109, Boxes 1–3, Table)</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-5df16a1d0d61c7ad67f08df6,mcq-a27bfbe9359d6d1da40dbdc6">Asked 2x · 2026</a></p>
 
 ## IWG 2024: Alzheimer disease as a clinical-biological construct
 
-The International Working Group (IWG) 2024 recommendation argues against defining Alzheimer disease (AD) by biomarkers alone in clinical practice. Most cognitively normal adults with positive amyloid biomarkers will **never develop dementia** in their lifetime. The IWG therefore defines AD as a **clinical-biological construct** requiring both a characteristic clinical phenotype and pathophysiological AD biomarkers.
+The International Working Group (IWG) defines clinical Alzheimer disease (AD) by a characteristic cognitive syndrome supported by disease biomarkers. In cognitively normal people, isolated amyloid positivity raises risk but does not reliably predict whether or when symptoms will develop.
 
-Why does this distinction matter on the ward? Labeling a healthy person with isolated amyloid positivity as having "Alzheimer disease" causes psychological and societal harm without proven preventive benefit. Instead, IWG splits cognitively normal biomarker-positive adults into two distinct groups: **asymptomatic at risk for AD** (the vast majority) and **presymptomatic AD** (a small near-deterministic minority).
+The clinical distinction matters because a premature diagnosis can cause psychological and social harm. Most cognitively normal people with positive biomarkers are **asymptomatic at risk for AD**. The IWG reserves **presymptomatic AD** for a small group with a very high lifetime likelihood of clinical progression.
 
 **What the exam asks:** Identifying who qualifies for **presymptomatic AD** under IWG 2024 (such as a cognitively normal adult with **Down syndrome** or autosomal dominant mutation) versus **asymptomatic at risk** (such as a cognitively normal adult with isolated CSF tau or amyloid positivity).
 
@@ -191,9 +191,9 @@ Why does this distinction matter on the ward? Labeling a healthy person with iso
 
 The 2024 Alzheimer's Association (AA) Workgroup updates the 2018 AT(N) research framework to bridge research and clinical care in the era of anti-amyloid therapy and blood-based biomarkers (BBMs). Unlike IWG 2024, AA 2024 defines AD **biologically** as the presence of Alzheimer disease neuropathologic change (ADNPC) detected in vivo by an abnormal **Core 1** biomarker. However, the workgroup explicitly distinguishes **can** from **should**: AD *can* be diagnosed biologically in asymptomatic people, yet diagnostic testing is **not recommended** in cognitively unimpaired individuals outside research.
 
-Three structural changes drive every exam question from this paper. First, **T** is split into early-changing soluble **T1** (Core 1) and late-changing aggregated **T2** (Core 2). Second, **Core 1** alone diagnoses AD (requiring ≥90% accuracy against autopsy or amyloid PET), while **Core 2** stages biological severity (**A–D**). Third, clinical severity is staged independently from **Stage 0 to Stage 6** and combined into an integrated matrix (**1A to 4–6D**), plus expanded non-core categories **N, I, V, S**.
+**Core 1 and Core 2 serve different purposes.** Early soluble phosphorylated tau (T1) belongs to Core 1. A diagnostic assay should achieve at least 90% accuracy for moderate or frequent neuritic plaques at autopsy or an approved surrogate such as amyloid positron emission tomography (PET) or cerebrospinal fluid (CSF) testing in the intended population. Later tau pathology (T2, Core 2) helps stage biological severity. Pair clinical stage 1–6 with biological stage A–D when available. Stage 0 has no letter.
 
-**What the exam asks:** Identifying which biomarker defines **Core 1** pathology (**plasma p-tau217**, NOT tau PET, MRI atrophy, or NfL) and assigning the exact **numeric clinical stage** (especially **Stage 2 transitional decline** — 1–3 year subjective complaints persistent ≥6 months with intact daily function).
+**June 2026 Q23 and Q73.** Plasma phosphorylated tau 217 is Core 1. Tau PET is Core 2. Q73 accepted both clinical stages 2 and 3. Both permit independent daily activities, so interpret objective performance against appropriate norms before choosing between them.
 
 ### Biomarker classification: Core 1, Core 2, and NIVS
 
@@ -248,9 +248,9 @@ Three structural changes drive every exam question from this paper. First, **T**
 
 Reuben, Kremen, and Maust (2024) synthesize dementia epidemiology, modifiable risk-factor prevention, disease-directed pharmacotherapy, and management of behavioral and psychological symptoms of dementia (BPSD). Dementia affects **3%** of adults aged 65–70, **10%** of adults ≥65, and **35%** of adults ≥90, with >55 million affected worldwide and ~10 million new cases yearly. AD accounts for **60%–80%** of cases (>50% of diagnosed AD is **mixed dementia**), vascular dementia ~5%–10%, Lewy body disease ~5%, and frontotemporal degeneration 3% (onset ≥65) vs 10% (onset <65). Caregiver burden is substantial: up to **40%** report depressive symptoms and **30%** regularly feel completely overwhelmed.
 
-The central clinical lesson is calibrated realism across all three pillars. **Prevention:** 12 modifiable risk factors account for ~**40%** (39.7%) of dementia risk, yet **no randomized clinical trial (RCT) conclusively proves** that modifying any single factor prevents dementia. **Cognition:** cholinesterase inhibitors, memantine, and early-AD anti-amyloid antibodies offer modest benefits that must be weighed against side effects and ARIA. **BPSD:** nonpharmacologic caregiver-focused care (DICE) is first-line, while most psychotropics have minimal efficacy and increase falls, cognitive decline, and mortality.
+The review estimates that 12 modifiable factors account for **39.7%** of dementia worldwide. That estimate does not measure the effect of treating them. For established dementia, weigh modest drug benefits against harm, including amyloid-related imaging abnormalities with anti-amyloid antibodies. For distressing behaviors, look for triggers and support caregivers before considering a time-limited drug trial.
 
-**What the exam asks:** Knowing the exact prevention bottom line — **~40% of dementia risk** is attributable to 12 modifiable risk factors, yet **no single intervention** (including intensive BP <120 mm Hg, 3-year MIND diet, or overall-cohort hearing aids) has conclusive RCT proof of preventing dementia.
+**June 2026 Q16.** The 2024 review found no conclusive randomized evidence that modifying a single risk factor prevents dementia. Check the trial outcome. A better cognitive test score or fewer cases of mild cognitive impairment does not by itself establish fewer dementia cases.
 
 ### Prevention: modifiable risk factors and trial evidence
 
@@ -289,7 +289,7 @@ The central clinical lesson is calibrated realism across all three pillars. **Pr
 - An **estimated 39.7% (~40%)** of dementia risk is attributable to 12 modifiable risk factors (top two: **hearing loss 8.2%**, **less education 7.1%**), **no single RR >1.9**, **no conclusive single-factor RCT**.
 - **CIs + memantine** stay on during a BPSD medication cleanup; **valproate** and **antidepressants for dementia depression** fail Cochrane reviews.
 
-**Exam trap:** Do not pick "SPRINT MIND significantly prevented dementia," "MIND diet RCT prevented dementia at 3 years," or "hearing aids unequivocally prevented 3-year cognitive decline" — all three failed their primary dementia/overall-cohort RCT endpoints. Also remember **CIs and memantine are NOT recommended in frontotemporal dementia (FTD)**, and **valproic acid** is recommended *against* for BPSD despite frequent long-term care prescribing.
+**Exam trap.** Intensive blood pressure treatment reduced mild cognitive impairment, but the reduction in probable dementia was not statistically significant. The diet trial measured global cognition and brain imaging. The hearing trial measured cognitive decline in the full cohort. Neither reported an overall benefit on those measures at three years. The review also advises against cholinesterase inhibitors or memantine for frontotemporal dementia and against valproate for behavioral symptoms.
 
 <p class="section-sources">Sources: Reuben, Kremen, &amp; Maust (JAMA Intern Med, Mar 4, 2024; doi:10.1001/jamainternmed.2023.8522, pp. E1–E7, Figure, Tables 1–4)</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-26ba0a6e4969ec4edfbd0987">Asked 1x · 2026</a></p>
@@ -300,7 +300,7 @@ Age-related hearing loss (presbycusis) is a gradual, bilateral, symmetric sensor
 
 Clinically, mild hearing loss is often blamed by the patient on others "mumbling" or background noise, while family notices first. Evaluation tests four speech-perception components — **incoming speech signal**, **conductive hearing**, **sensorineural hearing**, and **central auditory processing** — and rules out readily treatable conductive causes (cerumen impaction, otitis media) or ENT red flags. Because no restorative therapy exists, care centers on hearing protection, face-to-face communication strategies, hearing aids, and **cochlear implants** when hearing aids fail at higher severity.
 
-**What the exam asks:** Recognizing the exact **cochlear implant referral threshold** — bilateral sensorineural hearing loss with **PTA4 ≥60 dB** (e.g., 70 dB) and persistent difficulty understanding speech despite well-fitted hearing aids warrants **referral for cochlear implant evaluation**, not merely increasing amplification.
+**June 2026 Q39.** A four-frequency pure-tone average (PTA4) of 70 decibels (dB) in the better ear and poor speech understanding despite well-fitted hearing aids support **referral for cochlear implant evaluation**. The review suggests considering referral from about 60 dB in one or both ears when hearing aids provide insufficient benefit. The threshold alone does not determine candidacy.
 
 ### Evaluation, WHO PTA4 grading, and management ladder
 
@@ -336,7 +336,7 @@ Clinically, mild hearing loss is often blamed by the patient on others "mumbling
 - **≥60 dB PTA4** (500–4000 Hz) + poor speech clarity despite good hearing aids → **cochlear implant** (~2-hour surgery, 6–12 months adaptation).
 - **48% slower 3-year cognitive decline** in the **high-risk** ACHIEVE subgroup (total cohort null).
 
-**Exam trap:** When a patient with severe bilateral sensorineural hearing loss (**PTA4 ≥60 dB**, such as 70 dB) still cannot understand speech in quiet despite **well-fitted** hearing aids, do **not** merely increase volume or swap hearing aids — cochlear hair-cell distortion cannot be fixed by extra amplification alone, so refer for **cochlear implant evaluation**. Also remember **whispered-voice/finger-rub** tests have poor consistency and do not exclude presbycusis.
+**Exam trap.** The World Health Organization grades hearing loss using the better ear. Implant assessment can be appropriate with substantial loss in **one or both ears** and persistent difficulty understanding speech despite hearing aids. A normal whispered-voice or finger-rub screen does not exclude gradual loss. Sudden unexplained sensorineural loss warrants urgent specialist evaluation, ideally within three days of onset.
 
 <p class="section-sources">Sources: Lin, Age-Related Hearing Loss (N Engl J Med 2024;390:1505–1512, pp. 1505–1512, Tables 1–2, Figures 1–2)</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-4c92ab23f4ca6e471480cf69">Asked 1x · 2026</a></p>
