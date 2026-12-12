@@ -2,6 +2,13 @@
   "schema": 1,
   "releases": [
     {
+      "version": "v670",
+      "date": "2026-12-12",
+      "changes": [
+        "Israeli law practice questions: all 289 rewritten as short cases with even choices, and every explanation checked line by line against the law or Ministry of Health text it cites."
+      ]
+    },
+    {
       "version": "v669",
       "date": "2026-12-12",
       "changes": [
