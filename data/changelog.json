@@ -2,6 +2,13 @@
   "schema": 1,
   "releases": [
     {
+      "version": "v648",
+      "date": "2026-12-12",
+      "changes": [
+        "Every weak topic with 3 open misses feeds Today, weakest first; a timed test pauses when you leave the app; Today's count shows at once; Chapter summary links open their passage or are left out; Back from a past paper's score goes to the papers list."
+      ]
+    },
+    {
       "version": "v647",
       "date": "2026-12-12",
       "changes": [

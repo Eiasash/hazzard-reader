@@ -266,7 +266,7 @@ window.HazzardMCQView = function({chapter,viewport,readerScroll,onShow,onNotes,o
      const ordinaryShuffled=()=>bankMode&&!specialScope()&&sort==='shuffled'&&!missedOnly&&!savedOnly&&!savedView&&!flagsView&&!reviewMode;
     function rebuildAnswered(){if(ordinaryShuffled())answeredIds=new Set(items.filter(q=>stateFor(q).checked).map(q=>currentId(q.id)));}
     function answeredHidden(){return ordinaryShuffled()?visible(false,true).filter(q=>answeredIds.has(currentId(q.id))).length:0;}
-    let evidence={questions:{},study:{}},chapterTitles={},bookChapters=[],viewTimer,restoringView=false,restoredViewUnchanged=false;
+    let evidence={questions:{},study:{}},chapterTitles={},bookChapters=[],harrisonSummaries=new Set(),viewTimer,restoringView=false,restoredViewUnchanged=false;
     function viewState(){const q=visible()[position],remembered=bankMode?HazzardStorage.readProtected(VIEW_KEY,()=>null):null;return q?{version:1,id:currentId(q.id),filter,year,level:remembered?remembered.level:level,topic,sort,sortChosen:true,...(seed===undefined?{}:{seed}),missedOnly,flagsView,missedIds:missedIds?[...missedIds]:null,scroll:Math.max(0,host.scrollTop),at:Date.now()}:null;}
     function practiceScreen(){return mockMode?'mock':reviewMode?'review':savedView?'saved':flagsView?'flags':savedOnly?'saved-practice':missedOnly?'missed':'bank';}
     function savePracticePlace(){
@@ -421,33 +421,10 @@ window.HazzardMCQView = function({chapter,viewport,readerScroll,onShow,onNotes,o
       const assigned=ref?.chapters?.length?ref.chapters.map(String):(q.chapter!=null?[String(q.chapter)]:[]);
       const isArticleItem=q.chapter==='articles'||/^ima-harrison-/.test(String(q.chapter||''))||(articleIds.has(q.id)&&!(ref?.chapters?.length)&&!(q.kind==='practice'&&/^\d+$/.test(String(q.chapter??''))));
       const parsedChapters=(parsed?.ranges||[]).map(r=>r.chapter).filter(Boolean);
-      const rawCandidates=q.requiredCard?[]:[readChapter,q.chapter,...assigned,...parsedChapters].filter(c=>/^\d+$/.test(String(c))&&evidence.study[c]);
-      const studyCandidates=[...new Set(rawCandidates)];
-      let studyHref='',studyLabel='Chapter summary';
-      const spMap=evidence.studyPassages||{};
-      const citedPages=new Set([...(readPage?[readPage]:[]),...(parsed?.pageSet?[...parsed.pageSet]:[])]);
-      const citedObjs=new Set((parsed?.objects||[]).map(o=>o.key));
-      const matchesStudy=c=>{
-        const sp=spMap[c];
-        if(!sp)return false;
-        if(sp.q?.has(q.id)||sp.q?.has(currentId(q.id)))return true;
-        for(const p of citedPages)if(sp.p?.has(p))return true;
-        for(const o of citedObjs)if(sp.o?.has(o))return true;
-        return false;
-      };
-      const matchedCh=studyCandidates.find(matchesStudy);
-      const chosenStudyCh=matchedCh||studyCandidates[0];
-      if(chosenStudyCh){
-        if(matchedCh){
-          const sp=spMap[chosenStudyCh];
-          const matchPage=(readPage&&sp?.p?.has(readPage)?readPage:[...citedPages].find(p=>sp?.p?.has(p)))||readPage||0;
-          studyLabel='Summary passage';
-          studyHref='?chapter='+encodeURIComponent(chosenStudyCh+'s')+'&examBack=1&studyQ='+encodeURIComponent(currentId(q.id))+(matchPage?'&studyP='+matchPage:'')+'#study-target';
-        }else{
-          studyLabel='Chapter summary';
-          studyHref='?chapter='+encodeURIComponent(chosenStudyCh+'s')+'&examBack=1&studyQ='+encodeURIComponent(currentId(q.id))+(readPage?'&studyP='+readPage:'')+'#study-target';
-        }
-      }
+      const studyCandidates=q.requiredCard?[]:[readChapter,q.chapter,...assigned,...parsedChapters].filter(c=>/^\d+$/.test(String(c))&&evidence.study[c]);
+      let studyHref=HazzardEvidence.summaryTarget(q,{chapters:studyCandidates,readPage,pages:[...new Set([...(readPage?[readPage]:[]),...(parsed?.pageSet||[])])],
+        objects:(parsed?.objects||[]).map(o=>o.key),passages:evidence.studyPassages||{},harrison:harrisonSummaries});
+      let studyLabel=studyHref.includes('#study-target')?'Summary passage':'Chapter summary';
       if(!readHref&&(q.chapter==='law'||lawIds.has(q.id))){
         readHref='?chapter=law&examBack=1';refLinkHref=readHref;readLabel='Open law text';
         if(!studyHref){studyHref='?chapter=laws&examBack=1';studyLabel='Chapter summary';}
@@ -1184,6 +1161,13 @@ window.HazzardMCQView = function({chapter,viewport,readerScroll,onShow,onNotes,o
         failedEditor=notes.dirty.closest('[data-error-log]');
         notes.dirty=null;
       }
+      // A timed test this page did not start or resume, still running, was left without its pause reaching storage (the
+      // system closed the app before Chrome saved the hide-time write): it pauses at its last saved moment, so the time
+      // away is not counted and the time left matches the answers kept.
+      if(loaded&&mockMode&&paper&&!paper.finished&&HazzardMCQView.liveTimer!==HazzardPlan.paperId(paper.ids)){
+        const t=HazzardPlan.timer(),at=Math.min(Math.max(Number(paper.at)||0,Number(t?.at)||0)||Date.now(),Date.now());
+        if(t&&t.paperId===HazzardPlan.paperId(paper.ids)&&!t.done&&!t.pausedAt&&t.limit-(at-t.start)/1000>0)HazzardPlan.pauseTimer(t.paperId,true,at);
+      }
       if(loaded&&expiredTimedPaper()&&!finishError)finishTimed(false);
       if(mockMode&&finishError){
         host.innerHTML=HazzardStorage.recoveryHTML()+'<div class="mcq-page"><h1>Practice exam</h1><p role="alert">'+escape(finishError)+'</p><button data-mcq="retry-finish">Retry finishing paper</button></div>';
@@ -1209,9 +1193,8 @@ window.HazzardMCQView = function({chapter,viewport,readerScroll,onShow,onNotes,o
       recoveringPlace ||= HazzardStorage.blocked(PLACE_KEY);
       requestAnimationFrame(savePracticePlace);
       // A running timed paper behaves like Exam simulation: exam chrome and the router's leave prompt.
-      if(mockMode&&!building&&paper&&!paper.finished&&HazzardPlan.timer()?.pausedAt){
-        HazzardPlan.pauseTimer(HazzardPlan.paperId(paper.ids),false);
-      }
+      // A paused timed test (Pause and leave, or the app left while it ran) shows its paused state until Resume.
+      const pausedTest=mockMode&&!building&&!!paper&&!paper.finished&&timedRun()&&!!HazzardPlan.timer()?.pausedAt;
       if(mockMode)host.toggleAttribute('data-timed-paper',!building&&timedRun());
       if(mockMode&&building){syncCompanionMetadata(null);if(controller.active)onHeader?.('Create a test',false);renderBuilder();
          if(draft.scroll)host.scrollTop=draft.scroll;
@@ -1220,6 +1203,12 @@ window.HazzardMCQView = function({chapter,viewport,readerScroll,onShow,onNotes,o
       const list=listTab||conceptsMode||conceptCardId?[]:visible();position=Math.min(position,fixedPractice?list.length:Math.max(0,list.length-1));const q=list[position];
       const searchable=listTab||conceptsMode||conceptCardId?false:savedView?Object.values(readSaved().questions).some(record=>record.saved):flagsView?flagCount()>0:!!list.length;
         if(controller.active)onHeader?.(bankMode?collectionName():mockMode?(paper?.finished?(reviewingPaper?'Test answers':'Test result'):timedRun()?'Timed test':'Tutor test'):null,loaded&&!weakTopic&&!reviewMode&&!conceptsMode&&!conceptCardId&&!paper?.finished&&!timedRun()&&searchable);
+      if(pausedTest){
+        host.innerHTML=HazzardStorage.recoveryHTML()+'<div class="mcq-page"><div class="timed-paused" role="status"><h1>Test paused</h1>'+
+          '<p>'+(paper.retry?'Retry · ':'')+'Question '+(position+1)+' of '+list.length+' · '+list.filter(item=>stateFor(item).checked).length+' answered · <span data-mock-clock>'+HazzardPlan.clock(timeLeft())+' left</span></p>'+
+          '<p class="meta">The clock stopped when you left. Your answers are saved.</p><button class="primary" type="button" data-mcq="resume-timed">Resume</button></div></div>';
+        return;
+      }
       const keepQuestion=answerOnly&&q?.id===previousQuestionId;
       if(bodyOnly!==true&&!keepQuestion){
        host.innerHTML=HazzardStorage.recoveryHTML()+'<div class="mcq-page">'+header(list)+'<div class="mcq-question"></div></div>';
@@ -1517,7 +1506,7 @@ window.HazzardMCQView = function({chapter,viewport,readerScroll,onShow,onNotes,o
       reviewingPaper=false;paperConfirm=null;paperConfirmTrigger=null;
        paper={startedAt:Date.now(),track:testTrack,size:settings.length,ids:chosen.map(q=>q.id),answers:{},finished:false,retry:false,position:0,at:Date.now()};position=0;paperPending=true;save();
        if(paperPending){render();return;}
-       try{HazzardPlan.startTimer(HazzardPlan.paperId(paper.ids),paper.ids.length,HazzardPlan.SUBSPEC_PACE);}catch{storageError='The paper clock could not start. The paper is untimed.';}
+       try{HazzardPlan.startTimer(HazzardPlan.paperId(paper.ids),paper.ids.length,HazzardPlan.SUBSPEC_PACE);HazzardMCQView.liveTimer=HazzardPlan.paperId(paper.ids);}catch{storageError='The paper clock could not start. The paper is untimed.';}
        const url=new URL(location.href);url.searchParams.delete('n');url.searchParams.set('run','1');
        HazzardRouter.go(url,{state:{mcqReviewingPaper:false}});
     }
@@ -1564,7 +1553,7 @@ window.HazzardMCQView = function({chapter,viewport,readerScroll,onShow,onNotes,o
            if(window.HazzardHomeSummary)try{context=await HazzardStudyHome.reviewContext();if(context?.evidence?.studyPassages)evidence.studyPassages=context.evidence.studyPassages;}catch{}
          }
          if(context)directoryMembers=HazzardPracticeDirectory.chapterMembership(context);
-        bookChapters=toc.chapters;
+        bookChapters=toc.chapters;harrisonSummaries=await HazzardEvidence.summaryPages();
         chapterTitles=Object.fromEntries(bookChapters.map(c=>[c.chapter,c.title]));
         const studyOnly=!!evidence.study[chapter]?.studyOnly;
         if(!chapterIds&&!compactBank&&!reviewMode)[items]=await Promise.all([studyOnly||readOnlyChapter?Promise.resolve([]):(bankMode||mockMode||lawChapter||/^\d+$/.test(chapter)?HazzardQuestionData.catalog():json('data/mcq/'+chapter+'.json')),loadAliases()]);
@@ -1798,8 +1787,21 @@ window.HazzardMCQView = function({chapter,viewport,readerScroll,onShow,onNotes,o
     listen(host,'scrollend',()=>{
        if(mockMode&&building&&host.querySelector('.mock-builder')&&host.scrollTop!==draft.scroll)rememberBuilder();
     },{passive:true});
-    listen(window,'pagehide',()=>{flushErrorRule();saveView();});
-    listen(document,'visibilitychange',()=>{if(document.hidden){flushErrorRule();saveView();}});
+    // Pause (the button, or the app leaving the screen: lock, app switch, discard, kill) saves the answers and the time
+    // left. Full past papers keep their exam clock running.
+    function pauseTimed(){
+      if(!mockMode||building||!paper||paper.finished||!timedRun())return false;
+      save();
+      HazzardPlan.pauseTimer(HazzardPlan.paperId(paper.ids),true);
+      return true;
+    }
+    let pausedOnHide=false;
+    listen(window,'pagehide',()=>{flushErrorRule();saveView();if(pauseTimed())pausedOnHide=true;});
+    listen(document,'visibilitychange',()=>{
+      if(document.hidden){flushErrorRule();saveView();if(pauseTimed())pausedOnHide=true;}
+      else if(pausedOnHide){pausedOnHide=false;if(!host.hidden)render();}
+    });
+    listen(window,'pageshow',event=>{if(event.persisted&&pausedOnHide){pausedOnHide=false;if(!host.hidden)render();}});
     listen(host,'submit',event=>{
       if(!event.target.matches('[data-jump-form]'))return;event.preventDefault();
       flushErrorRule();pinnedQuestionId=null;
@@ -1948,6 +1950,8 @@ window.HazzardMCQView = function({chapter,viewport,readerScroll,onShow,onNotes,o
       if(button.dataset.source){const id=button.dataset.source;settings.sources=settings.sources.includes(id)?settings.sources.filter(s=>s!==id):[...settings.sources,id];save();render();return;}
        if(action==='start'){const count=host.querySelector('#testQuestionCount');if(count&&!count.reportValidity())return;if(count)settings.length=count.valueAsNumber;newPaper();return;}
        if(action==='builder'){flushErrorRule();building=true;reviewingPaper=false;paperConfirm=null;paperConfirmTrigger=null;const url=new URL(location.href);url.searchParams.delete('run');url.searchParams.delete('n');history.replaceState({...history.state,mcqReviewingPaper:false},'',url);render();host.scrollTop=0;return;}
+       // Resume on the Create a test screen is the reader's own resume: the clock restarts.
+       if(action==='resume'&&paper&&!paper.finished){HazzardPlan.pauseTimer(HazzardPlan.paperId(paper.ids),false);HazzardMCQView.liveTimer=HazzardPlan.paperId(paper.ids);}
        if(action==='resume'&&building){
          const url=new URL(location.href);url.searchParams.delete('n');url.searchParams.set('run','1');
          HazzardRouter.go(url,{state:{mcqReviewingPaper:false}});return;
@@ -2028,9 +2032,11 @@ window.HazzardMCQView = function({chapter,viewport,readerScroll,onShow,onNotes,o
          paperConfirm=next;paperConfirmTrigger=next?'leave-ask':null;render();
         return;
       }
+      if(action==='resume-timed'){
+        HazzardPlan.pauseTimer(HazzardPlan.paperId(paper.ids),false);HazzardMCQView.liveTimer=HazzardPlan.paperId(paper.ids);render();return;
+      }
       if(action==='leave-paper'){
-        save();
-        HazzardPlan.pauseTimer(HazzardPlan.paperId(paper.ids),true);
+        pauseTimed();
         paperConfirm=null;paperConfirmTrigger=null;delete host.dataset.timedPaper;
         HazzardRouter.go(host.dataset.exitTo||'?practice=1');return;
       }

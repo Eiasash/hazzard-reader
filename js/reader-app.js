@@ -47,6 +47,11 @@ function rememberScreen(){
 }
 addEventListener('pagehide',rememberScreen);
 document.addEventListener('visibilitychange',()=>{if(document.hidden)rememberScreen();});
+// Chrome saves localStorage to disk late (it rate-limits commits; seconds to minutes behind), and the system killing the
+// app in that window loses what was written as it hid. So the record is also written when a screen has opened and
+// settled, well before he leaves it; the write at the hide adds the place within it.
+let screenTimer=0;
+addEventListener('hazzard-trail-change',()=>{clearTimeout(screenTimer);screenTimer=setTimeout(()=>{if(!document.hidden)rememberScreen();},2000);});
 // A question screen gets its scroll back once it has rendered (chapters restore their own reading place).
 if(launchScreen?.scroll>0)addEventListener('hazzard-reader-ready',()=>{
   Promise.resolve(window.HazzardRouter?.settled?.()).then(()=>setTimeout(()=>{
@@ -4618,11 +4623,19 @@ function resumeTodayBonus(){
   const visit=tabVisits.bonus,batch=visit?.state?.bonusBatch;
   return batch?.day===HazzardReview.day()&&!batch.overdue&&batch.ids.some(id=>!batch.answers[id]?.checked)&&openTabVisit(visit);
 }
+const TODAY_LINE_KEY='hazzard-today-line-v1';
+// A restored backup changes the count: the old line is not shown again.
+addEventListener('hazzard-notebook-restored',()=>{try{localStorage.removeItem(TODAY_LINE_KEY);}catch{}});
 function paintTodayProgress(daily){
    const left=daily?.left??null;
    const done=left===0;
    const label=left===null?'Questions could not load':done&&daily.total?'Done · '+daily.right+' / '+daily.total+' right':left+(left===1?' question left':' questions left');
   const overdue=window.HazzardMCQ?.overdueLine?.(daily?.overdue||0)||'';
+  // Device-local display cache: index.html shows this line at once on the next cold start, the same Israeli day only.
+  if(daily){
+    const line=JSON.stringify({day:HazzardReview.day(),label,done});
+    if(localStorage.getItem(TODAY_LINE_KEY)!==line)try{localStorage.setItem(TODAY_LINE_KEY,line);}catch{}
+  }
   for(const link of $$('[data-review-link]')){
     const count=link.querySelector('[data-practice-due]');
     if(count.textContent!==label)count.textContent=label;
