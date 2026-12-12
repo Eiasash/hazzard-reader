@@ -69919,7 +69919,7 @@
       0
     ],
     "t": "Hazzard",
-    "explanation": "**Chlorthalidone has greater milligram potency and a longer half-life than hydrochlorothiazide.** Once-daily chlorthalidone covers both day and night, though large trial data showed similar cardiovascular events and more hypokalemia than hydrochlorothiazide. Recheck serum potassium and standing pressure after switching.\n\n**A. Longer action and greater potency.** Chlorthalidone acts longer for 24-hour coverage and has greater potency per milligram (p. 1225). Greater potency and overnight coverage may control pressure when hydrochlorothiazide falls short.\n**B. Potassium-sparing aldosterone antagonism.** Spironolactone and eplerenone block aldosterone to spare potassium, whereas chlorthalidone lowers potassium.\n**C. Loop transporter inhibition.** Loop diuretics like furosemide inhibit the sodium-potassium-chloride transporter in Henle's loop. Chlorthalidone and hydrochlorothiazide both act on the distal convoluted tubule instead.\n**D. Shorter duration for hourly titration.** Chlorthalidone has a much longer half-life than hydrochlorothiazide, not a shorter one.\n\nTrap: Chlorthalidone lowers potassium like other thiazides rather than acting as a potassium-sparing blocker.",
+    "explanation": "**Within the thiazide class, chlorthalidone is the recommended drug.** It has efficacy evidence from many randomized trials and greater potency and a longer half-life than hydrochlorothiazide; at equipotent doses the incidence of hypokalemia is comparable.\n\n**A. Longer and more potent.** Chlorthalidone has greater potency and a longer half-life.\n**B. Potassium-sparing.** Aldosterone receptor blockade is the action of spironolactone or eplerenone; thiazides can cause hypokalemia.\n**C. Loop transporter.** Chlorthalidone is a thiazide-type diuretic, not a loop diuretic.\n**D. Shorter acting.** Its half-life is longer than hydrochlorothiazide's.\n\nReference · Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 79, p. 1225",
     "ref": "Hazzard Ch 79 — HYPERTENSION",
     "images": [],
     "topic": 19,
@@ -69928,46 +69928,46 @@
     "chapterTitle": "HYPERTENSION",
     "sourceType": "Hazzard practice",
     "sourceChecked": {
-      "release": "v369",
-      "route": "round5-audit",
+      "release": "v670",
+      "route": "fix70c-source-review",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed.",
       "locator": "p. 1225",
       "outcome": "VERIFIED",
-      "changedAt": "2026-11-30T07:00:00+00:00"
+      "changedAt": "2026-12-12T23:22:56+02:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Longer action and greater potency.** Chlorthalidone acts longer for 24-hour coverage and has greater potency per milligram (p. 1225). Greater potency and overnight coverage may control pressure when hydrochlorothiazide falls short."
+          "body": ". Longer and more potent.** Chlorthalidone has greater potency and a longer half-life."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Potassium-sparing aldosterone antagonism.** Spironolactone and eplerenone block aldosterone to spare potassium, whereas chlorthalidone lowers potassium."
+          "body": ". Potassium-sparing.** Aldosterone receptor blockade is the action of spironolactone or eplerenone; thiazides can cause hypokalemia."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Loop transporter inhibition.** Loop diuretics like furosemide inhibit the sodium-potassium-chloride transporter in Henle's loop. Chlorthalidone and hydrochlorothiazide both act on the distal convoluted tubule instead."
+          "body": ". Loop transporter.** Chlorthalidone is a thiazide-type diuretic, not a loop diuretic."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Shorter duration for hourly titration.** Chlorthalidone has a much longer half-life than hydrochlorothiazide, not a shorter one."
+          "body": ". Shorter acting.** Its half-life is longer than hydrochlorothiazide's."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Chlorthalidone has greater milligram potency and a longer half-life than hydrochlorothiazide.** Once-daily chlorthalidone covers both day and night, though large trial data showed similar cardiovascular events and more hypokalemia than hydrochlorothiazide. Recheck serum potassium and standing pressure after switching.\n"
+        "text": "**Within the thiazide class, chlorthalidone is the recommended drug.** It has efficacy evidence from many randomized trials and greater potency and a longer half-life than hydrochlorothiazide; at equipotent doses the incidence of hypokalemia is comparable.\n"
       },
       {
         "options": [
@@ -69990,7 +69990,7 @@
         ]
       },
       {
-        "text": "\nTrap: Chlorthalidone lowers potassium like other thiazides rather than acting as a potassium-sparing blocker."
+        "text": "\nReference · Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 79, p. 1225"
       }
     ]
   },
@@ -118116,7 +118116,7 @@
     "id": "mcq-6dbb1d35d8daf508ea401851",
     "sourceIndex": 1429,
     "kind": "practice",
-    "q": "An older man with hypertension and no prostatic symptoms is taking an alpha-1 receptor antagonist as monotherapy. Which adverse profile described in Hazzard limits this class as routine first-line monotherapy?",
+    "q": "An older man with hypertension and no prostatic symptoms is taking an α1-receptor antagonist as monotherapy. Which adverse profile argues against this class as first-line monotherapy?",
     "o": [
       "Hyperkalemia and reversible decline in glomerular filtration rate",
       "Peripheral ankle edema and slowed atrioventricular conduction",
@@ -118128,7 +118128,7 @@
       2
     ],
     "t": "Hazzard",
-    "explanation": "**Alpha-1 blockers cause postural hypotension and higher heart-failure risk, limiting routine first-line monotherapy.** In ALLHAT, doxazosin monotherapy doubled heart-failure hospitalization compared with chlorthalidone. Alpha-1 blockers are reserved as monotherapy only when men also need prostatic symptom relief.\n\n**A. Hyperkalemia and declining GFR.** Hyperkalemia and declining renal filtration are adverse effects of ACE inhibitors and receptor blockers.\n**B. Ankle edema and AV block.** Ankle edema and slowed atrioventricular conduction are characteristic adverse effects of calcium-channel blockers.\n**C. Postural hypotension and heart failure.** Postural hypotension and doubled heart-failure risk in ALLHAT limit alpha-1 blocker monotherapy (pp. 1225–1226).\n**D. Hyponatremia and acute gout.** Hyponatremia, hyperuricemia, and acute gout are dose-related drawbacks of thiazide-type diuretics.\n\nTrap: Alpha-1 blockers relax prostatic smooth muscle, yet without prostatic symptoms avoid monotherapy.",
+    "explanation": "**α1-Blockers are limited by postural hypotension and heart failure.** In ALLHAT, monotherapy with an α1-antagonist carried a twofold higher risk of heart failure hospitalization than the diuretic, so these drugs are used alone only in men who also need relief of prostatic symptoms, or in combination.\n\n**A. Hyperkalemia, falling GFR.** Hyperkalemia belongs to ACE inhibitors and ARBs.\n**B. Ankle edema, heart block.** Peripheral edema and heart block belong to calcium channel antagonists.\n**C. Postural hypotension, heart failure.** These limit α1-blocker monotherapy.\n**D. Hyponatremia, gout.** These belong to thiazide-type diuretics.\n\nReference · Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 79, p. 1226, Table 79-4",
     "ref": "Hazzard Ch 79 — HYPERTENSION",
     "images": [],
     "topic": 4,
@@ -118137,46 +118137,46 @@
     "chapterTitle": "HYPERTENSION",
     "sourceType": "Hazzard practice",
     "sourceChecked": {
-      "release": "v369",
-      "route": "round5-audit",
+      "release": "v670",
+      "route": "fix70c-source-review",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed.",
-      "locator": "pp. 1225–1226, Table 79-4",
+      "locator": "p. 1226, Table 79-4",
       "outcome": "VERIFIED",
-      "changedAt": "2026-11-30T07:00:00+00:00"
+      "changedAt": "2026-12-12T23:22:56+02:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Hyperkalemia and declining GFR.** Hyperkalemia and declining renal filtration are adverse effects of ACE inhibitors and receptor blockers."
+          "body": ". Hyperkalemia, falling GFR.** Hyperkalemia belongs to ACE inhibitors and ARBs."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Ankle edema and AV block.** Ankle edema and slowed atrioventricular conduction are characteristic adverse effects of calcium-channel blockers."
+          "body": ". Ankle edema, heart block.** Peripheral edema and heart block belong to calcium channel antagonists."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Postural hypotension and heart failure.** Postural hypotension and doubled heart-failure risk in ALLHAT limit alpha-1 blocker monotherapy (pp. 1225–1226)."
+          "body": ". Postural hypotension, heart failure.** These limit α1-blocker monotherapy."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Hyponatremia and acute gout.** Hyponatremia, hyperuricemia, and acute gout are dose-related drawbacks of thiazide-type diuretics."
+          "body": ". Hyponatremia, gout.** These belong to thiazide-type diuretics."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Alpha-1 blockers cause postural hypotension and higher heart-failure risk, limiting routine first-line monotherapy.** In ALLHAT, doxazosin monotherapy doubled heart-failure hospitalization compared with chlorthalidone. Alpha-1 blockers are reserved as monotherapy only when men also need prostatic symptom relief.\n"
+        "text": "**α1-Blockers are limited by postural hypotension and heart failure.** In ALLHAT, monotherapy with an α1-antagonist carried a twofold higher risk of heart failure hospitalization than the diuretic, so these drugs are used alone only in men who also need relief of prostatic symptoms, or in combination.\n"
       },
       {
         "options": [
@@ -118199,7 +118199,7 @@
         ]
       },
       {
-        "text": "\nTrap: Alpha-1 blockers relax prostatic smooth muscle, yet without prostatic symptoms avoid monotherapy."
+        "text": "\nReference · Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 79, p. 1226, Table 79-4"
       }
     ],
     "content_changed": true
@@ -146842,19 +146842,19 @@
     "id": "mcq-786ac9a75006abf8f9b7827e",
     "sourceIndex": 1741,
     "kind": "practice",
-    "q": "An 81-year-old ambulatory woman with stage 1 hypertension remains above goal after six months of lifestyle changes and is starting pharmacotherapy. Which initiation strategy matches Hazzard’s recommendations?",
+    "q": "An 81-year-old ambulatory woman with stage 1 hypertension remains above goal after six months of lifestyle changes and is starting drug treatment. Which way of starting is appropriate?",
     "o": [
       "Start a standard adult dose of one first-line agent, titrate monthly, and continue lifestyle measures",
-      "Start half the usual adult dose of one first-line agent, titrate slowly, and continue lifestyle measures",
+      "Start half the usual dose of one first-line agent, titrate slowly, and continue lifestyle measures",
       "Start two first-line agents at standard doses, titrate slowly, and continue lifestyle measures",
-      "Extend lifestyle measures alone for an additional 12 months before introducing antihypertensive therapy"
+      "Extend lifestyle measures alone for another 12 months before starting any antihypertensive drug"
     ],
     "c": 1,
     "accepted": [
       1
     ],
     "t": "Hazzard",
-    "explanation": "**Start one drug at half the usual dose, titrate slowly, and continue lifestyle measures.** Blunted baroreflexes increase postural hypotension at standard adult doses in older patients. Because six months of lifestyle therapy failed to reach goal in stage 1 hypertension, single-agent therapy is indicated.\n\n**A. Standard dose, monthly titration.** Full adult starting doses heighten postural hypotension risk because older adults have blunted baroreflexes.\n**B. Half dose, slow titration, lifestyle.** Half starting doses avoid postural hypotension while continued lifestyle measures provide additive lowering (pp. 1224–1225).\n**C. Two agents at standard doses.** Two-drug initiation applies to stage 2 hypertension, and older adults still start at reduced doses.\n**D. Extend lifestyle measures 12 months.** Six months of lifestyle therapy without reaching goal already justifies starting pharmacotherapy rather than delaying.\n\nTrap: Two-drug therapy is for stage 2 hypertension, not persistent stage 1 hypertension.\n\nReference · Hazzard 8e, pp. 1224–1225, Table 79-3. Harrison 22e, pp. 2143, 2148.",
+    "explanation": "**In older patients, drug therapy starts at half the usual dose and is increased slowly.** For stage 1 hypertension not controlled by 6 months of lifestyle change, a low-dose thiazide-type diuretic is the usual first drug, with lifestyle measures continued; two drugs at the outset are for stage 2.\n\n**A. Standard dose, monthly.** The starting dose should be reduced in older patients.\n**B. Half dose, slow titration.** Begin at half the usual dose, increase slowly and continue lifestyle measures.\n**C. Two drugs at full dose.** Two drugs at the outset are for stage 2 hypertension.\n**D. Another 12 months of lifestyle.** After 6 months without reaching goal, drug therapy is the next step.\n\nReference · Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 79, pp. 1224–1225, Table 79-3",
     "ref": "Hazzard Ch 79 — HYPERTENSION",
     "images": [],
     "topic": 19,
@@ -146863,46 +146863,46 @@
     "chapterTitle": "HYPERTENSION",
     "sourceType": "Hazzard practice",
     "sourceChecked": {
-      "release": "v552",
-      "route": "carbon-az-audit",
+      "release": "v670",
+      "route": "fix70c-source-review",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed.",
       "locator": "pp. 1224–1225, Table 79-3",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-08T17:35:00+02:00"
+      "changedAt": "2026-12-12T23:22:56+02:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Standard dose, monthly titration.** Full adult starting doses heighten postural hypotension risk because older adults have blunted baroreflexes."
+          "body": ". Standard dose, monthly.** The starting dose should be reduced in older patients."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Half dose, slow titration, lifestyle.** Half starting doses avoid postural hypotension while continued lifestyle measures provide additive lowering (pp. 1224–1225)."
+          "body": ". Half dose, slow titration.** Begin at half the usual dose, increase slowly and continue lifestyle measures."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Two agents at standard doses.** Two-drug initiation applies to stage 2 hypertension, and older adults still start at reduced doses."
+          "body": ". Two drugs at full dose.** Two drugs at the outset are for stage 2 hypertension."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Extend lifestyle measures 12 months.** Six months of lifestyle therapy without reaching goal already justifies starting pharmacotherapy rather than delaying."
+          "body": ". Another 12 months of lifestyle.** After 6 months without reaching goal, drug therapy is the next step."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Start one drug at half the usual dose, titrate slowly, and continue lifestyle measures.** Blunted baroreflexes increase postural hypotension at standard adult doses in older patients. Because six months of lifestyle therapy failed to reach goal in stage 1 hypertension, single-agent therapy is indicated.\n"
+        "text": "**In older patients, drug therapy starts at half the usual dose and is increased slowly.** For stage 1 hypertension not controlled by 6 months of lifestyle change, a low-dose thiazide-type diuretic is the usual first drug, with lifestyle measures continued; two drugs at the outset are for stage 2.\n"
       },
       {
         "options": [
@@ -146925,10 +146925,7 @@
         ]
       },
       {
-        "text": "\nTrap: Two-drug therapy is for stage 2 hypertension, not persistent stage 1 hypertension."
-      },
-      {
-        "text": "\nReference · Hazzard 8e, pp. 1224–1225, Table 79-3. Harrison 22e, pp. 2143, 2148."
+        "text": "\nReference · Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 79, pp. 1224–1225, Table 79-3"
       }
     ],
     "content_changed": true
@@ -152085,11 +152082,11 @@
     "id": "mcq-97a974f43e5ad78c18eb2cba",
     "sourceIndex": 1798,
     "kind": "practice",
-    "q": "A 76-year-old woman treated for hypertension develops symptomatic postural hypotension whenever her seated systolic pressure is lowered below 130 mm Hg. Which management principle does Hazzard recommend?",
+    "q": "A 76-year-old woman treated for hypertension develops symptomatic postural hypotension whenever her seated systolic pressure is lowered below 130 mm Hg. Which management principle applies?",
     "o": [
       "Continue targeting the same seated goal while slowing dose titration",
       "Shift monitoring from systolic readings to seated diastolic targets",
-      "Modify the treatment goal to focus instead on standing blood pressure",
+      "Modify the treatment goal to focus instead on standing readings",
       "Substitute a direct vasodilator to preserve upright cerebral perfusion"
     ],
     "c": 2,
@@ -152097,7 +152094,7 @@
       2
     ],
     "t": "Hazzard",
-    "explanation": "**Base the blood pressure goal on standing readings when seated targets cause orthostasis.** Postural hypotension is a sustained drop of at least 20 mm Hg systolic or 10 mm Hg diastolic within three minutes of standing. Aggressive seated lowering is inappropriate when unavoidable orthostasis threatens falls.\n\n**A. Keep seated goal, titrate slower.** Slower titration cannot prevent symptoms triggered whenever seated systolic falls below 130. Keeping the same seated target leaves her at ongoing risk for falls.\n**B. Switch to seated diastolic targets.** Systolic pressure drives risk in older adults and seated readings miss standing drops.\n**C. Focus goal on standing pressure.** Guiding treatment by standing pressure avoids symptomatic hypotension and fall risk (pp. 1222–1223, 1225). Titrating to upright readings keeps therapy as intensive as she tolerates.\n**D. Substitute a direct vasodilator.** Direct vasodilators like hydralazine worsen postural hypotension and cause reflex tachycardia. Clinicians avoid direct vasodilators in older adults except for resistant hypertension.\n\nTrap: Slower titration fails when the seated target itself consistently triggers postural hypotension.",
+    "explanation": "**When the seated target cannot be reached without postural hypotension, the goal moves to standing pressure.** Postural hypotension is the most common adverse effect of all antihypertensive classes; supine and upright readings are checked throughout, and aggressive therapy is not appropriate if it cannot be avoided.\n\n**A. Same goal, slower titration.** The problem is the target itself, not the pace.\n**B. Diastolic targets.** Systolic pressure confers the most cardiovascular risk; the change is to standing readings.\n**C. Goal based on standing pressure.** This is the recommended change.\n**D. Direct vasodilator.** Direct vasodilators are best avoided because of marked postural hypotension.\n\nReference · Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 79, pp. 1222–1223, Table 79-3",
     "ref": "Hazzard Ch 79 — HYPERTENSION",
     "images": [],
     "topic": 38,
@@ -152106,46 +152103,46 @@
     "chapterTitle": "HYPERTENSION",
     "sourceType": "Hazzard practice",
     "sourceChecked": {
-      "release": "v369",
-      "route": "round5-audit",
+      "release": "v670",
+      "route": "fix70c-source-review",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed.",
-      "locator": "pp. 1222–1223, 1225",
+      "locator": "pp. 1222–1223, Table 79-3",
       "outcome": "VERIFIED",
-      "changedAt": "2026-11-30T07:00:00+00:00"
+      "changedAt": "2026-12-12T23:22:56+02:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Keep seated goal, titrate slower.** Slower titration cannot prevent symptoms triggered whenever seated systolic falls below 130. Keeping the same seated target leaves her at ongoing risk for falls."
+          "body": ". Same goal, slower titration.** The problem is the target itself, not the pace."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Switch to seated diastolic targets.** Systolic pressure drives risk in older adults and seated readings miss standing drops."
+          "body": ". Diastolic targets.** Systolic pressure confers the most cardiovascular risk; the change is to standing readings."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Focus goal on standing pressure.** Guiding treatment by standing pressure avoids symptomatic hypotension and fall risk (pp. 1222–1223, 1225). Titrating to upright readings keeps therapy as intensive as she tolerates."
+          "body": ". Goal based on standing pressure.** This is the recommended change."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Substitute a direct vasodilator.** Direct vasodilators like hydralazine worsen postural hypotension and cause reflex tachycardia. Clinicians avoid direct vasodilators in older adults except for resistant hypertension."
+          "body": ". Direct vasodilator.** Direct vasodilators are best avoided because of marked postural hypotension."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Base the blood pressure goal on standing readings when seated targets cause orthostasis.** Postural hypotension is a sustained drop of at least 20 mm Hg systolic or 10 mm Hg diastolic within three minutes of standing. Aggressive seated lowering is inappropriate when unavoidable orthostasis threatens falls.\n"
+        "text": "**When the seated target cannot be reached without postural hypotension, the goal moves to standing pressure.** Postural hypotension is the most common adverse effect of all antihypertensive classes; supine and upright readings are checked throughout, and aggressive therapy is not appropriate if it cannot be avoided.\n"
       },
       {
         "options": [
@@ -152168,7 +152165,7 @@
         ]
       },
       {
-        "text": "\nTrap: Slower titration fails when the seated target itself consistently triggers postural hypotension."
+        "text": "\nReference · Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 79, pp. 1222–1223, Table 79-3"
       }
     ],
     "content_changed": true
@@ -152543,7 +152540,7 @@
     "id": "mcq-e7b19e4e91bcb638b7e68eac",
     "sourceIndex": 1803,
     "kind": "practice",
-    "q": "A 78-year-old ambulatory, community-living man with stage 2 hypertension (148/82 mm Hg), diabetes, and preserved daily function is reviewing his blood pressure goal. What systolic target does the 2017 AHA/ACC guideline discussed in Hazzard recommend for ambulatory community-living older adults?",
+    "q": "A 78-year-old ambulatory, community-living man with hypertension (148/82 mm Hg), diabetes and preserved daily function asks what his systolic goal should be. Which goal is appropriate?",
     "o": [
       "Below 150 mm Hg, matching the prior JNC 8 older-adult target",
       "Below 140 mm Hg, matching the prior JNC 7 older-adult target",
@@ -152555,7 +152552,7 @@
       2
     ],
     "t": "Hazzard",
-    "explanation": "**Target a systolic pressure below 130 mm Hg for ambulatory community-living older adults.** Adjust the target for comorbidity and tolerance, using standing pressure to avoid orthostatic harm. Older goals of 140 or 150 mm Hg were superseded after SPRINT demonstrated reduced cardiovascular events and mortality.\n\n**A. Below 150 mm Hg (JNC 8).** The 150 mm Hg target came from 2014 guidance before SPRINT. Higher targets below 150 mm Hg no longer guide fit community-living adults.\n**B. Below 140 mm Hg (JNC 7).** A systolic goal below 140 mm Hg reflects older 2003 guidance. SPRINT's intensive arm outperformed the standard arm targeting below 140 mm Hg.\n**C. Below 130 mm Hg, individualized.** Ambulatory community-living older adults aim below 130 mm Hg as tolerated (pp. 1220, 1223–1225). Diabetes adds cardiovascular risk rather than relaxing this individualized systolic target.\n**D. Around 160 mm Hg intermediate.** A 160 mm Hg target is a temporary waypoint for severe elevations.\n\nTrap: Fit older adults with diabetes still aim below 130 mm Hg.",
+    "explanation": "**For ambulatory, community-living older adults the systolic goal is 130 mm Hg.** This followed SPRINT, in which intensive treatment in people 75 and older cut the primary cardiovascular outcome by 34% and mortality by 33%; earlier guidelines used 140 (JNC 7) and 150 (JNC 8).\n\n**A. Below 150.** This was the JNC 8 goal, before SPRINT.\n**B. Below 140.** This was the JNC 7 goal, before SPRINT.\n**C. Below 130, individualized.** This is the current goal for ambulatory, community-living older adults.\n**D. Around 160.** An intermediate goal of 160 applies to markedly elevated pressure without an emergency.\n\nReference · Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 79, pp. 1223–1224, Figure 79-2",
     "ref": "Hazzard Ch 79 — HYPERTENSION",
     "images": [],
     "topic": 19,
@@ -152564,46 +152561,46 @@
     "chapterTitle": "HYPERTENSION",
     "sourceType": "Hazzard practice",
     "sourceChecked": {
-      "release": "v369",
-      "route": "round5-audit",
+      "release": "v670",
+      "route": "fix70c-source-review",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed.",
-      "locator": "pp. 1220, 1223–1225, Fig. 79-2",
+      "locator": "pp. 1223–1224, Figure 79-2",
       "outcome": "VERIFIED",
-      "changedAt": "2026-11-30T07:00:00+00:00"
+      "changedAt": "2026-12-12T23:22:56+02:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Below 150 mm Hg (JNC 8).** The 150 mm Hg target came from 2014 guidance before SPRINT. Higher targets below 150 mm Hg no longer guide fit community-living adults."
+          "body": ". Below 150.** This was the JNC 8 goal, before SPRINT."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Below 140 mm Hg (JNC 7).** A systolic goal below 140 mm Hg reflects older 2003 guidance. SPRINT's intensive arm outperformed the standard arm targeting below 140 mm Hg."
+          "body": ". Below 140.** This was the JNC 7 goal, before SPRINT."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Below 130 mm Hg, individualized.** Ambulatory community-living older adults aim below 130 mm Hg as tolerated (pp. 1220, 1223–1225). Diabetes adds cardiovascular risk rather than relaxing this individualized systolic target."
+          "body": ". Below 130, individualized.** This is the current goal for ambulatory, community-living older adults."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Around 160 mm Hg intermediate.** A 160 mm Hg target is a temporary waypoint for severe elevations."
+          "body": ". Around 160.** An intermediate goal of 160 applies to markedly elevated pressure without an emergency."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Target a systolic pressure below 130 mm Hg for ambulatory community-living older adults.** Adjust the target for comorbidity and tolerance, using standing pressure to avoid orthostatic harm. Older goals of 140 or 150 mm Hg were superseded after SPRINT demonstrated reduced cardiovascular events and mortality.\n"
+        "text": "**For ambulatory, community-living older adults the systolic goal is 130 mm Hg.** This followed SPRINT, in which intensive treatment in people 75 and older cut the primary cardiovascular outcome by 34% and mortality by 33%; earlier guidelines used 140 (JNC 7) and 150 (JNC 8).\n"
       },
       {
         "options": [
@@ -152626,7 +152623,7 @@
         ]
       },
       {
-        "text": "\nTrap: Fit older adults with diabetes still aim below 130 mm Hg."
+        "text": "\nReference · Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 79, pp. 1223–1224, Figure 79-2"
       }
     ],
     "content_changed": true
@@ -152819,7 +152816,7 @@
     "id": "mcq-700a54841a0c7944134254e9",
     "sourceIndex": 1806,
     "kind": "practice",
-    "q": "An 81-year-old woman without acute symptoms or target-organ injury has an elevated clinic blood pressure immediately after walking to the office. Which diagnostic standard does Hazzard specify before confirming hypertension?",
+    "q": "An 81-year-old woman without symptoms or target-organ damage has a high clinic blood pressure just after walking to the office. What is needed before hypertension is diagnosed?",
     "o": [
       "Average at least three seated readings taken during the same clinic visit",
       "Average two seated readings across two visits after a two-minute rest",
@@ -152831,7 +152828,7 @@
       3
     ],
     "t": "Hazzard",
-    "explanation": "**Hypertension in older adults requires averaging nine readings across three visits or out-of-office monitoring.** Older adults show marked reading-to-reading blood pressure variability and frequent white-coat elevation. Standardized measurements require at least five minutes of seated rest with proper cuff sizing.\n\n**A. Three readings at one visit.** Readings from one visit cannot capture visit-to-visit variability or white-coat elevation.\n**B. Two readings across two visits.** Two readings across two visits meet general adult minimums, not older-adult standards.\n**C. Supine diastolic blood pressure.** Hypertension diagnosis relies on seated systolic and diastolic readings rather than supine diastolic values.\n**D. Nine readings or out-of-office monitoring.** Averaging nine standardized readings over three visits or using home monitoring confirms hypertension (pp. 1219, 1222).\n\nTrap: General adult minimums use two visits, whereas older adults require nine readings.",
+    "explanation": "**Hypertension should never be diagnosed from a single reading, especially in older people.** The diagnosis rests on the average of at least nine readings from three separate office visits, or on 24-hour ambulatory or home monitoring, each taken after at least 5 minutes seated.\n\n**A. Three readings, one visit.** One visit does not capture the greater variability of older people's pressure.\n**B. Two readings, two visits.** The standard is at least nine readings over three visits.\n**C. Supine diastolic readings.** Measurement is seated, and systolic pressure matters most.\n**D. Nine readings or out-of-office.** This is the diagnostic standard.\n\nReference · Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 79, pp. 1219, 1222",
     "ref": "Hazzard Ch 79 — HYPERTENSION",
     "images": [],
     "topic": 19,
@@ -152840,46 +152837,46 @@
     "chapterTitle": "HYPERTENSION",
     "sourceType": "Hazzard practice",
     "sourceChecked": {
-      "release": "v369",
-      "route": "round5-audit",
+      "release": "v670",
+      "route": "fix70c-source-review",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed.",
       "locator": "pp. 1219, 1222",
       "outcome": "VERIFIED",
-      "changedAt": "2026-11-30T07:00:00+00:00"
+      "changedAt": "2026-12-12T23:22:56+02:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Three readings at one visit.** Readings from one visit cannot capture visit-to-visit variability or white-coat elevation."
+          "body": ". Three readings, one visit.** One visit does not capture the greater variability of older people's pressure."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Two readings across two visits.** Two readings across two visits meet general adult minimums, not older-adult standards."
+          "body": ". Two readings, two visits.** The standard is at least nine readings over three visits."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Supine diastolic blood pressure.** Hypertension diagnosis relies on seated systolic and diastolic readings rather than supine diastolic values."
+          "body": ". Supine diastolic readings.** Measurement is seated, and systolic pressure matters most."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Nine readings or out-of-office monitoring.** Averaging nine standardized readings over three visits or using home monitoring confirms hypertension (pp. 1219, 1222)."
+          "body": ". Nine readings or out-of-office.** This is the diagnostic standard."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Hypertension in older adults requires averaging nine readings across three visits or out-of-office monitoring.** Older adults show marked reading-to-reading blood pressure variability and frequent white-coat elevation. Standardized measurements require at least five minutes of seated rest with proper cuff sizing.\n"
+        "text": "**Hypertension should never be diagnosed from a single reading, especially in older people.** The diagnosis rests on the average of at least nine readings from three separate office visits, or on 24-hour ambulatory or home monitoring, each taken after at least 5 minutes seated.\n"
       },
       {
         "options": [
@@ -152902,7 +152899,7 @@
         ]
       },
       {
-        "text": "\nTrap: General adult minimums use two visits, whereas older adults require nine readings."
+        "text": "\nReference · Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 79, pp. 1219, 1222"
       }
     ],
     "content_changed": true
@@ -152911,7 +152908,7 @@
     "id": "mcq-4f598f91d8b03b18446ff9d5",
     "sourceIndex": 1807,
     "kind": "practice",
-    "q": "An 80-year-old man with hypertension is evaluated for antihypertensive selection. In which coexisting clinical setting does Hazzard recommend including a beta-adrenergic receptor antagonist?",
+    "q": "An 80-year-old man with hypertension is being started on treatment. In which coexisting condition is a β-blocker appropriate?",
     "o": [
       "Coronary artery disease with prior myocardial infarction",
       "Lower urinary tract symptoms from prostatic hyperplasia",
@@ -152923,7 +152920,7 @@
       0
     ],
     "t": "Hazzard",
-    "explanation": "**Beta-blockers are reserved in older adults for compelling indications like prior myocardial infarction.** In adults aged 60 or older, beta-blockers provide weaker stroke protection and cause more metabolic and central nervous effects. Coronary artery disease and systolic heart failure justify their inclusion.\n\n**A. Coronary disease and prior infarction.** Secondary prevention after myocardial infarction and coronary disease are compelling beta-blocker indications (pp. 1225–1226).\n**B. Prostatic urinary tract symptoms.** Prostatic urinary symptoms favor an alpha-1 blocker rather than a beta-blocker.\n**C. Osteopenia with isolated systolic hypertension.** Isolated systolic hypertension with osteopenia favors a thiazide-type diuretic over a beta-blocker.\n**D. Diabetic proteinuria with claudication.** Diabetic proteinuria and peripheral arterial disease favor an ACE inhibitor or receptor blocker.\n\nTrap: Beta-blockers are common antihypertensives, yet older adults need a compelling indication.",
+    "explanation": "**β-Blockers are not first-line in people 60 and older unless there is a compelling indication.** They are reserved for secondary prevention after myocardial infarction or with coronary artery disease, or for some patients with systolic dysfunction.\n\n**A. Prior MI.** Post-infarction care is the compelling indication.\n**B. Prostatism.** Prostatism is the situation for an α1-blocker.\n**C. Isolated systolic hypertension.** Systolic hypertension favors a thiazide or calcium channel antagonist.\n**D. Diabetes and claudication.** Peripheral vascular disease and diabetes are situations to avoid or monitor β-blockers.\n\nReference · Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 79, pp. 1225–1226, Table 79-4",
     "ref": "Hazzard Ch 79 — HYPERTENSION",
     "images": [],
     "topic": 19,
@@ -152932,46 +152929,46 @@
     "chapterTitle": "HYPERTENSION",
     "sourceType": "Hazzard practice",
     "sourceChecked": {
-      "release": "v369",
-      "route": "round5-audit",
+      "release": "v670",
+      "route": "fix70c-source-review",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed.",
       "locator": "pp. 1225–1226, Table 79-4",
       "outcome": "VERIFIED",
-      "changedAt": "2026-11-30T07:00:00+00:00"
+      "changedAt": "2026-12-12T23:22:56+02:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Coronary disease and prior infarction.** Secondary prevention after myocardial infarction and coronary disease are compelling beta-blocker indications (pp. 1225–1226)."
+          "body": ". Prior MI.** Post-infarction care is the compelling indication."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Prostatic urinary tract symptoms.** Prostatic urinary symptoms favor an alpha-1 blocker rather than a beta-blocker."
+          "body": ". Prostatism.** Prostatism is the situation for an α1-blocker."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Osteopenia with isolated systolic hypertension.** Isolated systolic hypertension with osteopenia favors a thiazide-type diuretic over a beta-blocker."
+          "body": ". Isolated systolic hypertension.** Systolic hypertension favors a thiazide or calcium channel antagonist."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Diabetic proteinuria with claudication.** Diabetic proteinuria and peripheral arterial disease favor an ACE inhibitor or receptor blocker."
+          "body": ". Diabetes and claudication.** Peripheral vascular disease and diabetes are situations to avoid or monitor β-blockers."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Beta-blockers are reserved in older adults for compelling indications like prior myocardial infarction.** In adults aged 60 or older, beta-blockers provide weaker stroke protection and cause more metabolic and central nervous effects. Coronary artery disease and systolic heart failure justify their inclusion.\n"
+        "text": "**β-Blockers are not first-line in people 60 and older unless there is a compelling indication.** They are reserved for secondary prevention after myocardial infarction or with coronary artery disease, or for some patients with systolic dysfunction.\n"
       },
       {
         "options": [
@@ -152994,7 +152991,7 @@
         ]
       },
       {
-        "text": "\nTrap: Beta-blockers are common antihypertensives, yet older adults need a compelling indication."
+        "text": "\nReference · Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 79, pp. 1225–1226, Table 79-4"
       }
     ],
     "content_changed": true
@@ -153003,7 +153000,7 @@
     "id": "mcq-8c9797591f63ff3d23bc45b1",
     "sourceIndex": 1808,
     "kind": "practice",
-    "q": "An 85-year-old nursing-home resident with advanced Parkinson disease, dysphagia, recurrent aspiration pneumonia, and complete functional dependence has persistently elevated blood pressure. What does the 2017 AHA/ACC guideline cited in Hazzard recommend for older adults with a high burden of comorbidity and limited life expectancy?",
+    "q": "An 85-year-old nursing-home resident with advanced Parkinson disease, dysphagia, recurrent aspiration pneumonia and complete functional dependence has persistently elevated blood pressure. How should his blood pressure goal be set?",
     "o": [
       "Apply the ambulatory community-living systolic goal below 130 mm Hg",
       "Adopt a fixed systolic goal of 160 mm Hg for long-term care patients",
@@ -153015,7 +153012,7 @@
       2
     ],
     "t": "Hazzard",
-    "explanation": "**Use clinical judgment and patient-informed goals when comorbidity and limited survival are high.** The lower systolic goal below 130 mm Hg comes from SPRINT, which excluded nursing-home residents and patients with survival under three years. Weigh treatment benefits against pill burden, dysphagia, and postural hypotension.\n\n**A. Ambulatory systolic goal below 130.** Systolic goals below 130 mm Hg apply to ambulatory community-living older adults.\n**B. Fixed 160 target for long-term care.** A 160 mm Hg level is a temporary step, not a rule.\n**C. Clinical judgment in goals discussion.** Clinical judgment within a goals discussion balances prognosis, dysphagia, and treatment harms (pp. 1223–1224).\n**D. Stop all drugs on admission.** Blanket discontinuation upon admission ignores individual symptoms, vascular risks, and preferences. Medication reduction may still be appropriate after an individualized clinical review.\n\nTrap: Nursing-home care demands individualized goals rather than automatic stopping or a fixed 160.",
+    "explanation": "**With a high burden of comorbidity and limited life expectancy, the goal is set by clinical judgment.** The 130 mm Hg recommendation is for ambulatory, community-living older adults; for patients like him the guideline calls for a patient-informed discussion.\n\n**A. Below 130.** That goal is for ambulatory, community-living older adults.\n**B. Fixed 160.** 160 mm Hg is an intermediate goal for markedly raised pressure, not a fixed rule.\n**C. Judgment and shared goals.** This is the recommendation for high comorbidity and limited life expectancy.\n**D. Stop all drugs.** The recommendation is individualized judgment, not automatic withdrawal.\n\nReference · Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 79, p. 1223",
     "ref": "Hazzard Ch 79 — HYPERTENSION",
     "images": [],
     "topic": 28,
@@ -153024,46 +153021,46 @@
     "chapterTitle": "HYPERTENSION",
     "sourceType": "Hazzard practice",
     "sourceChecked": {
-      "release": "v369",
-      "route": "round5-audit",
+      "release": "v670",
+      "route": "fix70c-source-review",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed.",
-      "locator": "pp. 1223–1224",
+      "locator": "p. 1223",
       "outcome": "VERIFIED",
-      "changedAt": "2026-11-30T07:00:00+00:00"
+      "changedAt": "2026-12-12T23:22:56+02:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Ambulatory systolic goal below 130.** Systolic goals below 130 mm Hg apply to ambulatory community-living older adults."
+          "body": ". Below 130.** That goal is for ambulatory, community-living older adults."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Fixed 160 target for long-term care.** A 160 mm Hg level is a temporary step, not a rule."
+          "body": ". Fixed 160.** 160 mm Hg is an intermediate goal for markedly raised pressure, not a fixed rule."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Clinical judgment in goals discussion.** Clinical judgment within a goals discussion balances prognosis, dysphagia, and treatment harms (pp. 1223–1224)."
+          "body": ". Judgment and shared goals.** This is the recommendation for high comorbidity and limited life expectancy."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Stop all drugs on admission.** Blanket discontinuation upon admission ignores individual symptoms, vascular risks, and preferences. Medication reduction may still be appropriate after an individualized clinical review."
+          "body": ". Stop all drugs.** The recommendation is individualized judgment, not automatic withdrawal."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Use clinical judgment and patient-informed goals when comorbidity and limited survival are high.** The lower systolic goal below 130 mm Hg comes from SPRINT, which excluded nursing-home residents and patients with survival under three years. Weigh treatment benefits against pill burden, dysphagia, and postural hypotension.\n"
+        "text": "**With a high burden of comorbidity and limited life expectancy, the goal is set by clinical judgment.** The 130 mm Hg recommendation is for ambulatory, community-living older adults; for patients like him the guideline calls for a patient-informed discussion.\n"
       },
       {
         "options": [
@@ -153086,7 +153083,7 @@
         ]
       },
       {
-        "text": "\nTrap: Nursing-home care demands individualized goals rather than automatic stopping or a fixed 160."
+        "text": "\nReference · Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 79, p. 1223"
       }
     ],
     "content_changed": true
@@ -153095,9 +153092,9 @@
     "id": "mcq-56614f391c04935bca4dd3b1",
     "sourceIndex": 1809,
     "kind": "practice",
-    "q": "A 76-year-old community-living woman with hypertension, mild frailty, and slow gait speed tolerates an intensive systolic blood pressure regimen with seated pressure 118/68 mm Hg and standing pressure 114/66 mm Hg. Which SPRINT finding for participants aged 75 years and older matches Hazzard’s summary?",
+    "q": "A 76-year-old community-living woman with mild frailty and slow gait tolerates intensive blood pressure treatment. Which finding from the SPRINT participants aged 75 and older applies to her?",
     "o": [
-      "Cardiovascular and death benefits persisted despite frailty or slow gait",
+      "Cardiovascular and death benefits held regardless of gait speed",
       "Adjudicated probable dementia declined significantly at trial termination",
       "Injurious falls rose significantly in the intensive arm among frail adults",
       "Self-assessed quality of life worsened among participants with slow gait"
@@ -153107,7 +153104,7 @@
       0
     ],
     "t": "Hazzard",
-    "explanation": "**Intensive systolic lowering in SPRINT reduced cardiovascular events and death regardless of frailty.** Among community-living adults aged 75 or older, benefits held across frailty and gait-speed strata. Post-trial blood pressure drift eroded those gains over longer follow-up, showing sustained control matters.\n\n**A. Benefits persisted despite frailty.** Reductions in cardiovascular events and mortality persisted across frailty and slow-gait subgroups (p. 1223).\n**B. Probable dementia fell significantly.** Adjudicated probable dementia showed no statistically significant reduction at trial termination.\n**C. Injurious falls rose significantly.** Serious adverse events including injurious falls did not differ between treatment arms.\n**D. Quality of life worsened.** Self-rated quality of life did not worsen with intensive blood pressure lowering.",
+    "explanation": "**In SPRINT, the benefit of intensive treatment in people 75 and older held in the frail and the slow.** Intensive treatment reduced the cardiovascular outcome by 34% and mortality by 33%, with no difference for the frailest or those with impaired gait speed, and no difference in injurious falls or quality of life.\n\n**A. Benefit despite frailty.** The results did not differ for the frailest or those with slow gait.\n**B. Less dementia.** The 17% reduction in probable dementia did not reach statistical significance.\n**C. More injurious falls.** There was no difference in serious adverse events, including injurious falls.\n**D. Worse quality of life.** Self-assessed quality of life did not differ.\n\nReference · Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 79, p. 1223",
     "ref": "Hazzard 8e (marked) · p. 1223, SPRINT",
     "images": [],
     "topic": 19,
@@ -153118,46 +153115,46 @@
     "topics": [],
     "label": "Source: Hazzard 8e (marked) · p. 1223, SPRINT",
     "sourceChecked": {
-      "release": "v382",
-      "route": "v382-sources-current",
-      "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed.; SPRINT Final Report (NEJM, May 2021) & SPRINT Longer-Term Mortality (JAMA Cardiol, Nov 2022)",
-      "locator": "PMID 34010531 & PMID 36223105 (median 8.8-yr follow-up)",
+      "release": "v670",
+      "route": "fix70c-source-review",
+      "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed.",
+      "locator": "p. 1223",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-01T15:40:00+00:00"
+      "changedAt": "2026-12-12T23:22:56+02:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Benefits persisted despite frailty.** Reductions in cardiovascular events and mortality persisted across frailty and slow-gait subgroups (p. 1223)."
+          "body": ". Benefit despite frailty.** The results did not differ for the frailest or those with slow gait."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Probable dementia fell significantly.** Adjudicated probable dementia showed no statistically significant reduction at trial termination."
+          "body": ". Less dementia.** The 17% reduction in probable dementia did not reach statistical significance."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Injurious falls rose significantly.** Serious adverse events including injurious falls did not differ between treatment arms."
+          "body": ". More injurious falls.** There was no difference in serious adverse events, including injurious falls."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Quality of life worsened.** Self-rated quality of life did not worsen with intensive blood pressure lowering."
+          "body": ". Worse quality of life.** Self-assessed quality of life did not differ."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Intensive systolic lowering in SPRINT reduced cardiovascular events and death regardless of frailty.** Among community-living adults aged 75 or older, benefits held across frailty and gait-speed strata. Post-trial blood pressure drift eroded those gains over longer follow-up, showing sustained control matters.\n"
+        "text": "**In SPRINT, the benefit of intensive treatment in people 75 and older held in the frail and the slow.** Intensive treatment reduced the cardiovascular outcome by 34% and mortality by 33%, with no difference for the frailest or those with impaired gait speed, and no difference in injurious falls or quality of life.\n"
       },
       {
         "options": [
@@ -153178,6 +153175,9 @@
             0
           ]
         ]
+      },
+      {
+        "text": "\nReference · Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 79, p. 1223"
       }
     ],
     "content_changed": true
@@ -153186,7 +153186,7 @@
     "id": "mcq-2a07ceac01397e535007d327",
     "sourceIndex": 1810,
     "kind": "practice",
-    "q": "Chlorthalidone is being considered for hypertension in an older patient. How does Hazzard describe it in comparison with hydrochlorothiazide?",
+    "q": "Chlorthalidone is being chosen over hydrochlorothiazide for an older patient's hypertension. How do the two drugs compare?",
     "o": [
       "Lower potency and a shorter half-life",
       "Greater potency and a longer half-life",
@@ -153198,7 +153198,7 @@
       1
     ],
     "t": "Hazzard",
-    "explanation": "**Chlorthalidone has greater potency and a longer half-life than hydrochlorothiazide.** Usual daily chlorthalidone doses are smaller per milligram and provide sustained 24-hour blood pressure control. However, head-to-head trial data showed similar cardiovascular outcomes and slightly more hypokalemia with chlorthalidone.\n\n**A. Lower potency, shorter half-life.** Hydrochlorothiazide has lower milligram potency and a shorter half-life than chlorthalidone.\n**B. Greater potency, longer half-life.** Chlorthalidone achieves equivalent blood pressure lowering at smaller milligram doses (p. 1225).\n**C. Greater potency, shorter half-life.** Chlorthalidone indeed has greater potency, yet its half-life is longer than hydrochlorothiazide.\n**D. Lower potency, longer half-life.** Chlorthalidone has a longer half-life, yet its potency per milligram is greater.\n\nTrap: Pharmacologic potency and longer half-life did not translate into fewer cardiovascular events.",
+    "explanation": "**Chlorthalidone is the recommended thiazide-type diuretic.** It has greater potency and a longer half-life than hydrochlorothiazide, and when equipotent doses are compared the incidence of hypokalemia is comparable.\n\n**A. Less potent, shorter.** Both are reversed.\n**B. More potent, longer.** Chlorthalidone has greater potency and a longer half-life.\n**C. More potent, shorter.** Its half-life is longer.\n**D. Less potent, longer.** Its potency is greater.\n\nReference · Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 79, p. 1225",
     "ref": "Hazzard Ch 79 — HYPERTENSION",
     "images": [],
     "topic": 19,
@@ -153207,46 +153207,46 @@
     "chapterTitle": "HYPERTENSION",
     "sourceType": "Hazzard practice",
     "sourceChecked": {
-      "release": "v369",
-      "route": "round5-audit",
+      "release": "v670",
+      "route": "fix70c-source-review",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed.",
       "locator": "p. 1225",
       "outcome": "VERIFIED",
-      "changedAt": "2026-11-30T07:00:00+00:00"
+      "changedAt": "2026-12-12T23:22:56+02:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Lower potency, shorter half-life.** Hydrochlorothiazide has lower milligram potency and a shorter half-life than chlorthalidone."
+          "body": ". Less potent, shorter.** Both are reversed."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Greater potency, longer half-life.** Chlorthalidone achieves equivalent blood pressure lowering at smaller milligram doses (p. 1225)."
+          "body": ". More potent, longer.** Chlorthalidone has greater potency and a longer half-life."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Greater potency, shorter half-life.** Chlorthalidone indeed has greater potency, yet its half-life is longer than hydrochlorothiazide."
+          "body": ". More potent, shorter.** Its half-life is longer."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Lower potency, longer half-life.** Chlorthalidone has a longer half-life, yet its potency per milligram is greater."
+          "body": ". Less potent, longer.** Its potency is greater."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Chlorthalidone has greater potency and a longer half-life than hydrochlorothiazide.** Usual daily chlorthalidone doses are smaller per milligram and provide sustained 24-hour blood pressure control. However, head-to-head trial data showed similar cardiovascular outcomes and slightly more hypokalemia with chlorthalidone.\n"
+        "text": "**Chlorthalidone is the recommended thiazide-type diuretic.** It has greater potency and a longer half-life than hydrochlorothiazide, and when equipotent doses are compared the incidence of hypokalemia is comparable.\n"
       },
       {
         "options": [
@@ -153269,15 +153269,16 @@
         ]
       },
       {
-        "text": "\nTrap: Pharmacologic potency and longer half-life did not translate into fewer cardiovascular events."
+        "text": "\nReference · Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 79, p. 1225"
       }
-    ]
+    ],
+    "content_changed": true
   },
   {
     "id": "mcq-7d65ccd729c0f8ac8a37e020",
     "sourceIndex": 1811,
     "kind": "practice",
-    "q": "A 73-year-old woman with hypertension has persistently elevated clinic and home readings while taking daily celecoxib for knee osteoarthritis. Which statement reflects Hazzard’s evaluation guidance for potentially reversible contributors to elevated blood pressure?",
+    "q": "A 73-year-old woman with hypertension has persistently raised clinic and home readings while taking daily celecoxib for knee osteoarthritis. Which statement about reversible contributors is correct?",
     "o": [
       "Selective COX-2 inhibitors avoid the pressor effect of traditional NSAIDs",
       "Medication-induced causes account for over half of older-adult hypertension",
@@ -153289,7 +153290,7 @@
       3
     ],
     "t": "Hazzard",
-    "explanation": "**Corticosteroids and NSAIDs, including selective COX-2 inhibitors, raise blood pressure.** Every hypertension evaluation requires a full medication review for pressor drugs alongside screening for sleep apnea and renovascular clues. Stopping or reducing celecoxib may lower her blood pressure without adding an antihypertensive.\n\n**A. Selective COX-2 inhibitors spare BP.** Selective COX-2 inhibitors still raise blood pressure like traditional NSAIDs. Celecoxib is a likely reversible contributor to her elevated readings.\n**B. Drugs cause over half of cases.** Over 90% of older hypertensive patients have essential hypertension. Medication effects are important reversible contributors rather than the majority cause.\n**C. Defer review unless abrupt diastolic rise.** Every hypertension evaluation requires a medication review regardless of diastolic pattern.\n**D. COX-2 inhibitors and steroids raise BP.** Corticosteroids and all NSAIDs, including COX-2 inhibitors, can elevate blood pressure (p. 1222).\n\nTrap: Selective COX-2 inhibitors carry the same blood-pressure-raising risk as traditional NSAIDs.",
+    "explanation": "**A complete medication review is part of the evaluation of hypertension in older patients.** Corticosteroids and NSAIDs, including COX-2 inhibitors, can contribute to elevated blood pressure, although more than 90% of older hypertensive patients have essential hypertension.\n\n**A. COX-2 inhibitors spare BP.** COX-2 inhibitors are named among the drugs that raise blood pressure.\n**B. Drugs cause most cases.** More than 90% of older hypertensive patients have essential hypertension.\n**C. Review only for diastolic rise.** A complete medication review is warranted in every evaluation.\n**D. COX-2 inhibitors and steroids raise BP.** Both can contribute to elevated blood pressure.\n\nReference · Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 79, p. 1222",
     "ref": "Hazzard Ch 79 — HYPERTENSION",
     "images": [],
     "topic": 19,
@@ -153298,46 +153299,46 @@
     "chapterTitle": "HYPERTENSION",
     "sourceType": "Hazzard practice",
     "sourceChecked": {
-      "release": "v369",
-      "route": "round5-audit",
+      "release": "v670",
+      "route": "fix70c-source-review",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed.",
       "locator": "p. 1222",
       "outcome": "VERIFIED",
-      "changedAt": "2026-11-30T07:00:00+00:00"
+      "changedAt": "2026-12-12T23:22:56+02:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Selective COX-2 inhibitors spare BP.** Selective COX-2 inhibitors still raise blood pressure like traditional NSAIDs. Celecoxib is a likely reversible contributor to her elevated readings."
+          "body": ". COX-2 inhibitors spare BP.** COX-2 inhibitors are named among the drugs that raise blood pressure."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Drugs cause over half of cases.** Over 90% of older hypertensive patients have essential hypertension. Medication effects are important reversible contributors rather than the majority cause."
+          "body": ". Drugs cause most cases.** More than 90% of older hypertensive patients have essential hypertension."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Defer review unless abrupt diastolic rise.** Every hypertension evaluation requires a medication review regardless of diastolic pattern."
+          "body": ". Review only for diastolic rise.** A complete medication review is warranted in every evaluation."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". COX-2 inhibitors and steroids raise BP.** Corticosteroids and all NSAIDs, including COX-2 inhibitors, can elevate blood pressure (p. 1222)."
+          "body": ". COX-2 inhibitors and steroids raise BP.** Both can contribute to elevated blood pressure."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Corticosteroids and NSAIDs, including selective COX-2 inhibitors, raise blood pressure.** Every hypertension evaluation requires a full medication review for pressor drugs alongside screening for sleep apnea and renovascular clues. Stopping or reducing celecoxib may lower her blood pressure without adding an antihypertensive.\n"
+        "text": "**A complete medication review is part of the evaluation of hypertension in older patients.** Corticosteroids and NSAIDs, including COX-2 inhibitors, can contribute to elevated blood pressure, although more than 90% of older hypertensive patients have essential hypertension.\n"
       },
       {
         "options": [
@@ -153360,7 +153361,7 @@
         ]
       },
       {
-        "text": "\nTrap: Selective COX-2 inhibitors carry the same blood-pressure-raising risk as traditional NSAIDs."
+        "text": "\nReference · Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 79, p. 1222"
       }
     ],
     "content_changed": true
@@ -153381,7 +153382,7 @@
       0
     ],
     "t": "Hazzard",
-    "explanation": "**Stage 2 hypertension typically starts with a low-dose thiazide plus an ACE inhibitor.** Two low-dose agents control blood pressure better with fewer side effects than one high-dose drug. Check standing blood pressure during gradual titration, preferably using a single-pill combination.\n\n**A. Thiazide plus an ACE inhibitor.** A thiazide plus an ACE inhibitor provides complementary once-daily blood-pressure lowering (p. 1225). ACE inhibitors also help offset thiazide-induced potassium loss without central sedation.\n**B. Thiazide plus a beta-blocker.** Beta-blockers are not first-line without coronary disease, prior infarction, or heart failure. Older trials also showed weaker stroke protection with beta-blockers than first-line agents.\n**C. Thiazide plus centrally acting agent.** Centrally acting drugs like clonidine cause sedation and risk rebound hypertensive crisis.\n**D. Thiazide plus a direct vasodilator.** Direct vasodilators cause marked orthostatic hypotension, reflex tachycardia, and fluid retention. Hydralazine and minoxidil are reserved for resistant hypertension, not initial combination therapy.\n\nTrap: Beta-blockers are familiar pairings, yet they require a specific cardiac indication after 60.",
+    "explanation": "**Stage 2 hypertension needs two drugs from the start.** Most often one is a thiazide-type diuretic and the second is chosen for a compelling indication or for synergy, for example an ACE inhibitor; starting doses are reduced and titration is gradual.\n\n**A. Thiazide plus ACE inhibitor.** This is the usual synergistic pair.\n**B. Thiazide plus β-blocker.** β-Blockers are not first-line after 60 without a compelling indication.\n**C. Thiazide plus central agent.** Centrally acting drugs are best avoided because of sedation.\n**D. Thiazide plus direct vasodilator.** Direct vasodilators are best avoided because of marked postural hypotension.\n\nReference · Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 79, p. 1225",
     "ref": "Hazzard Ch 79 — HYPERTENSION",
     "images": [],
     "topic": 19,
@@ -153390,46 +153391,46 @@
     "chapterTitle": "HYPERTENSION",
     "sourceType": "Hazzard practice",
     "sourceChecked": {
-      "release": "v369",
-      "route": "round5-audit",
+      "release": "v670",
+      "route": "fix70c-source-review",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed.",
       "locator": "p. 1225",
       "outcome": "VERIFIED",
-      "changedAt": "2026-11-30T07:00:00+00:00"
+      "changedAt": "2026-12-12T23:22:56+02:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Thiazide plus an ACE inhibitor.** A thiazide plus an ACE inhibitor provides complementary once-daily blood-pressure lowering (p. 1225). ACE inhibitors also help offset thiazide-induced potassium loss without central sedation."
+          "body": ". Thiazide plus ACE inhibitor.** This is the usual synergistic pair."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Thiazide plus a beta-blocker.** Beta-blockers are not first-line without coronary disease, prior infarction, or heart failure. Older trials also showed weaker stroke protection with beta-blockers than first-line agents."
+          "body": ". Thiazide plus β-blocker.** β-Blockers are not first-line after 60 without a compelling indication."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Thiazide plus centrally acting agent.** Centrally acting drugs like clonidine cause sedation and risk rebound hypertensive crisis."
+          "body": ". Thiazide plus central agent.** Centrally acting drugs are best avoided because of sedation."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Thiazide plus a direct vasodilator.** Direct vasodilators cause marked orthostatic hypotension, reflex tachycardia, and fluid retention. Hydralazine and minoxidil are reserved for resistant hypertension, not initial combination therapy."
+          "body": ". Thiazide plus direct vasodilator.** Direct vasodilators are best avoided because of marked postural hypotension."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Stage 2 hypertension typically starts with a low-dose thiazide plus an ACE inhibitor.** Two low-dose agents control blood pressure better with fewer side effects than one high-dose drug. Check standing blood pressure during gradual titration, preferably using a single-pill combination.\n"
+        "text": "**Stage 2 hypertension needs two drugs from the start.** Most often one is a thiazide-type diuretic and the second is chosen for a compelling indication or for synergy, for example an ACE inhibitor; starting doses are reduced and titration is gradual.\n"
       },
       {
         "options": [
@@ -153452,7 +153453,7 @@
         ]
       },
       {
-        "text": "\nTrap: Beta-blockers are familiar pairings, yet they require a specific cardiac indication after 60."
+        "text": "\nReference · Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 79, p. 1225"
       }
     ]
   },
@@ -153460,7 +153461,7 @@
     "id": "mcq-bd220ca7ca24b1b0156ceadf",
     "sourceIndex": 1813,
     "kind": "practice",
-    "q": "An 82-year-old woman with dementia sometimes refuses tablets. After the team adjusts medication administration, she willingly accepts oral treatment. Persistent hypertension requires treatment; a thiazide previously caused hyponatremia, and there is no cardiac indication for a beta-blocker. Renal function and potassium are normal. Which class is the most appropriate initial choice among these options according to Hazzard?",
+    "q": "An 82-year-old woman with dementia now accepts oral medication. Her hypertension needs treatment; a thiazide previously caused hyponatremia, and she has no cardiac indication for a β-blocker. Renal function and potassium are normal. Which class is the most appropriate first choice?",
     "o": [
       "A centrally acting antihypertensive such as clonidine",
       "An ACE inhibitor such as lisinopril",
@@ -153472,7 +153473,7 @@
       1
     ],
     "t": "Hazzard",
-    "explanation": "**An ACE inhibitor is first-line when a thiazide is excluded and kidneys are normal.** ACE inhibitors, ARBs, and dihydropyridine calcium-channel blockers lack central nervous system side effects and are dosed once daily. Check potassium, creatinine, and standing pressure after initiation.\n\n**A. Centrally acting agent like clonidine.** Centrally acting drugs cause sedation and risk rebound hypertension if doses are missed.\n**B. ACE inhibitor like lisinopril.** Lisinopril offers once-daily first-line control without central nervous system sedation (pp. 1225–1226). Normal renal function and potassium allow safe initiation with routine lab monitoring.\n**C. Beta-blocker like metoprolol.** Beta-blockers are not first-line after age 60 without a compelling cardiac indication.\n**D. Direct vasodilator like hydralazine.** Direct vasodilators cause marked postural hypotension and require frequent daily dosing. Clinicians reserve hydralazine for resistant hypertension rather than initial geriatric therapy.\n\nTrap: Thiazide intolerance leaves other first-line classes open rather than forcing second-line agents.",
+    "explanation": "**ACE inhibitors and ARBs are choices for initial therapy.** They have no central nervous system or metabolic side effects; centrally acting drugs and direct vasodilators are best avoided in older patients, and β-blockers need a compelling indication.\n\n**A. Clonidine.** Centrally acting drugs are best avoided because of sedation.\n**B. ACE inhibitor.** An ACE inhibitor is an initial choice without CNS effects.\n**C. β-Blocker.** Without a compelling indication, β-blockers are not first-line after 60.\n**D. Hydralazine.** Direct vasodilators are best avoided because of marked postural hypotension.\n\nReference · Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 79, pp. 1225–1226, Table 79-4",
     "ref": "Hazzard Ch 79 — HYPERTENSION",
     "images": [],
     "topic": 19,
@@ -153481,46 +153482,46 @@
     "chapterTitle": "HYPERTENSION",
     "sourceType": "Hazzard practice",
     "sourceChecked": {
-      "release": "v369",
-      "route": "round5-audit",
+      "release": "v670",
+      "route": "fix70c-source-review",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed.",
       "locator": "pp. 1225–1226, Table 79-4",
       "outcome": "VERIFIED",
-      "changedAt": "2026-11-30T07:00:00+00:00"
+      "changedAt": "2026-12-12T23:22:56+02:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Centrally acting agent like clonidine.** Centrally acting drugs cause sedation and risk rebound hypertension if doses are missed."
+          "body": ". Clonidine.** Centrally acting drugs are best avoided because of sedation."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". ACE inhibitor like lisinopril.** Lisinopril offers once-daily first-line control without central nervous system sedation (pp. 1225–1226). Normal renal function and potassium allow safe initiation with routine lab monitoring."
+          "body": ". ACE inhibitor.** An ACE inhibitor is an initial choice without CNS effects."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Beta-blocker like metoprolol.** Beta-blockers are not first-line after age 60 without a compelling cardiac indication."
+          "body": ". β-Blocker.** Without a compelling indication, β-blockers are not first-line after 60."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Direct vasodilator like hydralazine.** Direct vasodilators cause marked postural hypotension and require frequent daily dosing. Clinicians reserve hydralazine for resistant hypertension rather than initial geriatric therapy."
+          "body": ". Hydralazine.** Direct vasodilators are best avoided because of marked postural hypotension."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**An ACE inhibitor is first-line when a thiazide is excluded and kidneys are normal.** ACE inhibitors, ARBs, and dihydropyridine calcium-channel blockers lack central nervous system side effects and are dosed once daily. Check potassium, creatinine, and standing pressure after initiation.\n"
+        "text": "**ACE inhibitors and ARBs are choices for initial therapy.** They have no central nervous system or metabolic side effects; centrally acting drugs and direct vasodilators are best avoided in older patients, and β-blockers need a compelling indication.\n"
       },
       {
         "options": [
@@ -153543,15 +153544,16 @@
         ]
       },
       {
-        "text": "\nTrap: Thiazide intolerance leaves other first-line classes open rather than forcing second-line agents."
+        "text": "\nReference · Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 79, pp. 1225–1226, Table 79-4"
       }
-    ]
+    ],
+    "content_changed": true
   },
   {
     "id": "mcq-587a66507712957a38af1bdc",
     "sourceIndex": 1814,
     "kind": "practice",
-    "q": "A 75-year-old man with hypertension, impaired glucose tolerance, and BPH takes chlorthalidone 25 mg daily and tamsulosin 0.4 mg daily. Blood pressure is 146/84 mm Hg seated with mild dizziness on standing; he reports disruptive nocturia and serum potassium is 3.4 mEq/L with normal creatinine. Which medication adjustment aligns with Hazzard’s drug-class guidance?",
+    "q": "A 75-year-old man with hypertension, impaired glucose tolerance and BPH takes chlorthalidone 25 mg and tamsulosin 0.4 mg daily. He is 146/84 mm Hg seated with mild dizziness on standing, has disruptive nocturia, and his potassium is 3.4 mEq/L. Which change is appropriate?",
     "o": [
       "Increase chlorthalidone to reach systolic goal and add potassium supplements",
       "Switch chlorthalidone to a beta-blocker as first-line geriatric monotherapy",
@@ -153563,7 +153565,7 @@
       3
     ],
     "t": "Hazzard",
-    "explanation": "**When thiazide side effects limit dosing, lower the thiazide and add an ACE inhibitor.** Checking supine and standing blood pressure is essential first when standing dizziness is present. Combining a lower diuretic dose with an ACE inhibitor preserves control while reducing nocturia and hypokalemia.\n\n**A. Increase chlorthalidone, add potassium.** Raising chlorthalidone worsens dose-related hypokalemia, nocturia, glucose intolerance, and standing dizziness. Potassium supplements address only electrolyte loss while ignoring other side effects.\n**B. Switch to beta-blocker monotherapy.** Beta-blockers are not first-line geriatric antihypertensives without a compelling cardiac indication.\n**C. Switch to centrally acting drug.** Centrally acting agents cause sedation and orthostatic hypotension in older patients.\n**D. Lower chlorthalidone, add ACE inhibitor.** Lowering chlorthalidone reduces nocturia and potassium loss while an ACE inhibitor lowers pressure (pp. 1223, 1225–1226).\n\nTrap: Adding potassium and raising chlorthalidone worsens nocturia, glucose intolerance, and orthostatic dizziness.",
+    "explanation": "**Thiazide side effects are dose-related, so a lower dose plus a second drug keeps control with fewer effects.** Hypokalemia, impaired glucose tolerance and urinary frequency are uncommon at lower doses, low doses of two agents can be combined, and supine and upright pressures guide the plan.\n\n**A. More chlorthalidone.** A higher dose adds to the hypokalemia, glucose intolerance and urinary frequency.\n**B. β-Blocker monotherapy.** β-Blockers are not monotherapy for uncomplicated hypertension and are avoided with glucose intolerance.\n**C. Central agent.** Centrally acting drugs are best avoided because of sedation.\n**D. Lower thiazide, add ACE inhibitor.** This keeps control while reducing the thiazide's side effects.\n\nReference · Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 79, pp. 1222, 1225–1226, Tables 79-3 and 79-4",
     "ref": "Hazzard Ch 79 — HYPERTENSION",
     "images": [],
     "topic": 19,
@@ -153572,46 +153574,46 @@
     "chapterTitle": "HYPERTENSION",
     "sourceType": "Hazzard practice",
     "sourceChecked": {
-      "release": "v369",
-      "route": "round5-audit",
+      "release": "v670",
+      "route": "fix70c-source-review",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed.",
-      "locator": "pp. 1223, 1225–1226, Tables 79-3 and 79-4",
+      "locator": "pp. 1222, 1225–1226, Tables 79-3 and 79-4",
       "outcome": "VERIFIED",
-      "changedAt": "2026-11-30T07:00:00+00:00"
+      "changedAt": "2026-12-12T23:22:56+02:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Increase chlorthalidone, add potassium.** Raising chlorthalidone worsens dose-related hypokalemia, nocturia, glucose intolerance, and standing dizziness. Potassium supplements address only electrolyte loss while ignoring other side effects."
+          "body": ". More chlorthalidone.** A higher dose adds to the hypokalemia, glucose intolerance and urinary frequency."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Switch to beta-blocker monotherapy.** Beta-blockers are not first-line geriatric antihypertensives without a compelling cardiac indication."
+          "body": ". β-Blocker monotherapy.** β-Blockers are not monotherapy for uncomplicated hypertension and are avoided with glucose intolerance."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Switch to centrally acting drug.** Centrally acting agents cause sedation and orthostatic hypotension in older patients."
+          "body": ". Central agent.** Centrally acting drugs are best avoided because of sedation."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Lower chlorthalidone, add ACE inhibitor.** Lowering chlorthalidone reduces nocturia and potassium loss while an ACE inhibitor lowers pressure (pp. 1223, 1225–1226)."
+          "body": ". Lower thiazide, add ACE inhibitor.** This keeps control while reducing the thiazide's side effects."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**When thiazide side effects limit dosing, lower the thiazide and add an ACE inhibitor.** Checking supine and standing blood pressure is essential first when standing dizziness is present. Combining a lower diuretic dose with an ACE inhibitor preserves control while reducing nocturia and hypokalemia.\n"
+        "text": "**Thiazide side effects are dose-related, so a lower dose plus a second drug keeps control with fewer effects.** Hypokalemia, impaired glucose tolerance and urinary frequency are uncommon at lower doses, low doses of two agents can be combined, and supine and upright pressures guide the plan.\n"
       },
       {
         "options": [
@@ -153634,7 +153636,7 @@
         ]
       },
       {
-        "text": "\nTrap: Adding potassium and raising chlorthalidone worsens nocturia, glucose intolerance, and orthostatic dizziness."
+        "text": "\nReference · Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 79, pp. 1222, 1225–1226, Tables 79-3 and 79-4"
       }
     ],
     "content_changed": true
@@ -153655,7 +153657,7 @@
       1
     ],
     "t": "Hazzard",
-    "explanation": "**Stopping the thiazide and replacing potassium resolves both volume-related orthostasis and hypokalemia.** Her blood pressure drops 30/10 mm Hg on standing, meeting orthostatic hypotension criteria after a fall. Recheck electrolytes, creatinine, and standing pressure because continuing the ACE inhibitor can push potassium upward.\n\n**A. Move all drugs to bedtime.** Bedtime dosing leaves the diuretic, potassium loss, and total load unchanged. Neither her orthostatic drop nor her hypokalemia is corrected by timing.\n**B. Stop HCTZ, replace potassium, recheck.** Stopping hydrochlorothiazide removes the cause of both volume depletion and hypokalemia (pp. 1222–1223, 1225–1226). Repeat potassium, creatinine, and standing blood pressure after starting potassium replacement.\n**C. Stop lisinopril, keep hydrochlorothiazide.** Keeping hydrochlorothiazide perpetuates both volume-related orthostasis and renal potassium wasting. Stopping lisinopril also removes the drug that helps retain potassium.\n**D. Stop amlodipine, switch to ARB.** Swapping lisinopril for an ARB leaves the potassium-wasting thiazide untouched. Amlodipine does not explain her low serum potassium of 3.3 mmol/L.\n\nTrap: Changing dosing time or swapping renin-angiotensin drugs leaves the culprit thiazide active.",
+    "explanation": "**The thiazide explains both problems.** Thiazide-type diuretics cause metabolic abnormalities, especially hypokalemia, and like all antihypertensives can cause postural hypotension, which her 30 mm Hg fall on standing shows; stopping it, correcting potassium and rechecking standing pressure address both.\n\n**A. All drugs at bedtime.** Timing does not remove the cause of either problem.\n**B. Stop thiazide, replace potassium.** This removes the drug behind both the hypokalemia and the volume-related fall.\n**C. Stop the ACE inhibitor.** This keeps the potassium-losing drug and removes one that raises potassium.\n**D. Stop amlodipine, switch to ARB.** This leaves the thiazide, the cause of her hypokalemia.\n\nReference · Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 79, pp. 1222–1223, 1225–1226, Table 79-4",
     "ref": "Hazzard Ch 79 — HYPERTENSION",
     "images": [],
     "topic": 4,
@@ -153664,46 +153666,46 @@
     "chapterTitle": "HYPERTENSION",
     "sourceType": "Hazzard practice",
     "sourceChecked": {
-      "release": "v369",
-      "route": "round5-audit",
+      "release": "v670",
+      "route": "fix70c-source-review",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed.",
       "locator": "pp. 1222–1223, 1225–1226, Table 79-4",
       "outcome": "VERIFIED",
-      "changedAt": "2026-11-30T07:00:00+00:00"
+      "changedAt": "2026-12-12T23:22:56+02:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Move all drugs to bedtime.** Bedtime dosing leaves the diuretic, potassium loss, and total load unchanged. Neither her orthostatic drop nor her hypokalemia is corrected by timing."
+          "body": ". All drugs at bedtime.** Timing does not remove the cause of either problem."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Stop HCTZ, replace potassium, recheck.** Stopping hydrochlorothiazide removes the cause of both volume depletion and hypokalemia (pp. 1222–1223, 1225–1226). Repeat potassium, creatinine, and standing blood pressure after starting potassium replacement."
+          "body": ". Stop thiazide, replace potassium.** This removes the drug behind both the hypokalemia and the volume-related fall."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Stop lisinopril, keep hydrochlorothiazide.** Keeping hydrochlorothiazide perpetuates both volume-related orthostasis and renal potassium wasting. Stopping lisinopril also removes the drug that helps retain potassium."
+          "body": ". Stop the ACE inhibitor.** This keeps the potassium-losing drug and removes one that raises potassium."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Stop amlodipine, switch to ARB.** Swapping lisinopril for an ARB leaves the potassium-wasting thiazide untouched. Amlodipine does not explain her low serum potassium of 3.3 mmol/L."
+          "body": ". Stop amlodipine, switch to ARB.** This leaves the thiazide, the cause of her hypokalemia."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Stopping the thiazide and replacing potassium resolves both volume-related orthostasis and hypokalemia.** Her blood pressure drops 30/10 mm Hg on standing, meeting orthostatic hypotension criteria after a fall. Recheck electrolytes, creatinine, and standing pressure because continuing the ACE inhibitor can push potassium upward.\n"
+        "text": "**The thiazide explains both problems.** Thiazide-type diuretics cause metabolic abnormalities, especially hypokalemia, and like all antihypertensives can cause postural hypotension, which her 30 mm Hg fall on standing shows; stopping it, correcting potassium and rechecking standing pressure address both.\n"
       },
       {
         "options": [
@@ -153726,7 +153728,7 @@
         ]
       },
       {
-        "text": "\nTrap: Changing dosing time or swapping renin-angiotensin drugs leaves the culprit thiazide active."
+        "text": "\nReference · Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 79, pp. 1222–1223, 1225–1226, Table 79-4"
       }
     ],
     "content_changed": true
@@ -153827,7 +153829,7 @@
     "id": "mcq-81f6b10f34574870d54e9243",
     "sourceIndex": 1817,
     "kind": "practice",
-    "q": "A 79-year-old woman with hypertension has maintained blood pressure below her individualized goal on stable therapy after achieving sustained weight loss and dietary sodium reduction. What does Hazzard recommend regarding her ongoing pharmacotherapy?",
+    "q": "A 79-year-old woman with hypertension has stayed below her goal on stable therapy after sustained weight loss and less dietary sodium. What should be done about her medication?",
     "o": [
       "Maintain the stable drug regimen unchanged to preserve cardiovascular benefit",
       "Relax dietary sodium restriction now that readings remain steadily below goal",
@@ -153839,7 +153841,7 @@
       3
     ],
     "t": "Hazzard",
-    "explanation": "**Reassess ongoing drug need via monitored dose reduction after successful lifestyle change.** Older adults who achieve sustained weight loss and sodium reduction often tolerate tapering or withdrawal under supervision. Trials such as TONE and OPTIMISE show many older patients maintain control on reduced regimens.\n\n**A. Maintain stable regimen unchanged.** Leaving therapy unexamined skips periodic reassessment and risks overtreatment. Continued unnecessary medication increases postural hypotension risk after lifestyle success.\n**B. Relax dietary sodium restriction.** Dietary sodium restriction is what keeps her blood pressure controlled. Relaxing sodium limits raises blood pressure and prevents safe tapering.\n**C. Switch to a beta-blocker.** Beta-blockers are not first-line in older adults without a cardiac indication. Switching drug classes fails to test whether medication is still needed.\n**D. Dose reduction or monitored withdrawal.** Supervised tapering or withdrawal assesses whether lifestyle gains suffice alone (pp. 1224–1225). Home and clinic readings guide restarting therapy if pressure rises.\n\nTrap: Control on medication does not prove lifelong need after successful lifestyle changes.",
+    "explanation": "**Once patients are at target on stable therapy, the need for treatment should be reassessed periodically.** Many tolerate dose reduction or discontinuation under carefully monitored withdrawal, especially after successful lifestyle change; in TONE, sodium restriction and weight loss cut the need to restart treatment by 30%.\n\n**A. Keep unchanged.** The need for continued treatment should be reassessed.\n**B. Relax sodium restriction.** Lifestyle change is what makes reducing the drug possible.\n**C. Switch to β-blocker.** Without a compelling indication, β-blockers are not first-line.\n**D. Reduce or withdraw with monitoring.** Many patients tolerate this, especially after lifestyle success.\n\nReference · Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 79, p. 1224",
     "ref": "Hazzard Ch 79 — HYPERTENSION",
     "images": [],
     "topic": 19,
@@ -153848,46 +153850,46 @@
     "chapterTitle": "HYPERTENSION",
     "sourceType": "Hazzard practice",
     "sourceChecked": {
-      "release": "v369",
-      "route": "round5-audit",
+      "release": "v670",
+      "route": "fix70c-source-review",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed.",
-      "locator": "pp. 1224–1225, Table 79-3",
+      "locator": "p. 1224",
       "outcome": "VERIFIED",
-      "changedAt": "2026-11-30T07:00:00+00:00"
+      "changedAt": "2026-12-12T23:22:56+02:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Maintain stable regimen unchanged.** Leaving therapy unexamined skips periodic reassessment and risks overtreatment. Continued unnecessary medication increases postural hypotension risk after lifestyle success."
+          "body": ". Keep unchanged.** The need for continued treatment should be reassessed."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Relax dietary sodium restriction.** Dietary sodium restriction is what keeps her blood pressure controlled. Relaxing sodium limits raises blood pressure and prevents safe tapering."
+          "body": ". Relax sodium restriction.** Lifestyle change is what makes reducing the drug possible."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Switch to a beta-blocker.** Beta-blockers are not first-line in older adults without a cardiac indication. Switching drug classes fails to test whether medication is still needed."
+          "body": ". Switch to β-blocker.** Without a compelling indication, β-blockers are not first-line."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Dose reduction or monitored withdrawal.** Supervised tapering or withdrawal assesses whether lifestyle gains suffice alone (pp. 1224–1225). Home and clinic readings guide restarting therapy if pressure rises."
+          "body": ". Reduce or withdraw with monitoring.** Many patients tolerate this, especially after lifestyle success."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Reassess ongoing drug need via monitored dose reduction after successful lifestyle change.** Older adults who achieve sustained weight loss and sodium reduction often tolerate tapering or withdrawal under supervision. Trials such as TONE and OPTIMISE show many older patients maintain control on reduced regimens.\n"
+        "text": "**Once patients are at target on stable therapy, the need for treatment should be reassessed periodically.** Many tolerate dose reduction or discontinuation under carefully monitored withdrawal, especially after successful lifestyle change; in TONE, sodium restriction and weight loss cut the need to restart treatment by 30%.\n"
       },
       {
         "options": [
@@ -153910,7 +153912,7 @@
         ]
       },
       {
-        "text": "\nTrap: Control on medication does not prove lifelong need after successful lifestyle changes."
+        "text": "\nReference · Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 79, p. 1224"
       }
     ],
     "content_changed": true
@@ -175004,7 +175006,7 @@
     "id": "mcq-816a79a1791517b190352ff2",
     "sourceIndex": 2049,
     "kind": "practice",
-    "q": "A woman treated for hypertension develops hyponatremia and hypokalemia. Which drug class is linked to this pattern in Hazzard’s table of antihypertensive medications for older adults?",
+    "q": "A woman treated for hypertension develops hyponatremia and hypokalemia. Which drug class most likely explains this pattern?",
     "o": [
       "Treatment with angiotensin-converting enzyme inhibitors",
       "Treatment with thiazide-type diuretic medications",
@@ -175016,7 +175018,7 @@
       1
     ],
     "t": "Hazzard",
-    "explanation": "**Hyponatremia combined with hypokalemia points specifically to a thiazide-type diuretic.** Thiazides can also cause urinary frequency, hyperuricemia, gout, and impaired glucose tolerance, especially at higher doses. In contrast, renin-angiotensin blockers raise potassium and calcium-channel antagonists have no metabolic effects.\n\n**A. ACE inhibitors.** ACE inhibitors cause hyperkalemia rather than hypokalemia. Dry cough is their other characteristic adverse effect.\n**B. Thiazide-type diuretics.** Thiazide diuretics commonly cause hypokalemia and can trigger hyponatremia (pp. 1225–1226). Hyponatremia is a key reason to avoid thiazides or monitor sodium.\n**C. Calcium channel antagonists.** Calcium channel antagonists have no metabolic electrolyte effects. Dihydropyridines cause ankle edema, while verapamil and diltiazem cause constipation or block.\n**D. Angiotensin receptor blockers.** Angiotensin receptor blockers tend to raise serum potassium, not lower it.\n\nTrap: Renin-angiotensin blockers cause hyperkalemia, whereas low potassium with low sodium indicates thiazides.",
+    "explanation": "**Thiazide-type diuretics cause metabolic abnormalities, especially hypokalemia, and need monitoring for hyponatremia.** ACE inhibitors and ARBs cause hyperkalemia, and calcium channel antagonists have no metabolic effects.\n\n**A. ACE inhibitors.** ACE inhibitors cause hyperkalemia and cough.\n**B. Thiazide-type diuretics.** Hypokalemia is their main metabolic effect, and hyponatremia calls for monitoring.\n**C. Calcium channel antagonists.** They lack metabolic effects.\n**D. ARBs.** ARBs share the hyperkalemia of ACE inhibitors.\n\nReference · Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 79, p. 1226, Table 79-4",
     "ref": "Hazzard Ch 79 — HYPERTENSION",
     "images": [],
     "topic": 4,
@@ -175025,46 +175027,46 @@
     "chapterTitle": "HYPERTENSION",
     "sourceType": "Hazzard practice",
     "sourceChecked": {
-      "release": "v369",
-      "route": "round5-audit",
+      "release": "v670",
+      "route": "fix70c-source-review",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed.",
-      "locator": "pp. 1225–1226, Table 79-4",
+      "locator": "p. 1226, Table 79-4",
       "outcome": "VERIFIED",
-      "changedAt": "2026-11-30T07:00:00+00:00"
+      "changedAt": "2026-12-12T23:22:56+02:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". ACE inhibitors.** ACE inhibitors cause hyperkalemia rather than hypokalemia. Dry cough is their other characteristic adverse effect."
+          "body": ". ACE inhibitors.** ACE inhibitors cause hyperkalemia and cough."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Thiazide-type diuretics.** Thiazide diuretics commonly cause hypokalemia and can trigger hyponatremia (pp. 1225–1226). Hyponatremia is a key reason to avoid thiazides or monitor sodium."
+          "body": ". Thiazide-type diuretics.** Hypokalemia is their main metabolic effect, and hyponatremia calls for monitoring."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Calcium channel antagonists.** Calcium channel antagonists have no metabolic electrolyte effects. Dihydropyridines cause ankle edema, while verapamil and diltiazem cause constipation or block."
+          "body": ". Calcium channel antagonists.** They lack metabolic effects."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Angiotensin receptor blockers.** Angiotensin receptor blockers tend to raise serum potassium, not lower it."
+          "body": ". ARBs.** ARBs share the hyperkalemia of ACE inhibitors."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Hyponatremia combined with hypokalemia points specifically to a thiazide-type diuretic.** Thiazides can also cause urinary frequency, hyperuricemia, gout, and impaired glucose tolerance, especially at higher doses. In contrast, renin-angiotensin blockers raise potassium and calcium-channel antagonists have no metabolic effects.\n"
+        "text": "**Thiazide-type diuretics cause metabolic abnormalities, especially hypokalemia, and need monitoring for hyponatremia.** ACE inhibitors and ARBs cause hyperkalemia, and calcium channel antagonists have no metabolic effects.\n"
       },
       {
         "options": [
@@ -175087,9 +175089,10 @@
         ]
       },
       {
-        "text": "\nTrap: Renin-angiotensin blockers cause hyperkalemia, whereas low potassium with low sodium indicates thiazides."
+        "text": "\nReference · Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 79, p. 1226, Table 79-4"
       }
-    ]
+    ],
+    "content_changed": true
   },
   {
     "id": "mcq-6e71cc845e6f544e27735f4c",
