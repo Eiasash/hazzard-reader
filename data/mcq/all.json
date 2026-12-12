@@ -21386,19 +21386,19 @@
     "id": "mcq-c7013f855357a7a5236ccd7f",
     "sourceIndex": 263,
     "kind": "practice",
-    "q": "Hazzard describes increasing difficulty focusing on near targets beginning around age 45. Which mechanism accounts for this age-related loss of accommodation?",
+    "q": "A 50-year-old notices growing difficulty focusing on near print since about age 45. What causes this loss of accommodation?",
     "o": [
-      "Reduced pupil size and reduced light transmission impair near accommodation.",
-      "Reduced lens flexibility and reduced ciliary muscle tone impair near accommodation.",
-      "Macular degeneration and loss of central retinal fixation impair near accommodation.",
-      "Peripheral visual-field loss and reduced obstacle detection impair near accommodation."
+      "Smaller pupils and less light through the eye",
+      "A stiffer lens and weaker ciliary muscle tone",
+      "Macular damage with loss of central fixation",
+      "Peripheral field loss with poor obstacle detection"
     ],
     "c": 1,
     "accepted": [
       1
     ],
     "t": "Hazzard",
-    "explanation": "**Presbyopia stems from declining crystalline lens flexibility and ciliary muscle tone around age 45.** Positive converging lenses readily compensate for this age-related loss of near accommodation.\n\n**A. Pupil size and light.** Pupillary miosis reduces low-contrast acuity and dark adaptation rather than near accommodation.\n**B. Lens and ciliary changes.** Stiffening of the crystalline lens and weaker ciliary tone impair near focusing (p. 471).\n**C. Macular degeneration.** Macular degeneration causes central blind spots and distorted vision rather than midlife accommodation loss.\n**D. Peripheral field loss.** Peripheral field constriction reflects optic neuropathy or brain injury rather than near lens focusing.\n\nTrap: Pupil constriction dims night vision, whereas presbyopia stems from lens stiffening.",
+    "explanation": "**Accommodation depends on a flexible crystalline lens and the ciliary muscle; with age, from about 45, the lens loses flexibility and the muscle loses tone.** Plus lenses in bifocals or reading glasses compensate.\n\n**A. Smaller pupils.** These explain loss of low-contrast acuity.\n**B. Stiff lens, weak muscle.** This explains loss of accommodation.\n**C. Macular damage.** This is a disease, not the normal change of aging.\n**D. Field loss.** Field loss does not affect focusing.\n\nReference · Hazzard 8e, Ch. 33, p. 471, Table 33-1.",
     "ref": "Hazzard 8e, chapter 33, p471, Table 33-1.",
     "images": [],
     "topic": 37,
@@ -21407,12 +21407,12 @@
     "chapterTitle": "Low Vision: Assessment and Rehabilitation",
     "sourceType": "Hazzard practice",
     "sourceChecked": {
-      "release": "v435",
-      "route": "section-I-recheck",
-      "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed.",
+      "release": "v671",
+      "route": "fix70a-book-check",
+      "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 33",
       "locator": "p. 471, Table 33-1",
       "outcome": "VERIFIED",
-      "changedAt": "2026-11-27T22:02:11+00:00"
+      "changedAt": "2026-12-12T22:40:00+02:00"
     },
     "label": "Source: Hazzard 8e · 471, Table 33-1",
     "optionRationales": [
@@ -21420,34 +21420,34 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Pupil size and light.** Pupillary miosis reduces low-contrast acuity and dark adaptation rather than near accommodation."
+          "body": ". Smaller pupils.** These explain loss of low-contrast acuity."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Lens and ciliary changes.** Stiffening of the crystalline lens and weaker ciliary tone impair near focusing (p. 471)."
+          "body": ". Stiff lens, weak muscle.** This explains loss of accommodation."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Macular degeneration.** Macular degeneration causes central blind spots and distorted vision rather than midlife accommodation loss."
+          "body": ". Macular damage.** This is a disease, not the normal change of aging."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Peripheral field loss.** Peripheral field constriction reflects optic neuropathy or brain injury rather than near lens focusing."
+          "body": ". Field loss.** Field loss does not affect focusing."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Presbyopia stems from declining crystalline lens flexibility and ciliary muscle tone around age 45.** Positive converging lenses readily compensate for this age-related loss of near accommodation.\n"
+        "text": "**Accommodation depends on a flexible crystalline lens and the ciliary muscle; with age, from about 45, the lens loses flexibility and the muscle loses tone.** Plus lenses in bifocals or reading glasses compensate.\n"
       },
       {
         "options": [
@@ -21470,7 +21470,7 @@
         ]
       },
       {
-        "text": "\nTrap: Pupil constriction dims night vision, whereas presbyopia stems from lens stiffening."
+        "text": "\nReference · Hazzard 8e, Ch. 33, p. 471, Table 33-1."
       }
     ],
     "content_changed": true
@@ -21479,19 +21479,19 @@
     "id": "mcq-d36a24c3b9e02d84571b3ca0",
     "sourceIndex": 264,
     "kind": "practice",
-    "q": "A patient has undergone removal of the lens during cataract surgery. According to Hazzard, what is the principal means of optical correction after removal?",
+    "q": "A patient has had the lens removed during cataract surgery. How is the optical loss mainly corrected?",
     "o": [
-      "Fitting an external contact lens",
-      "Implanting an intraocular lens",
-      "Fitting corrective eyeglasses",
-      "Training compensatory eye movements"
+      "An external contact lens",
+      "An intraocular lens implant",
+      "Corrective eyeglasses",
+      "Training in eye movements"
     ],
     "c": 1,
     "accepted": [
       1
     ],
     "t": "Hazzard",
-    "explanation": "**Implanting an intraocular lens inside the capsule is the principal correction after cataract extraction.** Intraocular lenses restore internal refractive power and improve visual acuity in over 95% of cases. Eyeglasses or contact lenses serve only as occasional aphakic substitutes.\n\n**A. External contact lens.** Aphakic contact lenses are reserved for rare cases where intraocular placement fails.\n**B. Intraocular lens implant.** An intraocular lens in the remaining capsule provides primary refractive correction (p. 474).\n**C. Corrective eyeglasses.** Thick aphakic glasses serve only when intraocular implants are not feasible.\n**D. Compensatory eye movements.** Oculomotor scanning trains adaptation to visual field cuts rather than lens absence.\n\nTrap: Reading glasses after surgery treat presbyopia, not the missing natural lens.",
+    "explanation": "**Correction after lens removal is provided primarily through intraocular lens implants, and only occasionally through eyeglasses or contact lenses.** Surgery with implantation improves function and usually restores normal acuity.\n\n**A. Contact lens.** This is an occasional alternative.\n**B. Implant.** This is the primary correction.\n**C. Eyeglasses.** This is an occasional alternative.\n**D. Eye movements.** Training does not replace the lens's focusing power.\n\nReference · Hazzard 8e, Ch. 33, p. 474.",
     "ref": "Hazzard Ch 33 — LOW VISION: ASSESSMENT AND REHABILITATION",
     "images": [],
     "topic": 37,
@@ -21500,46 +21500,46 @@
     "chapterTitle": "LOW VISION: ASSESSMENT AND REHABILITATION",
     "sourceType": "Hazzard practice",
     "sourceChecked": {
-      "release": "v435",
-      "route": "section-I-recheck",
-      "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed.",
+      "release": "v671",
+      "route": "fix70a-book-check",
+      "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 33",
       "locator": "p. 474",
       "outcome": "VERIFIED",
-      "changedAt": "2026-10-11T17:02:00.731168+03:00"
+      "changedAt": "2026-12-12T22:40:00+02:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". External contact lens.** Aphakic contact lenses are reserved for rare cases where intraocular placement fails."
+          "body": ". Contact lens.** This is an occasional alternative."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Intraocular lens implant.** An intraocular lens in the remaining capsule provides primary refractive correction (p. 474)."
+          "body": ". Implant.** This is the primary correction."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Corrective eyeglasses.** Thick aphakic glasses serve only when intraocular implants are not feasible."
+          "body": ". Eyeglasses.** This is an occasional alternative."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Compensatory eye movements.** Oculomotor scanning trains adaptation to visual field cuts rather than lens absence."
+          "body": ". Eye movements.** Training does not replace the lens's focusing power."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Implanting an intraocular lens inside the capsule is the principal correction after cataract extraction.** Intraocular lenses restore internal refractive power and improve visual acuity in over 95% of cases. Eyeglasses or contact lenses serve only as occasional aphakic substitutes.\n"
+        "text": "**Correction after lens removal is provided primarily through intraocular lens implants, and only occasionally through eyeglasses or contact lenses.** Surgery with implantation improves function and usually restores normal acuity.\n"
       },
       {
         "options": [
@@ -21562,9 +21562,10 @@
         ]
       },
       {
-        "text": "\nTrap: Reading glasses after surgery treat presbyopia, not the missing natural lens."
+        "text": "\nReference · Hazzard 8e, Ch. 33, p. 474."
       }
-    ]
+    ],
+    "content_changed": true
   },
   {
     "id": "mcq-77053831d3b420e052be4b21",
@@ -24604,19 +24605,19 @@
     "id": "mcq-0d6283b336c45ebe8a92dd4b",
     "sourceIndex": 412,
     "kind": "practice",
-    "q": "A 78-year-old man reports gradually reduced visual acuity, marked sensitivity to glare, altered color perception, loss of contrast sensitivity, and a mild myopic shift. Which age-related ocular condition best accounts for this clinical presentation?",
+    "q": "A 78-year-old man has gradually reduced acuity, marked glare sensitivity, altered color perception, loss of contrast and a mild myopic shift. What is the most likely cause?",
     "o": [
-      "Age-related cataract",
-      "Age-related macular degeneration",
+      "Cataract",
+      "Macular degeneration",
       "Diabetic retinopathy",
-      "Chronic open-angle glaucoma"
+      "Open-angle glaucoma"
     ],
     "c": 0,
     "accepted": [
       0
     ],
     "t": "Hazzard",
-    "explanation": "**Cataract causes gradual acuity loss, glare sensitivity, reduced contrast, color changes, and myopic shift.** Opacification of the crystalline lens scatters incoming light before it reaches the retina. Nuclear lens sclerosis increases refractive power, occasionally creating transient near-focus improvement.\n\n**A. Age-related cataract.** Progressive lens clouding scatters light and produces glare, contrast loss, and myopic shift (pp. 473–474).\n**B. Age-related macular degeneration.** Macular degeneration damages central photoreceptors and causes wavy distortion rather than myopic shift.\n**C. Diabetic retinopathy.** Retinal microvascular disease causes fluctuating macular edema or sudden vitreous hemorrhage. Diabetic retinopathy spares lens clarity and does not produce myopic shift.\n**D. Chronic open-angle glaucoma.** Chronic glaucoma narrows peripheral visual fields while sparing central acuity and lens clarity early.\n\nTrap: Metamorphopsia and dense central scotomas indicate macular degeneration rather than lens cataract.",
+    "explanation": "**Cataract is a gradual opacity of the lens that interferes with the passage of light, causing reduced acuity, light scatter, glare sensitivity, altered color perception, loss of contrast and possible myopia.**\n\n**A. Cataract.** The combination fits cataract.\n**B. Macular degeneration.** It causes central field loss and distortion.\n**C. Diabetic retinopathy.** It causes scattered scotomas and fluctuating vision.\n**D. Glaucoma.** It causes peripheral field loss.\n\nReference · Hazzard 8e, Ch. 33, pp. 473–474, Table 33-2.",
     "ref": "Hazzard Ch 33 — LOW VISION: ASSESSMENT AND REHABILITATION",
     "images": [],
     "topic": 37,
@@ -24625,46 +24626,46 @@
     "chapterTitle": "LOW VISION: ASSESSMENT AND REHABILITATION",
     "sourceType": "Hazzard practice",
     "sourceChecked": {
-      "release": "v367",
-      "route": "full-treatment-r3",
-      "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed.",
+      "release": "v671",
+      "route": "fix70a-book-check",
+      "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 33",
       "locator": "pp. 473–474",
       "outcome": "VERIFIED",
-      "changedAt": "2026-11-30T03:30:00+00:00"
+      "changedAt": "2026-12-12T22:40:00+02:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Age-related cataract.** Progressive lens clouding scatters light and produces glare, contrast loss, and myopic shift (pp. 473–474)."
+          "body": ". Cataract.** The combination fits cataract."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Age-related macular degeneration.** Macular degeneration damages central photoreceptors and causes wavy distortion rather than myopic shift."
+          "body": ". Macular degeneration.** It causes central field loss and distortion."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Diabetic retinopathy.** Retinal microvascular disease causes fluctuating macular edema or sudden vitreous hemorrhage. Diabetic retinopathy spares lens clarity and does not produce myopic shift."
+          "body": ". Diabetic retinopathy.** It causes scattered scotomas and fluctuating vision."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Chronic open-angle glaucoma.** Chronic glaucoma narrows peripheral visual fields while sparing central acuity and lens clarity early."
+          "body": ". Glaucoma.** It causes peripheral field loss."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Cataract causes gradual acuity loss, glare sensitivity, reduced contrast, color changes, and myopic shift.** Opacification of the crystalline lens scatters incoming light before it reaches the retina. Nuclear lens sclerosis increases refractive power, occasionally creating transient near-focus improvement.\n"
+        "text": "**Cataract is a gradual opacity of the lens that interferes with the passage of light, causing reduced acuity, light scatter, glare sensitivity, altered color perception, loss of contrast and possible myopia.**\n"
       },
       {
         "options": [
@@ -24687,7 +24688,7 @@
         ]
       },
       {
-        "text": "\nTrap: Metamorphopsia and dense central scotomas indicate macular degeneration rather than lens cataract."
+        "text": "\nReference · Hazzard 8e, Ch. 33, pp. 473–474, Table 33-2."
       }
     ],
     "content_changed": true
@@ -27627,19 +27628,19 @@
     "id": "mcq-bab3f8613fd50257cd211d2c",
     "sourceIndex": 445,
     "kind": "practice",
-    "q": "A 75-year-old man is diagnosed with bilateral advanced age-related macular degeneration. Which pattern of daily-life visual impairment is most characteristic of this condition?",
+    "q": "A 75-year-old man has advanced macular degeneration in both eyes. Which daily-life problem is most typical?",
     "o": [
-      "Central scotomas and metamorphopsia impairing reading and face recognition",
-      "Progressive peripheral field restriction causing sudden startle by passersby",
-      "Homonymous hemianopsia with unilateral visual neglect during grooming",
-      "Sudden smoky vision or a dropped veil from recurrent vitreous hemorrhage"
+      "Central scotomas and distortion impairing reading",
+      "Narrowed side vision, with people appearing suddenly",
+      "Loss of half the field with neglect while grooming",
+      "Sudden smoky vision or a veil from bleeding"
     ],
     "c": 0,
     "accepted": [
       0
     ],
     "t": "Hazzard",
-    "explanation": "**Advanced macular degeneration causes central scotomas and metamorphopsia that impair reading and face recognition.** Loss of macular cones also reduces contrast sensitivity and depth perception. Recognizing these daily-life patterns guides targeted rehabilitation beyond the eye diagnosis.\n\n**A. Central scotomas impairing reading and faces.** Central macular damage disrupts print reading, face recognition, and household contrast tasks (pp.473–474).\n**B. Peripheral constriction causing startle reactions.** Progressive peripheral restriction with sudden startle from passersby is classic for chronic glaucoma.\n**C. Homonymous hemianopsia with unilateral neglect.** Postchiasmatic field cuts and unilateral neglect during grooming follow cerebral stroke or trauma.\n**D. Smoky vision from vitreous hemorrhage.** Abrupt smoky vision or a dropped veil signals vitreous bleeding in diabetic retinopathy.\n\nTrap: Macular degeneration impairs central reading and face recognition while leaving peripheral navigation intact.",
+    "explanation": "**Macular degeneration may cause metamorphopsia and dense central scotomas, with loss of acuity and contrast; in daily life this impairs reading print and recognizing faces.**\n\n**A. Central scotomas.** This is typical of macular degeneration.\n**B. Narrowed side vision.** This fits glaucoma.\n**C. Half-field loss.** This fits brain injury or stroke.\n**D. Smoky vision.** This fits hemorrhage in diabetic retinopathy.\n\nReference · Hazzard 8e, Ch. 33, p. 473, Table 33-2.",
     "ref": "Hazzard 8e (marked) · pp.473–474",
     "images": [],
     "topic": 37,
@@ -27649,46 +27650,46 @@
     "sourceType": "Hazzard practice",
     "label": "Source: Hazzard 8e (marked) · pp.473–474",
     "sourceChecked": {
-      "release": "v367",
-      "route": "full-treatment-r3",
-      "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed.",
-      "locator": "pp. 473–474",
+      "release": "v671",
+      "route": "fix70a-book-check",
+      "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 33",
+      "locator": "p. 473",
       "outcome": "VERIFIED",
-      "changedAt": "2026-11-30T03:30:00+00:00"
+      "changedAt": "2026-12-12T22:40:00+02:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Central scotomas impairing reading and faces.** Central macular damage disrupts print reading, face recognition, and household contrast tasks (pp.473–474)."
+          "body": ". Central scotomas.** This is typical of macular degeneration."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Peripheral constriction causing startle reactions.** Progressive peripheral restriction with sudden startle from passersby is classic for chronic glaucoma."
+          "body": ". Narrowed side vision.** This fits glaucoma."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Homonymous hemianopsia with unilateral neglect.** Postchiasmatic field cuts and unilateral neglect during grooming follow cerebral stroke or trauma."
+          "body": ". Half-field loss.** This fits brain injury or stroke."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Smoky vision from vitreous hemorrhage.** Abrupt smoky vision or a dropped veil signals vitreous bleeding in diabetic retinopathy."
+          "body": ". Smoky vision.** This fits hemorrhage in diabetic retinopathy."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Advanced macular degeneration causes central scotomas and metamorphopsia that impair reading and face recognition.** Loss of macular cones also reduces contrast sensitivity and depth perception. Recognizing these daily-life patterns guides targeted rehabilitation beyond the eye diagnosis.\n"
+        "text": "**Macular degeneration may cause metamorphopsia and dense central scotomas, with loss of acuity and contrast; in daily life this impairs reading print and recognizing faces.**\n"
       },
       {
         "options": [
@@ -27711,7 +27712,7 @@
         ]
       },
       {
-        "text": "\nTrap: Macular degeneration impairs central reading and face recognition while leaving peripheral navigation intact."
+        "text": "\nReference · Hazzard 8e, Ch. 33, p. 473, Table 33-2."
       }
     ],
     "content_changed": true
@@ -28001,17 +28002,17 @@
     "kind": "practice",
     "q": "A 72-year-old with macular degeneration has a persistent central scotoma and useful peripheral vision. What should a low-vision therapist teach to improve reading?",
     "o": [
-      "Enlarge print and practice using an eccentric fixation point",
-      "Use a distance telescope and fixate centrally on individual letters",
-      "Reduce print size to fit each line inside the central field",
-      "Use prism correction to align the two central fixation points"
+      "Enlarged print and an eccentric fixation point",
+      "A distance telescope with central fixation",
+      "Smaller print that fits in the central field",
+      "Prisms to align the central fixation points"
     ],
     "c": 0,
     "accepted": [
       0
     ],
     "t": "Hazzard",
-    "explanation": "**Enlarging print and practicing eccentric fixation restores reading in patients with central scotomas.** Magnification compensates for lower spatial resolution in undamaged extrafoveal retina. Training coordinates preferred retinal locus fixation with controlled eye-head movements.\n\n**A. Enlarge print with eccentric fixation.** Magnification compensates for reduced eccentric acuity while eccentric viewing bypasses the blind spot (p. 482).\n**B. Distance telescope and central fixation.** Distance telescopes serve distant spotting, and central fixation aims letters into the scotoma.\n**C. Reduce print size for center.** Shrinking print raises resolution demands and makes text illegible inside a central scotoma.\n**D. Prism alignment of central fixation.** Prisms correct double vision or shift peripheral fields but cannot restore macular photoreceptors.\n\nTrap: Shrinking print helps severe tunnel vision with intact acuity, not central macular scotomas.",
+    "explanation": "**Most readers develop a preferred retinal locus, an eccentric undamaged area that takes over fixation, and may need instruction in using it with magnification to compensate for acuity loss.**\n\n**A. Enlarged print, eccentric point.** This is the reading strategy.\n**B. Telescope, central fixation.** Central fixation falls in the scotoma, and telescopes are for distance.\n**C. Smaller print.** Acuity loss calls for magnification.\n**D. Prisms.** Prisms are used to expand the field, not for scotomas.\n\nReference · Hazzard 8e, Ch. 33, p. 482.",
     "ref": "Hazzard Ch 33 — LOW VISION: ASSESSMENT AND REHABILITATION",
     "images": [],
     "topic": 37,
@@ -28020,46 +28021,46 @@
     "chapterTitle": "LOW VISION: ASSESSMENT AND REHABILITATION",
     "sourceType": "Hazzard practice",
     "sourceChecked": {
-      "release": "v367",
-      "route": "full-treatment-r3",
-      "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed.",
+      "release": "v671",
+      "route": "fix70a-book-check",
+      "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 33",
       "locator": "p. 482",
       "outcome": "VERIFIED",
-      "changedAt": "2026-11-30T03:30:00+00:00"
+      "changedAt": "2026-12-12T22:40:00+02:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Enlarge print with eccentric fixation.** Magnification compensates for reduced eccentric acuity while eccentric viewing bypasses the blind spot (p. 482)."
+          "body": ". Enlarged print, eccentric point.** This is the reading strategy."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Distance telescope and central fixation.** Distance telescopes serve distant spotting, and central fixation aims letters into the scotoma."
+          "body": ". Telescope, central fixation.** Central fixation falls in the scotoma, and telescopes are for distance."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Reduce print size for center.** Shrinking print raises resolution demands and makes text illegible inside a central scotoma."
+          "body": ". Smaller print.** Acuity loss calls for magnification."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Prism alignment of central fixation.** Prisms correct double vision or shift peripheral fields but cannot restore macular photoreceptors."
+          "body": ". Prisms.** Prisms are used to expand the field, not for scotomas."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Enlarging print and practicing eccentric fixation restores reading in patients with central scotomas.** Magnification compensates for lower spatial resolution in undamaged extrafoveal retina. Training coordinates preferred retinal locus fixation with controlled eye-head movements.\n"
+        "text": "**Most readers develop a preferred retinal locus, an eccentric undamaged area that takes over fixation, and may need instruction in using it with magnification to compensate for acuity loss.**\n"
       },
       {
         "options": [
@@ -28082,9 +28083,10 @@
         ]
       },
       {
-        "text": "\nTrap: Shrinking print helps severe tunnel vision with intact acuity, not central macular scotomas."
+        "text": "\nReference · Hazzard 8e, Ch. 33, p. 482."
       }
-    ]
+    ],
+    "content_changed": true
   },
   {
     "id": "mcq-a41137559e41d3ccae4315c6",
@@ -44875,19 +44877,19 @@
     "id": "mcq-5b13e8a36f37d7675386033a",
     "sourceIndex": 633,
     "kind": "practice",
-    "q": "Which pattern of visual impairment is characteristic of age-related macular degeneration in Hazzard?",
+    "q": "Which pattern of visual loss is typical of macular degeneration?",
     "o": [
-      "Central visual field loss with reduced contrast sensitivity",
-      "Peripheral visual field loss with optic disc degeneration",
-      "Lens-opacity-related visual loss with increased light scatter",
-      "Hemifield visual loss following injury to the brain"
+      "Central field loss with reduced contrast",
+      "Peripheral field loss with optic disc damage",
+      "Light scatter from a cloudy lens",
+      "Half-field loss after brain injury"
     ],
     "c": 0,
     "accepted": [
       0
     ],
     "t": "Hazzard",
-    "explanation": "**Age-related macular degeneration causes central visual field loss, metamorphopsia, and reduced contrast sensitivity.** Central macular damage impairs reading print, recognizing faces, and judging depth cues. Peripheral orientation vision typically remains intact for navigating familiar rooms.\n\n**A. Central field and contrast loss.** Macular injury produces central scotomas, wavy distortion, and impaired contrast and color perception (p. 473).\n**B. Peripheral loss from optic damage.** Optic disc cupping and progressive peripheral field constriction characterize chronic glaucoma.\n**C. Lens opacity with light scatter.** Crystalline lens clouding with intraocular glare and light scatter describes age-related cataract.\n**D. Hemifield loss from brain injury.** Homonymous hemianopsia results from postchiasmatic injury to the central visual pathway. Stroke or brain trauma produces vertical-meridian field cuts rather than macular scotomas.\n\nTrap: Macular degeneration causes missing letters or wavy lines rather than a black circle.",
+    "explanation": "**Loss of the central visual field in macular degeneration causes loss of acuity and contrast sensitivity.**\n\n**A. Central loss.** This is the pattern.\n**B. Peripheral loss.** This fits glaucoma.\n**C. Light scatter.** This fits cataract.\n**D. Half-field loss.** This fits brain injury or stroke.\n\nReference · Hazzard 8e, Ch. 33, p. 473, Table 33-2.",
     "ref": "Hazzard Ch 33 — LOW VISION: ASSESSMENT AND REHABILITATION",
     "images": [],
     "topic": 37,
@@ -44896,46 +44898,46 @@
     "chapterTitle": "LOW VISION: ASSESSMENT AND REHABILITATION",
     "sourceType": "Hazzard practice",
     "sourceChecked": {
-      "release": "v435",
-      "route": "section-I-recheck",
-      "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed.",
+      "release": "v671",
+      "route": "fix70a-book-check",
+      "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 33",
       "locator": "p. 473",
       "outcome": "VERIFIED",
-      "changedAt": "2026-10-11T17:02:00.731168+03:00"
+      "changedAt": "2026-12-12T22:40:00+02:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Central field and contrast loss.** Macular injury produces central scotomas, wavy distortion, and impaired contrast and color perception (p. 473)."
+          "body": ". Central loss.** This is the pattern."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Peripheral loss from optic damage.** Optic disc cupping and progressive peripheral field constriction characterize chronic glaucoma."
+          "body": ". Peripheral loss.** This fits glaucoma."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Lens opacity with light scatter.** Crystalline lens clouding with intraocular glare and light scatter describes age-related cataract."
+          "body": ". Light scatter.** This fits cataract."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Hemifield loss from brain injury.** Homonymous hemianopsia results from postchiasmatic injury to the central visual pathway. Stroke or brain trauma produces vertical-meridian field cuts rather than macular scotomas."
+          "body": ". Half-field loss.** This fits brain injury or stroke."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Age-related macular degeneration causes central visual field loss, metamorphopsia, and reduced contrast sensitivity.** Central macular damage impairs reading print, recognizing faces, and judging depth cues. Peripheral orientation vision typically remains intact for navigating familiar rooms.\n"
+        "text": "**Loss of the central visual field in macular degeneration causes loss of acuity and contrast sensitivity.**\n"
       },
       {
         "options": [
@@ -44958,27 +44960,28 @@
         ]
       },
       {
-        "text": "\nTrap: Macular degeneration causes missing letters or wavy lines rather than a black circle."
+        "text": "\nReference · Hazzard 8e, Ch. 33, p. 473, Table 33-2."
       }
-    ]
+    ],
+    "content_changed": true
   },
   {
     "id": "mcq-4144f7fef9e166f1aa853a6b",
     "sourceIndex": 634,
     "kind": "practice",
-    "q": "After medical treatment for bilateral age-related macular degeneration, a 76-year-old woman continues to have a dense central scotoma and slow reading. During low-vision therapy, she is trained to use a preferred retinal locus (PRL). What is the functional purpose of this technique?",
+    "q": "After treatment for bilateral macular degeneration, a 76-year-old woman has a dense central scotoma and reads slowly. She is trained to use a preferred retinal locus. What is its purpose?",
     "o": [
-      "Shift fixation to an undamaged eccentric retinal area",
-      "Expand the outer peripheral field using base-out prisms",
-      "Restore photoreceptor function within the central fovea",
-      "Reduce intraocular light scatter from anterior media"
+      "To move fixation to an undamaged eccentric area",
+      "To widen the peripheral field with prisms",
+      "To restore photoreceptors in the fovea",
+      "To reduce light scatter in the front of the eye"
     ],
     "c": 0,
     "accepted": [
       0
     ],
     "t": "Hazzard",
-    "explanation": "**Preferred retinal locus training shifts fixation from a damaged fovea to healthy eccentric retina.** Straight-ahead gaze lands inside a central scotoma in bilateral macular degeneration. Pairing eccentric viewing with magnification and eye-head coordination restores reading accuracy.\n\n**A. Eccentric retinal fixation shift.** Eccentric viewing directs images onto undamaged extrafoveal retina as a new fixation point (p. 482).\n**B. Base-out prism field expansion.** Field-expansion prisms shift peripheral images inward for patients with restricted peripheral vision. Glaucoma or homonymous hemianopsia calls for field expansion rather than eccentric viewing.\n**C. Foveal photoreceptor restoration.** Eccentric viewing is a behavioral adaptation and cannot regenerate scarred foveal cones.\n**D. Anterior media scatter reduction.** Intraocular light scatter arises from anterior opacities such as cataract rather than macular scars.\n\nTrap: Patients often form an eccentric locus spontaneously yet still need training to read.",
+    "explanation": "**The preferred retinal locus is an area that takes over fixation in an eccentric, undamaged part of the retina after a central scotoma develops.**\n\n**A. Eccentric fixation.** This is its purpose.\n**B. Prisms.** Base-out prisms expand a restricted field.\n**C. Restore fovea.** Training does not restore damaged cells.\n**D. Light scatter.** Scatter comes from cloudy media such as cataract.\n\nReference · Hazzard 8e, Ch. 33, pp. 473, 482.",
     "ref": "Hazzard Ch 33 — LOW VISION: ASSESSMENT AND REHABILITATION",
     "images": [],
     "topic": 37,
@@ -44987,46 +44990,46 @@
     "chapterTitle": "LOW VISION: ASSESSMENT AND REHABILITATION",
     "sourceType": "Hazzard practice",
     "sourceChecked": {
-      "release": "v367",
-      "route": "full-treatment-r3",
-      "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed.",
+      "release": "v671",
+      "route": "fix70a-book-check",
+      "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 33",
       "locator": "p. 482",
       "outcome": "VERIFIED",
-      "changedAt": "2026-11-30T03:30:00+00:00"
+      "changedAt": "2026-12-12T22:40:00+02:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Eccentric retinal fixation shift.** Eccentric viewing directs images onto undamaged extrafoveal retina as a new fixation point (p. 482)."
+          "body": ". Eccentric fixation.** This is its purpose."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Base-out prism field expansion.** Field-expansion prisms shift peripheral images inward for patients with restricted peripheral vision. Glaucoma or homonymous hemianopsia calls for field expansion rather than eccentric viewing."
+          "body": ". Prisms.** Base-out prisms expand a restricted field."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Foveal photoreceptor restoration.** Eccentric viewing is a behavioral adaptation and cannot regenerate scarred foveal cones."
+          "body": ". Restore fovea.** Training does not restore damaged cells."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Anterior media scatter reduction.** Intraocular light scatter arises from anterior opacities such as cataract rather than macular scars."
+          "body": ". Light scatter.** Scatter comes from cloudy media such as cataract."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Preferred retinal locus training shifts fixation from a damaged fovea to healthy eccentric retina.** Straight-ahead gaze lands inside a central scotoma in bilateral macular degeneration. Pairing eccentric viewing with magnification and eye-head coordination restores reading accuracy.\n"
+        "text": "**The preferred retinal locus is an area that takes over fixation in an eccentric, undamaged part of the retina after a central scotoma develops.**\n"
       },
       {
         "options": [
@@ -45049,7 +45052,7 @@
         ]
       },
       {
-        "text": "\nTrap: Patients often form an eccentric locus spontaneously yet still need training to read."
+        "text": "\nReference · Hazzard 8e, Ch. 33, pp. 473, 482."
       }
     ],
     "content_changed": true
@@ -45058,19 +45061,19 @@
     "id": "mcq-bd49b19d4774e71a74783922",
     "sourceIndex": 635,
     "kind": "practice",
-    "q": "An older patient with glaucoma has difficulty avoiding obstacles while walking. Which characteristic change explains this difficulty?",
+    "q": "An older patient with glaucoma has trouble avoiding obstacles while walking. What change explains this?",
     "o": [
-      "Optic disk damage with loss of peripheral visual fields",
-      "Lens clouding with scattering of light within the eye",
-      "Macular damage with loss of central visual fields",
-      "Posterior brain injury with loss of half the visual field"
+      "Optic disc damage with peripheral field loss",
+      "Lens clouding with scattered light",
+      "Macular damage with central field loss",
+      "Posterior brain injury with half-field loss"
     ],
     "c": 0,
     "accepted": [
       0
     ],
     "t": "Hazzard",
-    "explanation": "**Glaucomatous optic disc cupping causes peripheral visual field loss that impairs obstacle avoidance.** Selective nerve-fiber loss narrows the visual window while sparing central acuity early. Patients experience startle reactions and trouble tracking lines across a page.\n\n**A. Optic disc damage and peripheral loss.** Glaucomatous optic neuropathy eliminates peripheral awareness needed to detect obstacles in any direction (p. 474).\n**B. Lens clouding and light scatter.** Crystalline lens clouding produces glare sensitivity and dimmed contrast typical of cataract.\n**C. Macular damage and central loss.** Central scotomas from macular damage impair reading and face recognition while sparing walking.\n**D. Posterior brain hemifield visual loss.** Homonymous hemianopsia follows posterior brain injury rather than glaucomatous optic disc cupping.\n\nTrap: Glaucoma causes optic cupping and concentric field loss rather than vertical stroke hemianopsia.",
+    "explanation": "**Untreated or uncontrolled glaucoma damages the optic disc and causes peripheral field loss, which is most problematic for safe walking because objects outside the field are missed.**\n\n**A. Disc damage, peripheral loss.** This explains it.\n**B. Lens clouding.** This fits cataract.\n**C. Central loss.** This fits macular degeneration.\n**D. Half-field loss.** This fits brain injury.\n\nReference · Hazzard 8e, Ch. 33, p. 474, Table 33-2.",
     "ref": "Hazzard Ch 33 — LOW VISION: ASSESSMENT AND REHABILITATION",
     "images": [],
     "topic": 37,
@@ -45079,46 +45082,46 @@
     "chapterTitle": "LOW VISION: ASSESSMENT AND REHABILITATION",
     "sourceType": "Hazzard practice",
     "sourceChecked": {
-      "release": "v435",
-      "route": "section-I-recheck",
-      "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed.",
+      "release": "v671",
+      "route": "fix70a-book-check",
+      "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 33",
       "locator": "p. 474",
       "outcome": "VERIFIED",
-      "changedAt": "2026-10-11T17:25:45.066666+03:00"
+      "changedAt": "2026-12-12T22:40:00+02:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Optic disc damage and peripheral loss.** Glaucomatous optic neuropathy eliminates peripheral awareness needed to detect obstacles in any direction (p. 474)."
+          "body": ". Disc damage, peripheral loss.** This explains it."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Lens clouding and light scatter.** Crystalline lens clouding produces glare sensitivity and dimmed contrast typical of cataract."
+          "body": ". Lens clouding.** This fits cataract."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Macular damage and central loss.** Central scotomas from macular damage impair reading and face recognition while sparing walking."
+          "body": ". Central loss.** This fits macular degeneration."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Posterior brain hemifield visual loss.** Homonymous hemianopsia follows posterior brain injury rather than glaucomatous optic disc cupping."
+          "body": ". Half-field loss.** This fits brain injury."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Glaucomatous optic disc cupping causes peripheral visual field loss that impairs obstacle avoidance.** Selective nerve-fiber loss narrows the visual window while sparing central acuity early. Patients experience startle reactions and trouble tracking lines across a page.\n"
+        "text": "**Untreated or uncontrolled glaucoma damages the optic disc and causes peripheral field loss, which is most problematic for safe walking because objects outside the field are missed.**\n"
       },
       {
         "options": [
@@ -45141,27 +45144,28 @@
         ]
       },
       {
-        "text": "\nTrap: Glaucoma causes optic cupping and concentric field loss rather than vertical stroke hemianopsia."
+        "text": "\nReference · Hazzard 8e, Ch. 33, p. 474, Table 33-2."
       }
-    ]
+    ],
+    "content_changed": true
   },
   {
     "id": "mcq-fb5c75da7fe144119f7eff71",
     "sourceIndex": 636,
     "kind": "practice",
-    "q": "Which pairing accurately describes the primary anatomic change of an age-related cataract and the clinical threshold for considering cataract surgery?",
+    "q": "Which pairing correctly states the change in age-related cataract and when surgery is considered?",
     "o": [
-      "Gradual opacity of the lens; surgery when vision loss interferes with lifestyle",
-      "Gradual opacity of the lens; surgery once visual acuity falls below 20/200",
-      "Gradual opacity of the cornea; surgery when vision loss interferes with lifestyle",
-      "Gradual opacity of the cornea; surgery once visual acuity falls below 20/200"
+      "Lens opacity; when vision loss interferes with lifestyle",
+      "Lens opacity; when acuity falls below 20/200",
+      "Corneal opacity; when vision loss interferes with lifestyle",
+      "Corneal opacity; when acuity falls below 20/200"
     ],
     "c": 0,
     "accepted": [
       0
     ],
     "t": "Hazzard",
-    "explanation": "**Age-related cataract clouds the crystalline lens, and lifestyle interference guides surgical timing.** Clinicians should not wait for a rigid acuity cutoff such as 6/60. Lens extraction with intraocular lens implantation reliably improves daily function.\n\n**A. Lens opacity, lifestyle threshold.** Age-related cataract clouds the crystalline lens, and functional interference triggers surgery (p. 474).\n**B. Lens opacity, acuity cutoff.** Cataracts cloud the lens, yet waiting for 6/60 acuity uses outdated rules.\n**C. Corneal opacity, lifestyle threshold.** Lifestyle impact guides surgery, yet cataracts cloud the lens rather than cornea.\n**D. Corneal opacity, acuity cutoff.** Cataracts involve the crystalline lens and require lifestyle-guided surgical timing. Corneal opacity and rigid 6/60 cutoffs misidentify both site and threshold.\n\nReference · Hazzard Ch 33 — LOW VISION: ASSESSMENT AND REHABILITATION.",
+    "explanation": "**Age-related cataract is a gradual opacity of the lens, and surgery may be performed when it begins to interfere with lifestyle.**\n\n**A. Lens, lifestyle.** Both parts are correct.\n**B. Lens, 20/200.** Surgery is timed by impact on lifestyle, not a fixed acuity.\n**C. Cornea, lifestyle.** Cataract affects the lens.\n**D. Cornea, 20/200.** Both parts are wrong.\n\nReference · Hazzard 8e, Ch. 33, p. 474.",
     "ref": "Hazzard Ch 33 — LOW VISION: ASSESSMENT AND REHABILITATION",
     "images": [],
     "topic": 37,
@@ -45170,46 +45174,46 @@
     "chapterTitle": "LOW VISION: ASSESSMENT AND REHABILITATION",
     "sourceType": "Hazzard practice",
     "sourceChecked": {
-      "release": "v558",
-      "route": "v556-h8-option-balance",
-      "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed.",
+      "release": "v671",
+      "route": "fix70a-book-check",
+      "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 33",
       "locator": "p. 474",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-09T01:00:00+02:00"
+      "changedAt": "2026-12-12T22:40:00+02:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Lens opacity, lifestyle threshold.** Age-related cataract clouds the crystalline lens, and functional interference triggers surgery (p. 474)."
+          "body": ". Lens, lifestyle.** Both parts are correct."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Lens opacity, acuity cutoff.** Cataracts cloud the lens, yet waiting for 6/60 acuity uses outdated rules."
+          "body": ". Lens, 20/200.** Surgery is timed by impact on lifestyle, not a fixed acuity."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Corneal opacity, lifestyle threshold.** Lifestyle impact guides surgery, yet cataracts cloud the lens rather than cornea."
+          "body": ". Cornea, lifestyle.** Cataract affects the lens."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Corneal opacity, acuity cutoff.** Cataracts involve the crystalline lens and require lifestyle-guided surgical timing. Corneal opacity and rigid 6/60 cutoffs misidentify both site and threshold."
+          "body": ". Cornea, 20/200.** Both parts are wrong."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Age-related cataract clouds the crystalline lens, and lifestyle interference guides surgical timing.** Clinicians should not wait for a rigid acuity cutoff such as 6/60. Lens extraction with intraocular lens implantation reliably improves daily function.\n"
+        "text": "**Age-related cataract is a gradual opacity of the lens, and surgery may be performed when it begins to interfere with lifestyle.**\n"
       },
       {
         "options": [
@@ -45232,7 +45236,7 @@
         ]
       },
       {
-        "text": "\nReference · Hazzard Ch 33 — LOW VISION: ASSESSMENT AND REHABILITATION."
+        "text": "\nReference · Hazzard 8e, Ch. 33, p. 474."
       }
     ],
     "content_changed": true
@@ -45518,19 +45522,19 @@
     "id": "mcq-840fa471ba44c3c4c8a1d0a5",
     "sourceIndex": 640,
     "kind": "practice",
-    "q": "Which approach characterizes low-vision rehabilitation?",
+    "q": "An older woman is referred for low-vision rehabilitation. Which approach characterizes it?",
     "o": [
-      "Match optical, electronic, or nonoptical aids to daily goals with guided user training",
-      "Select glasses, filters, or magnifiers primarily from acuity scores for self-directed home practice",
-      "Limit reading, cooking, and close-work tasks to avoid eye strain and preserve vision",
-      "Prescribe one general magnifier for reading, cooking, and mobility after brief clinic testing"
+      "Aids matched to her daily goals, with guided training",
+      "Aids chosen from acuity scores, with practice alone",
+      "Limits on reading and close work to spare the eyes",
+      "One general magnifier for every task after brief testing"
     ],
     "c": 0,
     "accepted": [
       0
     ],
     "t": "Hazzard",
-    "explanation": "**Low-vision rehabilitation matches tailored aids to daily activity goals with structured user training.** Most visually impaired older adults retain useful residual vision. No single device handles reading, cooking, and mobility equally well.\n\n**A. Goal-matched aids with guided training.** Individualized aid selection paired with hands-on training directly restores daily function (p. 480).\n**B. Acuity-driven self-directed home practice.** Acuity scores overlook lighting, contrast, and specific demands across daily tasks.\n**C. Task restriction to preserve vision.** Low-vision rehabilitation maximizes residual sight rather than restricting daily activities. Using remaining vision for reading or cooking does not harm the eyes.\n**D. Single general magnifier after testing.** One general magnifier cannot serve reading, cooking, and mobility equally well.\n\nReference · Hazzard Ch 33 — LOW VISION: ASSESSMENT AND REHABILITATION.",
+    "explanation": "**Low-vision devices are prescribed to meet the goals of the older person, and most people need instruction and practice in their use.** Different devices suit different tasks.\n\n**A. Goals and training.** This characterizes rehabilitation.\n**B. Acuity scores.** Goals drive the choice, and instruction is needed.\n**C. Limit reading.** Reading is the primary rehabilitation goal.\n**D. One magnifier.** Devices differ by task, such as reading, signs or television.\n\nReference · Hazzard 8e, Ch. 33, pp. 480, 482, Table 33-6.",
     "ref": "Hazzard Ch 33 — LOW VISION: ASSESSMENT AND REHABILITATION",
     "images": [],
     "topic": 37,
@@ -45539,46 +45543,46 @@
     "chapterTitle": "LOW VISION: ASSESSMENT AND REHABILITATION",
     "sourceType": "Hazzard practice",
     "sourceChecked": {
-      "release": "v558",
-      "route": "v556-h8-option-balance",
-      "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed.",
+      "release": "v671",
+      "route": "fix70a-book-check",
+      "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 33",
       "locator": "p. 480",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-09T01:00:00+02:00"
+      "changedAt": "2026-12-12T22:40:00+02:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Goal-matched aids with guided training.** Individualized aid selection paired with hands-on training directly restores daily function (p. 480)."
+          "body": ". Goals and training.** This characterizes rehabilitation."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Acuity-driven self-directed home practice.** Acuity scores overlook lighting, contrast, and specific demands across daily tasks."
+          "body": ". Acuity scores.** Goals drive the choice, and instruction is needed."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Task restriction to preserve vision.** Low-vision rehabilitation maximizes residual sight rather than restricting daily activities. Using remaining vision for reading or cooking does not harm the eyes."
+          "body": ". Limit reading.** Reading is the primary rehabilitation goal."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Single general magnifier after testing.** One general magnifier cannot serve reading, cooking, and mobility equally well."
+          "body": ". One magnifier.** Devices differ by task, such as reading, signs or television."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Low-vision rehabilitation matches tailored aids to daily activity goals with structured user training.** Most visually impaired older adults retain useful residual vision. No single device handles reading, cooking, and mobility equally well.\n"
+        "text": "**Low-vision devices are prescribed to meet the goals of the older person, and most people need instruction and practice in their use.** Different devices suit different tasks.\n"
       },
       {
         "options": [
@@ -45601,7 +45605,7 @@
         ]
       },
       {
-        "text": "\nReference · Hazzard Ch 33 — LOW VISION: ASSESSMENT AND REHABILITATION."
+        "text": "\nReference · Hazzard 8e, Ch. 33, pp. 480, 482, Table 33-6."
       }
     ],
     "content_changed": true
@@ -53861,19 +53865,19 @@
     "id": "mcq-9b61e2de261614cff248d584",
     "sourceIndex": 730,
     "kind": "practice",
-    "q": "A 68-year-old woman with diabetes, hypertension, and mild depression reports reduced sexual satisfaction and difficulty with arousal. She takes metformin, lisinopril, and sertraline and feels embarrassed discussing the problem. Which initial communication and assessment approach is supported by Hazzard?",
+    "q": "A 68-year-old woman with diabetes, hypertension and mild depression, taking metformin, lisinopril and sertraline, mentions reduced sexual satisfaction and arousal but is embarrassed. What is the best first approach?",
     "o": [
-      "Reassure her about aging, menopause, and chronic illness while deferring sexual questioning.",
-      "Evaluate mood, sleep, and energy first and adjust antidepressant dosing for depression.",
-      "Invite a sexual history and explore personal distress, medical illnesses, and medications.",
-      "Explain SSRI arousal effects, taper sertraline, and reassess symptoms after drug washout."
+      "Reassure her that this comes with age and defer questions",
+      "Assess mood, sleep and energy, then adjust the antidepressant",
+      "Take a sexual history and explore distress, illnesses and drugs",
+      "Explain SSRI effects and taper sertraline to reassess"
     ],
     "c": 2,
     "accepted": [
       2
     ],
     "t": "Hazzard",
-    "explanation": "**Proactively invite a sexual history to assess personal distress, medical conditions, and medications.** Older women often wait for clinicians to normalize sensitive sexual health discussions. Assessing distress distinguishes an incidental symptom from clinically significant sexual dysfunction.\n\n**A. Reassure and defer sexual questioning.** Dismissing sexual complaints as expected aging leaves an embarrassed patient completely unaddressed. Clinicians should proactively invite a sexual history rather than waiting for patients.\n**B. Evaluate mood and adjust antidepressant.** Focusing narrowly on depression skips taking a sexual history and clarifying personal distress.\n**C. Invite history and explore contributors.** Inviting a respectful sexual history normalizes the topic while gauging personal distress (pp. 521–523). Reviewing medical illnesses, mood, and medications together guides safe, targeted clinical care.\n**D. Taper sertraline for drug washout.** Prematurely tapering sertraline before full assessment risks destabilizing her mild depression. Medication changes should follow thorough evaluation of distress and all contributing conditions.\n\nReference · Hazzard Ch 35 — SEXUALITY, SEXUAL FUNCTION, AND THE AGING WOMAN.",
+    "explanation": "**Clinicians should raise sexual health during visits to normalize the topic, take a sexual history, and gauge how much each problem bothers the woman.** Many medicines, including SSRIs and antihypertensives, are implicated in sexual dysfunction, and illness and mood are assessed too.\n\n**A. Reassure and defer.** This leaves her concern unaddressed.\n**B. Mood first.** This skips the sexual history and distress.\n**C. History and distress.** This is the recommended start.\n**D. Taper sertraline.** Changing drugs comes after assessment.\n\nReference · Hazzard 8e, Ch. 35, pp. 521–522, Tables 35-9 and 35-10.",
     "ref": "Hazzard Ch 35 — SEXUALITY, SEXUAL FUNCTION, AND THE AGING WOMAN",
     "images": [],
     "topic": 11,
@@ -53882,46 +53886,46 @@
     "chapterTitle": "Sexuality, Sexual Function, and the Aging Woman",
     "sourceType": "Hazzard practice",
     "sourceChecked": {
-      "release": "v558",
-      "route": "v556-h8-option-balance",
-      "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed.",
-      "locator": "pp. 521–523",
+      "release": "v671",
+      "route": "fix70a-book-check",
+      "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 35",
+      "locator": "p. 521",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-09T01:00:00+02:00"
+      "changedAt": "2026-12-12T22:40:00+02:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Reassure and defer sexual questioning.** Dismissing sexual complaints as expected aging leaves an embarrassed patient completely unaddressed. Clinicians should proactively invite a sexual history rather than waiting for patients."
+          "body": ". Reassure and defer.** This leaves her concern unaddressed."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Evaluate mood and adjust antidepressant.** Focusing narrowly on depression skips taking a sexual history and clarifying personal distress."
+          "body": ". Mood first.** This skips the sexual history and distress."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Invite history and explore contributors.** Inviting a respectful sexual history normalizes the topic while gauging personal distress (pp. 521–523). Reviewing medical illnesses, mood, and medications together guides safe, targeted clinical care."
+          "body": ". History and distress.** This is the recommended start."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Taper sertraline for drug washout.** Prematurely tapering sertraline before full assessment risks destabilizing her mild depression. Medication changes should follow thorough evaluation of distress and all contributing conditions."
+          "body": ". Taper sertraline.** Changing drugs comes after assessment."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Proactively invite a sexual history to assess personal distress, medical conditions, and medications.** Older women often wait for clinicians to normalize sensitive sexual health discussions. Assessing distress distinguishes an incidental symptom from clinically significant sexual dysfunction.\n"
+        "text": "**Clinicians should raise sexual health during visits to normalize the topic, take a sexual history, and gauge how much each problem bothers the woman.** Many medicines, including SSRIs and antihypertensives, are implicated in sexual dysfunction, and illness and mood are assessed too.\n"
       },
       {
         "options": [
@@ -53944,7 +53948,7 @@
         ]
       },
       {
-        "text": "\nReference · Hazzard Ch 35 — SEXUALITY, SEXUAL FUNCTION, AND THE AGING WOMAN."
+        "text": "\nReference · Hazzard 8e, Ch. 35, pp. 521–522, Tables 35-9 and 35-10."
       }
     ],
     "content_changed": true
@@ -53953,19 +53957,19 @@
     "id": "mcq-7332a8989ce2a0b737f3a7c3",
     "sourceIndex": 731,
     "kind": "practice",
-    "q": "A 75-year-old woman receiving palliative care for advanced pancreatic cancer wishes to remain sexually intimate with her husband. She had estrogen-receptor-positive breast cancer 10 years ago and now has severe dyspareunia from vaginal atrophy. Long-acting morphine controls her baseline cancer pain. Which palliative approach to her sexual function is supported by Hazzard?",
+    "q": "A 75-year-old woman in palliative care for advanced pancreatic cancer wants to stay sexually intimate with her husband. She had estrogen-receptor-positive breast cancer 10 years ago and has severe dyspareunia from vaginal atrophy; long-acting morphine controls her baseline pain. What approach fits?",
     "o": [
-      "Withholding sex hormone therapy due to prior estrogen-sensitive cancer while increasing scheduled morphine",
-      "Offering sex hormone therapy despite prior estrogen-sensitive cancer or timing breakthrough analgesia before sex",
-      "Prescribing daily oral flibanserin alongside vaginal moisturizers to restore desire and relieve dyspareunia",
-      "Using systemic testosterone therapy to reverse mucosal atrophy because estrogen is contraindicated after breast cancer"
+      "Withhold hormones for the past cancer and raise scheduled morphine",
+      "Consider hormones despite the cancer, or time analgesia before sex",
+      "Give daily flibanserin with vaginal moisturizers",
+      "Give systemic testosterone, since estrogen is barred after breast cancer"
     ],
     "c": 1,
     "accepted": [
       1
     ],
     "t": "Hazzard",
-    "explanation": "**Palliative care allows sex hormone therapy or pre-activity analgesia to preserve intimacy.** Quality of life and desired intimacy take priority when prognosis is limited. Timing breakthrough pain medication before intercourse also relieves activity-related dyspareunia without excess sedation.\n\n**A. Withhold hormones and increase morphine.** Remote estrogen-sensitive cancer does not automatically bar palliative hormones when intimacy is prioritized.\n**B. Offer hormones or breakthrough analgesia.** Palliative care prioritizes patient-defined comfort, permitting hormone therapy or pre-activity breakthrough analgesia (pp. 506, 513, 523). Rigidly applying long-term survivorship restrictions compromises quality of life near end of life.\n**C. Prescribe flibanserin and vaginal moisturizers.** Flibanserin targets hypoactive desire rather than severe dyspareunia from vaginal mucosal atrophy. Her sexual desire is intact, and local comfort measures address pain directly.\n**D. Use systemic testosterone for atrophy.** Systemic testosterone does not reliably reverse vaginal mucosal atrophy and carries androgenic side effects.\n\nTrap: Applying strict long-term cancer survivorship restrictions in palliative care sacrifices desired patient comfort.",
+    "explanation": "**Palliation of sexual function could include sex hormone therapy even with a history of estrogen-sensitive cancer, or treating nonhormonal causes of dyspareunia, such as timing breakthrough pain medicine before sexual activity.**\n\n**A. Withhold hormones.** In palliation, past estrogen-sensitive cancer need not bar hormone therapy.\n**B. Hormones or timed analgesia.** Both are palliative options.\n**C. Flibanserin.** It is for low desire and is not approved after menopause.\n**D. Testosterone.** This is not the palliative option described for her pain.\n\nReference · Hazzard 8e, Ch. 35, pp. 506, 523.",
     "ref": "Hazzard Ch 35 — SEXUALITY, SEXUAL FUNCTION, AND THE AGING WOMAN",
     "images": [],
     "topic": 28,
@@ -53975,46 +53979,46 @@
     "sourceType": "Hazzard practice",
     "content_changed": true,
     "sourceChecked": {
-      "release": "v367",
-      "route": "full-treatment-r3",
-      "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed.",
-      "locator": "pp. 506, 513, 523",
+      "release": "v671",
+      "route": "fix70a-book-check",
+      "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 35",
+      "locator": "p. 506",
       "outcome": "VERIFIED",
-      "changedAt": "2026-11-30T03:30:00+00:00"
+      "changedAt": "2026-12-12T22:40:00+02:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Withhold hormones and increase morphine.** Remote estrogen-sensitive cancer does not automatically bar palliative hormones when intimacy is prioritized."
+          "body": ". Withhold hormones.** In palliation, past estrogen-sensitive cancer need not bar hormone therapy."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Offer hormones or breakthrough analgesia.** Palliative care prioritizes patient-defined comfort, permitting hormone therapy or pre-activity breakthrough analgesia (pp. 506, 513, 523). Rigidly applying long-term survivorship restrictions compromises quality of life near end of life."
+          "body": ". Hormones or timed analgesia.** Both are palliative options."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Prescribe flibanserin and vaginal moisturizers.** Flibanserin targets hypoactive desire rather than severe dyspareunia from vaginal mucosal atrophy. Her sexual desire is intact, and local comfort measures address pain directly."
+          "body": ". Flibanserin.** It is for low desire and is not approved after menopause."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Use systemic testosterone for atrophy.** Systemic testosterone does not reliably reverse vaginal mucosal atrophy and carries androgenic side effects."
+          "body": ". Testosterone.** This is not the palliative option described for her pain."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Palliative care allows sex hormone therapy or pre-activity analgesia to preserve intimacy.** Quality of life and desired intimacy take priority when prognosis is limited. Timing breakthrough pain medication before intercourse also relieves activity-related dyspareunia without excess sedation.\n"
+        "text": "**Palliation of sexual function could include sex hormone therapy even with a history of estrogen-sensitive cancer, or treating nonhormonal causes of dyspareunia, such as timing breakthrough pain medicine before sexual activity.**\n"
       },
       {
         "options": [
@@ -54037,7 +54041,7 @@
         ]
       },
       {
-        "text": "\nTrap: Applying strict long-term cancer survivorship restrictions in palliative care sacrifices desired patient comfort."
+        "text": "\nReference · Hazzard 8e, Ch. 35, pp. 506, 523."
       }
     ]
   },
@@ -54138,19 +54142,19 @@
     "id": "mcq-bdbc143475846cb1e2aff577",
     "sourceIndex": 733,
     "kind": "practice",
-    "q": "A 70-year-old woman with hypertension, heart failure, diabetes, and osteoarthritis believes her blood pressure medications are causing low sexual desire and arousal difficulty. She takes metoprolol, hydrochlorothiazide, metformin, and acetaminophen and asks about stopping her antihypertensives. Which counseling and management approach is best supported by Hazzard?",
+    "q": "A 70-year-old woman with hypertension, heart failure, diabetes and osteoarthritis thinks metoprolol and hydrochlorothiazide cause her low desire and arousal, and asks about stopping them. What is the best advice?",
     "o": [
-      "Counsel that no antihypertensive class consistently causes female sexual dysfunction and address underlying disease factors",
-      "Stop metoprolol because beta-blockers are the antihypertensive class most consistently linked to female sexual dysfunction",
-      "Switch hydrochlorothiazide to nifedipine because diuretics cause higher sexual problem rates than calcium channel blockers",
-      "Pause antihypertensive therapy because sexually active women with treated hypertension report more sexual problems than untreated women"
+      "No drug class is consistently linked; treat the causes",
+      "Stop metoprolol, the class most linked to female sexual problems",
+      "Switch the thiazide to nifedipine, which causes fewer problems",
+      "Pause treatment, since treated women report more sexual problems"
     ],
     "c": 0,
     "accepted": [
       0
     ],
     "t": "Hazzard",
-    "explanation": "**No single antihypertensive class consistently causes female sexual dysfunction in older women.** Clinicians should explain that controlling hypertension supports overall sexual function and longevity. Evaluating chronic cardiovascular disease, diabetes, pain, and relational factors is essential before blaming medications.\n\n**A. Counsel and address underlying disease.** Evidence does not consistently link any single antihypertensive class to female sexual dysfunction (pp. 515, 518, 521). Treating hypertension preserves cardiovascular health while addressing diabetes, arthritis pain, and psychosocial factors.\n**B. Stop metoprolol for sexual symptoms.** Stopping a heart failure beta-blocker risks decompensation without strong evidence of sexual benefit.\n**C. Switch diuretic to nifedipine.** No consistent evidence shows thiazide diuretics cause worse female sexual dysfunction than calcium blockers.\n**D. Pause antihypertensive therapy.** Untreated hypertension and heart failure worsen vascular disease and impair long-term sexual function.\n\nTrap: Stopping essential antihypertensives risks cardiac decompensation without proven sexual benefit in women.",
+    "explanation": "**Among sexually active older women, sexual problems are as common with treated, untreated or no hypertension, and no antihypertensive class is consistently linked to female sexual dysfunction.** Women should be told that treating hypertension is likely to improve overall sexual health.\n\n**A. No consistent class.** This matches the evidence.\n**B. Stop beta-blocker.** No class is consistently linked.\n**C. Switch to nifedipine.** Calcium channel blockers are also on the implicated list.\n**D. Pause treatment.** Rates are similar whether hypertension is treated or not.\n\nReference · Hazzard 8e, Ch. 35, pp. 515, 521, Table 35-9.",
     "ref": "Hazzard Ch 35 — SEXUALITY, SEXUAL FUNCTION, AND THE AGING WOMAN",
     "images": [],
     "topic": 8,
@@ -54160,46 +54164,46 @@
     "sourceType": "Hazzard practice",
     "content_changed": true,
     "sourceChecked": {
-      "release": "v367",
-      "route": "full-treatment-r3",
-      "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed.",
-      "locator": "pp. 515, 518, 521",
+      "release": "v671",
+      "route": "fix70a-book-check",
+      "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 35",
+      "locator": "p. 515",
       "outcome": "VERIFIED",
-      "changedAt": "2026-11-30T03:30:00+00:00"
+      "changedAt": "2026-12-12T22:40:00+02:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Counsel and address underlying disease.** Evidence does not consistently link any single antihypertensive class to female sexual dysfunction (pp. 515, 518, 521). Treating hypertension preserves cardiovascular health while addressing diabetes, arthritis pain, and psychosocial factors."
+          "body": ". No consistent class.** This matches the evidence."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Stop metoprolol for sexual symptoms.** Stopping a heart failure beta-blocker risks decompensation without strong evidence of sexual benefit."
+          "body": ". Stop beta-blocker.** No class is consistently linked."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Switch diuretic to nifedipine.** No consistent evidence shows thiazide diuretics cause worse female sexual dysfunction than calcium blockers."
+          "body": ". Switch to nifedipine.** Calcium channel blockers are also on the implicated list."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Pause antihypertensive therapy.** Untreated hypertension and heart failure worsen vascular disease and impair long-term sexual function."
+          "body": ". Pause treatment.** Rates are similar whether hypertension is treated or not."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**No single antihypertensive class consistently causes female sexual dysfunction in older women.** Clinicians should explain that controlling hypertension supports overall sexual function and longevity. Evaluating chronic cardiovascular disease, diabetes, pain, and relational factors is essential before blaming medications.\n"
+        "text": "**Among sexually active older women, sexual problems are as common with treated, untreated or no hypertension, and no antihypertensive class is consistently linked to female sexual dysfunction.** Women should be told that treating hypertension is likely to improve overall sexual health.\n"
       },
       {
         "options": [
@@ -54222,7 +54226,7 @@
         ]
       },
       {
-        "text": "\nTrap: Stopping essential antihypertensives risks cardiac decompensation without proven sexual benefit in women."
+        "text": "\nReference · Hazzard 8e, Ch. 35, pp. 515, 521, Table 35-9."
       }
     ]
   },
@@ -54322,19 +54326,19 @@
     "id": "mcq-4c163dcfdbc593e097a17817",
     "sourceIndex": 735,
     "kind": "practice",
-    "q": "A 78-year-old woman with recurrent urinary tract infections, pelvic organ prolapse, and stress urinary incontinence stopped having intercourse 2 years ago because of pain and leakage. She lives alone, has a romantic partner, and wishes to resume sexual activity. Her urologist has started pelvic floor physical therapy and a pessary. Which additional assessment and management step is best supported by Hazzard?",
+    "q": "A 78-year-old woman with recurrent UTIs, prolapse and stress incontinence stopped intercourse 2 years ago because of pain and leakage; she has a partner and wants to resume. Pelvic floor therapy and a pessary have begun. What else should be done?",
     "o": [
-      "Diagnose interest/arousal disorder from her two-year hiatus and start daily oral flibanserin as primary therapy",
-      "Assess vaginal dryness on pelvic examination and recommend oil-based lubricants for use with latex condoms",
-      "Evaluate vulvovaginal atrophy on examination and offer intravaginal CO2 laser therapy as first-line treatment",
-      "Screen for anal incontinence and GSM, and offer graded vaginal dilators or lubricants alongside treatment"
+      "Diagnose an interest disorder and start daily flibanserin",
+      "Advise oil-based lubricants with latex condoms",
+      "Offer vaginal CO2 laser as first-line treatment",
+      "Look for fecal incontinence and GSM; offer dilators"
     ],
     "c": 3,
     "accepted": [
       3
     ],
     "t": "Hazzard",
-    "explanation": "**Screen for anal incontinence and GSM, offering graded dilators and compatible lubricants.** Painful intercourse, recurrent urinary infections, and pelvic floor disorders commonly cluster in older women. Coordinated pelvic care prevents painful or embarrassing setbacks when resuming sexual activity.\n\n**A. Diagnose arousal disorder and flibanserin.** Avoiding intercourse due to pain and leakage does not indicate sexual interest disorder.\n**B. Recommend oil-based lubricants with condoms.** Oil-based lubricants degrade latex condoms and increase barrier failure and infection risk.\n**C. Offer first-line CO2 laser therapy.** Intravaginal CO2 laser therapy lacks strong long-term safety data for first-line GSM care.\n**D. Screen GSM and offer dilators.** Pelvic organ prolapse and urinary incontinence often coexist with fecal incontinence and GSM (pp. 509, 513, 515, 519, 521–523). Combining targeted screening with graded dilators and lubricants supports comfortable resumption of sex.\n\nReference · Hazzard Ch 35 — SEXUALITY, SEXUAL FUNCTION, AND THE AGING WOMAN.",
+    "explanation": "**Urinary and fecal incontinence, worsened by estrogen loss, can inhibit sexual function, and genitourinary syndrome of menopause covers the genital and urinary changes.** Graded vaginal dilators and suitable lubricants help many women with sexual pain.\n\n**A. Flibanserin.** Pain and leakage explain the avoidance, and flibanserin is not approved after menopause.\n**B. Oil-based lubricant.** Oil-based lubricants reduce condom effectiveness.\n**C. Laser first.** Lasers are not FDA approved for atrophy and carry injury warnings.\n**D. Incontinence, GSM, dilators.** This addresses her barriers.\n\nReference · Hazzard 8e, Ch. 35, pp. 509, 513, 523.",
     "ref": "Hazzard Ch 35 — SEXUALITY, SEXUAL FUNCTION, AND THE AGING WOMAN",
     "images": [],
     "topic": 11,
@@ -54344,46 +54348,46 @@
     "sourceType": "Hazzard practice",
     "content_changed": true,
     "sourceChecked": {
-      "release": "v558",
-      "route": "v556-h8-option-balance",
-      "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed.",
-      "locator": "pp. 509, 513, 515, 519, 521–523",
+      "release": "v671",
+      "route": "fix70a-book-check",
+      "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 35",
+      "locator": "pp. 509, 513, 523",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-09T01:00:00+02:00"
+      "changedAt": "2026-12-12T22:40:00+02:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Diagnose arousal disorder and flibanserin.** Avoiding intercourse due to pain and leakage does not indicate sexual interest disorder."
+          "body": ". Flibanserin.** Pain and leakage explain the avoidance, and flibanserin is not approved after menopause."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Recommend oil-based lubricants with condoms.** Oil-based lubricants degrade latex condoms and increase barrier failure and infection risk."
+          "body": ". Oil-based lubricant.** Oil-based lubricants reduce condom effectiveness."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Offer first-line CO2 laser therapy.** Intravaginal CO2 laser therapy lacks strong long-term safety data for first-line GSM care."
+          "body": ". Laser first.** Lasers are not FDA approved for atrophy and carry injury warnings."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Screen GSM and offer dilators.** Pelvic organ prolapse and urinary incontinence often coexist with fecal incontinence and GSM (pp. 509, 513, 515, 519, 521–523). Combining targeted screening with graded dilators and lubricants supports comfortable resumption of sex."
+          "body": ". Incontinence, GSM, dilators.** This addresses her barriers."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Screen for anal incontinence and GSM, offering graded dilators and compatible lubricants.** Painful intercourse, recurrent urinary infections, and pelvic floor disorders commonly cluster in older women. Coordinated pelvic care prevents painful or embarrassing setbacks when resuming sexual activity.\n"
+        "text": "**Urinary and fecal incontinence, worsened by estrogen loss, can inhibit sexual function, and genitourinary syndrome of menopause covers the genital and urinary changes.** Graded vaginal dilators and suitable lubricants help many women with sexual pain.\n"
       },
       {
         "options": [
@@ -54406,7 +54410,7 @@
         ]
       },
       {
-        "text": "\nReference · Hazzard Ch 35 — SEXUALITY, SEXUAL FUNCTION, AND THE AGING WOMAN."
+        "text": "\nReference · Hazzard 8e, Ch. 35, pp. 509, 513, 523."
       }
     ]
   },
@@ -100291,19 +100295,19 @@
     "id": "mcq-0a7aedd5886827aad9858504",
     "sourceIndex": 1235,
     "kind": "practice",
-    "q": "A 78-year-old woman with diabetic retinopathy and stage 4 chronic kidney disease (eGFR 22) is hospitalized with cellulitis. Her vision has worsened over six months, and her daughter reports a recent cooking burn and reliance on cold sandwiches. She takes insulin glargine 20 units, furosemide 40 mg twice daily, and amlodipine 10 mg. Which evaluation directly determines how vision loss affects her household safety and meal preparation?",
+    "q": "A 78-year-old woman with diabetic retinopathy has worsening vision; her daughter reports a recent cooking burn and that she now eats only cold sandwiches. Which evaluation best shows how her vision affects safety and meal preparation?",
     "o": [
-      "Office cognitive screening questionnaire",
-      "Functional visual assessment during daily activities",
-      "Corrected high-contrast distance acuity measurement",
-      "Office screening for depressive symptoms"
+      "A brief cognitive screening test",
+      "A functional vision assessment at daily tasks",
+      "Distance acuity on a high-contrast chart",
+      "A depression screening questionnaire"
     ],
     "c": 1,
     "accepted": [
       1
     ],
     "t": "Hazzard",
-    "explanation": "**A functional visual assessment observing daily activities directly evaluates safety and task performance.** Whenever possible, clinicians evaluate lighting, contrast, scotomas, and nonvisual cues at home. Direct task observation catches everyday hazards that bright office eye charts routinely miss.\n\n**A. Office cognitive screening questionnaire.** Cognitive testing evaluates memory rather than whether she can safely see stove controls.\n**B. Functional visual activity assessment.** Observing daily meal preparation directly identifies kitchen lighting hazards, contrast deficits, and safety needs (p. 478).\n**C. High-contrast distance acuity measurement.** Clinic eye charts measure single-letter resolution under idealized lighting rather than home function.\n**D. Office screening for depression.** Depression often coexists with vision loss but does not explain kitchen burn hazards.\n\nTrap: Office eye charts measure idealized letter acuity but miss dangerous low-contrast household hazards.",
+    "explanation": "**Whenever possible, a functional vision assessment takes place in the person's daily environment, guided by their own goals, to find the target size, distance and skills needed.** It can also reveal needs for environmental changes.\n\n**A. Cognitive screen.** This does not assess visual function at tasks.\n**B. Functional assessment.** This directly assesses her tasks.\n**C. Chart acuity.** Office acuity misses performance under real conditions.\n**D. Depression screen.** This does not assess visual function at tasks.\n\nReference · Hazzard 8e, Ch. 33, p. 477, Table 33-5.",
     "ref": "Hazzard 8e (marked) · p. 478, Table 33-5",
     "images": [],
     "topic": 37,
@@ -100314,46 +100318,46 @@
     "topics": [],
     "label": "Source: Hazzard 8e (marked) · p. 478, Table 33-5",
     "sourceChecked": {
-      "release": "v367",
-      "route": "full-treatment-r3",
-      "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed.",
-      "locator": "pp. 477–478",
+      "release": "v671",
+      "route": "fix70a-book-check",
+      "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 33",
+      "locator": "p. 477",
       "outcome": "VERIFIED",
-      "changedAt": "2026-11-30T03:30:00+00:00"
+      "changedAt": "2026-12-12T22:40:00+02:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Office cognitive screening questionnaire.** Cognitive testing evaluates memory rather than whether she can safely see stove controls."
+          "body": ". Cognitive screen.** This does not assess visual function at tasks."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Functional visual activity assessment.** Observing daily meal preparation directly identifies kitchen lighting hazards, contrast deficits, and safety needs (p. 478)."
+          "body": ". Functional assessment.** This directly assesses her tasks."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". High-contrast distance acuity measurement.** Clinic eye charts measure single-letter resolution under idealized lighting rather than home function."
+          "body": ". Chart acuity.** Office acuity misses performance under real conditions."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Office screening for depression.** Depression often coexists with vision loss but does not explain kitchen burn hazards."
+          "body": ". Depression screen.** This does not assess visual function at tasks."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**A functional visual assessment observing daily activities directly evaluates safety and task performance.** Whenever possible, clinicians evaluate lighting, contrast, scotomas, and nonvisual cues at home. Direct task observation catches everyday hazards that bright office eye charts routinely miss.\n"
+        "text": "**Whenever possible, a functional vision assessment takes place in the person's daily environment, guided by their own goals, to find the target size, distance and skills needed.** It can also reveal needs for environmental changes.\n"
       },
       {
         "options": [
@@ -100376,7 +100380,7 @@
         ]
       },
       {
-        "text": "\nTrap: Office eye charts measure idealized letter acuity but miss dangerous low-contrast household hazards."
+        "text": "\nReference · Hazzard 8e, Ch. 33, p. 477, Table 33-5."
       }
     ],
     "content_changed": true
@@ -100385,19 +100389,19 @@
     "id": "mcq-bfb7f1c0236f077a9065015d",
     "sourceIndex": 1236,
     "kind": "practice",
-    "q": "An 81-year-old man receiving eye care for macular degeneration still struggles to read newspapers and play cards. What should primarily guide his vision rehabilitation plan?",
+    "q": "An 81-year-old man treated for macular degeneration still struggles to read newspapers and play cards. What should guide his rehabilitation plan?",
     "o": [
-      "His specific activity goals paired with device training and environmental changes",
-      "His distance visual acuity measurement to select a standard optical magnification",
-      "His retinal diagnosis alone to apply a standardized protocol for macular disease",
-      "His chronological age to substitute passive audio aids for all visual activities"
+      "His activity goals, with training and home changes",
+      "His distance acuity, to choose a standard magnifier",
+      "His retinal diagnosis, with a fixed protocol",
+      "His age, with audio aids replacing visual tasks"
     ],
     "c": 0,
     "accepted": [
       0
     ],
     "t": "Hazzard",
-    "explanation": "**Personal activity goals paired with task-matched training and home changes guide vision rehabilitation.** Low-vision therapy applies adult-learning principles anchored to what matters most to the patient. Structured questionnaires help translate broad frustration into concrete, measurable functional goals.\n\n**A. Personal goals, training, and environment.** Reading newspapers and playing cards demand distinct viewing distances, aids, and task lighting (pp. 476, 478–479).\n**B. Distance acuity measurement alone.** Distance acuity cannot predict working distance, ergonomics, or contrast reserve across different tasks.\n**C. Retinal diagnosis protocol alone.** Patients with macular degeneration differ in scotoma size, hand tremor, and life priorities.\n**D. Chronological age for audio substitution.** Most visually impaired older adults retain useful sight for adapted visual activities.\n\nTrap: Visual acuity scores or retinal diagnosis alone cannot predict functional rehabilitation needs.",
+    "explanation": "**Low-vision therapy depends on the goals of the older adult, and the plan uses adult-learning principles that respect the person's values and experience.** It combines device use, training and environmental change.\n\n**A. His goals.** Goals guide the plan.\n**B. Distance acuity.** Acuity alone does not set the plan.\n**C. Diagnosis.** Plans are individualized.\n**D. Age.** Age does not decide the approach.\n\nReference · Hazzard 8e, Ch. 33, pp. 478–479.",
     "ref": "Hazzard Ch 33 — LOW VISION: ASSESSMENT AND REHABILITATION",
     "images": [],
     "topic": 37,
@@ -100406,46 +100410,46 @@
     "chapterTitle": "LOW VISION: ASSESSMENT AND REHABILITATION",
     "sourceType": "Hazzard practice",
     "sourceChecked": {
-      "release": "v367",
-      "route": "full-treatment-r3",
-      "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed.",
-      "locator": "pp. 476, 478–479",
+      "release": "v671",
+      "route": "fix70a-book-check",
+      "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 33",
+      "locator": "pp. 478–479",
       "outcome": "VERIFIED",
-      "changedAt": "2026-11-30T03:30:00+00:00"
+      "changedAt": "2026-12-12T22:40:00+02:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Personal goals, training, and environment.** Reading newspapers and playing cards demand distinct viewing distances, aids, and task lighting (pp. 476, 478–479)."
+          "body": ". His goals.** Goals guide the plan."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Distance acuity measurement alone.** Distance acuity cannot predict working distance, ergonomics, or contrast reserve across different tasks."
+          "body": ". Distance acuity.** Acuity alone does not set the plan."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Retinal diagnosis protocol alone.** Patients with macular degeneration differ in scotoma size, hand tremor, and life priorities."
+          "body": ". Diagnosis.** Plans are individualized."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Chronological age for audio substitution.** Most visually impaired older adults retain useful sight for adapted visual activities."
+          "body": ". Age.** Age does not decide the approach."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Personal activity goals paired with task-matched training and home changes guide vision rehabilitation.** Low-vision therapy applies adult-learning principles anchored to what matters most to the patient. Structured questionnaires help translate broad frustration into concrete, measurable functional goals.\n"
+        "text": "**Low-vision therapy depends on the goals of the older adult, and the plan uses adult-learning principles that respect the person's values and experience.** It combines device use, training and environmental change.\n"
       },
       {
         "options": [
@@ -100468,7 +100472,7 @@
         ]
       },
       {
-        "text": "\nTrap: Visual acuity scores or retinal diagnosis alone cannot predict functional rehabilitation needs."
+        "text": "\nReference · Hazzard 8e, Ch. 33, pp. 478–479."
       }
     ],
     "content_changed": true
@@ -100569,19 +100573,19 @@
     "id": "mcq-99ba2327a9a408faae13d777",
     "sourceIndex": 1238,
     "kind": "practice",
-    "q": "An older woman with age-related macular degeneration struggles to read print at her table and has difficulty detecting stair edges at home. Which pair of home modifications best addresses both difficulties?",
+    "q": "An older woman with macular degeneration struggles to read at her table and to see stair edges at home. Which pair of changes helps both?",
     "o": [
-      "Close flex-arm task lamp for reading and contrasting tape on stair edges",
-      "Brighter ceiling-mounted fixture and uniform carpet color across stairs",
-      "Handheld spotting monocular for reading and dim hallway lighting for steps",
-      "Reverse field-expanding telescope and busy patterned rug at stair landings"
+      "A close flex-arm lamp and contrasting tape on step edges",
+      "A brighter ceiling fixture and plain carpet on the stairs",
+      "A spotting monocular for reading and dim stair lighting",
+      "A reverse telescope and a patterned rug at the landing"
     ],
     "c": 0,
     "accepted": [
       0
     ],
     "t": "Hazzard",
-    "explanation": "**Close task lighting and contrasting stair tape improve reading and step safety.** Older adults need two to three times more light, and ceiling fixtures lose intensity over distance. Targeted illumination paired with high-contrast boundaries avoids room-wide reflective glare.\n\n**A. Close lamp and stair tape.** Bringing a flex-arm lamp close maximizes page brightness under the inverse-square law (pp. 482–483).\n**B. Ceiling fixture and uniform carpet.** Ceiling fixtures lose illumination over distance while uniform carpet hides step edges.\n**C. Spotting monocular and dim hallway.** Spotting monoculars suit distant targets while dim lighting worsens low-contrast acuity.\n**D. Reverse telescope and patterned rug.** Reverse telescopes minify scenes for peripheral loss, and busy patterns camouflage stair edges.\n\nTrap: Brighter ceiling fixtures increase glare while delivering far less light than close lamps.",
+    "explanation": "**Light falls off with the square of distance, so ceiling lights cannot give adequate task light; close flex-arm lamps are best.** Marking steps with contrasting color increases contrast between objects and background.\n\n**A. Lamp and tape.** This addresses both problems.\n**B. Ceiling fixture.** Ceiling light is too far for reading.\n**C. Monocular.** Monoculars are for street signs and events.\n**D. Reverse telescope.** This is for peripheral field loss, and busy patterns should be removed.\n\nReference · Hazzard 8e, Ch. 33, pp. 482–483, Table 33-7.",
     "ref": "Hazzard Ch 33 — LOW VISION: ASSESSMENT AND REHABILITATION",
     "images": [],
     "topic": 37,
@@ -100590,46 +100594,46 @@
     "chapterTitle": "LOW VISION: ASSESSMENT AND REHABILITATION",
     "sourceType": "Hazzard practice",
     "sourceChecked": {
-      "release": "v367",
-      "route": "full-treatment-r3",
-      "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed.",
+      "release": "v671",
+      "route": "fix70a-book-check",
+      "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 33",
       "locator": "pp. 482–483",
       "outcome": "VERIFIED",
-      "changedAt": "2026-11-30T03:30:00+00:00"
+      "changedAt": "2026-12-12T22:40:00+02:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Close lamp and stair tape.** Bringing a flex-arm lamp close maximizes page brightness under the inverse-square law (pp. 482–483)."
+          "body": ". Lamp and tape.** This addresses both problems."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Ceiling fixture and uniform carpet.** Ceiling fixtures lose illumination over distance while uniform carpet hides step edges."
+          "body": ". Ceiling fixture.** Ceiling light is too far for reading."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Spotting monocular and dim hallway.** Spotting monoculars suit distant targets while dim lighting worsens low-contrast acuity."
+          "body": ". Monocular.** Monoculars are for street signs and events."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Reverse telescope and patterned rug.** Reverse telescopes minify scenes for peripheral loss, and busy patterns camouflage stair edges."
+          "body": ". Reverse telescope.** This is for peripheral field loss, and busy patterns should be removed."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Close task lighting and contrasting stair tape improve reading and step safety.** Older adults need two to three times more light, and ceiling fixtures lose intensity over distance. Targeted illumination paired with high-contrast boundaries avoids room-wide reflective glare.\n"
+        "text": "**Light falls off with the square of distance, so ceiling lights cannot give adequate task light; close flex-arm lamps are best.** Marking steps with contrasting color increases contrast between objects and background.\n"
       },
       {
         "options": [
@@ -100652,7 +100656,7 @@
         ]
       },
       {
-        "text": "\nTrap: Brighter ceiling fixtures increase glare while delivering far less light than close lamps."
+        "text": "\nReference · Hazzard 8e, Ch. 33, pp. 482–483, Table 33-7."
       }
     ],
     "content_changed": true
@@ -100661,19 +100665,19 @@
     "id": "mcq-5cb01e224ec622894d6d5bae",
     "sourceIndex": 1239,
     "kind": "practice",
-    "q": "A 79-year-old man with poorly controlled chronic glaucoma bumps into objects while walking. Which change caused by glaucoma explains this difficulty according to Hazzard?",
+    "q": "A 79-year-old man with poorly controlled chronic glaucoma bumps into objects while walking. What explains this?",
     "o": [
-      "Loss of peripheral visual fields from optic disk damage",
-      "Reduced visual acuity from lens opacity impairing light transmission",
-      "Loss of a hemifield from a postchiasmatic brain injury",
-      "Preserved peripheral visual fields with isolated loss of central vision"
+      "Peripheral field loss from disc damage",
+      "Reduced acuity from lens opacity",
+      "Half-field loss from brain injury",
+      "Central loss with spared side vision"
     ],
     "c": 0,
     "accepted": [
       0
     ],
     "t": "Hazzard",
-    "explanation": "**Optic disc damage in chronic glaucoma narrows peripheral visual fields and causes obstacle collisions.** Progressive nerve-fiber loss spares central foveal acuity until late disease. Unseen side hazards and sudden passersby trigger a startle effect during walking.\n\n**A. Peripheral loss from optic damage.** Progressive peripheral constriction removes advance visual warning for obstacles around the walking path (p. 474).\n**B. Lens opacity impairing light transmission.** Lens opacity causes diffuse blur, light scatter, and glare typical of cataract.\n**C. Hemifield loss from brain injury.** Homonymous hemianopsia respects the vertical meridian after stroke or brain trauma. Cerebral infarcts cause strictly one-sided collisions rather than concentric glaucomatous loss.\n**D. Isolated central vision loss.** Central scotomas with preserved peripheral fields characterize macular degeneration. Macular disease disrupts reading and face recognition while leaving walking navigation intact.\n\nTrap: Intact central chart acuity can mask severe peripheral field loss in early glaucoma.",
+    "explanation": "**When glaucoma is untreated or treatment fails, peripheral fields are lost; patients may not see objects in their path and bump into them.**\n\n**A. Peripheral loss.** This explains it.\n**B. Lens opacity.** This fits cataract.\n**C. Half-field loss.** This fits brain injury.\n**D. Central loss.** This fits macular degeneration.\n\nReference · Hazzard 8e, Ch. 33, p. 474.",
     "ref": "Hazzard Ch 33 — LOW VISION: ASSESSMENT AND REHABILITATION",
     "images": [],
     "topic": 37,
@@ -100682,46 +100686,46 @@
     "chapterTitle": "LOW VISION: ASSESSMENT AND REHABILITATION",
     "sourceType": "Hazzard practice",
     "sourceChecked": {
-      "release": "v435",
-      "route": "section-I-recheck",
-      "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed.",
+      "release": "v671",
+      "route": "fix70a-book-check",
+      "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 33",
       "locator": "p. 474",
       "outcome": "VERIFIED",
-      "changedAt": "2026-10-11T18:22:04.863896+03:00"
+      "changedAt": "2026-12-12T22:40:00+02:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Peripheral loss from optic damage.** Progressive peripheral constriction removes advance visual warning for obstacles around the walking path (p. 474)."
+          "body": ". Peripheral loss.** This explains it."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Lens opacity impairing light transmission.** Lens opacity causes diffuse blur, light scatter, and glare typical of cataract."
+          "body": ". Lens opacity.** This fits cataract."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Hemifield loss from brain injury.** Homonymous hemianopsia respects the vertical meridian after stroke or brain trauma. Cerebral infarcts cause strictly one-sided collisions rather than concentric glaucomatous loss."
+          "body": ". Half-field loss.** This fits brain injury."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Isolated central vision loss.** Central scotomas with preserved peripheral fields characterize macular degeneration. Macular disease disrupts reading and face recognition while leaving walking navigation intact."
+          "body": ". Central loss.** This fits macular degeneration."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Optic disc damage in chronic glaucoma narrows peripheral visual fields and causes obstacle collisions.** Progressive nerve-fiber loss spares central foveal acuity until late disease. Unseen side hazards and sudden passersby trigger a startle effect during walking.\n"
+        "text": "**When glaucoma is untreated or treatment fails, peripheral fields are lost; patients may not see objects in their path and bump into them.**\n"
       },
       {
         "options": [
@@ -100744,9 +100748,10 @@
         ]
       },
       {
-        "text": "\nTrap: Intact central chart acuity can mask severe peripheral field loss in early glaucoma."
+        "text": "\nReference · Hazzard 8e, Ch. 33, p. 474."
       }
-    ]
+    ],
+    "content_changed": true
   },
   {
     "id": "mcq-3efe77174f290bfdcd4c7f34",
@@ -100935,19 +100940,19 @@
     "id": "mcq-e3460129cd0ecb53aedeb74f",
     "sourceIndex": 1242,
     "kind": "practice",
-    "q": "An 80-year-old woman in assisted living has moderate macular degeneration with visual acuity 20/200 and heart failure with ejection fraction 35%. She has stopped attending bingo, misses meals, and stays in bed. She takes furosemide 40 mg twice daily, carvedilol 12.5 mg twice daily, and lisinopril 20 mg daily. Potassium is 3.2 and creatinine 1.4, compared with a baseline of 1.0. Alongside medical evaluation of these findings, which environmental plan best supports her participation in assisted living?",
+    "q": "An 80-year-old woman in assisted living has macular degeneration with acuity of 20/200. She has stopped going to bingo, misses meals and stays in bed. Which environmental plan best supports her participation?",
     "o": [
-      "Provide glare-free task lighting, high-contrast surfaces, and large-print bingo cards",
-      "Use a reverse telescope, greater seating distance, and standard-size bingo cards",
-      "Rely on overhead fluorescent lights, glossy surfaces, and weekly table rearrangements",
-      "Substitute audio recreation, keep hallway lighting dim, and avoid printed materials"
+      "Glare-free task lighting, high contrast and large-print bingo cards",
+      "A reverse telescope, farther seating and standard bingo cards",
+      "Overhead fluorescent light, glossy surfaces and changed table layouts",
+      "Audio activities, dim hallways and no printed materials"
     ],
     "c": 0,
     "accepted": [
       0
     ],
     "t": "Hazzard",
-    "explanation": "**Central acuity loss improves with large print, high contrast, and focused task lighting.** Maintaining familiar room layouts and adapting valued social activities prevents withdrawal. Concurrent hypokalemia and rising creatinine on diuretics still require prompt medical evaluation.\n\n**A. Lighting, contrast, large print.** Focused lighting, high contrast, and large print compensate for central vision loss (pp. 482–483, 487).\n**B. Reverse telescope and distance.** Reverse telescopes shrink images for peripheral field loss rather than macular degeneration.\n**C. Fluorescents and table changes.** Unshielded fluorescents and glossy surfaces create disabling glare that impairs macular vision.\n**D. Audio and dim hallways.** Removing adapted print excludes the patient instead of accommodating her central vision.\n\nReference · Hazzard Ch 33 — LOW VISION: ASSESSMENT AND REHABILITATION.",
+    "explanation": "**For loss of detailed vision, environments are made accessible by enlarging what is viewed, using task lighting without glare and increasing contrast.** Glare from glossy surfaces can make dining areas unusable.\n\n**A. Lighting, contrast, large print.** This fits loss of detailed vision.\n**B. Reverse telescope.** This minifies, which helps only peripheral field loss.\n**C. Glossy surfaces.** Glare can make her function as if blind.\n**D. Audio only, dim.** Lighting should increase, and her remaining vision can be used.\n\nReference · Hazzard 8e, Ch. 33, pp. 482–483, Table 33-7.",
     "ref": "Hazzard Ch 33 — LOW VISION: ASSESSMENT AND REHABILITATION",
     "images": [],
     "topic": 37,
@@ -100956,46 +100961,46 @@
     "chapterTitle": "LOW VISION: ASSESSMENT AND REHABILITATION",
     "sourceType": "Hazzard practice",
     "sourceChecked": {
-      "release": "v558",
-      "route": "v556-h8-option-balance",
-      "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed.",
-      "locator": "pp. 482–483, 487",
+      "release": "v671",
+      "route": "fix70a-book-check",
+      "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 33",
+      "locator": "pp. 482–483",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-09T01:00:00+02:00"
+      "changedAt": "2026-12-12T22:40:00+02:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Lighting, contrast, large print.** Focused lighting, high contrast, and large print compensate for central vision loss (pp. 482–483, 487)."
+          "body": ". Lighting, contrast, large print.** This fits loss of detailed vision."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Reverse telescope and distance.** Reverse telescopes shrink images for peripheral field loss rather than macular degeneration."
+          "body": ". Reverse telescope.** This minifies, which helps only peripheral field loss."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Fluorescents and table changes.** Unshielded fluorescents and glossy surfaces create disabling glare that impairs macular vision."
+          "body": ". Glossy surfaces.** Glare can make her function as if blind."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Audio and dim hallways.** Removing adapted print excludes the patient instead of accommodating her central vision."
+          "body": ". Audio only, dim.** Lighting should increase, and her remaining vision can be used."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Central acuity loss improves with large print, high contrast, and focused task lighting.** Maintaining familiar room layouts and adapting valued social activities prevents withdrawal. Concurrent hypokalemia and rising creatinine on diuretics still require prompt medical evaluation.\n"
+        "text": "**For loss of detailed vision, environments are made accessible by enlarging what is viewed, using task lighting without glare and increasing contrast.** Glare from glossy surfaces can make dining areas unusable.\n"
       },
       {
         "options": [
@@ -101018,7 +101023,7 @@
         ]
       },
       {
-        "text": "\nReference · Hazzard Ch 33 — LOW VISION: ASSESSMENT AND REHABILITATION."
+        "text": "\nReference · Hazzard 8e, Ch. 33, pp. 482–483, Table 33-7."
       }
     ],
     "content_changed": true
@@ -101212,19 +101217,19 @@
     "id": "mcq-23473602d9d9c912b573e2cb",
     "sourceIndex": 1245,
     "kind": "practice",
-    "q": "A 78-year-old man with diabetic retinopathy has difficulty reading prescription bottle labels and checking his blood glucose monitor at home. Which intervention best addresses these barriers to diabetes self-management?",
+    "q": "A 78-year-old man with diabetic retinopathy cannot read his medicine labels or check his glucose meter. What best addresses this?",
     "o": [
-      "Task-specific low-vision rehabilitation practicing label and meter access",
-      "Prescribing a handheld distance monocular for reading medicine labels",
-      "Updating distance driving spectacles without functional device training",
-      "Providing standard-font printed handouts together with verbal counseling"
+      "Low-vision therapy practicing label and meter use",
+      "A distance monocular for reading labels",
+      "New distance glasses without device training",
+      "Standard-print handouts with verbal advice"
     ],
     "c": 0,
     "accepted": [
       0
     ],
     "t": "Hazzard",
-    "explanation": "**Task-specific low-vision rehabilitation pairs tailored aids with guided practice for health tasks.** Reading prescription bottles and checking glucose monitors are concrete near self-management goals. Guided practice with tailored adaptations improves home safety beyond eye-care prescriptions alone.\n\n**A. Task-specific low-vision rehabilitation.** Low-vision therapy matches near magnifiers, high-contrast labels, or talking meters to daily tasks (pp. 476, 478–479).\n**B. Handheld distance monocular.** Handheld monoculars magnify distant targets such as street signs rather than medication labels.\n**C. Distance driving spectacles alone.** Distance spectacles lack the near magnification and contrast adaptations needed for small labels.\n**D. Standard-font printed handouts.** Standard print remains illegible to patients with diabetic low vision. Verbal advice alone cannot make pill bottles or glucose screens readable.\n\nTrap: Optical prescriptions without task-specific training fail when patients struggle with small home labels.",
+    "explanation": "**Low-vision therapy follows the person's goals and can include strategies for managing health, such as organizing medicines and diabetes care, with devices and guided practice.**\n\n**A. Task practice.** This targets his tasks.\n**B. Monocular.** Monoculars are for distant targets.\n**C. Distance glasses.** His tasks are near, and devices need training.\n**D. Standard print.** Standard print does not fit his vision.\n\nReference · Hazzard 8e, Ch. 33, p. 479.",
     "ref": "Hazzard Ch 33 — LOW VISION: ASSESSMENT AND REHABILITATION",
     "images": [],
     "topic": 22,
@@ -101233,46 +101238,46 @@
     "chapterTitle": "LOW VISION: ASSESSMENT AND REHABILITATION",
     "sourceType": "Hazzard practice",
     "sourceChecked": {
-      "release": "v367",
-      "route": "full-treatment-r3",
-      "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed.",
-      "locator": "pp. 476, 478–479",
+      "release": "v671",
+      "route": "fix70a-book-check",
+      "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 33",
+      "locator": "p. 479",
       "outcome": "VERIFIED",
-      "changedAt": "2026-11-30T03:30:00+00:00"
+      "changedAt": "2026-12-12T22:40:00+02:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Task-specific low-vision rehabilitation.** Low-vision therapy matches near magnifiers, high-contrast labels, or talking meters to daily tasks (pp. 476, 478–479)."
+          "body": ". Task practice.** This targets his tasks."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Handheld distance monocular.** Handheld monoculars magnify distant targets such as street signs rather than medication labels."
+          "body": ". Monocular.** Monoculars are for distant targets."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Distance driving spectacles alone.** Distance spectacles lack the near magnification and contrast adaptations needed for small labels."
+          "body": ". Distance glasses.** His tasks are near, and devices need training."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Standard-font printed handouts.** Standard print remains illegible to patients with diabetic low vision. Verbal advice alone cannot make pill bottles or glucose screens readable."
+          "body": ". Standard print.** Standard print does not fit his vision."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Task-specific low-vision rehabilitation pairs tailored aids with guided practice for health tasks.** Reading prescription bottles and checking glucose monitors are concrete near self-management goals. Guided practice with tailored adaptations improves home safety beyond eye-care prescriptions alone.\n"
+        "text": "**Low-vision therapy follows the person's goals and can include strategies for managing health, such as organizing medicines and diabetes care, with devices and guided practice.**\n"
       },
       {
         "options": [
@@ -101295,7 +101300,7 @@
         ]
       },
       {
-        "text": "\nTrap: Optical prescriptions without task-specific training fail when patients struggle with small home labels."
+        "text": "\nReference · Hazzard 8e, Ch. 33, p. 479."
       }
     ],
     "content_changed": true
@@ -101304,19 +101309,19 @@
     "id": "mcq-39fd4fc12f01763818549a05",
     "sourceIndex": 1246,
     "kind": "practice",
-    "q": "An older woman with low vision wants an optical device specifically suited for sustained, long-term newspaper reading rather than brief spot tasks. Which optical aid is best matched to this activity?",
+    "q": "An older woman with low vision wants a device for long periods of newspaper reading. Which fits best?",
     "o": [
-      "Spectacle-mounted magnifier",
-      "Handheld optical magnifier",
-      "Handheld spotting monocular",
-      "Spectacle-mounted telescope"
+      "A spectacle-mounted magnifier",
+      "A handheld magnifier",
+      "A handheld monocular",
+      "A spectacle-mounted telescope"
     ],
     "c": 0,
     "accepted": [
       0
     ],
     "t": "Hazzard",
-    "explanation": "**Spectacle-mounted magnifiers free both hands for sustained newspaper reading.** Newspaper reading typically requires magnification to reach 6/12 acuity or better. Training helps patients maintain the close focal distance and shallow depth of focus.\n\n**A. Spectacle-mounted magnifier.** Mounted high-plus lenses leave both hands free to hold and turn newspaper pages (pp. 480–481).\n**B. Handheld optical magnifier.** Handheld magnifiers require a steady hand and cause fatigue during long reading sessions.\n**C. Handheld spotting monocular.** Monoculars supply angular magnification for brief distant spotting rather than sustained near reading.\n**D. Spectacle-mounted telescope.** Mounted telescopes serve distant seated viewing or intermediate tasks rather than close newsprint.\n\nTrap: Handheld magnifiers suit brief spot tasks, whereas spectacle-mounted magnifiers support sustained reading.",
+    "explanation": "**Spectacle-mounted magnifiers suit long-term reading such as newspapers; handheld magnifiers suit short tasks and can tire the hand.**\n\n**A. Spectacle magnifier.** This suits long reading.\n**B. Handheld magnifier.** It suits short reading and is tiring over time.\n**C. Monocular.** It is for street signs and events.\n**D. Spectacle telescope.** It is for television and events.\n\nReference · Hazzard 8e, Ch. 33, pp. 480–481, Table 33-6.",
     "ref": "Hazzard Ch 33 — LOW VISION: ASSESSMENT AND REHABILITATION",
     "images": [],
     "topic": 37,
@@ -101325,46 +101330,46 @@
     "chapterTitle": "LOW VISION: ASSESSMENT AND REHABILITATION",
     "sourceType": "Hazzard practice",
     "sourceChecked": {
-      "release": "v367",
-      "route": "full-treatment-r3",
-      "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed.",
-      "locator": "pp. 480–481",
+      "release": "v671",
+      "route": "fix70a-book-check",
+      "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 33",
+      "locator": "p. 480, Table 33-6",
       "outcome": "VERIFIED",
-      "changedAt": "2026-11-30T03:30:00+00:00"
+      "changedAt": "2026-12-12T22:40:00+02:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Spectacle-mounted magnifier.** Mounted high-plus lenses leave both hands free to hold and turn newspaper pages (pp. 480–481)."
+          "body": ". Spectacle magnifier.** This suits long reading."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Handheld optical magnifier.** Handheld magnifiers require a steady hand and cause fatigue during long reading sessions."
+          "body": ". Handheld magnifier.** It suits short reading and is tiring over time."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Handheld spotting monocular.** Monoculars supply angular magnification for brief distant spotting rather than sustained near reading."
+          "body": ". Monocular.** It is for street signs and events."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Spectacle-mounted telescope.** Mounted telescopes serve distant seated viewing or intermediate tasks rather than close newsprint."
+          "body": ". Spectacle telescope.** It is for television and events."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Spectacle-mounted magnifiers free both hands for sustained newspaper reading.** Newspaper reading typically requires magnification to reach 6/12 acuity or better. Training helps patients maintain the close focal distance and shallow depth of focus.\n"
+        "text": "**Spectacle-mounted magnifiers suit long-term reading such as newspapers; handheld magnifiers suit short tasks and can tire the hand.**\n"
       },
       {
         "options": [
@@ -101387,7 +101392,7 @@
         ]
       },
       {
-        "text": "\nTrap: Handheld magnifiers suit brief spot tasks, whereas spectacle-mounted magnifiers support sustained reading."
+        "text": "\nReference · Hazzard 8e, Ch. 33, pp. 480–481, Table 33-6."
       }
     ],
     "content_changed": true
@@ -101396,19 +101401,19 @@
     "id": "mcq-a77f2ce6d61e523b411e1a86",
     "sourceIndex": 1247,
     "kind": "practice",
-    "q": "A man with glaucoma and progressive peripheral visual-field loss bumps into objects while walking. Which explanation fits the visual impairment described?",
+    "q": "A man with glaucoma and progressing peripheral field loss keeps bumping into things. What best explains this?",
     "o": [
-      "Objects beyond the restricted visual field are missed",
-      "Objects in the central visual field produce double vision",
-      "Increased contrast interferes with recognition of nearby objects",
-      "An expanded visual field increases attentional demands during walking"
+      "Objects outside the narrowed field are missed",
+      "Objects in the central field appear doubled",
+      "Higher contrast makes near objects hard to see",
+      "A wider field adds to attention demands"
     ],
     "c": 0,
     "accepted": [
       0
     ],
     "t": "Hazzard",
-    "explanation": "**Progressive peripheral field loss in glaucoma hides walking obstacles despite intact central acuity.** Peripheral vision continuously monitors lateral, overhead, and low-lying hazards during ambulation. Patients often startle when people abruptly step into their narrow central window.\n\n**A. Missed objects beyond restricted field.** Peripheral field loss removes early hazard detection around the walking path (p. 474). Passersby entering the narrowed window also trigger a sudden startle reaction.\n**B. Central double vision.** Binocular double vision results from ocular misalignment rather than glaucomatous field constriction.\n**C. High contrast interfering with recognition.** Higher object-to-background contrast improves target detection and walking safety. Harsh reflective glare rather than helpful surface contrast impairs obstacle recognition.\n**D. Expanded field increasing attention demands.** Glaucoma restricts rather than expands the sensory visual field during walking.\n\nTrap: Normal central acuity can falsely reassure clinicians despite severe glaucomatous peripheral field loss.",
+    "explanation": "**Because of field restriction, people with glaucoma may not see objects in their path and bump into objects outside the field of view; others may appear suddenly.**\n\n**A. Outside the field.** This explains it.\n**B. Doubled.** Double vision is not the effect described.\n**C. Higher contrast.** Contrast is not raised in glaucoma.\n**D. Wider field.** The field is narrowed.\n\nReference · Hazzard 8e, Ch. 33, p. 474.",
     "ref": "Hazzard Ch 33 — LOW VISION: ASSESSMENT AND REHABILITATION",
     "images": [],
     "topic": 37,
@@ -101417,46 +101422,46 @@
     "chapterTitle": "LOW VISION: ASSESSMENT AND REHABILITATION",
     "sourceType": "Hazzard practice",
     "sourceChecked": {
-      "release": "v435",
-      "route": "section-I-recheck",
-      "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed.",
+      "release": "v671",
+      "route": "fix70a-book-check",
+      "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 33",
       "locator": "p. 474",
       "outcome": "VERIFIED",
-      "changedAt": "2026-10-11T17:25:45.066666+03:00"
+      "changedAt": "2026-12-12T22:40:00+02:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Missed objects beyond restricted field.** Peripheral field loss removes early hazard detection around the walking path (p. 474). Passersby entering the narrowed window also trigger a sudden startle reaction."
+          "body": ". Outside the field.** This explains it."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Central double vision.** Binocular double vision results from ocular misalignment rather than glaucomatous field constriction."
+          "body": ". Doubled.** Double vision is not the effect described."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". High contrast interfering with recognition.** Higher object-to-background contrast improves target detection and walking safety. Harsh reflective glare rather than helpful surface contrast impairs obstacle recognition."
+          "body": ". Higher contrast.** Contrast is not raised in glaucoma."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Expanded field increasing attention demands.** Glaucoma restricts rather than expands the sensory visual field during walking."
+          "body": ". Wider field.** The field is narrowed."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Progressive peripheral field loss in glaucoma hides walking obstacles despite intact central acuity.** Peripheral vision continuously monitors lateral, overhead, and low-lying hazards during ambulation. Patients often startle when people abruptly step into their narrow central window.\n"
+        "text": "**Because of field restriction, people with glaucoma may not see objects in their path and bump into objects outside the field of view; others may appear suddenly.**\n"
       },
       {
         "options": [
@@ -101479,27 +101484,28 @@
         ]
       },
       {
-        "text": "\nTrap: Normal central acuity can falsely reassure clinicians despite severe glaucomatous peripheral field loss."
+        "text": "\nReference · Hazzard 8e, Ch. 33, p. 474."
       }
-    ]
+    ],
+    "content_changed": true
   },
   {
     "id": "mcq-b8019b64ea9eaac9f81df55b",
     "sourceIndex": 1248,
     "kind": "practice",
-    "q": "A patient is learning to use a camera-based electronic magnifier. Which training plan best supports her reading goal?",
+    "q": "A patient is learning to use a camera-based electronic magnifier to read. What plan best supports her goal?",
     "o": [
-      "Set correction for screen distance and practice the tasks she needs at home",
-      "Prescribe correction for outdoor viewing and assess recognition of distant signs",
-      "Teach unaided central fixation before adjusting electronic magnification",
-      "Select image size by visual acuity alone and assess reading with a single letter"
+      "Correct vision for the screen and practice her tasks",
+      "Correct for outdoor viewing and test distant sign reading",
+      "Skip training, since the screen does the work",
+      "Set size from acuity alone and test with one letter"
     ],
     "c": 0,
     "accepted": [
       0
     ],
     "t": "Hazzard",
-    "explanation": "**Electronic magnifier training requires optimal screen-distance refraction and practice on home reading tasks.** Camera-based screens provide higher magnification and wider fields than optical magnifiers. Instruction progresses from unaided visual skills to device mastery and real-world reading.\n\n**A. Screen-distance refraction and home practice.** Optimizing spectacle correction for monitor distance ensures clear focus during sustained screen reading (pp. 481–482).\n**B. Outdoor prescription and sign recognition.** Distance prescriptions leave an intermediate reading monitor blurry and out of focus.\n**C. Unaided central fixation training first.** Patients with central scotomas cannot restore foveal fixation and must use eccentric viewing.\n**D. Acuity-based sizing and single letters.** Single-letter acuity ignores visual span, contrast reserve, and eye tracking needed for text.\n\nTrap: Distance glasses blur reading screens, and single-letter acuity overlooks continuous reading demands.",
+    "explanation": "**When an electronic device is used visually, vision is best corrected for the screen's viewing distance, and instruction moves on to using the device for individual tasks that meet defined goals.**\n\n**A. Screen correction and practice.** This supports her goal.\n**B. Outdoor correction.** The correction must suit the screen distance.\n**C. No training.** Most people need instruction and practice.\n**D. Acuity alone.** Her own reading tasks guide training.\n\nReference · Hazzard 8e, Ch. 33, pp. 480–481.",
     "ref": "Hazzard Ch 33 — LOW VISION: ASSESSMENT AND REHABILITATION",
     "images": [],
     "topic": 28,
@@ -101508,46 +101514,46 @@
     "chapterTitle": "LOW VISION: ASSESSMENT AND REHABILITATION",
     "sourceType": "Hazzard practice",
     "sourceChecked": {
-      "release": "v367",
-      "route": "full-treatment-r3",
-      "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed.",
-      "locator": "pp. 481–482",
+      "release": "v671",
+      "route": "fix70a-book-check",
+      "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 33",
+      "locator": "p. 481",
       "outcome": "VERIFIED",
-      "changedAt": "2026-11-30T03:30:00+00:00"
+      "changedAt": "2026-12-12T22:40:00+02:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Screen-distance refraction and home practice.** Optimizing spectacle correction for monitor distance ensures clear focus during sustained screen reading (pp. 481–482)."
+          "body": ". Screen correction and practice.** This supports her goal."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Outdoor prescription and sign recognition.** Distance prescriptions leave an intermediate reading monitor blurry and out of focus."
+          "body": ". Outdoor correction.** The correction must suit the screen distance."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Unaided central fixation training first.** Patients with central scotomas cannot restore foveal fixation and must use eccentric viewing."
+          "body": ". No training.** Most people need instruction and practice."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Acuity-based sizing and single letters.** Single-letter acuity ignores visual span, contrast reserve, and eye tracking needed for text."
+          "body": ". Acuity alone.** Her own reading tasks guide training."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Electronic magnifier training requires optimal screen-distance refraction and practice on home reading tasks.** Camera-based screens provide higher magnification and wider fields than optical magnifiers. Instruction progresses from unaided visual skills to device mastery and real-world reading.\n"
+        "text": "**When an electronic device is used visually, vision is best corrected for the screen's viewing distance, and instruction moves on to using the device for individual tasks that meet defined goals.**\n"
       },
       {
         "options": [
@@ -101570,9 +101576,10 @@
         ]
       },
       {
-        "text": "\nTrap: Distance glasses blur reading screens, and single-letter acuity overlooks continuous reading demands."
+        "text": "\nReference · Hazzard 8e, Ch. 33, pp. 480–481."
       }
-    ]
+    ],
+    "content_changed": true
   },
   {
     "id": "mcq-366fd4063c9e6294acdb98d1",
@@ -110535,19 +110542,19 @@
     "id": "mcq-0b52c61d654f02debc281edf",
     "sourceIndex": 1346,
     "kind": "practice",
-    "q": "An 82-year-old man with low vision has fallen twice while walking from his bedroom to the bathroom at night because the hallway is dim. Which environmental intervention best improves nighttime safety?",
+    "q": "An 82-year-old man with low vision has fallen twice walking to the bathroom at night through a dim hallway. What change best improves safety?",
     "o": [
-      "Install even, glare-free pathway lighting between his bed and bathroom",
-      "Mount a bright, unshielded spotlight aimed directly toward his bed",
-      "Carry a handheld spotting monocular while walking to the bathroom",
-      "Keep bedroom doors half-open as nighttime landmarks along the hallway"
+      "Even, glare-free lighting along the path",
+      "A bright unshielded spotlight aimed at the bed",
+      "A spotting monocular carried while walking",
+      "Doors left half open as landmarks"
     ],
     "c": 0,
     "accepted": [
       0
     ],
     "t": "Hazzard",
-    "explanation": "**Even, glare-free pathway lighting prevents falls from delayed dark adaptation in low vision.** Age-related pupillary miosis and lens changes slow recovery during abrupt bright-to-dim transitions, raising fall risk. Safe home layouts also clear floor obstacles and keep doors completely open or closed.\n\n**A. Even, glare-free pathway lighting.** Consistent diffused light reveals floor obstacles without causing blinding glare (pp. 479, 482–483). Uniform illumination avoids abrupt dark-adaptation delays during nighttime bathroom trips.\n**B. Bright, unshielded spotlight.** Unshielded spotlights create harsh glare and sharp contrast between bright and dark zones.\n**C. Handheld spotting monocular.** Spotting monoculars severely restrict visual fields and distort depth perception during walking.\n**D. Half-open bedroom doors.** Partially open doors project unpredictably into hallways and cause collisions in dim light.\n\nReference · Hazzard Ch 33 — LOW VISION: ASSESSMENT AND REHABILITATION.",
+    "explanation": "**Older adults adjust slowly to shifts between bright and dim, raising the risk of falls; lighting should avoid light and dim patches and glare.** Doors should be fully open or closed.\n\n**A. Even lighting.** This avoids bright-dim shifts.\n**B. Spotlight.** Glare can be disabling.\n**C. Monocular.** Monoculars are for distant signs.\n**D. Half-open doors.** Doors should be fully open or closed.\n\nReference · Hazzard 8e, Ch. 33, pp. 471, 482, Tables 33-1 and 33-7.",
     "ref": "Hazzard Ch 33 — LOW VISION: ASSESSMENT AND REHABILITATION",
     "images": [],
     "topic": 4,
@@ -110556,46 +110563,46 @@
     "chapterTitle": "LOW VISION: ASSESSMENT AND REHABILITATION",
     "sourceType": "Hazzard practice",
     "sourceChecked": {
-      "release": "v558",
-      "route": "v556-h8-option-balance",
-      "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed.",
-      "locator": "pp. 479, 482–483",
+      "release": "v671",
+      "route": "fix70a-book-check",
+      "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 33",
+      "locator": "p. 471, Table 33-1",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-09T01:00:00+02:00"
+      "changedAt": "2026-12-12T22:40:00+02:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Even, glare-free pathway lighting.** Consistent diffused light reveals floor obstacles without causing blinding glare (pp. 479, 482–483). Uniform illumination avoids abrupt dark-adaptation delays during nighttime bathroom trips."
+          "body": ". Even lighting.** This avoids bright-dim shifts."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Bright, unshielded spotlight.** Unshielded spotlights create harsh glare and sharp contrast between bright and dark zones."
+          "body": ". Spotlight.** Glare can be disabling."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Handheld spotting monocular.** Spotting monoculars severely restrict visual fields and distort depth perception during walking."
+          "body": ". Monocular.** Monoculars are for distant signs."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Half-open bedroom doors.** Partially open doors project unpredictably into hallways and cause collisions in dim light."
+          "body": ". Half-open doors.** Doors should be fully open or closed."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Even, glare-free pathway lighting prevents falls from delayed dark adaptation in low vision.** Age-related pupillary miosis and lens changes slow recovery during abrupt bright-to-dim transitions, raising fall risk. Safe home layouts also clear floor obstacles and keep doors completely open or closed.\n"
+        "text": "**Older adults adjust slowly to shifts between bright and dim, raising the risk of falls; lighting should avoid light and dim patches and glare.** Doors should be fully open or closed.\n"
       },
       {
         "options": [
@@ -110618,7 +110625,7 @@
         ]
       },
       {
-        "text": "\nReference · Hazzard Ch 33 — LOW VISION: ASSESSMENT AND REHABILITATION."
+        "text": "\nReference · Hazzard 8e, Ch. 33, pp. 471, 482, Tables 33-1 and 33-7."
       }
     ],
     "content_changed": true
@@ -125035,19 +125042,19 @@
     "id": "mcq-e6f8098d395ff99d1bd7f305",
     "sourceIndex": 1503,
     "kind": "practice",
-    "q": "An 81-year-old woman with age-related macular degeneration is practicing safe stair navigation during low-vision rehabilitation. Which modification best helps her detect individual steps?",
+    "q": "An 81-year-old woman with macular degeneration is practicing safe stair use. Which change best helps her see each step?",
     "o": [
-      "Install decorative patterned carpeting across treads and landings",
-      "Prescribe higher-power multifocal bifocals for walking on stairs",
-      "Apply contrasting colored tape along step edges and stair risers",
-      "Use a spectacle-mounted distance telescope while descending stairs"
+      "Patterned carpet across steps and landings",
+      "Stronger multifocal glasses for the stairs",
+      "Contrasting tape on step edges and risers",
+      "A spectacle-mounted telescope on the stairs"
     ],
     "c": 2,
     "accepted": [
       2
     ],
     "t": "Hazzard",
-    "explanation": "**Contrasting tape along step edges clearly marks stairs in macular degeneration.** Removing busy carpet patterns and avoiding multifocals while walking further reduces falls. Bifocal lower segments blur steps and double edge-of-step fall risk.\n\n**A. Patterned stair carpeting.** Decorative carpet patterns camouflage step edges and obscure depth transitions on stairs.\n**B. Higher-power multifocal bifocals.** Multifocal lenses blur steps in the lower field and double fall risk.\n**C. Contrasting step-edge tape.** Bright contrasting tape clearly defines each tread and riser boundary during descent (pp. 472, 482–483).\n**D. Spectacle-mounted distance telescope.** Telescopes narrow the visual field and distort spatial judgment during stair walking.\n\nTrap: Multifocal bifocals aid seated reading, whereas stairs require unobstructed distance glasses.",
+    "explanation": "**Increasing contrast between objects and background, such as marking steps with contrasting color on the risers and removing busy patterns, makes stairs visible.**\n\n**A. Patterned carpet.** Busy patterns should be eliminated.\n**B. Multifocals.** Glasses do not mark the step edges.\n**C. Contrasting tape.** This marks each step.\n**D. Telescope.** Telescopes are for distant targets.\n\nReference · Hazzard 8e, Ch. 33, p. 482, Table 33-7.",
     "ref": "Hazzard Ch 33 — LOW VISION: ASSESSMENT AND REHABILITATION",
     "images": [],
     "topic": 36,
@@ -125056,46 +125063,46 @@
     "chapterTitle": "LOW VISION: ASSESSMENT AND REHABILITATION",
     "sourceType": "Hazzard practice",
     "sourceChecked": {
-      "release": "v367",
-      "route": "full-treatment-r3",
-      "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed.",
-      "locator": "pp. 472, 482–483",
+      "release": "v671",
+      "route": "fix70a-book-check",
+      "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 33",
+      "locator": "p. 482, Table 33-7",
       "outcome": "VERIFIED",
-      "changedAt": "2026-11-30T03:30:00+00:00"
+      "changedAt": "2026-12-12T22:40:00+02:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Patterned stair carpeting.** Decorative carpet patterns camouflage step edges and obscure depth transitions on stairs."
+          "body": ". Patterned carpet.** Busy patterns should be eliminated."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Higher-power multifocal bifocals.** Multifocal lenses blur steps in the lower field and double fall risk."
+          "body": ". Multifocals.** Glasses do not mark the step edges."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Contrasting step-edge tape.** Bright contrasting tape clearly defines each tread and riser boundary during descent (pp. 472, 482–483)."
+          "body": ". Contrasting tape.** This marks each step."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Spectacle-mounted distance telescope.** Telescopes narrow the visual field and distort spatial judgment during stair walking."
+          "body": ". Telescope.** Telescopes are for distant targets."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Contrasting tape along step edges clearly marks stairs in macular degeneration.** Removing busy carpet patterns and avoiding multifocals while walking further reduces falls. Bifocal lower segments blur steps and double edge-of-step fall risk.\n"
+        "text": "**Increasing contrast between objects and background, such as marking steps with contrasting color on the risers and removing busy patterns, makes stairs visible.**\n"
       },
       {
         "options": [
@@ -125118,7 +125125,7 @@
         ]
       },
       {
-        "text": "\nTrap: Multifocal bifocals aid seated reading, whereas stairs require unobstructed distance glasses."
+        "text": "\nReference · Hazzard 8e, Ch. 33, p. 482, Table 33-7."
       }
     ],
     "content_changed": true
