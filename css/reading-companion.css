@@ -1,8 +1,6 @@
 @media (min-width:1200px) {
-  :is(#readerScroll,#mcqViewport) {
-    --passage-trigger-width:11rem;
-  }
   #readerScroll {
+    --passage-trigger-width:11rem;
     --companion-width:clamp(180px,var(--preferred-companion,min(21vw,340px)),35vw);
     --column-inset:max(0px,calc((100% - var(--app-column)) / 2));
     --column-start:var(--column-inset);
