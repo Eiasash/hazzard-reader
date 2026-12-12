@@ -2,10 +2,17 @@
   "schema": 1,
   "releases": [
     {
-      "version": "v675",
+      "version": "v676",
       "date": "2026-12-13",
       "changes": [
         "Bonus practice is now Next questions: after Today it gives you up to 30 questions you have never answered, in a mixed order; reviews stay under Overdue reviews · Clear them. Questions you answered before they were reworded count as answered again and are not served again. Practice cards keep their name and count on one line."
+      ]
+    },
+    {
+      "version": "v675",
+      "date": "2026-12-13",
+      "changes": [
+        "Explanations for about 420 practice questions in the high-yield chapters say again why each choice is right or wrong, and each now ends with the trap to watch for."
       ]
     },
     {
