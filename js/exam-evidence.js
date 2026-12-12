@@ -934,5 +934,31 @@ window.HazzardEvidence = (() => {
     const refLinkHref=hasNonHazzardRefLine?'':readHref;
     return {readHref,refLinkHref,readChapter,readPage,readAnchor,readLabel,isBookPage,isChapterOnly,hasRelatedTeaching,parsed,extraReadLinks};
   }
-  return {askedBadge,askedLabel,askedDescription,badgeEntries,cloneTableControls,syncCaseLabels,sittingLabel,sittingDate,load,forChapter,preload:references,references,parseHazzardReference,priorEditionAsides,splitReferenceLine,linkifyReferenceParagraph,resolveReferenceTarget,label,questionURL,pageURL,openPage,decorate,addPassages,backControl,studyIds,counts,citationLine,isRebuilt};
+  // The Harrison chapters that have a Summary of their own (manifest "H<n>s").
+  let harrisonSummaries=null;
+  function summaryPages(){
+    return harrisonSummaries ||= Promise.resolve(window.HazzardManifest||fetch('manifest.json').then(r=>r.json()))
+      .then(m=>new Set((m?.chapters||[]).map(c=>String(c.number)).filter(n=>/^H\d+s$/.test(n))))
+      .catch(()=>{harrisonSummaries=null;return new Set();});
+  }
+  // The one "Chapter summary" target of an explanation (question screens and the past-paper review): the Summary passage
+  // that cites the question, one of its pages or its table/figure, in the first of the question's chapters that has one;
+  // with no passage, a Harrison question's own Harrison chapter Summary; otherwise none (a Summary's top lands nowhere).
+  // passages: studyPassages by chapter ({q,p,o} sets); harrison: summaryPages()'s set.
+  function summaryTarget(q,{chapters=[],pages=[],objects=[],readPage=0,passages={},harrison=new Set()}={}){
+    const id=window.HazzardMCQ?.currentId?.(q.id)||q.id;
+    const cites=c=>{
+      const sp=passages[c];if(!sp)return false;
+      if(sp.q?.has(q.id)||sp.q?.has(id))return true;
+      return pages.some(p=>sp.p?.has(p))||objects.some(o=>sp.o?.has(o));
+    };
+    const chapter=[...new Set(chapters.map(String))].filter(c=>/^\d+$/.test(c)).find(cites);
+    if(chapter){
+      const sp=passages[chapter],page=(readPage&&sp.p?.has(readPage)?readPage:pages.find(p=>sp.p?.has(p)))||readPage||0;
+      return '?chapter='+encodeURIComponent(chapter+'s')+'&examBack=1&studyQ='+encodeURIComponent(id)+(page?'&studyP='+page:'')+'#study-target';
+    }
+    const own=[q.harrisonChapter,...(q.harrisonChapters||[])].filter(n=>n!=null).map(n=>'H'+n+'s').find(n=>harrison.has(n));
+    return own?'?chapter='+own+'&examBack=1':'';
+  }
+  return {summaryPages,summaryTarget,askedBadge,askedLabel,askedDescription,badgeEntries,cloneTableControls,syncCaseLabels,sittingLabel,sittingDate,load,forChapter,preload:references,references,parseHazzardReference,priorEditionAsides,splitReferenceLine,linkifyReferenceParagraph,resolveReferenceTarget,label,questionURL,pageURL,openPage,decorate,addPassages,backControl,studyIds,counts,citationLine,isRebuilt};
 })();

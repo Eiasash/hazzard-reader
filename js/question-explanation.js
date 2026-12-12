@@ -249,7 +249,10 @@ window.HazzardCreateQuestionExplanation=({isProseRange, proseWalker, questionScr
     section.append(fold);
   }
 
+  // The Chapter summary line of the Sources fold. A link to the bare top of the law or articles Summary lands on no
+  // passage, so it is not shown (HazzardEvidence.summaryTarget decides the chapter links).
   function summaryPassage(section,href){
+    if(/^\?chapter=(?:laws|articles)&examBack=1$/.test(href||''))href='';
     if(!section||!href)return;
     let fold=section.querySelector(':scope > .answer-sources');
     if(!fold){
