@@ -49,9 +49,11 @@ addEventListener('pagehide',rememberScreen);
 document.addEventListener('visibilitychange',()=>{if(document.hidden)rememberScreen();});
 // Chrome saves localStorage to disk late (it rate-limits commits; seconds to minutes behind), and the system killing the
 // app in that window loses what was written as it hid. So the record is also written when a screen has opened and
-// settled, well before he leaves it; the write at the hide adds the place within it.
+// settled, and on every question change (each question screen fires reader-question-navigation, then saves its place
+// in its history entry, so the write waits a turn), well before he leaves it.
 let screenTimer=0;
 addEventListener('hazzard-trail-change',()=>{clearTimeout(screenTimer);screenTimer=setTimeout(()=>{if(!document.hidden)rememberScreen();},2000);});
+document.addEventListener('reader-question-navigation',()=>setTimeout(()=>{if(!document.hidden)rememberScreen();}));
 // A question screen gets its scroll back once it has rendered (chapters restore their own reading place).
 if(launchScreen?.scroll>0)addEventListener('hazzard-reader-ready',()=>{
   Promise.resolve(window.HazzardRouter?.settled?.()).then(()=>setTimeout(()=>{
