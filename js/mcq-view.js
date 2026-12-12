@@ -449,7 +449,7 @@ window.HazzardMCQView = function({chapter,viewport,readerScroll,onShow,onNotes,o
           card?.querySelector('.practice-result-actions>button')?.classList.add('primary');
           return;
         }
-        host.innerHTML=[...groups].map(([key,g],i)=>'<a'+(i?'':' class="primary"')+' href="'+escape(g.href)+'"><bdi>'+escape(window.HazzardChapterLabel?.(key)||key)+'</bdi><small> · '+g.count+' saved</small></a>').join('');
+        host.innerHTML=[...groups].map(([key,g],i)=>'<a'+(i?'':' class="primary"')+' href="'+escape(g.href)+'"><span><bdi>'+escape(window.HazzardChapterLabel?.(key)||key)+'</bdi><small> · '+g.count+' saved</small></span></a>').join('');
       };
       const need=found.map(r=>r.q).filter(q=>!HazzardQuestionData.ready(q));
       if(!need.length){paint();return;}
