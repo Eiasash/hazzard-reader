@@ -2,6 +2,13 @@
   "schema": 1,
   "releases": [
     {
+      "version": "v649",
+      "date": "2026-12-12",
+      "changes": [
+        "The Practice tab shows the 'Overdue reviews · N' line under Today, as Home and the Today screen do; Progress offers the weak-topic mix whenever the mix has weak topics to draw."
+      ]
+    },
+    {
       "version": "v648",
       "date": "2026-12-12",
       "changes": [
