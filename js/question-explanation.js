@@ -136,7 +136,7 @@ window.HazzardCreateQuestionExplanation=({isProseRange, proseWalker, questionScr
     const fold=document.createElement('details'),label=document.createElement('summary');
     fold.className='answer-sources';fold.dataset.readerMetadata='answer-sources';fold.dir=he?'rtl':'ltr';
     fold.append(label);
-    const rows=new Map(),works=new Set(),books=new Map();
+    const rows=new Map(),works=new Map(),books=new Map();
     const bookOf=key=>key.match(/^(?:hazzard|harrison|ham(?:[’']s)?)\s+\d+e\b/u)?.[0];
     function covers(citation,detail){
       if((' '+citation+' ').includes(' '+detail+' '))return true;
@@ -144,10 +144,47 @@ window.HazzardCreateQuestionExplanation=({isProseRange, proseWalker, questionScr
       if(!locators||locators.join(' ')!==detail)return false;
       return locators.every(part=>{
         if((' '+citation+' ').includes(' '+part+' '))return true;
-        const page=part.match(/^p\. (\d+)$/);if(!page)return false;
+        // A page, or a page range, inside one cited span.
+        const page=part.match(/^p\. (\d+)(?:-(\d+))?$/);if(!page)return false;
+        const from=Number(page[1]),to=Number(page[2]||page[1]);
         return [...citation.matchAll(/\bp\. (\d+(?:-\d+)?(?: \d+(?:-\d+)?)*)/g)].some(list=>
-          list[1].split(' ').some(span=>{const [a,b=a]=span.split('-').map(Number);return a<=Number(page[1])&&Number(page[1])<=b;}));
+          list[1].split(' ').some(span=>{const [a,b=a]=span.split('-').map(Number);return a<=from&&to<=b;}));
       });
+    }
+    const lineText=el=>{const copy=el.cloneNode(true);copy.querySelectorAll('[data-reader-metadata="ref-links"]').forEach(n=>n.remove());return copy.textContent.trim();};
+    // A Source label citing a book page a line above already cites is that source again: the line keeps one citation,
+    // and the label's section name joins it after that page only when it adds words.
+    function sameSource(row,key,book,existing){
+      // Every page (each page of a range), table, figure and chapter the label names must already be cited.
+      const detail=key.slice(book.length).trim(),locator=detail.match(/^(?:(?:p\.|table|figure|ch\.)\s+\d+(?:-\d+)?(?:\s+\d+(?:-\d+)?)*\s*)+/)?.[0].trim();
+      const known=citationKey(lineText(existing));
+      const parts=(locator?detail.match(/\b(?:p\.|table|figure|ch\.)\s+\d+(?:-\d+)?(?:\s+\d+(?:-\d+)?)*/g)||[]:[]).flatMap(part=>{
+        const [kind,...items]=part.split(/\s+/);
+        if(kind!=='p.')return [part];
+        return items.flatMap(item=>{const [a,b=a]=item.split('-').map(Number);return b>=a&&b-a<=40?Array.from({length:b-a+1},(_,i)=>'p. '+(a+i)):['p. '+item];});
+      });
+      if(!parts.length||!parts.every(part=>covers(known,part)))return false;
+      // The section names only: page, table and figure locators and joining words leave; names the line already says stay out.
+      const have=new Set(known.replace(/[^\p{L}\p{N}.]+/gu,' ').split(' '));
+      const section=(lineText(row).replace(/^\s*(?:Sources?|מקור)\s*:\s*/iu,'')
+        .match(/^.*?\d+e\b[\s·,:]*(?:(?:pp?\.|pages?|tables?|fig(?:ure)?s?\.?|ch(?:apter)?\.?)\s*\d[\d\s,–—−-]*[\s,;·]*)+(.*)$/iu)?.[1]||'')
+        .replace(/\b(?:pp?\.|pages?)\s*\d[\d\s,–—−-]*/giu,';').replace(/\b(?:tables?|fig(?:ure)?s?\.?|box(?:es)?)\s*\d+(?:[-–]\d+)?[a-z]?/giu,';')
+        .split(/\s*[;,]\s*/u).map(part=>part.replace(/^[\s().]+|[\s().]+$/gu,'').replace(/^(?:and|or|&)\b\s*|\s*\b(?:and|or|&)$/giu,'').trim())
+        .filter(part=>part&&!citationKey(part).replace(/[^\p{L}\p{N}.]+/gu,' ').trim().split(' ').every(w=>have.has(w))).join(', ');
+      if(section){
+        const page=Number(locator.match(/^p\. (\d+)/)?.[1]),nodes=[],walker=document.createTreeWalker(existing,NodeFilter.SHOW_TEXT);
+        let all='';
+        while(walker.nextNode()){const n=walker.currentNode;if(n.parentElement.closest('[data-reader-metadata="ref-links"]'))continue;nodes.push([n,all.length]);all+=n.data;}
+        const cite=page?[...all.matchAll(new RegExp(String.raw`(?:\bpp?\.?\s*|\bpages?\s+)(`+HazzardChapterContent.PAGE_LIST+')','giu'))]
+          .find(m=>m[1].split(/\s*,\s*/).some(span=>{const [a,b=a]=span.split(/\s*[–—−-]\s*/).map(Number);return a<=page&&page<=b;})):null;
+        let at=all.replace(/[\s.]+$/u,'').length;
+        if(cite){const end=cite.index+cite[0].length,stop=all.slice(end).search(/;|\.(?=\s|$)/u);if(stop>=0)at=end+stop;}
+        const join=document.createTextNode(', '+section),hit=nodes.find(([n,start])=>start<=at&&at<start+n.length);
+        if(hit){const [n,start]=hit;n.splitText(at-start);n.after(join);}
+        else{const last=nodes.at(-1)?.[0],tail=last?.parentElement.closest('a')||last;tail?tail.after(join):existing.append(join);}
+      }
+      for(const a of row.querySelectorAll('a[href]'))if(![...existing.querySelectorAll('a[href]')].some(link=>link.href===a.href))existing.append(' · ',a.cloneNode(true));
+      row.remove();return true;
     }
     function register(row,examList=false){
       const copy=row.cloneNode(true);
@@ -156,6 +193,7 @@ window.HazzardCreateQuestionExplanation=({isProseRange, proseWalker, questionScr
       if(!key)return;
       const book=bookOf(key),existing=books.get(book);
       const line=rows.get(key)||(existing&&covers(citationKey(existing.textContent),key.slice(book.length).trim())?existing:null);
+      if(!line&&existing&&row.matches('[data-answer-citation]')&&sameSource(row,key,book,existing))return;
       if(line){
         for(const a of row.querySelectorAll('a[href]')){
           if(![...line.querySelectorAll('a[href]')].some(link=>link.href===a.href))line.append(' · ',a.cloneNode(true));
@@ -177,8 +215,9 @@ window.HazzardCreateQuestionExplanation=({isProseRange, proseWalker, questionScr
         if(!key)continue;
         // A grouped Ministry citation may name multiple numbered circulars.
         const circulars=/^חוזרי (?:מינהל|מנהל) רפואה/u.test(key)?key.match(/\b\d+\/\d{4}\b/g):null;
-        if(circulars)for(const id of circulars)works.add('חוזר מינהל רפואה '+id);
-        else works.add(book||key);
+        if(!works.has(row))works.set(row,new Set());
+        if(circulars)for(const id of circulars)works.get(row).add('חוזר מינהל רפואה '+id);
+        else works.get(row).add(book||key);
         if(book&&!books.has(book))books.set(book,row);
         if(!rows.has(key))rows.set(key,row);
       }
@@ -211,7 +250,7 @@ window.HazzardCreateQuestionExplanation=({isProseRange, proseWalker, questionScr
       }
       // A bare label already printed inside another source line is not a source of its own.
       const words=text=>' '+citationKey(text).replace(/[^\p{L}\p{N}.]+/gu,' ').trim()+' ';
-      if(!href&&words(fold.textContent).includes(words(entry.label)))continue;
+      if(!href&&words([...fold.querySelectorAll('p')].filter(p=>!p.closest('[hidden]')).map(p=>p.textContent).join('\n')).includes(words(entry.label)))continue;
       const row=document.createElement('p');row.dir='auto';
       const existing=book&&books.get(book);
       if(existing){
@@ -245,7 +284,9 @@ window.HazzardCreateQuestionExplanation=({isProseRange, proseWalker, questionScr
       const ownLink=[...el.querySelectorAll('a[href]')].some(a=>![...fold.querySelectorAll('a[href]')].some(b=>!el.contains(b)&&b.href===a.href));
       if(longer&&!ownLink)el.hidden=true;
     }
-    label.textContent='Sources'+(works.size?' ('+works.size+')':'');
+    // The count is the works named by the lines still shown: a merged or hidden duplicate line adds none.
+    const shownWorks=new Set([...works].filter(([row])=>fold.contains(row)&&!row.closest('[hidden]')).flatMap(([,set])=>[...set]));
+    label.textContent='Sources'+(shownWorks.size?' ('+shownWorks.size+')':'');
     for(const row of fold.querySelectorAll('p'))linkRow(row);
     section.append(fold);
   }
