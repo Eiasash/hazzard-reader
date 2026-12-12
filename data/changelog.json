@@ -2,10 +2,17 @@
   "schema": 1,
   "releases": [
     {
-      "version": "v673",
+      "version": "v674",
       "date": "2026-12-12",
       "changes": [
         "Practice questions in six chapters (diabetes, pneumonia and tuberculosis, thyroid, back pain, urinary tract infection, endocrine disorders) checked against the book: case-based questions with four matched choices and rewritten explanations; five Harrison review questions the book contradicts were withdrawn."
+      ]
+    },
+    {
+      "version": "v673",
+      "date": "2026-12-12",
+      "changes": [
+        "Israeli law practice questions: all 289 rewritten as short cases with even choices, and every explanation checked line by line against the law or Ministry of Health text it cites."
       ]
     },
     {
