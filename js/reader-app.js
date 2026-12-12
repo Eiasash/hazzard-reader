@@ -865,17 +865,22 @@ for(const [selector,icon] of [['#themeLabel','sun'],['#fontLabel','page'],['.set
 const sectionHeading=document.createElement('div');sectionHeading.className='nav-page-title';
 const sectionTitle=document.createElement('h1');
 sectionHeading.append(sectionTitle);libraryHeader.after(sectionHeading);
-// The Weak spots and Saved questions cards' labels are in the page's markup; this adds only their counts.
+// The Weak spots and Saved questions cards' labels are in the page's markup; this adds only their counts, beside the
+// label in the count style (css/reader-design.css), none when the count cannot be read.
+function practiceCount(card,n){
+   let count=card.querySelector('.practice-count');
+   if(n===null){count?.remove();return;}
+   if(!count){count=document.createElement('span');count.className='practice-count';card.querySelector('strong').append(count);}
+   count.textContent=' ('+n+')';
+}
 function showPracticeCounts(){
-   const label=$('#practiceWeakSpots strong').lastChild;
    HazzardLoadScript('js/mistake-cards.js').then(()=>HazzardMistakeCards.weakSpots()).then(rows=>{
-      label.data='Weak spots ('+rows.length+')';
-   }).catch(()=>{label.data='Weak spots';});
+      practiceCount($('#practiceWeakSpots'),rows.length);
+   }).catch(()=>practiceCount($('#practiceWeakSpots'),null));
    // The Saved questions card adds the Saved screen's count (HazzardMCQ.savedQuestions).
-   const saved=$('#practiceSaved strong').lastChild;
    Promise.all([HazzardStudyHome.catalog(),HazzardMCQ.loadAliases()]).then(([all])=>{
-      saved.data='Saved questions ('+HazzardMCQ.savedQuestions(all).length+')';
-   }).catch(()=>{saved.data='Saved questions';});
+      practiceCount($('#practiceSaved'),HazzardMCQ.savedQuestions(all).length);
+   }).catch(()=>practiceCount($('#practiceSaved'),null));
 }
 let requestedFlashcardScope;
 function displayPane(name,snap=null){
@@ -4633,9 +4638,11 @@ addEventListener('storage',e=>{if(e.key===BOOKMARK_KEY||e.key===null){refreshSav
 addEventListener('pageshow',e=>{if(e.persisted)refreshSavedPlaces()});
 document.addEventListener('visibilitychange',()=>{if(!document.hidden)refreshSavedPlaces()});
 // Home follows the last chapter actually read, across chapters.
-function resumeTodayBonus(){
+// The Next questions set (or a Bonus set from before it) still open today; peek returns it without opening it.
+function resumeTodayBonus(peek=false){
   const visit=tabVisits.bonus,batch=visit?.state?.bonusBatch;
-  return batch?.day===HazzardReview.day()&&!batch.overdue&&batch.ids.some(id=>!batch.answers[id]?.checked)&&openTabVisit(visit);
+  const open=batch?.day===HazzardReview.day()&&!batch.overdue&&batch.ids.some(id=>!batch.answers[id]?.checked);
+  return peek?(open?batch:null):open&&openTabVisit(visit);
 }
 const TODAY_LINE_KEY='hazzard-today-line-v1';
 // A restored backup changes the count: the old line is not shown again.
