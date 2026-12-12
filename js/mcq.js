@@ -1121,7 +1121,7 @@ const retired=id=>RETIRED_IDS.has(currentId(id));
     const pool=nextPool(items),day=HazzardReview.day();
     const ids=drawTodayNew(pool,Math.min(NEXT_SIZE,pool.length),day,crypto.randomUUID(),HazzardStats.todayDrawTopics(topicData));
     if(ids.length&&!writeCursor('next',{day,ids}))throw Error('The new set could not be saved. Try again.');
-    return {scope:'today',day,ids,position:0,answers:{},extra:true,next:true};
+    return {scope:'today',day,ids,position:0,answers:{},extra:true,next:true,at:Date.now()};
   }
   let todayCatalog,todayProgressStamp,todayProgressValue;
   function publishTodayProgress(items=todayCatalog){
