@@ -7,6 +7,8 @@ Produce release handoffs with `tools/write_release_report.py --branch BRANCH --t
 
 Use everyday or clinical language for reader controls. A first-time reader should be able to identify the screen, its actions and the way back from the interface itself. Clarify ambiguous controls and remove instructions made redundant by the clearer label. List each renamed or removed label in the release report.
 
+Read and check Hazzard book text only through C:\Users\eiasa\tools\hazzard\book.py (CLAUDE.md, Book source). Question stems and choices never name their source (Hazzard, Harrison, the book, the chapter).
+
 ## Review guidelines
 
 Report what can cost the reader study time, saved work or correct teaching; skip style and refactoring suggestions.
