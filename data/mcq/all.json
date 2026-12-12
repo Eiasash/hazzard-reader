@@ -19005,7 +19005,7 @@
     "id": "mcq-90507ce1829dae10f6d7ca4a",
     "sourceIndex": 237,
     "kind": "practice",
-    "q": "An 80-year-old man with hypertension, stage 3a CKD (eGFR 52), and albuminuria is being assessed for antihypertensive treatment. Which statement about treatment selection is supported by Hazzard?",
+    "q": "An 80-year-old man with hypertension, stage 3a chronic kidney disease (eGFR 52) and albuminuria is being assessed for antihypertensive treatment. Which statement about the choice of treatment is correct?",
     "o": [
       "Combining an ACE inhibitor with an ARB reduces complications compared with using one agent",
       "An ACE inhibitor or ARB lowers blood pressure and decreases proteinuria",
@@ -19017,7 +19017,7 @@
       1
     ],
     "t": "Hazzard",
-    "explanation": "**Use one ACE inhibitor or ARB in albuminuric CKD to lower pressure and proteinuria.** Titrate a single agent to its highest tolerated dose rather than combining two blockers. Dual renin-angiotensin blockade increases complications without improving renal outcomes in older adults.\n\n**A. Combine ACEi and ARB.** Combining an ACE inhibitor and ARB raises complication rates and should be avoided.\n**B. Single ACEi or ARB.** Using one ACE inhibitor or ARB lowers blood pressure and reduces proteinuria (p. 1279).\n**C. Lowering pressure speeds progression.** Controlling hypertension slows chronic kidney disease progression rather than accelerating renal decline.\n**D. Ignore proteinuria during selection.** Antihypertensive selection in albuminuric CKD targets both blood pressure control and proteinuria reduction.\n\nTrap: Combining an ACE inhibitor and ARB seems stronger, yet dual blockade worsens complications.",
+    "explanation": "**Antihypertensives in CKD are chosen for proteinuria and progression as well as blood pressure.** Blocking the renin-angiotensin system with an ACE inhibitor or an ARB lowers blood pressure and also decreases proteinuria; combining an ACE inhibitor with an ARB is associated with more complications and is not advised.\n\n**A. ACE inhibitor plus ARB.** The combination is associated with increased complications and is in general not advised.\n**B. ACE inhibitor or ARB.** Either lowers blood pressure and decreases proteinuria.\n**C. Lowering pressure speeds CKD.** Blood pressure control has been shown to limit CKD progression.\n**D. Proteinuria set aside.** The choice should be guided by blood pressure, delaying progression and controlling proteinuria together.\n\nTrap: Two blockers seem stronger than one, but dual blockade adds complications.\n\nReference · Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 83, p. 1279",
     "ref": "Hazzard Ch 83 — KIDNEY DISEASES",
     "images": [],
     "topic": 19,
@@ -19026,46 +19026,46 @@
     "chapterTitle": "Kidney Diseases",
     "sourceType": "Hazzard practice",
     "sourceChecked": {
-      "release": "v369",
-      "route": "round5-audit",
+      "release": "v670",
+      "route": "fix70c-source-review",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed.",
-      "locator": "p. 1279, CKD Management",
+      "locator": "p. 1279",
       "outcome": "VERIFIED",
-      "changedAt": "2026-11-30T07:00:00+00:00"
+      "changedAt": "2026-12-12T23:22:27+02:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Combine ACEi and ARB.** Combining an ACE inhibitor and ARB raises complication rates and should be avoided."
+          "body": ". ACE inhibitor plus ARB.** The combination is associated with increased complications and is in general not advised."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Single ACEi or ARB.** Using one ACE inhibitor or ARB lowers blood pressure and reduces proteinuria (p. 1279)."
+          "body": ". ACE inhibitor or ARB.** Either lowers blood pressure and decreases proteinuria."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Lowering pressure speeds progression.** Controlling hypertension slows chronic kidney disease progression rather than accelerating renal decline."
+          "body": ". Lowering pressure speeds CKD.** Blood pressure control has been shown to limit CKD progression."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Ignore proteinuria during selection.** Antihypertensive selection in albuminuric CKD targets both blood pressure control and proteinuria reduction."
+          "body": ". Proteinuria set aside.** The choice should be guided by blood pressure, delaying progression and controlling proteinuria together."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Use one ACE inhibitor or ARB in albuminuric CKD to lower pressure and proteinuria.** Titrate a single agent to its highest tolerated dose rather than combining two blockers. Dual renin-angiotensin blockade increases complications without improving renal outcomes in older adults.\n"
+        "text": "**Antihypertensives in CKD are chosen for proteinuria and progression as well as blood pressure.** Blocking the renin-angiotensin system with an ACE inhibitor or an ARB lowers blood pressure and also decreases proteinuria; combining an ACE inhibitor with an ARB is associated with more complications and is not advised.\n"
       },
       {
         "options": [
@@ -19088,9 +19088,10 @@
         ]
       },
       {
-        "text": "\nTrap: Combining an ACE inhibitor and ARB seems stronger, yet dual blockade worsens complications."
+        "text": "\nTrap: Two blockers seem stronger than one, but dual blockade adds complications.\n\nReference · Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 83, p. 1279"
       }
-    ]
+    ],
+    "content_changed": true
   },
   {
     "id": "mcq-19200b160f41788c44c397e6",
@@ -19099,7 +19100,7 @@
     "q": "A 76-year-old man with stage 4 chronic kidney disease has persistent hyperphosphatemia despite adhering to a low-phosphate diet. His serum 25-OH-vitamin D level is normal. Which intervention directly targets the persistent hyperphosphatemia?",
     "o": [
       "Start oral cholecalciferol supplementation to lower serum phosphate",
-      "Add an oral phosphate binder to maintain normal serum phosphate",
+      "Add an oral phosphate binder such as sevelamer or calcium acetate",
       "Start calcitriol to treat hyperphosphatemia and suppress PTH",
       "Refer for parathyroidectomy as the next step for phosphate control"
     ],
@@ -19108,7 +19109,7 @@
       1
     ],
     "t": "Hazzard",
-    "explanation": "**Add an oral phosphate binder with meals when diet alone fails to control CKD hyperphosphatemia.** Binders such as sevelamer, lanthanum carbonate, or restricted-dose calcium acetate limit gut phosphate absorption. Cholecalciferol corrects low vitamin D stores, while calcitriol can worsen hyperphosphatemia and hypercalcemia.\n\n**A. Oral cholecalciferol supplementation.** Cholecalciferol repletes vitamin D stores and does not lower serum phosphate.\n**B. Oral phosphate binder.** Oral phosphate binders taken with meals complex dietary phosphate and limit gut absorption (pp. 1280, 1295).\n**C. Start calcitriol for hyperphosphatemia.** Active vitamin D increases calcium and phosphate absorption, worsening hyperphosphatemia. Calcitriol is reserved for severe progressive hyperparathyroidism in advanced CKD.\n**D. Refer for parathyroidectomy.** Parathyroidectomy treats refractory secondary hyperparathyroidism rather than persistent dietary hyperphosphatemia.\n\nTrap: Active vitamin D suppresses PTH, yet it raises rather than lowers serum phosphate.",
+    "explanation": "**When a low-phosphate diet fails, an oral phosphate binder keeps phosphate normal.** Calcium acetate, sevelamer or lanthanum carbonate may have to be given; low 25-OH-vitamin D is treated with cholecalciferol or ergocalciferol, and active vitamin D is kept for PTH that does not respond to supplementation.\n\n**A. Cholecalciferol.** Cholecalciferol treats low 25-OH-vitamin D, which is normal here; it does not lower phosphate.\n**B. Phosphate binder.** Oral binders are the next step when diet does not maintain normal phosphate.\n**C. Calcitriol.** Active vitamin D is for raised PTH unresponsive to vitamin D and must be used with great care because of hypercalcemia and hyperphosphatemia.\n**D. Parathyroidectomy.** Parathyroidectomy is for refractory hyperparathyroidism, not hyperphosphatemia that a binder has not yet been tried for.\n\nTrap: Calcitriol suppresses PTH but can raise phosphate.\n\nReference · Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 83, pp. 1280, 1295",
     "ref": "Hazzard Ch 83 — KIDNEY DISEASES",
     "images": [],
     "topic": 24,
@@ -19117,46 +19118,46 @@
     "chapterTitle": "Kidney Diseases",
     "sourceType": "Hazzard practice",
     "sourceChecked": {
-      "release": "v393",
-      "route": "g6-audit",
+      "release": "v670",
+      "route": "fix70c-source-review",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed.",
-      "locator": "pp. 1280, 1295, CKD Comorbidity and Bone Disorders",
+      "locator": "pp. 1280, 1295",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-02"
+      "changedAt": "2026-12-12T23:22:27+02:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Oral cholecalciferol supplementation.** Cholecalciferol repletes vitamin D stores and does not lower serum phosphate."
+          "body": ". Cholecalciferol.** Cholecalciferol treats low 25-OH-vitamin D, which is normal here; it does not lower phosphate."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Oral phosphate binder.** Oral phosphate binders taken with meals complex dietary phosphate and limit gut absorption (pp. 1280, 1295)."
+          "body": ". Phosphate binder.** Oral binders are the next step when diet does not maintain normal phosphate."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Start calcitriol for hyperphosphatemia.** Active vitamin D increases calcium and phosphate absorption, worsening hyperphosphatemia. Calcitriol is reserved for severe progressive hyperparathyroidism in advanced CKD."
+          "body": ". Calcitriol.** Active vitamin D is for raised PTH unresponsive to vitamin D and must be used with great care because of hypercalcemia and hyperphosphatemia."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Refer for parathyroidectomy.** Parathyroidectomy treats refractory secondary hyperparathyroidism rather than persistent dietary hyperphosphatemia."
+          "body": ". Parathyroidectomy.** Parathyroidectomy is for refractory hyperparathyroidism, not hyperphosphatemia that a binder has not yet been tried for."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Add an oral phosphate binder with meals when diet alone fails to control CKD hyperphosphatemia.** Binders such as sevelamer, lanthanum carbonate, or restricted-dose calcium acetate limit gut phosphate absorption. Cholecalciferol corrects low vitamin D stores, while calcitriol can worsen hyperphosphatemia and hypercalcemia.\n"
+        "text": "**When a low-phosphate diet fails, an oral phosphate binder keeps phosphate normal.** Calcium acetate, sevelamer or lanthanum carbonate may have to be given; low 25-OH-vitamin D is treated with cholecalciferol or ergocalciferol, and active vitamin D is kept for PTH that does not respond to supplementation.\n"
       },
       {
         "options": [
@@ -19179,7 +19180,7 @@
         ]
       },
       {
-        "text": "\nTrap: Active vitamin D suppresses PTH, yet it raises rather than lowers serum phosphate."
+        "text": "\nTrap: Calcitriol suppresses PTH but can raise phosphate.\n\nReference · Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 83, pp. 1280, 1295"
       }
     ],
     "sourceOptionOrder": true,
@@ -28282,7 +28283,7 @@
       1
     ],
     "t": "Hazzard",
-    "explanation": "**Preexisting renal vascular disease reduces renal reserve, causing prerenal AKI during mild hypovolemia or hypotension.** Prerenal AKI reflects acute reversible hypoperfusion from volume loss, low oncotic pressure, low cardiac output, or impaired autoregulation. NSAIDs block afferent prostaglandin vasodilation while ACE inhibitors and ARBs block efferent angiotensin II vasoconstriction.\n\n**A. Edema excludes low-output prerenal AKI.** Low cardiac output causes prerenal hypoperfusion despite coexisting peripheral or pulmonary edema. Kidneys respond to effective arterial perfusion rather than total body fluid volume.\n**B. Vascular disease raises prerenal risk.** Narrowed renal arteries depend heavily on autoregulation to preserve glomerular filtration (pp. 1281–1282). Mild volume depletion or blood pressure drops can therefore trigger prerenal acute kidney injury.\n**C. Unilateral obstruction markedly raises creatinine.** Unilateral ureteral obstruction rarely raises creatinine markedly when the contralateral kidney works normally. A healthy second kidney compensates unless both ureters or a solitary kidney obstructs.\n**D. Drug-induced tubular obstruction mechanism.** NSAIDs and ACE inhibitors cause prerenal AKI by disrupting autoregulation, not tubular obstruction.\n\nTrap: Total-body edema does not protect kidneys from hypoperfusion when cardiac output is low.",
+    "explanation": "**Prerenal AKI is acute, reversible renal hypoperfusion, and diseased renal vessels lower the threshold.** It follows volume depletion, low oncotic pressure, low cardiac output or interference with autoregulation by drugs such as ACE inhibitors and NSAIDs; with preexisting renal vascular disease, milder hypovolemia or hypotension is enough.\n\n**A. Edema excludes prerenal AKI.** Decreased cardiac output can cause a prerenal state even with peripheral and pulmonary edema.\n**B. Vascular disease raises the risk.** Preexisting renal vascular disease increases prerenal risk with milder hypovolemia or hypotension.\n**C. Unilateral obstruction, big rise.** Obstruction of one ureter usually does not raise creatinine markedly unless there is preexisting CKD or one functional kidney.\n**D. Drugs obstruct tubules.** ACE inhibitors and NSAIDs cause prerenal AKI by interfering with renal autoregulation.\n\nReference · Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 83, pp. 1281–1282, Table 83-1",
     "ref": "Hazzard Ch 83 — KIDNEY DISEASES",
     "images": [],
     "topic": 8,
@@ -28291,46 +28292,46 @@
     "chapterTitle": "Kidney Diseases",
     "sourceType": "Hazzard practice",
     "sourceChecked": {
-      "release": "v393",
-      "route": "g6-audit",
+      "release": "v670",
+      "route": "fix70c-source-review",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed.",
-      "locator": "pp. 1281–1282, Table 83-1 and AKI Pathophysiology",
+      "locator": "pp. 1281–1282, Table 83-1",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-02"
+      "changedAt": "2026-12-12T23:22:27+02:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Edema excludes low-output prerenal AKI.** Low cardiac output causes prerenal hypoperfusion despite coexisting peripheral or pulmonary edema. Kidneys respond to effective arterial perfusion rather than total body fluid volume."
+          "body": ". Edema excludes prerenal AKI.** Decreased cardiac output can cause a prerenal state even with peripheral and pulmonary edema."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Vascular disease raises prerenal risk.** Narrowed renal arteries depend heavily on autoregulation to preserve glomerular filtration (pp. 1281–1282). Mild volume depletion or blood pressure drops can therefore trigger prerenal acute kidney injury."
+          "body": ". Vascular disease raises the risk.** Preexisting renal vascular disease increases prerenal risk with milder hypovolemia or hypotension."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Unilateral obstruction markedly raises creatinine.** Unilateral ureteral obstruction rarely raises creatinine markedly when the contralateral kidney works normally. A healthy second kidney compensates unless both ureters or a solitary kidney obstructs."
+          "body": ". Unilateral obstruction, big rise.** Obstruction of one ureter usually does not raise creatinine markedly unless there is preexisting CKD or one functional kidney."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Drug-induced tubular obstruction mechanism.** NSAIDs and ACE inhibitors cause prerenal AKI by disrupting autoregulation, not tubular obstruction."
+          "body": ". Drugs obstruct tubules.** ACE inhibitors and NSAIDs cause prerenal AKI by interfering with renal autoregulation."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Preexisting renal vascular disease reduces renal reserve, causing prerenal AKI during mild hypovolemia or hypotension.** Prerenal AKI reflects acute reversible hypoperfusion from volume loss, low oncotic pressure, low cardiac output, or impaired autoregulation. NSAIDs block afferent prostaglandin vasodilation while ACE inhibitors and ARBs block efferent angiotensin II vasoconstriction.\n"
+        "text": "**Prerenal AKI is acute, reversible renal hypoperfusion, and diseased renal vessels lower the threshold.** It follows volume depletion, low oncotic pressure, low cardiac output or interference with autoregulation by drugs such as ACE inhibitors and NSAIDs; with preexisting renal vascular disease, milder hypovolemia or hypotension is enough.\n"
       },
       {
         "options": [
@@ -28353,7 +28354,7 @@
         ]
       },
       {
-        "text": "\nTrap: Total-body edema does not protect kidneys from hypoperfusion when cardiac output is low."
+        "text": "\nReference · Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 83, pp. 1281–1282, Table 83-1"
       }
     ],
     "content_changed": true
@@ -72925,11 +72926,11 @@
     "id": "mcq-6c8fdecc2d703bfc5a14daf7",
     "sourceIndex": 937,
     "kind": "practice",
-    "q": "An 82-year-old woman is admitted with prerenal acute kidney injury and volume depletion after lying on the floor for several hours. Which management strategy is recommended by Hazzard?",
+    "q": "An 82-year-old woman is admitted with prerenal acute kidney injury and volume depletion after lying on the floor for several hours. Which management strategy is appropriate?",
     "o": [
       "Give a loop diuretic while tracking urine output, weights, and net balance",
       "Start urgent hemodialysis while tracking serum creatinine, potassium, and blood pressure",
-      "Give isotonic fluid while tracking volume status, respiration, and urine output",
+      "Give isotonic fluid while tracking fluid status, breathing, and urine output",
       "Give hypotonic dextrose fluid while tracking sodium, osmolality, and urine output"
     ],
     "c": 2,
@@ -72937,7 +72938,7 @@
       2
     ],
     "t": "Hazzard",
-    "explanation": "**Treat prerenal volume depletion with isotonic crystalloid while closely monitoring volume, breathing, and urine.** In frail older adults, cautious fluid repletion restores renal perfusion without causing pulmonary edema. Loop diuretics and urgent hemodialysis do not correct uncomplicated intravascular hypovolemia.\n\n**A. Loop diuretic and negative balance.** Loop diuretics worsen intravascular hypovolemia in prerenal injury and are reserved for overload.\n**B. Urgent hemodialysis initiation.** Hemodialysis does not correct prerenal hypovolemia unless refractory overload, uremia, or hyperkalemia exists.\n**C. Monitored isotonic fluid resuscitation.** Isotonic crystalloid restores intravascular volume and renal perfusion after prolonged immobilization (p. 1283).\n**D. Hypotonic dextrose fluid administration.** Hypotonic dextrose shifts intracellularly, poorly expanding intravascular volume while risking hyponatremia.\n\nReference · Hazzard Ch 83 — KIDNEY DISEASES.",
+    "explanation": "**Prerenal volume depletion is treated with isotonic fluid and careful monitoring.** Repletion uses isotonic solutions with close watch on fluid status, respiratory function and urine output; diuretics are for volume overload, and dialysis for life-threatening abnormalities that cannot be managed medically.\n\n**A. Loop diuretic.** Diuretics address volume overload and threatened respiratory failure; keeping urine flowing does not improve the outcome of AKI.\n**B. Urgent hemodialysis.** Dialysis is for life-threatening electrolyte, acid-base or fluid problems that cannot be managed medically, or uremic symptoms.\n**C. Isotonic fluid, monitored.** Isotonic repletion with monitoring of fluid status, breathing and urine output is the treatment.\n**D. Hypotonic dextrose.** Volume depletion is repleted with isotonic solutions, not hypotonic fluid.\n\nReference · Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 83, p. 1283",
     "ref": "Hazzard Ch 83 — KIDNEY DISEASES",
     "images": [],
     "topic": 39,
@@ -72946,46 +72947,46 @@
     "chapterTitle": "Kidney Diseases",
     "sourceType": "Hazzard practice",
     "sourceChecked": {
-      "release": "v558",
-      "route": "v556-h8-option-balance",
+      "release": "v670",
+      "route": "fix70c-source-review",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed.",
-      "locator": "p. 1283, Acute Kidney Injury Management",
+      "locator": "p. 1283",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-09T01:00:00+02:00"
+      "changedAt": "2026-12-12T23:22:27+02:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Loop diuretic and negative balance.** Loop diuretics worsen intravascular hypovolemia in prerenal injury and are reserved for overload."
+          "body": ". Loop diuretic.** Diuretics address volume overload and threatened respiratory failure; keeping urine flowing does not improve the outcome of AKI."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Urgent hemodialysis initiation.** Hemodialysis does not correct prerenal hypovolemia unless refractory overload, uremia, or hyperkalemia exists."
+          "body": ". Urgent hemodialysis.** Dialysis is for life-threatening electrolyte, acid-base or fluid problems that cannot be managed medically, or uremic symptoms."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Monitored isotonic fluid resuscitation.** Isotonic crystalloid restores intravascular volume and renal perfusion after prolonged immobilization (p. 1283)."
+          "body": ". Isotonic fluid, monitored.** Isotonic repletion with monitoring of fluid status, breathing and urine output is the treatment."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Hypotonic dextrose fluid administration.** Hypotonic dextrose shifts intracellularly, poorly expanding intravascular volume while risking hyponatremia."
+          "body": ". Hypotonic dextrose.** Volume depletion is repleted with isotonic solutions, not hypotonic fluid."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Treat prerenal volume depletion with isotonic crystalloid while closely monitoring volume, breathing, and urine.** In frail older adults, cautious fluid repletion restores renal perfusion without causing pulmonary edema. Loop diuretics and urgent hemodialysis do not correct uncomplicated intravascular hypovolemia.\n"
+        "text": "**Prerenal volume depletion is treated with isotonic fluid and careful monitoring.** Repletion uses isotonic solutions with close watch on fluid status, respiratory function and urine output; diuretics are for volume overload, and dialysis for life-threatening abnormalities that cannot be managed medically.\n"
       },
       {
         "options": [
@@ -73008,7 +73009,7 @@
         ]
       },
       {
-        "text": "\nReference · Hazzard Ch 83 — KIDNEY DISEASES."
+        "text": "\nReference · Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 83, p. 1283"
       }
     ],
     "content_changed": true
@@ -86738,7 +86739,7 @@
     "id": "mcq-e817bdda20dbd2e4a2124856",
     "sourceIndex": 1088,
     "kind": "practice",
-    "q": "A 77-year-old woman with moderate vascular dementia, diabetes, and stage 4 chronic kidney disease (eGFR 22 mL/min/1.73 m²) has become aggressive, strikes caregivers, and has refused medication for a week. She takes metformin 500 mg twice daily, lisinopril 10 mg daily, and aspirin 81 mg. Physical examination shows no evidence of acute infection. Which medication-safety and diagnostic assessment is supported by Hazzard?",
+    "q": "A 77-year-old woman with moderate vascular dementia, diabetes and stage 4 chronic kidney disease (eGFR 22 mL/min/1.73 m²) has become aggressive, strikes caregivers and has refused medication for a week. She takes metformin 500 mg twice daily, lisinopril and aspirin. There is no sign of acute infection. Which assessment of her medication and her behavior is correct?",
     "o": [
       "Metformin is safe at this eGFR; behavioral changes warrant evaluation for uremia.",
       "Metformin is safe at this eGFR; behavioral changes argue against uremia as a cause.",
@@ -86750,7 +86751,7 @@
       2
     ],
     "t": "Hazzard",
-    "explanation": "**Metformin is contraindicated below eGFR 30 mL/min/1.73 m², and behavioral changes warrant evaluating uremia.** Continuing metformin below eGFR 45 requires weighing risks and benefits because lactic acidosis risk increases sharply below 30. Uremia in older adults frequently presents atypically with behavioral shifts, cognitive decline, or anorexia.\n\n**A. Metformin safe; evaluate for uremia.** Uremia evaluation is appropriate, yet metformin is unsafe at an eGFR of 22.\n**B. Metformin safe; dismiss uremia.** Metformin is contraindicated below eGFR 30, and new aggression may reflect uremia. Acute behavioral changes in advanced kidney disease require metabolic workup before blaming dementia.\n**C. Metformin contraindicated; evaluate for uremia.** Stop metformin below eGFR 30 and evaluate acute aggression for possible uremia (p. 1291).\n**D. Metformin contraindicated; dismiss uremia.** Stopping metformin is necessary, yet dismissing new aggression overlooks atypical uremia. Behavioral changes in stage 4 chronic kidney disease require evaluating reversible metabolic causes.\n\nTrap: Blaming baseline dementia for acute aggression overlooks atypical uremia in advanced kidney disease.",
+    "explanation": "**Uremia in older people can show itself as behavior change, and metformin is contraindicated at this eGFR.** Behavioral changes, unexplained impaired cognition, failure to thrive or worsening heart failure may be how uremia presents; metformin is contraindicated when the eGFR is below 30 mL/min/1.73 m².\n\n**A. Metformin safe; look for uremia.** Looking for uremia is right, but metformin is contraindicated below an eGFR of 30.\n**B. Metformin safe; not uremia.** Both halves are wrong: metformin is contraindicated, and behavior change can be uremia.\n**C. Metformin contraindicated; look for uremia.** Her eGFR of 22 contraindicates metformin, and new behavioral change may be uremia.\n**D. Metformin contraindicated; not uremia.** Metformin is contraindicated, but behavioral change is a recognized presentation of uremia.\n\nTrap: New aggression in advanced CKD is not simply her dementia until uremia is considered.\n\nReference · Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 83, p. 1291; Ch. 99, p. 1577, Table 99-11",
     "ref": "Hazzard Ch 83 — KIDNEY DISEASES",
     "images": [],
     "topic": 24,
@@ -86759,46 +86760,46 @@
     "chapterTitle": "Kidney Diseases",
     "sourceType": "Hazzard practice",
     "sourceChecked": {
-      "release": "v393",
-      "route": "g6-audit",
+      "release": "v670",
+      "route": "fix70c-source-review",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed.",
-      "locator": "p. 1291, Indications for Initiation of Dialysis; Ch. 99, p. 1577, Table 99-11",
+      "locator": "p. 1291; Ch. 99, p. 1577, Table 99-11",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-02"
+      "changedAt": "2026-12-12T23:22:27+02:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Metformin safe; evaluate for uremia.** Uremia evaluation is appropriate, yet metformin is unsafe at an eGFR of 22."
+          "body": ". Metformin safe; look for uremia.** Looking for uremia is right, but metformin is contraindicated below an eGFR of 30."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Metformin safe; dismiss uremia.** Metformin is contraindicated below eGFR 30, and new aggression may reflect uremia. Acute behavioral changes in advanced kidney disease require metabolic workup before blaming dementia."
+          "body": ". Metformin safe; not uremia.** Both halves are wrong: metformin is contraindicated, and behavior change can be uremia."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Metformin contraindicated; evaluate for uremia.** Stop metformin below eGFR 30 and evaluate acute aggression for possible uremia (p. 1291)."
+          "body": ". Metformin contraindicated; look for uremia.** Her eGFR of 22 contraindicates metformin, and new behavioral change may be uremia."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Metformin contraindicated; dismiss uremia.** Stopping metformin is necessary, yet dismissing new aggression overlooks atypical uremia. Behavioral changes in stage 4 chronic kidney disease require evaluating reversible metabolic causes."
+          "body": ". Metformin contraindicated; not uremia.** Metformin is contraindicated, but behavioral change is a recognized presentation of uremia."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Metformin is contraindicated below eGFR 30 mL/min/1.73 m², and behavioral changes warrant evaluating uremia.** Continuing metformin below eGFR 45 requires weighing risks and benefits because lactic acidosis risk increases sharply below 30. Uremia in older adults frequently presents atypically with behavioral shifts, cognitive decline, or anorexia.\n"
+        "text": "**Uremia in older people can show itself as behavior change, and metformin is contraindicated at this eGFR.** Behavioral changes, unexplained impaired cognition, failure to thrive or worsening heart failure may be how uremia presents; metformin is contraindicated when the eGFR is below 30 mL/min/1.73 m².\n"
       },
       {
         "options": [
@@ -86821,7 +86822,7 @@
         ]
       },
       {
-        "text": "\nTrap: Blaming baseline dementia for acute aggression overlooks atypical uremia in advanced kidney disease."
+        "text": "\nTrap: New aggression in advanced CKD is not simply her dementia until uremia is considered.\n\nReference · Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 83, p. 1291; Ch. 99, p. 1577, Table 99-11"
       }
     ],
     "content_changed": true
@@ -95359,7 +95360,7 @@
       2
     ],
     "t": "Hazzard",
-    "explanation": "**Offer a dialysis trial when cognitive decline could reflect uremic delirium rather than dementia.** Uremic symptoms can take 3 to 4 weeks to clear, so trials typically last 4 to 6 weeks. Clinicians agree beforehand with the family to withdraw dialysis if cognition fails to improve.\n\n**A. Withhold dialysis for dementia.** Withholding dialysis before ruling out uremia forfeits treatment for potentially reversible delirium.\n**B. Open-ended maintenance dialysis.** Committing immediately to open-ended maintenance dialysis bypasses planned reassessment of cognitive recovery.\n**C. Time-limited dialysis trial.** Plausible uremic delirium justifies a predefined dialysis trial lasting 4 to 6 weeks (pp. 1291, 1293).\n**D. Wait for spontaneous cognitive recovery.** Uremic delirium will not resolve spontaneously without starting dialysis to clear retained toxins.\n\nTrap: Dementia justifies withholding dialysis, yet uremic delirium can mimic dementia and requires a trial.",
+    "explanation": "**When dementia and uremic delirium cannot be told apart, a trial of dialysis may be justified.** Progressive dementia can be confused with uremia-induced delirium; clearing uremic symptoms may take 3 to 4 weeks, so a time-limited trial, usually 4 to 6 weeks, is set in advance, and the family knows dialysis may be inappropriate if mental status does not improve.\n\n**A. Withhold for dementia.** Advanced dementia is a proposed reason to withhold, but here the impairment may be reversible uremic delirium.\n**B. Open-ended maintenance dialysis.** Uncertainty calls for a predetermined trial period with reassessment, not open-ended dialysis.\n**C. Trial of dialysis.** A time-limited trial tests whether the cognitive impairment is uremic.\n**D. Wait for recovery first.** Uremic delirium is cleared by dialysis; waiting does not treat it.\n\nReference · Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 83, pp. 1291, 1293",
     "ref": "Hazzard Ch 83 — KIDNEY DISEASES",
     "images": [],
     "topic": 24,
@@ -95368,46 +95369,46 @@
     "chapterTitle": "Kidney Diseases",
     "sourceType": "Hazzard practice",
     "sourceChecked": {
-      "release": "v369",
-      "route": "round5-audit",
+      "release": "v670",
+      "route": "fix70c-source-review",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed.",
-      "locator": "pp. 1291, 1293, Contraindications to RRT and Time-Limited Trial of Dialysis",
+      "locator": "pp. 1291, 1293",
       "outcome": "VERIFIED",
-      "changedAt": "2026-11-30T07:00:00+00:00"
+      "changedAt": "2026-12-12T23:22:27+02:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Withhold dialysis for dementia.** Withholding dialysis before ruling out uremia forfeits treatment for potentially reversible delirium."
+          "body": ". Withhold for dementia.** Advanced dementia is a proposed reason to withhold, but here the impairment may be reversible uremic delirium."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Open-ended maintenance dialysis.** Committing immediately to open-ended maintenance dialysis bypasses planned reassessment of cognitive recovery."
+          "body": ". Open-ended maintenance dialysis.** Uncertainty calls for a predetermined trial period with reassessment, not open-ended dialysis."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Time-limited dialysis trial.** Plausible uremic delirium justifies a predefined dialysis trial lasting 4 to 6 weeks (pp. 1291, 1293)."
+          "body": ". Trial of dialysis.** A time-limited trial tests whether the cognitive impairment is uremic."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Wait for spontaneous cognitive recovery.** Uremic delirium will not resolve spontaneously without starting dialysis to clear retained toxins."
+          "body": ". Wait for recovery first.** Uremic delirium is cleared by dialysis; waiting does not treat it."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Offer a dialysis trial when cognitive decline could reflect uremic delirium rather than dementia.** Uremic symptoms can take 3 to 4 weeks to clear, so trials typically last 4 to 6 weeks. Clinicians agree beforehand with the family to withdraw dialysis if cognition fails to improve.\n"
+        "text": "**When dementia and uremic delirium cannot be told apart, a trial of dialysis may be justified.** Progressive dementia can be confused with uremia-induced delirium; clearing uremic symptoms may take 3 to 4 weeks, so a time-limited trial, usually 4 to 6 weeks, is set in advance, and the family knows dialysis may be inappropriate if mental status does not improve.\n"
       },
       {
         "options": [
@@ -95430,7 +95431,7 @@
         ]
       },
       {
-        "text": "\nTrap: Dementia justifies withholding dialysis, yet uremic delirium can mimic dementia and requires a trial."
+        "text": "\nReference · Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 83, pp. 1291, 1293"
       }
     ]
   },
@@ -114338,7 +114339,7 @@
       3
     ],
     "t": "Hazzard",
-    "explanation": "**Place a bladder catheter immediately to relieve postrenal acute kidney injury from outlet obstruction.** Benign prostatic hypertrophy commonly blocks bladder outflow in older men, causing urinary retention that impairs both kidneys. Early catheterization both confirms and relieves the obstruction, whereas ureteral blockage requires stents or nephrostomy.\n\n**A. Loop diuretic for urine output.** Loop diuretics cannot clear urine from an obstructed bladder and worsen volume retention. Diuretics treat fluid overload with threatened respiratory failure rather than mechanical urinary obstruction.\n**B. Isotonic fluid for volume expansion.** Isotonic fluids treat prerenal hypoperfusion rather than an obstructed bladder outlet. Volume expansion helps patients showing hypotension, tachycardia, dry mucosa, or poor skin turgor.\n**C. Systemic corticosteroids for inflammation.** Systemic corticosteroids treat glomerulonephritis or early drug-induced interstitial nephritis rather than mechanical obstruction.\n**D. Bladder catheter for outlet obstruction.** Bladder catheterization immediately decompresses urinary retention and confirms outlet obstruction (pp. 1281–1283). Relieving bladder outflow restores drainage from both kidneys before irreversible injury develops.\n\nTrap: Rising creatinine suggests fluids or diuretics, yet urinary retention requires bladder drainage first.",
+    "explanation": "**Postrenal AKI from bladder outflow obstruction is treated by relieving the obstruction.** Prostatic hypertrophy is a cause of bladder outflow obstruction in older men; a bladder catheter is placed acutely, while ureteral obstruction needs ureteral stents or nephrostomy.\n\n**A. Loop diuretic.** Diuretics manage volume overload; they cannot drain an obstructed bladder.\n**B. Isotonic fluid.** Isotonic repletion treats prerenal volume depletion, not outflow obstruction.\n**C. Corticosteroids.** Steroids do not relieve a mechanical obstruction.\n**D. Bladder catheter.** Catheterization relieves the bladder outflow obstruction causing the injury.\n\nReference · Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 83, pp. 1281–1283, Table 83-1",
     "ref": "Hazzard Ch 83 — KIDNEY DISEASES",
     "images": [],
     "topic": 50,
@@ -114348,46 +114349,46 @@
     "sourceType": "Hazzard practice",
     "topics": [],
     "sourceChecked": {
-      "release": "v393",
-      "route": "g6-audit",
+      "release": "v670",
+      "route": "fix70c-source-review",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed.",
-      "locator": "pp. 1281–1283, Table 83-1 and AKI Management",
+      "locator": "pp. 1281–1283, Table 83-1",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-02"
+      "changedAt": "2026-12-12T23:22:27+02:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Loop diuretic for urine output.** Loop diuretics cannot clear urine from an obstructed bladder and worsen volume retention. Diuretics treat fluid overload with threatened respiratory failure rather than mechanical urinary obstruction."
+          "body": ". Loop diuretic.** Diuretics manage volume overload; they cannot drain an obstructed bladder."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Isotonic fluid for volume expansion.** Isotonic fluids treat prerenal hypoperfusion rather than an obstructed bladder outlet. Volume expansion helps patients showing hypotension, tachycardia, dry mucosa, or poor skin turgor."
+          "body": ". Isotonic fluid.** Isotonic repletion treats prerenal volume depletion, not outflow obstruction."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Systemic corticosteroids for inflammation.** Systemic corticosteroids treat glomerulonephritis or early drug-induced interstitial nephritis rather than mechanical obstruction."
+          "body": ". Corticosteroids.** Steroids do not relieve a mechanical obstruction."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Bladder catheter for outlet obstruction.** Bladder catheterization immediately decompresses urinary retention and confirms outlet obstruction (pp. 1281–1283). Relieving bladder outflow restores drainage from both kidneys before irreversible injury develops."
+          "body": ". Bladder catheter.** Catheterization relieves the bladder outflow obstruction causing the injury."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Place a bladder catheter immediately to relieve postrenal acute kidney injury from outlet obstruction.** Benign prostatic hypertrophy commonly blocks bladder outflow in older men, causing urinary retention that impairs both kidneys. Early catheterization both confirms and relieves the obstruction, whereas ureteral blockage requires stents or nephrostomy.\n"
+        "text": "**Postrenal AKI from bladder outflow obstruction is treated by relieving the obstruction.** Prostatic hypertrophy is a cause of bladder outflow obstruction in older men; a bladder catheter is placed acutely, while ureteral obstruction needs ureteral stents or nephrostomy.\n"
       },
       {
         "options": [
@@ -114410,7 +114411,7 @@
         ]
       },
       {
-        "text": "\nTrap: Rising creatinine suggests fluids or diuretics, yet urinary retention requires bladder drainage first."
+        "text": "\nReference · Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 83, pp. 1281–1283, Table 83-1"
       }
     ],
     "content_changed": true
@@ -146736,7 +146737,7 @@
     "id": "mcq-aa7281edda3f5115f5e9031d",
     "sourceIndex": 1740,
     "kind": "practice",
-    "q": "A 76-year-old woman with unilateral atherosclerotic renal artery stenosis and stable kidney function asks whether she should undergo renal artery stenting. Which management statement is supported by Hazzard?",
+    "q": "A 76-year-old woman with unilateral atherosclerotic renal artery stenosis and stable kidney function asks whether she should have renal artery stenting. Which statement about management is correct?",
     "o": [
       "Revascularization is first-line therapy because trials show improved composite outcomes over medical management.",
       "Medical therapy is first-line management because trials show no overall outcome benefit from revascularization.",
@@ -146748,7 +146749,7 @@
       1
     ],
     "t": "Hazzard",
-    "explanation": "**Medical therapy is first-line for stable atherosclerotic renal artery stenosis because stenting adds no benefit.** In the CORAL trial and meta-analyses, adding stenting to medical management did not reduce cardiovascular or renal events. Revascularization is reserved for refractory disease, recurrent pulmonary edema, or declining filtration with bilateral stenosis or a solitary kidney.\n\n**A. Revascularization as first-line therapy.** Clinical trials showed no outcome benefit from stenting over comprehensive medical therapy. Revascularization is reserved for refractory hypertension, pulmonary edema, or progressive bilateral disease.\n**B. Medical therapy as first-line care.** Medical therapy is first-line because stenting failed to reduce events in unilateral disease (pp. 1288–1289). Comprehensive treatment combines blood pressure control, antiplatelet therapy, lipid lowering, and glycemic management.\n**C. Avoid ACE inhibitors and ARBs.** ACE inhibitors and ARBs effectively improve blood pressure control in many stenosis patients.\n**D. Stenting for falling unilateral GFR.** Unilateral stenosis with stable function rarely benefits from stenting over medical management alone. Revascularization for declining filtration applies mainly to bilateral stenosis or a solitary kidney.\n\nTrap: Angiographic stenosis looks fixable, yet stable unilateral disease fares no better with stenting.",
+    "explanation": "**Medical therapy is the universally accepted first-line treatment for renal artery stenosis.** It covers hypertension, antiplatelet, lipid and glucose therapy; in the CORAL trial of 947 patients and in the meta-analysis of trials, revascularization gave no benefit over medical management.\n\n**A. Revascularization first.** Trials showed no benefit of revascularization over medical management.\n**B. Medical therapy first.** Medical therapy is first-line, and the trials showed no outcome benefit from revascularization.\n**C. Avoid ACE inhibitors and ARBs.** ACE inhibitors and ARBs have improved the likelihood of blood pressure control in renal artery stenosis.\n**D. Stent when GFR falls.** With unilateral stenosis and at least moderately decreased GFR, the GFR is usually not improved by intervention.\n\nReference · Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 83, p. 1289",
     "ref": "Hazzard Ch 83 — KIDNEY DISEASES",
     "images": [],
     "topic": 19,
@@ -146757,46 +146758,46 @@
     "chapterTitle": "Kidney Diseases",
     "sourceType": "Hazzard practice",
     "sourceChecked": {
-      "release": "v393",
-      "route": "g6-audit",
+      "release": "v670",
+      "route": "fix70c-source-review",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed.",
-      "locator": "pp. 1288–1289, Renovascular Disease Management",
+      "locator": "p. 1289",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-02"
+      "changedAt": "2026-12-12T23:22:27+02:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Revascularization as first-line therapy.** Clinical trials showed no outcome benefit from stenting over comprehensive medical therapy. Revascularization is reserved for refractory hypertension, pulmonary edema, or progressive bilateral disease."
+          "body": ". Revascularization first.** Trials showed no benefit of revascularization over medical management."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Medical therapy as first-line care.** Medical therapy is first-line because stenting failed to reduce events in unilateral disease (pp. 1288–1289). Comprehensive treatment combines blood pressure control, antiplatelet therapy, lipid lowering, and glycemic management."
+          "body": ". Medical therapy first.** Medical therapy is first-line, and the trials showed no outcome benefit from revascularization."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Avoid ACE inhibitors and ARBs.** ACE inhibitors and ARBs effectively improve blood pressure control in many stenosis patients."
+          "body": ". Avoid ACE inhibitors and ARBs.** ACE inhibitors and ARBs have improved the likelihood of blood pressure control in renal artery stenosis."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Stenting for falling unilateral GFR.** Unilateral stenosis with stable function rarely benefits from stenting over medical management alone. Revascularization for declining filtration applies mainly to bilateral stenosis or a solitary kidney."
+          "body": ". Stent when GFR falls.** With unilateral stenosis and at least moderately decreased GFR, the GFR is usually not improved by intervention."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Medical therapy is first-line for stable atherosclerotic renal artery stenosis because stenting adds no benefit.** In the CORAL trial and meta-analyses, adding stenting to medical management did not reduce cardiovascular or renal events. Revascularization is reserved for refractory disease, recurrent pulmonary edema, or declining filtration with bilateral stenosis or a solitary kidney.\n"
+        "text": "**Medical therapy is the universally accepted first-line treatment for renal artery stenosis.** It covers hypertension, antiplatelet, lipid and glucose therapy; in the CORAL trial of 947 patients and in the meta-analysis of trials, revascularization gave no benefit over medical management.\n"
       },
       {
         "options": [
@@ -146819,7 +146820,7 @@
         ]
       },
       {
-        "text": "\nTrap: Angiographic stenosis looks fixable, yet stable unilateral disease fares no better with stenting."
+        "text": "\nReference · Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 83, p. 1289"
       }
     ],
     "content_changed": true
@@ -156661,7 +156662,7 @@
     "id": "mcq-a06aada7d4008649524d7b5e",
     "sourceIndex": 1849,
     "kind": "practice",
-    "q": "An 81-year-old woman with stage 5 chronic kidney disease develops unexplained behavioral changes and cognitive decline without nausea or vomiting. Which statement is supported by Hazzard?",
+    "q": "An 81-year-old woman with stage 5 chronic kidney disease develops unexplained behavioral changes and cognitive decline without nausea or vomiting. Which statement is correct?",
     "o": [
       "Absence of nausea and vomiting makes symptomatic uremia unlikely in older adults.",
       "Behavioral and cognitive changes favor dementia and argue against a dialysis trial.",
@@ -156673,7 +156674,7 @@
       2
     ],
     "t": "Hazzard",
-    "explanation": "**Uremia in older adults may present solely with behavioral change or cognitive decline.** Failure to thrive or unexplained heart failure can also occur without classic nausea or vomiting. Uremic delirium can mimic dementia and may take 3 to 4 weeks of dialysis to clear.\n\n**A. No nausea excludes uremia.** Older adults frequently develop symptomatic uremia without classic nausea, vomiting, or anorexia.\n**B. Changes favor withholding dialysis.** Uremic delirium can mimic dementia closely enough to justify a dialysis trial.\n**C. Recognized geriatric uremia signs.** Behavioral change and cognitive decline are recognized atypical uremic presentations in older adults (p. 1291).\n**D. Symptoms resolve within days.** Uremic cognitive symptoms often require 3 to 4 weeks on dialysis to improve.\n\nTrap: Absent nausea or vomiting seems reassuring, yet cognitive changes alone can signal uremia.",
+    "explanation": "**Uremia can be hard to recognize in older people.** Although anorexia, weight loss, fatigue, nausea and vomiting are the most common symptoms before dialysis, behavioral changes, unexplained impaired cognition, failure to thrive, worsening heart failure or a change in sense of well-being may be its manifestation.\n\n**A. No nausea, no uremia.** Uremia may present without the common symptoms, as behavior or cognitive change.\n**B. Favors dementia, no trial.** Dementia can be confused with uremic delirium, and a trial of dialysis may be justified.\n**C. Recognized signs of uremia.** Behavioral change and unexplained cognitive impairment are recognized geriatric manifestations of uremia.\n**D. Clears within days.** Uremic symptoms may take 3 to 4 weeks of dialysis to clear.\n\nReference · Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 83, p. 1291",
     "ref": "Hazzard Ch 83 — KIDNEY DISEASES",
     "images": [],
     "topic": 24,
@@ -156682,46 +156683,46 @@
     "chapterTitle": "Kidney Diseases",
     "sourceType": "Hazzard practice",
     "sourceChecked": {
-      "release": "v393",
-      "route": "g6-audit",
+      "release": "v670",
+      "route": "fix70c-source-review",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed.",
-      "locator": "p. 1291, Indications for Initiation of Dialysis and Contraindications to RRT",
+      "locator": "p. 1291",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-02"
+      "changedAt": "2026-12-12T23:22:27+02:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". No nausea excludes uremia.** Older adults frequently develop symptomatic uremia without classic nausea, vomiting, or anorexia."
+          "body": ". No nausea, no uremia.** Uremia may present without the common symptoms, as behavior or cognitive change."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Changes favor withholding dialysis.** Uremic delirium can mimic dementia closely enough to justify a dialysis trial."
+          "body": ". Favors dementia, no trial.** Dementia can be confused with uremic delirium, and a trial of dialysis may be justified."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Recognized geriatric uremia signs.** Behavioral change and cognitive decline are recognized atypical uremic presentations in older adults (p. 1291)."
+          "body": ". Recognized signs of uremia.** Behavioral change and unexplained cognitive impairment are recognized geriatric manifestations of uremia."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Symptoms resolve within days.** Uremic cognitive symptoms often require 3 to 4 weeks on dialysis to improve."
+          "body": ". Clears within days.** Uremic symptoms may take 3 to 4 weeks of dialysis to clear."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Uremia in older adults may present solely with behavioral change or cognitive decline.** Failure to thrive or unexplained heart failure can also occur without classic nausea or vomiting. Uremic delirium can mimic dementia and may take 3 to 4 weeks of dialysis to clear.\n"
+        "text": "**Uremia can be hard to recognize in older people.** Although anorexia, weight loss, fatigue, nausea and vomiting are the most common symptoms before dialysis, behavioral changes, unexplained impaired cognition, failure to thrive, worsening heart failure or a change in sense of well-being may be its manifestation.\n"
       },
       {
         "options": [
@@ -156744,7 +156745,7 @@
         ]
       },
       {
-        "text": "\nTrap: Absent nausea or vomiting seems reassuring, yet cognitive changes alone can signal uremia."
+        "text": "\nReference · Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 83, p. 1291"
       }
     ],
     "content_changed": true
@@ -171582,7 +171583,7 @@
       2
     ],
     "t": "Hazzard",
-    "explanation": "**Erythropoietin therapy accelerates red-cell production and depletes iron stores, requiring routine iron monitoring.** Patients with kidney failure absorb oral iron poorly and usually receive intravenous iron on dialysis. Hemoglobin is kept below 11.5 g/dL (115 g/L) to limit hypertension and thrombotic events.\n\n**A. Reduced utilization, elevated stores.** Erythropoietin increases marrow iron consumption rather than reducing utilization. Iron overload occurs with repeated transfusions, not erythropoietin stimulation.\n**B. Increased oral absorption, overload.** Chronic kidney disease impairs gut iron absorption, so oral iron rarely causes overload.\n**C. Increased utilization, depleted stores.** Stimulated erythropoiesis consumes iron faster than baseline stores can supply it (p. 1294).\n**D. Increased urinary iron loss.** Iron depletion during erythropoietin therapy reflects marrow consumption rather than urinary iron loss.\n\nTrap: Adequate baseline iron stores still run dry once erythropoietin accelerates marrow red-cell production.",
+    "explanation": "**Erythropoietin makes red cell production outstrip iron stores.** Iron levels tend to drop during erythropoietin therapy because of increased iron utilization, so anemia management needs routine checks and treatment of iron deficiency; ESKD patients absorb oral iron poorly and usually receive intravenous iron at the end of dialysis.\n\n**A. Less use, higher stores.** Erythropoietin increases iron utilization, so stores fall.\n**B. More oral absorption, overload.** ESKD patients absorb oral iron poorly.\n**C. More use, depleted stores.** Stimulated red cell production uses up the iron stores.\n**D. Urinary iron loss.** The fall in iron comes from increased utilization, not urinary loss.\n\nReference · Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 83, p. 1294",
     "ref": "Hazzard Ch 83 — KIDNEY DISEASES",
     "images": [],
     "topic": 25,
@@ -171591,46 +171592,46 @@
     "chapterTitle": "Kidney Diseases",
     "sourceType": "Hazzard practice",
     "sourceChecked": {
-      "release": "v393",
-      "route": "g6-audit",
+      "release": "v670",
+      "route": "fix70c-source-review",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed.",
-      "locator": "p. 1294, Anemia",
+      "locator": "p. 1294",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-02"
+      "changedAt": "2026-12-12T23:22:27+02:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Reduced utilization, elevated stores.** Erythropoietin increases marrow iron consumption rather than reducing utilization. Iron overload occurs with repeated transfusions, not erythropoietin stimulation."
+          "body": ". Less use, higher stores.** Erythropoietin increases iron utilization, so stores fall."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Increased oral absorption, overload.** Chronic kidney disease impairs gut iron absorption, so oral iron rarely causes overload."
+          "body": ". More oral absorption, overload.** ESKD patients absorb oral iron poorly."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Increased utilization, depleted stores.** Stimulated erythropoiesis consumes iron faster than baseline stores can supply it (p. 1294)."
+          "body": ". More use, depleted stores.** Stimulated red cell production uses up the iron stores."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Increased urinary iron loss.** Iron depletion during erythropoietin therapy reflects marrow consumption rather than urinary iron loss."
+          "body": ". Urinary iron loss.** The fall in iron comes from increased utilization, not urinary loss."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Erythropoietin therapy accelerates red-cell production and depletes iron stores, requiring routine iron monitoring.** Patients with kidney failure absorb oral iron poorly and usually receive intravenous iron on dialysis. Hemoglobin is kept below 11.5 g/dL (115 g/L) to limit hypertension and thrombotic events.\n"
+        "text": "**Erythropoietin makes red cell production outstrip iron stores.** Iron levels tend to drop during erythropoietin therapy because of increased iron utilization, so anemia management needs routine checks and treatment of iron deficiency; ESKD patients absorb oral iron poorly and usually receive intravenous iron at the end of dialysis.\n"
       },
       {
         "options": [
@@ -171653,7 +171654,7 @@
         ]
       },
       {
-        "text": "\nTrap: Adequate baseline iron stores still run dry once erythropoietin accelerates marrow red-cell production."
+        "text": "\nReference · Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 83, p. 1294"
       }
     ],
     "content_changed": true
@@ -260781,7 +260782,7 @@
     "id": "mcq-274b9aac5f85ca97943ab06b",
     "sourceIndex": 4822,
     "kind": "practice",
-    "q": "A 76-year-old man with osteoarthritis taking daily ibuprofen and lisinopril develops poor oral intake and a 35% rise in serum creatinine without urinary symptoms. Which statement about acute kidney injury in this setting is accurate according to Hazzard?",
+    "q": "A 76-year-old man with osteoarthritis taking daily ibuprofen and lisinopril develops poor oral intake and a 35% rise in serum creatinine without urinary symptoms. Which statement about his acute kidney injury is correct?",
     "o": [
       "Asymptomatic creatinine increases below 50% carry a minimal risk of subsequent long-term CKD.",
       "NSAIDs double AKI risk after age 65 and reduce glomerular perfusion alongside ACE inhibitors.",
@@ -260793,7 +260794,7 @@
       1
     ],
     "t": "Hazzard",
-    "explanation": "**NSAIDs double AKI risk after age 65 and further reduce filtration alongside ACE inhibitors.** Low intake, prostaglandin blockade, and efferent dilation simultaneously impair renal autoregulation. Even asymptomatic creatinine rises below 50% increase long-term chronic kidney disease risk.\n\n**A. Small rises carry minimal risk.** Even modest creatinine rises below 50% significantly increase long-term chronic kidney disease risk.\n**B. NSAIDs double risk with ACEi.** NSAIDs double AKI risk after age 65 and compound hemodynamic injury with ACE inhibitors (pp. 1280–1283, 1287).\n**C. NSAIDs rarely cause interstitial nephritis.** NSAIDs are among the commonest drug causes of acute interstitial nephritis in older adults.\n**D. Acute illness outweighs polypharmacy.** Polypharmacy, preexisting kidney disease, and dehydration drive most outpatient geriatric acute kidney injury.\n\nTrap: Asymptomatic creatinine rises below 50% still signal AKI and raise long-term CKD risk.",
+    "explanation": "**NSAIDs are a major drug cause of AKI in older people.** NSAID use doubles the risk of AKI after age 65, and with an ACE inhibitor or ARB it decreases glomerular perfusion and filtration; even modest creatinine rises below 50% are associated with a higher risk of long-term CKD.\n\n**A. Small rises, little risk.** Increases under 50% are associated with significantly higher risk of long-term CKD.\n**B. NSAIDs double the risk.** NSAID use doubles AKI risk after 65 and reduces glomerular perfusion with ACE inhibitors.\n**C. NSAIDs rarely cause interstitial nephritis.** Analgesics, including NSAIDs, are listed among the drug causes of tubulointerstitial nephropathy.\n**D. Acute illness, not drugs.** In the outpatient setting, obstruction and polypharmacy are the more likely causes in older people.\n\nReference · Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 83, pp. 1280–1283, Table 83-1",
     "ref": "Hazzard 8e Ch 83 - p1282",
     "images": [],
     "topic": 24,
@@ -260804,46 +260805,46 @@
     "source": "drill",
     "drillNumber": 6,
     "sourceChecked": {
-      "release": "v393",
-      "route": "g6-audit",
+      "release": "v670",
+      "route": "fix70c-source-review",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed.",
-      "locator": "pp. 1280–1283, 1287, Acute Kidney Injury and Interstitial Nephritis",
+      "locator": "pp. 1280–1283, Table 83-1",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-02"
+      "changedAt": "2026-12-12T23:22:27+02:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Small rises carry minimal risk.** Even modest creatinine rises below 50% significantly increase long-term chronic kidney disease risk."
+          "body": ". Small rises, little risk.** Increases under 50% are associated with significantly higher risk of long-term CKD."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". NSAIDs double risk with ACEi.** NSAIDs double AKI risk after age 65 and compound hemodynamic injury with ACE inhibitors (pp. 1280–1283, 1287)."
+          "body": ". NSAIDs double the risk.** NSAID use doubles AKI risk after 65 and reduces glomerular perfusion with ACE inhibitors."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". NSAIDs rarely cause interstitial nephritis.** NSAIDs are among the commonest drug causes of acute interstitial nephritis in older adults."
+          "body": ". NSAIDs rarely cause interstitial nephritis.** Analgesics, including NSAIDs, are listed among the drug causes of tubulointerstitial nephropathy."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Acute illness outweighs polypharmacy.** Polypharmacy, preexisting kidney disease, and dehydration drive most outpatient geriatric acute kidney injury."
+          "body": ". Acute illness, not drugs.** In the outpatient setting, obstruction and polypharmacy are the more likely causes in older people."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**NSAIDs double AKI risk after age 65 and further reduce filtration alongside ACE inhibitors.** Low intake, prostaglandin blockade, and efferent dilation simultaneously impair renal autoregulation. Even asymptomatic creatinine rises below 50% increase long-term chronic kidney disease risk.\n"
+        "text": "**NSAIDs are a major drug cause of AKI in older people.** NSAID use doubles the risk of AKI after age 65, and with an ACE inhibitor or ARB it decreases glomerular perfusion and filtration; even modest creatinine rises below 50% are associated with a higher risk of long-term CKD.\n"
       },
       {
         "options": [
@@ -260866,7 +260867,7 @@
         ]
       },
       {
-        "text": "\nTrap: Asymptomatic creatinine rises below 50% still signal AKI and raise long-term CKD risk."
+        "text": "\nReference · Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 83, pp. 1280–1283, Table 83-1"
       }
     ],
     "content_changed": true
@@ -260887,7 +260888,7 @@
       3
     ],
     "t": "Hazzard",
-    "explanation": "**Selective renal vein sampling compares renin release from the two kidneys.** The result helps assess the functional significance of a renal artery stenosis.\n\n**A. Unfavorable response, uncertain prediction.** Ratios of 1.5 or higher favor blood pressure improvement rather than an unfavorable response.\n**B. Favorable response, confident prediction.** Renal vein renin ratios cannot predict an individual patient's blood pressure response with confidence.\n**C. Unfavorable response, confident prediction.** A ratio of 1.6 favors benefit, and individual revascularization responses remain inherently unpredictable.\n**D. Favorable but uncertain.** A ratio of at least 1.5 favors a blood pressure benefit but cannot reliably predict an individual response. Failure to lateralize does not predict a poor outcome either.\n\nTrap: Gold-standard renin lateralization indicates average direction, not a reliable individual blood pressure guarantee.",
+    "explanation": "**Selective renal vein renin measurement shows whether a stenosis is functionally significant.** A ratio of 1.5 or more between the two renal veins predicts a beneficial blood pressure response after surgery or angioplasty, but failure to lateralize does not predict a negative one, and the response cannot be determined with confidence.\n\n**A. Unfavorable, uncertain.** A ratio of 1.6 is above 1.5 and points to a favorable response.\n**B. Favorable, confident.** The direction is right, but the response cannot be predicted with confidence.\n**C. Unfavorable, confident.** Both halves are wrong.\n**D. Favorable, uncertain.** A ratio of 1.5 or more predicts benefit, but the individual response cannot be predicted with confidence.\n\nReference · Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 83, pp. 1288–1289",
     "ref": "Hazzard 8e Ch 83 - p1289",
     "images": [],
     "topic": 24,
@@ -260898,46 +260899,46 @@
     "source": "drill",
     "drillNumber": 12,
     "sourceChecked": {
-      "release": "v369",
-      "route": "round5-audit",
+      "release": "v670",
+      "route": "fix70c-source-review",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed.",
-      "locator": "pp. 1288–1289, Renovascular Disease Evaluation",
+      "locator": "pp. 1288–1289",
       "outcome": "VERIFIED",
-      "changedAt": "2026-11-30T07:00:00+00:00"
+      "changedAt": "2026-12-12T23:22:27+02:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Unfavorable response, uncertain prediction.** Ratios of 1.5 or higher favor blood pressure improvement rather than an unfavorable response."
+          "body": ". Unfavorable, uncertain.** A ratio of 1.6 is above 1.5 and points to a favorable response."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Favorable response, confident prediction.** Renal vein renin ratios cannot predict an individual patient's blood pressure response with confidence."
+          "body": ". Favorable, confident.** The direction is right, but the response cannot be predicted with confidence."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Unfavorable response, confident prediction.** A ratio of 1.6 favors benefit, and individual revascularization responses remain inherently unpredictable."
+          "body": ". Unfavorable, confident.** Both halves are wrong."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Favorable but uncertain.** A ratio of at least 1.5 favors a blood pressure benefit but cannot reliably predict an individual response. Failure to lateralize does not predict a poor outcome either."
+          "body": ". Favorable, uncertain.** A ratio of 1.5 or more predicts benefit, but the individual response cannot be predicted with confidence."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Selective renal vein sampling compares renin release from the two kidneys.** The result helps assess the functional significance of a renal artery stenosis.\n"
+        "text": "**Selective renal vein renin measurement shows whether a stenosis is functionally significant.** A ratio of 1.5 or more between the two renal veins predicts a beneficial blood pressure response after surgery or angioplasty, but failure to lateralize does not predict a negative one, and the response cannot be determined with confidence.\n"
       },
       {
         "options": [
@@ -260960,7 +260961,7 @@
         ]
       },
       {
-        "text": "\nTrap: Gold-standard renin lateralization indicates average direction, not a reliable individual blood pressure guarantee."
+        "text": "\nReference · Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 83, pp. 1288–1289"
       }
     ],
     "content_changed": true
@@ -260969,7 +260970,7 @@
     "id": "mcq-c20bfd8f3c78d3b8b8c85f02",
     "sourceIndex": 4824,
     "kind": "practice",
-    "q": "A 79-year-old man with end-stage kidney disease on maintenance hemodialysis is reviewed in primary care for cardiovascular risk management. Which statement accurately reflects Hazzard's discussion of cardiovascular disease in this population?",
+    "q": "A 79-year-old man with end-stage kidney disease on maintenance hemodialysis is reviewed in primary care for cardiovascular risk management. Which statement about cardiovascular disease in this setting is correct?",
     "o": [
       "Maintenance hemodialysis lowers cardiovascular mortality toward general-population levels, justifying routine preventive care targets.",
       "Management prioritizes hypertension, diabetes, and dyslipidemia because kidney-specific factors add minimal cardiovascular risk.",
@@ -260981,7 +260982,7 @@
       2
     ],
     "t": "Hazzard",
-    "explanation": "**Cardiovascular care in older hemodialysis patients optimizes risk factors, detects active disease, and individualizes therapy.** Cardiovascular disease is the leading cause of death across every stage of chronic kidney disease, and dialysis mortality remains 10 to 100 times general-population rates. Traditional and kidney-specific factors both contribute to ischemic heart disease and cardiomyopathy.\n\n**A. Normalized post-dialysis mortality assumption.** Maintenance hemodialysis does not lower cardiovascular mortality toward general-population survival rates. Cardiovascular death remains 10 to 100 times higher than in the general population.\n**B. Traditional-only risk factor view.** Kidney-specific factors substantially increase cardiovascular risk beyond hypertension, diabetes, and dyslipidemia. Anemia, hypervolemia, hyperhomocysteinemia, and hyperparathyroidism also drive cardiomyopathy and ischemic heart disease.\n**C. Risk optimization and individualized care.** Optimal care targets risk factors, active disease recognition, and individualized treatments like statins (p. 1294).\n**D. Dialysis-onset mortality misconception.** Excess cardiovascular mortality occurs across all chronic kidney disease stages before dialysis starts. Many patients with earlier kidney disease die of cardiovascular events prior to dialysis.\n\nReference · Hazzard 8e, Ch 83 - p1294.",
+    "explanation": "**Cardiovascular care in kidney disease optimizes known risk factors, watches for active disease and individualizes goals.** On dialysis, the risk of cardiovascular death remains 10 to 100 times that of the general population; traditional and kidney-specific factors both contribute.\n\n**A. Dialysis normalizes risk.** Cardiovascular mortality on dialysis remains 10 to 100 times higher than in the general population.\n**B. Traditional factors only.** Kidney-specific factors such as anemia, hyperhomocysteinemia, hypervolemia and hyperparathyroidism also contribute.\n**C. Optimize, recognize, individualize.** Care optimizes known risk factors, recognizes active disease and is individualized for older patients with ESKD.\n**D. Risk starts with dialysis.** High cardiovascular mortality before dialysis explains part of the gap between CKD and RRT numbers.\n\nReference · Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 83, p. 1294",
     "ref": "Hazzard 8e Ch 83 - p1294",
     "images": [],
     "topic": 24,
@@ -260992,46 +260993,46 @@
     "source": "drill",
     "drillNumber": 14,
     "sourceChecked": {
-      "release": "v558",
-      "route": "v556-h8-option-balance",
+      "release": "v670",
+      "route": "fix70c-source-review",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed.",
-      "locator": "p. 1294, Cardiovascular Disease",
+      "locator": "p. 1294",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-09T01:00:00+02:00"
+      "changedAt": "2026-12-12T23:22:27+02:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Normalized post-dialysis mortality assumption.** Maintenance hemodialysis does not lower cardiovascular mortality toward general-population survival rates. Cardiovascular death remains 10 to 100 times higher than in the general population."
+          "body": ". Dialysis normalizes risk.** Cardiovascular mortality on dialysis remains 10 to 100 times higher than in the general population."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Traditional-only risk factor view.** Kidney-specific factors substantially increase cardiovascular risk beyond hypertension, diabetes, and dyslipidemia. Anemia, hypervolemia, hyperhomocysteinemia, and hyperparathyroidism also drive cardiomyopathy and ischemic heart disease."
+          "body": ". Traditional factors only.** Kidney-specific factors such as anemia, hyperhomocysteinemia, hypervolemia and hyperparathyroidism also contribute."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Risk optimization and individualized care.** Optimal care targets risk factors, active disease recognition, and individualized treatments like statins (p. 1294)."
+          "body": ". Optimize, recognize, individualize.** Care optimizes known risk factors, recognizes active disease and is individualized for older patients with ESKD."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Dialysis-onset mortality misconception.** Excess cardiovascular mortality occurs across all chronic kidney disease stages before dialysis starts. Many patients with earlier kidney disease die of cardiovascular events prior to dialysis."
+          "body": ". Risk starts with dialysis.** High cardiovascular mortality before dialysis explains part of the gap between CKD and RRT numbers."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Cardiovascular care in older hemodialysis patients optimizes risk factors, detects active disease, and individualizes therapy.** Cardiovascular disease is the leading cause of death across every stage of chronic kidney disease, and dialysis mortality remains 10 to 100 times general-population rates. Traditional and kidney-specific factors both contribute to ischemic heart disease and cardiomyopathy.\n"
+        "text": "**Cardiovascular care in kidney disease optimizes known risk factors, watches for active disease and individualizes goals.** On dialysis, the risk of cardiovascular death remains 10 to 100 times that of the general population; traditional and kidney-specific factors both contribute.\n"
       },
       {
         "options": [
@@ -261054,7 +261055,7 @@
         ]
       },
       {
-        "text": "\nReference · Hazzard 8e, Ch 83 - p1294."
+        "text": "\nReference · Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 83, p. 1294"
       }
     ],
     "content_changed": true
