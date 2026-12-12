@@ -60125,7 +60125,7 @@
     "id": "mcq-11884e96f90bdaf5abe9d0b3",
     "sourceIndex": 798,
     "kind": "practice",
-    "q": "After resection of colon cancer, eight lymph nodes were examined. How should this extent of nodal evaluation be interpreted according to Hazzard?",
+    "q": "An 80-year-old man has had a hemicolectomy for colon cancer, and the pathology report lists eight lymph nodes examined, all negative. How should this nodal evaluation be interpreted?",
     "o": [
       "It meets the recommended minimum for an adequate lymph-node evaluation",
       "It falls below the recommended minimum for an adequate lymph-node evaluation",
@@ -60137,7 +60137,7 @@
       1
     ],
     "t": "Hazzard",
-    "explanation": "**Adequate colon cancer staging requires examining at least 12 regional lymph nodes.** Examining fewer than 12 nodes risks missing nodal metastases that separate stage II from stage III. Inadequate lymph-node evaluation occurs more often in older adults and predicts inferior survival.\n\n**A. Meets the recommended minimum.** Adequate colon cancer staging requires examining at least 12 lymph nodes, not eight.\n**B. Below the recommended minimum.** Eight examined nodes falls four short of the 12-node minimum at any age (p. 1440).\n**C. Exceeds the recommended minimum.** Exceeding the staging minimum requires examining more than 12 lymph nodes.\n**D. Meets reduced older-adult minimum.** No reduced lymph-node staging minimum exists for older adults with colon cancer. Fewer examined nodes in older patients reflect undertreatment linked to worse survival.\n\nTrap: Less extensive surgery in older adults seems gentler, yet the 12-node standard never drops.",
+    "explanation": "**Adequate lymph node evaluation means examining at least 12 nodes.** Adults 71 or older were half as likely as younger adults to receive it in a large registry analysis, and inadequate evaluation correlates with inferior survival, suggesting that less aggressive surgery raises the risk of recurrence and death.\n\n**A. Meets the minimum.** Eight nodes is below the 12 needed.\n**B. Below the minimum.** Eight nodes falls short of the 12-node standard.\n**C. Exceeds the minimum.** Eight is fewer than 12.\n**D. Meets a lower standard for older adults.** There is no lower standard for older adults; under-evaluation in them is linked to worse survival.\n\nReference · Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 92, p. 1440",
     "ref": "Hazzard Ch 92 — GASTROINTESTINAL MALIGNANCIES",
     "images": [],
     "topic": 26,
@@ -60146,46 +60146,46 @@
     "chapterTitle": "GASTROINTESTINAL MALIGNANCIES",
     "sourceType": "Hazzard practice",
     "sourceChecked": {
-      "release": "v393",
-      "route": "g6-audit",
+      "release": "v669",
+      "route": "fix70c-source-review",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed.",
       "locator": "p. 1440",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-02"
+      "changedAt": "2026-12-12T23:08:04+02:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Meets the recommended minimum.** Adequate colon cancer staging requires examining at least 12 lymph nodes, not eight."
+          "body": ". Meets the minimum.** Eight nodes is below the 12 needed."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Below the recommended minimum.** Eight examined nodes falls four short of the 12-node minimum at any age (p. 1440)."
+          "body": ". Below the minimum.** Eight nodes falls short of the 12-node standard."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Exceeds the recommended minimum.** Exceeding the staging minimum requires examining more than 12 lymph nodes."
+          "body": ". Exceeds the minimum.** Eight is fewer than 12."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Meets reduced older-adult minimum.** No reduced lymph-node staging minimum exists for older adults with colon cancer. Fewer examined nodes in older patients reflect undertreatment linked to worse survival."
+          "body": ". Meets a lower standard for older adults.** There is no lower standard for older adults; under-evaluation in them is linked to worse survival."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Adequate colon cancer staging requires examining at least 12 regional lymph nodes.** Examining fewer than 12 nodes risks missing nodal metastases that separate stage II from stage III. Inadequate lymph-node evaluation occurs more often in older adults and predicts inferior survival.\n"
+        "text": "**Adequate lymph node evaluation means examining at least 12 nodes.** Adults 71 or older were half as likely as younger adults to receive it in a large registry analysis, and inadequate evaluation correlates with inferior survival, suggesting that less aggressive surgery raises the risk of recurrence and death.\n"
       },
       {
         "options": [
@@ -60208,9 +60208,10 @@
         ]
       },
       {
-        "text": "\nTrap: Less extensive surgery in older adults seems gentler, yet the 12-node standard never drops."
+        "text": "\nReference · Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 92, p. 1440"
       }
-    ]
+    ],
+    "content_changed": true
   },
   {
     "id": "mcq-87c92f665125014806395854",
@@ -60228,7 +60229,7 @@
       1
     ],
     "t": "Hazzard",
-    "explanation": "**Laparoscopic colectomy matches open oncologic outcomes while reducing postoperative pain and hospital stay.** Adults aged 75 or older tolerate laparoscopic colectomy as well as younger patients, with a 1-day shorter stay. In a matched series of adults 70 or older, overall morbidity was 17.6% after laparoscopy versus 37.3% after open surgery.\n\n**A. Superior long-term survival.** Randomized trials showed similar long-term cancer survival for laparoscopic and open colectomy.\n**B. Less pain and shorter stay.** Laparoscopic colectomy reduces postoperative pain and shortens hospital stay by 1 day (p. 1440). Lower overall morbidity in older cohorts also supports laparoscopy for frail patients.\n**C. Less need for adjuvant therapy.** Adjuvant chemotherapy depends on pathologic stage rather than laparoscopic or open surgical approach.\n**D. Higher lymph-node yield.** Laparoscopy does not increase lymph-node yield compared with open colon cancer resection. Adequate surgical staging requires examining at least 12 nodes with either approach.\n\nTrap: Matched older cohorts showed lower overall morbidity after laparoscopy, not lower surgical mortality.",
+    "explanation": "**Laparoscopic-assisted colectomy gives outcomes similar to open colectomy, with slightly less pain and a 1-day shorter stay.** Patients 75 or older tolerate it as well as younger ones, and in one comparison of adults 70 or older overall morbidity was 17.6% after laparoscopy against 37.3% after open surgery.\n\n**A. Better long-term survival.** Randomized studies showed similar outcomes, not better survival.\n**B. Less pain, shorter stay.** These are the advantages shown in randomized studies.\n**C. Less need for adjuvant therapy.** Adjuvant therapy depends on stage, not on the surgical approach.\n**D. More lymph nodes.** Node yield is not described as an advantage of laparoscopy.\n\nReference · Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 92, p. 1440",
     "ref": "Hazzard 8e (marked) · p. 1440",
     "images": [],
     "topic": 26,
@@ -60238,46 +60239,46 @@
     "sourceType": "Hazzard practice",
     "label": "Source: Hazzard 8e (marked) · p. 1440",
     "sourceChecked": {
-      "release": "v393",
-      "route": "g6-audit",
+      "release": "v669",
+      "route": "fix70c-source-review",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed.",
       "locator": "p. 1440",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-02"
+      "changedAt": "2026-12-12T23:08:04+02:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Superior long-term survival.** Randomized trials showed similar long-term cancer survival for laparoscopic and open colectomy."
+          "body": ". Better long-term survival.** Randomized studies showed similar outcomes, not better survival."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Less pain and shorter stay.** Laparoscopic colectomy reduces postoperative pain and shortens hospital stay by 1 day (p. 1440). Lower overall morbidity in older cohorts also supports laparoscopy for frail patients."
+          "body": ". Less pain, shorter stay.** These are the advantages shown in randomized studies."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Less need for adjuvant therapy.** Adjuvant chemotherapy depends on pathologic stage rather than laparoscopic or open surgical approach."
+          "body": ". Less need for adjuvant therapy.** Adjuvant therapy depends on stage, not on the surgical approach."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Higher lymph-node yield.** Laparoscopy does not increase lymph-node yield compared with open colon cancer resection. Adequate surgical staging requires examining at least 12 nodes with either approach."
+          "body": ". More lymph nodes.** Node yield is not described as an advantage of laparoscopy."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Laparoscopic colectomy matches open oncologic outcomes while reducing postoperative pain and hospital stay.** Adults aged 75 or older tolerate laparoscopic colectomy as well as younger patients, with a 1-day shorter stay. In a matched series of adults 70 or older, overall morbidity was 17.6% after laparoscopy versus 37.3% after open surgery.\n"
+        "text": "**Laparoscopic-assisted colectomy gives outcomes similar to open colectomy, with slightly less pain and a 1-day shorter stay.** Patients 75 or older tolerate it as well as younger ones, and in one comparison of adults 70 or older overall morbidity was 17.6% after laparoscopy against 37.3% after open surgery.\n"
       },
       {
         "options": [
@@ -60300,7 +60301,7 @@
         ]
       },
       {
-        "text": "\nTrap: Matched older cohorts showed lower overall morbidity after laparoscopy, not lower surgical mortality."
+        "text": "\nReference · Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 92, p. 1440"
       }
     ],
     "content_changed": true
@@ -60309,19 +60310,19 @@
     "id": "mcq-667f0175b23376efb315e0f9",
     "sourceIndex": 800,
     "kind": "practice",
-    "q": "A 76-year-old man has undergone complete resection of stage III colon cancer (T3N1M0). He has coronary artery disease with a recent stent, hypertension, mild cognitive impairment, and an ECOG performance status of 1. His oncologist is considering adjuvant 5-fluorouracil-based treatment. Which statement describes the treatment evidence, without deciding his individual fitness for chemotherapy?",
+    "q": "A 76-year-old man has had complete resection of stage III colon cancer (T3N1M0). He has coronary disease with a recent stent, hypertension and mild cognitive impairment, with an ECOG performance status of 1. His oncologist is considering adjuvant 5-fluorouracil-based treatment. Which statement about the evidence is correct?",
     "o": [
       "Adjuvant fluoropyrimidine treatment loses its survival benefit in older subgroups",
-      "Adjuvant fluoropyrimidine treatment is standard after resection of stage III disease",
-      "Adjuvant fluoropyrimidine treatment is primarily established for node-negative stage II disease",
-      "Adjuvant fluoropyrimidine treatment offers symptom relief without a postoperative survival benefit"
+      "Adjuvant fluoropyrimidine treatment is the standard of care for stage III disease",
+      "Adjuvant fluoropyrimidine treatment is mainly established for node-negative stage II disease",
+      "Adjuvant fluoropyrimidine treatment relieves symptoms without a survival benefit"
     ],
     "c": 1,
     "accepted": [
       1
     ],
     "t": "Hazzard",
-    "explanation": "**Adjuvant fluoropyrimidine chemotherapy is standard after stage III colon resection regardless of older age.** Pooled randomized data across 3351 patients show older adults derive the same survival benefit as younger adults with only slightly higher toxicity. Adding oxaliplatin to 3–6 months of fluorouracil or capecitabine carries uncertain added benefit in older subgroups.\n\n**A. Benefit lost in older subgroups.** Fluoropyrimidine survival benefit persists in older subgroups after stage III colon cancer resection.\n**B. Standard after stage III resection.** Node-positive stage III colon cancer after resection is the standard fluoropyrimidine indication (pp.1440–1441).\n**C. Established mainly for stage II.** Adjuvant fluoropyrimidine benefit is not established for unselected node-negative stage II disease. Stage II treatment is reserved for high-risk features like perforation or obstruction.\n**D. Symptom relief only.** Adjuvant fluoropyrimidine therapy eradicates occult microscopic disease to improve cure rates after resection.\n\nTrap: Oxaliplatin's added benefit is uncertain in older adults, unlike standard fluoropyrimidine therapy.",
+    "explanation": "**5-FU-based adjuvant therapy has been the standard of care after complete resection of stage III colon cancer.** A pooled analysis of 3351 adults from seven trials found that older adults derive the same benefit as younger ones, with somewhat higher but not statistically significant toxicity.\n\n**A. Benefit lost when older.** Older adults derive the same clinical benefit as younger adults.\n**B. Standard after stage III.** This is the established indication.\n**C. Established for stage II.** Benefit has not been prospectively shown in node-negative stage II disease.\n**D. Symptom relief only.** Adjuvant therapy is given after complete resection to improve survival.\n\nReference · Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 92, pp. 1440–1442",
     "ref": "Hazzard 8e (marked) · pp.1440–1441",
     "images": [],
     "topic": 26,
@@ -60332,46 +60333,46 @@
     "topics": [],
     "label": "Source: Hazzard 8e (marked) · pp.1440–1441",
     "sourceChecked": {
-      "release": "v393",
-      "route": "g6-audit",
+      "release": "v669",
+      "route": "fix70c-source-review",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed.",
-      "locator": "p. 1440",
+      "locator": "pp. 1440–1442",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-02"
+      "changedAt": "2026-12-12T23:08:04+02:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Benefit lost in older subgroups.** Fluoropyrimidine survival benefit persists in older subgroups after stage III colon cancer resection."
+          "body": ". Benefit lost when older.** Older adults derive the same clinical benefit as younger adults."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Standard after stage III resection.** Node-positive stage III colon cancer after resection is the standard fluoropyrimidine indication (pp.1440–1441)."
+          "body": ". Standard after stage III.** This is the established indication."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Established mainly for stage II.** Adjuvant fluoropyrimidine benefit is not established for unselected node-negative stage II disease. Stage II treatment is reserved for high-risk features like perforation or obstruction."
+          "body": ". Established for stage II.** Benefit has not been prospectively shown in node-negative stage II disease."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Symptom relief only.** Adjuvant fluoropyrimidine therapy eradicates occult microscopic disease to improve cure rates after resection."
+          "body": ". Symptom relief only.** Adjuvant therapy is given after complete resection to improve survival."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Adjuvant fluoropyrimidine chemotherapy is standard after stage III colon resection regardless of older age.** Pooled randomized data across 3351 patients show older adults derive the same survival benefit as younger adults with only slightly higher toxicity. Adding oxaliplatin to 3–6 months of fluorouracil or capecitabine carries uncertain added benefit in older subgroups.\n"
+        "text": "**5-FU-based adjuvant therapy has been the standard of care after complete resection of stage III colon cancer.** A pooled analysis of 3351 adults from seven trials found that older adults derive the same benefit as younger ones, with somewhat higher but not statistically significant toxicity.\n"
       },
       {
         "options": [
@@ -60394,18 +60395,19 @@
         ]
       },
       {
-        "text": "\nTrap: Oxaliplatin's added benefit is uncertain in older adults, unlike standard fluoropyrimidine therapy."
+        "text": "\nReference · Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 92, pp. 1440–1442"
       }
-    ]
+    ],
+    "content_changed": true
   },
   {
     "id": "mcq-b5b4c869758c63dd0712bd5a",
     "sourceIndex": 801,
     "kind": "practice",
-    "q": "An 81-year-old woman undergoes complete resection of node-negative stage II colon cancer after presenting with bowel obstruction. How does Hazzard characterize adjuvant chemotherapy in this setting?",
+    "q": "An 81-year-old woman has complete resection of node-negative stage II colon cancer that presented with bowel obstruction. How should adjuvant chemotherapy be viewed?",
     "o": [
       "Obstruction reclassifies the resected cancer into node-positive stage III",
-      "High-risk features like obstruction support considering adjuvant chemotherapy",
+      "High-risk features like obstruction support considering adjuvant treatment",
       "Prospective trials have established clear benefit across uncomplicated stage II",
       "Negative nodal pathology precludes adjuvant therapy and trial inclusion"
     ],
@@ -60414,7 +60416,7 @@
       1
     ],
     "t": "Hazzard",
-    "explanation": "**High-risk stage II colon cancer with obstruction supports considering adjuvant chemotherapy.** Prospective trials have not shown routine benefit in uncomplicated stage II disease, so treatment targets high-risk tumors with obstruction, perforation, or adjacent organ invasion. Patient fitness and preferences guide the final decision at age 81.\n\n**A. Reclassified as stage III.** Obstruction is a high-risk feature that leaves node-negative tumors in stage II.\n**B. High-risk features support therapy.** Obstruction marks high-risk stage II colon cancer and supports considering adjuvant chemotherapy (pp. 1440–1441).\n**C. Clear benefit in uncomplicated disease.** Prospective trials have not proven benefit across uncomplicated stage II colon cancer.\n**D. Negative nodes preclude therapy.** Node-negative pathology does not exclude high-risk stage II tumors from adjuvant chemotherapy. Patients with obstruction or perforation are routinely considered for treatment and trials.\n\nTrap: Obstruction raises recurrence risk without reclassifying stage II cancer as stage III.",
+    "explanation": "**Benefit from adjuvant chemotherapy has not been shown prospectively in resected node-negative stage II colon cancer.** Stage II cancers with high-risk features, such as obstruction, perforation or invasion of adjacent organs, are often treated by medical oncologists and included in adjuvant trials.\n\n**A. Becomes stage III.** Obstruction is a high-risk feature; the cancer stays node-negative stage II.\n**B. High-risk feature, consider it.** Obstruction is a high-risk feature for which treatment is often considered.\n**C. Proven in all stage II.** Benefit has not been prospectively demonstrated in stage II.\n**D. Negative nodes rule it out.** High-risk stage II cancers are often treated and included in trials.\n\nReference · Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 92, p. 1440",
     "ref": "Hazzard Ch 92 — GASTROINTESTINAL MALIGNANCIES",
     "images": [],
     "topic": 26,
@@ -60423,46 +60425,46 @@
     "chapterTitle": "GASTROINTESTINAL MALIGNANCIES",
     "sourceType": "Hazzard practice",
     "sourceChecked": {
-      "release": "v393",
-      "route": "g6-audit",
+      "release": "v669",
+      "route": "fix70c-source-review",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed.",
-      "locator": "pp. 1440–1441",
+      "locator": "p. 1440",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-02"
+      "changedAt": "2026-12-12T23:08:04+02:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Reclassified as stage III.** Obstruction is a high-risk feature that leaves node-negative tumors in stage II."
+          "body": ". Becomes stage III.** Obstruction is a high-risk feature; the cancer stays node-negative stage II."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". High-risk features support therapy.** Obstruction marks high-risk stage II colon cancer and supports considering adjuvant chemotherapy (pp. 1440–1441)."
+          "body": ". High-risk feature, consider it.** Obstruction is a high-risk feature for which treatment is often considered."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Clear benefit in uncomplicated disease.** Prospective trials have not proven benefit across uncomplicated stage II colon cancer."
+          "body": ". Proven in all stage II.** Benefit has not been prospectively demonstrated in stage II."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Negative nodes preclude therapy.** Node-negative pathology does not exclude high-risk stage II tumors from adjuvant chemotherapy. Patients with obstruction or perforation are routinely considered for treatment and trials."
+          "body": ". Negative nodes rule it out.** High-risk stage II cancers are often treated and included in trials."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**High-risk stage II colon cancer with obstruction supports considering adjuvant chemotherapy.** Prospective trials have not shown routine benefit in uncomplicated stage II disease, so treatment targets high-risk tumors with obstruction, perforation, or adjacent organ invasion. Patient fitness and preferences guide the final decision at age 81.\n"
+        "text": "**Benefit from adjuvant chemotherapy has not been shown prospectively in resected node-negative stage II colon cancer.** Stage II cancers with high-risk features, such as obstruction, perforation or invasion of adjacent organs, are often treated by medical oncologists and included in adjuvant trials.\n"
       },
       {
         "options": [
@@ -60485,7 +60487,7 @@
         ]
       },
       {
-        "text": "\nTrap: Obstruction raises recurrence risk without reclassifying stage II cancer as stage III."
+        "text": "\nReference · Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 92, p. 1440"
       }
     ],
     "content_changed": true
@@ -60494,19 +60496,19 @@
     "id": "mcq-a6e42955f20d321f07e130dd",
     "sourceIndex": 802,
     "kind": "practice",
-    "q": "In the French matched study comparing rectal cancer resection in patients aged 80 or older with younger patients, what did Hazzard report?",
+    "q": "An 82-year-old man with rectal cancer is told that a French study compared patients aged 80 or older having rectal resection with younger patients. Which result did the study report?",
     "o": [
-      "Elective operative mortality was similar, but 5-year cancer-specific survival was lower",
-      "Elective operative mortality and 5-year cancer-specific survival were comparable",
-      "Elective operative mortality was higher, while 5-year overall survival was comparable",
-      "Elective operative mortality was lower, and 5-year overall survival was higher"
+      "Similar elective operative mortality, lower 5-year cancer-specific survival",
+      "Similar elective operative mortality and similar 5-year cancer-specific survival",
+      "Higher elective operative mortality, similar 5-year overall survival",
+      "Lower elective operative mortality, higher 5-year overall survival"
     ],
     "c": 1,
     "accepted": [
       1
     ],
     "t": "Hazzard",
-    "explanation": "**Separate elective surgical mortality from overall survival and cancer-specific survival.** The French analysis matched 92 patients aged 80 or older with 276 younger patients undergoing rectal cancer surgery.\n\n**A. Similar mortality, lower cancer survival.** Five-year cancer-specific survival was comparable between older and younger patients in the study.\n**B. Comparable elective outcomes.** Operative mortality for elective procedures was 3%–4% in both groups. Five-year cancer-specific survival was similar, although overall survival was lower in the older group.\n**C. Higher mortality, comparable overall survival.** Elective mortality was nearly identical across ages while 5-year overall survival was lower.\n**D. Lower mortality, higher overall survival.** Elective operative mortality was similar rather than lower in older surgical patients.\n\nTrap: Overall mortality of 8% vs 4% includes emergency cases, unlike elective operative mortality.",
+    "explanation": "**Older patients did as well in elective surgery and in cancer-specific survival.** Overall operative mortality was higher in the older group (8% vs 4%), not significantly, but among elective operations it was nearly identical (3%–4%); 5-year overall survival was greater in the younger group, while 5-year cancer-specific survival was comparable.\n\n**A. Same elective mortality, worse cancer survival.** Cancer-specific survival was comparable.\n**B. Same elective mortality and cancer survival.** Both were comparable between the groups.\n**C. Higher elective mortality.** Elective mortality was nearly identical, and overall survival was lower in the older group.\n**D. Lower mortality, better survival.** Elective mortality was similar, and overall survival was greater in the younger group.\n\nTrap: The 8% vs 4% figure includes emergency operations; elective mortality was the same.\n\nReference · Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 92, p. 1440",
     "ref": "Hazzard 8e (marked) · p. 1440",
     "images": [],
     "topic": 26,
@@ -60516,46 +60518,46 @@
     "sourceType": "Hazzard practice",
     "label": "Source: Hazzard 8e (marked) · p. 1440",
     "sourceChecked": {
-      "release": "v393",
-      "route": "g6-audit",
+      "release": "v669",
+      "route": "fix70c-source-review",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed.",
       "locator": "p. 1440",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-02"
+      "changedAt": "2026-12-12T23:08:04+02:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Similar mortality, lower cancer survival.** Five-year cancer-specific survival was comparable between older and younger patients in the study."
+          "body": ". Same elective mortality, worse cancer survival.** Cancer-specific survival was comparable."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Comparable elective outcomes.** Operative mortality for elective procedures was 3%–4% in both groups. Five-year cancer-specific survival was similar, although overall survival was lower in the older group."
+          "body": ". Same elective mortality and cancer survival.** Both were comparable between the groups."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Higher mortality, comparable overall survival.** Elective mortality was nearly identical across ages while 5-year overall survival was lower."
+          "body": ". Higher elective mortality.** Elective mortality was nearly identical, and overall survival was lower in the older group."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Lower mortality, higher overall survival.** Elective operative mortality was similar rather than lower in older surgical patients."
+          "body": ". Lower mortality, better survival.** Elective mortality was similar, and overall survival was greater in the younger group."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Separate elective surgical mortality from overall survival and cancer-specific survival.** The French analysis matched 92 patients aged 80 or older with 276 younger patients undergoing rectal cancer surgery.\n"
+        "text": "**Older patients did as well in elective surgery and in cancer-specific survival.** Overall operative mortality was higher in the older group (8% vs 4%), not significantly, but among elective operations it was nearly identical (3%–4%); 5-year overall survival was greater in the younger group, while 5-year cancer-specific survival was comparable.\n"
       },
       {
         "options": [
@@ -60578,7 +60580,7 @@
         ]
       },
       {
-        "text": "\nTrap: Overall mortality of 8% vs 4% includes emergency cases, unlike elective operative mortality."
+        "text": "\nTrap: The 8% vs 4% figure includes emergency operations; elective mortality was the same.\n\nReference · Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 92, p. 1440"
       }
     ],
     "content_changed": true
@@ -60587,7 +60589,7 @@
     "id": "mcq-690bf91bd18f610099d74392",
     "sourceIndex": 803,
     "kind": "practice",
-    "q": "An 85-year-old woman with colon cancer requires surgery. She has heart failure and COPD. Her family wants everything possible done and prefers a familiar local community hospital. What does the Nationwide Inpatient Sample study described in Hazzard contribute to counseling about hospital volume?",
+    "q": "An 85-year-old woman with colon cancer needs surgery. She has heart failure and COPD, and her family prefers a familiar community hospital. What does the evidence on hospital volume add to the discussion?",
     "o": [
       "Mortality in adults over 80 was similar in high-volume hospitals and smaller institutions",
       "Mortality in adults over 80 was lower in high-volume hospitals than in smaller institutions",
@@ -60599,7 +60601,7 @@
       1
     ],
     "t": "Hazzard",
-    "explanation": "**High-volume hospitals lowered colon cancer operative mortality, most notably above age 80.** In 20,862 operations from the Nationwide Inpatient Sample, mortality at high-volume versus low-volume hospitals was 3.1% vs 4.5% above age 65 and 4.6% vs 7.3% above age 80. Overall perioperative mortality rose sharply to 6.9% above age 80, supporting referral of the oldest patients to experienced centers alongside travel and family preferences.\n\n**A. Similar mortality above 80.** Operative mortality above age 80 differed significantly between high-volume and smaller hospitals.\n**B. Lower mortality at high-volume hospitals.** Mortality over age 80 was 4.6% at high-volume centers versus 7.3% elsewhere (p. 1440).\n**C. Smaller gap above age 80.** The volume-related mortality gap widened rather than shrank in patients over age 80.\n**D. Higher mortality at high-volume hospitals.** High-volume hospitals recorded fewer surgical deaths than smaller centers in every age group. Claims data showed lower mortality at high-volume institutions above both 65 and 80.\n\nTrap: Community hospitals feel reassuring, yet volume data favor high-volume surgical centers.",
+    "explanation": "**For the oldest patients, high-volume hospitals have lower operative mortality.** In 20,862 colon cancer operations, mortality was 3.1% against 4.5% at high- versus low-volume hospitals over age 65, and 4.6% against 7.3% over age 80, so it may be preferable to send the very oldest to high-volume hospitals.\n\n**A. Similar mortality over 80.** Mortality over 80 differed significantly by volume.\n**B. Lower mortality at high volume.** Over 80, mortality was 4.6% at high-volume centers and 7.3% at smaller ones.\n**C. Smaller gap over 80.** The effect was even more pronounced over 80.\n**D. Higher mortality at high volume.** High-volume hospitals had lower mortality.\n\nReference · Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 92, p. 1440",
     "ref": "Hazzard 8e (marked) · p. 1440",
     "images": [],
     "topic": 26,
@@ -60609,46 +60611,46 @@
     "sourceType": "Hazzard practice",
     "label": "Source: Hazzard 8e (marked) · p. 1440",
     "sourceChecked": {
-      "release": "v393",
-      "route": "g6-audit",
+      "release": "v669",
+      "route": "fix70c-source-review",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed.",
       "locator": "p. 1440",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-02"
+      "changedAt": "2026-12-12T23:08:04+02:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Similar mortality above 80.** Operative mortality above age 80 differed significantly between high-volume and smaller hospitals."
+          "body": ". Similar mortality over 80.** Mortality over 80 differed significantly by volume."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Lower mortality at high-volume hospitals.** Mortality over age 80 was 4.6% at high-volume centers versus 7.3% elsewhere (p. 1440)."
+          "body": ". Lower mortality at high volume.** Over 80, mortality was 4.6% at high-volume centers and 7.3% at smaller ones."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Smaller gap above age 80.** The volume-related mortality gap widened rather than shrank in patients over age 80."
+          "body": ". Smaller gap over 80.** The effect was even more pronounced over 80."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Higher mortality at high-volume hospitals.** High-volume hospitals recorded fewer surgical deaths than smaller centers in every age group. Claims data showed lower mortality at high-volume institutions above both 65 and 80."
+          "body": ". Higher mortality at high volume.** High-volume hospitals had lower mortality."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**High-volume hospitals lowered colon cancer operative mortality, most notably above age 80.** In 20,862 operations from the Nationwide Inpatient Sample, mortality at high-volume versus low-volume hospitals was 3.1% vs 4.5% above age 65 and 4.6% vs 7.3% above age 80. Overall perioperative mortality rose sharply to 6.9% above age 80, supporting referral of the oldest patients to experienced centers alongside travel and family preferences.\n"
+        "text": "**For the oldest patients, high-volume hospitals have lower operative mortality.** In 20,862 colon cancer operations, mortality was 3.1% against 4.5% at high- versus low-volume hospitals over age 65, and 4.6% against 7.3% over age 80, so it may be preferable to send the very oldest to high-volume hospitals.\n"
       },
       {
         "options": [
@@ -60671,19 +60673,20 @@
         ]
       },
       {
-        "text": "\nTrap: Community hospitals feel reassuring, yet volume data favor high-volume surgical centers."
+        "text": "\nReference · Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 92, p. 1440"
       }
-    ]
+    ],
+    "content_changed": true
   },
   {
     "id": "mcq-bdac807ba0803499904ccf9a",
     "sourceIndex": 804,
     "kind": "practice",
-    "q": "In the New York surgical cohort of adults undergoing colon cancer resection summarized by Hazzard, what was the second most frequent cause of death after colorectal cancer itself?",
+    "q": "An 83-year-old woman is recovering well after resection of colon cancer. Apart from the cancer itself, which cause of death is most important to address in her long-term care?",
     "o": [
-      "Another primary malignancy",
+      "A second primary cancer",
       "Cardiovascular disease",
-      "Chronic pulmonary disease",
+      "Chronic lung disease",
       "Postoperative infection"
     ],
     "c": 1,
@@ -60691,7 +60694,7 @@
       1
     ],
     "t": "Hazzard",
-    "explanation": "**Cardiovascular disease is the second leading cause of death after colon cancer resection.** In the New York cohort of older adults, colorectal cancer caused 45.6% of deaths, followed by cardiovascular disease at 24.5% and another primary malignancy at 7.4%. Competing cardiac comorbidity strongly shapes long-term postoperative survival.\n\n**A. Another primary malignancy.** Second primary malignancies ranked third at 7.4% of deaths in this cohort.\n**B. Cardiovascular disease.** Cardiovascular disease caused 24.5% of deaths, second only to colorectal cancer (p. 1440). Cardiac reserve strongly influences survival after colon cancer surgery in older adults.\n**C. Chronic pulmonary disease.** Chronic pulmonary disease was not among the leading causes of death reported.\n**D. Postoperative infection.** Postoperative infection was not a leading cause of long-term mortality here.\n\nReference · Hazzard 8e, pp. 1438, 1440.",
+    "explanation": "**After colorectal cancer, cardiovascular disease was the most frequent cause of death in a large resection cohort.** In a registry cohort of 24,426 adults (44% aged 75 or older), deaths were from colorectal cancer in 45.6%, cardiovascular disease in 24.5% and another primary cancer in 7.4%.\n\n**A. Second primary cancer.** Another primary cancer came third, at 7.4%.\n**B. Cardiovascular disease.** Cardiovascular disease caused 24.5% of deaths, second only to colorectal cancer.\n**C. Chronic lung disease.** It was not among the leading causes reported in this cohort.\n**D. Postoperative infection.** It was not among the leading causes reported in this cohort.\n\nReference · Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 92, p. 1440",
     "ref": "Hazzard Ch 92 — GASTROINTESTINAL MALIGNANCIES",
     "images": [],
     "topic": 26,
@@ -60700,46 +60703,46 @@
     "chapterTitle": "GASTROINTESTINAL MALIGNANCIES",
     "sourceType": "Hazzard practice",
     "sourceChecked": {
-      "release": "v393",
-      "route": "g6-audit",
+      "release": "v669",
+      "route": "fix70c-source-review",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed.",
       "locator": "p. 1440",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-02"
+      "changedAt": "2026-12-12T23:08:04+02:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Another primary malignancy.** Second primary malignancies ranked third at 7.4% of deaths in this cohort."
+          "body": ". Second primary cancer.** Another primary cancer came third, at 7.4%."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Cardiovascular disease.** Cardiovascular disease caused 24.5% of deaths, second only to colorectal cancer (p. 1440). Cardiac reserve strongly influences survival after colon cancer surgery in older adults."
+          "body": ". Cardiovascular disease.** Cardiovascular disease caused 24.5% of deaths, second only to colorectal cancer."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Chronic pulmonary disease.** Chronic pulmonary disease was not among the leading causes of death reported."
+          "body": ". Chronic lung disease.** It was not among the leading causes reported in this cohort."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Postoperative infection.** Postoperative infection was not a leading cause of long-term mortality here."
+          "body": ". Postoperative infection.** It was not among the leading causes reported in this cohort."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Cardiovascular disease is the second leading cause of death after colon cancer resection.** In the New York cohort of older adults, colorectal cancer caused 45.6% of deaths, followed by cardiovascular disease at 24.5% and another primary malignancy at 7.4%. Competing cardiac comorbidity strongly shapes long-term postoperative survival.\n"
+        "text": "**After colorectal cancer, cardiovascular disease was the most frequent cause of death in a large resection cohort.** In a registry cohort of 24,426 adults (44% aged 75 or older), deaths were from colorectal cancer in 45.6%, cardiovascular disease in 24.5% and another primary cancer in 7.4%.\n"
       },
       {
         "options": [
@@ -60762,7 +60765,7 @@
         ]
       },
       {
-        "text": "\nReference · Hazzard 8e, pp. 1438, 1440."
+        "text": "\nReference · Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 92, p. 1440"
       }
     ],
     "content_changed": true
@@ -60771,7 +60774,7 @@
     "id": "mcq-f537d562de8ef96f379ecd7e",
     "sourceIndex": 805,
     "kind": "practice",
-    "q": "Why does detecting and removing colonic adenomatous polyps contribute to colorectal cancer prevention, according to Hazzard?",
+    "q": "A 72-year-old asks why removing adenomatous polyps at colonoscopy lowers his risk of colorectal cancer. Which explanation is correct?",
     "o": [
       "Removal treats invasive carcinoma already demonstrated by an adenoma",
       "Removal precedes an adenoma's transformation into invasive malignancy",
@@ -60783,7 +60786,7 @@
       1
     ],
     "t": "Hazzard",
-    "explanation": "**Removing adenomatous polyps prevents colorectal cancer by interrupting malignant transformation.** Most colorectal cancers arise from adenomas over 5 to 10 years, so polypectomy within that window lowers cancer risk by 50% to 90%. That slow progression also explains why screening stops when life expectancy is under 5 to 10 years.\n\n**A. Treats existing invasive carcinoma.** An adenoma is a premalignant polyp rather than an invasive carcinoma.\n**B. Removal before malignant transformation.** Polypectomy removes the precursor lesion before malignant transformation occurs (p. 1439). Interrupting the adenoma-carcinoma sequence prevents most sporadic colorectal cancers.\n**C. Adenoma protects the colon.** Colonic adenomas indicate elevated neoplastic risk rather than protection against tumors.\n**D. Removal accelerates malignant transformation.** Complete polypectomy eliminates the polyp and halts progression to adenocarcinoma.\n\nReference · Hazzard 8e, pp. 1439–1440. Harrison 22e, pp. 653, 655.",
+    "explanation": "**Adenomas transform into cancer over 5 to 10 years, so removing them first prevents cancer.** Finding and removing adenomatous polyps can reduce the risk of sporadic colorectal cancer by 50% to 90%; the same 5- to 10-year interval is why screening may stop when life expectancy is shorter.\n\n**A. Treats existing cancer.** An adenoma is a precursor, not an invasive carcinoma.\n**B. Removed before transformation.** Removal interrupts the 5- to 10-year progression to cancer.\n**C. Adenoma protects.** Adenomas raise risk; a history of them is an increased-risk category.\n**D. Speeds transformation.** Removal stops progression of that polyp.\n\nReference · Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 92, pp. 1439–1440",
     "ref": "Hazzard Ch 92 — GASTROINTESTINAL MALIGNANCIES",
     "images": [],
     "topic": 26,
@@ -60792,46 +60795,46 @@
     "chapterTitle": "Gastrointestinal Malignancies",
     "sourceType": "Hazzard practice",
     "sourceChecked": {
-      "release": "v393",
-      "route": "g6-audit",
+      "release": "v669",
+      "route": "fix70c-source-review",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed.",
-      "locator": "p. 1439",
+      "locator": "pp. 1439–1440",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-02"
+      "changedAt": "2026-12-12T23:08:04+02:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Treats existing invasive carcinoma.** An adenoma is a premalignant polyp rather than an invasive carcinoma."
+          "body": ". Treats existing cancer.** An adenoma is a precursor, not an invasive carcinoma."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Removal before malignant transformation.** Polypectomy removes the precursor lesion before malignant transformation occurs (p. 1439). Interrupting the adenoma-carcinoma sequence prevents most sporadic colorectal cancers."
+          "body": ". Removed before transformation.** Removal interrupts the 5- to 10-year progression to cancer."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Adenoma protects the colon.** Colonic adenomas indicate elevated neoplastic risk rather than protection against tumors."
+          "body": ". Adenoma protects.** Adenomas raise risk; a history of them is an increased-risk category."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Removal accelerates malignant transformation.** Complete polypectomy eliminates the polyp and halts progression to adenocarcinoma."
+          "body": ". Speeds transformation.** Removal stops progression of that polyp."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Removing adenomatous polyps prevents colorectal cancer by interrupting malignant transformation.** Most colorectal cancers arise from adenomas over 5 to 10 years, so polypectomy within that window lowers cancer risk by 50% to 90%. That slow progression also explains why screening stops when life expectancy is under 5 to 10 years.\n"
+        "text": "**Adenomas transform into cancer over 5 to 10 years, so removing them first prevents cancer.** Finding and removing adenomatous polyps can reduce the risk of sporadic colorectal cancer by 50% to 90%; the same 5- to 10-year interval is why screening may stop when life expectancy is shorter.\n"
       },
       {
         "options": [
@@ -60854,9 +60857,10 @@
         ]
       },
       {
-        "text": "\nReference · Hazzard 8e, pp. 1439–1440. Harrison 22e, pp. 653, 655."
+        "text": "\nReference · Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 92, pp. 1439–1440"
       }
-    ]
+    ],
+    "content_changed": true
   },
   {
     "id": "mcq-0ac39e58767706e8c11aeecd",
@@ -167549,7 +167553,7 @@
     "id": "mcq-448cf2b25c0adb298bf26ef6",
     "sourceIndex": 1968,
     "kind": "practice",
-    "q": "An 84-year-old man with resected stage III colon cancer is being evaluated for adjuvant oxaliplatin-based chemotherapy. Which clinical consequences of oxaliplatin-induced peripheral neuropathy does Hazzard highlight as linked to a poorer prognosis in older adults?",
+    "q": "An 84-year-old man with resected stage III colon cancer is being considered for adjuvant oxaliplatin. Which consequences of oxaliplatin neuropathy are linked to a poorer prognosis in older adults?",
     "o": [
       "Orthostatic hypotension and recurrent syncopal episodes",
       "Increased risk of falls and limited functional status",
@@ -167561,7 +167565,7 @@
       1
     ],
     "t": "Hazzard",
-    "explanation": "**Oxaliplatin-induced peripheral neuropathy increases falls and limits functional status, worsening prognosis in older adults.** Oxaliplatin adds uncertain survival benefit in adults aged 70 or older and can unmask frailty or exacerbate comorbidities. Pretreatment geriatric assessment screens for falls and instrumental daily activities before considering oxaliplatin.\n\n**A. Orthostatic hypotension and syncope.** Autonomic syncope is not the highlighted oxaliplatin complication, whereas distal sensory loss drives falls.\n**B. Falls and limited function.** Distal sensory neuropathy impairs balance and fine motor control, causing falls and disability (p. 1441).\n**C. Cognitive decline and memory.** Oxaliplatin causes peripheral sensory neuropathy rather than rapid cognitive decline or progressive memory loss.\n**D. Proximal weakness and diaphragm.** Oxaliplatin produces distal sensory neuropathy rather than proximal myopathy or diaphragmatic respiratory weakness.\n\nReference · Hazzard 8e, p. 1441. Harrison 22e, pp. 563, 658. ASCO geriatric oncology guideline, 2018.",
+    "explanation": "**Oxaliplatin can exacerbate comorbidities and unmask frailty.** Its peripheral neuropathy may increase the risk of falls and limit functional status, and falls and impaired function are both associated with a poorer prognosis in older adults with colon cancer.\n\n**A. Orthostatic syncope.** The described consequences are falls and limited function.\n**B. Falls and limited function.** These are the neuropathy-related consequences linked to poorer prognosis.\n**C. Cognitive decline.** The neuropathy is peripheral; the concern is falls and function.\n**D. Proximal weakness.** The neuropathy is peripheral; the concern is falls and function.\n\nReference · Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 92, p. 1441",
     "ref": "Hazzard Ch 92 — GASTROINTESTINAL MALIGNANCIES",
     "images": [],
     "topic": 26,
@@ -167570,46 +167574,46 @@
     "chapterTitle": "GASTROINTESTINAL MALIGNANCIES",
     "sourceType": "Hazzard practice",
     "sourceChecked": {
-      "release": "v393",
-      "route": "g6-audit",
+      "release": "v669",
+      "route": "fix70c-source-review",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed.",
       "locator": "p. 1441",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-02"
+      "changedAt": "2026-12-12T23:08:04+02:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Orthostatic hypotension and syncope.** Autonomic syncope is not the highlighted oxaliplatin complication, whereas distal sensory loss drives falls."
+          "body": ". Orthostatic syncope.** The described consequences are falls and limited function."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Falls and limited function.** Distal sensory neuropathy impairs balance and fine motor control, causing falls and disability (p. 1441)."
+          "body": ". Falls and limited function.** These are the neuropathy-related consequences linked to poorer prognosis."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Cognitive decline and memory.** Oxaliplatin causes peripheral sensory neuropathy rather than rapid cognitive decline or progressive memory loss."
+          "body": ". Cognitive decline.** The neuropathy is peripheral; the concern is falls and function."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Proximal weakness and diaphragm.** Oxaliplatin produces distal sensory neuropathy rather than proximal myopathy or diaphragmatic respiratory weakness."
+          "body": ". Proximal weakness.** The neuropathy is peripheral; the concern is falls and function."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Oxaliplatin-induced peripheral neuropathy increases falls and limits functional status, worsening prognosis in older adults.** Oxaliplatin adds uncertain survival benefit in adults aged 70 or older and can unmask frailty or exacerbate comorbidities. Pretreatment geriatric assessment screens for falls and instrumental daily activities before considering oxaliplatin.\n"
+        "text": "**Oxaliplatin can exacerbate comorbidities and unmask frailty.** Its peripheral neuropathy may increase the risk of falls and limit functional status, and falls and impaired function are both associated with a poorer prognosis in older adults with colon cancer.\n"
       },
       {
         "options": [
@@ -167632,7 +167636,7 @@
         ]
       },
       {
-        "text": "\nReference · Hazzard 8e, p. 1441. Harrison 22e, pp. 563, 658. ASCO geriatric oncology guideline, 2018."
+        "text": "\nReference · Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 92, p. 1441"
       }
     ],
     "content_changed": true
@@ -167733,7 +167737,7 @@
     "id": "mcq-f82b5f107f1f166a5facf5c8",
     "sourceIndex": 1970,
     "kind": "practice",
-    "q": "An 81-year-old man with localized colon cancer is referred for surgical resection. Which finding from studies summarized in Hazzard is accurate?",
+    "q": "An 81-year-old man with localized colon cancer is referred for resection. Which statement about colon cancer surgery in older adults is correct?",
     "o": [
       "Perioperative mortality was lower at high-volume hospitals than at low-volume hospitals",
       "Older adults more often underwent colon resection at academic centers than community hospitals",
@@ -167745,7 +167749,7 @@
       0
     ],
     "t": "Hazzard",
-    "explanation": "**High-volume hospitals achieve lower perioperative mortality for colon cancer resection in older adults.** In hospital cohorts, mortality fell from 4.5% to 3.1% above age 65 and from 7.3% to 4.6% above age 80 at high-volume centers. Laparoscopic colectomy also shortens hospital stay and reduces morbidity compared with open surgery.\n\n**A. Lower mortality at high-volume hospitals.** High-volume hospitals showed lower perioperative mortality in adults over 65 and 80 (p. 1440).\n**B. More surgery at academic centers.** Older adults more commonly had colon surgery in community hospitals. Academic centers treated a smaller proportion of older surgical patients.\n**C. Shorter stay after open colectomy.** Laparoscopic-assisted colectomy shortened hospital stay by 1 day compared with open surgery.\n**D. Lower morbidity after open colectomy.** Laparoscopic colectomy lowered overall surgical morbidity compared with open resection. Morbidity in adults 70 or older was 17.6% versus 37.3% after open surgery.\n\nReference · Hazzard 8e, p. 1440. Harrison 22e, p. 657.",
+    "explanation": "**Where the operation is done matters for older patients.** Older adults had lower mortality at high-volume hospitals than at low-volume ones (3.1% vs 4.5% over 65; 4.6% vs 7.3% over 80); laparoscopic colectomy gave a 1-day shorter stay and, in adults 70 or older, less morbidity than open surgery.\n\n**A. Lower mortality at high volume.** This was found over both 65 and 80.\n**B. More surgery at academic centers.** Older adults tended to have surgery in community hospitals.\n**C. Shorter stay after open surgery.** Laparoscopic colectomy gave the shorter stay.\n**D. Less morbidity after open surgery.** Morbidity was lower after laparoscopy (17.6% vs 37.3%).\n\nReference · Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 92, p. 1440",
     "ref": "Hazzard Ch 92 — GASTROINTESTINAL MALIGNANCIES",
     "images": [],
     "topic": 38,
@@ -167754,46 +167758,46 @@
     "chapterTitle": "Gastrointestinal Malignancies",
     "sourceType": "Hazzard practice",
     "sourceChecked": {
-      "release": "v393",
-      "route": "g6-audit",
+      "release": "v669",
+      "route": "fix70c-source-review",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed.",
       "locator": "p. 1440",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-02"
+      "changedAt": "2026-12-12T23:08:04+02:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Lower mortality at high-volume hospitals.** High-volume hospitals showed lower perioperative mortality in adults over 65 and 80 (p. 1440)."
+          "body": ". Lower mortality at high volume.** This was found over both 65 and 80."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". More surgery at academic centers.** Older adults more commonly had colon surgery in community hospitals. Academic centers treated a smaller proportion of older surgical patients."
+          "body": ". More surgery at academic centers.** Older adults tended to have surgery in community hospitals."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Shorter stay after open colectomy.** Laparoscopic-assisted colectomy shortened hospital stay by 1 day compared with open surgery."
+          "body": ". Shorter stay after open surgery.** Laparoscopic colectomy gave the shorter stay."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Lower morbidity after open colectomy.** Laparoscopic colectomy lowered overall surgical morbidity compared with open resection. Morbidity in adults 70 or older was 17.6% versus 37.3% after open surgery."
+          "body": ". Less morbidity after open surgery.** Morbidity was lower after laparoscopy (17.6% vs 37.3%)."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**High-volume hospitals achieve lower perioperative mortality for colon cancer resection in older adults.** In hospital cohorts, mortality fell from 4.5% to 3.1% above age 65 and from 7.3% to 4.6% above age 80 at high-volume centers. Laparoscopic colectomy also shortens hospital stay and reduces morbidity compared with open surgery.\n"
+        "text": "**Where the operation is done matters for older patients.** Older adults had lower mortality at high-volume hospitals than at low-volume ones (3.1% vs 4.5% over 65; 4.6% vs 7.3% over 80); laparoscopic colectomy gave a 1-day shorter stay and, in adults 70 or older, less morbidity than open surgery.\n"
       },
       {
         "options": [
@@ -167816,7 +167820,7 @@
         ]
       },
       {
-        "text": "\nReference · Hazzard 8e, p. 1440. Harrison 22e, p. 657."
+        "text": "\nReference · Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 92, p. 1440"
       }
     ],
     "content_changed": true
@@ -167837,7 +167841,7 @@
       2
     ],
     "t": "Hazzard",
-    "explanation": "**Oxaliplatin causes distal sensory neuropathy that increases falls and impairs daily hand function.** Before the next chemotherapy cycle, assessing gait safety and daily task performance quantifies real-world functional disability. These findings guide dose reductions or regimen changes to prevent permanent impairment.\n\n**A. Cardiopulmonary symptom assessment.** Exercise tolerance and respiratory checks evaluate cardiac or pulmonary disease, not neuropathy.\n**B. Orthostatic blood pressure review.** Orthostatic blood pressure testing evaluates postural hypotension rather than peripheral sensory loss.\n**C. Gait safety and daily tasks.** Gait safety checks address falls while daily task review measures dexterity (p. 1441). Combined assessment quantifies neuropathy severity to guide the next chemotherapy cycle.\n**D. Proximal strength and myopathy.** Proximal strength testing screens for steroid myopathy rather than distal sensory neuropathy.\n\nReference · Hazzard 8e, p. 1441. Harrison 22e, p. 658. ASCO geriatric oncology guideline, 2018.",
+    "explanation": "**Oxaliplatin neuropathy matters in older adults because of falls and loss of function.** It may increase the risk of falls and limit functional status, both associated with a poorer prognosis, so gait safety and daily tasks are what to assess before the next cycle.\n\n**A. Exercise tolerance, breathing.** These assess heart and lung disease, not neuropathy.\n**B. Orthostatic pressure.** This assesses postural hypotension, not neuropathy.\n**C. Gait safety, daily tasks.** These capture the falls and functional loss the neuropathy causes.\n**D. Proximal strength.** This screens for myopathy, not the peripheral neuropathy.\n\nReference · Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 92, p. 1441",
     "ref": "Hazzard Ch 92 — GASTROINTESTINAL MALIGNANCIES",
     "images": [],
     "topic": 26,
@@ -167846,46 +167850,46 @@
     "chapterTitle": "GASTROINTESTINAL MALIGNANCIES",
     "sourceType": "Hazzard practice",
     "sourceChecked": {
-      "release": "v558",
-      "route": "v556-h8-option-balance",
+      "release": "v669",
+      "route": "fix70c-source-review",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed.",
       "locator": "p. 1441",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-09T01:00:00+02:00"
+      "changedAt": "2026-12-12T23:08:04+02:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Cardiopulmonary symptom assessment.** Exercise tolerance and respiratory checks evaluate cardiac or pulmonary disease, not neuropathy."
+          "body": ". Exercise tolerance, breathing.** These assess heart and lung disease, not neuropathy."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Orthostatic blood pressure review.** Orthostatic blood pressure testing evaluates postural hypotension rather than peripheral sensory loss."
+          "body": ". Orthostatic pressure.** This assesses postural hypotension, not neuropathy."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Gait safety and daily tasks.** Gait safety checks address falls while daily task review measures dexterity (p. 1441). Combined assessment quantifies neuropathy severity to guide the next chemotherapy cycle."
+          "body": ". Gait safety, daily tasks.** These capture the falls and functional loss the neuropathy causes."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Proximal strength and myopathy.** Proximal strength testing screens for steroid myopathy rather than distal sensory neuropathy."
+          "body": ". Proximal strength.** This screens for myopathy, not the peripheral neuropathy."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Oxaliplatin causes distal sensory neuropathy that increases falls and impairs daily hand function.** Before the next chemotherapy cycle, assessing gait safety and daily task performance quantifies real-world functional disability. These findings guide dose reductions or regimen changes to prevent permanent impairment.\n"
+        "text": "**Oxaliplatin neuropathy matters in older adults because of falls and loss of function.** It may increase the risk of falls and limit functional status, both associated with a poorer prognosis, so gait safety and daily tasks are what to assess before the next cycle.\n"
       },
       {
         "options": [
@@ -167908,7 +167912,7 @@
         ]
       },
       {
-        "text": "\nReference · Hazzard 8e, p. 1441. Harrison 22e, p. 658. ASCO geriatric oncology guideline, 2018."
+        "text": "\nReference · Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 92, p. 1441"
       }
     ],
     "content_changed": true
@@ -168009,7 +168013,7 @@
     "id": "mcq-6c1c6cc334fb14a3e8dd85c5",
     "sourceIndex": 1973,
     "kind": "practice",
-    "q": "In the IDEA collaboration analysis of 3 versus 6 months of oxaliplatin-based adjuvant colon cancer chemotherapy, why does Hazzard note that shorter-duration therapy is particularly appealing for older adults?",
+    "q": "The IDEA collaboration compared 3 with 6 months of oxaliplatin-based adjuvant chemotherapy for stage III colon cancer. Why is the shorter course particularly appealing for older adults?",
     "o": [
       "It yields higher 5-year overall survival than 6 months of adjuvant therapy",
       "It reduces treatment toxicity and supports completion of planned therapy",
@@ -168021,7 +168025,7 @@
       1
     ],
     "t": "Hazzard",
-    "explanation": "**Shorter adjuvant oxaliplatin courses reduce toxicity and help older adults complete planned therapy.** Across 12,835 stage III patients in the IDEA collaboration, 5-year overall survival was 82.4% with 3 months versus 82.8% with 6 months, supporting 3 months of CAPOX for most lower-risk patients. Many oncologists still use 6 months of infusional therapy for high-risk T4 or N2 disease, and age-specific outcomes were not published.\n\n**A. Higher 5-year overall survival.** Three months of adjuvant therapy did not produce higher survival than 6 months.\n**B. Less toxicity and better completion.** Reducing oxaliplatin duration lowers cumulative neuropathy and improves treatment completion in older adults (p. 1441).\n**C. Replaces 6 months in T4/N2.** High-risk T4 or N2 tumors often still receive 6 months of infusional therapy.\n**D. Published outcomes for age 75+.** IDEA published no age-specific outcomes for adults aged 75 and older. Support for shorter courses in older adults rests on lower toxicity and better completion.\n\nTrap: Nearly identical survival did not formally confirm overall noninferiority in the IDEA analysis.",
+    "explanation": "**Three months gave similar 5-year survival to six (82.4% vs 82.8%).** Shorter therapy is particularly appealing for older adults because it can reduce toxicity and help confirm completion of planned therapy, which is often curtailed in this group; age-specific data have not yet been published.\n\n**A. Better survival.** Survival was similar, not better.\n**B. Less toxicity, better completion.** These are the reasons it appeals for older adults.\n**C. Replaces 6 months in T4 or N2.** Many oncologists continue 6 months for T4 or N2 disease.\n**D. Age-specific data published.** Age-specific data have not yet been published.\n\nReference · Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 92, p. 1441",
     "ref": "Hazzard Ch 92 — GASTROINTESTINAL MALIGNANCIES",
     "images": [],
     "topic": 26,
@@ -168030,12 +168034,12 @@
     "chapterTitle": "GASTROINTESTINAL MALIGNANCIES",
     "sourceType": "Hazzard practice",
     "sourceChecked": {
-      "release": "v393",
-      "route": "g6-audit",
+      "release": "v669",
+      "route": "fix70c-source-review",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed.",
       "locator": "p. 1441",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-02"
+      "changedAt": "2026-12-12T23:08:04+02:00"
     },
     "content_changed": true,
     "optionRationales": [
@@ -168043,34 +168047,34 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Higher 5-year overall survival.** Three months of adjuvant therapy did not produce higher survival than 6 months."
+          "body": ". Better survival.** Survival was similar, not better."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Less toxicity and better completion.** Reducing oxaliplatin duration lowers cumulative neuropathy and improves treatment completion in older adults (p. 1441)."
+          "body": ". Less toxicity, better completion.** These are the reasons it appeals for older adults."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Replaces 6 months in T4/N2.** High-risk T4 or N2 tumors often still receive 6 months of infusional therapy."
+          "body": ". Replaces 6 months in T4 or N2.** Many oncologists continue 6 months for T4 or N2 disease."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Published outcomes for age 75+.** IDEA published no age-specific outcomes for adults aged 75 and older. Support for shorter courses in older adults rests on lower toxicity and better completion."
+          "body": ". Age-specific data published.** Age-specific data have not yet been published."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Shorter adjuvant oxaliplatin courses reduce toxicity and help older adults complete planned therapy.** Across 12,835 stage III patients in the IDEA collaboration, 5-year overall survival was 82.4% with 3 months versus 82.8% with 6 months, supporting 3 months of CAPOX for most lower-risk patients. Many oncologists still use 6 months of infusional therapy for high-risk T4 or N2 disease, and age-specific outcomes were not published.\n"
+        "text": "**Three months gave similar 5-year survival to six (82.4% vs 82.8%).** Shorter therapy is particularly appealing for older adults because it can reduce toxicity and help confirm completion of planned therapy, which is often curtailed in this group; age-specific data have not yet been published.\n"
       },
       {
         "options": [
@@ -168093,7 +168097,7 @@
         ]
       },
       {
-        "text": "\nTrap: Nearly identical survival did not formally confirm overall noninferiority in the IDEA analysis."
+        "text": "\nReference · Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 92, p. 1441"
       }
     ]
   },
@@ -168101,19 +168105,19 @@
     "id": "mcq-06ca38fae66a4965da4e01c2",
     "sourceIndex": 1974,
     "kind": "practice",
-    "q": "Where efficacy data specific to older adults are lacking for a gastrointestinal malignancy, which approach to treatment decision-making does Hazzard advise?",
+    "q": "For an 80-year-old with a gastrointestinal cancer, there are no efficacy data specific to older adults for the therapy being considered. How should the treatment decision be approached?",
     "o": [
       "Base therapy decisions on chronological age, tumor stage, and histology",
       "Schedule oncology referral after setting surgical, radiation, and palliative plans",
       "Apply standard younger-adult protocols at full dose, schedule, and duration",
-      "Weigh treatment toxicities alongside comorbidities, function, and social support"
+      "Weigh drug toxicities alongside comorbidities, function, and social support"
     ],
     "c": 3,
     "accepted": [
       3
     ],
     "t": "Hazzard",
-    "explanation": "**Weigh treatment toxicities alongside comorbidities, functional status, and social support when trial data are lacking.** Chronological age poorly predicts treatment tolerance or benefit in gastrointestinal cancers. Early oncology involvement and geriatric assessment help tailor therapy to individual vulnerability.\n\n**A. Use chronological age and staging.** Chronological age poorly reflects physiologic reserve and should not dictate cancer treatment.\n**B. Defer oncology referral until later.** Delaying oncology referral until plans are set omits vital multidisciplinary expertise. Hazzard recommends early oncology involvement when older-adult trial evidence is sparse.\n**C. Use unmodified younger-adult protocols.** Full-dose younger-adult regimens risk severe morbidity because older adults face higher treatment toxicity.\n**D. Weigh toxicities, comorbidities, function, support.** Balancing toxicities against comorbidities, daily function, and social support addresses missing trial data (p. 1435).\n\nReference · Hazzard 8e, pp. 1435–1436, 1443. ASCO geriatric oncology guideline, 2018.",
+    "explanation": "**Where age-specific efficacy data are lacking, attention goes to the treatment's toxicities and the patient.** Concurrent medical conditions, functional status and social support are weighed, and early referral to an oncologist is advised to help decision-making.\n\n**A. Age, stage and histology.** Decisions also weigh comorbidity, function and support, not age and tumor alone.\n**B. Oncology referral later.** Early referral to an oncologist is advised.\n**C. Full younger-adult protocols.** Toxicities must be weighed for the individual older patient.\n**D. Toxicities, comorbidity, function, support.** This is the recommended approach.\n\nReference · Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 92, p. 1435",
     "ref": "Hazzard Ch 92 — GASTROINTESTINAL MALIGNANCIES",
     "images": [],
     "topic": 28,
@@ -168122,46 +168126,46 @@
     "chapterTitle": "Gastrointestinal Malignancies",
     "sourceType": "Hazzard practice",
     "sourceChecked": {
-      "release": "v558",
-      "route": "v556-h8-option-balance",
+      "release": "v669",
+      "route": "fix70c-source-review",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed.",
       "locator": "p. 1435",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-09T01:00:00+02:00"
+      "changedAt": "2026-12-12T23:08:04+02:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Use chronological age and staging.** Chronological age poorly reflects physiologic reserve and should not dictate cancer treatment."
+          "body": ". Age, stage and histology.** Decisions also weigh comorbidity, function and support, not age and tumor alone."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Defer oncology referral until later.** Delaying oncology referral until plans are set omits vital multidisciplinary expertise. Hazzard recommends early oncology involvement when older-adult trial evidence is sparse."
+          "body": ". Oncology referral later.** Early referral to an oncologist is advised."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Use unmodified younger-adult protocols.** Full-dose younger-adult regimens risk severe morbidity because older adults face higher treatment toxicity."
+          "body": ". Full younger-adult protocols.** Toxicities must be weighed for the individual older patient."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Weigh toxicities, comorbidities, function, support.** Balancing toxicities against comorbidities, daily function, and social support addresses missing trial data (p. 1435)."
+          "body": ". Toxicities, comorbidity, function, support.** This is the recommended approach."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Weigh treatment toxicities alongside comorbidities, functional status, and social support when trial data are lacking.** Chronological age poorly predicts treatment tolerance or benefit in gastrointestinal cancers. Early oncology involvement and geriatric assessment help tailor therapy to individual vulnerability.\n"
+        "text": "**Where age-specific efficacy data are lacking, attention goes to the treatment's toxicities and the patient.** Concurrent medical conditions, functional status and social support are weighed, and early referral to an oncologist is advised to help decision-making.\n"
       },
       {
         "options": [
@@ -168184,7 +168188,7 @@
         ]
       },
       {
-        "text": "\nReference · Hazzard 8e, pp. 1435–1436, 1443. ASCO geriatric oncology guideline, 2018."
+        "text": "\nReference · Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 92, p. 1435"
       }
     ],
     "content_changed": true
@@ -168284,7 +168288,7 @@
     "id": "mcq-396d8ddd14c8a2986874a6b8",
     "sourceIndex": 1976,
     "kind": "practice",
-    "q": "An older woman with localized rectal cancer asks about the standard surgical procedure described in Hazzard. Which answer matches that description?",
+    "q": "An older woman with localized rectal cancer asks what the standard operation is. Which description is correct?",
     "o": [
       "Superficial mucosal excision as the standard operation for rectal cancers",
       "Radical resection with an anastomosis or ostomy as planned",
@@ -168296,7 +168300,7 @@
       1
     ],
     "t": "Hazzard",
-    "explanation": "**The standard operation for localized rectal cancer is radical resection with an anastomosis or ostomy.** Low anterior resection restores bowel continuity, whereas abdominoperineal resection removes the sphincter and leaves a permanent colostomy. Preoperative therapy, watch-and-wait after complete clinical response, and PD-1 immunotherapy for MSI-high tumors are newer options around this standard.\n\n**A. Superficial mucosal excision.** Mucosal excision spares the bowel wall, mesorectum, and regional lymph nodes.\n**B. Radical resection with anastomosis or ostomy.** Radical resection with an anastomosis or permanent colostomy is the standard curative operation (p. 1440).\n**C. Endoscopic support without resection.** Supportive endoscopic procedures relieve symptoms without removing the rectal tumor. Palliative endoscopy does not replace curative resection in localized rectal cancer.\n**D. Nodes removed, primary left.** Curative oncologic surgery must remove the primary tumor alongside its regional nodes.\n\nTrap: Nonoperative management applies only after complete response or for MSI-high tumors.",
+    "explanation": "**The standard operation for rectal cancer is a radical resection with an anastomosis or an ostomy.** In a large study, 30-day mortality after rectal resection was 2.1% under 65 and 4.9% at 65 or older.\n\n**A. Mucosal excision.** The standard is a radical resection.\n**B. Radical resection with anastomosis or ostomy.** This is the standard procedure.\n**C. Endoscopic support only.** Supportive endoscopy does not remove the cancer.\n**D. Nodes only.** The primary tumor is resected.\n\nReference · Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 92, p. 1440",
     "ref": "Hazzard Ch 92 — GASTROINTESTINAL MALIGNANCIES",
     "images": [],
     "topic": 26,
@@ -168305,46 +168309,46 @@
     "chapterTitle": "Gastrointestinal Malignancies",
     "sourceType": "Hazzard practice",
     "sourceChecked": {
-      "release": "v393",
-      "route": "g6-audit",
+      "release": "v669",
+      "route": "fix70c-source-review",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed.",
       "locator": "p. 1440",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-02"
+      "changedAt": "2026-12-12T23:08:04+02:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Superficial mucosal excision.** Mucosal excision spares the bowel wall, mesorectum, and regional lymph nodes."
+          "body": ". Mucosal excision.** The standard is a radical resection."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Radical resection with anastomosis or ostomy.** Radical resection with an anastomosis or permanent colostomy is the standard curative operation (p. 1440)."
+          "body": ". Radical resection with anastomosis or ostomy.** This is the standard procedure."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Endoscopic support without resection.** Supportive endoscopic procedures relieve symptoms without removing the rectal tumor. Palliative endoscopy does not replace curative resection in localized rectal cancer."
+          "body": ". Endoscopic support only.** Supportive endoscopy does not remove the cancer."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Nodes removed, primary left.** Curative oncologic surgery must remove the primary tumor alongside its regional nodes."
+          "body": ". Nodes only.** The primary tumor is resected."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**The standard operation for localized rectal cancer is radical resection with an anastomosis or ostomy.** Low anterior resection restores bowel continuity, whereas abdominoperineal resection removes the sphincter and leaves a permanent colostomy. Preoperative therapy, watch-and-wait after complete clinical response, and PD-1 immunotherapy for MSI-high tumors are newer options around this standard.\n"
+        "text": "**The standard operation for rectal cancer is a radical resection with an anastomosis or an ostomy.** In a large study, 30-day mortality after rectal resection was 2.1% under 65 and 4.9% at 65 or older.\n"
       },
       {
         "options": [
@@ -168367,15 +168371,16 @@
         ]
       },
       {
-        "text": "\nTrap: Nonoperative management applies only after complete response or for MSI-high tumors."
+        "text": "\nReference · Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 92, p. 1440"
       }
-    ]
+    ],
+    "content_changed": true
   },
   {
     "id": "mcq-47d7e6a20d24afe3ad835297",
     "sourceIndex": 1977,
     "kind": "practice",
-    "q": "An 82-year-old man with metastatic colorectal cancer is considering capecitabine. Which statement matches Hazzard’s summary of this drug?",
+    "q": "An 82-year-old man with metastatic colorectal cancer is considering capecitabine. Which statement about the drug is correct?",
     "o": [
       "Its efficacy is lower than monthly intravenous 5-FU with leucovorin",
       "It is an oral 5-FU prodrug with efficacy similar to IV 5-FU and LV",
@@ -168387,7 +168392,7 @@
       1
     ],
     "t": "Hazzard",
-    "explanation": "**Oral capecitabine matches intravenous fluorouracil plus leucovorin in efficacy across younger and older adults.** Capecitabine is an oral prodrug converted to fluorouracil (5-FU) with 12% severe toxicity in older patients. Key adverse effects include hand-foot syndrome, diarrhea, and myelosuppression.\n\n**A. Inferior to IV 5-FU.** Capecitabine achieves metastatic and adjuvant disease control equivalent to monthly intravenous 5-FU with leucovorin.\n**B. Oral prodrug, similar efficacy.** Capecitabine converts to active 5-FU orally and matches intravenous 5-FU plus leucovorin efficacy (p. 1443).\n**C. Better QoL in FOCUS2.** Capecitabine produced quality of life similar to 5-FU in frail FOCUS2 patients starting at 80%.\n**D. Inferior results in older adults.** Capecitabine achieves clinical outcomes in older adults comparable to those seen in younger patients.\n\nReference · Hazzard 8e, p. 1443. Harrison 22e, pp. 562, 658, Table 78-5.",
+    "explanation": "**Capecitabine is an oral prodrug of 5-FU with efficacy similar to monthly intravenous 5-FU and leucovorin.** In adults 70 or older, the response rate in metastatic disease was 24%; in the adjuvant setting it gave the same DFS advantage as 5-FU and leucovorin, with severe toxicity in only 12%.\n\n**A. Less effective than IV 5-FU.** Its efficacy is similar in both the metastatic and adjuvant settings.\n**B. Oral prodrug, similar efficacy.** This is how capecitabine compares.\n**C. Better quality of life in FOCUS2.** In FOCUS2, capecitabine did not improve quality of life compared with 5-FU.\n**D. Worse results in older adults.** Results in older adults appear similar to those in younger ones.\n\nReference · Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 92, p. 1443",
     "ref": "Hazzard Ch 92 — GASTROINTESTINAL MALIGNANCIES",
     "images": [],
     "topic": 26,
@@ -168396,46 +168401,46 @@
     "chapterTitle": "GASTROINTESTINAL MALIGNANCIES",
     "sourceType": "Hazzard practice",
     "sourceChecked": {
-      "release": "v393",
-      "route": "g6-audit",
+      "release": "v669",
+      "route": "fix70c-source-review",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed.",
       "locator": "p. 1443",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-02"
+      "changedAt": "2026-12-12T23:08:04+02:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Inferior to IV 5-FU.** Capecitabine achieves metastatic and adjuvant disease control equivalent to monthly intravenous 5-FU with leucovorin."
+          "body": ". Less effective than IV 5-FU.** Its efficacy is similar in both the metastatic and adjuvant settings."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Oral prodrug, similar efficacy.** Capecitabine converts to active 5-FU orally and matches intravenous 5-FU plus leucovorin efficacy (p. 1443)."
+          "body": ". Oral prodrug, similar efficacy.** This is how capecitabine compares."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Better QoL in FOCUS2.** Capecitabine produced quality of life similar to 5-FU in frail FOCUS2 patients starting at 80%."
+          "body": ". Better quality of life in FOCUS2.** In FOCUS2, capecitabine did not improve quality of life compared with 5-FU."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Inferior results in older adults.** Capecitabine achieves clinical outcomes in older adults comparable to those seen in younger patients."
+          "body": ". Worse results in older adults.** Results in older adults appear similar to those in younger ones."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Oral capecitabine matches intravenous fluorouracil plus leucovorin in efficacy across younger and older adults.** Capecitabine is an oral prodrug converted to fluorouracil (5-FU) with 12% severe toxicity in older patients. Key adverse effects include hand-foot syndrome, diarrhea, and myelosuppression.\n"
+        "text": "**Capecitabine is an oral prodrug of 5-FU with efficacy similar to monthly intravenous 5-FU and leucovorin.** In adults 70 or older, the response rate in metastatic disease was 24%; in the adjuvant setting it gave the same DFS advantage as 5-FU and leucovorin, with severe toxicity in only 12%.\n"
       },
       {
         "options": [
@@ -168458,7 +168463,7 @@
         ]
       },
       {
-        "text": "\nReference · Hazzard 8e, p. 1443. Harrison 22e, pp. 562, 658, Table 78-5."
+        "text": "\nReference · Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 92, p. 1443"
       }
     ],
     "content_changed": true
@@ -168467,7 +168472,7 @@
     "id": "mcq-cc5d78705a20872aa14a6bd8",
     "sourceIndex": 1978,
     "kind": "practice",
-    "q": "A woman has undergone complete removal of a colonic adenoma. How does this history affect her risk classification when planning surveillance according to Hazzard?",
+    "q": "A 74-year-old woman had an adenomatous polyp completely removed at colonoscopy. How should she be classified when planning surveillance?",
     "o": [
       "Average risk after removal of the adenomatous polyp",
       "Increased risk because of the previous adenomatous polyp",
@@ -168479,7 +168484,7 @@
       1
     ],
     "t": "Hazzard",
-    "explanation": "**Removing a colonic adenoma leaves the patient at increased risk requiring surveillance.** Polypectomy prevents that specific adenoma from progressing, but the patient retains a tendency to form new lesions. Older adults are also more likely to develop metachronous advanced neoplasia.\n\n**A. Average risk after removal.** Average risk applies only to adults without personal or family neoplasia history.\n**B. Increased risk for surveillance.** Any personal history of colonic adenomas defines an increased-risk surveillance category (p. 1439).\n**C. Reduced risk after removal.** Polypectomy lowers malignant risk from that polyp but raises the surveillance category.\n**D. Active colon cancer.** A completely excised adenoma is a premalignant lesion rather than invasive cancer.\n\nReference · Hazzard 8e, p. 1439. Harrison 22e, p. 653.",
+    "explanation": "**A personal history of adenomatous polyps places a person in the increased-risk group.** Increased risk includes a personal history of adenomas or colorectal cancer and a family history of colonic neoplasia; older adults are also more likely to have metachronous advanced neoplasia.\n\n**A. Average risk.** A personal history of adenomas means increased risk.\n**B. Increased risk.** Her adenoma history places her in the increased-risk group.\n**C. Reduced risk.** Removal of the polyp does not lower her risk category.\n**D. Active cancer.** An adenoma is a precursor, not cancer.\n\nReference · Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 92, p. 1439",
     "ref": "Hazzard Ch 92 — GASTROINTESTINAL MALIGNANCIES",
     "images": [],
     "topic": 26,
@@ -168488,46 +168493,46 @@
     "chapterTitle": "Gastrointestinal Malignancies",
     "sourceType": "Hazzard practice",
     "sourceChecked": {
-      "release": "v393",
-      "route": "g6-audit",
+      "release": "v669",
+      "route": "fix70c-source-review",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed.",
       "locator": "p. 1439",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-02"
+      "changedAt": "2026-12-12T23:08:04+02:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Average risk after removal.** Average risk applies only to adults without personal or family neoplasia history."
+          "body": ". Average risk.** A personal history of adenomas means increased risk."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Increased risk for surveillance.** Any personal history of colonic adenomas defines an increased-risk surveillance category (p. 1439)."
+          "body": ". Increased risk.** Her adenoma history places her in the increased-risk group."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Reduced risk after removal.** Polypectomy lowers malignant risk from that polyp but raises the surveillance category."
+          "body": ". Reduced risk.** Removal of the polyp does not lower her risk category."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Active colon cancer.** A completely excised adenoma is a premalignant lesion rather than invasive cancer."
+          "body": ". Active cancer.** An adenoma is a precursor, not cancer."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Removing a colonic adenoma leaves the patient at increased risk requiring surveillance.** Polypectomy prevents that specific adenoma from progressing, but the patient retains a tendency to form new lesions. Older adults are also more likely to develop metachronous advanced neoplasia.\n"
+        "text": "**A personal history of adenomatous polyps places a person in the increased-risk group.** Increased risk includes a personal history of adenomas or colorectal cancer and a family history of colonic neoplasia; older adults are also more likely to have metachronous advanced neoplasia.\n"
       },
       {
         "options": [
@@ -168550,17 +168555,18 @@
         ]
       },
       {
-        "text": "\nReference · Hazzard 8e, p. 1439. Harrison 22e, p. 653."
+        "text": "\nReference · Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 92, p. 1439"
       }
-    ]
+    ],
+    "content_changed": true
   },
   {
     "id": "mcq-2c4fb1f7582ee0571a352d4d",
     "sourceIndex": 1979,
     "kind": "practice",
-    "q": "An older adult is diagnosed with stage IV metastatic colorectal cancer. According to Hazzard, which clinical scenario represents an indication for surgical removal of the primary tumor?",
+    "q": "An older adult has newly diagnosed stage IV colorectal cancer. Which situation is an indication for removing the primary tumor?",
     "o": [
-      "Uncontrollable bleeding or impending bowel obstruction from the primary",
+      "Uncontrollable bleeding or impending bowel obstruction from the tumor",
       "Widely disseminated asymptomatic metastases in both the liver and lungs",
       "Marked elevation of serum CEA in an otherwise asymptomatic patient",
       "New functional decline requiring assistance with instrumental activities"
@@ -168570,7 +168576,7 @@
       0
     ],
     "t": "Hazzard",
-    "explanation": "**Resect a stage IV colorectal primary only for bleeding, obstruction, or curable oligometastatic disease.** Systemic therapy alone is standard when metastases are unresectable because primary resection does not improve overall survival. Perioperative mortality after resection in stage IV disease reaches 21% at ages 70–79 and 38% in octogenarians.\n\n**A. Bleeding or impending obstruction.** Uncontrollable bleeding and impending bowel obstruction require primary tumor removal despite metastases (p. 1442).\n**B. Widespread asymptomatic metastases.** Disseminated asymptomatic liver and lung metastases require systemic therapy rather than surgery.\n**C. Rising CEA alone.** Elevated serum CEA tracks disease activity without justifying removal of an asymptomatic primary.\n**D. New IADL dependence.** Functional decline in instrumental daily activities signals frailty and higher operative risk. Frailty argues against surgery unless the primary tumor is bleeding or obstructing.\n\nReference · Hazzard 8e, p. 1442. Harrison 22e, p. 658.",
+    "explanation": "**In advanced colorectal cancer, the primary is removed for (impending) obstruction, uncontrollable bleeding or potentially curable oligometastatic disease.** Perioperative mortality in older adults with advanced disease may reach 21% at 70 to 79 and 38% in octogenarians.\n\n**A. Bleeding or impending obstruction.** These are indications for removing the primary.\n**B. Widespread asymptomatic metastases.** Disseminated disease without complications is not among the indications.\n**C. Rising CEA alone.** A marker rise without complications is not an indication.\n**D. New IADL dependence.** Functional decline is not an indication for resecting the primary.\n\nReference · Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 92, p. 1442",
     "ref": "Hazzard Ch 92 — GASTROINTESTINAL MALIGNANCIES",
     "images": [],
     "topic": 26,
@@ -168579,12 +168585,12 @@
     "chapterTitle": "Gastrointestinal Malignancies",
     "sourceType": "Hazzard practice",
     "sourceChecked": {
-      "release": "v393",
-      "route": "g6-audit",
+      "release": "v669",
+      "route": "fix70c-source-review",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed.",
       "locator": "p. 1442",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-02"
+      "changedAt": "2026-12-12T23:08:04+02:00"
     },
     "content_changed": true,
     "optionRationales": [
@@ -168592,34 +168598,34 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Bleeding or impending obstruction.** Uncontrollable bleeding and impending bowel obstruction require primary tumor removal despite metastases (p. 1442)."
+          "body": ". Bleeding or impending obstruction.** These are indications for removing the primary."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Widespread asymptomatic metastases.** Disseminated asymptomatic liver and lung metastases require systemic therapy rather than surgery."
+          "body": ". Widespread asymptomatic metastases.** Disseminated disease without complications is not among the indications."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Rising CEA alone.** Elevated serum CEA tracks disease activity without justifying removal of an asymptomatic primary."
+          "body": ". Rising CEA alone.** A marker rise without complications is not an indication."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". New IADL dependence.** Functional decline in instrumental daily activities signals frailty and higher operative risk. Frailty argues against surgery unless the primary tumor is bleeding or obstructing."
+          "body": ". New IADL dependence.** Functional decline is not an indication for resecting the primary."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Resect a stage IV colorectal primary only for bleeding, obstruction, or curable oligometastatic disease.** Systemic therapy alone is standard when metastases are unresectable because primary resection does not improve overall survival. Perioperative mortality after resection in stage IV disease reaches 21% at ages 70–79 and 38% in octogenarians.\n"
+        "text": "**In advanced colorectal cancer, the primary is removed for (impending) obstruction, uncontrollable bleeding or potentially curable oligometastatic disease.** Perioperative mortality in older adults with advanced disease may reach 21% at 70 to 79 and 38% in octogenarians.\n"
       },
       {
         "options": [
@@ -168642,7 +168648,7 @@
         ]
       },
       {
-        "text": "\nReference · Hazzard 8e, p. 1442. Harrison 22e, p. 658."
+        "text": "\nReference · Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 92, p. 1442"
       }
     ]
   },
@@ -168650,7 +168656,7 @@
     "id": "mcq-d40e69350d3137035f026c24",
     "sourceIndex": 1980,
     "kind": "practice",
-    "q": "A fit 79-year-old woman previously treated for colorectal cancer develops an isolated resectable liver metastasis. What does Hazzard report regarding curative-intent hepatic resection in appropriately selected older adults?",
+    "q": "A fit 79-year-old woman previously treated for colorectal cancer develops an isolated, resectable liver metastasis. What are the results of curative-intent liver resection in selected older adults?",
     "o": [
       "Perioperative mortality is prohibitively high compared with younger adults",
       "Survival outcomes are inferior to systemic therapy without hepatic surgery",
@@ -168662,7 +168668,7 @@
       2
     ],
     "t": "Hazzard",
-    "explanation": "**Selected older adults achieve liver resection outcomes comparable to younger patients.** In adults aged 70 or older undergoing curative hepatic metastasectomy, perioperative mortality was 4%, median survival reached 40 months, and 5-year survival was 35%. Despite favorable results, resectable liver metastases remain under-resected in older patients.\n\n**A. Prohibitive perioperative mortality.** Perioperative mortality was only 4% in selected adults aged 70 or older.\n**B. Inferior to systemic therapy alone.** Hepatic resection yields substantially higher 5-year survival than unresected systemic therapy.\n**C. Comparable to younger adults.** Older surgical candidates match younger patients in median and 5-year survival (p. 1442). A fit 79-year-old with isolated metastasis benefits from curative hepatic resection.\n**D. Most already undergo resection.** Liver-limited metastases remain substantially under-resected in older adults. Favorable outcomes have not yet eliminated surgical undertreatment with age.\n\nReference · Hazzard 8e, p. 1442. Harrison 22e, p. 658.",
+    "explanation": "**Selected older adults with oligometastatic colorectal cancer may be candidates for curative-intent resection.** In 128 adults 70 or older having liver resection, perioperative mortality was 4%, median survival 40 months and 5-year survival 35%, similar to younger adults; yet only 6.1% of older adults with liver-limited metastases in a large registry had resection.\n\n**A. Prohibitive mortality.** Perioperative mortality was 4%.\n**B. Worse than systemic therapy.** Resected patients had better 5-year survival than those not resected (32.8% vs 10.5%).\n**C. Similar to younger adults.** Outcomes matched those of younger adults having comparable resections.\n**D. Most are already resected.** Only 6.1% with liver-limited metastases underwent resection.\n\nReference · Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 92, p. 1442",
     "ref": "Hazzard Ch 92 — GASTROINTESTINAL MALIGNANCIES",
     "images": [],
     "topic": 26,
@@ -168671,46 +168677,46 @@
     "chapterTitle": "GASTROINTESTINAL MALIGNANCIES",
     "sourceType": "Hazzard practice",
     "sourceChecked": {
-      "release": "v393",
-      "route": "g6-audit",
+      "release": "v669",
+      "route": "fix70c-source-review",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed.",
       "locator": "p. 1442",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-02"
+      "changedAt": "2026-12-12T23:08:04+02:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Prohibitive perioperative mortality.** Perioperative mortality was only 4% in selected adults aged 70 or older."
+          "body": ". Prohibitive mortality.** Perioperative mortality was 4%."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Inferior to systemic therapy alone.** Hepatic resection yields substantially higher 5-year survival than unresected systemic therapy."
+          "body": ". Worse than systemic therapy.** Resected patients had better 5-year survival than those not resected (32.8% vs 10.5%)."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Comparable to younger adults.** Older surgical candidates match younger patients in median and 5-year survival (p. 1442). A fit 79-year-old with isolated metastasis benefits from curative hepatic resection."
+          "body": ". Similar to younger adults.** Outcomes matched those of younger adults having comparable resections."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Most already undergo resection.** Liver-limited metastases remain substantially under-resected in older adults. Favorable outcomes have not yet eliminated surgical undertreatment with age."
+          "body": ". Most are already resected.** Only 6.1% with liver-limited metastases underwent resection."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Selected older adults achieve liver resection outcomes comparable to younger patients.** In adults aged 70 or older undergoing curative hepatic metastasectomy, perioperative mortality was 4%, median survival reached 40 months, and 5-year survival was 35%. Despite favorable results, resectable liver metastases remain under-resected in older patients.\n"
+        "text": "**Selected older adults with oligometastatic colorectal cancer may be candidates for curative-intent resection.** In 128 adults 70 or older having liver resection, perioperative mortality was 4%, median survival 40 months and 5-year survival 35%, similar to younger adults; yet only 6.1% of older adults with liver-limited metastases in a large registry had resection.\n"
       },
       {
         "options": [
@@ -168733,7 +168739,7 @@
         ]
       },
       {
-        "text": "\nReference · Hazzard 8e, p. 1442. Harrison 22e, p. 658."
+        "text": "\nReference · Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 92, p. 1442"
       }
     ],
     "content_changed": true
@@ -168754,7 +168760,7 @@
       1
     ],
     "t": "Hazzard",
-    "explanation": "**Chemoradiation with surgery reduces local recurrence and lengthens disease-free survival in advanced rectal cancer.** Older adults achieve benefits comparable to younger adults in T3–T4 or node-positive rectal tumors, though they are referred less often. Current practice delivers therapy preoperatively, and total neoadjuvant therapy can allow nonoperative management after a complete clinical response.\n\n**A. More recurrence, better DFS.** Chemoradiation lowers pelvic recurrence rather than increasing it. Improved local control alongside longer disease-free survival is the core benefit.\n**B. Less recurrence, better DFS.** Chemoradiation combined with surgery lowers local recurrence and extends disease-free survival (p. 1442). Older adults with T3–T4 or node-positive rectal cancer gain similar benefit.\n**C. Less recurrence, shorter DFS.** Chemoradiation prolongs disease-free survival rather than shortening it. Better pelvic control pairs with longer disease-free survival in locally advanced disease.\n**D. More recurrence, shorter DFS.** Pelvic recurrence drops and disease-free survival lengthens after chemoradiation with surgery. Reversing both outcomes contradicts the proven benefit in T3–T4 rectal cancer.\n\nReference · Hazzard 8e, p. 1442. Harrison 22e, p. 658.",
+    "explanation": "**Chemoradiation before or after surgery reduces local recurrence and increases disease-free survival in T3–T4 or node-positive rectal cancer.** Older adults respond similarly but are referred less often for it.\n\n**A. More recurrence, better DFS.** Local recurrence falls.\n**B. Less recurrence, better DFS.** This is the benefit.\n**C. Less recurrence, worse DFS.** Disease-free survival increases.\n**D. More recurrence, worse DFS.** Both are reversed.\n\nReference · Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 92, p. 1442",
     "ref": "Hazzard Ch 92 — GASTROINTESTINAL MALIGNANCIES",
     "images": [],
     "topic": 26,
@@ -168763,46 +168769,46 @@
     "chapterTitle": "Gastrointestinal Malignancies",
     "sourceType": "Hazzard practice",
     "sourceChecked": {
-      "release": "v393",
-      "route": "g6-audit",
+      "release": "v669",
+      "route": "fix70c-source-review",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed.",
       "locator": "p. 1442",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-02"
+      "changedAt": "2026-12-12T23:08:04+02:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". More recurrence, better DFS.** Chemoradiation lowers pelvic recurrence rather than increasing it. Improved local control alongside longer disease-free survival is the core benefit."
+          "body": ". More recurrence, better DFS.** Local recurrence falls."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Less recurrence, better DFS.** Chemoradiation combined with surgery lowers local recurrence and extends disease-free survival (p. 1442). Older adults with T3–T4 or node-positive rectal cancer gain similar benefit."
+          "body": ". Less recurrence, better DFS.** This is the benefit."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Less recurrence, shorter DFS.** Chemoradiation prolongs disease-free survival rather than shortening it. Better pelvic control pairs with longer disease-free survival in locally advanced disease."
+          "body": ". Less recurrence, worse DFS.** Disease-free survival increases."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". More recurrence, shorter DFS.** Pelvic recurrence drops and disease-free survival lengthens after chemoradiation with surgery. Reversing both outcomes contradicts the proven benefit in T3–T4 rectal cancer."
+          "body": ". More recurrence, worse DFS.** Both are reversed."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Chemoradiation with surgery reduces local recurrence and lengthens disease-free survival in advanced rectal cancer.** Older adults achieve benefits comparable to younger adults in T3–T4 or node-positive rectal tumors, though they are referred less often. Current practice delivers therapy preoperatively, and total neoadjuvant therapy can allow nonoperative management after a complete clinical response.\n"
+        "text": "**Chemoradiation before or after surgery reduces local recurrence and increases disease-free survival in T3–T4 or node-positive rectal cancer.** Older adults respond similarly but are referred less often for it.\n"
       },
       {
         "options": [
@@ -168825,7 +168831,7 @@
         ]
       },
       {
-        "text": "\nReference · Hazzard 8e, p. 1442. Harrison 22e, p. 658."
+        "text": "\nReference · Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 92, p. 1442"
       }
     ]
   },
@@ -262314,7 +262320,7 @@
     "id": "mcq-22606525c0561b696fa074df",
     "sourceIndex": 4838,
     "kind": "practice",
-    "q": "Why are age-specific cancer treatment estimates uncertain?",
+    "q": "An 82-year-old asks why her oncologist cannot give precise estimates of benefit and toxicity for her age. What explains the uncertainty?",
     "o": [
       "Older adults are overrepresented in treatment trials",
       "Most treatment standards were developed primarily in older adults",
@@ -262326,7 +262332,7 @@
       3
     ],
     "t": "Hazzard",
-    "explanation": "**Older adults, especially those over 75, are markedly underrepresented in cancer treatment trials.** Restrictive eligibility criteria, provider bias, and caregiver burden limit older-adult enrollment. Having few, mostly fit older participants makes age-specific toxicity and benefit estimates imprecise.\n\n**A. Overrepresented in treatment trials.** Older adults are underrepresented in cancer trials compared with real-world cancer incidence. Adults over 75 represent 31% of diagnoses yet only 9% of trial enrollees.\n**B. Standards developed in older adults.** Most cancer treatment standards were developed primarily in younger trial cohorts.\n**C. Participation matches diagnosis age.** Trial participation lags far behind the age distribution of real-world cancer diagnoses. Every older age group contributes a smaller share of trial enrollees than cases.\n**D. Underrepresented in treatment trials.** Small numbers of mostly fit older participants leave wide uncertainty around treatment estimates (p. 1435).\n\nReference · Hazzard 8e, pp. 1435–1436.",
+    "explanation": "**Older adults are disproportionately underrepresented in the trials that define treatment standards.** Adults older than 65, 70 and 75 make up 36%, 20% and 9% of cancer trial participants but 60%, 46% and 31% of those diagnosed.\n\n**A. Overrepresented in trials.** They are underrepresented.\n**B. Standards built in older adults.** Treatments were developed primarily in younger adults.\n**C. Participation matches diagnosis.** Participation lags far behind the age of those diagnosed.\n**D. Underrepresented in trials.** This is the reason.\n\nReference · Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 92, p. 1435",
     "ref": "Hazzard 8e Ch 92 - p1435",
     "images": [],
     "topic": 26,
@@ -262341,34 +262347,34 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Overrepresented in treatment trials.** Older adults are underrepresented in cancer trials compared with real-world cancer incidence. Adults over 75 represent 31% of diagnoses yet only 9% of trial enrollees."
+          "body": ". Overrepresented in trials.** They are underrepresented."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Standards developed in older adults.** Most cancer treatment standards were developed primarily in younger trial cohorts."
+          "body": ". Standards built in older adults.** Treatments were developed primarily in younger adults."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Participation matches diagnosis age.** Trial participation lags far behind the age distribution of real-world cancer diagnoses. Every older age group contributes a smaller share of trial enrollees than cases."
+          "body": ". Participation matches diagnosis.** Participation lags far behind the age of those diagnosed."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Underrepresented in treatment trials.** Small numbers of mostly fit older participants leave wide uncertainty around treatment estimates (p. 1435)."
+          "body": ". Underrepresented in trials.** This is the reason."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Older adults, especially those over 75, are markedly underrepresented in cancer treatment trials.** Restrictive eligibility criteria, provider bias, and caregiver burden limit older-adult enrollment. Having few, mostly fit older participants makes age-specific toxicity and benefit estimates imprecise.\n"
+        "text": "**Older adults are disproportionately underrepresented in the trials that define treatment standards.** Adults older than 65, 70 and 75 make up 36%, 20% and 9% of cancer trial participants but 60%, 46% and 31% of those diagnosed.\n"
       },
       {
         "options": [
@@ -262391,35 +262397,36 @@
         ]
       },
       {
-        "text": "\nReference · Hazzard 8e, pp. 1435–1436."
+        "text": "\nReference · Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 92, p. 1435"
       }
     ],
     "sourceChecked": {
-      "release": "v393",
-      "route": "g6-audit",
+      "release": "v669",
+      "route": "fix70c-source-review",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed.",
       "locator": "p. 1435",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-02"
-    }
+      "changedAt": "2026-12-12T23:08:04+02:00"
+    },
+    "content_changed": true
   },
   {
     "id": "mcq-13a7d29971cb81a3796a0cfa",
     "sourceIndex": 4839,
     "kind": "practice",
-    "q": "Why can overall and cancer-specific survival tell different stories?",
+    "q": "In older adults with colorectal cancer, overall survival is shorter than in younger adults. Why does the difference disappear when noncancer deaths are excluded?",
     "o": [
-      "Congestive heart failure contributes little to mortality in older adults with localized CRC",
-      "Comorbid illnesses account for a substantial number of noncancer deaths in older adults",
-      "Overall survival is calculated after removing deaths attributed to the patients' comorbid illnesses",
-      "The age-related survival difference generally becomes larger after deaths from noncancer causes are excluded"
+      "Heart failure contributes little to mortality in older adults with localized CRC",
+      "Comorbid illnesses account for many noncancer deaths in older adults",
+      "Overall survival excludes deaths from the patients' comorbid illnesses",
+      "The age gap widens once noncancer deaths are excluded"
     ],
     "c": 1,
     "accepted": [
       1
     ],
     "t": "Hazzard",
-    "explanation": "**Comorbid noncancer deaths lower overall survival in older adults while cancer-specific survival remains comparable.** Overall survival counts death from any cause, whereas cancer-specific survival counts only cancer deaths. Heart failure, pulmonary disease, and diabetes drive many noncancer deaths in localized colorectal cancer.\n\n**A. Heart failure contributes little mortality.** Heart failure and cardiovascular disease are leading causes of noncancer death in older adults.\n**B. Comorbidities cause many noncancer deaths.** Noncancer deaths from comorbidities explain why older adults show lower overall survival (p. 1438).\n**C. Overall survival removes comorbid deaths.** Overall survival includes deaths from every cause, including comorbid illnesses. Excluding noncancer deaths defines cancer-specific survival rather than overall survival.\n**D. Age gap widens after exclusion.** Excluding noncancer deaths actually shrinks the age-related survival gap in colorectal cancer.\n\nReference · Hazzard 8e, pp. 1438, 1440.",
+    "explanation": "**Comorbid illnesses account for a substantial number of deaths among older adults with colorectal cancer.** In 29,733 adults 67 and older with localized disease, heart failure, COPD and diabetes accounted for 9.4%, 5.3% and 3.9% of deaths; the shorter overall survival is not significant once noncancer deaths are excluded.\n\n**A. Heart failure contributes little.** Heart failure accounted for 9.4% of deaths.\n**B. Comorbidities cause many deaths.** Noncancer deaths explain the lower overall survival.\n**C. Overall survival excludes them.** Overall survival counts deaths from all causes.\n**D. Gap widens.** The difference is not significant once noncancer deaths are excluded.\n\nReference · Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 92, p. 1438",
     "ref": "Hazzard 8e Ch 92 - p1438",
     "images": [],
     "topic": 26,
@@ -262430,46 +262437,46 @@
     "source": "drill",
     "drillNumber": 3,
     "sourceChecked": {
-      "release": "v393",
-      "route": "g6-audit",
+      "release": "v669",
+      "route": "fix70c-source-review",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed.",
       "locator": "p. 1438",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-02"
+      "changedAt": "2026-12-12T23:08:04+02:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Heart failure contributes little mortality.** Heart failure and cardiovascular disease are leading causes of noncancer death in older adults."
+          "body": ". Heart failure contributes little.** Heart failure accounted for 9.4% of deaths."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Comorbidities cause many noncancer deaths.** Noncancer deaths from comorbidities explain why older adults show lower overall survival (p. 1438)."
+          "body": ". Comorbidities cause many deaths.** Noncancer deaths explain the lower overall survival."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Overall survival removes comorbid deaths.** Overall survival includes deaths from every cause, including comorbid illnesses. Excluding noncancer deaths defines cancer-specific survival rather than overall survival."
+          "body": ". Overall survival excludes them.** Overall survival counts deaths from all causes."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Age gap widens after exclusion.** Excluding noncancer deaths actually shrinks the age-related survival gap in colorectal cancer."
+          "body": ". Gap widens.** The difference is not significant once noncancer deaths are excluded."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Comorbid noncancer deaths lower overall survival in older adults while cancer-specific survival remains comparable.** Overall survival counts death from any cause, whereas cancer-specific survival counts only cancer deaths. Heart failure, pulmonary disease, and diabetes drive many noncancer deaths in localized colorectal cancer.\n"
+        "text": "**Comorbid illnesses account for a substantial number of deaths among older adults with colorectal cancer.** In 29,733 adults 67 and older with localized disease, heart failure, COPD and diabetes accounted for 9.4%, 5.3% and 3.9% of deaths; the shorter overall survival is not significant once noncancer deaths are excluded.\n"
       },
       {
         "options": [
@@ -262492,15 +262499,16 @@
         ]
       },
       {
-        "text": "\nReference · Hazzard 8e, pp. 1438, 1440."
+        "text": "\nReference · Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 92, p. 1438"
       }
-    ]
+    ],
+    "content_changed": true
   },
   {
     "id": "mcq-c078e9b2e153591a5999cdd7",
     "sourceIndex": 4840,
     "kind": "practice",
-    "q": "What limitation of sigmoidoscopy matters particularly in older adults?",
+    "q": "An 80-year-old chooses flexible sigmoidoscopy for colorectal cancer screening. Which limitation matters particularly at his age?",
     "o": [
       "Proximal cancers can be seen directly, but distal lesions may lie beyond the instrument",
       "It increases rather than decreases colorectal cancer mortality in screening studies",
@@ -262512,7 +262520,7 @@
       2
     ],
     "t": "Hazzard",
-    "explanation": "**Flexible sigmoidoscopy misses proximal colon tumors, which occur more often in older adults.** Because the instrument examines only the rectum and distal colon, right-sided neoplasms lie beyond its reach. Where it reaches, sigmoidoscopy lowers colorectal cancer mortality by 35% with far fewer complications than colonoscopy.\n\n**A. Proximal seen, distal missed.** Flexible sigmoidoscopy inspects the distal colon directly and cannot reach proximal segments.\n**B. Increases colorectal cancer mortality.** Sigmoidoscopy lowered colorectal cancer mortality by 35% in screened older adults.\n**C. Cannot reach proximal tumors.** Proximal neoplasms become more common with age and lie beyond sigmoidoscope reach (p. 1439).\n**D. Higher perforation risk than colonoscopy.** Sigmoidoscopy carries a much lower perforation risk than full colonoscopy. Perforation occurred in 0.2 versus 3 to 5 per 10,000 procedures.\n\nReference · Hazzard 8e, p. 1439. Harrison 22e, p. 655.",
+    "explanation": "**Older adults more often have proximal tumors, which sigmoidoscopy misses.** Sigmoidoscopy has a lower complication risk than colonoscopy, but the prevalence of proximal neoplasia rises with age and comorbidity, so screening decisions must be individualized.\n\n**A. Sees proximal, misses distal.** It is the reverse: proximal lesions lie beyond its view.\n**B. Raises cancer mortality.** Sigmoidoscopy was associated with a 35% reduction in colorectal cancer death at 70 or older.\n**C. Misses proximal tumors.** Proximal tumors, more common with age, are beyond its reach.\n**D. More perforation than colonoscopy.** Perforation is less common with sigmoidoscopy (0.2 vs 3–5 per 10,000).\n\nReference · Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 92, p. 1439",
     "ref": "Hazzard 8e Ch 92 - p1439",
     "images": [],
     "topic": 26,
@@ -262527,34 +262535,34 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Proximal seen, distal missed.** Flexible sigmoidoscopy inspects the distal colon directly and cannot reach proximal segments."
+          "body": ". Sees proximal, misses distal.** It is the reverse: proximal lesions lie beyond its view."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Increases colorectal cancer mortality.** Sigmoidoscopy lowered colorectal cancer mortality by 35% in screened older adults."
+          "body": ". Raises cancer mortality.** Sigmoidoscopy was associated with a 35% reduction in colorectal cancer death at 70 or older."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Cannot reach proximal tumors.** Proximal neoplasms become more common with age and lie beyond sigmoidoscope reach (p. 1439)."
+          "body": ". Misses proximal tumors.** Proximal tumors, more common with age, are beyond its reach."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Higher perforation risk than colonoscopy.** Sigmoidoscopy carries a much lower perforation risk than full colonoscopy. Perforation occurred in 0.2 versus 3 to 5 per 10,000 procedures."
+          "body": ". More perforation than colonoscopy.** Perforation is less common with sigmoidoscopy (0.2 vs 3–5 per 10,000)."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Flexible sigmoidoscopy misses proximal colon tumors, which occur more often in older adults.** Because the instrument examines only the rectum and distal colon, right-sided neoplasms lie beyond its reach. Where it reaches, sigmoidoscopy lowers colorectal cancer mortality by 35% with far fewer complications than colonoscopy.\n"
+        "text": "**Older adults more often have proximal tumors, which sigmoidoscopy misses.** Sigmoidoscopy has a lower complication risk than colonoscopy, but the prevalence of proximal neoplasia rises with age and comorbidity, so screening decisions must be individualized.\n"
       },
       {
         "options": [
@@ -262577,24 +262585,24 @@
         ]
       },
       {
-        "text": "\nReference · Hazzard 8e, p. 1439. Harrison 22e, p. 655."
+        "text": "\nReference · Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 92, p. 1439"
       }
     ],
     "content_changed": true,
     "sourceChecked": {
-      "release": "v393",
-      "route": "g6-audit",
+      "release": "v669",
+      "route": "fix70c-source-review",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed.",
       "locator": "p. 1439",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-02"
+      "changedAt": "2026-12-12T23:08:04+02:00"
     }
   },
   {
     "id": "mcq-1f748c91c80b85449c4e7221",
     "sourceIndex": 4841,
     "kind": "practice",
-    "q": "When deciding whether to discontinue colorectal cancer screening in an older adult, which principle is endorsed by Hazzard?",
+    "q": "An 84-year-old with several chronic diseases asks whether to continue colorectal cancer screening. Which principle should guide the decision?",
     "o": [
       "Discontinue screening at age 80 based on average population life expectancy",
       "Discontinue screening once a patient develops two or more chronic conditions",
@@ -262606,7 +262614,7 @@
       3
     ],
     "t": "Hazzard",
-    "explanation": "**Stop colorectal cancer screening when adjusted life expectancy falls below 5 to 10 years.** Removing a polyp prevents cancer years later, whereas perforation and bleeding risks occur immediately. Adjust life expectancy for comorbidity burden and function rather than using age cutoffs alone.\n\n**A. Stop arbitrarily at age 80.** Age alone should not end screening because healthy 80-year-olds often live another decade.\n**B. Stop at two chronic conditions.** Clinicians adjust life expectancy for disease severity and function, not condition counts alone.\n**C. Continue whenever patient prefers.** Patient preference guides shared decision-making without creating screening benefit when life expectancy is short.\n**D. Stop when expectancy under 5–10 years.** Adjusted life expectancy under 5 to 10 years falls below polyp progression time (p. 1440).\n\nReference · Hazzard 8e, pp. 1439–1440. USPSTF colorectal cancer screening, 2021.",
+    "explanation": "**It may be reasonable to stop screening when life expectancy is shorter than the time a polyp takes to become cancer, 5 to 10 years.** Life expectancy at 80 averages 10 years for women and 8 for men, adjusted for the number and severity of chronic diseases and functional status, so screening should not stop arbitrarily at a set age.\n\n**A. Stop at 80.** Screening should not be arbitrarily discontinued after a certain age.\n**B. Stop at two conditions.** Life expectancy is adjusted for disease severity and function, not a count.\n**C. Continue if preferred.** Preference matters, but the benefit depends on living long enough.\n**D. Stop if under 5–10 years.** This matches the time a polyp takes to progress.\n\nReference · Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 92, p. 1440",
     "ref": "Hazzard 8e Ch 92 - p1440",
     "images": [],
     "topic": 26,
@@ -262617,46 +262625,46 @@
     "source": "drill",
     "drillNumber": 5,
     "sourceChecked": {
-      "release": "v393",
-      "route": "g6-audit",
+      "release": "v669",
+      "route": "fix70c-source-review",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed.",
       "locator": "p. 1440",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-02"
+      "changedAt": "2026-12-12T23:08:04+02:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Stop arbitrarily at age 80.** Age alone should not end screening because healthy 80-year-olds often live another decade."
+          "body": ". Stop at 80.** Screening should not be arbitrarily discontinued after a certain age."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Stop at two chronic conditions.** Clinicians adjust life expectancy for disease severity and function, not condition counts alone."
+          "body": ". Stop at two conditions.** Life expectancy is adjusted for disease severity and function, not a count."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Continue whenever patient prefers.** Patient preference guides shared decision-making without creating screening benefit when life expectancy is short."
+          "body": ". Continue if preferred.** Preference matters, but the benefit depends on living long enough."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Stop when expectancy under 5–10 years.** Adjusted life expectancy under 5 to 10 years falls below polyp progression time (p. 1440)."
+          "body": ". Stop if under 5–10 years.** This matches the time a polyp takes to progress."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Stop colorectal cancer screening when adjusted life expectancy falls below 5 to 10 years.** Removing a polyp prevents cancer years later, whereas perforation and bleeding risks occur immediately. Adjust life expectancy for comorbidity burden and function rather than using age cutoffs alone.\n"
+        "text": "**It may be reasonable to stop screening when life expectancy is shorter than the time a polyp takes to become cancer, 5 to 10 years.** Life expectancy at 80 averages 10 years for women and 8 for men, adjusted for the number and severity of chronic diseases and functional status, so screening should not stop arbitrarily at a set age.\n"
       },
       {
         "options": [
@@ -262679,7 +262687,7 @@
         ]
       },
       {
-        "text": "\nReference · Hazzard 8e, pp. 1439–1440. USPSTF colorectal cancer screening, 2021."
+        "text": "\nReference · Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 92, p. 1440"
       }
     ],
     "content_changed": true
@@ -262688,19 +262696,19 @@
     "id": "mcq-a507aad92ccdf6036f58238e",
     "sourceIndex": 4842,
     "kind": "practice",
-    "q": "How many lymph nodes should be examined at minimum for adequate staging in the colon-cancer surgical analysis cited by Hazzard?",
+    "q": "After colon cancer resection, what is the minimum number of lymph nodes that should be examined for adequate evaluation?",
     "o": [
-      "At least 4 nodes",
-      "At least 6 nodes",
-      "At least 8 nodes",
-      "At least 12 nodes"
+      "4",
+      "6",
+      "8",
+      "12"
     ],
     "c": 3,
     "accepted": [
       3
     ],
     "t": "Hazzard",
-    "explanation": "**Adequate colon cancer staging requires examining at least 12 lymph nodes.** Inadequate node evaluation risks understaging node-positive stage III disease and correlates with inferior survival. Older adults receive adequate lymph-node evaluation far less often than younger patients, increasing recurrence risk.\n\n**A. At least 4 nodes.** Examining only 4 lymph nodes misses involved nodes and understages many colon cancers.\n**B. At least 6 nodes.** Examining 6 nodes represents only half of the required minimum for accurate staging.\n**C. At least 8 nodes.** Examining 8 nodes falls 4 short of the 12-node surgical staging benchmark. Fewer than 12 examined nodes leaves stage classification incomplete and worsens prognosis.\n**D. At least 12 nodes.** Examining 12 or more lymph nodes defines adequate colon cancer staging at any age (p. 1440).\n\nTrap: N2 staging counts 4 or more positive nodes, not total examined lymph nodes.",
+    "explanation": "**Adequate lymph node evaluation is the examination of at least 12 nodes.** Older adults are half as likely to receive it, and inadequate evaluation correlates with inferior survival.\n\n**A. 4.** Four nodes is well short of the 12 needed.\n**B. 6.** Six nodes is half the minimum.\n**C. 8.** Eight nodes is still below 12.\n**D. 12.** At least 12 nodes is the standard for adequate evaluation.\n\nReference · Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 92, p. 1440",
     "ref": "Hazzard 8e Ch 92 - p1440",
     "images": [],
     "topic": 26,
@@ -262711,12 +262719,12 @@
     "source": "drill",
     "drillNumber": 6,
     "sourceChecked": {
-      "release": "v369",
-      "route": "round5-audit",
+      "release": "v669",
+      "route": "fix70c-source-review",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed.",
       "locator": "p. 1440",
       "outcome": "VERIFIED",
-      "changedAt": "2026-11-30T07:00:00+00:00"
+      "changedAt": "2026-12-12T23:08:04+02:00"
     },
     "content_changed": true,
     "optionRationales": [
@@ -262724,34 +262732,34 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". At least 4 nodes.** Examining only 4 lymph nodes misses involved nodes and understages many colon cancers."
+          "body": ". 4.** Four nodes is well short of the 12 needed."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". At least 6 nodes.** Examining 6 nodes represents only half of the required minimum for accurate staging."
+          "body": ". 6.** Six nodes is half the minimum."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". At least 8 nodes.** Examining 8 nodes falls 4 short of the 12-node surgical staging benchmark. Fewer than 12 examined nodes leaves stage classification incomplete and worsens prognosis."
+          "body": ". 8.** Eight nodes is still below 12."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". At least 12 nodes.** Examining 12 or more lymph nodes defines adequate colon cancer staging at any age (p. 1440)."
+          "body": ". 12.** At least 12 nodes is the standard for adequate evaluation."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Adequate colon cancer staging requires examining at least 12 lymph nodes.** Inadequate node evaluation risks understaging node-positive stage III disease and correlates with inferior survival. Older adults receive adequate lymph-node evaluation far less often than younger patients, increasing recurrence risk.\n"
+        "text": "**Adequate lymph node evaluation is the examination of at least 12 nodes.** Older adults are half as likely to receive it, and inadequate evaluation correlates with inferior survival.\n"
       },
       {
         "options": [
@@ -262774,7 +262782,7 @@
         ]
       },
       {
-        "text": "\nTrap: N2 staging counts 4 or more positive nodes, not total examined lymph nodes."
+        "text": "\nReference · Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 92, p. 1440"
       }
     ]
   },
@@ -262782,19 +262790,19 @@
     "id": "mcq-279699f705a7b77a9d432713",
     "sourceIndex": 4843,
     "kind": "practice",
-    "q": "Is oxaliplatin's adjuvant survival benefit established equally in all older adults?",
+    "q": "A fit 78-year-old has resected stage III colon cancer. Is the survival benefit of adding oxaliplatin to fluoropyrimidine adjuvant therapy established in older adults?",
     "o": [
-      "Yes - the MOSAIC older subgroup gained survival from adding oxaliplatin",
-      "No - several older-subgroup analyses show no added survival benefit",
-      "Yes - the updated ACCENT analysis established survival benefit in older subgroups",
-      "No - the chapter reserves oxaliplatin for adults with substantial comorbidity"
+      "Yes; the MOSAIC older subgroup gained survival from oxaliplatin",
+      "No; several older-subgroup analyses showed no added survival benefit",
+      "Yes; the updated ACCENT analysis showed benefit in older adults",
+      "No; oxaliplatin is reserved for those with substantial comorbidity"
     ],
     "c": 1,
     "accepted": [
       1
     ],
     "t": "Hazzard",
-    "explanation": "**The question in adjuvant treatment is whether adding oxaliplatin improves survival beyond a fluoropyrimidine alone.** In stage III colon cancer the fluoropyrimidine benefit persists in older patients.\n\n**A. MOSAIC older subgroup gained survival.** The MOSAIC subgroup aged 70 to 75 gained no survival advantage from adding oxaliplatin.\n**B. Uncertain incremental benefit.** Older subgroups in the pooled analysis and the individual trials did not show a consistent survival gain from oxaliplatin. Consider it selectively in fit older adults with few comorbidities, weighing neuropathy and functional risk.\n**C. ACCENT established older-adult benefit.** The 2013 ACCENT update found no survival benefit from oxaliplatin in older adults.\n**D. Reserved for substantial comorbidity.** Oxaliplatin is considered for fit older adults with minimal comorbidities, not substantial illness.\n\nReference · Hazzard 8e, pp. 1441, 1443.",
+    "explanation": "**The benefit of adding oxaliplatin in older adults is uncertain.** In the MOSAIC subgroup aged 70 to 75 and the NSABP C-07 subgroup 70 or older there was no added survival benefit, and the 2013 ACCENT update showed no DFS or OS benefit in older adults; oxaliplatin can be considered for fit adults with minimal comorbidities.\n\n**A. MOSAIC showed benefit.** The MOSAIC older subgroup showed no survival advantage from oxaliplatin.\n**B. No added benefit shown.** Several older-subgroup analyses found no added survival benefit.\n**C. ACCENT showed benefit.** ACCENT showed no DFS or OS benefit among older adults.\n**D. For substantial comorbidity.** It can be considered for fit adults with minimal comorbidities.\n\nReference · Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 92, p. 1441",
     "ref": "Hazzard 8e Ch 92 - p1441",
     "images": [],
     "topic": 26,
@@ -262809,34 +262817,34 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". MOSAIC older subgroup gained survival.** The MOSAIC subgroup aged 70 to 75 gained no survival advantage from adding oxaliplatin."
+          "body": ". MOSAIC showed benefit.** The MOSAIC older subgroup showed no survival advantage from oxaliplatin."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Uncertain incremental benefit.** Older subgroups in the pooled analysis and the individual trials did not show a consistent survival gain from oxaliplatin. Consider it selectively in fit older adults with few comorbidities, weighing neuropathy and functional risk."
+          "body": ". No added benefit shown.** Several older-subgroup analyses found no added survival benefit."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". ACCENT established older-adult benefit.** The 2013 ACCENT update found no survival benefit from oxaliplatin in older adults."
+          "body": ". ACCENT showed benefit.** ACCENT showed no DFS or OS benefit among older adults."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Reserved for substantial comorbidity.** Oxaliplatin is considered for fit older adults with minimal comorbidities, not substantial illness."
+          "body": ". For substantial comorbidity.** It can be considered for fit adults with minimal comorbidities."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**The question in adjuvant treatment is whether adding oxaliplatin improves survival beyond a fluoropyrimidine alone.** In stage III colon cancer the fluoropyrimidine benefit persists in older patients.\n"
+        "text": "**The benefit of adding oxaliplatin in older adults is uncertain.** In the MOSAIC subgroup aged 70 to 75 and the NSABP C-07 subgroup 70 or older there was no added survival benefit, and the 2013 ACCENT update showed no DFS or OS benefit in older adults; oxaliplatin can be considered for fit adults with minimal comorbidities.\n"
       },
       {
         "options": [
@@ -262859,23 +262867,24 @@
         ]
       },
       {
-        "text": "\nReference · Hazzard 8e, pp. 1441, 1443."
+        "text": "\nReference · Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 92, p. 1441"
       }
     ],
     "sourceChecked": {
-      "release": "v393",
-      "route": "g6-audit",
+      "release": "v669",
+      "route": "fix70c-source-review",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed.",
       "locator": "p. 1441",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-02"
-    }
+      "changedAt": "2026-12-12T23:08:04+02:00"
+    },
+    "content_changed": true
   },
   {
     "id": "mcq-a5a45309a598db66bb4ace42",
     "sourceIndex": 4844,
     "kind": "practice",
-    "q": "Which oxaliplatin toxicity can undermine function and increase falls?",
+    "q": "A 77-year-old receiving FOLFOX for colon cancer has had two falls and trouble buttoning his shirt. Which toxicity of oxaliplatin explains this?",
     "o": [
       "Peripheral neuropathy",
       "Biliary obstruction",
@@ -262887,7 +262896,7 @@
       0
     ],
     "t": "Hazzard",
-    "explanation": "**Oxaliplatin-induced peripheral neuropathy impairs balance and fine motor function, increasing falls in older adults.** Oxaliplatin is a neurotoxic platinum analogue used with fluorouracil and leucovorin (FOLFOX) that can cause permanent distal sensory loss. Clinicians should assess falls and daily function before and during oxaliplatin treatment.\n\n**A. Peripheral neuropathy.** Distal sensory neuropathy impairs balance and hand dexterity, increasing falls and disability (p. 1441).\n**B. Biliary obstruction.** Biliary obstruction is a tumor complication rather than an adverse effect of oxaliplatin.\n**C. Liver enzyme elevations.** Liver enzyme elevation is linked to gemcitabine and does not cause falls. Elevated transaminases do not explain impaired balance or loss of daily function.\n**D. Hemolytic uremic syndrome.** Hemolytic uremic syndrome is a rare gemcitabine complication rather than an oxaliplatin toxicity.\n\nReference · Hazzard 8e, pp. 1441, 1445–1446. Harrison 22e, pp. 562, 658, Table 78-5.",
+    "explanation": "**Oxaliplatin-induced peripheral neuropathy may increase the risk of falls and limit functional status in older adults.** Falls and impaired function are both associated with a poorer prognosis in this population.\n\n**A. Peripheral neuropathy.** This is the oxaliplatin toxicity that causes falls and loss of function.\n**B. Biliary obstruction.** This is a complication of pancreatic and biliary tumors, not of oxaliplatin.\n**C. Liver enzyme elevation.** Liver enzyme elevations are a side effect of gemcitabine.\n**D. Hemolytic uremic syndrome.** HUS is a rare complication of gemcitabine.\n\nReference · Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 92, pp. 1441, 1445",
     "ref": "Hazzard 8e Ch 92 - p1441",
     "images": [],
     "topic": 26,
@@ -262902,34 +262911,34 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Peripheral neuropathy.** Distal sensory neuropathy impairs balance and hand dexterity, increasing falls and disability (p. 1441)."
+          "body": ". Peripheral neuropathy.** This is the oxaliplatin toxicity that causes falls and loss of function."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Biliary obstruction.** Biliary obstruction is a tumor complication rather than an adverse effect of oxaliplatin."
+          "body": ". Biliary obstruction.** This is a complication of pancreatic and biliary tumors, not of oxaliplatin."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Liver enzyme elevations.** Liver enzyme elevation is linked to gemcitabine and does not cause falls. Elevated transaminases do not explain impaired balance or loss of daily function."
+          "body": ". Liver enzyme elevation.** Liver enzyme elevations are a side effect of gemcitabine."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Hemolytic uremic syndrome.** Hemolytic uremic syndrome is a rare gemcitabine complication rather than an oxaliplatin toxicity."
+          "body": ". Hemolytic uremic syndrome.** HUS is a rare complication of gemcitabine."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Oxaliplatin-induced peripheral neuropathy impairs balance and fine motor function, increasing falls in older adults.** Oxaliplatin is a neurotoxic platinum analogue used with fluorouracil and leucovorin (FOLFOX) that can cause permanent distal sensory loss. Clinicians should assess falls and daily function before and during oxaliplatin treatment.\n"
+        "text": "**Oxaliplatin-induced peripheral neuropathy may increase the risk of falls and limit functional status in older adults.** Falls and impaired function are both associated with a poorer prognosis in this population.\n"
       },
       {
         "options": [
@@ -262952,23 +262961,24 @@
         ]
       },
       {
-        "text": "\nReference · Hazzard 8e, pp. 1441, 1445–1446. Harrison 22e, pp. 562, 658, Table 78-5."
+        "text": "\nReference · Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 92, pp. 1441, 1445"
       }
     ],
     "sourceChecked": {
-      "release": "v393",
-      "route": "g6-audit",
+      "release": "v669",
+      "route": "fix70c-source-review",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed.",
-      "locator": "p. 1441",
+      "locator": "pp. 1441, 1445",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-02"
-    }
+      "changedAt": "2026-12-12T23:08:04+02:00"
+    },
+    "content_changed": true
   },
   {
     "id": "mcq-46735a85cf925e26bbfb4e42",
     "sourceIndex": 4845,
     "kind": "practice",
-    "q": "According to Hazzard, why are a disproportionate number of older adults misdiagnosed with pancreatic cancer and incorrectly given a poor prognosis?",
+    "q": "An 86-year-old with weight loss and a pancreatic mass on CT is told she has pancreatic cancer with a poor outlook, without a biopsy. Why are older adults disproportionately at risk of this kind of misdiagnosis?",
     "o": [
       "Routine imaging misclassifies benign biliary strictures as nodal metastases",
       "Pathologic tissue confirmation is omitted to spare diagnostic discomfort",
@@ -262980,7 +262990,7 @@
       1
     ],
     "t": "Hazzard",
-    "explanation": "**Skipping tissue biopsy in older adults causes pancreatic cancer misdiagnosis and unwarranted poor prognoses.** Clinicians sometimes avoid biopsy to spare frail older patients diagnostic discomfort, leaving benign or treatable conditions mislabeled as pancreatic cancer. Endoscopic-ultrasound-guided core biopsy provides essential histologic confirmation and tissue for molecular profiling.\n\n**A. Imaging misreads biliary strictures.** Imaging misinterpretation is not the cited mechanism for misdiagnosis in older adults.\n**B. Tissue confirmation omitted.** Withholding biopsy to spare discomfort leaves pancreatic cancer unproven by pathology (p. 1445). Other nonmalignant or more treatable conditions then receive an inaccurate grim prognosis.\n**C. Genetic testing replaces staging.** Germline genetic testing guides targeted therapy rather than replacing staging scans or biopsy.\n**D. Surgical staging before reserve assessment.** Premature surgical staging is not described as causing pancreatic cancer misdiagnosis. Careful preoperative fitness assessment allows safe resection in selected older adults.\n\nReference · Hazzard 8e, p. 1445. Harrison 22e, pp. 671, 674.",
+    "explanation": "**Tissue confirmation of pancreatic cancer is established less often in older people.** To spare them the discomfort of an accurate pathologic diagnosis, a disproportionate number may be misdiagnosed with this malignancy and incorrectly given a poor prognosis.\n\n**A. Imaging misreads strictures.** The cited reason is omitted tissue confirmation, not imaging error.\n**B. Tissue confirmation omitted.** Skipping biopsy to spare discomfort leads to misdiagnosis.\n**C. Genetic testing replaces staging.** Genetic testing is offered to all with pancreatic cancer; it does not replace diagnosis.\n**D. Surgical staging first.** This is not the cited reason for misdiagnosis.\n\nReference · Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 92, p. 1445",
     "ref": "Hazzard 8e Ch 92 - p1445",
     "images": [],
     "topic": 26,
@@ -262995,34 +263005,34 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Imaging misreads biliary strictures.** Imaging misinterpretation is not the cited mechanism for misdiagnosis in older adults."
+          "body": ". Imaging misreads strictures.** The cited reason is omitted tissue confirmation, not imaging error."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Tissue confirmation omitted.** Withholding biopsy to spare discomfort leaves pancreatic cancer unproven by pathology (p. 1445). Other nonmalignant or more treatable conditions then receive an inaccurate grim prognosis."
+          "body": ". Tissue confirmation omitted.** Skipping biopsy to spare discomfort leads to misdiagnosis."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Genetic testing replaces staging.** Germline genetic testing guides targeted therapy rather than replacing staging scans or biopsy."
+          "body": ". Genetic testing replaces staging.** Genetic testing is offered to all with pancreatic cancer; it does not replace diagnosis."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Surgical staging before reserve assessment.** Premature surgical staging is not described as causing pancreatic cancer misdiagnosis. Careful preoperative fitness assessment allows safe resection in selected older adults."
+          "body": ". Surgical staging first.** This is not the cited reason for misdiagnosis."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Skipping tissue biopsy in older adults causes pancreatic cancer misdiagnosis and unwarranted poor prognoses.** Clinicians sometimes avoid biopsy to spare frail older patients diagnostic discomfort, leaving benign or treatable conditions mislabeled as pancreatic cancer. Endoscopic-ultrasound-guided core biopsy provides essential histologic confirmation and tissue for molecular profiling.\n"
+        "text": "**Tissue confirmation of pancreatic cancer is established less often in older people.** To spare them the discomfort of an accurate pathologic diagnosis, a disproportionate number may be misdiagnosed with this malignancy and incorrectly given a poor prognosis.\n"
       },
       {
         "options": [
@@ -263045,24 +263055,24 @@
         ]
       },
       {
-        "text": "\nReference · Hazzard 8e, p. 1445. Harrison 22e, pp. 671, 674."
+        "text": "\nReference · Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 92, p. 1445"
       }
     ],
     "content_changed": true,
     "sourceChecked": {
-      "release": "v393",
-      "route": "g6-audit",
+      "release": "v669",
+      "route": "fix70c-source-review",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed.",
       "locator": "p. 1445",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-02"
+      "changedAt": "2026-12-12T23:08:04+02:00"
     }
   },
   {
     "id": "mcq-0884007ae8356510bd19935b",
     "sourceIndex": 4846,
     "kind": "practice",
-    "q": "What is the potentially curative treatment for localized pancreatic cancer?",
+    "q": "A 75-year-old has localized pancreatic cancer. Which treatment offers the only potential cure?",
     "o": [
       "Celiac plexus neurolysis",
       "Surgical resection",
@@ -263074,7 +263084,7 @@
       1
     ],
     "t": "Hazzard",
-    "explanation": "**Surgical resection is the only potentially curative treatment for localized pancreatic cancer.** Carefully selected adults over 70 achieve operative mortality and complication rates matching younger patients. Adjuvant chemotherapy follows resection, whereas neurolysis, biliary stents, and lipase provide palliation.\n\n**A. Celiac plexus neurolysis.** Celiac plexus neurolysis relieves pancreatic cancer pain without removing the tumor.\n**B. Surgical resection.** Surgical resection removes localized pancreatic cancer and offers the sole chance of cure (p. 1445).\n**C. Biliary stenting.** Biliary stenting relieves obstructive jaundice and pruritus without treating the underlying cancer.\n**D. Microencapsulated lipase.** Pancreatic enzyme replacement treats malabsorption and weight loss from exocrine insufficiency.\n\nReference · Hazzard 8e, pp. 1445–1446. Harrison 22e, pp. 674, 2495.",
+    "explanation": "**Surgical resection is the only potentially curative therapy for pancreatic cancer.** It can be performed safely in carefully selected older adults, with operative mortality of 6% to 9% in series of patients over 70; stents, celiac plexus neurolysis and lipase supplements are palliative.\n\n**A. Celiac plexus neurolysis.** Neurolysis may help pain; it does not treat the cancer.\n**B. Surgical resection.** Resection is the only potentially curative therapy.\n**C. Biliary stenting.** Stents relieve biliary obstruction.\n**D. Lipase supplements.** Microencapsulated lipase eases symptoms of pancreatic insufficiency.\n\nReference · Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 92, pp. 1445–1446",
     "ref": "Hazzard 8e Ch 92 - p1445",
     "images": [],
     "topic": 26,
@@ -263089,34 +263099,34 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Celiac plexus neurolysis.** Celiac plexus neurolysis relieves pancreatic cancer pain without removing the tumor."
+          "body": ". Celiac plexus neurolysis.** Neurolysis may help pain; it does not treat the cancer."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Surgical resection.** Surgical resection removes localized pancreatic cancer and offers the sole chance of cure (p. 1445)."
+          "body": ". Surgical resection.** Resection is the only potentially curative therapy."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Biliary stenting.** Biliary stenting relieves obstructive jaundice and pruritus without treating the underlying cancer."
+          "body": ". Biliary stenting.** Stents relieve biliary obstruction."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Microencapsulated lipase.** Pancreatic enzyme replacement treats malabsorption and weight loss from exocrine insufficiency."
+          "body": ". Lipase supplements.** Microencapsulated lipase eases symptoms of pancreatic insufficiency."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Surgical resection is the only potentially curative treatment for localized pancreatic cancer.** Carefully selected adults over 70 achieve operative mortality and complication rates matching younger patients. Adjuvant chemotherapy follows resection, whereas neurolysis, biliary stents, and lipase provide palliation.\n"
+        "text": "**Surgical resection is the only potentially curative therapy for pancreatic cancer.** It can be performed safely in carefully selected older adults, with operative mortality of 6% to 9% in series of patients over 70; stents, celiac plexus neurolysis and lipase supplements are palliative.\n"
       },
       {
         "options": [
@@ -263139,23 +263149,24 @@
         ]
       },
       {
-        "text": "\nReference · Hazzard 8e, pp. 1445–1446. Harrison 22e, pp. 674, 2495."
+        "text": "\nReference · Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 92, pp. 1445–1446"
       }
     ],
     "sourceChecked": {
-      "release": "v393",
-      "route": "g6-audit",
+      "release": "v669",
+      "route": "fix70c-source-review",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed.",
-      "locator": "p. 1445",
+      "locator": "pp. 1445–1446",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-02"
-    }
+      "changedAt": "2026-12-12T23:08:04+02:00"
+    },
+    "content_changed": true
   },
   {
     "id": "mcq-4ab14df0d6eff3e415673014",
     "sourceIndex": 4847,
     "kind": "practice",
-    "q": "Which rare serious toxicity is described for gemcitabine?",
+    "q": "An 80-year-old with metastatic pancreatic cancer is starting gemcitabine. Which rare serious toxicity should be watched for?",
     "o": [
       "Febrile neutropenia",
       "Hemolytic uremic syndrome",
@@ -263167,7 +263178,7 @@
       1
     ],
     "t": "Hazzard",
-    "explanation": "**Gemcitabine can rarely trigger hemolytic uremic syndrome, a life-threatening thrombotic microangiopathy.** New hemolytic anemia, thrombocytopenia, and rising creatinine during gemcitabine therapy warrant immediate evaluation for thrombotic microangiopathy. Gemcitabine also commonly causes liver-enzyme elevations, nausea, flu-like fever, and marrow suppression.\n\n**A. Febrile neutropenia.** Febrile neutropenia is a prominent FOLFIRINOX toxicity rather than gemcitabine's rare signature complication.\n**B. Hemolytic uremic syndrome.** Gemcitabine rarely causes hemolytic uremic syndrome with hemolytic anemia, thrombocytopenia, and renal injury (p. 1445).\n**C. Sensory neuropathy.** Sensory neuropathy characterizes oxaliplatin in FOLFIRINOX and nab-paclitaxel rather than gemcitabine alone.\n**D. Gastric outlet obstruction.** Gastric outlet obstruction is a mechanical tumor complication rather than a chemotherapy toxicity.\n\nReference · Hazzard 8e, pp. 1445–1446. Harrison 22e, pp. 562, 674, 2377, Table 78-5.",
+    "explanation": "**Gemcitabine can cause liver enzyme elevations and, rarely, hemolytic uremic syndrome.** FOLFIRINOX, by contrast, causes febrile neutropenia, thrombocytopenia, diarrhea and sensory neuropathy.\n\n**A. Febrile neutropenia.** Febrile neutropenia is listed among the side effects of FOLFIRINOX.\n**B. Hemolytic uremic syndrome.** HUS is the rare gemcitabine toxicity.\n**C. Sensory neuropathy.** Sensory neuropathy is listed among the side effects of FOLFIRINOX.\n**D. Gastric outlet obstruction.** This is a complication of the tumor, not of the drug.\n\nReference · Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 92, p. 1445",
     "ref": "Hazzard 8e Ch 92 - p1445",
     "images": [],
     "topic": 26,
@@ -263182,34 +263193,34 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Febrile neutropenia.** Febrile neutropenia is a prominent FOLFIRINOX toxicity rather than gemcitabine's rare signature complication."
+          "body": ". Febrile neutropenia.** Febrile neutropenia is listed among the side effects of FOLFIRINOX."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Hemolytic uremic syndrome.** Gemcitabine rarely causes hemolytic uremic syndrome with hemolytic anemia, thrombocytopenia, and renal injury (p. 1445)."
+          "body": ". Hemolytic uremic syndrome.** HUS is the rare gemcitabine toxicity."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Sensory neuropathy.** Sensory neuropathy characterizes oxaliplatin in FOLFIRINOX and nab-paclitaxel rather than gemcitabine alone."
+          "body": ". Sensory neuropathy.** Sensory neuropathy is listed among the side effects of FOLFIRINOX."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Gastric outlet obstruction.** Gastric outlet obstruction is a mechanical tumor complication rather than a chemotherapy toxicity."
+          "body": ". Gastric outlet obstruction.** This is a complication of the tumor, not of the drug."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Gemcitabine can rarely trigger hemolytic uremic syndrome, a life-threatening thrombotic microangiopathy.** New hemolytic anemia, thrombocytopenia, and rising creatinine during gemcitabine therapy warrant immediate evaluation for thrombotic microangiopathy. Gemcitabine also commonly causes liver-enzyme elevations, nausea, flu-like fever, and marrow suppression.\n"
+        "text": "**Gemcitabine can cause liver enzyme elevations and, rarely, hemolytic uremic syndrome.** FOLFIRINOX, by contrast, causes febrile neutropenia, thrombocytopenia, diarrhea and sensory neuropathy.\n"
       },
       {
         "options": [
@@ -263232,23 +263243,24 @@
         ]
       },
       {
-        "text": "\nReference · Hazzard 8e, pp. 1445–1446. Harrison 22e, pp. 562, 674, 2377, Table 78-5."
+        "text": "\nReference · Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 92, p. 1445"
       }
     ],
     "sourceChecked": {
-      "release": "v393",
-      "route": "g6-audit",
+      "release": "v669",
+      "route": "fix70c-source-review",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed.",
       "locator": "p. 1445",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-02"
-    }
+      "changedAt": "2026-12-12T23:08:04+02:00"
+    },
+    "content_changed": true
   },
   {
     "id": "mcq-3b20d76df450c9e9db11a8e2",
     "sourceIndex": 4848,
     "kind": "practice",
-    "q": "Did POLO's progression-free benefit establish an overall-survival benefit in its interim analysis?",
+    "q": "In the POLO trial of maintenance olaparib for germline BRCA-mutated metastatic pancreatic cancer, did the progression-free benefit come with an overall survival benefit at the interim analysis?",
     "o": [
       "Yes - interim overall survival was significantly longer with olaparib",
       "Yes - longer progression-free survival established an overall-survival benefit",
@@ -263260,7 +263272,7 @@
       2
     ],
     "t": "Hazzard",
-    "explanation": "**Maintenance olaparib lengthened progression-free survival in POLO without improving interim overall survival.** In germline BRCA-mutated metastatic pancreatic cancer after platinum therapy, median progression-free survival was 7.4 versus 3.8 months (HR 0.53), whereas interim overall survival at 46% maturity showed no difference (18.9 vs 18.1 months, p = 0.68). Final overall survival also showed no significant gain (19.0 vs 19.2 months, p = 0.35), though time to next therapy was longer.\n\n**A. Interim OS significantly longer.** Interim overall survival did not differ significantly between olaparib and placebo. Median overall survival was 18.9 months with olaparib versus 18.1 months with placebo.\n**B. PFS established OS benefit.** Longer progression-free survival did not translate into an overall-survival benefit in POLO.\n**C. No interim OS difference.** Interim overall survival at 46% maturity showed no difference between olaparib and placebo (p. 1446).\n**D. Shorter PFS with olaparib.** Progression-free survival was significantly longer with olaparib than with placebo. Median progression-free survival reached 7.4 months versus 3.8 months with placebo.\n\nReference · Hazzard 8e, p. 1446. Harrison 22e, p. 676. POLO final overall survival, J Clin Oncol 2022.",
+    "explanation": "**Olaparib lengthened progression-free survival but not overall survival at the interim analysis.** Median PFS was 7.4 against 3.8 months (HR 0.53), while the interim OS analysis at 46% maturity showed no difference (18.9 vs 18.1 months, p = 0.68).\n\n**A. OS significantly longer.** Interim OS did not differ.\n**B. PFS established OS benefit.** Longer PFS did not translate into an OS difference.\n**C. No OS difference.** Interim overall survival did not differ between groups.\n**D. Shorter PFS.** PFS was significantly longer with olaparib.\n\nReference · Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 92, p. 1446",
     "ref": "Hazzard 8e Ch 92 - p1446",
     "images": [],
     "topic": 26,
@@ -263275,34 +263287,34 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Interim OS significantly longer.** Interim overall survival did not differ significantly between olaparib and placebo. Median overall survival was 18.9 months with olaparib versus 18.1 months with placebo."
+          "body": ". OS significantly longer.** Interim OS did not differ."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". PFS established OS benefit.** Longer progression-free survival did not translate into an overall-survival benefit in POLO."
+          "body": ". PFS established OS benefit.** Longer PFS did not translate into an OS difference."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". No interim OS difference.** Interim overall survival at 46% maturity showed no difference between olaparib and placebo (p. 1446)."
+          "body": ". No OS difference.** Interim overall survival did not differ between groups."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Shorter PFS with olaparib.** Progression-free survival was significantly longer with olaparib than with placebo. Median progression-free survival reached 7.4 months versus 3.8 months with placebo."
+          "body": ". Shorter PFS.** PFS was significantly longer with olaparib."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Maintenance olaparib lengthened progression-free survival in POLO without improving interim overall survival.** In germline BRCA-mutated metastatic pancreatic cancer after platinum therapy, median progression-free survival was 7.4 versus 3.8 months (HR 0.53), whereas interim overall survival at 46% maturity showed no difference (18.9 vs 18.1 months, p = 0.68). Final overall survival also showed no significant gain (19.0 vs 19.2 months, p = 0.35), though time to next therapy was longer.\n"
+        "text": "**Olaparib lengthened progression-free survival but not overall survival at the interim analysis.** Median PFS was 7.4 against 3.8 months (HR 0.53), while the interim OS analysis at 46% maturity showed no difference (18.9 vs 18.1 months, p = 0.68).\n"
       },
       {
         "options": [
@@ -263325,16 +263337,16 @@
         ]
       },
       {
-        "text": "\nReference · Hazzard 8e, p. 1446. Harrison 22e, p. 676. POLO final overall survival, J Clin Oncol 2022."
+        "text": "\nReference · Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 92, p. 1446"
       }
     ],
     "sourceChecked": {
-      "release": "v393",
-      "route": "g6-audit",
-      "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed.; Kindler et al., J Clin Oncol 2022",
-      "locator": "p. 1446; J Clin Oncol 2022;40(34):3929–3939, Results",
+      "release": "v669",
+      "route": "fix70c-source-review",
+      "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed.",
+      "locator": "p. 1446",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-02"
+      "changedAt": "2026-12-12T23:08:04+02:00"
     },
     "content_changed": true
   },
@@ -263342,7 +263354,7 @@
     "id": "mcq-d9faad7972d51279b155b755",
     "sourceIndex": 4849,
     "kind": "practice",
-    "q": "What do the studies summarized by Hazzard indicate about age and surgical resection for localized esophageal cancer?",
+    "q": "A fit 78-year-old with localized esophageal cancer asks whether her age rules out surgery. What do the surgical studies suggest?",
     "o": [
       "Prospective studies suggest similar chemoradiation outcomes across older age groups",
       "Retrospective studies suggest lower respiratory complication rates in older adults",
@@ -263354,7 +263366,7 @@
       3
     ],
     "t": "Hazzard",
-    "explanation": "**Chronological age alone is not a limiting factor in esophageal cancer surgery.** Most surgical analyses show similar operative mortality and long-term survival in selected older adults, despite higher respiratory and cardiovascular complication rates. Functional fitness and comorbidities, rather than age alone, should guide surgical candidacy.\n\n**A. Prospective chemoradiation age data.** No prospective trials have evaluated preoperative chemoradiation specifically in older adults.\n**B. Lower respiratory complication rates.** Older adults experience more respiratory and cardiovascular complications after esophagectomy.\n**C. Complications rarely affect survival.** Perioperative complications markedly reduce 1-year survival in adults aged 65 or older.\n**D. Age alone not limiting.** Most surgical series show acceptable esophagectomy outcomes in fit older adults (p. 1449).\n\nReference · Hazzard 8e, pp. 1449–1450. Harrison 22e, p. 644.",
+    "explanation": "**Most, but not all, studies suggest that age is not a limiting factor in esophageal surgery.** Older adults have more respiratory and cardiovascular complications, which do not appear to affect operative mortality or survival significantly; no prospective study has evaluated preoperative chemoradiation in older adults.\n\n**A. Prospective chemoradiation data.** There is no prospective study of preoperative chemoradiation in older adults.\n**B. Fewer respiratory complications.** Older adults have more respiratory complications.\n**C. Complications rarely affect 1-year survival.** Perioperative complications were followed by a notable decline in 1-year survival in those 65 or older.\n**D. Age alone not limiting.** Most studies suggest age is not a limiting factor.\n\nReference · Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 92, p. 1449",
     "ref": "Hazzard 8e Ch 92 - p1449",
     "images": [],
     "topic": 26,
@@ -263369,34 +263381,34 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Prospective chemoradiation age data.** No prospective trials have evaluated preoperative chemoradiation specifically in older adults."
+          "body": ". Prospective chemoradiation data.** There is no prospective study of preoperative chemoradiation in older adults."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Lower respiratory complication rates.** Older adults experience more respiratory and cardiovascular complications after esophagectomy."
+          "body": ". Fewer respiratory complications.** Older adults have more respiratory complications."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Complications rarely affect survival.** Perioperative complications markedly reduce 1-year survival in adults aged 65 or older."
+          "body": ". Complications rarely affect 1-year survival.** Perioperative complications were followed by a notable decline in 1-year survival in those 65 or older."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Age alone not limiting.** Most surgical series show acceptable esophagectomy outcomes in fit older adults (p. 1449)."
+          "body": ". Age alone not limiting.** Most studies suggest age is not a limiting factor."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Chronological age alone is not a limiting factor in esophageal cancer surgery.** Most surgical analyses show similar operative mortality and long-term survival in selected older adults, despite higher respiratory and cardiovascular complication rates. Functional fitness and comorbidities, rather than age alone, should guide surgical candidacy.\n"
+        "text": "**Most, but not all, studies suggest that age is not a limiting factor in esophageal surgery.** Older adults have more respiratory and cardiovascular complications, which do not appear to affect operative mortality or survival significantly; no prospective study has evaluated preoperative chemoradiation in older adults.\n"
       },
       {
         "options": [
@@ -263419,17 +263431,17 @@
         ]
       },
       {
-        "text": "\nReference · Hazzard 8e, pp. 1449–1450. Harrison 22e, p. 644."
+        "text": "\nReference · Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 92, p. 1449"
       }
     ],
     "content_changed": true,
     "sourceChecked": {
-      "release": "v393",
-      "route": "g6-audit",
+      "release": "v669",
+      "route": "fix70c-source-review",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed.",
       "locator": "p. 1449",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-02"
+      "changedAt": "2026-12-12T23:08:04+02:00"
     }
   },
   {
