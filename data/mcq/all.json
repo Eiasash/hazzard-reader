@@ -19653,19 +19653,19 @@
     "id": "mcq-ef4fba8f2902602352e0d03a",
     "sourceIndex": 244,
     "kind": "practice",
-    "q": "A 79-year-old woman has no urinary symptoms, fever, or hemodynamic instability. A urine culture grows more than 100,000 CFU/mL of E. coli, and no urologic procedure is planned. Which management step is most appropriate?",
+    "q": "A 79-year-old woman has no urinary symptoms, fever or hemodynamic instability. A urine culture grows more than 100,000 CFU/mL of E. coli, and no urologic procedure is planned. What is the most appropriate management?",
     "o": [
-      "Start targeted oral antibiotics based on the urine culture susceptibilities.",
-      "Withhold antibiotics and monitor for new urinary or systemic symptoms.",
-      "Repeat the urine culture and prescribe antibiotics if bacteriuria persists.",
-      "Initiate daily prophylactic antibiotics to prevent symptomatic episodes."
+      "Start oral antibiotics guided by the susceptibilities",
+      "Withhold antibiotics and watch for new symptoms",
+      "Repeat the culture and treat if bacteriuria persists",
+      "Start daily prophylactic antibiotics"
     ],
     "c": 1,
     "accepted": [
       1
     ],
     "t": "Hazzard",
-    "explanation": "**Asymptomatic bacteriuria in older adults requires no antibiotics unless an invasive urologic procedure is planned.** Treating asymptomatic colonization adds drug toxicity, resistance, and Clostridioides difficile infection without lowering mortality or renal risk. Monitor clinically and treat only if urinary or systemic symptoms appear.\n\n**A. Start targeted oral antibiotics.** Susceptibility reports guide drug selection only when symptomatic infection actually requires treatment.\n**B. Withhold antibiotics and monitor.** Positive urine cultures without urinary symptoms, fever, or planned urologic trauma represent asymptomatic bacteriuria (pp. 1699, 1702–1703).\n**C. Repeat culture and treat persistence.** Persistent asymptomatic bacteriuria on repeat culture still does not require antibiotic therapy.\n**D. Initiate daily prophylactic antibiotics.** Prophylactic antibiotics are not indicated for asymptomatic bacteriuria and worsen antimicrobial resistance.\n\nTrap: High bacterial colony counts and susceptibility reports tempt treatment despite zero clinical symptoms.",
+    "explanation": "**Clinicians should not screen older adults for asymptomatic bacteriuria, and those with it should not be treated with antibiotics; the only exception is older adults undergoing invasive urologic procedures.** Randomized trials showed no difference in morbidity or mortality with treatment, and persistent colonization does not raise the risk of renal failure or hypertension.\n\n**A. Targeted antibiotics.** Susceptibility results do not turn asymptomatic bacteriuria into an indication for treatment.\n**B. Withhold and monitor.** No treatment is the recommendation for asymptomatic bacteriuria without a planned urologic procedure.\n**C. Repeat and treat if persistent.** Persistent asymptomatic colonization still does not need treatment.\n**D. Daily prophylaxis.** Prolonged suppressive antibiotics should be avoided in older adults.\n\nReference · Hazzard 8e, Ch. 106, pp. 1699, 1702–1703, Table 106-2.",
     "ref": "Hazzard Ch 106 — URINARY TRACT INFECTIONS",
     "images": [],
     "topic": 27,
@@ -19681,34 +19681,34 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Start targeted oral antibiotics.** Susceptibility reports guide drug selection only when symptomatic infection actually requires treatment."
+          "body": ". Targeted antibiotics.** Susceptibility results do not turn asymptomatic bacteriuria into an indication for treatment."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Withhold antibiotics and monitor.** Positive urine cultures without urinary symptoms, fever, or planned urologic trauma represent asymptomatic bacteriuria (pp. 1699, 1702–1703)."
+          "body": ". Withhold and monitor.** No treatment is the recommendation for asymptomatic bacteriuria without a planned urologic procedure."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Repeat culture and treat persistence.** Persistent asymptomatic bacteriuria on repeat culture still does not require antibiotic therapy."
+          "body": ". Repeat and treat if persistent.** Persistent asymptomatic colonization still does not need treatment."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Initiate daily prophylactic antibiotics.** Prophylactic antibiotics are not indicated for asymptomatic bacteriuria and worsen antimicrobial resistance."
+          "body": ". Daily prophylaxis.** Prolonged suppressive antibiotics should be avoided in older adults."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Asymptomatic bacteriuria in older adults requires no antibiotics unless an invasive urologic procedure is planned.** Treating asymptomatic colonization adds drug toxicity, resistance, and Clostridioides difficile infection without lowering mortality or renal risk. Monitor clinically and treat only if urinary or systemic symptoms appear.\n"
+        "text": "**Clinicians should not screen older adults for asymptomatic bacteriuria, and those with it should not be treated with antibiotics; the only exception is older adults undergoing invasive urologic procedures.** Randomized trials showed no difference in morbidity or mortality with treatment, and persistent colonization does not raise the risk of renal failure or hypertension.\n"
       },
       {
         "options": [
@@ -19731,16 +19731,16 @@
         ]
       },
       {
-        "text": "\nTrap: High bacterial colony counts and susceptibility reports tempt treatment despite zero clinical symptoms."
+        "text": "\nReference · Hazzard 8e, Ch. 106, pp. 1699, 1702–1703, Table 106-2."
       }
     ],
     "sourceChecked": {
-      "release": "v393",
-      "route": "audit",
-      "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed.",
+      "release": "v670",
+      "route": "fix70d-book-check",
+      "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 106",
       "locator": "pp. 1699, 1702–1703, Table 106-2",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-02"
+      "changedAt": "2026-12-12T23:45:00+02:00"
     },
     "content_changed": true
   },
@@ -77423,19 +77423,19 @@
     "id": "mcq-f8083e85ca5f33b0106da4bc",
     "sourceIndex": 986,
     "kind": "practice",
-    "q": "A 91-year-old woman with vascular dementia and chronic kidney disease develops acute confusion in assisted living. Evaluation finds no urinary symptoms, fever, or hemodynamic instability. Urinalysis shows pyuria and a few bacteria, and nitrofurantoin was started for suspected UTI. What is the most appropriate next step in management?",
+    "q": "A 91-year-old woman with vascular dementia and CKD in assisted living becomes acutely confused. She has no urinary symptoms, fever or hemodynamic instability. Urinalysis shows pyuria and a few bacteria, and nitrofurantoin was started for a presumed UTI. What is the most appropriate next step?",
     "o": [
-      "Continue nitrofurantoin, add agitation medication, and repeat urinalysis",
-      "Switch to broader antibiotics, send cultures, and complete therapy",
-      "Stop nitrofurantoin, observe carefully, and evaluate other causes",
-      "Continue nitrofurantoin, send a urine culture, and await results"
+      "Continue nitrofurantoin, add a drug for agitation and repeat the urinalysis",
+      "Switch to a broader antibiotic, send cultures and complete the course",
+      "Stop nitrofurantoin, monitor closely and look for other causes",
+      "Continue nitrofurantoin, send a culture and await the result"
     ],
     "c": 2,
     "accepted": [
       2
     ],
     "t": "Hazzard",
-    "explanation": "**Stop empiric antibiotics and investigate delirium causes when pyuria lacks urinary or systemic signs.** Treating asymptomatic bacteriuria in delirious older adults worsens functional recovery and drives resistance. Stopping nitrofurantoin also prevents toxicity in chronic kidney disease.\n\n**A. Continue nitrofurantoin and sedate agitation.** Continuing nitrofurantoin for asymptomatic pyuria risks drug toxicity without treating true delirium causes.\n**B. Escalate to broader-spectrum antibiotics.** Broad-spectrum antibiotics are reserved for sepsis or unstable patients, neither present here.\n**C. Stop nitrofurantoin and investigate causes.** Stopping nitrofurantoin while monitoring and evaluating reversible delirium triggers follows clinical guidance (pp. 1703, 1712).\n**D. Continue nitrofurantoin awaiting culture.** Continuing empiric antibiotics while awaiting urine cultures unnecessarily treats asymptomatic bacteriuria.\n\nReference · Hazzard Ch 106 — URINARY TRACT INFECTIONS.",
+    "explanation": "**Without warning signs (fever, rigors, acute delirium meeting criteria or unstable vital signs) and without criteria for UTI, a suspected UTI in a care setting is handled with an active monitoring protocol and a search for alternative causes, not antibiotics.** Pyuria with bacteriuria is common in older women without infection, and treating asymptomatic UTI in delirious inpatients was associated with poorer functional recovery.\n\n**A. Continue and add sedation.** It keeps an antibiotic without an indication and adds a drug that can worsen delirium.\n**B. Broader antibiotics.** Escalation without criteria for UTI drives resistance and harm.\n**C. Stop, monitor, look elsewhere.** Active monitoring and evaluation of other causes is the recommended approach.\n**D. Continue and culture.** Without urinary or systemic signs, the culture will not justify continuing the antibiotic.\n\nReference · Hazzard 8e, Ch. 106, pp. 1703, 1705, 1712, Figure 106-2.",
     "ref": "Hazzard Ch 106 — URINARY TRACT INFECTIONS",
     "images": [],
     "topic": 8,
@@ -77444,46 +77444,46 @@
     "chapterTitle": "Urinary Tract Infections",
     "sourceType": "Hazzard practice",
     "sourceChecked": {
-      "release": "v558",
-      "route": "v556-h8-option-balance",
-      "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed.",
-      "locator": "pp. 1703, 1712, Fig. 106-2",
+      "release": "v670",
+      "route": "fix70d-book-check",
+      "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 106",
+      "locator": "pp. 1703, 1705, 1712, Figure 106-2",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-09T01:00:00+02:00"
+      "changedAt": "2026-12-12T23:45:00+02:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Continue nitrofurantoin and sedate agitation.** Continuing nitrofurantoin for asymptomatic pyuria risks drug toxicity without treating true delirium causes."
+          "body": ". Continue and add sedation.** It keeps an antibiotic without an indication and adds a drug that can worsen delirium."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Escalate to broader-spectrum antibiotics.** Broad-spectrum antibiotics are reserved for sepsis or unstable patients, neither present here."
+          "body": ". Broader antibiotics.** Escalation without criteria for UTI drives resistance and harm."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Stop nitrofurantoin and investigate causes.** Stopping nitrofurantoin while monitoring and evaluating reversible delirium triggers follows clinical guidance (pp. 1703, 1712)."
+          "body": ". Stop, monitor, look elsewhere.** Active monitoring and evaluation of other causes is the recommended approach."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Continue nitrofurantoin awaiting culture.** Continuing empiric antibiotics while awaiting urine cultures unnecessarily treats asymptomatic bacteriuria."
+          "body": ". Continue and culture.** Without urinary or systemic signs, the culture will not justify continuing the antibiotic."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Stop empiric antibiotics and investigate delirium causes when pyuria lacks urinary or systemic signs.** Treating asymptomatic bacteriuria in delirious older adults worsens functional recovery and drives resistance. Stopping nitrofurantoin also prevents toxicity in chronic kidney disease.\n"
+        "text": "**Without warning signs (fever, rigors, acute delirium meeting criteria or unstable vital signs) and without criteria for UTI, a suspected UTI in a care setting is handled with an active monitoring protocol and a search for alternative causes, not antibiotics.** Pyuria with bacteriuria is common in older women without infection, and treating asymptomatic UTI in delirious inpatients was associated with poorer functional recovery.\n"
       },
       {
         "options": [
@@ -77506,7 +77506,7 @@
         ]
       },
       {
-        "text": "\nReference · Hazzard Ch 106 — URINARY TRACT INFECTIONS."
+        "text": "\nReference · Hazzard 8e, Ch. 106, pp. 1703, 1705, 1712, Figure 106-2."
       }
     ],
     "content_changed": true
@@ -79073,19 +79073,19 @@
     "id": "mcq-e7ac8258c9ea03300adec483",
     "sourceIndex": 1004,
     "kind": "practice",
-    "q": "An 83-year-old nursing-home resident with dementia becomes restless during bathing and personal care, then returns to baseline after reassurance without a new change in attention. He is stable, has no dysuria, new urinary symptom, flank pain, or fever, and has no catheter. A urine sample that was sent shows pyuria and nitrites. What is the appropriate approach?",
+    "q": "An 83-year-old nursing home resident with dementia became restless during bathing and settled with reassurance, with no change in attention. He has no dysuria, urinary symptom, flank pain, fever or catheter. A urine sample shows pyuria and nitrites. What is the appropriate approach?",
     "o": [
-      "Start ciprofloxacin because the nitrites justify attributing the behavioral episode to infection",
-      "Start nitrofurantoin because the pyuria justifies attributing the behavioral episode to infection",
-      "Assess other causes and monitor without antibiotics based on the urine findings",
-      "Repeat urinalysis daily and base antibiotic treatment on subsequent changes in pyuria"
+      "Start ciprofloxacin, as the nitrites explain the episode",
+      "Start nitrofurantoin, as the pyuria explains the episode",
+      "Look for other causes and monitor without antibiotics",
+      "Repeat the urinalysis daily and treat if pyuria rises"
     ],
     "c": 2,
     "accepted": [
       2
     ],
     "t": "Hazzard",
-    "explanation": "**Behavioral changes without delirium, urinary symptoms, or fever do not justify antibiotics despite positive urinalysis.** Asymptomatic bacteriuria affects up to half of care-home residents, and pyuria or nitrites cannot prove infection. Noncatheterized residents need acute dysuria or fever plus urinary symptoms for antibiotics.\n\n**A. Start ciprofloxacin for positive nitrites.** Nitrites detect bacteriuria, which is common in asymptomatic residents without indicating active UTI.\n**B. Start nitrofurantoin for pyuria.** Pyuria frequently accompanies asymptomatic bacteriuria and does not turn bathing restlessness into UTI.\n**C. Assess causes, monitor without antibiotics.** Transient restlessness tied to bathing without attention change is not delirium or UTI (p. 1705).\n**D. Repeat urinalysis daily for changes.** Serial urinalyses track harmless colonization rather than guiding infection treatment in asymptomatic residents.\n\nTrap: Pyuria and nitrites in an abnormal urinalysis tempt clinicians to treat harmless bacteriuria.",
+    "explanation": "**In residents of postacute and long-term care settings, behavioral change exclusive of delirium, functional decline, falls or anorexia without specific urinary signs or symptoms should not prompt further evaluation for UTI.** Asymptomatic bacteriuria is present in roughly 15% to 50% of long-term care residents, so a positive urine test does not establish infection.\n\n**A. Ciprofloxacin for nitrites.** A positive dipstick in a resident without urinary symptoms does not establish UTI.\n**B. Nitrofurantoin for pyuria.** Pyuria is common in asymptomatic bacteriuria and does not attribute the behavior to infection.\n**C. Other causes, no antibiotics.** This is the recommended approach for behavioral change without delirium or urinary signs.\n**D. Daily urinalysis.** Serial urine tests would only re-measure colonization; the decision rests on symptoms.\n\nReference · Hazzard 8e, Ch. 106, pp. 1700, 1705.",
     "ref": "Hazzard Ch 106 — URINARY TRACT INFECTIONS",
     "images": [],
     "topic": 27,
@@ -79095,46 +79095,46 @@
     "sourceType": "Hazzard practice",
     "topics": [],
     "sourceChecked": {
-      "release": "v435",
-      "route": "section-I-recheck",
-      "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed.",
-      "locator": "p. 1705",
+      "release": "v670",
+      "route": "fix70d-book-check",
+      "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 106",
+      "locator": "pp. 1700, 1705",
       "outcome": "VERIFIED",
-      "changedAt": "2026-10-10T21:50:07.469320+03:00"
+      "changedAt": "2026-12-12T23:45:00+02:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Start ciprofloxacin for positive nitrites.** Nitrites detect bacteriuria, which is common in asymptomatic residents without indicating active UTI."
+          "body": ". Ciprofloxacin for nitrites.** A positive dipstick in a resident without urinary symptoms does not establish UTI."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Start nitrofurantoin for pyuria.** Pyuria frequently accompanies asymptomatic bacteriuria and does not turn bathing restlessness into UTI."
+          "body": ". Nitrofurantoin for pyuria.** Pyuria is common in asymptomatic bacteriuria and does not attribute the behavior to infection."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Assess causes, monitor without antibiotics.** Transient restlessness tied to bathing without attention change is not delirium or UTI (p. 1705)."
+          "body": ". Other causes, no antibiotics.** This is the recommended approach for behavioral change without delirium or urinary signs."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Repeat urinalysis daily for changes.** Serial urinalyses track harmless colonization rather than guiding infection treatment in asymptomatic residents."
+          "body": ". Daily urinalysis.** Serial urine tests would only re-measure colonization; the decision rests on symptoms."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Behavioral changes without delirium, urinary symptoms, or fever do not justify antibiotics despite positive urinalysis.** Asymptomatic bacteriuria affects up to half of care-home residents, and pyuria or nitrites cannot prove infection. Noncatheterized residents need acute dysuria or fever plus urinary symptoms for antibiotics.\n"
+        "text": "**In residents of postacute and long-term care settings, behavioral change exclusive of delirium, functional decline, falls or anorexia without specific urinary signs or symptoms should not prompt further evaluation for UTI.** Asymptomatic bacteriuria is present in roughly 15% to 50% of long-term care residents, so a positive urine test does not establish infection.\n"
       },
       {
         "options": [
@@ -79157,9 +79157,10 @@
         ]
       },
       {
-        "text": "\nTrap: Pyuria and nitrites in an abnormal urinalysis tempt clinicians to treat harmless bacteriuria."
+        "text": "\nReference · Hazzard 8e, Ch. 106, pp. 1700, 1705."
       }
-    ]
+    ],
+    "content_changed": true
   },
   {
     "id": "mcq-b6e64b3fab0929e225111d7b",
@@ -85739,19 +85740,19 @@
     "id": "mcq-b3d460a6362b7b9ac5c5ea9e",
     "sourceIndex": 1077,
     "kind": "practice",
-    "q": "An older adult is being treated for a complicated urinary tract infection. Which statement about antimicrobial selection is accurate?",
+    "q": "An 80-year-old woman is being treated for a complicated urinary tract infection. Which statement about antibiotic choice is correct?",
     "o": [
-      "Oral beta-lactams are generally more effective than fluoroquinolones for acute pyelonephritis.",
-      "Aminoglycosides are usually avoided initially because less toxic parenteral options exist.",
-      "Nitrofurantoin is an appropriate choice because it achieves adequate renal tissue penetration.",
-      "Fosfomycin is recommended because it reliably achieves therapeutic renal tissue concentrations."
+      "Oral beta-lactams usually outperform fluoroquinolones in pyelonephritis",
+      "Aminoglycosides are usually avoided at first: less toxic options exist",
+      "Nitrofurantoin is suitable because it penetrates renal tissue",
+      "Fosfomycin is suitable because it reaches renal tissue reliably"
     ],
     "c": 1,
     "accepted": [
       1
     ],
     "t": "Hazzard",
-    "explanation": "**Aminoglycosides are usually avoided initially for complicated UTI because less toxic parenteral drugs exist.** Long-acting ceftriaxone or ertapenem are preferred for initial parenteral therapy when needed. Fluoroquinolones are best studied orally, while nitrofurantoin and fosfomycin fail to reach renal tissue.\n\n**A. Oral beta-lactams beat fluoroquinolones.** Oral beta-lactams are less effective than fluoroquinolones for acute pyelonephritis and complicated UTI.\n**B. Aminoglycosides usually avoided initially.** Gentamicin and tobramycin carry higher nephrotoxicity and ototoxicity risks than ceftriaxone or ertapenem (p. 1711).\n**C. Nitrofurantoin reaches renal tissue.** Nitrofurantoin concentrates only in bladder urine and misses infected renal parenchyma.\n**D. Fosfomycin reaches renal tissue.** Oral fosfomycin achieves therapeutic levels in bladder urine rather than renal tissue.\n\nReference · Hazzard 8e, pp. 1708–1709, 1711, Table 106-6. Harrison 22e, pp. 1093–1094. IDSA complicated UTI guideline, 2025.",
+    "explanation": "**When a parenteral agent is chosen for the initial dose in complicated UTI, aminoglycosides such as gentamicin or tobramycin are usually avoided because they are more toxic than other parenteral antibiotics such as ceftriaxone or ertapenem.** Fluoroquinolones are the only oral antibiotic recommended for empiric treatment of complicated UTI; nitrofurantoin and fosfomycin should not be used because of inadequate renal penetration.\n\n**A. Oral beta-lactams better.** Reversed: oral beta-lactams are usually less effective than fluoroquinolones and TMP-SMX for complicated UTI.\n**B. Aminoglycosides avoided initially.** Less toxic parenteral options such as ceftriaxone or ertapenem are preferred.\n**C. Nitrofurantoin.** It should not be used for complicated UTI because of inadequate renal penetration.\n**D. Fosfomycin.** It also has inadequate renal penetration and is not recommended for complicated UTI.\n\nReference · Hazzard 8e, Ch. 106, pp. 1709, 1711, Table 106-6.",
     "ref": "Hazzard Ch 106 — URINARY TRACT INFECTIONS",
     "images": [],
     "topic": 27,
@@ -85761,46 +85762,46 @@
     "sourceType": "Hazzard practice",
     "topics": [],
     "sourceChecked": {
-      "release": "v369",
-      "route": "round5-audit",
-      "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed.",
-      "locator": "p. 1711",
+      "release": "v670",
+      "route": "fix70d-book-check",
+      "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 106",
+      "locator": "pp. 1709, 1711, Table 106-6",
       "outcome": "VERIFIED",
-      "changedAt": "2026-11-30T07:00:00+00:00"
+      "changedAt": "2026-12-12T23:45:00+02:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Oral beta-lactams beat fluoroquinolones.** Oral beta-lactams are less effective than fluoroquinolones for acute pyelonephritis and complicated UTI."
+          "body": ". Oral beta-lactams better.** Reversed: oral beta-lactams are usually less effective than fluoroquinolones and TMP-SMX for complicated UTI."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Aminoglycosides usually avoided initially.** Gentamicin and tobramycin carry higher nephrotoxicity and ototoxicity risks than ceftriaxone or ertapenem (p. 1711)."
+          "body": ". Aminoglycosides avoided initially.** Less toxic parenteral options such as ceftriaxone or ertapenem are preferred."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Nitrofurantoin reaches renal tissue.** Nitrofurantoin concentrates only in bladder urine and misses infected renal parenchyma."
+          "body": ". Nitrofurantoin.** It should not be used for complicated UTI because of inadequate renal penetration."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Fosfomycin reaches renal tissue.** Oral fosfomycin achieves therapeutic levels in bladder urine rather than renal tissue."
+          "body": ". Fosfomycin.** It also has inadequate renal penetration and is not recommended for complicated UTI."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Aminoglycosides are usually avoided initially for complicated UTI because less toxic parenteral drugs exist.** Long-acting ceftriaxone or ertapenem are preferred for initial parenteral therapy when needed. Fluoroquinolones are best studied orally, while nitrofurantoin and fosfomycin fail to reach renal tissue.\n"
+        "text": "**When a parenteral agent is chosen for the initial dose in complicated UTI, aminoglycosides such as gentamicin or tobramycin are usually avoided because they are more toxic than other parenteral antibiotics such as ceftriaxone or ertapenem.** Fluoroquinolones are the only oral antibiotic recommended for empiric treatment of complicated UTI; nitrofurantoin and fosfomycin should not be used because of inadequate renal penetration.\n"
       },
       {
         "options": [
@@ -85823,7 +85824,7 @@
         ]
       },
       {
-        "text": "\nReference · Hazzard 8e, pp. 1708–1709, 1711, Table 106-6. Harrison 22e, pp. 1093–1094. IDSA complicated UTI guideline, 2025."
+        "text": "\nReference · Hazzard 8e, Ch. 106, pp. 1709, 1711, Table 106-6."
       }
     ],
     "content_changed": true
@@ -87922,19 +87923,19 @@
     "id": "mcq-9bab953ea9f8a55a2b267262",
     "sourceIndex": 1101,
     "kind": "practice",
-    "q": "A urine culture from an older woman with acute pyelonephritis grows E. coli susceptible to nitrofurantoin. Her creatinine clearance is 65 mL/min. Why is nitrofurantoin still inappropriate for this infection?",
+    "q": "An 80-year-old woman has acute pyelonephritis. Her urine grows E. coli susceptible to nitrofurantoin, and her creatinine clearance is 65 mL/min. Why is nitrofurantoin still inappropriate?",
     "o": [
-      "It is rapidly inactivated by inflammatory enzymes produced within infected renal tissue.",
-      "It requires a creatinine clearance above 80 mL/min to reach therapeutic renal levels.",
-      "It achieves inadequate penetration into renal tissue for treating complicated UTI.",
-      "It is cleared predominantly by hepatic metabolism rather than through the urinary tract."
+      "It is inactivated by enzymes in infected renal tissue",
+      "It needs a creatinine clearance above 80 mL/min to work",
+      "It does not reach adequate levels in renal tissue",
+      "It is cleared mainly by the liver rather than the kidney"
     ],
     "c": 2,
     "accepted": [
       2
     ],
     "t": "Hazzard",
-    "explanation": "**Nitrofurantoin reaches useful levels only in bladder urine, making it ineffective for acute pyelonephritis.** Even with susceptible bacteria and adequate kidney function, nitrofurantoin cannot penetrate infected renal parenchyma. Avoid nitrofurantoin below 30 mL/min creatinine clearance due to pulmonary, hepatic, and nerve toxicity.\n\n**A. Inactivated by inflammatory renal enzymes.** Inflammatory renal enzymes do not inactivate nitrofurantoin during pyelonephritis. Treatment fails because nitrofurantoin stays in bladder urine rather than renal tissue.\n**B. Requires clearance above 80 mL/min.** Nitrofurantoin is avoided below 30 mL/min creatinine clearance, not below 80 mL/min.\n**C. Inadequate renal tissue penetration.** Acute pyelonephritis infects renal parenchyma, where nitrofurantoin achieves inadequate tissue concentrations (pp. 1708–1709, 1711).\n**D. Cleared mainly by the liver.** Nitrofurantoin undergoes urinary excretion to concentrate in the bladder, not hepatic clearance.\n\nTrap: Susceptible culture results do not overcome poor nitrofurantoin penetration into renal tissue.",
+    "explanation": "**Pyelonephritis is a complicated UTI, and nitrofurantoin and fosfomycin should not be used for complicated UTI because of inadequate renal penetration.** Nitrofurantoin remains a good option for acute simple cystitis when creatinine clearance is at least 30 mL/min.\n\n**A. Inactivated in renal tissue.** The problem is inadequate penetration into renal tissue, not inactivation.\n**B. Needs clearance above 80.** The limit for cystitis is a creatinine clearance of 30 mL/min; at 65 it would be usable for cystitis.\n**C. Inadequate renal levels.** This is why it is not used for pyelonephritis.\n**D. Hepatic clearance.** Its effect is in the urine of the bladder; inadequate renal penetration is the issue.\n\nReference · Hazzard 8e, Ch. 106, pp. 1708–1709, 1711, Table 106-6.",
     "ref": "Hazzard Ch 106 — URINARY TRACT INFECTIONS",
     "images": [],
     "topic": 27,
@@ -87944,46 +87945,46 @@
     "sourceType": "Hazzard practice",
     "topics": [],
     "sourceChecked": {
-      "release": "v369",
-      "route": "round5-audit",
-      "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed.",
+      "release": "v670",
+      "route": "fix70d-book-check",
+      "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 106",
       "locator": "pp. 1708–1709, 1711, Table 106-6",
       "outcome": "VERIFIED",
-      "changedAt": "2026-11-30T07:00:00+00:00"
+      "changedAt": "2026-12-12T23:45:00+02:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Inactivated by inflammatory renal enzymes.** Inflammatory renal enzymes do not inactivate nitrofurantoin during pyelonephritis. Treatment fails because nitrofurantoin stays in bladder urine rather than renal tissue."
+          "body": ". Inactivated in renal tissue.** The problem is inadequate penetration into renal tissue, not inactivation."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Requires clearance above 80 mL/min.** Nitrofurantoin is avoided below 30 mL/min creatinine clearance, not below 80 mL/min."
+          "body": ". Needs clearance above 80.** The limit for cystitis is a creatinine clearance of 30 mL/min; at 65 it would be usable for cystitis."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Inadequate renal tissue penetration.** Acute pyelonephritis infects renal parenchyma, where nitrofurantoin achieves inadequate tissue concentrations (pp. 1708–1709, 1711)."
+          "body": ". Inadequate renal levels.** This is why it is not used for pyelonephritis."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Cleared mainly by the liver.** Nitrofurantoin undergoes urinary excretion to concentrate in the bladder, not hepatic clearance."
+          "body": ". Hepatic clearance.** Its effect is in the urine of the bladder; inadequate renal penetration is the issue."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Nitrofurantoin reaches useful levels only in bladder urine, making it ineffective for acute pyelonephritis.** Even with susceptible bacteria and adequate kidney function, nitrofurantoin cannot penetrate infected renal parenchyma. Avoid nitrofurantoin below 30 mL/min creatinine clearance due to pulmonary, hepatic, and nerve toxicity.\n"
+        "text": "**Pyelonephritis is a complicated UTI, and nitrofurantoin and fosfomycin should not be used for complicated UTI because of inadequate renal penetration.** Nitrofurantoin remains a good option for acute simple cystitis when creatinine clearance is at least 30 mL/min.\n"
       },
       {
         "options": [
@@ -88006,7 +88007,7 @@
         ]
       },
       {
-        "text": "\nTrap: Susceptible culture results do not overcome poor nitrofurantoin penetration into renal tissue."
+        "text": "\nReference · Hazzard 8e, Ch. 106, pp. 1708–1709, 1711, Table 106-6."
       }
     ],
     "content_changed": true
@@ -88936,11 +88937,11 @@
     "id": "mcq-acfe85489bc3eecbcf57735b",
     "sourceIndex": 1112,
     "kind": "practice",
-    "q": "An 83-year-old postmenopausal woman in a long-term care facility has recurrent symptomatic UTIs after stopping long-term nitrofurantoin prophylaxis. She has no active infection and no personal history of breast or gynecologic malignancy. Which nonantibiotic strategy is recommended for consideration to prevent recurrences?",
+    "q": "An 83-year-old postmenopausal woman in long-term care has recurrent symptomatic UTIs after stopping long-term nitrofurantoin prophylaxis. She has no active infection and no history of breast or gynecologic cancer. Which nonantibiotic measure is recommended for consideration?",
     "o": [
       "Daily oral cranberry capsules",
-      "Topical vaginal estrogen therapy",
-      "Daily oral ascorbic acid (vitamin C)",
+      "Topical vaginal estrogen",
+      "Daily oral vitamin C",
       "Daily oral methenamine hippurate"
     ],
     "c": 1,
@@ -88948,7 +88949,7 @@
       1
     ],
     "t": "Hazzard",
-    "explanation": "**Topical vaginal estrogen is recommended for consideration to prevent recurrent UTI in postmenopausal women.** Falling estrogen after menopause reduces vaginal lactobacilli and increases perineal uropathogen colonization. Long-term antibiotic prophylaxis is avoided in care facilities because of multidrug resistance and harms.\n\n**A. Daily oral cranberry capsules.** Long-term care consensus guidelines do not support cranberry capsules for UTI prevention.\n**B. Topical vaginal estrogen therapy.** Vaginal estrogen restores protective lactobacilli and reduces recurrent UTIs in postmenopausal women (pp. 1713–1714).\n**C. Daily oral ascorbic acid.** Insufficient clinical evidence supports ascorbic acid for preventing recurrent urinary tract infections.\n**D. Daily oral methenamine hippurate.** Methenamine hippurate lacks strong evidence in older care-home residents for prevention.\n\nReference · Hazzard 8e, pp. 1700, 1702, 1713–1714. Harrison 22e, pp. 1088, 1095. ALTAR randomized trial, BMJ 2022.",
+    "explanation": "**Topical estrogen appears to be a safe and potentially effective method for preventing UTI in postmenopausal women, and the AMDA UTI consensus statement for postacute and long-term care recommends considering vaginal estrogen for prevention of recurrent UTI in older women.** Declining estrogen reduces vaginal lactobacilli and increases perineal colonization with organisms such as E. coli.\n\n**A. Cranberry capsules.** The AMDA statement found that current evidence does not support cranberry products for UTI prevention in these settings.\n**B. Vaginal estrogen.** Recommended for consideration in postmenopausal women with recurrent UTI.\n**C. Vitamin C.** Its benefit remains uncertain, with a lack of evidence to recommend for or against it.\n**D. Methenamine hippurate.** Its benefit also remains uncertain in older adults.\n\nReference · Hazzard 8e, Ch. 106, pp. 1713–1714.",
     "ref": "Hazzard Ch 106 — URINARY TRACT INFECTIONS",
     "images": [],
     "topic": 8,
@@ -88957,46 +88958,46 @@
     "chapterTitle": "Urinary Tract Infections",
     "sourceType": "Hazzard practice",
     "sourceChecked": {
-      "release": "v369",
-      "route": "round5-audit",
-      "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed.",
+      "release": "v670",
+      "route": "fix70d-book-check",
+      "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 106",
       "locator": "pp. 1713–1714",
       "outcome": "VERIFIED",
-      "changedAt": "2026-11-30T07:00:00+00:00"
+      "changedAt": "2026-12-12T23:45:00+02:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Daily oral cranberry capsules.** Long-term care consensus guidelines do not support cranberry capsules for UTI prevention."
+          "body": ". Cranberry capsules.** The AMDA statement found that current evidence does not support cranberry products for UTI prevention in these settings."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Topical vaginal estrogen therapy.** Vaginal estrogen restores protective lactobacilli and reduces recurrent UTIs in postmenopausal women (pp. 1713–1714)."
+          "body": ". Vaginal estrogen.** Recommended for consideration in postmenopausal women with recurrent UTI."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Daily oral ascorbic acid.** Insufficient clinical evidence supports ascorbic acid for preventing recurrent urinary tract infections."
+          "body": ". Vitamin C.** Its benefit remains uncertain, with a lack of evidence to recommend for or against it."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Daily oral methenamine hippurate.** Methenamine hippurate lacks strong evidence in older care-home residents for prevention."
+          "body": ". Methenamine hippurate.** Its benefit also remains uncertain in older adults."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Topical vaginal estrogen is recommended for consideration to prevent recurrent UTI in postmenopausal women.** Falling estrogen after menopause reduces vaginal lactobacilli and increases perineal uropathogen colonization. Long-term antibiotic prophylaxis is avoided in care facilities because of multidrug resistance and harms.\n"
+        "text": "**Topical estrogen appears to be a safe and potentially effective method for preventing UTI in postmenopausal women, and the AMDA UTI consensus statement for postacute and long-term care recommends considering vaginal estrogen for prevention of recurrent UTI in older women.** Declining estrogen reduces vaginal lactobacilli and increases perineal colonization with organisms such as E. coli.\n"
       },
       {
         "options": [
@@ -89019,7 +89020,7 @@
         ]
       },
       {
-        "text": "\nReference · Hazzard 8e, pp. 1700, 1702, 1713–1714. Harrison 22e, pp. 1088, 1095. ALTAR randomized trial, BMJ 2022."
+        "text": "\nReference · Hazzard 8e, Ch. 106, pp. 1713–1714."
       }
     ],
     "sourceOptionOrder": true,
@@ -89577,19 +89578,19 @@
     "id": "mcq-ab9aefc361d477749238c07c",
     "sourceIndex": 1119,
     "kind": "practice",
-    "q": "A 77-year-old care-home resident has become restless over the past two days, without clear-cut delirium. She has no fever, instability, or new urinary symptoms. Staff ask whether to start antibiotics for a urinary tract infection. What is appropriate initially?",
+    "q": "A 77-year-old care-home resident has been restless for two days, without clear delirium. She has no fever, instability or new urinary symptoms, and staff ask about antibiotics for a UTI. What is the appropriate first step?",
     "o": [
-      "Begin empiric oral antibiotics now while observing her subsequent symptom response",
-      "Assess hydration and medications while actively monitoring for alternative causes",
-      "Arrange hospital transfer for intravenous antibiotics given her behavioral change",
-      "Obtain a screening urine culture and guide antibiotic therapy by its result"
+      "Start empiric oral antibiotics and watch the response",
+      "Optimize hydration, review medications and actively monitor",
+      "Transfer to hospital for intravenous antibiotics",
+      "Send a screening urine culture and treat by its result"
     ],
     "c": 1,
     "accepted": [
       1
     ],
     "t": "Hazzard",
-    "explanation": "**Manage nonspecific restlessness without delirium, fever, or urinary symptoms with active monitoring, not antibiotics.** Active monitoring tracks vital signs, ensures scheduled hydration, and reviews offending medications like diuretics or antipsychotics. Short observation does not worsen outcomes even if a UTI later develops.\n\n**A. Begin empiric oral antibiotics now.** Empiric antibiotics for isolated restlessness cause drug adverse effects and resistance without proven infection.\n**B. Hydration, medication review, active monitoring.** Checking hydration, reviewing medications, and monitoring vital signs addresses non-urinary triggers safely (p. 1705).\n**C. Hospital transfer for IV antibiotics.** Transferring a stable resident without fever or delirium risks hospital-associated complications. Urgent escalation is reserved for fever, rigors, instability, or acute delirium.\n**D. Screening urine culture for guidance.** Screening urine cultures for behavioral change often detect harmless asymptomatic bacteriuria.\n\nReference · Hazzard Ch 106 — URINARY TRACT INFECTIONS.",
+    "explanation": "**Long-term care residents with vague, nonspecific symptoms should first be observed for the evolution of symptoms, with hydration optimized, alternative diagnoses considered and medications such as antipsychotics or diuretics held where possible; this is combined into an active monitoring protocol.** A short period of observation does not lead to worse outcomes, even in those eventually proven to have UTI.\n\n**A. Empiric antibiotics.** Without warning signs or UTI criteria, empiric treatment is not recommended.\n**B. Hydration, medications, monitoring.** This is the active monitoring approach.\n**C. Hospital transfer.** Nothing suggests sepsis or a need for parenteral therapy.\n**D. Screening culture.** Screening older adults for asymptomatic bacteriuria is not recommended.\n\nReference · Hazzard 8e, Ch. 106, pp. 1699–1700, 1705.",
     "ref": "Hazzard Ch 106 — URINARY TRACT INFECTIONS",
     "images": [],
     "topic": 34,
@@ -89598,46 +89599,46 @@
     "chapterTitle": "Urinary Tract Infections",
     "sourceType": "Hazzard practice",
     "sourceChecked": {
-      "release": "v558",
-      "route": "v556-h8-option-balance",
-      "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed.",
-      "locator": "p. 1705",
+      "release": "v670",
+      "route": "fix70d-book-check",
+      "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 106",
+      "locator": "pp. 1699–1700, 1705",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-09T01:00:00+02:00"
+      "changedAt": "2026-12-12T23:45:00+02:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Begin empiric oral antibiotics now.** Empiric antibiotics for isolated restlessness cause drug adverse effects and resistance without proven infection."
+          "body": ". Empiric antibiotics.** Without warning signs or UTI criteria, empiric treatment is not recommended."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Hydration, medication review, active monitoring.** Checking hydration, reviewing medications, and monitoring vital signs addresses non-urinary triggers safely (p. 1705)."
+          "body": ". Hydration, medications, monitoring.** This is the active monitoring approach."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Hospital transfer for IV antibiotics.** Transferring a stable resident without fever or delirium risks hospital-associated complications. Urgent escalation is reserved for fever, rigors, instability, or acute delirium."
+          "body": ". Hospital transfer.** Nothing suggests sepsis or a need for parenteral therapy."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Screening urine culture for guidance.** Screening urine cultures for behavioral change often detect harmless asymptomatic bacteriuria."
+          "body": ". Screening culture.** Screening older adults for asymptomatic bacteriuria is not recommended."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Manage nonspecific restlessness without delirium, fever, or urinary symptoms with active monitoring, not antibiotics.** Active monitoring tracks vital signs, ensures scheduled hydration, and reviews offending medications like diuretics or antipsychotics. Short observation does not worsen outcomes even if a UTI later develops.\n"
+        "text": "**Long-term care residents with vague, nonspecific symptoms should first be observed for the evolution of symptoms, with hydration optimized, alternative diagnoses considered and medications such as antipsychotics or diuretics held where possible; this is combined into an active monitoring protocol.** A short period of observation does not lead to worse outcomes, even in those eventually proven to have UTI.\n"
       },
       {
         "options": [
@@ -89660,7 +89661,7 @@
         ]
       },
       {
-        "text": "\nReference · Hazzard Ch 106 — URINARY TRACT INFECTIONS."
+        "text": "\nReference · Hazzard 8e, Ch. 106, pp. 1699–1700, 1705."
       }
     ],
     "content_changed": true
@@ -90771,19 +90772,19 @@
     "id": "mcq-592065279118ed6571a88b01",
     "sourceIndex": 1132,
     "kind": "practice",
-    "q": "An 82-year-old woman without an indwelling urinary catheter is evaluated in the emergency department for acute inattention and confusion. A urine culture grows bacteria, but she has no fever, hemodynamic instability, or localizing urinary symptoms. Which initial step is most appropriate?",
+    "q": "An 82-year-old woman without a urinary catheter is seen in the emergency department with acute inattention and confusion. Her urine culture grows bacteria, but she has no fever, hemodynamic instability or urinary symptoms. What is the most appropriate first step?",
     "o": [
-      "Evaluate alternative causes of delirium and monitor her clinically.",
-      "Initiate empiric oral ciprofloxacin for a presumed urinary tract infection.",
-      "Initiate empiric oral nitrofurantoin for a presumed urinary tract infection.",
-      "Administer an initial intravenous dose of ceftriaxone for urosepsis."
+      "Evaluate other causes of delirium and monitor her",
+      "Start empiric oral ciprofloxacin for presumed UTI",
+      "Start empiric oral nitrofurantoin for presumed UTI",
+      "Give a first dose of IV ceftriaxone for urosepsis"
     ],
     "c": 0,
     "accepted": [
       0
     ],
     "t": "Hazzard",
-    "explanation": "**In nonseptic delirium with bacteriuria and no urinary symptoms, evaluate other causes and monitor clinically.** Asymptomatic bacteriuria is common in older women and frequently coexists with delirium from unrelated precipitants. Withholding antibiotics while seeking medications, dehydration, or metabolic triggers avoids worse functional recovery seen with overtreatment.\n\n**A. Evaluate delirium causes and monitor.** Clinicians first investigate medications, dehydration, and metabolic triggers while monitoring vital signs closely (pp. 1703, 1706, 1712).\n**B. Empiric oral ciprofloxacin therapy.** Empiric ciprofloxacin adds central nervous system toxicity that can worsen acute delirium. Fluoroquinolones also carry tendon rupture, dysglycemia, aortic aneurysm, and resistance risks without urinary indication.\n**C. Empiric oral nitrofurantoin therapy.** Nitrofurantoin treats symptomatic simple cystitis with dysuria or urgency rather than isolated bacteriuria. Prescribing nitrofurantoin for delirium exposes the patient to toxicity without treating the precipitant.\n**D. Intravenous ceftriaxone for urosepsis.** Intravenous ceftriaxone is unwarranted without fever, hemodynamic instability, or other signs of sepsis. Treating incidental bacteriuria in nonseptic delirium has been linked to poorer functional recovery.\n\nTrap: Positive urine cultures in confused older adults often represent coincidental asymptomatic bacteriuria.",
+    "explanation": "**Older adults are often suspected of UTI when they show nonspecific symptoms such as confusion, but unless more specific localizing signs and symptoms are present, UTI treatment should not be started; alternative causes of delirium should be considered first.** In a prospective study of delirious inpatients, treating asymptomatic UTI was associated with poorer functional recovery.\n\n**A. Other causes and monitoring.** Without localizing or systemic signs, the delirium needs its other causes sought.\n**B. Ciprofloxacin.** Treating bacteriuria without urinary signs was associated with worse functional recovery.\n**C. Nitrofurantoin.** The same applies: no localizing symptoms, no UTI treatment.\n**D. IV ceftriaxone for urosepsis.** She has no fever or instability to suggest sepsis.\n\nReference · Hazzard 8e, Ch. 106, p. 1703.",
     "ref": "Hazzard Ch 106 — URINARY TRACT INFECTIONS",
     "images": [],
     "topic": 27,
@@ -90796,46 +90797,46 @@
     ],
     "content_changed": true,
     "sourceChecked": {
-      "release": "v393",
-      "route": "audit",
-      "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed.",
-      "locator": "pp. 1703, 1706, 1712",
+      "release": "v670",
+      "route": "fix70d-book-check",
+      "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 106",
+      "locator": "p. 1703",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-02"
+      "changedAt": "2026-12-12T23:45:00+02:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Evaluate delirium causes and monitor.** Clinicians first investigate medications, dehydration, and metabolic triggers while monitoring vital signs closely (pp. 1703, 1706, 1712)."
+          "body": ". Other causes and monitoring.** Without localizing or systemic signs, the delirium needs its other causes sought."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Empiric oral ciprofloxacin therapy.** Empiric ciprofloxacin adds central nervous system toxicity that can worsen acute delirium. Fluoroquinolones also carry tendon rupture, dysglycemia, aortic aneurysm, and resistance risks without urinary indication."
+          "body": ". Ciprofloxacin.** Treating bacteriuria without urinary signs was associated with worse functional recovery."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Empiric oral nitrofurantoin therapy.** Nitrofurantoin treats symptomatic simple cystitis with dysuria or urgency rather than isolated bacteriuria. Prescribing nitrofurantoin for delirium exposes the patient to toxicity without treating the precipitant."
+          "body": ". Nitrofurantoin.** The same applies: no localizing symptoms, no UTI treatment."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Intravenous ceftriaxone for urosepsis.** Intravenous ceftriaxone is unwarranted without fever, hemodynamic instability, or other signs of sepsis. Treating incidental bacteriuria in nonseptic delirium has been linked to poorer functional recovery."
+          "body": ". IV ceftriaxone for urosepsis.** She has no fever or instability to suggest sepsis."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**In nonseptic delirium with bacteriuria and no urinary symptoms, evaluate other causes and monitor clinically.** Asymptomatic bacteriuria is common in older women and frequently coexists with delirium from unrelated precipitants. Withholding antibiotics while seeking medications, dehydration, or metabolic triggers avoids worse functional recovery seen with overtreatment.\n"
+        "text": "**Older adults are often suspected of UTI when they show nonspecific symptoms such as confusion, but unless more specific localizing signs and symptoms are present, UTI treatment should not be started; alternative causes of delirium should be considered first.** In a prospective study of delirious inpatients, treating asymptomatic UTI was associated with poorer functional recovery.\n"
       },
       {
         "options": [
@@ -90858,7 +90859,7 @@
         ]
       },
       {
-        "text": "\nTrap: Positive urine cultures in confused older adults often represent coincidental asymptomatic bacteriuria."
+        "text": "\nReference · Hazzard 8e, Ch. 106, p. 1703."
       }
     ]
   },
@@ -102350,19 +102351,19 @@
     "id": "mcq-b7b4437f160aeffe8eae6e91",
     "sourceIndex": 1258,
     "kind": "practice",
-    "q": "An 80-year-old nursing-home resident with severe Alzheimer disease has had four episodes diagnosed as UTI in six months, despite perineal hygiene measures. She receives nitrofurantoin prophylaxis at 50 mg daily. Her serum creatinine is 1.4 mg/dL and weight is 55 kg. She pulls out urinary catheters when inserted, and severe fecal incontinence frequently contaminates the perineum. Her healthcare proxy asks about prevention of recurrent UTI. Which preventive approach aligns with Hazzard?",
+    "q": "An 80-year-old nursing home resident with severe Alzheimer disease has had four episodes labeled UTI in six months despite perineal hygiene, and takes nitrofurantoin 50 mg daily as prophylaxis. Her creatinine is 1.4 mg/dL at 55 kg; she pulls out catheters and has severe fecal incontinence. Which preventive approach is appropriate?",
     "o": [
-      "Continue daily oral nitrofurantoin prophylaxis.",
-      "Switch daily oral prophylaxis to trimethoprim.",
-      "Use local vaginal estrogen for UTI prevention.",
-      "Place a chronic suprapubic catheter for drainage."
+      "Continue daily nitrofurantoin prophylaxis",
+      "Switch to daily trimethoprim prophylaxis",
+      "Use local vaginal estrogen for prevention",
+      "Place a chronic suprapubic catheter"
     ],
     "c": 2,
     "accepted": [
       2
     ],
     "t": "Hazzard",
-    "explanation": "**For recurrent UTI in older care-home women, consider vaginal estrogen and stop antibiotic suppression.** Long-term antibiotic prophylaxis increases sepsis admissions, resistance, and Clostridioides difficile infection in older adults. Her creatinine clearance of 28 mL/min is also below the 30 mL/min nitrofurantoin limit.\n\n**A. Continue daily nitrofurantoin prophylaxis.** Long-term nitrofurantoin suppression causes toxicity and fails below 30 mL/min creatinine clearance.\n**B. Switch prophylaxis to daily trimethoprim.** Switching to trimethoprim continues harmful long-term antibiotic prophylaxis in a care-home resident.\n**C. Use local vaginal estrogen.** Vaginal estrogen restores protective lactobacilli and prevents recurrent UTI without systemic antibiotic harms (pp. 1708, 1713–1714).\n**D. Place chronic suprapubic catheter.** Chronic indwelling catheters increase bacteriuria and catheter-associated UTI while risking agitation.\n\nTrap: Long-term antibiotic suppression feels protective but worsens resistance and misses low renal clearance.",
+    "explanation": "**Prolonged suppressive antimicrobial therapy should generally be avoided in older adults, and the AMDA consensus argues against long-term antibiotic prophylaxis in postacute and long-term care because of multidrug-resistant organisms; vaginal estrogen is recommended for consideration instead.** Nitrofurantoin should also be avoided with a creatinine clearance below 30 mL/min (hers is about 28) and for long-term suppression.\n\n**A. Continue nitrofurantoin.** Long-term suppression is discouraged, and her clearance is below 30 mL/min.\n**B. Daily trimethoprim.** Changing drugs keeps long-term antibiotic prophylaxis, which is argued against in these settings.\n**C. Vaginal estrogen.** Recommended for consideration to prevent recurrent UTI in older women.\n**D. Suprapubic catheter.** Catheters increase infection risk, and evidence does not support suprapubic catheters to prevent bacteriuria.\n\nReference · Hazzard 8e, Ch. 106, pp. 1708, 1713–1714.",
     "ref": "Hazzard Ch 106 — URINARY TRACT INFECTIONS",
     "images": [],
     "topic": 27,
@@ -102372,46 +102373,46 @@
     "sourceType": "Hazzard practice",
     "topics": [],
     "sourceChecked": {
-      "release": "v369",
-      "route": "round5-audit",
-      "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed.",
+      "release": "v670",
+      "route": "fix70d-book-check",
+      "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 106",
       "locator": "pp. 1708, 1713–1714",
       "outcome": "VERIFIED",
-      "changedAt": "2026-11-30T07:00:00+00:00"
+      "changedAt": "2026-12-12T23:45:00+02:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Continue daily nitrofurantoin prophylaxis.** Long-term nitrofurantoin suppression causes toxicity and fails below 30 mL/min creatinine clearance."
+          "body": ". Continue nitrofurantoin.** Long-term suppression is discouraged, and her clearance is below 30 mL/min."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Switch prophylaxis to daily trimethoprim.** Switching to trimethoprim continues harmful long-term antibiotic prophylaxis in a care-home resident."
+          "body": ". Daily trimethoprim.** Changing drugs keeps long-term antibiotic prophylaxis, which is argued against in these settings."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Use local vaginal estrogen.** Vaginal estrogen restores protective lactobacilli and prevents recurrent UTI without systemic antibiotic harms (pp. 1708, 1713–1714)."
+          "body": ". Vaginal estrogen.** Recommended for consideration to prevent recurrent UTI in older women."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Place chronic suprapubic catheter.** Chronic indwelling catheters increase bacteriuria and catheter-associated UTI while risking agitation."
+          "body": ". Suprapubic catheter.** Catheters increase infection risk, and evidence does not support suprapubic catheters to prevent bacteriuria."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**For recurrent UTI in older care-home women, consider vaginal estrogen and stop antibiotic suppression.** Long-term antibiotic prophylaxis increases sepsis admissions, resistance, and Clostridioides difficile infection in older adults. Her creatinine clearance of 28 mL/min is also below the 30 mL/min nitrofurantoin limit.\n"
+        "text": "**Prolonged suppressive antimicrobial therapy should generally be avoided in older adults, and the AMDA consensus argues against long-term antibiotic prophylaxis in postacute and long-term care because of multidrug-resistant organisms; vaginal estrogen is recommended for consideration instead.** Nitrofurantoin should also be avoided with a creatinine clearance below 30 mL/min (hers is about 28) and for long-term suppression.\n"
       },
       {
         "options": [
@@ -102434,7 +102435,7 @@
         ]
       },
       {
-        "text": "\nTrap: Long-term antibiotic suppression feels protective but worsens resistance and misses low renal clearance."
+        "text": "\nReference · Hazzard 8e, Ch. 106, pp. 1708, 1713–1714."
       }
     ],
     "content_changed": true
@@ -105567,19 +105568,19 @@
     "id": "mcq-755516e250bdebb7ab0dc8a0",
     "sourceIndex": 1293,
     "kind": "practice",
-    "q": "An 86-year-old woman with advanced dementia in a memory-care unit has been treated for three presumed UTIs in four months. Each culture was prompted by strong-smelling urine. The latest culture grows more than 100,000 E. coli susceptible to all tested antibiotics. She has no fever, dysuria, or behavioral change. Her goals emphasize comfort. Which response to the staff's request for antibiotics follows Hazzard?",
+    "q": "An 86-year-old woman with advanced dementia in memory care has been treated for three presumed UTIs in four months, each culture prompted by strong-smelling urine. The latest culture grows more than 100,000 CFU/mL of fully susceptible E. coli. She has no fever, dysuria or behavioral change, and her goals emphasize comfort. How should the staff's request for antibiotics be answered?",
     "o": [
-      "Start daily nitrofurantoin prophylaxis to prevent further episodes in this resident",
-      "Prescribe a five-day course of oral cephalexin targeted to the susceptible isolate",
-      "Explain asymptomatic bacteriuria to the staff and withhold antibiotic treatment",
-      "Obtain a urinalysis and initiate antibiotics if significant pyuria is present"
+      "Start daily nitrofurantoin prophylaxis for prevention",
+      "Give a five-day course of oral cephalexin",
+      "Explain asymptomatic bacteriuria; give no antibiotics",
+      "Check a urinalysis and treat if pyuria is present"
     ],
     "c": 2,
     "accepted": [
       2
     ],
     "t": "Hazzard",
-    "explanation": "**Urine odor alone is not a UTI symptom, and odor-triggered cultures represent asymptomatic bacteriuria.** Urine odor changes commonly reflect mild dehydration, diet, or medications and do not justify culturing or treating. Asymptomatic bacteriuria affects up to half of long-term care residents and should never count as recurrent UTI.\n\n**A. Start daily nitrofurantoin prophylaxis.** Odor-triggered positive cultures represent asymptomatic bacteriuria rather than true recurrent urinary infections. Long-term nitrofurantoin prophylaxis is avoided in older adults due to pulmonary and hepatic toxicity.\n**B. Targeted five-day oral cephalexin.** Antibiotic susceptibility only guides treatment when localizing or systemic infection symptoms are present.\n**C. Educate staff and withhold antibiotics.** Educating staff stops repeated odor-triggered cultures and aligns care with her comfort goals (pp. 1699, 1701–1702, 1705, 1713–1714).\n**D. Treat if urinalysis shows pyuria.** Pyuria commonly accompanies asymptomatic bacteriuria in long-term care residents and never confirms UTI.\n\nTrap: Strong urine odor alone still represents asymptomatic bacteriuria needing no antibiotic treatment.",
+    "explanation": "**A change in the character of the urine is not sufficient to indicate a UTI and may instead reflect mild dehydration or changes in diet or medication; bacteriuria without genitourinary signs or symptoms is asymptomatic bacteriuria and should not be treated.** Educating staff about this is part of antimicrobial stewardship in long-term care.\n\n**A. Nitrofurantoin prophylaxis.** Long-term antibiotic prophylaxis is argued against in these settings.\n**B. Cephalexin course.** A susceptible isolate without symptoms is still asymptomatic bacteriuria.\n**C. Explain and withhold.** Odor alone is not a UTI symptom, and the bacteriuria needs no treatment.\n**D. Urinalysis for pyuria.** Asymptomatic bacteriuria occurs with or without pyuria; pyuria does not change the decision.\n\nReference · Hazzard 8e, Ch. 106, pp. 1699–1702, 1705, 1713–1714.",
     "ref": "Hazzard Ch 106 — URINARY TRACT INFECTIONS",
     "images": [],
     "topic": 27,
@@ -105589,46 +105590,46 @@
     "sourceType": "Hazzard practice",
     "topics": [],
     "sourceChecked": {
-      "release": "v369",
-      "route": "round5-audit",
-      "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed.",
-      "locator": "pp. 1699, 1701–1702, 1705, 1713–1714",
+      "release": "v670",
+      "route": "fix70d-book-check",
+      "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 106",
+      "locator": "pp. 1699–1702, 1705, 1713–1714",
       "outcome": "VERIFIED",
-      "changedAt": "2026-11-30T07:00:00+00:00"
+      "changedAt": "2026-12-12T23:45:00+02:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Start daily nitrofurantoin prophylaxis.** Odor-triggered positive cultures represent asymptomatic bacteriuria rather than true recurrent urinary infections. Long-term nitrofurantoin prophylaxis is avoided in older adults due to pulmonary and hepatic toxicity."
+          "body": ". Nitrofurantoin prophylaxis.** Long-term antibiotic prophylaxis is argued against in these settings."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Targeted five-day oral cephalexin.** Antibiotic susceptibility only guides treatment when localizing or systemic infection symptoms are present."
+          "body": ". Cephalexin course.** A susceptible isolate without symptoms is still asymptomatic bacteriuria."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Educate staff and withhold antibiotics.** Educating staff stops repeated odor-triggered cultures and aligns care with her comfort goals (pp. 1699, 1701–1702, 1705, 1713–1714)."
+          "body": ". Explain and withhold.** Odor alone is not a UTI symptom, and the bacteriuria needs no treatment."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Treat if urinalysis shows pyuria.** Pyuria commonly accompanies asymptomatic bacteriuria in long-term care residents and never confirms UTI."
+          "body": ". Urinalysis for pyuria.** Asymptomatic bacteriuria occurs with or without pyuria; pyuria does not change the decision."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Urine odor alone is not a UTI symptom, and odor-triggered cultures represent asymptomatic bacteriuria.** Urine odor changes commonly reflect mild dehydration, diet, or medications and do not justify culturing or treating. Asymptomatic bacteriuria affects up to half of long-term care residents and should never count as recurrent UTI.\n"
+        "text": "**A change in the character of the urine is not sufficient to indicate a UTI and may instead reflect mild dehydration or changes in diet or medication; bacteriuria without genitourinary signs or symptoms is asymptomatic bacteriuria and should not be treated.** Educating staff about this is part of antimicrobial stewardship in long-term care.\n"
       },
       {
         "options": [
@@ -105651,7 +105652,7 @@
         ]
       },
       {
-        "text": "\nTrap: Strong urine odor alone still represents asymptomatic bacteriuria needing no antibiotic treatment."
+        "text": "\nReference · Hazzard 8e, Ch. 106, pp. 1699–1702, 1705, 1713–1714."
       }
     ],
     "content_changed": true
@@ -117929,19 +117930,19 @@
     "id": "mcq-23a61772b0cd1bc99b5f93d6",
     "sourceIndex": 1427,
     "kind": "practice",
-    "q": "An 83-year-old woman with diabetes and hypertension is hospitalized for heart failure. A urine culture grows 100,000 CFU/mL of E. coli. She is cognitively intact, afebrile, and has no urinary symptoms. Admission medications are metformin, lisinopril, and furosemide. Discharge is being planned, with no invasive urologic procedure planned. How should the bacteriuria be managed?",
+    "q": "An 83-year-old woman with diabetes and hypertension is hospitalized for heart failure. A urine culture grows 100,000 CFU/mL of E. coli. She is cognitively intact, afebrile and has no urinary symptoms, and no urologic procedure is planned. How should the bacteriuria be managed?",
     "o": [
-      "Withhold antibiotics and monitor for new symptoms",
-      "Prescribe a five-day course of oral nitrofurantoin",
-      "Administer oral ciprofloxacin prior to her discharge",
-      "Repeat a catheterized culture after starting TMP-SMX"
+      "Withhold antibiotics and monitor for symptoms",
+      "Give a five-day course of nitrofurantoin",
+      "Give oral ciprofloxacin before discharge",
+      "Start TMP-SMX and repeat a catheter culture"
     ],
     "c": 0,
     "accepted": [
       0
     ],
     "t": "Hazzard",
-    "explanation": "**Diabetes increases asymptomatic bacteriuria prevalence but is not an indication for antibiotic treatment.** Randomized trials in older adults show no morbidity or mortality benefit from treating asymptomatic bacteriuria. Antibiotics are withheld here because she has no urinary symptoms and no mucosa-traumatizing urologic procedure planned.\n\n**A. Withhold antibiotics and monitor symptoms.** Asymptomatic bacteriuria in a patient with diabetes requires neither antibiotics nor repeat urine cultures (pp. 1702–1703).\n**B. Five-day course of oral nitrofurantoin.** Nitrofurantoin treats symptomatic acute simple cystitis rather than incidental bacteriuria without bladder symptoms.\n**C. Oral ciprofloxacin before hospital discharge.** Ciprofloxacin treats no clinical syndrome here and introduces tendon, dysglycemia, and resistance harms.\n**D. Catheterized culture after starting TMP-SMX.** Empiric trimethoprim-sulfamethoxazole and repeat catheterization are both unnecessary and risk instrumentation injury. Combining trimethoprim-sulfamethoxazole with lisinopril also increases hyperkalemia risk if renal function declines.\n\nTrap: Diabetes seems like an exception, yet asymptomatic bacteriuria still requires no antibiotic treatment.",
+    "explanation": "**Screening for or treatment of asymptomatic bacteriuria is not recommended in older adults, including those with diabetes; the only setting where it is recommended is before endoscopic urologic procedures associated with mucosal trauma.**\n\n**A. Withhold and monitor.** Diabetes does not change the recommendation not to treat.\n**B. Nitrofurantoin course.** There is no indication to treat asymptomatic bacteriuria here.\n**C. Ciprofloxacin before discharge.** Treatment brings side effects and resistance without benefit.\n**D. TMP-SMX and repeat culture.** Treating and re-culturing still pursues asymptomatic bacteriuria.\n\nReference · Hazzard 8e, Ch. 106, pp. 1702–1703, Table 106-2.",
     "ref": "Hazzard Ch 106 — URINARY TRACT INFECTIONS",
     "images": [],
     "topic": 27,
@@ -117951,46 +117952,46 @@
     "sourceType": "Hazzard practice",
     "topics": [],
     "sourceChecked": {
-      "release": "v369",
-      "route": "round5-audit",
-      "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed.",
+      "release": "v670",
+      "route": "fix70d-book-check",
+      "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 106",
       "locator": "pp. 1702–1703, Table 106-2",
       "outcome": "VERIFIED",
-      "changedAt": "2026-11-30T07:00:00+00:00"
+      "changedAt": "2026-12-12T23:45:00+02:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Withhold antibiotics and monitor symptoms.** Asymptomatic bacteriuria in a patient with diabetes requires neither antibiotics nor repeat urine cultures (pp. 1702–1703)."
+          "body": ". Withhold and monitor.** Diabetes does not change the recommendation not to treat."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Five-day course of oral nitrofurantoin.** Nitrofurantoin treats symptomatic acute simple cystitis rather than incidental bacteriuria without bladder symptoms."
+          "body": ". Nitrofurantoin course.** There is no indication to treat asymptomatic bacteriuria here."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Oral ciprofloxacin before hospital discharge.** Ciprofloxacin treats no clinical syndrome here and introduces tendon, dysglycemia, and resistance harms."
+          "body": ". Ciprofloxacin before discharge.** Treatment brings side effects and resistance without benefit."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Catheterized culture after starting TMP-SMX.** Empiric trimethoprim-sulfamethoxazole and repeat catheterization are both unnecessary and risk instrumentation injury. Combining trimethoprim-sulfamethoxazole with lisinopril also increases hyperkalemia risk if renal function declines."
+          "body": ". TMP-SMX and repeat culture.** Treating and re-culturing still pursues asymptomatic bacteriuria."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Diabetes increases asymptomatic bacteriuria prevalence but is not an indication for antibiotic treatment.** Randomized trials in older adults show no morbidity or mortality benefit from treating asymptomatic bacteriuria. Antibiotics are withheld here because she has no urinary symptoms and no mucosa-traumatizing urologic procedure planned.\n"
+        "text": "**Screening for or treatment of asymptomatic bacteriuria is not recommended in older adults, including those with diabetes; the only setting where it is recommended is before endoscopic urologic procedures associated with mucosal trauma.**\n"
       },
       {
         "options": [
@@ -118013,7 +118014,7 @@
         ]
       },
       {
-        "text": "\nTrap: Diabetes seems like an exception, yet asymptomatic bacteriuria still requires no antibiotic treatment."
+        "text": "\nReference · Hazzard 8e, Ch. 106, pp. 1702–1703, Table 106-2."
       }
     ],
     "sourceOptionOrder": true,
@@ -125121,19 +125122,19 @@
     "id": "mcq-62c2996ec9157c895f6f9d31",
     "sourceIndex": 1505,
     "kind": "practice",
-    "q": "An 84-year-old woman has dysuria and urinary frequency without fever, flank pain, or systemic symptoms. Creatinine clearance is 42 mL/min. Urine culture grows E. coli susceptible to nitrofurantoin, ciprofloxacin, and amoxicillin-clavulanate but resistant to TMP-SMX. Which oral agent is the appropriate first-line choice for acute simple cystitis according to Hazzard?",
+    "q": "An 84-year-old woman has dysuria and frequency without fever, flank pain or systemic symptoms. Creatinine clearance is 42 mL/min. The urine grows E. coli susceptible to nitrofurantoin, ciprofloxacin and amoxicillin–clavulanate but resistant to TMP-SMX. Which oral agent is the right first choice?",
     "o": [
-      "Ciprofloxacin as first-line treatment based on culture susceptibility",
-      "Nitrofurantoin as first-line treatment based on culture susceptibility",
-      "TMP-SMX as first-line treatment based on the clinical diagnosis",
-      "Amoxicillin-clavulanate as first-line treatment based on culture susceptibility"
+      "Ciprofloxacin",
+      "Nitrofurantoin",
+      "TMP-SMX",
+      "Amoxicillin–clavulanate"
     ],
     "c": 1,
     "accepted": [
       1
     ],
     "t": "Hazzard",
-    "explanation": "**Nitrofurantoin is first-line for simple cystitis when creatinine clearance is at least 30 mL/min.** Oral trimethoprim-sulfamethoxazole is another first-line option when susceptible, whereas fluoroquinolones and oral beta-lactams are second-line. Nitrofurantoin is avoided below 30 mL/min and for chronic suppression because of pulmonary, hepatic, and nerve toxicity.\n\n**A. First-line ciprofloxacin by susceptibility.** Culture susceptibility does not make ciprofloxacin first-line for uncomplicated acute simple cystitis. Fluoroquinolones are reserved because of resistance, tendon rupture, QT prolongation, dysglycemia, and neuropathy.\n**B. First-line nitrofurantoin by susceptibility.** Nitrofurantoin is first-line, active against this isolate, and safe at 42 mL/min clearance (pp. 1708–1709).\n**C. Empiric TMP-SMX despite resistance.** Trimethoprim-sulfamethoxazole is inappropriate because the isolated pathogen already shows documented resistance.\n**D. First-line amoxicillin-clavulanate by susceptibility.** Oral beta-lactams are second-line cystitis agents used when preferred first-line drugs cannot be given.\n\nTrap: Culture susceptibility to ciprofloxacin never makes a fluoroquinolone preferable over first-line nitrofurantoin.",
+    "explanation": "**For acute simple cystitis, first-line treatment is nitrofurantoin (100 mg twice daily for 5 days) or TMP-SMX; nitrofurantoin remains a good option in older adults with a creatinine clearance of 30 mL/min or more and has consistently low resistance in E. coli.** Amoxicillin–clavulanate and fluoroquinolones are second-line.\n\n**A. Ciprofloxacin.** Fluoroquinolones are no longer first-line for simple cystitis because of resistance and side effects.\n**B. Nitrofurantoin.** First-line, susceptible and usable at a creatinine clearance of 42 mL/min.\n**C. TMP-SMX.** First-line in general, but this isolate is resistant.\n**D. Amoxicillin–clavulanate.** A second-line agent for simple cystitis.\n\nReference · Hazzard 8e, Ch. 106, pp. 1708–1709, Table 106-6.",
     "ref": "Hazzard Ch 106 — URINARY TRACT INFECTIONS",
     "images": [],
     "topic": 27,
@@ -125143,46 +125144,46 @@
     "sourceType": "Hazzard practice",
     "topics": [],
     "sourceChecked": {
-      "release": "v435",
-      "route": "section-I-recheck",
-      "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed.",
-      "locator": "pp. 1708–1709",
+      "release": "v670",
+      "route": "fix70d-book-check",
+      "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 106",
+      "locator": "pp. 1708–1709, Table 106-6",
       "outcome": "VERIFIED",
-      "changedAt": "2026-10-10T21:50:07.469320+03:00"
+      "changedAt": "2026-12-12T23:45:00+02:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". First-line ciprofloxacin by susceptibility.** Culture susceptibility does not make ciprofloxacin first-line for uncomplicated acute simple cystitis. Fluoroquinolones are reserved because of resistance, tendon rupture, QT prolongation, dysglycemia, and neuropathy."
+          "body": ". Ciprofloxacin.** Fluoroquinolones are no longer first-line for simple cystitis because of resistance and side effects."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". First-line nitrofurantoin by susceptibility.** Nitrofurantoin is first-line, active against this isolate, and safe at 42 mL/min clearance (pp. 1708–1709)."
+          "body": ". Nitrofurantoin.** First-line, susceptible and usable at a creatinine clearance of 42 mL/min."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Empiric TMP-SMX despite resistance.** Trimethoprim-sulfamethoxazole is inappropriate because the isolated pathogen already shows documented resistance."
+          "body": ". TMP-SMX.** First-line in general, but this isolate is resistant."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". First-line amoxicillin-clavulanate by susceptibility.** Oral beta-lactams are second-line cystitis agents used when preferred first-line drugs cannot be given."
+          "body": ". Amoxicillin–clavulanate.** A second-line agent for simple cystitis."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Nitrofurantoin is first-line for simple cystitis when creatinine clearance is at least 30 mL/min.** Oral trimethoprim-sulfamethoxazole is another first-line option when susceptible, whereas fluoroquinolones and oral beta-lactams are second-line. Nitrofurantoin is avoided below 30 mL/min and for chronic suppression because of pulmonary, hepatic, and nerve toxicity.\n"
+        "text": "**For acute simple cystitis, first-line treatment is nitrofurantoin (100 mg twice daily for 5 days) or TMP-SMX; nitrofurantoin remains a good option in older adults with a creatinine clearance of 30 mL/min or more and has consistently low resistance in E. coli.** Amoxicillin–clavulanate and fluoroquinolones are second-line.\n"
       },
       {
         "options": [
@@ -125205,9 +125206,10 @@
         ]
       },
       {
-        "text": "\nTrap: Culture susceptibility to ciprofloxacin never makes a fluoroquinolone preferable over first-line nitrofurantoin."
+        "text": "\nReference · Hazzard 8e, Ch. 106, pp. 1708–1709, Table 106-6."
       }
-    ]
+    ],
+    "content_changed": true
   },
   {
     "id": "mcq-7ff91cbaabdeca004df817ed",
@@ -132118,19 +132120,19 @@
     "id": "mcq-ef72d8a2731f53286bfe7338",
     "sourceIndex": 1581,
     "kind": "practice",
-    "q": "An older female care-home resident without a urinary catheter develops new delirium. She is hemodynamically stable and has no fever or localizing urinary symptoms. A urine culture is positive, and no invasive urologic procedure is planned. Which approach is consistent with Hazzard?",
+    "q": "An older care-home resident without a urinary catheter develops new confusion. She is hemodynamically stable without fever or urinary symptoms. A urine culture is positive, and no urologic procedure is planned. Which approach is appropriate?",
     "o": [
-      "Begin an empiric course of oral ciprofloxacin",
-      "Administer parenteral ceftriaxone immediately",
-      "Prescribe a five-day course of nitrofurantoin",
-      "Assess other causes and monitor her condition"
+      "Start empiric oral ciprofloxacin",
+      "Give parenteral ceftriaxone now",
+      "Prescribe five days of nitrofurantoin",
+      "Assess other causes and monitor her"
     ],
     "c": 3,
     "accepted": [
       3
     ],
     "t": "Hazzard",
-    "explanation": "**New delirium with bacteriuria but no fever, instability, or urinary symptoms calls for monitoring, not antibiotics.** Asymptomatic bacteriuria affects up to half of care-home residents and rarely explains isolated delirium. Clinicians should promptly evaluate medications, dehydration, metabolic derangements, and nonurinary illnesses.\n\n**A. Begin empiric oral ciprofloxacin.** Ciprofloxacin treats clinically compatible urinary infections rather than asymptomatic bacteriuria in stable residents.\n**B. Administer parenteral ceftriaxone immediately.** Parenteral ceftriaxone is unnecessary for a stable, afebrile resident without sepsis or localizing symptoms.\n**C. Prescribe five-day nitrofurantoin course.** Nitrofurantoin treats acute simple cystitis with dysuria, not isolated delirium with asymptomatic bacteriuria.\n**D. Assess other causes and monitor.** Evaluating medications, dehydration, and metabolic causes while monitoring closely avoids premature antibiotic use (pp. 1703, 1706, 1712).\n\nTrap: Positive urine cultures in delirious residents usually reflect coincidental asymptomatic bacteriuria.",
+    "explanation": "**Without warning signs and without criteria for UTI, the approach in postacute and long-term care is an active monitoring protocol, with evaluation for alternative causes; if symptoms resolve or another cause is found, no UTI treatment is needed.** Asymptomatic bacteriuria is common in residents, so a positive culture alone does not establish UTI.\n\n**A. Ciprofloxacin.** A positive culture without UTI criteria does not justify empiric treatment.\n**B. Parenteral ceftriaxone.** Immediate broad treatment is for residents with warning signs such as fever, rigors or instability.\n**C. Nitrofurantoin course.** She does not meet criteria for UTI.\n**D. Other causes and monitoring.** This is the active monitoring approach.\n\nReference · Hazzard 8e, Ch. 106, pp. 1703, 1705, 1712, Figure 106-2.",
     "ref": "Hazzard Ch 106 — URINARY TRACT INFECTIONS",
     "images": [],
     "topic": 5,
@@ -132139,46 +132141,46 @@
     "chapterTitle": "Urinary Tract Infections",
     "sourceType": "Hazzard practice",
     "sourceChecked": {
-      "release": "v369",
-      "route": "round5-audit",
-      "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed.",
-      "locator": "pp. 1703, 1706, 1712",
+      "release": "v670",
+      "route": "fix70d-book-check",
+      "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 106",
+      "locator": "pp. 1703, 1705, 1712, Figure 106-2",
       "outcome": "VERIFIED",
-      "changedAt": "2026-11-30T07:00:00+00:00"
+      "changedAt": "2026-12-12T23:45:00+02:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Begin empiric oral ciprofloxacin.** Ciprofloxacin treats clinically compatible urinary infections rather than asymptomatic bacteriuria in stable residents."
+          "body": ". Ciprofloxacin.** A positive culture without UTI criteria does not justify empiric treatment."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Administer parenteral ceftriaxone immediately.** Parenteral ceftriaxone is unnecessary for a stable, afebrile resident without sepsis or localizing symptoms."
+          "body": ". Parenteral ceftriaxone.** Immediate broad treatment is for residents with warning signs such as fever, rigors or instability."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Prescribe five-day nitrofurantoin course.** Nitrofurantoin treats acute simple cystitis with dysuria, not isolated delirium with asymptomatic bacteriuria."
+          "body": ". Nitrofurantoin course.** She does not meet criteria for UTI."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Assess other causes and monitor.** Evaluating medications, dehydration, and metabolic causes while monitoring closely avoids premature antibiotic use (pp. 1703, 1706, 1712)."
+          "body": ". Other causes and monitoring.** This is the active monitoring approach."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**New delirium with bacteriuria but no fever, instability, or urinary symptoms calls for monitoring, not antibiotics.** Asymptomatic bacteriuria affects up to half of care-home residents and rarely explains isolated delirium. Clinicians should promptly evaluate medications, dehydration, metabolic derangements, and nonurinary illnesses.\n"
+        "text": "**Without warning signs and without criteria for UTI, the approach in postacute and long-term care is an active monitoring protocol, with evaluation for alternative causes; if symptoms resolve or another cause is found, no UTI treatment is needed.** Asymptomatic bacteriuria is common in residents, so a positive culture alone does not establish UTI.\n"
       },
       {
         "options": [
@@ -132201,7 +132203,7 @@
         ]
       },
       {
-        "text": "\nTrap: Positive urine cultures in delirious residents usually reflect coincidental asymptomatic bacteriuria."
+        "text": "\nReference · Hazzard 8e, Ch. 106, pp. 1703, 1705, 1712, Figure 106-2."
       }
     ],
     "content_changed": true
@@ -157319,19 +157321,19 @@
     "id": "mcq-b6e84b32a0968f1e817d7d23",
     "sourceIndex": 1856,
     "kind": "practice",
-    "q": "An older woman requires treatment for a complicated urinary tract infection. In Hazzard Table 106-6, which of the following is identified as an oral option for empiric treatment, subject to local resistance and adverse-effect considerations?",
+    "q": "An 80-year-old woman needs empiric oral treatment for a complicated urinary tract infection. Which oral antibiotic is recommended for this purpose?",
     "o": [
-      "Ciprofloxacin.",
-      "Nitrofurantoin.",
-      "Fosfomycin.",
-      "Amoxicillin/clavulanate."
+      "Ciprofloxacin",
+      "Nitrofurantoin",
+      "Fosfomycin",
+      "Amoxicillin–clavulanate"
     ],
     "c": 0,
     "accepted": [
       0
     ],
     "t": "Hazzard",
-    "explanation": "**Ciprofloxacin is the oral empiric option for complicated UTI because it penetrates renal tissue.** Empiric fluoroquinolones are avoided if local resistance exceeds 10% unless preceded by parenteral ceftriaxone or ertapenem. Prior cultures, recent fluoroquinolone exposure, and sepsis also guide selection.\n\n**A. Ciprofloxacin oral empiric option.** Ciprofloxacin reaches therapeutic renal tissue levels for complicated UTI treatment (pp. 1709, 1711). Prescribers still weigh local resistance and tendon, nerve, aortic, and Clostridioides difficile risks.\n**B. Nitrofurantoin oral urinary agent.** Nitrofurantoin concentrates in bladder urine without reaching adequate renal tissue levels.\n**C. Fosfomycin single oral dose.** Single-dose fosfomycin targets acute simple cystitis and lacks adequate renal tissue penetration.\n**D. Amoxicillin/clavulanate oral beta-lactam.** Oral beta-lactams are less effective than fluoroquinolones for complicated UTI. Amoxicillin/clavulanate requires an initial parenteral dose if used when alternatives fail.\n\nReference · Hazzard 8e, pp. 1709, 1711–1712, Table 106-6. Harrison 22e, pp. 1093–1094. IDSA complicated UTI guideline, 2025.",
+    "explanation": "**Ciprofloxacin is the only oral antibiotic recommended for empiric treatment of complicated UTI, although its use is limited by rising resistance and significant side effects.** Where local resistance exceeds 10%, an initial dose of a long-acting parenteral agent should precede it.\n\n**A. Ciprofloxacin.** The only oral agent recommended for empiric treatment of complicated UTI.\n**B. Nitrofurantoin.** Not appropriate for complicated UTI because of inadequate renal penetration.\n**C. Fosfomycin.** Not recommended for complicated UTI.\n**D. Amoxicillin–clavulanate.** Avoided in complicated UTI; if used, it should follow appropriate parenteral therapy.\n\nReference · Hazzard 8e, Ch. 106, pp. 1709, 1711, Table 106-6.",
     "ref": "Hazzard 8e, chapter 106, pp. 1709, 1711.",
     "images": [],
     "topic": 8,
@@ -157341,46 +157343,46 @@
     "sourceType": "Hazzard practice",
     "label": "Source: Hazzard 8e · pp. 1709, 1711",
     "sourceChecked": {
-      "release": "v369",
-      "route": "round5-audit",
-      "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed.",
+      "release": "v670",
+      "route": "fix70d-book-check",
+      "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 106",
       "locator": "pp. 1709, 1711, Table 106-6",
       "outcome": "VERIFIED",
-      "changedAt": "2026-11-30T07:00:00+00:00"
+      "changedAt": "2026-12-12T23:45:00+02:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Ciprofloxacin oral empiric option.** Ciprofloxacin reaches therapeutic renal tissue levels for complicated UTI treatment (pp. 1709, 1711). Prescribers still weigh local resistance and tendon, nerve, aortic, and Clostridioides difficile risks."
+          "body": ". Ciprofloxacin.** The only oral agent recommended for empiric treatment of complicated UTI."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Nitrofurantoin oral urinary agent.** Nitrofurantoin concentrates in bladder urine without reaching adequate renal tissue levels."
+          "body": ". Nitrofurantoin.** Not appropriate for complicated UTI because of inadequate renal penetration."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Fosfomycin single oral dose.** Single-dose fosfomycin targets acute simple cystitis and lacks adequate renal tissue penetration."
+          "body": ". Fosfomycin.** Not recommended for complicated UTI."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Amoxicillin/clavulanate oral beta-lactam.** Oral beta-lactams are less effective than fluoroquinolones for complicated UTI. Amoxicillin/clavulanate requires an initial parenteral dose if used when alternatives fail."
+          "body": ". Amoxicillin–clavulanate.** Avoided in complicated UTI; if used, it should follow appropriate parenteral therapy."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Ciprofloxacin is the oral empiric option for complicated UTI because it penetrates renal tissue.** Empiric fluoroquinolones are avoided if local resistance exceeds 10% unless preceded by parenteral ceftriaxone or ertapenem. Prior cultures, recent fluoroquinolone exposure, and sepsis also guide selection.\n"
+        "text": "**Ciprofloxacin is the only oral antibiotic recommended for empiric treatment of complicated UTI, although its use is limited by rising resistance and significant side effects.** Where local resistance exceeds 10%, an initial dose of a long-acting parenteral agent should precede it.\n"
       },
       {
         "options": [
@@ -157403,7 +157405,7 @@
         ]
       },
       {
-        "text": "\nReference · Hazzard 8e, pp. 1709, 1711–1712, Table 106-6. Harrison 22e, pp. 1093–1094. IDSA complicated UTI guideline, 2025."
+        "text": "\nReference · Hazzard 8e, Ch. 106, pp. 1709, 1711, Table 106-6."
       }
     ],
     "content_changed": true
@@ -157870,19 +157872,19 @@
     "id": "mcq-09535b884d302be802aece78",
     "sourceIndex": 1862,
     "kind": "practice",
-    "q": "A 76-year-old man with stage 3b chronic kidney disease (eGFR 42 mL/min/1.73 m²) and diabetes has asymptomatic bacteriuria with 100,000 CFU/mL of E. coli discovered during preoperative evaluation for cataract surgery. Urinalysis shows 10–20 WBC per high-power field and no nitrites. He has no dysuria, urgency, or fever. Which management approach fits Hazzard?",
+    "q": "A 76-year-old man with diabetes and an eGFR of 42 mL/min/1.73 m² is found to have 100,000 CFU/mL of E. coli on preoperative testing before cataract surgery. Urinalysis shows 10–20 WBC/hpf. He has no dysuria, urgency or fever. What is the appropriate management?",
     "o": [
-      "Prescribe a course of ciprofloxacin.",
-      "Prescribe a course of nitrofurantoin.",
-      "Withhold antimicrobial treatment.",
-      "Postpone cataract surgery pending a negative culture."
+      "Prescribe a course of ciprofloxacin",
+      "Prescribe a course of nitrofurantoin",
+      "No antibiotic treatment",
+      "Postpone surgery until the culture is negative"
     ],
     "c": 2,
     "accepted": [
       2
     ],
     "t": "Hazzard",
-    "explanation": "**Asymptomatic bacteriuria found before nonurologic surgery requires neither antimicrobial treatment nor surgical delay.** Screening and treatment are not recommended in patients with diabetes or before elective nonurologic operations like cataract surgery. Urinary pyuria does not convert asymptomatic bacteriuria into a urinary tract infection without localizing symptoms.\n\n**A. Prescribe oral ciprofloxacin.** Eradicating asymptomatic bacteriuria before nonurologic surgery provides zero benefit and adds fluoroquinolone harms. Ciprofloxacin increases antimicrobial resistance, tendon injury, dysglycemia, and central nervous system adverse effects.\n**B. Prescribe oral nitrofurantoin.** Pyuria without dysuria or frequency does not justify treating asymptomatic bacteriuria with nitrofurantoin. Although safe at an eGFR of 42 mL/min, nitrofurantoin is reserved for symptomatic cystitis.\n**C. Withhold antimicrobial treatment.** Diabetes, stage 3b kidney disease, and asymptomatic pyuria are not indications for antibiotics (pp. 1702–1703).\n**D. Postpone surgery for negative culture.** Sterile urine is unnecessary before cataract surgery or other elective nonurologic operations. Preprocedure cultures and targeted prophylaxis apply only to mucosa-traumatizing endoscopic urologic procedures.\n\nTrap: Positive preoperative cultures before nonurologic surgery never justify antibiotics or delaying the operation.",
+    "explanation": "**Screening for or treatment of asymptomatic bacteriuria is not recommended in patients with diabetes or those undergoing elective nonurologic surgery; asymptomatic bacteriuria occurs with or without pyuria.**\n\n**A. Ciprofloxacin.** Treating asymptomatic bacteriuria before nonurologic surgery is not recommended.\n**B. Nitrofurantoin.** Likewise not indicated.\n**C. No treatment.** Neither his diabetes nor the planned cataract surgery is an indication.\n**D. Postpone surgery.** Asymptomatic bacteriuria is no reason to delay nonurologic surgery.\n\nReference · Hazzard 8e, Ch. 106, pp. 1700–1701, 1703, Table 106-2.",
     "ref": "Hazzard Ch 106 — URINARY TRACT INFECTIONS",
     "images": [],
     "topic": 27,
@@ -157892,46 +157894,46 @@
     "sourceType": "Hazzard practice",
     "topics": [],
     "sourceChecked": {
-      "release": "v369",
-      "route": "round5-audit",
-      "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed.",
-      "locator": "pp. 1702–1703, Table 106-2",
+      "release": "v670",
+      "route": "fix70d-book-check",
+      "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 106",
+      "locator": "pp. 1700–1701, 1703, Table 106-2",
       "outcome": "VERIFIED",
-      "changedAt": "2026-11-30T07:00:00+00:00"
+      "changedAt": "2026-12-12T23:45:00+02:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Prescribe oral ciprofloxacin.** Eradicating asymptomatic bacteriuria before nonurologic surgery provides zero benefit and adds fluoroquinolone harms. Ciprofloxacin increases antimicrobial resistance, tendon injury, dysglycemia, and central nervous system adverse effects."
+          "body": ". Ciprofloxacin.** Treating asymptomatic bacteriuria before nonurologic surgery is not recommended."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Prescribe oral nitrofurantoin.** Pyuria without dysuria or frequency does not justify treating asymptomatic bacteriuria with nitrofurantoin. Although safe at an eGFR of 42 mL/min, nitrofurantoin is reserved for symptomatic cystitis."
+          "body": ". Nitrofurantoin.** Likewise not indicated."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Withhold antimicrobial treatment.** Diabetes, stage 3b kidney disease, and asymptomatic pyuria are not indications for antibiotics (pp. 1702–1703)."
+          "body": ". No treatment.** Neither his diabetes nor the planned cataract surgery is an indication."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Postpone surgery for negative culture.** Sterile urine is unnecessary before cataract surgery or other elective nonurologic operations. Preprocedure cultures and targeted prophylaxis apply only to mucosa-traumatizing endoscopic urologic procedures."
+          "body": ". Postpone surgery.** Asymptomatic bacteriuria is no reason to delay nonurologic surgery."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Asymptomatic bacteriuria found before nonurologic surgery requires neither antimicrobial treatment nor surgical delay.** Screening and treatment are not recommended in patients with diabetes or before elective nonurologic operations like cataract surgery. Urinary pyuria does not convert asymptomatic bacteriuria into a urinary tract infection without localizing symptoms.\n"
+        "text": "**Screening for or treatment of asymptomatic bacteriuria is not recommended in patients with diabetes or those undergoing elective nonurologic surgery; asymptomatic bacteriuria occurs with or without pyuria.**\n"
       },
       {
         "options": [
@@ -157954,9 +157956,10 @@
         ]
       },
       {
-        "text": "\nTrap: Positive preoperative cultures before nonurologic surgery never justify antibiotics or delaying the operation."
+        "text": "\nReference · Hazzard 8e, Ch. 106, pp. 1700–1701, 1703, Table 106-2."
       }
-    ]
+    ],
+    "content_changed": true
   },
   {
     "id": "mcq-133cfec5c5df3d979203abc3",
@@ -165410,19 +165413,19 @@
     "id": "mcq-0775bc1f6dd8e5408581d977",
     "sourceIndex": 1945,
     "kind": "practice",
-    "q": "An 84-year-old man with an indwelling urinary catheter is hospitalized with complicated UTI and suspected sepsis. Blood and urine cultures are pending, and he has no drug allergies. Which empiric antimicrobial regimen is most appropriate initially?",
+    "q": "An 84-year-old man with an indwelling urinary catheter is hospitalized with a complicated UTI and suspected sepsis. Blood and urine cultures are pending, and he has no drug allergies. Which initial regimen is most appropriate?",
     "o": [
-      "Oral nitrofurantoin with clinical monitoring",
-      "Intravenous gentamicin with clinical monitoring",
-      "Intravenous ceftriaxone with clinical monitoring",
-      "Oral amoxicillin-clavulanate with clinical monitoring"
+      "Oral nitrofurantoin",
+      "IV gentamicin",
+      "IV ceftriaxone",
+      "Oral amoxicillin–clavulanate"
     ],
     "c": 2,
     "accepted": [
       2
     ],
     "t": "Hazzard",
-    "explanation": "**Catheterized patients with complicated UTI and sepsis start intravenous ceftriaxone or ertapenem after cultures.** Blood and urine cultures are obtained first, and the indwelling catheter should be exchanged or removed. Empiric therapy is narrowed once culture susceptibilities return, while aminoglycosides and oral cystitis drugs are avoided initially.\n\n**A. Oral nitrofurantoin therapy.** Nitrofurantoin concentrates in bladder urine and cannot reach therapeutic blood or renal levels.\n**B. Intravenous gentamicin monotherapy.** Aminoglycosides are avoided initially because they carry higher toxicity than ceftriaxone or ertapenem. Safer third-generation cephalosporins or carbapenems are preferred initially unless prior resistance dictates otherwise.\n**C. Intravenous ceftriaxone with monitoring.** Intravenous ceftriaxone delivers reliable systemic and renal parenchymal levels with low toxicity (pp. 1709, 1711).\n**D. Oral amoxicillin-clavulanate therapy.** Oral beta-lactams are inappropriate for hospitalized patients with complicated UTI and suspected sepsis.\n\nReference · Hazzard 8e, pp. 1704, 1709, 1711, Tables 106-4, 106-6. Harrison 22e, p. 1094. IDSA complicated UTI guideline, 2025.",
+    "explanation": "**Older adults with complicated UTI and suspected sepsis should be hospitalized; for the initial parenteral dose, a long-acting agent such as ceftriaxone or ertapenem is preferred, and aminoglycosides are usually avoided because they are more toxic.** Therapy is adjusted once culture and susceptibility results are available.\n\n**A. Oral nitrofurantoin.** Inadequate renal penetration rules it out for complicated UTI.\n**B. IV gentamicin.** Aminoglycosides are usually avoided because less toxic parenteral agents exist.\n**C. IV ceftriaxone.** A long-acting parenteral agent suits initial treatment of complicated UTI with suspected sepsis.\n**D. Oral amoxicillin–clavulanate.** Oral beta-lactams are avoided in complicated UTI unless preceded by parenteral therapy.\n\nReference · Hazzard 8e, Ch. 106, pp. 1709, 1711, Table 106-6.",
     "ref": "Hazzard Ch 106 — URINARY TRACT INFECTIONS",
     "images": [],
     "topic": 27,
@@ -165432,46 +165435,46 @@
     "sourceType": "Hazzard practice",
     "topics": [],
     "sourceChecked": {
-      "release": "v369",
-      "route": "round5-audit",
-      "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed.",
+      "release": "v670",
+      "route": "fix70d-book-check",
+      "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 106",
       "locator": "pp. 1709, 1711, Table 106-6",
       "outcome": "VERIFIED",
-      "changedAt": "2026-11-30T07:00:00+00:00"
+      "changedAt": "2026-12-12T23:45:00+02:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Oral nitrofurantoin therapy.** Nitrofurantoin concentrates in bladder urine and cannot reach therapeutic blood or renal levels."
+          "body": ". Oral nitrofurantoin.** Inadequate renal penetration rules it out for complicated UTI."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Intravenous gentamicin monotherapy.** Aminoglycosides are avoided initially because they carry higher toxicity than ceftriaxone or ertapenem. Safer third-generation cephalosporins or carbapenems are preferred initially unless prior resistance dictates otherwise."
+          "body": ". IV gentamicin.** Aminoglycosides are usually avoided because less toxic parenteral agents exist."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Intravenous ceftriaxone with monitoring.** Intravenous ceftriaxone delivers reliable systemic and renal parenchymal levels with low toxicity (pp. 1709, 1711)."
+          "body": ". IV ceftriaxone.** A long-acting parenteral agent suits initial treatment of complicated UTI with suspected sepsis."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Oral amoxicillin-clavulanate therapy.** Oral beta-lactams are inappropriate for hospitalized patients with complicated UTI and suspected sepsis."
+          "body": ". Oral amoxicillin–clavulanate.** Oral beta-lactams are avoided in complicated UTI unless preceded by parenteral therapy."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Catheterized patients with complicated UTI and sepsis start intravenous ceftriaxone or ertapenem after cultures.** Blood and urine cultures are obtained first, and the indwelling catheter should be exchanged or removed. Empiric therapy is narrowed once culture susceptibilities return, while aminoglycosides and oral cystitis drugs are avoided initially.\n"
+        "text": "**Older adults with complicated UTI and suspected sepsis should be hospitalized; for the initial parenteral dose, a long-acting agent such as ceftriaxone or ertapenem is preferred, and aminoglycosides are usually avoided because they are more toxic.** Therapy is adjusted once culture and susceptibility results are available.\n"
       },
       {
         "options": [
@@ -165494,7 +165497,7 @@
         ]
       },
       {
-        "text": "\nReference · Hazzard 8e, pp. 1704, 1709, 1711, Tables 106-4, 106-6. Harrison 22e, p. 1094. IDSA complicated UTI guideline, 2025."
+        "text": "\nReference · Hazzard 8e, Ch. 106, pp. 1709, 1711, Table 106-6."
       }
     ],
     "content_changed": true
@@ -176182,19 +176185,19 @@
     "id": "mcq-97f8b83e00e75ce9ba219fcf",
     "sourceIndex": 2062,
     "kind": "practice",
-    "q": "An 81-year-old man is hospitalized with a complicated urinary tract infection, fever, flank pain, and hypotension. Why should nitrofurantoin and fosfomycin not be selected for this infection?",
+    "q": "An 81-year-old man is hospitalized with a complicated UTI, fever, flank pain and hypotension. Why should nitrofurantoin and fosfomycin not be chosen?",
     "o": [
-      "Inadequate penetration into renal tissue for treating complicated urinary infection.",
-      "Insufficient antibacterial activity within the bladder during acute simple cystitis.",
-      "Limited activity against multidrug-resistant isolates, particularly in the case of fosfomycin.",
-      "Excessive penetration into renal tissue, making these drugs unsuitable for older patients."
+      "They penetrate renal tissue inadequately",
+      "They are inactive in the bladder in simple cystitis",
+      "Fosfomycin has little activity against resistant isolates",
+      "They penetrate renal tissue too strongly for older patients"
     ],
     "c": 0,
     "accepted": [
       0
     ],
     "t": "Hazzard",
-    "explanation": "**Nitrofurantoin and fosfomycin lack renal tissue penetration and cannot treat complicated UTI or pyelonephritis.** Fever, flank pain, and hypotension indicate infection beyond the bladder requiring systemic blood and tissue levels. Hospitalized patients need agents like parenteral ceftriaxone instead of urine-only drugs.\n\n**A. Inadequate renal tissue penetration.** Complicated UTI requires therapeutic drug levels in renal tissue and blood (pp. 1708–1709, 1711).\n**B. Poor bladder activity in cystitis.** Nitrofurantoin and fosfomycin achieve high bladder concentrations and treat acute simple cystitis.\n**C. Limited multidrug-resistant organism activity.** Fosfomycin retains strong activity against many multidrug-resistant organisms, including ESBL-producing E. coli and VRE.\n**D. Excessive renal tissue penetration.** Nitrofurantoin and fosfomycin fail in pyelonephritis because renal tissue levels are too low.\n\nTrap: Susceptibility reports showing sensitivity do not mean urine-only drugs reach renal tissue.",
+    "explanation": "**Nitrofurantoin and fosfomycin should not be used for complicated UTI because of inadequate renal penetration.** Both remain options for acute simple cystitis, and fosfomycin continues to have activity against many multidrug-resistant isolates.\n\n**A. Inadequate renal penetration.** This is why they are not used for complicated UTI.\n**B. Inactive in the bladder.** Reversed: both are used for acute simple cystitis.\n**C. Fosfomycin inactive against resistant isolates.** Reversed: fosfomycin continues to have activity against many multidrug-resistant isolates.\n**D. Too strong renal penetration.** The problem is inadequate, not excessive, penetration.\n\nReference · Hazzard 8e, Ch. 106, pp. 1708–1709, 1711, Table 106-6.",
     "ref": "Hazzard Ch 106 — URINARY TRACT INFECTIONS",
     "images": [],
     "topic": 27,
@@ -176204,46 +176207,46 @@
     "sourceType": "Hazzard practice",
     "topics": [],
     "sourceChecked": {
-      "release": "v369",
-      "route": "round5-audit",
-      "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed.",
-      "locator": "pp. 1708–1709, 1711",
+      "release": "v670",
+      "route": "fix70d-book-check",
+      "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 106",
+      "locator": "pp. 1708–1709, 1711, Table 106-6",
       "outcome": "VERIFIED",
-      "changedAt": "2026-11-30T07:00:00+00:00"
+      "changedAt": "2026-12-12T23:45:00+02:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Inadequate renal tissue penetration.** Complicated UTI requires therapeutic drug levels in renal tissue and blood (pp. 1708–1709, 1711)."
+          "body": ". Inadequate renal penetration.** This is why they are not used for complicated UTI."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Poor bladder activity in cystitis.** Nitrofurantoin and fosfomycin achieve high bladder concentrations and treat acute simple cystitis."
+          "body": ". Inactive in the bladder.** Reversed: both are used for acute simple cystitis."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Limited multidrug-resistant organism activity.** Fosfomycin retains strong activity against many multidrug-resistant organisms, including ESBL-producing E. coli and VRE."
+          "body": ". Fosfomycin inactive against resistant isolates.** Reversed: fosfomycin continues to have activity against many multidrug-resistant isolates."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Excessive renal tissue penetration.** Nitrofurantoin and fosfomycin fail in pyelonephritis because renal tissue levels are too low."
+          "body": ". Too strong renal penetration.** The problem is inadequate, not excessive, penetration."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Nitrofurantoin and fosfomycin lack renal tissue penetration and cannot treat complicated UTI or pyelonephritis.** Fever, flank pain, and hypotension indicate infection beyond the bladder requiring systemic blood and tissue levels. Hospitalized patients need agents like parenteral ceftriaxone instead of urine-only drugs.\n"
+        "text": "**Nitrofurantoin and fosfomycin should not be used for complicated UTI because of inadequate renal penetration.** Both remain options for acute simple cystitis, and fosfomycin continues to have activity against many multidrug-resistant isolates.\n"
       },
       {
         "options": [
@@ -176266,9 +176269,10 @@
         ]
       },
       {
-        "text": "\nTrap: Susceptibility reports showing sensitivity do not mean urine-only drugs reach renal tissue."
+        "text": "\nReference · Hazzard 8e, Ch. 106, pp. 1708–1709, 1711, Table 106-6."
       }
-    ]
+    ],
+    "content_changed": true
   },
   {
     "id": "mcq-c8ac05492eb019648c556a92",
@@ -176549,19 +176553,19 @@
     "id": "mcq-f40497dce170d4c065ef636a",
     "sourceIndex": 2066,
     "kind": "practice",
-    "q": "An 82-year-old woman in a nursing facility for rehabilitation after a hip fracture develops sudden confusion and agitation. She repeatedly pulls at her Foley catheter. She has hypertension, osteoporosis, and mild cognitive impairment. Her medications include amlodipine 5 mg, weekly alendronate, vitamin D, oxycodone 5 mg as needed every 6 hours, and docusate. Vital signs are normal. Urinalysis shows 50–100 white blood cells, positive nitrites, and numerous bacteria. Creatinine is 1.1 mg/dL and her weight is 58 kg. Which clinical approach is most appropriate?",
+    "q": "An 82-year-old woman in rehabilitation after a hip fracture, with a Foley catheter, becomes suddenly confused and agitated and pulls at the catheter. She takes oxycodone as needed. Vital signs are normal; urinalysis shows 50–100 WBC, nitrites and many bacteria. What is the most appropriate approach?",
     "o": [
-      "Attribute her acute confusion to CAUTI and begin antibiotics based on the urinalysis.",
-      "Rule out urinary or systemic infection as a cause because her vital signs are normal.",
-      "Defer assessing medications and pain until the urine culture susceptibility returns.",
-      "Assess for infection and noninfectious causes before attributing delirium to CAUTI."
+      "Attribute the confusion to CAUTI and start antibiotics",
+      "Rule out infection because her vital signs are normal",
+      "Defer reviewing medications and pain until the culture returns",
+      "Assess infectious and other causes before blaming CAUTI"
     ],
     "c": 3,
     "accepted": [
       3
     ],
     "t": "Hazzard",
-    "explanation": "**In catheterized patients, expected pyuria means delirium counts toward CAUTI only after excluding other causes.** Chronic catheters nearly always cause bacteriuria and pyuria without active infection. Clinicians must evaluate opioids, pain, urinary retention, and catheter obstruction alongside possible infection.\n\n**A. Attribute confusion to CAUTI immediately.** Pyuria and bacteriuria are nearly universal with chronic catheters and cannot diagnose CAUTI.\n**B. Rule out infection from vitals.** Normal vital signs do not exclude CAUTI because catheterized older adults often lack fever.\n**C. Defer medication review until culture.** Delaying medication and pain assessment misses urgent causes like oxycodone toxicity or urinary retention.\n**D. Assess infectious and noninfectious causes.** Evaluating infection alongside opioids, pain, retention, and catheter function prevents misdiagnosing catheter colonization (pp. 1703, 1707–1708, 1712).\n\nTrap: Abnormal urinalysis with a Foley catheter reflects expected colonization rather than automatic CAUTI.",
+    "explanation": "**Almost all adults with a chronic catheter have bacteriuria and pyuria, which makes catheter-associated asymptomatic bacteriuria hard to separate from CAUTI; altered mental status counts toward CAUTI only when there is no other identifiable cause.** Delirium in care-setting residents may be precipitated by infectious and noninfectious causes, including medications.\n\n**A. Attribute to CAUTI.** Pyuria and bacteriuria are expected with a catheter and do not by themselves identify the cause of delirium.\n**B. Rule out infection.** Normal vital signs do not exclude infection in older adults.\n**C. Defer medication review.** Medications such as opioids and pain are among the causes to assess now.\n**D. Assess infectious and other causes.** Other causes must be excluded before delirium is attributed to CAUTI.\n\nReference · Hazzard 8e, Ch. 106, pp. 1707–1708, 1712, Table 106-5.",
     "ref": "Hazzard Ch 106 — URINARY TRACT INFECTIONS",
     "images": [],
     "topic": 27,
@@ -176571,46 +176575,46 @@
     "sourceType": "Hazzard practice",
     "topics": [],
     "sourceChecked": {
-      "release": "v369",
-      "route": "round5-audit",
-      "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed.",
-      "locator": "pp. 1703, 1707–1708, 1712",
+      "release": "v670",
+      "route": "fix70d-book-check",
+      "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 106",
+      "locator": "pp. 1707–1708, 1712, Table 106-5",
       "outcome": "VERIFIED",
-      "changedAt": "2026-11-30T07:00:00+00:00"
+      "changedAt": "2026-12-12T23:45:00+02:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Attribute confusion to CAUTI immediately.** Pyuria and bacteriuria are nearly universal with chronic catheters and cannot diagnose CAUTI."
+          "body": ". Attribute to CAUTI.** Pyuria and bacteriuria are expected with a catheter and do not by themselves identify the cause of delirium."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Rule out infection from vitals.** Normal vital signs do not exclude CAUTI because catheterized older adults often lack fever."
+          "body": ". Rule out infection.** Normal vital signs do not exclude infection in older adults."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Defer medication review until culture.** Delaying medication and pain assessment misses urgent causes like oxycodone toxicity or urinary retention."
+          "body": ". Defer medication review.** Medications such as opioids and pain are among the causes to assess now."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Assess infectious and noninfectious causes.** Evaluating infection alongside opioids, pain, retention, and catheter function prevents misdiagnosing catheter colonization (pp. 1703, 1707–1708, 1712)."
+          "body": ". Assess infectious and other causes.** Other causes must be excluded before delirium is attributed to CAUTI."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**In catheterized patients, expected pyuria means delirium counts toward CAUTI only after excluding other causes.** Chronic catheters nearly always cause bacteriuria and pyuria without active infection. Clinicians must evaluate opioids, pain, urinary retention, and catheter obstruction alongside possible infection.\n"
+        "text": "**Almost all adults with a chronic catheter have bacteriuria and pyuria, which makes catheter-associated asymptomatic bacteriuria hard to separate from CAUTI; altered mental status counts toward CAUTI only when there is no other identifiable cause.** Delirium in care-setting residents may be precipitated by infectious and noninfectious causes, including medications.\n"
       },
       {
         "options": [
@@ -176633,7 +176637,7 @@
         ]
       },
       {
-        "text": "\nTrap: Abnormal urinalysis with a Foley catheter reflects expected colonization rather than automatic CAUTI."
+        "text": "\nReference · Hazzard 8e, Ch. 106, pp. 1707–1708, 1712, Table 106-5."
       }
     ],
     "content_changed": true
@@ -266785,19 +266789,19 @@
     "id": "mcq-56b506f1796e9f8ef97825f1",
     "sourceIndex": 4886,
     "kind": "practice",
-    "q": "Does the presence of pyuria convert asymptomatic bacteriuria into a symptomatic UTI?",
+    "q": "A 78-year-old woman without urinary symptoms has bacteriuria and 15 WBC/hpf on urinalysis. Does the pyuria make this a symptomatic UTI?",
     "o": [
-      "No; pyuria indicates symptomatic UTI once accompanied by a positive urinary nitrite test.",
-      "No; asymptomatic bacteriuria occurs with or without pyuria in the absence of urinary symptoms.",
-      "Yes; pyuria of at least 10 WBC/hpf establishes tissue invasion and symptomatic urinary infection.",
-      "Yes; white blood cells in bacteriuric urine distinguish symptomatic UTI from simple colonization."
+      "No, unless the nitrite test is also positive",
+      "No; asymptomatic bacteriuria occurs with or without pyuria",
+      "Yes; 10 WBC/hpf or more establishes tissue invasion",
+      "Yes; white cells separate infection from colonization"
     ],
     "c": 1,
     "accepted": [
       1
     ],
     "t": "Hazzard",
-    "explanation": "**Asymptomatic bacteriuria occurs with or without pyuria and requires localizing symptoms to diagnose UTI.** Pyuria exceeding 10 white blood cells per high-power field reflects genitourinary inflammation rather than clinical infection. Symptomatic UTI requires attributable bladder symptoms or systemic signs of extension beyond the bladder.\n\n**A. Pyuria plus nitrites indicates UTI.** Positive nitrites and pyuria frequently coexist in asymptomatic bacteriuria caused by Enterobacterales. Laboratory markers describe the urine specimen rather than establishing symptomatic clinical infection.\n**B. Asymptomatic bacteriuria includes pyuria.** Urinary white blood cells do not turn asymptomatic bacteriuria into a symptomatic UTI (pp. 1699, 1701). Antibiotic decisions depend on localizing urinary or systemic symptoms rather than pyuria severity.\n**C. Pyuria threshold proves tissue invasion.** Ten or more white blood cells per high-power field defines pyuria, not tissue invasion.\n**D. White cells separate infection from colonization.** Pyuria commonly accompanies asymptomatic colonization and is nearly universal in chronic catheterization.\n\nTrap: Pyuria suggests inflammation, yet urinary white cells alone never convert bacteriuria into UTI.",
+    "explanation": "**Asymptomatic bacteriuria is defined as bacteria in the urine, with or without pyuria, in the absence of localizing genitourinary signs or symptoms; pyuria (10 or more WBC per high-power field) suggests inflammation of the genitourinary tract.** Symptomatic UTI requires symptoms attributable to infection.\n\n**A. No, unless nitrites positive.** A positive nitrite test does not supply the missing symptoms either.\n**B. Occurs with or without pyuria.** This is the definition of asymptomatic bacteriuria.\n**C. Pyuria shows invasion.** Pyuria suggests inflammation, not symptomatic infection.\n**D. White cells distinguish infection.** Pyuria accompanies asymptomatic bacteriuria too.\n\nReference · Hazzard 8e, Ch. 106, pp. 1699–1701, Table 106-1.",
     "ref": "Hazzard 8e Ch 106 - p1699",
     "images": [],
     "topic": 27,
@@ -266808,46 +266812,46 @@
     "source": "drill",
     "drillNumber": 1,
     "sourceChecked": {
-      "release": "v369",
-      "route": "round5-audit",
-      "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed.",
-      "locator": "pp. 1699, 1701, Table 106-1",
+      "release": "v670",
+      "route": "fix70d-book-check",
+      "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 106",
+      "locator": "pp. 1699–1701, Table 106-1",
       "outcome": "VERIFIED",
-      "changedAt": "2026-11-30T07:00:00+00:00"
+      "changedAt": "2026-12-12T23:45:00+02:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Pyuria plus nitrites indicates UTI.** Positive nitrites and pyuria frequently coexist in asymptomatic bacteriuria caused by Enterobacterales. Laboratory markers describe the urine specimen rather than establishing symptomatic clinical infection."
+          "body": ". No, unless nitrites positive.** A positive nitrite test does not supply the missing symptoms either."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Asymptomatic bacteriuria includes pyuria.** Urinary white blood cells do not turn asymptomatic bacteriuria into a symptomatic UTI (pp. 1699, 1701). Antibiotic decisions depend on localizing urinary or systemic symptoms rather than pyuria severity."
+          "body": ". Occurs with or without pyuria.** This is the definition of asymptomatic bacteriuria."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Pyuria threshold proves tissue invasion.** Ten or more white blood cells per high-power field defines pyuria, not tissue invasion."
+          "body": ". Pyuria shows invasion.** Pyuria suggests inflammation, not symptomatic infection."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". White cells separate infection from colonization.** Pyuria commonly accompanies asymptomatic colonization and is nearly universal in chronic catheterization."
+          "body": ". White cells distinguish infection.** Pyuria accompanies asymptomatic bacteriuria too."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Asymptomatic bacteriuria occurs with or without pyuria and requires localizing symptoms to diagnose UTI.** Pyuria exceeding 10 white blood cells per high-power field reflects genitourinary inflammation rather than clinical infection. Symptomatic UTI requires attributable bladder symptoms or systemic signs of extension beyond the bladder.\n"
+        "text": "**Asymptomatic bacteriuria is defined as bacteria in the urine, with or without pyuria, in the absence of localizing genitourinary signs or symptoms; pyuria (10 or more WBC per high-power field) suggests inflammation of the genitourinary tract.** Symptomatic UTI requires symptoms attributable to infection.\n"
       },
       {
         "options": [
@@ -266870,7 +266874,7 @@
         ]
       },
       {
-        "text": "\nTrap: Pyuria suggests inflammation, yet urinary white cells alone never convert bacteriuria into UTI."
+        "text": "\nReference · Hazzard 8e, Ch. 106, pp. 1699–1701, Table 106-1."
       }
     ],
     "content_changed": true
@@ -266879,19 +266883,19 @@
     "id": "mcq-0c646de8065c56f9848bc9c9",
     "sourceIndex": 4887,
     "kind": "practice",
-    "q": "What distinguishes acute simple cystitis from complicated UTI?",
+    "q": "A clinician must label two older women's infections as acute simple cystitis or complicated UTI. What distinguishes the two?",
     "o": [
-      "Simple cystitis is confined to the bladder, whereas complicated UTI extends beyond the bladder.",
-      "Simple cystitis applies to older women, whereas symptomatic UTI in older men is classified as complicated.",
-      "Simple cystitis lacks pyuria on urinalysis, whereas complicated UTI is defined by pyuria with bacteriuria.",
-      "Simple cystitis involves renal parenchyma, whereas complicated UTI remains confined to the lower bladder."
+      "Simple cystitis stays in the bladder; complicated UTI extends beyond it",
+      "Simple cystitis is in women; any UTI in an older man is complicated",
+      "Simple cystitis lacks pyuria; complicated UTI is defined by pyuria",
+      "Simple cystitis involves the kidney; complicated UTI is lower tract"
     ],
     "c": 0,
     "accepted": [
       0
     ],
     "t": "Hazzard",
-    "explanation": "**Acute simple cystitis remains confined to the bladder, whereas complicated UTI extends beyond it.** Simple cystitis presents with dysuria, frequency, urgency, hematuria, or suprapubic pain without systemic features. Complicated UTI includes pyelonephritis and presents with fever, rigors, nausea, flank pain, or male pelvic pain.\n\n**A. Bladder-confined versus systemic extension.** Anatomic extent defines the classification and guides antibiotic selection for symptomatic urinary infection (pp. 1700–1701, 1710). Nitrofurantoin and fosfomycin treat bladder-confined cystitis but fail against infections extending beyond the bladder.\n**B. Distinction based on patient sex.** Older men can have simple cystitis once prostatitis and systemic extension are excluded.\n**C. Distinction based on urinary pyuria.** Acute simple cystitis and complicated UTI both require pyuria and bacteriuria with symptoms.\n**D. Renal parenchyma versus lower bladder.** Renal parenchymal infection is acute pyelonephritis, which is classified as a complicated UTI.\n\nReference · Hazzard 8e, pp. 1699–1701, 1710, Table 106-1. Harrison 22e, pp. 1086–1087. IDSA complicated UTI guideline, 2025.",
+    "explanation": "**Acute simple cystitis is pyuria and bacteriuria with urinary symptoms confined to the bladder (dysuria, frequency, gross hematuria, suprapubic pain, new or worsening incontinence or urgency); complicated UTI has signs and symptoms indicating extension beyond the bladder, such as fever, rigors, marked malaise, nausea or vomiting, flank pain or costovertebral angle tenderness.** Acute pyelonephritis is a complicated UTI.\n\n**A. Bladder versus beyond.** This is the distinction.\n**B. Men always complicated.** Men can also have acute simple cystitis; classifying all male UTIs as complicated is no longer the best approach.\n**C. Pyuria defines complicated.** Both are diagnosed with pyuria and bacteriuria.\n**D. Simple cystitis renal.** Reversed: renal parenchymal infection is complicated UTI.\n\nReference · Hazzard 8e, Ch. 106, pp. 1700–1701, 1710, Table 106-1.",
     "ref": "Hazzard 8e Ch 106 - p1700",
     "images": [],
     "topic": 27,
@@ -266906,34 +266910,34 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Bladder-confined versus systemic extension.** Anatomic extent defines the classification and guides antibiotic selection for symptomatic urinary infection (pp. 1700–1701, 1710). Nitrofurantoin and fosfomycin treat bladder-confined cystitis but fail against infections extending beyond the bladder."
+          "body": ". Bladder versus beyond.** This is the distinction."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Distinction based on patient sex.** Older men can have simple cystitis once prostatitis and systemic extension are excluded."
+          "body": ". Men always complicated.** Men can also have acute simple cystitis; classifying all male UTIs as complicated is no longer the best approach."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Distinction based on urinary pyuria.** Acute simple cystitis and complicated UTI both require pyuria and bacteriuria with symptoms."
+          "body": ". Pyuria defines complicated.** Both are diagnosed with pyuria and bacteriuria."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Renal parenchyma versus lower bladder.** Renal parenchymal infection is acute pyelonephritis, which is classified as a complicated UTI."
+          "body": ". Simple cystitis renal.** Reversed: renal parenchymal infection is complicated UTI."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Acute simple cystitis remains confined to the bladder, whereas complicated UTI extends beyond it.** Simple cystitis presents with dysuria, frequency, urgency, hematuria, or suprapubic pain without systemic features. Complicated UTI includes pyelonephritis and presents with fever, rigors, nausea, flank pain, or male pelvic pain.\n"
+        "text": "**Acute simple cystitis is pyuria and bacteriuria with urinary symptoms confined to the bladder (dysuria, frequency, gross hematuria, suprapubic pain, new or worsening incontinence or urgency); complicated UTI has signs and symptoms indicating extension beyond the bladder, such as fever, rigors, marked malaise, nausea or vomiting, flank pain or costovertebral angle tenderness.** Acute pyelonephritis is a complicated UTI.\n"
       },
       {
         "options": [
@@ -266956,36 +266960,36 @@
         ]
       },
       {
-        "text": "\nReference · Hazzard 8e, pp. 1699–1701, 1710, Table 106-1. Harrison 22e, pp. 1086–1087. IDSA complicated UTI guideline, 2025."
+        "text": "\nReference · Hazzard 8e, Ch. 106, pp. 1700–1701, 1710, Table 106-1."
       }
     ],
     "content_changed": true,
     "sourceChecked": {
-      "release": "v369",
-      "route": "round5-audit",
-      "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed.",
+      "release": "v670",
+      "route": "fix70d-book-check",
+      "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 106",
       "locator": "pp. 1700–1701, 1710, Table 106-1",
       "outcome": "VERIFIED",
-      "changedAt": "2026-11-30T07:00:00+00:00"
+      "changedAt": "2026-12-12T23:45:00+02:00"
     }
   },
   {
     "id": "mcq-3257955bfab5d377d4bceb50",
     "sourceIndex": 4888,
     "kind": "practice",
-    "q": "What does evidence in older adults show regarding the relationship between elevated postvoid residual (PVR) volume and symptomatic UTI?",
+    "q": "A 79-year-old woman has a postvoid residual of 180 mL. What does the evidence in older adults show about postvoid residual volume and symptomatic UTI?",
     "o": [
-      "Prospective ambulatory cohorts confirmed that PVR above 200 mL increases symptomatic UTI risk.",
-      "Nursing-home surveillance studies showed that PVR of 100 mL or higher predicts symptomatic UTI.",
-      "Case-control studies of postmenopausal women linked lower PVR volumes to recurrent UTI.",
-      "Prospective studies in ambulatory women and nursing-home residents showed no clear association."
+      "Ambulatory cohorts showed risk rising above 200 mL",
+      "Nursing home studies showed 100 mL or more predicts UTI",
+      "Case-control data linked lower residuals to recurrent UTI",
+      "Prospective studies have not consistently shown more risk"
     ],
     "c": 3,
     "accepted": [
       3
     ],
     "t": "Hazzard",
-    "explanation": "**Urinary stasis has a plausible mechanism for increasing infection risk.** Whether a measured postvoid residual predicts symptomatic urinary tract infection is a separate question.\n\n**A. Ambulatory risk above 200 mL.** A large prospective cohort of ambulatory women found no link above 200 mL. Symptomatic UTI risk did not differ significantly compared with volumes under 50 mL.\n**B. Nursing-home threshold of 100 mL.** Prospective nursing-home surveillance found no significant link between 100 mL residual volume and UTI. Mean residual volumes were similar between residents who developed infection and those who did not.\n**C. Case-control findings.** Residual urine was more common in women with recurrent infection than in controls (28% versus 2%). Incontinence and cystocele were also more frequent.\n**D. Prospective findings.** Neither cohort showed a consistent increase in symptomatic infection with a higher residual. A case-control association does not establish prospective prediction.\n\nReference · Hazzard 8e, p. 1702. Harrison 22e, p. 1088.",
+    "explanation": "**A high postvoid residual has not consistently been shown to increase the risk of symptomatic UTI in ambulatory women or nursing home residents.** A large prospective cohort of ambulatory women aged 55 to 75 found no association with residuals above 200 mL, and a prospective study in nursing homes found no association with a residual of 100 mL or more.\n\n**A. Risk above 200 mL.** The ambulatory cohort found no significant association above 200 mL.\n**B. 100 mL predicts UTI.** The nursing home study found no association at 100 mL or more.\n**C. Lower residuals linked.** Reversed: the case-control study linked higher postvoiding residual urine to recurrent UTI.\n**D. No consistent association.** This summarizes the prospective evidence.\n\nReference · Hazzard 8e, Ch. 106, p. 1702.",
     "ref": "Hazzard 8e Ch 106 - p1702",
     "images": [],
     "topic": 27,
@@ -267000,34 +267004,34 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Ambulatory risk above 200 mL.** A large prospective cohort of ambulatory women found no link above 200 mL. Symptomatic UTI risk did not differ significantly compared with volumes under 50 mL."
+          "body": ". Risk above 200 mL.** The ambulatory cohort found no significant association above 200 mL."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Nursing-home threshold of 100 mL.** Prospective nursing-home surveillance found no significant link between 100 mL residual volume and UTI. Mean residual volumes were similar between residents who developed infection and those who did not."
+          "body": ". 100 mL predicts UTI.** The nursing home study found no association at 100 mL or more."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Case-control findings.** Residual urine was more common in women with recurrent infection than in controls (28% versus 2%). Incontinence and cystocele were also more frequent."
+          "body": ". Lower residuals linked.** Reversed: the case-control study linked higher postvoiding residual urine to recurrent UTI."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Prospective findings.** Neither cohort showed a consistent increase in symptomatic infection with a higher residual. A case-control association does not establish prospective prediction."
+          "body": ". No consistent association.** This summarizes the prospective evidence."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Urinary stasis has a plausible mechanism for increasing infection risk.** Whether a measured postvoid residual predicts symptomatic urinary tract infection is a separate question.\n"
+        "text": "**A high postvoid residual has not consistently been shown to increase the risk of symptomatic UTI in ambulatory women or nursing home residents.** A large prospective cohort of ambulatory women aged 55 to 75 found no association with residuals above 200 mL, and a prospective study in nursing homes found no association with a residual of 100 mL or more.\n"
       },
       {
         "options": [
@@ -267050,36 +267054,36 @@
         ]
       },
       {
-        "text": "\nReference · Hazzard 8e, p. 1702. Harrison 22e, p. 1088."
+        "text": "\nReference · Hazzard 8e, Ch. 106, p. 1702."
       }
     ],
     "content_changed": true,
     "sourceChecked": {
-      "release": "v369",
-      "route": "round5-audit",
-      "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed.",
+      "release": "v670",
+      "route": "fix70d-book-check",
+      "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 106",
       "locator": "p. 1702",
       "outcome": "VERIFIED",
-      "changedAt": "2026-11-30T07:00:00+00:00"
+      "changedAt": "2026-12-12T23:45:00+02:00"
     }
   },
   {
     "id": "mcq-046433579bde58eaab21d77a",
     "sourceIndex": 4889,
     "kind": "practice",
-    "q": "In which clinical setting is screening for and treating asymptomatic bacteriuria recommended in older adults?",
+    "q": "In which situation is screening for and treating asymptomatic bacteriuria recommended in an older adult?",
     "o": [
-      "Before elective nonurologic surgical procedures such as joint replacement",
-      "In older adults with diabetes mellitus and persistent urinary pyuria",
-      "Before endoscopic urologic procedures associated with mucosal trauma",
-      "In renal transplant recipients more than one month after transplantation"
+      "Before elective joint replacement surgery",
+      "Diabetes with pyuria persisting over months",
+      "Before urologic endoscopy causing mucosal trauma",
+      "A renal transplant more than a month earlier"
     ],
     "c": 2,
     "accepted": [
       2
     ],
     "t": "Hazzard",
-    "explanation": "**Screen and treat asymptomatic bacteriuria only before endoscopic urologic procedures causing mucosal trauma.** Randomized trials show no morbidity or mortality benefit from treating asymptomatic bacteriuria in older adults otherwise. Before mucosa-traumatizing urologic surgery, a urine culture guides one or two targeted antimicrobial doses given 30 to 60 minutes preoperatively.\n\n**A. Before elective nonurologic surgery.** Elective nonurologic surgeries such as joint replacement do not require bacteriuria screening or treatment.\n**B. Diabetes with persistent pyuria.** Older adults with diabetes are not screened or treated for asymptomatic bacteriuria. Pyuria does not change management because asymptomatic bacteriuria occurs with or without urinary leukocytes.\n**C. Before mucosa-traumatizing urologic endoscopy.** Injured urinary mucosa during endoscopic procedures lets bacteria enter the bloodstream (pp. 1703, 1707–1708). Preprocedure urine culture guides one or two targeted antibiotic doses started 30 to 60 minutes earlier.\n**D. Late after renal transplantation.** Screening and treatment are recommended against beyond one month after renal transplantation. Routine bacteriuria eradication in stable late transplant recipients increases antimicrobial resistance without clinical benefit.\n\nTrap: Diabetes and joint replacement remain off the screening list despite perceived infection risk.",
+    "explanation": "**Screening for and treatment of asymptomatic bacteriuria is recommended only for patients who will undergo endoscopic urologic procedures associated with mucosal trauma; a short targeted course based on the screening culture is started 30 to 60 minutes before the procedure.** It is not recommended before elective nonurologic surgery, in diabetes, or in renal transplant recipients more than a month after transplantation.\n\n**A. Before joint replacement.** Elective nonurologic surgery is not an indication.\n**B. Diabetes with pyuria.** Diabetes is not an indication, and pyuria does not change that.\n**C. Endoscopic urologic procedure.** This is the one recommended setting.\n**D. Renal transplant over a month.** Not recommended more than 1 month after transplantation.\n\nReference · Hazzard 8e, Ch. 106, pp. 1703, 1707–1708, Table 106-2.",
     "ref": "Hazzard 8e Ch 106 - p1703",
     "images": [],
     "topic": 27,
@@ -267094,34 +267098,34 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Before elective nonurologic surgery.** Elective nonurologic surgeries such as joint replacement do not require bacteriuria screening or treatment."
+          "body": ". Before joint replacement.** Elective nonurologic surgery is not an indication."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Diabetes with persistent pyuria.** Older adults with diabetes are not screened or treated for asymptomatic bacteriuria. Pyuria does not change management because asymptomatic bacteriuria occurs with or without urinary leukocytes."
+          "body": ". Diabetes with pyuria.** Diabetes is not an indication, and pyuria does not change that."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Before mucosa-traumatizing urologic endoscopy.** Injured urinary mucosa during endoscopic procedures lets bacteria enter the bloodstream (pp. 1703, 1707–1708). Preprocedure urine culture guides one or two targeted antibiotic doses started 30 to 60 minutes earlier."
+          "body": ". Endoscopic urologic procedure.** This is the one recommended setting."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Late after renal transplantation.** Screening and treatment are recommended against beyond one month after renal transplantation. Routine bacteriuria eradication in stable late transplant recipients increases antimicrobial resistance without clinical benefit."
+          "body": ". Renal transplant over a month.** Not recommended more than 1 month after transplantation."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Screen and treat asymptomatic bacteriuria only before endoscopic urologic procedures causing mucosal trauma.** Randomized trials show no morbidity or mortality benefit from treating asymptomatic bacteriuria in older adults otherwise. Before mucosa-traumatizing urologic surgery, a urine culture guides one or two targeted antimicrobial doses given 30 to 60 minutes preoperatively.\n"
+        "text": "**Screening for and treatment of asymptomatic bacteriuria is recommended only for patients who will undergo endoscopic urologic procedures associated with mucosal trauma; a short targeted course based on the screening culture is started 30 to 60 minutes before the procedure.** It is not recommended before elective nonurologic surgery, in diabetes, or in renal transplant recipients more than a month after transplantation.\n"
       },
       {
         "options": [
@@ -267144,36 +267148,36 @@
         ]
       },
       {
-        "text": "\nTrap: Diabetes and joint replacement remain off the screening list despite perceived infection risk."
+        "text": "\nReference · Hazzard 8e, Ch. 106, pp. 1703, 1707–1708, Table 106-2."
       }
     ],
     "content_changed": true,
     "sourceChecked": {
-      "release": "v369",
-      "route": "round5-audit",
-      "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed.",
+      "release": "v670",
+      "route": "fix70d-book-check",
+      "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 106",
       "locator": "pp. 1703, 1707–1708, Table 106-2",
       "outcome": "VERIFIED",
-      "changedAt": "2026-11-30T07:00:00+00:00"
+      "changedAt": "2026-12-12T23:45:00+02:00"
     }
   },
   {
     "id": "mcq-89dc5c13e0a5fb18930c9001",
     "sourceIndex": 4890,
     "kind": "practice",
-    "q": "Should a change in urine color or odor alone establish a diagnosis of UTI in an older adult?",
+    "q": "A daughter reports that her 84-year-old mother's urine has become dark and strong-smelling. Does this change alone establish a UTI?",
     "o": [
-      "Yes; foul-smelling or cloudy urine establishes UTI even without localizing urinary symptoms.",
-      "No; altered urine character is nonspecific and also arises from dehydration or medications.",
-      "Yes; malodorous or cloudy urine reliably distinguishes active UTI from asymptomatic bacteriuria.",
-      "No; altered urine character establishes symptomatic UTI once dipstick testing detects pyuria."
+      "Yes; foul or cloudy urine establishes UTI without other symptoms",
+      "No; dehydration, diet or drugs also change urine",
+      "Yes; odor reliably separates UTI from asymptomatic bacteriuria",
+      "No, unless a dipstick also shows pyuria"
     ],
     "c": 1,
     "accepted": [
       1
     ],
     "t": "Hazzard",
-    "explanation": "**Urine color or odor changes alone do not diagnose UTI in older adults.** Mild dehydration, dietary changes, and medications commonly alter urine appearance or smell without infection. Diagnosis requires localizing urinary symptoms or systemic infection signs.\n\n**A. Odor or cloudiness confirms UTI.** Foul-smelling or cloudy urine does not diagnose UTI without urinary or systemic symptoms.\n**B. Altered urine character is nonspecific.** Urine color or odor changes commonly stem from mild dehydration, diet, or medications (pp. 1701, 1705, 1707).\n**C. Odor separates UTI from colonization.** Malodorous or cloudy urine occurs often in asymptomatic colonization and cannot distinguish UTI.\n**D. Dipstick pyuria plus odor confirms.** Pyuria frequently accompanies asymptomatic bacteriuria, so positive dipsticks do not confirm symptomatic UTI.\n\nReference · Hazzard 8e, pp. 1699, 1701, 1705, 1707. Harrison 22e, p. 1089.",
+    "explanation": "**A change in the character of the urine is not sufficient to indicate a UTI and may instead reflect mild dehydration or changes in diet or medication; odorous or cloudy urine should not be used to differentiate catheter-associated bacteriuria from CAUTI either.** Recent guidelines do not consider foul-smelling urine a diagnostic criterion for UTI.\n\n**A. Establishes UTI.** Urine character alone is not sufficient.\n**B. Nonspecific.** Dehydration, diet and medications commonly change urine color and smell.\n**C. Distinguishes UTI.** Odor does not separate infection from asymptomatic bacteriuria.\n**D. With pyuria.** Pyuria occurs in asymptomatic bacteriuria too; symptoms are still needed.\n\nReference · Hazzard 8e, Ch. 106, pp. 1701, 1705, 1707.",
     "ref": "Hazzard 8e Ch 106 - p1705",
     "images": [],
     "topic": 27,
@@ -267184,46 +267188,46 @@
     "source": "drill",
     "drillNumber": 6,
     "sourceChecked": {
-      "release": "v558",
-      "route": "v556-h8-option-balance",
-      "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed.",
+      "release": "v670",
+      "route": "fix70d-book-check",
+      "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 106",
       "locator": "pp. 1701, 1705, 1707",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-09T01:00:00+02:00"
+      "changedAt": "2026-12-12T23:45:00+02:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Odor or cloudiness confirms UTI.** Foul-smelling or cloudy urine does not diagnose UTI without urinary or systemic symptoms."
+          "body": ". Establishes UTI.** Urine character alone is not sufficient."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Altered urine character is nonspecific.** Urine color or odor changes commonly stem from mild dehydration, diet, or medications (pp. 1701, 1705, 1707)."
+          "body": ". Nonspecific.** Dehydration, diet and medications commonly change urine color and smell."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Odor separates UTI from colonization.** Malodorous or cloudy urine occurs often in asymptomatic colonization and cannot distinguish UTI."
+          "body": ". Distinguishes UTI.** Odor does not separate infection from asymptomatic bacteriuria."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Dipstick pyuria plus odor confirms.** Pyuria frequently accompanies asymptomatic bacteriuria, so positive dipsticks do not confirm symptomatic UTI."
+          "body": ". With pyuria.** Pyuria occurs in asymptomatic bacteriuria too; symptoms are still needed."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Urine color or odor changes alone do not diagnose UTI in older adults.** Mild dehydration, dietary changes, and medications commonly alter urine appearance or smell without infection. Diagnosis requires localizing urinary symptoms or systemic infection signs.\n"
+        "text": "**A change in the character of the urine is not sufficient to indicate a UTI and may instead reflect mild dehydration or changes in diet or medication; odorous or cloudy urine should not be used to differentiate catheter-associated bacteriuria from CAUTI either.** Recent guidelines do not consider foul-smelling urine a diagnostic criterion for UTI.\n"
       },
       {
         "options": [
@@ -267246,7 +267250,7 @@
         ]
       },
       {
-        "text": "\nReference · Hazzard 8e, pp. 1699, 1701, 1705, 1707. Harrison 22e, p. 1089."
+        "text": "\nReference · Hazzard 8e, Ch. 106, pp. 1701, 1705, 1707."
       }
     ],
     "content_changed": true
@@ -267255,19 +267259,19 @@
     "id": "mcq-d026c5a3dc40a3e325084b05",
     "sourceIndex": 4891,
     "kind": "practice",
-    "q": "Which clinical presentation in an older man meets criteria for acute simple cystitis?",
+    "q": "Which presentation in a 77-year-old man meets criteria for acute simple cystitis?",
     "o": [
-      "Acute dysuria and urinary frequency with normal vital signs and no flank or perineal pain.",
-      "Acute dysuria and urgency accompanied by fever, shaking chills, and costovertebral tenderness.",
-      "Acute urinary frequency and hesitancy accompanied by pelvic discomfort and perineal pain.",
-      "Acute suprapubic pain and gross hematuria accompanied by marked malaise, nausea, and vomiting."
+      "Dysuria and frequency with normal vital signs and no flank or perineal pain",
+      "Dysuria and urgency with fever, shaking chills and flank tenderness",
+      "Frequency and hesitancy with pelvic discomfort and perineal pain",
+      "Suprapubic pain and hematuria with marked malaise, nausea and vomiting"
     ],
     "c": 0,
     "accepted": [
       0
     ],
     "t": "Hazzard",
-    "explanation": "Although urinary tract infections (UTIs) in men were historically classified uniformly as complicated, older men can also present with acute simple (uncomplicated) cystitis. **Acute simple cystitis involves urinary symptoms confined to the bladder—such as dysuria, frequency, gross hematuria, suprapubic pain or tenderness, or new/worsening urgency or incontinence—with no clinical evidence of systemic illness or extension beyond the bladder.** Fever, chills/rigors, marked malaise or fatigue, nausea/vomiting, flank pain, costovertebral angle tenderness, or pelvic/perineal pain in men (which may suggest prostatitis) usually indicates a complicated UTI.\n\nEvaluating the four male presentations against this anatomic boundary, only acute dysuria and urinary frequency with normal vital signs and no flank or perineal pain remain confined to the bladder. Each of the other scenarios includes systemic features, upper-tract signs, or prostatic symptoms indicating complicated UTI.\n\n**A. Bladder symptoms, normal vitals, no extension.** Acute dysuria and urinary frequency without fever, unstable vitals, flank pain, or perineal pain reflect lower-tract bladder infection alone, meeting criteria for acute simple cystitis in an older man (who should still have a urine culture obtained and receive careful evaluation for urologic abnormalities).\n**B. Fever, chills, costovertebral angle tenderness.** Fever, shaking chills, and costovertebral angle tenderness indicate renal parenchymal involvement (acute pyelonephritis), which is a complicated UTI.\n**C. Pelvic discomfort and perineal pain.** Pelvic or perineal pain in a man suggests accompanying bacterial prostatitis—an extension beyond the bladder that defines a complicated UTI even in the absence of fever.\n**D. Marked malaise, nausea, and vomiting.** Marked malaise, nausea, and vomiting represent systemic manifestations of infection extending beyond the bladder, classifying the presentation as a complicated UTI despite accompanying suprapubic pain and hematuria.\n\nTrap: Overlooking afebrile pelvic/perineal pain (prostatitis) or marked malaise with nausea and vomiting as signs of complicated UTI extending beyond the bladder.\n\nReference · Hazzard 8e, Ch. 106, pp. 1700–1701, 1710–1711, Table 106-1",
+    "explanation": "**Men can have acute simple cystitis: urinary symptoms confined to the bladder without signs of extension beyond it.** Fever, rigors, marked malaise, nausea or vomiting, flank pain or costovertebral tenderness, and pelvic or perineal pain in men (which may suggest prostatitis) mark a complicated UTI.\n\n**A. Bladder symptoms only.** Symptoms confined to the bladder with no systemic signs fit simple cystitis.\n**B. Fever, chills, flank tenderness.** These indicate extension beyond the bladder: complicated UTI.\n**C. Pelvic and perineal pain.** Pelvic or perineal pain in men suggests prostatitis, a complicated UTI.\n**D. Malaise, nausea, vomiting.** Marked malaise with nausea and vomiting indicates complicated UTI.\n\nReference · Hazzard 8e, Ch. 106, pp. 1700–1701, 1710, Table 106-1.",
     "ref": "Hazzard 8e Ch 106 - p1710",
     "images": [],
     "topic": 27,
@@ -267278,46 +267282,46 @@
     "source": "drill",
     "drillNumber": 13,
     "sourceChecked": {
-      "release": "v369",
-      "route": "round5-audit",
-      "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed.",
+      "release": "v670",
+      "route": "fix70d-book-check",
+      "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 106",
       "locator": "pp. 1700–1701, 1710, Table 106-1",
       "outcome": "VERIFIED",
-      "changedAt": "2026-11-30T07:00:00+00:00"
+      "changedAt": "2026-12-12T23:45:00+02:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Bladder symptoms, normal vitals, no extension.** Acute dysuria and urinary frequency without fever, unstable vitals, flank pain, or perineal pain reflect lower-tract bladder infection alone, meeting criteria for acute simple cystitis in an older man (who should still have a urine culture obtained and receive careful evaluation for urologic abnormalities)."
+          "body": ". Bladder symptoms only.** Symptoms confined to the bladder with no systemic signs fit simple cystitis."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Fever, chills, costovertebral angle tenderness.** Fever, shaking chills, and costovertebral angle tenderness indicate renal parenchymal involvement (acute pyelonephritis), which is a complicated UTI."
+          "body": ". Fever, chills, flank tenderness.** These indicate extension beyond the bladder: complicated UTI."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Pelvic discomfort and perineal pain.** Pelvic or perineal pain in a man suggests accompanying bacterial prostatitis—an extension beyond the bladder that defines a complicated UTI even in the absence of fever."
+          "body": ". Pelvic and perineal pain.** Pelvic or perineal pain in men suggests prostatitis, a complicated UTI."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Marked malaise, nausea, and vomiting.** Marked malaise, nausea, and vomiting represent systemic manifestations of infection extending beyond the bladder, classifying the presentation as a complicated UTI despite accompanying suprapubic pain and hematuria."
+          "body": ". Malaise, nausea, vomiting.** Marked malaise with nausea and vomiting indicates complicated UTI."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "Although urinary tract infections (UTIs) in men were historically classified uniformly as complicated, older men can also present with acute simple (uncomplicated) cystitis. **Acute simple cystitis involves urinary symptoms confined to the bladder—such as dysuria, frequency, gross hematuria, suprapubic pain or tenderness, or new/worsening urgency or incontinence—with no clinical evidence of systemic illness or extension beyond the bladder.** Fever, chills/rigors, marked malaise or fatigue, nausea/vomiting, flank pain, costovertebral angle tenderness, or pelvic/perineal pain in men (which may suggest prostatitis) usually indicates a complicated UTI.\n\nEvaluating the four male presentations against this anatomic boundary, only acute dysuria and urinary frequency with normal vital signs and no flank or perineal pain remain confined to the bladder. Each of the other scenarios includes systemic features, upper-tract signs, or prostatic symptoms indicating complicated UTI.\n"
+        "text": "**Men can have acute simple cystitis: urinary symptoms confined to the bladder without signs of extension beyond it.** Fever, rigors, marked malaise, nausea or vomiting, flank pain or costovertebral tenderness, and pelvic or perineal pain in men (which may suggest prostatitis) mark a complicated UTI.\n"
       },
       {
         "options": [
@@ -267340,7 +267344,7 @@
         ]
       },
       {
-        "text": "\nTrap: Overlooking afebrile pelvic/perineal pain (prostatitis) or marked malaise with nausea and vomiting as signs of complicated UTI extending beyond the bladder.\n\nReference · Hazzard 8e, Ch. 106, pp. 1700–1701, 1710–1711, Table 106-1"
+        "text": "\nReference · Hazzard 8e, Ch. 106, pp. 1700–1701, 1710, Table 106-1."
       }
     ],
     "content_changed": true
@@ -267349,19 +267353,19 @@
     "id": "mcq-59bd21808d801f559981972a",
     "sourceIndex": 4892,
     "kind": "practice",
-    "q": "A 76-year-old man has acute simple cystitis without fever, flank pain, or prostatic symptoms. What antibiotic duration and clinical response threshold apply to most older men in this setting?",
+    "q": "A 76-year-old man has acute simple cystitis without fever, flank pain or prostatic symptoms. What antibiotic duration applies to most older men in this setting?",
     "o": [
-      "Treat for 3 days if symptoms improve within 24 hours",
-      "Treat for 14 days if symptoms improve within 72 hours",
-      "Treat for 10 days if symptoms improve within 24 hours",
-      "Treat for 7 days if symptoms improve within 72 hours"
+      "3 days if symptoms improve within 24 hours",
+      "14 days if symptoms improve within 72 hours",
+      "10 days if symptoms improve within 24 hours",
+      "7 days if symptoms improve within 72 hours"
     ],
     "c": 3,
     "accepted": [
       3
     ],
     "t": "Hazzard",
-    "explanation": "**Simple cystitis is confined to the bladder.** Fever, flank pain or prostatic symptoms call for reassessment because infection beyond the bladder changes treatment.\n\n**A. Three days.** Short regimens studied in women cannot be extrapolated to older men on the basis of a one-day response.\n**B. Fourteen days.** A delayed response or a complication such as bacteremia can justify a longer course. Prompt improvement in simple cystitis does not require two weeks.\n**C. Ten days.** A response in the first day is not a reason to prolong a course to ten days.\n**D. Seven days.** For most older men with simple cystitis, seven days is adequate if symptoms respond within 72 hours. Improvement is the criterion, not complete resolution on day one.\n\nReference · Hazzard 8e, pp. 1710–1712, Table 106-7. Harrison 22e, pp. 1093–1094.",
+    "explanation": "**For most older men with acute simple cystitis, 7 days of antibiotic treatment should be adequate if they respond promptly (within 72 hours).** Longer courses of 10 to 14 days are reasonable for a delayed response or more complicated infection such as bacteremia.\n\n**A. 3 days.** Short courses were studied in women; for most older men 7 days is the course.\n**B. 14 days.** 10 to 14 days is for delayed response or complicated infection.\n**C. 10 days.** Longer than needed when the response is prompt.\n**D. 7 days with response by 72 hours.** This is the duration for most older men.\n\nReference · Hazzard 8e, Ch. 106, pp. 1710–1711.",
     "ref": "Hazzard 8e, chapter 106, pp. 1710–1711.",
     "images": [],
     "topic": 27,
@@ -267376,34 +267380,34 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Three days.** Short regimens studied in women cannot be extrapolated to older men on the basis of a one-day response."
+          "body": ". 3 days.** Short courses were studied in women; for most older men 7 days is the course."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Fourteen days.** A delayed response or a complication such as bacteremia can justify a longer course. Prompt improvement in simple cystitis does not require two weeks."
+          "body": ". 14 days.** 10 to 14 days is for delayed response or complicated infection."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Ten days.** A response in the first day is not a reason to prolong a course to ten days."
+          "body": ". 10 days.** Longer than needed when the response is prompt."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Seven days.** For most older men with simple cystitis, seven days is adequate if symptoms respond within 72 hours. Improvement is the criterion, not complete resolution on day one."
+          "body": ". 7 days with response by 72 hours.** This is the duration for most older men."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Simple cystitis is confined to the bladder.** Fever, flank pain or prostatic symptoms call for reassessment because infection beyond the bladder changes treatment.\n"
+        "text": "**For most older men with acute simple cystitis, 7 days of antibiotic treatment should be adequate if they respond promptly (within 72 hours).** Longer courses of 10 to 14 days are reasonable for a delayed response or more complicated infection such as bacteremia.\n"
       },
       {
         "options": [
@@ -267426,17 +267430,17 @@
         ]
       },
       {
-        "text": "\nReference · Hazzard 8e, pp. 1710–1712, Table 106-7. Harrison 22e, pp. 1093–1094."
+        "text": "\nReference · Hazzard 8e, Ch. 106, pp. 1710–1711."
       }
     ],
     "content_changed": true,
     "sourceChecked": {
-      "release": "v663",
-      "route": "source-review",
-      "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed.",
-      "locator": "pp. 1710–1712 · Harrison 22e pp. 1093–1094",
+      "release": "v670",
+      "route": "fix70d-book-check",
+      "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 106",
+      "locator": "pp. 1710–1711",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-12T21:36:40+02:00"
+      "changedAt": "2026-12-12T23:45:00+02:00"
     }
   },
   {
@@ -338218,23 +338222,22 @@
     "id": "pq-0a78f3b885bb9abb",
     "sourceIndex": 6215,
     "kind": "practice",
-    "q": "A 72-year-old man presents with urinary urgency, frequency, dysuria, perineal pain, and subjective fevers for 2 days. He has noticed a decreased urine stream for the past several months. On rectal exam, his prostate is warm, edematous, and tender to palpation. He has not been sexually active in 10 years. Urinalysis has too numerous to count bacteria with 200 white blood cells per high-power field. A urine culture is obtained and shows >1 × 10⁵ of pan-sensitive *Escherichia coli*. How should you treat this patient?",
+    "q": "A 72-year-old man has 2 days of urgency, frequency, dysuria, perineal pain and fevers, with a weak stream for months. His prostate is warm, swollen and tender. Urine culture grows more than 10⁵ pan-sensitive E. coli. How should he be treated?",
     "o": [
       "Oral ciprofloxacin for 1 week",
-      "Oral ciprofloxacin for 6 weeks",
-      "Oral ciprofloxacin for 12 weeks",
-      "Oral trimethoprim-sulfamethoxazole for 1 week",
-      "Oral trimethoprim-sulfamethoxazole for 2–4 weeks"
+      "Oral TMP-SMX for 1 week",
+      "Oral TMP-SMX for 2–4 weeks",
+      "Oral ciprofloxacin for 12 weeks"
     ],
-    "c": 4,
+    "c": 2,
     "accepted": [
-      4
+      2
     ],
     "t": "Harrison 22e review question",
     "source": "harrison-rq",
     "sourceLine": "Harrison 22e review question · Harrison ch. 140, Urinary Tract Infections: Cystitis, Prostatitis, and Pyelonephritis",
     "ref": "Harrison 22e review question · Harrison ch. 140, Urinary Tract Infections: Cystitis, Prostatitis, and Pyelonephritis",
-    "explanation": "**The answer is E.** *(Chap. 140)* The patient has a history and signs consistent with acute prostatitis. Prostatitis includes both infectious and noninfectious abnormalities of the prostate gland. Infections can be acute or chronic, are almost always bacterial in nature, and are far less common than the noninfectious entity *chronic pelvic pain syndrome* (formerly known as chronic prostatitis). Acute bacterial prostatitis presents as dysuria, frequency, and pain in the prostatic pelvic or perineal area. Fever and chills are usually present, and symptoms of bladder outlet obstruction are common. Chronic bacterial prostatitis presents more insidiously as recurrent episodes of cystitis, sometimes with associated pelvic and perineal pain. The goal in these patients is to eradicate the prostatic infection as well as the bladder infection. A fluoroquinolone or trimethoprim-sulfamethoxazole is recommended if the uropathogen is susceptible. Therapy can be tailored to urine culture results and should be continued for 2–4 weeks. For documented chronic bacterial prostatitis, a 4- to 6-week course of antibiotics is often necessary. Recurrences, which are not uncommon in chronic prostatitis, often warrant a 12-week course of treatment. In this case, the best option is to choose the narrowest-spectrum effective agent to reduce complications and prevent antibiotic resistance, which would be trimethoprim-sulfamethoxazole.",
+    "explanation": "**For acute bacterial prostatitis, at least 2 weeks and potentially up to 4 weeks of a fluoroquinolone or TMP-SMX is recommended for susceptible uropathogens, started promptly after urine and blood cultures.** Chronic bacterial prostatitis is treated for 4 to 6 weeks, and recurrences may warrant up to 12 weeks.\n\n**A. Ciprofloxacin 1 week.** One week is too short for acute prostatitis.\n**B. TMP-SMX 1 week.** The drug is suitable, but one week is too short.\n**C. TMP-SMX 2–4 weeks.** The recommended agent and duration for susceptible organisms.\n**D. Ciprofloxacin 12 weeks.** Up to 12 weeks is for recurrent chronic bacterial prostatitis.\n\nReference · Harrison 22e, Ch. 140, p. 1094.",
     "images": [],
     "topic": 27,
     "law": false,
@@ -338245,7 +338248,74 @@
     "harrisonChapters": [
       140
     ],
-    "harrisonChapter": 140
+    "harrisonChapter": 140,
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Ciprofloxacin 1 week.** One week is too short for acute prostatitis."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". TMP-SMX 1 week.** The drug is suitable, but one week is too short."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". TMP-SMX 2–4 weeks.** The recommended agent and duration for susceptible organisms."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Ciprofloxacin 12 weeks.** Up to 12 weeks is for recurrent chronic bacterial prostatitis."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**For acute bacterial prostatitis, at least 2 weeks and potentially up to 4 weeks of a fluoroquinolone or TMP-SMX is recommended for susceptible uropathogens, started promptly after urine and blood cultures.** Chronic bacterial prostatitis is treated for 4 to 6 weeks, and recurrences may warrant up to 12 weeks.\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nReference · Harrison 22e, Ch. 140, p. 1094."
+      }
+    ],
+    "sourceChecked": {
+      "release": "v670",
+      "route": "fix70d-book-check",
+      "source": "Harrison's Principles of Internal Medicine, 22nd ed., Ch. 140",
+      "locator": "p. 1094",
+      "outcome": "VERIFIED",
+      "changedAt": "2026-12-12T23:45:00+02:00"
+    },
+    "content_changed": true
   },
   {
     "id": "pq-da3d6a4bf36819b5",
@@ -345589,13 +345659,12 @@
     "id": "pq-9c7607f735300629",
     "sourceIndex": 6412,
     "kind": "practice",
-    "q": "A 23-year-old woman is seen for routine follow-up of an uncomplicated pregnancy. She had one prior visit at 10 weeks when pregnancy was confirmed. She is currently at week 16. What is the recommendation for screening and treatment of asymptomatic bacteriuria in this patient?",
+    "q": "A 23-year-old woman with an uncomplicated pregnancy is seen at 16 weeks. What is recommended about asymptomatic bacteriuria?",
     "o": [
-      "She should be screened and treated in the third trimester only.",
-      "She should be screened at this time with a urine culture but not treated unless symptomatic.",
-      "She should be screened at this time and treated if the culture is positive.",
-      "She should be screened now and again in the third trimester. Treatment is recommended only if both cultures are positive.",
-      "She should not be screened unless she has comorbid medical conditions that increase the risk of urinary tract infection (UTI)."
+      "Screen in the third trimester only",
+      "Screen now but treat only if symptomatic",
+      "Screen now with a urine culture and treat if positive",
+      "Do not screen unless she has risk factors for UTI"
     ],
     "c": 2,
     "accepted": [
@@ -345605,7 +345674,7 @@
     "source": "harrison-rq",
     "sourceLine": "Harrison 22e review question · Harrison ch. 140, Urinary Tract Infections: Cystitis, Prostatitis, and Pyelonephritis",
     "ref": "Harrison 22e review question · Harrison ch. 140, Urinary Tract Infections: Cystitis, Prostatitis, and Pyelonephritis",
-    "explanation": "**The answer is C.** *(Chap. 140)* Asymptomatic bacteriuria (ASB) occurs when a patient without local or systemic symptoms of infection presents with evidence of bacteria in the urine. The diagnostic cutoff for determining ASB is >10⁵ colony-forming units (CFU)/mL. Treatment of ASB does not decrease the frequency of symptomatic infections or complications except in pregnant women, individuals undergoing urologic surgery, and perhaps neutropenic patients or those with renal transplants. In pregnant women, screening and treatment of ASB are recommended because pregnant women with untreated ASB have increased risk of preterm birth, perinatal death of the fetus, and pyelonephritis in the mother. A meta-analysis found that treating ASB in pregnant women decreased the risk of pyelonephritis by 75%.",
+    "explanation": "**Treatment of asymptomatic bacteriuria is recommended in pregnant patients to reduce the risk of complications and should be guided by urine culture results; a negative dipstick is not sensitive enough to rule out bacteriuria in pregnancy, so screening is done by urine culture.** In all other populations except before high-risk urologic procedures, screening and treatment are discouraged.\n\n**A. Third trimester only.** Screening is not limited to late pregnancy.\n**B. Treat only if symptomatic.** In pregnancy, asymptomatic bacteriuria itself is treated.\n**C. Screen by culture, treat if positive.** This is the recommendation in pregnancy.\n**D. Only with risk factors.** Pregnancy itself is an indication.\n\nReference · Harrison 22e, Ch. 140, pp. 1092, 1094.",
     "images": [],
     "topic": 27,
     "law": false,
@@ -345616,7 +345685,74 @@
     "harrisonChapters": [
       140
     ],
-    "harrisonChapter": 140
+    "harrisonChapter": 140,
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Third trimester only.** Screening is not limited to late pregnancy."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Treat only if symptomatic.** In pregnancy, asymptomatic bacteriuria itself is treated."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Screen by culture, treat if positive.** This is the recommendation in pregnancy."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Only with risk factors.** Pregnancy itself is an indication."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**Treatment of asymptomatic bacteriuria is recommended in pregnant patients to reduce the risk of complications and should be guided by urine culture results; a negative dipstick is not sensitive enough to rule out bacteriuria in pregnancy, so screening is done by urine culture.** In all other populations except before high-risk urologic procedures, screening and treatment are discouraged.\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nReference · Harrison 22e, Ch. 140, pp. 1092, 1094."
+      }
+    ],
+    "sourceChecked": {
+      "release": "v670",
+      "route": "fix70d-book-check",
+      "source": "Harrison's Principles of Internal Medicine, 22nd ed., Ch. 140",
+      "locator": "pp. 1092, 1094",
+      "outcome": "VERIFIED",
+      "changedAt": "2026-12-12T23:45:00+02:00"
+    },
+    "content_changed": true
   },
   {
     "id": "pq-680ab59529b1da6f",
