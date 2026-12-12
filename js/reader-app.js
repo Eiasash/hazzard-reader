@@ -3113,7 +3113,8 @@ addEventListener('storage',e=>{
 addEventListener('hazzard-highlight-recovered',e=>{if(e.detail===highlightStorageKey)resyncHighlights(false)});
 // ---------- images: tap or double-tap to open a zoomable view ----------
  const zoom=document.createElement('dialog');zoom.id='imageZoom';zoom.setAttribute('aria-label','Zoomed figure');zoom.dataset.readerMetadata='zoom';zoom.innerHTML='<div class="zoom-stage"></div><div class="zoom-bar"><strong class="zoom-title" dir="auto" hidden></strong><span class="table-zoom-controls"><button type="button" class="zoom-fit">Fit</button><button type="button" class="zoom-actual">Actual size</button><button type="button" class="zoom-out" aria-label="Zoom out">−</button><button type="button" class="zoom-in" aria-label="Zoom in">+</button></span><button type="button" class="zoom-close">Close</button></div><p class="zoom-caption" dir="auto"></p>';document.body.append(zoom);
-let zs={scale:1,x:0,y:0,base:1},zEl=null,closingZoomPlace=null,zoomPlace=null,printedZoomId=null;const zPtr=new Map();let zLastTap={t:0,x:0,y:0},zPrev=null;
+// zoomEntry: the URL of the same-URL history entry the viewer pushed (Back closes it); zoomEntryClosing: Close took it off.
+let zs={scale:1,x:0,y:0,base:1},zEl=null,zoomPlace=null,printedZoomId=null,zoomEntry=null,zoomEntryClosing=false;const zPtr=new Map();let zLastTap={t:0,x:0,y:0},zPrev=null;
 function zApply(){
   if(!zEl)return;
   const stage=zoom.querySelector('.zoom-stage'),caption=zoom.querySelector('.zoom-caption'),space=stage.clientHeight-caption.offsetHeight;
@@ -3162,7 +3163,7 @@ function openZoom(src){
      const {hazzardSnapshot,...state}=history.state||{};
      router.commitUI(url,{...state,hazzardZoom:1,printedZoom:null},false);
    }
-   printedZoomId=isTable?record.tableId:null;
+   printedZoomId=isTable?record.tableId:null;zoomEntry=null;
    if(zoom.open)zoom.close();
    zoomPlace=captureViewerPlace();
   const stage=zoom.querySelector('.zoom-stage');stage.replaceChildren();
@@ -3194,7 +3195,7 @@ function openZoom(src){
    }
    if(new URL(location.href).searchParams.get('savedTable')===tableRecords.get(src)?.tableId)return;
    try{
-     history.pushState({...history.state,hazzardZoom:1},'');
+     history.pushState({...history.state,hazzardZoom:1},'');zoomEntry=location.href;
   }catch{}
 }
 window.HazzardOpenZoom=openZoom;
@@ -3203,9 +3204,8 @@ function closeZoom(fromPop){
    const place=zoomPlace;zoomPlace=null;
    zoom.close();zPtr.clear();printedZoomId=null;
    restoreViewerPlace(place);
-   if(place?.url===location.href)closingZoomPlace=place;
   if(!fromPop&&!closeSavedTableRoute()){
-    if(history.state?.hazzardZoom)history.back();
+    if(history.state?.hazzardZoom){zoomEntryClosing=zoomEntry===location.href;history.back();}
     else if(new URL(location.href).searchParams.has('printedTable')){
       const url=new URL(location.href);url.searchParams.delete('printedTable');
       router.go(url,{replace:true});
@@ -3246,7 +3246,14 @@ zoomBar.addEventListener('touchend',e=>{
   e.preventDefault();tap.button.click();
 },{passive:false});
 zoom.addEventListener('cancel',e=>{e.preventDefault();closeZoom(false)});
-addEventListener('popstate',()=>{if(zoom.open)closeZoom(true)});
+// Leaving the viewer's own entry (Close, the phone's Back or the back gesture) only closes the picture: no listener
+// added after this one (the router's Back-inside-a-set step, a re-render) sees it, so the same question stays at its scroll.
+addEventListener('popstate',e=>{
+  const own=zoomEntry!==null&&location.href===zoomEntry&&(zoomEntryClosing||zoom.open);
+  zoomEntryClosing=false;zoomEntry=null;
+  if(zoom.open)closeZoom(true);
+  if(own)e.stopImmediatePropagation();
+});
 addEventListener('resize',()=>{if(zoom.open){if(printedZoomId)zApply();else zFit();}});
 zoom.addEventListener('lostpointercapture',rememberPrintedZoom);
 addEventListener('pagehide',rememberPrintedZoom);
@@ -4947,8 +4954,6 @@ function loadChapter(){
   const h=decodeURIComponent(url.hash.slice(1));let done=url.searchParams.get('chapterTop')==='1';
    if(cid==='drugs'&&(url.searchParams.get('drug')||url.searchParams.get('drugSearch')))done=true;
    if(copy.hasAttribute('data-citation-lesson'))done=true;
-  if(closingZoomPlace?.url===url.href){restoreViewerPlace(closingZoomPlace);closingZoomPlace=null;return;}
-  closingZoomPlace=null;
   const savedReaderY=Number.isFinite(snap?.readerY)&&snap?.cid===cid?snap.readerY:(Number.isFinite(state?.hazzardReaderY)?state.hazzardReaderY:null);
    const reloadReading=reload&&readingPage&&snap?.cid===cid&&snap.url===url.href&&snap.view==='reader'&&!snap.pane&&!snap.mcq;
    if(savedReaderY!==null&&(reloadReading||back&&(snap?.cid===cid||!state?.examReturn&&(!h||savedReaderY>0)))){
@@ -5743,9 +5748,7 @@ async function renderRoute(url,state,back,isCurrent,force,snap,superseded){
            tableOpener(table).scrollIntoView({block:'center',behavior:'instant'});
          }else flash('This saved table is no longer available here.');
        }
-       if(closingZoomPlace?.url===url.href){
-         restoreViewerPlace(closingZoomPlace);closingZoomPlace=null;
-         }else if(activeSnap?.mcq&&!activeSnap.mcq.browsing&&!activeSnap.mcq.simulationResult){
+       if(activeSnap?.mcq&&!activeSnap.mcq.browsing&&!activeSnap.mcq.simulationResult){
           const host=$('#mcqViewport');
           const saved=activeSnap.mcq;
           if(host&&(!saved.question||saved.question===host.querySelector('.mcq-question')?.dataset.bankId)){
