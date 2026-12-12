@@ -74,6 +74,7 @@ By the Fourth Universal Definition, abnormal troponin is **above (>)** the 99th 
 
 - **Injury vs MI (two-step check):** troponin **>99th percentile URL** without rise/fall = **chronic injury** (CKD, LVH); rise/fall **without** ischemia = **acute injury** (HF, myocarditis); rise/fall **plus** acute ischemia (symptoms, ECG, imaging, thrombus) = **acute MI**.
 - **Type 1 vs Type 2 MI:** **Type 1** is plaque rupture/erosion (treat with antithrombotics/catheterization); **Type 2** is supply–demand mismatch (sepsis, anemia, hypotension, tachyarrhythmia — ~30% have acute noncardiac illness, so treat the underlying stressor).
+- **Memory hook:** "**Stable** is **chronic**, **moving** is **acute**, **moving plus ischemia** is **infarction**"; Type **1** is the **1** clot, Type **2** is **too** little oxygen for the demand.
 
 <p class="section-sources">Sources: <a href="?chapter=74#p1133">Hazzard pp. 1133–1137</a>, <a href="?chapter=74#p1139">p. 1139</a>.</p>
 

@@ -258,6 +258,14 @@ PMR is a clinical diagnosis based on a combination of clinical and laboratory fi
 
 *TABLE 100-3 ■ PROVISIONAL CLASSIFICATION CRITERIA FOR POLYMYALGIA RHEUMATICA*
 
+<p data-content-block="how-to-read"><strong>How to read the 2012 classification criteria for polymyalgia rheumatica</strong></p>
+
+- **What it is for:** the 2012 European League Against Rheumatism/American College of Rheumatology (EULAR/ACR) provisional criteria that classify polymyalgia rheumatica (PMR) in a patient with new bilateral shoulder pain.
+- **Entry gate:** scoring starts only when all three are present: age 50 or more, bilateral shoulder aching, and abnormal C-reactive protein (CRP) and/or erythrocyte sedimentation rate (ESR).
+- **Points:** morning stiffness over 45 minutes 2; no rheumatoid factor or anti-citrullinated peptide antibody 2; hip pain or limited range of motion 1; no other joint involvement 1; with ultrasound, 1 more for at least one shoulder and one hip involved and 1 more for both shoulders involved; PMR at 4 or more of 6 without ultrasound (sensitivity 68%, specificity 78%) or 5 or more of 8 with it (66%, 81%).
+- **Exam trap:** stiffness over 45 minutes and negative serology alone already reach 4 points; poor response to prednisone 12.5–25 mg a day should make you reconsider the diagnosis, and every patient with PMR is asked about giant cell arteritis symptoms.
+- **Memory hook:** "**Fifty, two shoulders, and a fire**" (age 50, both shoulders, raised CRP or ESR) opens the gate; then "**stiff and seronegative**" scores the big two.
+
 until discontinuation, as long as remission is maintained. Lack of initial response should prompt an evaluation for an alternate diagnosis. Despite rapid clinical improvement, further tapering of the dose is done slowly in order to prevent relapse. Once the ESR normalizes and symptoms resolve, but usually after 4 to 8 weeks, the dose is reduced in small decrements: by 2.5 mg every 2 to 4 weeks until 10 mg QD is reached, then by 1 mg every 4 weeks. The lowest dose that controls symptoms should always be used. If exacerbations occur during the taper (approximately 25% of patients), the dose can be increased (although not necessarily to the starting level), and the tapering recommenced. Patient symptoms rather than the ESR level alone are the main parameter to follow. Alternate-day dosing of steroids is less effective than a daily schedule.
 
 A course of steroids under these guidelines may take a minimum of 12 to 18 months to complete. Three-quarters of patients are off steroid therapy by 2 years. Persistent elevation of the ESR, rise of the ESR after initial fall and symptom improvement during therapy, or failure to improve with low-dose corticosteroids, may indicate the presence of GCA and the consideration for temporal artery biopsy or an alternate diagnosis. Patients should be evaluated for signs and symptoms of GCA at every visit, and if present, referred for temporal artery biopsy even while on corticosteroid therapy. All patients receiving corticosteroids should be started on measures to prevent osteoporosis and be closely monitored for other metabolic side effects. A percentage of patients, ranging from 10% to 30% depending on the reported series, may require longer corticosteroid courses or chronic daily doses (eg, prednisone at 5 mg or less per day) to maintain symptom control. The benefits of such prolonged therapy should be weighed against the serious risk of steroid-induced side effects in older people. Conclusive clinical trials do not well support alternative therapies.
@@ -313,6 +321,14 @@ The 1990 American College of Rheumatology classification criteria for GCA have b
 ![Table 100-5](hazzard8e_ch100_table-100-5_p1605.webp)
 
 *TABLE 100-5 ■ CLASSIFICATION CRITERIA FOR GIANT CELL ARTERITIS*
+
+<p data-content-block="how-to-read"><strong>How to read the 1990 classification criteria for giant cell arteritis</strong></p>
+
+- **What it is for:** the American College of Rheumatology 1990 criteria that classify giant cell arteritis (GCA) for study and reporting; they are not a bedside diagnostic test.
+- **The five criteria:** onset at age 50 or more; new headache (new onset or a new type of localised head pain); temporal artery tenderness or reduced pulse not due to arteriosclerosis; ESR 50 mm/h or more (Westergren); artery biopsy with vasculitis, mostly mononuclear or granulomatous inflammation, usually with multinucleated giant cells.
+- **Cut-off:** GCA is classified when at least 3 of the 5 are present.
+- **Exam trap:** a patient can meet 3 criteria without a biopsy (age, headache and a high ESR), and a negative biopsy does not exclude GCA; the 2022 criteria in the Current practice line below use points instead.
+- **Memory hook:** "**Fifty**, **Fresh headache**, **Firm tender artery**, **Fast ESR** (50), **Finding on biopsy**": five Fs, **three** make GCA.
 
 > Current practice (not the book): The 2022 ACR/EULAR GCA classification criteria (Ponte et al., Ann Rheum Dis 2022; PMID 36351706; 87.0% sensitivity, 94.8% specificity) require age ≥50 years at diagnosis and classify GCA at ≥6 points: positive biopsy or temporal artery ultrasound halo (+5); ESR ≥50 mm/h or CRP ≥10 mg/L (+3); sudden visual loss (+3); and seven clinical or large-vessel imaging features (+2 each).
 

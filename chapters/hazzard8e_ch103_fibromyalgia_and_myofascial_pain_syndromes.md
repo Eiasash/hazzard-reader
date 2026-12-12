@@ -62,11 +62,27 @@ Fibromyalgia patients are likely to describe a wide variety of nonmusculoskeleta
 
 ![Figure 103-1](hazzard8e_ch103_figure-103-1_p1645.webp)
 
+<p data-content-block="how-to-read"><strong>How to read the 2011 modified fibromyalgia criteria survey</strong></p>
+
+- **What it is for:** a self-report version of the 2010 American College of Rheumatology (ACR) fibromyalgia criteria, needing no tender-point examination; it adds non-pain symptoms to the count of painful areas.
+- **How it is built:** widespread pain index (WPI) 0–19: painful or tender areas in the past 7 days; symptom severity (SS) 0–12: fatigue, trouble thinking or remembering and waking unrefreshed (0–3 each, past 7 days) plus lower abdominal pain or cramps, depression and headache (1 each, past 6 months); together 0–31.
+- **Cut-offs:** fibromyalgia when WPI is 7 or more with SS 5 or more, or WPI 3–6 with SS 9 or more, symptoms have lasted at a similar level for at least 3 months, and no other disorder explains the pain; a total of 13 or more of 31 was the research cut-off.
+- **Exam trap:** the 2016 revision moved the lower band to WPI 4–6, added generalised pain in 4 of 5 regions and allowed the diagnosis alongside other conditions (Table 103-1).
+- **Memory hook:** "**seven and five, or three and nine**": many painful places with some symptoms, or few places with many symptoms.
+
 <a id="p1646"></a>**[p. 1646]**
 
 ![Table 103-1](hazzard8e_ch103_table-103-1_p1646.webp)
 
 *[sic — the book's own Figures 103-1 (p1645) and 103-2 (p1652), like the 2010 original (Wolfe 2010), give WPI 3–6 with SS ≥ 9 for the 2010/2011 criteria; the 4–6 band belongs to the 2016 revision only]*
+
+<p data-content-block="how-to-read"><strong>How to read the comparison of fibromyalgia diagnostic criteria</strong></p>
+
+- **What it is for:** sets the four fibromyalgia criteria sets side by side: ACR 1990, ACR 2011 modified, the 2016 revision, and the ACTTION-APS Pain Taxonomy (AAPT).
+- **How they differ:** all need 3 months of symptoms; 1990 counts 11 of 18 tender points on examination; 2011 uses the widespread pain index and symptom severity score; 2016 adds generalised pain in at least 4 of 5 body regions; AAPT needs pain in at least 6 of 9 sites plus moderate to severe sleep problems or fatigue.
+- **Other causes:** 1990 and 2011 require that no other disorder explains the pain; 2016 makes the diagnosis valid whatever the other diagnoses, so fibromyalgia can coexist with osteoarthritis, rheumatoid arthritis or lupus.
+- **Exam trap:** the table prints WPI 4–6 for the 2011 criteria; that band belongs to the 2016 revision, and 2011 used WPI 3–6 (see the sic line above).
+- **Memory hook:** the criteria moved from **points** to **places** to **patterns**: tender **points** (1990), painful **places** with symptoms (2011), generalised **pattern** over 4 of 5 regions (2016).
 
 Studies demonstrate that fibromyalgia may coexist in 17% of patients with osteoarthritis, 21% of patients with rheumatoid arthritis, and 37% of patients with systemic lupus erythematosus. Table 103-2 lists the symptoms and syndromes commonly associated with fibromyalgia.
 

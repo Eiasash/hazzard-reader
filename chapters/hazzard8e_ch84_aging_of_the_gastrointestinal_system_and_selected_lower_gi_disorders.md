@@ -350,6 +350,13 @@ The hallmark of the disease is colonic dilation on standard abdominal radiograph
 
 *[sic — the ACG guideline the table reproduces (Brandt 2015, Table 6) gives serum sodium < 136 mEq/L and WBC > 15 × 10⁹/L; "Pneumotosis" is pneumatosis]* [ACG colon ischemia guideline summary, 2015](https://acgcdn.gi.org/wp-content/uploads/2018/04/ACG-Colon-Ischemia-Guideline-Summary.pdf)
 
+<p data-content-block="how-to-read"><strong>How to read the severity classes of colon ischemia</strong></p>
+
+- **What it is for:** the American College of Gastroenterology 2015 classification that grades colon ischemia (CI) as mild, moderate or severe and ties each grade to management.
+- **The classes:** mild: typical symptoms with segmental colitis not confined to the right colon and none of the moderate risk factors, treated with observation and supportive care; moderate: up to 3 of male sex, systolic pressure under 90 mm Hg, heart rate over 100/min, abdominal pain without rectal bleeding, blood urea nitrogen over 20 mg/dL, hemoglobin under 12 g/dL, lactate dehydrogenase over 350 U/L, sodium under 136 mmol/L, white count over 15 × 10⁹/L, mucosal ulceration at colonoscopy, treated with fluids, broad-spectrum antibiotics and a surgical consultation; severe: more than 3 of these, or peritoneal signs, pneumatosis or portal venous gas, gangrene, pancolonic involvement or isolated right colon ischemia, treated with emergent surgical consultation, intensive care, fluids and antibiotics.
+- **Exam trap:** isolated right colon ischemia is severe by itself, whatever the count of risk factors; the table prints sodium "over 136" and white count without a sign (see the sic line above).
+- **Memory hook:** "**None, up to three, more than three**": no risk factor is mild, 1–3 moderate, more than 3 (or a red flag such as peritonitis, gas in the bowel wall, gangrene, pancolitis or right-sided ischemia) severe.
+
 **Management** Initial management of acute colonic pseudo-obstruction involves correcting reversible causes of colonic ileus such as electrolyte imbalances, hypoxemia, hypovolemia, and removal of medications that can exacerbate the problem. The vast majority of patients are successfully treated with these relatively simple measures. Bowel rest and intravenous hydration are imperative.
 
 Neostigmine, a cholinesterase inhibitor, given in doses of 1 to 2 mg IV or SC is effective in patients with acute colonic pseudo-obstruction. There are several relative contraindications to the use of neostigmine listed in Table 84-14. Following neostigmine administration, patients should be monitored closely. A second administration of neostigmine can be attempted if there is partial or no response to the first trial.

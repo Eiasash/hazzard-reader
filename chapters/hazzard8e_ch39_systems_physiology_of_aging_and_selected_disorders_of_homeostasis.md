@@ -182,6 +182,14 @@ become hypothermic even without exposure to extremely cold temperatures. Thus, a
 
 ![Table 39-3](hazzard8e_ch39_table-39-3_p583.webp)
 
+<p data-content-block="how-to-read"><strong>How to read the clinical stages of hypothermia</strong></p>
+
+- **What it is for:** stages hypothermia (core temperature under 35°C measured with a tympanic, rectal or esophageal probe) by core temperature and the signs expected at each stage, which set the rewarming method.
+- **The stages:** early 32–35°C: fatigue, lethargy, apathy, slow gait, slurred speech, confusion, cool skin; advanced 28–32°C: cold cyanotic skin, shallow breathing, falling consciousness to coma, slowed reflexes and pupils, bradycardia, atrial and ventricular arrhythmias, hypovolemia from cold diuresis, risk of hypotension and collapse; near death under 28°C: unresponsive, apneic, very cold skin, ventricular fibrillation, absent reflexes, fixed dilated pupils.
+- **Management by stage:** early: passive rewarming (insulation, a warm room) usually suffices; under 32°C: active core rewarming; avoid chest compressions or pacing while a heartbeat and spontaneous breathing are present; insulin does not work below 30°C.
+- **Exam trap:** the early signs (apathy, confusion, slow gait) pass for dementia or stroke in an older adult, so measure core temperature with a tympanic, rectal or esophageal probe; J (Osborn) waves on the electrocardiogram are the specific sign (Table 39-4).
+- **Memory hook:** hypothermia stages step down by **4** degrees from **35**: **35–32** early (passive warming), **32–28** advanced (warm the core), under **28** looks dead; "not dead until warm and dead".
+
 Procedures such as chest compression or pacemaker placement should be avoided as long as a heartbeat is detectable and the patient is breathing spontaneously. However, cardiopulmonary resuscitation may be required. Since a cold heart is relatively unresponsive to drugs or electrical stimulation, such efforts must be pursued aggressively and need to include warmed
 
 ![Table 39-4](hazzard8e_ch39_table-39-4_p583.webp)

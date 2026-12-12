@@ -42,6 +42,7 @@ A narrow scope guides care without implying a broader loss of rights. Give patie
 - **Decision rule:** a capable choice requires **all four elements** (understanding, appreciation, reasoning, and expressing a choice) for that specific decision at that time.
 - **Lowest bar vs core insight:** expressing a choice is the lowest threshold; appreciation tests whether the patient applies the facts to *themselves*, and reasoning checks coherent value-based logic (not agreement with the doctor).
 - **Exam trap:** remove hearing, vision, literacy, and language barriers first, and never equate a diagnosis, age, or treatment refusal with incapacity.
+- **Memory hook:** "**U A R E**" capable: **U**nderstand, **A**ppreciate, **R**eason, **E**xpress a choice.
 
 **Algorithm — bedside assessment of decisional capacity (p. 151–155)**
 

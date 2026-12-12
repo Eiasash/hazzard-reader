@@ -208,6 +208,7 @@ Under EWGSOP2, **muscle strength** is tested first. Leg strength testing require
 - **Grip strength thresholds (men / women):** **EWGSOP2** <27 / <16 kg; **AWGS** <28 / <18 kg; **SDOC** <35.5 / <20 kg (highest cutoffs).
 - **Gait speed thresholds:** **EWGSOP2** and **FNIH** use **≤0.8 m/s**, while **AWGS** uses **<1.0 m/s**.
 - **Clinical rule:** under EWGSOP2, low grip alone indicates probable sarcopenia — start resistance exercise and nutrition treatment even if mass testing is unavailable.
+- **Memory hook:** European grip "**27 and 16**", Asian "**28 and 18**", and the slow walk is **0.8** m/s (Asia **1.0**): Europe Easier, Asia Higher, SDOC Strictest.
 
 ![Table 49-4: Cutoff points for low grip strength and reduced gait speed (p. 735)](hazzard8e_ch49_table-49-4_p735.webp)
 

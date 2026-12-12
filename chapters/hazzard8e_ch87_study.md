@@ -14,6 +14,14 @@ Constipation is difficult or infrequent stool passage, hard stool, or incomplete
 
 ![Figure 87-1: Bristol Stool Form Scale linking stool form to intestinal transit time (p. 1354)](hazzard8e_ch87_figure87-1.webp)
 
+**How to read the Bristol Stool Form Scale**
+
+- **What it is for:** a picture scale that lets the patient name the stool form; form tracks how fast stool moves through the colon (Lewis and Heaton, Scandinavian Journal of Gastroenterology 1997).
+- **The 7 types:** type 1 separate hard lumps; 2 lumpy sausage; 3 sausage with cracks; 4 smooth soft sausage or snake; 5 soft blobs with clear edges; 6 fluffy, mushy pieces; 7 watery, no solid pieces.
+- **What the types mean:** types 1–2 mean slow transit and count as hard stools in the Rome IV constipation criteria (Table 87-1); 3–4 are normal; 6–7 mean fast transit (diarrhoea).
+- **Exam trap:** watery stool in a constipated older adult can be overflow around a fecal impaction, not diarrhoea; check the rectum before treating it as diarrhoea.
+- **Memory hook:** **1** is a **pebble**, **4** is the **perfect snake**, **7** is a **puddle**: the higher the number, the faster the transit.
+
 ### Diagnostic criteria and subtypes
 
 Recommendations carry three evidence grades: Level 1 (good), Level 2 (fair), and Level 3 (poor). Hazzard's table requires two of six features on over 25% of occasions for 12 weeks in 12 months. This definition excludes irritable bowel syndrome (IBS) and requires these features:

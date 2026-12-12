@@ -328,6 +328,7 @@ Guidelines stratify CI into mild, moderate, or severe disease (<a href="?chapter
 - **Mild:** segmental non-isolated-right colitis with **zero** moderate risk factors → observation and supportive care alone.
 - **Moderate (1–3 risk factors):** SBP <90, HR >100, male sex, pain without bleeding, BUN >20, Hb <12, LDH >350, Na <136, WBC >15, or ulceration → volume resuscitation, broad-spectrum antibiotics, and surgical consult.
 - **Severe (>3 moderate criteria OR any red flag):** peritoneal signs, pneumatosis, portal venous gas, gangrene, pancolitis, or **isolated right colon ischemia** → emergent surgery consult, ICU, and antibiotics (**avoid systemic steroids**, which raise perforation risk).
+- **Memory hook:** "**None, up to three, more than three**": no risk factor is mild, 1–3 moderate, more than 3 (or a red flag such as peritonitis, gas in the bowel wall, gangrene, pancolitis or right-sided ischemia) severe.
 
 Core treatment includes bowel rest, cardiac optimization, serial monitoring, and systemic antibiotics for moderate or severe disease. Systemic glucocorticoids offer no proven benefit and increase perforation risk.
 

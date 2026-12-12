@@ -42,6 +42,7 @@ The original International Prognostic Scoring System (IPSS) stratified MDS into 
 
 - **Heaviest weights:** **cytogenetics** spans 0–4 points and **bone marrow blasts** span 0–3 points (>2%–<5% = 1, 5%–10% = 2, >10% = 3).
 - **Cytopenia depth (0–1.5 pts):** Hb (<10 = 1, <8 = 1.5), platelets (<100 = 0.5, <50 = 1), and ANC (<0.8 × 10⁹/L = 0.5) sum with cytogenetics and blasts to assign the IPSS-R risk group below.
+- **Memory hook:** "**C**hromosomes and **B**lasts **B**eat the blood counts": cytogenetics up to 4, blasts up to 3, hemoglobin, platelets and neutrophils only small steps.
 
 **IPSS-R risk groups, survival, and AML progression in MDS**
 
@@ -57,6 +58,7 @@ The original International Prognostic Scoring System (IPSS) stratified MDS into 
 
 - **Score steps by 1.5:** **≤1.5** Very low (8.8 yr survival) → **>1.5–3.0** Low (5.3 yr) → **>3.0–4.5** Intermediate (3.0 yr) → **>4.5–6.0** High (1.6 yr) → **>6.0** Very high (0.8 yr).
 - **Clinical shift:** lower-risk MDS focuses on cytopenia/symptom support, whereas higher-risk disease (>3.0–4.5 and above) carries rapid AML evolution (0.7–3.2 yr to 25% AML) and requires disease-modifying therapy.
+- **Memory hook:** score bands step by **1.5** (1.5, 3, 4.5, 6), and median survival falls from about **9** years to under **1**: "one and a half points, one step down".
 
 ```chart
 type: bar
@@ -174,6 +176,7 @@ Roughly 85% of patients present in **chronic phase**, often asymptomatic or with
 
 - **Blast-percentage cutoffs:** **Chronic phase** = **<10%** blasts (~85% at presentation; durable >10-year control on oral TKIs); **Accelerated phase** = **10%–19%** blasts (or ≥20% basophils, platelets <100k unrelated to therapy or >1,000k, clonal evolution); **Blast phase** = **≥20%** blasts or extramedullary blast proliferation.
 - **Lineage split:** blast phase is **85% myeloid** and **15% lymphoid**; always confirm *BCR::ABL1* `t(9;22)`.
+- **Memory hook:** blasts climb by tens: under **10** is **C**hronic (**C**alm), **10–19** is **A**ccelerated (**A**larm), **20** or more is **B**last (**B**lown).
 
 Oral **tyrosine kinase inhibitors (TKIs)** yield durable control over more than a decade, replacing interferon-α plus low-dose cytarabine. Second-generation agents (dasatinib, nilotinib, bosutinib) produce faster and deeper responses than imatinib without an overall-survival advantage. Daily adherence and serial PCR monitoring are essential. Allogeneic HSCT has a minimal role in older chronic-phase patients.
 
@@ -215,6 +218,7 @@ Exclude mantle cell lymphoma (CD5+, CD23−) using cyclin D1 or FISH for `t(11;1
 - **Stepwise progression:** **0 (Low)** = lymphocytosis only (≥5 × 10⁹/L clonal B cells) → **1** = lymphadenopathy → **2** = spleno/hepatomegaly → **3 (High)** = **Hb <11 g/dL** → **4 (High)** = **platelets <100,000/µL**.
 - **Treatment threshold:** **observe** asymptomatic Stage 0–2 (early treatment gives no survival gain); treat **Stages 3–4** (improves survival) or symptomatic/progressive disease.
 - **Exam trap:** marked lymphocytosis lowers the neutrophil *percentage* — always calculate **absolute neutrophil count (ANC)** before calling neutropenia, and remember `del(13q)` is favorable while `del(17p)`/*TP53* is adverse.
+- **Memory hook:** Rai climbs with the problems: **L**ymphocytes, **L**umps (nodes), **L**arge organs, **L**ow hemoglobin, **L**ow platelets, stages 0 to 4.
 
 Cytogenetic and molecular markers further guide risk and initial regimen choice. **Deletion 13q, or `del(13q)`, confers a better prognosis**, whereas `del(11q)`, `del(17p)`, and *TP53* mutations confer worse outcomes. *IGHV*, `del(17p)`, and *TP53* status guide first-line therapy.
 
@@ -277,6 +281,7 @@ The **Lugano classification** integrates `¹⁸F-FDG PET-CT` (18F-fluorodeoxyglu
 - **IPI (DLBCL, 5 items):** age **>60**, stage III/IV, PS >1, LDH >ULN, >1 extranodal site.
 - **FLIPI (Follicular, 5 items):** swaps PS and extranodal sites for **Hb <12 g/dL** and **>4 nodal sites** (keeps age >60, stage III/IV, LDH >ULN).
 - **IPS (Advanced HL, 7 items) & geriatric rule:** age **>45**, stage IV, Hb <10.5, albumin <4, WBC ≥15,000, ALC <600 or <8%, male sex; in older NHL patients, pair with **CGA** rather than performance status alone.
+- **Memory hook:** IPI is **APLES**: **A**ge, **P**erformance status, **L**DH, **E**xtranodal sites, **S**tage; FLIPI is **NoLASH**: **No**dal sites, **L**DH, **A**ge, **S**tage, **H**emoglobin.
 
 Because 60%–70% of older NHL patients have comorbidities, societies recommend **comprehensive geriatric assessment (CGA)** over performance status alone. In DLBCL over 69 years, CGA-fit patients (46%) achieved 84% survival versus 47% in nonfit patients (p < 0.0001). Frail patients gained no benefit from curative-intent therapy. The simplified Fondazione Italiana Linfomi (FIL) CGA scores age ≥80 years, Cumulative Illness Rating Scale–Geriatrics (CIRS-G), ADLs, and IADLs.
 
@@ -306,6 +311,7 @@ Histologic transformation to DLBCL occurs in up to 50% overall (~3% per year), r
 
 - **Treatment trigger:** asymptomatic low-burden advanced follicular lymphoma is observed expectantly until **any GELF threshold** appears (≥3 nodes ≥3 cm, any site ≥7 cm, symptomatic splenomegaly, effusion, cytopenias, circulating lymphoma cells >5 × 10⁹/L, B symptoms, PS ≥1, high LDH, or β2-microglobulin ≥3 mg/L).
 - **Transformation alert:** rapid nodal growth, new B symptoms, hypercalcemia, or jumping LDH/SUV signals transformation to DLBCL (~3%/yr) and requires DLBCL-directed therapy.
+- **Memory hook:** "**three threes or one seven**": 3 sites of 3 cm, or one site of 7 cm, starts treatment.
 
 **Hodgkin lymphoma** shows a bimodal age distribution (20s–30s and 60s–70s; median 39 years) with CD15+, CD30+ Reed-Sternberg cells. Outcomes are poorer at age 60 years or older. Drop bleomycin after 2 cycles of ABVD (doxorubicin, bleomycin, vinblastine, dacarbazine) in older adults with stage I–IIA disease. This prevents pulmonary toxicity, while advanced-stage (III/IV) disease uses ABVD or brentuximab vedotin plus AVD.
 
@@ -338,6 +344,7 @@ Serum immunofixation (SIFE) confirms protein clonality and immunoglobulin class.
 - **MGUS (<10% marrow plasma cells, M-protein <30 g/L, no CRAB):** monitor every 6–12 months (~1%/yr progression for non-IgM, 1.5%/yr IgM, 0.3%/yr light-chain).
 - **Smoldering MM (M-protein ≥30 g/L or urine ≥500 mg/24 h, and/or 10%–<60% marrow cells, no CRAB/SLiM):** 50% progress in 5 years; monitor every 3–6 months.
 - **Multiple myeloma (treatment threshold):** **≥10%** clonal marrow plasma cells (or plasmacytoma) PLUS **attributable CRAB** damage (Ca >11, Cr >2 or CrCl <40, Hb <10, lytic lesions) **OR ≥1 SLiM biomarker**; anemia/CKD from another clear cause (iron deficiency, diabetic nephropathy) does not count as CRAB.
+- **Memory hook:** **CRAB** marks myeloma: **C**alcium high, **R**enal failure, **A**nemia, **B**one lesions; the protein and marrow cut-offs are "**30** and **10**".
 
 **CRAB end-organ criteria** define myeloma damage: hypercalcemia, renal insufficiency, anemia, and osteolytic bone lesions. SLiM biomarkers establish multiple myeloma even without CRAB damage. Anemia or renal disease explained by iron deficiency or stable diabetic nephropathy does not qualify as myeloma damage:
 

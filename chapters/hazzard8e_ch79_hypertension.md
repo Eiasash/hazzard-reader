@@ -64,6 +64,15 @@ The definitions for normal blood pressure and categories of hypertension were up
 
 *TABLE 79-1 ■ BLOOD PRESSURE (BP) CATEGORIES*
 
+<p data-content-block="how-to-read"><strong>How to read the blood pressure categories</strong></p>
+
+- **What it is for:** 2017 American College of Cardiology/American Heart Association categories of office blood pressure in adults; they make no adjustment for age, because cardiovascular risk rises continuously from 115/75 mm Hg.
+- **Bands:** normal under 120 and under 80; elevated 120–129 and under 80; stage 1 hypertension 130–139 or 80–89; stage 2 hypertension 140 or more or 90 or more (mm Hg).
+- **Reading the and/or:** normal and elevated need both numbers in range; a hypertension stage needs only one, so the higher category of the two readings wins.
+- **Management:** for most adults aged 65 or more at high cardiovascular or cognitive risk the book favours a systolic goal under 130 mm Hg (120 for some), individualised for frailty, dementia, kidney disease and life expectancy.
+- **Exam trap:** isolated systolic hypertension of the older adult (for example 150/70) is stage 2, because the "or" rule lets the systolic alone decide; systolic pressure is the stronger risk factor after 50.
+- **Memory hook:** every stage starts **10** higher on both numbers: **130/80** opens stage 1, **140/90** opens stage 2; "**or** raises, **and** keeps you low".
+
 pressure categorizations make no adjustment for age. These definitions incorporate evidence that the cardiovascular risks associated with high blood pressure are continuous beginning at a level of 115/75 mm Hg. The definitions also emphasize that SBP is a more important CVD risk factor than diastolic blood pressure (DBP)—especially for individuals older than 50 years. Finally, since isolated diastolic hypertension is so uncommon among older patients, one may correctly classify an older patient’s hypertension in almost all cases based entirely on the level of their SBP.
 
 ## PATHOPHYSIOLOGIC CHARACTERISTICS

@@ -20,6 +20,14 @@ Per **KDIGO criteria**, AKI is diagnosed by any one of the following (pp. 2372, 
 | **Stage 2** | **2.0–2.9×** baseline | **<0.5 mL/kg per h** for **≥12 h** |
 | **Stage 3** | **3.0×** baseline **OR** SCr **≥4.0 mg/dL (≥353.6 μmol/L)** **OR** RRT initiation (or eGFR <35 mL/min per 1.73 m² if <18 y) | **<0.3 mL/kg per h** for **≥24 h** **OR** anuria **≥12 h** |
 
+<p data-content-block="how-to-read"><strong>How to read the KDIGO stages of acute kidney injury</strong></p>
+
+- **What it is for:** Kidney Disease: Improving Global Outcomes (KDIGO) stages of acute kidney injury (AKI) by the rise in serum creatinine or the fall in urine output, whichever gives the higher stage.
+- **The stages:** stage 1: creatinine 1.5–1.9 times baseline or a rise of 0.3 mg/dL (26.5 µmol/L) or more, or urine under 0.5 mL/kg per hour for 6–12 hours; stage 2: 2.0–2.9 times baseline, or urine under 0.5 mL/kg per hour for 12 hours or more; stage 3: 3 times baseline, creatinine 4.0 mg/dL (353.6 µmol/L) or more, or start of kidney replacement therapy, or urine under 0.3 mL/kg per hour for 24 hours or more or anuria for 12 hours or more.
+- **What it means:** a higher stage carries higher risk; AKI evolves over up to 7 days, dysfunction lasting 7 days to 3 months is acute kidney disease, and 3 months or more is chronic kidney disease.
+- **Exam trap:** in a sarcopenic older adult creatinine can double while still inside the laboratory reference range, which is already stage 2: compare with the person's baseline, not the normal range.
+- **Memory hook:** KDIGO goes "**1.5, 2, 3** times" for stages **1, 2, 3**; urine "**6, 12, 24** hours" climbs with them.
+
 <p data-content-block="how-to-read"><strong>How to distinguish AKI, acute kidney disease, and CKD</strong></p>
 
 - **Timeline cutoffs:** **AKI** evolves over ≤7 days; persistent dysfunction lasting **>7 days to <3 months** is termed **acute kidney disease**; **CKD** requires eGFR **<60 mL/min per 1.73 m²** or albumin-to-creatinine ratio (ACR) **>30 mg/g** for **≥3 months** (p. 2378).
@@ -84,6 +92,14 @@ Always review medications first—both to identify nephrotoxins and to adjust dr
 | **FeNa** | **<1%** | Typically **>1%** | **FeNa <1% also occurs in early sepsis, rhabdomyolysis, hemolysis, contrast AKI, and early GN**; **diuretics and CKD falsely raise FeNa >1%** even during true prerenal azotemia |
 | **Urine osmolality / SG** | **>500 mOsm/kg** (SG **>1.018**) | Typically **<350 mOsm/kg** | **Unreliable in older adults and CKD** due to baseline concentrating defects; hemodynamic fluid response is most diagnostic |
 | **Proteinuria** | Mild | Mild (**<1 g/d**) without prior CKD | **>1–3.5 g/d** suggests glomerular injury, NSAIDs, or **myeloma light chains** (missed by albumin dipstick → use sulfosalicylic acid or immunoelectrophoresis) |
+
+<p data-content-block="how-to-read"><strong>How to read the urinary indices in acute kidney injury</strong></p>
+
+* **What it is for:** separates prerenal azotemia (kidney underperfused, tubules intact) from acute tubular necrosis (ATN, tubules injured) in acute kidney injury by urine sediment and indices.
+* **The indices:** prerenal: bland sediment or hyaline casts, blood urea nitrogen to creatinine ratio over 20, fractional excretion of sodium (FeNa) under 1%, urine osmolality over 500 mOsm/kg, little protein; ATN: muddy brown granular and tubular cell casts, ratio 20 or less, FeNa usually over 1%, osmolality under 350 mOsm/kg.
+* **What it means:** indices point to the mechanism, but the response to fluids is the most reliable test of a prerenal state.
+* **Exam trap:** in older adults and chronic kidney disease the concentrating ability is reduced, so urine osmolality is unreliable; diuretics raise FeNa in a true prerenal state, and sepsis, contrast or rhabdomyolysis can lower it in ATN.
+* **Memory hook:** prerenal is "**dry kidney, thrifty tubule**": low sodium out (FeNa under **1**), concentrated urine (over **500**), ratio over **20**.
 
 - **Blood clues (p. 2381):** **Thrombotic microangiopathy (TTP/HUS)** shows severe anemia without bleeding, thrombocytopenia, schistocytes, ↑LDH, and ↓haptoglobin (check **ADAMTS13** and Shiga toxin–producing *E. coli*; **60–70%** of adult "atypical HUS" cases carry alternative complement pathway regulatory mutations). **Low anion gap** suggests multiple myeloma; **high anion gap + osmolal gap + oxalate crystals** suggests ethylene glycol.
 - **Imaging (p. 2381):** Simple bladder catheterization excludes urethral obstruction; perform **renal ultrasound or CT** unless another cause is clear. Obstruction can be radiologically occult with **volume depletion, retroperitoneal fibrosis, tumor encasement, or early obstruction**—pursue antegrade/retrograde pyelography if clinical suspicion stays high. Normal-sized kidneys favor AKI; **enlarged kidneys** suggest AIN or infiltration; **small kidneys** suggest CKD (except DM, HIV, or infiltrative disease).

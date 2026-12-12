@@ -54,6 +54,14 @@ Second, the individual must have the conceptual ability to appreciate the conseq
 
 *TABLE 10-1 ■ FOUR ELEMENTS THAT CONSTITUTE DECISION-MAKING ABILITIES*
 
+<p data-content-block="how-to-read"><strong>How to read the four elements of decision-making capacity</strong></p>
+
+- **What it is for:** the four abilities a clinician checks when judging whether an older adult has the capacity to make a specific decision at a specific time.
+- **The four:** understanding: grasps and retains the information and the link between interventions and outcomes; appreciation: sees how it applies to his own situation and the pros and cons; reasoning: compares the options and their consequences with a coherent rationale; expressing a choice: states a clear, consistent choice.
+- **What it means:** capacity needs all four for the decision at hand; begin and end by asking the person to explain the situation and the consequences of his choice in his own words.
+- **Exam trap:** capacity is decision-specific and can fluctuate; a diagnosis (dementia), age or a refusal that the doctor disagrees with does not by itself mean incapacity, and hearing, vision and language barriers are removed first.
+- **Memory hook:** "**U A R E**" capable: **U**nderstand, **A**ppreciate, **R**eason, **E**xpress a choice.
+
 Beginning and ending a discussion by asking the individual what their understanding of the situation is and what the consequences are of the choice that they have made is an important method of assuring that they were able to comprehend the information and that they appreciate the consequences of the decision they are making.
 
 Individuals must be able to reason, within their own frame of reference, why they are choosing a course of action. This is different from saying that a decision seems “reasonable” or “rational,” but rather it refers to the cognitive processing of values and beliefs in view of the information provided. Even if we feel—and even if most of society would feel—that an individual’s decision is irrational, it does not give us grounds to negate the person’s right to self-determination. Nonetheless, an individual’s ability to give a plausible rationale for his or her decision is sometimes used as secondary evidence of decisional capacity. That is, demonstrating justification for one’s choices (eg, religious belief, personal value, etc.) provides another level of assurance that the patient’s decision rests on intact reasoning, rather than a set of delusional or incoherent beliefs that may exist in the setting of cognitive impairment or psychiatric illness.

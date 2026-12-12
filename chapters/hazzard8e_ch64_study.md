@@ -188,6 +188,7 @@ Preliminary criteria came from **68** men with CTE aged 17 to 98 years (mean 59.
 
 - **Mild / Low CTE (Stages I–II):** Stage I has 1–2 focal perivascular sulcal epicenters; Stage II has ≥3 multiregional lesions with adjacent sulcal/gyral spread, **sparing the medial temporal lobe** (<5 of 10 consensus features).
 - **Severe / High CTE (Stages III–IV):** **medial temporal involvement** (hippocampus/amygdala/entorhinal) marks **Stage III**, and dense widespread cortex/brainstem/spinal cord p-tau + TDP-43 (sparing calcarine cortex) defines **Stage IV** (≥5 of 10 features).
+- **Memory hook:** McKee stages spread from **spot** to **spread** to **seahorse** to **everywhere**: I one or two frontal spots, II three or more cortical spots, III the hippocampus ("seahorse") and amygdala, IV the whole brain down to the spinal cord.
 
 Both epicenter number and anatomical spread advance across stages. Medial temporal involvement marks the transition to stage III. When whole-hemisphere slides are unavailable, consensus criteria grade CTE on restricted tissue blocks.
 

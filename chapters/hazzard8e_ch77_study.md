@@ -58,6 +58,7 @@ Include CSM in routine syncope evaluation unless a **carotid bruit** is present.
 - **OH timing:** initial **≤15 s**, classic **≤3 min**, delayed **>3 min** after standing — stop culprits first, then salt/fluids/compression or midodrine/fludrocortisone.
 - **Pacing vs counterpressure:** **cardioinhibitory VVS** (pause ≥3 s or HR <40 for >10 s) and **carotid sinus syndrome** (pause ≥3 s or SBP drop ≥50 mm Hg on CSM with syncope) respond to dual-chamber pacing; **vasodepressor VVS** uses counterpressure and fluids.
 - **Safety trap:** avoid carotid sinus massage with a **carotid bruit** or within **3 months** of TIA, stroke, or MI.
+- **Memory hook:** OH in three clocks: **I**nitial in **15** seconds, **C**lassic by **3** minutes, **D**elayed after **3**; the "**20/10** rule" sets the size of the fall.
 
 ### Cardiogenic syncope
 
@@ -250,6 +251,15 @@ Score 4 | 4.0% | p. 1202
 Score 5 | 6.7% | p. 1202
 Score 6 | 9.8% | p. 1202
 ```
+
+**How to read the CHA₂DS₂-VASc and HAS-BLED scores**
+
+- **What they are for:** in atrial fibrillation (AF), CHA₂DS₂-VASc estimates the yearly stroke risk that decides anticoagulation; HAS-BLED estimates bleeding risk on anticoagulation.
+- **CHA₂DS₂-VASc (0–9):** 1 point each for congestive heart failure, hypertension, age 65–74, diabetes, female sex and vascular disease (prior myocardial infarction, peripheral artery disease, aortic plaque); 2 points each for age 75 or more and prior stroke, transient ischemic attack or thromboembolism. Adjusted stroke risk rises from 0% a year at 0 to 2.2% at 2 and 4.0% at 4.
+- **Treatment line (Table 77-8):** anticoagulate nonvalvular AF at a score of 2 or more in men or 3 or more in women; valvular AF (moderate to severe mitral stenosis or a mechanical valve) takes warfarin whatever the score.
+- **HAS-BLED (0–9):** 1 point each for hypertension, abnormal kidney and abnormal liver function, stroke, bleeding history, labile international normalized ratio (INR), age over 65, and drugs (antiplatelets or nonsteroidal anti-inflammatory drugs) and alcohol; 0–2 is low, 3 or more high.
+- **Exam trap:** age and stroke count in both scores, so most older patients score high on both; since the benefit of anticoagulation outweighs bleeding risk in most, a high HAS-BLED calls for closer follow-up (blood count, liver and kidney tests), not by itself for withholding the anticoagulant.
+- **Memory hook:** in **CHA₂DS₂** the subscript **2** marks the two **double** items: **A**ge 75 and **S**troke.
 
 > Current practice (not the book): The 2024 ESC guideline replaces sex with CHA₂DS₂-VA, anticoagulating at ≥2 and considering at 1. Bleeding scores must never determine starting or stopping anticoagulation.
 

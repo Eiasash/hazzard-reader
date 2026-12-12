@@ -76,6 +76,14 @@ Kidney function is usually assessed by serum creatinine and blood urea nitrogen 
 
 > *FIGURE 83-1. Prognosis of chronic kidney disease (CKD) by glomerular filtration rate (GFR) and albuminuria category. (Reproduced with permission from Kidney Disease: Improving Global Outcomes (KDIGO) Diabetes Work Group. KDIGO 2020 Clinical Practice Guideline for Diabetes Management in Chronic Kidney Disease. _Kidney Int._ 2020;98[4S]:S1–S115.)*
 
+<p data-content-block="how-to-read"><strong>How to read the KDIGO prognosis grid for chronic kidney disease</strong></p>
+
+- **What it is for:** Kidney Disease: Improving Global Outcomes (KDIGO) 2012 heat map; it gives the prognosis of chronic kidney disease (CKD) in adults, older adults included, from two measures read together: glomerular filtration rate (GFR) and persistent albuminuria.
+- **How it is built:** rows are GFR categories in mL/min/1.73 m²: G1 normal or high ≥90, G2 mildly decreased 60–89, G3a 45–59, G3b 30–44, G4 15–29, G5 kidney failure under 15; columns are albumin-to-creatinine ratio categories: A1 under 30 mg/g (under 3 mg/mmol), A2 30–300 mg/g (3–30 mg/mmol), A3 over 300 mg/g (over 30 mg/mmol).
+- **The colours:** green low risk (with no other marker of kidney disease this is not CKD), yellow moderately increased, orange high, red very high; risk rises both down the rows and across the columns, so G3a with A3 is already red and G1 with A3 is orange.
+- **Exam trap:** an older adult with GFR 60–89 and albuminuria under 30 mg/g (G2 A1) and no other marker of kidney damage does not have CKD; albuminuria shifts prognosis as much as GFR does, so stage both letters (for example G3a A2), never the GFR alone.
+- **Memory hook:** **G** for **G**FR goes down the rows, **A** for **A**lbuminuria goes **A**cross; the colours climb like a traffic light, green to red.
+
 including after renal infarct), and renal pelvis dilatation (in ureteral or severe bladder outflow obstruction).
 
 Previous blood, urine, and imaging test results should be obtained if available to determine duration and rate of change. A detailed medical and surgical history should be obtained, including childhood diseases, in particular edema and proteinuria in the past and history of rheumatic fever or other severe conditions. The family history can point toward inheritable kidney diseases (including PKD and focal segmental glomerular sclerosis [FSGS]). Social history may identify exposure to toxins and herbal remedies. Additionally, the history can help to identify risk factors for progression of CKD to ESKD. A comprehensive physical examination can detect elevated blood pressure, obesity, signs of heart failure, pulmonary and peripheral edema, liver disease, vasculitis/autoimmune disease, etc.
@@ -195,6 +203,14 @@ Some GN conditions have a second peak in the geriatric population such as small-
 ![Table 83-2](hazzard8e_ch83_table83-2_p1284.webp)
 
 ANCA, antineutrophil cytoplasmic antibodies; GBM, glomerular basement membrane. _Modified with permission from Massry SG, Glassock RJ. Textbook of Nephrology, 4th ed. Baltimore, MD: Williams and Wilkins; 2000._
+
+<p data-content-block="how-to-read"><strong>How to read the classification of rapidly progressive glomerulonephritis</strong></p>
+
+- **What it is for:** sorts the causes of rapidly progressive glomerulonephritis (RPGN), crescentic disease that destroys kidney function over weeks, into primary types and secondary causes; in an older adult with hematuria, proteinuria and rising creatinine it guides serology and urgent biopsy.
+- **Primary types:** I anti-glomerular basement membrane (anti-GBM) disease without lung hemorrhage; II immune complex disease (no anti-GBM or ANCA); III pauci-immune with antineutrophil cytoplasmic antibodies (ANCA); IV both anti-GBM and ANCA; V pauci-immune without either; plus RPGN superimposed on other glomerular diseases (IgA nephropathy, membranous, mesangiocapillary).
+- **Secondary causes:** infections (endocarditis, hepatitis B and C, poststreptococcal, abscesses), multisystem disease (Goodpasture disease, lupus, vasculitis such as microscopic polyangiitis, granulomatosis with polyangiitis and eosinophilic granulomatosis, cryoglobulinemia, cancer, lymphoma) and drugs (allopurinol, hydralazine, D-penicillamine, rifampin).
+- **Exam trap:** small-vessel vasculitis has a second peak in older adults and often presents with systemic symptoms (fatigue, malaise, fever, weight loss), and its biopsy is pauci-immune; drugs such as hydralazine and allopurinol are on the list.
+- **Memory hook:** the primary types follow the antibodies: **I** = **I**mmune to the **GBM** (anti-GBM), **II** = **I**mmune **I**-complexes, **III** = **T**hree means **no** immune deposits (pauci-immune, ANCA), **IV** = both, **V** = neither.
 
 diabetes or malignancy are particularly at risk, and the sites of infection and causative organisms differ from the typical childhood disease.
 

@@ -252,6 +252,7 @@ The **2012 EULAR/ACR provisional criteria** require age 50 years or older, bilat
 - **Mandatory entry gate (before scoring):** **age ≥50**, **bilateral shoulder aching**, AND **abnormal CRP or ESR**.
 - **Classification thresholds:** **≥4 of 6 points** without ultrasound (68% sens / 78% spec), or **≥5 of 8 points** with ultrasound (66% sens / 81% spec); morning stiffness >45 min (+2) and negative RF/anti-CCP (+2) alone hit 4 points.
 - **Clinical check:** normal CK distinguishes PMR from myopathy; always screen for giant cell arteritis and reconsider PMR if prednisone 12.5–25 mg/day fails to improve symptoms by 2–4 weeks.
+- **Memory hook:** "**Fifty, two shoulders, and a fire**" (age 50, both shoulders, raised CRP or ESR) opens the gate; then "**stiff and seronegative**" scores the big two.
 
 ### Treatment and tapering
 

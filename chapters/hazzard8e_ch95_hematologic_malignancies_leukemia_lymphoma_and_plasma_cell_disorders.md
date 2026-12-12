@@ -76,6 +76,14 @@ Selection of treatment for patients with MDS depends not only on disease risk st
 
 > *[sic — Table 95-1 prints the lowest marrow-blast band as “< 2” and the hemoglobin band scoring 0 as “> 10”, so a value of exactly 2% or 10 g/dL falls in no band; the IPSS-R bands are ≤ 2% blasts and ≥ 10 g/dL hemoglobin (Harrison 22e, Table 107-7, p. 817).]*
 
+<p data-content-block="how-to-read"><strong>How to read the Revised International Prognostic Scoring System for myelodysplastic syndromes</strong></p>
+
+- **What it is for:** risk-stratifies newly diagnosed myelodysplastic syndromes (MDS) to predict survival and progression to acute myeloid leukemia (AML), and so picks the treatment intensity (Table 95-4).
+- **How it is built:** five variables are scored and added: cytogenetics 0 (very good) to 4 (very poor, more than 3 abnormalities); marrow blasts 0 (2% or less), 1 (over 2 to under 5%), 2 (5–10%), 3 (over 10%); hemoglobin 0 (10 g/dL or more), 1 (8 to under 10), 1.5 (under 8); platelets 0 (100 × 10⁹/L or more), 0.5 (50–100), 1 (under 50); neutrophils 0 (0.8 × 10⁹/L or more), 0.5 (under 0.8).
+- **What the total means:** the sum sets the risk group in Table 95-2 (very low 1.5 or less up to very high over 6); lower-risk disease is treated with supportive care, higher-risk disease with disease-modifying therapy.
+- **Exam trap:** cytogenetics weigh most (up to 4 points) and blasts next (up to 3), while each cytopenia adds at most 1.5; age is not in the score (it affected survival but not progression to AML).
+- **Memory hook:** "**C**hromosomes and **B**lasts **B**eat the blood counts": cytogenetics up to 4, blasts up to 3, hemoglobin, platelets and neutrophils only small steps.
+
 requiring assistance with instrumental activities of daily living (IADLs), impaired cognition, or mobility limitation were associated with higher likelihood to discontinue therapy early. Studies evaluating strategies for assessing frailty among MDS patients are presented in Table 95-3. Use of geriatric assessment and frailty screening can assist in treatment decision-making and guide supportive care.
 
 ### Treatment
@@ -85,6 +93,14 @@ Treatment strategies emphasize targeting higher-risk MDS and subgroups defined b
 ![Table 95-2](hazzard8e_ch95_table-95-2_p1485.webp)
 
 > **[sic]** Table 95-2 prints "< 1.5–3.0" for the Low risk group; in the original IPSS-R scoring system the Low risk score range is > 1.5–3.0 (Very low is ≤ 1.5). [Greenberg et al., 2012](https://pubmed.ncbi.nlm.nih.gov/22740453/).
+
+<p data-content-block="how-to-read"><strong>How to read the IPSS-R risk groups with survival and progression to leukemia</strong></p>
+
+- **What it is for:** turns the Revised International Prognostic Scoring System (IPSS-R) total from Table 95-1 into one of five risk groups for myelodysplastic syndromes, with median survival and median time until 25% have progressed to acute myeloid leukemia (AML).
+- **Bands:** very low 1.5 or less: survival 8.8 years, AML over 14.5 years; low over 1.5–3: 5.3 and 10.8; intermediate over 3–4.5: 3.0 and 3.2; high over 4.5–6: 1.6 and 1.4; very high over 6: 0.8 and 0.7 years.
+- **Management by band:** very low and low: supportive care for cytopenias (transfusion, erythropoiesis-stimulating agents, iron chelation when transfusion dependent with expected survival over 1 year); high and very high: hypomethylating agents (azacitidine, decitabine) or transplant in the fit (Table 95-4); intermediate is decided with fitness and goals.
+- **Exam trap:** the steep drop is between low and intermediate: survival roughly halves from 5.3 to 3.0 years and AML evolution falls from 10.8 to 3.2 years.
+- **Memory hook:** score bands step by **1.5** (1.5, 3, 4.5, 6), and median survival falls from about **9** years to under **1**: "one and a half points, one step down".
 
 Many MDS patients are also at risk for iron overload due to transfusion dependence. Iron chelation therapy should be initiated for those with lower-risk MDS, ongoing transfusion dependence, and expected survival greater than 1 year.
 
@@ -162,6 +178,14 @@ The disease characteristically proceeds through three phases: chronic (present i
 
 > **[sic]** Table 95-5 prints "Peripheral basophilia > 20%" and omits "unrelated to therapy" for thrombocytopenia < 100,000/µL; standard accelerated-phase criteria use ≥ 20% basophils and persistent thrombocytopenia < 100 × 10⁹/L unrelated to therapy (Harrison 22e, p. 838). Note also that the 2022 WHO 5th edition proposed removing accelerated phase in favor of high-risk chronic phase and blast phase.
 
+<p data-content-block="how-to-read"><strong>How to read the phases of chronic myelogenous leukemia</strong></p>
+
+- **What it is for:** stages chronic myelogenous leukemia (CML) into chronic, accelerated and blast phase, mainly by the share of blasts in blood or marrow, because prognosis and treatment change with the phase.
+- **The phases:** chronic phase: under 10% blasts; accelerated phase: any of 10–19% blasts, platelets under 100,000/µL, platelets over 1,000,000/µL despite therapy, basophils 20% or more, a new cytogenetic abnormality, or a growing spleen or white count on therapy; blast phase: 20% or more blasts, or blasts outside the marrow or in large clusters in the marrow.
+- **What the phase means:** the chronic phase is easily controlled without aggressive therapy and many patients are found by a high white count alone; accelerated and blast phases mean progression and a much worse outlook.
+- **Exam trap:** one criterion is enough for each advanced phase ("any of the following"); see the sic line above for the basophil and platelet wording.
+- **Memory hook:** blasts climb by tens: under **10** is **C**hronic (**C**alm), **10–19** is **A**ccelerated (**A**larm), **20** or more is **B**last (**B**lown).
+
 <a id="p1490"></a>**[p. 1490]**
 
 of the chronic phase is highly variable. In the chronic phase, the disease is easily controlled without aggressive therapy. Many patients are asymptomatic (diagnosis prompted by leukocytosis), common symptoms include fatigue, weight loss, and abdominal fullness or pain related to splenomegaly. The accelerated phase begins with gradual increases in white cells, platelets, and spleen size. Initially good maturation persists, but eventually more blasts are seen in the peripheral blood. The terminal phase of the disease is indistinguishable from acute leukemia. The blasts have myeloid surface markers in 85% of the patients and lymphoid markers in the remaining 15%.
@@ -191,6 +215,14 @@ The original Rai classification (Table 95-7) implied an orderly progression from
 Therapy for B-cell CLL is not considered curative and therefore has been reserved for patients who are symptomatic or who progress to develop cytopenias. Leukocytosis alone (stage 0) does not require therapy, because the prognosis of these patients is excellent in the absence of the other poor prognostic factors. The rate of increase of leukocytosis is a better indicator of disease activity than the absolute count. Leukostasis, associated with high circulating blast counts in acute leukemias, does not generally occur in this condition because most of the lymphocytes are mature, small cells.
 
 ![Table 95-7](hazzard8e_ch95_table-95-7_p1491.webp)
+
+<p data-content-block="how-to-read"><strong>How to read the Rai staging of chronic lymphocytic leukemia</strong></p>
+
+- **What it is for:** clinical staging of chronic lymphocytic leukemia (CLL) from the examination and blood count alone; it groups patients into low, intermediate and high risk.
+- **The stages:** 0 lymphocytosis only (low risk); 1 plus enlarged nodes and 2 plus enlarged spleen and/or liver (intermediate risk); 3 plus hemoglobin under 11 g/dL and 4 plus platelets under 100,000/µL, with or without nodes or organs (high risk).
+- **What the stage means:** in stage I or II, systemic therapy or local radiation can relieve symptoms but does not prolong survival; in stage III or IV treatment improves survival; the regimen then depends on del(17p), TP53 and IGHV mutation status, function and comorbidity.
+- **Exam trap:** anemia (hemoglobin under 11 g/dL) or thrombocytopenia (platelets under 100,000/µL) moves the patient straight to high risk even without nodes or organomegaly; stages are counted from the highest finding present, not added up.
+- **Memory hook:** Rai climbs with the problems: **L**ymphocytes, **L**umps (nodes), **L**arge organs, **L**ow hemoglobin, **L**ow platelets, stages 0 to 4.
 
 Treatment with systemic therapy or local radiation can be used to control symptoms in patients with stage I or II disease; however, symptomatic improvement does not appear to prolong survival. In contrast, patients with stage III or IV CLL have an improved survival with treatment.
 
@@ -266,6 +298,14 @@ recommendations for evaluation, staging, and response assessment for patients wi
 
 ![Table 95-10](hazzard8e_ch95_table-95-10_p1495.webp)
 
+<p data-content-block="how-to-read"><strong>How to read the revised staging of primary nodal lymphomas</strong></p>
+
+- **What it is for:** the revised (Lugano) anatomic staging of nodal lymphomas, read on positron emission tomography with computed tomography (PET/CT) for FDG-avid lymphomas and on CT for the rest; it splits disease into limited and advanced stage for treatment.
+- **The stages:** I one node or a group of adjacent nodes (or a single extranodal lesion without nodes); II two or more nodal groups on the same side of the diaphragm (or stage I or II nodes with limited contiguous extranodal spread); III nodes on both sides of the diaphragm, or above it with the spleen; IV additional noncontiguous extralymphatic involvement.
+- **What it means:** stages I–II are limited and III–IV advanced; bulky disease is 10 cm or more on CT or over one third of the chest diameter, and bulky stage II is treated as limited or advanced by histology and prognostic factors.
+- **Exam trap:** tonsils, Waldeyer ring and spleen count as nodal sites, so splenic involvement does not make the disease stage IV; the E suffix applies only to limited stages.
+- **Memory hook:** the **diaphragm divides**: **one** site is I, **one side** is II, **both sides** is III, **beyond the nodes** is IV.
+
 Clinical Risk Prognostic Models
 
 Impact of age across all prognostic models. The most frequently utilized model is the international prognostic index (IPI) that identifies five clinical factors as prognostic variables for progression-free survival (PFS) and OS in DLBCL (Table 95-11). Importantly, chronologic age remains an integral part of many lymphoma clinical risk predictors, including the IPI, the follicular lymphoma IPI (FLIPI), the mantle cell IPI (MIPI), and the HL international prognostic score (IPS). However, the populations from which these prognostic indices were developed may not have uniformly included older patients. For example, the IPS included patients up to 65 years old, with ages 55 to 65 representing only 9% of the study population. It is well appreciated that age is a continuous variable and that a more clinically relevant cutoff above which patients are likely to require treatment modifications exists between 70 and 75 years in the current era.
@@ -285,6 +325,14 @@ Recently, a predictive model for DLBCL risk of CNS relapse was reported. This va
 ![Table 95-11](hazzard8e_ch95_table-95-11_p1496.webp)
 
 > **[sic]** Table 95-11 prints hemoglobin thresholds in g/L (< 12 g/L for FLIPI/FLIPI2 and < 10.5 g/L for IPS); the standard clinical units are g/dL (< 12 g/dL and < 10.5 g/dL). Table 95-11 also prints IPI extranodal sites as "ENS > 2" (classic IPI is > 1 extranodal site, i.e., ≥ 2 sites; Harrison 22e, Table 113-7, p. 861) and IPS white blood cell count as "WBC > 15" without units (standard IPS is ≥ 15,000/µL; Harrison 22e, p. 869).
+
+<p data-content-block="how-to-read"><strong>How to read the prognostic scores for lymphomas</strong></p>
+
+- **What it is for:** clinical risk scores that predict survival in each lymphoma: International Prognostic Index (IPI) for diffuse large B-cell lymphoma, FLIPI and FLIPI2 for follicular lymphoma, MIPI for mantle cell, PIT for T-cell lymphoma and the International Prognostic Score (IPS) for Hodgkin lymphoma; each adverse factor scores 1 point.
+- **IPI:** age over 60, stage III/IV, performance status over 1, lactate dehydrogenase (LDH) above normal, more than 1 extranodal site; 0–1 low (5-year survival 73%), 2 low-intermediate (51%), 3 high-intermediate (43%), 4–5 high (26%).
+- **FLIPI:** age over 60, stage III/IV, hemoglobin under 12 g/dL, LDH above normal, more than 4 nodal sites; 0–1 low (10-year survival 71%), 2 intermediate (51%), 3 or more high (36%); the table prints the intermediate band as 1–2.
+- **Exam trap:** age is a factor in almost every score, so an older patient starts with a point; the units and the IPI extranodal cut-off are corrected in the sic line above (hemoglobin in g/dL, more than 1 extranodal site).
+- **Memory hook:** IPI is **APLES**: **A**ge, **P**erformance status, **L**DH, **E**xtranodal sites, **S**tage; FLIPI is **NoLASH**: **No**dal sites, **L**DH, **A**ge, **S**tage, **H**emoglobin.
 
 Treatment In the older patient, establishing clinical and disease-associated risk predictors is an essential part of the assessment, but this evaluation still represents an incomplete clinical picture for the treating oncologist. With increasing age, the patient may have aging-associated risk factors that may be equally or more profound than the aforementioned lymphoma factors and ultimately define the range of therapeutic options. The oncogeriatric factors of life expectancy, comorbidity, frailty, and geriatric syndromes independently predict treatment-associated morbidity and mortality, and consequently become essential considerations when deriving a treatment strategy. Ultimately, these clinical concerns are most weighty when there is an aggressive histology that is potentially curable, but therapy is associated with very real risks. In recent years, several studies have identified frailty as a predictor of chemotherapy tolerance and survival. Geriatric assessments provide physicians with a tool to individualize decision-making based on factors beyond age and documented comorbidity. Further, there are modified chemotherapy regimens geared toward older or more frail patients, with the goal of reducing toxicity while optimizing survival. One example is a reduced dose version of the common combination of cyclophosphamide, doxorubicin hydrochloride (hydroxydaunorubicin), vincristine sulfate (Oncovin), and prednisone, or CHOP.
 
@@ -360,6 +408,14 @@ Chemoimmunotherapy Therapy for advanced-stage FL is generally indicated when the
 
 > **[sic]** Table 95-13 prints β2-microglobulin as "B2M ≥ 3 g/dL"; the GELF criterion threshold is ≥ 3 mg/L (and the GELF cytopenia threshold is absolute neutrophil count [ANC] < 1.0 × 10⁹/L rather than total WBC < 1 × 10⁹/L).
 
+<p data-content-block="how-to-read"><strong>How to read the indications for therapy in follicular lymphoma</strong></p>
+
+- **What it is for:** separates high-tumour-burden follicular lymphoma, which needs treatment, from low-burden disease, which can be watched (the GELF criteria of the Groupe d'Etude des Lymphomes Folliculaires).
+- **Treat when at least one is present:** 3 distinct nodal sites each 3 cm or more; a single nodal site 7 cm or more; symptomatic splenomegaly; cytopenias; leukemic phase (over 5 × 10⁹/L circulating cells); pleural effusion or ascites; B symptoms (fever, drenching night sweats, weight loss); raised LDH or β2-microglobulin; performance status 1 or more.
+- **What it means:** with none present the slow, waxing and waning disease is often asymptomatic and may not need therapy; a rapidly growing node, new B symptoms, hypercalcemia or a rising LDH raise concern for transformation to a large-cell lymphoma.
+- **Exam trap:** the β2-microglobulin cut-off is 3 mg/L and the cytopenia is a low neutrophil count (see the sic line above), not the printed g/dL and white count.
+- **Memory hook:** "**three threes or one seven**": 3 sites of 3 cm, or one site of 7 cm, starts treatment.
+
 Relapsed Disease At relapse, the selection of salvage regimens depends on the efficacy and tolerability of prior therapies. Rituximab is generally included if the benefit from initial therapy was more than 6 months, and data support maintenance rituximab in the relapsed setting as well. Radioimmunotherapy with <sup>90</sup>Y-ibritumomab tiuxetan and <sup>131</sup>I-tositumumab represents an effective approach and is a particular consideration in older patients with comorbidities not appropriate for chemotherapy. The oral phosphatidylinositol 3-kinase (PI3K) inhibitor idelalisib has proven safety and efficacy in relapsed indolent NHL refractory to rituximab and alkylators. Other aggressive options as used in relapsed/refractory DLBCL, such as ASCT or CAR-T therapy may be considered for select patients with short remission duration (< 2 years) from initial chemoimmunotherapy induction.
 
 Risk of transformation Up to half of patients may experience transformation to a more aggressive biology that approximates DLBCL in appearance. Clinically, transformation is often heralded by a rapidly growing nodal mass, new-onset B symptoms, hypercalcemia, elevated
@@ -423,6 +479,14 @@ Definition MGUS is an asymptomatic premalignant condition characterized by the p
 ![Table 95-14](hazzard8e_ch95_table-95-14_p1502.webp)
 
 > **[sic]** In the Light chain MGUS row, Table 95-14 prints "Urinary monoclonal protein 500 mg/24 h" without the "<" symbol; IMWG criteria specify < 500 mg/24 h (whereas Smoldering myeloma is ≥ 500 mg/24 h). Table 95-14 and p. 1503 also print smoldering myeloma marrow plasma cells as "10%–60%" and myeloma as "> 60%" ("more than 60%"); 2014 IMWG criteria use non-overlapping ranges of 10% to < 60% for smoldering myeloma and ≥ 60% for multiple myeloma, plus additional SLiM myeloma-defining biomarkers (involved/uninvolved serum FLC ratio ≥ 100 with involved FLC ≥ 100 mg/L, or > 1 MRI focal lesion ≥ 5 mm; Harrison 22e, Table 116-1, p. 888).
+
+<p data-content-block="how-to-read"><strong>How to read the diagnostic criteria for plasma cell disorders</strong></p>
+
+- **What it is for:** International Myeloma Working Group criteria that separate monoclonal gammopathy of undetermined significance (MGUS), solitary plasmacytoma, smoldering myeloma and multiple myeloma by the size of the monoclonal protein, the share of marrow plasma cells and end-organ damage.
+- **The steps:** non-IgM MGUS: protein under 30 g/L, marrow plasma cells under 10%, no end-organ damage, about 1% a year progress; smoldering myeloma: IgG or IgA protein 30 g/L or more or urine protein 500 mg/24 h or more and/or marrow plasma cells 10–60%, still no damage, about 10% a year for the first 5 years; multiple myeloma: end-organ damage (CRAB) or marrow plasma cells over 60%.
+- **What it means:** MGUS and smoldering myeloma are watched; myeloma with damage is treated; solitary plasmacytoma is a single biopsy-proven lesion with otherwise normal imaging, and minimal marrow involvement raises its progression to myeloma (60% for bone, 20% for soft tissue in 3 years).
+- **Exam trap:** IgM MGUS progresses to Waldenström macroglobulinemia, not myeloma, so look for lymphoproliferative signs (hyperviscosity, nodes, organomegaly) rather than CRAB; light chain MGUS has an abnormal free light chain ratio with urine protein under 500 mg/24 h.
+- **Memory hook:** **CRAB** marks myeloma: **C**alcium high, **R**enal failure, **A**nemia, **B**one lesions; the protein and marrow cut-offs are "**30** and **10**".
 
 <a id="p1503"></a>**[p. 1503]**
 

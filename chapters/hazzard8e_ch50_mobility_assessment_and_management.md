@@ -64,6 +64,15 @@ Professional observation measures reflect the opinion of an experienced assessor
 
 ![Table 50-2 continued](hazzard8e_ch50_table-50-2-continued_p744.webp)
 
+<p data-content-block="how-to-read"><strong>How to read the instruments that screen and classify mobility</strong></p>
+
+- **What it is for:** chooses a mobility measure for an older adult by the range of mobility it covers (nonambulatory, ambulatory, vigorous) and by how it is gathered: self-report, professional observation or a timed performance test.
+- **Self-report scores:** PROMIS mobility and SF-36 physical function: higher is better (SF-36 0–100, insensitive at low mobility); Avlund Mob-T and Mob-H 0–6, 6 independent in all six activities; Rosow-Breslau and mobility modifications pick up early (preclinical) limitation.
+- **Observation scores:** Barthel 10 items scored 0/5/10/15, total 100 = independent (meaningful change 9.8 points); Functional Independence Measure (FIM) items 1 (total assistance) to 7 (complete independence); Minimum Data Set (MDS) items 0 (helper does all) to 6 (no help).
+- **Performance cut-offs:** Short Physical Performance Battery (SPPB) 0–12, under 10 predicts disability, 1 point is a substantial change; gait speed over 1.2 m/s desired, under 1.0 m/s risk of disability, under 0.6 slow, under 0.4 very slow, change of 0.05 small and 0.10 m/s substantial; Timed Up and Go (TUG) under 10 s normal, under 20 s able to go out alone, over 30 s needs help; 6-minute walk at least 300 m for a community walker (change 20 m small, 50 m substantial).
+- **Exam trap:** the direction differs: the Rosow-Breslau scores 1 for each task he cannot do (higher is worse), while Avlund, Barthel, FIM and MDS score what he can do (higher is better); on timed tests a longer time is worse.
+- **Memory hook:** **TUG** in tens: **10** fine, **20** out the door, **30** needs a hand; **SPPB** "Stand, Pace, Poise, Balance": under 10 of 12 flags trouble.
+
 > Current practice (not the book): For fall-risk stratification, the World Falls Guidelines (2022) recommend usual gait speed `<0.8 m/s` (Grade 1A), with Timed Up and Go (TUG) `>15 s` as an alternative (Grade 1B; mixed predictive accuracy in high-functioning community older adults — Schoene et al., *J Am Geriatr Soc* 2013). Under EWGSOP2 (2019), gait speed `≤0.8 m/s`, SPPB `≤8`, TUG `≥20 s`, or 400-m walk non-completion / `≥6 min` defines low physical performance, which classifies sarcopenia as severe only when low muscle strength and low muscle quantity/quality are also present.
 
 <a id="p745"></a>**[p. 745]**
@@ -87,6 +96,14 @@ Basic mobility problems include tasks such as getting around inside the house an
 ![Table 50-3](hazzard8e_ch50_table-50-3_p745.webp)
 
 > *[sic — Table 50-3 describes the Modified Gait Efficacy Scale (mGES) as a "seven-item scale"; Newell, VanSwearingen, Hile, & Brach (Phys Ther 2012;92:318–328) validated the mGES as a 10-item scale rated 1–10 (total 10–100).]*
+
+<p data-content-block="how-to-read"><strong>How to read the instruments for psychological factors in mobility</strong></p>
+
+- **What it is for:** measures the fear, low confidence, avoidance and attention problems that limit an older adult's mobility beyond strength and balance.
+- **The instruments:** fear: "Are you afraid of falling?" (yes/no) or a 0–4 rating; confidence: Falls Efficacy Scale (FES, 10 items rated 1 very confident to 10 not confident; over 80 means increased fall risk), Activities-specific Balance Confidence scale (ABC, 16 items, 0–100, 100 complete confidence), Modified Gait Efficacy Scale (walking activities, 1 no confidence to 10 complete confidence); avoidance: "Has fear of falling made you avoid activities?"; attention: Digit Symbol Substitution Test (0–100, higher is better).
+- **What it means:** fear of falling and poor attention worsen mobility independently of strength, so a positive answer adds fear-targeted therapy to the plan.
+- **Exam trap:** the scales run in opposite directions: on the FES a higher score is worse, on the ABC and gait efficacy scale a higher score is better.
+- **Memory hook:** "**Fear** scores **F**all (FES: higher is worse), **Confidence** scores **C**limb (ABC, gait efficacy: higher is better)".
 
 > Current practice (not the book): The World Falls Guidelines (2022) recommend assessing concern about falling with the 16-item Falls Efficacy Scale–International (FES-I; each item scored 1 [not at all concerned] to 4 [very concerned], total 16–64: 16–19 low, 20–27 moderate, 28–64 high concern) or the 7-item Short FES-I (total 7–28: 14–28 high concern).
 
@@ -177,6 +194,14 @@ As a general rule, there are links among walking speed, energy expenditure, and 
 There are no established standards for the overall evaluation and treatment of mobility problems in older adults. Currently, the most common approach is similar to the ones used for other geriatric syndromes. These approaches are all based on a biopsychosocial model that incorporates
 
 ![Table 50-5](hazzard8e_ch50_table-50-5_p750.webp)
+
+<p data-content-block="how-to-read"><strong>How to read the seven-level classification of mobility</strong></p>
+
+- **What it is for:** an example of grading mobility by energy cost in metabolic equivalents (METs; 1 MET is resting energy use), from vigorous to bed-bound, to place an older adult on a mobility ladder and track change.
+- **The levels:** 1 sustained vigorous activity of at least 30 minutes (running, tennis; over 4 METs); 2 at least 60 minutes at usual pace, walking 1.6 km or more (3.5–4 METs); 3 at least 15 minutes at usual pace, walking 0.8 km (2.5–3.5 METs); 4 walks one block, may be slow or use a cane (2.0–2.5 METs); 5 difficulty with one block but walks across a room, may use a cane or walker (under 2 METs); 6 wheelchair indoors, transfers independently (1.5 METs); 7 needs help to transfer from chair or bed (1 MET).
+- **What it means:** the level shows where the person sits on the nonambulatory, ambulatory and vigorous range, which guides the choice of assessment tool (Table 50-2) and the goal of treatment.
+- **Exam trap:** the scale runs the other way from most function scores: level 1 is the best and level 7 the worst.
+- **Memory hook:** seven levels from **jogger** to **hoist**: 1 vigorous, 2 a long walk, 3 a short walk, 4 one block, 5 across the room, 6 wheelchair, 7 needs help to transfer; fewer METs at each step.
 
 <a id="p751"></a>**[p. 751]**
 

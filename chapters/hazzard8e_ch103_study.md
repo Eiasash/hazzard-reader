@@ -45,6 +45,7 @@ In 2010, Wolfe and colleagues published criteria requiring no tender-point exami
 
 - **Two qualifying score paths (symptoms ≥3 months):** **WPI ≥7 with SS ≥5**, OR **WPI 3–6 with SS ≥9** (revised to **WPI 4–6** in 2016; no tender-point exam required).
 - **2016 generalized-pain rule & exam trap:** 2016 requires pain in **4 of 5 regions** (excluding jaw, chest, and abdomen) and **dropped** the exclusion of other disorders, so fibromyalgia can coexist with rheumatic disease; the 2011 self-report survey (total ≥13/31) is for research, not individual diagnosis.
+- **Memory hook:** "**seven and five, or three and nine**": many painful places with some symptoms, or few places with many symptoms; the criteria moved from tender **points** (1990) to painful **places** (2011) to a generalised **pattern** (2016).
 
 ### The 2016 revision
 

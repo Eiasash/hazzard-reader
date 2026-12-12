@@ -54,6 +54,14 @@ The prevalence of ASB increases with age and is more prevalent in those residing
 
 ![Table 106-1](hazzard8e_ch106_table-106-1_p1701.webp)
 
+<p data-content-block="how-to-read"><strong>How to read the definitions of bacteriuria and urinary tract infection</strong></p>
+
+- **What it is for:** the working definitions for urine findings and urinary tract infection (UTI) syndromes in older adults, so that asymptomatic bacteriuria is not treated as infection.
+- **Asymptomatic bacteriuria:** a uropathogen in significant numbers without genitourinary symptoms: in women 2 consecutive clean-catch samples with 10⁵ colony-forming units (cfu)/mL or more (no more than 2 species), in men 1 such sample, or in either 1 catheter specimen with 10² cfu/mL or more of one uropathogen.
+- **The syndromes:** pyuria: 10 or more white cells per high-power field; acute simple cystitis: pyuria and bacteriuria with symptoms confined to the bladder; complicated UTI: signs beyond the bladder (fever, rigors, flank pain, costovertebral angle tenderness, pelvic or perineal pain in men); recurrent UTI: 3 or more in 12 months or 2 or more in 6 months; catheter-associated UTI: symptoms with a catheter now or removed within 48 hours and 10⁵ cfu/mL or more (some have only 10²–10³).
+- **Exam trap:** bacteriuria and pyuria without symptoms are asymptomatic bacteriuria, which is not screened for or treated outside specific situations; the dipstick (leukocyte esterase, nitrite) only suggests white cells or bacteria.
+- **Memory hook:** "**Two** for **her**, **one** for **him**, **one** from the **tube**": 2 voided samples of 10⁵ in women, 1 in men, 1 catheter sample of 10²; recurrent is "**3 in 12** or **2 in 6**" months.
+
 ASB often resolves spontaneously, without antibiotic treatment. A large cohort study evaluating the prevalence of ASB in older men and women living in the community reported that almost 30% of individuals with ASB at baseline had negative urine cultures at 6 months, whereas among those adults that were negative for ASB at baseline, 6% developed bacteriuria at 6 months.
 
 ### UTI in Older Adults
@@ -151,6 +159,13 @@ If upon active monitoring symptoms persist and no other identifiable cause is fo
 **Pharmacologic therapy for ASB in older adults** In general, ASB does not require treatment in older adults. However, screening for ASB along with short course of antibiotic treatment (one or two doses) is recommended prior to endoscopic urologic procedures associated <a id="p1708"></a>**[p. 1708]** with mucosal trauma. The antibiotic course should be targeted based on the organism identified from the screening urine culture. The therapy should be initiated 30 to 60 minutes before the procedure.
 
 ![Table 106-5](hazzard8e_ch106_table-106-5_p1708.webp)
+
+<p data-content-block="how-to-read"><strong>How to read the definitions of urinary tract infection with an indwelling catheter</strong></p>
+
+- **What it is for:** separates catheter-associated urinary tract infection (CAUTI) from catheter-associated asymptomatic bacteriuria in long-term care residents, by three definitions: Infectious Diseases Society of America (IDSA) 2009, Society for Healthcare Epidemiology of America (SHEA) surveillance 2012 and the Society for Post-Acute and Long-Term Care Medicine (AMDA) consensus 2019.
+- **How each is built:** at least one compatible sign with no other cause (fever, rigors, new hypotension, new delirium or functional decline, flank or suprapubic pain, costovertebral angle tenderness, hematuria, or pain or swelling of testis, epididymis or prostate; urinary symptoms count only after the catheter was removed within 48 hours) plus a catheter urine culture of 10³ colony-forming units (cfu)/mL or more of at least 1 species (IDSA) or 10⁵ cfu/mL or more (SHEA, AMDA).
+- **Exam trap:** almost everyone with a long-term catheter has bacteriuria and pyuria, so neither a positive culture, pyuria nor cloudy or smelly urine alone makes a CAUTI; a symptom without another source is required.
+- **Memory hook:** the three societies count colonies by "**3, 5, 5**" as powers of ten: Infectious Diseases Society of America 10 to the **3**, the two nursing-home definitions 10 to the **5**; every definition still needs a **symptom plus** a culture.
 
 **Pharmacologic therapies for community-dwelling older adults** Treatment of UTI for community-dwelling older adults generally follows the same diagnostic algorithm used in younger adults. However, a urine culture should be obtained to guide treatment, as older adults are at higher risk for harboring multidrug-resistant organisms (MDROs). For acute simple cystitis, the International Clinical Practice Guidelines issued by the European Society for Microbiology and Infectious Diseases and the IDSA recommend as first-line treatment either nitrofurantoin monohydrate/macrocrystals, 100 mg twice daily for 5 days, OR TMP/SMX, 160/800 mg twice daily for 3 days. Fosfomycin (3 g as a single dose) is an acceptable alternative, although few studies have demonstrated inferior efficacy compared to nitrofurantoin or TMP/SMX for treatment of uncomplicated UTI. Fosfomycin continues to have activity against many multidrug-resistant isolates. However, there are concerns that overuse of fosfomycin may result in increasing rates of resistance. Therefore, current recommendations are to use fosfomycin when suspecting infection with multidrug-resistant pathogens or when other first-line agents cannot be used (Table 106-6).
 

@@ -28,6 +28,14 @@ Three conceptual models explain how disease produces real-world disability. Earl
 
 ![Figure 55-2: WHO International Classification of Functioning, Disability, and Health (ICF) biopsychosocial framework (p. 819)](hazzard8e_ch55_figure55-2.webp)
 
+**How to read the International Classification of Functioning, Disability and Health (ICF)**
+
+- **What it is for:** the World Health Organization framework that describes a person's function as the interaction of a health condition with body functions and structures, activities and participation, shaped by environmental and personal factors; rehabilitation uses it to organise problems and goals.
+- **How to read the boxes:** health condition (disease, injury or aging) at the top; body functions and structures (physiology and anatomy), activity (doing a task) and participation (taking part in real-life situations) across the middle; environmental factors (physical, social, attitudinal) and personal factors (age, habits, coping) at the bottom; every arrow runs both ways.
+- **What it means:** disability can arise at any level, and an intervention can act at any level, for example removing a barrier at home improves participation without changing the impairment.
+- **Exam trap:** unlike the older one-way Nagi disablement model (Figure 55-1), the ICF is interactive and includes the environment and personal factors.
+- **Memory hook:** "**Body**, **Doing**, **Belonging**": body functions, activity, participation, all set in the **Environment** and the **Person**.
+
 Under the ICF model, **disability means decline at any level**. Consider an older woman with knee osteoarthritis and a hip fracture living alone upstairs. She needs housing and social planning alongside leg strengthening. Focusing only on strength while ignoring stairs and caregiver distance is a common discharge trap.
 
 ![Figure 55-3: Using the ICF model to organize patient problems and generate clinical hypotheses (p. 819)](hazzard8e_ch55_figure55-3.webp)
@@ -59,6 +67,14 @@ Brief office tests screen range of motion (ROM), strength, balance, and activiti
 | Standing balance (side-by-side, semitandem, tandem) | Static balance | Balance with smaller base of support |
 | Romberg test (eyes closed) | Proprioception | Balance without visual input |
 | UAB Life-Space Assessment | 4-week home and community mobility | Nonphysical barriers (emotional, socioeconomic) |
+
+**How to read the office physical performance tests**
+
+- **What it is for:** quick screening maneuvers in the office for an older adult being evaluated for disability or rehabilitation; each task points to the attribute it tests and the daily function at stake, and repeating them tracks progress.
+- **How to use it:** read across a row: a failed task (for example, cannot put a heavy book on an overhead shelf) points to the attribute (shoulder strength and range of motion) to examine further and to the function at risk (housework).
+- **Cut-offs:** three of the tasks (five timed chair rises, gait speed, side-by-side, semitandem and tandem stance) make up the Short Physical Performance Battery, scored 0–12, where under 10 predicts disability; gait speed under 1.0 m/s predicts future disability (Table 50-2).
+- **Exam trap:** chair rises test lower-limb strength and gait speed tests dynamic balance and predicts falls, morbidity and mortality; the Romberg (eyes closed) tests proprioception, not cerebellar function; life-space assessment covers the past 4 weeks and adds non-physical barriers.
+- **Memory hook:** **SPPB** = **S**tand up five times, **P**ace (gait speed), **P**oise (three stances), **B**attery of 12.
 
 The University of Alabama at Birmingham (UAB) Life-Space Assessment tracks actual mobility over 4 weeks. It uncovers emotional or socioeconomic barriers that clinic exams miss. On exams, do not confuse gait speed with **timed rise to standing 5 times**. Both relate to ambulation, but five chair rises specifically tests lower-limb strength for stairs.
 

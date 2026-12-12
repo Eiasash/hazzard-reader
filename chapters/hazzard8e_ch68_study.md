@@ -42,6 +42,14 @@ The International Classification of Diseases, 11th Revision (ICD-11) separates *
 
 ![Table 68-2: Updated ICD-11 chronic primary and secondary pain classifications (p. 1056)](hazzard8e_ch68_table68-2_p1056.webp)
 
+**How to read the ICD-11 chronic pain classification**
+
+- **What it is for:** the 2019 International Association for the Study of Pain (IASP) classification of chronic pain (pain persisting or recurring for more than 3 months) for the International Classification of Diseases, 11th revision (ICD-11).
+- **How it is built:** two columns: chronic primary pain, where the pain is a disease in its own right (chronic primary musculoskeletal pain such as nonspecific low back pain, chronic widespread pain such as fibromyalgia, complex regional pain syndrome, chronic primary headache or orofacial pain, chronic primary visceral pain); and chronic secondary pain, where pain is a symptom of another condition (secondary musculoskeletal, neuropathic, secondary headache or orofacial, secondary visceral, cancer-related, postsurgical or posttraumatic pain).
+- **What it means:** naming the type separates pain that is itself the disease from pain that signals another disease, whose cause is then looked for and treated.
+- **Exam trap:** complex regional pain syndrome sits under primary pain, while other neuropathic pain is secondary; cancer and postsurgical pain exist only on the secondary side.
+- **Memory hook:** "**Primary** pain is the **Problem**, **secondary** pain is a **Signal**" of another disease.
+
 ### Sensitization and pain mechanisms
 
 Acute injury activates local immune cells to release inflammatory chemicals. These signals trigger nerve-ending mediators that protect healing tissue:

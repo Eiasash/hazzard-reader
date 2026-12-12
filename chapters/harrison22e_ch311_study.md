@@ -20,6 +20,14 @@ Severity-of-illness (SOI) scores are derived from patients already admitted to t
 | **CNS:** Glasgow Coma Scale | 15 | 13–14 | 10–12 | 6–9 | <6 |
 | **Renal:** Creatinine, mg/dL (μmol/L) or UOP (mL/d) | <1.2 (110) | 1.2–1.9 (110–170) | 2.0–3.4 (171–299) | 3.5–4.9 (300–440) or <500 mL/d | >5.0 (440) or <200 mL/d |
 
+<p data-content-block="how-to-read"><strong>How to read the Sequential Organ Failure Assessment (SOFA) score</strong></p>
+
+* **What it is for:** scores organ dysfunction in critically ill patients across six systems, each 0–4 (total 0–24); an acute rise of 2 or more with infection defines sepsis (Sepsis-3).
+* **The six systems:** respiration (PaO₂/FiO₂ ratio, under 200 or 100 with respiratory support for 3 or 4); coagulation (platelets ×10³/µL: under 150, 100, 50, 20); liver (bilirubin mg/dL: 1.2–1.9, 2.0–5.9, 6.0–11.9, over 12); cardiovascular (mean arterial pressure under 70 mm Hg, then rising vasopressor doses); central nervous system (Glasgow Coma Scale 13–14, 10–12, 6–9, under 6); kidney (creatinine mg/dL 1.2–1.9, 2.0–3.4, 3.5–4.9, over 5, or urine under 500 or 200 mL a day).
+* **What it means:** higher totals mean higher mortality across a population; the score tracks change over time but cannot predict the outcome of one patient. Outside the intensive care unit, quick SOFA (respiratory rate 22 or more, altered mentation, systolic pressure 100 mm Hg or less; 2 of 3) flags risk.
+* **Exam trap:** respiratory rate is a quick SOFA item, not a SOFA item; SOFA rates breathing by oxygenation.
+* **Memory hook:** SOFA's six are the six organs that fail: "**Brain, Breath, Blood pressure, Blood (platelets), Bile (bilirubin), Bladder (kidney)**".
+
 - **APACHE II and GCS (Table 311-2, Fig. 311-1, pp. 2292–2293):** Combines **age** (<45 = 0; 45–54 = 2; 55–64 = 3; 65–74 = 5; **≥75 = 6**), **chronic health points** (elective postoperative = 2; emergency surgical or nonsurgical = 5), and the **worst values of 12 physiologic variables in the first 24 h** of ICU admission (serum creatinine points are **doubled for acute renal failure**; GCS contribution = **15 − GCS**).
 - **Glasgow Coma Scale (range 3–15, Table 311-2, p. 2292):** Sums exactly three domains:
   - **Eye opening (1–4):** 4 spontaneous, 3 verbal stimuli, 2 painful stimuli, 1 none.
