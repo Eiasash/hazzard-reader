@@ -17627,19 +17627,19 @@
     "id": "mcq-12bd8ee2ecd178423b7bd568",
     "sourceIndex": 222,
     "kind": "practice",
-    "q": "An older woman with long-standing hypertension develops dizziness when her blood pressure falls abruptly after a treatment change. Why can cerebral ischemic symptoms occur even within a blood pressure range considered normal?",
+    "q": "An older woman with long-standing hypertension becomes dizzy when her blood pressure falls quickly after a treatment change, although the new readings are in the normal range. What explains her symptoms?",
     "o": [
-      "The cerebral autoregulatory threshold shifts toward lower blood pressures",
-      "The cerebral autoregulatory threshold shifts toward higher blood pressures",
-      "Long-term antihypertensive treatment progressively reduces cerebral blood flow",
-      "Abrupt blood pressure falls cause reflex vasoconstriction in cerebral vessels"
+      "Her autoregulation threshold has shifted to lower pressures",
+      "Her autoregulation threshold has shifted to higher pressures",
+      "Long-term treatment has steadily reduced cerebral blood flow",
+      "A fall in pressure constricts her cerebral vessels"
     ],
     "c": 1,
     "accepted": [
       1
     ],
     "t": "Hazzard",
-    "explanation": "**Chronic hypertension shifts cerebral autoregulation upward, so abrupt drops cause ischemia at normal pressures.** Because the lower autoregulatory threshold sits higher than normal, cerebral blood flow declines earlier during sudden pressure falls. Hypertension also impairs baroreflex sensitivity and ventricular compliance, further heightening vulnerability to acute postural drops.\n\n**A. Threshold shifts to lower pressures.** A downward autoregulatory shift would protect brain perfusion during blood pressure drops. Chronic hypertension instead shifts the lower perfusion threshold upward toward higher pressures.\n**B. Threshold shifts to higher pressures.** Upward-shifted autoregulation causes cerebral blood flow to fall at apparently normal blood pressures (pp. 667–668). Rapid blood pressure reductions therefore trigger cerebral ischemia before hypotensive thresholds are reached.\n**C. Long-term therapy reduces perfusion.** Chronic hypertension treatment actually stabilizes blood pressure regulation and supports cerebral perfusion. Acute rapid drops cause ischemia, whereas gradual long-term blood pressure control improves autoregulation.\n**D. Abrupt drops trigger cerebral vasoconstriction.** Cerebral autoregulation normally dilates brain vessels rather than constricting them during pressure drops. Ischemia occurs when maximal vasodilation can no longer compensate below the shifted threshold.\n\nTrap: In chronic hypertension, rapid drops to normal pressures can still trigger cerebral ischemia.",
+    "explanation": "**In older people with hypertension the threshold for cerebral autoregulation is shifted to higher pressures, so cerebral blood flow can fall with sudden declines in pressure even within the normal range.** Acute antihypertensive changes add to the risk, whereas chronic treatment may improve blood pressure regulation and cerebral blood flow.\n\n**A. Lower threshold.** A lower threshold would protect her; the shift in hypertension is upward.\n**B. Higher threshold.** The upward shift explains ischemic symptoms at normal pressures.\n**C. Long-term treatment.** Chronic treatment may improve regulation and increase cerebral blood flow.\n**D. Cerebral vasoconstriction.** The mechanism is the shifted autoregulation threshold, not vasoconstriction.\n\nReference · Hazzard 8e, Ch. 45, pp. 666–668.",
     "ref": "Hazzard Ch 45 — SYNCOPE AND DIZZINESS",
     "images": [],
     "topic": 19,
@@ -17648,46 +17648,46 @@
     "chapterTitle": "Syncope and Dizziness",
     "sourceType": "Hazzard practice",
     "sourceChecked": {
-      "release": "v369",
-      "route": "round5-audit",
-      "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed.",
+      "release": "v671",
+      "route": "fix70a-book-check",
+      "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 45",
       "locator": "pp. 667–668",
       "outcome": "VERIFIED",
-      "changedAt": "2026-11-30T07:00:00+00:00"
+      "changedAt": "2026-12-12T22:40:00+02:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Threshold shifts to lower pressures.** A downward autoregulatory shift would protect brain perfusion during blood pressure drops. Chronic hypertension instead shifts the lower perfusion threshold upward toward higher pressures."
+          "body": ". Lower threshold.** A lower threshold would protect her; the shift in hypertension is upward."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Threshold shifts to higher pressures.** Upward-shifted autoregulation causes cerebral blood flow to fall at apparently normal blood pressures (pp. 667–668). Rapid blood pressure reductions therefore trigger cerebral ischemia before hypotensive thresholds are reached."
+          "body": ". Higher threshold.** The upward shift explains ischemic symptoms at normal pressures."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Long-term therapy reduces perfusion.** Chronic hypertension treatment actually stabilizes blood pressure regulation and supports cerebral perfusion. Acute rapid drops cause ischemia, whereas gradual long-term blood pressure control improves autoregulation."
+          "body": ". Long-term treatment.** Chronic treatment may improve regulation and increase cerebral blood flow."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Abrupt drops trigger cerebral vasoconstriction.** Cerebral autoregulation normally dilates brain vessels rather than constricting them during pressure drops. Ischemia occurs when maximal vasodilation can no longer compensate below the shifted threshold."
+          "body": ". Cerebral vasoconstriction.** The mechanism is the shifted autoregulation threshold, not vasoconstriction."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Chronic hypertension shifts cerebral autoregulation upward, so abrupt drops cause ischemia at normal pressures.** Because the lower autoregulatory threshold sits higher than normal, cerebral blood flow declines earlier during sudden pressure falls. Hypertension also impairs baroreflex sensitivity and ventricular compliance, further heightening vulnerability to acute postural drops.\n"
+        "text": "**In older people with hypertension the threshold for cerebral autoregulation is shifted to higher pressures, so cerebral blood flow can fall with sudden declines in pressure even within the normal range.** Acute antihypertensive changes add to the risk, whereas chronic treatment may improve blood pressure regulation and cerebral blood flow.\n"
       },
       {
         "options": [
@@ -17710,7 +17710,7 @@
         ]
       },
       {
-        "text": "\nTrap: In chronic hypertension, rapid drops to normal pressures can still trigger cerebral ischemia."
+        "text": "\nReference · Hazzard 8e, Ch. 45, pp. 666–668."
       }
     ],
     "content_changed": true
@@ -25423,11 +25423,11 @@
     "id": "mcq-d1e785ccbc79adf72719b4d3",
     "sourceIndex": 421,
     "kind": "practice",
-    "q": "An 82-year-old woman reports fainting shortly after rising from a chair. Physical examination shows no focal neurologic deficits, seizure features, or suspicious cardiac murmurs, and her baseline ECG is unremarkable. Which diagnostic test is most appropriate to perform next?",
+    "q": "An 82-year-old woman fainted shortly after rising from a chair. Her examination shows no focal signs, seizure features or murmur, and her ECG is normal. What is the next test?",
     "o": [
-      "24-hour ambulatory ECG monitoring",
-      "Supine and standing blood pressures",
-      "Head-up tilt-table autonomic testing",
+      "24-hour ambulatory ECG",
+      "Lying and standing blood pressure",
+      "Head-up tilt-table testing",
       "Monitored carotid sinus massage"
     ],
     "c": 1,
@@ -25435,7 +25435,7 @@
       1
     ],
     "t": "Hazzard",
-    "explanation": "**Supine and standing blood pressures are the highest-yield initial test for positional syncope.** Orthostatic hypotension is diagnosed by a 20 mm Hg systolic or 10 mm Hg diastolic drop within 3 minutes. Bedside orthostatic measurements frequently establish the diagnosis before any specialized cardiac or autonomic testing.\n\n**A. 24-hour ambulatory ECG monitoring.** Twenty-four-hour Holter monitoring yields only 1% to 2% in unselected syncope and misses hypotension.\n**B. Supine and standing blood pressures.** Bedside supine and standing readings detect orthostatic hypotension at 1 and 3 minutes (pp. 667, 672).\n**C. Head-up tilt-table autonomic testing.** Tilt-table testing has high false-positive rates and follows rather than replaces bedside vitals.\n**D. Monitored carotid sinus massage.** Carotid sinus massage evaluates neck-pressure triggers only after ruling out common orthostatic causes.\n\nTrap: Specialized tilt or Holter studies should not precede simple bedside orthostatic blood pressures.",
+    "explanation": "**Orthostatic hypotension can usually be detected on physical examination: blood pressure at rest supine, then at 1 and 3 minutes of standing.** Postural blood pressure measurement had the highest yield of all tests in older adults admitted after syncope.\n\n**A. 24-hour ECG.** Holter monitoring has a yield of only 1% to 2% in unselected patients.\n**B. Lying and standing pressure.** This detects orthostatic hypotension, the likely cause after rising.\n**C. Tilt testing.** Tilt studies have many false positives and are reserved for unexplained syncope.\n**D. Carotid sinus massage.** Massage is done only when no other cause is identified.\n\nReference · Hazzard 8e, Ch. 45, pp. 667, 671–672.",
     "ref": "Hazzard Ch 45 — SYNCOPE AND DIZZINESS",
     "images": [],
     "topic": 38,
@@ -25444,46 +25444,46 @@
     "chapterTitle": "Syncope and Dizziness",
     "sourceType": "Hazzard practice",
     "sourceChecked": {
-      "release": "v369",
-      "route": "round5-audit",
-      "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed.",
+      "release": "v671",
+      "route": "fix70a-book-check",
+      "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 45",
       "locator": "pp. 667, 672",
       "outcome": "VERIFIED",
-      "changedAt": "2026-11-30T07:00:00+00:00"
+      "changedAt": "2026-12-12T22:40:00+02:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". 24-hour ambulatory ECG monitoring.** Twenty-four-hour Holter monitoring yields only 1% to 2% in unselected syncope and misses hypotension."
+          "body": ". 24-hour ECG.** Holter monitoring has a yield of only 1% to 2% in unselected patients."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Supine and standing blood pressures.** Bedside supine and standing readings detect orthostatic hypotension at 1 and 3 minutes (pp. 667, 672)."
+          "body": ". Lying and standing pressure.** This detects orthostatic hypotension, the likely cause after rising."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Head-up tilt-table autonomic testing.** Tilt-table testing has high false-positive rates and follows rather than replaces bedside vitals."
+          "body": ". Tilt testing.** Tilt studies have many false positives and are reserved for unexplained syncope."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Monitored carotid sinus massage.** Carotid sinus massage evaluates neck-pressure triggers only after ruling out common orthostatic causes."
+          "body": ". Carotid sinus massage.** Massage is done only when no other cause is identified."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Supine and standing blood pressures are the highest-yield initial test for positional syncope.** Orthostatic hypotension is diagnosed by a 20 mm Hg systolic or 10 mm Hg diastolic drop within 3 minutes. Bedside orthostatic measurements frequently establish the diagnosis before any specialized cardiac or autonomic testing.\n"
+        "text": "**Orthostatic hypotension can usually be detected on physical examination: blood pressure at rest supine, then at 1 and 3 minutes of standing.** Postural blood pressure measurement had the highest yield of all tests in older adults admitted after syncope.\n"
       },
       {
         "options": [
@@ -25506,7 +25506,7 @@
         ]
       },
       {
-        "text": "\nTrap: Specialized tilt or Holter studies should not precede simple bedside orthostatic blood pressures."
+        "text": "\nReference · Hazzard 8e, Ch. 45, pp. 667, 671–672."
       }
     ],
     "content_changed": true
@@ -30482,19 +30482,19 @@
     "id": "mcq-e90ba9f3a5ff4e26159342cb",
     "sourceIndex": 476,
     "kind": "practice",
-    "q": "Orthostatic hypotension is suspected in an 80-year-old woman who has fallen. Which measurement protocol and diagnostic threshold define this condition?",
+    "q": "Orthostatic hypotension is suspected in an 80-year-old woman who has fallen. Which protocol and threshold define it?",
     "o": [
-      "Supine baseline, then at 1 and 3 minutes standing; ≥30 mm Hg systolic and/or ≥15 mm Hg diastolic decline",
-      "Supine baseline, then at 1 and 3 minutes standing; ≥20 mm Hg systolic and/or ≥10 mm Hg diastolic decline",
-      "Supine baseline, then at 15 and 30 minutes standing; ≥20 mm Hg systolic and/or ≥10 mm Hg diastolic decline",
-      "Supine baseline, then at 15 and 30 minutes standing; ≥30 mm Hg systolic and/or ≥15 mm Hg diastolic decline"
+      "Supine, then 1 and 3 minutes standing; fall of 30 systolic or 15 diastolic",
+      "Supine, then 1 and 3 minutes standing; fall of 20 systolic or 10 diastolic",
+      "Supine, then 15 and 30 minutes standing; fall of 20 systolic or 10 diastolic",
+      "Supine, then 15 and 30 minutes standing; fall of 30 systolic or 15 diastolic"
     ],
     "c": 1,
     "accepted": [
       1
     ],
     "t": "Hazzard",
-    "explanation": "**Classical orthostatic hypotension requires a 20/10 mm Hg drop within 3 minutes of standing.** Compare resting supine readings against measurements taken at 1 and 3 minutes after standing. Meeting either the systolic or diastolic threshold alone establishes the diagnosis.\n\n**A. 1 to 3 minutes, 30/15 cutoff.** Requiring a 30/15 mm Hg drop exceeds the standard bedside diagnostic threshold. The higher 30/15 threshold applies specifically to patients with marked supine hypertension.\n**B. 1 to 3 minutes, 20/10 cutoff.** Standing measurements at 1 and 3 minutes capture classical orthostatic hypotension accurately (pp. 667, 672). Either a 20 mm Hg systolic or 10 mm Hg diastolic fall confirms diagnosis.\n**C. 15 to 30 minutes, 20/10 cutoff.** Waiting 15 to 30 minutes misses classical orthostatic hypotension during early standing. Prolonged intervals beyond 3 minutes are used only for delayed orthostatic hypotension.\n**D. 15 to 30 minutes, 30/15 cutoff.** Waiting 15 to 30 minutes with a 30/15 threshold misses classical bedside orthostasis.\n\nTrap: Inclusive 20/10 thresholds require meeting either systolic or diastolic drop, not necessarily both.",
+    "explanation": "**Orthostatic hypotension is a fall of 20 mm Hg or more in systolic or 10 mm Hg or more in diastolic pressure on moving from supine or sitting to standing, usually measured immediately and after a short delay (at 1 and 3 minutes).** A baseline from two supine readings over 5 minutes is preferred.\n\n**A. 1 and 3 minutes, 30/15.** The threshold is 20 systolic or 10 diastolic.\n**B. 1 and 3 minutes, 20/10.** This is the definition.\n**C. 15 and 30 minutes, 20/10.** Readings are taken at 1 and 3 minutes of standing.\n**D. 15 and 30 minutes, 30/15.** Both the timing and the threshold are wrong.\n\nReference · Hazzard 8e, Ch. 45, pp. 667, 672.",
     "ref": "Hazzard Ch 45 — SYNCOPE AND DIZZINESS",
     "images": [],
     "topic": 4,
@@ -30503,46 +30503,46 @@
     "chapterTitle": "Syncope and Dizziness",
     "sourceType": "Hazzard practice",
     "sourceChecked": {
-      "release": "v369",
-      "route": "round5-audit",
-      "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed.",
+      "release": "v671",
+      "route": "fix70a-book-check",
+      "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 45",
       "locator": "pp. 667, 672",
       "outcome": "VERIFIED",
-      "changedAt": "2026-11-30T07:00:00+00:00"
+      "changedAt": "2026-12-12T22:40:00+02:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". 1 to 3 minutes, 30/15 cutoff.** Requiring a 30/15 mm Hg drop exceeds the standard bedside diagnostic threshold. The higher 30/15 threshold applies specifically to patients with marked supine hypertension."
+          "body": ". 1 and 3 minutes, 30/15.** The threshold is 20 systolic or 10 diastolic."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". 1 to 3 minutes, 20/10 cutoff.** Standing measurements at 1 and 3 minutes capture classical orthostatic hypotension accurately (pp. 667, 672). Either a 20 mm Hg systolic or 10 mm Hg diastolic fall confirms diagnosis."
+          "body": ". 1 and 3 minutes, 20/10.** This is the definition."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". 15 to 30 minutes, 20/10 cutoff.** Waiting 15 to 30 minutes misses classical orthostatic hypotension during early standing. Prolonged intervals beyond 3 minutes are used only for delayed orthostatic hypotension."
+          "body": ". 15 and 30 minutes, 20/10.** Readings are taken at 1 and 3 minutes of standing."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". 15 to 30 minutes, 30/15 cutoff.** Waiting 15 to 30 minutes with a 30/15 threshold misses classical bedside orthostasis."
+          "body": ". 15 and 30 minutes, 30/15.** Both the timing and the threshold are wrong."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Classical orthostatic hypotension requires a 20/10 mm Hg drop within 3 minutes of standing.** Compare resting supine readings against measurements taken at 1 and 3 minutes after standing. Meeting either the systolic or diastolic threshold alone establishes the diagnosis.\n"
+        "text": "**Orthostatic hypotension is a fall of 20 mm Hg or more in systolic or 10 mm Hg or more in diastolic pressure on moving from supine or sitting to standing, usually measured immediately and after a short delay (at 1 and 3 minutes).** A baseline from two supine readings over 5 minutes is preferred.\n"
       },
       {
         "options": [
@@ -30565,7 +30565,7 @@
         ]
       },
       {
-        "text": "\nTrap: Inclusive 20/10 thresholds require meeting either systolic or diastolic drop, not necessarily both."
+        "text": "\nReference · Hazzard 8e, Ch. 45, pp. 667, 672."
       }
     ],
     "content_changed": true
@@ -73134,19 +73134,19 @@
     "id": "mcq-a7c71b4b566ac1e8a148bc5e",
     "sourceIndex": 939,
     "kind": "practice",
-    "q": "An older woman develops dizziness after starting a calcium channel blocker. Which primary mechanism accounts for dizziness caused by this drug class?",
+    "q": "An older woman becomes dizzy after starting a calcium channel blocker. How does this drug class cause dizziness?",
     "o": [
-      "Lowering arterial blood pressure to a symptomatic level",
-      "Ototoxic injury to the peripheral vestibular system",
-      "Sedating and anticholinergic pharmacologic properties",
-      "Direct pharmacologic effects on the central nervous system"
+      "By lowering blood pressure to a symptomatic level",
+      "By ototoxic injury to the vestibular system",
+      "Through sedating and anticholinergic effects",
+      "Through direct effects on the central nervous system"
     ],
     "c": 0,
     "accepted": [
       0
     ],
     "t": "Hazzard",
-    "explanation": "**Calcium channel blockers cause dizziness primarily by lowering arterial blood pressure and cerebral perfusion.** Other drug classes cause dizziness through ototoxicity, anticholinergic sedation, or direct central nervous system toxicity. Identifying the specific mechanism links new symptoms directly to a modifiable culprit drug.\n\n**A. Lowering arterial blood pressure.** Calcium channel blockers dilate peripheral arteries and lower systemic blood pressure (p. 671).\n**B. Peripheral vestibular ototoxic injury.** Calcium channel blockers are not ototoxic to the peripheral vestibular system. Ototoxicity instead characterizes aminoglycosides, macrolides, loop diuretics, and high-dose nonsteroidal drugs.\n**C. Sedating and anticholinergic properties.** Calcium channel blockers lack central sedating or anticholinergic pharmacologic activity. Anticholinergic sedation instead occurs with tricyclic antidepressants and first-generation antihistamines.\n**D. Direct central nervous effects.** Calcium channel blockers trigger hemodynamic dizziness rather than direct central neurotoxicity. Direct central nervous system dizziness is typical of anticonvulsants, antiarrhythmics, and anxiolytics.\n\nTrap: Dizziness after starting vasodilators reflects hypotension rather than vestibular ototoxicity or anticholinergic sedation.",
+    "explanation": "**Antihypertensives, particularly calcium channel blockers, nitrates and hydralazine, cause dizziness simply by lowering blood pressure to a level at which symptoms occur.** Other drug classes act through ototoxicity, sedating and anticholinergic effects, or direct CNS effects.\n\n**A. Lowering pressure.** This is the mechanism for calcium channel blockers.\n**B. Ototoxicity.** Ototoxicity is the mechanism for aminoglycosides, macrolides, vancomycin, NSAIDs and loop diuretics.\n**C. Sedating, anticholinergic.** This is the mechanism for tricyclics, antihistamines and cold preparations.\n**D. Direct CNS effects.** This is the mechanism for antiarrhythmics, anticonvulsants and anxiolytics.\n\nReference · Hazzard 8e, Ch. 45, pp. 670–671.",
     "ref": "Hazzard Ch 45 — SYNCOPE AND DIZZINESS",
     "images": [],
     "topic": 8,
@@ -73155,46 +73155,46 @@
     "chapterTitle": "Syncope and Dizziness",
     "sourceType": "Hazzard practice",
     "sourceChecked": {
-      "release": "v369",
-      "route": "round5-audit",
-      "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed.",
-      "locator": "p. 671",
+      "release": "v671",
+      "route": "fix70a-book-check",
+      "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 45",
+      "locator": "pp. 670–671",
       "outcome": "VERIFIED",
-      "changedAt": "2026-11-30T07:00:00+00:00"
+      "changedAt": "2026-12-12T22:40:00+02:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Lowering arterial blood pressure.** Calcium channel blockers dilate peripheral arteries and lower systemic blood pressure (p. 671)."
+          "body": ". Lowering pressure.** This is the mechanism for calcium channel blockers."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Peripheral vestibular ototoxic injury.** Calcium channel blockers are not ototoxic to the peripheral vestibular system. Ototoxicity instead characterizes aminoglycosides, macrolides, loop diuretics, and high-dose nonsteroidal drugs."
+          "body": ". Ototoxicity.** Ototoxicity is the mechanism for aminoglycosides, macrolides, vancomycin, NSAIDs and loop diuretics."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Sedating and anticholinergic properties.** Calcium channel blockers lack central sedating or anticholinergic pharmacologic activity. Anticholinergic sedation instead occurs with tricyclic antidepressants and first-generation antihistamines."
+          "body": ". Sedating, anticholinergic.** This is the mechanism for tricyclics, antihistamines and cold preparations."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Direct central nervous effects.** Calcium channel blockers trigger hemodynamic dizziness rather than direct central neurotoxicity. Direct central nervous system dizziness is typical of anticonvulsants, antiarrhythmics, and anxiolytics."
+          "body": ". Direct CNS effects.** This is the mechanism for antiarrhythmics, anticonvulsants and anxiolytics."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Calcium channel blockers cause dizziness primarily by lowering arterial blood pressure and cerebral perfusion.** Other drug classes cause dizziness through ototoxicity, anticholinergic sedation, or direct central nervous system toxicity. Identifying the specific mechanism links new symptoms directly to a modifiable culprit drug.\n"
+        "text": "**Antihypertensives, particularly calcium channel blockers, nitrates and hydralazine, cause dizziness simply by lowering blood pressure to a level at which symptoms occur.** Other drug classes act through ototoxicity, sedating and anticholinergic effects, or direct CNS effects.\n"
       },
       {
         "options": [
@@ -73217,7 +73217,7 @@
         ]
       },
       {
-        "text": "\nTrap: Dizziness after starting vasodilators reflects hypotension rather than vestibular ototoxicity or anticholinergic sedation."
+        "text": "\nReference · Hazzard 8e, Ch. 45, pp. 670–671."
       }
     ],
     "content_changed": true
@@ -73867,19 +73867,19 @@
     "id": "mcq-0711696008f91800aabf06e8",
     "sourceIndex": 947,
     "kind": "practice",
-    "q": "An 80-year-old woman has chronic dizziness and recurrent falls, with persistent imbalance worsened by head movement. She takes metformin 500 mg twice daily, lisinopril 20 mg daily, simvastatin 40 mg daily, and meclizine 25 mg three times daily for three months. Examination shows no nystagmus, a normal Romberg test, difficulty with tandem gait, and negative orthostatic measurements. Which management strategy is most appropriate?",
+    "q": "An 80-year-old woman has chronic dizziness and falls, with imbalance worse on head movement. She has taken meclizine 25 mg three times daily for 3 months, and orthostatic measurements are normal. What is the best plan?",
     "o": [
-      "Discontinue meclizine and start supervised vestibular rehabilitation",
+      "Stop meclizine and start supervised vestibular rehabilitation",
       "Continue meclizine and start supervised vestibular rehabilitation",
-      "Discontinue meclizine and restrict head movements until symptoms resolve",
-      "Continue meclizine and restrict head movements until symptoms resolve"
+      "Stop meclizine and keep her head still until symptoms settle",
+      "Continue meclizine and keep her head still until symptoms settle"
     ],
     "c": 0,
     "accepted": [
       0
     ],
     "t": "Hazzard",
-    "explanation": "**Chronic dizziness requires stopping vestibular suppressants like meclizine and starting supervised vestibular rehabilitation.** Prolonged antihistamine suppression impedes central vestibular adaptation while increasing anticholinergic confusion and falls. Graded eye, head, and balance exercises promote central compensation within 6 to 8 weeks.\n\n**A. Stop meclizine and start rehab.** Stopping chronic meclizine removes anticholinergic fall risk and enables central vestibular compensation (pp. 675–676).\n**B. Continue meclizine with rehab.** Ongoing meclizine blocks the central vestibular adaptation required for rehabilitation to work. Short-term vestibular suppressants apply only for the first days of acute severe vertigo.\n**C. Stop meclizine and restrict movement.** Restricting head movement prevents vestibular habituation and worsens deconditioning even after stopping meclizine.\n**D. Continue meclizine and restrict movement.** Combining chronic meclizine with head immobilization blocks compensation and heightens fall risk. Prolonged vestibular suppression and movement avoidance together delay recovery from chronic imbalance.\n\nTrap: Never continue chronic meclizine or restrict head movement during central vestibular recovery.",
+    "explanation": "**Vestibular suppressants such as meclizine are dangerous in older adults, causing falls and confusion; they belong in low doses for acute episodes, and prolonged use may compromise central adaptation and prolong dizziness.** Vestibular rehabilitation, exercises of the eyes, head and body, improves chronic dizziness, usually after 6 to 8 weeks.\n\n**A. Stop meclizine, rehabilitation.** This removes a drug that delays adaptation and starts the effective treatment.\n**B. Continue meclizine.** Prolonged use may compromise adaptation and prolong the dizziness.\n**C. Keep the head still.** Rehabilitation works by stimulating the vestibular system with movement.\n**D. Continue and keep still.** Both parts work against central adaptation.\n\nTrap: The exercises may worsen dizziness at first before improving it.\n\nReference · Hazzard 8e, Ch. 45, pp. 675–676.",
     "ref": "Hazzard Ch 45 — SYNCOPE AND DIZZINESS",
     "images": [],
     "topic": 8,
@@ -73888,46 +73888,46 @@
     "chapterTitle": "Syncope and Dizziness",
     "sourceType": "Hazzard practice",
     "sourceChecked": {
-      "release": "v369",
-      "route": "round5-audit",
-      "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed.",
+      "release": "v671",
+      "route": "fix70a-book-check",
+      "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 45",
       "locator": "pp. 675–676",
       "outcome": "VERIFIED",
-      "changedAt": "2026-11-30T07:00:00+00:00"
+      "changedAt": "2026-12-12T22:40:00+02:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Stop meclizine and start rehab.** Stopping chronic meclizine removes anticholinergic fall risk and enables central vestibular compensation (pp. 675–676)."
+          "body": ". Stop meclizine, rehabilitation.** This removes a drug that delays adaptation and starts the effective treatment."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Continue meclizine with rehab.** Ongoing meclizine blocks the central vestibular adaptation required for rehabilitation to work. Short-term vestibular suppressants apply only for the first days of acute severe vertigo."
+          "body": ". Continue meclizine.** Prolonged use may compromise adaptation and prolong the dizziness."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Stop meclizine and restrict movement.** Restricting head movement prevents vestibular habituation and worsens deconditioning even after stopping meclizine."
+          "body": ". Keep the head still.** Rehabilitation works by stimulating the vestibular system with movement."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Continue meclizine and restrict movement.** Combining chronic meclizine with head immobilization blocks compensation and heightens fall risk. Prolonged vestibular suppression and movement avoidance together delay recovery from chronic imbalance."
+          "body": ". Continue and keep still.** Both parts work against central adaptation."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Chronic dizziness requires stopping vestibular suppressants like meclizine and starting supervised vestibular rehabilitation.** Prolonged antihistamine suppression impedes central vestibular adaptation while increasing anticholinergic confusion and falls. Graded eye, head, and balance exercises promote central compensation within 6 to 8 weeks.\n"
+        "text": "**Vestibular suppressants such as meclizine are dangerous in older adults, causing falls and confusion; they belong in low doses for acute episodes, and prolonged use may compromise central adaptation and prolong dizziness.** Vestibular rehabilitation, exercises of the eyes, head and body, improves chronic dizziness, usually after 6 to 8 weeks.\n"
       },
       {
         "options": [
@@ -73950,7 +73950,7 @@
         ]
       },
       {
-        "text": "\nTrap: Never continue chronic meclizine or restrict head movement during central vestibular recovery."
+        "text": "\nTrap: The exercises may worsen dizziness at first before improving it.\n\nReference · Hazzard 8e, Ch. 45, pp. 675–676."
       }
     ],
     "content_changed": true
@@ -95297,19 +95297,19 @@
     "id": "mcq-784b3f264de92e09e28c9748",
     "sourceIndex": 1181,
     "kind": "practice",
-    "q": "During a painful procedure, an older woman develops nausea, pallor and near-syncope. Which hemodynamic response supports a vasovagal mechanism?",
+    "q": "During a painful procedure, an older woman becomes nauseated, pale and nearly faints. Which hemodynamic response supports a vasovagal mechanism?",
     "o": [
-      "Elevated arterial pressure with reflex bradycardia",
-      "Transient hypotension accompanied by bradycardia",
-      "Abrupt rapid tachycardia with an irregular pulse",
-      "Preserved arterial pressure with normal sinus rate"
+      "Raised blood pressure with a slow pulse",
+      "Transient hypotension with bradycardia",
+      "A sudden fast, irregular pulse",
+      "Unchanged blood pressure and heart rate"
     ],
     "c": 1,
     "accepted": [
       1
     ],
     "t": "Hazzard",
-    "explanation": "**Vasovagal syncope features transient hypotension and bradycardia from heightened parasympathetic outflow and vasodilation.** Pain or stress triggers the Bezold-Jarisch reflex, causing cardioinhibitory, vasodepressor, or mixed cerebral hypoperfusion. Nausea, pallor, and diaphoresis form the classic autonomic prodrome before collapse.\n\n**A. Elevated pressure with bradycardia.** Vasovagal syncope lowers arterial pressure through peripheral vasodilation rather than causing hypertension.\n**B. Transient hypotension with bradycardia.** Mixed cardioinhibitory and vasodepressor reflex output lowers heart rate and systemic vascular resistance (pp. 668–669).\n**C. Abrupt irregular rapid tachycardia.** Sudden rapid irregular tachycardia points to a cardiac tachyarrhythmia rather than vasovagal reflex.\n**D. Preserved pressure and sinus rate.** True vasovagal near-syncope requires falling blood pressure, heart rate, or both.\n\nTrap: Elevated blood pressure with reflex bradycardia indicates a Cushing reflex, not vasovagal syncope.",
+    "explanation": "**The hallmark of vasovagal syncope is transient hypotension and/or bradycardia profound enough to cause cerebral ischemia; the Bezold-Jarisch reflex leads to peripheral vasodilatation and bradycardia.** Pain or anticipated pain is a common trigger, and nausea, diaphoresis and weakness are prodromal symptoms.\n\n**A. Raised pressure.** The reflex lowers, not raises, blood pressure.\n**B. Hypotension with bradycardia.** This is the hallmark response.\n**C. Fast irregular pulse.** A tachyarrhythmia is a cardiac cause, not a vasovagal reflex.\n**D. No change.** The episode requires a fall in pressure, heart rate or both.\n\nTrap: Many older adults have no prodrome, which makes vasovagal syncope hard to diagnose.\n\nReference · Hazzard 8e, Ch. 45, pp. 668–669.",
     "ref": "Hazzard Ch 45 — SYNCOPE AND DIZZINESS",
     "images": [],
     "topic": 38,
@@ -95318,46 +95318,46 @@
     "chapterTitle": "Syncope and Dizziness",
     "sourceType": "Hazzard practice",
     "sourceChecked": {
-      "release": "v369",
-      "route": "round5-audit",
-      "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed.",
+      "release": "v671",
+      "route": "fix70a-book-check",
+      "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 45",
       "locator": "pp. 668–669",
       "outcome": "VERIFIED",
-      "changedAt": "2026-11-30T07:00:00+00:00"
+      "changedAt": "2026-12-12T22:40:00+02:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Elevated pressure with bradycardia.** Vasovagal syncope lowers arterial pressure through peripheral vasodilation rather than causing hypertension."
+          "body": ". Raised pressure.** The reflex lowers, not raises, blood pressure."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Transient hypotension with bradycardia.** Mixed cardioinhibitory and vasodepressor reflex output lowers heart rate and systemic vascular resistance (pp. 668–669)."
+          "body": ". Hypotension with bradycardia.** This is the hallmark response."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Abrupt irregular rapid tachycardia.** Sudden rapid irregular tachycardia points to a cardiac tachyarrhythmia rather than vasovagal reflex."
+          "body": ". Fast irregular pulse.** A tachyarrhythmia is a cardiac cause, not a vasovagal reflex."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Preserved pressure and sinus rate.** True vasovagal near-syncope requires falling blood pressure, heart rate, or both."
+          "body": ". No change.** The episode requires a fall in pressure, heart rate or both."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Vasovagal syncope features transient hypotension and bradycardia from heightened parasympathetic outflow and vasodilation.** Pain or stress triggers the Bezold-Jarisch reflex, causing cardioinhibitory, vasodepressor, or mixed cerebral hypoperfusion. Nausea, pallor, and diaphoresis form the classic autonomic prodrome before collapse.\n"
+        "text": "**The hallmark of vasovagal syncope is transient hypotension and/or bradycardia profound enough to cause cerebral ischemia; the Bezold-Jarisch reflex leads to peripheral vasodilatation and bradycardia.** Pain or anticipated pain is a common trigger, and nausea, diaphoresis and weakness are prodromal symptoms.\n"
       },
       {
         "options": [
@@ -95380,7 +95380,7 @@
         ]
       },
       {
-        "text": "\nTrap: Elevated blood pressure with reflex bradycardia indicates a Cushing reflex, not vasovagal syncope."
+        "text": "\nTrap: Many older adults have no prodrome, which makes vasovagal syncope hard to diagnose.\n\nReference · Hazzard 8e, Ch. 45, pp. 668–669."
       }
     ],
     "content_changed": true
@@ -109674,19 +109674,19 @@
     "id": "mcq-ca8e6cb037726478fcb4f3f8",
     "sourceIndex": 1337,
     "kind": "practice",
-    "q": "An 84-year-old man with advanced Parkinson disease, orthostatic hypotension, and recurrent falls is admitted after syncope. His medications are carbidopa-levodopa 25/250 mg four times daily, midodrine 10 mg three times daily, fludrocortisone 0.1 mg daily, and tamsulosin 0.4 mg daily for urinary frequency. Blood pressure falls from 130/80 mm Hg supine to 88/54 mm Hg standing. Which medication adjustment is most appropriate initially?",
+    "q": "An 84-year-old man with advanced Parkinson disease and orthostatic hypotension is admitted after syncope. He takes carbidopa–levodopa, midodrine 10 mg three times daily, fludrocortisone and tamsulosin for urinary frequency. His pressure falls from 130/80 lying to 88/54 standing. What is the best first medication change?",
     "o": [
-      "Withdraw tamsulosin and monitor urinary and orthostatic symptoms",
-      "Switch tamsulosin to terazosin to limit orthostatic side effects",
-      "Add a beta-blocker to counter the impaired baroreflex response",
-      "Increase midodrine above 10 mg TID while continuing tamsulosin"
+      "Stop tamsulosin and monitor his symptoms",
+      "Switch tamsulosin to terazosin",
+      "Add a beta-blocker",
+      "Raise midodrine and continue tamsulosin"
     ],
     "c": 0,
     "accepted": [
       0
     ],
     "t": "Hazzard",
-    "explanation": "**Withdrawing offending alpha-1 blockers is the first medication step in orthostatic hypotension.** Parkinson dysautonomia and age-blunted baroreflexes make older men highly vulnerable to alpha-blocker vasodilation. Removing tamsulosin eliminates direct pharmacologic opposition to midodrine and fludrocortisone.\n\n**A. Withdraw tamsulosin and monitor.** Stopping tamsulosin removes alpha-1 peripheral vasodilation that precipitates orthostatic syncope in Parkinson dysautonomia (pp. 668, 675).\n**B. Switch tamsulosin to terazosin.** Terazosin is a non-selective alpha-1 blocker carrying an even higher syncope risk.\n**C. Add a beta-blocker.** Beta-blockers blunt compensatory tachycardia and worsen orthostatic hypotension in older adults.\n**D. Escalate midodrine above maximum.** Escalating midodrine past 10 mg three times daily while continuing tamsulosin is unsafe.\n\nTrap: Switching tamsulosin to terazosin worsens orthostasis because terazosin blocks alpha-1 receptors non-selectively.",
+    "explanation": "**For orthostatic hypotension, any offending drug is withdrawn, substituted or reduced first; withdrawal of culprit drugs is often the only intervention needed.** Because older adults are effectively partly beta-blocked by baroreflex impairment, an alpha blocker such as tamsulosin can precipitate orthostatic hypotension and syncope.\n\n**A. Stop tamsulosin.** Removing the alpha blocker treats a precipitant of his syncope.\n**B. Terazosin.** Terazosin is also an alpha blocker that can precipitate orthostatic hypotension.\n**C. Beta-blocker.** Beta-blockers contribute to orthostatic hypotension, and alpha plus beta blockade is especially dangerous.\n**D. More midodrine.** He is at the usual maximum of 10 mg three times daily, and the culprit drug remains.\n\nReference · Hazzard 8e, Ch. 45, pp. 668, 675.",
     "ref": "Hazzard Ch 45 — SYNCOPE AND DIZZINESS",
     "images": [],
     "topic": 8,
@@ -109695,46 +109695,46 @@
     "chapterTitle": "Syncope and Dizziness",
     "sourceType": "Hazzard practice",
     "sourceChecked": {
-      "release": "v369",
-      "route": "round5-audit",
-      "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed.",
+      "release": "v671",
+      "route": "fix70a-book-check",
+      "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 45",
       "locator": "pp. 668, 675",
       "outcome": "VERIFIED",
-      "changedAt": "2026-11-30T07:00:00+00:00"
+      "changedAt": "2026-12-12T22:40:00+02:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Withdraw tamsulosin and monitor.** Stopping tamsulosin removes alpha-1 peripheral vasodilation that precipitates orthostatic syncope in Parkinson dysautonomia (pp. 668, 675)."
+          "body": ". Stop tamsulosin.** Removing the alpha blocker treats a precipitant of his syncope."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Switch tamsulosin to terazosin.** Terazosin is a non-selective alpha-1 blocker carrying an even higher syncope risk."
+          "body": ". Terazosin.** Terazosin is also an alpha blocker that can precipitate orthostatic hypotension."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Add a beta-blocker.** Beta-blockers blunt compensatory tachycardia and worsen orthostatic hypotension in older adults."
+          "body": ". Beta-blocker.** Beta-blockers contribute to orthostatic hypotension, and alpha plus beta blockade is especially dangerous."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Escalate midodrine above maximum.** Escalating midodrine past 10 mg three times daily while continuing tamsulosin is unsafe."
+          "body": ". More midodrine.** He is at the usual maximum of 10 mg three times daily, and the culprit drug remains."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Withdrawing offending alpha-1 blockers is the first medication step in orthostatic hypotension.** Parkinson dysautonomia and age-blunted baroreflexes make older men highly vulnerable to alpha-blocker vasodilation. Removing tamsulosin eliminates direct pharmacologic opposition to midodrine and fludrocortisone.\n"
+        "text": "**For orthostatic hypotension, any offending drug is withdrawn, substituted or reduced first; withdrawal of culprit drugs is often the only intervention needed.** Because older adults are effectively partly beta-blocked by baroreflex impairment, an alpha blocker such as tamsulosin can precipitate orthostatic hypotension and syncope.\n"
       },
       {
         "options": [
@@ -109757,7 +109757,7 @@
         ]
       },
       {
-        "text": "\nTrap: Switching tamsulosin to terazosin worsens orthostasis because terazosin blocks alpha-1 receptors non-selectively."
+        "text": "\nReference · Hazzard 8e, Ch. 45, pp. 668, 675."
       }
     ],
     "content_changed": true
@@ -112624,19 +112624,19 @@
     "id": "mcq-3e0f156f46dd9c8f6fe5cb23",
     "sourceIndex": 1369,
     "kind": "practice",
-    "q": "An 84-year-old man with hypertension, BPH, and mild Alzheimer dementia collapses after rising to urinate at 3 am. He cannot recall the event and reports no chest pain or palpitations. He takes amlodipine 10 mg daily, tamsulosin 0.4 mg nightly, and donepezil 10 mg daily. Blood pressure falls from 142/78 supine to 108/68 after three minutes standing; heart rate remains 72. Which medication change best addresses the suspected cause of the postural drop?",
+    "q": "An 84-year-old man with hypertension, prostatic enlargement and mild Alzheimer dementia collapses after getting up to urinate at 3 a.m. He takes amlodipine, tamsulosin at night and donepezil. His pressure falls from 142/78 lying to 108/68 at 3 minutes standing, and his pulse stays at 72. Which change best addresses the postural drop?",
     "o": [
-      "Withdraw nightly tamsulosin therapy",
+      "Stop the nightly tamsulosin",
       "Replace amlodipine with a thiazide",
-      "Add daytime oral midodrine therapy",
-      "Reduce the daily dose of donepezil"
+      "Add midodrine during the day",
+      "Reduce the donepezil dose"
     ],
     "c": 0,
     "accepted": [
       0
     ],
     "t": "Hazzard",
-    "explanation": "**Withdrawing a culprit alpha blocker is first-line for nocturnal orthostatic syncope.** Nighttime tamsulosin peaks when the patient stands to urinate, compounding reduced venous return and micturition vagal reflexes. Baroreflex blunting with aging explains why heart rate fails to rise despite a 34 mm Hg systolic fall.\n\n**A. Withdraw nightly tamsulosin.** Stopping nightly tamsulosin removes the peak vasodilator driving his 3 am postural collapse (pp. 667–668, 675).\n**B. Replace amlodipine with thiazide.** Switching to a thiazide leaves tamsulosin active while adding volume-depleting orthostatic risk.\n**C. Add daytime oral midodrine.** Daytime midodrine wears off within hours and ignores the removable culprit medication.\n**D. Reduce donepezil dose.** Donepezil causes bradycardia rather than a 34 mm Hg postural blood pressure drop. Reducing donepezil would fit symptomatic bradycardia or heart block, not a flat pulse of 72.\n\nTrap: Do not blame donepezil or add daytime pressors before stopping nightly tamsulosin.",
+    "explanation": "**Alpha blockers taken for urinary frequency, such as tamsulosin, can precipitate orthostatic hypotension and syncope in older adults, whose baroreflex impairment leaves them effectively partly beta-blocked.** Withdrawing the culprit drug comes first; the blunted pulse rise fits age-related baroreflex impairment.\n\n**A. Stop tamsulosin.** This removes the drug most likely precipitating his night-time drop.\n**B. Thiazide.** Diuretics are themselves listed contributors to orthostatic hypotension.\n**C. Midodrine.** Drug therapy is for severe cases after culprit drugs are removed.\n**D. Reduce donepezil.** Donepezil is not among the drugs listed as causing orthostatic hypotension.\n\nReference · Hazzard 8e, Ch. 45, pp. 667–668, 675.",
     "ref": "Hazzard Ch 45 — SYNCOPE AND DIZZINESS",
     "images": [],
     "topic": 4,
@@ -112645,46 +112645,46 @@
     "chapterTitle": "Syncope and Dizziness",
     "sourceType": "Hazzard practice",
     "sourceChecked": {
-      "release": "v369",
-      "route": "round5-audit",
-      "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed.",
-      "locator": "pp. 667–668, 675",
+      "release": "v671",
+      "route": "fix70a-book-check",
+      "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 45",
+      "locator": "pp. 668, 675",
       "outcome": "VERIFIED",
-      "changedAt": "2026-11-30T07:00:00+00:00"
+      "changedAt": "2026-12-12T22:40:00+02:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Withdraw nightly tamsulosin.** Stopping nightly tamsulosin removes the peak vasodilator driving his 3 am postural collapse (pp. 667–668, 675)."
+          "body": ". Stop tamsulosin.** This removes the drug most likely precipitating his night-time drop."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Replace amlodipine with thiazide.** Switching to a thiazide leaves tamsulosin active while adding volume-depleting orthostatic risk."
+          "body": ". Thiazide.** Diuretics are themselves listed contributors to orthostatic hypotension."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Add daytime oral midodrine.** Daytime midodrine wears off within hours and ignores the removable culprit medication."
+          "body": ". Midodrine.** Drug therapy is for severe cases after culprit drugs are removed."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Reduce donepezil dose.** Donepezil causes bradycardia rather than a 34 mm Hg postural blood pressure drop. Reducing donepezil would fit symptomatic bradycardia or heart block, not a flat pulse of 72."
+          "body": ". Reduce donepezil.** Donepezil is not among the drugs listed as causing orthostatic hypotension."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Withdrawing a culprit alpha blocker is first-line for nocturnal orthostatic syncope.** Nighttime tamsulosin peaks when the patient stands to urinate, compounding reduced venous return and micturition vagal reflexes. Baroreflex blunting with aging explains why heart rate fails to rise despite a 34 mm Hg systolic fall.\n"
+        "text": "**Alpha blockers taken for urinary frequency, such as tamsulosin, can precipitate orthostatic hypotension and syncope in older adults, whose baroreflex impairment leaves them effectively partly beta-blocked.** Withdrawing the culprit drug comes first; the blunted pulse rise fits age-related baroreflex impairment.\n"
       },
       {
         "options": [
@@ -112707,7 +112707,7 @@
         ]
       },
       {
-        "text": "\nTrap: Do not blame donepezil or add daytime pressors before stopping nightly tamsulosin."
+        "text": "\nReference · Hazzard 8e, Ch. 45, pp. 667–668, 675."
       }
     ],
     "content_changed": true
@@ -112716,19 +112716,19 @@
     "id": "mcq-d89bc066c119c6f7e9d0eee0",
     "sourceIndex": 1370,
     "kind": "practice",
-    "q": "A 79-year-old woman experiences lightheadedness after meals. Post-meal systolic blood pressure drops by 25 mm Hg while blood glucose remains normal. Which physiologic mechanism contributes to this postprandial hypotension?",
+    "q": "A 79-year-old woman is light-headed after meals, and her systolic pressure falls 25 mm Hg after eating while her glucose stays normal. Which mechanism contributes?",
     "o": [
-      "Increased venous return from splanchnic vasoconstriction after eating",
-      "Excessive release of vasoconstrictor gut peptides reducing preload",
-      "Exaggerated sympathetic vasoconstriction lowering cardiac output",
-      "Splanchnic blood pooling with decreased venous return to the heart"
+      "Splanchnic vasoconstriction that raises venous return",
+      "Vasoconstricting gut peptides that reduce preload",
+      "Exaggerated sympathetic vasoconstriction",
+      "Splanchnic pooling with less venous return"
     ],
     "c": 3,
     "accepted": [
       3
     ],
     "t": "Hazzard",
-    "explanation": "**Postprandial hypotension results from splanchnic blood pooling and blunted autonomic vasoconstriction after eating.** A systolic drop of 20 mm Hg or more within 2 hours of starting a meal defines the condition. Vasodilatory insulin and gut peptides further reduce venous return when age-blunted sympathetic reflexes fail to compensate.\n\n**A. Splanchnic vasoconstriction increasing return.** Eating induces splanchnic vasodilation and blood pooling, which decreases rather than increases venous return.\n**B. Vasoconstrictor gut peptides reducing preload.** Post-meal insulin, neurotensin, and vasoactive intestinal peptide are vasodilators rather than vasoconstrictors.\n**C. Exaggerated sympathetic vasoconstriction.** Postprandial hypotension reflects inadequate rather than exaggerated sympathetic nervous system compensation. Blunted heart-rate and vasoconstrictor responses fail to maintain systemic blood pressure.\n**D. Splanchnic pooling with decreased return.** Blood shifts into the mesenteric bed after meals and reduces ventricular filling (p. 668).\n\nTrap: Normal post-meal glucose confirms postprandial hypotension rather than reactive hypoglycemia.",
+    "explanation": "**Postprandial hypotension, a systolic fall of 20 mm Hg or more within 2 hours of starting a meal, comes from pooling of blood in the splanchnic circulation, reduced venous return and failure to increase sympathetic activity, heart rate and vascular resistance.** Vasodilating insulin and gut peptides such as neurotensin and VIP contribute.\n\n**A. Splanchnic vasoconstriction.** The splanchnic bed pools blood after a meal, reducing venous return.\n**B. Vasoconstricting peptides.** The gut peptides released after a meal are vasodilators.\n**C. Exaggerated sympathetic response.** Sympathetic activity fails to rise enough.\n**D. Splanchnic pooling.** This is the main mechanism.\n\nReference · Hazzard 8e, Ch. 45, p. 668.",
     "ref": "Hazzard Ch 45 — SYNCOPE AND DIZZINESS",
     "images": [],
     "topic": 8,
@@ -112737,46 +112737,46 @@
     "chapterTitle": "Syncope and Dizziness",
     "sourceType": "Hazzard practice",
     "sourceChecked": {
-      "release": "v369",
-      "route": "round5-audit",
-      "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed.",
+      "release": "v671",
+      "route": "fix70a-book-check",
+      "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 45",
       "locator": "p. 668",
       "outcome": "VERIFIED",
-      "changedAt": "2026-11-30T07:00:00+00:00"
+      "changedAt": "2026-12-12T22:40:00+02:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Splanchnic vasoconstriction increasing return.** Eating induces splanchnic vasodilation and blood pooling, which decreases rather than increases venous return."
+          "body": ". Splanchnic vasoconstriction.** The splanchnic bed pools blood after a meal, reducing venous return."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Vasoconstrictor gut peptides reducing preload.** Post-meal insulin, neurotensin, and vasoactive intestinal peptide are vasodilators rather than vasoconstrictors."
+          "body": ". Vasoconstricting peptides.** The gut peptides released after a meal are vasodilators."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Exaggerated sympathetic vasoconstriction.** Postprandial hypotension reflects inadequate rather than exaggerated sympathetic nervous system compensation. Blunted heart-rate and vasoconstrictor responses fail to maintain systemic blood pressure."
+          "body": ". Exaggerated sympathetic response.** Sympathetic activity fails to rise enough."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Splanchnic pooling with decreased return.** Blood shifts into the mesenteric bed after meals and reduces ventricular filling (p. 668)."
+          "body": ". Splanchnic pooling.** This is the main mechanism."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Postprandial hypotension results from splanchnic blood pooling and blunted autonomic vasoconstriction after eating.** A systolic drop of 20 mm Hg or more within 2 hours of starting a meal defines the condition. Vasodilatory insulin and gut peptides further reduce venous return when age-blunted sympathetic reflexes fail to compensate.\n"
+        "text": "**Postprandial hypotension, a systolic fall of 20 mm Hg or more within 2 hours of starting a meal, comes from pooling of blood in the splanchnic circulation, reduced venous return and failure to increase sympathetic activity, heart rate and vascular resistance.** Vasodilating insulin and gut peptides such as neurotensin and VIP contribute.\n"
       },
       {
         "options": [
@@ -112799,7 +112799,7 @@
         ]
       },
       {
-        "text": "\nTrap: Normal post-meal glucose confirms postprandial hypotension rather than reactive hypoglycemia."
+        "text": "\nReference · Hazzard 8e, Ch. 45, p. 668."
       }
     ],
     "content_changed": true
@@ -112900,19 +112900,19 @@
     "id": "mcq-7df5e60ef29f2d2f8e77c991",
     "sourceIndex": 1372,
     "kind": "practice",
-    "q": "A 77-year-old woman reports dizziness when wearing high-necked sweaters or adjusting necklaces. Yesterday she briefly lost consciousness during hair washing at a salon. She has stable coronary artery disease and hypertension and takes aspirin 81 mg daily, metoprolol 50 mg twice daily, and atorvastatin 40 mg daily. Examination reveals no carotid bruits, focal neurologic signs, or conduction block, and initial workup finds no other cause. Which diagnostic test is most appropriate next?",
+    "q": "A 77-year-old woman with coronary disease on metoprolol gets dizzy wearing high-necked sweaters and fainted while her hair was washed. She has no carotid bruit, focal signs or conduction block, and no other cause was found. What is the next test?",
     "o": [
-      "Carotid artery duplex ultrasonography",
-      "Monitored sequential carotid sinus massage",
-      "Twenty-four-hour ambulatory Holter monitoring",
-      "Head-up tilt-table autonomic testing"
+      "Bilateral carotid duplex ultrasound",
+      "Monitored carotid sinus massage",
+      "24-hour ambulatory Holter monitoring",
+      "Head-up tilt-table testing"
     ],
     "c": 1,
     "accepted": [
       1
     ],
     "t": "Hazzard",
-    "explanation": "**Syncope triggered by neck pressure suggests an exaggerated carotid baroreflex.** Coronary disease, hypertension, beta blockers, digoxin and methyldopa can increase susceptibility.\n\n**A. Carotid artery duplex ultrasonography.** Carotid duplex evaluates luminal stenosis and cannot measure baroreceptor reflex sensitivity. Routine carotid imaging has very low diagnostic yield in syncope without focal neurologic ischemia or carotid bruits.\n**B. Monitored carotid sinus massage.** After excluding other causes, carotid disease or bruits, conduction block and recent stroke or myocardial infarction, test each side separately for 5–10 seconds with rhythm and blood pressure monitoring. Asystole of at least 3 seconds or a systolic drop greater than 50 mm Hg indicates hypersensitivity. Reproduction of syncope identifies the syndrome. Heart rate usually reaches its nadir within 5 seconds.\n**C. Twenty-four-hour ambulatory Holter monitoring.** A 24-hour Holter monitor has only a 1% to 2% diagnostic yield in unselected syncope and misses sporadic trigger-dependent episodes unless symptoms occur during recording. Prolonged external or implantable continuous monitors are ideal when occult arrhythmia is suspected.\n**D. Head-up tilt-table autonomic testing.** Tilt-table testing has a high false-positive rate and is reserved for unexplained syncope, autonomic failure evaluation, or therapeutic assessment rather than classic neck-pressure syncope.\n\nTrap: Coronary artery disease, hypertension, and beta-blocker use increase carotid sinus sensitivity and should not be mistaken for contraindications to diagnostic carotid sinus massage when bruits, recent ischemic events, and conduction block are absent.\n\nReference · Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 45, pp. 669, 672.",
+    "explanation": "**Carotid sinus hypersensitivity is diagnosed by carotid sinus massage on each side in turn, for 5 to 10 seconds, with blood pressure and heart rate monitored; asystole of 3 seconds or more and/or a systolic fall over 50 mm Hg defines it.** Massage is done when no other cause is found and there is no carotid occlusion, bruit, heart block or recent stroke or MI.\n\n**A. Carotid duplex.** Carotid imaging for syncope is discouraged and does not test the reflex.\n**B. Carotid sinus massage.** This tests the suspected mechanism.\n**C. Holter.** Holter monitoring has a yield of only 1% to 2% in unselected patients.\n**D. Tilt testing.** Tilt studies have many false positives and are reserved for unexplained syncope.\n\nTrap: Coronary disease, hypertension and beta-blockers make people more susceptible to carotid sinus hypersensitivity.\n\nReference · Hazzard 8e, Ch. 45, pp. 669, 671–672.",
     "ref": "Hazzard 8e (marked) · p. 669, Carotid sinus hypersensitivity; p. 672, Noncardiac syncope",
     "images": [],
     "topic": 46,
@@ -112923,46 +112923,46 @@
     "topics": [],
     "label": "Source: Hazzard 8e (marked) · p. 669, Carotid sinus hypersensitivity; p. 672, Noncardiac syncope",
     "sourceChecked": {
-      "release": "v369",
-      "route": "round5-audit",
-      "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed.",
+      "release": "v671",
+      "route": "fix70a-book-check",
+      "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 45",
       "locator": "pp. 669, 672",
       "outcome": "VERIFIED",
-      "changedAt": "2026-11-30T07:00:00+00:00"
+      "changedAt": "2026-12-12T22:40:00+02:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Carotid artery duplex ultrasonography.** Carotid duplex evaluates luminal stenosis and cannot measure baroreceptor reflex sensitivity. Routine carotid imaging has very low diagnostic yield in syncope without focal neurologic ischemia or carotid bruits."
+          "body": ". Carotid duplex.** Carotid imaging for syncope is discouraged and does not test the reflex."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Monitored carotid sinus massage.** After excluding other causes, carotid disease or bruits, conduction block and recent stroke or myocardial infarction, test each side separately for 5–10 seconds with rhythm and blood pressure monitoring. Asystole of at least 3 seconds or a systolic drop greater than 50 mm Hg indicates hypersensitivity. Reproduction of syncope identifies the syndrome. Heart rate usually reaches its nadir within 5 seconds."
+          "body": ". Carotid sinus massage.** This tests the suspected mechanism."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Twenty-four-hour ambulatory Holter monitoring.** A 24-hour Holter monitor has only a 1% to 2% diagnostic yield in unselected syncope and misses sporadic trigger-dependent episodes unless symptoms occur during recording. Prolonged external or implantable continuous monitors are ideal when occult arrhythmia is suspected."
+          "body": ". Holter.** Holter monitoring has a yield of only 1% to 2% in unselected patients."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Head-up tilt-table autonomic testing.** Tilt-table testing has a high false-positive rate and is reserved for unexplained syncope, autonomic failure evaluation, or therapeutic assessment rather than classic neck-pressure syncope."
+          "body": ". Tilt testing.** Tilt studies have many false positives and are reserved for unexplained syncope."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Syncope triggered by neck pressure suggests an exaggerated carotid baroreflex.** Coronary disease, hypertension, beta blockers, digoxin and methyldopa can increase susceptibility.\n"
+        "text": "**Carotid sinus hypersensitivity is diagnosed by carotid sinus massage on each side in turn, for 5 to 10 seconds, with blood pressure and heart rate monitored; asystole of 3 seconds or more and/or a systolic fall over 50 mm Hg defines it.** Massage is done when no other cause is found and there is no carotid occlusion, bruit, heart block or recent stroke or MI.\n"
       },
       {
         "options": [
@@ -112985,7 +112985,7 @@
         ]
       },
       {
-        "text": "\nTrap: Coronary artery disease, hypertension, and beta-blocker use increase carotid sinus sensitivity and should not be mistaken for contraindications to diagnostic carotid sinus massage when bruits, recent ischemic events, and conduction block are absent.\n\nReference · Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 45, pp. 669, 672."
+        "text": "\nTrap: Coronary disease, hypertension and beta-blockers make people more susceptible to carotid sinus hypersensitivity.\n\nReference · Hazzard 8e, Ch. 45, pp. 669, 671–672."
       }
     ],
     "content_changed": true
@@ -113086,19 +113086,19 @@
     "id": "mcq-00da325ec5a2980bb0d542ef",
     "sourceIndex": 1374,
     "kind": "practice",
-    "q": "A 76-year-old woman with hypertension and diabetes becomes lightheaded after eating, and postprandial hypotension is confirmed. Which nonpharmacologic measure is recommended?",
+    "q": "A 76-year-old woman with hypertension and diabetes is light-headed after meals, and postprandial hypotension is confirmed. Which measure helps?",
     "o": [
-      "Eat smaller, more frequent meals higher in protein and fat",
-      "Take daily antihypertensive medications with meals instead of between them",
-      "Remain seated for prolonged periods during the hour after meals",
-      "Select warm meals and beverages instead of cold food options"
+      "Small, frequent, higher-protein meals",
+      "Taking antihypertensives with meals",
+      "Sitting for long periods after eating",
+      "Warm rather than cold meals"
     ],
     "c": 0,
     "accepted": [
       0
     ],
     "t": "Hazzard",
-    "explanation": "**Postprandial hypotension is managed first with smaller, frequent meals higher in protein and fat.** Limiting large carbohydrate loads blunts insulin- and gut-peptide-mediated splanchnic vasodilation. Helpful companion strategies include cold meals, spacing antihypertensives between meals, post-meal walking, and avoiding prolonged sitting.\n\n**A. Smaller meals higher in protein/fat.** Smaller protein- and fat-rich meals reduce carbohydrate-triggered splanchnic vasodilation after eating (p. 675).\n**B. Antihypertensives taken with meals.** Taking blood pressure drugs with meals stacks medication vasodilation onto splanchnic blood pooling.\n**C. Prolonged sitting after eating.** Prolonged sitting after meals worsens venous pooling in the legs and splanchnic bed.\n**D. Warm meals over cold options.** Warm foods and drinks provoke greater splanchnic vasodilation than cold meals. Cold meal options are preferred to minimize post-meal blood pressure declines.\n\nReference · Hazzard Ch 45 — SYNCOPE AND DIZZINESS.",
+    "explanation": "**For postprandial hypotension, antihypertensives are given between rather than with meals, preload reduction such as prolonged sitting is avoided, and small frequent meals high in protein and fat, walking after meals and cold rather than warm meals may help.** Alcohol should also be avoided.\n\n**A. Small protein and fat meals.** This is a listed measure.\n**B. Drugs with meals.** Antihypertensives should be given between meals.\n**C. Prolonged sitting.** Prolonged sitting reduces preload and should be avoided.\n**D. Warm meals.** Cold rather than warm meals may help.\n\nReference · Hazzard 8e, Ch. 45, p. 675.",
     "ref": "Hazzard Ch 45 — SYNCOPE AND DIZZINESS",
     "images": [],
     "topic": 4,
@@ -113110,46 +113110,46 @@
       46
     ],
     "sourceChecked": {
-      "release": "v558",
-      "route": "v556-h8-option-balance",
-      "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed.",
+      "release": "v671",
+      "route": "fix70a-book-check",
+      "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 45",
       "locator": "p. 675",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-09T01:00:00+02:00"
+      "changedAt": "2026-12-12T22:40:00+02:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Smaller meals higher in protein/fat.** Smaller protein- and fat-rich meals reduce carbohydrate-triggered splanchnic vasodilation after eating (p. 675)."
+          "body": ". Small protein and fat meals.** This is a listed measure."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Antihypertensives taken with meals.** Taking blood pressure drugs with meals stacks medication vasodilation onto splanchnic blood pooling."
+          "body": ". Drugs with meals.** Antihypertensives should be given between meals."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Prolonged sitting after eating.** Prolonged sitting after meals worsens venous pooling in the legs and splanchnic bed."
+          "body": ". Prolonged sitting.** Prolonged sitting reduces preload and should be avoided."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Warm meals over cold options.** Warm foods and drinks provoke greater splanchnic vasodilation than cold meals. Cold meal options are preferred to minimize post-meal blood pressure declines."
+          "body": ". Warm meals.** Cold rather than warm meals may help."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Postprandial hypotension is managed first with smaller, frequent meals higher in protein and fat.** Limiting large carbohydrate loads blunts insulin- and gut-peptide-mediated splanchnic vasodilation. Helpful companion strategies include cold meals, spacing antihypertensives between meals, post-meal walking, and avoiding prolonged sitting.\n"
+        "text": "**For postprandial hypotension, antihypertensives are given between rather than with meals, preload reduction such as prolonged sitting is avoided, and small frequent meals high in protein and fat, walking after meals and cold rather than warm meals may help.** Alcohol should also be avoided.\n"
       },
       {
         "options": [
@@ -113172,7 +113172,7 @@
         ]
       },
       {
-        "text": "\nReference · Hazzard Ch 45 — SYNCOPE AND DIZZINESS."
+        "text": "\nReference · Hazzard 8e, Ch. 45, p. 675."
       }
     ],
     "content_changed": true
@@ -113181,19 +113181,19 @@
     "id": "mcq-debf2480d4ea96b45f0436ac",
     "sourceIndex": 1375,
     "kind": "practice",
-    "q": "An 82-year-old man has recurrent syncope that remains unexplained after history, medication review, normal cardiopulmonary and neurologic examinations, a normal ECG, and negative orthostatic vital signs. Which test is most appropriately considered next for unexplained noncardiac syncope?",
+    "q": "An 82-year-old man has recurrent syncope that remains unexplained after history, medication review, normal examination, a normal ECG and normal orthostatic readings. Which test is now reasonable?",
     "o": [
       "Routine electroencephalography",
-      "Tilt-table autonomic testing",
-      "Carotid artery duplex imaging",
-      "Noncontrast brain CT imaging"
+      "Tilt-table testing",
+      "Carotid duplex imaging",
+      "Noncontrast brain CT"
     ],
     "c": 1,
     "accepted": [
       1
     ],
     "t": "Hazzard",
-    "explanation": "**Tilt-table autonomic testing is reserved for recurrent syncope unexplained after negative initial evaluation.** Despite frequent false positives, tilt testing evaluates delayed orthostatic hypotension, autonomic failure, and neurally mediated syncope. Routine neuroimaging, carotid duplex, and electroencephalography have minimal yield without focal deficits or seizures.\n\n**A. Routine electroencephalography.** Electroencephalography rarely informs syncope evaluation when seizure activity and postictal confusion are absent.\n**B. Tilt-table autonomic testing.** Tilt-table testing uncovers delayed orthostatic or neurally mediated mechanisms after negative bedside evaluation (p. 672).\n**C. Carotid artery duplex imaging.** Unilateral carotid stenosis does not cause global cerebral hypoperfusion or isolated syncope. Carotid duplex is reserved for focal anterior-circulation stroke or transient ischemic attack.\n**D. Noncontrast brain CT imaging.** Routine head CT has minimal yield in syncope without trauma or focal deficits.\n\nTrap: Tilt testing follows negative bedside orthostatics. Routine brain CT and carotid duplex are discouraged.",
+    "explanation": "**Tilt and autonomic function tests can help diagnose autonomic failure, but because tilt studies have many false positives they are reserved for unexplained syncope, neurohumoral evaluation or assessing treatment.** EEG and brain CT are rarely useful without neurologic signs, and carotid imaging for syncope is discouraged.\n\n**A. EEG.** EEG is helpful only with focal findings or seizures.\n**B. Tilt testing.** Unexplained syncope is the indication for tilt testing.\n**C. Carotid duplex.** Carotid artery imaging for syncope is discouraged.\n**D. Brain CT.** CT is discouraged without focal neurologic signs.\n\nReference · Hazzard 8e, Ch. 45, p. 672.",
     "ref": "Hazzard Ch 45 — SYNCOPE AND DIZZINESS",
     "images": [],
     "topic": 4,
@@ -113205,46 +113205,46 @@
       46
     ],
     "sourceChecked": {
-      "release": "v369",
-      "route": "round5-audit",
-      "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed.",
+      "release": "v671",
+      "route": "fix70a-book-check",
+      "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 45",
       "locator": "p. 672",
       "outcome": "VERIFIED",
-      "changedAt": "2026-11-30T07:00:00+00:00"
+      "changedAt": "2026-12-12T22:40:00+02:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Routine electroencephalography.** Electroencephalography rarely informs syncope evaluation when seizure activity and postictal confusion are absent."
+          "body": ". EEG.** EEG is helpful only with focal findings or seizures."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Tilt-table autonomic testing.** Tilt-table testing uncovers delayed orthostatic or neurally mediated mechanisms after negative bedside evaluation (p. 672)."
+          "body": ". Tilt testing.** Unexplained syncope is the indication for tilt testing."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Carotid artery duplex imaging.** Unilateral carotid stenosis does not cause global cerebral hypoperfusion or isolated syncope. Carotid duplex is reserved for focal anterior-circulation stroke or transient ischemic attack."
+          "body": ". Carotid duplex.** Carotid artery imaging for syncope is discouraged."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Noncontrast brain CT imaging.** Routine head CT has minimal yield in syncope without trauma or focal deficits."
+          "body": ". Brain CT.** CT is discouraged without focal neurologic signs."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Tilt-table autonomic testing is reserved for recurrent syncope unexplained after negative initial evaluation.** Despite frequent false positives, tilt testing evaluates delayed orthostatic hypotension, autonomic failure, and neurally mediated syncope. Routine neuroimaging, carotid duplex, and electroencephalography have minimal yield without focal deficits or seizures.\n"
+        "text": "**Tilt and autonomic function tests can help diagnose autonomic failure, but because tilt studies have many false positives they are reserved for unexplained syncope, neurohumoral evaluation or assessing treatment.** EEG and brain CT are rarely useful without neurologic signs, and carotid imaging for syncope is discouraged.\n"
       },
       {
         "options": [
@@ -113267,7 +113267,7 @@
         ]
       },
       {
-        "text": "\nTrap: Tilt testing follows negative bedside orthostatics. Routine brain CT and carotid duplex are discouraged."
+        "text": "\nReference · Hazzard 8e, Ch. 45, p. 672."
       }
     ],
     "content_changed": true
@@ -113276,19 +113276,19 @@
     "id": "mcq-f404b0f4a45051b113317c28",
     "sourceIndex": 1376,
     "kind": "practice",
-    "q": "A 78-year-old woman taking a loop diuretic and a sedative presents with dizziness and falls on standing. Blood pressure falls from 136/78 mm Hg supine to 106/64 mm Hg standing, while her heart rate rises only from 70 to 74 beats/min. How should the minimal heart-rate increase be interpreted in managing her orthostatic hypotension?",
+    "q": "A 78-year-old woman on a loop diuretic and a sedative falls on standing. Her pressure falls from 136/78 lying to 106/64 standing, and her pulse rises only from 70 to 74. How should the small pulse rise be read?",
     "o": [
-      "Assess volume status and review medications, as baroreflex aging blunts tachycardia",
-      "Taper her sedative without fluid repletion, as minimal tachycardia excludes hypovolemia",
-      "Pursue cardiac pacing over drug adjustment, as blunted acceleration reflects sinus disease",
-      "Withhold fluid evaluation pending telemetry, as modest pulse change signals heart block"
+      "It does not exclude volume loss; check volume and drugs",
+      "It excludes volume depletion, so taper the sedative",
+      "It shows sinus node disease, so plan pacing",
+      "It suggests heart block, so wait for telemetry first"
     ],
     "c": 0,
     "accepted": [
       0
     ],
     "t": "Hazzard",
-    "explanation": "**Absent postural tachycardia in older adults never excludes hypovolemia when evaluating orthostatic hypotension.** Aging blunts baroreflex sensitivity and beta-adrenergic signaling, masking compensatory tachycardia during volume loss. Clinicians must still assess hydration status and address culprit diuretics or sedatives first.\n\n**A. Assess volume and review medications.** Age-blunted baroreflexes mask compensatory tachycardia even during significant loop-diuretic volume depletion (pp. 666, 668, 675).\n**B. Taper sedative without fluid repletion.** Assuming minimal heart-rate rise excludes hypovolemia is a classic pitfall in older adults.\n**C. Pursue pacing over drug adjustment.** A 4 beats/min pulse rise reflects baroreflex aging or dysautonomia, not sinus disease.\n**D. Withhold fluids pending heart-block telemetry.** A rate of 70 beats/min rising slightly on standing excludes complete heart block.\n\nReference · Hazzard Ch 45 — SYNCOPE AND DIZZINESS.",
+    "explanation": "**In older adults a postural rise in heart rate is not a reliable indicator of hypovolemia because of baroreflex impairment.** Volume depletion is a common cause of orthostatic hypotension, and diuretics are listed contributors, so volume status and medications both need review.\n\n**A. Check volume and drugs.** A blunted pulse rise does not rule out volume depletion.\n**B. Excludes volume depletion.** The pulse response is unreliable for this in older adults.\n**C. Sinus node disease.** A blunted rise reflects age-related baroreflex impairment.\n**D. Heart block.** A pulse of 70 rising on standing does not point to heart block.\n\nReference · Hazzard 8e, Ch. 45, pp. 666–668, 675.",
     "ref": "Hazzard Ch 45 — SYNCOPE AND DIZZINESS",
     "images": [],
     "topic": 4,
@@ -113297,46 +113297,46 @@
     "chapterTitle": "Syncope and Dizziness",
     "sourceType": "Hazzard practice",
     "sourceChecked": {
-      "release": "v558",
-      "route": "v556-h8-option-balance",
-      "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed.",
-      "locator": "pp. 666, 668, 675",
+      "release": "v671",
+      "route": "fix70a-book-check",
+      "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 45",
+      "locator": "p. 668",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-09T01:00:00+02:00"
+      "changedAt": "2026-12-12T22:40:00+02:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Assess volume and review medications.** Age-blunted baroreflexes mask compensatory tachycardia even during significant loop-diuretic volume depletion (pp. 666, 668, 675)."
+          "body": ". Check volume and drugs.** A blunted pulse rise does not rule out volume depletion."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Taper sedative without fluid repletion.** Assuming minimal heart-rate rise excludes hypovolemia is a classic pitfall in older adults."
+          "body": ". Excludes volume depletion.** The pulse response is unreliable for this in older adults."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Pursue pacing over drug adjustment.** A 4 beats/min pulse rise reflects baroreflex aging or dysautonomia, not sinus disease."
+          "body": ". Sinus node disease.** A blunted rise reflects age-related baroreflex impairment."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Withhold fluids pending heart-block telemetry.** A rate of 70 beats/min rising slightly on standing excludes complete heart block."
+          "body": ". Heart block.** A pulse of 70 rising on standing does not point to heart block."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Absent postural tachycardia in older adults never excludes hypovolemia when evaluating orthostatic hypotension.** Aging blunts baroreflex sensitivity and beta-adrenergic signaling, masking compensatory tachycardia during volume loss. Clinicians must still assess hydration status and address culprit diuretics or sedatives first.\n"
+        "text": "**In older adults a postural rise in heart rate is not a reliable indicator of hypovolemia because of baroreflex impairment.** Volume depletion is a common cause of orthostatic hypotension, and diuretics are listed contributors, so volume status and medications both need review.\n"
       },
       {
         "options": [
@@ -113359,7 +113359,7 @@
         ]
       },
       {
-        "text": "\nReference · Hazzard Ch 45 — SYNCOPE AND DIZZINESS."
+        "text": "\nReference · Hazzard 8e, Ch. 45, pp. 666–668, 675."
       }
     ],
     "content_changed": true
@@ -113368,19 +113368,19 @@
     "id": "mcq-ef261a098f8672c64662342c",
     "sourceIndex": 1377,
     "kind": "practice",
-    "q": "An 85-year-old man is found on the kitchen floor after preparing breakfast, with no memory of the collapse. He has Parkinson disease, BPH, hypertension, and chronic back pain. He takes carbidopa/levodopa 25/100 mg four times daily, tamsulosin 0.8 mg nightly, lisinopril 20 mg daily, and tramadol 50 mg as needed. Examination shows resting tremor and bradykinesia. Which pairing correctly describes two recognized contributors to orthostatic hypotension present in this history?",
+    "q": "An 85-year-old man with Parkinson disease and prostatic enlargement is found on the floor with no memory of falling. He takes carbidopa–levodopa, tamsulosin, lisinopril and tramadol. Which two contributors to orthostatic hypotension are present?",
     "o": [
-      "Excess vagal tone from Parkinson disease and beta blockade from tamsulosin",
-      "Dysautonomia from Parkinson disease and alpha blockade from tamsulosin",
-      "Cerebellar ataxia from Parkinson disease and diuresis from tamsulosin",
-      "Vestibular failure from Parkinson disease and alpha agonism from tamsulosin"
+      "Vagal excess from Parkinson disease; beta blockade from tamsulosin",
+      "Dysautonomia from Parkinson disease; alpha blockade from tamsulosin",
+      "Cerebellar ataxia from Parkinson disease; diuresis from tamsulosin",
+      "Vestibular failure from Parkinson disease; alpha agonism from tamsulosin"
     ],
     "c": 1,
     "accepted": [
       1
     ],
     "t": "Hazzard",
-    "explanation": "**Parkinson dysautonomia and tamsulosin alpha-1 blockade combine to cause severe neurogenic orthostatic syncope.** Dopaminergic therapy worsens autonomic failure, while alpha-1 antagonists block compensatory peripheral vasoconstriction. Older adults often have amnesia for syncope and present after unwitnessed falls.\n\n**A. Vagal tone and beta blockade.** Parkinson disease causes sympathetic failure rather than excess vagal tone. Tamsulosin blocks alpha-1 receptors rather than beta receptors, whereas excess vagal tone drives cardioinhibitory syncope.\n**B. Parkinson dysautonomia and alpha blockade.** Parkinson autonomic failure combines with tamsulosin alpha-1 blockade to impair upright blood pressure (p. 668).\n**C. Cerebellar ataxia and tamsulosin diuresis.** Parkinson disease is an extrapyramidal disorder, and tamsulosin relaxes smooth muscle without diuresis.\n**D. Vestibular failure and alpha agonism.** Tamsulosin blocks alpha-1 receptors, and Parkinson disease causes dysautonomia rather than vestibular failure.\n\nTrap: Unwitnessed collapse with amnesia in older adults often reflects syncope rather than mechanical tripping.",
+    "explanation": "**Orthostatic hypotension is a common manifestation of Parkinson disease and of the dopaminergic drugs used to treat it, and an alpha blocker such as tamsulosin can precipitate orthostatic hypotension and syncope.** Older adults often have amnesia for the loss of consciousness, so syncope is mistaken for a fall.\n\n**A. Vagal excess, beta blockade.** Parkinson disease causes dysautonomia, and tamsulosin is an alpha blocker.\n**B. Dysautonomia, alpha blockade.** Both are listed contributors.\n**C. Ataxia, diuresis.** Neither is the mechanism; tamsulosin is not a diuretic.\n**D. Vestibular failure, alpha agonism.** Tamsulosin blocks, not stimulates, alpha receptors.\n\nReference · Hazzard 8e, Ch. 45, pp. 668–669.",
     "ref": "Hazzard 8e (marked) · p. 668, Orthostatic hypotension",
     "images": [],
     "topic": 46,
@@ -113391,46 +113391,46 @@
     "topics": [],
     "label": "Source: Hazzard 8e (marked) · p. 668, Orthostatic hypotension",
     "sourceChecked": {
-      "release": "v369",
-      "route": "round5-audit",
-      "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed.",
+      "release": "v671",
+      "route": "fix70a-book-check",
+      "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 45",
       "locator": "p. 668",
       "outcome": "VERIFIED",
-      "changedAt": "2026-11-30T07:00:00+00:00"
+      "changedAt": "2026-12-12T22:40:00+02:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Vagal tone and beta blockade.** Parkinson disease causes sympathetic failure rather than excess vagal tone. Tamsulosin blocks alpha-1 receptors rather than beta receptors, whereas excess vagal tone drives cardioinhibitory syncope."
+          "body": ". Vagal excess, beta blockade.** Parkinson disease causes dysautonomia, and tamsulosin is an alpha blocker."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Parkinson dysautonomia and alpha blockade.** Parkinson autonomic failure combines with tamsulosin alpha-1 blockade to impair upright blood pressure (p. 668)."
+          "body": ". Dysautonomia, alpha blockade.** Both are listed contributors."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Cerebellar ataxia and tamsulosin diuresis.** Parkinson disease is an extrapyramidal disorder, and tamsulosin relaxes smooth muscle without diuresis."
+          "body": ". Ataxia, diuresis.** Neither is the mechanism; tamsulosin is not a diuretic."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Vestibular failure and alpha agonism.** Tamsulosin blocks alpha-1 receptors, and Parkinson disease causes dysautonomia rather than vestibular failure."
+          "body": ". Vestibular failure, alpha agonism.** Tamsulosin blocks, not stimulates, alpha receptors."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Parkinson dysautonomia and tamsulosin alpha-1 blockade combine to cause severe neurogenic orthostatic syncope.** Dopaminergic therapy worsens autonomic failure, while alpha-1 antagonists block compensatory peripheral vasoconstriction. Older adults often have amnesia for syncope and present after unwitnessed falls.\n"
+        "text": "**Orthostatic hypotension is a common manifestation of Parkinson disease and of the dopaminergic drugs used to treat it, and an alpha blocker such as tamsulosin can precipitate orthostatic hypotension and syncope.** Older adults often have amnesia for the loss of consciousness, so syncope is mistaken for a fall.\n"
       },
       {
         "options": [
@@ -113453,7 +113453,7 @@
         ]
       },
       {
-        "text": "\nTrap: Unwitnessed collapse with amnesia in older adults often reflects syncope rather than mechanical tripping."
+        "text": "\nReference · Hazzard 8e, Ch. 45, pp. 668–669."
       }
     ],
     "content_changed": true
@@ -113645,19 +113645,19 @@
     "id": "mcq-5effd18cca3db6887a6503c9",
     "sourceIndex": 1380,
     "kind": "practice",
-    "q": "A 77-year-old man has syncope triggered by head turning and pressure from his collar. Initial evaluation finds no other cause. There is no carotid bruit, cerebrovascular disease, conduction block, recent cardiac event, or focal neurologic sign. Which test targets the suspected mechanism?",
+    "q": "A 77-year-old man faints when he turns his head or his collar is tight. No other cause is found, and he has no carotid bruit, cerebrovascular disease, conduction block or recent cardiac event. Which test targets the suspected mechanism?",
     "o": [
-      "Carotid duplex ultrasonography.",
-      "Noncontrast brain CT.",
-      "Monitored carotid sinus massage.",
-      "An interictal EEG recording."
+      "Bilateral carotid duplex ultrasound",
+      "Noncontrast brain CT scan",
+      "Monitored carotid sinus massage",
+      "Interictal EEG"
     ],
     "c": 2,
     "accepted": [
       2
     ],
     "t": "Hazzard",
-    "explanation": "**Monitored carotid sinus massage diagnoses carotid sinus syndrome after excluding other causes and contraindications.** Carotid sinus hypersensitivity is defined by at least 3 seconds of asystole or a 50 mm Hg systolic pressure drop. Avoid massage with carotid bruits, conduction block, or stroke, transient ischemic attack, or myocardial infarction within 3 months.\n\n**A. Carotid duplex ultrasonography.** Carotid duplex grades arterial stenosis rather than testing baroreceptor reflex sensitivity.\n**B. Noncontrast brain CT.** Routine brain CT has very low yield in syncope without focal neurologic signs.\n**C. Monitored carotid sinus massage.** Sequential 5 to 10 second carotid massage directly tests the suspected baroreceptor reflex (pp. 669, 672).\n**D. Interictal EEG recording.** Routine electroencephalography rarely aids syncope evaluation when seizure features are absent.\n\nTrap: Carotid duplex imaging measures arterial stenosis and cannot evaluate baroreceptor hypersensitivity.",
+    "explanation": "**Syncope from head turning or tight neckwear suggests carotid sinus syndrome, tested by monitored carotid sinus massage when no other cause is found and there is no cerebrovascular or conduction disease.** Asystole of 3 seconds or more and/or a systolic fall over 50 mm Hg defines hypersensitivity.\n\n**A. Carotid duplex.** Carotid artery imaging for syncope is discouraged and does not test the reflex.\n**B. Brain CT.** CT is rarely useful without focal neurologic signs.\n**C. Carotid sinus massage.** This tests the suspected baroreflex.\n**D. EEG.** EEG is helpful only with focal findings or seizures.\n\nReference · Hazzard 8e, Ch. 45, pp. 669, 672.",
     "ref": "Hazzard Ch 45 — SYNCOPE AND DIZZINESS",
     "images": [],
     "topic": 4,
@@ -113669,46 +113669,46 @@
       46
     ],
     "sourceChecked": {
-      "release": "v369",
-      "route": "round5-audit",
-      "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed.",
+      "release": "v671",
+      "route": "fix70a-book-check",
+      "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 45",
       "locator": "pp. 669, 672",
       "outcome": "VERIFIED",
-      "changedAt": "2026-11-30T07:00:00+00:00"
+      "changedAt": "2026-12-12T22:40:00+02:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Carotid duplex ultrasonography.** Carotid duplex grades arterial stenosis rather than testing baroreceptor reflex sensitivity."
+          "body": ". Carotid duplex.** Carotid artery imaging for syncope is discouraged and does not test the reflex."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Noncontrast brain CT.** Routine brain CT has very low yield in syncope without focal neurologic signs."
+          "body": ". Brain CT.** CT is rarely useful without focal neurologic signs."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Monitored carotid sinus massage.** Sequential 5 to 10 second carotid massage directly tests the suspected baroreceptor reflex (pp. 669, 672)."
+          "body": ". Carotid sinus massage.** This tests the suspected baroreflex."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Interictal EEG recording.** Routine electroencephalography rarely aids syncope evaluation when seizure features are absent."
+          "body": ". EEG.** EEG is helpful only with focal findings or seizures."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Monitored carotid sinus massage diagnoses carotid sinus syndrome after excluding other causes and contraindications.** Carotid sinus hypersensitivity is defined by at least 3 seconds of asystole or a 50 mm Hg systolic pressure drop. Avoid massage with carotid bruits, conduction block, or stroke, transient ischemic attack, or myocardial infarction within 3 months.\n"
+        "text": "**Syncope from head turning or tight neckwear suggests carotid sinus syndrome, tested by monitored carotid sinus massage when no other cause is found and there is no cerebrovascular or conduction disease.** Asystole of 3 seconds or more and/or a systolic fall over 50 mm Hg defines hypersensitivity.\n"
       },
       {
         "options": [
@@ -113731,9 +113731,10 @@
         ]
       },
       {
-        "text": "\nTrap: Carotid duplex imaging measures arterial stenosis and cannot evaluate baroreceptor hypersensitivity."
+        "text": "\nReference · Hazzard 8e, Ch. 45, pp. 669, 672."
       }
-    ]
+    ],
+    "content_changed": true
   },
   {
     "id": "mcq-61b7b4f9b78c2c2d8985215b",
@@ -113834,7 +113835,7 @@
     "id": "mcq-5678193af337a421cd1bfe3f",
     "sourceIndex": 1382,
     "kind": "practice",
-    "q": "A 72-year-old man with chronic obstructive pulmonary disease briefly loses consciousness immediately after a severe coughing bout while seated, with rapid spontaneous recovery. Which category of syncope best classifies this event?",
+    "q": "A 72-year-old man with COPD briefly loses consciousness right after a severe bout of coughing while seated and recovers quickly. How is this syncope classified?",
     "o": [
       "Arrhythmic syncope",
       "Postprandial syncope",
@@ -113846,7 +113847,7 @@
       2
     ],
     "t": "Hazzard",
-    "explanation": "**Cough syncope is classified as situational reflex syncope triggered by vigorous coughing paroxysms.** Raised intrathoracic pressure impedes venous return while a transient reflex arc causes vasodilation or bradycardia. Situational reflex syncope also includes swallow, post-micturition, and defecation syncope, occurring classically in older men with COPD.\n\n**A. Arrhythmic syncope.** Arrhythmic syncope arises from cardiac rhythm disorders rather than a coughing trigger. Seated syncope without a situational trigger, or with palpitations, points toward arrhythmia.\n**B. Postprandial syncope.** Postprandial hypotension occurs within 2 hours after eating due to splanchnic blood pooling. Rapid collapse immediately after coughing reflects a respiratory reflex rather than meal-induced hypotension.\n**C. Reflex syncope.** Cough syncope is a classic situational reflex syncope occurring even while seated (p. 667).\n**D. Orthostatic syncope.** Orthostatic hypotension occurs upon standing upright rather than during a seated coughing paroxysm. Standing postural blood pressure drops of at least 20/10 mm Hg define orthostatic syncope.\n\nTrap: Check for a clear cough trigger in seated syncope before assuming cardiac arrhythmia.",
+    "explanation": "**Cough syncope is an example of reflex syncope, a neurally mediated cause, along with swallow, post-micturition and defecation syncope and carotid sinus hypersensitivity.** The cough is the trigger here.\n\n**A. Arrhythmic.** Arrhythmic syncope is cardiac and is not triggered by coughing.\n**B. Postprandial.** Postprandial hypotension occurs within 2 hours of a meal.\n**C. Reflex.** Cough syncope is listed as reflex syncope.\n**D. Orthostatic.** Orthostatic hypotension occurs on standing, and he was seated.\n\nReference · Hazzard 8e, Ch. 45, pp. 666–667, Table 45-1.",
     "ref": "Hazzard Ch 45 — SYNCOPE AND DIZZINESS",
     "images": [],
     "topic": 4,
@@ -113858,46 +113859,46 @@
       46
     ],
     "sourceChecked": {
-      "release": "v369",
-      "route": "round5-audit",
-      "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed.",
-      "locator": "p. 667, Table 45-1",
+      "release": "v671",
+      "route": "fix70a-book-check",
+      "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 45",
+      "locator": "pp. 666–667, Table 45-1",
       "outcome": "VERIFIED",
-      "changedAt": "2026-11-30T07:00:00+00:00"
+      "changedAt": "2026-12-12T22:40:00+02:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Arrhythmic syncope.** Arrhythmic syncope arises from cardiac rhythm disorders rather than a coughing trigger. Seated syncope without a situational trigger, or with palpitations, points toward arrhythmia."
+          "body": ". Arrhythmic.** Arrhythmic syncope is cardiac and is not triggered by coughing."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Postprandial syncope.** Postprandial hypotension occurs within 2 hours after eating due to splanchnic blood pooling. Rapid collapse immediately after coughing reflects a respiratory reflex rather than meal-induced hypotension."
+          "body": ". Postprandial.** Postprandial hypotension occurs within 2 hours of a meal."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Reflex syncope.** Cough syncope is a classic situational reflex syncope occurring even while seated (p. 667)."
+          "body": ". Reflex.** Cough syncope is listed as reflex syncope."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Orthostatic syncope.** Orthostatic hypotension occurs upon standing upright rather than during a seated coughing paroxysm. Standing postural blood pressure drops of at least 20/10 mm Hg define orthostatic syncope."
+          "body": ". Orthostatic.** Orthostatic hypotension occurs on standing, and he was seated."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Cough syncope is classified as situational reflex syncope triggered by vigorous coughing paroxysms.** Raised intrathoracic pressure impedes venous return while a transient reflex arc causes vasodilation or bradycardia. Situational reflex syncope also includes swallow, post-micturition, and defecation syncope, occurring classically in older men with COPD.\n"
+        "text": "**Cough syncope is an example of reflex syncope, a neurally mediated cause, along with swallow, post-micturition and defecation syncope and carotid sinus hypersensitivity.** The cough is the trigger here.\n"
       },
       {
         "options": [
@@ -113920,7 +113921,7 @@
         ]
       },
       {
-        "text": "\nTrap: Check for a clear cough trigger in seated syncope before assuming cardiac arrhythmia."
+        "text": "\nReference · Hazzard 8e, Ch. 45, pp. 666–667, Table 45-1."
       }
     ],
     "content_changed": true
@@ -121228,19 +121229,19 @@
     "id": "mcq-466122170df1c2890b1355b3",
     "sourceIndex": 1462,
     "kind": "practice",
-    "q": "A 76-year-old woman presents with dizziness on standing and confirmed orthostatic hypotension while taking an offending vasodilator medication. Which initial management step is most appropriate?",
+    "q": "A 76-year-old woman with dizziness on standing has confirmed orthostatic hypotension while taking a vasodilator. What is the best initial management?",
     "o": [
-      "Modify or withdraw the offending vasodilator and start nonpharmacologic measures",
-      "Maintain the current vasodilator and initiate oral midodrine three times daily",
-      "Initiate daily oral fludrocortisone and restrict dietary sodium to prevent edema",
-      "Administer subcutaneous octreotide before meals and advise avoiding abdominal binders"
+      "Change or stop the vasodilator and start nondrug measures",
+      "Keep the vasodilator and add midodrine three times daily",
+      "Start fludrocortisone and restrict dietary sodium",
+      "Give octreotide before meals and avoid abdominal binders"
     ],
     "c": 0,
     "accepted": [
       0
     ],
     "t": "Hazzard",
-    "explanation": "**Initial orthostatic hypotension management removes culprit vasodilators alongside supportive nonpharmacologic measures.** Nonpharmacologic care includes hydration, liberalized salt if safe, compression garments or abdominal binders, and slow positional changes. Pressor agents are reserved for severe symptomatic hypotension persisting after medication review and conservative steps.\n\n**A. Stop vasodilator and use conservative care.** Stopping or reducing the culprit vasodilator with nonpharmacologic support directly targets drug-induced hypotension (p. 675).\n**B. Continue vasodilator and add midodrine.** Adding midodrine while continuing an offending vasodilator increases polypharmacy and supine hypertension. Pressors are reserved for persistent symptoms after medication withdrawal and conservative measures.\n**C. Start fludrocortisone and restrict sodium.** Fludrocortisone is not first-line before culprit adjustment, and restricting sodium worsens orthostatic hypotension.\n**D. Premeal octreotide and avoid binders.** Octreotide targets refractory postprandial hypotension, while abdominal binders help prevent venous pooling. Abdominal compression garments should be encouraged rather than avoided in orthostatic hypotension.\n\nReference · Hazzard Ch 45 — SYNCOPE AND DIZZINESS.",
+    "explanation": "**Treatment of orthostatic hypotension starts with nonpharmacologic measures, with any offending drug withdrawn, substituted or reduced, and progresses to drugs only if necessary.** Hydration, more salt, waist-high support stockings or abdominal binders and sleeping 30 to 45 degrees head-up can help.\n\n**A. Change the drug, nondrug measures.** This is the first step.\n**B. Add midodrine.** Drugs are for severe forms after the offending drug is dealt with.\n**C. Restrict sodium.** Increasing salt intake, not restricting it, is advised.\n**D. Avoid binders.** Abdominal binders are recommended, and octreotide is for severe postprandial hypotension.\n\nReference · Hazzard 8e, Ch. 45, p. 675.",
     "ref": "Hazzard Ch 45 — SYNCOPE AND DIZZINESS",
     "images": [],
     "topic": 4,
@@ -121252,46 +121253,46 @@
       48
     ],
     "sourceChecked": {
-      "release": "v558",
-      "route": "v556-h8-option-balance",
-      "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed.",
+      "release": "v671",
+      "route": "fix70a-book-check",
+      "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 45",
       "locator": "p. 675",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-09T01:00:00+02:00"
+      "changedAt": "2026-12-12T22:40:00+02:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Stop vasodilator and use conservative care.** Stopping or reducing the culprit vasodilator with nonpharmacologic support directly targets drug-induced hypotension (p. 675)."
+          "body": ". Change the drug, nondrug measures.** This is the first step."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Continue vasodilator and add midodrine.** Adding midodrine while continuing an offending vasodilator increases polypharmacy and supine hypertension. Pressors are reserved for persistent symptoms after medication withdrawal and conservative measures."
+          "body": ". Add midodrine.** Drugs are for severe forms after the offending drug is dealt with."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Start fludrocortisone and restrict sodium.** Fludrocortisone is not first-line before culprit adjustment, and restricting sodium worsens orthostatic hypotension."
+          "body": ". Restrict sodium.** Increasing salt intake, not restricting it, is advised."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Premeal octreotide and avoid binders.** Octreotide targets refractory postprandial hypotension, while abdominal binders help prevent venous pooling. Abdominal compression garments should be encouraged rather than avoided in orthostatic hypotension."
+          "body": ". Avoid binders.** Abdominal binders are recommended, and octreotide is for severe postprandial hypotension."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Initial orthostatic hypotension management removes culprit vasodilators alongside supportive nonpharmacologic measures.** Nonpharmacologic care includes hydration, liberalized salt if safe, compression garments or abdominal binders, and slow positional changes. Pressor agents are reserved for severe symptomatic hypotension persisting after medication review and conservative steps.\n"
+        "text": "**Treatment of orthostatic hypotension starts with nonpharmacologic measures, with any offending drug withdrawn, substituted or reduced, and progresses to drugs only if necessary.** Hydration, more salt, waist-high support stockings or abdominal binders and sleeping 30 to 45 degrees head-up can help.\n"
       },
       {
         "options": [
@@ -121314,7 +121315,7 @@
         ]
       },
       {
-        "text": "\nReference · Hazzard Ch 45 — SYNCOPE AND DIZZINESS."
+        "text": "\nReference · Hazzard 8e, Ch. 45, p. 675."
       }
     ],
     "content_changed": true
@@ -122521,19 +122522,19 @@
     "id": "mcq-ef164ba9f42c11b66a3b814f",
     "sourceIndex": 1476,
     "kind": "practice",
-    "q": "An 81-year-old man in cardiac rehabilitation reports chronic dizziness and imbalance. Assessment identifies multiple contributors, including antihypertensive medications and impaired vision. Which management plan is most appropriate?",
+    "q": "An 81-year-old man has chronic dizziness and imbalance; assessment finds contributions from his antihypertensives and poor vision. What is the best plan?",
     "o": [
-      "Prescribe bifocal lenses for walking and start scheduled daily meclizine",
-      "Start scheduled meclizine first and delay vision correction until stable",
-      "Prescribe bifocal lenses for walking and keep all current medications",
-      "Minimize offending medications and correct vision with separate glasses"
+      "Bifocals for walking and daily meclizine",
+      "Daily meclizine first and vision correction later",
+      "Bifocals for walking and no medication changes",
+      "Fewer offending drugs and separate glasses"
     ],
     "c": 3,
     "accepted": [
       3
     ],
     "t": "Hazzard",
-    "explanation": "**Multifactorial chronic dizziness improves by minimizing culprit drugs and using separate single-vision glasses.** Bifocal lenses distort the lower visual field during walking and increase fall risk. Scheduled vestibular suppressants like meclizine cause anticholinergic sedation and impair central compensation.\n\n**A. Bifocals and scheduled daily meclizine.** Bifocals distort ground perception while walking and scheduled meclizine causes anticholinergic sedation. Combined visual distortion and sedation worsen imbalance and fall risk in older adults.\n**B. Meclizine first, delay vision correction.** Vestibular suppressants should not treat chronic multifactorial dizziness or delay visual rehabilitation.\n**C. Bifocals and keep all medications.** Bifocal glasses impair walking balance and leaving antihypertensives unreviewed misses a reversible cause.\n**D. Minimize drugs and separate glasses.** Reducing culprit antihypertensives and providing separate glasses safely addresses both contributors (p. 675). Avoiding bifocals and sedating vestibular suppressants lowers fall risk during rehabilitation.\n\nTrap: Bifocal lenses distort step perception while walking and increase falls compared with single-vision glasses.",
+    "explanation": "**Treatment of dizziness identifies and minimizes multiple contributors, particularly drugs, and stopping offending medicines is preferable to adding new ones.** Bifocals worn while walking can increase dizziness because the lower lens distorts the view of the ground, so separate glasses for near and distance may be needed.\n\n**A. Bifocals and meclizine.** Bifocals can worsen dizziness when walking, and meclizine causes falls and confusion.\n**B. Meclizine first.** Vestibular suppressants are for acute episodes only and should not delay treating contributors.\n**C. Bifocals, no changes.** Bifocals can worsen dizziness, and contributing drugs need review.\n**D. Fewer drugs, separate glasses.** This addresses both contributors.\n\nReference · Hazzard 8e, Ch. 45, p. 675.",
     "ref": "Hazzard Ch 45 — SYNCOPE AND DIZZINESS",
     "images": [],
     "topic": 36,
@@ -122542,46 +122543,46 @@
     "chapterTitle": "Syncope and Dizziness",
     "sourceType": "Hazzard practice",
     "sourceChecked": {
-      "release": "v369",
-      "route": "round5-audit",
-      "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed.",
+      "release": "v671",
+      "route": "fix70a-book-check",
+      "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 45",
       "locator": "p. 675",
       "outcome": "VERIFIED",
-      "changedAt": "2026-11-30T07:00:00+00:00"
+      "changedAt": "2026-12-12T22:40:00+02:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Bifocals and scheduled daily meclizine.** Bifocals distort ground perception while walking and scheduled meclizine causes anticholinergic sedation. Combined visual distortion and sedation worsen imbalance and fall risk in older adults."
+          "body": ". Bifocals and meclizine.** Bifocals can worsen dizziness when walking, and meclizine causes falls and confusion."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Meclizine first, delay vision correction.** Vestibular suppressants should not treat chronic multifactorial dizziness or delay visual rehabilitation."
+          "body": ". Meclizine first.** Vestibular suppressants are for acute episodes only and should not delay treating contributors."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Bifocals and keep all medications.** Bifocal glasses impair walking balance and leaving antihypertensives unreviewed misses a reversible cause."
+          "body": ". Bifocals, no changes.** Bifocals can worsen dizziness, and contributing drugs need review."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Minimize drugs and separate glasses.** Reducing culprit antihypertensives and providing separate glasses safely addresses both contributors (p. 675). Avoiding bifocals and sedating vestibular suppressants lowers fall risk during rehabilitation."
+          "body": ". Fewer drugs, separate glasses.** This addresses both contributors."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Multifactorial chronic dizziness improves by minimizing culprit drugs and using separate single-vision glasses.** Bifocal lenses distort the lower visual field during walking and increase fall risk. Scheduled vestibular suppressants like meclizine cause anticholinergic sedation and impair central compensation.\n"
+        "text": "**Treatment of dizziness identifies and minimizes multiple contributors, particularly drugs, and stopping offending medicines is preferable to adding new ones.** Bifocals worn while walking can increase dizziness because the lower lens distorts the view of the ground, so separate glasses for near and distance may be needed.\n"
       },
       {
         "options": [
@@ -122604,7 +122605,7 @@
         ]
       },
       {
-        "text": "\nTrap: Bifocal lenses distort step perception while walking and increase falls compared with single-vision glasses."
+        "text": "\nReference · Hazzard 8e, Ch. 45, p. 675."
       }
     ],
     "content_changed": true
@@ -126845,11 +126846,11 @@
     "id": "mcq-707413274eebe92b11f0e5c2",
     "sourceIndex": 1523,
     "kind": "practice",
-    "q": "An 85-year-old woman with Alzheimer dementia (MMSE 14) and osteoarthritis has fallen twice in the past month without injury. She inconsistently uses a walker. She takes donepezil 10 mg daily and acetaminophen 650 mg four times daily; amitriptyline 25 mg nightly was added for sleep six weeks ago. Blood pressure is 128/78 sitting and 108/68 after three minutes standing; pulse rises from 72 to 78. Which medication change best addresses the timing of the falls and the postural pressure drop?",
+    "q": "An 85-year-old woman with Alzheimer dementia has fallen twice since amitriptyline 25 mg at night was added 6 weeks ago. Her pressure falls from 128/78 sitting to 108/68 standing. Which change best addresses her falls?",
     "o": [
-      "Withdraw donepezil and reassess cognition",
-      "Add midodrine and monitor standing pressure",
-      "Withdraw amitriptyline and reassess falls",
+      "Stop donepezil and reassess cognition",
+      "Add midodrine and recheck standing pressure",
+      "Stop amitriptyline and reassess falls",
       "Increase analgesia and reassess mobility"
     ],
     "c": 2,
@@ -126857,7 +126858,7 @@
       2
     ],
     "t": "Hazzard",
-    "explanation": "**Stopping an offending tricyclic antidepressant is first-line management for drug-induced orthostatic falls.** Amitriptyline causes alpha-1 blockade, anticholinergic sedation, and orthostatic hypotension in older adults with dementia. Her 20/10 mm Hg postural pressure drop began 6 weeks after starting nightly amitriptyline.\n\n**A. Withdraw donepezil and reassess.** Donepezil was not recently added and her heart rate rose normally on standing.\n**B. Add midodrine for pressure.** Adding a vasopressor to counter an inappropriate drug creates a prescribing cascade.\n**C. Withdraw amitriptyline and reassess.** Stopping amitriptyline removes the tricyclic driving her orthostatic hypotension and anticholinergic sedation (pp. 667–668, 671, 675).\n**D. Increase analgesia for mobility.** Increasing analgesia does not address a 20/10 mm Hg postural blood pressure drop.\n\nTrap: Adding midodrine instead of stopping a culprit tricyclic creates a harmful prescribing cascade.",
+    "explanation": "**Tricyclic antidepressants are among the drugs that contribute to orthostatic hypotension, and they cause dizziness through sedating and anticholinergic effects.** Withdrawing the culprit drug is often the only intervention needed in older people.\n\n**A. Stop donepezil.** Donepezil was not the recent change.\n**B. Add midodrine.** Adding a drug to counter a culprit drug is less appropriate than stopping it.\n**C. Stop amitriptyline.** This removes the new drug linked to her orthostatic drop and falls.\n**D. More analgesia.** It does not address the orthostatic drop.\n\nReference · Hazzard 8e, Ch. 45, pp. 667–668, 670, 675.",
     "ref": "Hazzard Ch 45 — SYNCOPE AND DIZZINESS",
     "images": [],
     "topic": 4,
@@ -126869,46 +126870,46 @@
       46
     ],
     "sourceChecked": {
-      "release": "v369",
-      "route": "round5-audit",
-      "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed.",
-      "locator": "pp. 667–668, 671, 675",
+      "release": "v671",
+      "route": "fix70a-book-check",
+      "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 45",
+      "locator": "pp. 668, 675",
       "outcome": "VERIFIED",
-      "changedAt": "2026-11-30T07:00:00+00:00"
+      "changedAt": "2026-12-12T22:40:00+02:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Withdraw donepezil and reassess.** Donepezil was not recently added and her heart rate rose normally on standing."
+          "body": ". Stop donepezil.** Donepezil was not the recent change."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Add midodrine for pressure.** Adding a vasopressor to counter an inappropriate drug creates a prescribing cascade."
+          "body": ". Add midodrine.** Adding a drug to counter a culprit drug is less appropriate than stopping it."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Withdraw amitriptyline and reassess.** Stopping amitriptyline removes the tricyclic driving her orthostatic hypotension and anticholinergic sedation (pp. 667–668, 671, 675)."
+          "body": ". Stop amitriptyline.** This removes the new drug linked to her orthostatic drop and falls."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Increase analgesia for mobility.** Increasing analgesia does not address a 20/10 mm Hg postural blood pressure drop."
+          "body": ". More analgesia.** It does not address the orthostatic drop."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Stopping an offending tricyclic antidepressant is first-line management for drug-induced orthostatic falls.** Amitriptyline causes alpha-1 blockade, anticholinergic sedation, and orthostatic hypotension in older adults with dementia. Her 20/10 mm Hg postural pressure drop began 6 weeks after starting nightly amitriptyline.\n"
+        "text": "**Tricyclic antidepressants are among the drugs that contribute to orthostatic hypotension, and they cause dizziness through sedating and anticholinergic effects.** Withdrawing the culprit drug is often the only intervention needed in older people.\n"
       },
       {
         "options": [
@@ -126931,9 +126932,10 @@
         ]
       },
       {
-        "text": "\nTrap: Adding midodrine instead of stopping a culprit tricyclic creates a harmful prescribing cascade."
+        "text": "\nReference · Hazzard 8e, Ch. 45, pp. 667–668, 670, 675."
       }
-    ]
+    ],
+    "content_changed": true
   },
   {
     "id": "mcq-ac463d5cca925f4ddacb4509",
@@ -132941,19 +132943,19 @@
     "id": "mcq-06cb5b53833154f2aab66149",
     "sourceIndex": 1589,
     "kind": "practice",
-    "q": "An 84-year-old man develops dizziness, falls, and an orthostatic blood pressure drop after starting tamsulosin. Initial evaluation finds no urinary retention, volume depletion, or acute cardiac cause. What is the appropriate initial medication approach?",
+    "q": "An 84-year-old man develops dizziness, falls and an orthostatic drop after starting tamsulosin. There is no urinary retention, volume depletion or cardiac cause. What is the best first step?",
     "o": [
-      "Withdraw tamsulosin and reassess",
-      "Add oral midodrine three times daily",
-      "Start oral fludrocortisone once daily",
-      "Start oral meclizine for dizziness"
+      "Stop tamsulosin and reassess",
+      "Add midodrine three times daily",
+      "Start fludrocortisone daily",
+      "Start meclizine for the dizziness"
     ],
     "c": 0,
     "accepted": [
       0
     ],
     "t": "Hazzard",
-    "explanation": "**When orthostatic hypotension follows an alpha blocker, withdrawing the offending drug comes first.** Age-related baroreflex impairment leaves older adults especially sensitive to alpha-1 blockade from tamsulosin. Pharmacologic pressors are reserved for severe persistent orthostatic hypotension after culprit drugs are removed.\n\n**A. Withdraw tamsulosin and reassess.** Stopping the culprit alpha blocker removes the primary trigger for postural hypotension (pp. 668, 675). Trial withdrawal is safe without urinary retention while monitoring lower urinary symptoms.\n**B. Add oral midodrine daily.** Midodrine is reserved for severe orthostatic hypotension persisting after culprit drugs are stopped. Adding a pressor before discontinuing tamsulosin creates avoidable polypharmacy and supine hypertension risk.\n**C. Start oral fludrocortisone daily.** Fludrocortisone treats refractory orthostatic hypotension rather than offsetting a removable culprit drug. Mineralocorticoid therapy also risks heart failure decompensation and supine hypertension in older adults.\n**D. Start oral meclizine.** Meclizine is an anticholinergic vestibular suppressant that fails to treat orthostatic hypotension. Anticholinergic antihistamines increase delirium and fall risk and apply only briefly in acute vertigo.\n\nTrap: Never add pressors for orthostatic hypotension before withdrawing a culprit alpha blocker.",
+    "explanation": "**Withdrawal or modification of culprit medications is often the only intervention needed in older persons, and alpha blockers such as tamsulosin can precipitate orthostatic hypotension because aging impairs the baroreflex.** Drugs such as midodrine and fludrocortisone are for severe forms.\n\n**A. Stop tamsulosin.** This removes the culprit drug.\n**B. Midodrine.** Pressor drugs are for severe orthostatic hypotension, not first-line with a removable cause.\n**C. Fludrocortisone.** Fludrocortisone is for severe forms after drug review.\n**D. Meclizine.** Meclizine does not treat orthostatic hypotension and causes falls and confusion.\n\nReference · Hazzard 8e, Ch. 45, pp. 668, 675.",
     "ref": "Hazzard Ch 45 — SYNCOPE AND DIZZINESS",
     "images": [],
     "topic": 8,
@@ -132962,46 +132964,46 @@
     "chapterTitle": "Syncope and Dizziness",
     "sourceType": "Hazzard practice",
     "sourceChecked": {
-      "release": "v369",
-      "route": "round5-audit",
-      "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed.",
+      "release": "v671",
+      "route": "fix70a-book-check",
+      "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 45",
       "locator": "pp. 668, 675",
       "outcome": "VERIFIED",
-      "changedAt": "2026-11-30T07:00:00+00:00"
+      "changedAt": "2026-12-12T22:40:00+02:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Withdraw tamsulosin and reassess.** Stopping the culprit alpha blocker removes the primary trigger for postural hypotension (pp. 668, 675). Trial withdrawal is safe without urinary retention while monitoring lower urinary symptoms."
+          "body": ". Stop tamsulosin.** This removes the culprit drug."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Add oral midodrine daily.** Midodrine is reserved for severe orthostatic hypotension persisting after culprit drugs are stopped. Adding a pressor before discontinuing tamsulosin creates avoidable polypharmacy and supine hypertension risk."
+          "body": ". Midodrine.** Pressor drugs are for severe orthostatic hypotension, not first-line with a removable cause."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Start oral fludrocortisone daily.** Fludrocortisone treats refractory orthostatic hypotension rather than offsetting a removable culprit drug. Mineralocorticoid therapy also risks heart failure decompensation and supine hypertension in older adults."
+          "body": ". Fludrocortisone.** Fludrocortisone is for severe forms after drug review."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Start oral meclizine.** Meclizine is an anticholinergic vestibular suppressant that fails to treat orthostatic hypotension. Anticholinergic antihistamines increase delirium and fall risk and apply only briefly in acute vertigo."
+          "body": ". Meclizine.** Meclizine does not treat orthostatic hypotension and causes falls and confusion."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**When orthostatic hypotension follows an alpha blocker, withdrawing the offending drug comes first.** Age-related baroreflex impairment leaves older adults especially sensitive to alpha-1 blockade from tamsulosin. Pharmacologic pressors are reserved for severe persistent orthostatic hypotension after culprit drugs are removed.\n"
+        "text": "**Withdrawal or modification of culprit medications is often the only intervention needed in older persons, and alpha blockers such as tamsulosin can precipitate orthostatic hypotension because aging impairs the baroreflex.** Drugs such as midodrine and fludrocortisone are for severe forms.\n"
       },
       {
         "options": [
@@ -133024,7 +133026,7 @@
         ]
       },
       {
-        "text": "\nTrap: Never add pressors for orthostatic hypotension before withdrawing a culprit alpha blocker."
+        "text": "\nReference · Hazzard 8e, Ch. 45, pp. 668, 675."
       }
     ],
     "content_changed": true
@@ -145826,19 +145828,19 @@
     "id": "mcq-e330eb4e5f665a79b9e25542",
     "sourceIndex": 1729,
     "kind": "practice",
-    "q": "A 79-year-old woman has recurrent near-syncope when rising from a chair after recently starting doxazosin 4 mg nightly for hypertension. Blood pressure is 158/78 supine and 122/68 after three minutes standing, with pulse rising from 68 to 74. Her daughter reports two falls this month and refusal to shower alone. She also takes hydrochlorothiazide 25 mg and atorvastatin 40 mg. Which medication-review approach follows the Beers recommendation for doxazosin used as an antihypertensive?",
+    "q": "A 79-year-old woman has near-syncope on rising since doxazosin 4 mg at night was started for hypertension. Her pressure is 158/78 lying and 122/68 standing, and she has fallen twice. What should be done with her antihypertensives?",
     "o": [
-      "Stop doxazosin and reassess the antihypertensive regimen for an alternative",
-      "Reduce doxazosin and add midodrine while retaining it for hypertension",
-      "Stop hydrochlorothiazide and increase doxazosin for hypertension control",
-      "Add fludrocortisone and continue doxazosin for hypertension control"
+      "Stop doxazosin and use another drug",
+      "Reduce doxazosin and add midodrine",
+      "Stop the thiazide and raise doxazosin",
+      "Add fludrocortisone and continue doxazosin"
     ],
     "c": 0,
     "accepted": [
       0
     ],
     "t": "AGS Beers 2023",
-    "explanation": "**Peripheral alpha-1 blockers should be avoided for hypertension and stopped in syncope.** Doxazosin, prazosin, and terazosin blunt vasoconstriction and frequently trigger severe orthostatic hypotension and falls in older adults. Withdrawing the offending vasodilator precedes switching to a safer antihypertensive agent.\n\n**A. Stop doxazosin and reassess.** Stopping doxazosin removes the alpha-1 blocker driving her 36 mm Hg systolic drop (p. 675).\n**B. Reduce doxazosin and add midodrine.** Keeping doxazosin while adding midodrine creates a prescribing cascade and worsens supine hypertension.\n**C. Stop hydrochlorothiazide and increase doxazosin.** Increasing doxazosin intensifies peripheral alpha-1 blockade and worsens orthostatic falls and near-syncope.\n**D. Add fludrocortisone and continue doxazosin.** Adding fludrocortisone expands volume and dangerously raises her already elevated supine pressure.\n\nTrap: Adding midodrine or fludrocortisone while keeping doxazosin worsens supine hypertension and creates a cascade.",
+    "explanation": "**Nonselective peripheral alpha-1 blockers (doxazosin, prazosin, terazosin) carry a high risk of orthostatic hypotension and are to be avoided as antihypertensives, since other agents have a better risk–benefit profile.** Offending drugs are withdrawn or substituted first in orthostatic hypotension.\n\n**A. Stop doxazosin.** This removes the culprit and allows a safer antihypertensive.\n**B. Add midodrine.** It keeps the culprit drug and adds a pressor.\n**C. Raise doxazosin.** More alpha blockade worsens the orthostatic drop.\n**D. Add fludrocortisone.** It keeps the culprit drug, and her supine pressure is already high.\n\nReference · AGS Beers Criteria 2023, J Am Geriatr Soc 2023;71:2052–2081, Table 2. Hazzard 8e, Ch. 45, pp. 668, 675.",
     "ref": "AGS Beers Criteria 2023 — pp 2058",
     "images": [],
     "topic": 4,
@@ -145850,46 +145852,46 @@
       46
     ],
     "sourceChecked": {
-      "release": "v435",
-      "route": "section-I-recheck",
-      "source": "American Geriatrics Society 2023 Updated AGS Beers Criteria",
-      "locator": "p. 675",
+      "release": "v671",
+      "route": "fix70a-book-check",
+      "source": "American Geriatrics Society 2023 Updated AGS Beers Criteria, J Am Geriatr Soc 2023;71(7):2052-2081; Hazzard 8e Ch. 45",
+      "locator": "Beers 2023 Table 2; Hazzard pp. 668, 675",
       "outcome": "VERIFIED",
-      "changedAt": "2026-10-11T18:22:04.863896+03:00"
+      "changedAt": "2026-12-12T22:40:00+02:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Stop doxazosin and reassess.** Stopping doxazosin removes the alpha-1 blocker driving her 36 mm Hg systolic drop (p. 675)."
+          "body": ". Stop doxazosin.** This removes the culprit and allows a safer antihypertensive."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Reduce doxazosin and add midodrine.** Keeping doxazosin while adding midodrine creates a prescribing cascade and worsens supine hypertension."
+          "body": ". Add midodrine.** It keeps the culprit drug and adds a pressor."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Stop hydrochlorothiazide and increase doxazosin.** Increasing doxazosin intensifies peripheral alpha-1 blockade and worsens orthostatic falls and near-syncope."
+          "body": ". Raise doxazosin.** More alpha blockade worsens the orthostatic drop."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Add fludrocortisone and continue doxazosin.** Adding fludrocortisone expands volume and dangerously raises her already elevated supine pressure."
+          "body": ". Add fludrocortisone.** It keeps the culprit drug, and her supine pressure is already high."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Peripheral alpha-1 blockers should be avoided for hypertension and stopped in syncope.** Doxazosin, prazosin, and terazosin blunt vasoconstriction and frequently trigger severe orthostatic hypotension and falls in older adults. Withdrawing the offending vasodilator precedes switching to a safer antihypertensive agent.\n"
+        "text": "**Nonselective peripheral alpha-1 blockers (doxazosin, prazosin, terazosin) carry a high risk of orthostatic hypotension and are to be avoided as antihypertensives, since other agents have a better risk–benefit profile.** Offending drugs are withdrawn or substituted first in orthostatic hypotension.\n"
       },
       {
         "options": [
@@ -145912,9 +145914,10 @@
         ]
       },
       {
-        "text": "\nTrap: Adding midodrine or fludrocortisone while keeping doxazosin worsens supine hypertension and creates a cascade."
+        "text": "\nReference · AGS Beers Criteria 2023, J Am Geriatr Soc 2023;71:2052–2081, Table 2. Hazzard 8e, Ch. 45, pp. 668, 675."
       }
-    ]
+    ],
+    "content_changed": true
   },
   {
     "id": "mcq-a319097e2793cc5213edb7ad",
@@ -252322,19 +252325,19 @@
     "id": "mcq-eb9c7b03d9cd3c915d84c4fa",
     "sourceIndex": 4730,
     "kind": "practice",
-    "q": "An 80-year-old man has recurrent syncope due to symptomatic cardioinhibitory carotid sinus syndrome. Which intervention is the treatment of choice?",
+    "q": "An 80-year-old man has recurrent syncope from symptomatic cardioinhibitory carotid sinus syndrome. What is the treatment of choice?",
     "o": [
-      "Oral midodrine therapy three times daily",
-      "Transcatheter cardiac ablation procedure",
+      "Midodrine three times daily",
+      "Catheter ablation",
       "Surgical denervation of the carotid sinus",
-      "Dual-chamber AV sequential cardiac pacing"
+      "Dual-chamber cardiac pacing"
     ],
     "c": 3,
     "accepted": [
       3
     ],
     "t": "Hazzard",
-    "explanation": "**Dual-chamber pacing is the treatment of choice for cardioinhibitory carotid sinus syndrome.** Atrioventricular sequential pacing prevents reflex asystole and abolishes syncope in 85% to 90% of selected patients. Coexisting vasodepressor hypotension can still cause residual dizziness despite successful bradycardia pacing.\n\n**A. Oral midodrine three times daily.** Midodrine raises vascular tone in vasodepressor syncope but cannot prevent cardioinhibitory asystole. Alpha-1 agonists are reserved for vasodepressor carotid sinus syndrome or orthostatic hypotension.\n**B. Transcatheter cardiac ablation procedure.** Catheter ablation treats intrinsic tachyarrhythmias rather than carotid baroreceptor bradycardic reflexes. Ablation is indicated for recurrent syncope caused by supraventricular or ventricular tachycardia.\n**C. Surgical carotid sinus denervation.** Surgical carotid sinus denervation is an invasive last resort for refractory disease.\n**D. Dual-chamber AV sequential pacing.** Dual-chamber pacing prevents cardioinhibitory pauses while preserving normal atrioventricular synchrony (p. 675). Pacing dramatically reduces recurrent syncope and falls in patients over age 40.\n\nTrap: Match treatment to subtype: pacing prevents cardioinhibitory pauses, whereas midodrine targets vasodepressor drops.",
+    "explanation": "**For symptomatic cardioinhibitory carotid sinus syndrome, atrioventricular sequential (dual-chamber) pacing is the treatment of choice, and with appropriate pacing syncope is abolished in 85% to 90% of patients.** Midodrine helped the vasodepressor form in a small trial.\n\n**A. Midodrine.** Midodrine is for the vasodepressor form.\n**B. Ablation.** Ablation is for syncope from tachyarrhythmias such as SVT and VT.\n**C. Surgical denervation.** Denervation is an option for refractory cases.\n**D. Dual-chamber pacing.** This is the treatment of choice for the cardioinhibitory form.\n\nReference · Hazzard 8e, Ch. 45, p. 675.",
     "ref": "Hazzard 8e Ch 45 · p675",
     "images": [],
     "topic": 4,
@@ -252345,46 +252348,46 @@
     "source": "drill",
     "drillNumber": 13,
     "sourceChecked": {
-      "release": "v369",
-      "route": "round5-audit",
-      "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed.",
+      "release": "v671",
+      "route": "fix70a-book-check",
+      "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 45",
       "locator": "p. 675",
       "outcome": "VERIFIED",
-      "changedAt": "2026-11-30T07:00:00+00:00"
+      "changedAt": "2026-12-12T22:40:00+02:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Oral midodrine three times daily.** Midodrine raises vascular tone in vasodepressor syncope but cannot prevent cardioinhibitory asystole. Alpha-1 agonists are reserved for vasodepressor carotid sinus syndrome or orthostatic hypotension."
+          "body": ". Midodrine.** Midodrine is for the vasodepressor form."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Transcatheter cardiac ablation procedure.** Catheter ablation treats intrinsic tachyarrhythmias rather than carotid baroreceptor bradycardic reflexes. Ablation is indicated for recurrent syncope caused by supraventricular or ventricular tachycardia."
+          "body": ". Ablation.** Ablation is for syncope from tachyarrhythmias such as SVT and VT."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Surgical carotid sinus denervation.** Surgical carotid sinus denervation is an invasive last resort for refractory disease."
+          "body": ". Surgical denervation.** Denervation is an option for refractory cases."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Dual-chamber AV sequential pacing.** Dual-chamber pacing prevents cardioinhibitory pauses while preserving normal atrioventricular synchrony (p. 675). Pacing dramatically reduces recurrent syncope and falls in patients over age 40."
+          "body": ". Dual-chamber pacing.** This is the treatment of choice for the cardioinhibitory form."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Dual-chamber pacing is the treatment of choice for cardioinhibitory carotid sinus syndrome.** Atrioventricular sequential pacing prevents reflex asystole and abolishes syncope in 85% to 90% of selected patients. Coexisting vasodepressor hypotension can still cause residual dizziness despite successful bradycardia pacing.\n"
+        "text": "**For symptomatic cardioinhibitory carotid sinus syndrome, atrioventricular sequential (dual-chamber) pacing is the treatment of choice, and with appropriate pacing syncope is abolished in 85% to 90% of patients.** Midodrine helped the vasodepressor form in a small trial.\n"
       },
       {
         "options": [
@@ -252407,7 +252410,7 @@
         ]
       },
       {
-        "text": "\nTrap: Match treatment to subtype: pacing prevents cardioinhibitory pauses, whereas midodrine targets vasodepressor drops."
+        "text": "\nReference · Hazzard 8e, Ch. 45, p. 675."
       }
     ],
     "content_changed": true
@@ -252416,19 +252419,19 @@
     "id": "mcq-0843216d1d80b289ce4c2fe0",
     "sourceIndex": 4731,
     "kind": "practice",
-    "q": "An older patient with posterior-canal BPPV undergoes an Epley repositioning maneuver. What is the intended mechanical effect?",
+    "q": "An older woman with posterior-canal benign paroxysmal positional vertigo has the Epley maneuver. What is its intended effect?",
     "o": [
-      "Move particles from the utricle into the posterior semicircular canal",
-      "Move particles from the posterior semicircular canal into the cochlea",
-      "Move particles from the horizontal canal into the posterior semicircular canal",
-      "Move particles from the posterior semicircular canal into the utricle"
+      "Move particles from the utricle into the posterior canal",
+      "Move particles from the posterior canal into the cochlea",
+      "Move particles from the horizontal canal into the posterior canal",
+      "Move particles from the posterior canal into the utricle"
     ],
     "c": 3,
     "accepted": [
       3
     ],
     "t": "Hazzard",
-    "explanation": "**The Epley maneuver moves free otoconia from the posterior semicircular canal into the utricle.** Posterior-canal BPPV occurs when dislodged calcium carbonate crystals float within the canal and trigger brief positional vertigo. Returning otoconia to the utricle stops abnormal endolymph turbulence and resolves positional symptoms.\n\n**A. Utricle to posterior canal.** Otoconia moving from the utricle into the posterior canal causes BPPV. Therapeutic repositioning reverses that migration by guiding debris back to the utricle.\n**B. Posterior canal to cochlea.** The cochlea mediates hearing and is not the target destination for repositioned otoconia. Gravity-guided head turns instead route particles around the posterior canal toward the utricle.\n**C. Horizontal to posterior canal.** Shifting otoconia between semicircular canals converts BPPV variants without resolving vertigo. Horizontal-canal BPPV requires separate repositioning maneuvers such as the barbecue roll.\n**D. Posterior canal to utricle.** Guided head rotations carry canaliths out of the posterior canal into the utricle (p. 676). Once particles settle in the utricle, head turns no longer provoke nystagmus or vertigo.\n\nTrap: Otoconia fall into the posterior canal, while Epley returns crystals to the utricle.",
+    "explanation": "**The Epley canalith repositioning procedure moves free-floating particles from the posterior semicircular canal into the utricle by gravity, ending the turbulence of endolymph in the canal.** It can be repeated weekly until vertigo stops and the Dix-Hallpike test is negative.\n\n**A. Utricle to canal.** This is the reverse of the intended movement.\n**B. Canal to cochlea.** The particles are moved to the utricle.\n**C. Horizontal to posterior canal.** The maneuver clears the posterior canal into the utricle.\n**D. Posterior canal to utricle.** This is the intended effect.\n\nReference · Hazzard 8e, Ch. 45, p. 676, Figure 45-2.",
     "ref": "Hazzard 8e Ch 45 · p676",
     "images": [],
     "topic": 4,
@@ -252439,46 +252442,46 @@
     "source": "drill",
     "drillNumber": 14,
     "sourceChecked": {
-      "release": "v369",
-      "route": "round5-audit",
-      "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed.",
+      "release": "v671",
+      "route": "fix70a-book-check",
+      "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 45",
       "locator": "p. 676, Figure 45-2",
       "outcome": "VERIFIED",
-      "changedAt": "2026-11-30T07:00:00+00:00"
+      "changedAt": "2026-12-12T22:40:00+02:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Utricle to posterior canal.** Otoconia moving from the utricle into the posterior canal causes BPPV. Therapeutic repositioning reverses that migration by guiding debris back to the utricle."
+          "body": ". Utricle to canal.** This is the reverse of the intended movement."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Posterior canal to cochlea.** The cochlea mediates hearing and is not the target destination for repositioned otoconia. Gravity-guided head turns instead route particles around the posterior canal toward the utricle."
+          "body": ". Canal to cochlea.** The particles are moved to the utricle."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Horizontal to posterior canal.** Shifting otoconia between semicircular canals converts BPPV variants without resolving vertigo. Horizontal-canal BPPV requires separate repositioning maneuvers such as the barbecue roll."
+          "body": ". Horizontal to posterior canal.** The maneuver clears the posterior canal into the utricle."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Posterior canal to utricle.** Guided head rotations carry canaliths out of the posterior canal into the utricle (p. 676). Once particles settle in the utricle, head turns no longer provoke nystagmus or vertigo."
+          "body": ". Posterior canal to utricle.** This is the intended effect."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**The Epley maneuver moves free otoconia from the posterior semicircular canal into the utricle.** Posterior-canal BPPV occurs when dislodged calcium carbonate crystals float within the canal and trigger brief positional vertigo. Returning otoconia to the utricle stops abnormal endolymph turbulence and resolves positional symptoms.\n"
+        "text": "**The Epley canalith repositioning procedure moves free-floating particles from the posterior semicircular canal into the utricle by gravity, ending the turbulence of endolymph in the canal.** It can be repeated weekly until vertigo stops and the Dix-Hallpike test is negative.\n"
       },
       {
         "options": [
@@ -252501,7 +252504,7 @@
         ]
       },
       {
-        "text": "\nTrap: Otoconia fall into the posterior canal, while Epley returns crystals to the utricle."
+        "text": "\nReference · Hazzard 8e, Ch. 45, p. 676, Figure 45-2."
       }
     ],
     "content_changed": true
