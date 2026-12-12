@@ -2,6 +2,13 @@
   "schema": 1,
   "releases": [
     {
+      "version": "v666",
+      "date": "2026-12-12",
+      "changes": [
+        "Closing a question picture returns to the same question, and brackets and Hebrew prefix letters beside English words read right to left."
+      ]
+    },
+    {
       "version": "v665",
       "date": "2026-12-12",
       "changes": [
