@@ -98,6 +98,14 @@ Malnutrition is a global term that encompasses many different nutritional proble
 
 ![Table 8-1](hazzard8e_ch8_table-8-1_p119.webp)
 
+<p data-content-block="how-to-read"><strong>How to read the simple tests of hearing loss</strong></p>
+
+- **What it is for:** office screens for hearing loss in older adults, compared by how long they take and by likelihood ratios for mild (25–30 dB or more) and moderate (over 40 dB) loss.
+- **Reading the ratios:** a positive likelihood ratio above about 3 makes loss clearly more likely when the test fails; a negative ratio near 0 nearly excludes loss when the test is passed.
+- **The tests:** AudioScope (1–2 min; 60 dB pretone, then 500, 1000, 2000 and 4000 Hz at 40 dB): positive 3.1–5.8, negative 0.05 for loss over 40 dB; single question "Do you think you have a hearing loss?" (under 1 min): positive 2.5–3.0, negative 0.26–0.40; whisper test (1 min; 3–6 words whispered 15–61 cm from the ear, fail if fewer than half repeated): positive 5.1, negative 0.03; Hearing Handicap Inventory for the Elderly (2 min): positive 3.1–3.5, negative 0.43–0.52.
+- **Exam trap:** the whisper test is the best "rule-out" (negative ratio 0.03), and the AudioScope the best for moderate loss (0.05); a failed screen leads to formal audiometry.
+- **Memory hook:** "**Whisper wipes it out**": a passed whisper test all but excludes hearing loss.
+
 <a id="p120"></a>**[p. 120]**
 
 On their initial visit, patients should be asked about weight loss within the previous year (> 4% should trigger further evaluation) and patients should be weighed at every subsequent office visit. Height should also be measured on the initial visit to allow calculation of body mass index (weight in kg/[height in meters]<sup>2</sup>). Although screening for specific nutrients and vitamins is not recommended, older persons should be asked about intake of calcium and vitamin D, which are recommended for prevention of osteoporosis.
@@ -133,6 +141,14 @@ Observing patients walking and performing balance maneuvers best assesses balanc
 
 ![Table 8-3](hazzard8e_ch8_table-8-3_p121.webp)
 
+<p data-content-block="how-to-read"><strong>How to read the simple tests of lower-extremity strength, balance, gait and fall risk</strong></p>
+
+- **What it is for:** quick office tests that pick out older adults at risk of falls and mobility loss.
+- **Cut-offs:** Timed Up and Go (under 1 min): over 15 s gives sensitivity 88% and specificity 94% against a geriatrician's evaluation (the chapter sends anyone taking longer than 12 s for further evaluation); gait over 10 m: over 13 s (under 0.8 m/s) predicts recurrent falls (likelihood ratio 2.0); functional reach: adjusted odds of more than 2 falls in 6 months 8.1 if unable to reach, 4.0 if reach is 15 cm (6 inches) or less, 2.0 if 15 to under 25 cm (10 inches).
+- **Short Physical Performance Battery:** chair stands, side-by-side, semitandem and tandem stances and gait speed (quadriceps strength, balance and gait), scored 0 (worst) to 12 (best).
+- **Exam trap:** functional reach risk rises as the reach shortens, so "unable to reach" is the worst band; a slow gait speed is a vital sign of risk even before a fall.
+- **Memory hook:** "**Up and Go** over **15** means **Go** get help; **Ten metres** over **thirteen** seconds means trouble".
+
 chair stands; side-by-side, semi-tandem, and full-tandem stance; and gait speed to calculate a summary score that assesses quadriceps strength, balance, and gait speed.
 
 ### Polypharmacy (See Also Chapter 22)
@@ -151,6 +167,14 @@ Because the prevalence of Alzheimer disease, other dementias, and cognitive impa
 ![Table 8-4](hazzard8e_ch8_table-8-4_p122.webp)
 
 *[sic — the table prints "GPCOC", whereas the chapter text on p. 121 and the URL inside Table 8-4 give "GPCOG".]*
+
+<p data-content-block="how-to-read"><strong>How to read the commonly used cognitive screens</strong></p>
+
+- **What it is for:** chooses a brief cognitive screen by time, accuracy and bias; a screen raises or lowers the probability of dementia and is not the diagnosis.
+- **The screens:** Mini-Cog 2–4 min (sensitivity 76%, specificity 89%; little education or language bias); Montreal Cognitive Assessment (MoCA) 10–15 min (94%, 94%; built for mild cognitive impairment, education bias at 12 years of schooling or less); Brief Alzheimer Screen under 5 min (92%, 97%; misses mild cognitive impairment); Memory Impairment Screen 4 min (87%, 97%; verbal only); Mini-Mental State Examination 7–10 min (88%, 94%; age, education, language and ceiling bias); General Practitioner Assessment of Cognition (GPCOG) patient 2–5 min plus informant 1–3 min (96%, 62%); Rowland Universal Dementia Assessment Scale (RUDAS) 10 min (89%, 98%; culturally and linguistically diverse populations).
+- **What a result means:** an abnormal screen leads to fuller testing of memory, language, visuospatial and executive function, not straight to a diagnosis.
+- **Exam trap:** for suspected mild cognitive impairment use the MoCA, not the MMSE or Brief Alzheimer Screen; for low education or another language prefer the Mini-Cog, Memory Impairment Screen or RUDAS.
+- **Memory hook:** **MoCA** for **Mild** (cognitive impairment), **Mini-Cog** for **Minutes** (2–4), **RUDAS** for **Rest of the world** (any language).
 
 receive more in-depth evaluation of memory, language, visual–spatial, and executive function.
 
@@ -192,6 +216,14 @@ Effective preventative strategies for decreasing frailty have been identified in
 
 ![Figure 8-2](hazzard8e_ch8_figure-8-2_p124.webp)
 
+<p data-content-block="how-to-read"><strong>How to read the Clinical Frailty Scale</strong></p>
+
+- **What it is for:** a clinician's 9-level judgement of fitness and frailty from function (Rockwood, version 2.0), used to guide care and prognosis in older adults.
+- **The levels:** 1 very fit; 2 fit, no active disease; 3 managing well, problems controlled; 4 very mild frailty, independent but slowed up or symptom-limited; 5 mild frailty, needs help with higher instrumental activities (finances, transport, heavy housework); 6 moderate frailty, needs help with all outside activities, housekeeping, stairs and bathing; 7 severe frailty, completely dependent for personal care but stable; 8 very severe frailty, approaching end of life, may not recover from a minor illness; 9 terminally ill, life expectancy under 6 months, not otherwise severely frail.
+- **In dementia:** the degree of frailty generally follows the degree of dementia: mild dementia usually 5, moderate 6, severe 7 (Rockwood, Clinical Frailty Scale version 2.0 guidance).
+- **Exam trap:** the scale rates the person's baseline function, not age or diagnosis; level 9 is for terminal illness without severe frailty.
+- **Memory hook:** "**4 slows, 5 shops, 6 showers, 7 stays dependent**": help with shopping marks 5, help with bathing marks 6.
+
 ### Assessment of Social Support
 
 The composition of the older patient’s social support structure can be assessed by asking about their relationships, such as with family, friends, neighbors, and caregivers, as well as the quality of these relationships in the social history. For frail older persons, the availability of assistance from family and friends is frequently the determining factor of whether a functionally dependent older person remains at home or is institutionalized. If dependency is noted during functional assessment, then the clinician should inquire as to who provides help for specific BADL and IADL functions and whether these persons are paid or voluntary help. Even in healthier older persons, it is valuable to raise the question of who would be available to help if the patient becomes ill. Early identification of social support needs may prompt planning to develop resources when the necessity arises. For vulnerable older adults, clinicians should be mindful of signs of elder abuse, neglect, or exploitation, and if suspected, are mandated to report cases to Adult Protective Services.
@@ -208,6 +240,14 @@ Many older adults live on fixed incomes, and the rising costs of medical expense
 
 *[sic — under Slowness ("Slowest 20% by gender, height" per 15 ft [4.6 m]), the book prints reversed inequality signs (≤ instead of ≥) and "≤ 0.7 s" for males ≤ 173 cm instead of ≥ 7 s; the superscript "a" on "Requires hand dynamometer" also has no matching footnote.]*
 
+<p data-content-block="how-to-read"><strong>How to read the physical frailty phenotype</strong></p>
+
+- **What it is for:** the Fried physical frailty phenotype; it screens for physical frailty with five measured or reported characteristics.
+- **The five:** shrinking: unintentional loss of more than 4.5 kg (10 lb) or 5% of body weight in the past year, or body mass index under 19; weakness: grip strength in the lowest 20% by sex and body mass index (hand dynamometer); exhaustion: "everything was an effort" or "could not get going" on 3 or more days of the past week; slowness: 4.6 m (15 ft) walk in the slowest 20% by sex and height (7 s or more for men up to 173 cm and women up to 159 cm, 6 s or more for taller people); low activity: lowest 20% of kcal per week (men under 383, women under 270).
+- **Bands:** 3 or more frail, 1–2 intermediate or prefrail, 0 robust.
+- **Exam trap:** the slowness row prints reversed signs and "0.7 s" (see the sic line above): slowness is a walk time of 6 or 7 seconds or more, not less.
+- **Memory hook:** **FRIED** spells the five: **F**atigue (exhaustion), **R**educed activity, **I**nadequate grip, **E**roding weight, **D**awdling walk; **three** makes frail.
+
 clinicians feel uncomfortable assessing the economic status of their patients, inquiring about financial stress including food insecurities may prompt referral to social work or other agencies and help prevent the associated poor health outcomes.
 
 Furthermore, insurance status is routinely collected by office staff and a patient’s income can be assessed and eligibility determined for state or local benefits (eg, in-home supportive services through Medicaid or Veteran’s benefits). For the frail and functionally impaired older adult, clinicians should partner with patients and
@@ -221,6 +261,14 @@ Environmental assessment encompasses two dimensions, the safety of the home envi
 <a id="p126"></a>**[p. 126]**
 
 ![Table 8-6](hazzard8e_ch8_table-8-6_p126.webp)
+
+<p data-content-block="how-to-read"><strong>How to read the Vulnerable Elders Survey (VES-13)</strong></p>
+
+- **What it is for:** a 13-item self-report screen that identifies community-dwelling older adults at risk of death or functional decline over 2 years.
+- **How it is built:** age 75–84 1 point, 85 or more 3 points; fair or poor self-rated health 1 point; 1 point for each of 6 physical activities done with "a lot of difficulty" or not at all (maximum 2); 4 points if health causes difficulty with any of shopping, managing money, walking across a room, light housework or bathing; total 0–10.
+- **Cut-off:** 3 or more is vulnerable (4.2 times the 2-year risk of death or functional decline in the tool's publication, Saliba and colleagues, Journal of the American Geriatrics Society 2001) and calls for fuller geriatric assessment.
+- **Exam trap:** any one daily-activity difficulty gives 4 points and alone makes the person vulnerable, and anyone aged 85 or more starts at 3 points, already vulnerable on age alone.
+- **Memory hook:** "**Eighty-five is three**, **one task is four**": either alone crosses the line of 3.
 
 to fall risk. Although most physicians do not personally conduct environmental assessments, the Centers for Disease Control and Prevention has developed a home safety checklist ([https://www.cdc.gov/steadi/pdf/check_for_safety_brochure-a.pdf](<https://stacks.cdc.gov/view/cdc/59197>)) that patients and their families can complete. For those receiving home health services, in-home safety inspections can be performed, including recommendations for installation of adaptive devices such as shower bars and raised toilet seats. The benefits of such services was further supported by the CAPABLE trial, which showed that home visits provided by occupational therapists and registered nurses and home modifications to address functional goals led to decreases in disability in low-income community-dwelling older adults compared to those who received home visits solely for social purposes by a research assistant.
 

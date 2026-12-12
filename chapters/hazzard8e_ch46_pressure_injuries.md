@@ -289,6 +289,14 @@ The BWAT evaluates 13 wound characteristics using a five-point numerical rating 
 
 > *FIGURE 46-2. Tissue types in pressure injuries.*
 
+<p data-content-block="how-to-read"><strong>How to read the tissue types in pressure injuries</strong></p>
+
+- **What it is for:** names the tissue in a pressure injury wound bed, because the tissue type tells whether the wound is healing and whether it needs debridement.
+- **The tissue types:** epithelialization: new skin closing the wound (in darkly pigmented skin it does not regain its colour at first); granulation tissue: red, healthy healing tissue; thin yellow slough: should be debrided; adherent slough: dark yellow, needs aggressive debridement; stable eschar on an ischemic limb: dry, not boggy, should not be debrided; unstable eschar: wet and boggy, needs surgical debridement because of wound sepsis.
+- **What it means:** red and pink tissue means healing, yellow slough means debride, black eschar is judged by whether it is stable (dry) or unstable (wet, boggy, infected).
+- **Exam trap:** dry stable eschar on an ischemic limb is left in place and not debrided, while wet boggy eschar with wound sepsis needs surgical debridement.
+- **Memory hook:** traffic light of the wound bed: **red** (granulation) go, **yellow** (slough) clean it, **black** (eschar) stop and ask "**dry and stable**, leave it; **wet and boggy**, cut it".
+
 PIs occur due to exposure to pressure and shear; therefore, pressure must be reduced for the wound to heal. In general, the patient should not be positioned on the PI, but this is easy to say and sometimes difficult to do. If the patient can tolerate or is unaware of being positioned off the wound, the plan of care should indicate which positions are to be <a id="p690"></a>**[p. 690]** used (eg, side to side positioning). However, the more common issue is that patients often developed a PI by lying or sitting in a preferred position and it will be difficult to convince them to change. If the PI is on the sacrum, side to side turning, with confirmation that the sacrum is free from pressure, is the ideal practice. If the patient refuses to stay off the wound, consider upscaling the mattress or adding an overlay for additional immersion into the bed. These devices do not replace turning, but the increased immersion reduces pressure on soft tissue.
 
 When PI occurs on the ischium in chairbound patients, a specialized chair cushion with high immersion is needed. Again, time spent lying on the sides will reduce pressure on the ischium. However, ischial wounds are very slow to heal, and it is difficult to convince a patient to lie in bed for months. Usually a compromise is best, for example, being up a few hours at a time in the chair and then back to bed on the left or right side.

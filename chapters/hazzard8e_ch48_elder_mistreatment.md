@@ -102,6 +102,14 @@ All screening instruments may assist the clinician by serving as “checklists�
 
 *FIGURE 48-1. Elder Abuse Suspicion Index (EASI). (Reproduced with permission from Yaffe MJ, Wolfson C, Lithwick M, et al. Development and validation of a tool to improve physician identification of elder abuse: the Elder Abuse Suspicion Index (EASI). J Elder Abuse Negl. 2008;20[3]:276–300.)*
 
+<p data-content-block="how-to-read"><strong>How to read the Elder Abuse Suspicion Index (EASI)</strong></p>
+
+- **What it is for:** a 6-question screen that raises suspicion of elder mistreatment in a cognitively intact older adult in primary care.
+- **How it is built:** questions 1–5 are asked of the patient (dependence on others for bathing, dressing, shopping, banking or meals; being prevented from getting food, clothes, medication, glasses, hearing aids, care or company; being shamed or threatened; being forced to sign papers or use money; being made afraid, touched unwantedly or hurt); question 6 is the physician's observation in the past 12 months (poor eye contact, withdrawal, malnourishment, poor hygiene, cuts, bruises, inappropriate clothing, medication problems); answers are yes, no or unsure.
+- **Cut-off:** one or more "yes" on questions 2–6 prompts concern for abuse or neglect and further assessment; question 1 marks dependence, a risk factor, not abuse.
+- **Exam trap:** validated only in cognitively intact patients, with sensitivity 0.47 and specificity 0.75, so a negative EASI does not exclude mistreatment.
+- **Memory hook:** **EASI** is **easy**: one "yes" on questions 2 to 6 is enough.
+
 emerging consensus that patients of all ages should be routinely screened for family violence, an optimal strategy or instrument has not emerged. Patients should be asked candidly and calmly about the etiology of any unexplained injuries or other findings. Often patients are at first unwilling to speak candidly about being an elder abuse victim for reasons of embarrassment, shame, or fear of retribution from the perpetrator who is frequently a caregiver.
 > Current practice (not the book): Israel’s Ministry of Health advises clinicians to look for physical, behavioural and social signs of abuse or neglect, discuss concerns with the clinical team, document findings and assess whether a report is required. <span class="inline-cite-group">(<a href="https://www.gov.il/BlobFolder/reports/preventing-elder-abuse-in-hospitals-and-hmo-training-manual/he/files_tutorials_preventing-elder-abuse-in-hospitals-and-hmo-training-manual_preventing-elder-abuse-in-hospitals-and-hmo-training-manual-d5.pdf#page=2">MoH</a>)</span>
 

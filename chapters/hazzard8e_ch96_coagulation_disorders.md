@@ -126,6 +126,14 @@ For adults with newly diagnosed primary ITP (diagnosed within the preceding 3 mo
 
 *FIGURE 96-3. Categorization of drug-induced thrombocytopenia by time of onset of the thrombocytopenia. (Adapted with permission from Kenney B, Stack G. Drug-induced thrombocytopenia. Arch Pathol Lab Med. 2009;133[2]:309–314.)*
 
+<p data-content-block="how-to-read"><strong>How to read the timing of drug-induced thrombocytopenia</strong></p>
+
+- **What it is for:** uses the time from starting a drug to the fall in platelets to suggest the mechanism of drug-induced thrombocytopenia (Kenney and Stack, Archives of Pathology and Laboratory Medicine 2009).
+- **The time bands:** within 24 hours: immune, from preexisting allo- or autoantibodies; 3–10 days: immune, an anamnestic (re-exposure) antibody response; more than 2 weeks: either non-immune myelosuppression or immune primary alloimmunization.
+- **What it means:** an immune cause in the first two bands means stopping the suspected drug (Table 96-4 lists the drugs); a late fall raises marrow suppression as well.
+- **Exam trap:** a platelet fall within a day of starting a drug can still be immune if antibodies were already present from earlier exposure.
+- **Memory hook:** "**1 day, 1 week, 2 weeks**": preformed antibodies, recalled antibodies, then new antibodies or a tired marrow.
+
 ![Table 96-4](hazzard8e_ch96_table-96-4_p1514.webp)
 
 *TABLE 96-4 ■ MEDICATIONS IMPLICATED AS DEFINITE OR PROBABLE CAUSES OF DRUG-INDUCED THROMBOCYTOPENIA*
@@ -194,6 +202,14 @@ Clinical prediction models Asymmetrical leg swelling, pain, erythema, and warmth
 
 *TABLE 96-5 ■ WELLS DVT MODEL—A DVT CLINICAL PROBABILITY SCORE*
 
+<p data-content-block="how-to-read"><strong>How to read the Wells score for deep vein thrombosis</strong></p>
+
+- **What it is for:** estimates the clinical probability of deep vein thrombosis (DVT) in an outpatient with a swollen or painful leg, so the next test can be chosen (Figure 96-4).
+- **How it is built:** 1 point each for active cancer (treated in the past 6 months or palliative), paralysis, paresis or recent leg cast, bedridden over 3 days or major surgery within 4 weeks, tenderness along the deep veins, whole leg swollen, calf over 3 cm larger than the other side (10 cm below the tibial tuberosity), pitting edema greater in the symptomatic leg, collateral nonvaricose superficial veins, previous DVT; minus 2 if another diagnosis is as likely or more likely.
+- **Bands:** under 2 DVT unlikely: a negative D-dimer rules DVT out, a positive one leads to compression ultrasound; 2 or more DVT likely: go to compression ultrasound.
+- **Exam trap:** D-dimer is often raised in older people (age, inflammation, infection, cancer), so its specificity falls; the age-adjusted cut-off (age × 10 µg/L from age 50 with a 500 µg/L assay) keeps it useful.
+- **Memory hook:** the "**minus two**" for a likelier other diagnosis is the one negative item; **two** is also the line between unlikely and likely: "**two** decides".
+
 Laboratory testing D-Dimer is a cross-linked fibrin degradation product generated when mature thrombus is cleaved by plasmin. Levels of D-dimer are typically elevated not only in patients with acute DVT but also in other nonthrombotic conditions including advanced age, inflammation, infection, malignancy, and recent surgery, thus limiting its positive predictive value. In addition, multiple D-dimer assays exist and there is a lack of standardization with the assays, with some assays highly sensitive and some less so. Also, as D-dimer levels increase with age, older adults are more likely to have false-positive results, which lead to lower specificity for DVT diagnosis in the aging population. An age-adjusted D-dimer threshold has been proposed to improve the diagnostic accuracy in older adults, and is currently being validated prospectively before adoption into clinical practice (ClinicalTrials.gov identifier: NCT02384135).
 
 > Current practice (not the book): The prospective ADJUST-DVT study (NCT02384135; n = 3,205 ED outpatients) validated the age-adjusted D-dimer cutoff (age × 10 µg/L for age ≥50 years with a 500 µg/L assay) alongside the Wells score to rule out DVT, with 0% (95% CI, 0%–2.3%) 3-month VTE failures and a threefold rise in negative D-dimers among adults ≥75 years (8.7% to 26.1%) — Righini et al., JAMA 2026.
@@ -227,6 +243,14 @@ Probability estimation of PE can be accomplished through several clinical predic
 ![Table 96-6](hazzard8e_ch96_table-96-6_p1519.webp)
 
 *TABLE 96-6 ■ WELLS PE MODEL—A PE CLINICAL PROBABILITY SCORE*
+
+<p data-content-block="how-to-read"><strong>How to read the Wells score for pulmonary embolism</strong></p>
+
+- **What it is for:** estimates the clinical probability of pulmonary embolism (PE) before testing.
+- **How it is built:** 3 points each for signs or symptoms of DVT and for PE being the likeliest diagnosis; 1.5 each for heart rate over 100/min, immobilisation or surgery in the past 4 weeks, previous DVT or PE; 1 each for hemoptysis and active cancer.
+- **Bands:** 4 or less PE unlikely: a negative D-dimer safely excludes PE, a positive one must be followed by imaging; over 4 PE likely: go straight to imaging.
+- **Exam trap:** the two subjective 3-point items decide most scores: a patient with DVT signs who has no likelier diagnosis already scores 6 (PE likely) without any other item.
+- **Memory hook:** the **two threes** are the **leg** (DVT signs) and the **hunch** (nothing likelier than PE); **4** splits unlikely from likely.
 
 Laboratory testing Similar to its role in DVT evaluation, a negative D-dimer result combined with a low clinical probability (PE unlikely) can safely exclude the diagnosis of PE. Conversely, a positive D-dimer result must be followed up with an imaging study. The use of an age-adjusted D-dimer threshold has been prospectively validated in outpatients 50 years or older and was found to increase the diagnostic utility of the test. The age-adjusted threshold is equal to age (in years) × 10 μg/L (using D-dimer assays with a cutoff of 500 μg/L). Depending on the type of D-dimer assay used at each institution, this may not be generalizable for use.
 
@@ -290,6 +314,14 @@ Anticoagulant Use in Older Adults The use of anticoagulants in the management of
 
 > **[sic]** Table 96-8 footnote d prints "decrease in hemoglobin > 2 g/L" (the HAS-BLED definition is > 2 g/dL, i.e., 20 g/L).
 
+<p data-content-block="how-to-read"><strong>How to read the HAS-BLED bleeding risk score</strong></p>
+
+- **What it is for:** the best validated estimate of major bleeding risk on anticoagulation, mainly in atrial fibrillation treated with a vitamin K antagonist; evidence in venous thromboembolism and with direct oral anticoagulants is limited.
+- **How it is built:** 1 point each for hypertension (systolic over 160 mm Hg), abnormal liver function and abnormal kidney function (1 each), stroke, bleeding (hospitalisation, hemoglobin fall over 2 g/dL or transfusion), labile INR (time in therapeutic range under 60%), elderly (over 65), and drugs (antiplatelets or anti-inflammatory drugs) and alcohol (over 8 drinks a week) (1 each); total 0–9.
+- **Bands:** 0–2 low, 3 or more high risk (Table 77-7); a high score calls for correcting the modifiable items and closer follow-up, not by itself for withholding anticoagulation.
+- **Exam trap:** the A and D letters can each score 2 (liver plus kidney, drugs plus alcohol); every patient over 65 starts with 1 point.
+- **Memory hook:** **HAS-BLED** spells itself: **H**ypertension, **A**bnormal liver or kidney, **S**troke, **B**leeding, **L**abile INR, **E**lderly, **D**rugs or alcohol.
+
 Assessment and Management of Bleeding Risk in Older Adults on Anticoagulants Various bleeding risk prediction tools (eg, ACCP risk table, VTE-BLEED, RIETE, HAS-BLED) have been published, and the reader is referred to several recent reviews for more detailed information on the topic. The HAS-BLED score is probably the best validated and most utilized risk estimation tool for major bleeding, particularly for patients with atrial fibrillation (AF) treated with VKA (Table 96-8). Evaluation of HAS-BLED in the VTE population and in patients treated with DOACs has been limited to small cohort studies. Additionally, the HAS-BLED score includes the item “labile INR,” which is not relevant if DOACs are the choice of anticoagulant. As a result, these bleeding risk prediction tools should not be used to exclude patients from anticoagulant therapy, but rather to identify and eliminate modifiable bleeding risk factors (Table 96-9).
 
 Other strategies to reduce the risk of bleeding in older adults prescribed anticoagulants include a thorough medication reconciliation to identify concomitantly prescribed medications that might interact with an anticoagulant or increase the risk of bleeding. In addition, patients, family members, and caregivers should receive comprehensive education on anticoagulants as insufficient education may increase the risk of bleeding. Referral to a Thrombosis Clinic for education and monitoring may improve compliance and the therapeutic time in range (if on a VKA) while also preventing avoidable medication interactions. These specialty anticoagulation clinics may also have a valuable role in following patients on DOACs by providing regular patient follow-up, counseling, education, and laboratory monitoring (eg, for early identification of renal dysfunction where a switch in choice of anticoagulant may be needed).
@@ -311,6 +343,14 @@ Primary VTE Prophylaxis Extensive clinical practice guidelines have been publish
 *TABLE 96-10 ■ MODEL FOR DETERMINING A RISK OF VENOUS THROMBOEMBOLISM (VTE) IN HOSPITALIZED MEDICAL PATIENTS*
 
 > *[sic — The original Padua Prediction Score (Barbar et al., J Thromb Haemost 2010;8:2450–2457) assigns 1 point for BMI ≥30 kg/m² (inclusive), 2 points for trauma and/or surgery within ≤1 month, and 3 points for active cancer with local or distant metastases and/or chemotherapy or radiotherapy in the previous 6 months; Table 96-10 prints BMI >30 and omits the 1-month window.]*
+
+<p data-content-block="how-to-read"><strong>How to read the Padua score for venous thromboembolism in medical inpatients</strong></p>
+
+- **What it is for:** the Padua Prediction Score (Barbar and colleagues, Journal of Thrombosis and Haemostasis 2010) identifies hospitalised medical patients at high risk of venous thromboembolism (VTE) who should be offered thromboprophylaxis.
+- **How it is built:** 3 points each for malignancy (treated now or in the past 6 months), previous DVT or PE, immobilisation of 3 days or more, known thrombophilia; 2 for recent surgery or trauma; 1 each for age 70 or more, respiratory or heart failure, acute ischemic stroke or myocardial infarction, acute infection or rheumatologic disease, obesity (body mass index over 30) and hormonal treatment.
+- **Bands:** 4 or more is high risk (prophylaxis if bleeding risk allows); under 4 is low risk.
+- **Exam trap:** age alone gives only 1 point, but one 3-point item plus age reaches 4: an immobile 75-year-old is already high risk.
+- **Memory hook:** **Padua** = "**Pad** your **4**": the four 3-point items are **C**ancer, **C**lot before, **C**ouch-bound (immobile), **C**oagulation defect; any one plus one more point makes 4.
 
 The choice of pharmacologic and/or mechanical prophylaxis depends on the clinical situation and provider assessment. Pharmacologic agents are generally more effective than mechanical devices and currently approved regimens include low-dose UFH, LMWH, fondaparinux, dose-adjusted warfarin, apixaban, rivaroxaban, and aspirin. Mechanical prophylaxis relies on intermittent pneumatic compression devices or graduated compression stockings to minimize venous stasis and is either used in conjunction with pharmacologic agents for high-risk indications (ie, post–total hip/knee arthroplasty or hip fracture surgery) or as a stand alone method when bleeding risk is high and pharmacologic prophylaxis is contraindicated.
 

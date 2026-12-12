@@ -135,6 +135,7 @@ Legally adjudicated abuse victims differ sharply from older fallers. Laboratory 
 
 - **Scoring threshold:** Question 1 establishes ADL/IADL dependence; **any "yes" on questions 2–6** triggers concern for elder mistreatment (questions 2–5 ask the patient, question 6 is the clinician's exam).
 - **Validation & exam trap:** validated only in cognitively intact older adults (**MMSE ≥24**; sensitivity 0.47, specificity 0.75) — a negative EASI raises/lowers suspicion but **cannot exclude** mistreatment.
+- **Memory hook:** **EASI** is **easy**: one "yes" on questions 2 to 6 is enough.
 
 > **Current practice (not the book):** Israel's Ministry of Health (MoH) advises watching for physical, behavioral, or social warning signs. Discuss concerns with the team, document findings, and assess reporting obligations.
 

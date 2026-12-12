@@ -262,6 +262,14 @@ The evaluation of a thyroid nodule does not differ by age. The main consideratio
 
 > *Table 98-8. Fine-needle aspiration (FNA) of a thyroid nodule.*
 
+<p data-content-block="how-to-read"><strong>How to read the size cut-offs for fine-needle aspiration of a thyroid nodule</strong></p>
+
+- **What it is for:** decides which thyroid nodules need fine-needle aspiration (FNA), from the ultrasound pattern and size, once the thyroid-stimulating hormone (TSH) is known not to be low.
+- **Cut-offs:** FNA indicated for abnormal cervical lymph nodes, solid hypoechoic nodules of 1 cm or more, and isoechoic or hyperechoic solid nodules of 1.5 cm or more; FNA or observation for mixed cystic-solid or spongiform nodules of 2 cm or more; no FNA for purely cystic nodules or nodules under 1 cm.
+- **After the result:** the cytology result then sets the next step (Figure 98-5): nondiagnostic, repeat ultrasound-guided FNA; malignant or suspicious, surgery; indeterminate, repeat FNA, molecular testing or surgery.
+- **Exam trap:** check TSH first: with a low TSH a radionuclide scan comes before any needle, because a functioning "hot" nodule rarely harbours cancer and needs no cytology.
+- **Memory hook:** the darker and more solid the nodule, the smaller the size you needle: **D**ark at **1**, **B**right at **1.5**, **B**ubbly (spongiform) at **2**, pure cysts never.
+
 ![Figure 98-5](hazzard8e_ch98_figure98-5.webp)
 
 > *FIGURE 98-5. Algorithm for management of patients presenting with nodular thyroid disease, based on results of fine-needle aspiration (FNA).*

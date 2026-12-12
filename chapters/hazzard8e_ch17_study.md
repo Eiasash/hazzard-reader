@@ -101,6 +101,14 @@ Israeli long-term placement classifies older adults strictly by **permanent func
 | **Complex Nursing** (*סיעודי מורכב*) | Permanent Nursing or Mentally Frail baseline plus one of seven high-burden conditions such as tracheostomy, noninvasive bilevel positive airway pressure (BiPAP) ventilation, or stage 3–4 pressure injury | Geriatrician defines; funded by health fund (*קופת חולים*) with statutory co-payment |
 | **Psychiatric Disability** (*נכה נפש*) | Daily disability from mental illness (e.g. schizophrenia), independent BADLs, needing IADL or housing support | Excluded from nursing wards; eligible residents aged ≥18 years with ≥40% National Insurance disability use Mental Health Rehabilitation Basket (*סל שיקום*) |
 
+**How to read the Israeli care classifications for older adults**
+
+- **What it is for:** the categories that decide which framework and ward an older adult enters in Israel and who funds it; the geriatrician defines the category and the district geriatrician approves it.
+- **The categories:** frail: partial help with basic daily activities, still mobile, continent and oriented (Ministry of Welfare framework); nursing: chronic illness needing prolonged medical follow-up plus bed- or wheelchair-bound state, incontinence or severe gait difficulty (nursing ward); mentally frail: walking but with severe decline in memory, orientation and intellect, needing full help with daily activities and 24-hour supervision (dedicated ward); complex nursing: a permanent nursing or mentally frail baseline plus one of seven high-burden conditions (for example tracheostomy, noninvasive ventilation, stage 3–4 pressure injury).
+- **What it means:** the category, not the diagnosis, sets placement and funding; a high-burden condition alone (for example dialysis or an ulcer) without permanent dependence does not make complex nursing.
+- **Exam trap:** a bedbound person with dementia is classified as nursing, not mentally frail, because mentally frail requires the person to walk; psychiatric disability with independent basic activities is outside the nursing wards.
+- **Memory hook:** **Frail** needs a **hand**, **nursing** needs a **bed or chair**, **mentally frail** needs a **watcher**, **complex nursing** needs a **machine**.
+
 Chronic hemodialysis or venous leg ulcers alone never qualify a mobile, oriented Frail patient for Complex Nursing. A Mini-Mental State Examination (MMSE) score alone never defines Mentally Frail placement, and independent ambulation is required. Assigning **chronic mechanical ventilation** (*מונשם כרוני*) requires a pulmonology or respiratory intensive care unit (ICU) specialist, not a geriatrician. Inside nursing wards, the health fund still covers medications, labs, imaging, specialist visits, catheter supplies, and hearing aids.
 
 <p class="section-sources">Sources: <a href="?chapter=17#p241">Hazzard p. 241</a></p>

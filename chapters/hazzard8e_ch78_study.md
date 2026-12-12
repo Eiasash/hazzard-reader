@@ -216,6 +216,7 @@ AAAs grow an average of 0.1 to 0.4 cm/year under Society for Vascular Surgery (S
 
 - **Shortening schedule:** **3.0–3.9 cm** → every **3 years**; **4.0–4.9 cm** → every **12 months**; **5.0–5.4 cm** → every **6 months**.
 - **Immediate override:** **any new symptoms** possibly linked to the AAA mandate urgent repeat imaging regardless of the scheduled interval; elective repair triggers at **>5.5 cm (men)**, **>5.0 cm (women)**, or growth **>0.5 cm/6 mo (≥1.0 cm/yr)**.
+- **Memory hook:** the AAA clock speeds up as it grows: **3** cm every **3** years, **4** cm every year, **5** cm every **6** months, and **5.5** cm (men) means repair.
 
 Medical therapy targets smoking cessation, blood pressure (**<130/<80 mm Hg**), lipids, and diabetes, adding antiplatelets and statins when indicated. Exercise and transient blood pressure spikes do not cause rupture. Encourage aerobic activities like walking, jogging, cycling, and swimming. Neither beta-blockers nor doxycycline slows small-AAA growth or prevents rupture.
 

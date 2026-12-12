@@ -183,6 +183,14 @@ On clinical grounds, it is usually diagnosed when a sudden deficit, reaching a p
 
 ![Table 62-1](hazzard8e_ch62_table-62-1_p961.webp)
 
+<p data-content-block="how-to-read"><strong>How to read the embolic stroke classification</strong></p>
+
+- **What it is for:** sorts the cardiac and aortic sources of embolic stroke by how certain the source is and whether anticoagulation is the treatment.
+- **The groups:** definite source, anticoagulation standard: left ventricular or left atrial thrombus, rheumatic valve disease, mechanical prosthetic valve, atrial fibrillation, nonbacterial thrombotic endocarditis; definite source, anticoagulation hazardous: bacterial endocarditis, atrial myxoma; possible source (found on transthoracic or transesophageal echocardiography; "cryptogenic"): mitral annular calcification, left ventricular dysfunction or dilated cardiomyopathy, after myocardial infarction, left atrial spontaneous echo contrast, patent foramen ovale, atrial septal aneurysm, valvular strands; ascending aortic plaque, mobile or 4 mm or more; truly unknown source.
+- **What it means:** the group sets the drug: anticoagulate the first group, avoid anticoagulation in endocarditis and myxoma, and look harder (vessel imaging, prolonged rhythm monitoring) when the source is only possible.
+- **Exam trap:** infective endocarditis is a definite embolic source in which anticoagulation is hazardous, so it is not the "anticoagulate" group.
+- **Memory hook:** "**Clots and AF**, anticoagulate; **Bugs and myxoma**, beware".
+
 been dissolved by the endogenous fibrinolytic system, but not before significant ischemia has occurred.
 
 The clinical presentations of embolism in the anterior and posterior cerebral circulation are similar to that of artery-to-artery embolism. The nature and severity of the symptoms depend entirely on the location of the embolic fragment occluding the artery and the spared collateral circulation to its cerebral territory. Which intracranial artery or arteries that get occluded will depend on the size of the embolic fragment and the extracranial artery it enters.

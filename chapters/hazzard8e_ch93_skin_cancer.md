@@ -204,6 +204,14 @@ The earliest clinical features of melanoma include a change in the size, shape, 
 
 ![Figure 93-9](hazzard8e_ch93_figure-93-9_p1464.webp)
 
+<p data-content-block="how-to-read"><strong>How to read the ABCD features of melanoma</strong></p>
+
+- **What it is for:** the classic visual features that raise suspicion of melanoma in a pigmented skin lesion.
+- **The features:** **A**symmetry, irregular **B**orders, varied **C**olour, **D**iameter over 6 mm.
+- **What it means:** a lesion with these features, and any changing pigmented lesion or new atypical lesion, should be evaluated and biopsied.
+- **Exam trap:** not all melanomas show every feature, and early melanomas can lack all of them, so change over time matters as much as the checklist.
+- **Memory hook:** **A**symmetry, **B**order, **C**olour, **D**iameter over 6 mm ("bigger than a pencil eraser"), and keep watching for **change**.
+
 Providers, however, should be aware that not all melanomas will display every ABCD characteristic, and that early melanomas can even lack all of these classic features. Therefore, any changing pigmented lesion or new atypical lesion should be evaluated with a low threshold for biopsy,
 
 <a id="p1465"></a>**[p. 1465]**

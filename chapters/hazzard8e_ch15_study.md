@@ -117,6 +117,7 @@ The validated **bCAM** (<a href="?chapter=15#book-figure-15-2">Figure 15-2</a>) 
 - **Score bands:** **0** makes delirium or severe cognitive impairment unlikely (if item 4 is complete); **1–3** suggests possible cognitive impairment; **≥4** indicates possible delirium (with or without baseline cognitive impairment).
 - **Instant-delirium triggers (4 points each):** clearly abnormal alertness (item 1) OR acute change/fluctuation over ≤2 weeks still present in the past 24 hours (item 4) immediately hits the ≥4 delirium cutoff alone.
 - **Exam traps:** mild sleepiness clearing in **<10 seconds** scores 0 (not 4); patient name is **not** an AMT4 item; ≥2 AMT4 errors (2 pts) + <7 months backward (1 pt) = **3 points** (cognitive impairment band, not ≥4 delirium).
+- **Memory hook:** **4AT**: **4** or more means delirium is possible, and either "4-point" item (alertness, acute change) reaches it alone; **bCAM** follows the CAM order "**A**cute, **I**nattention, then **C**onsciousness or **T**hinking".
 
 A 4AT score of **4 or higher** indicates possible delirium with or without cognitive impairment. Scores of 1 to 3 suggest possible cognitive impairment. A score of 0 makes delirium or severe cognitive impairment unlikely unless item [4] is incomplete.
 
@@ -275,6 +276,7 @@ Generic tools fail to separate high- or low-risk subsets for return visits, decl
 - **ISAR and TRST (≥2):** fast checklist screens (ISAR >3 drugs; TRST ≥5 drugs), but meta-analysis shows poor discrimination (LR+ 0.98–1.40) for return visits, decline, or death.
 - **CFS (≥5 = frail):** 9-point clinical judgment scale with strong 30-day mortality discrimination (AUC 0.81), though impact on return visits remains unproven.
 - **Decision rule:** do not rely on generic ED risk scores alone to gate care — pair baseline frailty judgment with universal delirium/fall bundles.
+- **Memory hook:** a likelihood ratio near **1** tells you nothing: the ED vulnerability tools sit at **1 to 1.5**, so "**one** means **none**".
 
 Option 1 (<a href="?chapter=15#book-figure-15-7">Figure 15-7</a>) pauses new tool derivation to test hybrid-effectiveness interventions. Option 2a refines screening with prehospital data, repeat exams, severity, and machine learning. Option 2b applies universal delirium and fall bundles. It reserves **Comprehensive Geriatric Assessment (CGA)** for high-resource settings or Plan-Do-Study-Act (PDSA) cycles.
 

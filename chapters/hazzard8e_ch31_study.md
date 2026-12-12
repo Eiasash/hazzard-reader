@@ -215,6 +215,7 @@ Structured instruments (<a href="?chapter=31#book-table-31-1">Table 31-1</a>) as
 - **Intake & global severity (1–7 scales):** **FOIS** scores oral diet from **1** (tube-dependent) to **7** (unrestricted oral); **ASHA NOMS FCM** and **DOSS** also use 7-point global severity scales.
 - **Screening vs symptoms:** **EAT-10** (10 items) captures patient-reported symptoms, while **90 mL WST** and **Yale Swallow Protocol** screen at bedside (TOR-BSST for stroke).
 - **Instrumental grading & caveat:** **PAS**, **MBSImP** (17 components), **DIGEST**, and **Yale Residue** (FEES) define pathophysiology; bedside screening alone risks false negatives and cannot replace instrumental studies.
+- **Memory hook:** **FOIS** climbs from **F**eeding tube (1) to **F**ull oral diet (7); **PAS** = how far the bolus **Passes** into the airway; **EAT-10** = **10** things he tells you.
 
 <p class="section-sources">Sources: <a href="?chapter=31#p439">Hazzard pp. 439, 447</a>.</p>
 

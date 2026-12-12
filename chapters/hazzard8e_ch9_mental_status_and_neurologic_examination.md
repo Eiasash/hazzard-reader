@@ -140,6 +140,14 @@ Aphasia is characterized by impairment in oral and/or written communication. Def
 
 ![Table 9-4](hazzard8e_ch9_table-9-4_p138.webp)
 
+<p data-content-block="how-to-read"><strong>How to read the characteristics of aphasias</strong></p>
+
+- **What it is for:** classifies an aphasia at the bedside, usually after a stroke, and localises the lesion from three findings: fluency, comprehension and repetition (naming is poor in almost all).
+- **How to read it:** nonfluent with good comprehension = Broca (inferior frontal); fluent with poor comprehension = Wernicke (superior temporal); fluent with good comprehension but impaired repetition = conduction (arcuate fasciculus); nonfluent with poor comprehension = global (middle cerebral artery territory); repetition preserved = a transcortical aphasia (motor, sensory or mixed, watershed areas).
+- **Other columns:** pure anomia (angular or supramarginal gyrus) is fluent with normal repetition and comprehension but poor naming, sometimes with Gerstmann syndrome; thalamic aphasia is nonfluent with preserved repetition.
+- **Exam trap:** repetition separates the groups: it is impaired in Broca, Wernicke, conduction and global aphasia and preserved in the transcortical aphasias; in Broca aphasia written comprehension is worse than spoken, in Wernicke aphasia it is better than spoken.
+- **Memory hook:** **Broca = Broken** speech (halting, understands), **Wernicke = Wordy** nonsense (fluent, does not understand), **Conduction = Can't Copy** (repetition), **TransCortical = repetition intaCT**.
+
 <a id="p139"></a>**[p. 139]**
 
 may appear frustrated or depressed because of awareness of the language deficit and the inability to communicate with family and health care providers. Fluent aphasias are characterized by empty speech. Word production is normal or may be increased but there is a lack of comprehension about what words mean, often associated with impairment in reading ability. The patient often displays little insight to the language deficit and instead may become agitated because others are not following the conversation.

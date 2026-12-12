@@ -62,6 +62,14 @@ amount of cannabis use considered at-risk among adults is not clear in light of 
 
 <sup>a</sup>SUD is defined as a medical disorder in which two or more of the aforementioned listed symptoms are occurring in the last 12 months. The severity of the SUD diagnosis is defined by the number of the criteria met: mild 2–3, moderate 4–5, and severe 6 or more.
 
+<p data-content-block="how-to-read"><strong>How to read the DSM-5 criteria for substance use disorder in older adults</strong></p>
+
+- **What it is for:** the 11 Diagnostic and Statistical Manual of Mental Disorders, 5th edition (DSM-5), criteria for a substance use disorder, each with the way it can mislead in older adults.
+- **Cut-off and severity:** a disorder needs 2 or more criteria within 12 months; 2–3 is mild, 4–5 moderate, 6 or more severe.
+- **The criteria:** larger amounts or longer than intended; failed efforts to cut down; much time spent getting, using or recovering; craving; failing role obligations; use despite social problems; activities given up; use in hazardous situations; use despite physical or psychological harm; tolerance; withdrawal.
+- **Exam trap:** several criteria under-count in late life: role obligations change after retirement, activities shrink for other reasons, harm comes from small amounts, and tolerance appears lowered because sensitivity rises; withdrawal may be subtle and protracted, and physical dependence on a prescribed benzodiazepine can occur without a disorder.
+- **Memory hook:** DSM-5 counts like a scale: "**two** to diagnose, **four** is moderate, **six** is severe".
+
 <a id="p319"></a>**[p. 319]**
 
 **Tobacco** Tobacco is the second most commonly used substance among older adults and is used primarily via smoking cigarettes. While over the last decade, cigarette smoking rates have gone down in the general adult population, they have remained stable in older adults. Data from NSDUH show the past-year use of tobacco has remained stable over the past 10 years among adults age 65 and older, with the past-year prevalence estimated to be 13% in 2019.
