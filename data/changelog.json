@@ -2,6 +2,13 @@
   "schema": 1,
   "releases": [
     {
+      "version": "v650",
+      "date": "2026-12-12",
+      "changes": [
+        "A question set reopens on the question you were on, even when the app was closed seconds after you left it; chapter, Progress and Weak spots counts no longer change after a past paper is opened."
+      ]
+    },
+    {
       "version": "v649",
       "date": "2026-12-12",
       "changes": [
