@@ -266,6 +266,15 @@ The remaining four stages of PI are full-thickness wounds; that is, exposure of 
 - **Unstageable** *(p. 688; photograph: Right greater trochanter)*: Full-thickness skin and tissue loss in which the extent of tissue damage within the ulcer cannot be confirmed because it is obscured by slough or eschar. If slough or eschar is removed, a stage 3 or stage 4 pressure injury will be revealed. <span id="topic46-instability" data-reader-metadata="exam"></span>Stable eschar (ie, dry, adherent, intact without erythema or fluctuance) on an ischemic limb or the heel(s) should not be removed.
 - **Deep tissue pressure injury** *(p. 688; photograph: Right lateral buttock)*: Intact or nonintact skin with localized area of persistent nonblanchable deep red, maroon, purple discoloration or epidermal separation revealing a dark wound bed or blood-filled blister. Pain and temperature change often precede skin color changes. Discoloration may appear differently in darkly pigmented skin. This injury results from intense and/or prolonged pressure and shear forces at the bone-muscle interface. The wound may evolve rapidly to reveal the actual extent of tissue injury or may resolve without tissue loss. If necrotic tissue, subcutaneous tissue, granulation tissue, fascia, muscle, or other underlying structures are visible, this indicates a full-thickness pressure injury (unstageable, stage 3 or stage 4). Do not use DTPI to describe vascular, traumatic, neuropathic, or dermatologic conditions.
 
+<p data-content-block="how-to-read"><strong>How to read the NPIAP pressure injury stages</strong></p>
+
+- **What it is for:** the National Pressure Injury Advisory Panel (NPIAP, 2016) classification of a pressure injury by the deepest tissue layer seen at first assessment; it sets the treatment.
+- **Partial thickness:** Stage 1, intact skin with nonblanchable erythema (in dark skin compare warmth, firmness and tenderness); Stage 2, exposed dermis or a serum-filled blister, with no fat, granulation tissue, slough or eschar.
+- **Full thickness:** Stage 3, fat visible, often granulation tissue and rolled edges, but no fascia, muscle, tendon, ligament, cartilage or bone; Stage 4, any of those exposed or directly palpable.
+- **The two categories outside the numbers:** unstageable, full-thickness loss hidden by slough or eschar (removing it reveals stage 3 or 4; stable dry eschar on the heel or an ischemic limb stays); deep tissue pressure injury, persistent deep red, maroon or purple skin or a blood-filled blister from pressure and shear at the bone–muscle interface.
+- **Exam trap:** stage by the deepest layer and to the highest level of damage present; a healing wound is not restaged downward (restaging only when deeper tissue is exposed); moisture-associated skin damage, adhesive injury, skin tears and mucous membrane injuries from devices are not staged.
+- **Memory hook:** go down the layers: Stage **1 Red**, Stage **2 Dermis**, Stage **3 Fat**, Stage **4 Frame** (fascia, muscle, bone); **U**nstageable is **U**nder a crust, **D**eep tissue injury is **D**ark (maroon).
+
 The healing of a PI is routinely assessed, usually weekly, by measuring the size of the wound, the type of tissue in the wound, the condition of the periwound, and the type of drainage and signs of infection. Nurses usually complete this activity, and the direction of the wound indicates if the current treatment needs changing. A good practice method is to reconsider the treatments in place <a id="p689"></a>**[p. 689]** if the wound does not show signs of healing in 2 weeks. <span id="topic46-reassess" data-reader-metadata="exam"></span>Of course, if the wound is deteriorating, there is no benefit to waiting 2 weeks to change treatments. Signs of healing include the wound size decreasing, the exudate (drainage) from the wound decreasing, no signs of infection, and the reduction in the amount of necrotic or nonviable tissue with the development of granulation tissue. Final wound closure is measured by the presence of epithelium covering the wound. Improvement rates for stage 3 and 4 injuries are slower than stage 2 injuries with 75% of stage 2 wounds healing in 60 days, while only 17% of stage 3 or 4 injuries heal in the same time period. Tissue types seen in wounds are shown in Figure 46-2.
 
 There are two research-based PI assessment tools for evaluating wound status and healing, NPIAP’s Pressure Ulcer Scale for Healing tool (PUSH) (Figure 46-3) and the Bates-Jensen Wound Assessment Tool (BWAT) (Figure 46-4). Clinical practice guidelines, expert panels, and federal nursing home guidelines recommend standardized assessment of PI, and many groups recommend use of a standardized tool for ongoing PI assessment.
@@ -290,6 +299,14 @@ PI on the heel should be managed with a heel off-loading device (HOLD); pillows 
 
 > *FIGURE 46-3. National Pressure Injury Advisory Panel Pressure Ulcer Scale for Healing Tool. (© National Pressure Injury Advisory Panel.)*
 
+<p data-content-block="how-to-read"><strong>How to read the PUSH tool</strong></p>
+
+- **What it is for:** the Pressure Ulcer Scale for Healing (PUSH 3.0) tracks one pressure injury over time; the trend of the total, not a single value, shows healing or deterioration.
+- **How it is built (0–17):** surface area, greatest length × greatest width in cm² measured with a ruler, scored 0–10 (0 is closed, 10 is over 24 cm²); exudate after the dressing is removed, none 0, light 1, moderate 2, heavy 3; tissue type, the worst present, closed 0, epithelial 1, granulation 2, slough 3, necrotic (eschar) 4.
+- **Reading the trend:** a falling total means healing; reconsider the treatment if there are no signs of healing in 2 weeks, at once if the wound worsens.
+- **Exam trap:** tissue type is scored by the worst tissue present (any necrosis scores 4 even with granulation around it), and PUSH is a quick healing score, not a stage.
+- **Memory hook:** PUSH sums **three** things you can see: **S**ize, **S**oak (exudate), **S**urface tissue.
+
 Trochanteric PI occurs in patients with contractures, who lie on their sides. Pressure redistribution in these patients is difficult because the PI are often bilateral, and
 
 <a id="p691"></a>**[p. 691]**
@@ -297,6 +314,14 @@ Trochanteric PI occurs in patients with contractures, who lie on their sides. Pr
 ![Figure 46-4](hazzard8e_ch46_figure46-4.webp)
 
 > *FIGURE 46-4. Bates-Jensen Wound Assessment Tool.*
+
+<p data-content-block="how-to-read"><strong>How to read the Bates-Jensen Wound Assessment Tool (BWAT)</strong></p>
+
+- **What it is for:** a fuller wound-status and healing score than PUSH, used for ongoing standardized assessment.
+- **How it is built (13–65):** 13 wound characteristics (size, depth, edges, undermining, necrotic tissue type and amount, exudate type and amount, surrounding skin color, edema, induration, granulation, epithelialization), each rated from 1 (best) to 5 (worst), then summed.
+- **Reading it:** the higher the total, the worse the wound; 13 is the best possible score; follow the trend over weekly assessments.
+- **Exam trap:** the lowest possible total is 13, not 0 (every item scores at least 1), unlike PUSH, where a closed wound scores 0.
+- **Memory hook:** **Bates** has a **baker's dozen**: 13 items, 1–5 each.
 
 <a id="p692"></a>**[p. 692]**
 

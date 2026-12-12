@@ -95,6 +95,15 @@ Best practice guidelines recommend the Timed Up and Go (TUG) Test as a simple sc
 
 > *[sic — the study behind these cut-offs (Tiedemann 2008, the chapter's own reference) set them at 10 seconds or more for the Alternate Step Test and 12 seconds or more for five chair rises, and rated the tests' sensitivity and specificity for multiple falls poor to fair (55–69%); it did not test the Short Physical Performance Battery.]*
 
+<p data-content-block="how-to-read"><strong>How to read the fall-risk screening tools</strong></p>
+
+- **What they are for:** quick screens in community-dwelling older people that pick out who needs a full fall-risk assessment; they come after the first question, any fall in the past 12 months.
+- **Timed Up and Go (TUG):** rise from a chair, walk 3 m at normal pace with the usual aid, turn, return and sit; record the time and the quality of gait and transfers. The book gives no cut-off (a review of 25 studies found its predictive value limited).
+- **Timed cut-offs:** Alternate Step Test, 8 alternating steps onto an 18-cm step, over 10 seconds is impaired; Sit to Stand, 5 chair rises as fast as possible, over 12 seconds is impaired.
+- **Short Physical Performance Battery (SPPB):** standing balance, chair rise and gait, each 0–4, total 0–12; lower is worse.
+- **Exam trap:** a previous fall is one of the strongest predictors of the next, so ask first; a fall in the past year plus a poor balance or gait test means a full assessment and an individual prevention plan, not another screen.
+- **Memory hook:** **TUG has no Tag** (no cut-off in the book); the step test **ten** for **eight** steps, the chair test **twelve** for **five** rises: "**Step ten, Stand twelve**".
+
 ### Assessment – Community
 
 Older people living in the community with a history of one or more falls in the past year who perform poorly on a simple test of balance or gait should be assessed further to develop an individualized fall prevention care plan. Assessment tools provide detailed information on the underlying deficits contributing to overall risk and should be used to guide interventions. Assessing fall risk typically involves either the use of multifactorial assessment tools that cover a wide range of fall-risk factors or individual functional mobility assessments that focus on the physiologic and functional domains of postural stability, including vision, strength, coordination, balance, and gait.

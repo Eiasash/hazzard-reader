@@ -74,6 +74,14 @@ advanced age and at both extremes of the weight spectrum. These limitations shou
 
 > *[sic — Table 82-1 gives stage 1 as GFR > 90; the current KDIGO GFR categories (2024, Table 2) set G1 at 90 or more, so a GFR of exactly 90 is G1, and G2 (60–89) counts as CKD only with a marker of kidney damage.]*
 
+<p data-content-block="how-to-read"><strong>How to read the National Kidney Foundation classification of chronic kidney disease</strong></p>
+
+- **What it is for:** stages chronic kidney disease (CKD) by glomerular filtration rate (GFR, mL/min/1.73 m²); the stage guides screening for complications and referral.
+- **Stages:** 1, kidney damage with normal or high GFR (printed over 90; 90 or more in the current categories, note above) · 2, damage with GFR 60–89 · 3, 30–59 (3A 45–59, 3B 30–44) · 4, 15–29 · 5, kidney failure, under 15 or on dialysis.
+- **Action point in the book:** referral to a nephrologist at stage 4.
+- **Exam trap:** stages 1 and 2 need evidence of kidney damage (such as albuminuria); a GFR of 60–89 alone in an older adult is not CKD; from stage 3 the GFR alone defines it.
+- **Memory hook:** below **60** the stage lines fall like a clock's **quarter-hours**: **45, 30, 15** (3A, 3B, 4), and under 15 is failure.
+
 ![Table 82-2](hazzard8e_ch82_table-82-2_p1269.webp)
 
 of patients and there was significant heterogeneity in complications that develop within this group. Early recognition of impaired kidney function allows the physician to screen for and manage these complications and thus prevent comorbidities and declines in quality of life. National Kidney Foundation guidelines recommend referral to a nephrologist when a patient reaches stage 4 CKD for management of the complications of impaired function such as acidosis, phosphorus retention, and anemia. An informed discussion regarding kidney replacement therapy should also begin during stage 4.
