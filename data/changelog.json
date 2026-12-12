@@ -2,6 +2,13 @@
   "schema": 1,
   "releases": [
     {
+      "version": "v677",
+      "date": "2026-12-13",
+      "changes": [
+        "Explanations for the Israeli law questions and for about 110 more practice questions now say why each choice is right or wrong, and each ends with the trap to watch for."
+      ]
+    },
+    {
       "version": "v676",
       "date": "2026-12-13",
       "changes": [
