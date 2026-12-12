@@ -9,7 +9,7 @@ window.HazzardMCQView = function({chapter,viewport,readerScroll,onShow,onNotes,o
     matchesLevel,matchesYear,membership,mergeLog,mergePaperAnswers,mergeStore,migrateSaved,newSeed,
     normalizeSource,onePerDecision,openPreview,optionOrder,persistedAnswer,plainText,practiceURL,preload,
     preview,proseWalker,questionImageHTML,questionNotes,questionScript,rawValue,readCursors,
-    readPaper,readPracticePlace,readSaved,readSettings,readStore,readSystem,rememberPractice,
+    readPaper,readPracticePlace,readSaved,savedQuestions,savedOn,readSettings,readStore,readSystem,rememberPractice,
     removeLog,retired,revealAnswerMark,revisionButtons,revisionStatus,rich,rollbackAnswer,savedContent,
     sessionURL,shuffle,shuffledBank,sourceLabel,sourceLinkLabel,sourceTitle,standoutHidden,stemHTML,
     summaryPassage,testAnswerCount,testEligible,CURSORS_KEY,todaySession,resetReviewBatch,dailyReviewBatch,todayQuestions,drawTodayNew,drawTodayReviews,publishTodayProgress,topicChoicesOf,topicName,validLog,validTestLength,
@@ -428,6 +428,33 @@ window.HazzardMCQView = function({chapter,viewport,readerScroll,onShow,onNotes,o
       if(!studyHref&&isArticleItem){studyHref='?chapter=articles&examBack=1';studyLabel='Chapter summary';}
       return {readHref,refLinkHref,readChapter,readPage,readAnchor,readLabel,isBookPage,isChapterOnly,hasRelatedTeaching,extraReadLinks,studyHref,studyLabel};
     }
+    // Today's finish card: one row per chapter with a question saved today, newest first, each opening the Chapter summary
+    // target of its newest saved question (the explanation's own link, without its Back to question bar).
+    function showSavedReading(host,saved){
+      const byId=new Map(items.map(q=>[currentId(q.id),q])),found=saved.map(r=>({...r,q:byId.get(r.id)})).filter(r=>r.q);
+      const paint=()=>{
+        if(!host.isConnected)return;
+        const groups=new Map();
+        for(const r of found){
+          const href=resolveReadingTargets(r.q)?.studyHref;if(!href)continue;
+          const url=new URL(href,location.href),key=(url.searchParams.get('chapter')||'').replace(/^(\d+|law)s$/,'$1');
+          if(!key)continue;
+          url.searchParams.delete('examBack');
+          if(!groups.has(key))groups.set(key,{href:url.search+url.hash,count:0});
+          groups.get(key).count++;
+        }
+        if(!groups.size){
+          const card=host.closest('.today-complete');
+          host.previousElementSibling?.remove();host.remove();
+          card?.querySelector('.practice-result-actions>button')?.classList.add('primary');
+          return;
+        }
+        host.innerHTML=[...groups].map(([key,g],i)=>'<a'+(i?'':' class="primary"')+' href="'+escape(g.href)+'"><span><bdi>'+escape(window.HazzardChapterLabel?.(key)||key)+'</bdi><small> · '+g.count+' saved</small></span></a>').join('');
+      };
+      const need=found.map(r=>r.q).filter(q=>!HazzardQuestionData.ready(q));
+      if(!need.length){paint();return;}
+      HazzardQuestionData.hydrate(need).then(paint).catch(()=>{if(host.isConnected)host.innerHTML='<p class="meta" role="alert">Saved topics could not be loaded.</p>';});
+    }
     const PAGE_LIST=new RegExp(String.raw`(?:\bpp?\.?\s*|\bpages?\s+|עמ[׳']?\s*|עמוד(?:ים)?\s+)(`+HazzardChapterContent.PAGE_LIST+')','giu');
     // One line of source and reading links: the explanation's own Reference paragraph, or the source row when it has none.
     // Each cited page is a link; whatever the text does not name follows as a labelled link, then Summary and the sitting.
@@ -750,10 +777,7 @@ window.HazzardMCQView = function({chapter,viewport,readerScroll,onShow,onNotes,o
       render();
     }
 
-    function collectionRows(){
-      const review=HazzardReview.read().items,saved=readSaved().questions;
-      return items.filter(q=>isSaved(q.id,saved,review)&&!q.retired&&!excluded(q.id)&&!bad(q.id)&&!standoutHidden(q.id));
-    }
+    function collectionRows(){return savedQuestions(items);}
     function savedCount(){return collectionRows().length;}
     function savedList(rows){
       const title='<h1 class="practice-sr-title">Saved questions</h1>';
@@ -1218,7 +1242,9 @@ window.HazzardMCQView = function({chapter,viewport,readerScroll,onShow,onNotes,o
       if(fixedPractice&&!listTab&&!conceptsMode&&!conceptCardId&&(!q&&(reviewMode||list.length))){
         syncCompanionMetadata(null);
         const moreDue=reviewMode&&list.length?(officialReview?HazzardReview.officialDue(items):HazzardReview.catalogDue(items)).length:0;
-         const moreBtn=moreDue>0?'<button type="button"'+(todayMode?'':' class="primary"')+' data-mcq="review-more">'+(todayMode?'Bonus practice':'Review more')+' ('+Math.min(HazzardReview.dailySize(),moreDue)+')</button> ':'';
+         // Today's finish card leads with the topics saved today; then Bonus practice, then Review mistakes.
+         const savedToday=todayMode?savedOn():[];
+         const moreBtn=moreDue>0?'<button type="button"'+(!todayMode||!savedToday.length?' class="primary"':'')+' data-mcq="review-more">'+(todayMode?'Bonus practice':'Review more')+' ('+Math.min(HazzardReview.dailySize(),moreDue)+')</button> ':'';
          let nextNote='',mistakesBtn='';
         if(reviewMode&&moreDue===0){
           const nextDue=HazzardReview.nextDueDate(items,officialReview);
@@ -1232,14 +1258,16 @@ window.HazzardMCQView = function({chapter,viewport,readerScroll,onShow,onNotes,o
         const scored=directoryPick?list.filter(q=>stateFor(q).checked):list;
         const missed=practiceMisses(scored);
         if(missed.length){
-          mistakesBtn='<button type="button"'+(todayMode?'':' class="primary"')+' data-mcq="review-todays-mistakes">Review mistakes ('+missed.length+')</button> ';
+          mistakesBtn='<button type="button"'+(!todayMode||!savedToday.length&&!moreBtn?' class="primary"':'')+' data-mcq="review-todays-mistakes">Review mistakes ('+missed.length+')</button> ';
         }
          const emptyHeading=todayMode?(overdueMode?'Overdue reviews cleared':bonusMode?'Bonus practice complete':'Today questions complete'):weakTopic?'Weak spots practice complete':!list.length?'Nothing due today':reviewMode?'Review complete':'Questions complete';
          const score=scored.length?'<p class="mcq-score-value">'+(scored.length-missed.length)+' / '+scored.length+' right first time</p>':'';
          const misses=missed.length?'<h3 class="practice-missed-heading">Missed</h3><ul class="practice-missed-list" aria-label="Questions missed"></ul>':'';
          // Prev stays where it always is: the Prev/Next bar.
          const bar=list.length?'<div class="mcq-actions"><button class="mcq-pill" data-mcq="prev">Prev</button><button class="mcq-pill" data-mcq="next" disabled>Next</button></div>':'';
-         content.innerHTML='<div class="practice-result'+(todayMode?' today-complete':'')+'"><h2>'+emptyHeading+'</h2>'+score+nextNote+'<div class="practice-result-actions">'+moreBtn+mistakesBtn+'</div>'+misses+'</div>'+bar;
+         const reading=savedToday.length?'<h3 class="saved-reading-heading">Read the topics you saved today</h3><div class="practice-result-actions saved-reading" aria-label="Topics saved today"><p class="meta" role="status">Loading…</p></div>':'';
+         const flashcards=todayMode?'<p class="today-flashcards" hidden><a href="?tab=flashcards&amp;order=due&amp;daily=1">Continue to flashcards</a></p>':'';
+         content.innerHTML='<div class="practice-result'+(todayMode?' today-complete':'')+'"><h2>'+emptyHeading+'</h2>'+score+nextNote+reading+'<div class="practice-result-actions">'+moreBtn+mistakesBtn+'</div>'+flashcards+misses+'</div>'+bar;
          const missList=content.querySelector('.practice-missed-list');
          if(missList){
            const showMisses=()=>{
@@ -1259,14 +1287,18 @@ window.HazzardMCQView = function({chapter,viewport,readerScroll,onShow,onNotes,o
            }else showMisses();
          }
         if(todayMode){
-          const next=document.createElement('a');next.className='primary';next.href='?tab=flashcards&order=due&daily=1';next.textContent='Continue today';
-          content.querySelector('.practice-result-actions').prepend(next);
+          // Flashcards: a plain link under the actions, shown once there is something due.
+          const next=content.querySelector('.today-flashcards');
           Promise.all([HazzardLoadScript('js/flashcards.js'),HazzardLoadScript('js/memory-aids.js')]).then(()=>HazzardFlashcards.dailyCards()).then(ids=>{
             if(!next.isConnected)return;
-            if(ids.length)next.textContent='Continue to flashcards ('+ids.length+')';
-            else if(HazzardFlashcards.hookDue())next.textContent='Review memory hook';
-            else{next.nextElementSibling?.classList.add('primary');next.remove();}
+            const link=next.firstElementChild;
+            if(ids.length)link.textContent='Continue to flashcards ('+ids.length+')';
+            else if(HazzardFlashcards.hookDue())link.textContent='Review memory hook';
+            else return;
+            next.hidden=false;
           }).catch(()=>{});
+          const readingRows=content.querySelector('.saved-reading');
+          if(readingRows)showSavedReading(readingRows,savedToday);
         }
         mountQuestionControls(host);
         return;
