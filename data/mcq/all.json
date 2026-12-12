@@ -83219,7 +83219,7 @@
     "id": "mcq-cfd8331377daeb6bc6c8a624",
     "sourceIndex": 1049,
     "kind": "practice",
-    "q": "A patient develops respiratory depression after an opioid dose increase. Alongside respiratory support, which medication does Hazzard identify for reversal of potentially fatal opioid overdose?",
+    "q": "An older patient develops respiratory depression after an opioid dose increase. Along with respiratory support, which drug reverses a potentially fatal opioid overdose?",
     "o": [
       "Methadone",
       "Naloxone",
@@ -83231,7 +83231,7 @@
       1
     ],
     "t": "Hazzard",
-    "explanation": "**Naloxone rapidly reverses fatal opioid-induced respiratory depression alongside emergency ventilatory support.** Titrating low-dose naloxone restores spontaneous breathing in older adults without triggering severe withdrawal. Because naloxone acts more briefly than most opioids, repeated doses or close monitoring are required.\n\n**A. Methadone maintenance agonist.** Methadone is a long-acting opioid agonist that worsens acute respiratory depression. Clinicians use methadone only for supervised opioid use disorder maintenance rather than emergency reversal.\n**B. Naloxone competitive antagonist.** Naloxone competitively antagonizes opioid receptors to reverse acute life-threatening respiratory depression (p. 326). Low-dose titration safely restores ventilation in older adults without treating underlying addiction.\n**C. Buprenorphine partial agonist.** Buprenorphine treats opioid use disorder maintenance rather than acute overdose respiratory arrest. Partial agonism offers a respiratory ceiling during maintenance therapy but cannot reverse toxicity.\n**D. Naltrexone long-acting antagonist.** Naltrexone prevents relapse after detoxification rather than reversing emergency opioid overdose. Long-acting oral or injectable naltrexone is unsuitable for titrated acute respiratory rescue.\n\nTrap: Confusing naltrexone relapse-prevention therapy with naloxone emergency overdose reversal delays acute rescue.",
+    "explanation": "**Naloxone can reverse potentially fatal opioid overdoses, and low-dose naloxone is safe and effective in older adults.** It does not treat opioid use disorder.\n\n**A. Methadone.** Methadone is a maintenance treatment for opioid use disorder.\n**B. Naloxone.** This reverses overdose.\n**C. Buprenorphine.** Buprenorphine is a partial agonist used to treat opioid use disorder.\n**D. Naltrexone.** Naltrexone treats alcohol and opioid use disorder, not acute overdose.\n\nReference · Hazzard 8e, Ch. 23, pp. 325–326, Table 23-4.",
     "ref": "Hazzard Ch 23 — SUBSTANCE USE AND DISORDERS",
     "images": [],
     "topic": 14,
@@ -83240,46 +83240,46 @@
     "chapterTitle": "Substance Use and Disorders",
     "sourceType": "Hazzard practice",
     "sourceChecked": {
-      "release": "v435",
-      "route": "section-I-recheck",
-      "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed.",
+      "release": "v671",
+      "route": "fix70a-book-check",
+      "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 23",
       "locator": "p. 326",
       "outcome": "VERIFIED",
-      "changedAt": "2026-10-11T18:46:29.394019+03:00"
+      "changedAt": "2026-12-12T22:40:00+02:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Methadone maintenance agonist.** Methadone is a long-acting opioid agonist that worsens acute respiratory depression. Clinicians use methadone only for supervised opioid use disorder maintenance rather than emergency reversal."
+          "body": ". Methadone.** Methadone is a maintenance treatment for opioid use disorder."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Naloxone competitive antagonist.** Naloxone competitively antagonizes opioid receptors to reverse acute life-threatening respiratory depression (p. 326). Low-dose titration safely restores ventilation in older adults without treating underlying addiction."
+          "body": ". Naloxone.** This reverses overdose."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Buprenorphine partial agonist.** Buprenorphine treats opioid use disorder maintenance rather than acute overdose respiratory arrest. Partial agonism offers a respiratory ceiling during maintenance therapy but cannot reverse toxicity."
+          "body": ". Buprenorphine.** Buprenorphine is a partial agonist used to treat opioid use disorder."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Naltrexone long-acting antagonist.** Naltrexone prevents relapse after detoxification rather than reversing emergency opioid overdose. Long-acting oral or injectable naltrexone is unsuitable for titrated acute respiratory rescue."
+          "body": ". Naltrexone.** Naltrexone treats alcohol and opioid use disorder, not acute overdose."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Naloxone rapidly reverses fatal opioid-induced respiratory depression alongside emergency ventilatory support.** Titrating low-dose naloxone restores spontaneous breathing in older adults without triggering severe withdrawal. Because naloxone acts more briefly than most opioids, repeated doses or close monitoring are required.\n"
+        "text": "**Naloxone can reverse potentially fatal opioid overdoses, and low-dose naloxone is safe and effective in older adults.** It does not treat opioid use disorder.\n"
       },
       {
         "options": [
@@ -83302,9 +83302,10 @@
         ]
       },
       {
-        "text": "\nTrap: Confusing naltrexone relapse-prevention therapy with naloxone emergency overdose reversal delays acute rescue."
+        "text": "\nReference · Hazzard 8e, Ch. 23, pp. 325–326, Table 23-4."
       }
-    ]
+    ],
+    "content_changed": true
   },
   {
     "id": "mcq-07c52902550efd421aaa5182",
@@ -90189,12 +90190,12 @@
     "id": "mcq-a976083c8b94dbf439bef55f",
     "sourceIndex": 1125,
     "kind": "practice",
-    "q": "An older adult with chronic pain, cognitive impairment, and concurrent sedating medications asks about adding cannabis. Which safety consideration applies to cannabis use in older adults?",
+    "q": "An older adult with chronic pain, cognitive impairment and several sedating medicines asks about adding cannabis. Which safety point applies?",
     "o": [
-      "Cannabis can be used safely below an established low-risk limit in older adults",
-      "Cannabis can worsen memory impairment and interact with concurrent medications",
-      "Cannabis can be evaluated using older-adult safety data as robust as alcohol data",
-      "Cannabis can worsen insomnia primarily while having minimal effect on memory"
+      "It is safe below an established low-risk limit",
+      "It can worsen memory and interact with other drugs",
+      "Its safety data in older adults match those for alcohol",
+      "It can worsen sleep, with little effect on memory"
     ],
     "c": 1,
     "accepted": [
@@ -90202,7 +90203,7 @@
     ],
     "t": "Hazzard",
     "content_changed": true,
-    "explanation": "**Cannabis worsens memory impairment and interacts dangerously with concurrent sedating medications in older adults.** Reduced hepatic and renal clearance, increased body fat, and blood-brain barrier changes heighten psychoactive toxicity. No safe low-risk cannabis threshold exists in older adults, and potent products raise delirium and fall risks.\n\n**A. Safe below low-risk limit.** No established low-risk cannabis threshold exists for older adults at any dose. Age-related pharmacokinetic changes and rising potency make any cannabis exposure potentially hazardous.\n**B. Memory loss and drug interactions.** Cannabis worsens memory impairment and interacts with concurrent sedatives to magnify toxicity (pp. 318, 320–321). Preexisting cognitive deficits and sedating medications place this patient at heightened risk.\n**C. Safety data equal to alcohol.** Cannabis safety data in older adults remain far weaker than alcohol data. Limited trial data cannot justify assuming predictable low-risk dosing in frail patients.\n**D. Worsens insomnia, spares memory.** Cannabis actively impairs memory and cognition rather than sparing cognitive function. Patients with baseline cognitive impairment risk worsened confusion, falls, and acute delirium.\n\nTrap: Assuming cannabis has safe low-risk thresholds overlooks absent safety data in elders.",
+    "explanation": "**Substances such as benzodiazepines and cannabis can worsen memory impairment, and substances can interact with many medications.** The at-risk amount of cannabis is unclear, so any use could be considered at risk in older adults.\n\n**A. Low-risk limit.** No low-risk amount is established.\n**B. Memory and interactions.** This is the safety concern.\n**C. Data like alcohol.** The at-risk amount for cannabis is not clear.\n**D. Sleep only.** Cannabis is named as worsening memory.\n\nReference · Hazzard 8e, Ch. 23, pp. 318, 321.",
     "ref": "Hazzard Ch 23 — SUBSTANCE USE AND DISORDERS",
     "images": [],
     "topic": 14,
@@ -90211,46 +90212,46 @@
     "chapterTitle": "Substance Use and Disorders",
     "sourceType": "Hazzard practice",
     "sourceChecked": {
-      "release": "v367",
-      "route": "full-treatment-r3",
-      "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed.",
-      "locator": "pp. 318, 320–321",
+      "release": "v671",
+      "route": "fix70a-book-check",
+      "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 23",
+      "locator": "pp. 318, 321",
       "outcome": "VERIFIED",
-      "changedAt": "2026-11-30T03:30:00+00:00"
+      "changedAt": "2026-12-12T22:40:00+02:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Safe below low-risk limit.** No established low-risk cannabis threshold exists for older adults at any dose. Age-related pharmacokinetic changes and rising potency make any cannabis exposure potentially hazardous."
+          "body": ". Low-risk limit.** No low-risk amount is established."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Memory loss and drug interactions.** Cannabis worsens memory impairment and interacts with concurrent sedatives to magnify toxicity (pp. 318, 320–321). Preexisting cognitive deficits and sedating medications place this patient at heightened risk."
+          "body": ". Memory and interactions.** This is the safety concern."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Safety data equal to alcohol.** Cannabis safety data in older adults remain far weaker than alcohol data. Limited trial data cannot justify assuming predictable low-risk dosing in frail patients."
+          "body": ". Data like alcohol.** The at-risk amount for cannabis is not clear."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Worsens insomnia, spares memory.** Cannabis actively impairs memory and cognition rather than sparing cognitive function. Patients with baseline cognitive impairment risk worsened confusion, falls, and acute delirium."
+          "body": ". Sleep only.** Cannabis is named as worsening memory."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Cannabis worsens memory impairment and interacts dangerously with concurrent sedating medications in older adults.** Reduced hepatic and renal clearance, increased body fat, and blood-brain barrier changes heighten psychoactive toxicity. No safe low-risk cannabis threshold exists in older adults, and potent products raise delirium and fall risks.\n"
+        "text": "**Substances such as benzodiazepines and cannabis can worsen memory impairment, and substances can interact with many medications.** The at-risk amount of cannabis is unclear, so any use could be considered at risk in older adults.\n"
       },
       {
         "options": [
@@ -90273,7 +90274,7 @@
         ]
       },
       {
-        "text": "\nTrap: Assuming cannabis has safe low-risk thresholds overlooks absent safety data in elders."
+        "text": "\nReference · Hazzard 8e, Ch. 23, pp. 318, 321."
       }
     ]
   },
@@ -154893,12 +154894,12 @@
     "id": "mcq-42a6bbffd62043a7248a99e8",
     "sourceIndex": 1827,
     "kind": "practice",
-    "q": "A 74-year-old patient with COPD is prescribed an opioid and asks about the intranasal naloxone kit recommended by the clinician. Which statement accurately describes the role of naloxone in older adults?",
+    "q": "A 74-year-old with COPD is prescribed an opioid and given an intranasal naloxone kit. What is naloxone's role?",
     "o": [
-      "It can replace maintenance treatment for opioid use disorder once breathing recovers",
-      "It should be avoided in older adults with COPD because of airway sensitivity",
-      "It reverses potentially fatal opioid overdose and is safe in older adults",
-      "It should be prescribed only to the patient and not to family or caregivers"
+      "It replaces maintenance treatment once breathing recovers",
+      "It is avoided in COPD because of airway sensitivity",
+      "It reverses fatal overdose and is safe in older adults",
+      "It should go to the patient and not to family or carers"
     ],
     "c": 2,
     "accepted": [
@@ -154906,7 +154907,7 @@
     ],
     "t": "Hazzard",
     "content_changed": true,
-    "explanation": "**Naloxone safely reverses fatal opioid overdose and requires overdose education for patients and caregivers.** Chronic pulmonary disease such as COPD impairs respiratory reserve and raises fatal opioid overdose risk. Take-home intranasal naloxone is indicated both for opioid use disorder and high-risk prescribed opioid therapy.\n\n**A. Replace opioid disorder maintenance.** Naloxone only reverses acute overdose toxicity and cannot replace maintenance disorder treatment. Ongoing opioid use disorder requires buprenorphine, methadone, or extended-release naltrexone alongside supportive care.\n**B. Avoid in older COPD patients.** COPD elevates fatal opioid respiratory depression risk and strongly indicates take-home naloxone. Pulmonary disease is an indication for overdose rescue preparedness rather than a contraindication.\n**C. Reverses overdose and is safe.** Low-dose naloxone safely reverses life-threatening opioid respiratory depression in older adults (p. 326). Clinicians pair take-home intranasal kits with ventilatory support and caregiver overdose education.\n**D. Prescribe to patient alone.** Family members and caregivers need naloxone access because overdosing patients cannot self-administer. Household contacts must recognize respiratory depression and deliver the intranasal rescue spray.\n\nTrap: Withholding naloxone in COPD overlooks a comorbidity that raises fatal opioid overdose risk.",
+    "explanation": "**Naloxone reverses potentially fatal opioid overdoses and is safe and effective in older adults; kits and overdose education are prescribed to those at increased risk.** COPD increases the risk of opioid-related death.\n\n**A. Replaces treatment.** Naloxone does not treat opioid use disorder.\n**B. Avoid in COPD.** COPD raises overdose death risk, which favors a kit.\n**C. Reverses overdose.** This is its role.\n**D. Patient only.** Others must give it during an overdose.\n\nReference · Hazzard 8e, Ch. 23, p. 326.",
     "ref": "Hazzard Ch 23 — SUBSTANCE USE AND DISORDERS",
     "images": [],
     "topic": 8,
@@ -154915,46 +154916,46 @@
     "chapterTitle": "Substance Use and Disorders",
     "sourceType": "Hazzard practice",
     "sourceChecked": {
-      "release": "v367",
-      "route": "full-treatment-r3",
-      "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed.",
+      "release": "v671",
+      "route": "fix70a-book-check",
+      "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 23",
       "locator": "p. 326",
       "outcome": "VERIFIED",
-      "changedAt": "2026-11-30T03:30:00+00:00"
+      "changedAt": "2026-12-12T22:40:00+02:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Replace opioid disorder maintenance.** Naloxone only reverses acute overdose toxicity and cannot replace maintenance disorder treatment. Ongoing opioid use disorder requires buprenorphine, methadone, or extended-release naltrexone alongside supportive care."
+          "body": ". Replaces treatment.** Naloxone does not treat opioid use disorder."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Avoid in older COPD patients.** COPD elevates fatal opioid respiratory depression risk and strongly indicates take-home naloxone. Pulmonary disease is an indication for overdose rescue preparedness rather than a contraindication."
+          "body": ". Avoid in COPD.** COPD raises overdose death risk, which favors a kit."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Reverses overdose and is safe.** Low-dose naloxone safely reverses life-threatening opioid respiratory depression in older adults (p. 326). Clinicians pair take-home intranasal kits with ventilatory support and caregiver overdose education."
+          "body": ". Reverses overdose.** This is its role."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Prescribe to patient alone.** Family members and caregivers need naloxone access because overdosing patients cannot self-administer. Household contacts must recognize respiratory depression and deliver the intranasal rescue spray."
+          "body": ". Patient only.** Others must give it during an overdose."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Naloxone safely reverses fatal opioid overdose and requires overdose education for patients and caregivers.** Chronic pulmonary disease such as COPD impairs respiratory reserve and raises fatal opioid overdose risk. Take-home intranasal naloxone is indicated both for opioid use disorder and high-risk prescribed opioid therapy.\n"
+        "text": "**Naloxone reverses potentially fatal opioid overdoses and is safe and effective in older adults; kits and overdose education are prescribed to those at increased risk.** COPD increases the risk of opioid-related death.\n"
       },
       {
         "options": [
@@ -154977,7 +154978,7 @@
         ]
       },
       {
-        "text": "\nTrap: Withholding naloxone in COPD overlooks a comorbidity that raises fatal opioid overdose risk."
+        "text": "\nReference · Hazzard 8e, Ch. 23, p. 326."
       }
     ]
   },
@@ -155543,12 +155544,12 @@
     "id": "mcq-d9cd6b686d35b5d23bcfc8e9",
     "sourceIndex": 1835,
     "kind": "practice",
-    "q": "An 81-year-old nursing-home resident with severe COPD, dementia, and recurrent aspiration becomes poorly responsive after starting oral morphine for dyspnea. He has marked respiratory slowing, hypoxemia, and hypercapnic respiratory acidosis. His advance directive specifies DNR status while requesting continuation of medical treatment. Which management approach is most appropriate?",
+    "q": "An 81-year-old nursing-home resident with severe COPD and dementia becomes poorly responsive after starting oral morphine for dyspnea, with slow breathing, hypoxemia and hypercapnic acidosis. His goals include continued medical treatment. What is the management?",
     "o": [
-      "Administer naloxone while supporting ventilation and preparing for airway protection",
-      "Administer naloxone alone and defer ventilatory support because of the DNR directive",
-      "Start noninvasive positive-pressure ventilation without naloxone to preserve analgesia",
-      "Transition exclusively to comfort measures and withhold reversal because of DNR status"
+      "Naloxone with ventilatory support",
+      "Naloxone alone, without ventilatory support",
+      "Ventilation without naloxone, to keep analgesia",
+      "Comfort care, withholding reversal"
     ],
     "c": 0,
     "accepted": [
@@ -155556,7 +155557,7 @@
     ],
     "t": "Hazzard",
     "content_changed": true,
-    "explanation": "**Administer naloxone and ventilatory support because do-not-resuscitate status permits treating reversible overdose.** Do-not-resuscitate directives govern cardiopulmonary arrest and never prohibit reversing iatrogenic opioid toxicity when medical care is requested. Obtundation with recurrent aspiration also requires preparing airway protection.\n\n**A. Naloxone plus ventilatory support.** Naloxone reverses morphine toxicity while ventilatory support corrects hypoxemia and hypercapnic acidosis (p. 326). Preparing airway protection addresses obtundation and aspiration risk while honoring his treatment wishes.\n**B. Naloxone without ventilatory support.** Assisted ventilation is needed immediately before naloxone restores adequate central respiratory drive. Do-not-resuscitate orders do not withhold temporary respiratory support during reversible medical emergencies.\n**C. Noninvasive ventilation without naloxone.** Noninvasive ventilation is unsafe when severe obtundation and recurrent aspiration impair airway protection.\n**D. Comfort measures, withhold reversal.** Withholding naloxone misinterprets a do-not-resuscitate order as declining all active medical treatments. His directive explicitly requests ongoing medical therapy for reversible complications like opioid toxicity.\n\nTrap: Equating a do-not-resuscitate order with comfort-only care wrongly withholds reversible overdose treatment.",
+    "explanation": "**Naloxone can reverse potentially fatal opioid overdose and is safe in older adults; COPD increases the risk of opioid-related death.** Reversal goes with support of breathing.\n\n**A. Naloxone and support.** This treats the overdose and its effects.\n**B. Naloxone alone.** He also needs support of breathing.\n**C. No naloxone.** This leaves a reversible cause untreated.\n**D. Comfort only.** His goals include medical treatment.\n\nReference · Hazzard 8e, Ch. 23, p. 326.",
     "ref": "Hazzard Ch 23 — SUBSTANCE USE AND DISORDERS",
     "images": [],
     "topic": 34,
@@ -155565,46 +155566,46 @@
     "chapterTitle": "Substance Use and Disorders",
     "sourceType": "Hazzard practice",
     "sourceChecked": {
-      "release": "v367",
-      "route": "full-treatment-r3",
-      "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed.",
+      "release": "v671",
+      "route": "fix70a-book-check",
+      "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 23",
       "locator": "p. 326",
       "outcome": "VERIFIED",
-      "changedAt": "2026-11-30T03:30:00+00:00"
+      "changedAt": "2026-12-12T22:40:00+02:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Naloxone plus ventilatory support.** Naloxone reverses morphine toxicity while ventilatory support corrects hypoxemia and hypercapnic acidosis (p. 326). Preparing airway protection addresses obtundation and aspiration risk while honoring his treatment wishes."
+          "body": ". Naloxone and support.** This treats the overdose and its effects."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Naloxone without ventilatory support.** Assisted ventilation is needed immediately before naloxone restores adequate central respiratory drive. Do-not-resuscitate orders do not withhold temporary respiratory support during reversible medical emergencies."
+          "body": ". Naloxone alone.** He also needs support of breathing."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Noninvasive ventilation without naloxone.** Noninvasive ventilation is unsafe when severe obtundation and recurrent aspiration impair airway protection."
+          "body": ". No naloxone.** This leaves a reversible cause untreated."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Comfort measures, withhold reversal.** Withholding naloxone misinterprets a do-not-resuscitate order as declining all active medical treatments. His directive explicitly requests ongoing medical therapy for reversible complications like opioid toxicity."
+          "body": ". Comfort only.** His goals include medical treatment."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Administer naloxone and ventilatory support because do-not-resuscitate status permits treating reversible overdose.** Do-not-resuscitate directives govern cardiopulmonary arrest and never prohibit reversing iatrogenic opioid toxicity when medical care is requested. Obtundation with recurrent aspiration also requires preparing airway protection.\n"
+        "text": "**Naloxone can reverse potentially fatal opioid overdose and is safe in older adults; COPD increases the risk of opioid-related death.** Reversal goes with support of breathing.\n"
       },
       {
         "options": [
@@ -155627,7 +155628,7 @@
         ]
       },
       {
-        "text": "\nTrap: Equating a do-not-resuscitate order with comfort-only care wrongly withholds reversible overdose treatment."
+        "text": "\nReference · Hazzard 8e, Ch. 23, p. 326."
       }
     ]
   },
@@ -156094,12 +156095,12 @@
     "id": "mcq-b270acb89ad159b7e92dcf32",
     "sourceIndex": 1841,
     "kind": "practice",
-    "q": "Which daily opioid dose threshold is cited for prescribing an intranasal naloxone kit and overdose prevention education to an older adult without concurrent benzodiazepine use?",
+    "q": "An older adult takes opioids without a benzodiazepine. Above what daily dose should a naloxone kit and overdose education be prescribed?",
     "o": [
-      "25 morphine milligram equivalents per day or more",
-      "50 morphine milligram equivalents per day or more",
-      "75 morphine milligram equivalents per day or more",
-      "100 morphine milligram equivalents per day or more"
+      "25 morphine milligram equivalents",
+      "50 morphine milligram equivalents",
+      "75 morphine milligram equivalents",
+      "100 morphine milligram equivalents"
     ],
     "c": 1,
     "accepted": [
@@ -156107,7 +156108,7 @@
     ],
     "t": "Hazzard",
     "content_changed": true,
-    "explanation": "**Daily opioid dosing of 50 morphine milligram equivalents or more warrants take-home naloxone.** Overdose education and intranasal naloxone are indicated at lower doses when patients have concurrent benzodiazepine use, COPD, or sleep apnea. Caregiver training ensures another person can administer rescue naloxone.\n\n**A. 25 MME daily or more.** Doses of 25 MME daily require naloxone only alongside additional overdose risk factors. Without benzodiazepines or pulmonary disease, 25 MME daily falls below the standalone threshold.\n**B. 50 MME daily or more.** Opioid dosing at 50 MME daily or higher warrants take-home intranasal naloxone (p. 326). Overdose prevention education for patients and caregivers accompanies this standalone dosing benchmark.\n**C. 75 MME daily or more.** Waiting until 75 MME daily misses older adults taking 50 to 74 MME.\n**D. 100 MME daily or more.** Waiting until 100 MME daily doubles the recommended 50 MME naloxone threshold. Older adults face substantial respiratory depression risk long before 100 MME per day.\n\nTrap: Confusing the 50 MME naloxone threshold with 100 MME high-dose caution limits.",
+    "explanation": "**Intranasal naloxone kits and overdose education should be prescribed for those at increased risk, such as people taking 50 morphine milligram equivalents a day or more, or any opioid with a benzodiazepine.**\n\n**A. 25.** This is below the stated threshold.\n**B. 50.** This is the threshold.\n**C. 75.** This is above the stated threshold.\n**D. 100.** This is above the stated threshold.\n\nReference · Hazzard 8e, Ch. 23, p. 326.",
     "ref": "Hazzard Ch 23 — SUBSTANCE USE AND DISORDERS",
     "images": [],
     "topic": 8,
@@ -156116,46 +156117,46 @@
     "chapterTitle": "Substance Use and Disorders",
     "sourceType": "Hazzard practice",
     "sourceChecked": {
-      "release": "v367",
-      "route": "full-treatment-r3",
-      "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed.",
+      "release": "v671",
+      "route": "fix70a-book-check",
+      "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 23",
       "locator": "p. 326",
       "outcome": "VERIFIED",
-      "changedAt": "2026-11-30T03:30:00+00:00"
+      "changedAt": "2026-12-12T22:40:00+02:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". 25 MME daily or more.** Doses of 25 MME daily require naloxone only alongside additional overdose risk factors. Without benzodiazepines or pulmonary disease, 25 MME daily falls below the standalone threshold."
+          "body": ". 25.** This is below the stated threshold."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". 50 MME daily or more.** Opioid dosing at 50 MME daily or higher warrants take-home intranasal naloxone (p. 326). Overdose prevention education for patients and caregivers accompanies this standalone dosing benchmark."
+          "body": ". 50.** This is the threshold."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". 75 MME daily or more.** Waiting until 75 MME daily misses older adults taking 50 to 74 MME."
+          "body": ". 75.** This is above the stated threshold."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". 100 MME daily or more.** Waiting until 100 MME daily doubles the recommended 50 MME naloxone threshold. Older adults face substantial respiratory depression risk long before 100 MME per day."
+          "body": ". 100.** This is above the stated threshold."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Daily opioid dosing of 50 morphine milligram equivalents or more warrants take-home naloxone.** Overdose education and intranasal naloxone are indicated at lower doses when patients have concurrent benzodiazepine use, COPD, or sleep apnea. Caregiver training ensures another person can administer rescue naloxone.\n"
+        "text": "**Intranasal naloxone kits and overdose education should be prescribed for those at increased risk, such as people taking 50 morphine milligram equivalents a day or more, or any opioid with a benzodiazepine.**\n"
       },
       {
         "options": [
@@ -156178,7 +156179,7 @@
         ]
       },
       {
-        "text": "\nTrap: Confusing the 50 MME naloxone threshold with 100 MME high-dose caution limits."
+        "text": "\nReference · Hazzard 8e, Ch. 23, p. 326."
       }
     ]
   },
@@ -164557,12 +164558,12 @@
     "id": "mcq-ce098211e4e11d13990ecb09",
     "sourceIndex": 1934,
     "kind": "practice",
-    "q": "An older adult with opioid use disorder is initiated on sublingual buprenorphine-naloxone. What is the specific purpose of including naloxone in this combination formulation?",
+    "q": "An older adult with opioid use disorder starts sublingual buprenorphine–naloxone. Why is naloxone included?",
     "o": [
-      "To provide sustained blockade of daily opioid cravings",
-      "To prolong the duration of sublingual buprenorphine",
-      "To prevent overdose when combined with benzodiazepines",
-      "To discourage injection misuse of the combination drug"
+      "To block daily cravings",
+      "To prolong buprenorphine's action",
+      "To prevent overdose with benzodiazepines",
+      "To discourage injection misuse"
     ],
     "c": 3,
     "accepted": [
@@ -164570,7 +164571,7 @@
     ],
     "t": "Hazzard",
     "content_changed": true,
-    "explanation": "**Naloxone in sublingual buprenorphine-naloxone exists solely to deter intravenous injection misuse.** Taken sublingually as prescribed, naloxone has minimal systemic absorption and preserves buprenorphine's therapeutic partial-agonist effect. If dissolved and injected, naloxone rapidly blocks opioid receptors and precipitates acute withdrawal.\n\n**A. Sustain blockade of daily cravings.** Buprenorphine reduces cravings through partial mu-opioid agonism rather than naloxone blockade.\n**B. Prolong sublingual buprenorphine duration.** Short-acting naloxone does not extend the pharmacokinetics or receptor duration of buprenorphine.\n**C. Prevent benzodiazepine overdose interactions.** Poorly absorbed sublingual naloxone cannot prevent fatal respiratory depression from sedative combinations.\n**D. Discourage injection misuse.** Naloxone deters parenteral abuse by precipitating immediate withdrawal if tablets are injected (pp. 325–326).\n\nTrap: Assuming sublingual naloxone blocks benzodiazepine sedation overlooks its poor oral and sublingual absorption.",
+    "explanation": "**Buprenorphine is a partial opioid agonist, and its most common formulation includes naloxone, which discourages injection.**\n\n**A. Block cravings.** Buprenorphine treats the disorder; naloxone has another purpose.\n**B. Prolong action.** This is not the purpose.\n**C. Prevent overdose.** This is not the purpose.\n**D. Discourage injection.** This is why naloxone is added.\n\nReference · Hazzard 8e, Ch. 23, p. 325, Table 23-4.",
     "ref": "Hazzard Ch 23 — SUBSTANCE USE AND DISORDERS",
     "images": [],
     "topic": 28,
@@ -164579,46 +164580,46 @@
     "chapterTitle": "Substance Use and Disorders",
     "sourceType": "Hazzard practice",
     "sourceChecked": {
-      "release": "v367",
-      "route": "full-treatment-r3",
-      "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed.",
-      "locator": "pp. 325–326, Table 23-4",
+      "release": "v671",
+      "route": "fix70a-book-check",
+      "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 23",
+      "locator": "p. 325, Table 23-4",
       "outcome": "VERIFIED",
-      "changedAt": "2026-11-30T03:30:00+00:00"
+      "changedAt": "2026-12-12T22:40:00+02:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Sustain blockade of daily cravings.** Buprenorphine reduces cravings through partial mu-opioid agonism rather than naloxone blockade."
+          "body": ". Block cravings.** Buprenorphine treats the disorder; naloxone has another purpose."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Prolong sublingual buprenorphine duration.** Short-acting naloxone does not extend the pharmacokinetics or receptor duration of buprenorphine."
+          "body": ". Prolong action.** This is not the purpose."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Prevent benzodiazepine overdose interactions.** Poorly absorbed sublingual naloxone cannot prevent fatal respiratory depression from sedative combinations."
+          "body": ". Prevent overdose.** This is not the purpose."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Discourage injection misuse.** Naloxone deters parenteral abuse by precipitating immediate withdrawal if tablets are injected (pp. 325–326)."
+          "body": ". Discourage injection.** This is why naloxone is added."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Naloxone in sublingual buprenorphine-naloxone exists solely to deter intravenous injection misuse.** Taken sublingually as prescribed, naloxone has minimal systemic absorption and preserves buprenorphine's therapeutic partial-agonist effect. If dissolved and injected, naloxone rapidly blocks opioid receptors and precipitates acute withdrawal.\n"
+        "text": "**Buprenorphine is a partial opioid agonist, and its most common formulation includes naloxone, which discourages injection.**\n"
       },
       {
         "options": [
@@ -164641,7 +164642,7 @@
         ]
       },
       {
-        "text": "\nTrap: Assuming sublingual naloxone blocks benzodiazepine sedation overlooks its poor oral and sublingual absorption."
+        "text": "\nReference · Hazzard 8e, Ch. 23, p. 325, Table 23-4."
       }
     ]
   },
@@ -356971,19 +356972,19 @@
     "id": "mcq-72d7ac9c79201deba0f69c4c",
     "sourceIndex": 6826,
     "kind": "practice",
-    "q": "Which feature most fundamentally distinguishes clinical assessment and care planning in a nursing home from traditional acute hospital or ambulatory medical care?",
+    "q": "A hospitalist starts working in a nursing home. What most distinguishes assessment and care planning there from hospital or office practice?",
     "o": [
-      "Diagnostic procedures generally have a lower risk-to-benefit ratio because residents remain under continuous monitoring",
-      "Complete prior hospital medical records and appointed legal surrogates are routinely available at admission",
-      "Medical care is one part of an interdisciplinary plan that crucially integrates direct-care staff such as nursing assistants",
-      "Goals of care are uniform across all residents and center strictly on curative disease treatment and discharge home"
+      "Procedures carry less risk because residents are watched",
+      "Full records and surrogates are usually available on admission",
+      "Medical care is one part of a team plan with nursing assistants",
+      "Goals are the same for each resident and center on cure"
     ],
     "c": 2,
     "accepted": [
       2
     ],
     "t": "Hazzard",
-    "explanation": "**Nursing home medical care is embedded within an interdisciplinary care-planning process in which hands-on direct-care workers (such as certified nursing assistants) play a crucial role.** Goals differ across short-stay rehabilitation, long-stay chronic care, and palliative subgroups, and records, capacity, and risk–benefit ratios pose major challenges.\n\n**A. Lower risk-to-benefit ratio for procedures.** Many diagnostic procedures and treatments in frail nursing home residents carry an unacceptably high risk–benefit ratio—for example, sedation for imaging or syncope from vasodilators (p. 223).\n**B. Complete records and appointed surrogates.** Medical records are frequently incomplete or unavailable across transitions, and previously expressed wishes or legal surrogates are often not established (p. 223).\n**C. Interdisciplinary care integrating direct-care staff.** Hazzard identifies as a fundamental difference that medical evaluation is one component of a multidisciplinary care plan in which the integral involvement of certified nursing assistants is crucial (pp. 221, 223).\n**D. Uniform curative goals.** Nursing home residents are highly heterogeneous across short-stay rehabilitation, long-stay chronic care, and terminally ill subgroups, requiring tailored person-centered goals (p. 222).\n\nSource: Hazzard 8e, Ch. 16, pp. 221–223, Tables 16-1 and 16-2.",
+    "explanation": "**In nursing homes, medical evaluation and treatment is one part of an interdisciplinary assessment and care-planning process, and the involvement of certified nursing assistants is crucial to high-quality care.**\n\n**A. Less risk.** This is not the distinguishing feature.\n**B. Full records.** This is not the distinguishing feature.\n**C. Team plan.** This is the key difference.\n**D. Uniform goals.** Goals are set with each resident.\n\nReference · Hazzard 8e, Ch. 16, pp. 221, 223.",
     "ref": "Hazzard Ch 16 — INSTITUTIONAL LONG-TERM AND POST-ACUTE CARE",
     "images": [],
     "topic": 35,
@@ -356992,46 +356993,46 @@
     "chapterTitle": "Institutional Long-Term and Post-Acute Care",
     "sourceType": "Hazzard practice",
     "sourceChecked": {
-      "release": "next20",
-      "route": "next20-audit-content-c9",
-      "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed.",
-      "locator": "pp. 221–223",
+      "release": "v671",
+      "route": "fix70a-book-check",
+      "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 16",
+      "locator": "p. 223",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-10T10:30:00+00:00"
+      "changedAt": "2026-12-12T22:40:00+02:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Lower risk-to-benefit ratio for procedures.** Many diagnostic procedures and treatments in frail nursing home residents carry an unacceptably high risk–benefit ratio—for example, sedation for imaging or syncope from vasodilators (p. 223)."
+          "body": ". Less risk.** This is not the distinguishing feature."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Complete records and appointed surrogates.** Medical records are frequently incomplete or unavailable across transitions, and previously expressed wishes or legal surrogates are often not established (p. 223)."
+          "body": ". Full records.** This is not the distinguishing feature."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Interdisciplinary care integrating direct-care staff.** Hazzard identifies as a fundamental difference that medical evaluation is one component of a multidisciplinary care plan in which the integral involvement of certified nursing assistants is crucial (pp. 221, 223)."
+          "body": ". Team plan.** This is the key difference."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Uniform curative goals.** Nursing home residents are highly heterogeneous across short-stay rehabilitation, long-stay chronic care, and terminally ill subgroups, requiring tailored person-centered goals (p. 222)."
+          "body": ". Uniform goals.** Goals are set with each resident."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Nursing home medical care is embedded within an interdisciplinary care-planning process in which hands-on direct-care workers (such as certified nursing assistants) play a crucial role.** Goals differ across short-stay rehabilitation, long-stay chronic care, and palliative subgroups, and records, capacity, and risk–benefit ratios pose major challenges.\n"
+        "text": "**In nursing homes, medical evaluation and treatment is one part of an interdisciplinary assessment and care-planning process, and the involvement of certified nursing assistants is crucial to high-quality care.**\n"
       },
       {
         "options": [
@@ -357054,7 +357055,7 @@
         ]
       },
       {
-        "text": "\nSource: Hazzard 8e, Ch. 16, pp. 221–223, Tables 16-1 and 16-2."
+        "text": "\nReference · Hazzard 8e, Ch. 16, pp. 221, 223."
       }
     ],
     "content_changed": true
@@ -357063,19 +357064,19 @@
     "id": "mcq-5f0ecdca4ba8002fa385f52f",
     "sourceIndex": 6827,
     "kind": "practice",
-    "q": "An 84-year-old woman with moderate dementia is transferred from an acute hospital to a post-acute nursing facility after hip fracture repair. Based on Chapter 16, approximately what proportion of nursing home residents experience an adverse event in the first 1–2 months after admission, and what proportion admitted from a hospital are readmitted within 30 days?",
+    "q": "An 84-year-old woman with dementia moves from hospital to a post-acute nursing facility after hip fracture repair. About what share of residents have an adverse event in the first 1 to 2 months, and what share admitted from hospital return within 30 days?",
     "o": [
-      "About 1 in 10 experience an early adverse event, and about 1 in 20 are readmitted within 30 days",
-      "About 1 in 2 experience an early adverse event, and about 1 in 2 are readmitted within 30 days",
-      "About 1 in 20 experience an early adverse event, and about 1 in 3 are readmitted within 30 days",
-      "About 1 in 3 experience an early adverse event, and about 1 in 5 are readmitted within 30 days"
+      "1 in 10 events; 1 in 20 readmitted",
+      "1 in 2 events; 1 in 2 readmitted",
+      "1 in 20 events; 1 in 3 readmitted",
+      "1 in 3 events; 1 in 5 readmitted"
     ],
     "c": 3,
     "accepted": [
       3
     ],
     "t": "Hazzard",
-    "explanation": "**Early post-admission adverse events affect roughly one in three nursing home residents, and about one in five residents admitted from a hospital are readmitted within 30 days.** Common adverse events include medication side effects, falls, electrolyte disturbances, and infections, making careful monitoring and transition management vital.\n\n**A. 1 in 10 adverse events and 1 in 20 readmissions.** Both figures substantially underestimate the burden reported in Chapter 16 (pp. 221, 230).\n**B. 1 in 2 for both metrics.** Half overstates both the 1-in-3 early adverse-event rate and the 1-in-5 30-day hospital readmission rate (pp. 221, 230).\n**C. 1 in 20 adverse events and 1 in 3 readmissions.** This reverses the relative magnitudes and misses both reported figures (pp. 221, 230).\n**D. 1 in 3 early adverse events and 1 in 5 30-day readmissions.** Hazzard notes that about one in three residents suffer an adverse event during the first 1–2 months after admission (p. 221) and about one in five admitted from a hospital are readmitted within 30 days (p. 230).\n\nSource: Hazzard 8e, Ch. 16, pp. 221, 230.",
+    "explanation": "**About one in three nursing-home residents suffer an adverse event in the first 1 to 2 months after admission, and about one in five admitted from a hospital are readmitted within 30 days.**\n\n**A. 1 in 10; 1 in 20.** Both figures are too low.\n**B. 1 in 2; 1 in 2.** Both figures are too high.\n**C. 1 in 20; 1 in 3.** The event rate is too low and readmission too high.\n**D. 1 in 3; 1 in 5.** Both figures are correct.\n\nReference · Hazzard 8e, Ch. 16, pp. 221, 230.",
     "ref": "Hazzard Ch 16 — INSTITUTIONAL LONG-TERM AND POST-ACUTE CARE",
     "images": [],
     "topic": 35,
@@ -357084,46 +357085,46 @@
     "chapterTitle": "Institutional Long-Term and Post-Acute Care",
     "sourceType": "Hazzard practice",
     "sourceChecked": {
-      "release": "next20",
-      "route": "next20-audit-content-c9",
-      "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed.",
+      "release": "v671",
+      "route": "fix70a-book-check",
+      "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 16",
       "locator": "pp. 221, 230",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-10T10:30:00+00:00"
+      "changedAt": "2026-12-12T22:40:00+02:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". 1 in 10 adverse events and 1 in 20 readmissions.** Both figures substantially underestimate the burden reported in Chapter 16 (pp. 221, 230)."
+          "body": ". 1 in 10; 1 in 20.** Both figures are too low."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". 1 in 2 for both metrics.** Half overstates both the 1-in-3 early adverse-event rate and the 1-in-5 30-day hospital readmission rate (pp. 221, 230)."
+          "body": ". 1 in 2; 1 in 2.** Both figures are too high."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". 1 in 20 adverse events and 1 in 3 readmissions.** This reverses the relative magnitudes and misses both reported figures (pp. 221, 230)."
+          "body": ". 1 in 20; 1 in 3.** The event rate is too low and readmission too high."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". 1 in 3 early adverse events and 1 in 5 30-day readmissions.** Hazzard notes that about one in three residents suffer an adverse event during the first 1–2 months after admission (p. 221) and about one in five admitted from a hospital are readmitted within 30 days (p. 230)."
+          "body": ". 1 in 3; 1 in 5.** Both figures are correct."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Early post-admission adverse events affect roughly one in three nursing home residents, and about one in five residents admitted from a hospital are readmitted within 30 days.** Common adverse events include medication side effects, falls, electrolyte disturbances, and infections, making careful monitoring and transition management vital.\n"
+        "text": "**About one in three nursing-home residents suffer an adverse event in the first 1 to 2 months after admission, and about one in five admitted from a hospital are readmitted within 30 days.**\n"
       },
       {
         "options": [
@@ -357146,7 +357147,7 @@
         ]
       },
       {
-        "text": "\nSource: Hazzard 8e, Ch. 16, pp. 221, 230."
+        "text": "\nReference · Hazzard 8e, Ch. 16, pp. 221, 230."
       }
     ],
     "content_changed": true
@@ -357155,19 +357156,19 @@
     "id": "mcq-8fc24ed906ff2d28f5ca68df",
     "sourceIndex": 6828,
     "kind": "practice",
-    "q": "A nursing home medical director wants to improve clinical documentation across routine visits, emergencies, and hospital transfers. Which documentation practice does Hazzard specifically recommend?",
+    "q": "A nursing-home medical director wants better documentation for routine visits, emergencies and transfers. What practice is recommended?",
     "o": [
-      "Maintain an updated clinical face sheet with proxy/advance directive status that travels with transfers, plus SOAP progress notes",
-      "Rely solely on free-text handwritten narrative entries rather than discrete electronic health record fields",
-      "Archive and remove older advance care planning notes once a resident's status stabilizes to declutter the medical record",
-      "Record brief 'stable' or 'no change' routine notes to save time, storing advance directives in separate administrative files"
+      "An updated face sheet with directive status, plus SOAP notes",
+      "Free-text handwritten notes instead of structured fields",
+      "Removing older advance care planning notes once stable",
+      "Brief 'stable' notes, with directives kept in separate files"
     ],
     "c": 0,
     "accepted": [
       0
     ],
     "t": "Hazzard",
-    "explanation": "**Hazzard recommends a centralized, regularly updated clinical face sheet—including proxy contacts and advance directives—sent on every hospital transfer, paired with concise SOAP progress notes.** Advance care planning discussions must be thoroughly documented and never removed from the medical record.\n\n**A. Clinical face sheet on transfers plus SOAP notes.** Hazzard recommends maintaining an updated clinical face sheet (with health status, proxy contacts, and treatment status) sent on transfers, using SOAP progress notes, and preserving advance care planning notes in the record (pp. 228–230).\n**B. Free-text handwritten notes over discrete EHR items.** Handwritten notes are often illegible or scanty, whereas discrete EHR items improve legibility and support quality improvement and research (p. 228).\n**C. Removing older advance care planning notes.** Notes documenting decision-making capacity and treatment-preference discussions should never be removed from the EHR or paper record (p. 228).\n**D. 'Stable' notes and separated directives.** Hazzard criticizes scanty notes like 'stable' or 'no change' and stresses keeping advance directives and proxy contacts readily accessible in one place in the medical record (p. 228).\n\nSource: Hazzard 8e, Ch. 16, pp. 228–230, Figure 16-2, Table 16-5.",
+    "explanation": "**Critical aspects of a resident's health status, including decision-making capacity, proxy and care-limiting orders, belong on a clinical face sheet, and the SOAP format suits routine progress notes.** Notes such as 'stable' or 'no change' are inadequate.\n\n**A. Face sheet and SOAP.** This is the recommended practice.\n**B. Free text.** Discrete structured items help documentation.\n**C. Remove old notes.** Directive information belongs on the face sheet.\n**D. Brief notes.** These are the inadequate notes the practice aims to replace.\n\nReference · Hazzard 8e, Ch. 16, pp. 228–230, Figure 16-2, Table 16-5.",
     "ref": "Hazzard Ch 16 — INSTITUTIONAL LONG-TERM AND POST-ACUTE CARE",
     "images": [],
     "topic": 35,
@@ -357176,46 +357177,46 @@
     "chapterTitle": "Institutional Long-Term and Post-Acute Care",
     "sourceType": "Hazzard practice",
     "sourceChecked": {
-      "release": "next20",
-      "route": "next20-audit-content-c9",
-      "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed.",
+      "release": "v671",
+      "route": "fix70a-book-check",
+      "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 16",
       "locator": "pp. 228–230",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-10T10:30:00+00:00"
+      "changedAt": "2026-12-12T22:40:00+02:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Clinical face sheet on transfers plus SOAP notes.** Hazzard recommends maintaining an updated clinical face sheet (with health status, proxy contacts, and treatment status) sent on transfers, using SOAP progress notes, and preserving advance care planning notes in the record (pp. 228–230)."
+          "body": ". Face sheet and SOAP.** This is the recommended practice."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Free-text handwritten notes over discrete EHR items.** Handwritten notes are often illegible or scanty, whereas discrete EHR items improve legibility and support quality improvement and research (p. 228)."
+          "body": ". Free text.** Discrete structured items help documentation."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Removing older advance care planning notes.** Notes documenting decision-making capacity and treatment-preference discussions should never be removed from the EHR or paper record (p. 228)."
+          "body": ". Remove old notes.** Directive information belongs on the face sheet."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". 'Stable' notes and separated directives.** Hazzard criticizes scanty notes like 'stable' or 'no change' and stresses keeping advance directives and proxy contacts readily accessible in one place in the medical record (p. 228)."
+          "body": ". Brief notes.** These are the inadequate notes the practice aims to replace."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Hazzard recommends a centralized, regularly updated clinical face sheet—including proxy contacts and advance directives—sent on every hospital transfer, paired with concise SOAP progress notes.** Advance care planning discussions must be thoroughly documented and never removed from the medical record.\n"
+        "text": "**Critical aspects of a resident's health status, including decision-making capacity, proxy and care-limiting orders, belong on a clinical face sheet, and the SOAP format suits routine progress notes.** Notes such as 'stable' or 'no change' are inadequate.\n"
       },
       {
         "options": [
@@ -357238,7 +357239,7 @@
         ]
       },
       {
-        "text": "\nSource: Hazzard 8e, Ch. 16, pp. 228–230, Figure 16-2, Table 16-5."
+        "text": "\nReference · Hazzard 8e, Ch. 16, pp. 228–230, Figure 16-2, Table 16-5."
       }
     ],
     "content_changed": true
@@ -357247,19 +357248,19 @@
     "id": "mcq-7eb0b7c7e909bca73f1bcf0a",
     "sourceIndex": 6829,
     "kind": "practice",
-    "q": "A 91-year-old long-stay nursing home resident with end-stage dementia and severe dysphagia has an estimated life expectancy of less than 6 months. How should the clinical team apply the screening and preventive practices listed for long-stay nursing home residents?",
+    "q": "A 91-year-old long-stay resident with end-stage dementia and severe dysphagia has a life expectancy under 6 months. How should screening and preventive practices be applied?",
     "o": [
-      "Apply every annual preventive screening uniformly so the facility meets standard quality-indicator benchmarks",
-      "Tailor preventive practices individually and omit screenings whose time to benefit exceeds the resident's life expectancy",
-      "Limit preventive interventions strictly to short-stay post-acute rehabilitation residents returning home",
-      "Defer all preventive decisions to hospital emergency physicians during the resident's next acute admission"
+      "Apply every annual screen to meet quality benchmarks",
+      "Tailor them, omitting screens with too long a time to benefit",
+      "Limit prevention to short-stay rehabilitation residents",
+      "Leave prevention to emergency physicians at the next admission"
     ],
     "c": 1,
     "accepted": [
       1
     ],
     "t": "Hazzard",
-    "explanation": "**Screening and preventive practices in nursing homes must be individualized to prognosis and goals of care.** Hazzard emphasizes that annual screening examinations are inappropriate for long-stay residents with end-stage dementia or life-limiting illness when time to benefit exceeds life expectancy.\n\n**A. Uniform annual screening for all residents.** Hazzard explicitly notes that not all preventive practices are relevant for every resident and must be tailored individually (p. 228).\n**B. Individualized care omitting screens exceeding life expectancy.** Annual screening exams are inappropriate for residents with end-stage dementia or life-limiting illness when time to benefit exceeds life expectancy (pp. 221, 228).\n**C. Limiting prevention to short-stay residents.** Many annual screening exams are actually inappropriate for short-stay residents, whereas selected health-maintenance measures are relevant for many long-stay residents (p. 228).\n**D. Deferring prevention to emergency physicians.** Preventive care should be proactively tailored and integrated into routine nursing home care by the primary team and advanced practitioners (pp. 228, 230).\n\nSource: Hazzard 8e, Ch. 16, pp. 221, 228, Table 16-6.",
+    "explanation": "**Screening and preventive practices are relevant for many residents but may be inappropriate for those with life-limiting illness, in whom the time to benefit exceeds life expectancy or the burdens outweigh the benefits.**\n\n**A. Every screen.** Not all recommendations fit every resident.\n**B. Tailor.** This is how they are applied.\n**C. Short-stay only.** Prevention is relevant to many long-stay residents.\n**D. Leave to others.** Planning belongs to the nursing-home team.\n\nReference · Hazzard 8e, Ch. 16, pp. 221, 232.",
     "ref": "Hazzard Ch 16 — INSTITUTIONAL LONG-TERM AND POST-ACUTE CARE",
     "images": [],
     "topic": 35,
@@ -357268,46 +357269,46 @@
     "chapterTitle": "Institutional Long-Term and Post-Acute Care",
     "sourceType": "Hazzard practice",
     "sourceChecked": {
-      "release": "next20",
-      "route": "next20-audit-content-c9",
-      "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed.",
-      "locator": "pp. 221, 228",
+      "release": "v671",
+      "route": "fix70a-book-check",
+      "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 16",
+      "locator": "p. 232",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-10T10:30:00+00:00"
+      "changedAt": "2026-12-12T22:40:00+02:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Uniform annual screening for all residents.** Hazzard explicitly notes that not all preventive practices are relevant for every resident and must be tailored individually (p. 228)."
+          "body": ". Every screen.** Not all recommendations fit every resident."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Individualized care omitting screens exceeding life expectancy.** Annual screening exams are inappropriate for residents with end-stage dementia or life-limiting illness when time to benefit exceeds life expectancy (pp. 221, 228)."
+          "body": ". Tailor.** This is how they are applied."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Limiting prevention to short-stay residents.** Many annual screening exams are actually inappropriate for short-stay residents, whereas selected health-maintenance measures are relevant for many long-stay residents (p. 228)."
+          "body": ". Short-stay only.** Prevention is relevant to many long-stay residents."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Deferring prevention to emergency physicians.** Preventive care should be proactively tailored and integrated into routine nursing home care by the primary team and advanced practitioners (pp. 228, 230)."
+          "body": ". Leave to others.** Planning belongs to the nursing-home team."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Screening and preventive practices in nursing homes must be individualized to prognosis and goals of care.** Hazzard emphasizes that annual screening examinations are inappropriate for long-stay residents with end-stage dementia or life-limiting illness when time to benefit exceeds life expectancy.\n"
+        "text": "**Screening and preventive practices are relevant for many residents but may be inappropriate for those with life-limiting illness, in whom the time to benefit exceeds life expectancy or the burdens outweigh the benefits.**\n"
       },
       {
         "options": [
@@ -357330,7 +357331,7 @@
         ]
       },
       {
-        "text": "\nSource: Hazzard 8e, Ch. 16, pp. 221, 228, Table 16-6."
+        "text": "\nReference · Hazzard 8e, Ch. 16, pp. 221, 232."
       }
     ],
     "content_changed": true
@@ -357339,19 +357340,19 @@
     "id": "mcq-464ad7ab0c11c64e93671e57",
     "sourceIndex": 6830,
     "kind": "practice",
-    "q": "An 86-year-old long-stay nursing home resident develops mild fever, productive cough, and stable vital signs. The facility has trained nursing staff able to administer intravenous therapy and an onsite nurse practitioner for follow-up. According to Hazzard's discussion of the nursing home–hospital interface and the INTERACT program, which approach is most appropriate?",
+    "q": "An 86-year-old long-stay resident has mild fever, a productive cough and stable vital signs. Staff can give IV therapy, and a nurse practitioner is on site. What is the best approach?",
     "o": [
-      "Rely exclusively on telephone orders from an off-site physician without structured clinical care paths",
-      "Transfer immediately to the emergency department because acute pneumonia always requires inpatient hospital evaluation",
-      "Manage onsite with structured assessment and close follow-up when safe, feasible, and aligned with resident goals",
-      "Withhold diagnostic evaluation until the attending physician's routine monthly rounds unless hypoxia develops"
+      "Telephone orders from an off-site doctor without care paths",
+      "Immediate transfer, since pneumonia needs a hospital",
+      "Treatment on site with structured assessment and close follow-up",
+      "No workup until routine monthly rounds unless hypoxia develops"
     ],
     "c": 2,
     "accepted": [
       2
     ],
     "t": "Hazzard",
-    "explanation": "**Hospital transfer carries high iatrogenic risk (deconditioning, delirium, infections, pressure ulcers), so stable acute conditions can often be managed safely inside a capable nursing home.** Collaborative physician–nurse practitioner care and INTERACT care paths enable early onsite evaluation and reduce avoidable transfers.\n\n**A. Telephone-only orders without care paths.** Hazzard highlights telephone-only assessment by off-site physicians as a weakness of traditional care, whereas onsite advanced practitioners using INTERACT care paths improve early detection and outcomes (pp. 224, 230, 233).\n**B. Automatic ED transfer for all pneumonia.** Hospital transfers are disruptive and hazardous—especially in dementia—and Hazzard explicitly cites pneumonia and heart failure as conditions that may be managed onsite without transfer when safe and feasible (pp. 230–233).\n**C. Safe onsite management aligned with capabilities and goals.** When facility staff have training/resources for IV therapy and an advanced practitioner can perform onsite follow-up, managing an otherwise stable resident in the nursing home avoids hospital iatrogenesis (pp. 230–233).\n**D. Waiting for monthly rounds.** Acute changes in condition require prompt onsite assessment and early treatment before they worsen into emergencies requiring hospitalization (pp. 230, 233).\n\nSource: Hazzard 8e, Ch. 16, pp. 224, 228, 230–233, Figure 16-3.",
+    "explanation": "**If the facility can give intravenous therapy and a nurse practitioner or physician assistant can follow up, a stable resident with acute infection may be best managed in the nursing home; INTERACT care paths support assessment of acute changes.**\n\n**A. Telephone orders.** Structured assessment is preferred.\n**B. Transfer.** Hospital transfer carries iatrogenic risks and is not required.\n**C. On-site care.** This fits his stability and the facility's resources.\n**D. Wait for rounds.** Acute changes need prompt assessment.\n\nReference · Hazzard 8e, Ch. 16, pp. 230, 232.",
     "ref": "Hazzard Ch 16 — INSTITUTIONAL LONG-TERM AND POST-ACUTE CARE",
     "images": [],
     "topic": 35,
@@ -357360,46 +357361,46 @@
     "chapterTitle": "Institutional Long-Term and Post-Acute Care",
     "sourceType": "Hazzard practice",
     "sourceChecked": {
-      "release": "next20",
-      "route": "next20-audit-content-c9",
-      "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed.",
-      "locator": "pp. 224, 228, 230–233",
+      "release": "v671",
+      "route": "fix70a-book-check",
+      "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 16",
+      "locator": "pp. 230, 232",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-10T10:30:00+00:00"
+      "changedAt": "2026-12-12T22:40:00+02:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Telephone-only orders without care paths.** Hazzard highlights telephone-only assessment by off-site physicians as a weakness of traditional care, whereas onsite advanced practitioners using INTERACT care paths improve early detection and outcomes (pp. 224, 230, 233)."
+          "body": ". Telephone orders.** Structured assessment is preferred."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Automatic ED transfer for all pneumonia.** Hospital transfers are disruptive and hazardous—especially in dementia—and Hazzard explicitly cites pneumonia and heart failure as conditions that may be managed onsite without transfer when safe and feasible (pp. 230–233)."
+          "body": ". Transfer.** Hospital transfer carries iatrogenic risks and is not required."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Safe onsite management aligned with capabilities and goals.** When facility staff have training/resources for IV therapy and an advanced practitioner can perform onsite follow-up, managing an otherwise stable resident in the nursing home avoids hospital iatrogenesis (pp. 230–233)."
+          "body": ". On-site care.** This fits his stability and the facility's resources."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Waiting for monthly rounds.** Acute changes in condition require prompt onsite assessment and early treatment before they worsen into emergencies requiring hospitalization (pp. 230, 233)."
+          "body": ". Wait for rounds.** Acute changes need prompt assessment."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Hospital transfer carries high iatrogenic risk (deconditioning, delirium, infections, pressure ulcers), so stable acute conditions can often be managed safely inside a capable nursing home.** Collaborative physician–nurse practitioner care and INTERACT care paths enable early onsite evaluation and reduce avoidable transfers.\n"
+        "text": "**If the facility can give intravenous therapy and a nurse practitioner or physician assistant can follow up, a stable resident with acute infection may be best managed in the nursing home; INTERACT care paths support assessment of acute changes.**\n"
       },
       {
         "options": [
@@ -357422,7 +357423,7 @@
         ]
       },
       {
-        "text": "\nSource: Hazzard 8e, Ch. 16, pp. 224, 228, 230–233, Figure 16-3."
+        "text": "\nReference · Hazzard 8e, Ch. 16, pp. 230, 232."
       }
     ],
     "content_changed": true
@@ -357431,19 +357432,19 @@
     "id": "mcq-06d89f211c3e755b5cfbf2ae",
     "sourceIndex": 6831,
     "kind": "practice",
-    "q": "Why does Hazzard emphasize that transferring a nursing home resident with dementia to an acute care hospital is particularly hazardous?",
+    "q": "A nursing-home resident with dementia develops an acute illness, and hospital transfer is being considered. What makes transfer especially hazardous for her?",
     "o": [
-      "Acute hospitals routinely discontinue advance directives and prohibit family participation in care decisions",
-      "Hospital laboratories lack rapid turnaround needed to diagnose common acute geriatric infections",
-      "Short-stay hospital admissions permanently disqualify residents from returning to their original nursing facility",
-      "Immobility-related iatrogenesis—deconditioning, delirium, ulcers, catheters, and infections—is highly prevalent"
+      "Hospitals set aside directives and exclude family",
+      "Hospital laboratories are too slow for common infections",
+      "A short admission bars return to the same home",
+      "Immobility harms such as deconditioning and delirium"
     ],
     "c": 3,
     "accepted": [
       3
     ],
     "t": "Hazzard",
-    "explanation": "**Acute hospitalization exposes frail nursing home residents—especially those with dementia—to acute mental status changes and immobility-driven iatrogenic harms.** These include deconditioning with loss of ambulation or transfers, hospital-acquired infections, incontinence and catheters, polypharmacy/adverse drug events, delirium, and pressure ulcers.\n\n**A. Hospitals prohibiting family involvement.** Hazzard's warning about hospitalization hazards focuses on clinical disruption and iatrogenic morbidity rather than hospitals prohibiting family involvement (p. 230).\n**B. Lack of rapid hospital labs.** Lack of rapid laboratory and radiologic access is a limitation of many nursing homes—which drives ED transfers—not of acute care hospitals (p. 225).\n**C. Permanent disqualification from returning.** Residents frequently transfer back and forth between nursing homes and acute hospitals (about 1 in 5 readmitted within 30 days) rather than being barred from returning (p. 230).\n**D. Immobility-related iatrogenesis and delirium.** Hazzard specifically lists deconditioning, hospital-acquired infections, incontinence/catheters, polypharmacy/adverse drug effects, delirium, and pressure ulcers as the most prevalent iatrogenic harms of acute transfer (p. 230).\n\nSource: Hazzard 8e, Ch. 16, p. 230.",
+    "explanation": "**Transfer to hospital is especially hazardous for residents with dementia: beyond the acute illness, they face acute mental status changes and iatrogenic problems, most related to immobility, including deconditioning, hospital-acquired infection and catheter use.**\n\n**A. Directives set aside.** This is not the stated hazard.\n**B. Slow laboratories.** This is not the stated hazard.\n**C. Barred return.** This is not the stated hazard.\n**D. Immobility harms.** These are the main hazards.\n\nReference · Hazzard 8e, Ch. 16, p. 230.",
     "ref": "Hazzard Ch 16 — INSTITUTIONAL LONG-TERM AND POST-ACUTE CARE",
     "images": [],
     "topic": 35,
@@ -357452,46 +357453,46 @@
     "chapterTitle": "Institutional Long-Term and Post-Acute Care",
     "sourceType": "Hazzard practice",
     "sourceChecked": {
-      "release": "next20",
-      "route": "next20-audit-content-c9",
-      "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed.",
+      "release": "v671",
+      "route": "fix70a-book-check",
+      "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 16",
       "locator": "p. 230",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-10T10:30:00+00:00"
+      "changedAt": "2026-12-12T22:40:00+02:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Hospitals prohibiting family involvement.** Hazzard's warning about hospitalization hazards focuses on clinical disruption and iatrogenic morbidity rather than hospitals prohibiting family involvement (p. 230)."
+          "body": ". Directives set aside.** This is not the stated hazard."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Lack of rapid hospital labs.** Lack of rapid laboratory and radiologic access is a limitation of many nursing homes—which drives ED transfers—not of acute care hospitals (p. 225)."
+          "body": ". Slow laboratories.** This is not the stated hazard."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Permanent disqualification from returning.** Residents frequently transfer back and forth between nursing homes and acute hospitals (about 1 in 5 readmitted within 30 days) rather than being barred from returning (p. 230)."
+          "body": ". Barred return.** This is not the stated hazard."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Immobility-related iatrogenesis and delirium.** Hazzard specifically lists deconditioning, hospital-acquired infections, incontinence/catheters, polypharmacy/adverse drug effects, delirium, and pressure ulcers as the most prevalent iatrogenic harms of acute transfer (p. 230)."
+          "body": ". Immobility harms.** These are the main hazards."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Acute hospitalization exposes frail nursing home residents—especially those with dementia—to acute mental status changes and immobility-driven iatrogenic harms.** These include deconditioning with loss of ambulation or transfers, hospital-acquired infections, incontinence and catheters, polypharmacy/adverse drug events, delirium, and pressure ulcers.\n"
+        "text": "**Transfer to hospital is especially hazardous for residents with dementia: beyond the acute illness, they face acute mental status changes and iatrogenic problems, most related to immobility, including deconditioning, hospital-acquired infection and catheter use.**\n"
       },
       {
         "options": [
@@ -357514,7 +357515,7 @@
         ]
       },
       {
-        "text": "\nSource: Hazzard 8e, Ch. 16, p. 230."
+        "text": "\nReference · Hazzard 8e, Ch. 16, p. 230."
       }
     ],
     "content_changed": true
@@ -357523,19 +357524,19 @@
     "id": "mcq-5d20767208837ba0b373d271",
     "sourceIndex": 6832,
     "kind": "practice",
-    "q": "Reflecting on lessons from the COVID-19 pandemic in nursing homes, which combination of enduring clinical reforms does Hazzard highlight alongside infection-prevention staffing and telemedicine?",
+    "q": "Which lasting reforms in nursing-home care were highlighted after the COVID-19 pandemic, alongside infection prevention and telemedicine?",
     "o": [
-      "Renewed focus on deprescribing unnecessary drugs and proactive advance directives extending beyond DNR to Do Not Hospitalize",
-      "Routine transfer of all febrile nursing home residents to acute hospitals and suspension of interdisciplinary rounds",
-      "Eliminating ethics committees in favor of unilateral physician treatment orders during infectious outbreaks",
-      "Expanding facility size into larger hospital-like wards while combining short-stay and long-stay units together"
+      "Deprescribing and directives that include Do Not Hospitalize",
+      "Routine transfer of febrile residents and fewer team rounds",
+      "Ending ethics committees in favor of physician orders",
+      "Larger hospital-like wards mixing short and long stays"
     ],
     "c": 0,
     "accepted": [
       0
     ],
     "t": "Hazzard",
-    "explanation": "**Post-pandemic nursing home reforms emphasize infection preventionists, telemedicine, deprescribing, and proactive Do Not Hospitalize discussions.** Deprescribing reduces both adverse drug events and unnecessary staff-resident contacts, while advance care planning beyond DNR prevents burdensome transfers in rapidly deteriorating life-limiting illness.\n\n**A. Deprescribing and proactive Do Not Hospitalize directives.** Hazzard highlights renewed deprescribing (reducing harms, costs, and unnecessary contacts) and proactive advance care planning beyond DNR to include Do Not Hospitalize orders (p. 235).\n**B. Routine hospital transfer for all febrile residents.** Chapter 16 explicitly calls for further efforts to reduce unnecessary ED visits and hospitalizations given infection risks (p. 234).\n**C. Eliminating ethics committees.** Hazzard encourages nursing homes to develop or participate in ethics committees for staff education, policy monitoring, and difficult consultations (p. 234).\n**D. Larger hospital-like combined wards.** Hazzard instead highlights evolving toward smaller, more homelike facilities and considering separating some short-stay and long-stay populations (p. 235).\n\nSource: Hazzard 8e, Ch. 16, pp. 234–235.",
+    "explanation": "**Enduring changes include infection control oversight, telemedicine, fewer unnecessary hospital transfers, renewed deprescribing, and advance directive discussions beyond Do Not Resuscitate to Do Not Hospitalize.** Smaller, more homelike facilities are also expected.\n\n**A. Deprescribing and directives.** These were highlighted.\n**B. Routine transfer.** The aim is fewer unnecessary transfers.\n**C. No ethics committees.** Ethics committees are encouraged.\n**D. Larger wards.** Facilities are expected to become smaller and to separate short and long stays.\n\nReference · Hazzard 8e, Ch. 16, pp. 234–235.",
     "ref": "Hazzard Ch 16 — INSTITUTIONAL LONG-TERM AND POST-ACUTE CARE",
     "images": [],
     "topic": 35,
@@ -357544,46 +357545,46 @@
     "chapterTitle": "Institutional Long-Term and Post-Acute Care",
     "sourceType": "Hazzard practice",
     "sourceChecked": {
-      "release": "next20",
-      "route": "next20-audit-content-c9",
-      "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed.",
+      "release": "v671",
+      "route": "fix70a-book-check",
+      "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 16",
       "locator": "pp. 234–235",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-10T10:30:00+00:00"
+      "changedAt": "2026-12-12T22:40:00+02:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Deprescribing and proactive Do Not Hospitalize directives.** Hazzard highlights renewed deprescribing (reducing harms, costs, and unnecessary contacts) and proactive advance care planning beyond DNR to include Do Not Hospitalize orders (p. 235)."
+          "body": ". Deprescribing and directives.** These were highlighted."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Routine hospital transfer for all febrile residents.** Chapter 16 explicitly calls for further efforts to reduce unnecessary ED visits and hospitalizations given infection risks (p. 234)."
+          "body": ". Routine transfer.** The aim is fewer unnecessary transfers."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Eliminating ethics committees.** Hazzard encourages nursing homes to develop or participate in ethics committees for staff education, policy monitoring, and difficult consultations (p. 234)."
+          "body": ". No ethics committees.** Ethics committees are encouraged."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Larger hospital-like combined wards.** Hazzard instead highlights evolving toward smaller, more homelike facilities and considering separating some short-stay and long-stay populations (p. 235)."
+          "body": ". Larger wards.** Facilities are expected to become smaller and to separate short and long stays."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Post-pandemic nursing home reforms emphasize infection preventionists, telemedicine, deprescribing, and proactive Do Not Hospitalize discussions.** Deprescribing reduces both adverse drug events and unnecessary staff-resident contacts, while advance care planning beyond DNR prevents burdensome transfers in rapidly deteriorating life-limiting illness.\n"
+        "text": "**Enduring changes include infection control oversight, telemedicine, fewer unnecessary hospital transfers, renewed deprescribing, and advance directive discussions beyond Do Not Resuscitate to Do Not Hospitalize.** Smaller, more homelike facilities are also expected.\n"
       },
       {
         "options": [
@@ -357606,7 +357607,7 @@
         ]
       },
       {
-        "text": "\nSource: Hazzard 8e, Ch. 16, pp. 234–235."
+        "text": "\nReference · Hazzard 8e, Ch. 16, pp. 234–235."
       }
     ],
     "content_changed": true
