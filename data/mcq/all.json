@@ -61891,7 +61891,7 @@
     "id": "mcq-715434ad78cb9ea84664947f",
     "sourceIndex": 817,
     "kind": "practice",
-    "q": "A 78-year-old man has resected stage II NSCLC, ECOG performance status 1, and serum creatinine above his baseline. Which issue is most important when discussing platinum-based adjuvant chemotherapy?",
+    "q": "A 78-year-old man has resected stage II NSCLC, an ECOG performance status of 1 and a serum creatinine above his baseline. Which issue matters most when discussing platinum-based adjuvant chemotherapy?",
     "o": [
       "Postoperative renal impairment predicts greater benefit from cisplatin",
       "Renal impairment limits cisplatin tolerance while carboplatin data are sparse",
@@ -61903,7 +61903,7 @@
       1
     ],
     "t": "Hazzard",
-    "explanation": "**Renal impairment limits cisplatin tolerance while prospective adjuvant carboplatin evidence remains sparse.** Adjuvant cisplatin improves survival in resected stage II NSCLC, yet trials mostly enrolled younger patients without renal dysfunction. Clinicians may still substitute carboplatin when cisplatin is contraindicated in selected fit older adults.\n\n**A. Renal impairment increases cisplatin benefit.** Reduced kidney function raises cisplatin nephrotoxicity risk rather than improving antitumor efficacy. Elevated creatinine is a relative contraindication to cisplatin rather than a favorable predictor.\n**B. Cisplatin limits and sparse carboplatin.** Elevated creatinine limits safe cisplatin dosing while phase III carboplatin adjuvant evidence stays limited (p. 1426).\n**C. Lobectomy eliminates chemotherapy need.** Stage II NSCLC carries high micrometastatic relapse risk despite margin-negative surgical resection. Omitting adjuvant chemotherapy applies to low-risk stage IA disease rather than stage II.\n**D. ECOG 1 precludes platinum therapy.** ECOG performance status 1 reflects preserved functional reserve compatible with adjuvant platinum therapy. Adjuvant chemotherapy detriment in LACE occurred at ECOG 2 rather than ECOG 1.\n\nTrap: Age 78 or ECOG 1 alone never precludes adjuvant therapy in fit patients.",
+    "explanation": "**The adjuvant trials used cisplatin and largely excluded older patients.** Cisplatin-based doublets improved survival in stage II NSCLC, but the trials enrolled patients with a median age of 60 to 65 and cisplatin is harder to tolerate with age- or comorbidity-related renal dysfunction; large trials of carboplatin-based regimens remain sparse.\n\n**A. Renal impairment, more benefit.** Renal dysfunction makes cisplatin harder to tolerate.\n**B. Cisplatin limited, carboplatin data sparse.** This is the central issue for him.\n**C. Lobectomy removes the benefit.** Stage II patients are the most likely to benefit from adjuvant chemotherapy.\n**D. ECOG 1 rules it out.** Benefit remains for older adults with good PS who have recovered from surgery.\n\nReference · Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 91, p. 1426",
     "ref": "Hazzard Ch 91 — LUNG CANCER",
     "images": [],
     "topic": 26,
@@ -61912,46 +61912,46 @@
     "chapterTitle": "LUNG CANCER",
     "sourceType": "Hazzard practice",
     "sourceChecked": {
-      "release": "v367",
-      "route": "full-treatment-r3",
+      "release": "v670",
+      "route": "fix70c-source-review",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed.",
       "locator": "p. 1426",
       "outcome": "VERIFIED",
-      "changedAt": "2026-11-30T03:30:00+00:00"
+      "changedAt": "2026-12-12T23:23:46+02:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Renal impairment increases cisplatin benefit.** Reduced kidney function raises cisplatin nephrotoxicity risk rather than improving antitumor efficacy. Elevated creatinine is a relative contraindication to cisplatin rather than a favorable predictor."
+          "body": ". Renal impairment, more benefit.** Renal dysfunction makes cisplatin harder to tolerate."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Cisplatin limits and sparse carboplatin.** Elevated creatinine limits safe cisplatin dosing while phase III carboplatin adjuvant evidence stays limited (p. 1426)."
+          "body": ". Cisplatin limited, carboplatin data sparse.** This is the central issue for him."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Lobectomy eliminates chemotherapy need.** Stage II NSCLC carries high micrometastatic relapse risk despite margin-negative surgical resection. Omitting adjuvant chemotherapy applies to low-risk stage IA disease rather than stage II."
+          "body": ". Lobectomy removes the benefit.** Stage II patients are the most likely to benefit from adjuvant chemotherapy."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". ECOG 1 precludes platinum therapy.** ECOG performance status 1 reflects preserved functional reserve compatible with adjuvant platinum therapy. Adjuvant chemotherapy detriment in LACE occurred at ECOG 2 rather than ECOG 1."
+          "body": ". ECOG 1 rules it out.** Benefit remains for older adults with good PS who have recovered from surgery."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Renal impairment limits cisplatin tolerance while prospective adjuvant carboplatin evidence remains sparse.** Adjuvant cisplatin improves survival in resected stage II NSCLC, yet trials mostly enrolled younger patients without renal dysfunction. Clinicians may still substitute carboplatin when cisplatin is contraindicated in selected fit older adults.\n"
+        "text": "**The adjuvant trials used cisplatin and largely excluded older patients.** Cisplatin-based doublets improved survival in stage II NSCLC, but the trials enrolled patients with a median age of 60 to 65 and cisplatin is harder to tolerate with age- or comorbidity-related renal dysfunction; large trials of carboplatin-based regimens remain sparse.\n"
       },
       {
         "options": [
@@ -61974,7 +61974,7 @@
         ]
       },
       {
-        "text": "\nTrap: Age 78 or ECOG 1 alone never precludes adjuvant therapy in fit patients."
+        "text": "\nReference · Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 91, p. 1426"
       }
     ],
     "content_changed": true
@@ -61995,7 +61995,7 @@
       1
     ],
     "t": "Hazzard",
-    "explanation": "**SBRT delivers focused ablative radiation to inoperable stage I lung tumors over few fractions.** Typically given in 3 to 5 fractions, SBRT achieves over 92% local control with limited toxicity. Prospective trials in medically inoperable patients report 3-year overall survival of 56% to 60%.\n\n**A. Conventionally fractionated thoracic radiotherapy.** Conventional radiotherapy exposes wider normal lung tissue and yields poor 3-year survival. Clinicians use conventional fractionation only when tumor size or location precludes ablative SBRT.\n**B. Stereotactic body radiotherapy.** SBRT delivers focused ablative doses to peripheral stage I tumors over few fractions (p. 1425).\n**C. Palliative whole-lung radiotherapy.** Whole-lung radiation is nonablative and risks severe pneumonitis in COPD. Localized stage I lung cancer warrants curative-intent focal therapy instead.\n**D. Preoperative chemoradiation and surgery.** Severe COPD precludes surgery, and stage I tumors require no preoperative chemoradiation.\n\nTrap: Severe COPD rules out surgery, not curative-intent ablative radiotherapy with SBRT.",
+    "explanation": "**SBRT delivers focused, ablative radiation to the primary tumor over a few fractions with lower toxicity than conventional radiation.** In medically inoperable patients, prospective trials showed local control above 92%, and 3-year survival of 56% to 60%, against 20% to 35% historically with conventional radiation or observation.\n\n**A. Conventional radiotherapy.** Conventional radiation is given over many fractions with worse outcomes.\n**B. SBRT.** SBRT gives focused ablative doses in a few fractions.\n**C. Whole-lung radiation.** Whole-lung radiation is not curative treatment for a stage I tumor.\n**D. Chemoradiation then surgery.** She cannot have surgery.\n\nReference · Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 91, p. 1425",
     "ref": "Hazzard 8e (marked) · p. 1425",
     "images": [],
     "topic": 26,
@@ -62006,12 +62006,12 @@
     "topics": [],
     "label": "Source: Hazzard 8e (marked) · p. 1425",
     "sourceChecked": {
-      "release": "v367",
-      "route": "full-treatment-r3",
+      "release": "v670",
+      "route": "fix70c-source-review",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed.",
       "locator": "p. 1425",
       "outcome": "VERIFIED",
-      "changedAt": "2026-11-30T03:30:00+00:00"
+      "changedAt": "2026-12-12T23:23:46+02:00"
     },
     "content_changed": true,
     "optionRationales": [
@@ -62019,34 +62019,34 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Conventionally fractionated thoracic radiotherapy.** Conventional radiotherapy exposes wider normal lung tissue and yields poor 3-year survival. Clinicians use conventional fractionation only when tumor size or location precludes ablative SBRT."
+          "body": ". Conventional radiotherapy.** Conventional radiation is given over many fractions with worse outcomes."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Stereotactic body radiotherapy.** SBRT delivers focused ablative doses to peripheral stage I tumors over few fractions (p. 1425)."
+          "body": ". SBRT.** SBRT gives focused ablative doses in a few fractions."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Palliative whole-lung radiotherapy.** Whole-lung radiation is nonablative and risks severe pneumonitis in COPD. Localized stage I lung cancer warrants curative-intent focal therapy instead."
+          "body": ". Whole-lung radiation.** Whole-lung radiation is not curative treatment for a stage I tumor."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Preoperative chemoradiation and surgery.** Severe COPD precludes surgery, and stage I tumors require no preoperative chemoradiation."
+          "body": ". Chemoradiation then surgery.** She cannot have surgery."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**SBRT delivers focused ablative radiation to inoperable stage I lung tumors over few fractions.** Typically given in 3 to 5 fractions, SBRT achieves over 92% local control with limited toxicity. Prospective trials in medically inoperable patients report 3-year overall survival of 56% to 60%.\n"
+        "text": "**SBRT delivers focused, ablative radiation to the primary tumor over a few fractions with lower toxicity than conventional radiation.** In medically inoperable patients, prospective trials showed local control above 92%, and 3-year survival of 56% to 60%, against 20% to 35% historically with conventional radiation or observation.\n"
       },
       {
         "options": [
@@ -62069,7 +62069,7 @@
         ]
       },
       {
-        "text": "\nTrap: Severe COPD rules out surgery, not curative-intent ablative radiotherapy with SBRT."
+        "text": "\nReference · Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 91, p. 1425"
       }
     ]
   },
@@ -62077,7 +62077,7 @@
     "id": "mcq-270d9e24eaa092fb4e8c6184",
     "sourceIndex": 819,
     "kind": "practice",
-    "q": "In which population did the PACIFIC trial evaluate durvalumab, according to Hazzard?",
+    "q": "An 81-year-old man with stage III NSCLC asks whether he is the kind of patient studied in the PACIFIC trial of durvalumab. Which population did the trial enroll?",
     "o": [
       "Resected early-stage disease before the start of adjuvant systemic therapy",
       "Metastatic disease progressing after completion of a course of chemotherapy",
@@ -62089,7 +62089,7 @@
       2
     ],
     "t": "Hazzard",
-    "explanation": "**PACIFIC evaluated consolidation durvalumab in unresectable stage III NSCLC controlled after concurrent chemoradiation.** Consolidation durvalumab for 12 months improved progression-free survival (16.8 vs 5.6 months) and 5-year overall survival (42.9% vs 33.4%) with comparable severe toxicity. For EGFR-mutated unresectable stage III NSCLC, LAURA established consolidation osimertinib instead.\n\n**A. Resected early-stage adjuvant setting.** Resected early-stage NSCLC belongs to adjuvant trials like ADAURA rather than PACIFIC. Adjuvant trials like ADAURA and IMpower010 studied resected tumors rather than PACIFIC.\n**B. Progressive metastatic disease setting.** Metastatic disease progressing after platinum chemotherapy defines second-line immunotherapy trials, not PACIFIC. Checkpoint inhibitors like nivolumab and pembrolizumab outperformed docetaxel in that advanced setting.\n**C. Unresectable stage III post-chemoradiation.** Unresectable stage III NSCLC controlled after concurrent chemoradiation matches the exact PACIFIC population (p. 1426).\n**D. Resected stage III pre-radiation.** Resected pN2 stage IIIA NSCLC was evaluated in the Lung ART postoperative radiotherapy trial.\n\nTrap: PACIFIC enrolled unresectable stage III NSCLC after chemoradiation, not resected or metastatic disease.",
+    "explanation": "**PACIFIC enrolled 713 patients with unresectable stage III NSCLC whose disease was controlled after concurrent chemoradiation.** They were randomized 2:1 to durvalumab or placebo for 12 months; durvalumab prolonged progression-free and overall survival and became the standard of care.\n\n**A. Resected early-stage disease.** Resected EGFR-mutant disease was studied in ADAURA, with osimertinib.\n**B. Progression after chemotherapy.** PACIFIC enrolled patients with disease control, not progression.\n**C. Unresectable stage III after concurrent chemoradiation.** This was the PACIFIC population.\n**D. Resected stage III before radiation.** Postoperative radiation after N2 resection was studied in LungART.\n\nReference · Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 91, p. 1426",
     "ref": "Hazzard Ch 91 — LUNG CANCER",
     "images": [],
     "topic": 26,
@@ -62098,46 +62098,46 @@
     "chapterTitle": "LUNG CANCER",
     "sourceType": "Hazzard practice",
     "sourceChecked": {
-      "release": "v393",
-      "route": "g6-audit",
+      "release": "v670",
+      "route": "fix70c-source-review",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed.",
       "locator": "p. 1426",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-02"
+      "changedAt": "2026-12-12T23:23:46+02:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Resected early-stage adjuvant setting.** Resected early-stage NSCLC belongs to adjuvant trials like ADAURA rather than PACIFIC. Adjuvant trials like ADAURA and IMpower010 studied resected tumors rather than PACIFIC."
+          "body": ". Resected early-stage disease.** Resected EGFR-mutant disease was studied in ADAURA, with osimertinib."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Progressive metastatic disease setting.** Metastatic disease progressing after platinum chemotherapy defines second-line immunotherapy trials, not PACIFIC. Checkpoint inhibitors like nivolumab and pembrolizumab outperformed docetaxel in that advanced setting."
+          "body": ". Progression after chemotherapy.** PACIFIC enrolled patients with disease control, not progression."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Unresectable stage III post-chemoradiation.** Unresectable stage III NSCLC controlled after concurrent chemoradiation matches the exact PACIFIC population (p. 1426)."
+          "body": ". Unresectable stage III after concurrent chemoradiation.** This was the PACIFIC population."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Resected stage III pre-radiation.** Resected pN2 stage IIIA NSCLC was evaluated in the Lung ART postoperative radiotherapy trial."
+          "body": ". Resected stage III before radiation.** Postoperative radiation after N2 resection was studied in LungART."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**PACIFIC evaluated consolidation durvalumab in unresectable stage III NSCLC controlled after concurrent chemoradiation.** Consolidation durvalumab for 12 months improved progression-free survival (16.8 vs 5.6 months) and 5-year overall survival (42.9% vs 33.4%) with comparable severe toxicity. For EGFR-mutated unresectable stage III NSCLC, LAURA established consolidation osimertinib instead.\n"
+        "text": "**PACIFIC enrolled 713 patients with unresectable stage III NSCLC whose disease was controlled after concurrent chemoradiation.** They were randomized 2:1 to durvalumab or placebo for 12 months; durvalumab prolonged progression-free and overall survival and became the standard of care.\n"
       },
       {
         "options": [
@@ -62160,15 +62160,16 @@
         ]
       },
       {
-        "text": "\nTrap: PACIFIC enrolled unresectable stage III NSCLC after chemoradiation, not resected or metastatic disease."
+        "text": "\nReference · Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 91, p. 1426"
       }
-    ]
+    ],
+    "content_changed": true
   },
   {
     "id": "mcq-d994161a8127c72d7cf31c94",
     "sourceIndex": 820,
     "kind": "practice",
-    "q": "According to Hazzard, in which NSCLC treatment setting are supporting data currently lacking?",
+    "q": "An 83-year-old woman with stage I NSCLC has completed curative SBRT and asks about adjuvant chemotherapy. For which treatment setting are supporting data currently lacking?",
     "o": [
       "Consolidation durvalumab after concurrent chemoradiation in stage III disease",
       "Delayed adjuvant chemotherapy after postoperative recovery in stage II disease",
@@ -62180,7 +62181,7 @@
       2
     ],
     "t": "Hazzard",
-    "explanation": "**Clinical data do not currently support routine adjuvant chemotherapy after curative-intent SBRT.** Surgical adjuvant chemotherapy trials excluded medically inoperable SBRT recipients who often have frailty. By contrast, trial or registry evidence supports consolidation durvalumab, delayed adjuvant chemotherapy, and concurrent chemoradiation.\n\n**A. Consolidation durvalumab in stage III.** Phase III PACIFIC data support consolidation durvalumab after concurrent chemoradiation in stage III.\n**B. Delayed adjuvant chemotherapy after surgery.** Large cancer database analyses support delayed adjuvant chemotherapy initiated after surgical recovery. Stage II patients still benefit even when postoperative convalescence delays systemic therapy.\n**C. Adjuvant chemotherapy after curative SBRT.** Supporting clinical data are currently lacking for routine adjuvant chemotherapy after SBRT (p. 1426). Surgical adjuvant indications cannot be extrapolated to frail, medically inoperable SBRT patients.\n**D. Concurrent chemoradiation at age 70+.** Phase III subset analyses support concurrent chemoradiation in fit older adults. Selected older patients retain modest survival gains over sequential therapy despite higher acute toxicity.\n\nTrap: Extrapolating surgical adjuvant chemotherapy trials to medically inoperable patients treated with SBRT.",
+    "explanation": "**Unlike after surgery, there are currently no data to support adjuvant chemotherapy after SBRT in early-stage NSCLC.** Delayed adjuvant chemotherapy after surgical recovery remains efficacious, concurrent chemoradiation still benefits selected adults 70 or older, and durvalumab after chemoradiation is standard care.\n\n**A. Durvalumab after chemoradiation.** PACIFIC established it as the standard of care.\n**B. Delayed adjuvant chemotherapy.** A large database analysis showed it remains efficacious.\n**C. Adjuvant chemotherapy after SBRT.** There are no data to support it.\n**D. Concurrent chemoradiation at 70+.** Subset analyses of phase III trials show benefit in select older adults.\n\nReference · Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 91, p. 1426",
     "ref": "Hazzard 8e (marked) · p. 1426",
     "images": [],
     "topic": 26,
@@ -62191,46 +62192,46 @@
     "topics": [],
     "label": "Source: Hazzard 8e (marked) · p. 1426",
     "sourceChecked": {
-      "release": "v367",
-      "route": "full-treatment-r3",
+      "release": "v670",
+      "route": "fix70c-source-review",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed.",
       "locator": "p. 1426",
       "outcome": "VERIFIED",
-      "changedAt": "2026-11-30T03:30:00+00:00"
+      "changedAt": "2026-12-12T23:23:46+02:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Consolidation durvalumab in stage III.** Phase III PACIFIC data support consolidation durvalumab after concurrent chemoradiation in stage III."
+          "body": ". Durvalumab after chemoradiation.** PACIFIC established it as the standard of care."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Delayed adjuvant chemotherapy after surgery.** Large cancer database analyses support delayed adjuvant chemotherapy initiated after surgical recovery. Stage II patients still benefit even when postoperative convalescence delays systemic therapy."
+          "body": ". Delayed adjuvant chemotherapy.** A large database analysis showed it remains efficacious."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Adjuvant chemotherapy after curative SBRT.** Supporting clinical data are currently lacking for routine adjuvant chemotherapy after SBRT (p. 1426). Surgical adjuvant indications cannot be extrapolated to frail, medically inoperable SBRT patients."
+          "body": ". Adjuvant chemotherapy after SBRT.** There are no data to support it."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Concurrent chemoradiation at age 70+.** Phase III subset analyses support concurrent chemoradiation in fit older adults. Selected older patients retain modest survival gains over sequential therapy despite higher acute toxicity."
+          "body": ". Concurrent chemoradiation at 70+.** Subset analyses of phase III trials show benefit in select older adults."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Clinical data do not currently support routine adjuvant chemotherapy after curative-intent SBRT.** Surgical adjuvant chemotherapy trials excluded medically inoperable SBRT recipients who often have frailty. By contrast, trial or registry evidence supports consolidation durvalumab, delayed adjuvant chemotherapy, and concurrent chemoradiation.\n"
+        "text": "**Unlike after surgery, there are currently no data to support adjuvant chemotherapy after SBRT in early-stage NSCLC.** Delayed adjuvant chemotherapy after surgical recovery remains efficacious, concurrent chemoradiation still benefits selected adults 70 or older, and durvalumab after chemoradiation is standard care.\n"
       },
       {
         "options": [
@@ -62253,7 +62254,7 @@
         ]
       },
       {
-        "text": "\nTrap: Extrapolating surgical adjuvant chemotherapy trials to medically inoperable patients treated with SBRT."
+        "text": "\nReference · Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 91, p. 1426"
       }
     ],
     "content_changed": true
@@ -62262,7 +62263,7 @@
     "id": "mcq-431cba0aed5b64580ab9bb57",
     "sourceIndex": 821,
     "kind": "practice",
-    "q": "A 76-year-old man underwent complete resection of stage II NSCLC. A postoperative complication delayed adjuvant treatment, but he has now recovered and has good performance status. Which conclusion about chemotherapy timing is supported by Hazzard?",
+    "q": "A 76-year-old man had complete resection of stage II NSCLC. A postoperative complication delayed adjuvant treatment, but he has now recovered and has good performance status. Which conclusion about chemotherapy timing is correct?",
     "o": [
       "A delay after resection supports surveillance instead of chemotherapy",
       "Adjuvant chemotherapy remains efficacious after delayed recovery",
@@ -62274,7 +62275,7 @@
       1
     ],
     "t": "Hazzard",
-    "explanation": "**Delayed adjuvant chemotherapy started after surgical recovery remains efficacious in resected stage II NSCLC.** Registry evidence shows postoperative complications or slow recovery alone should not trigger abandonment of adjuvant therapy. While neoadjuvant chemo-immunotherapy outperforms chemotherapy alone, preoperative chemotherapy alone has not outperformed postoperative administration.\n\n**A. Switch to surveillance after delay.** Abandoning adjuvant therapy solely for surgical delay forfeits survival benefit in fit patients.\n**B. Efficacy persists after delayed recovery.** Adjuvant chemotherapy retains survival benefit once the patient recovers good performance status (p.1426).\n**C. Preoperative chemotherapy superiority.** Preoperative chemotherapy alone has not improved survival compared with postoperative adjuvant administration.\n**D. Adjuvant benefit after SBRT.** Surgical adjuvant trials do not establish routine adjuvant chemotherapy following stereotactic body radiotherapy.\n\nTrap: Postoperative surgical delay alone does not nullify the survival benefit of adjuvant chemotherapy.",
+    "explanation": "**Delayed adjuvant chemotherapy given once the patient has recovered from surgery remains efficacious.** Older adults recover more slowly and have more complications, but benefit remains for those with stage II disease who recover properly, have good PS and no significant comorbidities.\n\n**A. Delay means surveillance.** The delay alone does not remove the benefit.\n**B. Still effective after recovery.** Delayed administration upon recovery remains efficacious.\n**C. Preoperative is superior.** Neoadjuvant chemotherapy has not improved outcomes over postoperative.\n**D. Also proven after SBRT.** There are no data for adjuvant chemotherapy after SBRT.\n\nReference · Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 91, p. 1426",
     "ref": "Hazzard 8e (marked) · p.1426",
     "images": [],
     "topic": 26,
@@ -62285,46 +62286,46 @@
     "topics": [],
     "label": "Source: Hazzard 8e (marked) · p.1426",
     "sourceChecked": {
-      "release": "v393",
-      "route": "g6-audit",
+      "release": "v670",
+      "route": "fix70c-source-review",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed.",
       "locator": "p. 1426",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-02"
+      "changedAt": "2026-12-12T23:23:46+02:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Switch to surveillance after delay.** Abandoning adjuvant therapy solely for surgical delay forfeits survival benefit in fit patients."
+          "body": ". Delay means surveillance.** The delay alone does not remove the benefit."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Efficacy persists after delayed recovery.** Adjuvant chemotherapy retains survival benefit once the patient recovers good performance status (p.1426)."
+          "body": ". Still effective after recovery.** Delayed administration upon recovery remains efficacious."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Preoperative chemotherapy superiority.** Preoperative chemotherapy alone has not improved survival compared with postoperative adjuvant administration."
+          "body": ". Preoperative is superior.** Neoadjuvant chemotherapy has not improved outcomes over postoperative."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Adjuvant benefit after SBRT.** Surgical adjuvant trials do not establish routine adjuvant chemotherapy following stereotactic body radiotherapy."
+          "body": ". Also proven after SBRT.** There are no data for adjuvant chemotherapy after SBRT."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Delayed adjuvant chemotherapy started after surgical recovery remains efficacious in resected stage II NSCLC.** Registry evidence shows postoperative complications or slow recovery alone should not trigger abandonment of adjuvant therapy. While neoadjuvant chemo-immunotherapy outperforms chemotherapy alone, preoperative chemotherapy alone has not outperformed postoperative administration.\n"
+        "text": "**Delayed adjuvant chemotherapy given once the patient has recovered from surgery remains efficacious.** Older adults recover more slowly and have more complications, but benefit remains for those with stage II disease who recover properly, have good PS and no significant comorbidities.\n"
       },
       {
         "options": [
@@ -62347,15 +62348,16 @@
         ]
       },
       {
-        "text": "\nTrap: Postoperative surgical delay alone does not nullify the survival benefit of adjuvant chemotherapy."
+        "text": "\nReference · Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 91, p. 1426"
       }
-    ]
+    ],
+    "content_changed": true
   },
   {
     "id": "mcq-cefc0cec6088873e0431e817",
     "sourceIndex": 822,
     "kind": "practice",
-    "q": "A 73-year-old woman with unresectable stage IIIA NSCLC has ECOG performance status 1, coronary artery disease, and mild esophageal dysmotility. The team compares concurrent versus sequential chemoradiation. Which statement accurately reflects Hazzard's summary of these two approaches in older adults?",
+    "q": "A 73-year-old woman with unresectable stage IIIA NSCLC has an ECOG performance status of 1, coronary artery disease and mild esophageal dysmotility. Concurrent and sequential chemoradiation are being compared. Which statement about them in older adults is correct?",
     "o": [
       "Concurrent therapy eliminates benefit in adults aged 70 or older while raising acute toxicity",
       "Concurrent therapy lowers esophagitis and neutropenia while maintaining similar disease control",
@@ -62367,7 +62369,7 @@
       2
     ],
     "t": "Hazzard",
-    "explanation": "**Concurrent chemoradiation keeps modest benefit in fit older adults despite higher acute toxicity.** Phase III subset analyses in patients aged 70 or older confirm superior disease control over sequential therapy. Geriatric assessment helps weigh swallowing reserve and comorbidities against acute esophagitis and neutropenia.\n\n**A. Eliminates benefit at age 70+.** Phase III subset analyses confirm concurrent survival benefit persists in fit older adults.\n**B. Lowers esophagitis and neutropenia.** Concurrent chemoradiation increases acute esophagitis and neutropenia compared with sequential therapy. Sequential therapy lowers acute toxicity but offers slightly weaker disease control.\n**C. Modest benefit despite higher toxicity.** Concurrent therapy keeps modest survival benefit at age 70+ despite higher acute esophagitis (p. 1426). Mild esophageal dysmotility and coronary disease require careful geriatric assessment before choosing concurrent therapy.\n**D. Sequential therapy gives greater survival.** Sequential chemoradiation causes less severe esophagitis and neutropenia than concurrent treatment, not more.\n\nTrap: Concurrent chemoradiation keeps modest efficacy at age 70+ while increasing acute esophagitis.",
+    "explanation": "**Concurrent chemoradiation keeps a modest benefit in select older adults but is harder to tolerate.** It significantly increases short-term esophagitis and neutropenia, and its small absolute benefit over sequential therapy is still seen at 70 or older in phase III subset analyses.\n\n**A. No benefit after 70.** Subset analyses show benefit in select adults 70 or older.\n**B. Less esophagitis.** Concurrent therapy increases esophagitis and neutropenia.\n**C. Modest benefit, more toxicity.** This is the trade-off for older adults.\n**D. Sequential gives better survival.** The benefit favors concurrent therapy, with more toxicity.\n\nReference · Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 91, p. 1426",
     "ref": "Hazzard Ch 91 — LUNG CANCER",
     "images": [],
     "topic": 26,
@@ -62376,46 +62378,46 @@
     "chapterTitle": "LUNG CANCER",
     "sourceType": "Hazzard practice",
     "sourceChecked": {
-      "release": "v367",
-      "route": "full-treatment-r3",
+      "release": "v670",
+      "route": "fix70c-source-review",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed.",
       "locator": "p. 1426",
       "outcome": "VERIFIED",
-      "changedAt": "2026-11-30T03:30:00+00:00"
+      "changedAt": "2026-12-12T23:23:46+02:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Eliminates benefit at age 70+.** Phase III subset analyses confirm concurrent survival benefit persists in fit older adults."
+          "body": ". No benefit after 70.** Subset analyses show benefit in select adults 70 or older."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Lowers esophagitis and neutropenia.** Concurrent chemoradiation increases acute esophagitis and neutropenia compared with sequential therapy. Sequential therapy lowers acute toxicity but offers slightly weaker disease control."
+          "body": ". Less esophagitis.** Concurrent therapy increases esophagitis and neutropenia."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Modest benefit despite higher toxicity.** Concurrent therapy keeps modest survival benefit at age 70+ despite higher acute esophagitis (p. 1426). Mild esophageal dysmotility and coronary disease require careful geriatric assessment before choosing concurrent therapy."
+          "body": ". Modest benefit, more toxicity.** This is the trade-off for older adults."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Sequential therapy gives greater survival.** Sequential chemoradiation causes less severe esophagitis and neutropenia than concurrent treatment, not more."
+          "body": ". Sequential gives better survival.** The benefit favors concurrent therapy, with more toxicity."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Concurrent chemoradiation keeps modest benefit in fit older adults despite higher acute toxicity.** Phase III subset analyses in patients aged 70 or older confirm superior disease control over sequential therapy. Geriatric assessment helps weigh swallowing reserve and comorbidities against acute esophagitis and neutropenia.\n"
+        "text": "**Concurrent chemoradiation keeps a modest benefit in select older adults but is harder to tolerate.** It significantly increases short-term esophagitis and neutropenia, and its small absolute benefit over sequential therapy is still seen at 70 or older in phase III subset analyses.\n"
       },
       {
         "options": [
@@ -62438,7 +62440,7 @@
         ]
       },
       {
-        "text": "\nTrap: Concurrent chemoradiation keeps modest efficacy at age 70+ while increasing acute esophagitis."
+        "text": "\nReference · Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 91, p. 1426"
       }
     ],
     "content_changed": true
@@ -62447,7 +62449,7 @@
     "id": "mcq-74b185472004547706f2ca4d",
     "sourceIndex": 823,
     "kind": "practice",
-    "q": "An 80-year-old man with stage III NSCLC has completed concurrent chemotherapy and radiotherapy. His family asks about the PACIFIC trial and the additional treatment studied after disease control. Which treatment comparison is described in Hazzard?",
+    "q": "An 80-year-old man with unresectable stage III NSCLC has disease control after concurrent chemotherapy and radiotherapy. His family asks about the PACIFIC trial of further treatment after chemoradiation. Which comparison did that trial make?",
     "o": [
       "Durvalumab treatment compared with placebo",
       "Cisplatin treatment compared with placebo",
@@ -62459,7 +62461,7 @@
       0
     ],
     "t": "Hazzard",
-    "explanation": "**PACIFIC compared consolidation durvalumab with placebo in unresectable stage III NSCLC after chemoradiation.** Durvalumab improved progression-free survival (16.8 vs 5.6 months) and 5-year median overall survival (47.5 vs 29.1 months) with comparable severe toxicity. Consolidation chemotherapy after chemoradiation has not consistently benefited older adults.\n\n**A. Durvalumab versus placebo.** Consolidation durvalumab versus placebo was the exact randomized comparison tested in PACIFIC (p.1426).\n**B. Cisplatin versus placebo.** Cisplatin belongs to the initial chemoradiation backbone rather than the PACIFIC consolidation arm. Adjuvant cisplatin comparisons were studied after surgical resection rather than after definitive chemoradiation.\n**C. Carboplatin versus placebo.** Carboplatin serves during initial chemoradiation or metastatic doublets rather than PACIFIC consolidation.\n**D. Osimertinib versus placebo.** Osimertinib versus placebo was evaluated in ADAURA and LAURA for EGFR-mutant disease, not PACIFIC.\n\nTrap: Confusing PACIFIC's durvalumab comparison with osimertinib in ADAURA or LAURA causes errors.",
+    "explanation": "**PACIFIC randomized patients 2:1 to durvalumab 10 mg/kg every 2 weeks or placebo for 12 months.** Durvalumab, an immune checkpoint inhibitor, prolonged progression-free survival, and at 3 years median overall survival was not reached against 29.1 months with placebo, with grade 3–4 events in 29.9% against 26.1%.\n\n**A. Durvalumab vs placebo.** This was the comparison.\n**B. Cisplatin vs placebo.** Cisplatin doublets were studied as adjuvant therapy after resection.\n**C. Carboplatin vs placebo.** Carboplatin was not the PACIFIC comparison.\n**D. Osimertinib vs placebo.** Osimertinib was compared with placebo in ADAURA, after resection.\n\nReference · Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 91, p. 1426",
     "ref": "Hazzard 8e (marked) · p.1426",
     "images": [],
     "topic": 26,
@@ -62470,46 +62472,46 @@
     "topics": [],
     "label": "Source: Hazzard 8e (marked) · p.1426",
     "sourceChecked": {
-      "release": "v393",
-      "route": "g6-audit",
+      "release": "v670",
+      "route": "fix70c-source-review",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed.",
       "locator": "p. 1426",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-02"
+      "changedAt": "2026-12-12T23:23:46+02:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Durvalumab versus placebo.** Consolidation durvalumab versus placebo was the exact randomized comparison tested in PACIFIC (p.1426)."
+          "body": ". Durvalumab vs placebo.** This was the comparison."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Cisplatin versus placebo.** Cisplatin belongs to the initial chemoradiation backbone rather than the PACIFIC consolidation arm. Adjuvant cisplatin comparisons were studied after surgical resection rather than after definitive chemoradiation."
+          "body": ". Cisplatin vs placebo.** Cisplatin doublets were studied as adjuvant therapy after resection."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Carboplatin versus placebo.** Carboplatin serves during initial chemoradiation or metastatic doublets rather than PACIFIC consolidation."
+          "body": ". Carboplatin vs placebo.** Carboplatin was not the PACIFIC comparison."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Osimertinib versus placebo.** Osimertinib versus placebo was evaluated in ADAURA and LAURA for EGFR-mutant disease, not PACIFIC."
+          "body": ". Osimertinib vs placebo.** Osimertinib was compared with placebo in ADAURA, after resection."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**PACIFIC compared consolidation durvalumab with placebo in unresectable stage III NSCLC after chemoradiation.** Durvalumab improved progression-free survival (16.8 vs 5.6 months) and 5-year median overall survival (47.5 vs 29.1 months) with comparable severe toxicity. Consolidation chemotherapy after chemoradiation has not consistently benefited older adults.\n"
+        "text": "**PACIFIC randomized patients 2:1 to durvalumab 10 mg/kg every 2 weeks or placebo for 12 months.** Durvalumab, an immune checkpoint inhibitor, prolonged progression-free survival, and at 3 years median overall survival was not reached against 29.1 months with placebo, with grade 3–4 events in 29.9% against 26.1%.\n"
       },
       {
         "options": [
@@ -62532,9 +62534,10 @@
         ]
       },
       {
-        "text": "\nTrap: Confusing PACIFIC's durvalumab comparison with osimertinib in ADAURA or LAURA causes errors."
+        "text": "\nReference · Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 91, p. 1426"
       }
-    ]
+    ],
+    "content_changed": true
   },
   {
     "id": "mcq-c7fca02c3dbd9f3195959ca0",
@@ -62552,7 +62555,7 @@
       1
     ],
     "t": "Hazzard",
-    "explanation": "**Routine postoperative radiotherapy for resected pN2 NSCLC increases cardiopulmonary toxicity without survival gain.** In the Lung ART trial, conformal radiation did not improve 3-year disease-free or overall survival. Late grade 3 to 4 cardiopulmonary toxicity rose from 5% to 11%.\n\n**A. Survival benefit over age 75.** Lung ART showed no survival advantage with postoperative radiotherapy in any age subgroup.\n**B. Higher toxicity without survival gain.** Routine postoperative radiotherapy raised severe cardiopulmonary toxicity without improving 3-year survival (p. 1426). Omitting routine mediastinal radiation after complete pN2 resection prevents avoidable cardiopulmonary injury.\n**C. Higher relapse with fewer cardiac events.** Lung ART showed higher cardiopulmonary toxicity with postoperative radiation alongside fewer mediastinal relapses.\n**D. Fewer metastases omitting adjuvant therapy.** Local thoracic radiation cannot eradicate systemic micrometastases or replace adjuvant systemic therapy.\n\nTrap: Older retrospective studies favored postoperative radiation, which randomized Lung ART data disproved.",
+    "explanation": "**For patients upstaged to IIIA by N2 involvement, LungART showed more cardiopulmonary toxicity from postoperative radiation without a 3-year disease-free or overall survival advantage.** Postoperative radiation should still be considered for a positive surgical margin.\n\n**A. Benefit over 75.** LungART showed no survival advantage.\n**B. Toxicity without survival gain.** This is the LungART finding.\n**C. More recurrence, fewer cardiac events.** Radiation caused more cardiopulmonary toxicity.\n**D. Fewer metastases.** No disease-free or overall survival advantage was shown.\n\nReference · Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 91, p. 1426",
     "ref": "Hazzard Ch 91 — LUNG CANCER",
     "images": [],
     "topic": 26,
@@ -62561,46 +62564,46 @@
     "chapterTitle": "LUNG CANCER",
     "sourceType": "Hazzard practice",
     "sourceChecked": {
-      "release": "v367",
-      "route": "full-treatment-r3",
+      "release": "v670",
+      "route": "fix70c-source-review",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed.",
       "locator": "p. 1426",
       "outcome": "VERIFIED",
-      "changedAt": "2026-11-30T03:30:00+00:00"
+      "changedAt": "2026-12-12T23:23:46+02:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Survival benefit over age 75.** Lung ART showed no survival advantage with postoperative radiotherapy in any age subgroup."
+          "body": ". Benefit over 75.** LungART showed no survival advantage."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Higher toxicity without survival gain.** Routine postoperative radiotherapy raised severe cardiopulmonary toxicity without improving 3-year survival (p. 1426). Omitting routine mediastinal radiation after complete pN2 resection prevents avoidable cardiopulmonary injury."
+          "body": ". Toxicity without survival gain.** This is the LungART finding."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Higher relapse with fewer cardiac events.** Lung ART showed higher cardiopulmonary toxicity with postoperative radiation alongside fewer mediastinal relapses."
+          "body": ". More recurrence, fewer cardiac events.** Radiation caused more cardiopulmonary toxicity."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Fewer metastases omitting adjuvant therapy.** Local thoracic radiation cannot eradicate systemic micrometastases or replace adjuvant systemic therapy."
+          "body": ". Fewer metastases.** No disease-free or overall survival advantage was shown."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Routine postoperative radiotherapy for resected pN2 NSCLC increases cardiopulmonary toxicity without survival gain.** In the Lung ART trial, conformal radiation did not improve 3-year disease-free or overall survival. Late grade 3 to 4 cardiopulmonary toxicity rose from 5% to 11%.\n"
+        "text": "**For patients upstaged to IIIA by N2 involvement, LungART showed more cardiopulmonary toxicity from postoperative radiation without a 3-year disease-free or overall survival advantage.** Postoperative radiation should still be considered for a positive surgical margin.\n"
       },
       {
         "options": [
@@ -62623,7 +62626,7 @@
         ]
       },
       {
-        "text": "\nTrap: Older retrospective studies favored postoperative radiation, which randomized Lung ART data disproved."
+        "text": "\nReference · Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 91, p. 1426"
       }
     ],
     "content_changed": true
@@ -62632,7 +62635,7 @@
     "id": "mcq-03cdb2c0087e37ebed0c89f4",
     "sourceIndex": 825,
     "kind": "practice",
-    "q": "A 74-year-old man has NSCLC involving the chest wall. Staging shows no lymph node involvement or distant metastases. His general and pulmonary function allow consideration of surgery, and the disease appears resectable. Which approach is appropriate according to Hazzard?",
+    "q": "A 74-year-old man has NSCLC invading the chest wall, with no nodal involvement or distant metastases. His general and pulmonary function allow surgery, and the tumor appears resectable. Which approach is appropriate?",
     "o": [
       "Refer for definitive chemoradiotherapy to achieve local disease control.",
       "Give neoadjuvant chemotherapy before assessing suitability for surgical resection.",
@@ -62644,7 +62647,7 @@
       2
     ],
     "t": "Hazzard",
-    "explanation": "**In non-small-cell lung cancer (NSCLC), chest wall invasion and mediastinal nodal spread have different implications for surgery.** Assess nodal stage, resectability and physiologic fitness together.\n\n**A. Definitive chemoradiotherapy.** Most unresectable stage III tumors with mediastinal involvement are treated with concurrent or sequential chemoradiotherapy. The absence of nodal spread here makes an assessment for resection important.\n**B. Neoadjuvant chemotherapy before surgical assessment.** Surgical assessment determines resectability first; preoperative chemotherapy does not replace upfront surgical evaluation and historically showed no proven survival superiority over postoperative adjuvant chemotherapy in resectable stage II disease.\n**C. Surgical assessment.** A fit person with a resectable chest wall tumor and little or no nodal involvement should be assessed for surgery because resection improves local control.\n**D. Initial durvalumab.** The trial in unresectable stage III disease used durvalumab after disease control with concurrent chemoradiotherapy, at 10 mg/kg every two weeks for 12 months. It did not test initial monotherapy in operable disease.\n\nTrap: Chest wall invasion (T3) without nodal metastasis does not make NSCLC unresectable or mandate definitive chemoradiotherapy.\n\nCurrent practice (not the book): In resectable stage IB–IIIA NSCLC without actionable EGFR/ALK drivers, 3 cycles of neoadjuvant nivolumab plus chemotherapy before surgery significantly improved pathological complete response, event-free survival, and 5-year overall survival (65.4% vs 55.0%; HR 0.72) versus chemotherapy alone (CheckMate 816, NEJM 2025).\n\nKey note: Hazzard 8e p. 1426 discusses chest wall–invading NSCLC with limited or no nodal involvement under Stage III, whereas Table 91-1 (p. 1423, 8th TNM) classifies T3 N0 M0 as Stage II (Stage III applies when T3 is combined with N1–N2 nodes); both passages support upfront surgical evaluation for resectable disease.\n\nReference · Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 91, pp. 1423, 1426, Table 91-1",
+    "explanation": "**Chest wall involvement with limited or no nodal disease should be assessed for surgical resection because of improved local control.** Stage III disease is usually due to mediastinal nodal involvement, which precludes upfront surgery, so accurate mediastinal staging comes first.\n\n**A. Definitive chemoradiation.** Chemoradiation is for unresectable disease; his tumor appears resectable.\n**B. Neoadjuvant chemotherapy first.** Preoperative chemotherapy has not improved outcomes over postoperative.\n**C. Surgical assessment.** Resection improves local control in chest wall disease without nodes.\n**D. Durvalumab first.** Durvalumab was studied after chemoradiation in unresectable disease.\n\nCurrent practice (not the book): In resectable stage IB–IIIA NSCLC without EGFR or ALK drivers, neoadjuvant nivolumab plus chemotherapy improved event-free and overall survival over chemotherapy alone (CheckMate 816, NEJM 2025).\n\nReference · Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 91, p. 1426",
     "ref": "Hazzard 8e (marked) · pp. 1423 (Table 91-1), 1426",
     "images": [],
     "topic": 26,
@@ -62655,46 +62658,46 @@
     "topics": [],
     "label": "Source: Hazzard 8e · p. 1426",
     "sourceChecked": {
-      "release": "v393",
-      "route": "g6-audit",
+      "release": "v670",
+      "route": "fix70c-source-review",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed.",
       "locator": "p. 1426",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-02"
+      "changedAt": "2026-12-12T23:23:46+02:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Definitive chemoradiotherapy.** Most unresectable stage III tumors with mediastinal involvement are treated with concurrent or sequential chemoradiotherapy. The absence of nodal spread here makes an assessment for resection important."
+          "body": ". Definitive chemoradiation.** Chemoradiation is for unresectable disease; his tumor appears resectable."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Neoadjuvant chemotherapy before surgical assessment.** Surgical assessment determines resectability first; preoperative chemotherapy does not replace upfront surgical evaluation and historically showed no proven survival superiority over postoperative adjuvant chemotherapy in resectable stage II disease."
+          "body": ". Neoadjuvant chemotherapy first.** Preoperative chemotherapy has not improved outcomes over postoperative."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Surgical assessment.** A fit person with a resectable chest wall tumor and little or no nodal involvement should be assessed for surgery because resection improves local control."
+          "body": ". Surgical assessment.** Resection improves local control in chest wall disease without nodes."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Initial durvalumab.** The trial in unresectable stage III disease used durvalumab after disease control with concurrent chemoradiotherapy, at 10 mg/kg every two weeks for 12 months. It did not test initial monotherapy in operable disease."
+          "body": ". Durvalumab first.** Durvalumab was studied after chemoradiation in unresectable disease."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**In non-small-cell lung cancer (NSCLC), chest wall invasion and mediastinal nodal spread have different implications for surgery.** Assess nodal stage, resectability and physiologic fitness together.\n"
+        "text": "**Chest wall involvement with limited or no nodal disease should be assessed for surgical resection because of improved local control.** Stage III disease is usually due to mediastinal nodal involvement, which precludes upfront surgery, so accurate mediastinal staging comes first.\n"
       },
       {
         "options": [
@@ -62717,15 +62720,16 @@
         ]
       },
       {
-        "text": "\nTrap: Chest wall invasion (T3) without nodal metastasis does not make NSCLC unresectable or mandate definitive chemoradiotherapy.\n\nCurrent practice (not the book): In resectable stage IB–IIIA NSCLC without actionable EGFR/ALK drivers, 3 cycles of neoadjuvant nivolumab plus chemotherapy before surgery significantly improved pathological complete response, event-free survival, and 5-year overall survival (65.4% vs 55.0%; HR 0.72) versus chemotherapy alone (CheckMate 816, NEJM 2025).\n\nKey note: Hazzard 8e p. 1426 discusses chest wall–invading NSCLC with limited or no nodal involvement under Stage III, whereas Table 91-1 (p. 1423, 8th TNM) classifies T3 N0 M0 as Stage II (Stage III applies when T3 is combined with N1–N2 nodes); both passages support upfront surgical evaluation for resectable disease.\n\nReference · Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 91, pp. 1423, 1426, Table 91-1"
+        "text": "\nCurrent practice (not the book): In resectable stage IB–IIIA NSCLC without EGFR or ALK drivers, neoadjuvant nivolumab plus chemotherapy improved event-free and overall survival over chemotherapy alone (CheckMate 816, NEJM 2025).\n\nReference · Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 91, p. 1426"
       }
-    ]
+    ],
+    "content_changed": true
   },
   {
     "id": "mcq-bd8a8ac085f92909e5cce8f9",
     "sourceIndex": 826,
     "kind": "practice",
-    "q": "In the PACIFIC trial described in Hazzard, at what point in the treatment of unresectable stage III non-small cell lung cancer was durvalumab given?",
+    "q": "A 77-year-old man with unresectable stage III NSCLC is being treated as in the PACIFIC trial. At what point is durvalumab given?",
     "o": [
       "Before starting concurrent chemotherapy and radiation therapy",
       "After progression during concurrent chemotherapy and radiation therapy",
@@ -62737,7 +62741,7 @@
       2
     ],
     "t": "Hazzard",
-    "explanation": "**PACIFIC gave consolidation durvalumab only after disease control with concurrent chemoradiation.** In unresectable stage III NSCLC, 12 months of durvalumab improved progression-free and overall survival. Five-year overall survival reached 42.9% versus 33.4% with placebo.\n\n**A. Before concurrent chemoradiation.** Immunotherapy before definitive local therapy represents induction or neoadjuvant treatment, not PACIFIC consolidation.\n**B. After progression during chemoradiation.** PACIFIC required non-progression after chemoradiation before starting consolidation durvalumab. Progressive disease during chemoradiation requires second-line systemic salvage therapy instead.\n**C. After disease control with chemoradiation.** PACIFIC randomized non-progressing patients after concurrent chemoradiation to 12 months of durvalumab (p. 1426).\n**D. After surgical resection without radiation.** PACIFIC enrolled unresectable stage III NSCLC treated with chemoradiotherapy, not resected tumors.\n\nTrap: Consolidation durvalumab follows disease control after chemoradiation rather than tumor progression.",
+    "explanation": "**Durvalumab is consolidation after disease control with concurrent chemoradiation.** In PACIFIC, patients with unresectable stage III NSCLC whose disease was controlled after concurrent chemoradiation received durvalumab or placebo for 12 months.\n\n**A. Before chemoradiation.** It was given after, not before, chemoradiation.\n**B. After progression.** Patients had disease control, not progression.\n**C. After disease control.** This is when durvalumab was given.\n**D. After surgery.** PACIFIC enrolled unresectable disease.\n\nReference · Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 91, p. 1426",
     "ref": "Hazzard Ch 91 — LUNG CANCER",
     "images": [],
     "topic": 26,
@@ -62746,46 +62750,46 @@
     "chapterTitle": "LUNG CANCER",
     "sourceType": "Hazzard practice",
     "sourceChecked": {
-      "release": "v393",
-      "route": "g6-audit",
+      "release": "v670",
+      "route": "fix70c-source-review",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed.",
       "locator": "p. 1426",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-02"
+      "changedAt": "2026-12-12T23:23:46+02:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Before concurrent chemoradiation.** Immunotherapy before definitive local therapy represents induction or neoadjuvant treatment, not PACIFIC consolidation."
+          "body": ". Before chemoradiation.** It was given after, not before, chemoradiation."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". After progression during chemoradiation.** PACIFIC required non-progression after chemoradiation before starting consolidation durvalumab. Progressive disease during chemoradiation requires second-line systemic salvage therapy instead."
+          "body": ". After progression.** Patients had disease control, not progression."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". After disease control with chemoradiation.** PACIFIC randomized non-progressing patients after concurrent chemoradiation to 12 months of durvalumab (p. 1426)."
+          "body": ". After disease control.** This is when durvalumab was given."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". After surgical resection without radiation.** PACIFIC enrolled unresectable stage III NSCLC treated with chemoradiotherapy, not resected tumors."
+          "body": ". After surgery.** PACIFIC enrolled unresectable disease."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**PACIFIC gave consolidation durvalumab only after disease control with concurrent chemoradiation.** In unresectable stage III NSCLC, 12 months of durvalumab improved progression-free and overall survival. Five-year overall survival reached 42.9% versus 33.4% with placebo.\n"
+        "text": "**Durvalumab is consolidation after disease control with concurrent chemoradiation.** In PACIFIC, patients with unresectable stage III NSCLC whose disease was controlled after concurrent chemoradiation received durvalumab or placebo for 12 months.\n"
       },
       {
         "options": [
@@ -62808,9 +62812,10 @@
         ]
       },
       {
-        "text": "\nTrap: Consolidation durvalumab follows disease control after chemoradiation rather than tumor progression."
+        "text": "\nReference · Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 91, p. 1426"
       }
-    ]
+    ],
+    "content_changed": true
   },
   {
     "id": "mcq-10df7b76df38a9f088ca263b",
@@ -166189,7 +166194,7 @@
     "id": "mcq-cf090a034453f097379132df",
     "sourceIndex": 1953,
     "kind": "practice",
-    "q": "According to the PACIFIC trial description in Hazzard, what was concluded about durvalumab after disease control with chemoradiation in unresectable stage III lung cancer?",
+    "q": "An 80-year-old woman's stage III NSCLC is controlled after concurrent chemoradiation, and durvalumab is proposed. What did the PACIFIC trial conclude?",
     "o": [
       "A survival benefit supported adoption as standard care",
       "A survival disadvantage supported preference for the control treatment",
@@ -166201,7 +166206,7 @@
       0
     ],
     "t": "Hazzard",
-    "explanation": "**Consolidation durvalumab after chemoradiation improved survival with acceptable tolerability, becoming standard care.** In the PACIFIC trial, durvalumab improved median overall survival to 47.5 versus 29.1 months. Grade 3 to 4 adverse events were similar between arms at 29.9% versus 26.1%.\n\n**A. Survival benefit established standard care.** PACIFIC showed durable progression-free and overall survival gains with manageable immune toxicity (p. 1426). Durable survival gains and similar severe toxicity established consolidation durvalumab as standard care.\n**B. Survival disadvantage favored control arm.** PACIFIC demonstrated strong progression-free and overall survival advantages favoring durvalumab over placebo. Five-year overall survival was 42.9% with durvalumab compared with 33.4% on placebo.\n**C. Benefit confined to resected tumors.** PACIFIC enrolled only unresectable stage III NSCLC treated with chemoradiation, excluding surgical resection.\n**D. Tolerability disadvantage blocked adoption.** Severe grade 3 to 4 adverse events were comparable between durvalumab and placebo.\n\nTrap: Confusing durvalumab's manageable consolidation toxicity with Lung ART's excess cardiopulmonary toxicity from PORT.",
+    "explanation": "**Given acceptable tolerability and the survival benefit, durvalumab became the standard of care.** Grade 3 or 4 adverse events occurred in 29.9% with durvalumab against 26.1% with placebo, and overall survival was longer.\n\n**A. Survival benefit, standard care.** This was the conclusion.\n**B. Survival disadvantage.** Durvalumab improved survival.\n**C. Benefit only after resection.** PACIFIC enrolled unresectable disease.\n**D. Too toxic to adopt.** Tolerability was acceptable.\n\nReference · Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 91, p. 1426",
     "ref": "Hazzard Ch 91 — LUNG CANCER",
     "images": [],
     "topic": 26,
@@ -166210,46 +166215,46 @@
     "chapterTitle": "LUNG CANCER",
     "sourceType": "Hazzard practice",
     "sourceChecked": {
-      "release": "v393",
-      "route": "g6-audit",
+      "release": "v670",
+      "route": "fix70c-source-review",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed.",
       "locator": "p. 1426",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-02"
+      "changedAt": "2026-12-12T23:23:46+02:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Survival benefit established standard care.** PACIFIC showed durable progression-free and overall survival gains with manageable immune toxicity (p. 1426). Durable survival gains and similar severe toxicity established consolidation durvalumab as standard care."
+          "body": ". Survival benefit, standard care.** This was the conclusion."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Survival disadvantage favored control arm.** PACIFIC demonstrated strong progression-free and overall survival advantages favoring durvalumab over placebo. Five-year overall survival was 42.9% with durvalumab compared with 33.4% on placebo."
+          "body": ". Survival disadvantage.** Durvalumab improved survival."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Benefit confined to resected tumors.** PACIFIC enrolled only unresectable stage III NSCLC treated with chemoradiation, excluding surgical resection."
+          "body": ". Benefit only after resection.** PACIFIC enrolled unresectable disease."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Tolerability disadvantage blocked adoption.** Severe grade 3 to 4 adverse events were comparable between durvalumab and placebo."
+          "body": ". Too toxic to adopt.** Tolerability was acceptable."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Consolidation durvalumab after chemoradiation improved survival with acceptable tolerability, becoming standard care.** In the PACIFIC trial, durvalumab improved median overall survival to 47.5 versus 29.1 months. Grade 3 to 4 adverse events were similar between arms at 29.9% versus 26.1%.\n"
+        "text": "**Given acceptable tolerability and the survival benefit, durvalumab became the standard of care.** Grade 3 or 4 adverse events occurred in 29.9% with durvalumab against 26.1% with placebo, and overall survival was longer.\n"
       },
       {
         "options": [
@@ -166272,15 +166277,16 @@
         ]
       },
       {
-        "text": "\nTrap: Confusing durvalumab's manageable consolidation toxicity with Lung ART's excess cardiopulmonary toxicity from PORT."
+        "text": "\nReference · Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 91, p. 1426"
       }
-    ]
+    ],
+    "content_changed": true
   },
   {
     "id": "mcq-0639559ae1891f3f17ee8276",
     "sourceIndex": 1954,
     "kind": "practice",
-    "q": "A 78-year-old woman who has never smoked has stage IV lung adenocarcinoma, brain metastases, and an EGFR L858R mutation. She takes amlodipine, metformin, and simvastatin, has reduced renal function, and lives independently but has stopped driving because of mild cognitive impairment. Which initial treatment is supported by the FLAURA results described in Hazzard, including improved overall survival and efficacy in CNS metastases?",
+    "q": "A 78-year-old woman who has never smoked has stage IV lung adenocarcinoma with brain metastases and an EGFR L858R mutation. Which initial treatment is supported by improved overall survival and efficacy in CNS metastases?",
     "o": [
       "Gefitinib",
       "Osimertinib",
@@ -166292,7 +166298,7 @@
       1
     ],
     "t": "Hazzard",
-    "explanation": "**First-line osimertinib improves survival and brain control in older adults with EGFR-mutant NSCLC.** In FLAURA, osimertinib outperformed first-generation TKIs in progression-free survival (18.9 vs 10.2 months) and overall survival (38.6 vs 31.8 months) with strong CNS penetration. Monotherapy also avoids the doubled severe toxicity of intensification regimens in comorbid older adults.\n\n**A. First-generation TKI gefitinib.** Gefitinib yielded inferior survival and weaker brain control than osimertinib in FLAURA. First-generation EGFR TKIs are used only when third-generation drugs cannot be obtained.\n**B. Third-generation TKI osimertinib.** Osimertinib targets L858R mutations, penetrates brain metastases, improves survival, and avoids platinum nephrotoxicity (p. 1427).\n**C. First-generation TKI erlotinib.** Erlotinib showed inferior survival and higher mucocutaneous toxicity compared with osimertinib in FLAURA.\n**D. Carboplatin and pemetrexed.** Cytotoxic chemotherapy ignores an actionable EGFR driver and yields inferior quality of life.\n\nTrap: Older EGFR-mutant patients with brain metastases need osimertinib rather than first-generation TKIs.",
+    "explanation": "**Osimertinib is approved as initial therapy for EGFR-mutant NSCLC on the basis of FLAURA.** Against first-generation TKIs it improved outcomes and overall survival (38.6 vs 31.8 months) and was effective in CNS metastases; 46% of patients were 65 or older, and it is better tolerated than first-generation TKIs.\n\n**A. Gefitinib.** First-generation TKIs did worse than osimertinib in FLAURA.\n**B. Osimertinib.** This is the FLAURA-supported first-line drug.\n**C. Erlotinib.** First-generation TKIs did worse than osimertinib in FLAURA.\n**D. Carboplatin with pemetrexed.** Targeting the mutation gives better control and quality of life than chemotherapy.\n\nReference · Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 91, pp. 1427–1428, Table 91-2",
     "ref": "Hazzard Ch 91 — LUNG CANCER",
     "images": [],
     "topic": 26,
@@ -166301,46 +166307,46 @@
     "chapterTitle": "LUNG CANCER",
     "sourceType": "Hazzard practice",
     "sourceChecked": {
-      "release": "v393",
-      "route": "g6-audit",
+      "release": "v670",
+      "route": "fix70c-source-review",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed.",
-      "locator": "p. 1427",
+      "locator": "pp. 1427–1428, Table 91-2",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-02"
+      "changedAt": "2026-12-12T23:23:46+02:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". First-generation TKI gefitinib.** Gefitinib yielded inferior survival and weaker brain control than osimertinib in FLAURA. First-generation EGFR TKIs are used only when third-generation drugs cannot be obtained."
+          "body": ". Gefitinib.** First-generation TKIs did worse than osimertinib in FLAURA."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Third-generation TKI osimertinib.** Osimertinib targets L858R mutations, penetrates brain metastases, improves survival, and avoids platinum nephrotoxicity (p. 1427)."
+          "body": ". Osimertinib.** This is the FLAURA-supported first-line drug."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". First-generation TKI erlotinib.** Erlotinib showed inferior survival and higher mucocutaneous toxicity compared with osimertinib in FLAURA."
+          "body": ". Erlotinib.** First-generation TKIs did worse than osimertinib in FLAURA."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Carboplatin and pemetrexed.** Cytotoxic chemotherapy ignores an actionable EGFR driver and yields inferior quality of life."
+          "body": ". Carboplatin with pemetrexed.** Targeting the mutation gives better control and quality of life than chemotherapy."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**First-line osimertinib improves survival and brain control in older adults with EGFR-mutant NSCLC.** In FLAURA, osimertinib outperformed first-generation TKIs in progression-free survival (18.9 vs 10.2 months) and overall survival (38.6 vs 31.8 months) with strong CNS penetration. Monotherapy also avoids the doubled severe toxicity of intensification regimens in comorbid older adults.\n"
+        "text": "**Osimertinib is approved as initial therapy for EGFR-mutant NSCLC on the basis of FLAURA.** Against first-generation TKIs it improved outcomes and overall survival (38.6 vs 31.8 months) and was effective in CNS metastases; 46% of patients were 65 or older, and it is better tolerated than first-generation TKIs.\n"
       },
       {
         "options": [
@@ -166363,15 +166369,16 @@
         ]
       },
       {
-        "text": "\nTrap: Older EGFR-mutant patients with brain metastases need osimertinib rather than first-generation TKIs."
+        "text": "\nReference · Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 91, pp. 1427–1428, Table 91-2"
       }
-    ]
+    ],
+    "content_changed": true
   },
   {
     "id": "mcq-c84c782733c40f4ab6be1c3b",
     "sourceIndex": 1955,
     "kind": "practice",
-    "q": "An 84-year-old man with early-stage NSCLC is medically inoperable because of severe lung disease. The team proposes stereotactic body radiotherapy (SBRT). Which description captures its technical advantage over conventional radiation in Hazzard?",
+    "q": "An 84-year-old man with early-stage NSCLC is medically inoperable because of severe lung disease, and SBRT is proposed. What is its technical advantage over conventional radiation?",
     "o": [
       "Broad thoracic fields given in small daily fractions over several weeks",
       "Focused ablative doses delivered to the primary tumor over a few fractions",
@@ -166383,7 +166390,7 @@
       1
     ],
     "t": "Hazzard",
-    "explanation": "**SBRT delivers focused ablative radiation to the primary tumor over a few fractions.** Unlike broad-field conventional radiotherapy, tight conformal hypofractionation achieves over 92% local control with low toxicity. Population data show fewer untreated older adults and improved survival after SBRT adoption.\n\n**A. Broad fields in daily fractions.** Broad thoracic fields over weeks describe conventional radiotherapy rather than stereotactic ablation. Conventional fractionation exposes more normal lung and yields lower 3-year overall survival.\n**B. Focused ablative doses in few fractions.** Conformal ablative hypofractionation spares diseased lung parenchyma while achieving over 92% local control (p. 1425).\n**C. Mediastinal irradiation with concurrent cisplatin.** Mediastinal chemoradiation treats unresectable stage III NSCLC rather than early-stage node-negative tumors. Severe lung disease and frailty also preclude concurrent cisplatin in this 84-year-old.\n**D. Prophylactic whole-brain irradiation.** Prophylactic cranial irradiation targets microscopic brain relapse in responsive small-cell lung cancer.\n\nTrap: Conventional radiotherapy uses broad daily fractions, whereas SBRT uses focused ablative hypofractionation.",
+    "explanation": "**SBRT delivers focused, ablative doses to the primary tumor over a few fractions with lower toxicity.** In medically inoperable patients local control exceeded 92%, and population studies show fewer older adults left untreated since SBRT was introduced.\n\n**A. Broad fields, daily fractions.** This describes conventional radiation.\n**B. Focused ablative doses, few fractions.** This is SBRT.\n**C. Nodal radiation with cisplatin.** This is chemoradiation for stage III disease.\n**D. Prophylactic brain radiation.** Prophylactic cranial irradiation is used in small-cell lung cancer.\n\nReference · Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 91, p. 1425",
     "ref": "Hazzard Ch 91 — LUNG CANCER",
     "images": [],
     "topic": 26,
@@ -166392,46 +166399,46 @@
     "chapterTitle": "LUNG CANCER",
     "sourceType": "Hazzard practice",
     "sourceChecked": {
-      "release": "v367",
-      "route": "full-treatment-r3",
+      "release": "v670",
+      "route": "fix70c-source-review",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed.",
       "locator": "p. 1425",
       "outcome": "VERIFIED",
-      "changedAt": "2026-11-30T03:30:00+00:00"
+      "changedAt": "2026-12-12T23:23:46+02:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Broad fields in daily fractions.** Broad thoracic fields over weeks describe conventional radiotherapy rather than stereotactic ablation. Conventional fractionation exposes more normal lung and yields lower 3-year overall survival."
+          "body": ". Broad fields, daily fractions.** This describes conventional radiation."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Focused ablative doses in few fractions.** Conformal ablative hypofractionation spares diseased lung parenchyma while achieving over 92% local control (p. 1425)."
+          "body": ". Focused ablative doses, few fractions.** This is SBRT."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Mediastinal irradiation with concurrent cisplatin.** Mediastinal chemoradiation treats unresectable stage III NSCLC rather than early-stage node-negative tumors. Severe lung disease and frailty also preclude concurrent cisplatin in this 84-year-old."
+          "body": ". Nodal radiation with cisplatin.** This is chemoradiation for stage III disease."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Prophylactic whole-brain irradiation.** Prophylactic cranial irradiation targets microscopic brain relapse in responsive small-cell lung cancer."
+          "body": ". Prophylactic brain radiation.** Prophylactic cranial irradiation is used in small-cell lung cancer."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**SBRT delivers focused ablative radiation to the primary tumor over a few fractions.** Unlike broad-field conventional radiotherapy, tight conformal hypofractionation achieves over 92% local control with low toxicity. Population data show fewer untreated older adults and improved survival after SBRT adoption.\n"
+        "text": "**SBRT delivers focused, ablative doses to the primary tumor over a few fractions with lower toxicity.** In medically inoperable patients local control exceeded 92%, and population studies show fewer older adults left untreated since SBRT was introduced.\n"
       },
       {
         "options": [
@@ -166454,7 +166461,7 @@
         ]
       },
       {
-        "text": "\nTrap: Conventional radiotherapy uses broad daily fractions, whereas SBRT uses focused ablative hypofractionation."
+        "text": "\nReference · Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 91, p. 1425"
       }
     ],
     "content_changed": true
@@ -166463,7 +166470,7 @@
     "id": "mcq-c90912c13aec4aa0e70bf2b9",
     "sourceIndex": 1956,
     "kind": "practice",
-    "q": "An older woman recovers slowly after resection of stage II NSCLC. What does the delayed recovery mean for considering adjuvant chemotherapy, according to Hazzard?",
+    "q": "An older woman recovers slowly after resection of stage II NSCLC. What does the delayed recovery mean for considering adjuvant chemotherapy?",
     "o": [
       "Abandon adjuvant therapy because delayed administration loses efficacy",
       "Reassess suitability after recovery because delayed therapy stays effective",
@@ -166475,7 +166482,7 @@
       1
     ],
     "t": "Hazzard",
-    "explanation": "**Delayed adjuvant chemotherapy after surgical recovery remains effective for resected stage II NSCLC.** Older adults often recover slowly from thoracotomy, yet convalescence alone does not eliminate benefit. Clinicians should reassess performance status, comorbidities, and renal reserve once recovery finishes.\n\n**A. Abandon delayed adjuvant therapy.** Registry analyses show delayed adjuvant chemotherapy still reduces relapse after prolonged surgical recovery.\n**B. Reassess fitness after surgical recovery.** Waiting for recovery lets clinicians assess performance status without sacrificing adjuvant efficacy (p. 1426).\n**C. Switch to postoperative radiotherapy.** Postoperative radiotherapy addresses positive margins rather than systemic micrometastases in stage II NSCLC.\n**D. Substitute carboplatin for proven equality.** Large prospective adjuvant trials established survival benefit with cisplatin doublets rather than carboplatin. Carboplatin may substitute clinically when cisplatin is unsafe, not because trials proved equivalence.\n\nTrap: Slow postoperative recovery warrants delaying and reassessing fitness rather than abandoning adjuvant chemotherapy.",
+    "explanation": "**Older adults recover more slowly from surgery, but delayed adjuvant chemotherapy upon recovery remains efficacious.** Benefit remains for those with stage II disease who recover properly, have good PS and no significant comorbidities, so fitness is reassessed after recovery.\n\n**A. Abandon it.** Delayed chemotherapy remains efficacious.\n**B. Reassess after recovery.** Benefit remains once he has recovered.\n**C. Postoperative radiation.** Postoperative radiation is considered for a positive margin.\n**D. Carboplatin proven equal.** Large trials of carboplatin regimens remain sparse.\n\nReference · Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 91, p. 1426",
     "ref": "Hazzard Ch 91 — LUNG CANCER",
     "images": [],
     "topic": 26,
@@ -166484,46 +166491,46 @@
     "chapterTitle": "LUNG CANCER",
     "sourceType": "Hazzard practice",
     "sourceChecked": {
-      "release": "v367",
-      "route": "full-treatment-r3",
+      "release": "v670",
+      "route": "fix70c-source-review",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed.",
       "locator": "p. 1426",
       "outcome": "VERIFIED",
-      "changedAt": "2026-11-30T03:30:00+00:00"
+      "changedAt": "2026-12-12T23:23:46+02:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Abandon delayed adjuvant therapy.** Registry analyses show delayed adjuvant chemotherapy still reduces relapse after prolonged surgical recovery."
+          "body": ". Abandon it.** Delayed chemotherapy remains efficacious."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Reassess fitness after surgical recovery.** Waiting for recovery lets clinicians assess performance status without sacrificing adjuvant efficacy (p. 1426)."
+          "body": ". Reassess after recovery.** Benefit remains once he has recovered."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Switch to postoperative radiotherapy.** Postoperative radiotherapy addresses positive margins rather than systemic micrometastases in stage II NSCLC."
+          "body": ". Postoperative radiation.** Postoperative radiation is considered for a positive margin."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Substitute carboplatin for proven equality.** Large prospective adjuvant trials established survival benefit with cisplatin doublets rather than carboplatin. Carboplatin may substitute clinically when cisplatin is unsafe, not because trials proved equivalence."
+          "body": ". Carboplatin proven equal.** Large trials of carboplatin regimens remain sparse."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Delayed adjuvant chemotherapy after surgical recovery remains effective for resected stage II NSCLC.** Older adults often recover slowly from thoracotomy, yet convalescence alone does not eliminate benefit. Clinicians should reassess performance status, comorbidities, and renal reserve once recovery finishes.\n"
+        "text": "**Older adults recover more slowly from surgery, but delayed adjuvant chemotherapy upon recovery remains efficacious.** Benefit remains for those with stage II disease who recover properly, have good PS and no significant comorbidities, so fitness is reassessed after recovery.\n"
       },
       {
         "options": [
@@ -166546,7 +166553,7 @@
         ]
       },
       {
-        "text": "\nTrap: Slow postoperative recovery warrants delaying and reassessing fitness rather than abandoning adjuvant chemotherapy."
+        "text": "\nReference · Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 91, p. 1426"
       }
     ],
     "content_changed": true
@@ -166739,7 +166746,7 @@
     "id": "mcq-f0aa7f82242f6b6b94393715",
     "sourceIndex": 1959,
     "kind": "practice",
-    "q": "In which population was durvalumab studied in the PACIFIC trial as described in Hazzard?",
+    "q": "A 79-year-old woman with stage III NSCLC asks whether her treatment so far makes her eligible for durvalumab as studied in PACIFIC. Which treatment history matches the trial?",
     "o": [
       "Resectable stage III NSCLC after complete surgical resection",
       "Stage IV NSCLC after disease control with chemotherapy",
@@ -166751,7 +166758,7 @@
       2
     ],
     "t": "Hazzard",
-    "explanation": "**PACIFIC studied unresectable stage III NSCLC controlled after concurrent, not sequential, chemoradiation.** Consolidation durvalumab for 12 months improved progression-free survival and 5-year overall survival. Geriatric assessment helps identify older adults fit enough to complete the concurrent backbone.\n\n**A. Resectable stage III after surgery.** Postoperative adjuvant therapy follows surgical resection, as in trials like ADAURA and IMpower010.\n**B. Stage IV after induction chemotherapy.** Systemic treatment after metastatic induction chemotherapy is stage IV maintenance therapy. PACIFIC enrolled localized unresectable stage III disease treated with definitive chemoradiation.\n**C. Unresectable stage III after concurrent chemoradiation.** PACIFIC required unresectable stage III NSCLC without progression after concurrent platinum-based chemoradiation (p. 1426). Eligible patients received 12 months of consolidation durvalumab with significant survival gains.\n**D. Unresectable stage III after sequential therapy.** Sequential chemoradiation suits less fit older adults, yet PACIFIC mandated concurrent chemoradiation.\n\nTrap: Overlooking that PACIFIC required concurrent chemoradiation rather than sequential scheduling or surgical resection.",
+    "explanation": "**PACIFIC enrolled unresectable stage III NSCLC with disease control after concurrent chemoradiation.** Durvalumab or placebo was then given for 12 months, and durvalumab became the standard of care.\n\n**A. After complete resection.** PACIFIC enrolled unresectable disease.\n**B. Stage IV after chemotherapy.** PACIFIC enrolled stage III disease.\n**C. Unresectable stage III after concurrent chemoradiation.** This matches the trial.\n**D. After sequential chemoradiation.** The trial followed concurrent chemoradiation.\n\nReference · Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 91, p. 1426",
     "ref": "Hazzard Ch 91 — LUNG CANCER",
     "images": [],
     "topic": 26,
@@ -166760,46 +166767,46 @@
     "chapterTitle": "LUNG CANCER",
     "sourceType": "Hazzard practice",
     "sourceChecked": {
-      "release": "v393",
-      "route": "g6-audit",
+      "release": "v670",
+      "route": "fix70c-source-review",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed.",
       "locator": "p. 1426",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-02"
+      "changedAt": "2026-12-12T23:23:46+02:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Resectable stage III after surgery.** Postoperative adjuvant therapy follows surgical resection, as in trials like ADAURA and IMpower010."
+          "body": ". After complete resection.** PACIFIC enrolled unresectable disease."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Stage IV after induction chemotherapy.** Systemic treatment after metastatic induction chemotherapy is stage IV maintenance therapy. PACIFIC enrolled localized unresectable stage III disease treated with definitive chemoradiation."
+          "body": ". Stage IV after chemotherapy.** PACIFIC enrolled stage III disease."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Unresectable stage III after concurrent chemoradiation.** PACIFIC required unresectable stage III NSCLC without progression after concurrent platinum-based chemoradiation (p. 1426). Eligible patients received 12 months of consolidation durvalumab with significant survival gains."
+          "body": ". Unresectable stage III after concurrent chemoradiation.** This matches the trial."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Unresectable stage III after sequential therapy.** Sequential chemoradiation suits less fit older adults, yet PACIFIC mandated concurrent chemoradiation."
+          "body": ". After sequential chemoradiation.** The trial followed concurrent chemoradiation."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**PACIFIC studied unresectable stage III NSCLC controlled after concurrent, not sequential, chemoradiation.** Consolidation durvalumab for 12 months improved progression-free survival and 5-year overall survival. Geriatric assessment helps identify older adults fit enough to complete the concurrent backbone.\n"
+        "text": "**PACIFIC enrolled unresectable stage III NSCLC with disease control after concurrent chemoradiation.** Durvalumab or placebo was then given for 12 months, and durvalumab became the standard of care.\n"
       },
       {
         "options": [
@@ -166822,9 +166829,10 @@
         ]
       },
       {
-        "text": "\nTrap: Overlooking that PACIFIC required concurrent chemoradiation rather than sequential scheduling or surgical resection."
+        "text": "\nReference · Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 91, p. 1426"
       }
-    ]
+    ],
+    "content_changed": true
   },
   {
     "id": "mcq-ec1ec29961295cf8f9b08508",
@@ -167013,7 +167021,7 @@
     "id": "mcq-7378d95bc424f7b5533c52cd",
     "sourceIndex": 1962,
     "kind": "practice",
-    "q": "A 78-year-old man with limited-stage small-cell lung cancer completed concurrent chemoradiation 3 months ago with an excellent response. He remains independent, though his daughter reports new forgetfulness; brain MRI is normal. When discussing prophylactic cranial irradiation (PCI), which consideration is supported by Hazzard?",
+    "q": "A 78-year-old man with limited-stage small-cell lung cancer completed concurrent chemoradiation 3 months ago with an excellent response. He remains independent, though his daughter reports new forgetfulness; brain MRI is normal. Which consideration should shape the discussion of prophylactic cranial irradiation (PCI)?",
     "o": [
       "PCI has a detrimental effect on overall survival in limited-stage SCLC",
       "Baseline cognitive impairment raises concern for late neurocognitive effects",
@@ -167025,7 +167033,7 @@
       1
     ],
     "t": "Hazzard",
-    "explanation": "**Baseline cognitive impairment heightens vulnerability to late neurocognitive decline after prophylactic cranial irradiation.** Although PCI improves 3-year survival in responsive limited-stage SCLC, older survivors with longer expected survival face higher toxicity. Hippocampal-sparing techniques and memantine may reduce injury during whole-brain radiotherapy, yet neither eliminates neurocognitive risk.\n\n**A. Detrimental survival in limited-stage SCLC.** PCI worsened survival only in extensive-stage SCLC trials, not in limited-stage disease.\n**B. Baseline cognitive impairment increases risk.** Preexisting forgetfulness or subclinical cognitive impairment magnifies long-term radiation-induced cognitive decline after PCI (p. 1432).\n**C. Hippocampal sparing eliminates cognitive risk.** Hippocampal-sparing radiation and memantine lower cognitive injury during brain irradiation without eliminating risk.\n**D. Age 70–80 removes survival advantage.** Patients aged 70 to 80 with limited-stage SCLC still retain PCI survival benefit. Higher adverse-event rates rather than absent survival benefit drive caution in older patients.\n\nTrap: Hippocampal sparing reduces radiation injury without eliminating cognitive risk in older survivors.",
+    "explanation": "**Older adults with limited-stage SCLC may still gain survival from PCI but are at increased risk of adverse events.** Whole-brain radiation carries later neurocognitive effects, and patients with subclinical mild cognitive impairment at baseline may be at higher risk; hippocampal sparing and memantine show only initial promise.\n\n**A. Harmful to survival.** PCI improves survival in limited-stage SCLC; the detrimental effect was in extensive stage.\n**B. Baseline cognition raises risk.** Baseline cognitive impairment may raise the risk of late neurocognitive effects.\n**C. Sparing removes the risk.** These techniques have shown only initial promise.\n**D. No benefit at 70–80.** Adults 70 to 80 may still gain a survival advantage.\n\nReference · Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 91, p. 1432",
     "ref": "Hazzard Ch 91 — LUNG CANCER",
     "images": [],
     "topic": 26,
@@ -167034,46 +167042,46 @@
     "chapterTitle": "LUNG CANCER",
     "sourceType": "Hazzard practice",
     "sourceChecked": {
-      "release": "v367",
-      "route": "full-treatment-r3",
+      "release": "v670",
+      "route": "fix70c-source-review",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed.",
       "locator": "p. 1432",
       "outcome": "VERIFIED",
-      "changedAt": "2026-11-30T03:30:00+00:00"
+      "changedAt": "2026-12-12T23:23:46+02:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Detrimental survival in limited-stage SCLC.** PCI worsened survival only in extensive-stage SCLC trials, not in limited-stage disease."
+          "body": ". Harmful to survival.** PCI improves survival in limited-stage SCLC; the detrimental effect was in extensive stage."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Baseline cognitive impairment increases risk.** Preexisting forgetfulness or subclinical cognitive impairment magnifies long-term radiation-induced cognitive decline after PCI (p. 1432)."
+          "body": ". Baseline cognition raises risk.** Baseline cognitive impairment may raise the risk of late neurocognitive effects."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Hippocampal sparing eliminates cognitive risk.** Hippocampal-sparing radiation and memantine lower cognitive injury during brain irradiation without eliminating risk."
+          "body": ". Sparing removes the risk.** These techniques have shown only initial promise."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Age 70–80 removes survival advantage.** Patients aged 70 to 80 with limited-stage SCLC still retain PCI survival benefit. Higher adverse-event rates rather than absent survival benefit drive caution in older patients."
+          "body": ". No benefit at 70–80.** Adults 70 to 80 may still gain a survival advantage."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Baseline cognitive impairment heightens vulnerability to late neurocognitive decline after prophylactic cranial irradiation.** Although PCI improves 3-year survival in responsive limited-stage SCLC, older survivors with longer expected survival face higher toxicity. Hippocampal-sparing techniques and memantine may reduce injury during whole-brain radiotherapy, yet neither eliminates neurocognitive risk.\n"
+        "text": "**Older adults with limited-stage SCLC may still gain survival from PCI but are at increased risk of adverse events.** Whole-brain radiation carries later neurocognitive effects, and patients with subclinical mild cognitive impairment at baseline may be at higher risk; hippocampal sparing and memantine show only initial promise.\n"
       },
       {
         "options": [
@@ -167096,7 +167104,7 @@
         ]
       },
       {
-        "text": "\nTrap: Hippocampal sparing reduces radiation injury without eliminating cognitive risk in older survivors."
+        "text": "\nReference · Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 91, p. 1432"
       }
     ],
     "content_changed": true
@@ -167196,7 +167204,7 @@
     "id": "mcq-9ed65ef8b65c612305b3cdd7",
     "sourceIndex": 1964,
     "kind": "practice",
-    "q": "An 83-year-old man with metastatic non-small-cell lung cancer has an ALK gene rearrangement identified on tumor molecular testing. According to Hazzard, what is the clinical implication of this result?",
+    "q": "An 83-year-old man with metastatic non-small-cell lung cancer has an ALK gene rearrangement on tumor molecular testing. What is the clinical implication of this result?",
     "o": [
       "Smoking history should corroborate the alteration before selecting first-line targeted therapy",
       "Pembrolizumab monotherapy is preferred first-line therapy when PD-L1 is at least 50%",
@@ -167208,7 +167216,7 @@
       2
     ],
     "t": "Hazzard",
-    "explanation": "**ALK rearrangement in metastatic NSCLC directs first-line ALK inhibitor therapy over chemotherapy.** Targeted oral ALK inhibition improves disease control, quality of life, and progression-free survival regardless of smoking history or age. First-line agents such as alectinib, brigatinib, and lorlatinib preserve favorable efficacy and tolerability in older adults.\n\n**A. Corroborate with smoking history.** Molecular driver alterations guide targeted therapy independently of smoking history. Delaying an ALK inhibitor to reconcile smoking status risks unnecessary disease progression.\n**B. Prefer pembrolizumab if PD-L1 high.** Single-agent immunotherapy is inferior to matched tyrosine kinase inhibition in ALK-rearranged NSCLC. Oral ALK-targeted therapy remains preferred first line even when PD-L1 is 50% or higher.\n**C. ALK therapy improves QoL and PFS.** Matched oral ALK inhibitors deliver superior tumor control, quality of life, and progression-free survival (pp. 1427–1428).\n**D. Prefer chemotherapy above age 80.** Advanced age alone never precludes oral ALK-targeted therapy in metastatic NSCLC. Older adults gained substantial survival benefit in trials while chemotherapy causes worse toxicity.\n\nReference · Hazzard Ch 91 — LUNG CANCER.",
+    "explanation": "**When a molecular alteration such as ALK is found, targeting it gives better disease control, quality of life and progression-free survival than standard chemotherapy.** Alterations are more common in never- or light smokers but also occur in smokers; first-line options include alectinib and brigatinib, and trials frequently included older adults.\n\n**A. Confirm with smoking history.** Alterations can be found in smokers; the test result decides.\n**B. Pembrolizumab if PD-L1 high.** Pembrolizumab was established for patients without EGFR or ALK alterations.\n**C. ALK-targeted therapy.** Targeting the alteration gives better control, quality of life and PFS.\n**D. Chemotherapy over 80.** Targeted therapy trials frequently included older adults.\n\nReference · Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 91, pp. 1427–1428, Table 91-2",
     "ref": "Hazzard Ch 91 — LUNG CANCER",
     "images": [],
     "topic": 26,
@@ -167217,46 +167225,46 @@
     "chapterTitle": "LUNG CANCER",
     "sourceType": "Hazzard practice",
     "sourceChecked": {
-      "release": "v558",
-      "route": "v556-h8-option-balance",
+      "release": "v670",
+      "route": "fix70c-source-review",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed.",
-      "locator": "pp. 1427–1428",
+      "locator": "pp. 1427–1428, Table 91-2",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-09T01:00:00+02:00"
+      "changedAt": "2026-12-12T23:23:46+02:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Corroborate with smoking history.** Molecular driver alterations guide targeted therapy independently of smoking history. Delaying an ALK inhibitor to reconcile smoking status risks unnecessary disease progression."
+          "body": ". Confirm with smoking history.** Alterations can be found in smokers; the test result decides."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Prefer pembrolizumab if PD-L1 high.** Single-agent immunotherapy is inferior to matched tyrosine kinase inhibition in ALK-rearranged NSCLC. Oral ALK-targeted therapy remains preferred first line even when PD-L1 is 50% or higher."
+          "body": ". Pembrolizumab if PD-L1 high.** Pembrolizumab was established for patients without EGFR or ALK alterations."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". ALK therapy improves QoL and PFS.** Matched oral ALK inhibitors deliver superior tumor control, quality of life, and progression-free survival (pp. 1427–1428)."
+          "body": ". ALK-targeted therapy.** Targeting the alteration gives better control, quality of life and PFS."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Prefer chemotherapy above age 80.** Advanced age alone never precludes oral ALK-targeted therapy in metastatic NSCLC. Older adults gained substantial survival benefit in trials while chemotherapy causes worse toxicity."
+          "body": ". Chemotherapy over 80.** Targeted therapy trials frequently included older adults."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**ALK rearrangement in metastatic NSCLC directs first-line ALK inhibitor therapy over chemotherapy.** Targeted oral ALK inhibition improves disease control, quality of life, and progression-free survival regardless of smoking history or age. First-line agents such as alectinib, brigatinib, and lorlatinib preserve favorable efficacy and tolerability in older adults.\n"
+        "text": "**When a molecular alteration such as ALK is found, targeting it gives better disease control, quality of life and progression-free survival than standard chemotherapy.** Alterations are more common in never- or light smokers but also occur in smokers; first-line options include alectinib and brigatinib, and trials frequently included older adults.\n"
       },
       {
         "options": [
@@ -167279,7 +167287,7 @@
         ]
       },
       {
-        "text": "\nReference · Hazzard Ch 91 — LUNG CANCER."
+        "text": "\nReference · Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 91, pp. 1427–1428, Table 91-2"
       }
     ],
     "content_changed": true
@@ -167471,7 +167479,7 @@
     "id": "mcq-8940c3c4fa0b96a0958bc7df",
     "sourceIndex": 1967,
     "kind": "practice",
-    "q": "For a patient receiving osimertinib, which pair appears in Hazzard’s table of adverse effects of targeted lung cancer treatment?",
+    "q": "A 79-year-old woman is starting osimertinib for EGFR-mutant lung cancer. Which pair of adverse effects should be monitored?",
     "o": [
       "Peripheral neuropathy with cold-triggered sensory symptoms.",
       "Pneumonitis with QT-interval prolongation.",
@@ -167483,7 +167491,7 @@
       1
     ],
     "t": "Hazzard",
-    "explanation": "**Osimertinib carries key risks of pneumonitis, cardiomyopathy, and QTc-interval prolongation requiring active monitoring.** Additional recognized toxicities include dry skin, diarrhea, lymphopenia, and thrombocytopenia. Older adults need baseline and periodic electrocardiograms plus prompt evaluation of new cough or dyspnea.\n\n**A. Cold-triggered peripheral neuropathy.** Cold-triggered sensory dysesthesia and peripheral neuropathy characterize oxaliplatin chemotherapy rather than EGFR TKIs.\n**B. Pneumonitis and QT prolongation.** Pneumonitis and QTc-interval prolongation are hallmark high-stakes toxicities of osimertinib requiring vigilance (p. 1428).\n**C. Hypertension and impaired healing.** Hypertension, proteinuria, hemorrhage, and impaired wound healing characterize VEGF inhibitors like bevacizumab.\n**D. Hypothyroidism and immune colitis.** Autoimmune endocrinopathies and colitis characterize PD-1 or PD-L1 immune checkpoint inhibitors.\n\nTrap: Immune colitis and VEGF hypertension belong to checkpoint inhibitors and bevacizumab, not osimertinib.",
+    "explanation": "**Osimertinib's listed adverse effects include pneumonitis and a prolonged QT interval.** The others are dry skin, diarrhea, lymphopenia, thrombocytopenia and cardiomyopathy.\n\n**A. Cold-triggered neuropathy.** This is not an osimertinib effect.\n**B. Pneumonitis and QT prolongation.** Both are listed for osimertinib.\n**C. Hypertension and poor wound healing.** These are not listed for osimertinib.\n**D. Hypothyroidism and immune colitis.** Immune-related events belong to checkpoint inhibitors.\n\nReference · Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 91, p. 1428, Table 91-2",
     "ref": "Hazzard Ch 91 — LUNG CANCER",
     "images": [],
     "topic": 8,
@@ -167492,46 +167500,46 @@
     "chapterTitle": "LUNG CANCER",
     "sourceType": "Hazzard practice",
     "sourceChecked": {
-      "release": "v393",
-      "route": "g6-audit",
+      "release": "v670",
+      "route": "fix70c-source-review",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed.",
-      "locator": "p. 1428",
+      "locator": "p. 1428, Table 91-2",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-02"
+      "changedAt": "2026-12-12T23:23:46+02:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Cold-triggered peripheral neuropathy.** Cold-triggered sensory dysesthesia and peripheral neuropathy characterize oxaliplatin chemotherapy rather than EGFR TKIs."
+          "body": ". Cold-triggered neuropathy.** This is not an osimertinib effect."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Pneumonitis and QT prolongation.** Pneumonitis and QTc-interval prolongation are hallmark high-stakes toxicities of osimertinib requiring vigilance (p. 1428)."
+          "body": ". Pneumonitis and QT prolongation.** Both are listed for osimertinib."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Hypertension and impaired healing.** Hypertension, proteinuria, hemorrhage, and impaired wound healing characterize VEGF inhibitors like bevacizumab."
+          "body": ". Hypertension and poor wound healing.** These are not listed for osimertinib."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Hypothyroidism and immune colitis.** Autoimmune endocrinopathies and colitis characterize PD-1 or PD-L1 immune checkpoint inhibitors."
+          "body": ". Hypothyroidism and immune colitis.** Immune-related events belong to checkpoint inhibitors."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Osimertinib carries key risks of pneumonitis, cardiomyopathy, and QTc-interval prolongation requiring active monitoring.** Additional recognized toxicities include dry skin, diarrhea, lymphopenia, and thrombocytopenia. Older adults need baseline and periodic electrocardiograms plus prompt evaluation of new cough or dyspnea.\n"
+        "text": "**Osimertinib's listed adverse effects include pneumonitis and a prolonged QT interval.** The others are dry skin, diarrhea, lymphopenia, thrombocytopenia and cardiomyopathy.\n"
       },
       {
         "options": [
@@ -167554,9 +167562,10 @@
         ]
       },
       {
-        "text": "\nTrap: Immune colitis and VEGF hypertension belong to checkpoint inhibitors and bevacizumab, not osimertinib."
+        "text": "\nReference · Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 91, p. 1428, Table 91-2"
       }
-    ]
+    ],
+    "content_changed": true
   },
   {
     "id": "mcq-448cf2b25c0adb298bf26ef6",
