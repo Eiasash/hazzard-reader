@@ -151164,7 +151164,7 @@
     "id": "mcq-1022c846920c65105d58e1d0",
     "sourceIndex": 1788,
     "kind": "practice",
-    "q": "An 84-year-old man with symptomatic carotid stenosis is being assessed for intervention. Which comparison between carotid endarterectomy and transfemoral carotid artery stenting is described by Hazzard?",
+    "q": "An 84-year-old man with symptomatic carotid stenosis is being assessed for intervention. How do the complication profiles of carotid endarterectomy and transfemoral carotid stenting compare?",
     "o": [
       "More myocardial infarction with endarterectomy and more stroke with transfemoral stenting",
       "More stroke with endarterectomy and more myocardial infarction with transfemoral stenting",
@@ -151176,7 +151176,7 @@
       0
     ],
     "t": "Hazzard",
-    "explanation": "**Carotid endarterectomy carries higher myocardial infarction risk, while transfemoral stenting carries higher stroke risk.** Surgical stress increases perioperative myocardial infarction and transient cranial nerve injury during endarterectomy. Catheter navigation across calcified aortic arches increases embolic stroke during transfemoral stenting.\n\n**A. More infarction with endarterectomy.** Endarterectomy causes more myocardial infarction, whereas transfemoral stenting causes more perioperative stroke (p. 1214). Calcified aortic arches markedly raise stenting stroke risk in patients aged 80 and older.\n**B. Reversed complication risks.** Transfemoral stenting causes higher stroke rates, while endarterectomy causes higher myocardial infarction rates.\n**C. Lower risks with both.** Each revascularization approach elevates rather than lowers its characteristic perioperative complication.\n**D. Less nerve injury and stroke.** Endarterectomy carries higher cranial nerve injury rates, and transfemoral stenting carries higher stroke rates.\n\nTrap: Assuming a minimally invasive stent lowers stroke risk overlooks aortic arch emboli.",
+    "explanation": "**Each carotid procedure has its own main risk.** Myocardial infarction is more common with endarterectomy, whereas perioperative stroke is more common with transfemoral stenting; endarterectomy also has the highest rate of cranial nerve injury, though recovery is usually complete.\n\n**A. More MI with surgery, more stroke with stenting.** This is the comparison of the two procedures.\n**B. More stroke with surgery, more MI with stenting.** The risks are reversed.\n**C. Less MI with surgery, less stroke with stenting.** Both halves are reversed.\n**D. Less nerve injury with surgery.** Endarterectomy has the highest rate of cranial nerve injury, and stenting has more stroke.\n\nReference · Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 78, p. 1214",
     "ref": "Hazzard Ch 78 — PERIPHERAL VASCULAR DISEASE",
     "images": [],
     "topic": 17,
@@ -151185,46 +151185,46 @@
     "chapterTitle": "Peripheral Vascular Disease",
     "sourceType": "Hazzard practice",
     "sourceChecked": {
-      "release": "v369",
-      "route": "round5-audit",
+      "release": "v670",
+      "route": "fix70c-source-review",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed.",
       "locator": "p. 1214",
       "outcome": "VERIFIED",
-      "changedAt": "2026-11-30T07:00:00+00:00"
+      "changedAt": "2026-12-12T23:22:49+02:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". More infarction with endarterectomy.** Endarterectomy causes more myocardial infarction, whereas transfemoral stenting causes more perioperative stroke (p. 1214). Calcified aortic arches markedly raise stenting stroke risk in patients aged 80 and older."
+          "body": ". More MI with surgery, more stroke with stenting.** This is the comparison of the two procedures."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Reversed complication risks.** Transfemoral stenting causes higher stroke rates, while endarterectomy causes higher myocardial infarction rates."
+          "body": ". More stroke with surgery, more MI with stenting.** The risks are reversed."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Lower risks with both.** Each revascularization approach elevates rather than lowers its characteristic perioperative complication."
+          "body": ". Less MI with surgery, less stroke with stenting.** Both halves are reversed."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Less nerve injury and stroke.** Endarterectomy carries higher cranial nerve injury rates, and transfemoral stenting carries higher stroke rates."
+          "body": ". Less nerve injury with surgery.** Endarterectomy has the highest rate of cranial nerve injury, and stenting has more stroke."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Carotid endarterectomy carries higher myocardial infarction risk, while transfemoral stenting carries higher stroke risk.** Surgical stress increases perioperative myocardial infarction and transient cranial nerve injury during endarterectomy. Catheter navigation across calcified aortic arches increases embolic stroke during transfemoral stenting.\n"
+        "text": "**Each carotid procedure has its own main risk.** Myocardial infarction is more common with endarterectomy, whereas perioperative stroke is more common with transfemoral stenting; endarterectomy also has the highest rate of cranial nerve injury, though recovery is usually complete.\n"
       },
       {
         "options": [
@@ -151247,15 +151247,16 @@
         ]
       },
       {
-        "text": "\nTrap: Assuming a minimally invasive stent lowers stroke risk overlooks aortic arch emboli."
+        "text": "\nReference · Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 78, p. 1214"
       }
-    ]
+    ],
+    "content_changed": true
   },
   {
     "id": "mcq-18e6cc1491ac1b1ca673da7c",
     "sourceIndex": 1789,
     "kind": "practice",
-    "q": "A 78-year-old woman is under surveillance for an asymptomatic abdominal aortic aneurysm. According to Hazzard, which finding is the main determinant of rupture risk and the timing of intervention?",
+    "q": "A 78-year-old woman is under surveillance for an asymptomatic abdominal aortic aneurysm. Which finding is the main determinant of rupture risk and of the timing of intervention?",
     "o": [
       "Palpable pulsatile abdominal mass",
       "Elevated mean arterial pressure",
@@ -151267,7 +151268,7 @@
       3
     ],
     "t": "Hazzard",
-    "explanation": "**Maximum vessel diameter is the primary determinant of aneurysm rupture risk and repair timing.** Annual rupture risk rises steeply with size, guiding ultrasound surveillance intervals. Elective repair is generally indicated at 5.0 cm in women and 5.5 cm in men.\n\n**A. Palpable pulsatile abdominal mass.** Abdominal palpation misses many aneurysms and cannot measure rupture risk or repair timing.\n**B. Elevated mean arterial pressure.** Hypertension independently increases rupture risk but does not determine elective repair timing.\n**C. Reduced forced expiratory volume.** Low forced expiratory volume raises rupture and surgical risk without setting repair thresholds.\n**D. Maximum measured vessel diameter.** Aneurysm diameter determines surveillance frequency and elective repair thresholds in both sexes (pp. 1214–1216). Women undergo earlier repair around 5.0 cm because rupture occurs at smaller sizes.\n\nTrap: Elevated pressure and low FEV1 raise rupture risk, yet diameter dictates repair timing.",
+    "explanation": "**The size of the aneurysm determines both rupture risk and the timing of repair.** Yearly rupture risk rises with diameter, from 0% to 0.5% under 4 cm to 30% over 7 cm, and repair is generally indicated above 5.5 cm in men and 5 cm in women in good-risk patients.\n\n**A. Pulsatile mass.** Examination finds only 29% of aneurysms of 3 to 3.9 cm; it does not set timing.\n**B. Mean blood pressure.** Elevated mean pressure is a risk factor for rupture, but size is the major determining factor.\n**C. Low FEV1.** Low FEV1 is a risk factor for rupture, but size is the major determining factor.\n**D. Maximum diameter.** Size is the major determinant of rupture risk and the timing of intervention.\n\nReference · Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 78, pp. 1214–1215",
     "ref": "Hazzard Ch 78 — PERIPHERAL VASCULAR DISEASE",
     "images": [],
     "topic": 17,
@@ -151276,46 +151277,46 @@
     "chapterTitle": "Peripheral Vascular Disease",
     "sourceType": "Hazzard practice",
     "sourceChecked": {
-      "release": "v369",
-      "route": "round5-audit",
+      "release": "v670",
+      "route": "fix70c-source-review",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed.",
-      "locator": "pp. 1214–1216, Table 78-2",
+      "locator": "pp. 1214–1215",
       "outcome": "VERIFIED",
-      "changedAt": "2026-11-30T07:00:00+00:00"
+      "changedAt": "2026-12-12T23:22:49+02:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Palpable pulsatile abdominal mass.** Abdominal palpation misses many aneurysms and cannot measure rupture risk or repair timing."
+          "body": ". Pulsatile mass.** Examination finds only 29% of aneurysms of 3 to 3.9 cm; it does not set timing."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Elevated mean arterial pressure.** Hypertension independently increases rupture risk but does not determine elective repair timing."
+          "body": ". Mean blood pressure.** Elevated mean pressure is a risk factor for rupture, but size is the major determining factor."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Reduced forced expiratory volume.** Low forced expiratory volume raises rupture and surgical risk without setting repair thresholds."
+          "body": ". Low FEV1.** Low FEV1 is a risk factor for rupture, but size is the major determining factor."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Maximum measured vessel diameter.** Aneurysm diameter determines surveillance frequency and elective repair thresholds in both sexes (pp. 1214–1216). Women undergo earlier repair around 5.0 cm because rupture occurs at smaller sizes."
+          "body": ". Maximum diameter.** Size is the major determinant of rupture risk and the timing of intervention."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Maximum vessel diameter is the primary determinant of aneurysm rupture risk and repair timing.** Annual rupture risk rises steeply with size, guiding ultrasound surveillance intervals. Elective repair is generally indicated at 5.0 cm in women and 5.5 cm in men.\n"
+        "text": "**The size of the aneurysm determines both rupture risk and the timing of repair.** Yearly rupture risk rises with diameter, from 0% to 0.5% under 4 cm to 30% over 7 cm, and repair is generally indicated above 5.5 cm in men and 5 cm in women in good-risk patients.\n"
       },
       {
         "options": [
@@ -151338,7 +151339,7 @@
         ]
       },
       {
-        "text": "\nTrap: Elevated pressure and low FEV1 raise rupture risk, yet diameter dictates repair timing."
+        "text": "\nReference · Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 78, pp. 1214–1215"
       }
     ],
     "content_changed": true
@@ -151347,7 +151348,7 @@
     "id": "mcq-7b7a470a6281026e784dd2dd",
     "sourceIndex": 1790,
     "kind": "practice",
-    "q": "An 81-year-old man with a 4.8-cm abdominal aortic aneurysm undergoes annual ultrasound surveillance. Which recommendation agrees with Hazzard’s surveillance and medical-management principles for a small aneurysm?",
+    "q": "An 81-year-old man with a 4.8-cm abdominal aortic aneurysm has yearly ultrasound surveillance. Which recommendation about his surveillance and medical management is correct?",
     "o": [
       "Consider doxycycline treatment to slow expansion of the small aneurysm",
       "Reduce aerobic activity to decrease the risk of aneurysm rupture",
@@ -151359,7 +151360,7 @@
       2
     ],
     "t": "Hazzard",
-    "explanation": "**New aneurysm-related symptoms override routine surveillance schedules and require prompt repeat imaging.** Ultrasound monitors asymptomatic aneurysms, while smoking cessation and cardiovascular risk control reduce complications. Aerobic exercise stays safe, and no medication slows aneurysm expansion.\n\n**A. Doxycycline to slow expansion.** Randomized trials showed doxycycline does not slow small abdominal aortic aneurysm growth.\n**B. Reducing aerobic exercise.** Moderate aerobic exercise does not trigger aneurysm rupture and remains strongly encouraged.\n**C. Prompt imaging for symptoms.** New abdominal, flank, or back pain requires urgent imaging to exclude impending rupture (p. 1215).\n**D. First-line MRI surveillance.** Abdominal ultrasonography is the preferred first-line surveillance modality for abdominal aortic aneurysms.\n\nTrap: Doxycycline does not slow aneurysm growth, and aerobic exercise remains completely safe.",
+    "explanation": "**A 4.0–4.9 cm aneurysm is imaged every 12 months, sooner if symptoms appear.** Any symptoms possibly related to the aneurysm should prompt a repeat study to exclude rapid expansion; medical management controls risk factors and keeps the patient active.\n\n**A. Doxycycline.** A trial of doxycycline to slow growth of small aneurysms showed no benefit.\n**B. Less aerobic activity.** Exercise does not cause rupture, and aerobic activity should be encouraged.\n**C. Repeat imaging if symptoms.** Symptoms possibly related to the aneurysm prompt a repeat study to exclude rapid expansion.\n**D. MRI first-line.** MRI should not be first-line imaging; ultrasound is preferred.\n\nReference · Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 78, pp. 1215–1216, Table 78-2",
     "ref": "Hazzard 8e (marked) · p. 1215, AAA surveillance",
     "images": [],
     "topic": 17,
@@ -151370,46 +151371,46 @@
     "topics": [],
     "label": "Source: Hazzard 8e (marked) · p. 1215, AAA surveillance",
     "sourceChecked": {
-      "release": "v369",
-      "route": "round5-audit",
+      "release": "v670",
+      "route": "fix70c-source-review",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed.",
       "locator": "pp. 1215–1216, Table 78-2",
       "outcome": "VERIFIED",
-      "changedAt": "2026-11-30T07:00:00+00:00"
+      "changedAt": "2026-12-12T23:22:49+02:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Doxycycline to slow expansion.** Randomized trials showed doxycycline does not slow small abdominal aortic aneurysm growth."
+          "body": ". Doxycycline.** A trial of doxycycline to slow growth of small aneurysms showed no benefit."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Reducing aerobic exercise.** Moderate aerobic exercise does not trigger aneurysm rupture and remains strongly encouraged."
+          "body": ". Less aerobic activity.** Exercise does not cause rupture, and aerobic activity should be encouraged."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Prompt imaging for symptoms.** New abdominal, flank, or back pain requires urgent imaging to exclude impending rupture (p. 1215)."
+          "body": ". Repeat imaging if symptoms.** Symptoms possibly related to the aneurysm prompt a repeat study to exclude rapid expansion."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". First-line MRI surveillance.** Abdominal ultrasonography is the preferred first-line surveillance modality for abdominal aortic aneurysms."
+          "body": ". MRI first-line.** MRI should not be first-line imaging; ultrasound is preferred."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**New aneurysm-related symptoms override routine surveillance schedules and require prompt repeat imaging.** Ultrasound monitors asymptomatic aneurysms, while smoking cessation and cardiovascular risk control reduce complications. Aerobic exercise stays safe, and no medication slows aneurysm expansion.\n"
+        "text": "**A 4.0–4.9 cm aneurysm is imaged every 12 months, sooner if symptoms appear.** Any symptoms possibly related to the aneurysm should prompt a repeat study to exclude rapid expansion; medical management controls risk factors and keeps the patient active.\n"
       },
       {
         "options": [
@@ -151432,15 +151433,16 @@
         ]
       },
       {
-        "text": "\nTrap: Doxycycline does not slow aneurysm growth, and aerobic exercise remains completely safe."
+        "text": "\nReference · Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 78, pp. 1215–1216, Table 78-2"
       }
-    ]
+    ],
+    "content_changed": true
   },
   {
     "id": "mcq-dc273bbcbd9d3932d110ec30",
     "sourceIndex": 1791,
     "kind": "practice",
-    "q": "A 79-year-old woman has peripheral arterial disease (ABI 0.45), stage 4 CKD (eGFR 22), and a recent fall with hip fracture. Claudication now limits walking to 15 meters, and duplex shows 80% superficial femoral artery stenosis. She takes clopidogrel 75 mg, atorvastatin 40 mg, and metoprolol 25 mg twice daily. Once cleared to begin rehabilitation, which walking protocol aligns with Hazzard’s exercise therapy for claudication?",
+    "q": "A 79-year-old woman with peripheral arterial disease (ABI 0.45) is recovering from a hip fracture; claudication now limits her walking to 15 meters. Once she is cleared to start rehabilitation, which walking program is appropriate?",
     "o": [
       "Walk toward 30 minutes but stop at initial pain onset, 3 times weekly",
       "Walk beyond pain onset in repeated bouts for 30 minutes, 3 times weekly",
@@ -151452,7 +151454,7 @@
       1
     ],
     "t": "Hazzard",
-    "explanation": "**Claudication exercise therapy uses repeated walking bouts past pain onset with rest intervals.** Structured programs progress to 30 to 45 minutes of active walking at least three times weekly without causing muscle damage. Skeletal muscle adaptation and improved perfusion efficiency expand walking distance even with severe arterial stenosis.\n\n**A. Stop at initial pain.** Stopping at initial pain omits the exertional stimulus needed to expand walking capacity.\n**B. Repeated bouts past pain.** Intermittent walking beyond pain onset with rest breaks safely maximizes claudication walking distance (p. 1211).\n**C. Walk below pain threshold.** Pain-free walking fails to deliver the ischemic-recovery stimulus required for maximal gains.\n**D. Continuous walking without rest.** Uninterrupted walking past pain for 30 minutes is unsafe and poorly tolerated.\n\nTrap: Low ABI tempts pain-free walking, yet intermittent walking into tolerable pain works best.",
+    "explanation": "**Exercise therapy for claudication means walking into the pain, in repeated bouts.** Patients walk beyond the onset of pain for as long as they can safely tolerate, repeating a series of walking trials in 30-minute sessions three times a week; walking through pain does not harm the legs and increases walking distance by 50% to 200%.\n\n**A. Stop at first pain.** Walking beyond the onset of pain is what improves distance.\n**B. Repeated bouts past pain.** This is the classic exercise program.\n**C. Below the pain threshold.** Patients are encouraged to walk to and through the onset of pain.\n**D. Continuous, no rest.** The program uses a series of walking trials, not one continuous walk.\n\nReference · Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 78, p. 1211",
     "ref": "Hazzard Ch 78 — PERIPHERAL VASCULAR DISEASE",
     "images": [],
     "topic": 17,
@@ -151461,46 +151463,46 @@
     "chapterTitle": "Peripheral Vascular Disease",
     "sourceType": "Hazzard practice",
     "sourceChecked": {
-      "release": "v393",
-      "route": "audit-1202-g5",
+      "release": "v670",
+      "route": "fix70c-source-review",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed.",
       "locator": "p. 1211",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-02"
+      "changedAt": "2026-12-12T23:22:49+02:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Stop at initial pain.** Stopping at initial pain omits the exertional stimulus needed to expand walking capacity."
+          "body": ". Stop at first pain.** Walking beyond the onset of pain is what improves distance."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Repeated bouts past pain.** Intermittent walking beyond pain onset with rest breaks safely maximizes claudication walking distance (p. 1211)."
+          "body": ". Repeated bouts past pain.** This is the classic exercise program."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Walk below pain threshold.** Pain-free walking fails to deliver the ischemic-recovery stimulus required for maximal gains."
+          "body": ". Below the pain threshold.** Patients are encouraged to walk to and through the onset of pain."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Continuous walking without rest.** Uninterrupted walking past pain for 30 minutes is unsafe and poorly tolerated."
+          "body": ". Continuous, no rest.** The program uses a series of walking trials, not one continuous walk."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Claudication exercise therapy uses repeated walking bouts past pain onset with rest intervals.** Structured programs progress to 30 to 45 minutes of active walking at least three times weekly without causing muscle damage. Skeletal muscle adaptation and improved perfusion efficiency expand walking distance even with severe arterial stenosis.\n"
+        "text": "**Exercise therapy for claudication means walking into the pain, in repeated bouts.** Patients walk beyond the onset of pain for as long as they can safely tolerate, repeating a series of walking trials in 30-minute sessions three times a week; walking through pain does not harm the legs and increases walking distance by 50% to 200%.\n"
       },
       {
         "options": [
@@ -151523,7 +151525,7 @@
         ]
       },
       {
-        "text": "\nTrap: Low ABI tempts pain-free walking, yet intermittent walking into tolerable pain works best."
+        "text": "\nReference · Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 78, p. 1211"
       }
     ],
     "content_changed": true
@@ -151898,11 +151900,11 @@
     "id": "mcq-d27afce187bf131c421e9848",
     "sourceIndex": 1796,
     "kind": "practice",
-    "q": "An 80-year-old woman with peripheral arterial disease and intermittent claudication remains limited in walking despite supervised exercise. She takes an antiplatelet agent and a statin, has no heart failure, and is not currently scheduled for a vascular intervention. Which additional recommendation is supported by Hazzard?",
+    "q": "An 80-year-old woman with intermittent claudication remains limited despite supervised exercise. She takes an antiplatelet agent and a statin, has no heart failure and is not scheduled for intervention. Which addition is appropriate?",
     "o": [
-      "Add cilostazol to improve walking distance limited by claudication.",
+      "Add cilostazol to lengthen her walking distance.",
       "Reduce painful walking to protect the limb muscles from injury.",
-      "Prioritize antiplatelet therapy over exercise for greater walking improvement.",
+      "Prioritize antiplatelet therapy over exercise for walking gains.",
       "Obtain invasive angiography as the initial study of vascular anatomy."
     ],
     "c": 0,
@@ -151910,7 +151912,7 @@
       0
     ],
     "t": "Hazzard",
-    "explanation": "**Adding cilostazol improves claudication walking distance when exercise fails and heart failure is absent.** Cilostazol is a phosphodiesterase III inhibitor that boosts walking distance alongside antiplatelet and statin therapy. Any severity of heart failure contraindicates cilostazol because of increased mortality.\n\n**A. Add cilostazol therapy.** Cilostazol provides the strongest pharmacologic evidence for lengthening claudication walking distance (pp. 1210–1211). Absence of heart failure makes cilostazol both safe and appropriate here.\n**B. Reduce painful walking.** Walking through claudication pain improves distance without injuring leg muscles. Activity restriction applies only to acute or critical limb-threatening ischemia.\n**C. Prioritize antiplatelets over exercise.** Antiplatelets prevent cardiovascular events but add minimal walking distance compared with supervised exercise.\n**D. Initial invasive angiography.** Noninvasive ankle-brachial index and duplex ultrasound precede invasive arterial imaging.\n\nTrap: Antiplatelets prevent cardiovascular events, whereas only exercise and cilostazol reliably lengthen walking distance.",
+    "explanation": "**Cilostazol is the drug with the most data for intermittent claudication.** It is FDA approved for claudication and improves walking distance by up to 50%; caution is needed in heart failure, and antiplatelet agents improve walking only marginally compared with exercise.\n\n**A. Add cilostazol.** Cilostazol has the most data for improving walking distance in claudication.\n**B. Walk less.** Walking through pain has no adverse effect on the legs and increases distance.\n**C. Antiplatelets over exercise.** The gain from antiplatelets is marginal compared with exercise.\n**D. Invasive angiography first.** Invasive studies are not used initially; the ankle-brachial index is the first test.\n\nReference · Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 78, pp. 1210–1211",
     "ref": "Hazzard 8e, Ch78, p1211. 2024 ACC/AHA Lower Extremity PAD Guideline.",
     "images": [],
     "topic": 17,
@@ -151920,46 +151922,46 @@
     "sourceType": "Hazzard practice",
     "label": "Source: Hazzard 8e (marked) · p. 1211",
     "sourceChecked": {
-      "release": "v369",
-      "route": "round5-audit",
+      "release": "v670",
+      "route": "fix70c-source-review",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed.",
       "locator": "pp. 1210–1211",
       "outcome": "VERIFIED",
-      "changedAt": "2026-11-30T07:00:00+00:00"
+      "changedAt": "2026-12-12T23:22:49+02:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Add cilostazol therapy.** Cilostazol provides the strongest pharmacologic evidence for lengthening claudication walking distance (pp. 1210–1211). Absence of heart failure makes cilostazol both safe and appropriate here."
+          "body": ". Add cilostazol.** Cilostazol has the most data for improving walking distance in claudication."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Reduce painful walking.** Walking through claudication pain improves distance without injuring leg muscles. Activity restriction applies only to acute or critical limb-threatening ischemia."
+          "body": ". Walk less.** Walking through pain has no adverse effect on the legs and increases distance."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Prioritize antiplatelets over exercise.** Antiplatelets prevent cardiovascular events but add minimal walking distance compared with supervised exercise."
+          "body": ". Antiplatelets over exercise.** The gain from antiplatelets is marginal compared with exercise."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Initial invasive angiography.** Noninvasive ankle-brachial index and duplex ultrasound precede invasive arterial imaging."
+          "body": ". Invasive angiography first.** Invasive studies are not used initially; the ankle-brachial index is the first test."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Adding cilostazol improves claudication walking distance when exercise fails and heart failure is absent.** Cilostazol is a phosphodiesterase III inhibitor that boosts walking distance alongside antiplatelet and statin therapy. Any severity of heart failure contraindicates cilostazol because of increased mortality.\n"
+        "text": "**Cilostazol is the drug with the most data for intermittent claudication.** It is FDA approved for claudication and improves walking distance by up to 50%; caution is needed in heart failure, and antiplatelet agents improve walking only marginally compared with exercise.\n"
       },
       {
         "options": [
@@ -151982,7 +151984,7 @@
         ]
       },
       {
-        "text": "\nTrap: Antiplatelets prevent cardiovascular events, whereas only exercise and cilostazol reliably lengthen walking distance."
+        "text": "\nReference · Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 78, pp. 1210–1211"
       }
     ],
     "content_changed": true
@@ -152175,7 +152177,7 @@
     "id": "mcq-82a8b9629027ac2af839ee0d",
     "sourceIndex": 1799,
     "kind": "practice",
-    "q": "An 85-year-old man who is a good surgical candidate is under surveillance for an asymptomatic infrarenal abdominal aortic aneurysm. According to Hazzard, which surveillance finding is an accepted indication for elective repair?",
+    "q": "An 85-year-old man who is a good surgical candidate is under surveillance for an asymptomatic infrarenal abdominal aortic aneurysm. Which finding is an accepted indication for elective repair?",
     "o": [
       "Diameter of 5.3 cm with 0.2 cm expansion over 6 months",
       "Diameter of 5.1 cm with 0.7 cm expansion over 24 months",
@@ -152187,7 +152189,7 @@
       3
     ],
     "t": "Hazzard",
-    "explanation": "**Aneurysm growth exceeding 0.5 cm over 6 months indicates elective repair below threshold.** Average abdominal aortic aneurysms expand slowly at 0.1 to 0.4 cm per year. Elective repair in men is indicated at 5.5 cm, symptoms, or rapid expansion.\n\n**A. 5.3 cm with slow growth.** Diameter below 5.5 cm with 0.4 cm annual growth requires six-month ultrasound surveillance.\n**B. 5.1 cm over 24 months.** Expansion of 0.7 cm over 24 months averages 0.35 cm per year.\n**C. 4.6 cm over 24 months.** Growth of 0.6 cm over 24 months equals 0.3 cm per year. Slow expansion under 5.0 cm in men calls for annual ultrasound surveillance.\n**D. 4.9 cm with rapid growth.** Expansion of 0.6 cm in 6 months exceeds the 0.5 cm rapid-growth threshold (pp. 1215–1216). Rapid expansion justifies elective surgical repair even when diameter remains under 5.5 cm.\n\nTrap: Larger baseline diameters or two-year totals distract from checking six-month growth velocity.",
+    "explanation": "**Size usually decides repair, but rapid growth also does.** Average growth is 0.1 to 0.4 cm per year; expansion of more than 0.50 cm in 6 months is an indication for intervention even below the size threshold of 5.5 cm in men.\n\n**A. 5.3 cm, slow growth.** Under 5.5 cm with slow growth stays under 6-monthly surveillance.\n**B. 5.1 cm, 0.7 cm in 2 years.** This is about 0.35 cm a year, within the usual rate.\n**C. 4.6 cm, 0.6 cm in 2 years.** This is slow growth; a 4.0–4.9 cm aneurysm is imaged yearly.\n**D. 4.9 cm, 0.6 cm in 6 months.** Growth of more than 0.50 cm in 6 months is an indication for repair.\n\nTrap: Check the time over which the growth occurred, not only the total.\n\nReference · Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 78, pp. 1215–1216, Table 78-2",
     "ref": "Hazzard Ch 78 — PERIPHERAL VASCULAR DISEASE",
     "images": [],
     "topic": 17,
@@ -152196,46 +152198,46 @@
     "chapterTitle": "Peripheral Vascular Disease",
     "sourceType": "Hazzard practice",
     "sourceChecked": {
-      "release": "v369",
-      "route": "round5-audit",
+      "release": "v670",
+      "route": "fix70c-source-review",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed.",
       "locator": "pp. 1215–1216, Table 78-2",
       "outcome": "VERIFIED",
-      "changedAt": "2026-11-30T07:00:00+00:00"
+      "changedAt": "2026-12-12T23:22:49+02:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". 5.3 cm with slow growth.** Diameter below 5.5 cm with 0.4 cm annual growth requires six-month ultrasound surveillance."
+          "body": ". 5.3 cm, slow growth.** Under 5.5 cm with slow growth stays under 6-monthly surveillance."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". 5.1 cm over 24 months.** Expansion of 0.7 cm over 24 months averages 0.35 cm per year."
+          "body": ". 5.1 cm, 0.7 cm in 2 years.** This is about 0.35 cm a year, within the usual rate."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". 4.6 cm over 24 months.** Growth of 0.6 cm over 24 months equals 0.3 cm per year. Slow expansion under 5.0 cm in men calls for annual ultrasound surveillance."
+          "body": ". 4.6 cm, 0.6 cm in 2 years.** This is slow growth; a 4.0–4.9 cm aneurysm is imaged yearly."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". 4.9 cm with rapid growth.** Expansion of 0.6 cm in 6 months exceeds the 0.5 cm rapid-growth threshold (pp. 1215–1216). Rapid expansion justifies elective surgical repair even when diameter remains under 5.5 cm."
+          "body": ". 4.9 cm, 0.6 cm in 6 months.** Growth of more than 0.50 cm in 6 months is an indication for repair."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Aneurysm growth exceeding 0.5 cm over 6 months indicates elective repair below threshold.** Average abdominal aortic aneurysms expand slowly at 0.1 to 0.4 cm per year. Elective repair in men is indicated at 5.5 cm, symptoms, or rapid expansion.\n"
+        "text": "**Size usually decides repair, but rapid growth also does.** Average growth is 0.1 to 0.4 cm per year; expansion of more than 0.50 cm in 6 months is an indication for intervention even below the size threshold of 5.5 cm in men.\n"
       },
       {
         "options": [
@@ -152258,7 +152260,7 @@
         ]
       },
       {
-        "text": "\nTrap: Larger baseline diameters or two-year totals distract from checking six-month growth velocity."
+        "text": "\nTrap: Check the time over which the growth occurred, not only the total.\n\nReference · Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 78, pp. 1215–1216, Table 78-2"
       }
     ],
     "content_changed": true
@@ -152358,7 +152360,7 @@
     "id": "mcq-d606d4971ee0e51892e25d64",
     "sourceIndex": 1801,
     "kind": "practice",
-    "q": "An 81-year-old man with symptomatic carotid stenosis and coronary artery disease is being evaluated for revascularization. According to Hazzard, why is carotid endarterectomy generally preferred over transfemoral carotid artery stenting in patients older than 80 years?",
+    "q": "An 81-year-old man with symptomatic carotid stenosis and coronary artery disease is being evaluated for revascularization. Why is carotid endarterectomy generally preferred over transfemoral stenting in patients older than 80?",
     "o": [
       "Transfemoral stenting carries a higher risk of cranial nerve injury",
       "Transfemoral stenting carries a higher risk of myocardial infarction",
@@ -152370,7 +152372,7 @@
       2
     ],
     "t": "Hazzard",
-    "explanation": "**Carotid endarterectomy is preferred over transfemoral stenting past age 80 because stenting increases perioperative stroke.** Age-related aortic arch calcification makes transfemoral catheter navigation hazardous and raises 30-day stroke or death rates. Although coronary artery disease can favor stenting in younger patients, advanced age makes stroke the decisive hazard.\n\n**A. Cranial nerve injury risk.** Endarterectomy carries a higher risk of cranial nerve injury than stenting.\n**B. Myocardial infarction risk.** Endarterectomy carries a higher risk of myocardial infarction than transfemoral stenting.\n**C. Perioperative stroke risk.** Transfemoral stenting raises perioperative stroke risk in patients older than 80 years (p. 1214).\n**D. Coronary disease contraindication.** Significant coronary artery disease is an indication for stenting rather than a contraindication.\n\nTrap: Coexisting coronary disease makes stent-related infarction tempting, but age over 80 favors endarterectomy.",
+    "explanation": "**Stenting carries more stroke in older patients.** Aortic arch anatomy with calcific lesions makes transfemoral stenting challenging, and studies have shown increased stroke rates in older patients, so endarterectomy is generally preferred after 80.\n\n**A. Cranial nerve injury.** Endarterectomy, not stenting, has the highest rate of cranial nerve injury.\n**B. Myocardial infarction.** MI is more common with endarterectomy.\n**C. Perioperative stroke.** Increased stroke rates with stenting in older patients are the reason.\n**D. Contraindicated with CAD.** Significant coronary disease is one of the indications for stenting.\n\nReference · Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 78, p. 1214",
     "ref": "Hazzard Ch 78 — PERIPHERAL VASCULAR DISEASE",
     "images": [],
     "topic": 38,
@@ -152379,46 +152381,46 @@
     "chapterTitle": "Peripheral Vascular Disease",
     "sourceType": "Hazzard practice",
     "sourceChecked": {
-      "release": "v369",
-      "route": "round5-audit",
+      "release": "v670",
+      "route": "fix70c-source-review",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed.",
       "locator": "p. 1214",
       "outcome": "VERIFIED",
-      "changedAt": "2026-11-30T07:00:00+00:00"
+      "changedAt": "2026-12-12T23:22:49+02:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Cranial nerve injury risk.** Endarterectomy carries a higher risk of cranial nerve injury than stenting."
+          "body": ". Cranial nerve injury.** Endarterectomy, not stenting, has the highest rate of cranial nerve injury."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Myocardial infarction risk.** Endarterectomy carries a higher risk of myocardial infarction than transfemoral stenting."
+          "body": ". Myocardial infarction.** MI is more common with endarterectomy."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Perioperative stroke risk.** Transfemoral stenting raises perioperative stroke risk in patients older than 80 years (p. 1214)."
+          "body": ". Perioperative stroke.** Increased stroke rates with stenting in older patients are the reason."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Coronary disease contraindication.** Significant coronary artery disease is an indication for stenting rather than a contraindication."
+          "body": ". Contraindicated with CAD.** Significant coronary disease is one of the indications for stenting."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Carotid endarterectomy is preferred over transfemoral stenting past age 80 because stenting increases perioperative stroke.** Age-related aortic arch calcification makes transfemoral catheter navigation hazardous and raises 30-day stroke or death rates. Although coronary artery disease can favor stenting in younger patients, advanced age makes stroke the decisive hazard.\n"
+        "text": "**Stenting carries more stroke in older patients.** Aortic arch anatomy with calcific lesions makes transfemoral stenting challenging, and studies have shown increased stroke rates in older patients, so endarterectomy is generally preferred after 80.\n"
       },
       {
         "options": [
@@ -152441,7 +152443,7 @@
         ]
       },
       {
-        "text": "\nTrap: Coexisting coronary disease makes stent-related infarction tempting, but age over 80 favors endarterectomy."
+        "text": "\nReference · Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 78, p. 1214"
       }
     ],
     "content_changed": true
@@ -152462,7 +152464,7 @@
       1
     ],
     "t": "Hazzard",
-    "explanation": "**New rest pain after arterial bypass must be evaluated immediately for decreased arterial inflow.** Graft thrombosis or inflow failure causes distal foot pain when perfusion cannot meet basal tissue needs. Clinicians must also test motor and sensory function because limb viability depends on more than pulses alone.\n\n**A. Increased arterial inflow.** Restored arterial inflow relieves ischemia rather than causing severe ischemic rest pain.\n**B. Decreased arterial inflow.** Insufficient arterial inflow defines ischemic rest pain and signals possible bypass graft occlusion (pp. 1210–1212).\n**C. Increased resting oxygen delivery.** Higher oxygen delivery at rest relieves tissue ischemia and cannot cause rest pain.\n**D. Decreased resting oxygen demand.** Lower oxygen demand relieves claudication rather than producing severe pain at rest.\n\nTrap: Empiric neuropathic analgesics for postoperative foot pain delay urgent bypass revascularization.",
+    "explanation": "**Rest pain is severe ischemic pain from insufficient arterial inflow.** New rest pain after bypass raises concern for failing inflow; foot viability is judged by retained muscular and neurologic function, not by pulses alone.\n\n**A. More inflow.** More inflow would relieve ischemia.\n**B. Less inflow.** Rest pain is due to insufficient arterial inflow.\n**C. More oxygen delivery.** More delivery would relieve ischemia.\n**D. Less oxygen demand.** Less demand would ease ischemic pain.\n\nReference · Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 78, pp. 1210, 1212",
     "ref": "Hazzard Ch 78 — PERIPHERAL VASCULAR DISEASE",
     "images": [],
     "topic": 14,
@@ -152471,46 +152473,46 @@
     "chapterTitle": "Peripheral Vascular Disease",
     "sourceType": "Hazzard practice",
     "sourceChecked": {
-      "release": "v369",
-      "route": "round5-audit",
+      "release": "v670",
+      "route": "fix70c-source-review",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed.",
-      "locator": "pp. 1210–1212",
+      "locator": "pp. 1210, 1212",
       "outcome": "VERIFIED",
-      "changedAt": "2026-11-30T07:00:00+00:00"
+      "changedAt": "2026-12-12T23:22:49+02:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Increased arterial inflow.** Restored arterial inflow relieves ischemia rather than causing severe ischemic rest pain."
+          "body": ". More inflow.** More inflow would relieve ischemia."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Decreased arterial inflow.** Insufficient arterial inflow defines ischemic rest pain and signals possible bypass graft occlusion (pp. 1210–1212)."
+          "body": ". Less inflow.** Rest pain is due to insufficient arterial inflow."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Increased resting oxygen delivery.** Higher oxygen delivery at rest relieves tissue ischemia and cannot cause rest pain."
+          "body": ". More oxygen delivery.** More delivery would relieve ischemia."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Decreased resting oxygen demand.** Lower oxygen demand relieves claudication rather than producing severe pain at rest."
+          "body": ". Less oxygen demand.** Less demand would ease ischemic pain."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**New rest pain after arterial bypass must be evaluated immediately for decreased arterial inflow.** Graft thrombosis or inflow failure causes distal foot pain when perfusion cannot meet basal tissue needs. Clinicians must also test motor and sensory function because limb viability depends on more than pulses alone.\n"
+        "text": "**Rest pain is severe ischemic pain from insufficient arterial inflow.** New rest pain after bypass raises concern for failing inflow; foot viability is judged by retained muscular and neurologic function, not by pulses alone.\n"
       },
       {
         "options": [
@@ -152533,7 +152535,7 @@
         ]
       },
       {
-        "text": "\nTrap: Empiric neuropathic analgesics for postoperative foot pain delay urgent bypass revascularization."
+        "text": "\nReference · Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 78, pp. 1210, 1212"
       }
     ]
   },
@@ -224640,7 +224642,7 @@
     "id": "mcq-c0535f250c97add535f2b7d7",
     "sourceIndex": 3663,
     "kind": "practice",
-    "q": "A 68-year-old man with a 30-pack-year smoking history, a body mass index of 24 kg/m², and no abdominal symptoms presents for abdominal aortic aneurysm screening. According to Hazzard, which study is the preferred initial screening test?",
+    "q": "A 68-year-old man with a 30-pack-year smoking history and a body mass index of 24 kg/m² has no abdominal symptoms. Which test is the preferred initial screen for an abdominal aortic aneurysm?",
     "o": [
       "Abdominal palpation to detect a midabdominal pulsatile mass",
       "Abdominal ultrasonography to measure maximum aortic diameter",
@@ -224652,7 +224654,7 @@
       1
     ],
     "t": "Hazzard",
-    "explanation": "**Abdominal ultrasonography is the preferred initial screening test for abdominal aortic aneurysm.** Ultrasound is noninvasive, near-100% sensitive in non-obese adults, and avoids radiation and contrast. One-time screening in older male smokers significantly reduces aneurysm-related mortality.\n\n**A. Abdominal palpation examination.** Abdominal palpation misses most small aneurysms and lacks adequate sensitivity for population screening.\n**B. Abdominal ultrasonography screening.** Abdominal ultrasonography accurately measures maximum aortic diameter without radiation or intravenous contrast (p. 1215).\n**C. Contrast-enhanced CT angiography.** CT angiography exposes asymptomatic patients to unnecessary radiation and nephrotoxic iodinated contrast.\n**D. Noncontrast magnetic resonance imaging.** MRI is expensive, slow, and less accessible for routine aneurysm screening. Clinicians reserve MRI for cases where ultrasound fails and CT is contraindicated.\n\nTrap: CT angiography provides detailed anatomy for surgical planning, not routine asymptomatic screening.",
+    "explanation": "**Abdominal ultrasound is the screening test and the preferred method of surveillance.** It is recommended for men older than 65 with any smoking history; it is simple, noninvasive and without risk, though it may not image the aneurysm fully in obese patients.\n\n**A. Palpation.** Examination detects only 29% of aneurysms of 3 to 3.9 cm.\n**B. Ultrasonography.** Ultrasound is the initial screening study.\n**C. CT angiography.** CT exposes the patient to contrast and radiation; ultrasound is preferred whenever feasible.\n**D. MRI.** MRI should not be first-line imaging because of expense, time and limited access.\n\nReference · Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 78, p. 1215",
     "ref": "USPSTF AAA screening, 2019; Hazzard 8e Ch78, p1215.",
     "images": [],
     "topic": 44,
@@ -224661,46 +224663,46 @@
     "chapterTitle": "Peripheral Vascular Disease",
     "sourceType": "Hazzard practice",
     "sourceChecked": {
-      "release": "v369",
-      "route": "round5-audit",
+      "release": "v670",
+      "route": "fix70c-source-review",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed.",
       "locator": "p. 1215",
       "outcome": "VERIFIED",
-      "changedAt": "2026-11-30T07:00:00+00:00"
+      "changedAt": "2026-12-12T23:22:49+02:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Abdominal palpation examination.** Abdominal palpation misses most small aneurysms and lacks adequate sensitivity for population screening."
+          "body": ". Palpation.** Examination detects only 29% of aneurysms of 3 to 3.9 cm."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Abdominal ultrasonography screening.** Abdominal ultrasonography accurately measures maximum aortic diameter without radiation or intravenous contrast (p. 1215)."
+          "body": ". Ultrasonography.** Ultrasound is the initial screening study."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Contrast-enhanced CT angiography.** CT angiography exposes asymptomatic patients to unnecessary radiation and nephrotoxic iodinated contrast."
+          "body": ". CT angiography.** CT exposes the patient to contrast and radiation; ultrasound is preferred whenever feasible."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Noncontrast magnetic resonance imaging.** MRI is expensive, slow, and less accessible for routine aneurysm screening. Clinicians reserve MRI for cases where ultrasound fails and CT is contraindicated."
+          "body": ". MRI.** MRI should not be first-line imaging because of expense, time and limited access."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Abdominal ultrasonography is the preferred initial screening test for abdominal aortic aneurysm.** Ultrasound is noninvasive, near-100% sensitive in non-obese adults, and avoids radiation and contrast. One-time screening in older male smokers significantly reduces aneurysm-related mortality.\n"
+        "text": "**Abdominal ultrasound is the screening test and the preferred method of surveillance.** It is recommended for men older than 65 with any smoking history; it is simple, noninvasive and without risk, though it may not image the aneurysm fully in obese patients.\n"
       },
       {
         "options": [
@@ -224723,7 +224725,7 @@
         ]
       },
       {
-        "text": "\nTrap: CT angiography provides detailed anatomy for surgical planning, not routine asymptomatic screening."
+        "text": "\nReference · Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 78, p. 1215"
       }
     ],
     "content_changed": true
