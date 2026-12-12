@@ -113,7 +113,7 @@ Order laboratory tests to **confirm a clinical suspicion—never to screen vague
 
 - **Monosodium urate (gout):** long, **needle-shaped**, **negatively birefringent**, usually intracellular (p. 2946).
 - **Calcium pyrophosphate dihydrate (pseudogout):** short, **rhomboid-shaped**, **positively birefringent** (p. 2946).
-- **Coexistence rule:** crystal-induced arthritis and septic arthritis can coexist in the same joint—never skip Gram stain and culture when infection is plausible (p. 2946).
+- **Infection and crystals can coexist.** Obtain a Gram stain and culture when joint infection is possible, even if crystals are present (p. 2946). June 2025 Q130 received credit for all choices. In nongonococcal bacterial arthritis, the infectious arthritis chapter describes neutrophil-rich fluid and **positive synovial cultures in most cases**. Glucose may be low and lactate dehydrogenase high, but neither finding is specific (pp. 1056–1057).
 
 <div class="mistake-trap"><p><strong>Exam trap:</strong> In an 80-year-old with visibly swollen, erythematous joints, <strong>never dismiss active synovitis as "normal aging"</strong>—yet recognize that <strong>ESR is less specific with age</strong> and <strong>low-titer RF/ANA appear in up to 15% of healthy older adults</strong>, so RF lacks high positive predictive value on its own (pp. 2941, 2945).</p></div>
 
