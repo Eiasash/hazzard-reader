@@ -44429,19 +44429,19 @@
     "id": "mcq-0f26d680a9e547202e974f06",
     "sourceIndex": 628,
     "kind": "practice",
-    "q": "What does \"aging in place\" mean in Hazzard?",
+    "q": "An 80-year-old woman with worsening arthritis says she wants to keep living in her own neighborhood. What does aging in place mean?",
     "o": [
-      "Remaining in one's home and community despite health or functional challenges.",
-      "Moving to institutional care at the onset of household management difficulties.",
-      "Moving between care settings according to the principal medical diagnosis.",
-      "Receiving hospital-based care to preserve functioning in the community."
+      "Staying in one's home and community despite poorer health",
+      "Moving to institutional care once household tasks become hard",
+      "Moving between care settings based on the main diagnosis",
+      "Receiving hospital care to preserve life in the community"
     ],
     "c": 0,
     "accepted": [
       0
     ],
     "t": "Hazzard",
-    "explanation": "**Aging in place means staying in one's home and community despite functional challenges.** Accessible housing, livable neighborhood infrastructure, and in-home support services enable older adults to remain independent. Maintaining familiar surroundings also preserves embedded social networks and psychosocial well-being.\n\n**A. Staying home despite challenges.** Aging in place keeps older adults at home despite health limits (pp. 73–75). Home adaptations and community services preserve familiar surroundings and social ties.\n**B. Early institutional care transition.** Early institutional placement is the direct opposite of aging in place. Nursing homes become cost-effective mainly when 24-hour care or complex medical technology is required.\n**C. Moving across care settings.** Frequent moves between care settings reflect shifting recovery needs, not aging in place. Rehabilitation stays after acute events like hip fracture represent temporary transitions rather than remaining home.\n**D. Hospital care for community function.** Hospital-based treatment does not define aging in place. Community-dwelling older adults rely instead on accessible homes, neighborhood infrastructure, family caregivers, and home-based services.\n\nReference · Hazzard 8e, pp. 73–75, Environments to Support Psychosocial Health (Aging in Place).",
+    "explanation": "**Aging in place is the ability to remain in one's home and community even when facing health and functional challenges; most older adults with declining health prefer it.** It requires supportive environments and personal resources such as paid or family care.\n\n**A. Staying home.** This is the definition.\n**B. Institutional care.** This is the opposite of aging in place.\n**C. Moving by diagnosis.** Aging in place means staying put.\n**D. Hospital care.** Care at home and in the community supports it.\n\nReference · Hazzard 8e, Ch. 4, pp. 73–74.",
     "ref": "Hazzard Ch 4 — PSYCHOSOCIAL ASPECTS OF AGING",
     "images": [],
     "topic": 35,
@@ -44450,46 +44450,46 @@
     "chapterTitle": "Psychosocial Aspects of Aging",
     "sourceType": "Hazzard practice",
     "sourceChecked": {
-      "release": "v368",
-      "route": "full-treatment-r4",
-      "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed.",
-      "locator": "pp. 73–75",
+      "release": "v671",
+      "route": "fix70a-book-check",
+      "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 4",
+      "locator": "p. 73",
       "outcome": "VERIFIED",
-      "changedAt": "2026-11-30T05:30:00+00:00"
+      "changedAt": "2026-12-12T22:40:00+02:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Staying home despite challenges.** Aging in place keeps older adults at home despite health limits (pp. 73–75). Home adaptations and community services preserve familiar surroundings and social ties."
+          "body": ". Staying home.** This is the definition."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Early institutional care transition.** Early institutional placement is the direct opposite of aging in place. Nursing homes become cost-effective mainly when 24-hour care or complex medical technology is required."
+          "body": ". Institutional care.** This is the opposite of aging in place."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Moving across care settings.** Frequent moves between care settings reflect shifting recovery needs, not aging in place. Rehabilitation stays after acute events like hip fracture represent temporary transitions rather than remaining home."
+          "body": ". Moving by diagnosis.** Aging in place means staying put."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Hospital care for community function.** Hospital-based treatment does not define aging in place. Community-dwelling older adults rely instead on accessible homes, neighborhood infrastructure, family caregivers, and home-based services."
+          "body": ". Hospital care.** Care at home and in the community supports it."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Aging in place means staying in one's home and community despite functional challenges.** Accessible housing, livable neighborhood infrastructure, and in-home support services enable older adults to remain independent. Maintaining familiar surroundings also preserves embedded social networks and psychosocial well-being.\n"
+        "text": "**Aging in place is the ability to remain in one's home and community even when facing health and functional challenges; most older adults with declining health prefer it.** It requires supportive environments and personal resources such as paid or family care.\n"
       },
       {
         "options": [
@@ -44512,9 +44512,10 @@
         ]
       },
       {
-        "text": "\nReference · Hazzard 8e, pp. 73–75, Environments to Support Psychosocial Health (Aging in Place)."
+        "text": "\nReference · Hazzard 8e, Ch. 4, pp. 73–74."
       }
-    ]
+    ],
+    "content_changed": true
   },
   {
     "id": "mcq-a70b0f47b2d732cef02426c9",
@@ -47013,19 +47014,19 @@
     "id": "mcq-4e7209fa700b6bc5585ce9c3",
     "sourceIndex": 656,
     "kind": "practice",
-    "q": "A 78-year-old woman with moderate dementia, diabetes, and heart failure is hospitalized with pneumonia. She communicates clearly about simple topics but struggles with complex information. Her daughter asks about advance directives. The patient says, \"I want whatever keeps me comfortable,\" but becomes confused when asked about intubation. Which approach is most appropriate for advance care planning with this patient?",
+    "q": "A 78-year-old woman with moderate dementia, diabetes and heart failure is in hospital with pneumonia. She manages simple topics but not complex ones and says, \"I want whatever keeps me comfortable.\" How should advance care planning proceed?",
     "o": [
-      "Focus the visit on choosing among specific treatments such as intubation and CPR.",
-      "Explore her outcome priorities and acceptable quality of life to guide care plans.",
-      "Ask her daughter to complete a portable medical order set for acute hospital care.",
-      "Wait until hospital discharge to hold one comprehensive outpatient planning visit."
+      "Focus on choosing among intubation, CPR and other treatments",
+      "Explore her outcome priorities and acceptable quality of life",
+      "Have her daughter complete a portable medical order set",
+      "Wait for one comprehensive visit after discharge"
     ],
     "c": 1,
     "accepted": [
       1
     ],
     "t": "Hazzard",
-    "explanation": "**Advance care planning (ACP) connects a person’s values to future treatment decisions.** Use a quiet, unhurried setting, adapt the discussion to cognitive and sensory limitations, and invite a trusted family member to help.\n\n**A. Procedure-by-procedure treatment selection.** Asking a patient with moderate dementia to choose among specific technical procedures like intubation and CPR causes confusion and represents a menu-of-options approach rather than true shared decision making. Specific intervention recommendations should follow after clarifying her outcome goals.\n**B. Explore priorities.** Ask how she weighs comfort, longevity, cognition and physical independence, and what quality of life she would accept. Use those priorities to recommend care with her and her daughter.\n**C. Daughter completes portable medical orders.** Surrogates should not bypass a patient who can still express personal values and priorities. Portable medical orders translate shared, patient-centered decisions into actionable orders once goals have been established.\n**D. Defer planning until outpatient discharge.** Postponing ACP until after discharge leaves immediate inpatient decisions during acute pneumonia unguided and treats ACP as a single event rather than an iterative process triggered by care transitions.\n\nTrap: Do not mistake difficulty understanding technical interventions like intubation for an inability to participate in values-based advance care planning.\n\nReference · Hazzard's Geriatric Medicine and Gerontology, 8e, Ch. 7, pp. 113–114, Table 7-3",
+    "explanation": "**Rather than making every specific treatment choice, which many older patients find hard, patients prioritize among outcome domains such as longevity, comfort, cognition and function; key planning concepts can be introduced over time in short conversations.**\n\n**A. Specific treatments.** Specific choices are hard for her and come later, if appropriate.\n**B. Outcome priorities.** This lets her say what matters most.\n**C. Daughter completes orders.** Her own values come first.\n**D. Wait.** Concepts can be discussed now, a few minutes at a time.\n\nReference · Hazzard 8e, Ch. 7, pp. 113–114, Table 7-3.",
     "ref": "Hazzard Ch 7 — DECISION MAKING AND ADVANCE CARE PLANNING: WHAT MATTERS MOST",
     "images": [],
     "topic": 34,
@@ -47034,46 +47035,46 @@
     "chapterTitle": "DECISION MAKING AND ADVANCE CARE PLANNING: WHAT MATTERS MOST",
     "sourceType": "Hazzard practice",
     "sourceChecked": {
-      "release": "v369",
-      "route": "round5-audit",
-      "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed.",
-      "locator": "pp. 113–114, Table 7-3",
+      "release": "v671",
+      "route": "fix70a-book-check",
+      "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 7",
+      "locator": "pp. 113–114",
       "outcome": "VERIFIED",
-      "changedAt": "2026-11-30T07:00:00+00:00"
+      "changedAt": "2026-12-12T22:40:00+02:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Procedure-by-procedure treatment selection.** Asking a patient with moderate dementia to choose among specific technical procedures like intubation and CPR causes confusion and represents a menu-of-options approach rather than true shared decision making. Specific intervention recommendations should follow after clarifying her outcome goals."
+          "body": ". Specific treatments.** Specific choices are hard for her and come later, if appropriate."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Explore priorities.** Ask how she weighs comfort, longevity, cognition and physical independence, and what quality of life she would accept. Use those priorities to recommend care with her and her daughter."
+          "body": ". Outcome priorities.** This lets her say what matters most."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Daughter completes portable medical orders.** Surrogates should not bypass a patient who can still express personal values and priorities. Portable medical orders translate shared, patient-centered decisions into actionable orders once goals have been established."
+          "body": ". Daughter completes orders.** Her own values come first."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Defer planning until outpatient discharge.** Postponing ACP until after discharge leaves immediate inpatient decisions during acute pneumonia unguided and treats ACP as a single event rather than an iterative process triggered by care transitions."
+          "body": ". Wait.** Concepts can be discussed now, a few minutes at a time."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Advance care planning (ACP) connects a person’s values to future treatment decisions.** Use a quiet, unhurried setting, adapt the discussion to cognitive and sensory limitations, and invite a trusted family member to help.\n"
+        "text": "**Rather than making every specific treatment choice, which many older patients find hard, patients prioritize among outcome domains such as longevity, comfort, cognition and function; key planning concepts can be introduced over time in short conversations.**\n"
       },
       {
         "options": [
@@ -47096,7 +47097,7 @@
         ]
       },
       {
-        "text": "\nTrap: Do not mistake difficulty understanding technical interventions like intubation for an inability to participate in values-based advance care planning.\n\nReference · Hazzard's Geriatric Medicine and Gerontology, 8e, Ch. 7, pp. 113–114, Table 7-3"
+        "text": "\nReference · Hazzard 8e, Ch. 7, pp. 113–114, Table 7-3."
       }
     ],
     "content_changed": true
@@ -47288,19 +47289,19 @@
     "id": "mcq-ed1df343a04cfc1858a506b1",
     "sourceIndex": 659,
     "kind": "practice",
-    "q": "An 85-year-old man with heart failure, diabetes, and mild cognitive impairment attends a clinic visit with his son. The patient says he wants to live as long as possible but does not want to suffer, whereas his son states that his father wants every life-prolonging intervention. Which approach best aligns with shared decision making?",
+    "q": "An 85-year-old man with heart failure, diabetes and mild cognitive impairment says he wants to live as long as possible but not suffer; his son says he wants every life-prolonging intervention. What approach fits shared decision making?",
     "o": [
-      "Present a menu of CPR, ventilation, dialysis, and feeding tubes for independent patient selection.",
-      "Direct the patient toward strict guideline protocols targeting heart failure, diabetes, and survival.",
-      "Help the patient prioritize competing domains of longevity, comfort, cognition, and physical function.",
-      "Rely on the son to prioritize longevity, comfort, and procedures given mild cognitive impairment."
+      "Offer a menu of CPR, ventilation, dialysis and tubes to pick from",
+      "Follow strict disease guidelines aimed at survival",
+      "Help him rank longevity, comfort, cognition and function",
+      "Let his son set priorities given the cognitive impairment"
     ],
     "c": 2,
     "accepted": [
       2
     ],
     "t": "Hazzard",
-    "explanation": "**Shared decision making helps older adults prioritize longevity, comfort, cognition, and physical function.** Ranking these domains resolves tension between living longer and avoiding suffering. Eliciting the patient's own values avoids both clinician paternalism and unguided procedure menus.\n\n**A. Unguided treatment menu.** Leaving patients to choose procedures alone represents abandonment rather than shared decision making.\n**B. Strict survival guidelines.** Pushing survival-focused guidelines imposes clinician paternalism and ignores the patient's wish against suffering.\n**C. Prioritize core outcome domains.** Ranking longevity against comfort, cognition, and function clarifies what matters most to him (pp. 110–111, 113).\n**D. Defer prioritization to son.** Mild cognitive impairment does not erase a patient's capacity to state personal values.\n\nReference · Hazzard Ch 7 — DECISION MAKING AND ADVANCE CARE PLANNING: WHAT MATTERS MOST.",
+    "explanation": "**Older persons can prioritize among the competing goals of survival, comfort, cognitive function and physical function; shared decisions avoid both paternalism and handing patients a menu of options to choose from.**\n\n**A. Menu.** A menu of options has been called patient abandonment.\n**B. Strict guidelines.** His own priorities should drive care.\n**C. Rank goals.** This is shared decision making.\n**D. Son decides.** He can still state his priorities.\n\nReference · Hazzard 8e, Ch. 7, pp. 111, 113.",
     "ref": "Hazzard Ch 7 — DECISION MAKING AND ADVANCE CARE PLANNING: WHAT MATTERS MOST",
     "images": [],
     "topic": 29,
@@ -47309,46 +47310,46 @@
     "chapterTitle": "DECISION MAKING AND ADVANCE CARE PLANNING: WHAT MATTERS MOST",
     "sourceType": "Hazzard practice",
     "sourceChecked": {
-      "release": "v558",
-      "route": "v556-h8-option-balance",
-      "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed.",
-      "locator": "pp. 110–111, 113",
+      "release": "v671",
+      "route": "fix70a-book-check",
+      "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 7",
+      "locator": "pp. 111, 113",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-09T01:00:00+02:00"
+      "changedAt": "2026-12-12T22:40:00+02:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Unguided treatment menu.** Leaving patients to choose procedures alone represents abandonment rather than shared decision making."
+          "body": ". Menu.** A menu of options has been called patient abandonment."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Strict survival guidelines.** Pushing survival-focused guidelines imposes clinician paternalism and ignores the patient's wish against suffering."
+          "body": ". Strict guidelines.** His own priorities should drive care."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Prioritize core outcome domains.** Ranking longevity against comfort, cognition, and function clarifies what matters most to him (pp. 110–111, 113)."
+          "body": ". Rank goals.** This is shared decision making."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Defer prioritization to son.** Mild cognitive impairment does not erase a patient's capacity to state personal values."
+          "body": ". Son decides.** He can still state his priorities."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Shared decision making helps older adults prioritize longevity, comfort, cognition, and physical function.** Ranking these domains resolves tension between living longer and avoiding suffering. Eliciting the patient's own values avoids both clinician paternalism and unguided procedure menus.\n"
+        "text": "**Older persons can prioritize among the competing goals of survival, comfort, cognitive function and physical function; shared decisions avoid both paternalism and handing patients a menu of options to choose from.**\n"
       },
       {
         "options": [
@@ -47371,7 +47372,7 @@
         ]
       },
       {
-        "text": "\nReference · Hazzard Ch 7 — DECISION MAKING AND ADVANCE CARE PLANNING: WHAT MATTERS MOST."
+        "text": "\nReference · Hazzard 8e, Ch. 7, pp. 111, 113."
       }
     ],
     "content_changed": true
@@ -47380,19 +47381,19 @@
     "id": "mcq-5295cf4c0673e5e50fa8796c",
     "sourceIndex": 660,
     "kind": "practice",
-    "q": "אישה בת 79 עם מספר מחלות כרוניות אומרת לרופאה שלה: 'אני לא רוצה אמצעים הרואיים, אבל אני לא מוכנה לוותר.' בתה מפרשת זאת כרצון לטיפול תומך (פליאטיבי) בלבד, בעוד שבנה סבור שהיא רוצה טיפול אגרסיבי. לפי עקרונות הפרק, מהו הגורם החשוב ביותר לפתרון המחלוקת הזו?",
+    "q": "A 79-year-old woman with several chronic illnesses tells her doctor, \"I don't want heroic measures, but I'm not ready to give up.\" Her daughter takes this as a wish for comfort care only, while her son thinks she wants full treatment. What is the next step?",
     "o": [
-      "ההיררכיה המשפטית של מקבלי ההחלטות כמקבלי החלטות חלופיים",
-      "הבהרה נוספת של הערכים וההעדפות של המטופלת עצמה",
-      "ייעוץ טיפול פליאטיבי לקביעת הטיפול המתאים",
-      "פגישה משפחתית להגעה להסכמה בין בני המשפחה"
+      "Apply the legal hierarchy of surrogate decision makers",
+      "Clarify her own values and preferences further",
+      "Ask palliative care to decide the right treatment",
+      "Hold a family meeting to reach agreement among the children"
     ],
     "c": 1,
     "accepted": [
       1
     ],
     "t": "Hazzard",
-    "explanation": "**Clinicians resolve conflicting family views by clarifying the capable patient's own values directly.** Broad phrases like avoiding heroic measures while not giving up invite opposite readings from relatives. Exploring priorities across survival, comfort, cognition, and function aligns care with her actual wishes.\n\n**א. Legal surrogate hierarchy.** Surrogate decision hierarchies apply only when capacity is lost, whereas direct patient discussion takes precedence.\n**ב. Clarify patient values directly.** Clarifying the patient's values across survival, comfort, and function establishes concrete treatment goals (p. 111).\n**ג. Palliative care consultation first.** Palliative care consultation cannot define appropriate care before clarifying the capable patient's core treatment priorities.\n**ד. Family consensus meeting.** Negotiating family consensus while bypassing a capable patient risks imposing care misaligned with her wishes.\n\nTrap: Family disagreement tempts clinicians to negotiate with relatives rather than asking her.\n\nReference · Hazzard 8e, Ch. 7, p. 111.",
+    "explanation": "**Older persons rarely volunteer their preferences, so actively eliciting the patient's own priorities among outcomes such as longevity and comfort is central; conflicts arise when patient and family goals differ.**\n\n**A. Surrogate hierarchy.** She can speak for herself.\n**B. Clarify her values.** Her own unclear wishes need clarifying.\n**C. Palliative care decides.** The decision rests on her goals.\n**D. Family agreement.** Her wishes, not the children's consensus, guide care.\n\nReference · Hazzard 8e, Ch. 7, pp. 111, 113.",
     "ref": "Hazzard Ch 7 — DECISION MAKING AND ADVANCE CARE PLANNING: WHAT MATTERS MOST",
     "images": [],
     "topic": 34,
@@ -47404,35 +47405,35 @@
       [
         {
           "prefix": "**",
-          "sourceLabel": "א",
-          "body": ". Legal surrogate hierarchy.** Surrogate decision hierarchies apply only when capacity is lost, whereas direct patient discussion takes precedence."
+          "sourceLabel": "A",
+          "body": ". Surrogate hierarchy.** She can speak for herself."
         }
       ],
       [
         {
           "prefix": "**",
-          "sourceLabel": "ב",
-          "body": ". Clarify patient values directly.** Clarifying the patient's values across survival, comfort, and function establishes concrete treatment goals (p. 111)."
+          "sourceLabel": "B",
+          "body": ". Clarify her values.** Her own unclear wishes need clarifying."
         }
       ],
       [
         {
           "prefix": "**",
-          "sourceLabel": "ג",
-          "body": ". Palliative care consultation first.** Palliative care consultation cannot define appropriate care before clarifying the capable patient's core treatment priorities."
+          "sourceLabel": "C",
+          "body": ". Palliative care decides.** The decision rests on her goals."
         }
       ],
       [
         {
           "prefix": "**",
-          "sourceLabel": "ד",
-          "body": ". Family consensus meeting.** Negotiating family consensus while bypassing a capable patient risks imposing care misaligned with her wishes."
+          "sourceLabel": "D",
+          "body": ". Family agreement.** Her wishes, not the children's consensus, guide care."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Clinicians resolve conflicting family views by clarifying the capable patient's own values directly.** Broad phrases like avoiding heroic measures while not giving up invite opposite readings from relatives. Exploring priorities across survival, comfort, cognition, and function aligns care with her actual wishes.\n"
+        "text": "**Older persons rarely volunteer their preferences, so actively eliciting the patient's own priorities among outcomes such as longevity and comfort is central; conflicts arise when patient and family goals differ.**\n"
       },
       {
         "options": [
@@ -47455,20 +47456,17 @@
         ]
       },
       {
-        "text": "\nTrap: Family disagreement tempts clinicians to negotiate with relatives rather than asking her."
-      },
-      {
-        "text": "\nReference · Hazzard 8e, Ch. 7, p. 111."
+        "text": "\nReference · Hazzard 8e, Ch. 7, pp. 111, 113."
       }
     ],
     "content_changed": true,
     "sourceChecked": {
-      "release": "v552",
-      "route": "carbon-az-audit",
-      "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed.",
-      "locator": "p. 111",
+      "release": "v671",
+      "route": "fix70a-book-check",
+      "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 7",
+      "locator": "pp. 111, 113",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-08T17:35:00+02:00"
+      "changedAt": "2026-12-12T22:40:00+02:00"
     }
   },
   {
@@ -47660,11 +47658,11 @@
     "id": "mcq-a6ef404e839df0a1e4270c4f",
     "sourceIndex": 663,
     "kind": "practice",
-    "q": "When presented with two mathematically identical medical programs, most respondents choose a guaranteed outcome when results are described as lives saved, but select a gamble when the same results are described as expected deaths. Which principle best explains this shift?",
+    "q": "Offered two mathematically identical programs, most people choose the sure option when results are described as lives saved but the gamble when described as deaths. What explains this?",
     "o": [
-      "Normative expected utility maximization",
-      "Anchoring to an initial numeric estimate",
-      "Recency bias toward the latest outcome",
+      "Normative expected-utility maximization",
+      "Anchoring to a first numeric estimate",
+      "Recency bias",
       "Framing effect under prospect theory"
     ],
     "c": 3,
@@ -47672,7 +47670,7 @@
       3
     ],
     "t": "Hazzard",
-    "explanation": "**Framing equivalent outcomes as gains promotes risk aversion, whereas loss framing promotes risk seeking.** Prospect theory explains why wording choices as lives saved versus deaths reverses preferences. Physicians and faculty exhibit this framing reversal just as students do.\n\n**A. Expected utility maximization.** Expected utility theory predicts identical choices whenever expected values are mathematically equal.\n**B. Anchoring bias.** Anchoring means adjusting insufficiently from an initial numeric estimate. The scenario presents one worded problem without any starting anchor.\n**C. Recency bias.** Recency bias overweights the latest or most vivid event recalled from memory.\n**D. Framing effect.** Prospect theory judges outcomes as gains or losses relative to a reference point (p. 110).\n\nTrap: Mathematically identical options evoke expected utility theory, which cannot explain the preference reversal.",
+    "explanation": "**Prospect theory shows that decisions change with framing: options presented as gains make people risk averse, and options presented as losses make them risk seeking.** Clinicians are as susceptible as patients.\n\n**A. Expected utility.** Normative theory predicts no shift.\n**B. Anchoring.** No initial estimate drives the choice.\n**C. Recency.** Order is not the cause.\n**D. Framing.** This explains the shift.\n\nReference · Hazzard 8e, Ch. 7, p. 110.",
     "ref": "Hazzard Ch 7 — DECISION MAKING AND ADVANCE CARE PLANNING: WHAT MATTERS MOST",
     "images": [],
     "topic": 34,
@@ -47681,46 +47679,46 @@
     "chapterTitle": "DECISION MAKING AND ADVANCE CARE PLANNING: WHAT MATTERS MOST",
     "sourceType": "Hazzard practice",
     "sourceChecked": {
-      "release": "v369",
-      "route": "round5-audit",
-      "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed.",
+      "release": "v671",
+      "route": "fix70a-book-check",
+      "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 7",
       "locator": "p. 110",
       "outcome": "VERIFIED",
-      "changedAt": "2026-11-30T07:00:00+00:00"
+      "changedAt": "2026-12-12T22:40:00+02:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Expected utility maximization.** Expected utility theory predicts identical choices whenever expected values are mathematically equal."
+          "body": ". Expected utility.** Normative theory predicts no shift."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Anchoring bias.** Anchoring means adjusting insufficiently from an initial numeric estimate. The scenario presents one worded problem without any starting anchor."
+          "body": ". Anchoring.** No initial estimate drives the choice."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Recency bias.** Recency bias overweights the latest or most vivid event recalled from memory."
+          "body": ". Recency.** Order is not the cause."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Framing effect.** Prospect theory judges outcomes as gains or losses relative to a reference point (p. 110)."
+          "body": ". Framing.** This explains the shift."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Framing equivalent outcomes as gains promotes risk aversion, whereas loss framing promotes risk seeking.** Prospect theory explains why wording choices as lives saved versus deaths reverses preferences. Physicians and faculty exhibit this framing reversal just as students do.\n"
+        "text": "**Prospect theory shows that decisions change with framing: options presented as gains make people risk averse, and options presented as losses make them risk seeking.** Clinicians are as susceptible as patients.\n"
       },
       {
         "options": [
@@ -47743,7 +47741,7 @@
         ]
       },
       {
-        "text": "\nTrap: Mathematically identical options evoke expected utility theory, which cannot explain the preference reversal."
+        "text": "\nReference · Hazzard 8e, Ch. 7, p. 110."
       }
     ],
     "content_changed": true
@@ -47752,19 +47750,19 @@
     "id": "mcq-30d222e604f14f9fad784550",
     "sourceIndex": 664,
     "kind": "practice",
-    "q": "A 77-year-old man with heart failure and diabetes reports fatigue, dizziness, and sleep problems. His daughter requests extensive testing to find the cause of everything. Which approach follows Hazzard's discussion of clinical decision-making in older adults with multimorbidity?",
+    "q": "A 77-year-old man with heart failure and diabetes reports fatigue, dizziness and poor sleep; his daughter wants extensive testing to find the cause of everything. What approach fits?",
     "o": [
-      "Evaluate each diagnosis separately and reconcile goals at the end.",
-      "Set symptom and functional priorities with the patient.",
-      "Use age-based functional expectations to set initial targets.",
-      "Let each specialist independently set treatment priorities."
+      "Evaluate each diagnosis separately and reconcile goals later",
+      "Set symptom and function priorities with him",
+      "Use age-based expectations to set targets",
+      "Let each specialist set priorities"
     ],
     "c": 1,
     "accepted": [
       1
     ],
     "t": "Hazzard",
-    "explanation": "**Symptom-focused care prioritizes comfort and function over exhaustive testing in older adults with multimorbidity.** Nonspecific symptoms like fatigue, dizziness, and poor sleep usually stem from multiple interacting factors. Eliciting the patient's priorities among longevity, comfort, cognition, and function guides worthwhile testing.\n\n**A. Disease-by-disease evaluation first.** Evaluating each diagnosis separately triggers costly, inconclusive testing in multimorbidity. Patient goals should come first because priorities determine which investigations matter.\n**B. Symptom and functional priorities.** Setting symptom and functional priorities with the patient focuses care on meaningful goals (pp. 110–112).\n**C. Age-based functional targets.** Age alone cannot set care targets because older adults vary widely in reserve.\n**D. Independent specialist priorities.** Independent specialist plans often conflict and worsen drug-disease or drug-drug interactions. Coordinated care anchored to the patient's main goals prevents competing treatments like opposing fluid orders.\n\nTrap: Exhaustive testing for nonspecific symptoms often causes harm without finding one clear cause.",
+    "explanation": "**Good decision making elicits the patient's priorities among competing outcomes, such as longevity versus comfort, so that these preferences drive all evaluation and management decisions.**\n\n**A. Each diagnosis.** Priorities should drive evaluation from the start.\n**B. His priorities.** This guides testing and treatment.\n**C. Age-based targets.** Priorities vary between patients.\n**D. Specialists.** His priorities should be shared across care.\n\nReference · Hazzard 8e, Ch. 7, pp. 110–111.",
     "ref": "Hazzard Ch 7 — DECISION MAKING AND ADVANCE CARE PLANNING: WHAT MATTERS MOST",
     "images": [],
     "topic": 2,
@@ -47773,46 +47771,46 @@
     "chapterTitle": "DECISION MAKING AND ADVANCE CARE PLANNING: WHAT MATTERS MOST",
     "sourceType": "Hazzard practice",
     "sourceChecked": {
-      "release": "v369",
-      "route": "round5-audit",
-      "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed.",
-      "locator": "pp. 110–112",
+      "release": "v671",
+      "route": "fix70a-book-check",
+      "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 7",
+      "locator": "pp. 110–111",
       "outcome": "VERIFIED",
-      "changedAt": "2026-11-30T07:00:00+00:00"
+      "changedAt": "2026-12-12T22:40:00+02:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Disease-by-disease evaluation first.** Evaluating each diagnosis separately triggers costly, inconclusive testing in multimorbidity. Patient goals should come first because priorities determine which investigations matter."
+          "body": ". Each diagnosis.** Priorities should drive evaluation from the start."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Symptom and functional priorities.** Setting symptom and functional priorities with the patient focuses care on meaningful goals (pp. 110–112)."
+          "body": ". His priorities.** This guides testing and treatment."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Age-based functional targets.** Age alone cannot set care targets because older adults vary widely in reserve."
+          "body": ". Age-based targets.** Priorities vary between patients."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Independent specialist priorities.** Independent specialist plans often conflict and worsen drug-disease or drug-drug interactions. Coordinated care anchored to the patient's main goals prevents competing treatments like opposing fluid orders."
+          "body": ". Specialists.** His priorities should be shared across care."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Symptom-focused care prioritizes comfort and function over exhaustive testing in older adults with multimorbidity.** Nonspecific symptoms like fatigue, dizziness, and poor sleep usually stem from multiple interacting factors. Eliciting the patient's priorities among longevity, comfort, cognition, and function guides worthwhile testing.\n"
+        "text": "**Good decision making elicits the patient's priorities among competing outcomes, such as longevity versus comfort, so that these preferences drive all evaluation and management decisions.**\n"
       },
       {
         "options": [
@@ -47835,9 +47833,10 @@
         ]
       },
       {
-        "text": "\nTrap: Exhaustive testing for nonspecific symptoms often causes harm without finding one clear cause."
+        "text": "\nReference · Hazzard 8e, Ch. 7, pp. 110–111."
       }
-    ]
+    ],
+    "content_changed": true
   },
   {
     "id": "mcq-ab195e729e368830ce84706e",
@@ -107782,19 +107781,19 @@
     "id": "mcq-934285f69f76e89efb6e9e06",
     "sourceIndex": 1316,
     "kind": "practice",
-    "q": "An 85-year-old man with advanced COPD on home oxygen, heart failure (ejection fraction 30%), and moderate dementia is hospitalized with pneumonia. He says he is tired of the struggle and has lost 7 kg in three months. He uses several inhalers and takes furosemide and cardiac medications, totaling 14 tablets daily. MMSE is 18/30. Which principle should guide review of his medication regimen?",
+    "q": "An 85-year-old man with advanced COPD, heart failure and moderate dementia, in hospital with pneumonia, says he is tired of the struggle; he has lost 7 kg and takes 14 tablets a day. How should his medicines be reviewed?",
     "o": [
-      "Align each medication with his prioritized health outcomes and burdens.",
-      "Maintain full guideline-directed therapy for each chronic organ diagnosis.",
-      "Reduce his daily pill count to a fixed threshold regardless of indication.",
-      "Rely on his MMSE score of 18/30 to defer goal discussions to family members."
+      "Align each drug with his own priorities",
+      "Keep full guideline therapy for each disease",
+      "Cut to a fixed pill count regardless of purpose",
+      "Defer goal talks to family because of his MMSE"
     ],
     "c": 0,
     "accepted": [
       0
     ],
     "t": "Hazzard",
-    "explanation": "**Medication review matches each drug to the patient's prioritized outcomes and treatment burden.** Multimorbidity creates drug-drug and drug-disease interactions when single-disease guidelines are combined. Weight loss, advanced cardiopulmonary disease, and 14 daily tablets call for prioritizing comfort and function.\n\n**A. Align drugs with patient priorities.** Matching each drug to prioritized goals preserves symptom relief and removes unnecessary burden (pp. 110–111, 113).\n**B. Full single-disease guideline therapy.** Single-disease guidelines ignore multimorbidity and can worsen outcomes in frail older adults.\n**C. Fixed pill-count cutoff.** Arbitrary pill limits ignore individual indications and risk stopping helpful symptom-relieving drugs.\n**D. Defer goals to family.** An MMSE of 18/30 does not disqualify the patient from sharing personal goals.\n\nTrap: An MMSE of 18/30 can falsely suggest bypassing the patient during goal discussions.",
+    "explanation": "**Older patients may choose comfort or function over survival, and the patient's priorities among health outcomes should drive all management decisions, weighed against the harms of treatment.**\n\n**A. Align with priorities.** This fits his goals.\n**B. Full guidelines.** Benefits and harms differ in multimorbidity.\n**C. Fixed count.** Decisions follow goals, not a number.\n**D. Defer to family.** He can still state his priorities.\n\nReference · Hazzard 8e, Ch. 7, pp. 110–111, 113.",
     "ref": "Hazzard Ch 7 — DECISION MAKING AND ADVANCE CARE PLANNING: WHAT MATTERS MOST",
     "images": [],
     "topic": 28,
@@ -107803,46 +107802,46 @@
     "chapterTitle": "DECISION MAKING AND ADVANCE CARE PLANNING: WHAT MATTERS MOST",
     "sourceType": "Hazzard practice",
     "sourceChecked": {
-      "release": "v369",
-      "route": "round5-audit",
-      "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed.",
-      "locator": "pp. 110–111, 113",
+      "release": "v671",
+      "route": "fix70a-book-check",
+      "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 7",
+      "locator": "p. 111",
       "outcome": "VERIFIED",
-      "changedAt": "2026-11-30T07:00:00+00:00"
+      "changedAt": "2026-12-12T22:40:00+02:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Align drugs with patient priorities.** Matching each drug to prioritized goals preserves symptom relief and removes unnecessary burden (pp. 110–111, 113)."
+          "body": ". Align with priorities.** This fits his goals."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Full single-disease guideline therapy.** Single-disease guidelines ignore multimorbidity and can worsen outcomes in frail older adults."
+          "body": ". Full guidelines.** Benefits and harms differ in multimorbidity."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Fixed pill-count cutoff.** Arbitrary pill limits ignore individual indications and risk stopping helpful symptom-relieving drugs."
+          "body": ". Fixed count.** Decisions follow goals, not a number."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Defer goals to family.** An MMSE of 18/30 does not disqualify the patient from sharing personal goals."
+          "body": ". Defer to family.** He can still state his priorities."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Medication review matches each drug to the patient's prioritized outcomes and treatment burden.** Multimorbidity creates drug-drug and drug-disease interactions when single-disease guidelines are combined. Weight loss, advanced cardiopulmonary disease, and 14 daily tablets call for prioritizing comfort and function.\n"
+        "text": "**Older patients may choose comfort or function over survival, and the patient's priorities among health outcomes should drive all management decisions, weighed against the harms of treatment.**\n"
       },
       {
         "options": [
@@ -107865,7 +107864,7 @@
         ]
       },
       {
-        "text": "\nTrap: An MMSE of 18/30 can falsely suggest bypassing the patient during goal discussions."
+        "text": "\nReference · Hazzard 8e, Ch. 7, pp. 110–111, 113."
       }
     ],
     "content_changed": true
