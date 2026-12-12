@@ -40,7 +40,7 @@ Decreased cellular O₂ inhibits oxidative phosphorylation and switches metaboli
 - **Persistent respiratory failure → right shift:** Releases more O₂ at any tissue PO₂, **but** lowers SaO₂ at a given PaO₂, making arterial hypoxemia and cyanosis more marked in pulmonary disease than at equal PaO₂ from reduced FiO₂.
 - **Reduced FiO₂ / high altitude → left shift:** Hypoxia-driven hyperventilation lowers PaCO₂, shifting the Hb–O₂ curve **left** and preserving a **higher SaO₂** at the same PaO₂ (e.g., 60 mmHg).
 
-<div class="mistake-trap"><p><strong>Exam trap:</strong> When an older dyspneic patient improves briskly from SaO₂ 86% to 95% on 100% O₂, <strong>rule out a large R→L shunt</strong>; then check <strong>PaCO₂</strong>—a normal or low PaCO₂ confirms <strong>V/Q mismatch</strong>, whereas elevated PaCO₂ (e.g., after postoperative morphine with clear lungs) confirms <strong>alveolar hypoventilation</strong>. Never pick anemia when PaO₂ or SaO₂ is low (p. 277).</p></div>
+<div class="mistake-trap"><p><strong>Exam trap:</strong> A substantial improvement with 100% oxygen argues against a large fixed right-to-left shunt. Both ventilation–perfusion mismatch and hypoventilation can improve with oxygen. In June 2023 Q122 the low arterial carbon dioxide pressure favors <strong>ventilation–perfusion mismatch</strong>. Isolated hypoventilation would raise carbon dioxide (p. 277).</p></div>
 
 <p class="section-sources">Sources: Harrison 22e, Ch. 42, p. 277.</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;q=mcq-16698237bb30901d28c0e493">Asked 1x · 2023</a></p>
@@ -78,7 +78,7 @@ Cyanosis is a bluish discoloration of skin and/or mucous membranes (most promine
 - **NOT associated with clubbing (p. 279):** **Peripheral cyanosis** (cold, low CO, Raynaud's, PVD, DVT), **acutely developing central cyanosis**, and **methemoglobinemia / sulfhemoglobinemia**.
 - **Hypertrophic osteoarthropathy (p. 279):** Subperiosteal new bone formation along the distal diaphyses of long bones causing painful, symmetric arthritis-like changes in **shoulders, knees, ankles, wrists, and elbows**; occurs with clubbing in **primary/metastatic lung cancer, mesothelioma, bronchiectasis, or hepatic cirrhosis** and is confirmed by **bone radiograph or MRI**.
 
-<div class="mistake-trap"><p><strong>Exam trap:</strong> Peripheral cyanosis (Raynaud's phenomenon, DVT, peripheral arterial disease) and acute central cyanosis <strong>never cause digital clubbing</strong>—when an older adult presents with digital cyanosis <em>plus</em> clubbing, search actively for chronic hypoxemic/pulmonary disease, occult lung malignancy, bronchiectasis, cirrhosis, infective endocarditis, or a R→L shunt (pp. 278–279).</p></div>
+<div class="mistake-trap"><p><strong>Exam trap:</strong> June 2025 Q109 awarded credit for all four choices. Severe emphysema can cause central cyanosis. Raynaud phenomenon and arterial or venous obstruction can turn fingers blue through reduced peripheral blood flow. <strong>Clubbing needs a separate explanation.</strong> Consider a chronic right-to-left shunt, lung malignancy, bronchiectasis, cirrhosis or infective endocarditis (pp. 278–279).</p></div>
 
 <p class="section-sources">Sources: Harrison 22e, Ch. 42, pp. 278–279.</p>
 
