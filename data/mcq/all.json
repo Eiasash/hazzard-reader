@@ -16145,7 +16145,7 @@
     "q": "A woman taking warfarin for atrial fibrillation starts ibuprofen for pain. Which medication approach addresses a modifiable bleeding risk?",
     "o": [
       "Continue ibuprofen and rely on INR monitoring to address the risk",
-      "Avoid the NSAID and assess another approach to pain relief",
+      "Avoid the NSAID and use another form of pain relief",
       "Increase ibuprofen to permit a reduction in anticoagulant treatment",
       "Replace ibuprofen with regular aspirin for continuing pain relief"
     ],
@@ -16154,7 +16154,7 @@
       1
     ],
     "t": "Hazzard",
-    "explanation": "**Avoiding NSAIDs and unnecessary antiplatelets reduces modifiable bleeding risk during anticoagulation.** HAS-BLED identifies modifiable bleeding factors including NSAIDs, antiplatelet drugs, excess alcohol, and uncontrolled hypertension. Addressing these factors lowers hemorrhage risk without sacrificing stroke protection.\n\n**A. Continue ibuprofen with INR monitoring.** INR monitoring tracks warfarin intensity without eliminating NSAID-induced gastrointestinal bleeding risk. Closer INR checks address labile INRs rather than concomitant NSAID use.\n**B. Avoid NSAIDs and switch analgesia.** Stopping ibuprofen removes a modifiable bleeding factor while maintaining full stroke protection (p. 1202).\n**C. Increase ibuprofen, reduce warfarin dose.** Increasing ibuprofen raises gastrointestinal hemorrhage risk while lowering anticoagulation invites embolic stroke.\n**D. Replace ibuprofen with regular aspirin.** Aspirin is an antiplatelet agent that adds the same HAS-BLED bleeding risk.\n\nTrap: Swapping ibuprofen for aspirin replaces one high-risk bleeding drug with another.",
+    "explanation": "**Bleeding risk on anticoagulation is lowered by removing modifiable factors.** HAS-BLED counts antiplatelet drugs or NSAIDs as a point; reducing alcohol, controlling blood pressure, avoiding NSAIDs and eliminating antiplatelet agents where possible lower the risk without giving up stroke protection.\n\n**A. Keep ibuprofen, watch INR.** INR monitoring does not remove the bleeding risk the NSAID adds.\n**B. Stop the NSAID, other analgesia.** Avoiding NSAIDs is one of the modifiable steps to reduce bleeding.\n**C. More ibuprofen, less anticoagulant.** This adds NSAID bleeding risk and gives up stroke protection.\n**D. Aspirin instead.** Antiplatelet agents carry the same HAS-BLED point and should be eliminated if possible.\n\nTrap: Swapping an NSAID for aspirin keeps a bleeding-risk drug.\n\nReference · Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 77, p. 1202, Table 77-7B",
     "ref": "Hazzard Ch 77 — CARDIAC ARRHYTHMIAS",
     "images": [],
     "topic": 8,
@@ -16163,46 +16163,46 @@
     "chapterTitle": "Cardiac Arrhythmias",
     "sourceType": "Hazzard practice",
     "sourceChecked": {
-      "release": "v435",
-      "route": "section-I-recheck",
+      "release": "v669",
+      "route": "fix70c-source-review",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed.",
       "locator": "p. 1202, Table 77-7B",
       "outcome": "VERIFIED",
-      "changedAt": "2026-10-11T17:02:00.731168+03:00"
+      "changedAt": "2026-12-12T23:07:09+02:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Continue ibuprofen with INR monitoring.** INR monitoring tracks warfarin intensity without eliminating NSAID-induced gastrointestinal bleeding risk. Closer INR checks address labile INRs rather than concomitant NSAID use."
+          "body": ". Keep ibuprofen, watch INR.** INR monitoring does not remove the bleeding risk the NSAID adds."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Avoid NSAIDs and switch analgesia.** Stopping ibuprofen removes a modifiable bleeding factor while maintaining full stroke protection (p. 1202)."
+          "body": ". Stop the NSAID, other analgesia.** Avoiding NSAIDs is one of the modifiable steps to reduce bleeding."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Increase ibuprofen, reduce warfarin dose.** Increasing ibuprofen raises gastrointestinal hemorrhage risk while lowering anticoagulation invites embolic stroke."
+          "body": ". More ibuprofen, less anticoagulant.** This adds NSAID bleeding risk and gives up stroke protection."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Replace ibuprofen with regular aspirin.** Aspirin is an antiplatelet agent that adds the same HAS-BLED bleeding risk."
+          "body": ". Aspirin instead.** Antiplatelet agents carry the same HAS-BLED point and should be eliminated if possible."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Avoiding NSAIDs and unnecessary antiplatelets reduces modifiable bleeding risk during anticoagulation.** HAS-BLED identifies modifiable bleeding factors including NSAIDs, antiplatelet drugs, excess alcohol, and uncontrolled hypertension. Addressing these factors lowers hemorrhage risk without sacrificing stroke protection.\n"
+        "text": "**Bleeding risk on anticoagulation is lowered by removing modifiable factors.** HAS-BLED counts antiplatelet drugs or NSAIDs as a point; reducing alcohol, controlling blood pressure, avoiding NSAIDs and eliminating antiplatelet agents where possible lower the risk without giving up stroke protection.\n"
       },
       {
         "options": [
@@ -16225,9 +16225,10 @@
         ]
       },
       {
-        "text": "\nTrap: Swapping ibuprofen for aspirin replaces one high-risk bleeding drug with another."
+        "text": "\nTrap: Swapping an NSAID for aspirin keeps a bleeding-risk drug.\n\nReference · Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 77, p. 1202, Table 77-7B"
       }
-    ]
+    ],
+    "content_changed": true
   },
   {
     "id": "mcq-445940e74ca4e81988f72948",
@@ -32787,7 +32788,7 @@
     "id": "mcq-4afd6b8f60fe26bb0103733a",
     "sourceIndex": 501,
     "kind": "practice",
-    "q": "An 83-year-old woman is seen two weeks after a stroke. She has atrial fibrillation, blood pressure of 165/95 mm Hg, and LDL cholesterol of 140 mg/dL. Which approach to AF-related stroke prevention is supported by Hazzard?",
+    "q": "An 83-year-old woman is seen two weeks after a stroke. She has atrial fibrillation, blood pressure of 165/95 mm Hg and LDL cholesterol of 140 mg/dL. Which approach to stroke prevention is appropriate?",
     "o": [
       "Use the HAS-BLED score to determine her need for stroke prevention.",
       "Assess her risks and initiate anticoagulation for AF-related stroke prevention.",
@@ -32799,7 +32800,7 @@
       1
     ],
     "t": "Hazzard",
-    "explanation": "**Anticoagulation benefits outweigh bleeding risks in most older adults with atrial fibrillation.** CHA2DS2-VASc establishes the need for anticoagulation, while HAS-BLED highlights modifiable bleeding factors such as hypertension. Clinicians individualize therapy by evaluating frailty, cognition, renal function, and drug interactions.\n\n**A. Use HAS-BLED for stroke decisions.** HAS-BLED estimates bleeding risk and flags modifiable factors like uncontrolled blood pressure.\n**B. Assess risks and start anticoagulation.** Her CHA2DS2-VASc score of 6 strongly warrants anticoagulation after individualized risk assessment (p. 1202).\n**C. Prefer warfarin for lower hemorrhage.** Direct oral anticoagulants cause less intracranial bleeding than warfarin and are first-line.\n**D. Defer anticoagulation in older adults.** Advanced age raises both risks, yet anticoagulation benefit usually outweighs bleeding risk.\n\nTrap: High bleeding scores tempt clinicians to withhold anticoagulation rather than correct blood pressure.",
+    "explanation": "**The need for anticoagulation is set by CHA2DS2-VASc, and in most older people the benefit outweighs the bleeding risk.** Her score is high (age 75 or over 2, stroke 2, female 1, hypertension 1); a thorough assessment of frailty, cognition, life expectancy, drug interactions, nutrition, liver and renal function individualizes the plan.\n\n**A. HAS-BLED decides the need.** HAS-BLED assesses bleeding risk; the need for anticoagulation comes from CHA2DS2-VASc.\n**B. Assess and anticoagulate.** Her CHA2DS2-VASc score calls for anticoagulation after an individualized assessment.\n**C. Warfarin for less brain bleeding.** DOACs have less intracranial bleeding than warfarin and are first-line in eligible patients.\n**D. Defer in older adults.** Although stroke and bleeding risk coexist, the benefits of anticoagulation outweigh bleeding risk in most scenarios.\n\nTrap: Her uncontrolled blood pressure is a bleeding risk to correct, not a reason to withhold anticoagulation.\n\nReference · Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 77, pp. 1202–1203, Tables 77-7 and 77-8",
     "ref": "Hazzard 8e (marked) · p. 1202",
     "images": [],
     "topic": 20,
@@ -32810,46 +32811,46 @@
     "topics": [],
     "label": "Source: Hazzard 8e (marked) · p. 1202",
     "sourceChecked": {
-      "release": "v435",
-      "route": "section-I-recheck",
+      "release": "v669",
+      "route": "fix70c-source-review",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed.",
       "locator": "pp. 1202–1203, Tables 77-7 and 77-8",
       "outcome": "VERIFIED",
-      "changedAt": "2026-10-11T18:46:29.394019+03:00"
+      "changedAt": "2026-12-12T23:07:09+02:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Use HAS-BLED for stroke decisions.** HAS-BLED estimates bleeding risk and flags modifiable factors like uncontrolled blood pressure."
+          "body": ". HAS-BLED decides the need.** HAS-BLED assesses bleeding risk; the need for anticoagulation comes from CHA2DS2-VASc."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Assess risks and start anticoagulation.** Her CHA2DS2-VASc score of 6 strongly warrants anticoagulation after individualized risk assessment (p. 1202)."
+          "body": ". Assess and anticoagulate.** Her CHA2DS2-VASc score calls for anticoagulation after an individualized assessment."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Prefer warfarin for lower hemorrhage.** Direct oral anticoagulants cause less intracranial bleeding than warfarin and are first-line."
+          "body": ". Warfarin for less brain bleeding.** DOACs have less intracranial bleeding than warfarin and are first-line in eligible patients."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Defer anticoagulation in older adults.** Advanced age raises both risks, yet anticoagulation benefit usually outweighs bleeding risk."
+          "body": ". Defer in older adults.** Although stroke and bleeding risk coexist, the benefits of anticoagulation outweigh bleeding risk in most scenarios."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Anticoagulation benefits outweigh bleeding risks in most older adults with atrial fibrillation.** CHA2DS2-VASc establishes the need for anticoagulation, while HAS-BLED highlights modifiable bleeding factors such as hypertension. Clinicians individualize therapy by evaluating frailty, cognition, renal function, and drug interactions.\n"
+        "text": "**The need for anticoagulation is set by CHA2DS2-VASc, and in most older people the benefit outweighs the bleeding risk.** Her score is high (age 75 or over 2, stroke 2, female 1, hypertension 1); a thorough assessment of frailty, cognition, life expectancy, drug interactions, nutrition, liver and renal function individualizes the plan.\n"
       },
       {
         "options": [
@@ -32872,9 +32873,10 @@
         ]
       },
       {
-        "text": "\nTrap: High bleeding scores tempt clinicians to withhold anticoagulation rather than correct blood pressure."
+        "text": "\nTrap: Her uncontrolled blood pressure is a bleeding risk to correct, not a reason to withhold anticoagulation.\n\nReference · Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 77, pp. 1202–1203, Tables 77-7 and 77-8"
       }
-    ]
+    ],
+    "content_changed": true
   },
   {
     "id": "mcq-25aee1b1318022a61b08a2b1",
@@ -81501,7 +81503,7 @@
     "id": "mcq-816c3f695db455cc07f90814",
     "sourceIndex": 1031,
     "kind": "practice",
-    "q": "Apixaban has been selected for embolic prevention in atrial fibrillation. The patient is an 82-year-old woman, weighs 70 kg, and has a serum creatinine of 1.7 mg/dL. Which set lists all of her characteristics that meet the table’s criteria for the reduced dose of 2.5 mg twice daily?",
+    "q": "Apixaban has been chosen for an 82-year-old woman with atrial fibrillation. She weighs 70 kg and has a serum creatinine of 1.7 mg/dL. Which of her characteristics meet the criteria for the reduced dose of 2.5 mg twice daily?",
     "o": [
       "The patient meets the age and low-weight criteria",
       "The patient meets the low-weight and serum-creatinine criteria",
@@ -81513,7 +81515,7 @@
       2
     ],
     "t": "Hazzard",
-    "explanation": "**Apixaban requires two of three criteria for dose reduction: age, low weight, or creatinine.** The thresholds are age 80 years or older, weight 60 kg or less, and serum creatinine 1.5 mg/dL or higher. At age 82 and creatinine 1.7 mg/dL, she meets two criteria despite weighing 70 kg.\n\n**A. Age and low weight.** At 70 kg, she exceeds the 60 kg threshold for low body weight.\n**B. Low weight and creatinine.** Serum creatinine of 1.7 mg/dL qualifies, whereas her 70 kg weight does not.\n**C. Age and serum creatinine.** Age 82 and serum creatinine 1.7 mg/dL fulfill two dose-reduction criteria (p. 1205).\n**D. All three reduction criteria.** Weighing 70 kg disqualifies her from meeting all three dose-reduction criteria.\n\nTrap: Apixaban dosing uses serum creatinine directly rather than estimated creatinine clearance.",
+    "explanation": "**Apixaban is reduced to 2.5 mg twice daily when at least two of three criteria are met.** The criteria are age 80 or older, body weight under 60 kg and serum creatinine of 1.5 mg/dL or more; at 82 with a creatinine of 1.7 she meets two, and her weight does not count.\n\n**A. Age and weight.** At 70 kg she is above the weight criterion.\n**B. Weight and creatinine.** Creatinine qualifies, but weight does not.\n**C. Age and creatinine.** Age 82 and creatinine 1.7 mg/dL are the two criteria she meets.\n**D. All three.** Her weight of 70 kg does not meet the weight criterion.\n\nReference · Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 77, p. 1205, Table 77-9",
     "ref": "Hazzard Ch 77 — CARDIAC ARRHYTHMIAS",
     "images": [],
     "topic": 41,
@@ -81522,46 +81524,46 @@
     "chapterTitle": "Cardiac Arrhythmias",
     "sourceType": "Hazzard practice",
     "sourceChecked": {
-      "release": "v435",
-      "route": "section-I-recheck",
+      "release": "v669",
+      "route": "fix70c-source-review",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed.",
       "locator": "p. 1205, Table 77-9",
       "outcome": "VERIFIED",
-      "changedAt": "2026-10-11T17:02:00.731168+03:00"
+      "changedAt": "2026-12-12T23:07:09+02:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Age and low weight.** At 70 kg, she exceeds the 60 kg threshold for low body weight."
+          "body": ". Age and weight.** At 70 kg she is above the weight criterion."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Low weight and creatinine.** Serum creatinine of 1.7 mg/dL qualifies, whereas her 70 kg weight does not."
+          "body": ". Weight and creatinine.** Creatinine qualifies, but weight does not."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Age and serum creatinine.** Age 82 and serum creatinine 1.7 mg/dL fulfill two dose-reduction criteria (p. 1205)."
+          "body": ". Age and creatinine.** Age 82 and creatinine 1.7 mg/dL are the two criteria she meets."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". All three reduction criteria.** Weighing 70 kg disqualifies her from meeting all three dose-reduction criteria."
+          "body": ". All three.** Her weight of 70 kg does not meet the weight criterion."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Apixaban requires two of three criteria for dose reduction: age, low weight, or creatinine.** The thresholds are age 80 years or older, weight 60 kg or less, and serum creatinine 1.5 mg/dL or higher. At age 82 and creatinine 1.7 mg/dL, she meets two criteria despite weighing 70 kg.\n"
+        "text": "**Apixaban is reduced to 2.5 mg twice daily when at least two of three criteria are met.** The criteria are age 80 or older, body weight under 60 kg and serum creatinine of 1.5 mg/dL or more; at 82 with a creatinine of 1.7 she meets two, and her weight does not count.\n"
       },
       {
         "options": [
@@ -81584,9 +81586,10 @@
         ]
       },
       {
-        "text": "\nTrap: Apixaban dosing uses serum creatinine directly rather than estimated creatinine clearance."
+        "text": "\nReference · Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 77, p. 1205, Table 77-9"
       }
-    ]
+    ],
+    "content_changed": true
   },
   {
     "id": "mcq-f1e5d16f6095d04ef348147c",
@@ -89659,7 +89662,7 @@
     "id": "mcq-18092a3abbfdda5f808f7057",
     "sourceIndex": 1120,
     "kind": "practice",
-    "q": "An 83-year-old man with nonvalvular atrial fibrillation weighs 68 kg and has serum creatinine of 1.9 mg/dL. Clinical assessment has found him suitable for apixaban. According to the Hazzard dosing table, which pair of his findings meets two dose-reduction criteria?",
+    "q": "An 83-year-old man with nonvalvular atrial fibrillation weighs 68 kg and has a serum creatinine of 1.9 mg/dL. Apixaban has been chosen. Which pair of his findings meets two dose-reduction criteria?",
     "o": [
       "His age and his recorded body weight",
       "His age and his serum creatinine level",
@@ -89671,7 +89674,7 @@
       1
     ],
     "t": "Hazzard",
-    "explanation": "**Apixaban drops to 2.5 mg twice daily when at least two reduction criteria apply.** The three criteria are age 80 years or older, body weight 60 kg or less, and serum creatinine 1.5 mg/dL or higher. Meeting only one criterion keeps the standard 5 mg twice-daily dose.\n\n**A. Age and body weight.** His age of 83 years qualifies, but 68 kg exceeds the 60 kg cutoff.\n**B. Age and serum creatinine.** Age 83 years and creatinine 1.9 mg/dL fulfill two apixaban reduction criteria (p. 1205).\n**C. Body weight and AF type.** Atrial-fibrillation type determines anticoagulant eligibility rather than apixaban dose reduction. Additionally, a weight of 68 kg exceeds the 60 kg limit.\n**D. Body weight and serum creatinine.** Elevated creatinine of 1.9 mg/dL qualifies, whereas 68 kg fails the weight rule.\n\nTrap: A weight of 68 kg sounds thin for a man, yet exceeds 60 kg.",
+    "explanation": "**Apixaban 2.5 mg twice daily needs two of three criteria.** The criteria are age 80 or older, body weight under 60 kg and serum creatinine of 1.5 mg/dL or more; his age and creatinine qualify.\n\n**A. Age and weight.** Age qualifies, but 68 kg is above the weight criterion.\n**B. Age and creatinine.** Age 83 and creatinine 1.9 mg/dL meet two criteria.\n**C. Weight and AF type.** The type of AF is not a dose criterion, and his weight does not qualify.\n**D. Weight and creatinine.** Creatinine qualifies, but weight does not.\n\nReference · Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 77, p. 1205, Table 77-9",
     "ref": "Hazzard Ch 77 — CARDIAC ARRHYTHMIAS",
     "images": [],
     "topic": 41,
@@ -89680,46 +89683,46 @@
     "chapterTitle": "Cardiac Arrhythmias",
     "sourceType": "Hazzard practice",
     "sourceChecked": {
-      "release": "v435",
-      "route": "section-I-recheck",
+      "release": "v669",
+      "route": "fix70c-source-review",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed.",
       "locator": "p. 1205, Table 77-9",
       "outcome": "VERIFIED",
-      "changedAt": "2026-10-11T17:02:00.731168+03:00"
+      "changedAt": "2026-12-12T23:07:09+02:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Age and body weight.** His age of 83 years qualifies, but 68 kg exceeds the 60 kg cutoff."
+          "body": ". Age and weight.** Age qualifies, but 68 kg is above the weight criterion."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Age and serum creatinine.** Age 83 years and creatinine 1.9 mg/dL fulfill two apixaban reduction criteria (p. 1205)."
+          "body": ". Age and creatinine.** Age 83 and creatinine 1.9 mg/dL meet two criteria."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Body weight and AF type.** Atrial-fibrillation type determines anticoagulant eligibility rather than apixaban dose reduction. Additionally, a weight of 68 kg exceeds the 60 kg limit."
+          "body": ". Weight and AF type.** The type of AF is not a dose criterion, and his weight does not qualify."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Body weight and serum creatinine.** Elevated creatinine of 1.9 mg/dL qualifies, whereas 68 kg fails the weight rule."
+          "body": ". Weight and creatinine.** Creatinine qualifies, but weight does not."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Apixaban drops to 2.5 mg twice daily when at least two reduction criteria apply.** The three criteria are age 80 years or older, body weight 60 kg or less, and serum creatinine 1.5 mg/dL or higher. Meeting only one criterion keeps the standard 5 mg twice-daily dose.\n"
+        "text": "**Apixaban 2.5 mg twice daily needs two of three criteria.** The criteria are age 80 or older, body weight under 60 kg and serum creatinine of 1.5 mg/dL or more; his age and creatinine qualify.\n"
       },
       {
         "options": [
@@ -89742,9 +89745,10 @@
         ]
       },
       {
-        "text": "\nTrap: A weight of 68 kg sounds thin for a man, yet exceeds 60 kg."
+        "text": "\nReference · Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 77, p. 1205, Table 77-9"
       }
-    ]
+    ],
+    "content_changed": true
   },
   {
     "id": "mcq-4a14e28149ca8d71a07b8c1a",
@@ -90948,7 +90952,7 @@
     "id": "mcq-36dd0fe8fa53f056663ea22e",
     "sourceIndex": 1134,
     "kind": "practice",
-    "q": "Apixaban has been selected for an 81-year-old man with nonvalvular atrial fibrillation. He weighs 72 kg and has a serum creatinine of 1.9 mg/dL, with no additional dose-modifying factor. According to the Hazzard dosing table, which adjustment is appropriate?",
+    "q": "Apixaban has been chosen for an 81-year-old man with nonvalvular atrial fibrillation. He weighs 72 kg and has a serum creatinine of 1.9 mg/dL, with no other dose-modifying factor. Which dose is appropriate?",
     "o": [
       "Continue 5 mg twice daily because weight above 60 kg prevents dose reduction",
       "Reduce to 2.5 mg twice daily because age and creatinine meet the criteria",
@@ -90960,7 +90964,7 @@
       1
     ],
     "t": "Hazzard",
-    "explanation": "**Apixaban drops to 2.5 mg twice daily when two of three criteria exist.** The criteria are age 80 years or older, weight 60 kg or less, and creatinine 1.5 mg/dL or higher. Even at the reduced dose, apixaban remains twice daily.\n\n**A. Continue 5 mg for higher weight.** Weight above 60 kg removes only one criterion while age and creatinine qualify.\n**B. Reduce to 2.5 mg twice daily.** Age 81 years and creatinine 1.9 mg/dL satisfy two apixaban dose-reduction criteria (p. 1205).\n**C. Require all three reduction criteria.** Apixaban dose reduction requires at least two criteria, not all three.\n**D. Give 2.5 mg once daily.** Reduced-dose apixaban is still taken twice daily rather than once daily.\n\nTrap: Apixaban requires any two of the three criteria, not all three together.",
+    "explanation": "**Two of three criteria lower apixaban to 2.5 mg twice daily.** The criteria are age 80 or older, body weight under 60 kg and serum creatinine of 1.5 mg/dL or more; the reduced dose is still taken twice daily.\n\n**A. 5 mg, weight too high.** His weight fails one criterion, but age and creatinine meet two.\n**B. 2.5 mg twice daily.** Age 81 and creatinine 1.9 mg/dL meet two criteria.\n**C. 5 mg, all three needed.** Two criteria are enough; all three are not required.\n**D. 2.5 mg once daily.** The reduced dose is 2.5 mg twice daily.\n\nReference · Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 77, p. 1205, Table 77-9",
     "ref": "Hazzard Ch 77 — CARDIAC ARRHYTHMIAS",
     "images": [],
     "topic": 41,
@@ -90969,46 +90973,46 @@
     "chapterTitle": "Cardiac Arrhythmias",
     "sourceType": "Hazzard practice",
     "sourceChecked": {
-      "release": "v435",
-      "route": "section-I-recheck",
+      "release": "v669",
+      "route": "fix70c-source-review",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed.",
       "locator": "p. 1205, Table 77-9",
       "outcome": "VERIFIED",
-      "changedAt": "2026-10-10T21:50:07.469320+03:00"
+      "changedAt": "2026-12-12T23:07:09+02:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Continue 5 mg for higher weight.** Weight above 60 kg removes only one criterion while age and creatinine qualify."
+          "body": ". 5 mg, weight too high.** His weight fails one criterion, but age and creatinine meet two."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Reduce to 2.5 mg twice daily.** Age 81 years and creatinine 1.9 mg/dL satisfy two apixaban dose-reduction criteria (p. 1205)."
+          "body": ". 2.5 mg twice daily.** Age 81 and creatinine 1.9 mg/dL meet two criteria."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Require all three reduction criteria.** Apixaban dose reduction requires at least two criteria, not all three."
+          "body": ". 5 mg, all three needed.** Two criteria are enough; all three are not required."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Give 2.5 mg once daily.** Reduced-dose apixaban is still taken twice daily rather than once daily."
+          "body": ". 2.5 mg once daily.** The reduced dose is 2.5 mg twice daily."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Apixaban drops to 2.5 mg twice daily when two of three criteria exist.** The criteria are age 80 years or older, weight 60 kg or less, and creatinine 1.5 mg/dL or higher. Even at the reduced dose, apixaban remains twice daily.\n"
+        "text": "**Two of three criteria lower apixaban to 2.5 mg twice daily.** The criteria are age 80 or older, body weight under 60 kg and serum creatinine of 1.5 mg/dL or more; the reduced dose is still taken twice daily.\n"
       },
       {
         "options": [
@@ -91031,9 +91035,10 @@
         ]
       },
       {
-        "text": "\nTrap: Apixaban requires any two of the three criteria, not all three together."
+        "text": "\nReference · Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 77, p. 1205, Table 77-9"
       }
-    ]
+    ],
+    "content_changed": true
   },
   {
     "id": "mcq-47d95bf6547bf0d42b1913fa",
@@ -93883,7 +93888,7 @@
     "q": "A patient develops new symptomatic high-grade atrioventricular block with hemodynamic instability after TAVR. After emergency stabilization, the block persists. What is indicated before hospital discharge?",
     "o": [
       "Discharge with extended ambulatory cardiac rhythm monitoring",
-      "Permanent pacemaker implantation before hospital discharge",
+      "Permanent pacemaker implantation before discharge",
       "Outpatient electrophysiologic study if bundle-branch block recurs",
       "Observation until blood pressure stabilizes without device therapy"
     ],
@@ -93892,7 +93897,7 @@
       1
     ],
     "t": "Hazzard",
-    "explanation": "**Persistent symptomatic high-grade AV block after TAVR requires a permanent pacemaker before discharge.** New conduction disturbances frequently follow TAVR because the valve sits near the conduction system. Asymptomatic bundle branch block or PR prolongation warrants ambulatory monitoring, whereas persistent unstable block demands pacing.\n\n**A. Discharge with ambulatory monitoring.** Ambulatory monitoring suits asymptomatic new bundle branch block or PR prolongation after TAVR.\n**B. Permanent pacemaker before discharge.** Persistent symptomatic high-grade AV block causing hemodynamic instability requires permanent pacing before discharge (p. 1200).\n**C. Outpatient electrophysiologic study later.** Waiting for an outpatient study delays required therapy for persistent high-grade AV block.\n**D. Observation without device therapy.** Observation alone is unsafe because the high-grade AV block persisted after emergency stabilization.\n\nTrap: Post-TAVR conduction blocks can resolve spontaneously, tempting clinicians to observe persistent unstable block.",
+    "explanation": "**A pacemaker is indicated before discharge for new, symptomatic AV block with hemodynamic instability after TAVR.** Acquired AV block after TAVR is common and about half of new conduction disturbances resolve before discharge, so persistence with symptoms and instability is what decides.\n\n**A. Ambulatory monitoring.** Careful surveillance after discharge is for a prolonged PR interval or new bundle branch block, not persistent unstable block.\n**B. Pacemaker before discharge.** New symptomatic AV block with hemodynamic instability is the indication for a pacemaker before discharge.\n**C. Outpatient EP study.** The block is already persistent and symptomatic; the pacing indication is met now.\n**D. Observe without a device.** The block has persisted after stabilization; observation leaves an unstable rhythm untreated.\n\nReference · Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 77, p. 1200",
     "ref": "Hazzard Ch 77 — CARDIAC ARRHYTHMIAS",
     "images": [],
     "topic": 38,
@@ -93901,46 +93906,46 @@
     "chapterTitle": "Cardiac Arrhythmias",
     "sourceType": "Hazzard practice",
     "sourceChecked": {
-      "release": "v369",
-      "route": "round5-audit",
+      "release": "v669",
+      "route": "fix70c-source-review",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed.",
-      "locator": "p. 1200; ACC/AHA/HRS bradycardia guideline, §8.1.2.4",
+      "locator": "p. 1200",
       "outcome": "VERIFIED",
-      "changedAt": "2026-11-30T07:00:00+00:00"
+      "changedAt": "2026-12-12T23:07:09+02:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Discharge with ambulatory monitoring.** Ambulatory monitoring suits asymptomatic new bundle branch block or PR prolongation after TAVR."
+          "body": ". Ambulatory monitoring.** Careful surveillance after discharge is for a prolonged PR interval or new bundle branch block, not persistent unstable block."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Permanent pacemaker before discharge.** Persistent symptomatic high-grade AV block causing hemodynamic instability requires permanent pacing before discharge (p. 1200)."
+          "body": ". Pacemaker before discharge.** New symptomatic AV block with hemodynamic instability is the indication for a pacemaker before discharge."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Outpatient electrophysiologic study later.** Waiting for an outpatient study delays required therapy for persistent high-grade AV block."
+          "body": ". Outpatient EP study.** The block is already persistent and symptomatic; the pacing indication is met now."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Observation without device therapy.** Observation alone is unsafe because the high-grade AV block persisted after emergency stabilization."
+          "body": ". Observe without a device.** The block has persisted after stabilization; observation leaves an unstable rhythm untreated."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Persistent symptomatic high-grade AV block after TAVR requires a permanent pacemaker before discharge.** New conduction disturbances frequently follow TAVR because the valve sits near the conduction system. Asymptomatic bundle branch block or PR prolongation warrants ambulatory monitoring, whereas persistent unstable block demands pacing.\n"
+        "text": "**A pacemaker is indicated before discharge for new, symptomatic AV block with hemodynamic instability after TAVR.** Acquired AV block after TAVR is common and about half of new conduction disturbances resolve before discharge, so persistence with symptoms and instability is what decides.\n"
       },
       {
         "options": [
@@ -93963,7 +93968,7 @@
         ]
       },
       {
-        "text": "\nTrap: Post-TAVR conduction blocks can resolve spontaneously, tempting clinicians to observe persistent unstable block."
+        "text": "\nReference · Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 77, p. 1200"
       }
     ],
     "content_changed": true
@@ -94890,17 +94895,17 @@
     "kind": "practice",
     "q": "A 76-year-old patient with atrial fibrillation undergoes AV nodal ablation and permanent pacemaker implantation for refractory rapid ventricular rates. Which counseling statement is accurate?",
     "o": [
-      "Pulmonary-vein triggers are isolated, while coordinated atrial contraction returns",
-      "Ventricular pacing regularizes atrial rhythm, and thromboembolic stroke risk resolves",
-      "Ventricular rate is controlled, while atrial fibrillation and anticoagulation needs persist",
-      "Stable ventricular pacing is achieved, and long-term anticoagulation becomes unnecessary"
+      "Pulmonary-vein triggers are isolated, and atrial contraction returns",
+      "Ventricular pacing regularizes the atria, and stroke risk resolves",
+      "Ventricular rate is controlled, while AF and anticoagulation needs persist",
+      "Ventricular pacing is stable, and anticoagulation can be stopped"
     ],
     "c": 2,
     "accepted": [
       2
     ],
     "t": "Hazzard",
-    "explanation": "**AV nodal ablation with pacing controls ventricular rate, while atrial fibrillation and anticoagulation continue.** The pacemaker drives only the ventricles, leaving the atria in ongoing fibrillation. Controlling rapid ventricular rates relieves symptoms and improves left ventricular function without eliminating thromboembolic risk.\n\n**A. Pulmonary-vein isolation and atrial contraction.** AV nodal ablation blocks conduction to the ventricles without isolating pulmonary-vein triggers.\n**B. Regularized atrial rhythm and stroke.** Ventricular pacing controls ventricular beats without stopping atrial fibrillation above the node.\n**C. Rate controlled, AF and anticoagulation persist.** Ablating the AV node establishes pacemaker-controlled ventricular rates while atrial fibrillation persists (p. 1201).\n**D. Discontinuing long-term oral anticoagulation.** Stable ventricular pacing prevents rapid heart rates but never cures atrial fibrillation.\n\nReference · Hazzard Ch 77 — CARDIAC ARRHYTHMIAS.",
+    "explanation": "**AV node ablation with a pacemaker controls the ventricular rate but leaves the atrial fibrillation.** It does not eliminate AF or the need for anticoagulation, but it relieves symptoms and improves quality of life, exercise tolerance and LVEF in tachycardia-induced cardiomyopathy.\n\n**A. Pulmonary veins isolated.** Pulmonary-vein isolation is catheter ablation of AF; AV node ablation leaves the atria fibrillating.\n**B. Atria regularized, stroke risk gone.** The atria keep fibrillating, so stroke risk remains.\n**C. Rate controlled; AF and anticoagulation remain.** Ablation of the AV node does not eliminate AF or the need for anticoagulation.\n**D. Anticoagulation stopped.** The need for anticoagulation persists after AV node ablation.\n\nReference · Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 77, p. 1201",
     "ref": "Hazzard Ch 77 — CARDIAC ARRHYTHMIAS",
     "images": [],
     "topic": 38,
@@ -94909,46 +94914,46 @@
     "chapterTitle": "Cardiac Arrhythmias",
     "sourceType": "Hazzard practice",
     "sourceChecked": {
-      "release": "v558",
-      "route": "v556-h8-option-balance",
+      "release": "v669",
+      "route": "fix70c-source-review",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed.",
-      "locator": "p. 1201, Rate Control",
+      "locator": "p. 1201",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-09T01:00:00+02:00"
+      "changedAt": "2026-12-12T23:07:09+02:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Pulmonary-vein isolation and atrial contraction.** AV nodal ablation blocks conduction to the ventricles without isolating pulmonary-vein triggers."
+          "body": ". Pulmonary veins isolated.** Pulmonary-vein isolation is catheter ablation of AF; AV node ablation leaves the atria fibrillating."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Regularized atrial rhythm and stroke.** Ventricular pacing controls ventricular beats without stopping atrial fibrillation above the node."
+          "body": ". Atria regularized, stroke risk gone.** The atria keep fibrillating, so stroke risk remains."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Rate controlled, AF and anticoagulation persist.** Ablating the AV node establishes pacemaker-controlled ventricular rates while atrial fibrillation persists (p. 1201)."
+          "body": ". Rate controlled; AF and anticoagulation remain.** Ablation of the AV node does not eliminate AF or the need for anticoagulation."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Discontinuing long-term oral anticoagulation.** Stable ventricular pacing prevents rapid heart rates but never cures atrial fibrillation."
+          "body": ". Anticoagulation stopped.** The need for anticoagulation persists after AV node ablation."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**AV nodal ablation with pacing controls ventricular rate, while atrial fibrillation and anticoagulation continue.** The pacemaker drives only the ventricles, leaving the atria in ongoing fibrillation. Controlling rapid ventricular rates relieves symptoms and improves left ventricular function without eliminating thromboembolic risk.\n"
+        "text": "**AV node ablation with a pacemaker controls the ventricular rate but leaves the atrial fibrillation.** It does not eliminate AF or the need for anticoagulation, but it relieves symptoms and improves quality of life, exercise tolerance and LVEF in tachycardia-induced cardiomyopathy.\n"
       },
       {
         "options": [
@@ -94971,7 +94976,7 @@
         ]
       },
       {
-        "text": "\nReference · Hazzard Ch 77 — CARDIAC ARRHYTHMIAS."
+        "text": "\nReference · Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 77, p. 1201"
       }
     ],
     "content_changed": true
@@ -95176,7 +95181,7 @@
       3
     ],
     "t": "Hazzard",
-    "explanation": "**Third-degree AV block shows independent regular P waves and QRS complexes without conduction.** Atria and ventricles beat at separate constant rates because no atrial impulse reaches the ventricles. Acquired complete heart block is a well-recognized complication after transcatheter aortic valve replacement.\n\n**A. First-degree atrioventricular block.** First-degree AV block conducts every P wave with a PR interval exceeding 200 ms.\n**B. Second-degree block Mobitz type I.** Mobitz type I shows progressive PR prolongation before a single dropped beat.\n**C. Second-degree block Mobitz type II.** Mobitz type II maintains constant PR intervals with intermittent dropped P waves.\n**D. Third-degree atrioventricular block.** Independent regular atrial and ventricular rhythms without AV conduction define third-degree block (p. 1198). Proximity of the prosthetic valve to the conduction system explains this post-TAVR complication.\n\nTrap: Regular P waves and regular QRS complexes look orderly, masking complete AV dissociation.",
+    "explanation": "**Complete AV block shows P waves and QRS complexes each at a constant rate with no AV conduction.** AV block is mostly degenerative, from fibrosis of the conduction system, and acquired AV block commonly follows TAVR.\n\n**A. First-degree block.** Every P wave conducts 1:1, with a PR interval over 200 ms.\n**B. Mobitz I.** The PR interval lengthens progressively before a single nonconducted P wave.\n**C. Mobitz II.** The PR interval stays constant before and after a single nonconducted P wave.\n**D. Third-degree block.** Regular atrial and ventricular rhythms without conduction between them define complete AV block.\n\nTrap: Two regular rhythms look orderly but are dissociated.\n\nReference · Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 77, pp. 1198, 1200, Figure 77-4",
     "ref": "Hazzard Ch 77 — CARDIAC ARRHYTHMIAS",
     "images": [],
     "topic": 38,
@@ -95185,46 +95190,46 @@
     "chapterTitle": "Cardiac Arrhythmias",
     "sourceType": "Hazzard practice",
     "sourceChecked": {
-      "release": "v435",
-      "route": "section-I-recheck",
+      "release": "v669",
+      "route": "fix70c-source-review",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed.",
-      "locator": "p. 1198, Figure 77-4A–D",
+      "locator": "pp. 1198, 1200, Figure 77-4",
       "outcome": "VERIFIED",
-      "changedAt": "2026-10-11T17:02:00.731168+03:00"
+      "changedAt": "2026-12-12T23:07:09+02:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". First-degree atrioventricular block.** First-degree AV block conducts every P wave with a PR interval exceeding 200 ms."
+          "body": ". First-degree block.** Every P wave conducts 1:1, with a PR interval over 200 ms."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Second-degree block Mobitz type I.** Mobitz type I shows progressive PR prolongation before a single dropped beat."
+          "body": ". Mobitz I.** The PR interval lengthens progressively before a single nonconducted P wave."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Second-degree block Mobitz type II.** Mobitz type II maintains constant PR intervals with intermittent dropped P waves."
+          "body": ". Mobitz II.** The PR interval stays constant before and after a single nonconducted P wave."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Third-degree atrioventricular block.** Independent regular atrial and ventricular rhythms without AV conduction define third-degree block (p. 1198). Proximity of the prosthetic valve to the conduction system explains this post-TAVR complication."
+          "body": ". Third-degree block.** Regular atrial and ventricular rhythms without conduction between them define complete AV block."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Third-degree AV block shows independent regular P waves and QRS complexes without conduction.** Atria and ventricles beat at separate constant rates because no atrial impulse reaches the ventricles. Acquired complete heart block is a well-recognized complication after transcatheter aortic valve replacement.\n"
+        "text": "**Complete AV block shows P waves and QRS complexes each at a constant rate with no AV conduction.** AV block is mostly degenerative, from fibrosis of the conduction system, and acquired AV block commonly follows TAVR.\n"
       },
       {
         "options": [
@@ -95247,7 +95252,7 @@
         ]
       },
       {
-        "text": "\nTrap: Regular P waves and regular QRS complexes look orderly, masking complete AV dissociation."
+        "text": "\nTrap: Two regular rhythms look orderly but are dissociated.\n\nReference · Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 77, pp. 1198, 1200, Figure 77-4"
       }
     ],
     "sourceOptionOrder": true
@@ -108128,19 +108133,19 @@
     "id": "mcq-62c6017ba4578d842744d303",
     "sourceIndex": 1321,
     "kind": "practice",
-    "q": "A 79-year-old woman with atrial fibrillation, no mechanical valve, and no significant mitral stenosis cannot maintain a therapeutic INR on warfarin. A switch to apixaban is planned. She weighs 55 kg and has a serum creatinine of 1.8 mg/dL. According to Table 77-9, how should these findings affect dose selection?",
+    "q": "A 79-year-old woman with atrial fibrillation, no mechanical valve and no significant mitral stenosis cannot keep her INR in range on warfarin, and a switch to apixaban is planned. She weighs 55 kg and has a serum creatinine of 1.8 mg/dL. How should these findings affect the dose?",
     "o": [
       "Use the standard dose because she is younger than eighty years",
       "Use the reduced dose because of her weight and serum creatinine",
-      "Use the standard dose because the age and weight criteria do not coincide",
-      "Use less than the reduced dose because two reduction criteria are present"
+      "Use the standard dose because creatinine counts only after age eighty",
+      "Use less than the reduced dose because weight and creatinine both qualify"
     ],
     "c": 1,
     "accepted": [
       1
     ],
     "t": "Hazzard",
-    "explanation": "**Apixaban is reduced to 2.5 mg twice daily when at least two criteria are met.** The three dose-reduction criteria are age 80 or older, weight 60 kg or less, and creatinine 1.5 mg/dL or more. At 55 kg and creatinine 1.8 mg/dL, she meets two criteria despite being 79.\n\n**A. Standard dose under age 80.** Age is only one of three apixaban dose-reduction criteria. Weight at or below 60 kg and creatinine 1.5 mg/dL or higher already establish two criteria.\n**B. Reduced dose for weight and creatinine.** Her 55 kg weight and 1.8 mg/dL creatinine satisfy two reduction criteria (pp. 1203–1205). Any two qualifying criteria require reducing apixaban to 2.5 mg twice daily.\n**C. Standard dose without age-weight pair.** No specific pair of criteria is privileged under apixaban dosing rules. Meeting any two of the three criteria triggers the 2.5 mg twice-daily dose.\n**D. Sub-reduced apixaban dosing.** Apixaban 2.5 mg twice daily is the lowest approved atrial fibrillation dose. Meeting two or all three criteria never calls for further dose reduction.\n\nTrap: Missing the age cutoff still requires dose reduction when weight and creatinine qualify.",
+    "explanation": "**Any two of the three criteria lower apixaban to 2.5 mg twice daily.** The criteria are age 80 or older, body weight under 60 kg and serum creatinine of 1.5 mg/dL or more; switching to a DOAC is advised when the INR cannot be kept therapeutic.\n\n**A. Standard dose, under 80.** Age is only one criterion; weight and creatinine already make two.\n**B. Reduced dose, weight and creatinine.** 55 kg and 1.8 mg/dL meet two criteria.\n**C. Standard dose, creatinine needs age.** Any two of the three criteria count, whatever her age.\n**D. Below the reduced dose.** Weight and creatinine do qualify, but they lead to 2.5 mg twice daily, not a lower dose.\n\nReference · Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 77, pp. 1203, 1205, Tables 77-8 and 77-9",
     "ref": "Hazzard Ch 77 — CARDIAC ARRHYTHMIAS",
     "images": [],
     "topic": 41,
@@ -108149,46 +108154,46 @@
     "chapterTitle": "Cardiac Arrhythmias",
     "sourceType": "Hazzard practice",
     "sourceChecked": {
-      "release": "v435",
-      "route": "section-I-recheck",
+      "release": "v669",
+      "route": "fix70c-source-review",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed.",
-      "locator": "pp. 1203–1205, Tables 77-8 and 77-9",
+      "locator": "pp. 1203, 1205, Tables 77-8 and 77-9",
       "outcome": "VERIFIED",
-      "changedAt": "2026-11-27T14:52:58+00:00"
+      "changedAt": "2026-12-12T23:07:09+02:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Standard dose under age 80.** Age is only one of three apixaban dose-reduction criteria. Weight at or below 60 kg and creatinine 1.5 mg/dL or higher already establish two criteria."
+          "body": ". Standard dose, under 80.** Age is only one criterion; weight and creatinine already make two."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Reduced dose for weight and creatinine.** Her 55 kg weight and 1.8 mg/dL creatinine satisfy two reduction criteria (pp. 1203–1205). Any two qualifying criteria require reducing apixaban to 2.5 mg twice daily."
+          "body": ". Reduced dose, weight and creatinine.** 55 kg and 1.8 mg/dL meet two criteria."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Standard dose without age-weight pair.** No specific pair of criteria is privileged under apixaban dosing rules. Meeting any two of the three criteria triggers the 2.5 mg twice-daily dose."
+          "body": ". Standard dose, creatinine needs age.** Any two of the three criteria count, whatever her age."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Sub-reduced apixaban dosing.** Apixaban 2.5 mg twice daily is the lowest approved atrial fibrillation dose. Meeting two or all three criteria never calls for further dose reduction."
+          "body": ". Below the reduced dose.** Weight and creatinine do qualify, but they lead to 2.5 mg twice daily, not a lower dose."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Apixaban is reduced to 2.5 mg twice daily when at least two criteria are met.** The three dose-reduction criteria are age 80 or older, weight 60 kg or less, and creatinine 1.5 mg/dL or more. At 55 kg and creatinine 1.8 mg/dL, she meets two criteria despite being 79.\n"
+        "text": "**Any two of the three criteria lower apixaban to 2.5 mg twice daily.** The criteria are age 80 or older, body weight under 60 kg and serum creatinine of 1.5 mg/dL or more; switching to a DOAC is advised when the INR cannot be kept therapeutic.\n"
       },
       {
         "options": [
@@ -108211,7 +108216,7 @@
         ]
       },
       {
-        "text": "\nTrap: Missing the age cutoff still requires dose reduction when weight and creatinine qualify."
+        "text": "\nReference · Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 77, pp. 1203, 1205, Tables 77-8 and 77-9"
       }
     ],
     "content_changed": true
@@ -113399,7 +113404,7 @@
     "id": "mcq-b90ab0c2178e55da30ff009a",
     "sourceIndex": 1378,
     "kind": "practice",
-    "q": "A 73-year-old woman with diabetes and a recent hip replacement has recurrent sudden episodes of syncope lasting 1–2 minutes, followed by full recovery. Her daughter observes pallor during events. Medications include metformin 1000 mg twice daily, apixaban 5 mg twice daily, and oxycodone/acetaminophen as needed. Orthostatic vital signs and the resting ECG are normal. Continuous monitoring records a 4.2-second sinus pause during syncope. Reversible and physiologic causes have been excluded. Which approach to permanent pacing follows Hazzard?",
+    "q": "A 73-year-old woman has recurrent sudden syncope lasting 1–2 minutes with full recovery; her daughter notices pallor during the events. Orthostatic vital signs and the resting ECG are normal. Continuous monitoring records a 4.2-second sinus pause during an episode. Reversible and physiologic causes have been excluded. Which approach to permanent pacing is appropriate?",
     "o": [
       "Proceed with permanent pacing for symptomatic sinus node dysfunction",
       "Defer permanent pacing because the resting ECG between episodes is normal",
@@ -113411,7 +113416,7 @@
       0
     ],
     "t": "Hazzard",
-    "explanation": "**Permanent pacing is indicated for symptomatic sinus node dysfunction without a reversible cause.** Age-related sinus node fibrosis causes intermittent bradycardia or pauses that often leave resting ECGs normal. Documenting a 4.2-second sinus pause during syncope confirms symptom-rhythm correlation and supports pacing.\n\n**A. Pace for symptomatic SND.** A 4.2-second sinus pause recorded during syncope establishes symptomatic sinus node dysfunction (pp. 1195–1197). With reversible causes excluded, permanent pacing relieves symptoms and improves quality of life.\n**B. Defer for normal resting ECG.** Sinus node dysfunction is intermittent, so resting ECGs between episodes are routinely normal.\n**C. Wait for asymptomatic pauses.** Pacing indications depend on correlating symptoms with bradyarrhythmia rather than finding silent pauses. Asymptomatic pauses add no diagnostic value once syncope is linked to a pause.\n**D. Pace as diagnostic trial.** Continuous monitoring already proved that the 4.2-second pause causes her syncope. Permanent pacing treats confirmed symptomatic bradycardia rather than serving as a diagnostic test.\n\nTrap: A normal resting ECG between episodes is expected in intermittent sinus node dysfunction.",
+    "explanation": "**Symptomatic sinus node dysfunction not due to a reversible or physiologic cause is an indication for a pacemaker.** Transient reversible causes are corrected first; here the pause has been recorded during her syncope and other causes excluded.\n\n**A. Pace for symptomatic SND.** A sinus pause recorded during syncope, with reversible causes excluded, is symptomatic SND.\n**B. Defer, normal resting ECG.** The dysfunction is intermittent; a normal ECG between episodes does not exclude it.\n**C. Wait for silent pauses.** The indication rests on symptoms linked to the rhythm, which has been shown.\n**D. Pace as a test.** The link between pause and syncope is already documented; pacing treats it.\n\nReference · Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 77, pp. 1196–1197, Figure 77-1B, Table 77-3",
     "ref": "Hazzard Ch 77 — CARDIAC ARRHYTHMIAS",
     "images": [],
     "topic": 41,
@@ -113420,46 +113425,46 @@
     "chapterTitle": "Cardiac Arrhythmias",
     "sourceType": "Hazzard practice",
     "sourceChecked": {
-      "release": "v369",
-      "route": "round5-audit",
+      "release": "v669",
+      "route": "fix70c-source-review",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed.",
-      "locator": "pp. 1195–1197, Figure 77-1B and Table 77-3",
+      "locator": "pp. 1196–1197, Figure 77-1B, Table 77-3",
       "outcome": "VERIFIED",
-      "changedAt": "2026-11-30T07:00:00+00:00"
+      "changedAt": "2026-12-12T23:07:09+02:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Pace for symptomatic SND.** A 4.2-second sinus pause recorded during syncope establishes symptomatic sinus node dysfunction (pp. 1195–1197). With reversible causes excluded, permanent pacing relieves symptoms and improves quality of life."
+          "body": ". Pace for symptomatic SND.** A sinus pause recorded during syncope, with reversible causes excluded, is symptomatic SND."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Defer for normal resting ECG.** Sinus node dysfunction is intermittent, so resting ECGs between episodes are routinely normal."
+          "body": ". Defer, normal resting ECG.** The dysfunction is intermittent; a normal ECG between episodes does not exclude it."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Wait for asymptomatic pauses.** Pacing indications depend on correlating symptoms with bradyarrhythmia rather than finding silent pauses. Asymptomatic pauses add no diagnostic value once syncope is linked to a pause."
+          "body": ". Wait for silent pauses.** The indication rests on symptoms linked to the rhythm, which has been shown."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Pace as diagnostic trial.** Continuous monitoring already proved that the 4.2-second pause causes her syncope. Permanent pacing treats confirmed symptomatic bradycardia rather than serving as a diagnostic test."
+          "body": ". Pace as a test.** The link between pause and syncope is already documented; pacing treats it."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Permanent pacing is indicated for symptomatic sinus node dysfunction without a reversible cause.** Age-related sinus node fibrosis causes intermittent bradycardia or pauses that often leave resting ECGs normal. Documenting a 4.2-second sinus pause during syncope confirms symptom-rhythm correlation and supports pacing.\n"
+        "text": "**Symptomatic sinus node dysfunction not due to a reversible or physiologic cause is an indication for a pacemaker.** Transient reversible causes are corrected first; here the pause has been recorded during her syncope and other causes excluded.\n"
       },
       {
         "options": [
@@ -113482,7 +113487,7 @@
         ]
       },
       {
-        "text": "\nTrap: A normal resting ECG between episodes is expected in intermittent sinus node dysfunction."
+        "text": "\nReference · Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 77, pp. 1196–1197, Figure 77-1B, Table 77-3"
       }
     ],
     "content_changed": true
@@ -113493,17 +113498,17 @@
     "kind": "practice",
     "q": "Ventricular rate control is being planned for an older patient with atrial fibrillation. Which statement about treatment selection and safety is correct?",
     "o": [
-      "The target ventricular rate range remains appropriate in the presence of significant lightheadedness or signs of heart failure",
-      "Digoxin is preferred to beta blockers when greater effectiveness in controlling the ventricular rate is the treatment goal",
-      "Rapid beta-blocker dose titration is associated with adverse effects involving hypotension and impaired conduction",
-      "Atrioventricular node ablation with pacemaker implantation permits anticoagulation withdrawal once adequate ventricular rate control has been achieved"
+      "The usual rate target still applies with lightheadedness or heart failure signs",
+      "Digoxin is preferred to β-blockers when better rate control is the goal",
+      "Rapid β-blocker titration is linked to hypotension and impaired conduction",
+      "AV node ablation with pacing lets anticoagulation be stopped"
     ],
     "c": 2,
     "accepted": [
       2
     ],
     "t": "Hazzard",
-    "explanation": "**Rapid beta-blocker titration in atrial fibrillation causes hypotension, blunted reflexes, and impaired conduction.** Beta blockers and non-dihydropyridine calcium channel blockers are first-line rate-control agents, whereas digoxin is less effective. A lenient rate target under 110 bpm applies only without significant symptoms or heart failure.\n\n**A. Lenient target despite significant symptoms.** A lenient resting heart rate below 110 bpm applies only to asymptomatic patients.\n**B. Digoxin preferred for higher efficacy.** Digoxin is less effective than beta blockers or calcium channel blockers for rate control.\n**C. Rapid beta-blocker titration causes adverse effects.** Rapid beta-blocker escalation risks hypotension, blunted baroreceptor reflexes, and impaired AV conduction (p. 1201).\n**D. Stopping anticoagulation after AV ablation.** AV nodal ablation controls ventricular rates without stopping atrial fibrillation or clot formation.\n\nTrap: A lenient rate target sounds universally safe, hiding its restriction to asymptomatic patients.",
+    "explanation": "**β-Blockers and nondihydropyridine calcium channel blockers are first-line for rate control, titrated gradually.** Rapid up-titration or higher doses can cause hypotension, attenuated baroreceptor reflex, impaired conduction or autonomic function; the heart-rate goal of 80 to 110 bpm applies without significant symptoms.\n\n**A. Target despite symptoms.** The 80 to 110 bpm goal applies in the absence of significant symptoms such as lightheadedness or signs of heart failure.\n**B. Digoxin preferred.** Digoxin is less effective and has a narrow therapeutic index.\n**C. Rapid titration harms.** Rapid up-titration is associated with hypotension and impaired conduction.\n**D. Stop anticoagulation after ablation.** AV node ablation does not eliminate AF or the need for anticoagulation.\n\nReference · Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 77, p. 1201",
     "ref": "Hazzard Ch 77 — CARDIAC ARRHYTHMIAS",
     "images": [],
     "topic": 41,
@@ -113512,46 +113517,46 @@
     "chapterTitle": "Cardiac Arrhythmias",
     "sourceType": "Hazzard practice",
     "sourceChecked": {
-      "release": "v435",
-      "route": "section-I-recheck",
+      "release": "v669",
+      "route": "fix70c-source-review",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed.",
       "locator": "p. 1201",
       "outcome": "VERIFIED",
-      "changedAt": "2026-10-11T17:25:45.066666+03:00"
+      "changedAt": "2026-12-12T23:07:09+02:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Lenient target despite significant symptoms.** A lenient resting heart rate below 110 bpm applies only to asymptomatic patients."
+          "body": ". Target despite symptoms.** The 80 to 110 bpm goal applies in the absence of significant symptoms such as lightheadedness or signs of heart failure."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Digoxin preferred for higher efficacy.** Digoxin is less effective than beta blockers or calcium channel blockers for rate control."
+          "body": ". Digoxin preferred.** Digoxin is less effective and has a narrow therapeutic index."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Rapid beta-blocker titration causes adverse effects.** Rapid beta-blocker escalation risks hypotension, blunted baroreceptor reflexes, and impaired AV conduction (p. 1201)."
+          "body": ". Rapid titration harms.** Rapid up-titration is associated with hypotension and impaired conduction."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Stopping anticoagulation after AV ablation.** AV nodal ablation controls ventricular rates without stopping atrial fibrillation or clot formation."
+          "body": ". Stop anticoagulation after ablation.** AV node ablation does not eliminate AF or the need for anticoagulation."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Rapid beta-blocker titration in atrial fibrillation causes hypotension, blunted reflexes, and impaired conduction.** Beta blockers and non-dihydropyridine calcium channel blockers are first-line rate-control agents, whereas digoxin is less effective. A lenient rate target under 110 bpm applies only without significant symptoms or heart failure.\n"
+        "text": "**β-Blockers and nondihydropyridine calcium channel blockers are first-line for rate control, titrated gradually.** Rapid up-titration or higher doses can cause hypotension, attenuated baroreceptor reflex, impaired conduction or autonomic function; the heart-rate goal of 80 to 110 bpm applies without significant symptoms.\n"
       },
       {
         "options": [
@@ -113574,9 +113579,10 @@
         ]
       },
       {
-        "text": "\nTrap: A lenient rate target sounds universally safe, hiding its restriction to asymptomatic patients."
+        "text": "\nReference · Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 77, p. 1201"
       }
-    ]
+    ],
+    "content_changed": true
   },
   {
     "id": "mcq-5effd18cca3db6887a6503c9",
@@ -125672,7 +125678,7 @@
       1
     ],
     "t": "Hazzard",
-    "explanation": "**Renal function must be checked before starting a DOAC and rechecked during therapy.** DOACs undergo variable renal clearance, so kidney function determines both drug eligibility and dosing. Impaired kidney function requires monitoring every 6 months or sooner alongside medication supervision.\n\n**A. Defer renal testing until bleeding.** Starting a DOAC without baseline renal function risks drug accumulation and hemorrhage.\n**B. Check renal function before and during.** Baseline and periodic renal testing guide DOAC choice, dosing, and safe continuation (pp. 1202–1204).\n**C. Prefer full-dose dabigatran for GI safety.** Full-dose dabigatran carries higher gastrointestinal bleeding risk in adults aged 75 and older.\n**D. Withdraw anticoagulation when risks coexist.** Elevated stroke and bleeding risks commonly coexist, yet anticoagulation remains beneficial overall.\n\nTrap: A fall and supratherapeutic INR tempt stopping anticoagulation instead of fixing supervision and monitoring.",
+    "explanation": "**Renal function decides DOAC dosing and is checked before and during therapy.** It should be evaluated before initiation and reevaluated at least annually, or every 6 months or more often in renal insufficiency; a thorough assessment of cognition, polypharmacy and function also guides the choice.\n\n**A. Renal tests only after bleeding.** Renal function is evaluated before a DOAC is started, not after a complication.\n**B. Check renal function before and during.** Baseline and repeated renal function testing is required with DOACs.\n**C. Full-dose dabigatran for GI safety.** Full-dose dabigatran and rivaroxaban significantly increase GI bleeding in people 75 or older.\n**D. Withdraw when risks coexist.** Stroke and bleeding risk often coexist, and anticoagulation benefit outweighs bleeding risk in most scenarios.\n\nReference · Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 77, pp. 1202–1203",
     "ref": "Hazzard Ch 77 — CARDIAC ARRHYTHMIAS",
     "images": [],
     "topic": 8,
@@ -125681,46 +125687,46 @@
     "chapterTitle": "Cardiac Arrhythmias",
     "sourceType": "Hazzard practice",
     "sourceChecked": {
-      "release": "v369",
-      "route": "round5-audit",
+      "release": "v669",
+      "route": "fix70c-source-review",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed.",
-      "locator": "pp. 1202–1204, Tables 77-7 to 77-9",
+      "locator": "pp. 1202–1203",
       "outcome": "VERIFIED",
-      "changedAt": "2026-11-30T07:00:00+00:00"
+      "changedAt": "2026-12-12T23:07:09+02:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Defer renal testing until bleeding.** Starting a DOAC without baseline renal function risks drug accumulation and hemorrhage."
+          "body": ". Renal tests only after bleeding.** Renal function is evaluated before a DOAC is started, not after a complication."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Check renal function before and during.** Baseline and periodic renal testing guide DOAC choice, dosing, and safe continuation (pp. 1202–1204)."
+          "body": ". Check renal function before and during.** Baseline and repeated renal function testing is required with DOACs."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Prefer full-dose dabigatran for GI safety.** Full-dose dabigatran carries higher gastrointestinal bleeding risk in adults aged 75 and older."
+          "body": ". Full-dose dabigatran for GI safety.** Full-dose dabigatran and rivaroxaban significantly increase GI bleeding in people 75 or older."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Withdraw anticoagulation when risks coexist.** Elevated stroke and bleeding risks commonly coexist, yet anticoagulation remains beneficial overall."
+          "body": ". Withdraw when risks coexist.** Stroke and bleeding risk often coexist, and anticoagulation benefit outweighs bleeding risk in most scenarios."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Renal function must be checked before starting a DOAC and rechecked during therapy.** DOACs undergo variable renal clearance, so kidney function determines both drug eligibility and dosing. Impaired kidney function requires monitoring every 6 months or sooner alongside medication supervision.\n"
+        "text": "**Renal function decides DOAC dosing and is checked before and during therapy.** It should be evaluated before initiation and reevaluated at least annually, or every 6 months or more often in renal insufficiency; a thorough assessment of cognition, polypharmacy and function also guides the choice.\n"
       },
       {
         "options": [
@@ -125743,7 +125749,7 @@
         ]
       },
       {
-        "text": "\nTrap: A fall and supratherapeutic INR tempt stopping anticoagulation instead of fixing supervision and monitoring."
+        "text": "\nReference · Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 77, pp. 1202–1203"
       }
     ],
     "content_changed": true
@@ -146091,7 +146097,7 @@
     "id": "mcq-a477e30992a8ebf79aab96e2",
     "sourceIndex": 1733,
     "kind": "practice",
-    "q": "An 83-year-old woman with paroxysmal atrial fibrillation takes warfarin. After a fall, her INR is 3.8 and head CT is normal. She reports dietary difficulties and frequent INR fluctuations. Her CHA2DS2-VASc score is 5, HAS-BLED score 3, weight 58 kg, and serum creatinine 1.3 mg/dL. If apixaban is selected, how should the dose-reduction criteria in Hazzard be applied?",
+    "q": "An 83-year-old woman with paroxysmal atrial fibrillation takes warfarin. After a fall, her INR is 3.8 and head CT is normal; her INR has been fluctuating. She weighs 58 kg and her serum creatinine is 1.3 mg/dL. If apixaban is chosen, which dose is appropriate, and why?",
     "o": [
       "Use 5 mg twice daily because her creatinine is below the reduction threshold",
       "Use 2.5 mg twice daily because her age and weight meet two criteria",
@@ -146103,7 +146109,7 @@
       1
     ],
     "t": "Hazzard",
-    "explanation": "**Apixaban drops to 2.5 mg twice daily when any two independent criteria are met.** The three separate criteria are age 80 or older, weight 60 kg or less, and serum creatinine 1.5 mg/dL or more. At age 83 and 58 kg, she qualifies for 2.5 mg twice daily despite creatinine 1.3 mg/dL.\n\n**A. Full dose for normal creatinine.** Normal creatinine does not prevent dose reduction when age and weight already qualify.\n**B. Reduced dose for age and weight.** Age 83 and weight 58 kg independently satisfy two apixaban reduction criteria (p. 1205). Meeting two criteria requires lowering the dose to 2.5 mg twice daily.\n**C. Full dose merging age and weight.** Age and body weight are counted as two separate dosing criteria, never combined.\n**D. Reduced dose attributed to creatinine.** Serum creatinine of 1.3 mg/dL falls below the 1.5 mg/dL reduction threshold.\n\nTrap: Right dose, wrong reason: age and weight trigger reduction here rather than creatinine.",
+    "explanation": "**Any two independent criteria lower apixaban to 2.5 mg twice daily.** The criteria are age 80 or older, body weight under 60 kg and serum creatinine of 1.5 mg/dL or more; her age and weight qualify, her creatinine does not.\n\n**A. 5 mg, creatinine normal.** Creatinine is only one criterion; age and weight already make two.\n**B. 2.5 mg, age and weight.** Age 83 and weight 58 kg meet two criteria.\n**C. 5 mg, age and weight as one.** Age and weight are separate criteria.\n**D. 2.5 mg, because of creatinine.** The dose is right, but 1.3 mg/dL is below the creatinine criterion.\n\nTrap: Right dose, wrong reason: age and weight, not creatinine, lower the dose here.\n\nReference · Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 77, p. 1205, Table 77-9",
     "ref": "Hazzard Ch 77 — CARDIAC ARRHYTHMIAS",
     "images": [],
     "topic": 41,
@@ -146112,46 +146118,46 @@
     "chapterTitle": "Cardiac Arrhythmias",
     "sourceType": "Hazzard practice",
     "sourceChecked": {
-      "release": "v435",
-      "route": "section-I-recheck",
+      "release": "v669",
+      "route": "fix70c-source-review",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed.",
       "locator": "p. 1205, Table 77-9",
       "outcome": "VERIFIED",
-      "changedAt": "2026-10-11T18:46:29.394019+03:00"
+      "changedAt": "2026-12-12T23:07:09+02:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Full dose for normal creatinine.** Normal creatinine does not prevent dose reduction when age and weight already qualify."
+          "body": ". 5 mg, creatinine normal.** Creatinine is only one criterion; age and weight already make two."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Reduced dose for age and weight.** Age 83 and weight 58 kg independently satisfy two apixaban reduction criteria (p. 1205). Meeting two criteria requires lowering the dose to 2.5 mg twice daily."
+          "body": ". 2.5 mg, age and weight.** Age 83 and weight 58 kg meet two criteria."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Full dose merging age and weight.** Age and body weight are counted as two separate dosing criteria, never combined."
+          "body": ". 5 mg, age and weight as one.** Age and weight are separate criteria."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Reduced dose attributed to creatinine.** Serum creatinine of 1.3 mg/dL falls below the 1.5 mg/dL reduction threshold."
+          "body": ". 2.5 mg, because of creatinine.** The dose is right, but 1.3 mg/dL is below the creatinine criterion."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Apixaban drops to 2.5 mg twice daily when any two independent criteria are met.** The three separate criteria are age 80 or older, weight 60 kg or less, and serum creatinine 1.5 mg/dL or more. At age 83 and 58 kg, she qualifies for 2.5 mg twice daily despite creatinine 1.3 mg/dL.\n"
+        "text": "**Any two independent criteria lower apixaban to 2.5 mg twice daily.** The criteria are age 80 or older, body weight under 60 kg and serum creatinine of 1.5 mg/dL or more; her age and weight qualify, her creatinine does not.\n"
       },
       {
         "options": [
@@ -146174,9 +146180,10 @@
         ]
       },
       {
-        "text": "\nTrap: Right dose, wrong reason: age and weight trigger reduction here rather than creatinine."
+        "text": "\nTrap: Right dose, wrong reason: age and weight, not creatinine, lower the dose here.\n\nReference · Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 77, p. 1205, Table 77-9"
       }
-    ]
+    ],
+    "content_changed": true
   },
   {
     "id": "mcq-9c8e1cf01c5a17bbddfa202f",
@@ -146645,7 +146652,7 @@
     "id": "mcq-c023cce698b39c14e66237ce",
     "sourceIndex": 1739,
     "kind": "practice",
-    "q": "An 84-year-old man is being assessed for an implantable cardioverter-defibrillator. Which principle does Hazzard describe for decision-making in very old patients?",
+    "q": "An 84-year-old man is being assessed for an implantable cardioverter-defibrillator. Which principle should guide the decision?",
     "o": [
       "Exclude octogenarians from ICD therapy using age cutoffs and mortality tables",
       "Apply strong randomized trial survival data directly to patients over eighty",
@@ -146657,7 +146664,7 @@
       2
     ],
     "t": "Hazzard",
-    "explanation": "**ICD decisions in very old patients rely on individualized shared decision-making, not age cutoffs.** Octogenarians and nonagenarians are underrepresented in trials and often carry competing mortality risks. Clinicians should weigh function, cognition, comorbidities, preferences, shock burdens, and future deactivation options.\n\n**A. Exclude using age cutoffs.** No guideline excludes older adults from ICD therapy based on chronological age alone.\n**B. Extrapolate trial survival data.** Very old adults are heavily underrepresented in major randomized ICD survival trials.\n**C. Individualized shared decision-making.** Shared decision-making integrates physical function, cognition, comorbidities, and patient goals (p. 1207). Early discussions should also cover shock burdens and end-of-life device deactivation.\n**D. Continue shocks near death.** Repeated ICD shocks near death cause severe distress without meaningful survival benefit.\n\nReference · Hazzard 8e, pp. 1206–1207. Santangeli 2010, Ann Intern Med.",
+    "explanation": "**Advanced age alone should not limit ICD implantation, but the decision is individualized.** Survival data from ICD trials in octogenarians and nonagenarians are limited, so shared decisions rest on preference, functional capacity, cognitive function and comorbidities, with discussion of shocks and later deactivation.\n\n**A. Exclude by age.** Age alone should not be a sole limiting factor.\n**B. Apply trial data directly.** Survival-benefit data in the very old are limited.\n**C. Individualize the decision.** Preference, function, cognition and comorbidities guide a shared decision.\n**D. Keep shocks near death.** Repeated shocks at the end of life cause distress, and patients have a right to deactivate the ICD.\n\nReference · Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 77, p. 1207",
     "ref": "Hazzard Ch 77 — CARDIAC ARRHYTHMIAS",
     "images": [],
     "topic": 28,
@@ -146666,46 +146673,46 @@
     "chapterTitle": "Cardiac Arrhythmias",
     "sourceType": "Hazzard practice",
     "sourceChecked": {
-      "release": "v558",
-      "route": "v556-h8-option-balance",
+      "release": "v669",
+      "route": "fix70c-source-review",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed.",
-      "locator": "p. 1207, Prevention of Sudden Cardiac Death and ICD Management Near End of Life",
+      "locator": "p. 1207",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-09T01:00:00+02:00"
+      "changedAt": "2026-12-12T23:07:09+02:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Exclude using age cutoffs.** No guideline excludes older adults from ICD therapy based on chronological age alone."
+          "body": ". Exclude by age.** Age alone should not be a sole limiting factor."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Extrapolate trial survival data.** Very old adults are heavily underrepresented in major randomized ICD survival trials."
+          "body": ". Apply trial data directly.** Survival-benefit data in the very old are limited."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Individualized shared decision-making.** Shared decision-making integrates physical function, cognition, comorbidities, and patient goals (p. 1207). Early discussions should also cover shock burdens and end-of-life device deactivation."
+          "body": ". Individualize the decision.** Preference, function, cognition and comorbidities guide a shared decision."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Continue shocks near death.** Repeated ICD shocks near death cause severe distress without meaningful survival benefit."
+          "body": ". Keep shocks near death.** Repeated shocks at the end of life cause distress, and patients have a right to deactivate the ICD."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**ICD decisions in very old patients rely on individualized shared decision-making, not age cutoffs.** Octogenarians and nonagenarians are underrepresented in trials and often carry competing mortality risks. Clinicians should weigh function, cognition, comorbidities, preferences, shock burdens, and future deactivation options.\n"
+        "text": "**Advanced age alone should not limit ICD implantation, but the decision is individualized.** Survival data from ICD trials in octogenarians and nonagenarians are limited, so shared decisions rest on preference, functional capacity, cognitive function and comorbidities, with discussion of shocks and later deactivation.\n"
       },
       {
         "options": [
@@ -146728,7 +146735,7 @@
         ]
       },
       {
-        "text": "\nReference · Hazzard 8e, pp. 1206–1207. Santangeli 2010, Ann Intern Med."
+        "text": "\nReference · Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 77, p. 1207"
       }
     ],
     "content_changed": true
@@ -146924,7 +146931,7 @@
     "id": "mcq-3b7d026f627bf2637993a3ca",
     "sourceIndex": 1742,
     "kind": "practice",
-    "q": "Which new conduction abnormality after TAVR supports permanent pacemaker placement before hospital discharge?",
+    "q": "Which new conduction abnormality after TAVR calls for a permanent pacemaker before hospital discharge?",
     "o": [
       "Transient left bundle branch block that resolves in hospital",
       "Persistent symptomatic high-grade atrioventricular block",
@@ -146936,7 +146943,7 @@
       1
     ],
     "t": "Hazzard",
-    "explanation": "**Persistent symptomatic high-grade AV block after TAVR warrants permanent pacing before discharge.** About half of new post-TAVR conduction disturbances resolve before discharge. Prolonged PR intervals or asymptomatic new left bundle branch block require post-discharge bradycardia surveillance instead of immediate pacing.\n\n**A. Transient resolved left bundle block.** Conduction blocks that resolve in hospital do not require a permanent pacemaker.\n**B. Persistent symptomatic high-grade AV block.** New persistent symptomatic high-grade AV block meets criteria for pre-discharge pacemaker implantation (p. 1200).\n**C. New first-degree PR prolongation.** First-degree block maintains 1:1 conduction and calls only for post-discharge monitoring.\n**D. Stable asymptomatic new bundle block.** Asymptomatic persistent left bundle branch block warrants close post-discharge surveillance for delayed block.\n\nTrap: New post-TAVR left bundle branch block sounds alarming, yet requires monitoring unless symptomatic.",
+    "explanation": "**New, symptomatic AV block with hemodynamic instability after TAVR calls for a pacemaker before discharge.** About half of new conduction disturbances resolve before discharge; a prolonged PR interval or new bundle branch block calls for careful surveillance for bradycardia after discharge.\n\n**A. LBBB that resolved.** A block that resolves in hospital is not an indication.\n**B. Persistent symptomatic high-grade block.** Symptomatic AV block with instability is the pre-discharge indication.\n**C. New first-degree block.** A prolonged PR interval calls for surveillance after discharge.\n**D. Asymptomatic new LBBB.** Pacing indications for persistent LBBB without symptoms are evolving; surveillance is recommended.\n\nReference · Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 77, p. 1200",
     "ref": "Hazzard Ch 77 — CARDIAC ARRHYTHMIAS",
     "images": [],
     "topic": 41,
@@ -146945,46 +146952,46 @@
     "chapterTitle": "Cardiac Arrhythmias",
     "sourceType": "Hazzard practice",
     "sourceChecked": {
-      "release": "v369",
-      "route": "round5-audit",
+      "release": "v669",
+      "route": "fix70c-source-review",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed.",
-      "locator": "p. 1200; ACC/AHA/HRS bradycardia guideline, §8.1.2.4",
+      "locator": "p. 1200",
       "outcome": "VERIFIED",
-      "changedAt": "2026-11-30T07:00:00+00:00"
+      "changedAt": "2026-12-12T23:07:09+02:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Transient resolved left bundle block.** Conduction blocks that resolve in hospital do not require a permanent pacemaker."
+          "body": ". LBBB that resolved.** A block that resolves in hospital is not an indication."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Persistent symptomatic high-grade AV block.** New persistent symptomatic high-grade AV block meets criteria for pre-discharge pacemaker implantation (p. 1200)."
+          "body": ". Persistent symptomatic high-grade block.** Symptomatic AV block with instability is the pre-discharge indication."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". New first-degree PR prolongation.** First-degree block maintains 1:1 conduction and calls only for post-discharge monitoring."
+          "body": ". New first-degree block.** A prolonged PR interval calls for surveillance after discharge."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Stable asymptomatic new bundle block.** Asymptomatic persistent left bundle branch block warrants close post-discharge surveillance for delayed block."
+          "body": ". Asymptomatic new LBBB.** Pacing indications for persistent LBBB without symptoms are evolving; surveillance is recommended."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Persistent symptomatic high-grade AV block after TAVR warrants permanent pacing before discharge.** About half of new post-TAVR conduction disturbances resolve before discharge. Prolonged PR intervals or asymptomatic new left bundle branch block require post-discharge bradycardia surveillance instead of immediate pacing.\n"
+        "text": "**New, symptomatic AV block with hemodynamic instability after TAVR calls for a pacemaker before discharge.** About half of new conduction disturbances resolve before discharge; a prolonged PR interval or new bundle branch block calls for careful surveillance for bradycardia after discharge.\n"
       },
       {
         "options": [
@@ -147007,7 +147014,7 @@
         ]
       },
       {
-        "text": "\nTrap: New post-TAVR left bundle branch block sounds alarming, yet requires monitoring unless symptomatic."
+        "text": "\nReference · Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 77, p. 1200"
       }
     ],
     "content_changed": true
@@ -147107,7 +147114,7 @@
     "id": "mcq-61bfdc684dd3e98b863a4ed6",
     "sourceIndex": 1744,
     "kind": "practice",
-    "q": "A 79-year-old woman with hypertension and osteoarthritis has fallen twice in the past month. She describes the episodes as tripping. Medications are amlodipine 10 mg daily, hydrochlorothiazide 25 mg daily, and ibuprofen 600 mg three times daily. Blood pressure is 138/82 seated and 116/70 after three minutes standing. Creatinine is 1.4 mg/dL compared with a baseline of 1.0. Which principle from Hazzard addresses potentially medication-related orthostatic hypotension?",
+    "q": "A 79-year-old woman with hypertension and osteoarthritis has fallen twice in the past month. She takes amlodipine 10 mg, hydrochlorothiazide 25 mg and ibuprofen 600 mg three times daily. Blood pressure is 138/82 seated and 116/70 after three minutes standing; creatinine is 1.4 mg/dL against a baseline of 1.0. Which approach to her orthostatic hypotension is appropriate?",
     "o": [
       "Withdraw offending medications and individualize ongoing management.",
       "Escalate the thiazide diuretic to tighten seated blood pressure control.",
@@ -147119,7 +147126,7 @@
       0
     ],
     "t": "Hazzard",
-    "explanation": "**Orthostatic hypotension management starts by withdrawing offending drugs and individualizing ongoing care.** Her blood pressure drops 22/12 mm Hg within three minutes of standing, meeting classic orthostatic hypotension criteria. Amlodipine, hydrochlorothiazide, and ibuprofen contribute to volume depletion and rising creatinine.\n\n**A. Withdraw culprits and individualize.** Reviewing the vasodilator, diuretic, and NSAID removes reversible causes of orthostatic hypotension (pp. 1193–1194).\n**B. Escalate thiazide diuretic.** Increasing hydrochlorothiazide worsens volume depletion and deepens the standing blood pressure drop. Seated blood pressure is already controlled, whereas standing pressure causes her falls.\n**C. Restrict salt and fluids.** Salt and fluid restriction aggravates volume depletion in orthostatic hypotension. Nonpharmacologic treatment actually liberalizes salt and fluid intake when comorbidities allow.\n**D. Stand up quickly.** Standing quickly worsens venous pooling and provokes cerebral hypoperfusion. Patients with orthostatic hypotension should rise slowly and use physical countermaneuvers like leg crossing.\n\nTrap: Controlled seated blood pressure can mask orthostatic hypotension worsened by diuretics and NSAIDs.",
+    "explanation": "**Orthostatic hypotension is treated first by withdrawing offending medications, with individualized care.** Her fall of 22/12 mm Hg within 3 minutes meets classic orthostatic hypotension; diuretics and vasodilators put older people at risk of volume depletion, and treatment also includes salt and fluid liberalization and rising slowly.\n\n**A. Withdraw culprits, individualize.** Withdrawing offending medications is the first treatment, tailored to her comorbidities.\n**B. More thiazide.** A diuretic adds to volume depletion; her problem is the standing pressure.\n**C. Restrict salt and fluid.** Treatment liberalizes salt and fluid intake.\n**D. Stand up quickly.** Patients should rise slowly from a supine position.\n\nReference · Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 77, pp. 1193–1194, Table 77-1",
     "ref": "Hazzard Ch 77 — CARDIAC ARRHYTHMIAS",
     "images": [],
     "topic": 4,
@@ -147128,46 +147135,46 @@
     "chapterTitle": "Cardiac Arrhythmias",
     "sourceType": "Hazzard practice",
     "sourceChecked": {
-      "release": "v369",
-      "route": "round5-audit",
+      "release": "v669",
+      "route": "fix70c-source-review",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed.",
-      "locator": "pp. 1193–1194, Orthostatic Hypotension and Table 77-1",
+      "locator": "pp. 1193–1194, Table 77-1",
       "outcome": "VERIFIED",
-      "changedAt": "2026-11-30T07:00:00+00:00"
+      "changedAt": "2026-12-12T23:07:09+02:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Withdraw culprits and individualize.** Reviewing the vasodilator, diuretic, and NSAID removes reversible causes of orthostatic hypotension (pp. 1193–1194)."
+          "body": ". Withdraw culprits, individualize.** Withdrawing offending medications is the first treatment, tailored to her comorbidities."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Escalate thiazide diuretic.** Increasing hydrochlorothiazide worsens volume depletion and deepens the standing blood pressure drop. Seated blood pressure is already controlled, whereas standing pressure causes her falls."
+          "body": ". More thiazide.** A diuretic adds to volume depletion; her problem is the standing pressure."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Restrict salt and fluids.** Salt and fluid restriction aggravates volume depletion in orthostatic hypotension. Nonpharmacologic treatment actually liberalizes salt and fluid intake when comorbidities allow."
+          "body": ". Restrict salt and fluid.** Treatment liberalizes salt and fluid intake."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Stand up quickly.** Standing quickly worsens venous pooling and provokes cerebral hypoperfusion. Patients with orthostatic hypotension should rise slowly and use physical countermaneuvers like leg crossing."
+          "body": ". Stand up quickly.** Patients should rise slowly from a supine position."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Orthostatic hypotension management starts by withdrawing offending drugs and individualizing ongoing care.** Her blood pressure drops 22/12 mm Hg within three minutes of standing, meeting classic orthostatic hypotension criteria. Amlodipine, hydrochlorothiazide, and ibuprofen contribute to volume depletion and rising creatinine.\n"
+        "text": "**Orthostatic hypotension is treated first by withdrawing offending medications, with individualized care.** Her fall of 22/12 mm Hg within 3 minutes meets classic orthostatic hypotension; diuretics and vasodilators put older people at risk of volume depletion, and treatment also includes salt and fluid liberalization and rising slowly.\n"
       },
       {
         "options": [
@@ -147190,7 +147197,7 @@
         ]
       },
       {
-        "text": "\nTrap: Controlled seated blood pressure can mask orthostatic hypotension worsened by diuretics and NSAIDs."
+        "text": "\nReference · Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 77, pp. 1193–1194, Table 77-1"
       }
     ],
     "content_changed": true
@@ -147291,7 +147298,7 @@
     "id": "mcq-8f757def571f676cf8a2b8cf",
     "sourceIndex": 1746,
     "kind": "practice",
-    "q": "A 77-year-old woman with atrial fibrillation and an eGFR of 52 takes apixaban. What additional information is needed to assess the dose-reduction criteria in Hazzard Table 77-9?",
+    "q": "A 77-year-old woman with atrial fibrillation and an eGFR of 52 takes apixaban. What further information is needed to decide whether her dose should be reduced?",
     "o": [
       "Hemoglobin concentration and duration of atrial fibrillation",
       "Serum albumin concentration and duration of atrial fibrillation",
@@ -147303,7 +147310,7 @@
       2
     ],
     "t": "Hazzard",
-    "explanation": "**Apixaban dose reduction uses age, body weight, and serum creatinine rather than eGFR.** Reduction to 2.5 mg twice daily requires at least two criteria: age 80 or older, weight 60 kg or less, and creatinine 1.5 mg/dL or more. Because she is 77, both weight and serum creatinine are needed.\n\n**A. Hemoglobin and AF duration.** Neither hemoglobin concentration nor atrial fibrillation duration determines apixaban dose reduction.\n**B. Albumin and AF duration.** Serum albumin and atrial fibrillation duration play no role in apixaban dose reduction.\n**C. Weight and serum creatinine.** Age 77 misses the 80-year threshold, so weight and serum creatinine decide dosing (p. 1205). Weight and creatinine values are both needed because eGFR cannot replace serum creatinine.\n**D. Weight and ventricular function.** Body weight is required, whereas left ventricular systolic function is irrelevant to dosing.\n\nTrap: Estimated GFR mimics the kidney criterion, whereas apixaban dosing requires measured serum creatinine.",
+    "explanation": "**Apixaban's dose criteria are age, body weight and serum creatinine, not eGFR.** Two of age 80 or older, weight under 60 kg and creatinine of 1.5 mg/dL or more lower the dose; at 77 she misses the age criterion, so both her weight and her creatinine are needed.\n\n**A. Hemoglobin and AF duration.** Neither is an apixaban dose criterion.\n**B. Albumin and AF duration.** Neither is an apixaban dose criterion.\n**C. Weight and serum creatinine.** These are the two remaining criteria she could meet.\n**D. Weight and LV function.** Weight is a criterion; ventricular function is not.\n\nTrap: The eGFR looks like the kidney criterion, but apixaban uses serum creatinine.\n\nReference · Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 77, p. 1205, Table 77-9",
     "ref": "Hazzard Ch 77 — CARDIAC ARRHYTHMIAS",
     "images": [],
     "topic": 17,
@@ -147312,46 +147319,46 @@
     "chapterTitle": "Cardiac Arrhythmias",
     "sourceType": "Hazzard practice",
     "sourceChecked": {
-      "release": "v435",
-      "route": "section-I-recheck",
+      "release": "v669",
+      "route": "fix70c-source-review",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed.",
       "locator": "p. 1205, Table 77-9",
       "outcome": "VERIFIED",
-      "changedAt": "2026-10-11T17:02:00.731168+03:00"
+      "changedAt": "2026-12-12T23:07:09+02:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Hemoglobin and AF duration.** Neither hemoglobin concentration nor atrial fibrillation duration determines apixaban dose reduction."
+          "body": ". Hemoglobin and AF duration.** Neither is an apixaban dose criterion."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Albumin and AF duration.** Serum albumin and atrial fibrillation duration play no role in apixaban dose reduction."
+          "body": ". Albumin and AF duration.** Neither is an apixaban dose criterion."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Weight and serum creatinine.** Age 77 misses the 80-year threshold, so weight and serum creatinine decide dosing (p. 1205). Weight and creatinine values are both needed because eGFR cannot replace serum creatinine."
+          "body": ". Weight and serum creatinine.** These are the two remaining criteria she could meet."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Weight and ventricular function.** Body weight is required, whereas left ventricular systolic function is irrelevant to dosing."
+          "body": ". Weight and LV function.** Weight is a criterion; ventricular function is not."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Apixaban dose reduction uses age, body weight, and serum creatinine rather than eGFR.** Reduction to 2.5 mg twice daily requires at least two criteria: age 80 or older, weight 60 kg or less, and creatinine 1.5 mg/dL or more. Because she is 77, both weight and serum creatinine are needed.\n"
+        "text": "**Apixaban's dose criteria are age, body weight and serum creatinine, not eGFR.** Two of age 80 or older, weight under 60 kg and creatinine of 1.5 mg/dL or more lower the dose; at 77 she misses the age criterion, so both her weight and her creatinine are needed.\n"
       },
       {
         "options": [
@@ -147374,9 +147381,10 @@
         ]
       },
       {
-        "text": "\nTrap: Estimated GFR mimics the kidney criterion, whereas apixaban dosing requires measured serum creatinine."
+        "text": "\nTrap: The eGFR looks like the kidney criterion, but apixaban uses serum creatinine.\n\nReference · Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 77, p. 1205, Table 77-9"
       }
-    ]
+    ],
+    "content_changed": true
   },
   {
     "id": "mcq-edabde6a768fcad04a392998",
@@ -148027,7 +148035,7 @@
     "id": "mcq-241cac70dee6479d4651d0ce",
     "sourceIndex": 1754,
     "kind": "practice",
-    "q": "An 86-year-old man with atrial fibrillation and a previous bleed is being assessed before antithrombotic treatment. Which pairing matches the purposes of the two risk tools described in Hazzard?",
+    "q": "An 86-year-old man with atrial fibrillation and a previous bleed is being assessed before antithrombotic treatment. Which pairing matches the purposes of the two risk scores?",
     "o": [
       "CHA2DS2-VASc for stroke risk; HAS-BLED for bleeding risk",
       "HAS-BLED for stroke risk; CHA2DS2-VASc for bleeding risk",
@@ -148039,7 +148047,7 @@
       0
     ],
     "t": "Hazzard",
-    "explanation": "**CHA2DS2-VASc estimates atrial fibrillation stroke risk, while HAS-BLED estimates anticoagulation bleeding risk.** CHA2DS2-VASc determines whether anticoagulation is indicated, recommending therapy at scores of 2 or higher in men. HAS-BLED flags modifiable bleeding risk factors rather than withholding needed anticoagulation.\n\n**A. CHA2DS2-VASc stroke, HAS-BLED bleeding.** CHA2DS2-VASc quantifies stroke risk to guide anticoagulation, while HAS-BLED identifies bleeding risks (p. 1202).\n**B. Purposes of the tools reversed.** HAS-BLED measures bleeding factors like labile INR and prior bleeding, not stroke risk.\n**C. Both stroke, age for bleeding.** HAS-BLED assesses bleeding risk rather than stroke risk and includes nine clinical items.\n**D. Both bleeding, age for stroke.** CHA2DS2-VASc evaluates stroke risk using comorbidities and sex alongside older age.\n\nTrap: Shared items like hypertension and age make CHA2DS2-VASc and HAS-BLED easy to swap.",
+    "explanation": "**CHA2DS2-VASc estimates stroke risk and decides the need for anticoagulation; HAS-BLED estimates bleeding risk.** Anticoagulation is indicated at CHA2DS2-VASc 2 or more in men or 3 or more in women; HAS-BLED of 3 to 9 is high risk and points to modifiable factors and closer follow-up.\n\n**A. CHA2DS2-VASc stroke, HAS-BLED bleeding.** This is the purpose of each score.\n**B. Purposes reversed.** HAS-BLED scores bleeding risk, not stroke risk.\n**C. Both for stroke.** HAS-BLED is a bleeding score.\n**D. Both for bleeding.** CHA2DS2-VASc is a stroke score.\n\nTrap: Age and hypertension appear in both scores, which makes them easy to swap.\n\nReference · Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 77, pp. 1202–1203, Tables 77-7 and 77-8",
     "ref": "Hazzard Ch 77 — CARDIAC ARRHYTHMIAS",
     "images": [],
     "topic": 17,
@@ -148048,46 +148056,46 @@
     "chapterTitle": "Cardiac Arrhythmias",
     "sourceType": "Hazzard practice",
     "sourceChecked": {
-      "release": "v435",
-      "route": "section-I-recheck",
+      "release": "v669",
+      "route": "fix70c-source-review",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed.",
-      "locator": "p. 1202, Table 77-7",
+      "locator": "pp. 1202–1203, Tables 77-7 and 77-8",
       "outcome": "VERIFIED",
-      "changedAt": "2026-10-11T17:02:00.731168+03:00"
+      "changedAt": "2026-12-12T23:07:09+02:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". CHA2DS2-VASc stroke, HAS-BLED bleeding.** CHA2DS2-VASc quantifies stroke risk to guide anticoagulation, while HAS-BLED identifies bleeding risks (p. 1202)."
+          "body": ". CHA2DS2-VASc stroke, HAS-BLED bleeding.** This is the purpose of each score."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Purposes of the tools reversed.** HAS-BLED measures bleeding factors like labile INR and prior bleeding, not stroke risk."
+          "body": ". Purposes reversed.** HAS-BLED scores bleeding risk, not stroke risk."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Both stroke, age for bleeding.** HAS-BLED assesses bleeding risk rather than stroke risk and includes nine clinical items."
+          "body": ". Both for stroke.** HAS-BLED is a bleeding score."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Both bleeding, age for stroke.** CHA2DS2-VASc evaluates stroke risk using comorbidities and sex alongside older age."
+          "body": ". Both for bleeding.** CHA2DS2-VASc is a stroke score."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**CHA2DS2-VASc estimates atrial fibrillation stroke risk, while HAS-BLED estimates anticoagulation bleeding risk.** CHA2DS2-VASc determines whether anticoagulation is indicated, recommending therapy at scores of 2 or higher in men. HAS-BLED flags modifiable bleeding risk factors rather than withholding needed anticoagulation.\n"
+        "text": "**CHA2DS2-VASc estimates stroke risk and decides the need for anticoagulation; HAS-BLED estimates bleeding risk.** Anticoagulation is indicated at CHA2DS2-VASc 2 or more in men or 3 or more in women; HAS-BLED of 3 to 9 is high risk and points to modifiable factors and closer follow-up.\n"
       },
       {
         "options": [
@@ -148110,10 +148118,11 @@
         ]
       },
       {
-        "text": "\nTrap: Shared items like hypertension and age make CHA2DS2-VASc and HAS-BLED easy to swap."
+        "text": "\nTrap: Age and hypertension appear in both scores, which makes them easy to swap.\n\nReference · Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 77, pp. 1202–1203, Tables 77-7 and 77-8"
       }
     ],
-    "sourceOptionOrder": true
+    "sourceOptionOrder": true,
+    "content_changed": true
   },
   {
     "id": "mcq-29ddbdfbb41d50ebe63ba773",
@@ -148222,7 +148231,7 @@
       3
     ],
     "t": "Hazzard",
-    "explanation": "**Apixaban drops to 2.5 mg twice daily only when two of three criteria are met.** The criteria are age 80 years or older, weight 60 kg or less, and creatinine 1.5 mg/dL (133 µmol/L) or higher. At age 81 with weight 75 kg and creatinine 1.0 mg/dL, this patient meets one criterion and stays on 5 mg twice daily.\n\n**A. Zero criteria met.** His age of 81 years meets the criterion of 80 years or older.\n**B. Two criteria met.** His 75 kg weight and 1.0 mg/dL creatinine miss both remaining thresholds.\n**C. Three criteria met.** Only age 81 qualifies among the three dose-reduction criteria. His 75 kg weight is too high and his 1.0 mg/dL creatinine is too low.\n**D. One criterion met.** Age 81 is his only apixaban dose-reduction criterion (p. 1205). One criterion alone leaves the standard 5 mg twice-daily dose unchanged.\n\nTrap: Age over 80 alone does not lower apixaban without a second criterion.",
+    "explanation": "**Apixaban is reduced only when two of three criteria are met.** The criteria are age 80 or older, body weight under 60 kg and serum creatinine of 1.5 mg/dL or more; at 81, 75 kg and creatinine 1.0 mg/dL he meets one and stays on 5 mg twice daily.\n\n**A. None.** His age of 81 meets the age criterion.\n**B. Two.** His weight and creatinine both miss their criteria.\n**C. Three.** Only his age qualifies.\n**D. One.** Age is his only criterion, so the standard dose stands.\n\nTrap: Age over 80 alone does not lower the dose.\n\nReference · Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 77, p. 1205, Table 77-9",
     "ref": "Hazzard Ch 77 — CARDIAC ARRHYTHMIAS",
     "images": [],
     "topic": 41,
@@ -148231,46 +148240,46 @@
     "chapterTitle": "Cardiac Arrhythmias",
     "sourceType": "Hazzard practice",
     "sourceChecked": {
-      "release": "v369",
-      "route": "round5-audit",
+      "release": "v669",
+      "route": "fix70c-source-review",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed.",
       "locator": "p. 1205, Table 77-9",
       "outcome": "VERIFIED",
-      "changedAt": "2026-11-30T07:00:00+00:00"
+      "changedAt": "2026-12-12T23:07:09+02:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Zero criteria met.** His age of 81 years meets the criterion of 80 years or older."
+          "body": ". None.** His age of 81 meets the age criterion."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Two criteria met.** His 75 kg weight and 1.0 mg/dL creatinine miss both remaining thresholds."
+          "body": ". Two.** His weight and creatinine both miss their criteria."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Three criteria met.** Only age 81 qualifies among the three dose-reduction criteria. His 75 kg weight is too high and his 1.0 mg/dL creatinine is too low."
+          "body": ". Three.** Only his age qualifies."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". One criterion met.** Age 81 is his only apixaban dose-reduction criterion (p. 1205). One criterion alone leaves the standard 5 mg twice-daily dose unchanged."
+          "body": ". One.** Age is his only criterion, so the standard dose stands."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Apixaban drops to 2.5 mg twice daily only when two of three criteria are met.** The criteria are age 80 years or older, weight 60 kg or less, and creatinine 1.5 mg/dL (133 µmol/L) or higher. At age 81 with weight 75 kg and creatinine 1.0 mg/dL, this patient meets one criterion and stays on 5 mg twice daily.\n"
+        "text": "**Apixaban is reduced only when two of three criteria are met.** The criteria are age 80 or older, body weight under 60 kg and serum creatinine of 1.5 mg/dL or more; at 81, 75 kg and creatinine 1.0 mg/dL he meets one and stays on 5 mg twice daily.\n"
       },
       {
         "options": [
@@ -148293,7 +148302,7 @@
         ]
       },
       {
-        "text": "\nTrap: Age over 80 alone does not lower apixaban without a second criterion."
+        "text": "\nTrap: Age over 80 alone does not lower the dose.\n\nReference · Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 77, p. 1205, Table 77-9"
       }
     ]
   },
@@ -149768,7 +149777,7 @@
     "id": "mcq-04cac227fd3cf2475cfb5fcf",
     "sourceIndex": 1773,
     "kind": "practice",
-    "q": "Ventricular rate-control treatment is being considered for an older man with atrial fibrillation. Which consideration in choosing treatment is supported by Hazzard?",
+    "q": "Ventricular rate control is being planned for an older man with atrial fibrillation. Which consideration should shape the choice of drug?",
     "o": [
       "Unstable renal function strengthens the preference for digoxin",
       "Reduced systolic function warrants caution with calcium blockers",
@@ -149780,7 +149789,7 @@
       1
     ],
     "t": "Hazzard",
-    "explanation": "**Non-dihydropyridine calcium channel blockers warrant caution in reduced systolic function because they increase mortality.** Beta blockers and calcium channel blockers are first-line for ventricular rate control, with doses raised gradually. Verapamil and diltiazem are reserved for patients whose ejection fraction exceeds 40 percent.\n\n**A. Unstable kidneys favoring digoxin.** Unstable renal function increases digoxin toxicity because of its narrow therapeutic index.\n**B. Caution with calcium blockers in HFrEF.** Calcium channel blockers raise mortality when left ventricular ejection fraction is reduced (p. 1201).\n**C. Rapid beta-blocker titration lowering hypotension.** Rapid beta-blocker up-titration increases hypotension, especially with blunted baroreceptor reflexes.\n**D. AV-node ablation eliminating anticoagulation.** Atrioventricular node ablation controls ventricular rate without stopping atrial fibrillation.\n\nReference · Hazzard 8e, p. 1201. Harrison 22e, p. 1949. Key note: p. 1201 relates calcium channel blockers to higher mortality at an LVEF 'less than 40%'; the 2024 ESC guideline recommends verapamil and diltiazem only when LVEF is above 40%, and the 2023 ACC/AHA/ACCP/HRS guideline gives them for acute rate control 'provided that EF >40%'.",
+    "explanation": "**Calcium channel blockers are related to higher mortality when the LVEF is below 40%.** β-Blockers and nondihydropyridine calcium channel blockers are first-line for rate control, with doses raised carefully; digoxin is less effective and needs caution because of its narrow therapeutic index.\n\n**A. Unstable kidneys favor digoxin.** Unstable renal function calls for caution with digoxin because of its narrow therapeutic index.\n**B. Caution with CCBs in low EF.** Calcium channel blockers carry higher mortality with an LVEF below 40%.\n**C. Rapid titration, less hypotension.** Rapid up-titration is associated with hypotension, not protection from it.\n**D. Ablation ends anticoagulation.** AV node ablation does not eliminate AF or the need for anticoagulation.\n\nReference · Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 77, p. 1201",
     "ref": "Hazzard Ch 77 — CARDIAC ARRHYTHMIAS",
     "images": [],
     "topic": 41,
@@ -149789,46 +149798,46 @@
     "chapterTitle": "Cardiac Arrhythmias",
     "sourceType": "Hazzard practice",
     "sourceChecked": {
-      "release": "v435",
-      "route": "section-I-recheck",
+      "release": "v669",
+      "route": "fix70c-source-review",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed.",
       "locator": "p. 1201",
       "outcome": "VERIFIED",
-      "changedAt": "2026-10-11T17:02:00.731168+03:00"
+      "changedAt": "2026-12-12T23:07:09+02:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Unstable kidneys favoring digoxin.** Unstable renal function increases digoxin toxicity because of its narrow therapeutic index."
+          "body": ". Unstable kidneys favor digoxin.** Unstable renal function calls for caution with digoxin because of its narrow therapeutic index."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Caution with calcium blockers in HFrEF.** Calcium channel blockers raise mortality when left ventricular ejection fraction is reduced (p. 1201)."
+          "body": ". Caution with CCBs in low EF.** Calcium channel blockers carry higher mortality with an LVEF below 40%."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Rapid beta-blocker titration lowering hypotension.** Rapid beta-blocker up-titration increases hypotension, especially with blunted baroreceptor reflexes."
+          "body": ". Rapid titration, less hypotension.** Rapid up-titration is associated with hypotension, not protection from it."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". AV-node ablation eliminating anticoagulation.** Atrioventricular node ablation controls ventricular rate without stopping atrial fibrillation."
+          "body": ". Ablation ends anticoagulation.** AV node ablation does not eliminate AF or the need for anticoagulation."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Non-dihydropyridine calcium channel blockers warrant caution in reduced systolic function because they increase mortality.** Beta blockers and calcium channel blockers are first-line for ventricular rate control, with doses raised gradually. Verapamil and diltiazem are reserved for patients whose ejection fraction exceeds 40 percent.\n"
+        "text": "**Calcium channel blockers are related to higher mortality when the LVEF is below 40%.** β-Blockers and nondihydropyridine calcium channel blockers are first-line for rate control, with doses raised carefully; digoxin is less effective and needs caution because of its narrow therapeutic index.\n"
       },
       {
         "options": [
@@ -149851,9 +149860,10 @@
         ]
       },
       {
-        "text": "\nReference · Hazzard 8e, p. 1201. Harrison 22e, p. 1949. Key note: p. 1201 relates calcium channel blockers to higher mortality at an LVEF 'less than 40%'; the 2024 ESC guideline recommends verapamil and diltiazem only when LVEF is above 40%, and the 2023 ACC/AHA/ACCP/HRS guideline gives them for acute rate control 'provided that EF >40%'."
+        "text": "\nReference · Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 77, p. 1201"
       }
-    ]
+    ],
+    "content_changed": true
   },
   {
     "id": "mcq-3546ab57ee130e859e6b0a43",
@@ -150043,10 +150053,10 @@
     "id": "mcq-0e8c0fbe832f044acabf3d06",
     "sourceIndex": 1776,
     "kind": "practice",
-    "q": "A 77-year-old woman with diabetes, hypertension, and newly diagnosed paroxysmal atrial fibrillation is being assessed for anticoagulation. Her creatinine clearance is in the 30–49 mL/min range. She takes metformin, glipizide, amlodipine, and metoprolol, lives alone, manages daily tasks independently, and sometimes forgets medication doses. If rivaroxaban is selected, which statement agrees with Hazzard's table?",
+    "q": "A 77-year-old woman with diabetes, hypertension and newly diagnosed paroxysmal atrial fibrillation is being assessed for anticoagulation. Her creatinine clearance is 30–49 mL/min, and she sometimes forgets doses. If rivaroxaban is chosen, which statement is correct?",
     "o": [
       "Use it as a direct thrombin inhibitor to prevent systemic embolism",
-      "Use the reduced once-daily dose specified for her creatinine clearance",
+      "Use the reduced once-daily dose set for her level of kidney function",
       "Prefer it because its trial demonstrated less major bleeding than warfarin",
       "Select idarucizumab as its specific reversal agent for severe bleeding"
     ],
@@ -150055,7 +150065,7 @@
       1
     ],
     "t": "Hazzard",
-    "explanation": "**Rivaroxaban is reduced to 15 mg once daily when CrCl is 15 to 49 mL/min.** Rivaroxaban is a factor Xa inhibitor with similar major bleeding to warfarin in ROCKET AF. Andexanet alfa or prothrombin complex concentrate reverses factor Xa inhibitors, though apixaban is often preferred in older adults.\n\n**A. Direct thrombin inhibitor class.** Rivaroxaban inhibits factor Xa rather than thrombin. Dabigatran is the oral direct thrombin inhibitor used in atrial fibrillation.\n**B. Reduced once-daily renal dose.** Her CrCl of 30 to 49 mL/min requires the reduced 15 mg once-daily dose (p. 1204).\n**C. Less major bleeding than warfarin.** ROCKET AF showed major bleeding rates with rivaroxaban similar to warfarin. Apixaban and edoxaban demonstrated lower major bleeding than warfarin in their trials.\n**D. Idarucizumab as reversal agent.** Idarucizumab specifically reverses dabigatran, not factor Xa inhibitors like rivaroxaban. Severe rivaroxaban bleeding is reversed with andexanet alfa or prothrombin complex concentrate.\n\nTrap: Once-daily dosing appeals for forgetful patients, distracting from renal dosing and drug-class details.",
+    "explanation": "**Rivaroxaban is a once-daily factor Xa inhibitor whose dose is reduced in moderate kidney disease.** The usual dose is 20 mg daily and 15 mg once daily at a creatinine clearance of 30–49 mL/min; in its trial it prevented stroke or systemic embolism with a similar rate of major bleeds to warfarin.\n\n**A. Direct thrombin inhibitor.** Rivaroxaban is a factor Xa inhibitor; dabigatran is the direct thrombin inhibitor.\n**B. Reduced once-daily dose.** Her creatinine clearance of 30–49 mL/min calls for 15 mg once daily.\n**C. Less major bleeding than warfarin.** Major bleeding was similar to warfarin in its trial.\n**D. Idarucizumab reversal.** Idarucizumab reverses dabigatran; rivaroxaban is reversed with andexanet alfa or PCC.\n\nReference · Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 77, pp. 1203–1204, Tables 77-8 and 77-9",
     "ref": "Hazzard Ch 77 — CARDIAC ARRHYTHMIAS",
     "images": [],
     "topic": 41,
@@ -150064,46 +150074,46 @@
     "chapterTitle": "Cardiac Arrhythmias",
     "sourceType": "Hazzard practice",
     "sourceChecked": {
-      "release": "v435",
-      "route": "section-I-recheck",
+      "release": "v669",
+      "route": "fix70c-source-review",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed.",
-      "locator": "p. 1204, Table 77-9",
+      "locator": "pp. 1203–1204, Tables 77-8 and 77-9",
       "outcome": "VERIFIED",
-      "changedAt": "2026-10-11T18:46:29.394019+03:00"
+      "changedAt": "2026-12-12T23:07:09+02:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Direct thrombin inhibitor class.** Rivaroxaban inhibits factor Xa rather than thrombin. Dabigatran is the oral direct thrombin inhibitor used in atrial fibrillation."
+          "body": ". Direct thrombin inhibitor.** Rivaroxaban is a factor Xa inhibitor; dabigatran is the direct thrombin inhibitor."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Reduced once-daily renal dose.** Her CrCl of 30 to 49 mL/min requires the reduced 15 mg once-daily dose (p. 1204)."
+          "body": ". Reduced once-daily dose.** Her creatinine clearance of 30–49 mL/min calls for 15 mg once daily."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Less major bleeding than warfarin.** ROCKET AF showed major bleeding rates with rivaroxaban similar to warfarin. Apixaban and edoxaban demonstrated lower major bleeding than warfarin in their trials."
+          "body": ". Less major bleeding than warfarin.** Major bleeding was similar to warfarin in its trial."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Idarucizumab as reversal agent.** Idarucizumab specifically reverses dabigatran, not factor Xa inhibitors like rivaroxaban. Severe rivaroxaban bleeding is reversed with andexanet alfa or prothrombin complex concentrate."
+          "body": ". Idarucizumab reversal.** Idarucizumab reverses dabigatran; rivaroxaban is reversed with andexanet alfa or PCC."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Rivaroxaban is reduced to 15 mg once daily when CrCl is 15 to 49 mL/min.** Rivaroxaban is a factor Xa inhibitor with similar major bleeding to warfarin in ROCKET AF. Andexanet alfa or prothrombin complex concentrate reverses factor Xa inhibitors, though apixaban is often preferred in older adults.\n"
+        "text": "**Rivaroxaban is a once-daily factor Xa inhibitor whose dose is reduced in moderate kidney disease.** The usual dose is 20 mg daily and 15 mg once daily at a creatinine clearance of 30–49 mL/min; in its trial it prevented stroke or systemic embolism with a similar rate of major bleeds to warfarin.\n"
       },
       {
         "options": [
@@ -150126,9 +150136,10 @@
         ]
       },
       {
-        "text": "\nTrap: Once-daily dosing appeals for forgetful patients, distracting from renal dosing and drug-class details."
+        "text": "\nReference · Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 77, pp. 1203–1204, Tables 77-8 and 77-9"
       }
-    ]
+    ],
+    "content_changed": true
   },
   {
     "id": "mcq-12b8aa5338b50073dca71578",
@@ -150320,7 +150331,7 @@
     "id": "mcq-38341910b68d091033ea143c",
     "sourceIndex": 1779,
     "kind": "practice",
-    "q": "An 85-year-old man with atrial fibrillation and unstable renal function needs ventricular rate control. How does Hazzard characterize digoxin relative to first-line agents?",
+    "q": "An 85-year-old man with atrial fibrillation and unstable renal function needs ventricular rate control. How does digoxin compare with the first-line agents?",
     "o": [
       "Greater effectiveness and a wide therapeutic index",
       "Greater effectiveness and a narrow therapeutic index",
@@ -150332,7 +150343,7 @@
       3
     ],
     "t": "Hazzard",
-    "explanation": "**Digoxin has lower effectiveness and a narrow therapeutic index compared with first-line agents.** Beta blockers and calcium channel blockers are first-line for ventricular rate control in atrial fibrillation. Unstable renal function increases digoxin accumulation and toxicity, making cautious dosing essential.\n\n**A. Greater effectiveness, wide index.** Digoxin is less effective than first-line rate-control drugs and carries a narrow therapeutic index.\n**B. Greater effectiveness, narrow index.** Digoxin has a narrow therapeutic index yet remains less effective than beta or calcium blockers.\n**C. Lower effectiveness, wide index.** Digoxin offers lower rate-control effectiveness, and its narrow therapeutic index risks rapid renal toxicity.\n**D. Lower effectiveness, narrow index.** Digoxin gives weaker rate control and accumulates rapidly during unstable renal clearance (p. 1201).\n\nReference · Hazzard 8e, p. 1201. Harrison 22e, p. 1949. 2023 ACC/AHA/ACCP/HRS AF guideline, section 7.2.2. AGS Beers Criteria 2023, Table 2.",
+    "explanation": "**Digoxin is less effective than β-blockers or calcium channel blockers and has a narrow therapeutic index.** It can be considered for rate control, but with caution, especially when renal function is unstable.\n\n**A. More effective, wide index.** Both are wrong: it is less effective and its therapeutic index is narrow.\n**B. More effective, narrow index.** The index is narrow, but digoxin is less effective.\n**C. Less effective, wide index.** It is less effective, but the index is narrow.\n**D. Less effective, narrow index.** Both describe digoxin.\n\nReference · Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 77, p. 1201",
     "ref": "Hazzard Ch 77 — CARDIAC ARRHYTHMIAS",
     "images": [],
     "topic": 41,
@@ -150341,46 +150352,46 @@
     "chapterTitle": "Cardiac Arrhythmias",
     "sourceType": "Hazzard practice",
     "sourceChecked": {
-      "release": "v435",
-      "route": "section-I-recheck",
+      "release": "v669",
+      "route": "fix70c-source-review",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed.",
       "locator": "p. 1201",
       "outcome": "VERIFIED",
-      "changedAt": "2026-10-11T17:02:00.731168+03:00"
+      "changedAt": "2026-12-12T23:07:09+02:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Greater effectiveness, wide index.** Digoxin is less effective than first-line rate-control drugs and carries a narrow therapeutic index."
+          "body": ". More effective, wide index.** Both are wrong: it is less effective and its therapeutic index is narrow."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Greater effectiveness, narrow index.** Digoxin has a narrow therapeutic index yet remains less effective than beta or calcium blockers."
+          "body": ". More effective, narrow index.** The index is narrow, but digoxin is less effective."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Lower effectiveness, wide index.** Digoxin offers lower rate-control effectiveness, and its narrow therapeutic index risks rapid renal toxicity."
+          "body": ". Less effective, wide index.** It is less effective, but the index is narrow."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Lower effectiveness, narrow index.** Digoxin gives weaker rate control and accumulates rapidly during unstable renal clearance (p. 1201)."
+          "body": ". Less effective, narrow index.** Both describe digoxin."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Digoxin has lower effectiveness and a narrow therapeutic index compared with first-line agents.** Beta blockers and calcium channel blockers are first-line for ventricular rate control in atrial fibrillation. Unstable renal function increases digoxin accumulation and toxicity, making cautious dosing essential.\n"
+        "text": "**Digoxin is less effective than β-blockers or calcium channel blockers and has a narrow therapeutic index.** It can be considered for rate control, but with caution, especially when renal function is unstable.\n"
       },
       {
         "options": [
@@ -150403,15 +150414,16 @@
         ]
       },
       {
-        "text": "\nReference · Hazzard 8e, p. 1201. Harrison 22e, p. 1949. 2023 ACC/AHA/ACCP/HRS AF guideline, section 7.2.2. AGS Beers Criteria 2023, Table 2."
+        "text": "\nReference · Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 77, p. 1201"
       }
-    ]
+    ],
+    "content_changed": true
   },
   {
     "id": "mcq-20ad1e3d0b5659914646203e",
     "sourceIndex": 1780,
     "kind": "practice",
-    "q": "An older woman with atrial fibrillation, mild symptoms, and stable heart failure with an EF of 35% needs initial ventricular rate-control therapy. Renal function is unstable. Which initial drug approach matches Hazzard?",
+    "q": "An older woman with atrial fibrillation, mild symptoms and stable heart failure with an ejection fraction of 35% needs initial rate-control therapy. Her renal function is unstable. Which initial drug approach is appropriate?",
     "o": [
       "Start diltiazem and increase the dose according to heart rate",
       "Start verapamil and increase the dose according to heart rate",
@@ -150423,7 +150435,7 @@
       3
     ],
     "t": "Hazzard",
-    "explanation": "**Beta blockers titrated gradually are first-line for rate control in reduced ejection fraction.** Non-dihydropyridine calcium channel blockers increase mortality when left ventricular ejection fraction is reduced. Digoxin has a narrow therapeutic index and accumulates unpredictably when renal function fluctuates.\n\n**A. Diltiazem titrated to heart rate.** Diltiazem is avoided at an ejection fraction of 35% because mortality rises. Calcium channel blockers are reserved for patients with ejection fraction above 40%.\n**B. Verapamil titrated to heart rate.** Verapamil carries higher mortality when left ventricular ejection fraction is 40% or lower.\n**C. Digoxin for fluctuating renal function.** Fluctuating renal function increases digoxin toxicity because digoxin has a narrow therapeutic index.\n**D. Beta blocker with gradual titration.** A beta blocker safely controls rate in heart failure with reduced ejection fraction (p. 1201).\n\nTrap: Diltiazem and verapamil are common rate-control drugs, hiding their contraindication in reduced ejection fraction.",
+    "explanation": "**With an LVEF below 40%, a β-blocker titrated gradually is the rate-control choice.** Calcium channel blockers are related to higher mortality at that ejection fraction, and digoxin needs caution with unstable renal function.\n\n**A. Diltiazem.** Calcium channel blockers carry higher mortality with LVEF below 40%.\n**B. Verapamil.** Calcium channel blockers carry higher mortality with LVEF below 40%.\n**C. Digoxin.** Digoxin is less effective and its narrow therapeutic index calls for caution with unstable renal function.\n**D. β-Blocker, titrated gradually.** A β-blocker is first-line, raised gradually to avoid hypotension.\n\nReference · Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 77, p. 1201",
     "ref": "Hazzard Ch 77 — CARDIAC ARRHYTHMIAS",
     "images": [],
     "topic": 41,
@@ -150432,46 +150444,46 @@
     "chapterTitle": "Cardiac Arrhythmias",
     "sourceType": "Hazzard practice",
     "sourceChecked": {
-      "release": "v435",
-      "route": "section-I-recheck",
+      "release": "v669",
+      "route": "fix70c-source-review",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed.",
       "locator": "p. 1201",
       "outcome": "VERIFIED",
-      "changedAt": "2026-10-11T17:02:00.731168+03:00"
+      "changedAt": "2026-12-12T23:07:09+02:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Diltiazem titrated to heart rate.** Diltiazem is avoided at an ejection fraction of 35% because mortality rises. Calcium channel blockers are reserved for patients with ejection fraction above 40%."
+          "body": ". Diltiazem.** Calcium channel blockers carry higher mortality with LVEF below 40%."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Verapamil titrated to heart rate.** Verapamil carries higher mortality when left ventricular ejection fraction is 40% or lower."
+          "body": ". Verapamil.** Calcium channel blockers carry higher mortality with LVEF below 40%."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Digoxin for fluctuating renal function.** Fluctuating renal function increases digoxin toxicity because digoxin has a narrow therapeutic index."
+          "body": ". Digoxin.** Digoxin is less effective and its narrow therapeutic index calls for caution with unstable renal function."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Beta blocker with gradual titration.** A beta blocker safely controls rate in heart failure with reduced ejection fraction (p. 1201)."
+          "body": ". β-Blocker, titrated gradually.** A β-blocker is first-line, raised gradually to avoid hypotension."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Beta blockers titrated gradually are first-line for rate control in reduced ejection fraction.** Non-dihydropyridine calcium channel blockers increase mortality when left ventricular ejection fraction is reduced. Digoxin has a narrow therapeutic index and accumulates unpredictably when renal function fluctuates.\n"
+        "text": "**With an LVEF below 40%, a β-blocker titrated gradually is the rate-control choice.** Calcium channel blockers are related to higher mortality at that ejection fraction, and digoxin needs caution with unstable renal function.\n"
       },
       {
         "options": [
@@ -150494,15 +150506,16 @@
         ]
       },
       {
-        "text": "\nTrap: Diltiazem and verapamil are common rate-control drugs, hiding their contraindication in reduced ejection fraction."
+        "text": "\nReference · Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 77, p. 1201"
       }
-    ]
+    ],
+    "content_changed": true
   },
   {
     "id": "mcq-73fffd3e2eaa26797ed71a65",
     "sourceIndex": 1781,
     "kind": "practice",
-    "q": "A 78-year-old man with typical atrial flutter is being considered for catheter ablation. Which structure is the critical conduction pathway in the typical flutter circuit described by Hazzard?",
+    "q": "A 78-year-old man with typical atrial flutter is being considered for catheter ablation. Which structure is the critical conduction pathway of the circuit?",
     "o": [
       "The tissue surrounding the pulmonary vein openings in the posterior left atrium.",
       "The region between the sinus node and the superior vena cava.",
@@ -150514,7 +150527,7 @@
       2
     ],
     "t": "Hazzard",
-    "explanation": "Typical atrial flutter is an organized right-atrial macroreentrant tachycardia that commonly coexists with atrial fibrillation and has similar stroke-prevention (anticoagulation) management. **The critical conduction pathway of the typical atrial flutter circuit is the cavotricuspid isthmus—the narrow strip of right-atrial tissue between the inferior vena cava and the tricuspid valve.** Catheter ablation across this isthmus achieves a greater than 90% to 95% success rate with a complication rate below 1% to 2%.\n\nThe stem describes a 78-year-old man with typical atrial flutter being evaluated for catheter ablation and asks for the critical conduction pathway of the circuit. Identifying the inferior vena cava–tricuspid valve isthmus directly selects the anatomic target for typical flutter ablation.\n\n**A. Pulmonary vein openings in left atrium.** Tissue surrounding the pulmonary veins in the posterior left atrium is the primary ablation target (pulmonary vein isolation) for atrial fibrillation, not typical right-atrial flutter.\n**B. Sinus node to superior vena cava.** The superior cavoatrial junction houses the sinoatrial node and is outside the critical isthmus of the typical atrial flutter circuit. Ablating here would risk sinus node injury rather than interrupting flutter.\n**C. Inferior vena cava to tricuspid isthmus.** The cavotricuspid isthmus between the inferior vena cava and the tricuspid valve annulus is the critical pathway for typical atrial flutter, with ablation effective in more than 90% to 95% of cases.\n**D. Conduction bundle to left ventricular apex.** Typical atrial flutter is a supraventricular reentry circuit confined to the right atrium and does not involve ventricular conduction bundles or left ventricular myocardium.\n\nTrap: Because atrial flutter frequently coexists with atrial fibrillation, test-takers often pick pulmonary vein isolation in the left atrium instead of right-atrial cavotricuspid isthmus ablation.\n\nReference · Hazzard 8e, Ch. 77, p. 1206.",
+    "explanation": "**Typical atrial flutter is a reentrant tachycardia using the isthmus between the inferior vena cava and the tricuspid valve.** Ablation of this cavotricuspid isthmus succeeds in more than 90% to 95% with under 1% to 2% complications; flutter often coexists with AF, and stroke prevention is the same.\n\n**A. Pulmonary vein openings.** The pulmonary veins are the target of AF ablation, not the flutter circuit.\n**B. Sinus node and SVC.** This region is not the critical pathway of the flutter circuit.\n**C. Cavotricuspid isthmus.** The isthmus between the inferior vena cava and tricuspid valve is the critical conduction pathway.\n**D. Bundle to LV apex.** Typical flutter is an atrial circuit and does not involve the ventricles.\n\nTrap: Because flutter often coexists with AF, the AF ablation target is easy to pick by mistake.\n\nReference · Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 77, p. 1206",
     "ref": "Hazzard Ch 77 — CARDIAC ARRHYTHMIAS",
     "images": [],
     "topic": 41,
@@ -150523,46 +150536,46 @@
     "chapterTitle": "Cardiac Arrhythmias",
     "sourceType": "Hazzard practice",
     "sourceChecked": {
-      "release": "v369",
-      "route": "round5-audit",
+      "release": "v669",
+      "route": "fix70c-source-review",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed.",
-      "locator": "p. 1206, Atrial Flutter",
+      "locator": "p. 1206",
       "outcome": "VERIFIED",
-      "changedAt": "2026-11-30T07:00:00+00:00"
+      "changedAt": "2026-12-12T23:07:09+02:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Pulmonary vein openings in left atrium.** Tissue surrounding the pulmonary veins in the posterior left atrium is the primary ablation target (pulmonary vein isolation) for atrial fibrillation, not typical right-atrial flutter."
+          "body": ". Pulmonary vein openings.** The pulmonary veins are the target of AF ablation, not the flutter circuit."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Sinus node to superior vena cava.** The superior cavoatrial junction houses the sinoatrial node and is outside the critical isthmus of the typical atrial flutter circuit. Ablating here would risk sinus node injury rather than interrupting flutter."
+          "body": ". Sinus node and SVC.** This region is not the critical pathway of the flutter circuit."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Inferior vena cava to tricuspid isthmus.** The cavotricuspid isthmus between the inferior vena cava and the tricuspid valve annulus is the critical pathway for typical atrial flutter, with ablation effective in more than 90% to 95% of cases."
+          "body": ". Cavotricuspid isthmus.** The isthmus between the inferior vena cava and tricuspid valve is the critical conduction pathway."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Conduction bundle to left ventricular apex.** Typical atrial flutter is a supraventricular reentry circuit confined to the right atrium and does not involve ventricular conduction bundles or left ventricular myocardium."
+          "body": ". Bundle to LV apex.** Typical flutter is an atrial circuit and does not involve the ventricles."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "Typical atrial flutter is an organized right-atrial macroreentrant tachycardia that commonly coexists with atrial fibrillation and has similar stroke-prevention (anticoagulation) management. **The critical conduction pathway of the typical atrial flutter circuit is the cavotricuspid isthmus—the narrow strip of right-atrial tissue between the inferior vena cava and the tricuspid valve.** Catheter ablation across this isthmus achieves a greater than 90% to 95% success rate with a complication rate below 1% to 2%.\n\nThe stem describes a 78-year-old man with typical atrial flutter being evaluated for catheter ablation and asks for the critical conduction pathway of the circuit. Identifying the inferior vena cava–tricuspid valve isthmus directly selects the anatomic target for typical flutter ablation.\n"
+        "text": "**Typical atrial flutter is a reentrant tachycardia using the isthmus between the inferior vena cava and the tricuspid valve.** Ablation of this cavotricuspid isthmus succeeds in more than 90% to 95% with under 1% to 2% complications; flutter often coexists with AF, and stroke prevention is the same.\n"
       },
       {
         "options": [
@@ -150585,9 +150598,10 @@
         ]
       },
       {
-        "text": "\nTrap: Because atrial flutter frequently coexists with atrial fibrillation, test-takers often pick pulmonary vein isolation in the left atrium instead of right-atrial cavotricuspid isthmus ablation.\n\nReference · Hazzard 8e, Ch. 77, p. 1206."
+        "text": "\nTrap: Because flutter often coexists with AF, the AF ablation target is easy to pick by mistake.\n\nReference · Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 77, p. 1206"
       }
-    ]
+    ],
+    "content_changed": true
   },
   {
     "id": "mcq-45e3a5e9829e912ef856d828",
@@ -150776,7 +150790,7 @@
     "id": "mcq-82667c40c368e653d8d7bde2",
     "sourceIndex": 1784,
     "kind": "practice",
-    "q": "An 86-year-old woman with atrial fibrillation and mild symptoms asks about rate control versus rhythm control. Which conclusion reflects Hazzard?",
+    "q": "An 86-year-old woman with atrial fibrillation and mild symptoms asks about rate control versus rhythm control. Which statement is correct?",
     "o": [
       "Rhythm control produces better outcomes than rate control in mildly symptomatic older patients",
       "Rate control with anticoagulation produces similar or better outcomes than rhythm control",
@@ -150788,7 +150802,7 @@
       1
     ],
     "t": "Hazzard",
-    "explanation": "**Rate control with anticoagulation is preferred for older adults with mildly symptomatic atrial fibrillation.** Pharmacologic rate control achieves similar or better outcomes than rhythm control when symptoms are mild. Antiarrhythmic drugs carry higher toxicity and mortality risks in older adults.\n\n**A. Rhythm control superiority.** Rhythm control has not outperformed rate control in mildly symptomatic older patients. Antiarrhythmic drugs also caused higher mortality in patients over 70 in AFFIRM.\n**B. Rate control with anticoagulation.** Rate control plus anticoagulation yields outcomes equal to or better than rhythm control (pp. 1193, 1201).\n**C. Catheter ablation for mild symptoms.** Catheter ablation is reserved for symptomatic atrial fibrillation or selected early rhythm-control candidates.\n**D. Anticoagulation replacing rate control.** Anticoagulation prevents thromboembolic stroke but never controls ventricular rate. Patients still require rate-controlling therapy alongside anticoagulation when resting or exertional rates are elevated.\n\nTrap: Restoring sinus rhythm sounds ideal, yet antiarrhythmic toxicity outweighs mild atrial fibrillation symptoms.",
+    "explanation": "**In older people with mild or no symptoms, rate control with anticoagulation is generally preferred.** It is associated with similar or better outcomes than rhythm control; antiarrhythmic drugs cause more adverse events in older people, and in AFFIRM they were associated with higher mortality after 70.\n\n**A. Rhythm control is better.** Neither strategy was superior, and rate control appears safer in mildly symptomatic older patients.\n**B. Rate control with anticoagulation.** This strategy gives similar or better outcomes than rhythm control.\n**C. Ablation for mild symptoms.** Rhythm control, including ablation, is preferred for patients with symptoms from AF, not mild ones.\n**D. Anticoagulation replaces rate control.** Anticoagulation prevents stroke; it does not control the rate.\n\nReference · Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 77, pp. 1194, 1201",
     "ref": "Hazzard Ch 77 — CARDIAC ARRHYTHMIAS",
     "images": [],
     "topic": 41,
@@ -150797,46 +150811,46 @@
     "chapterTitle": "Cardiac Arrhythmias",
     "sourceType": "Hazzard practice",
     "sourceChecked": {
-      "release": "v435",
-      "route": "section-I-recheck",
+      "release": "v669",
+      "route": "fix70c-source-review",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed.",
-      "locator": "pp. 1193, 1201",
+      "locator": "pp. 1194, 1201",
       "outcome": "VERIFIED",
-      "changedAt": "2026-10-11T17:25:45.066666+03:00"
+      "changedAt": "2026-12-12T23:07:09+02:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Rhythm control superiority.** Rhythm control has not outperformed rate control in mildly symptomatic older patients. Antiarrhythmic drugs also caused higher mortality in patients over 70 in AFFIRM."
+          "body": ". Rhythm control is better.** Neither strategy was superior, and rate control appears safer in mildly symptomatic older patients."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Rate control with anticoagulation.** Rate control plus anticoagulation yields outcomes equal to or better than rhythm control (pp. 1193, 1201)."
+          "body": ". Rate control with anticoagulation.** This strategy gives similar or better outcomes than rhythm control."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Catheter ablation for mild symptoms.** Catheter ablation is reserved for symptomatic atrial fibrillation or selected early rhythm-control candidates."
+          "body": ". Ablation for mild symptoms.** Rhythm control, including ablation, is preferred for patients with symptoms from AF, not mild ones."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Anticoagulation replacing rate control.** Anticoagulation prevents thromboembolic stroke but never controls ventricular rate. Patients still require rate-controlling therapy alongside anticoagulation when resting or exertional rates are elevated."
+          "body": ". Anticoagulation replaces rate control.** Anticoagulation prevents stroke; it does not control the rate."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Rate control with anticoagulation is preferred for older adults with mildly symptomatic atrial fibrillation.** Pharmacologic rate control achieves similar or better outcomes than rhythm control when symptoms are mild. Antiarrhythmic drugs carry higher toxicity and mortality risks in older adults.\n"
+        "text": "**In older people with mild or no symptoms, rate control with anticoagulation is generally preferred.** It is associated with similar or better outcomes than rhythm control; antiarrhythmic drugs cause more adverse events in older people, and in AFFIRM they were associated with higher mortality after 70.\n"
       },
       {
         "options": [
@@ -150859,15 +150873,16 @@
         ]
       },
       {
-        "text": "\nTrap: Restoring sinus rhythm sounds ideal, yet antiarrhythmic toxicity outweighs mild atrial fibrillation symptoms."
+        "text": "\nReference · Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 77, pp. 1194, 1201"
       }
-    ]
+    ],
+    "content_changed": true
   },
   {
     "id": "mcq-5e470139bcdc2e5f9113aff5",
     "sourceIndex": 1785,
     "kind": "practice",
-    "q": "A 75-year-old man survives a witnessed ventricular-fibrillation arrest at his gym. CPR begins immediately and circulation returns after two shocks. He has hypertension and hyperlipidemia. Angiography shows 40% mid-LAD stenosis without intervention; echocardiography shows an ejection fraction of 42% without regional wall-motion abnormalities. He is extubated on day 3 and is neurologically intact. Evaluation identifies no transient or reversible cause. Which conclusion about ICD therapy follows from Hazzard?",
+    "q": "A 75-year-old man survives a witnessed ventricular-fibrillation arrest at his gym. Coronary angiography shows a 40% mid-LAD stenosis, and his ejection fraction is 42%. He is neurologically intact, and no transient or reversible cause is found. Which conclusion about an ICD is correct?",
     "o": [
       "Evaluate for an ICD as secondary prevention",
       "Use the primary-prevention ejection-fraction cutoff",
@@ -150879,7 +150894,7 @@
       0
     ],
     "t": "Hazzard",
-    "explanation": "**Cardiac arrest without a reversible cause warrants secondary ICD placement regardless of ejection fraction.** The patient had a witnessed ventricular fibrillation arrest with nonobstructive coronary disease and no regional wall-motion abnormalities. Because he is neurologically intact and functional at age 75, shared decision-making guides ICD implantation.\n\n**A. Secondary-prevention ICD evaluation.** His unprovoked arrest meets secondary-prevention ICD criteria regardless of ejection fraction (pp. 1206–1207). Shared decision-making with this fit 75-year-old weighs preferences, functional status, and comorbidities.\n**B. Primary-prevention EF cutoff.** Ejection fraction cutoffs of 35% or less apply only to primary prevention. Survivors of an unprovoked arrest qualify for an ICD without low ejection fraction.\n**C. Age-based eligibility cutoff.** Chronological age alone never disqualifies a fit older patient from ICD therapy.\n**D. Inducible VT requirement.** Electrophysiologic testing for inducible ventricular arrhythmias is reserved for unexplained syncope.\n\nTrap: Primary-prevention ejection fraction cutoffs do not apply after a survived cardiac arrest.",
+    "explanation": "**Cardiac arrest from VT or VF without a transient or reversible cause is an indication for a secondary-prevention ICD.** Ejection-fraction cutoffs belong to primary prevention; age alone should not limit implantation, and the decision is shared.\n\n**A. Secondary-prevention ICD.** A VF arrest without a reversible cause is a secondary-prevention indication.\n**B. Primary-prevention EF cutoff.** EF thresholds apply to primary prevention, not to a survived arrest.\n**C. Age decides.** Advanced age alone should not be a sole limiting factor.\n**D. Inducible VT first.** Inducible VT at EPS belongs to other indications, such as NSVT after MI or unexplained syncope.\n\nTrap: Primary-prevention EF cutoffs do not apply after a survived arrest.\n\nReference · Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 77, pp. 1206–1207",
     "ref": "Hazzard Ch 77 — CARDIAC ARRHYTHMIAS",
     "images": [],
     "topic": 41,
@@ -150888,46 +150903,46 @@
     "chapterTitle": "Cardiac Arrhythmias",
     "sourceType": "Hazzard practice",
     "sourceChecked": {
-      "release": "v435",
-      "route": "section-I-recheck",
+      "release": "v669",
+      "route": "fix70c-source-review",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed.",
       "locator": "pp. 1206–1207",
       "outcome": "VERIFIED",
-      "changedAt": "2026-10-11T18:46:29.394019+03:00"
+      "changedAt": "2026-12-12T23:07:09+02:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Secondary-prevention ICD evaluation.** His unprovoked arrest meets secondary-prevention ICD criteria regardless of ejection fraction (pp. 1206–1207). Shared decision-making with this fit 75-year-old weighs preferences, functional status, and comorbidities."
+          "body": ". Secondary-prevention ICD.** A VF arrest without a reversible cause is a secondary-prevention indication."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Primary-prevention EF cutoff.** Ejection fraction cutoffs of 35% or less apply only to primary prevention. Survivors of an unprovoked arrest qualify for an ICD without low ejection fraction."
+          "body": ". Primary-prevention EF cutoff.** EF thresholds apply to primary prevention, not to a survived arrest."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Age-based eligibility cutoff.** Chronological age alone never disqualifies a fit older patient from ICD therapy."
+          "body": ". Age decides.** Advanced age alone should not be a sole limiting factor."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Inducible VT requirement.** Electrophysiologic testing for inducible ventricular arrhythmias is reserved for unexplained syncope."
+          "body": ". Inducible VT first.** Inducible VT at EPS belongs to other indications, such as NSVT after MI or unexplained syncope."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Cardiac arrest without a reversible cause warrants secondary ICD placement regardless of ejection fraction.** The patient had a witnessed ventricular fibrillation arrest with nonobstructive coronary disease and no regional wall-motion abnormalities. Because he is neurologically intact and functional at age 75, shared decision-making guides ICD implantation.\n"
+        "text": "**Cardiac arrest from VT or VF without a transient or reversible cause is an indication for a secondary-prevention ICD.** Ejection-fraction cutoffs belong to primary prevention; age alone should not limit implantation, and the decision is shared.\n"
       },
       {
         "options": [
@@ -150950,9 +150965,10 @@
         ]
       },
       {
-        "text": "\nTrap: Primary-prevention ejection fraction cutoffs do not apply after a survived cardiac arrest."
+        "text": "\nTrap: Primary-prevention EF cutoffs do not apply after a survived arrest.\n\nReference · Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 77, pp. 1206–1207"
       }
-    ]
+    ],
+    "content_changed": true
   },
   {
     "id": "mcq-968f1ac2abc73121be730e9f",
@@ -151055,14 +151071,14 @@
       "Add oral diltiazem to tighten control of the ventricular rate",
       "Initiate oral flecainide to maintain sinus rhythm between episodes",
       "Escalate metoprolol further to control the rapid ventricular rate",
-      "Pursue a rhythm-control strategy to relieve persistent symptoms"
+      "Pursue rhythm control to relieve his persistent symptoms"
     ],
     "c": 3,
     "accepted": [
       3
     ],
     "t": "Hazzard",
-    "explanation": "**Persistent atrial fibrillation symptoms despite rate control warrant rhythm control tailored to heart disease.** With coronary artery disease and reduced ejection fraction, amiodarone, dofetilide, or catheter ablation are options while class Ic drugs are contraindicated. Oral anticoagulation continues as indicated.\n\n**A. Add oral diltiazem for rate.** Diltiazem increases mortality when left ventricular ejection fraction is below 40%. Adding diltiazem to metoprolol would also worsen his low baseline heart rate.\n**B. Initiate oral flecainide for rhythm.** Class Ic drugs like flecainide are contraindicated in coronary disease and heart failure.\n**C. Escalate metoprolol dose further.** Raising metoprolol further worsens his already low baseline heart rate and blood pressure.\n**D. Pursue tailored rhythm-control strategy.** Symptom-limiting episodes despite maximal tolerated rate control indicate switching to rhythm control (p. 1201). Amiodarone, dofetilide, or catheter ablation fit his CAD and reduced ejection fraction.\n\nTrap: Flecainide maintains sinus rhythm, tempting use despite its contraindication in CAD and heart failure.",
+    "explanation": "**When rate control fails to relieve symptoms, rhythm control is chosen to fit the heart disease.** Rhythm control is preferred in older patients with symptoms from AF; with coronary disease, class Ic drugs are contraindicated, and with reduced EF amiodarone and dofetilide can be used.\n\n**A. Add diltiazem.** Calcium channel blockers carry higher mortality with LVEF below 40%, and his rate is already low.\n**B. Flecainide.** Class Ic drugs are contraindicated with coronary disease and reduced EF.\n**C. More metoprolol.** Higher β-blocker doses risk hypotension, and his rate and pressure are already low.\n**D. Rhythm control.** Symptoms despite rate control call for rhythm control, with drugs suited to his heart disease.\n\nReference · Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 77, p. 1201, Table 77-6",
     "ref": "Hazzard Ch 77 — CARDIAC ARRHYTHMIAS",
     "images": [],
     "topic": 41,
@@ -151071,46 +151087,46 @@
     "chapterTitle": "Cardiac Arrhythmias",
     "sourceType": "Hazzard practice",
     "sourceChecked": {
-      "release": "v369",
-      "route": "round5-audit",
+      "release": "v669",
+      "route": "fix70c-source-review",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed.",
-      "locator": "p. 1201, Rate Control, Rhythm Control and Table 77-6",
+      "locator": "p. 1201, Table 77-6",
       "outcome": "VERIFIED",
-      "changedAt": "2026-11-30T07:00:00+00:00"
+      "changedAt": "2026-12-12T23:07:09+02:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Add oral diltiazem for rate.** Diltiazem increases mortality when left ventricular ejection fraction is below 40%. Adding diltiazem to metoprolol would also worsen his low baseline heart rate."
+          "body": ". Add diltiazem.** Calcium channel blockers carry higher mortality with LVEF below 40%, and his rate is already low."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Initiate oral flecainide for rhythm.** Class Ic drugs like flecainide are contraindicated in coronary disease and heart failure."
+          "body": ". Flecainide.** Class Ic drugs are contraindicated with coronary disease and reduced EF."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Escalate metoprolol dose further.** Raising metoprolol further worsens his already low baseline heart rate and blood pressure."
+          "body": ". More metoprolol.** Higher β-blocker doses risk hypotension, and his rate and pressure are already low."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Pursue tailored rhythm-control strategy.** Symptom-limiting episodes despite maximal tolerated rate control indicate switching to rhythm control (p. 1201). Amiodarone, dofetilide, or catheter ablation fit his CAD and reduced ejection fraction."
+          "body": ". Rhythm control.** Symptoms despite rate control call for rhythm control, with drugs suited to his heart disease."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Persistent atrial fibrillation symptoms despite rate control warrant rhythm control tailored to heart disease.** With coronary artery disease and reduced ejection fraction, amiodarone, dofetilide, or catheter ablation are options while class Ic drugs are contraindicated. Oral anticoagulation continues as indicated.\n"
+        "text": "**When rate control fails to relieve symptoms, rhythm control is chosen to fit the heart disease.** Rhythm control is preferred in older patients with symptoms from AF; with coronary disease, class Ic drugs are contraindicated, and with reduced EF amiodarone and dofetilide can be used.\n"
       },
       {
         "options": [
@@ -151133,7 +151149,7 @@
         ]
       },
       {
-        "text": "\nTrap: Flecainide maintains sinus rhythm, tempting use despite its contraindication in CAD and heart failure."
+        "text": "\nReference · Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 77, p. 1201, Table 77-6"
       }
     ],
     "content_changed": true
@@ -155005,7 +155021,7 @@
     "id": "mcq-705251b245d671c5c32f492d",
     "sourceIndex": 1831,
     "kind": "practice",
-    "q": "An older woman with atrial fibrillation develops symptomatic hypotension and bradycardia after rapid beta-blocker dose escalation. Which combination of adverse effects does Hazzard link to rapid beta-blocker up-titration?",
+    "q": "An older woman with atrial fibrillation develops symptomatic hypotension and bradycardia after rapid β-blocker dose escalation. Which pair of effects explains her symptoms?",
     "o": [
       "Impaired AV conduction and attenuation of the baroreceptor reflex",
       "Marked QT prolongation and polymorphic ventricular proarrhythmia",
@@ -155017,7 +155033,7 @@
       0
     ],
     "t": "Hazzard",
-    "explanation": "**Rapid beta-blocker up-titration impairs AV conduction and blunts the compensatory baroreceptor reflex.** Beta blockers slow atrioventricular nodal conduction to control ventricular rate in atrial fibrillation. Escalating doses too quickly causes symptomatic bradycardia and hypotension, so doses should rise gradually.\n\n**A. Impaired AV conduction and baroreflex.** Excessive AV nodal blockade causes bradycardia while baroreceptor attenuation prevents blood pressure compensation (p. 1201).\n**B. QT prolongation and proarrhythmia.** Class III antiarrhythmics like dofetilide cause QT prolongation and polymorphic ventricular tachycardia.\n**C. Coronary spasm and high resistance.** Increased peripheral vascular resistance raises blood pressure rather than causing acute hypotension.\n**D. Thrombus mobilization and potassium retention.** Beta-blocker titration does not mobilize atrial thrombi or impair renal potassium excretion.\n\nTrap: QT prolongation characterizes rhythm-control drugs, whereas beta blockers cause AV block and hypotension.",
+    "explanation": "**Rapid up-titration of β-blockers can cause hypotension, attenuated baroreceptor reflex and impaired conduction.** This is why doses are raised gradually during rate control.\n\n**A. Impaired conduction, blunted baroreflex.** Both are listed adverse effects of rapid up-titration.\n**B. QT prolongation, proarrhythmia.** These are not the listed adverse effects of rapid β-blocker titration.\n**C. Coronary spasm, higher resistance.** Higher vascular resistance would raise pressure; these are not the listed effects.\n**D. Thrombus, potassium retention.** These are not adverse effects of β-blocker titration.\n\nReference · Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 77, p. 1201",
     "ref": "Hazzard Ch 77 — CARDIAC ARRHYTHMIAS",
     "images": [],
     "topic": 41,
@@ -155026,46 +155042,46 @@
     "chapterTitle": "Cardiac Arrhythmias",
     "sourceType": "Hazzard practice",
     "sourceChecked": {
-      "release": "v369",
-      "route": "round5-audit",
+      "release": "v669",
+      "route": "fix70c-source-review",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed.",
-      "locator": "p. 1201, Rate Control",
+      "locator": "p. 1201",
       "outcome": "VERIFIED",
-      "changedAt": "2026-11-30T07:00:00+00:00"
+      "changedAt": "2026-12-12T23:07:09+02:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Impaired AV conduction and baroreflex.** Excessive AV nodal blockade causes bradycardia while baroreceptor attenuation prevents blood pressure compensation (p. 1201)."
+          "body": ". Impaired conduction, blunted baroreflex.** Both are listed adverse effects of rapid up-titration."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". QT prolongation and proarrhythmia.** Class III antiarrhythmics like dofetilide cause QT prolongation and polymorphic ventricular tachycardia."
+          "body": ". QT prolongation, proarrhythmia.** These are not the listed adverse effects of rapid β-blocker titration."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Coronary spasm and high resistance.** Increased peripheral vascular resistance raises blood pressure rather than causing acute hypotension."
+          "body": ". Coronary spasm, higher resistance.** Higher vascular resistance would raise pressure; these are not the listed effects."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Thrombus mobilization and potassium retention.** Beta-blocker titration does not mobilize atrial thrombi or impair renal potassium excretion."
+          "body": ". Thrombus, potassium retention.** These are not adverse effects of β-blocker titration."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Rapid beta-blocker up-titration impairs AV conduction and blunts the compensatory baroreceptor reflex.** Beta blockers slow atrioventricular nodal conduction to control ventricular rate in atrial fibrillation. Escalating doses too quickly causes symptomatic bradycardia and hypotension, so doses should rise gradually.\n"
+        "text": "**Rapid up-titration of β-blockers can cause hypotension, attenuated baroreceptor reflex and impaired conduction.** This is why doses are raised gradually during rate control.\n"
       },
       {
         "options": [
@@ -155088,7 +155104,7 @@
         ]
       },
       {
-        "text": "\nTrap: QT prolongation characterizes rhythm-control drugs, whereas beta blockers cause AV block and hypotension."
+        "text": "\nReference · Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 77, p. 1201"
       }
     ],
     "content_changed": true
@@ -156938,7 +156954,7 @@
     "id": "mcq-8ca6469d156b9958785fd27a",
     "sourceIndex": 1852,
     "kind": "practice",
-    "q": "A 77-year-old man with atrial fibrillation and moderate mitral stenosis needs anticoagulation for stroke prevention. Which treatment accords with the Hazzard definition of valvular atrial fibrillation?",
+    "q": "A 77-year-old man with atrial fibrillation and moderate mitral stenosis needs anticoagulation for stroke prevention. Which treatment is appropriate?",
     "o": [
       "Use warfarin for stroke prevention",
       "Use apixaban for stroke prevention",
@@ -156950,7 +156966,7 @@
       0
     ],
     "t": "Hazzard",
-    "explanation": "**Valvular atrial fibrillation requires warfarin rather than direct oral anticoagulants for stroke prevention.** Valvular AF specifically means moderate-to-severe mitral stenosis or a mechanical heart valve. For mitral stenosis, warfarin is dosed to a target INR of 2 to 3 regardless of score.\n\n**A. Warfarin for valvular AF.** Moderate mitral stenosis defines valvular atrial fibrillation and requires warfarin therapy (p. 1203).\n**B. Apixaban in valvular AF.** Apixaban is preferred only for nonvalvular atrial fibrillation. Direct oral anticoagulants are avoided in moderate-to-severe mitral stenosis and with mechanical valves.\n**C. Rivaroxaban in valvular AF.** Rivaroxaban caused more cardiovascular events and death than warfarin in rheumatic mitral stenosis.\n**D. Dabigatran in valvular AF.** Dabigatran is restricted to nonvalvular atrial fibrillation and is avoided in mitral stenosis.\n\nTrap: Defaulting to a DOAC overlooks moderate mitral stenosis, which mandates warfarin anticoagulation.",
+    "explanation": "**Valvular atrial fibrillation is treated with warfarin.** Valvular AF means AF with moderate to severe mitral stenosis or a mechanical valve; it takes warfarin regardless of CHA2DS2-VASc score (target INR 2–3), while DOACs are preferred for nonvalvular AF.\n\n**A. Warfarin.** Moderate mitral stenosis makes this valvular AF, for which warfarin is recommended.\n**B. Apixaban.** DOACs are preferred only in nonvalvular AF.\n**C. Rivaroxaban.** DOACs are preferred only in nonvalvular AF.\n**D. Dabigatran.** DOACs are preferred only in nonvalvular AF.\n\nReference · Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 77, p. 1203, Table 77-8",
     "ref": "Hazzard Ch 77 — CARDIAC ARRHYTHMIAS",
     "images": [],
     "topic": 41,
@@ -156959,46 +156975,46 @@
     "chapterTitle": "Cardiac Arrhythmias",
     "sourceType": "Hazzard practice",
     "sourceChecked": {
-      "release": "v435",
-      "route": "section-I-recheck",
+      "release": "v669",
+      "route": "fix70c-source-review",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed.",
       "locator": "p. 1203, Table 77-8",
       "outcome": "VERIFIED",
-      "changedAt": "2026-10-11T18:46:29.394019+03:00"
+      "changedAt": "2026-12-12T23:07:09+02:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Warfarin for valvular AF.** Moderate mitral stenosis defines valvular atrial fibrillation and requires warfarin therapy (p. 1203)."
+          "body": ". Warfarin.** Moderate mitral stenosis makes this valvular AF, for which warfarin is recommended."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Apixaban in valvular AF.** Apixaban is preferred only for nonvalvular atrial fibrillation. Direct oral anticoagulants are avoided in moderate-to-severe mitral stenosis and with mechanical valves."
+          "body": ". Apixaban.** DOACs are preferred only in nonvalvular AF."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Rivaroxaban in valvular AF.** Rivaroxaban caused more cardiovascular events and death than warfarin in rheumatic mitral stenosis."
+          "body": ". Rivaroxaban.** DOACs are preferred only in nonvalvular AF."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Dabigatran in valvular AF.** Dabigatran is restricted to nonvalvular atrial fibrillation and is avoided in mitral stenosis."
+          "body": ". Dabigatran.** DOACs are preferred only in nonvalvular AF."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Valvular atrial fibrillation requires warfarin rather than direct oral anticoagulants for stroke prevention.** Valvular AF specifically means moderate-to-severe mitral stenosis or a mechanical heart valve. For mitral stenosis, warfarin is dosed to a target INR of 2 to 3 regardless of score.\n"
+        "text": "**Valvular atrial fibrillation is treated with warfarin.** Valvular AF means AF with moderate to severe mitral stenosis or a mechanical valve; it takes warfarin regardless of CHA2DS2-VASc score (target INR 2–3), while DOACs are preferred for nonvalvular AF.\n"
       },
       {
         "options": [
@@ -157021,9 +157037,10 @@
         ]
       },
       {
-        "text": "\nTrap: Defaulting to a DOAC overlooks moderate mitral stenosis, which mandates warfarin anticoagulation."
+        "text": "\nReference · Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 77, p. 1203, Table 77-8"
       }
-    ]
+    ],
+    "content_changed": true
   },
   {
     "id": "mcq-183ff6b932f61664945b2564",
@@ -157674,7 +157691,7 @@
     "id": "mcq-d58384cc64a8ced5ef57dacc",
     "sourceIndex": 1860,
     "kind": "practice",
-    "q": "When reassessing anticoagulation for a patient older than 75 years with atrial fibrillation, which statement about bleeding risk agrees with Hazzard?",
+    "q": "Anticoagulation is being reassessed for a patient older than 75 with atrial fibrillation. Which statement about bleeding risk is correct?",
     "o": [
       "Full-dose dabigatran is associated with a reduced risk of gastrointestinal bleeding",
       "Apixaban has a lower risk of major bleeding than warfarin",
@@ -157686,7 +157703,7 @@
       1
     ],
     "t": "Hazzard",
-    "explanation": "**In patients 75 or older, apixaban lowers major bleeding risk compared with warfarin.** Direct oral anticoagulants reduce intracranial hemorrhage overall, though full-dose dabigatran and rivaroxaban increase gastrointestinal bleeding. Warfarin has a narrow therapeutic window and higher unintentional overdose risk in seniors.\n\n**A. Dabigatran and GI bleeding.** Full-dose dabigatran and rivaroxaban increase gastrointestinal bleeding compared with warfarin. Proton pump inhibitor gastroprotection is commonly advised with these regimens.\n**B. Apixaban lowers major bleeding.** Apixaban and edoxaban show lower major bleeding rates than warfarin in seniors (p. 1202).\n**C. DOACs raise intracranial bleeding.** Direct oral anticoagulants consistently cause less intracranial bleeding than warfarin across trials.\n**D. Low warfarin overdose risk.** Warfarin carries high unintentional overdose risk in older adults due to interactions.\n\nTrap: Three distractors invert true bleeding comparisons, so verify each risk direction carefully.",
+    "explanation": "**In people 75 or older, apixaban and edoxaban carry a lower risk of major bleeding than warfarin.** DOACs as a group have less intracranial bleeding than warfarin, but full-dose dabigatran and rivaroxaban increase GI bleeding, so a proton pump inhibitor is recommended with them.\n\n**A. Dabigatran, less GI bleeding.** Full-dose dabigatran is associated with more GI bleeding.\n**B. Apixaban, less major bleeding.** Apixaban has a lower risk of major bleeding than warfarin in people 75 or older.\n**C. DOACs, more brain bleeding.** DOACs have less intracranial bleeding than warfarin.\n**D. Warfarin, low overdose risk.** Warfarin carries an increased tendency to unintentional overdose.\n\nReference · Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 77, p. 1202",
     "ref": "Hazzard Ch 77 — CARDIAC ARRHYTHMIAS",
     "images": [],
     "topic": 41,
@@ -157695,46 +157712,46 @@
     "chapterTitle": "Cardiac Arrhythmias",
     "sourceType": "Hazzard practice",
     "sourceChecked": {
-      "release": "v435",
-      "route": "section-I-recheck",
+      "release": "v669",
+      "route": "fix70c-source-review",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed.",
       "locator": "p. 1202",
       "outcome": "VERIFIED",
-      "changedAt": "2026-10-11T17:25:45.066666+03:00"
+      "changedAt": "2026-12-12T23:07:09+02:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Dabigatran and GI bleeding.** Full-dose dabigatran and rivaroxaban increase gastrointestinal bleeding compared with warfarin. Proton pump inhibitor gastroprotection is commonly advised with these regimens."
+          "body": ". Dabigatran, less GI bleeding.** Full-dose dabigatran is associated with more GI bleeding."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Apixaban lowers major bleeding.** Apixaban and edoxaban show lower major bleeding rates than warfarin in seniors (p. 1202)."
+          "body": ". Apixaban, less major bleeding.** Apixaban has a lower risk of major bleeding than warfarin in people 75 or older."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". DOACs raise intracranial bleeding.** Direct oral anticoagulants consistently cause less intracranial bleeding than warfarin across trials."
+          "body": ". DOACs, more brain bleeding.** DOACs have less intracranial bleeding than warfarin."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Low warfarin overdose risk.** Warfarin carries high unintentional overdose risk in older adults due to interactions."
+          "body": ". Warfarin, low overdose risk.** Warfarin carries an increased tendency to unintentional overdose."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**In patients 75 or older, apixaban lowers major bleeding risk compared with warfarin.** Direct oral anticoagulants reduce intracranial hemorrhage overall, though full-dose dabigatran and rivaroxaban increase gastrointestinal bleeding. Warfarin has a narrow therapeutic window and higher unintentional overdose risk in seniors.\n"
+        "text": "**In people 75 or older, apixaban and edoxaban carry a lower risk of major bleeding than warfarin.** DOACs as a group have less intracranial bleeding than warfarin, but full-dose dabigatran and rivaroxaban increase GI bleeding, so a proton pump inhibitor is recommended with them.\n"
       },
       {
         "options": [
@@ -157757,9 +157774,10 @@
         ]
       },
       {
-        "text": "\nTrap: Three distractors invert true bleeding comparisons, so verify each risk direction carefully."
+        "text": "\nReference · Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 77, p. 1202"
       }
-    ]
+    ],
+    "content_changed": true
   },
   {
     "id": "mcq-0e69f36ce5a765e4d9a58617",
@@ -259759,7 +259777,7 @@
     "id": "mcq-8754ff1f06a5e4a6e81cf7a2",
     "sourceIndex": 4811,
     "kind": "practice",
-    "q": "Frequent right ventricular pacing increases heart-failure hospitalizations. Which physiologic mechanism does Hazzard attribute to frequent right ventricular pacing?",
+    "q": "Frequent right ventricular pacing increases heart failure hospitalizations. Which mechanism explains this?",
     "o": [
       "Left ventricular hypertrophy causing diastolic stiffening, impaired relaxation, and elevated filling pressures",
       "Primary tricuspid stenosis causing impaired filling, atrial congestion, and reduced forward output",
@@ -259771,7 +259789,7 @@
       3
     ],
     "t": "Hazzard",
-    "explanation": "**Frequent right ventricular pacing causes ventricular dyssynchrony, chamber dilation, mitral regurgitation, and reduced EF.** Pacing the right ventricle 40% or more of the time increased heart-failure hospitalizations 2.6-fold in the Mode Selection Trial. Physiologic pacing approaches such as cardiac resynchronization help prevent pacing-induced cardiomyopathy.\n\n**A. Hypertrophic diastolic stiffening.** Frequent right ventricular pacing causes eccentric dilation rather than concentric hypertrophy.\n**B. Primary tricuspid stenosis.** Pacing leads cross the tricuspid valve and may worsen regurgitation, not primary stenosis.\n**C. Coronary microvascular spasm.** Right ventricular pacing impairs cardiac output via abnormal electrical activation rather than ischemia.\n**D. Pacing-induced ventricular dyssynchrony.** Abnormal ventricular activation generates mechanical dyssynchrony, left ventricular dilation, and functional mitral regurgitation (p. 1199).\n\nReference · Hazzard 8e, Ch 77 - p1199.",
+    "explanation": "**Right ventricular pacing causes ventricular dyssynchrony.** Its consequences are left ventricular enlargement, worsening functional mitral regurgitation, reduced LVEF and increased inter- and intraventricular dyssynchrony; pacing 40% or more of the time raised heart failure hospitalizations 2.6-fold.\n\n**A. Hypertrophy, stiff ventricle.** The described consequence is chamber enlargement from dyssynchrony, not hypertrophy.\n**B. Tricuspid stenosis.** The harm comes from abnormal ventricular activation, not from a valve stenosis.\n**C. Coronary spasm.** The harm comes from dyssynchrony, not from ischemia.\n**D. Dyssynchrony, enlargement, MR, lower EF.** These are the consequences of RV pacing that lead to heart failure.\n\nReference · Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 77, p. 1199",
     "ref": "Hazzard 8e Ch 77 - p1199",
     "images": [],
     "topic": 41,
@@ -259782,46 +259800,46 @@
     "source": "drill",
     "drillNumber": 7,
     "sourceChecked": {
-      "release": "v558",
-      "route": "v556-h8-option-balance",
+      "release": "v669",
+      "route": "fix70c-source-review",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed.",
-      "locator": "p. 1199, Physiologic Pacing",
+      "locator": "p. 1199",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-09T01:00:00+02:00"
+      "changedAt": "2026-12-12T23:07:09+02:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Hypertrophic diastolic stiffening.** Frequent right ventricular pacing causes eccentric dilation rather than concentric hypertrophy."
+          "body": ". Hypertrophy, stiff ventricle.** The described consequence is chamber enlargement from dyssynchrony, not hypertrophy."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Primary tricuspid stenosis.** Pacing leads cross the tricuspid valve and may worsen regurgitation, not primary stenosis."
+          "body": ". Tricuspid stenosis.** The harm comes from abnormal ventricular activation, not from a valve stenosis."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Coronary microvascular spasm.** Right ventricular pacing impairs cardiac output via abnormal electrical activation rather than ischemia."
+          "body": ". Coronary spasm.** The harm comes from dyssynchrony, not from ischemia."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Pacing-induced ventricular dyssynchrony.** Abnormal ventricular activation generates mechanical dyssynchrony, left ventricular dilation, and functional mitral regurgitation (p. 1199)."
+          "body": ". Dyssynchrony, enlargement, MR, lower EF.** These are the consequences of RV pacing that lead to heart failure."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Frequent right ventricular pacing causes ventricular dyssynchrony, chamber dilation, mitral regurgitation, and reduced EF.** Pacing the right ventricle 40% or more of the time increased heart-failure hospitalizations 2.6-fold in the Mode Selection Trial. Physiologic pacing approaches such as cardiac resynchronization help prevent pacing-induced cardiomyopathy.\n"
+        "text": "**Right ventricular pacing causes ventricular dyssynchrony.** Its consequences are left ventricular enlargement, worsening functional mitral regurgitation, reduced LVEF and increased inter- and intraventricular dyssynchrony; pacing 40% or more of the time raised heart failure hospitalizations 2.6-fold.\n"
       },
       {
         "options": [
@@ -259844,7 +259862,7 @@
         ]
       },
       {
-        "text": "\nReference · Hazzard 8e, Ch 77 - p1199."
+        "text": "\nReference · Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 77, p. 1199"
       }
     ],
     "content_changed": true
@@ -259865,7 +259883,7 @@
       0
     ],
     "t": "Hazzard",
-    "explanation": "**In the AFFIRM subgroup over 70, antiarrhythmic drugs increased all-cause mortality.** Older adults experience more drug interactions and organ-clearance toxicity with antiarrhythmic therapy. Pharmacologic rate control is therefore preferred when atrial fibrillation causes mild or no symptoms.\n\n**A. Higher all-cause mortality.** Antiarrhythmic drug therapy was associated with higher all-cause mortality in patients over 70 (p. 1201).\n**B. Neutral mortality finding.** Overall trials found neither strategy superior, yet the over-70 subgroup showed higher mortality.\n**C. More strokes, similar mortality.** The over-70 subgroup analysis specifically reported higher all-cause mortality rather than neutral survival.\n**D. Lower all-cause mortality.** Antiarrhythmic therapy was linked to higher, not lower, mortality in patients over 70.\n\nTrap: Overall trial equivalence hides the higher mortality observed with antiarrhythmics over age 70.",
+    "explanation": "**In AFFIRM, antiarrhythmic drugs were associated with higher all-cause mortality in people over 70.** Neither rate nor rhythm control was superior overall, and antiarrhythmic drugs cause more adverse events in older people, so rate control is generally preferred with mild or no symptoms.\n\n**A. Higher mortality.** The subgroup over 70 had higher all-cause mortality with antiarrhythmic drugs.\n**B. No difference.** The overall trial showed no superiority, but the over-70 subgroup did worse.\n**C. More strokes, same mortality.** The subgroup finding was higher mortality.\n**D. Lower mortality.** Mortality was higher, not lower.\n\nReference · Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 77, p. 1201",
     "ref": "Hazzard 8e Ch 77 - p1201",
     "images": [],
     "topic": 41,
@@ -259880,34 +259898,34 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Higher all-cause mortality.** Antiarrhythmic drug therapy was associated with higher all-cause mortality in patients over 70 (p. 1201)."
+          "body": ". Higher mortality.** The subgroup over 70 had higher all-cause mortality with antiarrhythmic drugs."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Neutral mortality finding.** Overall trials found neither strategy superior, yet the over-70 subgroup showed higher mortality."
+          "body": ". No difference.** The overall trial showed no superiority, but the over-70 subgroup did worse."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". More strokes, similar mortality.** The over-70 subgroup analysis specifically reported higher all-cause mortality rather than neutral survival."
+          "body": ". More strokes, same mortality.** The subgroup finding was higher mortality."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Lower all-cause mortality.** Antiarrhythmic therapy was linked to higher, not lower, mortality in patients over 70."
+          "body": ". Lower mortality.** Mortality was higher, not lower."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**In the AFFIRM subgroup over 70, antiarrhythmic drugs increased all-cause mortality.** Older adults experience more drug interactions and organ-clearance toxicity with antiarrhythmic therapy. Pharmacologic rate control is therefore preferred when atrial fibrillation causes mild or no symptoms.\n"
+        "text": "**In AFFIRM, antiarrhythmic drugs were associated with higher all-cause mortality in people over 70.** Neither rate nor rhythm control was superior overall, and antiarrhythmic drugs cause more adverse events in older people, so rate control is generally preferred with mild or no symptoms.\n"
       },
       {
         "options": [
@@ -259930,16 +259948,16 @@
         ]
       },
       {
-        "text": "\nTrap: Overall trial equivalence hides the higher mortality observed with antiarrhythmics over age 70."
+        "text": "\nReference · Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 77, p. 1201"
       }
     ],
     "sourceChecked": {
-      "release": "v349",
-      "route": "study-review",
+      "release": "v669",
+      "route": "fix70c-source-review",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed.",
-      "locator": "p. 1201, Rate versus Rhythm Control",
+      "locator": "p. 1201",
       "outcome": "VERIFIED",
-      "changedAt": "2026-11-28T23:33:51+02:00"
+      "changedAt": "2026-12-12T23:07:09+02:00"
     },
     "content_changed": true
   },
