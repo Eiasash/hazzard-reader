@@ -63,7 +63,7 @@ Acute severe ischemia lowers resting membrane potential and shortens action pote
 
 ## Metabolic derangements, drug effects, and CNS patterns
 
-Electrolyte shifts, geriatric polypharmacy, hypothermia, and intracranial hemorrhage produce unmistakable repolarization and conduction signatures that directly dictate emergency action (pp. 1868, 1874–1875).
+Electrolyte abnormalities, medicines, hypothermia and intracranial hemorrhage can all change repolarization. Interpret the tracing alongside the medication list, the examination and the time course of symptoms (pp. 1874–1875).
 
 | Condition / Agent | ECG hallmark | Key mechanism & clinical pitfall (pp. 1868, 1870, 1874–1875; Figs. 247-14 to 247-16) |
 | :--- | :--- | :--- |
@@ -76,7 +76,7 @@ Electrolyte shifts, geriatric polypharmacy, hypothermia, and intracranial hemorr
 | **Systemic hypothermia** | **Sinus bradycardia**, prolonged repolarization/QT (and PR/QRS), **convex J-point "hump" (Osborn wave)** | Altered transmural ventricular action potential |
 | **Intracranial bleed / SAH ("CVA T-wave")** | **Marked QT prolongation** with **deep, wide T-wave inversions** (often precordial) | Classically **subarachnoid hemorrhage** (or cerebellar/intracerebral bleed); acute confusion or rotatory vertigo mandates **urgent head CT** before ACS antithrombotics |
 
-<div class="mistake-trap"><p><strong>Exam trap:</strong> Separating <strong>QT-shortening</strong> from <strong>QT-prolonging</strong> causes wins repeated board questions: only <strong>hypercalcemia and digitalis</strong> shorten the QT interval, whereas <strong>hypocalcemia, hypokalemia, hypothermia, SAH/intracranial hemorrhage, and class IA/III/psychotropic/antimicrobial repolarization blockers</strong> all prolong it (pp. 1868, 1874–1875). Never mistake giant precordial T-wave inversions + long QT in a confused or vertiginous older patient for primary ACS without excluding intracranial hemorrhage (pp. 1874–1875).</p></div>
+<div class="mistake-trap"><p><strong>Exam trap:</strong> Hypercalcemia and digitalis can shorten the QT interval. Hypocalcemia, hypokalemia, hypothermia and many antiarrhythmics, psychotropics and antimicrobials can prolong it. <strong>Citalopram</strong> is one example in older adults (Hazzard 8e, p. 929). Giant inverted precordial T waves with a long QT and abrupt neurologic symptoms should prompt consideration of intracranial hemorrhage, including subarachnoid hemorrhage, alongside cardiac ischemia (Harrison 22e, pp. 1874–1875).</p></div>
 
 <details class="memory-hook"><summary><span class="memory-aid-label">Memory hook</span><strong>Short QT = "Ca↑ &amp; Dig" — everything else high-yield is LONG QT</strong></summary><div class="memory-hook-body"><ul><li><strong>Short QT (abbreviated ST):</strong> <strong>Hypercalcemia</strong> and <strong>Digitalis</strong> (plus hereditary short QT syndrome).</li><li><strong>Long QT (torsades risk):</strong> <strong>Hypocalcemia</strong> (long ST), <strong>Hypokalemia</strong> (prominent U), <strong>Hypothermia</strong> (Osborn J-hump), <strong>SAH/ICH</strong> (giant wide inverted T waves), and <strong>Class IA/III / TCA / phenothiazine</strong> drugs (pp. 1868, 1874–1875).</li></ul></div></details>
 

@@ -25,7 +25,7 @@ Water makes up **~50% of body weight in women** and **60% in men** (**55–75% I
 
 **Hyponatremia (plasma Na+ <135 mM)** affects up to **22% of hospitalized patients** and almost always reflects excess AVP (or renal AVP sensitivity) plus free-water intake, except in low solute intake or primary polydipsia (p. 347). In older adults, even "asymptomatic" **chronic hyponatremia (>48 h)** causes subtle gait and cognitive impairment, increases **falls**, reduces **bone mineral density**, and raises **fracture risk**—warranting safe correction (pp. 349–350).
 
-**Step 1 — Verify true hypotonicity (<275 mOsm/kg):** Measure serum osmolality (subtract **BUN/2.8** for tonicity) to exclude **pseudohyponatremia** from extreme hyperlipidemia or hyperproteinemia (diluted ion-sensitive electrodes assume plasma is **93% water**) (p. 350). Always measure **serum glucose**: plasma Na+ falls by **~1.6–2.4 mM for every 100 mg/dL increase in glucose** from osmotic water efflux, so correct measured Na+ upward in hyperglycemia (p. 350).
+**Step 1 — Verify true hypotonicity (<275 mOsm/kg):** Measure serum osmolality (subtract **BUN/2.8** for tonicity) to exclude **pseudohyponatremia** from extreme hyperlipidemia or hyperproteinemia (diluted ion-sensitive electrodes assume plasma is **93% water**) (p. 350). Always measure **serum glucose**: plasma Na+ falls by **~1.6–2.4 mM for every 100 mg/dL increase in glucose** from osmotic water efflux, so correct measured Na+ upward in hyperglycemia (p. 350). In June 2023 Q101, glucose of 452 mg/dL raises the corrected sodium from 144 to about **150–152 mmol/L**. For total calcium, add 0.8 mg/dL per 1 g/dL that albumin falls below 4 g/dL. With calcium 7.8 mg/dL and albumin 2.1 g/dL, the estimate is **9.32 mg/dL**. The closest pair offered was 151 and 9.4 (pp. 350, 364).
 
 | Volume status | Urine Na+ & UOsm | Key causes and clinical clues (Fig. 56-5, pp. 347–350) |
 | :--- | :--- | :--- |
@@ -56,7 +56,7 @@ Water makes up **~50% of body weight in women** and **60% in men** (**55–75% I
 
 - **Diagnostic pathway (Fig. 56-6, pp. 352–353):**
   1. **Increased ECF volume:** iatrogenic hypertonic NaCl or NaHCO3 administration.
-  2. **Not increased ECF volume + minimal volume (<500 mL/d) of maximally concentrated urine (UOsm >800 mOsm/kg):** proves intact AVP secretion and renal response → **extrarenal water loss / poor intake** (insensible losses from fever/burns/ventilation, osmotic or viral diarrhea [stool Na+ + K+ <100 mM, unlike isotonic secretory diarrhea], or remote renal loss).
+  2. **Without volume expansion, look at urine volume and concentration together.** Less than 500 mL/day at more than 800 mOsm/kg suggests an appropriate renal response. Check water intake, insensible losses (fever, burns, ventilation), viral or osmotic diarrhea and earlier renal losses (p. 352, Figure 56-6).
   3. **Polyuria with urine osmole excretion >750–1000 mOsm/d (>15 mOsm/kg body water/d):** **osmotic diuresis** (hyperglycemia, urea, postobstructive diuresis, mannitol) or diuretics.
   4. **Hypotonic polyuria (water diuresis) → DDAVP challenge + AVP/copeptin** (**water deprivation testing is absolutely contraindicated** once hypernatremia is present!):
      - **Central DI:** low AVP/copeptin; UOsm rises sharply after DDAVP. (Rare **gestational DI** from placental vasopressinase responds to vasopressinase-resistant DDAVP.)
@@ -66,7 +66,7 @@ Water makes up **~50% of body weight in women** and **60% in men** (**55–75% I
   - **Ongoing urinary free-water loss** = `CeH2O = V × [1 − (UNa + UK) / PNa]`; **insensible loss** ≈ **10 mL/kg/d** (less if ventilated, more if febrile).
   - **Correction rate & fluids:** Replace deficit over **48–72 h** (longer if Na+ >160 mM), lowering Na+ by **≤10 mM/24 h** (do *not* reinduce hypernatremia in adults if exceeded). Give **oral/NG water** preferentially, or **IV D5W** (monitor glucose) / **1/4–1/2 NS** (avoid 0.9% NS unless frankly hypotensive or extreme hypernatremia). Treat central DI with DDAVP; chronic NDI polyuria (not acute hypernatremia) can be reduced with **amiloride 2.5–10 mg/d** (for lithium NDI), thiazides, or rarely NSAIDs (p. 353).
 
-<div class="mistake-trap"><p><strong>Exam trap:</strong> Even in a frail older patient taking <strong>lithium</strong>, hypernatremia with <strong>concentrated urine</strong> (e.g., UOsm 700 mOsm/kg, SG 1.030) proves intact AVP action and diagnoses <strong>dehydration from poor water intake</strong>—not central DI or lithium-induced NDI, which cause hypotonic polyuria (pp. 352–353).</p></div>
+<div class="mistake-trap"><p><strong>Exam trap:</strong> A patient on lithium with sodium of 155 mmol/L and urine osmolality of 700 mOsm/kg can still concentrate urine. In June 2023 Q147, inadequate water intake was the best answer. A single urine sample cannot exclude a partial concentrating defect. Check daily intake and urine output. <strong>Hypotonic polyuria</strong> would support diabetes insipidus (pp. 352–353).</p></div>
 
 <p class="section-sources">Sources: Harrison 22e, Ch. 56, pp. 351–353; Table 56-3; Fig. 56-6.</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;q=mcq-2f1d2b2cbe993080e401288d">Asked 1x · 2023</a></p>
@@ -170,7 +170,7 @@ Restoring ECF volume shuts off AVP, triggering brisk dilute water diuresis that 
 
 <details class="study-self-check" data-check-key="h56:recall-3"><summary>In a hypernatremic patient taking lithium, how does urine osmolality separate dehydration from nephrogenic DI, and how do you calculate the free-water deficit?</summary>
 
-<strong>Concentrated urine (e.g., UOsm &gt;600–800 mOsm/kg)</strong> proves intact AVP secretion and renal concentrating ability, pointing to <strong>poor water intake/extrarenal water loss</strong> rather than lithium-induced NDI (which causes hypotonic polyuria unresponsive to DDAVP). Calculate <strong>free-water deficit = [(Na+ − 140) / 140] × TBW</strong> (TBW = 50% weight in women, 60% in men) and replace over <strong>48–72 h</strong> (max fall ≤10 mM/24 h). (Harrison 22e, pp. 351–353)
+<strong>Low urine volume with osmolality above 800 mOsm/kg</strong> favors poor intake or extrarenal losses. Lithium can cause partial or complete nephrogenic diabetes insipidus. Look for hypotonic polyuria. Calculate <strong>free-water deficit = [(Na+ − 140) / 140] × TBW</strong> (TBW = 50% weight in women, 60% in men) and replace over <strong>48–72 h</strong> (max fall ≤10 mM/24 h). (Harrison 22e, pp. 351–353)
 
 </details>
 

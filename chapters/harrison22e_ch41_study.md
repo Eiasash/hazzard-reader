@@ -47,14 +47,14 @@ Initial assessment establishes stability (hypoxemia, tachycardia, hemodynamic in
   3. **Age >40 years, malignancy risk factors, or significant/persistent hemoptysis:** Perform **chest CT**, which identifies the site and cause in most patients—even after a normal CXR and even in nonsmokers. Consider **CT angiography (CTA)** if embolization may be needed (p. 276).
   4. **Diagnostic bronchoscopy:** Complements CT by detecting **subtle mucosal lesions missed on CT**, localizing laterality/lobe, and allowing intervention; **highest yield during active bleeding** (p. 276).
 
-<div class="mistake-trap"><p><strong>Exam trap:</strong> Do not stop at a normal chest radiograph in a 70-year-old nonsmoker with 120 mL/24 h hemoptysis—<strong>age &gt;40 years</strong> and significant bleeding mandate a <strong>chest CT</strong> (p. 276). Conversely, in a stable patient with low-grade fever, bilateral wheezing, small-volume hemoptysis, and a normal CXR pointing to acute viral bronchitis, a <strong>respiratory viral panel</strong> and bronchitis therapy with close follow-up is appropriate (pp. 274–276).</p></div>
+<div class="mistake-trap"><p><strong>Exam trap:</strong> A normal radiograph can miss a cause of hemoptysis. The chapter recommends <strong>chest computed tomography (CT)</strong> for patients over 40, particularly with malignancy risk factors or substantial bleeding. May 2024 Q117 keyed a respiratory viral panel in a 72-year-old with fever and wheezing. Viral testing can help identify infection, but age still warrants imaging. Treatment for bronchitis with close follow-up alone is reserved for selected low-risk patients (pp. 274–276).</p></div>
 
 <p class="section-sources">Sources: Harrison 22e, Ch. 41, pp. 275–276; Fig. 41-1.</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-3d120d60b44ebbce0e55c23d,mcq-ee73ea858c1d1c10cde961d1">Asked 2x · 2024, 2023</a></p>
 
 ## Emergency management of life-threatening hemoptysis
 
-Life-threatening hemoptysis requires **three simultaneous goals**: protect the nonbleeding lung, locate the bleeding site, and control the bleeding (p. 276; Fig. 41-1).
+In life-threatening hemoptysis, **protect the airway and the nonbleeding lung first** while locating and controlling the bleed. June 2026 Q110 accepted both bronchoscopy and bronchial artery embolization. Bronchoscopy helps suction clots and localize the source during active bleeding. For continued bronchial bleeding after airway protection, embolization is the preferred definitive procedure (September 2024 Q138, pp. 275–276, Figure 41-1).
 
 | Goal | First-line actions (p. 276) | Critical cautions & pearls |
 | :--- | :--- | :--- |
