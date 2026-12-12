@@ -2,6 +2,13 @@
   "schema": 1,
   "releases": [
     {
+      "version": "v661",
+      "date": "2026-12-12",
+      "changes": [
+        "Israeli law and care cards clarify consent, rehabilitation and reporting, with updated Israeli figures alongside the exam years."
+      ]
+    },
+    {
       "version": "v660",
       "date": "2026-12-12",
       "changes": [
