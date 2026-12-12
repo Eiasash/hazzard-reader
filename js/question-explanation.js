@@ -144,9 +144,11 @@ window.HazzardCreateQuestionExplanation=({isProseRange, proseWalker, questionScr
       if(!locators||locators.join(' ')!==detail)return false;
       return locators.every(part=>{
         if((' '+citation+' ').includes(' '+part+' '))return true;
-        const page=part.match(/^p\. (\d+)$/);if(!page)return false;
+        // A page, or a page range, inside one cited span.
+        const page=part.match(/^p\. (\d+)(?:-(\d+))?$/);if(!page)return false;
+        const from=Number(page[1]),to=Number(page[2]||page[1]);
         return [...citation.matchAll(/\bp\. (\d+(?:-\d+)?(?: \d+(?:-\d+)?)*)/g)].some(list=>
-          list[1].split(' ').some(span=>{const [a,b=a]=span.split('-').map(Number);return a<=Number(page[1])&&Number(page[1])<=b;}));
+          list[1].split(' ').some(span=>{const [a,b=a]=span.split('-').map(Number);return a<=from&&to<=b;}));
       });
     }
     const lineText=el=>{const copy=el.cloneNode(true);copy.querySelectorAll('[data-reader-metadata="ref-links"]').forEach(n=>n.remove());return copy.textContent.trim();};
