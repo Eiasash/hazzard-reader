@@ -212,9 +212,9 @@ window.HazzardStats=(()=>{
     for(const[id,name]of [['law','Israeli law'],['articles','Required articles']])rows.push(rowMeasure(m,inBook(id),{id,name,collection:true,chapter:id}));
     return rows.sort((a,b)=>b.risk-a.risk||a.name.localeCompare(b.name));
   }
-  const MIN_TOPIC_MISSES=10;
-  // Today's weak draw and the weak-topic mix (Eias): a topic with at least 20 answers and at least 10 first-try misses still open.
-  const isWeak=row=>row.answered>=MIN_WEAK&&row.missed.length>=MIN_TOPIC_MISSES;
+  const MIN_TOPIC_MISSES=3;
+  // Today's weak draw and the weak-topic mix (Eias): a Weak spots topic (ten answers) with at least 3 first-try misses still open.
+  const isWeak=row=>row.answered>=MIN_FIRST_TRY&&row.missed.length>=MIN_TOPIC_MISSES;
   // Topic rows with their first-try misses still open: a miss closes when a later attempt is answered right, read from
   // the answer record (which backups carry). Clears an older Weak spots set kept only on this device still count.
   function missedTopicRows(data,m){
@@ -242,15 +242,13 @@ window.HazzardStats=(()=>{
   // Weak spots: the topics Weakest first ranks by a first-try percentage, in that order.
   const weakSpotRows=(data,m)=>rankTopics(missedTopicRows(data,m).filter(row=>row.answered>=MIN_FIRST_TRY));
   async function weakSpots(){const data=await files(),m=model(data);return {rows:weakSpotRows(data,m),topics:missedTopicRows(data,m),all:m.all,choice:poolChoice()};}
+  // Today's weak draw: every weak topic, weakest first (weakRank: a question's place is its weakest topic's).
   function todayDrawTopics(data){
     const m=model(data),rows=topicRows(data,m);
     const answered=Object.fromEntries(rows.map(row=>[row.id,row.answered]));
-    const weak=new Set();
-    if(m.ready){
-      for(const row of missedTopicRows(data,m))if(isWeak(row))weak.add(row.id);
-    }
-    const weakIds=new Set(rows.filter(row=>weak.has(row.id)).flatMap(row=>row.list.map(q=>q.id)));
-    return {answered,weakIds,weakTopics:[...weak]};
+    const weak=rankedWeak(data,m),weakRank=new Map();
+    weak.forEach((row,rank)=>{for(const q of row.list)if(!weakRank.has(q.id))weakRank.set(q.id,rank);});
+    return {answered,weakIds:new Set(weakRank.keys()),weakRank,weakTopics:weak.map(row=>row.id)};
   }
   const rankedWeak=(data,m)=>m.ready?weakSpotRows(data,m).filter(isWeak):[];
   // One rule across Chapters' Most marks lost and Cram: off-syllabus chapters last; chapters with enough answers

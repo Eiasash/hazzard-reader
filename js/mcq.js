@@ -977,7 +977,7 @@ const retired=id=>RETIRED_IDS.has(currentId(id));
     }
     return result;
   }
-  function drawTodayNew(candidates,count,day,run,{answered,weakIds},weakSlots=Math.round(count/2)){
+  function drawTodayNew(candidates,count,day,run,{answered,weakIds,weakRank},weakSlots=Math.round(count/2)){
     const seed=todaySeed(day,run);
     const random=seededRandom(seed),selected=[],picked=new Map();
     const take=(pool,n)=>{
@@ -998,7 +998,17 @@ const retired=id=>RETIRED_IDS.has(currentId(id));
       }
     };
     const weak=candidates.filter(q=>weakIds.has(currentId(q.id)));
-    take(weak,Math.min(weakSlots,count));
+    // The weak half: one question from each weak topic in turn, weakest topic first, a seeded pick inside each.
+    const byRank=new Map();
+    for(const q of weak){const rank=weakRank?.get(currentId(q.id))??0,group=byRank.get(rank)||[];group.push(q);byRank.set(rank,group);}
+    const ranks=[...byRank.keys()].sort((a,b)=>a-b);
+    for(let n=Math.min(weakSlots,count);n>0&&ranks.some(rank=>byRank.get(rank).length);){
+      for(const rank of ranks){
+        const group=byRank.get(rank);if(n<=0||!group.length)continue;
+        const q=group.splice(Math.floor(random()*group.length),1)[0];
+        selected.push(q);picked.set(q.topic,(picked.get(q.topic)||0)+1);n--;
+      }
+    }
     take(candidates.filter(q=>!weakIds.has(currentId(q.id))),count-selected.length);
     const chosen=new Set(selected);
     take(weak.filter(q=>!chosen.has(q)),count-selected.length);
