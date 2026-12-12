@@ -226,7 +226,7 @@ window.HazzardMCQView = function({chapter,viewport,readerScroll,onShow,onNotes,o
       if(quick==='all'){quickIds=null;return;}
       const review=HazzardReview.read().items;
       quickIds=new Set(items.filter(q=>{
-        const a=HazzardChanged.priorAnswer(q,answers.get(q.id)),unanswered=!a?.checked,missed=!unanswered&&!q.accepted.includes(a.selected);
+        const a=HazzardChanged.priorAnswer(q,answers.get(q.id)),unanswered=!HazzardMCQ.answered(q,answers.get(q.id)),missed=!!a?.checked&&!q.accepted.includes(a.selected);
         return quick==='weak'?unanswered||missed:quick==='unanswered'?unanswered:missed;
       }).map(q=>q.id));
     }

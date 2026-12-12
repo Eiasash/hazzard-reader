@@ -939,8 +939,9 @@ const retired=id=>RETIRED_IDS.has(currentId(id));
     }
     return newer;
   }
-  // The one answered rule: a recorded answer that still stands for the current wording. Counts, ticks and practice sets use it.
-  const answered=(q,answer)=>HazzardChanged.priorAnswer(q,answer)?.checked===true;
+  // The one answered rule: a recorded answer, also one given before the question was reworded (it still counts; the
+  // question itself opens blank, HazzardChanged.priorAnswer). Counts, ticks and practice sets use it.
+  const answered=(q,answer)=>{const a=HazzardChanged.priorAnswer(q,answer);return a?.checked===true||a?.olderVersion===true;};
   function shuffle(items){const result=[...items];for(let i=result.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[result[i],result[j]]=[result[j],result[i]]}return result;}
   const decisionGroups = [
     ['mcq-13a6c8cd041ebb025c0829f4', 'mcq-2a0e19fa9b6faf6858428b34'],
