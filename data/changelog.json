@@ -2,6 +2,13 @@
   "schema": 1,
   "releases": [
     {
+      "version": "v675",
+      "date": "2026-12-13",
+      "changes": [
+        "Bonus practice is now Next questions: after Today it gives you up to 30 questions you have never answered, in a mixed order; reviews stay under Overdue reviews · Clear them. Practice cards keep their name and count on one line."
+      ]
+    },
+    {
       "version": "v674",
       "date": "2026-12-12",
       "changes": [
