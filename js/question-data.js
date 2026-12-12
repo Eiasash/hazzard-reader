@@ -7,14 +7,16 @@ window.HazzardQuestionData = (() => {
     if(!r.ok)throw Object.assign(Error('Question data unavailable. Reconnect and try again.'),{network:true});
     try{return await r.json();}catch(error){throw Error('Question data could not be read. Reload the reader and try again.',{cause:error});}
   }
-  // Official records keep their imported metadata. Reader chapter placement is a separate bibliography-derived index.
-  function readerRows(path){
-    assignmentPromise ||= json('data/mcq/reader-chapters.json').catch(error=>{assignmentPromise=null;throw error});
-    return Promise.all([json(path),assignmentPromise]).then(([rows,assignments])=>rows.map(q=>{
-      const assignment=assignments[q.id];
-      return assignment?{...q,chapter:assignment[0],chapterTitle:assignment[1]}:q;
-    }));
-  }
+  // Official records keep their imported metadata. Reader chapter placement is a separate bibliography-derived index,
+  // put on every question row the reader loads (catalog, question chunks, past-paper sittings), so a row merged into the
+  // shared catalog never moves a question to another chapter's counts.
+  function assignments(){return assignmentPromise ||= json('data/mcq/reader-chapters.json').catch(error=>{assignmentPromise=null;throw error});}
+  function placed(rows,chapters){return rows.map(q=>{
+    const assignment=chapters[q.id];
+    return assignment?{...q,chapter:assignment[0],chapterTitle:assignment[1]}:q;
+  });}
+  function readerRows(path){return Promise.all([json(path),assignments()]).then(([rows,chapters])=>placed(rows,chapters));}
+  async function place(rows){return placed(rows,await assignments());}
   function catalog(){
     return catalogPromise ||= readerRows('data/mcq/catalog.json').then(items=>{
       byId=new Map(items.map(q=>[q.id,q]));
@@ -69,5 +71,5 @@ window.HazzardQuestionData = (() => {
     }).catch(e=>{searchTextPromise=null;throw e;});
   }
   async function full(){return hydrate(await catalog());}
-  return {catalog,hydrate,ready,full,loadSearchText};
+  return {catalog,hydrate,ready,full,loadSearchText,place};
 })();
