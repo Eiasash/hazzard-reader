@@ -195,9 +195,6 @@ body.statistics-open #readerViewport #statsViewport{padding-top:48px}
 .stats-basic-line a{display:inline-flex;align-items:center;min-height:44px}
 
 /* Compact bank controls: one action row and one scrollable filter row. */
-.mcq-flag-toast{display:flex;align-items:center;gap:8px;max-width:700px;margin-inline:auto;padding:8px 12px;border:1px solid var(--rule);border-radius:8px;background:var(--surface);color:var(--ink);box-shadow:0 3px 14px #0002;font:var(--type-label)/1.4 var(--ui)}
-.mcq-flag-toast>span{flex:1}
-.mcq-flag-toast>button{flex:none;min-width:44px;min-height:44px}
 
 /* Keep the bank focused on the question and its answer options. */
 .mcq-question-tools{display:inline-flex;flex:none;margin-inline-start:auto}

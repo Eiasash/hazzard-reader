@@ -171,7 +171,7 @@ window.HazzardMCQ = (() => {
     mountQuestionTools(page);
      const heading=page.querySelector('.mcq-topic-label,.sim-tools');
     if(heading){
-      heading.after(...page.querySelectorAll('.mcq-revision-status,.mcq-bad-status,.mcq-flag-toast'));
+      heading.after(...page.querySelectorAll('.mcq-revision-status,.mcq-bad-status'));
       const question=heading.closest('[data-bank-id]');
       if(question&&!page.querySelector('.review-session .review-progress')){
         const clock=page.querySelector('.paper-progress [data-mock-clock]');

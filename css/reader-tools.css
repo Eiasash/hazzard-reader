@@ -514,4 +514,4 @@ body #panel[open][data-primary="true"] > #highlightStorageStatus:not([hidden]) ~
 .backup-kept{margin-block:8px;padding:8px 10px;border:1px solid var(--rule);border-radius:12px}
 .backup-kept pre{white-space:pre-wrap;overflow-wrap:anywhere;font-size:var(--type-small);max-block-size:40vh;overflow:auto}
 
-:is(#markUndoToast,#savedTick,#readerNotice,#notebookLoadNotice,.mcq-revision-status,.mcq-bad-status,.mcq-flag-toast,[data-generated-status],#flashcardUndo){touch-action:pan-y pinch-zoom}
+:is(#markUndoToast,#savedTick,#readerNotice,#notebookLoadNotice,.mcq-revision-status,.mcq-bad-status,[data-generated-status],#flashcardUndo){touch-action:pan-y pinch-zoom}

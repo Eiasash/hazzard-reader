@@ -24,25 +24,21 @@ window.HazzardStats=(()=>{
   }
   function raw(key,valid,empty){try{return {ok:true,value:M().rawValue(key,valid,empty)};}catch{return {ok:false,value:null};}}
   function snapshot(){
-    const m=M(),answers=raw(m.KEY,m.validStore,()=>({version:1,answers:{}})),review=raw(HazzardReview.KEY,HazzardReview.valid,()=>({version:1,items:{},seed:null,settings:{size:30,at:0},batch:null,batchAt:0})),bad=raw(m.BAD_KEY,m.validBad,m.emptyBad),log=raw(m.LOG_KEY,m.validLog,m.emptyLog),settings=raw(m.SETTINGS_KEY,m.validSettings,()=>({version:1,includeStandout:false,shufflePastOptions:true,generatedSelected:true,drillSelected:true,at:0})),simulation=raw(HazzardExamAttempts.KEY,HazzardExamAttempts.valid,()=>({version:1,at:0,session:null,history:{}})),paper=raw(m.PAPER_KEY,v=>v===null||m.validPaper(v),()=>null),flags=raw(m.FLAGS_KEY,m.validFlags,()=>({version:1,flags:{},lawTopics:{ids:[],at:0}}));
+    const m=M(),answers=raw(m.KEY,m.validStore,()=>({version:1,answers:{}})),review=raw(HazzardReview.KEY,HazzardReview.valid,()=>({version:1,items:{},seed:null,settings:{size:30,at:0},batch:null,batchAt:0})),bad=raw(m.BAD_KEY,m.validBad,m.emptyBad),log=raw(m.LOG_KEY,m.validLog,m.emptyLog),settings=raw(m.SETTINGS_KEY,m.validSettings,()=>({version:1,includeStandout:false,shufflePastOptions:true,generatedSelected:true,drillSelected:true,at:0})),simulation=raw(HazzardExamAttempts.KEY,HazzardExamAttempts.valid,()=>({version:1,at:0,session:null,history:{}})),paper=raw(m.PAPER_KEY,v=>v===null||m.validPaper(v),()=>null);
     if(answers.ok)answers.value=m.currentAnswers(answers.value.answers);
     if(review.ok)review.value=HazzardReview.canonical(review.value).items;
     if(bad.ok)bad.value=m.mergeBad(m.emptyBad(),bad.value).items;
     if(log.ok)log.value=m.mergeLog(m.emptyLog(),log.value).items;
-    return {answers,review,bad,log,settings,simulation,paper,flags};
+    return {answers,review,bad,log,settings,simulation,paper};
   }
-  function flaggedInChapter(s,q,chapter){
-    const f=s.flags?.ok?s.flags.value.flags[q.id]:null;
-    return !!(f?.hidden&&f.scopes.includes('chapter:'+chapter));
-  }
-  // A chapter's questions: the ones it cites (or its Israeli law / Required articles collection), less those hidden from it.
+  // A chapter's questions: the ones it cites (or its Israeli law / Required articles collection).
   function inChapter(chKey,evidence,lawIds,articleIds){
     const ids=new Set((chKey==='law'&&lawIds?lawIds:chKey==='articles'&&articleIds?articleIds:HazzardEvidence.studyIds(evidence,chKey)).map(M().currentId));
     return q=>ids.has(q.id)||(chKey!=='law'&&chKey!=='articles'&&String(q.chapter)===chKey);
   }
   function chapterQuestions(pool,chKey,evidence,m,lawIds,articleIds){
     const member=inChapter(chKey,evidence,lawIds,articleIds);
-    return pool.filter(q=>member(q)&&!flaggedInChapter(m.s,q,chKey));
+    return pool.filter(member);
   }
   // Every official question that can be practised: the past-exam pool of Home's exam-track lines.
   const officialAvailable=m=>m.all.filter(q=>q.kind==='past'&&!M().excluded(q.id)&&m.eligible(q));
