@@ -2,6 +2,13 @@
   "schema": 1,
   "releases": [
     {
+      "version": "v652",
+      "date": "2026-12-12",
+      "changes": [
+        "Chapter summary opens the teaching passage, never the Test yourself list; questions hidden long ago show again everywhere; after Save file the Backup card says the download started."
+      ]
+    },
+    {
       "version": "v651",
       "date": "2026-12-12",
       "changes": [

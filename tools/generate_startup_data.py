@@ -75,6 +75,8 @@ def _extract_study_passages(src, manifest, toc_chapters, memory_aids, positions)
             continue
         md = (src / "chapters" / study_file).read_text(encoding="utf-8").replace("\r\n", "\n")
         body = re.split(r"\n##\s+Past-exam questions|\nPast-exam questions linked to this chapter", md, maxsplit=1)[0]
+        # "Test yourself" only links back to questions, so it is never a passage (findStudyTarget skips it too).
+        body = re.sub(r"\n## Test yourself[ \t]*\n.*?(?=\n## |\n<h2\b|\Z)", "\n", body, flags=re.S)
         qids = {positions[qid] for qid in re.findall(r"mcq-[a-f0-9]{24}", body) if qid in positions}
         pages = set()
         objs = set()

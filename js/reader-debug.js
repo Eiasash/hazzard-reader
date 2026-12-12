@@ -95,9 +95,6 @@
     for(const m of values(read('hazzard-answer-highlights-v1')?.items))qrows(m.questionId).forEach(r=>mark(r,m));
     for(const [id,entry] of Object.entries(read('hazzard-study-plan-v1')?.errors||{}))if(entry?.rule?.trim())qrows(id).forEach(r=>r.notes++);
     const flags=new Set();
-    for(const key of ['hazzard-mcq-flags-v1','hazzard-mcq-israeli-system-v1']){
-      for(const [id,f] of Object.entries(read(key)?.flags||{}))if(f.hidden)flags.add(id);
-    }
     for(const [id,f] of Object.entries(read('hazzard-mcq-bad-v1')?.items||{}))if(f.bad)flags.add(id);
     for(const f of read('hazzard-generated-flags-v1')||[])flags.add(f.id);
     flags.forEach(id=>qrows(id).forEach(r=>r.flags++));
