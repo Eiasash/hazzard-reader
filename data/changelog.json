@@ -2,6 +2,13 @@
   "schema": 1,
   "releases": [
     {
+      "version": "v660",
+      "date": "2026-12-12",
+      "changes": [
+        "Answer choices are clearer: a bold letter in a larger circle and the option at reading size; after answering, a larger tick on the right answer and a cross on a wrong pick, with your pick's letter filled; a crossed-out option is struck through whole. Past papers, timed tests and every question set show the same rows."
+      ]
+    },
+    {
       "version": "v659",
       "date": "2026-12-12",
       "changes": [

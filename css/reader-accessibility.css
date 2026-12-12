@@ -15,7 +15,7 @@
   }
   #abbrTip a {display:inline-block!important;min-block-size:var(--control-hit-height,44px)!important;vertical-align:middle;align-content:center;max-inline-size:100%}
   #tableViewer :is(button,[role="button"],a[href]) {min-inline-size:var(--control-hit-height,44px)!important}
-  :where(#chapterHeader button,#findBar button,#examBar button,#mcqViewport .mcq-cross,#markBar button,.zoom-bar button) {min-inline-size:44px!important}
+  :where(#chapterHeader button,#findBar button,#examBar button,#markBar button,.zoom-bar button) {min-inline-size:44px!important}
   :where(#chapterHeader,.chapter-heading:has(>button:not([hidden])),#bottomSlot #appTabs) {min-block-size:46px!important}
 }
 /* Painting a saved passage must preserve the original line boxes. */
@@ -53,7 +53,7 @@
 :where(button, input:not([type=checkbox],[type=radio]), select, [role=button]):not(.point-badge, [data-mark-key]) {
   min-block-size: 44px;
 }
-:is(.mcq-option, .mcq-cross, .mcq-filter-toggle, .mcq-confidence button, .mock-grade button,
+:is(.mcq-filter-toggle, .mcq-confidence button, .mock-grade button,
     .study-view-tabs button, .choice-chips button, .drug-index input, .drug-index select,
     #markBar button, .chapter-sort button, #appTabs button) {
   border-color: var(--control);
@@ -62,16 +62,15 @@
 :where(button, [role=button], select, input, summary, a):focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
 /* Focus rings show for keyboard navigation (Tab sets the flag; a tap clears it), never after a tap or a screen's own focus move. */
 html:not([data-keyboard-navigation]) :focus-visible:not(input, textarea), [tabindex="-1"]:focus { outline: none !important; }
-#chapterHeader button, .mcq-cross, #headerNotebook, #chapterInfoButton {
+#chapterHeader button, #headerNotebook, #chapterInfoButton {
   min-inline-size: 44px;
   min-block-size: 44px;
 }
 #bottomSlot #appTabs { grid-template-columns: repeat(4,minmax(0,1fr)); }
 #bottomSlot #appTabs button { min-height: 48px; font-size:var(--type-label); }
-#readerViewport .mcq-stem, .mcq-question .mcq-options .mcq-option {
+#readerViewport .mcq-stem {
   font:400 var(--body)/1.6 var(--reading);
 }
-.mcq-options[dir=ltr] .mcq-option, .mcq-options[dir=rtl] .mcq-option { direction: inherit; text-align: start; }
 #chapterCompanion { display: none; }
 #companionReopen { display: none; }
 .skip-link {
@@ -183,7 +182,7 @@ body:not(.reading-exam-links) #copy a.pg-integrated:has(~ .exam-count[data-case-
 #copy h1, .mcq-page h1, #desk h1, #panelTitle{ font-size:var(--type-title); }
 #copy h2, #copy.study-v2>h2, #chapterCompanion h2, .mcq-page h2 { font-size:var(--type-heading); }
 #copy h3, #copy.study-v2>h3, #copy h4, .law-lesson>h2 { font-size:var(--type-subhead); }
-#chapterRows .library-row>.chapter-name, .mcq-stem, .mcq-option, #flashcardFront { font-size:var(--type-body); }
+#chapterRows .library-row>.chapter-name, .mcq-stem, #flashcardFront { font-size:var(--type-body); }
 #bottomSlot #appTabs button, #bottomSlot #appTabs button span { font-size:var(--type-label); }
 
 #statsViewport .stats-donuts {
