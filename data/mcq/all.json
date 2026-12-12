@@ -32690,10 +32690,10 @@
     "id": "mcq-0d39df9d30c25db0caf64053",
     "sourceIndex": 500,
     "kind": "practice",
-    "q": "A 75-year-old man in rehabilitation after a stroke reports sadness, poor appetite, and low motivation over recent weeks. Which plan fits Hazzard's approach to antidepressant treatment?",
+    "q": "A 75-year-old man in rehabilitation after a stroke reports sadness, poor appetite, and low motivation over recent weeks. Which plan for antidepressant treatment is most appropriate?",
     "o": [
       "Choose the standard dose for his age and start him on it",
-      "Confirm major depression, then ask whether he wants an antidepressant",
+      "Confirm major depression, then ask if he wants a drug",
       "Offer an antidepressant for subsyndromal symptoms, starting low",
       "Recommend regular exercise as the treatment and review his mood"
     ],
@@ -32702,7 +32702,7 @@
       1
     ],
     "t": "Hazzard",
-    "explanation": "**Confirm major depression and patient preference before starting an antidepressant at a low dose.** Post-stroke sadness and poor appetite suggest depression, but diagnosis requires five or more symptoms over two weeks with impaired function. Antidepressants lack benefit in minor depression and carry risks of falls, SIADH, and mortality.\n\n**A. Standard dose for age.** No standard antidepressant dose exists for older adults because optimal dosing is individualized. Medication selection and dosing also wait until diagnosis and patient preference are established.\n**B. Confirm diagnosis and preference.** Hazzard's pathway confirms major depression first and then asks whether the patient wants medication (pp. 1014–1015).\n**C. Low dose for subsyndromal mood.** Antidepressants show no proven benefit for minor or subsyndromal depression at any dose.\n**D. Recommend regular exercise alone.** Recommending exercise alone skips confirming major depression and eliciting the patient's treatment preference.\n\nTrap: Stroke-related sadness suggests depression, yet medication waits until major depression is confirmed.",
+    "explanation": "**Antidepressants treat major depression, not minor or subsyndromal depression.** The dosing flowchart asks first whether this is major depression and then whether the patient wants an antidepressant; if so, start low and plan to titrate.\n\n**A. Standard dose for age.** There is no standard antidepressant dose, and treatment starts low.\n**B. Confirm major depression, then ask.** These are the two first steps of the flowchart.\n**C. Treat subsyndromal symptoms.** Antidepressants show no evidence of benefit for minor or subsyndromal depression.\n**D. Exercise as the treatment.** Exercise does not appear to treat depression, though it is worth recommending for health.\n\nReference · Hazzard 8e, pp. 1014–1015, Figure 65-4.",
     "ref": "Hazzard Ch 65 — MAJOR DEPRESSION",
     "images": [],
     "topic": 7,
@@ -32711,46 +32711,46 @@
     "chapterTitle": "Major Depression",
     "sourceType": "Hazzard practice",
     "sourceChecked": {
-      "release": "v349",
-      "route": "study-review",
+      "release": "v670",
+      "route": "source-review",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed.",
       "locator": "pp. 1014–1015, Figure 65-4",
       "outcome": "VERIFIED",
-      "changedAt": "2026-11-28T23:33:51+02:00"
+      "changedAt": "2026-12-12T22:38:22+02:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Standard dose for age.** No standard antidepressant dose exists for older adults because optimal dosing is individualized. Medication selection and dosing also wait until diagnosis and patient preference are established."
+          "body": ". Standard dose for age.** There is no standard antidepressant dose, and treatment starts low."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Confirm diagnosis and preference.** Hazzard's pathway confirms major depression first and then asks whether the patient wants medication (pp. 1014–1015)."
+          "body": ". Confirm major depression, then ask.** These are the two first steps of the flowchart."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Low dose for subsyndromal mood.** Antidepressants show no proven benefit for minor or subsyndromal depression at any dose."
+          "body": ". Treat subsyndromal symptoms.** Antidepressants show no evidence of benefit for minor or subsyndromal depression."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Recommend regular exercise alone.** Recommending exercise alone skips confirming major depression and eliciting the patient's treatment preference."
+          "body": ". Exercise as the treatment.** Exercise does not appear to treat depression, though it is worth recommending for health."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Confirm major depression and patient preference before starting an antidepressant at a low dose.** Post-stroke sadness and poor appetite suggest depression, but diagnosis requires five or more symptoms over two weeks with impaired function. Antidepressants lack benefit in minor depression and carry risks of falls, SIADH, and mortality.\n"
+        "text": "**Antidepressants treat major depression, not minor or subsyndromal depression.** The dosing flowchart asks first whether this is major depression and then whether the patient wants an antidepressant; if so, start low and plan to titrate.\n"
       },
       {
         "options": [
@@ -32773,7 +32773,7 @@
         ]
       },
       {
-        "text": "\nTrap: Stroke-related sadness suggests depression, yet medication waits until major depression is confirmed."
+        "text": "\nReference · Hazzard 8e, pp. 1014–1015, Figure 65-4."
       }
     ],
     "content_changed": true
@@ -44670,7 +44670,7 @@
     "id": "mcq-297d8fa36e34babe9751635b",
     "sourceIndex": 631,
     "kind": "practice",
-    "q": "An 82-year-old man with mild dementia, multiple medical comorbidities, and worsening major depression has not improved after initial management. Which specialty referral is best suited for this combined presentation according to Hazzard?",
+    "q": "An 82-year-old man with mild dementia, multiple medical comorbidities, and worsening major depression has not improved after initial management. Which specialty referral is best suited for this combined presentation?",
     "o": [
       "Geriatric psychiatry subspecialty consultation",
       "Neuropsychological testing for memory staging",
@@ -44682,7 +44682,7 @@
       0
     ],
     "t": "Hazzard",
-    "explanation": "**Worsening depression with cognitive impairment and medical complexity warrants geriatric psychiatry subspecialty referral.** Medication efficacy in dementia is uncertain while drug risks like falls, SIADH, and mortality rise. Combined psychiatric and geriatric expertise helps guide safe treatment when initial management fails.\n\n**A. Geriatric psychiatry subspecialty consultation.** Geriatric psychiatry addresses treatment failure alongside dementia and multiple medical comorbidities (pp. 1014, 1018–1019). General psychiatry can assist when subspecialists are scarce, though remission is never guaranteed.\n**B. Neuropsychological testing for memory.** Neuropsychological testing characterizes cognitive deficits but does not treat worsening depression. Active depression can also mimic cognitive decline and requires psychiatric management first.\n**C. Sleep medicine evaluation for fatigue.** Sleep evaluation targets primary sleep disorders rather than refractory major depression. Treating the worsening mood disorder takes priority over isolated fatigue testing.\n**D. Internal medicine medication review.** General internal medicine reviews medical drugs but lacks specialized psychiatric escalation options.\n\nTrap: Mild dementia makes cognitive testing tempting, yet worsening depression requires specialized psychiatric care.",
+    "explanation": "**When major depression is not improving or is worsening, a psychiatry consultation is considered; medically complex or cognitively impaired patients may be best suited for geriatric subspecialty care because of the risks of medications.**\n\n**A. Geriatric psychiatry.** Worsening depression with dementia and comorbidity fits subspecialty care.\n**B. Neuropsychological testing.** Staging memory does not treat the worsening depression.\n**C. Sleep medicine.** Fatigue is not the problem to be referred.\n**D. General internal medicine.** A medication review alone does not address treatment-resistant depression.\n\nReference · Hazzard 8e, pp. 1014, 1018–1019.",
     "ref": "Hazzard Ch 65 — MAJOR DEPRESSION",
     "images": [],
     "topic": 35,
@@ -44691,17 +44691,17 @@
     "chapterTitle": "Major Depression",
     "sourceType": "Hazzard practice",
     "sourceChecked": {
-      "release": "v365",
-      "route": "full-treatment-r1",
+      "release": "v670",
+      "route": "source-review",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed.",
-      "locator": "pp. 1014, 1018–1019",
+      "locator": "pp. 1018–1019; p. 1014",
       "outcome": "VERIFIED",
-      "changedAt": "2026-11-30T02:00:00+00:00"
+      "changedAt": "2026-12-12T22:38:22+02:00"
     },
     "content_changed": true,
     "explanationParts": [
       {
-        "text": "**Worsening depression with cognitive impairment and medical complexity warrants geriatric psychiatry subspecialty referral.** Medication efficacy in dementia is uncertain while drug risks like falls, SIADH, and mortality rise. Combined psychiatric and geriatric expertise helps guide safe treatment when initial management fails.\n"
+        "text": "**When major depression is not improving or is worsening, a psychiatry consultation is considered; medically complex or cognitively impaired patients may be best suited for geriatric subspecialty care because of the risks of medications.**\n"
       },
       {
         "options": [
@@ -44724,7 +44724,7 @@
         ]
       },
       {
-        "text": "\nTrap: Mild dementia makes cognitive testing tempting, yet worsening depression requires specialized psychiatric care."
+        "text": "\nReference · Hazzard 8e, pp. 1014, 1018–1019."
       }
     ],
     "optionRationales": [
@@ -44732,28 +44732,28 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Geriatric psychiatry subspecialty consultation.** Geriatric psychiatry addresses treatment failure alongside dementia and multiple medical comorbidities (pp. 1014, 1018–1019). General psychiatry can assist when subspecialists are scarce, though remission is never guaranteed."
+          "body": ". Geriatric psychiatry.** Worsening depression with dementia and comorbidity fits subspecialty care."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Neuropsychological testing for memory.** Neuropsychological testing characterizes cognitive deficits but does not treat worsening depression. Active depression can also mimic cognitive decline and requires psychiatric management first."
+          "body": ". Neuropsychological testing.** Staging memory does not treat the worsening depression."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Sleep medicine evaluation for fatigue.** Sleep evaluation targets primary sleep disorders rather than refractory major depression. Treating the worsening mood disorder takes priority over isolated fatigue testing."
+          "body": ". Sleep medicine.** Fatigue is not the problem to be referred."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Internal medicine medication review.** General internal medicine reviews medical drugs but lacks specialized psychiatric escalation options."
+          "body": ". General internal medicine.** A medication review alone does not address treatment-resistant depression."
         }
       ]
     ]
@@ -79154,19 +79154,19 @@
     "id": "mcq-b6e64b3fab0929e225111d7b",
     "sourceIndex": 1005,
     "kind": "practice",
-    "q": "A 79-year-old woman is diagnosed with major depression after evaluation of weight loss and withdrawal from social activities. She wishes to consider psychotherapy before starting medication. Which statement matches Hazzard?",
+    "q": "A 79-year-old woman is diagnosed with major depression after evaluation of weight loss and withdrawal from social activities. She wishes to consider psychotherapy before starting medication. Which statement about psychotherapy is correct?",
     "o": [
       "Effective psychotherapy trials generally required psychoanalysis over a year",
       "Structured CBT can produce lasting improvements in mood and coping skills",
       "In the largest trial, more older adults preferred medication over counseling",
-      "Lack of improvement should generally be judged only after a full course"
+      "Lack of improvement should be judged at the end of a full course"
     ],
     "c": 1,
     "accepted": [
       1
     ],
     "t": "Hazzard",
-    "explanation": "**Structured short-term CBT can produce lasting improvements in mood and coping skills.** Evidence-based psychotherapy protocols typically last up to three months with clear goals and active monitoring. If no improvement appears within one to two months, clinicians consider changing strategy.\n\n**A. Psychoanalysis over one year.** Effective geriatric psychotherapy trials used structured short-term protocols lasting roughly three months. Older adults do not require open-ended psychoanalysis over a year to benefit.\n**B. Structured CBT with lasting gains.** Cognitive behavioral and interpersonal therapies build lasting mood improvements and practical coping skills (p. 1014).\n**C. Majority preferred medication over counseling.** In the largest geriatric depression trial, 51% preferred counseling while 38% preferred antidepressants.\n**D. Judge response only after completion.** Clinicians assess treatment response during therapy rather than waiting for full completion. Lack of improvement after one to two months prompts switching to another approach.\n\nReference · Hazzard 8e, pp. 1012, 1014. Harrison 22e, p. 3667.",
+    "explanation": "**Psychotherapies such as cognitive behavioral and interpersonal therapy can produce lasting improvements in mood and coping skills.** Studied treatments were structured and short, about 3 months at most, with no need to be 'analyzed'.\n\n**A. Year of psychoanalysis.** Effective trials used structured, short-term interventions.\n**B. Structured CBT.** It can bring lasting improvement in mood and coping.\n**C. Medication preferred.** In the largest trial, 51% preferred counseling or psychotherapy and 38% medication.\n**D. Judge only after a full course.** Without improvement after about 1 or 2 months, that therapy may not be effective.\n\nReference · Hazzard 8e, pp. 1014–1015.",
     "ref": "Hazzard Ch 65 — MAJOR DEPRESSION",
     "images": [],
     "topic": 7,
@@ -79175,46 +79175,46 @@
     "chapterTitle": "Major Depression",
     "sourceType": "Hazzard practice",
     "sourceChecked": {
-      "release": "v365",
-      "route": "full-treatment-r1",
+      "release": "v670",
+      "route": "source-review",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed.",
-      "locator": "p. 1014",
+      "locator": "pp. 1014–1015",
       "outcome": "VERIFIED",
-      "changedAt": "2026-11-30T02:00:00+00:00"
+      "changedAt": "2026-12-12T22:38:22+02:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Psychoanalysis over one year.** Effective geriatric psychotherapy trials used structured short-term protocols lasting roughly three months. Older adults do not require open-ended psychoanalysis over a year to benefit."
+          "body": ". Year of psychoanalysis.** Effective trials used structured, short-term interventions."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Structured CBT with lasting gains.** Cognitive behavioral and interpersonal therapies build lasting mood improvements and practical coping skills (p. 1014)."
+          "body": ". Structured CBT.** It can bring lasting improvement in mood and coping."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Majority preferred medication over counseling.** In the largest geriatric depression trial, 51% preferred counseling while 38% preferred antidepressants."
+          "body": ". Medication preferred.** In the largest trial, 51% preferred counseling or psychotherapy and 38% medication."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Judge response only after completion.** Clinicians assess treatment response during therapy rather than waiting for full completion. Lack of improvement after one to two months prompts switching to another approach."
+          "body": ". Judge only after a full course.** Without improvement after about 1 or 2 months, that therapy may not be effective."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Structured short-term CBT can produce lasting improvements in mood and coping skills.** Evidence-based psychotherapy protocols typically last up to three months with clear goals and active monitoring. If no improvement appears within one to two months, clinicians consider changing strategy.\n"
+        "text": "**Psychotherapies such as cognitive behavioral and interpersonal therapy can produce lasting improvements in mood and coping skills.** Studied treatments were structured and short, about 3 months at most, with no need to be 'analyzed'.\n"
       },
       {
         "options": [
@@ -79237,7 +79237,7 @@
         ]
       },
       {
-        "text": "\nReference · Hazzard 8e, pp. 1012, 1014. Harrison 22e, p. 3667."
+        "text": "\nReference · Hazzard 8e, pp. 1014–1015."
       }
     ],
     "content_changed": true
@@ -83525,7 +83525,7 @@
     "id": "mcq-5e6a651aa59f280ac04bcc4e",
     "sourceIndex": 1053,
     "kind": "practice",
-    "q": "An older man with depression, social withdrawal, and weight loss says there is no point in going on. Before adjusting medication, which assessment does Hazzard recommend for every depressed older patient?",
+    "q": "An older man with depression, social withdrawal, and weight loss says there is no point in going on. Before adjusting medication, which assessment is required for every depressed older patient?",
     "o": [
       "Assessment of auditory memory, recall, and learning",
       "Assessment of suicidal thoughts, intent, and plans",
@@ -83537,7 +83537,7 @@
       1
     ],
     "t": "Hazzard",
-    "explanation": "**Every depressed older adult requires direct assessment of suicidal thoughts, intent, plans, and means.** Hopeless statements demand immediate exploration because older men face high suicide risk and rarely volunteer ideation unprompted. Identifying rehearsed plans and available lethal means uncovers urgent danger.\n\n**A. Auditory memory, recall, and learning.** Memory and learning tests evaluate cognitive decline rather than acute self-harm risk. Cognitive screening leaves an immediate safety threat unaddressed when hopelessness is voiced.\n**B. Suicidal thoughts, intent, and plans.** Direct questioning about suicidal thoughts, intent, plans, and lethal means is mandatory (pp. 1008, 1012–1013, 1017–1018). His expressed hopelessness makes immediate safety evaluation the priority before adjusting antidepressants.\n**C. Gait speed, balance, and strength.** Gait speed, balance, and strength assess physical frailty rather than psychiatric safety. Physical performance measures cannot screen for acute self-harm in a hopeless patient.\n**D. Respiratory function, airflow, and endurance.** Respiratory airflow and endurance tests evaluate cardiopulmonary capacity rather than depression safety. Pulmonology testing has no role as a universal safety check in depression.\n\nReference · Hazzard 8e, pp. 1008, 1013–1014, 1017–1018, Figure 65-3. Harrison 22e, p. 3665.",
+    "explanation": "**All depressed older patients should be assessed for suicide risk, at minimum suicidal thoughts, intent, plans and access to lethal means.** A statement that there is no point in going on is taken seriously.\n\n**A. Memory and learning.** Cognitive testing does not assess his immediate risk.\n**B. Suicidal thoughts, intent and plans.** This assessment is required for every depressed older patient.\n**C. Gait and strength.** Physical testing does not address his statement.\n**D. Respiratory function.** This is unrelated to the risk he expresses.\n\nReference · Hazzard 8e, pp. 1008, 1012–1013, 1018, Figure 65-3.",
     "ref": "Hazzard Ch 65 — MAJOR DEPRESSION",
     "images": [],
     "topic": 7,
@@ -83546,46 +83546,46 @@
     "chapterTitle": "Major Depression",
     "sourceType": "Hazzard practice",
     "sourceChecked": {
-      "release": "v558",
-      "route": "v556-h8-option-balance",
+      "release": "v670",
+      "route": "source-review",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed.",
-      "locator": "pp. 1008, 1012–1013, 1017–1018, Figure 65-3",
+      "locator": "p. 1008; pp. 1012–1013, Figure 65-3; p. 1018",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-09T01:00:00+02:00"
+      "changedAt": "2026-12-12T22:38:22+02:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Auditory memory, recall, and learning.** Memory and learning tests evaluate cognitive decline rather than acute self-harm risk. Cognitive screening leaves an immediate safety threat unaddressed when hopelessness is voiced."
+          "body": ". Memory and learning.** Cognitive testing does not assess his immediate risk."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Suicidal thoughts, intent, and plans.** Direct questioning about suicidal thoughts, intent, plans, and lethal means is mandatory (pp. 1008, 1012–1013, 1017–1018). His expressed hopelessness makes immediate safety evaluation the priority before adjusting antidepressants."
+          "body": ". Suicidal thoughts, intent and plans.** This assessment is required for every depressed older patient."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Gait speed, balance, and strength.** Gait speed, balance, and strength assess physical frailty rather than psychiatric safety. Physical performance measures cannot screen for acute self-harm in a hopeless patient."
+          "body": ". Gait and strength.** Physical testing does not address his statement."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Respiratory function, airflow, and endurance.** Respiratory airflow and endurance tests evaluate cardiopulmonary capacity rather than depression safety. Pulmonology testing has no role as a universal safety check in depression."
+          "body": ". Respiratory function.** This is unrelated to the risk he expresses."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Every depressed older adult requires direct assessment of suicidal thoughts, intent, plans, and means.** Hopeless statements demand immediate exploration because older men face high suicide risk and rarely volunteer ideation unprompted. Identifying rehearsed plans and available lethal means uncovers urgent danger.\n"
+        "text": "**All depressed older patients should be assessed for suicide risk, at minimum suicidal thoughts, intent, plans and access to lethal means.** A statement that there is no point in going on is taken seriously.\n"
       },
       {
         "options": [
@@ -83608,7 +83608,7 @@
         ]
       },
       {
-        "text": "\nReference · Hazzard 8e, pp. 1008, 1013–1014, 1017–1018, Figure 65-3. Harrison 22e, p. 3665."
+        "text": "\nReference · Hazzard 8e, pp. 1008, 1012–1013, 1018, Figure 65-3."
       }
     ],
     "content_changed": true
@@ -86648,10 +86648,10 @@
     "id": "mcq-a07f65732c4f66ff568008dc",
     "sourceIndex": 1087,
     "kind": "practice",
-    "q": "An 81-year-old assisted-living resident is hospitalized with failure to thrive. He has lost 7 kg in three months, has a BMI of 19, and is withdrawn and eating poorly. He has mild dementia, depression, and BPH and takes sertraline 50 mg and tamsulosin 0.4 mg. Albumin is 2.8 g/dL and prealbumin 12 mg/dL. His son lives abroad and his daughter visits monthly. A social worker suggests hospice assessment. Which next step does Hazzard support?",
+    "q": "An 81-year-old assisted-living resident is hospitalized with failure to thrive. He has lost 7 kg in three months, has a BMI of 19, and is withdrawn and eating poorly. He has mild dementia, depression, and BPH and takes sertraline 50 mg and tamsulosin 0.4 mg. Albumin is 2.8 g/dL and prealbumin 12 mg/dL. His son lives abroad and his daughter visits monthly. A social worker suggests hospice assessment. Which next step is most appropriate?",
     "o": [
       "Arrange hospice enrollment on the basis of weight loss and albumin",
-      "Refer to a geriatric mental health specialist for assessment",
+      "Refer to a geriatric mental health specialist",
       "Prescribe oral nutritional supplements and continue current care",
       "Start megestrol acetate to stimulate his appetite"
     ],
@@ -86660,7 +86660,7 @@
       1
     ],
     "t": "Hazzard",
-    "explanation": "**Refractory depression with mild dementia warrants referral to a geriatric mental health specialist.** Active depression frequently presents as weight loss, poor intake, and withdrawal rather than overt sadness. Because he is not improving on sertraline 50 mg, specialist reassessment addresses a treatable driver before considering hospice.\n\n**A. Arrange hospice for weight loss.** Hospice is end-of-life care, whereas active depression is a potentially treatable cause. Hospice enrollment skips optimizing psychiatric therapy in a patient worsening on sertraline.\n**B. Geriatric mental health specialist referral.** Depression with cognitive impairment failing sertraline is best evaluated by a geriatric specialist (pp. 1008, 1014, 1018–1019).\n**C. Nutritional supplements and current care.** Oral supplements support calories, yet continuing unchanged care leaves untreated depression unaddressed. Weight loss and low albumin will persist unless the underlying mood disorder improves.\n**D. Start megestrol acetate for appetite.** Megestrol acetate stimulates appetite nonspecifically without treating refractory major depression in dementia. Appetite stimulants also carry adverse risks like thromboembolism and fluid retention in older adults.\n\nTrap: Weight loss and low albumin look terminal, yet active depression drives his decline.",
+    "explanation": "**Depression erodes the motivation to meet basic needs such as food, and deficits in basic needs can be more visible than depressed mood.** Depression combined with cognitive impairment, not improving on treatment, may be best served by a geriatric mental health specialist.\n\n**A. Hospice.** Weight loss and low albumin may reflect untreated depression, which is treatable.\n**B. Geriatric mental health referral.** His depression with dementia is not responding and is driving the decline.\n**C. Supplements, current care.** Supplements leave the depression behind the poor intake untreated.\n**D. Megestrol.** An appetite drug does not treat the depression behind his withdrawal.\n\nReference · Hazzard 8e, pp. 1008, 1014, 1018–1019.",
     "ref": "Hazzard Ch 65 — MAJOR DEPRESSION",
     "images": [],
     "topic": 7,
@@ -86669,46 +86669,46 @@
     "chapterTitle": "Major Depression",
     "sourceType": "Hazzard practice",
     "sourceChecked": {
-      "release": "v393",
-      "route": "g4-audit",
+      "release": "v670",
+      "route": "source-review",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed.",
-      "locator": "pp. 1008, 1014, 1018–1019",
+      "locator": "p. 1008; p. 1014; pp. 1018–1019",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-02"
+      "changedAt": "2026-12-12T22:38:22+02:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Arrange hospice for weight loss.** Hospice is end-of-life care, whereas active depression is a potentially treatable cause. Hospice enrollment skips optimizing psychiatric therapy in a patient worsening on sertraline."
+          "body": ". Hospice.** Weight loss and low albumin may reflect untreated depression, which is treatable."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Geriatric mental health specialist referral.** Depression with cognitive impairment failing sertraline is best evaluated by a geriatric specialist (pp. 1008, 1014, 1018–1019)."
+          "body": ". Geriatric mental health referral.** His depression with dementia is not responding and is driving the decline."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Nutritional supplements and current care.** Oral supplements support calories, yet continuing unchanged care leaves untreated depression unaddressed. Weight loss and low albumin will persist unless the underlying mood disorder improves."
+          "body": ". Supplements, current care.** Supplements leave the depression behind the poor intake untreated."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Start megestrol acetate for appetite.** Megestrol acetate stimulates appetite nonspecifically without treating refractory major depression in dementia. Appetite stimulants also carry adverse risks like thromboembolism and fluid retention in older adults."
+          "body": ". Megestrol.** An appetite drug does not treat the depression behind his withdrawal."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Refractory depression with mild dementia warrants referral to a geriatric mental health specialist.** Active depression frequently presents as weight loss, poor intake, and withdrawal rather than overt sadness. Because he is not improving on sertraline 50 mg, specialist reassessment addresses a treatable driver before considering hospice.\n"
+        "text": "**Depression erodes the motivation to meet basic needs such as food, and deficits in basic needs can be more visible than depressed mood.** Depression combined with cognitive impairment, not improving on treatment, may be best served by a geriatric mental health specialist.\n"
       },
       {
         "options": [
@@ -86731,7 +86731,7 @@
         ]
       },
       {
-        "text": "\nTrap: Weight loss and low albumin look terminal, yet active depression drives his decline."
+        "text": "\nReference · Hazzard 8e, pp. 1008, 1014, 1018–1019."
       }
     ],
     "content_changed": true
@@ -98573,7 +98573,7 @@
     "o": [
       "Target a fixed minimum effective dose from published dosing tables",
       "Start at the full target dose and escalate quickly to hasten benefit",
-      "Titrate to individual response within limits of safety and interactions",
+      "Titrate to her own benefit within limits of safety and interactions",
       "Determine the required dose from age and body weight before starting"
     ],
     "c": 2,
@@ -98581,7 +98581,7 @@
       2
     ],
     "t": "Hazzard",
-    "explanation": "**Individual response guides antidepressant dosing, while safety, side effects, and interactions set ceilings.** Starting low and titrating slowly improves adherence in older adults without a fixed minimum effective target. Partial response calls for careful adjustment, balanced against tolerability and drug interactions at every step.\n\n**A. Fixed minimum table dose.** Dose-response studies show no fixed minimum effective dose for most antidepressants. Geriatric tables provide starting doses and safety ceilings rather than mandatory targets.\n**B. Full dose, rapid escalation.** Rapid escalation causes more side effects and lowers adherence in older adults. Fast titration would worsen adverse effects in a patient already experiencing them.\n**C. Response-guided safe titration.** Optimal dosing balances symptom improvement against tolerability, safety, and drug interactions (pp. 1014–1015). Clinicians adjust upward or downward based on individual response at each visit.\n**D. Age and weight formula.** Age and body weight do not dictate a fixed required antidepressant dose.\n\nReference · Hazzard 8e, pp. 929, 1012, 1015, Table 60-9. Harrison 22e, p. 3667. FDA prescribing information, citalopram (Celexa) and escitalopram.",
+    "explanation": "**There is no standard antidepressant dose: research does not support a minimum effective dose or a narrow therapeutic window.** The best dose is the one that works for that patient, with safety, side effects and interactions setting the maximum.\n\n**A. Fixed minimum dose.** No minimum effective dose has been shown.\n**B. Full dose, fast escalation.** Treatment starts low and titrates slowly.\n**C. Titrate to response within safety limits.** This is the principle.\n**D. Dose from age and weight.** The dose is not a number fixed in advance.\n\nReference · Hazzard 8e, p. 1015.",
     "ref": "Hazzard Ch 65 — MAJOR DEPRESSION",
     "images": [],
     "topic": 7,
@@ -98590,46 +98590,46 @@
     "chapterTitle": "Major Depression",
     "sourceType": "Hazzard practice",
     "sourceChecked": {
-      "release": "v365",
-      "route": "full-treatment-r1",
+      "release": "v670",
+      "route": "source-review",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed.",
-      "locator": "pp. 1014–1015",
+      "locator": "p. 1015",
       "outcome": "VERIFIED",
-      "changedAt": "2026-11-30T02:00:00+00:00"
+      "changedAt": "2026-12-12T22:38:22+02:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Fixed minimum table dose.** Dose-response studies show no fixed minimum effective dose for most antidepressants. Geriatric tables provide starting doses and safety ceilings rather than mandatory targets."
+          "body": ". Fixed minimum dose.** No minimum effective dose has been shown."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Full dose, rapid escalation.** Rapid escalation causes more side effects and lowers adherence in older adults. Fast titration would worsen adverse effects in a patient already experiencing them."
+          "body": ". Full dose, fast escalation.** Treatment starts low and titrates slowly."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Response-guided safe titration.** Optimal dosing balances symptom improvement against tolerability, safety, and drug interactions (pp. 1014–1015). Clinicians adjust upward or downward based on individual response at each visit."
+          "body": ". Titrate to response within safety limits.** This is the principle."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Age and weight formula.** Age and body weight do not dictate a fixed required antidepressant dose."
+          "body": ". Dose from age and weight.** The dose is not a number fixed in advance."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Individual response guides antidepressant dosing, while safety, side effects, and interactions set ceilings.** Starting low and titrating slowly improves adherence in older adults without a fixed minimum effective target. Partial response calls for careful adjustment, balanced against tolerability and drug interactions at every step.\n"
+        "text": "**There is no standard antidepressant dose: research does not support a minimum effective dose or a narrow therapeutic window.** The best dose is the one that works for that patient, with safety, side effects and interactions setting the maximum.\n"
       },
       {
         "options": [
@@ -98652,7 +98652,7 @@
         ]
       },
       {
-        "text": "\nReference · Hazzard 8e, pp. 929, 1012, 1015, Table 60-9. Harrison 22e, p. 3667. FDA prescribing information, citalopram (Celexa) and escitalopram."
+        "text": "\nReference · Hazzard 8e, p. 1015."
       }
     ],
     "content_changed": true
@@ -106031,7 +106031,7 @@
       2
     ],
     "t": "Hazzard",
-    "explanation": "**Taper an SSRI step-wise over 2 to 4 weeks rather than stopping abruptly.** Withdrawal symptoms such as dizziness, insomnia, and flu-like malaise are common after SSRI cessation and can mimic relapse. Because citalopram was started recently and causes falls, a few-week taper limits withdrawal without prolonging fall risk.\n\n**A. Abrupt discontinuation.** Stopping an SSRI abruptly triggers the most severe withdrawal symptoms.\n**B. Months-long taper.** Multi-month tapers apply to tricyclics or long-term users with stubborn withdrawal.\n**C. 2 to 4 week taper.** A few-week step-wise taper suits a recently started SSRI causing falls (pp. 1015–1016). Clinicians judge each step over 1 to 2 weeks for withdrawal or recurring symptoms.\n**D. Single fluoxetine dose.** Single-dose fluoxetine is a fallback when withdrawal persists despite long tapers. Fluoxetine's long half-life helps refractory cases rather than routine initial discontinuation.\n\nTrap: Abrupt cessation worsens withdrawal, whereas a multi-month taper needlessly prolongs fall risk.",
+    "explanation": "**Stopping many antidepressants, especially SSRIs and SNRIs, brings withdrawal effects such as dizziness, flu-like symptoms, insomnia and vivid dreams.** Most SSRIs, SNRIs and mirtazapine can be tapered over 2 to 4 weeks; tricyclics need several months.\n\n**A. Stop at once.** Relapse risk may be low, but stopping abruptly invites withdrawal effects.\n**B. Several months.** This is the taper for tricyclics.\n**C. 2 to 4 weeks.** This is the usual SSRI taper.\n**D. Single fluoxetine dose.** This is kept for withdrawal symptoms that persist even with a long taper.\n\nReference · Hazzard 8e, pp. 1015–1016.",
     "ref": "Hazzard Ch 65 — MAJOR DEPRESSION",
     "images": [],
     "topic": 4,
@@ -106040,46 +106040,46 @@
     "chapterTitle": "Major Depression",
     "sourceType": "Hazzard practice",
     "sourceChecked": {
-      "release": "v349",
-      "route": "study-review",
+      "release": "v670",
+      "route": "source-review",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed.",
       "locator": "pp. 1015–1016",
       "outcome": "VERIFIED",
-      "changedAt": "2026-11-28T23:33:51+02:00"
+      "changedAt": "2026-12-12T22:38:22+02:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Abrupt discontinuation.** Stopping an SSRI abruptly triggers the most severe withdrawal symptoms."
+          "body": ". Stop at once.** Relapse risk may be low, but stopping abruptly invites withdrawal effects."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Months-long taper.** Multi-month tapers apply to tricyclics or long-term users with stubborn withdrawal."
+          "body": ". Several months.** This is the taper for tricyclics."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". 2 to 4 week taper.** A few-week step-wise taper suits a recently started SSRI causing falls (pp. 1015–1016). Clinicians judge each step over 1 to 2 weeks for withdrawal or recurring symptoms."
+          "body": ". 2 to 4 weeks.** This is the usual SSRI taper."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Single fluoxetine dose.** Single-dose fluoxetine is a fallback when withdrawal persists despite long tapers. Fluoxetine's long half-life helps refractory cases rather than routine initial discontinuation."
+          "body": ". Single fluoxetine dose.** This is kept for withdrawal symptoms that persist even with a long taper."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Taper an SSRI step-wise over 2 to 4 weeks rather than stopping abruptly.** Withdrawal symptoms such as dizziness, insomnia, and flu-like malaise are common after SSRI cessation and can mimic relapse. Because citalopram was started recently and causes falls, a few-week taper limits withdrawal without prolonging fall risk.\n"
+        "text": "**Stopping many antidepressants, especially SSRIs and SNRIs, brings withdrawal effects such as dizziness, flu-like symptoms, insomnia and vivid dreams.** Most SSRIs, SNRIs and mirtazapine can be tapered over 2 to 4 weeks; tricyclics need several months.\n"
       },
       {
         "options": [
@@ -106102,7 +106102,7 @@
         ]
       },
       {
-        "text": "\nTrap: Abrupt cessation worsens withdrawal, whereas a multi-month taper needlessly prolongs fall risk."
+        "text": "\nReference · Hazzard 8e, pp. 1015–1016."
       }
     ],
     "content_changed": true
@@ -134259,7 +134259,7 @@
       0
     ],
     "t": "Hazzard",
-    "explanation": "**Assess depression together with cognition and function rather than deferring mood evaluation.** Depression, cognition, and function interact bidirectionally in older adults after mild head injury. Promptly identifying and treating late-life depression prevents avoidable disability and dementia-like cognitive decline.\n\n**A. Integrated mood and function assessment.** Integrated evaluation captures how depression, cognition, and functional decline reinforce each other (p. 1008). Treating depression early prevents missed mood symptoms from slowing recovery after head injury.\n**B. Mood screening after rehabilitation.** Deferring mood screening leaves treatable depression active during rehabilitation. Untreated depressive symptoms worsen disability and impair functional recovery after head injury.\n**C. Separate mood and cognitive pathways.** Separating mood from cognition risks misattributing depressive cognitive deficits to head injury.\n**D. Memory testing before functional review.** Focusing only on memory delays recognition of depression-related functional decline. Depression directly drives disability and should be evaluated alongside daily function.\n\nReference · Hazzard 8e, pp. 136, 1007–1008, Table 9-2. Harrison 22e, p. 3665.",
+    "explanation": "**Late-life depression is tied to disability, cognitive impairment and poorer health, and the relationship is likely bidirectional: depression worsens health and function, and impaired health and function deepen depression.** They are assessed together.\n\n**A. Integrated evaluation.** Mood, cognition and function are assessed together.\n**B. Function first, mood later.** Delaying mood screening leaves depression to worsen recovery.\n**C. Cognition first.** Cognition cannot be read correctly while depression goes unassessed.\n**D. Memory first, function at follow-up.** This splits what interacts.\n\nReference · Hazzard 8e, p. 1008.",
     "ref": "Hazzard Ch 65 — MAJOR DEPRESSION",
     "images": [],
     "topic": 7,
@@ -134268,46 +134268,46 @@
     "chapterTitle": "Major Depression",
     "sourceType": "Hazzard practice",
     "sourceChecked": {
-      "release": "v562",
-      "route": "v560-c18-option-balance",
+      "release": "v670",
+      "route": "source-review",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed.",
       "locator": "p. 1008",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-09T04:00:00+02:00"
+      "changedAt": "2026-12-12T22:38:22+02:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Integrated mood and function assessment.** Integrated evaluation captures how depression, cognition, and functional decline reinforce each other (p. 1008). Treating depression early prevents missed mood symptoms from slowing recovery after head injury."
+          "body": ". Integrated evaluation.** Mood, cognition and function are assessed together."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Mood screening after rehabilitation.** Deferring mood screening leaves treatable depression active during rehabilitation. Untreated depressive symptoms worsen disability and impair functional recovery after head injury."
+          "body": ". Function first, mood later.** Delaying mood screening leaves depression to worsen recovery."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Separate mood and cognitive pathways.** Separating mood from cognition risks misattributing depressive cognitive deficits to head injury."
+          "body": ". Cognition first.** Cognition cannot be read correctly while depression goes unassessed."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Memory testing before functional review.** Focusing only on memory delays recognition of depression-related functional decline. Depression directly drives disability and should be evaluated alongside daily function."
+          "body": ". Memory first, function at follow-up.** This splits what interacts."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Assess depression together with cognition and function rather than deferring mood evaluation.** Depression, cognition, and function interact bidirectionally in older adults after mild head injury. Promptly identifying and treating late-life depression prevents avoidable disability and dementia-like cognitive decline.\n"
+        "text": "**Late-life depression is tied to disability, cognitive impairment and poorer health, and the relationship is likely bidirectional: depression worsens health and function, and impaired health and function deepen depression.** They are assessed together.\n"
       },
       {
         "options": [
@@ -134330,7 +134330,7 @@
         ]
       },
       {
-        "text": "\nReference · Hazzard 8e, pp. 136, 1007–1008, Table 9-2. Harrison 22e, p. 3665."
+        "text": "\nReference · Hazzard 8e, p. 1008."
       }
     ],
     "content_changed": true
@@ -134903,7 +134903,7 @@
       2
     ],
     "t": "Hazzard",
-    "explanation": "**New symptoms during an antidepressant taper require evaluating withdrawal, limited efficacy, or symptom fluctuation.** Venlafaxine has a short half-life and often triggers discontinuation symptoms within days that resolve within two weeks. Separating withdrawal from relapse avoids unnecessary regimen changes and lets clinicians pause tapering briefly.\n\n**A. Assume relapse and restart maintenance.** Depressive relapse rarely appears immediately after reducing a venlafaxine dose. Restarting full maintenance without assessing discontinuation withdrawal risks unnecessary long-term drug exposure.\n**B. Diagnose lost efficacy and switch.** Transient symptoms during venlafaxine tapering do not prove lost antidepressant efficacy. Switching agents prematurely exposes an older adult to needless medication changes and side effects.\n**C. Evaluate withdrawal, efficacy, or fluctuation.** Clinicians must separate venlafaxine withdrawal from true relapse or natural symptom fluctuation (p. 1016). Evaluating the timing guides whether to pause tapering briefly until symptoms settle.\n**D. Presume aging and continue tapering.** Dismissing taper-emergent symptoms as aging overlooks reversible antidepressant withdrawal. Further dose reductions should wait until discontinuation symptoms resolve or become tolerable.\n\nReference · Hazzard 8e, pp. 929, 1007, 1015–1016, Table 60-9. Harrison 22e, p. 3667. NICE NG222 2022.",
+    "explanation": "**During an antidepressant taper, symptoms are reassessed and judged as withdrawal, lack of efficacy or natural fluctuation.** Withdrawal can feel like the illness returning, and mistaking it for relapse leads to unnecessary treatment.\n\n**A. Assume relapse.** Withdrawal effects can mimic relapse.\n**B. Lost efficacy.** This is one possibility, not a conclusion.\n**C. Evaluate all three.** Withdrawal, limited efficacy and fluctuation are weighed.\n**D. Ignore the symptoms.** Symptoms are assessed throughout the taper.\n\nReference · Hazzard 8e, p. 1016.",
     "ref": "Hazzard Ch 65 — MAJOR DEPRESSION",
     "images": [],
     "topic": 7,
@@ -134912,46 +134912,46 @@
     "chapterTitle": "Major Depression",
     "sourceType": "Hazzard practice",
     "sourceChecked": {
-      "release": "v558",
-      "route": "v556-h8-option-balance",
+      "release": "v670",
+      "route": "source-review",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed.",
       "locator": "p. 1016",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-09T01:00:00+02:00"
+      "changedAt": "2026-12-12T22:38:22+02:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Assume relapse and restart maintenance.** Depressive relapse rarely appears immediately after reducing a venlafaxine dose. Restarting full maintenance without assessing discontinuation withdrawal risks unnecessary long-term drug exposure."
+          "body": ". Assume relapse.** Withdrawal effects can mimic relapse."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Diagnose lost efficacy and switch.** Transient symptoms during venlafaxine tapering do not prove lost antidepressant efficacy. Switching agents prematurely exposes an older adult to needless medication changes and side effects."
+          "body": ". Lost efficacy.** This is one possibility, not a conclusion."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Evaluate withdrawal, efficacy, or fluctuation.** Clinicians must separate venlafaxine withdrawal from true relapse or natural symptom fluctuation (p. 1016). Evaluating the timing guides whether to pause tapering briefly until symptoms settle."
+          "body": ". Evaluate all three.** Withdrawal, limited efficacy and fluctuation are weighed."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Presume aging and continue tapering.** Dismissing taper-emergent symptoms as aging overlooks reversible antidepressant withdrawal. Further dose reductions should wait until discontinuation symptoms resolve or become tolerable."
+          "body": ". Ignore the symptoms.** Symptoms are assessed throughout the taper."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**New symptoms during an antidepressant taper require evaluating withdrawal, limited efficacy, or symptom fluctuation.** Venlafaxine has a short half-life and often triggers discontinuation symptoms within days that resolve within two weeks. Separating withdrawal from relapse avoids unnecessary regimen changes and lets clinicians pause tapering briefly.\n"
+        "text": "**During an antidepressant taper, symptoms are reassessed and judged as withdrawal, lack of efficacy or natural fluctuation.** Withdrawal can feel like the illness returning, and mistaking it for relapse leads to unnecessary treatment.\n"
       },
       {
         "options": [
@@ -134974,7 +134974,7 @@
         ]
       },
       {
-        "text": "\nReference · Hazzard 8e, pp. 929, 1007, 1015–1016, Table 60-9. Harrison 22e, p. 3667. NICE NG222 2022."
+        "text": "\nReference · Hazzard 8e, p. 1016."
       }
     ],
     "content_changed": true
@@ -135257,7 +135257,7 @@
     "id": "mcq-85986952168024a2fc642cbe",
     "sourceIndex": 1615,
     "kind": "practice",
-    "q": "An 82-year-old man with mild dementia and treated depression has acquired a firearm for protection. His wife recently found him looking sad while holding the loaded gun. He denies suicidal thoughts and says he was checking the weapon. Alongside immediate suicide-risk assessment, which step does Hazzard emphasize to lower immediate risk?",
+    "q": "An 82-year-old man with mild dementia and treated depression has acquired a firearm for protection. His wife recently found him looking sad while holding the loaded gun. He denies suicidal thoughts and says he was checking the weapon. Alongside immediate suicide-risk assessment, which step most lowers immediate risk?",
     "o": [
       "Increase his sertraline dose and schedule a follow-up visit in two weeks",
       "Arrange a routine outpatient psychiatry referral for medication review",
@@ -135269,7 +135269,7 @@
       3
     ],
     "t": "Hazzard",
-    "explanation": "**Enlisting supportive family members to remove a firearm lowers immediate suicide risk.** Observed behavior with a loaded gun carries high risk even when a patient denies suicidal ideation. Clinicians should involve trusted relatives like his wife to remove lethal means and assess need for urgent care.\n\n**A. Increase sertraline and recheck soon.** Raising sertraline takes weeks to work while leaving the loaded firearm within reach.\n**B. Arrange routine outpatient psychiatry referral.** Routine outpatient psychiatry scheduling leaves a loaded firearm in the home during delay. High suicide risk demands immediate intervention or emergency evaluation rather than routine referral.\n**C. Document denial and review later.** Patients often withhold suicidal thoughts, so denial does not cancel observed gun behavior. Documentation alone leaves a high-risk patient with mild dementia near a loaded weapon.\n**D. Involve family to remove firearm.** Contacting supportive relatives helps alert caregivers and remove firearm access immediately (pp. 1013, 1017–1018). His wife can immediately help secure or remove the loaded weapon.\n\nReference · Hazzard 8e, pp. 1013–1014, 1017–1018, Figure 65-3, Table 65-1. Harrison 22e, p. 3665.",
+    "explanation": "**When a firearm or other means is at hand, removing it can decrease immediate risk; this may mean contacting someone in the patient's life to alert them and help remove access.** Asking whether a patient owns a gun is an important safety check.\n\n**A. More sertraline.** Antidepressants take weeks and do not remove the means.\n**B. Routine referral.** A routine referral leaves the loaded gun in place.\n**C. Document the denial.** Denial does not remove the risk shown by his behavior.\n**D. Family removes the firearm.** This directly lowers the immediate risk.\n\nReference · Hazzard 8e, pp. 1013, 1018, Figure 65-3.",
     "ref": "Hazzard Ch 65 — MAJOR DEPRESSION",
     "images": [],
     "topic": 7,
@@ -135278,46 +135278,46 @@
     "chapterTitle": "Major Depression",
     "sourceType": "Hazzard practice",
     "sourceChecked": {
-      "release": "v365",
-      "route": "full-treatment-r1",
+      "release": "v670",
+      "route": "source-review",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed.",
-      "locator": "pp. 1013, 1017–1018, Figure 65-3",
+      "locator": "p. 1018",
       "outcome": "VERIFIED",
-      "changedAt": "2026-11-30T02:00:00+00:00"
+      "changedAt": "2026-12-12T22:38:22+02:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Increase sertraline and recheck soon.** Raising sertraline takes weeks to work while leaving the loaded firearm within reach."
+          "body": ". More sertraline.** Antidepressants take weeks and do not remove the means."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Arrange routine outpatient psychiatry referral.** Routine outpatient psychiatry scheduling leaves a loaded firearm in the home during delay. High suicide risk demands immediate intervention or emergency evaluation rather than routine referral."
+          "body": ". Routine referral.** A routine referral leaves the loaded gun in place."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Document denial and review later.** Patients often withhold suicidal thoughts, so denial does not cancel observed gun behavior. Documentation alone leaves a high-risk patient with mild dementia near a loaded weapon."
+          "body": ". Document the denial.** Denial does not remove the risk shown by his behavior."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Involve family to remove firearm.** Contacting supportive relatives helps alert caregivers and remove firearm access immediately (pp. 1013, 1017–1018). His wife can immediately help secure or remove the loaded weapon."
+          "body": ". Family removes the firearm.** This directly lowers the immediate risk."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Enlisting supportive family members to remove a firearm lowers immediate suicide risk.** Observed behavior with a loaded gun carries high risk even when a patient denies suicidal ideation. Clinicians should involve trusted relatives like his wife to remove lethal means and assess need for urgent care.\n"
+        "text": "**When a firearm or other means is at hand, removing it can decrease immediate risk; this may mean contacting someone in the patient's life to alert them and help remove access.** Asking whether a patient owns a gun is an important safety check.\n"
       },
       {
         "options": [
@@ -135340,7 +135340,7 @@
         ]
       },
       {
-        "text": "\nReference · Hazzard 8e, pp. 1013–1014, 1017–1018, Figure 65-3, Table 65-1. Harrison 22e, p. 3665."
+        "text": "\nReference · Hazzard 8e, pp. 1013, 1018, Figure 65-3."
       }
     ],
     "content_changed": true
@@ -135718,7 +135718,7 @@
     "id": "mcq-db35f41289e8ea16b14f500e",
     "sourceIndex": 1620,
     "kind": "practice",
-    "q": "An 83-year-old woman with diabetes and hypertension improved after escitalopram treatment for major depression. She now reports falls and cognitive symptoms, and medication review raises concern about adverse effects. After reassessing benefits and risks, she and her clinician decide to stop escitalopram. Which plan follows Hazzard?",
+    "q": "An 83-year-old woman with diabetes and hypertension improved after escitalopram treatment for major depression. She now reports falls and cognitive symptoms, and medication review raises concern about adverse effects. After reassessing benefits and risks, she and her clinician decide to stop escitalopram. Which plan is appropriate?",
     "o": [
       "Stop abruptly, since SSRI withdrawal effects are uncommon",
       "Taper over several months, as for tricyclics",
@@ -135730,7 +135730,7 @@
       3
     ],
     "t": "Hazzard",
-    "explanation": "**Stop an SSRI by step-wise tapering rather than abruptly, while monitoring for withdrawal.** Escitalopram withdrawal causes dizziness, insomnia, or mood shifts that can mimic depressive relapse. A 2 to 4 week taper minimizes withdrawal without prolonging falls or cognitive side effects.\n\n**A. Abrupt discontinuation.** SSRI withdrawal effects are common and become most severe after abrupt cessation.\n**B. Months-long tricyclic schedule.** Multi-month tapers belong to tricyclics or long-term users with persistent withdrawal. Continuing escitalopram for months needlessly prolongs falls and cognitive adverse effects.\n**C. Single fluoxetine substitution.** Single-dose 20 mg fluoxetine is reserved for stubborn withdrawal during long tapers.\n**D. 2 to 4 week SSRI taper.** Step-wise reduction over 2 to 4 weeks matches standard SSRI discontinuation (pp. 1015–1016). Clinicians assess each proportional dose drop over 1 to 2 weeks.\n\nReference · Hazzard 8e, pp. 1012, 1015–1016. Harrison 22e, p. 3667. NICE NG222 2022.",
+    "explanation": "**Most SSRIs, SNRIs and mirtazapine can be tapered over 2 to 4 weeks, while tricyclics require several months.** A single 20 mg dose of fluoxetine is kept for withdrawal symptoms that occur even with a long taper.\n\n**A. Stop abruptly.** Withdrawal effects are common with SSRIs.\n**B. Several months.** This is the tricyclic taper.\n**C. Single fluoxetine dose.** This is kept for persistent withdrawal symptoms.\n**D. 2 to 4 weeks.** This is the SSRI taper.\n\nReference · Hazzard 8e, pp. 1015–1016.",
     "ref": "Hazzard Ch 65 — MAJOR DEPRESSION",
     "images": [],
     "topic": 7,
@@ -135739,46 +135739,46 @@
     "chapterTitle": "Major Depression",
     "sourceType": "Hazzard practice",
     "sourceChecked": {
-      "release": "v349",
-      "route": "study-review",
+      "release": "v670",
+      "route": "source-review",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed.",
-      "locator": "pp. 1015–1016",
+      "locator": "p. 1016",
       "outcome": "VERIFIED",
-      "changedAt": "2026-11-28T23:33:51+02:00"
+      "changedAt": "2026-12-12T22:38:22+02:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Abrupt discontinuation.** SSRI withdrawal effects are common and become most severe after abrupt cessation."
+          "body": ". Stop abruptly.** Withdrawal effects are common with SSRIs."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Months-long tricyclic schedule.** Multi-month tapers belong to tricyclics or long-term users with persistent withdrawal. Continuing escitalopram for months needlessly prolongs falls and cognitive adverse effects."
+          "body": ". Several months.** This is the tricyclic taper."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Single fluoxetine substitution.** Single-dose 20 mg fluoxetine is reserved for stubborn withdrawal during long tapers."
+          "body": ". Single fluoxetine dose.** This is kept for persistent withdrawal symptoms."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". 2 to 4 week SSRI taper.** Step-wise reduction over 2 to 4 weeks matches standard SSRI discontinuation (pp. 1015–1016). Clinicians assess each proportional dose drop over 1 to 2 weeks."
+          "body": ". 2 to 4 weeks.** This is the SSRI taper."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Stop an SSRI by step-wise tapering rather than abruptly, while monitoring for withdrawal.** Escitalopram withdrawal causes dizziness, insomnia, or mood shifts that can mimic depressive relapse. A 2 to 4 week taper minimizes withdrawal without prolonging falls or cognitive side effects.\n"
+        "text": "**Most SSRIs, SNRIs and mirtazapine can be tapered over 2 to 4 weeks, while tricyclics require several months.** A single 20 mg dose of fluoxetine is kept for withdrawal symptoms that occur even with a long taper.\n"
       },
       {
         "options": [
@@ -135801,7 +135801,7 @@
         ]
       },
       {
-        "text": "\nReference · Hazzard 8e, pp. 1012, 1015–1016. Harrison 22e, p. 3667. NICE NG222 2022."
+        "text": "\nReference · Hazzard 8e, pp. 1015–1016."
       }
     ],
     "content_changed": true
@@ -135902,19 +135902,19 @@
     "id": "mcq-32dcdaa3fb20b8370e0e5930",
     "sourceIndex": 1622,
     "kind": "practice",
-    "q": "A 72-year-old woman has severe depression, reduced food intake and function, and limited response to several medication trials. Electroconvulsive therapy (ECT) is being considered. Which information is consistent with Hazzard?",
+    "q": "A 72-year-old woman has severe depression, reduced food intake and function, and limited response to several medication trials. Electroconvulsive therapy (ECT) is being considered. Which statement about ECT is correct?",
     "o": [
       "Older adults tend to respond less well than younger patients",
       "Trials have found medication more effective than this treatment",
       "Its initial benefits remain durable without maintenance treatment",
-      "It warrants early consideration after limited medication response"
+      "It is an early option rather than a last resort"
     ],
     "c": 3,
     "accepted": [
       3
     ],
     "t": "Hazzard",
-    "explanation": "**ECT warrants early consideration in severe depression after limited response to medication.** Poor oral intake and declining function heighten the need for a rapid response, and older patients respond particularly well. Maintenance treatment is often needed later because initial ECT benefits tend to decay over time.\n\n**A. Older adults respond less well.** Older patients respond to ECT even better than younger adults do. Age prompts discussion of transient cognitive risk rather than expecting poorer efficacy.\n**B. Medication outperforms electroconvulsive therapy.** No trial has found antidepressant medications more effective than ECT. In severe depression, ECT achieves higher response rates than any medication comparison.\n**C. Initial benefits remain permanently durable.** Initial ECT benefits often fade over time even with concurrent medication. Maintenance ECT, medication, or psychotherapy is frequently required after acute response to prevent relapse.\n**D. Early consideration after limited response.** Severe depression with poor oral intake after failed drug trials favors early ECT (p. 1014).\n\nReference · Hazzard 8e, p. 1014. Harrison 22e, p. 3667. NICE NG222 2022.",
+    "explanation": "**ECT remains by far the most effective treatment for depression, with response over 80% and remission over 60% in most studies; older patients respond even better than younger adults.** It should be considered early for severe or psychotic depression and after limited medication response.\n\n**A. Older adults respond less.** They seem to respond better.\n**B. Medication more effective.** No trial has found medication more effective than ECT.\n**C. Durable without maintenance.** Benefits decay over time, and maintenance ECT is sometimes needed.\n**D. Early consideration.** ECT is an early option after limited medication response.\n\nReference · Hazzard 8e, p. 1014.",
     "ref": "Hazzard Ch 65 — MAJOR DEPRESSION",
     "images": [],
     "topic": 7,
@@ -135923,46 +135923,46 @@
     "chapterTitle": "Major Depression",
     "sourceType": "Hazzard practice",
     "sourceChecked": {
-      "release": "v435",
-      "route": "section-I-recheck",
+      "release": "v670",
+      "route": "source-review",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed.",
       "locator": "p. 1014",
       "outcome": "VERIFIED",
-      "changedAt": "2026-10-11T17:02:00.731168+03:00"
+      "changedAt": "2026-12-12T22:38:22+02:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Older adults respond less well.** Older patients respond to ECT even better than younger adults do. Age prompts discussion of transient cognitive risk rather than expecting poorer efficacy."
+          "body": ". Older adults respond less.** They seem to respond better."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Medication outperforms electroconvulsive therapy.** No trial has found antidepressant medications more effective than ECT. In severe depression, ECT achieves higher response rates than any medication comparison."
+          "body": ". Medication more effective.** No trial has found medication more effective than ECT."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Initial benefits remain permanently durable.** Initial ECT benefits often fade over time even with concurrent medication. Maintenance ECT, medication, or psychotherapy is frequently required after acute response to prevent relapse."
+          "body": ". Durable without maintenance.** Benefits decay over time, and maintenance ECT is sometimes needed."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Early consideration after limited response.** Severe depression with poor oral intake after failed drug trials favors early ECT (p. 1014)."
+          "body": ". Early consideration.** ECT is an early option after limited medication response."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**ECT warrants early consideration in severe depression after limited response to medication.** Poor oral intake and declining function heighten the need for a rapid response, and older patients respond particularly well. Maintenance treatment is often needed later because initial ECT benefits tend to decay over time.\n"
+        "text": "**ECT remains by far the most effective treatment for depression, with response over 80% and remission over 60% in most studies; older patients respond even better than younger adults.** It should be considered early for severe or psychotic depression and after limited medication response.\n"
       },
       {
         "options": [
@@ -135985,15 +135985,16 @@
         ]
       },
       {
-        "text": "\nReference · Hazzard 8e, p. 1014. Harrison 22e, p. 3667. NICE NG222 2022."
+        "text": "\nReference · Hazzard 8e, p. 1014."
       }
-    ]
+    ],
+    "content_changed": true
   },
   {
     "id": "mcq-782d8b9278c74d4866e31ebb",
     "sourceIndex": 1623,
     "kind": "practice",
-    "q": "A 78-year-old man is diagnosed with major depression. After discussion, he chooses medication, and sertraline is selected. Which principle for initiation and follow-up agrees with Hazzard?",
+    "q": "A 78-year-old man is diagnosed with major depression. After discussion, he chooses medication, and sertraline is selected. Which principle for initiation and follow-up is appropriate?",
     "o": [
       "Start low, titrate to individual response, and ask routinely about adverse effects",
       "Start at target dosing, keep fixed doses, and await spontaneous adverse-effect reports",
@@ -136005,7 +136006,7 @@
       0
     ],
     "t": "Hazzard",
-    "explanation": "**Start sertraline low, titrate to individual response, and ask routinely about adverse effects.** Gradual titration over several visits improves adherence and limits side effects because no uniform target dose fits all older adults. Actively querying tolerability uncovers hidden issues such as sexual dysfunction before silent discontinuation.\n\n**A. Start low, titrate, ask routinely.** Starting sertraline low and titrating to individual response improves adherence and tolerability (p. 1015). Routine side-effect questions uncover hidden concerns like sexual dysfunction before patients stop therapy.\n**B. Start target dose, await reports.** Starting at target dosing increases early side effects and lowers treatment adherence. Waiting for spontaneous complaints misses undisclosed adverse effects that drive silent discontinuation.\n**C. Advance on schedule to target.** Antidepressant dosing has no uniform target because the best dose is individualized. Scheduled escalation delays tolerability checks and ignores variable sensitivity among older adults.\n**D. Low start, uniform target dose.** Aiming for a uniform target dose ignores individual drug sensitivity in older adults.\n\nReference · Hazzard 8e, pp. 929, 1014–1015, Table 60-9, Figure 65-4. Harrison 22e, pp. 3659, 3667, Table 463-1.",
+    "explanation": "**Antidepressants are started low and titrated to the patient's response, since there is no standard dose.** Patients may not report side effects such as sexual dysfunction unless asked, so they are asked routinely.\n\n**A. Start low, titrate, ask about side effects.** This is the principle.\n**B. Target dose, wait for reports.** Treatment starts low, and side effects often go unreported.\n**C. Uniform dose on schedule.** There is no uniform dose.\n**D. Start low, uniform target, infer tolerability.** No uniform target exists, and silence does not mean tolerance.\n\nReference · Hazzard 8e, p. 1015, Figure 65-4.",
     "ref": "Hazzard Ch 65 — MAJOR DEPRESSION",
     "images": [],
     "topic": 7,
@@ -136014,46 +136015,46 @@
     "chapterTitle": "Major Depression",
     "sourceType": "Hazzard practice",
     "sourceChecked": {
-      "release": "v558",
-      "route": "v556-h8-option-balance",
+      "release": "v670",
+      "route": "source-review",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed.",
-      "locator": "p. 1015",
+      "locator": "p. 1015, Figure 65-4",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-09T01:00:00+02:00"
+      "changedAt": "2026-12-12T22:38:22+02:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Start low, titrate, ask routinely.** Starting sertraline low and titrating to individual response improves adherence and tolerability (p. 1015). Routine side-effect questions uncover hidden concerns like sexual dysfunction before patients stop therapy."
+          "body": ". Start low, titrate, ask about side effects.** This is the principle."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Start target dose, await reports.** Starting at target dosing increases early side effects and lowers treatment adherence. Waiting for spontaneous complaints misses undisclosed adverse effects that drive silent discontinuation."
+          "body": ". Target dose, wait for reports.** Treatment starts low, and side effects often go unreported."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Advance on schedule to target.** Antidepressant dosing has no uniform target because the best dose is individualized. Scheduled escalation delays tolerability checks and ignores variable sensitivity among older adults."
+          "body": ". Uniform dose on schedule.** There is no uniform dose."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Low start, uniform target dose.** Aiming for a uniform target dose ignores individual drug sensitivity in older adults."
+          "body": ". Start low, uniform target, infer tolerability.** No uniform target exists, and silence does not mean tolerance."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Start sertraline low, titrate to individual response, and ask routinely about adverse effects.** Gradual titration over several visits improves adherence and limits side effects because no uniform target dose fits all older adults. Actively querying tolerability uncovers hidden issues such as sexual dysfunction before silent discontinuation.\n"
+        "text": "**Antidepressants are started low and titrated to the patient's response, since there is no standard dose.** Patients may not report side effects such as sexual dysfunction unless asked, so they are asked routinely.\n"
       },
       {
         "options": [
@@ -136076,7 +136077,7 @@
         ]
       },
       {
-        "text": "\nReference · Hazzard 8e, pp. 929, 1014–1015, Table 60-9, Figure 65-4. Harrison 22e, pp. 3659, 3667, Table 463-1."
+        "text": "\nReference · Hazzard 8e, p. 1015, Figure 65-4."
       }
     ],
     "content_changed": true
@@ -136648,7 +136649,7 @@
       0
     ],
     "t": "Hazzard",
-    "explanation": "**A stated wish to die demands immediate evaluation of suicidal thoughts, intent, plans, and means.** Depressive symptoms are common after hip fracture and worsen rehabilitation recovery when missed. Clinicians ask directly about self-harm during this visit before completing the rest of the workup.\n\n**A. Suicidal thoughts, intent, plans, means.** Suicidal thoughts, intent, plans, and access to means are the four minimum safety checks (pp. 1008, 1013, 1017–1018).\n**B. Appetite, weight, sleep, protein intake.** Poor nutritional intake may reflect depression, yet it does not measure immediate self-harm risk.\n**C. Pain, motion, strength, rehabilitation participation.** Uncontrolled pain contributes to suicidal thoughts, so analgesia runs alongside immediate safety assessment.\n**D. Memory, orientation, function, family dependence.** Cognitive and functional evaluation explains slow fracture recovery after acute safety is assured.\n\nReference · Hazzard 8e, pp. 799–800, 1008, 1013, 1017–1018, Figure 65-3. Harrison 22e, p. 3665.",
+    "explanation": "**A wish to die is taken seriously and assessed at once: suicidal thoughts, intent, plans and access to lethal means.** Whether a plan has formed is the most important point.\n\n**A. Thoughts, intent, plans, means.** These are assessed immediately.\n**B. Appetite and sleep.** These matter, but not before her safety.\n**C. Pain and rehabilitation.** These do not address her statement.\n**D. Memory and dependence.** These do not address her immediate risk.\n\nReference · Hazzard 8e, pp. 1008, 1013, 1018, Figure 65-3.",
     "ref": "Hazzard Ch 65 — MAJOR DEPRESSION",
     "images": [],
     "topic": 7,
@@ -136657,46 +136658,46 @@
     "chapterTitle": "Major Depression",
     "sourceType": "Hazzard practice",
     "sourceChecked": {
-      "release": "v365",
-      "route": "full-treatment-r1",
+      "release": "v670",
+      "route": "source-review",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed.",
-      "locator": "pp. 1008, 1013, 1017–1018, Figure 65-3",
+      "locator": "p. 1008; p. 1018; Figure 65-3",
       "outcome": "VERIFIED",
-      "changedAt": "2026-11-30T02:00:00+00:00"
+      "changedAt": "2026-12-12T22:38:22+02:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Suicidal thoughts, intent, plans, means.** Suicidal thoughts, intent, plans, and access to means are the four minimum safety checks (pp. 1008, 1013, 1017–1018)."
+          "body": ". Thoughts, intent, plans, means.** These are assessed immediately."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Appetite, weight, sleep, protein intake.** Poor nutritional intake may reflect depression, yet it does not measure immediate self-harm risk."
+          "body": ". Appetite and sleep.** These matter, but not before her safety."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Pain, motion, strength, rehabilitation participation.** Uncontrolled pain contributes to suicidal thoughts, so analgesia runs alongside immediate safety assessment."
+          "body": ". Pain and rehabilitation.** These do not address her statement."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Memory, orientation, function, family dependence.** Cognitive and functional evaluation explains slow fracture recovery after acute safety is assured."
+          "body": ". Memory and dependence.** These do not address her immediate risk."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**A stated wish to die demands immediate evaluation of suicidal thoughts, intent, plans, and means.** Depressive symptoms are common after hip fracture and worsen rehabilitation recovery when missed. Clinicians ask directly about self-harm during this visit before completing the rest of the workup.\n"
+        "text": "**A wish to die is taken seriously and assessed at once: suicidal thoughts, intent, plans and access to lethal means.** Whether a plan has formed is the most important point.\n"
       },
       {
         "options": [
@@ -136719,7 +136720,7 @@
         ]
       },
       {
-        "text": "\nReference · Hazzard 8e, pp. 799–800, 1008, 1013, 1017–1018, Figure 65-3. Harrison 22e, p. 3665."
+        "text": "\nReference · Hazzard 8e, pp. 1008, 1013, 1018, Figure 65-3."
       }
     ],
     "content_changed": true
@@ -136728,10 +136729,10 @@
     "id": "mcq-255b168ea98665c25979872a",
     "sourceIndex": 1631,
     "kind": "practice",
-    "q": "A 72-year-old man with severe depression has not improved after adequate medication trials. Electroconvulsive therapy is being considered. Which statement matches Hazzard’s explanation of treatment?",
+    "q": "A 72-year-old man with severe depression has not improved after adequate medication trials. Electroconvulsive therapy is being considered. Which statement about ECT is correct?",
     "o": [
       "Consider delaying ECT because older patients respond poorly",
-      "Consider ECT for severe depression with limited medication response",
+      "Consider ECT now rather than further drug trials",
       "Consider continuing medication because trials show greater efficacy than ECT",
       "Consider ECT with the expectation that its benefit will not decline"
     ],
@@ -136740,7 +136741,7 @@
       1
     ],
     "t": "Hazzard",
-    "explanation": "**Severe depression with limited response to adequate medication trials warrants early consideration of ECT.** Electroconvulsive therapy matches or exceeds antidepressant efficacy and achieves high response rates in older adults. Clinicians discuss transient memory effects and note that maintenance therapy may be needed because benefits can fade.\n\n**A. Delay ECT in older patients.** Older adults respond to ECT at least as well as younger patients.\n**B. Consider ECT after limited response.** Severe depression failing adequate medication trials is a primary indication for early ECT (p. 1014). Older age favors good clinical response rather than waiting as a last resort.\n**C. Continue medication for higher efficacy.** No clinical trial has shown antidepressants to be more effective than ECT.\n**D. Expect permanent benefit without decline.** Benefits from an initial ECT course tend to decline over time. Maintenance ECT, ongoing antidepressants, or psychotherapy are often required to sustain remission.\n\nReference · Hazzard 8e, p. 1014. Harrison 22e, p. 3667. NICE NG222 2022.",
+    "explanation": "**ECT should be considered early for severe or psychotic depression and for those with limited medication response; older patients respond even better than younger adults.** Its benefits tend to decay, and maintenance ECT is sometimes required.\n\n**A. Delay, poor response.** Older patients respond well.\n**B. ECT after limited medication response.** This is the indication.\n**C. Medication more effective.** No trial has shown that.\n**D. No decline in benefit.** Benefits tend to decay over time.\n\nReference · Hazzard 8e, p. 1014.",
     "ref": "Hazzard Ch 65 — MAJOR DEPRESSION",
     "images": [],
     "topic": 7,
@@ -136749,46 +136750,46 @@
     "chapterTitle": "Major Depression",
     "sourceType": "Hazzard practice",
     "sourceChecked": {
-      "release": "v435",
-      "route": "section-I-recheck",
+      "release": "v670",
+      "route": "source-review",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed.",
       "locator": "p. 1014",
       "outcome": "VERIFIED",
-      "changedAt": "2026-10-11T17:25:45.066666+03:00"
+      "changedAt": "2026-12-12T22:38:22+02:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Delay ECT in older patients.** Older adults respond to ECT at least as well as younger patients."
+          "body": ". Delay, poor response.** Older patients respond well."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Consider ECT after limited response.** Severe depression failing adequate medication trials is a primary indication for early ECT (p. 1014). Older age favors good clinical response rather than waiting as a last resort."
+          "body": ". ECT after limited medication response.** This is the indication."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Continue medication for higher efficacy.** No clinical trial has shown antidepressants to be more effective than ECT."
+          "body": ". Medication more effective.** No trial has shown that."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Expect permanent benefit without decline.** Benefits from an initial ECT course tend to decline over time. Maintenance ECT, ongoing antidepressants, or psychotherapy are often required to sustain remission."
+          "body": ". No decline in benefit.** Benefits tend to decay over time."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Severe depression with limited response to adequate medication trials warrants early consideration of ECT.** Electroconvulsive therapy matches or exceeds antidepressant efficacy and achieves high response rates in older adults. Clinicians discuss transient memory effects and note that maintenance therapy may be needed because benefits can fade.\n"
+        "text": "**ECT should be considered early for severe or psychotic depression and for those with limited medication response; older patients respond even better than younger adults.** Its benefits tend to decay, and maintenance ECT is sometimes required.\n"
       },
       {
         "options": [
@@ -136811,9 +136812,10 @@
         ]
       },
       {
-        "text": "\nReference · Hazzard 8e, p. 1014. Harrison 22e, p. 3667. NICE NG222 2022."
+        "text": "\nReference · Hazzard 8e, p. 1014."
       }
-    ]
+    ],
+    "content_changed": true
   },
   {
     "id": "mcq-a55f0eda8da762142a2f7708",
@@ -138297,7 +138299,7 @@
     "o": [
       "Adjust analgesia and revisit the statement at the next appointment",
       "Start an antidepressant and reassess after its therapeutic effect",
-      "Assess a suicide plan and reduce access to the firearm",
+      "Assess his intentions and reduce access to the firearm",
       "Discuss treatment goals and arrange routine outpatient follow-up"
     ],
     "c": 2,
@@ -138305,7 +138307,7 @@
       2
     ],
     "t": "Hazzard",
-    "explanation": "**When a patient wanting to die owns a gun, assess intent and reduce firearm access now.** Uncontrolled cancer pain strongly drives suicidal ideation, yet immediate firearm access turns distress into urgent danger. Clinicians treat his pain while evaluating any plan and enlisting trusted people to remove the weapon.\n\n**A. Adjust analgesia, revisit statement later.** Pain control belongs in this visit, yet deferring suicide assessment leaves firearm risk unaddressed.\n**B. Start antidepressant, reassess therapeutic effect.** Antidepressants typically require six to eight weeks to produce measurable clinical benefit. Medication alone does not mitigate the immediate danger of an accessible firearm today.\n**C. Assess plan, reduce firearm access.** Clinicians must assess suicidal intent and enlist support to remove firearm access immediately (p. 1018). Emergency hospitalization is indicated if a suicide plan is imminent with ready means.\n**D. Discuss goals at routine follow-up.** Routine follow-up fails to address an active wish to die with a firearm.\n\nReference · Hazzard 8e, pp. 1013–1014, 1017–1018, 1392, Figure 65-3. Harrison 22e, pp. 3664–3665.",
+    "explanation": "**Uncontrolled pain is a significant factor in suicidal ideation and in completed suicide, particularly in older men.** Whether a plan exists is assessed, and when a firearm is at hand, removing it decreases immediate risk.\n\n**A. Analgesia, revisit later.** His stated wish and the gun need action now.\n**B. Antidepressant, reassess later.** Antidepressants take weeks and leave the gun in reach.\n**C. Assess plan, reduce firearm access.** This addresses the immediate danger.\n**D. Routine follow-up.** Routine follow-up ignores the immediate risk.\n\nReference · Hazzard 8e, p. 1018.",
     "ref": "Hazzard Ch 65 — MAJOR DEPRESSION",
     "images": [],
     "topic": 28,
@@ -138314,46 +138316,46 @@
     "chapterTitle": "Major Depression",
     "sourceType": "Hazzard practice",
     "sourceChecked": {
-      "release": "v435",
-      "route": "section-I-recheck",
+      "release": "v670",
+      "route": "source-review",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed.",
       "locator": "p. 1018",
       "outcome": "VERIFIED",
-      "changedAt": "2026-10-11T17:02:00.731168+03:00"
+      "changedAt": "2026-12-12T22:38:22+02:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Adjust analgesia, revisit statement later.** Pain control belongs in this visit, yet deferring suicide assessment leaves firearm risk unaddressed."
+          "body": ". Analgesia, revisit later.** His stated wish and the gun need action now."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Start antidepressant, reassess therapeutic effect.** Antidepressants typically require six to eight weeks to produce measurable clinical benefit. Medication alone does not mitigate the immediate danger of an accessible firearm today."
+          "body": ". Antidepressant, reassess later.** Antidepressants take weeks and leave the gun in reach."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Assess plan, reduce firearm access.** Clinicians must assess suicidal intent and enlist support to remove firearm access immediately (p. 1018). Emergency hospitalization is indicated if a suicide plan is imminent with ready means."
+          "body": ". Assess plan, reduce firearm access.** This addresses the immediate danger."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Discuss goals at routine follow-up.** Routine follow-up fails to address an active wish to die with a firearm."
+          "body": ". Routine follow-up.** Routine follow-up ignores the immediate risk."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**When a patient wanting to die owns a gun, assess intent and reduce firearm access now.** Uncontrolled cancer pain strongly drives suicidal ideation, yet immediate firearm access turns distress into urgent danger. Clinicians treat his pain while evaluating any plan and enlisting trusted people to remove the weapon.\n"
+        "text": "**Uncontrolled pain is a significant factor in suicidal ideation and in completed suicide, particularly in older men.** Whether a plan exists is assessed, and when a firearm is at hand, removing it decreases immediate risk.\n"
       },
       {
         "options": [
@@ -138376,9 +138378,10 @@
         ]
       },
       {
-        "text": "\nReference · Hazzard 8e, pp. 1013–1014, 1017–1018, 1392, Figure 65-3. Harrison 22e, pp. 3664–3665."
+        "text": "\nReference · Hazzard 8e, p. 1018."
       }
-    ]
+    ],
+    "content_changed": true
   },
   {
     "id": "mcq-b405bff777bf6fa7c48f0506",
@@ -140777,7 +140780,7 @@
     "id": "mcq-2430b0cf4ece4ecc88cf9ca8",
     "sourceIndex": 1675,
     "kind": "practice",
-    "q": "An older woman with COPD and depression is being followed clinically. Which elements does Hazzard say a suicide-risk assessment must include, at minimum?",
+    "q": "An older woman with COPD and depression is being followed clinically. Which elements must her suicide-risk assessment include, at minimum?",
     "o": [
       "Hopelessness, isolation, chronic pain, and recent loss",
       "Thoughts, intent, plans, and family history of suicide",
@@ -140789,7 +140792,7 @@
       2
     ],
     "t": "Hazzard",
-    "explanation": "**Every depression evaluation must assess suicidal thoughts, intent, plans, and access to lethal means.** Clinicians also record broader risk factors and protective supports, yet those four core elements define the minimum safety check. Removing a firearm or other lethal means can rapidly reduce immediate danger.\n\n**A. Hopelessness, isolation, pain, recent loss.** Hopelessness, isolation, pain, and loss are risk factors rather than the minimum assessment. A core assessment must directly check suicidal thoughts, intent, plans, and lethal means.\n**B. Thoughts, intent, plans, family history.** Family history is an important risk factor, not the fourth minimum safety element.\n**C. Thoughts, intent, plans, lethal means.** Thoughts, intent, plans, and access to lethal means form the minimum suicide assessment (pp. 1008, 1013, 1018).\n**D. Attempts, substance use, and supports.** Previous attempts, substance use, and social supports inform risk but omit intent and plans.\n\nTrap: Two distractor choices start with thoughts, intent, and plans, then omit lethal means.",
+    "explanation": "**At minimum, a suicide-risk assessment covers suicidal thoughts, intent to act on them, suicidal plans and access to lethal means.** Risk factors such as hopelessness and isolation add to the picture.\n\n**A. Hopelessness, isolation, pain, loss.** These are risk factors, not the minimum assessment.\n**B. Thoughts, intent, plans, family history.** Family history is a risk factor; lethal means are missing.\n**C. Thoughts, intent, plans, lethal means.** These are the required elements.\n**D. Thoughts, attempts, substances, supports.** This omits intent, plans and lethal means.\n\nReference · Hazzard 8e, pp. 1008, 1013, Figure 65-3.",
     "ref": "Hazzard Ch 65 — MAJOR DEPRESSION",
     "images": [],
     "topic": 7,
@@ -140798,46 +140801,46 @@
     "chapterTitle": "Major Depression",
     "sourceType": "Hazzard practice",
     "sourceChecked": {
-      "release": "v349",
-      "route": "study-review",
+      "release": "v670",
+      "route": "source-review",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed.",
-      "locator": "pp. 1008, 1013, 1018, Figure 65-3 (Key Clinical Point 6)",
+      "locator": "p. 1008",
       "outcome": "VERIFIED",
-      "changedAt": "2026-11-28T23:33:51+02:00"
+      "changedAt": "2026-12-12T22:38:22+02:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Hopelessness, isolation, pain, recent loss.** Hopelessness, isolation, pain, and loss are risk factors rather than the minimum assessment. A core assessment must directly check suicidal thoughts, intent, plans, and lethal means."
+          "body": ". Hopelessness, isolation, pain, loss.** These are risk factors, not the minimum assessment."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Thoughts, intent, plans, family history.** Family history is an important risk factor, not the fourth minimum safety element."
+          "body": ". Thoughts, intent, plans, family history.** Family history is a risk factor; lethal means are missing."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Thoughts, intent, plans, lethal means.** Thoughts, intent, plans, and access to lethal means form the minimum suicide assessment (pp. 1008, 1013, 1018)."
+          "body": ". Thoughts, intent, plans, lethal means.** These are the required elements."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Attempts, substance use, and supports.** Previous attempts, substance use, and social supports inform risk but omit intent and plans."
+          "body": ". Thoughts, attempts, substances, supports.** This omits intent, plans and lethal means."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Every depression evaluation must assess suicidal thoughts, intent, plans, and access to lethal means.** Clinicians also record broader risk factors and protective supports, yet those four core elements define the minimum safety check. Removing a firearm or other lethal means can rapidly reduce immediate danger.\n"
+        "text": "**At minimum, a suicide-risk assessment covers suicidal thoughts, intent to act on them, suicidal plans and access to lethal means.** Risk factors such as hopelessness and isolation add to the picture.\n"
       },
       {
         "options": [
@@ -140860,7 +140863,7 @@
         ]
       },
       {
-        "text": "\nTrap: Two distractor choices start with thoughts, intent, and plans, then omit lethal means."
+        "text": "\nReference · Hazzard 8e, pp. 1008, 1013, Figure 65-3."
       }
     ],
     "content_changed": true
@@ -257180,7 +257183,7 @@
     "id": "mcq-17f3488247c30640591d893f",
     "sourceIndex": 4783,
     "kind": "practice",
-    "q": "In the PHQ-9 diagnostic algorithm in Hazzard, which feature, together with the appropriate symptom count and functional impairment, distinguishes probable dysthymia from minor depression?",
+    "q": "In the PHQ-9 diagnostic algorithm, which feature, together with the appropriate symptom count and functional impairment, distinguishes probable dysthymia from minor depression?",
     "o": [
       "Depressed mood with symptoms lasting for two years",
       "Anhedonia with symptoms lasting for two years",
@@ -257192,7 +257195,7 @@
       0
     ],
     "t": "Hazzard",
-    "explanation": "**Probable dysthymia requires depressed mood on PHQ-9 item 2 lasting at least two years.** Both minor depression and dysthymia can present with three or four qualifying symptoms and functional impairment. Minor depression accepts either depressed mood or anhedonia over two weeks, whereas dysthymia requires persistent depressed mood.\n\n**A. Depressed mood for two years.** Dysthymia requires depressed mood on item 2 with symptoms lasting two years (pp. 1010–1011). Together with three or four qualifying symptoms and impairment, those features distinguish dysthymia from minor depression.\n**B. Anhedonia for two years.** Symptoms lasting two years fit dysthymia, yet anhedonia alone does not qualify it.\n**C. Depressed mood for two weeks.** Two weeks matches the PHQ-9 recall window and minor or major depression, not dysthymia.\n**D. Anhedonia for two weeks.** Anhedonia over two weeks meets criteria for minor depression rather than probable dysthymia.\n\nReference · Hazzard 8e, pp. 176, 1010–1011, 1015, Figure 65-2. Harrison 22e, p. 3665, Table 463-7. Key note: Figure 65-2 (p. 1011) prints “5 symptoms” for major depression; the PHQ-9 algorithm and DSM-5-TR require five or more.",
+    "explanation": "**On the PHQ-9, probable dysthymia (chronic depression) is 3 to 4 symptoms with question 2, depressed mood, present for 2 years, plus functional impairment.** Minor depression is 2 to 4 symptoms including question 1 or 2, with functional impairment.\n\n**A. Depressed mood for two years.** This defines probable dysthymia.\n**B. Anhedonia for two years.** Dysthymia requires the mood item, not anhedonia.\n**C. Depressed mood for two weeks.** Two weeks falls short of the 2-year duration that defines dysthymia.\n**D. Anhedonia for two weeks.** Neither the mood item nor the 2-year duration is met.\n\nReference · Hazzard 8e, p. 1011, Figure 65-2.",
     "ref": "Hazzard 8e Ch 65 · p1011",
     "images": [],
     "topic": 7,
@@ -257207,34 +257210,34 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Depressed mood for two years.** Dysthymia requires depressed mood on item 2 with symptoms lasting two years (pp. 1010–1011). Together with three or four qualifying symptoms and impairment, those features distinguish dysthymia from minor depression."
+          "body": ". Depressed mood for two years.** This defines probable dysthymia."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Anhedonia for two years.** Symptoms lasting two years fit dysthymia, yet anhedonia alone does not qualify it."
+          "body": ". Anhedonia for two years.** Dysthymia requires the mood item, not anhedonia."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Depressed mood for two weeks.** Two weeks matches the PHQ-9 recall window and minor or major depression, not dysthymia."
+          "body": ". Depressed mood for two weeks.** Two weeks falls short of the 2-year duration that defines dysthymia."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Anhedonia for two weeks.** Anhedonia over two weeks meets criteria for minor depression rather than probable dysthymia."
+          "body": ". Anhedonia for two weeks.** Neither the mood item nor the 2-year duration is met."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Probable dysthymia requires depressed mood on PHQ-9 item 2 lasting at least two years.** Both minor depression and dysthymia can present with three or four qualifying symptoms and functional impairment. Minor depression accepts either depressed mood or anhedonia over two weeks, whereas dysthymia requires persistent depressed mood.\n"
+        "text": "**On the PHQ-9, probable dysthymia (chronic depression) is 3 to 4 symptoms with question 2, depressed mood, present for 2 years, plus functional impairment.** Minor depression is 2 to 4 symptoms including question 1 or 2, with functional impairment.\n"
       },
       {
         "options": [
@@ -257257,24 +257260,24 @@
         ]
       },
       {
-        "text": "\nReference · Hazzard 8e, pp. 176, 1010–1011, 1015, Figure 65-2. Harrison 22e, p. 3665, Table 463-7. Key note: Figure 65-2 (p. 1011) prints “5 symptoms” for major depression; the PHQ-9 algorithm and DSM-5-TR require five or more."
+        "text": "\nReference · Hazzard 8e, p. 1011, Figure 65-2."
       }
     ],
     "content_changed": true,
     "sourceChecked": {
-      "release": "v365",
-      "route": "full-treatment-r1",
+      "release": "v670",
+      "route": "source-review",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed.",
-      "locator": "pp. 1010–1011, Figure 65-2",
+      "locator": "p. 1011, Figure 65-2",
       "outcome": "VERIFIED",
-      "changedAt": "2026-11-30T02:00:00+00:00"
+      "changedAt": "2026-12-12T22:38:22+02:00"
     }
   },
   {
     "id": "mcq-86553ffd9d4634598286984c",
     "sourceIndex": 4784,
     "kind": "practice",
-    "q": "Older adults started on a lower antidepressant dose and titrated up over several visits had better adherence than those started on a higher dose. What does Hazzard give as the likely explanation?",
+    "q": "Older adults started on a lower antidepressant dose and titrated up over several visits had better adherence than those started on a higher dose. What is the likely explanation?",
     "o": [
       "Lower starting doses produce a stronger placebo response",
       "More personalized attention and fewer side effects",
@@ -257286,7 +257289,7 @@
       1
     ],
     "t": "Hazzard",
-    "explanation": "**Gradual antidepressant titration improves adherence through more personalized attention and fewer side effects.** Both strategies reach the same eventual dose, yet early visits build alliance and lower early intolerance. Antidepressants generally lack a narrow therapeutic window or minimum effective dose.\n\n**A. Stronger placebo response at low dose.** Placebo effects come from positive expectations rather than starting at a lower dose. Lower starting doses improve adherence through tolerability and frequent visits at equal final doses.\n**B. Personalized attention, fewer side effects.** Frequent titration visits provide personal attention while lower initial doses limit early side effects (p. 1015).\n**C. Locating a narrow therapeutic window.** Research does not support a narrow therapeutic window for most antidepressants. Clinicians should not assume every drug has a fixed window across older patients.\n**D. Steep dose-response finding minimum dose.** Most antidepressants show only a weak relationship between dose and clinical response.\n\nReference · Hazzard 8e, pp. 1014–1015. Harrison 22e, pp. 3666–3667.",
+    "explanation": "**Older adults started low and titrated over several visits adhered better than those started high, though both reached the same dose; the likely reasons are more personalized attention during dose increases and fewer side effects.**\n\n**A. Stronger placebo response.** The benefit is explained by attention and tolerability.\n**B. Personal attention, fewer side effects.** This is the likely explanation.\n**C. Narrow therapeutic window.** Research does not support a narrow window.\n**D. Steep dose-response curve.** For most antidepressants the dose-response relationship is small.\n\nReference · Hazzard 8e, p. 1015.",
     "ref": "Hazzard 8e Ch 65 · p1015",
     "images": [],
     "topic": 7,
@@ -257301,34 +257304,34 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Stronger placebo response at low dose.** Placebo effects come from positive expectations rather than starting at a lower dose. Lower starting doses improve adherence through tolerability and frequent visits at equal final doses."
+          "body": ". Stronger placebo response.** The benefit is explained by attention and tolerability."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Personalized attention, fewer side effects.** Frequent titration visits provide personal attention while lower initial doses limit early side effects (p. 1015)."
+          "body": ". Personal attention, fewer side effects.** This is the likely explanation."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Locating a narrow therapeutic window.** Research does not support a narrow therapeutic window for most antidepressants. Clinicians should not assume every drug has a fixed window across older patients."
+          "body": ". Narrow therapeutic window.** Research does not support a narrow window."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Steep dose-response finding minimum dose.** Most antidepressants show only a weak relationship between dose and clinical response."
+          "body": ". Steep dose-response curve.** For most antidepressants the dose-response relationship is small."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Gradual antidepressant titration improves adherence through more personalized attention and fewer side effects.** Both strategies reach the same eventual dose, yet early visits build alliance and lower early intolerance. Antidepressants generally lack a narrow therapeutic window or minimum effective dose.\n"
+        "text": "**Older adults started low and titrated over several visits adhered better than those started high, though both reached the same dose; the likely reasons are more personalized attention during dose increases and fewer side effects.**\n"
       },
       {
         "options": [
@@ -257351,16 +257354,16 @@
         ]
       },
       {
-        "text": "\nReference · Hazzard 8e, pp. 1014–1015. Harrison 22e, pp. 3666–3667."
+        "text": "\nReference · Hazzard 8e, p. 1015."
       }
     ],
     "sourceChecked": {
-      "release": "v349",
-      "route": "study-review",
+      "release": "v670",
+      "route": "source-review",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed.",
       "locator": "p. 1015",
       "outcome": "VERIFIED",
-      "changedAt": "2026-11-28T23:33:51+02:00"
+      "changedAt": "2026-12-12T22:38:22+02:00"
     },
     "content_changed": true
   },
