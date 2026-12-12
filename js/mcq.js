@@ -418,6 +418,26 @@ const retired=id=>RETIRED_IDS.has(currentId(id));
   function linkedOptions(q){
     return q.o.some(o=>/(?:\b(?:all|none) of (?:the )?(?:above|these)|\bboth\s+[A-D]\s+(?:and|&)\s+[A-D]\b|כל (?:התשובות|האפשרויות|האמור לעיל|הנ["״']ל)|אף (?:אחת|אחד) (?:מהתשובות|מהאפשרויות|מהנ["״']ל)|(?:תשובות|אפשרויות)\s+[א-דA-D]['׳״"]?\s*(?:ו[- ]?|and|&)\s*[א-דA-D](?![\p{L}\p{N}]))/iu.test(o));
   }
+  // One answer-option row piece for every question screen (question bank, Today, sets, timed tests, full past papers
+  // and their reviews). pick: the option chosen (undefined when none); shown: right and wrong are revealed; locked:
+  // the choice can no longer change; attr: the choice's data attribute (option on question screens, choice in past papers).
+  function optionRowsHTML({q,order=q.o.map((_,i)=>i),accepted=q.accepted||[q.c],pick,shown=false,locked=false,crossed=()=>false,attr='option'}){
+    const script=questionScript(q),letters=script.letters;
+    return '<div class="mcq-options" role="group" aria-label="Answer options" dir="'+script.dir+'" lang="'+script.lang+'">'+order.map((i,display)=>{
+      const letter=letters[display]||String(display+1),picked=pick===i,right=shown&&accepted.includes(i),wrong=shown&&picked&&!right,out=!!crossed(i),note='mcq-option-note-'+q.id+'-'+i;
+      return '<div class="mcq-option-row'+(out?' is-crossed':'')+'"><button type="button" class="mcq-option'+(picked?' selected':'')+(right?' correct':'')+(wrong?' wrong':'')+'" data-'+attr+'="'+i+'" aria-pressed="'+picked+'" aria-describedby="'+note+'"'+(locked?' disabled':'')+'>'+
+        '<span class="mcq-letter" aria-hidden="true">'+letter+'</span>'+(shown?'<span class="mcq-answer-mark" aria-hidden="true">'+(right?'✓':wrong?'✕':'')+'</span>':'')+
+        '<span class="mcq-option-note" id="'+note+'" hidden>Option '+letter+(out?', crossed out':'')+(right?(picked?', your choice, the answer':', the answer'):wrong?', your choice, wrong':'')+'</span>'+
+        '<span class="mcq-mixed" dir="auto" lang="'+questionScript({q:q.o[i]}).lang+'">'+rich(q.o[i])+'</span></button>'+
+        '<button type="button" class="mcq-cross" title="Cross out or restore this option" data-cross="'+i+'" aria-pressed="'+out+'" aria-label="'+(out?'Restore':'Cross out')+' option '+letter+'"'+(locked?' hidden':'')+'><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="8"/><path d="M6.4 17.6 17.6 6.4"/></svg></button></div>';
+    }).join('')+'</div>';
+  }
+  function showCrossed(row,button,out){
+    const letter=row.querySelector('.mcq-letter').textContent,note=row.querySelector('.mcq-option-note');
+    row.classList.toggle('is-crossed',out);button.setAttribute('aria-pressed',String(out));
+    if(note)note.textContent='Option '+letter+(out?', crossed out':'');
+    button.setAttribute('aria-label',(out?'Restore':'Cross out')+' option '+letter);
+  }
   function crossHint(host){
     try{
       const key='hazzard-cross-hint:'+location.pathname;
@@ -1174,7 +1194,7 @@ const retired=id=>RETIRED_IDS.has(currentId(id));
   const viewDependencies={
     EXCLUDED_NOTE,FLAGS_KEY,GENERATED_FLAGS_KEY,KEY,LOG_KEY,PAPER_KEY,PLACE_KEY,SAVED_KEY,
     SYSTEM_KEY,VIEW_KEY,answerOverview,appendLog,bad,badItems,badStatus,changeSetting,
-    chapterLabel,choicesOf,clearFailedErrorNote,crossHint,crossouts,currentAnswers,currentId,defaultSettings,
+    chapterLabel,choicesOf,clearFailedErrorNote,crossHint,showCrossed,optionRowsHTML,crossouts,currentAnswers,currentId,defaultSettings,
     mountQuestionControls,drillTier,emptyLog,escape,excluded,explanationHTML,explanationReviewHTML,failedNotes,
     generated,generatedFlags,includeStandout,isAnnulledOfficial,isSaved,json,loadAliases,logAction,
     matchesLevel,matchesYear,membership,mergeLog,mergePaperAnswers,mergeStore,migrateSaved,newSeed,
@@ -1188,7 +1208,7 @@ const retired=id=>RETIRED_IDS.has(currentId(id));
     get activeTrack(){return activeTrack;},set activeTrack(value){activeTrack=value;},
     get initialReloadURL(){return initialReloadURL;},set initialReloadURL(value){initialReloadURL=value;}
   };
-  return {answered,shuffle,topicName,questionNotes,overdueLine,sourceLinkLabel,summaryPassage,chapterLabel,crossHint,answerOverview,publishTodayProgress,CURSORS_KEY,get failedErrorNoteIds(){return [...failedNotes.keys()]},get failedErrorDrafts(){return Object.fromEntries([...failedNotes].filter(([,draft])=>draft))},clearFailedErrorNote,questionScript,track,sessionURL,setURL,openedFromList,openPreview,LOG_KEY,BAD_KEY,emptyLog,emptyBad,validLog,validBad,mergeLog,mergeBad,readBad,bad,badItems,rawValue,currentAnswers,logAction,appendLog,persistedAnswer,retired,sourceTitle,SETTINGS_KEY,PLACE_KEY,validPracticePlace,validSettings,defaultPracticeSettings,settingsFromRaw,readSettings,mergeSettings,refreshSettings,readPracticePlace,rememberPractice,practiceURL,SAVED_KEY,emptySaved,validSaved,mergeSaved,readSaved,setSaved,revisionButtons,revisionStatus,mountQuestionControls,optionOrder,linkedOptions,explanationText,explanationHTML,explanationReviewHTML,excluded,standoutHidden,standoutCount,EXCLUDED_NOTE,rich,stemHTML,questionImageHTML,membership,readStore,sourceLabel,KEY,PAPER_KEY,FLAGS_KEY,GENERATED_FLAGS_KEY,validGeneratedFlags,SYSTEM_KEY,VIEW_KEY,validView,mergeView,MIGRATION_KEY,loadAliases,migrateSaved,migrateValue,currentId,validSystem,mergeSystem,validStore,validPaper,validFlags,mergeStore,mergePaper,mergeFlags,readPaper,loadIndex,preload,mount};
+  return {answered,shuffle,topicName,questionNotes,overdueLine,sourceLinkLabel,summaryPassage,chapterLabel,crossHint,showCrossed,optionRowsHTML,answerOverview,publishTodayProgress,CURSORS_KEY,get failedErrorNoteIds(){return [...failedNotes.keys()]},get failedErrorDrafts(){return Object.fromEntries([...failedNotes].filter(([,draft])=>draft))},clearFailedErrorNote,questionScript,track,sessionURL,setURL,openedFromList,openPreview,LOG_KEY,BAD_KEY,emptyLog,emptyBad,validLog,validBad,mergeLog,mergeBad,readBad,bad,badItems,rawValue,currentAnswers,logAction,appendLog,persistedAnswer,retired,sourceTitle,SETTINGS_KEY,PLACE_KEY,validPracticePlace,validSettings,defaultPracticeSettings,settingsFromRaw,readSettings,mergeSettings,refreshSettings,readPracticePlace,rememberPractice,practiceURL,SAVED_KEY,emptySaved,validSaved,mergeSaved,readSaved,setSaved,revisionButtons,revisionStatus,mountQuestionControls,optionOrder,linkedOptions,explanationText,explanationHTML,explanationReviewHTML,excluded,standoutHidden,standoutCount,EXCLUDED_NOTE,rich,stemHTML,questionImageHTML,membership,readStore,sourceLabel,KEY,PAPER_KEY,FLAGS_KEY,GENERATED_FLAGS_KEY,validGeneratedFlags,SYSTEM_KEY,VIEW_KEY,validView,mergeView,MIGRATION_KEY,loadAliases,migrateSaved,migrateValue,currentId,validSystem,mergeSystem,validStore,validPaper,validFlags,mergeStore,mergePaper,mergeFlags,readPaper,loadIndex,preload,mount};
 })();
 
 /* Answer-key anchors share the reader's range renderer and toolbar. Chapter
