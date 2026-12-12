@@ -894,9 +894,9 @@ window.HazzardStudyPage = (() => {
       // Every match in priority order; the first one the open view shows wins (a Revision-only memory hook is hidden on
       // the full Summary, so landing there would leave the reader at the top), else the first match. "Test yourself"
       // only links back to questions, so it is never a target: a passage naming the question, then a passage citing its
-      // page, then a bare Sources line or page link citing the page (generate_startup_data.py's studyPassages agree, so
-      // a question with none of these gets no link).
-      const found=[];
+      // page, then a bare Sources line or page link citing the page, then a section's Asked chip listing the question
+      // (generate_startup_data.py's studyPassages agree, so a question with none of these gets no link).
+      const found=[],askedIn=[];
       if(studyQ){
         const matchesQ=el=>{
           if((el.dataset?.examIds||'').split(/\s+/).includes(studyQ))return true;
@@ -908,6 +908,9 @@ window.HazzardStudyPage = (() => {
         };
         const all=[...copy.querySelectorAll('[data-exam-ids],[data-practice-ids],a[href*="q="]')];
         found.push(...all.filter(el=>!el.closest('.chapter-exam-membership,.study-test')&&matchesQ(el)).map(wrap));
+        // A section's Asked chip lists the questions asked on it (?session=id,id,...).
+        const asked=el=>{try{return (new URL(el.getAttribute('href'),location.href).searchParams.get('session')||'').split(',').includes(studyQ);}catch{return false;}};
+        askedIn.push(...[...copy.querySelectorAll('a[href*="session="]')].filter(el=>!el.closest('.chapter-exam-membership,.study-test')&&asked(el)).map(wrap));
       }
       if(studyP>0){
         const skip='.chapter-exam-membership,.study-test,.study-current-practice,.note,[data-non-hazzard="1"]';
@@ -931,6 +934,7 @@ window.HazzardStudyPage = (() => {
         const bare=el=>!!el?.closest('.section-sources,.reading-source-former,.reading-sources,.reading-section-footer,.reading-page-choice');
         found.push(...byPage.filter(el=>!bare(el)),...byPage.filter(bare));
       }
+      found.push(...askedIn);
       const mode=copy.dataset.summaryMode,hiddenHere=mode==='quick'?'[data-reading-full-only]':mode==='full'?'[data-reading-quick-only]':null;
       return found.find(el=>el&&!(hiddenHere&&el.closest(hiddenHere)))||found[0]||null;
     }
