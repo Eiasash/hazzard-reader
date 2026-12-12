@@ -2,6 +2,13 @@
   "schema": 1,
   "releases": [
     {
+      "version": "v678",
+      "date": "2026-12-13",
+      "changes": [
+        "About 1,000 more practice explanations now end with the trap to watch for: the tempting wrong choice and why it tempts."
+      ]
+    },
+    {
       "version": "v677",
       "date": "2026-12-13",
       "changes": [
