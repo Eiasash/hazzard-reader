@@ -109,7 +109,7 @@ function backupDate(at){
  let restoredBackupFile=0,exportedBackupFile=0;
  function refreshSentStatus(){
   const node=$('#backupSentStatus');
-  if(document.hidden||!settingsParts.get('backup').open||!node.getClientRects().length)return;
+  if(document.hidden||!node.getClientRects().length)return;
   let last='';
   try{
     const {at,kind,receipt}=lastBackup();
@@ -129,7 +129,6 @@ function backupDate(at){
     node.textContent=last+' · '+changes+(changes===1?' change':' changes')+' since';
   }catch{node.textContent=last?last+' · change count unavailable':'Check backup status'}
 }
-settingsParts.get('backup').addEventListener('toggle',refreshSentStatus);
 addEventListener('hazzard-storage-status',refreshSentStatus);
 addEventListener('storage',refreshSentStatus);
 document.addEventListener('reader-route-ready',refreshSentStatus);
