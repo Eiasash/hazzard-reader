@@ -2,6 +2,13 @@
   "schema": 1,
   "releases": [
     {
+      "version": "v656",
+      "date": "2026-12-12",
+      "changes": [
+        "Explanations that stopped mid-word or mid-sentence (mostly Reference and Key note lines) are whole again."
+      ]
+    },
+    {
       "version": "v655",
       "date": "2026-12-12",
       "changes": [
