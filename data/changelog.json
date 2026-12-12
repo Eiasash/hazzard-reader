@@ -2,6 +2,13 @@
   "schema": 1,
   "releases": [
     {
+      "version": "v675",
+      "date": "2026-12-13",
+      "changes": [
+        "Explanations for about 420 practice questions in the high-yield chapters say again why each choice is right or wrong, and each now ends with the trap to watch for."
+      ]
+    },
+    {
       "version": "v674",
       "date": "2026-12-12",
       "changes": [
