@@ -72843,7 +72843,7 @@
       1
     ],
     "t": "Hazzard",
-    "explanation": "**Formal neuropsychological testing against demographic norms characterizes the specific cognitive profile behind an abnormal screen.** Brief screeners produce one summary score without isolating memory, executive, and visuospatial deficits. Domain-by-domain profiling alongside rigidity and functional loss clarifies dementia stage and probable etiology.\n\n**A. Repeat MoCA in six months.** Repeating a MoCA tracks total score changes without defining specific impaired domains.\n**B. Perform formal neuropsychological testing.** Formal neuropsychological testing evaluates individual domains against age-matched, education-matched, and premorbid norms (pp. 862, 867). Comparing relatively preserved recall against failed clock drawing clarifies whether Lewy body pathology fits.\n**C. Add an MMSE for comparison.** The MMSE is another brief global screener rather than a domain-level diagnostic evaluation.\n**D. Obtain an AD8 informant questionnaire.** The AD8 briefly screens informant observations without measuring specific cognitive domains. Informant questionnaires cannot map memory versus visuospatial deficits against standardized norms.\n\nTrap: Brief global screeners flag impairment but cannot replace domain-level neuropsychological testing against norms.",
+    "explanation": "**Screeners such as the MMSE and MoCA assess general mental status but are not adequate for a full understanding of memory impairment.** Neuropsychological assessment samples each cognitive domain, compares results with age- and education-based norms, and helps stage disease and clarify dementia type.\n\n**A. Repeat the MoCA.** Another screening total does not characterize his deficits.\n**B. Neuropsychological testing against norms.** This defines the pattern and type.\n**C. An MMSE.** A second screener adds little to the first.\n**D. AD8.** An informant screen confirms concern but does not characterize the deficits.\n\nReference · Hazzard 8e, pp. 862, 867.",
     "ref": "Hazzard Ch 57 — COGNITIVE CHANGES IN NORMAL AND PATHOLOGIC AGING",
     "images": [],
     "topic": 6,
@@ -72852,46 +72852,46 @@
     "chapterTitle": "Cognitive Changes in Normal and Pathologic Aging",
     "sourceType": "Hazzard practice",
     "sourceChecked": {
-      "release": "v369",
-      "route": "round5-audit",
+      "release": "v670",
+      "route": "source-review",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed.",
-      "locator": "pp. 862, 867 (Neuropsychological assessment; Memory)",
+      "locator": "p. 867",
       "outcome": "VERIFIED",
-      "changedAt": "2026-11-30T07:00:00+00:00"
+      "changedAt": "2026-12-12T22:53:11+02:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Repeat MoCA in six months.** Repeating a MoCA tracks total score changes without defining specific impaired domains."
+          "body": ". Repeat the MoCA.** Another screening total does not characterize his deficits."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Perform formal neuropsychological testing.** Formal neuropsychological testing evaluates individual domains against age-matched, education-matched, and premorbid norms (pp. 862, 867). Comparing relatively preserved recall against failed clock drawing clarifies whether Lewy body pathology fits."
+          "body": ". Neuropsychological testing against norms.** This defines the pattern and type."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Add an MMSE for comparison.** The MMSE is another brief global screener rather than a domain-level diagnostic evaluation."
+          "body": ". An MMSE.** A second screener adds little to the first."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Obtain an AD8 informant questionnaire.** The AD8 briefly screens informant observations without measuring specific cognitive domains. Informant questionnaires cannot map memory versus visuospatial deficits against standardized norms."
+          "body": ". AD8.** An informant screen confirms concern but does not characterize the deficits."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Formal neuropsychological testing against demographic norms characterizes the specific cognitive profile behind an abnormal screen.** Brief screeners produce one summary score without isolating memory, executive, and visuospatial deficits. Domain-by-domain profiling alongside rigidity and functional loss clarifies dementia stage and probable etiology.\n"
+        "text": "**Screeners such as the MMSE and MoCA assess general mental status but are not adequate for a full understanding of memory impairment.** Neuropsychological assessment samples each cognitive domain, compares results with age- and education-based norms, and helps stage disease and clarify dementia type.\n"
       },
       {
         "options": [
@@ -72914,7 +72914,7 @@
         ]
       },
       {
-        "text": "\nTrap: Brief global screeners flag impairment but cannot replace domain-level neuropsychological testing against norms."
+        "text": "\nReference · Hazzard 8e, pp. 862, 867."
       }
     ],
     "content_changed": true
@@ -130673,7 +130673,7 @@
       0
     ],
     "t": "Hazzard",
-    "explanation": "**Formal neuropsychological testing resolves discrepancies between an abnormal cognitive screen and intact daily independence.** Parkinson disease mild cognitive impairment affects specific domains without disrupting instrumental daily activities. Parkinson disease dementia requires multidomain deficits severe enough to impair everyday functioning.\n\n**A. Arrange formal neuropsychological assessment.** Formal testing compares domain performance against demographic norms and estimated premorbid baseline (pp. 867, 869–870). Detailed evaluation separates normal aging from PD-MCI before making autonomy or power-of-attorney decisions.\n**B. Treat MoCA as lost capacity.** A screening score alone cannot establish incapacity when daily independence remains intact. Managing medications, finances, and driving demonstrates preserved practical decision-making despite screening errors.\n**C. Diagnose Parkinson dementia from screen.** Parkinson disease dementia requires cognitive impairment severe enough to disrupt daily activities. Independent medication management, finances, and driving exclude dementia despite early executive errors.\n**D. Exclude cognitive impairment from function.** Intact daily independence rules out dementia rather than Parkinson mild cognitive impairment. Patients with PD-MCI show objective cognitive deficits while continuing to function independently.\n\nTrap: An abnormal screening score shows cognitive errors, not dementia or lost decision-making capacity.",
+    "explanation": "**Neuropsychological assessment confirms cognitive impairment and clarifies its type; PD-MCI is objective impairment without functional loss, whereas PD dementia needs impairment severe enough to affect daily living.**\n\n**A. Formal assessment.** It resolves the gap between his score and his function.\n**B. Score proves incapacity.** A screening score does not establish loss of capacity.\n**C. Diagnose dementia.** PDD needs functional impairment, which he does not have.\n**D. Function excludes impairment.** PD-MCI can exist with preserved function.\n\nReference · Hazzard 8e, pp. 867, 869–870.",
     "ref": "Hazzard Ch 57 — COGNITIVE CHANGES IN NORMAL AND PATHOLOGIC AGING",
     "images": [],
     "topic": 40,
@@ -130682,46 +130682,46 @@
     "chapterTitle": "Cognitive Changes in Normal and Pathologic Aging",
     "sourceType": "Hazzard practice",
     "sourceChecked": {
-      "release": "v369",
-      "route": "round5-audit",
+      "release": "v670",
+      "route": "source-review",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed.",
-      "locator": "pp. 867, 869–870 (Neuropsychological assessment; PD-MCI; PDD)",
+      "locator": "p. 867; p. 870",
       "outcome": "VERIFIED",
-      "changedAt": "2026-11-30T07:00:00+00:00"
+      "changedAt": "2026-12-12T22:53:11+02:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Arrange formal neuropsychological assessment.** Formal testing compares domain performance against demographic norms and estimated premorbid baseline (pp. 867, 869–870). Detailed evaluation separates normal aging from PD-MCI before making autonomy or power-of-attorney decisions."
+          "body": ". Formal assessment.** It resolves the gap between his score and his function."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Treat MoCA as lost capacity.** A screening score alone cannot establish incapacity when daily independence remains intact. Managing medications, finances, and driving demonstrates preserved practical decision-making despite screening errors."
+          "body": ". Score proves incapacity.** A screening score does not establish loss of capacity."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Diagnose Parkinson dementia from screen.** Parkinson disease dementia requires cognitive impairment severe enough to disrupt daily activities. Independent medication management, finances, and driving exclude dementia despite early executive errors."
+          "body": ". Diagnose dementia.** PDD needs functional impairment, which he does not have."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Exclude cognitive impairment from function.** Intact daily independence rules out dementia rather than Parkinson mild cognitive impairment. Patients with PD-MCI show objective cognitive deficits while continuing to function independently."
+          "body": ". Function excludes impairment.** PD-MCI can exist with preserved function."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Formal neuropsychological testing resolves discrepancies between an abnormal cognitive screen and intact daily independence.** Parkinson disease mild cognitive impairment affects specific domains without disrupting instrumental daily activities. Parkinson disease dementia requires multidomain deficits severe enough to impair everyday functioning.\n"
+        "text": "**Neuropsychological assessment confirms cognitive impairment and clarifies its type; PD-MCI is objective impairment without functional loss, whereas PD dementia needs impairment severe enough to affect daily living.**\n"
       },
       {
         "options": [
@@ -130744,7 +130744,7 @@
         ]
       },
       {
-        "text": "\nTrap: An abnormal screening score shows cognitive errors, not dementia or lost decision-making capacity."
+        "text": "\nReference · Hazzard 8e, pp. 867, 869–870."
       }
     ]
   },
@@ -134824,7 +134824,7 @@
       3
     ],
     "t": "Hazzard",
-    "explanation": "**Dementia with Lewy bodies requires cognitive decline severe enough to impair everyday functional abilities.** Low test scores alone cannot diagnose dementia when social, occupational, and daily functioning remain intact. Probable DLB combines functional dementia with two core features or an indicative biomarker.\n\n**A. Low score with unchanged function.** Objective cognitive deficits with preserved independence define mild cognitive impairment, not dementia. Lewy body features without functional loss suggest prodromal disease rather than probable DLB.\n**B. Subjective memory complaint only.** Subjective memory complaints without objective decline or functional loss represent subjective cognitive decline.\n**C. Impairment during acute illness.** Acute cognitive decline during medical illness suggests delirium, which must be excluded first.\n**D. Impairment affecting daily function.** Cognitive decline disrupting daily activities fulfills the dementia requirement for probable DLB (pp. 862, 871). Visual hallucinations and spontaneous parkinsonism already supply the two required core features.\n\nTrap: Low cognitive scores without functional loss represent mild cognitive impairment rather than dementia.",
+    "explanation": "**Probable DLB requires dementia, defined as cognitive impairment sufficient to impair functional abilities, plus two or more core features (fluctuations, well-formed visual hallucinations, REM sleep behavior disorder or parkinsonism).**\n\n**A. Low score, unchanged function.** Without functional impact this is mild cognitive impairment.\n**B. Subjective complaint.** A complaint alone is not dementia.\n**C. During acute illness.** Impairment in acute illness may be delirium.\n**D. Impairing function.** This meets the dementia component.\n\nReference · Hazzard 8e, pp. 862, 871.",
     "ref": "Hazzard Ch 57 — COGNITIVE CHANGES IN NORMAL AND PATHOLOGIC AGING",
     "images": [],
     "topic": 6,
@@ -134833,46 +134833,46 @@
     "chapterTitle": "Cognitive Changes in Normal and Pathologic Aging",
     "sourceType": "Hazzard practice",
     "sourceChecked": {
-      "release": "v369",
-      "route": "round5-audit",
+      "release": "v670",
+      "route": "source-review",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed.",
-      "locator": "pp. 862, 871 (Dementia criteria; Dementia with Lewy bodies)",
+      "locator": "p. 871",
       "outcome": "VERIFIED",
-      "changedAt": "2026-11-30T07:00:00+00:00"
+      "changedAt": "2026-12-12T22:53:11+02:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Low score with unchanged function.** Objective cognitive deficits with preserved independence define mild cognitive impairment, not dementia. Lewy body features without functional loss suggest prodromal disease rather than probable DLB."
+          "body": ". Low score, unchanged function.** Without functional impact this is mild cognitive impairment."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Subjective memory complaint only.** Subjective memory complaints without objective decline or functional loss represent subjective cognitive decline."
+          "body": ". Subjective complaint.** A complaint alone is not dementia."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Impairment during acute illness.** Acute cognitive decline during medical illness suggests delirium, which must be excluded first."
+          "body": ". During acute illness.** Impairment in acute illness may be delirium."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Impairment affecting daily function.** Cognitive decline disrupting daily activities fulfills the dementia requirement for probable DLB (pp. 862, 871). Visual hallucinations and spontaneous parkinsonism already supply the two required core features."
+          "body": ". Impairing function.** This meets the dementia component."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Dementia with Lewy bodies requires cognitive decline severe enough to impair everyday functional abilities.** Low test scores alone cannot diagnose dementia when social, occupational, and daily functioning remain intact. Probable DLB combines functional dementia with two core features or an indicative biomarker.\n"
+        "text": "**Probable DLB requires dementia, defined as cognitive impairment sufficient to impair functional abilities, plus two or more core features (fluctuations, well-formed visual hallucinations, REM sleep behavior disorder or parkinsonism).**\n"
       },
       {
         "options": [
@@ -134895,7 +134895,7 @@
         ]
       },
       {
-        "text": "\nTrap: Low cognitive scores without functional loss represent mild cognitive impairment rather than dementia."
+        "text": "\nReference · Hazzard 8e, pp. 862, 871."
       }
     ]
   },
@@ -255603,7 +255603,7 @@
     "id": "mcq-b6f19b0f1419e117adf922d8",
     "sourceIndex": 4766,
     "kind": "practice",
-    "q": "A healthy 76-year-old woman asks whether aging will affect her executive abilities. Which pattern does Hazzard describe for normal aging?",
+    "q": "A healthy 76-year-old woman asks whether aging will affect her executive abilities. Which pattern is expected with normal aging?",
     "o": [
       "Novel executive tests are preserved; real-world executive function declines",
       "Novel executive tests and real-world executive function both decline",
@@ -255615,7 +255615,7 @@
       2
     ],
     "t": "Hazzard",
-    "explanation": "**Normal aging slightly reduces novel executive test scores while preserving real-world executive function.** Slower processing mildly impairs unfamiliar response-inhibition tasks like Stroop and Wisconsin Card Sorting. Marked decline in everyday planning or multitasking suggests stroke, head injury, or neurodegenerative disease.\n\n**A. Novel tests preserved, real-world declines.** Normal aging impairs novel executive tests slightly while preserving everyday executive function.\n**B. Both test and real-world decline.** Declining everyday planning and multitasking is abnormal and points toward a dysexecutive syndrome.\n**C. Novel tests decline, real-world preserved.** Healthy older adults show mild decline on novel tests alongside preserved daily planning (p. 854).\n**D. Both test and real-world preserved.** Everyday executive function holds steady, whereas performance on novel laboratory tests declines slightly.\n\nTrap: Preserved daily executive function in normal aging coexists with slightly lower test scores.",
+    "explanation": "**With normal aging, performance on novel executive tasks declines slightly, but successful aging has little impact on real-world executive functions such as planning and carrying out multiple tasks.**\n\n**A. Tests kept, real world declines.** This reverses the pattern.\n**B. Both decline.** Real-world function is preserved.\n**C. Tests decline, real world kept.** This is the normal pattern.\n**D. Both kept.** Novel executive tasks decline slightly.\n\nReference · Hazzard 8e, p. 854, Table 57-1.",
     "ref": "Hazzard 8e Ch 57 · p854",
     "images": [],
     "topic": 6,
@@ -255630,34 +255630,34 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Novel tests preserved, real-world declines.** Normal aging impairs novel executive tests slightly while preserving everyday executive function."
+          "body": ". Tests kept, real world declines.** This reverses the pattern."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Both test and real-world decline.** Declining everyday planning and multitasking is abnormal and points toward a dysexecutive syndrome."
+          "body": ". Both decline.** Real-world function is preserved."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Novel tests decline, real-world preserved.** Healthy older adults show mild decline on novel tests alongside preserved daily planning (p. 854)."
+          "body": ". Tests decline, real world kept.** This is the normal pattern."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Both test and real-world preserved.** Everyday executive function holds steady, whereas performance on novel laboratory tests declines slightly."
+          "body": ". Both kept.** Novel executive tasks decline slightly."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Normal aging slightly reduces novel executive test scores while preserving real-world executive function.** Slower processing mildly impairs unfamiliar response-inhibition tasks like Stroop and Wisconsin Card Sorting. Marked decline in everyday planning or multitasking suggests stroke, head injury, or neurodegenerative disease.\n"
+        "text": "**With normal aging, performance on novel executive tasks declines slightly, but successful aging has little impact on real-world executive functions such as planning and carrying out multiple tasks.**\n"
       },
       {
         "options": [
@@ -255680,16 +255680,16 @@
         ]
       },
       {
-        "text": "\nTrap: Preserved daily executive function in normal aging coexists with slightly lower test scores."
+        "text": "\nReference · Hazzard 8e, p. 854, Table 57-1."
       }
     ],
     "sourceChecked": {
-      "release": "v369",
-      "route": "round5-audit",
+      "release": "v670",
+      "route": "source-review",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed.",
-      "locator": "p. 854, Table 57-1 (Executive Functions)",
+      "locator": "p. 854, Table 57-1",
       "outcome": "VERIFIED",
-      "changedAt": "2026-11-30T07:00:00+00:00"
+      "changedAt": "2026-12-12T22:53:11+02:00"
     },
     "content_changed": true
   },
@@ -255784,7 +255784,7 @@
     "id": "mcq-b4fa6fc48457f06a9a03ab39",
     "sourceIndex": 4768,
     "kind": "practice",
-    "q": "Which interpretation best matches Hazzard's review of vitamin E supplementation and the trial in mild-to-moderate Alzheimer disease?",
+    "q": "Which interpretation of the evidence on vitamin E supplementation, including the trial in mild-to-moderate Alzheimer disease, is correct?",
     "o": [
       "Evidence of reduced cognitive-decline risk, with the risk-to-benefit balance still uncertain",
       "Evidence of reduced functional decline, with the risk-to-benefit balance still uncertain",
@@ -255796,7 +255796,7 @@
       1
     ],
     "t": "Hazzard",
-    "explanation": "**Vitamin E slowed functional decline in mild-to-moderate Alzheimer disease, though its risk-benefit ratio remains unclear.** Overall evidence shows little support for vitamin E preventing cognitive decline. Clinical practice does not recommend vitamin E supplements to treat dementia while safety questions persist.\n\n**A. Lower cognitive risk, uncertain balance.** Vitamin E lacks strong evidence for preventing cognitive decline despite uncertain safety.\n**B. Reduced functional decline, uncertain balance.** A trial of 2000 IU daily slowed functional decline in mild-to-moderate Alzheimer disease (pp. 860–861).\n**C. Lower cognitive risk, clarified balance.** Vitamin E neither prevents cognitive decline reliably nor carries a settled risk-to-benefit ratio.\n**D. Reduced functional decline, clarified balance.** High-dose vitamin E slowed functional decline, yet its risk-to-benefit ratio still requires clarification.\n\nTrap: Vitamin E slowed functional decline rather than preventing cognitive decline, with safety unsettled.",
+    "explanation": "**There is little evidence that vitamin E reduces the risk of cognitive decline; a large trial showed less functional decline with high-dose vitamin E in mild-to-moderate Alzheimer disease, but its risk-to-benefit ratio still needs clarifying.**\n\n**A. Less cognitive decline, uncertain.** The evidence for cognitive risk reduction is weak.\n**B. Less functional decline, uncertain.** This matches the evidence.\n**C. Less cognitive decline, clarified.** Both parts are wrong.\n**D. Less functional decline, clarified.** The balance is not yet clarified.\n\nReference · Hazzard 8e, pp. 860–861.",
     "ref": "Hazzard 8e Ch 57 · p860",
     "images": [],
     "topic": 6,
@@ -255807,46 +255807,46 @@
     "source": "drill",
     "drillNumber": 7,
     "sourceChecked": {
-      "release": "v369",
-      "route": "round5-audit",
+      "release": "v670",
+      "route": "source-review",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed.",
-      "locator": "pp. 860–861 (Nutritional Deficiency)",
+      "locator": "pp. 860–861",
       "outcome": "VERIFIED",
-      "changedAt": "2026-11-30T07:00:00+00:00"
+      "changedAt": "2026-12-12T22:53:11+02:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Lower cognitive risk, uncertain balance.** Vitamin E lacks strong evidence for preventing cognitive decline despite uncertain safety."
+          "body": ". Less cognitive decline, uncertain.** The evidence for cognitive risk reduction is weak."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Reduced functional decline, uncertain balance.** A trial of 2000 IU daily slowed functional decline in mild-to-moderate Alzheimer disease (pp. 860–861)."
+          "body": ". Less functional decline, uncertain.** This matches the evidence."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Lower cognitive risk, clarified balance.** Vitamin E neither prevents cognitive decline reliably nor carries a settled risk-to-benefit ratio."
+          "body": ". Less cognitive decline, clarified.** Both parts are wrong."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Reduced functional decline, clarified balance.** High-dose vitamin E slowed functional decline, yet its risk-to-benefit ratio still requires clarification."
+          "body": ". Less functional decline, clarified.** The balance is not yet clarified."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Vitamin E slowed functional decline in mild-to-moderate Alzheimer disease, though its risk-benefit ratio remains unclear.** Overall evidence shows little support for vitamin E preventing cognitive decline. Clinical practice does not recommend vitamin E supplements to treat dementia while safety questions persist.\n"
+        "text": "**There is little evidence that vitamin E reduces the risk of cognitive decline; a large trial showed less functional decline with high-dose vitamin E in mild-to-moderate Alzheimer disease, but its risk-to-benefit ratio still needs clarifying.**\n"
       },
       {
         "options": [
@@ -255869,20 +255869,21 @@
         ]
       },
       {
-        "text": "\nTrap: Vitamin E slowed functional decline rather than preventing cognitive decline, with safety unsettled."
+        "text": "\nReference · Hazzard 8e, pp. 860–861."
       }
     ],
-    "sourceOptionOrder": true
+    "sourceOptionOrder": true,
+    "content_changed": true
   },
   {
     "id": "mcq-f165dca9c56a9bbc8b8e7b4c",
     "sourceIndex": 4769,
     "kind": "practice",
-    "q": "A person diagnosed with mild cognitive impairment later performs within the normal range on neuropsychological testing. Which approach best reflects the course described in Hazzard?",
+    "q": "A person diagnosed with mild cognitive impairment later performs within the normal range on neuropsychological testing. Which approach to follow-up is appropriate?",
     "o": [
       "Use the original MCI label to establish an Alzheimer disease trajectory.",
       "Use a brief cognitive screener as a substitute for longitudinal assessment.",
-      "Use serial neuropsychological assessments to follow subsequent cognitive change.",
+      "Use repeated detailed testing over time to follow later change.",
       "Use a nonamnestic presentation to establish a non-Alzheimer disease trajectory."
     ],
     "c": 2,
@@ -255890,7 +255891,7 @@
       2
     ],
     "t": "Hazzard",
-    "explanation": "**Serial neuropsychological assessments follow patients with mild cognitive impairment, including those whose scores revert.** Although 15 to 40 percent of MCI patients test normally later, reversion does not guarantee stability. Longitudinal monitoring tracks whether improvement holds or declines toward Alzheimer, vascular, or Lewy body dementia.\n\n**A. Original label predicts Alzheimer trajectory.** An initial MCI diagnosis never guarantees progression toward Alzheimer disease. Patients may stabilize, revert to normal scores, or develop vascular or Lewy body dementia.\n**B. Brief screener replaces longitudinal testing.** Brief screeners miss subtle MCI changes and cannot replace serial comprehensive neuropsychological testing.\n**C. Perform serial neuropsychological assessments.** Repeated comprehensive testing against baseline norms tracks whether normal performance persists or declines (p. 869).\n**D. Nonamnestic MCI excludes Alzheimer course.** Nonamnestic executive or language MCI can still progress to Alzheimer disease over time.\n\nTrap: Reverting to normal scores after MCI does not replace serial neuropsychological follow-up.",
+    "explanation": "**As many as 15% to 40% of people with MCI later perform in the normal range ('revert'), for reasons that are not fully understood; serial neuropsychological assessments are helpful for monitoring later change.**\n\n**A. Keep the MCI label as AD.** Reversion shows the course is uncertain.\n**B. Brief screener instead.** Screeners are not adequate substitutes for detailed testing.\n**C. Serial neuropsychological testing.** This follows later change.\n**D. Nonamnestic means non-AD.** Nonamnestic presentations can still progress to AD.\n\nReference · Hazzard 8e, p. 869.",
     "ref": "Hazzard 8e Ch 57 · p869",
     "images": [],
     "topic": 6,
@@ -255901,46 +255902,46 @@
     "source": "drill",
     "drillNumber": 9,
     "sourceChecked": {
-      "release": "v369",
-      "route": "round5-audit",
+      "release": "v670",
+      "route": "source-review",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed.",
-      "locator": "p. 869 (Mild Cognitive Impairment Due to AD)",
+      "locator": "p. 869",
       "outcome": "VERIFIED",
-      "changedAt": "2026-11-30T07:00:00+00:00"
+      "changedAt": "2026-12-12T22:53:11+02:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Original label predicts Alzheimer trajectory.** An initial MCI diagnosis never guarantees progression toward Alzheimer disease. Patients may stabilize, revert to normal scores, or develop vascular or Lewy body dementia."
+          "body": ". Keep the MCI label as AD.** Reversion shows the course is uncertain."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Brief screener replaces longitudinal testing.** Brief screeners miss subtle MCI changes and cannot replace serial comprehensive neuropsychological testing."
+          "body": ". Brief screener instead.** Screeners are not adequate substitutes for detailed testing."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Perform serial neuropsychological assessments.** Repeated comprehensive testing against baseline norms tracks whether normal performance persists or declines (p. 869)."
+          "body": ". Serial neuropsychological testing.** This follows later change."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Nonamnestic MCI excludes Alzheimer course.** Nonamnestic executive or language MCI can still progress to Alzheimer disease over time."
+          "body": ". Nonamnestic means non-AD.** Nonamnestic presentations can still progress to AD."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Serial neuropsychological assessments follow patients with mild cognitive impairment, including those whose scores revert.** Although 15 to 40 percent of MCI patients test normally later, reversion does not guarantee stability. Longitudinal monitoring tracks whether improvement holds or declines toward Alzheimer, vascular, or Lewy body dementia.\n"
+        "text": "**As many as 15% to 40% of people with MCI later perform in the normal range ('revert'), for reasons that are not fully understood; serial neuropsychological assessments are helpful for monitoring later change.**\n"
       },
       {
         "options": [
@@ -255963,9 +255964,10 @@
         ]
       },
       {
-        "text": "\nTrap: Reverting to normal scores after MCI does not replace serial neuropsychological follow-up."
+        "text": "\nReference · Hazzard 8e, p. 869."
       }
-    ]
+    ],
+    "content_changed": true
   },
   {
     "id": "mcq-7c82a270f6c106f4b2a35abf",
@@ -255983,7 +255985,7 @@
       0
     ],
     "t": "Hazzard",
-    "explanation": "**Alzheimer neuropathology often begins 20 years or more before clinical dementia symptoms appear.** Beta-amyloid plaques and neurofibrillary tangles accumulate silently throughout a prolonged preclinical continuum. Abnormal amyloid PET, cerebrospinal fluid assays, or plasma phosphorylated tau 217 detect pathology before symptoms.\n\n**A. 20 years or more.** Alzheimer pathology often precedes clinical dementia symptoms by 20 years or more (pp. 862, 869). Modern staging recognizes this prolonged asymptomatic phase before mild cognitive impairment emerges.\n**B. 2 to 4 years.** Two to four years reflects progression from MCI rather than neuropathologic onset. Roughly half of patients with mild cognitive impairment convert to dementia within four years.\n**C. 1 year or less.** Progression from first symptoms to dementia within one year marks rapidly progressive dementia. Rapidly progressive courses suggest conditions like Creutzfeldt-Jakob disease rather than preclinical Alzheimer pathology.\n**D. 5 to 8 years.** Five to eight years marks clinical conversion from MCI rather than pathology onset.\n\nTrap: Time from MCI to dementia is much shorter than preclinical Alzheimer pathology onset.",
+    "explanation": "**Current criteria view Alzheimer disease as a continuum in which β-amyloid and neurofibrillary tangle pathology often begins 20 years or more before clinical dementia.** About 80% of people with MCI develop AD within 5 to 8 years.\n\n**A. 20 years or more.** This is when the pathology often begins.\n**B. 2 to 4 years.** Far too short.\n**C. 1 year or less.** Far too short.\n**D. 5 to 8 years.** This is the MCI-to-AD interval, not the preclinical span.\n\nReference · Hazzard 8e, pp. 862, 869.",
     "ref": "Hazzard 8e Ch 57 · p862",
     "images": [],
     "topic": 6,
@@ -255998,34 +256000,34 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". 20 years or more.** Alzheimer pathology often precedes clinical dementia symptoms by 20 years or more (pp. 862, 869). Modern staging recognizes this prolonged asymptomatic phase before mild cognitive impairment emerges."
+          "body": ". 20 years or more.** This is when the pathology often begins."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". 2 to 4 years.** Two to four years reflects progression from MCI rather than neuropathologic onset. Roughly half of patients with mild cognitive impairment convert to dementia within four years."
+          "body": ". 2 to 4 years.** Far too short."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". 1 year or less.** Progression from first symptoms to dementia within one year marks rapidly progressive dementia. Rapidly progressive courses suggest conditions like Creutzfeldt-Jakob disease rather than preclinical Alzheimer pathology."
+          "body": ". 1 year or less.** Far too short."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". 5 to 8 years.** Five to eight years marks clinical conversion from MCI rather than pathology onset."
+          "body": ". 5 to 8 years.** This is the MCI-to-AD interval, not the preclinical span."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Alzheimer neuropathology often begins 20 years or more before clinical dementia symptoms appear.** Beta-amyloid plaques and neurofibrillary tangles accumulate silently throughout a prolonged preclinical continuum. Abnormal amyloid PET, cerebrospinal fluid assays, or plasma phosphorylated tau 217 detect pathology before symptoms.\n"
+        "text": "**Current criteria view Alzheimer disease as a continuum in which β-amyloid and neurofibrillary tangle pathology often begins 20 years or more before clinical dementia.** About 80% of people with MCI develop AD within 5 to 8 years.\n"
       },
       {
         "options": [
@@ -256048,16 +256050,16 @@
         ]
       },
       {
-        "text": "\nTrap: Time from MCI to dementia is much shorter than preclinical Alzheimer pathology onset."
+        "text": "\nReference · Hazzard 8e, pp. 862, 869."
       }
     ],
     "sourceChecked": {
-      "release": "v369",
-      "route": "round5-audit",
+      "release": "v670",
+      "route": "source-review",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed.",
-      "locator": "pp. 862, 869 (Dementia Due to Alzheimer Disease; MCI Due to AD)",
+      "locator": "p. 862",
       "outcome": "VERIFIED",
-      "changedAt": "2026-11-30T07:00:00+00:00"
+      "changedAt": "2026-12-12T22:53:11+02:00"
     },
     "content_changed": true
   },
@@ -256077,7 +256079,7 @@
       3
     ],
     "t": "Hazzard",
-    "explanation": "**Thorough patient and informant history establishes early bvFTD because brief cognitive scores often stay normal.** Behavioral variant frontotemporal dementia begins with disinhibition, apathy, loss of empathy, and executive dysfunction. Possible bvFTD requires three core behavioral features, whereas probable bvFTD adds functional decline and neuroimaging changes.\n\n**A. Normal MMSE excludes early bvFTD.** Early bvFTD patients often score normally on the MMSE despite marked behavioral changes.\n**B. Prominent memory loss comes first.** Episodic memory remains relatively spared early in bvFTD compared with behavioral symptoms.\n**C. Three symptoms make probable bvFTD.** Three behavioral features establish only possible bvFTD rather than probable bvFTD. Probable bvFTD additionally requires significant functional decline plus frontal or anterior temporal imaging abnormalities.\n**D. Informant history guides early diagnosis.** Informant history captures behavioral and empathy changes missed by normal early cognitive tests (p. 873).\n\nTrap: Normal MMSE scores frequently mislead clinicians when behavioral changes herald frontotemporal dementia.",
+    "explanation": "**Early in bvFTD, formal test performance may be remarkably well preserved and the MMSE often stays within normal limits, so a thorough history from the patient and an informant is essential.** Probable bvFTD needs imaging evidence of frontal or temporal involvement or a pathogenic mutation.\n\n**A. Normal MMSE excludes bvFTD.** Many early patients score normally.\n**B. Memory loss first.** bvFTD begins with behavior and personality change.\n**C. Three symptoms suffice for probable.** Probable needs imaging or a mutation.\n**D. History is essential.** Early scores are often normal.\n\nReference · Hazzard 8e, p. 873.",
     "ref": "Hazzard 8e Ch 57 · p873",
     "images": [],
     "topic": 6,
@@ -256088,46 +256090,46 @@
     "source": "drill",
     "drillNumber": 11,
     "sourceChecked": {
-      "release": "v369",
-      "route": "round5-audit",
+      "release": "v670",
+      "route": "source-review",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed.",
-      "locator": "p. 873 (Frontotemporal Lobar Degeneration; Behavioral variant FTLD)",
+      "locator": "p. 873",
       "outcome": "VERIFIED",
-      "changedAt": "2026-11-30T07:00:00+00:00"
+      "changedAt": "2026-12-12T22:53:11+02:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Normal MMSE excludes early bvFTD.** Early bvFTD patients often score normally on the MMSE despite marked behavioral changes."
+          "body": ". Normal MMSE excludes bvFTD.** Many early patients score normally."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Prominent memory loss comes first.** Episodic memory remains relatively spared early in bvFTD compared with behavioral symptoms."
+          "body": ". Memory loss first.** bvFTD begins with behavior and personality change."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Three symptoms make probable bvFTD.** Three behavioral features establish only possible bvFTD rather than probable bvFTD. Probable bvFTD additionally requires significant functional decline plus frontal or anterior temporal imaging abnormalities."
+          "body": ". Three symptoms suffice for probable.** Probable needs imaging or a mutation."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Informant history guides early diagnosis.** Informant history captures behavioral and empathy changes missed by normal early cognitive tests (p. 873)."
+          "body": ". History is essential.** Early scores are often normal."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Thorough patient and informant history establishes early bvFTD because brief cognitive scores often stay normal.** Behavioral variant frontotemporal dementia begins with disinhibition, apathy, loss of empathy, and executive dysfunction. Possible bvFTD requires three core behavioral features, whereas probable bvFTD adds functional decline and neuroimaging changes.\n"
+        "text": "**Early in bvFTD, formal test performance may be remarkably well preserved and the MMSE often stays within normal limits, so a thorough history from the patient and an informant is essential.** Probable bvFTD needs imaging evidence of frontal or temporal involvement or a pathogenic mutation.\n"
       },
       {
         "options": [
@@ -256150,7 +256152,7 @@
         ]
       },
       {
-        "text": "\nTrap: Normal MMSE scores frequently mislead clinicians when behavioral changes herald frontotemporal dementia."
+        "text": "\nReference · Hazzard 8e, p. 873."
       }
     ],
     "content_changed": true
@@ -256161,17 +256163,17 @@
     "kind": "practice",
     "q": "Cognitive decline is common during long-standing Parkinson disease. Which finding best supports Parkinson disease dementia rather than PD-MCI or a different timing of Lewy body dementia?",
     "o": [
-      "Objective cognitive impairment is present, but cognitive difficulties leave functional independence substantially preserved.",
-      "Dementia begins before the motor syndrome, followed later by the emergence of parkinsonian motor signs.",
-      "Multidomain cognitive decline impairs daily activities after years of well-established Parkinson motor symptoms.",
-      "Motor limitations impair daily activities, while cognitive testing and everyday cognitive abilities remain preserved."
+      "Objective cognitive impairment is present, but daily functional independence is substantially preserved.",
+      "Dementia begins before the motor syndrome, with parkinsonian signs emerging later.",
+      "Multidomain cognitive loss impairs daily activities after years of established motor disease.",
+      "Motor limits impair daily activities while cognitive testing and everyday thinking stay intact."
     ],
     "c": 2,
     "accepted": [
       2
     ],
     "t": "Hazzard",
-    "explanation": "**Parkinson disease dementia features multidomain cognitive decline impairing daily function after established motor disease.** Dementia developing more than one year after motor onset defines PDD, whereas earlier dementia defines DLB. Upwards of 80 percent of patients surviving 20 years with Parkinson disease eventually develop dementia.\n\n**A. Objective deficits, independence preserved.** Objective cognitive impairment with preserved functional independence defines PD mild cognitive impairment. Parkinson disease dementia requires cognitive deficits severe enough to impair everyday functioning.\n**B. Dementia before motor symptoms.** Dementia preceding or occurring within one year of parkinsonism indicates Lewy body dementia.\n**C. Multidomain decline after established PD.** Multidomain cognitive impairment disrupting daily life after years of motor disease confirms PDD (p. 870).\n**D. Motor limits with preserved cognition.** Functional disability caused purely by rigidity or bradykinesia does not constitute dementia. Diagnosing Parkinson disease dementia requires cognitive decline itself to impair daily activities.\n\nTrap: Motor disability impairs daily tasks too, whereas PDD requires cognitive-driven functional loss.",
+    "explanation": "**PD dementia requires established PD with motor symptoms before the dementia, impaired global cognition, impairment in more than one domain and cognitive impairment severe enough to affect daily living.** PD-MCI lacks the functional impairment; in DLB, dementia comes before or with the motor signs.\n\n**A. Function preserved.** This is PD-MCI.\n**B. Dementia before motor signs.** This timing points to DLB.\n**C. Multidomain decline after years of PD.** This fits PDD.\n**D. Motor limits only.** Disability from motor signs is not dementia.\n\nReference · Hazzard 8e, pp. 870–871.",
     "ref": "Hazzard 8e Ch 57 · p870",
     "images": [],
     "topic": 6,
@@ -256182,46 +256184,46 @@
     "source": "drill",
     "drillNumber": 12,
     "sourceChecked": {
-      "release": "v369",
-      "route": "round5-audit",
+      "release": "v670",
+      "route": "source-review",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed.",
-      "locator": "p. 870 (Lewy Body Disorders; Parkinson disease)",
+      "locator": "pp. 870–871",
       "outcome": "VERIFIED",
-      "changedAt": "2026-11-30T07:00:00+00:00"
+      "changedAt": "2026-12-12T22:53:11+02:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Objective deficits, independence preserved.** Objective cognitive impairment with preserved functional independence defines PD mild cognitive impairment. Parkinson disease dementia requires cognitive deficits severe enough to impair everyday functioning."
+          "body": ". Function preserved.** This is PD-MCI."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Dementia before motor symptoms.** Dementia preceding or occurring within one year of parkinsonism indicates Lewy body dementia."
+          "body": ". Dementia before motor signs.** This timing points to DLB."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Multidomain decline after established PD.** Multidomain cognitive impairment disrupting daily life after years of motor disease confirms PDD (p. 870)."
+          "body": ". Multidomain decline after years of PD.** This fits PDD."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Motor limits with preserved cognition.** Functional disability caused purely by rigidity or bradykinesia does not constitute dementia. Diagnosing Parkinson disease dementia requires cognitive decline itself to impair daily activities."
+          "body": ". Motor limits only.** Disability from motor signs is not dementia."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Parkinson disease dementia features multidomain cognitive decline impairing daily function after established motor disease.** Dementia developing more than one year after motor onset defines PDD, whereas earlier dementia defines DLB. Upwards of 80 percent of patients surviving 20 years with Parkinson disease eventually develop dementia.\n"
+        "text": "**PD dementia requires established PD with motor symptoms before the dementia, impaired global cognition, impairment in more than one domain and cognitive impairment severe enough to affect daily living.** PD-MCI lacks the functional impairment; in DLB, dementia comes before or with the motor signs.\n"
       },
       {
         "options": [
@@ -256244,9 +256246,10 @@
         ]
       },
       {
-        "text": "\nTrap: Motor disability impairs daily tasks too, whereas PDD requires cognitive-driven functional loss."
+        "text": "\nReference · Hazzard 8e, pp. 870–871."
       }
-    ]
+    ],
+    "content_changed": true
   },
   {
     "id": "mcq-1274723adbeb0ca0c00911ee",
@@ -256264,7 +256267,7 @@
       3
     ],
     "t": "Hazzard",
-    "explanation": "**Early well-formed visual hallucinations with an MMSE above 20 strongly suggest dementia with Lewy bodies.** Core DLB features also include fluctuating cognition, REM sleep behavior disorder, and spontaneous parkinsonism. By contrast, hallucinations in Alzheimer disease are uncommon early and typically emerge later.\n\n**A. Late visual hallucinations (MMSE below 10).** Late visual hallucinations with MMSE below 10 occur in advanced Alzheimer disease. Late-stage onset does not distinguish dementia with Lewy bodies from Alzheimer disease.\n**B. Late auditory hallucinations (MMSE below 10).** Late auditory hallucinations fail both timing and modality criteria for Lewy body dementia.\n**C. Early auditory hallucinations (MMSE above 20).** Auditory hallucinations are only supportive rather than a core Lewy body feature. Early dementia with Lewy bodies characteristically presents with recurrent, well-formed visual hallucinations.\n**D. Early visual hallucinations (MMSE above 20).** Early visual hallucinations with MMSE above 20 strongly indicate dementia with Lewy bodies (pp. 868, 871). Preserved global cognition highlights the early timing that separates DLB from Alzheimer disease.\n\nTrap: Nonvisual or late hallucinations do not distinguish DLB from advanced Alzheimer disease.",
+    "explanation": "**Visual hallucinations in a patient with an MMSE above 20 are highly suggestive of DLB rather than AD; hallucinations come earlier in DLB, while in AD they tend to appear in moderate to severe stages.**\n\n**A. Visual, MMSE below 10.** Hallucinations at this stage do not separate DLB from AD, since in DLB they come early.\n**B. Auditory, MMSE below 10.** Auditory hallucinations are not the DLB clue.\n**C. Auditory, MMSE above 20.** The clue is visual hallucinations.\n**D. Visual, MMSE above 20.** This is the clue.\n\nReference · Hazzard 8e, p. 871.",
     "ref": "Hazzard 8e Ch 57 · p871",
     "images": [],
     "topic": 6,
@@ -256279,34 +256282,34 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Late visual hallucinations (MMSE below 10).** Late visual hallucinations with MMSE below 10 occur in advanced Alzheimer disease. Late-stage onset does not distinguish dementia with Lewy bodies from Alzheimer disease."
+          "body": ". Visual, MMSE below 10.** Hallucinations at this stage do not separate DLB from AD, since in DLB they come early."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Late auditory hallucinations (MMSE below 10).** Late auditory hallucinations fail both timing and modality criteria for Lewy body dementia."
+          "body": ". Auditory, MMSE below 10.** Auditory hallucinations are not the DLB clue."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Early auditory hallucinations (MMSE above 20).** Auditory hallucinations are only supportive rather than a core Lewy body feature. Early dementia with Lewy bodies characteristically presents with recurrent, well-formed visual hallucinations."
+          "body": ". Auditory, MMSE above 20.** The clue is visual hallucinations."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Early visual hallucinations (MMSE above 20).** Early visual hallucinations with MMSE above 20 strongly indicate dementia with Lewy bodies (pp. 868, 871). Preserved global cognition highlights the early timing that separates DLB from Alzheimer disease."
+          "body": ". Visual, MMSE above 20.** This is the clue."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Early well-formed visual hallucinations with an MMSE above 20 strongly suggest dementia with Lewy bodies.** Core DLB features also include fluctuating cognition, REM sleep behavior disorder, and spontaneous parkinsonism. By contrast, hallucinations in Alzheimer disease are uncommon early and typically emerge later.\n"
+        "text": "**Visual hallucinations in a patient with an MMSE above 20 are highly suggestive of DLB rather than AD; hallucinations come earlier in DLB, while in AD they tend to appear in moderate to severe stages.**\n"
       },
       {
         "options": [
@@ -256329,16 +256332,16 @@
         ]
       },
       {
-        "text": "\nTrap: Nonvisual or late hallucinations do not distinguish DLB from advanced Alzheimer disease."
+        "text": "\nReference · Hazzard 8e, p. 871."
       }
     ],
     "sourceChecked": {
-      "release": "v369",
-      "route": "round5-audit",
+      "release": "v670",
+      "route": "source-review",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed.",
-      "locator": "pp. 868, 871 (Behavioral changes; Dementia with Lewy bodies)",
+      "locator": "p. 871",
       "outcome": "VERIFIED",
-      "changedAt": "2026-11-30T07:00:00+00:00"
+      "changedAt": "2026-12-12T22:53:11+02:00"
     },
     "content_changed": true
   },
