@@ -2,6 +2,13 @@
   "schema": 1,
   "releases": [
     {
+      "version": "v664",
+      "date": "2026-12-12",
+      "changes": [
+        "Questions on a wide screen: the question and its Book passage share one reading area, the question keeps a comfortable width and no longer narrows when you answer; Sources show each page and book source once, with a clear separator between items."
+      ]
+    },
+    {
       "version": "v663",
       "date": "2026-12-12",
       "changes": [
