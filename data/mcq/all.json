@@ -21301,7 +21301,7 @@
       2
     ],
     "t": "Hazzard",
-    "explanation": "**Post-stroke rehabilitation setting depends on recovery prognosis, therapy tolerance, and supervision needs.** Pre-rehabilitation assessment also weighs baseline function, comorbidities, cognition, motivation, and patient preferences. Unlike hip fracture, specialized stroke rehabilitation units improve function and home discharge rates.\n\n**A. Age, laterality, and bed supply.** Chronological age, stroke side, and bed availability do not dictate rehabilitation intensity.\n**B. Territory, service, and imaging.** Vascular territory, admitting team, and imaging guide acute stroke care rather than placement.\n**C. Prognosis, tolerance, and supervision.** Matching patients to intensive inpatient units depends on recovery potential, stamina, and supervision (p. 822).\n**D. Days post-stroke, census, and stay.** Arbitrary time cutoffs, hospital census, and length-of-stay metrics do not establish readiness.\n\nReference · Hazzard Ch 55 — REHABILITATION.",
+    "explanation": "**The rehabilitation setting is matched to the patient: prognosis, the level of medical and nursing care needed and the intensity of therapy the patient can tolerate decide it, together with the patient's preference.** Inpatient rehabilitation centers need at least 3 hours of therapy daily; skilled nursing facilities allow a slower pace.\n\n**A. Age, side of stroke, bed availability.** None of these predicts which setting will serve him.\n**B. Vascular territory, admitting service, imaging.** These describe the stroke, not his rehabilitation needs.\n**C. Recovery potential, tolerance, supervision.** These are the deciding factors.\n**D. Days since stroke, census, length of stay.** These are administrative, not patient factors.\n\nReference · Hazzard 8e, p. 822.",
     "ref": "Hazzard Ch 55 — REHABILITATION",
     "images": [],
     "topic": 36,
@@ -21310,46 +21310,46 @@
     "chapterTitle": "Rehabilitation",
     "sourceType": "Hazzard practice",
     "sourceChecked": {
-      "release": "v558",
-      "route": "v556-h8-option-balance",
+      "release": "v670",
+      "route": "source-review",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed.",
       "locator": "p. 822",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-09T01:00:00+02:00"
+      "changedAt": "2026-12-12T22:33:51+02:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Age, laterality, and bed supply.** Chronological age, stroke side, and bed availability do not dictate rehabilitation intensity."
+          "body": ". Age, side of stroke, bed availability.** None of these predicts which setting will serve him."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Territory, service, and imaging.** Vascular territory, admitting team, and imaging guide acute stroke care rather than placement."
+          "body": ". Vascular territory, admitting service, imaging.** These describe the stroke, not his rehabilitation needs."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Prognosis, tolerance, and supervision.** Matching patients to intensive inpatient units depends on recovery potential, stamina, and supervision (p. 822)."
+          "body": ". Recovery potential, tolerance, supervision.** These are the deciding factors."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Days post-stroke, census, and stay.** Arbitrary time cutoffs, hospital census, and length-of-stay metrics do not establish readiness."
+          "body": ". Days since stroke, census, length of stay.** These are administrative, not patient factors."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Post-stroke rehabilitation setting depends on recovery prognosis, therapy tolerance, and supervision needs.** Pre-rehabilitation assessment also weighs baseline function, comorbidities, cognition, motivation, and patient preferences. Unlike hip fracture, specialized stroke rehabilitation units improve function and home discharge rates.\n"
+        "text": "**The rehabilitation setting is matched to the patient: prognosis, the level of medical and nursing care needed and the intensity of therapy the patient can tolerate decide it, together with the patient's preference.** Inpatient rehabilitation centers need at least 3 hours of therapy daily; skilled nursing facilities allow a slower pace.\n"
       },
       {
         "options": [
@@ -21372,7 +21372,7 @@
         ]
       },
       {
-        "text": "\nReference · Hazzard Ch 55 — REHABILITATION."
+        "text": "\nReference · Hazzard 8e, p. 822."
       }
     ],
     "content_changed": true
@@ -50250,7 +50250,7 @@
       2
     ],
     "t": "Hazzard",
-    "explanation": "**Severe next-day soreness and generalized fatigue indicate excessive exercise load requiring dose reduction.** Exercise tolerance in older adults is checked during activity and again 24 hours later. Mild soreness is expected initially, whereas generalized fatigue signals that recovery time and exercise intensity need adjustment.\n\n**A. Low load, increase intensity.** Severe soreness and whole-body fatigue indicate overexertion rather than undertraining. Increasing intensity would worsen stress that already exceeded his tolerance.\n**B. Appropriate load, repeat same dose.** Mild soreness fits an appropriate workout, whereas severe soreness and fatigue do not.\n**C. Excessive load, adjust exercise dose.** Next-day severe soreness and fatigue require lowering intensity, duration, or frequency (p. 825).\n**D. Session completed, lengthen session.** Finishing a session does not prove the patient tolerated the exercise load.\n\nTrap: Mild soreness is normal after starting exercise, unlike severe soreness with generalized fatigue.",
+    "explanation": "**People starting or increasing exercise are asked how they feel 24 hours later; severe muscle soreness and general body fatigue mean the exercise stress was excessive.** Minor soreness is expected with most exercise.\n\n**A. Load too low.** Severe soreness signals the opposite.\n**B. Load appropriate.** Severe soreness and fatigue are not the expected response.\n**C. Load excessive, adjust.** The next session's dose is reduced.\n**D. Lengthen the session.** More exercise adds to an already excessive stress.\n\nReference · Hazzard 8e, pp. 824–825.",
     "ref": "Hazzard Ch 55 — REHABILITATION",
     "images": [],
     "topic": 36,
@@ -50259,46 +50259,46 @@
     "chapterTitle": "Rehabilitation",
     "sourceType": "Hazzard practice",
     "sourceChecked": {
-      "release": "v435",
-      "route": "section-I-recheck",
+      "release": "v670",
+      "route": "source-review",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed.",
-      "locator": "p. 825",
+      "locator": "p. 825; p. 824",
       "outcome": "VERIFIED",
-      "changedAt": "2026-10-11T17:02:00.731168+03:00"
+      "changedAt": "2026-12-12T22:33:51+02:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Low load, increase intensity.** Severe soreness and whole-body fatigue indicate overexertion rather than undertraining. Increasing intensity would worsen stress that already exceeded his tolerance."
+          "body": ". Load too low.** Severe soreness signals the opposite."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Appropriate load, repeat same dose.** Mild soreness fits an appropriate workout, whereas severe soreness and fatigue do not."
+          "body": ". Load appropriate.** Severe soreness and fatigue are not the expected response."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Excessive load, adjust exercise dose.** Next-day severe soreness and fatigue require lowering intensity, duration, or frequency (p. 825)."
+          "body": ". Load excessive, adjust.** The next session's dose is reduced."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Session completed, lengthen session.** Finishing a session does not prove the patient tolerated the exercise load."
+          "body": ". Lengthen the session.** More exercise adds to an already excessive stress."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Severe next-day soreness and generalized fatigue indicate excessive exercise load requiring dose reduction.** Exercise tolerance in older adults is checked during activity and again 24 hours later. Mild soreness is expected initially, whereas generalized fatigue signals that recovery time and exercise intensity need adjustment.\n"
+        "text": "**People starting or increasing exercise are asked how they feel 24 hours later; severe muscle soreness and general body fatigue mean the exercise stress was excessive.** Minor soreness is expected with most exercise.\n"
       },
       {
         "options": [
@@ -50321,7 +50321,7 @@
         ]
       },
       {
-        "text": "\nTrap: Mild soreness is normal after starting exercise, unlike severe soreness with generalized fatigue."
+        "text": "\nReference · Hazzard 8e, pp. 824–825."
       }
     ]
   },
@@ -50702,7 +50702,7 @@
     "id": "mcq-75fdc00ca50225501fbce7d9",
     "sourceIndex": 696,
     "kind": "practice",
-    "q": "A 72-year-old woman with dementia and bilateral knee osteoarthritis cannot reliably report pain and has reduced sensation in both legs. She repeatedly removes heating pads. The rehabilitation team considers supervised aquatic therapy. Which description of this modality is supported by Hazzard?",
+    "q": "A 72-year-old woman with dementia and bilateral knee osteoarthritis cannot reliably report pain and has reduced sensation in both legs. She repeatedly removes heating pads. The rehabilitation team considers supervised aquatic therapy. Which description of this modality is correct?",
     "o": [
       "Pool therapy combines heat and buoyancy to support upright activity",
       "Pool therapy combines whole-body heating with peripheral vasoconstriction during upright activity",
@@ -50714,7 +50714,7 @@
       0
     ],
     "t": "Hazzard",
-    "explanation": "**Therapeutic pools combine heat and buoyancy to support upright activity.** Whole-body heating causes significant vasodilation, so exiting the pool risks postural hypotension. Impaired cognition or sensation requires close supervision during pool entry, exercise, and exit.\n\n**A. Heat and buoyancy support activity.** Warmth and water buoyancy let patients with painful or weak joints walk upright (p. 826).\n**B. Whole-body heating with peripheral vasoconstriction.** Total body heating in a warm pool causes vasodilation rather than vasoconstriction.\n**C. Cold immersion supports upright activity.** Buoyancy supports upright movement while therapeutic pools provide warmth rather than cold immersion.\n**D. Heating prevents post-pool postural hypotension.** Pool heating causes vasodilation that increases postural hypotension risk upon exit.\n\nTrap: Warm pools support movement, yet vasodilation creates postural hypotension risk upon exit.",
+    "explanation": "**A therapeutic pool combines heat and buoyancy to support upright activity, so people with weakness and pain who cannot walk on land can often walk and exercise in the pool.** Whole-body heating causes vasodilation, so postural hypotension on leaving the pool is a risk.\n\n**A. Heat and buoyancy.** This is how pool therapy supports upright activity.\n**B. Heating with vasoconstriction.** Whole-body heating causes vasodilation.\n**C. Cold immersion.** Therapeutic pools are warm; cold-water immersion is a form of cryotherapy.\n**D. Heating prevents postural hypotension.** Heating causes vasodilation and risks postural hypotension on leaving the pool.\n\nReference · Hazzard 8e, p. 826.",
     "ref": "Hazzard Ch 55 — REHABILITATION",
     "images": [],
     "topic": 36,
@@ -50723,46 +50723,46 @@
     "chapterTitle": "Rehabilitation",
     "sourceType": "Hazzard practice",
     "sourceChecked": {
-      "release": "v435",
-      "route": "section-I-recheck",
+      "release": "v670",
+      "route": "source-review",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed.",
       "locator": "p. 826",
       "outcome": "VERIFIED",
-      "changedAt": "2026-10-11T18:46:29.394019+03:00"
+      "changedAt": "2026-12-12T22:33:51+02:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Heat and buoyancy support activity.** Warmth and water buoyancy let patients with painful or weak joints walk upright (p. 826)."
+          "body": ". Heat and buoyancy.** This is how pool therapy supports upright activity."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Whole-body heating with peripheral vasoconstriction.** Total body heating in a warm pool causes vasodilation rather than vasoconstriction."
+          "body": ". Heating with vasoconstriction.** Whole-body heating causes vasodilation."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Cold immersion supports upright activity.** Buoyancy supports upright movement while therapeutic pools provide warmth rather than cold immersion."
+          "body": ". Cold immersion.** Therapeutic pools are warm; cold-water immersion is a form of cryotherapy."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Heating prevents post-pool postural hypotension.** Pool heating causes vasodilation that increases postural hypotension risk upon exit."
+          "body": ". Heating prevents postural hypotension.** Heating causes vasodilation and risks postural hypotension on leaving the pool."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Therapeutic pools combine heat and buoyancy to support upright activity.** Whole-body heating causes significant vasodilation, so exiting the pool risks postural hypotension. Impaired cognition or sensation requires close supervision during pool entry, exercise, and exit.\n"
+        "text": "**A therapeutic pool combines heat and buoyancy to support upright activity, so people with weakness and pain who cannot walk on land can often walk and exercise in the pool.** Whole-body heating causes vasodilation, so postural hypotension on leaving the pool is a risk.\n"
       },
       {
         "options": [
@@ -50785,19 +50785,20 @@
         ]
       },
       {
-        "text": "\nTrap: Warm pools support movement, yet vasodilation creates postural hypotension risk upon exit."
+        "text": "\nReference · Hazzard 8e, p. 826."
       }
-    ]
+    ],
+    "content_changed": true
   },
   {
     "id": "mcq-2b19cd57f43b9ccddde5e45a",
     "sourceIndex": 697,
     "kind": "practice",
-    "q": "An 82-year-old man with an MI six months ago and chronic heart failure (EF 35%) is considered for aquatic therapy after a hip fracture. He has mild chest discomfort with minimal exertion on land. Which concern about warm-water therapy is supported by Hazzard?",
+    "q": "An 82-year-old man with an MI six months ago and chronic heart failure (EF 35%) is considered for aquatic therapy after a hip fracture. He has mild chest discomfort with minimal exertion on land. Which concern about warm-water therapy applies to him?",
     "o": [
       "Increased weight bearing in water may worsen hip pain",
       "Vasoconstriction on leaving the pool may cause hypertension",
-      "Whole-body heating may cause vasodilation and chest pain",
+      "Whole-body heating may cause vasodilation and angina",
       "Reduced buoyancy in warm water may limit support for walking"
     ],
     "c": 2,
@@ -50805,7 +50806,7 @@
       2
     ],
     "t": "Hazzard",
-    "explanation": "**Whole-body heating in a warm pool causes vasodilation that can provoke chest pain.** Patients with cardiac insufficiency face added cardiovascular stress beyond the exercise load itself. Leaving a warm pool also poses a risk of postural hypotension for every patient.\n\n**A. Increased weight bearing worsens pain.** Buoyancy in a therapeutic pool reduces joint loading and supports upright walking. Patients with hip pain often move more easily in water than on land.\n**B. Vasoconstriction and hypertension after exiting.** Warm-water immersion causes peripheral vasodilation rather than vasoconstriction. Exiting the pool risks postural hypotension rather than elevated blood pressure.\n**C. Vasodilation and exertional chest pain.** Total body heating induces marked vasodilation that can trigger myocardial ischemia in heart failure (p. 826).\n**D. Reduced buoyancy limits walking support.** Therapeutic pools combine warmth with buoyancy specifically to support upright walking.\n\nTrap: Pool buoyancy helps joint pain, yet warm-water vasodilation can stress fragile cardiac reserve.",
+    "explanation": "**Total body heating in a therapeutic pool produces significant vasodilation, so patients with cardiac insufficiency may experience chest pain.** Postural hypotension on leaving the pool is a further risk.\n\n**A. More weight bearing.** Buoyancy reduces weight bearing in water.\n**B. Hypertension on exit.** Leaving the pool risks postural hypotension, not hypertension.\n**C. Vasodilation and chest pain.** This is the cardiac risk of warm-water therapy.\n**D. Reduced buoyancy.** Warm water does not reduce buoyancy.\n\nReference · Hazzard 8e, p. 826.",
     "ref": "Hazzard 8e · 826, Ch 55",
     "images": [],
     "topic": 36,
@@ -50817,12 +50818,12 @@
       48
     ],
     "sourceChecked": {
-      "release": "v435",
-      "route": "section-I-recheck",
+      "release": "v670",
+      "route": "source-review",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed.",
       "locator": "p. 826",
       "outcome": "VERIFIED",
-      "changedAt": "2026-10-11T18:22:04.863896+03:00"
+      "changedAt": "2026-12-12T22:33:51+02:00"
     },
     "label": "Source: Hazzard 8e · 826, Ch 55",
     "optionRationales": [
@@ -50830,34 +50831,34 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Increased weight bearing worsens pain.** Buoyancy in a therapeutic pool reduces joint loading and supports upright walking. Patients with hip pain often move more easily in water than on land."
+          "body": ". More weight bearing.** Buoyancy reduces weight bearing in water."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Vasoconstriction and hypertension after exiting.** Warm-water immersion causes peripheral vasodilation rather than vasoconstriction. Exiting the pool risks postural hypotension rather than elevated blood pressure."
+          "body": ". Hypertension on exit.** Leaving the pool risks postural hypotension, not hypertension."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Vasodilation and exertional chest pain.** Total body heating induces marked vasodilation that can trigger myocardial ischemia in heart failure (p. 826)."
+          "body": ". Vasodilation and chest pain.** This is the cardiac risk of warm-water therapy."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Reduced buoyancy limits walking support.** Therapeutic pools combine warmth with buoyancy specifically to support upright walking."
+          "body": ". Reduced buoyancy.** Warm water does not reduce buoyancy."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Whole-body heating in a warm pool causes vasodilation that can provoke chest pain.** Patients with cardiac insufficiency face added cardiovascular stress beyond the exercise load itself. Leaving a warm pool also poses a risk of postural hypotension for every patient.\n"
+        "text": "**Total body heating in a therapeutic pool produces significant vasodilation, so patients with cardiac insufficiency may experience chest pain.** Postural hypotension on leaving the pool is a further risk.\n"
       },
       {
         "options": [
@@ -50880,9 +50881,10 @@
         ]
       },
       {
-        "text": "\nTrap: Pool buoyancy helps joint pain, yet warm-water vasodilation can stress fragile cardiac reserve."
+        "text": "\nReference · Hazzard 8e, p. 826."
       }
-    ]
+    ],
+    "content_changed": true
   },
   {
     "id": "mcq-2c112419b704cf2ee7c61fc6",
@@ -50994,7 +50996,7 @@
       1
     ],
     "t": "Hazzard",
-    "explanation": "**Therapeutic ultrasound heats deep tissue by converting absorbed acoustic energy into heat.** Deep heating increases blood flow and connective-tissue extensibility to relieve contractures, tendonitis, and pain. Clinicians avoid applying ultrasound near the brain, eyes, gonads, pacemakers, or joint prostheses.\n\n**A. Electrical current activates motor units.** Electrical motor-unit activation describes neuromuscular electrical stimulation rather than therapeutic ultrasound. Neuromuscular stimulation targets weak muscles like tibialis anterior, whereas ultrasound delivers acoustic energy.\n**B. Absorbed acoustic energy becomes heat.** Tissues absorb ultrasound acoustic waves and convert that energy into deep therapeutic heat (p. 826).\n**C. Local cooling slows nerve conduction.** Slowing nerve conduction velocity is an effect of cryotherapy rather than deep heating.\n**D. Infrared energy releases nitric oxide.** Nitric oxide release from hemoglobin is the proposed mechanism of monochromatic infrared energy. Most clinical trials showed infrared pads performed no better than placebo for sensation.\n\nTrap: Each distractor names a real modality mechanism rather than matching ultrasound's acoustic energy.",
+    "explanation": "**Ultrasound, the most popular deep heating modality, is acoustic energy that is converted into heat when tissues absorb it.** It is used for contractures, tendonitis and musculoskeletal pain.\n\n**A. Electrical current activates muscle.** This describes neuromuscular stimulation.\n**B. Acoustic energy converted to heat.** This is ultrasound's mechanism.\n**C. Local cooling slows nerves.** This describes cryotherapy.\n**D. Infrared light releases nitric oxide.** This describes monochromatic infrared energy (MIRE).\n\nReference · Hazzard 8e, p. 826.",
     "ref": "Hazzard Ch 55 — REHABILITATION",
     "images": [],
     "topic": 14,
@@ -51003,46 +51005,46 @@
     "chapterTitle": "Rehabilitation",
     "sourceType": "Hazzard practice",
     "sourceChecked": {
-      "release": "v435",
-      "route": "section-I-recheck",
+      "release": "v670",
+      "route": "source-review",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed.",
       "locator": "p. 826",
       "outcome": "VERIFIED",
-      "changedAt": "2026-10-11T18:22:04.863896+03:00"
+      "changedAt": "2026-12-12T22:33:51+02:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Electrical current activates motor units.** Electrical motor-unit activation describes neuromuscular electrical stimulation rather than therapeutic ultrasound. Neuromuscular stimulation targets weak muscles like tibialis anterior, whereas ultrasound delivers acoustic energy."
+          "body": ". Electrical current activates muscle.** This describes neuromuscular stimulation."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Absorbed acoustic energy becomes heat.** Tissues absorb ultrasound acoustic waves and convert that energy into deep therapeutic heat (p. 826)."
+          "body": ". Acoustic energy converted to heat.** This is ultrasound's mechanism."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Local cooling slows nerve conduction.** Slowing nerve conduction velocity is an effect of cryotherapy rather than deep heating."
+          "body": ". Local cooling slows nerves.** This describes cryotherapy."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Infrared energy releases nitric oxide.** Nitric oxide release from hemoglobin is the proposed mechanism of monochromatic infrared energy. Most clinical trials showed infrared pads performed no better than placebo for sensation."
+          "body": ". Infrared light releases nitric oxide.** This describes monochromatic infrared energy (MIRE)."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Therapeutic ultrasound heats deep tissue by converting absorbed acoustic energy into heat.** Deep heating increases blood flow and connective-tissue extensibility to relieve contractures, tendonitis, and pain. Clinicians avoid applying ultrasound near the brain, eyes, gonads, pacemakers, or joint prostheses.\n"
+        "text": "**Ultrasound, the most popular deep heating modality, is acoustic energy that is converted into heat when tissues absorb it.** It is used for contractures, tendonitis and musculoskeletal pain.\n"
       },
       {
         "options": [
@@ -51065,7 +51067,7 @@
         ]
       },
       {
-        "text": "\nTrap: Each distractor names a real modality mechanism rather than matching ultrasound's acoustic energy."
+        "text": "\nReference · Hazzard 8e, p. 826."
       }
     ]
   },
@@ -51085,7 +51087,7 @@
       1
     ],
     "t": "Hazzard",
-    "explanation": "**Rheumatoid arthritis with Raynaud disease permits local heat while avoiding all cold therapy.** Heating pads improve tissue extensibility and pain when skin sensation and teaching are intact. Cryotherapy causes digital vasoconstriction and must be avoided in Raynaud disease.\n\n**A. Local vapocoolant spray cryotherapy.** Vapocoolant sprays deliver cryotherapy that triggers digital vasoconstriction in Raynaud disease. All cold modalities are contraindicated despite intact sensation and caregiver instruction.\n**B. Local superficial heating pad.** Superficial heating pads ease rheumatoid hand pain and stiffness without triggering cold vasospasm (p.826).\n**C. Local direct ice massage.** Ice massage applies direct cryotherapy that provokes cutaneous vasoconstriction in Raynaud disease.\n**D. Local cold-water hand immersion.** Cold-water immersion exposes the entire hand to cryotherapy, triggering Raynaud vasospasm. Superficial heat replaces cold therapy whenever Raynaud disease coexists with arthritis.\n\nTrap: Three distractors are all cryotherapy modalities contraindicated once Raynaud disease is present.",
+    "explanation": "**Superficial heat, such as hot packs and heating pads, benefits people with osteoarthritis and rheumatoid arthritis.** Cold therapy should be avoided in arterial insufficiency, impaired sensation, cold hypersensitivity and Raynaud disease.\n\n**A. Vapocoolant spray.** This is cryotherapy, avoided in Raynaud disease.\n**B. Heating pad.** Superficial heat suits her arthritis and is not limited by Raynaud disease.\n**C. Ice massage.** Cryotherapy is avoided in Raynaud disease.\n**D. Cold-water immersion.** Cryotherapy is avoided in Raynaud disease.\n\nReference · Hazzard 8e, p. 826.",
     "ref": "Hazzard 8e (marked) · p.826",
     "images": [],
     "topic": 36,
@@ -51096,46 +51098,46 @@
     "topics": [],
     "label": "Source: Hazzard 8e (marked) · p.826",
     "sourceChecked": {
-      "release": "v435",
-      "route": "section-I-recheck",
+      "release": "v670",
+      "route": "source-review",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed.",
       "locator": "p. 826",
       "outcome": "VERIFIED",
-      "changedAt": "2026-10-10T21:50:07.469320+03:00"
+      "changedAt": "2026-12-12T22:33:51+02:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Local vapocoolant spray cryotherapy.** Vapocoolant sprays deliver cryotherapy that triggers digital vasoconstriction in Raynaud disease. All cold modalities are contraindicated despite intact sensation and caregiver instruction."
+          "body": ". Vapocoolant spray.** This is cryotherapy, avoided in Raynaud disease."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Local superficial heating pad.** Superficial heating pads ease rheumatoid hand pain and stiffness without triggering cold vasospasm (p.826)."
+          "body": ". Heating pad.** Superficial heat suits her arthritis and is not limited by Raynaud disease."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Local direct ice massage.** Ice massage applies direct cryotherapy that provokes cutaneous vasoconstriction in Raynaud disease."
+          "body": ". Ice massage.** Cryotherapy is avoided in Raynaud disease."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Local cold-water hand immersion.** Cold-water immersion exposes the entire hand to cryotherapy, triggering Raynaud vasospasm. Superficial heat replaces cold therapy whenever Raynaud disease coexists with arthritis."
+          "body": ". Cold-water immersion.** Cryotherapy is avoided in Raynaud disease."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Rheumatoid arthritis with Raynaud disease permits local heat while avoiding all cold therapy.** Heating pads improve tissue extensibility and pain when skin sensation and teaching are intact. Cryotherapy causes digital vasoconstriction and must be avoided in Raynaud disease.\n"
+        "text": "**Superficial heat, such as hot packs and heating pads, benefits people with osteoarthritis and rheumatoid arthritis.** Cold therapy should be avoided in arterial insufficiency, impaired sensation, cold hypersensitivity and Raynaud disease.\n"
       },
       {
         "options": [
@@ -51158,7 +51160,7 @@
         ]
       },
       {
-        "text": "\nTrap: Three distractors are all cryotherapy modalities contraindicated once Raynaud disease is present."
+        "text": "\nReference · Hazzard 8e, p. 826."
       }
     ]
   },
@@ -51169,7 +51171,7 @@
     "q": "An older patient with foot drop is beginning neuromuscular electrical stimulation. Why should the therapist provide rest intervals?",
     "o": [
       "Smaller fatigue-resistant units are usually recruited before larger units during stimulation",
-      "Electrical recruitment of fatigable motor units can exhaust the muscle",
+      "Stimulation recruits fatigable motor units first and tires the muscle",
       "Rest can improve recruitment by increasing the current at a fixed stimulator setting",
       "Rest can prevent early recruitment of large motor units in the next contraction"
     ],
@@ -51178,7 +51180,7 @@
       1
     ],
     "t": "Hazzard",
-    "explanation": "**Neuromuscular electrical stimulation activates selected muscles through electrical pulses.** Stimulating the anterior tibialis during the swing phase of gait can help prevent foot drop after a stroke.\n\n**A. Small units recruited before large.** Recruiting smaller, fatigue-resistant motor units before larger fatigable units describes normal voluntary muscle contraction, not electrically induced contraction. Electrical stimulation reverses that recruitment order.\n**B. Rapid muscle fatigue.** Electrical stimulation recruits larger, easily fatigued motor units first. Rest intervals and limits on contraction duration and frequency help reduce fatigue.\n**C. Rest increases current at fixed setting.** Delivered electrical current is controlled by the stimulator output settings and electrode impedance, not by rest periods. Rest intervals preserve muscle contractile capacity rather than boosting stimulator current.\n**D. Rest prevents early large-unit recruitment.** Rest periods allow fatigued muscle fibers to recover metabolically, but they do not alter the underlying biophysical recruitment order of electrical stimulation, which still activates larger-diameter fibers first on the next pulse.\n\nTrap: Do not apply Henneman's voluntary recruitment order (small fatigue-resistant units first) to electrical stimulation, which reverses recruitment and fatigues muscle quickly.\n\nReference · Hazzard 8e, Ch 55, p. 826",
+    "explanation": "**Electrical stimulation recruits the larger, fatigable motor units first, the reverse of voluntary contraction, so fatigue comes quickly.** Adequate rest periods and limits on the duration and frequency of contractions lessen it.\n\n**A. Small units first.** That is the order of voluntary contraction; stimulation reverses it.\n**B. Fatigable units exhaust the muscle.** This is why rest intervals are given.\n**C. Rest raises the current.** Rest does not change the stimulator output.\n**D. Rest prevents large-unit recruitment.** Stimulation recruits large units first whatever the rest.\n\nReference · Hazzard 8e, p. 826.",
     "ref": "Hazzard 8e (marked) · p. 826",
     "images": [],
     "topic": 36,
@@ -51189,46 +51191,46 @@
     "topics": [],
     "label": "Source: Hazzard 8e (marked) · p. 826",
     "sourceChecked": {
-      "release": "v365",
-      "route": "full-treatment-r1",
+      "release": "v670",
+      "route": "source-review",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed.",
       "locator": "p. 826",
       "outcome": "VERIFIED",
-      "changedAt": "2026-11-30T02:00:00+00:00"
+      "changedAt": "2026-12-12T22:33:51+02:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Small units recruited before large.** Recruiting smaller, fatigue-resistant motor units before larger fatigable units describes normal voluntary muscle contraction, not electrically induced contraction. Electrical stimulation reverses that recruitment order."
+          "body": ". Small units first.** That is the order of voluntary contraction; stimulation reverses it."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Rapid muscle fatigue.** Electrical stimulation recruits larger, easily fatigued motor units first. Rest intervals and limits on contraction duration and frequency help reduce fatigue."
+          "body": ". Fatigable units exhaust the muscle.** This is why rest intervals are given."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Rest increases current at fixed setting.** Delivered electrical current is controlled by the stimulator output settings and electrode impedance, not by rest periods. Rest intervals preserve muscle contractile capacity rather than boosting stimulator current."
+          "body": ". Rest raises the current.** Rest does not change the stimulator output."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Rest prevents early large-unit recruitment.** Rest periods allow fatigued muscle fibers to recover metabolically, but they do not alter the underlying biophysical recruitment order of electrical stimulation, which still activates larger-diameter fibers first on the next pulse."
+          "body": ". Rest prevents large-unit recruitment.** Stimulation recruits large units first whatever the rest."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Neuromuscular electrical stimulation activates selected muscles through electrical pulses.** Stimulating the anterior tibialis during the swing phase of gait can help prevent foot drop after a stroke.\n"
+        "text": "**Electrical stimulation recruits the larger, fatigable motor units first, the reverse of voluntary contraction, so fatigue comes quickly.** Adequate rest periods and limits on the duration and frequency of contractions lessen it.\n"
       },
       {
         "options": [
@@ -51251,7 +51253,7 @@
         ]
       },
       {
-        "text": "\nTrap: Do not apply Henneman's voluntary recruitment order (small fatigue-resistant units first) to electrical stimulation, which reverses recruitment and fatigues muscle quickly.\n\nReference · Hazzard 8e, Ch 55, p. 826"
+        "text": "\nReference · Hazzard 8e, p. 826."
       }
     ],
     "content_changed": true
@@ -51260,7 +51262,7 @@
     "id": "mcq-53b10a4c302b8b0a6d5b87a8",
     "sourceIndex": 702,
     "kind": "practice",
-    "q": "A 77-year-old woman with multiple sclerosis has heat intolerance and increased spasticity in hot conditions. Chronic pain and weakness limit walking on land. She wants aquatic therapy but fears symptom worsening. Which pool-temperature adaptation addresses the concern described in Hazzard?",
+    "q": "A 77-year-old woman with multiple sclerosis has heat intolerance and increased spasticity in hot conditions. Chronic pain and weakness limit walking on land. She wants aquatic therapy but fears symptom worsening. Which pool-temperature adaptation addresses her concern?",
     "o": [
       "Use a warm therapeutic pool above 36.7 °C to promote muscle relaxation",
       "Use a cool therapeutic pool below 32.2 °C to support upright exercise",
@@ -51272,7 +51274,7 @@
       1
     ],
     "t": "Hazzard",
-    "explanation": "**Heat-intolerant patients with multiple sclerosis need a cool pool below 32.2 °C.** Cool water preserves buoyancy for upright walking while preventing core temperature rises that worsen neurologic symptoms.\n\n**A. Warm pool above 36.7 °C.** Water above 36.7 °C raises core temperature and worsens multiple sclerosis symptoms.\n**B. Cool pool below 32.2 °C.** Water kept below 32.2 °C provides buoyancy for walking without overheating the patient (p. 826).\n**C. Short sessions above 35.0 °C.** Shorter sessions still expose the patient to overheating above 35.0 °C.\n**D. Avoid water below 33.3 °C.** Multiple sclerosis heat intolerance requires an upper temperature ceiling rather than a floor.\n\nTrap: Warm water seems soothing for spasticity, yet heat triggers worsening in multiple sclerosis.",
+    "explanation": "**People with heat intolerance, such as those with multiple sclerosis, may need a cool pool below 90°F (32.2°C).** A pool otherwise combines heat and buoyancy to support upright exercise.\n\n**A. Warm pool above 36.7 °C.** Heat is what she cannot tolerate.\n**B. Cool pool below 32.2 °C.** This is the adaptation for heat intolerance.\n**C. Above 35.0 °C, short sessions.** Shorter sessions do not remove the heat.\n**D. Avoid water below 33.3 °C.** A cooler pool is what heat intolerance needs.\n\nReference · Hazzard 8e, p. 826.",
     "ref": "Hazzard Ch 55 — REHABILITATION",
     "images": [],
     "topic": 36,
@@ -51281,46 +51283,46 @@
     "chapterTitle": "Rehabilitation",
     "sourceType": "Hazzard practice",
     "sourceChecked": {
-      "release": "v393",
-      "route": "g4-audit",
+      "release": "v670",
+      "route": "source-review",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed.",
       "locator": "p. 826",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-02"
+      "changedAt": "2026-12-12T22:33:51+02:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Warm pool above 36.7 °C.** Water above 36.7 °C raises core temperature and worsens multiple sclerosis symptoms."
+          "body": ". Warm pool above 36.7 °C.** Heat is what she cannot tolerate."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Cool pool below 32.2 °C.** Water kept below 32.2 °C provides buoyancy for walking without overheating the patient (p. 826)."
+          "body": ". Cool pool below 32.2 °C.** This is the adaptation for heat intolerance."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Short sessions above 35.0 °C.** Shorter sessions still expose the patient to overheating above 35.0 °C."
+          "body": ". Above 35.0 °C, short sessions.** Shorter sessions do not remove the heat."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Avoid water below 33.3 °C.** Multiple sclerosis heat intolerance requires an upper temperature ceiling rather than a floor."
+          "body": ". Avoid water below 33.3 °C.** A cooler pool is what heat intolerance needs."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Heat-intolerant patients with multiple sclerosis need a cool pool below 32.2 °C.** Cool water preserves buoyancy for upright walking while preventing core temperature rises that worsen neurologic symptoms.\n"
+        "text": "**People with heat intolerance, such as those with multiple sclerosis, may need a cool pool below 90°F (32.2°C).** A pool otherwise combines heat and buoyancy to support upright exercise.\n"
       },
       {
         "options": [
@@ -51343,7 +51345,7 @@
         ]
       },
       {
-        "text": "\nTrap: Warm water seems soothing for spasticity, yet heat triggers worsening in multiple sclerosis."
+        "text": "\nReference · Hazzard 8e, p. 826."
       }
     ],
     "content_changed": true
@@ -51352,11 +51354,11 @@
     "id": "mcq-6c750e6f74bd836077090e32",
     "sourceIndex": 703,
     "kind": "practice",
-    "q": "A 71-year-old man with peripheral arterial disease and diabetes has chronic lower-extremity pain and reduced mobility. His clinician is reviewing physical modalities for pain management. Which statement about local cryotherapy is accurate according to Hazzard?",
+    "q": "A 71-year-old man with peripheral arterial disease and diabetes has chronic lower-extremity pain and reduced mobility. His clinician is reviewing physical modalities for pain management. Which statement about local cryotherapy is accurate?",
     "o": [
       "Cryotherapy increases cutaneous blood flow and connective tissue extensibility.",
       "Cryotherapy reduces joint stiffness and accelerates nerve conduction velocity.",
-      "Cryotherapy induces vasoconstriction and should be avoided in arterial insufficiency.",
+      "Cryotherapy induces vasoconstriction and is unsuitable with poor limb circulation.",
       "Cryotherapy provides long-term analgesia and remains safe despite impaired sensation."
     ],
     "c": 2,
@@ -51364,7 +51366,7 @@
       2
     ],
     "t": "Hazzard",
-    "explanation": "**Cryotherapy causes cutaneous vasoconstriction and should be avoided in arterial insufficiency.** Cold also slows nerve conduction, increases joint stiffness, and provides short-term analgesia. Clinicians avoid cold modalities in impaired sensation, cold hypersensitivity, and Raynaud disease.\n\n**A. Increases flow and tissue extensibility.** Heat modalities increase cutaneous blood flow and connective tissue extensibility. Cryotherapy produces the opposite vascular response by constricting skin vessels.\n**B. Reduces stiffness and speeds conduction.** Cryotherapy increases joint stiffness and slows nerve conduction velocity. Slower nerve conduction contributes to cold-induced short-term pain relief.\n**C. Vasoconstriction avoided in arterial disease.** Cutaneous vasoconstriction reduces perfusion in skin already compromised by peripheral arterial disease (p. 826).\n**D. Long-term relief despite impaired sensation.** Cryotherapy provides only short-term analgesia rather than lasting pain relief. Impaired sensation also contraindicates cold therapy because patients cannot detect tissue injury.\n\nTrap: Cold causes vasoconstriction, slower nerve conduction, and stiffer joints rather than heat effects.",
+    "explanation": "**Cold causes cutaneous vasoconstriction, slower nerve conduction, less spasticity and stiffer joints; it gives short-term analgesia.** It is avoided in arterial insufficiency, impaired sensation, cold hypersensitivity and Raynaud disease.\n\n**A. More blood flow and extensibility.** These are effects of heat.\n**B. Less stiffness, faster conduction.** Cold increases joint stiffness and slows nerve conduction.\n**C. Vasoconstriction, avoid in arterial insufficiency.** This is correct.\n**D. Long-term analgesia, safe without sensation.** Analgesia is short term, and impaired sensation is a contraindication.\n\nReference · Hazzard 8e, p. 826.",
     "ref": "Hazzard Ch 55 — REHABILITATION",
     "images": [],
     "topic": 36,
@@ -51373,46 +51375,46 @@
     "chapterTitle": "Rehabilitation",
     "sourceType": "Hazzard practice",
     "sourceChecked": {
-      "release": "v365",
-      "route": "full-treatment-r1",
+      "release": "v670",
+      "route": "source-review",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed.",
       "locator": "p. 826",
       "outcome": "VERIFIED",
-      "changedAt": "2026-11-30T02:00:00+00:00"
+      "changedAt": "2026-12-12T22:33:51+02:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Increases flow and tissue extensibility.** Heat modalities increase cutaneous blood flow and connective tissue extensibility. Cryotherapy produces the opposite vascular response by constricting skin vessels."
+          "body": ". More blood flow and extensibility.** These are effects of heat."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Reduces stiffness and speeds conduction.** Cryotherapy increases joint stiffness and slows nerve conduction velocity. Slower nerve conduction contributes to cold-induced short-term pain relief."
+          "body": ". Less stiffness, faster conduction.** Cold increases joint stiffness and slows nerve conduction."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Vasoconstriction avoided in arterial disease.** Cutaneous vasoconstriction reduces perfusion in skin already compromised by peripheral arterial disease (p. 826)."
+          "body": ". Vasoconstriction, avoid in arterial insufficiency.** This is correct."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Long-term relief despite impaired sensation.** Cryotherapy provides only short-term analgesia rather than lasting pain relief. Impaired sensation also contraindicates cold therapy because patients cannot detect tissue injury."
+          "body": ". Long-term analgesia, safe without sensation.** Analgesia is short term, and impaired sensation is a contraindication."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Cryotherapy causes cutaneous vasoconstriction and should be avoided in arterial insufficiency.** Cold also slows nerve conduction, increases joint stiffness, and provides short-term analgesia. Clinicians avoid cold modalities in impaired sensation, cold hypersensitivity, and Raynaud disease.\n"
+        "text": "**Cold causes cutaneous vasoconstriction, slower nerve conduction, less spasticity and stiffer joints; it gives short-term analgesia.** It is avoided in arterial insufficiency, impaired sensation, cold hypersensitivity and Raynaud disease.\n"
       },
       {
         "options": [
@@ -51435,7 +51437,7 @@
         ]
       },
       {
-        "text": "\nTrap: Cold causes vasoconstriction, slower nerve conduction, and stiffer joints rather than heat effects."
+        "text": "\nReference · Hazzard 8e, p. 826."
       }
     ],
     "content_changed": true
@@ -51456,7 +51458,7 @@
       1
     ],
     "t": "Hazzard",
-    "explanation": "**Neuromuscular stimulation retrains pain-inhibited quadriceps after knee surgery and counteracts disuse atrophy.** Electrical stimulation recruits large fatigable motor units immediately, so stimulated muscles fatigue quickly and require rest periods. After stroke, it can also activate the tibialis anterior to prevent foot drop during swing.\n\n**A. Suppress activation and prolong immobilization.** Neuromuscular stimulation activates inhibited muscles rather than suppressing contraction. Immobilization worsens the disuse atrophy that electrical stimulation aims to prevent.\n**B. Retrain quadriceps and limit atrophy.** Stimulated contractions restore activation in a quadriceps inhibited by pain and joint effusion (p. 826).\n**C. Small fatigue-resistant units first.** Voluntary contraction recruits small fatigue-resistant motor units before larger units. Electrical stimulation reverses that order by recruiting fatigable fibers from the start.\n**D. Restore sensation with light therapy.** Near-infrared light therapy does not produce neuromuscular contraction to retrain inhibited quadriceps.\n\nTrap: Electrical stimulation reverses normal voluntary recruitment and recruits fatigable muscle fibers first.",
+    "explanation": "**After knee surgery or injury, people often 'forget' how to contract the quadriceps because of pain or effusion; neuromuscular stimulation retrains the muscle and counteracts the atrophy of immobilization.**\n\n**A. Suppress activation.** The goal is to restore activation.\n**B. Retrain activation, counter atrophy.** This is the purpose here.\n**C. Small units first.** Stimulation recruits large fatigable units first.\n**D. Restore sensation with near-infrared light.** This describes MIRE, not muscle stimulation.\n\nReference · Hazzard 8e, p. 826.",
     "ref": "Hazzard Ch 55 — REHABILITATION",
     "images": [],
     "topic": 36,
@@ -51465,46 +51467,46 @@
     "chapterTitle": "Rehabilitation",
     "sourceType": "Hazzard practice",
     "sourceChecked": {
-      "release": "v435",
-      "route": "section-I-recheck",
+      "release": "v670",
+      "route": "source-review",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed.",
       "locator": "p. 826",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-02"
+      "changedAt": "2026-12-12T22:33:51+02:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Suppress activation and prolong immobilization.** Neuromuscular stimulation activates inhibited muscles rather than suppressing contraction. Immobilization worsens the disuse atrophy that electrical stimulation aims to prevent."
+          "body": ". Suppress activation.** The goal is to restore activation."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Retrain quadriceps and limit atrophy.** Stimulated contractions restore activation in a quadriceps inhibited by pain and joint effusion (p. 826)."
+          "body": ". Retrain activation, counter atrophy.** This is the purpose here."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Small fatigue-resistant units first.** Voluntary contraction recruits small fatigue-resistant motor units before larger units. Electrical stimulation reverses that order by recruiting fatigable fibers from the start."
+          "body": ". Small units first.** Stimulation recruits large fatigable units first."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Restore sensation with light therapy.** Near-infrared light therapy does not produce neuromuscular contraction to retrain inhibited quadriceps."
+          "body": ". Restore sensation with near-infrared light.** This describes MIRE, not muscle stimulation."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Neuromuscular stimulation retrains pain-inhibited quadriceps after knee surgery and counteracts disuse atrophy.** Electrical stimulation recruits large fatigable motor units immediately, so stimulated muscles fatigue quickly and require rest periods. After stroke, it can also activate the tibialis anterior to prevent foot drop during swing.\n"
+        "text": "**After knee surgery or injury, people often 'forget' how to contract the quadriceps because of pain or effusion; neuromuscular stimulation retrains the muscle and counteracts the atrophy of immobilization.**\n"
       },
       {
         "options": [
@@ -51527,7 +51529,7 @@
         ]
       },
       {
-        "text": "\nTrap: Electrical stimulation reverses normal voluntary recruitment and recruits fatigable muscle fibers first."
+        "text": "\nReference · Hazzard 8e, p. 826."
       }
     ]
   },
@@ -51547,7 +51549,7 @@
       1
     ],
     "t": "Hazzard",
-    "explanation": "**Ultrasound delivers deep heating by converting absorbed acoustic energy into tissue heat.** Clinicians use it for tendonitis and contractures while avoiding the brain, eyes, reproductive organs, pacemakers, and arthroplasties.\n\n**A. Skin electrodes trigger endorphin release.** Transcutaneous electrical nerve stimulation passes current through skin electrodes to release endorphins.\n**B. Deep heating from absorbed energy.** Tissues absorb acoustic ultrasound energy and convert it into heat beneath the surface (p. 826).\n**C. Cooling with cutaneous vasoconstriction.** Cryotherapy cools tissues to cause cutaneous vasoconstriction and slower nerve conduction.\n**D. Warming skin and subcutaneous tissue.** Superficial heat modalities such as hot packs and paraffin warm mainly skin layers.\n\nTrap: Superficial heating pads warm skin, whereas ultrasound uses acoustic energy for deep heat.",
+    "explanation": "**Ultrasound is a deep heating modality: acoustic energy absorbed by tissues is converted into heat.** It is used for tendonitis and musculoskeletal pain, and is not given near the brain, eyes, reproductive organs, pacemakers or arthroplasties.\n\n**A. Current that releases endorphins.** This describes TENS.\n**B. Deep heating.** This is how ultrasound acts.\n**C. Cooling with vasoconstriction.** This describes cryotherapy.\n**D. Skin and subcutaneous heating.** This describes superficial heat such as hot packs.\n\nReference · Hazzard 8e, p. 826.",
     "ref": "Hazzard Ch 55 — REHABILITATION",
     "images": [],
     "topic": 36,
@@ -51556,46 +51558,46 @@
     "chapterTitle": "Rehabilitation",
     "sourceType": "Hazzard practice",
     "sourceChecked": {
-      "release": "v349",
-      "route": "study-review",
+      "release": "v670",
+      "route": "source-review",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed.",
-      "locator": "p. 826 (Thermal Agents; Electrotherapy)",
+      "locator": "p. 826",
       "outcome": "VERIFIED",
-      "changedAt": "2026-11-28T23:33:51+02:00"
+      "changedAt": "2026-12-12T22:33:51+02:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Skin electrodes trigger endorphin release.** Transcutaneous electrical nerve stimulation passes current through skin electrodes to release endorphins."
+          "body": ". Current that releases endorphins.** This describes TENS."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Deep heating from absorbed energy.** Tissues absorb acoustic ultrasound energy and convert it into heat beneath the surface (p. 826)."
+          "body": ". Deep heating.** This is how ultrasound acts."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Cooling with cutaneous vasoconstriction.** Cryotherapy cools tissues to cause cutaneous vasoconstriction and slower nerve conduction."
+          "body": ". Cooling with vasoconstriction.** This describes cryotherapy."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Warming skin and subcutaneous tissue.** Superficial heat modalities such as hot packs and paraffin warm mainly skin layers."
+          "body": ". Skin and subcutaneous heating.** This describes superficial heat such as hot packs."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Ultrasound delivers deep heating by converting absorbed acoustic energy into tissue heat.** Clinicians use it for tendonitis and contractures while avoiding the brain, eyes, reproductive organs, pacemakers, and arthroplasties.\n"
+        "text": "**Ultrasound is a deep heating modality: acoustic energy absorbed by tissues is converted into heat.** It is used for tendonitis and musculoskeletal pain, and is not given near the brain, eyes, reproductive organs, pacemakers or arthroplasties.\n"
       },
       {
         "options": [
@@ -51618,7 +51620,7 @@
         ]
       },
       {
-        "text": "\nTrap: Superficial heating pads warm skin, whereas ultrasound uses acoustic energy for deep heat."
+        "text": "\nReference · Hazzard 8e, p. 826."
       }
     ],
     "content_changed": true
@@ -51630,7 +51632,7 @@
     "q": "A 76-year-old woman with severe rheumatoid arthritis and Raynaud disease uses cold therapy for joint pain. She presents to the emergency department with white, numb fingertips after applying ice during a flare. Which principle should guide further use of cold therapy?",
     "o": [
       "Continue cooling because cutaneous vasoconstriction protects the fingers",
-      "Avoid cold therapy because Raynaud disease is a contraindication",
+      "Stop cooling, since Raynaud disease rules it out",
       "Continue cooling by substituting a vapocoolant spray for the ice",
       "Intensify cooling when pallor and numbness occur in the fingers"
     ],
@@ -51639,7 +51641,7 @@
       1
     ],
     "t": "Hazzard",
-    "explanation": "**Raynaud disease contraindicates all forms of cold therapy because cold triggers digital vasospasm.** Cryotherapy slows nerve conduction for pain relief but induces reflex cutaneous vasoconstriction. White, numb fingertips reflect acute digital ischemia, so superficial heat should replace cold for rheumatoid joint pain.\n\n**A. Continue cooling for vasoconstriction.** Cutaneous vasoconstriction causes digital ischemia rather than protecting the fingers.\n**B. Avoid cold in Raynaud disease.** Raynaud disease contraindicates cryotherapy because cold provokes painful digital artery vasospasm (p.826).\n**C. Substitute a vapocoolant spray.** Vapocoolant sprays are a form of cryotherapy that rapidly cools the skin.\n**D. Intensify cooling with pallor.** Fingertip pallor and numbness signal acute ischemia from cold-induced digital vasospasm. Clinicians must stop all cold exposure immediately rather than intensifying it.\n\nTrap: Switching from ice to a vapocoolant spray still applies cold and triggers vasospasm.",
+    "explanation": "**Cold therapy causes cutaneous vasoconstriction and is avoided in Raynaud disease, cold hypersensitivity, impaired sensation and arterial insufficiency.** Superficial heat is the alternative for rheumatoid arthritis.\n\n**A. Continue cooling.** Vasoconstriction is the harm here, not protection.\n**B. Avoid cold therapy.** Raynaud disease is a contraindication.\n**C. Vapocoolant spray instead.** A spray is still cryotherapy.\n**D. Intensify cooling.** Pallor and numbness are signs to stop.\n\nReference · Hazzard 8e, p. 826.",
     "ref": "Hazzard 8e (marked) · p.826",
     "images": [],
     "topic": 36,
@@ -51650,46 +51652,46 @@
     "topics": [],
     "label": "Source: Hazzard 8e (marked) · p.826",
     "sourceChecked": {
-      "release": "v435",
-      "route": "section-I-recheck",
+      "release": "v670",
+      "route": "source-review",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed.",
       "locator": "p. 826",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-02"
+      "changedAt": "2026-12-12T22:33:51+02:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Continue cooling for vasoconstriction.** Cutaneous vasoconstriction causes digital ischemia rather than protecting the fingers."
+          "body": ". Continue cooling.** Vasoconstriction is the harm here, not protection."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Avoid cold in Raynaud disease.** Raynaud disease contraindicates cryotherapy because cold provokes painful digital artery vasospasm (p.826)."
+          "body": ". Avoid cold therapy.** Raynaud disease is a contraindication."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Substitute a vapocoolant spray.** Vapocoolant sprays are a form of cryotherapy that rapidly cools the skin."
+          "body": ". Vapocoolant spray instead.** A spray is still cryotherapy."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Intensify cooling with pallor.** Fingertip pallor and numbness signal acute ischemia from cold-induced digital vasospasm. Clinicians must stop all cold exposure immediately rather than intensifying it."
+          "body": ". Intensify cooling.** Pallor and numbness are signs to stop."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Raynaud disease contraindicates all forms of cold therapy because cold triggers digital vasospasm.** Cryotherapy slows nerve conduction for pain relief but induces reflex cutaneous vasoconstriction. White, numb fingertips reflect acute digital ischemia, so superficial heat should replace cold for rheumatoid joint pain.\n"
+        "text": "**Cold therapy causes cutaneous vasoconstriction and is avoided in Raynaud disease, cold hypersensitivity, impaired sensation and arterial insufficiency.** Superficial heat is the alternative for rheumatoid arthritis.\n"
       },
       {
         "options": [
@@ -51712,9 +51714,10 @@
         ]
       },
       {
-        "text": "\nTrap: Switching from ice to a vapocoolant spray still applies cold and triggers vasospasm."
+        "text": "\nReference · Hazzard 8e, p. 826."
       }
-    ]
+    ],
+    "content_changed": true
   },
   {
     "id": "mcq-14bca1fd9a9d71b56245d719",
@@ -68617,7 +68620,7 @@
       2
     ],
     "t": "Hazzard",
-    "explanation": "**Resistance training builds strength for rising, while aerobic training builds endurance for walking.** Exercise prescriptions match each training type to its functional goal. In stable heart failure, both resistance and aerobic exercises are supported to reduce fatigue and improve leg strength.\n\n**A. Flexibility and relaxation training.** Flexibility stretches joints and muscles rather than building strength or endurance.\n**B. Balance and relaxation training.** Balance exercises prevent falls by training stability during center-of-gravity shifts. Neither balance nor relaxation builds leg strength or walking endurance.\n**C. Resistance and aerobic training.** Resistance training strengthens leg muscles needed to rise from a chair (p. 824). Continuous aerobic walking or cycling improves endurance so daily walking causes less fatigue.\n**D. Range of motion and breathing.** Range-of-motion exercises target joint mobility rather than muscle strength. Breathing practice does not build the aerobic capacity needed for sustained walking.\n\nTrap: Relaxation and range-of-motion activities feel gentle but neither builds strength nor endurance.",
+    "explanation": "**Strength comes from movements performed against resistance, and endurance from continuous aerobic activity such as walking, cycling or stair stepping.** Flexibility, balance and motor-control exercises serve other goals.\n\n**A. Flexibility and relaxation.** These build range of motion, not strength or endurance.\n**B. Balance and relaxation.** Balance training is for people who have fallen or are at high risk of falls; it does not build strength or endurance.\n**C. Resistance and aerobic.** These target strength and endurance.\n**D. Range of motion and breathing.** Neither builds strength or endurance.\n\nReference · Hazzard 8e, pp. 824–825.",
     "ref": "Hazzard Ch 55 — REHABILITATION",
     "images": [],
     "topic": 36,
@@ -68626,46 +68629,46 @@
     "chapterTitle": "Rehabilitation",
     "sourceType": "Hazzard practice",
     "sourceChecked": {
-      "release": "v435",
-      "route": "section-I-recheck",
+      "release": "v670",
+      "route": "source-review",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed.",
-      "locator": "p. 824",
+      "locator": "pp. 824–825",
       "outcome": "VERIFIED",
-      "changedAt": "2026-10-11T17:02:00.731168+03:00"
+      "changedAt": "2026-12-12T22:33:51+02:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Flexibility and relaxation training.** Flexibility stretches joints and muscles rather than building strength or endurance."
+          "body": ". Flexibility and relaxation.** These build range of motion, not strength or endurance."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Balance and relaxation training.** Balance exercises prevent falls by training stability during center-of-gravity shifts. Neither balance nor relaxation builds leg strength or walking endurance."
+          "body": ". Balance and relaxation.** Balance training is for people who have fallen or are at high risk of falls; it does not build strength or endurance."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Resistance and aerobic training.** Resistance training strengthens leg muscles needed to rise from a chair (p. 824). Continuous aerobic walking or cycling improves endurance so daily walking causes less fatigue."
+          "body": ". Resistance and aerobic.** These target strength and endurance."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Range of motion and breathing.** Range-of-motion exercises target joint mobility rather than muscle strength. Breathing practice does not build the aerobic capacity needed for sustained walking."
+          "body": ". Range of motion and breathing.** Neither builds strength or endurance."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Resistance training builds strength for rising, while aerobic training builds endurance for walking.** Exercise prescriptions match each training type to its functional goal. In stable heart failure, both resistance and aerobic exercises are supported to reduce fatigue and improve leg strength.\n"
+        "text": "**Strength comes from movements performed against resistance, and endurance from continuous aerobic activity such as walking, cycling or stair stepping.** Flexibility, balance and motor-control exercises serve other goals.\n"
       },
       {
         "options": [
@@ -68688,7 +68691,7 @@
         ]
       },
       {
-        "text": "\nTrap: Relaxation and range-of-motion activities feel gentle but neither builds strength nor endurance."
+        "text": "\nReference · Hazzard 8e, pp. 824–825."
       }
     ]
   },
@@ -75953,7 +75956,7 @@
       2
     ],
     "t": "Hazzard",
-    "explanation": "**Sedentary older beginners start at a low workload and progress with capacity.** Initial strength loads start around 40% to 50% of maximum until movement patterns are mastered. Clinicians monitor response 24 hours later and raise goals once targets are met.\n\n**A. Full workload until marked pain.** Beginning at full workload causes excessive tissue stress before adaptation can occur. Marked pain and general fatigue signal that the exercise dose was too high.\n**B. Fixed workload despite improved capacity.** Keeping a fixed workload stops functional improvement once the body adapts. Physical function improves only when training load progresses beyond routine daily demands.\n**C. Low start and monitored progression.** Starting low protects older joints while monitoring symptoms before, during, and 24 hours after exercise (pp. 824–825).\n**D. Vigorous sessions without recovery pauses.** Vigorous exercise increases adverse events in older adults beginning a program. Older beginners require longer recovery pauses both between bouts and between sessions.\n\nTrap: Sedentary beginners need gradual progression rather than intense starting loads or fixed targets.",
+    "explanation": "**Beginners start low: about 40%–50% of maximal capacity for strength and 5–10 minutes at a lower intensity for aerobic work, then progress as goals are met.** Older adults need longer recovery between bouts and sessions.\n\n**A. Full workload, cut when painful.** Beginners start low, not at full load.\n**B. Fixed workload.** Goals are raised as capacity improves.\n**C. Low start, progress.** This is the principle.\n**D. Vigorous, no pauses.** Older adults need longer recovery between bouts.\n\nReference · Hazzard 8e, pp. 824–825.",
     "ref": "Hazzard Ch 55 — REHABILITATION",
     "images": [],
     "topic": 36,
@@ -75962,46 +75965,46 @@
     "chapterTitle": "Rehabilitation",
     "sourceType": "Hazzard practice",
     "sourceChecked": {
-      "release": "v435",
-      "route": "section-I-recheck",
+      "release": "v670",
+      "route": "source-review",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed.",
       "locator": "pp. 824–825",
       "outcome": "VERIFIED",
-      "changedAt": "2026-10-11T17:02:00.731168+03:00"
+      "changedAt": "2026-12-12T22:33:51+02:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Full workload until marked pain.** Beginning at full workload causes excessive tissue stress before adaptation can occur. Marked pain and general fatigue signal that the exercise dose was too high."
+          "body": ". Full workload, cut when painful.** Beginners start low, not at full load."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Fixed workload despite improved capacity.** Keeping a fixed workload stops functional improvement once the body adapts. Physical function improves only when training load progresses beyond routine daily demands."
+          "body": ". Fixed workload.** Goals are raised as capacity improves."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Low start and monitored progression.** Starting low protects older joints while monitoring symptoms before, during, and 24 hours after exercise (pp. 824–825)."
+          "body": ". Low start, progress.** This is the principle."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Vigorous sessions without recovery pauses.** Vigorous exercise increases adverse events in older adults beginning a program. Older beginners require longer recovery pauses both between bouts and between sessions."
+          "body": ". Vigorous, no pauses.** Older adults need longer recovery between bouts."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Sedentary older beginners start at a low workload and progress with capacity.** Initial strength loads start around 40% to 50% of maximum until movement patterns are mastered. Clinicians monitor response 24 hours later and raise goals once targets are met.\n"
+        "text": "**Beginners start low: about 40%–50% of maximal capacity for strength and 5–10 minutes at a lower intensity for aerobic work, then progress as goals are met.** Older adults need longer recovery between bouts and sessions.\n"
       },
       {
         "options": [
@@ -76024,7 +76027,7 @@
         ]
       },
       {
-        "text": "\nTrap: Sedentary beginners need gradual progression rather than intense starting loads or fixed targets."
+        "text": "\nReference · Hazzard 8e, pp. 824–825."
       }
     ]
   },
@@ -76863,7 +76866,7 @@
     "id": "mcq-273e3161b622c7fe9ba93bab",
     "sourceIndex": 980,
     "kind": "practice",
-    "q": "A 79-year-old man awaiting a below-knee amputation asks whether he will be fitted with a prosthesis. Which set of factors does Hazzard list for estimating his potential function after amputation?",
+    "q": "A 79-year-old man awaiting a below-knee amputation asks whether he will be fitted with a prosthesis. Which set of factors best estimates his potential function after amputation?",
     "o": [
       "Chronological age, grip strength and duration of diabetes",
       "Prior ambulation, medical fitness and capacity to learn",
@@ -76875,7 +76878,7 @@
       1
     ],
     "t": "Hazzard",
-    "explanation": "**Prior ambulation, medical fitness, and learning capacity estimate functional potential after amputation.** Prosthetic fitting lowers walking energy cost and should be considered regardless of age. Transtibial amputations demand much less energy than transfemoral amputations, though severe dementia limits use.\n\n**A. Age, grip strength, diabetes duration.** Prosthetic fitting is considered irrespective of chronological age, grip strength, or diabetes duration. Older adults can benefit from lower-energy transtibial ambulation when medically and cognitively able.\n**B. Prior walking, fitness, learning capacity.** Prior walking ability, cardiopulmonary medical fitness, and learning capacity predict post-amputation prosthetic function (p. 831).\n**C. Kidney stage, limb length, socket.** Kidney disease stage and socket design are not Hazzard's functional prediction criteria. Amputation level alters energy expenditure, yet optimal socket designs for older adults remain unestablished.\n**D. Prosthetic components and wound size.** Prosthetic foot and ankle components are selected after estimating expected functional level. Hardware choices follow functional potential rather than determining whether a patient can walk.\n\nTrap: Age and prosthetic hardware do not replace prior walking, fitness, and learning capacity.",
+    "explanation": "**Potential function after amputation is judged from prior ability to walk, medical fitness for the physiologic demands of a prosthesis, and the ability to learn new skills.** Level of amputation matters too: a transtibial amputee needs much less energy than a transfemoral one.\n\n**A. Age, grip, diabetes duration.** A prosthesis is considered irrespective of age.\n**B. Prior ambulation, fitness, learning.** These are the considerations.\n**C. Kidney stage, limb length, socket.** The best socket design for older people has not been established.\n**D. Foot, ankle, wound size.** Component choice follows the expected function, not the reverse.\n\nReference · Hazzard 8e, p. 831.",
     "ref": "Hazzard Ch 55 — REHABILITATION",
     "images": [],
     "topic": 36,
@@ -76884,46 +76887,46 @@
     "chapterTitle": "Rehabilitation",
     "sourceType": "Hazzard practice",
     "sourceChecked": {
-      "release": "v349",
-      "route": "study-review",
+      "release": "v670",
+      "route": "source-review",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed.",
-      "locator": "p. 831 (Amputation)",
+      "locator": "p. 831",
       "outcome": "VERIFIED",
-      "changedAt": "2026-11-28T23:33:51+02:00"
+      "changedAt": "2026-12-12T22:33:51+02:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Age, grip strength, diabetes duration.** Prosthetic fitting is considered irrespective of chronological age, grip strength, or diabetes duration. Older adults can benefit from lower-energy transtibial ambulation when medically and cognitively able."
+          "body": ". Age, grip, diabetes duration.** A prosthesis is considered irrespective of age."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Prior walking, fitness, learning capacity.** Prior walking ability, cardiopulmonary medical fitness, and learning capacity predict post-amputation prosthetic function (p. 831)."
+          "body": ". Prior ambulation, fitness, learning.** These are the considerations."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Kidney stage, limb length, socket.** Kidney disease stage and socket design are not Hazzard's functional prediction criteria. Amputation level alters energy expenditure, yet optimal socket designs for older adults remain unestablished."
+          "body": ". Kidney stage, limb length, socket.** The best socket design for older people has not been established."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Prosthetic components and wound size.** Prosthetic foot and ankle components are selected after estimating expected functional level. Hardware choices follow functional potential rather than determining whether a patient can walk."
+          "body": ". Foot, ankle, wound size.** Component choice follows the expected function, not the reverse."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Prior ambulation, medical fitness, and learning capacity estimate functional potential after amputation.** Prosthetic fitting lowers walking energy cost and should be considered regardless of age. Transtibial amputations demand much less energy than transfemoral amputations, though severe dementia limits use.\n"
+        "text": "**Potential function after amputation is judged from prior ability to walk, medical fitness for the physiologic demands of a prosthesis, and the ability to learn new skills.** Level of amputation matters too: a transtibial amputee needs much less energy than a transfemoral one.\n"
       },
       {
         "options": [
@@ -76946,7 +76949,7 @@
         ]
       },
       {
-        "text": "\nTrap: Age and prosthetic hardware do not replace prior walking, fitness, and learning capacity."
+        "text": "\nReference · Hazzard 8e, p. 831."
       }
     ],
     "content_changed": true
@@ -86097,7 +86100,7 @@
     "id": "mcq-cd3ae50636da0e5443e49921",
     "sourceIndex": 1081,
     "kind": "practice",
-    "q": "A 77-year-old man is undergoing rehabilitation after a prolonged admission. He still needs help with transfers and daily activities. Which approach matches discharge planning within Hazzard’s rehabilitation framework?",
+    "q": "A 77-year-old man is undergoing rehabilitation after a prolonged admission. He still needs help with transfers and daily activities. Which approach to discharge planning is appropriate?",
     "o": [
       "Choose the discharge destination from strength, endurance, and walking speed",
       "Choose the discharge destination from family availability, wishes, and time at home",
@@ -86109,7 +86112,7 @@
       2
     ],
     "t": "Hazzard",
-    "explanation": "**Rehabilitation discharge planning matches functional ability to the home environment and caregiver support.** Following the ICF biopsychosocial framework, physical recovery alone cannot ensure safe discharge if stairs or missing assistance create hazards. Caregivers also need training to assist safely with transfers and daily activities.\n\n**A. Strength, endurance, and walking speed.** Physical metrics alone ignore whether stairs or missing caregivers prevent safe transfers.\n**B. Family availability, wishes, and time.** Family preferences and prior time at home overlook ongoing transfer limitations.\n**C. Function, living environment, and support.** Integrating transfer ability with home layout and trained caregiver support ensures safety (pp. 819, 822).\n**D. Diagnosis, age, and illness severity.** Admission diagnosis, age, and initial severity fail to measure residual daily function.\n\nReference · Hazzard Ch 55 — REHABILITATION.",
+    "explanation": "**In the ICF model, where a patient will live after discharge depends on his function together with environmental factors (the home and available caregivers) and personal factors.** The setting is chosen from these and from the patient's preference.\n\n**A. Strength, endurance, speed.** Impairments alone ignore where and with whom he will live.\n**B. Family, wishes, time at home.** Wishes count, but without his function the choice may not be safe.\n**C. Function, environment, support.** These together decide the destination.\n**D. Diagnosis, age, severity.** These do not show how he will manage at home.\n\nReference · Hazzard 8e, pp. 819, 822.",
     "ref": "Hazzard Ch 55 — REHABILITATION",
     "images": [],
     "topic": 36,
@@ -86118,46 +86121,46 @@
     "chapterTitle": "Rehabilitation",
     "sourceType": "Hazzard practice",
     "sourceChecked": {
-      "release": "v558",
-      "route": "v556-h8-option-balance",
+      "release": "v670",
+      "route": "source-review",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed.",
-      "locator": "pp. 819, 822",
+      "locator": "p. 819; p. 822",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-09T01:00:00+02:00"
+      "changedAt": "2026-12-12T22:33:51+02:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Strength, endurance, and walking speed.** Physical metrics alone ignore whether stairs or missing caregivers prevent safe transfers."
+          "body": ". Strength, endurance, speed.** Impairments alone ignore where and with whom he will live."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Family availability, wishes, and time.** Family preferences and prior time at home overlook ongoing transfer limitations."
+          "body": ". Family, wishes, time at home.** Wishes count, but without his function the choice may not be safe."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Function, living environment, and support.** Integrating transfer ability with home layout and trained caregiver support ensures safety (pp. 819, 822)."
+          "body": ". Function, environment, support.** These together decide the destination."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Diagnosis, age, and illness severity.** Admission diagnosis, age, and initial severity fail to measure residual daily function."
+          "body": ". Diagnosis, age, severity.** These do not show how he will manage at home."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Rehabilitation discharge planning matches functional ability to the home environment and caregiver support.** Following the ICF biopsychosocial framework, physical recovery alone cannot ensure safe discharge if stairs or missing assistance create hazards. Caregivers also need training to assist safely with transfers and daily activities.\n"
+        "text": "**In the ICF model, where a patient will live after discharge depends on his function together with environmental factors (the home and available caregivers) and personal factors.** The setting is chosen from these and from the patient's preference.\n"
       },
       {
         "options": [
@@ -86180,7 +86183,7 @@
         ]
       },
       {
-        "text": "\nReference · Hazzard Ch 55 — REHABILITATION."
+        "text": "\nReference · Hazzard 8e, pp. 819, 822."
       }
     ],
     "content_changed": true
@@ -118294,7 +118297,7 @@
     "id": "mcq-bcc0e4f00968e522d2eadf51",
     "sourceIndex": 1431,
     "kind": "practice",
-    "q": "An 85-year-old man with Parkinson disease and recurrent falls freezes when walking through doorways. He takes carbidopa-levodopa and quetiapine for hallucinations. Examination shows a shuffling gait, reduced arm swing, and difficulty with tandem walking. Which advice about physical therapy and cueing follows Hazzard?",
+    "q": "An 85-year-old man with Parkinson disease and recurrent falls freezes when walking through doorways. He takes carbidopa-levodopa and quetiapine for hallucinations. Examination shows a shuffling gait, reduced arm swing, and difficulty with tandem walking. Which advice about physical therapy and cueing is appropriate?",
     "o": [
       "Offer cueing therapy with an expectation of established long-term benefit",
       "Avoid visual cueing because it is associated with more freezing episodes",
@@ -118306,7 +118309,7 @@
       3
     ],
     "t": "Hazzard",
-    "explanation": "**External cueing can improve gait and freezing in Parkinson disease, judged by individual response.** Auditory pacing, walking sticks, and visual cues help overcome doorway freezing in many patients. Because trials show inconsistent responses and unproven long-term durability, clinicians must test each patient's response.\n\n**A. Expect established long-term benefit.** Long-term benefits of cueing and exercise in Parkinson disease remain unproven. Clinicians should evaluate individual gait improvement rather than promising lasting gains.\n**B. Avoid visual cueing.** Visual cues often improve stride length and reduce freezing episodes. Harm only occurred in studies when cues were delivered unpredictably.\n**C. Avoid auditory pacing.** Rhythmic auditory pacing improves cadence and helps overcome freezing in Parkinson disease.\n**D. Offer cueing and assess response.** External cues help some patients overcome doorway freezing but responses vary individually (p. 832).\n\nTrap: External cueing helps gait immediately in many patients, yet lasting benefit remains unproven.",
+    "explanation": "**External cueing (auditory pacing, a walking stick or visual cues) can improve gait and reduce freezing for some patients with parkinsonism.** The long-term benefits of these exercise interventions are still unknown.\n\n**A. Established long-term benefit.** Long-term benefit is not established.\n**B. Visual cues cause freezing.** Visual cues reduce freezing for some patients.\n**C. Auditory pacing worsens gait.** Rhythmic auditory cueing has improved gait.\n**D. Offer cueing, assess response.** Benefit varies, so the response is assessed.\n\nReference · Hazzard 8e, p. 832.",
     "ref": "Hazzard Ch 55 — REHABILITATION",
     "images": [],
     "topic": 40,
@@ -118315,46 +118318,46 @@
     "chapterTitle": "Rehabilitation",
     "sourceType": "Hazzard practice",
     "sourceChecked": {
-      "release": "v435",
-      "route": "section-I-recheck",
+      "release": "v670",
+      "route": "source-review",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed.",
       "locator": "p. 832",
       "outcome": "VERIFIED",
-      "changedAt": "2026-10-11T18:46:29.394019+03:00"
+      "changedAt": "2026-12-12T22:33:51+02:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Expect established long-term benefit.** Long-term benefits of cueing and exercise in Parkinson disease remain unproven. Clinicians should evaluate individual gait improvement rather than promising lasting gains."
+          "body": ". Established long-term benefit.** Long-term benefit is not established."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Avoid visual cueing.** Visual cues often improve stride length and reduce freezing episodes. Harm only occurred in studies when cues were delivered unpredictably."
+          "body": ". Visual cues cause freezing.** Visual cues reduce freezing for some patients."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Avoid auditory pacing.** Rhythmic auditory pacing improves cadence and helps overcome freezing in Parkinson disease."
+          "body": ". Auditory pacing worsens gait.** Rhythmic auditory cueing has improved gait."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Offer cueing and assess response.** External cues help some patients overcome doorway freezing but responses vary individually (p. 832)."
+          "body": ". Offer cueing, assess response.** Benefit varies, so the response is assessed."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**External cueing can improve gait and freezing in Parkinson disease, judged by individual response.** Auditory pacing, walking sticks, and visual cues help overcome doorway freezing in many patients. Because trials show inconsistent responses and unproven long-term durability, clinicians must test each patient's response.\n"
+        "text": "**External cueing (auditory pacing, a walking stick or visual cues) can improve gait and reduce freezing for some patients with parkinsonism.** The long-term benefits of these exercise interventions are still unknown.\n"
       },
       {
         "options": [
@@ -118377,9 +118380,10 @@
         ]
       },
       {
-        "text": "\nTrap: External cueing helps gait immediately in many patients, yet lasting benefit remains unproven."
+        "text": "\nReference · Hazzard 8e, p. 832."
       }
-    ]
+    ],
+    "content_changed": true
   },
   {
     "id": "mcq-a43a185659e0ae9a0c4b978c",
@@ -122263,19 +122267,19 @@
     "id": "mcq-e897c4712f9454ffa55cc38f",
     "sourceIndex": 1474,
     "kind": "practice",
-    "q": "An 84-year-old man is medically stable after a stroke and able to participate in rehabilitation. Assessment finds no delirium or active depression, but he struggles to see how exercises will help. He previously enjoyed woodworking. Which approach could help motivation according to Hazzard?",
+    "q": "An 84-year-old man is medically stable after a stroke and able to participate in rehabilitation. Assessment finds no delirium or active depression, but he struggles to see how exercises will help. He previously enjoyed woodworking. Which approach could help his motivation?",
     "o": [
       "Increase exercise volume without linking it to a personal goal",
       "Postpone rehabilitation until motivation returns on its own",
       "Set measurable goals in an activity important to the patient",
-      "Assign exercises in a fixed sequence shared by all patients"
+      "Assign the standard exercise sequence used for most patients"
     ],
     "c": 2,
     "accepted": [
       2
     ],
     "t": "Hazzard",
-    "explanation": "**Limited rehabilitation motivation is addressed by setting measurable goals in a valued activity.** Every prescribed exercise should connect clearly to functional recovery and personal priorities. Because he has no delirium or depression, linking exercises to woodworking makes progress tangible.\n\n**A. Increase volume without personal goals.** Adding repetitions without a meaningful functional target leaves poor motivation unresolved. Patients view unlinked exercises as pointless when no personal goal exists.\n**B. Postpone until motivation returns.** Delaying rehabilitation is reserved for acute delirium, hemodynamic instability, or infection. Waiting passively wastes recovery time when clear goal-setting can engage him.\n**C. Measurable goals in valued activity.** Connecting exercises to woodworking steps makes therapy purposeful and tracks visible progress (p. 821).\n**D. Fixed sequence for all patients.** Standardized exercise sequences ignore individual priorities and family input. Rehabilitation plans must derive from goals tailored to the specific patient.\n\nTrap: Low motivation tempts delaying therapy or pushing volume instead of personalizing goals.",
+    "explanation": "**When motivation is limited, goals need to be well defined, patient centered and reached in measurable steps.** Every exercise is tied to a functional goal shared with the patient.\n\n**A. More volume without a goal.** Unlinked exercise does nothing for motivation.\n**B. Postpone rehabilitation.** Motivation is met with defined goals, not by waiting.\n**C. Measurable goals in his interest.** Goals built on woodworking give him a reason to train.\n**D. Standard sequence.** Prescriptions are individualized and tied to the patient's goals.\n\nReference · Hazzard 8e, pp. 821, 823, Table 55-3.",
     "ref": "Hazzard Ch 55 — REHABILITATION",
     "images": [],
     "topic": 36,
@@ -122284,46 +122288,46 @@
     "chapterTitle": "Rehabilitation",
     "sourceType": "Hazzard practice",
     "sourceChecked": {
-      "release": "v435",
-      "route": "section-I-recheck",
+      "release": "v670",
+      "route": "source-review",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed.",
       "locator": "p. 821, Table 55-3",
       "outcome": "VERIFIED",
-      "changedAt": "2026-10-11T17:02:00.731168+03:00"
+      "changedAt": "2026-12-12T22:33:51+02:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Increase volume without personal goals.** Adding repetitions without a meaningful functional target leaves poor motivation unresolved. Patients view unlinked exercises as pointless when no personal goal exists."
+          "body": ". More volume without a goal.** Unlinked exercise does nothing for motivation."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Postpone until motivation returns.** Delaying rehabilitation is reserved for acute delirium, hemodynamic instability, or infection. Waiting passively wastes recovery time when clear goal-setting can engage him."
+          "body": ". Postpone rehabilitation.** Motivation is met with defined goals, not by waiting."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Measurable goals in valued activity.** Connecting exercises to woodworking steps makes therapy purposeful and tracks visible progress (p. 821)."
+          "body": ". Measurable goals in his interest.** Goals built on woodworking give him a reason to train."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Fixed sequence for all patients.** Standardized exercise sequences ignore individual priorities and family input. Rehabilitation plans must derive from goals tailored to the specific patient."
+          "body": ". Standard sequence.** Prescriptions are individualized and tied to the patient's goals."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Limited rehabilitation motivation is addressed by setting measurable goals in a valued activity.** Every prescribed exercise should connect clearly to functional recovery and personal priorities. Because he has no delirium or depression, linking exercises to woodworking makes progress tangible.\n"
+        "text": "**When motivation is limited, goals need to be well defined, patient centered and reached in measurable steps.** Every exercise is tied to a functional goal shared with the patient.\n"
       },
       {
         "options": [
@@ -122346,9 +122350,10 @@
         ]
       },
       {
-        "text": "\nTrap: Low motivation tempts delaying therapy or pushing volume instead of personalizing goals."
+        "text": "\nReference · Hazzard 8e, pp. 821, 823, Table 55-3."
       }
-    ]
+    ],
+    "content_changed": true
   },
   {
     "id": "mcq-75c8b91ee216b1bffa22c487",
@@ -122914,7 +122919,7 @@
       2
     ],
     "t": "Hazzard",
-    "explanation": "**Severe muscle soreness and generalized fatigue indicate excessive stress requiring a lower exercise load.** Older beginners should start near 40% to 50% of maximal capacity with longer recovery. Clinicians monitor symptoms 24 hours after sessions before advancing intensity.\n\n**A. Same load with longer session.** Lengthening the workout increases total stress when severe soreness already indicates excessive load.\n**B. Add session between workout days.** Older adults require longer recovery between resistance sessions, typically every second or third day.\n**C. Reduce load and monitor responses.** Reducing resistance to roughly 40% to 50% of capacity prevents excessive overload in beginners (p. 825).\n**D. More resistance with shorter rests.** Increasing resistance and shortening rest periods compound mechanical stress during symptomatic overload.\n\nTrap: Severe soreness indicates training overload, whereas only minor muscle soreness is expected.",
+    "explanation": "**Severe muscle soreness and general body fatigue the day after exercise mean the exercise stress was excessive.** Pre- and postexercise monitoring guides the next dose; older adults need more recovery between sessions.\n\n**A. Keep load, lengthen session.** This adds to an excessive stress.\n**B. Extra session.** Older adults need longer recovery, not less.\n**C. Reduce and monitor.** The load is lowered and adjusted to her response.\n**D. More resistance, less rest.** This adds to the overload.\n\nReference · Hazzard 8e, pp. 824–825.",
     "ref": "Hazzard Ch 55 — REHABILITATION",
     "images": [],
     "topic": 36,
@@ -122926,46 +122931,46 @@
       47
     ],
     "sourceChecked": {
-      "release": "v435",
-      "route": "section-I-recheck",
+      "release": "v670",
+      "route": "source-review",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed.",
       "locator": "p. 825",
       "outcome": "VERIFIED",
-      "changedAt": "2026-10-11T17:02:00.731168+03:00"
+      "changedAt": "2026-12-12T22:33:51+02:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Same load with longer session.** Lengthening the workout increases total stress when severe soreness already indicates excessive load."
+          "body": ". Keep load, lengthen session.** This adds to an excessive stress."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Add session between workout days.** Older adults require longer recovery between resistance sessions, typically every second or third day."
+          "body": ". Extra session.** Older adults need longer recovery, not less."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Reduce load and monitor responses.** Reducing resistance to roughly 40% to 50% of capacity prevents excessive overload in beginners (p. 825)."
+          "body": ". Reduce and monitor.** The load is lowered and adjusted to her response."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". More resistance with shorter rests.** Increasing resistance and shortening rest periods compound mechanical stress during symptomatic overload."
+          "body": ". More resistance, less rest.** This adds to the overload."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Severe muscle soreness and generalized fatigue indicate excessive stress requiring a lower exercise load.** Older beginners should start near 40% to 50% of maximal capacity with longer recovery. Clinicians monitor symptoms 24 hours after sessions before advancing intensity.\n"
+        "text": "**Severe muscle soreness and general body fatigue the day after exercise mean the exercise stress was excessive.** Pre- and postexercise monitoring guides the next dose; older adults need more recovery between sessions.\n"
       },
       {
         "options": [
@@ -122988,7 +122993,7 @@
         ]
       },
       {
-        "text": "\nTrap: Severe soreness indicates training overload, whereas only minor muscle soreness is expected."
+        "text": "\nReference · Hazzard 8e, pp. 824–825."
       }
     ]
   },
@@ -123190,7 +123195,7 @@
       0
     ],
     "t": "Hazzard",
-    "explanation": "**Dementia rehabilitation sets achievable goals with patient and family using retained skills.** Therapy should avoid requiring memory carryover and train caregivers to assist safely. Cueing from a cooperative daughter enables functional practice without relying on independent recall.\n\n**A. Achievable tasks with patient, daughter.** Jointly agreeing on achievable tasks builds on preserved skills without requiring memory carryover (pp. 817, 821–822).\n**B. Targets from age-specific performance norms.** Age-specific norms measure baseline function but do not define meaningful goals for dementia rehabilitation.\n**C. Exercises chosen by memory score.** Cognitive scores aid evaluation but do not dictate specific rehabilitation exercises. Therapy succeeds by leveraging retained procedural skills and avoiding tasks needing recall.\n**D. Targets from follow-up fracture imaging.** Follow-up radiographs confirm bone healing rather than defining functional rehabilitation goals.\n\nTrap: Dementia rehabilitation relies on retained skills and caregiver cueing, not memory test scores.",
+    "explanation": "**With cognitive impairment, goals may be more limited; therapy uses skills the patient already has and interventions that do not need carryover.** Goals are set with the patient and family, and caregivers are trained to assist with exercise and daily activities.\n\n**A. Achievable tasks with patient and daughter.** This fits cognitive impairment and uses the willing caregiver.\n**B. Age norms.** Norms ignore her own abilities and goals.\n**C. Memory test score.** A score does not define functional goals.\n**D. Fracture imaging.** Imaging does not set functional targets.\n\nReference · Hazzard 8e, pp. 821–822, Table 55-3.",
     "ref": "Hazzard Ch 55 — REHABILITATION",
     "images": [],
     "topic": 36,
@@ -123199,46 +123204,46 @@
     "chapterTitle": "Rehabilitation",
     "sourceType": "Hazzard practice",
     "sourceChecked": {
-      "release": "v435",
-      "route": "section-I-recheck",
+      "release": "v670",
+      "route": "source-review",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed.",
-      "locator": "pp. 817, 821–822, Table 55-3",
+      "locator": "p. 821, Table 55-3; p. 822",
       "outcome": "VERIFIED",
-      "changedAt": "2026-10-11T17:02:00.731168+03:00"
+      "changedAt": "2026-12-12T22:33:51+02:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Achievable tasks with patient, daughter.** Jointly agreeing on achievable tasks builds on preserved skills without requiring memory carryover (pp. 817, 821–822)."
+          "body": ". Achievable tasks with patient and daughter.** This fits cognitive impairment and uses the willing caregiver."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Targets from age-specific performance norms.** Age-specific norms measure baseline function but do not define meaningful goals for dementia rehabilitation."
+          "body": ". Age norms.** Norms ignore her own abilities and goals."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Exercises chosen by memory score.** Cognitive scores aid evaluation but do not dictate specific rehabilitation exercises. Therapy succeeds by leveraging retained procedural skills and avoiding tasks needing recall."
+          "body": ". Memory test score.** A score does not define functional goals."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Targets from follow-up fracture imaging.** Follow-up radiographs confirm bone healing rather than defining functional rehabilitation goals."
+          "body": ". Fracture imaging.** Imaging does not set functional targets."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Dementia rehabilitation sets achievable goals with patient and family using retained skills.** Therapy should avoid requiring memory carryover and train caregivers to assist safely. Cueing from a cooperative daughter enables functional practice without relying on independent recall.\n"
+        "text": "**With cognitive impairment, goals may be more limited; therapy uses skills the patient already has and interventions that do not need carryover.** Goals are set with the patient and family, and caregivers are trained to assist with exercise and daily activities.\n"
       },
       {
         "options": [
@@ -123261,7 +123266,7 @@
         ]
       },
       {
-        "text": "\nTrap: Dementia rehabilitation relies on retained skills and caregiver cueing, not memory test scores."
+        "text": "\nReference · Hazzard 8e, pp. 821–822, Table 55-3."
       }
     ]
   },
@@ -222872,7 +222877,7 @@
       1
     ],
     "t": "Hazzard",
-    "explanation": "**Failing an overhead lifting screen prompts testing shoulder strength and range of motion.** Reaching overhead requires 120 to 150 degrees of shoulder flexion and abduction. Separate muscle and joint testing isolates whether weakness or stiffness limits function.\n\n**A. Hand pinch and finger movements.** Pinch strength screens grooming and feeding tasks rather than overhead lifting. Paper-grasp testing cannot determine whether the shoulder can elevate a heavy weight.\n**B. Shoulder strength and joint motion.** Overhead reaching requires adequate shoulder strength plus 120 to 150 degrees of motion (p. 820).\n**C. Sentence writing and hand coordination.** Writing a sentence screens fine hand coordination needed for feeding oneself. Low-load hand dexterity does not assess shoulder elevation or lifting strength.\n**D. Standing balance and support base.** Side-by-side, semitandem, and tandem stances evaluate static standing balance. Balance screens do not isolate shoulder weakness or restricted upper-limb range.\n\nTrap: Pinch and writing test distal hand function, whereas overhead lifting screens the shoulder.",
+    "explanation": "**Putting a heavy book on an overhead shelf tests upper-extremity strength and range of motion; when a person cannot do it, further range-of-motion and muscle testing finds the cause.**\n\n**A. Pinch and fine finger movements.** Pinch tests grooming and feeding, not overhead reach.\n**B. Shoulder strength and range of motion.** These isolate the cause of the failed overhead task.\n**C. Writing and coordination.** Writing tests fine motor coordination.\n**D. Standing balance.** Balance tests do not explain a failed reach.\n\nReference · Hazzard 8e, p. 820, Table 55-1.",
     "ref": "Hazzard Ch 55 — REHABILITATION",
     "images": [],
     "topic": 36,
@@ -222881,46 +222886,46 @@
     "chapterTitle": "Rehabilitation",
     "sourceType": "Hazzard practice",
     "sourceChecked": {
-      "release": "v435",
-      "route": "section-I-recheck",
+      "release": "v670",
+      "route": "source-review",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed.",
       "locator": "p. 820, Table 55-1",
       "outcome": "VERIFIED",
-      "changedAt": "2026-10-11T17:02:00.731168+03:00"
+      "changedAt": "2026-12-12T22:33:51+02:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Hand pinch and finger movements.** Pinch strength screens grooming and feeding tasks rather than overhead lifting. Paper-grasp testing cannot determine whether the shoulder can elevate a heavy weight."
+          "body": ". Pinch and fine finger movements.** Pinch tests grooming and feeding, not overhead reach."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Shoulder strength and joint motion.** Overhead reaching requires adequate shoulder strength plus 120 to 150 degrees of motion (p. 820)."
+          "body": ". Shoulder strength and range of motion.** These isolate the cause of the failed overhead task."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Sentence writing and hand coordination.** Writing a sentence screens fine hand coordination needed for feeding oneself. Low-load hand dexterity does not assess shoulder elevation or lifting strength."
+          "body": ". Writing and coordination.** Writing tests fine motor coordination."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Standing balance and support base.** Side-by-side, semitandem, and tandem stances evaluate static standing balance. Balance screens do not isolate shoulder weakness or restricted upper-limb range."
+          "body": ". Standing balance.** Balance tests do not explain a failed reach."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Failing an overhead lifting screen prompts testing shoulder strength and range of motion.** Reaching overhead requires 120 to 150 degrees of shoulder flexion and abduction. Separate muscle and joint testing isolates whether weakness or stiffness limits function.\n"
+        "text": "**Putting a heavy book on an overhead shelf tests upper-extremity strength and range of motion; when a person cannot do it, further range-of-motion and muscle testing finds the cause.**\n"
       },
       {
         "options": [
@@ -222943,7 +222948,7 @@
         ]
       },
       {
-        "text": "\nTrap: Pinch and writing test distal hand function, whereas overhead lifting screens the shoulder."
+        "text": "\nReference · Hazzard 8e, p. 820, Table 55-1."
       }
     ]
   },
@@ -225175,7 +225180,7 @@
     "id": "mcq-aca1e2c9c8f8532281712101",
     "sourceIndex": 3669,
     "kind": "practice",
-    "q": "A geriatric rehabilitation team is developing an interdisciplinary treatment plan. Which approach to setting goals matches Hazzard's description?",
+    "q": "A geriatric rehabilitation team is developing an interdisciplinary treatment plan. Which approach to setting goals is appropriate?",
     "o": [
       "Set goals with the patient and family, then develop the treatment plan",
       "Set medical goals first, then present the treatment plan to the patient",
@@ -225187,7 +225192,7 @@
       0
     ],
     "t": "Hazzard",
-    "explanation": "**Interdisciplinary rehabilitation teams set goals with the patient and family before planning treatment.** Centering care on shared goals encourages active participation and improves functional outcomes. Team members maintain defined roles with intentional overlap and continuous communication.\n\n**A. Collaborative patient and family goals.** Establishing goals jointly with the patient and family precedes designing one coordinated plan (p. 822).\n**B. Clinician-first medical goal setting.** Setting medical goals before consulting the patient reflects clinician-centered rather than collaborative care.\n**C. Family-only goal selection.** Letting family members choose goals alone sidelines the patient from key care decisions.\n**D. Siloed discipline-specific therapy plans.** Delivering separate profession-specific plans reflects fragmented multidisciplinary care instead of interdisciplinary teamwork.\n\nReference · Hazzard Ch 55 — REHABILITATION.",
+    "explanation": "**The patient and family are at the center of the team; the team establishes goals with them and then develops a treatment plan to achieve those goals.**\n\n**A. Goals with patient and family, then plan.** This is the order.\n**B. Medical goals first.** The patient takes part in setting the goals.\n**C. Family chooses.** Goals are set with the patient as well as the family.\n**D. Separate professional goals.** The team works to shared goals.\n\nReference · Hazzard 8e, p. 822.",
     "ref": "Hazzard Ch 55 — REHABILITATION",
     "images": [],
     "topic": 45,
@@ -225196,46 +225201,46 @@
     "chapterTitle": "Rehabilitation",
     "sourceType": "Hazzard practice",
     "sourceChecked": {
-      "release": "v558",
-      "route": "v556-h8-option-balance",
+      "release": "v670",
+      "route": "source-review",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed.",
       "locator": "p. 822",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-09T01:00:00+02:00"
+      "changedAt": "2026-12-12T22:33:51+02:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Collaborative patient and family goals.** Establishing goals jointly with the patient and family precedes designing one coordinated plan (p. 822)."
+          "body": ". Goals with patient and family, then plan.** This is the order."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Clinician-first medical goal setting.** Setting medical goals before consulting the patient reflects clinician-centered rather than collaborative care."
+          "body": ". Medical goals first.** The patient takes part in setting the goals."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Family-only goal selection.** Letting family members choose goals alone sidelines the patient from key care decisions."
+          "body": ". Family chooses.** Goals are set with the patient as well as the family."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Siloed discipline-specific therapy plans.** Delivering separate profession-specific plans reflects fragmented multidisciplinary care instead of interdisciplinary teamwork."
+          "body": ". Separate professional goals.** The team works to shared goals."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Interdisciplinary rehabilitation teams set goals with the patient and family before planning treatment.** Centering care on shared goals encourages active participation and improves functional outcomes. Team members maintain defined roles with intentional overlap and continuous communication.\n"
+        "text": "**The patient and family are at the center of the team; the team establishes goals with them and then develops a treatment plan to achieve those goals.**\n"
       },
       {
         "options": [
@@ -225258,7 +225263,7 @@
         ]
       },
       {
-        "text": "\nReference · Hazzard Ch 55 — REHABILITATION."
+        "text": "\nReference · Hazzard 8e, p. 822."
       }
     ],
     "content_changed": true
@@ -226009,7 +226014,7 @@
     "id": "mcq-fe286e3590b1475618e15f43",
     "sourceIndex": 3678,
     "kind": "practice",
-    "q": "A 78-year-old woman recovering from hip replacement after a fracture walks with a walker but has difficulty dressing and using household utensils independently. Which member of the rehabilitation team has the primary role of self-care training and recommendations and training in assistive technology?",
+    "q": "A 78-year-old woman recovering from hip replacement after a fracture walks with a walker but has difficulty dressing and using household utensils independently. Which team member should lead her training in dressing and adaptive equipment?",
     "o": [
       "Physical therapist",
       "Occupational therapist",
@@ -226021,7 +226026,7 @@
       1
     ],
     "t": "Hazzard",
-    "explanation": "**Occupational therapists lead self-care training and assistive technology recommendations in rehabilitation teams.** They evaluate daily activities, teach dressing and feeding skills, and provide adaptive utensils or dressing aids. Physical therapists focus on mobility and gait, which she already manages using a walker.\n\n**A. Physical therapist.** Physical therapists train strength, balance, and gait mobility using devices like walkers.\n**B. Occupational therapist.** Occupational therapists train daily self-care and recommend adaptive aids like enlarged utensil handles (p. 823).\n**C. Social worker.** Social workers assess family, psychosocial needs, and home-care resources through counseling. Hands-on dressing instruction and adaptive utensil training are occupational therapy tasks.\n**D. Speech therapist.** Speech therapists evaluate and treat communication disorders and swallowing difficulties. Adaptive dressing aids and household utensil training lie outside speech therapy.\n\nTrap: Physical therapists manage gait devices, whereas occupational therapists train self-care and utensils.",
+    "explanation": "**The occupational therapist evaluates self-care skills, trains them, recommends and trains the use of assistive technology, assesses the home and fabricates splints.** The physical therapist leads gait, mobility and walking aids.\n\n**A. Physical therapist.** Gait, mobility and walking aids are the physical therapist's role.\n**B. Occupational therapist.** Self-care and assistive technology are this role.\n**C. Social worker.** The social worker assesses family, home and psychosocial factors.\n**D. Speech therapist.** The speech therapist treats communication and swallowing.\n\nReference · Hazzard 8e, pp. 822–823, Table 55-4.",
     "ref": "Hazzard 8e (marked) · p. 823, Table 55-4",
     "images": [],
     "topic": 36,
@@ -226032,46 +226037,46 @@
     "topics": [],
     "label": "Source: Hazzard 8e (marked) · p. 823, Table 55-4",
     "sourceChecked": {
-      "release": "v365",
-      "route": "full-treatment-r1",
+      "release": "v670",
+      "route": "source-review",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed.",
       "locator": "p. 823, Table 55-4",
       "outcome": "VERIFIED",
-      "changedAt": "2026-11-30T02:00:00+00:00"
+      "changedAt": "2026-12-12T22:33:51+02:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Physical therapist.** Physical therapists train strength, balance, and gait mobility using devices like walkers."
+          "body": ". Physical therapist.** Gait, mobility and walking aids are the physical therapist's role."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Occupational therapist.** Occupational therapists train daily self-care and recommend adaptive aids like enlarged utensil handles (p. 823)."
+          "body": ". Occupational therapist.** Self-care and assistive technology are this role."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Social worker.** Social workers assess family, psychosocial needs, and home-care resources through counseling. Hands-on dressing instruction and adaptive utensil training are occupational therapy tasks."
+          "body": ". Social worker.** The social worker assesses family, home and psychosocial factors."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Speech therapist.** Speech therapists evaluate and treat communication disorders and swallowing difficulties. Adaptive dressing aids and household utensil training lie outside speech therapy."
+          "body": ". Speech therapist.** The speech therapist treats communication and swallowing."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Occupational therapists lead self-care training and assistive technology recommendations in rehabilitation teams.** They evaluate daily activities, teach dressing and feeding skills, and provide adaptive utensils or dressing aids. Physical therapists focus on mobility and gait, which she already manages using a walker.\n"
+        "text": "**The occupational therapist evaluates self-care skills, trains them, recommends and trains the use of assistive technology, assesses the home and fabricates splints.** The physical therapist leads gait, mobility and walking aids.\n"
       },
       {
         "options": [
@@ -226094,7 +226099,7 @@
         ]
       },
       {
-        "text": "\nTrap: Physical therapists manage gait devices, whereas occupational therapists train self-care and utensils."
+        "text": "\nReference · Hazzard 8e, pp. 822–823, Table 55-4."
       }
     ],
     "content_changed": true
@@ -254842,7 +254847,7 @@
       0
     ],
     "t": "Hazzard",
-    "explanation": "**Older beginners start resistance training at 40% to 50% of maximal lifting capacity.** Once movement patterns are mastered, loads progress toward 60% to 80% two to three times weekly. Bone status should be assessed beforehand so resistance can be modified in osteoporosis.\n\n**A. 40% to 50% maximal capacity.** Starting at 40% to 50% of maximal capacity protects beginners learning movement patterns (p. 824).\n**B. 60% to 80% maximal capacity.** Loads of 60% to 80% represent the target for established strength gains.\n**C. 20% to 30% maximal capacity.** Loads of 20% to 30% fall below the recommended starting resistance threshold.\n**D. 80% to 90% maximal capacity.** Loads of 80% to 90% exceed even the optimal strength-training range.\n\nTrap: The 60% to 80% range is the target, not the beginner starting load.",
+    "explanation": "**Strength training works best at 60%–80% of maximal lifting ability, but most older adults starting out begin lower, at about 40%–50% of maximal capacity, until they master the movement patterns.**\n\n**A. 40%–50%.** This is the starting load.\n**B. 60%–80%.** This is the optimal training load once the pattern is mastered.\n**C. 20%–30%.** This is below the recommended start.\n**D. 80%–90%.** This is above the optimal range.\n\nReference · Hazzard 8e, pp. 824–825.",
     "ref": "Hazzard 8e Ch 55 · p824",
     "images": [],
     "topic": 36,
@@ -254853,46 +254858,46 @@
     "source": "drill",
     "drillNumber": 3,
     "sourceChecked": {
-      "release": "v349",
-      "route": "study-review",
+      "release": "v670",
+      "route": "source-review",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed.",
-      "locator": "p. 824 (Exercise to Increase Muscle Strength)",
+      "locator": "p. 824",
       "outcome": "VERIFIED",
-      "changedAt": "2026-11-28T23:33:51+02:00"
+      "changedAt": "2026-12-12T22:33:51+02:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". 40% to 50% maximal capacity.** Starting at 40% to 50% of maximal capacity protects beginners learning movement patterns (p. 824)."
+          "body": ". 40%–50%.** This is the starting load."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". 60% to 80% maximal capacity.** Loads of 60% to 80% represent the target for established strength gains."
+          "body": ". 60%–80%.** This is the optimal training load once the pattern is mastered."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". 20% to 30% maximal capacity.** Loads of 20% to 30% fall below the recommended starting resistance threshold."
+          "body": ". 20%–30%.** This is below the recommended start."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". 80% to 90% maximal capacity.** Loads of 80% to 90% exceed even the optimal strength-training range."
+          "body": ". 80%–90%.** This is above the optimal range."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Older beginners start resistance training at 40% to 50% of maximal lifting capacity.** Once movement patterns are mastered, loads progress toward 60% to 80% two to three times weekly. Bone status should be assessed beforehand so resistance can be modified in osteoporosis.\n"
+        "text": "**Strength training works best at 60%–80% of maximal lifting ability, but most older adults starting out begin lower, at about 40%–50% of maximal capacity, until they master the movement patterns.**\n"
       },
       {
         "options": [
@@ -254915,7 +254920,7 @@
         ]
       },
       {
-        "text": "\nTrap: The 60% to 80% range is the target, not the beginner starting load."
+        "text": "\nReference · Hazzard 8e, pp. 824–825."
       }
     ],
     "content_changed": true
@@ -254936,7 +254941,7 @@
       1
     ],
     "t": "Hazzard",
-    "explanation": "Flexibility exercises increase range of motion by lengthening muscle and improving joint excursion, most safely and effectively through prolonged, low-intensity stretching of restricted joints. Functional mobility requires specific minimum ranges—such as at least 90 degrees of knee flexion for reciprocal stair climbing, 120 to 150 degrees of shoulder flexion and abduction for overhead reach, and adequate hip and ankle motion for standing balance. **Excessive joint range of motion decreases joint stability and can lead to pain, impaired mobility, and falls.**\n\n**A. Excess range improves joint stability.** This reverses the biomechanical relationship: pushing joint excursion beyond functional requirements reduces joint stability and increases pain and fall risk rather than preventing falls.\n**B. Excess range raises fall risk.** Hypermobility compromises joint stability, which precipitates joint pain, diminished mobility, and falls, making task-specific functional range the appropriate rehabilitation target.\n**C. Restricting motion promotes function.** Limiting joint motion impedes everyday functional tasks such as stair climbing, reaching overhead, and maintaining standing balance; flexibility training aims to restore adequate range, not restrict it.\n**D. Shoulder range preserves standing balance.** Standing balance relies on sufficient hip and ankle range of motion rather than shoulder flexibility, whereas shoulder motion (120 to 150 degrees) serves overhead reaching.\n\nTrap: Assuming more flexibility is always protective overlooks that excessive joint range destabilizes joints and increases falls.\n\nReference · Hazzard 8e, Ch. 55, p. 825",
+    "explanation": "**Enough motion is needed for function (about 90 degrees of knee flexion for stairs, 120–150 degrees of shoulder flexion for reaching overhead), but excessive range of motion decreases stability and can lead to pain, decreased mobility and falls.**\n\n**A. More range, more stability.** Excess range reduces stability.\n**B. More range, less stability.** This is why training aims at functional range.\n**C. Restriction helps function.** Sufficient motion is needed for function.\n**D. Shoulder over hip and ankle.** Hip and ankle range matters for standing balance.\n\nReference · Hazzard 8e, p. 825.",
     "ref": "Hazzard 8e Ch 55 · p825",
     "images": [],
     "topic": 36,
@@ -254947,46 +254952,46 @@
     "source": "drill",
     "drillNumber": 5,
     "sourceChecked": {
-      "release": "v435",
-      "route": "section-I-recheck",
+      "release": "v670",
+      "route": "source-review",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed.",
       "locator": "p. 825",
       "outcome": "VERIFIED",
-      "changedAt": "2026-10-10T18:59:20.876573+03:00"
+      "changedAt": "2026-12-12T22:33:51+02:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Excess range improves joint stability.** This reverses the biomechanical relationship: pushing joint excursion beyond functional requirements reduces joint stability and increases pain and fall risk rather than preventing falls."
+          "body": ". More range, more stability.** Excess range reduces stability."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Excess range raises fall risk.** Hypermobility compromises joint stability, which precipitates joint pain, diminished mobility, and falls, making task-specific functional range the appropriate rehabilitation target."
+          "body": ". More range, less stability.** This is why training aims at functional range."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Restricting motion promotes function.** Limiting joint motion impedes everyday functional tasks such as stair climbing, reaching overhead, and maintaining standing balance; flexibility training aims to restore adequate range, not restrict it."
+          "body": ". Restriction helps function.** Sufficient motion is needed for function."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Shoulder range preserves standing balance.** Standing balance relies on sufficient hip and ankle range of motion rather than shoulder flexibility, whereas shoulder motion (120 to 150 degrees) serves overhead reaching."
+          "body": ". Shoulder over hip and ankle.** Hip and ankle range matters for standing balance."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "Flexibility exercises increase range of motion by lengthening muscle and improving joint excursion, most safely and effectively through prolonged, low-intensity stretching of restricted joints. Functional mobility requires specific minimum ranges—such as at least 90 degrees of knee flexion for reciprocal stair climbing, 120 to 150 degrees of shoulder flexion and abduction for overhead reach, and adequate hip and ankle motion for standing balance. **Excessive joint range of motion decreases joint stability and can lead to pain, impaired mobility, and falls.**\n"
+        "text": "**Enough motion is needed for function (about 90 degrees of knee flexion for stairs, 120–150 degrees of shoulder flexion for reaching overhead), but excessive range of motion decreases stability and can lead to pain, decreased mobility and falls.**\n"
       },
       {
         "options": [
@@ -255009,7 +255014,7 @@
         ]
       },
       {
-        "text": "\nTrap: Assuming more flexibility is always protective overlooks that excessive joint range destabilizes joints and increases falls.\n\nReference · Hazzard 8e, Ch. 55, p. 825"
+        "text": "\nReference · Hazzard 8e, p. 825."
       }
     ]
   },
@@ -255029,7 +255034,7 @@
       1
     ],
     "t": "Hazzard",
-    "explanation": "Proper cane fitting and gait training offload painful or injured lower-extremity joints, expand the base of support, and prevent falls: the handle should sit at wrist level with the arm extended, and on level ground the cane is held in the hand opposite the involved leg and advanced simultaneously with it. **On stairs after a unilateral lower-extremity injury, the standard mnemonic is \"up with the good and down with the bad.\"** Going upstairs, the uninvolved leg steps up first while the involved leg and cane remain on the lower step; going downstairs, the involved leg and cane step down first, followed by the uninvolved leg to the same step.\n\nThe question directly asks for the stair-navigation mnemonic for cane use with one injured lower extremity. Keeping the stronger, uninvolved limb responsible for lifting body weight upward and controlling descent downward matches \"up with the good and down with the bad.\"\n\n**A. Up bad and down bad.** Leading upstairs with the injured leg forces the weakened or painful limb to lift full body weight onto the higher step, increasing pain and fall risk.\n**B. Up good and down bad.** Advancing the uninvolved leg first upstairs and lowering the involved leg together with the cane first downstairs lets the strong leg perform both the upward lift and the controlled eccentric lowering.\n**C. Up good and down good.** Stepping down first with the uninvolved leg forces the injured leg—remaining on the upper step—to bear and control body weight during descent.\n**D. Up bad and down good.** This completely reverses safe stair mechanics in both directions, placing maximum weight-bearing demand on the injured limb both ascending and descending.\n\nTrap: Think mechanically rather than guessing by symmetry: the strong (good) leg does the heavy work both ascending (steps up first) and descending (stays back to lower the body).\n\nReference · Hazzard 8e, Ch 55, p. 827",
+    "explanation": "**On stairs the rule is 'up with the good and down with the bad': going up, the uninvolved leg steps first; going down, the cane and the involved leg go first.** The cane is held on the side opposite the involved leg.\n\n**A. Up bad, down bad.** Going up, the strong leg leads.\n**B. Up good, down bad.** This is the rule.\n**C. Up good, down good.** Going down, the involved leg and cane lead.\n**D. Up bad, down good.** This reverses both.\n\nReference · Hazzard 8e, p. 827.",
     "ref": "Hazzard 8e Ch 55 · p827",
     "images": [],
     "topic": 36,
@@ -255044,34 +255049,34 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Up bad and down bad.** Leading upstairs with the injured leg forces the weakened or painful limb to lift full body weight onto the higher step, increasing pain and fall risk."
+          "body": ". Up bad, down bad.** Going up, the strong leg leads."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Up good and down bad.** Advancing the uninvolved leg first upstairs and lowering the involved leg together with the cane first downstairs lets the strong leg perform both the upward lift and the controlled eccentric lowering."
+          "body": ". Up good, down bad.** This is the rule."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Up good and down good.** Stepping down first with the uninvolved leg forces the injured leg—remaining on the upper step—to bear and control body weight during descent."
+          "body": ". Up good, down good.** Going down, the involved leg and cane lead."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Up bad and down good.** This completely reverses safe stair mechanics in both directions, placing maximum weight-bearing demand on the injured limb both ascending and descending."
+          "body": ". Up bad, down good.** This reverses both."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "Proper cane fitting and gait training offload painful or injured lower-extremity joints, expand the base of support, and prevent falls: the handle should sit at wrist level with the arm extended, and on level ground the cane is held in the hand opposite the involved leg and advanced simultaneously with it. **On stairs after a unilateral lower-extremity injury, the standard mnemonic is \"up with the good and down with the bad.\"** Going upstairs, the uninvolved leg steps up first while the involved leg and cane remain on the lower step; going downstairs, the involved leg and cane step down first, followed by the uninvolved leg to the same step.\n\nThe question directly asks for the stair-navigation mnemonic for cane use with one injured lower extremity. Keeping the stronger, uninvolved limb responsible for lifting body weight upward and controlling descent downward matches \"up with the good and down with the bad.\"\n"
+        "text": "**On stairs the rule is 'up with the good and down with the bad': going up, the uninvolved leg steps first; going down, the cane and the involved leg go first.** The cane is held on the side opposite the involved leg.\n"
       },
       {
         "options": [
@@ -255094,23 +255099,23 @@
         ]
       },
       {
-        "text": "\nTrap: Think mechanically rather than guessing by symmetry: the strong (good) leg does the heavy work both ascending (steps up first) and descending (stays back to lower the body).\n\nReference · Hazzard 8e, Ch 55, p. 827"
+        "text": "\nReference · Hazzard 8e, p. 827."
       }
     ],
     "sourceChecked": {
-      "release": "v393",
-      "route": "g4-audit",
+      "release": "v670",
+      "route": "source-review",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed.",
       "locator": "p. 827",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-02"
+      "changedAt": "2026-12-12T22:33:51+02:00"
     }
   },
   {
     "id": "mcq-51664017e7f6736a8ab9c5a5",
     "sourceIndex": 4761,
     "kind": "practice",
-    "q": "A clinically stable, low-risk 76-year-old is recovering from myocardial infarction. Which statement about exercise-based cardiac rehabilitation is supported by Hazzard?",
+    "q": "A clinically stable, low-risk 76-year-old is recovering from myocardial infarction. Which statement about exercise-based cardiac rehabilitation is correct?",
     "o": [
       "Exercise improves quality of life but leaves admission rates unchanged",
       "Clinical referral improves enrollment and long-term participation",
@@ -255122,7 +255127,7 @@
       1
     ],
     "t": "Hazzard",
-    "explanation": "**Cardiac rehabilitation combines exercise, risk-factor management and support for adherence.** After myocardial infarction, stenting or bypass surgery, and in stable angina or clinically stable heart failure, training can improve exercise tolerance, endothelial function and fibrinolysis.\n\n**A. Admissions.** In low-risk patients after infarction or stenting and in low-risk heart failure, exercise improved quality of life and reduced admissions without increasing short-term mortality. Exercise also improves fitness, which can help preserve independence.\n**B. Referral.** Only about a third of eligible patients receive rehabilitation. A clinician’s referral makes patients more likely to enroll and stay with the program.\n**C. Setting.** Home and center programs achieved comparable clinical outcomes.\n**D. Attendance.** Attending at least 25 sessions was associated with 20% lower five-year mortality than attending fewer than 25. This comparison concerns attendance, not the setting.\n\nTrap: Do not assume center-based cardiac rehabilitation beats home-based programs or that attendance dose is irrelevant—both settings perform equally well, while completing more sessions lowers mortality.\n\nReference · Hazzard 8e, Ch 55, p. 830",
+    "explanation": "**In low-risk patients after MI or stenting, exercise-based cardiac rehabilitation is safe and reduces hospital admissions and improves quality of life; home-based and center-based programs work equally well.** Referral increases participation and long-term compliance.\n\n**A. Admissions unchanged.** Hospital admissions are reduced.\n**B. Referral improves enrollment.** Referral increases participation and compliance.\n**C. Center better than home.** They are equally effective.\n**D. Short and long courses equal.** Attending 25 or more sessions brought a 20% lower 5-year mortality.\n\nReference · Hazzard 8e, p. 830.",
     "ref": "Hazzard 8e Ch 55 · p830",
     "images": [],
     "topic": 36,
@@ -255133,46 +255138,46 @@
     "source": "drill",
     "drillNumber": 11,
     "sourceChecked": {
-      "release": "v663",
+      "release": "v670",
       "route": "source-review",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed.",
       "locator": "p. 830",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-12T21:36:40+02:00"
+      "changedAt": "2026-12-12T22:33:51+02:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Admissions.** In low-risk patients after infarction or stenting and in low-risk heart failure, exercise improved quality of life and reduced admissions without increasing short-term mortality. Exercise also improves fitness, which can help preserve independence."
+          "body": ". Admissions unchanged.** Hospital admissions are reduced."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Referral.** Only about a third of eligible patients receive rehabilitation. A clinician’s referral makes patients more likely to enroll and stay with the program."
+          "body": ". Referral improves enrollment.** Referral increases participation and compliance."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Setting.** Home and center programs achieved comparable clinical outcomes."
+          "body": ". Center better than home.** They are equally effective."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Attendance.** Attending at least 25 sessions was associated with 20% lower five-year mortality than attending fewer than 25. This comparison concerns attendance, not the setting."
+          "body": ". Short and long courses equal.** Attending 25 or more sessions brought a 20% lower 5-year mortality."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Cardiac rehabilitation combines exercise, risk-factor management and support for adherence.** After myocardial infarction, stenting or bypass surgery, and in stable angina or clinically stable heart failure, training can improve exercise tolerance, endothelial function and fibrinolysis.\n"
+        "text": "**In low-risk patients after MI or stenting, exercise-based cardiac rehabilitation is safe and reduces hospital admissions and improves quality of life; home-based and center-based programs work equally well.** Referral increases participation and long-term compliance.\n"
       },
       {
         "options": [
@@ -255195,7 +255200,7 @@
         ]
       },
       {
-        "text": "\nTrap: Do not assume center-based cardiac rehabilitation beats home-based programs or that attendance dose is irrelevant—both settings perform equally well, while completing more sessions lowers mortality.\n\nReference · Hazzard 8e, Ch 55, p. 830"
+        "text": "\nReference · Hazzard 8e, p. 830."
       }
     ],
     "content_changed": true
@@ -255204,19 +255209,19 @@
     "id": "mcq-0555bb344e1fffd2ce927fff",
     "sourceIndex": 4762,
     "kind": "practice",
-    "q": "Which approach best follows the chapter when planning exercise-based cardiac rehabilitation for a patient with heart failure?",
+    "q": "A patient with heart failure is referred for exercise-based cardiac rehabilitation. Which approach is appropriate when planning the program?",
     "o": [
-      "Confirm sustained clinical stability and controlled fluid status before beginning the program.",
+      "Confirm sustained clinical stability and controlled fluid status before training starts.",
       "Use time since the last admission to establish readiness even if congestion remains uncontrolled.",
       "Begin during clinical instability to obtain the training-related reduction in exercise intolerance.",
-      "Assess only skeletal-muscle conditioning because training does not produce central adaptations."
+      "Focus on skeletal-muscle conditioning, since central cardiac adaptations are minor."
     ],
     "c": 0,
     "accepted": [
       0
     ],
     "t": "Hazzard",
-    "explanation": "**Heart failure patients need sustained stability and controlled fluid status before starting cardiac rehabilitation.** Guideline-supported aerobic and strength training requires at least 3 to 4 weeks of stability. Rehabilitation begins under supervision and improves exercise tolerance without harming left ventricular function.\n\n**A. Sustained stability and controlled fluid.** Clinical stability and controlled fluid status for 3 to 4 weeks precede exercise training (p. 830).\n**B. Time since admission despite congestion.** Elapsed time since hospital discharge cannot clear a patient who still has fluid overload.\n**C. Begin during acute clinical instability.** Exercise trials demonstrated safe symptom and tolerance gains only in clinically stable patients.\n**D. Assess only skeletal-muscle conditioning.** Cardiac rehabilitation induces both peripheral muscle vasodilation and central cardiac output adaptations.\n\nTrap: Elapsed weeks since discharge do not establish readiness while fluid congestion persists.",
+    "explanation": "**Before an exercise program starts, a patient with heart failure must be clinically stable with controlled fluid status for at least 3 to 4 weeks.** Training then brings peripheral and central adaptations, with better exercise tolerance and quality of life.\n\n**A. Confirm stability and fluid control.** This is required before starting.\n**B. Time since admission.** Elapsed time does not replace stability while congestion persists.\n**C. Start while unstable.** Instability rules out starting.\n**D. Central adaptations minor.** Training also raises peak cardiac output, heart rate and stroke volume.\n\nReference · Hazzard 8e, p. 830.",
     "ref": "Hazzard 8e Ch 55 · p830",
     "images": [],
     "topic": 36,
@@ -255227,46 +255232,46 @@
     "source": "drill",
     "drillNumber": 12,
     "sourceChecked": {
-      "release": "v435",
-      "route": "section-I-recheck",
+      "release": "v670",
+      "route": "source-review",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed.",
       "locator": "p. 830",
       "outcome": "VERIFIED",
-      "changedAt": "2026-10-10T18:59:20.876573+03:00"
+      "changedAt": "2026-12-12T22:33:51+02:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Sustained stability and controlled fluid.** Clinical stability and controlled fluid status for 3 to 4 weeks precede exercise training (p. 830)."
+          "body": ". Confirm stability and fluid control.** This is required before starting."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Time since admission despite congestion.** Elapsed time since hospital discharge cannot clear a patient who still has fluid overload."
+          "body": ". Time since admission.** Elapsed time does not replace stability while congestion persists."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Begin during acute clinical instability.** Exercise trials demonstrated safe symptom and tolerance gains only in clinically stable patients."
+          "body": ". Start while unstable.** Instability rules out starting."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Assess only skeletal-muscle conditioning.** Cardiac rehabilitation induces both peripheral muscle vasodilation and central cardiac output adaptations."
+          "body": ". Central adaptations minor.** Training also raises peak cardiac output, heart rate and stroke volume."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Heart failure patients need sustained stability and controlled fluid status before starting cardiac rehabilitation.** Guideline-supported aerobic and strength training requires at least 3 to 4 weeks of stability. Rehabilitation begins under supervision and improves exercise tolerance without harming left ventricular function.\n"
+        "text": "**Before an exercise program starts, a patient with heart failure must be clinically stable with controlled fluid status for at least 3 to 4 weeks.** Training then brings peripheral and central adaptations, with better exercise tolerance and quality of life.\n"
       },
       {
         "options": [
@@ -255289,9 +255294,10 @@
         ]
       },
       {
-        "text": "\nTrap: Elapsed weeks since discharge do not establish readiness while fluid congestion persists."
+        "text": "\nReference · Hazzard 8e, p. 830."
       }
-    ]
+    ],
+    "content_changed": true
   },
   {
     "id": "mcq-e140bf94198227e8f440d713",
@@ -255309,7 +255315,7 @@
       2
     ],
     "t": "Hazzard",
-    "explanation": "**Medically stable stroke patients can begin rehabilitation 24 to 48 hours after onset.** Graduated mobilization at 24 to 48 hours improves functional recovery and prevents immobility complications. Conversely, high-dose mobilization within the first 24 hours risks neurological worsening.\n\n**A. From 3 to 4 weeks.** Three to four weeks of stability applies to heart failure exercise training.\n**B. Within the first 12 hours.** High-dose mobilization within 24 hours worsens neurological outcomes after acute stroke. Very early intensive activity under 12 hours showed particular harm in trials.\n**C. From 24 to 48 hours.** Graduated mobilization starting at 24 to 48 hours improves function and quality (p. 831).\n**D. From 1 to 2 weeks.** Waiting one to two weeks forfeits early mobilization benefits in stable patients.\n\nTrap: Starting mobilization before 24 hours can worsen stroke outcomes rather than helping recovery.",
+    "explanation": "**Rehabilitation after stroke can begin as early as 24 to 48 hours once the patient is medically stable.** It aims at mobility and self-care and prevents pressure ulcers, venous thrombosis and spasticity.\n\n**A. 3 to 4 weeks.** Waiting this long loses early recovery.\n**B. First 12 hours.** This is earlier than the stated start.\n**C. 24 to 48 hours.** This is when rehabilitation can begin.\n**D. 1 to 2 weeks.** Rehabilitation can start earlier.\n\nReference · Hazzard 8e, p. 831.",
     "ref": "Hazzard 8e Ch 55 · p831",
     "images": [],
     "topic": 36,
@@ -255324,34 +255330,34 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". From 3 to 4 weeks.** Three to four weeks of stability applies to heart failure exercise training."
+          "body": ". 3 to 4 weeks.** Waiting this long loses early recovery."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Within the first 12 hours.** High-dose mobilization within 24 hours worsens neurological outcomes after acute stroke. Very early intensive activity under 12 hours showed particular harm in trials."
+          "body": ". First 12 hours.** This is earlier than the stated start."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". From 24 to 48 hours.** Graduated mobilization starting at 24 to 48 hours improves function and quality (p. 831)."
+          "body": ". 24 to 48 hours.** This is when rehabilitation can begin."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". From 1 to 2 weeks.** Waiting one to two weeks forfeits early mobilization benefits in stable patients."
+          "body": ". 1 to 2 weeks.** Rehabilitation can start earlier."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Medically stable stroke patients can begin rehabilitation 24 to 48 hours after onset.** Graduated mobilization at 24 to 48 hours improves functional recovery and prevents immobility complications. Conversely, high-dose mobilization within the first 24 hours risks neurological worsening.\n"
+        "text": "**Rehabilitation after stroke can begin as early as 24 to 48 hours once the patient is medically stable.** It aims at mobility and self-care and prevents pressure ulcers, venous thrombosis and spasticity.\n"
       },
       {
         "options": [
@@ -255374,16 +255380,16 @@
         ]
       },
       {
-        "text": "\nTrap: Starting mobilization before 24 hours can worsen stroke outcomes rather than helping recovery."
+        "text": "\nReference · Hazzard 8e, p. 831."
       }
     ],
     "sourceChecked": {
-      "release": "v349",
-      "route": "study-review",
+      "release": "v670",
+      "route": "source-review",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed.",
-      "locator": "p. 831 (Stroke Rehabilitation); p. 830 (heart failure)",
+      "locator": "p. 831",
       "outcome": "VERIFIED",
-      "changedAt": "2026-11-28T23:33:51+02:00"
+      "changedAt": "2026-12-12T22:33:51+02:00"
     },
     "content_changed": true
   },
@@ -255403,7 +255409,7 @@
       2
     ],
     "t": "Hazzard",
-    "explanation": "**Proper positioning and early range-of-motion exercise prevent hemiplegic shoulder subluxation, contractures, and spasticity.** Both interventions begin promptly after stroke rather than waiting for pain or deformity. Caregiver teaching, slings for subluxation, and avoiding overhead pulleys further protect the shoulder.\n\n**A. Delay care until pain settles.** Delaying positioning and movement allows joint subluxation, contractures, and spasticity to develop. Preventive shoulder care begins immediately after stroke rather than waiting for pain relief.\n**B. Position only after documented subluxation.** Proper positioning prevents shoulder subluxation and therefore must start before joint displacement occurs.\n**C. Early positioning and early movement.** Early positioning prevents subluxation while early range-of-motion exercise prevents contractures and spasticity (p. 831).\n**D. Move only after contractures develop.** Early range-of-motion exercise prevents contractures and spasticity rather than treating established stiffness.\n\nTrap: Waiting for subluxation or contractures misses the preventive window for shoulder care.",
+    "explanation": "**Hemiplegic shoulder pain affects 34% to 84% of stroke patients; it is treated with proper positioning to avoid subluxation and early range-of-motion exercises to prevent contractures and spasticity.**\n\n**A. Delay until pain settles.** Delay allows subluxation and contractures.\n**B. Positioning after subluxation.** Positioning is meant to prevent subluxation.\n**C. Early positioning and movement.** This prevents the complications.\n**D. Movement after contractures.** Early movement is meant to prevent contractures.\n\nReference · Hazzard 8e, p. 831.",
     "ref": "Hazzard 8e Ch 55 · p831",
     "images": [],
     "topic": 36,
@@ -255414,46 +255420,46 @@
     "source": "drill",
     "drillNumber": 14,
     "sourceChecked": {
-      "release": "v435",
-      "route": "section-I-recheck",
+      "release": "v670",
+      "route": "source-review",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed.",
       "locator": "p. 831",
       "outcome": "VERIFIED",
-      "changedAt": "2026-10-10T18:59:20.876573+03:00"
+      "changedAt": "2026-12-12T22:33:51+02:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Delay care until pain settles.** Delaying positioning and movement allows joint subluxation, contractures, and spasticity to develop. Preventive shoulder care begins immediately after stroke rather than waiting for pain relief."
+          "body": ". Delay until pain settles.** Delay allows subluxation and contractures."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Position only after documented subluxation.** Proper positioning prevents shoulder subluxation and therefore must start before joint displacement occurs."
+          "body": ". Positioning after subluxation.** Positioning is meant to prevent subluxation."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Early positioning and early movement.** Early positioning prevents subluxation while early range-of-motion exercise prevents contractures and spasticity (p. 831)."
+          "body": ". Early positioning and movement.** This prevents the complications."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Move only after contractures develop.** Early range-of-motion exercise prevents contractures and spasticity rather than treating established stiffness."
+          "body": ". Movement after contractures.** Early movement is meant to prevent contractures."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Proper positioning and early range-of-motion exercise prevent hemiplegic shoulder subluxation, contractures, and spasticity.** Both interventions begin promptly after stroke rather than waiting for pain or deformity. Caregiver teaching, slings for subluxation, and avoiding overhead pulleys further protect the shoulder.\n"
+        "text": "**Hemiplegic shoulder pain affects 34% to 84% of stroke patients; it is treated with proper positioning to avoid subluxation and early range-of-motion exercises to prevent contractures and spasticity.**\n"
       },
       {
         "options": [
@@ -255476,7 +255482,7 @@
         ]
       },
       {
-        "text": "\nTrap: Waiting for subluxation or contractures misses the preventive window for shoulder care."
+        "text": "\nReference · Hazzard 8e, p. 831."
       }
     ]
   },
@@ -255484,7 +255490,7 @@
     "id": "mcq-f6d84a916871333675c35635",
     "sourceIndex": 4765,
     "kind": "practice",
-    "q": "During early recovery after traditional posterolateral total hip arthroplasty, Hazzard advises avoiding hip flexion beyond what angle?",
+    "q": "During early recovery after traditional posterolateral total hip arthroplasty, beyond what angle should hip flexion be avoided?",
     "o": [
       "90 degrees.",
       "45 degrees.",
@@ -255496,7 +255502,7 @@
       0
     ],
     "t": "Hazzard",
-    "explanation": "**Early after posterolateral total hip arthroplasty, patients avoid flexing the hip beyond 90 degrees.** Precautions also include avoiding leg crossing and internal or external rotation to prevent dislocation. Raised toilet seats help keep sitting hip flexion within 90 degrees during early recovery.\n\n**A. 90 degrees.** Posterolateral hip precautions limit flexion to 90 degrees to prevent prosthetic dislocation (p. 832).\n**B. 45 degrees.** Restricting flexion to 45 degrees is unnecessarily strict and limits basic sitting.\n**C. 60 degrees.** Capping hip flexion at 60 degrees is stricter than posterolateral precautions require.\n**D. 120 degrees.** Flexing to 120 degrees exceeds safe limits and risks posterior hip dislocation.\n\nTrap: Ninety degrees marks the maximum allowed hip flexion, not a minimum target.",
+    "explanation": "**After a posterolateral hip replacement, patients may need to avoid crossing their legs, flexing their hips more than 90 degrees and rolling their legs in and out, to reduce the risk of dislocation.** Raised toilet seats help avoid excessive flexion.\n\n**A. 90 degrees.** Flexion beyond 90 degrees is avoided.\n**B. 45 degrees.** This is stricter than needed.\n**C. 60 degrees.** This is stricter than needed.\n**D. 120 degrees.** This allows flexion that risks dislocation.\n\nReference · Hazzard 8e, p. 832.",
     "ref": "Hazzard 8e Ch 55 · p832",
     "images": [],
     "topic": 36,
@@ -255511,34 +255517,34 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". 90 degrees.** Posterolateral hip precautions limit flexion to 90 degrees to prevent prosthetic dislocation (p. 832)."
+          "body": ". 90 degrees.** Flexion beyond 90 degrees is avoided."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". 45 degrees.** Restricting flexion to 45 degrees is unnecessarily strict and limits basic sitting."
+          "body": ". 45 degrees.** This is stricter than needed."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". 60 degrees.** Capping hip flexion at 60 degrees is stricter than posterolateral precautions require."
+          "body": ". 60 degrees.** This is stricter than needed."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". 120 degrees.** Flexing to 120 degrees exceeds safe limits and risks posterior hip dislocation."
+          "body": ". 120 degrees.** This allows flexion that risks dislocation."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Early after posterolateral total hip arthroplasty, patients avoid flexing the hip beyond 90 degrees.** Precautions also include avoiding leg crossing and internal or external rotation to prevent dislocation. Raised toilet seats help keep sitting hip flexion within 90 degrees during early recovery.\n"
+        "text": "**After a posterolateral hip replacement, patients may need to avoid crossing their legs, flexing their hips more than 90 degrees and rolling their legs in and out, to reduce the risk of dislocation.** Raised toilet seats help avoid excessive flexion.\n"
       },
       {
         "options": [
@@ -255561,17 +255567,18 @@
         ]
       },
       {
-        "text": "\nTrap: Ninety degrees marks the maximum allowed hip flexion, not a minimum target."
+        "text": "\nReference · Hazzard 8e, p. 832."
       }
     ],
     "sourceChecked": {
-      "release": "v393",
-      "route": "g4-audit",
+      "release": "v670",
+      "route": "source-review",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed.",
       "locator": "p. 832",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-02"
-    }
+      "changedAt": "2026-12-12T22:33:51+02:00"
+    },
+    "content_changed": true
   },
   {
     "id": "mcq-b6f19b0f1419e117adf922d8",
