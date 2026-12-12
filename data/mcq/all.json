@@ -83257,7 +83257,7 @@
     "id": "mcq-07c52902550efd421aaa5182",
     "sourceIndex": 1050,
     "kind": "practice",
-    "q": "An 82-year-old woman develops a first episode of Clostridium difficile infection after antibiotic treatment. The illness is mild to moderate, she is stable, and she can take oral medication. Which treatment approach is consistent with Hazzard?",
+    "q": "An 82-year-old woman has a first episode of mild to moderate Clostridium difficile infection after antibiotic treatment. She is stable and can take oral medication. Which treatment is appropriate?",
     "o": [
       "Use intravenous vancomycin to treat the colonic infection",
       "Prefer oral metronidazole for its effectiveness in older patients",
@@ -83269,7 +83269,7 @@
       2
     ],
     "t": "Hazzard",
-    "explanation": "**Initial nonsevere Clostridium difficile infection requires oral vancomycin or fidaxomicin for 10 days.** Stopping the precipitating antibiotic accompanies luminal therapy, and fidaxomicin lowers recurrence rates. Older adults respond poorly to oral metronidazole, reserving intravenous metronidazole plus high-dose oral vancomycin for fulminant disease.\n\n**A. Intravenous vancomycin.** Intravenous vancomycin fails to enter the colonic lumen and cannot treat Clostridium difficile colitis.\n**B. Oral metronidazole.** Oral metronidazole carries high failure and recurrence rates in older adults with Clostridium difficile.\n**C. Oral vancomycin or fidaxomicin.** Oral vancomycin and fidaxomicin achieve high colonic concentrations with lower recurrence rates (p. 1305).\n**D. Continuing precipitating antibiotic.** Continuing the precipitating antibiotic worsens colonic flora disruption and perpetuates active Clostridium difficile infection.\n\nTrap: Intravenous vancomycin misses the colonic lumen, and oral metronidazole fails older adults.",
+    "explanation": "**Treatment starts with withdrawing the precipitating antibiotic and giving oral vancomycin or fidaxomicin.** Older patients treated with metronidazole have a high risk of treatment failure and recurrence; the usual course is 10 days of oral vancomycin 125 mg four times daily or fidaxomicin 200 mg twice daily.\n\n**A. IV vancomycin.** Intravenous vancomycin does not penetrate the colonic lumen and is not effective.\n**B. Oral metronidazole.** Older patients given metronidazole have a high risk of failure and recurrence.\n**C. Oral vancomycin or fidaxomicin.** This is the recommended initial therapy.\n**D. Continue the antibiotic.** Therapy begins with withdrawing the precipitating antibiotic if possible.\n\nReference · Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 84, p. 1305",
     "ref": "Hazzard Ch 84 — AGING OF THE GASTROINTESTINAL SYSTEM AND SELECTED LOWER GI DISORDERS",
     "images": [],
     "topic": 27,
@@ -83279,46 +83279,46 @@
     "sourceType": "Hazzard practice",
     "topics": [],
     "sourceChecked": {
-      "release": "v393",
-      "route": "g6-audit",
+      "release": "v670",
+      "route": "fix70c-source-review",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed.",
-      "locator": "p. 1305.",
+      "locator": "p. 1305",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-02"
+      "changedAt": "2026-12-12T23:23:21+02:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Intravenous vancomycin.** Intravenous vancomycin fails to enter the colonic lumen and cannot treat Clostridium difficile colitis."
+          "body": ". IV vancomycin.** Intravenous vancomycin does not penetrate the colonic lumen and is not effective."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Oral metronidazole.** Oral metronidazole carries high failure and recurrence rates in older adults with Clostridium difficile."
+          "body": ". Oral metronidazole.** Older patients given metronidazole have a high risk of failure and recurrence."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Oral vancomycin or fidaxomicin.** Oral vancomycin and fidaxomicin achieve high colonic concentrations with lower recurrence rates (p. 1305)."
+          "body": ". Oral vancomycin or fidaxomicin.** This is the recommended initial therapy."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Continuing precipitating antibiotic.** Continuing the precipitating antibiotic worsens colonic flora disruption and perpetuates active Clostridium difficile infection."
+          "body": ". Continue the antibiotic.** Therapy begins with withdrawing the precipitating antibiotic if possible."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Initial nonsevere Clostridium difficile infection requires oral vancomycin or fidaxomicin for 10 days.** Stopping the precipitating antibiotic accompanies luminal therapy, and fidaxomicin lowers recurrence rates. Older adults respond poorly to oral metronidazole, reserving intravenous metronidazole plus high-dose oral vancomycin for fulminant disease.\n"
+        "text": "**Treatment starts with withdrawing the precipitating antibiotic and giving oral vancomycin or fidaxomicin.** Older patients treated with metronidazole have a high risk of treatment failure and recurrence; the usual course is 10 days of oral vancomycin 125 mg four times daily or fidaxomicin 200 mg twice daily.\n"
       },
       {
         "options": [
@@ -83341,7 +83341,7 @@
         ]
       },
       {
-        "text": "\nTrap: Intravenous vancomycin misses the colonic lumen, and oral metronidazole fails older adults."
+        "text": "\nReference · Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 84, p. 1305"
       }
     ],
     "sourceOptionOrder": true,
@@ -97575,17 +97575,17 @@
     "kind": "practice",
     "q": "An 88-year-old man has endoscopically confirmed erosive reflux esophagitis. Which drug regimen is most effective for healing the esophageal mucosa?",
     "o": [
-      "A proton pump inhibitor.",
-      "An H2-receptor blocker.",
-      "A prokinetic agent.",
-      "An H2-receptor blocker with a prokinetic agent."
+      "A proton pump inhibitor",
+      "An H2-receptor blocker",
+      "A prokinetic agent",
+      "An H2-blocker with a prokinetic"
     ],
     "c": 0,
     "accepted": [
       0
     ],
     "t": "Hazzard",
-    "explanation": "**Proton pump inhibitors provide the highest mucosal healing rates for erosive reflux esophagitis.** By blocking parietal-cell H+/K+-ATPase, PPIs suppress gastric acid more strongly than histamine-2 receptor antagonists. Adding a prokinetic does not match PPI efficacy and risks neurologic adverse effects in older adults.\n\n**A. Proton pump inhibitor.** Proton pump inhibitors deliver the strongest acid suppression and highest esophageal healing rates (p. 1319). Standard daily dosing for 8 to 12 weeks also outperforms other agents for heartburn relief.\n**B. H2-receptor blocker.** Histamine-2 receptor antagonists heal fewer mucosal erosions than proton pump inhibitors.\n**C. Prokinetic agent.** Prokinetic agents fail to suppress gastric acid and have not outperformed placebo for healing.\n**D. H2-receptor blocker plus prokinetic.** Combining a prokinetic with an H2-receptor blocker still underperforms proton pump inhibitor monotherapy. Adding a prokinetic adds central nervous system toxicity without closing the healing gap.\n\nTrap: Prokinetics improve motility but do not suppress acid enough to heal erosive esophagitis.",
+    "explanation": "**A proton pump inhibitor is the most effective therapy for healing esophagitis.** In meta-analyses, standard-dose PPIs and H2-blockers, but not prokinetics, beat placebo for healing, and PPIs beat H2-blockers and H2-blockers plus prokinetics; prokinetics also cause more adverse events in older people, such as tardive dyskinesia and confusion.\n\n**A. Proton pump inhibitor.** PPI therapy is the most effective for heartburn relief and esophagitis healing.\n**B. H2-blocker.** H2-blockers are effective but less so than PPIs.\n**C. Prokinetic.** Prokinetics did not beat placebo for healing esophagitis.\n**D. H2-blocker plus prokinetic.** PPIs were better than H2-blockers plus prokinetics for healing.\n\nReference · Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 85, p. 1319, Figure 85-4",
     "ref": "Hazzard Ch 85 — UPPER GASTROINTESTINAL DISORDERS",
     "images": [],
     "topic": 42,
@@ -97594,46 +97594,46 @@
     "chapterTitle": "Upper Gastrointestinal Disorders",
     "sourceType": "Hazzard practice",
     "sourceChecked": {
-      "release": "v393",
-      "route": "g6-audit",
+      "release": "v670",
+      "route": "fix70c-source-review",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed.",
-      "locator": "p. 1319",
+      "locator": "p. 1319, Figure 85-4",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-02"
+      "changedAt": "2026-12-12T23:23:21+02:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Proton pump inhibitor.** Proton pump inhibitors deliver the strongest acid suppression and highest esophageal healing rates (p. 1319). Standard daily dosing for 8 to 12 weeks also outperforms other agents for heartburn relief."
+          "body": ". Proton pump inhibitor.** PPI therapy is the most effective for heartburn relief and esophagitis healing."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". H2-receptor blocker.** Histamine-2 receptor antagonists heal fewer mucosal erosions than proton pump inhibitors."
+          "body": ". H2-blocker.** H2-blockers are effective but less so than PPIs."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Prokinetic agent.** Prokinetic agents fail to suppress gastric acid and have not outperformed placebo for healing."
+          "body": ". Prokinetic.** Prokinetics did not beat placebo for healing esophagitis."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". H2-receptor blocker plus prokinetic.** Combining a prokinetic with an H2-receptor blocker still underperforms proton pump inhibitor monotherapy. Adding a prokinetic adds central nervous system toxicity without closing the healing gap."
+          "body": ". H2-blocker plus prokinetic.** PPIs were better than H2-blockers plus prokinetics for healing."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Proton pump inhibitors provide the highest mucosal healing rates for erosive reflux esophagitis.** By blocking parietal-cell H+/K+-ATPase, PPIs suppress gastric acid more strongly than histamine-2 receptor antagonists. Adding a prokinetic does not match PPI efficacy and risks neurologic adverse effects in older adults.\n"
+        "text": "**A proton pump inhibitor is the most effective therapy for healing esophagitis.** In meta-analyses, standard-dose PPIs and H2-blockers, but not prokinetics, beat placebo for healing, and PPIs beat H2-blockers and H2-blockers plus prokinetics; prokinetics also cause more adverse events in older people, such as tardive dyskinesia and confusion.\n"
       },
       {
         "options": [
@@ -97656,15 +97656,16 @@
         ]
       },
       {
-        "text": "\nTrap: Prokinetics improve motility but do not suppress acid enough to heal erosive esophagitis."
+        "text": "\nReference · Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 85, p. 1319, Figure 85-4"
       }
-    ]
+    ],
+    "content_changed": true
   },
   {
     "id": "mcq-c32fa5319e2adea561c2cfe1",
     "sourceIndex": 1207,
     "kind": "practice",
-    "q": "An older woman is starting oral alendronate. Which instruction reduces esophageal exposure?",
+    "q": "An 80-year-old woman with reflux symptoms is starting oral alendronate. Which instruction reduces the risk of esophageal injury?",
     "o": [
       "Take it with a full glass of water right before lying down.",
       "Take it with a small sip of water while remaining upright.",
@@ -97676,7 +97677,7 @@
       2
     ],
     "t": "Hazzard",
-    "explanation": "**Alendronate must be swallowed with a full glass of water while remaining upright.** Direct mucosal injury causes pill esophagitis when tablets lodge in the mid-esophagus. Patients should stay upright at least 30 minutes until after their first meal.\n\n**A. Full water before lying down.** Lying down immediately after swallowing alendronate traps the tablet against the esophageal mucosa.\n**B. Small sip while upright.** Taking alendronate with only a small sip leaves insufficient liquid to clear the esophagus.\n**C. Full water while upright.** Combining 180 to 240 mL of plain water with upright posture ensures rapid clearance (pp. 1316, 1318).\n**D. Small sip before lying down.** Combining minimal water with immediate recumbency maximizes the risk of severe pill esophagitis.\n\nReference · Hazzard 8e, pp. 1316, 1318, Table 85-2. Harrison 22e, p. 2513. FDA Fosamax Plus D (alendronate) label, 2026.",
+    "explanation": "**Drugs that can injure the esophagus are taken upright with a full glass of water.** In older patients with GERD, drugs that lower LES pressure or cause direct esophageal injury should be avoided when possible or used with caution, and taken in an upright position with a full glass of water.\n\n**A. Full glass, then lie down.** Lying down after the dose defeats the purpose; the patient should stay upright.\n**B. Small sip, upright.** A full glass of water is needed, not a sip.\n**C. Full glass, upright.** This is how such drugs should be taken.\n**D. Small sip, then lie down.** Both parts of the instruction are wrong.\n\nReference · Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 85, pp. 1316, 1318, Table 85-2",
     "ref": "Hazzard Ch 85 — UPPER GASTROINTESTINAL DISORDERS",
     "images": [],
     "topic": 42,
@@ -97685,46 +97686,46 @@
     "chapterTitle": "Upper Gastrointestinal Disorders",
     "sourceType": "Hazzard practice",
     "sourceChecked": {
-      "release": "v366",
-      "route": "full-treatment-r2",
+      "release": "v670",
+      "route": "fix70c-source-review",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed.",
-      "locator": "pp. 1316, 1318",
+      "locator": "pp. 1316, 1318, Table 85-2",
       "outcome": "VERIFIED",
-      "changedAt": "2026-11-30T02:30:00+00:00"
+      "changedAt": "2026-12-12T23:23:21+02:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Full water before lying down.** Lying down immediately after swallowing alendronate traps the tablet against the esophageal mucosa."
+          "body": ". Full glass, then lie down.** Lying down after the dose defeats the purpose; the patient should stay upright."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Small sip while upright.** Taking alendronate with only a small sip leaves insufficient liquid to clear the esophagus."
+          "body": ". Small sip, upright.** A full glass of water is needed, not a sip."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Full water while upright.** Combining 180 to 240 mL of plain water with upright posture ensures rapid clearance (pp. 1316, 1318)."
+          "body": ". Full glass, upright.** This is how such drugs should be taken."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Small sip before lying down.** Combining minimal water with immediate recumbency maximizes the risk of severe pill esophagitis."
+          "body": ". Small sip, then lie down.** Both parts of the instruction are wrong."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Alendronate must be swallowed with a full glass of water while remaining upright.** Direct mucosal injury causes pill esophagitis when tablets lodge in the mid-esophagus. Patients should stay upright at least 30 minutes until after their first meal.\n"
+        "text": "**Drugs that can injure the esophagus are taken upright with a full glass of water.** In older patients with GERD, drugs that lower LES pressure or cause direct esophageal injury should be avoided when possible or used with caution, and taken in an upright position with a full glass of water.\n"
       },
       {
         "options": [
@@ -97747,7 +97748,7 @@
         ]
       },
       {
-        "text": "\nReference · Hazzard 8e, pp. 1316, 1318, Table 85-2. Harrison 22e, p. 2513. FDA Fosamax Plus D (alendronate) label, 2026."
+        "text": "\nReference · Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 85, pp. 1316, 1318, Table 85-2"
       }
     ],
     "content_changed": true
@@ -177141,14 +177142,14 @@
       "Allergic hypersensitivity directly damaging the colonic mucosa",
       "Osmotic retention of excess fluid within the intestinal lumen",
       "Enteric neural injury impairing normal intestinal propulsion",
-      "Alteration of normal colonic flora permitting symptomatic infection"
+      "Alteration of the normal colonic flora by the antibiotic"
     ],
     "c": 3,
     "accepted": [
       3
     ],
     "t": "Hazzard",
-    "explanation": "**Antibiotics disrupt normal colonic flora, allowing toxigenic Clostridium difficile to cause symptomatic colitis.** Hospital contact spreads spores, while weak antitoxin antibody responses in older adults permit disease. Ampicillin, amoxicillin, cephalosporins, and clindamycin carry particularly high risk, though nearly any antibiotic can precipitate infection.\n\n**A. Allergic mucosal hypersensitivity reaction.** Bacterial toxins rather than an allergic antibiotic reaction injure the colonic mucosa. Immune responses matter inversely because antitoxin antibodies protect colonized patients from symptoms.\n**B. Osmotic intraluminal fluid retention.** Osmotic fluid retention explains poorly absorbed laxative diarrhea rather than infectious colitis.\n**C. Enteric neural propulsion injury.** Antibiotics do not cause primary enteric nerve injury to produce diarrhea.\n**D. Altered colonic flora permitting infection.** Disrupting normal colonic flora permits toxigenic Clostridium difficile colonization and symptomatic colitis (p. 1304). Older hospitalized patients face higher risk because weaker antitoxin immunity permits disease.\n\nReference · Hazzard 8e, pp. 1301, 1304, 1361, Tables 84-2, 84-5, Figure 84-2. Harrison 22e, pp. 1082–1083.",
+    "explanation": "**C difficile disease usually follows exposure to an agent that alters normal colonic flora, such as an antibiotic.** Ampicillin, amoxicillin, cephalosporins and clindamycin are the commonest culprits, though virtually all antibiotics have been implicated; patients who cannot mount an adequate antitoxin response develop diarrhea and colitis.\n\n**A. Allergic mucosal injury.** The mechanism is altered flora, not drug allergy.\n**B. Osmotic fluid retention.** Osmotic diarrhea is a different mechanism.\n**C. Enteric nerve injury.** The mechanism is altered flora, not nerve injury.\n**D. Altered flora.** Disruption of normal colonic flora allows C difficile disease.\n\nReference · Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 84, p. 1304, Table 84-5",
     "ref": "Hazzard Ch 84 — AGING OF THE GASTROINTESTINAL SYSTEM AND SELECTED LOWER GI DISORDERS",
     "images": [],
     "topic": 27,
@@ -177158,46 +177159,46 @@
     "sourceType": "Hazzard practice",
     "topics": [],
     "sourceChecked": {
-      "release": "v367",
-      "route": "full-treatment-r3",
+      "release": "v670",
+      "route": "fix70c-source-review",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed.",
-      "locator": "p. 1304",
+      "locator": "p. 1304, Table 84-5",
       "outcome": "VERIFIED",
-      "changedAt": "2026-11-30T03:30:00+00:00"
+      "changedAt": "2026-12-12T23:23:21+02:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Allergic mucosal hypersensitivity reaction.** Bacterial toxins rather than an allergic antibiotic reaction injure the colonic mucosa. Immune responses matter inversely because antitoxin antibodies protect colonized patients from symptoms."
+          "body": ". Allergic mucosal injury.** The mechanism is altered flora, not drug allergy."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Osmotic intraluminal fluid retention.** Osmotic fluid retention explains poorly absorbed laxative diarrhea rather than infectious colitis."
+          "body": ". Osmotic fluid retention.** Osmotic diarrhea is a different mechanism."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Enteric neural propulsion injury.** Antibiotics do not cause primary enteric nerve injury to produce diarrhea."
+          "body": ". Enteric nerve injury.** The mechanism is altered flora, not nerve injury."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Altered colonic flora permitting infection.** Disrupting normal colonic flora permits toxigenic Clostridium difficile colonization and symptomatic colitis (p. 1304). Older hospitalized patients face higher risk because weaker antitoxin immunity permits disease."
+          "body": ". Altered flora.** Disruption of normal colonic flora allows C difficile disease."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Antibiotics disrupt normal colonic flora, allowing toxigenic Clostridium difficile to cause symptomatic colitis.** Hospital contact spreads spores, while weak antitoxin antibody responses in older adults permit disease. Ampicillin, amoxicillin, cephalosporins, and clindamycin carry particularly high risk, though nearly any antibiotic can precipitate infection.\n"
+        "text": "**C difficile disease usually follows exposure to an agent that alters normal colonic flora, such as an antibiotic.** Ampicillin, amoxicillin, cephalosporins and clindamycin are the commonest culprits, though virtually all antibiotics have been implicated; patients who cannot mount an adequate antitoxin response develop diarrhea and colitis.\n"
       },
       {
         "options": [
@@ -177220,7 +177221,7 @@
         ]
       },
       {
-        "text": "\nReference · Hazzard 8e, pp. 1301, 1304, 1361, Tables 84-2, 84-5, Figure 84-2. Harrison 22e, pp. 1082–1083."
+        "text": "\nReference · Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 84, p. 1304, Table 84-5"
       }
     ],
     "sourceOptionOrder": true,
@@ -221240,7 +221241,7 @@
     "id": "mcq-0c89e4620e4b0ee397959201",
     "sourceIndex": 3536,
     "kind": "practice",
-    "q": "A woman with microscopic colitis has loose stools and fecal leakage. Symptomatic treatment of diarrhea is being considered. Which drug does Hazzard describe as an antidiarrheal that does not improve subepithelial inflammation?",
+    "q": "A woman with microscopic colitis has loose stools and fecal leakage, and symptomatic treatment is being considered. Which drug controls diarrhea without improving the subepithelial inflammation?",
     "o": [
       "Oral budesonide treatment",
       "Oral loperamide treatment",
@@ -221252,7 +221253,7 @@
       1
     ],
     "t": "Hazzard",
-    "explanation": "**Loperamide improves diarrhea in microscopic colitis without reducing subepithelial inflammation or collagen.** Stopping culprit drugs such as NSAIDs and proton pump inhibitors accompanies symptomatic antidiarrheal therapy. Oral budesonide is first-line anti-inflammatory treatment for inducing and maintaining histologic remission.\n\n**A. Oral budesonide anti-inflammatory therapy.** Oral budesonide directly treats mucosal inflammation and induces histologic remission. Low systemic absorption makes budesonide preferable to systemic steroids in older adults.\n**B. Oral loperamide symptomatic therapy.** Loperamide slows bowel transit to reduce leakage without altering subepithelial inflammation (p. 1306). About one-third of patients achieve symptom control with loperamide or bulking agents.\n**C. Oral prednisone systemic therapy.** Prednisone reduces colonic inflammation rather than providing purely symptomatic motility relief. Systemic adverse effects limit prednisone compared with locally active oral budesonide.\n**D. Oral mesalamine anti-inflammatory therapy.** Mesalamine acts as a second-line anti-inflammatory agent against microscopic colitis. Anti-inflammatory drugs target mucosal pathology rather than merely slowing stool passage.\n\nTrap: Budesonide, prednisone, and mesalamine treat mucosal inflammation, whereas loperamide relieves only diarrhea.",
+    "explanation": "**Antidiarrheals and bulking agents treat the symptoms of microscopic colitis, not the inflammation.** One-third of patients respond to loperamide or psyllium, but these do not improve the subepithelial inflammation or reduce the collagen band; budesonide 9 mg daily is recommended to induce remission.\n\n**A. Budesonide.** Budesonide induces remission of the inflammation.\n**B. Loperamide.** It relieves diarrhea without improving the inflammation.\n**C. Prednisone.** Prednisone treats the inflammation but has many adverse effects in older people.\n**D. Mesalamine.** Mesalamine is an anti-inflammatory second-line treatment.\n\nReference · Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 84, p. 1306, Table 84-8",
     "ref": "Hazzard Ch 84 — AGING OF THE GASTROINTESTINAL SYSTEM AND SELECTED LOWER GI DISORDERS",
     "images": [],
     "topic": 11,
@@ -221261,46 +221262,46 @@
     "chapterTitle": "Aging of the Gastrointestinal System and Selected Lower GI Disorders",
     "sourceType": "Hazzard practice",
     "sourceChecked": {
-      "release": "v393",
-      "route": "g6-audit",
+      "release": "v670",
+      "route": "fix70c-source-review",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed.",
-      "locator": "p. 1306",
+      "locator": "p. 1306, Table 84-8",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-02"
+      "changedAt": "2026-12-12T23:23:21+02:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Oral budesonide anti-inflammatory therapy.** Oral budesonide directly treats mucosal inflammation and induces histologic remission. Low systemic absorption makes budesonide preferable to systemic steroids in older adults."
+          "body": ". Budesonide.** Budesonide induces remission of the inflammation."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Oral loperamide symptomatic therapy.** Loperamide slows bowel transit to reduce leakage without altering subepithelial inflammation (p. 1306). About one-third of patients achieve symptom control with loperamide or bulking agents."
+          "body": ". Loperamide.** It relieves diarrhea without improving the inflammation."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Oral prednisone systemic therapy.** Prednisone reduces colonic inflammation rather than providing purely symptomatic motility relief. Systemic adverse effects limit prednisone compared with locally active oral budesonide."
+          "body": ". Prednisone.** Prednisone treats the inflammation but has many adverse effects in older people."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Oral mesalamine anti-inflammatory therapy.** Mesalamine acts as a second-line anti-inflammatory agent against microscopic colitis. Anti-inflammatory drugs target mucosal pathology rather than merely slowing stool passage."
+          "body": ". Mesalamine.** Mesalamine is an anti-inflammatory second-line treatment."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Loperamide improves diarrhea in microscopic colitis without reducing subepithelial inflammation or collagen.** Stopping culprit drugs such as NSAIDs and proton pump inhibitors accompanies symptomatic antidiarrheal therapy. Oral budesonide is first-line anti-inflammatory treatment for inducing and maintaining histologic remission.\n"
+        "text": "**Antidiarrheals and bulking agents treat the symptoms of microscopic colitis, not the inflammation.** One-third of patients respond to loperamide or psyllium, but these do not improve the subepithelial inflammation or reduce the collagen band; budesonide 9 mg daily is recommended to induce remission.\n"
       },
       {
         "options": [
@@ -221323,9 +221324,10 @@
         ]
       },
       {
-        "text": "\nTrap: Budesonide, prednisone, and mesalamine treat mucosal inflammation, whereas loperamide relieves only diarrhea."
+        "text": "\nReference · Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 84, p. 1306, Table 84-8"
       }
-    ]
+    ],
+    "content_changed": true
   },
   {
     "id": "mcq-9386b060b5facc28a475ae60",
