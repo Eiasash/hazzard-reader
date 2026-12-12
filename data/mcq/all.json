@@ -16516,7 +16516,7 @@
     "id": "mcq-e0371fb89eb1523da1dbadad",
     "sourceIndex": 210,
     "kind": "practice",
-    "q": "An 84-year-old woman with progressive Alzheimer dementia and an MMSE score of 18/30 takes donepezil. Which cardiovascular adverse-effect pattern is identified in Hazzard as potentially serious enough to trigger deprescribing a cholinesterase inhibitor?",
+    "q": "An 84-year-old woman with Alzheimer dementia (MMSE 18/30) who takes donepezil has fainted once at home. Which cardiovascular finding would most strongly support stopping the donepezil?",
     "o": [
       "Orthostatic hypotension with reflex tachycardia",
       "Bradycardia with an episode of syncope",
@@ -16528,7 +16528,7 @@
       1
     ],
     "t": "Hazzard",
-    "explanation": "**Cholinesterase inhibitors increase vagal activity at the heart’s pacemaker and conduction nodes.** New syncope warrants a review of pulse, conduction and medications.\n\n**A. Orthostatic hypotension with tachycardia.** Cholinesterase inhibitors slow heart rate rather than causing orthostatic reflex tachycardia. Orthostatic syncope typically arises from antipsychotics, tricyclic antidepressants, or alpha blockers.\n**B. Bradycardia with syncope.** Slowed nodal conduction can cause symptomatic bradycardia or heart block. Reassess the drug and consider stopping it when syncope is attributable to bradycardia.\n**C. Peripheral edema and heart failure.** Peripheral edema and heart failure are not characteristic cholinesterase inhibitor adverse effects.\n**D. Atrial fibrillation with rapid rate.** Rapid ventricular rates oppose the vagotonic mechanism of cholinesterase inhibitors. Donepezil depresses sinoatrial and atrioventricular nodal conduction rather than accelerating ventricular rate.\n\nTrap: Antipsychotics and alpha blockers cause orthostatic syncope, whereas cholinesterase inhibitors cause bradycardic syncope.",
+    "explanation": "**Cholinesterase inhibitors raise acetylcholine, and their serious cardiac effects are slowing: bradycardia, atrioventricular nodal block and syncope.** These, with unintentional weight loss, are the adverse effects that should prompt deprescribing.\n\n**A. Orthostatic hypotension with tachycardia.** A fast reflex heart rate is the opposite of the slowing these drugs cause; it points to another cause of the faint.\n**B. Bradycardia with syncope.** Bradycardia and syncope are listed among the potentially serious adverse effects that trigger deprescribing a cholinesterase inhibitor.\n**C. Edema with heart failure.** Edema and heart failure are not among donepezil's adverse effects, which are bradycardia or heart block, syncope, nausea, diarrhea, insomnia, vomiting, muscle cramps, fatigue and anorexia.\n**D. Atrial fibrillation with a rapid rate.** A rapid ventricular rate is not a cholinergic effect; the cardiac effects of donepezil slow the heart.\n\nReference · Hazzard 8e, pp. 911–912, Table 59-7.",
     "ref": "Hazzard 8e (marked) · p. 911",
     "images": [],
     "topic": 6,
@@ -16538,46 +16538,46 @@
     "sourceType": "Hazzard practice",
     "label": "Source: Hazzard 8e (marked) · p. 911",
     "sourceChecked": {
-      "release": "v349",
-      "route": "study-review",
+      "release": "v670",
+      "route": "source-review",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed.",
-      "locator": "p. 911",
+      "locator": "p. 911; p. 912, Table 59-7",
       "outcome": "VERIFIED",
-      "changedAt": "2026-11-28T23:33:51+02:00"
+      "changedAt": "2026-12-12T22:18:10+02:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Orthostatic hypotension with tachycardia.** Cholinesterase inhibitors slow heart rate rather than causing orthostatic reflex tachycardia. Orthostatic syncope typically arises from antipsychotics, tricyclic antidepressants, or alpha blockers."
+          "body": ". Orthostatic hypotension with tachycardia.** A fast reflex heart rate is the opposite of the slowing these drugs cause; it points to another cause of the faint."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Bradycardia with syncope.** Slowed nodal conduction can cause symptomatic bradycardia or heart block. Reassess the drug and consider stopping it when syncope is attributable to bradycardia."
+          "body": ". Bradycardia with syncope.** Bradycardia and syncope are listed among the potentially serious adverse effects that trigger deprescribing a cholinesterase inhibitor."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Peripheral edema and heart failure.** Peripheral edema and heart failure are not characteristic cholinesterase inhibitor adverse effects."
+          "body": ". Edema with heart failure.** Edema and heart failure are not among donepezil's adverse effects, which are bradycardia or heart block, syncope, nausea, diarrhea, insomnia, vomiting, muscle cramps, fatigue and anorexia."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Atrial fibrillation with rapid rate.** Rapid ventricular rates oppose the vagotonic mechanism of cholinesterase inhibitors. Donepezil depresses sinoatrial and atrioventricular nodal conduction rather than accelerating ventricular rate."
+          "body": ". Atrial fibrillation with a rapid rate.** A rapid ventricular rate is not a cholinergic effect; the cardiac effects of donepezil slow the heart."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Cholinesterase inhibitors increase vagal activity at the heart’s pacemaker and conduction nodes.** New syncope warrants a review of pulse, conduction and medications.\n"
+        "text": "**Cholinesterase inhibitors raise acetylcholine, and their serious cardiac effects are slowing: bradycardia, atrioventricular nodal block and syncope.** These, with unintentional weight loss, are the adverse effects that should prompt deprescribing.\n"
       },
       {
         "options": [
@@ -16600,7 +16600,7 @@
         ]
       },
       {
-        "text": "\nTrap: Antipsychotics and alpha blockers cause orthostatic syncope, whereas cholinesterase inhibitors cause bradycardic syncope."
+        "text": "\nReference · Hazzard 8e, pp. 911–912, Table 59-7."
       }
     ],
     "content_changed": true
@@ -38682,19 +38682,19 @@
     "id": "mcq-6b9e4ede159317599df8678f",
     "sourceIndex": 565,
     "kind": "practice",
-    "q": "A person with advanced Alzheimer disease can no longer participate in self-care or meaningful social interaction. According to Hazzard, which principle should guide reassessment of the medication regimen at this stage?",
+    "q": "An 88-year-old woman with advanced Alzheimer disease no longer takes part in self-care or engages meaningfully with her family. She takes donepezil, memantine and five other daily medications. Which approach to her medications fits this stage?",
     "o": [
-      "Simplify the regimen and focus on the patient’s comfort",
-      "Expand the regimen and focus on improving screening scores",
-      "Intensify cognitive treatment to restore independent functioning",
-      "Add preventive medications aimed at distant treatment goals"
+      "Consider stopping the dementia drugs and simplify toward comfort",
+      "Continue the dementia drugs and add a second agent for cognition",
+      "Increase the dementia drug doses to regain her self-care",
+      "Keep the dementia drugs and add long-term preventive medications"
     ],
     "c": 0,
     "accepted": [
       0
     ],
     "t": "Hazzard",
-    "explanation": "**When meaningful interaction and self-care cease, simplify medications and consider stopping dementia drugs.** Trials of cholinesterase inhibitors and memantine excluded patients at this advanced stage of illness. Every daily medication should align with comfort-focused goals while stopping drugs of questionable benefit.\n\n**A. Simplify regimen for patient comfort.** Care in advanced dementia prioritizes comfort by simplifying regimens and stopping low-benefit drugs (p. 916).\n**B. Expand regimen for screening scores.** Cognitive screening scores are no longer clinically meaningful in advanced dementia. Adding medications contradicts the goal of reducing pill burden and prioritizing comfort.\n**C. Intensify treatment to restore independence.** Dementia medications only slow decline and cannot restore lost independence in advanced disease.\n**D. Add long-term preventive medications.** Preventive drugs targeting distant outcomes offer questionable benefit when life expectancy is limited.\n\nReference · Hazzard 8e, pp. 911, 916. Mitchell, Advanced Dementia, N Engl J Med 2015.",
+    "explanation": "**Once a person with Alzheimer disease can no longer engage meaningfully in social interaction or take part in self-care, stopping cholinesterase inhibitors and memantine should be considered.** The regimen is then simplified to therapies that optimize comfort.\n\n**A. Stop dementia drugs, simplify for comfort.** This is the recommended step at this stage: consider discontinuing the dementia drugs and focus the regimen on comfort.\n**B. Add a second cognitive agent.** In moderate-to-severe disease, combining a cholinesterase inhibitor with memantine has not been shown to be better than either drug alone.\n**C. Raise the doses to restore self-care.** These drugs work to delay progression, not to significantly improve cognition, so higher doses cannot restore lost function.\n**D. Add preventive medications.** Adding drugs works against the goal at this stage, which is a simpler regimen focused on comfort.\n\nReference · Hazzard 8e, pp. 911, 916.",
     "ref": "Hazzard Ch 59 — DEMENTIA INCLUDING ALZHEIMER DISEASE",
     "images": [],
     "topic": 28,
@@ -38703,46 +38703,46 @@
     "chapterTitle": "Dementia Including Alzheimer Disease",
     "sourceType": "Hazzard practice",
     "sourceChecked": {
-      "release": "v435",
-      "route": "section-I-recheck",
+      "release": "v670",
+      "route": "source-review",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed.",
-      "locator": "p. 916",
+      "locator": "p. 916; p. 911",
       "outcome": "VERIFIED",
-      "changedAt": "2026-10-11T17:02:00.731168+03:00"
+      "changedAt": "2026-12-12T22:18:10+02:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Simplify regimen for patient comfort.** Care in advanced dementia prioritizes comfort by simplifying regimens and stopping low-benefit drugs (p. 916)."
+          "body": ". Stop dementia drugs, simplify for comfort.** This is the recommended step at this stage: consider discontinuing the dementia drugs and focus the regimen on comfort."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Expand regimen for screening scores.** Cognitive screening scores are no longer clinically meaningful in advanced dementia. Adding medications contradicts the goal of reducing pill burden and prioritizing comfort."
+          "body": ". Add a second cognitive agent.** In moderate-to-severe disease, combining a cholinesterase inhibitor with memantine has not been shown to be better than either drug alone."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Intensify treatment to restore independence.** Dementia medications only slow decline and cannot restore lost independence in advanced disease."
+          "body": ". Raise the doses to restore self-care.** These drugs work to delay progression, not to significantly improve cognition, so higher doses cannot restore lost function."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Add long-term preventive medications.** Preventive drugs targeting distant outcomes offer questionable benefit when life expectancy is limited."
+          "body": ". Add preventive medications.** Adding drugs works against the goal at this stage, which is a simpler regimen focused on comfort."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**When meaningful interaction and self-care cease, simplify medications and consider stopping dementia drugs.** Trials of cholinesterase inhibitors and memantine excluded patients at this advanced stage of illness. Every daily medication should align with comfort-focused goals while stopping drugs of questionable benefit.\n"
+        "text": "**Once a person with Alzheimer disease can no longer engage meaningfully in social interaction or take part in self-care, stopping cholinesterase inhibitors and memantine should be considered.** The regimen is then simplified to therapies that optimize comfort.\n"
       },
       {
         "options": [
@@ -38765,9 +38765,10 @@
         ]
       },
       {
-        "text": "\nReference · Hazzard 8e, pp. 911, 916. Mitchell, Advanced Dementia, N Engl J Med 2015."
+        "text": "\nReference · Hazzard 8e, pp. 911, 916."
       }
-    ]
+    ],
+    "content_changed": true
   },
   {
     "id": "mcq-11f5a319e218a10a4f547462",
@@ -69346,17 +69347,17 @@
     "kind": "practice",
     "q": "An 80-year-old man with mild dementia develops functional decline and confusion over two weeks after starting tolterodine. Which assessment should precede attribution to dementia progression?",
     "o": [
-      "Repeat office cognitive screening to document dementia progression",
-      "Review medication adverse effects and acute medical contributors",
-      "Evaluate for a new neurodegenerative cause of urinary incontinence",
-      "Obtain repeat neuroimaging to document progressive cortical atrophy"
+      "Repeat cognitive screening to stage the dementia",
+      "Review his drugs and look for an acute illness",
+      "Refer him to look for a second neurodegenerative disease",
+      "Repeat brain imaging to measure the atrophy"
     ],
     "c": 1,
     "accepted": [
       1
     ],
     "t": "Hazzard",
-    "explanation": "**Rapid cognitive decline after starting an anticholinergic requires medication and acute-illness review first.** Neurodegenerative dementia worsens gradually over months to years rather than weeks. Tolterodine is a strongly anticholinergic bladder antimuscarinic that can trigger confusion, somnolence, and delirium.\n\n**A. Repeat office cognitive screening.** Cognitive screening scores cannot distinguish reversible drug effects from dementia progression. Repeat testing helps assess baseline trajectory only after acute contributors resolve.\n**B. Review drugs and medical contributors.** New confusion two weeks after starting tolterodine points toward a reversible medication effect (pp. 902, 904–905).\n**C. Investigate incontinence causes.** Urinary incontinence does not explain acute confusion following a new bladder medication.\n**D. Obtain repeat neuroimaging.** Repeat brain imaging shows chronic structural changes rather than acute anticholinergic delirium.\n\nTrap: Baseline dementia tempts attributing subacute decline to progression rather than recent anticholinergic exposure.",
+    "explanation": "**When cognitive symptoms start abruptly or progress over weeks, medication side effects, delirium and medical illness are considered before progression.** Drugs with anticholinergic properties, bladder antispasmodics among them, are reviewed early; the medication is adjusted or the illness treated, then cognition is reassessed.\n\n**A. Repeat cognitive screening.** Cognition is re-evaluated after the drug is adjusted or the illness treated; a repeat score now cannot separate a drug effect from progression.\n**B. Review drugs and look for acute illness.** Decline over two weeks after starting tolterodine, a bladder antispasmodic with anticholinergic properties, calls first for a medication review and a search for acute illness.\n**C. Look for a second neurodegenerative disease.** Referral for a possible non-Alzheimer dementia does not come before reversible causes of a change over weeks are excluded.\n**D. Repeat brain imaging.** Imaging does not explain a change that began with a new drug; medication effects and acute illness are considered first.\n\nReference · Hazzard 8e, p. 904, Figure 59-3.",
     "ref": "Hazzard Ch 59 — DEMENTIA INCLUDING ALZHEIMER DISEASE",
     "images": [],
     "topic": 8,
@@ -69365,46 +69366,46 @@
     "chapterTitle": "Dementia Including Alzheimer Disease",
     "sourceType": "Hazzard practice",
     "sourceChecked": {
-      "release": "v365",
-      "route": "full-treatment-r1",
+      "release": "v670",
+      "route": "source-review",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed.",
-      "locator": "pp. 902, 904–905",
+      "locator": "p. 904, Figure 59-3",
       "outcome": "VERIFIED",
-      "changedAt": "2026-11-30T02:00:00+00:00"
+      "changedAt": "2026-12-12T22:18:10+02:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Repeat office cognitive screening.** Cognitive screening scores cannot distinguish reversible drug effects from dementia progression. Repeat testing helps assess baseline trajectory only after acute contributors resolve."
+          "body": ". Repeat cognitive screening.** Cognition is re-evaluated after the drug is adjusted or the illness treated; a repeat score now cannot separate a drug effect from progression."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Review drugs and medical contributors.** New confusion two weeks after starting tolterodine points toward a reversible medication effect (pp. 902, 904–905)."
+          "body": ". Review drugs and look for acute illness.** Decline over two weeks after starting tolterodine, a bladder antispasmodic with anticholinergic properties, calls first for a medication review and a search for acute illness."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Investigate incontinence causes.** Urinary incontinence does not explain acute confusion following a new bladder medication."
+          "body": ". Look for a second neurodegenerative disease.** Referral for a possible non-Alzheimer dementia does not come before reversible causes of a change over weeks are excluded."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Obtain repeat neuroimaging.** Repeat brain imaging shows chronic structural changes rather than acute anticholinergic delirium."
+          "body": ". Repeat brain imaging.** Imaging does not explain a change that began with a new drug; medication effects and acute illness are considered first."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Rapid cognitive decline after starting an anticholinergic requires medication and acute-illness review first.** Neurodegenerative dementia worsens gradually over months to years rather than weeks. Tolterodine is a strongly anticholinergic bladder antimuscarinic that can trigger confusion, somnolence, and delirium.\n"
+        "text": "**When cognitive symptoms start abruptly or progress over weeks, medication side effects, delirium and medical illness are considered before progression.** Drugs with anticholinergic properties, bladder antispasmodics among them, are reviewed early; the medication is adjusted or the illness treated, then cognition is reassessed.\n"
       },
       {
         "options": [
@@ -69427,7 +69428,7 @@
         ]
       },
       {
-        "text": "\nTrap: Baseline dementia tempts attributing subacute decline to progression rather than recent anticholinergic exposure."
+        "text": "\nReference · Hazzard 8e, p. 904, Figure 59-3."
       }
     ],
     "content_changed": true
@@ -72005,17 +72006,17 @@
     "kind": "practice",
     "q": "An 84-year-old man with moderate vascular dementia, heart failure (ejection fraction 35%), and stage 3 CKD has slept more, eaten less, and stopped watching television over two weeks. He takes carvedilol 12.5 mg twice daily, lisinopril 10 mg daily, furosemide 40 mg daily, and citalopram 20 mg daily, started three weeks ago. He has flat affect and psychomotor slowing; sodium is 128 mEq/L, potassium 3.8 mEq/L, and creatinine 1.6 mg/dL. Which next step best addresses the most likely reversible contributor to this subacute change?",
     "o": [
-      "Arrange routine follow-up for expected vascular dementia progression.",
-      "Evaluate the hyponatremia and reconsider the recently started citalopram.",
-      "Increase the citalopram dose for presumed undertreated depression.",
-      "Escalate the furosemide dose for presumed worsening heart failure."
+      "Schedule routine follow-up for vascular dementia progression.",
+      "Evaluate the hyponatremia and reconsider the new citalopram.",
+      "Increase citalopram for presumed undertreated depression.",
+      "Increase furosemide for presumed worsening heart failure."
     ],
     "c": 1,
     "accepted": [
       1
     ],
     "t": "Hazzard",
-    "explanation": "**Subacute decline with hyponatremia after starting an SSRI requires evaluating SIADH and citalopram.** Older adults taking SSRIs alongside diuretics face elevated risk of SIADH-induced hyponatremia. Beers Criteria recommend close sodium monitoring whenever starting or adjusting SSRIs or diuretics.\n\n**A. Routine follow-up for dementia.** Vascular dementia typically progresses stepwise rather than causing acute lethargy after new medication.\n**B. Evaluate hyponatremia, reconsider citalopram.** Starting citalopram with furosemide frequently triggers reversible SIADH and symptomatic hyponatremia (pp. 904–905, 1034). Assessing volume status and stopping citalopram addresses his two-week neurocognitive decline.\n**C. Increase citalopram dose.** Raising citalopram worsens SIADH while exceeding the 20 mg older-adult QTc limit. Psychomotor slowing after starting an SSRI reflects hyponatremia rather than undertreated depression.\n**D. Escalate furosemide dose.** Loop diuretics worsen hyponatremia and volume depletion without clear congestion findings. Escalating furosemide compounds electrolyte disturbance caused by concurrent SSRI and diuretic therapy.\n\nTrap: Lethargy and withdrawal mimic depression or dementia, masking SSRI-induced hyponatremia.",
+    "explanation": "**A change over weeks in a person with dementia calls first for a search for medication effects and medical illness.** SSRIs carry a risk of hyponatremia, and here the sodium fell to 128 mEq/L after citalopram was started three weeks ago.\n\n**A. Routine follow-up for progression.** A change over two weeks after a new drug, with a new low sodium, needs evaluation now rather than routine follow-up.\n**B. Evaluate the sodium, reconsider citalopram.** Hyponatremia is a known SSRI risk, and the timing links the change to the new citalopram; adjust the drug and treat the cause, then reassess cognition.\n**C. Increase citalopram.** Raising the dose of the likely cause of the hyponatremia would add to the problem rather than treat depression.\n**D. Increase furosemide.** The case describes no new congestion, and more diuretic does not address the low sodium that followed the SSRI.\n\nReference · Hazzard 8e, pp. 904, 1034, Figure 59-3.",
     "ref": "Hazzard Ch 59 — DEMENTIA INCLUDING ALZHEIMER DISEASE",
     "images": [],
     "topic": 8,
@@ -72024,46 +72025,46 @@
     "chapterTitle": "Dementia Including Alzheimer Disease",
     "sourceType": "Hazzard practice",
     "sourceChecked": {
-      "release": "v365",
-      "route": "full-treatment-r1",
+      "release": "v670",
+      "route": "source-review",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed.",
-      "locator": "pp. 904–905, 1034",
+      "locator": "p. 904, Figure 59-3; p. 1034",
       "outcome": "VERIFIED",
-      "changedAt": "2026-11-30T02:00:00+00:00"
+      "changedAt": "2026-12-12T22:18:10+02:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Routine follow-up for dementia.** Vascular dementia typically progresses stepwise rather than causing acute lethargy after new medication."
+          "body": ". Routine follow-up for progression.** A change over two weeks after a new drug, with a new low sodium, needs evaluation now rather than routine follow-up."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Evaluate hyponatremia, reconsider citalopram.** Starting citalopram with furosemide frequently triggers reversible SIADH and symptomatic hyponatremia (pp. 904–905, 1034). Assessing volume status and stopping citalopram addresses his two-week neurocognitive decline."
+          "body": ". Evaluate the sodium, reconsider citalopram.** Hyponatremia is a known SSRI risk, and the timing links the change to the new citalopram; adjust the drug and treat the cause, then reassess cognition."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Increase citalopram dose.** Raising citalopram worsens SIADH while exceeding the 20 mg older-adult QTc limit. Psychomotor slowing after starting an SSRI reflects hyponatremia rather than undertreated depression."
+          "body": ". Increase citalopram.** Raising the dose of the likely cause of the hyponatremia would add to the problem rather than treat depression."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Escalate furosemide dose.** Loop diuretics worsen hyponatremia and volume depletion without clear congestion findings. Escalating furosemide compounds electrolyte disturbance caused by concurrent SSRI and diuretic therapy."
+          "body": ". Increase furosemide.** The case describes no new congestion, and more diuretic does not address the low sodium that followed the SSRI."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Subacute decline with hyponatremia after starting an SSRI requires evaluating SIADH and citalopram.** Older adults taking SSRIs alongside diuretics face elevated risk of SIADH-induced hyponatremia. Beers Criteria recommend close sodium monitoring whenever starting or adjusting SSRIs or diuretics.\n"
+        "text": "**A change over weeks in a person with dementia calls first for a search for medication effects and medical illness.** SSRIs carry a risk of hyponatremia, and here the sodium fell to 128 mEq/L after citalopram was started three weeks ago.\n"
       },
       {
         "options": [
@@ -72086,7 +72087,7 @@
         ]
       },
       {
-        "text": "\nTrap: Lethargy and withdrawal mimic depression or dementia, masking SSRI-induced hyponatremia."
+        "text": "\nReference · Hazzard 8e, pp. 904, 1034, Figure 59-3."
       }
     ],
     "content_changed": true
@@ -73469,11 +73470,11 @@
     "id": "mcq-0483a63db9279ee11472c648",
     "sourceIndex": 943,
     "kind": "practice",
-    "q": "An older woman has declining memory, initiative, and ability to perform tasks. In Hazzard, the current clinical framework for diagnosing Alzheimer disease rests on which combination?",
+    "q": "An older woman has declining memory, initiative and ability to carry out tasks. On which combination does the current clinical framework for diagnosing Alzheimer disease rest?",
     "o": [
-      "Patient report, neuroimaging and laboratory tests",
-      "Informant report, neuroimaging and CSF biomarkers",
       "Patient report, informant report and CSF biomarkers",
+      "Patient report, cognitive testing and CSF biomarkers",
+      "Informant report, cognitive testing and CSF biomarkers",
       "Patient report, informant report and cognitive testing"
     ],
     "c": 3,
@@ -73481,7 +73482,7 @@
       3
     ],
     "t": "Hazzard",
-    "explanation": "**Clinical diagnosis of Alzheimer disease requires patient report, informant corroboration, and objective cognitive testing.** Laboratory work and neuroimaging help exclude other reversible or structural causes of dementia. CSF amyloid and tau biomarkers establish a biological definition rather than the core clinical criteria.\n\n**A. Patient report, imaging, and labs.** Imaging and laboratory tests exclude alternative causes without measuring cognitive decline. Clinical diagnosis still requires informant corroboration and objective mental status testing.\n**B. Informant report, imaging, CSF biomarkers.** Omitting patient history and bedside cognitive testing leaves clinical criteria incomplete. CSF biomarkers belong to biological staging rather than routine clinical diagnosis.\n**C. Patient, informant, and CSF biomarkers.** CSF biomarkers detect underlying pathology but cannot replace objective cognitive testing.\n**D. Patient, informant, and cognitive testing.** Clinical Alzheimer diagnosis combines patient symptoms, informant corroboration, and objective cognitive testing (p. 901).\n\nTrap: Biomarkers sound objective, yet bedside cognitive testing supplies the clinical criterion.",
+    "explanation": "**The clinical diagnosis of Alzheimer disease rests on symptoms reported by the patient, corroborated by a collateral historian, together with an objective assessment of cognitive decline.** Confidence ranges from possible to probable; a definitive, biological diagnosis still relies on amyloid plaques and tau tangles at autopsy.\n\n**A. Patient, informant and CSF.** This drops the objective cognitive assessment and adds a biomarker, which belongs to the biological definition of the disease.\n**B. Patient, testing and CSF.** This drops the informant who corroborates the history and adds a biomarker the clinical framework does not need.\n**C. Informant, testing and CSF.** This drops the patient's own report and adds a biomarker from the biological definition.\n**D. Patient, informant and testing.** These are the three parts of the clinical framework.\n\nTrap: Biomarkers sound more objective, but they define the biological diagnosis; the clinical diagnosis rests on history from two sources and cognitive testing.\nReference · Hazzard 8e, pp. 901, 908.",
     "ref": "Hazzard Ch 59 — DEMENTIA INCLUDING ALZHEIMER DISEASE",
     "images": [],
     "topic": 6,
@@ -73490,46 +73491,46 @@
     "chapterTitle": "Dementia Including Alzheimer Disease",
     "sourceType": "Hazzard practice",
     "sourceChecked": {
-      "release": "v349",
-      "route": "study-review",
+      "release": "v670",
+      "route": "source-review",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed.",
-      "locator": "p. 901; pp. 902–903, Table 59-3; p. 908",
+      "locator": "p. 908; p. 901",
       "outcome": "VERIFIED",
-      "changedAt": "2026-11-28T23:33:51+02:00"
+      "changedAt": "2026-12-12T22:18:10+02:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Patient report, imaging, and labs.** Imaging and laboratory tests exclude alternative causes without measuring cognitive decline. Clinical diagnosis still requires informant corroboration and objective mental status testing."
+          "body": ". Patient, informant and CSF.** This drops the objective cognitive assessment and adds a biomarker, which belongs to the biological definition of the disease."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Informant report, imaging, CSF biomarkers.** Omitting patient history and bedside cognitive testing leaves clinical criteria incomplete. CSF biomarkers belong to biological staging rather than routine clinical diagnosis."
+          "body": ". Patient, testing and CSF.** This drops the informant who corroborates the history and adds a biomarker the clinical framework does not need."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Patient, informant, and CSF biomarkers.** CSF biomarkers detect underlying pathology but cannot replace objective cognitive testing."
+          "body": ". Informant, testing and CSF.** This drops the patient's own report and adds a biomarker from the biological definition."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Patient, informant, and cognitive testing.** Clinical Alzheimer diagnosis combines patient symptoms, informant corroboration, and objective cognitive testing (p. 901)."
+          "body": ". Patient, informant and testing.** These are the three parts of the clinical framework."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Clinical diagnosis of Alzheimer disease requires patient report, informant corroboration, and objective cognitive testing.** Laboratory work and neuroimaging help exclude other reversible or structural causes of dementia. CSF amyloid and tau biomarkers establish a biological definition rather than the core clinical criteria.\n"
+        "text": "**The clinical diagnosis of Alzheimer disease rests on symptoms reported by the patient, corroborated by a collateral historian, together with an objective assessment of cognitive decline.** Confidence ranges from possible to probable; a definitive, biological diagnosis still relies on amyloid plaques and tau tangles at autopsy.\n"
       },
       {
         "options": [
@@ -73552,7 +73553,7 @@
         ]
       },
       {
-        "text": "\nTrap: Biomarkers sound objective, yet bedside cognitive testing supplies the clinical criterion."
+        "text": "\nTrap: Biomarkers sound more objective, but they define the biological diagnosis; the clinical diagnosis rests on history from two sources and cognitive testing.\nReference · Hazzard 8e, pp. 901, 908."
       }
     ],
     "content_changed": true
@@ -76139,7 +76140,7 @@
       1
     ],
     "t": "Hazzard",
-    "explanation": "**Loss of functional independence in usual activities separates early dementia from MCI.** People with mild cognitive impairment remain independent despite slower performance or minimal compensatory aids. Dementia begins when cognitive decline forces another person to take over daily tasks.\n\n**A. Slower bank statement reconciliation.** Slower task completion remains fully compatible with mild cognitive impairment. She still completes the financial activity independently without another person taking over.\n**B. Daughter manages the bills.** Having her daughter take over bill paying demonstrates lost financial independence (p. 896). Needing another person to perform usual instrumental tasks places her impairment in dementia.\n**C. Checklist aids bill payment.** Using checklists, calendars, or reminders represents typical compensation in mild cognitive impairment.\n**D. Self-correcting bookkeeping errors.** Catching and fixing her own mistakes preserves independent financial management. Occasional errors do not indicate dementia while she successfully completes the task herself.\n\nTrap: Intact basic bathing and dressing can mask lost independence in complex finances.",
+    "explanation": "**In mild cognitive impairment the person keeps independence in function, although tasks may take more time, be less efficient and carry more errors.** Once another person has to take a usual task over because of cognitive decline, independence is lost and the picture is dementia.\n\n**A. Slower reconciliation.** Taking more time fits mild cognitive impairment; she still does the task herself.\n**B. Daughter manages the bills.** Handing a usual task to another person because of errors is loss of independence, which places her beyond mild cognitive impairment.\n**C. A checklist helps.** She still pays the bills herself, on time, with an aid, so her independence is kept.\n**D. She catches her own errors.** More errors are allowed in mild cognitive impairment; she still manages the task independently.\n\nTrap: Intact bathing and dressing do not settle the question; independence is judged in usual complex tasks such as finances.\nReference · Hazzard 8e, p. 896, Table 59-2.",
     "ref": "Hazzard Ch 59 — DEMENTIA INCLUDING ALZHEIMER DISEASE",
     "images": [],
     "topic": 6,
@@ -76148,46 +76149,46 @@
     "chapterTitle": "Dementia Including Alzheimer Disease",
     "sourceType": "Hazzard practice",
     "sourceChecked": {
-      "release": "v435",
-      "route": "section-I-recheck",
+      "release": "v670",
+      "route": "source-review",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed.",
       "locator": "p. 896, Table 59-2",
       "outcome": "VERIFIED",
-      "changedAt": "2026-10-10T21:50:07.469320+03:00"
+      "changedAt": "2026-12-12T22:18:10+02:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Slower bank statement reconciliation.** Slower task completion remains fully compatible with mild cognitive impairment. She still completes the financial activity independently without another person taking over."
+          "body": ". Slower reconciliation.** Taking more time fits mild cognitive impairment; she still does the task herself."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Daughter manages the bills.** Having her daughter take over bill paying demonstrates lost financial independence (p. 896). Needing another person to perform usual instrumental tasks places her impairment in dementia."
+          "body": ". Daughter manages the bills.** Handing a usual task to another person because of errors is loss of independence, which places her beyond mild cognitive impairment."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Checklist aids bill payment.** Using checklists, calendars, or reminders represents typical compensation in mild cognitive impairment."
+          "body": ". A checklist helps.** She still pays the bills herself, on time, with an aid, so her independence is kept."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Self-correcting bookkeeping errors.** Catching and fixing her own mistakes preserves independent financial management. Occasional errors do not indicate dementia while she successfully completes the task herself."
+          "body": ". She catches her own errors.** More errors are allowed in mild cognitive impairment; she still manages the task independently."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Loss of functional independence in usual activities separates early dementia from MCI.** People with mild cognitive impairment remain independent despite slower performance or minimal compensatory aids. Dementia begins when cognitive decline forces another person to take over daily tasks.\n"
+        "text": "**In mild cognitive impairment the person keeps independence in function, although tasks may take more time, be less efficient and carry more errors.** Once another person has to take a usual task over because of cognitive decline, independence is lost and the picture is dementia.\n"
       },
       {
         "options": [
@@ -76210,7 +76211,7 @@
         ]
       },
       {
-        "text": "\nTrap: Intact basic bathing and dressing can mask lost independence in complex finances."
+        "text": "\nTrap: Intact bathing and dressing do not settle the question; independence is judged in usual complex tasks such as finances.\nReference · Hazzard 8e, p. 896, Table 59-2."
       }
     ]
   },
@@ -86278,7 +86279,7 @@
     "id": "mcq-08c9622c0bf583383adcfc8f",
     "sourceIndex": 1083,
     "kind": "practice",
-    "q": "A man with Alzheimer disease reports poor sleep after starting donepezil. Which accompanying finding would support another recognized adverse effect of this drug?",
+    "q": "A man with Alzheimer disease reports poor sleep after starting donepezil. Which accompanying finding would point to another adverse effect of the same drug?",
     "o": [
       "A slow heart rate",
       "A rise in intraocular pressure",
@@ -86290,7 +86291,7 @@
       0
     ],
     "t": "Hazzard",
-    "explanation": "**Insomnia and bradycardia are both recognized cholinergic adverse effects of donepezil.** Vagotonic stimulation of the sinoatrial and atrioventricular nodes can trigger heart block or syncope. Urinary retention, constipation, and elevated intraocular pressure reflect anticholinergic activity rather than cholinesterase inhibition.\n\n**A. A slow heart rate.** Donepezil slows cardiac conduction through vagotonic effects and can cause bradycardia (pp. 911–912). Check the pulse and evaluate for dizziness or syncope to consider deprescribing.\n**B. Rise in intraocular pressure.** Elevated intraocular pressure is triggered by anticholinergic drugs, not cholinesterase inhibitors.\n**C. Urinary retention.** Urinary retention is an anticholinergic effect, whereas donepezil promotes urgency and frequency.\n**D. Reduced bowel motility.** Donepezil increases cholinergic bowel motility and causes diarrhea rather than constipation.\n\nTrap: Anticholinergic effects like retention and constipation go opposite to cholinergic donepezil.",
+    "explanation": "**Donepezil increases acetylcholine, and its adverse effects follow from that: bradycardia or heart block, syncope, nausea, diarrhea, insomnia, vomiting, muscle cramps, fatigue and anorexia.** Insomnia and a slow pulse therefore fit together.\n\n**A. Slow heart rate.** Bradycardia is a listed donepezil effect and, with heart block or syncope, a reason to consider stopping the drug.\n**B. Raised intraocular pressure.** This is not an effect of donepezil; the drug's effects come from more acetylcholine, not less.\n**C. Urinary retention.** Retention is not among donepezil's effects; the drug enhances cholinergic activity.\n**D. Reduced bowel motility.** Donepezil causes diarrhea, nausea and vomiting, the reverse of slowed bowel motility.\n\nReference · Hazzard 8e, pp. 911–912, Table 59-7.",
     "ref": "Hazzard Ch 59 — DEMENTIA INCLUDING ALZHEIMER DISEASE",
     "images": [],
     "topic": 8,
@@ -86299,46 +86300,46 @@
     "chapterTitle": "Dementia Including Alzheimer Disease",
     "sourceType": "Hazzard practice",
     "sourceChecked": {
-      "release": "v365",
-      "route": "full-treatment-r1",
+      "release": "v670",
+      "route": "source-review",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed.",
-      "locator": "pp. 911–912, Table 59-7",
+      "locator": "p. 912, Table 59-7; p. 911",
       "outcome": "VERIFIED",
-      "changedAt": "2026-11-30T02:00:00+00:00"
+      "changedAt": "2026-12-12T22:18:10+02:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". A slow heart rate.** Donepezil slows cardiac conduction through vagotonic effects and can cause bradycardia (pp. 911–912). Check the pulse and evaluate for dizziness or syncope to consider deprescribing."
+          "body": ". Slow heart rate.** Bradycardia is a listed donepezil effect and, with heart block or syncope, a reason to consider stopping the drug."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Rise in intraocular pressure.** Elevated intraocular pressure is triggered by anticholinergic drugs, not cholinesterase inhibitors."
+          "body": ". Raised intraocular pressure.** This is not an effect of donepezil; the drug's effects come from more acetylcholine, not less."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Urinary retention.** Urinary retention is an anticholinergic effect, whereas donepezil promotes urgency and frequency."
+          "body": ". Urinary retention.** Retention is not among donepezil's effects; the drug enhances cholinergic activity."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Reduced bowel motility.** Donepezil increases cholinergic bowel motility and causes diarrhea rather than constipation."
+          "body": ". Reduced bowel motility.** Donepezil causes diarrhea, nausea and vomiting, the reverse of slowed bowel motility."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Insomnia and bradycardia are both recognized cholinergic adverse effects of donepezil.** Vagotonic stimulation of the sinoatrial and atrioventricular nodes can trigger heart block or syncope. Urinary retention, constipation, and elevated intraocular pressure reflect anticholinergic activity rather than cholinesterase inhibition.\n"
+        "text": "**Donepezil increases acetylcholine, and its adverse effects follow from that: bradycardia or heart block, syncope, nausea, diarrhea, insomnia, vomiting, muscle cramps, fatigue and anorexia.** Insomnia and a slow pulse therefore fit together.\n"
       },
       {
         "options": [
@@ -86361,9 +86362,10 @@
         ]
       },
       {
-        "text": "\nTrap: Anticholinergic effects like retention and constipation go opposite to cholinergic donepezil."
+        "text": "\nReference · Hazzard 8e, pp. 911–912, Table 59-7."
       }
-    ]
+    ],
+    "content_changed": true
   },
   {
     "id": "mcq-06904073587afdefa921b1d9",
@@ -107478,19 +107480,19 @@
     "id": "mcq-8fb2b1e6b28950aa111c4fbe",
     "sourceIndex": 1314,
     "kind": "practice",
-    "q": "An 82-year-old man with mild Alzheimer dementia takes donepezil 10 mg daily. He has increased confusion, two falls this week, and ten days of diarrhea and anorexia. Heart rate is 48 beats/min, blood pressure 138/72, and ECG shows sinus bradycardia; basic metabolic tests are normal. Which response to the cholinesterase inhibitor is supported by Hazzard's adverse-effect guidance?",
+    "q": "An 82-year-old man with mild Alzheimer dementia takes donepezil 10 mg daily. He has increased confusion, two falls this week, and ten days of diarrhea and anorexia. Heart rate is 48 beats/min, blood pressure 138/72, and the ECG shows sinus bradycardia; basic metabolic tests are normal. What should be done about the donepezil?",
     "o": [
-      "Reassess for deprescribing because bradycardia is a potentially serious adverse effect.",
-      "Continue the same dose with food because meals can reduce gastrointestinal symptoms.",
-      "Continue at the same dose at a different time because the problem is sleep disturbance.",
-      "Increase the dose gradually because these findings indicate insufficient cognitive treatment."
+      "Review it for stopping, since the slow pulse is a serious effect",
+      "Keep the dose and give it with food, since meals ease its GI effects",
+      "Keep the dose and change its timing, since timing eases its effects",
+      "Raise the dose slowly, since the decline reflects undertreated dementia"
     ],
     "c": 0,
     "accepted": [
       0
     ],
     "t": "Hazzard",
-    "explanation": "**Sinus bradycardia on donepezil is a serious adverse effect requiring deprescribing reassessment.** Cholinesterase inhibitors frequently cause nausea, anorexia, and diarrhea alongside vagotonic cardiac slowing. Bradycardia, atrioventricular block, syncope, and unintentional weight loss warrant stopping or reducing the drug.\n\n**A. Reassess donepezil for deprescribing.** Bradycardia at 48 beats/min with falls represents a potentially serious cholinesterase inhibitor hazard (p. 911).\n**B. Continue same dose with food.** Taking donepezil with food eases gastrointestinal upset but cannot correct bradycardia. Continuing the current dose leaves the patient at risk for syncope and falls.\n**C. Change dosing time of day.** Altering administration timing addresses insomnia rather than vagotonic cardiac conduction slowing. His clinical picture involves sinus bradycardia and falls rather than sleep disturbance.\n**D. Increase donepezil dose gradually.** Escalating donepezil worsens adverse drug toxicity rather than treating cognitive decline. Higher 23 mg dosing is reserved for moderate-to-severe disease after three stable months.\n\nTrap: Adjusting meals or timing treats mild side effects, whereas bradycardia warrants stopping donepezil.",
+    "explanation": "**Bradycardia, atrioventricular nodal block, syncope and unintentional weight loss are potentially serious cholinesterase inhibitor effects that should trigger deprescribing.** Nausea, anorexia and diarrhea are the commonest effects; food and dose timing help only the milder problems.\n\n**A. Review it for stopping.** Sinus bradycardia at 48 beats/min with falls is one of the serious effects that prompts deprescribing.\n**B. Give it with food.** Food can ease gastrointestinal effects, but it does nothing for the bradycardia and falls.\n**C. Change its timing.** A change of dosing schedule helps sleep disturbance, which is not his problem.\n**D. Raise the dose.** A higher dose adds to the drug's effects; the new confusion and falls follow the bradycardia, not undertreatment.\n\nReference · Hazzard 8e, p. 911.",
     "ref": "Hazzard Ch 59 — DEMENTIA INCLUDING ALZHEIMER DISEASE",
     "images": [],
     "topic": 8,
@@ -107499,46 +107501,46 @@
     "chapterTitle": "Dementia Including Alzheimer Disease",
     "sourceType": "Hazzard practice",
     "sourceChecked": {
-      "release": "v435",
-      "route": "section-I-recheck",
+      "release": "v670",
+      "route": "source-review",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed.",
       "locator": "p. 911",
       "outcome": "VERIFIED",
-      "changedAt": "2026-10-11T18:22:04.863896+03:00"
+      "changedAt": "2026-12-12T22:18:10+02:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Reassess donepezil for deprescribing.** Bradycardia at 48 beats/min with falls represents a potentially serious cholinesterase inhibitor hazard (p. 911)."
+          "body": ". Review it for stopping.** Sinus bradycardia at 48 beats/min with falls is one of the serious effects that prompts deprescribing."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Continue same dose with food.** Taking donepezil with food eases gastrointestinal upset but cannot correct bradycardia. Continuing the current dose leaves the patient at risk for syncope and falls."
+          "body": ". Give it with food.** Food can ease gastrointestinal effects, but it does nothing for the bradycardia and falls."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Change dosing time of day.** Altering administration timing addresses insomnia rather than vagotonic cardiac conduction slowing. His clinical picture involves sinus bradycardia and falls rather than sleep disturbance."
+          "body": ". Change its timing.** A change of dosing schedule helps sleep disturbance, which is not his problem."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Increase donepezil dose gradually.** Escalating donepezil worsens adverse drug toxicity rather than treating cognitive decline. Higher 23 mg dosing is reserved for moderate-to-severe disease after three stable months."
+          "body": ". Raise the dose.** A higher dose adds to the drug's effects; the new confusion and falls follow the bradycardia, not undertreatment."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Sinus bradycardia on donepezil is a serious adverse effect requiring deprescribing reassessment.** Cholinesterase inhibitors frequently cause nausea, anorexia, and diarrhea alongside vagotonic cardiac slowing. Bradycardia, atrioventricular block, syncope, and unintentional weight loss warrant stopping or reducing the drug.\n"
+        "text": "**Bradycardia, atrioventricular nodal block, syncope and unintentional weight loss are potentially serious cholinesterase inhibitor effects that should trigger deprescribing.** Nausea, anorexia and diarrhea are the commonest effects; food and dose timing help only the milder problems.\n"
       },
       {
         "options": [
@@ -107561,9 +107563,10 @@
         ]
       },
       {
-        "text": "\nTrap: Adjusting meals or timing treats mild side effects, whereas bradycardia warrants stopping donepezil."
+        "text": "\nReference · Hazzard 8e, p. 911."
       }
-    ]
+    ],
+    "content_changed": true
   },
   {
     "id": "mcq-76902160413fc3c378347092",
@@ -116894,7 +116897,7 @@
     "id": "mcq-2cf18541fcb297397971b37a",
     "sourceIndex": 1416,
     "kind": "practice",
-    "q": "A woman with moderate Alzheimer disease takes immediate-release memantine 10 mg twice daily. Her creatinine clearance is 22 mL/min. Which adjustment matches the Hazzard dosing table?",
+    "q": "A woman with moderate Alzheimer disease takes immediate-release memantine 10 mg twice daily. Her creatinine clearance is 22 mL/min. How should her memantine be adjusted?",
     "o": [
       "Reduce the dose to 5 mg twice daily",
       "Combine the doses into 20 mg once daily",
@@ -116906,7 +116909,7 @@
       0
     ],
     "t": "Hazzard",
-    "explanation": "**Severe renal impairment requires reducing immediate-release memantine to 5 mg twice daily.** At a creatinine clearance of 5 to 29 mL/min, the target drops from 20 mg to 10 mg daily. Immediate-release memantine may be taken with or without food regardless of renal function.\n\n**A. Reduce to 5 mg twice daily.** At a clearance of 22 mL/min, memantine must drop to 5 mg twice daily (p. 913).\n**B. Combine into 20 mg once daily.** Combining doses keeps an unsafe 20 mg daily total in severe renal impairment.\n**C. Continue 10 mg twice with food.** Taking memantine with food does not reduce systemic exposure in renal failure.\n**D. Continue 10 mg twice without food.** Food timing does not change renal clearance or the required memantine dose reduction. A clearance below 30 mL/min mandates lowering the dose to 5 mg twice daily.\n\nTrap: Meal timing is optional with memantine, whereas renal dose reduction is mandatory.",
+    "explanation": "**For immediate-release memantine, severe renal impairment (creatinine clearance 5–29 mL/min) lowers the target dose to 5 mg twice daily.** The usual effective dose is 20 mg daily, and the drug may be taken with or without food.\n\n**A. 5 mg twice daily.** A clearance of 22 mL/min is in the severe range, where the target is 5 mg twice daily.\n**B. 20 mg once daily.** This keeps the full 20 mg daily dose that severe renal impairment calls to reduce.\n**C. 10 mg twice daily with food.** Food does not matter for memantine, and the dose still needs lowering.\n**D. 10 mg twice daily without food.** Memantine may be taken with or without food; the renal reduction still applies.\n\nReference · Hazzard 8e, p. 913, Table 59-7.",
     "ref": "Hazzard Ch 59 — DEMENTIA INCLUDING ALZHEIMER DISEASE",
     "images": [],
     "topic": 8,
@@ -116915,46 +116918,46 @@
     "chapterTitle": "Dementia Including Alzheimer Disease",
     "sourceType": "Hazzard practice",
     "sourceChecked": {
-      "release": "v435",
-      "route": "section-I-recheck",
+      "release": "v670",
+      "route": "source-review",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed.",
       "locator": "p. 913, Table 59-7",
       "outcome": "VERIFIED",
-      "changedAt": "2026-10-11T17:02:00.731168+03:00"
+      "changedAt": "2026-12-12T22:18:10+02:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Reduce to 5 mg twice daily.** At a clearance of 22 mL/min, memantine must drop to 5 mg twice daily (p. 913)."
+          "body": ". 5 mg twice daily.** A clearance of 22 mL/min is in the severe range, where the target is 5 mg twice daily."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Combine into 20 mg once daily.** Combining doses keeps an unsafe 20 mg daily total in severe renal impairment."
+          "body": ". 20 mg once daily.** This keeps the full 20 mg daily dose that severe renal impairment calls to reduce."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Continue 10 mg twice with food.** Taking memantine with food does not reduce systemic exposure in renal failure."
+          "body": ". 10 mg twice daily with food.** Food does not matter for memantine, and the dose still needs lowering."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Continue 10 mg twice without food.** Food timing does not change renal clearance or the required memantine dose reduction. A clearance below 30 mL/min mandates lowering the dose to 5 mg twice daily."
+          "body": ". 10 mg twice daily without food.** Memantine may be taken with or without food; the renal reduction still applies."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Severe renal impairment requires reducing immediate-release memantine to 5 mg twice daily.** At a creatinine clearance of 5 to 29 mL/min, the target drops from 20 mg to 10 mg daily. Immediate-release memantine may be taken with or without food regardless of renal function.\n"
+        "text": "**For immediate-release memantine, severe renal impairment (creatinine clearance 5–29 mL/min) lowers the target dose to 5 mg twice daily.** The usual effective dose is 20 mg daily, and the drug may be taken with or without food.\n"
       },
       {
         "options": [
@@ -116977,9 +116980,10 @@
         ]
       },
       {
-        "text": "\nTrap: Meal timing is optional with memantine, whereas renal dose reduction is mandatory."
+        "text": "\nReference · Hazzard 8e, p. 913, Table 59-7."
       }
-    ]
+    ],
+    "content_changed": true
   },
   {
     "id": "mcq-89aeb9862614a5d1971d95fa",
@@ -125192,7 +125196,7 @@
     "id": "mcq-7ff91cbaabdeca004df817ed",
     "sourceIndex": 1506,
     "kind": "practice",
-    "q": "For which stage of Alzheimer disease does Hazzard explicitly describe an approved indication for memantine?",
+    "q": "A family asks about memantine for their father with Alzheimer disease. For which stage of Alzheimer disease is memantine approved?",
     "o": [
       "Alzheimer disease with moderate-to-severe dementia",
       "Early Alzheimer disease with mild dementia",
@@ -125204,7 +125208,7 @@
       0
     ],
     "t": "Hazzard",
-    "explanation": "**Memantine is approved for moderate-to-severe Alzheimer dementia rather than mild disease.** As an uncompetitive NMDA-receptor antagonist, memantine can improve cognition, daily function, and behavior in advanced stages. Evidence does not support routine use in mild dementia or MCI.\n\n**A. Moderate-to-severe Alzheimer dementia.** Moderate-to-severe Alzheimer dementia is the established indication for memantine therapy (p. 911). Clinicians prescribe memantine alone, added to a cholinesterase inhibitor, or when cholinesterase inhibitors fail.\n**B. Early mild Alzheimer dementia.** Memantine lacks an approved indication for mild Alzheimer dementia. Cholinesterase inhibitors are the standard initial pharmacotherapy during early dementia stages.\n**C. Mild cognitive impairment.** Neither memantine nor cholinesterase inhibitors show proven efficacy in mild cognitive impairment.\n**D. Subjective memory concerns.** Subjective cognitive decline with normal testing is not an indication for memantine.\n\nReference · Hazzard 8e, pp. 896, 907, 911. Harrison 22e, p. 3480.",
+    "explanation": "**Memantine, an uncompetitive NMDA-receptor antagonist, is FDA approved for moderate-to-severe Alzheimer disease.** In that stage it may slow cognitive decline; more studies are needed before it can be recommended for earlier stages.\n\n**A. Moderate-to-severe dementia.** This is memantine's approved indication.\n**B. Early, mild dementia.** Memantine is not yet recommended for earlier stages of Alzheimer disease.\n**C. Mild cognitive impairment.** Neither memantine nor any approved medication treats mild cognitive impairment.\n**D. Subjective memory concerns.** Without objective impairment there is no dementia to treat.\n\nReference · Hazzard 8e, pp. 911, 915.",
     "ref": "Hazzard Ch 59 — DEMENTIA INCLUDING ALZHEIMER DISEASE",
     "images": [],
     "topic": 6,
@@ -125213,46 +125217,46 @@
     "chapterTitle": "Dementia Including Alzheimer Disease",
     "sourceType": "Hazzard practice",
     "sourceChecked": {
-      "release": "v435",
-      "route": "section-I-recheck",
+      "release": "v670",
+      "route": "source-review",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed.",
       "locator": "p. 911",
       "outcome": "VERIFIED",
-      "changedAt": "2026-10-11T17:02:00.731168+03:00"
+      "changedAt": "2026-12-12T22:18:10+02:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Moderate-to-severe Alzheimer dementia.** Moderate-to-severe Alzheimer dementia is the established indication for memantine therapy (p. 911). Clinicians prescribe memantine alone, added to a cholinesterase inhibitor, or when cholinesterase inhibitors fail."
+          "body": ". Moderate-to-severe dementia.** This is memantine's approved indication."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Early mild Alzheimer dementia.** Memantine lacks an approved indication for mild Alzheimer dementia. Cholinesterase inhibitors are the standard initial pharmacotherapy during early dementia stages."
+          "body": ". Early, mild dementia.** Memantine is not yet recommended for earlier stages of Alzheimer disease."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Mild cognitive impairment.** Neither memantine nor cholinesterase inhibitors show proven efficacy in mild cognitive impairment."
+          "body": ". Mild cognitive impairment.** Neither memantine nor any approved medication treats mild cognitive impairment."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Subjective memory concerns.** Subjective cognitive decline with normal testing is not an indication for memantine."
+          "body": ". Subjective memory concerns.** Without objective impairment there is no dementia to treat."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Memantine is approved for moderate-to-severe Alzheimer dementia rather than mild disease.** As an uncompetitive NMDA-receptor antagonist, memantine can improve cognition, daily function, and behavior in advanced stages. Evidence does not support routine use in mild dementia or MCI.\n"
+        "text": "**Memantine, an uncompetitive NMDA-receptor antagonist, is FDA approved for moderate-to-severe Alzheimer disease.** In that stage it may slow cognitive decline; more studies are needed before it can be recommended for earlier stages.\n"
       },
       {
         "options": [
@@ -125275,9 +125279,10 @@
         ]
       },
       {
-        "text": "\nReference · Hazzard 8e, pp. 896, 907, 911. Harrison 22e, p. 3480."
+        "text": "\nReference · Hazzard 8e, pp. 911, 915."
       }
-    ]
+    ],
+    "content_changed": true
   },
   {
     "id": "mcq-639049ea12e45e22f5ae1938",
@@ -125382,7 +125387,7 @@
     "o": [
       "Provide written instructions for home insulin use.",
       "Increase the frequency of fingerstick testing.",
-      "Supervise insulin dosing and observe food intake.",
+      "Supervise each injection and watch what he eats.",
       "Divide the daily dose into more injections."
     ],
     "c": 2,
@@ -125390,7 +125395,7 @@
       2
     ],
     "t": "Hazzard",
-    "explanation": "**Caregivers should directly observe insulin dosing and meals in Alzheimer disease.** Patients with dementia often forget doses, make administration errors, or skip meals. Direct caregiver supervision protects glycemic control while keeping a simple daily regimen.\n\n**A. Provide written insulin instructions.** Written instructions still leave insulin injection and meal adherence up to him.\n**B. Increase fingerstick testing frequency.** More fingersticks track glucose levels without preventing dosing errors or missed meals.\n**C. Supervise dosing and observe meals.** Direct daughter observation guarantees accurate basal insulin administration and adequate food intake (p. 916).\n**D. Divide dose into more injections.** Splitting basal insulin into multiple injections complicates a regimen he already mismanages.\n\nReference · Hazzard 8e, pp. 915–916.",
+    "explanation": "**People with Alzheimer disease may forget medications or symptoms of their other illnesses, so caregivers are taught how to help manage them.** A caregiver of a patient with diabetes may need to observe insulin administration and meal intake directly to keep glucose control.\n\n**A. Written instructions.** Instructions still leave the dosing and the meals to him, which is where the errors happen.\n**B. More fingerstick testing.** More testing measures the glucose but does not prevent the dosing errors or the missed meals.\n**C. Supervise dosing and meals.** Direct observation of insulin and food intake by his daughter addresses both errors.\n**D. More injections a day.** Splitting the dose makes a regimen he already mismanages more complex.\n\nReference · Hazzard 8e, p. 916.",
     "ref": "Hazzard Ch 59 — DEMENTIA INCLUDING ALZHEIMER DISEASE",
     "images": [],
     "topic": 22,
@@ -125399,46 +125404,46 @@
     "chapterTitle": "Dementia Including Alzheimer Disease",
     "sourceType": "Hazzard practice",
     "sourceChecked": {
-      "release": "v435",
-      "route": "section-I-recheck",
+      "release": "v670",
+      "route": "source-review",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed.",
       "locator": "p. 916",
       "outcome": "VERIFIED",
-      "changedAt": "2026-10-11T17:02:00.731168+03:00"
+      "changedAt": "2026-12-12T22:18:10+02:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Provide written insulin instructions.** Written instructions still leave insulin injection and meal adherence up to him."
+          "body": ". Written instructions.** Instructions still leave the dosing and the meals to him, which is where the errors happen."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Increase fingerstick testing frequency.** More fingersticks track glucose levels without preventing dosing errors or missed meals."
+          "body": ". More fingerstick testing.** More testing measures the glucose but does not prevent the dosing errors or the missed meals."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Supervise dosing and observe meals.** Direct daughter observation guarantees accurate basal insulin administration and adequate food intake (p. 916)."
+          "body": ". Supervise dosing and meals.** Direct observation of insulin and food intake by his daughter addresses both errors."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Divide dose into more injections.** Splitting basal insulin into multiple injections complicates a regimen he already mismanages."
+          "body": ". More injections a day.** Splitting the dose makes a regimen he already mismanages more complex."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Caregivers should directly observe insulin dosing and meals in Alzheimer disease.** Patients with dementia often forget doses, make administration errors, or skip meals. Direct caregiver supervision protects glycemic control while keeping a simple daily regimen.\n"
+        "text": "**People with Alzheimer disease may forget medications or symptoms of their other illnesses, so caregivers are taught how to help manage them.** A caregiver of a patient with diabetes may need to observe insulin administration and meal intake directly to keep glucose control.\n"
       },
       {
         "options": [
@@ -125461,9 +125466,10 @@
         ]
       },
       {
-        "text": "\nReference · Hazzard 8e, pp. 915–916."
+        "text": "\nReference · Hazzard 8e, p. 916."
       }
-    ]
+    ],
+    "content_changed": true
   },
   {
     "id": "mcq-b05da4df5691426eedd44d74",
@@ -126481,19 +126487,19 @@
     "id": "mcq-a132ea2ef16a4189accca19e",
     "sourceIndex": 1520,
     "kind": "practice",
-    "q": "A woman with mild dementia dresses independently but makes medication errors. What is the appropriate conclusion for a home-safety assessment?",
+    "q": "A woman with mild dementia dresses independently but has made errors with her medications. On what should a decision about supervising her medications rest?",
     "o": [
-      "Base medication-safety decisions on independent dressing performance",
-      "Base medication-safety decisions on the cognitive screening score",
-      "Base medication-safety decisions on a dedicated medication-management assessment",
-      "Base medication-safety decisions on shopping and banking performance"
+      "Her ability to dress herself each day",
+      "Her score on an office cognitive screen",
+      "A check of her medication handling",
+      "Her ability to shop and manage her money"
     ],
     "c": 2,
     "accepted": [
       2
     ],
     "t": "Hazzard",
-    "explanation": "**Medication safety in dementia requires direct assessment of medication management itself.** Safety evaluation reviews each domain separately, including driving, kitchen hazards, finances, and medications. Depending on findings, clinicians arrange pill boxes, caregiver setup, or supervised administration.\n\n**A. Rely on dressing independence.** Independent dressing reflects basic self-care and cannot predict safe medication handling.\n**B. Rely on cognitive screening score.** Office cognitive scores do not measure real-world pill organization or dosing accuracy. Screening scores can appear normal despite functional impairment or abnormal with limited education.\n**C. Assess medication management directly.** Evaluating medication management directly identifies specific errors and guides targeted safeguards (p. 905). Findings determine whether pill boxes, electronic reminders, or caregiver supervision are needed.\n**D. Rely on shopping and banking.** Shopping and banking assess financial capacity rather than safe daily medication administration.\n\nReference · Hazzard 8e, pp. 902, 905–906, 915–916, 925, Tables 59-3, 60-5.",
+    "explanation": "**Safety in dementia is asked about area by area: medication management, driving, kitchen safety, firearms and power tools, wandering and financial scams.** The answer in one area does not stand in for another; medication problems lead to pill boxes, reminders or family help in setting the medications up.\n\n**A. Her dressing.** Dressing is a basic self-care task and says nothing about how she handles her medications.\n**B. Her screening score.** A score does not show how she manages her pills at home, which is what decides the supervision.\n**C. Review of medication handling.** Medication management is its own safety question, and her errors are the finding to assess.\n**D. Shopping and money.** Finances are a separate safety area from medication management.\n\nReference · Hazzard 8e, pp. 905, 915.",
     "ref": "Hazzard Ch 59 — DEMENTIA INCLUDING ALZHEIMER DISEASE",
     "images": [],
     "topic": 6,
@@ -126502,46 +126508,46 @@
     "chapterTitle": "Dementia Including Alzheimer Disease",
     "sourceType": "Hazzard practice",
     "sourceChecked": {
-      "release": "v435",
-      "route": "section-I-recheck",
+      "release": "v670",
+      "route": "source-review",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed.",
-      "locator": "p. 905; p. 902, Table 59-3",
+      "locator": "p. 905; p. 915",
       "outcome": "VERIFIED",
-      "changedAt": "2026-10-11T18:22:04.863896+03:00"
+      "changedAt": "2026-12-12T22:18:10+02:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Rely on dressing independence.** Independent dressing reflects basic self-care and cannot predict safe medication handling."
+          "body": ". Her dressing.** Dressing is a basic self-care task and says nothing about how she handles her medications."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Rely on cognitive screening score.** Office cognitive scores do not measure real-world pill organization or dosing accuracy. Screening scores can appear normal despite functional impairment or abnormal with limited education."
+          "body": ". Her screening score.** A score does not show how she manages her pills at home, which is what decides the supervision."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Assess medication management directly.** Evaluating medication management directly identifies specific errors and guides targeted safeguards (p. 905). Findings determine whether pill boxes, electronic reminders, or caregiver supervision are needed."
+          "body": ". Review of medication handling.** Medication management is its own safety question, and her errors are the finding to assess."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Rely on shopping and banking.** Shopping and banking assess financial capacity rather than safe daily medication administration."
+          "body": ". Shopping and money.** Finances are a separate safety area from medication management."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Medication safety in dementia requires direct assessment of medication management itself.** Safety evaluation reviews each domain separately, including driving, kitchen hazards, finances, and medications. Depending on findings, clinicians arrange pill boxes, caregiver setup, or supervised administration.\n"
+        "text": "**Safety in dementia is asked about area by area: medication management, driving, kitchen safety, firearms and power tools, wandering and financial scams.** The answer in one area does not stand in for another; medication problems lead to pill boxes, reminders or family help in setting the medications up.\n"
       },
       {
         "options": [
@@ -126564,9 +126570,10 @@
         ]
       },
       {
-        "text": "\nReference · Hazzard 8e, pp. 902, 905–906, 915–916, 925, Tables 59-3, 60-5."
+        "text": "\nReference · Hazzard 8e, pp. 905, 915."
       }
-    ]
+    ],
+    "content_changed": true
   },
   {
     "id": "mcq-a2b1bfdffef59b162a8dbd0c",
@@ -126852,8 +126859,8 @@
     "q": "A 78-year-old man with mild-to-moderate Alzheimer disease, MMSE 20, and stage 3 CKD with eGFR 42 repeatedly asks questions and follows his wife around the home. She is exhausted and considering institutional care. He takes memantine 10 mg twice daily, sertraline 50 mg daily, and lisinopril 10 mg; examination and vital signs are unremarkable. Which plan is most appropriate next?",
     "o": [
       "Start low-dose quetiapine for the shadowing and repeated questions",
-      "Refer his wife to a caregiver support group",
-      "Arrange adult day services several days a week",
+      "Advise nursing home placement now to relieve his wife",
+      "Arrange adult day services several days a week for him",
       "Increase his sertraline dose to reduce the repetitive questioning"
     ],
     "c": 2,
@@ -126861,7 +126868,7 @@
       2
     ],
     "t": "Hazzard",
-    "explanation": "**Adult day services give an exhausted dementia caregiver respite through structured substitute care.** Nonpharmacologic support comes first for non-dangerous shadowing and repetitive questioning. Respite care relieves caregiver burnout, which frequently drives nursing home placement.\n\n**A. Start low-dose quetiapine.** Quetiapine carries stroke and mortality risks without dangerous psychosis or severe aggression.\n**B. Refer to caregiver support group.** Support groups offer emotional validation but provide zero hands-on caregiving relief.\n**C. Arrange adult day services.** Adult day programs deliver structured social activity while giving his wife essential respite (p. 240).\n**D. Increase sertraline dose.** Increasing sertraline skips nonpharmacologic care when clear-cut major depression is absent.\n\nTrap: Caregiver support groups give peer advice without relieving the physical hours of supervision.",
+    "explanation": "**Caregivers of people with dementia have more depression, work absence and health problems, and respite helps them keep their own health.** Adult day centers give the caregiver that time and give the patient meaningful activity, stimulation and socialization; respite can help a person with dementia stay at home longer.\n\n**A. Quetiapine.** Antipsychotics are avoided for behavioral problems of dementia unless nonpharmacologic options have failed or the patient threatens substantial harm; they also raise stroke, cognitive decline and mortality.\n**B. Nursing home placement now.** Placement comes when the social network can no longer support care; respite has not yet been tried.\n**C. Adult day services.** This relieves his exhausted wife and gives him activity and socialization, which can keep him at home longer.\n**D. More sertraline.** Nothing in the case shows undertreated depression, and a higher dose does not relieve his wife.\n\nReference · Hazzard 8e, pp. 915–916, 925, Table 60-5. AGS Beers Criteria 2023, Table 3, p. 2066.",
     "ref": "Hazzard Ch 60 — BEHAVIORAL SYMPTOMS OF DEMENTIA AND PSYCHOACTIVE DRUG THERAPY",
     "images": [],
     "topic": 6,
@@ -126870,46 +126877,46 @@
     "chapterTitle": "Dementia Including Alzheimer Disease",
     "sourceType": "Hazzard practice",
     "sourceChecked": {
-      "release": "v349",
-      "route": "study-review",
+      "release": "v670",
+      "route": "source-review",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed.",
-      "locator": "p. 240, Table 17-1; pp. 915–916; p. 925, Table 60-5",
+      "locator": "pp. 915–916; p. 925, Table 60-5; AGS Beers 2023, p. 2066",
       "outcome": "VERIFIED",
-      "changedAt": "2026-11-28T23:33:51+02:00"
+      "changedAt": "2026-12-12T22:18:10+02:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Start low-dose quetiapine.** Quetiapine carries stroke and mortality risks without dangerous psychosis or severe aggression."
+          "body": ". Quetiapine.** Antipsychotics are avoided for behavioral problems of dementia unless nonpharmacologic options have failed or the patient threatens substantial harm; they also raise stroke, cognitive decline and mortality."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Refer to caregiver support group.** Support groups offer emotional validation but provide zero hands-on caregiving relief."
+          "body": ". Nursing home placement now.** Placement comes when the social network can no longer support care; respite has not yet been tried."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Arrange adult day services.** Adult day programs deliver structured social activity while giving his wife essential respite (p. 240)."
+          "body": ". Adult day services.** This relieves his exhausted wife and gives him activity and socialization, which can keep him at home longer."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Increase sertraline dose.** Increasing sertraline skips nonpharmacologic care when clear-cut major depression is absent."
+          "body": ". More sertraline.** Nothing in the case shows undertreated depression, and a higher dose does not relieve his wife."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Adult day services give an exhausted dementia caregiver respite through structured substitute care.** Nonpharmacologic support comes first for non-dangerous shadowing and repetitive questioning. Respite care relieves caregiver burnout, which frequently drives nursing home placement.\n"
+        "text": "**Caregivers of people with dementia have more depression, work absence and health problems, and respite helps them keep their own health.** Adult day centers give the caregiver that time and give the patient meaningful activity, stimulation and socialization; respite can help a person with dementia stay at home longer.\n"
       },
       {
         "options": [
@@ -126932,7 +126939,7 @@
         ]
       },
       {
-        "text": "\nTrap: Caregiver support groups give peer advice without relieving the physical hours of supervision."
+        "text": "\nReference · Hazzard 8e, pp. 915–916, 925, Table 60-5. AGS Beers Criteria 2023, Table 3, p. 2066."
       }
     ],
     "content_changed": true
@@ -129335,7 +129342,7 @@
     "id": "mcq-4394b21f800c800b96ce6ab1",
     "sourceIndex": 1551,
     "kind": "practice",
-    "q": "An 81-year-old woman with mild cognitive impairment asks about exercise. How does the review Dementia Prevention and Treatment distinguish the evidence for dementia prevention from the evidence for cognitive improvement with exercise that includes strength training?",
+    "q": "An 81-year-old woman with mild cognitive impairment asks whether exercise will help her. How does the evidence that exercise prevents dementia compare with the evidence that exercise including strength training improves cognition?",
     "o": [
       "Dementia prevention: randomized evidence; cognitive improvement: observational evidence",
       "Dementia prevention: randomized evidence; cognitive improvement: randomized evidence",
@@ -129347,7 +129354,7 @@
       3
     ],
     "t": "Hazzard",
-    "explanation": "**Observational studies support exercise for dementia prevention, whereas randomized trials show cognitive score gains.** A randomized multicomponent exercise program including strength training improved cognition, especially among adults with MCI. Conclusive randomized evidence proving that modifying any lifestyle risk factor prevents dementia remains lacking.\n\n**A. Randomized prevention, observational cognition.** Randomized trials demonstrated cognitive score improvements rather than long-term dementia prevention. Observational meta-analyses provide the evidence linking exercise to reduced dementia incidence.\n**B. Randomized evidence for both outcomes.** Conclusive randomized evidence proving that exercise prevents incident dementia is still lacking.\n**C. Observational evidence for both outcomes.** Randomized controlled trials actually did confirm cognitive improvement with multicomponent strength-training exercise.\n**D. Observational prevention, randomized cognition.** Observational meta-analyses link exercise with lower dementia risk, while randomized trials show cognitive gains.\n\nTrap: Improving cognitive scores in a trial does not equal preventing incident dementia.",
+    "explanation": "**The prevention evidence for exercise comes from meta-analyses of observational studies, which link exercise with less Alzheimer disease and dementia.** A randomized trial showed that a multicomponent exercise program including strength training improved cognition, especially in people with mild cognitive impairment.\n\n**A. Prevention randomized, improvement observational.** This reverses the two: prevention rests on observational data and the cognitive gain on a randomized trial.\n**B. Both randomized.** Prevention of dementia has not been shown in a randomized trial; its evidence is observational.\n**C. Both observational.** The cognitive improvement with strength-inclusive exercise comes from a randomized trial.\n**D. Prevention observational, improvement randomized.** This matches the two kinds of evidence.\n\nTrap: Better scores on cognitive tests in a trial are not the same as preventing dementia.\nReference · Reuben DB et al., Dementia Prevention and Treatment, JAMA Intern Med 2024, p. E4.",
     "ref": "Reuben et al., Dementia Prevention and Treatment, JAMA Internal Medicine 2024, p. E4.",
     "images": [],
     "topic": 6,
@@ -129356,46 +129363,46 @@
     "chapterTitle": "Dementia Including Alzheimer Disease",
     "sourceType": "Hazzard practice",
     "sourceChecked": {
-      "release": "v338",
-      "route": "audit",
-      "source": "Reuben et al., Dementia Prevention and Treatment, JAMA Internal Medicine 2024, p. E4.",
-      "locator": "Reuben et al., Dementia Prevention and Treatment, JAMA Internal Medicine 2024, p. E4.",
+      "release": "v670",
+      "route": "source-review",
+      "source": "Reuben DB et al., Dementia Prevention and Treatment, JAMA Internal Medicine 2024",
+      "locator": "p. E4",
       "outcome": "VERIFIED",
-      "changedAt": "2026-11-27T22:02:11+00:00"
+      "changedAt": "2026-12-12T22:18:10+02:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Randomized prevention, observational cognition.** Randomized trials demonstrated cognitive score improvements rather than long-term dementia prevention. Observational meta-analyses provide the evidence linking exercise to reduced dementia incidence."
+          "body": ". Prevention randomized, improvement observational.** This reverses the two: prevention rests on observational data and the cognitive gain on a randomized trial."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Randomized evidence for both outcomes.** Conclusive randomized evidence proving that exercise prevents incident dementia is still lacking."
+          "body": ". Both randomized.** Prevention of dementia has not been shown in a randomized trial; its evidence is observational."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Observational evidence for both outcomes.** Randomized controlled trials actually did confirm cognitive improvement with multicomponent strength-training exercise."
+          "body": ". Both observational.** The cognitive improvement with strength-inclusive exercise comes from a randomized trial."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Observational prevention, randomized cognition.** Observational meta-analyses link exercise with lower dementia risk, while randomized trials show cognitive gains."
+          "body": ". Prevention observational, improvement randomized.** This matches the two kinds of evidence."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Observational studies support exercise for dementia prevention, whereas randomized trials show cognitive score gains.** A randomized multicomponent exercise program including strength training improved cognition, especially among adults with MCI. Conclusive randomized evidence proving that modifying any lifestyle risk factor prevents dementia remains lacking.\n"
+        "text": "**The prevention evidence for exercise comes from meta-analyses of observational studies, which link exercise with less Alzheimer disease and dementia.** A randomized trial showed that a multicomponent exercise program including strength training improved cognition, especially in people with mild cognitive impairment.\n"
       },
       {
         "options": [
@@ -129418,7 +129425,7 @@
         ]
       },
       {
-        "text": "\nTrap: Improving cognitive scores in a trial does not equal preventing incident dementia."
+        "text": "\nTrap: Better scores on cognitive tests in a trial are not the same as preventing dementia.\nReference · Reuben DB et al., Dementia Prevention and Treatment, JAMA Intern Med 2024, p. E4."
       }
     ],
     "content_changed": true
@@ -130074,17 +130081,17 @@
     "kind": "practice",
     "q": "A 78-year-old woman with early Alzheimer disease still cooks at home. Her daughter has found a burner left on twice; medication administration is already supervised. What addresses the reported safety risk?",
     "o": [
-      "Rely on her intact bathing ability to permit unsupervised cooking",
-      "Extend the existing medication plan without evaluating the kitchen",
-      "Assess her stove use directly and arrange cooking safeguards or supervision",
-      "Set kitchen restrictions solely from her office cognitive screening score"
+      "Allow cooking alone because she still bathes herself",
+      "Rely on the existing medication supervision plan",
+      "Assess her stove use and arrange safeguards",
+      "Decide about cooking from her screening score"
     ],
     "c": 2,
     "accepted": [
       2
     ],
     "t": "Hazzard",
-    "explanation": "**Leaving a burner on requires direct kitchen-safety assessment and targeted cooking safeguards.** Clinicians evaluate each dementia safety domain individually, including driving, medications, and kitchen hazards. Stove timers, meal delivery, or supervision mitigate risk until 24-hour oversight becomes necessary.\n\n**A. Rely on intact bathing ability.** Independent bathing does not demonstrate safe stove operation during cooking. Two unattended burner incidents already prove significant fire risk in the kitchen.\n**B. Extend medication supervision alone.** Supervised medication administration protects pill safety without addressing kitchen fire hazards.\n**C. Assess stove use and add safeguards.** Observing stove habits identifies specific risks and guides timers or cooking supervision (pp. 915–916). Interventions match her actual kitchen abilities rather than guessing from unrelated tasks.\n**D. Restrict kitchen by screening score.** Office cognitive screening scores cannot determine how safely someone operates a stove. Screening tests miss real-world functional hazards or falsely flag people with limited schooling.\n\nReference · Hazzard 8e, pp. 902, 905–906, 915–916, Table 59-3.",
+    "explanation": "**Each safety concern is addressed on its own: proper use of the stove is discussed, and supervision or limits are arranged.** At home, timers to remind her to turn the stove off and help from home care services make cooking safer.\n\n**A. Cook alone since she bathes.** Bathing is a different task and does not show that she uses the stove safely.\n**B. Rely on the medication plan.** Supervised medications do not address the burner left on, which is a separate risk.\n**C. Assess the stove and add safeguards.** The kitchen risk is checked directly and met with safeguards or supervision.\n**D. Decide from her screening score.** A score does not show how she uses the stove at home.\n\nReference · Hazzard 8e, pp. 915–916.",
     "ref": "Hazzard Ch 59 — DEMENTIA INCLUDING ALZHEIMER DISEASE",
     "images": [],
     "topic": 6,
@@ -130093,46 +130100,46 @@
     "chapterTitle": "Dementia Including Alzheimer Disease",
     "sourceType": "Hazzard practice",
     "sourceChecked": {
-      "release": "v365",
-      "route": "full-treatment-r1",
+      "release": "v670",
+      "route": "source-review",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed.",
       "locator": "pp. 915–916",
       "outcome": "VERIFIED",
-      "changedAt": "2026-11-30T02:00:00+00:00"
+      "changedAt": "2026-12-12T22:18:10+02:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Rely on intact bathing ability.** Independent bathing does not demonstrate safe stove operation during cooking. Two unattended burner incidents already prove significant fire risk in the kitchen."
+          "body": ". Cook alone since she bathes.** Bathing is a different task and does not show that she uses the stove safely."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Extend medication supervision alone.** Supervised medication administration protects pill safety without addressing kitchen fire hazards."
+          "body": ". Rely on the medication plan.** Supervised medications do not address the burner left on, which is a separate risk."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Assess stove use and add safeguards.** Observing stove habits identifies specific risks and guides timers or cooking supervision (pp. 915–916). Interventions match her actual kitchen abilities rather than guessing from unrelated tasks."
+          "body": ". Assess the stove and add safeguards.** The kitchen risk is checked directly and met with safeguards or supervision."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Restrict kitchen by screening score.** Office cognitive screening scores cannot determine how safely someone operates a stove. Screening tests miss real-world functional hazards or falsely flag people with limited schooling."
+          "body": ". Decide from her screening score.** A score does not show how she uses the stove at home."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Leaving a burner on requires direct kitchen-safety assessment and targeted cooking safeguards.** Clinicians evaluate each dementia safety domain individually, including driving, medications, and kitchen hazards. Stove timers, meal delivery, or supervision mitigate risk until 24-hour oversight becomes necessary.\n"
+        "text": "**Each safety concern is addressed on its own: proper use of the stove is discussed, and supervision or limits are arranged.** At home, timers to remind her to turn the stove off and help from home care services make cooking safer.\n"
       },
       {
         "options": [
@@ -130155,7 +130162,7 @@
         ]
       },
       {
-        "text": "\nReference · Hazzard 8e, pp. 902, 905–906, 915–916, Table 59-3."
+        "text": "\nReference · Hazzard 8e, pp. 915–916."
       }
     ],
     "content_changed": true
@@ -130164,7 +130171,7 @@
     "id": "mcq-9a12db771d029bd14ccbaea1",
     "sourceIndex": 1560,
     "kind": "practice",
-    "q": "An 81-year-old man with vascular dementia becomes agitated during evening dressing assistance. His wife gives diphenhydramine during agitation. No immediate threat of substantial harm is identified. Which initial approach follows the 2023 AGS Beers Criteria?",
+    "q": "An 81-year-old man with vascular dementia becomes agitated during evening dressing assistance. His wife gives diphenhydramine during agitation. No immediate threat of substantial harm is identified. Which initial approach is most appropriate?",
     "o": [
       "Stop diphenhydramine and start a low-dose antipsychotic",
       "Switch to hydroxyzine and adjust the dressing routine",
@@ -130176,7 +130183,7 @@
       2
     ],
     "t": "AGS Beers 2023",
-    "explanation": "**Agitation in dementia without danger requires stopping anticholinergics and adjusting nonpharmacologic care.** First-generation antihistamines such as diphenhydramine and hydroxyzine worsen delirium, falls, and cognitive decline. Antipsychotics increase stroke and mortality risk and are reserved for refractory danger.\n\n**A. Stop diphenhydramine, start antipsychotic.** Stopping diphenhydramine is appropriate, yet starting an antipsychotic violates Beers Criteria guidance.\n**B. Switch to hydroxyzine, adjust routine.** Hydroxyzine remains a strongly anticholinergic first-generation antihistamine unsuitable for dementia. Modifying the dressing routine helps, but replacing diphenhydramine with hydroxyzine preserves anticholinergic harm.\n**C. Stop diphenhydramine, adjust routine.** Stopping diphenhydramine eliminates anticholinergic harm while routine adjustment targets the evening trigger (p. 2066).\n**D. Switch to hydroxyzine, start antipsychotic.** Hydroxyzine maintains heavy anticholinergic burden and antipsychotics carry severe cerebrovascular mortality risks.\n\nTrap: Switching between first-generation antihistamines keeps anticholinergic harm, and antipsychotics require imminent danger.",
+    "explanation": "**In dementia, drugs with strong anticholinergic properties are avoided, and diphenhydramine and hydroxyzine are both first-generation antihistamines on that list.** Antipsychotics are avoided for behavioral problems of dementia unless nonpharmacologic options have failed or the patient threatens substantial harm.\n\n**A. Stop diphenhydramine, start an antipsychotic.** Stopping is right, but an antipsychotic comes only after nonpharmacologic measures fail or harm threatens; it raises stroke, cognitive decline and mortality.\n**B. Hydroxyzine and a new routine.** Hydroxyzine is another strongly anticholinergic first-generation antihistamine, so the switch keeps the harm.\n**C. Stop diphenhydramine, change the routine.** This removes the anticholinergic drug and starts with a behavioral approach.\n**D. Hydroxyzine and an antipsychotic.** Both choices are drugs to avoid here.\n\nReference · AGS Beers Criteria 2023, Table 3, p. 2066; Table 7, p. 2074.",
     "ref": "AGS Beers Criteria 2023 — pp 2066, 2074",
     "images": [],
     "topic": 6,
@@ -130185,46 +130192,46 @@
     "chapterTitle": "Dementia Including Alzheimer Disease",
     "sourceType": "Hazzard practice",
     "sourceChecked": {
-      "release": "v349",
-      "route": "study-review",
+      "release": "v670",
+      "route": "source-review",
       "source": "American Geriatrics Society 2023 Updated AGS Beers Criteria",
-      "locator": "AGS Beers 2023, Table 3, p. 2066; Table 7, p. 2074; Hazzard 8e, p. 915",
+      "locator": "Table 3, p. 2066; Table 7, p. 2074",
       "outcome": "VERIFIED",
-      "changedAt": "2026-11-28T23:33:51+02:00"
+      "changedAt": "2026-12-12T22:18:10+02:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Stop diphenhydramine, start antipsychotic.** Stopping diphenhydramine is appropriate, yet starting an antipsychotic violates Beers Criteria guidance."
+          "body": ". Stop diphenhydramine, start an antipsychotic.** Stopping is right, but an antipsychotic comes only after nonpharmacologic measures fail or harm threatens; it raises stroke, cognitive decline and mortality."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Switch to hydroxyzine, adjust routine.** Hydroxyzine remains a strongly anticholinergic first-generation antihistamine unsuitable for dementia. Modifying the dressing routine helps, but replacing diphenhydramine with hydroxyzine preserves anticholinergic harm."
+          "body": ". Hydroxyzine and a new routine.** Hydroxyzine is another strongly anticholinergic first-generation antihistamine, so the switch keeps the harm."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Stop diphenhydramine, adjust routine.** Stopping diphenhydramine eliminates anticholinergic harm while routine adjustment targets the evening trigger (p. 2066)."
+          "body": ". Stop diphenhydramine, change the routine.** This removes the anticholinergic drug and starts with a behavioral approach."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Switch to hydroxyzine, start antipsychotic.** Hydroxyzine maintains heavy anticholinergic burden and antipsychotics carry severe cerebrovascular mortality risks."
+          "body": ". Hydroxyzine and an antipsychotic.** Both choices are drugs to avoid here."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Agitation in dementia without danger requires stopping anticholinergics and adjusting nonpharmacologic care.** First-generation antihistamines such as diphenhydramine and hydroxyzine worsen delirium, falls, and cognitive decline. Antipsychotics increase stroke and mortality risk and are reserved for refractory danger.\n"
+        "text": "**In dementia, drugs with strong anticholinergic properties are avoided, and diphenhydramine and hydroxyzine are both first-generation antihistamines on that list.** Antipsychotics are avoided for behavioral problems of dementia unless nonpharmacologic options have failed or the patient threatens substantial harm.\n"
       },
       {
         "options": [
@@ -130247,7 +130254,7 @@
         ]
       },
       {
-        "text": "\nTrap: Switching between first-generation antihistamines keeps anticholinergic harm, and antipsychotics require imminent danger."
+        "text": "\nReference · AGS Beers Criteria 2023, Table 3, p. 2066; Table 7, p. 2074."
       }
     ],
     "content_changed": true
@@ -131358,7 +131365,7 @@
     "id": "mcq-61805219d02938029927a162",
     "sourceIndex": 1573,
     "kind": "practice",
-    "q": "A 79-year-old man with Parkinson disease dementia will start oral rivastigmine after assessment of suitability. Which initiation strategy matches the approach described in Hazzard?",
+    "q": "A 79-year-old man with mild Alzheimer dementia is about to start oral rivastigmine. How should the drug be started?",
     "o": [
       "Start at a low dose and increase gradually as tolerated",
       "Start at the target dose and decrease gradually as tolerated",
@@ -131370,7 +131377,7 @@
       0
     ],
     "t": "Hazzard",
-    "explanation": "**Cholinesterase inhibitors are started at a low dose and titrated stepwise as tolerated.** Oral rivastigmine begins at 1.5 mg twice daily with meals and increases gradually toward 6 mg twice daily. Slow escalation minimizes cholinergic adverse effects such as nausea, vomiting, anorexia, and dyspepsia.\n\n**A. Start low and increase gradually.** Starting low and titrating stepwise minimizes gastrointestinal side effects from oral rivastigmine (p. 911). In Parkinson disease dementia, increments of 1.5 mg twice daily occur at least four weeks apart.\n**B. Start at target dose and decrease.** Starting at the full target dose provokes severe nausea, vomiting, and anorexia.\n**C. Loading dose then fixed target.** Cholinesterase inhibitors never use loading doses because sudden cholinergic excess causes toxicity.\n**D. Split fixed target dose from start.** Dividing a full target dose still exposes the patient to excessive initial cholinergic stimulation.\n\nReference · Hazzard 8e, pp. 911–913, 948, Table 59-7. Harrison 22e, pp. 199, 3480. Rivastigmine capsule prescribing information.",
+    "explanation": "**Cholinesterase inhibitors are started at a low dose and increased step by step until a therapeutic dose is reached.** Oral rivastigmine begins at 1.5 mg twice daily for at least 2 weeks, then rises through 3, 4.5 and 6 mg twice daily as tolerated, taken with meals; the effective dose is 6–12 mg daily.\n\n**A. Low dose, increase gradually.** This is the titration used for every cholinesterase inhibitor.\n**B. Target dose, then decrease.** Starting at the target dose skips the titration meant to limit adverse effects.\n**C. Loading dose, then fixed dose.** Rivastigmine is built up in steps from 1.5 mg twice daily, not started with a large dose.\n**D. Fixed target dose, divided.** Dividing the dose does not replace starting low and stepping up.\n\nReference · Hazzard 8e, pp. 911–912, Table 59-7.",
     "ref": "Hazzard Ch 59 — DEMENTIA INCLUDING ALZHEIMER DISEASE",
     "images": [],
     "topic": 40,
@@ -131379,46 +131386,46 @@
     "chapterTitle": "Dementia Including Alzheimer Disease",
     "sourceType": "Hazzard practice",
     "sourceChecked": {
-      "release": "v435",
-      "route": "section-I-recheck",
+      "release": "v670",
+      "route": "source-review",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed.",
-      "locator": "p. 911; p. 913, Table 59-7; p. 948",
+      "locator": "p. 911; p. 912, Table 59-7",
       "outcome": "VERIFIED",
-      "changedAt": "2026-11-27T22:02:11+00:00"
+      "changedAt": "2026-12-12T22:18:10+02:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Start low and increase gradually.** Starting low and titrating stepwise minimizes gastrointestinal side effects from oral rivastigmine (p. 911). In Parkinson disease dementia, increments of 1.5 mg twice daily occur at least four weeks apart."
+          "body": ". Low dose, increase gradually.** This is the titration used for every cholinesterase inhibitor."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Start at target dose and decrease.** Starting at the full target dose provokes severe nausea, vomiting, and anorexia."
+          "body": ". Target dose, then decrease.** Starting at the target dose skips the titration meant to limit adverse effects."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Loading dose then fixed target.** Cholinesterase inhibitors never use loading doses because sudden cholinergic excess causes toxicity."
+          "body": ". Loading dose, then fixed dose.** Rivastigmine is built up in steps from 1.5 mg twice daily, not started with a large dose."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Split fixed target dose from start.** Dividing a full target dose still exposes the patient to excessive initial cholinergic stimulation."
+          "body": ". Fixed target dose, divided.** Dividing the dose does not replace starting low and stepping up."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Cholinesterase inhibitors are started at a low dose and titrated stepwise as tolerated.** Oral rivastigmine begins at 1.5 mg twice daily with meals and increases gradually toward 6 mg twice daily. Slow escalation minimizes cholinergic adverse effects such as nausea, vomiting, anorexia, and dyspepsia.\n"
+        "text": "**Cholinesterase inhibitors are started at a low dose and increased step by step until a therapeutic dose is reached.** Oral rivastigmine begins at 1.5 mg twice daily for at least 2 weeks, then rises through 3, 4.5 and 6 mg twice daily as tolerated, taken with meals; the effective dose is 6–12 mg daily.\n"
       },
       {
         "options": [
@@ -131441,7 +131448,7 @@
         ]
       },
       {
-        "text": "\nReference · Hazzard 8e, pp. 911–913, 948, Table 59-7. Harrison 22e, pp. 199, 3480. Rivastigmine capsule prescribing information."
+        "text": "\nReference · Hazzard 8e, pp. 911–912, Table 59-7."
       }
     ],
     "content_changed": true
@@ -132189,19 +132196,19 @@
     "id": "mcq-c468d3ea8f9e110240f6aaf2",
     "sourceIndex": 1582,
     "kind": "practice",
-    "q": "Which gene is classically associated with autosomal dominant early-onset Alzheimer disease rather than the familial frontotemporal dementia spectrum?",
+    "q": "A 50-year-old man has slowly progressive loss of memory for recent events. His father developed the same illness at 48. Which gene mutation best fits this family pattern?",
     "o": [
       "C9orf72 repeat expansion",
-      "Progranulin gene mutation",
-      "MAPT gene mutation",
-      "Presenilin-1 gene mutation"
+      "Progranulin (GRN) mutation",
+      "MAPT mutation",
+      "PSEN1 mutation"
     ],
     "c": 3,
     "accepted": [
       3
     ],
     "t": "Hazzard",
-    "explanation": "**PSEN1 mutations cause most cases of autosomal dominant early-onset Alzheimer disease.** Familial early-onset Alzheimer disease involves mutations in APP, PSEN1, and PSEN2. By contrast, C9orf72, GRN, and MAPT cause familial frontotemporal dementia syndromes.\n\n**A. C9orf72 repeat expansion.** Hexanucleotide repeat expansions in C9orf72 cause familial frontotemporal dementia and amyotrophic lateral sclerosis.\n**B. Progranulin gene mutation.** Progranulin (GRN) mutations cause familial frontotemporal dementia with variable clinical phenotypes.\n**C. MAPT gene mutation.** MAPT mutations cause familial frontotemporal dementia with parkinsonism rather than Alzheimer disease. Although tau tangles accumulate in Alzheimer disease, MAPT is not a causative gene.\n**D. Presenilin-1 gene mutation.** Presenilin-1 (PSEN1) accounts for roughly 78% of known familial Alzheimer mutations (pp. 897–898, 990). Carriers typically develop autosomal dominant early-onset dementia around a mean age of 45.\n\nTrap: Tau tangles occur in Alzheimer disease, yet the MAPT gene causes frontotemporal dementia.",
+    "explanation": "**Familial Alzheimer disease starts young, typically in the late 40s or early 50s, and is linked to mutations in APP, PSEN1 and PSEN2.** PSEN1 carries most of these mutations; C9orf72, progranulin and MAPT are genes of familial frontotemporal dementia.\n\n**A. C9orf72.** This repeat expansion is the major cause of familial FTD, ALS and FTD-ALS, and it can begin as a psychiatric illness.\n**B. Progranulin.** GRN mutations cause up to 25% of familial FTD, with variable syndromes; asymmetric atrophy is common.\n**C. MAPT.** The tau gene mutation causes familial FTD with parkinsonism (FTDP-17).\n**D. PSEN1.** PSEN1 mutations account for 78% of familial Alzheimer disease mutations, the pattern of early amnestic onset seen here.\n\nTrap: Tau tangles are part of Alzheimer pathology, but the tau gene (MAPT) causes familial frontotemporal dementia.\nReference · Hazzard 8e, pp. 897–898, 990.",
     "ref": "Hazzard Ch 59 — DEMENTIA INCLUDING ALZHEIMER DISEASE",
     "images": [],
     "topic": 6,
@@ -132210,17 +132217,17 @@
     "chapterTitle": "Dementia Including Alzheimer Disease",
     "sourceType": "Hazzard practice",
     "sourceChecked": {
-      "release": "v365",
-      "route": "full-treatment-r1",
+      "release": "v670",
+      "route": "source-review",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed.",
-      "locator": "pp. 897–898, 990",
+      "locator": "pp. 897–898; p. 990",
       "outcome": "VERIFIED",
-      "changedAt": "2026-11-30T02:00:00+00:00"
+      "changedAt": "2026-12-12T22:18:10+02:00"
     },
     "content_changed": true,
     "explanationParts": [
       {
-        "text": "**PSEN1 mutations cause most cases of autosomal dominant early-onset Alzheimer disease.** Familial early-onset Alzheimer disease involves mutations in APP, PSEN1, and PSEN2. By contrast, C9orf72, GRN, and MAPT cause familial frontotemporal dementia syndromes.\n"
+        "text": "**Familial Alzheimer disease starts young, typically in the late 40s or early 50s, and is linked to mutations in APP, PSEN1 and PSEN2.** PSEN1 carries most of these mutations; C9orf72, progranulin and MAPT are genes of familial frontotemporal dementia.\n"
       },
       {
         "options": [
@@ -132243,7 +132250,7 @@
         ]
       },
       {
-        "text": "\nTrap: Tau tangles occur in Alzheimer disease, yet the MAPT gene causes frontotemporal dementia."
+        "text": "\nTrap: Tau tangles are part of Alzheimer pathology, but the tau gene (MAPT) causes familial frontotemporal dementia.\nReference · Hazzard 8e, pp. 897–898, 990."
       }
     ],
     "optionRationales": [
@@ -132251,28 +132258,28 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". C9orf72 repeat expansion.** Hexanucleotide repeat expansions in C9orf72 cause familial frontotemporal dementia and amyotrophic lateral sclerosis."
+          "body": ". C9orf72.** This repeat expansion is the major cause of familial FTD, ALS and FTD-ALS, and it can begin as a psychiatric illness."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Progranulin gene mutation.** Progranulin (GRN) mutations cause familial frontotemporal dementia with variable clinical phenotypes."
+          "body": ". Progranulin.** GRN mutations cause up to 25% of familial FTD, with variable syndromes; asymmetric atrophy is common."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". MAPT gene mutation.** MAPT mutations cause familial frontotemporal dementia with parkinsonism rather than Alzheimer disease. Although tau tangles accumulate in Alzheimer disease, MAPT is not a causative gene."
+          "body": ". MAPT.** The tau gene mutation causes familial FTD with parkinsonism (FTDP-17)."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Presenilin-1 gene mutation.** Presenilin-1 (PSEN1) accounts for roughly 78% of known familial Alzheimer mutations (pp. 897–898, 990). Carriers typically develop autosomal dominant early-onset dementia around a mean age of 45."
+          "body": ". PSEN1.** PSEN1 mutations account for 78% of familial Alzheimer disease mutations, the pattern of early amnestic onset seen here."
         }
       ]
     ]
@@ -144253,7 +144260,7 @@
       2
     ],
     "t": "Hazzard",
-    "explanation": "**Home assessment identifies environmental hazards and guides targeted services before deciding on placement.** Care setting depends on impairment, finances, preferences, and safety, and moving can initially worsen confusion and agitation. Subacute decline over three weeks also warrants evaluation for depression after bereavement alongside home occupational therapy.\n\n**A. Immediate assisted-living placement.** Moving to assisted living prematurely ignores his preferences and can worsen confusion.\n**B. Decide using office cognitive tests.** Office cognitive scores cannot reveal home hazards or actual daily functional capacity. Direct home evaluation better predicts whether support services can keep him safe.\n**C. Assess home and trial services.** In-home safety evaluation pinpoints hazards and guides services like meal or medication support (p. 118).\n**D. Start donepezil and reassess later.** Donepezil cannot address immediate safety risks with medications, finances, or wayfinding.\n\nReference · Hazzard 8e, pp. 118, 904–906, 911, 916, 925. Harrison 22e, p. 200.",
+    "explanation": "**A safe living environment comes first, and many people with dementia can stay in their own home with added safety measures and home care services.** Moving to a supervised setting depends on the degree of impairment, social circumstances, comorbid illness and safety concerns.\n\n**A. Assisted-living placement.** A move is not the first step while home safety measures and services have not been tried.\n**B. Repeat office testing.** A test score does not show whether he can live safely at home; safety is assessed area by area.\n**C. Assess home and trial services.** Check his home and his safety needs, then add targeted help such as home care, medication support and alert systems.\n**D. Start donepezil.** Cholinesterase inhibitors delay decline rather than restore function, and they do not address his safety at home.\n\nReference · Hazzard 8e, pp. 905, 911, 916.",
     "ref": "Hazzard Ch 59 — DEMENTIA INCLUDING ALZHEIMER DISEASE",
     "images": [],
     "topic": 35,
@@ -144262,46 +144269,46 @@
     "chapterTitle": "Dementia Including Alzheimer Disease",
     "sourceType": "Hazzard practice",
     "sourceChecked": {
-      "release": "v349",
-      "route": "study-review",
+      "release": "v670",
+      "route": "source-review",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed.",
-      "locator": "p. 118; p. 905; p. 915 (Safety Management); p. 916 (Care Settings)",
+      "locator": "p. 905; p. 916; p. 911",
       "outcome": "VERIFIED",
-      "changedAt": "2026-11-28T23:33:51+02:00"
+      "changedAt": "2026-12-12T22:18:10+02:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Immediate assisted-living placement.** Moving to assisted living prematurely ignores his preferences and can worsen confusion."
+          "body": ". Assisted-living placement.** A move is not the first step while home safety measures and services have not been tried."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Decide using office cognitive tests.** Office cognitive scores cannot reveal home hazards or actual daily functional capacity. Direct home evaluation better predicts whether support services can keep him safe."
+          "body": ". Repeat office testing.** A test score does not show whether he can live safely at home; safety is assessed area by area."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Assess home and trial services.** In-home safety evaluation pinpoints hazards and guides services like meal or medication support (p. 118)."
+          "body": ". Assess home and trial services.** Check his home and his safety needs, then add targeted help such as home care, medication support and alert systems."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Start donepezil and reassess later.** Donepezil cannot address immediate safety risks with medications, finances, or wayfinding."
+          "body": ". Start donepezil.** Cholinesterase inhibitors delay decline rather than restore function, and they do not address his safety at home."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Home assessment identifies environmental hazards and guides targeted services before deciding on placement.** Care setting depends on impairment, finances, preferences, and safety, and moving can initially worsen confusion and agitation. Subacute decline over three weeks also warrants evaluation for depression after bereavement alongside home occupational therapy.\n"
+        "text": "**A safe living environment comes first, and many people with dementia can stay in their own home with added safety measures and home care services.** Moving to a supervised setting depends on the degree of impairment, social circumstances, comorbid illness and safety concerns.\n"
       },
       {
         "options": [
@@ -144324,7 +144331,7 @@
         ]
       },
       {
-        "text": "\nReference · Hazzard 8e, pp. 118, 904–906, 911, 916, 925. Harrison 22e, p. 200."
+        "text": "\nReference · Hazzard 8e, pp. 905, 911, 916."
       }
     ],
     "content_changed": true
@@ -226168,19 +226175,19 @@
     "id": "mcq-f2dca2721395c791023099bd",
     "sourceIndex": 3680,
     "kind": "practice",
-    "q": "A 78-year-old woman with moderate dementia is cared for at home by her married daughter, who works part-time. The daughter reports fatigue, feeling trapped, and poor sleep; her Zarit Burden Interview score is 54. Which assessment of caregiver risk and care planning best matches Hazzard?",
+    "q": "A 78-year-old woman with moderate dementia is cared for at home by her married daughter, who works part-time. The daughter reports fatigue, feeling trapped, and poor sleep; her Zarit Burden Interview score is 54. Which statement should guide the plan?",
     "o": [
-      "High caregiver burden rarely affects placement once daily home routines are established, so reassess at the next routine visit",
-      "Caregivers face higher rates of depression and health problems, and unrelieved burnout often leads to nursing home placement",
-      "Outside respite and adult day programs should be avoided in moderate dementia because new settings accelerate disorientation",
-      "Legal and financial care planning should be deferred until severe dementia so the caregiver is not overwhelmed during moderate disease"
+      "Burden rarely changes placement once routines are set, so recheck at the next visit",
+      "Caregivers have more depression and illness; respite helps delay a move into care",
+      "Respite and adult day programs are avoided in moderate dementia because they disorient",
+      "Legal and financial planning waits until severe dementia to spare the caregiver"
     ],
     "c": 1,
     "accepted": [
       1
     ],
     "t": "Hazzard",
-    "explanation": "**Unrelieved dementia caregiver burnout increases caregiver morbidity and drives nursing home placement.** Family caregivers experience elevated rates of depression, physical illness, and work disruption. Early legal planning, caregiver education, and respite care help keep patients at home longer.\n\n**A. Defer to routine reassessment.** Severe caregiver burnout strongly predicts institutional placement rather than remaining stable until routine follow-up.\n**B. Burnout risks and placement.** Caregivers suffer higher depression and illness, and unaddressed exhaustion accelerates institutionalization without respite (pp. 915–916).\n**C. Avoid outside respite programs.** Avoiding respite and adult day centers worsens caregiver exhaustion and shortens home care duration.\n**D. Defer legal and financial planning.** Deferring legal and financial planning until severe dementia forces crisis decisions after capacity fades.\n\nTrap: Caregiver exhaustion threatens home care directly, so high Zarit scores demand prompt respite.\n\nReference · Hazzard 8e, pp. 915–916. Harrison 22e, p. 3482.",
+    "explanation": "**Caregivers of people with dementia have more depression, work absence and health problems than those not caring for a family member.** Respite from family, home health agencies and adult day centers gives them time for their own health and may help the patient stay at home longer; when the social network cannot support care, placement may become necessary.\n\n**A. Recheck at the next visit.** The daughter's exhaustion threatens home care now; support should not wait.\n**B. More depression; respite delays a move.** This states the caregiver risk and the step that helps keep her mother at home longer.\n**C. Avoid respite and day programs.** Respite services and adult day centers give caregivers time to keep up their own health and social life.\n**D. Defer legal and financial planning.** These wishes are best settled while the patient still has decision-making capacity.\n\nReference · Hazzard 8e, pp. 915–916, 925, Table 60-5.",
     "ref": "Hazzard Ch 59 — DEMENTIA INCLUDING ALZHEIMER DISEASE",
     "images": [],
     "topic": 6,
@@ -226189,46 +226196,46 @@
     "chapterTitle": "Dementia Including Alzheimer Disease",
     "sourceType": "Hazzard practice",
     "sourceChecked": {
-      "release": "v552",
-      "route": "carbon-az-audit",
+      "release": "v670",
+      "route": "source-review",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed.",
-      "locator": "pp. 915–916",
+      "locator": "pp. 915–916; p. 925, Table 60-5",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-08T17:35:00+02:00"
+      "changedAt": "2026-12-12T22:18:10+02:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Defer to routine reassessment.** Severe caregiver burnout strongly predicts institutional placement rather than remaining stable until routine follow-up."
+          "body": ". Recheck at the next visit.** The daughter's exhaustion threatens home care now; support should not wait."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Burnout risks and placement.** Caregivers suffer higher depression and illness, and unaddressed exhaustion accelerates institutionalization without respite (pp. 915–916)."
+          "body": ". More depression; respite delays a move.** This states the caregiver risk and the step that helps keep her mother at home longer."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Avoid outside respite programs.** Avoiding respite and adult day centers worsens caregiver exhaustion and shortens home care duration."
+          "body": ". Avoid respite and day programs.** Respite services and adult day centers give caregivers time to keep up their own health and social life."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Defer legal and financial planning.** Deferring legal and financial planning until severe dementia forces crisis decisions after capacity fades."
+          "body": ". Defer legal and financial planning.** These wishes are best settled while the patient still has decision-making capacity."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Unrelieved dementia caregiver burnout increases caregiver morbidity and drives nursing home placement.** Family caregivers experience elevated rates of depression, physical illness, and work disruption. Early legal planning, caregiver education, and respite care help keep patients at home longer.\n"
+        "text": "**Caregivers of people with dementia have more depression, work absence and health problems than those not caring for a family member.** Respite from family, home health agencies and adult day centers gives them time for their own health and may help the patient stay at home longer; when the social network cannot support care, placement may become necessary.\n"
       },
       {
         "options": [
@@ -226251,10 +226258,7 @@
         ]
       },
       {
-        "text": "\nTrap: Caregiver exhaustion threatens home care directly, so high Zarit scores demand prompt respite."
-      },
-      {
-        "text": "\nReference · Hazzard 8e, pp. 915–916. Harrison 22e, p. 3482."
+        "text": "\nReference · Hazzard 8e, pp. 915–916, 925, Table 60-5."
       }
     ],
     "content_changed": true
@@ -245013,7 +245017,7 @@
       2
     ],
     "t": "Hazzard",
-    "explanation": "**Advancing age is the single most important and validated risk factor for Alzheimer disease.** Incidence and prevalence rise steeply after age 60, affecting 5% to 9% of older adults globally. Positive family history, head trauma, low education, and midlife vascular risks carry smaller contributions.\n\n**A. Low educational attainment.** Low educational attainment raises dementia risk modestly, likely reflecting lower cognitive reserve.\n**B. Traumatic brain injury.** Moderate or severe traumatic brain injury increases Alzheimer risk and may hasten onset.\n**C. Advancing chronological age.** Advancing age is the strongest validated risk factor for Alzheimer disease and overall dementia (p. 894).\n**D. Habitual physical inactivity.** Midlife physical inactivity raises Alzheimer risk modestly as one modifiable lifestyle factor.\n\nReference · Hazzard 8e, pp. 894, 896–897. Harrison 22e, pp. 194, 3478.",
+    "explanation": "**Age is the single most important and validated risk factor for Alzheimer disease.** Incidence and prevalence both rise with age: about 3% at 65–74, 17% at 75–84 and 32% at 85 and older.\n\n**A. Low education.** Low education carries a pooled relative risk of about 1.8, but how much it contributes to Alzheimer disease is not clear.\n**B. Traumatic brain injury.** Moderate or severe injury raises the risk (about twofold after moderate and fourfold after severe injury in veterans), but it is not the strongest factor.\n**C. Advancing age.** Age is the single most important validated risk factor.\n**D. Physical inactivity.** Midlife inactivity raises the risk (relative risk 1.82) but is not the strongest factor.\n\nReference · Hazzard 8e, pp. 894, 896–897.",
     "ref": "Hazzard 8e Ch 59 · p894",
     "images": [],
     "topic": 6,
@@ -245024,46 +245028,46 @@
     "source": "drill",
     "drillNumber": 1,
     "sourceChecked": {
-      "release": "v435",
-      "route": "section-I-recheck",
+      "release": "v670",
+      "route": "source-review",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed.",
-      "locator": "p. 894",
+      "locator": "p. 894; pp. 896–897",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-02"
+      "changedAt": "2026-12-12T22:18:10+02:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Low educational attainment.** Low educational attainment raises dementia risk modestly, likely reflecting lower cognitive reserve."
+          "body": ". Low education.** Low education carries a pooled relative risk of about 1.8, but how much it contributes to Alzheimer disease is not clear."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Traumatic brain injury.** Moderate or severe traumatic brain injury increases Alzheimer risk and may hasten onset."
+          "body": ". Traumatic brain injury.** Moderate or severe injury raises the risk (about twofold after moderate and fourfold after severe injury in veterans), but it is not the strongest factor."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Advancing chronological age.** Advancing age is the strongest validated risk factor for Alzheimer disease and overall dementia (p. 894)."
+          "body": ". Advancing age.** Age is the single most important validated risk factor."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Habitual physical inactivity.** Midlife physical inactivity raises Alzheimer risk modestly as one modifiable lifestyle factor."
+          "body": ". Physical inactivity.** Midlife inactivity raises the risk (relative risk 1.82) but is not the strongest factor."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Advancing age is the single most important and validated risk factor for Alzheimer disease.** Incidence and prevalence rise steeply after age 60, affecting 5% to 9% of older adults globally. Positive family history, head trauma, low education, and midlife vascular risks carry smaller contributions.\n"
+        "text": "**Age is the single most important and validated risk factor for Alzheimer disease.** Incidence and prevalence both rise with age: about 3% at 65–74, 17% at 75–84 and 32% at 85 and older.\n"
       },
       {
         "options": [
@@ -245086,7 +245090,7 @@
         ]
       },
       {
-        "text": "\nReference · Hazzard 8e, pp. 894, 896–897. Harrison 22e, pp. 194, 3478."
+        "text": "\nReference · Hazzard 8e, pp. 894, 896–897."
       }
     ]
   },
@@ -245094,19 +245098,19 @@
     "id": "mcq-5e4d7a03b9fecb19946ba0df",
     "sourceIndex": 4654,
     "kind": "practice",
-    "q": "Which statement about midlife obesity and physical inactivity as risk factors for late-life dementia is supported by Hazzard?",
+    "q": "Which statement about midlife obesity and physical inactivity as risk factors for late-life Alzheimer disease (AD) is correct?",
     "o": [
       "They are linked, yet each independently raises AD risk",
       "Inactivity raises AD risk through its effect on body weight",
       "Their effect on AD risk depends on carrying APOE ε4",
-      "They relate more closely to vascular dementia than to AD"
+      "They relate to vascular dementia but not to AD"
     ],
     "c": 0,
     "accepted": [
       0
     ],
     "t": "Hazzard",
-    "explanation": "**Midlife obesity and physical inactivity are linked, yet each independently raises late-life Alzheimer risk.** Midlife obesity carries a relative risk of 1.60, and physical inactivity carries a relative risk of 1.82. Modifiable midlife risk factors can be reduced regardless of a patient's APOE genotype.\n\n**A. Linked, yet each independently raises risk.** Although midlife obesity and inactivity often coexist, each independently raises Alzheimer disease risk (p. 896).\n**B. Inactivity acts only through weight.** Physical inactivity increases late-life Alzheimer risk independently rather than solely through body weight.\n**C. Effect depends on APOE ε4.** Modifiable vascular and lifestyle risks raise dementia risk irrespective of APOE ε4 status.\n**D. Tied more closely to vascular dementia.** Metabolic syndrome as a cluster relates more consistently to vascular dementia than Alzheimer disease.\n\nReference · Hazzard 8e, pp. 895–896. Livingston 2024, and care:",
+    "explanation": "**Midlife obesity (relative risk 1.60) and physical inactivity (relative risk 1.82) are interrelated, but each independently increases the risk of Alzheimer disease in late life.**\n\n**A. Linked but independent.** The two are interrelated, and each raises the risk on its own.\n**B. Through body weight.** Inactivity raises the risk independently, not only by way of weight.\n**C. Depends on APOE ε4.** The risk does not depend on APOE ε4; it is the cholesterol effect that is tied to the ε4 allele.\n**D. Vascular dementia only.** It is metabolic syndrome that relates more to vascular dementia; obesity and inactivity raise the risk of Alzheimer disease itself.\n\nReference · Hazzard 8e, p. 896.",
     "ref": "Hazzard 8e Ch 59 · p896",
     "images": [],
     "topic": 6,
@@ -245117,46 +245121,46 @@
     "source": "drill",
     "drillNumber": 4,
     "sourceChecked": {
-      "release": "v349",
-      "route": "study-review",
+      "release": "v670",
+      "route": "source-review",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed.",
       "locator": "p. 896",
       "outcome": "VERIFIED",
-      "changedAt": "2026-11-28T23:33:51+02:00"
+      "changedAt": "2026-12-12T22:18:10+02:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Linked, yet each independently raises risk.** Although midlife obesity and inactivity often coexist, each independently raises Alzheimer disease risk (p. 896)."
+          "body": ". Linked but independent.** The two are interrelated, and each raises the risk on its own."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Inactivity acts only through weight.** Physical inactivity increases late-life Alzheimer risk independently rather than solely through body weight."
+          "body": ". Through body weight.** Inactivity raises the risk independently, not only by way of weight."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Effect depends on APOE ε4.** Modifiable vascular and lifestyle risks raise dementia risk irrespective of APOE ε4 status."
+          "body": ". Depends on APOE ε4.** The risk does not depend on APOE ε4; it is the cholesterol effect that is tied to the ε4 allele."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Tied more closely to vascular dementia.** Metabolic syndrome as a cluster relates more consistently to vascular dementia than Alzheimer disease."
+          "body": ". Vascular dementia only.** It is metabolic syndrome that relates more to vascular dementia; obesity and inactivity raise the risk of Alzheimer disease itself."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Midlife obesity and physical inactivity are linked, yet each independently raises late-life Alzheimer risk.** Midlife obesity carries a relative risk of 1.60, and physical inactivity carries a relative risk of 1.82. Modifiable midlife risk factors can be reduced regardless of a patient's APOE genotype.\n"
+        "text": "**Midlife obesity (relative risk 1.60) and physical inactivity (relative risk 1.82) are interrelated, but each independently increases the risk of Alzheimer disease in late life.**\n"
       },
       {
         "options": [
@@ -245179,7 +245183,7 @@
         ]
       },
       {
-        "text": "\nReference · Hazzard 8e, pp. 895–896. Livingston 2024, and care:"
+        "text": "\nReference · Hazzard 8e, p. 896."
       }
     ],
     "content_changed": true
@@ -245188,7 +245192,7 @@
     "id": "mcq-dbd90022e93c4047eca6d61e",
     "sourceIndex": 4655,
     "kind": "practice",
-    "q": "In the estimate cited by Hazzard 8e (p. 896), roughly what proportion of Alzheimer disease cases worldwide might be attributable to potentially modifiable risk factors?",
+    "q": "Roughly what proportion of Alzheimer disease cases worldwide might be attributable to potentially modifiable risk factors?",
     "o": [
       "About 78%",
       "More than 95%",
@@ -245200,7 +245204,7 @@
       2
     ],
     "t": "Hazzard",
-    "explanation": "**Roughly one-third of Alzheimer disease cases worldwide relate to modifiable risk factors.** Earlier population estimates placed the attributable fraction around 28% to 33% after adjusting for overlap. Midlife cardiovascular and lifestyle risks drive late-life dementia in a dose-dependent manner.\n\n**A. About 78% of cases.** Roughly 78% is the share of familial Alzheimer mutations occurring in PSEN1. PSEN1 mutation frequency does not represent modifiable risk across all Alzheimer disease cases.\n**B. More than 95% of cases.** Over 95% describes the proportion of Alzheimer disease that is late-onset sporadic disease.\n**C. About 33% of cases.** Around one-third of global Alzheimer cases were attributed to modifiable risk factors (pp. 895–898). Newer Lancet estimates place all-cause dementia attributable to 14 modifiable risks near 45%.\n**D. About 1% to 5%.** Roughly 1% to 5% reflects the small share of familial early-onset Alzheimer disease.\n\nTrap: Every distractor represents a real Alzheimer statistic belonging to a different clinical category.",
+    "explanation": "**About a third of Alzheimer disease cases worldwide might be attributable to potentially modifiable risk factors, which makes them a target for prevention.** Several vascular risk factors at midlife raise the risk of late-life dementia in a dose-dependent way.\n\n**A. About 78%.** This is the share of familial Alzheimer disease mutations found in PSEN1.\n**B. More than 95%.** This is the share of all Alzheimer disease that is late-onset.\n**C. About 33%.** About a third of cases might be attributable to modifiable risk factors.\n**D. About 1%–5%.** This is the share of all Alzheimer disease that is familial.\n\nReference · Hazzard 8e, pp. 896–898.",
     "ref": "Hazzard 8e Ch 59 · p896",
     "images": [],
     "topic": 6,
@@ -245215,34 +245219,34 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". About 78% of cases.** Roughly 78% is the share of familial Alzheimer mutations occurring in PSEN1. PSEN1 mutation frequency does not represent modifiable risk across all Alzheimer disease cases."
+          "body": ". About 78%.** This is the share of familial Alzheimer disease mutations found in PSEN1."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". More than 95% of cases.** Over 95% describes the proportion of Alzheimer disease that is late-onset sporadic disease."
+          "body": ". More than 95%.** This is the share of all Alzheimer disease that is late-onset."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". About 33% of cases.** Around one-third of global Alzheimer cases were attributed to modifiable risk factors (pp. 895–898). Newer Lancet estimates place all-cause dementia attributable to 14 modifiable risks near 45%."
+          "body": ". About 33%.** About a third of cases might be attributable to modifiable risk factors."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". About 1% to 5%.** Roughly 1% to 5% reflects the small share of familial early-onset Alzheimer disease."
+          "body": ". About 1%–5%.** This is the share of all Alzheimer disease that is familial."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Roughly one-third of Alzheimer disease cases worldwide relate to modifiable risk factors.** Earlier population estimates placed the attributable fraction around 28% to 33% after adjusting for overlap. Midlife cardiovascular and lifestyle risks drive late-life dementia in a dose-dependent manner.\n"
+        "text": "**About a third of Alzheimer disease cases worldwide might be attributable to potentially modifiable risk factors, which makes them a target for prevention.** Several vascular risk factors at midlife raise the risk of late-life dementia in a dose-dependent way.\n"
       },
       {
         "options": [
@@ -245265,16 +245269,16 @@
         ]
       },
       {
-        "text": "\nTrap: Every distractor represents a real Alzheimer statistic belonging to a different clinical category."
+        "text": "\nReference · Hazzard 8e, pp. 896–898."
       }
     ],
     "sourceChecked": {
-      "release": "v365",
-      "route": "full-treatment-r1",
+      "release": "v670",
+      "route": "source-review",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed.",
-      "locator": "pp. 895–898",
+      "locator": "p. 896; pp. 897–898",
       "outcome": "VERIFIED",
-      "changedAt": "2026-11-30T02:00:00+00:00"
+      "changedAt": "2026-12-12T22:18:10+02:00"
     },
     "content_changed": true
   },
@@ -245294,7 +245298,7 @@
       0
     ],
     "t": "Hazzard",
-    "explanation": "**PSEN1 accounts for roughly 78% of known familial Alzheimer disease mutations.** APP contributes about 18% and PSEN2 contributes about 4% of identified mutations. PSEN1 encodes part of gamma-secretase and causes the earliest onset around age 45.\n\n**A. PSEN1 gene.** PSEN1 harbors roughly 200 mutations representing 78% of familial Alzheimer cases (pp. 897–898). Presenilin-1 forms part of the gamma-secretase complex that cleaves amyloid precursor protein.\n**B. APP gene.** APP mutations represent about 18% of familial Alzheimer disease rather than the majority.\n**C. PSEN2 gene.** PSEN2 mutations account for only about 4% of familial Alzheimer disease cases. PSEN2 disease typically presents later than PSEN1 with a mean onset near 53.\n**D. MAPT gene.** MAPT mutations cause familial frontotemporal dementia with parkinsonism instead of Alzheimer disease.\n\nReference · Hazzard 8e, pp. 897–900. Harrison 22e, p. 3479.",
+    "explanation": "**Familial Alzheimer disease, 1%–5% of all cases, is linked to APP, PSEN1 and PSEN2.** Most mutations (about 200) are in PSEN1, which accounts for 78% of familial Alzheimer disease mutations.\n\n**A. PSEN1.** PSEN1 holds most familial Alzheimer disease mutations.\n**B. APP.** APP mutations account for about 18% of younger-onset autosomal dominant cases.\n**C. PSEN2.** PSEN2 accounts for about 4%.\n**D. MAPT.** The tau gene causes familial frontotemporal dementia with parkinsonism, not familial Alzheimer disease.\n\nReference · Hazzard 8e, pp. 897–898, 990.",
     "ref": "Hazzard 8e Ch 59 · p897",
     "images": [],
     "topic": 6,
@@ -245309,34 +245313,34 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". PSEN1 gene.** PSEN1 harbors roughly 200 mutations representing 78% of familial Alzheimer cases (pp. 897–898). Presenilin-1 forms part of the gamma-secretase complex that cleaves amyloid precursor protein."
+          "body": ". PSEN1.** PSEN1 holds most familial Alzheimer disease mutations."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". APP gene.** APP mutations represent about 18% of familial Alzheimer disease rather than the majority."
+          "body": ". APP.** APP mutations account for about 18% of younger-onset autosomal dominant cases."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". PSEN2 gene.** PSEN2 mutations account for only about 4% of familial Alzheimer disease cases. PSEN2 disease typically presents later than PSEN1 with a mean onset near 53."
+          "body": ". PSEN2.** PSEN2 accounts for about 4%."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". MAPT gene.** MAPT mutations cause familial frontotemporal dementia with parkinsonism instead of Alzheimer disease."
+          "body": ". MAPT.** The tau gene causes familial frontotemporal dementia with parkinsonism, not familial Alzheimer disease."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**PSEN1 accounts for roughly 78% of known familial Alzheimer disease mutations.** APP contributes about 18% and PSEN2 contributes about 4% of identified mutations. PSEN1 encodes part of gamma-secretase and causes the earliest onset around age 45.\n"
+        "text": "**Familial Alzheimer disease, 1%–5% of all cases, is linked to APP, PSEN1 and PSEN2.** Most mutations (about 200) are in PSEN1, which accounts for 78% of familial Alzheimer disease mutations.\n"
       },
       {
         "options": [
@@ -245359,23 +245363,23 @@
         ]
       },
       {
-        "text": "\nReference · Hazzard 8e, pp. 897–900. Harrison 22e, p. 3479."
+        "text": "\nReference · Hazzard 8e, pp. 897–898, 990."
       }
     ],
     "sourceChecked": {
-      "release": "v393",
-      "route": "g4-audit",
+      "release": "v670",
+      "route": "source-review",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed.",
-      "locator": "pp. 897–898",
+      "locator": "pp. 897–898; p. 990",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-02"
+      "changedAt": "2026-12-12T22:18:10+02:00"
     }
   },
   {
     "id": "mcq-0ae873b6b487cff2c570ddef",
     "sourceIndex": 4657,
     "kind": "practice",
-    "q": "In Hazzard's discussion of the 2018 NIA-AA research framework, how should participants be selected for trials of disease-modifying Alzheimer disease (AD) treatment?",
+    "q": "Under the 2018 NIA-AA research framework, how should participants be selected for trials of disease-modifying Alzheimer disease (AD) treatment?",
     "o": [
       "By a typical amnestic syndrome confirmed by an informant",
       "By amyloid positivity alone, as the earliest pathological change",
@@ -245387,7 +245391,7 @@
       2
     ],
     "t": "Hazzard",
-    "explanation": "**The 2018 NIA-AA framework defines Alzheimer disease biologically using amyloid and tau biomarkers.** Because 10% to 30% of clinically diagnosed patients lack Alzheimer pathology at autopsy, disease-modifying trials require biological confirmation. Amyloid appears earliest but requires accompanying tau pathology for full biological confirmation.\n\n**A. Informant-confirmed amnestic syndrome.** Clinical amnestic criteria lack specificity because up to 30% of patients lack Alzheimer pathology.\n**B. Amyloid positivity alone.** Amyloid positivity alone indicates an early Alzheimer continuum stage without full biological disease confirmation.\n**C. Amyloid and tau confirmation.** Requiring both amyloid and tau biomarkers confirms true Alzheimer pathology before trial enrollment (pp. 908–909).\n**D. Neurodegeneration severity markers.** Neurodegeneration markers like MRI atrophy are nonspecific and stage severity across many brain disorders.\n\nTrap: Amyloid positivity alone marks an early continuum stage rather than confirmed Alzheimer disease.",
+    "explanation": "**The 2018 NIA-AA research framework defines Alzheimer disease by its biology: in the AT(N) system it requires both amyloid (A) and tau (T).** Enrolling participants with biologically confirmed Alzheimer disease is critical for testing disease-modifying therapy.\n\n**A. Typical amnestic syndrome.** The framework moved away from the clinical picture, which is not specific; 10%–30% of clinically diagnosed people lack the hallmark pathology at autopsy.\n**B. Amyloid alone.** Amyloid is the first change, but alone it marks only an early stage of the Alzheimer continuum; it is necessary but not sufficient.\n**C. Amyloid and tau.** Biological confirmation with both A and T defines Alzheimer disease in the framework.\n**D. Neurodegeneration markers.** Neurodegeneration (N) is in parentheses because it is not specific to Alzheimer disease; it reflects severity.\n\nReference · Hazzard 8e, pp. 908–909.",
     "ref": "Hazzard 8e Ch 59 · p908",
     "images": [],
     "topic": 6,
@@ -245398,46 +245402,46 @@
     "source": "drill",
     "drillNumber": 7,
     "sourceChecked": {
-      "release": "v349",
-      "route": "study-review",
+      "release": "v670",
+      "route": "source-review",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed.",
-      "locator": "pp. 908–909 (Updated NIA-AA Research Framework)",
+      "locator": "pp. 908–909",
       "outcome": "VERIFIED",
-      "changedAt": "2026-11-28T23:33:51+02:00"
+      "changedAt": "2026-12-12T22:18:10+02:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Informant-confirmed amnestic syndrome.** Clinical amnestic criteria lack specificity because up to 30% of patients lack Alzheimer pathology."
+          "body": ". Typical amnestic syndrome.** The framework moved away from the clinical picture, which is not specific; 10%–30% of clinically diagnosed people lack the hallmark pathology at autopsy."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Amyloid positivity alone.** Amyloid positivity alone indicates an early Alzheimer continuum stage without full biological disease confirmation."
+          "body": ". Amyloid alone.** Amyloid is the first change, but alone it marks only an early stage of the Alzheimer continuum; it is necessary but not sufficient."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Amyloid and tau confirmation.** Requiring both amyloid and tau biomarkers confirms true Alzheimer pathology before trial enrollment (pp. 908–909)."
+          "body": ". Amyloid and tau.** Biological confirmation with both A and T defines Alzheimer disease in the framework."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Neurodegeneration severity markers.** Neurodegeneration markers like MRI atrophy are nonspecific and stage severity across many brain disorders."
+          "body": ". Neurodegeneration markers.** Neurodegeneration (N) is in parentheses because it is not specific to Alzheimer disease; it reflects severity."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**The 2018 NIA-AA framework defines Alzheimer disease biologically using amyloid and tau biomarkers.** Because 10% to 30% of clinically diagnosed patients lack Alzheimer pathology at autopsy, disease-modifying trials require biological confirmation. Amyloid appears earliest but requires accompanying tau pathology for full biological confirmation.\n"
+        "text": "**The 2018 NIA-AA research framework defines Alzheimer disease by its biology: in the AT(N) system it requires both amyloid (A) and tau (T).** Enrolling participants with biologically confirmed Alzheimer disease is critical for testing disease-modifying therapy.\n"
       },
       {
         "options": [
@@ -245460,7 +245464,7 @@
         ]
       },
       {
-        "text": "\nTrap: Amyloid positivity alone marks an early continuum stage rather than confirmed Alzheimer disease."
+        "text": "\nReference · Hazzard 8e, pp. 908–909."
       }
     ],
     "content_changed": true
@@ -245469,7 +245473,7 @@
     "id": "mcq-26e303047c1894da49ab7cca",
     "sourceIndex": 4658,
     "kind": "practice",
-    "q": "When counseling a family about symptomatic medication for Alzheimer disease, which statement best reflects the evidence described in Hazzard?",
+    "q": "When counseling a family about symptomatic medication for Alzheimer disease, which statement is correct?",
     "o": [
       "In mild cognitive impairment, acetylcholinesterase inhibitors delay progression to Alzheimer dementia.",
       "In early Alzheimer disease, memantine has sufficient evidence to recommend routine treatment.",
@@ -245481,7 +245485,7 @@
       2
     ],
     "t": "Hazzard",
-    "explanation": "**Cholinesterase inhibitors aim for clinical stability or slower decline rather than major cognitive improvement.** While 18% to 48% of patients show modest cognitive gains, most experience a plateau or slowed progression. Clinicians weigh this modest expected benefit against medication costs and potential adverse effects.\n\n**A. Cholinesterase inhibitors delay MCI progression.** Cholinesterase inhibitors have not been shown to delay progression from mild cognitive impairment.\n**B. Memantine recommended in early disease.** Memantine lacks sufficient evidence to recommend routine use in mild Alzheimer disease.\n**C. Stability or slower decline in dementia.** Families should expect symptom stabilization or slower decline in established Alzheimer dementia (p. 911). Slower progression may also preserve quality of life and reduce caregiver burden.\n**D. Combination superior in moderate-to-severe disease.** Combined cholinesterase inhibitor and memantine therapy lacks consistent superiority over monotherapy. Studies show mixed results for cognitive, functional, and nursing home outcomes.\n\nReference · Hazzard 8e, pp. 910–911. Harrison 22e, pp. 199, 3480.",
+    "explanation": "**Acetylcholinesterase inhibitors improve cognition in 18%–48% of people, but most do not improve; they reach a plateau or a slower decline.** They are recommended for people who already have dementia, because they have not been shown to delay progression from mild cognitive impairment.\n\n**A. Delay MCI progression.** Acetylcholinesterase inhibitors have not been shown to delay progression from mild cognitive impairment to Alzheimer disease.\n**B. Memantine in early disease.** More studies are needed before memantine can be recommended for earlier stages.\n**C. Stability or slower decline.** In established dementia the expected benefit is a plateau or slower decline.\n**D. Combination is better.** In moderate-to-severe disease, combining the two drug classes has not been shown to be superior to either alone.\n\nReference · Hazzard 8e, p. 911.",
     "ref": "Hazzard 8e Ch 59 · p911",
     "images": [],
     "topic": 6,
@@ -245492,46 +245496,46 @@
     "source": "drill",
     "drillNumber": 9,
     "sourceChecked": {
-      "release": "v435",
-      "route": "section-I-recheck",
+      "release": "v670",
+      "route": "source-review",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed.",
       "locator": "p. 911",
       "outcome": "VERIFIED",
-      "changedAt": "2026-10-10T18:59:20.876573+03:00"
+      "changedAt": "2026-12-12T22:18:10+02:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Cholinesterase inhibitors delay MCI progression.** Cholinesterase inhibitors have not been shown to delay progression from mild cognitive impairment."
+          "body": ". Delay MCI progression.** Acetylcholinesterase inhibitors have not been shown to delay progression from mild cognitive impairment to Alzheimer disease."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Memantine recommended in early disease.** Memantine lacks sufficient evidence to recommend routine use in mild Alzheimer disease."
+          "body": ". Memantine in early disease.** More studies are needed before memantine can be recommended for earlier stages."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Stability or slower decline in dementia.** Families should expect symptom stabilization or slower decline in established Alzheimer dementia (p. 911). Slower progression may also preserve quality of life and reduce caregiver burden."
+          "body": ". Stability or slower decline.** In established dementia the expected benefit is a plateau or slower decline."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Combination superior in moderate-to-severe disease.** Combined cholinesterase inhibitor and memantine therapy lacks consistent superiority over monotherapy. Studies show mixed results for cognitive, functional, and nursing home outcomes."
+          "body": ". Combination is better.** In moderate-to-severe disease, combining the two drug classes has not been shown to be superior to either alone."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Cholinesterase inhibitors aim for clinical stability or slower decline rather than major cognitive improvement.** While 18% to 48% of patients show modest cognitive gains, most experience a plateau or slowed progression. Clinicians weigh this modest expected benefit against medication costs and potential adverse effects.\n"
+        "text": "**Acetylcholinesterase inhibitors improve cognition in 18%–48% of people, but most do not improve; they reach a plateau or a slower decline.** They are recommended for people who already have dementia, because they have not been shown to delay progression from mild cognitive impairment.\n"
       },
       {
         "options": [
@@ -245554,27 +245558,28 @@
         ]
       },
       {
-        "text": "\nReference · Hazzard 8e, pp. 910–911. Harrison 22e, pp. 199, 3480."
+        "text": "\nReference · Hazzard 8e, p. 911."
       }
-    ]
+    ],
+    "content_changed": true
   },
   {
     "id": "mcq-403e694b6080f71c890858b4",
     "sourceIndex": 4659,
     "kind": "practice",
-    "q": "Which patient group matches the FDA-approved indication for memantine (Namenda) stated in Hazzard 8e?",
+    "q": "Which patient falls within the FDA-approved indication for memantine (Namenda)?",
     "o": [
-      "Patients diagnosed with Alzheimer disease of any severity",
-      "Patients diagnosed with moderate to severe Alzheimer disease",
-      "Patients diagnosed with the mild cognitive impairment syndrome",
-      "Patients diagnosed with Alzheimer disease of mild severity"
+      "A 78-year-old with mild cognitive impairment due to Alzheimer disease",
+      "An 84-year-old with moderate-to-severe Alzheimer dementia",
+      "A 70-year-old with subjective decline and normal testing",
+      "A 72-year-old with mild Alzheimer dementia"
     ],
     "c": 1,
     "accepted": [
       1
     ],
     "t": "Hazzard",
-    "explanation": "**Memantine is approved specifically for moderate-to-severe Alzheimer disease and not for mild disease.** As an uncompetitive NMDA-receptor antagonist, memantine improves cognition, daily function, and behavior in advanced stages. Further studies are needed before recommending memantine for earlier stages of cognitive decline.\n\n**A. Alzheimer disease of any severity.** Memantine lacks approval for all severities because mild disease is excluded from its label.\n**B. Moderate-to-severe Alzheimer disease.** Moderate-to-severe Alzheimer disease is the approved indication for memantine monotherapy or combination treatment (p. 911).\n**C. Mild cognitive impairment syndrome.** Mild cognitive impairment does not meet dementia criteria and lacks proven memantine benefit.\n**D. Mild Alzheimer disease.** Memantine is not approved for mild Alzheimer disease. Treatment usually begins with a cholinesterase inhibitor, adding memantine once disease reaches the moderate stage.\n\nReference · Hazzard 8e, pp. 896, 911. Harrison 22e, p. 3480.",
+    "explanation": "**Memantine is FDA approved for moderate-to-severe Alzheimer disease.** It is not yet recommended for earlier stages.\n\n**A. Mild cognitive impairment.** There is no approved medication for mild cognitive impairment.\n**B. Moderate-to-severe dementia.** This is the approved indication.\n**C. Subjective decline.** Normal testing means there is no dementia to treat.\n**D. Mild dementia.** More studies are needed before memantine is recommended at this earlier stage.\n\nReference · Hazzard 8e, pp. 911, 915.",
     "ref": "Hazzard 8e Ch 59 · p911",
     "images": [],
     "topic": 6,
@@ -245585,46 +245590,46 @@
     "source": "drill",
     "drillNumber": 10,
     "sourceChecked": {
-      "release": "v435",
-      "route": "section-I-recheck",
+      "release": "v670",
+      "route": "source-review",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed.",
       "locator": "p. 911",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-02"
+      "changedAt": "2026-12-12T22:18:10+02:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Alzheimer disease of any severity.** Memantine lacks approval for all severities because mild disease is excluded from its label."
+          "body": ". Mild cognitive impairment.** There is no approved medication for mild cognitive impairment."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Moderate-to-severe Alzheimer disease.** Moderate-to-severe Alzheimer disease is the approved indication for memantine monotherapy or combination treatment (p. 911)."
+          "body": ". Moderate-to-severe dementia.** This is the approved indication."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Mild cognitive impairment syndrome.** Mild cognitive impairment does not meet dementia criteria and lacks proven memantine benefit."
+          "body": ". Subjective decline.** Normal testing means there is no dementia to treat."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Mild Alzheimer disease.** Memantine is not approved for mild Alzheimer disease. Treatment usually begins with a cholinesterase inhibitor, adding memantine once disease reaches the moderate stage."
+          "body": ". Mild dementia.** More studies are needed before memantine is recommended at this earlier stage."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Memantine is approved specifically for moderate-to-severe Alzheimer disease and not for mild disease.** As an uncompetitive NMDA-receptor antagonist, memantine improves cognition, daily function, and behavior in advanced stages. Further studies are needed before recommending memantine for earlier stages of cognitive decline.\n"
+        "text": "**Memantine is FDA approved for moderate-to-severe Alzheimer disease.** It is not yet recommended for earlier stages.\n"
       },
       {
         "options": [
@@ -245647,9 +245652,10 @@
         ]
       },
       {
-        "text": "\nReference · Hazzard 8e, pp. 896, 911. Harrison 22e, p. 3480."
+        "text": "\nReference · Hazzard 8e, pp. 911, 915."
       }
-    ]
+    ],
+    "content_changed": true
   },
   {
     "id": "mcq-33556e3a482db3d663e9bde5",
@@ -245659,7 +245665,7 @@
     "o": [
       "Progressive executive dysfunction",
       "Progressive visuospatial impairment",
-      "Progressive loss of recent-event memory",
+      "Progressive recent-memory loss",
       "Progressive language impairment"
     ],
     "c": 2,
@@ -245667,7 +245673,7 @@
       2
     ],
     "t": "Hazzard",
-    "explanation": "**Alzheimer disease most commonly presents with slowly progressive loss of memory for recent events.** Nearly 75% of patients begin with amnestic symptoms like repeating questions or misplacing items. Nonamnestic presentations affecting language, vision, or executive function occur less often and are frequently misdiagnosed.\n\n**A. Progressive executive dysfunction.** Early executive dysfunction represents a less common nonamnestic variant of Alzheimer disease. Patients with this variant struggle first with reasoning, judgment, and complex tasks.\n**B. Progressive visuospatial impairment.** Early visuospatial impairment is a nonamnestic presentation seen less frequently than memory loss.\n**C. Loss of recent-event memory.** Progressive loss of recent-event memory is the classic amnestic onset of Alzheimer disease (p. 900).\n**D. Progressive language impairment.** Early word-finding difficulty forms a nonamnestic language variant rather than the typical onset.\n\nReference · Hazzard 8e, pp. 895, 900–901, Table 59-1. Harrison 22e, pp. 195, 3475.",
+    "explanation": "**The most common onset of Alzheimer disease is amnestic: slowly progressive loss of memory for recent events, such as conversations, dates and appointments.** Nonamnestic presentations with early language, visuospatial or executive problems are also common but are recognized less often.\n\n**A. Executive dysfunction.** This is a nonamnestic presentation, less common than memory loss.\n**B. Visuospatial impairment.** This is a nonamnestic presentation, less common than memory loss.\n**C. Recent-event memory loss.** This amnestic onset is the most common presentation.\n**D. Language impairment.** This is a nonamnestic presentation, often with word-finding problems.\n\nReference · Hazzard 8e, p. 900.",
     "ref": "Hazzard 8e Ch 59 · p900",
     "images": [],
     "topic": 6,
@@ -245678,46 +245684,46 @@
     "source": "drill",
     "drillNumber": 15,
     "sourceChecked": {
-      "release": "v435",
-      "route": "section-I-recheck",
+      "release": "v670",
+      "route": "source-review",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed.",
       "locator": "p. 900",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-02"
+      "changedAt": "2026-12-12T22:18:10+02:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Progressive executive dysfunction.** Early executive dysfunction represents a less common nonamnestic variant of Alzheimer disease. Patients with this variant struggle first with reasoning, judgment, and complex tasks."
+          "body": ". Executive dysfunction.** This is a nonamnestic presentation, less common than memory loss."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Progressive visuospatial impairment.** Early visuospatial impairment is a nonamnestic presentation seen less frequently than memory loss."
+          "body": ". Visuospatial impairment.** This is a nonamnestic presentation, less common than memory loss."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Loss of recent-event memory.** Progressive loss of recent-event memory is the classic amnestic onset of Alzheimer disease (p. 900)."
+          "body": ". Recent-event memory loss.** This amnestic onset is the most common presentation."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Progressive language impairment.** Early word-finding difficulty forms a nonamnestic language variant rather than the typical onset."
+          "body": ". Language impairment.** This is a nonamnestic presentation, often with word-finding problems."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Alzheimer disease most commonly presents with slowly progressive loss of memory for recent events.** Nearly 75% of patients begin with amnestic symptoms like repeating questions or misplacing items. Nonamnestic presentations affecting language, vision, or executive function occur less often and are frequently misdiagnosed.\n"
+        "text": "**The most common onset of Alzheimer disease is amnestic: slowly progressive loss of memory for recent events, such as conversations, dates and appointments.** Nonamnestic presentations with early language, visuospatial or executive problems are also common but are recognized less often.\n"
       },
       {
         "options": [
@@ -245740,9 +245746,10 @@
         ]
       },
       {
-        "text": "\nReference · Hazzard 8e, pp. 895, 900–901, Table 59-1. Harrison 22e, pp. 195, 3475."
+        "text": "\nReference · Hazzard 8e, p. 900."
       }
-    ]
+    ],
+    "content_changed": true
   },
   {
     "id": "mcq-0fab0a62ed2d40cd490ed1da",
