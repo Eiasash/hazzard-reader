@@ -32,22 +32,30 @@
     inset-inline-end:calc(var(--column-end) + var(--app-gutter) - var(--passage-trigger-width) - 8px);
     max-inline-size:var(--passage-trigger-width);
   }
+  /* A question and its Book passage share the one reading area (--app-column): the question keeps a comfortable
+     measure, the passage takes the rest. Hidden, the passage leaves the whole area to the question and its
+     Related passage tab stands in the end gutter. */
   #mcqViewport {
-    --companion-width:clamp(180px,var(--preferred-companion,min(21vw,340px)),35vw);
+    --question-measure:640px;
+    --companion-width:clamp(180px,var(--preferred-companion,min(21vw,340px)),calc(var(--app-column) - 3 * var(--app-gutter) - var(--question-measure)));
     --column-inset:max(0px,calc((100% - var(--app-column)) / 2));
+    /* Room at the end for the 44 px tab, the same before and after answering, so the question never changes width. */
+    --column-end:max(var(--column-inset),calc(48px - var(--app-gutter)));
   }
   #mcqViewport:has(>.companion-slot>#chapterCompanion:not([hidden])) {
     --column-end:calc(var(--column-inset) + var(--companion-width) + var(--app-gutter));
   }
-  #mcqViewport:has(>.companion-slot>#companionReopen:not([hidden])) {
-    --column-end:calc(var(--column-inset) + var(--passage-trigger-width) + var(--app-gutter));
-  }
-  #mcqViewport>.companion-slot>:not([hidden]) {
+  #mcqViewport>.companion-slot>#chapterCompanion:not([hidden]) {
     inset-inline-end:calc(var(--column-inset) + var(--app-gutter));
   }
-  #mcqViewport>.companion-slot>#companionReopen {
-    max-inline-size:var(--passage-trigger-width);
+  /* Physical sides: a vertical tab resolves logical ones against its own writing mode. */
+  #mcqViewport>.companion-slot>#companionReopen:not([hidden]) {
+    --tab-edge:calc(max(var(--column-inset),calc(48px - var(--app-gutter))) + var(--app-gutter) - 48px);
+    inset:0 var(--tab-edge) auto auto;
+    writing-mode:vertical-rl;white-space:nowrap;justify-content:center;min-width:0;min-height:44px;
+    padding:12px 0;max-width:none;border-radius:999px;font-size:var(--type-small);
   }
+  [dir=rtl] #mcqViewport>.companion-slot>#companionReopen:not([hidden]) {inset:0 auto auto var(--tab-edge)}
   #chapterHeader { min-height:52px; padding-inline:12px; gap:6px; }
   #chapterHeader button, #chapterHeader .chapter-switch button {
     min-height:48px; font-size:var(--type-control);
