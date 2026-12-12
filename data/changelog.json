@@ -2,6 +2,13 @@
   "schema": 1,
   "releases": [
     {
+      "version": "v657",
+      "date": "2026-12-12",
+      "changes": [
+        "Page cites no longer cut the words after them (8th TNM, P2Y12); every page in a Sources line is a link, with no gaps in the line; the picture guide matches the current screens."
+      ]
+    },
+    {
       "version": "v656",
       "date": "2026-12-12",
       "changes": [

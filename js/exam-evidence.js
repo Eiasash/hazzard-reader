@@ -513,9 +513,9 @@ window.HazzardEvidence = (() => {
       for(const paragraph of copy.querySelectorAll('p,li')){
         if(paragraph.closest('[data-reader-metadata]')||!byPage.size)continue;
         const picked=new Map();
-        for(const ref of paragraph.textContent.matchAll(/\b(?:pp?|pages?)\.?\s*(\d{1,4})(?:\s*[-–—]\s*(\d{1,4}))?((?:\s*,\s*\d{1,4}(?:\s*[-–—]\s*\d{1,4})?)*)/gi)){
-          for(const span of [ref[1]+(ref[2]?'-'+ref[2]:''),...ref[3].split(',').filter(Boolean)]){
-            const [first,last=first]=span.trim().split(/\s*[-–—]\s*/).map(Number);
+        for(const ref of paragraph.textContent.matchAll(new RegExp(String.raw`\b(?:pp?|pages?)\.?\s*(`+HazzardChapterContent.PAGE_LIST+')','giu'))){
+          for(const span of ref[1].split(',')){
+            const [first,last=first]=span.trim().split(/\s*[-–—−]\s*/).map(Number);
             for(const [page,entries] of byPage){
               if(page<first||page>last||seen.has(page))continue;
               seen.add(page);
@@ -766,7 +766,8 @@ window.HazzardEvidence = (() => {
     for(let i=0;i<segments.length;i++){
       const part=segments[i].text.trim();
       if(i===0){kept.push(part);continue;}
-      if(HAZZARD_CONTINUATION_RE.test(part)&&!NON_HAZZARD_SOURCE_RE.test(part))kept.push(part);
+      // The sitting's "(exam ref: AGS ...)" aside names the exam list, not the clause's source.
+      if(HAZZARD_CONTINUATION_RE.test(part)&&!NON_HAZZARD_SOURCE_RE.test(part.replace(/\(exam ref:[^()]*\)/giu,' ')))kept.push(part);
       else break;
     }
     const clause=kept.join(' ; ');
@@ -783,7 +784,7 @@ window.HazzardEvidence = (() => {
     }
     const stripped=clause.replace(/\b(?:Tables?|Fig(?:ure)?s?\.?|Box|Ch(?:apter)?\.?|\u05e4\u05e8\u05e7|\u05d8\u05d1\u05dc\u05d4|\u05d0\u05d9\u05d5\u05e8)\s*\d+(?:\s*[-–]\s*\d+[a-z]?)?(?:\s*(?:,|and|&)\s*\d+(?:\s*[-–]\s*\d+[a-z]?))*/gi,' ');
     const ranges=[],pageSet=new Set();
-    const pageListRe=/(?:\bpp?\.?\s*(?=\d)|\bpages?\s+(?=\d)|\u05e2\u05de[\u05f3']?\s*(?=\d)|\u05e2\u05de\u05d5\u05d3(?:\u05d9\u05dd)?\s+(?=\d))([\d\s,\u2013-]+(?:\s+and\s+\d+(?:\s*[\u2013-]\s*\d+)?)?)/giu;
+    const pageListRe=new RegExp(String.raw`(?:\bpp?\.?\s*(?=\d)|\bpages?\s+(?=\d)|\u05e2\u05de[\u05f3']?\s*(?=\d)|\u05e2\u05de\u05d5\u05d3(?:\u05d9\u05dd)?\s+(?=\d))((?:`+HazzardChapterContent.PAGE_LIST+String.raw`)(?:\s+and\s+\d+(?:\s*[\u2013-]\s*\d+)?)?)`,'giu');
     const chapterFor=p=>{const entry=tocChapters.find(c=>Number(c.start)<=p&&p<=Number(c.end));return entry?String(entry.chapter):null;};
     for(const m of stripped.matchAll(pageListRe)){
       for(const seg of m[1].split(/,|\band\b/i)){
