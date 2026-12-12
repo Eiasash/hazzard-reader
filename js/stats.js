@@ -83,14 +83,24 @@ window.HazzardStats=(()=>{
     const ready=s.answers.ok&&s.review.ok&&s.bad.ok&&s.settings.ok;
     const eligible=q=>!q.retired&&!M().retired(q.id)&&!s.bad.value?.[q.id]?.bad&&!(q.kind!=='past'&&!s.settings.value?.includeStandout&&M().standoutHidden(q.id));
     const all=[...new Map(data.all.map(q=>[M().currentId(q.id),{...q,id:M().currentId(q.id)}])).values()];
+    // A rewording restarts a question's first try only for answers given after it: an answer from before it still
+    // counts (HazzardMCQ.answered) with the right or wrong recorded at the time (the attempt log; the reworded options
+    // may be in another order).
     const changedAt=q=>{
-      const at=changes.get(q.id);
-      return q.content_changed&&!HazzardChanged.wordingOnly(q.id,at)?at:undefined;
+      const at=changes.get(q.id),a=s.answers.value?.[q.id];
+      return q.content_changed&&!HazzardChanged.wordingOnly(q.id,at)&&!(a?.checked===true&&a.at<at)?at:undefined;
     };
-    const questions=all.filter(eligible).filter(q=>{const a=s.answers.value?.[q.id],c=changedAt(q);return !c||a?.checked!==true||!Number.isInteger(a.selected)||a.at>=c;});
+    const standing=q=>{
+      const raw=s.answers.value?.[q.id],a=HazzardChanged.priorAnswer(q,raw);
+      if(!a?.olderVersion)return a;
+      const last=(s.log.ok?s.log.value?.[q.id]||[]:[]).filter(e=>e[4]==='answer'&&!e[5]).at(-1);
+      return {...raw,checked:true,right:last?last[1]==='c':q.accepted.includes(raw.selected)};
+    };
+    const rightNow=(q,a)=>a?.right??q.accepted.includes(a?.selected);
+    const questions=all.filter(eligible);
     const answered=q=>M().answered(q,s.answers.value?.[q.id]);
     const clean=q=>{
-      const a=HazzardChanged.priorAnswer(q,s.answers.value[q.id]),r=s.review.value[q.id],changed=changedAt(q);
+      const a=standing(q),r=s.review.value[q.id],changed=changedAt(q);
       if(!a?.checked)return false;
       const rawEvents=s.log.ok?(s.log.value?.[q.id]||[]):[];
       if(!changed){
@@ -101,7 +111,7 @@ window.HazzardStats=(()=>{
           const unsureOnFirst=events.slice(0,nextIdx<0?events.length:nextIdx).some(e=>e[4]==='unsure');
           return events[firstIdx][1]==='c'&&!unsureOnFirst;
         }
-        if(!q.accepted.includes(a.selected))return false;
+        if(!rightNow(q,a))return false;
         if(!r?.unsure&&!r?.active&&!(r?.step>0))return true;
         if(!r?.unsure&&Number.isFinite(a.at)&&r?.at>a.at+60000&&events.length>0&&events.every(e=>e[2]===0&&e[0]*60000>=a.at))return true;
         return false;
@@ -122,7 +132,7 @@ window.HazzardStats=(()=>{
     };
     const live=new Set(questions.map(q=>q.id));
     // The one count every screen shows (Home, Chapters, Progress, Weak spots, exam tracks): total is every question in
-    // the list; answered and right first time count the answers that still stand (HazzardMCQ.answered).
+    // the list; answered and right first time count every recorded answer (HazzardMCQ.answered), one from before a rewording included.
     const measure=list=>{
       const done=list.filter(q=>live.has(q.id)&&answered(q)),missed=ready?done.filter(q=>!clean(q)):[],n=done.length,c=ready?n-missed.length:0;
       return {total:list.length,answered:n,clean:c,rate:n?c/n:null,missedIds:missed.map(q=>q.id)};
@@ -132,10 +142,9 @@ window.HazzardStats=(()=>{
       const cutoff=changedAt(q)||0;
       const first=s.log.value?.[q.id]?.find(event=>event[4]==='answer'&&event[2]===1&&!event[5]&&(event[0]+1)*60000>cutoff);
       if(first)return first[1]==='w';
-      const answer=HazzardChanged.priorAnswer(q,s.answers.value[q.id]);
-      return !q.accepted.includes(answer.selected);
+      return !rightNow(q,standing(q));
     };
-    return {s,all,questions,live,changes,ready,eligible,answered,clean,measure,missedFirst};
+    return {s,all,questions,live,changes,ready,eligible,answered,standing,rightNow,clean,measure,missedFirst};
   }
   // First-try accuracy is shown from ten answers on every screen.
   const MIN_FIRST_TRY=10;
@@ -220,7 +229,7 @@ window.HazzardStats=(()=>{
         cleared.set(key,Math.max(cleared.get(key)||0,at));
       }
     }
-    const answeredRight=q=>{const a=HazzardChanged.priorAnswer(q,m.s.answers.value[q.id]);return !!a?.checked&&q.accepted.includes(a.selected);};
+    const answeredRight=q=>{const a=m.standing(q);return !!a?.checked&&m.rightNow(q,a);};
     const stillMissed=q=>m.missedFirst(q)&&!answeredRight(q)&&!(cleared.get(q.id)>=Math.max(m.changes.get(q.id)||0,m.s.answers.value[q.id]?.at||0));
     // A saved question is a weak signal for its topic with the weight of an open miss, whatever screen saved it and
     // whichever pool it is in: missed = open misses + saved questions (counted once); misses and saved keep the parts.
