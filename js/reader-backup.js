@@ -117,7 +117,7 @@ function backupDate(at){
      if(kind!=='sent'){
        const records=[];
        if(restoredBackupFile)records.push('Backup restored from file dated '+backupDate(restoredBackupFile).label);
-       if(exportedBackupFile)records.push('File saved on this device '+backupDate(exportedBackupFile).label);
+       if(exportedBackupFile)records.push('Backup download started '+backupDate(exportedBackupFile).label+' - check your Downloads');
        if(!records.length)records.push(kind?'Backup file dated '+backupDate(at).label:'No backup yet');
        node.textContent=records.join(' · ');return;
      }
