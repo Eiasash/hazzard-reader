@@ -60962,7 +60962,7 @@
     "q": "An 82-year-old man with chronic lymphocytic leukemia and multimorbidity has a biopsy-confirmed 1.5-cm Merkel cell carcinoma on the scalp that grew over 6 weeks. His family worries about the toll of treatment and asks how to proceed. What should guide management?",
     "o": [
       "Use chronological age, fixed cutoffs, and clinician assumptions to set treatment intensity",
-      "Weigh life expectancy, functional status, and patient preferences to guide treatment choices",
+      "Weigh life expectancy, functional status, and his own preferences in choosing care",
       "Defer active therapy for multimorbidity, CLL, and advanced age without functional assessment",
       "Select standard surgery using biopsy, rapid growth, and protocol before eliciting wishes"
     ],
@@ -60971,7 +60971,7 @@
       1
     ],
     "t": "Hazzard",
-    "explanation": "**Skin cancer care in older adults should weigh life expectancy, function, and patient goals.** Merkel cell carcinoma carries high nodal metastasis risk, especially alongside chronic lymphocytic leukemia. Because dermatologic procedures are often well tolerated, individualized assessment guides curative versus modified care.\n\n**A. Use chronological age and cutoffs.** Chronological age alone poorly predicts physiologic reserve and should never dictate care intensity. Arbitrary age cutoffs risk undertreating an aggressive tumor in a patient who could benefit.\n**B. Weigh survival, function, and preferences.** Integrating survival, functional capacity, and patient values aligns treatment burden with likely benefit (p. 1471). Shared decision-making addresses family concerns without making assumptions based on age or leukemia.\n**C. Defer therapy without assessment.** Blanket deferral ignores rapid Merkel cell carcinoma growth and well-tolerated local treatment options.\n**D. Select protocol surgery before wishes.** Mandating standard surgery from pathology alone before exploring patient goals undermines shared decision-making. Even rapidly growing tumors require balancing lag time to benefit against personal priorities.\n\nReference · Hazzard 8e, Ch 93 · p. 1471.",
+    "explanation": "**Skin cancer treatment in older adults weighs the patient's overall status and wishes over chronological age.** Life expectancy, functional status, lag time to benefit, comorbidities and preferences shape the plan, through shared decision-making with the patient and family; Merkel cell carcinoma is aggressive and should be biopsied and treated early.\n\n**A. Age and cutoffs.** Chronological age should not decide the intensity of care.\n**B. Survival, function, preferences.** These are what guide treatment of skin cancer in older adults.\n**C. Defer without assessment.** Merkel cell carcinoma should be identified and treated early; deferral needs an individual assessment.\n**D. Surgery before wishes.** Recommendations are tailored after the patient's preferences are known.\n\nReference · Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 93, pp. 1470–1471",
     "ref": "Hazzard 8e, Ch 93 · p. 1471",
     "images": [],
     "topic": 26,
@@ -60984,46 +60984,46 @@
     ],
     "label": "Source: Hazzard 8e (marked) · p.1471",
     "sourceChecked": {
-      "release": "v558",
-      "route": "v556-h8-option-balance",
+      "release": "v669",
+      "route": "fix70c-source-review",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed.",
-      "locator": "p. 1471",
+      "locator": "pp. 1470–1471",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-09T01:00:00+02:00"
+      "changedAt": "2026-12-12T23:08:35+02:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Use chronological age and cutoffs.** Chronological age alone poorly predicts physiologic reserve and should never dictate care intensity. Arbitrary age cutoffs risk undertreating an aggressive tumor in a patient who could benefit."
+          "body": ". Age and cutoffs.** Chronological age should not decide the intensity of care."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Weigh survival, function, and preferences.** Integrating survival, functional capacity, and patient values aligns treatment burden with likely benefit (p. 1471). Shared decision-making addresses family concerns without making assumptions based on age or leukemia."
+          "body": ". Survival, function, preferences.** These are what guide treatment of skin cancer in older adults."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Defer therapy without assessment.** Blanket deferral ignores rapid Merkel cell carcinoma growth and well-tolerated local treatment options."
+          "body": ". Defer without assessment.** Merkel cell carcinoma should be identified and treated early; deferral needs an individual assessment."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Select protocol surgery before wishes.** Mandating standard surgery from pathology alone before exploring patient goals undermines shared decision-making. Even rapidly growing tumors require balancing lag time to benefit against personal priorities."
+          "body": ". Surgery before wishes.** Recommendations are tailored after the patient's preferences are known."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Skin cancer care in older adults should weigh life expectancy, function, and patient goals.** Merkel cell carcinoma carries high nodal metastasis risk, especially alongside chronic lymphocytic leukemia. Because dermatologic procedures are often well tolerated, individualized assessment guides curative versus modified care.\n"
+        "text": "**Skin cancer treatment in older adults weighs the patient's overall status and wishes over chronological age.** Life expectancy, functional status, lag time to benefit, comorbidities and preferences shape the plan, through shared decision-making with the patient and family; Merkel cell carcinoma is aggressive and should be biopsied and treated early.\n"
       },
       {
         "options": [
@@ -61046,7 +61046,7 @@
         ]
       },
       {
-        "text": "\nReference · Hazzard 8e, Ch 93 · p. 1471."
+        "text": "\nReference · Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 93, pp. 1470–1471"
       }
     ],
     "content_changed": true
@@ -61055,7 +61055,7 @@
     "id": "mcq-9362dd733db7c14016870170",
     "sourceIndex": 808,
     "kind": "practice",
-    "q": "A 78-year-old woman with moderate dementia and a bleeding basal cell carcinoma on her nose becomes agitated during procedures. The team discusses Mohs surgery with her and her daughter. Which statement follows Hazzard's discussion and helps assess treatment burden?",
+    "q": "A 78-year-old woman with moderate dementia has a bleeding basal cell carcinoma on her nose and becomes agitated during procedures. The team discusses Mohs surgery with her and her daughter. Which consideration about its burden is correct?",
     "o": [
       "Postoperative morbidity arises mainly from serial excisions rather than reconstruction",
       "Functional status and cognitive limitations affect suitability for the procedure",
@@ -61067,7 +61067,7 @@
       1
     ],
     "t": "Hazzard",
-    "explanation": "**Functional status and cognitive limitations strongly determine Mohs surgery suitability in older adults.** Prolonged awake outpatient stages require cooperation, endurance, and reliable postoperative wound care. Clinicians must weigh procedural agitation and reconstructive burden against alternative local therapies.\n\n**A. Morbidity mainly from serial excisions.** Extensive flap or graft reconstruction causes more morbidity than the serial excisions.\n**B. Functional and cognitive limitations matter.** Cognitive capacity, physical stamina, and caregiver support govern tolerance of awake staged surgery (p.1462).\n**C. Higher complication rates in older adults.** Large comparative studies show an identical 7% complication rate across age groups.\n**D. Higher postoperative pain in older adults.** Comparative studies actually reported higher mean postoperative pain in adults under 66.\n\nTrap: Age does not raise Mohs complications, whereas cognitive impairment alters procedural tolerance.",
+    "explanation": "**Mohs surgery can be long and tedious, so function and cognition matter.** Physical or cognitive limitations can make patients poor candidates; it is often the repair after Mohs, not the serial excisions, that causes morbidity, and complication rates do not differ by age (7% in patients 80 and older and under 80).\n\n**A. Morbidity from serial excisions.** Morbidity comes more often from the extensive repair.\n**B. Function and cognition matter.** Physical or cognitive limitations affect suitability.\n**C. More complications when older.** Large studies show no difference by age.\n**D. More pain when older.** Mean postoperative pain was greater in adults younger than 66.\n\nReference · Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 93, p. 1462",
     "ref": "Hazzard 8e (marked) · p.1462",
     "images": [],
     "topic": 26,
@@ -61078,46 +61078,46 @@
     "topics": [],
     "label": "Source: Hazzard 8e (marked) · p.1462",
     "sourceChecked": {
-      "release": "v393",
-      "route": "g6-audit",
+      "release": "v669",
+      "route": "fix70c-source-review",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed.",
       "locator": "p. 1462",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-02"
+      "changedAt": "2026-12-12T23:08:35+02:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Morbidity mainly from serial excisions.** Extensive flap or graft reconstruction causes more morbidity than the serial excisions."
+          "body": ". Morbidity from serial excisions.** Morbidity comes more often from the extensive repair."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Functional and cognitive limitations matter.** Cognitive capacity, physical stamina, and caregiver support govern tolerance of awake staged surgery (p.1462)."
+          "body": ". Function and cognition matter.** Physical or cognitive limitations affect suitability."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Higher complication rates in older adults.** Large comparative studies show an identical 7% complication rate across age groups."
+          "body": ". More complications when older.** Large studies show no difference by age."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Higher postoperative pain in older adults.** Comparative studies actually reported higher mean postoperative pain in adults under 66."
+          "body": ". More pain when older.** Mean postoperative pain was greater in adults younger than 66."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Functional status and cognitive limitations strongly determine Mohs surgery suitability in older adults.** Prolonged awake outpatient stages require cooperation, endurance, and reliable postoperative wound care. Clinicians must weigh procedural agitation and reconstructive burden against alternative local therapies.\n"
+        "text": "**Mohs surgery can be long and tedious, so function and cognition matter.** Physical or cognitive limitations can make patients poor candidates; it is often the repair after Mohs, not the serial excisions, that causes morbidity, and complication rates do not differ by age (7% in patients 80 and older and under 80).\n"
       },
       {
         "options": [
@@ -61140,9 +61140,10 @@
         ]
       },
       {
-        "text": "\nTrap: Age does not raise Mohs complications, whereas cognitive impairment alters procedural tolerance."
+        "text": "\nReference · Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 93, p. 1462"
       }
-    ]
+    ],
+    "content_changed": true
   },
   {
     "id": "mcq-34337a8c30021c8cfb10d7f7",
@@ -61242,10 +61243,10 @@
     "id": "mcq-cd36680dee400bac42e68a8c",
     "sourceIndex": 810,
     "kind": "practice",
-    "q": "A 76-year-old man with comorbidities is concerned about treatment of a well-demarcated, 5-mm nodular basal cell carcinoma on his back. Which explanation of treatment options and lesion location matches the examples in Hazzard?",
+    "q": "A 76-year-old man with comorbidities has a well-demarcated 5-mm nodular basal cell carcinoma on his back. How should his treatment options be explained?",
     "o": [
       "Expect comparable cure rates with the same method on the back and nasal ala",
-      "Expect several effective options for the back lesion and individualize treatment",
+      "Expect high cure with several methods on the back, so his preferences can decide",
       "Expect reliable local cure with electrodesiccation and curettage for an ulcerated nasal lesion",
       "Expect completion of radiation in one visit for an ulcerated nodular nasal lesion"
     ],
@@ -61254,7 +61255,7 @@
       1
     ],
     "t": "Hazzard",
-    "explanation": "**Small low-risk trunk basal cell carcinomas have multiple effective treatments tailored to patient goals.** A 5-mm well-demarcated back lesion achieves roughly 99% cure across standard modalities. In contrast, ulcerated nasal mask tumors demand margin-controlled surgery because destructive methods fail frequently.\n\n**A. Comparable cure on back and nose.** Moving the same tumor onto the nasal ala creates a high-risk mask lesion.\n**B. Multiple options and individualized care.** Low-risk trunk lesions respond well to excision, curettage, radiation, or discussed surveillance (p.1470).\n**C. Reliable cure with nasal ED&C.** Electrodesiccation and curettage achieves under 50% cure for ulcerated nodular nasal lesions.\n**D. Single-visit radiation for nasal tumor.** Curative radiation for nasal basal cell carcinoma requires fractionated dosing across multiple visits.\n\nTrap: Low-risk trunk success never applies to nasal sites where blind methods fail.",
+    "explanation": "**Location changes the cure rate of the same tumor.** A 5-mm well-demarcated nodular BCC on the back should have a 99% cure rate with any treatment, whereas the same tumor on the nasal ala may need Mohs surgery, and ED&C of a 6-mm ulcerated nodular BCC on the lower nose cures under 50%.\n\n**A. Same cure on back and nose.** The nasal ala is a high-risk site where the same treatment does worse.\n**B. Several options, individualized.** A small low-risk back lesion is cured by any treatment, so the choice can follow his preferences.\n**C. ED&C reliable on the nose.** ED&C cures under 50% of ulcerated nodular BCC on the lower nose.\n**D. One-visit radiation.** Radiation needs multiple visits.\n\nReference · Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 93, p. 1470",
     "ref": "Hazzard 8e (marked) · p.1470",
     "images": [],
     "topic": 26,
@@ -61264,46 +61265,46 @@
     "sourceType": "Hazzard practice",
     "label": "Source: Hazzard 8e (marked) · p.1470",
     "sourceChecked": {
-      "release": "v393",
-      "route": "g6-audit",
+      "release": "v669",
+      "route": "fix70c-source-review",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed.",
       "locator": "p. 1470",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-02"
+      "changedAt": "2026-12-12T23:08:35+02:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Comparable cure on back and nose.** Moving the same tumor onto the nasal ala creates a high-risk mask lesion."
+          "body": ". Same cure on back and nose.** The nasal ala is a high-risk site where the same treatment does worse."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Multiple options and individualized care.** Low-risk trunk lesions respond well to excision, curettage, radiation, or discussed surveillance (p.1470)."
+          "body": ". Several options, individualized.** A small low-risk back lesion is cured by any treatment, so the choice can follow his preferences."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Reliable cure with nasal ED&C.** Electrodesiccation and curettage achieves under 50% cure for ulcerated nodular nasal lesions."
+          "body": ". ED&C reliable on the nose.** ED&C cures under 50% of ulcerated nodular BCC on the lower nose."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Single-visit radiation for nasal tumor.** Curative radiation for nasal basal cell carcinoma requires fractionated dosing across multiple visits."
+          "body": ". One-visit radiation.** Radiation needs multiple visits."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Small low-risk trunk basal cell carcinomas have multiple effective treatments tailored to patient goals.** A 5-mm well-demarcated back lesion achieves roughly 99% cure across standard modalities. In contrast, ulcerated nasal mask tumors demand margin-controlled surgery because destructive methods fail frequently.\n"
+        "text": "**Location changes the cure rate of the same tumor.** A 5-mm well-demarcated nodular BCC on the back should have a 99% cure rate with any treatment, whereas the same tumor on the nasal ala may need Mohs surgery, and ED&C of a 6-mm ulcerated nodular BCC on the lower nose cures under 50%.\n"
       },
       {
         "options": [
@@ -61326,15 +61327,16 @@
         ]
       },
       {
-        "text": "\nTrap: Low-risk trunk success never applies to nasal sites where blind methods fail."
+        "text": "\nReference · Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 93, p. 1470"
       }
-    ]
+    ],
+    "content_changed": true
   },
   {
     "id": "mcq-624840d7c5e8c6979151de93",
     "sourceIndex": 811,
     "kind": "practice",
-    "q": "A 73-year-old woman with an ulcerated 6-mm nodular basal cell carcinoma on her nose is considering Mohs surgery. Which description explains local tumor control with tissue preservation?",
+    "q": "A 73-year-old woman with an ulcerated 6-mm nodular basal cell carcinoma on her nose is considering Mohs surgery. How does Mohs achieve tumor control while preserving tissue?",
     "o": [
       "Electrodessication and curettage examine the entire margin microscopically during tissue removal",
       "Mohs surgery selects margins by appearance and postpones their microscopic examination",
@@ -61346,7 +61348,7 @@
       2
     ],
     "t": "Hazzard",
-    "explanation": "**Mohs surgery evaluates complete margins microscopically in real time during staged excision.** Horizontal frozen sections let the surgeon inspect nearly 100% of peripheral and deep edges. Targeted removal of residual tumor achieves high cure rates while sparing normal nasal tissue.\n\n**A. ED&C examines complete microscopic margins.** Electrodesiccation and curettage blindly destroys friable tumor without histologic margin assessment.\n**B. Mohs postpones microscopic margin review.** Delayed paraffin pathology after fixed visual margins describes standard surgical excision.\n**C. Mohs evaluates complete margins live.** Horizontal frozen sections map residual tumor cells during each staged excision (pp.1461–1462).\n**D. ED&C maps residual margin cells.** Topographic margin mapping belongs to Mohs surgery rather than blind curettage.\n\nTrap: Standard excision delays margin pathology, whereas Mohs surgery checks complete margins between stages.",
+    "explanation": "**Mohs surgery examines the whole margin in real time.** Each stage removes tissue with 1- to 3-mm margins, and the entire undersurface and edges are examined as en face horizontal sections; residual tumor is mapped and removed layer by layer, sparing normal tissue with very high local control.\n\n**A. ED&C examines margins.** ED&C destroys tissue by curettage and cautery without examining margins.\n**B. Mohs delays margin review.** Mohs examines the margins during the procedure.\n**C. Mohs, real-time margins.** Real-time examination of the complete margin is what Mohs does.\n**D. ED&C maps residual cells.** Mapping residual tumor belongs to Mohs, not ED&C.\n\nReference · Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 93, p. 1462",
     "ref": "Hazzard 8e (marked) · pp.1461–1462",
     "images": [],
     "topic": 26,
@@ -61357,46 +61359,46 @@
     "topics": [],
     "label": "Source: Hazzard 8e · p. 1462 (pp. 1461–1462)",
     "sourceChecked": {
-      "release": "v393",
-      "route": "g6-audit",
+      "release": "v669",
+      "route": "fix70c-source-review",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed.",
       "locator": "p. 1462",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-02"
+      "changedAt": "2026-12-12T23:08:35+02:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". ED&C examines complete microscopic margins.** Electrodesiccation and curettage blindly destroys friable tumor without histologic margin assessment."
+          "body": ". ED&C examines margins.** ED&C destroys tissue by curettage and cautery without examining margins."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Mohs postpones microscopic margin review.** Delayed paraffin pathology after fixed visual margins describes standard surgical excision."
+          "body": ". Mohs delays margin review.** Mohs examines the margins during the procedure."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Mohs evaluates complete margins live.** Horizontal frozen sections map residual tumor cells during each staged excision (pp.1461–1462)."
+          "body": ". Mohs, real-time margins.** Real-time examination of the complete margin is what Mohs does."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". ED&C maps residual margin cells.** Topographic margin mapping belongs to Mohs surgery rather than blind curettage."
+          "body": ". ED&C maps residual cells.** Mapping residual tumor belongs to Mohs, not ED&C."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Mohs surgery evaluates complete margins microscopically in real time during staged excision.** Horizontal frozen sections let the surgeon inspect nearly 100% of peripheral and deep edges. Targeted removal of residual tumor achieves high cure rates while sparing normal nasal tissue.\n"
+        "text": "**Mohs surgery examines the whole margin in real time.** Each stage removes tissue with 1- to 3-mm margins, and the entire undersurface and edges are examined as en face horizontal sections; residual tumor is mapped and removed layer by layer, sparing normal tissue with very high local control.\n"
       },
       {
         "options": [
@@ -61419,27 +61421,28 @@
         ]
       },
       {
-        "text": "\nTrap: Standard excision delays margin pathology, whereas Mohs surgery checks complete margins between stages."
+        "text": "\nReference · Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 93, p. 1462"
       }
-    ]
+    ],
+    "content_changed": true
   },
   {
     "id": "mcq-e286fc4113925af373df4712",
     "sourceIndex": 812,
     "kind": "practice",
-    "q": "A person with limited life expectancy has a basal cell carcinoma in a low-risk area without other risk factors. Why might active surveillance with monitoring of growth and symptoms be considered?",
+    "q": "A woman with limited life expectancy has a basal cell carcinoma in a low-risk area without other risk factors. Why might active surveillance be considered?",
     "o": [
-      "The tumor tends to grow rapidly and respond to systemic treatment.",
-      "The tumor tends to spread early and require combined treatment.",
-      "The tumor tends to grow slowly and follow an indolent course.",
-      "The tumor tends to remain stable, permitting surveillance without continued tumor monitoring."
+      "It tends to grow rapidly and respond to systemic treatment",
+      "It tends to spread early and need combined treatment",
+      "It tends to grow slowly and follow an indolent course",
+      "It tends to stay stable, so it needs no further monitoring"
     ],
     "c": 2,
     "accepted": [
       2
     ],
     "t": "Hazzard",
-    "explanation": "**Low-risk basal cell carcinoma grows slowly, making active surveillance reasonable with limited life expectancy.** Typical tumors enlarge over years with a minimal metastatic rate below 1%. Monitoring for growth or symptoms avoids unnecessary procedures while preserving geriatric quality of life.\n\n**A. Rapid growth and systemic treatment.** Rapidly growing tumors cause early local injury and argue against passive observation. Systemic hedgehog inhibitors are reserved for metastatic or inoperable locally advanced disease.\n**B. Early spread and combined therapy.** Early nodal and distant spread characterizes Merkel cell carcinoma or thick melanoma. Low-risk basal cell carcinoma primarily poses a threat of gradual local tissue invasion.\n**C. Slow growth and indolent course.** Indolent progression means many low-risk lesions never cause harm during a limited lifespan (p. 1463). Ongoing surveillance lets frail patients avoid procedural burden while watching for new symptoms.\n**D. Stable tumor without monitoring.** Even indolent basal cell carcinomas can unexpectedly ulcerate or enlarge over time. Active surveillance always requires scheduled clinical monitoring for tumor growth or new symptoms.\n\nTrap: Active surveillance requires ongoing clinical monitoring rather than assuming permanent tumor stability.",
+    "explanation": "**BCCs are generally indolent and slow-growing.** For patients with limited life expectancy and low-risk lesions without other risk factors, active surveillance avoids unnecessary treatment while closely watching for growth or symptoms; it is not the standard of care but can be discussed.\n\n**A. Rapid growth, systemic therapy.** BCCs are slow-growing; systemic therapy is for metastatic or inoperable disease.\n**B. Early spread.** Metastasis from BCC is rare.\n**C. Slow, indolent course.** This is why surveillance can be reasonable.\n**D. No monitoring needed.** Surveillance means close monitoring for growth or symptoms.\n\nReference · Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 93, p. 1463",
     "ref": "Hazzard Ch 93 — SKIN CANCER",
     "images": [],
     "topic": 26,
@@ -61448,46 +61451,46 @@
     "chapterTitle": "SKIN CANCER",
     "sourceType": "Hazzard practice",
     "sourceChecked": {
-      "release": "v393",
-      "route": "g6-audit",
+      "release": "v669",
+      "route": "fix70c-source-review",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed.",
       "locator": "p. 1463",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-02"
+      "changedAt": "2026-12-12T23:08:35+02:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Rapid growth and systemic treatment.** Rapidly growing tumors cause early local injury and argue against passive observation. Systemic hedgehog inhibitors are reserved for metastatic or inoperable locally advanced disease."
+          "body": ". Rapid growth, systemic therapy.** BCCs are slow-growing; systemic therapy is for metastatic or inoperable disease."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Early spread and combined therapy.** Early nodal and distant spread characterizes Merkel cell carcinoma or thick melanoma. Low-risk basal cell carcinoma primarily poses a threat of gradual local tissue invasion."
+          "body": ". Early spread.** Metastasis from BCC is rare."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Slow growth and indolent course.** Indolent progression means many low-risk lesions never cause harm during a limited lifespan (p. 1463). Ongoing surveillance lets frail patients avoid procedural burden while watching for new symptoms."
+          "body": ". Slow, indolent course.** This is why surveillance can be reasonable."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Stable tumor without monitoring.** Even indolent basal cell carcinomas can unexpectedly ulcerate or enlarge over time. Active surveillance always requires scheduled clinical monitoring for tumor growth or new symptoms."
+          "body": ". No monitoring needed.** Surveillance means close monitoring for growth or symptoms."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Low-risk basal cell carcinoma grows slowly, making active surveillance reasonable with limited life expectancy.** Typical tumors enlarge over years with a minimal metastatic rate below 1%. Monitoring for growth or symptoms avoids unnecessary procedures while preserving geriatric quality of life.\n"
+        "text": "**BCCs are generally indolent and slow-growing.** For patients with limited life expectancy and low-risk lesions without other risk factors, active surveillance avoids unnecessary treatment while closely watching for growth or symptoms; it is not the standard of care but can be discussed.\n"
       },
       {
         "options": [
@@ -61510,9 +61513,10 @@
         ]
       },
       {
-        "text": "\nTrap: Active surveillance requires ongoing clinical monitoring rather than assuming permanent tumor stability."
+        "text": "\nReference · Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 93, p. 1463"
       }
-    ]
+    ],
+    "content_changed": true
   },
   {
     "id": "mcq-a8020e4012972e4e629e59f5",
@@ -61530,7 +61534,7 @@
       2
     ],
     "t": "Hazzard",
-    "explanation": "**Suspected melanoma requires a full-thickness biopsy to establish diagnosis and Breslow depth.** Even in moderate dementia, a tolerated minor office procedure confirms pathology before major decisions. Accurate microstaging guides whether definitive excision or comfort-focused care fits best.\n\n**A. Serial photography to track change.** Serial observation never replaces biopsy for a changing lesion suspicious for invasive melanoma.\n**B. Liquid-nitrogen cryotherapy.** Cryotherapy destroys tissue without providing a specimen for histology or depth staging.\n**C. Full-thickness biopsy for diagnosis.** Full-thickness sampling removes the lesion without transecting its base (pp. 1467, 1471). Permanent histologic sections confirm melanoma and measure exact vertical invasion depth.\n**D. Topical 5-fluorouracil cream.** Topical 5-fluorouracil treats superficial actinic keratoses rather than pigmented melanocytic neoplasms.\n\nTrap: Moderate dementia never justifies skipping biopsy when a minor office procedure is tolerated.",
+    "explanation": "**Every lesion concerning for melanoma should be biopsied, ideally by removing the whole lesion.** A full-thickness excision with 2-mm margins or a deep saucerization of the complete lesion allows histologic diagnosis and accurate thickness; biopsies are always performed for lesions concerning for high-risk skin cancer.\n\n**A. Serial photography.** A suspicious lesion is biopsied, not watched.\n**B. Cryotherapy.** Freezing destroys the lesion without tissue for diagnosis.\n**C. Full-thickness biopsy.** This establishes the diagnosis and thickness.\n**D. Topical 5-FU.** Topical 5-FU treats actinic keratoses and selected superficial BCCs.\n\nReference · Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 93, pp. 1467, 1471",
     "ref": "Hazzard 8e, Ch 93 · pp. 1467, 1471",
     "images": [],
     "topic": 26,
@@ -61540,46 +61544,46 @@
     "sourceType": "Hazzard practice",
     "label": "Source: Hazzard 8e (marked) · p.1471",
     "sourceChecked": {
-      "release": "v367",
-      "route": "full-treatment-r3",
+      "release": "v669",
+      "route": "fix70c-source-review",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed.",
       "locator": "pp. 1467, 1471",
       "outcome": "VERIFIED",
-      "changedAt": "2026-11-30T03:30:00+00:00"
+      "changedAt": "2026-12-12T23:08:35+02:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Serial photography to track change.** Serial observation never replaces biopsy for a changing lesion suspicious for invasive melanoma."
+          "body": ". Serial photography.** A suspicious lesion is biopsied, not watched."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Liquid-nitrogen cryotherapy.** Cryotherapy destroys tissue without providing a specimen for histology or depth staging."
+          "body": ". Cryotherapy.** Freezing destroys the lesion without tissue for diagnosis."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Full-thickness biopsy for diagnosis.** Full-thickness sampling removes the lesion without transecting its base (pp. 1467, 1471). Permanent histologic sections confirm melanoma and measure exact vertical invasion depth."
+          "body": ". Full-thickness biopsy.** This establishes the diagnosis and thickness."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Topical 5-fluorouracil cream.** Topical 5-fluorouracil treats superficial actinic keratoses rather than pigmented melanocytic neoplasms."
+          "body": ". Topical 5-FU.** Topical 5-FU treats actinic keratoses and selected superficial BCCs."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Suspected melanoma requires a full-thickness biopsy to establish diagnosis and Breslow depth.** Even in moderate dementia, a tolerated minor office procedure confirms pathology before major decisions. Accurate microstaging guides whether definitive excision or comfort-focused care fits best.\n"
+        "text": "**Every lesion concerning for melanoma should be biopsied, ideally by removing the whole lesion.** A full-thickness excision with 2-mm margins or a deep saucerization of the complete lesion allows histologic diagnosis and accurate thickness; biopsies are always performed for lesions concerning for high-risk skin cancer.\n"
       },
       {
         "options": [
@@ -61602,7 +61606,7 @@
         ]
       },
       {
-        "text": "\nTrap: Moderate dementia never justifies skipping biopsy when a minor office procedure is tolerated."
+        "text": "\nReference · Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 93, pp. 1467, 1471"
       }
     ],
     "content_changed": true
@@ -61611,7 +61615,7 @@
     "id": "mcq-e99608483295f8c27035046e",
     "sourceIndex": 814,
     "kind": "practice",
-    "q": "A 79-year-old man and his family are preparing for Mohs surgery. Which description of tumor removal should be included in the explanation?",
+    "q": "A 79-year-old man and his family are preparing for Mohs surgery. How should the removal of the tumor be described to them?",
     "o": [
       "Fixed-margin excision followed by delayed examination of sampled margins",
       "Tissue destruction by freezing followed by clinical site assessment",
@@ -61623,7 +61627,7 @@
       2
     ],
     "t": "Hazzard",
-    "explanation": "**Mohs surgery removes tumor in stages with real-time microscopic inspection of the entire margin.** Surgeons excise thin horizontal layers and map any residual tumor for targeted same-day clearance. Explaining staged margin mapping helps older patients anticipate a multi-hour outpatient visit.\n\n**A. Fixed-margin excision with delayed pathology.** Conventional excision removes a fixed 4 to 10 mm margin with delayed pathology.\n**B. Tissue destruction by freezing.** Liquid-nitrogen cryotherapy destroys superficial lesions without providing any histologic margin verification. Clinicians mainly use freezing for isolated actinic keratoses rather than mapped tumor clearance.\n**C. Staged excision with margin microscopy.** Examining nearly all peripheral and deep margins immediately maximizes local tumor control (p. 1462). Real-time mapping guides targeted excision while sparing healthy surrounding tissue before same-day repair.\n**D. Tissue destruction by cautery.** Electrodesiccation and curettage destroys soft tumor tissue without verifying histologic margin clearance. Clinicians reserve cautery destruction for selected low-risk lesions rather than Mohs candidates.\n\nTrap: Mohs checks complete margins immediately, whereas conventional excision samples fixed margins after surgery.",
+    "explanation": "**Mohs surgery removes the tumor in stages with real-time microscopy of the entire margin.** Residual tumor is mapped and removed until the margins are clear, and repair usually follows the same day; standard excision, by contrast, uses 4- to 10-mm margins with delayed histology.\n\n**A. Fixed margin, delayed review.** This describes standard excision.\n**B. Freezing.** This is cryotherapy.\n**C. Staged excision, real-time margins.** This is Mohs surgery.\n**D. Cautery.** This is electrodesiccation and curettage.\n\nReference · Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 93, pp. 1460, 1462",
     "ref": "Hazzard Ch 93 — SKIN CANCER",
     "images": [],
     "topic": 26,
@@ -61632,46 +61636,46 @@
     "chapterTitle": "SKIN CANCER",
     "sourceType": "Hazzard practice",
     "sourceChecked": {
-      "release": "v393",
-      "route": "g6-audit",
+      "release": "v669",
+      "route": "fix70c-source-review",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed.",
-      "locator": "p. 1462",
+      "locator": "pp. 1460, 1462",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-02"
+      "changedAt": "2026-12-12T23:08:35+02:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Fixed-margin excision with delayed pathology.** Conventional excision removes a fixed 4 to 10 mm margin with delayed pathology."
+          "body": ". Fixed margin, delayed review.** This describes standard excision."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Tissue destruction by freezing.** Liquid-nitrogen cryotherapy destroys superficial lesions without providing any histologic margin verification. Clinicians mainly use freezing for isolated actinic keratoses rather than mapped tumor clearance."
+          "body": ". Freezing.** This is cryotherapy."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Staged excision with margin microscopy.** Examining nearly all peripheral and deep margins immediately maximizes local tumor control (p. 1462). Real-time mapping guides targeted excision while sparing healthy surrounding tissue before same-day repair."
+          "body": ". Staged excision, real-time margins.** This is Mohs surgery."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Tissue destruction by cautery.** Electrodesiccation and curettage destroys soft tumor tissue without verifying histologic margin clearance. Clinicians reserve cautery destruction for selected low-risk lesions rather than Mohs candidates."
+          "body": ". Cautery.** This is electrodesiccation and curettage."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Mohs surgery removes tumor in stages with real-time microscopic inspection of the entire margin.** Surgeons excise thin horizontal layers and map any residual tumor for targeted same-day clearance. Explaining staged margin mapping helps older patients anticipate a multi-hour outpatient visit.\n"
+        "text": "**Mohs surgery removes the tumor in stages with real-time microscopy of the entire margin.** Residual tumor is mapped and removed until the margins are clear, and repair usually follows the same day; standard excision, by contrast, uses 4- to 10-mm margins with delayed histology.\n"
       },
       {
         "options": [
@@ -61694,15 +61698,16 @@
         ]
       },
       {
-        "text": "\nTrap: Mohs checks complete margins immediately, whereas conventional excision samples fixed margins after surgery."
+        "text": "\nReference · Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 93, pp. 1460, 1462"
       }
-    ]
+    ],
+    "content_changed": true
   },
   {
     "id": "mcq-976dd68f5854cf77d6214516",
     "sourceIndex": 815,
     "kind": "practice",
-    "q": "An older woman has a long-standing basal cell carcinoma near the nose that requires frequent dressing changes. Which feature of the tumor's natural course explains why treatment should be considered?",
+    "q": "An older woman has a long-standing basal cell carcinoma near the nose that needs frequent dressing changes. Which feature of its natural course explains why treatment should be considered?",
     "o": [
       "A tendency toward early distant metastasis during the initial course",
       "A tendency toward progressive local tissue destruction and invasion",
@@ -61714,7 +61719,7 @@
       1
     ],
     "t": "Hazzard",
-    "explanation": "**Basal cell carcinoma causes major morbidity through progressive local tissue destruction and invasion.** Although distant metastasis is exceedingly rare, neglected facial tumors erode deep structures. Treating symptomatic lesions restores comfort and prevents disfiguring nasal or ocular injury.\n\n**A. Early distant metastasis.** Early distant or nodal metastasis characterizes aggressive tumors like melanoma or Merkel cell carcinoma.\n**B. Progressive local tissue destruction.** Relentless local invasion erodes skin, cartilage, and bone near vital facial structures (p. 1458).\n**C. Spontaneous involution after growth.** Partial spontaneous regression may occur in keratoacanthomas or some actinic keratoses.\n**D. Superficial spread sparing deep structures.** Neglected or infiltrative basal cell carcinoma invades cartilage, bone, eyes, and ears.\n\nTrap: Rare metastasis does not make basal cell carcinoma harmless when facial invasion threatens.",
+    "explanation": "**Untreated BCC grows relentlessly and destroys tissue locally.** Occult invasion can extend deep, causing ulceration, bleeding, infection and disfigurement and even invading bone or the eyes, nose or ears; metastasis is rare.\n\n**A. Early distant metastasis.** Metastasis from BCC is rare.\n**B. Progressive local destruction.** Relentless local growth and invasion cause the morbidity.\n**C. Spontaneous involution.** Spontaneous involution is described for keratoacanthoma, not BCC.\n**D. Spares bone and cartilage.** BCC can invade bone and vital structures.\n\nReference · Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 93, p. 1458",
     "ref": "Hazzard 8e, Ch 93 · p. 1458",
     "images": [],
     "topic": 26,
@@ -61723,46 +61728,46 @@
     "chapterTitle": "SKIN CANCER",
     "sourceType": "Hazzard practice",
     "sourceChecked": {
-      "release": "v367",
-      "route": "full-treatment-r3",
+      "release": "v669",
+      "route": "fix70c-source-review",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed.",
       "locator": "p. 1458",
       "outcome": "VERIFIED",
-      "changedAt": "2026-11-30T03:30:00+00:00"
+      "changedAt": "2026-12-12T23:08:35+02:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Early distant metastasis.** Early distant or nodal metastasis characterizes aggressive tumors like melanoma or Merkel cell carcinoma."
+          "body": ". Early distant metastasis.** Metastasis from BCC is rare."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Progressive local tissue destruction.** Relentless local invasion erodes skin, cartilage, and bone near vital facial structures (p. 1458)."
+          "body": ". Progressive local destruction.** Relentless local growth and invasion cause the morbidity."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Spontaneous involution after growth.** Partial spontaneous regression may occur in keratoacanthomas or some actinic keratoses."
+          "body": ". Spontaneous involution.** Spontaneous involution is described for keratoacanthoma, not BCC."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Superficial spread sparing deep structures.** Neglected or infiltrative basal cell carcinoma invades cartilage, bone, eyes, and ears."
+          "body": ". Spares bone and cartilage.** BCC can invade bone and vital structures."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Basal cell carcinoma causes major morbidity through progressive local tissue destruction and invasion.** Although distant metastasis is exceedingly rare, neglected facial tumors erode deep structures. Treating symptomatic lesions restores comfort and prevents disfiguring nasal or ocular injury.\n"
+        "text": "**Untreated BCC grows relentlessly and destroys tissue locally.** Occult invasion can extend deep, causing ulceration, bleeding, infection and disfigurement and even invading bone or the eyes, nose or ears; metastasis is rare.\n"
       },
       {
         "options": [
@@ -61785,7 +61790,7 @@
         ]
       },
       {
-        "text": "\nTrap: Rare metastasis does not make basal cell carcinoma harmless when facial invasion threatens."
+        "text": "\nReference · Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 93, p. 1458"
       }
     ],
     "content_changed": true
@@ -61794,7 +61799,7 @@
     "id": "mcq-7c9da3c934376afa5e54f0b3",
     "sourceIndex": 816,
     "kind": "practice",
-    "q": "A 77-year-old man has a red-purple scalp nodule that enlarged rapidly over 3 months, and Merkel cell carcinoma is confirmed. Which feature of its clinical course drives urgent staging and treatment?",
+    "q": "A 77-year-old man has a red-purple scalp nodule that enlarged rapidly over 3 months, and Merkel cell carcinoma is confirmed. Which feature of this tumor makes prompt staging and treatment necessary?",
     "o": [
       "Indolent local expansion with regional spread limited to large ulcerated lesions",
       "High risk of local recurrence and occult regional nodal spread even in small tumors",
@@ -61806,7 +61811,7 @@
       1
     ],
     "t": "Hazzard",
-    "explanation": "**Even small Merkel cell carcinomas carry high recurrence and occult nodal metastasis risk.** About 15% to 20% of clinically localized lesions already harbor microscopic lymph node spread. Aggressive neuroendocrine behavior requires urgent nodal staging and combined-modality therapy.\n\n**A. Indolent growth with late spread.** Merkel cell carcinoma enlarges rapidly rather than indolently over months. Regional nodal spread occurs frequently even in small, non-ulcerated primary nodules.\n**B. High recurrence and occult nodal spread.** Minimal primary tumors carry a 15% to 20% risk of occult nodal metastasis (pp. 1469–1470).\n**C. Frequent spontaneous regression.** Occasional spontaneous involution occurs in keratoacanthoma rather than Merkel cell carcinoma. Untreated Merkel cell carcinoma progresses rapidly toward nodal and visceral spread.\n**D. Slow local destruction without metastasis.** Slow local invasion with negligible metastatic potential describes basal cell carcinoma. Merkel cell carcinoma exhibits high metastatic potential and poor survival once disseminated.\n\nTrap: Small tumor size never rules out nodal spread in Merkel cell carcinoma.",
+    "explanation": "**Merkel cell carcinoma has a high risk of recurrence and metastasis.** It commonly spreads to the regional nodes, and even the smallest clinical tumors carry at least a 15% to 20% risk of occult nodal disease, so early identification and treatment are critical.\n\n**A. Indolent, late spread.** It is aggressive, with nodal spread even in small tumors.\n**B. Recurrence and occult nodes.** This drives prompt staging and treatment.\n**C. Spontaneous regression.** Spontaneous involution is described for keratoacanthoma.\n**D. Slow, no metastasis.** Slow local destruction with rare metastasis describes BCC.\n\nReference · Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 93, pp. 1469–1470",
     "ref": "Hazzard 8e, Ch 93 · pp. 1469–1470",
     "images": [],
     "topic": 26,
@@ -61815,46 +61820,46 @@
     "chapterTitle": "SKIN CANCER",
     "sourceType": "Hazzard practice",
     "sourceChecked": {
-      "release": "v367",
-      "route": "full-treatment-r3",
+      "release": "v669",
+      "route": "fix70c-source-review",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed.",
       "locator": "pp. 1469–1470",
       "outcome": "VERIFIED",
-      "changedAt": "2026-11-30T03:30:00+00:00"
+      "changedAt": "2026-12-12T23:08:35+02:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Indolent growth with late spread.** Merkel cell carcinoma enlarges rapidly rather than indolently over months. Regional nodal spread occurs frequently even in small, non-ulcerated primary nodules."
+          "body": ". Indolent, late spread.** It is aggressive, with nodal spread even in small tumors."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". High recurrence and occult nodal spread.** Minimal primary tumors carry a 15% to 20% risk of occult nodal metastasis (pp. 1469–1470)."
+          "body": ". Recurrence and occult nodes.** This drives prompt staging and treatment."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Frequent spontaneous regression.** Occasional spontaneous involution occurs in keratoacanthoma rather than Merkel cell carcinoma. Untreated Merkel cell carcinoma progresses rapidly toward nodal and visceral spread."
+          "body": ". Spontaneous regression.** Spontaneous involution is described for keratoacanthoma."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Slow local destruction without metastasis.** Slow local invasion with negligible metastatic potential describes basal cell carcinoma. Merkel cell carcinoma exhibits high metastatic potential and poor survival once disseminated."
+          "body": ". Slow, no metastasis.** Slow local destruction with rare metastasis describes BCC."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Even small Merkel cell carcinomas carry high recurrence and occult nodal metastasis risk.** About 15% to 20% of clinically localized lesions already harbor microscopic lymph node spread. Aggressive neuroendocrine behavior requires urgent nodal staging and combined-modality therapy.\n"
+        "text": "**Merkel cell carcinoma has a high risk of recurrence and metastasis.** It commonly spreads to the regional nodes, and even the smallest clinical tumors carry at least a 15% to 20% risk of occult nodal disease, so early identification and treatment are critical.\n"
       },
       {
         "options": [
@@ -61877,7 +61882,7 @@
         ]
       },
       {
-        "text": "\nTrap: Small tumor size never rules out nodal spread in Merkel cell carcinoma."
+        "text": "\nReference · Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 93, pp. 1469–1470"
       }
     ],
     "content_changed": true
@@ -168935,7 +168940,7 @@
     "id": "mcq-c726a11761cf151c7d6514dd",
     "sourceIndex": 1983,
     "kind": "practice",
-    "q": "For a basal cell carcinoma located in a low-risk area, which combination of life expectancy and additional lesion risk does Hazzard describe for discussing active surveillance?",
+    "q": "For a basal cell carcinoma in a low-risk area, which combination of life expectancy and lesion features makes active surveillance a reasonable option to discuss?",
     "o": [
       "Prolonged life expectancy and a lesion with additional risk factors",
       "Limited life expectancy and a lesion without additional risk factors",
@@ -168947,7 +168952,7 @@
       1
     ],
     "t": "Hazzard",
-    "explanation": "**Active surveillance fits basal cell carcinoma only with limited lifespan and no high-risk features.** Aligning short lag time to benefit with indolent tumor behavior avoids unnecessary procedural burden. Any aggressive histology, perineural spread, or long survival horizon favors definitive treatment.\n\n**A. Prolonged life expectancy with risk factors.** Long survival combined with aggressive features strongly favors definitive local therapy.\n**B. Limited life expectancy without risk factors.** Uncomplicated low-risk lesions rarely cause symptoms within a limited lifespan (p. 1463). Active surveillance avoids surgical morbidity while preserving palliative intervention if symptoms appear.\n**C. Limited life expectancy with risk factors.** High-risk features like rapid ulceration or perineural spread cause early painful injury.\n**D. Prolonged life expectancy without risk factors.** Long remaining life gives even low-risk basal cell carcinoma time to enlarge.\n\nTrap: Limited life expectancy alone never justifies observation when high-risk lesion features exist.",
+    "explanation": "**Active surveillance is considered for BCC in patients with limited life expectancy when the lesion is in a low-risk area without other risk factors.** It is not the standard of care, but it can avoid unnecessary treatment while monitoring for growth or symptoms.\n\n**A. Long life, risk factors.** Both point toward treatment.\n**B. Limited life, no risk factors.** This is when surveillance can be discussed.\n**C. Limited life, risk factors.** Risk factors argue against surveillance.\n**D. Long life, no risk factors.** Surveillance is described for limited life expectancy.\n\nReference · Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 93, p. 1463",
     "ref": "Hazzard Ch 93 — SKIN CANCER",
     "images": [],
     "topic": 28,
@@ -168956,46 +168961,46 @@
     "chapterTitle": "SKIN CANCER",
     "sourceType": "Hazzard practice",
     "sourceChecked": {
-      "release": "v393",
-      "route": "g6-audit",
+      "release": "v669",
+      "route": "fix70c-source-review",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed.",
       "locator": "p. 1463",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-02"
+      "changedAt": "2026-12-12T23:08:35+02:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Prolonged life expectancy with risk factors.** Long survival combined with aggressive features strongly favors definitive local therapy."
+          "body": ". Long life, risk factors.** Both point toward treatment."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Limited life expectancy without risk factors.** Uncomplicated low-risk lesions rarely cause symptoms within a limited lifespan (p. 1463). Active surveillance avoids surgical morbidity while preserving palliative intervention if symptoms appear."
+          "body": ". Limited life, no risk factors.** This is when surveillance can be discussed."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Limited life expectancy with risk factors.** High-risk features like rapid ulceration or perineural spread cause early painful injury."
+          "body": ". Limited life, risk factors.** Risk factors argue against surveillance."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Prolonged life expectancy without risk factors.** Long remaining life gives even low-risk basal cell carcinoma time to enlarge."
+          "body": ". Long life, no risk factors.** Surveillance is described for limited life expectancy."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Active surveillance fits basal cell carcinoma only with limited lifespan and no high-risk features.** Aligning short lag time to benefit with indolent tumor behavior avoids unnecessary procedural burden. Any aggressive histology, perineural spread, or long survival horizon favors definitive treatment.\n"
+        "text": "**Active surveillance is considered for BCC in patients with limited life expectancy when the lesion is in a low-risk area without other risk factors.** It is not the standard of care, but it can avoid unnecessary treatment while monitoring for growth or symptoms.\n"
       },
       {
         "options": [
@@ -169018,9 +169023,10 @@
         ]
       },
       {
-        "text": "\nTrap: Limited life expectancy alone never justifies observation when high-risk lesion features exist."
+        "text": "\nReference · Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 93, p. 1463"
       }
-    ]
+    ],
+    "content_changed": true
   },
   {
     "id": "mcq-e055ab0b39fb1a52a832304e",
@@ -169030,7 +169036,7 @@
     "o": [
       "Punch biopsy of the darkest central focus to sample a representative area",
       "Superficial shave biopsy of the surface to inspect the pigmented epidermis",
-      "Full-thickness excisional biopsy with narrow margins around the entire lesion",
+      "Full-thickness excisional biopsy with narrow 2-mm margins around it all",
       "Serial photography over several months before sampling to confirm evolution"
     ],
     "c": 2,
@@ -169038,7 +169044,7 @@
       2
     ],
     "t": "Hazzard",
-    "explanation": "**Suspected melanoma amenable to complete removal requires narrow-margin full-thickness excisional biopsy.** Removing the entire 8-mm lesion with 1- to 3-mm margins preserves base architecture. Intact pathology enables accurate Breslow thickness measurement and preserves lymphatic channels for staging.\n\n**A. Central punch biopsy.** Partial punch biopsy is reserved for large or anatomically constrained lesions. Small central samples risk missing the deepest invasive focus in an 8-mm lesion.\n**B. Superficial shave biopsy.** Superficial shave biopsy transects the tumor base and obscures true Breslow depth.\n**C. Full-thickness narrow-margin excisional biopsy.** Full-thickness excision with 2-mm margins removes the entire lesion cleanly (p. 1467). Permanent sections deliver exact Breslow staging while preserving lymphatics for sentinel node mapping.\n**D. Serial photography over months.** Delaying biopsy for serial photography risks progression of an invasive melanoma. Changing lesions with ABCDE features require immediate tissue sampling when feasible.\n\nTrap: Partial punch or superficial shave biopsies compromise Breslow staging when complete excision fits.",
+    "explanation": "**Lesions concerning for melanoma are removed whole for diagnosis.** A full-thickness excision with narrow (2-mm) margins oriented along the lymphatic drainage, or a deep saucerization of the complete lesion, allows full histologic evaluation; a superficial shave is never recommended because a transected melanoma cannot be measured.\n\n**A. Central punch.** Incisional biopsy is for lesions too large to remove whole.\n**B. Superficial shave.** A superficial shave is never recommended for suspected melanoma.\n**C. Full-thickness narrow excision.** This removes the whole lesion for evaluation.\n**D. Serial photography.** A suspicious lesion should be biopsied.\n\nReference · Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 93, p. 1467",
     "ref": "Hazzard 8e, Ch 93 · p. 1467",
     "images": [],
     "topic": 26,
@@ -169047,46 +169053,46 @@
     "chapterTitle": "SKIN CANCER",
     "sourceType": "Hazzard practice",
     "sourceChecked": {
-      "release": "v367",
-      "route": "full-treatment-r3",
+      "release": "v669",
+      "route": "fix70c-source-review",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed.",
       "locator": "p. 1467",
       "outcome": "VERIFIED",
-      "changedAt": "2026-11-30T03:30:00+00:00"
+      "changedAt": "2026-12-12T23:08:35+02:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Central punch biopsy.** Partial punch biopsy is reserved for large or anatomically constrained lesions. Small central samples risk missing the deepest invasive focus in an 8-mm lesion."
+          "body": ". Central punch.** Incisional biopsy is for lesions too large to remove whole."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Superficial shave biopsy.** Superficial shave biopsy transects the tumor base and obscures true Breslow depth."
+          "body": ". Superficial shave.** A superficial shave is never recommended for suspected melanoma."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Full-thickness narrow-margin excisional biopsy.** Full-thickness excision with 2-mm margins removes the entire lesion cleanly (p. 1467). Permanent sections deliver exact Breslow staging while preserving lymphatics for sentinel node mapping."
+          "body": ". Full-thickness narrow excision.** This removes the whole lesion for evaluation."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Serial photography over months.** Delaying biopsy for serial photography risks progression of an invasive melanoma. Changing lesions with ABCDE features require immediate tissue sampling when feasible."
+          "body": ". Serial photography.** A suspicious lesion should be biopsied."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Suspected melanoma amenable to complete removal requires narrow-margin full-thickness excisional biopsy.** Removing the entire 8-mm lesion with 1- to 3-mm margins preserves base architecture. Intact pathology enables accurate Breslow thickness measurement and preserves lymphatic channels for staging.\n"
+        "text": "**Lesions concerning for melanoma are removed whole for diagnosis.** A full-thickness excision with narrow (2-mm) margins oriented along the lymphatic drainage, or a deep saucerization of the complete lesion, allows full histologic evaluation; a superficial shave is never recommended because a transected melanoma cannot be measured.\n"
       },
       {
         "options": [
@@ -169109,7 +169115,7 @@
         ]
       },
       {
-        "text": "\nTrap: Partial punch or superficial shave biopsies compromise Breslow staging when complete excision fits."
+        "text": "\nReference · Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 93, p. 1467"
       }
     ],
     "content_changed": true
@@ -169118,7 +169124,7 @@
     "id": "mcq-66dde61fb4af3761c6915aeb",
     "sourceIndex": 1985,
     "kind": "practice",
-    "q": "An 88-year-old man with an isolated actinic keratosis on his scalp is treated with liquid nitrogen. Which mechanism explains destruction of the lesion according to Hazzard?",
+    "q": "An 88-year-old man with a single actinic keratosis on his scalp is treated with liquid nitrogen. How does the treatment destroy the lesion?",
     "o": [
       "Inhibition of DNA synthesis through blockade of thymidylate synthetase",
       "Activation of an immune response through toll-like receptor agonism",
@@ -169130,7 +169136,7 @@
       2
     ],
     "t": "Hazzard",
-    "explanation": "**Liquid-nitrogen cryotherapy destroys atypical epidermal cells through intracellular and extracellular ice formation.** Freezing at -196 °C in a repeat freeze-thaw cycle clears isolated actinic keratoses effectively. Physical thermal injury clears the lesion without systemic toxicity.\n\n**A. Thymidylate synthetase DNA blockade.** Blocking thymidylate synthetase is the antimetabolite mechanism of topical 5-fluorouracil. Topical 5-fluorouracil treats field actinic keratoses rather than physical freeze injury.\n**B. Toll-like receptor immune activation.** Stimulating local immunity via toll-like receptor-7 describes topical imiquimod. Imiquimod induces inflammatory clearance rather than thermal tissue freezing.\n**C. Intracellular and extracellular ice formation.** Rapid freezing at -196 °C forms lethal intracellular and extracellular ice crystals (p. 1460).\n**D. Basal-cell signaling pathway inhibition.** Blocking Hedgehog signaling describes oral vismodegib and sonidegib for advanced basal cell carcinoma.\n\nTrap: Cryotherapy yields no histology specimen, so thick or refractory lesions require biopsy first.",
+    "explanation": "**Cryotherapy with liquid nitrogen is the gold standard for isolated actinic keratoses.** Liquid nitrogen at −196°C destroys the lesion through intracellular and extracellular ice formation, with a 10-second freeze and a repeat freeze-thaw cycle.\n\n**A. Thymidylate synthetase block.** This is how 5-fluorouracil acts.\n**B. Toll-like receptor agonism.** This is how imiquimod acts.\n**C. Ice formation.** Intracellular and extracellular ice destroys the lesion.\n**D. Signaling pathway inhibition.** Hedgehog pathway inhibition is how vismodegib and sonidegib act.\n\nReference · Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 93, pp. 1460–1461",
     "ref": "Hazzard Ch 93 — SKIN CANCER",
     "images": [],
     "topic": 24,
@@ -169139,46 +169145,46 @@
     "chapterTitle": "SKIN CANCER",
     "sourceType": "Hazzard practice",
     "sourceChecked": {
-      "release": "v393",
-      "route": "g6-audit",
+      "release": "v669",
+      "route": "fix70c-source-review",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed.",
-      "locator": "p. 1460",
+      "locator": "pp. 1460–1461",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-02"
+      "changedAt": "2026-12-12T23:08:35+02:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Thymidylate synthetase DNA blockade.** Blocking thymidylate synthetase is the antimetabolite mechanism of topical 5-fluorouracil. Topical 5-fluorouracil treats field actinic keratoses rather than physical freeze injury."
+          "body": ". Thymidylate synthetase block.** This is how 5-fluorouracil acts."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Toll-like receptor immune activation.** Stimulating local immunity via toll-like receptor-7 describes topical imiquimod. Imiquimod induces inflammatory clearance rather than thermal tissue freezing."
+          "body": ". Toll-like receptor agonism.** This is how imiquimod acts."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Intracellular and extracellular ice formation.** Rapid freezing at -196 °C forms lethal intracellular and extracellular ice crystals (p. 1460)."
+          "body": ". Ice formation.** Intracellular and extracellular ice destroys the lesion."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Basal-cell signaling pathway inhibition.** Blocking Hedgehog signaling describes oral vismodegib and sonidegib for advanced basal cell carcinoma."
+          "body": ". Signaling pathway inhibition.** Hedgehog pathway inhibition is how vismodegib and sonidegib act."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Liquid-nitrogen cryotherapy destroys atypical epidermal cells through intracellular and extracellular ice formation.** Freezing at -196 °C in a repeat freeze-thaw cycle clears isolated actinic keratoses effectively. Physical thermal injury clears the lesion without systemic toxicity.\n"
+        "text": "**Cryotherapy with liquid nitrogen is the gold standard for isolated actinic keratoses.** Liquid nitrogen at −196°C destroys the lesion through intracellular and extracellular ice formation, with a 10-second freeze and a repeat freeze-thaw cycle.\n"
       },
       {
         "options": [
@@ -169201,27 +169207,28 @@
         ]
       },
       {
-        "text": "\nTrap: Cryotherapy yields no histology specimen, so thick or refractory lesions require biopsy first."
+        "text": "\nReference · Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 93, pp. 1460–1461"
       }
-    ]
+    ],
+    "content_changed": true
   },
   {
     "id": "mcq-9a894db750dccd7f16351d08",
     "sourceIndex": 1986,
     "kind": "practice",
-    "q": "A 76-year-old woman presents for Mohs surgery for a 1.2-cm basal cell carcinoma on the tip of her nose. She reports increasing difficulty managing her finances and has missed two appointments. Her daughter confirms that she has recently forgotten to pay bills. Her MMSE score is 22/30. She takes metformin 1000 mg twice daily and lisinopril 10 mg daily. Which statement about Mohs surgery in older adults is supported by Hazzard?",
+    "q": "A 76-year-old woman is scheduled for Mohs surgery for a 1.2-cm basal cell carcinoma on the tip of her nose. She has recently had trouble managing her finances and has missed two appointments; her MMSE is 22/30. Which statement about Mohs surgery in older adults is correct?",
     "o": [
-      "Postoperative morbidity chiefly arises from serial excisions rather than the subsequent reconstruction.",
+      "Postoperative morbidity arises mainly from serial excisions rather than reconstruction.",
       "Postsurgical complications occur more frequently in older adults than in younger adults.",
-      "Functional status and physical or cognitive limitations influence the suitability for surgery.",
-      "Complete margin assessment makes a preoperative discussion of the surgical risks unnecessary."
+      "Functional status and physical or cognitive limitations affect her suitability.",
+      "Complete margin assessment makes a preoperative discussion of the risks unnecessary."
     ],
     "c": 2,
     "accepted": [
       2
     ],
     "t": "Hazzard",
-    "explanation": "**Functional and cognitive limitations must guide Mohs surgery decisions even for high-risk tumors.** Impaired cognition and missed visits signal fragile consent capacity and wound-care adherence. Clinicians should confirm caregiver support and day-of-surgery tolerance before undertaking lengthy nasal reconstruction.\n\n**A. Morbidity arises from serial excisions.** Postoperative morbidity stems primarily from flap or graft reconstruction after tumor clearance.\n**B. Complications increase with older age.** Large studies document identical 7% postsurgical complication rates in older and younger adults.\n**C. Functional and cognitive status matter.** Cognitive impairment and missed appointments directly affect consent, cooperation, and wound care (p. 1462).\n**D. Margin control removes risk discussion.** High cure rates never eliminate the need for thorough informed consent. Patients and caregivers must understand reconstructive complexity, bleeding, and follow-up demands.\n\nTrap: Technical eligibility for Mohs never replaces assessing cognitive capacity and postoperative caregiver support.",
+    "explanation": "**Mohs can be long and tedious, and physical or cognitive limitations may make a patient a poor candidate.** Complication rates do not differ by age, the repair rather than the serial excisions causes most morbidity, and a thorough discussion of risks, benefits and the day of surgery is still needed.\n\n**A. Morbidity from excisions.** The extensive repair contributes more to morbidity.\n**B. More complications when older.** Complication rates are the same in older and younger adults.\n**C. Function and cognition matter.** Her cognitive limitations affect her suitability.\n**D. No need to discuss risks.** A thorough discussion of risks and benefits is still needed.\n\nReference · Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 93, p. 1462",
     "ref": "Hazzard Ch 93 — SKIN CANCER",
     "images": [],
     "topic": 2,
@@ -169230,46 +169237,46 @@
     "chapterTitle": "SKIN CANCER",
     "sourceType": "Hazzard practice",
     "sourceChecked": {
-      "release": "v393",
-      "route": "g6-audit",
+      "release": "v669",
+      "route": "fix70c-source-review",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed.",
       "locator": "p. 1462",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-02"
+      "changedAt": "2026-12-12T23:08:35+02:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Morbidity arises from serial excisions.** Postoperative morbidity stems primarily from flap or graft reconstruction after tumor clearance."
+          "body": ". Morbidity from excisions.** The extensive repair contributes more to morbidity."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Complications increase with older age.** Large studies document identical 7% postsurgical complication rates in older and younger adults."
+          "body": ". More complications when older.** Complication rates are the same in older and younger adults."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Functional and cognitive status matter.** Cognitive impairment and missed appointments directly affect consent, cooperation, and wound care (p. 1462)."
+          "body": ". Function and cognition matter.** Her cognitive limitations affect her suitability."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Margin control removes risk discussion.** High cure rates never eliminate the need for thorough informed consent. Patients and caregivers must understand reconstructive complexity, bleeding, and follow-up demands."
+          "body": ". No need to discuss risks.** A thorough discussion of risks and benefits is still needed."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Functional and cognitive limitations must guide Mohs surgery decisions even for high-risk tumors.** Impaired cognition and missed visits signal fragile consent capacity and wound-care adherence. Clinicians should confirm caregiver support and day-of-surgery tolerance before undertaking lengthy nasal reconstruction.\n"
+        "text": "**Mohs can be long and tedious, and physical or cognitive limitations may make a patient a poor candidate.** Complication rates do not differ by age, the repair rather than the serial excisions causes most morbidity, and a thorough discussion of risks, benefits and the day of surgery is still needed.\n"
       },
       {
         "options": [
@@ -169292,27 +169299,28 @@
         ]
       },
       {
-        "text": "\nTrap: Technical eligibility for Mohs never replaces assessing cognitive capacity and postoperative caregiver support."
+        "text": "\nReference · Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 93, p. 1462"
       }
-    ]
+    ],
+    "content_changed": true
   },
   {
     "id": "mcq-7852d33083e0520e7ba69bc8",
     "sourceIndex": 1987,
     "kind": "practice",
-    "q": "An older man who is medically fit for definitive local treatment has a biopsy-confirmed high-risk cutaneous squamous cell carcinoma. Which treatment approach is the usual choice for this risk category?",
+    "q": "An older man who is fit for definitive local treatment has a biopsy-confirmed high-risk cutaneous squamous cell carcinoma. Which treatment is usually chosen?",
     "o": [
       "Liquid-nitrogen cryosurgery using repeated freeze-thaw cycles",
       "Electrodesiccation and curettage with repeated curettage cycles",
       "Topical 5-fluorouracil or imiquimod applied to the affected area",
-      "Mohs micrographic surgery or excision with comprehensive margin control"
+      "Mohs surgery or excision with comprehensive margin control"
     ],
     "c": 3,
     "accepted": [
       3
     ],
     "t": "Hazzard",
-    "explanation": "**High-risk cutaneous squamous cell carcinoma requires Mohs surgery or margin-controlled excision.** High-risk features dramatically lower cure rates and carry substantial nodal metastasis risk. Complete histologic margin clearance at primary surgery is essential in fit candidates.\n\n**A. Liquid-nitrogen cryosurgery.** Standard cryotherapy treats isolated actinic keratoses without verifying tumor margins.\n**B. Electrodesiccation and curettage.** Electrodesiccation and curettage is suited only for low-risk lesions in low-risk sites.\n**C. Topical 5-fluorouracil or imiquimod.** Topical field creams target superficial keratoses or selected superficial basal cell carcinomas.\n**D. Mohs or margin-controlled excision.** Mohs surgery or margin-controlled excision confirms clear peripheral and deep tumor edges (pp. 1460–1462).\n\nTrap: Blind or topical therapies miss occult spread in high-risk squamous cell carcinoma.",
+    "explanation": "**High-risk keratinocyte carcinomas are usually treated with Mohs surgery or excision with comprehensive margin control.** The cure rate of other methods drops precipitously when high-risk factors are present; Mohs cures up to 96% of high-risk primary SCCs.\n\n**A. Cryosurgery.** Cryotherapy is the gold standard for isolated actinic keratoses, not high-risk SCC.\n**B. ED&C.** ED&C suits low-risk cancers in low-risk areas.\n**C. Topical 5-FU or imiquimod.** Topical agents treat actinic keratoses and selected superficial BCCs.\n**D. Mohs or margin-controlled excision.** This is the usual treatment for high-risk lesions.\n\nReference · Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 93, pp. 1460, 1462, Table 93-2",
     "ref": "Hazzard 8e, Ch 93 · pp. 1460–1462",
     "images": [],
     "topic": 26,
@@ -169321,46 +169329,46 @@
     "chapterTitle": "SKIN CANCER",
     "sourceType": "Hazzard practice",
     "sourceChecked": {
-      "release": "v367",
-      "route": "full-treatment-r3",
+      "release": "v669",
+      "route": "fix70c-source-review",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed.",
-      "locator": "pp. 1460–1462",
+      "locator": "pp. 1460, 1462, Table 93-2",
       "outcome": "VERIFIED",
-      "changedAt": "2026-11-30T03:30:00+00:00"
+      "changedAt": "2026-12-12T23:08:35+02:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Liquid-nitrogen cryosurgery.** Standard cryotherapy treats isolated actinic keratoses without verifying tumor margins."
+          "body": ". Cryosurgery.** Cryotherapy is the gold standard for isolated actinic keratoses, not high-risk SCC."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Electrodesiccation and curettage.** Electrodesiccation and curettage is suited only for low-risk lesions in low-risk sites."
+          "body": ". ED&C.** ED&C suits low-risk cancers in low-risk areas."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Topical 5-fluorouracil or imiquimod.** Topical field creams target superficial keratoses or selected superficial basal cell carcinomas."
+          "body": ". Topical 5-FU or imiquimod.** Topical agents treat actinic keratoses and selected superficial BCCs."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Mohs or margin-controlled excision.** Mohs surgery or margin-controlled excision confirms clear peripheral and deep tumor edges (pp. 1460–1462)."
+          "body": ". Mohs or margin-controlled excision.** This is the usual treatment for high-risk lesions."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**High-risk cutaneous squamous cell carcinoma requires Mohs surgery or margin-controlled excision.** High-risk features dramatically lower cure rates and carry substantial nodal metastasis risk. Complete histologic margin clearance at primary surgery is essential in fit candidates.\n"
+        "text": "**High-risk keratinocyte carcinomas are usually treated with Mohs surgery or excision with comprehensive margin control.** The cure rate of other methods drops precipitously when high-risk factors are present; Mohs cures up to 96% of high-risk primary SCCs.\n"
       },
       {
         "options": [
@@ -169383,7 +169391,7 @@
         ]
       },
       {
-        "text": "\nTrap: Blind or topical therapies miss occult spread in high-risk squamous cell carcinoma."
+        "text": "\nReference · Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 93, pp. 1460, 1462, Table 93-2"
       }
     ],
     "content_changed": true
@@ -169392,7 +169400,7 @@
     "id": "mcq-d947452d184273702d9073a0",
     "sourceIndex": 1988,
     "kind": "practice",
-    "q": "A 78-year-old woman is diagnosed with Merkel cell carcinoma after biopsy of a rapidly growing red-purple nodule on the cheek. Which statement about this malignancy is accurate?",
+    "q": "A 78-year-old woman is diagnosed with Merkel cell carcinoma after biopsy of a rapidly growing red-purple nodule on her cheek. Which statement about this tumor is correct?",
     "o": [
       "It is a squamous malignancy arising from epidermal keratinocytes",
       "Chronic immunosuppression is an established risk factor for it",
@@ -169404,7 +169412,7 @@
       1
     ],
     "t": "Hazzard",
-    "explanation": "**Chronic immunosuppression, cumulative ultraviolet exposure, and Merkel cell polyomavirus drive Merkel cell carcinoma.** This aggressive neuroendocrine cancer arises from basal epidermal Merkel cells in older adults. Lesions typically present as rapidly growing red-purple nodules on sun-exposed head and neck skin.\n\n**A. Squamous malignancy from epidermal keratinocytes.** Cutaneous squamous cell carcinoma arises from epidermal keratinocytes rather than Merkel cells.\n**B. Chronic immunosuppression as risk factor.** Chronic immunosuppression significantly raises Merkel cell carcinoma incidence and worsens prognosis (pp. 1469–1470). Transplant recipients, HIV patients, and hematologic malignancy patients face heightened risk.\n**C. Mainly on sun-protected trunk skin.** Older adults classically develop Merkel cell carcinoma on sun-exposed head and neck skin.\n**D. Indolent course with low nodal risk.** Merkel cell carcinoma follows an aggressive course with early regional nodal metastasis. Even minimal primaries carry at least a 15% to 20% occult nodal risk.\n\nTrap: Merkel cell carcinoma favors sun-exposed head and neck skin in older adults.",
+    "explanation": "**Merkel cell carcinoma is a rare, aggressive neuroendocrine skin cancer of older adults.** Its risk factors are extensive UV exposure, chronic immunosuppression and Merkel cell polyomavirus; in older adults it occurs on sun-exposed head and neck skin as a red-to-purple nodule that grows rapidly.\n\n**A. Keratinocyte cancer.** It arises from Merkel cells and is neuroendocrine.\n**B. Immunosuppression a risk.** Chronic immunosuppression is an established risk factor.\n**C. Sun-protected trunk.** In older adults it occurs on sun-exposed head and neck skin.\n**D. Indolent, low nodal risk.** It is aggressive, with a high risk of nodal spread.\n\nReference · Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 93, p. 1469",
     "ref": "Hazzard 8e, Ch 93 · pp. 1469–1470",
     "images": [],
     "topic": 26,
@@ -169413,46 +169421,46 @@
     "chapterTitle": "SKIN CANCER",
     "sourceType": "Hazzard practice",
     "sourceChecked": {
-      "release": "v367",
-      "route": "full-treatment-r3",
+      "release": "v669",
+      "route": "fix70c-source-review",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed.",
-      "locator": "pp. 1469–1470",
+      "locator": "p. 1469",
       "outcome": "VERIFIED",
-      "changedAt": "2026-11-30T03:30:00+00:00"
+      "changedAt": "2026-12-12T23:08:35+02:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Squamous malignancy from epidermal keratinocytes.** Cutaneous squamous cell carcinoma arises from epidermal keratinocytes rather than Merkel cells."
+          "body": ". Keratinocyte cancer.** It arises from Merkel cells and is neuroendocrine."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Chronic immunosuppression as risk factor.** Chronic immunosuppression significantly raises Merkel cell carcinoma incidence and worsens prognosis (pp. 1469–1470). Transplant recipients, HIV patients, and hematologic malignancy patients face heightened risk."
+          "body": ". Immunosuppression a risk.** Chronic immunosuppression is an established risk factor."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Mainly on sun-protected trunk skin.** Older adults classically develop Merkel cell carcinoma on sun-exposed head and neck skin."
+          "body": ". Sun-protected trunk.** In older adults it occurs on sun-exposed head and neck skin."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Indolent course with low nodal risk.** Merkel cell carcinoma follows an aggressive course with early regional nodal metastasis. Even minimal primaries carry at least a 15% to 20% occult nodal risk."
+          "body": ". Indolent, low nodal risk.** It is aggressive, with a high risk of nodal spread."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Chronic immunosuppression, cumulative ultraviolet exposure, and Merkel cell polyomavirus drive Merkel cell carcinoma.** This aggressive neuroendocrine cancer arises from basal epidermal Merkel cells in older adults. Lesions typically present as rapidly growing red-purple nodules on sun-exposed head and neck skin.\n"
+        "text": "**Merkel cell carcinoma is a rare, aggressive neuroendocrine skin cancer of older adults.** Its risk factors are extensive UV exposure, chronic immunosuppression and Merkel cell polyomavirus; in older adults it occurs on sun-exposed head and neck skin as a red-to-purple nodule that grows rapidly.\n"
       },
       {
         "options": [
@@ -169475,7 +169483,7 @@
         ]
       },
       {
-        "text": "\nTrap: Merkel cell carcinoma favors sun-exposed head and neck skin in older adults."
+        "text": "\nReference · Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 93, p. 1469"
       }
     ],
     "content_changed": true
@@ -169484,7 +169492,7 @@
     "id": "mcq-15662ea47a3077f0548b2025",
     "sourceIndex": 1989,
     "kind": "practice",
-    "q": "An older adult who is medically fit for definitive procedural therapy has cutaneous squamous cell carcinoma with perineural involvement on biopsy. Which local treatment approach is appropriate for this high-risk tumor?",
+    "q": "An older adult who is fit for definitive treatment has cutaneous squamous cell carcinoma with perineural involvement on biopsy. Which local treatment is appropriate?",
     "o": [
       "Liquid-nitrogen cryotherapy using repeated freeze-thaw cycles",
       "Active surveillance with periodic monitoring of lesion growth",
@@ -169496,7 +169504,7 @@
       2
     ],
     "t": "Hazzard",
-    "explanation": "**Perineural cutaneous squamous cell carcinoma requires Mohs surgery or excision with full margin control.** Tumor tracking along nerve sheaths extends beyond visible borders and raises recurrence and metastasis risk. Adjuvant local radiation may also be considered when perineural spread is extensive.\n\n**A. Liquid-nitrogen cryotherapy.** Cryotherapy destroys superficial tissue without evaluating deep dermal or perineural tumor margins. Freezing is reserved mainly for isolated actinic keratoses rather than invasive perineural carcinoma.\n**B. Active surveillance.** Active surveillance applies only to low-risk basal cell carcinomas with limited life expectancy. Observation leaves invasive perineural squamous cell carcinoma untreated in a medically fit patient.\n**C. Mohs or margin-controlled excision.** Complete microscopic margin mapping traces occult perineural tumor strands until clear margins are confirmed (pp. 1460–1462).\n**D. Topical photodynamic therapy.** Topical aminolevulinic acid photodynamic therapy treats superficial fields with lower clearance than excision.\n\nTrap: Surface ablation or surveillance leaves deep perineural tumor strands unexamined and untreated.",
+    "explanation": "**Perineural invasion is a high-risk factor, and high-risk lesions are treated with Mohs surgery or excision with comprehensive margin control.** Adjuvant radiation may occasionally be indicated for extensive perineural spread.\n\n**A. Cryotherapy.** Cryotherapy cannot assess deep or perineural margins.\n**B. Active surveillance.** Surveillance is discussed for low-risk BCC with limited life expectancy.\n**C. Mohs or margin-controlled excision.** This is the treatment for high-risk lesions.\n**D. Photodynamic therapy.** Excision gives more complete clearance than PDT.\n\nReference · Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 93, pp. 1460, 1462, Table 93-2",
     "ref": "Hazzard 8e, Ch 93 · pp. 1460–1462",
     "images": [],
     "topic": 26,
@@ -169505,46 +169513,46 @@
     "chapterTitle": "SKIN CANCER",
     "sourceType": "Hazzard practice",
     "sourceChecked": {
-      "release": "v367",
-      "route": "full-treatment-r3",
+      "release": "v669",
+      "route": "fix70c-source-review",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed.",
-      "locator": "pp. 1460–1462",
+      "locator": "pp. 1460, 1462, Table 93-2",
       "outcome": "VERIFIED",
-      "changedAt": "2026-11-30T03:30:00+00:00"
+      "changedAt": "2026-12-12T23:08:35+02:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Liquid-nitrogen cryotherapy.** Cryotherapy destroys superficial tissue without evaluating deep dermal or perineural tumor margins. Freezing is reserved mainly for isolated actinic keratoses rather than invasive perineural carcinoma."
+          "body": ". Cryotherapy.** Cryotherapy cannot assess deep or perineural margins."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Active surveillance.** Active surveillance applies only to low-risk basal cell carcinomas with limited life expectancy. Observation leaves invasive perineural squamous cell carcinoma untreated in a medically fit patient."
+          "body": ". Active surveillance.** Surveillance is discussed for low-risk BCC with limited life expectancy."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Mohs or margin-controlled excision.** Complete microscopic margin mapping traces occult perineural tumor strands until clear margins are confirmed (pp. 1460–1462)."
+          "body": ". Mohs or margin-controlled excision.** This is the treatment for high-risk lesions."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Topical photodynamic therapy.** Topical aminolevulinic acid photodynamic therapy treats superficial fields with lower clearance than excision."
+          "body": ". Photodynamic therapy.** Excision gives more complete clearance than PDT."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Perineural cutaneous squamous cell carcinoma requires Mohs surgery or excision with full margin control.** Tumor tracking along nerve sheaths extends beyond visible borders and raises recurrence and metastasis risk. Adjuvant local radiation may also be considered when perineural spread is extensive.\n"
+        "text": "**Perineural invasion is a high-risk factor, and high-risk lesions are treated with Mohs surgery or excision with comprehensive margin control.** Adjuvant radiation may occasionally be indicated for extensive perineural spread.\n"
       },
       {
         "options": [
@@ -169567,7 +169575,7 @@
         ]
       },
       {
-        "text": "\nTrap: Surface ablation or surveillance leaves deep perineural tumor strands unexamined and untreated."
+        "text": "\nReference · Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 93, pp. 1460, 1462, Table 93-2"
       }
     ],
     "content_changed": true
@@ -169668,7 +169676,7 @@
     "id": "mcq-65173f8bbd967b7c74a9f44f",
     "sourceIndex": 1991,
     "kind": "practice",
-    "q": "A 76-year-old man with multiple scalp actinic keratoses receives topical aminolevulinic acid therapy. Which mechanism explains destruction of the neoplastic cells?",
+    "q": "A 76-year-old man with multiple scalp actinic keratoses is treated with topical aminolevulinic acid followed by light. How are the abnormal cells destroyed?",
     "o": [
       "Formation of intracellular and extracellular ice causing thermal tissue injury",
       "Stimulation of a local immune response via toll-like receptor agonism",
@@ -169680,7 +169688,7 @@
       3
     ],
     "t": "Hazzard",
-    "explanation": "**Dysplastic cells convert aminolevulinic acid into porphyrins activated by light and oxygen.** Photodynamic therapy pairs a topical photosensitizer with visible illumination to trigger cytotoxic photochemical cell death. Clinicians should anticipate burning pain during scalp illumination and provide analgesia or cold air.\n\n**A. Intracellular and extracellular ice formation.** Freeze-thaw ice crystal injury is the mechanism of liquid-nitrogen cryotherapy. Cryotherapy at -196 °C is the standard treatment for isolated actinic keratoses.\n**B. Toll-like receptor immune stimulation.** Toll-like receptor-7 agonism stimulating local antitumor immunity describes topical imiquimod.\n**C. Thymidylate synthetase DNA blockade.** Inhibiting thymidylate synthetase to block DNA synthesis describes topical 5-fluorouracil. Topical 5-fluorouracil acts as a pyrimidine analog without light activation.\n**D. Light-activated porphyrins with oxygen.** Neoplastic keratinocytes absorb aminolevulinic acid and form light-sensitive porphyrins (pp. 1460–1461). Visible illumination in oxygen triggers reactive photochemical cell death.\n\nTrap: Photodynamic therapy offers strong cosmesis, yet burning scalp pain often limits patient tolerance.",
+    "explanation": "**Photodynamic therapy works in two steps.** Aminolevulinic acid is absorbed by neoplastic cells and converted to porphyrins, which absorb visible light and, in the presence of oxygen, trigger chemical reactions that kill the cells; burning pain at the site, especially on the head, is the main adverse effect.\n\n**A. Ice formation.** This is cryotherapy.\n**B. Toll-like receptor agonism.** This is imiquimod.\n**C. Thymidylate synthetase block.** This is 5-fluorouracil.\n**D. Light-activated porphyrins.** This is how photodynamic therapy acts.\n\nReference · Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 93, p. 1461",
     "ref": "Hazzard 8e, Ch 93 · pp. 1460–1461",
     "images": [],
     "topic": 26,
@@ -169689,46 +169697,46 @@
     "chapterTitle": "SKIN CANCER",
     "sourceType": "Hazzard practice",
     "sourceChecked": {
-      "release": "v367",
-      "route": "full-treatment-r3",
+      "release": "v669",
+      "route": "fix70c-source-review",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed.",
-      "locator": "pp. 1460–1461",
+      "locator": "p. 1461",
       "outcome": "VERIFIED",
-      "changedAt": "2026-11-30T03:30:00+00:00"
+      "changedAt": "2026-12-12T23:08:35+02:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Intracellular and extracellular ice formation.** Freeze-thaw ice crystal injury is the mechanism of liquid-nitrogen cryotherapy. Cryotherapy at -196 °C is the standard treatment for isolated actinic keratoses."
+          "body": ". Ice formation.** This is cryotherapy."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Toll-like receptor immune stimulation.** Toll-like receptor-7 agonism stimulating local antitumor immunity describes topical imiquimod."
+          "body": ". Toll-like receptor agonism.** This is imiquimod."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Thymidylate synthetase DNA blockade.** Inhibiting thymidylate synthetase to block DNA synthesis describes topical 5-fluorouracil. Topical 5-fluorouracil acts as a pyrimidine analog without light activation."
+          "body": ". Thymidylate synthetase block.** This is 5-fluorouracil."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Light-activated porphyrins with oxygen.** Neoplastic keratinocytes absorb aminolevulinic acid and form light-sensitive porphyrins (pp. 1460–1461). Visible illumination in oxygen triggers reactive photochemical cell death."
+          "body": ". Light-activated porphyrins.** This is how photodynamic therapy acts."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Dysplastic cells convert aminolevulinic acid into porphyrins activated by light and oxygen.** Photodynamic therapy pairs a topical photosensitizer with visible illumination to trigger cytotoxic photochemical cell death. Clinicians should anticipate burning pain during scalp illumination and provide analgesia or cold air.\n"
+        "text": "**Photodynamic therapy works in two steps.** Aminolevulinic acid is absorbed by neoplastic cells and converted to porphyrins, which absorb visible light and, in the presence of oxygen, trigger chemical reactions that kill the cells; burning pain at the site, especially on the head, is the main adverse effect.\n"
       },
       {
         "options": [
@@ -169751,7 +169759,7 @@
         ]
       },
       {
-        "text": "\nTrap: Photodynamic therapy offers strong cosmesis, yet burning scalp pain often limits patient tolerance."
+        "text": "\nReference · Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 93, p. 1461"
       }
     ],
     "content_changed": true
@@ -169760,7 +169768,7 @@
     "id": "mcq-eb783e907cd893a4c286d317",
     "sourceIndex": 1992,
     "kind": "practice",
-    "q": "A 78-year-old woman who is medically fit for definitive therapy has cutaneous squamous cell carcinoma arising in a chronic heel wound. Which local treatment is appropriate for this high-risk lesion?",
+    "q": "A 78-year-old woman who is fit for definitive treatment has a cutaneous squamous cell carcinoma arising in a chronic heel wound. Which local treatment is appropriate?",
     "o": [
       "Topical fluorouracil applied daily across the surrounding skin field",
       "Liquid-nitrogen cryotherapy applied directly to the surface lesion",
@@ -169772,7 +169780,7 @@
       3
     ],
     "t": "Hazzard",
-    "explanation": "**Cutaneous squamous cell carcinoma in a chronic heel wound requires excision with full margin control.** Both the foot location and chronic wound inflammation carry high recurrence and metastasis risks. Fit patients need histologic verification of clear deep and peripheral margins before closure.\n\n**A. Daily topical fluorouracil therapy.** Topical fluorouracil treats superficial actinic keratoses and selected in situ lesions. Surface creams cannot eradicate invasive squamous cell carcinoma embedded in a chronic wound.\n**B. Direct liquid-nitrogen cryotherapy.** Surface freezing provides no deep margin pathology and impairs foot wound healing. Clinicians reserve cryotherapy for isolated superficial precancers rather than invasive high-risk tumors.\n**C. Topical photodynamic light therapy.** Photodynamic therapy is a superficial field treatment with lower clearance than surgery. Light-based field therapy cannot assess or clear deep invasion inside scarred heel ulcers.\n**D. Mohs or full-margin surgical excision.** Mohs surgery or full-margin excision verifies clear deep and peripheral histologic margins (pp. 1460–1462). Complete margin control reduces local recurrence while conserving tissue on the heel.\n\nTrap: Superficial destructive therapies miss deep tumor invasion inside high-risk chronic foot wounds.",
+    "explanation": "**Both the foot and a chronic inflammatory process are high-risk features.** High-risk keratinocyte carcinomas are usually treated with Mohs surgery or excision with comprehensive margin control.\n\n**A. Topical fluorouracil.** Topical agents treat actinic keratoses and selected superficial BCCs.\n**B. Cryotherapy.** Cryotherapy cannot control deep margins.\n**C. Photodynamic therapy.** Excision clears more completely than PDT.\n**D. Mohs or margin-controlled excision.** This is the treatment for high-risk lesions.\n\nReference · Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 93, pp. 1460, 1462, Table 93-2",
     "ref": "Hazzard 8e, Ch 93 · pp. 1460–1462",
     "images": [],
     "topic": 26,
@@ -169781,46 +169789,46 @@
     "chapterTitle": "SKIN CANCER",
     "sourceType": "Hazzard practice",
     "sourceChecked": {
-      "release": "v367",
-      "route": "full-treatment-r3",
+      "release": "v669",
+      "route": "fix70c-source-review",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed.",
-      "locator": "pp. 1460–1462",
+      "locator": "pp. 1460, 1462, Table 93-2",
       "outcome": "VERIFIED",
-      "changedAt": "2026-11-30T03:30:00+00:00"
+      "changedAt": "2026-12-12T23:08:35+02:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Daily topical fluorouracil therapy.** Topical fluorouracil treats superficial actinic keratoses and selected in situ lesions. Surface creams cannot eradicate invasive squamous cell carcinoma embedded in a chronic wound."
+          "body": ". Topical fluorouracil.** Topical agents treat actinic keratoses and selected superficial BCCs."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Direct liquid-nitrogen cryotherapy.** Surface freezing provides no deep margin pathology and impairs foot wound healing. Clinicians reserve cryotherapy for isolated superficial precancers rather than invasive high-risk tumors."
+          "body": ". Cryotherapy.** Cryotherapy cannot control deep margins."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Topical photodynamic light therapy.** Photodynamic therapy is a superficial field treatment with lower clearance than surgery. Light-based field therapy cannot assess or clear deep invasion inside scarred heel ulcers."
+          "body": ". Photodynamic therapy.** Excision clears more completely than PDT."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Mohs or full-margin surgical excision.** Mohs surgery or full-margin excision verifies clear deep and peripheral histologic margins (pp. 1460–1462). Complete margin control reduces local recurrence while conserving tissue on the heel."
+          "body": ". Mohs or margin-controlled excision.** This is the treatment for high-risk lesions."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Cutaneous squamous cell carcinoma in a chronic heel wound requires excision with full margin control.** Both the foot location and chronic wound inflammation carry high recurrence and metastasis risks. Fit patients need histologic verification of clear deep and peripheral margins before closure.\n"
+        "text": "**Both the foot and a chronic inflammatory process are high-risk features.** High-risk keratinocyte carcinomas are usually treated with Mohs surgery or excision with comprehensive margin control.\n"
       },
       {
         "options": [
@@ -169843,7 +169851,7 @@
         ]
       },
       {
-        "text": "\nTrap: Superficial destructive therapies miss deep tumor invasion inside high-risk chronic foot wounds."
+        "text": "\nReference · Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 93, pp. 1460, 1462, Table 93-2"
       }
     ],
     "content_changed": true
@@ -169944,7 +169952,7 @@
     "id": "mcq-a6cb5dc8a8c23ae90075b9fe",
     "sourceIndex": 1994,
     "kind": "practice",
-    "q": "A 79-year-old woman has a lesion diagnosed as a keratoacanthoma. She asks why excision is being considered when such lesions can regress. Which explanation is consistent with Hazzard?",
+    "q": "A 79-year-old woman has a keratoacanthoma. She asks why excision is recommended when such lesions can regress. Which explanation is correct?",
     "o": [
       "Its slow growth over years makes the timing of excision predictable",
       "Its predictable spontaneous regression supports choosing observation of the lesion",
@@ -169956,7 +169964,7 @@
       2
     ],
     "t": "Hazzard",
-    "explanation": "**Keratoacanthoma has an unpredictable clinical course, so complete surgical excision is routinely recommended.** Although some lesions regress spontaneously, clinicians cannot reliably distinguish them from invasive squamous carcinoma. Excision provides definitive cure and full histologic evaluation.\n\n**A. Slow growth over many years.** Keratoacanthomas enlarge rapidly over 4 to 6 weeks rather than years.\n**B. Predictable spontaneous regression.** Spontaneous regression is unpredictable and never guaranteed for an individual lesion.\n**C. Unpredictable course supporting excision.** Clinicians cannot predict which keratoacanthoma will involute versus behave as invasive carcinoma (p. 1459).\n**D. Flat morphology without a nodule.** Keratoacanthoma classically presents as a raised, dome-shaped nodule with a central keratin plug.\n\nTrap: Possible spontaneous regression never justifies observation because invasive squamous carcinoma cannot be excluded.",
+    "explanation": "**Keratoacanthomas may involute spontaneously, but their course is difficult to predict, so excision is often recommended.** They grow rapidly over 4 to 6 weeks as a flesh-colored nodule with a central hyperkeratotic crater.\n\n**A. Slow growth over years.** Keratoacanthomas grow rapidly over 4 to 6 weeks.\n**B. Predictable regression.** Regression cannot be predicted.\n**C. Unpredictable course.** This is why excision is recommended.\n**D. Flat, no nodule.** It presents as a nodule with a central crater.\n\nReference · Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 93, p. 1459",
     "ref": "Hazzard Ch 93 — SKIN CANCER",
     "images": [],
     "topic": 26,
@@ -169965,46 +169973,46 @@
     "chapterTitle": "SKIN CANCER",
     "sourceType": "Hazzard practice",
     "sourceChecked": {
-      "release": "v393",
-      "route": "g6-audit",
+      "release": "v669",
+      "route": "fix70c-source-review",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed.",
       "locator": "p. 1459",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-02"
+      "changedAt": "2026-12-12T23:08:35+02:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Slow growth over many years.** Keratoacanthomas enlarge rapidly over 4 to 6 weeks rather than years."
+          "body": ". Slow growth over years.** Keratoacanthomas grow rapidly over 4 to 6 weeks."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Predictable spontaneous regression.** Spontaneous regression is unpredictable and never guaranteed for an individual lesion."
+          "body": ". Predictable regression.** Regression cannot be predicted."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Unpredictable course supporting excision.** Clinicians cannot predict which keratoacanthoma will involute versus behave as invasive carcinoma (p. 1459)."
+          "body": ". Unpredictable course.** This is why excision is recommended."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Flat morphology without a nodule.** Keratoacanthoma classically presents as a raised, dome-shaped nodule with a central keratin plug."
+          "body": ". Flat, no nodule.** It presents as a nodule with a central crater."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Keratoacanthoma has an unpredictable clinical course, so complete surgical excision is routinely recommended.** Although some lesions regress spontaneously, clinicians cannot reliably distinguish them from invasive squamous carcinoma. Excision provides definitive cure and full histologic evaluation.\n"
+        "text": "**Keratoacanthomas may involute spontaneously, but their course is difficult to predict, so excision is often recommended.** They grow rapidly over 4 to 6 weeks as a flesh-colored nodule with a central hyperkeratotic crater.\n"
       },
       {
         "options": [
@@ -170027,9 +170035,10 @@
         ]
       },
       {
-        "text": "\nTrap: Possible spontaneous regression never justifies observation because invasive squamous carcinoma cannot be excluded."
+        "text": "\nReference · Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 93, p. 1459"
       }
-    ]
+    ],
+    "content_changed": true
   },
   {
     "id": "mcq-5f6e9931b003fdb524b16043",
@@ -170040,14 +170049,14 @@
       "Assess for new distant metastases",
       "Follow changes in routine blood tests",
       "Track changes in competing comorbidities",
-      "Assess lesion growth and new symptoms"
+      "Assess tumor growth and new symptoms"
     ],
     "c": 3,
     "accepted": [
       3
     ],
     "t": "Hazzard",
-    "explanation": "**Active surveillance for low-risk basal cell carcinoma monitors lesion growth and new symptoms.** Periodic skin checks detect local enlargement, bleeding, pain, or ulceration early. Palliative treatment can then be offered if symptoms affect quality of life.\n\n**A. Assess for new distant metastases.** Distant metastasis from low-risk basal cell carcinoma is exceedingly rare.\n**B. Follow routine blood tests.** Basal cell carcinoma produces no blood-test tumor markers. Routine laboratory panels cannot detect local tumor progression.\n**C. Track competing comorbidities.** Monitoring general comorbidities guides overall prognosis and goals of care.\n**D. Assess lesion growth and symptoms.** Periodic skin checks watch for enlargement, bleeding, pain, ulceration, or odor (p. 1463).\n\nTrap: Active surveillance includes periodic skin checks because symptomatic lesions still warrant palliative care.",
+    "explanation": "**Active surveillance of a low-risk BCC means closely monitoring for tumor growth or the development of symptoms.** It lets patients with limited life expectancy avoid unnecessary treatment.\n\n**A. Distant metastases.** BCC metastasis is rare.\n**B. Routine blood tests.** Blood tests do not track a BCC.\n**C. Comorbidities.** Surveillance watches the lesion, not other conditions.\n**D. Growth and symptoms.** This is what surveillance monitors.\n\nReference · Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 93, p. 1463",
     "ref": "Hazzard Ch 93 — SKIN CANCER",
     "images": [],
     "topic": 26,
@@ -170056,46 +170065,46 @@
     "chapterTitle": "SKIN CANCER",
     "sourceType": "Hazzard practice",
     "sourceChecked": {
-      "release": "v393",
-      "route": "g6-audit",
+      "release": "v669",
+      "route": "fix70c-source-review",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed.",
       "locator": "p. 1463",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-02"
+      "changedAt": "2026-12-12T23:08:35+02:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Assess for new distant metastases.** Distant metastasis from low-risk basal cell carcinoma is exceedingly rare."
+          "body": ". Distant metastases.** BCC metastasis is rare."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Follow routine blood tests.** Basal cell carcinoma produces no blood-test tumor markers. Routine laboratory panels cannot detect local tumor progression."
+          "body": ". Routine blood tests.** Blood tests do not track a BCC."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Track competing comorbidities.** Monitoring general comorbidities guides overall prognosis and goals of care."
+          "body": ". Comorbidities.** Surveillance watches the lesion, not other conditions."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Assess lesion growth and symptoms.** Periodic skin checks watch for enlargement, bleeding, pain, ulceration, or odor (p. 1463)."
+          "body": ". Growth and symptoms.** This is what surveillance monitors."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Active surveillance for low-risk basal cell carcinoma monitors lesion growth and new symptoms.** Periodic skin checks detect local enlargement, bleeding, pain, or ulceration early. Palliative treatment can then be offered if symptoms affect quality of life.\n"
+        "text": "**Active surveillance of a low-risk BCC means closely monitoring for tumor growth or the development of symptoms.** It lets patients with limited life expectancy avoid unnecessary treatment.\n"
       },
       {
         "options": [
@@ -170118,27 +170127,28 @@
         ]
       },
       {
-        "text": "\nTrap: Active surveillance includes periodic skin checks because symptomatic lesions still warrant palliative care."
+        "text": "\nReference · Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 93, p. 1463"
       }
-    ]
+    ],
+    "content_changed": true
   },
   {
     "id": "mcq-444c15e90f9f516f44875745",
     "sourceIndex": 1996,
     "kind": "practice",
-    "q": "A man has a high-risk, nonsuperficial basal cell carcinoma of the face, and individualized assessment confirms a contraindication to surgery. Which local alternative is described for this situation?",
+    "q": "A man has a high-risk, nonsuperficial basal cell carcinoma on the face, and surgery is contraindicated. Which local treatment is appropriate?",
     "o": [
       "Topical imiquimod cream",
       "Topical fluorouracil cream",
       "Active surveillance alone",
-      "Fractionated radiation therapy"
+      "Fractionated radiation"
     ],
     "c": 3,
     "accepted": [
       3
     ],
     "t": "Hazzard",
-    "explanation": "**Fractionated radiation therapy is the nonsurgical alternative for high-risk facial basal cell carcinoma.** Radiation provides 90% to 96% five-year cure rates when surgery is contraindicated. Life expectancy should not exceed 15 years given late radiation-induced secondary skin cancer risk.\n\n**A. Topical imiquimod cream.** Topical 5% imiquimod treats actinic keratoses and selected low-risk superficial lesions off the face.\n**B. Topical fluorouracil cream.** Topical 5% fluorouracil treats superficial lesions when conventional therapy is impractical. Topical chemotherapy fails against deeper nodular or morpheaform facial basal cell carcinomas.\n**C. Active surveillance alone.** Active surveillance suits only low-risk lesions in low-risk areas with limited life expectancy.\n**D. Fractionated radiation therapy.** Fractionated radiation therapy provides effective curative local control when facial surgery is contraindicated (pp. 1461, 1463). Older adults often receive hypofractionated schedules because late cosmetic skin changes matter less.\n\nTrap: Topical creams and observation fail against deep high-risk facial basal cell carcinoma.",
+    "explanation": "**Fractionated radiation therapy is used when surgery is contraindicated or would give a poor functional result.** Five-year cure rates are 90% to 96% for BCC and SCC; it needs multiple visits and, because of late secondary skin cancers, is not ideal with a life expectancy over 15 years.\n\n**A. Imiquimod.** Topical imiquimod treats actinic keratoses and selected low-risk superficial BCCs.\n**B. Fluorouracil.** Topical 5-FU treats actinic keratoses and selected low-risk superficial BCCs.\n**C. Surveillance.** Surveillance is for low-risk lesions with limited life expectancy.\n**D. Fractionated radiation.** Radiation is the option when surgery is contraindicated.\n\nReference · Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 93, p. 1461",
     "ref": "Hazzard 8e, Ch 93 · pp. 1461, 1463",
     "images": [],
     "topic": 40,
@@ -170147,46 +170157,46 @@
     "chapterTitle": "SKIN CANCER",
     "sourceType": "Hazzard practice",
     "sourceChecked": {
-      "release": "v367",
-      "route": "full-treatment-r3",
+      "release": "v669",
+      "route": "fix70c-source-review",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed.",
-      "locator": "pp. 1461, 1463",
+      "locator": "p. 1461",
       "outcome": "VERIFIED",
-      "changedAt": "2026-11-30T03:30:00+00:00"
+      "changedAt": "2026-12-12T23:08:35+02:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Topical imiquimod cream.** Topical 5% imiquimod treats actinic keratoses and selected low-risk superficial lesions off the face."
+          "body": ". Imiquimod.** Topical imiquimod treats actinic keratoses and selected low-risk superficial BCCs."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Topical fluorouracil cream.** Topical 5% fluorouracil treats superficial lesions when conventional therapy is impractical. Topical chemotherapy fails against deeper nodular or morpheaform facial basal cell carcinomas."
+          "body": ". Fluorouracil.** Topical 5-FU treats actinic keratoses and selected low-risk superficial BCCs."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Active surveillance alone.** Active surveillance suits only low-risk lesions in low-risk areas with limited life expectancy."
+          "body": ". Surveillance.** Surveillance is for low-risk lesions with limited life expectancy."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Fractionated radiation therapy.** Fractionated radiation therapy provides effective curative local control when facial surgery is contraindicated (pp. 1461, 1463). Older adults often receive hypofractionated schedules because late cosmetic skin changes matter less."
+          "body": ". Fractionated radiation.** Radiation is the option when surgery is contraindicated."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Fractionated radiation therapy is the nonsurgical alternative for high-risk facial basal cell carcinoma.** Radiation provides 90% to 96% five-year cure rates when surgery is contraindicated. Life expectancy should not exceed 15 years given late radiation-induced secondary skin cancer risk.\n"
+        "text": "**Fractionated radiation therapy is used when surgery is contraindicated or would give a poor functional result.** Five-year cure rates are 90% to 96% for BCC and SCC; it needs multiple visits and, because of late secondary skin cancers, is not ideal with a life expectancy over 15 years.\n"
       },
       {
         "options": [
@@ -170209,7 +170219,7 @@
         ]
       },
       {
-        "text": "\nTrap: Topical creams and observation fail against deep high-risk facial basal cell carcinoma."
+        "text": "\nReference · Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 93, p. 1461"
       }
     ],
     "content_changed": true
@@ -170218,7 +170228,7 @@
     "id": "mcq-0c439d579cf3c7509a125eb2",
     "sourceIndex": 1997,
     "kind": "practice",
-    "q": "An 82-year-old woman has a biopsy-confirmed high-risk basal cell carcinoma on the nose. Geriatric assessment finds her medically fit for definitive treatment, able to participate in decision-making, and supported for wound care. Which local treatment is the gold standard for this lesion?",
+    "q": "An 82-year-old woman has a biopsy-confirmed high-risk basal cell carcinoma on her nose. She is fit for definitive treatment, takes part in decisions and has support for wound care. Which treatment is the gold standard?",
     "o": [
       "Topical imiquimod cream",
       "Electrodesiccation and curettage",
@@ -170230,7 +170240,7 @@
       3
     ],
     "t": "Hazzard",
-    "explanation": "**Mohs micrographic surgery is the gold standard for high-risk nasal basal cell carcinoma.** The nose lies in the high-risk facial mask area where tissue preservation is vital. Complication rates match younger adults at 7%, and cure rates exceed 98%.\n\n**A. Topical imiquimod cream.** Topical 5% imiquimod is restricted to actinic keratoses and selected low-risk superficial lesions. Cream therapy cannot clear an invasive high-risk basal cell carcinoma on the nose.\n**B. Electrodesiccation and curettage.** Electrodesiccation and curettage lacks microscopic margin control and fails often on nasal tumors. Cure rates fall below 50% for nodular basal cell carcinoma on the lower nose.\n**C. Liquid-nitrogen cryotherapy.** Cryotherapy treats isolated actinic keratoses and provides zero histologic margin verification. Ablative freezing risks incomplete clearance and high recurrence for high-risk facial tumors.\n**D. Mohs micrographic surgery.** Real-time horizontal margin mapping evaluates nearly 100% of peripheral and deep tumor margins (pp. 1460, 1462). Mohs surgery delivers 98% to 99% local control while sparing healthy nasal tissue.\n\nTrap: Advanced age alone should never downgrade a fit patient from gold-standard Mohs surgery.",
+    "explanation": "**Mohs micrographic surgery is the gold standard for high-risk keratinocyte carcinoma.** The nose is in the high-risk mask area of the face; primary BCCs treated with Mohs have only a 1% recurrence rate, and complication rates do not differ by age.\n\n**A. Imiquimod.** Topical imiquimod treats selected low-risk superficial BCCs.\n**B. ED&C.** ED&C suits low-risk cancers in low-risk areas.\n**C. Cryotherapy.** Cryotherapy is the gold standard for isolated actinic keratoses.\n**D. Mohs surgery.** Mohs is the gold standard for high-risk lesions.\n\nReference · Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 93, pp. 1460, 1462, Table 93-2",
     "ref": "Hazzard 8e, Ch 93 · pp. 1460, 1462",
     "images": [],
     "topic": 26,
@@ -170239,46 +170249,46 @@
     "chapterTitle": "SKIN CANCER",
     "sourceType": "Hazzard practice",
     "sourceChecked": {
-      "release": "v367",
-      "route": "full-treatment-r3",
+      "release": "v669",
+      "route": "fix70c-source-review",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed.",
-      "locator": "pp. 1460, 1462",
+      "locator": "pp. 1460, 1462, Table 93-2",
       "outcome": "VERIFIED",
-      "changedAt": "2026-11-30T03:30:00+00:00"
+      "changedAt": "2026-12-12T23:08:35+02:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Topical imiquimod cream.** Topical 5% imiquimod is restricted to actinic keratoses and selected low-risk superficial lesions. Cream therapy cannot clear an invasive high-risk basal cell carcinoma on the nose."
+          "body": ". Imiquimod.** Topical imiquimod treats selected low-risk superficial BCCs."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Electrodesiccation and curettage.** Electrodesiccation and curettage lacks microscopic margin control and fails often on nasal tumors. Cure rates fall below 50% for nodular basal cell carcinoma on the lower nose."
+          "body": ". ED&C.** ED&C suits low-risk cancers in low-risk areas."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Liquid-nitrogen cryotherapy.** Cryotherapy treats isolated actinic keratoses and provides zero histologic margin verification. Ablative freezing risks incomplete clearance and high recurrence for high-risk facial tumors."
+          "body": ". Cryotherapy.** Cryotherapy is the gold standard for isolated actinic keratoses."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Mohs micrographic surgery.** Real-time horizontal margin mapping evaluates nearly 100% of peripheral and deep tumor margins (pp. 1460, 1462). Mohs surgery delivers 98% to 99% local control while sparing healthy nasal tissue."
+          "body": ". Mohs surgery.** Mohs is the gold standard for high-risk lesions."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Mohs micrographic surgery is the gold standard for high-risk nasal basal cell carcinoma.** The nose lies in the high-risk facial mask area where tissue preservation is vital. Complication rates match younger adults at 7%, and cure rates exceed 98%.\n"
+        "text": "**Mohs micrographic surgery is the gold standard for high-risk keratinocyte carcinoma.** The nose is in the high-risk mask area of the face; primary BCCs treated with Mohs have only a 1% recurrence rate, and complication rates do not differ by age.\n"
       },
       {
         "options": [
@@ -170301,7 +170311,7 @@
         ]
       },
       {
-        "text": "\nTrap: Advanced age alone should never downgrade a fit patient from gold-standard Mohs surgery."
+        "text": "\nReference · Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 93, pp. 1460, 1462, Table 93-2"
       }
     ],
     "content_changed": true
