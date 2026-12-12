@@ -560,7 +560,11 @@ function glueCiteTokens(group){
   }
 }
 const editionSource=String.raw`(?:Harrison(?:['’]s)?|Hazzard(?:['’]s)?|Ham['’]s)\s+\d{1,2}(?:e\b|(?:st|nd|rd|th)\s+ed(?:ition)?\.?)`;
-const printedPage=String.raw`(?:pp?\.?\s*\d+|pages?\s+\d+|עמ[׳']?\s*\d+)(?:\s*[–—−-]\s*\d+)?(?:\s*,\s*\d+(?:\s*[–—−-]\s*\d+)?)*`;
+// The one page-list pattern ("435", "713-714", "435, 451") for every screen that strips, groups or links page cites.
+// A listed page ends at a word boundary, so "p. 1423, 8th TNM" cites p. 1423 and leaves "8th TNM" as text.
+const pageNumber=String.raw`\d+(?![\p{L}\p{N}])`;
+const PAGE_LIST=String.raw`${pageNumber}(?:\s*[–—−-]\s*${pageNumber})?(?:\s*,\s*${pageNumber}(?:\s*[–—−-]\s*${pageNumber})?)*`;
+const printedPage=String.raw`(?:pp?\.?\s*|pages?\s+|עמ[׳']?\s*)${PAGE_LIST}`;
 const printedLocator=String.raw`(?:${printedPage}|(?:Tables?|Fig(?:ure)?s?\.?|Box|Chapter|Ch\.|section|§)\s+\d+(?:[-–.]\d+)*[a-z]?)`;
 const surname=String.raw`[A-ZÀ-Ž][\p{L}'’.-]+`;
 const journalWords=String.raw`(?:[A-Z][\w.-]*|of|and|the)`;
@@ -855,6 +859,6 @@ function decorateBlocks(root){
   }
   markTraps(root);
 }
-  return {nonProseSelector,isProseNode,isProseRange,proseWalker,formatHebrewReferences,isolateMixedText,renderMarkdown,prepareMarkdown,smoothPageMarkers,searchText,searchBlocks,textKey,applyLayout,formatReadEndMatter,placeOpeningPage,presentChapter,headingLabel,wrapInlineCitations,isCitationAside,withoutCitationAsides,
+  return {nonProseSelector,isProseNode,isProseRange,proseWalker,formatHebrewReferences,isolateMixedText,renderMarkdown,prepareMarkdown,smoothPageMarkers,searchText,searchBlocks,textKey,applyLayout,formatReadEndMatter,placeOpeningPage,presentChapter,headingLabel,wrapInlineCitations,isCitationAside,withoutCitationAsides,PAGE_LIST,
     BLOCK_LABEL,PRACTICE_LABEL,blockLead,textDir,disclosure,practiceFold,sourceText,foldPractice,decorateBlocks};
 })();

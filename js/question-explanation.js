@@ -43,7 +43,7 @@ window.HazzardCreateQuestionExplanation=({isProseRange, proseWalker, questionScr
       node.classList.add('answer-source-original','reading-source-former');
     }
     // These expressions consume locators only. For example, "Table 95-1 prints..." is clinical prose.
-    const point=String.raw`(?:pp?\.?|pages?|עמ[׳']?|עמודים)\s*\d+(?:[–−—-]\s*\d+)?(?:\s*,\s*\d+(?:[–−—-]\s*\d+)?)*`;
+    const point=String.raw`(?:pp?\.?|pages?|עמ[׳']?|עמודים)\s*`+HazzardChapterContent.PAGE_LIST;
     const obj=String.raw`(?:tables?|fig(?:ure)?s?\.?|boxes|box|טבלה|לוח|איור)\s*\d+(?:[.‑–−—-]\d+)+(?:[A-Za-z])?`;
     const book=String.raw`(?:(?:Hazzard|Harrison|Ham[’']s)(?:\s*\d{1,2}(?:e|th(?: ed\\.)?))?[,:\s]*)?`;
     const locator=book+'(?:'+point+'|'+obj+')';
@@ -52,6 +52,8 @@ window.HazzardCreateQuestionExplanation=({isProseRange, proseWalker, questionScr
     const chapterAside=chapterBook?/^\s*\*?\s*chaps?\.?\s*(?:[A-Z]?\d{1,3}(?![\dA-Za-z])|\d+[\w-]*-->\s*$)/iu:null;
     const aside=new RegExp(String.raw`[([]((?:[^()[\]\n]|\([^()\n]*\)){1,${chapterBook?400:180}})[)\]]`,'gu');
     const links='a[href^="https://"],a[href^="http://"],a.mcq-ref-page,a.pg-cite,a.cite-line';
+    // A page number in a clinical aside leaves the text without dropping its diagnosis, threshold or qualifier.
+    const plainPage=new RegExp(String.raw`(?<![\p{L}\d])(?:pp?\.|p(?=\d)|pages?\s+)\s*`+HazzardChapterContent.PAGE_LIST,'giu');
     for(const p of body.querySelectorAll('p,li')){
       if(p.closest('.mcq-ref-bar')||p.querySelector('p,li'))continue;
       const raw=p.textContent;
@@ -96,8 +98,6 @@ window.HazzardCreateQuestionExplanation=({isProseRange, proseWalker, questionScr
           }
         }else add(m[1],anchor?.getAttribute('href'));
       }
-      // Also remove a page number from a clinical aside without dropping its diagnosis, threshold or qualifier.
-      const plainPage=/(?<![\p{L}\d])(?:pp?\.|p(?=\d)|pages?\s+)\s*\d{1,4}(?:[–−—-]\s*\d{1,4})?(?:\s*,\s*\d{1,4}(?:[–−—-]\s*\d{1,4})?)*/giu;
       const walk=proseWalker(p),texts=[];
       while(walk.nextNode())if(!walk.currentNode.parentElement.closest('a,.answer-source-original,.study-abbr,[data-reader-metadata]'))texts.push(walk.currentNode);
       for(const node of texts)for(const hit of [...node.data.matchAll(plainPage)].reverse()){
@@ -246,6 +246,7 @@ window.HazzardCreateQuestionExplanation=({isProseRange, proseWalker, questionScr
       if(longer&&!ownLink)el.hidden=true;
     }
     label.textContent='Sources'+(works.size?' ('+works.size+')':'');
+    for(const row of fold.querySelectorAll('p'))linkRow(row);
     section.append(fold);
   }
 
@@ -268,7 +269,13 @@ window.HazzardCreateQuestionExplanation=({isProseRange, proseWalker, questionScr
       link.dataset.readerMetadata='summary-passage';link.dir=section.dir;link.lang=section.lang;
       link.textContent=section.lang==='he'?'סיכום הפרק':'Chapter summary';row.append(link);fold.append(row);
     }
-    link.href=href;
+    link.href=href;linkRow(link.parentElement);
+  }
+  // A Sources row that is one link keeps a 44 px row (css/reader-navigation.css); a link inside a line of text stays inline.
+  // The source line itself (mcq-view sourceLine adds its page links later) is always a line of text.
+  function linkRow(row){
+    const links=row.querySelectorAll('a[href]');
+    row.classList.toggle('answer-source-link-row',!row.matches('.mcq-source-row,.answer-reference,.mcq-ref-bar')&&links.length===1&&row.textContent.trim()===links[0].textContent.trim());
   }
 
   function sourceLinkLabel(label,he){

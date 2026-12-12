@@ -1,11 +1,12 @@
 """Build the first-user picture guide: guide.html and guide/NN.webp.
 
-Each step is a real screenshot of this checkout at 412 px in both themes, with the control
-outlined in the screenshot. A refresh uses a restored profile and excludes personal free text.
-Run after a release changes a screen the guide shows, then run tools/generate_asset_list.py:
+Each step is a real screenshot of this checkout at 360 px (his phone) in both themes, in an empty
+browser profile (never a backup or personal data), with the control outlined in the screenshot.
+Run after a release changes a screen the guide shows (step numbers rebuild only those steps),
+then run tools/generate_asset_list.py:
 
     python tools/build_guide.py
-    python tools/build_guide.py --backup PATH 10
+    python tools/build_guide.py 6 9
 """
 import argparse
 import functools
@@ -56,13 +57,6 @@ def metrics(page, targets):
         assert bounds and bounds['width'] > 0 and bounds['height'] > 0, f'guide target missing: {target}'
         boxes.append(tuple(bounds[key] for key in ('x', 'y', 'width', 'height')))
     return boxes
-
-
-def restore(page, url, backup):
-    page.goto(url+'?tab=settings&panel=backup', wait_until='domcontentloaded')
-    page.locator('#restoreNotebook').wait_for()
-    page.locator('#notebookBackupFile').set_input_files(backup)
-    page.wait_for_function("() => /^(Backup merged|Everything in this backup is already saved)/.test(document.querySelector('#backupStatus')?.textContent)", timeout=90000)
 
 
 def steps(page, url):
@@ -157,7 +151,7 @@ def steps(page, url):
     page.locator('#notebookChapterList .nb-highlight a.nb-quote').first.wait_for()
     mark=box(page,'#notebookChapterList .nb-highlight a.nb-quote')
     yield ('Find a saved passage',
-           'Open Notebook from the header. Find a chapter and source group or use Search notebook. Tap a highlight to open it in the book, summary or answer explanation.',
+           'Open Notebook from the header. Open a chapter, then its Book, Summary, Revision, Tables or Questions group, or use Search notebook. Tap a highlight to open it in the book, summary or answer explanation.',
            420, [box(page, '#notebookSearch'), mark], [])
 
     go('?chapter=bank&q=mcq-834756aabc08598d8f45a7f5', 1500)
@@ -169,7 +163,7 @@ def steps(page, url):
     result.evaluate("element => element.scrollIntoView({block: 'center'})")
     result_box = box(page, '.mcq-result')
     yield ('Check an answer',
-           'Tap the crossed-circle icon to cross out or restore an option. Choose an answer, then scroll down for the result and explanation. Back takes you to the previous question.',
+           'Tap the crossed-circle icon to cross out or restore an option. Choose an answer, then scroll down for the result and explanation. Back goes to the previous question in a set, or to the list you opened the question from. Try again clears an answered question so you can answer it again.',
            420, [result_box], [])
 
     save = page.locator('[data-review-later]').first
@@ -362,7 +356,6 @@ img{display:block;width:100%;height:auto}
 
 def main():
     parser=argparse.ArgumentParser(description=__doc__)
-    parser.add_argument('--backup',type=Path)
     parser.add_argument('sections',type=int,nargs='*')
     args=parser.parse_args()
     only=set(args.sections)
@@ -381,8 +374,6 @@ def main():
         for theme in ('light','dark'):
             ctx = browser.new_context(viewport={'width':WIDTH,'height':HEIGHT},device_scale_factor=SCALE,color_scheme=theme,service_workers='block')
             page = ctx.new_page()
-            if args.backup:
-                restore(page,url,args.backup)
             page.goto(url+'?tab=settings')
             page.locator('[data-theme-choice='+theme+']').click()
             page.locator('[data-size=medium]').click()

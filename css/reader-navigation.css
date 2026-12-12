@@ -275,11 +275,14 @@ body #mcqViewport .mcq-option-row:has(.wrong) {background:color-mix(in srgb,#d95
  .directory-topic-list small,.directory-topic-empty {color:var(--muted);font-size:var(--type-label)}
  .directory-topic-empty {margin:var(--s2)}
  .test-length input {inline-size:5em}
+ /* Sources fold: a link inside a line of text keeps the line's own height, font and spacing; its tap area reaches 44 px
+    through block padding, which an inline box does not add to the line. A row that is one link keeps a 44 px row. */
  body #mcqViewport .mcq-explanation .answer-sources a[href] {
-   display:inline-flex;align-items:center;min-inline-size:44px;min-block-size:44px!important;padding-inline:6px;
-   font:500 max(13px,var(--type-label))/1.4 var(--ui);overflow-wrap:anywhere;vertical-align:middle
+   display:inline!important;min-inline-size:0;margin:0;padding-inline:0;padding-block:max(0px,calc((44px - 1lh) / 2));
+   font:inherit;vertical-align:baseline;overflow-wrap:anywhere;text-decoration:underline;text-underline-offset:.16em
  }
- #mcqViewport .mcq-explanation .answer-sources a[href*="studyQ"] {display:flex;width:fit-content}
+ #mcqViewport .mcq-explanation .answer-sources .answer-source-link-row {display:flex;align-items:center;min-block-size:44px}
+ #mcqViewport .mcq-explanation .answer-sources .answer-source-link-row > a[href] {padding-block:0;font:500 max(13px,var(--type-label))/1.4 var(--ui)}
  #mcqViewport .notebook-arrival-fallback {outline:2px solid var(--accent);outline-offset:3px;border-radius:3px}
  .previous-test {margin-block:12px;padding:12px;border:1px solid var(--rule);border-radius:8px}
  .test-selection {color:var(--muted);font-size:var(--type-label)}
