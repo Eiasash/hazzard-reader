@@ -34637,7 +34637,7 @@
       0
     ],
     "t": "Hazzard",
-    "explanation": "**Free-radical renal aging acts mainly through lipid peroxidation injuring proteins, lipids, and nucleic acids.** Caloric restriction lowers free-radical generation and lipid peroxides, preventing age-related glomerulosclerosis in experimental rodents. Vitamin E reduced oxidative markers in rats without preventing glomerulosclerosis, and human antioxidant trials disappointed.\n\n**A. Lipid peroxidation of macromolecules.** Lipid peroxidation is the primary downstream consequence of free-radical generation damaging cellular macromolecules (p.1274). Caloric restriction curtails both free radicals and lipid peroxides to preserve aging kidney structure.\n**B. Mesangial proliferation in glomeruli.** Mesangial proliferation characterizes specific glomerulopathies rather than the main consequence of free-radical injury. Oxidative renal aging instead centers on lipid peroxidation of proteins, lipids, and nucleic acids.\n**C. Efferent arteriolar constriction.** Efferent arteriolar constriction mediates intraglomerular hypertension in hemodynamic models of renal injury. Hemodynamic hyperfiltration differs from the oxidative lipid-peroxidation mechanism targeted by caloric restriction.\n**D. Tubular protein toxicity.** Tubular protein toxicity causes tubulointerstitial fibrosis secondary to heavy proteinuria rather than free radicals.\n\nReference · Hazzard 8e, pp. 1269, 1272, 1274–1275.",
+    "explanation": "**One explanation for the effect of caloric restriction on kidney aging is less free-radical and lipid-peroxide generation.** The main consequence of free-radical production is lipid peroxidation, which damages cellular proteins, lipids and nucleic acids; vitamin E in rats reduced oxidative markers but glomerulosclerosis still developed.\n\n**A. Lipid peroxidation.** Lipid peroxidation, with damage to proteins, lipids and nucleic acids, is the main consequence of free-radical production.\n**B. Mesangial proliferation.** Mesangial expansion with age is thought to be benign and is not the free-radical mechanism.\n**C. Efferent constriction.** Raised intraglomerular pressure belongs to the hyperfiltration hypothesis, a separate explanation.\n**D. Tubular protein toxicity.** Protein toxicity to the tubule is described in proteinuric rats, not as the free-radical consequence.\n\nReference · Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 82, pp. 1272, 1274",
     "ref": "Hazzard 8e (marked) · p.1274",
     "images": [],
     "topic": 0,
@@ -34648,46 +34648,46 @@
     "topics": [],
     "label": "Source: Hazzard 8e (marked) · p.1274",
     "sourceChecked": {
-      "release": "v558",
-      "route": "v556-h8-option-balance",
+      "release": "v669",
+      "route": "fix70c-source-review",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed.",
       "locator": "p. 1274",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-09T01:00:00+02:00"
+      "changedAt": "2026-12-12T23:07:15+02:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Lipid peroxidation of macromolecules.** Lipid peroxidation is the primary downstream consequence of free-radical generation damaging cellular macromolecules (p.1274). Caloric restriction curtails both free radicals and lipid peroxides to preserve aging kidney structure."
+          "body": ". Lipid peroxidation.** Lipid peroxidation, with damage to proteins, lipids and nucleic acids, is the main consequence of free-radical production."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Mesangial proliferation in glomeruli.** Mesangial proliferation characterizes specific glomerulopathies rather than the main consequence of free-radical injury. Oxidative renal aging instead centers on lipid peroxidation of proteins, lipids, and nucleic acids."
+          "body": ". Mesangial proliferation.** Mesangial expansion with age is thought to be benign and is not the free-radical mechanism."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Efferent arteriolar constriction.** Efferent arteriolar constriction mediates intraglomerular hypertension in hemodynamic models of renal injury. Hemodynamic hyperfiltration differs from the oxidative lipid-peroxidation mechanism targeted by caloric restriction."
+          "body": ". Efferent constriction.** Raised intraglomerular pressure belongs to the hyperfiltration hypothesis, a separate explanation."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Tubular protein toxicity.** Tubular protein toxicity causes tubulointerstitial fibrosis secondary to heavy proteinuria rather than free radicals."
+          "body": ". Tubular protein toxicity.** Protein toxicity to the tubule is described in proteinuric rats, not as the free-radical consequence."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Free-radical renal aging acts mainly through lipid peroxidation injuring proteins, lipids, and nucleic acids.** Caloric restriction lowers free-radical generation and lipid peroxides, preventing age-related glomerulosclerosis in experimental rodents. Vitamin E reduced oxidative markers in rats without preventing glomerulosclerosis, and human antioxidant trials disappointed.\n"
+        "text": "**One explanation for the effect of caloric restriction on kidney aging is less free-radical and lipid-peroxide generation.** The main consequence of free-radical production is lipid peroxidation, which damages cellular proteins, lipids and nucleic acids; vitamin E in rats reduced oxidative markers but glomerulosclerosis still developed.\n"
       },
       {
         "options": [
@@ -34710,7 +34710,7 @@
         ]
       },
       {
-        "text": "\nReference · Hazzard 8e, pp. 1269, 1272, 1274–1275."
+        "text": "\nReference · Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 82, pp. 1272, 1274"
       }
     ],
     "content_changed": true
@@ -90305,7 +90305,7 @@
     "id": "mcq-b4b851368cfd1976c5e26f8c",
     "sourceIndex": 1127,
     "kind": "practice",
-    "q": "A 77-year-old man with chronic kidney disease is found in an outpatient clinic to have asymptomatic, non-life-threatening hyperkalemia without ECG abnormalities. What is the initial outpatient approach described in Hazzard?",
+    "q": "A 77-year-old man with chronic kidney disease is found in clinic to have asymptomatic, non-life-threatening hyperkalemia with a normal ECG. What is the initial approach?",
     "o": [
       "Administer intravenous calcium gluconate, monitor ECGs, and stabilize cardiac membranes",
       "Discontinue causative drugs, improve hydration, and correct reversible renal decline",
@@ -90317,7 +90317,7 @@
       1
     ],
     "t": "Hazzard",
-    "explanation": "**Asymptomatic hyperkalemia without ECG changes is treated initially by stopping culprits and improving hydration.** Emergency treatments such as intravenous calcium, insulin, beta-agonists, sodium bicarbonate, or dialysis are reserved for severe hyperkalemia or ECG changes. When RAAS inhibitors remain indicated in CKD, potassium-lowering strategies are often considered before permanently stopping therapy.\n\n**A. Intravenous calcium membrane stabilization.** Intravenous calcium gluconate treats hyperkalemia only when ECG changes or bradycardia occur. An asymptomatic outpatient with a normal ECG does not require immediate membrane stabilization.\n**B. Stop culprits and improve hydration.** Stopping culprit drugs and restoring hydration safely treat stable outpatient hyperkalemia (p. 1271).\n**C. Insulin and beta-agonist shifting.** Intravenous insulin and beta-agonists shift potassium during severe hyperkalemia with cardiac toxicity. Shifting agents do not remove body potassium and are unnecessary for stable outpatients.\n**D. Urgent hemodialysis and resin removal.** Urgent hemodialysis and potassium binders are reserved for severe or refractory hyperkalemia. Conservative removal of reversible triggers comes first when the ECG is normal.\n\nReference · Hazzard 8e, p. 1271. Harrison 22e, pp. 360–361. KDIGO 2024 Clinical Practice Guideline.",
+    "explanation": "**Treatment of hyperkalemia is set by its severity and its cardiac effects.** Asymptomatic, non-life-threatening hyperkalemia can be handled as an outpatient by eliminating causative medications, improving hydration and addressing reversible causes of reduced kidney function; immediate interventions are for conduction delay or bradycardia.\n\n**A. IV calcium gluconate.** Membrane stabilization is for severe hyperkalemia with conduction delays or bradycardia.\n**B. Stop culprits, hydrate, reverse decline.** These are the outpatient measures for asymptomatic hyperkalemia.\n**C. IV insulin and β-agonists.** Shifting potassium into cells is an immediate measure for severe hyperkalemia.\n**D. Urgent hemodialysis and resin.** Removal by dialysis or resins is for severe hyperkalemia or impaired kidney function needing it.\n\nReference · Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 82, p. 1271",
     "ref": "Hazzard Ch 82 — AGING OF THE KIDNEY",
     "images": [],
     "topic": 24,
@@ -90326,46 +90326,46 @@
     "chapterTitle": "Aging of the Kidney",
     "sourceType": "Hazzard practice",
     "sourceChecked": {
-      "release": "v558",
-      "route": "v556-h8-option-balance",
+      "release": "v669",
+      "route": "fix70c-source-review",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed.",
       "locator": "p. 1271",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-09T01:00:00+02:00"
+      "changedAt": "2026-12-12T23:07:15+02:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Intravenous calcium membrane stabilization.** Intravenous calcium gluconate treats hyperkalemia only when ECG changes or bradycardia occur. An asymptomatic outpatient with a normal ECG does not require immediate membrane stabilization."
+          "body": ". IV calcium gluconate.** Membrane stabilization is for severe hyperkalemia with conduction delays or bradycardia."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Stop culprits and improve hydration.** Stopping culprit drugs and restoring hydration safely treat stable outpatient hyperkalemia (p. 1271)."
+          "body": ". Stop culprits, hydrate, reverse decline.** These are the outpatient measures for asymptomatic hyperkalemia."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Insulin and beta-agonist shifting.** Intravenous insulin and beta-agonists shift potassium during severe hyperkalemia with cardiac toxicity. Shifting agents do not remove body potassium and are unnecessary for stable outpatients."
+          "body": ". IV insulin and β-agonists.** Shifting potassium into cells is an immediate measure for severe hyperkalemia."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Urgent hemodialysis and resin removal.** Urgent hemodialysis and potassium binders are reserved for severe or refractory hyperkalemia. Conservative removal of reversible triggers comes first when the ECG is normal."
+          "body": ". Urgent hemodialysis and resin.** Removal by dialysis or resins is for severe hyperkalemia or impaired kidney function needing it."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Asymptomatic hyperkalemia without ECG changes is treated initially by stopping culprits and improving hydration.** Emergency treatments such as intravenous calcium, insulin, beta-agonists, sodium bicarbonate, or dialysis are reserved for severe hyperkalemia or ECG changes. When RAAS inhibitors remain indicated in CKD, potassium-lowering strategies are often considered before permanently stopping therapy.\n"
+        "text": "**Treatment of hyperkalemia is set by its severity and its cardiac effects.** Asymptomatic, non-life-threatening hyperkalemia can be handled as an outpatient by eliminating causative medications, improving hydration and addressing reversible causes of reduced kidney function; immediate interventions are for conduction delay or bradycardia.\n"
       },
       {
         "options": [
@@ -90388,7 +90388,7 @@
         ]
       },
       {
-        "text": "\nReference · Hazzard 8e, p. 1271. Harrison 22e, pp. 360–361. KDIGO 2024 Clinical Practice Guideline."
+        "text": "\nReference · Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 82, p. 1271"
       }
     ],
     "content_changed": true
@@ -126310,7 +126310,7 @@
     "id": "mcq-b88a0874c34817790d65c2a9",
     "sourceIndex": 1518,
     "kind": "practice",
-    "q": "A 78-year-old man with chronic kidney disease takes spironolactone and develops severe hyperkalemia. Which concurrent factor is specifically highlighted in Hazzard as a high-risk contributor to severe hyperkalemia in older adults?",
+    "q": "A 78-year-old man with chronic kidney disease takes spironolactone and develops severe hyperkalemia. Which concurrent drug places him in a recognized high-risk situation for severe hyperkalemia?",
     "o": [
       "Concurrent use of an oral loop diuretic for edema",
       "Concurrent use of an NSAID for musculoskeletal pain",
@@ -126322,7 +126322,7 @@
       1
     ],
     "t": "Hazzard",
-    "explanation": "**NSAIDs paired with spironolactone in older adults strongly predispose to severe hyperkalemia.** Other highlighted high-risk triggers include trimethoprim-sulfamethoxazole with spironolactone, dual RAAS blockade, and type 2 diabetes. NSAIDs induce hyporeninemic hypoaldosteronism, compounding mineralocorticoid-receptor blockade in patients with age-related reductions in renin and aldosterone.\n\n**A. Oral loop diuretic.** Loop diuretics increase distal sodium delivery and promote urinary potassium loss rather than retention.\n**B. NSAID for pain.** NSAIDs cause hyporeninemic hypoaldosteronism and impair renal potassium excretion alongside spironolactone (pp. 1270–1271). Combining NSAIDs, spironolactone, and CKD creates a classic high-risk setting for severe hyperkalemia.\n**C. Inhaled beta-agonist.** Beta-2 agonists drive potassium into cells and lower serum potassium concentrations. Nebulized albuterol treats hyperkalemia and can cause hypokalemia rather than hyperkalemia.\n**D. Intravenous insulin.** Insulin shifts potassium intracellularly and serves as a first-line emergency treatment for hyperkalemia.\n\nReference · Hazzard 8e, pp. 1270–1271. Harrison 22e, pp. 354–355, 358–361.",
+    "explanation": "**Some drug combinations are recognized high-risk situations for severe hyperkalemia in older adults.** They include trimethoprim-sulfamethoxazole with spironolactone, two inhibitors of the renin-angiotensin-aldosterone axis, NSAIDs and type 2 diabetes; older people are already prone because of lower kidney function, muscle mass, renin and aldosterone.\n\n**A. Loop diuretic.** Loop diuretics promote potassium loss; forced diuresis is one way to remove potassium.\n**B. NSAID.** NSAID use is one of the recognized high-risk situations.\n**C. Inhaled β-agonist.** β-Agonists move potassium into cells and are used to treat hyperkalemia.\n**D. IV insulin.** Insulin moves potassium into cells and is a treatment for hyperkalemia.\n\nReference · Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 82, pp. 1270–1271",
     "ref": "Hazzard Ch 82 — AGING OF THE KIDNEY",
     "images": [],
     "topic": 8,
@@ -126331,46 +126331,46 @@
     "chapterTitle": "Aging of the Kidney",
     "sourceType": "Hazzard practice",
     "sourceChecked": {
-      "release": "v393",
-      "route": "g6-audit",
+      "release": "v669",
+      "route": "fix70c-source-review",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed.",
       "locator": "pp. 1270–1271",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-02"
+      "changedAt": "2026-12-12T23:07:15+02:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Oral loop diuretic.** Loop diuretics increase distal sodium delivery and promote urinary potassium loss rather than retention."
+          "body": ". Loop diuretic.** Loop diuretics promote potassium loss; forced diuresis is one way to remove potassium."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". NSAID for pain.** NSAIDs cause hyporeninemic hypoaldosteronism and impair renal potassium excretion alongside spironolactone (pp. 1270–1271). Combining NSAIDs, spironolactone, and CKD creates a classic high-risk setting for severe hyperkalemia."
+          "body": ". NSAID.** NSAID use is one of the recognized high-risk situations."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Inhaled beta-agonist.** Beta-2 agonists drive potassium into cells and lower serum potassium concentrations. Nebulized albuterol treats hyperkalemia and can cause hypokalemia rather than hyperkalemia."
+          "body": ". Inhaled β-agonist.** β-Agonists move potassium into cells and are used to treat hyperkalemia."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Intravenous insulin.** Insulin shifts potassium intracellularly and serves as a first-line emergency treatment for hyperkalemia."
+          "body": ". IV insulin.** Insulin moves potassium into cells and is a treatment for hyperkalemia."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**NSAIDs paired with spironolactone in older adults strongly predispose to severe hyperkalemia.** Other highlighted high-risk triggers include trimethoprim-sulfamethoxazole with spironolactone, dual RAAS blockade, and type 2 diabetes. NSAIDs induce hyporeninemic hypoaldosteronism, compounding mineralocorticoid-receptor blockade in patients with age-related reductions in renin and aldosterone.\n"
+        "text": "**Some drug combinations are recognized high-risk situations for severe hyperkalemia in older adults.** They include trimethoprim-sulfamethoxazole with spironolactone, two inhibitors of the renin-angiotensin-aldosterone axis, NSAIDs and type 2 diabetes; older people are already prone because of lower kidney function, muscle mass, renin and aldosterone.\n"
       },
       {
         "options": [
@@ -126393,7 +126393,7 @@
         ]
       },
       {
-        "text": "\nReference · Hazzard 8e, pp. 1270–1271. Harrison 22e, pp. 354–355, 358–361."
+        "text": "\nReference · Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 82, pp. 1270–1271"
       }
     ],
     "content_changed": true
@@ -156770,7 +156770,7 @@
     "id": "mcq-5edf09276d366849ee179944",
     "sourceIndex": 1850,
     "kind": "practice",
-    "q": "An older adult with stage 3B chronic kidney disease and albuminuria is reviewed in clinic for renal protection and medication safety. Which statement aligns with Hazzard's management recommendations?",
+    "q": "An older adult with stage 3B chronic kidney disease and albuminuria is reviewed in clinic for kidney protection and medication safety. Which statement about his management is correct?",
     "o": [
       "ACE inhibitors and ARBs protect renal function even when blood pressure remains elevated",
       "Systolic blood pressure should stay above 140 mm Hg to preserve glomerular perfusion",
@@ -156782,7 +156782,7 @@
       2
     ],
     "t": "Hazzard",
-    "explanation": "**In chronic kidney disease, nephrotoxins like NSAIDs, aminoglycosides, and radiocontrast should be avoided.** Preserving residual renal function confers far better outcomes than dialysis regardless of age. Management targets systolic blood pressure below 120 mm Hg when tolerated, adjusts renal doses, and uses ACE inhibitors, ARBs, and SGLT2 inhibitors.\n\n**A. Renal protection despite hypertension.** ACE inhibitors and ARBs do not protect kidneys adequately without lowering blood pressure.\n**B. Systolic target above 140 mm Hg.** Uncontrolled systolic pressure above 140 mm Hg accelerates glomerular injury and kidney progression.\n**C. Avoid NSAIDs, aminoglycosides, and contrast.** NSAIDs, aminoglycosides, and radiocontrast dyes can acutely precipitate loss of residual kidney function (p. 1275). Avoiding nephrotoxins and adjusting renally cleared drugs safeguards stage 3B chronic kidney disease.\n**D. Avoid SGLT2 with ACE inhibitors.** SGLT2 inhibitors slow CKD progression and combine safely with ACE inhibitors or ARBs. Withholding SGLT2 therapy in albuminuric or diabetic kidney disease forfeits proven renal protection.\n\nReference · Hazzard 8e, pp. 1270, 1275. KDIGO 2024 Clinical Practice Guideline. ACR/NKF consensus on intravenous iodinated contrast in kidney disease, 2020.",
+    "explanation": "**Impaired kidney function is managed aggressively to keep patients from reaching end-stage disease.** That means a systolic target below 120 mm Hg, an ACE inhibitor or ARB especially with albuminuria, SGLT2 inhibitors in diabetic kidney disease, renal dosing, and avoiding renal toxins such as aminoglycosides, NSAIDs and radiocontrast dyes.\n\n**A. Protection despite high pressure.** Neither class confers significant renal protection without good blood pressure control.\n**B. Systolic above 140.** The target systolic blood pressure is below 120 mm Hg.\n**C. Avoid renal toxins.** Aminoglycosides, NSAIDs and radiocontrast dyes are named renal toxins to avoid.\n**D. Avoid SGLT2 with ACE inhibitors.** SGLT2 inhibitors reduce progression in diabetic kidney disease in patients already on ACE inhibitors.\n\nReference · Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 82, p. 1275",
     "ref": "Hazzard Ch 82 — AGING OF THE KIDNEY",
     "images": [],
     "topic": 24,
@@ -156791,46 +156791,46 @@
     "chapterTitle": "Aging of the Kidney",
     "sourceType": "Hazzard practice",
     "sourceChecked": {
-      "release": "v558",
-      "route": "v556-h8-option-balance",
+      "release": "v669",
+      "route": "fix70c-source-review",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed.",
       "locator": "p. 1275",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-09T01:00:00+02:00"
+      "changedAt": "2026-12-12T23:07:15+02:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Renal protection despite hypertension.** ACE inhibitors and ARBs do not protect kidneys adequately without lowering blood pressure."
+          "body": ". Protection despite high pressure.** Neither class confers significant renal protection without good blood pressure control."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Systolic target above 140 mm Hg.** Uncontrolled systolic pressure above 140 mm Hg accelerates glomerular injury and kidney progression."
+          "body": ". Systolic above 140.** The target systolic blood pressure is below 120 mm Hg."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Avoid NSAIDs, aminoglycosides, and contrast.** NSAIDs, aminoglycosides, and radiocontrast dyes can acutely precipitate loss of residual kidney function (p. 1275). Avoiding nephrotoxins and adjusting renally cleared drugs safeguards stage 3B chronic kidney disease."
+          "body": ". Avoid renal toxins.** Aminoglycosides, NSAIDs and radiocontrast dyes are named renal toxins to avoid."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Avoid SGLT2 with ACE inhibitors.** SGLT2 inhibitors slow CKD progression and combine safely with ACE inhibitors or ARBs. Withholding SGLT2 therapy in albuminuric or diabetic kidney disease forfeits proven renal protection."
+          "body": ". Avoid SGLT2 with ACE inhibitors.** SGLT2 inhibitors reduce progression in diabetic kidney disease in patients already on ACE inhibitors."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**In chronic kidney disease, nephrotoxins like NSAIDs, aminoglycosides, and radiocontrast should be avoided.** Preserving residual renal function confers far better outcomes than dialysis regardless of age. Management targets systolic blood pressure below 120 mm Hg when tolerated, adjusts renal doses, and uses ACE inhibitors, ARBs, and SGLT2 inhibitors.\n"
+        "text": "**Impaired kidney function is managed aggressively to keep patients from reaching end-stage disease.** That means a systolic target below 120 mm Hg, an ACE inhibitor or ARB especially with albuminuria, SGLT2 inhibitors in diabetic kidney disease, renal dosing, and avoiding renal toxins such as aminoglycosides, NSAIDs and radiocontrast dyes.\n"
       },
       {
         "options": [
@@ -156853,7 +156853,7 @@
         ]
       },
       {
-        "text": "\nReference · Hazzard 8e, pp. 1270, 1275. KDIGO 2024 Clinical Practice Guideline. ACR/NKF consensus on intravenous iodinated contrast in kidney disease, 2020."
+        "text": "\nReference · Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 82, p. 1275"
       }
     ],
     "content_changed": true
@@ -156862,7 +156862,7 @@
     "id": "mcq-b91aaadbdee273b6a31402fc",
     "sourceIndex": 1851,
     "kind": "practice",
-    "q": "A frail 84-year-old woman with very little muscle mass requires dosing of a renally excreted medication, and her serum creatinine is at the upper limit of the laboratory normal range. According to Hazzard, what should guide the clinician's interpretation of her kidney function?",
+    "q": "A frail 84-year-old woman with very little muscle mass needs a renally excreted drug, and her serum creatinine is at the upper limit of normal. What should guide the interpretation of her kidney function?",
     "o": [
       "Cockcroft-Gault estimates typically underestimate true GFR in this setting",
       "Cockcroft-Gault estimates typically overestimate true GFR in this setting",
@@ -156874,7 +156874,7 @@
       1
     ],
     "t": "Hazzard",
-    "explanation": "**In frail older women with minimal muscle, Cockcroft-Gault typically overestimates true GFR.** Low muscle mass reduces creatinine generation, so an upper-normal serum creatinine already masks substantial loss of renal filtration. When creatinine is unreliable in frailty or sarcopenia, combined creatinine-cystatin C equations or measured GFR better guide drug dosing.\n\n**A. Cockcroft-Gault underestimates GFR.** Cockcroft-Gault underestimates clearance in ordinary-build elders, yet severe muscle loss reverses that effect.\n**B. Cockcroft-Gault overestimates GFR.** Minimal muscle mass keeps serum creatinine low, causing Cockcroft-Gault to overestimate true filtration (pp. 1268–1269). Even after the female correction factor, inflated estimates risk overdosing renally cleared medications.\n**C. MDRD validated in frail elders.** Original MDRD equations used volunteers aged 18 to 70, excluding frail elders.\n**D. Urine creatinine clearance underestimates GFR.** Tubular secretion of creatinine causes measured creatinine clearance to exceed true glomerular filtration.\n\nReference · Hazzard 8e, pp. 1268–1269. Harrison 22e, pp. 337, 2387, 3887. KDIGO 2024 Clinical Practice Guideline.",
+    "explanation": "**Creatinine-based estimates mislead when muscle mass is low.** A serum creatinine at the upper limit of normal in an older person already represents a significant decline, and in frail older women with very little muscle the Cockcroft-Gault equation probably overestimates GFR; cystatin C avoids the creatinine problem.\n\n**A. Cockcroft-Gault underestimates.** In frail women with little muscle the equation probably overestimates GFR.\n**B. Cockcroft-Gault overestimates.** Little muscle means little creatinine, so the estimate runs high.\n**C. MDRD validated in frailty.** MDRD was based on volunteers aged 18 to 70 and has never been validated in very old or frail people.\n**D. 24-hour clearance underestimates.** A 24-hour urine creatinine clearance always overestimates GFR because of tubular secretion.\n\nReference · Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 82, pp. 1268–1269",
     "ref": "Hazzard Ch 82 — AGING OF THE KIDNEY",
     "images": [],
     "topic": 24,
@@ -156883,46 +156883,46 @@
     "chapterTitle": "Aging of the Kidney",
     "sourceType": "Hazzard practice",
     "sourceChecked": {
-      "release": "v393",
-      "route": "g6-audit",
+      "release": "v669",
+      "route": "fix70c-source-review",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed.",
       "locator": "pp. 1268–1269",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-02"
+      "changedAt": "2026-12-12T23:07:15+02:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Cockcroft-Gault underestimates GFR.** Cockcroft-Gault underestimates clearance in ordinary-build elders, yet severe muscle loss reverses that effect."
+          "body": ". Cockcroft-Gault underestimates.** In frail women with little muscle the equation probably overestimates GFR."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Cockcroft-Gault overestimates GFR.** Minimal muscle mass keeps serum creatinine low, causing Cockcroft-Gault to overestimate true filtration (pp. 1268–1269). Even after the female correction factor, inflated estimates risk overdosing renally cleared medications."
+          "body": ". Cockcroft-Gault overestimates.** Little muscle means little creatinine, so the estimate runs high."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". MDRD validated in frail elders.** Original MDRD equations used volunteers aged 18 to 70, excluding frail elders."
+          "body": ". MDRD validated in frailty.** MDRD was based on volunteers aged 18 to 70 and has never been validated in very old or frail people."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Urine creatinine clearance underestimates GFR.** Tubular secretion of creatinine causes measured creatinine clearance to exceed true glomerular filtration."
+          "body": ". 24-hour clearance underestimates.** A 24-hour urine creatinine clearance always overestimates GFR because of tubular secretion."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**In frail older women with minimal muscle, Cockcroft-Gault typically overestimates true GFR.** Low muscle mass reduces creatinine generation, so an upper-normal serum creatinine already masks substantial loss of renal filtration. When creatinine is unreliable in frailty or sarcopenia, combined creatinine-cystatin C equations or measured GFR better guide drug dosing.\n"
+        "text": "**Creatinine-based estimates mislead when muscle mass is low.** A serum creatinine at the upper limit of normal in an older person already represents a significant decline, and in frail older women with very little muscle the Cockcroft-Gault equation probably overestimates GFR; cystatin C avoids the creatinine problem.\n"
       },
       {
         "options": [
@@ -156945,7 +156945,7 @@
         ]
       },
       {
-        "text": "\nReference · Hazzard 8e, pp. 1268–1269. Harrison 22e, pp. 337, 2387, 3887. KDIGO 2024 Clinical Practice Guideline."
+        "text": "\nReference · Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 82, pp. 1268–1269"
       }
     ],
     "content_changed": true
@@ -157242,7 +157242,7 @@
       0
     ],
     "t": "Hazzard",
-    "explanation": "**Intravenous calcium gluconate stabilizes myocardial membranes immediately without lowering serum potassium.** Its membrane effect begins within 1–3 minutes, lasts 30–60 minutes, and is repeated if ECG abnormalities persist while used cautiously with digoxin. Insulin with glucose and inhaled beta-agonists then shift potassium intracellularly, while diuretics, binders, or dialysis remove it.\n\n**A. Intravenous calcium gluconate.** Intravenous calcium gluconate restores the resting-to-threshold potential gradient within minutes to prevent arrest (p. 1271).\n**B. Intravenous insulin.** Intravenous insulin with glucose shifts potassium into cells rapidly without stabilizing myocardial membranes. Insulin serves as the fastest shifting agent after calcium, requiring glucose monitoring to prevent hypoglycemia.\n**C. Intravenous loop diuretic.** Loop diuretics increase renal potassium excretion slowly and work poorly in renal failure.\n**D. Oral ion-exchange resin.** Oral potassium binders remove potassium slowly through the gut without immediate cardiac protection. Sodium polystyrene sulfonate risks intestinal necrosis, so patiromer or sodium zirconium cyclosilicate are preferred.\n\nReference · Hazzard 8e, p. 1271. Harrison 22e, pp. 360–361. Key note: Hazzard 8e (p. 1271) names sodium polystyrene sulfonate as the exchange resin; the binders patiromer and sodium zirconium cyclosilicate lack its intestinal toxicity and are now preferred (Harrison 22e, p. 361).",
+    "explanation": "**Intravenous calcium gluconate stabilizes the myocardial cell membrane.** Its effect is essentially immediate but transient and does not lower potassium; insulin, inhaled β-agonists and, with acidosis, bicarbonate move potassium into cells, and loop diuretics, exchange resins or dialysis remove it.\n\n**A. IV calcium gluconate.** Calcium stabilizes the membrane at once, protecting against cardiac arrest.\n**B. IV insulin.** Insulin shifts potassium into cells, fastest within 15 minutes, but does not stabilize the membrane.\n**C. IV loop diuretic.** Forced diuresis removes potassium and works best with preserved kidney function.\n**D. Oral exchange resin.** Resins remove potassium from the body; they give no immediate cardiac protection.\n\nReference · Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 82, p. 1271",
     "ref": "Hazzard Ch 82 — AGING OF THE KIDNEY",
     "images": [],
     "topic": 24,
@@ -157251,46 +157251,46 @@
     "chapterTitle": "Aging of the Kidney",
     "sourceType": "Hazzard practice",
     "sourceChecked": {
-      "release": "v369",
-      "route": "round5-audit",
+      "release": "v669",
+      "route": "fix70c-source-review",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed.",
       "locator": "p. 1271",
       "outcome": "VERIFIED",
-      "changedAt": "2026-11-30T07:00:00+00:00"
+      "changedAt": "2026-12-12T23:07:15+02:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Intravenous calcium gluconate.** Intravenous calcium gluconate restores the resting-to-threshold potential gradient within minutes to prevent arrest (p. 1271)."
+          "body": ". IV calcium gluconate.** Calcium stabilizes the membrane at once, protecting against cardiac arrest."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Intravenous insulin.** Intravenous insulin with glucose shifts potassium into cells rapidly without stabilizing myocardial membranes. Insulin serves as the fastest shifting agent after calcium, requiring glucose monitoring to prevent hypoglycemia."
+          "body": ". IV insulin.** Insulin shifts potassium into cells, fastest within 15 minutes, but does not stabilize the membrane."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Intravenous loop diuretic.** Loop diuretics increase renal potassium excretion slowly and work poorly in renal failure."
+          "body": ". IV loop diuretic.** Forced diuresis removes potassium and works best with preserved kidney function."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Oral ion-exchange resin.** Oral potassium binders remove potassium slowly through the gut without immediate cardiac protection. Sodium polystyrene sulfonate risks intestinal necrosis, so patiromer or sodium zirconium cyclosilicate are preferred."
+          "body": ". Oral exchange resin.** Resins remove potassium from the body; they give no immediate cardiac protection."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Intravenous calcium gluconate stabilizes myocardial membranes immediately without lowering serum potassium.** Its membrane effect begins within 1–3 minutes, lasts 30–60 minutes, and is repeated if ECG abnormalities persist while used cautiously with digoxin. Insulin with glucose and inhaled beta-agonists then shift potassium intracellularly, while diuretics, binders, or dialysis remove it.\n"
+        "text": "**Intravenous calcium gluconate stabilizes the myocardial cell membrane.** Its effect is essentially immediate but transient and does not lower potassium; insulin, inhaled β-agonists and, with acidosis, bicarbonate move potassium into cells, and loop diuretics, exchange resins or dialysis remove it.\n"
       },
       {
         "options": [
@@ -157313,7 +157313,7 @@
         ]
       },
       {
-        "text": "\nReference · Hazzard 8e, p. 1271. Harrison 22e, pp. 360–361. Key note: Hazzard 8e (p. 1271) names sodium polystyrene sulfonate as the exchange resin; the binders patiromer and sodium zirconium cyclosilicate lack its intestinal toxicity and are now preferred (Harrison 22e, p. 361)."
+        "text": "\nReference · Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 82, p. 1271"
       }
     ],
     "content_changed": true
@@ -162947,19 +162947,19 @@
     "id": "mcq-376038432d200b30e0b61d20",
     "sourceIndex": 1918,
     "kind": "practice",
-    "q": "An 81-year-old man has severe hyperkalemia with bradycardia and marked conduction delay. What immediate effect does Hazzard attribute to intravenous calcium gluconate in this situation?",
+    "q": "An 81-year-old man has severe hyperkalemia with bradycardia and marked conduction delay. What is the immediate effect of intravenous calcium gluconate?",
     "o": [
-      "An immediate increase in urinary potassium loss through enhanced excretion by the kidneys.",
-      "An immediate redistribution of extracellular potassium into cells through increased cellular potassium uptake.",
-      "An immediate reduction in body potassium stores through enhanced intestinal elimination of potassium.",
-      "An immediate stabilization of myocardial cell membranes with a transient reduction in cardiac risk."
+      "Increased urinary potassium excretion by the kidneys",
+      "Redistribution of extracellular potassium into the cells",
+      "Removal of body potassium through the intestine",
+      "Stabilization of the myocardial cell membrane"
     ],
     "c": 3,
     "accepted": [
       3
     ],
     "t": "Hazzard",
-    "explanation": "**Intravenous calcium gluconate provides immediate transient myocardial membrane stabilization without changing serum potassium.** Onset occurs within 1–3 minutes and lasts 30–60 minutes, requiring repeat dosing if ECG changes persist. Definitive therapies such as insulin, beta-agonists, diuretics, binders, or dialysis must still lower total potassium.\n\n**A. Increased urinary potassium loss.** Loop diuretics enhance urinary potassium excretion when kidney function allows, not intravenous calcium.\n**B. Redistribution into cells.** Intravenous insulin and inhaled beta-agonists shift extracellular potassium into cells rather than calcium.\n**C. Enhanced intestinal potassium elimination.** Potassium binders such as patiromer or sodium zirconium cyclosilicate remove potassium through the gut.\n**D. Transient myocardial membrane stabilization.** Calcium raises the cardiac action-potential threshold immediately to restore membrane excitability (p. 1271). Membrane protection is temporary, so potassium-shifting and potassium-removing treatments remain essential.\n\nReference · Hazzard 8e, p. 1271. Harrison 22e, pp. 359–361.",
+    "explanation": "**Calcium gluconate protects the heart but does not lower potassium.** It stabilizes the myocardial cell membrane, decreasing the potential for cardiac arrest, an effect that is essentially immediate but transient; treatment must still move potassium into cells and remove it from the body.\n\n**A. Urinary potassium loss.** Forced diuresis with loop diuretics increases urinary potassium loss.\n**B. Shift into cells.** Insulin, inhaled β-agonists and bicarbonate move potassium into cells.\n**C. Intestinal removal.** Exchange resins such as sodium polystyrene sulfonate remove potassium through the gut.\n**D. Membrane stabilization.** This is calcium's immediate, transient effect.\n\nReference · Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 82, p. 1271",
     "ref": "Hazzard Ch 82 — AGING OF THE KIDNEY",
     "images": [],
     "topic": 26,
@@ -162971,46 +162971,46 @@
       53
     ],
     "sourceChecked": {
-      "release": "v393",
-      "route": "g6-audit",
+      "release": "v669",
+      "route": "fix70c-source-review",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed.",
       "locator": "p. 1271",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-02"
+      "changedAt": "2026-12-12T23:07:15+02:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Increased urinary potassium loss.** Loop diuretics enhance urinary potassium excretion when kidney function allows, not intravenous calcium."
+          "body": ". Urinary potassium loss.** Forced diuresis with loop diuretics increases urinary potassium loss."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Redistribution into cells.** Intravenous insulin and inhaled beta-agonists shift extracellular potassium into cells rather than calcium."
+          "body": ". Shift into cells.** Insulin, inhaled β-agonists and bicarbonate move potassium into cells."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Enhanced intestinal potassium elimination.** Potassium binders such as patiromer or sodium zirconium cyclosilicate remove potassium through the gut."
+          "body": ". Intestinal removal.** Exchange resins such as sodium polystyrene sulfonate remove potassium through the gut."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Transient myocardial membrane stabilization.** Calcium raises the cardiac action-potential threshold immediately to restore membrane excitability (p. 1271). Membrane protection is temporary, so potassium-shifting and potassium-removing treatments remain essential."
+          "body": ". Membrane stabilization.** This is calcium's immediate, transient effect."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Intravenous calcium gluconate provides immediate transient myocardial membrane stabilization without changing serum potassium.** Onset occurs within 1–3 minutes and lasts 30–60 minutes, requiring repeat dosing if ECG changes persist. Definitive therapies such as insulin, beta-agonists, diuretics, binders, or dialysis must still lower total potassium.\n"
+        "text": "**Calcium gluconate protects the heart but does not lower potassium.** It stabilizes the myocardial cell membrane, decreasing the potential for cardiac arrest, an effect that is essentially immediate but transient; treatment must still move potassium into cells and remove it from the body.\n"
       },
       {
         "options": [
@@ -163033,9 +163033,10 @@
         ]
       },
       {
-        "text": "\nReference · Hazzard 8e, p. 1271. Harrison 22e, pp. 359–361."
+        "text": "\nReference · Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 82, p. 1271"
       }
-    ]
+    ],
+    "content_changed": true
   },
   {
     "id": "mcq-510ee90f92b32dece6772d2b",
@@ -175361,7 +175362,7 @@
     "id": "mcq-6083e6623c849d4d4d93f491",
     "sourceIndex": 2053,
     "kind": "practice",
-    "q": "An older adult taking spironolactone starts trimethoprim-sulfamethoxazole. Which electrolyte or acid-base complication does Hazzard emphasize for this drug combination?",
+    "q": "An older adult taking spironolactone is started on trimethoprim-sulfamethoxazole. Which complication is the main concern with this combination?",
     "o": [
       "Severe hyperkalemia from combined impairment of renal potassium excretion",
       "Severe hypokalemia from synergistic distal tubular potassium wasting",
@@ -175373,7 +175374,7 @@
       0
     ],
     "t": "Hazzard",
-    "explanation": "**Combining trimethoprim-sulfamethoxazole with spironolactone creates high risk for severe hyperkalemia in older adults.** Spironolactone blocks mineralocorticoid receptors, whereas trimethoprim blocks distal nephron epithelial sodium channels (ENaC) like amiloride. Dual blockade sharply impairs distal potassium secretion and can also cause hyperchloremic metabolic acidosis and hypovolemic hyponatremia.\n\n**A. Severe hyperkalemia.** Mineralocorticoid-receptor and ENaC blockade sharply reduce distal potassium secretion in older adults (p. 1271). Serum potassium can rise dangerously, especially when baseline kidney function is reduced.\n**B. Severe hypokalemia.** Spironolactone and trimethoprim both retain potassium rather than wasting it. Distal potassium wasting with hypokalemia occurs with thiazide diuretics, loop diuretics, or aldosterone excess.\n**C. Hypernatremia from sodium retention.** Aldosterone and ENaC blockade reduces distal sodium reabsorption and promotes renal sodium loss.\n**D. Metabolic alkalosis.** Reduced distal sodium uptake blunts hydrogen-ion secretion and produces hyperchloremic metabolic acidosis.\n\nReference · Hazzard 8e, pp. 1270–1271. Harrison 22e, pp. 355, 358–359.",
+    "explanation": "**Trimethoprim-sulfamethoxazole with spironolactone is a recognized high-risk situation for severe hyperkalemia in older adults.** Older people already have less kidney function, less muscle mass, and lower renin and aldosterone, so drugs that reduce potassium excretion tip them into hyperkalemia.\n\n**A. Severe hyperkalemia.** This combination is one of the named high-risk situations for severe hyperkalemia.\n**B. Severe hypokalemia.** The concern with this combination is potassium retention, not potassium loss.\n**C. Hypernatremia.** The named risk of this combination is hyperkalemia, not a sodium disorder.\n**D. Metabolic alkalosis.** The named risk of this combination is hyperkalemia, not an alkalosis.\n\nReference · Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 82, pp. 1270–1271",
     "ref": "Hazzard Ch 82 — AGING OF THE KIDNEY",
     "images": [],
     "topic": 8,
@@ -175382,46 +175383,46 @@
     "chapterTitle": "Aging of the Kidney",
     "sourceType": "Hazzard practice",
     "sourceChecked": {
-      "release": "v369",
-      "route": "round5-audit",
+      "release": "v669",
+      "route": "fix70c-source-review",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed.",
-      "locator": "p. 1271",
+      "locator": "pp. 1270–1271",
       "outcome": "VERIFIED",
-      "changedAt": "2026-11-30T07:00:00+00:00"
+      "changedAt": "2026-12-12T23:07:15+02:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Severe hyperkalemia.** Mineralocorticoid-receptor and ENaC blockade sharply reduce distal potassium secretion in older adults (p. 1271). Serum potassium can rise dangerously, especially when baseline kidney function is reduced."
+          "body": ". Severe hyperkalemia.** This combination is one of the named high-risk situations for severe hyperkalemia."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Severe hypokalemia.** Spironolactone and trimethoprim both retain potassium rather than wasting it. Distal potassium wasting with hypokalemia occurs with thiazide diuretics, loop diuretics, or aldosterone excess."
+          "body": ". Severe hypokalemia.** The concern with this combination is potassium retention, not potassium loss."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Hypernatremia from sodium retention.** Aldosterone and ENaC blockade reduces distal sodium reabsorption and promotes renal sodium loss."
+          "body": ". Hypernatremia.** The named risk of this combination is hyperkalemia, not a sodium disorder."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Metabolic alkalosis.** Reduced distal sodium uptake blunts hydrogen-ion secretion and produces hyperchloremic metabolic acidosis."
+          "body": ". Metabolic alkalosis.** The named risk of this combination is hyperkalemia, not an alkalosis."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Combining trimethoprim-sulfamethoxazole with spironolactone creates high risk for severe hyperkalemia in older adults.** Spironolactone blocks mineralocorticoid receptors, whereas trimethoprim blocks distal nephron epithelial sodium channels (ENaC) like amiloride. Dual blockade sharply impairs distal potassium secretion and can also cause hyperchloremic metabolic acidosis and hypovolemic hyponatremia.\n"
+        "text": "**Trimethoprim-sulfamethoxazole with spironolactone is a recognized high-risk situation for severe hyperkalemia in older adults.** Older people already have less kidney function, less muscle mass, and lower renin and aldosterone, so drugs that reduce potassium excretion tip them into hyperkalemia.\n"
       },
       {
         "options": [
@@ -175444,7 +175445,7 @@
         ]
       },
       {
-        "text": "\nReference · Hazzard 8e, pp. 1270–1271. Harrison 22e, pp. 355, 358–359."
+        "text": "\nReference · Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 82, pp. 1270–1271"
       }
     ],
     "content_changed": true
@@ -260153,7 +260154,7 @@
     "id": "mcq-afeeed499bc9af4f1dbe4b6f",
     "sourceIndex": 4815,
     "kind": "practice",
-    "q": "Which statement accurately describes the relationship between serum creatinine and kidney function in normal human aging?",
+    "q": "An 82-year-old man's serum creatinine has stayed at 1.1 mg/dL for 20 years. Which statement about serum creatinine and kidney function in normal aging is correct?",
     "o": [
       "Serum creatinine normally increases each decade as filtration falls by 10%",
       "Serum creatinine at the upper limit of normal indicates preserved filtration",
@@ -260165,7 +260166,7 @@
       3
     ],
     "t": "Hazzard",
-    "explanation": "**Serum creatinine remains stable in normal aging because falling muscle mass lowers production.** Glomerular filtration rate declines roughly 10% per decade after age 40 in most adults, so any creatinine rise signals disease. Even a serum creatinine at the upper limit of normal indicates reduced filtration and requires renal drug dosing.\n\n**A. Rises every decade.** Falling muscle mass offsets declining filtration, so serum creatinine does not normally climb. Any upward creatinine trend in an older adult reflects lost kidney function rather than aging.\n**B. Upper normal means preserved filtration.** Upper-normal serum creatinine in an older adult already reflects significantly reduced kidney filtration. Low muscle mass keeps serum creatinine deceptively low relative to the true glomerular filtration rate.\n**C. Increases linearly with falling clearance.** Serum creatinine and clearance follow a curved relationship rather than a linear one. Small early creatinine rises conceal large clearance losses, whereas higher values shift clearance less.\n**D. Stable as muscle production falls.** Age-related muscle loss lowers creatinine generation in parallel with declining glomerular filtration (p. 1268).\n\nReference · Hazzard 8e, p. 1268, Figure 82-1. Harrison 22e, p. 2387.",
+    "explanation": "**Serum creatinine should stay fairly constant with normal aging, because muscle mass and creatinine production fall along with GFR.** Most people lose about 10% of GFR per decade after the fourth decade, so a rise in creatinine is taken seriously, and a value at the upper limit of normal already represents a significant decline.\n\n**A. Rises each decade.** Creatinine stays relatively constant; elevations should not be dismissed as normal aging.\n**B. Upper normal is preserved.** An upper-normal value in an older person represents a significant decline.\n**C. Rises in step with clearance.** The relationship between creatinine and clearance is curved, not proportional.\n**D. Stable as production falls.** Falling muscle mass lowers creatinine production as GFR declines.\n\nReference · Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 82, p. 1268, Figure 82-1",
     "ref": "Hazzard 8e Ch 82 - p1268",
     "images": [],
     "topic": 24,
@@ -260180,34 +260181,34 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Rises every decade.** Falling muscle mass offsets declining filtration, so serum creatinine does not normally climb. Any upward creatinine trend in an older adult reflects lost kidney function rather than aging."
+          "body": ". Rises each decade.** Creatinine stays relatively constant; elevations should not be dismissed as normal aging."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Upper normal means preserved filtration.** Upper-normal serum creatinine in an older adult already reflects significantly reduced kidney filtration. Low muscle mass keeps serum creatinine deceptively low relative to the true glomerular filtration rate."
+          "body": ". Upper normal is preserved.** An upper-normal value in an older person represents a significant decline."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Increases linearly with falling clearance.** Serum creatinine and clearance follow a curved relationship rather than a linear one. Small early creatinine rises conceal large clearance losses, whereas higher values shift clearance less."
+          "body": ". Rises in step with clearance.** The relationship between creatinine and clearance is curved, not proportional."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Stable as muscle production falls.** Age-related muscle loss lowers creatinine generation in parallel with declining glomerular filtration (p. 1268)."
+          "body": ". Stable as production falls.** Falling muscle mass lowers creatinine production as GFR declines."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Serum creatinine remains stable in normal aging because falling muscle mass lowers production.** Glomerular filtration rate declines roughly 10% per decade after age 40 in most adults, so any creatinine rise signals disease. Even a serum creatinine at the upper limit of normal indicates reduced filtration and requires renal drug dosing.\n"
+        "text": "**Serum creatinine should stay fairly constant with normal aging, because muscle mass and creatinine production fall along with GFR.** Most people lose about 10% of GFR per decade after the fourth decade, so a rise in creatinine is taken seriously, and a value at the upper limit of normal already represents a significant decline.\n"
       },
       {
         "options": [
@@ -260230,36 +260231,36 @@
         ]
       },
       {
-        "text": "\nReference · Hazzard 8e, p. 1268, Figure 82-1. Harrison 22e, p. 2387."
+        "text": "\nReference · Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 82, p. 1268, Figure 82-1"
       }
     ],
     "content_changed": true,
     "sourceChecked": {
-      "release": "v393",
-      "route": "g6-audit",
+      "release": "v669",
+      "route": "fix70c-source-review",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed.",
       "locator": "p. 1268, Figure 82-1",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-02"
+      "changedAt": "2026-12-12T23:07:15+02:00"
     }
   },
   {
     "id": "mcq-5d2cf4fa8dabff9111ae065d",
     "sourceIndex": 4816,
     "kind": "practice",
-    "q": "Is proteinuria an expected consequence of normal human aging?",
+    "q": "An 84-year-old woman has proteinuria on repeated urinalysis; her serum creatinine is normal. How should the proteinuria be regarded?",
     "o": [
-      "No - proteinuria is pathological and requires a full work-up in older humans",
-      "No - proteinuria needs no work-up when creatinine stays in its normal range",
-      "Yes - the normal decline in GFR makes proteinuria expected in older humans",
-      "Yes - proteinuria is normal in aging humans as it is in rats"
+      "As pathological, needing a full work-up",
+      "As needing no work-up while creatinine is normal",
+      "As expected from the normal fall in GFR",
+      "As normal in aging, as it is in rats"
     ],
     "c": 0,
     "accepted": [
       0
     ],
     "t": "Hazzard",
-    "explanation": "**Proteinuria is never normal in human aging and requires investigation when sustained.** Sustained proteinuria signals kidney disease even when serum creatinine or GFR appears acceptable for age. Repeat testing first excludes benign transient proteinuria from fever, exercise, or orthostasis, unlike rats where aging proteinuria is normal.\n\n**A. Pathological requiring full work-up.** Sustained proteinuria always indicates renal pathology in older adults rather than normal aging (p. 1269).\n**B. No work-up with normal creatinine.** Normal serum creatinine does not exclude clinically significant kidney damage in proteinuric patients.\n**C. Expected from declining GFR.** Age-related GFR decline does not cause urinary protein leakage in healthy older humans.\n**D. Normal as in aging rats.** Aging rats develop spontaneous proteinuria normally, whereas older humans do not. Rodent aging models can mislead clinicians because human proteinuria remains pathological.\n\nReference · Hazzard 8e, p. 1269. Harrison 22e, p. 2414. Key note: Hazzard 8e (p. 1269) says proteinuria \"is always a pathological finding\"; nonsustained (functional or transient) proteinuria and orthostatic proteinuria are benign (Harrison 22e, p. 2414), so the rule applies to sustained proteinuria.",
+    "explanation": "**Proteinuria is not a normal feature of the aging process.** Despite the decline in GFR with age, proteinuria is always a pathological finding that requires a full work-up; in most rodent models, by contrast, it is a normal feature of the aging kidney.\n\n**A. Pathological, full work-up.** Proteinuria in an older person always calls for a full work-up.\n**B. No work-up if creatinine normal.** A normal creatinine does not make proteinuria normal.\n**C. Expected from falling GFR.** Despite the fall in GFR, proteinuria is not part of normal aging.\n**D. Normal, as in rats.** Rats develop proteinuria with age; humans do not.\n\nReference · Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 82, p. 1269",
     "ref": "Hazzard 8e Ch 82 - p1269",
     "images": [],
     "topic": 24,
@@ -260270,46 +260271,46 @@
     "source": "drill",
     "drillNumber": 4,
     "sourceChecked": {
-      "release": "v393",
-      "route": "g6-audit",
+      "release": "v669",
+      "route": "fix70c-source-review",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed.",
       "locator": "p. 1269",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-02"
+      "changedAt": "2026-12-12T23:07:15+02:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Pathological requiring full work-up.** Sustained proteinuria always indicates renal pathology in older adults rather than normal aging (p. 1269)."
+          "body": ". Pathological, full work-up.** Proteinuria in an older person always calls for a full work-up."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". No work-up with normal creatinine.** Normal serum creatinine does not exclude clinically significant kidney damage in proteinuric patients."
+          "body": ". No work-up if creatinine normal.** A normal creatinine does not make proteinuria normal."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Expected from declining GFR.** Age-related GFR decline does not cause urinary protein leakage in healthy older humans."
+          "body": ". Expected from falling GFR.** Despite the fall in GFR, proteinuria is not part of normal aging."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Normal as in aging rats.** Aging rats develop spontaneous proteinuria normally, whereas older humans do not. Rodent aging models can mislead clinicians because human proteinuria remains pathological."
+          "body": ". Normal, as in rats.** Rats develop proteinuria with age; humans do not."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Proteinuria is never normal in human aging and requires investigation when sustained.** Sustained proteinuria signals kidney disease even when serum creatinine or GFR appears acceptable for age. Repeat testing first excludes benign transient proteinuria from fever, exercise, or orthostasis, unlike rats where aging proteinuria is normal.\n"
+        "text": "**Proteinuria is not a normal feature of the aging process.** Despite the decline in GFR with age, proteinuria is always a pathological finding that requires a full work-up; in most rodent models, by contrast, it is a normal feature of the aging kidney.\n"
       },
       {
         "options": [
@@ -260332,27 +260333,28 @@
         ]
       },
       {
-        "text": "\nReference · Hazzard 8e, p. 1269. Harrison 22e, p. 2414. Key note: Hazzard 8e (p. 1269) says proteinuria \"is always a pathological finding\"; nonsustained (functional or transient) proteinuria and orthostatic proteinuria are benign (Harrison 22e, p. 2414), so the rule applies to sustained proteinuria."
+        "text": "\nReference · Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 82, p. 1269"
       }
-    ]
+    ],
+    "content_changed": true
   },
   {
     "id": "mcq-2332670d03255247e87aab6f",
     "sourceIndex": 4817,
     "kind": "practice",
-    "q": "As GFR declines, how does potassium fractional excretion differ in older versus younger adults?",
+    "q": "An 80-year-old man with declining GFR has a normal serum potassium when well but becomes hyperkalemic during an acute illness. How does his potassium handling differ from a younger adult's?",
     "o": [
-      "The fractional excretion of potassium does not rise as much as in young individuals",
-      "It rises more than in young individuals because aldosterone levels increase",
-      "A smaller fractional-excretion rise usually makes unstressed serum potassium abnormal",
-      "The fractional-excretion rise is similar in younger and older adults despite declining GFR"
+      "His fractional potassium excretion rises less as GFR falls",
+      "His fractional potassium excretion rises more, driven by higher aldosterone",
+      "His resting potassium is usually abnormal even when unstressed",
+      "His fractional potassium excretion rises just as in a younger adult"
     ],
     "c": 0,
     "accepted": [
       0
     ],
     "t": "Hazzard",
-    "explanation": "**As GFR declines, fractional potassium excretion rises less in older than younger adults.** Lower aldosterone levels, aldosterone resistance, and lower renin blunt potassium-excreting reserve in aging kidneys. Combined with reduced muscle mass and drugs like ACE inhibitors or ARBs, impaired renal reserve predisposes older adults to hyperkalemia.\n\n**A. Smaller rise than in youth.** Older kidneys raise fractional potassium excretion less than younger kidneys as GFR falls (p. 1270). Limited excretory reserve becomes clinically apparent during potassium loads, new medications, or acute kidney injury.\n**B. Larger aldosterone-driven rise.** Aging lowers aldosterone levels and blunts fractional potassium excretion rather than increasing both.\n**C. Abnormal unstressed serum potassium.** Unstressed older adults with relatively preserved renal function normally maintain normal serum potassium. Blunted fractional excretion causes hyperkalemia mainly when the kidney faces an added challenge.\n**D. Similar rise across ages.** Resting serum potassium looks similar across ages, yet compensatory fractional excretion differs substantially. Older adults possess smaller renal reserve as GFR declines despite normal baseline values.\n\nReference · Hazzard 8e, p. 1270. Harrison 22e, pp. 358–359.",
+    "explanation": "**As GFR declines, fractional potassium excretion rises less in older people.** This is partly due to lower aldosterone levels or aldosterone resistance; with relatively preserved function, serum potassium is normal under unstressed conditions, and the limited reserve shows when the kidney is challenged.\n\n**A. Smaller rise.** Fractional excretion does not rise as much as in young people.\n**B. Larger rise, more aldosterone.** Aldosterone levels are lower in older people, and the rise is smaller.\n**C. Abnormal at rest.** Unstressed older people with fairly preserved function have a normal serum potassium.\n**D. Same rise.** The rise is smaller than in young people.\n\nReference · Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 82, p. 1270",
     "ref": "Hazzard 8e Ch 82 - p1270",
     "images": [],
     "topic": 24,
@@ -260367,34 +260369,34 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Smaller rise than in youth.** Older kidneys raise fractional potassium excretion less than younger kidneys as GFR falls (p. 1270). Limited excretory reserve becomes clinically apparent during potassium loads, new medications, or acute kidney injury."
+          "body": ". Smaller rise.** Fractional excretion does not rise as much as in young people."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Larger aldosterone-driven rise.** Aging lowers aldosterone levels and blunts fractional potassium excretion rather than increasing both."
+          "body": ". Larger rise, more aldosterone.** Aldosterone levels are lower in older people, and the rise is smaller."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Abnormal unstressed serum potassium.** Unstressed older adults with relatively preserved renal function normally maintain normal serum potassium. Blunted fractional excretion causes hyperkalemia mainly when the kidney faces an added challenge."
+          "body": ". Abnormal at rest.** Unstressed older people with fairly preserved function have a normal serum potassium."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Similar rise across ages.** Resting serum potassium looks similar across ages, yet compensatory fractional excretion differs substantially. Older adults possess smaller renal reserve as GFR declines despite normal baseline values."
+          "body": ". Same rise.** The rise is smaller than in young people."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**As GFR declines, fractional potassium excretion rises less in older than younger adults.** Lower aldosterone levels, aldosterone resistance, and lower renin blunt potassium-excreting reserve in aging kidneys. Combined with reduced muscle mass and drugs like ACE inhibitors or ARBs, impaired renal reserve predisposes older adults to hyperkalemia.\n"
+        "text": "**As GFR declines, fractional potassium excretion rises less in older people.** This is partly due to lower aldosterone levels or aldosterone resistance; with relatively preserved function, serum potassium is normal under unstressed conditions, and the limited reserve shows when the kidney is challenged.\n"
       },
       {
         "options": [
@@ -260417,35 +260419,36 @@
         ]
       },
       {
-        "text": "\nReference · Hazzard 8e, p. 1270. Harrison 22e, pp. 358–359."
+        "text": "\nReference · Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 82, p. 1270"
       }
     ],
     "sourceChecked": {
-      "release": "v393",
-      "route": "g6-audit",
+      "release": "v669",
+      "route": "fix70c-source-review",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed.",
       "locator": "p. 1270",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-02"
-    }
+      "changedAt": "2026-12-12T23:07:15+02:00"
+    },
+    "content_changed": true
   },
   {
     "id": "mcq-bc43c181b21f99407a87787c",
     "sourceIndex": 4818,
     "kind": "practice",
-    "q": "Does absence of typical ECG changes exclude dangerous hyperkalemia?",
+    "q": "A 79-year-old with chronic kidney disease has a serum potassium of 6.8 mEq/L on a carefully collected sample, and the ECG is normal. How should the normal ECG be interpreted?",
     "o": [
-      "No - absence of ECG findings does not make hyperkalemia erroneous or insignificant",
-      "No - a given potassium level usually produces the same ECG pattern across patients",
-      "Yes - the classic sequence of ECG changes is the usual pattern of dangerous hyperkalemia",
-      "Yes - an absent ECG pattern generally establishes that the potassium result is erroneous"
+      "It does not make the result erroneous or insignificant",
+      "A given potassium level gives the same ECG pattern in everyone",
+      "The classic stepwise ECG sequence is the usual pattern",
+      "A normal ECG shows that the potassium result is erroneous"
     ],
     "c": 0,
     "accepted": [
       0
     ],
     "t": "Hazzard",
-    "explanation": "**A normal ECG never proves a high potassium result erroneous or clinically insignificant.** ECG findings are insensitive and vary widely across patients, with classic stepwise changes seldom appearing orderly in CKD. Potassium levels of 6.5 mmol/L or higher require urgent treatment regardless of ECG appearance, while suspected pseudohyperkalemia requires plasma testing.\n\n**A. No, not erroneous or insignificant.** A normal ECG cannot rule out dangerous hyperkalemia or prove a laboratory error (p. 1271).\n**B. No, same pattern across patients.** Identical potassium levels produce widely varying ECG tracings across different patients. Unpredictable conduction changes explain why a normal ECG provides little reassurance.\n**C. Yes, classic sequence is usual.** The textbook progression from peaked T waves to sine waves rarely unfolds predictably.\n**D. Yes, absent pattern means error.** Suspected pseudohyperkalemia from hemolysis or leukocytosis must be verified with plasma potassium testing. An unremarkable ECG alone never establishes that an elevated potassium value is spurious.\n\nReference · Hazzard 8e, p. 1271. Harrison 22e, pp. 358–360.",
+    "explanation": "**The ECG can miss hyperkalemia.** Its manifestations may be subtle and missed, the same potassium level can produce very different ECGs, and the classic progression of peaked T waves, PR prolongation, loss of P waves and QRS widening is seldom seen; a normal ECG does not make a high potassium erroneous or insignificant.\n\n**A. Not erroneous or insignificant.** Absent ECG findings should not lead to dismissing a high potassium.\n**B. Same pattern in everyone.** The same level can produce very different ECG effects.\n**C. Classic sequence is usual.** The classic progression is seldom seen.\n**D. Normal ECG means error.** A spurious result is checked with a plasma potassium, not by the ECG.\n\nReference · Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 82, p. 1271",
     "ref": "Hazzard 8e Ch 82 - p1271",
     "images": [],
     "topic": 24,
@@ -260460,34 +260463,34 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". No, not erroneous or insignificant.** A normal ECG cannot rule out dangerous hyperkalemia or prove a laboratory error (p. 1271)."
+          "body": ". Not erroneous or insignificant.** Absent ECG findings should not lead to dismissing a high potassium."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". No, same pattern across patients.** Identical potassium levels produce widely varying ECG tracings across different patients. Unpredictable conduction changes explain why a normal ECG provides little reassurance."
+          "body": ". Same pattern in everyone.** The same level can produce very different ECG effects."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Yes, classic sequence is usual.** The textbook progression from peaked T waves to sine waves rarely unfolds predictably."
+          "body": ". Classic sequence is usual.** The classic progression is seldom seen."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Yes, absent pattern means error.** Suspected pseudohyperkalemia from hemolysis or leukocytosis must be verified with plasma potassium testing. An unremarkable ECG alone never establishes that an elevated potassium value is spurious."
+          "body": ". Normal ECG means error.** A spurious result is checked with a plasma potassium, not by the ECG."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**A normal ECG never proves a high potassium result erroneous or clinically insignificant.** ECG findings are insensitive and vary widely across patients, with classic stepwise changes seldom appearing orderly in CKD. Potassium levels of 6.5 mmol/L or higher require urgent treatment regardless of ECG appearance, while suspected pseudohyperkalemia requires plasma testing.\n"
+        "text": "**The ECG can miss hyperkalemia.** Its manifestations may be subtle and missed, the same potassium level can produce very different ECGs, and the classic progression of peaked T waves, PR prolongation, loss of P waves and QRS widening is seldom seen; a normal ECG does not make a high potassium erroneous or insignificant.\n"
       },
       {
         "options": [
@@ -260510,23 +260513,24 @@
         ]
       },
       {
-        "text": "\nReference · Hazzard 8e, p. 1271. Harrison 22e, pp. 358–360."
+        "text": "\nReference · Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 82, p. 1271"
       }
     ],
     "sourceChecked": {
-      "release": "v393",
-      "route": "g6-audit",
+      "release": "v669",
+      "route": "fix70c-source-review",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed.",
       "locator": "p. 1271",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-02"
-    }
+      "changedAt": "2026-12-12T23:07:15+02:00"
+    },
+    "content_changed": true
   },
   {
     "id": "mcq-47cdedc63539ff9d8d2a3bc2",
     "sourceIndex": 4819,
     "kind": "practice",
-    "q": "In Hazzard's proposed pathogenesis of age-related glomerulosclerosis, which cellular change is identified as the sentinel event that triggers the sclerosing process?",
+    "q": "In the proposed pathogenesis of age-related glomerulosclerosis, which cellular change triggers the sclerosing process?",
     "o": [
       "Loss of postmitotic podocytes leaving denuded glomerular basement membrane",
       "Activation and proliferation of mesangial cells obliterating the tuft",
@@ -260538,7 +260542,7 @@
       0
     ],
     "t": "Hazzard",
-    "explanation": "**Loss of postmitotic podocytes leaving denuded basement membrane triggers age-related glomerulosclerosis.** Endothelial and mesangial cells multiply as the glomerular tuft enlarges, whereas podocytes cannot divide and detach. Exposed basement membrane promotes segmental adhesions to Bowman capsule and eventual global nephron loss.\n\n**A. Loss of postmitotic podocytes.** Postmitotic podocytes cannot replicate as the glomerular tuft expands with age (p. 1272). Podocyte detachment leaves bare glomerular basement membrane that initiates progressive segmental and global sclerosis.\n**B. Mesangial activation and proliferation.** Mesangial cells and matrix expand similarly in rat strains that never develop glomerulosclerosis.\n**C. Primary distal tubular degeneration.** Renal tubules degenerate only after their parent glomerulus becomes sclerotic. Distal tubular structure changes little with age aside from cortical diverticula.\n**D. Loss of endothelial cells.** Glomerular endothelial cells multiply to match age-related tuft enlargement rather than declining. Postmitotic podocytes, not endothelial cells, fail to keep pace with tuft growth.\n\nReference · Hazzard 8e, p. 1272, Figure 82-2.",
+    "explanation": "**Podocytes cannot be replaced, and their loss starts sclerosis.** As the glomerular tuft enlarges with age, endothelial and mesangial cells increase, but postmitotic podocytes cannot multiply and may detach, leaving bare basement membrane that triggers sclerosis and adhesion to Bowman capsule.\n\n**A. Podocyte loss, bare membrane.** Bare basement membrane left by detached podocytes is the trigger.\n**B. Mesangial proliferation.** Mesangial increase is as marked in rats that do not develop sclerosis and seems benign.\n**C. Distal tubular degeneration.** The tubule degenerates after its glomerulus is lost, and the distal tubule changes little with age.\n**D. Endothelial loss.** Endothelial cells increase with the enlarging tuft.\n\nReference · Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 82, p. 1272, Figure 82-2",
     "ref": "Hazzard 8e Ch 82 - p1272",
     "images": [],
     "topic": 24,
@@ -260549,46 +260553,46 @@
     "source": "drill",
     "drillNumber": 14,
     "sourceChecked": {
-      "release": "v393",
-      "route": "g6-audit",
+      "release": "v669",
+      "route": "fix70c-source-review",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed.",
-      "locator": "p. 1272",
+      "locator": "p. 1272, Figure 82-2",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-02"
+      "changedAt": "2026-12-12T23:07:15+02:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Loss of postmitotic podocytes.** Postmitotic podocytes cannot replicate as the glomerular tuft expands with age (p. 1272). Podocyte detachment leaves bare glomerular basement membrane that initiates progressive segmental and global sclerosis."
+          "body": ". Podocyte loss, bare membrane.** Bare basement membrane left by detached podocytes is the trigger."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Mesangial activation and proliferation.** Mesangial cells and matrix expand similarly in rat strains that never develop glomerulosclerosis."
+          "body": ". Mesangial proliferation.** Mesangial increase is as marked in rats that do not develop sclerosis and seems benign."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Primary distal tubular degeneration.** Renal tubules degenerate only after their parent glomerulus becomes sclerotic. Distal tubular structure changes little with age aside from cortical diverticula."
+          "body": ". Distal tubular degeneration.** The tubule degenerates after its glomerulus is lost, and the distal tubule changes little with age."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Loss of endothelial cells.** Glomerular endothelial cells multiply to match age-related tuft enlargement rather than declining. Postmitotic podocytes, not endothelial cells, fail to keep pace with tuft growth."
+          "body": ". Endothelial loss.** Endothelial cells increase with the enlarging tuft."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Loss of postmitotic podocytes leaving denuded basement membrane triggers age-related glomerulosclerosis.** Endothelial and mesangial cells multiply as the glomerular tuft enlarges, whereas podocytes cannot divide and detach. Exposed basement membrane promotes segmental adhesions to Bowman capsule and eventual global nephron loss.\n"
+        "text": "**Podocytes cannot be replaced, and their loss starts sclerosis.** As the glomerular tuft enlarges with age, endothelial and mesangial cells increase, but postmitotic podocytes cannot multiply and may detach, leaving bare basement membrane that triggers sclerosis and adhesion to Bowman capsule.\n"
       },
       {
         "options": [
@@ -260611,7 +260615,7 @@
         ]
       },
       {
-        "text": "\nReference · Hazzard 8e, p. 1272, Figure 82-2."
+        "text": "\nReference · Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 82, p. 1272, Figure 82-2"
       }
     ],
     "content_changed": true
@@ -260620,19 +260624,19 @@
     "id": "mcq-b24b3fb3e7b842b73a6becc4",
     "sourceIndex": 4820,
     "kind": "practice",
-    "q": "Does the chapter establish protein restriction as prevention of normal human kidney aging?",
+    "q": "An 80-year-old with normal kidney function asks whether a low-protein diet will prevent kidney aging. Which answer fits the evidence?",
     "o": [
-      "No - protein restriction tends to worsen symptoms in established uremia",
-      "Yes - lower-protein vegetarians had better-preserved kidney function than meat eaters",
-      "Yes - animal studies establish prevention of normal human kidney aging",
-      "No - evidence supports uremic symptom reduction, not prevention of human kidney aging"
+      "No; protein restriction worsens uremic symptoms in kidney disease",
+      "Yes; low-protein vegetarians kept better kidney function than meat eaters",
+      "Yes; animal studies show the same benefit for human kidney aging",
+      "No; it eases uremia in kidney disease but not age-related change"
     ],
     "c": 3,
     "accepted": [
       3
     ],
     "t": "Hazzard",
-    "explanation": "**Protein restriction eases uremic symptoms in kidney disease without preventing normal human kidney aging.** Human studies comparing vegetarians eating 30 g of protein daily with nonvegetarians eating 100 g found no difference in kidney function. In established CKD, modest protein targets balance uremic symptom control against frailty and sarcopenia.\n\n**A. No, worsens uremic symptoms.** Protein restriction improves rather than worsens uremic symptoms in established kidney disease.\n**B. Yes, vegetarians preserved function.** Observational comparisons up to age 80 showed no kidney function advantage for vegetarians.\n**C. Yes, animal studies prove prevention.** Caloric restriction prevented rodent kidney aging much better than confounded protein restriction studies.\n**D. No, relieves uremic symptoms only.** Clinical evidence supports protein restriction for uremic symptom relief, not aging prevention (p. 1274). No human trials show that lowering dietary protein halts normal renal senescence.\n\nReference · Hazzard 8e, p. 1274. KDIGO 2024 Clinical Practice Guideline.",
+    "explanation": "**Protein restriction helps established kidney disease, not normal kidney aging.** There is evidence for protein restriction to reduce uremic symptoms in renal disease, but none for preventing age-related changes in the human kidney; healthy vegetarians eating 30 g/day of protein had the same kidney function as nonvegetarians eating 100 g/day.\n\n**A. Worsens uremia.** Protein restriction reduces uremic symptoms in established disease.\n**B. Vegetarians did better.** Vegetarians and nonvegetarians showed no difference in kidney function.\n**C. Animal studies prove it.** Most animal studies did not separate protein from caloric restriction, and their relevance to humans is unclear.\n**D. Uremia relief, not prevention.** This is what the evidence supports.\n\nReference · Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 82, p. 1274",
     "ref": "Hazzard 8e Ch 82 - p1274",
     "images": [],
     "topic": 24,
@@ -260647,34 +260651,34 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". No, worsens uremic symptoms.** Protein restriction improves rather than worsens uremic symptoms in established kidney disease."
+          "body": ". Worsens uremia.** Protein restriction reduces uremic symptoms in established disease."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Yes, vegetarians preserved function.** Observational comparisons up to age 80 showed no kidney function advantage for vegetarians."
+          "body": ". Vegetarians did better.** Vegetarians and nonvegetarians showed no difference in kidney function."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Yes, animal studies prove prevention.** Caloric restriction prevented rodent kidney aging much better than confounded protein restriction studies."
+          "body": ". Animal studies prove it.** Most animal studies did not separate protein from caloric restriction, and their relevance to humans is unclear."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". No, relieves uremic symptoms only.** Clinical evidence supports protein restriction for uremic symptom relief, not aging prevention (p. 1274). No human trials show that lowering dietary protein halts normal renal senescence."
+          "body": ". Uremia relief, not prevention.** This is what the evidence supports."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Protein restriction eases uremic symptoms in kidney disease without preventing normal human kidney aging.** Human studies comparing vegetarians eating 30 g of protein daily with nonvegetarians eating 100 g found no difference in kidney function. In established CKD, modest protein targets balance uremic symptom control against frailty and sarcopenia.\n"
+        "text": "**Protein restriction helps established kidney disease, not normal kidney aging.** There is evidence for protein restriction to reduce uremic symptoms in renal disease, but none for preventing age-related changes in the human kidney; healthy vegetarians eating 30 g/day of protein had the same kidney function as nonvegetarians eating 100 g/day.\n"
       },
       {
         "options": [
@@ -260697,17 +260701,18 @@
         ]
       },
       {
-        "text": "\nReference · Hazzard 8e, p. 1274. KDIGO 2024 Clinical Practice Guideline."
+        "text": "\nReference · Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 82, p. 1274"
       }
     ],
     "sourceChecked": {
-      "release": "v393",
-      "route": "g6-audit",
+      "release": "v669",
+      "route": "fix70c-source-review",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed.",
       "locator": "p. 1274",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-02"
-    }
+      "changedAt": "2026-12-12T23:07:15+02:00"
+    },
+    "content_changed": true
   },
   {
     "id": "mcq-dbca0ec187cc977ffcb45a5e",
