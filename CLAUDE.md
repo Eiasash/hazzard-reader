@@ -69,7 +69,7 @@ Eias's phone study site for Hazzard 8e (Stage A board exam). The book is canonic
 - After deployment, `live_assets.py` with the same python: the Pages run completed (re-run once if stuck queued), the live worker equal to main, every listed file and pack URL served. In a fresh browser profile on the public Pages site, wait for Offline ready, disconnect and reload a chapter. Check changed views at 412 and 1440 px in light and dark.
 
 ## Source
-- `C:\Users\eiasa\Downloads\hazzard marked .pdf` (1,824 pp; PDF page = printed + 34). Phone scan: highlighting baked into the image; OCR layer can be misaligned on rotated pages — crop from pixels. Per-chapter extracts: `Downloads\hazzard_review\chNN_p<first>-<last>.pdf`. Clean (unhighlighted) 8e chapter PDFs from AccessMedicine, cleared for the public site: `Downloads\hazzard_review\accessmedicine\` (all chapters but 2-6, 34, 62; web layout, so page anchors still come from the marked copy). Law sources: `Downloads\hazzard_review\law\`.
+- **Book source for reading and checking Hazzard content: the clean (unhighlighted) 8e chapter PDFs in `Downloads\hazzard_review\accessmedicine\` (`ChapterNN_Title.pdf`, all chapters but 2-6, 34, 62; `INDEX.txt`).** Every job and brief uses these. The highlighted `C:\Users\eiasa\Downloads\hazzard marked .pdf` (1,824 pp; PDF page = printed + 34) is never read for content: only for printed page numbers (page anchors), page-image crops (crop from pixels; highlighting is baked into the scan) and the text of chapters 2-6, 34 and 62. Per-chapter extracts: `Downloads\hazzard_review\chNN_p<first>-<last>.pdf`. Law sources: `Downloads\hazzard_review\law\`.
 - Repo clone: C:\Users\eiasa\repos\hazzard-reader.
 
 ## Tools
