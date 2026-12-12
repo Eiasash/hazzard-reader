@@ -2,10 +2,24 @@
   "schema": 1,
   "releases": [
     {
-      "version": "v671",
+      "version": "v673",
       "date": "2026-12-12",
       "changes": [
         "Practice questions in six chapters (diabetes, pneumonia and tuberculosis, thyroid, back pain, urinary tract infection, endocrine disorders) checked against the book: case-based questions with four matched choices and rewritten explanations; five Harrison review questions the book contradicts were withdrawn."
+      ]
+    },
+    {
+      "version": "v672",
+      "date": "2026-12-12",
+      "changes": [
+        "Practice questions in 26 Hazzard chapters rechecked against the book, with clearer cases, fairer choices and rewritten explanations."
+      ]
+    },
+    {
+      "version": "v671",
+      "date": "2026-12-12",
+      "changes": [
+        "Practice questions in chapters 77 to 93 ask for a decision on a short case, with balanced choices and explanations checked against the book page."
       ]
     },
     {
