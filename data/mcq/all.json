@@ -138838,19 +138838,19 @@
     "id": "mcq-aa76722ef29e68d90a45b2aa",
     "sourceIndex": 1654,
     "kind": "practice",
-    "q": "A 78-year-old woman has an osteoporotic vertebral compression fracture with persistent severe back pain despite analgesics, short-term calcitonin, and exercise. Evaluation localizes the pain to the fracture. Which management step is most appropriate?",
+    "q": "A 78-year-old woman with an osteoporotic vertebral compression fracture still has severe back pain despite analgesics, a short course of calcitonin and exercise. The pain is localized to the fracture. What is the most appropriate next step?",
     "o": [
-      "Offer vertebroplasty or kyphoplasty for the refractory fracture pain",
-      "Prescribe bed rest until the painful compression fracture has healed",
-      "Initiate long-term spinal bracing to immobilize the fractured segment",
-      "Substitute a skeletal muscle relaxant as primary ongoing analgesia"
+      "Offer vertebroplasty or kyphoplasty",
+      "Prescribe bed rest until the fracture heals",
+      "Start long-term spinal bracing",
+      "Use a muscle relaxant as the main analgesic"
     ],
     "c": 0,
     "accepted": [
       0
     ],
     "t": "Hazzard",
-    "explanation": "**Vertebroplasty or kyphoplasty treats refractory pain localized to an osteoporotic vertebral fracture.** Initial management combines activity modification, tailored analgesia, optional short-term calcitonin, and early physical therapy. Long-term care adds antiresorptive therapy and fall prevention while avoiding immobilizing measures that accelerate deconditioning.\n\n**A. Vertebroplasty or kyphoplasty for refractory pain.** Vertebroplasty or kyphoplasty is indicated when localized fracture pain resists conservative therapy (p. 1638). Percutaneous cement procedures stabilize the fracture cleft after initial medical care fails.\n**B. Bed rest until fracture heals.** Strict bed rest is avoided because immobility rapidly causes deconditioning and bone loss.\n**C. Long-term spinal bracing immobilization.** Prolonged bracing weakens paraspinal muscles and worsens disuse osteoporosis in older adults. Short-term bracing helps acute traumatic fractures rather than routine osteoporotic compression fractures.\n**D. Skeletal muscle relaxant primary analgesia.** Skeletal muscle relaxants lack proven benefit and carry high geriatric toxicity. Sedation and anticholinergic effects substantially increase fall risk in older adults.\n\nTrap: Osteoporotic fractures avoid bed rest and prolonged bracing, unlike acute traumatic spinal fractures.",
+    "explanation": "**Most experts suggest analgesics, calcitonin and exercise in the acute phase, moving on to vertebroplasty or kyphoplasty only if severe pain persists despite conservative management and is thought to arise from the fracture.** The evidence supporting these augmentation procedures is of low quality.\n\n**A. Vertebroplasty or kyphoplasty.** Persistent severe pain from the fracture after conservative care is the indication.\n**B. Bed rest.** Complete bed rest is not recommended; activity is resumed as soon as pain permits.\n**C. Long-term bracing.** Long-term bracing leads to immobility, weakening of paraspinal and core muscles and disuse osteoporosis.\n**D. Muscle relaxant.** Muscle relaxants have not been rigorously evaluated here and have a high rate of adverse effects in older adults.\n\nReference · Hazzard 8e, Ch. 102, p. 1638.",
     "ref": "Hazzard Ch 102 — BACK PAIN AND SPINAL STENOSIS",
     "images": [],
     "topic": 15,
@@ -138859,46 +138859,46 @@
     "chapterTitle": "Back Pain and Spinal Stenosis",
     "sourceType": "Hazzard practice",
     "sourceChecked": {
-      "release": "v369",
-      "route": "round5-audit",
-      "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed.",
+      "release": "v670",
+      "route": "fix70d-book-check",
+      "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 102",
       "locator": "p. 1638",
       "outcome": "VERIFIED",
-      "changedAt": "2026-11-30T07:00:00+00:00"
+      "changedAt": "2026-12-12T23:45:00+02:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Vertebroplasty or kyphoplasty for refractory pain.** Vertebroplasty or kyphoplasty is indicated when localized fracture pain resists conservative therapy (p. 1638). Percutaneous cement procedures stabilize the fracture cleft after initial medical care fails."
+          "body": ". Vertebroplasty or kyphoplasty.** Persistent severe pain from the fracture after conservative care is the indication."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Bed rest until fracture heals.** Strict bed rest is avoided because immobility rapidly causes deconditioning and bone loss."
+          "body": ". Bed rest.** Complete bed rest is not recommended; activity is resumed as soon as pain permits."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Long-term spinal bracing immobilization.** Prolonged bracing weakens paraspinal muscles and worsens disuse osteoporosis in older adults. Short-term bracing helps acute traumatic fractures rather than routine osteoporotic compression fractures."
+          "body": ". Long-term bracing.** Long-term bracing leads to immobility, weakening of paraspinal and core muscles and disuse osteoporosis."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Skeletal muscle relaxant primary analgesia.** Skeletal muscle relaxants lack proven benefit and carry high geriatric toxicity. Sedation and anticholinergic effects substantially increase fall risk in older adults."
+          "body": ". Muscle relaxant.** Muscle relaxants have not been rigorously evaluated here and have a high rate of adverse effects in older adults."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Vertebroplasty or kyphoplasty treats refractory pain localized to an osteoporotic vertebral fracture.** Initial management combines activity modification, tailored analgesia, optional short-term calcitonin, and early physical therapy. Long-term care adds antiresorptive therapy and fall prevention while avoiding immobilizing measures that accelerate deconditioning.\n"
+        "text": "**Most experts suggest analgesics, calcitonin and exercise in the acute phase, moving on to vertebroplasty or kyphoplasty only if severe pain persists despite conservative management and is thought to arise from the fracture.** The evidence supporting these augmentation procedures is of low quality.\n"
       },
       {
         "options": [
@@ -138921,7 +138921,7 @@
         ]
       },
       {
-        "text": "\nTrap: Osteoporotic fractures avoid bed rest and prolonged bracing, unlike acute traumatic spinal fractures."
+        "text": "\nReference · Hazzard 8e, Ch. 102, p. 1638."
       }
     ],
     "content_changed": true
@@ -139575,19 +139575,19 @@
     "id": "mcq-85c88a05522e02a311ccde9d",
     "sourceIndex": 1662,
     "kind": "practice",
-    "q": "A 75-year-old man with lumbar spinal stenosis and moderate-to-severe leg pain asks about the evidence for epidural steroid injections. Which finding was reported in the 400-patient randomized trial of older adults?",
+    "q": "A 75-year-old man with lumbar spinal stenosis and moderate-to-severe leg pain asks about epidural steroid injections. What did the randomized trial of 400 older adults with this condition show?",
     "o": [
-      "Minimal or no short-term benefit of steroid plus lidocaine over lidocaine alone",
+      "Little or no short-term benefit of steroid plus lidocaine over lidocaine alone",
       "Substantial short-term benefit of steroid plus lidocaine over lidocaine alone",
-      "Clear short-term superiority of epidural steroid injection over placebo injection",
-      "Durable two-year superiority of epidural steroid injection over lumbar surgery"
+      "Clear short-term superiority of epidural steroid over a placebo injection",
+      "Lasting two-year superiority of epidural steroid over lumbar surgery"
     ],
     "c": 0,
     "accepted": [
       0
     ],
     "t": "Hazzard",
-    "explanation": "**Epidural glucocorticoid plus lidocaine showed minimal or no six-week benefit over lidocaine alone.** In 400 older adults with lumbar central stenosis, disability and leg pain scores differed nonsignificantly across injection routes. Because no placebo arm existed, placebo superiority remains unproven.\n\n**A. Minimal benefit over lidocaine.** Six-week disability and leg pain outcomes showed minimal added steroid benefit (p. 1639).\n**B. Substantial short-term steroid benefit.** Adding glucocorticoid produced no meaningful six-week gain over lidocaine alone.\n**C. Superiority over placebo injection.** The trial included no placebo or sham control group. Without a placebo arm, superiority over sham injection was never tested.\n**D. Two-year superiority over surgery.** The 400-patient trial compared two injection regimens at six weeks, not surgery.\n\nTrap: Uncontrolled case series suggest benefit, whereas the 400-patient trial showed minimal steroid gain.",
+    "explanation": "**In a randomized trial of 400 older adults with lumbar spinal stenosis and moderate-to-severe leg pain and disability, epidural glucocorticoid plus lidocaine gave minimal or no short-term benefit in disability and leg pain over lidocaine alone; no placebo group was included.** Randomized trials of epidural steroids for spinal stenosis have produced inconsistent results.\n\n**A. Little or no added benefit.** This is what the trial found.\n**B. Substantial added benefit.** Reversed: the difference was minimal or none.\n**C. Better than placebo.** The trial had no placebo group, so it could not show this.\n**D. Better than surgery.** The trial compared two injections, not injection with surgery.\n\nReference · Hazzard 8e, Ch. 102, p. 1639.",
     "ref": "Hazzard Ch 102 — BACK PAIN AND SPINAL STENOSIS",
     "images": [],
     "topic": 14,
@@ -139596,46 +139596,46 @@
     "chapterTitle": "Back Pain and Spinal Stenosis",
     "sourceType": "Hazzard practice",
     "sourceChecked": {
-      "release": "v369",
-      "route": "round5-audit",
-      "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed.",
+      "release": "v670",
+      "route": "fix70d-book-check",
+      "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 102",
       "locator": "p. 1639",
       "outcome": "VERIFIED",
-      "changedAt": "2026-11-30T07:00:00+00:00"
+      "changedAt": "2026-12-12T23:45:00+02:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Minimal benefit over lidocaine.** Six-week disability and leg pain outcomes showed minimal added steroid benefit (p. 1639)."
+          "body": ". Little or no added benefit.** This is what the trial found."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Substantial short-term steroid benefit.** Adding glucocorticoid produced no meaningful six-week gain over lidocaine alone."
+          "body": ". Substantial added benefit.** Reversed: the difference was minimal or none."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Superiority over placebo injection.** The trial included no placebo or sham control group. Without a placebo arm, superiority over sham injection was never tested."
+          "body": ". Better than placebo.** The trial had no placebo group, so it could not show this."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Two-year superiority over surgery.** The 400-patient trial compared two injection regimens at six weeks, not surgery."
+          "body": ". Better than surgery.** The trial compared two injections, not injection with surgery."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Epidural glucocorticoid plus lidocaine showed minimal or no six-week benefit over lidocaine alone.** In 400 older adults with lumbar central stenosis, disability and leg pain scores differed nonsignificantly across injection routes. Because no placebo arm existed, placebo superiority remains unproven.\n"
+        "text": "**In a randomized trial of 400 older adults with lumbar spinal stenosis and moderate-to-severe leg pain and disability, epidural glucocorticoid plus lidocaine gave minimal or no short-term benefit in disability and leg pain over lidocaine alone; no placebo group was included.** Randomized trials of epidural steroids for spinal stenosis have produced inconsistent results.\n"
       },
       {
         "options": [
@@ -139658,7 +139658,7 @@
         ]
       },
       {
-        "text": "\nTrap: Uncontrolled case series suggest benefit, whereas the 400-patient trial showed minimal steroid gain."
+        "text": "\nReference · Hazzard 8e, Ch. 102, p. 1639."
       }
     ],
     "content_changed": true
@@ -139850,19 +139850,19 @@
     "id": "mcq-53f3b8af86b51c2dc33c850a",
     "sourceIndex": 1665,
     "kind": "practice",
-    "q": "An older woman with osteoporosis develops sudden low back and buttock pain with marked sacral tenderness. Pelvic radiographs are negative, but clinical suspicion for a sacral insufficiency fracture remains high. Which statement is most accurate?",
+    "q": "An 81-year-old woman with osteoporosis develops sudden low back and buttock pain with marked sacral tenderness. Pelvic radiographs are negative, but suspicion of a sacral insufficiency fracture remains high. Which statement is correct?",
     "o": [
-      "Plain pelvic radiographs reliably detect most minor sacral insufficiency fractures",
-      "Neurologic sequelae such as sacral radiculopathy occur in most affected patients",
-      "Spontaneous pain resolution generally takes more than six months without surgery",
-      "MRI or CT scan is useful to document minor pelvic fractures after negative films"
+      "Plain pelvic films reliably show most small sacral fractures",
+      "Neurologic sequelae such as sacral radiculopathy are usual",
+      "The pain usually lasts more than six months without surgery",
+      "MRI or CT can document minor pelvic fractures missed on films"
     ],
     "c": 3,
     "accepted": [
       3
     ],
     "t": "Hazzard",
-    "explanation": "**MRI or CT documents occult sacral insufficiency fractures when plain pelvic radiographs are negative.** Osteoporotic sacral fractures cause sudden low back or buttock pain with marked sacral tenderness. Neurologic sequelae are rare, and pain usually resolves spontaneously within four to six weeks.\n\n**A. Radiographs reliably detect fractures.** Plain pelvic radiographs have low sensitivity for small sacral insufficiency fractures.\n**B. Frequent neurologic sequelae.** Neurologic complications such as sacral radiculopathy are rare in sacral fractures.\n**C. Slow six-month resolution.** Sacral fracture pain usually resolves spontaneously within four to six weeks.\n**D. MRI or CT confirms fracture.** MRI or CT detects subtle sacral fractures missed by plain radiographs (p. 1631).\n\nTrap: Negative pelvic radiographs miss minor sacral fractures despite strong clinical tenderness.",
+    "explanation": "**A sacral insufficiency fracture should be considered in older adults with fracture risk factors (osteoporosis, low body weight, glucocorticoid therapy) and sudden low back and buttock pain with sacral tenderness.** Plain pelvic films have low sensitivity for small fractures; if they are negative but suspicion is high, MRI or CT can document the fracture.\n\n**A. Films reliable.** Plain films have low sensitivity for small fractures.\n**B. Neurologic sequelae usual.** Associated neurologic sequelae are rare.\n**C. Pain over six months.** The pain usually resolves spontaneously in 4 to 6 weeks.\n**D. MRI or CT.** These document minor pelvic fractures when films are negative.\n\nReference · Hazzard 8e, Ch. 102, p. 1631.",
     "ref": "Hazzard Ch 102 — BACK PAIN AND SPINAL STENOSIS",
     "images": [],
     "topic": 14,
@@ -139871,46 +139871,46 @@
     "chapterTitle": "Back Pain and Spinal Stenosis",
     "sourceType": "Hazzard practice",
     "sourceChecked": {
-      "release": "v369",
-      "route": "round5-audit",
-      "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed.",
+      "release": "v670",
+      "route": "fix70d-book-check",
+      "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 102",
       "locator": "p. 1631",
       "outcome": "VERIFIED",
-      "changedAt": "2026-11-30T07:00:00+00:00"
+      "changedAt": "2026-12-12T23:45:00+02:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Radiographs reliably detect fractures.** Plain pelvic radiographs have low sensitivity for small sacral insufficiency fractures."
+          "body": ". Films reliable.** Plain films have low sensitivity for small fractures."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Frequent neurologic sequelae.** Neurologic complications such as sacral radiculopathy are rare in sacral fractures."
+          "body": ". Neurologic sequelae usual.** Associated neurologic sequelae are rare."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Slow six-month resolution.** Sacral fracture pain usually resolves spontaneously within four to six weeks."
+          "body": ". Pain over six months.** The pain usually resolves spontaneously in 4 to 6 weeks."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". MRI or CT confirms fracture.** MRI or CT detects subtle sacral fractures missed by plain radiographs (p. 1631)."
+          "body": ". MRI or CT.** These document minor pelvic fractures when films are negative."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**MRI or CT documents occult sacral insufficiency fractures when plain pelvic radiographs are negative.** Osteoporotic sacral fractures cause sudden low back or buttock pain with marked sacral tenderness. Neurologic sequelae are rare, and pain usually resolves spontaneously within four to six weeks.\n"
+        "text": "**A sacral insufficiency fracture should be considered in older adults with fracture risk factors (osteoporosis, low body weight, glucocorticoid therapy) and sudden low back and buttock pain with sacral tenderness.** Plain pelvic films have low sensitivity for small fractures; if they are negative but suspicion is high, MRI or CT can document the fracture.\n"
       },
       {
         "options": [
@@ -139933,7 +139933,7 @@
         ]
       },
       {
-        "text": "\nTrap: Negative pelvic radiographs miss minor sacral fractures despite strong clinical tenderness."
+        "text": "\nReference · Hazzard 8e, Ch. 102, p. 1631."
       }
     ],
     "content_changed": true
@@ -221851,19 +221851,19 @@
     "id": "mcq-741a16a0bbb6a0747782b460",
     "sourceIndex": 3543,
     "kind": "practice",
-    "q": "A 74-year-old woman with osteoporosis has lost 4 cm in height over two years and develops subacute midline back pain. Which test directly investigates a suspected vertebral compression fracture?",
+    "q": "A 74-year-old woman with osteoporosis has lost height over two years and now has subacute midline back pain. Which test directly looks for a vertebral compression fracture?",
     "o": [
-      "Repeat hip bone mineral density testing",
-      "Obtain plain thoracolumbar radiographs",
-      "Measure serum 25-hydroxyvitamin D",
-      "Recalculate the ten-year FRAX estimate"
+      "Repeat hip bone density testing",
+      "Plain thoracolumbar radiographs",
+      "Serum 25-hydroxyvitamin D",
+      "A recalculated FRAX estimate"
     ],
     "c": 1,
     "accepted": [
       1
     ],
     "t": "Hazzard",
-    "explanation": "**Plain thoracolumbar radiographs are the direct initial test for suspected vertebral compression fracture.** Height loss exceeding 4 cm and subacute midline back pain strongly suggest lower thoracic or lumbar collapse. Radiographs directly reveal vertebral wedge deformities, whereas bone density and risk tools only estimate fragility.\n\n**A. Repeat hip DXA scan.** Hip DXA measures bone density rather than imaging the thoracolumbar spine. Bone densitometry tracks osteoporosis over years without diagnosing acute vertebral collapse.\n**B. Plain thoracolumbar radiographs.** Plain thoracolumbar radiographs directly visualize vertebral wedge or compression deformities (pp. 1631, 1636).\n**C. Serum 25-hydroxyvitamin D.** Serum vitamin D guides supplementation and secondary osteoporosis workup. Laboratory blood tests cannot detect structural vertebral body collapse.\n**D. Recalculate ten-year FRAX.** FRAX calculates ten-year probability of future osteoporotic fractures. Risk calculators cannot diagnose an existing structural vertebral fracture.\n\nTrap: Fracture risk tools like DXA and FRAX do not diagnose existing vertebral collapse.",
+    "explanation": "**Height loss and kyphosis should heighten suspicion of a vertebral fracture, and back pain in a patient with osteoporosis risk factors should prompt a spinal x-ray.** In older adults a plain film of the spine is helpful because it may demonstrate a vertebral compression fracture, DISH or spondylolisthesis.\n\n**A. Hip bone density.** Bone density estimates fragility; it does not show whether a vertebra has collapsed.\n**B. Thoracolumbar radiographs.** A spinal x-ray demonstrates the compression fracture itself.\n**C. Vitamin D level.** A bone-health test, not an image of the spine.\n**D. FRAX.** FRAX estimates future fracture risk; it does not detect an existing fracture.\n\nReference · Hazzard 8e, Ch. 102, pp. 1631, 1636.",
     "ref": "Hazzard Ch 102 — BACK PAIN AND SPINAL STENOSIS",
     "images": [],
     "topic": 15,
@@ -221872,46 +221872,46 @@
     "chapterTitle": "Back Pain and Spinal Stenosis",
     "sourceType": "Hazzard practice",
     "sourceChecked": {
-      "release": "v369",
-      "route": "round5-audit",
-      "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed.",
+      "release": "v670",
+      "route": "fix70d-book-check",
+      "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 102",
       "locator": "pp. 1631, 1636",
       "outcome": "VERIFIED",
-      "changedAt": "2026-11-30T07:00:00+00:00"
+      "changedAt": "2026-12-12T23:45:00+02:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Repeat hip DXA scan.** Hip DXA measures bone density rather than imaging the thoracolumbar spine. Bone densitometry tracks osteoporosis over years without diagnosing acute vertebral collapse."
+          "body": ". Hip bone density.** Bone density estimates fragility; it does not show whether a vertebra has collapsed."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Plain thoracolumbar radiographs.** Plain thoracolumbar radiographs directly visualize vertebral wedge or compression deformities (pp. 1631, 1636)."
+          "body": ". Thoracolumbar radiographs.** A spinal x-ray demonstrates the compression fracture itself."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Serum 25-hydroxyvitamin D.** Serum vitamin D guides supplementation and secondary osteoporosis workup. Laboratory blood tests cannot detect structural vertebral body collapse."
+          "body": ". Vitamin D level.** A bone-health test, not an image of the spine."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Recalculate ten-year FRAX.** FRAX calculates ten-year probability of future osteoporotic fractures. Risk calculators cannot diagnose an existing structural vertebral fracture."
+          "body": ". FRAX.** FRAX estimates future fracture risk; it does not detect an existing fracture."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Plain thoracolumbar radiographs are the direct initial test for suspected vertebral compression fracture.** Height loss exceeding 4 cm and subacute midline back pain strongly suggest lower thoracic or lumbar collapse. Radiographs directly reveal vertebral wedge deformities, whereas bone density and risk tools only estimate fragility.\n"
+        "text": "**Height loss and kyphosis should heighten suspicion of a vertebral fracture, and back pain in a patient with osteoporosis risk factors should prompt a spinal x-ray.** In older adults a plain film of the spine is helpful because it may demonstrate a vertebral compression fracture, DISH or spondylolisthesis.\n"
       },
       {
         "options": [
@@ -221934,7 +221934,7 @@
         ]
       },
       {
-        "text": "\nTrap: Fracture risk tools like DXA and FRAX do not diagnose existing vertebral collapse."
+        "text": "\nReference · Hazzard 8e, Ch. 102, pp. 1631, 1636."
       }
     ],
     "content_changed": true
@@ -222126,19 +222126,19 @@
     "id": "mcq-24bedb4fc2743f9050842ceb",
     "sourceIndex": 3546,
     "kind": "practice",
-    "q": "An older adult with abrupt-onset back pain is evaluated for a vertebral compression fracture. Which new finding warrants urgent MRI or CT and spine surgery consultation?",
+    "q": "An 80-year-old with abrupt-onset back pain is being evaluated for a vertebral compression fracture. Which new finding calls for urgent MRI or CT and spine surgery consultation?",
     "o": [
-      "Localized tenderness over the painful spine",
-      "Focal weakness in a lower-extremity muscle",
-      "Severe pain provoked by rolling over in bed",
-      "Pain-limited active lumbar spine movement"
+      "Localized tenderness over the painful level",
+      "Focal weakness of a lower-limb muscle",
+      "Severe pain when rolling over in bed",
+      "Pain-limited lumbar range of motion"
     ],
     "c": 1,
     "accepted": [
       1
     ],
     "t": "Hazzard",
-    "explanation": "**New focal neurologic deficits with vertebral fracture require urgent MRI or CT and surgery.** Lower-extremity weakness, dermatomal sensory loss, or clonus may signal retropulsed bone fragments compressing the canal or nerve roots. Uncomplicated osteoporotic fractures cause severe local pain without neurologic impairment.\n\n**A. Localized spinal tenderness.** Localized midline spinal tenderness is expected in uncomplicated vertebral compression fractures.\n**B. Focal lower-extremity weakness.** New focal leg weakness warns of retropulsed bone compressing nerves or cord (pp. 1631, 1635).\n**C. Pain rolling in bed.** Severe pain during bed movement is classic for uncomplicated compression fractures.\n**D. Pain-limited lumbar motion.** Paravertebral spasm and guarding routinely restrict spinal motion after vertebral fracture.\n\nTrap: Severe mechanical pain is expected. Only new focal deficits signal retropulsed bone.",
+    "explanation": "**New neurologic abnormalities (dermatomal sensory deficits, focal weakness, clonus) with abrupt-onset back pain may mean retropulsed bone fragments in the spinal canal or foramina, to be evaluated with urgent MRI or CT and spine surgery consultation.** With an ordinary osteoporotic compression fracture, neurologic signs are rare and movement such as rolling in bed exacerbates the pain.\n\n**A. Localized tenderness.** Expected with a compression fracture; not a sign of neural compression.\n**B. Focal weakness.** A new focal deficit may mean retropulsed fragments and needs urgent imaging.\n**C. Pain rolling in bed.** Movement, including rolling in bed, typically worsens fracture pain.\n**D. Limited range of motion.** Pain-limited movement is common and does not indicate neural compression.\n\nReference · Hazzard 8e, Ch. 102, pp. 1631, 1635.",
     "ref": "Hazzard Ch 102 — BACK PAIN AND SPINAL STENOSIS",
     "images": [],
     "topic": 15,
@@ -222147,46 +222147,46 @@
     "chapterTitle": "Back Pain and Spinal Stenosis",
     "sourceType": "Hazzard practice",
     "sourceChecked": {
-      "release": "v369",
-      "route": "round5-audit",
-      "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed.",
+      "release": "v670",
+      "route": "fix70d-book-check",
+      "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 102",
       "locator": "pp. 1631, 1635",
       "outcome": "VERIFIED",
-      "changedAt": "2026-11-30T07:00:00+00:00"
+      "changedAt": "2026-12-12T23:45:00+02:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Localized spinal tenderness.** Localized midline spinal tenderness is expected in uncomplicated vertebral compression fractures."
+          "body": ". Localized tenderness.** Expected with a compression fracture; not a sign of neural compression."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Focal lower-extremity weakness.** New focal leg weakness warns of retropulsed bone compressing nerves or cord (pp. 1631, 1635)."
+          "body": ". Focal weakness.** A new focal deficit may mean retropulsed fragments and needs urgent imaging."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Pain rolling in bed.** Severe pain during bed movement is classic for uncomplicated compression fractures."
+          "body": ". Pain rolling in bed.** Movement, including rolling in bed, typically worsens fracture pain."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Pain-limited lumbar motion.** Paravertebral spasm and guarding routinely restrict spinal motion after vertebral fracture."
+          "body": ". Limited range of motion.** Pain-limited movement is common and does not indicate neural compression."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**New focal neurologic deficits with vertebral fracture require urgent MRI or CT and surgery.** Lower-extremity weakness, dermatomal sensory loss, or clonus may signal retropulsed bone fragments compressing the canal or nerve roots. Uncomplicated osteoporotic fractures cause severe local pain without neurologic impairment.\n"
+        "text": "**New neurologic abnormalities (dermatomal sensory deficits, focal weakness, clonus) with abrupt-onset back pain may mean retropulsed bone fragments in the spinal canal or foramina, to be evaluated with urgent MRI or CT and spine surgery consultation.** With an ordinary osteoporotic compression fracture, neurologic signs are rare and movement such as rolling in bed exacerbates the pain.\n"
       },
       {
         "options": [
@@ -222209,7 +222209,7 @@
         ]
       },
       {
-        "text": "\nTrap: Severe mechanical pain is expected. Only new focal deficits signal retropulsed bone."
+        "text": "\nReference · Hazzard 8e, Ch. 102, pp. 1631, 1635."
       }
     ],
     "content_changed": true
@@ -222772,19 +222772,19 @@
     "id": "mcq-5b3c5045c946b0fc76f2d3a4",
     "sourceIndex": 3553,
     "kind": "practice",
-    "q": "An 88-year-old man with a new vertebral compression fracture and no neurologic deficit is receiving conservative treatment. Which principle combines pain relief and rehabilitation?",
+    "q": "An 88-year-old man with a new vertebral compression fracture and no neurologic deficit is treated conservatively. Which plan combines pain relief with rehabilitation?",
     "o": [
-      "Use individualized analgesia and bed rest until the pain has resolved",
-      "Use individualized analgesia and resume activity as soon as pain permits",
-      "Use individualized analgesia and prolonged bracing as the principal treatment",
-      "Use individualized analgesia and proceed early to vertebroplasty"
+      "Individualized analgesia with bed rest until the pain has gone",
+      "Individualized analgesia with return to activity as pain permits",
+      "Individualized analgesia with prolonged bracing as main treatment",
+      "Individualized analgesia with early vertebroplasty"
     ],
     "c": 1,
     "accepted": [
       1
     ],
     "t": "Hazzard",
-    "explanation": "**Conservative vertebral fracture care pairs analgesia with resuming activity as soon as pain permits.** Physical therapy targeting gait and core strength preserves function and lowers analgesic needs. Complete bed rest, prolonged bracing, and routine early vertebroplasty are discouraged.\n\n**A. Analgesia plus bed rest.** Complete bed rest accelerates deconditioning, bone loss, and immobility complications. Fracture pain may persist for weeks while prolonged rest harms function.\n**B. Analgesia plus early activity.** Tailored analgesia enables early mobilization as soon as pain permits (p. 1638).\n**C. Analgesia plus prolonged bracing.** Prolonged spinal bracing causes paraspinal muscle weakness and disuse bone loss.\n**D. Analgesia plus early vertebroplasty.** Early vertebroplasty lacks strong evidence and fails sham-controlled efficacy trials. Augmentation is reserved only for severe pain refractory to conservative care.\n\nTrap: Severe movement pain tempts prolonged bed rest, yet early mobilization prevents deconditioning.",
+    "explanation": "**Treatment of vertebral compression fractures is activity modification and pain control, with analgesics chosen by symptom severity and comorbidity; complete bed rest is not recommended, and physical activity is resumed as soon as pain permits.** Physical therapy focused on gait and core strengthening helps, and exercise programs have reduced analgesic use and improved quality of life.\n\n**A. Bed rest.** Complete bed rest is not recommended.\n**B. Activity as pain permits.** This matches the recommended conservative plan.\n**C. Prolonged bracing.** Bracing is not usually needed for pain, and long-term use weakens paraspinal and core muscles.\n**D. Early vertebroplasty.** Augmentation is reserved for severe pain that persists despite conservative care.\n\nReference · Hazzard 8e, Ch. 102, p. 1638.",
     "ref": "Hazzard Ch 102 — BACK PAIN AND SPINAL STENOSIS",
     "images": [],
     "topic": 14,
@@ -222793,46 +222793,46 @@
     "chapterTitle": "Back Pain and Spinal Stenosis",
     "sourceType": "Hazzard practice",
     "sourceChecked": {
-      "release": "v435",
-      "route": "section-I-recheck",
-      "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed.",
+      "release": "v670",
+      "route": "fix70d-book-check",
+      "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 102",
       "locator": "p. 1638",
       "outcome": "VERIFIED",
-      "changedAt": "2026-10-11T17:02:00.731168+03:00"
+      "changedAt": "2026-12-12T23:45:00+02:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Analgesia plus bed rest.** Complete bed rest accelerates deconditioning, bone loss, and immobility complications. Fracture pain may persist for weeks while prolonged rest harms function."
+          "body": ". Bed rest.** Complete bed rest is not recommended."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Analgesia plus early activity.** Tailored analgesia enables early mobilization as soon as pain permits (p. 1638)."
+          "body": ". Activity as pain permits.** This matches the recommended conservative plan."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Analgesia plus prolonged bracing.** Prolonged spinal bracing causes paraspinal muscle weakness and disuse bone loss."
+          "body": ". Prolonged bracing.** Bracing is not usually needed for pain, and long-term use weakens paraspinal and core muscles."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Analgesia plus early vertebroplasty.** Early vertebroplasty lacks strong evidence and fails sham-controlled efficacy trials. Augmentation is reserved only for severe pain refractory to conservative care."
+          "body": ". Early vertebroplasty.** Augmentation is reserved for severe pain that persists despite conservative care."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Conservative vertebral fracture care pairs analgesia with resuming activity as soon as pain permits.** Physical therapy targeting gait and core strength preserves function and lowers analgesic needs. Complete bed rest, prolonged bracing, and routine early vertebroplasty are discouraged.\n"
+        "text": "**Treatment of vertebral compression fractures is activity modification and pain control, with analgesics chosen by symptom severity and comorbidity; complete bed rest is not recommended, and physical activity is resumed as soon as pain permits.** Physical therapy focused on gait and core strengthening helps, and exercise programs have reduced analgesic use and improved quality of life.\n"
       },
       {
         "options": [
@@ -222855,9 +222855,10 @@
         ]
       },
       {
-        "text": "\nTrap: Severe movement pain tempts prolonged bed rest, yet early mobilization prevents deconditioning."
+        "text": "\nReference · Hazzard 8e, Ch. 102, p. 1638."
       }
-    ]
+    ],
+    "content_changed": true
   },
   {
     "id": "mcq-5684ea1bfb71d3cca1c89328",
@@ -265569,19 +265570,19 @@
     "id": "mcq-ebab75ef46efa1ab0af51a43",
     "sourceIndex": 4873,
     "kind": "practice",
-    "q": "A 76-year-old woman with osteoporosis develops progressive height loss and kyphosis without recalling an acute painful back episode or a fall. Which characteristic of osteoporotic vertebral compression fractures best accounts for this finding?",
+    "q": "A 76-year-old woman with osteoporosis has progressive height loss and kyphosis but recalls no painful back episode or fall. Which feature of osteoporotic vertebral fractures explains this?",
     "o": [
-      "Mid- and upper thoracic compression fractures typically cause acute severe pain",
-      "Gradually developing mid- and upper thoracic fractures are frequently asymptomatic",
-      "Osteoporotic vertebral compression fractures typically produce focal nerve deficits",
-      "Osteoporotic vertebral compression fractures usually require a clear preceding fall"
+      "Mid- and upper thoracic fractures typically cause acute severe pain",
+      "Slowly developing mid and upper thoracic fractures are often silent",
+      "Vertebral compression fractures typically produce focal nerve deficits",
+      "Vertebral compression fractures usually follow an obvious fall"
     ],
     "c": 1,
     "accepted": [
       1
     ],
     "t": "Hazzard",
-    "explanation": "**Gradual mid- and upper thoracic compression fractures are often silent, causing height loss and kyphosis.** About seventy percent of osteoporotic vertebral fractures are clinically asymptomatic at onset. Even silent vertebral fractures raise future fracture risk and warrant spinal imaging and antiresorptive therapy.\n\n**A. Upper thoracic fractures cause severe pain.** Acute severe mechanical pain usually localizes to lower thoracic or lumbar fractures. Mid- and upper thoracic vertebral wedging often progresses slowly without acute pain.\n**B. Gradual upper thoracic fractures stay silent.** Slowly developing mid- and upper thoracic compression fractures frequently produce no acute pain (p. 1631). Silent wedging accumulates over time and presents as height loss exceeding 4 cm and kyphosis.\n**C. Compression fractures cause focal nerve deficits.** Uncomplicated osteoporotic compression fractures occur without dislocation, making neurologic deficits uncommon. Focal nerve root compression occurs in under ten percent of cases when posterior retropulsion develops.\n**D. Fractures require a clear preceding fall.** Osteoporotic vertebral compression fractures frequently occur without any recalled fall or major trauma.\n\nTrap: Absence of recalled back pain or falls never excludes osteoporotic vertebral compression fractures.",
+    "explanation": "**Vertebral compression fractures that occur slowly, especially in the mid and upper thoracic spine, are often asymptomatic; only about 30% to 40% of all vertebral compression fractures are symptomatic.** Most symptomatic fractures are in the lower thoracic and lumbar spine, and height loss and kyphosis should raise suspicion of a fracture.\n\n**A. Upper thoracic fractures painful.** Reversed: severe mechanical pain goes with lower thoracic and lumbar fractures.\n**B. Slow thoracic fractures silent.** This explains height loss and kyphosis without a painful episode.\n**C. Focal nerve deficits.** Neurologic signs and symptoms are rare with osteoporotic fractures.\n**D. Obvious fall.** They occur with or without a history of falls.\n\nReference · Hazzard 8e, Ch. 102, p. 1631, Table 102-2.",
     "ref": "Hazzard 8e Ch 102 - p1631",
     "images": [],
     "topic": 55,
@@ -265592,46 +265593,46 @@
     "source": "drill",
     "drillNumber": 1,
     "sourceChecked": {
-      "release": "v369",
-      "route": "round5-audit",
-      "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed.",
-      "locator": "p. 1631",
+      "release": "v670",
+      "route": "fix70d-book-check",
+      "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 102",
+      "locator": "p. 1631, Table 102-2",
       "outcome": "VERIFIED",
-      "changedAt": "2026-11-30T07:00:00+00:00"
+      "changedAt": "2026-12-12T23:45:00+02:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Upper thoracic fractures cause severe pain.** Acute severe mechanical pain usually localizes to lower thoracic or lumbar fractures. Mid- and upper thoracic vertebral wedging often progresses slowly without acute pain."
+          "body": ". Upper thoracic fractures painful.** Reversed: severe mechanical pain goes with lower thoracic and lumbar fractures."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Gradual upper thoracic fractures stay silent.** Slowly developing mid- and upper thoracic compression fractures frequently produce no acute pain (p. 1631). Silent wedging accumulates over time and presents as height loss exceeding 4 cm and kyphosis."
+          "body": ". Slow thoracic fractures silent.** This explains height loss and kyphosis without a painful episode."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Compression fractures cause focal nerve deficits.** Uncomplicated osteoporotic compression fractures occur without dislocation, making neurologic deficits uncommon. Focal nerve root compression occurs in under ten percent of cases when posterior retropulsion develops."
+          "body": ". Focal nerve deficits.** Neurologic signs and symptoms are rare with osteoporotic fractures."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Fractures require a clear preceding fall.** Osteoporotic vertebral compression fractures frequently occur without any recalled fall or major trauma."
+          "body": ". Obvious fall.** They occur with or without a history of falls."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Gradual mid- and upper thoracic compression fractures are often silent, causing height loss and kyphosis.** About seventy percent of osteoporotic vertebral fractures are clinically asymptomatic at onset. Even silent vertebral fractures raise future fracture risk and warrant spinal imaging and antiresorptive therapy.\n"
+        "text": "**Vertebral compression fractures that occur slowly, especially in the mid and upper thoracic spine, are often asymptomatic; only about 30% to 40% of all vertebral compression fractures are symptomatic.** Most symptomatic fractures are in the lower thoracic and lumbar spine, and height loss and kyphosis should raise suspicion of a fracture.\n"
       },
       {
         "options": [
@@ -265654,7 +265655,7 @@
         ]
       },
       {
-        "text": "\nTrap: Absence of recalled back pain or falls never excludes osteoporotic vertebral compression fractures."
+        "text": "\nReference · Hazzard 8e, Ch. 102, p. 1631, Table 102-2."
       }
     ],
     "content_changed": true
@@ -265663,19 +265664,19 @@
     "id": "mcq-b4a96b767f65f19bf3afc082",
     "sourceIndex": 4874,
     "kind": "practice",
-    "q": "A 79-year-old woman with an osteoporotic lumbar vertebral compression fracture continues to experience severe back pain 8 weeks after diagnosis, beyond the expected healing period. Which clinical implication is most accurate?",
+    "q": "A 79-year-old woman with an osteoporotic lumbar compression fracture still has severe back pain 8 weeks after diagnosis. What does this imply?",
     "o": [
-      "Continued severe pain warrants evaluation for another fracture or alternative cause",
-      "Uncomplicated fracture pain typically worsens steadily during the healing phase",
-      "A prior osteoporotic vertebral fracture reduces the risk of subsequent fractures",
-      "Preserved neurologic examination makes a second compression fracture unlikely"
+      "It warrants evaluation for another fracture or another cause",
+      "Fracture pain normally worsens steadily during healing",
+      "A prior vertebral fracture lowers the risk of further fractures",
+      "A normal neurologic examination makes a second fracture unlikely"
     ],
     "c": 0,
     "accepted": [
       0
     ],
     "t": "Hazzard",
-    "explanation": "**Movement typically aggravates pain from an acute vertebral compression fracture.** The course of pain and paravertebral spasm helps distinguish normal recovery from a new problem.\n\n**A. Evaluate for new fracture or cause.** Severe pain continuing at 8 weeks surpasses the normal 4- to 6-week healing course and signals the need to rule out a subsequent compression fracture, occult neoplasm, or vertebral infection—especially if lumbar, sacral, and hip examinations are normal.\n**B. Uncomplicated pain worsens during healing.** Uncomplicated vertebral fracture pain peaks at abrupt onset and improves gradually over 4 to 6 weeks. Steadily worsening or unremitting pain instead suggests a new fracture or a nonmechanical etiology such as tumor or infection.\n**C. Prior fracture lowers future risk.** A prior osteoporotic vertebral fracture strongly increases—rather than decreases—the risk of subsequent vertebral and hip fractures, with over 20% sustaining another fracture within 5 years.\n**D. Preserved neurologic function.** Vertebral dislocation is unusual with osteoporotic compression fractures, so even a second fracture can leave the neurologic examination normal.\n\nTrap: Assuming severe pain at 8 weeks is still part of normal osteoporotic fracture healing or being falsely reassured by a normal neurologic examination.\n\nReference · Hazzard 8e, Ch. 102, pp. 1631, 1635, Table 102-2",
+    "explanation": "**Fracture pain and muscle spasm gradually improve over several weeks and typically resolve in 4 to 6 weeks; persistent severe pain beyond the expected period of healing may suggest additional fractures or an alternative diagnosis.** A vertebral fracture increases the risk of later vertebral and hip fractures.\n\n**A. Evaluate further.** Pain beyond the usual 4 to 6 weeks calls for a search for another fracture or cause.\n**B. Pain worsens during healing.** Reversed: the pain gradually improves.\n**C. Lower risk.** Reversed: over 20% of patients with a fracture have another within 5 years.\n**D. Normal examination reassures.** Neurologic signs are rare even with a new fracture, so a normal examination does not exclude one.\n\nReference · Hazzard 8e, Ch. 102, p. 1631.",
     "ref": "Hazzard 8e Ch 102 - p1631",
     "images": [],
     "topic": 55,
@@ -265686,46 +265687,46 @@
     "source": "drill",
     "drillNumber": 2,
     "sourceChecked": {
-      "release": "v369",
-      "route": "round5-audit",
-      "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed.",
+      "release": "v670",
+      "route": "fix70d-book-check",
+      "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 102",
       "locator": "p. 1631",
       "outcome": "VERIFIED",
-      "changedAt": "2026-11-30T07:00:00+00:00"
+      "changedAt": "2026-12-12T23:45:00+02:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Evaluate for new fracture or cause.** Severe pain continuing at 8 weeks surpasses the normal 4- to 6-week healing course and signals the need to rule out a subsequent compression fracture, occult neoplasm, or vertebral infection—especially if lumbar, sacral, and hip examinations are normal."
+          "body": ". Evaluate further.** Pain beyond the usual 4 to 6 weeks calls for a search for another fracture or cause."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Uncomplicated pain worsens during healing.** Uncomplicated vertebral fracture pain peaks at abrupt onset and improves gradually over 4 to 6 weeks. Steadily worsening or unremitting pain instead suggests a new fracture or a nonmechanical etiology such as tumor or infection."
+          "body": ". Pain worsens during healing.** Reversed: the pain gradually improves."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Prior fracture lowers future risk.** A prior osteoporotic vertebral fracture strongly increases—rather than decreases—the risk of subsequent vertebral and hip fractures, with over 20% sustaining another fracture within 5 years."
+          "body": ". Lower risk.** Reversed: over 20% of patients with a fracture have another within 5 years."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Preserved neurologic function.** Vertebral dislocation is unusual with osteoporotic compression fractures, so even a second fracture can leave the neurologic examination normal."
+          "body": ". Normal examination reassures.** Neurologic signs are rare even with a new fracture, so a normal examination does not exclude one."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Movement typically aggravates pain from an acute vertebral compression fracture.** The course of pain and paravertebral spasm helps distinguish normal recovery from a new problem.\n"
+        "text": "**Fracture pain and muscle spasm gradually improve over several weeks and typically resolve in 4 to 6 weeks; persistent severe pain beyond the expected period of healing may suggest additional fractures or an alternative diagnosis.** A vertebral fracture increases the risk of later vertebral and hip fractures.\n"
       },
       {
         "options": [
@@ -265748,7 +265749,7 @@
         ]
       },
       {
-        "text": "\nTrap: Assuming severe pain at 8 weeks is still part of normal osteoporotic fracture healing or being falsely reassured by a normal neurologic examination.\n\nReference · Hazzard 8e, Ch. 102, pp. 1631, 1635, Table 102-2"
+        "text": "\nReference · Hazzard 8e, Ch. 102, p. 1631."
       }
     ],
     "content_changed": true
@@ -265757,19 +265758,19 @@
     "id": "mcq-a9b57e84609ed0e85d3f8575",
     "sourceIndex": 4875,
     "kind": "practice",
-    "q": "A 79-year-old man with a prosthetic heart valve presents with persistent, unremitting back pain. Which diagnostic principle regarding vertebral osteomyelitis or discitis is accurate?",
+    "q": "A 79-year-old man with a prosthetic heart valve has persistent, unremitting back pain. Which principle about vertebral osteomyelitis or discitis applies?",
     "o": [
-      "Endovascular infection risk usually favors degenerative rather than infectious pain",
-      "Spinal disc infections rarely produce positional pain or L4–S1 neurologic deficits",
-      "Older adults with spinal infection can present without fever and mimic disc disease",
-      "Isolated lumbar MRI usually completes staging once discitis is diagnosed at one level"
+      "Endovascular infection risk points toward degenerative pain",
+      "Disc infection rarely causes positional pain or L4–S1 deficits",
+      "Spinal infection may lack fever and mimic disc disease in older adults",
+      "A lumbar MRI alone may complete the work-up once discitis is found"
     ],
     "c": 2,
     "accepted": [
       2
     ],
     "t": "Hazzard",
-    "explanation": "**Older adults with spinal infection can lack fever and mimic mechanical disc disease.** Vertebral osteomyelitis and septic discitis cause unremitting back pain, especially with endovascular risk factors like prosthetic heart valves. Once spinal infection is identified, contrast-enhanced MRI of the entire neural axis is required to exclude noncontiguous skip lesions.\n\n**A. Endovascular risk favors degenerative pain.** Prosthetic heart valves and venous catheters raise concern for hematogenous spinal infection. Unremitting back pain in high-risk patients suggests osteomyelitis, discitis, or infective endocarditis rather than simple degeneration.\n**B. Rarely causes positional pain or deficits.** Septic discitis frequently causes abrupt positional pain and L4–S1 neurologic deficits.\n**C. Afebrile presentation mimicking disc disease.** Fever is frequently absent in older adults with vertebral osteomyelitis or septic discitis (p. 1631). Disc involvement can mimic degenerative disc disease with positional pain and L4–S1 deficits.\n**D. Isolated lumbar MRI completes staging.** Contrast-enhanced MRI of the entire neural axis is mandatory after diagnosing discitis. Imaging only the lumbar spine can miss noncontiguous cervical or thoracic skip lesions.\n\nTrap: Afebrile presentation and mechanical pain never exclude vertebral osteomyelitis in high-risk patients.",
+    "explanation": "**Disc and vertebral infections can mimic mechanical disc disease, with abrupt onset, positional changes and L4–S1 neurologic abnormalities, and fever can be absent in older patients; unremitting back pain not relieved by rest is the usual complaint.** High endovascular risk (artificial heart valves, indwelling catheters, IV drug use) should raise suspicion, and once infection is found the entire neural axis is imaged with MRI to rule out noncontiguous areas.\n\n**A. Points to degenerative pain.** Reversed: endovascular risk should raise suspicion of infection.\n**B. Rarely positional or L4–S1.** Infection can cause the same positional changes and L4–S1 abnormalities as disc disease.\n**C. No fever, mimics disc disease.** This is why infection is easy to miss in older adults.\n**D. Lumbar MRI alone.** The entire neural axis is imaged to find noncontiguous infection.\n\nReference · Hazzard 8e, Ch. 102, p. 1631.",
     "ref": "Hazzard 8e Ch 102 - p1631",
     "images": [],
     "topic": 55,
@@ -265780,46 +265781,46 @@
     "source": "drill",
     "drillNumber": 4,
     "sourceChecked": {
-      "release": "v369",
-      "route": "round5-audit",
-      "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed.",
+      "release": "v670",
+      "route": "fix70d-book-check",
+      "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 102",
       "locator": "p. 1631",
       "outcome": "VERIFIED",
-      "changedAt": "2026-11-30T07:00:00+00:00"
+      "changedAt": "2026-12-12T23:45:00+02:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Endovascular risk favors degenerative pain.** Prosthetic heart valves and venous catheters raise concern for hematogenous spinal infection. Unremitting back pain in high-risk patients suggests osteomyelitis, discitis, or infective endocarditis rather than simple degeneration."
+          "body": ". Points to degenerative pain.** Reversed: endovascular risk should raise suspicion of infection."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Rarely causes positional pain or deficits.** Septic discitis frequently causes abrupt positional pain and L4–S1 neurologic deficits."
+          "body": ". Rarely positional or L4–S1.** Infection can cause the same positional changes and L4–S1 abnormalities as disc disease."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Afebrile presentation mimicking disc disease.** Fever is frequently absent in older adults with vertebral osteomyelitis or septic discitis (p. 1631). Disc involvement can mimic degenerative disc disease with positional pain and L4–S1 deficits."
+          "body": ". No fever, mimics disc disease.** This is why infection is easy to miss in older adults."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Isolated lumbar MRI completes staging.** Contrast-enhanced MRI of the entire neural axis is mandatory after diagnosing discitis. Imaging only the lumbar spine can miss noncontiguous cervical or thoracic skip lesions."
+          "body": ". Lumbar MRI alone.** The entire neural axis is imaged to find noncontiguous infection."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Older adults with spinal infection can lack fever and mimic mechanical disc disease.** Vertebral osteomyelitis and septic discitis cause unremitting back pain, especially with endovascular risk factors like prosthetic heart valves. Once spinal infection is identified, contrast-enhanced MRI of the entire neural axis is required to exclude noncontiguous skip lesions.\n"
+        "text": "**Disc and vertebral infections can mimic mechanical disc disease, with abrupt onset, positional changes and L4–S1 neurologic abnormalities, and fever can be absent in older patients; unremitting back pain not relieved by rest is the usual complaint.** High endovascular risk (artificial heart valves, indwelling catheters, IV drug use) should raise suspicion, and once infection is found the entire neural axis is imaged with MRI to rule out noncontiguous areas.\n"
       },
       {
         "options": [
@@ -265842,7 +265843,7 @@
         ]
       },
       {
-        "text": "\nTrap: Afebrile presentation and mechanical pain never exclude vertebral osteomyelitis in high-risk patients."
+        "text": "\nReference · Hazzard 8e, Ch. 102, p. 1631."
       }
     ],
     "content_changed": true
@@ -265851,19 +265852,19 @@
     "id": "mcq-945820b54e99f6c9d18f5934",
     "sourceIndex": 4876,
     "kind": "practice",
-    "q": "How do you distinguish neurogenic claudication from vascular claudication on exercise testing?",
+    "q": "A 77-year-old man with leg pain on walking has bicycle and treadmill exercise testing. Which pattern indicates neurogenic rather than vascular claudication?",
     "o": [
-      "Both conditions resolve on the treadmill because spinal extension increases canal diameter",
-      "Both conditions improve on the bicycle because spinal flexion reduces vascular symptoms",
-      "Neurogenic symptoms improve on the bicycle; vascular symptoms persist on both tests",
-      "Neurogenic symptoms persist on both tests; vascular symptoms improve on the bicycle"
+      "Symptoms during both the treadmill and the bicycle test",
+      "Symptoms on the bicycle but not on the treadmill",
+      "Symptoms on the treadmill, relieved during the bicycle test",
+      "Symptoms relieved on the treadmill by spinal extension"
     ],
     "c": 2,
     "accepted": [
       2
     ],
     "t": "Hazzard",
-    "explanation": "**Neurogenic claudication improves on a bicycle, whereas vascular claudication persists on both tests.** Seated cycling flexes the lumbar spine to widen the central canal, relieving neural compression despite leg exertion. Upright treadmill walking extends the spine and narrows the canal, while arterial ischemia worsens whenever muscles work.\n\n**A. Both resolve on treadmill.** Treadmill walking extends the lumbar spine and narrows the central canal.\n**B. Both improve on bicycle.** Cycling flexes the spine to relieve stenosis without fixing arterial narrowing.\n**C. Neurogenic improves on bicycle.** Lumbar flexion while cycling widens the canal to relieve neurogenic pain (p. 1636).\n**D. Vascular improves on bicycle.** Vascular claudication improves with muscular rest rather than seated spinal flexion.\n\nTrap: Neurogenic and vascular claudication cause exertional leg pain, yet cycling separates them.",
+    "explanation": "**With neurogenic claudication, symptoms worsen during the treadmill test and are relieved during the bicycle test, because the spinal flexion of cycling increases the diameter of the central canal.** Patients with vascular claudication have persistent difficulty with both tests.\n\n**A. Both tests.** Persistent symptoms on both tests point to vascular claudication.\n**B. Bicycle only.** Reversed: the flexed position on the bicycle relieves neurogenic symptoms.\n**C. Treadmill, relieved on bicycle.** This is the neurogenic pattern.\n**D. Relieved by extension.** Upright walking extends the spine and narrows the canal; extension does not relieve stenosis.\n\nReference · Hazzard 8e, Ch. 102, p. 1636.",
     "ref": "Hazzard 8e Ch 102 - p1636",
     "images": [],
     "topic": 55,
@@ -265878,34 +265879,34 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Both resolve on treadmill.** Treadmill walking extends the lumbar spine and narrows the central canal."
+          "body": ". Both tests.** Persistent symptoms on both tests point to vascular claudication."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Both improve on bicycle.** Cycling flexes the spine to relieve stenosis without fixing arterial narrowing."
+          "body": ". Bicycle only.** Reversed: the flexed position on the bicycle relieves neurogenic symptoms."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Neurogenic improves on bicycle.** Lumbar flexion while cycling widens the canal to relieve neurogenic pain (p. 1636)."
+          "body": ". Treadmill, relieved on bicycle.** This is the neurogenic pattern."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Vascular improves on bicycle.** Vascular claudication improves with muscular rest rather than seated spinal flexion."
+          "body": ". Relieved by extension.** Upright walking extends the spine and narrows the canal; extension does not relieve stenosis."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Neurogenic claudication improves on a bicycle, whereas vascular claudication persists on both tests.** Seated cycling flexes the lumbar spine to widen the central canal, relieving neural compression despite leg exertion. Upright treadmill walking extends the spine and narrows the canal, while arterial ischemia worsens whenever muscles work.\n"
+        "text": "**With neurogenic claudication, symptoms worsen during the treadmill test and are relieved during the bicycle test, because the spinal flexion of cycling increases the diameter of the central canal.** Patients with vascular claudication have persistent difficulty with both tests.\n"
       },
       {
         "options": [
@@ -265928,35 +265929,36 @@
         ]
       },
       {
-        "text": "\nTrap: Neurogenic and vascular claudication cause exertional leg pain, yet cycling separates them."
+        "text": "\nReference · Hazzard 8e, Ch. 102, p. 1636."
       }
     ],
     "sourceChecked": {
-      "release": "v393",
-      "route": "audit",
-      "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed.",
-      "locator": "p. 1636, Exercise Testing",
+      "release": "v670",
+      "route": "fix70d-book-check",
+      "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 102",
+      "locator": "p. 1636",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-02"
-    }
+      "changedAt": "2026-12-12T23:45:00+02:00"
+    },
+    "content_changed": true
   },
   {
     "id": "mcq-01c74c02d735c6062fec1fb3",
     "sourceIndex": 4877,
     "kind": "practice",
-    "q": "Why is lumbar spine imaging a poor stand-alone diagnostic tool in older adults?",
+    "q": "Why should lumbar spine imaging findings not, on their own, establish the cause of back pain in an older adult?",
     "o": [
-      "MRI typically provides poor contrast between neural tissue, fat, and epineural vessels",
-      "Degenerative and disc abnormalities are frequently seen in asymptomatic older adults",
-      "Plain spine radiographs rarely identify vertebral fractures, DISH, or spondylolisthesis",
-      "CT scans poorly visualize bony pars interarticularis defects and facet hypertrophy"
+      "MRI gives poor contrast between neural tissue, fat and epineural vessels",
+      "Degenerative and disc abnormalities are common in older people without pain",
+      "Plain films rarely show compression fractures, DISH or spondylolisthesis",
+      "CT shows pars defects and facet hypertrophy poorly"
     ],
     "c": 1,
     "accepted": [
       1
     ],
     "t": "Hazzard",
-    "explanation": "**Lumbar imaging fails as a stand-alone test because asymptomatic older adults show degenerative changes.** Structural disc bulges, stenosis, and facet degeneration are nearly universal with aging and correlate poorly with pain. History and physical examination must guide imaging rather than imaging driving diagnosis.\n\n**A. Poor MRI tissue contrast.** MRI provides excellent contrast between neural tissue, fat, and epineural vessels.\n**B. Common asymptomatic degenerative changes.** Incidental disc bulges, stenosis, and degeneration occur routinely in pain-free older adults (pp. 1636–1637).\n**C. Plain films miss fractures.** Plain lumbar radiographs frequently identify vertebral fractures, DISH, and spondylolisthesis in older adults.\n**D. CT poorly shows bone.** CT clearly visualizes bony pars defects, spondylolysis, and facet hypertrophy. Poor soft-tissue contrast rather than bone detail limits lumbar CT.\n\nTrap: Visible disc degeneration on scans often reflects normal aging rather than pain.",
+    "explanation": "**Changes in the lumbar spine are ubiquitous in older individuals and not well correlated with back pain: MRIs often show anatomic abnormalities in asymptomatic people, and in one study of people over 65 without back pain, all had disc degeneration and 83% had a disc bulge.** Imaging findings must therefore be interpreted against the history and examination.\n\n**A. Poor MRI contrast.** Reversed: MRI gives excellent contrast between fat, neural tissue and epineural vessels.\n**B. Abnormalities without pain.** Common asymptomatic findings make imaging alone misleading.\n**C. Films rarely show fractures.** Reversed: plain films may demonstrate a compression fracture, DISH or spondylolisthesis.\n**D. CT poor for bone.** Reversed: CT easily identifies pars defects and facet hypertrophy.\n\nReference · Hazzard 8e, Ch. 102, p. 1636.",
     "ref": "Hazzard 8e Ch 102 - p1636",
     "images": [],
     "topic": 55,
@@ -265971,34 +265973,34 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Poor MRI tissue contrast.** MRI provides excellent contrast between neural tissue, fat, and epineural vessels."
+          "body": ". Poor MRI contrast.** Reversed: MRI gives excellent contrast between fat, neural tissue and epineural vessels."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Common asymptomatic degenerative changes.** Incidental disc bulges, stenosis, and degeneration occur routinely in pain-free older adults (pp. 1636–1637)."
+          "body": ". Abnormalities without pain.** Common asymptomatic findings make imaging alone misleading."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Plain films miss fractures.** Plain lumbar radiographs frequently identify vertebral fractures, DISH, and spondylolisthesis in older adults."
+          "body": ". Films rarely show fractures.** Reversed: plain films may demonstrate a compression fracture, DISH or spondylolisthesis."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". CT poorly shows bone.** CT clearly visualizes bony pars defects, spondylolysis, and facet hypertrophy. Poor soft-tissue contrast rather than bone detail limits lumbar CT."
+          "body": ". CT poor for bone.** Reversed: CT easily identifies pars defects and facet hypertrophy."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Lumbar imaging fails as a stand-alone test because asymptomatic older adults show degenerative changes.** Structural disc bulges, stenosis, and facet degeneration are nearly universal with aging and correlate poorly with pain. History and physical examination must guide imaging rather than imaging driving diagnosis.\n"
+        "text": "**Changes in the lumbar spine are ubiquitous in older individuals and not well correlated with back pain: MRIs often show anatomic abnormalities in asymptomatic people, and in one study of people over 65 without back pain, all had disc degeneration and 83% had a disc bulge.** Imaging findings must therefore be interpreted against the history and examination.\n"
       },
       {
         "options": [
@@ -266021,36 +266023,36 @@
         ]
       },
       {
-        "text": "\nTrap: Visible disc degeneration on scans often reflects normal aging rather than pain."
+        "text": "\nReference · Hazzard 8e, Ch. 102, p. 1636."
       }
     ],
     "content_changed": true,
     "sourceChecked": {
-      "release": "v369",
-      "route": "round5-audit",
-      "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed.",
-      "locator": "pp. 1636–1637",
+      "release": "v670",
+      "route": "fix70d-book-check",
+      "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 102",
+      "locator": "p. 1636",
       "outcome": "VERIFIED",
-      "changedAt": "2026-11-30T07:00:00+00:00"
+      "changedAt": "2026-12-12T23:45:00+02:00"
     }
   },
   {
     "id": "mcq-1a94839135489215a3ee061f",
     "sourceIndex": 4878,
     "kind": "practice",
-    "q": "Which conclusion is supported by the randomized trial of 400 older adults receiving epidural injections for lumbar spinal stenosis?",
+    "q": "An 80-year-old woman with lumbar spinal stenosis asks whether adding a steroid to an epidural lidocaine injection would help her leg pain. Which conclusion does the randomized trial of 400 older adults support?",
     "o": [
-      "Lidocaine injection alone has no effect compared with a placebo injection",
-      "Adding glucocorticoid to lidocaine provides minimal or no short-term benefit",
-      "Epidural glucocorticoid injection outperforms a sham placebo injection",
-      "Adding glucocorticoid to lidocaine clearly improves short-term leg pain"
+      "Lidocaine alone works no better than a placebo injection",
+      "Adding a glucocorticoid to lidocaine gives little or no short-term benefit",
+      "An epidural glucocorticoid injection outperforms a sham injection",
+      "Adding a glucocorticoid to lidocaine clearly improves short-term leg pain"
     ],
     "c": 1,
     "accepted": [
       1
     ],
     "t": "Hazzard",
-    "explanation": "**Adding epidural glucocorticoid to lidocaine gave minimal or no six-week benefit over lidocaine alone.** In 400 older adults with lumbar central stenosis, adding steroid did not significantly improve disability or leg pain. Without a sham placebo arm, comparisons against placebo cannot be drawn.\n\n**A. Lidocaine equals placebo.** The trial included no placebo arm to test lidocaine alone. Absence of a sham control prevents conclusions about placebo efficacy.\n**B. Minimal added steroid benefit.** At six weeks, adding glucocorticoid yielded minimal disability or leg pain improvement (p. 1639).\n**C. Steroid beats sham placebo.** Superiority over sham injection was never tested in this randomized trial.\n**D. Clear leg pain improvement.** Adding glucocorticoid failed to produce significant short-term leg pain relief. Six-week pain differences between groups were clinically minimal and nonsignificant.\n\nTrap: Placebo claims are invalid because the 400-patient trial lacked a placebo arm.",
+    "explanation": "**In the trial, epidural glucocorticoid plus lidocaine showed minimal or no short-term benefit in disability and leg pain over lidocaine alone in older adults with lumbar spinal stenosis.** The trial had no placebo group, so it cannot answer how either injection compares with placebo.\n\n**A. Lidocaine equals placebo.** The trial had no placebo group, so it did not test this.\n**B. Little or no added benefit.** This is the trial's conclusion.\n**C. Better than sham.** Without a placebo group, no comparison with sham can be made.\n**D. Clear improvement.** Reversed: the added benefit was minimal or none.\n\nReference · Hazzard 8e, Ch. 102, p. 1639.",
     "ref": "Hazzard 8e Ch 102 - p1639",
     "images": [],
     "topic": 55,
@@ -266065,34 +266067,34 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Lidocaine equals placebo.** The trial included no placebo arm to test lidocaine alone. Absence of a sham control prevents conclusions about placebo efficacy."
+          "body": ". Lidocaine equals placebo.** The trial had no placebo group, so it did not test this."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Minimal added steroid benefit.** At six weeks, adding glucocorticoid yielded minimal disability or leg pain improvement (p. 1639)."
+          "body": ". Little or no added benefit.** This is the trial's conclusion."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Steroid beats sham placebo.** Superiority over sham injection was never tested in this randomized trial."
+          "body": ". Better than sham.** Without a placebo group, no comparison with sham can be made."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Clear leg pain improvement.** Adding glucocorticoid failed to produce significant short-term leg pain relief. Six-week pain differences between groups were clinically minimal and nonsignificant."
+          "body": ". Clear improvement.** Reversed: the added benefit was minimal or none."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Adding epidural glucocorticoid to lidocaine gave minimal or no six-week benefit over lidocaine alone.** In 400 older adults with lumbar central stenosis, adding steroid did not significantly improve disability or leg pain. Without a sham placebo arm, comparisons against placebo cannot be drawn.\n"
+        "text": "**In the trial, epidural glucocorticoid plus lidocaine showed minimal or no short-term benefit in disability and leg pain over lidocaine alone in older adults with lumbar spinal stenosis.** The trial had no placebo group, so it cannot answer how either injection compares with placebo.\n"
       },
       {
         "options": [
@@ -266115,17 +266117,17 @@
         ]
       },
       {
-        "text": "\nTrap: Placebo claims are invalid because the 400-patient trial lacked a placebo arm."
+        "text": "\nReference · Hazzard 8e, Ch. 102, p. 1639."
       }
     ],
     "content_changed": true,
     "sourceChecked": {
-      "release": "v369",
-      "route": "round5-audit",
-      "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed.",
+      "release": "v670",
+      "route": "fix70d-book-check",
+      "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 102",
       "locator": "p. 1639",
       "outcome": "VERIFIED",
-      "changedAt": "2026-11-30T07:00:00+00:00"
+      "changedAt": "2026-12-12T23:45:00+02:00"
     }
   },
   {
@@ -305302,23 +305304,22 @@
     "id": "pq-f4c1162dd8da850f",
     "sourceIndex": 5305,
     "kind": "practice",
-    "q": "A 68-year-old woman complains of worsening back, buttock, and bilateral upper leg pain over the last 6–9 months. She reports the pain is worse when she is standing for more than 10–15 minutes. The pain is also present during prolonged walking. In all cases, she feels better when she sits down. She denies any calf pain or swelling. Her medical history is notable for hypertension controlled with enalapril. Her only other medication is daily vitamin D. Her physical examination is unremarkable with normal vital signs, no lower extremity swelling, and no vascular bruits. Which of the following is the most likely diagnosis?",
+    "q": "A 68-year-old woman has 6–9 months of worsening back, buttock and bilateral thigh pain that comes on after 10–15 minutes of standing or with prolonged walking and is relieved by sitting. She has no calf pain, and her examination, including pulses, is normal with no bruits. What is the most likely diagnosis?",
     "o": [
-      "Aortic dissection",
-      "Lumbar disk disease",
+      "Lumbar disk herniation",
       "Lumbar spinal stenosis",
-      "Takayasu arteritis",
-      "Vascular claudication"
+      "Vascular claudication",
+      "Vertebral compression fracture"
     ],
-    "c": 2,
+    "c": 1,
     "accepted": [
-      2
+      1
     ],
     "t": "Harrison 22e review question",
     "source": "harrison-rq",
     "sourceLine": "Harrison 22e review question · Harrison ch. 18, Low Back Pain",
     "ref": "Harrison 22e review question · Harrison ch. 18, Low Back Pain",
-    "explanation": "**The answer is C.** *(Chaps. 18 and 19)* This patient has lumbar spinal stenosis (LSS). LSS is due to a narrowed lumbar spinal canal and, although it may cause symptoms as described in the question, it is also frequently asymptomatic. Typical is neurogenic claudication, consisting of back and buttock or leg pain induced by walking or standing and relieved by sitting. Symptoms in the legs are usually bilateral. Unlike vascular claudication, symptoms are often provoked by standing without walking. Unlike lumbar disk disease, symptoms are usually relieved by sitting. Patients with neurogenic claudication can often walk much farther when leaning over a shopping cart and can pedal a stationary bike with ease while sitting. These flexed positions increase the anteroposterior spinal canal diameter and reduce intraspinal venous hypertension, resulting in pain relief. Focal weakness, sensory loss, or reflex changes may occur when spinal stenosis is associated with neural foraminal narrowing and radiculopathy. Severe neurologic deficits, including paralysis and urinary incontinence, occur only rarely. LSS by itself is frequently asymptomatic, and the correlation between the severity of symptoms and degree of stenosis of the spinal canal is variable. Conservative treatment of symptomatic LSS includes nonsteroidal anti-inflammatory drugs, acetaminophen, exercise programs, and symptomatic treatment of acute pain episodes. Surgical therapy is considered when medical therapy does not relieve symptoms sufficiently to allow for resumption of activities of daily living or when focal neurologic signs are present. Most patients with neurogenic claudication who are treated medically do not improve over time. Surgical management can produce significant relief of back and leg pain within 6 weeks, and pain relief persists for at least 2 years. However, up to one-quarter of patients develop recurrent stenosis at the same spinal level or an adjacent level 7–10 years after the initial surgery; recurrent symptoms usually respond to a second surgical decompression. There is insufficient evidence to support the routine use of epidural glucocorticoid injections.",
+    "explanation": "**Neurogenic claudication, back pain radiating into the legs that is brought on by standing or walking and relieved by rest, especially sitting, is the hallmark of lumbar spinal stenosis; leaning forward typically eases the symptoms.** Stenosis becomes much more common with age and most often affects L4–5.\n\n**A. Disk herniation.** A herniated disk causes radiating pain in a dermatomal distribution, often after an inciting event, not standing-induced bilateral pain relieved by sitting.\n**B. Spinal stenosis.** Pain on standing and walking relieved by sitting is neurogenic claudication.\n**C. Vascular claudication.** Vascular symptoms persist whatever the spinal posture, on both bicycle and treadmill testing; she has no calf pain or bruits.\n**D. Compression fracture.** Fracture pain is abrupt and worsened by any movement, including rolling in bed.\n\nReference · Harrison 22e, Ch. 18, p. 120; Hazzard 8e, Ch. 102, pp. 1631, 1636.",
     "images": [],
     "topic": 55,
     "law": false,
@@ -305330,7 +305331,74 @@
       18,
       19
     ],
-    "harrisonChapter": 18
+    "harrisonChapter": 18,
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Disk herniation.** A herniated disk causes radiating pain in a dermatomal distribution, often after an inciting event, not standing-induced bilateral pain relieved by sitting."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Spinal stenosis.** Pain on standing and walking relieved by sitting is neurogenic claudication."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Vascular claudication.** Vascular symptoms persist whatever the spinal posture, on both bicycle and treadmill testing; she has no calf pain or bruits."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Compression fracture.** Fracture pain is abrupt and worsened by any movement, including rolling in bed."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**Neurogenic claudication, back pain radiating into the legs that is brought on by standing or walking and relieved by rest, especially sitting, is the hallmark of lumbar spinal stenosis; leaning forward typically eases the symptoms.** Stenosis becomes much more common with age and most often affects L4–5.\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nReference · Harrison 22e, Ch. 18, p. 120; Hazzard 8e, Ch. 102, pp. 1631, 1636."
+      }
+    ],
+    "sourceChecked": {
+      "release": "v670",
+      "route": "fix70d-book-check",
+      "source": "Harrison's Principles of Internal Medicine, 22nd ed., Ch. 18",
+      "locator": "p. 120; Hazzard pp. 1631, 1636",
+      "outcome": "VERIFIED",
+      "changedAt": "2026-12-12T23:45:00+02:00"
+    },
+    "content_changed": true
   },
   {
     "id": "pq-478725c0b6b806cd",
@@ -306171,23 +306239,22 @@
     "id": "pq-48c15466195b8e11",
     "sourceIndex": 5331,
     "kind": "practice",
-    "q": "You are evaluating Mr. Spanato for new-onset low back pain. He is a 79-year-old man with a history of previously treated prostate cancer, polymyalgia rheumatica, and hypertension. His medications include amlodipine, finasteride, prednisone, and aspirin. He reports that the pain is worst at night when he lies down to sleep. He has noticed that recently he cannot quite tell when he has to urinate, and he has been incontinent twice. He also has some weakness in his left leg that just started today. Which of the following points of history for this patient's back pain is concerning for a serious etiology?",
+    "q": "A 79-year-old man with treated prostate cancer and polymyalgia rheumatica on prednisone has new low back pain that is worst lying down at night. He has had two episodes of urinary incontinence, and weakness of the left leg began today. Which features of his history are red flags for a serious cause?",
     "o": [
-      "Age >70",
-      "History of cancer",
-      "Incontinence",
-      "New neurologic deficit",
-      "All of the above"
+      "His age and cancer history only",
+      "His urinary incontinence and leg weakness only",
+      "His age and leg weakness only",
+      "Age, cancer, incontinence and leg weakness"
     ],
-    "c": 4,
+    "c": 3,
     "accepted": [
-      4
+      3
     ],
     "t": "Harrison 22e review question",
     "source": "harrison-rq",
     "sourceLine": "Harrison 22e review question · Harrison ch. 18, Low Back Pain",
     "ref": "Harrison 22e review question · Harrison ch. 18, Low Back Pain",
-    "explanation": "**The answer is E.** *(Chaps. 18 and 19)* This patient has recent back pain. Delineating the type of pain reported by the patient is the essential first step. Attention is also focused on identifying risk factors for a serious underlying etiology. The most frequent serious causes of back pain are radiculopathy, fracture, tumor, infection, or referred pain from visceral structures. Risk factors for an important structural cause of back pain are listed in Table I-17.\n\nTABLE I-17Acute Low Back Pain: Risk Factors for an Important Structural Cause",
+    "explanation": "**Red flags for a serious cause of back pain include older age, a history of cancer, immunosuppression or prolonged glucocorticoids, pain not relieved by rest or at night, urinary or rectal incontinence, and focal or rapidly progressive neurologic deficits.** Age and cancer history point toward tumor, while incontinence and progressive weakness raise concern for cauda equina compression.\n\n**A. Age and cancer only.** Both are red flags for tumor, but incontinence and new weakness are red flags too.\n**B. Incontinence and weakness only.** These suggest cauda equina syndrome, but his age and cancer history are also red flags.\n**C. Age and weakness only.** Both are red flags, but this leaves out the cancer history and the incontinence.\n**D. All four features.** Each of these is a red flag for a serious cause.\n\nReference · Harrison 22e, Ch. 18, p. 126, Table 18-4; Hazzard 8e, Ch. 102, p. 1636, Table 102-7.",
     "images": [],
     "topic": 55,
     "law": false,
@@ -306199,7 +306266,74 @@
       18,
       19
     ],
-    "harrisonChapter": 18
+    "harrisonChapter": 18,
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Age and cancer only.** Both are red flags for tumor, but incontinence and new weakness are red flags too."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Incontinence and weakness only.** These suggest cauda equina syndrome, but his age and cancer history are also red flags."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Age and weakness only.** Both are red flags, but this leaves out the cancer history and the incontinence."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". All four features.** Each of these is a red flag for a serious cause."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**Red flags for a serious cause of back pain include older age, a history of cancer, immunosuppression or prolonged glucocorticoids, pain not relieved by rest or at night, urinary or rectal incontinence, and focal or rapidly progressive neurologic deficits.** Age and cancer history point toward tumor, while incontinence and progressive weakness raise concern for cauda equina compression.\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nReference · Harrison 22e, Ch. 18, p. 126, Table 18-4; Hazzard 8e, Ch. 102, p. 1636, Table 102-7."
+      }
+    ],
+    "sourceChecked": {
+      "release": "v670",
+      "route": "fix70d-book-check",
+      "source": "Harrison's Principles of Internal Medicine, 22nd ed., Ch. 18",
+      "locator": "p. 126, Table 18-4; Hazzard p. 1636, Table 102-7",
+      "outcome": "VERIFIED",
+      "changedAt": "2026-12-12T23:45:00+02:00"
+    },
+    "content_changed": true
   },
   {
     "id": "pq-2ce93d9c2f2325d0",
@@ -306337,23 +306471,22 @@
     "id": "pq-70cd1254ddcc5734",
     "sourceIndex": 5336,
     "kind": "practice",
-    "q": "The patient is a 38-year-old man seeking attention for new-onset lower back pain. The pain started after he played basketball with his teenage nephews and has not resolved in the past 5 days. His mobility is limited, and the pain improves with lying down. The pain is localized to the left lumbar region and does not radiate. He takes no medications. His physical examination is normal except for pain in the involved area. There are no sensory.\n\nIn the patient described, which of the following is considered evidence-based therapy at this time?",
+    "q": "A 38-year-old man has had localized left lumbar pain for 5 days since playing basketball. The pain does not radiate and eases lying down. He takes no medications, and apart from local tenderness his examination is normal, with no sensory, motor or reflex deficit. Which drug is an evidence-based treatment now?",
     "o": [
-      "Cyclobenzaprine",
       "Gabapentin",
       "Ibuprofen",
-      "Prednisone",
+      "Acetaminophen",
       "Tramadol"
     ],
-    "c": 2,
+    "c": 1,
     "accepted": [
-      2
+      1
     ],
     "t": "Harrison 22e review question",
     "source": "harrison-rq",
     "sourceLine": "Harrison 22e review question · Harrison ch. 18, Low Back Pain",
     "ref": "Harrison 22e review question · Harrison ch. 18, Low Back Pain",
-    "explanation": "**The answer is C.** *(Chaps. 18 and 19)* This suggests that more selective use of diagnostic and treatment modalities may be appropriate. Spine imaging often reveals abnormalities of dubious clinical relevance that may alarm clinicians and patients and prompt further testing and unnecessary therapy. Both randomized trials and observational studies have suggested a “cascade effect” of imaging, which may create a gateway to other unnecessary care. Based in part on such evidence, the American College of Physicians has made parsimonious spine imaging a high priority in its “Choosing Wisely” campaign, aimed at reducing unnecessary care. Successful efforts to reduce unnecessary imaging have included physician education by clinical leaders, computerized decision support to identify recent imaging tests and eliminate duplication, and requiring an approved indication to order an imaging test. Acute lumbar back pain (ALBP) is defined as pain of <3 months in duration without leg pain. Most patients have purely “mechanical” symptoms (i.e., pain that is aggravated by motion and relieved by rest). The initial assessment excludes serious causes of spine pathology that require urgent intervention including infection, cancer, or trauma (see Table I-39). Laboratory and imaging studies are unnecessary if risk factors are absent. CT, MRI, and plain spine films are rarely indicated in the first month of symptoms unless a spine fracture, tumor, or infection is suspected. The prognosis is generally excellent. Many patients do not seek medical care and improve on their own with resumption of normal activities. Even among those seen in primary care, two-thirds report being substantially improved after 7 weeks. This spontaneous improvement can mislead clinicians and researchers about the efficacy of treatment interventions unless subjected to rigorous prospective trials. Many treatments commonly used in the past but now known to be ineffective, including bedrest and lumbar traction, have been largely abandoned. Clinicians should reassure patients that improvement is very likely and instruct them in self-care. Education is an important part of treatment. Evidence-based guidelines recommend over-the-counter medicines such as acetaminophen and nonsteroidal anti-inflammatory drugs (NSAIDs) as first-line options for treatment of ALBP. Skeletal muscle relaxants, such as cyclobenzaprine or methocarbamol, may be useful, but sedation is a common side effect. Limiting the use of muscle relaxants to nighttime only may be an option for patients with back pain that interferes with sleep. There is no good evidence to support the use of opioid analgesics or tramadol as first-line therapy for ALBP. Their use is best reserved for patients who cannot tolerate acetaminophen or NSAIDs or for those with severe refractory pain. There is no evidence to support the use of oral or injected glucocorticoids for ALBP without radiculopathy. Similarly, therapies for neuropathic pain, such as gabapentin or tricyclic antidepressants, are not indicated for ALBP. Nonpharmacologic treatments for ALBP include spinal manipulation, exercise, physical therapy, massage, acupuncture, transcutaneous electrical nerve stimulation, and ultrasound. Spinal manipulation appears to be roughly equivalent to conventional medical treatments and may be a useful alternative for patients who wish to avoid or who cannot tolerate drug therapy. There is little evidence to support the use of physical therapy, massage, acupuncture, laser therapy, therapeutic ultrasound, corsets, or lumbar traction. Although important for chronic pain, back exercises for ALBP are generally not supported by clinical evidence. There is no convincing evidence regarding the value of ice or heat applications for ALBP; however, many patients report temporary symptomatic relief from ice or frozen gel packs, and heat may produce a short-term reduction in pain after the first week.\n\n||\n\nTABLE I-39\n\nAcute Low Back Pain: Risk Factors for an Important Structural Cause\n\n| History |\n| --- |\n| Pain worse at rest or at night |\n| Prior history of cancer |\n| History of chronic infection (especially lung, urinary tract, skin) |\n| History of trauma |\n| Incontinence |\n| Age >70 years |\n| IV drug use |\n| Glucocorticoid use |\n| History of a rapidly progressive neurologic deficit |\n| Examination |\n| Unexplained fever |\n| Unexplained weight loss |\n| Palpation/percussion tenderness over the midline spine |\n| Abdominal, rectal, or pelvic mass |\n| Internal/external rotation of the leg at the hip; heel percussion sign |\n| Straight leg- or reverse straight leg-raising signs |\n| Progressive focal neurologic deficit |",
+    "explanation": "**Pharmacologic options for low back pain include NSAIDs, nonbenzodiazepine muscle relaxants and antidepressants such as duloxetine; most acute low back pain resolves within 6 weeks with over-the-counter analgesics plus nonpharmacologic treatment.** Acetaminophen is unlikely to give significant analgesia and is no longer recommended first line, evidence for gabapentinoids is insufficient, and opioids have not shown significant long-term benefit.\n\n**A. Gabapentin.** There is insufficient evidence for gabapentinoids in axial or radicular back pain.\n**B. Ibuprofen.** An NSAID is an evidence-based option.\n**C. Acetaminophen.** It is unlikely to give significant analgesia for back pain and is no longer recommended first line.\n**D. Tramadol.** Opioids have not shown significant long-term benefit and carry serious risks.\n\nReference · Harrison 22e, Ch. 18, p. 126.",
     "images": [],
     "topic": 55,
     "law": false,
@@ -306365,7 +306498,74 @@
       18,
       19
     ],
-    "harrisonChapter": 18
+    "harrisonChapter": 18,
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Gabapentin.** There is insufficient evidence for gabapentinoids in axial or radicular back pain."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Ibuprofen.** An NSAID is an evidence-based option."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Acetaminophen.** It is unlikely to give significant analgesia for back pain and is no longer recommended first line."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Tramadol.** Opioids have not shown significant long-term benefit and carry serious risks."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**Pharmacologic options for low back pain include NSAIDs, nonbenzodiazepine muscle relaxants and antidepressants such as duloxetine; most acute low back pain resolves within 6 weeks with over-the-counter analgesics plus nonpharmacologic treatment.** Acetaminophen is unlikely to give significant analgesia and is no longer recommended first line, evidence for gabapentinoids is insufficient, and opioids have not shown significant long-term benefit.\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nReference · Harrison 22e, Ch. 18, p. 126."
+      }
+    ],
+    "sourceChecked": {
+      "release": "v670",
+      "route": "fix70d-book-check",
+      "source": "Harrison's Principles of Internal Medicine, 22nd ed., Ch. 18",
+      "locator": "p. 126",
+      "outcome": "VERIFIED",
+      "changedAt": "2026-12-12T23:45:00+02:00"
+    },
+    "content_changed": true
   },
   {
     "id": "pq-3a399c125d2abb44",
@@ -306673,23 +306873,22 @@
     "id": "pq-566997d2c02709ba",
     "sourceIndex": 5346,
     "kind": "practice",
-    "q": "A 42-year-old man seeks attention for acute-onset back pain that occurred while lifting heavy boxes. He reports the pain is localized to the right lower back, radiates to the buttocks and posterior thigh, worse with standing, and improved with lying down. His medical history is only notable for hyperlipidemia for which he takes atorvastatin. His vital signs are normal, and the only positive examination finding is that raising his right leg straight while supine recreates the pain exactly at approximately 30 degrees. There are no motor or sensory defects, and reflexes are normal.\n\nFor the patient described all of the following treatments may be indicated EXCEPT:",
+    "q": "A 42-year-old man has acute right low back pain after lifting boxes, radiating to the buttock and posterior thigh, worse standing and better lying down. Straight-leg raising at about 30° reproduces the pain; there is no motor, sensory or reflex deficit. Which measure is not indicated?",
     "o": [
-      "Acetaminophen",
-      "Bedrest",
+      "Bed rest",
       "Epidural glucocorticoid injection",
       "Naproxen",
-      "Resumption of normal activities"
+      "Resuming normal activities"
     ],
-    "c": 1,
+    "c": 0,
     "accepted": [
-      1
+      0
     ],
     "t": "Harrison 22e review question",
     "source": "harrison-rq",
     "sourceLine": "Harrison 22e review question · Harrison ch. 18, Low Back Pain",
     "ref": "Harrison 22e review question · Harrison ch. 18, Low Back Pain",
-    "explanation": "**The answer is B.** *(Chaps. 18 and 19)* The prognosis for acute low back and leg pain with radiculopathy due to disk herniation is generally favorable, with most patients showing substantial improvement over months. Serial imaging studies suggest spontaneous regression of the herniated portion of the disk in two-thirds of patients over 6 months. Nonetheless, there are several important treatment options to provide symptomatic relief while this natural healing process unfolds. Resumption of normal activity is recommended. Randomized trial evidence suggests that bedrest is ineffective for treating sciatica as well as back pain alone. Acetaminophen and nonsteroidal anti-inflammatory drugs are useful for pain relief, although severe pain may require short courses of opioid analgesics. Epidural glucocorticoid injections have a role in providing temporary symptom relief for sciatica due to a herniated disk. However, there does not appear to be a benefit in terms of reducing subsequent surgical interventions. Surgical intervention is indicated for patients who have progressive motor weakness due to nerve root injury demonstrated on clinical examination or electromyography.",
+    "explanation": "**Most patients with acute radicular pain from a herniated disk improve within 3 months with conservative management; early resumption of activities, including exercise, is widely recommended, and NSAIDs and epidural steroid injections are options for the pain.** Bed rest is not part of this approach.\n\n**A. Bed rest.** Early resumption of activity, not bed rest, is recommended.\n**B. Epidural glucocorticoid.** Epidural steroid injections are used for radicular low back pain.\n**C. Naproxen.** NSAIDs are a pharmacologic option.\n**D. Resuming activities.** Early resumption of activities is widely recommended.\n\nReference · Harrison 22e, Ch. 18, pp. 126–128.",
     "images": [],
     "topic": 55,
     "law": false,
@@ -306701,7 +306900,74 @@
       18,
       19
     ],
-    "harrisonChapter": 18
+    "harrisonChapter": 18,
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Bed rest.** Early resumption of activity, not bed rest, is recommended."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Epidural glucocorticoid.** Epidural steroid injections are used for radicular low back pain."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Naproxen.** NSAIDs are a pharmacologic option."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Resuming activities.** Early resumption of activities is widely recommended."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**Most patients with acute radicular pain from a herniated disk improve within 3 months with conservative management; early resumption of activities, including exercise, is widely recommended, and NSAIDs and epidural steroid injections are options for the pain.** Bed rest is not part of this approach.\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nReference · Harrison 22e, Ch. 18, pp. 126–128."
+      }
+    ],
+    "sourceChecked": {
+      "release": "v670",
+      "route": "fix70d-book-check",
+      "source": "Harrison's Principles of Internal Medicine, 22nd ed., Ch. 18",
+      "locator": "pp. 126–128",
+      "outcome": "VERIFIED",
+      "changedAt": "2026-12-12T23:45:00+02:00"
+    },
+    "content_changed": true
   },
   {
     "id": "pq-b9b38f575ac30a9c",
@@ -307309,23 +307575,22 @@
     "id": "pq-61cabc20418e5290",
     "sourceIndex": 5365,
     "kind": "practice",
-    "q": "The patient is a 38-year-old man seeking attention for new-onset lower back pain. The pain started after he played basketball with his teenage nephews and has not resolved in the past 5 days. His mobility is limited, and the pain improves with lying down. The pain is localized to the left lumbar region and does not radiate. He takes no medications. His physical examination is normal except for pain in the involved area. There are no sensory, motor, or reflex deficits, and his straight and crossed-leg raise tests do not reproduce the pain. Which of the following is indicated at this time?",
+    "q": "A 38-year-old man has had nonradiating left lumbar pain for 5 days after playing basketball. His examination shows only local tenderness; there are no sensory, motor or reflex deficits, and straight and crossed-leg raising are negative. What is indicated now?",
     "o": [
-      "CT myelogram",
-      "Continuation of normal activities",
-      "MRI of the spine",
+      "Continuing normal activities",
+      "MRI of the lumbar spine",
       "Plain films of the back",
-      "Protein electrophoresis"
+      "Serum protein electrophoresis"
     ],
-    "c": 1,
+    "c": 0,
     "accepted": [
-      1
+      0
     ],
     "t": "Harrison 22e review question",
     "source": "harrison-rq",
     "sourceLine": "Harrison 22e review question · Harrison ch. 18, Low Back Pain",
     "ref": "Harrison 22e review question · Harrison ch. 18, Low Back Pain",
-    "explanation": "**The answer is B.** *(Chaps. 18 and 19)* This suggests that more selective use of diagnostic and treatment modalities may be appropriate. Spine imaging often reveals abnormalities of dubious clinical relevance that may alarm clinicians and patients and prompt further testing and unnecessary therapy. Both randomized trials and observational studies have suggested a “cascade effect” of imaging, which may create a gateway to other unnecessary care. Based in part on such evidence, the American College of Physicians has made parsimonious spine imaging a high priority in its “Choosing Wisely” campaign, aimed at reducing unnecessary care. Successful efforts to reduce unnecessary imaging have included physician education by clinical leaders, computerized decision support to identify recent imaging tests and eliminate duplication, and requiring an approved indication to order an imaging test. Acute lumbar back pain (ALBP) is defined as pain of <3 months in duration without leg pain. Most patients have purely “mechanical” symptoms (i.e., pain that is aggravated by motion and relieved by rest). The initial assessment excludes serious causes of spine pathology that require urgent intervention including infection, cancer, or trauma (see Table I-39). Laboratory and imaging studies are unnecessary if risk factors are absent. CT, MRI, and plain spine films are rarely indicated in the first month of symptoms unless a spine fracture, tumor, or infection is suspected. The prognosis is generally excellent. Many patients do not seek medical care and improve on their own with resumption of normal activities. Even among those seen in primary care, two-thirds report being substantially improved after 7 weeks. This spontaneous improvement can mislead clinicians and researchers about the efficacy of treatment interventions unless subjected to rigorous prospective trials. Many treatments commonly used in the past but now known to be ineffective, including bedrest and lumbar traction, have been largely abandoned. Clinicians should reassure patients that improvement is very likely and instruct them in self-care. Education is an important part of treatment. Evidence-based guidelines recommend over-the-counter medicines such as acetaminophen and nonsteroidal anti-inflammatory drugs (NSAIDs) as first-line options for treatment of ALBP. Skeletal muscle relaxants, such as cyclobenzaprine or methocarbamol, may be useful, but sedation is a common side effect. Limiting the use of muscle relaxants to nighttime only may be an option for patients with back pain that interferes with sleep. There is no good evidence to support the use of opioid analgesics or tramadol as first-line therapy for ALBP. Their use is best reserved for patients who cannot tolerate acetaminophen or NSAIDs or for those with severe refractory pain. There is no evidence to support the use of oral or injected glucocorticoids for ALBP without radiculopathy. Similarly, therapies for neuropathic pain, such as gabapentin or tricyclic antidepressants, are not indicated for ALBP. Nonpharmacologic treatments for ALBP include spinal manipulation, exercise, physical therapy, massage, acupuncture, transcutaneous electrical nerve stimulation, and ultrasound. Spinal manipulation appears to be roughly equivalent to conventional medical treatments and may be a useful alternative for patients who wish to avoid or who cannot tolerate drug therapy. There is little evidence to support the use of physical therapy, massage, acupuncture, laser therapy, therapeutic ultrasound, corsets, or lumbar traction. Although important for chronic pain, back exercises for ALBP are generally not supported by clinical evidence. There is no convincing evidence regarding the value of ice or heat applications for ALBP; however, many patients report temporary symptomatic relief from ice or frozen gel packs, and heat may produce a short-term reduction in pain after the first week.\n\n||\n\nTABLE I-39\n\nAcute Low Back Pain: Risk Factors for an Important Structural Cause\n\n| History |\n| --- |\n| Pain worse at rest or at night |\n| Prior history of cancer |\n| History of chronic infection (especially lung, urinary tract, skin) |\n| History of trauma |\n| Incontinence |\n| Age >70 years |\n| IV drug use |\n| Glucocorticoid use |\n| History of a rapidly progressive neurologic deficit |\n| Examination |\n| Unexplained fever |\n| Unexplained weight loss |\n| Palpation/percussion tenderness over the midline spine |\n| Abdominal, rectal, or pelvic mass |\n| Internal/external rotation of the leg at the hip; heel percussion sign |\n| Straight leg- or reverse straight leg-raising signs |\n| Progressive focal neurologic deficit |",
+    "explanation": "**For acute low back pain, imaging is warranted by red flags or serious or progressive neurologic deficits; without them, most cases resolve within 6 weeks with analgesics and nonpharmacologic care, and early resumption of activities is widely recommended.** Imaging often shows abnormalities of doubtful relevance that lead to further testing.\n\n**A. Continue activities.** Early resumption of activity is recommended for uncomplicated acute low back pain.\n**B. MRI.** With no red flags or deficits, MRI is not indicated for acute low back pain.\n**C. Plain films.** Imaging is reserved for red flags or progressive deficits.\n**D. Protein electrophoresis.** Nothing suggests tumor: he is young, without cancer, weight loss or night pain.\n\nReference · Harrison 22e, Ch. 18, pp. 122, 126–127.",
     "images": [],
     "topic": 55,
     "law": false,
@@ -307337,7 +307602,74 @@
       18,
       19
     ],
-    "harrisonChapter": 18
+    "harrisonChapter": 18,
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Continue activities.** Early resumption of activity is recommended for uncomplicated acute low back pain."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". MRI.** With no red flags or deficits, MRI is not indicated for acute low back pain."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Plain films.** Imaging is reserved for red flags or progressive deficits."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Protein electrophoresis.** Nothing suggests tumor: he is young, without cancer, weight loss or night pain."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**For acute low back pain, imaging is warranted by red flags or serious or progressive neurologic deficits; without them, most cases resolve within 6 weeks with analgesics and nonpharmacologic care, and early resumption of activities is widely recommended.** Imaging often shows abnormalities of doubtful relevance that lead to further testing.\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nReference · Harrison 22e, Ch. 18, pp. 122, 126–127."
+      }
+    ],
+    "sourceChecked": {
+      "release": "v670",
+      "route": "fix70d-book-check",
+      "source": "Harrison's Principles of Internal Medicine, 22nd ed., Ch. 18",
+      "locator": "pp. 122, 126–127",
+      "outcome": "VERIFIED",
+      "changedAt": "2026-12-12T23:45:00+02:00"
+    },
+    "content_changed": true
   },
   {
     "id": "pq-9fd0a83159cba5c2",
@@ -307479,23 +307811,22 @@
     "id": "pq-d550c7d9202b7b56",
     "sourceIndex": 5370,
     "kind": "practice",
-    "q": "A 42-year-old man seeks attention for acute-onset back pain that occurred while lifting heavy boxes. He reports the pain is localized to the right lower back, radiates to the buttocks and posterior thigh, worse with standing, and improved with lying down. His medical history is only notable for hyperlipidemia for which he takes atorvastatin. His vital signs are normal, and the only positive examination finding is that raising his right leg straight while supine recreates the pain exactly at approximately 30 degrees. There are no motor or sensory defects, and reflexes are normal. Which of the following lumbosacral nerve roots is likely involved in this process?",
+    "q": "A 42-year-old man has acute right low back pain after lifting, radiating to the buttock and posterior thigh. Straight-leg raising at about 30° reproduces the pain exactly; strength, sensation and reflexes are normal. Which nerve root is most likely involved?",
     "o": [
-      "L1",
       "L2",
       "L3",
       "L4",
       "L5"
     ],
-    "c": 4,
+    "c": 3,
     "accepted": [
-      4
+      3
     ],
     "t": "Harrison 22e review question",
     "source": "harrison-rq",
     "sourceLine": "Harrison 22e review question · Harrison ch. 18, Low Back Pain",
     "ref": "Harrison 22e review question · Harrison ch. 18, Low Back Pain",
-    "explanation": "**The answer is E.** *(Chaps. 18 and 19)* Radicular pain is typically sharp and radiates from the low back to a leg within the territory of a nerve root. Coughing, sneezing, or voluntary contraction of abdominal muscles (lifting heavy objects or straining at stool) may elicit the radiating pain. The pain may increase in postures that stretch the nerves and nerve roots. Sitting with the leg outstretched places traction on the sciatic nerve and L5 and S1 roots because the nerve passes posterior to the hip. The femoral nerve (L2, L3, and L4 roots) passes anterior to the hip and is not stretched by sitting. The straight-leg raising (SLR) maneuver is a simple bedside test for nerve root disease. With the patient supine, passive flexion of the extended leg at the hip stretches the L5 and S1 nerve roots and the sciatic nerve. Passive dorsiflexion of the foot during the maneuver adds to the stretch. In healthy individuals, flexion to at least 80 degrees is normally possible without causing pain, although a tight, stretching sensation in the hamstring muscles is common. The SLR test is positive if the maneuver reproduces the patient’s usual back or limb pain. The patient may describe pain in the low back, buttocks, posterior thigh, or lower leg, but the key feature is reproduction of the patient’s usual pain. The crossed SLR sign is present when flexion of one leg reproduces the usual pain in the opposite leg or buttocks. In disk herniation, the crossed SLR sign is less sensitive but more specific than the SLR sign. The reverse SLR sign is elicited by standing the patient next to the examination table and passively extending each leg with the knee fully extended. This maneuver, which stretches the L2–L4 nerve roots, lumbosacral plexus, and femoral nerve, is considered positive if the patient’s usual back or limb pain is reproduced. For all of these tests, the nerve or nerve root lesion is always on the side of the pain (Table I-34).\n\n||\n\nTABLE I-34\n\nLumbosacral Radiculopathy: Neurologic Features\n\n| Lumbosacral Nerve Roots | Examination Findings |  |  | Pain Distribution |\n| --- | --- | --- | --- | --- |\n| Reflex | Sensory | Motor |  |  |\n| L2 | — | Upper anterior thigh | Psoas (hip flexors) | Anterior thigh |\n| L3 | — | Lower anterior thigh | Psoas (hip flexors) | Anterior thigh, knee |\n| — | — | Anterior knee | Quadriceps (knee extensors) | — |\n| — | — | — | Thigh adductors | — |\n| L4 | Quadriceps (knee) | Medial calf | Quadriceps (knee extensors)^*a* | Knee, medial calf |\n| — | — | — | Thigh adductors | Anterolateral thigh |\n| L5 | — | Dorsal surface—foot | Peronei (foot evertors)^*a* | Lateral calf, dorsal foot, posterolateral thigh, buttocks |\n| — | — | Lateral calf | Tibialis anterior (foot dorsiflexors) | — |\n| — | — | — | Gluteus medius (leg abductors) | — |\n| — | — | — | Toe dorsiflexors | — |\n| S1 | Gastrocnemius/soleus (ankle) | Plantar surface—foot | Gastrocnemius/soleus (foot plantar flexors)^*a* | Bottom foot, posterior calf, posterior thigh, buttocks |\n| — | — | Lateral aspect—foot | Abductor hallucis (toe flexors)^*a* | — |\n| — | — | — | Gluteus maximus (leg extensors) | — |\n\n^*a*These muscles receive the majority of innervation from this root.",
+    "explanation": "**The straight-leg raising test, reproducing radicular pain at 30° to 70° of hip flexion, has high sensitivity for L5–S1 root involvement (about 80% for L5 and more caudal roots), and L5–S1 are the most commonly affected roots.** The femoral stretch test is the one for mid-lumbar roots.\n\n**A. L2.** Mid-lumbar roots are tested by the femoral stretch test, with pain in the anterior thigh.\n**B. L3.** Also a mid-lumbar root, assessed by the femoral stretch test.\n**C. L4.** L4 involvement shows at the patellar reflex and in mid-lumbar testing; the positive straight-leg raise and posterior thigh pain point lower.\n**D. L5.** A positive straight-leg raise with posterior thigh radiation fits L5.\n\nReference · Harrison 22e, Ch. 18, p. 120.",
     "images": [],
     "topic": 55,
     "law": false,
@@ -307507,7 +307838,74 @@
       18,
       19
     ],
-    "harrisonChapter": 18
+    "harrisonChapter": 18,
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". L2.** Mid-lumbar roots are tested by the femoral stretch test, with pain in the anterior thigh."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". L3.** Also a mid-lumbar root, assessed by the femoral stretch test."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". L4.** L4 involvement shows at the patellar reflex and in mid-lumbar testing; the positive straight-leg raise and posterior thigh pain point lower."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". L5.** A positive straight-leg raise with posterior thigh radiation fits L5."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**The straight-leg raising test, reproducing radicular pain at 30° to 70° of hip flexion, has high sensitivity for L5–S1 root involvement (about 80% for L5 and more caudal roots), and L5–S1 are the most commonly affected roots.** The femoral stretch test is the one for mid-lumbar roots.\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nReference · Harrison 22e, Ch. 18, p. 120."
+      }
+    ],
+    "sourceChecked": {
+      "release": "v670",
+      "route": "fix70d-book-check",
+      "source": "Harrison's Principles of Internal Medicine, 22nd ed., Ch. 18",
+      "locator": "p. 120",
+      "outcome": "VERIFIED",
+      "changedAt": "2026-12-12T23:45:00+02:00"
+    },
+    "content_changed": true
   },
   {
     "id": "pq-d3a05ae4b29b7be4",
@@ -309446,12 +309844,11 @@
     "id": "pq-d5c6af8b216d9376",
     "sourceIndex": 5429,
     "kind": "practice",
-    "q": "You are seeing Mr. Curp in clinic for back pain. He is a 43-year-old man with no other past medical history. After taking a history and performing a careful physical examination, you diagnose him with acute low back pain without radiculopathy, and he has no risk factors for a serious etiology. Which of the following is first-line therapy for this presentation?",
+    "q": "A 43-year-old man with no medical history has acute low back pain without radiculopathy and no risk factors for a serious cause. Which drug is first-line?",
     "o": [
       "Gabapentin",
       "Ibuprofen",
       "Oxycodone",
-      "Prednisone",
       "Tramadol"
     ],
     "c": 1,
@@ -309462,7 +309859,7 @@
     "source": "harrison-rq",
     "sourceLine": "Harrison 22e review question · Harrison ch. 18, Low Back Pain",
     "ref": "Harrison 22e review question · Harrison ch. 18, Low Back Pain",
-    "explanation": "**The answer is B.** *(Chaps. 18 and 19)* Acute low back pain (ALBP) is defined as pain of <12 weeks’ duration. Laboratory studies and imaging are unnecessary if risk factors are absent. Full recovery can be expected in >85% of adults with ALBP without leg pain. Most have purely “mechanical” symptoms (i.e., pain that is aggravated by motion and relieved by rest). Evidence-based guidelines recommend over-the-counter medicines, such as NSAIDs and acetaminophen, as first­line options for treatment of ALBP. In otherwise healthy patients, a trial of NSAIDs can be followed by acetaminophen for time-limited periods. There is no good evidence to support the use of opioid analgesics or tramadol as first-line therapy for ALBP. Their use is best reserved for patients who cannot tolerate acetaminophen or NSAIDs and for those with severe refractory pain. There is no evidence to support use of oral or injected glucocorticoids, antiepileptics, antidepressants, or therapies for neuropathic pain such as gabapentin or herbal therapies.",
+    "explanation": "**NSAIDs are a first-line pharmacologic option for acute low back pain, alongside nonpharmacologic care; most cases resolve within 6 weeks.** Opioids have not demonstrated significant long-term benefit, carry serious risks and, if used at all, are given at the lowest dose for the shortest time; evidence for gabapentinoids is insufficient.\n\n**A. Gabapentin.** Evidence for gabapentinoids in back pain is insufficient.\n**B. Ibuprofen.** An NSAID is first line.\n**C. Oxycodone.** Opioids are not first line and carry risks of respiratory depression and addiction.\n**D. Tramadol.** Also an opioid, without significant long-term benefit.\n\nReference · Harrison 22e, Ch. 18, p. 126.",
     "images": [],
     "topic": 55,
     "law": false,
@@ -309474,7 +309871,74 @@
       18,
       19
     ],
-    "harrisonChapter": 18
+    "harrisonChapter": 18,
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Gabapentin.** Evidence for gabapentinoids in back pain is insufficient."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Ibuprofen.** An NSAID is first line."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Oxycodone.** Opioids are not first line and carry risks of respiratory depression and addiction."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Tramadol.** Also an opioid, without significant long-term benefit."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**NSAIDs are a first-line pharmacologic option for acute low back pain, alongside nonpharmacologic care; most cases resolve within 6 weeks.** Opioids have not demonstrated significant long-term benefit, carry serious risks and, if used at all, are given at the lowest dose for the shortest time; evidence for gabapentinoids is insufficient.\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nReference · Harrison 22e, Ch. 18, p. 126."
+      }
+    ],
+    "sourceChecked": {
+      "release": "v670",
+      "route": "fix70d-book-check",
+      "source": "Harrison's Principles of Internal Medicine, 22nd ed., Ch. 18",
+      "locator": "p. 126",
+      "outcome": "VERIFIED",
+      "changedAt": "2026-12-12T23:45:00+02:00"
+    },
+    "content_changed": true
   },
   {
     "id": "pq-ae18ef01bc251cac",
@@ -309911,23 +310375,22 @@
     "id": "pq-cfa6526edcef3a6c",
     "sourceIndex": 5443,
     "kind": "practice",
-    "q": "Mr. Arcia is a 60-year-old man with a history of asthma. He presents with back pain with radiation down the leg in the L5/S1 distribution. He has no signs or symptoms concerning for cauda equina syndrome or spinal cord compression. This is his first time experiencing these symptoms. His pain improves with ibuprofen in the emergency department. Which of the following is recommended for this patient?",
+    "q": "A 60-year-old man with asthma has a first episode of back pain radiating down the leg in an L5/S1 distribution, without signs of cauda equina syndrome or cord compression. Ibuprofen relieves the pain in the emergency department. What is recommended?",
     "o": [
       "2–4 weeks of bed rest",
-      "Admission and urgent surgical intervention",
-      "Chiropractic manipulation",
-      "Referral for outpatient partial hemilaminectomy and diskectomy",
+      "Admission for urgent surgery",
+      "Referral for outpatient diskectomy",
       "Resumption of normal activities"
     ],
-    "c": 4,
+    "c": 3,
     "accepted": [
-      4
+      3
     ],
     "t": "Harrison 22e review question",
     "source": "harrison-rq",
     "sourceLine": "Harrison 22e review question · Harrison ch. 18, Low Back Pain",
     "ref": "Harrison 22e review question · Harrison ch. 18, Low Back Pain",
-    "explanation": "**The answer is E.** *(Chaps. 18 and 19)* This patient has sciatica. This is a common cause of back pain with radiculopathy due to a herniated disk affecting the nerve root and producing back pain with radiation down the leg. The term sciatica is used when the leg pain radiates posteriorly in a sciatic or L5/S1 distribution. The prognosis for acute low back and leg pain with radiculopathy due to disk herniation is generally favorable, with most patients showing substantial improvement over months. Resumption of normal activity is recommended. Randomized trial evidence suggests that bed rest is ineffective for treating sciatica as well as back pain alone. Acetaminophen and NSAIDs are useful for pain relief, although severe pain may require short courses (3–7 days) of opioid analgesics. Opioids are superior for acute pain relief in the emergency department. Urgent surgery is recommended for patients who have evidence of cauda equina syndrome or spinal cord compression, generally manifesting as combinations of bowel or bladder dysfunction, diminished sensation in a saddle distribution, a sensory level on the trunk, and bilateral leg weakness or spasticity. Surgical intervention is also indicated for patients with progressive motor weakness due to nerve root injury demonstrated on clinical examination or electromyography. Surgery is also an important option for patients who have disabling radicular pain despite optimal conservative treatment. Because patients with a herniated disk and sciatica generally experience rapid improvement over weeks, most experts do not recommend considering surgery unless the patient has failed to respond to a minimum of 6–8 weeks of nonsurgical management.",
+    "explanation": "**Most patients with acute radicular pain from a herniated disk improve within 3 months with conservative management, and early resumption of activities is widely recommended.** Nerve root decompression is indicated for severe or progressive neurologic deficits or for severe radicular pain refractory to interventional treatments, medications and physical therapy.\n\n**A. Bed rest.** Early resumption of activity, not bed rest, is recommended.\n**B. Urgent surgery.** Without severe or progressive deficits, there is no urgent indication.\n**C. Outpatient diskectomy.** Surgery is for refractory pain or deficits; trials show short-term benefit only, small and questionable after 1 year.\n**D. Normal activities.** Early resumption of activities is recommended.\n\nReference · Harrison 22e, Ch. 18, pp. 127–128.",
     "images": [],
     "topic": 55,
     "law": false,
@@ -309939,7 +310402,74 @@
       18,
       19
     ],
-    "harrisonChapter": 18
+    "harrisonChapter": 18,
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Bed rest.** Early resumption of activity, not bed rest, is recommended."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Urgent surgery.** Without severe or progressive deficits, there is no urgent indication."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Outpatient diskectomy.** Surgery is for refractory pain or deficits; trials show short-term benefit only, small and questionable after 1 year."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Normal activities.** Early resumption of activities is recommended."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**Most patients with acute radicular pain from a herniated disk improve within 3 months with conservative management, and early resumption of activities is widely recommended.** Nerve root decompression is indicated for severe or progressive neurologic deficits or for severe radicular pain refractory to interventional treatments, medications and physical therapy.\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nReference · Harrison 22e, Ch. 18, pp. 127–128."
+      }
+    ],
+    "sourceChecked": {
+      "release": "v670",
+      "route": "fix70d-book-check",
+      "source": "Harrison's Principles of Internal Medicine, 22nd ed., Ch. 18",
+      "locator": "pp. 127–128",
+      "outcome": "VERIFIED",
+      "changedAt": "2026-12-12T23:45:00+02:00"
+    },
+    "content_changed": true
   },
   {
     "id": "pq-0fc909bc3ed86802",
@@ -310013,11 +310543,11 @@
     "id": "pq-dd53130855906370",
     "sourceIndex": 5446,
     "kind": "practice",
-    "q": "All of the following are reasonable treatments for neck pain without radiculopathy EXCEPT:",
+    "q": "Which treatment is not reasonable for neck pain without radiculopathy?",
     "o": [
-      "Acupuncture",
-      "Exercise",
-      "Massage",
+      "Acupuncture sessions",
+      "Supervised exercise",
+      "Therapeutic massage",
       "Spinal manipulation"
     ],
     "c": 3,
@@ -310028,7 +310558,7 @@
     "source": "harrison-rq",
     "sourceLine": "Harrison 22e review question · Harrison ch. 18, Low Back Pain",
     "ref": "Harrison 22e review question · Harrison ch. 18, Low Back Pain",
-    "explanation": "**The answer is D.** *(Chaps. 18 and 19)* The evidence regarding treatment for neck pain is less comprehensive than that for low back pain, but the approach is remarkably similar in many respects. As with low back pain, spontaneous improvement is the norm for acute neck pain. The usual goals of therapy are to promote a rapid return to normal function and provide pain relief while healing proceeds. In addition to medications for the relief of chronic neck and back pain, other types of therapies have been used to successfully treat pain. For patients with chronic neck pain, supervised exercise programs can provide symptom relief and improve function. Massage can produce temporary pain relief. Acupuncture provided short-term benefit for some patients compared with a sham procedure and is an option. Spinal manipulation alone has not been shown to be effective and carries a risk for injury. Surgical treatment for chronic neck pain without radiculopathy or spine instability is not recommended.",
+    "explanation": "**For neck pain without radiculopathy, spontaneous improvement is the norm; NSAIDs, acetaminophen, cold packs or heat, supervised exercise and massage are used, and acupuncture is an option for chronic pain.** Spinal manipulation alone has not been shown to be effective and carries a risk of injury.\n\n**A. Acupuncture.** It gave short-term benefit over sham in chronic neck pain and is an option.\n**B. Exercise.** Supervised exercise appears to be effective.\n**C. Massage.** Massage can produce temporary pain relief.\n**D. Spinal manipulation.** Not shown to be effective alone, and it carries a risk of injury.\n\nReference · Harrison 22e, Ch. 19, p. 132.",
     "images": [],
     "topic": 55,
     "law": false,
@@ -310040,7 +310570,74 @@
       18,
       19
     ],
-    "harrisonChapter": 18
+    "harrisonChapter": 18,
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Acupuncture.** It gave short-term benefit over sham in chronic neck pain and is an option."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Exercise.** Supervised exercise appears to be effective."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Massage.** Massage can produce temporary pain relief."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Spinal manipulation.** Not shown to be effective alone, and it carries a risk of injury."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**For neck pain without radiculopathy, spontaneous improvement is the norm; NSAIDs, acetaminophen, cold packs or heat, supervised exercise and massage are used, and acupuncture is an option for chronic pain.** Spinal manipulation alone has not been shown to be effective and carries a risk of injury.\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nReference · Harrison 22e, Ch. 19, p. 132."
+      }
+    ],
+    "sourceChecked": {
+      "release": "v670",
+      "route": "fix70d-book-check",
+      "source": "Harrison's Principles of Internal Medicine, 22nd ed., Ch. 19",
+      "locator": "p. 132",
+      "outcome": "VERIFIED",
+      "changedAt": "2026-12-12T23:45:00+02:00"
+    },
+    "content_changed": true
   },
   {
     "id": "pq-42729c3581f59110",
@@ -310772,7 +311369,18 @@
       18,
       19
     ],
-    "harrisonChapter": 18
+    "harrisonChapter": 18,
+    "retired": true,
+    "retiredReason": "The key (epidural corticosteroid injection is not a treatment for lumbar spinal stenosis) is contradicted by Harrison 22e, Ch. 18, p. 128, which describes epidural steroid injections for radicular pain from spinal stenosis, and by Hazzard 8e, Ch. 102, p. 1639: \"lumbar spinal stenosis should be treated first with a conservative approach including physical therapy, perhaps manipulative therapy, analgesics, and possibly epidural steroid injections.\" Acetaminophen, the only other candidate, is described as no longer first line, so no choice can be keyed.",
+    "content_changed": true,
+    "sourceChecked": {
+      "release": "v670",
+      "route": "fix70d-book-check",
+      "source": "Harrison's Principles of Internal Medicine, 22nd ed., Ch. 18",
+      "locator": "p. 128; Hazzard p. 1639",
+      "outcome": "CONTRADICTED",
+      "changedAt": "2026-12-12T23:45:00+02:00"
+    }
   },
   {
     "id": "pq-0fbe0e9566817590",
@@ -348124,23 +348732,22 @@
     "id": "pq-dd63908c54777c60",
     "sourceIndex": 6492,
     "kind": "practice",
-    "q": "A 27-year-old woman presents for neurologic evaluation after experiencing a severe burn on the palm of her right hand. She had placed her hand onto the hot surface of a smooth electric range. She did not feel the burn when it occurred and only when she picked her hand up did she notice the burn. After that, it was discovered that the patient unknowingly has bilateral loss of pain and temperature sensation in both hands. However, she does have touch and vibratory sense. Mapping of her loss of sensation shows decreased pain sensation in the nape of her neck, shoulders, and upper arms as well in a cape-like distribution. Deep tendon reflexes are absent at the biceps and triceps, and there is visible muscle wasting of the right biceps and shoulder musculature. Which of the following is the most likely diagnosis?",
+    "q": "A 27-year-old woman burned her right palm on a hot stove without feeling it. She has bilateral loss of pain and temperature sensation in the hands, nape, shoulders and upper arms in a cape-like distribution, with preserved touch and vibration. Biceps and triceps reflexes are absent, and the right biceps and shoulder muscles are wasted. What is the most likely diagnosis?",
     "o": [
-      "Arteriovenous malformation of the spine",
+      "Spinal arteriovenous malformation",
       "Neoplastic spinal cord compression",
-      "Subacute combined degeneration",
       "Syringomyelia",
       "Transverse myelitis"
     ],
-    "c": 3,
+    "c": 2,
     "accepted": [
-      3
+      2
     ],
     "t": "Harrison 22e review question",
     "source": "harrison-rq",
     "sourceLine": "Harrison 22e review question · Harrison ch. 453, Diseases of the Spinal Cord",
     "ref": "Harrison 22e review question · Harrison ch. 453, Diseases of the Spinal Cord",
-    "explanation": "**The answer is D.** *(Chap. 453)* Syringomyelia is a developmental disorder of the spinal cord that results in enlargement of the central cavity of the spinal cord. More than half of all cases are associated with a concomitant Chiari I malformation of the brainstem with protrusion of the cerebellar tonsils through the foramen magnum and into the cervical spinal canal. Although controversial, one theory for the pathogenesis of syringomyelia is impaired cerebrospinal fluid flow with secondary enlargement of the central spinal cord, and the common coexistence with Chiari malformations may provide support for this theory. Symptoms of syringomyelia develop gradually, often beginning in late adolescence or early adulthood. The symptoms progress irregularly and may even arrest for a prolonged period. The presentation of syringomyelia typically includes both sensory loss and muscle wasting and weakness. The sensory disturbance is dissociative with loss of pain and temperature sensation, but preservation of vibration and touch. Patients may present with injuries or burns that occur when the patient is unaware of a painful sensation in the affected limb. The distribution of sensory loss is classically described as cape-like, affecting the nape of the neck, shoulders, upper arms, and hands. Patients are areflexic in the upper limbs. Symptoms may be asymmetric. As the cavity enlarges, it can further lead to spasticity and weakness in the lower extremities as well. There are no definitive treatment options for the disease. If a Chiari malformation is also present, surgical decompression may be required. Surgeons have attempted direct decompression of the spinal canal with varied results.",
+    "explanation": "**Syringomyelia is a developmental cavity in the cervical cord presenting as a central cord syndrome: dissociated sensory loss (pain and temperature lost, touch and vibration spared) in a suspended, cape distribution over the nape, shoulders and upper arms or in the hands, with areflexic weakness in the arms.** Unilateral sensory loss in the hands often leads to unnoticed injuries and burns; more than half of cases are associated with a Chiari type 1 malformation.\n\n**A. Arteriovenous malformation.** Typically a middle-aged man with a progressive myelopathy at or below the midthoracic level.\n**B. Neoplastic compression.** Back pain is usually the first symptom, followed by weakness, sensory level and bladder symptoms.\n**C. Syringomyelia.** Cape-distribution dissociated sensory loss with arm areflexia and wasting fits.\n**D. Transverse myelitis.** An acute inflammatory cord syndrome with bilateral sensory symptoms, weakness and bladder or bowel disturbance.\n\nReference · Harrison 22e, Ch. 453, pp. 3562, 3565, 3567.",
     "images": [],
     "topic": 55,
     "law": false,
@@ -348151,7 +348758,74 @@
     "harrisonChapters": [
       453
     ],
-    "harrisonChapter": 453
+    "harrisonChapter": 453,
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Arteriovenous malformation.** Typically a middle-aged man with a progressive myelopathy at or below the midthoracic level."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Neoplastic compression.** Back pain is usually the first symptom, followed by weakness, sensory level and bladder symptoms."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Syringomyelia.** Cape-distribution dissociated sensory loss with arm areflexia and wasting fits."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Transverse myelitis.** An acute inflammatory cord syndrome with bilateral sensory symptoms, weakness and bladder or bowel disturbance."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**Syringomyelia is a developmental cavity in the cervical cord presenting as a central cord syndrome: dissociated sensory loss (pain and temperature lost, touch and vibration spared) in a suspended, cape distribution over the nape, shoulders and upper arms or in the hands, with areflexic weakness in the arms.** Unilateral sensory loss in the hands often leads to unnoticed injuries and burns; more than half of cases are associated with a Chiari type 1 malformation.\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nReference · Harrison 22e, Ch. 453, pp. 3562, 3565, 3567."
+      }
+    ],
+    "sourceChecked": {
+      "release": "v670",
+      "route": "fix70d-book-check",
+      "source": "Harrison's Principles of Internal Medicine, 22nd ed., Ch. 453",
+      "locator": "pp. 3562, 3565, 3567",
+      "outcome": "VERIFIED",
+      "changedAt": "2026-12-12T23:45:00+02:00"
+    },
+    "content_changed": true
   },
   {
     "id": "pq-f536b2653c9dafea",
@@ -348750,13 +349424,12 @@
     "id": "pq-6d68f06aa932f966",
     "sourceIndex": 6511,
     "kind": "practice",
-    "q": "A 32-year-old African American man presents to the emergency room with progressive lower extremity weakness that has been present for the last month. It has now progressed to the point that he is unable to bear weight. He also has been experiencing loss of sensation and aching pains in his mid-back. He also has experienced a sensation of incomplete voiding with mild urinary incontinence. Today, he also had incontinence of stool. His past medical history is significant for a stab wound to the left chest 9 months prior that required surgical repair. A CT was negative at that time for any lymph node abnormalities. He is on no medications and does not smoke or drink alcohol. Physical examination confirms lower extremity paresis with strength only 3/5 and decreased deep tendon reflexes. Sensation to light touch and pinprick is absent in the lower extremities. He develops sensory perception at the umbilicus. An MRI shows multilevel enhancement of the spinal cord consistent with edema. It has a predominance in the mid-thoracic spinal cord. Gadolinium administration shows enhancement in a nodular fashion of the surface of the cord. Lumbar puncture is performed. There are 32 white blood cells (WBCs)/μL in the first tube and 24 WBCs/μL in the fourth tube. These are 90% lymphocytes. The cerebrospinal fluid protein level is 75 mg/dL. The glucose level is normal. A chest radiograph demonstrates enlargement of the hilar lymph nodes without pulmonary infiltrates. On chest CT, bilateral hilar, subcarinal, and pre-carinal lymphadenopathy is observed with the largest lymph node measuring 2 × 1.8 cm. Serum calcium is 12.5 mg/dL. A biopsy of the hilar lymph nodes is planned. Which of the following is the most likely finding on biopsy?",
+    "q": "A 32-year-old man has a month of progressive leg weakness, mid-back aching, urinary and fecal incontinence and a sensory level at the umbilicus. MRI shows thoracic cord swelling with nodular surface enhancement; CSF has a lymphocytic pleocytosis with protein 75 mg/dL and normal glucose. Chest CT shows bilateral hilar and mediastinal lymphadenopathy, and serum calcium is 12.5 mg/dL. What will a hilar node biopsy most likely show?",
     "o": [
-      "Abundant atypical lymphocytes that demonstrate clonality on flow cytometry.",
-      "Caseating granulomatous inflammation.",
-      "Noncaseating granulomatous inflammation.",
-      "Nonspecific chronic inflammatory changes.",
-      "Sheets of small, round cells with dark nuclei, scant cytoplasm, and salt and pepper chromatin with indistinct nucleoli; frequent mitotic figures are also seen."
+      "Clonal atypical lymphocytes",
+      "Caseating granulomas",
+      "Nonnecrotizing (noncaseating) granulomas",
+      "Small round cells with salt-and-pepper chromatin"
     ],
     "c": 2,
     "accepted": [
@@ -348766,7 +349439,7 @@
     "source": "harrison-rq",
     "sourceLine": "Harrison 22e review question · Harrison ch. 453, Diseases of the Spinal Cord",
     "ref": "Harrison 22e review question · Harrison ch. 453, Diseases of the Spinal Cord",
-    "explanation": "**The answer is C.** *(Chap. 453)* This patient likely has sarcoidosis, an important cause of acute or subacute myelopathy. It most often presents with slowly progressive weakness or a relapsing-remitting course. The patient affected with sarcoid myelopathy typically has concomitant sensory loss with weakness. A distinct cord level may be demonstrated. The MRI often shows diffuse edema of the spinal cord with gadolinium enhancement in active lesions. Nodular enhancement of the adjacent surface of the spinal cord is frequently seen, and the disease may affect many levels of the spinal cord. A lumbar puncture shows a lymphocytic predominant cell count with mildly elevated cerebrospinal fluid protein. As sarcoidosis is often a multisystem disease, examination for evidence of disease outside of the spinal cord should be performed, including chest imaging, slit lamp eye examination, serum calcium levels, and electrocardiogram. If there is evidence of abnormalities in other body systems, then definitive diagnosis can be made with a biopsy demonstrating non-caseating granulomas on pathologic examination. Patients are treated initially with high-dose glucocorticoids to decrease swelling and stimulate regression of the granulomatous lesions. Many patients will also require alternative immunosuppression including azathioprine, mycophenolate mofetil, or infliximab. The presence of caseating granulomas typically signifies an infectious process, most commonly tuberculosis or fungal infection. Atypical lymphocytes with clonality on flow cytometry are found in various types of lymphoma. A biopsy with small round cells that often resemble lymphocytes that demonstrate scant cytoplasm, indistinct nucleoli, and mitotic figures is typical of small cell lung carcinoma. Nonspecific chronic inflammation is nondiagnostic and further workup would be required.",
+    "explanation": "**Sarcoid myelopathy may present as a progressive or relapsing myelopathy with edematous cord swelling and nodular subpial enhancement, typically along the dorsal surface; the CSF shows a mild lymphocytic pleocytosis with raised protein, and chest imaging for mediastinal lymphadenopathy and serum calcium assist the diagnosis.** Sarcoidosis is characterized by nonnecrotizing granulomatous inflammation.\n\n**A. Clonal lymphocytes.** That is lymphoma, not the granulomatous disease the hypercalcemia and adenopathy point to.\n**B. Caseating granulomas.** Sarcoidosis forms nonnecrotizing granulomas; caseation points to tuberculosis.\n**C. Nonnecrotizing granulomas.** The hallmark of sarcoidosis.\n**D. Small round cells.** That describes a small round-cell tumor, not the granulomatous disease that hypercalcemia and hilar adenopathy suggest.\n\nReference · Harrison 22e, Ch. 453, pp. 3565–3566; Ch. 379, p. 2921.",
     "images": [],
     "topic": 55,
     "law": false,
@@ -348777,7 +349450,74 @@
     "harrisonChapters": [
       453
     ],
-    "harrisonChapter": 453
+    "harrisonChapter": 453,
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Clonal lymphocytes.** That is lymphoma, not the granulomatous disease the hypercalcemia and adenopathy point to."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Caseating granulomas.** Sarcoidosis forms nonnecrotizing granulomas; caseation points to tuberculosis."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Nonnecrotizing granulomas.** The hallmark of sarcoidosis."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Small round cells.** That describes a small round-cell tumor, not the granulomatous disease that hypercalcemia and hilar adenopathy suggest."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**Sarcoid myelopathy may present as a progressive or relapsing myelopathy with edematous cord swelling and nodular subpial enhancement, typically along the dorsal surface; the CSF shows a mild lymphocytic pleocytosis with raised protein, and chest imaging for mediastinal lymphadenopathy and serum calcium assist the diagnosis.** Sarcoidosis is characterized by nonnecrotizing granulomatous inflammation.\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nReference · Harrison 22e, Ch. 453, pp. 3565–3566; Ch. 379, p. 2921."
+      }
+    ],
+    "sourceChecked": {
+      "release": "v670",
+      "route": "fix70d-book-check",
+      "source": "Harrison's Principles of Internal Medicine, 22nd ed., Ch. 453",
+      "locator": "pp. 3565–3566; p. 2921",
+      "outcome": "VERIFIED",
+      "changedAt": "2026-12-12T23:45:00+02:00"
+    },
+    "content_changed": true
   },
   {
     "id": "pq-fe9594f6e0e9224f",
@@ -350532,7 +351272,18 @@
     "harrisonChapters": [
       453
     ],
-    "harrisonChapter": 453
+    "harrisonChapter": 453,
+    "retired": true,
+    "retiredReason": "The key (dexamethasone, medical oncology and radiotherapy, without surgery) is contradicted by Harrison 22e, Ch. 453, p. 3562: \"In one trial, initial management with surgery followed by radiotherapy was more effective than radiotherapy alone for patients with a single area of spinal cord compression by extradural tumor.\" This patient has a single area of compression (T8) with weakness of less than 48 hours, so the combination options cannot be keyed to one answer.",
+    "content_changed": true,
+    "sourceChecked": {
+      "release": "v670",
+      "route": "fix70d-book-check",
+      "source": "Harrison's Principles of Internal Medicine, 22nd ed., Ch. 453",
+      "locator": "p. 3562",
+      "outcome": "CONTRADICTED",
+      "changedAt": "2026-12-12T23:45:00+02:00"
+    }
   },
   {
     "id": "pq-417d77300893b958",
