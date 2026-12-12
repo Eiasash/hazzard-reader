@@ -258808,7 +258808,7 @@
       1
     ],
     "t": "Hazzard",
-    "explanation": "Across the healthy lifespan, total cardiomyocyte number can decline by up to 50% because aging-related oxidative stress and mitochondrial damage trigger cell death (necrosis, apoptosis, and autophagy) faster than resident or bone marrow stem cells can repopulate the myocardium. **As total myocyte count falls with normal aging, the surviving cardiomyocytes enlarge in response to rising afterload and become markedly more heterogeneous in size.** Importantly, the largest hypertrophied myocytes are the most vulnerable to ischemic and mechanical stress rather than more resilient.\n\n**A. Uniform shrinkage lowering oxygen demand.** Remaining cardiomyocytes undergo hypertrophy rather than atrophy with aging as they compensate for lost cells and increased arterial afterload. Cell size also becomes more variable rather than uniform.\n**B. Enlargement with greater size heterogeneity.** Surviving myocytes increase in size to maintain contractile mass while stem-cell renewal fails to keep pace with cell loss, producing wide cell-to-cell size heterogeneity. The largest myocytes are also the most susceptible to cellular stress.\n**C. Uniform enlargement with lower vulnerability.** Both halves of this statement are wrong: age-related hypertrophy yields highly variable rather than uniform myocyte sizes, and the largest hypertrophied cells show greater vulnerability to stress, not reduced vulnerability.\n**D. Unchanged size with stem-cell restoration.** Although the heart retains some stem-cell turnover, age-related myocyte loss outpaces repopulation so total cell number falls by up to half while remaining myocytes enlarge.\n\nTrap: Compensatory hypertrophy sounds protective and uniform, making it easy to miss that aging myocytes grow markedly uneven in size and more vulnerable to stress.\n\nReference · Hazzard 8e, Ch. 73, p. 1116.",
+    "explanation": "**The total number of cardiomyocytes may fall by 50% across the lifespan because loss outpaces repopulation; the remaining myocytes increase in size and are much more variable in size, and the largest cells are the most vulnerable to stress.**\n\n**A. Shrink uniformly.** Surviving myocytes enlarge.\n**B. Enlarge and vary.** This is the change.\n**C. Enlarge uniformly, less vulnerable.** Size varies more, and the largest cells are the most vulnerable.\n**D. Unchanged with full renewal.** Loss exceeds the heart's ability to repopulate.\n\nReference · Hazzard 8e, p. 1116.",
     "ref": "Hazzard 8e Ch 73 · p1116",
     "images": [],
     "topic": 17,
@@ -258823,34 +258823,34 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Uniform shrinkage lowering oxygen demand.** Remaining cardiomyocytes undergo hypertrophy rather than atrophy with aging as they compensate for lost cells and increased arterial afterload. Cell size also becomes more variable rather than uniform."
+          "body": ". Shrink uniformly.** Surviving myocytes enlarge."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Enlargement with greater size heterogeneity.** Surviving myocytes increase in size to maintain contractile mass while stem-cell renewal fails to keep pace with cell loss, producing wide cell-to-cell size heterogeneity. The largest myocytes are also the most susceptible to cellular stress."
+          "body": ". Enlarge and vary.** This is the change."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Uniform enlargement with lower vulnerability.** Both halves of this statement are wrong: age-related hypertrophy yields highly variable rather than uniform myocyte sizes, and the largest hypertrophied cells show greater vulnerability to stress, not reduced vulnerability."
+          "body": ". Enlarge uniformly, less vulnerable.** Size varies more, and the largest cells are the most vulnerable."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Unchanged size with stem-cell restoration.** Although the heart retains some stem-cell turnover, age-related myocyte loss outpaces repopulation so total cell number falls by up to half while remaining myocytes enlarge."
+          "body": ". Unchanged with full renewal.** Loss exceeds the heart's ability to repopulate."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "Across the healthy lifespan, total cardiomyocyte number can decline by up to 50% because aging-related oxidative stress and mitochondrial damage trigger cell death (necrosis, apoptosis, and autophagy) faster than resident or bone marrow stem cells can repopulate the myocardium. **As total myocyte count falls with normal aging, the surviving cardiomyocytes enlarge in response to rising afterload and become markedly more heterogeneous in size.** Importantly, the largest hypertrophied myocytes are the most vulnerable to ischemic and mechanical stress rather than more resilient.\n"
+        "text": "**The total number of cardiomyocytes may fall by 50% across the lifespan because loss outpaces repopulation; the remaining myocytes increase in size and are much more variable in size, and the largest cells are the most vulnerable to stress.**\n"
       },
       {
         "options": [
@@ -258873,17 +258873,17 @@
         ]
       },
       {
-        "text": "\nTrap: Compensatory hypertrophy sounds protective and uniform, making it easy to miss that aging myocytes grow markedly uneven in size and more vulnerable to stress.\n\nReference · Hazzard 8e, Ch. 73, p. 1116."
+        "text": "\nReference · Hazzard 8e, p. 1116."
       }
     ],
     "content_changed": true,
     "sourceChecked": {
-      "release": "v354",
-      "route": "audit",
+      "release": "v670",
+      "route": "source-review",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed.",
       "locator": "p. 1116",
       "outcome": "VERIFIED",
-      "changedAt": "2026-11-29T18:00:00Z"
+      "changedAt": "2026-12-12T23:05:49+02:00"
     }
   },
   {
@@ -258902,7 +258902,7 @@
       1
     ],
     "t": "Hazzard",
-    "explanation": "**Ventricular wall thickness often increases modestly with age.** A disproportionate bulge at the base of the septum is called a sigmoid septum.\n\n**A. Focal basal thinning mimicking infarction.** A sigmoid septum is characterized by disproportionate thickening of the basal ventricular septum, not myocardial thinning. Focal wall thinning and akinesis instead suggest prior myocardial infarction.\n**B. Resemblance to hypertrophic cardiomyopathy.** Focal basal thickening can mimic asymmetric septal hypertrophy on echocardiography. Consider chronic hypertension and the rest of the structural findings before diagnosing cardiomyopathy.\n**C. Diffuse septal thinning impairing ejection fraction.** Neither a sigmoid septum nor healthy cardiac aging causes diffuse septal thinning, and resting left ventricular ejection fraction is preserved in normal aging.\n**D. Symmetric thickening separating aging from hypertension.** A sigmoid septum is disproportionate (asymmetric) at the basal septum rather than symmetric, and it may actually reflect underlying hypertension rather than distinguishing intrinsic aging from hypertensive heart disease.\n\nTrap: Because the term 'senile septum' implies benign normal aging, clinicians can overlook both its echocardiographic resemblance to hypertrophic cardiomyopathy and its overlap with chronic hypertension.\n\nReference · Hazzard 8e, Ch. 73, p. 1119.",
+    "explanation": "**A frequent finding in people without heart disease is mild disproportionate thickening of the basal ventricular septum, called the sigmoid or senile septum, which can confound the diagnosis of hypertrophic cardiomyopathy; it may reflect hypertension rather than aging.**\n\n**A. Thinning mimics infarction.** The septum thickens.\n**B. Basal thickening confounds HCM.** This is the problem.\n**C. Diffuse thinning hampers EF.** The change is focal basal thickening.\n**D. Symmetric thickening marks aging.** It is disproportionate and may reflect hypertension.\n\nReference · Hazzard 8e, p. 1119.",
     "ref": "Hazzard 8e Ch 73 · p1119",
     "images": [],
     "topic": 17,
@@ -258913,46 +258913,46 @@
     "source": "drill",
     "drillNumber": 7,
     "sourceChecked": {
-      "release": "v354",
-      "route": "audit",
+      "release": "v670",
+      "route": "source-review",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed.",
       "locator": "p. 1119",
       "outcome": "VERIFIED",
-      "changedAt": "2026-11-29T18:00:00Z"
+      "changedAt": "2026-12-12T23:05:49+02:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Focal basal thinning mimicking infarction.** A sigmoid septum is characterized by disproportionate thickening of the basal ventricular septum, not myocardial thinning. Focal wall thinning and akinesis instead suggest prior myocardial infarction."
+          "body": ". Thinning mimics infarction.** The septum thickens."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Resemblance to hypertrophic cardiomyopathy.** Focal basal thickening can mimic asymmetric septal hypertrophy on echocardiography. Consider chronic hypertension and the rest of the structural findings before diagnosing cardiomyopathy."
+          "body": ". Basal thickening confounds HCM.** This is the problem."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Diffuse septal thinning impairing ejection fraction.** Neither a sigmoid septum nor healthy cardiac aging causes diffuse septal thinning, and resting left ventricular ejection fraction is preserved in normal aging."
+          "body": ". Diffuse thinning hampers EF.** The change is focal basal thickening."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Symmetric thickening separating aging from hypertension.** A sigmoid septum is disproportionate (asymmetric) at the basal septum rather than symmetric, and it may actually reflect underlying hypertension rather than distinguishing intrinsic aging from hypertensive heart disease."
+          "body": ". Symmetric thickening marks aging.** It is disproportionate and may reflect hypertension."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Ventricular wall thickness often increases modestly with age.** A disproportionate bulge at the base of the septum is called a sigmoid septum.\n"
+        "text": "**A frequent finding in people without heart disease is mild disproportionate thickening of the basal ventricular septum, called the sigmoid or senile septum, which can confound the diagnosis of hypertrophic cardiomyopathy; it may reflect hypertension rather than aging.**\n"
       },
       {
         "options": [
@@ -258975,7 +258975,7 @@
         ]
       },
       {
-        "text": "\nTrap: Because the term 'senile septum' implies benign normal aging, clinicians can overlook both its echocardiographic resemblance to hypertrophic cardiomyopathy and its overlap with chronic hypertension.\n\nReference · Hazzard 8e, Ch. 73, p. 1119."
+        "text": "\nReference · Hazzard 8e, p. 1119."
       }
     ],
     "content_changed": true
@@ -258996,7 +258996,7 @@
       1
     ],
     "t": "Hazzard",
-    "explanation": "**Aortic valve sclerosis causes leaflet thickening without significant obstruction yet raises cardiovascular mortality risk.** Sclerosis shows focal dystrophic calcification while keeping transaortic flow velocities nonobstructive. Although linked to atherosclerotic risk factors, statins do not halt calcific progression toward aortic stenosis.\n\n**A. Significant obstruction responding to statins.** Aortic sclerosis lacks significant outflow obstruction, and statins never slow valve calcification.\n**B. Thickening without obstruction raising mortality.** Aortic sclerosis thickens valve leaflets without hemodynamic obstruction while independently increasing cardiovascular mortality (p. 1119).\n**C. Benign thickening with neutral mortality.** Aortic sclerosis independently increases cardiovascular mortality by roughly half. Calling valve sclerosis completely benign overlooks excess vascular risk.\n**D. Calcification defined as aortic stenosis.** Aortic sclerosis has leaflet calcification without clinically significant stenosis or obstruction.\n\nTrap: Normal outflow gradients feel reassuring, yet aortic sclerosis still predicts higher cardiovascular mortality.",
+    "explanation": "**Aortic valve sclerosis is valve thickening without significant hemodynamic dysfunction; found in 26% in CHS, it is independently associated with a 1.5-fold higher risk of cardiovascular mortality, questioning whether it is a normal age change.** Statins have not modified progression to stenosis.\n\n**A. Obstruction responsive to statins.** There is no significant obstruction, and statins have not changed its course.\n**B. No obstruction, higher risk.** This characterizes it.\n**C. Benign, no mortality link.** It carries higher cardiovascular mortality.\n**D. Defined by stenosis.** Sclerosis lacks significant obstruction.\n\nReference · Hazzard 8e, p. 1119.",
     "ref": "Hazzard 8e Ch 73 · p1119",
     "images": [],
     "topic": 17,
@@ -259011,34 +259011,34 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Significant obstruction responding to statins.** Aortic sclerosis lacks significant outflow obstruction, and statins never slow valve calcification."
+          "body": ". Obstruction responsive to statins.** There is no significant obstruction, and statins have not changed its course."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Thickening without obstruction raising mortality.** Aortic sclerosis thickens valve leaflets without hemodynamic obstruction while independently increasing cardiovascular mortality (p. 1119)."
+          "body": ". No obstruction, higher risk.** This characterizes it."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Benign thickening with neutral mortality.** Aortic sclerosis independently increases cardiovascular mortality by roughly half. Calling valve sclerosis completely benign overlooks excess vascular risk."
+          "body": ". Benign, no mortality link.** It carries higher cardiovascular mortality."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Calcification defined as aortic stenosis.** Aortic sclerosis has leaflet calcification without clinically significant stenosis or obstruction."
+          "body": ". Defined by stenosis.** Sclerosis lacks significant obstruction."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Aortic valve sclerosis causes leaflet thickening without significant obstruction yet raises cardiovascular mortality risk.** Sclerosis shows focal dystrophic calcification while keeping transaortic flow velocities nonobstructive. Although linked to atherosclerotic risk factors, statins do not halt calcific progression toward aortic stenosis.\n"
+        "text": "**Aortic valve sclerosis is valve thickening without significant hemodynamic dysfunction; found in 26% in CHS, it is independently associated with a 1.5-fold higher risk of cardiovascular mortality, questioning whether it is a normal age change.** Statins have not modified progression to stenosis.\n"
       },
       {
         "options": [
@@ -259061,17 +259061,17 @@
         ]
       },
       {
-        "text": "\nTrap: Normal outflow gradients feel reassuring, yet aortic sclerosis still predicts higher cardiovascular mortality."
+        "text": "\nReference · Hazzard 8e, p. 1119."
       }
     ],
     "content_changed": true,
     "sourceChecked": {
-      "release": "v354",
-      "route": "audit",
+      "release": "v670",
+      "route": "source-review",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed.",
       "locator": "p. 1119",
       "outcome": "VERIFIED",
-      "changedAt": "2026-11-29T18:00:00Z"
+      "changedAt": "2026-12-12T23:05:49+02:00"
     }
   },
   {
@@ -259090,7 +259090,7 @@
       0
     ],
     "t": "Hazzard",
-    "explanation": "**Normal aging causes only trivial or mild central valvular regurgitation with age-normal leaflets.** Age-related annular dilation produces asymptomatic leakage in most adults by age 80, especially at the aortic valve. Moderate severity, eccentric jets, or deformed leaflets always indicate structural valve disease.\n\n**A. Trivial or mild central regurgitation.** Age-related annular dilation produces trivial or mild central leakage with normal leaflets (p. 1120).\n**B. Moderate central regurgitation.** Regurgitation exceeding mild severity always indicates pathologic valve or annular disease.\n**C. Mild eccentric regurgitation with abnormal leaflets.** Eccentric jets and deformed leaflets signal intrinsic leaflet pathology regardless of mild volume.\n**D. Moderate eccentric regurgitation with abnormal leaflets.** Moderate severity, eccentric jets, and abnormal leaflets combine three pathologic markers.\n\nTrap: Multivalvular leakage is common with aging, yet moderate or eccentric regurgitation is pathologic.",
+    "explanation": "**By age 80, 90% of healthy people have multivalvular regurgitation; regurgitation from normal aging is always trivial or mild, central, and with normal-for-age leaflets.**\n\n**A. Trivial or mild, central, normal leaflets.** Compatible with aging.\n**B. Moderate central.** Moderate exceeds the age-related degree.\n**C. Eccentric with abnormal leaflets.** Not an aging pattern.\n**D. Moderate eccentric, abnormal leaflets.** Clearly pathologic.\n\nReference · Hazzard 8e, p. 1120.",
     "ref": "Hazzard 8e Ch 73 · p1120",
     "images": [],
     "topic": 17,
@@ -259101,46 +259101,46 @@
     "source": "drill",
     "drillNumber": 9,
     "sourceChecked": {
-      "release": "v354",
-      "route": "audit",
+      "release": "v670",
+      "route": "source-review",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed.",
       "locator": "p. 1120",
       "outcome": "VERIFIED",
-      "changedAt": "2026-11-29T18:00:00Z"
+      "changedAt": "2026-12-12T23:05:49+02:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Trivial or mild central regurgitation.** Age-related annular dilation produces trivial or mild central leakage with normal leaflets (p. 1120)."
+          "body": ". Trivial or mild, central, normal leaflets.** Compatible with aging."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Moderate central regurgitation.** Regurgitation exceeding mild severity always indicates pathologic valve or annular disease."
+          "body": ". Moderate central.** Moderate exceeds the age-related degree."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Mild eccentric regurgitation with abnormal leaflets.** Eccentric jets and deformed leaflets signal intrinsic leaflet pathology regardless of mild volume."
+          "body": ". Eccentric with abnormal leaflets.** Not an aging pattern."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Moderate eccentric regurgitation with abnormal leaflets.** Moderate severity, eccentric jets, and abnormal leaflets combine three pathologic markers."
+          "body": ". Moderate eccentric, abnormal leaflets.** Clearly pathologic."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Normal aging causes only trivial or mild central valvular regurgitation with age-normal leaflets.** Age-related annular dilation produces asymptomatic leakage in most adults by age 80, especially at the aortic valve. Moderate severity, eccentric jets, or deformed leaflets always indicate structural valve disease.\n"
+        "text": "**By age 80, 90% of healthy people have multivalvular regurgitation; regurgitation from normal aging is always trivial or mild, central, and with normal-for-age leaflets.**\n"
       },
       {
         "options": [
@@ -259163,7 +259163,7 @@
         ]
       },
       {
-        "text": "\nTrap: Multivalvular leakage is common with aging, yet moderate or eccentric regurgitation is pathologic."
+        "text": "\nReference · Hazzard 8e, p. 1120."
       }
     ],
     "content_changed": true
@@ -259184,7 +259184,7 @@
       1
     ],
     "t": "Hazzard",
-    "explanation": "**A thin, hypermobile atrial septum contradicts normal aging and requires evaluation for interatrial shunts.** Normal aging thickens and stiffens the interatrial septum through fatty infiltration and fibrosis, reducing mobility. Clinicians should perform color Doppler and agitated saline contrast to check for aneurysm, PFO, or ASD.\n\n**A. Expected aging with increased mobility.** Normal aging thickens and stiffens the atrial septum, reducing respiratory motion.\n**B. Abnormal finding requiring shunt evaluation.** A thin, hypermobile septum warrants evaluation for atrial septal aneurysm, PFO, or ASD (p. 1120).\n**C. Expected aging from fatty thinning.** Fatty infiltration and fibrosis thicken rather than thin the aging septum.\n**D. Lipomatous hypertrophy thinning the septum.** Lipomatous hypertrophy causes marked fatty thickening of the septum, not thinning.\n\nTrap: Normal aging stiffens the septum, making a thin hypermobile septum clearly abnormal.",
+    "explanation": "**With age the atrial septum thickens and stiffens through fatty infiltration and fibrosis and moves less with respiration; a thin, hypermobile septum in an older person suggests an atrial septal aneurysm, often with fenestrations.** Lipomatous hypertrophy is an exaggerated thickening.\n\n**A. Expected, mobility increases.** Mobility decreases with age.\n**B. Abnormal; evaluate for aneurysm or shunt.** This is the interpretation.\n**C. Expected, fat thins it.** Fatty infiltration thickens the septum.\n**D. Abnormal, lipomatous thinning.** Lipomatous hypertrophy thickens it.\n\nReference · Hazzard 8e, p. 1120.",
     "ref": "Hazzard 8e Ch 73 · p1120",
     "images": [],
     "topic": 17,
@@ -259199,34 +259199,34 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Expected aging with increased mobility.** Normal aging thickens and stiffens the atrial septum, reducing respiratory motion."
+          "body": ". Expected, mobility increases.** Mobility decreases with age."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Abnormal finding requiring shunt evaluation.** A thin, hypermobile septum warrants evaluation for atrial septal aneurysm, PFO, or ASD (p. 1120)."
+          "body": ". Abnormal; evaluate for aneurysm or shunt.** This is the interpretation."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Expected aging from fatty thinning.** Fatty infiltration and fibrosis thicken rather than thin the aging septum."
+          "body": ". Expected, fat thins it.** Fatty infiltration thickens the septum."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Lipomatous hypertrophy thinning the septum.** Lipomatous hypertrophy causes marked fatty thickening of the septum, not thinning."
+          "body": ". Abnormal, lipomatous thinning.** Lipomatous hypertrophy thickens it."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**A thin, hypermobile atrial septum contradicts normal aging and requires evaluation for interatrial shunts.** Normal aging thickens and stiffens the interatrial septum through fatty infiltration and fibrosis, reducing mobility. Clinicians should perform color Doppler and agitated saline contrast to check for aneurysm, PFO, or ASD.\n"
+        "text": "**With age the atrial septum thickens and stiffens through fatty infiltration and fibrosis and moves less with respiration; a thin, hypermobile septum in an older person suggests an atrial septal aneurysm, often with fenestrations.** Lipomatous hypertrophy is an exaggerated thickening.\n"
       },
       {
         "options": [
@@ -259249,17 +259249,17 @@
         ]
       },
       {
-        "text": "\nTrap: Normal aging stiffens the septum, making a thin hypermobile septum clearly abnormal."
+        "text": "\nReference · Hazzard 8e, p. 1120."
       }
     ],
     "content_changed": true,
     "sourceChecked": {
-      "release": "v366",
-      "route": "full-treatment-r2",
+      "release": "v670",
+      "route": "source-review",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed.",
       "locator": "p. 1120",
       "outcome": "VERIFIED",
-      "changedAt": "2026-11-30T02:30:00+00:00"
+      "changedAt": "2026-12-12T23:05:49+02:00"
     }
   },
   {
@@ -259278,7 +259278,7 @@
       3
     ],
     "t": "Hazzard",
-    "explanation": "**Elevated pulse-wave velocity returns reflected waves before valve closure, raising afterload and pulse pressure.** Arterial stiffening doubles pulse-wave velocity across adulthood, shifting wave reflection from diastole into late systole. Early systolic wave return boosts systolic pressure, lowers diastolic pressure, and impairs coronary perfusion.\n\n**A. Diastolic return boosting perfusion.** Diastolic wave return after valve closure characterizes young, compliant arteries with low pulse-wave velocity.\n**B. Later return narrowing pulse pressure.** Elevated pulse-wave velocity accelerates reflected waves into late systole, widening rather than narrowing pulse pressure.\n**C. Early return lowering afterload.** Waves returning against an open aortic valve increase left ventricular afterload and impair coronary perfusion.\n**D. Early return raising afterload.** Early systolic wave return augments systolic pressure and afterload while losing diastolic augmentation (pp. 1130–1131).\n\nTrap: Stiff aging arteries shift reflected pressure waves from diastole into late systole.",
+    "explanation": "**With arterial stiffening, pulse-wave velocity rises and reflected waves return before aortic valve closure, raising LV afterload and systolic pressure, lowering diastolic pressure and widening pulse pressure, with relative coronary hypoperfusion.** In youth they return after closure, supporting diastolic pressure.\n\n**A. After closure, better perfusion.** This is the young pattern.\n**B. Later, lower systolic pressure.** Systolic pressure rises.\n**C. Before closure, lower afterload.** Afterload rises and coronary perfusion falls.\n**D. Before closure, higher afterload, wider pulse pressure.** This is the aging pattern.\n\nReference · Hazzard 8e, pp. 1130–1131.",
     "ref": "Hazzard 8e Ch 73 · pp1130–1131",
     "images": [],
     "topic": 17,
@@ -259293,34 +259293,34 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Diastolic return boosting perfusion.** Diastolic wave return after valve closure characterizes young, compliant arteries with low pulse-wave velocity."
+          "body": ". After closure, better perfusion.** This is the young pattern."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Later return narrowing pulse pressure.** Elevated pulse-wave velocity accelerates reflected waves into late systole, widening rather than narrowing pulse pressure."
+          "body": ". Later, lower systolic pressure.** Systolic pressure rises."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Early return lowering afterload.** Waves returning against an open aortic valve increase left ventricular afterload and impair coronary perfusion."
+          "body": ". Before closure, lower afterload.** Afterload rises and coronary perfusion falls."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Early return raising afterload.** Early systolic wave return augments systolic pressure and afterload while losing diastolic augmentation (pp. 1130–1131)."
+          "body": ". Before closure, higher afterload, wider pulse pressure.** This is the aging pattern."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Elevated pulse-wave velocity returns reflected waves before valve closure, raising afterload and pulse pressure.** Arterial stiffening doubles pulse-wave velocity across adulthood, shifting wave reflection from diastole into late systole. Early systolic wave return boosts systolic pressure, lowers diastolic pressure, and impairs coronary perfusion.\n"
+        "text": "**With arterial stiffening, pulse-wave velocity rises and reflected waves return before aortic valve closure, raising LV afterload and systolic pressure, lowering diastolic pressure and widening pulse pressure, with relative coronary hypoperfusion.** In youth they return after closure, supporting diastolic pressure.\n"
       },
       {
         "options": [
@@ -259343,16 +259343,16 @@
         ]
       },
       {
-        "text": "\nTrap: Stiff aging arteries shift reflected pressure waves from diastole into late systole."
+        "text": "\nReference · Hazzard 8e, pp. 1130–1131."
       }
     ],
     "sourceChecked": {
-      "release": "v354",
-      "route": "audit",
+      "release": "v670",
+      "route": "source-review",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed.",
-      "locator": "pp. 1130–1131",
+      "locator": "p. 1131",
       "outcome": "VERIFIED",
-      "changedAt": "2026-11-29T18:00:00Z"
+      "changedAt": "2026-12-12T23:05:49+02:00"
     },
     "content_changed": true
   },
