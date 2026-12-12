@@ -498,6 +498,12 @@ window.HazzardMCQView = function({chapter,viewport,readerScroll,onShow,onNotes,o
         const link=HazzardEvidence.linkifyReferenceParagraph(line,targets.refLinkHref);
         if(link)shown.add(link.href);
       }
+      // A page the line already prints (alone or inside a printed range) is not added again as a link of its own.
+      const printed=[...line.textContent.matchAll(PAGE_LIST)].flatMap(list=>[...list[1].matchAll(/(\d+)(?:\s*[–—−-]\s*(\d+))?/g)].map(item=>{
+        let first=Number(item[1]),last=item[2]?Number(item[2]):first;
+        if(last<first)last=Number(item[1].slice(0,item[1].length-item[2].length)+item[2]);
+        return [first,last];
+      }));
       const extra=document.createElement('span');
       const he=section?.lang==='he';
       extra.className='mcq-ref-links';extra.dataset.readerMetadata='ref-links';extra.dir=he?'rtl':'ltr';extra.lang=he?'he':'en';
@@ -506,10 +512,11 @@ window.HazzardMCQView = function({chapter,viewport,readerScroll,onShow,onNotes,o
         shown.add(same(href));
         const link=document.createElement('a');
         const pageLabel=page&&!/^(?:#book-(?:table|figure)|#table-|#figure-)/i.test(new URL(href,location.href).hash);
+        if(pageLabel&&printed.some(([first,last])=>first<=Number(page)&&Number(page)<=last))return;
         link.href=href;link.textContent=pageLabel?'p. '+page:sourceLinkLabel(label.replace(/^Teaching passage\s*·\s*/i,''),he);
         if(pageLabel){link.dir='ltr';link.lang='en';}
         link.setAttribute('data-standalone-link','');
-        extra.append(extra.childNodes.length?' · ':' ',link);
+        extra.append(' · ',link);
       };
       add(targets.readHref,targets.readLabel,targets.readPage);
       for(const l of targets.extraReadLinks||[])add(l.href,l.label,l.page);
