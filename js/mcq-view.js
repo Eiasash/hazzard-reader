@@ -12,7 +12,7 @@ window.HazzardMCQView = function({chapter,viewport,readerScroll,onShow,onNotes,o
     readPaper,readPracticePlace,readSaved,savedQuestions,savedOn,readSettings,readStore,readSystem,rememberPractice,
     removeLog,retired,revealAnswerMark,revisionButtons,revisionStatus,rich,rollbackAnswer,savedContent,
     sessionURL,shuffle,shuffledBank,sourceLabel,sourceLinkLabel,sourceTitle,standoutHidden,stemHTML,
-    summaryPassage,testAnswerCount,testEligible,CURSORS_KEY,todaySession,resetReviewBatch,dailyReviewBatch,todayQuestions,drawTodayNew,drawTodayReviews,publishTodayProgress,topicChoicesOf,topicName,validLog,validTestLength,
+    summaryPassage,testAnswerCount,testEligible,CURSORS_KEY,todaySession,resetReviewBatch,dailyReviewBatch,todayQuestions,drawTodayNew,drawTodayReviews,nextPool,drawNext,NEXT_SIZE,publishTodayProgress,topicChoicesOf,topicName,validLog,validTestLength,
     validView,writeCursor
   }=dependencies;
     // The outgoing reader already saved its position. Layout and focus during a reload
@@ -70,7 +70,13 @@ window.HazzardMCQView = function({chapter,viewport,readerScroll,onShow,onNotes,o
     const todayNewAnswers=new Map();
     // Shared grades determine what can still be answered. Only attempts made in this session recommend a card.
     const todayMisses=new Map();
-    function reconcileTodayAnswers(getAnswer,daily=todayQuestions(items,reviewBatch,bonusMode?null:todaySession())){
+    function reconcileTodayAnswers(getAnswer,daily){
+      // A Next questions set keeps the questions it was drawn with; an answer given to one of them is its answer.
+      if(reviewBatch.next){
+        reviewBatch.answers=Object.fromEntries(reviewBatch.ids.map(id=>[id,reviewBatch.answers[id]?.checked?reviewBatch.answers[id]:getAnswer(id)]).filter(([,answer])=>answer?.checked));
+        return;
+      }
+      daily??=todayQuestions(items,reviewBatch,bonusMode?null:todaySession());
       const allowed=new Set(daily.candidates.map(q=>currentId(q.id)));
       const pending=todayNewIds.filter(id=>allowed.has(id)&&!daily.ownedNew.has(id)).slice(0,daily.quota);
       const seen=new Set([...daily.ownedNew,...pending]);
@@ -670,7 +676,8 @@ window.HazzardMCQView = function({chapter,viewport,readerScroll,onShow,onNotes,o
       const savedRun=todayMode&&!bonusMode?todaySession():null;
       const restarted=savedRun?.run&&savedRun.run!==todayRun?.run;
       if(restarted)restoreTodayRun(savedRun);
-      if(reviewMode&&items.length&&!todayRun){try{reviewBatch=todayMode&&!bonusMode?dailyReviewBatch(items):HazzardReview.todayBatch(items,officialReview);}catch{storageError='Review queue could not be read.';}}
+      // A Bonus-route set (Next questions, Overdue reviews) lives in its history entry: a sync keeps it.
+      if(reviewMode&&items.length&&!todayRun&&!bonusMode){try{reviewBatch=todayMode?dailyReviewBatch(items):HazzardReview.todayBatch(items,officialReview);}catch{storageError='Review queue could not be read.';}}
       let flagsError='';try{systemPrefs=readSystem();}catch{flagsError='Source choices could not be read. Existing data has not been overwritten.';}
       try{const saved=mockMode?readPaper():readStore();if(mockMode){if(saved&&!paperPending){const wasLoaded=loaded&&!!paper;paper=saved.paper;settings=saved.settings;if(paper&&!wasLoaded)position=paper.position;}else if(paper&&!loaded)position=paper.position;if(settings.timing||timedRun())mockTiming=settings.timing==='timed'||!settings.timing&&timedRun()?'timed':'untimed';}else{answers.clear();for(const [id,a]of Object.entries(saved.answers))answers.set(id,a)}storageError='';}
       catch{storageError='Saved answers could not be read. Existing data has not been overwritten.';}
@@ -849,6 +856,12 @@ window.HazzardMCQView = function({chapter,viewport,readerScroll,onShow,onNotes,o
       const index=list.findIndex(q=>remaining.has(q.id));
       return index<0?list.length:index;
     }
+    // Next questions on a finish card: the set still open (it continues), else the size of a new draw.
+    function nextSetSize(){
+      const open=!bonusMode||overdueMode?resumeTodayBonus?.(true):null;
+      const left=open?open.ids.filter(id=>!open.answers[id]?.checked&&!(open.next&&answers.get(currentId(id))?.checked)).length:0;
+      return left?{count:left,open:true}:{count:Math.min(NEXT_SIZE,nextPool(items).length),open:false};
+    }
     function rememberReviewPosition(index){
        if(todayMode&&!bonusMode)return;
        reviewBatch.position=Math.max(0,index);rememberReviewBatch();
@@ -940,7 +953,7 @@ window.HazzardMCQView = function({chapter,viewport,readerScroll,onShow,onNotes,o
     }
     function collectionName(){
       if(conceptsMode||conceptCardId)return 'Weak spots';
-       if(todayMode)return overdueMode?'Overdue reviews':bonusMode?'Bonus practice':'Today';
+       if(todayMode)return overdueMode?'Overdue reviews':bonusMode?'Next questions':'Today';
       if(listTab||savedView)return 'Saved questions';
       if(missedOnly)return 'Missed questions';
        if(savedOnly)return 'Saved questions';
@@ -1258,10 +1271,14 @@ window.HazzardMCQView = function({chapter,viewport,readerScroll,onShow,onNotes,o
       if(fixedPractice&&!listTab&&!conceptsMode&&!conceptCardId&&(!q&&(reviewMode||list.length))){
         syncCompanionMetadata(null);
         const moreDue=reviewMode&&list.length?(officialReview?HazzardReview.officialDue(items):HazzardReview.catalogDue(items)).length:0;
-         // The next steps sit in one row under the score: Bonus practice (the main action), Review mistakes, then on
-         // Today's card Read saved topics and Flashcards; the saved-topic rows and the Missed list follow.
+         // The next steps sit in one row under the score: Next questions on Today's cards (Review more on a review
+         // queue) as the main action, Review mistakes, then on Today's card Read saved topics and Flashcards; the
+         // saved-topic rows and the Missed list follow.
          const savedToday=todayMode?savedOn():[];
-         const moreBtn=moreDue>0?'<button type="button" class="primary" data-mcq="review-more">'+(todayMode?'Bonus practice':'Review more')+' ('+Math.min(HazzardReview.dailySize(),moreDue)+')</button>':'';
+         const next=todayMode?nextSetSize():null;
+         const moreBtn=todayMode?(next.count>0?'<button type="button" class="primary" data-mcq="review-more">Next questions ('+next.count+')</button>':''):
+           moreDue>0?'<button type="button" class="primary" data-mcq="review-more">Review more ('+Math.min(HazzardReview.dailySize(),moreDue)+')</button>':'';
+         const leftNote=next&&!next.open&&next.count<NEXT_SIZE?'<p class="meta">'+(next.count?'Only '+next.count+' new '+(next.count===1?'question':'questions')+' left.':'No new questions left.')+'</p>':'';
          let nextNote='',mistakesBtn='';
         if(reviewMode&&moreDue===0){
           const nextDue=HazzardReview.nextDueDate(items,officialReview);
@@ -1277,7 +1294,7 @@ window.HazzardMCQView = function({chapter,viewport,readerScroll,onShow,onNotes,o
         if(missed.length){
           mistakesBtn='<button type="button"'+(!moreBtn?' class="primary"':'')+' data-mcq="review-todays-mistakes">Review mistakes ('+missed.length+')</button>';
         }
-         const emptyHeading=todayMode?(overdueMode?'Overdue reviews cleared':bonusMode?'Bonus practice complete':'Today questions complete'):weakTopic?'Weak spots practice complete':!list.length?'Nothing due today':reviewMode?'Review complete':'Questions complete';
+         const emptyHeading=todayMode?(overdueMode?'Overdue reviews cleared':bonusMode?'Next questions complete':'Today questions complete'):weakTopic?'Weak spots practice complete':!list.length?'Nothing due today':reviewMode?'Review complete':'Questions complete';
          const score=scored.length?'<p class="mcq-score-value">'+(scored.length-missed.length)+' / '+scored.length+' right first time</p>':'';
          const misses=missed.length?'<h3 class="practice-missed-heading">Missed</h3><ul class="practice-missed-list" aria-label="Questions missed"></ul>':'';
          // Prev stays where it always is: the Prev/Next bar.
@@ -1285,7 +1302,7 @@ window.HazzardMCQView = function({chapter,viewport,readerScroll,onShow,onNotes,o
          const readBtn=savedToday.length?'<a class="saved-reading-open" hidden></a>':'';
          const flashcards=todayMode?'<a class="today-flashcards" hidden href="?tab=flashcards&amp;order=due&amp;daily=1">Flashcards</a>':'';
          const reading=savedToday.length?'<h3 class="saved-reading-heading">Read the topics you saved today</h3><div class="practice-result-actions saved-reading" aria-label="Topics saved today"><p class="meta" role="status">Loading…</p></div>':'';
-         content.innerHTML='<div class="practice-result'+(todayMode?' today-complete':'')+'"><h2>'+emptyHeading+'</h2>'+score+nextNote+'<div class="practice-result-actions finish-actions">'+moreBtn+mistakesBtn+readBtn+flashcards+'</div>'+reading+misses+'</div>'+bar;
+         content.innerHTML='<div class="practice-result'+(todayMode?' today-complete':'')+'"><h2>'+emptyHeading+'</h2>'+score+nextNote+'<div class="practice-result-actions finish-actions">'+moreBtn+mistakesBtn+readBtn+flashcards+'</div>'+leftNote+reading+misses+'</div>'+bar;
          const missList=content.querySelector('.practice-missed-list');
          if(missList){
            const showMisses=()=>{
@@ -1572,15 +1589,19 @@ window.HazzardMCQView = function({chapter,viewport,readerScroll,onShow,onNotes,o
           items=[...new Map([...all.filter(q=>ids.has(q.id)||drillTier(q)&&String(q.chapter)===chapter),...items.filter(q=>q.kind==='practice'&&(!q.sourceChecked||String(q.chapter)===chapter))].map(q=>[q.id,q])).values()];
         }
         if(reviewMode){
-           reviewBatch=todayMode&&!bonusMode?dailyReviewBatch(items):HazzardReview.todayBatch(items,officialReview);
+           // Today and Next questions draw new questions by topic (the weak half, then fewest answered topics).
+           if(todayMode&&!overdueMode){await HazzardLoadScript('js/stats.js');todayTopicData=await HazzardStats.files();}
            if(bonusMode){
+             // The set open in this entry continues (a Bonus set from before Next questions included); otherwise
+             // Overdue reviews takes every overdue review and Next questions draws a new set.
              const saved=history.state?.bonusBatch;
-             reviewBatch=overdueMode?(saved?.day===HazzardReview.day()&&saved.overdue?saved:HazzardReview.overdueBatch(items)):
-               saved?.day===HazzardReview.day()&&!saved.overdue?saved:{...(reviewBatch.extra?reviewBatch:HazzardReview.nextBatch(items,officialReview)),extra:true};
-           }
+             try{
+               reviewBatch=overdueMode?(saved?.day===HazzardReview.day()&&saved.overdue?saved:HazzardReview.overdueBatch(items)):
+                 saved?.day===HazzardReview.day()&&!saved.overdue?saved:drawNext(items,todayTopicData);
+             }catch(error){storageError=error.message;reviewBatch={scope:'today',day:HazzardReview.day(),ids:[],position:0,answers:{},extra:true,next:true};}
+           }else reviewBatch=todayMode?dailyReviewBatch(items):HazzardReview.todayBatch(items,officialReview);
           if(!todayMode)HazzardReview.rememberToday(reviewBatch);
           if(todayMode){
-            if(!bonusMode){await HazzardLoadScript('js/stats.js');todayTopicData=await HazzardStats.files();}
             const today=HazzardReview.day();
              const entry=history.state?.todaySession;
              const savedToday=bonusMode?(entry?.day===today?entry:null):todaySession(entry,today);
@@ -1908,9 +1929,10 @@ window.HazzardMCQView = function({chapter,viewport,readerScroll,onShow,onNotes,o
       }
        if(action==='review-more'&&reviewMode){
          flushErrorRule();pinnedQuestionId=null;crossed.clear();
-         if(todayMode&&!bonusMode){if(!resumeTodayBonus?.())HazzardRouter.go('?chapter=bank&review=1&today=1&bonus=1');return;}
-         reviewBatch=HazzardReview.nextBatch(items,officialReview);
-         if(bonusMode)reviewBatch.extra=true;
+         // Next questions from Today or Overdue reviews: the set still open continues, else a new one opens.
+         if(todayMode&&(!bonusMode||overdueMode)){if(!(nextSetSize().open&&resumeTodayBonus?.()))HazzardRouter.go('?chapter=bank&review=1&today=1&bonus=1');return;}
+         try{reviewBatch=todayMode?drawNext(items,todayTopicData):HazzardReview.nextBatch(items,officialReview);}
+         catch(error){storageError=error.message;render();return;}
          rememberReviewBatch();
         position=reviewDisplayPosition();
         render();host.scrollTop=0;
@@ -2119,7 +2141,8 @@ window.HazzardMCQView = function({chapter,viewport,readerScroll,onShow,onNotes,o
           HazzardStorage.setItem(KEY,JSON.stringify(merged));
           if(!persistedAnswer(q.id,nextState))throw Error('Answer not persisted');
           if(!annulledMock){
-            const savedRev=HazzardReview.set(q.id,HazzardReview.result(previousReview,{correct:isCorrect,unsure,review:inBatch}),inBatch?nextState:null);
+            // A Next questions answer is a first answer, scheduled as Today's new ones are.
+            const savedRev=HazzardReview.set(q.id,HazzardReview.result(previousReview,{correct:isCorrect,unsure,review:inBatch&&!reviewBatch.next}),inBatch?nextState:null);
             undo.reviewAt=savedRev.items[q.id].at;
           }else{
             undo.reviewAt=previousReview?.at;
