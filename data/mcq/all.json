@@ -46348,19 +46348,19 @@
     "id": "mcq-e48d382eeccbb00f20db6b06",
     "sourceIndex": 649,
     "kind": "practice",
-    "q": "What is the principal purpose of the EQUiPPED program in emergency-department care for older adults?",
+    "q": "An emergency department wants to reduce potentially inappropriate medicines prescribed to older adults at discharge. Which program is designed for this?",
     "o": [
-      "Improving medication safety through education, feedback, and decision support",
-      "Improving delirium detection through cognitive screening during the waiting period",
-      "Improving physical accessibility through changes to lighting, signs, and furniture",
-      "Improving fall detection through gait and balance assessment before discharge"
+      "EQUiPPED: education, prescriber feedback and decision support",
+      "A waiting-room delirium screening program",
+      "Lighting, signage and furniture changes in the department",
+      "Gait and balance testing before discharge"
     ],
     "c": 0,
     "accepted": [
       0
     ],
     "t": "Hazzard",
-    "explanation": "**EQUiPPED improves ED medication safety using education, prescribing feedback, and decision support.** Guided by the Beers Criteria, the program lowers potentially inappropriate medications prescribed at discharge. Safer discharge prescribing reduces adverse drug events and unplanned return visits.\n\n**A. Medication safety via three pillars.** Education, individual prescribing feedback, and electronic decision support reduce inappropriate discharge medications (pp. 209, 217–218).\n**B. Waiting-room delirium screening programs.** Delirium detection uses validated brief screens like the 4AT or bCAM rather than EQUiPPED.\n**C. Environmental lighting and signage upgrades.** Lighting, signage, and specialized furniture address delirium, orientation, and falls rather than medications.\n**D. Pre-discharge gait and fall testing.** Gait and balance testing evaluates mobility and fall risk rather than medication ordering.\n\nTrap: EQUiPPED targets safer discharge prescribing, not delirium screening or physical remodeling.",
+    "explanation": "**The EQUiPPED protocol combines education with personal provider feedback and electronic clinical decision support to improve medication safety.** Across four VA hospitals it produced a significant and sustained reduction in potentially inappropriate prescribing at 1 year.\n\n**A. EQUiPPED.** Its purpose is safer medication prescribing.\n**B. Delirium screening.** Delirium is screened with brief tools such as the bCAM or 4AT, not EQUiPPED.\n**C. Environment.** Environmental changes target delirium, orientation, comfort and falls.\n**D. Gait testing.** Gait and balance assessment addresses fall risk, not prescribing.\n\nReference · Hazzard 8e, Ch. 15, pp. 217–218.",
     "ref": "Hazzard Ch 15 — EMERGENCY DEPARTMENT CARE",
     "images": [],
     "topic": 39,
@@ -46369,46 +46369,46 @@
     "chapterTitle": "EMERGENCY DEPARTMENT CARE",
     "sourceType": "Hazzard practice",
     "sourceChecked": {
-      "release": "v369",
-      "route": "round5-audit",
-      "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed.",
-      "locator": "pp. 209, 217–218",
+      "release": "v671",
+      "route": "fix70a-book-check",
+      "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 15",
+      "locator": "pp. 217–218",
       "outcome": "VERIFIED",
-      "changedAt": "2026-11-30T07:00:00+00:00"
+      "changedAt": "2026-12-12T22:40:00+02:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Medication safety via three pillars.** Education, individual prescribing feedback, and electronic decision support reduce inappropriate discharge medications (pp. 209, 217–218)."
+          "body": ". EQUiPPED.** Its purpose is safer medication prescribing."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Waiting-room delirium screening programs.** Delirium detection uses validated brief screens like the 4AT or bCAM rather than EQUiPPED."
+          "body": ". Delirium screening.** Delirium is screened with brief tools such as the bCAM or 4AT, not EQUiPPED."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Environmental lighting and signage upgrades.** Lighting, signage, and specialized furniture address delirium, orientation, and falls rather than medications."
+          "body": ". Environment.** Environmental changes target delirium, orientation, comfort and falls."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Pre-discharge gait and fall testing.** Gait and balance testing evaluates mobility and fall risk rather than medication ordering."
+          "body": ". Gait testing.** Gait and balance assessment addresses fall risk, not prescribing."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**EQUiPPED improves ED medication safety using education, prescribing feedback, and decision support.** Guided by the Beers Criteria, the program lowers potentially inappropriate medications prescribed at discharge. Safer discharge prescribing reduces adverse drug events and unplanned return visits.\n"
+        "text": "**The EQUiPPED protocol combines education with personal provider feedback and electronic clinical decision support to improve medication safety.** Across four VA hospitals it produced a significant and sustained reduction in potentially inappropriate prescribing at 1 year.\n"
       },
       {
         "options": [
@@ -46431,9 +46431,10 @@
         ]
       },
       {
-        "text": "\nTrap: EQUiPPED targets safer discharge prescribing, not delirium screening or physical remodeling."
+        "text": "\nReference · Hazzard 8e, Ch. 15, pp. 217–218."
       }
-    ]
+    ],
+    "content_changed": true
   },
   {
     "id": "mcq-014bc0a93fc69d315ebcbd66",
@@ -46530,19 +46531,19 @@
     "id": "mcq-a6cde1a8daf57ef900597884",
     "sourceIndex": 651,
     "kind": "practice",
-    "q": "Which initiative fulfills a central requirement for developing an emergency department adapted to older adults under ACEP accreditation?",
+    "q": "A hospital is preparing its emergency department for geriatric accreditation. Which initiative meets a central requirement?",
     "o": [
-      "Prioritize lighting, signage, and padded stretchers as the primary driver of clinical outcomes",
-      "Provide syndrome-focused education, interdisciplinary staffing, and locally adapted protocols",
-      "Deliver continuing education using octogenarian myocardial infarction cases to review new devices",
-      "Adopt a general hospital-wide policy to reduce unnecessary urinary catheter placement"
+      "Lighting, signage and padded stretchers as the main driver of outcomes",
+      "Syndrome-focused education, interdisciplinary staffing and local protocols",
+      "Teaching cases of MI in octogenarians to showcase new devices",
+      "A hospital-wide policy to reduce urinary catheters at any age"
     ],
     "c": 1,
     "accepted": [
       1
     ],
     "t": "Hazzard",
-    "explanation": "**Geriatric ED accreditation centers on syndrome education, interdisciplinary staffing, and local protocols.** Physical remodeling supports comfort and safety, yet clinical processes remain the primary driver. Hospital-wide coordination across emergency medicine, geriatrics, pharmacy, and therapy underpins measurable quality improvement.\n\n**A. Prioritizing physical environment changes.** Environmental upgrades support comfort and safety but cannot drive clinical outcomes alone.\n**B. Education, staffing, and local protocols.** Syndrome-specific training, interdisciplinary staffing, and realistic local protocols form the accreditation core (pp. 208–209).\n**C. Device-focused myocardial infarction cases.** Using older-adult myocardial infarction cases solely to showcase devices fails accreditation rules.\n**D. Single catheter-reduction hospital policy.** Isolated catheter policies address one hazard rather than comprehensive geriatric ED adaptation.\n\nTrap: Physical renovations alone cannot substitute for geriatric clinical workflows and trained staff.",
+    "explanation": "**Improving the infrastructure alone is inadequate: geriatric-focused education, appropriate staffing and protocols aligned with local resources matter more than the physical space.** Education and protocols should target geriatric syndromes such as delirium, falls, frailty and polypharmacy.\n\n**A. Physical environment.** Infrastructure alone is inadequate to optimize care and outcomes.\n**B. Education, staffing, protocols.** These are the central components.\n**C. Octogenarian MI cases.** Education that uses such a case to highlight a new drug or device is not considered geriatric.\n**D. Hospital-wide catheter policy.** A general policy regardless of age is not a geriatric-emergency protocol unless adapted to geriatric measures.\n\nReference · Hazzard 8e, Ch. 15, pp. 208–209, Tables 15-1 and 15-2.",
     "ref": "Hazzard Ch 15 — EMERGENCY DEPARTMENT CARE",
     "images": [],
     "topic": 39,
@@ -46551,46 +46552,46 @@
     "chapterTitle": "EMERGENCY DEPARTMENT CARE",
     "sourceType": "Hazzard practice",
     "sourceChecked": {
-      "release": "v369",
-      "route": "round5-audit",
-      "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed.",
-      "locator": "pp. 208–209, Tables 15-1 and 15-2",
+      "release": "v671",
+      "route": "fix70a-book-check",
+      "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 15",
+      "locator": "pp. 208–209",
       "outcome": "VERIFIED",
-      "changedAt": "2026-11-30T07:00:00+00:00"
+      "changedAt": "2026-12-12T22:40:00+02:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Prioritizing physical environment changes.** Environmental upgrades support comfort and safety but cannot drive clinical outcomes alone."
+          "body": ". Physical environment.** Infrastructure alone is inadequate to optimize care and outcomes."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Education, staffing, and local protocols.** Syndrome-specific training, interdisciplinary staffing, and realistic local protocols form the accreditation core (pp. 208–209)."
+          "body": ". Education, staffing, protocols.** These are the central components."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Device-focused myocardial infarction cases.** Using older-adult myocardial infarction cases solely to showcase devices fails accreditation rules."
+          "body": ". Octogenarian MI cases.** Education that uses such a case to highlight a new drug or device is not considered geriatric."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Single catheter-reduction hospital policy.** Isolated catheter policies address one hazard rather than comprehensive geriatric ED adaptation."
+          "body": ". Hospital-wide catheter policy.** A general policy regardless of age is not a geriatric-emergency protocol unless adapted to geriatric measures."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Geriatric ED accreditation centers on syndrome education, interdisciplinary staffing, and local protocols.** Physical remodeling supports comfort and safety, yet clinical processes remain the primary driver. Hospital-wide coordination across emergency medicine, geriatrics, pharmacy, and therapy underpins measurable quality improvement.\n"
+        "text": "**Improving the infrastructure alone is inadequate: geriatric-focused education, appropriate staffing and protocols aligned with local resources matter more than the physical space.** Education and protocols should target geriatric syndromes such as delirium, falls, frailty and polypharmacy.\n"
       },
       {
         "options": [
@@ -46613,7 +46614,7 @@
         ]
       },
       {
-        "text": "\nTrap: Physical renovations alone cannot substitute for geriatric clinical workflows and trained staff."
+        "text": "\nReference · Hazzard 8e, Ch. 15, pp. 208–209, Tables 15-1 and 15-2."
       }
     ],
     "content_changed": true
@@ -46622,19 +46623,19 @@
     "id": "mcq-caddbeea0c2ddb05d26e2f22",
     "sourceIndex": 652,
     "kind": "practice",
-    "q": "An 85-year-old woman is evaluated in the emergency department after recurrent falls. Once her acute injury is treated, the team plans secondary fall prevention. Which statement is most accurate?",
+    "q": "An 85-year-old woman is seen in the emergency department after recurrent falls. After her injury is treated, the team plans to prevent further falls. Which statement is correct?",
     "o": [
-      "Acute ED cognitive screens reliably distinguish dementia from delirium, pain, and medication effects",
-      "ED deprescribing trials show stopping fall-risk drugs lowers recurrent falls at one year",
-      "Existing ED vulnerability screens accurately predict short-term falls, revisits, and functional decline",
-      "Recurrent fall risk involves multifactorial contributors across balance, orthostasis, medications, and home hazards"
+      "Brief ED cognitive screens reliably separate dementia from delirium",
+      "ED deprescribing of fall-risk drugs lowered falls at 1 year",
+      "ED vulnerability screens accurately predict falls and returns",
+      "Her falls are complex and multifactorial, needing coordinated care"
     ],
     "c": 3,
     "accepted": [
       3
     ],
     "t": "Hazzard",
-    "explanation": "**A fall prompting an emergency department (ED) visit signals substantial continuing risk.** About half of community-dwelling adults over 80 fall each year, and 36%–50% of older people seen in the ED after a fall experience another fall, a return visit or death within a year.\n\n**A. ED cognitive screens separate causes.** Acute ED cognitive screens are not diagnostic and have modest likelihood ratios (positive 1–4, negative 0.17–0.39), so they cannot reliably distinguish baseline dementia from acute delirium, pain, or medication effects.\n**B. ED deprescribing lowers one-year falls.** An ED-based randomized controlled trial focused on deprescribing fall-risk medications failed to reduce recurrent falls at 1 year, illustrating why isolated single-domain ED interventions rarely suffice.\n**C. Vulnerability screens accurately predict outcomes.** Although many ED vulnerability instruments exist, none currently identifies high-risk or low-risk older adults with sufficient accuracy to predict short-term falls, revisits, functional decline, or death.\n**D. Intrinsic and environmental risks.** Assess balance, gait, strength, orthostatic pressure, sedating drugs and vision alongside hazards such as loose rugs, poor lighting, unsafe footwear and missing handrails. Coordinate interventions across disciplines.\n\nTrap: Do not assume that generic ED vulnerability screens accurately risk-stratify fallers or that isolated ED deprescribing alone reduces 1-year recurrent falls.\n\nReference · Hazzard's Geriatric Medicine and Gerontology, 8e, Ch. 8, pp. 120–121; Ch. 15, pp. 212–215, 217, Figure 15-5 & Table 15-4",
+    "explanation": "**Falls are often complex and multifactorial, with predisposing risks, diminished protective factors and greater injury risk, and 36% to 50% of older ED fall patients have another fall, an ED revisit or death within a year.** Effective prevention needs coordination between emergency medicine, physiotherapy, pharmacy, home health and primary care.\n\n**A. Screens separate causes.** ED dementia screens are not diagnostic, with positive likelihood ratios of 1 to 4.\n**B. Deprescribing lowered falls.** An ED-based trial of deprescribing fall-risk drugs did not reduce falls at 1 year.\n**C. Vulnerability screens accurate.** No current instrument accurately identifies a high-risk or low-risk subset.\n**D. Multifactorial.** This is how ED fall prevention is framed.\n\nReference · Hazzard 8e, Ch. 15, pp. 208, 212–214, 217, Figure 15-5, Table 15-4.",
     "ref": "Hazzard 8e · 120–121,214–215",
     "images": [],
     "topic": 4,
@@ -46646,12 +46647,12 @@
       46
     ],
     "sourceChecked": {
-      "release": "v558",
-      "route": "v556-h8-option-balance",
-      "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed.",
-      "locator": "pp. 213–215, 217, Figure 15-5 and Table 15-4",
+      "release": "v671",
+      "route": "fix70a-book-check",
+      "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 15",
+      "locator": "pp. 212–214",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-09T01:00:00+02:00"
+      "changedAt": "2026-12-12T22:40:00+02:00"
     },
     "label": "Source: Hazzard 8e · pp. 213–215, 120–121",
     "optionRationales": [
@@ -46659,34 +46660,34 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". ED cognitive screens separate causes.** Acute ED cognitive screens are not diagnostic and have modest likelihood ratios (positive 1–4, negative 0.17–0.39), so they cannot reliably distinguish baseline dementia from acute delirium, pain, or medication effects."
+          "body": ". Screens separate causes.** ED dementia screens are not diagnostic, with positive likelihood ratios of 1 to 4."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". ED deprescribing lowers one-year falls.** An ED-based randomized controlled trial focused on deprescribing fall-risk medications failed to reduce recurrent falls at 1 year, illustrating why isolated single-domain ED interventions rarely suffice."
+          "body": ". Deprescribing lowered falls.** An ED-based trial of deprescribing fall-risk drugs did not reduce falls at 1 year."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Vulnerability screens accurately predict outcomes.** Although many ED vulnerability instruments exist, none currently identifies high-risk or low-risk older adults with sufficient accuracy to predict short-term falls, revisits, functional decline, or death."
+          "body": ". Vulnerability screens accurate.** No current instrument accurately identifies a high-risk or low-risk subset."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Intrinsic and environmental risks.** Assess balance, gait, strength, orthostatic pressure, sedating drugs and vision alongside hazards such as loose rugs, poor lighting, unsafe footwear and missing handrails. Coordinate interventions across disciplines."
+          "body": ". Multifactorial.** This is how ED fall prevention is framed."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**A fall prompting an emergency department (ED) visit signals substantial continuing risk.** About half of community-dwelling adults over 80 fall each year, and 36%–50% of older people seen in the ED after a fall experience another fall, a return visit or death within a year.\n"
+        "text": "**Falls are often complex and multifactorial, with predisposing risks, diminished protective factors and greater injury risk, and 36% to 50% of older ED fall patients have another fall, an ED revisit or death within a year.** Effective prevention needs coordination between emergency medicine, physiotherapy, pharmacy, home health and primary care.\n"
       },
       {
         "options": [
@@ -46709,7 +46710,7 @@
         ]
       },
       {
-        "text": "\nTrap: Do not assume that generic ED vulnerability screens accurately risk-stratify fallers or that isolated ED deprescribing alone reduces 1-year recurrent falls.\n\nReference · Hazzard's Geriatric Medicine and Gerontology, 8e, Ch. 8, pp. 120–121; Ch. 15, pp. 212–215, 217, Figure 15-5 & Table 15-4"
+        "text": "\nReference · Hazzard 8e, Ch. 15, pp. 208, 212–214, 217, Figure 15-5, Table 15-4."
       }
     ],
     "content_changed": true
@@ -46902,19 +46903,19 @@
     "id": "mcq-88db767a3d22600681cc3403",
     "sourceIndex": 655,
     "kind": "practice",
-    "q": "What role can an emergency department observation unit serve in the care of an older patient?",
+    "q": "An 80-year-old man with cellulitis may need admission, but his response to treatment is uncertain. What can an emergency department observation unit offer him?",
     "o": [
-      "Provide time to assess treatment response and further evaluation",
-      "Provide long-term accommodation with daily nursing care and supervision",
-      "Provide prolonged rehabilitation after an acute inpatient hospital stay",
-      "Provide continuing intensive care for established multiple-organ failure"
+      "Time to assess his response and complete evaluation",
+      "Long-term accommodation with daily nursing care",
+      "Prolonged rehabilitation after a hospital stay",
+      "Continuing intensive care for organ failure"
     ],
     "c": 0,
     "accepted": [
       0
     ],
     "t": "Hazzard",
-    "explanation": "Dedicated geriatric emergency departments require substantial institutional investment that many hospitals cannot sustain, so alternative delivery models have emerged to optimize acute care for older adults. **An emergency department observation unit serves as a short-stay alternative to inpatient hospital admission by providing time to evaluate therapeutic response, complete targeted testing or specialist consultations, and arrange safe care transitions.** Adults older than 65 account for over 30% of observation-unit admissions—disproportionate to their overall ED volume—because brief structured monitoring can safely resolve diagnostic uncertainty and avoid unnecessary hospitalization.\n\n**A. Assess treatment response and evaluation.** Observation units act as an alternative to full inpatient admission by offering brief monitoring to gauge response to therapy, obtain additional diagnostic testing or consultations, and coordinate safe discharge or care transitions.\n**B. Long-term daily nursing accommodation.** Ongoing residential accommodation with daily nursing supervision belongs in a long-term care facility, whereas an ED observation unit is a brief acute care setting ending in discharge or admission.\n**C. Prolonged post-hospital rehabilitation.** Extended functional recovery after an acute inpatient stay takes place in inpatient rehabilitation or skilled nursing facilities, not in a short-stay ED observation unit.\n**D. Intensive care for organ failure.** Established multiple-organ failure requires continuous invasive monitoring and organ support in an intensive care unit rather than an observation unit designed for stable patients needing brief evaluation.\n\nTrap: ED observation units provide brief pre-admission monitoring and care-transition planning, not prolonged rehabilitation, custodial nursing care, or ICU-level organ support.\n\nReference · Hazzard's Geriatric Medicine and Gerontology, 8e, Ch. 15, p. 218",
+    "explanation": "**The observation unit can serve as an alternative to hospital admission by providing time to evaluate therapeutic response, obtain additional testing or consultations and facilitate care transitions.** Adults over 65 already make up over 30% of observation unit admissions.\n\n**A. Assess response.** This is the role of the observation unit.\n**B. Long-term accommodation.** Long-term care belongs in a care facility, not a short-stay unit.\n**C. Rehabilitation.** Rehabilitation takes place in rehabilitation or skilled nursing settings.\n**D. Intensive care.** Organ failure needs an intensive care unit.\n\nReference · Hazzard 8e, Ch. 15, p. 218.",
     "ref": "Hazzard Ch 15 — EMERGENCY DEPARTMENT CARE",
     "images": [],
     "topic": 39,
@@ -46926,46 +46927,46 @@
       46
     ],
     "sourceChecked": {
-      "release": "v369",
-      "route": "round5-audit",
-      "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed.",
+      "release": "v671",
+      "route": "fix70a-book-check",
+      "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 15",
       "locator": "p. 218",
       "outcome": "VERIFIED",
-      "changedAt": "2026-11-30T07:00:00+00:00"
+      "changedAt": "2026-12-12T22:40:00+02:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Assess treatment response and evaluation.** Observation units act as an alternative to full inpatient admission by offering brief monitoring to gauge response to therapy, obtain additional diagnostic testing or consultations, and coordinate safe discharge or care transitions."
+          "body": ". Assess response.** This is the role of the observation unit."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Long-term daily nursing accommodation.** Ongoing residential accommodation with daily nursing supervision belongs in a long-term care facility, whereas an ED observation unit is a brief acute care setting ending in discharge or admission."
+          "body": ". Long-term accommodation.** Long-term care belongs in a care facility, not a short-stay unit."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Prolonged post-hospital rehabilitation.** Extended functional recovery after an acute inpatient stay takes place in inpatient rehabilitation or skilled nursing facilities, not in a short-stay ED observation unit."
+          "body": ". Rehabilitation.** Rehabilitation takes place in rehabilitation or skilled nursing settings."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Intensive care for organ failure.** Established multiple-organ failure requires continuous invasive monitoring and organ support in an intensive care unit rather than an observation unit designed for stable patients needing brief evaluation."
+          "body": ". Intensive care.** Organ failure needs an intensive care unit."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "Dedicated geriatric emergency departments require substantial institutional investment that many hospitals cannot sustain, so alternative delivery models have emerged to optimize acute care for older adults. **An emergency department observation unit serves as a short-stay alternative to inpatient hospital admission by providing time to evaluate therapeutic response, complete targeted testing or specialist consultations, and arrange safe care transitions.** Adults older than 65 account for over 30% of observation-unit admissions—disproportionate to their overall ED volume—because brief structured monitoring can safely resolve diagnostic uncertainty and avoid unnecessary hospitalization.\n"
+        "text": "**The observation unit can serve as an alternative to hospital admission by providing time to evaluate therapeutic response, obtain additional testing or consultations and facilitate care transitions.** Adults over 65 already make up over 30% of observation unit admissions.\n"
       },
       {
         "options": [
@@ -46988,9 +46989,10 @@
         ]
       },
       {
-        "text": "\nTrap: ED observation units provide brief pre-admission monitoring and care-transition planning, not prolonged rehabilitation, custodial nursing care, or ICU-level organ support.\n\nReference · Hazzard's Geriatric Medicine and Gerontology, 8e, Ch. 15, p. 218"
+        "text": "\nReference · Hazzard 8e, Ch. 15, p. 218."
       }
-    ]
+    ],
+    "content_changed": true
   },
   {
     "id": "mcq-4e7209fa700b6bc5585ce9c3",
@@ -118832,19 +118834,19 @@
     "id": "mcq-21655115594c8fb8b74ecb68",
     "sourceIndex": 1436,
     "kind": "practice",
-    "q": "A 76-year-old man with mild cognitive impairment, mild hearing loss, and osteoarthritis is evaluated in the emergency department after a ground-level fall. Which group of ED infrastructure modifications is specifically intended to reduce fall risk?",
+    "q": "A 76-year-old man with mild cognitive impairment and hearing loss is seen in the emergency department after a fall. Which department modifications are meant to reduce fall risk?",
     "o": [
-      "Soundproof curtains and portable hearing-assist devices",
-      "Large-faced clocks, clear signage, and staff-name boards",
-      "Reclining chairs, padded stretchers, and diurnal lighting",
-      "Non-skid floors, handrails, aisle lighting, and a commode"
+      "Soundproof curtains and hearing-assist devices",
+      "Large clocks, signage and staff-name boards",
+      "Reclining chairs, padded stretchers and diurnal lighting",
+      "Non-skid floors, handrails, aisle lighting and a commode"
     ],
     "c": 3,
     "accepted": [
       3
     ],
     "t": "Hazzard",
-    "explanation": "**Non-skid floors, handrails, aisle lighting, and bedside commodes directly reduce ED fall risk.** These physical modifications counter slippery surfaces, poor visibility, absent support, and long bathroom walks. Environmental design works best alongside trained staffing and syndrome-specific fall protocols.\n\n**A. Soundproof curtains and hearing devices.** Soundproof curtains lower noise-induced delirium while portable amplifiers aid hearing-impaired communication.\n**B. Clocks, signage, and name boards.** Clocks, clear signage, and staff boards improve patient orientation and reduce incident delirium.\n**C. Recliners, padded stretchers, diurnal lighting.** Reclining chairs and padded stretchers reduce pressure injury while diurnal lighting limits delirium.\n**D. Fall-focused physical modifications.** Non-skid floors, handrails, aisle lighting, and bedside commodes directly target extrinsic fall hazards (p. 209).\n\nTrap: Delirium, sensory, and pressure modifications do not directly prevent patient falls.",
+    "explanation": "**In the geriatric emergency department infrastructure table, non-skid floors, hallway handrails, aisle lighting and a commode have the objective of reducing the risk of falls.** The other modifications target delirium, communication, orientation, comfort and pressure ulcers.\n\n**A. Curtains and hearing devices.** These reduce noise-related delirium and improve communication.\n**B. Clocks and signage.** These improve orientation and reduce anxiety and delirium.\n**C. Recliners and lighting.** These improve comfort, reduce pressure ulcers and support sleep cycles.\n**D. Floors, handrails, lighting, commode.** These are listed to reduce falls.\n\nReference · Hazzard 8e, Ch. 15, p. 208, Table 15-1.",
     "ref": "Hazzard Ch 15 — EMERGENCY DEPARTMENT CARE",
     "images": [],
     "topic": 4,
@@ -118853,46 +118855,46 @@
     "chapterTitle": "EMERGENCY DEPARTMENT CARE",
     "sourceType": "Hazzard practice",
     "sourceChecked": {
-      "release": "v369",
-      "route": "round5-audit",
-      "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed.",
-      "locator": "p. 209, Table 15-1; p. 215, Figure 15-5",
+      "release": "v671",
+      "route": "fix70a-book-check",
+      "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 15",
+      "locator": "p. 208, Table 15-1",
       "outcome": "VERIFIED",
-      "changedAt": "2026-11-30T07:00:00+00:00"
+      "changedAt": "2026-12-12T22:40:00+02:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Soundproof curtains and hearing devices.** Soundproof curtains lower noise-induced delirium while portable amplifiers aid hearing-impaired communication."
+          "body": ". Curtains and hearing devices.** These reduce noise-related delirium and improve communication."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Clocks, signage, and name boards.** Clocks, clear signage, and staff boards improve patient orientation and reduce incident delirium."
+          "body": ". Clocks and signage.** These improve orientation and reduce anxiety and delirium."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Recliners, padded stretchers, diurnal lighting.** Reclining chairs and padded stretchers reduce pressure injury while diurnal lighting limits delirium."
+          "body": ". Recliners and lighting.** These improve comfort, reduce pressure ulcers and support sleep cycles."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Fall-focused physical modifications.** Non-skid floors, handrails, aisle lighting, and bedside commodes directly target extrinsic fall hazards (p. 209)."
+          "body": ". Floors, handrails, lighting, commode.** These are listed to reduce falls."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Non-skid floors, handrails, aisle lighting, and bedside commodes directly reduce ED fall risk.** These physical modifications counter slippery surfaces, poor visibility, absent support, and long bathroom walks. Environmental design works best alongside trained staffing and syndrome-specific fall protocols.\n"
+        "text": "**In the geriatric emergency department infrastructure table, non-skid floors, hallway handrails, aisle lighting and a commode have the objective of reducing the risk of falls.** The other modifications target delirium, communication, orientation, comfort and pressure ulcers.\n"
       },
       {
         "options": [
@@ -118915,7 +118917,7 @@
         ]
       },
       {
-        "text": "\nTrap: Delirium, sensory, and pressure modifications do not directly prevent patient falls."
+        "text": "\nReference · Hazzard 8e, Ch. 15, p. 208, Table 15-1."
       }
     ],
     "content_changed": true
@@ -252517,19 +252519,19 @@
     "id": "mcq-1757f3810b8eab8a8da3bab7",
     "sourceIndex": 4732,
     "kind": "practice",
-    "q": "An 82-year-old ED patient has an acute decline in attention and appears quiet and drowsy rather than agitated. Which management approach is most appropriate?",
+    "q": "An 82-year-old patient in the emergency department has an acute decline in attention and is quiet and drowsy rather than agitated. What is the best approach?",
     "o": [
-      "Adopt an inpatient ward delirium scale directly so emergency and hospital teams use one tool",
-      "Start pharmacologic delirium therapy early because drugs are proven to shorten ED episodes",
-      "Use a brief ED screen such as 4AT or bCAM and investigate an acute physiological precipitant",
-      "Reserve formal delirium screening for agitated patients because hyperactive cases predominate"
+      "Use the inpatient ward delirium scale so every team shares one tool",
+      "Start drug treatment early, since it shortens ED delirium",
+      "Use a brief ED screen such as the bCAM or 4AT and seek a precipitant",
+      "Screen agitated patients, since hyperactive delirium predominates"
     ],
     "c": 2,
     "accepted": [
       2
     ],
     "t": "Hazzard",
-    "explanation": "**Suspected ED delirium requires a brief ED-validated screen and search for acute precipitants.** Quiet hypoactive delirium is more common than agitation in older ED patients and is frequently missed clinically. Validated tools such as 4AT or bCAM guide prompt evaluation of triggers while avoiding routine antipsychotics.\n\n**A. Use inpatient ward delirium scale.** Inpatient ward tools lose accuracy in fast-paced emergency departments unless validated locally.\n**B. Start early pharmacologic therapy.** Antipsychotics are not proven to shorten delirium episodes and are recommended against.\n**C. Brief ED screen and trigger search.** Tools such as 4AT or bCAM rapidly detect hypoactive delirium in the ED (pp. 209–212).\n**D. Screen only agitated patients.** Hypoactive delirium predominates over hyperactive delirium in older emergency department patients. Limiting screening to agitated patients misses most quiet, drowsy delirium cases.\n\nTrap: Calm, drowsy older ED patients often have hypoactive delirium that clinician impression misses.",
+    "explanation": "**Hypoactive delirium is more common than hyperactive delirium in the emergency department but is identified far less often, and clinician judgment alone is inadequate.** Brief tools such as the bCAM, RASS and 4AT balance brevity, accuracy and acceptability, and delirium points to an underlying physiological stressor.\n\n**A. Ward scale.** The bCAM, RASS and 4AT are favoured for their balance of brevity and accuracy in the ED.\n**B. Early drugs.** Whether drug or nondrug strategies reduce delirium remains unproven.\n**C. Brief ED screen and precipitant.** This is the recommended approach.\n**D. Agitated only.** Hypoactive delirium is the more common form.\n\nReference · Hazzard 8e, Ch. 15, pp. 208–212, Figure 15-2, Table 15-3.",
     "ref": "Hazzard 8e Ch 15 · p209",
     "images": [],
     "topic": 39,
@@ -252540,46 +252542,46 @@
     "source": "drill",
     "drillNumber": 2,
     "sourceChecked": {
-      "release": "v369",
-      "route": "round5-audit",
-      "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed.",
-      "locator": "pp. 209–212, Figure 15-2",
+      "release": "v671",
+      "route": "fix70a-book-check",
+      "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 15",
+      "locator": "pp. 208–209, 212",
       "outcome": "VERIFIED",
-      "changedAt": "2026-11-30T07:00:00+00:00"
+      "changedAt": "2026-12-12T22:40:00+02:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Use inpatient ward delirium scale.** Inpatient ward tools lose accuracy in fast-paced emergency departments unless validated locally."
+          "body": ". Ward scale.** The bCAM, RASS and 4AT are favoured for their balance of brevity and accuracy in the ED."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Start early pharmacologic therapy.** Antipsychotics are not proven to shorten delirium episodes and are recommended against."
+          "body": ". Early drugs.** Whether drug or nondrug strategies reduce delirium remains unproven."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Brief ED screen and trigger search.** Tools such as 4AT or bCAM rapidly detect hypoactive delirium in the ED (pp. 209–212)."
+          "body": ". Brief ED screen and precipitant.** This is the recommended approach."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Screen only agitated patients.** Hypoactive delirium predominates over hyperactive delirium in older emergency department patients. Limiting screening to agitated patients misses most quiet, drowsy delirium cases."
+          "body": ". Agitated only.** Hypoactive delirium is the more common form."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Suspected ED delirium requires a brief ED-validated screen and search for acute precipitants.** Quiet hypoactive delirium is more common than agitation in older ED patients and is frequently missed clinically. Validated tools such as 4AT or bCAM guide prompt evaluation of triggers while avoiding routine antipsychotics.\n"
+        "text": "**Hypoactive delirium is more common than hyperactive delirium in the emergency department but is identified far less often, and clinician judgment alone is inadequate.** Brief tools such as the bCAM, RASS and 4AT balance brevity, accuracy and acceptability, and delirium points to an underlying physiological stressor.\n"
       },
       {
         "options": [
@@ -252602,7 +252604,7 @@
         ]
       },
       {
-        "text": "\nTrap: Calm, drowsy older ED patients often have hypoactive delirium that clinician impression misses."
+        "text": "\nReference · Hazzard 8e, Ch. 15, pp. 208–212, Figure 15-2, Table 15-3."
       }
     ],
     "content_changed": true
@@ -252611,19 +252613,19 @@
     "id": "mcq-1cf75eee32c2e9c0fc2bdf94",
     "sourceIndex": 4733,
     "kind": "practice",
-    "q": "A retired professor presents to the emergency department after a minor fall. Delirium is excluded, and he answers all AMT4 and Ottawa 3DY items accurately, yet his spouse notes worsening trouble paying bills and repeating stories over the past two years. Which ED screening and management approach is most appropriate?",
+    "q": "A retired professor is seen in the emergency department after a minor fall. Delirium is excluded and he answers every AMT-4 and Ottawa 3DY item correctly, but his wife reports two years of trouble paying bills and repeating stories. Which screening step fits?",
     "o": [
-      "Repeat the AMT4 later in the visit because a single error establishes a dementia diagnosis",
-      "Administer the caregiver AD8 to capture informant-reported cognitive decline from baseline",
-      "Admit the patient for inpatient evaluation because ED dementia screens guide admission",
-      "Reassure the family because normal AMT4 and Ottawa 3DY scores reliably exclude dementia"
+      "Repeat the AMT-4, since one error diagnoses dementia",
+      "Give the caregiver AD8 to his wife",
+      "Admit him, since ED dementia screens guide admission",
+      "Reassure them, since normal scores exclude dementia"
     ],
     "c": 1,
     "accepted": [
       1
     ],
     "t": "Hazzard",
-    "explanation": "Once delirium is excluded in older emergency department (ED) patients, brief dementia screening tools such as the Abbreviated Mental Test-4 (AMT-4), Ottawa 3DY (O3DY), and caregiver-administered Alzheimer's Disease-8 (cAD8) help flag possible baseline cognitive impairment. **Because brief bedside performance tests (AMT-4 and O3DY) frequently yield false-negative results in highly educated individuals, the informant-based caregiver AD8 (score ≥2 indicating high risk) better detects cognitive decline from baseline.** ED dementia screens are not diagnostic of dementia and do not by themselves justify inpatient admission; rather, positive screens prompt adapted discharge communication, care-transition safeguards, and outpatient follow-up.\n\nThis retired professor has high educational reserve, so his perfect AMT-4 and O3DY scores do not exclude dementia despite his spouse's two-year history of repeating stories and difficulty paying bills (already corresponding to 2 affirmative cAD8 items). Administering the caregiver AD8 directly captures this informant-reported decline from baseline to guide safe discharge planning and outpatient evaluation.\n\n**A. Repeat AMT4 to diagnose dementia.** Any error on AMT-4 identifies high dementia risk rather than establishing a formal dementia diagnosis (positive likelihood ratios for ED screens are only 1–4), and repeating the same performance test still misses decline masked by high education.\n**B. Administer caregiver AD8 informant screen.** The cAD8 queries a reliable informant about changes from baseline over recent years—including repeating stories and difficulty paying bills—avoiding education-related false negatives and flagging high risk at ≥2 affirmative items.\n**C. Admit for inpatient dementia workup.** ED dementia screening alone does not identify patients who benefit from hospital admission; instead, suspected cognitive dysfunction guides discharge adaptations and outpatient diagnostic follow-up.\n**D. Reassure after normal bedside screens.** Normal AMT-4 and O3DY scores carry negative likelihood ratios of 0.17–0.39 and frequently produce false-negative results in highly educated adults, so they cannot exclude dementia when an informant reports progressive functional decline.\n\nTrap: Perfect scores on brief ED performance screens (AMT-4, Ottawa 3DY) do not rule out dementia in highly educated older adults when a reliable informant reports decline from baseline.\n\nReference · Hazzard's Geriatric Medicine and Gerontology, 8e, Ch. 15, pp. 212–213, Figure 15-3",
+    "explanation": "**The AMT-4, Ottawa 3DY and most other dementia screens often give false negatives in highly educated people, whereas the caregiver AD8 does not, because a care partner reports change from baseline.** A score of 2 or more is high risk, and these screens are not diagnostic.\n\n**A. Repeat AMT-4.** Any AMT-4 error marks high risk; it does not diagnose dementia.\n**B. Caregiver AD8.** It captures informant-reported decline and avoids education-related false negatives.\n**C. Admit.** Dementia screening does not identify patients who benefit from admission; transitions of care are adapted instead.\n**D. Reassure.** Normal performance tests can be falsely negative in highly educated people.\n\nReference · Hazzard 8e, Ch. 15, pp. 212–213, Figure 15-3.",
     "ref": "Hazzard 8e Ch 15 · p213, p212",
     "images": [],
     "topic": 39,
@@ -252634,46 +252636,46 @@
     "source": "drill",
     "drillNumber": 10,
     "sourceChecked": {
-      "release": "v369",
-      "route": "round5-audit",
-      "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed.",
+      "release": "v671",
+      "route": "fix70a-book-check",
+      "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 15",
       "locator": "pp. 212–213, Figure 15-3",
       "outcome": "VERIFIED",
-      "changedAt": "2026-11-30T07:00:00+00:00"
+      "changedAt": "2026-12-12T22:40:00+02:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Repeat AMT4 to diagnose dementia.** Any error on AMT-4 identifies high dementia risk rather than establishing a formal dementia diagnosis (positive likelihood ratios for ED screens are only 1–4), and repeating the same performance test still misses decline masked by high education."
+          "body": ". Repeat AMT-4.** Any AMT-4 error marks high risk; it does not diagnose dementia."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Administer caregiver AD8 informant screen.** The cAD8 queries a reliable informant about changes from baseline over recent years—including repeating stories and difficulty paying bills—avoiding education-related false negatives and flagging high risk at ≥2 affirmative items."
+          "body": ". Caregiver AD8.** It captures informant-reported decline and avoids education-related false negatives."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Admit for inpatient dementia workup.** ED dementia screening alone does not identify patients who benefit from hospital admission; instead, suspected cognitive dysfunction guides discharge adaptations and outpatient diagnostic follow-up."
+          "body": ". Admit.** Dementia screening does not identify patients who benefit from admission; transitions of care are adapted instead."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Reassure after normal bedside screens.** Normal AMT-4 and O3DY scores carry negative likelihood ratios of 0.17–0.39 and frequently produce false-negative results in highly educated adults, so they cannot exclude dementia when an informant reports progressive functional decline."
+          "body": ". Reassure.** Normal performance tests can be falsely negative in highly educated people."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "Once delirium is excluded in older emergency department (ED) patients, brief dementia screening tools such as the Abbreviated Mental Test-4 (AMT-4), Ottawa 3DY (O3DY), and caregiver-administered Alzheimer's Disease-8 (cAD8) help flag possible baseline cognitive impairment. **Because brief bedside performance tests (AMT-4 and O3DY) frequently yield false-negative results in highly educated individuals, the informant-based caregiver AD8 (score ≥2 indicating high risk) better detects cognitive decline from baseline.** ED dementia screens are not diagnostic of dementia and do not by themselves justify inpatient admission; rather, positive screens prompt adapted discharge communication, care-transition safeguards, and outpatient follow-up.\n\nThis retired professor has high educational reserve, so his perfect AMT-4 and O3DY scores do not exclude dementia despite his spouse's two-year history of repeating stories and difficulty paying bills (already corresponding to 2 affirmative cAD8 items). Administering the caregiver AD8 directly captures this informant-reported decline from baseline to guide safe discharge planning and outpatient evaluation.\n"
+        "text": "**The AMT-4, Ottawa 3DY and most other dementia screens often give false negatives in highly educated people, whereas the caregiver AD8 does not, because a care partner reports change from baseline.** A score of 2 or more is high risk, and these screens are not diagnostic.\n"
       },
       {
         "options": [
@@ -252696,7 +252698,7 @@
         ]
       },
       {
-        "text": "\nTrap: Perfect scores on brief ED performance screens (AMT-4, Ottawa 3DY) do not rule out dementia in highly educated older adults when a reliable informant reports decline from baseline.\n\nReference · Hazzard's Geriatric Medicine and Gerontology, 8e, Ch. 15, pp. 212–213, Figure 15-3"
+        "text": "\nReference · Hazzard 8e, Ch. 15, pp. 212–213, Figure 15-3."
       }
     ],
     "content_changed": true
@@ -252705,19 +252707,19 @@
     "id": "mcq-7bf411a96e3acdf70aaa07bd",
     "sourceIndex": 4734,
     "kind": "practice",
-    "q": "During emergency elder-abuse screening with the Senior Aid Tool, the clinician completes the AMT4 and the six abuse questions but is not confident in the patient's ability to report mistreatment reliably. What is the next step in the tool's algorithm?",
+    "q": "In the emergency department, a clinician completes the AMT-4 and the six elder abuse questions of the Senior Aid Tool but is not confident the patient can report mistreatment reliably. What is the next step?",
     "o": [
-      "Administer the caregiver AD8 to accompanying relatives regarding memory, judgment, or daily function",
-      "Repeat the six questions using a 12-month window for recall, clarity, and consistency",
-      "Perform a structured physical assessment for signs of injury, neglect, or delayed care",
-      "Determine immediately whether abuse is suspected from presenting complaint, demeanor, and triage notes"
+      "Give the caregiver AD8 to the accompanying relative",
+      "Repeat the six questions over a 12-month window",
+      "Perform the structured physical assessment",
+      "Decide at once whether abuse is suspected"
     ],
     "c": 2,
     "accepted": [
       2
     ],
     "t": "Hazzard",
-    "explanation": "**Unreliable self-reporting on the Senior Aid Tool requires a structured physical assessment.** The algorithm begins with the AMT4, six 6-month abuse questions, and a reliability judgment. Objective examination for injury, neglect, or delayed care precedes deciding whether abuse is suspected.\n\n**A. Caregiver dementia screen substitution.** Caregiver AD8 screening assesses dementia rather than elder abuse in this algorithm. Questioning an accompanying relative can also endanger the patient if that person caused harm.\n**B. Repeating questions over twelve months.** Senior Aid screening covers the prior six months rather than twelve months.\n**C. Structured physical examination step.** Unreliable self-reporting directs the Senior Aid algorithm to a structured physical exam (pp. 213–214).\n**D. Immediate judgment without exam.** Immediate suspicion decisions apply only when clinicians trust the patient's self-report. Unreliable reporting requires a physical examination before making any abuse determination.\n\nReference · Hazzard 8e, Ch 15 · p214.",
+    "explanation": "**The Senior Aid Tool starts with a cognitive assessment (AMT-4), then six elder abuse questions about the last 6 months, then a judgment of the patient's ability to report abuse; if the clinician is not confident, a physical assessment follows.** The physical assessment looks for injuries, neglect and unusual delay in seeking care.\n\n**A. Caregiver AD8.** The AD8 is a dementia screen, not part of the abuse algorithm.\n**B. 12-month window.** The questions cover the last 6 months.\n**C. Physical assessment.** This is the step when the clinician is not confident in the patient's report.\n**D. Decide at once.** Deciding on suspicion directly follows only when the clinician is confident.\n\nReference · Hazzard 8e, Ch. 15, pp. 213–214, Figure 15-4.",
     "ref": "Hazzard 8e Ch 15 · p214",
     "images": [],
     "topic": 39,
@@ -252728,12 +252730,12 @@
     "source": "drill",
     "drillNumber": 12,
     "sourceChecked": {
-      "release": "v558",
-      "route": "v556-h8-option-balance",
-      "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed.",
-      "locator": "pp. 213–214, Figure 15-4",
+      "release": "v671",
+      "route": "fix70a-book-check",
+      "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 15",
+      "locator": "p. 214, Figure 15-4",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-09T01:00:00+02:00"
+      "changedAt": "2026-12-12T22:40:00+02:00"
     },
     "content_changed": true,
     "optionRationales": [
@@ -252741,34 +252743,34 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Caregiver dementia screen substitution.** Caregiver AD8 screening assesses dementia rather than elder abuse in this algorithm. Questioning an accompanying relative can also endanger the patient if that person caused harm."
+          "body": ". Caregiver AD8.** The AD8 is a dementia screen, not part of the abuse algorithm."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Repeating questions over twelve months.** Senior Aid screening covers the prior six months rather than twelve months."
+          "body": ". 12-month window.** The questions cover the last 6 months."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Structured physical examination step.** Unreliable self-reporting directs the Senior Aid algorithm to a structured physical exam (pp. 213–214)."
+          "body": ". Physical assessment.** This is the step when the clinician is not confident in the patient's report."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Immediate judgment without exam.** Immediate suspicion decisions apply only when clinicians trust the patient's self-report. Unreliable reporting requires a physical examination before making any abuse determination."
+          "body": ". Decide at once.** Deciding on suspicion directly follows only when the clinician is confident."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Unreliable self-reporting on the Senior Aid Tool requires a structured physical assessment.** The algorithm begins with the AMT4, six 6-month abuse questions, and a reliability judgment. Objective examination for injury, neglect, or delayed care precedes deciding whether abuse is suspected.\n"
+        "text": "**The Senior Aid Tool starts with a cognitive assessment (AMT-4), then six elder abuse questions about the last 6 months, then a judgment of the patient's ability to report abuse; if the clinician is not confident, a physical assessment follows.** The physical assessment looks for injuries, neglect and unusual delay in seeking care.\n"
       },
       {
         "options": [
@@ -252791,7 +252793,7 @@
         ]
       },
       {
-        "text": "\nReference · Hazzard 8e, Ch 15 · p214."
+        "text": "\nReference · Hazzard 8e, Ch. 15, pp. 213–214, Figure 15-4."
       }
     ]
   },
