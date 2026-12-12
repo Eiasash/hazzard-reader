@@ -869,7 +869,7 @@ sectionHeading.append(sectionTitle);libraryHeader.after(sectionHeading);
 function showPracticeCounts(){
    const label=$('#practiceWeakSpots strong').lastChild;
    HazzardLoadScript('js/mistake-cards.js').then(()=>HazzardMistakeCards.weakSpots()).then(rows=>{
-      label.data='Weak spots ('+rows.length+(rows.length===1?' topic)':' topics)');
+      label.data='Weak spots ('+rows.length+')';
    }).catch(()=>{label.data='Weak spots';});
    // The Saved questions card adds the Saved screen's count (HazzardMCQ.savedQuestions).
    const saved=$('#practiceSaved strong').lastChild;
