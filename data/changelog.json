@@ -2,6 +2,13 @@
   "schema": 1,
   "releases": [
     {
+      "version": "v679",
+      "date": "2026-12-13",
+      "changes": [
+        "About 120 more practice questions, in the high-yield chapters, were checked against the book: clearer case questions, fairer choices, and explanations that say why each choice is right or wrong and name the trap."
+      ]
+    },
+    {
       "version": "v678",
       "date": "2026-12-13",
       "changes": [
