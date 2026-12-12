@@ -31115,7 +31115,7 @@
     "id": "mcq-3149978808b821bcc43a230e",
     "sourceIndex": 483,
     "kind": "practice",
-    "q": "A 78-year-old woman is admitted with a hip fracture. When determining whether surgical repair or nonsurgical care best fits her, which set of factors is central to the geriatrician's assessment according to Hazzard?",
+    "q": "A 78-year-old woman is admitted with a hip fracture. When determining whether surgical repair or nonsurgical care best fits her, which set of factors is central to the geriatrician's assessment?",
     "o": [
       "Fracture pattern, injured side, implant design, and expected blood loss",
       "Prefracture function, cognition, comorbidities, and personal goals",
@@ -31127,7 +31127,7 @@
       1
     ],
     "t": "Hazzard",
-    "explanation": "**Choosing surgical versus nonsurgical hip-fracture care depends on prefracture function, cognition, comorbidities, and goals.** Surgery improves alignment and mobility for most patients, whereas nonsurgical care suits nonambulatory patients, advanced dementia with contractures, or severe surgical risk. The geriatrician weighs overall benefit against palliative priorities.\n\n**A. Fracture pattern and implant details.** Fracture pattern and implant design guide surgical technique after choosing operative repair. Anatomical details do not determine whether surgery aligns with patient benefit or goals.\n**B. Function, cognition, comorbidities, and goals.** Prefracture mobility, cognition, comorbidities, and goals determine whether surgical repair will benefit her (p. 797).\n**C. Hemoglobin, coagulation, and urine output.** Laboratory panels and urine output optimize a patient already selected for surgery. Preoperative labs prepare for anesthesia rather than deciding whether surgery is appropriate.\n**D. Operating slot and anesthetic timing.** Fasting intervals and operating schedules belong to perioperative logistics after deciding on surgery.\n\nTrap: Operative details and preoperative labs guide how to operate, not whether surgery helps.",
+    "explanation": "**Surgery usually offers more benefit, with better alignment and a better chance of walking, but nonsurgical care may suit patients unable to walk before the fracture, with advanced dementia and contractures, little pain, or very high surgical risk or very short life expectancy.** The choice rests on prefracture function and cognition, comorbidities, psychosocial factors and the patient's goals.\n\n**A. Fracture pattern, side, implant, blood loss.** These guide how to operate, not whether surgery helps her.\n**B. Prefracture function, cognition, comorbidities, goals.** These decide whether she will benefit.\n**C. Hemoglobin, coagulation, blood type, urine output.** These are preoperative checks.\n**D. Admission time, fasting, slot, anesthesia.** These are logistics.\n\nReference · Hazzard 8e, p. 797.",
     "ref": "Hazzard Ch 53 — HIP FRACTURES",
     "images": [],
     "topic": 38,
@@ -31139,46 +31139,46 @@
       48
     ],
     "sourceChecked": {
-      "release": "v369",
-      "route": "round5-audit",
+      "release": "v670",
+      "route": "source-review",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed.",
       "locator": "p. 797",
       "outcome": "VERIFIED",
-      "changedAt": "2026-11-30T07:00:00+00:00"
+      "changedAt": "2026-12-12T22:51:34+02:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Fracture pattern and implant details.** Fracture pattern and implant design guide surgical technique after choosing operative repair. Anatomical details do not determine whether surgery aligns with patient benefit or goals."
+          "body": ". Fracture pattern, side, implant, blood loss.** These guide how to operate, not whether surgery helps her."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Function, cognition, comorbidities, and goals.** Prefracture mobility, cognition, comorbidities, and goals determine whether surgical repair will benefit her (p. 797)."
+          "body": ". Prefracture function, cognition, comorbidities, goals.** These decide whether she will benefit."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Hemoglobin, coagulation, and urine output.** Laboratory panels and urine output optimize a patient already selected for surgery. Preoperative labs prepare for anesthesia rather than deciding whether surgery is appropriate."
+          "body": ". Hemoglobin, coagulation, blood type, urine output.** These are preoperative checks."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Operating slot and anesthetic timing.** Fasting intervals and operating schedules belong to perioperative logistics after deciding on surgery."
+          "body": ". Admission time, fasting, slot, anesthesia.** These are logistics."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Choosing surgical versus nonsurgical hip-fracture care depends on prefracture function, cognition, comorbidities, and goals.** Surgery improves alignment and mobility for most patients, whereas nonsurgical care suits nonambulatory patients, advanced dementia with contractures, or severe surgical risk. The geriatrician weighs overall benefit against palliative priorities.\n"
+        "text": "**Surgery usually offers more benefit, with better alignment and a better chance of walking, but nonsurgical care may suit patients unable to walk before the fracture, with advanced dementia and contractures, little pain, or very high surgical risk or very short life expectancy.** The choice rests on prefracture function and cognition, comorbidities, psychosocial factors and the patient's goals.\n"
       },
       {
         "options": [
@@ -31201,7 +31201,7 @@
         ]
       },
       {
-        "text": "\nTrap: Operative details and preoperative labs guide how to operate, not whether surgery helps."
+        "text": "\nReference · Hazzard 8e, p. 797."
       }
     ],
     "content_changed": true
@@ -31210,7 +31210,7 @@
     "id": "mcq-932719fda3a77cf867a660f4",
     "sourceIndex": 484,
     "kind": "practice",
-    "q": "An 82-year-old man is admitted with a hip fracture and is being prepared for surgery. When should geriatric involvement begin in the care model described by Hazzard?",
+    "q": "An 82-year-old man is admitted with a hip fracture and is being prepared for surgery. When should geriatric involvement begin?",
     "o": [
       "After the operation, during postoperative monitoring",
       "On the day of surgery, during anesthesia preparation",
@@ -31222,7 +31222,7 @@
       2
     ],
     "t": "Hazzard",
-    "explanation": "**The geriatrician's central role begins upon acute hospital admission, before surgery.** Early involvement supports medical stabilization, medication reconciliation, and communication with patients and families about transitions. Proactive orthogeriatric collaboration lowers mortality, shortens stays, and reduces postoperative delirium by about one third.\n\n**A. After surgery during postoperative monitoring.** Starting after surgery misses preoperative medical stabilization, risk assessment, and medication reconciliation.\n**B. Day of surgery during anesthesia preparation.** Joining during anesthesia preparation is too late for preoperative stabilization and medication reconciliation.\n**C. Upon admission during preoperative evaluation.** Admission-level geriatric evaluation optimizes medical stability before surgery and sets postoperative surveillance (p. 796). Early engagement also prepares the patient and family for postacute care transitions.\n**D. After a complication appears.** Waiting for complications forfeits preoperative optimization and proactive delirium prevention. Geriatricians should be involved from admission to prevent complications early.\n\nReference · Hazzard 8e, pp. 795–797. Grigoryan 2014, J Orthop Trauma.",
+    "explanation": "**The geriatrician has a central role from admission: ensuring maximal medical stabilization before surgery and watching for postoperative complications.** Orthogeriatric collaboration has been linked to lower in-hospital and long-term mortality and shorter stays.\n\n**A. After the operation.** This misses preoperative stabilization.\n**B. On the day of surgery.** Involvement starts earlier.\n**C. On admission.** This is when geriatric care begins.\n**D. After a complication.** The aim is to prevent complications, not react to them.\n\nReference · Hazzard 8e, pp. 796–797.",
     "ref": "Hazzard Ch 53 — HIP FRACTURES",
     "images": [],
     "topic": 38,
@@ -31234,46 +31234,46 @@
       48
     ],
     "sourceChecked": {
-      "release": "v435",
-      "route": "section-I-recheck",
+      "release": "v670",
+      "route": "source-review",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed.",
       "locator": "p. 796",
       "outcome": "VERIFIED",
-      "changedAt": "2026-10-11T18:46:29.394019+03:00"
+      "changedAt": "2026-12-12T22:51:34+02:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". After surgery during postoperative monitoring.** Starting after surgery misses preoperative medical stabilization, risk assessment, and medication reconciliation."
+          "body": ". After the operation.** This misses preoperative stabilization."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Day of surgery during anesthesia preparation.** Joining during anesthesia preparation is too late for preoperative stabilization and medication reconciliation."
+          "body": ". On the day of surgery.** Involvement starts earlier."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Upon admission during preoperative evaluation.** Admission-level geriatric evaluation optimizes medical stability before surgery and sets postoperative surveillance (p. 796). Early engagement also prepares the patient and family for postacute care transitions."
+          "body": ". On admission.** This is when geriatric care begins."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". After a complication appears.** Waiting for complications forfeits preoperative optimization and proactive delirium prevention. Geriatricians should be involved from admission to prevent complications early."
+          "body": ". After a complication.** The aim is to prevent complications, not react to them."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**The geriatrician's central role begins upon acute hospital admission, before surgery.** Early involvement supports medical stabilization, medication reconciliation, and communication with patients and families about transitions. Proactive orthogeriatric collaboration lowers mortality, shortens stays, and reduces postoperative delirium by about one third.\n"
+        "text": "**The geriatrician has a central role from admission: ensuring maximal medical stabilization before surgery and watching for postoperative complications.** Orthogeriatric collaboration has been linked to lower in-hospital and long-term mortality and shorter stays.\n"
       },
       {
         "options": [
@@ -31296,9 +31296,10 @@
         ]
       },
       {
-        "text": "\nReference · Hazzard 8e, pp. 795–797. Grigoryan 2014, J Orthop Trauma."
+        "text": "\nReference · Hazzard 8e, pp. 796–797."
       }
-    ]
+    ],
+    "content_changed": true
   },
   {
     "id": "mcq-46644f55b2fbd697efeaa5d0",
@@ -31396,7 +31397,7 @@
     "id": "mcq-ccd2711cf256f7a096138cdb",
     "sourceIndex": 486,
     "kind": "practice",
-    "q": "A patient transfers to a subacute rehabilitation facility on postoperative day 5 after hip-fracture repair and participates in daily physical therapy. Which statement about deep venous thrombosis risk and prevention in this setting follows Hazzard?",
+    "q": "A patient transfers to a subacute rehabilitation facility on postoperative day 5 after hip-fracture repair and participates in daily physical therapy. Which statement about deep venous thrombosis risk and prevention in this setting is correct?",
     "o": [
       "Thrombosis risk subsides at hospital discharge once daily physical therapy begins",
       "Prophylaxis continues mainly to counter residual effects of operative anesthesia",
@@ -31408,7 +31409,7 @@
       2
     ],
     "t": "Hazzard",
-    "explanation": "**Immobility-related deep venous thrombosis risk persists into rehabilitation despite daily physical therapy.** Prophylaxis continues for 21 to 31 days after hip-fracture surgery unless bleeding risk outweighs thrombosis risk. Vigilance for pressure ulcers and constipation must likewise continue throughout the rehabilitation stay.\n\n**A. Risk subsides once daily therapy starts.** Hospital discharge and daily physical therapy do not eliminate postoperative thrombosis risk. Immobility risk remains elevated in rehabilitation and requires roughly one month of prophylaxis.\n**B. Prophylaxis counters residual anesthesia.** Continuing thrombosis risk stems from surgery and prolonged immobility, not lingering anesthesia.\n**C. Immobility risk persists despite daily therapy.** Thrombosis, pressure ulcer, and constipation risks persist during rehabilitation despite daily therapy sessions (p. 801).\n**D. Prophylaxis needed only during bed rest.** Prophylaxis continues for 21 to 31 days postoperatively regardless of daytime therapy participation. Tying prophylaxis strictly to bed rest prematurely deprives ambulatory rehabilitation patients of protection.\n\nTrap: Daily therapy leaves many immobile hours, and prophylaxis counts from surgery.",
+    "explanation": "**Despite ongoing rehabilitation therapy, the immobility-related risks of DVT, pressure ulcers and constipation persist in the rehabilitation setting, and DVT prophylaxis continues for 21 to 31 days after surgery.**\n\n**A. Risk ends at discharge.** The risk persists despite daily therapy.\n**B. Anesthesia effects.** The risk comes from immobility.\n**C. Persists despite therapy.** This is correct.\n**D. Only on bed rest.** Prophylaxis continues whatever her therapy schedule.\n\nReference · Hazzard 8e, p. 801.",
     "ref": "Hazzard Ch 53 — HIP FRACTURES",
     "images": [],
     "topic": 38,
@@ -31420,46 +31421,46 @@
       48
     ],
     "sourceChecked": {
-      "release": "v369",
-      "route": "round5-audit",
+      "release": "v670",
+      "route": "source-review",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed.",
       "locator": "p. 801",
       "outcome": "VERIFIED",
-      "changedAt": "2026-11-30T07:00:00+00:00"
+      "changedAt": "2026-12-12T22:51:34+02:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Risk subsides once daily therapy starts.** Hospital discharge and daily physical therapy do not eliminate postoperative thrombosis risk. Immobility risk remains elevated in rehabilitation and requires roughly one month of prophylaxis."
+          "body": ". Risk ends at discharge.** The risk persists despite daily therapy."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Prophylaxis counters residual anesthesia.** Continuing thrombosis risk stems from surgery and prolonged immobility, not lingering anesthesia."
+          "body": ". Anesthesia effects.** The risk comes from immobility."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Immobility risk persists despite daily therapy.** Thrombosis, pressure ulcer, and constipation risks persist during rehabilitation despite daily therapy sessions (p. 801)."
+          "body": ". Persists despite therapy.** This is correct."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Prophylaxis needed only during bed rest.** Prophylaxis continues for 21 to 31 days postoperatively regardless of daytime therapy participation. Tying prophylaxis strictly to bed rest prematurely deprives ambulatory rehabilitation patients of protection."
+          "body": ". Only on bed rest.** Prophylaxis continues whatever her therapy schedule."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Immobility-related deep venous thrombosis risk persists into rehabilitation despite daily physical therapy.** Prophylaxis continues for 21 to 31 days after hip-fracture surgery unless bleeding risk outweighs thrombosis risk. Vigilance for pressure ulcers and constipation must likewise continue throughout the rehabilitation stay.\n"
+        "text": "**Despite ongoing rehabilitation therapy, the immobility-related risks of DVT, pressure ulcers and constipation persist in the rehabilitation setting, and DVT prophylaxis continues for 21 to 31 days after surgery.**\n"
       },
       {
         "options": [
@@ -31482,7 +31483,7 @@
         ]
       },
       {
-        "text": "\nTrap: Daily therapy leaves many immobile hours, and prophylaxis counts from surgery."
+        "text": "\nReference · Hazzard 8e, p. 801."
       }
     ],
     "content_changed": true
@@ -45960,7 +45961,7 @@
     "id": "mcq-9434c4a2307c199ddf5c5db3",
     "sourceIndex": 645,
     "kind": "practice",
-    "q": "A clinically stable woman has undergone surgical repair of a hip fracture. What approach to postoperative mobility does Hazzard recommend?",
+    "q": "A clinically stable woman has undergone surgical repair of a hip fracture. When should she be mobilized?",
     "o": [
       "Begin mobilization by postoperative day 1",
       "Delay mobilization until postoperative day 5",
@@ -45972,7 +45973,7 @@
       0
     ],
     "t": "Hazzard",
-    "explanation": "**Mobilize clinically stable patients on surgery day if possible, and by postoperative day 1.** Early mobilization limits deconditioning and reduces delirium, constipation, pneumonia, thromboembolism, and pressure ulcers. Standard arthroplasty and internal fixation repairs allow immediate weight bearing as tolerated when pain is controlled.\n\n**A. Mobilize by postoperative day 1.** Postoperative day 1 is the latest acceptable time to begin mobilization after repair (p. 797). Mobilizing on surgery day is preferred when stable, with urinary catheters removed the next morning.\n**B. Delay mobilization until day 5.** Waiting five days in bed promotes deconditioning, delirium, pneumonia, thromboembolism, and pressure ulcers.\n**C. Wait for radiographic union.** Radiographic union takes weeks to months, whereas surgical repairs allow immediate weight bearing.\n**D. Bed rest until pain resolves.** Clinicians treat surgical pain so patients can mobilize rather than keeping them in bed.\n\nReference · Hazzard 8e, pp. 794, 797. Bhandari 2017, N Engl J Med. American Academy of Orthopaedic Surgeons, Management of Hip Fractures in Older Adults, 2021, p. 11.",
+    "explanation": "**Patients should be mobilized the day of surgery if possible and certainly by postoperative day 1; early mobilization minimizes deconditioning and reduces delirium, constipation, pneumonia, thromboembolism and pressure ulcers.**\n\n**A. By postoperative day 1.** This is the latest acceptable start.\n**B. Day 5.** Delay invites the complications of immobility.\n**C. After radiographic union.** Repair allows weight bearing as tolerated.\n**D. After pain resolves.** Pain is treated so that mobilization can start.\n\nReference · Hazzard 8e, pp. 795, 797.",
     "ref": "Hazzard Ch 53 — HIP FRACTURES",
     "images": [],
     "topic": 38,
@@ -45984,46 +45985,46 @@
       48
     ],
     "sourceChecked": {
-      "release": "v369",
-      "route": "round5-audit",
+      "release": "v670",
+      "route": "source-review",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed.",
       "locator": "p. 797",
       "outcome": "VERIFIED",
-      "changedAt": "2026-11-30T07:00:00+00:00"
+      "changedAt": "2026-12-12T22:51:34+02:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Mobilize by postoperative day 1.** Postoperative day 1 is the latest acceptable time to begin mobilization after repair (p. 797). Mobilizing on surgery day is preferred when stable, with urinary catheters removed the next morning."
+          "body": ". By postoperative day 1.** This is the latest acceptable start."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Delay mobilization until day 5.** Waiting five days in bed promotes deconditioning, delirium, pneumonia, thromboembolism, and pressure ulcers."
+          "body": ". Day 5.** Delay invites the complications of immobility."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Wait for radiographic union.** Radiographic union takes weeks to months, whereas surgical repairs allow immediate weight bearing."
+          "body": ". After radiographic union.** Repair allows weight bearing as tolerated."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Bed rest until pain resolves.** Clinicians treat surgical pain so patients can mobilize rather than keeping them in bed."
+          "body": ". After pain resolves.** Pain is treated so that mobilization can start."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Mobilize clinically stable patients on surgery day if possible, and by postoperative day 1.** Early mobilization limits deconditioning and reduces delirium, constipation, pneumonia, thromboembolism, and pressure ulcers. Standard arthroplasty and internal fixation repairs allow immediate weight bearing as tolerated when pain is controlled.\n"
+        "text": "**Patients should be mobilized the day of surgery if possible and certainly by postoperative day 1; early mobilization minimizes deconditioning and reduces delirium, constipation, pneumonia, thromboembolism and pressure ulcers.**\n"
       },
       {
         "options": [
@@ -46046,7 +46047,7 @@
         ]
       },
       {
-        "text": "\nReference · Hazzard 8e, pp. 794, 797. Bhandari 2017, N Engl J Med. American Academy of Orthopaedic Surgeons, Management of Hip Fractures in Older Adults, 2021, p. 11."
+        "text": "\nReference · Hazzard 8e, pp. 795, 797."
       }
     ],
     "content_changed": true
@@ -77694,7 +77695,7 @@
     "id": "mcq-93b284dfc4d5668ada0aa526",
     "sourceIndex": 989,
     "kind": "practice",
-    "q": "A medication review after a fall identifies zolpidem use for sleep in an older adult. How do the 2023 Beers Criteria characterize the balance of benefit and harm for Z-drugs?",
+    "q": "A medication review after a fall identifies zolpidem use for sleep in an older adult. How does the balance of benefit and harm for Z-drugs compare?",
     "o": [
       "Substantial sleep improvement with fewer delirium and fall events than benzodiazepines",
       "Substantial sleep improvement with less cognitive impairment than benzodiazepines",
@@ -77706,7 +77707,7 @@
       2
     ],
     "t": "AGS Beers 2023",
-    "explanation": "**Z-drugs provide minimal sleep improvement while causing adverse events similar to benzodiazepines.** Eszopiclone, zaleplon, and zolpidem act at GABA-A receptors and increase delirium, falls, fractures, hospitalizations, and crashes. The 2023 Beers Criteria strongly recommend avoiding Z-drugs in older adults, especially after falls or in cognitive impairment.\n\n**A. Substantial improvement with fewer falls.** Z-drugs yield only minimal sleep improvement and cause benzodiazepine-like delirium and falls.\n**B. Substantial improvement with less cognitive harm.** Z-drugs offer minimal sleep benefit and carry significant central nervous system toxicity. Beers Criteria list Z-drugs to avoid in delirium, dementia, and cognitive impairment.\n**C. Minimal improvement with benzodiazepine-like harms.** Z-drugs minimally improve sleep latency and duration while matching benzodiazepine harms (p. 659). Adverse events include delirium, falls, fractures, emergency visits, and motor vehicle crashes.\n**D. Minimal improvement with benzodiazepine-only risk.** Adverse events belong to Z-drugs themselves rather than concurrent benzodiazepine exposure. Zolpidem alone should be avoided in older adults after falls or fractures.\n\nReference · Hazzard 8e, p. 659. American Geriatrics Society, 2023 Updated AGS Beers Criteria, J Am Geriatr Soc 2023, Table 2, p. 2060, and Table 3. Key note: Hazzard 8e (p. 659) gives the earlier view: these agents “likely have similar efficacy to benzodiazepines but with a somewhat better side effect profile” and are relatively well tolerated in healthy older adults without comorbidities; the 2023 Beers Criteria replace it.",
+    "explanation": "**Z-drugs (eszopiclone, zaleplon, zolpidem) have adverse events similar to benzodiazepines in older adults (delirium, falls, fractures, emergency visits and car crashes) with minimal improvement in sleep latency and duration, so they are avoided.**\n\n**A. Large sleep gain, fewer harms.** Sleep gains are minimal and harms are similar.\n**B. Large sleep gain, less cognitive harm.** Sleep gains are minimal.\n**C. Minimal sleep gain, similar harms.** This is the balance.\n**D. Harm chiefly from benzodiazepines.** Z-drugs carry the harm themselves.\n\nReference · AGS Beers Criteria 2023, Table 2, p. 2060.",
     "ref": "AGS Beers Criteria 2023 — pp 2060",
     "images": [],
     "topic": 4,
@@ -77718,46 +77719,46 @@
       48
     ],
     "sourceChecked": {
-      "release": "v212",
-      "route": "audit",
+      "release": "v670",
+      "route": "source-review",
       "source": "American Geriatrics Society 2023 Updated AGS Beers Criteria",
-      "locator": "2060",
+      "locator": "Table 2, p. 2060",
       "outcome": "VERIFIED",
-      "changedAt": "2026-10-11T17:02:00.731168+03:00"
+      "changedAt": "2026-12-12T22:51:34+02:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Substantial improvement with fewer falls.** Z-drugs yield only minimal sleep improvement and cause benzodiazepine-like delirium and falls."
+          "body": ". Large sleep gain, fewer harms.** Sleep gains are minimal and harms are similar."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Substantial improvement with less cognitive harm.** Z-drugs offer minimal sleep benefit and carry significant central nervous system toxicity. Beers Criteria list Z-drugs to avoid in delirium, dementia, and cognitive impairment."
+          "body": ". Large sleep gain, less cognitive harm.** Sleep gains are minimal."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Minimal improvement with benzodiazepine-like harms.** Z-drugs minimally improve sleep latency and duration while matching benzodiazepine harms (p. 659). Adverse events include delirium, falls, fractures, emergency visits, and motor vehicle crashes."
+          "body": ". Minimal sleep gain, similar harms.** This is the balance."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Minimal improvement with benzodiazepine-only risk.** Adverse events belong to Z-drugs themselves rather than concurrent benzodiazepine exposure. Zolpidem alone should be avoided in older adults after falls or fractures."
+          "body": ". Harm chiefly from benzodiazepines.** Z-drugs carry the harm themselves."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Z-drugs provide minimal sleep improvement while causing adverse events similar to benzodiazepines.** Eszopiclone, zaleplon, and zolpidem act at GABA-A receptors and increase delirium, falls, fractures, hospitalizations, and crashes. The 2023 Beers Criteria strongly recommend avoiding Z-drugs in older adults, especially after falls or in cognitive impairment.\n"
+        "text": "**Z-drugs (eszopiclone, zaleplon, zolpidem) have adverse events similar to benzodiazepines in older adults (delirium, falls, fractures, emergency visits and car crashes) with minimal improvement in sleep latency and duration, so they are avoided.**\n"
       },
       {
         "options": [
@@ -77780,9 +77781,10 @@
         ]
       },
       {
-        "text": "\nReference · Hazzard 8e, p. 659. American Geriatrics Society, 2023 Updated AGS Beers Criteria, J Am Geriatr Soc 2023, Table 2, p. 2060, and Table 3. Key note: Hazzard 8e (p. 659) gives the earlier view: these agents “likely have similar efficacy to benzodiazepines but with a somewhat better side effect profile” and are relatively well tolerated in healthy older adults without comorbidities; the 2023 Beers Criteria replace it."
+        "text": "\nReference · AGS Beers Criteria 2023, Table 2, p. 2060."
       }
-    ]
+    ],
+    "content_changed": true
   },
   {
     "id": "mcq-902853e657256e0104327395",
@@ -83436,19 +83438,19 @@
     "id": "mcq-f325648ac07812a3f61a9834",
     "sourceIndex": 1052,
     "kind": "practice",
-    "q": "An 81-year-old nursing-home resident with moderate dementia is found on the floor and cannot explain what happened. She has osteoporosis, hypertension, and anxiety and takes weekly alendronate, lisinopril 5 mg, and sertraline 50 mg. Her right leg is shortened and externally rotated, and imaging confirms a hip fracture. Hemoglobin is 10.2 and creatinine 1.3. Her son asks how dementia affects the choice of surgery. Which explanation follows Hazzard?",
+    "q": "An 81-year-old nursing-home resident with moderate dementia is found on the floor and cannot explain what happened. She has osteoporosis, hypertension, and anxiety and takes weekly alendronate, lisinopril 5 mg, and sertraline 50 mg. Her right leg is shortened and externally rotated, and imaging confirms a hip fracture. Hemoglobin is 10.2 and creatinine 1.3. Her son asks how dementia affects the choice of surgery. Which explanation is correct?",
     "o": [
       "Moderate dementia alone favors nonsurgical care to avoid postoperative delirium",
       "Nursing-home residence predicts poor recovery and favors nonsurgical care",
-      "Surgery improves alignment and walking; weigh prior function and goals",
-      "Surgical repair should be pursued routinely regardless of prior walking or contractures"
+      "Repair improves alignment and walking; weigh prior function and goals",
+      "Surgical repair should be pursued even without prior walking or with contractures"
     ],
     "c": 2,
     "accepted": [
       2
     ],
     "t": "Hazzard",
-    "explanation": "**Dementia alone does not exclude surgery, which weighs prior walking, comorbidities, and care goals.** Surgical repair offers the best chance for anatomic alignment and walking recovery. Nonsurgical care is reserved for nonambulatory patients, advanced dementia with contractures, minimal pain, or extreme surgical risk.\n\n**A. Moderate dementia favors nonsurgical care.** Nonsurgical management is considered for advanced dementia with contractures, not moderate dementia alone.\n**B. Nursing-home residence favors nonsurgical care.** Nursing-home residence does not determine surgical candidacy despite higher overall frailty.\n**C. Weigh walking, function, and goals.** Surgery maximizes alignment and walking recovery when matched to prefracture function and goals (p. 797).\n**D. Routine repair regardless of contractures.** Automatic repair ignores situations where nonsurgical comfort care is more appropriate. Patients unable to walk or with advanced dementia and contractures may benefit from nonsurgical care.\n\nTrap: Moderate dementia raises delirium risk, but dementia alone does not contraindicate repair.",
+    "explanation": "**Surgery gives better anatomic alignment and a better chance of walking; nonsurgical care is considered for those unable to walk before the fracture, with advanced dementia and contractures, little pain, or very high risk or short life expectancy.** Dementia raises the risk of delirium but does not by itself rule out repair.\n\n**A. Dementia favors no surgery.** Moderate dementia alone is not the deciding factor.\n**B. Nursing-home residence.** Residence alone does not decide the choice.\n**C. Surgery helps; weigh prior function and goals.** This is how dementia enters the decision.\n**D. Surgery regardless.** Prior walking and contractures do matter.\n\nReference · Hazzard 8e, pp. 795, 797.",
     "ref": "Hazzard Ch 53 — HIP FRACTURES",
     "images": [],
     "topic": 38,
@@ -83460,46 +83462,46 @@
       48
     ],
     "sourceChecked": {
-      "release": "v369",
-      "route": "round5-audit",
+      "release": "v670",
+      "route": "source-review",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed.",
-      "locator": "p. 797",
+      "locator": "p. 797; p. 795",
       "outcome": "VERIFIED",
-      "changedAt": "2026-11-30T07:00:00+00:00"
+      "changedAt": "2026-12-12T22:51:34+02:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Moderate dementia favors nonsurgical care.** Nonsurgical management is considered for advanced dementia with contractures, not moderate dementia alone."
+          "body": ". Dementia favors no surgery.** Moderate dementia alone is not the deciding factor."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Nursing-home residence favors nonsurgical care.** Nursing-home residence does not determine surgical candidacy despite higher overall frailty."
+          "body": ". Nursing-home residence.** Residence alone does not decide the choice."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Weigh walking, function, and goals.** Surgery maximizes alignment and walking recovery when matched to prefracture function and goals (p. 797)."
+          "body": ". Surgery helps; weigh prior function and goals.** This is how dementia enters the decision."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Routine repair regardless of contractures.** Automatic repair ignores situations where nonsurgical comfort care is more appropriate. Patients unable to walk or with advanced dementia and contractures may benefit from nonsurgical care."
+          "body": ". Surgery regardless.** Prior walking and contractures do matter."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Dementia alone does not exclude surgery, which weighs prior walking, comorbidities, and care goals.** Surgical repair offers the best chance for anatomic alignment and walking recovery. Nonsurgical care is reserved for nonambulatory patients, advanced dementia with contractures, minimal pain, or extreme surgical risk.\n"
+        "text": "**Surgery gives better anatomic alignment and a better chance of walking; nonsurgical care is considered for those unable to walk before the fracture, with advanced dementia and contractures, little pain, or very high risk or short life expectancy.** Dementia raises the risk of delirium but does not by itself rule out repair.\n"
       },
       {
         "options": [
@@ -83522,7 +83524,7 @@
         ]
       },
       {
-        "text": "\nTrap: Moderate dementia raises delirium risk, but dementia alone does not contraindicate repair."
+        "text": "\nReference · Hazzard 8e, pp. 795, 797."
       }
     ],
     "content_changed": true
@@ -84187,7 +84189,7 @@
       1
     ],
     "t": "Hazzard",
-    "explanation": "**A patient who walks level ground alone but cannot climb stairs needs single-floor living.** Discharge home without stairs requires either full-time caregiver assistance or relocating sleeping, toileting, and washing downstairs. An occupational or physical therapist home assessment confirms safe ground-floor setup.\n\n**A. Bedroom upstairs and toilet downstairs.** Separating bedroom and toilet across floors forces unsafe stair climbing day and night.\n**B. Bedroom and toilet both downstairs.** Placing sleeping and toileting downstairs matches her ability to walk level ground safely (p. 798).\n**C. Bedroom downstairs and toilet upstairs.** Keeping the toilet upstairs forces repeated daily stair trips she cannot perform safely.\n**D. Bedroom upstairs with evening help.** Evening-only assistance leaves daytime and nighttime stair transfers completely uncovered without support.\n\nReference · Hazzard 8e, p. 798. Key note: Hazzard p. 798 introduces the list as “one of three things” and then lists four.",
+    "explanation": "**A patient who cannot manage stairs can return home only if the home is rearranged to live on the ground floor, with safe transfers and short walks on a level surface, or a caregiver helps with daily tasks, or the patient stays with family on one floor.**\n\n**A. Bedroom up, toilet down.** She cannot reach her bedroom safely.\n**B. Bedroom and toilet down.** This matches her abilities on the level.\n**C. Bedroom down, toilet up.** She cannot reach the toilet safely.\n**D. Bedroom up with evening help.** There is no reliable helper, and she needs the toilet at other times.\n\nReference · Hazzard 8e, p. 798.",
     "ref": "Hazzard Ch 53 — HIP FRACTURES",
     "images": [],
     "topic": 35,
@@ -84196,46 +84198,46 @@
     "chapterTitle": "HIP FRACTURES",
     "sourceType": "Hazzard practice",
     "sourceChecked": {
-      "release": "v435",
-      "route": "section-I-recheck",
+      "release": "v670",
+      "route": "source-review",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed.",
       "locator": "p. 798",
       "outcome": "VERIFIED",
-      "changedAt": "2026-10-11T17:02:00.731168+03:00"
+      "changedAt": "2026-12-12T22:51:34+02:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Bedroom upstairs and toilet downstairs.** Separating bedroom and toilet across floors forces unsafe stair climbing day and night."
+          "body": ". Bedroom up, toilet down.** She cannot reach her bedroom safely."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Bedroom and toilet both downstairs.** Placing sleeping and toileting downstairs matches her ability to walk level ground safely (p. 798)."
+          "body": ". Bedroom and toilet down.** This matches her abilities on the level."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Bedroom downstairs and toilet upstairs.** Keeping the toilet upstairs forces repeated daily stair trips she cannot perform safely."
+          "body": ". Bedroom down, toilet up.** She cannot reach the toilet safely."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Bedroom upstairs with evening help.** Evening-only assistance leaves daytime and nighttime stair transfers completely uncovered without support."
+          "body": ". Bedroom up with evening help.** There is no reliable helper, and she needs the toilet at other times."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**A patient who walks level ground alone but cannot climb stairs needs single-floor living.** Discharge home without stairs requires either full-time caregiver assistance or relocating sleeping, toileting, and washing downstairs. An occupational or physical therapist home assessment confirms safe ground-floor setup.\n"
+        "text": "**A patient who cannot manage stairs can return home only if the home is rearranged to live on the ground floor, with safe transfers and short walks on a level surface, or a caregiver helps with daily tasks, or the patient stays with family on one floor.**\n"
       },
       {
         "options": [
@@ -84258,7 +84260,7 @@
         ]
       },
       {
-        "text": "\nReference · Hazzard 8e, p. 798. Key note: Hazzard p. 798 introduces the list as “one of three things” and then lists four."
+        "text": "\nReference · Hazzard 8e, p. 798."
       }
     ]
   },
@@ -105840,7 +105842,7 @@
     "id": "mcq-58b328e4cbe6658e1392e2ee",
     "sourceIndex": 1296,
     "kind": "practice",
-    "q": "During medication review of a 79-year-old man with cognitive impairment and falls, oxybutynin is identified. Which interpretation of the evidence on bladder antimuscarinics is consistent with the 2023 AGS Beers Criteria?",
+    "q": "During medication review of a 79-year-old man with cognitive impairment and falls, oxybutynin is identified. Which interpretation of the evidence on bladder antimuscarinics is correct?",
     "o": [
       "Comparative studies establish a clear cognitive safety ranking across the class",
       "Oxybutynin has the best evidence of cognitive harm, but all agents warrant caution",
@@ -105852,7 +105854,7 @@
       1
     ],
     "t": "AGS Beers 2023",
-    "explanation": "**Oxybutynin has the strongest evidence for cognitive harm, yet all bladder antimuscarinics warrant caution.** Bladder antimuscarinics carry strong anticholinergic properties that older adults with cognitive impairment or falls should avoid. Comparative studies lack consistent quality to rank other agents safely.\n\n**A. Clear cognitive safety class ranking.** Comparative studies lack consistent quality to establish a reliable class cognitive safety ranking.\n**B. Oxybutynin worst, caution for all.** Oxybutynin carries the clearest cognitive harm evidence, while all bladder antimuscarinics require caution (p. 2074).\n**C. Switching agents avoids cognitive risk.** Switching within bladder antimuscarinics does not eliminate anticholinergic cognitive risk. Inconsistent comparative data mean other agents cannot be assumed cognitively safe.\n**D. Oxybutynin has weakest harm evidence.** Oxybutynin actually has the strongest, not weakest, evidence of adverse cognitive effects.\n\nReference · American Geriatrics Society, 2023 Updated AGS Beers Criteria, J Am Geriatr Soc 2023, Table 7 and footnote, p. 2074, and Table 3.",
+    "explanation": "**Data on whether some bladder antimuscarinics have greater cognitive effects than others lack consistent quality; oxybutynin has the best evidence for adverse cognitive effects, but caution is warranted for all of them.**\n\n**A. Clear ranking.** The data lack consistent quality.\n**B. Oxybutynin best evidence, all need caution.** This is correct.\n**C. Switching avoids the risk.** Caution applies to all agents.\n**D. Oxybutynin weakest evidence.** It has the strongest evidence.\n\nReference · AGS Beers Criteria 2023, Table 7 footnote, p. 2074.",
     "ref": "AGS Beers Criteria 2023 — pp 2074",
     "images": [],
     "topic": 4,
@@ -105864,46 +105866,46 @@
       48
     ],
     "sourceChecked": {
-      "release": "v369",
-      "route": "round5-audit",
+      "release": "v670",
+      "route": "source-review",
       "source": "American Geriatrics Society 2023 Updated AGS Beers Criteria",
-      "locator": "Table 7, p. 2074",
+      "locator": "Table 7, footnote, p. 2074",
       "outcome": "VERIFIED",
-      "changedAt": "2026-11-30T07:00:00+00:00"
+      "changedAt": "2026-12-12T22:51:34+02:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Clear cognitive safety class ranking.** Comparative studies lack consistent quality to establish a reliable class cognitive safety ranking."
+          "body": ". Clear ranking.** The data lack consistent quality."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Oxybutynin worst, caution for all.** Oxybutynin carries the clearest cognitive harm evidence, while all bladder antimuscarinics require caution (p. 2074)."
+          "body": ". Oxybutynin best evidence, all need caution.** This is correct."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Switching agents avoids cognitive risk.** Switching within bladder antimuscarinics does not eliminate anticholinergic cognitive risk. Inconsistent comparative data mean other agents cannot be assumed cognitively safe."
+          "body": ". Switching avoids the risk.** Caution applies to all agents."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Oxybutynin has weakest harm evidence.** Oxybutynin actually has the strongest, not weakest, evidence of adverse cognitive effects."
+          "body": ". Oxybutynin weakest evidence.** It has the strongest evidence."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Oxybutynin has the strongest evidence for cognitive harm, yet all bladder antimuscarinics warrant caution.** Bladder antimuscarinics carry strong anticholinergic properties that older adults with cognitive impairment or falls should avoid. Comparative studies lack consistent quality to rank other agents safely.\n"
+        "text": "**Data on whether some bladder antimuscarinics have greater cognitive effects than others lack consistent quality; oxybutynin has the best evidence for adverse cognitive effects, but caution is warranted for all of them.**\n"
       },
       {
         "options": [
@@ -105926,7 +105928,7 @@
         ]
       },
       {
-        "text": "\nReference · American Geriatrics Society, 2023 Updated AGS Beers Criteria, J Am Geriatr Soc 2023, Table 7 and footnote, p. 2074, and Table 3."
+        "text": "\nReference · AGS Beers Criteria 2023, Table 7 footnote, p. 2074."
       }
     ],
     "content_changed": true
@@ -108601,7 +108603,7 @@
     "id": "mcq-7405c0b803d1747acc182777",
     "sourceIndex": 1326,
     "kind": "practice",
-    "q": "An 80-year-old woman is progressing more slowly than anticipated during rehabilitation after hip-fracture repair, with reduced food intake and intermittent confusion. Which evaluation plan best follows Hazzard?",
+    "q": "An 80-year-old woman is progressing more slowly than anticipated during rehabilitation after hip-fracture repair, with reduced food intake and intermittent confusion. Which evaluation plan is most appropriate?",
     "o": [
       "Repeat hip radiographs, verify hardware alignment, and intensify physical therapy",
       "Assess delirium and depression, review polypharmacy, and address nutritional deficits",
@@ -108613,7 +108615,7 @@
       1
     ],
     "t": "Hazzard",
-    "explanation": "**Evaluate slow post-fracture rehabilitation for delirium, depression, polypharmacy, malnutrition, and social isolation.** Cognition and mood typically recover around 4 months, gait around 9 months, and instrumental activities by 12 months. Addressing reversible medical, psychiatric, and medication barriers through multidisciplinary care restores rehabilitation potential.\n\n**A. Repeat radiographs and intensify therapy.** Without signs of hardware failure, pushing harder therapy cannot overcome confusion or malnutrition.\n**B. Assess delirium, depression, polypharmacy, nutrition.** Intermittent confusion points to delirium or culprit drugs, while poor intake suggests depression (pp. 795, 797, 800–801).\n**C. Stop analgesics and check routine labs.** Abruptly stopping analgesics worsens pain and can aggravate delirium and poor intake.\n**D. Accept plateau and arrange custodial care.** Functional recovery after hip fracture continues for up to 12 months. Reversible contributors to slow progress must be excluded before accepting a functional plateau.\n\nReference · Hazzard 8e, pp. 795, 800–801, Figure 53-5.",
+    "explanation": "**Patients who recover more slowly than expected are assessed for persistent delirium, depression, polypharmacy, vitamin D and other nutritional deficiencies and social isolation, so that a targeted multidisciplinary plan can follow.**\n\n**A. Radiographs and more therapy.** This misses the medical causes of slow recovery.\n**B. Delirium, depression, drugs, nutrition.** These are the factors to assess.\n**C. Stop analgesics, routine labs.** Stopping pain control hinders rehabilitation.\n**D. Accept a plateau.** Recovery continues for up to a year.\n\nReference · Hazzard 8e, p. 800.",
     "ref": "Hazzard Ch 53 — HIP FRACTURES",
     "images": [],
     "topic": 3,
@@ -108625,46 +108627,46 @@
       47
     ],
     "sourceChecked": {
-      "release": "v558",
-      "route": "v556-h8-option-balance",
+      "release": "v670",
+      "route": "source-review",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed.",
-      "locator": "pp. 795, 797, 800–801",
+      "locator": "p. 800",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-09T01:00:00+02:00"
+      "changedAt": "2026-12-12T22:51:34+02:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Repeat radiographs and intensify therapy.** Without signs of hardware failure, pushing harder therapy cannot overcome confusion or malnutrition."
+          "body": ". Radiographs and more therapy.** This misses the medical causes of slow recovery."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Assess delirium, depression, polypharmacy, nutrition.** Intermittent confusion points to delirium or culprit drugs, while poor intake suggests depression (pp. 795, 797, 800–801)."
+          "body": ". Delirium, depression, drugs, nutrition.** These are the factors to assess."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Stop analgesics and check routine labs.** Abruptly stopping analgesics worsens pain and can aggravate delirium and poor intake."
+          "body": ". Stop analgesics, routine labs.** Stopping pain control hinders rehabilitation."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Accept plateau and arrange custodial care.** Functional recovery after hip fracture continues for up to 12 months. Reversible contributors to slow progress must be excluded before accepting a functional plateau."
+          "body": ". Accept a plateau.** Recovery continues for up to a year."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Evaluate slow post-fracture rehabilitation for delirium, depression, polypharmacy, malnutrition, and social isolation.** Cognition and mood typically recover around 4 months, gait around 9 months, and instrumental activities by 12 months. Addressing reversible medical, psychiatric, and medication barriers through multidisciplinary care restores rehabilitation potential.\n"
+        "text": "**Patients who recover more slowly than expected are assessed for persistent delirium, depression, polypharmacy, vitamin D and other nutritional deficiencies and social isolation, so that a targeted multidisciplinary plan can follow.**\n"
       },
       {
         "options": [
@@ -108687,7 +108689,7 @@
         ]
       },
       {
-        "text": "\nReference · Hazzard 8e, pp. 795, 800–801, Figure 53-5."
+        "text": "\nReference · Hazzard 8e, p. 800."
       }
     ],
     "content_changed": true
@@ -120891,7 +120893,7 @@
     "id": "mcq-e2cbf8f48ee04b221662a825",
     "sourceIndex": 1459,
     "kind": "practice",
-    "q": "An older woman who walked independently before her fall sustains a displaced femoral-neck fracture. According to Hazzard, what is the primary reason arthroplasty is usually chosen over internal fixation?",
+    "q": "An older woman who walked independently before her fall sustains a displaced femoral-neck fracture. What is the main reason arthroplasty is usually chosen over internal fixation?",
     "o": [
       "Disruption of fine retinacular arteries creates a risk of nonunion and osteonecrosis",
       "Internal fixation of hip fractures prohibits weight bearing until full fracture union",
@@ -120903,7 +120905,7 @@
       0
     ],
     "t": "Hazzard",
-    "explanation": "**Displaced femoral-neck fractures tear retinacular arteries, making arthroplasty preferable to avoid nonunion and osteonecrosis.** In older adults with displaced fragility fractures, arthroplasty lowers reoperation rates compared with internal fixation. Preserving the head with fixation risks vascular failure when retinacular blood flow is compromised.\n\n**A. Retinacular disruption risks nonunion, osteonecrosis.** Replacing the femoral head avoids relying on retinacular arteries torn by fracture displacement (pp. 794–795).\n**B. Fixation prohibits early weight bearing.** Standard internal fixation permits immediate weight bearing as tolerated after hip-fracture repair.\n**C. Capsule blocks plates or screws.** Joint-capsule fibers do not block hardware placement across the femoral neck. Nondisplaced intracapsular fractures are routinely treated with in situ screws or sliding hip screws.\n**D. Neck-fracture patients cannot heal bone.** Intertrochanteric fracture patients are older and more comorbid yet still heal reliably. Displaced neck fractures fail because of disrupted blood supply, not patient age.\n\nReference · Hazzard 8e, pp. 794–795, Figure 53-2. Bhandari 2017, N Engl J Med. American Academy of Orthopaedic Surgeons, Management of Hip Fractures in Older Adults, 2021, p. 7.",
+    "explanation": "**The femoral neck and head get their main blood supply from fine retinacular arteries of the medial circumflex femoral artery, which a femoral-neck fracture is likely to disrupt, leading to nonunion and osteonecrosis.** Displaced neck fractures are therefore usually managed with arthroplasty.\n\n**A. Retinacular vessels disrupted.** This is the reason.\n**B. No weight bearing after fixation.** Fixation allows weight bearing as tolerated.\n**C. Capsule blocks screws.** This is not the reason.\n**D. Patients cannot heal bone.** Intertrochanteric fractures in older, sicker patients heal well with fixation.\n\nReference · Hazzard 8e, pp. 794–795, Figure 53-2.",
     "ref": "Hazzard Ch 53 — HIP FRACTURES",
     "images": [],
     "topic": 38,
@@ -120915,46 +120917,46 @@
       48
     ],
     "sourceChecked": {
-      "release": "v369",
-      "route": "round5-audit",
+      "release": "v670",
+      "route": "source-review",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed.",
       "locator": "pp. 794–795, Figure 53-2",
       "outcome": "VERIFIED",
-      "changedAt": "2026-11-30T07:00:00+00:00"
+      "changedAt": "2026-12-12T22:51:34+02:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Retinacular disruption risks nonunion, osteonecrosis.** Replacing the femoral head avoids relying on retinacular arteries torn by fracture displacement (pp. 794–795)."
+          "body": ". Retinacular vessels disrupted.** This is the reason."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Fixation prohibits early weight bearing.** Standard internal fixation permits immediate weight bearing as tolerated after hip-fracture repair."
+          "body": ". No weight bearing after fixation.** Fixation allows weight bearing as tolerated."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Capsule blocks plates or screws.** Joint-capsule fibers do not block hardware placement across the femoral neck. Nondisplaced intracapsular fractures are routinely treated with in situ screws or sliding hip screws."
+          "body": ". Capsule blocks screws.** This is not the reason."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Neck-fracture patients cannot heal bone.** Intertrochanteric fracture patients are older and more comorbid yet still heal reliably. Displaced neck fractures fail because of disrupted blood supply, not patient age."
+          "body": ". Patients cannot heal bone.** Intertrochanteric fractures in older, sicker patients heal well with fixation."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Displaced femoral-neck fractures tear retinacular arteries, making arthroplasty preferable to avoid nonunion and osteonecrosis.** In older adults with displaced fragility fractures, arthroplasty lowers reoperation rates compared with internal fixation. Preserving the head with fixation risks vascular failure when retinacular blood flow is compromised.\n"
+        "text": "**The femoral neck and head get their main blood supply from fine retinacular arteries of the medial circumflex femoral artery, which a femoral-neck fracture is likely to disrupt, leading to nonunion and osteonecrosis.** Displaced neck fractures are therefore usually managed with arthroplasty.\n"
       },
       {
         "options": [
@@ -120977,7 +120979,7 @@
         ]
       },
       {
-        "text": "\nReference · Hazzard 8e, pp. 794–795, Figure 53-2. Bhandari 2017, N Engl J Med. American Academy of Orthopaedic Surgeons, Management of Hip Fractures in Older Adults, 2021, p. 7."
+        "text": "\nReference · Hazzard 8e, pp. 794–795, Figure 53-2."
       }
     ],
     "content_changed": true
@@ -122182,7 +122184,7 @@
     "id": "mcq-9eb504634160c4bce04a1d3a",
     "sourceIndex": 1473,
     "kind": "practice",
-    "q": "An 80-year-old woman has lost walking ability after hip-fracture repair and can participate in rehabilitation. Which set of factors should guide selection of her postdischarge rehabilitation setting according to Hazzard?",
+    "q": "An 80-year-old woman has lost walking ability after hip-fracture repair and can participate in rehabilitation. Which set of factors should guide selection of her postdischarge rehabilitation setting?",
     "o": [
       "Functional impairments, therapy participation, social support, and preferences",
       "Implant design, surgical approach, body mass index, and operative blood loss",
@@ -122194,7 +122196,7 @@
       0
     ],
     "t": "Hazzard",
-    "explanation": "**Functional impairments, comorbidities, therapy endurance, social support, and patient preferences determine the rehabilitation setting.** Patients with complex needs and high endurance suit acute inpatient rehabilitation, while lower-endurance patients fit subacute units. Those with milder impairments or strong home support can safely pursue home or outpatient rehabilitation.\n\n**A. Impairments, participation, support, preferences.** Function, therapy tolerance, home support, and personal goals guide postdischarge rehabilitation placement (p. 800). Such clinical factors match therapy intensity and setting safety to the individual patient.\n**B. Implant, approach, BMI, blood loss.** Operative details guide surgical care but do not determine the postdischarge rehabilitation setting.\n**C. Age, fracture side, bone density, ward.** Fracture side, ward type, and bone density do not establish rehabilitation endurance or support.\n**D. Alignment, incision, hemoglobin, sutures.** Wound healing and laboratory values monitor surgical recovery rather than rehabilitation capacity.\n\nReference · Hazzard 8e, pp. 794, 800–801.",
+    "explanation": "**The location of postdischarge rehabilitation is determined by functional impairments, comorbidities, ability to take part in skilled therapy, social support and personal preferences.** Acute inpatient rehabilitation needs 3 hours a day of therapy.\n\n**A. Function, participation, support, preferences.** These decide the setting.\n**B. Implant and surgery details.** These do not decide the rehabilitation setting.\n**C. Age, side, bone density.** These do not decide the setting.\n**D. Radiographs and wound.** These are postoperative checks.\n\nReference · Hazzard 8e, p. 800.",
     "ref": "Hazzard Ch 53 — HIP FRACTURES",
     "images": [],
     "topic": 36,
@@ -122206,46 +122208,46 @@
       48
     ],
     "sourceChecked": {
-      "release": "v369",
-      "route": "round5-audit",
+      "release": "v670",
+      "route": "source-review",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed.",
       "locator": "p. 800",
       "outcome": "VERIFIED",
-      "changedAt": "2026-11-30T07:00:00+00:00"
+      "changedAt": "2026-12-12T22:51:34+02:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Impairments, participation, support, preferences.** Function, therapy tolerance, home support, and personal goals guide postdischarge rehabilitation placement (p. 800). Such clinical factors match therapy intensity and setting safety to the individual patient."
+          "body": ". Function, participation, support, preferences.** These decide the setting."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Implant, approach, BMI, blood loss.** Operative details guide surgical care but do not determine the postdischarge rehabilitation setting."
+          "body": ". Implant and surgery details.** These do not decide the rehabilitation setting."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Age, fracture side, bone density, ward.** Fracture side, ward type, and bone density do not establish rehabilitation endurance or support."
+          "body": ". Age, side, bone density.** These do not decide the setting."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Alignment, incision, hemoglobin, sutures.** Wound healing and laboratory values monitor surgical recovery rather than rehabilitation capacity."
+          "body": ". Radiographs and wound.** These are postoperative checks."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Functional impairments, comorbidities, therapy endurance, social support, and patient preferences determine the rehabilitation setting.** Patients with complex needs and high endurance suit acute inpatient rehabilitation, while lower-endurance patients fit subacute units. Those with milder impairments or strong home support can safely pursue home or outpatient rehabilitation.\n"
+        "text": "**The location of postdischarge rehabilitation is determined by functional impairments, comorbidities, ability to take part in skilled therapy, social support and personal preferences.** Acute inpatient rehabilitation needs 3 hours a day of therapy.\n"
       },
       {
         "options": [
@@ -122268,7 +122270,7 @@
         ]
       },
       {
-        "text": "\nReference · Hazzard 8e, pp. 794, 800–801."
+        "text": "\nReference · Hazzard 8e, p. 800."
       }
     ],
     "content_changed": true
@@ -123835,7 +123837,7 @@
     "id": "mcq-a4807426f3dd39e385e55c77",
     "sourceIndex": 1491,
     "kind": "practice",
-    "q": "An older adult has persistent pain after orthopedic surgery that worsens during physical therapy. A surgical complication has been excluded. Which pain-regimen plan matches Hazzard's approach to supporting rehabilitation?",
+    "q": "An older adult has persistent pain after orthopedic surgery that worsens during physical therapy. A surgical complication has been excluded. Which pain regimen best supports rehabilitation?",
     "o": [
       "Give analgesia on request after pain appears during exercise",
       "Concentrate analgesia at night to improve the patient's rest",
@@ -123847,7 +123849,7 @@
       3
     ],
     "t": "Hazzard",
-    "explanation": "**Postoperative analgesia should provide sustained background relief, minimize sedation, and anticipate therapy-induced pain.** Multimodal regimens incorporating a preoperative nerve block improve mobility participation while reducing opioid sedation. Inadequately treated postoperative pain limits physical therapy and increases the risk of delirium.\n\n**A. On-request analgesia after pain appears.** As-needed dosing reacts after severe pain has already disrupted physical therapy. On-request regimens suit unpredictable pain rather than predictable therapy-associated pain spikes.\n**B. Concentrate analgesia at night.** Nighttime dosing leaves daytime physical therapy sessions uncovered when pain peaks. Rest helps recovery, but daytime analgesia is essential for active mobilization.\n**C. Sustained analgesia without therapy adjustment.** Background analgesia alone fails to cover predictable pain surges during physical therapy.\n**D. Sustained relief and therapy anticipation.** Scheduled background analgesia plus pre-therapy dosing controls activity pain while limiting sedation (p. 797). Combined scheduled and pre-session analgesia enables effective participation once complications are excluded.\n\nReference · Hazzard 8e, pp. 795, 797. American Academy of Orthopaedic Surgeons, Management of Hip Fractures in Older Adults, 2021, p. 9.",
+    "explanation": "**Adequate treatment of postoperative pain maximizes participation in physical therapy; the regimen gives sustained relief early, minimizes sedation and anticipates episodic pain with activities such as therapy sessions.**\n\n**A. On request after pain.** This lets pain block therapy.\n**B. Mostly at night.** Pain during daytime therapy goes untreated.\n**C. Sustained without therapy adjustment.** Episodic increases with therapy are anticipated.\n**D. Sustained and anticipatory.** This supports rehabilitation.\n\nReference · Hazzard 8e, p. 797.",
     "ref": "Hazzard Ch 53 — HIP FRACTURES",
     "images": [],
     "topic": 14,
@@ -123856,46 +123858,46 @@
     "chapterTitle": "HIP FRACTURES",
     "sourceType": "Hazzard practice",
     "sourceChecked": {
-      "release": "v435",
-      "route": "section-I-recheck",
+      "release": "v670",
+      "route": "source-review",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed.",
       "locator": "p. 797",
       "outcome": "VERIFIED",
-      "changedAt": "2026-10-11T17:02:00.731168+03:00"
+      "changedAt": "2026-12-12T22:51:34+02:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". On-request analgesia after pain appears.** As-needed dosing reacts after severe pain has already disrupted physical therapy. On-request regimens suit unpredictable pain rather than predictable therapy-associated pain spikes."
+          "body": ". On request after pain.** This lets pain block therapy."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Concentrate analgesia at night.** Nighttime dosing leaves daytime physical therapy sessions uncovered when pain peaks. Rest helps recovery, but daytime analgesia is essential for active mobilization."
+          "body": ". Mostly at night.** Pain during daytime therapy goes untreated."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Sustained analgesia without therapy adjustment.** Background analgesia alone fails to cover predictable pain surges during physical therapy."
+          "body": ". Sustained without therapy adjustment.** Episodic increases with therapy are anticipated."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Sustained relief and therapy anticipation.** Scheduled background analgesia plus pre-therapy dosing controls activity pain while limiting sedation (p. 797). Combined scheduled and pre-session analgesia enables effective participation once complications are excluded."
+          "body": ". Sustained and anticipatory.** This supports rehabilitation."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Postoperative analgesia should provide sustained background relief, minimize sedation, and anticipate therapy-induced pain.** Multimodal regimens incorporating a preoperative nerve block improve mobility participation while reducing opioid sedation. Inadequately treated postoperative pain limits physical therapy and increases the risk of delirium.\n"
+        "text": "**Adequate treatment of postoperative pain maximizes participation in physical therapy; the regimen gives sustained relief early, minimizes sedation and anticipates episodic pain with activities such as therapy sessions.**\n"
       },
       {
         "options": [
@@ -123918,9 +123920,10 @@
         ]
       },
       {
-        "text": "\nReference · Hazzard 8e, pp. 795, 797. American Academy of Orthopaedic Surgeons, Management of Hip Fractures in Older Adults, 2021, p. 9."
+        "text": "\nReference · Hazzard 8e, p. 797."
       }
-    ]
+    ],
+    "content_changed": true
   },
   {
     "id": "mcq-fe3ed1ff87e9893db1784b95",
@@ -254098,7 +254101,7 @@
     "id": "mcq-2d29fd926d9833c7a543e2f0",
     "sourceIndex": 4750,
     "kind": "practice",
-    "q": "An 80-year-old woman falls onto her side and walks into the clinic with persistent hip pain. Which statement best reflects Hazzard's guidance on evaluating her for a hip fracture?",
+    "q": "An 80-year-old woman falls onto her side and walks into the clinic with persistent hip pain. Which statement is correct about evaluating her for a hip fracture?",
     "o": [
       "Nondisplaced or hairline fractures can permit painful weight bearing and walking",
       "Displaced femoral-neck fractures can permit walking when the joint capsule is intact",
@@ -254110,7 +254113,7 @@
       0
     ],
     "t": "Hazzard",
-    "explanation": "**Being able to walk does not exclude a nondisplaced or hairline hip fracture.** Although displaced fractures typically cause a shortened, externally rotated leg, nondisplaced fractures maintain alignment and permit painful walking. Gentle leg rolling or MRI when radiographs are negative prevents missed fractures from displacing.\n\n**A. Nondisplaced fractures permit painful walking.** Nondisplaced or hairline fractures preserve bony alignment, allowing painful weight bearing (p. 794). Unrecognized fractures still need non-weight bearing or fixation to prevent later displacement.\n**B. Displaced fractures permit walking.** Displaced femoral-neck fractures produce leg shortening and external rotation, preventing weight bearing.\n**C. Weight bearing excludes intracapsular fracture.** Nondisplaced femoral-neck fractures are intracapsular injuries that can still allow painful walking.\n**D. Normal alignment excludes hip fracture.** Absent shortening and external rotation rule out displacement, not a nondisplaced hip fracture. Persistent hip pain after a fall requires imaging, including MRI if radiographs appear normal.\n\nReference · Hazzard 8e, p. 794.",
+    "explanation": "**Most patients with a hip fracture cannot bear weight, but a small proportion have nondisplaced or hairline fractures and can bear weight and walk with pain; these can progress to displaced fractures if missed.**\n\n**A. Hairline fractures permit walking.** This is why walking does not exclude fracture.\n**B. Displaced neck fractures permit walking.** Displaced fractures usually prevent weight bearing.\n**C. Weight bearing excludes intracapsular fracture.** Nondisplaced fractures can allow it.\n**D. No shortening excludes fracture.** Nondisplaced fractures may lack the classic deformity.\n\nReference · Hazzard 8e, p. 794.",
     "ref": "Hazzard 8e Ch 53 · p. 794",
     "images": [],
     "topic": 48,
@@ -254121,12 +254124,12 @@
     "source": "drill",
     "drillNumber": 3,
     "sourceChecked": {
-      "release": "v369",
-      "route": "round5-audit",
+      "release": "v670",
+      "route": "source-review",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed.",
       "locator": "p. 794",
       "outcome": "VERIFIED",
-      "changedAt": "2026-11-30T07:00:00+00:00"
+      "changedAt": "2026-12-12T22:51:34+02:00"
     },
     "content_changed": true,
     "optionRationales": [
@@ -254134,34 +254137,34 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Nondisplaced fractures permit painful walking.** Nondisplaced or hairline fractures preserve bony alignment, allowing painful weight bearing (p. 794). Unrecognized fractures still need non-weight bearing or fixation to prevent later displacement."
+          "body": ". Hairline fractures permit walking.** This is why walking does not exclude fracture."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Displaced fractures permit walking.** Displaced femoral-neck fractures produce leg shortening and external rotation, preventing weight bearing."
+          "body": ". Displaced neck fractures permit walking.** Displaced fractures usually prevent weight bearing."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Weight bearing excludes intracapsular fracture.** Nondisplaced femoral-neck fractures are intracapsular injuries that can still allow painful walking."
+          "body": ". Weight bearing excludes intracapsular fracture.** Nondisplaced fractures can allow it."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Normal alignment excludes hip fracture.** Absent shortening and external rotation rule out displacement, not a nondisplaced hip fracture. Persistent hip pain after a fall requires imaging, including MRI if radiographs appear normal."
+          "body": ". No shortening excludes fracture.** Nondisplaced fractures may lack the classic deformity."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Being able to walk does not exclude a nondisplaced or hairline hip fracture.** Although displaced fractures typically cause a shortened, externally rotated leg, nondisplaced fractures maintain alignment and permit painful walking. Gentle leg rolling or MRI when radiographs are negative prevents missed fractures from displacing.\n"
+        "text": "**Most patients with a hip fracture cannot bear weight, but a small proportion have nondisplaced or hairline fractures and can bear weight and walk with pain; these can progress to displaced fractures if missed.**\n"
       },
       {
         "options": [
@@ -254192,7 +254195,7 @@
     "id": "mcq-f5f0052431f8612a4f49e3a7",
     "sourceIndex": 4751,
     "kind": "practice",
-    "q": "An 81-year-old woman remains unable to bear weight after a fall and has hip pain with gentle rolling of the leg. Initial plain radiographs are negative, yet clinical suspicion of fracture persists. Which next diagnostic step does Hazzard recommend?",
+    "q": "An 81-year-old woman remains unable to bear weight after a fall and has hip pain with gentle rolling of the leg. Initial plain radiographs are negative, yet clinical suspicion of fracture persists. Which next diagnostic step is most appropriate?",
     "o": [
       "Repeat standard plain radiographs after hospital discharge",
       "Obtain magnetic resonance imaging of the affected hip",
@@ -254204,7 +254207,7 @@
       1
     ],
     "t": "Hazzard",
-    "explanation": "**Obtain hip magnetic resonance imaging when plain radiographs are negative despite persistent fracture suspicion.** MRI detects occult bone marrow edema and fracture lines with greater sensitivity than computed tomography. Identifying nondisplaced fractures prevents progression to displaced fractures through timely non-weight bearing or in situ fixation.\n\n**A. Repeat plain radiographs after discharge.** Discharging a patient with suspected occult hip fracture risks acute displacement.\n**B. MRI of the affected hip.** Magnetic resonance imaging detects marrow edema and occult fractures after negative radiographs (p. 794).\n**C. CT of hip and femur.** Computed tomography shows cortical detail but misses marrow edema more often than MRI.\n**D. Bedside hip joint ultrasonography.** Ultrasonography cannot reliably visualize trabecular bone marrow edema of an occult hip fracture.\n\nReference · Hazzard 8e, p. 794.",
+    "explanation": "**If plain radiographs are negative, MRI should be performed to look for bone marrow edema and fracture; MRI is more sensitive than CT.**\n\n**A. Repeat radiographs later.** This delays diagnosis and risks displacement.\n**B. MRI.** It is the next step.\n**C. CT.** MRI is more sensitive.\n**D. Ultrasound.** It is not the recommended test.\n\nReference · Hazzard 8e, p. 794.",
     "ref": "Hazzard 8e Ch 53 · p. 794",
     "images": [],
     "topic": 48,
@@ -254215,12 +254218,12 @@
     "source": "drill",
     "drillNumber": 4,
     "sourceChecked": {
-      "release": "v369",
-      "route": "round5-audit",
+      "release": "v670",
+      "route": "source-review",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed.",
       "locator": "p. 794",
       "outcome": "VERIFIED",
-      "changedAt": "2026-11-30T07:00:00+00:00"
+      "changedAt": "2026-12-12T22:51:34+02:00"
     },
     "content_changed": true,
     "optionRationales": [
@@ -254228,34 +254231,34 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Repeat plain radiographs after discharge.** Discharging a patient with suspected occult hip fracture risks acute displacement."
+          "body": ". Repeat radiographs later.** This delays diagnosis and risks displacement."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". MRI of the affected hip.** Magnetic resonance imaging detects marrow edema and occult fractures after negative radiographs (p. 794)."
+          "body": ". MRI.** It is the next step."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". CT of hip and femur.** Computed tomography shows cortical detail but misses marrow edema more often than MRI."
+          "body": ". CT.** MRI is more sensitive."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Bedside hip joint ultrasonography.** Ultrasonography cannot reliably visualize trabecular bone marrow edema of an occult hip fracture."
+          "body": ". Ultrasound.** It is not the recommended test."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Obtain hip magnetic resonance imaging when plain radiographs are negative despite persistent fracture suspicion.** MRI detects occult bone marrow edema and fracture lines with greater sensitivity than computed tomography. Identifying nondisplaced fractures prevents progression to displaced fractures through timely non-weight bearing or in situ fixation.\n"
+        "text": "**If plain radiographs are negative, MRI should be performed to look for bone marrow edema and fracture; MRI is more sensitive than CT.**\n"
       },
       {
         "options": [
@@ -254286,7 +254289,7 @@
     "id": "mcq-5fd00366f45d518a12b162fb",
     "sourceIndex": 4752,
     "kind": "practice",
-    "q": "A displaced intracapsular femoral-neck fracture compromises perfusion to the femoral head and typically leads to arthroplasty. According to Hazzard, which vessels provide the main blood supply to the femoral neck and head?",
+    "q": "A displaced intracapsular femoral-neck fracture compromises perfusion to the femoral head and typically leads to arthroplasty. Which vessels provide the main blood supply to the femoral neck and head?",
     "o": [
       "Fine retinacular arteries stemming from the medial circumflex femoral artery",
       "Descending muscular branches stemming from the lateral circumflex femoral artery",
@@ -254298,7 +254301,7 @@
       0
     ],
     "t": "Hazzard",
-    "explanation": "**Fine retinacular arteries from the medial circumflex femoral artery supply the femoral neck and head.** These delicate intracapsular vessels hug the femoral neck and tear easily when a fracture displaces. Disrupting this perfusion causes nonunion and osteonecrosis, so displaced femoral-neck fractures usually require arthroplasty.\n\n**A. Medial circumflex retinacular arteries.** Medial circumflex femoral retinacular arteries supply the femoral neck and head (pp. 794–795). Displaced intracapsular fractures readily tear these vessels and compromise femoral-head viability.\n**B. Lateral circumflex descending branches.** Lateral circumflex femoral branches supply the thigh and trochanteric area, not the head.\n**C. Intertrochanteric collateral arteries.** Intertrochanteric collateral vessels nourish the trochanters, not the intracapsular femoral head.\n**D. Subtrochanteric perforating branches.** Subtrochanteric perforating vessels supply the proximal shaft below the lesser trochanter. Distal shaft branches do not cross the hip capsule to perfuse the head.\n\nReference · Hazzard 8e, pp. 794–795, Figure 53-2.",
+    "explanation": "**The femoral neck and head derive their main blood supply from fine retinacular arteries that stem from the medial circumflex femoral artery, closely apposed to the neck.**\n\n**A. Retinacular arteries from the medial circumflex.** These are the main supply.\n**B. Lateral circumflex branches.** These are not the main supply to the head.\n**C. Intertrochanteric collaterals.** The intertrochanteric region's own supply is redundant, but it does not feed the head.\n**D. Subtrochanteric perforators.** These are not the main supply.\n\nReference · Hazzard 8e, pp. 794–795, Figure 53-2.",
     "ref": "Hazzard 8e Ch 53 · p794",
     "images": [],
     "topic": 48,
@@ -254309,46 +254312,46 @@
     "source": "drill",
     "drillNumber": 5,
     "sourceChecked": {
-      "release": "v369",
-      "route": "round5-audit",
+      "release": "v670",
+      "route": "source-review",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed.",
       "locator": "pp. 794–795, Figure 53-2",
       "outcome": "VERIFIED",
-      "changedAt": "2026-11-30T07:00:00+00:00"
+      "changedAt": "2026-12-12T22:51:34+02:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Medial circumflex retinacular arteries.** Medial circumflex femoral retinacular arteries supply the femoral neck and head (pp. 794–795). Displaced intracapsular fractures readily tear these vessels and compromise femoral-head viability."
+          "body": ". Retinacular arteries from the medial circumflex.** These are the main supply."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Lateral circumflex descending branches.** Lateral circumflex femoral branches supply the thigh and trochanteric area, not the head."
+          "body": ". Lateral circumflex branches.** These are not the main supply to the head."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Intertrochanteric collateral arteries.** Intertrochanteric collateral vessels nourish the trochanters, not the intracapsular femoral head."
+          "body": ". Intertrochanteric collaterals.** The intertrochanteric region's own supply is redundant, but it does not feed the head."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Subtrochanteric perforating branches.** Subtrochanteric perforating vessels supply the proximal shaft below the lesser trochanter. Distal shaft branches do not cross the hip capsule to perfuse the head."
+          "body": ". Subtrochanteric perforators.** These are not the main supply."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Fine retinacular arteries from the medial circumflex femoral artery supply the femoral neck and head.** These delicate intracapsular vessels hug the femoral neck and tear easily when a fracture displaces. Disrupting this perfusion causes nonunion and osteonecrosis, so displaced femoral-neck fractures usually require arthroplasty.\n"
+        "text": "**The femoral neck and head derive their main blood supply from fine retinacular arteries that stem from the medial circumflex femoral artery, closely apposed to the neck.**\n"
       },
       {
         "options": [
@@ -254383,7 +254386,7 @@
     "q": "Why is internal fixation usually suitable for intertrochanteric hip fractures?",
     "o": [
       "Patients with these fractures tend to be younger, with fewer comorbidities",
-      "Most fractures in this region are nondisplaced and need only in situ fixation",
+      "Fractures in this region are mostly nondisplaced and need in situ fixation",
       "Arthroplasty gives poorer long-term results and more pain in active patients",
       "The blood supply to this region is plentiful and redundant, so it heals well"
     ],
@@ -254392,7 +254395,7 @@
       3
     ],
     "t": "Hazzard",
-    "explanation": "**The intertrochanteric region has a plentiful, redundant blood supply, so fractures heal after internal fixation.** Because these extracapsular fractures lie between the trochanters, nonunion and osteonecrosis are uncommon. Surgeons fix stable fractures with a sliding hip screw or nail, and unstable fractures with a cephalomedullary nail.\n\n**A. Younger patients with fewer comorbidities.** Patients with intertrochanteric fractures are actually older and carry more comorbidities. Internal fixation succeeds because of local vascularity, not younger patient age.\n**B. Mostly nondisplaced needing in situ fixation.** Only a small fraction of hip fractures are nondisplaced. Displaced and nondisplaced intertrochanteric fractures are stabilized with a plate, screw, or nail.\n**C. Poorer arthroplasty results in active patients.** Total hip arthroplasty gives strong results in active patients with neck fractures. Fixation suits intertrochanteric fractures because the bone heals reliably, not because arthroplasty fails.\n**D. Plentiful redundant blood supply.** Rich intertrochanteric circulation enables reliable bone union after internal fixation (p. 794). Surgeons can therefore preserve the native femoral head without replacement.\n\nReference · Hazzard 8e, p. 794. Bhandari 2017, N Engl J Med. American Academy of Orthopaedic Surgeons, Management of Hip Fractures in Older Adults, 2021, pp. 8–9.",
+    "explanation": "**The intertrochanteric area has a plentiful and redundant blood supply, so nonunion and osteonecrosis are less common and fractures heal well after internal fixation with a hip plate and screw or an intramedullary screw.**\n\n**A. Younger patients.** Intertrochanteric patients tend to be older with more comorbidities.\n**B. Mostly nondisplaced.** This is not the reason.\n**C. Arthroplasty worse.** Total hip replacement gives better results in active neck-fracture patients.\n**D. Plentiful blood supply.** This is why fixation works.\n\nReference · Hazzard 8e, p. 794.",
     "ref": "Hazzard 8e Ch 53 · p794",
     "images": [],
     "topic": 48,
@@ -254407,34 +254410,34 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Younger patients with fewer comorbidities.** Patients with intertrochanteric fractures are actually older and carry more comorbidities. Internal fixation succeeds because of local vascularity, not younger patient age."
+          "body": ". Younger patients.** Intertrochanteric patients tend to be older with more comorbidities."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Mostly nondisplaced needing in situ fixation.** Only a small fraction of hip fractures are nondisplaced. Displaced and nondisplaced intertrochanteric fractures are stabilized with a plate, screw, or nail."
+          "body": ". Mostly nondisplaced.** This is not the reason."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Poorer arthroplasty results in active patients.** Total hip arthroplasty gives strong results in active patients with neck fractures. Fixation suits intertrochanteric fractures because the bone heals reliably, not because arthroplasty fails."
+          "body": ". Arthroplasty worse.** Total hip replacement gives better results in active neck-fracture patients."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Plentiful redundant blood supply.** Rich intertrochanteric circulation enables reliable bone union after internal fixation (p. 794). Surgeons can therefore preserve the native femoral head without replacement."
+          "body": ". Plentiful blood supply.** This is why fixation works."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**The intertrochanteric region has a plentiful, redundant blood supply, so fractures heal after internal fixation.** Because these extracapsular fractures lie between the trochanters, nonunion and osteonecrosis are uncommon. Surgeons fix stable fractures with a sliding hip screw or nail, and unstable fractures with a cephalomedullary nail.\n"
+        "text": "**The intertrochanteric area has a plentiful and redundant blood supply, so nonunion and osteonecrosis are less common and fractures heal well after internal fixation with a hip plate and screw or an intramedullary screw.**\n"
       },
       {
         "options": [
@@ -254457,16 +254460,16 @@
         ]
       },
       {
-        "text": "\nReference · Hazzard 8e, p. 794. Bhandari 2017, N Engl J Med. American Academy of Orthopaedic Surgeons, Management of Hip Fractures in Older Adults, 2021, pp. 8–9."
+        "text": "\nReference · Hazzard 8e, p. 794."
       }
     ],
     "sourceChecked": {
-      "release": "v369",
-      "route": "round5-audit",
+      "release": "v670",
+      "route": "source-review",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed.",
       "locator": "p. 794",
       "outcome": "VERIFIED",
-      "changedAt": "2026-11-30T07:00:00+00:00"
+      "changedAt": "2026-12-12T22:51:34+02:00"
     },
     "content_changed": true
   },
@@ -254474,7 +254477,7 @@
     "id": "mcq-933036ea40a797a9394778fb",
     "sourceIndex": 4754,
     "kind": "practice",
-    "q": "What does Hazzard report regarding mortality after hip-fracture repair with general versus spinal anesthesia?",
+    "q": "How does mortality after hip-fracture repair compare between general and spinal anesthesia?",
     "o": [
       "Spinal anesthesia lowers postoperative mortality compared with general anesthesia",
       "No mortality difference has been found between general and spinal anesthesia",
@@ -254486,7 +254489,7 @@
       1
     ],
     "t": "Hazzard",
-    "explanation": "**No mortality difference has been found between general and spinal anesthesia for hip-fracture repair.** Meta-analyses and a 1,600-patient trial showed similar 30-day, 60-day, and 1-year survival and similar delirium rates. Either technique is appropriate, and a preoperative regional nerve block reduces pain regardless of anesthetic choice.\n\n**A. Spinal anesthesia lowers mortality.** Large randomized trials and meta-analyses show no survival advantage for spinal anesthesia.\n**B. No mortality difference between techniques.** General and spinal anesthesia show comparable survival through one year after surgery (p. 797). The two approaches also yield similar rates of delirium and postoperative ambulation.\n**C. General anesthesia lowers mortality.** General anesthesia offers no survival benefit over spinal anesthesia after hip-fracture repair.\n**D. Benefit in octogenarians, harm in younger.** Studies report no age-dependent reversal in mortality between spinal and general anesthesia. The large trial enrolled adults aged 50 and older and found no difference overall.\n\nReference · Hazzard 8e, pp. 388, 797. Neuman 2021, N Engl J Med. Vail 2024, Anesthesiology.",
+    "explanation": "**No differences in mortality have been found between general and spinal anesthesia; a preoperative regional nerve block decreases pain.**\n\n**A. Spinal lowers mortality.** No difference has been found.\n**B. No difference.** This is correct.\n**C. General lowers mortality.** No difference has been found.\n**D. Age-dependent effect.** No such pattern has been found.\n\nReference · Hazzard 8e, p. 797.",
     "ref": "Hazzard 8e Ch 53 · p. 797",
     "images": [],
     "topic": 48,
@@ -254497,12 +254500,12 @@
     "source": "drill",
     "drillNumber": 8,
     "sourceChecked": {
-      "release": "v353",
-      "route": "audit",
+      "release": "v670",
+      "route": "source-review",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed.",
       "locator": "p. 797",
       "outcome": "VERIFIED",
-      "changedAt": "2026-11-29T16:00:00Z"
+      "changedAt": "2026-12-12T22:51:34+02:00"
     },
     "content_changed": true,
     "optionRationales": [
@@ -254510,34 +254513,34 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Spinal anesthesia lowers mortality.** Large randomized trials and meta-analyses show no survival advantage for spinal anesthesia."
+          "body": ". Spinal lowers mortality.** No difference has been found."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". No mortality difference between techniques.** General and spinal anesthesia show comparable survival through one year after surgery (p. 797). The two approaches also yield similar rates of delirium and postoperative ambulation."
+          "body": ". No difference.** This is correct."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". General anesthesia lowers mortality.** General anesthesia offers no survival benefit over spinal anesthesia after hip-fracture repair."
+          "body": ". General lowers mortality.** No difference has been found."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Benefit in octogenarians, harm in younger.** Studies report no age-dependent reversal in mortality between spinal and general anesthesia. The large trial enrolled adults aged 50 and older and found no difference overall."
+          "body": ". Age-dependent effect.** No such pattern has been found."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**No mortality difference has been found between general and spinal anesthesia for hip-fracture repair.** Meta-analyses and a 1,600-patient trial showed similar 30-day, 60-day, and 1-year survival and similar delirium rates. Either technique is appropriate, and a preoperative regional nerve block reduces pain regardless of anesthetic choice.\n"
+        "text": "**No differences in mortality have been found between general and spinal anesthesia; a preoperative regional nerve block decreases pain.**\n"
       },
       {
         "options": [
@@ -254560,7 +254563,7 @@
         ]
       },
       {
-        "text": "\nReference · Hazzard 8e, pp. 388, 797. Neuman 2021, N Engl J Med. Vail 2024, Anesthesiology."
+        "text": "\nReference · Hazzard 8e, p. 797."
       }
     ]
   },
@@ -254568,7 +254571,7 @@
     "id": "mcq-c51ca824dc562703670a0b4d",
     "sourceIndex": 4755,
     "kind": "practice",
-    "q": "An older adult had hip fracture repair yesterday after a preoperative nerve block. Which postoperative analgesic plan follows Hazzard?",
+    "q": "An older adult had hip fracture repair yesterday after a preoperative nerve block. Which postoperative analgesic plan is appropriate?",
     "o": [
       "Scheduled intravenous opioids for two days, then oral analgesics as needed",
       "Analgesics given as needed, relying on the nerve block for early pain",
@@ -254580,7 +254583,7 @@
       2
     ],
     "t": "Hazzard",
-    "explanation": "**Pain control after hip fracture should support early mobilization.** Anticipate both background pain and pain during activity while minimizing sedation.\n\n**A. Scheduled intravenous opioids.** A preoperative block often reduces early opioid requirements. Routine intravenous dosing adds sedation risk, while later as-needed dosing may leave gaps in relief.\n**B. Reliance on a block.** A single regional block can last 8–12 hours depending on the dose. Plan for when its effect wanes.\n**C. Scheduled oral relief and a planned dose before therapy.** This provides sustained coverage and anticipates movement-related pain. Individualize the regimen because the optimal drug combination is uncertain.\n**D. Reducing doses on therapy days.** Resting pain can underestimate the pain of walking and transfers. Reducing coverage during activity can impede rehabilitation.\n\nReference · Hazzard 8e, pp. 388, 797. American Academy of Orthopaedic Surgeons, Management of Hip Fractures in Older Adults, 2021, p. 9.",
+    "explanation": "**The preoperative nerve block helps postoperative pain, and intravenous pain medicine is usually not needed after surgery; a customized regimen gives sustained relief early, minimizes sedation and anticipates pain with therapy.**\n\n**A. Scheduled IV opioids.** IV analgesia is usually not needed after a block.\n**B. As needed only.** This leaves gaps when the block wears off.\n**C. Scheduled oral plus a pre-therapy dose.** This is the plan.\n**D. Less on therapy days.** Pain increases with therapy and is anticipated.\n\nReference · Hazzard 8e, p. 797.",
     "ref": "Hazzard 8e Ch 53 · p797",
     "images": [],
     "topic": 48,
@@ -254595,34 +254598,34 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Scheduled intravenous opioids.** A preoperative block often reduces early opioid requirements. Routine intravenous dosing adds sedation risk, while later as-needed dosing may leave gaps in relief."
+          "body": ". Scheduled IV opioids.** IV analgesia is usually not needed after a block."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Reliance on a block.** A single regional block can last 8–12 hours depending on the dose. Plan for when its effect wanes."
+          "body": ". As needed only.** This leaves gaps when the block wears off."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Scheduled oral relief and a planned dose before therapy.** This provides sustained coverage and anticipates movement-related pain. Individualize the regimen because the optimal drug combination is uncertain."
+          "body": ". Scheduled oral plus a pre-therapy dose.** This is the plan."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Reducing doses on therapy days.** Resting pain can underestimate the pain of walking and transfers. Reducing coverage during activity can impede rehabilitation."
+          "body": ". Less on therapy days.** Pain increases with therapy and is anticipated."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Pain control after hip fracture should support early mobilization.** Anticipate both background pain and pain during activity while minimizing sedation.\n"
+        "text": "**The preoperative nerve block helps postoperative pain, and intravenous pain medicine is usually not needed after surgery; a customized regimen gives sustained relief early, minimizes sedation and anticipates pain with therapy.**\n"
       },
       {
         "options": [
@@ -254645,16 +254648,16 @@
         ]
       },
       {
-        "text": "\nReference · Hazzard 8e, pp. 388, 797. American Academy of Orthopaedic Surgeons, Management of Hip Fractures in Older Adults, 2021, p. 9."
+        "text": "\nReference · Hazzard 8e, p. 797."
       }
     ],
     "sourceChecked": {
-      "release": "v369",
-      "route": "round5-audit",
+      "release": "v670",
+      "route": "source-review",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed.",
       "locator": "p. 797",
       "outcome": "VERIFIED",
-      "changedAt": "2026-11-30T07:00:00+00:00"
+      "changedAt": "2026-12-12T22:51:34+02:00"
     },
     "content_changed": true
   },
@@ -254662,7 +254665,7 @@
     "id": "mcq-0a63208e45116303a0b0cff2",
     "sourceIndex": 4756,
     "kind": "practice",
-    "q": "An older woman hospitalized after hip-fracture repair has vitamin D deficiency while bisphosphonate therapy is being planned for secondary fracture prevention. Which sequence follows Hazzard?",
+    "q": "An older woman hospitalized after hip-fracture repair has vitamin D deficiency while bisphosphonate therapy is being planned for secondary fracture prevention. Which sequence is appropriate?",
     "o": [
       "Replete the vitamin D level prior to starting a bisphosphonate",
       "Start a bisphosphonate immediately and replete vitamin D at follow-up",
@@ -254674,7 +254677,7 @@
       0
     ],
     "t": "Hazzard",
-    "explanation": "**Vitamin D deficiency is common after hip fracture and contributes to bone loss, weakness and falls.** Hospital admission offers an opportunity to begin secondary fracture prevention.\n\n**A. Replete vitamin D first.** Check the level during admission if it was not measured recently. Correct deficiency before starting a bisphosphonate.\n**B. Bisphosphonate now, vitamin D later.** Starting a bisphosphonate before correcting vitamin D reverses the recommended treatment sequence. Post-fracture zoledronic acid trials paired bisphosphonate therapy with vitamin D and calcium supplementation.\n**C. Defer both until bone union.** Prompt bisphosphonate therapy after repair does not impair fracture healing. Deferring care misses the inpatient window to correct deficiency and lower refracture risk.\n**D. Bisphosphonate alone.** Antiresorptive treatment does not correct the underlying vitamin D deficiency.\n\nReference · Hazzard 8e, pp. 796–798. Bhandari 2017, N Engl J Med. Harrison 22e, p. 3304.",
+    "explanation": "**If antiresorptive therapy is planned, vitamin D should be repleted before starting a bisphosphonate, so a serum vitamin D level is checked during the hospital stay if not done recently.**\n\n**A. Replete, then bisphosphonate.** This is the order.\n**B. Bisphosphonate first.** Vitamin D is repleted first.\n**C. Defer both.** Secondary prevention should not wait for union.\n**D. Bisphosphonate alone.** Low vitamin D is corrected first.\n\nReference · Hazzard 8e, pp. 796, 798.",
     "ref": "Hazzard 8e Ch 53 · p. 798",
     "images": [],
     "topic": 48,
@@ -254689,34 +254692,34 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Replete vitamin D first.** Check the level during admission if it was not measured recently. Correct deficiency before starting a bisphosphonate."
+          "body": ". Replete, then bisphosphonate.** This is the order."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Bisphosphonate now, vitamin D later.** Starting a bisphosphonate before correcting vitamin D reverses the recommended treatment sequence. Post-fracture zoledronic acid trials paired bisphosphonate therapy with vitamin D and calcium supplementation."
+          "body": ". Bisphosphonate first.** Vitamin D is repleted first."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Defer both until bone union.** Prompt bisphosphonate therapy after repair does not impair fracture healing. Deferring care misses the inpatient window to correct deficiency and lower refracture risk."
+          "body": ". Defer both.** Secondary prevention should not wait for union."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Bisphosphonate alone.** Antiresorptive treatment does not correct the underlying vitamin D deficiency."
+          "body": ". Bisphosphonate alone.** Low vitamin D is corrected first."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Vitamin D deficiency is common after hip fracture and contributes to bone loss, weakness and falls.** Hospital admission offers an opportunity to begin secondary fracture prevention.\n"
+        "text": "**If antiresorptive therapy is planned, vitamin D should be repleted before starting a bisphosphonate, so a serum vitamin D level is checked during the hospital stay if not done recently.**\n"
       },
       {
         "options": [
@@ -254739,17 +254742,17 @@
         ]
       },
       {
-        "text": "\nReference · Hazzard 8e, pp. 796–798. Bhandari 2017, N Engl J Med. Harrison 22e, p. 3304."
+        "text": "\nReference · Hazzard 8e, pp. 796, 798."
       }
     ],
     "sourceOptionOrder": true,
     "sourceChecked": {
-      "release": "v369",
-      "route": "round5-audit",
+      "release": "v670",
+      "route": "source-review",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed.",
-      "locator": "pp. 796, 798",
+      "locator": "p. 798",
       "outcome": "VERIFIED",
-      "changedAt": "2026-11-30T07:00:00+00:00"
+      "changedAt": "2026-12-12T22:51:34+02:00"
     },
     "content_changed": true
   },
@@ -254757,7 +254760,7 @@
     "id": "mcq-cf36df531b34df478c92f653",
     "sourceIndex": 4757,
     "kind": "practice",
-    "q": "An 83-year-old woman arrives at subacute rehabilitation on postoperative day 5 after hip-fracture repair. She participates in daily physical therapy and has no bleeding contraindications. Which venous thromboembolism prophylaxis schedule matches Hazzard's recommendation?",
+    "q": "An 83-year-old woman arrives at subacute rehabilitation on postoperative day 5 after hip-fracture repair. She participates in daily physical therapy and has no bleeding contraindications. Which venous thromboembolism prophylaxis schedule is appropriate?",
     "o": [
       "Complete a 5- to 7-day course ending upon hospital transfer",
       "Continue prophylaxis through postoperative days 21 to 31",
@@ -254769,7 +254772,7 @@
       1
     ],
     "t": "Hazzard",
-    "explanation": "**Venous thromboembolism prophylaxis continues for 21 to 31 days after hip-fracture surgery.** Low-molecular-weight heparin or fondaparinux continues into rehabilitation when bleeding risk does not outweigh thrombosis. Preoperative prophylaxis is also considered when surgical repair extends beyond the day after admission.\n\n**A. Short 5–7 day course.** Stopping prophylaxis at hospital transfer leaves patients unprotected during ongoing immobility-related risk in subacute rehabilitation.\n**B. Prophylaxis for 21–31 days.** Extended one-month prophylaxis from surgery covers persistent postoperative venous stasis throughout early rehabilitation (p. 801).\n**C. Stop at suture removal.** Suture removal reflects skin healing rather than resolved venous stasis, ending prophylaxis prematurely at two weeks.\n**D. Full anticoagulation 3–6 months.** Multi-month therapeutic anticoagulation treats confirmed thrombosis rather than providing routine prophylactic dosing after surgery.\n\nTrap: Hospital inpatient days count toward the 21-to-31-day prophylaxis total starting from surgery.\n\nReference · Hazzard 8e, p. 801. National Institute for Health and Care Excellence, NG89, Venous thromboembolism in over 16s, 2018, recommendations 1.11.2–1.11.3.",
+    "explanation": "**DVT risk persists in rehabilitation despite therapy, and prophylaxis should be continued for 21 to 31 days after hip fracture surgery.**\n\n**A. 5 to 7 days.** This stops while the risk persists.\n**B. Through days 21 to 31.** This is the recommended course.\n**C. 10 to 14 days.** This is shorter than recommended.\n**D. 3 to 6 months of full anticoagulation.** This is treatment, not prophylaxis.\n\nReference · Hazzard 8e, p. 801.",
     "ref": "Hazzard 8e Ch 53 · p801",
     "images": [],
     "topic": 48,
@@ -254780,46 +254783,46 @@
     "source": "drill",
     "drillNumber": 15,
     "sourceChecked": {
-      "release": "v369",
-      "route": "round5-audit",
+      "release": "v670",
+      "route": "source-review",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed.",
       "locator": "p. 801",
       "outcome": "VERIFIED",
-      "changedAt": "2026-11-30T07:00:00+00:00"
+      "changedAt": "2026-12-12T22:51:34+02:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Short 5–7 day course.** Stopping prophylaxis at hospital transfer leaves patients unprotected during ongoing immobility-related risk in subacute rehabilitation."
+          "body": ". 5 to 7 days.** This stops while the risk persists."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Prophylaxis for 21–31 days.** Extended one-month prophylaxis from surgery covers persistent postoperative venous stasis throughout early rehabilitation (p. 801)."
+          "body": ". Through days 21 to 31.** This is the recommended course."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Stop at suture removal.** Suture removal reflects skin healing rather than resolved venous stasis, ending prophylaxis prematurely at two weeks."
+          "body": ". 10 to 14 days.** This is shorter than recommended."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Full anticoagulation 3–6 months.** Multi-month therapeutic anticoagulation treats confirmed thrombosis rather than providing routine prophylactic dosing after surgery."
+          "body": ". 3 to 6 months of full anticoagulation.** This is treatment, not prophylaxis."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Venous thromboembolism prophylaxis continues for 21 to 31 days after hip-fracture surgery.** Low-molecular-weight heparin or fondaparinux continues into rehabilitation when bleeding risk does not outweigh thrombosis. Preoperative prophylaxis is also considered when surgical repair extends beyond the day after admission.\n"
+        "text": "**DVT risk persists in rehabilitation despite therapy, and prophylaxis should be continued for 21 to 31 days after hip fracture surgery.**\n"
       },
       {
         "options": [
@@ -254842,10 +254845,7 @@
         ]
       },
       {
-        "text": "\nTrap: Hospital inpatient days count toward the 21-to-31-day prophylaxis total starting from surgery."
-      },
-      {
-        "text": "\nReference · Hazzard 8e, p. 801. National Institute for Health and Care Excellence, NG89, Venous thromboembolism in over 16s, 2018, recommendations 1.11.2–1.11.3."
+        "text": "\nReference · Hazzard 8e, p. 801."
       }
     ],
     "content_changed": true
