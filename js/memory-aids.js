@@ -41,8 +41,8 @@ window.HazzardMemoryAids = (() => {
     if (last < str.length) parent.append(str.slice(last));
   }
   function appendPages(node,chapter,value){
-    const text=String(value),rangeList=/\d+(?:\s*[–—-]\s*\d+)?(?:\s*,\s*\d+(?:\s*[–—-]\s*\d+)?)*/.source;
-    const refs=new RegExp('(?:\\bCh(?:apter)?\\.?\\s+(\\d+)\\s+pp?\\.?\\s*|^)('+rangeList+')','gi');
+    const text=String(value);
+    const refs=new RegExp('(?:\\bCh(?:apter)?\\.?\\s+(\\d+)\\s+pp?\\.?\\s*|^)('+HazzardChapterContent.PAGE_LIST+')','giu');
     if(!/^\d|^Ch(?:apter)?\.?\s+\d/i.test(text)){node.append(text);return;}
     let cursor=0;
     for(const ref of text.matchAll(refs)){

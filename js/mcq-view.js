@@ -428,7 +428,7 @@ window.HazzardMCQView = function({chapter,viewport,readerScroll,onShow,onNotes,o
       if(!studyHref&&isArticleItem){studyHref='?chapter=articles&examBack=1';studyLabel='Chapter summary';}
       return {readHref,refLinkHref,readChapter,readPage,readAnchor,readLabel,isBookPage,isChapterOnly,hasRelatedTeaching,extraReadLinks,studyHref,studyLabel};
     }
-    const PAGE_LIST=/(?:\bpp?\.?\s*|\bpages?\s+|עמ[׳']?\s*|עמוד(?:ים)?\s+)(\d{1,4}(?:\s*[–-]\s*\d{1,4})?(?:\s*,\s*\d{1,4}(?:\s*[–-]\s*\d{1,4})?)*)/giu;
+    const PAGE_LIST=new RegExp(String.raw`(?:\bpp?\.?\s*|\bpages?\s+|עמ[׳']?\s*|עמוד(?:ים)?\s+)(`+HazzardChapterContent.PAGE_LIST+')','giu');
     // One line of source and reading links: the explanation's own Reference paragraph, or the source row when it has none.
     // Each cited page is a link; whatever the text does not name follows as a labelled link, then Summary and the sitting.
     function sourceLine(content,targets){
@@ -452,7 +452,7 @@ window.HazzardMCQView = function({chapter,viewport,readerScroll,onShow,onNotes,o
           const spots=[];
           for(const list of node.data.matchAll(PAGE_LIST)){
             const from=list.index+list[0].length-list[1].length;
-            for(const item of list[1].matchAll(/(\d{1,4})(?:\s*[–-]\s*(\d{1,4}))?/g)){
+            for(const item of list[1].matchAll(/(\d+)(?:\s*[–—−-]\s*(\d+))?/g)){
               let first=Number(item[1]),last=item[2]?Number(item[2]):first;
               if(last<first)last=Number(item[1].slice(0,item[1].length-item[2].length)+item[2]); // 1232-3 is 1232 to 1233
               const hit=pages.find(l=>!shown.has(same(l.href))&&first<=l.page&&l.page<=last);
