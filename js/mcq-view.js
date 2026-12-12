@@ -71,9 +71,11 @@ window.HazzardMCQView = function({chapter,viewport,readerScroll,onShow,onNotes,o
     // Shared grades determine what can still be answered. Only attempts made in this session recommend a card.
     const todayMisses=new Map();
     function reconcileTodayAnswers(getAnswer,daily){
-      // A Next questions set keeps the questions it was drawn with; an answer given to one of them is its answer.
+      // A Next questions set keeps the questions it was drawn with, each opening unanswered: only an answer given
+      // after the set was drawn shows.
       if(reviewBatch.next){
-        reviewBatch.answers=Object.fromEntries(reviewBatch.ids.map(id=>[id,reviewBatch.answers[id]?.checked?reviewBatch.answers[id]:getAnswer(id)]).filter(([,answer])=>answer?.checked));
+        const since=answer=>answer?.checked&&answer.at>=(reviewBatch.at||0)?answer:null;
+        reviewBatch.answers=Object.fromEntries(reviewBatch.ids.map(id=>[id,since(reviewBatch.answers[id])||since(getAnswer(id))]).filter(([,answer])=>answer));
         return;
       }
       daily??=todayQuestions(items,reviewBatch,bonusMode?null:todaySession());
@@ -859,7 +861,8 @@ window.HazzardMCQView = function({chapter,viewport,readerScroll,onShow,onNotes,o
     // Next questions on a finish card: the set still open (it continues), else the size of a new draw.
     function nextSetSize(){
       const open=!bonusMode||overdueMode?resumeTodayBonus?.(true):null;
-      const left=open?open.ids.filter(id=>!open.answers[id]?.checked&&!(open.next&&answers.get(currentId(id))?.checked)).length:0;
+      const givenInSet=id=>{const a=answers.get(currentId(id));return open.next&&a?.checked&&a.at>=(open.at||0);};
+      const left=open?open.ids.filter(id=>!open.answers[id]?.checked&&!givenInSet(id)).length:0;
       return left?{count:left,open:true}:{count:Math.min(NEXT_SIZE,nextPool(items).length),open:false};
     }
     function rememberReviewPosition(index){

@@ -865,17 +865,22 @@ for(const [selector,icon] of [['#themeLabel','sun'],['#fontLabel','page'],['.set
 const sectionHeading=document.createElement('div');sectionHeading.className='nav-page-title';
 const sectionTitle=document.createElement('h1');
 sectionHeading.append(sectionTitle);libraryHeader.after(sectionHeading);
-// The Weak spots and Saved questions cards' labels are in the page's markup; this adds only their counts.
+// The Weak spots and Saved questions cards' labels are in the page's markup; this adds only their counts, beside the
+// label in the count style (css/reader-design.css), none when the count cannot be read.
+function practiceCount(card,n){
+   let count=card.querySelector('.practice-count');
+   if(n===null){count?.remove();return;}
+   if(!count){count=document.createElement('span');count.className='practice-count';card.querySelector('strong').append(count);}
+   count.textContent=' ('+n+')';
+}
 function showPracticeCounts(){
-   const label=$('#practiceWeakSpots strong').lastChild;
    HazzardLoadScript('js/mistake-cards.js').then(()=>HazzardMistakeCards.weakSpots()).then(rows=>{
-      label.data='Weak spots ('+rows.length+')';
-   }).catch(()=>{label.data='Weak spots';});
+      practiceCount($('#practiceWeakSpots'),rows.length);
+   }).catch(()=>practiceCount($('#practiceWeakSpots'),null));
    // The Saved questions card adds the Saved screen's count (HazzardMCQ.savedQuestions).
-   const saved=$('#practiceSaved strong').lastChild;
    Promise.all([HazzardStudyHome.catalog(),HazzardMCQ.loadAliases()]).then(([all])=>{
-      saved.data='Saved questions ('+HazzardMCQ.savedQuestions(all).length+')';
-   }).catch(()=>{saved.data='Saved questions';});
+      practiceCount($('#practiceSaved'),HazzardMCQ.savedQuestions(all).length);
+   }).catch(()=>practiceCount($('#practiceSaved'),null));
 }
 let requestedFlashcardScope;
 function displayPane(name,snap=null){

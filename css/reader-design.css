@@ -200,9 +200,15 @@ body #panel [data-pane=practice] .practice-today>.today-overdue a {display:inlin
 #panel [data-pane=practice] :is(.practice-pools,.practice-grid) {display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:6px;margin-block:0 8px}
 #panel [data-pane=practice] :is(.practice-pools,.practice-grid)>.practice-due {grid-template-columns:minmax(0,1fr);margin:0}
 #panel [data-pane=practice] :is(.practice-pools,.practice-grid)>.practice-due[hidden] {display:none!important}
-#panel [data-pane=practice] .practice-pools>.practice-due {justify-items:center;min-height:52px!important;border-color:var(--control);text-align:center}
-#panel [data-pane=practice] .practice-pools>.practice-due strong {display:flex;flex-direction:column;align-items:center;gap:2px;color:var(--accent)}
-#panel [data-pane=practice] .practice-pools>.practice-due strong>.ic {margin:0;color:inherit}
+/* Every two-to-a-row card: icon above its label, the count beside the label in the count style, so a label and its
+   count ("Saved questions (103)") keep one line at 360 px in Small and Medium text. */
+#panel [data-pane=practice] :is(.practice-pools,.practice-grid)>.practice-due {justify-items:center;min-height:52px!important;padding-inline:4px!important;text-align:center}
+#panel [data-pane=practice] :is(.practice-pools,.practice-grid)>.practice-due strong {display:block}
+#panel [data-pane=practice] :is(.practice-pools,.practice-grid)>.practice-due strong>.ic {display:block;margin:0 auto 2px}
+#panel [data-pane=practice] .practice-due .practice-count {font:400 var(--type-label)/1.3 var(--ui)}
+#panel [data-pane=practice] .practice-pools>.practice-due {border-color:var(--control)}
+#panel [data-pane=practice] .practice-pools>.practice-due strong {color:var(--accent)}
+#panel [data-pane=practice] .practice-pools>.practice-due strong>.ic {color:inherit}
 body #chapterHeader.study-header .chapter-heading #chapterHeaderTitle {
   display:block;block-size:auto;min-block-size:0;white-space:nowrap;
   overflow:hidden;overflow-wrap:normal;text-overflow:ellipsis;
