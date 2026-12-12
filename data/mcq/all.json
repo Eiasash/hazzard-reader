@@ -18284,7 +18284,7 @@
       1
     ],
     "t": "Hazzard",
-    "explanation": "**Base thrombolysis decisions on individual benefit-risk assessment and careful review of eligibility criteria.** Acute disabling deficits without hemorrhage or established infarction on initial CT warrant thrombolysis evaluation. Earlier treatment yields better functional outcomes.\n\n**A. Withhold due to age.** Advanced age raises bleeding risk slightly without outweighing functional benefit. Trial data show older patients still gain net benefit from timely thrombolysis.\n**B. Assess benefit and eligibility.** Individual benefit-risk assessment paired with inclusion and exclusion review guides safe thrombolysis (pp. 966–968).\n**C. Rely on CT alone.** Absence of hemorrhage on CT is necessary but not sufficient for thrombolysis.\n**D. Delay within the window.** Earlier thrombolysis produces superior recovery in acute ischemic stroke trials. Waiting toward the end of the window sacrifices salvageable brain tissue.\n\nReference · Hazzard 8e, pp. 966–968.",
+    "explanation": "**Because of the hemorrhage risk, the decision to give IV thrombolysis rests on an individual assessment of benefits and risks with careful attention to the inclusion and exclusion criteria.** Patients with acute disabling deficits and no hemorrhage or established infarct on CT should be considered, and earlier treatment gives better outcomes.\n\n**A. Withhold for age.** In NINDS, the increased hemorrhage risk with age did not outweigh the benefit in older persons.\n**B. Weigh benefit and risk, review criteria.** This is how the decision is made.\n**C. CT alone replaces the criteria.** Exclusion criteria must still be reviewed carefully.\n**D. Delay toward the end of the window.** The earlier the treatment, the better the outcome.\n\nReference · Hazzard 8e, pp. 966–968.",
     "ref": "Hazzard Ch 62 — CEREBROVASCULAR DISEASE",
     "images": [],
     "topic": 20,
@@ -18293,46 +18293,46 @@
     "chapterTitle": "CEREBROVASCULAR DISEASE",
     "sourceType": "Hazzard practice",
     "sourceChecked": {
-      "release": "v435",
-      "route": "section-I-recheck",
+      "release": "v670",
+      "route": "source-review",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed.",
       "locator": "pp. 966–968",
       "outcome": "VERIFIED",
-      "changedAt": "2026-10-11T17:02:00.731168+03:00"
+      "changedAt": "2026-12-12T22:49:40+02:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Withhold due to age.** Advanced age raises bleeding risk slightly without outweighing functional benefit. Trial data show older patients still gain net benefit from timely thrombolysis."
+          "body": ". Withhold for age.** In NINDS, the increased hemorrhage risk with age did not outweigh the benefit in older persons."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Assess benefit and eligibility.** Individual benefit-risk assessment paired with inclusion and exclusion review guides safe thrombolysis (pp. 966–968)."
+          "body": ". Weigh benefit and risk, review criteria.** This is how the decision is made."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Rely on CT alone.** Absence of hemorrhage on CT is necessary but not sufficient for thrombolysis."
+          "body": ". CT alone replaces the criteria.** Exclusion criteria must still be reviewed carefully."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Delay within the window.** Earlier thrombolysis produces superior recovery in acute ischemic stroke trials. Waiting toward the end of the window sacrifices salvageable brain tissue."
+          "body": ". Delay toward the end of the window.** The earlier the treatment, the better the outcome."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Base thrombolysis decisions on individual benefit-risk assessment and careful review of eligibility criteria.** Acute disabling deficits without hemorrhage or established infarction on initial CT warrant thrombolysis evaluation. Earlier treatment yields better functional outcomes.\n"
+        "text": "**Because of the hemorrhage risk, the decision to give IV thrombolysis rests on an individual assessment of benefits and risks with careful attention to the inclusion and exclusion criteria.** Patients with acute disabling deficits and no hemorrhage or established infarct on CT should be considered, and earlier treatment gives better outcomes.\n"
       },
       {
         "options": [
@@ -18375,7 +18375,7 @@
       1
     ],
     "t": "Hazzard",
-    "explanation": "**Oral fluoxetine increases bone fracture risk without improving functional recovery after stroke.** Three large randomized trials showed no motor recovery benefit from routine poststroke fluoxetine. Reserve fluoxetine for treating clinical mood disorders.\n\n**A. Recurrent ischemic stroke.** Recurrent ischemic stroke was not the safety signal identified in fluoxetine recovery trials.\n**B. Increased bone fractures.** Three recovery trials demonstrated higher bone fracture rates alongside zero functional gain (p. 975).\n**C. Intracerebral hemorrhage.** Intracerebral hemorrhage was not the trial harm weighing against routine fluoxetine.\n**D. Greater spasticity.** Spasticity is a late poststroke motor complication rather than a fluoxetine trial hazard.\n\nReference · Hazzard 8e, p. 975, Stroke recovery.",
+    "explanation": "**Three recent trials showed no benefit of oral fluoxetine on functional outcome after stroke and an increased risk of bone fractures, so it is not recommended routinely for indications other than mood disorders.**\n\n**A. Recurrent stroke.** This was not the reported harm.\n**B. Fractures.** This is the harm that weighs against routine use.\n**C. Intracerebral hemorrhage.** This was not the reported harm.\n**D. More spasticity.** This was not the reported harm.\n\nReference · Hazzard 8e, p. 975.",
     "ref": "Hazzard Ch 62 — CEREBROVASCULAR DISEASE",
     "images": [],
     "topic": 7,
@@ -18384,46 +18384,46 @@
     "chapterTitle": "CEREBROVASCULAR DISEASE",
     "sourceType": "Hazzard practice",
     "sourceChecked": {
-      "release": "v366",
-      "route": "full-treatment-r2",
+      "release": "v670",
+      "route": "source-review",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed.",
       "locator": "p. 975",
       "outcome": "VERIFIED",
-      "changedAt": "2026-11-30T02:30:00+00:00"
+      "changedAt": "2026-12-12T22:49:40+02:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Recurrent ischemic stroke.** Recurrent ischemic stroke was not the safety signal identified in fluoxetine recovery trials."
+          "body": ". Recurrent stroke.** This was not the reported harm."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Increased bone fractures.** Three recovery trials demonstrated higher bone fracture rates alongside zero functional gain (p. 975)."
+          "body": ". Fractures.** This is the harm that weighs against routine use."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Intracerebral hemorrhage.** Intracerebral hemorrhage was not the trial harm weighing against routine fluoxetine."
+          "body": ". Intracerebral hemorrhage.** This was not the reported harm."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Greater spasticity.** Spasticity is a late poststroke motor complication rather than a fluoxetine trial hazard."
+          "body": ". More spasticity.** This was not the reported harm."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Oral fluoxetine increases bone fracture risk without improving functional recovery after stroke.** Three large randomized trials showed no motor recovery benefit from routine poststroke fluoxetine. Reserve fluoxetine for treating clinical mood disorders.\n"
+        "text": "**Three recent trials showed no benefit of oral fluoxetine on functional outcome after stroke and an increased risk of bone fractures, so it is not recommended routinely for indications other than mood disorders.**\n"
       },
       {
         "options": [
@@ -18446,7 +18446,7 @@
         ]
       },
       {
-        "text": "\nReference · Hazzard 8e, p. 975, Stroke recovery."
+        "text": "\nReference · Hazzard 8e, p. 975."
       }
     ],
     "content_changed": true
@@ -25525,7 +25525,7 @@
       1
     ],
     "t": "Hazzard",
-    "explanation": "**The standard intravenous alteplase window extends up to 4.5 hours from known symptom onset.** Thrombolysis should still start as early as possible because benefit declines rapidly with time. Selected perfusion-guided cases may qualify up to 9 hours.\n\n**A. Up to 3 hours.** Three hours lies inside the standard window and yields greater benefit.\n**B. Up to 4.5 hours.** Four and a half hours is the upper limit of standard alteplase eligibility (pp. 966–969).\n**C. Up to 6 hours.** Treatment beyond 4.5 hours requires specialized automated perfusion imaging selection. Standard time-window eligibility alone does not extend to 6 hours.\n**D. Up to 24 hours.** Extended windows up to 24 hours apply to mechanical thrombectomy for large-vessel occlusion.\n\nReference · Hazzard 8e, pp. 966–969.",
+    "explanation": "**IV alteplase (0.9 mg/kg, 10% as a bolus and the rest over an hour) is given within 3 hours, and ECASS III extended the benefit to 3–4.5 hours; the treatment algorithm considers IVT when last known well is 0–4.5 hours.** Later windows rely on imaging selection.\n\n**A. 3 hours.** This was the original NINDS window; benefit extends to 4.5 hours.\n**B. 4.5 hours.** This is the standard window.\n**C. 6 hours.** This is beyond the standard IV window.\n**D. 24 hours.** Beyond 4.5 hours, treatment depends on imaging mismatch and thrombectomy selection.\n\nReference · Hazzard 8e, pp. 966–967, Figure 62-3.",
     "ref": "Hazzard Ch 62 — CEREBROVASCULAR DISEASE",
     "images": [],
     "topic": 20,
@@ -25538,34 +25538,34 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Up to 3 hours.** Three hours lies inside the standard window and yields greater benefit."
+          "body": ". 3 hours.** This was the original NINDS window; benefit extends to 4.5 hours."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Up to 4.5 hours.** Four and a half hours is the upper limit of standard alteplase eligibility (pp. 966–969)."
+          "body": ". 4.5 hours.** This is the standard window."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Up to 6 hours.** Treatment beyond 4.5 hours requires specialized automated perfusion imaging selection. Standard time-window eligibility alone does not extend to 6 hours."
+          "body": ". 6 hours.** This is beyond the standard IV window."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Up to 24 hours.** Extended windows up to 24 hours apply to mechanical thrombectomy for large-vessel occlusion."
+          "body": ". 24 hours.** Beyond 4.5 hours, treatment depends on imaging mismatch and thrombectomy selection."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**The standard intravenous alteplase window extends up to 4.5 hours from known symptom onset.** Thrombolysis should still start as early as possible because benefit declines rapidly with time. Selected perfusion-guided cases may qualify up to 9 hours.\n"
+        "text": "**IV alteplase (0.9 mg/kg, 10% as a bolus and the rest over an hour) is given within 3 hours, and ECASS III extended the benefit to 3–4.5 hours; the treatment algorithm considers IVT when last known well is 0–4.5 hours.** Later windows rely on imaging selection.\n"
       },
       {
         "options": [
@@ -25588,16 +25588,16 @@
         ]
       },
       {
-        "text": "\nReference · Hazzard 8e, pp. 966–969."
+        "text": "\nReference · Hazzard 8e, pp. 966–967, Figure 62-3."
       }
     ],
     "sourceChecked": {
-      "release": "v393",
-      "route": "g4-audit",
+      "release": "v670",
+      "route": "source-review",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed.",
-      "locator": "pp. 966–969; AHA/ASA acute ischemic stroke guideline, 2026",
+      "locator": "pp. 966–967, Figure 62-3",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-02"
+      "changedAt": "2026-12-12T22:49:40+02:00"
     },
     "content_changed": true
   },
@@ -25617,7 +25617,7 @@
       1
     ],
     "t": "Hazzard",
-    "explanation": "**Graduated multidisciplinary rehabilitation tailored to patient tolerance directly drives functional recovery after stroke.** Physical, occupational, and speech-language specialists deliver structured task-oriented therapy once acute issues stabilize. Avoid very early high-dose mobilization during the first 24 hours.\n\n**A. Neuroprotective drug therapy.** No routine neuroprotective medication restores injured brain tissue or replaces rehabilitation.\n**B. Graduated multidisciplinary rehabilitation.** Coordinated physical, occupational, and speech-language therapy directly restores mobility and daily function (pp. 966, 974–975).\n**C. Antithrombotic stroke prevention.** Antithrombotic therapy prevents future strokes once safe to initiate in atrial fibrillation.\n**D. Nutritional and electrolyte care.** Correcting nutrition and electrolytes prevents secondary medical complications during hospitalization.\n\nReference · Hazzard 8e, pp. 966, 974–975; AHA/ASA acute ischemic stroke guideline, 2026.",
+    "explanation": "**Patients with stroke-related disability are evaluated by physical, occupational or speech therapy, and many benefit from inpatient rehabilitation; recovery may take 6 months to a year or longer because neuroplastic change is slow.**\n\n**A. Neuroprotective drug.** No drug restores infarcted tissue; recovery comes through rehabilitation.\n**B. Multidisciplinary rehabilitation.** This targets functional recovery.\n**C. Antithrombotic therapy.** It prevents recurrence rather than improving function.\n**D. Nutrition and electrolytes.** These support care but do not drive recovery.\n\nReference · Hazzard 8e, pp. 966, 975.",
     "ref": "Hazzard Ch 62 — CEREBROVASCULAR DISEASE · Harrison Ch 438 — Ischemic Stroke",
     "images": [],
     "topic": 20,
@@ -25630,34 +25630,34 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Neuroprotective drug therapy.** No routine neuroprotective medication restores injured brain tissue or replaces rehabilitation."
+          "body": ". Neuroprotective drug.** No drug restores infarcted tissue; recovery comes through rehabilitation."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Graduated multidisciplinary rehabilitation.** Coordinated physical, occupational, and speech-language therapy directly restores mobility and daily function (pp. 966, 974–975)."
+          "body": ". Multidisciplinary rehabilitation.** This targets functional recovery."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Antithrombotic stroke prevention.** Antithrombotic therapy prevents future strokes once safe to initiate in atrial fibrillation."
+          "body": ". Antithrombotic therapy.** It prevents recurrence rather than improving function."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Nutritional and electrolyte care.** Correcting nutrition and electrolytes prevents secondary medical complications during hospitalization."
+          "body": ". Nutrition and electrolytes.** These support care but do not drive recovery."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Graduated multidisciplinary rehabilitation tailored to patient tolerance directly drives functional recovery after stroke.** Physical, occupational, and speech-language specialists deliver structured task-oriented therapy once acute issues stabilize. Avoid very early high-dose mobilization during the first 24 hours.\n"
+        "text": "**Patients with stroke-related disability are evaluated by physical, occupational or speech therapy, and many benefit from inpatient rehabilitation; recovery may take 6 months to a year or longer because neuroplastic change is slow.**\n"
       },
       {
         "options": [
@@ -25680,17 +25680,17 @@
         ]
       },
       {
-        "text": "\nReference · Hazzard 8e, pp. 966, 974–975; AHA/ASA acute ischemic stroke guideline, 2026."
+        "text": "\nReference · Hazzard 8e, pp. 966, 975."
       }
     ],
     "content_changed": true,
     "sourceChecked": {
-      "release": "v393",
-      "route": "g4-audit",
+      "release": "v670",
+      "route": "source-review",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed.",
-      "locator": "pp. 966, 974–975; AHA/ASA acute ischemic stroke guideline, 2026",
+      "locator": "p. 975; p. 966",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-02"
+      "changedAt": "2026-12-12T22:49:40+02:00"
     }
   },
   {
@@ -32509,7 +32509,7 @@
     "q": "A 78-year-old man arrives at the emergency department 2.5 hours after the sudden onset of right-sided weakness and speech impairment. His National Institutes of Health Stroke Scale (NIHSS) score is 12. He takes no anticoagulants and has no other contraindications. Noncontrast head computed tomography (CT) shows no hemorrhage. What is the recommended next step?",
     "o": [
       "Withhold intravenous alteplase because he is older than 75 years",
-      "Initiate intravenous alteplase therapy without delay",
+      "Initiate intravenous alteplase therapy now",
       "Wait for brain magnetic resonance imaging (MRI) before deciding on therapy",
       "Give aspirin immediately and defer reperfusion therapy"
     ],
@@ -32518,7 +32518,7 @@
       1
     ],
     "t": "Hazzard",
-    "explanation": "**Initiate intravenous alteplase promptly once noncontrast CT excludes hemorrhage and no contraindications exist.** A disabling ischemic stroke at 2.5 hours lies well within the standard thrombolysis window. Treatment benefit outweighs hemorrhage risk in older adults as well.\n\n**A. Withhold due to age.** Advanced age alone is not a contraindication to intravenous thrombolysis. Older adults still derive net functional benefit despite bleeding risk.\n**B. Initiate intravenous alteplase.** Prompt alteplase reduces long-term disability within the standard 3- to 4.5-hour window (pp. 953–954, 966–968).\n**C. Wait for MRI.** Noncontrast head CT rapidly excludes hemorrhage in hyperacute stroke. Waiting for MRI delays time-sensitive thrombolysis and worsens outcomes.\n**D. Give aspirin alone.** Aspirin supports secondary prevention when reperfusion is not indicated. Aspirin cannot substitute for intravenous thrombolysis in an eligible acute stroke patient.\n\nReference · Hazzard 8e, pp. 953–954, 966–968.",
+    "explanation": "**A patient with a disabling deficit, no hemorrhage on CT and no contraindication within the window should receive IV thrombolysis as soon as possible, since earlier treatment gives better outcomes.** Age raises hemorrhage risk but does not outweigh the benefit.\n\n**A. Withhold over 75.** Age does not outweigh the benefit.\n**B. Alteplase without delay.** He meets the criteria at 2.5 hours.\n**C. Wait for MRI.** Delay worsens outcomes.\n**D. Aspirin and defer.** Reperfusion is the cornerstone of acute treatment.\n\nReference · Hazzard 8e, pp. 966–968.",
     "ref": "Hazzard Ch 62 — CEREBROVASCULAR DISEASE",
     "images": [],
     "topic": 20,
@@ -32531,34 +32531,34 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Withhold due to age.** Advanced age alone is not a contraindication to intravenous thrombolysis. Older adults still derive net functional benefit despite bleeding risk."
+          "body": ". Withhold over 75.** Age does not outweigh the benefit."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Initiate intravenous alteplase.** Prompt alteplase reduces long-term disability within the standard 3- to 4.5-hour window (pp. 953–954, 966–968)."
+          "body": ". Alteplase without delay.** He meets the criteria at 2.5 hours."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Wait for MRI.** Noncontrast head CT rapidly excludes hemorrhage in hyperacute stroke. Waiting for MRI delays time-sensitive thrombolysis and worsens outcomes."
+          "body": ". Wait for MRI.** Delay worsens outcomes."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Give aspirin alone.** Aspirin supports secondary prevention when reperfusion is not indicated. Aspirin cannot substitute for intravenous thrombolysis in an eligible acute stroke patient."
+          "body": ". Aspirin and defer.** Reperfusion is the cornerstone of acute treatment."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Initiate intravenous alteplase promptly once noncontrast CT excludes hemorrhage and no contraindications exist.** A disabling ischemic stroke at 2.5 hours lies well within the standard thrombolysis window. Treatment benefit outweighs hemorrhage risk in older adults as well.\n"
+        "text": "**A patient with a disabling deficit, no hemorrhage on CT and no contraindication within the window should receive IV thrombolysis as soon as possible, since earlier treatment gives better outcomes.** Age raises hemorrhage risk but does not outweigh the benefit.\n"
       },
       {
         "options": [
@@ -32581,18 +32581,18 @@
         ]
       },
       {
-        "text": "\nReference · Hazzard 8e, pp. 953–954, 966–968."
+        "text": "\nReference · Hazzard 8e, pp. 966–968."
       }
     ],
     "sourceOptionOrder": true,
     "content_changed": true,
     "sourceChecked": {
-      "release": "v393",
-      "route": "g4-audit",
+      "release": "v670",
+      "route": "source-review",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed.",
-      "locator": "pp. 953–954, 966–968",
+      "locator": "pp. 966–968",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-02"
+      "changedAt": "2026-12-12T22:49:40+02:00"
     }
   },
   {
@@ -32888,7 +32888,7 @@
       1
     ],
     "t": "Hazzard",
-    "explanation": "**Suspect symptomatic intracranial hemorrhage first when neurologic status worsens within 24 hours of thrombolysis.** Obtain urgent noncontrast head CT immediately rather than waiting for routine 24-hour imaging. Worsening weakness and declining alertness signal a life-threatening bleed.\n\n**A. New ischemic stroke.** Recurrent embolism can occur after stroke but is less urgent than bleeding.\n**B. Hemorrhagic transformation.** Symptomatic intracranial hemorrhage is the chief acute complication of intravenous thrombolysis (pp. 966, 969). Deteriorating alertness and weakness require emergent head CT and hemodynamic evaluation.\n**C. Poststroke seizure.** Seizures or postictal states can mimic worsening focal deficits. Urgent head CT must still exclude intracranial hemorrhage first in a thrombolyzed patient.\n**D. Urinary tract infection.** Infection can provoke delirium in hospitalized older adults. However, infection poorly explains abrupt focal weakness and depressed alertness 18 hours post-alteplase.\n\nReference · Hazzard 8e, pp. 966, 969.",
+    "explanation": "**Symptomatic intracranial hemorrhage is the most feared and sometimes fatal complication of IV thrombolysis.** After IVT, blood pressure is kept below 180/105 mm Hg for 24 hours, and a CT or MRI at 24 hours rules out hemorrhage before antithrombotics.\n\n**A. New ischemic stroke.** Possible, but bleeding is the first concern after thrombolysis.\n**B. Hemorrhagic transformation.** This is the complication to suspect first.\n**C. Seizure.** A seizure is less likely to explain progressive weakness and declining consciousness.\n**D. Urinary infection.** This does not explain a new focal decline hours after alteplase.\n\nReference · Hazzard 8e, pp. 966, 968–969.",
     "ref": "Hazzard Ch 62 — CEREBROVASCULAR DISEASE",
     "images": [],
     "topic": 20,
@@ -32901,34 +32901,34 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". New ischemic stroke.** Recurrent embolism can occur after stroke but is less urgent than bleeding."
+          "body": ". New ischemic stroke.** Possible, but bleeding is the first concern after thrombolysis."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Hemorrhagic transformation.** Symptomatic intracranial hemorrhage is the chief acute complication of intravenous thrombolysis (pp. 966, 969). Deteriorating alertness and weakness require emergent head CT and hemodynamic evaluation."
+          "body": ". Hemorrhagic transformation.** This is the complication to suspect first."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Poststroke seizure.** Seizures or postictal states can mimic worsening focal deficits. Urgent head CT must still exclude intracranial hemorrhage first in a thrombolyzed patient."
+          "body": ". Seizure.** A seizure is less likely to explain progressive weakness and declining consciousness."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Urinary tract infection.** Infection can provoke delirium in hospitalized older adults. However, infection poorly explains abrupt focal weakness and depressed alertness 18 hours post-alteplase."
+          "body": ". Urinary infection.** This does not explain a new focal decline hours after alteplase."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Suspect symptomatic intracranial hemorrhage first when neurologic status worsens within 24 hours of thrombolysis.** Obtain urgent noncontrast head CT immediately rather than waiting for routine 24-hour imaging. Worsening weakness and declining alertness signal a life-threatening bleed.\n"
+        "text": "**Symptomatic intracranial hemorrhage is the most feared and sometimes fatal complication of IV thrombolysis.** After IVT, blood pressure is kept below 180/105 mm Hg for 24 hours, and a CT or MRI at 24 hours rules out hemorrhage before antithrombotics.\n"
       },
       {
         "options": [
@@ -32951,17 +32951,17 @@
         ]
       },
       {
-        "text": "\nReference · Hazzard 8e, pp. 966, 969."
+        "text": "\nReference · Hazzard 8e, pp. 966, 968–969."
       }
     ],
     "content_changed": true,
     "sourceChecked": {
-      "release": "v393",
-      "route": "g4-audit",
+      "release": "v670",
+      "route": "source-review",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed.",
-      "locator": "pp. 966, 969",
+      "locator": "pp. 966, 968–969",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-02"
+      "changedAt": "2026-12-12T22:49:40+02:00"
     }
   },
   {
@@ -133259,7 +133259,7 @@
       0
     ],
     "t": "Hazzard",
-    "explanation": "**Four-factor prothrombin complex concentrate plus intravenous vitamin K rapidly and durably reverses warfarin.** Warfarin-associated intracerebral hemorrhage requires immediate factor replacement alongside stopping warfarin. Intravenous vitamin K prevents rebound INR elevation once concentrate wears off.\n\n**A. Four-factor PCC plus vitamin K.** Four-factor prothrombin complex concentrate immediately restores vitamin K-dependent clotting factors (p. 977). Intravenous vitamin K sustains endogenous factor synthesis after concentrate clears.\n**B. FFP plus protamine sulfate.** Protamine sulfate reverses unfractionated heparin rather than warfarin anticoagulation. Omitting vitamin K also risks rebound INR elevation later.\n**C. Vitamin K plus tranexamic acid.** Intravenous vitamin K alone takes hours to normalize coagulation factors.\n**D. Idarucizumab plus oral vitamin K.** Idarucizumab reverses dabigatran specifically and has no effect on warfarin.\n\nReference · Hazzard 8e, p. 977; AHA/ASA spontaneous ICH guideline, 2022, section 5.2.1.",
+    "explanation": "**A patient on warfarin with intracerebral hemorrhage must have the INR corrected emergently with vitamin K and vitamin K–dependent factors: IV vitamin K with prothrombin complex concentrate or plasma/cryoprecipitate.** Warfarin is stopped.\n\n**A. PCC with IV vitamin K.** This gives prompt and sustained reversal.\n**B. Plasma with protamine.** Protamine is not part of warfarin reversal, which pairs IV vitamin K with factor replacement.\n**C. Vitamin K with tranexamic acid.** Tranexamic acid does not replace the vitamin K–dependent factors needed for emergent correction.\n**D. Idarucizumab.** It reverses dabigatran, not warfarin.\n\nReference · Hazzard 8e, pp. 976–977.",
     "ref": "Hazzard Ch 62 — CEREBROVASCULAR DISEASE",
     "images": [],
     "topic": 8,
@@ -133268,46 +133268,46 @@
     "chapterTitle": "CEREBROVASCULAR DISEASE",
     "sourceType": "Hazzard practice",
     "sourceChecked": {
-      "release": "v366",
-      "route": "full-treatment-r2",
+      "release": "v670",
+      "route": "source-review",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed.",
-      "locator": "p. 977",
+      "locator": "pp. 976–977",
       "outcome": "VERIFIED",
-      "changedAt": "2026-11-30T02:30:00+00:00"
+      "changedAt": "2026-12-12T22:49:40+02:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Four-factor PCC plus vitamin K.** Four-factor prothrombin complex concentrate immediately restores vitamin K-dependent clotting factors (p. 977). Intravenous vitamin K sustains endogenous factor synthesis after concentrate clears."
+          "body": ". PCC with IV vitamin K.** This gives prompt and sustained reversal."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". FFP plus protamine sulfate.** Protamine sulfate reverses unfractionated heparin rather than warfarin anticoagulation. Omitting vitamin K also risks rebound INR elevation later."
+          "body": ". Plasma with protamine.** Protamine is not part of warfarin reversal, which pairs IV vitamin K with factor replacement."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Vitamin K plus tranexamic acid.** Intravenous vitamin K alone takes hours to normalize coagulation factors."
+          "body": ". Vitamin K with tranexamic acid.** Tranexamic acid does not replace the vitamin K–dependent factors needed for emergent correction."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Idarucizumab plus oral vitamin K.** Idarucizumab reverses dabigatran specifically and has no effect on warfarin."
+          "body": ". Idarucizumab.** It reverses dabigatran, not warfarin."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Four-factor prothrombin complex concentrate plus intravenous vitamin K rapidly and durably reverses warfarin.** Warfarin-associated intracerebral hemorrhage requires immediate factor replacement alongside stopping warfarin. Intravenous vitamin K prevents rebound INR elevation once concentrate wears off.\n"
+        "text": "**A patient on warfarin with intracerebral hemorrhage must have the INR corrected emergently with vitamin K and vitamin K–dependent factors: IV vitamin K with prothrombin complex concentrate or plasma/cryoprecipitate.** Warfarin is stopped.\n"
       },
       {
         "options": [
@@ -133330,7 +133330,7 @@
         ]
       },
       {
-        "text": "\nReference · Hazzard 8e, p. 977; AHA/ASA spontaneous ICH guideline, 2022, section 5.2.1."
+        "text": "\nReference · Hazzard 8e, pp. 976–977."
       }
     ],
     "content_changed": true
