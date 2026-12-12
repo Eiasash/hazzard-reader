@@ -73,6 +73,11 @@ body #reader #copy :is([data-content-block="how-to-read"] + :is(ul,ol),.study-gr
   margin-block-start:0;background:var(--note-bg);border-inline-start:3px solid var(--note-edge);
   padding:.1em .8em .6em;padding-inline-start:2em;
 }
+/* An opened Current practice fold reads apart from a Trap: a quiet grey-blue bar, no fill. */
+body :is(#reader #copy,#mcqViewport,#flashcardView,#panel #cramBody,#panel #revisionCards) details.study-current-practice[open] > :not(summary) {
+  background:transparent;border:0;border-inline-start:3px solid var(--control);border-radius:0;
+  padding:.2em .8em;margin-block:0 .55em;
+}
 body #mcqViewport .mistake-trap p {margin:0;font:inherit}
 body #reader #copy :is([data-content-block="how-to-read"] + :is(ul,ol),.study-group[data-study-group="traps"]) .mistake-trap {
   background:none;border:0;padding:0;
