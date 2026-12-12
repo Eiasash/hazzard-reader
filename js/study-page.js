@@ -936,7 +936,10 @@ window.HazzardStudyPage = (() => {
       }
       found.push(...askedIn);
       const mode=copy.dataset.summaryMode,hiddenHere=mode==='quick'?'[data-reading-full-only]':mode==='full'?'[data-reading-quick-only]':null;
-      return found.find(el=>el&&!(hiddenHere&&el.closest(hiddenHere)))||found[0]||null;
+      // A match the reader can be shown (on screen, or inside a fold that reveal opens) wins over one moved into a hidden former line.
+      const here=el=>el&&!(hiddenHere&&el.closest(hiddenHere));
+      const shown=el=>!el.closest('.reading-source-former,.reading-page-choice')&&(el.getClientRects().length||el.closest('details'));
+      return found.find(el=>here(el)&&shown(el))||found.find(here)||found[0]||null;
     }
     return {mount, applyTopicOrder, reveal, indexBookObjects, structured, hasNumbers, israelHeading, prepareWording, needsPriorWording, decorateAbbreviations, hideAbbrTip, linkifyCitations, findStudyTarget};
   })();
