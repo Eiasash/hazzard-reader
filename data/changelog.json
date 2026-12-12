@@ -2,6 +2,13 @@
   "schema": 1,
   "releases": [
     {
+      "version": "v669",
+      "date": "2026-12-12",
+      "changes": [
+        "Clarified exam answers in the six required articles and Harrison summaries."
+      ]
+    },
+    {
       "version": "v668",
       "date": "2026-12-12",
       "changes": [
