@@ -90,6 +90,14 @@ Short-Term Therapy Antacids and alginic acid provide symptomatic relief in mild,
 
 *FIGURE 85-3. Endoscopic classification of esophagitis (according to the Los Angeles Grading System). (Data from Lundell LR, Dent J, Bennett JR, et al. Endoscopic assessment of oesophagitis: clinical and functional correlates and further validation of the Los Angeles classification. Gut. 1999;45[2]:172–180.)*
 
+<p data-content-block="how-to-read"><strong>How to read the Los Angeles grades of esophagitis</strong></p>
+
+- **What it is for:** grades erosive esophagitis seen at endoscopy in gastroesophageal reflux disease (GERD); in older adults, whose reflux symptoms are often nonspecific, endoscopy is the first test.
+- **The grades:** A: one or more mucosal breaks no longer than 5 mm, none bridging the tops of two folds; B: a break longer than 5 mm, still not bridging two folds; C: breaks bridging the tops of two or more folds but less than 75% of the circumference; D: breaks involving at least 75% of the circumference.
+- **What it means:** A and B are milder, C and D severe erosive esophagitis; the grade describes the mucosa, not the symptoms, which are often nonspecific in older adults.
+- **Exam trap:** A and B are separated by length (5 mm), C and D by circumference (75%), and the jump from B to C is crossing between folds.
+- **Memory hook:** **A** = **A** little break (5 mm or less), **B** = **B**igger break, **C** = **C**rosses the folds, **D** = **D**ominates the circumference (75%).
+
 <a id="p1319"></a>**[p. 1319]**
 
 ![Figure 85-4](hazzard8e_ch85_figure-85-4_p1319.webp)
@@ -370,6 +378,14 @@ Upper GI endoscopy has three main purposes: (1) to provide an accurate diagnosis
 
 *[sic — the figure's own grade numbers (1a, 1b) and its next row, "Type II: Recent bleeding" (2a, 2b), make the active-bleeding row Forrest type I; it is printed "Type II: Active bleeding", p1333]*
 
+<p data-content-block="how-to-read"><strong>How to read the Forrest classification of bleeding ulcers</strong></p>
+
+- **What it is for:** grades the endoscopic stigmata of recent hemorrhage in a bleeding peptic ulcer (nonvariceal upper gastrointestinal bleeding); the stigma predicts rebleeding and death and guides endoscopic and drug treatment.
+- **The classes:** Ia spurting artery and Ib oozing (active bleeding, rebleeding 55%, mortality 11%); IIa nonbleeding visible vessel (43%, 11%); IIb adherent clot (22%, 7%); IIc flat pigmented spot (10%, 3%); III clean ulcer base (5%, 2%).
+- **What it means:** after endoscopic hemostasis, an ulcer with active bleeding, a nonbleeding visible vessel or an adherent clot gets continuous intravenous proton pump inhibitor (PPI) for 72 hours; a flat spot or clean base carries low risk.
+- **Exam trap:** a nonbleeding visible vessel (IIa) is nearly as dangerous as active oozing; the figure prints the active-bleeding row as "Type II" (see the sic line above).
+- **Memory hook:** Forrest goes from **fire** to **ash**: **I** = **I**n action (spurting, oozing), **II** = **I**t **I**s over but marked (vessel, clot, spot), **III** = clean, nothing left.
+
 information, and (3) to carry out endoscopic therapy. Early endoscopic examination allows precise identification of the site and nature of the bleeding, and provides prognostic information. Indeed, stigmata of recent hemorrhage, according to endoscopy Forrest classification, predict risk of further bleeding and guide management decisions (Figure 85-20).
 
 Endoscopy performed within 24 to 48 hours from the bleeding episode reveals an actual or potential site of bleeding in the majority of patients; 15% to 30% of all lesions are actively bleeding at the time of endoscopy. In any case, endoscopy should not be carried out until the patient is adequately resuscitated and in stable clinical conditions. Routine second-look endoscopy, in which repeated endoscopy is performed 24 hours after initial endoscopic hemostatic therapy, is not recommended. A second-look endoscopy however should be performed in patients with clinical evidence of recurrent bleeding.
@@ -433,6 +449,14 @@ Long-term prevention of recurrent variceal bleeding Although β-blockers have an
 ![Table 85-9](hazzard8e_ch85_table-85-9_p1335.webp)
 
 *TABLE 85-9 ■ CLINICAL PROGNOSTIC SCORES IN ACUTE UPPER GASTROINTESTINAL BLEEDING*
+
+<p data-content-block="how-to-read"><strong>How to read the prognostic scores in acute upper gastrointestinal bleeding</strong></p>
+
+- **What they are for:** three scores for an older adult with upper gastrointestinal (GI) bleeding: the Glasgow-Blatchford score before endoscopy (need for transfusion or endoscopic intervention), the Rockall score after endoscopy (rebleeding and death), and the Multidimensional Prognostic Index (MPI) from a geriatric assessment (death, admission, length of stay).
+- **Glasgow-Blatchford:** 8 items (blood urea nitrogen, hemoglobin, systolic pressure, pulse, melena, syncope, liver disease, heart failure), total 0–23; 0 is low risk, any score above 0 is high risk.
+- **Rockall and MPI:** Rockall: 5 items (age, shock, comorbidity, endoscopic diagnosis, stigmata of bleeding), total 0–11; 0–2 low, 3–7 intermediate, 8–11 high risk. MPI: 8 domains (daily activities, instrumental activities, Short Portable Mental Status Questionnaire, Cumulative Illness Rating Scale, Mini Nutritional Assessment, Exton-Smith pressure sore scale, number of drugs, living situation), each 0, 0.5 or 1, averaged to 0–1: under 0.33 low, 0.34–0.66 moderate, over 0.66 high risk.
+- **Exam trap:** only the Rockall needs the endoscopy result; the Glasgow-Blatchford is the one that picks out the low-risk patient (score 0), and age counts directly only in the Rockall.
+- **Memory hook:** **B**latchford **B**efore the scope, **R**ockall **R**ight after it, **M**PI **M**easures the whole older person.
 
 endoscopic variceal ablation by a program of repeated variceal banding is the treatment of choice.
 

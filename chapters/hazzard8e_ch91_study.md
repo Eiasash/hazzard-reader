@@ -131,6 +131,7 @@ Staging begins with chest and abdominal CT covering the liver and adrenal glands
 - **Anatomic survival ladder:** **Stage I** (≤4 cm, N0 M0: 68%–92% 5-yr survival) → **Stage II** (>4–7 cm or N1: 53%–60%) → **Stage III** (T4 or N2–N3: 13%–36%) → **Stage IV** (M1a–c: historical <10%).
 - **Pulmonary resection cutoffs:** **FEV₁ >2 L (>80%)** tolerates pneumonectomy and **>1.5 L** tolerates lobectomy; resection is contraindicated if **FEV₁ <1 L** (ppo <0.8 L), **PCO₂ >45 mm Hg**, **DLCO <40%**, or **VO₂max <15 mL/kg/min**.
 - **Cardiac contraindications:** MI within **3 months** (relative within 6 months), uncontrolled arrhythmia, or severe pulmonary hypertension preclude major thoracic resection.
+- **Memory hook:** "**I** is **I**n place, **II** reaches the **nodes** nearby, **III** the **mediastinum**, **IV** goes **far**"; small-cell is only "**limited** (one radiation field) or **extensive**".
 
 ### Molecular markers
 

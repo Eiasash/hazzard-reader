@@ -454,6 +454,14 @@ As discussed earlier in this chapter, energy intake declines with age, attributa
 
 *TABLE 30-8 ■ CLINICAL CHARACTERISTICS RECOMMENDED FOR THE DIAGNOSIS OF ADULT MALNUTRITION<sup>a</sup>*
 
+<p data-content-block="how-to-read"><strong>How to read the clinical characteristics for diagnosing adult malnutrition</strong></p>
+
+- **What it is for:** the Academy of Nutrition and Dietetics and American Society for Parenteral and Enteral Nutrition criteria for diagnosing malnutrition in adults, older adults included.
+- **The six characteristics:** insufficient energy intake; weight loss; loss of muscle mass (temples, chest, shoulders, thighs); loss of subcutaneous fat (around the eyes, triceps, over the ribs); localised or generalised fluid accumulation (edema, ascites); reduced function measured by handgrip strength.
+- **Cut-off:** two or more characteristics are needed to diagnose malnutrition.
+- **Exam trap:** serum albumin is not one of the six (inflammation lowers it independently of intake), and fluid retention can hide weight loss, which is why edema is itself a criterion.
+- **Memory hook:** "**Two of six**: **E**ats less, **W**eighs less, **M**uscle, **F**at, **F**luid, **G**rip", read as "**E**very **W**eek **M**y **F**ood **F**ails **G**randma".
+
 The National Health and Nutrition Examination Survey (NHANES III) found that the mean daily energy intake of persons age 70 and older was approximately 1800 kcal/day for men and 1400 kcal/day for women, and more than 10% of older adults reported consuming less than 1000 kcal/day. Even if this limited energy intake met the caloric needs of less-active older adults, it is unlikely that all noncaloric nutrient needs (vitamins and minerals) would be met unless the diet was extremely diverse and rich in nutrients. Although micronutrient deficiencies are common when PEM is moderate to severe, it is the PEM that tends to have the greater clinical impact. Poor nutritional status and PEM are associated with altered immunity, impaired wound healing, reduced functional status, increased health care use, and increased mortality. Despite the confounding effect of coexisting nonnutritional factors, poor nutrition remains an independent source of increased morbidity and mortality after adjustment for nonnutritional factors.
 
 ### Pathophysiology

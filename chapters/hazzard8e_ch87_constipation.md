@@ -59,6 +59,14 @@ Definitions of constipation in older people in medical and nursing literature ha
 
 > *FIGURE 87-1. Bristol Stool Scale chart. (Reproduced with permission from Lewis SJ, Heaton KW. Stool form scale as a useful guide to intestinal transit time. _Scand J Gastroenterol_. 1997;32[9]:920–924.)*
 
+<p data-content-block="how-to-read"><strong>How to read the Bristol Stool Form Scale</strong></p>
+
+- **What it is for:** a picture scale that lets the patient name the stool form; form tracks how fast stool moves through the colon (Lewis and Heaton, Scandinavian Journal of Gastroenterology 1997).
+- **The 7 types:** type 1 separate hard lumps; 2 lumpy sausage; 3 sausage with cracks; 4 smooth soft sausage or snake; 5 soft blobs with clear edges; 6 fluffy, mushy pieces; 7 watery, no solid pieces.
+- **What the types mean:** types 1–2 mean slow transit and count as hard stools in the Rome IV constipation criteria (Table 87-1); 3–4 are normal; 6–7 mean fast transit (diarrhoea).
+- **Exam trap:** watery stool in a constipated older adult can be overflow around a fecal impaction, not diarrhoea; check the rectum before treating it as diarrhoea.
+- **Memory hook:** **1** is a **pebble**, **4** is the **perfect snake**, **7** is a **puddle**: the higher the number, the faster the transit.
+
 **Table 87-1 — Definitions of constipation**
 
 *Constipation (Rome IV Criteria)*
@@ -79,6 +87,14 @@ Definitions of constipation in older people in medical and nursing literature ha
 
 - Large amount of feces (hard or soft) in rectum on digital examination and/or
 - Colonic fecal loading on abdominal radiograph
+
+<p data-content-block="how-to-read"><strong>How to read the definitions of constipation</strong></p>
+
+- **What it is for:** separates symptom-defined (Rome IV) constipation from clinical constipation found on examination or imaging in older people, who often cannot report symptoms.
+- **Symptom criteria as printed:** two or more of six features on more than 25% of occasions for at least 12 weeks in the past 12 months: 2 or fewer bowel movements a week, straining, hard stools (Bristol types 1–2), incomplete evacuation, sense of anorectal blockage, manual manoeuvres; loose stools are rare without laxatives, and the criteria for irritable bowel syndrome are not met.
+- **Clinical constipation:** a large amount of feces (hard or soft) in the rectum on digital examination and/or colonic fecal loading on a plain abdominal radiograph, whatever the symptoms.
+- **Exam trap:** stool frequency is only one of the six features: a person with daily but hard, strained stools can meet the criteria, and soft stool filling the rectum is still clinical constipation; the table is titled Rome IV but prints the older Rome II time frame (12 weeks in 12 months), while Rome IV asks for the last 3 months with onset at least 6 months earlier.
+- **Memory hook:** "**two of six**, in more than a **quarter** of the stools": **P**ebbles (hard stools), **P**ushing (straining), **P**artial emptying, **P**lugged feeling, **P**oking (manual help), **P**aucity (2 or fewer a week).
 
 The Rome IV symptom criteria are useful in defining constipation in older people ( **Table 87-1** ). The Rome criteria overlap with constipation-predominant irritable bowel syndrome (IBS-C). Diagnostic criteria for IBS require recurrent abdominal pain at least one day per week in the last three months, associated with two or more of the following: abdominal pain related to defecation, change in frequency of stool toward infrequent, or change in form of stool toward harder stools. IBS-C subtype includes more than one-fourth of the defecations with Bristol stool types 1 or 2 and less than one-fourth of defecations with Bristol stool types 6 or 7 ( **see Figure 87-1** ).
 

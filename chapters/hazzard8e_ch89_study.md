@@ -230,6 +230,7 @@ The Cancer and Aging Research Group–Breast Cancer (CARG-BC) score predicts gra
 - **Risk bands:** **0–5** = low risk, **6–11** = intermediate risk, **≥12** = high risk for grade 3–5 chemotherapy toxicity.
 - **Heaviest drivers (4 pts each):** planned therapy **>3 months** and **≥1 fall in the past 6 months** each score 4 points; five clinical/functional/social items score **3 points** each (stage II–III, low Hb, abnormal LFTs, limited >1.6 km walk, low crisis support), and anthracycline adds **1 point**.
 - **Clinical takeaway:** CARG-BC outperforms general toxicity scores and physician-rated performance status alone.
+- **Memory hook:** CARG-BC's two **4-point** items are "**Long** treatment and a **Fall**" (over 3 months of chemotherapy, any fall in 6 months); bands break at **6** and **12**.
 
 Total scores classify toxicity risk as low (0–5), intermediate (6–11), or high (12 or more). This score outperforms general toxicity models and physician-rated performance status.
 

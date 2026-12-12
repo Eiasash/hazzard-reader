@@ -190,6 +190,7 @@ Dyspnea is expected in cancer, heart failure, advanced lung disease, and end-of-
 
 - **Grade ladder (1 → 5):** **1** = strenuous exercise only; **2** = hurrying/slight hill; **3** = slower than peers or stops after 1.6 km/15 min; **4** = stops after ~91 m (100 yd) or a few minutes on level ground; **5** = housebound or breathless undressing.
 - **Conversion & exam trap:** GOLD's **mMRC (0–4) = MRC minus 1**, with **mMRC ≥2** (= MRC ≥3) marking higher symptom burden; always ask which activities a sedentary patient avoids so you do not underestimate severity.
+- **Memory hook:** MRC climbs from **sport** to **sofa**: 1 strenuous exercise, 2 hurrying or a slight hill, 3 slower than peers, 4 stops after about 100 m, 5 too breathless to leave the house; take away 1 for mMRC.
 
 > Current practice (not the book): Global Initiative for Chronic Obstructive Lung Disease (GOLD) uses the modified Medical Research Council (mMRC) scale. It runs 0 to 4 (MRC minus 1); mMRC 2 or higher marks higher burden.
 

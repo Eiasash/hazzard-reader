@@ -61,6 +61,14 @@ Israel Ministry of Health (`MoH`) institutions held 21,492 supervised beds at th
 | **Chronic Ventilated** (*Munsham Chroni*) | Prolonged mechanical ventilation via tracheostomy after at least 1 month in a general hospital and at least 3 failed weaning attempts | Prolonged mechanical ventilation ward |
 | **Mentally Disabled** (*Neche Nefesh*) | Daily-living disability from chronic psychiatric illness (e.g. schizophrenia) with intact basic ADLs and instrumental ADL (`IADL`) or sheltered-work support | Mental-health community rehabilitation basket; not geriatric wards |
 
+**How to read the Israeli care classifications for older adults**
+
+- **What it is for:** the categories that decide which framework and ward an older adult enters in Israel and who funds it; the geriatrician defines the category and the district geriatrician approves it.
+- **The categories:** frail: partial help with basic daily activities, still mobile, continent and oriented (Ministry of Welfare framework); nursing: chronic illness needing prolonged medical follow-up plus bed- or wheelchair-bound state, incontinence or severe gait difficulty (nursing ward); mentally frail: walking but with severe decline in memory, orientation and intellect, needing full help with daily activities and 24-hour supervision (dedicated ward); complex nursing: a permanent nursing or mentally frail baseline plus one of seven high-burden conditions (for example tracheostomy, noninvasive ventilation, stage 3–4 pressure injury).
+- **What it means:** the category, not the diagnosis, sets placement and funding; a high-burden condition alone (for example dialysis or an ulcer) without permanent dependence does not make complex nursing.
+- **Exam trap:** a bedbound person with dementia is classified as nursing, not mentally frail, because mentally frail requires the person to walk; psychiatric disability with independent basic activities is outside the nursing wards.
+- **Memory hook:** **Frail** needs a **hand**, **nursing** needs a **bed or chair**, **mentally frail** needs a **watcher**, **complex nursing** needs a **machine**.
+
 <p class="section-sources">Sources: <a href="?chapter=16#p221">Hazzard pp. 221–224, 234</a>; <a href="?chapter=law#law-complex-nursing">Israel MoH Procedure 0.2.1 &amp; Circulars 26/2010, 4/2010</a>.</p>
 
 ## Clinical aspects of nursing home care

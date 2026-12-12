@@ -22,6 +22,14 @@ The American Thoracic Society defines dyspnea as a subjective experience of brea
 | **3** | Stops to rest after walking **100 m** or after a few minutes on level ground |
 | **4** | Too breathless to leave the house, or breathless with activities of daily living (e.g., dressing/undressing) |
 
+<p data-content-block="how-to-read"><strong>How to read the modified Medical Research Council dyspnea scale</strong></p>
+
+- **What it is for:** grades how much breathlessness limits daily activity; the modified Medical Research Council (mMRC) scale is used in chronic obstructive pulmonary disease (COPD) assessment.
+- **The grades:** 0 breathless only with strenuous exercise; 1 short of breath when hurrying on the level or walking up a slight hill; 2 walks slower than peers or must stop at own pace on the level; 3 stops after about 100 m or a few minutes on the level; 4 too breathless to leave the house or breathless with dressing.
+- **What it means:** mMRC 2 or more marks a higher symptom burden in COPD; the original MRC scale numbers the same steps 1–5 (Hazzard Table 69-1), so mMRC = MRC minus 1.
+- **Exam trap:** the 0–4 and 1–5 versions describe the same steps: check which numbering a question uses before matching a grade.
+- **Memory hook:** MRC climbs from **sport** to **sofa**: 0 strenuous exercise, 1 hurrying or a slight hill, 2 slower than peers, 3 stops after about 100 m, 4 too breathless to leave the house.
+
 <p class="section-sources">Sources: Harrison 22e, Ch. 39, pp. 267–268; Fig. 39-1; Table 39-1.</p>
 
 ## Differential diagnosis of chronic dyspnea

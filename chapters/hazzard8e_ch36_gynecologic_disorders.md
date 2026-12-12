@@ -130,6 +130,14 @@ Lichen simplex chronicus is characterized as an eczematoid disease of hyperkerat
 
 *TABLE 36-2 ■ CLASSIFICATION OF VULVAR DERMATOSES: PATHOLOGIC SUBSETS AND CLINICAL CORRELATES (2006 INTERNATIONAL SOCIETY FOR THE STUDY OF VULVOVAGINAL DISEASE CLASSIFICATION)*
 
+<p data-content-block="how-to-read"><strong>How to read the classification of vulvar dermatoses</strong></p>
+
+- **What it is for:** the 2006 International Society for the Study of Vulvovaginal Disease classification sorts vulvar skin disease by its pattern on biopsy, each pattern with its clinical diseases.
+- **The patterns:** spongiotic (atopic, allergic and irritant contact dermatitis); acanthotic (psoriasis, lichen simplex chronicus, primary or secondary to lichen sclerosus or lichen planus); lichenoid (lichen sclerosus, lichen planus); dermal homogenization or sclerosus (lichen sclerosus); vesiculobullous (cicatricial pemphigoid, linear IgA disease); acantholytic (Hailey-Hailey, Darier, papular genitocrural acantholysis); granulomatous (Crohn disease, Melkersson-Rosenthal syndrome); vasculopathic (aphthous ulcers, Behçet disease, plasma cell vulvitis).
+- **What it means:** a biopsy pattern narrows the diagnosis; in older women the key entity is lichen sclerosus, most common after menopause, with a malignant potential that may reach 4–5%, so it needs follow-up.
+- **Exam trap:** lichen sclerosus appears under two patterns (lichenoid and dermal homogenization), and lichen simplex chronicus can be secondary to it.
+- **Memory hook:** the patterns run from **wet** (spongiotic, dermatitis) to **thick** (acanthotic) to **lichen** (lichenoid, sclerosus) to **blisters** (vesiculobullous, acantholytic) to **granulomas** and **vessels**.
+
 ### Lichen Sclerosus
 
 Lichen sclerosus is a chronic inflammatory disease that can occur at any age, its highest prevalence being after menopause. It may have an autoimmune etiology and is frequently associated with other autoimmune disorders. Pruritus is characteristic, but it may be asymptomatic. Typical lesions are porcelain white papules and plaques, often with areas of ecchymosis or purpura. Perianal involvement can create the classic “figure of eight” appearance. In more advanced cases, vulvar architecture is lost, with labial fusion, clitoral hood phimosis, and fissures. Scarring may lead to introital narrowing. The malignant potential of lichen sclerosus is debated but may be as high as 4% to 5%. Biopsy confirmation of the diagnosis and visual inspection at least annually are advisable. Treatment is necessary only to control symptoms. Typical regimens involve moderate strength topical glucocorticoids for at least 4 weeks, then tapering to a lower dosing frequency. A subsequent maintenance regimen of daily or twice-daily emollient may reduce the frequency of symptomatic flares. Estrogen has little or no effect on lichen sclerosus but can improve the resilience of unaffected areas, and estrogen cream can serve as an emollient.
@@ -229,6 +237,14 @@ The excess deaths from this mostly preventable malignancy are only avoided throu
 ![Table 36-4](hazzard8e_ch36_table-36-4_p537.webp)
 
 *TABLE 36-4 ■ CRITERIA (ALL OF WHICH SHOULD BE MET PRIOR TO DISCONTINUING CERVICAL CANCER SCREENING)*
+
+<p data-content-block="how-to-read"><strong>How to read the criteria for stopping cervical cancer screening</strong></p>
+
+- **What it is for:** tells when an older woman can stop cervical cancer screening; all three criteria must be met.
+- **The criteria:** age over 65, or 25 years after a hysterectomy done for cervical intraepithelial neoplasia grade 2 (CIN2) or worse; low risk: no previous CIN2 or CIN3 and no human immunodeficiency virus (HIV) infection or other immunosuppression; adequate negative screening: 3 consecutive negative cytology tests, or 2 negative cytology tests with negative human papillomavirus (HPV) co-testing, in the past 10 years with the most recent within 5 years.
+- **What it means:** a woman who meets all three stops screening; one who has never been adequately screened, or who had high-grade disease, continues.
+- **Exam trap:** age alone is not enough: a 70-year-old with no recent negative results still needs screening, and CIN2 or worse keeps screening going for 25 years.
+- **Memory hook:** "**65**, **low risk**, and **three clean** (or **two clean with HPV**) in **10** years, the last in **5**".
 
 Cervical cancer screening has evolved from microscopy of exfoliated cells in the vagina to detect current cancer, introduced by Georgios Papanikolaou in 1928, to prevention of cancer through HPV genotyping, with or without cervical cytology. Testing options, recommendations, and guidelines have changed several times in recent years, and will continue to evolve. Cervical cytology with HPV co-testing should be obtained every 5 years in women over age 30. Updated guidelines and algorithms are available from the American Society for Colposcopy and Cervical Pathology (www.asccp.org).
 

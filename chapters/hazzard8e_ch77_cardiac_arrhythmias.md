@@ -48,6 +48,14 @@ Vasovagal syncope (VVS) is the most common form of syncope in younger population
 
 ![Table 77-1](hazzard8e_ch77_table77-1_p1194.webp)
 
+<p data-content-block="how-to-read"><strong>How to read the types of orthostatic hypotension</strong></p>
+
+- **What it is for:** classifies orthostatic hypotension (OH) in an older adult with dizziness, falls or syncope by when the pressure falls after standing and by whether the autonomic nervous system is at fault.
+- **The types:** initial (immediate) OH: a transient fall within 15 s of standing; classic OH: a sustained fall of systolic pressure by 20 mm Hg or more or diastolic by 10 mm Hg or more within 3 minutes; delayed OH: the same fall after more than 3 minutes; neurogenic OH: OH from autonomic dysfunction, not only from triggers such as dehydration or drugs.
+- **Management:** stop culprit drugs first, then salt and fluids, compression and counter-pressure manoeuvres, then midodrine or fludrocortisone.
+- **Exam trap:** a normal 3-minute stand does not exclude delayed OH, and the initial type is missed unless pressure is measured in the first seconds after standing.
+- **Memory hook:** OH in three clocks: **I**nitial in **15** seconds, **C**lassic by **3** minutes, **D**elayed after **3**; the "**20/10** rule" sets the size of the fall.
+
 ![Table 77-2](hazzard8e_ch77_table77-2_p1194.webp)
 
 <a id="p1195"></a>**[p. 1195]**

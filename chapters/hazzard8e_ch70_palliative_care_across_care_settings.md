@@ -112,6 +112,14 @@ The ICU is another location in the inpatient setting with the most opportunities
 
 *FIGURE 70-3 A. Inpatient criteria: guide for primary teams to prompt palliative care consultation on day of admission. B. Inpatient criteria: guide for primary teams to prompt palliative care consultation on subsequent days of hospital admission.*
 
+<p data-content-block="how-to-read"><strong>How to read the inpatient triggers for palliative care consultation</strong></p>
+
+- **What it is for:** prompts for the hospital team to call palliative care for a patient with a life-threatening or life-limiting illness, on the day of admission (A) and on later days (B).
+- **Day of admission:** you would not be surprised if the patient died within 12 months; physical or psychological symptoms that are hard to control; more than 1 admission for the same reason in recent months; a complex home situation or transitions between care settings; failure to thrive (functional decline, poor appetite, weight loss).
+- **Later days:** the same surprise question and hard-to-control symptoms, plus intensive care stay longer than 7 days, a need to clarify goals of care or resuscitation preference, and help with prognosis.
+- **Exam trap:** any one trigger is enough to consider consultation; palliative care is not limited to the last days or to cancer.
+- **Memory hook:** the "**surprise question**" opens both lists: "would I be surprised if this patient died within a year?" If not, call.
+
 > **Current practice (not the book):** The original Center to Advance Palliative Care (CAPC) hospital screening consensus report (Weissman & Meier, *J Palliat Med* 2011;14:17–23) specifies an intensive care unit (ICU) length of stay of **7 days or more (`≥7 days`)** as a primary daily-rounds criterion, whereas Figure 70-3 (panel B) prints **`> 7 d`**.
 
 symptom assessment, involvement of social work and spiritual care, and regular family meetings to update the patient and family on the status of the patient’s illness. By emphasizing compassionate communication, symptom management, and shared decision making, palliative care can be successfully integrated for critically ill patients at all stages of illness.

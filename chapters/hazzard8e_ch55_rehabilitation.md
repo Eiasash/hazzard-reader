@@ -52,6 +52,14 @@ It is believed by many that the ICF framework has the potential to provide a sta
 
 > *FIGURE 55-2. International Classification of Functioning, Disability, and Health (ICF). The latest version of the ICF focuses on the interaction between various factors and the impact these factors have on health and functioning. Prior models focused on disability and portrayed the path to disability as a linear process. This model attempts to incorporate, from a biological, personal, and social perspective, a biopsychosocial view of health. (Reproduced with permission from World Health Organization. _Towards a Common Language for Functioning, Disability and Health._ Geneva, Switzerland: ICF; 2002.)*
 
+<p data-content-block="how-to-read"><strong>How to read the International Classification of Functioning, Disability and Health (ICF)</strong></p>
+
+- **What it is for:** the World Health Organization framework that describes a person's function as the interaction of a health condition with body functions and structures, activities and participation, shaped by environmental and personal factors; rehabilitation uses it to organise problems and goals.
+- **How to read the boxes:** health condition (disease, injury or aging) at the top; body functions and structures (physiology and anatomy), activity (doing a task) and participation (taking part in real-life situations) across the middle; environmental factors (physical, social, attitudinal) and personal factors (age, habits, coping) at the bottom; every arrow runs both ways.
+- **What it means:** disability can arise at any level, and an intervention can act at any level, for example removing a barrier at home improves participation without changing the impairment.
+- **Exam trap:** unlike the older one-way Nagi disablement model (Figure 55-1), the ICF is interactive and includes the environment and personal factors.
+- **Memory hook:** "**Body**, **Doing**, **Belonging**": body functions, activity, participation, all set in the **Environment** and the **Person**.
+
 ![Figure 55-3](hazzard8e_ch55_figure55-3.webp)
 
 > *FIGURE 55-3. Using the ICF model to describe patient function. This figure demonstrates how a patient’s problems might be placed in the ICF model with the goal of generating hypotheses about the best treatment options. In the case of this patient with osteoarthritis and new hip fracture, the ICF model illustrates how addressing where the patient will live after discharge and how to keep the patient active in the community are as important as improving the patient’s strength and walking ability. Understanding the relationships between the different components and addressing them is the key to successful rehabilitation. (Data from WHO ICF model.)*
@@ -86,6 +94,14 @@ For example, lifting a heavy book overhead tests shoulder range of motion and st
 | Standing balance<sup>a</sup>; feet side by side, semitandem and tandem | Static balance | Balance with progressively smaller base of support |
 | Life space assessment<sup>b</sup> | Mobility within the home and community in the 4 weeks prior to assessment | Addresses factors in addition to physical function that might impair mobility |
 | Rhomberg *[sic — Romberg]*; standing with eyes closed and assess sway or loss of balance | Proprioception | Ability to balance without visual input |
+
+<p data-content-block="how-to-read"><strong>How to read the office physical performance tests</strong></p>
+
+- **What it is for:** quick screening maneuvers in the office for an older adult being evaluated for disability or rehabilitation; each task points to the attribute it tests and the daily function at stake, and repeating them tracks progress.
+- **How to use it:** read across a row: a failed task (for example, cannot put a heavy book on an overhead shelf) points to the attribute (shoulder strength and range of motion) to examine further and to the function at risk (housework).
+- **Cut-offs:** three of the tasks (five timed chair rises, gait speed, side-by-side, semitandem and tandem stance) make up the Short Physical Performance Battery, scored 0–12, where under 10 predicts disability; gait speed under 1.0 m/s predicts future disability (Table 50-2).
+- **Exam trap:** chair rises test lower-limb strength and gait speed tests dynamic balance and predicts falls, morbidity and mortality; the Romberg (eyes closed) tests proprioception, not cerebellar function; life-space assessment covers the past 4 weeks and adds non-physical barriers.
+- **Memory hook:** **SPPB** = **S**tand up five times, **P**ace (gait speed), **P**oise (three stances), **B**attery of 12.
 
 Many of the screening tests listed have normative values and have been well validated for the geriatric population. The short physical performance battery includes three of the screening tests, gait speed, timed chair stands, and static balance with worse scores being associated with falls, nursing home placement, and mortality. The University of Alabama at Birmingham (UAB) Study of Aging Life-Space Assessment is a validated instrument that measures a person’s mobility in the home and community during the month preceding the assessment. Importantly, the Study of Aging Life-Space Assessment goes beyond measuring the individual’s ability to perform specific tasks by assessing <a id="p821"></a>**[p. 821]** the person’s actual pattern of mobility, which may help identify factors other than physical impairment, such as emotional or socioeconomic factors, which might be limiting mobility.
 

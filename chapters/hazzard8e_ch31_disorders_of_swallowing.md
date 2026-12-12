@@ -66,6 +66,14 @@ Swallowing is an integrated neuromuscular process consisting of a combination of
 
 *TABLE 31-1 ■ SUMMARY DESCRIPTIONS OF SELECTED TOOLS FOR ASSESSING OUTCOMES RELATED TO EATING AND SWALLOWING*
 
+<p data-content-block="how-to-read"><strong>How to read the tools for eating and swallowing outcomes</strong></p>
+
+- **What it is for:** groups the tools used to measure swallowing and eating in older adults with dysphagia by what they measure: diet, the patient's own report, bedside screening, instrumental studies and global function.
+- **Diet and patient report:** Functional Oral Intake Scale (FOIS) 1 (tube dependent) to 7 (unrestricted oral diet); International Dysphagia Diet Standardisation Initiative Functional Diet Scale (IDDSI-FDS) for diet texture; Eating Assessment Tool (EAT-10, 10 items), Swallowing Quality of Life, Sydney Swallow Questionnaire (17 items) and MD Anderson Dysphagia Inventory (head and neck cancer).
+- **Bedside and instrumental:** bedside screens for aspiration: 3-ounce (90 mL) water swallow test, Yale Swallow Protocol (adds cognition and oral motor checks), Toronto Bedside Swallow Screening Test (after stroke), Timed Water Swallowing Test, Test of Mastication and Swallowing Solids; instrumental grading on modified barium swallow (MBS) or fiberoptic endoscopic evaluation of swallowing (FEES): Penetration-Aspiration Scale (PAS), MBS Impairment Profile (17 components), Dynamic Imaging Grade of Swallowing Toxicity (DIGEST), Yale Pharyngeal Residue scale; global 7-point scales: the American Speech-Language-Hearing Association functional measure and the Dysphagia Outcome and Severity Scale (DOSS).
+- **Exam trap:** bedside water tests screen for aspiration risk but can give false negatives, so they do not replace an instrumental study; on the FOIS a higher number is better.
+- **Memory hook:** **FOIS** climbs from **F**eeding tube (1) to **F**ull oral diet (7); **PAS** = how far the bolus **Passes** into the airway; **EAT-10** = **10** things he tells you.
+
 <a id="p440"></a>**[p. 440]**
 
 ![Figure 31-1](hazzard8e_ch31_figure-31-1_p440.webp)

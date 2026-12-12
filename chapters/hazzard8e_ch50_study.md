@@ -97,6 +97,7 @@ Standardized timing, distance, instructions, and start protocols are essential w
 - **Usual gait speed bands:** **≥1.0 m/s** normal (>1.2 desired), **<1.0 m/s** disability/death risk, **<0.8 m/s** fall risk (World Falls/EWGSOP2), **<0.6** slow, **<0.4** very slow (MCID 0.05 small / 0.10 m/s substantial).
 - **TUG bands:** **<10 s** normal, **<20 s** community mobility, **20–30 s** warrants evaluation (does not prove dependence), **>30 s** needs help (World Falls flags >15 s).
 - **SPPB & endurance:** **SPPB <10** signals disability risk (≤8 severe sarcopenia; MCID 0.5/1.0); **6MWT ≥300 m** marks community ambulation (MCID 20/50 m).
+- **Memory hook:** **TUG** in tens: **10** fine, **20** out the door, **30** needs a hand; **SPPB** "Stand, Pace, Poise, Balance": under 10 of 12 flags trouble.
 
 TUG evaluates functional mobility rather than BADLs. Times between 20 and 30 s exceed the community benchmark and warrant targeted evaluation. However, a 20–30 s result does not assume patient dependence.
 
@@ -135,6 +136,7 @@ Fear of falling, poor attention, low confidence, and activity avoidance independ
 
 - **Direction trap:** **FES (>80 = fall risk)** and **FES-I** (16–64; high concern 28–64) score **higher = worse**, whereas **ABC** (0–100), **mGES** (10–100), and **DSST** (0–100) score **higher = better**.
 - **Clinical role:** fear of falling and reduced attention independently worsen mobility disability even when strength is preserved.
+- **Memory hook:** "**Fear** scores **F**all (FES: higher is worse), **Confidence** scores **C**limb (ABC, gait efficacy: higher is better)".
 
 > **Current practice (not the book):** World Falls Guidelines (2022) recommend the 16-item Falls Efficacy Scale–International (FES-I) or 7-item Short FES-I. FES-I totals 16–64 (low 16–19, moderate 20–27, high 28–64); Short FES-I totals 7–28 (high 14–28).
 

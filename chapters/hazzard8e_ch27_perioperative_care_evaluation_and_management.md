@@ -58,6 +58,14 @@ nursing or assisted-living facility. Because of the many available frailty scale
 
 *Note: Printed table lists the Edmonton Frail Scale as “17 deficits” [sic — the scale's own publication (Rolfson et al., 2006, Age Ageing 35:526) gives 10 domains scored on 11 items to a maximum score of 17].*
 
+<p data-content-block="how-to-read"><strong>How to read the frailty scales used in surgical risk estimation</strong></p>
+
+- **What it is for:** compares six frailty instruments used before surgery in older adults by what they measure and which postoperative outcome each predicts; frailty adds to standard surgical risk scores.
+- **The scales:** frailty phenotype (5 measured items: exhaustion, weakness, low activity, slow walking, weight loss): postoperative delirium; FRAIL scale (5 self-reported items): delirium, death and complications after emergency surgery; Edmonton Frail Scale (cognition, health, function, support, medicines, nutrition, mood, continence, performance; maximum 17): complications, weak to moderate for mortality; Clinical Frailty Scale (9-level judgement): mortality and discharge not to home; Risk Analysis Index (14 items including sex, age, cancer, comorbidity, residence, daily activities): outcomes up to 1 year; Frailty Index (30 or more health variables): moderate to strong for mortality, most sensitive to change.
+- **How to choose:** quick self-report or judgement tools (FRAIL, Clinical Frailty Scale) suit a busy clinic; deficit counts (Frailty Index) are the most detailed; frailty found on screening calls for a fuller geriatric assessment before surgery.
+- **Exam trap:** the Edmonton scale is not "17 deficits" but items scored to a maximum of 17 (see the sic line above); the frailty phenotype is physical only.
+- **Memory hook:** the **FRAIL** scale spells itself: **F**atigue, **R**esistance (one flight of stairs), **A**mbulation (one block), **I**llnesses, **L**oss of weight; the **Frailty Index** is the one that **counts** (30 or more deficits).
+
 See Chapter 42 for more discussion of frailty.
 
 Gait speed: Gait speed is a direct or indirect component of many frailty scales, and slower gait speeds are associated with poor health and reduced ability to function. This single measure used during preoperative evaluation before cardiac surgeries is an independent predictor for increased in-hospital mortality, major complications, and discharge to a health care facility. As there are multiple factors that impact walking abilities, gait speed should be used to refine estimates of surgical risk and to identify those who may need more in-depth presurgical evaluation.

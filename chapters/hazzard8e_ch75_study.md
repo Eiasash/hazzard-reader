@@ -176,11 +176,12 @@ Exercise testing clarifies equivocal symptoms, though it inconsistently predicts
 | Regurgitant fraction | <30% / 30%–49% | ≥50% |
 | Effective regurgitant orifice area (EROA) | <10 / 10–29 mm² | ≥30 mm² |
 
-**How to read aortic regurgitation severity grades (Table 75-4)**
+**How to read aortic regurgitation severity grades (Table 75-5)**
 
 - **Severe AR cutoffs:** jet/LVOT width **≥65%**, vena contracta **≥0.6 cm**, regurgitant volume **≥60 mL/beat**, regurgitant fraction **≥50%**, or EROA **≥30 mm²**.
 - **Mild vs Moderate:** mild sits below 25% jet width / 0.3 cm VC / 30 mL / 30% RF / 10 mm² EROA; moderate spans the intermediate values.
 - **Clinical traps:** avoid **beta-blockers** first-line for HTN in AR (bradycardia prolongs diastole), and **IABP and isometric exercise are contraindicated**.
+- **Memory hook:** severe AR is "the **sixes**": vena contracta **0.6** cm, volume **60** mL, jet **65**%; then **half** the stroke leaks back (fraction 50%) through an orifice of **30** mm².
 
 ### Medical therapy and surveillance
 
@@ -378,6 +379,7 @@ A 5-domain frailty index assesses nutrition, activity, mobility, strength, and e
 
 - **Escalation rule (worst column drives tier):** **Low** (<4% STS-PROM AND 0 frailty/organ limits), **Intermediate** (4%–8% OR 1 frailty/1 organ system), **High** (>8% or ≥2 frailty, ≤2 organ systems), **Prohibitive** (>50% morbidity/mortality, ≥3 organ systems, or severe impediment).
 - **Exam trap:** STS-PROM and EuroSCORE-II derive **only from operated patients** — they do not reflect conservative-care outcomes and should not be relied on as the sole indicator for surgery without a multidisciplinary heart valve team.
+- **Memory hook:** "**4, 8, 50**": under **4**% low, up to **8**% intermediate, over **8**% high, over **50**% prohibitive; the **worst** box wins.
 
 ### Endocarditis prophylaxis
 
