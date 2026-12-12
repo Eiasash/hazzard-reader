@@ -4633,9 +4633,11 @@ addEventListener('storage',e=>{if(e.key===BOOKMARK_KEY||e.key===null){refreshSav
 addEventListener('pageshow',e=>{if(e.persisted)refreshSavedPlaces()});
 document.addEventListener('visibilitychange',()=>{if(!document.hidden)refreshSavedPlaces()});
 // Home follows the last chapter actually read, across chapters.
-function resumeTodayBonus(){
+// The Next questions set (or a Bonus set from before it) still open today; peek returns it without opening it.
+function resumeTodayBonus(peek=false){
   const visit=tabVisits.bonus,batch=visit?.state?.bonusBatch;
-  return batch?.day===HazzardReview.day()&&!batch.overdue&&batch.ids.some(id=>!batch.answers[id]?.checked)&&openTabVisit(visit);
+  const open=batch?.day===HazzardReview.day()&&!batch.overdue&&batch.ids.some(id=>!batch.answers[id]?.checked);
+  return peek?(open?batch:null):open&&openTabVisit(visit);
 }
 const TODAY_LINE_KEY='hazzard-today-line-v1';
 // A restored backup changes the count: the old line is not shown again.
