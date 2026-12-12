@@ -39,7 +39,7 @@ Every anemia workup rests on **four initial steps**: targeted history (prior ane
 | **Basophilic stippling** | Pathologic precipitation of polyribosomes | Thalassemia, lead poisoning |
 | **Elliptocytes** | Elongated RBC shape | Hereditary elliptocytosis, severe iron deficiency |
 
-<div class="mistake-trap"><p><strong>Exam trap:</strong> Always perform the <strong>bone marrow biopsy before the aspirate</strong> so aspiration-induced hemorrhage does not distort marrow architecture. On smear, distinguish <strong>burr cells</strong> (regularly spaced small spines in uremia) from <strong>spur cells</strong> (irregular long projections in severe liver disease).</p></div>
+<div class="mistake-trap"><p><strong>Exam trap:</strong> Severe iron deficiency produces <strong>small, pale red cells that vary markedly in size and shape</strong> (September 2024 Q102, Figure 66-4, p. 445). Distinguish the evenly spaced short projections of burr cells in uremia from the irregular longer projections of spur cells in severe liver disease (pp. 446–447). If both marrow samples are needed, the chapter favors biopsy before aspiration to avoid disturbing the architecture (p. 448).</p></div>
 
 <p class="section-sources">Sources: Harrison 22e, Ch. 66, pp. 444–448; Tables 66-1, 66-3; Figs. 66-3–66-16.</p>
 
