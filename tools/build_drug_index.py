@@ -485,7 +485,7 @@ def printed_content(path,lexicon,entry_ids,toc,sources):
     import pymupdf
     pdf=pymupdf.open(path)
     if len(pdf)!=1824:
-        raise ValueError('The highlighted scan was removed (13.12.2026); printed-page evidence cannot be refreshed from it')
+        raise ValueError('Use the text-only Hazzard 8e PDF C:/Users/eiasa/tools/hazzard/book/hazzard8e_text_layer.pdf (1,824 pages, no images)')
     output=defaultdict(list)
     checked_quotes={}
     requested=defaultdict(list)
@@ -1090,7 +1090,7 @@ def build(destination=None, audit=None, book=None):
 
 if __name__=='__main__':
     parser=argparse.ArgumentParser(description=__doc__)
-    parser.add_argument('--book',type=Path,help='Retired: the highlighted scan was removed 13.12.2026. Printed pages now come from tools\\hazzard\\book.py page.')
+    parser.add_argument('--book',type=Path,help='Refresh the printed-page evidence from the text-only Hazzard 8e PDF C:/Users/eiasa/tools/hazzard/book/hazzard8e_text_layer.pdf.')
     parser.add_argument('--destination',type=Path,help='Write a separate index for private review.')
     parser.add_argument('--audit',type=Path,help='Write source exceptions and omitted Study items to a private report.')
     args=parser.parse_args()
