@@ -18550,11 +18550,11 @@
     "id": "mcq-df8d82c1297db051571bb46f",
     "sourceIndex": 232,
     "kind": "practice",
-    "q": "In the ACIP pneumococcal schedule summarized in Hazzard for a previously unvaccinated immunocompetent adult older than age 65, which step follows the initial PCV13 dose?",
+    "q": "Under the sequential ACIP schedule of conjugate PCV13 followed by polysaccharide PPSV23, a previously unvaccinated immunocompetent adult over 65 has received PCV13. What comes next?",
     "o": [
       "A second PCV13 dose 6 to 12 months later",
-      "A single PPSV23 dose 5 years later",
-      "A single PPSV23 dose 6 to 12 months later",
+      "One PPSV23 dose 5 years later",
+      "One PPSV23 dose 6 to 12 months later",
       "A second PCV13 dose 5 years later"
     ],
     "c": 2,
@@ -18562,7 +18562,7 @@
       2
     ],
     "t": "Hazzard",
-    "explanation": "**In Hazzard's 2014 schedule, one PPSV23 dose followed initial PCV13 by 6 to 12 months.** Conjugate priming followed by polysaccharide vaccination completed the older adult series without repeat doses. Current practice instead uses a single PCV20 or PCV21 dose, or PCV15 followed by PPSV23.\n\n**A. Second PCV13 at 6–12 months.** PCV13 was given only once rather than repeated in the 2014 schedule.\n**B. Single PPSV23 at five years.** A five-year wait applied only when repeating PPSV23 after vaccination before 65.\n**C. Single PPSV23 at 6–12 months.** One PPSV23 dose followed initial PCV13 by 6 to 12 months (p. 165). Conjugate priming paired with PPSV23 expanded serotype protection to finish the series.\n**D. Second PCV13 at five years.** Repeat PCV13 doses and five-year boosters were absent from the 2014 schedule.\n\nTrap: Five years applies to repeating PPSV23, not to scheduling PPSV23 after initial PCV13.",
+    "explanation": "**This schedule gave all adults over 65 PCV13 followed 6 to 12 months later by PPSV23.** In 2024 ACIP replaced it with a single PCV dose for all PCV-naive adults aged 50 or older, with PCV15 followed by PPSV23.\n\n**A. Second PCV13.** The conjugate vaccine was not repeated.\n**B. PPSV23 at 5 years.** The interval was 6 to 12 months.\n**C. PPSV23 at 6 to 12 months.** This was the sequence.\n**D. Second PCV13 at 5 years.** Neither the vaccine nor the interval fits.\n\nReference · Hazzard 8e, Ch. 11, p. 165. Kobayashi et al., MMWR 2025;74:1–8.",
     "ref": "Hazzard Ch 11 — PREVENTION AND SCREENING",
     "images": [],
     "topic": 44,
@@ -18571,46 +18571,46 @@
     "chapterTitle": "PREVENTION AND SCREENING",
     "sourceType": "Hazzard practice",
     "sourceChecked": {
-      "release": "v369",
-      "route": "round5-audit",
-      "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed.",
-      "locator": "p. 165, Pneumococcal Vaccination",
+      "release": "v671",
+      "route": "fix70a-book-check",
+      "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 11; Kobayashi, ACIP PCV adults, MMWR 2025",
+      "locator": "p. 165",
       "outcome": "VERIFIED",
-      "changedAt": "2026-11-30T07:00:00+00:00"
+      "changedAt": "2026-12-12T22:40:00+02:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Second PCV13 at 6–12 months.** PCV13 was given only once rather than repeated in the 2014 schedule."
+          "body": ". Second PCV13.** The conjugate vaccine was not repeated."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Single PPSV23 at five years.** A five-year wait applied only when repeating PPSV23 after vaccination before 65."
+          "body": ". PPSV23 at 5 years.** The interval was 6 to 12 months."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Single PPSV23 at 6–12 months.** One PPSV23 dose followed initial PCV13 by 6 to 12 months (p. 165). Conjugate priming paired with PPSV23 expanded serotype protection to finish the series."
+          "body": ". PPSV23 at 6 to 12 months.** This was the sequence."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Second PCV13 at five years.** Repeat PCV13 doses and five-year boosters were absent from the 2014 schedule."
+          "body": ". Second PCV13 at 5 years.** Neither the vaccine nor the interval fits."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**In Hazzard's 2014 schedule, one PPSV23 dose followed initial PCV13 by 6 to 12 months.** Conjugate priming followed by polysaccharide vaccination completed the older adult series without repeat doses. Current practice instead uses a single PCV20 or PCV21 dose, or PCV15 followed by PPSV23.\n"
+        "text": "**This schedule gave all adults over 65 PCV13 followed 6 to 12 months later by PPSV23.** In 2024 ACIP replaced it with a single PCV dose for all PCV-naive adults aged 50 or older, with PCV15 followed by PPSV23.\n"
       },
       {
         "options": [
@@ -18633,7 +18633,7 @@
         ]
       },
       {
-        "text": "\nTrap: Five years applies to repeating PPSV23, not to scheduling PPSV23 after initial PCV13."
+        "text": "\nReference · Hazzard 8e, Ch. 11, p. 165. Kobayashi et al., MMWR 2025;74:1–8."
       }
     ],
     "content_changed": true
@@ -19470,19 +19470,19 @@
     "id": "mcq-52e35324a187e61948f0cdd2",
     "sourceIndex": 242,
     "kind": "practice",
-    "q": "An asymptomatic 79-year-old adult asks about colorectal cancer screening. Which approach follows the USPSTF recommendation summarized in Hazzard for this age group?",
+    "q": "An asymptomatic 79-year-old adult asks about colorectal cancer screening. Which approach is recommended at this age?",
     "o": [
-      "Recommend routine screening regardless of prior screening history.",
-      "Offer selective screening based on overall health and prior screening.",
-      "Recommend against screening because routine age eligibility has passed.",
-      "Offer annual colonoscopy as the preferred screening modality."
+      "Routine screening whatever the past history",
+      "Selective screening by health and prior screening",
+      "No screening, since the eligible age has passed",
+      "Annual colonoscopy as the preferred screening test"
     ],
     "c": 1,
     "accepted": [
       1
     ],
     "t": "Hazzard",
-    "explanation": "**From ages 76 to 85, offer colorectal screening selectively based on health and history.** Routine screening applies from ages 45 to 75, whereas screening stops after age 85. Individuals who were never screened stand to gain more than patients with repeated negative tests.\n\n**A. Routine screening regardless of history.** Universal routine screening applies only to adults aged 45 to 75. Prior negative tests reduce expected yield at age 79 and must inform the decision.\n**B. Selective screening by health and history.** Selective screening for ages 76 to 85 weighs overall health and prior screening (pp. 162–163).\n**C. Recommend against all screening.** Age 79 alone does not end eligibility for colorectal cancer screening. Screening should stop after age 85 or when estimated life expectancy is under 10 years.\n**D. Annual colonoscopy as preferred test.** Average-risk colonoscopy is repeated every 10 years rather than annually. Stool tests are performed yearly, and no single modality is proven superior.\n\nTrap: Colorectal screening is selective from 76 to 85 and stops after 85.",
+    "explanation": "**Colorectal screening is recommended for all adults aged 45 to 75 and offered selectively at 76 to 85, based on overall health and prior screening history.** Screening may help more in those never screened before.\n\n**A. Routine.** Routine screening ends at 75.\n**B. Selective.** This is the recommendation for ages 76 to 85.\n**C. No screening.** Screening is discouraged only after 85.\n**D. Annual colonoscopy.** Colonoscopy, when used, is every 10 years for average risk.\n\nReference · Hazzard 8e, Ch. 11, pp. 162–163, Table 11-1.",
     "ref": "Hazzard Ch 11 — PREVENTION AND SCREENING",
     "images": [],
     "topic": 44,
@@ -19491,46 +19491,46 @@
     "chapterTitle": "PREVENTION AND SCREENING",
     "sourceType": "Hazzard practice",
     "sourceChecked": {
-      "release": "v369",
-      "route": "round5-audit",
-      "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed.",
-      "locator": "pp. 162–163, Table 11-1 and Colorectal Cancer",
+      "release": "v671",
+      "route": "fix70a-book-check",
+      "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 11",
+      "locator": "p. 163",
       "outcome": "VERIFIED",
-      "changedAt": "2026-11-30T07:00:00+00:00"
+      "changedAt": "2026-12-12T22:40:00+02:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Routine screening regardless of history.** Universal routine screening applies only to adults aged 45 to 75. Prior negative tests reduce expected yield at age 79 and must inform the decision."
+          "body": ". Routine.** Routine screening ends at 75."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Selective screening by health and history.** Selective screening for ages 76 to 85 weighs overall health and prior screening (pp. 162–163)."
+          "body": ". Selective.** This is the recommendation for ages 76 to 85."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Recommend against all screening.** Age 79 alone does not end eligibility for colorectal cancer screening. Screening should stop after age 85 or when estimated life expectancy is under 10 years."
+          "body": ". No screening.** Screening is discouraged only after 85."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Annual colonoscopy as preferred test.** Average-risk colonoscopy is repeated every 10 years rather than annually. Stool tests are performed yearly, and no single modality is proven superior."
+          "body": ". Annual colonoscopy.** Colonoscopy, when used, is every 10 years for average risk."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**From ages 76 to 85, offer colorectal screening selectively based on health and history.** Routine screening applies from ages 45 to 75, whereas screening stops after age 85. Individuals who were never screened stand to gain more than patients with repeated negative tests.\n"
+        "text": "**Colorectal screening is recommended for all adults aged 45 to 75 and offered selectively at 76 to 85, based on overall health and prior screening history.** Screening may help more in those never screened before.\n"
       },
       {
         "options": [
@@ -19553,7 +19553,7 @@
         ]
       },
       {
-        "text": "\nTrap: Colorectal screening is selective from 76 to 85 and stops after 85."
+        "text": "\nReference · Hazzard 8e, Ch. 11, pp. 162–163, Table 11-1."
       }
     ],
     "content_changed": true
@@ -60055,19 +60055,19 @@
     "id": "mcq-0c5cda2a5fce0756ed45bda4",
     "sourceIndex": 797,
     "kind": "practice",
-    "q": "An 82-year-old woman without bowel symptoms has undergone regular colorectal cancer screening in the past and has an estimated life expectancy of about 5 years. Which management approach follows the Hazzard authors' recommendation?",
+    "q": "An 82-year-old woman without bowel symptoms has had regular colorectal screening and has an estimated life expectancy of about 5 years. What is the best plan?",
     "o": [
-      "Forgo further colorectal cancer screening.",
-      "Schedule a screening colonoscopy.",
-      "Offer annual fecal immunochemical testing.",
-      "Perform screening flexible sigmoidoscopy."
+      "Stop colorectal cancer screening",
+      "Schedule a screening colonoscopy",
+      "Offer yearly fecal immunochemical testing",
+      "Perform a screening sigmoidoscopy"
     ],
     "c": 0,
     "accepted": [
       0
     ],
     "t": "Hazzard",
-    "explanation": "**Colorectal cancer screening is not recommended when estimated life expectancy is under 10 years.** Mortality benefit takes roughly 10 years to emerge, whereas procedural complications occur immediately. Prior regular negative screening further lowers the yield of additional asymptomatic testing.\n\n**A. Forgo further cancer screening.** Limited 5-year survival falls well short of the decade needed for benefit (pp. 161).\n**B. Schedule a screening colonoscopy.** Colonoscopy introduces immediate preparation, bleeding, and perforation risks without 10-year survival benefit. Screening colonoscopy suits healthy adults with over 10 years of life expectancy.\n**C. Annual fecal immunochemical testing.** Stool blood testing still requires 10 years to prevent colorectal cancer mortality.\n**D. Screening flexible sigmoidoscopy.** Flexible sigmoidoscopy trials show the same 10-year delay before mortality benefit appears. Short life expectancy prevents realizing gains from early polyp or cancer detection.\n\nTrap: Switching from colonoscopy to stool testing still requires 10 years for mortality benefit.",
+    "explanation": "**It takes about 10 years of screening to prevent one colorectal cancer death per 1000 people, while complications occur at once, so screening is not recommended with a life expectancy under 10 years.**\n\n**A. Stop.** Her life expectancy is well under the time to benefit.\n**B. Colonoscopy.** Colonoscopy carries immediate risks of perforation, bleeding and death.\n**C. Yearly FIT.** Stool tests share the same 10-year time to benefit.\n**D. Sigmoidoscopy.** Sigmoidoscopy shows a similar time to benefit.\n\nReference · Hazzard 8e, Ch. 11, pp. 161, 163.",
     "ref": "Hazzard Ch 11 — PREVENTION AND SCREENING",
     "images": [],
     "topic": 44,
@@ -60076,46 +60076,46 @@
     "chapterTitle": "PREVENTION AND SCREENING",
     "sourceType": "Hazzard practice",
     "sourceChecked": {
-      "release": "v369",
-      "route": "round5-audit",
-      "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed.",
-      "locator": "pp. 161 and 163, Colorectal Cancer",
+      "release": "v671",
+      "route": "fix70a-book-check",
+      "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 11",
+      "locator": "pp. 161, 163",
       "outcome": "VERIFIED",
-      "changedAt": "2026-11-30T07:00:00+00:00"
+      "changedAt": "2026-12-12T22:40:00+02:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Forgo further cancer screening.** Limited 5-year survival falls well short of the decade needed for benefit (pp. 161)."
+          "body": ". Stop.** Her life expectancy is well under the time to benefit."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Schedule a screening colonoscopy.** Colonoscopy introduces immediate preparation, bleeding, and perforation risks without 10-year survival benefit. Screening colonoscopy suits healthy adults with over 10 years of life expectancy."
+          "body": ". Colonoscopy.** Colonoscopy carries immediate risks of perforation, bleeding and death."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Annual fecal immunochemical testing.** Stool blood testing still requires 10 years to prevent colorectal cancer mortality."
+          "body": ". Yearly FIT.** Stool tests share the same 10-year time to benefit."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Screening flexible sigmoidoscopy.** Flexible sigmoidoscopy trials show the same 10-year delay before mortality benefit appears. Short life expectancy prevents realizing gains from early polyp or cancer detection."
+          "body": ". Sigmoidoscopy.** Sigmoidoscopy shows a similar time to benefit."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Colorectal cancer screening is not recommended when estimated life expectancy is under 10 years.** Mortality benefit takes roughly 10 years to emerge, whereas procedural complications occur immediately. Prior regular negative screening further lowers the yield of additional asymptomatic testing.\n"
+        "text": "**It takes about 10 years of screening to prevent one colorectal cancer death per 1000 people, while complications occur at once, so screening is not recommended with a life expectancy under 10 years.**\n"
       },
       {
         "options": [
@@ -60138,7 +60138,7 @@
         ]
       },
       {
-        "text": "\nTrap: Switching from colonoscopy to stool testing still requires 10 years for mortality benefit."
+        "text": "\nReference · Hazzard 8e, Ch. 11, pp. 161, 163."
       }
     ],
     "content_changed": true
@@ -63755,19 +63755,19 @@
     "id": "mcq-fb7876f48837c2cd5f94c43d",
     "sourceIndex": 837,
     "kind": "practice",
-    "q": "In the randomized trial of nearly 32,000 adults aged 65 years and older summarized in Hazzard, which influenza vaccine formulation outperformed standard-dose inactivated vaccine?",
+    "q": "In a randomized trial of nearly 32,000 adults aged 65 or older, which influenza vaccine prevented more influenza illness than standard-dose inactivated vaccine?",
     "o": [
-      "Live attenuated intranasal influenza vaccine",
+      "Live attenuated intranasal vaccine",
       "High-dose trivalent inactivated vaccine",
-      "Quadrivalent unadjuvanted inactivated vaccine",
-      "Intradermal inactivated influenza vaccine"
+      "Quadrivalent standard-dose inactivated vaccine",
+      "Intradermal inactivated vaccine"
     ],
     "c": 1,
     "accepted": [
       1
     ],
     "t": "Hazzard",
-    "explanation": "**High-dose trivalent inactivated vaccine outperformed standard-dose vaccine in adults 65 and older.** Containing four times the hemagglutinin antigen (60 µg per strain), it achieved 24.2% relative efficacy. Current guidelines preferentially recommend high-dose, recombinant, or adjuvanted influenza vaccines for older adults.\n\n**A. Live attenuated intranasal vaccine.** Intranasal live attenuated influenza vaccine is approved only for ages 2 through 49.\n**B. High-dose trivalent inactivated vaccine.** High-dose trivalent inactivated vaccine prevented 24% more laboratory-confirmed influenza than standard vaccine (p. 165).\n**C. Quadrivalent unadjuvanted inactivated vaccine.** Standard-dose unadjuvanted vaccine served as the comparator rather than the superior formulation.\n**D. Intradermal inactivated influenza vaccine.** Intradermal vaccine was not approved for adults 65 and older or tested here.\n\nReference · Hazzard 8e, pp. 60, 165, 1256. Harrison 22e, pp. 1005, 1549. DiazGranados CA, et al. N Engl J Med 2014;371:635–645.",
+    "explanation": "**High-dose trivalent vaccine, with four times the hemagglutinin per strain, showed a modest benefit over standard dose, a relative efficacy of about 24%.** It also gave higher antibody titers.\n\n**A. Live intranasal.** This was not the comparison in the trial.\n**B. High-dose trivalent.** This vaccine outperformed standard dose.\n**C. Quadrivalent standard dose.** The trial compared dose, not valency.\n**D. Intradermal.** Intradermal vaccine raised titers in one study but was not tested in this trial.\n\nReference · Hazzard 8e, Ch. 3, p. 60. DiazGranados et al., N Engl J Med 2014;371:635–645.",
     "ref": "Hazzard 8e, Ch 11 p. 165 and Ch 3 p. 60; DiazGranados et al. 2014",
     "images": [],
     "topic": 44,
@@ -63776,46 +63776,46 @@
     "chapterTitle": "PREVENTION AND SCREENING",
     "sourceType": "Hazzard practice",
     "sourceChecked": {
-      "release": "v369",
-      "route": "round5-audit",
-      "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed.",
-      "locator": "pp. 60 and 165, Influenza Vaccine",
+      "release": "v671",
+      "route": "fix70a-book-check",
+      "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 3; DiazGranados, NEJM 2014",
+      "locator": "Ch. 3, p. 60",
       "outcome": "VERIFIED",
-      "changedAt": "2026-11-30T07:00:00+00:00"
+      "changedAt": "2026-12-12T22:40:00+02:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Live attenuated intranasal vaccine.** Intranasal live attenuated influenza vaccine is approved only for ages 2 through 49."
+          "body": ". Live intranasal.** This was not the comparison in the trial."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". High-dose trivalent inactivated vaccine.** High-dose trivalent inactivated vaccine prevented 24% more laboratory-confirmed influenza than standard vaccine (p. 165)."
+          "body": ". High-dose trivalent.** This vaccine outperformed standard dose."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Quadrivalent unadjuvanted inactivated vaccine.** Standard-dose unadjuvanted vaccine served as the comparator rather than the superior formulation."
+          "body": ". Quadrivalent standard dose.** The trial compared dose, not valency."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Intradermal inactivated influenza vaccine.** Intradermal vaccine was not approved for adults 65 and older or tested here."
+          "body": ". Intradermal.** Intradermal vaccine raised titers in one study but was not tested in this trial."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**High-dose trivalent inactivated vaccine outperformed standard-dose vaccine in adults 65 and older.** Containing four times the hemagglutinin antigen (60 µg per strain), it achieved 24.2% relative efficacy. Current guidelines preferentially recommend high-dose, recombinant, or adjuvanted influenza vaccines for older adults.\n"
+        "text": "**High-dose trivalent vaccine, with four times the hemagglutinin per strain, showed a modest benefit over standard dose, a relative efficacy of about 24%.** It also gave higher antibody titers.\n"
       },
       {
         "options": [
@@ -63838,7 +63838,7 @@
         ]
       },
       {
-        "text": "\nReference · Hazzard 8e, pp. 60, 165, 1256. Harrison 22e, pp. 1005, 1549. DiazGranados CA, et al. N Engl J Med 2014;371:635–645."
+        "text": "\nReference · Hazzard 8e, Ch. 3, p. 60. DiazGranados et al., N Engl J Med 2014;371:635–645."
       }
     ],
     "content_changed": true
@@ -63939,19 +63939,19 @@
     "id": "mcq-6aec9f00166e07cc8581a9b1",
     "sourceIndex": 839,
     "kind": "practice",
-    "q": "A 75-year-old woman with well-controlled rheumatoid arthritis treated with methotrexate attends for influenza vaccination. She asks about research in which low-dose rapamycin improved influenza vaccine antibody responses in older adults. Which pathway effect mediates this vaccine response benefit?",
+    "q": "A 75-year-old woman asks about research in which low-dose rapamycin improved influenza vaccine antibody responses in older adults. Which pathway effect mediates this benefit?",
     "o": [
-      "Inhibition of Toll-like receptor 4 (TLR4) signaling on antigen-presenting cells",
-      "Inhibition of the mTOR pathway, principally through the TORC1 complex",
-      "Inhibition of AMP-activated protein kinase (AMPK) nutrient-sensing signaling",
-      "Inhibition of activation-induced cytidine deaminase (AID) in mature B cells"
+      "Inhibition of TLR4 signaling on antigen-presenting cells",
+      "Inhibition of mTOR, mainly through the TORC1 complex",
+      "Inhibition of AMP kinase nutrient sensing",
+      "Inhibition of activation-induced deaminase in B cells"
     ],
     "c": 1,
     "accepted": [
       1
     ],
     "t": "Hazzard",
-    "explanation": "**Low-dose mTOR inhibition through TORC1 improved influenza vaccine antibody responses in trials.** Everolimus trials showed roughly 20% higher antibody titers and fewer respiratory tract infections. However, investigational mTOR inhibition is not recommended for routine clinical vaccination.\n\n**A. Inhibition of TLR4 signaling.** Activating rather than inhibiting Toll-like receptor 4 primes innate immunity and improves vaccines.\n**B. Inhibition of mTOR via TORC1.** Rapamycin and everolimus inhibit mTOR primarily through the nutrient-sensing TORC1 complex (p. 60). Selective TORC1 inhibition boosted influenza antibody titers and lowered respiratory infection rates.\n**C. Inhibition of AMPK signaling.** Activating AMPK with agents like metformin suppresses TORC1 and improves cellular stress responses.\n**D. Inhibition of AID in B cells.** Activation-induced cytidine deaminase is essential for antibody class switching and somatic hypermutation. Age-related declines in this enzyme impair rather than enhance vaccine antibody responses.\n\nReference · Hazzard 8e, p. 60, Influenza Vaccine (also pp. 49, 53, 58, 61).",
+    "explanation": "**Low-dose rapamycin raised influenza vaccine antibody responses by about 20% in older adults; it inhibits mTOR, and the benefit is mediated mainly by the TORC1 complex.** Selective TORC1 inhibitors also lowered respiratory infections over a year.\n\n**A. TLR4.** TLR agonists are studied as adjuvants; rapamycin acts on mTOR.\n**B. mTOR via TORC1.** This mediates the benefit.\n**C. AMP kinase.** Metformin activates, not inhibits, AMP kinase.\n**D. Deaminase.** This is not the pathway involved.\n\nReference · Hazzard 8e, Ch. 3, p. 60.",
     "ref": "Hazzard Ch 3 — IMMUNOLOGY AND INFLAMMATION",
     "images": [],
     "topic": 0,
@@ -63960,46 +63960,46 @@
     "chapterTitle": "IMMUNOLOGY AND INFLAMMATION",
     "sourceType": "Hazzard practice",
     "sourceChecked": {
-      "release": "v367",
-      "route": "full-treatment-r3",
-      "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed.",
+      "release": "v671",
+      "route": "fix70a-book-check",
+      "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 3",
       "locator": "p. 60",
       "outcome": "VERIFIED",
-      "changedAt": "2026-11-30T03:30:00+00:00"
+      "changedAt": "2026-12-12T22:40:00+02:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Inhibition of TLR4 signaling.** Activating rather than inhibiting Toll-like receptor 4 primes innate immunity and improves vaccines."
+          "body": ". TLR4.** TLR agonists are studied as adjuvants; rapamycin acts on mTOR."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Inhibition of mTOR via TORC1.** Rapamycin and everolimus inhibit mTOR primarily through the nutrient-sensing TORC1 complex (p. 60). Selective TORC1 inhibition boosted influenza antibody titers and lowered respiratory infection rates."
+          "body": ". mTOR via TORC1.** This mediates the benefit."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Inhibition of AMPK signaling.** Activating AMPK with agents like metformin suppresses TORC1 and improves cellular stress responses."
+          "body": ". AMP kinase.** Metformin activates, not inhibits, AMP kinase."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Inhibition of AID in B cells.** Activation-induced cytidine deaminase is essential for antibody class switching and somatic hypermutation. Age-related declines in this enzyme impair rather than enhance vaccine antibody responses."
+          "body": ". Deaminase.** This is not the pathway involved."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Low-dose mTOR inhibition through TORC1 improved influenza vaccine antibody responses in trials.** Everolimus trials showed roughly 20% higher antibody titers and fewer respiratory tract infections. However, investigational mTOR inhibition is not recommended for routine clinical vaccination.\n"
+        "text": "**Low-dose rapamycin raised influenza vaccine antibody responses by about 20% in older adults; it inhibits mTOR, and the benefit is mediated mainly by the TORC1 complex.** Selective TORC1 inhibitors also lowered respiratory infections over a year.\n"
       },
       {
         "options": [
@@ -64022,7 +64022,7 @@
         ]
       },
       {
-        "text": "\nReference · Hazzard 8e, p. 60, Influenza Vaccine (also pp. 49, 53, 58, 61)."
+        "text": "\nReference · Hazzard 8e, Ch. 3, p. 60."
       }
     ],
     "content_changed": true
@@ -64124,19 +64124,19 @@
     "id": "mcq-c6f67c258931f981b38f21d0",
     "sourceIndex": 841,
     "kind": "practice",
-    "q": "A 70-year-old woman with type 2 diabetes controlled on metformin asks about clinical trials targeting aging phenotypes, such as the TAME (Targeting Aging by Metformin) trial, to improve immune function and healthspan. Which molecular mechanism is primarily attributed to metformin in this context?",
+    "q": "A 70-year-old woman taking metformin asks about the TAME trial of metformin to improve immune function and healthspan. Which mechanisms are attributed to metformin?",
     "o": [
-      "Inhibition of AMP kinase, activation of TORC1, and increased chronic inflammation via NF-κB activation",
-      "Activation of AMP kinase, inhibition of TORC1, and reduced chronic inflammation via NF-κB inhibition",
-      "Activation of complex I, inhibition of AMP kinase, and increased oxidative stress via electron transport",
-      "Activation of p38 MAPK, inhibition of AMP kinase, and prolonged neutrophil survival via NF-κB activation"
+      "Blocks AMP kinase, activates TORC1, raises NF-κB inflammation",
+      "Activates AMP kinase, blocks TORC1, lowers NF-κB inflammation",
+      "Activates complex I, blocks AMP kinase, raises oxidative stress",
+      "Activates p38 MAPK, blocks AMP kinase, prolongs neutrophil life"
     ],
     "c": 1,
     "accepted": [
       1
     ],
     "t": "Hazzard",
-    "explanation": "**Metformin activates AMP kinase, inhibits TORC1, and reduces chronic NF-κB inflammation.** Metformin also inhibits mitochondrial complex I to lower oxidative stress in aging cells. Trials like TAME study these coordinated nutrient-sensing shifts to improve immune function and healthspan.\n\n**A. Inhibiting AMPK and activating TORC1.** Metformin produces the exact opposite signaling profile across nutrient-sensing and inflammatory pathways.\n**B. Activating AMPK and inhibiting TORC1.** AMP kinase activation and TORC1 inhibition are central mechanisms behind metformin's geroprotective effects (p. 60).\n**C. Activating complex I and stress.** Metformin inhibits mitochondrial complex I rather than activating electron transport chain activity.\n**D. Activating p38 MAPK and NF-κB.** Prolonging neutrophil survival via p38 MAPK and NF-κB worsens persistent inflammaging.\n\nReference · Hazzard 8e, p. 60 (and pp. 49–51, 58).",
+    "explanation": "**Metformin acts mainly as an AMP kinase activator, with inhibition of TORC1, less oxidative stress through inhibition of mitochondrial complex I, and less age-related inflammation through inhibition of NF-κB.**\n\n**A. Blocks AMP kinase.** Each effect is reversed.\n**B. Activates AMP kinase.** This matches the described effects.\n**C. Activates complex I.** Metformin inhibits complex I and lowers oxidative stress.\n**D. p38 MAPK.** These are not the described effects.\n\nReference · Hazzard 8e, Ch. 3, p. 60.",
     "ref": "Hazzard 8e · 60, Ch 3",
     "images": [],
     "topic": 0,
@@ -64145,12 +64145,12 @@
     "chapterTitle": "IMMUNE FUNCTION AND AGING",
     "sourceType": "Hazzard practice",
     "sourceChecked": {
-      "release": "v558",
-      "route": "v556-h8-option-balance",
-      "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed.",
+      "release": "v671",
+      "route": "fix70a-book-check",
+      "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 3",
       "locator": "p. 60",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-09T01:00:00+02:00"
+      "changedAt": "2026-12-12T22:40:00+02:00"
     },
     "label": "Source: Hazzard 8e · 60, Ch 3",
     "optionRationales": [
@@ -64158,34 +64158,34 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Inhibiting AMPK and activating TORC1.** Metformin produces the exact opposite signaling profile across nutrient-sensing and inflammatory pathways."
+          "body": ". Blocks AMP kinase.** Each effect is reversed."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Activating AMPK and inhibiting TORC1.** AMP kinase activation and TORC1 inhibition are central mechanisms behind metformin's geroprotective effects (p. 60)."
+          "body": ". Activates AMP kinase.** This matches the described effects."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Activating complex I and stress.** Metformin inhibits mitochondrial complex I rather than activating electron transport chain activity."
+          "body": ". Activates complex I.** Metformin inhibits complex I and lowers oxidative stress."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Activating p38 MAPK and NF-κB.** Prolonging neutrophil survival via p38 MAPK and NF-κB worsens persistent inflammaging."
+          "body": ". p38 MAPK.** These are not the described effects."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Metformin activates AMP kinase, inhibits TORC1, and reduces chronic NF-κB inflammation.** Metformin also inhibits mitochondrial complex I to lower oxidative stress in aging cells. Trials like TAME study these coordinated nutrient-sensing shifts to improve immune function and healthspan.\n"
+        "text": "**Metformin acts mainly as an AMP kinase activator, with inhibition of TORC1, less oxidative stress through inhibition of mitochondrial complex I, and less age-related inflammation through inhibition of NF-κB.**\n"
       },
       {
         "options": [
@@ -64208,7 +64208,7 @@
         ]
       },
       {
-        "text": "\nReference · Hazzard 8e, p. 60 (and pp. 49–51, 58)."
+        "text": "\nReference · Hazzard 8e, Ch. 3, p. 60."
       }
     ],
     "content_changed": true
@@ -64310,19 +64310,19 @@
     "id": "mcq-f989d471359fb9bcf33889d3",
     "sourceIndex": 843,
     "kind": "practice",
-    "q": "A 66-year-old woman with diabetes and hypertension received a high-dose influenza vaccine in October without adverse effects and asks how influenza vaccination should be approached going forward. Which statement accurately reflects the influenza vaccination guidance in Hazzard?",
+    "q": "A 66-year-old woman with diabetes and hypertension had a high-dose influenza vaccine in October without problems. How should influenza vaccination continue?",
     "o": [
-      "Give influenza vaccine every 5 years once high-dose vaccination has been administered after age 65.",
-      "Limit annual influenza vaccination to adults aged 65 and older who have chronic cardiopulmonary disease.",
-      "Continue annual influenza vaccination because it decreases influenza-related morbidity and mortality.",
-      "Prefer standard-dose vaccine after age 65 because high-dose formulations carry a high Guillain-Barré risk."
+      "Every 5 years after one high-dose vaccine",
+      "Yearly if she develops heart or lung disease",
+      "Every year, since it reduces influenza illness and death",
+      "Standard dose from now on, given a high Guillain-Barré risk"
     ],
     "c": 2,
     "accepted": [
       2
     ],
     "t": "Hazzard",
-    "explanation": "Influenza causes epidemics every winter that fall hardest on older adults, and vaccination reduces influenza-related illness and death. The vaccine is reformulated for each season to match circulating strains, so it is given every year to everyone aged 6 months or older; at 65 or older a high-dose, recombinant or adjuvanted vaccine is preferred, and any age-appropriate vaccine is given if none of these is available. **Older adults are vaccinated against influenza every season, preferably with a high-dose, recombinant or adjuvanted vaccine.** Local soreness is the commonest adverse effect, and the estimated Guillain–Barré risk is small, 1 to 2 excess cases per million vaccinated (under 1 per million with recent vaccines).\n\nShe is 66, had a high-dose vaccine this October without problems, and asks what comes next: another dose next season and every season after.\n\n**A. Vaccinate every 5 years.** Influenza vaccine protects for one season and is reformulated each year, so no multi-year interval exists.\n**B. Limit to chronic cardiopulmonary disease.** Annual vaccination is recommended for everyone 6 months or older, with no comorbidity required; risk conditions decide eligibility for other vaccines, such as respiratory syncytial virus vaccine at 50 to 74.\n**C. Continue annual vaccination.** Right: yearly vaccination lowers influenza morbidity and mortality, and its risks are much lower than its benefits.\n**D. Avoid high-dose for Guillain–Barré risk.** Reversed: a high-dose, recombinant or adjuvanted vaccine is the preferred choice at 65 or older, and the Guillain–Barré risk after influenza vaccine is small for every formulation; only Guillain–Barré within 6 weeks of a previous influenza dose is a precaution.\n\nReference · Hazzard 8e, p. 165. Harrison 22e, pp. 1005, 1549, 3617. CDC seasonal influenza vaccines, 2026–27.\n\nKey note: p. 165 says only that a high-dose vaccine “may be more effective in eliciting immunogenic response in adults older than age 65”; current ACIP and CDC guidance preferentially recommends a high-dose, recombinant or adjuvanted vaccine at 65 or older.",
+    "explanation": "**Influenza causes epidemics every winter that fall hardest on older adults; vaccination reduces influenza illness and death and is recommended every year for everyone over 6 months.** High-dose vaccine may give a better immune response after 65.\n\n**A. Every 5 years.** Vaccination is annual.\n**B. Only with heart or lung disease.** It is recommended for everyone over 6 months.\n**C. Every year.** This is the recommendation.\n**D. Guillain-Barré risk.** The risk is small, about 1 to 2 excess cases per million.\n\nReference · Hazzard 8e, Ch. 11, p. 165.\n\nKey note: p. 165 says only that a high-dose vaccine “may be more effective in eliciting immunogenic response in adults older than age 65”; current ACIP and CDC guidance preferentially recommends a high-dose, recombinant or adjuvanted vaccine at 65 or older.",
     "ref": "Hazzard 8e Ch11, p165, influenza vaccination.",
     "images": [],
     "topic": 44,
@@ -64331,46 +64331,46 @@
     "chapterTitle": "Prevention and Screening",
     "sourceType": "Hazzard practice",
     "sourceChecked": {
-      "release": "v369",
-      "route": "round5-audit",
-      "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed.",
-      "locator": "p. 165, Influenza Vaccination",
+      "release": "v671",
+      "route": "fix70a-book-check",
+      "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 11",
+      "locator": "p. 165",
       "outcome": "VERIFIED",
-      "changedAt": "2026-11-30T07:00:00+00:00"
+      "changedAt": "2026-12-12T22:40:00+02:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Vaccinate every 5 years.** Influenza vaccine protects for one season and is reformulated each year, so no multi-year interval exists."
+          "body": ". Every 5 years.** Vaccination is annual."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Limit to chronic cardiopulmonary disease.** Annual vaccination is recommended for everyone 6 months or older, with no comorbidity required; risk conditions decide eligibility for other vaccines, such as respiratory syncytial virus vaccine at 50 to 74."
+          "body": ". Only with heart or lung disease.** It is recommended for everyone over 6 months."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Continue annual vaccination.** Right: yearly vaccination lowers influenza morbidity and mortality, and its risks are much lower than its benefits."
+          "body": ". Every year.** This is the recommendation."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Avoid high-dose for Guillain–Barré risk.** Reversed: a high-dose, recombinant or adjuvanted vaccine is the preferred choice at 65 or older, and the Guillain–Barré risk after influenza vaccine is small for every formulation; only Guillain–Barré within 6 weeks of a previous influenza dose is a precaution."
+          "body": ". Guillain-Barré risk.** The risk is small, about 1 to 2 excess cases per million."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "Influenza causes epidemics every winter that fall hardest on older adults, and vaccination reduces influenza-related illness and death. The vaccine is reformulated for each season to match circulating strains, so it is given every year to everyone aged 6 months or older; at 65 or older a high-dose, recombinant or adjuvanted vaccine is preferred, and any age-appropriate vaccine is given if none of these is available. **Older adults are vaccinated against influenza every season, preferably with a high-dose, recombinant or adjuvanted vaccine.** Local soreness is the commonest adverse effect, and the estimated Guillain–Barré risk is small, 1 to 2 excess cases per million vaccinated (under 1 per million with recent vaccines).\n\nShe is 66, had a high-dose vaccine this October without problems, and asks what comes next: another dose next season and every season after.\n"
+        "text": "**Influenza causes epidemics every winter that fall hardest on older adults; vaccination reduces influenza illness and death and is recommended every year for everyone over 6 months.** High-dose vaccine may give a better immune response after 65.\n"
       },
       {
         "options": [
@@ -64393,7 +64393,7 @@
         ]
       },
       {
-        "text": "\nReference · Hazzard 8e, p. 165. Harrison 22e, pp. 1005, 1549, 3617. CDC seasonal influenza vaccines, 2026–27."
+        "text": "\nReference · Hazzard 8e, Ch. 11, p. 165."
       }
     ],
     "content_changed": true
@@ -67818,19 +67818,19 @@
     "id": "mcq-944abd8108b2538f4fb6df40",
     "sourceIndex": 881,
     "kind": "practice",
-    "q": "A 78-year-old woman living alone has unintentionally lost 3.6 kg over 6 months. Her appetite has declined and food no longer tastes the same. She takes lisinopril, metformin, sertraline, and omeprazole, and her BMI is 20 kg/m². Which initial approach best aligns with the nutrition guidance in Hazzard?",
+    "q": "A 78-year-old woman living alone has lost 3.6 kg over 6 months, with less appetite and food that tastes different. She takes lisinopril, metformin, sertraline and omeprazole; BMI is 20. What is the best first step?",
     "o": [
-      "Institute a low-salt, low-fat, low-sugar diet while tracking weight at follow-up visits.",
-      "Administer the Mini Nutritional Assessment and review medications affecting taste or appetite.",
-      "Order upper endoscopy and thyroid studies as the initial step to assess nutritional status.",
-      "Initiate oral calorie supplements while maintaining her current dietary restrictions and drugs."
+      "Start a low-salt, low-fat, low-sugar diet and recheck weight",
+      "Screen her nutrition and review drugs affecting taste",
+      "Order endoscopy and thyroid tests to assess her nutrition",
+      "Add oral supplements and keep her current diet and drugs"
     ],
     "c": 1,
     "accepted": [
       1
     ],
     "t": "Hazzard",
-    "explanation": "**Evaluate unintended weight loss with a structured nutrition screen and a medication review.** Antidepressants and antihypertensives frequently dull taste or suppress appetite in older adults. Other reversible contributors include restrictive diets, dental problems, depression, food insecurity, and eating alone.\n\n**A. Strict low-salt and low-fat diet.** Unnecessarily restrictive diets reduce meal palatability and worsen poor intake in underweight adults.\n**B. MNA screen and medication review.** Structured screening grades nutritional risk while medication review targets taste-altering drugs (p. 166). Sertraline and lisinopril can both impair flavor perception and suppress appetite.\n**C. Endoscopy and thyroid tests first.** Diagnostic tests follow clinical screening and do not directly measure nutritional status. New taste changes on multiple medications point first to a drug review.\n**D. Supplements without medication review.** Calorie supplements add intake but leave taste-altering medications and dietary limits unchanged.\n\nReference · Hazzard 8e, pp. 166, 406, 410, Tables 11-3 and 30-2.",
+    "explanation": "**Nutrition screening includes body weight, weight loss and tools such as the Mini Nutritional Assessment; preventing malnutrition may require addressing medicines that change taste or cause anorexia.** Unnecessary restriction of salt, fat or sugar can worsen intake.\n\n**A. Restrictive diet.** Unneeded restriction contributes to inadequate eating.\n**B. Screen and review drugs.** This addresses the recommended steps.\n**C. Endoscopy and thyroid.** Nutritional status is screened with weight and a tool first.\n**D. Supplements only.** This leaves possible drug causes in place.\n\nReference · Hazzard 8e, Ch. 11, p. 166, Table 11-3.",
     "ref": "Hazzard 8e (marked) · p. 166, Table 11-3",
     "images": [],
     "topic": 9,
@@ -67841,46 +67841,46 @@
     "topics": [],
     "label": "Source: Hazzard 8e (marked) · p. 166, Table 11-3",
     "sourceChecked": {
-      "release": "v393",
-      "route": "g1-audit",
-      "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed.",
-      "locator": "p. 166, Nutrition and Table 11-3",
+      "release": "v671",
+      "route": "fix70a-book-check",
+      "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 11",
+      "locator": "p. 166",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-02"
+      "changedAt": "2026-12-12T22:40:00+02:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Strict low-salt and low-fat diet.** Unnecessarily restrictive diets reduce meal palatability and worsen poor intake in underweight adults."
+          "body": ". Restrictive diet.** Unneeded restriction contributes to inadequate eating."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". MNA screen and medication review.** Structured screening grades nutritional risk while medication review targets taste-altering drugs (p. 166). Sertraline and lisinopril can both impair flavor perception and suppress appetite."
+          "body": ". Screen and review drugs.** This addresses the recommended steps."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Endoscopy and thyroid tests first.** Diagnostic tests follow clinical screening and do not directly measure nutritional status. New taste changes on multiple medications point first to a drug review."
+          "body": ". Endoscopy and thyroid.** Nutritional status is screened with weight and a tool first."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Supplements without medication review.** Calorie supplements add intake but leave taste-altering medications and dietary limits unchanged."
+          "body": ". Supplements only.** This leaves possible drug causes in place."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Evaluate unintended weight loss with a structured nutrition screen and a medication review.** Antidepressants and antihypertensives frequently dull taste or suppress appetite in older adults. Other reversible contributors include restrictive diets, dental problems, depression, food insecurity, and eating alone.\n"
+        "text": "**Nutrition screening includes body weight, weight loss and tools such as the Mini Nutritional Assessment; preventing malnutrition may require addressing medicines that change taste or cause anorexia.** Unnecessary restriction of salt, fat or sugar can worsen intake.\n"
       },
       {
         "options": [
@@ -67903,7 +67903,7 @@
         ]
       },
       {
-        "text": "\nReference · Hazzard 8e, pp. 166, 406, 410, Tables 11-3 and 30-2."
+        "text": "\nReference · Hazzard 8e, Ch. 11, p. 166, Table 11-3."
       }
     ],
     "content_changed": true
@@ -67912,19 +67912,19 @@
     "id": "mcq-a23ecc4312e9c53d82e52dff",
     "sourceIndex": 882,
     "kind": "practice",
-    "q": "An inactive 82-year-old man with hypertension, diabetes, osteoarthritis, and fear of falling asks how to approach starting physical activity. Which counseling approach is supported by Hazzard?",
+    "q": "An inactive 82-year-old man with hypertension, diabetes, osteoarthritis and fear of falling asks how to start exercising. What is the best advice?",
     "o": [
-      "Start 20-minute vigorous aerobic sessions three days weekly using standard fitness targets.",
-      "Complete 30 daily moderate minutes in one continuous session rather than split bouts.",
-      "Begin brief light, low-impact activity and progress gradually using tailored clinical guidance.",
-      "Defer strength and endurance exercise until osteoarthritis pain and fall risk resolve."
+      "Vigorous 20-minute sessions 3 days a week",
+      "30 moderate minutes daily in one unbroken session",
+      "Brief light, low-impact activity, built up slowly",
+      "Wait until his joint pain and fall risk resolve"
     ],
     "c": 2,
     "accepted": [
       2
     ],
     "t": "Hazzard",
-    "explanation": "**Inactive older adults should start brief, light, low-impact activity and progress gradually.** Starting with 5 to 10 minutes allows safe adaptation despite arthritis or fear of falling. Over time, balance, flexibility, strength, and endurance work can be split into 10- to 15-minute bouts.\n\n**A. Start vigorous twenty-minute aerobic sessions.** Vigorous 20-minute workouts are unsafe for a sedentary older adult with fall anxiety.\n**B. Require continuous thirty-minute sessions.** Daily exercise does not require one continuous 30-minute block to protect cardiovascular health.\n**C. Brief light activity with gradual progression.** Short low-impact sessions accommodate osteoarthritis pain and fear of falling safely (p. 166).\n**D. Defer exercise until pain resolves.** Inactivity worsens osteoarthritis stiffness, muscle loss, and fall risk rather than resolving symptoms.\n\nReference · Hazzard 8e, p. 166, Physical Activity and Table 11-3.",
+    "explanation": "**Older adults who cannot do moderate exercise should start light, low-impact activity, for example 5 to 10 minutes, and progress gradually, with individualized guidance for arthritis or fall risk.** Daily activity can be gathered in short bouts of 10 to 15 minutes.\n\n**A. Vigorous sessions.** He cannot yet manage moderate activity.\n**B. One unbroken session.** Activity may be split into 10- to 15-minute bouts.\n**C. Light and gradual.** This is the recommended start.\n**D. Wait.** Benefits outweigh risks even for those at high fall risk.\n\nReference · Hazzard 8e, Ch. 11, pp. 166–167, Table 11-3.",
     "ref": "Hazzard 8e, p. 166, Physical Activity and Table 11-3.",
     "images": [],
     "topic": 44,
@@ -67933,46 +67933,46 @@
     "chapterTitle": "PREVENTION AND SCREENING",
     "sourceType": "Hazzard practice",
     "sourceChecked": {
-      "release": "v558",
-      "route": "v556-h8-option-balance",
-      "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed.",
-      "locator": "pp. 166–167, Physical Activity and Table 11-3",
+      "release": "v671",
+      "route": "fix70a-book-check",
+      "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 11",
+      "locator": "pp. 166–167",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-09T01:00:00+02:00"
+      "changedAt": "2026-12-12T22:40:00+02:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Start vigorous twenty-minute aerobic sessions.** Vigorous 20-minute workouts are unsafe for a sedentary older adult with fall anxiety."
+          "body": ". Vigorous sessions.** He cannot yet manage moderate activity."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Require continuous thirty-minute sessions.** Daily exercise does not require one continuous 30-minute block to protect cardiovascular health."
+          "body": ". One unbroken session.** Activity may be split into 10- to 15-minute bouts."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Brief light activity with gradual progression.** Short low-impact sessions accommodate osteoarthritis pain and fear of falling safely (p. 166)."
+          "body": ". Light and gradual.** This is the recommended start."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Defer exercise until pain resolves.** Inactivity worsens osteoarthritis stiffness, muscle loss, and fall risk rather than resolving symptoms."
+          "body": ". Wait.** Benefits outweigh risks even for those at high fall risk."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Inactive older adults should start brief, light, low-impact activity and progress gradually.** Starting with 5 to 10 minutes allows safe adaptation despite arthritis or fear of falling. Over time, balance, flexibility, strength, and endurance work can be split into 10- to 15-minute bouts.\n"
+        "text": "**Older adults who cannot do moderate exercise should start light, low-impact activity, for example 5 to 10 minutes, and progress gradually, with individualized guidance for arthritis or fall risk.** Daily activity can be gathered in short bouts of 10 to 15 minutes.\n"
       },
       {
         "options": [
@@ -67995,7 +67995,7 @@
         ]
       },
       {
-        "text": "\nReference · Hazzard 8e, p. 166, Physical Activity and Table 11-3."
+        "text": "\nReference · Hazzard 8e, Ch. 11, pp. 166–167, Table 11-3."
       }
     ],
     "content_changed": true
@@ -68096,19 +68096,19 @@
     "id": "mcq-97493251f3a6046e514ca6fa",
     "sourceIndex": 884,
     "kind": "practice",
-    "q": "A 75-year-old man reports weight loss and a metallic change in flavor perception over the past two months. He lives with his wife, shares family dinners, reports normal mood, and has healthy dentition on examination. Several prescriptions were adjusted three months ago. Which step is most likely to identify the driver of his poor intake?",
+    "q": "A 75-year-old man has lost weight and noticed a metallic taste over 2 months. He eats family dinners with his wife, his mood is normal and his teeth are healthy. Several prescriptions were changed 3 months ago. What step will most likely find the cause?",
     "o": [
-      "Administer a brief screen for unrecognized late-life depression.",
-      "Review his medication regimen for agents altering taste or appetite.",
-      "Refer for speech-language evaluation of oropharyngeal swallowing.",
-      "Assess social network size and mealtime companionship at home."
+      "A screen for late-life depression",
+      "A review of his recent drugs",
+      "A swallowing assessment by a therapist",
+      "An assessment of mealtime company"
     ],
     "c": 1,
     "accepted": [
       1
     ],
     "t": "Hazzard",
-    "explanation": "**A new taste change following recent prescription adjustments points first to medication side effects.** Many drug classes, including antihypertensives, antidepressants, antimicrobials, and lipid-lowering agents, alter taste or suppress appetite. Normal mood, intact dentition, and family meals make other common nutritional barriers unlikely here.\n\n**A. Screen for late-life depression.** Depression causes poor appetite but does not explain a metallic taste after drug changes.\n**B. Review medications for taste effects.** The timing closely links his metallic taste to the recent prescription adjustments (pp. 166).\n**C. Speech-language swallowing evaluation.** Swallowing studies evaluate coughing, choking, or dysphagia rather than altered flavor perception.\n**D. Assess mealtime companionship.** Social isolation lowers food intake, yet he already shares daily family dinners.\n\nReference · Hazzard 8e, pp. 166, 410, Tables 11-3 and 30-2.",
+    "explanation": "**Preventing malnutrition includes addressing medications that change taste or cause anorexia, along with dental health, food insecurity, depression and isolation at meals.** The timing after drug changes points to the medicines.\n\n**A. Depression screen.** His mood is normal.\n**B. Drug review.** This targets the most likely cause.\n**C. Swallowing assessment.** He has no swallowing complaint.\n**D. Mealtime company.** He shares family meals.\n\nReference · Hazzard 8e, Ch. 11, p. 166, Table 11-3.",
     "ref": "Hazzard 8e · 166,410",
     "images": [],
     "topic": 9,
@@ -68117,12 +68117,12 @@
     "chapterTitle": "PREVENTION AND SCREENING",
     "sourceType": "Hazzard practice",
     "sourceChecked": {
-      "release": "v369",
-      "route": "round5-audit",
-      "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed.",
-      "locator": "pp. 166 and 410, Table 11-3 and Table 30-2",
+      "release": "v671",
+      "route": "fix70a-book-check",
+      "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 11",
+      "locator": "p. 166",
       "outcome": "VERIFIED",
-      "changedAt": "2026-11-30T07:00:00+00:00"
+      "changedAt": "2026-12-12T22:40:00+02:00"
     },
     "label": "Source: Hazzard 8e · 166,410",
     "optionRationales": [
@@ -68130,34 +68130,34 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Screen for late-life depression.** Depression causes poor appetite but does not explain a metallic taste after drug changes."
+          "body": ". Depression screen.** His mood is normal."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Review medications for taste effects.** The timing closely links his metallic taste to the recent prescription adjustments (pp. 166)."
+          "body": ". Drug review.** This targets the most likely cause."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Speech-language swallowing evaluation.** Swallowing studies evaluate coughing, choking, or dysphagia rather than altered flavor perception."
+          "body": ". Swallowing assessment.** He has no swallowing complaint."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Assess mealtime companionship.** Social isolation lowers food intake, yet he already shares daily family dinners."
+          "body": ". Mealtime company.** He shares family meals."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**A new taste change following recent prescription adjustments points first to medication side effects.** Many drug classes, including antihypertensives, antidepressants, antimicrobials, and lipid-lowering agents, alter taste or suppress appetite. Normal mood, intact dentition, and family meals make other common nutritional barriers unlikely here.\n"
+        "text": "**Preventing malnutrition includes addressing medications that change taste or cause anorexia, along with dental health, food insecurity, depression and isolation at meals.** The timing after drug changes points to the medicines.\n"
       },
       {
         "options": [
@@ -68180,7 +68180,7 @@
         ]
       },
       {
-        "text": "\nReference · Hazzard 8e, pp. 166, 410, Tables 11-3 and 30-2."
+        "text": "\nReference · Hazzard 8e, Ch. 11, p. 166, Table 11-3."
       }
     ],
     "content_changed": true
@@ -68465,19 +68465,19 @@
     "id": "mcq-232500acc79e4801824ae2c1",
     "sourceIndex": 888,
     "kind": "practice",
-    "q": "A 73-year-old man with mild cognitive impairment and hearing loss lives alone. His neighbor reports that he appears lonely and isolated. He wants more social contact but does not know how to connect with others, and hearing loss makes group activities difficult. Which initial plan follows the social-connection guidance in Hazzard?",
+    "q": "A 73-year-old man with mild cognitive impairment and hearing loss lives alone and is lonely. He wants more contact, but hearing loss makes groups hard. What is the best first plan?",
     "o": [
-      "Refer to intensive group activities and defer addressing hearing difficulties until he adjusts.",
-      "Recommend solitary activities at home and track how frequently he pursues his hobbies.",
-      "Address barriers such as hearing loss and connect him with suitable community programs.",
-      "Arrange contact according to neighbor availability and let staff choose his social activities."
+      "Refer to busy group activities and address hearing later",
+      "Suggest solitary hobbies at home and track them",
+      "Address his hearing and link him to programs he prefers",
+      "Let staff and neighbors choose his social activities"
     ],
     "c": 2,
     "accepted": [
       2
     ],
     "t": "Hazzard",
-    "explanation": "**Clinicians address barriers like hearing loss first, then match lonely patients with preferred programs.** Loneliness reflects perceived relationship inadequacy and independently increases distress, pain, and mortality. Asking what contact a person desires guides effective community linkage and support.\n\n**A. Intensive groups before hearing care.** Unaddressed hearing loss directly prevents him from participating in group social activities.\n**B. Solitary home hobby tracking.** Solitary hobbies fail to satisfy his stated desire for greater social contact. Home hobbies suit patients who prefer privacy rather than lonely individuals seeking connection.\n**C. Address barriers and link programs.** Treating his hearing barrier enables successful linkage with tailored community social programs (p. 166).\n**D. Staff-chosen neighbor-based scheduling.** Scheduling activities for staff convenience ignores patient preferences and leaves hearing loss untreated.\n\nReference · Hazzard 8e, pp. 166–168, Table 11-3.",
+    "explanation": "**Clinicians should ask about loneliness and social needs, ask what contact a person prefers, connect them to community programs, and address barriers such as hearing, functional or cognitive impairment.** Loneliness is linked to distress, pain and mortality.\n\n**A. Groups first.** Hearing loss is a barrier to address first.\n**B. Solitary hobbies.** He wants more social contact.\n**C. Address hearing, link programs.** This follows the recommended approach.\n**D. Others choose.** His own preferences should guide the plan.\n\nReference · Hazzard 8e, Ch. 11, pp. 166–167, Table 11-3.",
     "ref": "Hazzard 8e, p. 166, Table 11-3, Social Connection.",
     "images": [],
     "topic": 44,
@@ -68486,46 +68486,46 @@
     "chapterTitle": "PREVENTION AND SCREENING",
     "sourceType": "Hazzard practice",
     "sourceChecked": {
-      "release": "v369",
-      "route": "round5-audit",
-      "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed.",
-      "locator": "pp. 166–167, Table 11-3 and Social Connection",
+      "release": "v671",
+      "route": "fix70a-book-check",
+      "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 11",
+      "locator": "p. 167",
       "outcome": "VERIFIED",
-      "changedAt": "2026-11-30T07:00:00+00:00"
+      "changedAt": "2026-12-12T22:40:00+02:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Intensive groups before hearing care.** Unaddressed hearing loss directly prevents him from participating in group social activities."
+          "body": ". Groups first.** Hearing loss is a barrier to address first."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Solitary home hobby tracking.** Solitary hobbies fail to satisfy his stated desire for greater social contact. Home hobbies suit patients who prefer privacy rather than lonely individuals seeking connection."
+          "body": ". Solitary hobbies.** He wants more social contact."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Address barriers and link programs.** Treating his hearing barrier enables successful linkage with tailored community social programs (p. 166)."
+          "body": ". Address hearing, link programs.** This follows the recommended approach."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Staff-chosen neighbor-based scheduling.** Scheduling activities for staff convenience ignores patient preferences and leaves hearing loss untreated."
+          "body": ". Others choose.** His own preferences should guide the plan."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Clinicians address barriers like hearing loss first, then match lonely patients with preferred programs.** Loneliness reflects perceived relationship inadequacy and independently increases distress, pain, and mortality. Asking what contact a person desires guides effective community linkage and support.\n"
+        "text": "**Clinicians should ask about loneliness and social needs, ask what contact a person prefers, connect them to community programs, and address barriers such as hearing, functional or cognitive impairment.** Loneliness is linked to distress, pain and mortality.\n"
       },
       {
         "options": [
@@ -68548,7 +68548,7 @@
         ]
       },
       {
-        "text": "\nReference · Hazzard 8e, pp. 166–168, Table 11-3."
+        "text": "\nReference · Hazzard 8e, Ch. 11, pp. 166–167, Table 11-3."
       }
     ],
     "content_changed": true
@@ -68557,19 +68557,19 @@
     "id": "mcq-2f55965b4e05fbbdbba08ed3",
     "sourceIndex": 889,
     "kind": "practice",
-    "q": "An 80-year-old woman with diabetes, hypertension, and early dementia has been eating poorly despite having a caregiver at home. Her son asks how clinicians should screen older adults for malnutrition. Which approach follows Hazzard?",
+    "q": "An 80-year-old woman with diabetes, hypertension and early dementia is eating poorly. How should she be screened for malnutrition?",
     "o": [
-      "Order serum albumin and prealbumin as the primary nutritional screen.",
-      "Track body weight and weight loss alongside tools like the MNA or MST.",
-      "Measure serum zinc, vitamin E, and calcium to detect reduced intake.",
-      "Rely on current BMI and physical appearance to gauge recent intake."
+      "Serum albumin and prealbumin",
+      "Weight trend and a tool such as the MNA",
+      "Serum zinc, vitamin E and calcium",
+      "Current BMI and her general appearance"
     ],
     "c": 1,
     "accepted": [
       1
     ],
     "t": "Hazzard",
-    "explanation": "**Screen older adults for malnutrition using serial weight measurements and a validated screening tool.** Use tools like the MNA or MST, and investigate unintended weight loss of 5% or more over 6 to 12 months. Visceral proteins such as albumin reflect inflammation and illness severity rather than true nutritional intake.\n\n**A. Serum albumin and prealbumin.** Albumin and prealbumin drop during inflammation and recover only when illness resolves. Visceral protein levels reflect disease severity and prognosis rather than nutritional intake.\n**B. Weight tracking with MNA or MST.** Serial body weight measurements and a validated tool form the recommended routine screen (p. 166).\n**C. Serum zinc, vitamin E, and calcium.** Single micronutrient levels do not replace serial weight tracking and structured nutritional screening. Falling micronutrient intakes highlight why routine screening matters, not which test to order.\n**D. Current BMI and physical appearance.** A single BMI measurement or normal appearance can mask active nutritional decline. Weight trends over time reveal malnutrition even when baseline weight looks adequate.\n\nReference · Hazzard 8e, pp. 166, 406, Table 11-3. Harrison 22e, p. 2621.",
+    "explanation": "**Malnutrition often goes undetected, so screening should occur routinely and include body weight, weight loss and tools such as the Mini Nutritional Assessment or Malnutrition Screening Tool.**\n\n**A. Albumin.** Laboratory proteins are not the recommended screen.\n**B. Weight and tool.** This is the recommended screen.\n**C. Nutrient levels.** Intakes of these fall with age, but blood levels are not the screen.\n**D. BMI and appearance.** A single BMI misses the trend in weight loss.\n\nReference · Hazzard 8e, Ch. 11, p. 166, Table 11-3.",
     "ref": "Hazzard Ch 11 — PREVENTION AND SCREENING",
     "images": [],
     "topic": 9,
@@ -68578,46 +68578,46 @@
     "chapterTitle": "PREVENTION AND SCREENING",
     "sourceType": "Hazzard practice",
     "sourceChecked": {
-      "release": "v369",
-      "route": "round5-audit",
-      "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed.",
-      "locator": "p. 166, Nutrition and Table 11-3",
+      "release": "v671",
+      "route": "fix70a-book-check",
+      "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 11",
+      "locator": "p. 166",
       "outcome": "VERIFIED",
-      "changedAt": "2026-11-30T07:00:00+00:00"
+      "changedAt": "2026-12-12T22:40:00+02:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Serum albumin and prealbumin.** Albumin and prealbumin drop during inflammation and recover only when illness resolves. Visceral protein levels reflect disease severity and prognosis rather than nutritional intake."
+          "body": ". Albumin.** Laboratory proteins are not the recommended screen."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Weight tracking with MNA or MST.** Serial body weight measurements and a validated tool form the recommended routine screen (p. 166)."
+          "body": ". Weight and tool.** This is the recommended screen."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Serum zinc, vitamin E, and calcium.** Single micronutrient levels do not replace serial weight tracking and structured nutritional screening. Falling micronutrient intakes highlight why routine screening matters, not which test to order."
+          "body": ". Nutrient levels.** Intakes of these fall with age, but blood levels are not the screen."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Current BMI and physical appearance.** A single BMI measurement or normal appearance can mask active nutritional decline. Weight trends over time reveal malnutrition even when baseline weight looks adequate."
+          "body": ". BMI and appearance.** A single BMI misses the trend in weight loss."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Screen older adults for malnutrition using serial weight measurements and a validated screening tool.** Use tools like the MNA or MST, and investigate unintended weight loss of 5% or more over 6 to 12 months. Visceral proteins such as albumin reflect inflammation and illness severity rather than true nutritional intake.\n"
+        "text": "**Malnutrition often goes undetected, so screening should occur routinely and include body weight, weight loss and tools such as the Mini Nutritional Assessment or Malnutrition Screening Tool.**\n"
       },
       {
         "options": [
@@ -68640,7 +68640,7 @@
         ]
       },
       {
-        "text": "\nReference · Hazzard 8e, pp. 166, 406, Table 11-3. Harrison 22e, p. 2621."
+        "text": "\nReference · Hazzard 8e, Ch. 11, p. 166, Table 11-3."
       }
     ],
     "content_changed": true
@@ -95499,19 +95499,19 @@
     "id": "mcq-7832ea8595c92180939ddf80",
     "sourceIndex": 1183,
     "kind": "practice",
-    "q": "A 79-year-old woman who has taken tramadol daily for 8 months for osteoarthritis pain undergoes elective knee arthroplasty. Tramadol is held perioperatively while her other home medications are continued, and she drinks no alcohol. Two days later she develops anxiety, tremor, and agitation. According to Hazzard's discussion of prescription drug misuse and dependence, which mechanism best explains this presentation?",
+    "q": "A 79-year-old woman taking tramadol daily for 8 months has it held for knee arthroplasty; other medicines continue and she drinks no alcohol. Two days later she has anxiety, tremor and agitation. What best explains this?",
     "o": [
-      "Physical dependence with withdrawal after stopping an opioid analgesic",
-      "Delayed drug accumulation and toxicity after prolonged opioid exposure",
-      "Unmasking of primary late-life anxiety disorder after pain resolution",
-      "Idiosyncratic central nervous system excitation from residual tramadol"
+      "Withdrawal from physical opioid dependence",
+      "Toxic build-up after long opioid use",
+      "New anxiety disorder unmasked by less pain",
+      "Brain excitation from residual tramadol"
     ],
     "c": 0,
     "accepted": [
       0
     ],
     "t": "Hazzard",
-    "explanation": "**Abruptly stopping a chronic opioid like tramadol triggers withdrawal from physical dependence.** Regular use of opioids, sedatives, or barbiturates creates predictable physical dependence without implying drug misuse. Holding tramadol perioperatively while continuing other medications explains agitation, tremor, and anxiety two days later.\n\n**A. Physical dependence with opioid withdrawal.** Chronic daily tramadol induces physical dependence and produces withdrawal when stopped abruptly (p. 169).\n**B. Delayed drug accumulation and toxicity.** Opioid accumulation causes sedation and somnolence during active dosing rather than excitation after cessation.\n**C. Unmasked primary late-life anxiety disorder.** Primary anxiety disorders do not erupt abruptly with tremor two days after holding medication.\n**D. Excitation from residual tramadol.** Residual tramadol concentrations fall rather than rise once the medication is held. Symptoms stem from losing chronic opioid tone rather than excess drug levels.\n\nTrap: Absence of alcohol or benzodiazepine use never excludes withdrawal from a held opioid.",
+    "explanation": "**Chronic use of sedative hypnotics, opioid analgesics or barbiturates may lead to physical dependence, with withdrawal symptoms when they are stopped.**\n\n**A. Withdrawal.** Stopping a chronic opioid explains the timing.\n**B. Toxic build-up.** The drug was stopped, not accumulated.\n**C. Anxiety disorder.** A new disorder does not fit two days after stopping.\n**D. Residual tramadol.** Symptoms began as the drug wore off.\n\nReference · Hazzard 8e, Ch. 11, p. 169.",
     "ref": "Hazzard Ch 11 — PREVENTION AND SCREENING",
     "images": [],
     "topic": 38,
@@ -95520,46 +95520,46 @@
     "chapterTitle": "PREVENTION AND SCREENING",
     "sourceType": "Hazzard practice",
     "sourceChecked": {
-      "release": "v369",
-      "route": "round5-audit",
-      "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed.",
-      "locator": "p. 169, Prescription Drug Misuse",
+      "release": "v671",
+      "route": "fix70a-book-check",
+      "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 11",
+      "locator": "p. 169",
       "outcome": "VERIFIED",
-      "changedAt": "2026-11-30T07:00:00+00:00"
+      "changedAt": "2026-12-12T22:40:00+02:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Physical dependence with opioid withdrawal.** Chronic daily tramadol induces physical dependence and produces withdrawal when stopped abruptly (p. 169)."
+          "body": ". Withdrawal.** Stopping a chronic opioid explains the timing."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Delayed drug accumulation and toxicity.** Opioid accumulation causes sedation and somnolence during active dosing rather than excitation after cessation."
+          "body": ". Toxic build-up.** The drug was stopped, not accumulated."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Unmasked primary late-life anxiety disorder.** Primary anxiety disorders do not erupt abruptly with tremor two days after holding medication."
+          "body": ". Anxiety disorder.** A new disorder does not fit two days after stopping."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Excitation from residual tramadol.** Residual tramadol concentrations fall rather than rise once the medication is held. Symptoms stem from losing chronic opioid tone rather than excess drug levels."
+          "body": ". Residual tramadol.** Symptoms began as the drug wore off."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Abruptly stopping a chronic opioid like tramadol triggers withdrawal from physical dependence.** Regular use of opioids, sedatives, or barbiturates creates predictable physical dependence without implying drug misuse. Holding tramadol perioperatively while continuing other medications explains agitation, tremor, and anxiety two days later.\n"
+        "text": "**Chronic use of sedative hypnotics, opioid analgesics or barbiturates may lead to physical dependence, with withdrawal symptoms when they are stopped.**\n"
       },
       {
         "options": [
@@ -95582,7 +95582,7 @@
         ]
       },
       {
-        "text": "\nTrap: Absence of alcohol or benzodiazepine use never excludes withdrawal from a held opioid."
+        "text": "\nReference · Hazzard 8e, Ch. 11, p. 169."
       }
     ],
     "content_changed": true
@@ -167747,19 +167747,19 @@
     "id": "mcq-49f9bc8b8ba1e521b4dae661",
     "sourceIndex": 1969,
     "kind": "practice",
-    "q": "A 78-year-old woman without gastrointestinal symptoms or prior adenomas asks about colorectal cancer screening with fecal immunochemical testing (FIT). Which step is essential before ordering FIT according to Hazzard?",
+    "q": "A 78-year-old woman without bowel symptoms or past adenomas asks about stool testing (FIT) for colorectal cancer. What must happen before ordering it?",
     "o": [
-      "Obtain baseline hemoglobin and ferritin levels to reduce FIT false-positive results",
-      "Discuss false positives and procedural risks to confirm willingness for colonoscopy",
-      "Defer reviewing colonoscopy sedation and transport needs until FIT turns positive",
-      "Confirm a 5-year estimated life expectancy because FIT acts faster than endoscopy"
+      "Check hemoglobin and ferritin to reduce false-positive results",
+      "Discuss false positives, risks and willingness for colonoscopy",
+      "Leave sedation and transport planning until a positive result",
+      "Confirm a 5-year life expectancy, since FIT benefits sooner"
     ],
     "c": 1,
     "accepted": [
       1
     ],
     "t": "Hazzard",
-    "explanation": "**Confirm willingness to undergo follow-up colonoscopy before ordering stool-based colorectal cancer screening.** Patients who would decline colonoscopy after a positive FIT should not begin screening. Stool screening takes about 10 years to prevent one colorectal cancer death per 1,000 people screened.\n\n**A. Baseline hemoglobin and ferritin.** Baseline blood counts and iron studies do not reduce FIT false positives.\n**B. Confirm willingness for colonoscopy.** An abnormal FIT requires diagnostic colonoscopy with bowel preparation, sedation, and procedural risks (pp. 160–161). Shared decision-making before testing avoids wasted screening if the patient would refuse colonoscopy.\n**C. Defer colonoscopy review until positive.** Waiting until an abnormal FIT returns causes avoidable anxiety and wasted testing. Sedation, transport, and procedural risks must be clarified before ordering the screen.\n**D. Confirm five-year life expectancy.** A five-year life expectancy is too short to realize colorectal screening benefits.\n\nReference · Hazzard 8e, pp. 160–161, 163.",
+    "explanation": "**Before stool testing, it is important to discuss false positives and whether the person would undergo colonoscopy if the test is positive, including its risks, sedation and the need for transport.**\n\n**A. Blood tests.** Blood tests do not change FIT accuracy.\n**B. Discuss and confirm.** This is the required step.\n**C. Plan later.** Procedure details belong in the discussion before testing.\n**D. 5-year life expectancy.** Stool testing takes about 10 years to benefit.\n\nReference · Hazzard 8e, Ch. 11, pp. 161, 163.",
     "ref": "Hazzard Ch 11 — PREVENTION AND SCREENING",
     "images": [],
     "topic": 44,
@@ -167768,46 +167768,46 @@
     "chapterTitle": "PREVENTION AND SCREENING",
     "sourceType": "Hazzard practice",
     "sourceChecked": {
-      "release": "v558",
-      "route": "v556-h8-option-balance",
-      "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed.",
-      "locator": "pp. 160–161 and 163, Colorectal Cancer",
+      "release": "v671",
+      "route": "fix70a-book-check",
+      "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 11",
+      "locator": "p. 163",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-09T01:00:00+02:00"
+      "changedAt": "2026-12-12T22:40:00+02:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Baseline hemoglobin and ferritin.** Baseline blood counts and iron studies do not reduce FIT false positives."
+          "body": ". Blood tests.** Blood tests do not change FIT accuracy."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Confirm willingness for colonoscopy.** An abnormal FIT requires diagnostic colonoscopy with bowel preparation, sedation, and procedural risks (pp. 160–161). Shared decision-making before testing avoids wasted screening if the patient would refuse colonoscopy."
+          "body": ". Discuss and confirm.** This is the required step."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Defer colonoscopy review until positive.** Waiting until an abnormal FIT returns causes avoidable anxiety and wasted testing. Sedation, transport, and procedural risks must be clarified before ordering the screen."
+          "body": ". Plan later.** Procedure details belong in the discussion before testing."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Confirm five-year life expectancy.** A five-year life expectancy is too short to realize colorectal screening benefits."
+          "body": ". 5-year life expectancy.** Stool testing takes about 10 years to benefit."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Confirm willingness to undergo follow-up colonoscopy before ordering stool-based colorectal cancer screening.** Patients who would decline colonoscopy after a positive FIT should not begin screening. Stool screening takes about 10 years to prevent one colorectal cancer death per 1,000 people screened.\n"
+        "text": "**Before stool testing, it is important to discuss false positives and whether the person would undergo colonoscopy if the test is positive, including its risks, sedation and the need for transport.**\n"
       },
       {
         "options": [
@@ -167830,7 +167830,7 @@
         ]
       },
       {
-        "text": "\nReference · Hazzard 8e, pp. 160–161, 163."
+        "text": "\nReference · Hazzard 8e, Ch. 11, pp. 161, 163."
       }
     ],
     "content_changed": true
@@ -224404,19 +224404,19 @@
     "id": "mcq-ba37b7eac60dee7b318740cb",
     "sourceIndex": 3659,
     "kind": "practice",
-    "q": "A healthy 77-year-old woman with an estimated life expectancy of about twelve years and no breast symptoms asks about continued screening. Which recommendation is reasonable according to the Hazzard chapter authors?",
+    "q": "A healthy 77-year-old woman with an estimated life expectancy of about 12 years and no breast symptoms asks about continuing screening. What is reasonable?",
     "o": [
-      "Discuss stopping screening because she has reached the age of seventy-five",
-      "Discuss annual mammography as a way to reduce false-positive screening results",
-      "Discuss biennial mammography in view of her estimated life expectancy",
-      "Discuss screening ultrasonography as a method proven to reduce breast-cancer mortality"
+      "Stopping, because she is over 75",
+      "Annual mammography to cut false positives",
+      "Mammography every 2 years",
+      "Ultrasound, which has cut breast cancer deaths"
     ],
     "c": 2,
     "accepted": [
       2
     ],
     "t": "Hazzard",
-    "explanation": "**Biennial mammography is reasonable for healthy older women with over 10 years of life expectancy.** Preventing one breast cancer death per 1,000 women screened takes roughly 11 years. Biennial screening cuts false-positive results nearly in half compared with annual testing.\n\n**A. Stop screening at age seventy-five.** Mammography cessation depends on life expectancy below 10 years rather than age 75.\n**B. Annual mammography to lower false positives.** Annual mammography nearly doubles false-positive results compared with biennial screening.\n**C. Biennial mammography based on expectancy.** Her estimated 12-year life expectancy exceeds the 10-year threshold needed for screening benefit (p.161).\n**D. Screening breast ultrasonography.** Mammography is the only breast screening test proven to reduce cancer mortality.\n\nReference · Hazzard 8e, pp. 160–162, Table 11-1. Harrison 22e, p. 516, Table 75-3. USPSTF breast cancer screening, 2024.",
+    "explanation": "**For healthy older women with a life expectancy over 10 years, biennial mammography regardless of age is reasonable.** Annual screening nearly doubles the cumulative false-positive risk.\n\n**A. Stop at 75.** Age alone does not end screening when life expectancy exceeds 10 years.\n**B. Annual.** Annual screening raises false positives.\n**C. Every 2 years.** This is the recommendation.\n**D. Ultrasound.** Mammography is the only method shown in trials to reduce mortality.\n\nReference · Hazzard 8e, Ch. 11, pp. 160–161.",
     "ref": "Hazzard 8e (marked) · p.161",
     "images": [],
     "topic": 44,
@@ -224426,46 +224426,46 @@
     "sourceType": "Hazzard practice",
     "label": "Source: Hazzard 8e (marked) · p.161",
     "sourceChecked": {
-      "release": "v435",
-      "route": "section-I-recheck",
-      "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed.",
-      "locator": "p. 161",
+      "release": "v671",
+      "route": "fix70a-book-check",
+      "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 11",
+      "locator": "pp. 160–161",
       "outcome": "VERIFIED",
-      "changedAt": "2026-10-10T21:50:07.469320+03:00"
+      "changedAt": "2026-12-12T22:40:00+02:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Stop screening at age seventy-five.** Mammography cessation depends on life expectancy below 10 years rather than age 75."
+          "body": ". Stop at 75.** Age alone does not end screening when life expectancy exceeds 10 years."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Annual mammography to lower false positives.** Annual mammography nearly doubles false-positive results compared with biennial screening."
+          "body": ". Annual.** Annual screening raises false positives."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Biennial mammography based on expectancy.** Her estimated 12-year life expectancy exceeds the 10-year threshold needed for screening benefit (p.161)."
+          "body": ". Every 2 years.** This is the recommendation."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Screening breast ultrasonography.** Mammography is the only breast screening test proven to reduce cancer mortality."
+          "body": ". Ultrasound.** Mammography is the only method shown in trials to reduce mortality."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Biennial mammography is reasonable for healthy older women with over 10 years of life expectancy.** Preventing one breast cancer death per 1,000 women screened takes roughly 11 years. Biennial screening cuts false-positive results nearly in half compared with annual testing.\n"
+        "text": "**For healthy older women with a life expectancy over 10 years, biennial mammography regardless of age is reasonable.** Annual screening nearly doubles the cumulative false-positive risk.\n"
       },
       {
         "options": [
@@ -224488,27 +224488,28 @@
         ]
       },
       {
-        "text": "\nReference · Hazzard 8e, pp. 160–162, Table 11-1. Harrison 22e, p. 516, Table 75-3. USPSTF breast cancer screening, 2024."
+        "text": "\nReference · Hazzard 8e, Ch. 11, pp. 160–161."
       }
-    ]
+    ],
+    "content_changed": true
   },
   {
     "id": "mcq-e466b225c41e8fdcf5307fe5",
     "sourceIndex": 3660,
     "kind": "practice",
-    "q": "An asymptomatic 81-year-old man asks about colorectal cancer screening. According to the recommendations presented in Hazzard, which pair of factors is particularly important when deciding whether to offer screening at his age?",
+    "q": "An asymptomatic 81-year-old man asks about colorectal cancer screening. Which two factors guide the decision at his age?",
     "o": [
-      "Body weight and blood cholesterol level.",
-      "Kidney function and liver function tests.",
-      "Overall health and prior screening history.",
-      "Hemoglobin level and serum albumin level."
+      "Body weight and cholesterol",
+      "Kidney and liver function",
+      "Health and prior screening",
+      "Hemoglobin and albumin"
     ],
     "c": 2,
     "accepted": [
       2
     ],
     "t": "Hazzard",
-    "explanation": "**From ages 76 to 85, colorectal screening decisions rest on overall health and prior screening.** Overall health shapes life expectancy and colonoscopy fitness, while prior negative tests lower expected benefit. Screening is omitted when estimated life expectancy is under 10 years or after age 85.\n\n**A. Body weight and cholesterol level.** Weight and cholesterol guide cardiovascular prevention rather than colorectal cancer screening eligibility. Colorectal decisions at age 81 depend on health status and screening history.\n**B. Kidney and liver function tests.** Laboratory organ panels matter only insofar as they affect overall health and life expectancy.\n**C. Overall health and prior screening.** Overall health and prior screening history guide selective screening for ages 76 to 85 (p. 163).\n**D. Hemoglobin and serum albumin levels.** Hemoglobin and albumin do not determine eligibility for asymptomatic colorectal cancer screening.\n\nReference · Hazzard 8e, pp. 161–163, Table 11-1. Harrison 22e, p. 516, Table 75-3. USPSTF colorectal cancer screening, 2021.",
+    "explanation": "**From 76 to 85, colorectal screening is offered selectively based on overall health and prior screening history.** Those never screened may benefit more.\n\n**A. Weight and cholesterol.** These are not the stated factors.\n**B. Organ function.** These are not the stated factors.\n**C. Health and history.** These guide the decision.\n**D. Blood tests.** These are not the stated factors.\n\nReference · Hazzard 8e, Ch. 11, p. 163.",
     "ref": "USPSTF colorectal cancer screening, 2021; Hazzard 8e Ch11, p163.",
     "images": [],
     "topic": 44,
@@ -224517,46 +224518,46 @@
     "chapterTitle": "Prevention and Screening",
     "sourceType": "Hazzard practice",
     "sourceChecked": {
-      "release": "v435",
-      "route": "section-I-recheck",
-      "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed.",
+      "release": "v671",
+      "route": "fix70a-book-check",
+      "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 11",
       "locator": "p. 163",
       "outcome": "VERIFIED",
-      "changedAt": "2026-11-27T14:52:58+00:00"
+      "changedAt": "2026-12-12T22:40:00+02:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Body weight and cholesterol level.** Weight and cholesterol guide cardiovascular prevention rather than colorectal cancer screening eligibility. Colorectal decisions at age 81 depend on health status and screening history."
+          "body": ". Weight and cholesterol.** These are not the stated factors."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Kidney and liver function tests.** Laboratory organ panels matter only insofar as they affect overall health and life expectancy."
+          "body": ". Organ function.** These are not the stated factors."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Overall health and prior screening.** Overall health and prior screening history guide selective screening for ages 76 to 85 (p. 163)."
+          "body": ". Health and history.** These guide the decision."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Hemoglobin and serum albumin levels.** Hemoglobin and albumin do not determine eligibility for asymptomatic colorectal cancer screening."
+          "body": ". Blood tests.** These are not the stated factors."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**From ages 76 to 85, colorectal screening decisions rest on overall health and prior screening.** Overall health shapes life expectancy and colonoscopy fitness, while prior negative tests lower expected benefit. Screening is omitted when estimated life expectancy is under 10 years or after age 85.\n"
+        "text": "**From 76 to 85, colorectal screening is offered selectively based on overall health and prior screening history.** Those never screened may benefit more.\n"
       },
       {
         "options": [
@@ -224579,7 +224580,7 @@
         ]
       },
       {
-        "text": "\nReference · Hazzard 8e, pp. 161–163, Table 11-1. Harrison 22e, p. 516, Table 75-3. USPSTF colorectal cancer screening, 2021."
+        "text": "\nReference · Hazzard 8e, Ch. 11, p. 163."
       }
     ],
     "content_changed": true
@@ -224959,19 +224960,19 @@
     "id": "mcq-ee3f8b4e85169010669cb0ec",
     "sourceIndex": 3665,
     "kind": "practice",
-    "q": "A relatively healthy 78-year-old man has no prior cardiovascular event, an LDL-C of 148 mg/dL, independent function, and an estimated life expectancy exceeding 5 years. Which approach to primary-prevention statin treatment follows the discussion in Hazzard?",
+    "q": "A fairly healthy, independent 78-year-old man with no cardiovascular events has an LDL-C of 148 mg/dL and a life expectancy over 5 years. What is the approach to statins for primary prevention?",
     "o": [
-      "Perform clinical risk assessment and consider moderate-intensity statin therapy.",
-      "Avoid primary-prevention statins because therapy after age 75 requires prior ASCVD.",
-      "Start high-intensity statin therapy as standard primary prevention at this LDL-C.",
-      "Use the calculated ten-year risk alone because it can establish individual benefit after age 75."
+      "Assess his risk clinically and consider a moderate-intensity statin",
+      "Avoid statins, which after 75 require prior cardiovascular disease",
+      "Start a high-intensity statin as standard care at this LDL-C",
+      "Rely on the 10-year risk score alone to decide"
     ],
     "c": 0,
     "accepted": [
       0
     ],
     "t": "Hazzard",
-    "explanation": "**In healthy adults over 75, consider a moderate-intensity statin after a clinical risk assessment.** Moderate-intensity statins may be reasonable when LDL-C is 70 to 189 mg/dL (1.8 to 4.9 mmol/L) without frailty. Because trial data over age 75 are sparse, treatment relies on individualized benefit and life expectancy.\n\n**A. Clinical risk assessment and moderate statin.** Clinical risk assessment and moderate-intensity statin therapy fit healthy older adults (pp. 164). His LDL-C of 148 mg/dL (3.8 mmol/L) and over five-year expectancy support considering treatment.\n**B. Require prior cardiovascular disease.** Age above 75 does not automatically prohibit primary-prevention statin therapy. Avoiding or stopping statins applies mainly when frailty, multimorbidity, or limited life expectancy reduces benefit.\n**C. Start high-intensity statin therapy.** High-intensity statins are not standard primary prevention at this LDL-C after age 75.\n**D. Rely solely on ten-year risk score.** Ten-year risk calculators alone cannot establish individual statin benefit after age 75.\n\nReference · Hazzard 8e, pp. 164–165, 1141, Table 11-2. Yourman LC, et al. JAMA Intern Med 2021;181:179–185. USPSTF statin use for primary prevention of cardiovascular disease, 2022.",
+    "explanation": "**Trial evidence for primary prevention after 75 is scarce, so the decision rests on clinical risk assessment; a moderate-intensity statin may be reasonable with an LDL-C of 70 to 189 mg/dL.** Stopping may be reasonable with functional decline, frailty or limited life expectancy.\n\n**A. Clinical assessment, moderate statin.** This matches the recommendation.\n**B. Avoid.** A statin may be reasonable without prior disease.\n**C. High intensity.** Moderate intensity is what may be reasonable.\n**D. Risk score alone.** The score was derived only up to age 79 and performs poorly in older adults.\n\nReference · Hazzard 8e, Ch. 74, p. 1141.",
     "ref": "Hazzard 8e, Ch11 and Ch74, primary prevention; ACC/AHA cholesterol guideline, 2018.",
     "images": [],
     "topic": 44,
@@ -224980,46 +224981,46 @@
     "chapterTitle": "PREVENTION AND SCREENING",
     "sourceType": "Hazzard practice",
     "sourceChecked": {
-      "release": "v369",
-      "route": "round5-audit",
-      "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed.",
-      "locator": "pp. 164 and 1141, Statins in Primary Prevention",
+      "release": "v671",
+      "route": "fix70a-book-check",
+      "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 74",
+      "locator": "Ch. 74, p. 1141",
       "outcome": "VERIFIED",
-      "changedAt": "2026-11-30T07:00:00+00:00"
+      "changedAt": "2026-12-12T22:40:00+02:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Clinical risk assessment and moderate statin.** Clinical risk assessment and moderate-intensity statin therapy fit healthy older adults (pp. 164). His LDL-C of 148 mg/dL (3.8 mmol/L) and over five-year expectancy support considering treatment."
+          "body": ". Clinical assessment, moderate statin.** This matches the recommendation."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Require prior cardiovascular disease.** Age above 75 does not automatically prohibit primary-prevention statin therapy. Avoiding or stopping statins applies mainly when frailty, multimorbidity, or limited life expectancy reduces benefit."
+          "body": ". Avoid.** A statin may be reasonable without prior disease."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Start high-intensity statin therapy.** High-intensity statins are not standard primary prevention at this LDL-C after age 75."
+          "body": ". High intensity.** Moderate intensity is what may be reasonable."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Rely solely on ten-year risk score.** Ten-year risk calculators alone cannot establish individual statin benefit after age 75."
+          "body": ". Risk score alone.** The score was derived only up to age 79 and performs poorly in older adults."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**In healthy adults over 75, consider a moderate-intensity statin after a clinical risk assessment.** Moderate-intensity statins may be reasonable when LDL-C is 70 to 189 mg/dL (1.8 to 4.9 mmol/L) without frailty. Because trial data over age 75 are sparse, treatment relies on individualized benefit and life expectancy.\n"
+        "text": "**Trial evidence for primary prevention after 75 is scarce, so the decision rests on clinical risk assessment; a moderate-intensity statin may be reasonable with an LDL-C of 70 to 189 mg/dL.** Stopping may be reasonable with functional decline, frailty or limited life expectancy.\n"
       },
       {
         "options": [
@@ -225042,7 +225043,7 @@
         ]
       },
       {
-        "text": "\nReference · Hazzard 8e, pp. 164–165, 1141, Table 11-2. Yourman LC, et al. JAMA Intern Med 2021;181:179–185. USPSTF statin use for primary prevention of cardiovascular disease, 2022."
+        "text": "\nReference · Hazzard 8e, Ch. 74, p. 1141."
       }
     ],
     "content_changed": true
@@ -225144,19 +225145,19 @@
     "id": "mcq-9ab79683350cf144f74a08e4",
     "sourceIndex": 3667,
     "kind": "practice",
-    "q": "A 67-year-old man asks about adverse reactions to pneumococcal vaccination. Which description of PCV13 and PPSV23 reactions matches Hazzard, 8th edition?",
+    "q": "A 67-year-old man asks about side effects of pneumococcal vaccines. What should he be told?",
     "o": [
-      "Minor local reactions are common; serious adverse effects are rare",
-      "Minor local reactions are rare; serious adverse effects are common",
-      "Minor local reactions are common; serious adverse effects are common",
-      "Minor local reactions are rare; serious adverse effects are rare"
+      "Minor local reactions are common; serious effects are rare",
+      "Minor local reactions are rare; serious effects are common",
+      "Both minor and serious reactions are common",
+      "Both minor and serious reactions are rare"
     ],
     "c": 0,
     "accepted": [
       0
     ],
     "t": "Hazzard",
-    "explanation": "**Pneumococcal vaccines commonly cause mild local reactions while serious adverse events remain rare.** Conjugate vaccines (PCV13, PCV15, PCV20, PCV21) and PPSV23 frequently produce temporary injection-site soreness or erythema. Because serious harms are rare, vaccination benefits strongly outweigh risks for older adults.\n\n**A. Common local, rare serious reactions.** Injection-site pain and erythema occur frequently after both PCV13 and PPSV23 (p. 165). Serious systemic adverse events are exceedingly rare across all pneumococcal vaccine formulations.\n**B. Rare local, common serious reactions.** The true safety profile is the exact opposite of this claim. Mild injection-site soreness is common, whereas serious vaccine reactions are rare.\n**C. Common local and serious reactions.** Frequent mild soreness at the injection site does not imply frequent serious harm.\n**D. Rare local and serious reactions.** Serious adverse effects are indeed rare, yet minor local reactions happen frequently.\n\nReference · Hazzard 8e, p. 165. ACIP recommendations: MMWR 2022;71:109–117; MMWR 2025 (pneumococcal conjugate vaccines for adults aged 50 years or older). Key note: p. 165 describes PCV13 and PPSV23, the products of the 2014 schedule; current practice is a single PCV20 or PCV21 dose, or PCV15 followed by PPSV23, from age 50.",
+    "explanation": "**Minor local reactions such as pain or redness are common with pneumococcal vaccines, and more serious side effects are rare.** Immunization risks are much lower than the benefits.\n\n**A. Minor common, serious rare.** This is the profile.\n**B. Minor rare.** Local reactions are common.\n**C. Both common.** Serious effects are rare.\n**D. Both rare.** Local reactions are common.\n\nReference · Hazzard 8e, Ch. 11, p. 165.",
     "ref": "Hazzard 8e, Ch11 and Ch81, pp165,1256; ACIP adult pneumococcal recommendations, MMWR 2025.",
     "images": [],
     "topic": 44,
@@ -225165,46 +225166,46 @@
     "chapterTitle": "PREVENTION AND SCREENING",
     "sourceType": "Hazzard practice",
     "sourceChecked": {
-      "release": "v369",
-      "route": "round5-audit",
-      "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed.",
-      "locator": "p. 165, Pneumococcal Vaccination",
+      "release": "v671",
+      "route": "fix70a-book-check",
+      "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 11",
+      "locator": "p. 165",
       "outcome": "VERIFIED",
-      "changedAt": "2026-11-30T07:00:00+00:00"
+      "changedAt": "2026-12-12T22:40:00+02:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Common local, rare serious reactions.** Injection-site pain and erythema occur frequently after both PCV13 and PPSV23 (p. 165). Serious systemic adverse events are exceedingly rare across all pneumococcal vaccine formulations."
+          "body": ". Minor common, serious rare.** This is the profile."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Rare local, common serious reactions.** The true safety profile is the exact opposite of this claim. Mild injection-site soreness is common, whereas serious vaccine reactions are rare."
+          "body": ". Minor rare.** Local reactions are common."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Common local and serious reactions.** Frequent mild soreness at the injection site does not imply frequent serious harm."
+          "body": ". Both common.** Serious effects are rare."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Rare local and serious reactions.** Serious adverse effects are indeed rare, yet minor local reactions happen frequently."
+          "body": ". Both rare.** Local reactions are common."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Pneumococcal vaccines commonly cause mild local reactions while serious adverse events remain rare.** Conjugate vaccines (PCV13, PCV15, PCV20, PCV21) and PPSV23 frequently produce temporary injection-site soreness or erythema. Because serious harms are rare, vaccination benefits strongly outweigh risks for older adults.\n"
+        "text": "**Minor local reactions such as pain or redness are common with pneumococcal vaccines, and more serious side effects are rare.** Immunization risks are much lower than the benefits.\n"
       },
       {
         "options": [
@@ -225227,7 +225228,7 @@
         ]
       },
       {
-        "text": "\nReference · Hazzard 8e, p. 165. ACIP recommendations: MMWR 2022;71:109–117; MMWR 2025 (pneumococcal conjugate vaccines for adults aged 50 years or older). Key note: p. 165 describes PCV13 and PPSV23, the products of the 2014 schedule; current practice is a single PCV20 or PCV21 dose, or PCV15 followed by PPSV23, from age 50."
+        "text": "\nReference · Hazzard 8e, Ch. 11, p. 165."
       }
     ],
     "content_changed": true
@@ -225236,19 +225237,19 @@
     "id": "mcq-ab96baf450b712421bf07a2e",
     "sourceIndex": 3668,
     "kind": "practice",
-    "q": "An 82-year-old adult living independently has never received a respiratory syncytial virus (RSV) vaccine. Which recommendation follows current CDC adult immunization guidance?",
+    "q": "An 82-year-old who lives independently has never had an RSV vaccine. What is recommended?",
     "o": [
-      "Wait for chronic lung disease before offering vaccination",
-      "Offer a single dose of an age-appropriate RSV vaccine",
-      "Schedule a two-dose primary series one month apart",
-      "Begin an annual RSV booster on the influenza schedule"
+      "Wait until chronic lung disease develops",
+      "One dose of an approved RSV vaccine",
+      "Two doses one month apart",
+      "A yearly dose with the flu vaccine"
     ],
     "c": 1,
     "accepted": [
       1
     ],
     "t": "Hazzard",
-    "explanation": "**Every unvaccinated adult aged 75 or older should receive one RSV vaccine dose.** Risk conditions determine eligibility from ages 50 to 74, whereas age 75 alone qualifies. Adult RSV vaccination is currently a single lifetime dose rather than an annual shot.\n\n**A. Wait for chronic lung disease.** Chronic cardiopulmonary risk conditions determine RSV vaccine eligibility only between ages 50 and 74.\n**B. Single age-appropriate RSV vaccine dose.** Unvaccinated adults aged 75 or older need one licensed RSV vaccine dose (p. 1737).\n**C. Two-dose primary RSV series.** Adult RSV immunization uses a single dose rather than a two-dose primary series.\n**D. Annual RSV booster with influenza.** RSV vaccination is not currently an annual seasonal shot like influenza vaccine. Adults who have already received one RSV dose should not be revaccinated.\n\nTrap: Comorbidities determine RSV eligibility only below age 75, because age 75 alone suffices.",
+    "explanation": "**A single dose of RSV vaccine is recommended for all adults aged 75 or older, and for those aged 50 to 74 at increased risk.** It is not an annual vaccine; one dose completes vaccination.\n\n**A. Wait for disease.** Age 75 alone qualifies.\n**B. One dose.** This is the recommendation.\n**C. Two doses.** A single dose is recommended.\n**D. Yearly.** It is not currently an annual vaccine.\n\nReference · CDC, RSV Vaccine Guidance for Adults, 24 Feb 2026.",
     "ref": "CDC ACIP 2024",
     "images": [],
     "topic": 44,
@@ -225257,12 +225258,12 @@
     "chapterTitle": "PREVENTION AND SCREENING",
     "sourceType": "Hazzard practice",
     "sourceChecked": {
-      "release": "v393",
-      "route": "g1-audit",
-      "source": "CDC RSV Vaccine Guidance for Adults (2026); Hazzard 8e, Ch 108",
-      "locator": "p. 1737 (pre-vaccine account); CDC RSV Vaccine Guidance for Adults, February 2026",
+      "release": "v671",
+      "route": "fix70a-book-check",
+      "source": "CDC RSV Vaccine Guidance for Adults, 2026",
+      "locator": "CDC RSV adult guidance 2026",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-02"
+      "changedAt": "2026-12-12T22:40:00+02:00"
     },
     "content_changed": true,
     "optionRationales": [
@@ -225270,34 +225271,34 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Wait for chronic lung disease.** Chronic cardiopulmonary risk conditions determine RSV vaccine eligibility only between ages 50 and 74."
+          "body": ". Wait for disease.** Age 75 alone qualifies."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Single age-appropriate RSV vaccine dose.** Unvaccinated adults aged 75 or older need one licensed RSV vaccine dose (p. 1737)."
+          "body": ". One dose.** This is the recommendation."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Two-dose primary RSV series.** Adult RSV immunization uses a single dose rather than a two-dose primary series."
+          "body": ". Two doses.** A single dose is recommended."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Annual RSV booster with influenza.** RSV vaccination is not currently an annual seasonal shot like influenza vaccine. Adults who have already received one RSV dose should not be revaccinated."
+          "body": ". Yearly.** It is not currently an annual vaccine."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Every unvaccinated adult aged 75 or older should receive one RSV vaccine dose.** Risk conditions determine eligibility from ages 50 to 74, whereas age 75 alone qualifies. Adult RSV vaccination is currently a single lifetime dose rather than an annual shot.\n"
+        "text": "**A single dose of RSV vaccine is recommended for all adults aged 75 or older, and for those aged 50 to 74 at increased risk.** It is not an annual vaccine; one dose completes vaccination.\n"
       },
       {
         "options": [
@@ -225320,7 +225321,7 @@
         ]
       },
       {
-        "text": "\nTrap: Comorbidities determine RSV eligibility only below age 75, because age 75 alone suffices."
+        "text": "\nReference · CDC, RSV Vaccine Guidance for Adults, 24 Feb 2026."
       }
     ]
   },
@@ -225420,19 +225421,19 @@
     "id": "mcq-290d5c9089628e6abf7b00fc",
     "sourceIndex": 3670,
     "kind": "practice",
-    "q": "A 68-year-old immunocompetent man had chickenpox as a teenager and received Zostavax two years ago. According to the guidance presented in Hazzard, which zoster vaccination plan applies?",
+    "q": "A 68-year-old immunocompetent man had chickenpox as a teenager and received live zoster vaccine 2 years ago. What zoster vaccination is advised?",
     "o": [
-      "Give an RZV series despite the previous live vaccine",
-      "Omit the RZV series because of the previous live vaccine",
-      "Defer the RZV series until an episode of herpes zoster",
-      "Require varicella-history screening before the RZV series"
+      "Give the two-dose recombinant vaccine anyway",
+      "Skip the recombinant vaccine after live vaccine",
+      "Wait for an episode of shingles first",
+      "Test for varicella immunity first"
     ],
     "c": 0,
     "accepted": [
       0
     ],
     "t": "Hazzard",
-    "explanation": "**Two RZV doses are recommended from age 50, even after prior live zoster vaccine.** Recombinant zoster vaccine provides over 90% protection against shingles and postherpetic neuralgia in older adults. Prior live vaccine offers weaker, waning immunity and does not replace the two-dose RZV series.\n\n**A. RZV series despite live vaccine.** Prior live zoster vaccine still requires the full two-dose RZV series (p. 1729). Two years exceeds the minimum two-month interval, with the second dose due 2 to 6 months later.\n**B. Omit RZV after live vaccine.** Previous live vaccine immunity is weak and wanes quickly after several years. Adults who received the live vaccine explicitly require the recombinant RZV series.\n**C. Defer until herpes zoster occurs.** RZV is administered to prevent shingles and postherpetic neuralgia before disease occurs. Past zoster episodes also do not exempt adults from receiving the vaccine.\n**D. Screen varicella history before RZV.** Testing or screening for prior chickenpox is unnecessary before giving RZV. Nearly all older adults harbor latent varicella virus regardless of recalled history.\n\nReference · Hazzard 8e, pp. 165, 1725, 1728–1729. Harrison 22e, p. 1507. ACIP recommendations, MMWR 2018;67:103–108.",
+    "explanation": "**Two-dose recombinant zoster vaccine is recommended for adults aged 50 or older, including those who previously received the live vaccine.** It prevents about 91% of zoster and postherpetic neuralgia in those 70 or older, against 38% for live vaccine.\n\n**A. Give recombinant.** This is the recommendation.\n**B. Skip.** Prior live vaccine does not exclude it.\n**C. Wait for shingles.** Vaccination aims to prevent shingles.\n**D. Test first.** No immunity testing is required.\n\nReference · Hazzard 8e, Ch. 11, p. 165.",
     "ref": "CDC ACIP 2018",
     "images": [],
     "topic": 44,
@@ -225441,46 +225442,46 @@
     "chapterTitle": "PREVENTION AND SCREENING",
     "sourceType": "Hazzard practice",
     "sourceChecked": {
-      "release": "v435",
-      "route": "section-I-recheck",
-      "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed.",
-      "locator": "p. 1729",
+      "release": "v671",
+      "route": "fix70a-book-check",
+      "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 11",
+      "locator": "p. 165",
       "outcome": "VERIFIED",
-      "changedAt": "2026-10-11T17:02:00.731168+03:00"
+      "changedAt": "2026-12-12T22:40:00+02:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". RZV series despite live vaccine.** Prior live zoster vaccine still requires the full two-dose RZV series (p. 1729). Two years exceeds the minimum two-month interval, with the second dose due 2 to 6 months later."
+          "body": ". Give recombinant.** This is the recommendation."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Omit RZV after live vaccine.** Previous live vaccine immunity is weak and wanes quickly after several years. Adults who received the live vaccine explicitly require the recombinant RZV series."
+          "body": ". Skip.** Prior live vaccine does not exclude it."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Defer until herpes zoster occurs.** RZV is administered to prevent shingles and postherpetic neuralgia before disease occurs. Past zoster episodes also do not exempt adults from receiving the vaccine."
+          "body": ". Wait for shingles.** Vaccination aims to prevent shingles."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Screen varicella history before RZV.** Testing or screening for prior chickenpox is unnecessary before giving RZV. Nearly all older adults harbor latent varicella virus regardless of recalled history."
+          "body": ". Test first.** No immunity testing is required."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Two RZV doses are recommended from age 50, even after prior live zoster vaccine.** Recombinant zoster vaccine provides over 90% protection against shingles and postherpetic neuralgia in older adults. Prior live vaccine offers weaker, waning immunity and does not replace the two-dose RZV series.\n"
+        "text": "**Two-dose recombinant zoster vaccine is recommended for adults aged 50 or older, including those who previously received the live vaccine.** It prevents about 91% of zoster and postherpetic neuralgia in those 70 or older, against 38% for live vaccine.\n"
       },
       {
         "options": [
@@ -225503,9 +225504,10 @@
         ]
       },
       {
-        "text": "\nReference · Hazzard 8e, pp. 165, 1725, 1728–1729. Harrison 22e, p. 1507. ACIP recommendations, MMWR 2018;67:103–108."
+        "text": "\nReference · Hazzard 8e, Ch. 11, p. 165."
       }
-    ]
+    ],
+    "content_changed": true
   },
   {
     "id": "mcq-5e73c67331c7ed6f086df2c6",
