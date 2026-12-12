@@ -2,6 +2,13 @@
   "schema": 1,
   "releases": [
     {
+      "version": "v663",
+      "date": "2026-12-12",
+      "changes": [
+        "Practice choices give fewer wording clues, and shorter explanations put the reasoning beside each option."
+      ]
+    },
+    {
       "version": "v662",
       "date": "2026-12-12",
       "changes": [
