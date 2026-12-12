@@ -98115,19 +98115,19 @@
     "id": "mcq-7c7f0ee2380167f2df4e2671",
     "sourceIndex": 1212,
     "kind": "practice",
-    "q": "A 73-year-old man with Parkinson disease and diabetes presents with fever and cough. His wife reports three days of increasing confusion and difficulty swallowing tablets. Temperature is 38.4°C, heart rate 102, respiratory rate 24, BP 108/68, and oxygen saturation 91%. Chest radiography shows right-middle-lobe consolidation. WBC is 14,000, glucose 284, and creatinine 1.8 (baseline 1.2); calculated creatinine clearance is 41 mL/min. He grimaces when swallowing water. When reviewing antibiotics for inpatient pneumonia, which pair consists of two agents that Table 105-11 says do not need renal dose reduction at this creatinine clearance?",
+    "q": "A 73-year-old man with Parkinson disease is admitted with right-middle-lobe pneumonia. His creatinine clearance is 41 mL/min. Which antibiotic pair can both be given at their usual doses without renal adjustment?",
     "o": [
-      "Intravenous moxifloxacin together with intravenous levofloxacin",
-      "Intravenous ceftriaxone together with intravenous azithromycin",
-      "Intravenous piperacillin–tazobactam together with intravenous tobramycin",
-      "Intravenous cefepime together with intravenous ciprofloxacin"
+      "IV ceftriaxone with IV levofloxacin",
+      "IV ceftriaxone with IV azithromycin",
+      "IV piperacillin–tazobactam with IV tobramycin",
+      "IV cefepime with IV ciprofloxacin"
     ],
     "c": 1,
     "accepted": [
       1
     ],
     "t": "Hazzard",
-    "explanation": "**At a creatinine clearance of 41 mL/min, ceftriaxone and azithromycin require no dose reduction.** Ceftriaxone needs adjustment only below 10 mL/min, and biliary-excreted azithromycin needs none. By contrast, levofloxacin, cefepime, and aminoglycosides require reduction at 41 mL/min.\n\n**A. Moxifloxacin with levofloxacin.** Levofloxacin requires dose reduction between 20 and 49 mL/min despite moxifloxacin needing none.\n**B. Ceftriaxone with azithromycin.** Ceftriaxone and azithromycin both keep full doses at 41 mL/min creatinine clearance (p. 1689).\n**C. Piperacillin-tazobactam with tobramycin.** Tobramycin requires dose reduction at 40 to 60 mL/min despite piperacillin-tazobactam staying full-dose.\n**D. Cefepime with ciprofloxacin.** Cefepime requires interval reduction to every 12 hours at 30 to 60 mL/min.\n\nTrap: One non-adjusted antibiotic never spares a regimen when its partner requires renal reduction.",
+    "explanation": "**At a creatinine clearance of 41 mL/min, ceftriaxone (adjusted only below 10 mL/min) and azithromycin (no adjustment required) keep their usual doses.** Levofloxacin, piperacillin–tazobactam, tobramycin and cefepime all change dose or interval at this level.\n\n**A. Ceftriaxone with levofloxacin.** Levofloxacin is reduced to 250 mg every 12–24 h at a clearance of 20–50 mL/min.\n**B. Ceftriaxone with azithromycin.** Neither needs a renal dose change at 41 mL/min.\n**C. Piperacillin–tazobactam with tobramycin.** Both change: piperacillin–tazobactam to 2/0.25 g every 6 h at 20–50 mL/min, and tobramycin to 3.5 mg/kg/24 h at 40–60 mL/min.\n**D. Cefepime with ciprofloxacin.** IV ciprofloxacin needs no change at 30–50 mL/min, but cefepime drops to 2 g every 12 h.\n\nTrap: One drug that needs no adjustment does not spare a pair whose partner must be reduced.\n\nReference · Hazzard 8e, Ch. 105, p. 1689, Table 105-11.",
     "ref": "Hazzard Ch 105 — BACTERIAL PNEUMONIA AND TUBERCULOSIS",
     "images": [],
     "topic": 27,
@@ -98137,46 +98137,46 @@
     "sourceType": "Hazzard practice",
     "topics": [],
     "sourceChecked": {
-      "release": "v369",
-      "route": "round5-audit",
-      "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed.",
+      "release": "v670",
+      "route": "fix70d-book-check",
+      "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 105",
       "locator": "p. 1689, Table 105-11",
       "outcome": "VERIFIED",
-      "changedAt": "2026-11-30T07:00:00+00:00"
+      "changedAt": "2026-12-12T23:45:00+02:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Moxifloxacin with levofloxacin.** Levofloxacin requires dose reduction between 20 and 49 mL/min despite moxifloxacin needing none."
+          "body": ". Ceftriaxone with levofloxacin.** Levofloxacin is reduced to 250 mg every 12–24 h at a clearance of 20–50 mL/min."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Ceftriaxone with azithromycin.** Ceftriaxone and azithromycin both keep full doses at 41 mL/min creatinine clearance (p. 1689)."
+          "body": ". Ceftriaxone with azithromycin.** Neither needs a renal dose change at 41 mL/min."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Piperacillin-tazobactam with tobramycin.** Tobramycin requires dose reduction at 40 to 60 mL/min despite piperacillin-tazobactam staying full-dose."
+          "body": ". Piperacillin–tazobactam with tobramycin.** Both change: piperacillin–tazobactam to 2/0.25 g every 6 h at 20–50 mL/min, and tobramycin to 3.5 mg/kg/24 h at 40–60 mL/min."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Cefepime with ciprofloxacin.** Cefepime requires interval reduction to every 12 hours at 30 to 60 mL/min."
+          "body": ". Cefepime with ciprofloxacin.** IV ciprofloxacin needs no change at 30–50 mL/min, but cefepime drops to 2 g every 12 h."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**At a creatinine clearance of 41 mL/min, ceftriaxone and azithromycin require no dose reduction.** Ceftriaxone needs adjustment only below 10 mL/min, and biliary-excreted azithromycin needs none. By contrast, levofloxacin, cefepime, and aminoglycosides require reduction at 41 mL/min.\n"
+        "text": "**At a creatinine clearance of 41 mL/min, ceftriaxone (adjusted only below 10 mL/min) and azithromycin (no adjustment required) keep their usual doses.** Levofloxacin, piperacillin–tazobactam, tobramycin and cefepime all change dose or interval at this level.\n"
       },
       {
         "options": [
@@ -98199,7 +98199,7 @@
         ]
       },
       {
-        "text": "\nTrap: One non-adjusted antibiotic never spares a regimen when its partner requires renal reduction."
+        "text": "\nTrap: One drug that needs no adjustment does not spare a pair whose partner must be reduced.\n\nReference · Hazzard 8e, Ch. 105, p. 1689, Table 105-11."
       }
     ],
     "content_changed": true
@@ -172215,19 +172215,19 @@
     "id": "mcq-a5775dc3f3b63d06765128e4",
     "sourceIndex": 2019,
     "kind": "practice",
-    "q": "A 76-year-old man who received immunosuppressive therapy develops pneumonia. Because the type of immunosuppression determines the expected etiologic spectrum, which group of pathogens is favored by neutropenia?",
+    "q": "A 76-year-old man receiving chemotherapy develops pneumonia while profoundly neutropenic. Which group of pathogens does neutropenia favor?",
     "o": [
-      "S aureus, enteric gram-negative bacilli, and Aspergillus species",
-      "Pneumocystis jiroveci, cytomegalovirus, and pulmonary tuberculosis",
-      "Legionella pneumophila, respiratory syncytial virus, and protozoa",
-      "Mycoplasma pneumoniae, Chlamydophila pneumoniae, and helminths"
+      "S aureus, enteric gram-negative bacilli and Aspergillus species",
+      "Pneumocystis jirovecii, cytomegalovirus and M tuberculosis",
+      "Legionella pneumophila, respiratory syncytial virus and protozoa",
+      "Mycoplasma pneumoniae, Chlamydophila pneumoniae and helminths"
     ],
     "c": 0,
     "accepted": [
       0
     ],
     "t": "Hazzard",
-    "explanation": "**Neutropenia predisposes to pneumonia from Staphylococcus aureus, enteric gram-negative bacilli, and invasive molds.** Profound neutropenia lasting 10 days or longer adds Aspergillus, Mucor, and Candida risk. Cellular T-cell immunodeficiency instead favors Pneumocystis, cytomegalovirus, tuberculosis, and Legionella.\n\n**A. S aureus, gram-negatives, and Aspergillus.** Neutropenia impairs defense against pyogenic bacteria, enteric gram-negative bacilli, and molds like Aspergillus (p. 1681).\n**B. Pneumocystis, cytomegalovirus, and tuberculosis.** Pneumocystis, cytomegalovirus, and tuberculosis arise from T-cell immunodeficiency rather than neutropenia.\n**C. Legionella, RSV, and protozoa.** Legionella, respiratory syncytial virus, and protozoa follow cellular immunodeficiency rather than low neutrophils.\n**D. Mycoplasma, Chlamydophila, and helminths.** Mycoplasma and Chlamydophila infect immunocompetent hosts, while Strongyloides hyperinfection follows T-cell defects.\n\nTrap: Pneumocystis and cytomegalovirus reflect T-cell immunodeficiency, whereas neutropenia favors pyogenic bacteria and molds.",
+    "explanation": "**The type of immunosuppression determines the etiologic spectrum: neutropenia favors pneumonia due to S aureus, enteric gram-negative bacilli such as Pseudomonas aeruginosa, and fungi (especially Aspergillus, Mucor or Candida).** Cellular immunodeficiency, as in advanced HIV, transplantation or immunosuppressive therapy, predisposes instead to Pseudomonas, S aureus, Legionella, tuberculosis, invasive fungi, Pneumocystis, cytomegalovirus or RSV, helminths and protozoa.\n\n**A. S aureus, gram-negatives, Aspergillus.** These are the pathogens neutropenia favors.\n**B. Pneumocystis, CMV, tuberculosis.** These belong to cellular immunodeficiency, not neutropenia.\n**C. Legionella, RSV, protozoa.** These are also listed under cellular immunodeficiency.\n**D. Mycoplasma, Chlamydophila, helminths.** Atypical organisms become less frequent with age, and helminths are a cellular-immunodeficiency pathogen.\n\nReference · Hazzard 8e, Ch. 105, p. 1681.",
     "ref": "Hazzard Ch 105 — BACTERIAL PNEUMONIA AND TUBERCULOSIS",
     "images": [],
     "topic": 27,
@@ -172237,46 +172237,46 @@
     "sourceType": "Hazzard practice",
     "topics": [],
     "sourceChecked": {
-      "release": "v369",
-      "route": "round5-audit",
-      "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed.",
+      "release": "v670",
+      "route": "fix70d-book-check",
+      "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 105",
       "locator": "p. 1681",
       "outcome": "VERIFIED",
-      "changedAt": "2026-11-30T07:00:00+00:00"
+      "changedAt": "2026-12-12T23:45:00+02:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". S aureus, gram-negatives, and Aspergillus.** Neutropenia impairs defense against pyogenic bacteria, enteric gram-negative bacilli, and molds like Aspergillus (p. 1681)."
+          "body": ". S aureus, gram-negatives, Aspergillus.** These are the pathogens neutropenia favors."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Pneumocystis, cytomegalovirus, and tuberculosis.** Pneumocystis, cytomegalovirus, and tuberculosis arise from T-cell immunodeficiency rather than neutropenia."
+          "body": ". Pneumocystis, CMV, tuberculosis.** These belong to cellular immunodeficiency, not neutropenia."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Legionella, RSV, and protozoa.** Legionella, respiratory syncytial virus, and protozoa follow cellular immunodeficiency rather than low neutrophils."
+          "body": ". Legionella, RSV, protozoa.** These are also listed under cellular immunodeficiency."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Mycoplasma, Chlamydophila, and helminths.** Mycoplasma and Chlamydophila infect immunocompetent hosts, while Strongyloides hyperinfection follows T-cell defects."
+          "body": ". Mycoplasma, Chlamydophila, helminths.** Atypical organisms become less frequent with age, and helminths are a cellular-immunodeficiency pathogen."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Neutropenia predisposes to pneumonia from Staphylococcus aureus, enteric gram-negative bacilli, and invasive molds.** Profound neutropenia lasting 10 days or longer adds Aspergillus, Mucor, and Candida risk. Cellular T-cell immunodeficiency instead favors Pneumocystis, cytomegalovirus, tuberculosis, and Legionella.\n"
+        "text": "**The type of immunosuppression determines the etiologic spectrum: neutropenia favors pneumonia due to S aureus, enteric gram-negative bacilli such as Pseudomonas aeruginosa, and fungi (especially Aspergillus, Mucor or Candida).** Cellular immunodeficiency, as in advanced HIV, transplantation or immunosuppressive therapy, predisposes instead to Pseudomonas, S aureus, Legionella, tuberculosis, invasive fungi, Pneumocystis, cytomegalovirus or RSV, helminths and protozoa.\n"
       },
       {
         "options": [
@@ -172299,7 +172299,7 @@
         ]
       },
       {
-        "text": "\nTrap: Pneumocystis and cytomegalovirus reflect T-cell immunodeficiency, whereas neutropenia favors pyogenic bacteria and molds."
+        "text": "\nReference · Hazzard 8e, Ch. 105, p. 1681."
       }
     ],
     "content_changed": true
@@ -175803,19 +175803,19 @@
     "id": "mcq-56e863b7db74859b149e6b11",
     "sourceIndex": 2058,
     "kind": "practice",
-    "q": "An 84-year-old man with diabetes, hypertension, and mild cognitive impairment (MMSE 22) presents after 3 days of productive cough, fever, and delirium. He lives at home with his wife, has had no recent hospitalizations or antibiotic courses, and influenza is not circulating locally. Temperature is 38.8°C, BP 95/60 mmHg, pulse 110/min, respiratory rate 28/min, and oxygen saturation 88% on room air. Chest radiography shows right lower-lobe consolidation; WBC is 16.2, creatinine 2.1 mg/dL (baseline 1.2), and glucose 340 mg/dL. Oxygenation and hemodynamic support are being addressed. Which initial empiric antimicrobial regimen accords with Hazzard while microbiology results are pending?",
+    "q": "An 84-year-old man living at home with his wife presents with 3 days of productive cough, fever and delirium. He has had no recent hospitalization or antibiotics, and influenza is not circulating. BP is 95/60 mmHg, respiratory rate 28/min and oxygen saturation 88%; chest radiography shows right lower-lobe consolidation. Which empiric regimen should be started while cultures are pending?",
     "o": [
-      "Intravenous piperacillin-tazobactam plus intravenous tobramycin",
-      "Intravenous ceftriaxone plus intravenous azithromycin",
-      "Intravenous linezolid plus intravenous clindamycin",
-      "Intravenous vancomycin plus oral oseltamivir"
+      "IV piperacillin–tazobactam plus IV tobramycin",
+      "IV ceftriaxone plus IV azithromycin",
+      "IV linezolid plus IV clindamycin",
+      "IV vancomycin plus oral oseltamivir"
     ],
     "c": 1,
     "accepted": [
       1
     ],
     "t": "Hazzard",
-    "explanation": "**Inpatient pneumonia without MRSA or Pseudomonas risk requires ceftriaxone plus azithromycin.** Early empiric antibiotics shorten hospital stay and reduce mortality in hospitalized older adults. Without prior hospitalization, recent antibiotics, or circulating influenza, expanded coverage is unnecessary.\n\n**A. Piperacillin-tazobactam plus tobramycin.** Antipseudomonal therapy lacks indication without Pseudomonas risks and misses atypical pathogens such as Legionella.\n**B. Ceftriaxone plus azithromycin.** Ceftriaxone plus azithromycin covers S (pp. 1688–1689). pneumoniae, H. influenzae, and atypical pathogens like Legionella (pp. 1688–1689).\n**C. Linezolid plus clindamycin.** Linezolid and clindamycin miss gram-negative and atypical pathogens and lack MRSA risk justification here.\n**D. Vancomycin plus oral oseltamivir.** Vancomycin and oseltamivir lack routine pneumococcal and atypical coverage without MRSA risk or circulating influenza.\n\nTrap: Severe pneumonia alone never justifies anti-MRSA or antipseudomonal coverage without risk factors.",
+    "explanation": "**For severe community-acquired pneumonia in an older adult without frailty, the regimen is ceftriaxone, cefotaxime, ceftaroline or ertapenem plus azithromycin or a fluoroquinolone, adding linezolid or vancomycin only for S aureus risk factors, an antipseudomonal beta-lactam only for Pseudomonas risk factors, and oseltamivir only if influenza is epidemic.** The first dose should be given as soon as possible, and combination therapy with a beta-lactam and a macrolide is indicated when ICU criteria are met.\n\n**A. Piperacillin–tazobactam plus tobramycin.** This is directed therapy for Pseudomonas aeruginosa; he has no Pseudomonas risk factors.\n**B. Ceftriaxone plus azithromycin.** A beta-lactam plus a macrolide is the severe-pneumonia regimen without added risk factors.\n**C. Linezolid plus clindamycin.** Linezolid is added only for S aureus risk factors, and this pair lacks the beta-lactam–macrolide backbone.\n**D. Vancomycin plus oseltamivir.** Vancomycin is for S aureus risk and oseltamivir for epidemic influenza; neither applies.\n\nTrap: Severity alone does not call for anti-MRSA or antipseudomonal cover without the corresponding risk factors.\n\nReference · Hazzard 8e, Ch. 105, pp. 1688–1689, Tables 105-8 and 105-9.",
     "ref": "Hazzard Ch 105 — BACTERIAL PNEUMONIA AND TUBERCULOSIS",
     "images": [],
     "topic": 27,
@@ -175825,46 +175825,46 @@
     "sourceType": "Hazzard practice",
     "topics": [],
     "sourceChecked": {
-      "release": "v369",
-      "route": "round5-audit",
-      "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed.",
-      "locator": "pp. 1688–1689, Tables 105-8 to 105-10",
+      "release": "v670",
+      "route": "fix70d-book-check",
+      "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 105",
+      "locator": "pp. 1688–1689, Tables 105-8, 105-9",
       "outcome": "VERIFIED",
-      "changedAt": "2026-11-30T07:00:00+00:00"
+      "changedAt": "2026-12-12T23:45:00+02:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Piperacillin-tazobactam plus tobramycin.** Antipseudomonal therapy lacks indication without Pseudomonas risks and misses atypical pathogens such as Legionella."
+          "body": ". Piperacillin–tazobactam plus tobramycin.** This is directed therapy for Pseudomonas aeruginosa; he has no Pseudomonas risk factors."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Ceftriaxone plus azithromycin.** Ceftriaxone plus azithromycin covers S (pp. 1688–1689). pneumoniae, H. influenzae, and atypical pathogens like Legionella (pp. 1688–1689)."
+          "body": ". Ceftriaxone plus azithromycin.** A beta-lactam plus a macrolide is the severe-pneumonia regimen without added risk factors."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Linezolid plus clindamycin.** Linezolid and clindamycin miss gram-negative and atypical pathogens and lack MRSA risk justification here."
+          "body": ". Linezolid plus clindamycin.** Linezolid is added only for S aureus risk factors, and this pair lacks the beta-lactam–macrolide backbone."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Vancomycin plus oral oseltamivir.** Vancomycin and oseltamivir lack routine pneumococcal and atypical coverage without MRSA risk or circulating influenza."
+          "body": ". Vancomycin plus oseltamivir.** Vancomycin is for S aureus risk and oseltamivir for epidemic influenza; neither applies."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Inpatient pneumonia without MRSA or Pseudomonas risk requires ceftriaxone plus azithromycin.** Early empiric antibiotics shorten hospital stay and reduce mortality in hospitalized older adults. Without prior hospitalization, recent antibiotics, or circulating influenza, expanded coverage is unnecessary.\n"
+        "text": "**For severe community-acquired pneumonia in an older adult without frailty, the regimen is ceftriaxone, cefotaxime, ceftaroline or ertapenem plus azithromycin or a fluoroquinolone, adding linezolid or vancomycin only for S aureus risk factors, an antipseudomonal beta-lactam only for Pseudomonas risk factors, and oseltamivir only if influenza is epidemic.** The first dose should be given as soon as possible, and combination therapy with a beta-lactam and a macrolide is indicated when ICU criteria are met.\n"
       },
       {
         "options": [
@@ -175887,7 +175887,7 @@
         ]
       },
       {
-        "text": "\nTrap: Severe pneumonia alone never justifies anti-MRSA or antipseudomonal coverage without risk factors."
+        "text": "\nTrap: Severity alone does not call for anti-MRSA or antipseudomonal cover without the corresponding risk factors.\n\nReference · Hazzard 8e, Ch. 105, pp. 1688–1689, Tables 105-8 and 105-9."
       }
     ],
     "content_changed": true
@@ -176265,19 +176265,19 @@
     "id": "mcq-c8ac05492eb019648c556a92",
     "sourceIndex": 2063,
     "kind": "practice",
-    "q": "A 77-year-old woman is hospitalized with community-acquired pneumonia and is receiving ceftriaxone. Legionella infection cannot be excluded, and she has no contraindication to a macrolide. Which antibiotic plan agrees with Hazzard while investigations continue?",
+    "q": "A 77-year-old woman hospitalized with community-acquired pneumonia is receiving ceftriaxone. Legionella infection has not been ruled out, and she can take a macrolide. Which antibiotic plan is appropriate while investigations continue?",
     "o": [
-      "Add azithromycin as a single 500 mg dose alongside ceftriaxone.",
-      "Use amoxicillin-clavulanate instead of combining a beta-lactam antibiotic with azithromycin.",
-      "Withhold ceftriaxone temporarily while waiting for identification of the pathogen.",
-      "Add azithromycin 500 mg daily while continuing treatment with ceftriaxone."
+      "Add a single 500 mg dose of azithromycin to ceftriaxone",
+      "Replace both drugs with amoxicillin–clavulanate alone",
+      "Stop ceftriaxone until the pathogen is identified",
+      "Add azithromycin 500 mg daily and continue ceftriaxone"
     ],
     "c": 3,
     "accepted": [
       3
     ],
     "t": "Hazzard",
-    "explanation": "**Add daily azithromycin 500 mg to ceftriaxone whenever Legionella has not been excluded.** Legionella is intrinsically resistant to all beta-lactams and requires a macrolide, fluoroquinolone, or tetracycline. Treatment for Legionella pneumonia extends beyond the usual 5 to 7 days.\n\n**A. Single 500 mg azithromycin dose.** Legionella pneumonia requires daily azithromycin 500 mg rather than a single 500 mg dose. Inpatients receive intravenous therapy for at least two days before completing 7 to 10 days orally.\n**B. Switch to amoxicillin-clavulanate alone.** Replacing ceftriaxone with amoxicillin-clavulanate still leaves Legionella uncovered because beta-lactams lack atypical activity.\n**C. Withhold ceftriaxone awaiting culture.** Withholding ceftriaxone delays pneumococcal therapy and increases hospital stay and mortality. Causative organisms often remain unidentified, making prompt empiric dual coverage essential.\n**D. Add daily azithromycin to ceftriaxone.** Continuing ceftriaxone covers Streptococcus pneumoniae while adding daily azithromycin 500 mg covers Legionella (pp. 1688–1689).\n\nTrap: Negative urinary antigen testing only detects Legionella serogroup 1 and never excludes infection.",
+    "explanation": "**If infection due to Legionella cannot be ruled out, a macrolide or a respiratory quinolone should be given with a beta-lactam.** Azithromycin is dosed at 500 mg every 24 h, and the beta-lactam stays so that the usual pathogens remain covered from the first dose.\n\n**A. Single azithromycin dose.** Azithromycin is given as 500 mg every 24 h; a single dose is not a course of treatment.\n**B. Amoxicillin–clavulanate alone.** A beta-lactam alone leaves possible Legionella uncovered; it needs a macrolide or quinolone added.\n**C. Stop ceftriaxone.** The first dose should be given as soon as possible, because a shorter interval to effective therapy lowers hospital stay and mortality.\n**D. Daily azithromycin with ceftriaxone.** A beta-lactam plus a macrolide covers the usual pathogens and Legionella.\n\nTrap: A negative urinary antigen test does not rule out Legionella: it detects only L pneumophila serogroup I.\n\nReference · Hazzard 8e, Ch. 105, pp. 1685, 1688–1689, Tables 105-8 and 105-11.",
     "ref": "Hazzard Ch 105 — BACTERIAL PNEUMONIA AND TUBERCULOSIS",
     "images": [],
     "topic": 27,
@@ -176287,46 +176287,46 @@
     "sourceType": "Hazzard practice",
     "topics": [],
     "sourceChecked": {
-      "release": "v369",
-      "route": "round5-audit",
-      "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed.",
-      "locator": "pp. 1688–1689, Tables 105-8 and 105-11",
+      "release": "v670",
+      "route": "fix70d-book-check",
+      "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 105",
+      "locator": "pp. 1685, 1688–1689, Tables 105-8, 105-11",
       "outcome": "VERIFIED",
-      "changedAt": "2026-11-30T07:00:00+00:00"
+      "changedAt": "2026-12-12T23:45:00+02:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Single 500 mg azithromycin dose.** Legionella pneumonia requires daily azithromycin 500 mg rather than a single 500 mg dose. Inpatients receive intravenous therapy for at least two days before completing 7 to 10 days orally."
+          "body": ". Single azithromycin dose.** Azithromycin is given as 500 mg every 24 h; a single dose is not a course of treatment."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Switch to amoxicillin-clavulanate alone.** Replacing ceftriaxone with amoxicillin-clavulanate still leaves Legionella uncovered because beta-lactams lack atypical activity."
+          "body": ". Amoxicillin–clavulanate alone.** A beta-lactam alone leaves possible Legionella uncovered; it needs a macrolide or quinolone added."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Withhold ceftriaxone awaiting culture.** Withholding ceftriaxone delays pneumococcal therapy and increases hospital stay and mortality. Causative organisms often remain unidentified, making prompt empiric dual coverage essential."
+          "body": ". Stop ceftriaxone.** The first dose should be given as soon as possible, because a shorter interval to effective therapy lowers hospital stay and mortality."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Add daily azithromycin to ceftriaxone.** Continuing ceftriaxone covers Streptococcus pneumoniae while adding daily azithromycin 500 mg covers Legionella (pp. 1688–1689)."
+          "body": ". Daily azithromycin with ceftriaxone.** A beta-lactam plus a macrolide covers the usual pathogens and Legionella."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Add daily azithromycin 500 mg to ceftriaxone whenever Legionella has not been excluded.** Legionella is intrinsically resistant to all beta-lactams and requires a macrolide, fluoroquinolone, or tetracycline. Treatment for Legionella pneumonia extends beyond the usual 5 to 7 days.\n"
+        "text": "**If infection due to Legionella cannot be ruled out, a macrolide or a respiratory quinolone should be given with a beta-lactam.** Azithromycin is dosed at 500 mg every 24 h, and the beta-lactam stays so that the usual pathogens remain covered from the first dose.\n"
       },
       {
         "options": [
@@ -176349,9 +176349,10 @@
         ]
       },
       {
-        "text": "\nTrap: Negative urinary antigen testing only detects Legionella serogroup 1 and never excludes infection."
+        "text": "\nTrap: A negative urinary antigen test does not rule out Legionella: it detects only L pneumophila serogroup I.\n\nReference · Hazzard 8e, Ch. 105, pp. 1685, 1688–1689, Tables 105-8 and 105-11."
       }
-    ]
+    ],
+    "content_changed": true
   },
   {
     "id": "mcq-c2c8a32c3fc69de1efe77d40",
@@ -266490,19 +266491,19 @@
     "id": "mcq-dc159d6b533cb3b7f545a983",
     "sourceIndex": 4883,
     "kind": "practice",
-    "q": "An older adult presents with pneumonia before a causative organism has been identified. According to Hazzard, which age-related etiologic pattern should guide initial empiric antibiotic coverage?",
+    "q": "An 81-year-old woman presents with community-acquired pneumonia, and no organism has been identified. Which age-related pattern of causes should guide initial empiric coverage?",
     "o": [
-      "Atypical pathogens become more frequent while H influenzae and gram-negative bacilli decline",
-      "Respiratory viruses surpass S pneumoniae as the single most common etiologic agent",
-      "S pneumoniae remains most common while H influenzae and gram-negative bacilli increase",
-      "Pseudomonas aeruginosa and MRSA replace S pneumoniae as the predominant causes"
+      "Atypical pathogens become more frequent, while H influenzae and gram-negative bacilli decline",
+      "Respiratory viruses overtake S pneumoniae as the most common single cause",
+      "S pneumoniae remains most common, while H influenzae and gram-negative bacilli increase",
+      "Pseudomonas aeruginosa and MRSA replace S pneumoniae as the main causes"
     ],
     "c": 2,
     "accepted": [
       2
     ],
     "t": "Hazzard",
-    "explanation": "**Streptococcus pneumoniae remains most common in older adults while Haemophilus and gram-negatives increase.** Atypical pathogens like Mycoplasma and Chlamydophila decline with age, whereas Enterobacteriaceae rise. Empiric therapy must always cover pneumococcus because the causative pathogen is rarely confirmed at diagnosis.\n\n**A. More atypicals, fewer gram-negatives.** Aging reverses that pattern, with atypical organisms declining and gram-negative bacilli increasing.\n**B. Viruses surpass S pneumoniae.** Viruses cause 12% to 18% of pneumonias, far fewer than Streptococcus pneumoniae. Positive viral PCR results also occur in 20% to 30% of healthy adults.\n**C. S pneumoniae leads; gram-negatives rise.** Pneumococcus remains the leading pathogen, while Haemophilus influenzae and gram-negative bacilli increase (pp. 1681, 1683). Initial empiric antibiotics must cover pneumococcus while accounting for rising gram-negative risk.\n**D. Pseudomonas and MRSA predominate.** Pseudomonas causes only 1% to 2% of older adult pneumonias rather than predominating.\n\nTrap: Gram-negatives increase with age, yet Streptococcus pneumoniae remains the leading pneumonia pathogen.",
+    "explanation": "**In older adults, Streptococcus pneumoniae remains the most common agent (20%–65%) and should always be covered when initial antibiotics are chosen; with increasing age, atypical organisms become less frequent and H influenzae and gram-negative bacilli relatively more frequent.** The causative pathogen is usually unknown at diagnosis and often never established, so initial treatment is empirical.\n\n**A. More atypicals, fewer gram-negatives.** Reversed: atypicals decline with age and gram-negative bacilli increase.\n**B. Viruses overtake S pneumoniae.** Viruses are involved in only 12%–18% of cases.\n**C. S pneumoniae first, gram-negatives rising.** This is the age-related pattern that empiric therapy must cover.\n**D. Pseudomonas and MRSA predominate.** Pseudomonas causes only 1%–2% of pneumonia in older adults.\n\nReference · Hazzard 8e, Ch. 105, pp. 1681, 1683.",
     "ref": "Hazzard 8e Ch 105 - p1681",
     "images": [],
     "topic": 27,
@@ -266513,46 +266514,46 @@
     "source": "drill",
     "drillNumber": 1,
     "sourceChecked": {
-      "release": "v369",
-      "route": "round5-audit",
-      "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed.",
+      "release": "v670",
+      "route": "fix70d-book-check",
+      "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 105",
       "locator": "pp. 1681, 1683",
       "outcome": "VERIFIED",
-      "changedAt": "2026-11-30T07:00:00+00:00"
+      "changedAt": "2026-12-12T23:45:00+02:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". More atypicals, fewer gram-negatives.** Aging reverses that pattern, with atypical organisms declining and gram-negative bacilli increasing."
+          "body": ". More atypicals, fewer gram-negatives.** Reversed: atypicals decline with age and gram-negative bacilli increase."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Viruses surpass S pneumoniae.** Viruses cause 12% to 18% of pneumonias, far fewer than Streptococcus pneumoniae. Positive viral PCR results also occur in 20% to 30% of healthy adults."
+          "body": ". Viruses overtake S pneumoniae.** Viruses are involved in only 12%–18% of cases."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". S pneumoniae leads; gram-negatives rise.** Pneumococcus remains the leading pathogen, while Haemophilus influenzae and gram-negative bacilli increase (pp. 1681, 1683). Initial empiric antibiotics must cover pneumococcus while accounting for rising gram-negative risk."
+          "body": ". S pneumoniae first, gram-negatives rising.** This is the age-related pattern that empiric therapy must cover."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Pseudomonas and MRSA predominate.** Pseudomonas causes only 1% to 2% of older adult pneumonias rather than predominating."
+          "body": ". Pseudomonas and MRSA predominate.** Pseudomonas causes only 1%–2% of pneumonia in older adults."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Streptococcus pneumoniae remains most common in older adults while Haemophilus and gram-negatives increase.** Atypical pathogens like Mycoplasma and Chlamydophila decline with age, whereas Enterobacteriaceae rise. Empiric therapy must always cover pneumococcus because the causative pathogen is rarely confirmed at diagnosis.\n"
+        "text": "**In older adults, Streptococcus pneumoniae remains the most common agent (20%–65%) and should always be covered when initial antibiotics are chosen; with increasing age, atypical organisms become less frequent and H influenzae and gram-negative bacilli relatively more frequent.** The causative pathogen is usually unknown at diagnosis and often never established, so initial treatment is empirical.\n"
       },
       {
         "options": [
@@ -266575,7 +266576,7 @@
         ]
       },
       {
-        "text": "\nTrap: Gram-negatives increase with age, yet Streptococcus pneumoniae remains the leading pneumonia pathogen."
+        "text": "\nReference · Hazzard 8e, Ch. 105, pp. 1681, 1683."
       }
     ],
     "content_changed": true
@@ -266584,19 +266585,19 @@
     "id": "mcq-a9c76ae88b71901e2543a753",
     "sourceIndex": 4884,
     "kind": "practice",
-    "q": "What is the lowest serum lactate level that Hazzard identifies as a predictor of 30-day mortality in older adults with pneumonia?",
+    "q": "An 82-year-old man is admitted with pneumonia. Which laboratory result is a predictor of 30-day mortality in older adults with pneumonia?",
     "o": [
-      "At least 0.5 mmol/L.",
-      "At least 1 mmol/L.",
-      "At least 4 mmol/L.",
-      "At least 2 mmol/L."
+      "A markedly raised C-reactive protein",
+      "A high white blood cell count",
+      "A serum lactate of 2 mmol/L or more",
+      "Gram-positive cocci on sputum Gram stain"
     ],
-    "c": 3,
+    "c": 2,
     "accepted": [
-      3
+      2
     ],
     "t": "Hazzard",
-    "explanation": "Because immunosenescence blunts acute-phase responses in older adults with pneumonia, routine markers such as C-reactive protein and white blood cell counts are unreliable for judging illness severity and may underestimate risk. **A serum lactate concentration of 2 mmol/L or higher (≥2 mmol/L) is the lowest threshold identified as a predictor of 30-day mortality in older adults with pneumonia.** Hazzard cites serum lactate ≥2 mmol/L as a predictor of 30-day mortality (and >3 mmol/L as a minor ICU criterion for severe pneumonia).\n\n**A. At least 0.5 mmol/L.** A serum lactate of 0.5 mmol/L is a normal physiologic value well below 2 mmol/L and does not predict 30-day pneumonia mortality.\n**B. At least 1 mmol/L.** A lactate of 1 mmol/L still falls below 2 mmol/L and does not reach the mortality-predictive threshold.\n**C. At least 4 mmol/L.** Serum lactate above 4 mmol/L identifies high-risk severe hypoperfusion or shock rather than the lowest threshold that predicts 30-day mortality.\n**D. At least 2 mmol/L.** Serum lactate ≥2 mmol/L is the threshold cited in Hazzard as a predictor of 30-day mortality in older adults with pneumonia.\n\nTrap: Choosing 4 mmol/L—the severe-sepsis/high-risk cutoff—instead of 2 mmol/L, which is the lowest threshold that already predicts 30-day mortality.\n\nReference · Hazzard 8e, Ch. 105, p. 1685",
+    "explanation": "**A serum lactate greater than or equal to 2 mmol/L is a predictor of 30-day mortality in older adults with pneumonia.** C-reactive protein and white cell count are not helpful for assessing severity, because the inflammatory response may be impaired by immune senescence and underestimate the severity of the process.\n\n**A. Raised C-reactive protein.** CRP is not helpful for judging severity in older adults with pneumonia.\n**B. High white cell count.** The white cell count is not helpful either, for the same reason.\n**C. Lactate of 2 mmol/L or more.** This is the cited predictor of 30-day mortality.\n**D. Gram-positive cocci on Gram stain.** The Gram stain guides the choice of antibiotic, not the mortality risk.\n\nReference · Hazzard 8e, Ch. 105, p. 1685.",
     "ref": "Hazzard 8e Ch 105 - p1685",
     "images": [],
     "topic": 27,
@@ -266611,34 +266612,34 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". At least 0.5 mmol/L.** A serum lactate of 0.5 mmol/L is a normal physiologic value well below 2 mmol/L and does not predict 30-day pneumonia mortality."
+          "body": ". Raised C-reactive protein.** CRP is not helpful for judging severity in older adults with pneumonia."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". At least 1 mmol/L.** A lactate of 1 mmol/L still falls below 2 mmol/L and does not reach the mortality-predictive threshold."
+          "body": ". High white cell count.** The white cell count is not helpful either, for the same reason."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". At least 4 mmol/L.** Serum lactate above 4 mmol/L identifies high-risk severe hypoperfusion or shock rather than the lowest threshold that predicts 30-day mortality."
+          "body": ". Lactate of 2 mmol/L or more.** This is the cited predictor of 30-day mortality."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". At least 2 mmol/L.** Serum lactate ≥2 mmol/L is the threshold cited in Hazzard as a predictor of 30-day mortality in older adults with pneumonia."
+          "body": ". Gram-positive cocci on Gram stain.** The Gram stain guides the choice of antibiotic, not the mortality risk."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "Because immunosenescence blunts acute-phase responses in older adults with pneumonia, routine markers such as C-reactive protein and white blood cell counts are unreliable for judging illness severity and may underestimate risk. **A serum lactate concentration of 2 mmol/L or higher (≥2 mmol/L) is the lowest threshold identified as a predictor of 30-day mortality in older adults with pneumonia.** Hazzard cites serum lactate ≥2 mmol/L as a predictor of 30-day mortality (and >3 mmol/L as a minor ICU criterion for severe pneumonia).\n"
+        "text": "**A serum lactate greater than or equal to 2 mmol/L is a predictor of 30-day mortality in older adults with pneumonia.** C-reactive protein and white cell count are not helpful for assessing severity, because the inflammatory response may be impaired by immune senescence and underestimate the severity of the process.\n"
       },
       {
         "options": [
@@ -266661,36 +266662,36 @@
         ]
       },
       {
-        "text": "\nTrap: Choosing 4 mmol/L—the severe-sepsis/high-risk cutoff—instead of 2 mmol/L, which is the lowest threshold that already predicts 30-day mortality.\n\nReference · Hazzard 8e, Ch. 105, p. 1685"
+        "text": "\nReference · Hazzard 8e, Ch. 105, p. 1685."
       }
     ],
     "content_changed": true,
     "sourceChecked": {
-      "release": "v369",
-      "route": "round5-audit",
-      "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed.",
+      "release": "v670",
+      "route": "fix70d-book-check",
+      "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 105",
       "locator": "p. 1685",
       "outcome": "VERIFIED",
-      "changedAt": "2026-11-30T07:00:00+00:00"
+      "changedAt": "2026-12-12T23:45:00+02:00"
     }
   },
   {
     "id": "mcq-03e28da92e27e549e85f18d3",
     "sourceIndex": 4885,
     "kind": "practice",
-    "q": "Why should a fluoroquinolone be avoided for presumed community-acquired pneumonia when tuberculosis is suspected?",
+    "q": "A 79-year-old man with presumed community-acquired pneumonia has weight loss and an upper-lobe infiltrate, and pulmonary tuberculosis is suspected. Why should a fluoroquinolone be avoided as empiric therapy?",
     "o": [
-      "It produces false-positive tuberculin skin test and IGRA results",
-      "It causes hepatotoxicity that precludes later first-line therapy",
-      "Its tuberculostatic activity leads to a delayed diagnosis",
-      "It triggers hypersensitivity reactions and cavitary lung rupture"
+      "It can make later first-line drugs unusable through liver injury",
+      "Its tuberculostatic activity can delay the diagnosis",
+      "It has no activity against M tuberculosis at all",
+      "It is reserved as a first-line drug for susceptible TB"
     ],
-    "c": 2,
+    "c": 1,
     "accepted": [
-      2
+      1
     ],
     "t": "Hazzard",
-    "explanation": "**Avoid fluoroquinolones when pulmonary tuberculosis is suspected because tuberculostatic activity delays diagnosis.** Empiric fluoroquinolone therapy for misdiagnosed pneumonia lengthens time to tuberculosis treatment and promotes resistance. Preserving fluoroquinolone susceptibility is also critical for multidrug-resistant tuberculosis regimens.\n\n**A. False-positive skin test and IGRA.** Fluoroquinolone exposure does not cause false-positive tuberculin skin tests or IGRA results.\n**B. Hepatotoxicity precludes first-line drugs.** First-line tuberculosis hepatotoxicity comes from isoniazid, rifampin, and pyrazinamide rather than fluoroquinolones.\n**C. Tuberculostatic activity delays diagnosis.** Fluoroquinolones suppress Mycobacterium tuberculosis temporarily, masking symptoms and delaying accurate diagnosis (pp. 1689, 1693–1694, 1696).\n**D. Hypersensitivity and cavity rupture.** Acute hypersensitivity lung injury follows rapid bacillary spread or cavity rupture, not fluoroquinolones.\n\nTrap: Temporary symptom improvement on a fluoroquinolone masks active tuberculosis rather than curing it.",
+    "explanation": "**In suspected pulmonary tuberculosis, quinolones should not be prescribed because of their tuberculostatic activity and the possibility of delaying the diagnosis of pulmonary tuberculosis.** Fluoroquinolones are second-line agents in drug-resistant tuberculosis.\n\n**A. Hepatotoxicity.** Among the first-line drugs, hepatotoxicity comes from isoniazid, rifampin and pyrazinamide; levofloxacin and moxifloxacin are options when a regimen without hepatotoxic agents is needed.\n**B. Tuberculostatic activity delays diagnosis.** Partial suppression of the mycobacteria can mask tuberculosis and delay its diagnosis.\n**C. No activity against M tuberculosis.** Fluoroquinolones are active antituberculous agents used in drug-resistant tuberculosis.\n**D. First-line drug.** The first-line drugs are isoniazid, rifampin, pyrazinamide and ethambutol; fluoroquinolones are alternatives for resistance or intolerance.\n\nReference · Hazzard 8e, Ch. 105, pp. 1689, 1694, 1696.",
     "ref": "Hazzard 8e Ch 105 - p1689",
     "images": [],
     "topic": 27,
@@ -266701,12 +266702,12 @@
     "source": "drill",
     "drillNumber": 11,
     "sourceChecked": {
-      "release": "v369",
-      "route": "round5-audit",
-      "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed.",
-      "locator": "pp. 1689, 1693–1694, 1696",
+      "release": "v670",
+      "route": "fix70d-book-check",
+      "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 105",
+      "locator": "pp. 1689, 1694, 1696",
       "outcome": "VERIFIED",
-      "changedAt": "2026-11-30T07:00:00+00:00"
+      "changedAt": "2026-12-12T23:45:00+02:00"
     },
     "content_changed": true,
     "optionRationales": [
@@ -266714,34 +266715,34 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". False-positive skin test and IGRA.** Fluoroquinolone exposure does not cause false-positive tuberculin skin tests or IGRA results."
+          "body": ". Hepatotoxicity.** Among the first-line drugs, hepatotoxicity comes from isoniazid, rifampin and pyrazinamide; levofloxacin and moxifloxacin are options when a regimen without hepatotoxic agents is needed."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Hepatotoxicity precludes first-line drugs.** First-line tuberculosis hepatotoxicity comes from isoniazid, rifampin, and pyrazinamide rather than fluoroquinolones."
+          "body": ". Tuberculostatic activity delays diagnosis.** Partial suppression of the mycobacteria can mask tuberculosis and delay its diagnosis."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Tuberculostatic activity delays diagnosis.** Fluoroquinolones suppress Mycobacterium tuberculosis temporarily, masking symptoms and delaying accurate diagnosis (pp. 1689, 1693–1694, 1696)."
+          "body": ". No activity against M tuberculosis.** Fluoroquinolones are active antituberculous agents used in drug-resistant tuberculosis."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Hypersensitivity and cavity rupture.** Acute hypersensitivity lung injury follows rapid bacillary spread or cavity rupture, not fluoroquinolones."
+          "body": ". First-line drug.** The first-line drugs are isoniazid, rifampin, pyrazinamide and ethambutol; fluoroquinolones are alternatives for resistance or intolerance."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Avoid fluoroquinolones when pulmonary tuberculosis is suspected because tuberculostatic activity delays diagnosis.** Empiric fluoroquinolone therapy for misdiagnosed pneumonia lengthens time to tuberculosis treatment and promotes resistance. Preserving fluoroquinolone susceptibility is also critical for multidrug-resistant tuberculosis regimens.\n"
+        "text": "**In suspected pulmonary tuberculosis, quinolones should not be prescribed because of their tuberculostatic activity and the possibility of delaying the diagnosis of pulmonary tuberculosis.** Fluoroquinolones are second-line agents in drug-resistant tuberculosis.\n"
       },
       {
         "options": [
@@ -266764,7 +266765,7 @@
         ]
       },
       {
-        "text": "\nTrap: Temporary symptom improvement on a fluoroquinolone masks active tuberculosis rather than curing it."
+        "text": "\nReference · Hazzard 8e, Ch. 105, pp. 1689, 1694, 1696."
       }
     ]
   },
@@ -335434,13 +335435,12 @@
     "id": "pq-1921265f81b348d8",
     "sourceIndex": 6176,
     "kind": "practice",
-    "q": "A 48-year-old woman with a history of cigarette smoking presents with 3 days of fever and a nonproductive cough with worsening shortness of breath. She is found to be hypoxic with an oxygen saturation of 85% on room air. Imaging is shown in Figure III-43, and urine antigen test for *Legionella* is positive. All of the following are likely to be effective antibiotics EXCEPT:\n\n**FIGURE III-43**",
+    "q": "A 48-year-old woman who smokes has 3 days of fever, nonproductive cough and worsening breathlessness, with an oxygen saturation of 85% on room air. Her chest radiograph is shown in Figure III-43, and the urinary Legionella antigen test is positive. Which antibiotic is not effective treatment?\n\n**FIGURE III-43**",
     "o": [
       "Azithromycin",
       "Ceftriaxone",
       "Levofloxacin",
-      "Doxycycline",
-      "Trimethoprim-sulfamethoxazole"
+      "Doxycycline"
     ],
     "c": 1,
     "accepted": [
@@ -335450,7 +335450,7 @@
     "source": "harrison-rq",
     "sourceLine": "Harrison 22e review question · Harrison ch. 164, Legionella Infections",
     "ref": "Harrison 22e review question · Harrison ch. 164, Legionella Infections",
-    "explanation": "**The answer is B.** *(Chap. 164)* The chest radiograph shows a right lower lobe consolidation. Mortality from *Legionella* pneumonia varies from 0–11% in treated immunocompetent patients to ~30% if not treated effectively. Because *Legionella* is an intracellular pathogen, antibiotics that concentrate in the intracellular space are most likely to be effective. Macrolides and quinolones are antibiotics of choice and are effective as monotherapy. Secondary agents, such as rifampin, doxycycline, minocycline, and, less frequently, trimethoprim-sulfamethoxazole, have also been used, with mixed responses. Tigecycline, a third-generation glycylcycline related to tetracyclines, has been used for treatment of patients with significant antibiotic allergies. The novel aminomethylcycline antibiotic omadacycline appears to be efficacious in vitro, but its clinical efficacy has not been studied to date, and it is not currently recommended for routine use. Although data are limited, combination therapy does not appear to improve outcomes. Aztreonam, most β-lactams, and cephalosporins (including ceftriaxone) cannot be considered effective therapy for *Legionella* pneumonia.",
+    "explanation": "**Treatment of Legionella pneumonia uses antibiotics that target intracellular pathogens: macrolides (azithromycin preferred) and fluoroquinolones are first line, and doxycycline, minocycline, rifampin and, less often, trimethoprim–sulfamethoxazole are secondary agents.** A cephalosporin such as ceftriaxone is not among the agents for Legionella.\n\n**A. Azithromycin.** A first-line macrolide and the preferred one, being easier to tolerate with fewer drug interactions.\n**B. Ceftriaxone.** It is not an anti-Legionella agent; when Legionella is possible, a macrolide or quinolone is added to a beta-lactam.\n**C. Levofloxacin.** Fluoroquinolones are first-line, potent agents against Legionella.\n**D. Doxycycline.** A secondary agent that has been used, with mixed responses.\n\nReference · Harrison 22e, Ch. 164, p. 1275, Table 164-3.",
     "images": [
       "data/mcq/images/8ebcf5d554553da1f26a.jpg"
     ],
@@ -335463,7 +335463,74 @@
     "harrisonChapters": [
       164
     ],
-    "harrisonChapter": 164
+    "harrisonChapter": 164,
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Azithromycin.** A first-line macrolide and the preferred one, being easier to tolerate with fewer drug interactions."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Ceftriaxone.** It is not an anti-Legionella agent; when Legionella is possible, a macrolide or quinolone is added to a beta-lactam."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Levofloxacin.** Fluoroquinolones are first-line, potent agents against Legionella."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Doxycycline.** A secondary agent that has been used, with mixed responses."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**Treatment of Legionella pneumonia uses antibiotics that target intracellular pathogens: macrolides (azithromycin preferred) and fluoroquinolones are first line, and doxycycline, minocycline, rifampin and, less often, trimethoprim–sulfamethoxazole are secondary agents.** A cephalosporin such as ceftriaxone is not among the agents for Legionella.\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nReference · Harrison 22e, Ch. 164, p. 1275, Table 164-3."
+      }
+    ],
+    "sourceChecked": {
+      "release": "v670",
+      "route": "fix70d-book-check",
+      "source": "Harrison's Principles of Internal Medicine, 22nd ed., Ch. 164",
+      "locator": "p. 1275, Table 164-3",
+      "outcome": "VERIFIED",
+      "changedAt": "2026-12-12T23:45:00+02:00"
+    },
+    "content_changed": true
   },
   {
     "id": "pq-b855ad0a2eb1480b",
@@ -336406,13 +336473,12 @@
     "id": "pq-b2a7be63f2177775",
     "sourceIndex": 6205,
     "kind": "practice",
-    "q": "All of the following statements regarding interferon-γ release assays (IGRAs) for the diagnosis of latent tuberculosis are true EXCEPT:",
+    "q": "A 70-year-old man about to start an anti-TNF drug is tested for tuberculosis infection with an interferon-γ release assay (IGRA). Which statement about IGRAs is false?",
     "o": [
-      "IGRAs are more specific than tuberculin skin testing.",
-      "There is no loss in sensitivity for patients with immunocompromising conditions with these assays.",
-      "These assays are preferred for latent tuberculosis testing in low-incidence, high-income settings.",
-      "These assays have less cross-reactivity with bacillus Calmette-Guérin and nontuberculous mycobacteria than tuberculin skin testing.",
-      "These assays measure T-cell release of interferon-γ in response to stimulation with tuberculosis-specific antigens."
+      "They are more specific than the tuberculin skin test",
+      "They keep full sensitivity in immunocompromised patients",
+      "They have largely replaced the skin test in low-incidence, high-income settings",
+      "They measure T-cell interferon-γ release in response to TB-specific antigens"
     ],
     "c": 1,
     "accepted": [
@@ -336422,7 +336488,7 @@
     "source": "harrison-rq",
     "sourceLine": "Harrison 22e review question · Harrison ch. 183, Tuberculosis",
     "ref": "Harrison 22e review question · Harrison ch. 183, Tuberculosis",
-    "explanation": "**The answer is B.** *(Chap. 183)* Two in vitro assays that measure T-cell release of interferon (IFN)-γ in response to stimulation with highly tuberculosis (TB)-specific antigens were introduced in the early 2000s. IFN-γ release assays (IGRAs) have previously been reported to be more specific than the tuberculosis skin test (TST) as a result of less cross-reactivity with bacillus Calmette-Guérin vaccination and sensitization by nontuberculous mycobacteria. Recent studies suggest that IGRAs may not perform well in serial testing (e.g., among health care workers) and that interpretation of results depends on cutoff values used to define positivity. Potential advantages of IGRAs include logistical convenience, the need for fewer patient visits to complete testing, and the avoidance of somewhat subjective measurements (e.g., skin induration). However, IGRAs require that blood be drawn and then delivered to the laboratory in a timely fashion. IGRAs also require that testing be performed by specially trained technicians in a laboratory setting. These requirements pose challenges similar to those faced with the TST, including cold-chain requirements and batch-to-batch variations. Because of higher specificity and greater availability of resources, IGRAs have usually replaced the TST for latent TB infection (LTBI) diagnosis in low-incidence, high-income settings. However, in high-incidence TB and HIV settings and population groups, evidence about the performance and usefulness of IGRAs is still limited, and cost considerations may currently limit wider use. However, for individuals at high risk of progression to active TB (e.g., HIV-infected persons), either test—or, to optimize sensitivity, both tests—may be used. In conclusion, both the TST and IGRAs, although useful as diagnostic aids, are imperfect tests for LTBI: while they can identify latently infected persons, they have low predictive value in identifying individuals with the highest risk of progression toward disease, cannot differentiate between active TB and LTBI, cannot distinguish new infections from reinfections, and display reduced sensitivity in immunocompromised patients.",
+    "explanation": "**IGRAs measure T-cell release of interferon-γ in response to the highly TB-specific antigens ESAT-6 and CFP-10; because of higher specificity they have usually replaced the tuberculin skin test in low-incidence, high-income settings.** Like the skin test, they are imperfect: they cannot separate active TB from infection and show reduced sensitivity in immunocompromised patients.\n\n**A. More specific than the skin test.** True: the skin test can react to nontuberculous mycobacteria and BCG vaccination.\n**B. Full sensitivity when immunocompromised.** False: both IGRAs and the skin test display reduced sensitivity in immunocompromised patients.\n**C. Replaced the skin test in low-incidence settings.** True, because of their higher specificity and the resources available there.\n**D. Interferon-γ release to TB antigens.** True: that is what the assays measure.\n\nReference · Harrison 22e, Ch. 183, p. 1394.",
     "images": [],
     "topic": 27,
     "law": false,
@@ -336433,7 +336499,74 @@
     "harrisonChapters": [
       183
     ],
-    "harrisonChapter": 183
+    "harrisonChapter": 183,
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". More specific than the skin test.** True: the skin test can react to nontuberculous mycobacteria and BCG vaccination."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Full sensitivity when immunocompromised.** False: both IGRAs and the skin test display reduced sensitivity in immunocompromised patients."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Replaced the skin test in low-incidence settings.** True, because of their higher specificity and the resources available there."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Interferon-γ release to TB antigens.** True: that is what the assays measure."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**IGRAs measure T-cell release of interferon-γ in response to the highly TB-specific antigens ESAT-6 and CFP-10; because of higher specificity they have usually replaced the tuberculin skin test in low-incidence, high-income settings.** Like the skin test, they are imperfect: they cannot separate active TB from infection and show reduced sensitivity in immunocompromised patients.\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nReference · Harrison 22e, Ch. 183, p. 1394."
+      }
+    ],
+    "sourceChecked": {
+      "release": "v670",
+      "route": "fix70d-book-check",
+      "source": "Harrison's Principles of Internal Medicine, 22nd ed., Ch. 183",
+      "locator": "p. 1394",
+      "outcome": "VERIFIED",
+      "changedAt": "2026-12-12T23:45:00+02:00"
+    },
+    "content_changed": true
   },
   {
     "id": "pq-d1ac11bd805ebd7d",
@@ -336772,13 +336905,12 @@
     "id": "pq-da3d6a4bf36819b5",
     "sourceIndex": 6216,
     "kind": "practice",
-    "q": "You admit a patient with severe community-acquired pneumonia who requires intubation and mechanical ventilation. She has decreased breath sounds and dullness to percussion halfway up her right lung. Chest x-ray and ultrasound confirm the presence of a large pleural effusion. You perform a diagnostic thoracentesis, but fluid remains. All of the following are indications for complete drainage of the pleural fluid EXCEPT:",
+    "q": "A woman intubated for severe community-acquired pneumonia has a large right pleural effusion, and a diagnostic thoracentesis is performed. Which pleural fluid result, on its own, is not an indication for complete drainage?",
     "o": [
-      "Pleural fluid pH <7",
-      "Pleural fluid glucose <2.2 mmol/L",
-      "Pleural fluid protein >5 g/dL",
-      "Pleural fluid lactate dehydrogenase concentration >1000 units/L",
-      "Bacteria seen or cultured from pleural fluid"
+      "pH below 7.2",
+      "Glucose below 2.2 mmol/L",
+      "Protein above 5 g/dL",
+      "Bacteria seen or cultured"
     ],
     "c": 2,
     "accepted": [
@@ -336788,7 +336920,7 @@
     "source": "harrison-rq",
     "sourceLine": "Harrison 22e review question · Harrison ch. 131, Pneumonia",
     "ref": "Harrison 22e review question · Harrison ch. 131, Pneumonia",
-    "explanation": "**The answer is C.** *(Chap. 131)* Pleural effusion is a known complication of severe community-acquired pneumonia. A significant pleural effusion should be tapped for both diagnostic and therapeutic purposes. If the fluid has a pH of <7, a glucose level of <2.2 mmol/L, and a lactate dehydrogenase concentration of >1000 U/L or if bacteria are seen or cultured, it should be completely drained; a chest tube is often required, and video-assisted thoracoscopy may be needed for late treatment or difficult cases. An elevated pleural fluid protein alone may not require additional intervention.",
+    "explanation": "**A significant pleural effusion in pneumonia should be tapped for diagnostic and therapeutic purposes, and drainage is needed if the fluid has a pH below 7.2, a glucose below 2.2 mmol/L and an LDH above 1000 U/L, or if bacteria are seen or cultured.** A high pleural fluid protein is not among these criteria.\n\n**A. pH below 7.2.** A low pH is one of the drainage criteria.\n**B. Glucose below 2.2 mmol/L.** A low glucose is one of the drainage criteria.\n**C. Protein above 5 g/dL.** Protein is not one of the drainage criteria.\n**D. Bacteria seen or cultured.** Organisms in the fluid call for drainage.\n\nReference · Harrison 22e, Ch. 131, p. 1029.",
     "images": [],
     "topic": 27,
     "law": false,
@@ -336799,7 +336931,74 @@
     "harrisonChapters": [
       131
     ],
-    "harrisonChapter": 131
+    "harrisonChapter": 131,
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". pH below 7.2.** A low pH is one of the drainage criteria."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Glucose below 2.2 mmol/L.** A low glucose is one of the drainage criteria."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Protein above 5 g/dL.** Protein is not one of the drainage criteria."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Bacteria seen or cultured.** Organisms in the fluid call for drainage."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**A significant pleural effusion in pneumonia should be tapped for diagnostic and therapeutic purposes, and drainage is needed if the fluid has a pH below 7.2, a glucose below 2.2 mmol/L and an LDH above 1000 U/L, or if bacteria are seen or cultured.** A high pleural fluid protein is not among these criteria.\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nReference · Harrison 22e, Ch. 131, p. 1029."
+      }
+    ],
+    "sourceChecked": {
+      "release": "v670",
+      "route": "fix70d-book-check",
+      "source": "Harrison's Principles of Internal Medicine, 22nd ed., Ch. 131",
+      "locator": "p. 1029",
+      "outcome": "VERIFIED",
+      "changedAt": "2026-12-12T23:45:00+02:00"
+    },
+    "content_changed": true
   },
   {
     "id": "pq-cdf7282a14339af4",
@@ -337038,23 +337237,22 @@
     "id": "pq-e03fb2547d9087e5",
     "sourceIndex": 6224,
     "kind": "practice",
-    "q": "For how many days should uncomplicated community-acquired pneumonia typically be treated?",
+    "q": "An 80-year-old woman admitted with uncomplicated community-acquired pneumonia is afebrile, eating and hemodynamically stable on day 3. How long should her antibiotic course usually last?",
     "o": [
-      "3 days",
       "5 days",
       "7 days",
       "10 days",
       "14 days"
     ],
-    "c": 1,
+    "c": 0,
     "accepted": [
-      1
+      0
     ],
     "t": "Harrison 22e review question",
     "source": "harrison-rq",
     "sourceLine": "Harrison 22e review question · Harrison ch. 131, Pneumonia",
     "ref": "Harrison 22e review question · Harrison ch. 131, Pneumonia",
-    "explanation": "**The answer is B.** *(Chap. 131)* Patients were previously treated for community-acquired pneumonia (CAP) for 10–14 days, but studies have suggested that a 5-day course is sufficient for otherwise uncomplicated CAP. Longer cases may be required for patients with bacteremia or virulent pathogens such as *Pseudomonas aeruginosa* or methicillin-resistant *Staphylococcus aureus*. Decreased duration of antibiotic therapy leads to decreased antibiotic resistance and decreased likelihood of adverse effects.",
+    "explanation": "**A 5-day course of treatment is usually sufficient for uncomplicated community-acquired pneumonia.** Longer treatment may be required for patients who have not stabilized clinically and for those with bacteremia, metastatic infection, or a more virulent pathogen such as P aeruginosa or MRSA.\n\n**A. 5 days.** This is the usual course for uncomplicated CAP.\n**B. 7 days.** A 7- or 8-day course is the course for ventilator-associated pneumonia, not uncomplicated CAP.\n**C. 10 days.** Longer courses are for bacteremia, metastatic infection or virulent pathogens.\n**D. 14 days.** She has none of the features that justify a long course.\n\nReference · Harrison 22e, Ch. 131, pp. 1028, 1032.",
     "images": [],
     "topic": 27,
     "law": false,
@@ -337065,7 +337263,74 @@
     "harrisonChapters": [
       131
     ],
-    "harrisonChapter": 131
+    "harrisonChapter": 131,
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". 5 days.** This is the usual course for uncomplicated CAP."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". 7 days.** A 7- or 8-day course is the course for ventilator-associated pneumonia, not uncomplicated CAP."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". 10 days.** Longer courses are for bacteremia, metastatic infection or virulent pathogens."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". 14 days.** She has none of the features that justify a long course."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**A 5-day course of treatment is usually sufficient for uncomplicated community-acquired pneumonia.** Longer treatment may be required for patients who have not stabilized clinically and for those with bacteremia, metastatic infection, or a more virulent pathogen such as P aeruginosa or MRSA.\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nReference · Harrison 22e, Ch. 131, pp. 1028, 1032."
+      }
+    ],
+    "sourceChecked": {
+      "release": "v670",
+      "route": "fix70d-book-check",
+      "source": "Harrison's Principles of Internal Medicine, 22nd ed., Ch. 131",
+      "locator": "pp. 1028, 1032",
+      "outcome": "VERIFIED",
+      "changedAt": "2026-12-12T23:45:00+02:00"
+    },
+    "content_changed": true
   },
   {
     "id": "pq-34bd6d47b30f441d",
@@ -339318,13 +339583,12 @@
     "id": "pq-a5793c80e4aa68d4",
     "sourceIndex": 6292,
     "kind": "practice",
-    "q": "All of the following individuals should be screened for latent tuberculosis infection with the exception of which?",
+    "q": "Which of these adults does not need testing for tuberculosis infection?",
     "o": [
-      "A 66-year-old woman with psoriatic arthritis who will be starting etanercept.",
-      "The 34-year-old spouse of a patient diagnosed with pulmonary tuberculosis",
-      "A 48-year-old schoolteacher with no past medical history",
-      "A 23-year-old male recently diagnosed with HIV",
-      "A 70-year-old patient diagnosed with silicosis"
+      "A 66-year-old woman about to start etanercept",
+      "The spouse of a patient with infectious pulmonary TB",
+      "A 48-year-old schoolteacher with no medical history",
+      "A 23-year-old man recently diagnosed with HIV"
     ],
     "c": 2,
     "accepted": [
@@ -339334,7 +339598,7 @@
     "source": "harrison-rq",
     "sourceLine": "Harrison 22e review question · Harrison ch. 183, Tuberculosis",
     "ref": "Harrison 22e review question · Harrison ch. 183, Tuberculosis",
-    "explanation": "**The answer is C.** *(Chap. 183)* The World Health Organization recommends systematic testing for and treatment of latent tuberculosis infection (LTBI) for the following high-risk groups: people living with HIV, adult and child contacts of patients with infectious pulmonary TB, patients preparing for organ or hematologic transplantation, patients with silicosis, patients starting anti-tumor necrosis factor treatment, and patients on dialysis. Systematic testing for and treatment of LTBI should also be considered for prisoners, health care workers, immigrants from countries with a high TB burden, homeless persons, and illicit drug users.",
+    "explanation": "**Systematic testing for TB infection and preventive treatment are recommended for people at high risk of progression or exposure: people living with HIV, household contacts of patients with infectious pulmonary TB, patients with silicosis, patients starting anti-TNF treatment, patients on dialysis, and those preparing for organ or hematologic transplantation.** Testing may also be considered for at-risk institutional or crowded settings; it is not indicated for low-risk persons.\n\n**A. Starting etanercept.** Patients starting anti-TNF treatment are tested.\n**B. Spouse of an infectious patient.** Household contacts of infectious pulmonary TB are tested.\n**C. Healthy schoolteacher.** A low-risk person without exposure is not tested.\n**D. New HIV diagnosis.** People living with HIV are tested.\n\nReference · Harrison 22e, Ch. 183, pp. 1401–1402.",
     "images": [],
     "topic": 27,
     "law": false,
@@ -339345,7 +339609,74 @@
     "harrisonChapters": [
       183
     ],
-    "harrisonChapter": 183
+    "harrisonChapter": 183,
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Starting etanercept.** Patients starting anti-TNF treatment are tested."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Spouse of an infectious patient.** Household contacts of infectious pulmonary TB are tested."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Healthy schoolteacher.** A low-risk person without exposure is not tested."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". New HIV diagnosis.** People living with HIV are tested."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**Systematic testing for TB infection and preventive treatment are recommended for people at high risk of progression or exposure: people living with HIV, household contacts of patients with infectious pulmonary TB, patients with silicosis, patients starting anti-TNF treatment, patients on dialysis, and those preparing for organ or hematologic transplantation.** Testing may also be considered for at-risk institutional or crowded settings; it is not indicated for low-risk persons.\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nReference · Harrison 22e, Ch. 183, pp. 1401–1402."
+      }
+    ],
+    "sourceChecked": {
+      "release": "v670",
+      "route": "fix70d-book-check",
+      "source": "Harrison's Principles of Internal Medicine, 22nd ed., Ch. 183",
+      "locator": "pp. 1401–1402",
+      "outcome": "VERIFIED",
+      "changedAt": "2026-12-12T23:45:00+02:00"
+    },
+    "content_changed": true
   },
   {
     "id": "pq-bbb24792fe2edd2b",
@@ -339451,13 +339782,12 @@
     "id": "pq-b08619c43290d1fd",
     "sourceIndex": 6296,
     "kind": "practice",
-    "q": "A 54-year-old immigrant from India presents with 1 month of progressive malaise, weight loss, night sweats, and low-grade fevers, but no cough or sputum production. He does have a history of untreated HIV. A chest x-ray is taken and is shown in Figure III-155. Which of the following forms of tuberculosis is he most likely to have?\n\n**FIGURE III-155**\n\nUsed with permission from Prof. Robert Gie, Department of Paediatrics and Child Health, Stellenbosch University, South Africa.",
+    "q": "A 54-year-old man from India with untreated HIV has a month of malaise, weight loss, night sweats and low-grade fever, without cough. His chest radiograph is shown in Figure III-155. Which form of tuberculosis does he most likely have?\n\n**FIGURE III-155**\n\nUsed with permission from Prof. Robert Gie, Department of Paediatrics and Child Health, Stellenbosch University, South Africa.",
     "o": [
-      "Disseminated",
-      "Extrapulmonary",
-      "Lymphadenitis",
-      "Pleural",
-      "Postprimary cavitary"
+      "Disseminated (miliary) tuberculosis",
+      "Primary tuberculosis with hilar adenopathy",
+      "Postprimary cavitary tuberculosis",
+      "Nontuberculous mycobacterial lung disease"
     ],
     "c": 0,
     "accepted": [
@@ -339467,7 +339797,7 @@
     "source": "harrison-rq",
     "sourceLine": "Harrison 22e review question · Harrison ch. 183, Tuberculosis",
     "ref": "Harrison 22e review question · Harrison ch. 183, Tuberculosis",
-    "explanation": "**The answer is A.** *(Chap. 183)* The radiograph shows bilateral small (millet seed size) nodular infiltrates consistent with disseminated or miliary tuberculosis. After primary tuberculosis infection, occult hematogenous dissemination commonly occurs. However, in the absence of a sufficient acquired immune response as in patients with advanced HIV infection, disseminated or miliary disease may result. Postprimary tuberculosis, also referred to as reactivation or secondary tuberculosis, is probably most accurately termed adult-type tuberculosis because it may result from endogenous reactivation of distant latent tuberculosis infection or recent infection (primary infection or reinfection). It is usually localized to the apical and posterior segments of the upper lobes, where the substantially higher mean oxygen tension (compared with that in the lower zones) favors mycobacterial growth. The superior segments of the lower lobes are also more frequently involved. The extent of lung parenchymal involvement varies greatly, from small infiltrates to extensive cavitary disease. Pleural effusion, which is found in up to two-thirds of cases of primary infection, results from the penetration of bacilli into the pleural space from an adjacent subpleural focus. It often resolves spontaneously in immunologically competent individuals. Tuberculosis is typically characterized as pulmonary or extrapulmonary. In order of frequency, the extrapulmonary sites most commonly involved in tuberculosis are the lymph nodes, pleura, genitourinary tract, bones and joints, meninges, peritoneum, and pericardium. However, virtually all organ systems may be affected. As a result of hematogenous dissemination in HIV-infected individuals, extrapulmonary tuberculosis is seen more commonly today than in the past in settings of high HIV prevalence.\n\nTuberculous lymphadenitis is the most common presentation of extrapulmonary tuberculosis in both HIV-seronegative and HIV-infected patients; lymph node disease is particularly frequent among HIV-infected patients and among children. Lymph node tuberculosis presents as painless swelling of the lymph nodes, most commonly at posterior cervical and supraclavicular sites (a condition historically referred to as scrofula).",
+    "explanation": "**Bilateral millet-sized nodular infiltrates are miliary tuberculosis: occult hematogenous dissemination commonly follows primary infection, and without a sufficient acquired immune response, disseminated or miliary disease may result.** This is a particular concern in immunocompromised persons such as people living with HIV.\n\n**A. Disseminated (miliary).** Diffuse millet-sized infiltrates with systemic symptoms in advanced HIV fit miliary disease.\n**B. Primary TB with hilar adenopathy.** Primary TB shows a parenchymal infiltrate with hilar or paratracheal node enlargement, not diffuse tiny nodules.\n**C. Postprimary cavitary.** Adult-type TB usually involves the apical and posterior upper-lobe segments, often with cavitation.\n**D. Nontuberculous mycobacteria.** Pulmonary NTM disease shows a tree-in-bud pattern and bronchiectasis.\n\nReference · Harrison 22e, Ch. 183, p. 1386, Figures 183-4 to 183-6; Ch. 185, p. 1417.",
     "images": [
       "data/mcq/images/0eb68e4d53cd0f3ea788.jpg"
     ],
@@ -339480,7 +339810,74 @@
     "harrisonChapters": [
       183
     ],
-    "harrisonChapter": 183
+    "harrisonChapter": 183,
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Disseminated (miliary).** Diffuse millet-sized infiltrates with systemic symptoms in advanced HIV fit miliary disease."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Primary TB with hilar adenopathy.** Primary TB shows a parenchymal infiltrate with hilar or paratracheal node enlargement, not diffuse tiny nodules."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Postprimary cavitary.** Adult-type TB usually involves the apical and posterior upper-lobe segments, often with cavitation."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Nontuberculous mycobacteria.** Pulmonary NTM disease shows a tree-in-bud pattern and bronchiectasis."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**Bilateral millet-sized nodular infiltrates are miliary tuberculosis: occult hematogenous dissemination commonly follows primary infection, and without a sufficient acquired immune response, disseminated or miliary disease may result.** This is a particular concern in immunocompromised persons such as people living with HIV.\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nReference · Harrison 22e, Ch. 183, p. 1386, Figures 183-4 to 183-6; Ch. 185, p. 1417."
+      }
+    ],
+    "sourceChecked": {
+      "release": "v670",
+      "route": "fix70d-book-check",
+      "source": "Harrison's Principles of Internal Medicine, 22nd ed., Ch. 183",
+      "locator": "p. 1386; p. 1417",
+      "outcome": "VERIFIED",
+      "changedAt": "2026-12-12T23:45:00+02:00"
+    },
+    "content_changed": true
   },
   {
     "id": "pq-672a915daa5a2ea3",
@@ -339789,23 +340186,22 @@
     "id": "pq-1c3ed0ce5fe629e7",
     "sourceIndex": 6306,
     "kind": "practice",
-    "q": "You are evaluating a 47-year-old woman in the emergency department with fever and sore throat. She is a recent immigrant from Central America and has not yet established primary care. She has been working at a friend’s house caring for young children. On examination, she has extensive submandibular and cervical swelling, foul breath, and a tenacious well-demarcated white/gray exudative substance adherent to her oropharynx (Figure III-92). Attempts to remove this pseudomembranous substance result in bleeding. A rapid strep test is negative. The patient is at risk for which of the following complications of this disease?\n\n**FIGURE III-92**\n\nReproduced with permission from Kadirova R et al: Clinical characteristics and management of 676 hospitalized diphtheria cases, Kyrgyz Republic, 1995. *J Infect Dis* 181:S110, 2000.",
+    "q": "A 47-year-old recent immigrant from Central America who cares for young children has fever and sore throat. She has marked submandibular and neck swelling, foul breath and a gray-white membrane adherent to the oropharynx that bleeds when removal is attempted (Figure III-92). A rapid strep test is negative. Which complication is she at risk of?\n\n**FIGURE III-92**\n\nReproduced with permission from Kadirova R et al: Clinical characteristics and management of 676 hospitalized diphtheria cases, Kyrgyz Republic, 1995. *J Infect Dis* 181:S110, 2000.",
     "o": [
       "Epidural abscess",
       "Hepatitis",
-      "Meningitis",
       "Myocarditis",
       "Rheumatic fever"
     ],
-    "c": 3,
+    "c": 2,
     "accepted": [
-      3
+      2
     ],
     "t": "Harrison 22e review question",
     "source": "harrison-rq",
     "sourceLine": "Harrison 22e review question · Harrison ch. 185, Nontuberculous Mycobacterial Infections",
     "ref": "Harrison 22e review question · Harrison ch. 185, Nontuberculous Mycobacterial Infections",
-    "explanation": "**The answer is D.** *(Chap. 185)* This is a classic clinical description and oral examination of diphtheria. Diphtheria is still common in the Caribbean, Latin America, and the Indian subcontinent, where mass immunization programs are not enforced. Large-scale epidemics of diphtheria have occurred in the post–Soviet Union independent states. Additional outbreaks have recently been reported in Africa and Asia. In temperate regions, respiratory diphtheria occurs year-round but is most common during winter months. The clinical diagnosis of diphtheria is based on the constellation of sore throat; adherent tonsillar, pharyngeal, or nasal pseudomembranous lesions; and low-grade fever. The systemic manifestations of diphtheria stem from the effects of diphtheria toxin and include weakness as a result of neurotoxicity and cardiac arrhythmias or congestive heart failure due to myocarditis. Most commonly, the pseudomembranous lesion is located in the tonsillopharyngeal region. The characteristic white pseudomembrane is caused by diphtheria toxin–mediated necrosis of the respiratory epithelial layer, producing a fibrinous coagulative exudate. Less commonly, the lesions are located in the larynx, nares, and trachea or bronchial passages. Large pseudomembranes are associated with severe disease and a poor prognosis. A few patients develop massive swelling of the tonsils and present with “bull-neck” diphtheria, which results from massive edema of the submandibular and paratracheal region and is further characterized by foul breath, thick speech, and stridorous breathing. The diphtheritic pseudomembrane is gray or whitish and sharply demarcated. Unlike the exudative lesion associated with streptococcal pharyngitis, the pseudomembrane in diphtheria is tightly adherent to the underlying tissues. Polyneuropathy and myocarditis are late toxic manifestations of diphtheria. During a diphtheria outbreak in the Kyrgyz Republic in 1999, myocarditis was found in 22% and neuropathy in 5% of 656 hospitalized patients. The mortality rate was 7% among patients with myocarditis as opposed to 2% among those without myocardial manifestations. The median time to death in hospitalized patients was 4.5 days. Myocarditis is typically associated with dysrhythmia of the conduction tract and dilated cardiomyopathy. Rheumatic fever is a postinfectious complication of group A streptococcal infection, not diphtheria.",
+    "explanation": "**Cardiomyopathy and polyneuropathy are the late toxic manifestations of diphtheria, arising a week or more after the respiratory symptoms; toxic cardiomyopathy accounts for 20%–25% of deaths and is typically associated with arrhythmias and dilated cardiomyopathy.** Other complications include airway obstruction, pneumonia, renal failure, encephalitis, cerebral infarction, pulmonary embolism and serum sickness from antitoxin.\n\n**A. Epidural abscess.** Not among the complications of diphtheria.\n**B. Hepatitis.** Not among the complications of diphtheria.\n**C. Myocarditis.** Toxin-mediated cardiomyopathy is a major late complication and cause of death.\n**D. Rheumatic fever.** Not a complication of diphtheria; the negative rapid strep test also argues against streptococcal pharyngitis.\n\nReference · Harrison 22e, Ch. 155, pp. 1224–1225.",
     "images": [
       "data/mcq/images/b4ac8923b24a20901a13.jpg"
     ],
@@ -339818,7 +340214,74 @@
     "harrisonChapters": [
       185
     ],
-    "harrisonChapter": 185
+    "harrisonChapter": 185,
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Epidural abscess.** Not among the complications of diphtheria."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Hepatitis.** Not among the complications of diphtheria."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Myocarditis.** Toxin-mediated cardiomyopathy is a major late complication and cause of death."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Rheumatic fever.** Not a complication of diphtheria; the negative rapid strep test also argues against streptococcal pharyngitis."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**Cardiomyopathy and polyneuropathy are the late toxic manifestations of diphtheria, arising a week or more after the respiratory symptoms; toxic cardiomyopathy accounts for 20%–25% of deaths and is typically associated with arrhythmias and dilated cardiomyopathy.** Other complications include airway obstruction, pneumonia, renal failure, encephalitis, cerebral infarction, pulmonary embolism and serum sickness from antitoxin.\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nReference · Harrison 22e, Ch. 155, pp. 1224–1225."
+      }
+    ],
+    "sourceChecked": {
+      "release": "v670",
+      "route": "fix70d-book-check",
+      "source": "Harrison's Principles of Internal Medicine, 22nd ed., Ch. 155",
+      "locator": "pp. 1224–1225",
+      "outcome": "VERIFIED",
+      "changedAt": "2026-12-12T23:45:00+02:00"
+    },
+    "content_changed": true
   },
   {
     "id": "pq-4326188734595cf6",
@@ -340024,23 +340487,22 @@
     "id": "pq-e241f4116bd98faa",
     "sourceIndex": 6313,
     "kind": "practice",
-    "q": "A 65-year-old woman was admitted to the intensive care unit for management of septic shock associated with an infected hemodialysis catheter. She was initially intubated on hospital day 1 with acute respiratory distress syndrome. She had slowly been improving such that her FiO₂ had been weaned to 0.40, and she was no longer febrile or requiring vasopressors. On hospital day 7, however, she developed a new fever to 39.4°C (102.9°F) with increased thick yellow-green sputum in her endotracheal tube. You suspect the patient has ventilator-associated pneumonia (VAP). Which of the following makes the most definitive diagnosis of VAP in this patient?",
+    "q": "A 65-year-old woman ventilated for septic shock and ARDS develops a new fever of 39.4°C and more purulent tracheal secretions on day 7. Which finding establishes the diagnosis of ventilator-associated pneumonia?",
     "o": [
-      "An endotracheal aspirate yielding a new organism typical of VAP",
-      "Quantitative cultures from an endotracheal aspirate yielding more than 10⁶ organisms typical of VAP",
-      "Quantitative culture from a protected brush specimen yielding more than 10³ organisms typical of VAP",
-      "The presence of a new infiltrate on chest radiograph",
-      "There is no single set of criteria that is reliably diagnostic of pneumonia in a ventilated patient."
+      "An endotracheal aspirate growing more than 10⁶ typical organisms",
+      "A protected brush specimen growing more than 10³ typical organisms",
+      "A new infiltrate on the chest radiograph",
+      "No single set of criteria is reliably diagnostic"
     ],
-    "c": 4,
+    "c": 3,
     "accepted": [
-      4
+      3
     ],
     "t": "Harrison 22e review question",
     "source": "harrison-rq",
     "sourceLine": "Harrison 22e review question · Harrison ch. 131, Pneumonia",
     "ref": "Harrison 22e review question · Harrison ch. 131, Pneumonia",
-    "explanation": "**The answer is E.** *(Chap. 131)* Pneumonia is a common complication among patients requiring mechanical ventilation. Prevalence estimates vary between 6 and 52 cases per 100 patients, depending on the population studied. On any given day in the intensive care unit (ICU), an average of 10% of patients will have pneumonia ventilator-associated pneumonia (VAP) in the overwhelming majority of cases. The frequency of diagnosis is not static but changes with the duration of mechanical ventilation, with the highest hazard ratio in the first 5 days and a plateau in additional cases (1% per day) after ~2 weeks. However, the cumulative rate among patients who remain ventilated for as long as 30 days is as high as 70%. No single set of criteria is reliably diagnostic of pneumonia in a ventilated patient. The inability to accurately identify such patients compromises efforts to prevent and treat VAP and even calls into question estimates of the impact of VAP on mortality rates. Application of the clinical criteria typical for community-acquired pneumonia consistently results in overdiagnosis of VAP, largely because of three common findings in at-risk patients: (1) frequent tracheal colonization with pathogenic bacteria in patients with endotracheal tubes, (2) multiple alternative causes of radiographic infiltrates in mechanically ventilated patients, and (3) the high frequency of other sources of fever in critically ill patients. The differential diagnosis of VAP includes a number of entities such as atypical pulmonary edema, pulmonary contusion, alveolar hemorrhage, hypersensitivity pneumonitis, acute respiratory distress syndrome, and pulmonary embolism. Clinical findings in ventilated patients with fever and/or leukocytosis may have alternative causes, including antibiotic-associated diarrhea, central line–associated infection, sinusitis, urinary tract infection, pancreatitis, and drug fever. Conditions mimicking pneumonia are often documented in patients in whom VAP has been ruled out by accurate diagnostic techniques. Most of these alternative diagnoses do not require antibiotic treatment; require antibiotics different from those used to treat VAP; or require some additional intervention, such as surgical drainage or catheter removal, for optimal management. This diagnostic dilemma has led to debate and controversy. The major question is whether a quantitative-culture approach as a means of eliminating false-positive clinical diagnoses is superior to the clinical approach enhanced by principles learned from quantitative-culture studies. The most recent Infectious Diseases Society of America/American Thoracic Society guidelines for hospital-acquired pneumonia/VAP gave a weak recommendation for the clinical approach based on availability of resources, cost, and availability of expertise. The guidelines did acknowledge that the use of a quantitative approach may result in less antibiotic use, which may be critical for antibiotic stewardship in the ICU. Therefore, the approach at each institution, or potentially for each patient, should balance the frequency of complex illnesses that are associated with (1) greater frequency of alternative causes of the clinical manifestations, (2) higher colonization rates, and (3) more frequent prior antibiotic therapy versus availability and expertise of invasive techniques with quantitative cultures.",
+    "explanation": "**No single set of criteria is reliably diagnostic of pneumonia in a ventilated patient.** Clinical criteria used for CAP overdiagnose VAP because of frequent tracheal colonization, multiple other causes of radiographic infiltrates and the many other sources of fever in critically ill patients.\n\n**A. Endotracheal aspirate above 10⁶.** Quantitative cultures can reduce false-positive diagnoses, but tracheal colonization limits any single culture.\n**B. Protected brush above 10³.** Quantitative culture is one approach under debate, not a definitive test.\n**C. New infiltrate.** Ventilated patients have multiple other causes of radiographic infiltrates.\n**D. No single set of criteria.** No criterion alone is reliably diagnostic in a ventilated patient.\n\nReference · Harrison 22e, Ch. 131, p. 1030.",
     "images": [],
     "topic": 27,
     "law": false,
@@ -340051,7 +340513,74 @@
     "harrisonChapters": [
       131
     ],
-    "harrisonChapter": 131
+    "harrisonChapter": 131,
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Endotracheal aspirate above 10⁶.** Quantitative cultures can reduce false-positive diagnoses, but tracheal colonization limits any single culture."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Protected brush above 10³.** Quantitative culture is one approach under debate, not a definitive test."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". New infiltrate.** Ventilated patients have multiple other causes of radiographic infiltrates."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". No single set of criteria.** No criterion alone is reliably diagnostic in a ventilated patient."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**No single set of criteria is reliably diagnostic of pneumonia in a ventilated patient.** Clinical criteria used for CAP overdiagnose VAP because of frequent tracheal colonization, multiple other causes of radiographic infiltrates and the many other sources of fever in critically ill patients.\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nReference · Harrison 22e, Ch. 131, p. 1030."
+      }
+    ],
+    "sourceChecked": {
+      "release": "v670",
+      "route": "fix70d-book-check",
+      "source": "Harrison's Principles of Internal Medicine, 22nd ed., Ch. 131",
+      "locator": "p. 1030",
+      "outcome": "VERIFIED",
+      "changedAt": "2026-12-12T23:45:00+02:00"
+    },
+    "content_changed": true
   },
   {
     "id": "pq-1267b72f276238ec",
@@ -340454,13 +340983,12 @@
     "id": "pq-317c577b1f27f50f",
     "sourceIndex": 6326,
     "kind": "practice",
-    "q": "All of the following factors influence the likelihood of transmitting active tuberculosis EXCEPT:",
+    "q": "A public health nurse is ranking contacts of a new tuberculosis case by risk. Which factor does not raise the chance of transmission?",
     "o": [
-      "Duration of contact with an infected person",
-      "Environment in which contact occurs",
-      "Presence of extrapulmonary tuberculosis",
-      "Presence of laryngeal tuberculosis",
-      "Probability of contact with an infectious person"
+      "Longer duration of contact with the case",
+      "A crowded, poorly ventilated room",
+      "Extrapulmonary disease in the index case",
+      "Laryngeal disease in the index case"
     ],
     "c": 2,
     "accepted": [
@@ -340470,7 +340998,7 @@
     "source": "harrison-rq",
     "sourceLine": "Harrison 22e review question · Harrison ch. 183, Tuberculosis",
     "ref": "Harrison 22e review question · Harrison ch. 183, Tuberculosis",
-    "explanation": "**The answer is C.** *(Chap. 183)* Tuberculosis is most commonly transmitted from person to person by airborne droplets. Factors that affect the likelihood of developing tuberculosis infection include the probability of contact with an infectious person, the intimacy and duration of contact, the degree of infectiousness of the contact, and the environment in which the contact takes place. The most infectious patients are those with cavitary pulmonary or laryngeal tuberculosis with about 10⁵–10⁷ tuberculous bacteria per milliliter of sputum. Individuals who have a negative acid-fast bacilli smear with a positive culture for tuberculosis are less infectious but may transmit the disease. However, individuals with only extrapulmonary (e.g., renal, skeletal) tuberculosis are considered to be of low infectious risk.",
+    "explanation": "**The probability of contact with an infectious person, the intimacy and duration of that contact, the degree of infectiousness of the case and the shared environment determine the likelihood of transmission.** The most infectious patients have cavitary pulmonary or laryngeal TB with 10⁵–10⁷ AFB/mL of sputum; culture-negative pulmonary and extrapulmonary TB are essentially noninfectious.\n\n**A. Longer contact.** Duration of contact is a determinant of transmission.\n**B. Crowded, poorly ventilated room.** Crowding in poorly ventilated rooms is one of the most important factors.\n**C. Extrapulmonary disease.** Extrapulmonary TB is essentially noninfectious.\n**D. Laryngeal disease.** Laryngeal TB is among the most infectious forms.\n\nReference · Harrison 22e, Ch. 183, p. 1382.",
     "images": [],
     "topic": 27,
     "law": false,
@@ -340481,7 +341009,74 @@
     "harrisonChapters": [
       183
     ],
-    "harrisonChapter": 183
+    "harrisonChapter": 183,
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Longer contact.** Duration of contact is a determinant of transmission."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Crowded, poorly ventilated room.** Crowding in poorly ventilated rooms is one of the most important factors."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Extrapulmonary disease.** Extrapulmonary TB is essentially noninfectious."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Laryngeal disease.** Laryngeal TB is among the most infectious forms."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**The probability of contact with an infectious person, the intimacy and duration of that contact, the degree of infectiousness of the case and the shared environment determine the likelihood of transmission.** The most infectious patients have cavitary pulmonary or laryngeal TB with 10⁵–10⁷ AFB/mL of sputum; culture-negative pulmonary and extrapulmonary TB are essentially noninfectious.\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nReference · Harrison 22e, Ch. 183, p. 1382."
+      }
+    ],
+    "sourceChecked": {
+      "release": "v670",
+      "route": "fix70d-book-check",
+      "source": "Harrison's Principles of Internal Medicine, 22nd ed., Ch. 183",
+      "locator": "p. 1382",
+      "outcome": "VERIFIED",
+      "changedAt": "2026-12-12T23:45:00+02:00"
+    },
+    "content_changed": true
   },
   {
     "id": "pq-0ddfe65e2139d6d9",
@@ -341285,23 +341880,22 @@
     "id": "pq-12ac8238f841bc0e",
     "sourceIndex": 6351,
     "kind": "practice",
-    "q": "A 65-year-old woman was hospitalized and intubated for an out-of-hospital cardiac arrest and subsequent coma. Which of the following has been demonstrated to decrease the risk of ventilator-associated pneumonia (VAP) in this patient?",
+    "q": "A 65-year-old woman is intubated and comatose after an out-of-hospital cardiac arrest. Which measure has been shown in a randomized trial to reduce her risk of ventilator-associated pneumonia?",
     "o": [
-      "Avoiding nutrition while intubated",
-      "Tight glycemic control",
-      "Flat position of bed",
-      "Prophylactic antibiotics for extended duration while patient is intubated",
-      "Short course of prophylactic antibiotics"
+      "Keeping the head of the bed flat",
+      "Short-course antibiotic prophylaxis",
+      "Tight control of blood glucose",
+      "Prolonged antibiotic prophylaxis"
     ],
-    "c": 4,
+    "c": 1,
     "accepted": [
-      4
+      1
     ],
     "t": "Harrison 22e review question",
     "source": "harrison-rq",
     "sourceLine": "Harrison 22e review question · Harrison ch. 131, Pneumonia",
     "ref": "Harrison 22e review question · Harrison ch. 131, Pneumonia",
-    "explanation": "**The answer is E.** *(Chap. 131)* Almost all intubated patients experience microaspiration and are at least transiently colonized with pathogenic bacteria. However, only around one-third of colonized patients develop VAP. Some strategies have been demonstrated to be effective at reducing VAP in at least one randomized controlled trial including a short course of prophylactic antibiotics for comatose patients, daily awakening from sedation, formal weaning protocols, elevation of head of bed, noninvasive mechanical ventilation, and hand washing. Prolonged antibiotic courses should be avoided. There are conflicting data on nutrition for ventilated patients to prevent VAP. Tight glycemic control does not improve ICU outcomes.\n\n||\n\nTABLE III-1\n\nPathogenic Mechanisms and Corresponding Prevention Strategies for Ventilator-Associated Pneumonia\n\n| Pathogenic Mechanism | Prevention Strategy |\n| --- | --- |\n| **Oropharyngeal Colonization with Pathogenic Bacteria** |  |\n| Elimination of normal flora, overgrowth by pathogenic bacteria | Avoidance of prolonged antibiotic courses; consider oral chlorhexidine^a |\n| Large-volume oropharyngeal aspiration around time of intubation | Short course of prophylactic antibiotics for comatose patients^b |\n| Gastroesophageal reflux | Postpyloric enteral feeding with orally placed feeding tube^a; avoidance of high gastric residuals, prokinetic agents |\n| Bacterial overgrowth of stomach | Avoidance of prophylactic agents that raise gastric pH^a; selective decontamination of digestive tract with nonabsorbable antibiotics^a |\n| Cross-infection from other colonized patients | Hand washing, especially with alcohol-based hand rub; intensive infection control education^b; isolation; proper cleaning of reusable equipment |\n| Large-volume aspiration Ventilator circuit humidification | Endotracheal intubation; rapid-sequence intubation technique; avoidance of sedation; decompression of small-bowel obstruction Change ventilator circuits only when soiled and with new patient; drain ventilator circuit condensate away from patient; replace heat moisture exchanger every 5–7 days or if soiled or malfunctioning^a |\n| **Microaspiration Around Endotracheal Tube** |  |\n| Endotracheal intubation | Noninvasive ventilation^b |\n| Prolonged duration of ventilation | Daily awakening from sedation^b; weaning protocols^b |\n| Abnormal swallowing function | Early percutaneous tracheostomy^b |\n| Secretions pooled above endotracheal tube | Head of bed elevation^b; continuous aspiration of subglottic secretions with specialized endotracheal tube^b; avoidance of reintubation; minimization of sedation and patient transport; prophylactic PEEP of 5–8 cm |\n| Altered lower respiratory host defenses | Tight glycemic control^a; lowering of hemoglobin transfusion threshold |\n\n^aStrategies with negative randomized trials or conflicting results. ^bStrategies demonstrated to be effective in at least one randomized controlled trial.\n\n*Abbreviation:* PEEP, positive end-expiratory pressure.",
+    "explanation": "**Large-volume oropharyngeal aspiration around the time of intubation is countered by a short course of prophylactic antibiotics in comatose patients, a strategy shown effective in at least one randomized controlled trial.** Other proven strategies include head-of-bed elevation, daily awakening from sedation, weaning protocols, noninvasive ventilation and hand washing.\n\n**A. Head of bed flat.** Elevating the head of the bed is the proven measure against secretions pooled above the tube.\n**B. Short prophylactic course.** Proven effective in comatose patients in at least one randomized trial.\n**C. Tight glycemic control.** Trials of tight glycemic control were negative or conflicting.\n**D. Prolonged prophylactic antibiotics.** Prolonged antibiotic courses should be avoided, as they eliminate normal flora and allow pathogenic overgrowth.\n\nReference · Harrison 22e, Ch. 131, p. 1030, Table 131-7.",
     "images": [],
     "topic": 27,
     "law": false,
@@ -341312,7 +341906,74 @@
     "harrisonChapters": [
       131
     ],
-    "harrisonChapter": 131
+    "harrisonChapter": 131,
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Head of bed flat.** Elevating the head of the bed is the proven measure against secretions pooled above the tube."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Short prophylactic course.** Proven effective in comatose patients in at least one randomized trial."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Tight glycemic control.** Trials of tight glycemic control were negative or conflicting."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Prolonged prophylactic antibiotics.** Prolonged antibiotic courses should be avoided, as they eliminate normal flora and allow pathogenic overgrowth."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**Large-volume oropharyngeal aspiration around the time of intubation is countered by a short course of prophylactic antibiotics in comatose patients, a strategy shown effective in at least one randomized controlled trial.** Other proven strategies include head-of-bed elevation, daily awakening from sedation, weaning protocols, noninvasive ventilation and hand washing.\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nReference · Harrison 22e, Ch. 131, p. 1030, Table 131-7."
+      }
+    ],
+    "sourceChecked": {
+      "release": "v670",
+      "route": "fix70d-book-check",
+      "source": "Harrison's Principles of Internal Medicine, 22nd ed., Ch. 131",
+      "locator": "p. 1030, Table 131-7",
+      "outcome": "VERIFIED",
+      "changedAt": "2026-12-12T23:45:00+02:00"
+    },
+    "content_changed": true
   },
   {
     "id": "pq-acea4163b856d397",
@@ -341421,23 +342082,22 @@
     "id": "pq-560cd7d67ad3731c",
     "sourceIndex": 6355,
     "kind": "practice",
-    "q": "*Legionella* outbreaks are usually tied to which of the following?",
+    "q": "A cluster of Legionnaires disease is reported among residents of one building. What is the usual source of such outbreaks?",
     "o": [
-      "A significant population of unvaccinated individuals",
-      "Bioterrorism attacks",
-      "Contaminated aquatic reservoir",
-      "Equine animal reservoir and zoonotic transmission",
-      "Surgical wound infections"
+      "Person-to-person spread among close contacts",
+      "A contaminated water system",
+      "Infected postsurgical wounds",
+      "A large unvaccinated population"
     ],
-    "c": 2,
+    "c": 1,
     "accepted": [
-      2
+      1
     ],
     "t": "Harrison 22e review question",
     "source": "harrison-rq",
     "sourceLine": "Harrison 22e review question · Harrison ch. 164, Legionella Infections",
     "ref": "Harrison 22e review question · Harrison ch. 164, Legionella Infections",
-    "explanation": "**The answer is C.** *(Chap. 164)* The natural habitats for *Legionella pneumophila* are aquatic bodies, including lakes and streams. Natural bodies of water contain only small numbers of legionellae. However, once the organisms enter human-constructed aquatic reservoirs (such as drinking-water systems), they can grow and proliferate. Factors known to enhance colonization by and amplification of legionellae include warm temperatures (25–42°C) and the presence of scale and sediment. *L. pneumophila* can form microcolonies within biofilms; its eradication from drinking-water systems requires disinfectants that can penetrate the biofilm. Heavy rainfall and flooding can result in the entry of high numbers of legionellae into water-distribution systems, leading to an upsurge of cases. Large buildings over three stories high are commonly colonized with *Legionella*. Sporadic community-acquired Legionnaires disease has been linked to colonization of hotels, office buildings, factories, and even private homes. Drinking-water systems in hospitals and extended-care facilities have been the source for health care–associated Legionnaires disease. Transmission is via inhalation of bacteria-containing aerosol. The disease is not spread via zoonotic or insect vectors nor via person-to-person transmission. There is no effective vaccination for *L. pneumophila*.",
+    "explanation": "**Legionella species are waterborne pathogens, and most exposures come from inhaling contaminated aerosols from mists, sprays or similar sources; in homes, showerheads and sinks are the most common sites.** Prevention therefore centers on water systems and water-management plans.\n\n**A. Person-to-person spread.** Human-to-human transmission is not a common pathway; only a single presumptive case has been reported.\n**B. Contaminated water system.** Aerosols from contaminated water are the usual source.\n**C. Postsurgical wounds.** Wound infection is a rare extrapulmonary presentation, itself from tap-water contamination.\n**D. Unvaccinated population.** Prevention rests on water systems, not vaccination.\n\nReference · Harrison 22e, Ch. 164, pp. 1272–1273, 1275.",
     "images": [],
     "topic": 27,
     "law": false,
@@ -341448,7 +342108,74 @@
     "harrisonChapters": [
       164
     ],
-    "harrisonChapter": 164
+    "harrisonChapter": 164,
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Person-to-person spread.** Human-to-human transmission is not a common pathway; only a single presumptive case has been reported."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Contaminated water system.** Aerosols from contaminated water are the usual source."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Postsurgical wounds.** Wound infection is a rare extrapulmonary presentation, itself from tap-water contamination."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Unvaccinated population.** Prevention rests on water systems, not vaccination."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**Legionella species are waterborne pathogens, and most exposures come from inhaling contaminated aerosols from mists, sprays or similar sources; in homes, showerheads and sinks are the most common sites.** Prevention therefore centers on water systems and water-management plans.\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nReference · Harrison 22e, Ch. 164, pp. 1272–1273, 1275."
+      }
+    ],
+    "sourceChecked": {
+      "release": "v670",
+      "route": "fix70d-book-check",
+      "source": "Harrison's Principles of Internal Medicine, 22nd ed., Ch. 164",
+      "locator": "pp. 1272–1273, 1275",
+      "outcome": "VERIFIED",
+      "changedAt": "2026-12-12T23:45:00+02:00"
+    },
+    "content_changed": true
   },
   {
     "id": "pq-c30f88b89ef052b3",
@@ -342187,23 +342914,22 @@
     "id": "pq-4eb3eceadafa1d4d",
     "sourceIndex": 6378,
     "kind": "practice",
-    "q": "A thin 76-year-old woman presents with 4 months of chronic nonproductive cough, at times leading to post-tussive emesis. She has had progressive weight loss of 10 lb over this time period. She does have a past medical history of pneumonia that was treated when she was 50. A chest CT is performed (Figure III-161). Three separate sputum samples are obtained and sent for acid-fast bacilli. Six weeks later, each grow *Mycobacterium avium* complex. Which of the following regimens is most likely to cure her infection?\n\n**FIGURE III-161**",
+    "q": "A thin 76-year-old woman has 4 months of nonproductive cough and weight loss. Her chest CT is shown in Figure III-161. Three sputum samples grow Mycobacterium avium complex. Which regimen is most likely to cure her infection?\n\n**FIGURE III-161**",
     "o": [
-      "Aggressive pulmonary toilet",
-      "Azithromycin, ethambutol, and rifampin for 12 months",
+      "A macrolide, ethambutol and a rifamycin until 12 months after culture conversion",
       "Clarithromycin and rifampin for 6 months",
-      "Moxifloxacin, ethambutol, and rifampin for 12 months",
-      "Pyrazinamide, isoniazid, rifampin, and ethambutol for 2 months followed by isoniazid and rifampin for 4 months"
+      "Moxifloxacin, ethambutol and rifampin for 12 months",
+      "Isoniazid, rifampin, pyrazinamide and ethambutol for 2 months, then 4 months of isoniazid and rifampin"
     ],
-    "c": 1,
+    "c": 0,
     "accepted": [
-      1
+      0
     ],
     "t": "Harrison 22e review question",
     "source": "harrison-rq",
     "sourceLine": "Harrison 22e review question · Harrison ch. 185, Nontuberculous Mycobacterial Infections",
     "ref": "Harrison 22e review question · Harrison ch. 185, Nontuberculous Mycobacterial Infections",
-    "explanation": "**The answer is B.** *(Chap. 185)* The chest CT shows a “tree-in-bud” pattern in the peripheral right lung and bilateral bronchiectasis. The tree-in-bud pattern is consistent with bronchoalveolar inflammation and is typical of nontuberculous mycobacteria (NTM) infection. However, not all isolations of NTM, especially from the lung, reflect pathology and require treatment. Whereas identification of an organism in a blood or organ biopsy specimen in a compatible clinical setting is diagnostic, the American Thoracic Society (ATS) recommends that pulmonary infection due to NTM be diagnosed only when parenchymal disease is clearly demonstrable—i.e., in an appropriate clinical and radiographic setting (nodules, bronchiectasis, cavities) and with repeated isolation of NTM from expectorated sputum or recovery of NTM from bronchoscopy or biopsy specimens. Given the large number of species of NTM and the importance of accurate diagnosis for the implementation of proper therapy, identification of these organisms is ideally taken to the species level. Nontuberculous mycobacteria, such as *Mycobacterium avium* complex (MAC), may cause chronic pulmonary infections in normal hosts and those with underlying pulmonary disease immunosuppression. In normal hosts, bronchiectasis is the most common underlying condition. In immunocompetent patients without underlying disease, treatment of pulmonary infection with MAC is considered on an individual basis based on symptoms, radiographic findings, and bacteriology. The ATS has developed guidelines for the diagnosis of infection with MAC, *M. abscessus*, and *M. kansasii*. A positive diagnosis requires the growth of NTM from two of three sputum samples, regardless of smear findings; a positive bronchoscopic alveolar sample, regardless of smear findings; or a pulmonary parenchyma biopsy sample with granulomatous inflammation or mycobacteria found on section and NTM found on culture. NTM cause chronic infections that evolve relatively slowly over a period of weeks to years. Therefore, it is rarely necessary to initiate treatment on an emergent basis before the diagnosis is clear and the infecting species is known. Treatment of NTM is complex, often poorly tolerated, and potentially toxic. Just as in tuberculosis, inadequate single-drug therapy is almost always associated with the emergence of antimicrobial resistance and relapse. This is especially true if a patient is empirically treated for a pneumonia with single-drug therapy with a macrolide (such as azithromycin or clarithromycin) or a fluoroquinolone (such as moxifloxacin or levofloxacin). MAC infection often requires multidrug therapy, the foundation of which is a macrolide (clarithromycin or azithromycin), ethambutol, and a rifamycin (rifampin or rifabutin). For pulmonary MAC disease, thrice-weekly administration of a macrolide, a rifamycin, and ethambutol has been successful. Therapy is prolonged, generally continuing for 12 months after culture conversion; typically, a course lasts for at least 18 months. Other drugs with activity against MAC organisms include IV and aerosolized aminoglycosides, fluoroquinolones, and clofazimine. In elderly patients, rifabutin can exert significant toxicity. However, with only modest efforts, most antimycobacterial regimens are well tolerated by most patients. Resection of cavitary lesions or severely bronchiectatic segments has been advocated for some patients, especially those with macrolide-resistant infections. The success of therapy for pulmonary MAC infections depends on whether disease is nodular or cavitary and on whether it is early or advanced, ranging from 20 to 80%.",
+    "explanation": "**Pulmonary MAC infection requires multidrug therapy founded on a macrolide (clarithromycin or azithromycin), ethambutol and a rifamycin; therapy is prolonged, generally continuing for 12 months after culture conversion, so a course lasts at least 18 months.** As in tuberculosis, inadequate therapy is associated with resistance and relapse.\n\n**A. Macrolide, ethambutol, rifamycin.** This is the foundation regimen, continued 12 months beyond culture conversion.\n**B. Clarithromycin and rifampin, 6 months.** It drops ethambutol and is far too short.\n**C. Moxifloxacin, ethambutol, rifampin.** Fluoroquinolones have activity, but the regimen omits the macrolide that is its foundation.\n**D. Standard tuberculosis regimen.** This is the regimen for drug-susceptible tuberculosis, not MAC.\n\nReference · Harrison 22e, Ch. 185, pp. 1417–1418, Figure 185-2.",
     "images": [
       "data/mcq/images/ed7baaf48f6b24e46e27.jpg"
     ],
@@ -342216,19 +342942,85 @@
     "harrisonChapters": [
       185
     ],
-    "harrisonChapter": 185
+    "harrisonChapter": 185,
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Macrolide, ethambutol, rifamycin.** This is the foundation regimen, continued 12 months beyond culture conversion."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Clarithromycin and rifampin, 6 months.** It drops ethambutol and is far too short."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Moxifloxacin, ethambutol, rifampin.** Fluoroquinolones have activity, but the regimen omits the macrolide that is its foundation."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Standard tuberculosis regimen.** This is the regimen for drug-susceptible tuberculosis, not MAC."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**Pulmonary MAC infection requires multidrug therapy founded on a macrolide (clarithromycin or azithromycin), ethambutol and a rifamycin; therapy is prolonged, generally continuing for 12 months after culture conversion, so a course lasts at least 18 months.** As in tuberculosis, inadequate therapy is associated with resistance and relapse.\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nReference · Harrison 22e, Ch. 185, pp. 1417–1418, Figure 185-2."
+      }
+    ],
+    "sourceChecked": {
+      "release": "v670",
+      "route": "fix70d-book-check",
+      "source": "Harrison's Principles of Internal Medicine, 22nd ed., Ch. 185",
+      "locator": "pp. 1417–1418, Figure 185-2",
+      "outcome": "VERIFIED",
+      "changedAt": "2026-12-12T23:45:00+02:00"
+    },
+    "content_changed": true
   },
   {
     "id": "pq-8ea7353e77664c49",
     "sourceIndex": 6379,
     "kind": "practice",
-    "q": "A 65-year-old woman was hospitalized and intubated for hypoxic respiratory failure secondary to influenza. Around day 9, she develops new fevers and leukocytosis. You suspect that she has developed VAP. As you await repeat sputum cultures, which of the following antibiotics should NOT be considered?",
+    "q": "A 65-year-old woman ventilated for influenza-related respiratory failure develops new fever and leukocytosis on day 9, and ventilator-associated pneumonia is suspected. Which antibiotic is not an empiric option while cultures are pending?",
     "o": [
       "Cefepime",
       "Cefpodoxime",
-      "Imipenem",
       "Levofloxacin",
-      "Piperacillin-tazobactam"
+      "Piperacillin–tazobactam"
     ],
     "c": 1,
     "accepted": [
@@ -342238,7 +343030,7 @@
     "source": "harrison-rq",
     "sourceLine": "Harrison 22e review question · Harrison ch. 131, Pneumonia",
     "ref": "Harrison 22e review question · Harrison ch. 131, Pneumonia",
-    "explanation": "**The answer is B.** *(Chap. 131)* Recommended options for empirical therapy are listed in Table III-2. Treatment should be started once diagnostic specimens have been obtained. The major factors in the selection of agents are the presence of risk factors for multi-drug resistant (MDR) pathogens and the predicted risk of death (≤15% is considered low risk). Choices among the various options listed depend on local patterns of resistance and—a very important factor—the patient's prior antibiotic exposure. Knowledge of the local hospital's—and even the specific ICU's—antibiogram and the local incidence of specific MDR pathogens (e.g., methicillin-resistant *Staphylococcus aureus* [MRSA]) is critical in selecting appropriate empirical therapy. All of the listed agents are appropriate options except for cefpodoxime, which is indicated for community acquired pneumonia, not VAP.\n\nTABLE III-2Empirical Antibiotic Treatment of Hospital-Acquired and Ventilator-Associated Pneumonia",
+    "explanation": "**Empiric treatment of hospital-acquired and ventilator-associated pneumonia uses piperacillin–tazobactam, cefepime or levofloxacin without resistance risk factors, and an antipseudomonal beta-lactam plus a second agent when risk factors are present.** Cefpodoxime is an oral cephalosporin used in outpatient community-acquired pneumonia.\n\n**A. Cefepime.** Listed as an empiric option for HAP and VAP.\n**B. Cefpodoxime.** Not among the VAP options; it belongs to outpatient CAP regimens.\n**C. Levofloxacin.** Listed as an empiric option for HAP and VAP.\n**D. Piperacillin–tazobactam.** Listed as an empiric option for HAP and VAP.\n\nReference · Harrison 22e, Ch. 131, pp. 1027, 1032, Table 131-8.",
     "images": [],
     "topic": 27,
     "law": false,
@@ -342249,7 +343041,74 @@
     "harrisonChapters": [
       131
     ],
-    "harrisonChapter": 131
+    "harrisonChapter": 131,
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Cefepime.** Listed as an empiric option for HAP and VAP."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Cefpodoxime.** Not among the VAP options; it belongs to outpatient CAP regimens."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Levofloxacin.** Listed as an empiric option for HAP and VAP."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Piperacillin–tazobactam.** Listed as an empiric option for HAP and VAP."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**Empiric treatment of hospital-acquired and ventilator-associated pneumonia uses piperacillin–tazobactam, cefepime or levofloxacin without resistance risk factors, and an antipseudomonal beta-lactam plus a second agent when risk factors are present.** Cefpodoxime is an oral cephalosporin used in outpatient community-acquired pneumonia.\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nReference · Harrison 22e, Ch. 131, pp. 1027, 1032, Table 131-8."
+      }
+    ],
+    "sourceChecked": {
+      "release": "v670",
+      "route": "fix70d-book-check",
+      "source": "Harrison's Principles of Internal Medicine, 22nd ed., Ch. 131",
+      "locator": "pp. 1027, 1032, Table 131-8",
+      "outcome": "VERIFIED",
+      "changedAt": "2026-12-12T23:45:00+02:00"
+    },
+    "content_changed": true
   },
   {
     "id": "pq-825dda238132da7c",
@@ -343219,13 +344078,12 @@
     "id": "pq-3db610befe62a36e",
     "sourceIndex": 6409,
     "kind": "practice",
-    "q": "A 45-year-old patient with HIV/AIDS presents to the emergency department. He complains of a rash that has been slowly spreading up his right arm and is now evident on his chest and back. The rash consists of small nodules that have a reddish-blue appearance. Some of them are ulcerated, but there is minimal fluctuance or drainage. He is unsure when these began. He notes no foreign travel or unusual exposures. He is homeless and unemployed but occasionally gets work as a day laborer doing landscaping and digging. Culture of a skin lesion grows *Mycobacterium* in 5 days. Which of the following is the most likely organism?",
+    "q": "A 45-year-old man with AIDS who digs and landscapes as a day laborer has reddish-blue nodules spreading up his right arm to his chest and back, some ulcerated. Culture of a lesion grows a mycobacterium in 5 days. Which organism is most likely?",
     "o": [
-      "*M. abscessus*",
-      "*M. avium*",
-      "*M. kansasii*",
-      "*M. marinum*",
-      "*M. ulcerans*"
+      "M abscessus",
+      "M avium",
+      "M marinum",
+      "M ulcerans"
     ],
     "c": 0,
     "accepted": [
@@ -343235,7 +344093,7 @@
     "source": "harrison-rq",
     "sourceLine": "Harrison 22e review question · Harrison ch. 185, Nontuberculous Mycobacterial Infections",
     "ref": "Harrison 22e review question · Harrison ch. 185, Nontuberculous Mycobacterial Infections",
-    "explanation": "**The answer is A.** *(Chap. 185)* Nontuberculous mycobacteria (NTM) can be classified as “fast-growers” and “slow-growers” based on the length of time they took to grow in culture. Although more sophisticated tests have been developed, this classification scheme is still used and is of some benefit to the clinician. Fast-growing NTMs include *Mycobacterium abscessus*, *M. fortuitum*, and *M. chelonae*. They will typically take 7 days or less to grow on standard media, allowing relatively fast identification and drug-resistance testing. Slow-growing NTM include *M. avium*, *M. marinum*, *M. ulcerans*, and *M. kansasii*. They often require special growth media and therefore a high pretest suspicion. The patient described in this case likely has a cutaneous infection from one of the “fast-growing” NTMs, which could be diagnosed with tissue biopsy, Gram stain, and culture.",
+    "explanation": "**Nontuberculous mycobacteria are broadly divided into rapidly growing (under 7 days) and slowly growing (7 days or more) forms; the rapid growers include M abscessus, M fortuitum and M chelonae, which cause skin and soft-tissue infection after inoculation.** Growth in 5 days points to a rapid grower.\n\n**A. M abscessus.** A rapidly growing NTM, consistent with growth in 5 days.\n**B. M avium.** Not one of the rapid growers.\n**C. M marinum.** Acquired from fish tanks, pools or fish; it grows best at 30°C and is not a rapid grower.\n**D. M ulcerans.** A waterborne pathogen of tropical Africa causing painless ulcers; not a rapid grower.\n\nReference · Harrison 22e, Ch. 185, p. 1416.",
     "images": [],
     "topic": 27,
     "law": false,
@@ -343246,7 +344104,74 @@
     "harrisonChapters": [
       185
     ],
-    "harrisonChapter": 185
+    "harrisonChapter": 185,
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". M abscessus.** A rapidly growing NTM, consistent with growth in 5 days."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". M avium.** Not one of the rapid growers."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". M marinum.** Acquired from fish tanks, pools or fish; it grows best at 30°C and is not a rapid grower."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". M ulcerans.** A waterborne pathogen of tropical Africa causing painless ulcers; not a rapid grower."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**Nontuberculous mycobacteria are broadly divided into rapidly growing (under 7 days) and slowly growing (7 days or more) forms; the rapid growers include M abscessus, M fortuitum and M chelonae, which cause skin and soft-tissue infection after inoculation.** Growth in 5 days points to a rapid grower.\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nReference · Harrison 22e, Ch. 185, p. 1416."
+      }
+    ],
+    "sourceChecked": {
+      "release": "v670",
+      "route": "fix70d-book-check",
+      "source": "Harrison's Principles of Internal Medicine, 22nd ed., Ch. 185",
+      "locator": "p. 1416",
+      "outcome": "VERIFIED",
+      "changedAt": "2026-12-12T23:45:00+02:00"
+    },
+    "content_changed": true
   },
   {
     "id": "pq-8860222c4db2edd4",
@@ -343351,23 +344276,22 @@
     "id": "pq-680ab59529b1da6f",
     "sourceIndex": 6413,
     "kind": "practice",
-    "q": "All of the following statements regarding *Legionella* pneumonia (Legionnaires disease) are true, EXCEPT:",
+    "q": "Which statement about Legionella pneumonia (Legionnaires disease) is false?",
     "o": [
-      "Ataxia and speech difficulties are the most severe extrapulmonary sequela of Legionnaires disease.",
-      "Gastrointestinal complaints are more common in Legionnaires disease than other types of bacterial pneumonia.",
-      "Hyponatremia is common in patients with Legionnaires disease.",
-      "Most patients with Legionnaires disease have fever.",
-      "The prognosis of Legionnaires disease is similar to that of other “atypical” pneumonias."
+      "Gastrointestinal symptoms point toward Legionella more than other pneumonias",
+      "Hyponatremia is a frequent laboratory finding",
+      "Fever is among the usual presenting symptoms",
+      "Its prognosis resembles that of the other atypical pneumonias"
     ],
-    "c": 4,
+    "c": 3,
     "accepted": [
-      4
+      3
     ],
     "t": "Harrison 22e review question",
     "source": "harrison-rq",
     "sourceLine": "Harrison 22e review question · Harrison ch. 164, Legionella Infections",
     "ref": "Harrison 22e review question · Harrison ch. 164, Legionella Infections",
-    "explanation": "**The answer is E.** *(Chap. 164)* Legionnaires disease is often included in the differential diagnosis of “atypical pneumonia,” along with pneumonia due to *Chlamydia pneumoniae*, *C. psittaci*, *Mycoplasma pneumoniae*, *Coxiella burnetii*, and other viruses. The clinical similarities among atypical pneumonias include a nonproductive cough with a low frequency of grossly purulent sputum. The clinical manifestations of Legionnaires disease are usually more severe than those of most atypical pneumonias. The course and prognosis of *Legionella* pneumonia more closely resemble those of bacteremic pneumococcal pneumonia than those of pneumonia due to other atypical pathogens. Patients with community-acquired Legionnaires disease are significantly more likely than patients with pneumonia of other etiologies to be admitted to an intensive care unit on presentation. The presence of fever is almost universal. Temperatures in excess of 40°C (104°F) were seen in 20% of patients in one observational study. The mild cough of Legionnaires disease is only slightly productive. Sometimes the sputum is streaked with blood. Chest pain—either pleuritic or nonpleuritic—can be a prominent feature and, when coupled with hemoptysis, can lead to an incorrect diagnosis of pulmonary embolism. Shortness of breath is reported by one-third to one-half of patients. Gastrointestinal difficulties are often pronounced; abdominal pain, nausea, and vomiting affect 10–20% of patients. Diarrhea (watery rather than bloody) is reported in 25–50% of cases. Nonspecific symptoms—malaise, fatigue, anorexia, and headache—are seen early in the illness. Myalgias and arthralgias are uncommon but are prominent in a few patients. Upper respiratory symptoms, including coryza, are rare. Chest examination reveals rales early in the course and evidence of consolidation as the disease progresses. Abdominal examination may reveal generalized or local tenderness. Prospective comparative studies have shown that clinical manifestations are generally nonspecific and that Legionnaires disease is not readily distinguishable from pneumonia of other etiologies. Hyponatremia, elevated values in liver function tests, and hematuria also occurred more frequently in Legionnaires disease. Other laboratory abnormalities include creatine phosphokinase elevation, hypophosphatemia, serum creatinine elevation, and proteinuria. The most severe sequela, neurologic dysfunction, is rare but can be debilitating. The most common neurologic deficits in the long term—ataxia and speech difficulties—result from cerebellar dysfunction.",
+    "explanation": "**Legionella infections carry significant morbidity and mortality: over 90% of patients with pneumonia are hospitalized, 30%–50% need intensive care, and the case-fatality rate is about 10%.** Initial symptoms are nonspecific (fever, myalgias, headache, cough); neurologic or gastrointestinal symptoms make legionellosis more likely, and hyponatremia and renal dysfunction are frequent.\n\n**A. Gastrointestinal symptoms.** True: patients presenting with gastrointestinal symptoms are more likely than others to have legionellosis.\n**B. Hyponatremia.** True: hyponatremia and renal dysfunction are frequent.\n**C. Fever.** True: fever is among the initial symptoms, although immunosuppressed patients may lack it.\n**D. Prognosis like other atypicals.** False: Legionella pneumonia leads to hospitalization of most patients and ICU care in 30%–50%.\n\nReference · Harrison 22e, Ch. 164, pp. 1272, 1275, Table 164-2.",
     "images": [],
     "topic": 27,
     "law": false,
@@ -343378,7 +344302,74 @@
     "harrisonChapters": [
       164
     ],
-    "harrisonChapter": 164
+    "harrisonChapter": 164,
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Gastrointestinal symptoms.** True: patients presenting with gastrointestinal symptoms are more likely than others to have legionellosis."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Hyponatremia.** True: hyponatremia and renal dysfunction are frequent."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Fever.** True: fever is among the initial symptoms, although immunosuppressed patients may lack it."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Prognosis like other atypicals.** False: Legionella pneumonia leads to hospitalization of most patients and ICU care in 30%–50%."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**Legionella infections carry significant morbidity and mortality: over 90% of patients with pneumonia are hospitalized, 30%–50% need intensive care, and the case-fatality rate is about 10%.** Initial symptoms are nonspecific (fever, myalgias, headache, cough); neurologic or gastrointestinal symptoms make legionellosis more likely, and hyponatremia and renal dysfunction are frequent.\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nReference · Harrison 22e, Ch. 164, pp. 1272, 1275, Table 164-2."
+      }
+    ],
+    "sourceChecked": {
+      "release": "v670",
+      "route": "fix70d-book-check",
+      "source": "Harrison's Principles of Internal Medicine, 22nd ed., Ch. 164",
+      "locator": "pp. 1272, 1275, Table 164-2",
+      "outcome": "VERIFIED",
+      "changedAt": "2026-12-12T23:45:00+02:00"
+    },
+    "content_changed": true
   },
   {
     "id": "pq-69531efac5e60d99",
@@ -343930,12 +344921,11 @@
     "id": "pq-2c0e160b8dde839f",
     "sourceIndex": 6430,
     "kind": "practice",
-    "q": "A 60-year-old man with a past medical history of alcohol use presents with 10 days of fevers, cough productive of purulent sputum, left-sided pleuritic chest pain, and fevers. On physical examination, the patient is cachectic and appears short of breath. His temperature is 38°C, his blood pressure is 107/72 mmHg, his respiratory rate is 18 breaths/min, and his heart rate is 95 beats/min. He has multiple oral caries. His lungs show distant breath sounds throughout, and cavernous breath sounds are noted in the left lower lobe. A computed tomography (CT) scan is shown in Figure III-1. What should you do next?\n\n**FIGURE III-1**\n\n(Image provided by Dr. Ritu Gill, Division of Chest Radiology, Brigham and Women's Hospital, Boston; with permission.)",
+    "q": "A 60-year-old man with alcohol use disorder has 10 days of fever, purulent sputum and left pleuritic pain. He is cachectic, has multiple dental caries and cavernous breath sounds over the left lower lobe; temperature is 38°C and blood pressure 107/72 mmHg. His CT scan is shown in Figure III-1. What is the next step?\n\n**FIGURE III-1**\n\n(Image provided by Dr. Ritu Gill, Division of Chest Radiology, Brigham and Women's Hospital, Boston; with permission.)",
     "o": [
-      "Initiate ampicillin-sulbactam",
-      "Initiate cefepime",
-      "Initiate rifampin, isoniazid, pyrimethamine, and ethambutol",
-      "Initiate vancomycin",
+      "Start ampicillin–sulbactam",
+      "Start cefepime monotherapy",
+      "Start intravenous vancomycin",
       "Perform a thoracentesis"
     ],
     "c": 0,
@@ -343946,7 +344936,7 @@
     "source": "harrison-rq",
     "sourceLine": "Harrison 22e review question · Harrison ch. 132, Lung Abscess",
     "ref": "Harrison 22e review question · Harrison ch. 132, Lung Abscess",
-    "explanation": "**The answer is A.** *(Chap. 132)* This patient's clinical and radiographic presentation is consistent with a lung abscess. The chest CT image demonstrates a dense infiltrate with cavitation and air/fluid levels. The development of primary lung abscesses is thought to originate when chiefly anaerobic bacteria (as well as microaerophilic streptococci) in the gingival crevices are aspirated into the lung parenchyma in a susceptible host. Pneumonitis develops initially (exacerbated in part by tissue damage caused by gastric acid); then, over a period of 7–14 days, the anaerobic bacteria produce parenchymal necrosis and cavitation whose extent depends on host–pathogen interaction. Anaerobes are thought to produce more extensive tissue necrosis in polymicrobial infections in which virulence factors of the various bacteria can act synergistically to cause more significant tissue destruction. The dependent segments (posterior upper lobes and superior lower lobes) are the most common locations of primary lung abscesses, given the predisposition of aspirated materials to be deposited in these areas. Primary lung abscesses often are polymicrobial, primarily including anaerobic organisms as well as microaerophilic streptococci. A *putrid lung abscess* refers to cases with foul-smelling breath, sputum, or empyema; these manifestations are essentially diagnostic of an anaerobic lung abscess. Clinical manifestations initially may be similar to those of pneumonia, with fevers, cough, sputum production, and chest pain; a more chronic and indolent presentation that includes night sweats, fatigue, and anemia is often observed with anaerobic lung abscesses. A subset of patients with putrid lung abscesses may report discolored phlegm and foul-tasting or foul-smelling sputum. Patients with lung abscesses due to nonanaerobic organisms, such as *Staphylococcus aureus*, may present with a more fulminant course characterized by high fevers and rapid progression. Findings on physical examination may include fevers, poor dentition, and/or gingival disease as well as amphoric and/or cavernous breath sounds on lung auscultation. Additional findings may include digital clubbing and the absence of a gag reflex. Lung abscesses are documented by chest imaging. Although a chest radiograph usually detects a thick-walled cavity with an air-fluid level, CT permits better definition and may provide earlier evidence of cavitation. CT may also yield additional information regarding a possible underlying cause of lung abscess, such as malignancy, and may help distinguish a peripheral lung abscess from a pleural infection. This distinction has important implications for treatment because a pleural space infection, such as an empyema, may require urgent drainage. In this case, the patient did not have an empyema. For primary lung abscesses, the recommended regimens are clindamycin or an intravenous (IV)-administered β-lactam/β-lactamase combination, followed—once the patient's condition is stable—by orally administered amoxicillin-clavulanate. However, as clindamycin is associated with a high risk of *Clostridioides difficile* infection, ampicillin-sulbactam may be considered instead. This therapy should be continued until imaging demonstrates that the lung abscess has cleared or regressed to a small scar. Treatment duration may range from 3 to 4 weeks to as long as 14 weeks. The symptoms and imaging are not consistent with tuberculosis; therefore, initiating antituberculosis therapy would be inappropriate. Vancomycin has poor coverage of anaerobic organisms, and the patient does not appear to have a fulminant presentation that would be consistent with an *S. aureus* infection; therefore, vancomycin initiation would be inappropriate. The patient does not have a secondary lung abscess that would cause concern for *Pseudomonas*; therefore, cefepime is overly broad spectrum and does not cover anaerobes well.",
+    "explanation": "**A primary lung abscess follows aspiration and is usually polymicrobial, mainly anaerobes and microaerophilic streptococci; the recommended regimens are clindamycin or an IV beta-lactam/beta-lactamase inhibitor, followed by oral amoxicillin–clavulanate once the patient is stable.** Treatment continues until imaging shows the abscess has cleared or regressed to a small scar.\n\n**A. Ampicillin–sulbactam.** An IV beta-lactam/beta-lactamase inhibitor covers the oral anaerobes of a primary abscess.\n**B. Cefepime.** Pseudomonas and other gram-negative rods are the concern in secondary abscesses; this is a primary aspiration abscess.\n**C. Vancomycin.** S aureus abscesses run a more fulminant course with high fevers; his indolent course and poor dentition point to anaerobes.\n**D. Thoracentesis.** CT shows a parenchymal abscess rather than a pleural collection needing urgent drainage.\n\nReference · Harrison 22e, Ch. 132, pp. 1035–1036.",
     "images": [
       "data/mcq/images/6a5b70dbf9559ba48743.jpg"
     ],
@@ -343959,29 +344949,95 @@
     "harrisonChapters": [
       132
     ],
-    "harrisonChapter": 132
+    "harrisonChapter": 132,
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Ampicillin–sulbactam.** An IV beta-lactam/beta-lactamase inhibitor covers the oral anaerobes of a primary abscess."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Cefepime.** Pseudomonas and other gram-negative rods are the concern in secondary abscesses; this is a primary aspiration abscess."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Vancomycin.** S aureus abscesses run a more fulminant course with high fevers; his indolent course and poor dentition point to anaerobes."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Thoracentesis.** CT shows a parenchymal abscess rather than a pleural collection needing urgent drainage."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**A primary lung abscess follows aspiration and is usually polymicrobial, mainly anaerobes and microaerophilic streptococci; the recommended regimens are clindamycin or an IV beta-lactam/beta-lactamase inhibitor, followed by oral amoxicillin–clavulanate once the patient is stable.** Treatment continues until imaging shows the abscess has cleared or regressed to a small scar.\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nReference · Harrison 22e, Ch. 132, pp. 1035–1036."
+      }
+    ],
+    "sourceChecked": {
+      "release": "v670",
+      "route": "fix70d-book-check",
+      "source": "Harrison's Principles of Internal Medicine, 22nd ed., Ch. 132",
+      "locator": "pp. 1035–1036",
+      "outcome": "VERIFIED",
+      "changedAt": "2026-12-12T23:45:00+02:00"
+    },
+    "content_changed": true
   },
   {
     "id": "pq-b8aa066cc4c7f607",
     "sourceIndex": 6431,
     "kind": "practice",
-    "q": "All of the following statements regarding bacillus Calmette-Guérin (BCG) vaccination are true EXCEPT:",
+    "q": "Which statement about bacille Calmette-Guérin (BCG) vaccination is false?",
     "o": [
-      "BCG dissemination may occur in severely immunosuppressed patients.",
-      "BCG vaccination is recommended at birth in countries with high tuberculosis (TB) prevalence.",
-      "BCG vaccination may cause a false-positive tuberculin skin test.",
-      "BCG vaccine provides protection for infants and children from TB meningitis and miliary disease.",
-      "BCG vaccine provides protection from TB in HIV-infected patients."
+      "Disseminated BCG can occur in severely immunocompromised people",
+      "It is recommended at birth where tuberculosis is highly prevalent",
+      "It protects infants and young children from TB meningitis and miliary TB",
+      "It is recommended to protect HIV-infected adults from tuberculosis"
     ],
-    "c": 4,
+    "c": 3,
     "accepted": [
-      4
+      3
     ],
     "t": "Harrison 22e review question",
     "source": "harrison-rq",
     "sourceLine": "Harrison 22e review question · Harrison ch. 183, Tuberculosis",
     "ref": "Harrison 22e review question · Harrison ch. 183, Tuberculosis",
-    "explanation": "**The answer is E.** *(Chap. 183)* Bacillus Calmette-Guérin (BCG) is derived from an attenuated strain of *Mycobacterium bovis*. It has been available since 1921. Many vaccines are available, but they vary in efficacy from 0–80% in clinical trials. The vaccine protects infants and young children from serious forms of tuberculosis including meningitis and miliary disease. Side effects from the vaccine are rare, but BCG dissemination (BCGitis) may occur in patients with severe combined immunodeficiency or advanced HIV-induced immunosuppression. BCG will cross-react with tuberculin skin testing, but the size of the response wanes with time. BCG vaccination is currently recommended in countries with a high TB prevalence. Infants with unknown HIV infection status, infants of mothers with known HIV infection, and HIV-infected individuals should not receive BCG.",
+    "explanation": "**BCG is recommended for routine use at birth in countries or populations with high TB prevalence and protects infants and young children from serious disseminated forms such as tuberculous meningitis and miliary TB.** HIV-infected adults and children should not receive BCG, because disseminated BCG infection occurs almost exclusively in people with impaired immunity.\n\n**A. Dissemination when immunocompromised.** True: disseminated BCG and death occur mainly in severe combined immunodeficiency or HIV.\n**B. Recommended at birth.** True in high-prevalence countries and populations.\n**C. Protects against meningitis and miliary TB.** True for infants and young children.\n**D. Recommended in HIV.** False: HIV-infected adults and children should not receive BCG.\n\nReference · Harrison 22e, Ch. 183, p. 1401.",
     "images": [],
     "topic": 27,
     "law": false,
@@ -343992,7 +345048,74 @@
     "harrisonChapters": [
       183
     ],
-    "harrisonChapter": 183
+    "harrisonChapter": 183,
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Dissemination when immunocompromised.** True: disseminated BCG and death occur mainly in severe combined immunodeficiency or HIV."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Recommended at birth.** True in high-prevalence countries and populations."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Protects against meningitis and miliary TB.** True for infants and young children."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Recommended in HIV.** False: HIV-infected adults and children should not receive BCG."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**BCG is recommended for routine use at birth in countries or populations with high TB prevalence and protects infants and young children from serious disseminated forms such as tuberculous meningitis and miliary TB.** HIV-infected adults and children should not receive BCG, because disseminated BCG infection occurs almost exclusively in people with impaired immunity.\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nReference · Harrison 22e, Ch. 183, p. 1401."
+      }
+    ],
+    "sourceChecked": {
+      "release": "v670",
+      "route": "fix70d-book-check",
+      "source": "Harrison's Principles of Internal Medicine, 22nd ed., Ch. 183",
+      "locator": "p. 1401",
+      "outcome": "VERIFIED",
+      "changedAt": "2026-12-12T23:45:00+02:00"
+    },
+    "content_changed": true
   },
   {
     "id": "pq-e8147971eaf49309",
@@ -344132,13 +345255,12 @@
     "id": "pq-d43b2242da337bb8",
     "sourceIndex": 6436,
     "kind": "practice",
-    "q": "A 50-year-old man is admitted to the hospital with 3 weeks of progressive malaise, weight loss, and purulent cough. He has a history of alcoholism and frequent emergency department visits due to intoxication. He is a former subprime mortgage broker who is now unemployed and lives with his elderly parents. On examination, he appears disheveled and chronically ill. His temperature is 38.5°C, heart rate is 110 beats/min, blood pressure is 110/65, and respiratory rate is 18 breaths/min, with room air SaO₂ of 93%. He has extremely poor dentition, is coughing up foul-smelling phlegm, and has rhonchi over his right lung base. There is no diffuse adenopathy, and the only other remarkable finding is an enlarged liver. His chest radiograph is shown in Figure III-24. Which of the following is the most appropriate therapy?\n\n**FIGURE III-24**\n\nReproduced with permission from Mandell GL: *Atlas of Infectious Diseases*, Vol VI. Philadelphia: Current Medicine Inc, Churchill Livingstone, 1996.",
+    "q": "A 50-year-old man with alcohol use disorder has 3 weeks of malaise, weight loss and cough with foul-smelling sputum. He has very poor dentition and rhonchi at the right lung base; temperature is 38.5°C. His chest radiograph is shown in Figure III-24. What is the most appropriate therapy?\n\n**FIGURE III-24**\n\nReproduced with permission from Mandell GL: *Atlas of Infectious Diseases*, Vol VI. Philadelphia: Current Medicine Inc, Churchill Livingstone, 1996.",
     "o": [
-      "Ampicillin-sulbactam",
-      "Aztreonam",
-      "Metronidazole",
-      "Micafungin",
-      "Penicillin"
+      "Ampicillin–sulbactam",
+      "Cefepime",
+      "Metronidazole alone",
+      "Penicillin G"
     ],
     "c": 0,
     "accepted": [
@@ -344148,7 +345270,7 @@
     "source": "harrison-rq",
     "sourceLine": "Harrison 22e review question · Harrison ch. 132, Lung Abscess",
     "ref": "Harrison 22e review question · Harrison ch. 132, Lung Abscess",
-    "explanation": "**The answer is A.** *(Chap. 132)* This patient has a typical right lower lobe lung abscess likely related to alcoholism and aspiration. The history of a few weeks of illness with constitutional findings is typical. The radiograph shows an abscess with air-fluid level in the right lower lobe. Therapy should be directed to the upper airway anaerobic bacteria. For primary lung abscesses, the recommended regimens are either ampicillin-sulbactam (transitioned to oral amoxicillin-clavulanate once the patient is stable) or clindamycin. However, given risks of clindamycin including *Clostridioides difficile* infection, ampicillin-sulbactam may be preferred. Antibiotic therapy should be continued until imaging demonstrates that the lung abscess has cleared or regressed to a small scar. Treatment duration may range from 3–4 weeks to as long as 14 weeks. One small study suggested that moxifloxacin (400 mg/d PO) is as effective and well tolerated as ampicillin-sulbactam. Notably, metronidazole is not effective as a single agent; it covers anaerobic organisms but not the microaerophilic streptococci that are often components of the mixed flora of primary lung abscesses. Aztreonam has predominant activity against gram-negative bacteria, and micafungin is an antifungal agent; neither has activity against oral anaerobes. Penicillin is traditional therapy for lung abscess but is not as effective as ampicillin-sulbactam or clindamycin.",
+    "explanation": "**Foul-smelling sputum is essentially diagnostic of an anaerobic (putrid) lung abscess, and the recommended regimens for a primary abscess are clindamycin or an IV beta-lactam/beta-lactamase inhibitor followed by oral amoxicillin–clavulanate.** Penicillin was the historical choice, but oral anaerobes can produce beta-lactamases.\n\n**A. Ampicillin–sulbactam.** A beta-lactam/beta-lactamase inhibitor covers the mixed anaerobic flora.\n**B. Cefepime.** Antipseudomonal cover suits secondary abscesses, not a primary aspiration abscess.\n**C. Metronidazole alone.** Not effective as a single agent: it misses the microaerophilic streptococci of the mixed flora.\n**D. Penicillin G.** Oral anaerobes can produce beta-lactamases, and clindamycin proved superior to penicillin.\n\nReference · Harrison 22e, Ch. 132, pp. 1035–1036.",
     "images": [
       "data/mcq/images/fae9e91d6d635349028b.jpg"
     ],
@@ -344161,7 +345283,74 @@
     "harrisonChapters": [
       132
     ],
-    "harrisonChapter": 132
+    "harrisonChapter": 132,
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Ampicillin–sulbactam.** A beta-lactam/beta-lactamase inhibitor covers the mixed anaerobic flora."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Cefepime.** Antipseudomonal cover suits secondary abscesses, not a primary aspiration abscess."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Metronidazole alone.** Not effective as a single agent: it misses the microaerophilic streptococci of the mixed flora."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Penicillin G.** Oral anaerobes can produce beta-lactamases, and clindamycin proved superior to penicillin."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**Foul-smelling sputum is essentially diagnostic of an anaerobic (putrid) lung abscess, and the recommended regimens for a primary abscess are clindamycin or an IV beta-lactam/beta-lactamase inhibitor followed by oral amoxicillin–clavulanate.** Penicillin was the historical choice, but oral anaerobes can produce beta-lactamases.\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nReference · Harrison 22e, Ch. 132, pp. 1035–1036."
+      }
+    ],
+    "sourceChecked": {
+      "release": "v670",
+      "route": "fix70d-book-check",
+      "source": "Harrison's Principles of Internal Medicine, 22nd ed., Ch. 132",
+      "locator": "pp. 1035–1036",
+      "outcome": "VERIFIED",
+      "changedAt": "2026-12-12T23:45:00+02:00"
+    },
+    "content_changed": true
   },
   {
     "id": "pq-881784c4a2f7bb48",
@@ -344601,13 +345790,12 @@
     "id": "pq-160fd885b2bf55f7",
     "sourceIndex": 6450,
     "kind": "practice",
-    "q": "A 69-year-old woman who lives at home is admitted to the intensive care unit with respiratory failure. She has fever to 39°C, obtundation, and bilateral parenchymal consolidation on chest imaging. Her family notes 3–4 days of abdominal pain, nausea, and vomiting prompting strong consideration of *Legionella* pneumonia. Which of the following tests has the highest sensitivity for *Legionella*?",
+    "q": "A 69-year-old woman is admitted to intensive care with respiratory failure, fever of 39°C, obtundation and bilateral consolidation after 3–4 days of abdominal pain, nausea and vomiting. Legionella pneumonia is suspected. Which test is most sensitive?",
     "o": [
-      "Antibody testing",
-      "Culture of sputum",
-      "Polymerase chain reaction (PCR) of bronchoalveolar lavage",
-      "Direct fluorescent staining of sputum",
-      "Urinary antigen testing"
+      "Paired antibody titers",
+      "Sputum culture on BCYE agar",
+      "PCR of lavage fluid",
+      "Urinary antigen test"
     ],
     "c": 2,
     "accepted": [
@@ -344617,7 +345805,7 @@
     "source": "harrison-rq",
     "sourceLine": "Harrison 22e review question · Harrison ch. 164, Legionella Infections",
     "ref": "Harrison 22e review question · Harrison ch. 164, Legionella Infections",
-    "explanation": "**The answer is C.** *(Chap. 164)* Cultures—of sputum, bronchoalveolar lavage fluid, lung tissue, or extrapulmonary sites—are the gold standard for diagnosis of *Legionella* pneumonia because they are critical for epidemiologic investigations. *Legionella* species require special nutrients, such as cysteine, for growth and therefore require specialized media, such as buffered charcoal yeast extract (BCYE) agar. Legionellae grow slowly, usually over 3–5 days, with non-*pneumophila* species often requiring longer incubation times. Unfortunately, because of current community-acquired pneumonia guidelines, patients are often treated empirically, and many either never have samples sent for *Legionella*-specific cultures or have such samples collected only after antibiotic administration, which decreases sensitivity. Meanwhile, *Legionella* urinary antigen tests are widely available at many hospitals and commercial laboratories and are characterized by ease of use, simple specimen collection, rapid turnaround time, high sensitivity, and the ability to detect the most prevalent *Legionella* species associated with clinical disease—*L. pneumophila* serotype 1. Urinary antigen testing has limitations, however: it detects only *L. pneumophila* serotype 1 and gives false-negative results in most cases caused by clinically important non–serotype 1 *L. pneumophila* and non-*pneumophila* species. Sensitivity for *L. pneumophila* serotype 1 is ~70% for most assays, but specificity is very high. The urinary antigen test can be negative very early in the disease and can remain positive for months after an infection. Acute- and convalescent-phase titers of antibody to *Legionella* have limited sensitivity in diagnosing acute Legionnaires’ disease but can be useful during outbreak investigations. The sensitivity of direct fluorescent antibody (DFA) testing of sputum is lower than that of other testing modalities, ranging from 20 to 70% depending on the assay used. Polymerase chain reaction (PCR), loop-mediated isothermal amplification (LAMP), and other nucleic acid amplification tests are highly sensitive for lower respiratory tract specimens (e.g., sputum) and are becoming more widely available. Molecular methods can detect *Legionella* from multiple sources but are most commonly used for respiratory specimens such as sputum and bronchoalveolar lavage fluid. PCR is more sensitive than culture; in some studies, up to two to four times as many cases of lower tract disease were detected only by molecular methods.",
+    "explanation": "**PCR and other nucleic acid amplification tests are highly sensitive for lower respiratory tract specimens and more sensitive than culture, detecting up to two to four times as many cases in some studies, including during antibiotic therapy.** Culture remains the gold standard for epidemiologic work, and the urinary antigen detects only L pneumophila serotype 1.\n\n**A. Antibody titers.** Serology has limited sensitivity for acute disease and is mainly an epidemiologic tool.\n**B. Sputum culture.** Culture is the gold standard but less sensitive than PCR, especially after antibiotics.\n**C. PCR of lavage fluid.** Molecular testing of lower respiratory specimens is the most sensitive.\n**D. Urinary antigen.** Sensitivity is about 70% for L pneumophila serotype 1, and it misses other serotypes and species.\n\nReference · Harrison 22e, Ch. 164, pp. 1273–1275.",
     "images": [],
     "topic": 27,
     "law": false,
@@ -344628,7 +345816,74 @@
     "harrisonChapters": [
       164
     ],
-    "harrisonChapter": 164
+    "harrisonChapter": 164,
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Antibody titers.** Serology has limited sensitivity for acute disease and is mainly an epidemiologic tool."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Sputum culture.** Culture is the gold standard but less sensitive than PCR, especially after antibiotics."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". PCR of lavage fluid.** Molecular testing of lower respiratory specimens is the most sensitive."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Urinary antigen.** Sensitivity is about 70% for L pneumophila serotype 1, and it misses other serotypes and species."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**PCR and other nucleic acid amplification tests are highly sensitive for lower respiratory tract specimens and more sensitive than culture, detecting up to two to four times as many cases in some studies, including during antibiotic therapy.** Culture remains the gold standard for epidemiologic work, and the urinary antigen detects only L pneumophila serotype 1.\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nReference · Harrison 22e, Ch. 164, pp. 1273–1275."
+      }
+    ],
+    "sourceChecked": {
+      "release": "v670",
+      "route": "fix70d-book-check",
+      "source": "Harrison's Principles of Internal Medicine, 22nd ed., Ch. 164",
+      "locator": "pp. 1273–1275",
+      "outcome": "VERIFIED",
+      "changedAt": "2026-12-12T23:45:00+02:00"
+    },
+    "content_changed": true
   },
   {
     "id": "pq-831d1ad133b24b37",
@@ -345003,13 +346258,12 @@
     "id": "pq-258fcc4f19f82522",
     "sourceIndex": 6462,
     "kind": "practice",
-    "q": "All of the following individuals receiving tuberculin skin purified protein derivative (PPD) reactions should be treated for latent tuberculosis EXCEPT:",
+    "q": "Which person with this tuberculin skin test (PPD) result should not be treated for tuberculosis infection?",
     "o": [
-      "A 23-year-old injection drug user who is HIV negative and has a 12-mm PPD reaction.",
-      "A 38-year-old fourth grade teacher who has a 7-mm PPD reaction and no known exposures to active tuberculosis; she has never been tested with a PPD previously.",
-      "A 43-year-old individual in the Peace Corps working in sub-Saharan Africa who has a 10-mm PPD reaction; 18 months ago, the PPD reaction was 3 mm.",
-      "A 55-year-old man who is HIV positive and has a negative PPD; his partner was recently diagnosed with cavitary tuberculosis.",
-      "A 72-year-old man who is receiving chemotherapy for non-Hodgkin lymphoma and has a 16-mm PPD reaction."
+      "A 23-year-old HIV-negative injection drug user with 12 mm of induration",
+      "A 38-year-old teacher with no known exposure and 7 mm on a first test",
+      "A 55-year-old HIV-positive man with a negative PPD whose partner has cavitary TB",
+      "A 72-year-old man on chemotherapy for lymphoma with 16 mm of induration"
     ],
     "c": 1,
     "accepted": [
@@ -345019,7 +346273,7 @@
     "source": "harrison-rq",
     "sourceLine": "Harrison 22e review question · Harrison ch. 183, Tuberculosis",
     "ref": "Harrison 22e review question · Harrison ch. 183, Tuberculosis",
-    "explanation": "**The answer is B.** *(Chap. 183)* The aim of treatment of latent tuberculosis is to prevent development of active disease, and the tuberculin skin test (PPD) is the most common means of identifying cases of latent tuberculosis in high-risk groups. To perform a tuberculin skin test, 5 tuberculin units of PPD are placed subcutaneously in the forearm. The degree of induration is determined after 48–72 hours. Erythema only does not count as a positive reaction to the PPD. The size of the reaction to the tuberculin skin test determines whether individuals should receive treatment for latent tuberculosis (Table III-157). In general, individuals in low-risk groups should not be tested. However, if tested, a reaction >15 mm is required to be considered as positive. School teachers are considered low-risk individuals. Thus, the reaction of 7 mm is not a positive result, and treatment is not required. A size of ≥10 mm is considered positive in individuals who have been infected within 2 years or those with high-risk medical conditions. The individual working in an area where tuberculosis is endemic and who has tested newly positive by skin testing should be treated as a newly infected individual. High-risk medical conditions for which treatment of latent tuberculosis is recommended include diabetes mellitus, injection drug use, end-stage renal disease, rapid weight loss, and hematologic disorders. PPD reactions ≥5 mm are considered positive for latent tuberculosis in individuals with fibrotic lesions on chest radiograph, those with close contact with an infected person, and those with HIV or who are otherwise immunosuppressed. There are two situations in which treatment for latent tuberculosis is recommended regardless of the results on skin testing. First, infants and children who have had close contact with an actively infected person should be treated. After 2 months of therapy, a skin test should be performed. Treatment can be discontinued if the skin test remains negative at that time. Also, individuals who are HIV positive and have had close contact with an infected person should be treated regardless of skin test results.\n\n||\n\nTABLE III-157\n\nTuberculin Reaction Size and Treatment of Latent *Mycobacterium tuberculosis* Infection\n\n| Risk Group | Tuberculin Reaction Size (mm) |\n| --- | --- |\n| HIV-infected persons | ≥5 |\n| Recent contacts of a patient with tuberculosis (TB) | ≥5^*a* |\n| Organ transplant recipients | ≥5 |\n| Persons with fibrotic lesions consistent with old TB on chest radiography | ≥5 |\n| Persons who are immunosuppressed, e.g., due to the use of glucocorticoids or tumor necrosis factor-α inhibitors | ≥5 |\n| Persons with high-risk medical conditions^*b* | ≥5 |\n| Recent immigrants (≤5 years) from high-prevalence countries | ≥10 |\n| Injection drug users | ≥10 |\n| Mycobacteriology laboratory personnel; residents and employees of high-risk congregate settings^*c* | ≥10 |\n| Children <5 years of age; children and adolescents exposed to adults in high-risk categories | ≥10 |\n| Low-risk persons^*d* | ≥15 |\n\n^*a*Tuberculin-negative contacts, especially children, should receive prophylaxis for 2–3 months after contact ends and should then undergo repeat tuberculin skin testing (TST). Those whose results remain negative should discontinue prophylaxis. HIV-infected contacts should receive a full course of treatment regardless of TST results.\n\n^*b*These conditions include silicosis and end-stage renal disease managed by hemodialysis.\n\n^*c*These settings include correctional facilities, nursing homes, homeless shelters, and hospitals and other healthcare facilities.\n\n^*d*Except for employment purposes where longitudinal TST screening is anticipated, TST is not indicated for these low-risk persons. A decision to treat should be based on individual risk/benefit considerations.\n\n*Source:* Adapted with permission from Centers for Disease Control and Prevention: TB elimination—treatment options for latent tuberculosis infection (2011)",
+    "explanation": "**The tuberculin cutoff for preventive treatment depends on risk: 5 mm for people with HIV, recent contacts, transplant recipients and the immunosuppressed; 10 mm for injection drug users, recent immigrants and high-risk settings; and 15 mm for low-risk persons, in whom the test is not indicated except for employment.** People living with HIV exposed to an infectious patient should receive preventive treatment regardless of the test result.\n\n**A. Injection drug user, 12 mm.** Above the 10-mm cutoff for injection drug users: treat.\n**B. Teacher, 7 mm.** Low risk with a 15-mm cutoff: 7 mm does not warrant treatment.\n**C. HIV with an infectious contact.** PLWH exposed to an infectious case are treated regardless of the test.\n**D. Chemotherapy, 16 mm.** Above any cutoff, and immunosuppression lowers it to 5 mm: treat.\n\nReference · Harrison 22e, Ch. 183, pp. 1401–1402, Table 183-5.",
     "images": [],
     "topic": 27,
     "law": false,
@@ -345030,19 +346284,85 @@
     "harrisonChapters": [
       183
     ],
-    "harrisonChapter": 183
+    "harrisonChapter": 183,
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Injection drug user, 12 mm.** Above the 10-mm cutoff for injection drug users: treat."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Teacher, 7 mm.** Low risk with a 15-mm cutoff: 7 mm does not warrant treatment."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". HIV with an infectious contact.** PLWH exposed to an infectious case are treated regardless of the test."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Chemotherapy, 16 mm.** Above any cutoff, and immunosuppression lowers it to 5 mm: treat."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**The tuberculin cutoff for preventive treatment depends on risk: 5 mm for people with HIV, recent contacts, transplant recipients and the immunosuppressed; 10 mm for injection drug users, recent immigrants and high-risk settings; and 15 mm for low-risk persons, in whom the test is not indicated except for employment.** People living with HIV exposed to an infectious patient should receive preventive treatment regardless of the test result.\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nReference · Harrison 22e, Ch. 183, pp. 1401–1402, Table 183-5."
+      }
+    ],
+    "sourceChecked": {
+      "release": "v670",
+      "route": "fix70d-book-check",
+      "source": "Harrison's Principles of Internal Medicine, 22nd ed., Ch. 183",
+      "locator": "pp. 1401–1402, Table 183-5",
+      "outcome": "VERIFIED",
+      "changedAt": "2026-12-12T23:45:00+02:00"
+    },
+    "content_changed": true
   },
   {
     "id": "pq-3680dc88f513b571",
     "sourceIndex": 6463,
     "kind": "practice",
-    "q": "A 30-year-old man is admitted to the hospital for active pulmonary tuberculosis with a positive sputum acid-fast bacilli smear. He is HIV positive with a CD4 count of 45/μL and is not on highly active antiretroviral therapy. Which of the following is the most appropriate initial therapy?",
+    "q": "A 30-year-old man with HIV, a CD4 count of 45/µL and no antiretroviral therapy is admitted with smear-positive pulmonary tuberculosis and no CNS involvement. What is the most appropriate initial therapy?",
     "o": [
-      "Isoniazid, rifampin, ethambutol, and pyrazinamide alone",
-      "Isoniazid, rifampin, ethambutol, and pyrazinamide; initiate antiretroviral therapy within 2 weeks",
-      "Isoniazid, rifampin, ethambutol, pyrazinamide, and streptomycin",
-      "Isoniazid, rifampin, and ethambutol",
-      "Withhold therapy until sensitivities are available"
+      "Four first-line drugs, with ART after TB treatment",
+      "Four first-line drugs, with ART within 2 weeks",
+      "Four first-line drugs plus streptomycin",
+      "No treatment until susceptibility results return"
     ],
     "c": 1,
     "accepted": [
@@ -345052,7 +346372,7 @@
     "source": "harrison-rq",
     "sourceLine": "Harrison 22e review question · Harrison ch. 183, Tuberculosis",
     "ref": "Harrison 22e review question · Harrison ch. 183, Tuberculosis",
-    "explanation": "**The answer is B.** *(Chap. 183)* The treatment regimen of choice for virtually all forms of drug-susceptible tuberculosis (TB) in adults consists of a 2-month initial (intensive) phase of isoniazid, rifampin, pyrazinamide, and ethambutol followed by a 4-month continuation phase of isoniazid and rifampin (Table III-156). This regimen can cure TB in >90% of patients. Treatment should be given daily throughout the course. Systematic reviews have demonstrated that the use of an intermittent thrice-weekly regimen in the intensive phase is associated with increased risk of treatment failure, relapse, and acquisition of drug resistance. Furthermore, a thrice-weekly regimen in the continuation phase only has been associated with increased rates of failure and relapse, while a twice-weekly regimen in the continuation phase increased the risk of acquisition of drug resistance as well as rates of failure and relapse. Therefore, the World Health Organization now recommends that TB treatment in all cases be administered daily. The 2016 guidelines by the American Thoracic Society, the Centers for Disease Control and Prevention, and the Infectious Diseases Society of America, while recommending daily administration of drugs, include a provision for use of intermittent thrice-weekly supervised regimens among patients who are not infected with HIV and are at low risk of relapse (i.e., have pulmonary TB caused by drug-susceptible organisms that, at the start of treatment, is noncavitary and/or sputum smear negative). The same guidelines suggest that a 4-month regimen consisting of isoniazid, rifampin, pyrazinamide, and ethambutol may be adequate for treatment of HIV-negative adults with sputum smear–negative and culture-negative pulmonary TB (i.e., paucibacillary TB). Several observational studies and randomized controlled trials have shown that treatment of HIV-associated TB with anti-TB drugs and simultaneous use of antiretroviral treatment (ART) are associated with significant reductions in mortality risk and AIDS-related events. Evidence from randomized controlled trials shows that early initiation of ART during anti-TB treatment is associated with a 34–68% reduction in mortality rates, with especially good results in patients with CD4+ T-cell counts of <50/μL. Therefore, the main aim in the management of HIV-associated TB is to initiate anti-TB treatment and to immediately consider initiating or continuing ART. All HIV-infected TB patients, regardless of CD4+ T-cell count, are candidates for ART, which optimally is initiated as soon as possible after the diagnosis of TB and within the first 8 weeks of anti-TB therapy; ART should be started within the first 2 weeks of TB treatment for profoundly immunosuppressed patients with CD4+ T-cell counts of <50/μL.\n\n||\n\nTABLE III-156\n\nRecommended Antituberculosis Treatment Regimens\n\n| Indication | Initial Phase |  | Continuation Phase |  |\n| --- | --- | --- | --- | --- |\n| Duration, Months | Drugs | Duration, Months | Drugs |  |\n| New smear- or culture-positive cases | 2 | HRZE^*a*,*b* | 4 | HR^*a*,*c* |\n| New culture-negative cases | 2 | HRZE^*a* | 4 | HR^*a*,*d* |\n| Pregnancy | 2 | HRE^*e* | 7 | HR |\n| Relapses and treatment default^*f* | ←Tailored according to rapid drug susceptibility testing→ |  |  |  |\n| Failures^*f* | ←Tailored according to rapid drug susceptibility testing→ |  |  |  |\n| Resistance (or intolerance) to H | Throughout (6) | RZEQ |  |  |\n| Resistance (or intolerance) to R | ←Same as for MDR-TB; see below→ |  |  |  |\n| MDR-TB (resistance to at least H + R) | ←See Tables 173-4 and 173-5 in HPIM 20→ |  |  |  |\n| XDR-TB | ←See Table 173-4 in HPIM 20→ |  |  |  |\n| Intolerance to Z | 2 | HRE | 7 | HR |\n\n^*a*All drugs should be given daily.\n\n^*b*Streptomycin was used in the past in place of ethambutol but is no longer considered a first-line drug.\n\n^*c*A clinical trial showed that HIV-negative patients with noncavitary pulmonary tuberculosis who have negative sputum acid-fast bacilli smears after the initial phase of treatment can be given once-weekly rifapentine/isoniazid in the continuation phase. However, this regimen is rarely used.\n\n^*d*The American Thoracic Society, the Centers for Disease Control and Prevention, and the Infectious Diseases Society of America suggest that a 2-month continuation phase could be used in HIV-seronegative patients with sputum smear–negative and culture-negative TB.\n\n^*e*The 6-month regimen with pyrazinamide can probably be used safely during pregnancy and is recommended by the WHO and the International Union Against Tuberculosis and Lung Disease. If pyrazinamide is not included in the initial treatment regimen, the minimal duration of therapy is 9 months.\n\n^*f*The availability of rapid molecular methods to identify drug resistance allows initiation of a proper regimen at the start of treatment.\n\n*Abbreviations:* E, ethambutol; H, isoniazid; MDR-TB, multidrug-resistant tuberculosis; Q, a quinolone antibiotic; R, rifampin; WHO, World Health Organization; XDR-TB, extensively drug-resistant tuberculosis; Z, pyrazinamide.",
+    "explanation": "**All HIV-infected TB patients are candidates for ART, optimally started as soon as possible and within the first 2 weeks of anti-TB therapy, especially with CD4 counts below 50/µL; early ART reduces mortality by 34%–68%.** The standard daily regimen of isoniazid, rifampin, pyrazinamide and ethambutol is used; ART is delayed for 8 weeks only when TB involves the CNS.\n\n**A. ART after TB treatment.** Deferring ART forgoes the 34%–68% mortality reduction of early treatment; ART is delayed 8 weeks only for CNS TB.\n**B. ART within 2 weeks.** Isoniazid, rifampin, pyrazinamide and ethambutol with ART within 2 weeks fits a CD4 count below 50/µL.\n**C. Plus streptomycin.** The four first-line drugs are isoniazid, rifampin, pyrazinamide and ethambutol; streptomycin is not added.\n**D. Wait for susceptibilities.** Treatment aims to prevent death and to interrupt transmission by rendering the patient noninfectious, so it starts with the standard regimen.\n\nReference · Harrison 22e, Ch. 183, pp. 1394, 1400.",
     "images": [],
     "topic": 27,
     "law": false,
@@ -345063,7 +346383,74 @@
     "harrisonChapters": [
       183
     ],
-    "harrisonChapter": 183
+    "harrisonChapter": 183,
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". ART after TB treatment.** Deferring ART forgoes the 34%–68% mortality reduction of early treatment; ART is delayed 8 weeks only for CNS TB."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". ART within 2 weeks.** Isoniazid, rifampin, pyrazinamide and ethambutol with ART within 2 weeks fits a CD4 count below 50/µL."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Plus streptomycin.** The four first-line drugs are isoniazid, rifampin, pyrazinamide and ethambutol; streptomycin is not added."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Wait for susceptibilities.** Treatment aims to prevent death and to interrupt transmission by rendering the patient noninfectious, so it starts with the standard regimen."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**All HIV-infected TB patients are candidates for ART, optimally started as soon as possible and within the first 2 weeks of anti-TB therapy, especially with CD4 counts below 50/µL; early ART reduces mortality by 34%–68%.** The standard daily regimen of isoniazid, rifampin, pyrazinamide and ethambutol is used; ART is delayed for 8 weeks only when TB involves the CNS.\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nReference · Harrison 22e, Ch. 183, pp. 1394, 1400."
+      }
+    ],
+    "sourceChecked": {
+      "release": "v670",
+      "route": "fix70d-book-check",
+      "source": "Harrison's Principles of Internal Medicine, 22nd ed., Ch. 183",
+      "locator": "pp. 1394, 1400",
+      "outcome": "VERIFIED",
+      "changedAt": "2026-12-12T23:45:00+02:00"
+    },
+    "content_changed": true
   },
   {
     "id": "pq-c7d4ecb8d921e4c0",
