@@ -2,6 +2,13 @@
   "schema": 1,
   "releases": [
     {
+      "version": "v659",
+      "date": "2026-12-12",
+      "changes": [
+        "Questions: 52 past-paper explanations get back the Key note on where the book contradicts itself or a guideline differs; 6 practice explanations lose a stray dot after the option header."
+      ]
+    },
+    {
       "version": "v658",
       "date": "2026-12-12",
       "changes": [
