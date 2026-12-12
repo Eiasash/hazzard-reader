@@ -296760,19 +296760,19 @@
     "id": "mcq-f687b1966c9dfa3e49f7f07a",
     "sourceIndex": 5200,
     "kind": "practice",
-    "q": "Which static lung volume remains relatively constant with normal aging in Hazzard’s account?",
+    "q": "An 85-year-old never-smoker has lung volumes measured by plethysmography. Which measurement is expected to be about the same as when she was young?",
     "o": [
-      "Residual lung volume",
-      "Functional residual capacity",
+      "Residual volume",
+      "Resting lung volume",
       "Total lung capacity",
-      "Expiratory reserve volume"
+      "Forced vital capacity"
     ],
     "c": 2,
     "accepted": [
       2
     ],
     "t": "Hazzard",
-    "explanation": "**Total lung capacity stays relatively constant with aging because opposing forces cancel.** Reduced lung elastic recoil tends to increase lung inflation. A stiffer, smaller chest wall counteracts that expansion to preserve total lung capacity.\n\n**A. Residual lung volume increases.** Residual volume rises with age because lost elasticity promotes early airway closure.\n**B. Functional residual capacity increases.** Functional residual capacity rises as weaker inward lung recoil shifts resting equilibrium.\n**C. Total lung capacity stays constant.** Weaker lung recoil and a stiffer chest wall offset each other on TLC (p. 1231).\n**D. Expiratory reserve volume changes.** Expiratory reserve volume reflects the difference between functional residual capacity and residual volume.\n\nReference · Hazzard 8e, pp. 1230–1231, 1237–1238, Table 81-1. Harrison 22e, pp. 2202, 2206, 2262. Sharma 2006, Clin Interv Aging.",
+    "explanation": "**Total lung capacity stays relatively constant with aging because two changes cancel out.** Reduced lung elasticity makes the lungs tend to rest at a larger volume and raises TLC, while the chest wall becomes smaller and stiffer with loss of vertebral height and calcified rib joints, which lowers it.\n\n**A. Residual volume.** Loss of elasticity leaves more air in the lung after maximal exhalation, so air trapping increases.\n**B. Resting lung volume.** With reduced inward recoil the lungs tend to rest at a larger volume.\n**C. Total lung capacity.** The opposing lung and chest-wall changes leave TLC relatively constant.\n**D. Forced vital capacity.** More air trapping and weaker diaphragmatic strength reduce the FVC.\n\nReference · Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 80, p. 1231",
     "ref": "Hazzard 8e (marked) · p. 1231",
     "images": [],
     "topic": 21,
@@ -296782,12 +296782,12 @@
     "sourceType": "Hazzard practice",
     "label": "Source: Hazzard 8e (marked) · p. 1231",
     "sourceChecked": {
-      "release": "v369",
-      "route": "round5-audit",
+      "release": "v670",
+      "route": "fix70c-source-review",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed.",
       "locator": "p. 1231",
       "outcome": "VERIFIED",
-      "changedAt": "2026-11-30T07:00:00+00:00"
+      "changedAt": "2026-12-12T23:22:39+02:00"
     },
     "content_changed": true,
     "optionRationales": [
@@ -296795,34 +296795,34 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Residual lung volume increases.** Residual volume rises with age because lost elasticity promotes early airway closure."
+          "body": ". Residual volume.** Loss of elasticity leaves more air in the lung after maximal exhalation, so air trapping increases."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Functional residual capacity increases.** Functional residual capacity rises as weaker inward lung recoil shifts resting equilibrium."
+          "body": ". Resting lung volume.** With reduced inward recoil the lungs tend to rest at a larger volume."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Total lung capacity stays constant.** Weaker lung recoil and a stiffer chest wall offset each other on TLC (p. 1231)."
+          "body": ". Total lung capacity.** The opposing lung and chest-wall changes leave TLC relatively constant."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Expiratory reserve volume changes.** Expiratory reserve volume reflects the difference between functional residual capacity and residual volume."
+          "body": ". Forced vital capacity.** More air trapping and weaker diaphragmatic strength reduce the FVC."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Total lung capacity stays relatively constant with aging because opposing forces cancel.** Reduced lung elastic recoil tends to increase lung inflation. A stiffer, smaller chest wall counteracts that expansion to preserve total lung capacity.\n"
+        "text": "**Total lung capacity stays relatively constant with aging because two changes cancel out.** Reduced lung elasticity makes the lungs tend to rest at a larger volume and raises TLC, while the chest wall becomes smaller and stiffer with loss of vertebral height and calcified rib joints, which lowers it.\n"
       },
       {
         "options": [
@@ -296845,7 +296845,7 @@
         ]
       },
       {
-        "text": "\nReference · Hazzard 8e, pp. 1230–1231, 1237–1238, Table 81-1. Harrison 22e, pp. 2202, 2206, 2262. Sharma 2006, Clin Interv Aging."
+        "text": "\nReference · Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 80, p. 1231"
       }
     ]
   },
@@ -296853,7 +296853,7 @@
     "id": "mcq-a065c3f2a61bcd14fc02113b",
     "sourceIndex": 5201,
     "kind": "practice",
-    "q": "Why does the FEV1 to FVC ratio fall with aging?",
+    "q": "An 82-year-old never-smoker's spirometry shows a lower FEV1/FVC ratio than she had in her 40s. Which explains the change?",
     "o": [
       "FVC falls more than FEV1 does",
       "FEV1 falls more than FVC does",
@@ -296865,7 +296865,7 @@
       1
     ],
     "t": "Hazzard",
-    "explanation": "**Normal aging lowers the FEV1/FVC ratio because FEV1 falls faster than FVC.** Airway thickening, higher smooth-muscle tone, and diaphragm weakness sharply reduce FEV1. Clinicians compare an older adult's ratio against age-adjusted lower limits of normal.\n\n**A. FVC falling more than FEV1.** A larger drop in FVC than FEV1 would raise the spirometric ratio.\n**B. FEV1 falling more than FVC.** Airway narrowing and diaphragm weakness reduce FEV1 more steeply than FVC (p. 1231).\n**C. FEV1 rising as FVC falls.** FEV1 steadily declines throughout adult life after peaking in young adulthood.\n**D. Rising lung volumes with age.** Spirometric volumes peak in early adulthood and decline from the fourth decade.\n\nReference · Hazzard 8e, pp. 1229–1231, 1238, Table 81-1. Harrison 22e, pp. 2207, 2253, 2262. Sharma 2006, Clin Interv Aging.",
+    "explanation": "**Aging lungs develop progressive obstruction because FEV1 falls more than FVC.** Bronchial thickening, higher smooth muscle tone and diaphragmatic weakness lower FEV1; FVC also falls, through weaker diaphragm and air trapping, but by less.\n\n**A. FVC falls more.** A larger fall in FVC would raise the ratio.\n**B. FEV1 falls more.** The reductions in FVC are less than those in FEV1, so the ratio drops.\n**C. FEV1 rises, FVC falls.** FEV1 declines over time.\n**D. Both rise.** Both FEV1 and FVC decline with aging.\n\nReference · Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 80, p. 1231",
     "ref": "Hazzard 8e (marked) · p. 1231",
     "images": [],
     "topic": 21,
@@ -296875,46 +296875,46 @@
     "sourceType": "Hazzard practice",
     "label": "Source: Hazzard 8e (marked) · p. 1231",
     "sourceChecked": {
-      "release": "v369",
-      "route": "round5-audit",
+      "release": "v670",
+      "route": "fix70c-source-review",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed.",
       "locator": "p. 1231",
       "outcome": "VERIFIED",
-      "changedAt": "2026-11-30T07:00:00+00:00"
+      "changedAt": "2026-12-12T23:22:39+02:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". FVC falling more than FEV1.** A larger drop in FVC than FEV1 would raise the spirometric ratio."
+          "body": ". FVC falls more.** A larger fall in FVC would raise the ratio."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". FEV1 falling more than FVC.** Airway narrowing and diaphragm weakness reduce FEV1 more steeply than FVC (p. 1231)."
+          "body": ". FEV1 falls more.** The reductions in FVC are less than those in FEV1, so the ratio drops."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". FEV1 rising as FVC falls.** FEV1 steadily declines throughout adult life after peaking in young adulthood."
+          "body": ". FEV1 rises, FVC falls.** FEV1 declines over time."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Rising lung volumes with age.** Spirometric volumes peak in early adulthood and decline from the fourth decade."
+          "body": ". Both rise.** Both FEV1 and FVC decline with aging."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Normal aging lowers the FEV1/FVC ratio because FEV1 falls faster than FVC.** Airway thickening, higher smooth-muscle tone, and diaphragm weakness sharply reduce FEV1. Clinicians compare an older adult's ratio against age-adjusted lower limits of normal.\n"
+        "text": "**Aging lungs develop progressive obstruction because FEV1 falls more than FVC.** Bronchial thickening, higher smooth muscle tone and diaphragmatic weakness lower FEV1; FVC also falls, through weaker diaphragm and air trapping, but by less.\n"
       },
       {
         "options": [
@@ -296937,9 +296937,10 @@
         ]
       },
       {
-        "text": "\nReference · Hazzard 8e, pp. 1229–1231, 1238, Table 81-1. Harrison 22e, pp. 2207, 2253, 2262. Sharma 2006, Clin Interv Aging."
+        "text": "\nReference · Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 80, p. 1231"
       }
-    ]
+    ],
+    "content_changed": true
   },
   {
     "id": "mcq-533f173c608bd82b3914a8b5",
@@ -296957,7 +296958,7 @@
       0
     ],
     "t": "Hazzard",
-    "explanation": "**Normal aging lowers DLCO through alveolar capillary loss and ventilation–perfusion mismatch.** Fewer pulmonary capillaries reduce the surface area available for gas transfer. Gravity-driven apical ventilation and basal perfusion further widen ventilation–perfusion mismatch.\n\n**A. Capillary loss and V/Q mismatch.** Fewer alveolar capillaries shrink the gas-exchange membrane while V/Q mismatch wastes ventilation (p. 1231).\n**B. Bronchial thickening and smooth-muscle tone.** Airway thickening and higher smooth-muscle tone lower FEV1 rather than DLCO.\n**C. Vertebral and rib-joint chest stiffening.** Chest-wall stiffening offsets lost lung recoil to keep total lung capacity steady.\n**D. Reduced ciliary mucus clearance.** Slower ciliary beating impairs debris clearance and raises respiratory infection risk.\n\nReference · Hazzard 8e, pp. 375, 1230–1231, 1238, Table 81-1. Sharma 2006, Clin Interv Aging.",
+    "explanation": "**DLCO declines with age through capillary loss and ventilation-perfusion mismatch.** Accumulated insults destroy capillaries, and reduced elasticity lets gravity stretch the apices so more air goes to the top of the lung while blood flow is greatest at the bases.\n\n**A. Capillary loss, V/Q mismatch.** These two changes lower the diffusing capacity.\n**B. Bronchial thickening, muscle tone.** These airway changes lower FEV1.\n**C. Vertebral and rib changes.** A smaller, stiffer chest wall offsets lung recoil in keeping TLC constant.\n**D. Slower cilia.** Reduced ciliary movement impairs mucus clearance.\n\nReference · Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 80, pp. 1230–1231",
     "ref": "Hazzard 8e (marked) · p. 1231",
     "images": [],
     "topic": 21,
@@ -296967,46 +296968,46 @@
     "sourceType": "Hazzard practice",
     "label": "Source: Hazzard 8e (marked) · p. 1231",
     "sourceChecked": {
-      "release": "v369",
-      "route": "round5-audit",
+      "release": "v670",
+      "route": "fix70c-source-review",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed.",
       "locator": "pp. 1230–1231",
       "outcome": "VERIFIED",
-      "changedAt": "2026-11-30T07:00:00+00:00"
+      "changedAt": "2026-12-12T23:22:39+02:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Capillary loss and V/Q mismatch.** Fewer alveolar capillaries shrink the gas-exchange membrane while V/Q mismatch wastes ventilation (p. 1231)."
+          "body": ". Capillary loss, V/Q mismatch.** These two changes lower the diffusing capacity."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Bronchial thickening and smooth-muscle tone.** Airway thickening and higher smooth-muscle tone lower FEV1 rather than DLCO."
+          "body": ". Bronchial thickening, muscle tone.** These airway changes lower FEV1."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Vertebral and rib-joint chest stiffening.** Chest-wall stiffening offsets lost lung recoil to keep total lung capacity steady."
+          "body": ". Vertebral and rib changes.** A smaller, stiffer chest wall offsets lung recoil in keeping TLC constant."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Reduced ciliary mucus clearance.** Slower ciliary beating impairs debris clearance and raises respiratory infection risk."
+          "body": ". Slower cilia.** Reduced ciliary movement impairs mucus clearance."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Normal aging lowers DLCO through alveolar capillary loss and ventilation–perfusion mismatch.** Fewer pulmonary capillaries reduce the surface area available for gas transfer. Gravity-driven apical ventilation and basal perfusion further widen ventilation–perfusion mismatch.\n"
+        "text": "**DLCO declines with age through capillary loss and ventilation-perfusion mismatch.** Accumulated insults destroy capillaries, and reduced elasticity lets gravity stretch the apices so more air goes to the top of the lung while blood flow is greatest at the bases.\n"
       },
       {
         "options": [
@@ -297029,7 +297030,7 @@
         ]
       },
       {
-        "text": "\nReference · Hazzard 8e, pp. 375, 1230–1231, 1238, Table 81-1. Sharma 2006, Clin Interv Aging."
+        "text": "\nReference · Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 80, pp. 1230–1231"
       }
     ],
     "content_changed": true
@@ -297050,7 +297051,7 @@
       1
     ],
     "t": "Hazzard",
-    "explanation": "**A persistent senescence-associated secretory phenotype drives chronic inflammation and lung fibrosis.** Initial cellular senescence briefly aids wound healing and halts damaged cell division. Sustained cytokine and chemokine release instead leaves the aging lung prone to abnormal fibrosis.\n\n**A. Accelerated pulmonary cell apoptosis.** Senescent lung cells show decreased apoptosis and therefore accumulate with age.\n**B. Chronic inflammation and profibrotic signaling.** Sustained SASP cytokines and chemokines perpetuate chronic inflammation and profibrotic remodeling (p. 1230).\n**C. Unchecked damaged cell propagation.** Cellular senescence arrests proliferation to block genetically damaged cells from dividing.\n**D. Extracellular matrix collagen depletion.** Aging lung extracellular matrix accumulates excess collagen while losing elastin. Increased collagen deposition stiffens the lung and reduces elastic recoil.\n\nReference · Hazzard 8e, pp. 50, 1229–1230, Figure 3-2.",
+    "explanation": "**A persistent senescence-associated secretory phenotype drives chronic inflammation and fibrosis.** Senescence brings decreased apoptosis; at first the secretory phenotype may be immunosuppressive and promote wound healing, but when it persists it promotes chronic inflammation and profibrotic processes.\n\n**A. More apoptosis.** Senescent cells show decreased apoptosis.\n**B. Inflammation and fibrosis.** Persistence of the secretory phenotype leads to chronic inflammation and profibrotic processes.\n**C. Damaged cells spread.** Senescent cells can prevent the propagation of damaged cells.\n**D. Collagen depletion.** The aging matrix contains less elastin and more collagen.\n\nReference · Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 80, p. 1230",
     "ref": "Hazzard 8e (marked) · p. 1230",
     "images": [],
     "topic": 21,
@@ -297060,46 +297061,46 @@
     "sourceType": "Hazzard practice",
     "label": "Source: Hazzard 8e (marked) · p. 1230",
     "sourceChecked": {
-      "release": "v369",
-      "route": "round5-audit",
+      "release": "v670",
+      "route": "fix70c-source-review",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed.",
       "locator": "p. 1230",
       "outcome": "VERIFIED",
-      "changedAt": "2026-11-30T07:00:00+00:00"
+      "changedAt": "2026-12-12T23:22:39+02:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Accelerated pulmonary cell apoptosis.** Senescent lung cells show decreased apoptosis and therefore accumulate with age."
+          "body": ". More apoptosis.** Senescent cells show decreased apoptosis."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Chronic inflammation and profibrotic signaling.** Sustained SASP cytokines and chemokines perpetuate chronic inflammation and profibrotic remodeling (p. 1230)."
+          "body": ". Inflammation and fibrosis.** Persistence of the secretory phenotype leads to chronic inflammation and profibrotic processes."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Unchecked damaged cell propagation.** Cellular senescence arrests proliferation to block genetically damaged cells from dividing."
+          "body": ". Damaged cells spread.** Senescent cells can prevent the propagation of damaged cells."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Extracellular matrix collagen depletion.** Aging lung extracellular matrix accumulates excess collagen while losing elastin. Increased collagen deposition stiffens the lung and reduces elastic recoil."
+          "body": ". Collagen depletion.** The aging matrix contains less elastin and more collagen."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**A persistent senescence-associated secretory phenotype drives chronic inflammation and lung fibrosis.** Initial cellular senescence briefly aids wound healing and halts damaged cell division. Sustained cytokine and chemokine release instead leaves the aging lung prone to abnormal fibrosis.\n"
+        "text": "**A persistent senescence-associated secretory phenotype drives chronic inflammation and fibrosis.** Senescence brings decreased apoptosis; at first the secretory phenotype may be immunosuppressive and promote wound healing, but when it persists it promotes chronic inflammation and profibrotic processes.\n"
       },
       {
         "options": [
@@ -297122,7 +297123,7 @@
         ]
       },
       {
-        "text": "\nReference · Hazzard 8e, pp. 50, 1229–1230, Figure 3-2."
+        "text": "\nReference · Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 80, p. 1230"
       }
     ],
     "content_changed": true
@@ -297131,7 +297132,7 @@
     "id": "mcq-591659c57c2515347659619c",
     "sourceIndex": 5204,
     "kind": "practice",
-    "q": "What clinical benefit do nintedanib and pirfenidone provide in idiopathic pulmonary fibrosis?",
+    "q": "An 81-year-old man with idiopathic pulmonary fibrosis is starting nintedanib. What benefit should he expect?",
     "o": [
       "Partial reversal of established pulmonary scarring",
       "Slower progression of restrictive lung decline",
@@ -297143,7 +297144,7 @@
       1
     ],
     "t": "Hazzard",
-    "explanation": "**Nintedanib and pirfenidone slow restrictive lung decline without reversing established fibrosis.** Both antifibrotics roughly halve the annual drop in forced vital capacity compared with placebo. Because existing scar persists, dyspnea rarely improves immediately and lung transplant evaluation remains important.\n\n**A. Reversal of established lung scarring.** Antifibrotic medications cannot reverse fibrotic scarring already present in the lung.\n**B. Slower restrictive FVC decline.** Nintedanib and pirfenidone slow annual forced vital capacity loss in pulmonary fibrosis (p. 1231).\n**C. Immediate dyspnea and cough relief.** Existing fibrosis persists during antifibrotic therapy, so symptoms rarely improve immediately. Trials showed no significant short-term improvement in dyspnea scores over placebo.\n**D. Reduced obstruction and air trapping.** Idiopathic pulmonary fibrosis causes restrictive physiology rather than obstructive air trapping.\n\nReference · Hazzard 8e, p. 1231. Harrison 22e, pp. 2262–2263. Richeldi 2014, N Engl J Med.",
+    "explanation": "**Antifibrotics slow IPF but do not undo it.** Nintedanib and pirfenidone slow the progression of restriction on lung function studies, but do not reverse scarring that has already occurred, so they may not bring immediate improvement in symptoms or quality of life.\n\n**A. Reversal of scarring.** They do not reverse scarring that has already occurred.\n**B. Slower restrictive decline.** They slow the progression of restriction in lung function.\n**C. Quick symptom relief.** They may not lead to immediate improvement in symptoms.\n**D. Less obstruction.** IPF is a disease of the lung tissue that causes restriction.\n\nReference · Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 80, p. 1231",
     "ref": "Hazzard 8e (marked) · p. 1231",
     "images": [],
     "topic": 21,
@@ -297153,46 +297154,46 @@
     "sourceType": "Hazzard practice",
     "label": "Source: Hazzard 8e (marked) · p. 1231",
     "sourceChecked": {
-      "release": "v369",
-      "route": "round5-audit",
+      "release": "v670",
+      "route": "fix70c-source-review",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed.",
       "locator": "p. 1231",
       "outcome": "VERIFIED",
-      "changedAt": "2026-11-30T07:00:00+00:00"
+      "changedAt": "2026-12-12T23:22:39+02:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Reversal of established lung scarring.** Antifibrotic medications cannot reverse fibrotic scarring already present in the lung."
+          "body": ". Reversal of scarring.** They do not reverse scarring that has already occurred."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Slower restrictive FVC decline.** Nintedanib and pirfenidone slow annual forced vital capacity loss in pulmonary fibrosis (p. 1231)."
+          "body": ". Slower restrictive decline.** They slow the progression of restriction in lung function."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Immediate dyspnea and cough relief.** Existing fibrosis persists during antifibrotic therapy, so symptoms rarely improve immediately. Trials showed no significant short-term improvement in dyspnea scores over placebo."
+          "body": ". Quick symptom relief.** They may not lead to immediate improvement in symptoms."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Reduced obstruction and air trapping.** Idiopathic pulmonary fibrosis causes restrictive physiology rather than obstructive air trapping."
+          "body": ". Less obstruction.** IPF is a disease of the lung tissue that causes restriction."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Nintedanib and pirfenidone slow restrictive lung decline without reversing established fibrosis.** Both antifibrotics roughly halve the annual drop in forced vital capacity compared with placebo. Because existing scar persists, dyspnea rarely improves immediately and lung transplant evaluation remains important.\n"
+        "text": "**Antifibrotics slow IPF but do not undo it.** Nintedanib and pirfenidone slow the progression of restriction on lung function studies, but do not reverse scarring that has already occurred, so they may not bring immediate improvement in symptoms or quality of life.\n"
       },
       {
         "options": [
@@ -297215,7 +297216,7 @@
         ]
       },
       {
-        "text": "\nReference · Hazzard 8e, p. 1231. Harrison 22e, pp. 2262–2263. Richeldi 2014, N Engl J Med."
+        "text": "\nReference · Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 80, p. 1231"
       }
     ],
     "content_changed": true
@@ -297224,7 +297225,7 @@
     "id": "mcq-0fe8c31f1fc1b37a6a506e1e",
     "sourceIndex": 5205,
     "kind": "practice",
-    "q": "Which chest CT pattern represents the classical presentation of idiopathic pulmonary fibrosis?",
+    "q": "A 78-year-old man has progressive exertional dyspnea and fine crackles at both lung bases; PFTs show reduced TLC and DLCO. Which chest CT pattern is the classical presentation of the suspected disease?",
     "o": [
       "Usual interstitial pneumonia with honeycombing",
       "Upper-lobe centrilobular emphysema with bullae",
@@ -297236,7 +297237,7 @@
       0
     ],
     "t": "Hazzard",
-    "explanation": "**The classical CT pattern of idiopathic pulmonary fibrosis is usual interstitial pneumonia.** Usual interstitial pneumonia features subpleural, basal-predominant reticulation, clustered honeycombing cysts, and traction bronchiectasis. Extensive ground-glass opacity, upper-lung predominance, or lymphadenopathy points toward alternative diagnoses.\n\n**A. Usual interstitial pneumonia with honeycombing.** Subpleural, basal reticulation with honeycombing and traction bronchiectasis defines usual interstitial pneumonia (p. 1231).\n**B. Upper-lobe centrilobular emphysema.** Upper-lobe centrilobular emphysema reflects smoking-related COPD rather than idiopathic pulmonary fibrosis.\n**C. Diffuse ground glass with preserved architecture.** Diffuse ground-glass opacity with preserved architecture suggests nonspecific interstitial pneumonia instead.\n**D. Bilateral hilar lymphadenopathy with nodules.** Hilar lymphadenopathy and peribronchovascular nodules indicate sarcoidosis or another granulomatous process. Idiopathic pulmonary fibrosis spares hilar lymph nodes and shows basal reticulation.\n\nReference · Hazzard 8e, pp. 1231–1232, Figure 80-2. Harrison 22e, pp. 2250, 2262–2263, Figure 304-2. ATS/ERS/JRS/ALAT clinical practice guideline, idiopathic pulmonary fibrosis (an update) and progressive pulmonary fibrosis, 2022.",
+    "explanation": "**CT is the most important diagnostic test for suspected IPF.** Its classical presentation is a usual interstitial pneumonia pattern with reticular changes, honeycombing and traction bronchiectasis; IPF typically presents with insidious exertional dyspnea, cough and bibasilar crackles.\n\n**A. UIP with honeycombing.** This is the classical CT presentation of IPF.\n**B. Upper-lobe emphysema.** Emphysema is airway and alveolar destruction, not the fibrotic UIP pattern.\n**C. Ground glass, normal architecture.** The classical pattern has reticular change, honeycombing and traction bronchiectasis, not preserved architecture.\n**D. Hilar nodes and nodules.** The classical IPF pattern is reticulation with honeycombing, not lymphadenopathy.\n\nReference · Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 80, p. 1231, Figure 80-2",
     "ref": "Hazzard 8e (marked) · p. 1231",
     "images": [],
     "topic": 21,
@@ -297246,46 +297247,46 @@
     "sourceType": "Hazzard practice",
     "label": "Source: Hazzard 8e (marked) · p. 1231",
     "sourceChecked": {
-      "release": "v369",
-      "route": "round5-audit",
+      "release": "v670",
+      "route": "fix70c-source-review",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed.",
-      "locator": "pp. 1231–1232, Figure 80-2",
+      "locator": "p. 1231, Figure 80-2",
       "outcome": "VERIFIED",
-      "changedAt": "2026-11-30T07:00:00+00:00"
+      "changedAt": "2026-12-12T23:22:39+02:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Usual interstitial pneumonia with honeycombing.** Subpleural, basal reticulation with honeycombing and traction bronchiectasis defines usual interstitial pneumonia (p. 1231)."
+          "body": ". UIP with honeycombing.** This is the classical CT presentation of IPF."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Upper-lobe centrilobular emphysema.** Upper-lobe centrilobular emphysema reflects smoking-related COPD rather than idiopathic pulmonary fibrosis."
+          "body": ". Upper-lobe emphysema.** Emphysema is airway and alveolar destruction, not the fibrotic UIP pattern."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Diffuse ground glass with preserved architecture.** Diffuse ground-glass opacity with preserved architecture suggests nonspecific interstitial pneumonia instead."
+          "body": ". Ground glass, normal architecture.** The classical pattern has reticular change, honeycombing and traction bronchiectasis, not preserved architecture."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Bilateral hilar lymphadenopathy with nodules.** Hilar lymphadenopathy and peribronchovascular nodules indicate sarcoidosis or another granulomatous process. Idiopathic pulmonary fibrosis spares hilar lymph nodes and shows basal reticulation."
+          "body": ". Hilar nodes and nodules.** The classical IPF pattern is reticulation with honeycombing, not lymphadenopathy."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**The classical CT pattern of idiopathic pulmonary fibrosis is usual interstitial pneumonia.** Usual interstitial pneumonia features subpleural, basal-predominant reticulation, clustered honeycombing cysts, and traction bronchiectasis. Extensive ground-glass opacity, upper-lung predominance, or lymphadenopathy points toward alternative diagnoses.\n"
+        "text": "**CT is the most important diagnostic test for suspected IPF.** Its classical presentation is a usual interstitial pneumonia pattern with reticular changes, honeycombing and traction bronchiectasis; IPF typically presents with insidious exertional dyspnea, cough and bibasilar crackles.\n"
       },
       {
         "options": [
@@ -297308,7 +297309,7 @@
         ]
       },
       {
-        "text": "\nReference · Hazzard 8e, pp. 1231–1232, Figure 80-2. Harrison 22e, pp. 2250, 2262–2263, Figure 304-2. ATS/ERS/JRS/ALAT clinical practice guideline, idiopathic pulmonary fibrosis (an update) and progressive pulmonary fibrosis, 2022."
+        "text": "\nReference · Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 80, p. 1231, Figure 80-2"
       }
     ],
     "content_changed": true
