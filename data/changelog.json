@@ -2,6 +2,13 @@
   "schema": 1,
   "releases": [
     {
+      "version": "v655",
+      "date": "2026-12-12",
+      "changes": [
+        "Answer explanations: each option is its own bold block with a larger tick or cross and letter, a green bar on the right answer and a red one on yours when wrong; Current practice no longer looks like a Trap; Today questions drop the overdue line; Weak spots shows its name at once; a past paper's chapter list keeps a steady order."
+      ]
+    },
+    {
       "version": "v654",
       "date": "2026-12-12",
       "changes": [
