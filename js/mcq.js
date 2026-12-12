@@ -939,8 +939,9 @@ const retired=id=>RETIRED_IDS.has(currentId(id));
     }
     return newer;
   }
-  // The one answered rule: a recorded answer that still stands for the current wording. Counts, ticks and practice sets use it.
-  const answered=(q,answer)=>HazzardChanged.priorAnswer(q,answer)?.checked===true;
+  // The one answered rule: a recorded answer, also one given before the question was reworded (it still counts; the
+  // question itself opens blank, HazzardChanged.priorAnswer). Counts, ticks and practice sets use it.
+  const answered=(q,answer)=>{const a=HazzardChanged.priorAnswer(q,answer);return a?.checked===true||a?.olderVersion===true;};
   function shuffle(items){const result=[...items];for(let i=result.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[result[i],result[j]]=[result[j],result[i]]}return result;}
   const decisionGroups = [
     ['mcq-13a6c8cd041ebb025c0829f4', 'mcq-2a0e19fa9b6faf6858428b34'],
@@ -1090,12 +1091,38 @@ const retired=id=>RETIRED_IDS.has(currentId(id));
       dueOrder.filter(id=>alreadyDue.has(id)&&!ownedDue.has(id)).slice(0,Math.max(0,dueCount-completedDue.size));
     const include=new Set([...completedDue,...pendingDue]);
     const dueIds=dueOrder.filter(id=>include.has(id));
+    const elsewhere=attemptedElsewhere();
+    // New: never answered in any mode (no answer, log entry, review record or unsubmitted test choice).
     const candidates=items.filter(q=>{
       const id=currentId(q.id);
-      return q.kind==='past'&&available(q)&&!alreadyDue.has(id)&&!include.has(id)&&!earlier.has(id)&&!attempted.has(id)&&!answers[id]?.checked;
+      return q.kind==='past'&&available(q)&&!alreadyDue.has(id)&&!include.has(id)&&!earlier.has(id)&&!attempted.has(id)&&!answers[id]?.checked&&answers[id]?.selected==null&&!elsewhere.has(id);
     });
     const newCount=run?oldSession.size-dueIds.length:10;
     return {byId,answers,available,candidates,quota:batch.extra?0:Math.max(0,newCount-ownedNew.size),ownedNew:batch.extra?new Set():ownedNew,ownedDue:completedDue,outside,answered,dueIds,pendingDue};
+  }
+  // Attempts kept outside the answer record and its log: a graded review record (an undone first answer leaves an
+  // ungraded one), and the choices of a timed test or a past-paper sitting not yet submitted.
+  function attemptedElsewhere(){
+    const ids=new Set(),add=id=>ids.add(currentId(id));
+    try{for(const [id,r] of Object.entries(rawValue(HazzardReview.KEY,HazzardReview.valid,()=>({items:{}})).items||{}))if(r?.active||r?.gradedAt>0)add(id);}catch{}
+    try{for(const [id,a] of Object.entries(JSON.parse(localStorage.getItem(PAPER_KEY))?.paper?.answers||{}))if(a?.checked||a?.selected!=null)add(id);}catch{}
+    try{for(const [id,a] of Object.entries(JSON.parse(localStorage.getItem('hazzard-exam-simulation-v1'))?.session?.answers||{}))if(a!=null)add(id);}catch{}
+    return ids;
+  }
+  // Next questions (after Today): up to 30 new questions, drawn as Today draws its new ones, never one of the last
+  // Next set (a device cursor), so two sets in a row share none and an answered one never returns.
+  const NEXT_SIZE=30;
+  function nextPool(items){
+    const day=HazzardReview.day(),session=todaySession(null,day);
+    const daily=todayQuestions(items,{scope:'today',day,ids:[],position:0,answers:{},extra:true},session);
+    const skip=new Set([...(readCursors().next?.ids||[]),...(session?.drawnIds||session?.newIds||[])].map(currentId));
+    return daily.candidates.filter(q=>!skip.has(currentId(q.id)));
+  }
+  function drawNext(items,topicData){
+    const pool=nextPool(items),day=HazzardReview.day();
+    const ids=drawTodayNew(pool,Math.min(NEXT_SIZE,pool.length),day,crypto.randomUUID(),HazzardStats.todayDrawTopics(topicData));
+    if(ids.length&&!writeCursor('next',{day,ids}))throw Error('The new set could not be saved. Try again.');
+    return {scope:'today',day,ids,position:0,answers:{},extra:true,next:true,at:Date.now()};
   }
   let todayCatalog,todayProgressStamp,todayProgressValue;
   function publishTodayProgress(items=todayCatalog){
@@ -1216,7 +1243,7 @@ const retired=id=>RETIRED_IDS.has(currentId(id));
     readFlags,readPaper,readPracticePlace,readSaved,savedQuestions,savedOn,readSettings,readStore,readSystem,rememberPractice,
     removeLog,retired,revealAnswerMark,revisionButtons,revisionStatus,rich,rollbackAnswer,savedContent,
     sessionURL,shuffle,shuffledBank,sourceLabel,sourceLinkLabel,sourceTitle,standoutHidden,stemHTML,
-    summaryPassage,testAnswerCount,testEligible,CURSORS_KEY,todaySession,resetReviewBatch,dailyReviewBatch,todayQuestions,drawTodayNew,drawTodayReviews,publishTodayProgress,topicChoicesOf,topicName,validLog,validTestLength,
+    summaryPassage,testAnswerCount,testEligible,CURSORS_KEY,todaySession,resetReviewBatch,dailyReviewBatch,todayQuestions,drawTodayNew,drawTodayReviews,nextPool,drawNext,NEXT_SIZE,publishTodayProgress,topicChoicesOf,topicName,validLog,validTestLength,
     validView,writeCursor,
     get activeTrack(){return activeTrack;},set activeTrack(value){activeTrack=value;},
     get initialReloadURL(){return initialReloadURL;},set initialReloadURL(value){initialReloadURL=value;}

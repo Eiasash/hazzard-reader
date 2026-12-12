@@ -76,9 +76,9 @@ def steps(page, url):
     page.locator('[data-pane=practice] [data-review-link]').scroll_into_view_if_needed()
     today = box(page, '[data-pane=practice] [data-review-link]')
     create_test = box(page, '[data-pane="practice"] a[href*="chapter=mock"][href*="&n="]')
-    questions = box(page, '[data-pane="practice"] .practice-questions')
+    questions = box(page, '[data-pane="practice"] .practice-pools a[href*="kind=practice"]')
     yield ('Today',
-           'Tap Today on Home or in Practice for your daily review and new questions. When the questions are complete, the finish screen shows your score, the questions you missed and your next step: the day’s flashcards, Bonus practice or Review mistakes.',
+           'Tap Today on Home or in Practice for your daily review and new questions. When the questions are complete, the finish screen shows your score, the questions you missed and your next step: the day’s flashcards, Next questions (new ones you have never answered) or Review mistakes.',
            530, [today, questions, create_test], None)
     go('?chapter=bank&review=1&today=1')
     for _ in range(50):

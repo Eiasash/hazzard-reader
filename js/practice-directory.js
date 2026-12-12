@@ -87,7 +87,8 @@ window.HazzardPracticeDirectory = (() => {
   }
   // A row's tick, cross, saved mark or empty circle.
   function statusMark(q,{answer,saved,timed=false}){
-    const status=timed&&answer?.selected!=null?['done','Answered']:answer?.checked?q.accepted.includes(answer.selected)?['done','Correct']:['missed','Missed']:saved?['bookmark','Saved']:['','Unanswered'];
+    // An answer from before the question was reworded counts as answered (its right or wrong is not shown again).
+    const status=timed&&answer?.selected!=null||answer?.olderVersion?['done','Answered']:answer?.checked?q.accepted.includes(answer.selected)?['done','Correct']:['missed','Missed']:saved?['bookmark','Saved']:['','Unanswered'];
     const mark=element('span','directory-mark directory-'+(status[0]||'unanswered'));
     mark.title=status[1];
     if(status[0])mark.innerHTML=HazzardIcon(status[0]);
