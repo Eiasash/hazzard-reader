@@ -77824,19 +77824,19 @@
     "id": "mcq-902853e657256e0104327395",
     "sourceIndex": 990,
     "kind": "practice",
-    "q": "An older woman with hypernatremia and water deficit cannot drink safely. She also has intravascular volume depletion that threatens cardiovascular stability. What sequence of fluid treatment matches Hazzard?",
+    "q": "An older woman with hypernatremia cannot drink safely and is hypotensive from intravascular volume depletion. In what order should fluids be given?",
     "o": [
-      "Replace free water intravenously before restoring intravascular volume",
-      "Give oral water replacement before restoring intravascular volume",
-      "Withhold fluid replacement until the serum sodium has normalized",
-      "Restore intravascular volume with saline before using hypotonic fluid"
+      "IV free water first, then restore volume",
+      "Oral water first, then restore volume",
+      "No fluid until the sodium has normalized",
+      "Saline first for volume, then hypotonic fluid"
     ],
     "c": 3,
     "accepted": [
       3
     ],
     "t": "Hazzard",
-    "explanation": "**Hemodynamically unstable hypernatremia requires isotonic saline first to restore volume before giving hypotonic fluid.** Safe oral water is an option only when the deficit is under 3 L and swallowing is intact. Once circulation stabilizes, intravenous 5% dextrose replaces free water while serum sodium is monitored frequently.\n\n**A. IV free water before volume.** Intravenous free water corrects the water deficit without supporting a failing circulation.\n**B. Oral water before volume.** Unsafe swallowing rules out oral water, and enteral fluids cannot rescue unstable circulation.\n**C. Withhold fluid until sodium normalizes.** Withholding fluid worsens both hypernatremia and hypovolemic shock because sodium cannot fall without water. Fluid restriction treats hyponatremia from syndrome of inappropriate antidiuretic hormone secretion or volume overload.\n**D. Saline first, then hypotonic fluid.** Isotonic saline restores intravascular volume first when hypernatremia threatens cardiovascular stability (p. 588). Hypotonic fluid then replaces the remaining water deficit while limiting sodium decline.\n\nTrap: Giving free water before isotonic saline leaves threatened intravascular volume and perfusion unsupported.",
+    "explanation": "**When hypernatremia comes with intravascular depletion that puts cardiovascular status in jeopardy, the initial fluid is 0.9% saline to ensure adequate volume; once volume is established, switching to more hypotonic fluid is reasonable.** Oral water is an option only for a deficit under 3 L in someone who can drink safely.\n\n**A. Free water first.** Free water does not secure a threatened circulation.\n**B. Oral water first.** She cannot drink safely, and volume comes first.\n**C. No fluid.** Water replacement is the cornerstone of treatment.\n**D. Saline, then hypotonic.** This is the stated sequence.\n\nReference · Hazzard 8e, Ch. 39, p. 588.",
     "ref": "Hazzard Ch 39 — SYSTEMS PHYSIOLOGY OF AGING AND SELECTED DISORDERS OF HOMEOSTASIS",
     "images": [],
     "topic": 8,
@@ -77845,46 +77845,46 @@
     "chapterTitle": "HOMEOSTASIS",
     "sourceType": "Hazzard practice",
     "sourceChecked": {
-      "release": "v369",
-      "route": "round5-audit",
-      "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed.",
+      "release": "v671",
+      "route": "fix70a-book-check",
+      "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 39",
       "locator": "p. 588",
       "outcome": "VERIFIED",
-      "changedAt": "2026-11-30T07:00:00+00:00"
+      "changedAt": "2026-12-12T22:40:00+02:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". IV free water before volume.** Intravenous free water corrects the water deficit without supporting a failing circulation."
+          "body": ". Free water first.** Free water does not secure a threatened circulation."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Oral water before volume.** Unsafe swallowing rules out oral water, and enteral fluids cannot rescue unstable circulation."
+          "body": ". Oral water first.** She cannot drink safely, and volume comes first."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Withhold fluid until sodium normalizes.** Withholding fluid worsens both hypernatremia and hypovolemic shock because sodium cannot fall without water. Fluid restriction treats hyponatremia from syndrome of inappropriate antidiuretic hormone secretion or volume overload."
+          "body": ". No fluid.** Water replacement is the cornerstone of treatment."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Saline first, then hypotonic fluid.** Isotonic saline restores intravascular volume first when hypernatremia threatens cardiovascular stability (p. 588). Hypotonic fluid then replaces the remaining water deficit while limiting sodium decline."
+          "body": ". Saline, then hypotonic.** This is the stated sequence."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Hemodynamically unstable hypernatremia requires isotonic saline first to restore volume before giving hypotonic fluid.** Safe oral water is an option only when the deficit is under 3 L and swallowing is intact. Once circulation stabilizes, intravenous 5% dextrose replaces free water while serum sodium is monitored frequently.\n"
+        "text": "**When hypernatremia comes with intravascular depletion that puts cardiovascular status in jeopardy, the initial fluid is 0.9% saline to ensure adequate volume; once volume is established, switching to more hypotonic fluid is reasonable.** Oral water is an option only for a deficit under 3 L in someone who can drink safely.\n"
       },
       {
         "options": [
@@ -77907,9 +77907,10 @@
         ]
       },
       {
-        "text": "\nTrap: Giving free water before isotonic saline leaves threatened intravascular volume and perfusion unsupported."
+        "text": "\nReference · Hazzard 8e, Ch. 39, p. 588."
       }
-    ]
+    ],
+    "content_changed": true
   },
   {
     "id": "mcq-fc5a641d1fd67fa6d3d259a4",
@@ -78735,11 +78736,11 @@
     "id": "mcq-66ba0e059aa422487a69935c",
     "sourceIndex": 1000,
     "kind": "practice",
-    "q": "An 82-year-old man develops hyponatremia after starting sertraline. Serum sodium is 124 mEq/L, serum osmolality is low, and urine is concentrated. Blood pressure is normal without orthostatic drop, weight is stable, and examination shows no jugular venous distension, crackles, or peripheral edema. Renal, thyroid, and adrenal testing are normal. Which mechanism best fits?",
+    "q": "An 82-year-old man develops a sodium of 124 mEq/L with low serum osmolality and concentrated urine after starting sertraline. He has no edema, orthostasis or weight change, and renal, thyroid and adrenal tests are normal. What is the mechanism?",
     "o": [
-      "Hypervolemic hyponatremia from congestive heart failure",
+      "Hypervolemic hyponatremia from heart failure",
       "Euvolemic hyponatremia from drug-associated SIADH",
-      "Hypovolemic hyponatremia from extrarenal fluid loss",
+      "Hypovolemic hyponatremia from extrarenal losses",
       "Hypervolemic hyponatremia from nephrotic syndrome"
     ],
     "c": 1,
@@ -78747,7 +78748,7 @@
       1
     ],
     "t": "Hazzard",
-    "explanation": "**Euvolemic hypo-osmolar hyponatremia with concentrated urine after sertraline indicates drug-associated SIADH.** Selective serotonin reuptake inhibitors are the most frequent medication cause of SIADH. Normal renal, thyroid, and adrenal tests plus clinical euvolemia exclude competing etiologies.\n\n**A. Hypervolemic hyponatremia from heart failure.** Heart failure causes hyponatremia alongside peripheral edema, pulmonary crackles, or venous distension.\n**B. Euvolemic drug-associated SIADH.** Sertraline sustains antidiuretic hormone release despite hypotonic plasma, keeping urine inappropriately concentrated (p. 587).\n**C. Hypovolemic hyponatremia from fluid loss.** Extrarenal volume loss presents with orthostatic hypotension, weight loss, and low urine sodium.\n**D. Hypervolemic hyponatremia from nephrotic syndrome.** Nephrotic syndrome produces hypervolemic hyponatremia marked by prominent peripheral edema.\n\nTrap: Concentrated urine occurs in both hypovolemia and SIADH, so volume exam decides.",
+    "explanation": "**SIADH is the most common cause of hyponatremia in older adults, and SSRIs are among the drugs listed as euvolemic causes.** Hypovolemia shows low blood pressure, orthostasis and weight loss, and hypervolemia shows edema.\n\n**A. Heart failure.** Hypervolemia would show edema or congestion.\n**B. Drug SIADH.** Euvolemia with concentrated urine after an SSRI fits SIADH.\n**C. Extrarenal losses.** Hypovolemia would show orthostasis, weight loss and low urine sodium.\n**D. Nephrotic syndrome.** Hypervolemia would show edema.\n\nReference · Hazzard 8e, Ch. 39, pp. 586–587, Table 39-7.",
     "ref": "Hazzard Ch 39 — SYSTEMS PHYSIOLOGY OF AGING AND SELECTED DISORDERS OF HOMEOSTASIS",
     "images": [],
     "topic": 8,
@@ -78756,46 +78757,46 @@
     "chapterTitle": "HOMEOSTASIS",
     "sourceType": "Hazzard practice",
     "sourceChecked": {
-      "release": "v369",
-      "route": "round5-audit",
-      "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed.",
+      "release": "v671",
+      "route": "fix70a-book-check",
+      "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 39",
       "locator": "p. 587, Table 39-7",
       "outcome": "VERIFIED",
-      "changedAt": "2026-11-30T07:00:00+00:00"
+      "changedAt": "2026-12-12T22:40:00+02:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Hypervolemic hyponatremia from heart failure.** Heart failure causes hyponatremia alongside peripheral edema, pulmonary crackles, or venous distension."
+          "body": ". Heart failure.** Hypervolemia would show edema or congestion."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Euvolemic drug-associated SIADH.** Sertraline sustains antidiuretic hormone release despite hypotonic plasma, keeping urine inappropriately concentrated (p. 587)."
+          "body": ". Drug SIADH.** Euvolemia with concentrated urine after an SSRI fits SIADH."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Hypovolemic hyponatremia from fluid loss.** Extrarenal volume loss presents with orthostatic hypotension, weight loss, and low urine sodium."
+          "body": ". Extrarenal losses.** Hypovolemia would show orthostasis, weight loss and low urine sodium."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Hypervolemic hyponatremia from nephrotic syndrome.** Nephrotic syndrome produces hypervolemic hyponatremia marked by prominent peripheral edema."
+          "body": ". Nephrotic syndrome.** Hypervolemia would show edema."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Euvolemic hypo-osmolar hyponatremia with concentrated urine after sertraline indicates drug-associated SIADH.** Selective serotonin reuptake inhibitors are the most frequent medication cause of SIADH. Normal renal, thyroid, and adrenal tests plus clinical euvolemia exclude competing etiologies.\n"
+        "text": "**SIADH is the most common cause of hyponatremia in older adults, and SSRIs are among the drugs listed as euvolemic causes.** Hypovolemia shows low blood pressure, orthostasis and weight loss, and hypervolemia shows edema.\n"
       },
       {
         "options": [
@@ -78818,7 +78819,7 @@
         ]
       },
       {
-        "text": "\nTrap: Concentrated urine occurs in both hypovolemia and SIADH, so volume exam decides."
+        "text": "\nReference · Hazzard 8e, Ch. 39, pp. 586–587, Table 39-7."
       }
     ],
     "content_changed": true
@@ -78915,19 +78916,19 @@
     "id": "mcq-f4c9bcb12ff09bad7bfed6bb",
     "sourceIndex": 1002,
     "kind": "practice",
-    "q": "An 88-year-old man is rescued after prolonged exposure to cold. Core temperature is 26°C. He is hypotensive despite initial treatment, is poorly responsive and has ventricular arrhythmias. What rewarming strategy is indicated?",
+    "q": "An 88-year-old man rescued after long cold exposure has a core temperature of 26°C, hypotension, poor responsiveness and ventricular arrhythmias. Which rewarming strategy fits?",
     "o": [
-      "Passive insulation in a warm room without active heat",
-      "Active external warming on a general medical ward",
-      "Active core rewarming with intensive cardiac monitoring",
-      "Warm-water bath immersion with intermittent pulse checks"
+      "Passive insulation in a warm room",
+      "Active external warming on a general ward",
+      "Active core rewarming with close monitoring",
+      "Immersion in a warm-water bath"
     ],
     "c": 2,
     "accepted": [
       2
     ],
     "t": "Hazzard",
-    "explanation": "**Severe hypothermia below 32°C requires active core rewarming with intensive cardiac monitoring.** Below 28°C, hypotension and ventricular arrhythmias signal refractory cold myocardium that responds poorly to drugs. Core techniques such as warmed lavage or extracorporeal support stabilize circulation while arrhythmias resolve.\n\n**A. Passive insulation only.** Passive insulation works only for mild hypothermia between 32°C and 35°C. At 26°C, heat generation fails and lethal arrhythmias persist without active core warming.\n**B. Active external warming on ward.** Active external warming causes peripheral vasodilation that worsens hypotension and shock. A general ward lacks the continuous cardiac monitoring required for severe hypothermia.\n**C. Active core rewarming, intensive monitoring.** Active core rewarming raises deep body temperature safely under continuous intensive cardiac monitoring (pp. 583–584).\n**D. Warm-water bath immersion.** Warm-water immersion causes peripheral vasodilation and prevents safe resuscitation or continuous monitoring.\n\nTrap: Active external warming in severe hypothermia triggers peripheral vasodilation and worsens circulatory shock.",
+    "explanation": "**Below a core temperature of 32°C, active core rewarming is necessary, and severe hypothermia needs close supportive care in an intensive care unit.** Peritoneal dialysis with warm potassium-free dialysate is the most practical method in most institutions.\n\n**A. Passive insulation.** Passive rewarming suffices only for mild hypothermia (32°C–35°C).\n**B. Active external warming.** External warming can cause peripheral vasodilatation and hypovolemic shock.\n**C. Active core rewarming.** This is required below 32°C.\n**D. Warm bath.** Warm water baths are active external warming, with the same risk of shock.\n\nReference · Hazzard 8e, Ch. 39, pp. 583–584, Table 39-3.",
     "ref": "Hazzard Ch 39 — SYSTEMS PHYSIOLOGY OF AGING AND SELECTED DISORDERS OF HOMEOSTASIS",
     "images": [],
     "topic": 4,
@@ -78936,46 +78937,46 @@
     "chapterTitle": "HOMEOSTASIS",
     "sourceType": "Hazzard practice",
     "sourceChecked": {
-      "release": "v369",
-      "route": "round5-audit",
-      "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed.",
+      "release": "v671",
+      "route": "fix70a-book-check",
+      "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 39",
       "locator": "pp. 583–584",
       "outcome": "VERIFIED",
-      "changedAt": "2026-11-30T07:00:00+00:00"
+      "changedAt": "2026-12-12T22:40:00+02:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Passive insulation only.** Passive insulation works only for mild hypothermia between 32°C and 35°C. At 26°C, heat generation fails and lethal arrhythmias persist without active core warming."
+          "body": ". Passive insulation.** Passive rewarming suffices only for mild hypothermia (32°C–35°C)."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Active external warming on ward.** Active external warming causes peripheral vasodilation that worsens hypotension and shock. A general ward lacks the continuous cardiac monitoring required for severe hypothermia."
+          "body": ". Active external warming.** External warming can cause peripheral vasodilatation and hypovolemic shock."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Active core rewarming, intensive monitoring.** Active core rewarming raises deep body temperature safely under continuous intensive cardiac monitoring (pp. 583–584)."
+          "body": ". Active core rewarming.** This is required below 32°C."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Warm-water bath immersion.** Warm-water immersion causes peripheral vasodilation and prevents safe resuscitation or continuous monitoring."
+          "body": ". Warm bath.** Warm water baths are active external warming, with the same risk of shock."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Severe hypothermia below 32°C requires active core rewarming with intensive cardiac monitoring.** Below 28°C, hypotension and ventricular arrhythmias signal refractory cold myocardium that responds poorly to drugs. Core techniques such as warmed lavage or extracorporeal support stabilize circulation while arrhythmias resolve.\n"
+        "text": "**Below a core temperature of 32°C, active core rewarming is necessary, and severe hypothermia needs close supportive care in an intensive care unit.** Peritoneal dialysis with warm potassium-free dialysate is the most practical method in most institutions.\n"
       },
       {
         "options": [
@@ -78998,7 +78999,7 @@
         ]
       },
       {
-        "text": "\nTrap: Active external warming in severe hypothermia triggers peripheral vasodilation and worsens circulatory shock."
+        "text": "\nReference · Hazzard 8e, Ch. 39, pp. 583–584, Table 39-3."
       }
     ],
     "sourceOptionOrder": true,
@@ -86052,19 +86053,19 @@
     "id": "mcq-099021fc47a1b34486d645da",
     "sourceIndex": 1080,
     "kind": "practice",
-    "q": "An 83-year-old woman develops hyponatremia after diuretic treatment. Evaluation confirms hypovolemic hyponatremia with concentrated urine and no severe neurologic symptoms. Alongside frequent serum sodium monitoring, which fluid strategy matches her volume status?",
+    "q": "An 83-year-old woman on a diuretic has hypovolemic hyponatremia with concentrated urine and no severe neurologic symptoms. With frequent sodium checks, which fluid plan fits?",
     "o": [
-      "Restrict water intake and give a high-dose loop diuretic",
-      "Administer intravenous isotonic sodium chloride solution",
-      "Infuse hypertonic saline together with a loop diuretic",
-      "Observe without fluids for spontaneous water diuresis"
+      "Water restriction and a high-dose loop diuretic",
+      "Intravenous isotonic saline",
+      "Hypertonic saline with a loop diuretic",
+      "No fluids, awaiting spontaneous diuresis"
     ],
     "c": 1,
     "accepted": [
       1
     ],
     "t": "Hazzard",
-    "explanation": "**Hypovolemic hyponatremia responds to 0.9% saline because volume repletion stops antidiuretic hormone release.** Once volume returns, water diuresis can raise serum sodium faster than saline alone predicts. Frequent sodium checks keep 24-hour correction at or below 8 mmol/L.\n\n**A. Water restriction and loop diuretic.** Water restriction with a loop diuretic treats hypervolemic hyponatremia such as heart failure.\n**B. Intravenous isotonic sodium chloride.** Isotonic saline restores lost salt and volume so the kidneys excrete excess water (p. 587).\n**C. Hypertonic saline with loop diuretic.** Hypertonic saline is reserved for severe neurologic symptoms like seizures or coma.\n**D. Observation for spontaneous water diuresis.** Observation works only when urine is already dilute and self-correcting. Concentrated urine in volume depletion requires saline before water diuresis begins.\n\nTrap: Concentrated urine also occurs in SIADH, so volume assessment prevents misdiagnosis.",
+    "explanation": "**Hypovolemic patients respond to 0.9% saline with correction of the hyponatremia; frequent sodium monitoring keeps the rise within about 8 mEq/L in the first 24 hours.**\n\n**A. Restriction and loop diuretic.** This treats hypervolemic hyponatremia.\n**B. Isotonic saline.** This is the treatment for hypovolemia.\n**C. Hypertonic saline.** Hypertonic saline is the treatment for SIADH with high urine osmolality.\n**D. No fluids.** Only patients already excreting dilute urine may correct without intervention.\n\nReference · Hazzard 8e, Ch. 39, pp. 586–587.",
     "ref": "Hazzard Ch 39 — SYSTEMS PHYSIOLOGY OF AGING AND SELECTED DISORDERS OF HOMEOSTASIS",
     "images": [],
     "topic": 8,
@@ -86073,46 +86074,46 @@
     "chapterTitle": "HOMEOSTASIS",
     "sourceType": "Hazzard practice",
     "sourceChecked": {
-      "release": "v369",
-      "route": "round5-audit",
-      "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed.",
+      "release": "v671",
+      "route": "fix70a-book-check",
+      "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 39",
       "locator": "p. 587",
       "outcome": "VERIFIED",
-      "changedAt": "2026-11-30T07:00:00+00:00"
+      "changedAt": "2026-12-12T22:40:00+02:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Water restriction and loop diuretic.** Water restriction with a loop diuretic treats hypervolemic hyponatremia such as heart failure."
+          "body": ". Restriction and loop diuretic.** This treats hypervolemic hyponatremia."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Intravenous isotonic sodium chloride.** Isotonic saline restores lost salt and volume so the kidneys excrete excess water (p. 587)."
+          "body": ". Isotonic saline.** This is the treatment for hypovolemia."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Hypertonic saline with loop diuretic.** Hypertonic saline is reserved for severe neurologic symptoms like seizures or coma."
+          "body": ". Hypertonic saline.** Hypertonic saline is the treatment for SIADH with high urine osmolality."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Observation for spontaneous water diuresis.** Observation works only when urine is already dilute and self-correcting. Concentrated urine in volume depletion requires saline before water diuresis begins."
+          "body": ". No fluids.** Only patients already excreting dilute urine may correct without intervention."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Hypovolemic hyponatremia responds to 0.9% saline because volume repletion stops antidiuretic hormone release.** Once volume returns, water diuresis can raise serum sodium faster than saline alone predicts. Frequent sodium checks keep 24-hour correction at or below 8 mmol/L.\n"
+        "text": "**Hypovolemic patients respond to 0.9% saline with correction of the hyponatremia; frequent sodium monitoring keeps the rise within about 8 mEq/L in the first 24 hours.**\n"
       },
       {
         "options": [
@@ -86135,7 +86136,7 @@
         ]
       },
       {
-        "text": "\nTrap: Concentrated urine also occurs in SIADH, so volume assessment prevents misdiagnosis."
+        "text": "\nReference · Hazzard 8e, Ch. 39, pp. 586–587."
       }
     ],
     "content_changed": true
@@ -91454,19 +91455,19 @@
     "id": "mcq-1f4c6d00d1ad4b29ed9592a2",
     "sourceIndex": 1139,
     "kind": "practice",
-    "q": "An older woman taking a thiazide diuretic develops hypovolemic hyponatremia without severe neurologic symptoms. Alongside frequent serum sodium monitoring, which fluid-management approach matches Hazzard?",
+    "q": "An older woman on a thiazide develops hypovolemic hyponatremia without severe neurologic symptoms. With frequent sodium checks, which fluid plan fits?",
     "o": [
-      "Administer intravenous isotonic saline",
-      "Institute strict free-water restriction",
-      "Combine water restriction with a loop diuretic",
-      "Increase oral free-water intake gradually"
+      "Intravenous isotonic saline",
+      "Strict free-water restriction",
+      "Water restriction with a loop diuretic",
+      "Gradually more oral free water"
     ],
     "c": 0,
     "accepted": [
       0
     ],
     "t": "Hazzard",
-    "explanation": "**Thiazide-associated hypovolemic hyponatremia is treated by stopping the thiazide and giving isotonic saline.** Restoring volume suppresses antidiuretic hormone release and lets the kidneys excrete free water. Frequent sodium monitoring prevents overly rapid correction once water diuresis starts.\n\n**A. Intravenous isotonic saline.** Isotonic saline replaces the salt and volume lost from thiazide therapy (p. 587). Restoring volume turns off water retention and corrects sodium under close monitoring.\n**B. Strict free-water restriction.** Free-water restriction treats chronic euvolemic SIADH rather than hypovolemic hyponatremia. Restricting fluids leaves the volume deficit and stimulus for water retention intact.\n**C. Water restriction with loop diuretic.** Water restriction with a loop diuretic treats hypervolemic states like heart failure. Adding a loop diuretic in hypovolemia causes further salt and water loss.\n**D. Gradual oral free-water increase.** Free water without sodium further dilutes serum sodium and worsens hyponatremia.\n\nTrap: Thiazide hyponatremia mimics SIADH, so volume depletion still requires saline first.",
+    "explanation": "**Diuretics, especially thiazides, are a hypovolemic cause of hyponatremia, and hypovolemic patients respond to 0.9% saline.** The diuretic is stopped and its need reassessed once volume is restored.\n\n**A. Isotonic saline.** This treats hypovolemic hyponatremia.\n**B. Free-water restriction.** Mild fluid restriction is an option for mild cases; it does not restore volume.\n**C. Restriction and loop diuretic.** This treats hypervolemic hyponatremia.\n**D. More free water.** Free water would lower the sodium further.\n\nReference · Hazzard 8e, Ch. 39, pp. 586–587, 589, Table 39-7.",
     "ref": "Hazzard Ch 39 — SYSTEMS PHYSIOLOGY OF AGING AND SELECTED DISORDERS OF HOMEOSTASIS",
     "images": [],
     "topic": 8,
@@ -91475,46 +91476,46 @@
     "chapterTitle": "HOMEOSTASIS",
     "sourceType": "Hazzard practice",
     "sourceChecked": {
-      "release": "v369",
-      "route": "round5-audit",
-      "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed.",
+      "release": "v671",
+      "route": "fix70a-book-check",
+      "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 39",
       "locator": "p. 587",
       "outcome": "VERIFIED",
-      "changedAt": "2026-11-30T07:00:00+00:00"
+      "changedAt": "2026-12-12T22:40:00+02:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Intravenous isotonic saline.** Isotonic saline replaces the salt and volume lost from thiazide therapy (p. 587). Restoring volume turns off water retention and corrects sodium under close monitoring."
+          "body": ". Isotonic saline.** This treats hypovolemic hyponatremia."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Strict free-water restriction.** Free-water restriction treats chronic euvolemic SIADH rather than hypovolemic hyponatremia. Restricting fluids leaves the volume deficit and stimulus for water retention intact."
+          "body": ". Free-water restriction.** Mild fluid restriction is an option for mild cases; it does not restore volume."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Water restriction with loop diuretic.** Water restriction with a loop diuretic treats hypervolemic states like heart failure. Adding a loop diuretic in hypovolemia causes further salt and water loss."
+          "body": ". Restriction and loop diuretic.** This treats hypervolemic hyponatremia."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Gradual oral free-water increase.** Free water without sodium further dilutes serum sodium and worsens hyponatremia."
+          "body": ". More free water.** Free water would lower the sodium further."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Thiazide-associated hypovolemic hyponatremia is treated by stopping the thiazide and giving isotonic saline.** Restoring volume suppresses antidiuretic hormone release and lets the kidneys excrete free water. Frequent sodium monitoring prevents overly rapid correction once water diuresis starts.\n"
+        "text": "**Diuretics, especially thiazides, are a hypovolemic cause of hyponatremia, and hypovolemic patients respond to 0.9% saline.** The diuretic is stopped and its need reassessed once volume is restored.\n"
       },
       {
         "options": [
@@ -91537,7 +91538,7 @@
         ]
       },
       {
-        "text": "\nTrap: Thiazide hyponatremia mimics SIADH, so volume depletion still requires saline first."
+        "text": "\nReference · Hazzard 8e, Ch. 39, pp. 586–587, 589, Table 39-7."
       }
     ],
     "content_changed": true
@@ -105255,19 +105256,19 @@
     "id": "mcq-c818e8c810e2cf203e2b25c6",
     "sourceIndex": 1289,
     "kind": "practice",
-    "q": "A patient with hypotonic hyponatremia develops seizures. What is the immediate sodium-directed treatment while the cause is investigated?",
+    "q": "An 80-year-old woman with hypotonic hyponatremia has a seizure. What sodium-directed treatment should start while the cause is investigated?",
     "o": [
-      "Start intravenous hypertonic saline immediately",
-      "Restrict free water until urine studies return",
-      "Infuse isotonic saline until volume is classified",
-      "Give oral salt tablets and recheck the next day"
+      "Hypertonic saline intravenously",
+      "Free-water restriction until urine studies return",
+      "Isotonic saline until volume is classified",
+      "Oral salt tablets with a recheck the next day"
     ],
     "c": 0,
     "accepted": [
       0
     ],
     "t": "Hazzard",
-    "explanation": "**Seizures from hypotonic hyponatremia require immediate intravenous hypertonic saline before the cause is determined.** Boluses of 3% saline aim for an initial 4 to 6 mmol/L rise to relieve cerebral edema. Total correction must stay below 8 to 10 mmol/L in 24 hours to prevent osmotic demyelination.\n\n**A. Immediate intravenous hypertonic saline.** Hypertonic 3% saline rapidly draws water out of swollen brain cells to stop seizures (p. 587).\n**B. Restrict free water first.** Fluid restriction raises serum sodium over days and cannot stop acute hyponatremic seizures.\n**C. Isotonic saline until classified.** Isotonic saline raises sodium too slowly for seizures and can worsen hyponatremia in SIADH.\n**D. Oral salt tablets.** Oral salt tablets act far too slowly and cannot be given safely during seizures.\n\nTrap: Hypertonic saline comes before volume classification whenever hyponatremia causes seizures or coma.",
+    "explanation": "**Severe symptomatic hyponatremia is a medical emergency warranting immediate treatment whatever the cause, aiming to raise sodium no more than 8 mEq/L in 24 hours.** Hypertonic 3% saline acutely raises sodium enough to relieve severe symptoms.\n\n**A. Hypertonic saline.** This treats severe symptoms such as seizures.\n**B. Restriction.** Restriction acts too slowly for seizures.\n**C. Isotonic saline.** Isotonic saline treats hypovolemia and acts too slowly here.\n**D. Salt tablets.** Oral salt is too slow and unsafe during seizures.\n\nReference · Hazzard 8e, Ch. 39, pp. 586–587. Harrison 22e, Ch. 56.",
     "ref": "Hazzard Ch 39 — SYSTEMS PHYSIOLOGY OF AGING AND SELECTED DISORDERS OF HOMEOSTASIS",
     "images": [],
     "topic": 5,
@@ -105276,12 +105277,12 @@
     "chapterTitle": "HOMEOSTASIS",
     "sourceType": "Hazzard practice",
     "sourceChecked": {
-      "release": "v369",
-      "route": "round5-audit",
-      "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed.",
+      "release": "v671",
+      "route": "fix70a-book-check",
+      "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 39; Harrison 22e Ch. 56",
       "locator": "p. 587",
       "outcome": "VERIFIED",
-      "changedAt": "2026-11-30T07:00:00+00:00"
+      "changedAt": "2026-12-12T22:40:00+02:00"
     },
     "content_changed": true,
     "optionRationales": [
@@ -105289,34 +105290,34 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Immediate intravenous hypertonic saline.** Hypertonic 3% saline rapidly draws water out of swollen brain cells to stop seizures (p. 587)."
+          "body": ". Hypertonic saline.** This treats severe symptoms such as seizures."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Restrict free water first.** Fluid restriction raises serum sodium over days and cannot stop acute hyponatremic seizures."
+          "body": ". Restriction.** Restriction acts too slowly for seizures."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Isotonic saline until classified.** Isotonic saline raises sodium too slowly for seizures and can worsen hyponatremia in SIADH."
+          "body": ". Isotonic saline.** Isotonic saline treats hypovolemia and acts too slowly here."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Oral salt tablets.** Oral salt tablets act far too slowly and cannot be given safely during seizures."
+          "body": ". Salt tablets.** Oral salt is too slow and unsafe during seizures."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Seizures from hypotonic hyponatremia require immediate intravenous hypertonic saline before the cause is determined.** Boluses of 3% saline aim for an initial 4 to 6 mmol/L rise to relieve cerebral edema. Total correction must stay below 8 to 10 mmol/L in 24 hours to prevent osmotic demyelination.\n"
+        "text": "**Severe symptomatic hyponatremia is a medical emergency warranting immediate treatment whatever the cause, aiming to raise sodium no more than 8 mEq/L in 24 hours.** Hypertonic 3% saline acutely raises sodium enough to relieve severe symptoms.\n"
       },
       {
         "options": [
@@ -105339,7 +105340,7 @@
         ]
       },
       {
-        "text": "\nTrap: Hypertonic saline comes before volume classification whenever hyponatremia causes seizures or coma."
+        "text": "\nReference · Hazzard 8e, Ch. 39, pp. 586–587. Harrison 22e, Ch. 56."
       }
     ]
   },
@@ -131113,19 +131114,19 @@
     "id": "mcq-65fd75dea31857c1f1e96098",
     "sourceIndex": 1569,
     "kind": "practice",
-    "q": "An older man with dementia and parkinsonism develops rigidity, fever and confusion after a dopamine-blocking drug is added. He also takes a bladder antimuscarinic and has dry skin. Which mechanisms can contribute to this rise in body temperature?",
+    "q": "An older man with dementia and parkinsonism develops rigidity, fever and confusion after a dopamine-blocking drug is added; he also takes a bladder antimuscarinic and has dry skin. Which mechanisms contribute to his high temperature?",
     "o": [
-      "Neuroleptic-induced hyperthermia and impaired sweat production.",
-      "Serotonin toxicity from dopamine blockade and loss of salt in sweat.",
-      "Thyroid hormone excess and increased cutaneous heat transfer.",
-      "Infectious fever and increased evaporative cooling from skin."
+      "Neuroleptic effect and impaired sweating",
+      "Serotonin toxicity and salt loss in sweat",
+      "Thyroid hormone excess and more skin heat loss",
+      "Infectious fever and more evaporative cooling"
     ],
     "c": 0,
     "accepted": [
       0
     ],
     "t": "Hazzard",
-    "explanation": "**Dopamine blockers can trigger neuroleptic malignant syndrome, while antimuscarinics worsen hyperthermia by blocking sweat.** Aging already blunts sweating and skin vasodilation, reducing heat dissipation in older adults. Rigidity, fever, and confusion after a dopamine blocker signal life-threatening heat generation.\n\n**A. Neuroleptic hyperthermia and impaired sweating.** Neuroleptic malignant syndrome generates rigidity and heat while the antimuscarinic blocks evaporative sweating (p. 585).\n**B. Serotonin toxicity and sweaty salt loss.** Serotonin syndrome arises from serotonergic drugs rather than dopamine receptor blockade.\n**C. Thyroid excess and skin heat transfer.** Neither dopamine blockers nor bladder antimuscarinics induce acute thyroid hormone excess. Increased cutaneous heat transfer would cool the body rather than raise temperature.\n**D. Infectious fever and evaporative cooling.** Evaporative cooling lowers body temperature, whereas dry skin shows blocked sweating.\n\nTrap: Two drugs act together here because neuroleptics generate heat while antimuscarinics block sweating.",
+    "explanation": "**Anticholinergic agents used for urge incontinence can contribute to hyperthermia by inhibiting sweating, and neuroleptics are linked to hyperthermia in neuroleptic malignant syndrome.** Aging also reduces sweating responses.\n\n**A. Neuroleptic and impaired sweating.** Both are listed contributors.\n**B. Serotonin toxicity.** Dopamine blockade, not serotonin excess, is the drug effect here.\n**C. Thyroid excess.** Neither drug causes thyroid excess, and more skin heat loss would cool him.\n**D. Infectious fever.** Evaporative cooling would lower temperature; his dry skin shows sweating is blocked.\n\nReference · Hazzard 8e, Ch. 39, pp. 584–585.",
     "ref": "Hazzard Ch 39 — SYSTEMS PHYSIOLOGY OF AGING AND SELECTED DISORDERS OF HOMEOSTASIS",
     "images": [],
     "topic": 40,
@@ -131134,46 +131135,46 @@
     "chapterTitle": "HOMEOSTASIS",
     "sourceType": "Hazzard practice",
     "sourceChecked": {
-      "release": "v369",
-      "route": "round5-audit",
-      "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed.",
-      "locator": "p. 585",
+      "release": "v671",
+      "route": "fix70a-book-check",
+      "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 39",
+      "locator": "pp. 584–585",
       "outcome": "VERIFIED",
-      "changedAt": "2026-11-30T07:00:00+00:00"
+      "changedAt": "2026-12-12T22:40:00+02:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Neuroleptic hyperthermia and impaired sweating.** Neuroleptic malignant syndrome generates rigidity and heat while the antimuscarinic blocks evaporative sweating (p. 585)."
+          "body": ". Neuroleptic and impaired sweating.** Both are listed contributors."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Serotonin toxicity and sweaty salt loss.** Serotonin syndrome arises from serotonergic drugs rather than dopamine receptor blockade."
+          "body": ". Serotonin toxicity.** Dopamine blockade, not serotonin excess, is the drug effect here."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Thyroid excess and skin heat transfer.** Neither dopamine blockers nor bladder antimuscarinics induce acute thyroid hormone excess. Increased cutaneous heat transfer would cool the body rather than raise temperature."
+          "body": ". Thyroid excess.** Neither drug causes thyroid excess, and more skin heat loss would cool him."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Infectious fever and evaporative cooling.** Evaporative cooling lowers body temperature, whereas dry skin shows blocked sweating."
+          "body": ". Infectious fever.** Evaporative cooling would lower temperature; his dry skin shows sweating is blocked."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Dopamine blockers can trigger neuroleptic malignant syndrome, while antimuscarinics worsen hyperthermia by blocking sweat.** Aging already blunts sweating and skin vasodilation, reducing heat dissipation in older adults. Rigidity, fever, and confusion after a dopamine blocker signal life-threatening heat generation.\n"
+        "text": "**Anticholinergic agents used for urge incontinence can contribute to hyperthermia by inhibiting sweating, and neuroleptics are linked to hyperthermia in neuroleptic malignant syndrome.** Aging also reduces sweating responses.\n"
       },
       {
         "options": [
@@ -131196,9 +131197,10 @@
         ]
       },
       {
-        "text": "\nTrap: Two drugs act together here because neuroleptics generate heat while antimuscarinics block sweating."
+        "text": "\nReference · Hazzard 8e, Ch. 39, pp. 584–585."
       }
-    ]
+    ],
+    "content_changed": true
   },
   {
     "id": "mcq-786946bb4f99fad83d6d571c",
@@ -134713,19 +134715,19 @@
     "id": "mcq-d143706f54594c174347793f",
     "sourceIndex": 1608,
     "kind": "practice",
-    "q": "A 78-year-old man taking an SSRI develops hyponatremia. Urine osmolality is inappropriately high for the low serum sodium. How should this finding be interpreted according to Hazzard?",
+    "q": "A 78-year-old man taking an SSRI has hyponatremia, and his urine osmolality is inappropriately high for the low serum sodium. What does this show?",
     "o": [
-      "Impaired ability to excrete a free-water load by diluting the urine",
-      "Preserved renal diluting capacity due to insufficient solute intake",
-      "Evidence of fluid overload that makes volume assessment unnecessary",
-      "Evidence of suppressed ADH that predicts spontaneous sodium correction"
+      "An inability to excrete a free-water load",
+      "Preserved diluting ability from low solute intake",
+      "Fluid overload, so volume need not be assessed",
+      "Suppressed ADH, so sodium will correct itself"
     ],
     "c": 0,
     "accepted": [
       0
     ],
     "t": "Hazzard",
-    "explanation": "**Inappropriately high urine osmolality during hyponatremia indicates impaired free-water excretion from persistent antidiuretic hormone.** Hypotonic plasma normally suppresses antidiuretic hormone and produces maximally dilute urine below 100 mOsm/kg. Because concentrated urine occurs across volume states, clinicians must still assess volume and review SSRI use.\n\n**A. Impaired free-water excretion.** Concentrated urine during hypotonic hyponatremia shows persistent antidiuretic hormone action blocking water excretion (pp. 586–587).\n**B. Preserved dilution, low solute.** Low solute intake causes hyponatremia with very dilute urine rather than concentrated urine. High urine osmolality points to active water retention rather than preserved urinary dilution.\n**C. Overload without volume assessment.** Concentrated urine appears in hypovolemic, euvolemic, and hypervolemic hyponatremia alike. Clinicians must still perform a volume examination to select the right therapy.\n**D. Suppressed ADH, spontaneous correction.** Suppressed antidiuretic hormone yields dilute urine that allows spontaneous correction. Inappropriately high urine osmolality confirms ongoing antidiuretic activity rather than suppression.\n\nTrap: High urine osmolality reflects active antidiuretic hormone rather than volume overload or intact dilution.",
+    "explanation": "**The ability to dilute the urine is assessed by urine osmolality, and most cases of hyponatremia have an inappropriately high urine osmolality, that is, an inability to excrete a free-water load, suggesting excess ADH.** Volume status must still be assessed.\n\n**A. Inability to excrete water.** This is what a high urine osmolality shows.\n**B. Preserved dilution.** Preserved dilution would give dilute urine.\n**C. Overload.** Concentrated urine occurs in every volume category, so volume must be assessed.\n**D. Suppressed ADH.** Suppressed ADH would give dilute urine.\n\nReference · Hazzard 8e, Ch. 39, pp. 586–587.",
     "ref": "Hazzard Ch 39 — SYSTEMS PHYSIOLOGY OF AGING AND SELECTED DISORDERS OF HOMEOSTASIS",
     "images": [],
     "topic": 8,
@@ -134734,46 +134736,46 @@
     "chapterTitle": "HOMEOSTASIS",
     "sourceType": "Hazzard practice",
     "sourceChecked": {
-      "release": "v369",
-      "route": "round5-audit",
-      "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed.",
-      "locator": "pp. 586–587",
+      "release": "v671",
+      "route": "fix70a-book-check",
+      "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 39",
+      "locator": "p. 586",
       "outcome": "VERIFIED",
-      "changedAt": "2026-11-30T07:00:00+00:00"
+      "changedAt": "2026-12-12T22:40:00+02:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Impaired free-water excretion.** Concentrated urine during hypotonic hyponatremia shows persistent antidiuretic hormone action blocking water excretion (pp. 586–587)."
+          "body": ". Inability to excrete water.** This is what a high urine osmolality shows."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Preserved dilution, low solute.** Low solute intake causes hyponatremia with very dilute urine rather than concentrated urine. High urine osmolality points to active water retention rather than preserved urinary dilution."
+          "body": ". Preserved dilution.** Preserved dilution would give dilute urine."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Overload without volume assessment.** Concentrated urine appears in hypovolemic, euvolemic, and hypervolemic hyponatremia alike. Clinicians must still perform a volume examination to select the right therapy."
+          "body": ". Overload.** Concentrated urine occurs in every volume category, so volume must be assessed."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Suppressed ADH, spontaneous correction.** Suppressed antidiuretic hormone yields dilute urine that allows spontaneous correction. Inappropriately high urine osmolality confirms ongoing antidiuretic activity rather than suppression."
+          "body": ". Suppressed ADH.** Suppressed ADH would give dilute urine."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Inappropriately high urine osmolality during hyponatremia indicates impaired free-water excretion from persistent antidiuretic hormone.** Hypotonic plasma normally suppresses antidiuretic hormone and produces maximally dilute urine below 100 mOsm/kg. Because concentrated urine occurs across volume states, clinicians must still assess volume and review SSRI use.\n"
+        "text": "**The ability to dilute the urine is assessed by urine osmolality, and most cases of hyponatremia have an inappropriately high urine osmolality, that is, an inability to excrete a free-water load, suggesting excess ADH.** Volume status must still be assessed.\n"
       },
       {
         "options": [
@@ -134796,7 +134798,7 @@
         ]
       },
       {
-        "text": "\nTrap: High urine osmolality reflects active antidiuretic hormone rather than volume overload or intact dilution."
+        "text": "\nReference · Hazzard 8e, Ch. 39, pp. 586–587."
       }
     ],
     "content_changed": true
@@ -149073,19 +149075,19 @@
     "id": "mcq-526c1e85ff749433993a01d9",
     "sourceIndex": 1764,
     "kind": "practice",
-    "q": "An 82-year-old woman taking a diuretic develops extracellular volume depletion and a total-body sodium deficit, without features suggesting adrenal insufficiency. Which management strategy follows Hazzard?",
+    "q": "An 82-year-old woman on a diuretic has extracellular volume depletion and a sodium deficit, with no features of adrenal insufficiency. What is the right plan?",
     "o": [
-      "Replace sodium and continue the diuretic, preventing recurrent edema",
-      "Replace sodium and stop the diuretic, reassessing ongoing need",
-      "Stop the diuretic and start fludrocortisone, awaiting diagnostic testing",
-      "Give free water and continue the diuretic, correcting hypovolemia"
+      "Replace sodium and continue the diuretic",
+      "Replace sodium, stop the diuretic, reassess",
+      "Stop the diuretic and start fludrocortisone",
+      "Give free water and continue the diuretic"
     ],
     "c": 1,
     "accepted": [
       1
     ],
     "t": "Hazzard",
-    "explanation": "**Diuretic-induced volume depletion requires sodium replacement and stopping the diuretic until volume normalizes.** Aging kidneys conserve sodium slowly, so clinicians reassess diuretic necessity after repletion. Fludrocortisone is reserved for confirmed mineralocorticoid deficiency in recurrent saline-responsive hypotension.\n\n**A. Replace sodium and continue diuretic.** Continuing the diuretic perpetuates urinary sodium loss and undermines volume repletion.\n**B. Replace sodium and stop diuretic.** Oral or parenteral sodium restores total-body sodium while stopping the diuretic halts ongoing loss (p. 589).\n**C. Stop diuretic and start fludrocortisone.** Empiric fludrocortisone requires prior biochemical confirmation of adrenal or mineralocorticoid deficiency. Stopping the diuretic alone also fails to replenish the existing sodium deficit.\n**D. Give free water and continue diuretic.** Free water without sodium fails to expand intravascular volume and risks hyponatremia.\n\nReference · Hazzard 8e, pp. 588–589. Harrison 22e, p. 347.",
+    "explanation": "**Volume depletion is treated by giving sodium orally, parenterally or both; diuretics are stopped and their ongoing use reevaluated once the deficit is replenished.** Fludrocortisone is for diagnosed mineralocorticoid deficiency.\n\n**A. Continue diuretic.** Continued diuretic use works against repletion.\n**B. Replace, stop, reassess.** This is the stated approach.\n**C. Fludrocortisone.** It is for diagnosed isolated mineralocorticoid deficiency.\n**D. Free water.** Free water does not replace the sodium deficit.\n\nReference · Hazzard 8e, Ch. 39, pp. 588–589.",
     "ref": "Hazzard Ch 39 — SYSTEMS PHYSIOLOGY OF AGING AND SELECTED DISORDERS OF HOMEOSTASIS",
     "images": [],
     "topic": 8,
@@ -149094,46 +149096,46 @@
     "chapterTitle": "HOMEOSTASIS",
     "sourceType": "Hazzard practice",
     "sourceChecked": {
-      "release": "v558",
-      "route": "v556-h8-option-balance",
-      "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed.",
+      "release": "v671",
+      "route": "fix70a-book-check",
+      "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 39",
       "locator": "p. 589",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-09T01:00:00+02:00"
+      "changedAt": "2026-12-12T22:40:00+02:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Replace sodium and continue diuretic.** Continuing the diuretic perpetuates urinary sodium loss and undermines volume repletion."
+          "body": ". Continue diuretic.** Continued diuretic use works against repletion."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Replace sodium and stop diuretic.** Oral or parenteral sodium restores total-body sodium while stopping the diuretic halts ongoing loss (p. 589)."
+          "body": ". Replace, stop, reassess.** This is the stated approach."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Stop diuretic and start fludrocortisone.** Empiric fludrocortisone requires prior biochemical confirmation of adrenal or mineralocorticoid deficiency. Stopping the diuretic alone also fails to replenish the existing sodium deficit."
+          "body": ". Fludrocortisone.** It is for diagnosed isolated mineralocorticoid deficiency."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Give free water and continue diuretic.** Free water without sodium fails to expand intravascular volume and risks hyponatremia."
+          "body": ". Free water.** Free water does not replace the sodium deficit."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Diuretic-induced volume depletion requires sodium replacement and stopping the diuretic until volume normalizes.** Aging kidneys conserve sodium slowly, so clinicians reassess diuretic necessity after repletion. Fludrocortisone is reserved for confirmed mineralocorticoid deficiency in recurrent saline-responsive hypotension.\n"
+        "text": "**Volume depletion is treated by giving sodium orally, parenterally or both; diuretics are stopped and their ongoing use reevaluated once the deficit is replenished.** Fludrocortisone is for diagnosed mineralocorticoid deficiency.\n"
       },
       {
         "options": [
@@ -149156,7 +149158,7 @@
         ]
       },
       {
-        "text": "\nReference · Hazzard 8e, pp. 588–589. Harrison 22e, p. 347."
+        "text": "\nReference · Hazzard 8e, Ch. 39, pp. 588–589."
       }
     ],
     "content_changed": true
@@ -152746,19 +152748,19 @@
     "id": "mcq-3321a54d4e16df1f385a0241",
     "sourceIndex": 1804,
     "kind": "practice",
-    "q": "An 84-year-old woman taking hydrochlorothiazide develops postural dizziness and weight loss after poor intake. Clinical assessment confirms volume depletion. There is no congestion or evidence of adrenal disease. Which approach is appropriate?",
+    "q": "An 84-year-old woman on hydrochlorothiazide has postural dizziness and weight loss after poor intake, with confirmed volume depletion and no congestion or adrenal disease. What is the right approach?",
     "o": [
-      "Replenish sodium, stop hydrochlorothiazide, and reassess its need",
-      "Stop hydrochlorothiazide, forgo sodium replacement, and observe recovery",
-      "Replenish sodium, continue hydrochlorothiazide, and monitor daily weight",
-      "Start fludrocortisone, continue hydrochlorothiazide, and track symptoms"
+      "Replace sodium, stop the thiazide, reassess",
+      "Stop the thiazide without replacing sodium",
+      "Replace sodium and continue the thiazide",
+      "Start fludrocortisone and continue the thiazide"
     ],
     "c": 0,
     "accepted": [
       0
     ],
     "t": "Hazzard",
-    "explanation": "**Confirmed extracellular volume depletion requires sodium replenishment and stopping the offending diuretic.** Once volume normalizes without congestion, clinicians reassess whether diuretic therapy remains necessary. Mineralocorticoid deficiency is tested only when saline-responsive hypotension recurs without another cause.\n\n**A. Replenish sodium and stop hydrochlorothiazide.** Active sodium replacement restores intravascular volume while stopping hydrochlorothiazide halts renal sodium loss (p. 589).\n**B. Stop hydrochlorothiazide without sodium replacement.** Stopping hydrochlorothiazide prevents further urinary loss but leaves the existing sodium deficit uncorrected.\n**C. Replenish sodium while continuing hydrochlorothiazide.** Continuing hydrochlorothiazide during volume depletion drives ongoing urinary sodium loss against replacement.\n**D. Start fludrocortisone and continue hydrochlorothiazide.** Empiric fludrocortisone is inappropriate without biochemical evidence of mineralocorticoid or adrenal deficiency.\n\nReference · Hazzard 8e, pp. 588–589. Harrison 22e, p. 347.",
+    "explanation": "**Treatment of volume depletion is sodium replacement, and diuretics are stopped and reevaluated once the deficit is replenished.** Primary adrenal or isolated aldosterone deficiency is considered with repeated saline-responsive hypotension.\n\n**A. Replace, stop, reassess.** This is the stated approach.\n**B. No sodium replacement.** The existing deficit still needs replacement.\n**C. Continue thiazide.** Continued thiazide works against repletion.\n**D. Fludrocortisone.** It is for diagnosed mineralocorticoid deficiency.\n\nReference · Hazzard 8e, Ch. 39, p. 589.",
     "ref": "Hazzard Ch 39 — SYSTEMS PHYSIOLOGY OF AGING AND SELECTED DISORDERS OF HOMEOSTASIS",
     "images": [],
     "topic": 4,
@@ -152767,46 +152769,46 @@
     "chapterTitle": "HOMEOSTASIS",
     "sourceType": "Hazzard practice",
     "sourceChecked": {
-      "release": "v558",
-      "route": "v556-h8-option-balance",
-      "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed.",
+      "release": "v671",
+      "route": "fix70a-book-check",
+      "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 39",
       "locator": "p. 589",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-09T01:00:00+02:00"
+      "changedAt": "2026-12-12T22:40:00+02:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Replenish sodium and stop hydrochlorothiazide.** Active sodium replacement restores intravascular volume while stopping hydrochlorothiazide halts renal sodium loss (p. 589)."
+          "body": ". Replace, stop, reassess.** This is the stated approach."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Stop hydrochlorothiazide without sodium replacement.** Stopping hydrochlorothiazide prevents further urinary loss but leaves the existing sodium deficit uncorrected."
+          "body": ". No sodium replacement.** The existing deficit still needs replacement."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Replenish sodium while continuing hydrochlorothiazide.** Continuing hydrochlorothiazide during volume depletion drives ongoing urinary sodium loss against replacement."
+          "body": ". Continue thiazide.** Continued thiazide works against repletion."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Start fludrocortisone and continue hydrochlorothiazide.** Empiric fludrocortisone is inappropriate without biochemical evidence of mineralocorticoid or adrenal deficiency."
+          "body": ". Fludrocortisone.** It is for diagnosed mineralocorticoid deficiency."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Confirmed extracellular volume depletion requires sodium replenishment and stopping the offending diuretic.** Once volume normalizes without congestion, clinicians reassess whether diuretic therapy remains necessary. Mineralocorticoid deficiency is tested only when saline-responsive hypotension recurs without another cause.\n"
+        "text": "**Treatment of volume depletion is sodium replacement, and diuretics are stopped and reevaluated once the deficit is replenished.** Primary adrenal or isolated aldosterone deficiency is considered with repeated saline-responsive hypotension.\n"
       },
       {
         "options": [
@@ -152829,7 +152831,7 @@
         ]
       },
       {
-        "text": "\nReference · Hazzard 8e, pp. 588–589. Harrison 22e, p. 347."
+        "text": "\nReference · Hazzard 8e, Ch. 39, p. 589."
       }
     ],
     "content_changed": true
@@ -164710,19 +164712,19 @@
     "id": "mcq-132a584ddad9368452ee348c",
     "sourceIndex": 1936,
     "kind": "practice",
-    "q": "A 79-year-old man taking a diuretic presents after reduced intake. He has weight loss, orthostatic hypotension, and hyponatremia. Evaluation establishes hypovolemia without pulmonary congestion or edema. Which treatment addresses this mechanism?",
+    "q": "A 79-year-old man on a diuretic has weight loss, orthostatic hypotension and hyponatremia after poor intake, with no congestion or edema. Which treatment fits?",
     "o": [
-      "Give isotonic sodium chloride with frequent sodium monitoring",
-      "Restrict water and increase loop diuresis with frequent sodium monitoring",
-      "Give a hypotonic solution to replace water with frequent sodium monitoring",
-      "Await spontaneous dilute urine excretion without correcting hypovolemia"
+      "Isotonic saline with frequent sodium checks",
+      "Water restriction and more loop diuretic",
+      "Hypotonic fluid to replace water",
+      "Waiting for dilute urine without repletion"
     ],
     "c": 0,
     "accepted": [
       0
     ],
     "t": "Hazzard",
-    "explanation": "**Hypovolemic hyponatremia responds to isotonic sodium chloride with frequent serum sodium checks.** Volume repletion removes the stimulus for antidiuretic hormone and triggers water diuresis. Frequent monitoring keeps the 24-hour sodium rise at or below 8 mmol/L.\n\n**A. Isotonic sodium chloride with monitoring.** Isotonic sodium chloride restores extracellular volume and allows renal free-water excretion (p. 587).\n**B. Water restriction and loop diuresis.** Water restriction with a loop diuretic treats hypervolemic hyponatremia from heart failure.\n**C. Hypotonic solution for water replacement.** Hypotonic solutions add free water and further lower serum sodium levels.\n**D. Await dilute urine without repletion.** Depleted patients keep concentrating urine until intravascular volume is restored.\n\nReference · Hazzard 8e, p. 587, Table 39-7. Harrison 22e, pp. 350–351.",
+    "explanation": "**Hypovolemia is suggested by low blood pressure, orthostasis, weight loss and a low urine sodium, and hypovolemic patients respond to 0.9% saline with correction of the hyponatremia, with frequent sodium monitoring.**\n\n**A. Isotonic saline.** This treats hypovolemic hyponatremia.\n**B. Restriction and loop diuretic.** This treats hypervolemic hyponatremia.\n**C. Hypotonic fluid.** Hypotonic fluid would lower sodium further.\n**D. Waiting.** Only patients already excreting dilute urine may correct without intervention.\n\nReference · Hazzard 8e, Ch. 39, pp. 586–587, Table 39-7.",
     "ref": "Hazzard Ch 39 — SYSTEMS PHYSIOLOGY OF AGING AND SELECTED DISORDERS OF HOMEOSTASIS",
     "images": [],
     "topic": 28,
@@ -164731,46 +164733,46 @@
     "chapterTitle": "HOMEOSTASIS",
     "sourceType": "Hazzard practice",
     "sourceChecked": {
-      "release": "v435",
-      "route": "section-I-recheck",
-      "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed.",
+      "release": "v671",
+      "route": "fix70a-book-check",
+      "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 39",
       "locator": "p. 587",
       "outcome": "VERIFIED",
-      "changedAt": "2026-10-11T17:02:00.731168+03:00"
+      "changedAt": "2026-12-12T22:40:00+02:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Isotonic sodium chloride with monitoring.** Isotonic sodium chloride restores extracellular volume and allows renal free-water excretion (p. 587)."
+          "body": ". Isotonic saline.** This treats hypovolemic hyponatremia."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Water restriction and loop diuresis.** Water restriction with a loop diuretic treats hypervolemic hyponatremia from heart failure."
+          "body": ". Restriction and loop diuretic.** This treats hypervolemic hyponatremia."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Hypotonic solution for water replacement.** Hypotonic solutions add free water and further lower serum sodium levels."
+          "body": ". Hypotonic fluid.** Hypotonic fluid would lower sodium further."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Await dilute urine without repletion.** Depleted patients keep concentrating urine until intravascular volume is restored."
+          "body": ". Waiting.** Only patients already excreting dilute urine may correct without intervention."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Hypovolemic hyponatremia responds to isotonic sodium chloride with frequent serum sodium checks.** Volume repletion removes the stimulus for antidiuretic hormone and triggers water diuresis. Frequent monitoring keeps the 24-hour sodium rise at or below 8 mmol/L.\n"
+        "text": "**Hypovolemia is suggested by low blood pressure, orthostasis, weight loss and a low urine sodium, and hypovolemic patients respond to 0.9% saline with correction of the hyponatremia, with frequent sodium monitoring.**\n"
       },
       {
         "options": [
@@ -164793,9 +164795,10 @@
         ]
       },
       {
-        "text": "\nReference · Hazzard 8e, p. 587, Table 39-7. Harrison 22e, pp. 350–351."
+        "text": "\nReference · Hazzard 8e, Ch. 39, pp. 586–587, Table 39-7."
       }
-    ]
+    ],
+    "content_changed": true
   },
   {
     "id": "mcq-4adf25ce6341971ebdd52dc8",
@@ -166911,19 +166914,19 @@
     "id": "mcq-ec1ec29961295cf8f9b08508",
     "sourceIndex": 1960,
     "kind": "practice",
-    "q": "A 76-year-old woman taking sertraline and hydrochlorothiazide presents with new confusion and a seizure. Serum sodium is 118 mEq/L, serum osmolality is low, and urine is concentrated; she is clinically euvolemic. Alongside evaluation and treatment of contributing causes, which sodium-directed treatment should be started according to Hazzard?",
+    "q": "A 76-year-old woman taking sertraline and hydrochlorothiazide has confusion and a seizure. Sodium is 118 mEq/L, serum osmolality low, urine concentrated, and she is euvolemic. What sodium-directed treatment should start?",
     "o": [
-      "Stop suspected drugs and restrict fluid, with frequent sodium monitoring.",
-      "Infuse isotonic saline, with frequent sodium monitoring.",
-      "Infuse hypertonic saline, with frequent sodium monitoring.",
-      "Give a loop diuretic and restrict fluid, with frequent sodium monitoring."
+      "Stop the drugs and restrict fluid",
+      "Isotonic saline",
+      "Hypertonic saline",
+      "A loop diuretic with fluid restriction"
     ],
     "c": 2,
     "accepted": [
       2
     ],
     "t": "Hazzard",
-    "explanation": "**Seizures with severe hyponatremia require immediate intravenous hypertonic saline regardless of suspected drug triggers.** Boluses of 3% saline rapidly reduce cerebral edema while frequent checks prevent overcorrection. Culprit drugs like sertraline and hydrochlorothiazide are reviewed once the neurological emergency stabilizes.\n\n**A. Stop drugs and restrict fluid.** Stopping sertraline and hydrochlorothiazide with fluid restriction acts far too slowly for seizures.\n**B. Isotonic saline infusion.** Isotonic saline treats hypovolemic hyponatremia rather than euvolemic hyponatremia with concentrated urine.\n**C. Hypertonic saline infusion.** Hypertonic 3% saline rapidly raises serum sodium to relieve cerebral edema and stop seizures (p. 587).\n**D. Loop diuretic with fluid restriction.** Loop diuretics with water restriction target hypervolemic hyponatremia and act too slowly for seizures.\n\nTrap: Stopping culprit drugs and restricting fluids act too slowly when hyponatremia causes seizures.",
+    "explanation": "**Severe symptomatic hyponatremia is an emergency needing immediate treatment, and patients with SIADH and high urine osmolality respond most effectively to hypertonic saline, with or without a loop diuretic.** Sodium is monitored frequently to avoid overcorrection.\n\n**A. Stop drugs, restrict.** These act too slowly for seizures.\n**B. Isotonic saline.** Isotonic saline treats hypovolemia, not euvolemic SIADH.\n**C. Hypertonic saline.** This is the treatment for symptomatic SIADH.\n**D. Loop diuretic and restriction.** This treats hypervolemic hyponatremia.\n\nReference · Hazzard 8e, Ch. 39, pp. 586–587.",
     "ref": "Hazzard Ch 39 — SYSTEMS PHYSIOLOGY OF AGING AND SELECTED DISORDERS OF HOMEOSTASIS",
     "images": [],
     "topic": 8,
@@ -166932,46 +166935,46 @@
     "chapterTitle": "HOMEOSTASIS",
     "sourceType": "Hazzard practice",
     "sourceChecked": {
-      "release": "v435",
-      "route": "section-I-recheck",
-      "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed.",
+      "release": "v671",
+      "route": "fix70a-book-check",
+      "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 39",
       "locator": "p. 587",
       "outcome": "VERIFIED",
-      "changedAt": "2026-10-10T22:06:08.237722+03:00"
+      "changedAt": "2026-12-12T22:40:00+02:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Stop drugs and restrict fluid.** Stopping sertraline and hydrochlorothiazide with fluid restriction acts far too slowly for seizures."
+          "body": ". Stop drugs, restrict.** These act too slowly for seizures."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Isotonic saline infusion.** Isotonic saline treats hypovolemic hyponatremia rather than euvolemic hyponatremia with concentrated urine."
+          "body": ". Isotonic saline.** Isotonic saline treats hypovolemia, not euvolemic SIADH."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Hypertonic saline infusion.** Hypertonic 3% saline rapidly raises serum sodium to relieve cerebral edema and stop seizures (p. 587)."
+          "body": ". Hypertonic saline.** This is the treatment for symptomatic SIADH."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Loop diuretic with fluid restriction.** Loop diuretics with water restriction target hypervolemic hyponatremia and act too slowly for seizures."
+          "body": ". Loop diuretic and restriction.** This treats hypervolemic hyponatremia."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Seizures with severe hyponatremia require immediate intravenous hypertonic saline regardless of suspected drug triggers.** Boluses of 3% saline rapidly reduce cerebral edema while frequent checks prevent overcorrection. Culprit drugs like sertraline and hydrochlorothiazide are reviewed once the neurological emergency stabilizes.\n"
+        "text": "**Severe symptomatic hyponatremia is an emergency needing immediate treatment, and patients with SIADH and high urine osmolality respond most effectively to hypertonic saline, with or without a loop diuretic.** Sodium is monitored frequently to avoid overcorrection.\n"
       },
       {
         "options": [
@@ -166994,9 +166997,10 @@
         ]
       },
       {
-        "text": "\nTrap: Stopping culprit drugs and restricting fluids act too slowly when hyponatremia causes seizures."
+        "text": "\nReference · Hazzard 8e, Ch. 39, pp. 586–587."
       }
-    ]
+    ],
+    "content_changed": true
   },
   {
     "id": "mcq-f3b482fd71e3f06a9c3e7b2c",
@@ -173361,19 +173365,19 @@
     "id": "mcq-19759f76896b95f89f613959",
     "sourceIndex": 2030,
     "kind": "practice",
-    "q": "An older adult with severe hypothermia has persistent cardiac arrhythmias after initial stabilization. Which temperature-management approach follows Hazzard?",
+    "q": "An older adult with severe hypothermia has persistent arrhythmias after initial stabilization. What temperature management fits?",
     "o": [
-      "Begin active core rewarming while continuing supportive treatment",
-      "Use passive insulation as the rewarming strategy for severe hypothermia",
-      "Defer core rewarming until the arrhythmias respond to drug treatment",
-      "Use peripheral warming to induce vasodilation before core rewarming"
+      "Active core rewarming with continued support",
+      "Passive insulation by itself",
+      "Delay rewarming until the arrhythmias respond to drugs",
+      "Peripheral warming first to cause vasodilation"
     ],
     "c": 0,
     "accepted": [
       0
     ],
     "t": "Hazzard",
-    "explanation": "**Core temperatures below 32°C require immediate active core rewarming alongside supportive care.** Hypothermic arrhythmias and acidosis often resist drugs and pacing until the core warms. Options include warm potassium-free peritoneal dialysate, gastric lavage, or extracorporeal life support.\n\n**A. Active core rewarming with support.** Warming the core removes the direct trigger of persistent hypothermic arrhythmias (p. 584).\n**B. Passive insulation for severe hypothermia.** Passive insulation suffices only for mild hypothermia between 32°C and 35°C. Patients below 32°C cannot generate enough heat without active core rewarming.\n**C. Defer rewarming until drugs work.** Cold myocardium responds poorly to antiarrhythmic drugs and electrical stimulation. Delaying core rewarming leaves the underlying cause of arrhythmias untreated.\n**D. Peripheral warming for vasodilation first.** Peripheral warming causes cutaneous vasodilation and can trigger hypovolemic shock. Applying heat to limbs also deepens the core temperature drop.\n\nReference · Hazzard 8e, pp. 583–584. Harrison 22e, pp. 3770–3771.",
+    "explanation": "**Rewarming should begin immediately after stabilization, because arrhythmias, acidosis and fluid and electrolyte disorders may resist treatment until the core temperature rises; below 32°C, active core rewarming is necessary.**\n\n**A. Active core rewarming.** This treats the cause of the resistant arrhythmias.\n**B. Passive insulation.** Passive methods suffice only for mild hypothermia.\n**C. Delay rewarming.** A cold heart is relatively unresponsive to drugs.\n**D. Peripheral warming.** Peripheral vasodilatation may precipitate hypovolemic shock.\n\nReference · Hazzard 8e, Ch. 39, pp. 583–584.",
     "ref": "Hazzard Ch 39 — SYSTEMS PHYSIOLOGY OF AGING AND SELECTED DISORDERS OF HOMEOSTASIS",
     "images": [],
     "topic": 39,
@@ -173382,46 +173386,46 @@
     "chapterTitle": "HOMEOSTASIS",
     "sourceType": "Hazzard practice",
     "sourceChecked": {
-      "release": "v435",
-      "route": "section-I-recheck",
-      "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed.",
+      "release": "v671",
+      "route": "fix70a-book-check",
+      "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 39",
       "locator": "p. 584",
       "outcome": "VERIFIED",
-      "changedAt": "2026-10-11T18:22:04.863896+03:00"
+      "changedAt": "2026-12-12T22:40:00+02:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Active core rewarming with support.** Warming the core removes the direct trigger of persistent hypothermic arrhythmias (p. 584)."
+          "body": ". Active core rewarming.** This treats the cause of the resistant arrhythmias."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Passive insulation for severe hypothermia.** Passive insulation suffices only for mild hypothermia between 32°C and 35°C. Patients below 32°C cannot generate enough heat without active core rewarming."
+          "body": ". Passive insulation.** Passive methods suffice only for mild hypothermia."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Defer rewarming until drugs work.** Cold myocardium responds poorly to antiarrhythmic drugs and electrical stimulation. Delaying core rewarming leaves the underlying cause of arrhythmias untreated."
+          "body": ". Delay rewarming.** A cold heart is relatively unresponsive to drugs."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Peripheral warming for vasodilation first.** Peripheral warming causes cutaneous vasodilation and can trigger hypovolemic shock. Applying heat to limbs also deepens the core temperature drop."
+          "body": ". Peripheral warming.** Peripheral vasodilatation may precipitate hypovolemic shock."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Core temperatures below 32°C require immediate active core rewarming alongside supportive care.** Hypothermic arrhythmias and acidosis often resist drugs and pacing until the core warms. Options include warm potassium-free peritoneal dialysate, gastric lavage, or extracorporeal life support.\n"
+        "text": "**Rewarming should begin immediately after stabilization, because arrhythmias, acidosis and fluid and electrolyte disorders may resist treatment until the core temperature rises; below 32°C, active core rewarming is necessary.**\n"
       },
       {
         "options": [
@@ -173444,9 +173448,10 @@
         ]
       },
       {
-        "text": "\nReference · Hazzard 8e, pp. 583–584. Harrison 22e, pp. 3770–3771."
+        "text": "\nReference · Hazzard 8e, Ch. 39, pp. 583–584."
       }
-    ]
+    ],
+    "content_changed": true
   },
   {
     "id": "mcq-3c78cf9dfafcaef9e0c48cf7",
@@ -173543,19 +173548,19 @@
     "id": "mcq-97cff23d9212e0a645c0ce24",
     "sourceIndex": 2032,
     "kind": "practice",
-    "q": "A 77-year-old nursing-home resident with moderate dementia is minimally responsive on morning rounds. Her core temperature is 31°C, blood pressure 85/50 mm Hg, and heart rate 45 beats/min. She was last seen well at the 22:00 medication round. Her medications are quetiapine 100 mg twice daily, mirtazapine 30 mg at bedtime, gabapentin 300 mg three times daily, and docusate. Initial glucose is 110 mg/dL. The ECG shows sinus bradycardia with J waves. Rewarming has begun. Which test does Hazzard explicitly identify as mandatory in the diagnostic assessment of hypothermia?",
+    "q": "A 77-year-old nursing-home resident with dementia is found with a core temperature of 31°C, bradycardia and J waves on the ECG; she takes quetiapine, mirtazapine and gabapentin. Rewarming has begun. Which test is mandatory in the workup?",
     "o": [
-      "Serum thyroid stimulating hormone",
-      "Paired peripheral blood cultures",
-      "Noncontrast head computed tomography",
-      "Morning serum cortisol concentration"
+      "Serum TSH",
+      "Blood cultures",
+      "Noncontrast head CT",
+      "Morning cortisol"
     ],
     "c": 0,
     "accepted": [
       0
     ],
     "t": "Hazzard",
-    "explanation": "**Thyroid-stimulating hormone measurement is mandatory in any older adult presenting with hypothermia.** Severe hypothyroidism causing myxedema coma can trigger hypothermia and requires thyroid hormone replacement alongside rewarming. Clinicians must also check for sepsis, hypoglycemia, sedating medications, and environmental cold exposure.\n\n**A. Serum thyroid-stimulating hormone.** Serum thyroid-stimulating hormone screens for myxedema coma, a reversible cause requiring hormone replacement (p. 583). A thyroidectomy scar or prior thyroid disease may be the only clinical clue.\n**B. Paired peripheral blood cultures.** Empiric broad-spectrum antibiotics are started for suspected sepsis without waiting for culture confirmation.\n**C. Noncontrast head CT.** Brain imaging fits head trauma, focal deficits, or disproportionate mental status depression.\n**D. Morning serum cortisol.** Morning cortisol is not a mandatory initial screen in hypothermia. Corticosteroids are added mainly when giving thyroid hormone or when rewarming fails.\n\nReference · Hazzard 8e, pp. 582–584, Table 39-2. Harrison 22e, pp. 3768–3769, 3771.",
+    "explanation": "**People with hypothermia may have severe hypothyroidism (myxedema coma) as the cause, so TSH measurement is mandatory; prior thyroid disease or a thyroid scar may be the only clue.** Infection is treated with broad-spectrum antibiotics without waiting for cultures.\n\n**A. TSH.** TSH measurement is mandatory.\n**B. Blood cultures.** Antibiotics are started without waiting for cultures.\n**C. Head CT.** Imaging is not listed as mandatory.\n**D. Cortisol.** Corticosteroids may be needed when thyroid hormone is given, but cortisol is not the mandatory test.\n\nReference · Hazzard 8e, Ch. 39, pp. 582–584, Table 39-2.",
     "ref": "Hazzard 8e, Ch 39, p. 583",
     "images": [],
     "topic": 39,
@@ -173564,12 +173569,12 @@
     "chapterTitle": "HOMEOSTASIS",
     "sourceType": "Hazzard practice",
     "sourceChecked": {
-      "release": "v435",
-      "route": "section-I-recheck",
-      "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed.",
+      "release": "v671",
+      "route": "fix70a-book-check",
+      "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 39",
       "locator": "p. 583",
       "outcome": "VERIFIED",
-      "changedAt": "2026-11-28T04:30:00+00:00"
+      "changedAt": "2026-12-12T22:40:00+02:00"
     },
     "label": "Source: Hazzard 8e · 583",
     "optionRationales": [
@@ -173577,34 +173582,34 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Serum thyroid-stimulating hormone.** Serum thyroid-stimulating hormone screens for myxedema coma, a reversible cause requiring hormone replacement (p. 583). A thyroidectomy scar or prior thyroid disease may be the only clinical clue."
+          "body": ". TSH.** TSH measurement is mandatory."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Paired peripheral blood cultures.** Empiric broad-spectrum antibiotics are started for suspected sepsis without waiting for culture confirmation."
+          "body": ". Blood cultures.** Antibiotics are started without waiting for cultures."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Noncontrast head CT.** Brain imaging fits head trauma, focal deficits, or disproportionate mental status depression."
+          "body": ". Head CT.** Imaging is not listed as mandatory."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Morning serum cortisol.** Morning cortisol is not a mandatory initial screen in hypothermia. Corticosteroids are added mainly when giving thyroid hormone or when rewarming fails."
+          "body": ". Cortisol.** Corticosteroids may be needed when thyroid hormone is given, but cortisol is not the mandatory test."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Thyroid-stimulating hormone measurement is mandatory in any older adult presenting with hypothermia.** Severe hypothyroidism causing myxedema coma can trigger hypothermia and requires thyroid hormone replacement alongside rewarming. Clinicians must also check for sepsis, hypoglycemia, sedating medications, and environmental cold exposure.\n"
+        "text": "**People with hypothermia may have severe hypothyroidism (myxedema coma) as the cause, so TSH measurement is mandatory; prior thyroid disease or a thyroid scar may be the only clue.** Infection is treated with broad-spectrum antibiotics without waiting for cultures.\n"
       },
       {
         "options": [
@@ -173627,7 +173632,7 @@
         ]
       },
       {
-        "text": "\nReference · Hazzard 8e, pp. 582–584, Table 39-2. Harrison 22e, pp. 3768–3769, 3771."
+        "text": "\nReference · Hazzard 8e, Ch. 39, pp. 582–584, Table 39-2."
       }
     ],
     "content_changed": true
@@ -173728,19 +173733,19 @@
     "id": "mcq-29f663b5e3631c15295b9a24",
     "sourceIndex": 2034,
     "kind": "practice",
-    "q": "An older woman with hypothermia is breathing spontaneously and has a detectable pulse. Which cardiac-care principle is emphasized in Hazzard?",
+    "q": "An older woman with hypothermia is breathing and has a pulse. Which cardiac-care principle applies?",
     "o": [
-      "Begin chest compressions because the core temperature is low",
-      "Insert a pacemaker routinely despite the detectable heart rate",
-      "Defer cardiac monitoring until the body temperature has recovered",
-      "Begin early cardiac monitoring and minimize physical stimuli"
+      "Begin chest compressions because she is cold",
+      "Insert a pacemaker despite the pulse",
+      "Delay monitoring until she is rewarmed",
+      "Monitor the heart early and limit stimuli"
     ],
     "c": 3,
     "accepted": [
       3
     ],
     "t": "Hazzard",
-    "explanation": "**Hypothermic patients with a detectable pulse need early cardiac monitoring and minimal physical stimuli.** Because a cold myocardium is highly irritable, minor handling or central lines can trigger dysrhythmias. Chest compressions and pacing are avoided while spontaneous breathing and a heartbeat remain present.\n\n**A. Chest compressions for low temperature.** Chest compressions on a beating cold heart can convert a perfusing rhythm into arrest.\n**B. Routine pacemaker despite a heartbeat.** Pacemaker insertion is avoided while a heartbeat remains detectable because manipulation provokes arrhythmias.\n**C. Defer monitoring until rewarming finishes.** Dangerous dysrhythmias frequently develop during severe hypothermia and active rewarming. Cardiac monitoring must begin immediately rather than waiting for normothermia.\n**D. Early monitoring and minimal stimuli.** Continuous electrocardiogram monitoring detects dangerous arrhythmias early during rewarming (p. 583). Gentle handling prevents physical stimuli from triggering lethal ventricular rhythms.\n\nReference · Hazzard 8e, pp. 583–584. Harrison 22e, pp. 3769–3770.",
+    "explanation": "**Early cardiac monitoring is essential because even minor stimuli can trigger significant dysrhythmias, and chest compression or pacemaker placement should be avoided while a heartbeat is detectable and the patient breathes spontaneously.** Central lines should also be avoided.\n\n**A. Chest compressions.** Compressions are avoided while there is a heartbeat.\n**B. Pacemaker.** Pacemaker placement is avoided while there is a heartbeat.\n**C. Delay monitoring.** Monitoring is needed early.\n**D. Monitor, minimize stimuli.** This is the stated principle.\n\nReference · Hazzard 8e, Ch. 39, pp. 583–584.",
     "ref": "Hazzard Ch 39 — SYSTEMS PHYSIOLOGY OF AGING AND SELECTED DISORDERS OF HOMEOSTASIS",
     "images": [],
     "topic": 41,
@@ -173749,46 +173754,46 @@
     "chapterTitle": "HOMEOSTASIS",
     "sourceType": "Hazzard practice",
     "sourceChecked": {
-      "release": "v369",
-      "route": "round5-audit",
-      "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed.",
-      "locator": "p. 583",
+      "release": "v671",
+      "route": "fix70a-book-check",
+      "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 39",
+      "locator": "pp. 583–584",
       "outcome": "VERIFIED",
-      "changedAt": "2026-11-30T07:00:00+00:00"
+      "changedAt": "2026-12-12T22:40:00+02:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Chest compressions for low temperature.** Chest compressions on a beating cold heart can convert a perfusing rhythm into arrest."
+          "body": ". Chest compressions.** Compressions are avoided while there is a heartbeat."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Routine pacemaker despite a heartbeat.** Pacemaker insertion is avoided while a heartbeat remains detectable because manipulation provokes arrhythmias."
+          "body": ". Pacemaker.** Pacemaker placement is avoided while there is a heartbeat."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Defer monitoring until rewarming finishes.** Dangerous dysrhythmias frequently develop during severe hypothermia and active rewarming. Cardiac monitoring must begin immediately rather than waiting for normothermia."
+          "body": ". Delay monitoring.** Monitoring is needed early."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Early monitoring and minimal stimuli.** Continuous electrocardiogram monitoring detects dangerous arrhythmias early during rewarming (p. 583). Gentle handling prevents physical stimuli from triggering lethal ventricular rhythms."
+          "body": ". Monitor, minimize stimuli.** This is the stated principle."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Hypothermic patients with a detectable pulse need early cardiac monitoring and minimal physical stimuli.** Because a cold myocardium is highly irritable, minor handling or central lines can trigger dysrhythmias. Chest compressions and pacing are avoided while spontaneous breathing and a heartbeat remain present.\n"
+        "text": "**Early cardiac monitoring is essential because even minor stimuli can trigger significant dysrhythmias, and chest compression or pacemaker placement should be avoided while a heartbeat is detectable and the patient breathes spontaneously.** Central lines should also be avoided.\n"
       },
       {
         "options": [
@@ -173811,7 +173816,7 @@
         ]
       },
       {
-        "text": "\nReference · Hazzard 8e, pp. 583–584. Harrison 22e, pp. 3769–3770."
+        "text": "\nReference · Hazzard 8e, Ch. 39, pp. 583–584."
       }
     ],
     "content_changed": true
@@ -173820,19 +173825,19 @@
     "id": "mcq-f00448f94a2d858ae9e5167e",
     "sourceIndex": 2035,
     "kind": "practice",
-    "q": "An 80-year-old man with Parkinson disease is found confused and poorly responsive. Core temperature is 32.5°C, blood pressure 90/55 mm Hg, and heart rate 48 beats/min. Medications include carbidopa-levodopa, pramipexole, benztropine, and chlorpromazine 50 mg at bedtime for chronic hiccups. Recent TSH is 4.2 mIU/L, creatinine is 1.8 mg/dL, and ECG shows J waves. Rewarming has begun. Which interpretation best guides ongoing evaluation?",
+    "q": "An 80-year-old man with Parkinson disease is found confused with a core temperature of 32.5°C and J waves on the ECG. He takes carbidopa–levodopa, pramipexole, benztropine and chlorpromazine for hiccups; recent TSH is normal. Rewarming has begun. What should guide further evaluation?",
     "o": [
-      "Assess chlorpromazine as a reversible cause of hypothermia",
-      "Treat the J waves as evidence of acute myocardial infarction",
-      "Use the normal TSH to exclude medication-induced hypothermia",
-      "Delay empiric antibiotics until blood cultures confirm infection"
+      "Assess chlorpromazine as a reversible cause",
+      "Treat the J waves as acute infarction",
+      "Use the normal TSH to rule out a drug cause",
+      "Wait for cultures before giving antibiotics"
     ],
     "c": 0,
     "accepted": [
       0
     ],
     "t": "Hazzard",
-    "explanation": "**Phenothiazines such as chlorpromazine are reversible causes of hypothermia that require medication review.** Neuroleptics blunt central vasoconstriction and thermoregulation, lowering core temperature alongside infection or hypothyroidism. On electrocardiography, J waves are characteristic of hypothermia and resolve as the core warms.\n\n**A. Chlorpromazine as reversible cause.** Chlorpromazine is a phenothiazine neuroleptic that impairs central thermoregulation and causes hypothermia (pp. 583–584).\n**B. J waves as acute infarction.** J waves are characteristic of hypothermia and disappear as body temperature normalizes. Cold-related electrocardiographic changes often mimic ischemia and must be interpreted alongside temperature.\n**C. Normal TSH excludes drug cause.** Normal thyroid-stimulating hormone rules out myxedema coma rather than medication-induced hypothermia.\n**D. Delay antibiotics until cultures.** Hypothermic older adults receive broad-spectrum empiric antibiotics immediately without awaiting culture results. Sepsis is a common hidden precipitant that carries high mortality if delayed.\n\nReference · Hazzard 8e, pp. 582–584, Tables 39-2 and 39-4. Harrison 22e, pp. 3768, 3770. Key note: p. 583 and Table 39-4 spell the eponym Osborne; the wave is named after Osborn.",
+    "explanation": "**Potentially reversible factors in hypothermia include phenothiazines, neuroleptics and other sedating drugs, along with hypothyroidism, hypoglycemia and sepsis.** J waves are relatively specific to hypothermia and disappear with rewarming.\n\n**A. Chlorpromazine.** Phenothiazines are a listed reversible cause.\n**B. J waves as infarction.** J waves are relatively specific to hypothermia.\n**C. Normal TSH.** A normal TSH does not exclude a drug cause.\n**D. Wait for cultures.** Antibiotics are given without waiting for cultures.\n\nReference · Hazzard 8e, Ch. 39, pp. 583–584, Tables 39-2 and 39-4.",
     "ref": "Hazzard Ch 39 — SYSTEMS PHYSIOLOGY OF AGING AND SELECTED DISORDERS OF HOMEOSTASIS",
     "images": [],
     "topic": 8,
@@ -173841,12 +173846,12 @@
     "chapterTitle": "HOMEOSTASIS",
     "sourceType": "Hazzard practice",
     "sourceChecked": {
-      "release": "v369",
-      "route": "round5-audit",
-      "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed.",
-      "locator": "pp. 583–584",
+      "release": "v671",
+      "route": "fix70a-book-check",
+      "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 39",
+      "locator": "p. 583, Table 39-2",
       "outcome": "VERIFIED",
-      "changedAt": "2026-11-30T07:00:00+00:00"
+      "changedAt": "2026-12-12T22:40:00+02:00"
     },
     "content_changed": true,
     "optionRationales": [
@@ -173854,34 +173859,34 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Chlorpromazine as reversible cause.** Chlorpromazine is a phenothiazine neuroleptic that impairs central thermoregulation and causes hypothermia (pp. 583–584)."
+          "body": ". Chlorpromazine.** Phenothiazines are a listed reversible cause."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". J waves as acute infarction.** J waves are characteristic of hypothermia and disappear as body temperature normalizes. Cold-related electrocardiographic changes often mimic ischemia and must be interpreted alongside temperature."
+          "body": ". J waves as infarction.** J waves are relatively specific to hypothermia."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Normal TSH excludes drug cause.** Normal thyroid-stimulating hormone rules out myxedema coma rather than medication-induced hypothermia."
+          "body": ". Normal TSH.** A normal TSH does not exclude a drug cause."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Delay antibiotics until cultures.** Hypothermic older adults receive broad-spectrum empiric antibiotics immediately without awaiting culture results. Sepsis is a common hidden precipitant that carries high mortality if delayed."
+          "body": ". Wait for cultures.** Antibiotics are given without waiting for cultures."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Phenothiazines such as chlorpromazine are reversible causes of hypothermia that require medication review.** Neuroleptics blunt central vasoconstriction and thermoregulation, lowering core temperature alongside infection or hypothyroidism. On electrocardiography, J waves are characteristic of hypothermia and resolve as the core warms.\n"
+        "text": "**Potentially reversible factors in hypothermia include phenothiazines, neuroleptics and other sedating drugs, along with hypothyroidism, hypoglycemia and sepsis.** J waves are relatively specific to hypothermia and disappear with rewarming.\n"
       },
       {
         "options": [
@@ -173904,7 +173909,7 @@
         ]
       },
       {
-        "text": "\nReference · Hazzard 8e, pp. 582–584, Tables 39-2 and 39-4. Harrison 22e, pp. 3768, 3770. Key note: p. 583 and Table 39-4 spell the eponym Osborne; the wave is named after Osborn."
+        "text": "\nReference · Hazzard 8e, Ch. 39, pp. 583–584, Tables 39-2 and 39-4."
       }
     ]
   },
@@ -174004,19 +174009,19 @@
     "id": "mcq-c41e554f100b61b777d09a6b",
     "sourceIndex": 2037,
     "kind": "practice",
-    "q": "An 82-year-old nursing-home resident is found with a core temperature of 31°C after cold exposure, and initial testing reveals hypoglycemia. Which supportive-care approach matches Hazzard?",
+    "q": "An 82-year-old nursing-home resident with a core temperature of 31°C has hypoglycemia on initial tests. What supportive care fits?",
     "o": [
-      "Treat hypoglycemia concurrently alongside active rewarming",
-      "Defer glucose replacement until core temperature normalizes",
-      "Place a central venous line immediately for glucose infusion",
-      "Rely on core rewarming alone to normalize the serum glucose"
+      "Treat the hypoglycemia while rewarming",
+      "Delay glucose until temperature is normal",
+      "Place a central line at once for glucose",
+      "Rely on rewarming alone to correct glucose"
     ],
     "c": 0,
     "accepted": [
       0
     ],
     "t": "Hazzard",
-    "explanation": "**Hypoglycemia is a reversible contributor to hypothermia and must be treated immediately alongside active rewarming.** Low blood glucose impairs hypothalamic thermoregulation and consciousness, preventing recovery until glucose is replaced. Clinicians avoid central venous catheters in cold patients because myocardial irritability risks refractory arrhythmias.\n\n**A. Treat hypoglycemia with rewarming.** Immediate glucose replacement restores cellular energy and supports hypothalamic thermoregulation during rewarming (pp. 583–584).\n**B. Defer glucose until normothermia.** Delaying glucose leaves brain metabolism and hypothalamic thermoregulation impaired. Hypothermia requires holding insulin below 30°C, not withholding glucose for hypoglycemia.\n**C. Central line for glucose.** Central venous catheters irritate the cold myocardium and can trigger fatal ventricular arrhythmias.\n**D. Rewarming alone for glucose.** Rewarming cannot replenish depleted glucose stores or reverse neuroglycopenia. Persistent hypoglycemia continues to suppress thermoregulation until intravenous dextrose is given.\n\nTrap: Withholding medications below 30°C applies to insulin, not to treating hypoglycemia with glucose.",
+    "explanation": "**Severe hypothermia needs close supportive care that includes treating contributing conditions such as infection, hypoglycemia and hypothyroidism.** Central lines should be avoided because of cardiac irritability.\n\n**A. Treat alongside rewarming.** Hypoglycemia is treated as part of supportive care.\n**B. Delay glucose.** Contributing conditions are treated, not deferred.\n**C. Central line.** Central lines should be avoided.\n**D. Rewarming alone.** Hypoglycemia needs its own treatment.\n\nReference · Hazzard 8e, Ch. 39, pp. 583–584, Table 39-2.",
     "ref": "Hazzard Ch 39 — SYSTEMS PHYSIOLOGY OF AGING AND SELECTED DISORDERS OF HOMEOSTASIS",
     "images": [],
     "topic": 28,
@@ -174025,46 +174030,46 @@
     "chapterTitle": "HOMEOSTASIS",
     "sourceType": "Hazzard practice",
     "sourceChecked": {
-      "release": "v369",
-      "route": "round5-audit",
-      "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed.",
-      "locator": "pp. 583–584",
+      "release": "v671",
+      "route": "fix70a-book-check",
+      "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 39",
+      "locator": "p. 584",
       "outcome": "VERIFIED",
-      "changedAt": "2026-11-30T07:00:00+00:00"
+      "changedAt": "2026-12-12T22:40:00+02:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Treat hypoglycemia with rewarming.** Immediate glucose replacement restores cellular energy and supports hypothalamic thermoregulation during rewarming (pp. 583–584)."
+          "body": ". Treat alongside rewarming.** Hypoglycemia is treated as part of supportive care."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Defer glucose until normothermia.** Delaying glucose leaves brain metabolism and hypothalamic thermoregulation impaired. Hypothermia requires holding insulin below 30°C, not withholding glucose for hypoglycemia."
+          "body": ". Delay glucose.** Contributing conditions are treated, not deferred."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Central line for glucose.** Central venous catheters irritate the cold myocardium and can trigger fatal ventricular arrhythmias."
+          "body": ". Central line.** Central lines should be avoided."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Rewarming alone for glucose.** Rewarming cannot replenish depleted glucose stores or reverse neuroglycopenia. Persistent hypoglycemia continues to suppress thermoregulation until intravenous dextrose is given."
+          "body": ". Rewarming alone.** Hypoglycemia needs its own treatment."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Hypoglycemia is a reversible contributor to hypothermia and must be treated immediately alongside active rewarming.** Low blood glucose impairs hypothalamic thermoregulation and consciousness, preventing recovery until glucose is replaced. Clinicians avoid central venous catheters in cold patients because myocardial irritability risks refractory arrhythmias.\n"
+        "text": "**Severe hypothermia needs close supportive care that includes treating contributing conditions such as infection, hypoglycemia and hypothyroidism.** Central lines should be avoided because of cardiac irritability.\n"
       },
       {
         "options": [
@@ -174087,7 +174092,7 @@
         ]
       },
       {
-        "text": "\nTrap: Withholding medications below 30°C applies to insulin, not to treating hypoglycemia with glucose."
+        "text": "\nReference · Hazzard 8e, Ch. 39, pp. 583–584, Table 39-2."
       }
     ],
     "content_changed": true
@@ -174188,19 +174193,19 @@
     "id": "mcq-e98497a1250e0ae6cd89ec5b",
     "sourceIndex": 2039,
     "kind": "practice",
-    "q": "An older woman is found in a cold home with a core temperature of 34.5 degrees Celsius. After the acute episode is treated, which assessment is appropriate to evaluate risk factors for recurrence?",
+    "q": "An older woman found in a cold home had a core temperature of 34.5°C. After treatment, which assessment addresses her risk of recurrence?",
     "o": [
-      "Check thyroid, glucose, cortisol, and electrolyte laboratory levels",
-      "Evaluate medical, cognitive, social, and economic risk factors",
-      "Document chronological age, height, weight, and basal temperature",
-      "Inspect room temperature, thermostats, insulation, and heating bills"
+      "Thyroid, glucose, cortisol and electrolyte tests",
+      "Medical, cognitive, social and economic factors",
+      "Age, height, weight and basal temperature",
+      "Room temperature, thermostat and insulation"
     ],
     "c": 1,
     "accepted": [
       1
     ],
     "t": "Hazzard",
-    "explanation": "**Preventing recurrent hypothermia in older adults requires assessing medical, cognitive, social, and economic risk factors.** Aging preserves basal temperature but blunts cold perception, shivering, and vasoconstriction. Addressing all four domains uncovers hidden triggers like sedatives, sepsis, dementia, or unheated housing.\n\n**A. Isolated endocrine and metabolic labs.** Laboratory panels detect only metabolic triggers like hypothyroidism or hypoglycemia. Isolated blood tests miss sedating drugs, cognitive decline, self-neglect, and heating poverty.\n**B. Medical, cognitive, social, economic review.** Comprehensive review across all four domains identifies intersecting patient and environmental vulnerabilities (p. 582). Correcting illnesses, medications, poor judgment, and home heating barriers prevents repeat hypothermia.\n**C. Demographics and basal measurements.** Normal aging does not lower resting core temperature or explain cold susceptibility. Recording age and body size fails to uncover modifiable triggers of recurrence.\n**D. Home utility and insulation check.** Checking thermostats and insulation evaluates ambient cold exposure alone. Environmental inspection overlooks underlying illness, psychotropic medications, and cognitive impairment.\n\nReference · Hazzard 8e, pp. 582–583, Table 39-2. Harrison 22e, p. 3768.",
+    "explanation": "**Many potentially reversible factors contribute to hypothermia, so the approach requires a comprehensive assessment of medical, cognitive, social and economic factors.** Socioeconomic factors include self-neglect, poor judgment and lack of money for heating.\n\n**A. Laboratory tests only.** Tests address some medical causes but not cognitive or social ones.\n**B. Medical, cognitive, social, economic.** This is the stated approach.\n**C. Age and measurements.** These do not identify reversible factors.\n**D. Home only.** The home is one part of a wider assessment.\n\nReference · Hazzard 8e, Ch. 39, pp. 582–583, Table 39-2.",
     "ref": "Hazzard Ch 39 — SYSTEMS PHYSIOLOGY OF AGING AND SELECTED DISORDERS OF HOMEOSTASIS",
     "images": [],
     "topic": 23,
@@ -174209,46 +174214,46 @@
     "chapterTitle": "HOMEOSTASIS",
     "sourceType": "Hazzard practice",
     "sourceChecked": {
-      "release": "v558",
-      "route": "v556-h8-option-balance",
-      "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed.",
+      "release": "v671",
+      "route": "fix70a-book-check",
+      "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 39",
       "locator": "p. 582",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-09T01:00:00+02:00"
+      "changedAt": "2026-12-12T22:40:00+02:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Isolated endocrine and metabolic labs.** Laboratory panels detect only metabolic triggers like hypothyroidism or hypoglycemia. Isolated blood tests miss sedating drugs, cognitive decline, self-neglect, and heating poverty."
+          "body": ". Laboratory tests only.** Tests address some medical causes but not cognitive or social ones."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Medical, cognitive, social, economic review.** Comprehensive review across all four domains identifies intersecting patient and environmental vulnerabilities (p. 582). Correcting illnesses, medications, poor judgment, and home heating barriers prevents repeat hypothermia."
+          "body": ". Medical, cognitive, social, economic.** This is the stated approach."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Demographics and basal measurements.** Normal aging does not lower resting core temperature or explain cold susceptibility. Recording age and body size fails to uncover modifiable triggers of recurrence."
+          "body": ". Age and measurements.** These do not identify reversible factors."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Home utility and insulation check.** Checking thermostats and insulation evaluates ambient cold exposure alone. Environmental inspection overlooks underlying illness, psychotropic medications, and cognitive impairment."
+          "body": ". Home only.** The home is one part of a wider assessment."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Preventing recurrent hypothermia in older adults requires assessing medical, cognitive, social, and economic risk factors.** Aging preserves basal temperature but blunts cold perception, shivering, and vasoconstriction. Addressing all four domains uncovers hidden triggers like sedatives, sepsis, dementia, or unheated housing.\n"
+        "text": "**Many potentially reversible factors contribute to hypothermia, so the approach requires a comprehensive assessment of medical, cognitive, social and economic factors.** Socioeconomic factors include self-neglect, poor judgment and lack of money for heating.\n"
       },
       {
         "options": [
@@ -174271,7 +174276,7 @@
         ]
       },
       {
-        "text": "\nReference · Hazzard 8e, pp. 582–583, Table 39-2. Harrison 22e, p. 3768."
+        "text": "\nReference · Hazzard 8e, Ch. 39, pp. 582–583, Table 39-2."
       }
     ],
     "content_changed": true
@@ -174463,19 +174468,19 @@
     "id": "mcq-ec3fb40e69e30185271499ad",
     "sourceIndex": 2042,
     "kind": "practice",
-    "q": "An 86-year-old nursing-home resident with moderate Alzheimer dementia had three episodes of low core temperature (35.5–35.8°C) despite adequate indoor heating. Medications include donepezil, risperidone, gabapentin, and docusate; thyroid and metabolic testing is normal. Which diagnostic principle from Hazzard applies to this presentation?",
+    "q": "An 86-year-old nursing-home resident with Alzheimer disease has had three low core temperatures despite adequate heating; thyroid and metabolic tests are normal. Which principle applies?",
     "o": [
-      "Hypothermia develops in older adults even without extreme cold exposure",
-      "Early hypothermia in older adults presents with prominent shivering",
-      "Affected older adults recognize and report feeling cold early in onset",
-      "Normal basal body temperature decreases progressively with healthy aging"
+      "Older adults can become hypothermic without extreme cold",
+      "Early hypothermia usually brings marked shivering",
+      "Older adults report feeling cold early on",
+      "Basal temperature falls steadily with healthy aging"
     ],
     "c": 0,
     "accepted": [
       0
     ],
     "t": "Hazzard",
-    "explanation": "**Older adults can develop hypothermia indoors without extreme cold because aging and drugs impair thermoregulation.** Dementia, immobility, and neuroleptics like risperidone reduce vasoconstriction and heat generation in heated rooms. Low-reading thermometers and high suspicion are vital because early signs are subtle and nonspecific.\n\n**A. Hypothermia without extreme cold.** Impaired thermoregulation, immobility, dementia, and neuroleptics can cause hypothermia even in heated buildings (pp. 582–583).\n**B. Prominent early shivering.** Shivering intensity declines with aging, so many hypothermic older adults never shiver.\n**C. Early awareness of cold.** Blunted cold perception prevents older adults from recognizing or reporting feeling cold.\n**D. Basal temperature falls with age.** Normal aging does not lower resting basal body temperature. Any low core temperature reading requires investigation rather than dismissal as normal.\n\nTrap: Assuming older adults naturally run cold causes clinicians to overlook true hypothermia.",
+    "explanation": "**Older adults may become hypothermic even without exposure to extremely cold temperatures, so a high index of suspicion is essential.** Some hypothermic older patients do not complain of cold and do not shiver.\n\n**A. Without extreme cold.** This is the stated principle.\n**B. Marked shivering.** Some older patients do not shiver.\n**C. Report feeling cold.** Some older patients do not complain of feeling cold.\n**D. Lower basal temperature.** Basal body temperature remains unaltered with aging.\n\nReference · Hazzard 8e, Ch. 39, pp. 582–583.",
     "ref": "Hazzard Ch 39 — SYSTEMS PHYSIOLOGY OF AGING AND SELECTED DISORDERS OF HOMEOSTASIS",
     "images": [],
     "topic": 8,
@@ -174484,46 +174489,46 @@
     "chapterTitle": "HOMEOSTASIS",
     "sourceType": "Hazzard practice",
     "sourceChecked": {
-      "release": "v369",
-      "route": "round5-audit",
-      "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed.",
+      "release": "v671",
+      "route": "fix70a-book-check",
+      "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 39",
       "locator": "pp. 582–583",
       "outcome": "VERIFIED",
-      "changedAt": "2026-11-30T07:00:00+00:00"
+      "changedAt": "2026-12-12T22:40:00+02:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Hypothermia without extreme cold.** Impaired thermoregulation, immobility, dementia, and neuroleptics can cause hypothermia even in heated buildings (pp. 582–583)."
+          "body": ". Without extreme cold.** This is the stated principle."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Prominent early shivering.** Shivering intensity declines with aging, so many hypothermic older adults never shiver."
+          "body": ". Marked shivering.** Some older patients do not shiver."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Early awareness of cold.** Blunted cold perception prevents older adults from recognizing or reporting feeling cold."
+          "body": ". Report feeling cold.** Some older patients do not complain of feeling cold."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Basal temperature falls with age.** Normal aging does not lower resting basal body temperature. Any low core temperature reading requires investigation rather than dismissal as normal."
+          "body": ". Lower basal temperature.** Basal body temperature remains unaltered with aging."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Older adults can develop hypothermia indoors without extreme cold because aging and drugs impair thermoregulation.** Dementia, immobility, and neuroleptics like risperidone reduce vasoconstriction and heat generation in heated rooms. Low-reading thermometers and high suspicion are vital because early signs are subtle and nonspecific.\n"
+        "text": "**Older adults may become hypothermic even without exposure to extremely cold temperatures, so a high index of suspicion is essential.** Some hypothermic older patients do not complain of cold and do not shiver.\n"
       },
       {
         "options": [
@@ -174546,7 +174551,7 @@
         ]
       },
       {
-        "text": "\nTrap: Assuming older adults naturally run cold causes clinicians to overlook true hypothermia."
+        "text": "\nReference · Hazzard 8e, Ch. 39, pp. 582–583."
       }
     ],
     "sourceOptionOrder": true,
@@ -174648,19 +174653,19 @@
     "id": "mcq-590b9024bfeb4c6e40844855",
     "sourceIndex": 2044,
     "kind": "practice",
-    "q": "A 79-year-old man with heart failure has leg edema, jugular venous distension, and mild pulmonary edema. Serum sodium has been stable at 124 mEq/L for four days with low serum osmolality, and he is alert without seizures or new neurologic symptoms. Alongside frequent serum sodium monitoring, which management approach is indicated?",
+    "q": "A 79-year-old man with heart failure has edema, raised jugular pressure and mild pulmonary edema; his sodium has been 124 mEq/L for 4 days and he has no neurologic symptoms. With frequent sodium checks, what is the treatment?",
     "o": [
-      "Administer intravenous isotonic sodium chloride",
-      "Increase oral free-water and dietary salt intake",
-      "Give a high-dose loop diuretic and restrict water",
-      "Administer intravenous hypertonic sodium chloride"
+      "Intravenous isotonic saline",
+      "More oral water and salt tablets",
+      "Loop diuretic and water restriction",
+      "Intravenous hypertonic saline"
     ],
     "c": 2,
     "accepted": [
       2
     ],
     "t": "Hazzard",
-    "explanation": "**Hypervolemic hyponatremia in heart failure responds to high-dose loop diuretics and water restriction.** Poor arterial filling stimulates antidiuretic hormone release despite excess total-body sodium and edema. Alert patients with stable chronic hyponatremia need volume removal under frequent sodium monitoring.\n\n**A. Intravenous isotonic sodium chloride.** Isotonic saline treats hypovolemic hyponatremia rather than fluid-overloaded heart failure. Infusing saline adds extra salt and water to an already congested circulation.\n**B. More oral water and salt.** Extra free water lowers serum sodium further while added salt worsens pulmonary congestion. Liberal salt and water intake suits depleted patients rather than overloaded heart failure.\n**C. High-dose loop diuretic and water restriction.** Removing both water and salt relieves circulatory overload and allows sodium to rise (p. 587).\n**D. Intravenous hypertonic sodium chloride.** Hypertonic saline is reserved for severe acute neurologic symptoms like seizures or coma.\n\nTrap: Serum sodium of 124 mmol/L looks alarming, yet volume status guides treatment.",
+    "explanation": "**Hypervolemic patients such as those with heart failure respond to a combination of high-dose loop diuretic and water restriction.** Hypertonic saline is for SIADH with high urine osmolality or severe symptoms.\n\n**A. Isotonic saline.** This treats hypovolemia and would worsen his overload.\n**B. More water and salt.** This would worsen both the sodium and the overload.\n**C. Loop diuretic and restriction.** This is the treatment for hypervolemic hyponatremia.\n**D. Hypertonic saline.** He has no severe symptoms, and this is for SIADH.\n\nReference · Hazzard 8e, Ch. 39, p. 587, Table 39-7.",
     "ref": "Hazzard Ch 39 — SYSTEMS PHYSIOLOGY OF AGING AND SELECTED DISORDERS OF HOMEOSTASIS",
     "images": [],
     "topic": 18,
@@ -174669,46 +174674,46 @@
     "chapterTitle": "HOMEOSTASIS",
     "sourceType": "Hazzard practice",
     "sourceChecked": {
-      "release": "v369",
-      "route": "round5-audit",
-      "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed.",
+      "release": "v671",
+      "route": "fix70a-book-check",
+      "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 39",
       "locator": "p. 587",
       "outcome": "VERIFIED",
-      "changedAt": "2026-11-30T07:00:00+00:00"
+      "changedAt": "2026-12-12T22:40:00+02:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Intravenous isotonic sodium chloride.** Isotonic saline treats hypovolemic hyponatremia rather than fluid-overloaded heart failure. Infusing saline adds extra salt and water to an already congested circulation."
+          "body": ". Isotonic saline.** This treats hypovolemia and would worsen his overload."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". More oral water and salt.** Extra free water lowers serum sodium further while added salt worsens pulmonary congestion. Liberal salt and water intake suits depleted patients rather than overloaded heart failure."
+          "body": ". More water and salt.** This would worsen both the sodium and the overload."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". High-dose loop diuretic and water restriction.** Removing both water and salt relieves circulatory overload and allows sodium to rise (p. 587)."
+          "body": ". Loop diuretic and restriction.** This is the treatment for hypervolemic hyponatremia."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Intravenous hypertonic sodium chloride.** Hypertonic saline is reserved for severe acute neurologic symptoms like seizures or coma."
+          "body": ". Hypertonic saline.** He has no severe symptoms, and this is for SIADH."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Hypervolemic hyponatremia in heart failure responds to high-dose loop diuretics and water restriction.** Poor arterial filling stimulates antidiuretic hormone release despite excess total-body sodium and edema. Alert patients with stable chronic hyponatremia need volume removal under frequent sodium monitoring.\n"
+        "text": "**Hypervolemic patients such as those with heart failure respond to a combination of high-dose loop diuretic and water restriction.** Hypertonic saline is for SIADH with high urine osmolality or severe symptoms.\n"
       },
       {
         "options": [
@@ -174731,7 +174736,7 @@
         ]
       },
       {
-        "text": "\nTrap: Serum sodium of 124 mmol/L looks alarming, yet volume status guides treatment."
+        "text": "\nReference · Hazzard 8e, Ch. 39, p. 587, Table 39-7."
       }
     ],
     "content_changed": true
@@ -174832,19 +174837,19 @@
     "id": "mcq-7042dfc087b90de510b5baee",
     "sourceIndex": 2046,
     "kind": "practice",
-    "q": "A 77-year-old man with hypernatremia and substantial volume depletion presents with hypotension that jeopardizes his cardiovascular status. Which sequence of fluid treatment is described in Hazzard?",
+    "q": "A 77-year-old man with hypernatremia and substantial volume depletion is hypotensive. In what order should fluids be given?",
     "o": [
-      "Give free water initially, then change to isotonic saline",
-      "Give isotonic saline initially, then change to hypotonic fluid",
-      "Restrict fluid initially, then change to giving isotonic saline",
-      "Give free water initially, then maintain restriction of oral intake"
+      "Free water first, then isotonic saline",
+      "Isotonic saline first, then hypotonic fluid",
+      "Fluid restriction first, then isotonic saline",
+      "Free water first, then oral restriction"
     ],
     "c": 1,
     "accepted": [
       1
     ],
     "t": "Hazzard",
-    "explanation": "**Hypotensive hypernatremia requires initial 0.9% saline before switching to hypotonic fluid for water replacement.** Stabilizing circulation comes first when substantial volume depletion threatens blood pressure. Once hemodynamics stabilize, controlled hypotonic replacement limits sodium decline to 8–10 mmol/L daily.\n\n**A. Free water first, then isotonic saline.** Giving free water first leaves hypotension and threatened circulation inadequately supported. Switching later to isotonic saline fails to replace the remaining water deficit.\n**B. Isotonic saline first, then hypotonic fluid.** Isotonic saline restores intravascular volume and blood pressure in hypotensive hypernatremia (p. 588). Switching to hypotonic fluid then corrects the water deficit at a safe rate.\n**C. Fluid restriction, then isotonic saline.** Fluid restriction withholds urgently needed water and leaves circulatory hypotension untreated.\n**D. Free water, then oral restriction.** Free water alone omits the isotonic saline needed to reverse hypotension.\n\nReference · Hazzard 8e, p. 588. Harrison 22e, pp. 347, 353.",
+    "explanation": "**If cardiovascular status is in jeopardy, the initial fluid is 0.9% saline to ensure adequate intravascular volume, and once volume is established, switching to more hypotonic fluid is reasonable.**\n\n**A. Free water first.** Volume is restored first.\n**B. Saline, then hypotonic.** This is the stated sequence.\n**C. Restriction first.** Water replacement, not restriction, is the cornerstone.\n**D. Free water, then restriction.** Volume comes first, and restriction is not part of treatment.\n\nReference · Hazzard 8e, Ch. 39, p. 588.",
     "ref": "Hazzard Ch 39 — SYSTEMS PHYSIOLOGY OF AGING AND SELECTED DISORDERS OF HOMEOSTASIS",
     "images": [],
     "topic": 22,
@@ -174853,46 +174858,46 @@
     "chapterTitle": "HOMEOSTASIS",
     "sourceType": "Hazzard practice",
     "sourceChecked": {
-      "release": "v435",
-      "route": "section-I-recheck",
-      "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed.",
+      "release": "v671",
+      "route": "fix70a-book-check",
+      "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 39",
       "locator": "p. 588",
       "outcome": "VERIFIED",
-      "changedAt": "2026-10-11T17:25:45.066666+03:00"
+      "changedAt": "2026-12-12T22:40:00+02:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Free water first, then isotonic saline.** Giving free water first leaves hypotension and threatened circulation inadequately supported. Switching later to isotonic saline fails to replace the remaining water deficit."
+          "body": ". Free water first.** Volume is restored first."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Isotonic saline first, then hypotonic fluid.** Isotonic saline restores intravascular volume and blood pressure in hypotensive hypernatremia (p. 588). Switching to hypotonic fluid then corrects the water deficit at a safe rate."
+          "body": ". Saline, then hypotonic.** This is the stated sequence."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Fluid restriction, then isotonic saline.** Fluid restriction withholds urgently needed water and leaves circulatory hypotension untreated."
+          "body": ". Restriction first.** Water replacement, not restriction, is the cornerstone."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Free water, then oral restriction.** Free water alone omits the isotonic saline needed to reverse hypotension."
+          "body": ". Free water, then restriction.** Volume comes first, and restriction is not part of treatment."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Hypotensive hypernatremia requires initial 0.9% saline before switching to hypotonic fluid for water replacement.** Stabilizing circulation comes first when substantial volume depletion threatens blood pressure. Once hemodynamics stabilize, controlled hypotonic replacement limits sodium decline to 8–10 mmol/L daily.\n"
+        "text": "**If cardiovascular status is in jeopardy, the initial fluid is 0.9% saline to ensure adequate intravascular volume, and once volume is established, switching to more hypotonic fluid is reasonable.**\n"
       },
       {
         "options": [
@@ -174915,27 +174920,28 @@
         ]
       },
       {
-        "text": "\nReference · Hazzard 8e, p. 588. Harrison 22e, pp. 347, 353."
+        "text": "\nReference · Hazzard 8e, Ch. 39, p. 588."
       }
-    ]
+    ],
+    "content_changed": true
   },
   {
     "id": "mcq-51504a14f442b436bb2ec3fa",
     "sourceIndex": 2047,
     "kind": "practice",
-    "q": "An 86-year-old woman develops hyponatremia with very poor food intake. Evaluation documents low daily solute excretion without evidence of excessive ADH secretion. Which mechanism explains the contribution of low solute availability?",
+    "q": "An 86-year-old woman eating very little develops hyponatremia, with low solute excretion and no excess ADH. How does low solute availability contribute?",
     "o": [
-      "Solute restriction stimulates antidiuretic hormone release and urinary concentration.",
-      "Low dietary sodium causes renal water loss and depletion of extracellular volume.",
-      "Low solute intake increases filtration and promotes excess free-water excretion.",
-      "Limited solute excretion impairs water clearance and causes dilutional hyponatremia."
+      "It stimulates ADH and concentrates the urine",
+      "It causes renal water loss and volume depletion",
+      "It raises filtration and free-water excretion",
+      "It limits water clearance, diluting sodium"
     ],
     "c": 3,
     "accepted": [
       3
     ],
     "t": "Hazzard",
-    "explanation": "**Very low solute intake impairs renal free-water excretion and causes dilutional hyponatremia.** Because excreting each liter of urine requires 50–100 mmol of solute, poor eaters retain water. In this tea-and-toast pattern, antidiuretic hormone is suppressed and urine osmolality stays very low.\n\n**A. Solute restriction stimulates antidiuretic hormone.** Low solute intake causes hyponatremia even when antidiuretic hormone is fully suppressed.\n**B. Renal water loss with low sodium.** Low-solute hyponatremia results from water retention rather than renal fluid loss.\n**C. Low solute increases free-water excretion.** Fewer excreted osmoles reduce the kidney's maximum capacity to clear free water.\n**D. Limited solute impairs water clearance.** Without enough dietary osmoles to carry water out, ingested water dilutes serum sodium (p. 586).\n\nReference · Hazzard 8e, p. 586. Harrison 22e, pp. 348–349, 351. European clinical practice guideline on hyponatraemia, 2014.",
+    "explanation": "**Hyponatremia results primarily from an inability to excrete a water load, due either to excess ADH or to a lack of sufficient solute excretion.** With little solute to excrete, the kidney cannot clear free water.\n\n**A. Stimulates ADH.** The mechanism here is lack of solute, not ADH.\n**B. Volume depletion.** The problem is water retention, not loss.\n**C. More water excretion.** Low solute limits, not increases, water excretion.\n**D. Limited water clearance.** This is the mechanism.\n\nReference · Hazzard 8e, Ch. 39, p. 586.",
     "ref": "Hazzard Ch 39 — SYSTEMS PHYSIOLOGY OF AGING AND SELECTED DISORDERS OF HOMEOSTASIS",
     "images": [],
     "topic": 9,
@@ -174944,46 +174950,46 @@
     "chapterTitle": "HOMEOSTASIS",
     "sourceType": "Hazzard practice",
     "sourceChecked": {
-      "release": "v369",
-      "route": "round5-audit",
-      "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed.",
+      "release": "v671",
+      "route": "fix70a-book-check",
+      "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 39",
       "locator": "p. 586",
       "outcome": "VERIFIED",
-      "changedAt": "2026-11-30T07:00:00+00:00"
+      "changedAt": "2026-12-12T22:40:00+02:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Solute restriction stimulates antidiuretic hormone.** Low solute intake causes hyponatremia even when antidiuretic hormone is fully suppressed."
+          "body": ". Stimulates ADH.** The mechanism here is lack of solute, not ADH."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Renal water loss with low sodium.** Low-solute hyponatremia results from water retention rather than renal fluid loss."
+          "body": ". Volume depletion.** The problem is water retention, not loss."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Low solute increases free-water excretion.** Fewer excreted osmoles reduce the kidney's maximum capacity to clear free water."
+          "body": ". More water excretion.** Low solute limits, not increases, water excretion."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Limited solute impairs water clearance.** Without enough dietary osmoles to carry water out, ingested water dilutes serum sodium (p. 586)."
+          "body": ". Limited water clearance.** This is the mechanism."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Very low solute intake impairs renal free-water excretion and causes dilutional hyponatremia.** Because excreting each liter of urine requires 50–100 mmol of solute, poor eaters retain water. In this tea-and-toast pattern, antidiuretic hormone is suppressed and urine osmolality stays very low.\n"
+        "text": "**Hyponatremia results primarily from an inability to excrete a water load, due either to excess ADH or to a lack of sufficient solute excretion.** With little solute to excrete, the kidney cannot clear free water.\n"
       },
       {
         "options": [
@@ -175006,7 +175012,7 @@
         ]
       },
       {
-        "text": "\nReference · Hazzard 8e, p. 586. Harrison 22e, pp. 348–349, 351. European clinical practice guideline on hyponatraemia, 2014."
+        "text": "\nReference · Hazzard 8e, Ch. 39, p. 586."
       }
     ],
     "content_changed": true
@@ -175015,19 +175021,19 @@
     "id": "mcq-be03ba703e3a60cec057cf6b",
     "sourceIndex": 2048,
     "kind": "practice",
-    "q": "A 75-year-old man is hospitalized with hyponatremia after diarrhea. Assessment shows weight loss, orthostatic hypotension, and volume depletion without edema. There is no seizure or reduction in consciousness. Which approach targets the mechanism of this hyponatremia?",
+    "q": "A 75-year-old man admitted after diarrhea has hyponatremia with weight loss, orthostatic hypotension and no edema or neurologic symptoms. Which approach fits?",
     "o": [
-      "Restore volume with isotonic saline.",
-      "Reduce volume with an intravenous loop diuretic.",
-      "Reduce volume with strict fluid restriction.",
-      "Restore volume with a hypotonic glucose solution."
+      "Restore volume with isotonic saline",
+      "Remove volume with an IV loop diuretic",
+      "Restrict fluids strictly",
+      "Restore volume with hypotonic glucose"
     ],
     "c": 0,
     "accepted": [
       0
     ],
     "t": "Hazzard",
-    "explanation": "**Hypovolemic hyponatremia is treated with isotonic saline to restore circulating volume and correct sodium.** Diarrhea, weight loss, and orthostatic hypotension without edema point directly to volume depletion. Once volume normalizes, antidiuretic hormone shuts off and sodium can rise quickly, requiring close monitoring.\n\n**A. Restore volume with isotonic saline.** Isotonic saline replaces gastrointestinal salt and water losses and turns off antidiuretic hormone release (p. 587).\n**B. Intravenous loop diuretic.** Loop diuretics with water restriction treat hypervolemic hyponatremia such as heart failure.\n**C. Strict fluid restriction.** Fluid restriction treats euvolemic or hypervolemic hyponatremia rather than gastrointestinal volume loss.\n**D. Hypotonic glucose solution.** Dextrose in water supplies free water once glucose is metabolized, lowering serum sodium further.\n\nReference · Hazzard 8e, p. 587, Table 39-7. Harrison 22e, pp. 347, 350–351, 353.",
+    "explanation": "**GI losses are a hypovolemic cause of hyponatremia, and hypovolemic patients respond to 0.9% saline with correction of the sodium.**\n\n**A. Isotonic saline.** This is the treatment for hypovolemia.\n**B. Loop diuretic.** Diuresis would worsen volume depletion.\n**C. Fluid restriction.** Restriction does not restore volume.\n**D. Hypotonic glucose.** Hypotonic fluid would lower sodium further.\n\nReference · Hazzard 8e, Ch. 39, p. 587, Table 39-7.",
     "ref": "Hazzard Ch 39 — SYSTEMS PHYSIOLOGY OF AGING AND SELECTED DISORDERS OF HOMEOSTASIS",
     "images": [],
     "topic": 27,
@@ -175037,46 +175043,46 @@
     "sourceType": "Hazzard practice",
     "topics": [],
     "sourceChecked": {
-      "release": "v435",
-      "route": "section-I-recheck",
-      "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed.",
+      "release": "v671",
+      "route": "fix70a-book-check",
+      "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 39",
       "locator": "p. 587",
       "outcome": "VERIFIED",
-      "changedAt": "2026-10-11T17:02:00.731168+03:00"
+      "changedAt": "2026-12-12T22:40:00+02:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Restore volume with isotonic saline.** Isotonic saline replaces gastrointestinal salt and water losses and turns off antidiuretic hormone release (p. 587)."
+          "body": ". Isotonic saline.** This is the treatment for hypovolemia."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Intravenous loop diuretic.** Loop diuretics with water restriction treat hypervolemic hyponatremia such as heart failure."
+          "body": ". Loop diuretic.** Diuresis would worsen volume depletion."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Strict fluid restriction.** Fluid restriction treats euvolemic or hypervolemic hyponatremia rather than gastrointestinal volume loss."
+          "body": ". Fluid restriction.** Restriction does not restore volume."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Hypotonic glucose solution.** Dextrose in water supplies free water once glucose is metabolized, lowering serum sodium further."
+          "body": ". Hypotonic glucose.** Hypotonic fluid would lower sodium further."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Hypovolemic hyponatremia is treated with isotonic saline to restore circulating volume and correct sodium.** Diarrhea, weight loss, and orthostatic hypotension without edema point directly to volume depletion. Once volume normalizes, antidiuretic hormone shuts off and sodium can rise quickly, requiring close monitoring.\n"
+        "text": "**GI losses are a hypovolemic cause of hyponatremia, and hypovolemic patients respond to 0.9% saline with correction of the sodium.**\n"
       },
       {
         "options": [
@@ -175099,9 +175105,10 @@
         ]
       },
       {
-        "text": "\nReference · Hazzard 8e, p. 587, Table 39-7. Harrison 22e, pp. 347, 350–351, 353."
+        "text": "\nReference · Hazzard 8e, Ch. 39, p. 587, Table 39-7."
       }
-    ]
+    ],
+    "content_changed": true
   },
   {
     "id": "mcq-816a79a1791517b190352ff2",
@@ -175198,19 +175205,19 @@
     "id": "mcq-6e71cc845e6f544e27735f4c",
     "sourceIndex": 2050,
     "kind": "practice",
-    "q": "A 78-year-old man with mild Alzheimer dementia and diabetes becomes more confused over two days. Serum sodium is 122 mEq/L, and his wife reports giving extra 'water tablets' for ankle swelling. How does Hazzard classify thiazide diuretics in the evaluation of hyponatremia?",
+    "q": "A 78-year-old man with mild Alzheimer disease becomes more confused with a sodium of 122 mEq/L; his wife has been giving extra 'water tablets' for ankle swelling. How are thiazides classified in the evaluation of hyponatremia?",
     "o": [
-      "A cause of pseudohyponatremia with normal measured serum osmolality",
-      "A hypervolemic cause treated with water restriction and more diuresis",
-      "A recognized cause of hypovolemic hyponatremia requiring drug review",
-      "A benign finding in mild hyponatremia that needs no volume evaluation"
+      "A cause of pseudohyponatremia",
+      "A hypervolemic cause treated with more diuresis",
+      "A hypovolemic cause needing drug review",
+      "A benign finding needing no volume check"
     ],
     "c": 2,
     "accepted": [
       2
     ],
     "t": "Hazzard",
-    "explanation": "**Thiazide diuretics cause hypovolemic hyponatremia and require prompt medication review and volume assessment.** Extra doses induce sodium loss and thirst while preserving urine concentration, mimicking SIADH. Even moderate hyponatremia increases confusion, falls, fractures, and mortality in older adults.\n\n**A. Pseudohyponatremia with normal osmolality.** Pseudohyponatremia with normal measured osmolality comes from severe hyperlipidemia or hyperproteinemia.\n**B. Hypervolemic cause needing more diuresis.** Thiazides belong to the hypovolemic category rather than hypervolemic states. Giving additional diuretics worsens volume depletion instead of correcting sodium.\n**C. Hypovolemic cause needing drug review.** Thiazides appear under hypovolemic hyponatremia, so actual doses taken must be clarified immediately (pp. 586–587).\n**D. Benign finding needing no evaluation.** A serum sodium of 122 mmol/L with worsening confusion is clinically symptomatic.\n\nReference · Hazzard 8e, pp. 586–587, Table 39-7. Harrison 22e, pp. 347, 349–350.",
+    "explanation": "**Diuretics, especially thiazides, are listed as hypovolemic causes of hyponatremia, and medications are reviewed as contributors.** Volume status guides the treatment.\n\n**A. Pseudohyponatremia.** Pseudohyponatremia comes from hyperglycemia, hyperlipidemia or hyperproteinemia.\n**B. Hypervolemic cause.** Thiazides are listed as a hypovolemic cause.\n**C. Hypovolemic cause.** This is their classification.\n**D. Benign.** Hyponatremia predicts mortality, falls and fractures and needs evaluation.\n\nReference · Hazzard 8e, Ch. 39, pp. 586–587, Table 39-7.",
     "ref": "Hazzard Ch 39 — SYSTEMS PHYSIOLOGY OF AGING AND SELECTED DISORDERS OF HOMEOSTASIS",
     "images": [],
     "topic": 8,
@@ -175219,46 +175226,46 @@
     "chapterTitle": "HOMEOSTASIS",
     "sourceType": "Hazzard practice",
     "sourceChecked": {
-      "release": "v369",
-      "route": "round5-audit",
-      "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed.",
-      "locator": "pp. 586–587, Table 39-7",
+      "release": "v671",
+      "route": "fix70a-book-check",
+      "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 39",
+      "locator": "p. 587, Table 39-7",
       "outcome": "VERIFIED",
-      "changedAt": "2026-11-30T07:00:00+00:00"
+      "changedAt": "2026-12-12T22:40:00+02:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Pseudohyponatremia with normal osmolality.** Pseudohyponatremia with normal measured osmolality comes from severe hyperlipidemia or hyperproteinemia."
+          "body": ". Pseudohyponatremia.** Pseudohyponatremia comes from hyperglycemia, hyperlipidemia or hyperproteinemia."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Hypervolemic cause needing more diuresis.** Thiazides belong to the hypovolemic category rather than hypervolemic states. Giving additional diuretics worsens volume depletion instead of correcting sodium."
+          "body": ". Hypervolemic cause.** Thiazides are listed as a hypovolemic cause."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Hypovolemic cause needing drug review.** Thiazides appear under hypovolemic hyponatremia, so actual doses taken must be clarified immediately (pp. 586–587)."
+          "body": ". Hypovolemic cause.** This is their classification."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Benign finding needing no evaluation.** A serum sodium of 122 mmol/L with worsening confusion is clinically symptomatic."
+          "body": ". Benign.** Hyponatremia predicts mortality, falls and fractures and needs evaluation."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Thiazide diuretics cause hypovolemic hyponatremia and require prompt medication review and volume assessment.** Extra doses induce sodium loss and thirst while preserving urine concentration, mimicking SIADH. Even moderate hyponatremia increases confusion, falls, fractures, and mortality in older adults.\n"
+        "text": "**Diuretics, especially thiazides, are listed as hypovolemic causes of hyponatremia, and medications are reviewed as contributors.** Volume status guides the treatment.\n"
       },
       {
         "options": [
@@ -175281,7 +175288,7 @@
         ]
       },
       {
-        "text": "\nReference · Hazzard 8e, pp. 586–587, Table 39-7. Harrison 22e, pp. 347, 349–350."
+        "text": "\nReference · Hazzard 8e, Ch. 39, pp. 586–587, Table 39-7."
       }
     ],
     "content_changed": true
@@ -175290,19 +175297,19 @@
     "id": "mcq-8e6c51556db4518aad3af8ab",
     "sourceIndex": 2051,
     "kind": "practice",
-    "q": "An 85-year-old nursing-home resident with advanced dementia and dysphagia becomes less responsive after refusing thickened liquids. Serum sodium is 168 mEq/L, BUN 88 mg/dL, creatinine 2.1 mg/dL, and urine specific gravity is 1.030. Which mechanism best explains this pattern?",
+    "q": "An 85-year-old nursing-home resident with advanced dementia and dysphagia stops drinking thickened liquids and becomes less responsive. Sodium is 168 mEq/L and urine specific gravity 1.030. What explains this?",
     "o": [
-      "Osmotic diuresis from hyperglycemia causing renal water loss",
-      "Inadequate water intake with preserved renal concentration",
-      "Central diabetes insipidus causing impaired urine concentration",
-      "Renal concentrating failure from advanced chronic kidney disease"
+      "Osmotic diuresis from hyperglycemia",
+      "Inadequate water intake with preserved concentration",
+      "Central diabetes insipidus",
+      "Renal concentrating failure from kidney disease"
     ],
     "c": 1,
     "accepted": [
       1
     ],
     "t": "Hazzard",
-    "explanation": "**Concentrated urine during hypernatremia shows intact renal water conservation from poor intake or extrarenal loss.** Severe dysphagia and refusal of thickened liquids block water intake, while a specific gravity of 1.030 reflects maximal concentration. Polyuria with dilute urine instead suggests osmotic diuresis or arginine vasopressin deficiency or resistance.\n\n**A. Osmotic diuresis from hyperglycemia.** Uncontrolled diabetes causes polyuria and dilute or submaximally concentrated urine rather than maximal concentration.\n**B. Inadequate intake, preserved concentration.** Dysphagia blocks water intake while intact kidneys excrete a small volume of concentrated urine (p. 588).\n**C. Central diabetes insipidus.** Arginine vasopressin deficiency produces large volumes of dilute urine despite hypernatremia. A urine specific gravity of 1.030 rules out impaired urinary concentration.\n**D. Concentrating failure from kidney disease.** Advanced chronic kidney disease loses water because damaged tubules cannot concentrate urine.\n\nReference · Hazzard 8e, pp. 587–589. Harrison 22e, pp. 352, 3016.",
+    "explanation": "**The renal response to hypernatremia is a low volume of highly concentrated urine; when present, the cause is extrarenal water loss or inability to obtain water.** A common scenario is an older person debilitated by stroke or immobility who cannot get fluids.\n\n**A. Osmotic diuresis.** Osmotic diuresis gives polyuria with low urine osmolality.\n**B. Inadequate intake.** Highly concentrated urine with no access to water fits this.\n**C. Diabetes insipidus.** Diabetes insipidus impairs urine concentration.\n**D. Concentrating failure.** Her urine is highly concentrated.\n\nReference · Hazzard 8e, Ch. 39, pp. 587–588.",
     "ref": "Hazzard Ch 39 — SYSTEMS PHYSIOLOGY OF AGING AND SELECTED DISORDERS OF HOMEOSTASIS",
     "images": [],
     "topic": 42,
@@ -175311,46 +175318,46 @@
     "chapterTitle": "HOMEOSTASIS",
     "sourceType": "Hazzard practice",
     "sourceChecked": {
-      "release": "v369",
-      "route": "round5-audit",
-      "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed.",
+      "release": "v671",
+      "route": "fix70a-book-check",
+      "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 39",
       "locator": "p. 588",
       "outcome": "VERIFIED",
-      "changedAt": "2026-11-30T07:00:00+00:00"
+      "changedAt": "2026-12-12T22:40:00+02:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Osmotic diuresis from hyperglycemia.** Uncontrolled diabetes causes polyuria and dilute or submaximally concentrated urine rather than maximal concentration."
+          "body": ". Osmotic diuresis.** Osmotic diuresis gives polyuria with low urine osmolality."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Inadequate intake, preserved concentration.** Dysphagia blocks water intake while intact kidneys excrete a small volume of concentrated urine (p. 588)."
+          "body": ". Inadequate intake.** Highly concentrated urine with no access to water fits this."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Central diabetes insipidus.** Arginine vasopressin deficiency produces large volumes of dilute urine despite hypernatremia. A urine specific gravity of 1.030 rules out impaired urinary concentration."
+          "body": ". Diabetes insipidus.** Diabetes insipidus impairs urine concentration."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Concentrating failure from kidney disease.** Advanced chronic kidney disease loses water because damaged tubules cannot concentrate urine."
+          "body": ". Concentrating failure.** Her urine is highly concentrated."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Concentrated urine during hypernatremia shows intact renal water conservation from poor intake or extrarenal loss.** Severe dysphagia and refusal of thickened liquids block water intake, while a specific gravity of 1.030 reflects maximal concentration. Polyuria with dilute urine instead suggests osmotic diuresis or arginine vasopressin deficiency or resistance.\n"
+        "text": "**The renal response to hypernatremia is a low volume of highly concentrated urine; when present, the cause is extrarenal water loss or inability to obtain water.** A common scenario is an older person debilitated by stroke or immobility who cannot get fluids.\n"
       },
       {
         "options": [
@@ -175373,7 +175380,7 @@
         ]
       },
       {
-        "text": "\nReference · Hazzard 8e, pp. 587–589. Harrison 22e, pp. 352, 3016."
+        "text": "\nReference · Hazzard 8e, Ch. 39, pp. 587–588."
       }
     ],
     "content_changed": true
@@ -175566,19 +175573,19 @@
     "id": "mcq-84cd34ad1c807d0253b7c6b8",
     "sourceIndex": 2054,
     "kind": "practice",
-    "q": "A 76-year-old woman develops postoperative hyponatremia while receiving medication. Evaluation supports SIADH. Which urine finding supports impaired free-water excretion?",
+    "q": "A 76-year-old woman develops postoperative hyponatremia, and SIADH is suspected. Which urine finding supports impaired free-water excretion?",
     "o": [
-      "Low spot urine sodium suggesting renal salt conservation",
-      "Maximally dilute urine with very low urine osmolality",
-      "High urine osmolality despite serum hypo-osmolality",
-      "Low daily urine solute excretion in a 24-hour sample"
+      "Low urine sodium suggesting salt conservation",
+      "Maximally dilute urine",
+      "High urine osmolality despite low serum osmolality",
+      "Low 24-hour solute excretion"
     ],
     "c": 2,
     "accepted": [
       2
     ],
     "t": "Hazzard",
-    "explanation": "**High urine osmolality despite serum hypo-osmolality demonstrates impaired free-water excretion in SIADH.** Hypotonic plasma normally suppresses antidiuretic hormone and yields maximally dilute urine below 100 mOsm/kg. Pain, anesthesia, and postoperative medications trigger inappropriate hormone activity with urine sodium above 30 mmol/L.\n\n**A. Low spot urine sodium.** Low urine sodium below 20–40 mmol/L reflects hypovolemia with renal salt conservation.\n**B. Maximally dilute urine osmolality.** Maximally dilute urine at or below 100 mOsm/kg shows suppressed antidiuretic hormone. Intact urine dilution occurs in primary polydipsia or low solute intake rather than SIADH.\n**C. High urine osmolality despite hypo-osmolality.** Concentrated urine above 100 mOsm/kg during plasma hypotonicity confirms persistent antidiuretic hormone action (p. 587).\n**D. Low daily urine solute excretion.** Low solute excretion causes dilutional hyponatremia with dilute urine and suppressed hormone.\n\nReference · Hazzard 8e, p. 587, Table 39-7. Harrison 22e, p. 350. European clinical practice guideline on hyponatraemia, 2014.",
+    "explanation": "**Most cases of hyponatremia show an inappropriately high urine osmolality, an inability to excrete a free-water load, which suggests excess ADH.** Postoperative hyponatremia is listed among euvolemic causes.\n\n**A. Low urine sodium.** A low urine sodium suggests hypovolemia.\n**B. Dilute urine.** Dilute urine shows intact water excretion.\n**C. High urine osmolality.** This shows impaired free-water excretion.\n**D. Low solute excretion.** Low solute is a different mechanism from ADH excess.\n\nReference · Hazzard 8e, Ch. 39, pp. 586–587, Table 39-7.",
     "ref": "Hazzard Ch 39 — SYSTEMS PHYSIOLOGY OF AGING AND SELECTED DISORDERS OF HOMEOSTASIS",
     "images": [],
     "topic": 8,
@@ -175587,46 +175594,46 @@
     "chapterTitle": "HOMEOSTASIS",
     "sourceType": "Hazzard practice",
     "sourceChecked": {
-      "release": "v369",
-      "route": "round5-audit",
-      "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed.",
+      "release": "v671",
+      "route": "fix70a-book-check",
+      "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 39",
       "locator": "p. 587",
       "outcome": "VERIFIED",
-      "changedAt": "2026-11-30T07:00:00+00:00"
+      "changedAt": "2026-12-12T22:40:00+02:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Low spot urine sodium.** Low urine sodium below 20–40 mmol/L reflects hypovolemia with renal salt conservation."
+          "body": ". Low urine sodium.** A low urine sodium suggests hypovolemia."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Maximally dilute urine osmolality.** Maximally dilute urine at or below 100 mOsm/kg shows suppressed antidiuretic hormone. Intact urine dilution occurs in primary polydipsia or low solute intake rather than SIADH."
+          "body": ". Dilute urine.** Dilute urine shows intact water excretion."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". High urine osmolality despite hypo-osmolality.** Concentrated urine above 100 mOsm/kg during plasma hypotonicity confirms persistent antidiuretic hormone action (p. 587)."
+          "body": ". High urine osmolality.** This shows impaired free-water excretion."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Low daily urine solute excretion.** Low solute excretion causes dilutional hyponatremia with dilute urine and suppressed hormone."
+          "body": ". Low solute excretion.** Low solute is a different mechanism from ADH excess."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**High urine osmolality despite serum hypo-osmolality demonstrates impaired free-water excretion in SIADH.** Hypotonic plasma normally suppresses antidiuretic hormone and yields maximally dilute urine below 100 mOsm/kg. Pain, anesthesia, and postoperative medications trigger inappropriate hormone activity with urine sodium above 30 mmol/L.\n"
+        "text": "**Most cases of hyponatremia show an inappropriately high urine osmolality, an inability to excrete a free-water load, which suggests excess ADH.** Postoperative hyponatremia is listed among euvolemic causes.\n"
       },
       {
         "options": [
@@ -175649,7 +175656,7 @@
         ]
       },
       {
-        "text": "\nReference · Hazzard 8e, p. 587, Table 39-7. Harrison 22e, p. 350. European clinical practice guideline on hyponatraemia, 2014."
+        "text": "\nReference · Hazzard 8e, Ch. 39, pp. 586–587, Table 39-7."
       }
     ],
     "content_changed": true
@@ -175658,19 +175665,19 @@
     "id": "mcq-b34ae0744831be41342214bd",
     "sourceIndex": 2055,
     "kind": "practice",
-    "q": "An 83-year-old man with mild cognitive impairment and diabetes presents with fatigue and poor oral intake. Serum sodium is 156 mEq/L, glucose is 680 mg/dL, and effective serum osmolality is about 350 mOsm/kg. Which renal mechanism links his uncontrolled hyperglycemia to hypernatremia?",
+    "q": "An 83-year-old man with diabetes and poor intake has a sodium of 156 mEq/L and glucose of 680 mg/dL. Which renal mechanism links the hyperglycemia to the hypernatremia?",
     "o": [
-      "Enhanced urinary concentration with renal water retention",
-      "Osmotic diuresis causing excess renal free-water excretion",
-      "Impaired renal sodium excretion with extracellular water shift",
-      "Suppressed urine volume despite severe systemic hyperglycemia"
+      "Greater urinary concentration with water retention",
+      "Osmotic diuresis with excess free-water loss",
+      "Impaired sodium excretion with water shifts",
+      "Reduced urine volume despite hyperglycemia"
     ],
     "c": 1,
     "accepted": [
       1
     ],
     "t": "Hazzard",
-    "explanation": "**Uncontrolled hyperglycemia causes hypernatremia through osmotic diuresis that excretes water in excess of sodium.** Filtered glucose exceeds tubular reabsorption capacity and pulls water into the urine, driving polyuria. High serum glucose also shifts intracellular water outward, masking an even larger true water deficit.\n\n**A. Enhanced urinary concentration.** Renal water retention defends against hypernatremia rather than causing free-water depletion.\n**B. Osmotic diuresis with water loss.** Unreabsorbed tubular glucose acts as an osmotic agent that drives excess renal water excretion (p. 588).\n**C. Impaired sodium excretion.** Hyperglycemia shifts water out of cells and lowers measured sodium rather than retaining sodium.\n**D. Suppressed urine volume.** Severe hyperglycemia causes osmotic polyuria rather than low urine output. Scant concentrated urine instead points to poor intake or extrarenal water loss.\n\nReference · Hazzard 8e, pp. 586–588. Harrison 22e, pp. 350, 352.",
+    "explanation": "**Polyuria with a urine output over 50 to 100 mL/h and/or a urine osmolality of 300 mOsm/kg or less points to renal water loss from an osmotic diuresis, as seen with uncontrolled diabetes.**\n\n**A. Concentration and retention.** The kidney is losing, not retaining, water.\n**B. Osmotic diuresis.** This is the mechanism.\n**C. Impaired sodium excretion.** The problem is water loss.\n**D. Reduced urine volume.** Osmotic diuresis causes polyuria.\n\nReference · Hazzard 8e, Ch. 39, p. 588.",
     "ref": "Hazzard Ch 39 — SYSTEMS PHYSIOLOGY OF AGING AND SELECTED DISORDERS OF HOMEOSTASIS",
     "images": [],
     "topic": 22,
@@ -175679,46 +175686,46 @@
     "chapterTitle": "HOMEOSTASIS",
     "sourceType": "Hazzard practice",
     "sourceChecked": {
-      "release": "v369",
-      "route": "round5-audit",
-      "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed.",
+      "release": "v671",
+      "route": "fix70a-book-check",
+      "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 39",
       "locator": "p. 588",
       "outcome": "VERIFIED",
-      "changedAt": "2026-11-30T07:00:00+00:00"
+      "changedAt": "2026-12-12T22:40:00+02:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Enhanced urinary concentration.** Renal water retention defends against hypernatremia rather than causing free-water depletion."
+          "body": ". Concentration and retention.** The kidney is losing, not retaining, water."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Osmotic diuresis with water loss.** Unreabsorbed tubular glucose acts as an osmotic agent that drives excess renal water excretion (p. 588)."
+          "body": ". Osmotic diuresis.** This is the mechanism."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Impaired sodium excretion.** Hyperglycemia shifts water out of cells and lowers measured sodium rather than retaining sodium."
+          "body": ". Impaired sodium excretion.** The problem is water loss."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Suppressed urine volume.** Severe hyperglycemia causes osmotic polyuria rather than low urine output. Scant concentrated urine instead points to poor intake or extrarenal water loss."
+          "body": ". Reduced urine volume.** Osmotic diuresis causes polyuria."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Uncontrolled hyperglycemia causes hypernatremia through osmotic diuresis that excretes water in excess of sodium.** Filtered glucose exceeds tubular reabsorption capacity and pulls water into the urine, driving polyuria. High serum glucose also shifts intracellular water outward, masking an even larger true water deficit.\n"
+        "text": "**Polyuria with a urine output over 50 to 100 mL/h and/or a urine osmolality of 300 mOsm/kg or less points to renal water loss from an osmotic diuresis, as seen with uncontrolled diabetes.**\n"
       },
       {
         "options": [
@@ -175741,7 +175748,7 @@
         ]
       },
       {
-        "text": "\nReference · Hazzard 8e, pp. 586–588. Harrison 22e, pp. 350, 352."
+        "text": "\nReference · Hazzard 8e, Ch. 39, p. 588."
       }
     ],
     "content_changed": true
@@ -175842,19 +175849,19 @@
     "id": "mcq-32a85d652e7e14aed8c2b61b",
     "sourceIndex": 2057,
     "kind": "practice",
-    "q": "A woman with hypernatremia is hemodynamically stable and requires correction of a water deficit. Which principle should guide treatment?",
+    "q": "A woman with hypernatremia is hemodynamically stable and needs her water deficit corrected. Which principle guides treatment?",
     "o": [
-      "Replace water gradually while adjusting to serial sodium",
-      "Deliver a fixed total volume from the initial calculation",
-      "Correct the entire calculated water deficit immediately",
-      "Use isotonic saline as the primary fluid to replace water"
+      "Replace water gradually, guided by serial sodium",
+      "Give a fixed volume from the first calculation",
+      "Correct the full deficit at once",
+      "Use isotonic saline as the main water source"
     ],
     "c": 0,
     "accepted": [
       0
     ],
     "t": "Hazzard",
-    "explanation": "**Hypernatremia in stable patients requires gradual water replacement adjusted to serial serum sodium.** Limiting the sodium drop to 8–10 mmol/L per 24 hours prevents cerebral edema. Water is given orally when safe or intravenously as 5% dextrose in water.\n\n**A. Gradual replacement by serial sodium.** Repeated sodium measurements account for ongoing losses and formula assumptions (p. 588). Gradual titration keeps the daily sodium fall safely near 8–10 mmol/L.\n**B. Fixed volume from initial formula.** Water-deficit formulas only estimate body water and ignore ongoing fluid losses.\n**C. Immediate full water deficit correction.** Rapid correction of chronic hypernatremia causes osmotic water shifts and cerebral edema.\n**D. Isotonic saline as primary fluid.** Isotonic saline treats hypotension first rather than an isolated free-water deficit. Stable patients require oral water or 5% dextrose in water instead.\n\nReference · Hazzard 8e, p. 588. Harrison 22e, pp. 351, 353.",
+    "explanation": "**Correction should be judicious, limiting the fall in sodium to about 8 to 10 mEq/L in 24 hours, and sodium should be monitored throughout because the deficit calculation rests on assumptions that may not apply.**\n\n**A. Gradual, guided by sodium.** This follows the stated principle.\n**B. Fixed volume.** The calculation may not apply, so treatment is adjusted to sodium.\n**C. All at once.** Correction should be limited per 24 hours.\n**D. Isotonic saline.** Water replacement uses 5% dextrose in water or oral water when stable.\n\nReference · Hazzard 8e, Ch. 39, p. 588.",
     "ref": "Hazzard Ch 39 — SYSTEMS PHYSIOLOGY OF AGING AND SELECTED DISORDERS OF HOMEOSTASIS",
     "images": [],
     "topic": 9,
@@ -175863,46 +175870,46 @@
     "chapterTitle": "HOMEOSTASIS",
     "sourceType": "Hazzard practice",
     "sourceChecked": {
-      "release": "v369",
-      "route": "round5-audit",
-      "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed.",
+      "release": "v671",
+      "route": "fix70a-book-check",
+      "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 39",
       "locator": "p. 588",
       "outcome": "VERIFIED",
-      "changedAt": "2026-11-30T07:00:00+00:00"
+      "changedAt": "2026-12-12T22:40:00+02:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Gradual replacement by serial sodium.** Repeated sodium measurements account for ongoing losses and formula assumptions (p. 588). Gradual titration keeps the daily sodium fall safely near 8–10 mmol/L."
+          "body": ". Gradual, guided by sodium.** This follows the stated principle."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Fixed volume from initial formula.** Water-deficit formulas only estimate body water and ignore ongoing fluid losses."
+          "body": ". Fixed volume.** The calculation may not apply, so treatment is adjusted to sodium."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Immediate full water deficit correction.** Rapid correction of chronic hypernatremia causes osmotic water shifts and cerebral edema."
+          "body": ". All at once.** Correction should be limited per 24 hours."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Isotonic saline as primary fluid.** Isotonic saline treats hypotension first rather than an isolated free-water deficit. Stable patients require oral water or 5% dextrose in water instead."
+          "body": ". Isotonic saline.** Water replacement uses 5% dextrose in water or oral water when stable."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Hypernatremia in stable patients requires gradual water replacement adjusted to serial serum sodium.** Limiting the sodium drop to 8–10 mmol/L per 24 hours prevents cerebral edema. Water is given orally when safe or intravenously as 5% dextrose in water.\n"
+        "text": "**Correction should be judicious, limiting the fall in sodium to about 8 to 10 mEq/L in 24 hours, and sodium should be monitored throughout because the deficit calculation rests on assumptions that may not apply.**\n"
       },
       {
         "options": [
@@ -175925,7 +175932,7 @@
         ]
       },
       {
-        "text": "\nReference · Hazzard 8e, p. 588. Harrison 22e, pp. 351, 353."
+        "text": "\nReference · Hazzard 8e, Ch. 39, p. 588."
       }
     ],
     "content_changed": true
