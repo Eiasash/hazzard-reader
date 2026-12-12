@@ -153,9 +153,15 @@ window.HazzardCreateQuestionExplanation=({isProseRange, proseWalker, questionScr
     // A Source label citing a book page a line above already cites is that source again: the line keeps one citation,
     // and the label's section name joins it after that page only when it adds words.
     function sameSource(row,key,book,existing){
-      const locator=key.slice(book.length).trim().match(/^(?:(?:p\.|table|figure|ch\.)\s+\d+(?:-\d+)?\s*)+/)?.[0].trim();
+      // Every page (each page of a range), table, figure and chapter the label names must already be cited.
+      const locator=key.slice(book.length).trim().match(/^(?:(?:p\.|table|figure|ch\.)\s+\d+(?:-\d+)?(?:\s+\d+(?:-\d+)?)*\s*)+/)?.[0].trim();
       const known=citationKey(lineText(existing));
-      if(!locator||!covers(known,locator))return false;
+      const parts=(locator?.match(/(?:p\.|table|figure|ch\.)\s+\d+(?:-\d+)?(?:\s+\d+(?:-\d+)?)*/g)||[]).flatMap(part=>{
+        const [kind,...items]=part.split(/\s+/);
+        if(kind!=='p.')return [part];
+        return items.flatMap(item=>{const [a,b=a]=item.split('-').map(Number);return b>=a&&b-a<=40?Array.from({length:b-a+1},(_,i)=>'p. '+(a+i)):['p. '+item];});
+      });
+      if(!parts.length||!parts.every(part=>covers(known,part)))return false;
       const section=lineText(row).replace(/^\s*(?:Sources?|מקור)\s*:\s*/iu,'')
         .match(/^.*?\d+e\b[\s·,:]*(?:(?:pp?\.|pages?|tables?|fig(?:ure)?s?\.?|ch(?:apter)?\.?)\s*\d[\d\s,–—−-]*[\s,;·]*)+(.*)$/iu)?.[1].replace(/[\s.;,·]+$/u,'')||'';
       const have=new Set(known.replace(/[^\p{L}\p{N}.]+/gu,' ').split(' '));
@@ -237,7 +243,7 @@ window.HazzardCreateQuestionExplanation=({isProseRange, proseWalker, questionScr
       }
       // A bare label already printed inside another source line is not a source of its own.
       const words=text=>' '+citationKey(text).replace(/[^\p{L}\p{N}.]+/gu,' ').trim()+' ';
-      if(!href&&words(fold.textContent).includes(words(entry.label)))continue;
+      if(!href&&words([...fold.querySelectorAll('p')].map(p=>p.textContent).join('\n')).includes(words(entry.label)))continue;
       const row=document.createElement('p');row.dir='auto';
       const existing=book&&books.get(book);
       if(existing){
