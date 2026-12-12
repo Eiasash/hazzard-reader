@@ -157,7 +157,7 @@ body #panel[open][data-primary=true] > [data-pane=notebook]:not([hidden]) {paddi
 #copy .notebook-arrival-fallback {background:color-mix(in srgb,var(--accent) 20%,transparent)!important;outline:2px solid var(--accent)}
 #panel[open][data-primary=true] [data-pane=tools].settings-subpage>:not(.settings-active-section,.settings-section-path),
 #panel[open][data-primary=true] [data-pane=tools].settings-subpage .settings-section-path>:not(.settings-active-section,.settings-section-path),
-#panel[open][data-primary=true] [data-pane=tools].settings-subpage .settings-active-section>summary {display:none!important}
+#panel[open][data-primary=true] [data-pane=tools].settings-subpage .settings-active-section>:is(summary,h2) {display:none!important}
 #panel[open][data-primary=true] [data-pane=tools].settings-subpage :is(.settings-section-path,.settings-active-section) {border:0;border-radius:0;background:transparent;padding:0;margin:0}
 #library .library-result-group {margin:7px 0;border:1px solid var(--rule);border-radius:8px;padding:0 10px;background:var(--surface)}
 #library .library-result-group>summary {min-height:44px;align-content:center;color:var(--accent);font:600 var(--type-control)/1.28 var(--ui);cursor:pointer}
