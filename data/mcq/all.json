@@ -24696,19 +24696,19 @@
     "id": "mcq-2d2136158de144580f0bb96e",
     "sourceIndex": 413,
     "kind": "practice",
-    "q": "A 78-year-old woman reports several years of progressive difficulty understanding speech in noisy rooms. Otoscopy is normal bilaterally. Pure-tone audiometry shows symmetric high-frequency threshold elevation with no air-bone gap. Which type of hearing loss does this pattern represent?",
+    "q": "A 78-year-old woman has had years of growing difficulty following speech in noisy rooms. Otoscopy is normal, and audiometry shows a symmetric loss confined to the high frequencies. Which category of age-related hearing loss does this pattern represent?",
     "o": [
-      "Sensorineural hearing loss",
-      "Pure conductive hearing loss",
-      "Mixed conductive and sensorineural loss",
-      "Isolated central auditory processing disorder"
+      "Sensorineural (sensory) loss",
+      "Flat (metabolic) loss",
+      "Cochlear conductive (mechanical) loss",
+      "Noise-induced loss with a notch"
     ],
     "c": 0,
     "accepted": [
       0
     ],
     "t": "Hazzard",
-    "explanation": "**Symmetric high-frequency hearing loss without an air-bone gap indicates sensorineural hearing loss.** Normal otoscopy and equal air- and bone-conduction thresholds localize impairment to the cochlea or auditory nerve. This gradual bilateral pattern is typical of age-related presbycusis.\n\n**A. Sensorineural hearing loss.** Cochlear hair-cell degeneration elevates high-frequency thresholds without creating an air-bone gap (pp. 1505–1506, 1508).\n**B. Pure conductive hearing loss.** Conductive hearing loss results from outer or middle-ear pathology and produces an air-bone gap.\n**C. Mixed hearing loss.** Mixed loss combines inner-ear impairment with a conductive air-bone gap. Audiometry without an air-bone gap rules out a conductive component.\n**D. Isolated central auditory disorder.** Isolated central auditory dysfunction typically preserves normal pure-tone peripheral thresholds.\n\nReference · Hazzard 8e, pp. 489, 493, 495–496, Figure 34-5A; Lin, NEJM 2024, pp. 1506–1508.",
+    "explanation": "**Sensorineural age-related hearing loss starts with degeneration of hair cells at the base of the cochlea and gives an audiogram that is abnormal only at the high frequencies; this is the pattern human age-related loss largely follows.** Difficulty hearing in background noise, the party effect, is often its first sign.\n\n**A. Sensorineural.** High-frequency loss from basal hair-cell degeneration defines this category.\n**B. Flat (metabolic).** Metabolic loss depresses all frequencies.\n**C. Cochlear conductive.** Mechanical loss shows a linear decline over 50 dB at all frequencies.\n**D. Noise notch.** Noise damage creates a notch, for example at 4 kHz in hunters.\n\nReference · Hazzard 8e, Ch. 34, pp. 494–496, Figure 34-5.",
     "ref": "Hazzard Ch 34 — HEARING LOSS: ASSESSMENT AND MANAGEMENT · Lin FR. Age-Related Hearing Loss. N Engl J Med 2024;390:1505–1512, pp. 1505–1506, 1508.",
     "images": [],
     "topic": 37,
@@ -24721,34 +24721,34 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Sensorineural hearing loss.** Cochlear hair-cell degeneration elevates high-frequency thresholds without creating an air-bone gap (pp. 1505–1506, 1508)."
+          "body": ". Sensorineural.** High-frequency loss from basal hair-cell degeneration defines this category."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Pure conductive hearing loss.** Conductive hearing loss results from outer or middle-ear pathology and produces an air-bone gap."
+          "body": ". Flat (metabolic).** Metabolic loss depresses all frequencies."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Mixed hearing loss.** Mixed loss combines inner-ear impairment with a conductive air-bone gap. Audiometry without an air-bone gap rules out a conductive component."
+          "body": ". Cochlear conductive.** Mechanical loss shows a linear decline over 50 dB at all frequencies."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Isolated central auditory disorder.** Isolated central auditory dysfunction typically preserves normal pure-tone peripheral thresholds."
+          "body": ". Noise notch.** Noise damage creates a notch, for example at 4 kHz in hunters."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Symmetric high-frequency hearing loss without an air-bone gap indicates sensorineural hearing loss.** Normal otoscopy and equal air- and bone-conduction thresholds localize impairment to the cochlea or auditory nerve. This gradual bilateral pattern is typical of age-related presbycusis.\n"
+        "text": "**Sensorineural age-related hearing loss starts with degeneration of hair cells at the base of the cochlea and gives an audiogram that is abnormal only at the high frequencies; this is the pattern human age-related loss largely follows.** Difficulty hearing in background noise, the party effect, is often its first sign.\n"
       },
       {
         "options": [
@@ -24771,16 +24771,16 @@
         ]
       },
       {
-        "text": "\nReference · Hazzard 8e, pp. 489, 493, 495–496, Figure 34-5A; Lin, NEJM 2024, pp. 1506–1508."
+        "text": "\nReference · Hazzard 8e, Ch. 34, pp. 494–496, Figure 34-5."
       }
     ],
     "sourceChecked": {
-      "release": "v393",
-      "route": "audit-g2",
-      "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed.; Lin FR, N Engl J Med 2024",
-      "locator": "Hazzard 8e pp. 489, 493, 495–496, Figure 34-5A; NEJM 2024 pp. 1506–1508",
+      "release": "v671",
+      "route": "fix70a-book-check",
+      "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 34",
+      "locator": "pp. 494–496",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-02"
+      "changedAt": "2026-12-12T22:40:00+02:00"
     },
     "content_changed": true,
     "suppliedArticle": true
@@ -27720,19 +27720,19 @@
     "id": "mcq-55281d9a845c3589d652473b",
     "sourceIndex": 446,
     "kind": "practice",
-    "q": "An older adult reports several years of difficulty understanding speech in noisy environments. Otoscopy is unremarkable, and audiometry shows symmetric bilateral high-frequency sensorineural hearing loss. Which diagnosis is most likely?",
+    "q": "An older adult has had years of difficulty understanding speech in noise. Otoscopy is unremarkable, and audiometry shows symmetric high-frequency sensorineural loss. Which diagnosis is most likely?",
     "o": [
-      "Age-related hearing loss (presbycusis)",
-      "Otosclerosis of the middle-ear ossicles",
-      "Middle-ear cholesteatoma",
-      "Vestibular schwannoma"
+      "Age-related hearing loss",
+      "Aminoglycoside ototoxicity",
+      "Noise-induced hearing loss",
+      "Flat metabolic hearing loss"
     ],
     "c": 0,
     "accepted": [
       0
     ],
     "t": "Hazzard",
-    "explanation": "**Gradual bilateral high-frequency sensorineural hearing loss with speech-in-noise difficulty characterizes presbycusis.** Age-related hearing loss is the most common sensory impairment in older adults. Normal otoscopy helps exclude external or middle-ear causes.\n\n**A. Age-related hearing loss.** Progressive basal cochlear hair-cell degeneration impairs high-frequency hearing and speech recognition in noise (pp. 1505–1506).\n**B. Middle-ear otosclerosis.** Ossicular fixation in otosclerosis primarily causes conductive hearing loss with an air-bone gap.\n**C. Middle-ear cholesteatoma.** Cholesteatoma causes abnormal otoscopy, conductive hearing loss, and often ear drainage.\n**D. Vestibular schwannoma.** Vestibular schwannoma typically presents with asymmetric or unilateral hearing loss and tinnitus.\n\nReference · Hazzard 8e, pp. 489–490, 495–496, Figure 34-5A.",
+    "explanation": "**Age-related hearing loss is the most frequent sensory loss in older adults; it mostly begins at the high frequencies and progresses gradually toward the speech range.** Trouble in noisy settings is often the first signal.\n\n**A. Age-related loss.** Gradual symmetric high-frequency loss with the party effect fits it.\n**B. Aminoglycosides.** Aminoglycosides cause a similar pattern, but nothing in his history suggests exposure.\n**C. Noise-induced.** Noise damage usually creates a notch tied to the exposure frequency.\n**D. Flat metabolic.** Metabolic loss affects all frequencies.\n\nReference · Hazzard 8e, Ch. 34, pp. 490, 494–496.",
     "ref": "Hazzard Ch 34 — HEARING LOSS: ASSESSMENT AND MANAGEMENT · Lin FR. Age-Related Hearing Loss. N Engl J Med 2024;390:1505–1512, pp. 1505–1506.",
     "images": [],
     "topic": 37,
@@ -27746,34 +27746,34 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Age-related hearing loss.** Progressive basal cochlear hair-cell degeneration impairs high-frequency hearing and speech recognition in noise (pp. 1505–1506)."
+          "body": ". Age-related loss.** Gradual symmetric high-frequency loss with the party effect fits it."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Middle-ear otosclerosis.** Ossicular fixation in otosclerosis primarily causes conductive hearing loss with an air-bone gap."
+          "body": ". Aminoglycosides.** Aminoglycosides cause a similar pattern, but nothing in his history suggests exposure."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Middle-ear cholesteatoma.** Cholesteatoma causes abnormal otoscopy, conductive hearing loss, and often ear drainage."
+          "body": ". Noise-induced.** Noise damage usually creates a notch tied to the exposure frequency."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Vestibular schwannoma.** Vestibular schwannoma typically presents with asymmetric or unilateral hearing loss and tinnitus."
+          "body": ". Flat metabolic.** Metabolic loss affects all frequencies."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Gradual bilateral high-frequency sensorineural hearing loss with speech-in-noise difficulty characterizes presbycusis.** Age-related hearing loss is the most common sensory impairment in older adults. Normal otoscopy helps exclude external or middle-ear causes.\n"
+        "text": "**Age-related hearing loss is the most frequent sensory loss in older adults; it mostly begins at the high frequencies and progresses gradually toward the speech range.** Trouble in noisy settings is often the first signal.\n"
       },
       {
         "options": [
@@ -27796,16 +27796,16 @@
         ]
       },
       {
-        "text": "\nReference · Hazzard 8e, pp. 489–490, 495–496, Figure 34-5A."
+        "text": "\nReference · Hazzard 8e, Ch. 34, pp. 490, 494–496."
       }
     ],
     "sourceChecked": {
-      "release": "v393",
-      "route": "audit-g2",
-      "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed.; Lin FR, N Engl J Med 2024",
-      "locator": "Hazzard 8e pp. 489–490, 495–496, Figure 34-5A; NEJM 2024 pp. 1505–1506, 1508",
+      "release": "v671",
+      "route": "fix70a-book-check",
+      "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 34",
+      "locator": "pp. 490, 494–495",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-02"
+      "changedAt": "2026-12-12T22:40:00+02:00"
     },
     "content_changed": true,
     "suppliedArticle": true
@@ -28090,19 +28090,19 @@
     "id": "mcq-a41137559e41d3ccae4315c6",
     "sourceIndex": 450,
     "kind": "practice",
-    "q": "An 80-year-old woman has progressive difficulty understanding conversation, especially in background noise. Otoscopy shows clear canals and normal tympanic membranes. Which audiometric pattern is most characteristic of presbycusis?",
+    "q": "An 80-year-old woman has growing difficulty following conversation, especially with background noise; otoscopy is normal. Which audiogram pattern is most typical of her condition?",
     "o": [
-      "Bilateral low-frequency sensorineural loss",
-      "Bilateral sloping high-frequency sensorineural loss",
-      "Unilateral sharp mid-frequency sensorineural notch",
-      "Bilateral air-bone gap across all frequencies"
+      "Loss confined to the low frequencies",
+      "Bilateral loss sloping at the high frequencies",
+      "A one-sided notch at 4 kHz",
+      "Equal loss across the measured frequencies"
     ],
     "c": 1,
     "accepted": [
       1
     ],
     "t": "Hazzard",
-    "explanation": "**Presbycusis classically produces bilateral, downward-sloping high-frequency sensorineural hearing loss on audiometry.** Hair-cell degeneration typically begins at the basal cochlea, where high frequencies are encoded. High-frequency loss selectively degrades consonant clarity and speech understanding in noise.\n\n**A. Bilateral low-frequency sensorineural loss.** Sensory presbycusis spares low frequencies early while affecting basal high-frequency regions first.\n**B. Bilateral sloping high-frequency loss.** Downward-sloping bilateral high-frequency sensorineural loss is the classic audiometric pattern of presbycusis (pp. 1505–1506).\n**C. Unilateral mid-frequency sensorineural notch.** Focal or unilateral notches suggest noise-induced damage or retrocochlear pathology rather than presbycusis.\n**D. Bilateral pan-frequency air-bone gap.** An air-bone gap indicates outer or middle-ear conductive pathology rather than sensorineural presbycusis.\n\nReference · Hazzard 8e, pp. 489–490, 492, 495–496, Figure 34-5.",
+    "explanation": "**Human age-related hearing loss largely follows a pattern of high-frequency loss from basal hair-cell degeneration, seen as a progressive high-frequency decline on the audiogram.** High frequencies are essential for discriminating speech in background noise.\n\n**A. Low frequencies.** The loss begins at the high, not the low, frequencies.\n**B. Sloping high-frequency loss.** This is the typical pattern.\n**C. 4 kHz notch.** A unilateral 4 kHz notch is the fingerprint of noise trauma, for example in hunters.\n**D. Flat loss.** A flat audiogram indicates metabolic presbycusis, a less typical form.\n\nReference · Hazzard 8e, Ch. 34, pp. 494–496, Figure 34-5.",
     "ref": "Hazzard Ch 34 — HEARING LOSS: ASSESSMENT AND MANAGEMENT · Lin FR. Age-Related Hearing Loss. N Engl J Med 2024;390:1505–1512, pp. 1505–1506.",
     "images": [],
     "topic": 37,
@@ -28116,34 +28116,34 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Bilateral low-frequency sensorineural loss.** Sensory presbycusis spares low frequencies early while affecting basal high-frequency regions first."
+          "body": ". Low frequencies.** The loss begins at the high, not the low, frequencies."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Bilateral sloping high-frequency loss.** Downward-sloping bilateral high-frequency sensorineural loss is the classic audiometric pattern of presbycusis (pp. 1505–1506)."
+          "body": ". Sloping high-frequency loss.** This is the typical pattern."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Unilateral mid-frequency sensorineural notch.** Focal or unilateral notches suggest noise-induced damage or retrocochlear pathology rather than presbycusis."
+          "body": ". 4 kHz notch.** A unilateral 4 kHz notch is the fingerprint of noise trauma, for example in hunters."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Bilateral pan-frequency air-bone gap.** An air-bone gap indicates outer or middle-ear conductive pathology rather than sensorineural presbycusis."
+          "body": ". Flat loss.** A flat audiogram indicates metabolic presbycusis, a less typical form."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Presbycusis classically produces bilateral, downward-sloping high-frequency sensorineural hearing loss on audiometry.** Hair-cell degeneration typically begins at the basal cochlea, where high frequencies are encoded. High-frequency loss selectively degrades consonant clarity and speech understanding in noise.\n"
+        "text": "**Human age-related hearing loss largely follows a pattern of high-frequency loss from basal hair-cell degeneration, seen as a progressive high-frequency decline on the audiogram.** High frequencies are essential for discriminating speech in background noise.\n"
       },
       {
         "options": [
@@ -28166,16 +28166,16 @@
         ]
       },
       {
-        "text": "\nReference · Hazzard 8e, pp. 489–490, 492, 495–496, Figure 34-5."
+        "text": "\nReference · Hazzard 8e, Ch. 34, pp. 494–496, Figure 34-5."
       }
     ],
     "sourceChecked": {
-      "release": "v393",
-      "route": "audit-g2",
-      "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed.",
-      "locator": "pp. 489–490, 492, 495–496, Figure 34-5",
+      "release": "v671",
+      "route": "fix70a-book-check",
+      "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 34",
+      "locator": "pp. 494–496, Figure 34-5",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-02"
+      "changedAt": "2026-12-12T22:40:00+02:00"
     },
     "content_changed": true,
     "suppliedArticle": true
@@ -29382,19 +29382,19 @@
     "id": "mcq-63b30df3a4d8c5a2eff5cde9",
     "sourceIndex": 464,
     "kind": "practice",
-    "q": "A 72-year-old man with normal-tension glaucoma reports difficulty understanding conversation. Otoscopy shows clear ear canals without cerumen impaction, and audiometry demonstrates symmetric bilateral sensorineural hearing loss of 45 to 50 dB at 4000 to 8000 Hz. What is the most appropriate next management step?",
+    "q": "A 72-year-old man struggles to follow conversation. His ear canals are clear, and audiometry shows symmetric sensorineural loss of 45 to 50 dB at 4000 to 8000 Hz. What is the next step?",
     "o": [
-      "Perform routine ear irrigation before further evaluation",
-      "Defer intervention because high-frequency loss rarely affects speech",
-      "Refer for individually tailored digital hearing aids",
-      "Refer directly for bilateral cochlear implantation"
+      "Ear irrigation before any further step",
+      "No treatment, since high-frequency loss spares speech",
+      "Referral for individually fitted digital hearing aids",
+      "Referral for bilateral cochlear implants"
     ],
     "c": 2,
     "accepted": [
       2
     ],
     "t": "Hazzard",
-    "explanation": "**Symptomatic high-frequency sensorineural hearing loss with clear canals warrants referral for digital hearing aids.** Individually tailored digital hearing aids deliver frequency-specific amplification matched to the audiogram. Improving high-frequency audibility enhances speech discrimination and quality of life.\n\n**A. Routine ear canal irrigation.** Cerumen removal is indicated only when otoscopy reveals obstructing earwax. Ear irrigation is unnecessary when both canals are already clear.\n**B. Deferring hearing intervention.** Hearing loss at 4000 to 8000 Hz obscures voiceless high-frequency consonants.\n**C. Tailored digital hearing aids.** Digital hearing aids programmed to the audiogram improve functional speech understanding (pp. 1508–1510).\n**D. Direct bilateral cochlear implantation.** Cochlear implantation is considered only when well-fitted hearing aids fail to restore speech.\n\nReference · Hazzard 8e, pp. 494–496, 499, Figure 34-6; Lin, NEJM 2024, pp. 1508–1511.",
+    "explanation": "**Rehabilitation of age-related hearing loss relies on hearing aids; individually tailored digital aids clearly improve hearing and speech discrimination.** Cochlear implants are recommended when the loss exceeds what hearing aids can correct.\n\n**A. Irrigation.** His canals are clear.\n**B. No treatment.** High-frequency loss costs discrimination of sounds such as f, p, k, s, t and th.\n**C. Fitted hearing aids.** Tailored digital aids improve hearing and speech discrimination.\n**D. Cochlear implants.** Implants are for loss beyond the corrective capability of hearing aids.\n\nReference · Hazzard 8e, Ch. 34, pp. 494, 499, Figure 34-6.",
     "ref": "Hazzard Ch 34 — HEARING LOSS: ASSESSMENT AND MANAGEMENT · Lin FR. Age-Related Hearing Loss. N Engl J Med 2024;390:1505–1512, pp. 1508–1510.",
     "images": [],
     "topic": 37,
@@ -29407,34 +29407,34 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Routine ear canal irrigation.** Cerumen removal is indicated only when otoscopy reveals obstructing earwax. Ear irrigation is unnecessary when both canals are already clear."
+          "body": ". Irrigation.** His canals are clear."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Deferring hearing intervention.** Hearing loss at 4000 to 8000 Hz obscures voiceless high-frequency consonants."
+          "body": ". No treatment.** High-frequency loss costs discrimination of sounds such as f, p, k, s, t and th."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Tailored digital hearing aids.** Digital hearing aids programmed to the audiogram improve functional speech understanding (pp. 1508–1510)."
+          "body": ". Fitted hearing aids.** Tailored digital aids improve hearing and speech discrimination."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Direct bilateral cochlear implantation.** Cochlear implantation is considered only when well-fitted hearing aids fail to restore speech."
+          "body": ". Cochlear implants.** Implants are for loss beyond the corrective capability of hearing aids."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Symptomatic high-frequency sensorineural hearing loss with clear canals warrants referral for digital hearing aids.** Individually tailored digital hearing aids deliver frequency-specific amplification matched to the audiogram. Improving high-frequency audibility enhances speech discrimination and quality of life.\n"
+        "text": "**Rehabilitation of age-related hearing loss relies on hearing aids; individually tailored digital aids clearly improve hearing and speech discrimination.** Cochlear implants are recommended when the loss exceeds what hearing aids can correct.\n"
       },
       {
         "options": [
@@ -29457,17 +29457,17 @@
         ]
       },
       {
-        "text": "\nReference · Hazzard 8e, pp. 494–496, 499, Figure 34-6; Lin, NEJM 2024, pp. 1508–1511."
+        "text": "\nReference · Hazzard 8e, Ch. 34, pp. 494, 499, Figure 34-6."
       }
     ],
     "content_changed": true,
     "sourceChecked": {
-      "release": "v393",
-      "route": "audit-g2",
-      "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed.; Lin FR, N Engl J Med 2024",
-      "locator": "Hazzard 8e pp. 494–496, 499, Figure 34-6; NEJM 2024 pp. 1508–1511",
+      "release": "v671",
+      "route": "fix70a-book-check",
+      "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 34",
+      "locator": "p. 499",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-02"
+      "changedAt": "2026-12-12T22:40:00+02:00"
     },
     "suppliedArticle": true
   },
@@ -44779,19 +44779,19 @@
     "id": "mcq-d6028ebbd88ff40f89a76314",
     "sourceIndex": 632,
     "kind": "practice",
-    "q": "Which clinical presentation is most typical of age-related hearing loss (presbycusis)?",
+    "q": "A 75-year-old man is concerned about his hearing. Which presentation is most typical of age-related hearing loss?",
     "o": [
-      "Gradual bilateral high-frequency sensorineural hearing loss",
-      "Gradual bilateral conductive loss from impaired sound transmission",
-      "Sudden unilateral sensorineural loss progressing over hours",
-      "Persistent bilateral tinnitus with normal pure-tone thresholds"
+      "Gradual high-frequency loss reaching lower tones",
+      "Loss that is greatest at the low frequencies",
+      "A one-sided loss at a single frequency",
+      "Loss that begins earlier in women than in men"
     ],
     "c": 0,
     "accepted": [
       0
     ],
     "t": "Hazzard",
-    "explanation": "**Presbycusis typically presents as gradual, bilateral, symmetric high-frequency sensorineural hearing loss.** Progressive hair-cell degeneration starts in the basal cochlea and slowly involves speech frequencies. Symmetric progression over years distinguishes presbycusis from acute or conductive disorders.\n\n**A. Gradual bilateral high-frequency loss.** Degeneration of basal cochlear sensory hair cells produces slowly progressive high-frequency sensorineural loss (pp. 1505–1506).\n**B. Gradual bilateral conductive loss.** Conductive hearing loss stems from outer or middle-ear disorders such as cerumen impaction.\n**C. Sudden unilateral sensorineural loss.** Sudden unilateral sensorineural hearing loss is an otologic emergency needing urgent evaluation.\n**D. Tinnitus with normal thresholds.** Isolated tinnitus with preserved pure-tone thresholds does not define presbycusis.\n\nReference · Hazzard 8e, pp. 489–490, 495–496; Lin, NEJM 2024, pp. 1505–1507.",
+    "explanation": "**Age-related hearing loss mostly begins at the high frequencies and progresses gradually into the lower speech range, and it affects men earlier than women.** It is the most frequent sensory loss in older adults.\n\n**A. Gradual high-frequency loss.** This is the typical course.\n**B. Low-frequency loss.** Loss begins at the high frequencies.\n**C. One-sided single frequency.** A unilateral notch points to noise trauma.\n**D. Earlier in women.** Men experience it earlier, starting in their late 30s to early 40s.\n\nReference · Hazzard 8e, Ch. 34, pp. 490, 494–495.",
     "ref": "Hazzard Ch 34 — HEARING LOSS: ASSESSMENT AND MANAGEMENT · Lin FR. Age-Related Hearing Loss. N Engl J Med 2024;390:1505–1512, pp. 1505–1506.",
     "images": [],
     "topic": 37,
@@ -44804,34 +44804,34 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Gradual bilateral high-frequency loss.** Degeneration of basal cochlear sensory hair cells produces slowly progressive high-frequency sensorineural loss (pp. 1505–1506)."
+          "body": ". Gradual high-frequency loss.** This is the typical course."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Gradual bilateral conductive loss.** Conductive hearing loss stems from outer or middle-ear disorders such as cerumen impaction."
+          "body": ". Low-frequency loss.** Loss begins at the high frequencies."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Sudden unilateral sensorineural loss.** Sudden unilateral sensorineural hearing loss is an otologic emergency needing urgent evaluation."
+          "body": ". One-sided single frequency.** A unilateral notch points to noise trauma."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Tinnitus with normal thresholds.** Isolated tinnitus with preserved pure-tone thresholds does not define presbycusis."
+          "body": ". Earlier in women.** Men experience it earlier, starting in their late 30s to early 40s."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Presbycusis typically presents as gradual, bilateral, symmetric high-frequency sensorineural hearing loss.** Progressive hair-cell degeneration starts in the basal cochlea and slowly involves speech frequencies. Symmetric progression over years distinguishes presbycusis from acute or conductive disorders.\n"
+        "text": "**Age-related hearing loss mostly begins at the high frequencies and progresses gradually into the lower speech range, and it affects men earlier than women.** It is the most frequent sensory loss in older adults.\n"
       },
       {
         "options": [
@@ -44854,17 +44854,17 @@
         ]
       },
       {
-        "text": "\nReference · Hazzard 8e, pp. 489–490, 495–496; Lin, NEJM 2024, pp. 1505–1507."
+        "text": "\nReference · Hazzard 8e, Ch. 34, pp. 490, 494–495."
       }
     ],
     "content_changed": true,
     "sourceChecked": {
-      "release": "v393",
-      "route": "audit-g2",
-      "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed.; Lin FR, N Engl J Med 2024",
-      "locator": "Hazzard 8e pp. 489–490, 495–496; NEJM 2024 pp. 1505–1507",
+      "release": "v671",
+      "route": "fix70a-book-check",
+      "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 34",
+      "locator": "p. 490",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-02"
+      "changedAt": "2026-12-12T22:40:00+02:00"
     },
     "suppliedArticle": true
   },
