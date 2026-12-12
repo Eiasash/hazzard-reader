@@ -27,7 +27,8 @@ window.HazzardSimulation = (() => {
           try{response=await fetch('data/mcq/sittings/'+encodeURIComponent(group)+'.json');}catch(error){throw Object.assign(Error('Not saved offline yet. Reconnect and try again.',{cause:error}),{network:true});}
           if(!response.ok)throw Object.assign(Error('Sitting unavailable. Reconnect and try again.'),{network:true});
           let list;try{list=await response.json();}catch(error){throw Error('This sitting could not be read. Reload the reader and try again.',{cause:error});}
-          const rows=new Map(list.map(q=>[q.id,q]));
+          await HazzardLoadScript('js/question-data.js');
+          const rows=new Map((await HazzardQuestionData.place(list)).map(q=>[q.id,q]));
           for(const q of wanted){if(!rows.has(q.id))throw Error('Incomplete paper. Your attempt is saved.');Object.assign(q,rows.get(q.id));}
         }else await HazzardQuestionData.hydrate(wanted);
         readySittings.add(sitting);
