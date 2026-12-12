@@ -861,15 +861,25 @@ window.HazzardStudyPage = (() => {
     }
     function findStudyTarget(copy,studyQ,studyP){
       if(!copy)return null;
-      const itemMentionsPage=(el,p)=>{
+      // wide: also "Page 12" and lists such as "p. 194, 197–200" (generate_startup_data.py reads the same).
+      const itemMentionsPage=(el,p,wide)=>{
         if(!(p>0))return false;
         for(const a of el.querySelectorAll('a[href*="#p"]')){
           const m=(a.getAttribute('href')||'').match(/#p(\d+)\b/);
           if(m&&Number(m[1])===p)return true;
         }
-        for(const pm of el.textContent.matchAll(/\b(?:pp?\.?\s*|p(?=\d))(\d{1,4})(?:\s*[–-]\s*(\d{1,4}))?/gi)){
-          const a=Number(pm[1]),b=pm[2]?Number(pm[2]):a;
-          if(a<=p&&p<=b)return true;
+        if(!wide){
+          for(const pm of el.textContent.matchAll(/\b(?:pp?\.?\s*|p(?=\d))(\d{1,4})(?:\s*[–-]\s*(\d{1,4}))?/gi)){
+            const a=Number(pm[1]),b=pm[2]?Number(pm[2]):a;
+            if(a<=p&&p<=b)return true;
+          }
+          return false;
+        }
+        for(const pm of el.textContent.matchAll(/\b(?:pages?\s+|pp?\.?\s*)(?=\d)([\d\s,–-]+)/gi)){
+          for(const seg of pm[1].split(',')){
+            const ds=[...seg.matchAll(/\d+/g)].map(x=>Number(x[0]));
+            if(ds.length&&ds[0]<=p&&p<=(ds.length>1?ds[1]:ds[0]))return true;
+          }
         }
         return false;
       };
@@ -881,7 +891,9 @@ window.HazzardStudyPage = (() => {
         }
         return aid.querySelector('h3')||aid;
       };
-      const wrap=el=>{
+      // wide: a book table or figure, a flow diagram or a table row, whose page cite sits in a caption or Source cell the
+      // layout hides.
+      const wrap=(el,wide)=>{
         if(!el)return null;
         const aid=el.closest('.memory-aid');
         if(aid){
@@ -889,13 +901,13 @@ window.HazzardStudyPage = (() => {
           if(li&&aid.contains(li))return li;
           return resolveMemoryAid(aid,studyP);
         }
-        return el.closest('li,p,details.study-self-check,.study-question-row')||el;
+        return el.closest(wide?'li,p,tr,figure,details.study-self-check,.study-question-row':'li,p,details.study-self-check,.study-question-row')||el;
       };
-      // Every match in priority order; the first one the open view shows wins (a Revision-only memory hook is hidden on
-      // the full Summary, so landing there would leave the reader at the top), else the first match. "Test yourself"
-      // only links back to questions, so it is never a target: a passage naming the question, then a passage citing its
-      // page, then a bare Sources line or page link citing the page, then a section's Asked chip listing the question
-      // (generate_startup_data.py's studyPassages agree, so a question with none of these gets no link).
+      // Every match in priority order; the first one the open view shows wins: a passage naming the question, then a
+      // passage citing its page, then a section's Asked chip listing the question, then a table row, book figure,
+      // diagram or page list citing its page. Only teaching text is a target: never Test yourself, a bare Sources line or
+      // page link, a match the open view hides (a Revision-only memory hook) or a neighbour of one; with none, none
+      // (generate_startup_data.py's studyPassages agree, so such a question gets no link).
       const found=[],askedIn=[];
       if(studyQ){
         const matchesQ=el=>{
@@ -907,14 +919,14 @@ window.HazzardStudyPage = (() => {
           return false;
         };
         const all=[...copy.querySelectorAll('[data-exam-ids],[data-practice-ids],a[href*="q="]')];
-        found.push(...all.filter(el=>!el.closest('.chapter-exam-membership,.study-test')&&matchesQ(el)).map(wrap));
+        found.push(...all.filter(el=>!el.closest('.chapter-exam-membership,.study-test')&&matchesQ(el)).map(el=>wrap(el)));
         // A section's Asked chip lists the questions asked on it (?session=id,id,...).
         const asked=el=>{try{return (new URL(el.getAttribute('href'),location.href).searchParams.get('session')||'').split(',').includes(studyQ);}catch{return false;}};
-        askedIn.push(...[...copy.querySelectorAll('a[href*="session="]')].filter(el=>!el.closest('.chapter-exam-membership,.study-test')&&asked(el)).map(wrap));
+        askedIn.push(...[...copy.querySelectorAll('a[href*="session="]')].filter(el=>!el.closest('.chapter-exam-membership,.study-test')&&asked(el)).map(el=>wrap(el)));
       }
+      const byPage=[],wider=[];
       if(studyP>0){
         const skip='.chapter-exam-membership,.study-test,.study-current-practice,.note,[data-non-hazzard="1"]';
-        const byPage=[];
         for(const aid of copy.querySelectorAll('.memory-aid[data-study-pages]')){
           if(aid.matches(skip))continue;
           for(const seg of aid.dataset.studyPages.split(',')){
@@ -925,29 +937,24 @@ window.HazzardStudyPage = (() => {
         for(const link of copy.querySelectorAll('a[href*="#p"]')){
           if(link.closest(skip))continue;
           const m=(link.getAttribute('href')||'').match(/#p(\d+)\b/);
-          if(m&&Number(m[1])===studyP)byPage.push(wrap(link));
+          if(m&&Number(m[1])===studyP){byPage.push(wrap(link));wider.push(wrap(link,true));}
         }
         for(const block of copy.querySelectorAll('li,p,.memory-aid')){
           if(block.closest(skip)||block.matches('.memory-aid-source')||block.querySelector('li,p'))continue;
           if(itemMentionsPage(block,studyP))byPage.push(wrap(block));
         }
-        const bare=el=>!!el?.closest('.section-sources,.reading-source-former,.reading-sources,.reading-section-footer,.reading-page-choice');
-        found.push(...byPage.filter(el=>!bare(el)),...byPage.filter(bare));
+        for(const block of copy.querySelectorAll('li,p,tr,figure,pre:has(>code:is(.language-flow,.language-chart))')){
+          if(block.closest(skip)||block.querySelector('li,p'))continue;
+          if(itemMentionsPage(block,studyP,true))wider.push(wrap(block,true));
+        }
       }
-      found.push(...askedIn);
+      const bare=el=>!!el?.closest('.section-sources,.reading-source-former,.reading-sources,.reading-section-footer,.reading-page-choice');
+      found.push(...byPage.filter(el=>!bare(el)),...askedIn,...wider.filter(el=>!bare(el)));
       const mode=copy.dataset.summaryMode,hiddenHere=mode==='quick'?'[data-reading-full-only]':mode==='full'?'[data-reading-quick-only]':null;
-      // A match the reader can be shown (on screen, or inside a fold that reveal opens) wins over one moved into a hidden former line.
+      // Shown: on screen, or inside a fold that reveal opens.
       const here=el=>el&&!(hiddenHere&&el.closest(hiddenHere));
       const shown=el=>!el.closest('.reading-source-former,.reading-page-choice')&&(el.getClientRects().length||el.closest('details'));
-      const best=found.find(el=>here(el)&&shown(el));
-      if(best)return best;
-      // Only hidden matches (a Sources line the layout moved into its section's footer, a page chooser): land on the
-      // nearest passage above it that the reader can be shown, in the same section, never the Summary's top.
-      const hidden=found.find(here)||found[0];
-      for(let n=hidden;n&&n!==copy;n=n.parentElement){
-        for(let s=n.previousElementSibling;s;s=s.previousElementSibling)if(here(s)&&shown(s)&&!s.matches('h1,.study-test,[data-reader-metadata]'))return s;
-      }
-      return hidden||null;
+      return found.find(el=>here(el)&&shown(el))||null;
     }
     return {mount, applyTopicOrder, reveal, indexBookObjects, structured, hasNumbers, israelHeading, prepareWording, needsPriorWording, decorateAbbreviations, hideAbbrTip, linkifyCitations, findStudyTarget};
   })();
