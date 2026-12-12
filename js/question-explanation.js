@@ -149,6 +149,31 @@ window.HazzardCreateQuestionExplanation=({isProseRange, proseWalker, questionScr
           list[1].split(' ').some(span=>{const [a,b=a]=span.split('-').map(Number);return a<=Number(page[1])&&Number(page[1])<=b;}));
       });
     }
+    const lineText=el=>{const copy=el.cloneNode(true);copy.querySelectorAll('[data-reader-metadata="ref-links"]').forEach(n=>n.remove());return copy.textContent.trim();};
+    // A Source label citing a book page a line above already cites is that source again: the line keeps one citation,
+    // and the label's section name joins it after that page only when it adds words.
+    function sameSource(row,key,book,existing){
+      const locator=key.slice(book.length).trim().match(/^(?:(?:p\.|table|figure|ch\.)\s+\d+(?:-\d+)?\s*)+/)?.[0].trim();
+      const known=citationKey(lineText(existing));
+      if(!locator||!covers(known,locator))return false;
+      const section=lineText(row).replace(/^\s*(?:Sources?|מקור)\s*:\s*/iu,'')
+        .match(/^.*?\d+e\b[\s·,:]*(?:(?:pp?\.|pages?|tables?|fig(?:ure)?s?\.?|ch(?:apter)?\.?)\s*\d[\d\s,–—−-]*[\s,;·]*)+(.*)$/iu)?.[1].replace(/[\s.;,·]+$/u,'')||'';
+      const have=new Set(known.replace(/[^\p{L}\p{N}.]+/gu,' ').split(' '));
+      if(section&&!citationKey(section).replace(/[^\p{L}\p{N}.]+/gu,' ').trim().split(' ').every(w=>have.has(w))){
+        const page=Number(locator.match(/^p\. (\d+)/)?.[1]),nodes=[],walker=document.createTreeWalker(existing,NodeFilter.SHOW_TEXT);
+        let all='';
+        while(walker.nextNode()){const n=walker.currentNode;if(n.parentElement.closest('[data-reader-metadata="ref-links"]'))continue;nodes.push([n,all.length]);all+=n.data;}
+        const cite=page?[...all.matchAll(new RegExp(String.raw`(?:\bpp?\.?\s*|\bpages?\s+)(`+HazzardChapterContent.PAGE_LIST+')','giu'))]
+          .find(m=>m[1].split(/\s*,\s*/).some(span=>{const [a,b=a]=span.split(/\s*[–—−-]\s*/).map(Number);return a<=page&&page<=b;})):null;
+        let at=all.replace(/[\s.]+$/u,'').length;
+        if(cite){const end=cite.index+cite[0].length,stop=all.slice(end).search(/;|\.(?=\s|$)/u);if(stop>=0)at=end+stop;}
+        const join=document.createTextNode(', '+section),hit=nodes.find(([n,start])=>start<=at&&at<start+n.length);
+        if(hit){const [n,start]=hit;n.splitText(at-start);n.after(join);}
+        else{const last=nodes.at(-1)?.[0],tail=last?.parentElement.closest('a')||last;tail?tail.after(join):existing.append(join);}
+      }
+      for(const a of row.querySelectorAll('a[href]'))if(![...existing.querySelectorAll('a[href]')].some(link=>link.href===a.href))existing.append(' · ',a.cloneNode(true));
+      row.remove();return true;
+    }
     function register(row,examList=false){
       const copy=row.cloneNode(true);
       copy.querySelectorAll('[data-reader-metadata="ref-links"]').forEach(el=>el.remove());
@@ -156,6 +181,7 @@ window.HazzardCreateQuestionExplanation=({isProseRange, proseWalker, questionScr
       if(!key)return;
       const book=bookOf(key),existing=books.get(book);
       const line=rows.get(key)||(existing&&covers(citationKey(existing.textContent),key.slice(book.length).trim())?existing:null);
+      if(!line&&existing&&row.matches('[data-answer-citation]')&&sameSource(row,key,book,existing))return;
       if(line){
         for(const a of row.querySelectorAll('a[href]')){
           if(![...line.querySelectorAll('a[href]')].some(link=>link.href===a.href))line.append(' · ',a.cloneNode(true));
