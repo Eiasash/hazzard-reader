@@ -240,12 +240,13 @@ def steps(page, url):
     yield ('Review Weak spots',
            'Open Weak spots from Practice. Topics are ranked as in Progress, lowest first-try percentage first, once they have 10 answers. Tap a topic to redo the questions you missed; open Concept cards for concepts missed more than once.',
            580, [box(page,'#weak-spots .topic-pool'), target], [])
+    # An empty profile has no misses, so the card opens by its own address (the same screen Concept cards opens).
     if fold.count():
         page.locator('.weak-concepts[open] a').first.click()
-        page.locator('.mistake-card h1').wait_for()
-        yield (None,'A Weak spots concept card',HEIGHT,[box(page,'.mistake-card h1')],[])
     else:
-        yield (None,'A Weak spots concept card',0,[],13)
+        go('?chapter=bank&concept=dementia-behavioral-symptoms-dice-and-antipsychotics')
+    page.locator('.mistake-card h1').wait_for()
+    yield (None,'A Weak spots concept card',HEIGHT,[box(page,'.mistake-card h1')],[])
 
     go('?chapter=59s&focus=full&chapterTop=1')
     page.locator('#copy .open-table:visible').first.click()
