@@ -146328,7 +146328,7 @@
       0
     ],
     "t": "Hazzard",
-    "explanation": "**Transcatheter aortic valve replacement provides faster recovery and shorter hospital stays than surgical replacement.** TAVR also lowers postoperative stroke, major bleeding, and atrial fibrillation rates. Surgical replacement carries lower risks of paravalvular leak, vascular complications, and pacemaker placement.\n\n**A. Faster recovery with TAVR.** Transcatheter replacement shortens hospital stays and speeds return to baseline function (p. 1153). Faster recovery plus less bleeding and stroke often suits frail older adults.\n**B. Fewer vascular complications with TAVR.** Vascular access complications occur more frequently after transcatheter replacement than surgery. Lower vascular complication risk is an advantage of surgical valve replacement.\n**C. Less paravalvular leakage with TAVR.** Paravalvular leak occurs more often after transcatheter replacement than after open surgery.\n**D. Fewer pacemaker implants with TAVR.** Permanent pacemaker implantation is required more frequently after transcatheter replacement than surgery.\n\nTrap: Three distractors reverse real surgical advantages, whereas faster recovery favors transcatheter replacement.",
+    "explanation": "**Compared with surgical replacement, TAVR has lower rates of postoperative stroke, major bleeding and atrial fibrillation and faster recovery, but higher rates of paravalvular leak, vascular complications and pacemaker implantation.** The choice is a shared decision based on age, preferences, procedural risks and life expectancy.\n\n**A. Faster recovery.** This is a TAVR advantage.\n**B. Fewer vascular complications.** Vascular complications are higher with TAVR.\n**C. Less paravalvular leak.** Paravalvular leak is higher with TAVR.\n**D. Fewer pacemakers.** Pacemaker implantation is higher with TAVR.\n\nReference · Hazzard 8e, p. 1153, Table 75-3.",
     "ref": "Hazzard Ch 75 — VALVULAR HEART DISEASE",
     "images": [],
     "topic": 17,
@@ -146340,46 +146340,46 @@
       52
     ],
     "sourceChecked": {
-      "release": "v369",
-      "route": "round5-audit",
+      "release": "v670",
+      "route": "source-review",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed.",
       "locator": "p. 1153, Table 75-3",
       "outcome": "VERIFIED",
-      "changedAt": "2026-11-30T07:00:00+00:00"
+      "changedAt": "2026-12-12T22:58:18+02:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Faster recovery with TAVR.** Transcatheter replacement shortens hospital stays and speeds return to baseline function (p. 1153). Faster recovery plus less bleeding and stroke often suits frail older adults."
+          "body": ". Faster recovery.** This is a TAVR advantage."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Fewer vascular complications with TAVR.** Vascular access complications occur more frequently after transcatheter replacement than surgery. Lower vascular complication risk is an advantage of surgical valve replacement."
+          "body": ". Fewer vascular complications.** Vascular complications are higher with TAVR."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Less paravalvular leakage with TAVR.** Paravalvular leak occurs more often after transcatheter replacement than after open surgery."
+          "body": ". Less paravalvular leak.** Paravalvular leak is higher with TAVR."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Fewer pacemaker implants with TAVR.** Permanent pacemaker implantation is required more frequently after transcatheter replacement than surgery."
+          "body": ". Fewer pacemakers.** Pacemaker implantation is higher with TAVR."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Transcatheter aortic valve replacement provides faster recovery and shorter hospital stays than surgical replacement.** TAVR also lowers postoperative stroke, major bleeding, and atrial fibrillation rates. Surgical replacement carries lower risks of paravalvular leak, vascular complications, and pacemaker placement.\n"
+        "text": "**Compared with surgical replacement, TAVR has lower rates of postoperative stroke, major bleeding and atrial fibrillation and faster recovery, but higher rates of paravalvular leak, vascular complications and pacemaker implantation.** The choice is a shared decision based on age, preferences, procedural risks and life expectancy.\n"
       },
       {
         "options": [
@@ -146402,7 +146402,7 @@
         ]
       },
       {
-        "text": "\nTrap: Three distractors reverse real surgical advantages, whereas faster recovery favors transcatheter replacement."
+        "text": "\nReference · Hazzard 8e, p. 1153, Table 75-3."
       }
     ],
     "content_changed": true
@@ -149641,7 +149641,7 @@
       2
     ],
     "t": "Hazzard",
-    "explanation": "**Balloon aortic valvuloplasty opens a calcified valve by stretching and cracking the leaflets.** The diseased valve remains in place.\n\n**A. Restores normal valve orifice.** Post-procedure valve area rarely exceeds 1 cm², leaving significant residual aortic stenosis.\n**B. Restenosis.** The underlying calcification persists, and narrowing commonly recurs within 6–12 months.\n**C. Temporary relief.** Dilation can palliate symptoms or stabilize a patient with severe aortic stenosis while definitive valve replacement is arranged.\n**D. Survival comparable to surgery.** One-year actuarial mortality after valvuloplasty reaches 35% to 50%, matching untreated stenosis.\n\nTrap: Cracking the valve relieves symptoms briefly without matching replacement durability or survival.",
+    "explanation": "**Balloon aortic valvuloplasty is not a substitute for valve replacement; it offers temporary palliation for nonsurgical candidates or a bridge for hemodynamically unstable patients.** The valve rarely opens beyond 1.0 cm², complications reach 10% and restenosis follows within 6 months to a year.\n\n**A. Restores a normal orifice.** The opening rarely exceeds 1.0 cm², still severe to moderate stenosis.\n**B. Halts calcification.** Restenosis occurs within 6 months to a year.\n**C. Temporary relief or bridge.** This is its role.\n**D. Survival like surgery.** One-year mortality remains high.\n\nReference · Hazzard 8e, p. 1152.",
     "ref": "Hazzard Ch 75 — VALVULAR HEART DISEASE",
     "images": [],
     "topic": 28,
@@ -149650,46 +149650,46 @@
     "chapterTitle": "Valvular Heart Disease",
     "sourceType": "Hazzard practice",
     "sourceChecked": {
-      "release": "v369",
-      "route": "round5-audit",
+      "release": "v670",
+      "route": "source-review",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed.",
       "locator": "p. 1152",
       "outcome": "VERIFIED",
-      "changedAt": "2026-11-30T07:00:00+00:00"
+      "changedAt": "2026-12-12T22:58:18+02:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Restores normal valve orifice.** Post-procedure valve area rarely exceeds 1 cm², leaving significant residual aortic stenosis."
+          "body": ". Restores a normal orifice.** The opening rarely exceeds 1.0 cm², still severe to moderate stenosis."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Restenosis.** The underlying calcification persists, and narrowing commonly recurs within 6–12 months."
+          "body": ". Halts calcification.** Restenosis occurs within 6 months to a year."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Temporary relief.** Dilation can palliate symptoms or stabilize a patient with severe aortic stenosis while definitive valve replacement is arranged."
+          "body": ". Temporary relief or bridge.** This is its role."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Survival comparable to surgery.** One-year actuarial mortality after valvuloplasty reaches 35% to 50%, matching untreated stenosis."
+          "body": ". Survival like surgery.** One-year mortality remains high."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Balloon aortic valvuloplasty opens a calcified valve by stretching and cracking the leaflets.** The diseased valve remains in place.\n"
+        "text": "**Balloon aortic valvuloplasty is not a substitute for valve replacement; it offers temporary palliation for nonsurgical candidates or a bridge for hemodynamically unstable patients.** The valve rarely opens beyond 1.0 cm², complications reach 10% and restenosis follows within 6 months to a year.\n"
       },
       {
         "options": [
@@ -149712,7 +149712,7 @@
         ]
       },
       {
-        "text": "\nTrap: Cracking the valve relieves symptoms briefly without matching replacement durability or survival."
+        "text": "\nReference · Hazzard 8e, p. 1152."
       }
     ],
     "content_changed": true
