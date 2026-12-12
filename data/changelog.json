@@ -2,10 +2,17 @@
   "schema": 1,
   "releases": [
     {
-      "version": "v665",
+      "version": "v666",
       "date": "2026-12-12",
       "changes": [
         "Past-paper explanations for 2023-2026 checked against the cited pages: option headings now match each choice, and figures the page does not support are corrected or removed."
+      ]
+    },
+    {
+      "version": "v665",
+      "date": "2026-12-12",
+      "changes": [
+        "Questions on a wide screen: the question and its Book passage share one reading area, the question keeps a comfortable width and no longer narrows when you answer; Sources show each page and book source once, with a clear separator between items."
       ]
     },
     {
