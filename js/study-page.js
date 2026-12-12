@@ -939,7 +939,15 @@ window.HazzardStudyPage = (() => {
       // A match the reader can be shown (on screen, or inside a fold that reveal opens) wins over one moved into a hidden former line.
       const here=el=>el&&!(hiddenHere&&el.closest(hiddenHere));
       const shown=el=>!el.closest('.reading-source-former,.reading-page-choice')&&(el.getClientRects().length||el.closest('details'));
-      return found.find(el=>here(el)&&shown(el))||found.find(here)||found[0]||null;
+      const best=found.find(el=>here(el)&&shown(el));
+      if(best)return best;
+      // Only hidden matches (a Sources line the layout moved into its section's footer, a page chooser): land on the
+      // nearest passage above it that the reader can be shown, in the same section, never the Summary's top.
+      const hidden=found.find(here)||found[0];
+      for(let n=hidden;n&&n!==copy;n=n.parentElement){
+        for(let s=n.previousElementSibling;s;s=s.previousElementSibling)if(here(s)&&shown(s)&&!s.matches('h1,.study-test,[data-reader-metadata]'))return s;
+      }
+      return hidden||null;
     }
     return {mount, applyTopicOrder, reveal, indexBookObjects, structured, hasNumbers, israelHeading, prepareWording, needsPriorWording, decorateAbbreviations, hideAbbrTip, linkifyCitations, findStudyTarget};
   })();
