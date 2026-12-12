@@ -207,27 +207,6 @@ body #tableViewer table.phone-records [data-field]::before {display:block;conten
 @media(width < 700px){
   #copy table.phone-records.card-single-field tr>[data-field]::before {content:none}
 }
-body #mcqViewport .mcq-page .mcq-option-row {
-  display:grid;grid-template-columns:minmax(0,1fr) 38px;gap:0;align-items:stretch;
-  border:0!important;border-block-end:1px solid var(--rule)!important;border-radius:0;background:none;
-}
-body #mcqViewport .mcq-page .mcq-option-row:has(>.mcq-cross[hidden]) {grid-template-columns:minmax(0,1fr)}
-body #mcqViewport.question-run .mcq-options .mcq-option-row>.mcq-option {
-  display:grid;grid-template-columns:44px minmax(0,1fr);align-items:start;align-content:center;
-  gap:6px;min-width:0;min-height:48px;
-  border:0!important;border-radius:0!important;background:none!important;box-shadow:none!important;text-align:start;
-}
-body #mcqViewport.question-run .mcq-options .mcq-option-row>.mcq-option:has(>.mcq-letter) {
-  grid-template-columns:24px minmax(0,1fr);
-}
-body #mcqViewport.question-run .mcq-option-row .mcq-option>:is(.mcq-choice-id,.mcq-letter) {grid-column:1}
-body #mcqViewport.question-run .mcq-option-row .mcq-option>.mcq-mixed {grid-column:2;min-width:0}
-body #mcqViewport .mcq-option-row:has(>.mcq-cross[hidden])>.mcq-option {padding-inline-end:var(--row-pad-inline)}
-.mcq-option .mcq-mixed[lang=en] {text-align:left}
-.mcq-option .mcq-mixed[lang=he] {text-align:right}
-body #mcqViewport .mcq-option-row.is-crossed .mcq-mixed {text-decoration:line-through;opacity:.5}
-body #mcqViewport .mcq-option-row:has(.correct) {background:color-mix(in srgb,#22995f 16%,var(--surface))!important}
-body #mcqViewport .mcq-option-row:has(.wrong) {background:color-mix(in srgb,#d95454 16%,var(--surface))!important}
  .question-filters {display:grid;gap:var(--s2);margin-block:var(--s2)}
  .question-filters .directory-types {margin:0}
  .directory-sitting,.test-length {display:flex;align-items:center;gap:var(--s2);min-block-size:var(--tap-min);margin:0}
@@ -286,8 +265,6 @@ body #mcqViewport .mcq-option-row:has(.wrong) {background:color-mix(in srgb,#d95
  #mcqViewport .notebook-arrival-fallback {outline:2px solid var(--accent);outline-offset:3px;border-radius:3px}
  .previous-test {margin-block:12px;padding:12px;border:1px solid var(--rule);border-radius:8px}
  .test-selection {color:var(--muted);font-size:var(--type-label)}
- body #mcqViewport .mcq-option-row:has(>.mcq-cross:not([hidden])) {grid-template-columns:minmax(0,1fr) 44px}
- body #mcqViewport .mcq-cross:not([hidden]) {display:grid;gap:1px;place-content:center;justify-items:center;min-block-size:44px;border-inline-start:1px solid var(--rule)}
  .note-sheet-open [data-note-editor], dialog.sim-submit-sheet {
    position:fixed;inset:auto 0 calc(var(--vv-bottom-gap,0px) + var(--tabs-height,48px) + 4px);z-index:12;
    inline-size:min(100% - 16px,560px);box-sizing:border-box;margin-inline:auto;padding:12px;
@@ -301,7 +278,6 @@ body #mcqViewport .mcq-option-row:has(.wrong) {background:color-mix(in srgb,#d95
  #storageProtectionHelp {display:block;margin-block:6px}
  #storageProtectionHelp[hidden] {display:none}
  .home-ring>span>small {display:block;font-size:var(--type-small)}
-.mcq-options[dir=rtl] .mcq-option .mcq-mixed {text-align:right}
 #mcqViewport :is(.mcq-actions,.sim-actions)>button:is([data-mcq=prev],[data-mcq=next],[data-sim=prev],[data-sim=next]) {
   min-height:48px;padding-inline:8px;margin:0;border:1px solid var(--control);border-radius:8px;
   background:var(--surface);color:var(--accent);font:600 var(--type-label)/1.25 var(--ui);

@@ -35,8 +35,6 @@ body :is(#mcqViewport,#statsViewport,#library) .directory-types.source-toggles [
 .directory-list {list-style:none;margin:0;padding:0;border-block-start:1px solid var(--rule)}.practice-empty a,.directory-more{display:inline-flex;align-items:center;min-height:44px;color:var(--accent);font:600 var(--type-control)/1.35 var(--ui)}
 .directory-more {width:100%;justify-content:center;margin:.6em 0;background:var(--surface);border:1px solid var(--control);border-radius:8px}
 #mcqViewport .mcq-stem,.sim-page .mcq-stem {font:600 var(--type-body)/1.6 var(--ui);color:var(--ink);margin:.6em 0}
-#mcqViewport .mcq-options,.sim-page .mcq-options {display:grid;gap:.5em}
-#mcqViewport .mcq-options .mcq-option,.sim-page .mcq-options .mcq-option {padding:var(--row-pad-block) var(--row-pad-inline);min-height:var(--row-min);border-radius:8px;font:400 var(--type-body)/1.48 var(--ui)}
 #mcqViewport .mcq-explanation,.sim-page .mcq-explanation {margin:.7em 0;padding:.8em .9em;background:var(--surface);border:1px solid var(--rule);border-radius:12px;color:var(--ink);font:400 var(--type-body)/1.55 var(--ui)}
 .review-session {margin-bottom:.6em}
 .review-progress {display:flex;gap:.65em;align-items:center;margin:.35em 0 .2em;font:400 var(--type-label)/1.35 var(--ui)}
@@ -113,9 +111,6 @@ body:has(#mcqViewport:not([hidden]) .review-session) #findToggle {display:none!i
 /* Keep labels and values intact while leaving room for the surrounding text to wrap. */
 .stats-figure {white-space:nowrap;overflow-wrap:normal;font-variant-numeric:tabular-nums}
 .stats-track-coverage {display:flex;flex-wrap:wrap;gap:.12em .85em}
-#mcqViewport .mcq-cross {align-self:center;flex:0 0 44px;inline-size:44px;block-size:44px;min-width:44px;min-height:44px;padding:0;border:0;background:transparent;color:var(--muted)}
-#mcqViewport .mcq-cross svg {width:18px;height:18px;stroke-width:2}
-#mcqViewport .mcq-cross[aria-pressed="true"] svg {color:var(--accent);background:var(--accent-soft);border-radius:3px}
 #mcqViewport.question-run :is(.mcq-actions,.sim-actions),
 #flashcardView .flashcard-actions {
   display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:var(--s2);margin:var(--s2) 0 var(--s3);
@@ -180,17 +175,7 @@ body:has(#mcqViewport:not([hidden]) .review-session) #findToggle {display:none!i
 
 #panel [data-pane="practice"] .practice-due.nothing-due {background:var(--surface);color:var(--ink);border:1px solid var(--rule)}
 .practice-due.nothing-due [data-practice-due] {color:var(--muted)}
-#mcqViewport .mcq-option-row:has(.mcq-cross:not([hidden])) {align-items:center;gap:0;background:var(--surface);border:1px solid var(--control);border-radius:8px}
-#mcqViewport .mcq-option-row:has(.mcq-cross:not([hidden]))>.mcq-option {border:0;background:transparent}
-#mcqViewport .mcq-option-row:has(.mcq-cross:not([hidden]))>.mcq-option::before {border:0;background:none}
-#mcqViewport .mcq-option-row>.mcq-cross:not([hidden]) {display:grid;place-items:center;flex:0 0 auto;min-width:52px;width:auto;margin:0;border-inline-start:1px solid var(--rule);border-radius:0}
-#mcqViewport .mcq-option-row:has(.mcq-cross:not([hidden])):has(>.mcq-option.selected:not(.correct):not(.wrong)) {border-color:var(--accent);box-shadow:inset 0 0 0 1px var(--accent);background:var(--accent-soft)}
-#mcqViewport .mcq-option-row:has(.mcq-cross:not([hidden]))>.mcq-option.selected:not(.correct):not(.wrong) .mcq-letter {background:var(--primary-blue);border-color:var(--primary-blue);color:white;font-weight:600}
-#mcqViewport .mcq-option-row:has(.mcq-cross:not([hidden])):has(>.mcq-option.selected:not(.correct):not(.wrong)) {border-color:var(--accent);box-shadow:inset 0 0 0 1px var(--accent);background:var(--accent-soft)}
 
-#mcqViewport .mcq-choice-id {display:inline-flex;align-items:center;gap:3px;flex:0 0 36px}
-#mcqViewport .mcq-choice-id .mcq-answer-mark {position:static;padding:0;background:transparent;font-size:var(--type-small);line-height:1}
-#mcqViewport .mcq-option-row:has(.mcq-cross[hidden])>.mcq-option {padding-inline-end:calc(var(--row-pad-inline) + 36px)}
 #panel [data-pane="notebook"] #bookmark:focus:not(:focus-visible) {outline:none}
 #mcqViewport .mcq-question:has(.mcq-options[dir=rtl]) .mcq-confidence {direction:rtl;justify-content:flex-start}
 body:has(#mcqViewport:is([data-timed-exam],[data-timed-paper]):not([hidden])) #findToggle {display:none}
