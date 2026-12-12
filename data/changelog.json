@@ -2,6 +2,13 @@
   "schema": 1,
   "releases": [
     {
+      "version": "v670",
+      "date": "2026-12-12",
+      "changes": [
+        "Practice questions in chapters 77 to 93 ask for a decision on a short case, with balanced choices and explanations checked against the book page."
+      ]
+    },
+    {
       "version": "v669",
       "date": "2026-12-12",
       "changes": [
