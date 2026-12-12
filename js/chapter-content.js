@@ -83,6 +83,9 @@ function smoothPageMarkers(copy){
 
  const searchText=node=>node.textContent.replace(/\s+/g,' ').trim();
  const mixedRuns=/(?:\p{Script=Latin}[\p{Script=Latin}\p{M}\d]*|(?:[<>≤≥±≈][ \t]*)?\d+(?:[.,/]\d+)*[%‰+]?)(?:(?:[ \t]*[–—−:&/’'-][ \t]*|[ \t]+(?=\p{Script=Latin})|,[ \t]+(?=\p{Script=Latin}))[\p{Script=Latin}\d][\p{Script=Latin}\p{M}\d]*[%‰+]?)*/gu;
+ // Display only: no space just inside a bracket ("( Rheumatoid arthritis )" shows "(Rheumatoid arthritis)"); the stored
+ // text is unchanged. The one rule for question text (rich in js/mcq.js) and Hebrew blocks (isolateMixedText).
+ const tidyBrackets=text=>String(text).replace(/\([ \t ]*([^()\n]*?\S)[ \t ]*\)/g,'($1)');
  function isolateMixedText(root,{stem=false}={}){
    const walker=proseWalker(root),nodes=[];
    while(walker.nextNode()){
@@ -92,6 +95,7 @@ function smoothPageMarkers(copy){
      nodes.push(node);
    }
    for(const node of nodes){
+     const tidy=tidyBrackets(node.data);if(tidy!==node.data)node.data=tidy;
      const fragment=document.createDocumentFragment();let at=0;
      for(const match of node.data.matchAll(mixedRuns)){
        const end=match.index+match[0].length;
@@ -859,6 +863,6 @@ function decorateBlocks(root){
   }
   markTraps(root);
 }
-  return {nonProseSelector,isProseNode,isProseRange,proseWalker,formatHebrewReferences,isolateMixedText,renderMarkdown,prepareMarkdown,smoothPageMarkers,searchText,searchBlocks,textKey,applyLayout,formatReadEndMatter,placeOpeningPage,presentChapter,headingLabel,wrapInlineCitations,isCitationAside,withoutCitationAsides,PAGE_LIST,
+  return {nonProseSelector,isProseNode,isProseRange,proseWalker,formatHebrewReferences,tidyBrackets,isolateMixedText,renderMarkdown,prepareMarkdown,smoothPageMarkers,searchText,searchBlocks,textKey,applyLayout,formatReadEndMatter,placeOpeningPage,presentChapter,headingLabel,wrapInlineCitations,isCitationAside,withoutCitationAsides,PAGE_LIST,
     BLOCK_LABEL,PRACTICE_LABEL,blockLead,textDir,disclosure,practiceFold,sourceText,foldPractice,decorateBlocks};
 })();
