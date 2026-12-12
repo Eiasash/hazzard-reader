@@ -2,6 +2,13 @@
   "schema": 1,
   "releases": [
     {
+      "version": "v667",
+      "date": "2026-12-12",
+      "changes": [
+        "Past-paper explanations for 2023-2026 checked against the cited pages: option headings now match each choice, and figures the page does not support are corrected or removed."
+      ]
+    },
+    {
       "version": "v666",
       "date": "2026-12-12",
       "changes": [
