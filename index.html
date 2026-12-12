@@ -295,7 +295,7 @@ window.HazzardBootFailure=error=>{
   }
 };
 </script>
-<template id="readerBoot"><script src="js/reader-app.js?release=v648" integrity="sha256-a8dLZC7cV5vnYrChBwaEXxY+SIeMJrgwg+yJvLdCV10="></script></template>
+<template id="readerBoot"><script src="js/reader-app.js?release=v649" integrity="sha256-a8dLZC7cV5vnYrChBwaEXxY+SIeMJrgwg+yJvLdCV10="></script></template>
 <script>
 {
   const spec=document.querySelector('#readerBoot').content.firstElementChild;
@@ -672,7 +672,7 @@ body.finding #findToggle,#findBar [hidden]{display:none!important}
 #panel:not([data-current-pane="tools"]) .rows button,#panel:not([data-current-pane="tools"]) .rows a.sim-entry{min-height:calc(44px * var(--fs,1));min-block-size:44px;padding:calc(4px * var(--fs,1)) 0;font-size:var(--type-control);line-height:1.2}
 #panel:not([data-current-pane="tools"]) .rows small{font-size:var(--type-label);line-height:1.25;margin-top:0}
 #panel:not([data-current-pane="tools"]) .meta{font-size:var(--type-label);margin:calc(4px * var(--fs,1)) 0}
-#panel [data-pane="practice"]>p{display:none}#panel .nb-group h3{font:600 var(--type-control)/1.3 var(--ui);margin:calc(6px * var(--fs,1)) 0 calc(2px * var(--fs,1))}
+#panel .nb-group h3{font:600 var(--type-control)/1.3 var(--ui);margin:calc(6px * var(--fs,1)) 0 calc(2px * var(--fs,1))}
 #panel .notebook-backup{margin-top:calc(6px * var(--fs,1));padding-top:calc(6px * var(--fs,1))}
 
 .changed-questions summary{cursor:pointer;min-height:44px;padding:10px 4px;font:600 var(--type-control)/1.5 var(--ui)}
@@ -871,7 +871,7 @@ body:has(#reader:not([hidden])):not(:has(#panel[open],#statsViewport)) #chapterH
   <form class="settings-exam-date" novalidate><label for="examDateInput">Exam date</label><small id="examDatePurpose" class="exam-date-purpose">Sets your daily study pace.</small><input id="examDateInput" type="text" inputmode="numeric" autocomplete="off" maxlength="10" placeholder="DD/MM/YYYY" aria-describedby="examDateNote examDatePurpose"><button type="button" id="examDateClear" class="quiet" hidden>Clear</button><p class="meta" id="examDateNote"></p><button type="submit" id="examDateSave" class="primary" hidden>Save</button></form>
 
 
-<div id="releaseStatus" hidden></div><section id="readerDebug" class="settings-group" hidden><small id="settingsVersion">Version v648</small></section>
+<div id="releaseStatus" hidden></div><section id="readerDebug" class="settings-group" hidden><small id="settingsVersion">Version v649</small></section>
 
 <p id="offlineReady" class="meta" role="status" hidden></p>
 
