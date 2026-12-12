@@ -222,8 +222,18 @@ window.HazzardStats=(()=>{
     }
     const answeredRight=q=>{const a=HazzardChanged.priorAnswer(q,m.s.answers.value[q.id]);return !!a?.checked&&q.accepted.includes(a.selected);};
     const stillMissed=q=>m.missedFirst(q)&&!answeredRight(q)&&!(cleared.get(q.id)>=Math.max(m.changes.get(q.id)||0,m.s.answers.value[q.id]?.at||0));
-    return topicRows(data,m).map(row=>({...row,missed:row.list.filter(stillMissed).map(q=>q.id)}));
+    // A saved question is a weak signal for its topic with the weight of an open miss, whatever screen saved it and
+    // whichever pool it is in: missed = open misses + saved questions (counted once); misses and saved keep the parts.
+    const saved=M().savedQuestions(m.all);
+    return topicRows(data,m).map(row=>{
+      const misses=row.list.filter(stillMissed).map(q=>q.id),open=new Set(misses);
+      const member=row.chapter?inChapter(row.chapter,data.evidence,data.lawIds,data.articleIds):q=>M().membership(q).map(String).includes(row.id);
+      const savedIds=saved.filter(q=>!open.has(q.id)&&member(q)).map(q=>q.id);
+      return {...row,misses,saved:savedIds,missed:[...misses,...savedIds]};
+    });
   }
+  // A topic's Summary: the chapter Summary its row counts (none for a topic with no chapter of that name).
+  const summaryURL=row=>/^\d+$/.test(row.chapter||'')||row.chapter==='law'?'?chapter='+row.chapter+'s':row.chapter==='articles'?'?chapter=articles':'';
   // The one topic ranking (Progress and Weak spots). Weakest first: topics with a first-try percentage (ten answers), lowest
   // percentage first, then topics with fewer answers, then unanswered ones; Most asked and Fewest asked order by the total.
   const TOPIC_SORTS=[['weakest','Weakest first'],['most','Most asked'],['fewest','Fewest asked']];
@@ -393,5 +403,5 @@ window.HazzardStats=(()=>{
     open(host.parentElement,captureState());
   });
   addEventListener('hazzard-saved-change',()=>{const host=document.getElementById('statsViewport');if(!active||!host)return;try{const saved=M().readSaved();for(const b of host.querySelectorAll('[data-revision="topics"]')){const on=!!saved.topics[b.dataset.revisionIds]?.saved;b.textContent=on?'\u2605':'\u2606';b.setAttribute('aria-label',on?'Topic saved':'Save topic');b.title=on?'Topic saved':'Save topic';b.setAttribute('aria-pressed',String(on));}}catch{}});
-  return {get active(){return active;},open,close,captureState,restoreState,chapter,firstTry,MIN_FIRST_TRY,MIN_TOPIC_MISSES,isWeak,chapterMeasure,files,snapshot,model,officialCoverage,week,weakDrillURL,weakSpots,topicRow,poolChoice,poolControl,poolNoun,todayDrawTopics,rankChapters,cramOrder,headline};
+  return {get active(){return active;},open,close,captureState,restoreState,chapter,firstTry,MIN_FIRST_TRY,MIN_TOPIC_MISSES,isWeak,chapterMeasure,files,snapshot,model,officialCoverage,week,weakDrillURL,weakSpots,topicRow,summaryURL,poolChoice,poolControl,poolNoun,todayDrawTopics,rankChapters,cramOrder,headline};
 })();
