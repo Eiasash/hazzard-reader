@@ -351,14 +351,23 @@ body #mcqViewport .mock-builder .test-outline {color:var(--accent)}
 
 #mcqViewport .today-complete {margin-block:0;padding:12px}
 #mcqViewport .today-complete h2 {margin-block:0 8px}
-body #mcqViewport .today-complete .practice-result-actions > :is(a,button) {
-  display:flex;align-items:center;justify-content:center;min-block-size:44px!important;
-  margin:0;padding:8px 12px;border:1px solid var(--control);border-radius:8px;
-  background:var(--surface);color:var(--accent);font:600 var(--type-label)/1.3 var(--ui);text-align:center;text-decoration:none;
+/* A finish screen's next steps: equal buttons in one row under the score (two to a row on a phone), the main one filled. */
+body #mcqViewport .practice-result-actions.finish-actions {display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:6px;margin-block:.6em 0}
+@media(min-width:700px){body #mcqViewport .practice-result-actions.finish-actions {grid-template-columns:none;grid-auto-flow:column;grid-auto-columns:minmax(0,1fr)}}
+body #mcqViewport .finish-actions > :is(a,button) {
+  display:flex;align-items:center;justify-content:center;min-block-size:44px!important;min-inline-size:0!important;
+  margin:0;padding:6px 8px;border:1px solid var(--control);border-radius:8px;
+  background:var(--surface);color:var(--accent);font:600 var(--type-label)/1.25 var(--ui);text-align:center;text-decoration:none;white-space:normal;overflow-wrap:normal;
 }
-body #mcqViewport .today-complete .practice-result-actions > .primary {
-  border-color:var(--primary-blue);background:var(--primary-blue);color:var(--primary-text);
+body #mcqViewport .finish-actions > .primary {border-color:var(--primary-blue);background:var(--primary-blue);color:var(--primary-text)}
+/* Under it the saved-topic rows and the Missed list: the first three of each, then Show all. */
+body #mcqViewport .today-complete .saved-reading > a {
+  display:flex;align-items:center;justify-content:flex-start;inline-size:100%;min-block-size:44px!important;margin:0;padding:4px 0;
+  border:0;border-block-start:1px solid var(--rule);border-radius:0;background:transparent;
+  color:var(--accent);font:600 var(--type-label)/1.3 var(--ui);text-align:start;text-decoration:none;
 }
+body #mcqViewport .practice-result :is(.finish-actions>*,.saved-reading>a,.practice-missed-list>li)[hidden] {display:none!important}
+body #mcqViewport .practice-result .show-all {display:block;min-block-size:44px;padding:0 2px;border:0;background:none;color:var(--accent);font:600 var(--type-label)/1.3 var(--ui);text-align:start}
 body #reader #copy .reading-sources>summary {font-weight:600!important}
 @media(min-width:900px){
   body #panel[open][data-current-pane=tools] [data-pane=tools]>.settings-exam-date {

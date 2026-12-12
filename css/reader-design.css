@@ -191,10 +191,18 @@ body #panel[open][data-current-pane=tools] [data-pane=tools]>.settings-exam-date
 body #panel[open][data-current-pane=tools] [data-pane=tools]>.settings-exam-date #examDateInput{grid-column:2}
 body #panel[open][data-current-pane=tools] [data-pane=tools]>.settings-exam-date #examDateClear{grid-column:3;grid-row:1}
 
-#panel [data-pane=practice] .practice-due {
-  block-size:clamp(44px,calc((100dvh - var(--active-header-height,48px) - var(--tabs-height,48px) - 58px) / 8),64px);
-  margin-block:0 6px;
-}
+/* Practice on one screen: the Today card with its overdue line inside, Past exams and Practice questions side by side,
+   then the other destinations two to a row (Flashcards last). */
+#panel [data-pane=practice] .practice-today {margin-block:0 8px;border:1px solid var(--primary-blue);border-radius:8px;background:var(--primary-blue);color:var(--primary-text)}
+#panel [data-pane=practice] .practice-today>.practice-due {margin:0;border:0}
+body #panel [data-pane=practice] .practice-today>.today-overdue {margin:0;padding:0 12px 8px;color:inherit;font:400 var(--type-label)/1.35 var(--ui)}
+body #panel [data-pane=practice] .practice-today>.today-overdue a {display:inline;min-block-size:0!important;color:inherit;font-weight:600;text-decoration:underline}
+#panel [data-pane=practice] :is(.practice-pools,.practice-grid) {display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:6px;margin-block:0 8px}
+#panel [data-pane=practice] :is(.practice-pools,.practice-grid)>.practice-due {grid-template-columns:minmax(0,1fr);margin:0}
+#panel [data-pane=practice] :is(.practice-pools,.practice-grid)>.practice-due[hidden] {display:none!important}
+#panel [data-pane=practice] .practice-pools>.practice-due {justify-items:center;min-height:52px!important;border-color:var(--control);text-align:center}
+#panel [data-pane=practice] .practice-pools>.practice-due strong {display:flex;flex-direction:column;align-items:center;gap:2px;color:var(--accent)}
+#panel [data-pane=practice] .practice-pools>.practice-due strong>.ic {margin:0;color:inherit}
 body #chapterHeader.study-header .chapter-heading #chapterHeaderTitle {
   display:block;block-size:auto;min-block-size:0;white-space:nowrap;
   overflow:hidden;overflow-wrap:normal;text-overflow:ellipsis;
