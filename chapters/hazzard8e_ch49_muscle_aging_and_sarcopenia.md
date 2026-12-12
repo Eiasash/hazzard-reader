@@ -158,6 +158,14 @@ The recommended first parameter to be measured when sarcopenia is suspected clin
 
 ![Table 49-4](hazzard8e_ch49_table-49-4_p735.webp)
 
+<p data-content-block="how-to-read"><strong>How to read the cut-offs for low grip strength and reduced gait speed</strong></p>
+
+- **What it is for:** the thresholds that define weakness (grip strength, step one of the sarcopenia work-up) and slowness (gait speed, severity) in the main consensus definitions.
+- **Cut-offs (men / women; gait speed):** European Working Group on Sarcopenia in Older People 2 (EWGSOP2): grip under 27 / under 16 kg, gait 0.8 m/s or less; Asian Working Group for Sarcopenia (AWGS): under 28 / under 18 kg, gait under 1.0 m/s; Sarcopenia Definitions and Outcomes Consortium (SDOC): under 35.5 / under 20 kg, gait 0.8 m/s or less (taken from the 2014 Foundation for the National Institutes of Health consensus, as SDOC gives none).
+- **What it means:** grip below the reference value makes sarcopenia likely (EWGSOP2: probable sarcopenia) and treatment with resistance exercise and nutrition can start even before further tests; muscle mass is the optional second step, and physical performance such as gait speed grades severity (EWGSOP2, Age and Ageing 2019).
+- **Exam trap:** low grip has other causes (hand osteoarthritis, neurologic disease, depression, poor motivation), and the cut-offs differ by definition and population, so name the definition used.
+- **Memory hook:** European grip "**27 and 16**", Asian "**28 and 18**", and the slow walk is **0.8** m/s (Asia **1.0**): Europe Easier, Asia Higher, SDOC Strictest.
+
 or other physical measures). If grip strength is below the reference values for gender and population (Table 49-4), sarcopenia should be suspected, as it is the most frequent reason of muscle weakness. However, the differential diagnosis is wide and other potential causes for low muscle strength should be considered—for example hand osteoarthritis, low motivation, or neurological disorders. Low grip strength is highly predictive of a range of adverse outcomes, disregarding its cause, and merits the launch of therapeutic interventions even when no further diagnostic tests are available.
 
 ### Muscle Mass and Quality

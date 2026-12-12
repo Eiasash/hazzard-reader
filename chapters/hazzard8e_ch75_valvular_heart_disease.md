@@ -184,6 +184,13 @@ Echocardiography is the diagnostic modality of choice for both initial evaluatio
 
 ![Table 75-5](hazzard8e_ch75_table75-5_p1154.webp)
 
+<p data-content-block="how-to-read"><strong>How to read the severity grades of aortic regurgitation</strong></p>
+
+- **What it is for:** echocardiographic grading of chronic aortic regurgitation (AR); with symptoms and left ventricular size and function it decides follow-up and the timing of surgery (Table 75-6).
+- **Cut-offs (mild / moderate / severe):** jet width as a share of the left ventricular outflow tract under 25% / 25–64% / 65% or more; vena contracta under 0.3 / 0.3–0.59 / 0.6 cm or more; regurgitant volume under 30 / 30–59 / 60 mL per beat or more; regurgitant fraction under 30 / 30–49 / 50% or more; effective regurgitant orifice area under 10 / 10–29 / 30 mm² or more.
+- **Exam trap:** read the measures together, not one alone; intra-aortic balloon counterpulsation is contraindicated in AR, and isometric exercise is the one activity an asymptomatic patient with normal left ventricular function should avoid.
+- **Memory hook:** severe AR is "the **sixes**": vena contracta **0.6** cm, volume **60** mL, jet **65**%; then **half** the stroke leaks back (fraction 50%) through an orifice of **30** mm².
+
 Exercise testing may be reasonable for asymptomatic patients who wish to initiate an exercise regimen, but the results have not been consistently useful in predicting outcomes for asymptomatic patients with normal resting cardiac function. It may also be used to objectively assess exercise capacity in otherwise asymptomatic patients or patients with equivocal symptoms.
 
 CT angiography is useful for the diagnosis and follow-up of patients with aortic dissections, aneurysms, or annuloaortic ectasia. Magnetic resonance angiography (MRA) similarly allows for evaluation and follow-up of aortic disease and also provides a quantitative assessment of aortic regurgitation, which can be helpful in patients with suboptimal echocardiographic images or if there is discordance between clinical assessment and noninvasive studies.
@@ -446,6 +453,14 @@ Although there is surprisingly a dearth of data supporting or refuting the use o
 ![Table 75-12](hazzard8e_ch75_table75-12_p1160.webp)
 
 > STS-PROM row: low risk < 4% *and*, intermediate 4%–8% *or*, high > 8%; prohibitive = surgical risk of death or major morbidity > 50% (see crop for the frailty/organ-dysfunction/impediment rows).
+
+<p data-content-block="how-to-read"><strong>How to read the preoperative risk tiers for valve surgery</strong></p>
+
+- **What it is for:** grades surgical risk for an older adult considered for valve surgery from four elements: the Society of Thoracic Surgeons Predicted Risk of Mortality (STS-PROM), frailty, major organ dysfunction that will not improve after surgery, and procedure-specific impediments.
+- **The tiers:** low: STS-PROM under 4% and no frailty, no organ dysfunction and no impediment; intermediate: 4–8% or 1 frailty index or 1 organ system, impediment possible; high: over 8% or 2 or more frailty indices or up to 2 organ systems; prohibitive: risk of death or major morbidity over 50%, 3 or more organ systems, or a severe impediment.
+- **How to read the and/or:** low risk needs every element low ("and"); any single worse element moves the patient up ("or"), so the worst element decides the tier.
+- **Exam trap:** STS-PROM and the European System for Cardiac Operative Risk Evaluation (EuroSCORE II) come only from operated patients, so they cannot predict the outcome of conservative care and are never the only basis for the decision; a heart valve team with a geriatrician weighs frailty and goals.
+- **Memory hook:** "**4, 8, 50**": under **4**% low, up to **8**% intermediate, over **8**% high, over **50**% prohibitive; the **worst** box wins.
 
 <a id="p1161"></a>**[p. 1161]**
 

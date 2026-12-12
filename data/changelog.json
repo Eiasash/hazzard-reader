@@ -2,6 +2,13 @@
   "schema": 1,
   "releases": [
     {
+      "version": "v662",
+      "date": "2026-12-12",
+      "changes": [
+        "Explanations of how to read 100 more scoring, staging and criteria tables, each with a memory hook: Forrest, Wells, IPSS-R, Rai, PHQ-9, KDIGO, TIMI and more, on Book, Summary and Harrison pages."
+      ]
+    },
+    {
       "version": "v661",
       "date": "2026-12-12",
       "changes": [

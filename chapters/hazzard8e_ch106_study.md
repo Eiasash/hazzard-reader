@@ -78,6 +78,7 @@ AMDA is the Society for Post-Acute and Long-Term Care Medicine. Both AMDA and th
 - **Asymptomatic bacteriuria (ASB) cutoffs:** voided women need **2 consecutive** samples **≥10⁵ cfu/mL** (≤2 species); voided men need **1** sample ≥10⁵; catheterized adults need **1** sample **≥10² cfu/mL** (1 uropathogen) — **do not screen or treat ASB** outside specific indications.
 - **Symptomatic UTI & CAUTI cutoffs:** simple cystitis stays confined to the bladder; complicated UTI adds systemic/upper-tract signs (fever, rigors, flank pain); CAUTI applies with a catheter now or **≤48 h prior** (**≥10³** IDSA or **≥10⁵** AMDA/SHEA); recurrent UTI = **≥3/12 mo** or **≥2/6 mo**.
 - **Exam trap:** never apply voided culture thresholds uncritically to catheter specimens, and never use ASB definitions to justify screening asymptomatic elders.
+- **Memory hook:** "**Two** for **her**, **one** for **him**, **one** from the **tube**": 2 voided samples of 10⁵ in women, 1 in men, 1 catheter sample of 10²; recurrent is "**3 in 12** or **2 in 6**" months.
 
 ![Table 106-1: Common definitions of bacteriuria, pyuria, and urinary tract infection syndromes (p. 1701)](hazzard8e_ch106_table-106-1_p1701.webp)
 
@@ -253,6 +254,7 @@ Diagnosing CAUTI requires catheter exposure, compatible symptoms without another
 
 - **Three mandatory elements:** qualifying catheter (indwelling, suprapubic, intermittent, or removed **≤48 h** — never a surgical drain) + compatible clinical signs without another source + qualifying culture (**≥10³ cfu/mL** IDSA; **≥10⁵ cfu/mL** AMDA/SHEA, though AMDA notes ≥10² possible).
 - **Exam traps:** cloudy or foul-smelling urine and pyuria should not be used to distinguish CAUTI from colonization (CA-ASB), and any catheter in place **>2 weeks** should be replaced (or discontinued if no longer needed) *before* collecting the culture.
+- **Memory hook:** the three societies count colonies by "**3, 5, 5**" as powers of ten: Infectious Diseases Society of America 10 to the **3**, the two nursing-home definitions 10 to the **5**; every definition still needs a **symptom plus** a culture.
 
 ![Table 106-5: Definitions for urinary tract infection in residents with an indwelling catheter (p. 1708)](hazzard8e_ch106_table-106-5_p1708.webp)
 

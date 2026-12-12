@@ -42,6 +42,14 @@ Documented NSTE-ACS carries an early (**30-day**) mortality of **1–10%** and a
 
 <sup>a</sup>Risk at **14 days** of death, new or recurrent MI, or severe recurrent ischemia requiring urgent revascularization (Table 285-1, p. 2107).
 
+<p data-content-block="how-to-read"><strong>How to read the TIMI risk score for non-ST-elevation acute coronary syndrome</strong></p>
+
+* **What it is for:** the Thrombolysis in Myocardial Infarction (TIMI) score estimates the 14-day risk of death, new or recurrent myocardial infarction or severe recurrent ischemia needing urgent revascularization in non-ST-elevation acute coronary syndrome, to pick patients for an early invasive strategy.
+* **How it is built:** 1 point each for age 65 or more, 3 or more coronary risk factors, known coronary stenosis of 50% or more, aspirin use in the past 7 days (printed as "Prior angina" in Table 285-1), 2 or more anginal episodes in 24 hours, ST deviation over 0.5 mm, raised cardiac markers; total 0–7.
+* **Bands:** 0–1 about 5%, 2 8%, 3 13%, 4 20%, 5 26%, 6–7 41% risk at 14 days; higher scores benefit most from early invasive treatment.
+* **Exam trap:** every older adult starts with 1 point for age, and prior aspirin use counts as a risk marker, not as protection.
+* **Memory hook:** **AMERICA**: **A**ge 65, **M**arkers, **E**CG ST deviation, **R**isk factors 3 or more, **I**schemia (2 anginal episodes in 24 hours), known **C**oronary disease, **A**spirin in 7 days.
+
 - **HEART pathway (Fig. 285-3, p. 2108):** Scores 0, 1, or 2 points each for **H**istory, **E**CG, **A**ge, **R**isk factors, and **T**roponin. Patients with a **nonischemic ECG**, **no known CAD**, **HEART score 0–3**, and **serial troponins <99th percentile** qualify for **early discharge**. Those with an ischemic ECG, known CAD, or **HEART ≥4** undergo initial troponin testing: **≥99th percentile** → cardiology consult and admission; **<99th percentile** → observation/admission for stress testing or coronary CT/invasive angiography (pp. 2108–2109; Fig. 285-3).
 
 <div class="mistake-trap"><p><strong>Exam trap:</strong> Watch the exact TIMI thresholds: isolated diabetes counts as only 1 risk factor (the TIMI point requires <strong>≥3 CAD risk factors</strong>), presenting ECG ST deviation must exceed <strong>&gt;0.5 mm</strong> (not 0.2 mm), known CAD requires <strong>≥50% stenosis</strong>, and ongoing daily aspirin (e.g., for 1 month) satisfies the prior-7-day aspirin criterion (Table 285-1, p. 2107).</p></div>

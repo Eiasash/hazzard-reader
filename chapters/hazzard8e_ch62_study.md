@@ -84,6 +84,14 @@ A **lacune** results from lipohyalinosis or proximal atheroma of one penetrating
 | **Definite, anticoagulation relatively contraindicated** | Infective endocarditis, left atrial myxoma |
 | **Possible sources** | Patent foramen ovale (present in 15%–35% of people), ascending aortic mobile plaque (≥4 mm) |
 
+**How to read the embolic stroke classification**
+
+- **What it is for:** sorts the cardiac and aortic sources of embolic stroke by how certain the source is and whether anticoagulation is the treatment.
+- **The groups:** definite source, anticoagulation standard: left ventricular or left atrial thrombus, rheumatic valve disease, mechanical prosthetic valve, atrial fibrillation, nonbacterial thrombotic endocarditis; definite source, anticoagulation hazardous: bacterial endocarditis, atrial myxoma; possible source (found on transthoracic or transesophageal echocardiography; "cryptogenic"): mitral annular calcification, left ventricular dysfunction or dilated cardiomyopathy, after myocardial infarction, left atrial spontaneous echo contrast, patent foramen ovale, atrial septal aneurysm, valvular strands; ascending aortic plaque, mobile or 4 mm or more; truly unknown source.
+- **What it means:** the group sets the drug: anticoagulate the first group, avoid anticoagulation in endocarditis and myxoma, and look harder (vessel imaging, prolonged rhythm monitoring) when the source is only possible.
+- **Exam trap:** infective endocarditis is a definite embolic source in which anticoagulation is hazardous, so it is not the "anticoagulate" group.
+- **Memory hook:** "**Clots and AF**, anticoagulate; **Bugs and myxoma**, beware".
+
 Cryptogenic stroke warrants cervical and intracranial vessel imaging plus at least **24 hours** of rhythm monitoring. Outpatient monitoring for at least 6 months detects paroxysmal atrial fibrillation in up to 30% of patients. Acute therapy and prevention depend on five key evaluations:
 
 - Brain imaging distribution

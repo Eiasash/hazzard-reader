@@ -83,6 +83,14 @@ Suspected thyroid disease is classified biochemically regardless of symptom seve
 
 ![Figure 98-3: Classification of thyroid dysfunction using TSH and free T4 testing (p. 1548)](hazzard8e_ch98_figure98-3.webp)
 
+**How to read the classification of thyroid dysfunction**
+
+- **What it is for:** classifies suspected thyroid dysfunction in two laboratory steps.
+- **Step 1, thyroid-stimulating hormone (TSH):** low points to hyperthyroidism (the pituitary is trying to slow the gland), normal means euthyroid, high points to hypothyroidism (the pituitary is pushing the gland).
+- **Step 2, free thyroxine (free T4), only when TSH is abnormal:** with a low TSH, a high free T4 is overt and a normal free T4 subclinical hyperthyroidism; with a high TSH, a low free T4 is overt and a normal free T4 subclinical hypothyroidism.
+- **Exam trap:** "subclinical" and "overt" are laboratory labels, not symptom labels: a patient with symptoms and a normal free T4 is still "subclinical".
+- **Memory hook:** TSH is the **thermostat**: it reads **opposite** to the gland (low TSH, hot thyroid; high TSH, cold thyroid), and free T4 then says **over** (out of range) or **sub** (still in range).
+
 ### Hyperthyroidism: presentation and diagnosis
 
 Overt hyperthyroidism (low TSH with high free T4 or T3) affects 1% to 2% of older adults. Female predominance narrows with age. **Graves disease** predominates in younger adults, whereas multinodular toxic goiter becomes more common later in life. An iodine load can precipitate thyrotoxicosis in autonomous nodules, while thyroiditis causes transient hormone leakage.
@@ -252,6 +260,7 @@ Atypia of undetermined significance (AUS) warrants repeat FNA or messenger RNA (
 - **Ultrasound size cutoffs for FNA:** **≥1 cm** if high suspicion (solid hypoechoic, abnormal nodes); **≥1.5 cm** if moderate suspicion (isoechoic/hyperechoic solid); **≥2 cm** if low suspicion (mixed cystic-solid/spongiform); **no FNA** if purely cystic or <1 cm.
 - **Cytology pathways:** nondiagnostic → repeat US-FNA; AUS/FLUS → repeat FNA or molecular testing; FN → scan if low/borderline TSH, else surgery; malignant/suspicious → surgery.
 - **First-step trap:** always check **TSH first** — if TSH is low, do a radionuclide scan because hot nodules rarely harbor cancer and skip FNA; stop cancer surveillance after **two benign aspirates**.
+- **Memory hook:** the darker and more solid the nodule, the smaller the size you needle: **D**ark at **1**, **B**right at **1.5**, **B**ubbly (spongiform) at **2**, pure cysts never.
 
 ![Figure 98-5: Management algorithm for nodular thyroid disease based on FNA results (p. 1555)](hazzard8e_ch98_figure98-5.webp)
 

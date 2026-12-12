@@ -15,6 +15,14 @@ A **seizure** is a transient occurrence of signs or symptoms caused by abnormal 
 | **Generalized onset — nonmotor (absence)** | **Typical absence**: sudden brief (seconds) lapse of consciousness without loss of posture, abrupt recovery, **no postictal confusion**, subtle bilateral motor signs (rapid blinking, chewing, small hand clonic jerks), **3-Hz symmetric spike-and-slow-wave** on normal EEG background | Childhood onset (ages 4–10 yr; 15–20% of childhood epilepsy); provoked by **hyperventilation**; **atypical absence** lasts longer, has **≤2.5 Hz** slow spike-wave, structural brain disease/developmental delay, and poorer drug response (p. 3410) |
 | **Unknown onset** | Motor, nonmotor, or unclassified when onset is unwitnessed or unclear | Reclassify once clinical/EEG data clarify focal vs. generalized onset (pp. 3409–3410) |
 
+<p data-content-block="how-to-read"><strong>How to read the 2017 ILAE seizure classification</strong></p>
+
+* **What it is for:** the International League Against Epilepsy (ILAE) 2017 classification sorts a seizure by where it starts, then by awareness and by motor or nonmotor features.
+* **The classes:** focal onset (one hemisphere; aware or impaired awareness; motor or nonmotor; may evolve to bilateral tonic-clonic); generalized onset, motor (tonic-clonic, atonic, myoclonic, tonic, clonic) or nonmotor (absence); unknown onset when the start was not seen.
+* **What it means:** focal seizures usually point to a structural brain lesion and need imaging; typical absence seizures are brief, with no postictal confusion and 3-Hz spike-and-wave on electroencephalography (EEG).
+* **Exam trap:** a seizure that becomes bilateral tonic-clonic can still be focal in onset, and "unknown onset" is reclassified once the onset is clarified.
+* **Memory hook:** "**Where** it starts, **whether** he knows, **what** it does": onset, awareness, motor or not.
+
 - **Focal motor phenomena:** *Jacksonian march* (spread across adjacent motor cortex over seconds to minutes), *Todd's paralysis* (postictal localized weakness lasting minutes to hours), and *epilepsia partialis continua* (focal motor seizure lasting hours to days, often drug-refractory) (p. 3409).
 - **Focal impaired-awareness seizures:** Often begin with a stereotypic subjective *aura* (e.g., rising epigastric sensation, acrid odor, déjà vu, fear), followed by motionless stare, *automatisms* (chewing, lip smacking, picking), and postictal disorientation/amnesia or transient aphasia lasting seconds to hours (p. 3409).
 - **Major epilepsy syndromes:**
@@ -112,6 +120,14 @@ Seizures provoked solely by a reversible metabolic derangement or drug/toxin are
 | **Impending & early SE (5–30 min)** | **Step 1 — IV benzodiazepine:** lorazepam **0.1 mg/kg**, or midazolam **0.2 mg/kg**, or clonazepam **0.015 mg/kg**.<br>**Step 2 — IV antiseizure drug:** phenytoin/fosphenytoin **20 mg/kg**, or valproic acid **20–30 mg/kg**, or levetiracetam **20–30 mg/kg** (p. 3426) |
 | **Established & early refractory SE (30 min–48 h)** | **GCSE / subtle SE:** IV **midazolam** (0.2 mg/kg → 0.2–0.6 mg/kg/h) and/or IV **propofol** (2 mg/kg → 2–10 mg/kg/h) → escalate to **pentobarbital** (5 mg/kg → 1–5 mg/kg/h) or thiopental (1 mg/kg → 1–5 mg/kg/h).<br>**Focal-complex / myoclonic / absence SE:** try further IV/PO antiseizure drug (VPA, LEV, LCM, TPM, PGB) before anesthetic coma (p. 3426) |
 | **Late refractory SE (>48 h)** | Other anesthetics (**isoflurane, desflurane, ketamine**), other drugs (lidocaine, verapamil, magnesium, ketogenic diet, immunomodulation), or surgery/VNS/RNS/ECT/hypothermia (p. 3426) |
+
+<p data-content-block="how-to-read"><strong>How to read the stages of status epilepticus and their treatment</strong></p>
+
+* **What it is for:** stages generalized convulsive status epilepticus (SE) in adults by duration and ties each stage to the next drug step.
+* **The stages:** impending and early SE (5–30 minutes): an intravenous benzodiazepine (lorazepam 0.1 mg/kg, or midazolam 0.2 mg/kg), then an intravenous antiseizure drug (fosphenytoin or phenytoin 20 mg/kg, valproate 20–30 mg/kg, or levetiracetam 20–30 mg/kg); established and early refractory SE (30 minutes to 48 hours): anesthetic infusion (midazolam or propofol, then pentobarbital or thiopental) with EEG monitoring; late refractory SE (over 48 hours): other anesthetics or drugs, ketogenic diet, immunotherapy, surgery or stimulation.
+* **What it means:** each step starts as soon as the previous one fails; prolonged convulsive SE causes cardiorespiratory, metabolic and neuronal injury.
+* **Exam trap:** after 30–45 minutes convulsions may fade to subtle twitching while electrical seizures continue, so the absence of jerks is not control; EEG is needed.
+* **Memory hook:** the ladder is "**Benzo, Load, Drip, Barbiturate**" (as in the memory hook below the table).
 
 - **Comorbidities, mortality & counseling:** Depression affects **~20–30%** of people with epilepsy (higher suicide risk; **SSRIs** have minimal seizure effect, whereas **TCAs** may lower seizure threshold); *postictal psychosis* occurs after a lucid interval of up to 1 week following seizure clusters (pp. 3426–3427). Mortality is **2–3×** matched controls—driven mainly by underlying **stroke or tumor in older adults**, plus accidents, SE, and **SUDEP** (predominantly young adults with nocturnal convulsive seizures) (p. 3427). Advise patients with uncontrolled seizures (affecting awareness or motor control) not to drive (following local laws) and to avoid heights, machinery, or unsupervised swimming/bathing (p. 3427). In pregnancy, maintain effective monotherapy (lowest dose) with **folate 1–4 mg/d**, check levels monthly (risk rises if levels drop **>35%**), and give **oral vitamin K 20 mg/d** in the last 2 weeks (+ **1 mg IM** to newborn) for enzyme-inducer exposure (p. 3427).
 

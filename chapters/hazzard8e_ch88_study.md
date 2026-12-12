@@ -157,6 +157,7 @@ A complete evaluation spans eight core CGA domains. These cover:
 - **Score-direction alert:** on **G8 (0–17)**, **lower is worse** (**≤14** = risk profile; >14 = no risk), whereas on **GFI (0–15)** and **VES-13 (0–10)**, **higher is worse** (**GFI ≥4**; **VES-13 ≥3** = vulnerable).
 - **Domain-trigger tools:** **SAOP2** triggers specialist/MDT referral from ≥1 positive item; **aCGA** triggers full scales for GDS ≥2, any ADL/IADL deficit, or MMSE subset ≤6.
 - **Decision rule:** these brief screens flag vulnerability for full CGA, whereas separate toxicity calculators (CARG/CRASH) estimate chemotherapy toxicity.
+- **Memory hook:** **G8** is the one where **G**oing low is bad (14 or less flags risk); on the GFI and VES-13 a **high** score is bad.
 
 ### Toxicity calculators and intervention trials
 

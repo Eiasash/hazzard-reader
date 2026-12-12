@@ -106,6 +106,14 @@ The Benign Prostatic Hyperplasia Impact Index (BII) measures the impact of BPH-a
 
 ![Table 38-2](hazzard8e_ch38_table-38-2_p560.webp)
 
+<p data-content-block="how-to-read"><strong>How to read the American Urological Association Symptom Index</strong></p>
+
+- **What it is for:** measures the severity of lower urinary tract symptoms (LUTS) in men with benign prostatic hyperplasia; it is identical to the International Prostate Symptom Score (IPSS), which adds the quality-of-life question at the bottom.
+- **How it is built:** 7 questions about the past month, each 0–5: incomplete emptying, frequency (again within 2 hours), intermittency, urgency, weak stream, straining, and nocturia (0 to 5 or more times); total 0–35.
+- **Bands:** 0–7 mild, 8–19 moderate, 20–35 severe; the quality-of-life answer (delighted to terrible) and bother, not the score alone, decide treatment.
+- **Exam trap:** nocturia is scored by times per night, not by frequency of the month; nocturia, the most bothersome symptom, often comes from nocturnal polyuria and responds poorly to prostate-specific treatment.
+- **Memory hook:** "**Seven** questions, **five** points each, **thirty-five** top"; bands break at **8** and **20**: "**8** is moderate, **20** is severe".
+
 ## OTHER MEASURES OF LUTS AND QUALITY OF LIFE
 
 There is a variety of other measures of LUTS and their impact. Some of the more widely used are the International Consultation on Incontinence Questionnaire (ICIQ) male module (ICIQ-MLUTS). To assess sexual function, the Derogatis Interview for Sexual Functioning Self-Report and the International Index of Erectile Function can be used. Depending on the patient’s symptoms, other potentially useful scales are the Incontinence Impact Questionnaire and ICIQ Urinary Incontinence Short Form, and UI-specific and general quality-of-life measures; for example, ICIQ-LUTSqol, Urogenital Distress Inventory, Urge Impact Scale, and the SF-12.
@@ -115,6 +123,14 @@ The impact of LUTS on quality of life is critical to evaluate because it is the 
 <a id="p561"></a>**[p. 561]**
 
 ![Table 38-3](hazzard8e_ch38_table-38-3_p561.webp)
+
+<p data-content-block="how-to-read"><strong>How to read the Benign Prostatic Hyperplasia Impact Index</strong></p>
+
+- **What it is for:** measures how much the urinary symptoms of benign prostatic hyperplasia affect the man's life (BPH Impact Index), alongside the symptom score of Table 38-2.
+- **How it is built:** over the past month: physical discomfort, worry about health and bother, each 0–3, and how much of the time symptoms kept him from usual activities, 0–4; total 0–13.
+- **What a change means:** a mean fall of 0.5 to 1.7 points is the smallest change patients notice in treatment trials; quality-of-life impact is the main driver of treatment.
+- **Exam trap:** a man with a high symptom score but little bother may need no treatment, and a moderate score with high impact may need it.
+- **Memory hook:** the Impact Index asks "**Does it Hurt, Worry, Bother or Stop you?**": three items up to 3 and one up to 4, **13** in all.
 
 many prostate-specific treatments are not very effective for it.
 

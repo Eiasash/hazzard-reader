@@ -78,6 +78,15 @@ Using the McKee criteria in 2015, the NINDS and National Institute of Biomedical
 
 ![Table 64-1](hazzard8e_ch64_table-64-1_p1001.webp)
 
+<p data-content-block="how-to-read"><strong>How to read the neuropathological criteria and McKee stages of chronic traumatic encephalopathy</strong></p>
+
+- **What it is for:** chronic traumatic encephalopathy (CTE) is diagnosed only at autopsy; the table gives the one diagnostic lesion, a two-level severity grade, and the four McKee stages.
+- **Diagnostic lesion:** phosphorylated tau (p-tau) aggregates in neurons, with or without thorn-shaped astrocytes, around small blood vessels at the depths of the cortical sulci, deep in the tissue and not only under the surface.
+- **Severity:** of 10 neurofibrillary tangle (NFT) sites (gyral side and crest next to the lesion, cortical layer II, hippocampal CA4 and CA2, entorhinal cortex, amygdala, thalamus, mamillary body, cerebellar dentate nucleus), fewer than 5 is low CTE, 5 or more high CTE.
+- **McKee stages:** I: one or two lesions, usually frontal, sparse tangles in the locus coeruleus; II: three or more lesions in several cortical regions, superficial neocortical tangles; III: lesions in many regions with tangles in the hippocampus, entorhinal cortex and amygdala and deep nuclei; IV: tangles throughout the cortex, neuronal loss in frontal, temporal and medial temporal lobes, involvement of diencephalon, brainstem and spinal cord, often with TAR DNA-binding protein 43 (TDP-43) pathology.
+- **Exam trap:** medial temporal (hippocampal) involvement marks the step from stage II to stage III; stages I–II correspond to low CTE and III–IV to high CTE.
+- **Memory hook:** McKee stages spread from **spot** to **spread** to **seahorse** to **everywhere**: I one or two frontal spots, II three or more cortical spots, III the hippocampus ("seahorse") and amygdala, IV the whole brain down to the spinal cord.
+
 Unknown to the <a id="p1002"></a>**[p. 1002]** neuropathologists before their analysis, the cases included 10 cases of suspected CTE that were part of the NINDS-funded Understanding Neurological Injury and Traumatic Encephalopathy (UNITE) or Veterans Affairs—Boston University—Concussion Legacy Foundation (VA-BU-CLF) brain bank at Boston University School of Medicine (BUSM), including seven cases of CTE with Aβ plaques and three cases without Aβ plaques. Five cases of AD with Braak stages V–VI, two cases of PSP, and two cases of CBD were also selected from the Alzheimer’s Disease Center (ADC) brain bank at BUSM. Two cases of GPDC and two cases of AGD were selected from the Alzheimer’s Disease Research Center (ADRC) brain bank at Mayo Clinic-Jacksonville, and two cases of PART were selected from the ADRC brain bank at Columbia University. A single laboratory processed all the cases uniformly and the resulting slides were scanned into digital images that were provided to neuropathologists.
 
 ![Figure 64-3](hazzard8e_ch64_figure-64-3_p1002.webp)

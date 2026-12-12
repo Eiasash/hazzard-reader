@@ -310,6 +310,14 @@ Sexual dysfunction in later life can be primary, such as a lifelong history of b
 
 *TABLE 35-8 ■ DEFINITIONS OF FEMALE SEXUAL DYSFUNCTION FROM THE DSM-5 (CONTINUED)*
 
+<p data-content-block="how-to-read"><strong>How to read the DSM-5 definitions of female sexual dysfunction</strong></p>
+
+- **What it is for:** the Diagnostic and Statistical Manual of Mental Disorders, 5th edition (DSM-5), criteria for three female sexual dysfunctions: sexual interest/arousal disorder, orgasmic disorder, and genito-pelvic pain/penetration disorder.
+- **How each is built:** interest/arousal disorder needs at least 3 of 6 features (reduced interest, thoughts, initiation, pleasure in 75–100% of encounters, response to cues, genital or nongenital sensation); orgasmic disorder needs delayed, infrequent or absent orgasm or reduced intensity on 75–100% of occasions; genito-pelvic pain needs persistent difficulty with penetration, pain, fear of pain or pelvic floor tightening.
+- **Common to all:** symptoms for about 6 months, clinically significant distress, and no better explanation by another mental disorder, severe relationship distress, a substance or medication, or another medical condition; then specify lifelong or acquired, generalized or situational (not for pain disorder), and mild, moderate or severe by the degree of distress.
+- **Exam trap:** without distress there is no disorder, however low the interest; and in older women medications and medical conditions must be excluded first.
+- **Memory hook:** every diagnosis needs "**6 months**, **distress**, **no better cause**", and severity is graded by **distress**, not by how often sex happens.
+
 ![Figure 35-8](hazzard8e_ch35_figure-35-8_p520.webp)
 
 *FIGURE 35-8. Prevalence of sexual problems and associated distress among a population-based sample of older women in the United States (n = 1550). Note: Estimates are weighted to account for differential probabilities of selection and differential nonresponse. Data in this graph reflect prevalence among those of 1550 women surveyed in the National Social Life, Health and Aging Project who reported having sex in the last 12 months and having at least one sexual problem. (Data from Lindau ST, Schumm LP, Laumann EO, et al. A study of sexuality and health among older adults in the United States. N Engl J Med. 2007;357[8]:762–774.)*

@@ -78,6 +78,14 @@ Loneliness, however, is unlikely to be an adaptive coping mechanism. Someone can
 
 > *[sic — Figure 65-2 labels a score of 15 to 19 “Moderate” and 20 “Severe” and prints “5 symptoms” for major depression; the chapter's own text, p1012, puts major depression at a score of 10 or higher, and the PHQ-9 developers' bands are 10–14 moderate, 15–19 moderately severe and 20–27 severe, with five or more symptoms for major depression. The minor-depression row adds an antidepressant after one or more months, while the chapter's own text, p1012 and p1015, finds no evidence of antidepressant benefit in minor or subsyndromal depression.]* [Kroenke 2001, PHQ-9 validity](https://doi.org/10.1046/j.1525-1497.2001.016009606.x).
 
+<p data-content-block="how-to-read"><strong>How to read the Patient Health Questionnaire-9 (PHQ-9)</strong></p>
+
+- **What it is for:** a brief self-report screen and severity measure for major depression in older adults, built on the nine Diagnostic and Statistical Manual (DSM)-5 criteria over the past 2 weeks; item 10 asks how much the problems impair function.
+- **How it is built:** each of the 9 items scores 0 (not at all), 1 (several days), 2 (more than half the days) or 3 (nearly every day); the total runs 0–27; item 9 (thoughts of death or self-harm) counts as a symptom at any frequency.
+- **Bands:** the chapter text: 5–9 mild, usually subsyndromal (watchful waiting, supportive care); 10 or more correlates with major depression and needs further assessment and treatment (antidepressant or psychotherapy); the developers' bands are 5 mild, 10 moderate, 15 moderately severe, 20 severe (Kroenke, Spitzer and Williams, Journal of General Internal Medicine 2001).
+- **Exam trap:** the figure labels 15–19 "moderate" and 20 "severe"; use 10 or more for major depression; any positive item 9 needs a direct suicide risk assessment whatever the total.
+- **Memory hook:** **PHQ-9** = **9** DSM symptoms, **0–3** each, **27** top; the bands climb in **fives**: 5 mild, **10 makes it major**, 15, 20.
+
 <a id="p1012"></a>**[p. 1012]**
 
 clinically insignificant depressive symptoms. <span id="ch65-phq-score" data-reader-metadata="exam"></span>Scores of 5 to 9 indicate mild depression, generally subsyndromal, while scores of 10 or higher typically correlate with a diagnosis of clinical (“major”) depression and warrant further evaluation and clinical intervention. The PHQ-9 is a good tool for measurement-based care to document the presence of symptoms and their change during treatment. Such instruments are also useful for educating patients and pinpointing which symptoms represent targets for intervention. Item 9 on the PHQ-9 asks the patient about death wishes or more intensive suicidal ideation; this is clearly an important part of the assessment. There is a broad range of risk and protective actors *[sic — factors]* for suicide in older adults (**Figure 65–3**).
@@ -121,6 +129,14 @@ The options that clinicians may want to consider are not all necessarily evidenc
 ![Figure 65-3](hazzard8e_ch65_figure65-3.webp)
 
 > *FIGURE 65-3. Suicide risk checklist. MADRS, Montgomery-Asberg Depression Rating Scale; QIDS-SR, Quick Inventory of Depressive Symptomatology-Self Scale.*
+
+<p data-content-block="how-to-read"><strong>How to read the suicide risk checklist</strong></p>
+
+- **What it is for:** a structured suicide and safety assessment, started when a depression scale flags suicidal thoughts: Patient Health Questionnaire item 9 at 1 or more, Montgomery-Asberg Depression Rating Scale item 10 at 3 or more, or Quick Inventory of Depressive Symptomatology-Self Report item 12 at 1 or more.
+- **How it is built:** the clinician records suicidal thoughts, intent, plan and behaviour, then ticks risk factors (for example hopelessness, male sex, chronic pain, a recent loss, alcohol or substance use, isolation, a previous attempt, recent discharge from psychiatric hospital, available means) and protective factors (reasons for living, responsibility to others, living with others, supports, beliefs), then firearm status and an action plan.
+- **What it means:** it is a checklist that guides the judgement and the safety plan, not a score with a cut-off.
+- **Exam trap:** male sex, social isolation and substance use raise the risk; any positive suicide item on a depression scale needs this direct assessment whatever the total score.
+- **Memory hook:** ask the four steps in order: **T**houghts, **I**ntent, **P**lan, **B**ehaviour, "**TIP B**", then ask about **means** (firearms).
 
 <a id="p1014"></a>**[p. 1014]**
 

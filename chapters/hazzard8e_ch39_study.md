@@ -133,6 +133,7 @@ Mandatory **thyroid-stimulating hormone (TSH)** testing excludes myxedema coma. 
 - **32–35°C (early):** confusion and slurred speech; treat with passive insulation — active external warming risks peripheral vasodilation and shock.
 - **28 to <32°C (advanced):** depressed mental status/reflexes, cold diuresis, **J (Osborn) waves**, and arrhythmias; requires active core rewarming.
 - **<28°C (severe):** absent reflexes, fixed pupils, and apnea mimicking death (>50% mortality); avoid chest compressions or pacing if pulse/breathing persist and avoid central lines due to cardiac irritability.
+- **Memory hook:** hypothermia stages step down by **4** degrees from **35**: **35–32** early (passive warming), **32–28** advanced (warm the core), under **28** looks dead; "not dead until warm and dead".
 
 ### Rewarming and post-rewarming complications
 

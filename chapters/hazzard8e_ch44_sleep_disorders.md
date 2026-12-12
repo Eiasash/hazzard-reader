@@ -105,6 +105,14 @@ Patients suspected of having SDB should be referred for sleep testing. An attend
 
 > *FIGURE 44-6. Friedman palate position. Positions 3 and 4 are associated with increased risk of obstructive sleep apnea (OSA). (Reproduced with permission from Friedman M, Ibrahim H, Bass L. Clinical staging for sleep-disordered breathing. _Otolaryngol Head Neck Surg_. 2002;127[1]:13–21.)*
 
+<p data-content-block="how-to-read"><strong>How to read the Friedman palate position</strong></p>
+
+- **What it is for:** a bedside look at the mouth (a modified Mallampati score) that estimates the risk of obstructive sleep apnea (OSA) from how much of the palate and throat the tongue hides.
+- **The positions:** with the mouth open and the tongue relaxed inside: 1 uvula, tonsils and pillars all seen; 2 uvula seen but not the tonsils; 3 only the soft palate (the base of the uvula) seen; 4 only the hard palate seen.
+- **What it means:** positions 3 and 4 carry a high risk of OSA (Friedman and colleagues, Otolaryngology-Head and Neck Surgery 2002); positions 1 and 2 do not exclude it.
+- **Exam trap:** it differs from the anesthetic Mallampati test: the tongue stays inside the mouth and is not protruded.
+- **Memory hook:** "the more tongue you see, the more apnea you get": positions **3** and **4** are the **sleepy** ones.
+
 Such devices may be easier for some patients to self-administer, particularly those with cognitive or dexterity issues. However, these devices are not validated for the measurement of central apneas and should not be used in those taking alpha-adrenergic blocking medications or in those with atrial fibrillation. HSAT is only recommended for patients with a high pretest probability of having OSA who do not have significant cardiopulmonary comorbidities.
 
 The advantages of an attended full-channel PSG include a higher reliability of the data, the ability to carefully define AHI by measuring sleep directly, and the simultaneous assessment for alternative sleep diagnoses to SDB.

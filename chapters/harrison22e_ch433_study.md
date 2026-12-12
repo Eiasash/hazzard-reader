@@ -69,6 +69,14 @@ Use a consistent sequence (mental status → cranial nerves → motor → reflex
 | **4– / 4 / 4+ / 5** | Mild weakness (4) | Movement against mild / moderate / strong resistance |
 | **5 / 5** | Full strength | Full power |
 
+<p data-content-block="how-to-read"><strong>How to read the motor strength grades</strong></p>
+
+* **What it is for:** the Medical Research Council grading of muscle strength used in the neurologic and musculoskeletal examination; the pattern of weakness matters as much as the grade.
+* **The grades:** 0 no movement; 1 flicker or trace contraction without movement at the joint; 2 movement with gravity eliminated; 3 movement against gravity but not against resistance; 4 movement against resistance (4− mild, 4 moderate, 4+ strong resistance); 5 full power.
+* **In words:** paralysis (0), severe weakness (2, gravity eliminated), moderate weakness (3, against gravity only), mild weakness (4, against moderate resistance), full strength (5).
+* **Exam trap:** grade 3 is the gravity line: lifting the limb against gravity alone is 3, and only resistance moves the grade to 4; grade 2 needs the limb supported so gravity is removed.
+* **Memory hook:** count up from nothing: **0** nothing, **1** a flicker, **2** with no gravity, **3** beats gravity, **4** beats your hand, **5** beats you both (full).
+
 - **Reflexes (p. 3381):** Grade stretch reflexes **0 = absent, 1 = diminished, 2 = normoactive, 3 = increased, 4 = clonus**; use **Jendrassik maneuver** (teeth clenching for arms; hooking/pulling flexed fingers for Achilles) to reinforce. Root levels: **biceps/brachioradialis C5–C6**, **triceps C6–C7**, **finger flexor C8–T1**, **patellar L3–L4**, **Achilles S1–S2**.
   - **Cutaneous reflexes:** **Babinski sign** (extensor plantar above S1) has **limited reliability and validity**—rely more on tone, strength, stretch reflexes, and coordination. **Superficial abdominal** (upper T9, lower T12; absent in UMN), **cremasteric** (L1–L2), and **anal** (S2–S4) reflexes are critical when spinal cord or lumbosacral root injury is suspected.
   - **Primitive reflexes** (frontal lobe disease): suck, root, grasp (stroking dorsum may release), palmomental.

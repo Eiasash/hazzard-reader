@@ -188,6 +188,14 @@ Repair of infrarenal AAA is commonly approached by either endovascular or open s
 
 *TABLE 78-2 ■ AAA SURVEILLANCE IMAGING RECOMMENDATIONS*
 
+<p data-content-block="how-to-read"><strong>How to read the surveillance intervals for abdominal aortic aneurysm</strong></p>
+
+- **What it is for:** Society for Vascular Surgery 2018 intervals for repeat imaging of an abdominal aortic aneurysm (AAA) that is not yet large enough for repair.
+- **Intervals by maximum diameter:** 3.0–3.9 cm every 3 years; 4.0–4.9 cm every year; 5.0–5.4 cm every 6 months; all are weak recommendations on low-quality evidence.
+- **What it means:** repair is generally considered once the diameter exceeds 5 to 5.5 cm; new symptoms that may come from the aneurysm call for imaging at once, whatever the schedule.
+- **Exam trap:** the interval shortens as the aneurysm grows because rupture risk rises with diameter; an older adult with a small AAA needs follow-up imaging, not repair.
+- **Memory hook:** the AAA clock speeds up as it grows: **3** cm every **3** years, **4** cm every year, **5** cm every **6** months, and **5.5** cm (men) means repair.
+
 Additionally, these benefits allow expansion to candidates who would not tolerate an open procedure. In spite of these immediate perioperative benefits, numerous studies have documented similar quality of life, and similar long-term morbidity and mortality comparing the endovascular to open repair. The gain of 6 to 8 weeks of pain-free recovery and similar outcomes has led to the utilization of the endovascular approach as the first-line treatment in the geriatric population, with over 90% of patients now anatomically suitable for graft placement.
 
 Open repair of an AAA requires either a transperitoneal or retroperitoneal approach, with midline laparotomy common. The open approach is generally used for patients who do not meet anatomic specifications for endovascular aneurysm repair, specifically those with a poor segment of aorta immediately distal to the renal arteries. Thus, the patients undergoing open repair in today’s era are generally at more risk than a standard AAA patient due to need for suprarenal clamping and concomitant risk of renal failure and complex anatomic characteristics that preclude endovascular repair. This generally includes renal artery involvement or complex pelvic anatomy that increases the risk of morbidity and mortality.
