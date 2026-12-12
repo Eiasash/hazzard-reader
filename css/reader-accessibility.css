@@ -55,7 +55,7 @@
 }
 :is(.mcq-option, .mcq-cross, .mcq-filter-toggle, .mcq-confidence button, .mock-grade button,
     .study-view-tabs button, .choice-chips button, .drug-index input, .drug-index select,
-    .mcq-answer-flag-row button, #markBar button, .chapter-sort button, #appTabs button) {
+    #markBar button, .chapter-sort button, #appTabs button) {
   border-color: var(--control);
   min-block-size: 44px;
 }

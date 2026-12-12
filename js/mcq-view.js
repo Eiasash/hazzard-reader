@@ -2,13 +2,13 @@
 window.HazzardMCQView = function({chapter,viewport,readerScroll,onShow,onNotes,onHeader,openImage,resumeTodayBonus,readOnlyChapter=false},dependencies){
   const {
     EXCLUDED_NOTE,GENERATED_FLAGS_KEY,KEY,LOG_KEY,PAPER_KEY,PLACE_KEY,SAVED_KEY,
-    SYSTEM_KEY,VIEW_KEY,answerOverview,appendLog,bad,badItems,badStatus,changeSetting,
+    SYSTEM_KEY,VIEW_KEY,answerOverview,appendLog,bad,badItems,changeSetting,
     chapterLabel,choicesOf,clearFailedErrorNote,crossHint,crossouts,currentAnswers,currentId,defaultSettings,
     mountQuestionControls,drillTier,emptyLog,escape,excluded,explanationHTML,explanationReviewHTML,failedNotes,
     generated,generatedFlags,includeStandout,isAnnulledOfficial,isSaved,json,loadAliases,logAction,
     matchesLevel,matchesYear,membership,mergeLog,mergePaperAnswers,mergeStore,migrateSaved,newSeed,
     normalizeSource,onePerDecision,openPreview,optionOrder,persistedAnswer,plainText,practiceURL,preload,
-    preview,proseWalker,questionImageHTML,questionNotes,questionScript,rawValue,readBad,readCursors,
+    preview,proseWalker,questionImageHTML,questionNotes,questionScript,rawValue,readCursors,
     readPaper,readPracticePlace,readSaved,readSettings,readStore,readSystem,rememberPractice,
     removeLog,retired,revealAnswerMark,revisionButtons,revisionStatus,rich,rollbackAnswer,savedContent,
     sessionURL,shuffle,shuffledBank,sourceLabel,sourceLinkLabel,sourceTitle,standoutHidden,stemHTML,
@@ -235,7 +235,7 @@ window.HazzardMCQView = function({chapter,viewport,readerScroll,onShow,onNotes,o
     const trackChoices=[['Subspec','Subspecialty'],['Basic','Basic track'],['both','Both tracks']];
     const pendingLogs=new Map(),pendingUndos=new Map();
     const answers=new Map(),pending=new Map(),retryAnswers=new Map(),dismissed=new Set();
-    let flagsView=bankMode&&location.hash==='#flags',notice='';
+    let notice='';
     let systemPrefs={version:1,selected:false,at:0,flags:{}},collections={israeliSystem:{enabled:false,ids:[]},topicFallbacks:{}},lawIds=new Set(),articleIds=new Set(),articleSelected=true,drillSelected=readSettings().drillSelected,generatedSelected=readSettings().generatedSelected,lastAnswer=null;
     // Fresh display: a set that serves questions again to be practised (practice sets, Missed, Saved, retries and
     // Weak spots) shows only this sitting's answers (retryAnswers); Try again clears one question on a list view.
@@ -259,19 +259,19 @@ window.HazzardMCQView = function({chapter,viewport,readerScroll,onShow,onNotes,o
       return position+1<list.length?position+1:-1;
     }
     let answeredIds=new Set();
-     const ordinaryShuffled=()=>bankMode&&!specialScope()&&sort==='shuffled'&&!missedOnly&&!savedOnly&&!savedView&&!flagsView&&!reviewMode;
+     const ordinaryShuffled=()=>bankMode&&!specialScope()&&sort==='shuffled'&&!missedOnly&&!savedOnly&&!savedView&&!reviewMode;
     function rebuildAnswered(){if(ordinaryShuffled())answeredIds=new Set(items.filter(q=>stateFor(q).checked).map(q=>currentId(q.id)));}
     function answeredHidden(){return ordinaryShuffled()?visible(false,true).filter(q=>answeredIds.has(currentId(q.id))).length:0;}
     let evidence={questions:{},study:{}},chapterTitles={},bookChapters=[],harrisonSummaries=new Set(),viewTimer,restoringView=false,restoredViewUnchanged=false;
-    function viewState(){const q=visible()[position],remembered=bankMode?HazzardStorage.readProtected(VIEW_KEY,()=>null):null;return q?{version:1,id:currentId(q.id),filter,year,level:remembered?remembered.level:level,topic,sort,sortChosen:true,...(seed===undefined?{}:{seed}),missedOnly,flagsView,missedIds:missedIds?[...missedIds]:null,scroll:Math.max(0,host.scrollTop),at:Date.now()}:null;}
-    function practiceScreen(){return mockMode?'mock':reviewMode?'review':savedView?'saved':flagsView?'flags':savedOnly?'saved-practice':missedOnly?'missed':'bank';}
+    function viewState(){const q=visible()[position],remembered=bankMode?HazzardStorage.readProtected(VIEW_KEY,()=>null):null;return q?{version:1,id:currentId(q.id),filter,year,level:remembered?remembered.level:level,topic,sort,sortChosen:true,...(seed===undefined?{}:{seed}),missedOnly,flagsView:false,missedIds:missedIds?[...missedIds]:null,scroll:Math.max(0,host.scrollTop),at:Date.now()}:null;}
+    function practiceScreen(){return mockMode?'mock':reviewMode?'review':savedView?'saved':savedOnly?'saved-practice':missedOnly?'missed':'bank';}
     function savePracticePlace(){
       if(listTab)return;
        if(browsing||building||keepReloadPosition||conceptsMode||conceptCardId||weakTopic||directoryRun||directoryPick||practiceSetRun)return;
       if(!loaded||!controller.active||viewport.hidden||restoringView||!(bankMode||mockMode))return;
       const screen=practiceScreen(),q=visible()[position];
        if(reviewMode||askedSet)return;
-      rememberPractice(screen,{id:q?.id||null,scroll:host.scrollTop,...(screen==='bank'?{quick,skipAnswered,bankFiltersOpen,sessionTopics}:{}),...(mockMode?{building,articleSelected}:{}),...(['saved','saved-practice','flags','changed'].includes(screen)?{view:viewState()}:{}),...(missedOnly?{missedIds:missedIds?[...missedIds]:null,retryAnswers:Object.fromEntries(retryAnswers)}:{})});
+      rememberPractice(screen,{id:q?.id||null,scroll:host.scrollTop,...(screen==='bank'?{quick,skipAnswered,bankFiltersOpen,sessionTopics}:{}),...(mockMode?{building,articleSelected}:{}),...(['saved','saved-practice','changed'].includes(screen)?{view:viewState()}:{}),...(missedOnly?{missedIds:missedIds?[...missedIds]:null,retryAnswers:Object.fromEntries(retryAnswers)}:{})});
     }
     function saveView(){
        if(listTab||weakTopic)return;
@@ -303,13 +303,13 @@ window.HazzardMCQView = function({chapter,viewport,readerScroll,onShow,onNotes,o
         const url=new URL(location.href);if((bankMode||directoryPick)&&url.searchParams.has('q'))url.searchParams.set('q',view.id);
         history.replaceState({...history.state,mcqView:{...view,quick,skipAnswered,bankFiltersOpen,sessionTopics,missedIds:missedIds?[...missedIds]:null,retryAnswers:[...retryAnswers],lastAnswer}},'',url);
         // Restoring a legacy view must not migrate or overwrite its saved bytes.
-        if(bankMode&&!flagsView&&!missedOnly&&!keepReloadPosition&&!restoredViewUnchanged&&savedContent(view)!==savedContent(HazzardStorage.readProtected(VIEW_KEY,()=>null)))HazzardStorage.setItem(VIEW_KEY,JSON.stringify(view));
+        if(bankMode&&!missedOnly&&!keepReloadPosition&&!restoredViewUnchanged&&savedContent(view)!==savedContent(HazzardStorage.readProtected(VIEW_KEY,()=>null)))HazzardStorage.setItem(VIEW_KEY,JSON.stringify(view));
       }catch{notice='Your progress could not be saved. Keep this page open.';}
     }
     function restoreView(view){
       if(reviewMode||savedOnly)return false;
       if(!validView(view))return false;
-      ({filter,topic,sort,seed,missedOnly,flagsView}=view);restoredViewUnchanged=true;if(bankMode&&view.sortChosen!==true&&sort==='source')sort='shuffled';if(sort==='shuffled'&&seed===undefined)seed=newSeed();year=choicesOf(view.year);level=choicesOf(view.level);
+      ({filter,topic,sort,seed,missedOnly}=view);restoredViewUnchanged=true;if(bankMode&&view.sortChosen!==true&&sort==='source')sort='shuffled';if(sort==='shuffled'&&seed===undefined)seed=newSeed();year=choicesOf(view.year);level=choicesOf(view.level);
       if(['all','weak','unanswered','missed'].includes(view.quick))quick=view.quick;
       if(typeof view.skipAnswered==='boolean')skipAnswered=view.skipAnswered;
       if(typeof view.bankFiltersOpen==='boolean')bankFiltersOpen=view.bankFiltersOpen;
@@ -338,7 +338,7 @@ window.HazzardMCQView = function({chapter,viewport,readerScroll,onShow,onNotes,o
       }
       const wasOrdinary=ordinaryShuffled();
       track=dependencies.activeTrack=items.find(q=>q.id===currentId(id))?.t.endsWith('-Basic')?'Basic':'Subspec';
-      restoredViewUnchanged=false;filter=topic='all';sessionTopics=null;year=[];level=[];sort=bankMode?'shuffled':'source';if(sort==='shuffled'&&seed===undefined)seed=newSeed();missedOnly=flagsView=savedView=savedOnly=false;missedIds=null;
+      restoredViewUnchanged=false;filter=topic='all';sessionTopics=null;year=[];level=[];sort=bankMode?'shuffled':'source';if(sort==='shuffled'&&seed===undefined)seed=newSeed();missedOnly=savedView=savedOnly=false;missedIds=null;
       if(!wasOrdinary)rebuildAnswered();
       id=currentId(id);answeredIds.delete(id);hiddenTarget=null;if(bad(id))hiddenTarget=id;if(standoutHidden(id)){hiddenTarget=id;notice='This question is hidden from practice.';}dismissed.delete(id);position=Math.max(0,visible().findIndex(q=>q.id===id));
       const url=new URL(location.href);url.searchParams.set('q',id);url.hash='';history.replaceState({...history.state,mcqView:null},'',url);
@@ -611,7 +611,7 @@ window.HazzardMCQView = function({chapter,viewport,readerScroll,onShow,onNotes,o
     function sync(){
       if(lifetime.signal.aborted)return;
       if(recoveringPlace&&!HazzardStorage.blocked(PLACE_KEY)&&readPracticePlace()){controller.active=false;HazzardRouter.go(practiceURL(),{replace:true});return;}
-      const singleQuestionMode=loaded&&!browsing&&!flagsView&&!savedView&&!(mockMode&&(building||(paper?.finished&&!reviewingPaper)));
+      const singleQuestionMode=loaded&&!browsing&&!savedView&&!(mockMode&&(building||(paper?.finished&&!reviewingPaper)));
       const activeId=singleQuestionMode?(host.querySelector('[data-bank-id]')?.dataset.bankId||pinnedQuestionId):null;
       const focusedInput=activeId?host.querySelector('[data-error-rule]:focus'):null;
       const focusedSnap=focusedInput?{value:focusedInput.value,start:focusedInput.selectionStart,end:focusedInput.selectionEnd}:null;
@@ -679,14 +679,14 @@ window.HazzardMCQView = function({chapter,viewport,readerScroll,onShow,onNotes,o
     function tabView(){
       if(browsing){directoryRemember?.();return {browsing:true,directory:history.state?.hazzardDirectory||null};}
       return {id:visible()[position]?.id,position,track,quick,filter,year,level,topic,sessionTopics,sort,seed,
-        skipAnswered,bankFiltersOpen,missedOnly,flagsView,savedView,savedOnly,building,reviewingPaper,articleSelected};
+        skipAnswered,bankFiltersOpen,missedOnly,savedView,savedOnly,building,reviewingPaper,articleSelected};
     }
     function restoreTabView(v){
       if(!v||v.browsing)return;
       track=dependencies.activeTrack=v.track;quick=v.quick;filter=v.filter;year=v.year;level=v.level;
       topic=v.topic;sessionTopics=v.sessionTopics||null;sort=v.sort;seed=v.seed;skipAnswered=v.skipAnswered;
       if(typeof v.bankFiltersOpen==='boolean')bankFiltersOpen=v.bankFiltersOpen;
-      missedOnly=v.missedOnly;flagsView=v.flagsView;savedView=v.savedView;savedOnly=v.savedOnly;
+      missedOnly=v.missedOnly;savedView=v.savedView;savedOnly=v.savedOnly;
       building=v.building;reviewingPaper=!!v.reviewingPaper;articleSelected=v.articleSelected;
       rebuildQuick();rebuildAnswered();
       if(v.id)answeredIds.delete(currentId(v.id));
@@ -703,10 +703,7 @@ window.HazzardMCQView = function({chapter,viewport,readerScroll,onShow,onNotes,o
         let pool=items;
         if(!all){
           if(mockMode)pool=builderPool();
-          else if(flagsView){
-            const flagged=new Set([...generatedFlags().map(f=>f.id),...Object.entries(badItems()).filter(([,r])=>r.bad).map(([id])=>id)]);
-            pool=items.filter(q=>flagged.has(q.id));
-          }else if(savedView){const saved=readSaved().questions;pool=items.filter(q=>saved[q.id]?.saved);}
+          else if(savedView){const saved=readSaved().questions;pool=items.filter(q=>saved[q.id]?.saved);}
           else pool=visible(!reviewMode,true);
         }
         // Scoped searches use only the questions present in this queue.
@@ -734,7 +731,6 @@ window.HazzardMCQView = function({chapter,viewport,readerScroll,onShow,onNotes,o
       if(directoryRun)directoryRows=rows;else sessionIds=rows.map(q=>q.id);
     }
     const lawSelected=()=>settings.sources.includes('law')||systemPrefs.selected;
-    const flagCount=()=>{try{return generatedFlags().filter(f=>!retired(f.id)).length+Object.entries(readBad().items).filter(([id,r])=>r.bad&&!retired(id)).length;}catch{return '?';}};
      const sourceChoices=()=>[['past','Past exams'],['practice','Book questions'],['drill','Book exercises'],['law','Israeli law'],...(collections.suppliedArticles?.enabled?[['articles','Supplied articles']]:[])];
     const topicChoices=()=>topics.map((name,i)=>[String(i),name]).filter(([id])=>filter!=='law'||topicChoicesOf(topic).includes(id)||items.some(q=>lawIds.has(q.id)&&membership(q).includes(Number(id)))).sort((a,b)=>a[1].localeCompare(b[1],'en',{sensitivity:'base'}));
     function changeAnswerFlag(id,at=null){
@@ -747,18 +743,6 @@ window.HazzardMCQView = function({chapter,viewport,readerScroll,onShow,onNotes,o
       render();
     }
 
-    function answerFlagsList(byId){
-      try{
-        const entries=generatedFlags().filter(f=>!byId.get(f.id)?.retired).sort((a,b)=>b.at-a.at);
-        const date=new Intl.DateTimeFormat('en-GB',{timeZone:'Asia/Jerusalem',day:'2-digit',month:'2-digit',year:'numeric',hour:'2-digit',minute:'2-digit',hourCycle:'h23'});
-        if(!entries.length)return '';
-        return '<h2>Answer looks wrong ('+entries.length+')</h2>'+(entries.length?entries.map(f=>{
-          const q=byId.get(f.id),stem=Array.from(q?plainText(q.q):'Question no longer in the current bank');
-          const chapter=q?membership(q).map(t=>topics[t]||'').join(' · ')+(q.chapter?' · Chapter '+q.chapter:''):'';
-          return '<section class="mcq-flag-row mcq-answer-flag-row"><a href="?chapter=bank&q='+encodeURIComponent(f.id)+'"><span class="mcq-mixed" dir="auto">'+escape(stem.slice(0,90).join(''))+(stem.length>90?'…':'')+'</span><span class="meta" dir="auto">'+escape(chapter)+'</span><time class="meta">'+escape(date.format(f.at).replaceAll('/','.'))+'</time></a><button class="quiet" data-unflag-answer="'+escape(f.id)+'" data-flag-at="'+f.at+'">Unflag</button></section>';
-        }).join(''):'');
-      }catch{return '<h2>Answer looks wrong</h2><p role="alert">Answer flags could not be read; existing flags kept.</p>';}
-    }
     function collectionRows(){
       const review=HazzardReview.read().items,saved=readSaved().questions;
       return items.filter(q=>isSaved(q.id,saved,review)&&!q.retired&&!excluded(q.id)&&!bad(q.id)&&!standoutHidden(q.id));
@@ -787,14 +771,7 @@ window.HazzardMCQView = function({chapter,viewport,readerScroll,onShow,onNotes,o
           return row;
         }});
     }
-    function flagsList(){
-      const byId=new Map(items.map(q=>[q.id,q]));
-      const intro='<h1 class="practice-sr-title">Questions I reported</h1>';
-      const body=badList(byId)+answerFlagsList(byId);
-      return intro+(body||'<div class="practice-empty"><h2>No reported questions yet</h2><p class="meta">Questions you report while practicing appear here.</p></div>');
-    }
     function paperId(q){return paper.ids.filter(id=>currentId(id)===q.id).sort((a,b)=>(paper.answers[b]?.at??-1)-(paper.answers[a]?.at??-1))[0]||q.id;}
-    function badList(byId){try{const entries=Object.entries(readBad().items).filter(([id,r])=>r.bad&&!retired(id)).sort((a,b)=>b[1].at-a[1].at);if(!entries.length)return badStatus();return '<h2>Bad question ('+entries.length+')</h2>'+entries.map(([id,r])=>{const q=byId.get(id);return '<section class="mcq-flag-row"><p dir="auto">'+escape(q?preview(plainText(q.q).replace(/<[^>]*>/g,' ').replace(/\s+/g,' ').trim()):id)+'</p><p class="meta">'+escape(q?sourceLabel(q):'Unavailable question')+' \u00b7 '+new Intl.DateTimeFormat('en-GB',{timeZone:'Asia/Jerusalem',dateStyle:'short'}).format(r.at)+'</p><a href="?chapter=bank&amp;q='+id+'">Open</a> <button data-bad="'+id+'">Unflag</button></section>';}).join('')+badStatus();}catch{return '<h2>Bad question</h2><p>unavailable</p>';}}
     function stateFor(q){const saved=reviewMode?(inReviewBatch(q)?(reviewBatch?.answers[q.id]||empty()):todayMode?(todayNewAnswers.get(q.id)||empty()):empty()):mockMode?(paper.answers[paperId(q)]||empty()):freshSitting()||retakes.has(q.id)?(retryAnswers.get(q.id)||empty()):(answers.get(q.id)||empty());return HazzardChanged.priorAnswer(q,saved);}
     function practiceMisses(list){
       let attempts;
@@ -857,7 +834,7 @@ window.HazzardMCQView = function({chapter,viewport,readerScroll,onShow,onNotes,o
     function visibleNow(includeHidden,includeAnswered){
       if(directoryRows)return directoryRows;
       const badFlags=badItems();
-      const allowed=q=>(!badFlags[currentId(q.id)]?.bad||hiddenTarget===q.id&&!savedOnly&&!savedView&&!flagsView&&!missedOnly&&!reviewMode&&!mockMode)&&(includeHidden||!standoutHidden(q.id));
+      const allowed=q=>(!badFlags[currentId(q.id)]?.bad||hiddenTarget===q.id&&!savedOnly&&!savedView&&!missedOnly&&!reviewMode&&!mockMode)&&(includeHidden||!standoutHidden(q.id));
       if(reviewMode){
         const byId=new Map(items.map(q=>[q.id,q]));
         const dueQs=(reviewBatch?.ids||[]).map(id=>byId.get(currentId(id))).filter(q=>q&&!q.retired&&!excluded(q.id)&&allowed(q));
@@ -883,7 +860,7 @@ window.HazzardMCQView = function({chapter,viewport,readerScroll,onShow,onNotes,o
       }
       // Everything the bank's filter, order and shuffle depend on. A tap that changes none of it reuses the list
       // instead of filtering and shuffling the whole bank again (about half a second a tap on a mid-range phone).
-      const stamp=JSON.stringify([includeHidden,includeAnswered,sitting,track,filter,year,level,topic,sessionTopics,sort,seed,preferredVariant,hiddenTarget,missedOnly,savedView,flagsView,quick,includeStandout,badFlags,[...dismissed]]);
+      const stamp=JSON.stringify([includeHidden,includeAnswered,sitting,track,filter,year,level,topic,sessionTopics,sort,seed,preferredVariant,hiddenTarget,missedOnly,savedView,quick,includeStandout,badFlags,[...dismissed]]);
       const parts=[items,items.length,quickIds,quickIds?.size,answeredIds,answeredIds.size,missedIds,missedIds?.size,lawIds,articleIds];
       const kept=bankLists.get(stamp),reuse=!!kept&&kept.parts.every((part,i)=>part===parts[i]);
       if(reuse&&!window.HazzardCheckLists)return kept.list;
@@ -918,7 +895,6 @@ window.HazzardMCQView = function({chapter,viewport,readerScroll,onShow,onNotes,o
       if(conceptsMode||conceptCardId)return 'Weak spots';
        if(todayMode)return overdueMode?'Overdue reviews':bonusMode?'Bonus practice':'Today';
       if(listTab||savedView)return 'Saved questions';
-      if(flagsView)return 'Questions I reported';
       if(missedOnly)return 'Missed questions';
        if(savedOnly)return 'Saved questions';
        if(weakTopic)return params.get('weakTopics')||'Weak spots practice';
@@ -932,9 +908,9 @@ window.HazzardMCQView = function({chapter,viewport,readerScroll,onShow,onNotes,o
       return reviewMode?'Review':'Questions';
     }
     const storageAlertHTML=()=>storageError?'<p role="alert">'+escape(storageError)+'</p>'+((pending.size||paperPending)?'<button type="button" data-mcq="save">Save again</button>':''):'';
-    const statusBanners=(reviewLink=true)=>(notice?'<p class="meta" role="status">'+escape(notice)+(reviewLink?' <a href="?chapter=bank#flags">Questions I reported</a>':'')+'</p>':'');
+    const statusBanners=()=>(notice?'<p class="meta" role="status">'+escape(notice)+'</p>':'');
      function header(list){
-       if(listTab||flagsView||conceptsMode||conceptCardId)return storageAlertHTML()+statusBanners(false);
+       if(listTab||conceptsMode||conceptCardId)return storageAlertHTML()+statusBanners();
         if(directoryRun)return storageAlertHTML();
       if(mockMode&&paper){
         if(paper.finished){
@@ -958,11 +934,10 @@ window.HazzardMCQView = function({chapter,viewport,readerScroll,onShow,onNotes,o
         const confirm=showTodayReset()&&todayResetConfirm
           ? '<div class="today-reset"><span id="today-reset-note">Draw a new set? Answers stay saved.</span> <button type="button" data-mcq="today-reset-confirm" aria-describedby="today-reset-note">Start again</button> <button type="button" data-mcq="today-reset-cancel">Cancel</button></div>' : '';
          return storageAlertHTML()+'<div class="review-session"><h1 class="practice-sr-title">'+collectionName()+'</h1>'+
-           (total?'<div class="review-progress"><progress max="'+total+'" value="'+done+'" aria-label="Questions answered"></progress><button type="button" class="question-counter" data-mcq="navigate" aria-label="'+questionListName(done,total)+'">'+HazzardIcon('list')+'<span>'+questionListLabel(done,total)+'</span></button>'+reset+'</div>':reset)+confirm+
-           (todayMode&&!bonusMode?HazzardMCQ.overdueLine(progress.overdue):'')+'</div>'+
-          statusBanners(false);
+           (total?'<div class="review-progress"><progress max="'+total+'" value="'+done+'" aria-label="Questions answered"></progress><button type="button" class="question-counter" data-mcq="navigate" aria-label="'+questionListName(done,total)+'">'+HazzardIcon('list')+'<span>'+questionListLabel(done,total)+'</span></button>'+reset+'</div>':reset)+confirm+'</div>'+
+          statusBanners();
       }
-      if((directoryPick||bankMode&&params.has('q'))&&!flagsView&&!savedView&&!missedOnly&&!specialScope()){
+      if((directoryPick||bankMode&&params.has('q'))&&!savedView&&!missedOnly&&!specialScope()){
         return storageAlertHTML()+(chapter==='law'?'<p class="meta mcq-law-note">Israeli law: past-exam items and Israeli-law practice are the target; Hazzard practice items use US law.</p>':'')+statusBanners();
       }
       if(bankMode||!mockMode)return storageAlertHTML()+statusBanners();
@@ -1179,7 +1154,7 @@ window.HazzardMCQView = function({chapter,viewport,readerScroll,onShow,onNotes,o
          return;
        }
       const list=listTab||conceptsMode||conceptCardId?[]:visible();position=Math.min(position,fixedPractice?list.length:Math.max(0,list.length-1));const q=list[position];
-      const searchable=listTab||conceptsMode||conceptCardId?false:savedView?Object.values(readSaved().questions).some(record=>record.saved):flagsView?flagCount()>0:!!list.length;
+      const searchable=listTab||conceptsMode||conceptCardId?false:savedView?Object.values(readSaved().questions).some(record=>record.saved):!!list.length;
         if(controller.active)onHeader?.(bankMode?collectionName():mockMode?(paper?.finished?(reviewingPaper?'Test answers':'Test result'):timedRun()?'Timed test':'Tutor test'):null,loaded&&!weakTopic&&!reviewMode&&!conceptsMode&&!conceptCardId&&!paper?.finished&&!timedRun()&&searchable);
       if(pausedTest){
         host.innerHTML=HazzardStorage.recoveryHTML()+'<div class="mcq-page"><div class="timed-paused" role="status"><h1>Test paused</h1>'+
@@ -1209,7 +1184,7 @@ window.HazzardMCQView = function({chapter,viewport,readerScroll,onShow,onNotes,o
           .catch(error=>{if(turn===bodyTurn&&!lifetime.signal.aborted)content.innerHTML='<p role="alert">'+escape(HazzardHealth.plain(error,'Weak concepts could not be loaded. Reconnect and try again.'))+'</p><button type="button" data-mcq="retry-body">Try again</button>';});
         return;
       }
-      if(bankMode&&!reviewMode&&(listTab||savedView||flagsView)&&!bankStemsLoaded){
+      if(bankMode&&!reviewMode&&(listTab||savedView)&&!bankStemsLoaded){
         syncCompanionMetadata(null);
         content.innerHTML='<p role="status">Loading saved question text…</p>';
         HazzardQuestionData.catalog().then(catalog=>{
@@ -1226,7 +1201,6 @@ window.HazzardMCQView = function({chapter,viewport,readerScroll,onShow,onNotes,o
          content.innerHTML=savedList(rows);
          renderCollectionRows(content,rows);return;
        }
-      if(!reviewMode&&bankMode&&flagsView){syncCompanionMetadata(null);content.innerHTML=flagsList();return;}
       if(setAllAnswered){
         syncCompanionMetadata(null);
         const n=setPool.length.toLocaleString('en-GB');
@@ -1290,7 +1264,7 @@ window.HazzardMCQView = function({chapter,viewport,readerScroll,onShow,onNotes,o
         mountQuestionControls(host);
         return;
       }
-       if(!q){syncCompanionMetadata(null);const canClear=bankMode&&(filter!=='all'||topic!=='all'||year.length||level.length||quick!=='all'||missedOnly||savedOnly||sessionTopics||skipAnswered);content.innerHTML='<p>'+(answeredHidden()?'All matching questions are answered. Choose Sort by Source or Topic to see them.':missedOnly&&!flagsView&&!savedView&&filter==='all'&&topic==='all'&&!year.length&&!level.length?'Nothing missed yet. Questions you answer wrong collect here.':savedOnly&&!savedCount()?'Nothing saved yet. Questions you save collect here.':'No questions match these filters.')+'</p>'+(canClear?'<button type="button" data-mcq="clear-filters">Clear filters</button>':'');return;}
+       if(!q){syncCompanionMetadata(null);const canClear=bankMode&&(filter!=='all'||topic!=='all'||year.length||level.length||quick!=='all'||missedOnly||savedOnly||sessionTopics||skipAnswered);content.innerHTML='<p>'+(answeredHidden()?'All matching questions are answered. Choose Sort by Source or Topic to see them.':missedOnly&&!savedView&&filter==='all'&&topic==='all'&&!year.length&&!level.length?'Nothing missed yet. Questions you answer wrong collect here.':savedOnly&&!savedCount()?'Nothing saved yet. Questions you save collect here.':'No questions match these filters.')+'</p>'+(canClear?'<button type="button" data-mcq="clear-filters">Clear filters</button>':'');return;}
       if(mockMode&&paper.finished&&!reviewingPaper){syncCompanionMetadata(null);content.innerHTML=score(list);return;}
       pinnedQuestionId=q.id;
       if(!HazzardQuestionData.ready(q)){
@@ -1678,11 +1652,11 @@ window.HazzardMCQView = function({chapter,viewport,readerScroll,onShow,onNotes,o
         }
         const sameTarget=target&&validView(view)&&currentId(view.id)===currentId(target);
         const restored=!specialScope()&&!freshCollection&&!explicitMissed&&(!target||sameTarget)&&restoreView(view);
-        if(freshCollection){filter=['past','practice','all','law','articles','drill'].includes(initialSource)?initialSource:'all';topic='all';sessionTopics=null;year=[];level=[];missedOnly=flagsView=savedView=savedOnly=false;missedIds=null;position=0;}
-        if(explicitMissed){track=dependencies.activeTrack='both';filter=topic='all';sessionTopics=null;year=[];level=[];missedOnly=true;flagsView=savedView=savedOnly=false;missedIds=null;position=0;}
-        if(savedOnly){track=dependencies.activeTrack='both';filter=topic='all';sessionTopics=null;year=[];level=[];quick='all';quickIds=null;sort='source';missedOnly=flagsView=savedView=false;position=0;}
-        if(sitting){if(!items.some(q=>q.kind==='past'&&q.t===sitting))throw Error('That sitting is unavailable.');filter='past';track=dependencies.activeTrack=sitting.endsWith('-Basic')?'Basic':'Subspec';year=[];level=[];topic='all';sessionTopics=null;sort='source';missedOnly=flagsView=savedView=savedOnly=false;}
-         if(sessionIds!==null){track=dependencies.activeTrack='both';filter=topic='all';sessionTopics=null;year=[];level=[];sort='source';missedOnly=flagsView=savedView=savedOnly=false;}
+        if(freshCollection){filter=['past','practice','all','law','articles','drill'].includes(initialSource)?initialSource:'all';topic='all';sessionTopics=null;year=[];level=[];missedOnly=savedView=savedOnly=false;missedIds=null;position=0;}
+        if(explicitMissed){track=dependencies.activeTrack='both';filter=topic='all';sessionTopics=null;year=[];level=[];missedOnly=true;savedView=savedOnly=false;missedIds=null;position=0;}
+        if(savedOnly){track=dependencies.activeTrack='both';filter=topic='all';sessionTopics=null;year=[];level=[];quick='all';quickIds=null;sort='source';missedOnly=savedView=false;position=0;}
+        if(sitting){if(!items.some(q=>q.kind==='past'&&q.t===sitting))throw Error('That sitting is unavailable.');filter='past';track=dependencies.activeTrack=sitting.endsWith('-Basic')?'Basic':'Subspec';year=[];level=[];topic='all';sessionTopics=null;sort='source';missedOnly=savedView=savedOnly=false;}
+         if(sessionIds!==null){track=dependencies.activeTrack='both';filter=topic='all';sessionTopics=null;year=[];level=[];sort='source';missedOnly=savedView=savedOnly=false;}
          if(weakTopic){
            weakSession=HazzardMistakeCards.weakSession(params,sessionIds);
            if(!weakSession||params.has('weakRun')&&params.get('weakRun')!==weakSession.token){
@@ -1699,7 +1673,7 @@ window.HazzardMCQView = function({chapter,viewport,readerScroll,onShow,onNotes,o
          }
         rebuildQuick();
         if(!restored)rebuildAnswered();
-        if(bankMode&&!location.hash&&new URL(location.href).searchParams.get('practiceResume')==='1'){flagsView=savedView=savedOnly=missedOnly=false;if(!resumePlace){rebuildAnswered();answeredIds.delete(currentId(view?.id));const n=visible().findIndex(q=>q.id===view?.id);position=Math.max(0,n);}}
+        if(bankMode&&!location.hash&&new URL(location.href).searchParams.get('practiceResume')==='1'){savedView=savedOnly=missedOnly=false;if(!resumePlace){rebuildAnswered();answeredIds.delete(currentId(view?.id));const n=visible().findIndex(q=>q.id===view?.id);position=Math.max(0,n);}}
         const savedDrillState=savedOnly?history.state?.savedDrill:null;
         if(savedOnly){
           for(const [id,a] of savedDrillState?.retryAnswers||[])retryAnswers.set(currentId(id),a);
@@ -1902,18 +1876,17 @@ window.HazzardMCQView = function({chapter,viewport,readerScroll,onShow,onNotes,o
         return;
       }
       restoredViewUnchanged=false;
-      if(['flags','questions','saved','practice-saved','missed','reshuffle','next','prev','next-unanswered','notes'].includes(action)||button.dataset.savedTopic!==undefined){pinnedQuestionId=null;flushErrorRule();hiddenTarget=null;}
+      if(['questions','saved','practice-saved','missed','reshuffle','next','prev','next-unanswered','notes'].includes(action)||button.dataset.savedTopic!==undefined){pinnedQuestionId=null;flushErrorRule();hiddenTarget=null;}
       if(!button.hasAttribute('data-revision')&&button.dataset.option===undefined&&button.dataset.cross===undefined&&button.dataset.image===undefined&&!['undo','save'].includes(action))lastAnswer=null;
       if(action==='missed-filters'){bankFiltersOpen=!bankFiltersOpen;render();host.querySelector('[data-mcq="missed-filters"]')?.focus({preventScroll:true});return;}
       if(action==='clear-filters'){pinnedQuestionId=null;flushErrorRule();filter='all';topic='all';year=[];level=[];quick='all';quickIds=null;missedOnly=false;missedIds=null;savedOnly=false;sessionTopics=null;skipAnswered=false;position=0;rebuildAnswered();const url=new URL(location.href);url.hash='';for(const k of ['source','focus','quick','saved','q'])url.searchParams.delete(k);history.replaceState(history.state,'',url);render();saveView();host.scrollTop=0;return;}
       if(action==='notes'){controller.notes();return;}if(action==='retry-body'){render();return;}
       if(action==='retry-finish'){finishTimed();return;}if(action==='load'){load();return;}if(action==='save'){save();render();return;}
       if(action==='saved'){HazzardRouter.go('?chapter=bank#saved');return;}
-      if(['flags','questions'].includes(action)){flagsView=action==='flags';savedView=action==='saved';missedOnly=false;if(action==='questions'){savedOnly=false;rebuildAnswered();}const url=new URL(location.href);url.hash=savedView?'saved':flagsView?'flags':'';url.searchParams.delete('q');url.searchParams.delete('saved');history.replaceState(history.state,'',url);render();host.scrollTop=0;return;}
+      if(action==='questions'){savedView=missedOnly=savedOnly=false;rebuildAnswered();const url=new URL(location.href);url.hash='';url.searchParams.delete('q');url.searchParams.delete('saved');history.replaceState(history.state,'',url);render();host.scrollTop=0;return;}
       if(action==='practice-saved'&&listTab){HazzardRouter.go('?chapter=bank&saved=1');return;}
-      if(action==='practice-saved'){savedOnly=true;savedView=flagsView=missedOnly=false;track=dependencies.activeTrack='both';filter=topic='all';sessionTopics=null;year=[];level=[];quick='all';quickIds=null;sort='source';position=0;const url=new URL(location.href);url.hash='';url.searchParams.delete('q');url.searchParams.set('saved','1');history.replaceState(history.state,'',url);render();host.scrollTop=0;return;}
-      if(button.dataset.savedTopic!==undefined){listTab='';savedOnly=savedView=flagsView=missedOnly=false;filter='all';sessionTopics=null;topic=[button.dataset.savedTopic];year=[];level=[];position=0;rebuildAnswered();const url=new URL(location.href);url.hash='';url.searchParams.delete('saved');url.searchParams.delete('q');history.replaceState(history.state,'',url);render();host.scrollTop=0;return;}
-      if(button.dataset.unflagAnswer){changeAnswerFlag(button.dataset.unflagAnswer,Number(button.dataset.flagAt));return;}
+      if(action==='practice-saved'){savedOnly=true;savedView=missedOnly=false;track=dependencies.activeTrack='both';filter=topic='all';sessionTopics=null;year=[];level=[];quick='all';quickIds=null;sort='source';position=0;const url=new URL(location.href);url.hash='';url.searchParams.delete('q');url.searchParams.set('saved','1');history.replaceState(history.state,'',url);render();host.scrollTop=0;return;}
+      if(button.dataset.savedTopic!==undefined){listTab='';savedOnly=savedView=missedOnly=false;filter='all';sessionTopics=null;topic=[button.dataset.savedTopic];year=[];level=[];position=0;rebuildAnswered();const url=new URL(location.href);url.hash='';url.searchParams.delete('saved');url.searchParams.delete('q');history.replaceState(history.state,'',url);render();host.scrollTop=0;return;}
       if(action==='reshuffle'){preferredVariant=null;seed=newSeed(seed);rebuildAnswered();position=0;render();host.scrollTop=0;host.querySelector('[data-mcq="reshuffle"]')?.focus({preventScroll:true});return;}
       if(action==='missed'){missedOnly=!missedOnly;if(missedOnly)crossed.clear();missedIds=null;retryAnswers.clear();if(!missedOnly)rebuildAnswered();position=0;render();host.querySelector('[data-mcq="missed"]')?.focus({preventScroll:true});return;}
       if(button.dataset.source==='practice'&&mockMode){changeSetting('generatedSelected',!generatedSelected);return;}
