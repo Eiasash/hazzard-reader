@@ -168,7 +168,6 @@ button.tip:active{background:var(--tint)}
 #panel [data-pane="practice"] .practice-due{min-block-size:36px!important;padding:5px 12px}
 #panel [data-pane="practice"] .practice-due:not([data-review-link]){background:var(--surface);color:var(--ink);border:1px solid var(--rule)}
 #panel [data-pane="practice"] .practice-due:not([data-review-link]) :is(span,[data-flash-due]){color:var(--accent)}
-#panel [data-pane="practice"] .practice-due+.practice-due{margin-block-start:4px}
 #panel [data-pane="practice"] .practice-due strong{font:600 var(--type-body)/1.3 var(--ui)}
 #panel [data-pane="practice"] .practice-due :is([data-practice-due],[data-flash-due]){font:400 var(--chrome)/1.3 var(--ui)}
 #panel [data-pane="practice"] .practice-due strong>.ic{margin-inline-end:8px;color:var(--muted)}
