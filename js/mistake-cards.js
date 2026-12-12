@@ -138,10 +138,13 @@ window.HazzardMistakeCards = (() => {
         const items=rows.map(topic=>{
           const key=scope(topic),pending=sessions[key]?.ids.length&&!sessions[key].finished?sessions[key].ids:null;
           const ids=pending||topic.missed;
-          const note=topic.missed.length?topic.missed.length+' missed':'no misses left';
+          const parts=[topic.misses.length?topic.misses.length+' missed':'',topic.saved.length?topic.saved.length+' saved':''].filter(Boolean);
+          const note=parts.length?parts.join(' · '):'no misses left';
           const href=ids.length?practice(topic,key,ids):HazzardMCQ.setURL(topic.ids,topic.name);
-          const cards=concepts(topic.missed);
+          const cards=concepts(topic.misses);
+          const summary=topic.saved.length&&HazzardStats.summaryURL(topic);
           return '<div class="weak-topic">'+HazzardStats.topicRow(topic,href,note)+
+            (summary?'<a class="weak-summary" href="'+escape(summary)+'">Read the summary</a>':'')+
             (cards.length?'<details class="weak-concepts" data-weak-topic="'+escape(topic.id)+'"'+(opened.has(topic.id)?' open':'')+'><summary>Concept cards · '+cards.length+'</summary><ul class="directory-list">'+
               cards.map(({card,ids})=>'<li class="question-list-entry"><a class="directory-question" href="?chapter=bank&amp;concept='+encodeURIComponent(card.id)+'"><bdi dir="auto" lang="'+escape(card.lang)+'">'+escape(card.title)+'</bdi><small>'+ids.size+' missed</small></a></li>').join('')+'</ul></details>':'')+'</div>';
         });
