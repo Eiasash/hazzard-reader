@@ -419,7 +419,7 @@ window.HazzardMCQView = function({chapter,viewport,readerScroll,onShow,onNotes,o
       const parsedChapters=(parsed?.ranges||[]).map(r=>r.chapter).filter(Boolean);
       const studyCandidates=q.requiredCard?[]:[readChapter,q.chapter,...assigned,...parsedChapters].filter(c=>/^\d+$/.test(String(c))&&evidence.study[c]);
       let studyHref=HazzardEvidence.summaryTarget(q,{chapters:studyCandidates,readPage,pages:[...new Set([...(readPage?[readPage]:[]),...(parsed?.pageSet||[])])],
-        objects:(parsed?.objects||[]).map(o=>o.key),passages:evidence.studyPassages||{},harrison:harrisonSummaries});
+        passages:evidence.studyPassages||{},harrison:harrisonSummaries});
       let studyLabel=studyHref.includes('#study-target')?'Summary passage':'Chapter summary';
       if(!readHref&&(q.chapter==='law'||lawIds.has(q.id))){
         readHref='?chapter=law&examBack=1';refLinkHref=readHref;readLabel='Open law text';
