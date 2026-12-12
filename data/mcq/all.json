@@ -22487,19 +22487,19 @@
     "id": "mcq-5532092db0b792ed3225a956",
     "sourceIndex": 365,
     "kind": "practice",
-    "q": "A physician assesses a 78-year-old man with mild dementia for capacity to decide about surgery. Which is not one of the patient's abilities required for a capable decision?",
+    "q": "A physician assesses whether a 78-year-old man with mild dementia can decide about surgery. Which is not one of the abilities required?",
     "o": [
-      "Understanding the medical information provided",
-      "Appreciating the decision's personal consequences",
-      "Obtaining family agreement to the treatment",
-      "Expressing a choice about the proposed treatment"
+      "Understanding the information given",
+      "Appreciating the personal consequences",
+      "Securing family agreement",
+      "Expressing a choice"
     ],
     "c": 2,
     "accepted": [
       2
     ],
     "t": "Hazzard",
-    "explanation": "**Decisional capacity belongs solely to the patient and never requires family agreement.** Capacity for a specific medical choice requires understanding, appreciation, reasoning, and expressing a choice. Mild dementia alone does not eliminate capacity, and capable patients may refuse advice that relatives endorse.\n\n**A. Understanding medical information.** Understanding disclosed facts about the condition, surgery, and alternatives is required for capacity.\n**B. Appreciating personal consequences.** Appreciating how surgical risks and outcomes apply personally is required for capacity.\n**C. Obtaining family agreement.** Family consensus is never required for a capable patient to consent or refuse (p. 152).\n**D. Expressing a treatment choice.** Communicating a clear choice is one of the four core capacity abilities.\n\nTrap: Mild dementia or family disagreement alone never invalidates a patient's decision-making capacity.",
+    "explanation": "**A capable decision has four elements: understanding, appreciation, reasoning and expressing a choice.** Agreement from family is not one of them.\n\n**A. Understanding.** This is required.\n**B. Appreciation.** This is required.\n**C. Family agreement.** This is not required.\n**D. Choice.** This is required.\n\nReference · Hazzard 8e, Ch. 10, p. 152, Table 10-1.",
     "ref": "Hazzard Ch 10 — ASSESSMENT OF DECISIONAL CAPACITY AND COMPETENCIES",
     "images": [],
     "topic": 29,
@@ -22508,46 +22508,46 @@
     "chapterTitle": "Assessment of Decisional Capacity and Competencies",
     "sourceType": "Hazzard practice",
     "sourceChecked": {
-      "release": "v435",
-      "route": "section-I-recheck",
-      "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed.",
+      "release": "v671",
+      "route": "fix70a-book-check",
+      "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 10",
       "locator": "p. 152",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-02"
+      "changedAt": "2026-12-12T22:40:00+02:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Understanding medical information.** Understanding disclosed facts about the condition, surgery, and alternatives is required for capacity."
+          "body": ". Understanding.** This is required."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Appreciating personal consequences.** Appreciating how surgical risks and outcomes apply personally is required for capacity."
+          "body": ". Appreciation.** This is required."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Obtaining family agreement.** Family consensus is never required for a capable patient to consent or refuse (p. 152)."
+          "body": ". Family agreement.** This is not required."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Expressing a treatment choice.** Communicating a clear choice is one of the four core capacity abilities."
+          "body": ". Choice.** This is required."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Decisional capacity belongs solely to the patient and never requires family agreement.** Capacity for a specific medical choice requires understanding, appreciation, reasoning, and expressing a choice. Mild dementia alone does not eliminate capacity, and capable patients may refuse advice that relatives endorse.\n"
+        "text": "**A capable decision has four elements: understanding, appreciation, reasoning and expressing a choice.** Agreement from family is not one of them.\n"
       },
       {
         "options": [
@@ -22570,9 +22570,10 @@
         ]
       },
       {
-        "text": "\nTrap: Mild dementia or family disagreement alone never invalidates a patient's decision-making capacity."
+        "text": "\nReference · Hazzard 8e, Ch. 10, p. 152, Table 10-1."
       }
-    ]
+    ],
+    "content_changed": true
   },
   {
     "id": "mcq-297de37cd362f188128ff70f",
@@ -22856,19 +22857,19 @@
     "id": "mcq-df7971704247f167ddb8fe7d",
     "sourceIndex": 369,
     "kind": "practice",
-    "q": "An 81-year-old hospitalized woman with mild dementia is recommended to undergo cholecystectomy. Who is primarily responsible for evaluating her decisional capacity for this surgery?",
+    "q": "An 81-year-old woman in hospital with mild dementia is advised to have a cholecystectomy. Who assesses her capacity for this decision?",
     "o": [
-      "A probate judge, because medical capacity is always a formal legal ruling",
-      "The treating clinician, by interviewing the patient about the proposed surgery",
-      "A psychiatrist, because any cognitive impairment mandates specialist evaluation",
-      "A hospital ethics committee, because capacity determinations require panel review"
+      "A probate judge, since capacity is a legal ruling",
+      "The treating clinician, by interviewing her",
+      "A psychiatrist, since any impairment needs a specialist",
+      "An ethics committee, since capacity needs panel review"
     ],
     "c": 1,
     "accepted": [
       1
     ],
     "t": "Hazzard",
-    "explanation": "**The treating clinician is primarily responsible for evaluating decision-making capacity for routine medical interventions.** Bedside capacity assessment is a task-specific clinical judgment rather than a formal judicial competence ruling. Mild dementia alone does not mandate specialist referral or panel review before routine surgical consent.\n\n**A. A probate judge.** Probate courts rule on legal competence and guardianship, not routine surgical consent.\n**B. The treating clinician.** The treating clinician best knows surgical risks and directly evaluates patient decision-making abilities (pp. 151–154).\n**C. A psychiatrist.** Mild dementia alone does not require mandatory psychiatric consultation for surgical consent.\n**D. A hospital ethics committee.** Ethics committees advise on moral conflicts rather than routine clinical capacity evaluations.\n\nTrap: Mild dementia never automatically requires a psychiatrist or judge for routine surgical consent.",
+    "explanation": "**The need for a medical decision often prompts the first capacity assessment, and a thoughtful interview by the clinician, with a written description of what the patient cannot do, is usually sufficient.** Competence, by contrast, is a court's determination.\n\n**A. Judge.** Courts decide legal competence, not each medical decision.\n**B. Treating clinician.** This is who assesses it.\n**C. Psychiatrist.** A specialist is not required in most cases.\n**D. Ethics committee.** A panel is not required.\n\nReference · Hazzard 8e, Ch. 10, pp. 152–154.",
     "ref": "Hazzard Ch 10 — ASSESSMENT OF DECISIONAL CAPACITY AND COMPETENCIES",
     "images": [],
     "topic": 29,
@@ -22877,46 +22878,46 @@
     "chapterTitle": "Assessment of Decisional Capacity and Competencies",
     "sourceType": "Hazzard practice",
     "sourceChecked": {
-      "release": "v367",
-      "route": "full-treatment-r3",
-      "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed.",
-      "locator": "pp. 151–154",
+      "release": "v671",
+      "route": "fix70a-book-check",
+      "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 10",
+      "locator": "p. 154",
       "outcome": "VERIFIED",
-      "changedAt": "2026-11-30T03:30:00+00:00"
+      "changedAt": "2026-12-12T22:40:00+02:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". A probate judge.** Probate courts rule on legal competence and guardianship, not routine surgical consent."
+          "body": ". Judge.** Courts decide legal competence, not each medical decision."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". The treating clinician.** The treating clinician best knows surgical risks and directly evaluates patient decision-making abilities (pp. 151–154)."
+          "body": ". Treating clinician.** This is who assesses it."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". A psychiatrist.** Mild dementia alone does not require mandatory psychiatric consultation for surgical consent."
+          "body": ". Psychiatrist.** A specialist is not required in most cases."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". A hospital ethics committee.** Ethics committees advise on moral conflicts rather than routine clinical capacity evaluations."
+          "body": ". Ethics committee.** A panel is not required."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**The treating clinician is primarily responsible for evaluating decision-making capacity for routine medical interventions.** Bedside capacity assessment is a task-specific clinical judgment rather than a formal judicial competence ruling. Mild dementia alone does not mandate specialist referral or panel review before routine surgical consent.\n"
+        "text": "**The need for a medical decision often prompts the first capacity assessment, and a thoughtful interview by the clinician, with a written description of what the patient cannot do, is usually sufficient.** Competence, by contrast, is a court's determination.\n"
       },
       {
         "options": [
@@ -22939,7 +22940,7 @@
         ]
       },
       {
-        "text": "\nTrap: Mild dementia never automatically requires a psychiatrist or judge for routine surgical consent."
+        "text": "\nReference · Hazzard 8e, Ch. 10, pp. 152–154."
       }
     ],
     "content_changed": true
@@ -32151,19 +32152,19 @@
     "id": "mcq-80336caa7072f6b06f3f05d4",
     "sourceIndex": 494,
     "kind": "practice",
-    "q": "An 82-year-old woman is considering consent for joint replacement. Which is not one of the four elements of clinical decision-making capacity described in Hazzard?",
+    "q": "An 82-year-old woman is deciding about joint replacement. Which is not an element of decision-making capacity?",
     "o": [
-      "Understanding the relevant information about the proposed treatment",
-      "Appreciating how the treatment information applies to her situation",
-      "Making a choice the physician considers rational",
-      "Communicating a clear choice about the proposed treatment"
+      "Understanding the relevant information",
+      "Appreciating how it applies to her",
+      "Choosing what the physician calls rational",
+      "Communicating a clear choice about treatment"
     ],
     "c": 2,
     "accepted": [
       2
     ],
     "t": "Hazzard",
-    "explanation": "**Capacity evaluates the patient's reasoning process rather than physician agreement with the choice.** The four core abilities are understanding, appreciation, reasoning within personal values, and expressing a choice. Capable patients may decline recommended surgery when their priorities differ from clinical advice.\n\n**A. Understanding treatment information.** Understanding key facts about joint replacement, alternatives, and outcomes is required for capacity.\n**B. Appreciating personal application.** Appreciating how surgical risks and recovery affect her own mobility is required.\n**C. Physician-approved rational choice.** Capacity never requires making a choice that clinicians or society judge rational (p. 152). Reasoning is intact when options reflect personal values without delusion or incoherence.\n**D. Communicating a clear choice.** Communicating a stable treatment preference is one of the four capacity elements.\n\nTrap: Clinicians often mistake an unwise treatment refusal for impaired decision-making capacity.",
+    "explanation": "**The elements are understanding, appreciation, reasoning within one's own frame of reference, and expressing a choice; a decision that seems irrational does not remove the right to self-determination.**\n\n**A. Understanding.** This is an element.\n**B. Appreciation.** This is an element.\n**C. Physician's rationality.** Reasoning is judged within her own values.\n**D. Choice.** This is an element.\n\nReference · Hazzard 8e, Ch. 10, p. 152.",
     "ref": "Hazzard Ch 10 — ASSESSMENT OF DECISIONAL CAPACITY AND COMPETENCIES",
     "images": [],
     "topic": 29,
@@ -32172,46 +32173,46 @@
     "chapterTitle": "Assessment of Decisional Capacity and Competencies",
     "sourceType": "Hazzard practice",
     "sourceChecked": {
-      "release": "v435",
-      "route": "section-I-recheck",
-      "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed.",
+      "release": "v671",
+      "route": "fix70a-book-check",
+      "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 10",
       "locator": "p. 152",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-02"
+      "changedAt": "2026-12-12T22:40:00+02:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Understanding treatment information.** Understanding key facts about joint replacement, alternatives, and outcomes is required for capacity."
+          "body": ". Understanding.** This is an element."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Appreciating personal application.** Appreciating how surgical risks and recovery affect her own mobility is required."
+          "body": ". Appreciation.** This is an element."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Physician-approved rational choice.** Capacity never requires making a choice that clinicians or society judge rational (p. 152). Reasoning is intact when options reflect personal values without delusion or incoherence."
+          "body": ". Physician's rationality.** Reasoning is judged within her own values."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Communicating a clear choice.** Communicating a stable treatment preference is one of the four capacity elements."
+          "body": ". Choice.** This is an element."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Capacity evaluates the patient's reasoning process rather than physician agreement with the choice.** The four core abilities are understanding, appreciation, reasoning within personal values, and expressing a choice. Capable patients may decline recommended surgery when their priorities differ from clinical advice.\n"
+        "text": "**The elements are understanding, appreciation, reasoning within one's own frame of reference, and expressing a choice; a decision that seems irrational does not remove the right to self-determination.**\n"
       },
       {
         "options": [
@@ -32234,9 +32235,10 @@
         ]
       },
       {
-        "text": "\nTrap: Clinicians often mistake an unwise treatment refusal for impaired decision-making capacity."
+        "text": "\nReference · Hazzard 8e, Ch. 10, p. 152."
       }
-    ]
+    ],
+    "content_changed": true
   },
   {
     "id": "mcq-9ed22b7ade1cc183850a9d59",
@@ -32615,19 +32617,19 @@
     "id": "mcq-66840041ca1251fd06ed0353",
     "sourceIndex": 499,
     "kind": "practice",
-    "q": "An 82-year-old woman reports difficulty swallowing two days after an acute ischemic stroke. Which step should initiate the focused swallowing evaluation?",
+    "q": "An 82-year-old woman has trouble swallowing 2 days after an ischemic stroke. What should begin the focused swallowing evaluation?",
     "o": [
-      "Insert a nasogastric feeding tube for temporary nutrition",
-      "Perform a noninstrumental bedside clinical evaluation",
-      "Observe tolerance of a regular diet during usual meals",
-      "Proceed directly to an oropharyngeal videofluoroscopic study"
+      "A nasogastric tube for temporary feeding",
+      "A noninstrumental bedside clinical evaluation",
+      "A trial of a regular diet at usual meals",
+      "Videofluoroscopy as the first step"
     ],
     "c": 1,
     "accepted": [
       1
     ],
     "t": "Hazzard",
-    "explanation": "**Focused post-stroke dysphagia evaluation begins with a noninstrumental bedside clinical examination.** Speech-language pathologists assess history, voice, oropharyngeal sensorimotor function, and graded trial swallows at the bedside. Instrumental imaging follows when bedside findings suggest pharyngeal dysphagia or silent aspiration.\n\n**A. Temporary nasogastric tube placement.** Nasogastric tube insertion is a later management intervention rather than an initial assessment.\n**B. Noninstrumental bedside clinical evaluation.** Bedside evaluation systematically screens history, voice, oral motor control, and trial swallows (pp. 447–448).\n**C. Full regular meal observation.** Offering a full regular diet risks large-bolus aspiration before airway protection is tested.\n**D. Direct videofluoroscopic swallow study.** Videofluoroscopy follows clinical bedside screening rather than replacing the initial assessment. Bedside testing determines whether instrumental imaging is indicated and which textures to test.\n\nTrap: Skipping bedside screening risks unsafe regular meals or premature instrumental testing.",
+    "explanation": "**Swallowing assessment is usually two-part: first a clinical (bedside) noninstrumental evaluation covering history, voice, oral sensorimotor function and trial swallows, often followed by an instrumental study.**\n\n**A. Nasogastric tube.** Feeding decisions follow assessment.\n**B. Bedside evaluation.** This is the first part.\n**C. Regular diet.** This risks aspiration before assessment.\n**D. Videofluoroscopy first.** The instrumental study usually follows the bedside evaluation.\n\nReference · Hazzard 8e, Ch. 31, pp. 447–448.",
     "ref": "Hazzard Ch 31 — DISORDERS OF SWALLOWING",
     "images": [],
     "topic": 42,
@@ -32636,46 +32638,46 @@
     "chapterTitle": "DISORDERS OF SWALLOWING",
     "sourceType": "Hazzard practice",
     "sourceChecked": {
-      "release": "v367",
-      "route": "full-treatment-r3",
-      "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed.",
-      "locator": "pp. 447–448",
+      "release": "v671",
+      "route": "fix70a-book-check",
+      "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 31",
+      "locator": "p. 448",
       "outcome": "VERIFIED",
-      "changedAt": "2026-11-30T03:30:00+00:00"
+      "changedAt": "2026-12-12T22:40:00+02:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Temporary nasogastric tube placement.** Nasogastric tube insertion is a later management intervention rather than an initial assessment."
+          "body": ". Nasogastric tube.** Feeding decisions follow assessment."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Noninstrumental bedside clinical evaluation.** Bedside evaluation systematically screens history, voice, oral motor control, and trial swallows (pp. 447–448)."
+          "body": ". Bedside evaluation.** This is the first part."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Full regular meal observation.** Offering a full regular diet risks large-bolus aspiration before airway protection is tested."
+          "body": ". Regular diet.** This risks aspiration before assessment."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Direct videofluoroscopic swallow study.** Videofluoroscopy follows clinical bedside screening rather than replacing the initial assessment. Bedside testing determines whether instrumental imaging is indicated and which textures to test."
+          "body": ". Videofluoroscopy first.** The instrumental study usually follows the bedside evaluation."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Focused post-stroke dysphagia evaluation begins with a noninstrumental bedside clinical examination.** Speech-language pathologists assess history, voice, oropharyngeal sensorimotor function, and graded trial swallows at the bedside. Instrumental imaging follows when bedside findings suggest pharyngeal dysphagia or silent aspiration.\n"
+        "text": "**Swallowing assessment is usually two-part: first a clinical (bedside) noninstrumental evaluation covering history, voice, oral sensorimotor function and trial swallows, often followed by an instrumental study.**\n"
       },
       {
         "options": [
@@ -32698,7 +32700,7 @@
         ]
       },
       {
-        "text": "\nTrap: Skipping bedside screening risks unsafe regular meals or premature instrumental testing."
+        "text": "\nReference · Hazzard 8e, Ch. 31, pp. 447–448."
       }
     ],
     "content_changed": true
@@ -70133,19 +70135,19 @@
     "id": "mcq-ceb8b3e359edc561601ffe05",
     "sourceIndex": 906,
     "kind": "practice",
-    "q": "An 84-year-old man with mild cognitive impairment, MMSE 23, and heart failure attends after his wife’s sudden death from stroke. He says he does not want to end up connected to machines. His daughter interrupts and says he does not know what he is saying and should receive every treatment. He has no written advance directive and his creatinine clearance is 42 mL/min. Which step is appropriate before transferring decisions to his daughter or writing a treatment-limitation order?",
+    "q": "An 84-year-old man with mild cognitive impairment (MMSE 23) and heart failure, recently widowed, says he does not want to end up on machines. His daughter says he does not know what he is saying and wants full treatment. What comes before transferring decisions or writing a limitation order?",
     "o": [
-      "Adopt his daughter’s full-treatment plan because he is acutely bereaved",
-      "Assess his capacity for the specific medical decisions being discussed",
-      "Transfer decision-making authority to his daughter based on the MMSE score",
-      "Write a do-not-resuscitate order based on his statement about machines"
+      "Adopt the daughter's plan because he is bereaved",
+      "Assess his capacity for the specific decisions",
+      "Transfer authority to his daughter based on the MMSE",
+      "Write a DNR order from his remark about machines"
     ],
     "c": 1,
     "accepted": [
       1
     ],
     "t": "Hazzard",
-    "explanation": "**Clinicians must directly assess task-specific capacity before transferring authority or limiting life-sustaining treatment.** Mild cognitive impairment, intermediate MMSE scores of 20 to 24, and acute grief do not establish incapacity. Exploring his bereavement and clarifying what he means by avoiding machines must precede any treatment order.\n\n**A. Adopt daughter's full-treatment plan.** Acute bereavement warrants empathic support, but grief alone never transfers decision-making authority. Surrogate decisions apply only when a patient lacks capacity for urgent care.\n**B. Assess task-specific medical capacity.** A focused interview clarifies what avoiding machines means and tests decision-specific capacity (pp. 152–154).\n**C. Transfer authority via MMSE score.** No screening cutoff determines capacity, and an MMSE of 23 remains inconclusive.\n**D. Write DNR order from remark.** A vague remark about machines is not an informed refusal of resuscitation.\n\nTrap: Acute grief or a low-normal MMSE score never replaces direct task-specific capacity assessment.",
+    "explanation": "**Decisional incapacity is task-specific and may be time-limited, so capacity is assessed for the decision at hand; a formal test score is not needed, and a thoughtful interview usually suffices.**\n\n**A. Daughter's plan.** His own capacity must be assessed first.\n**B. Assess capacity.** This is the first step.\n**C. MMSE.** A score does not settle a specific decision.\n**D. DNR order.** A passing remark needs exploration first.\n\nReference · Hazzard 8e, Ch. 10, pp. 151, 154.",
     "ref": "Hazzard Ch 10 — ASSESSMENT OF DECISIONAL CAPACITY AND COMPETENCIES",
     "images": [],
     "topic": 29,
@@ -70154,46 +70156,46 @@
     "chapterTitle": "Assessment of Decisional Capacity and Competencies",
     "sourceType": "Hazzard practice",
     "sourceChecked": {
-      "release": "v367",
-      "route": "full-treatment-r3",
-      "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed.",
-      "locator": "pp. 152–154",
+      "release": "v671",
+      "route": "fix70a-book-check",
+      "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 10",
+      "locator": "p. 154",
       "outcome": "VERIFIED",
-      "changedAt": "2026-11-30T03:30:00+00:00"
+      "changedAt": "2026-12-12T22:40:00+02:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Adopt daughter's full-treatment plan.** Acute bereavement warrants empathic support, but grief alone never transfers decision-making authority. Surrogate decisions apply only when a patient lacks capacity for urgent care."
+          "body": ". Daughter's plan.** His own capacity must be assessed first."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Assess task-specific medical capacity.** A focused interview clarifies what avoiding machines means and tests decision-specific capacity (pp. 152–154)."
+          "body": ". Assess capacity.** This is the first step."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Transfer authority via MMSE score.** No screening cutoff determines capacity, and an MMSE of 23 remains inconclusive."
+          "body": ". MMSE.** A score does not settle a specific decision."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Write DNR order from remark.** A vague remark about machines is not an informed refusal of resuscitation."
+          "body": ". DNR order.** A passing remark needs exploration first."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Clinicians must directly assess task-specific capacity before transferring authority or limiting life-sustaining treatment.** Mild cognitive impairment, intermediate MMSE scores of 20 to 24, and acute grief do not establish incapacity. Exploring his bereavement and clarifying what he means by avoiding machines must precede any treatment order.\n"
+        "text": "**Decisional incapacity is task-specific and may be time-limited, so capacity is assessed for the decision at hand; a formal test score is not needed, and a thoughtful interview usually suffices.**\n"
       },
       {
         "options": [
@@ -70216,7 +70218,7 @@
         ]
       },
       {
-        "text": "\nTrap: Acute grief or a low-normal MMSE score never replaces direct task-specific capacity assessment."
+        "text": "\nReference · Hazzard 8e, Ch. 10, pp. 151, 154."
       }
     ],
     "content_changed": true
@@ -74351,19 +74353,19 @@
     "id": "mcq-84bc251181428aa940215436",
     "sourceIndex": 952,
     "kind": "practice",
-    "q": "An 84-year-old woman with mild dementia wishes to revise her will. She describes her assets and explains her rationale for changing the distribution, and a family member asks to remain present during the discussion. How should her testamentary capacity be assessed?",
+    "q": "An 84-year-old woman with mild dementia wants to revise her will. She describes her assets and explains her reasons, and a relative asks to stay in the room. How should her testamentary capacity be assessed?",
     "o": [
-      "Determine capacity from brief memory, orientation, and recall scores on screening",
-      "Assess her understanding, rationale, and voluntarism in a private interview",
-      "Require family agreement, heir approval, and caregiver support in a joint meeting",
-      "Infer incapacity from her dementia diagnosis, advanced age, and memory impairment"
+      "From brief memory and orientation scores on a screening test",
+      "Through her understanding, reasons and freedom from pressure",
+      "By requiring agreement from family and heirs",
+      "By inferring incapacity from her dementia and advanced age"
     ],
     "c": 1,
     "accepted": [
       1
     ],
     "t": "Hazzard",
-    "explanation": "**Testamentary capacity is task-specific and requires private evaluation of estate understanding, rationale, and voluntarism.** Patients with mild dementia can retain testamentary capacity even after losing daily financial management skills. Interviewing the patient without interested relatives present helps detect coercion or undue influence.\n\n**A. Brief cognitive screening scores.** Screening scores do not measure the specific criteria needed to revise a will. Capacity must be evaluated directly against the task rather than inferred from cutoffs.\n**B. Private task-specific capacity interview.** A private interview directly tests estate comprehension, distribution reasoning, and freedom from coercion (pp. 154–155).\n**C. Family approval in joint meeting.** A valid will reflects personal autonomy and never requires heir or caregiver approval.\n**D. Presumed incapacity from dementia.** Mild dementia, advanced age, and memory impairment do not abolish task-specific testamentary capacity.\n\nReference · Hazzard 8e, Ch 10, pp. 154–155.",
+    "explanation": "**The ability to make a will is often kept after other abilities are lost; remembering what one is doing with the estate and giving some logic for the choices usually suffices.** Asking why a decision is made helps reveal undue influence.\n\n**A. Screening scores.** Scores do not decide this task.\n**B. Understanding, reasons, influence.** This fits the assessment.\n**C. Family agreement.** Agreement is not part of capacity.\n**D. Dementia and age.** Testamentary capacity may persist.\n\nReference · Hazzard 8e, Ch. 10, pp. 154–155.",
     "ref": "Hazzard 8e, Ch 10, pp. 154–155",
     "images": [],
     "topic": 32,
@@ -74373,46 +74375,46 @@
     "sourceType": "Hazzard practice",
     "sourceOptionOrder": true,
     "sourceChecked": {
-      "release": "v558",
-      "route": "v556-h8-option-balance",
-      "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed.",
-      "locator": "pp. 152–155",
+      "release": "v671",
+      "route": "fix70a-book-check",
+      "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 10",
+      "locator": "pp. 154–155",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-09T01:00:00+02:00"
+      "changedAt": "2026-12-12T22:40:00+02:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Brief cognitive screening scores.** Screening scores do not measure the specific criteria needed to revise a will. Capacity must be evaluated directly against the task rather than inferred from cutoffs."
+          "body": ". Screening scores.** Scores do not decide this task."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Private task-specific capacity interview.** A private interview directly tests estate comprehension, distribution reasoning, and freedom from coercion (pp. 154–155)."
+          "body": ". Understanding, reasons, influence.** This fits the assessment."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Family approval in joint meeting.** A valid will reflects personal autonomy and never requires heir or caregiver approval."
+          "body": ". Family agreement.** Agreement is not part of capacity."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Presumed incapacity from dementia.** Mild dementia, advanced age, and memory impairment do not abolish task-specific testamentary capacity."
+          "body": ". Dementia and age.** Testamentary capacity may persist."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Testamentary capacity is task-specific and requires private evaluation of estate understanding, rationale, and voluntarism.** Patients with mild dementia can retain testamentary capacity even after losing daily financial management skills. Interviewing the patient without interested relatives present helps detect coercion or undue influence.\n"
+        "text": "**The ability to make a will is often kept after other abilities are lost; remembering what one is doing with the estate and giving some logic for the choices usually suffices.** Asking why a decision is made helps reveal undue influence.\n"
       },
       {
         "options": [
@@ -74435,7 +74437,7 @@
         ]
       },
       {
-        "text": "\nReference · Hazzard 8e, Ch 10, pp. 154–155."
+        "text": "\nReference · Hazzard 8e, Ch. 10, pp. 154–155."
       }
     ],
     "content_changed": true
@@ -96531,19 +96533,19 @@
     "id": "mcq-100775ed9eb4405b96c26b09",
     "sourceIndex": 1194,
     "kind": "practice",
-    "q": "A 76-year-old woman with Parkinson disease is hospitalized with pneumonia and resolving delirium after a 6-kg weight loss over 2 months. Videofluoroscopy shows thin-liquid aspiration with safe swallowing of nectar-thick liquids. Her family requests a feeding tube. Which statement best guides feeding management?",
+    "q": "A 76-year-old woman with Parkinson disease is in hospital with pneumonia after losing 6 kg. Videofluoroscopy shows thin-liquid aspiration but a safe swallow with nectar-thick liquids. Her family asks for a feeding tube. What should guide feeding?",
     "o": [
-      "Enteral tubes improve pressure-ulcer healing and should be prioritized early",
-      "Thickened liquids are an effective compensatory option in Parkinson disease",
-      "Nasogastric feeding reduces agitation and provides a calmer hospital course",
-      "Instrumental swallow results outweigh patient autonomy and quality of life"
+      "Feeding tubes speed pressure ulcer healing and come first",
+      "Thickened liquids are an effective option in Parkinson disease",
+      "Nasogastric feeding reduces agitation in hospital",
+      "Study results outweigh her wishes and quality of life"
     ],
     "c": 1,
     "accepted": [
       1
     ],
     "t": "Hazzard",
-    "explanation": "**Thickened liquids compensate for thin-liquid aspiration when videofluoroscopy identifies a safely swallowed consistency.** In Parkinson disease and dementia, thickened liquids reduce immediate aspiration on videofluoroscopy, though hydration and intake require close monitoring. Feeding-tube requests are guided by patient goals and tube harms rather than swallow results alone.\n\n**A. Enteral tubes and ulcer healing.** Enteral feeding tubes actually increase pressure-ulcer risk and delay healing of existing sores. Nasogastric and gastrostomy tubes also raise diarrhea risk rather than improving wound care.\n**B. Thickened liquids in Parkinson disease.** Videofluoroscopy confirms safe swallowing of nectar-thick liquids as a targeted compensatory option (pp. 450–451). Clinicians must monitor fluid intake because thickened liquids carry higher dehydration rates than chin-down posture.\n**C. Nasogastric tubes and agitation.** Nasogastric tubes frequently provoke agitation, nasal irritation, and sinus infection in older patients.\n**D. Swallow study versus autonomy.** Instrumental swallow findings inform management alongside patient values, dignity, and quality of life.\n\nReference · Hazzard 8e, pp. 431, 450–451. Logemann, J Speech Lang Hear Res 2008. Robbins, Ann Intern Med 2008.",
+    "explanation": "**Chin-down posture and thickened liquids are effective for patients with Parkinson disease or dementia; feeding tubes carry their own risks, including agitation with nasogastric tubes and more pressure ulcers with slower healing.**\n\n**A. Ulcer healing.** Feeding tubes increase pressure ulcers and slow healing.\n**B. Thickened liquids.** This is an effective option for her.\n**C. Less agitation.** Nasogastric tubes can cause agitation.\n**D. Study over wishes.** Swallow safety is one factor among many, including her goals.\n\nReference · Hazzard 8e, Ch. 31, pp. 450–451.",
     "ref": "Hazzard Ch 31 — DISORDERS OF SWALLOWING",
     "images": [],
     "topic": 42,
@@ -96552,46 +96554,46 @@
     "chapterTitle": "DISORDERS OF SWALLOWING",
     "sourceType": "Hazzard practice",
     "sourceChecked": {
-      "release": "v367",
-      "route": "full-treatment-r3",
-      "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed.",
+      "release": "v671",
+      "route": "fix70a-book-check",
+      "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 31",
       "locator": "pp. 450–451",
       "outcome": "VERIFIED",
-      "changedAt": "2026-11-30T03:30:00+00:00"
+      "changedAt": "2026-12-12T22:40:00+02:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Enteral tubes and ulcer healing.** Enteral feeding tubes actually increase pressure-ulcer risk and delay healing of existing sores. Nasogastric and gastrostomy tubes also raise diarrhea risk rather than improving wound care."
+          "body": ". Ulcer healing.** Feeding tubes increase pressure ulcers and slow healing."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Thickened liquids in Parkinson disease.** Videofluoroscopy confirms safe swallowing of nectar-thick liquids as a targeted compensatory option (pp. 450–451). Clinicians must monitor fluid intake because thickened liquids carry higher dehydration rates than chin-down posture."
+          "body": ". Thickened liquids.** This is an effective option for her."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Nasogastric tubes and agitation.** Nasogastric tubes frequently provoke agitation, nasal irritation, and sinus infection in older patients."
+          "body": ". Less agitation.** Nasogastric tubes can cause agitation."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Swallow study versus autonomy.** Instrumental swallow findings inform management alongside patient values, dignity, and quality of life."
+          "body": ". Study over wishes.** Swallow safety is one factor among many, including her goals."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Thickened liquids compensate for thin-liquid aspiration when videofluoroscopy identifies a safely swallowed consistency.** In Parkinson disease and dementia, thickened liquids reduce immediate aspiration on videofluoroscopy, though hydration and intake require close monitoring. Feeding-tube requests are guided by patient goals and tube harms rather than swallow results alone.\n"
+        "text": "**Chin-down posture and thickened liquids are effective for patients with Parkinson disease or dementia; feeding tubes carry their own risks, including agitation with nasogastric tubes and more pressure ulcers with slower healing.**\n"
       },
       {
         "options": [
@@ -96614,7 +96616,7 @@
         ]
       },
       {
-        "text": "\nReference · Hazzard 8e, pp. 431, 450–451. Logemann, J Speech Lang Hear Res 2008. Robbins, Ann Intern Med 2008."
+        "text": "\nReference · Hazzard 8e, Ch. 31, pp. 450–451."
       }
     ],
     "content_changed": true
@@ -97819,19 +97821,19 @@
     "id": "mcq-e6deffe4211f7bcc6c702fd2",
     "sourceIndex": 1208,
     "kind": "practice",
-    "q": "An 82-year-old man in a nursing facility for rehabilitation after a recent left middle cerebral artery stroke with residual hemiparesis develops acute confusion and agitation during dinner. Staff observed food pocketing and failure to swallow before he became aggressive when they tried to help. He has diabetes and hypertension and takes aspirin, lisinopril, metformin, and mirtazapine 15 mg at bedtime. Oxygen saturation falls to 88%, and chest radiography shows a right lower-lobe infiltrate. Which statement accurately describes the swallowing-related pulmonary risk in this setting?",
+    "q": "An 82-year-old man in rehabilitation after a left MCA stroke pockets food and fails to swallow at dinner, becomes confused, and is found to have a right lower-lobe infiltrate. Which statement about his risk is correct?",
     "o": [
-      "Dysphagia increases aspiration-pneumonia risk even when aspiration is silent.",
-      "Aspiration is defined as entry of material remaining above the true vocal folds.",
-      "Aspiration episodes reliably trigger coughing or throat clearing during meals.",
-      "Unilateral hemispheric strokes spare swallowing and do not cause dysphagia."
+      "Dysphagia raises pneumonia risk even when aspiration is silent",
+      "Aspiration means material staying above the true vocal folds",
+      "Aspiration reliably causes coughing at meals",
+      "One-sided strokes spare swallowing"
     ],
     "c": 0,
     "accepted": [
       0
     ],
     "t": "Hazzard",
-    "explanation": "**Dysphagia raises aspiration pneumonia risk even when aspiration occurs silently without coughing.** Aspiration enters the airway below the true vocal folds and stays silent in up to one-third of post-stroke dysphagia cases. Food pocketing and mealtime confusion strongly predispose patients to dependent-lobe pneumonia.\n\n**A. Silent aspiration pneumonia risk.** Food pocketing and failed swallows predict aspiration pneumonia despite absent witnessed coughing (p.438).\n**B. Material above vocal folds.** Aspiration requires entry of material below the level of the true vocal folds.\n**C. Reliable coughing during aspiration.** Silent aspiration produces no cough or throat clearing because sensation or cognition is reduced.\n**D. Unilateral hemispheric stroke dysphagia.** Unilateral hemispheric strokes frequently cause dysphagia even without brainstem involvement. Between 50% and 75% of recent acute stroke patients develop swallowing problems.\n\nReference · Hazzard 8e, pp. 438, 440, 445–446, 448, 831, Table 31-4.",
+    "explanation": "**Aspiration is entry of material below the true vocal folds; silent aspiration occurs without coughing or throat clearing, and dysphagia can cause pulmonary complications through overt or silent aspiration.**\n\n**A. Silent aspiration.** This describes his risk.\n**B. Above the folds.** Aspiration is entry below the true vocal folds.\n**C. Reliable cough.** Coughing may be absent.\n**D. Spared swallowing.** Stroke commonly causes dysphagia.\n\nReference · Hazzard 8e, Ch. 31, pp. 438, 448.",
     "ref": "Hazzard 8e (marked) · p.438",
     "images": [],
     "topic": 42,
@@ -97842,46 +97844,46 @@
     "topics": [],
     "label": "Source: Hazzard 8e (marked) · p.438",
     "sourceChecked": {
-      "release": "v367",
-      "route": "full-treatment-r3",
-      "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed.",
-      "locator": "pp. 438, 445, 448",
+      "release": "v671",
+      "route": "fix70a-book-check",
+      "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 31",
+      "locator": "p. 438",
       "outcome": "VERIFIED",
-      "changedAt": "2026-11-30T03:30:00+00:00"
+      "changedAt": "2026-12-12T22:40:00+02:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Silent aspiration pneumonia risk.** Food pocketing and failed swallows predict aspiration pneumonia despite absent witnessed coughing (p.438)."
+          "body": ". Silent aspiration.** This describes his risk."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Material above vocal folds.** Aspiration requires entry of material below the level of the true vocal folds."
+          "body": ". Above the folds.** Aspiration is entry below the true vocal folds."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Reliable coughing during aspiration.** Silent aspiration produces no cough or throat clearing because sensation or cognition is reduced."
+          "body": ". Reliable cough.** Coughing may be absent."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Unilateral hemispheric stroke dysphagia.** Unilateral hemispheric strokes frequently cause dysphagia even without brainstem involvement. Between 50% and 75% of recent acute stroke patients develop swallowing problems."
+          "body": ". Spared swallowing.** Stroke commonly causes dysphagia."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Dysphagia raises aspiration pneumonia risk even when aspiration occurs silently without coughing.** Aspiration enters the airway below the true vocal folds and stays silent in up to one-third of post-stroke dysphagia cases. Food pocketing and mealtime confusion strongly predispose patients to dependent-lobe pneumonia.\n"
+        "text": "**Aspiration is entry of material below the true vocal folds; silent aspiration occurs without coughing or throat clearing, and dysphagia can cause pulmonary complications through overt or silent aspiration.**\n"
       },
       {
         "options": [
@@ -97904,7 +97906,7 @@
         ]
       },
       {
-        "text": "\nReference · Hazzard 8e, pp. 438, 440, 445–446, 448, 831, Table 31-4."
+        "text": "\nReference · Hazzard 8e, Ch. 31, pp. 438, 448."
       }
     ],
     "content_changed": true
@@ -98097,19 +98099,19 @@
     "id": "mcq-5c335f2132c6af1f4c4e5521",
     "sourceIndex": 1211,
     "kind": "practice",
-    "q": "An older patient with recurrent pneumonia, dysphagia and xerostomia is taking amitriptyline. Which mechanism may impair clearance of oral secretions?",
+    "q": "An older patient with recurrent pneumonia, dysphagia and a dry mouth takes amitriptyline. Which mechanism may impair clearance of oral secretions?",
     "o": [
-      "Increased alveolar fluid production",
-      "Reduced respiratory-muscle acetylcholine release",
-      "Reduced salivary flow from muscarinic blockade",
-      "Loss of swallowing coordination from dopamine blockade"
+      "More alveolar fluid production",
+      "Less acetylcholine at respiratory muscles",
+      "Less saliva from muscarinic blockade",
+      "Poor swallow coordination from dopamine blockade"
     ],
     "c": 2,
     "accepted": [
       2
     ],
     "t": "Hazzard",
-    "explanation": "**Amitriptyline causes xerostomia through muscarinic blockade, impairing bolus formation and secretion clearance.** Reduced salivary flow leaves oral residue and dry mucosal surfaces, worsening dysphagia. Aspirating bacteria-laden oral secretions then raises the risk of recurrent pneumonia.\n\n**A. Increased alveolar fluid production.** Excess alveolar fluid does not explain drug-induced xerostomia or oral dysphagia. Amitriptyline impairs clearance inside the mouth rather than flooding pulmonary alveoli.\n**B. Reduced respiratory-muscle acetylcholine release.** Botulinum toxin inhibits presynaptic acetylcholine release, whereas tricyclic antidepressants block postsynaptic muscarinic receptors.\n**C. Muscarinic blockade of salivation.** Anticholinergic muscarinic blockade reduces salivary flow and produces severe dry mouth (p. 446).\n**D. Dopamine blockade and coordination.** Dopamine-blocking antipsychotics impair bulbar coordination through extrapyramidal movement effects. Amitriptyline acts primarily via anticholinergic muscarinic blockade rather than dopamine antagonism.\n\nReference · Hazzard 8e, pp. 446, 451, Table 31-5. Harrison 22e, p. 266.",
+    "explanation": "**More than 2000 drugs, including common antidepressants, can cause xerostomia or reduced salivary flow through anticholinergic mechanisms, impairing bolus preparation and clearance.**\n\n**A. Alveolar fluid.** This is not the drug's effect.\n**B. Respiratory muscles.** This is not the drug's effect.\n**C. Less saliva.** This is the mechanism.\n**D. Dopamine blockade.** Amitriptyline acts here through anticholinergic effects.\n\nReference · Hazzard 8e, Ch. 31, pp. 444, 446.",
     "ref": "Hazzard Ch 31 — DISORDERS OF SWALLOWING",
     "images": [],
     "topic": 42,
@@ -98118,46 +98120,46 @@
     "chapterTitle": "DISORDERS OF SWALLOWING",
     "sourceType": "Hazzard practice",
     "sourceChecked": {
-      "release": "v367",
-      "route": "full-treatment-r3",
-      "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed.",
-      "locator": "p. 446, Table 31-5",
+      "release": "v671",
+      "route": "fix70a-book-check",
+      "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 31",
+      "locator": "p. 446",
       "outcome": "VERIFIED",
-      "changedAt": "2026-11-30T03:30:00+00:00"
+      "changedAt": "2026-12-12T22:40:00+02:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Increased alveolar fluid production.** Excess alveolar fluid does not explain drug-induced xerostomia or oral dysphagia. Amitriptyline impairs clearance inside the mouth rather than flooding pulmonary alveoli."
+          "body": ". Alveolar fluid.** This is not the drug's effect."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Reduced respiratory-muscle acetylcholine release.** Botulinum toxin inhibits presynaptic acetylcholine release, whereas tricyclic antidepressants block postsynaptic muscarinic receptors."
+          "body": ". Respiratory muscles.** This is not the drug's effect."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Muscarinic blockade of salivation.** Anticholinergic muscarinic blockade reduces salivary flow and produces severe dry mouth (p. 446)."
+          "body": ". Less saliva.** This is the mechanism."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Dopamine blockade and coordination.** Dopamine-blocking antipsychotics impair bulbar coordination through extrapyramidal movement effects. Amitriptyline acts primarily via anticholinergic muscarinic blockade rather than dopamine antagonism."
+          "body": ". Dopamine blockade.** Amitriptyline acts here through anticholinergic effects."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Amitriptyline causes xerostomia through muscarinic blockade, impairing bolus formation and secretion clearance.** Reduced salivary flow leaves oral residue and dry mucosal surfaces, worsening dysphagia. Aspirating bacteria-laden oral secretions then raises the risk of recurrent pneumonia.\n"
+        "text": "**More than 2000 drugs, including common antidepressants, can cause xerostomia or reduced salivary flow through anticholinergic mechanisms, impairing bolus preparation and clearance.**\n"
       },
       {
         "options": [
@@ -98180,9 +98182,10 @@
         ]
       },
       {
-        "text": "\nReference · Hazzard 8e, pp. 446, 451, Table 31-5. Harrison 22e, p. 266."
+        "text": "\nReference · Hazzard 8e, Ch. 31, pp. 444, 446."
       }
-    ]
+    ],
+    "content_changed": true
   },
   {
     "id": "mcq-7c7f0ee2380167f2df4e2671",
@@ -98372,19 +98375,19 @@
     "id": "mcq-90962a366a2b7bb60142846b",
     "sourceIndex": 1214,
     "kind": "practice",
-    "q": "A 78-year-old man reports that tablets feel stuck when he swallows. Medication review has not yet identified a drug that can be discontinued. Which practical advice is most appropriate?",
+    "q": "A 78-year-old man says tablets feel stuck when he swallows; no drug can yet be stopped. What advice fits?",
     "o": [
-      "Confirm which tablets can be crushed, mixed with food, or changed to liquid",
-      "Swallow tablets while lying flat, keeping horizontal posture for esophageal transit",
-      "Take tablets with minimal water, limiting fluid volume with each swallow",
-      "Crush extended-release tablets, mixing powder with food for easier swallowing"
+      "Check which tablets can be crushed or given as liquid",
+      "Take tablets lying flat so they can pass more easily",
+      "Take tablets with as little water as possible",
+      "Crush extended-release tablets into food"
     ],
     "c": 0,
     "accepted": [
       0
     ],
     "t": "Hazzard",
-    "explanation": "**Verify which tablets can safely be crushed, mixed with food, or switched to liquid.** Patients should also take pills upright with ample water and remain upright afterward to prevent pill esophagitis. Common mucosal culprits include doxycycline, potassium chloride, iron, NSAIDs, and bisphosphonates.\n\n**A. Crushing or liquid substitution.** Checking drug-by-drug whether tablets tolerate crushing or liquid substitution prevents pill lodging (p. 451).\n**B. Swallowing tablets lying flat.** Swallowing pills while recumbent removes gravity and traps tablets against esophageal mucosa.\n**C. Taking tablets with minimal water.** Insufficient water prevents tablets from clearing the esophagus into the stomach.\n**D. Crushing extended-release formulations.** Crushing extended-release tablets destroys the matrix and triggers dangerous rapid dose dumping.\n\nReference · Hazzard 8e, pp. 446, 451, 912, Table 31-5. Harrison 22e, p. 2513.",
+    "explanation": "**Patients should be told which medicines can be crushed, mixed with food or given in liquid form; pills taken lying down or with too little liquid can damage the esophagus.**\n\n**A. Crush, mix or liquid.** This is the advice.\n**B. Lying flat.** This risks pill injury.\n**C. Little water.** This risks pill injury.\n**D. Crush all.** Only suitable tablets may be crushed.\n\nReference · Hazzard 8e, Ch. 31, p. 451.",
     "ref": "Hazzard Ch 31 — DISORDERS OF SWALLOWING",
     "images": [],
     "topic": 8,
@@ -98393,46 +98396,46 @@
     "chapterTitle": "DISORDERS OF SWALLOWING",
     "sourceType": "Hazzard practice",
     "sourceChecked": {
-      "release": "v558",
-      "route": "v556-h8-option-balance",
-      "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed.",
+      "release": "v671",
+      "route": "fix70a-book-check",
+      "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 31",
       "locator": "p. 451",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-09T01:00:00+02:00"
+      "changedAt": "2026-12-12T22:40:00+02:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Crushing or liquid substitution.** Checking drug-by-drug whether tablets tolerate crushing or liquid substitution prevents pill lodging (p. 451)."
+          "body": ". Crush, mix or liquid.** This is the advice."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Swallowing tablets lying flat.** Swallowing pills while recumbent removes gravity and traps tablets against esophageal mucosa."
+          "body": ". Lying flat.** This risks pill injury."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Taking tablets with minimal water.** Insufficient water prevents tablets from clearing the esophagus into the stomach."
+          "body": ". Little water.** This risks pill injury."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Crushing extended-release formulations.** Crushing extended-release tablets destroys the matrix and triggers dangerous rapid dose dumping."
+          "body": ". Crush all.** Only suitable tablets may be crushed."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Verify which tablets can safely be crushed, mixed with food, or switched to liquid.** Patients should also take pills upright with ample water and remain upright afterward to prevent pill esophagitis. Common mucosal culprits include doxycycline, potassium chloride, iron, NSAIDs, and bisphosphonates.\n"
+        "text": "**Patients should be told which medicines can be crushed, mixed with food or given in liquid form; pills taken lying down or with too little liquid can damage the esophagus.**\n"
       },
       {
         "options": [
@@ -98455,7 +98458,7 @@
         ]
       },
       {
-        "text": "\nReference · Hazzard 8e, pp. 446, 451, 912, Table 31-5. Harrison 22e, p. 2513."
+        "text": "\nReference · Hazzard 8e, Ch. 31, p. 451."
       }
     ],
     "content_changed": true
@@ -98464,11 +98467,11 @@
     "id": "mcq-633cd3eee98ead565d0d0f25",
     "sourceIndex": 1215,
     "kind": "practice",
-    "q": "An ambulatory acute-rehabilitation patient without cognitive impairment requires thickened liquids because of dysphagia. The swallowing team is considering a free-water protocol. Which schedule matches a free-water protocol?",
+    "q": "An ambulatory, cognitively intact rehabilitation patient needs thickened liquids, and a free-water protocol is considered. What does such a protocol involve?",
     "o": [
-      "Thin water during meals and thickened liquids between meals",
-      "Intensive oral care with thin water allowed between meals",
-      "Thin water between meals as a replacement for oral care",
+      "Thin water at meals, thickened liquids between meals",
+      "Intensive oral care, then thin water between meals",
+      "Thin water between meals instead of oral care",
       "Thin water with each meal after cleaning the mouth"
     ],
     "c": 1,
@@ -98476,7 +98479,7 @@
       1
     ],
     "t": "Hazzard",
-    "explanation": "**Free-water protocols pair intensive oral care with thin water allowed only between meals.** Thickened liquids remain required at mealtimes so thin water never mixes with food boluses. Oral hygiene lowers bacterial load in aspirated saliva among selected ambulatory rehabilitation patients.\n\n**A. Water at meals only.** Serving thin water during meals reverses the safety rule of free-water protocols.\n**B. Oral care plus between-meal water.** Intensive oral care precedes thin water between meals while meals remain thickened (p. 450).\n**C. Water replacing oral care.** Skipping oral hygiene removes the essential infection-control safeguard of the protocol. Aspirating uncleaned oral secretions carries pathogenic bacteria into the lower airway.\n**D. Water with meals after cleaning.** Oral cleaning never makes thin water safe alongside solid food at meals.\n\nReference · Hazzard 8e, pp. 450–451. Gillman 2017, Dysphagia.",
+    "explanation": "**Free-water protocols involve intensive oral care followed by thin liquids between meals, with thickened liquids during meals.** Early studies were small and limited to ambulatory, cognitively intact rehabilitation patients.\n\n**A. Water at meals.** Meals keep thickened liquids.\n**B. Oral care, then water between meals.** This is the protocol.\n**C. No oral care.** Oral care is central.\n**D. Water with meals.** Meals keep thickened liquids.\n\nReference · Hazzard 8e, Ch. 31, p. 450.",
     "ref": "Hazzard Ch 31 — DISORDERS OF SWALLOWING",
     "images": [],
     "topic": 42,
@@ -98485,46 +98488,46 @@
     "chapterTitle": "DISORDERS OF SWALLOWING",
     "sourceType": "Hazzard practice",
     "sourceChecked": {
-      "release": "v367",
-      "route": "full-treatment-r3",
-      "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed.",
+      "release": "v671",
+      "route": "fix70a-book-check",
+      "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 31",
       "locator": "p. 450",
       "outcome": "VERIFIED",
-      "changedAt": "2026-11-30T03:30:00+00:00"
+      "changedAt": "2026-12-12T22:40:00+02:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Water at meals only.** Serving thin water during meals reverses the safety rule of free-water protocols."
+          "body": ". Water at meals.** Meals keep thickened liquids."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Oral care plus between-meal water.** Intensive oral care precedes thin water between meals while meals remain thickened (p. 450)."
+          "body": ". Oral care, then water between meals.** This is the protocol."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Water replacing oral care.** Skipping oral hygiene removes the essential infection-control safeguard of the protocol. Aspirating uncleaned oral secretions carries pathogenic bacteria into the lower airway."
+          "body": ". No oral care.** Oral care is central."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Water with meals after cleaning.** Oral cleaning never makes thin water safe alongside solid food at meals."
+          "body": ". Water with meals.** Meals keep thickened liquids."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Free-water protocols pair intensive oral care with thin water allowed only between meals.** Thickened liquids remain required at mealtimes so thin water never mixes with food boluses. Oral hygiene lowers bacterial load in aspirated saliva among selected ambulatory rehabilitation patients.\n"
+        "text": "**Free-water protocols involve intensive oral care followed by thin liquids between meals, with thickened liquids during meals.** Early studies were small and limited to ambulatory, cognitively intact rehabilitation patients.\n"
       },
       {
         "options": [
@@ -98547,7 +98550,7 @@
         ]
       },
       {
-        "text": "\nReference · Hazzard 8e, pp. 450–451. Gillman 2017, Dysphagia."
+        "text": "\nReference · Hazzard 8e, Ch. 31, p. 450."
       }
     ],
     "content_changed": true
@@ -98556,19 +98559,19 @@
     "id": "mcq-47df7316230f41fb11829ab6",
     "sourceIndex": 1216,
     "kind": "practice",
-    "q": "A 79-year-old man with diabetes and mild cognitive impairment has lost about 7 kg in four months. He takes small bites, chews extensively, reports food going 'the wrong way,' and has a wet, gurgly voice after meals. Medications are metformin 500 mg twice daily, glipizide 10 mg twice daily, lisinopril 20 mg daily, and atorvastatin 40 mg daily; creatinine clearance is 44 mL/min. Modified barium swallow shows vallecular residue and delayed swallow initiation. Which intervention represents rehabilitative swallowing therapy?",
+    "q": "A 79-year-old man has lost 7 kg, takes small bites, reports food going the wrong way and has a wet voice after meals; a modified barium swallow shows residue and delayed swallow onset. Which option is rehabilitative therapy?",
     "o": [
-      "Adjust mealtime lighting, distractions, and verbal cueing",
-      "Modify bolus volume, liquid viscosity, or food texture",
-      "Train swallowing muscles to improve physiologic function",
-      "Turn the head during swallowing to redirect bolus flow"
+      "Adjusting lighting, distractions and cueing at meals",
+      "Changing bolus size, liquid thickness or food texture",
+      "Training the swallowing muscles to improve function",
+      "Turning the head while swallowing to redirect the bolus"
     ],
     "c": 2,
     "accepted": [
       2
     ],
     "t": "Hazzard",
-    "explanation": "**Rehabilitative dysphagia therapy trains swallowing muscles to improve underlying physiologic function.** Progressive resistance exercises of the tongue, expiratory muscles, or neck flexors remodel weak swallow physiology and build reserve. Compensatory strategies only modify bolus flow or the environment for the current swallow.\n\n**A. Environmental mealtime adjustments.** Adjusting lighting, distractions, and verbal cues serves as a compensatory environmental measure.\n**B. Bolus and texture modification.** Changing bolus volume, viscosity, or food texture compensates for impaired swallowing safety.\n**C. Targeted swallowing muscle training.** Progressive resistance training of swallowing muscles directly improves delayed initiation and pharyngeal residue (pp. 449–450).\n**D. Compensatory head turn posture.** Turning the head toward a weak side redirects bolus flow during hemiparesis.\n\nReference · Hazzard 8e, pp. 449–450.",
+    "explanation": "**Rehabilitative interventions directly improve swallowing at the biological level by targeting muscles or neural circuits, for example tongue strengthening or head-lift exercises; compensatory measures change bolus flow or the environment.**\n\n**A. Environment.** This is compensatory.\n**B. Bolus and texture.** This is compensatory.\n**C. Muscle training.** This is rehabilitative.\n**D. Head turn.** This is a compensatory posture.\n\nReference · Hazzard 8e, Ch. 31, pp. 449–450.",
     "ref": "Hazzard Ch 31 — DISORDERS OF SWALLOWING",
     "images": [],
     "topic": 42,
@@ -98577,46 +98580,46 @@
     "chapterTitle": "DISORDERS OF SWALLOWING",
     "sourceType": "Hazzard practice",
     "sourceChecked": {
-      "release": "v367",
-      "route": "full-treatment-r3",
-      "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed.",
+      "release": "v671",
+      "route": "fix70a-book-check",
+      "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 31",
       "locator": "pp. 449–450",
       "outcome": "VERIFIED",
-      "changedAt": "2026-11-30T03:30:00+00:00"
+      "changedAt": "2026-12-12T22:40:00+02:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Environmental mealtime adjustments.** Adjusting lighting, distractions, and verbal cues serves as a compensatory environmental measure."
+          "body": ". Environment.** This is compensatory."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Bolus and texture modification.** Changing bolus volume, viscosity, or food texture compensates for impaired swallowing safety."
+          "body": ". Bolus and texture.** This is compensatory."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Targeted swallowing muscle training.** Progressive resistance training of swallowing muscles directly improves delayed initiation and pharyngeal residue (pp. 449–450)."
+          "body": ". Muscle training.** This is rehabilitative."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Compensatory head turn posture.** Turning the head toward a weak side redirects bolus flow during hemiparesis."
+          "body": ". Head turn.** This is a compensatory posture."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Rehabilitative dysphagia therapy trains swallowing muscles to improve underlying physiologic function.** Progressive resistance exercises of the tongue, expiratory muscles, or neck flexors remodel weak swallow physiology and build reserve. Compensatory strategies only modify bolus flow or the environment for the current swallow.\n"
+        "text": "**Rehabilitative interventions directly improve swallowing at the biological level by targeting muscles or neural circuits, for example tongue strengthening or head-lift exercises; compensatory measures change bolus flow or the environment.**\n"
       },
       {
         "options": [
@@ -98639,7 +98642,7 @@
         ]
       },
       {
-        "text": "\nReference · Hazzard 8e, pp. 449–450."
+        "text": "\nReference · Hazzard 8e, Ch. 31, pp. 449–450."
       }
     ],
     "content_changed": true
@@ -99016,19 +99019,19 @@
     "id": "mcq-abaaa7c49767178ac5886cf6",
     "sourceIndex": 1221,
     "kind": "practice",
-    "q": "During videofluoroscopy, a patient with Parkinson disease aspirates less with honey-thick liquids than with nectar-thick liquids or a chin-down posture. What does clinical trial evidence indicate about pneumonia prevention over the next three months?",
+    "q": "On videofluoroscopy, a patient with Parkinson disease aspirates less with honey-thick liquids than with nectar-thick liquids or chin-down posture. What does trial evidence show for pneumonia over 3 months?",
     "o": [
-      "Honey-thick liquids reduce 3-month pneumonia more than chin-down posture",
-      "Thickened liquids and chin-down posture match in 3-month pneumonia rates",
-      "Three-month pneumonia reduction occurs specifically in dementia patients",
-      "Honey-thick liquids match enteral feeding tubes in preventing pneumonia"
+      "Honey-thick liquids prevent more pneumonia than chin-down",
+      "Thickened liquids and chin-down prevent pneumonia equally",
+      "The 3-month benefit is limited to dementia",
+      "Honey-thick liquids equal feeding tubes for prevention"
     ],
     "c": 1,
     "accepted": [
       1
     ],
     "t": "Hazzard",
-    "explanation": "**Better immediate swallow imaging did not lower 3-month pneumonia between thickened liquids and chin-down posture.** In a 515-patient randomized trial in dementia and Parkinson disease, 3-month pneumonia incidence was similar across chin-down posture and thickened liquids (9.8% vs 11.6%). Thickened drinks caused more dehydration (6% vs 2%).\n\n**A. Honey-thick pneumonia superiority.** Honey-thick liquids showed the numerically highest 3-month pneumonia rate at 15 percent.\n**B. Equal 3-month pneumonia rates.** Thickened liquids and chin-down posture produced statistically similar 3-month pneumonia incidence (p.450). Neither intervention proved superior for preventing pneumonia without an untreated control.\n**C. Dementia-specific pneumonia benefit.** Trials enrolled dementia and Parkinson patients together without showing dementia-only pneumonia reduction.\n**D. Comparison with feeding tubes.** Enteral feeding tubes were never a comparator arm in this randomized swallowing trial.\n\nTrap: Immediate videofluoroscopic aspiration reduction does not guarantee lower 3-month pneumonia incidence.",
+    "explanation": "**Honey-thick liquids reduce aspiration in the short term compared with nectar-thick liquids and chin-down posture, but chin-down posture and thickened liquids were equally effective in preventing pneumonia over 3 months.**\n\n**A. Honey better.** Pneumonia rates were equal.\n**B. Equal.** This was the finding.\n**C. Dementia only.** The trials included Parkinson disease and dementia.\n**D. Equal to tubes.** Tubes were not the comparison.\n\nReference · Hazzard 8e, Ch. 31, p. 450.",
     "ref": "Hazzard 8e (marked) · p.450",
     "images": [],
     "topic": 42,
@@ -99039,46 +99042,46 @@
     "topics": [],
     "label": "Source: Hazzard 8e (marked) · p.450",
     "sourceChecked": {
-      "release": "v367",
-      "route": "full-treatment-r3",
-      "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed.",
+      "release": "v671",
+      "route": "fix70a-book-check",
+      "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 31",
       "locator": "p. 450",
       "outcome": "VERIFIED",
-      "changedAt": "2026-11-30T03:30:00+00:00"
+      "changedAt": "2026-12-12T22:40:00+02:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Honey-thick pneumonia superiority.** Honey-thick liquids showed the numerically highest 3-month pneumonia rate at 15 percent."
+          "body": ". Honey better.** Pneumonia rates were equal."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Equal 3-month pneumonia rates.** Thickened liquids and chin-down posture produced statistically similar 3-month pneumonia incidence (p.450). Neither intervention proved superior for preventing pneumonia without an untreated control."
+          "body": ". Equal.** This was the finding."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Dementia-specific pneumonia benefit.** Trials enrolled dementia and Parkinson patients together without showing dementia-only pneumonia reduction."
+          "body": ". Dementia only.** The trials included Parkinson disease and dementia."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Comparison with feeding tubes.** Enteral feeding tubes were never a comparator arm in this randomized swallowing trial."
+          "body": ". Equal to tubes.** Tubes were not the comparison."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Better immediate swallow imaging did not lower 3-month pneumonia between thickened liquids and chin-down posture.** In a 515-patient randomized trial in dementia and Parkinson disease, 3-month pneumonia incidence was similar across chin-down posture and thickened liquids (9.8% vs 11.6%). Thickened drinks caused more dehydration (6% vs 2%).\n"
+        "text": "**Honey-thick liquids reduce aspiration in the short term compared with nectar-thick liquids and chin-down posture, but chin-down posture and thickened liquids were equally effective in preventing pneumonia over 3 months.**\n"
       },
       {
         "options": [
@@ -99101,7 +99104,7 @@
         ]
       },
       {
-        "text": "\nTrap: Immediate videofluoroscopic aspiration reduction does not guarantee lower 3-month pneumonia incidence."
+        "text": "\nReference · Hazzard 8e, Ch. 31, p. 450."
       }
     ],
     "content_changed": true
@@ -99845,19 +99848,19 @@
     "id": "mcq-ce329094e0912a01fff7fc08",
     "sourceIndex": 1230,
     "kind": "practice",
-    "q": "An older woman with dementia pockets food in her cheek and chews for prolonged periods. Before selecting swallowing reminders or a texture modification, what should guide the intervention?",
+    "q": "An older woman with dementia pockets food in her cheek and chews for a long time. Before choosing reminders or texture changes, what should guide the intervention?",
     "o": [
-      "The impaired phase of bolus transit",
-      "The time allotted for each meal",
-      "The stage of the underlying dementia",
-      "The magnitude of recent weight loss"
+      "The impaired phase of swallowing",
+      "The time allowed for each meal",
+      "The stage of her dementia",
+      "The amount of weight lost"
     ],
     "c": 0,
     "accepted": [
       0
     ],
     "t": "Hazzard",
-    "explanation": "**Targeted dysphagia interventions depend on identifying the impaired phase of bolus transit.** Warning signs like pocketing and prolonged chewing flag dysphagia without pinpointing the exact movement deficit. Defining oral, pharyngeal, or esophageal dysfunction guides whether cues, textures, or exercises fit best.\n\n**A. Impaired phase of bolus transit.** Identifying the impaired swallowing phase directs specific compensatory or rehabilitative therapy (pp. 445, 447–448). Clinical signs raise suspicion while instrumental testing often clarifies the failing mechanism.\n**B. Time allotted for meals.** Prolonged mealtime is a warning sign of dysphagia rather than a physiologic guide.\n**C. Stage of underlying dementia.** Dementia stage affects attention, self-feeding, and swallow mechanics differently in each patient.\n**D. Magnitude of recent weight loss.** Unexplained weight loss reflects nutritional consequences rather than the site of dysphagia.\n\nReference · Hazzard 8e, pp. 445, 447–448, Tables 31-4, 31-6.",
+    "explanation": "**Effective dysphagia treatment relies on an accurate diagnosis of the specific pathophysiology, the movement problem that disturbs bolus flow, which must be defined and remediated.**\n\n**A. Impaired phase.** This guides the intervention.\n**B. Meal time.** Time does not define the problem.\n**C. Dementia stage.** Stage does not define the swallowing problem.\n**D. Weight lost.** Weight loss is a result, not the mechanism.\n\nReference · Hazzard 8e, Ch. 31, pp. 445, 448.",
     "ref": "Hazzard Ch 31 — DISORDERS OF SWALLOWING",
     "images": [],
     "topic": 42,
@@ -99866,46 +99869,46 @@
     "chapterTitle": "DISORDERS OF SWALLOWING",
     "sourceType": "Hazzard practice",
     "sourceChecked": {
-      "release": "v367",
-      "route": "full-treatment-r3",
-      "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed.",
-      "locator": "pp. 445, 447–448",
+      "release": "v671",
+      "route": "fix70a-book-check",
+      "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 31",
+      "locator": "p. 448",
       "outcome": "VERIFIED",
-      "changedAt": "2026-11-30T03:30:00+00:00"
+      "changedAt": "2026-12-12T22:40:00+02:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Impaired phase of bolus transit.** Identifying the impaired swallowing phase directs specific compensatory or rehabilitative therapy (pp. 445, 447–448). Clinical signs raise suspicion while instrumental testing often clarifies the failing mechanism."
+          "body": ". Impaired phase.** This guides the intervention."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Time allotted for meals.** Prolonged mealtime is a warning sign of dysphagia rather than a physiologic guide."
+          "body": ". Meal time.** Time does not define the problem."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Stage of underlying dementia.** Dementia stage affects attention, self-feeding, and swallow mechanics differently in each patient."
+          "body": ". Dementia stage.** Stage does not define the swallowing problem."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Magnitude of recent weight loss.** Unexplained weight loss reflects nutritional consequences rather than the site of dysphagia."
+          "body": ". Weight lost.** Weight loss is a result, not the mechanism."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Targeted dysphagia interventions depend on identifying the impaired phase of bolus transit.** Warning signs like pocketing and prolonged chewing flag dysphagia without pinpointing the exact movement deficit. Defining oral, pharyngeal, or esophageal dysfunction guides whether cues, textures, or exercises fit best.\n"
+        "text": "**Effective dysphagia treatment relies on an accurate diagnosis of the specific pathophysiology, the movement problem that disturbs bolus flow, which must be defined and remediated.**\n"
       },
       {
         "options": [
@@ -99928,7 +99931,7 @@
         ]
       },
       {
-        "text": "\nReference · Hazzard 8e, pp. 445, 447–448, Tables 31-4, 31-6."
+        "text": "\nReference · Hazzard 8e, Ch. 31, pp. 445, 448."
       }
     ],
     "content_changed": true
@@ -100030,19 +100033,19 @@
     "id": "mcq-1af78560668dcce3a6adcb18",
     "sourceIndex": 1232,
     "kind": "practice",
-    "q": "In trials comparing swallowing interventions in Parkinson disease and dementia, which outcome most clearly favored honey-thick liquids?",
+    "q": "In trials comparing swallowing interventions in Parkinson disease and dementia, which outcome clearly favored honey-thick liquids?",
     "o": [
-      "Lower 3-month pneumonia incidence during follow-up",
-      "Improved hydration and oral fluid intake over time",
-      "Short-term aspiration reduction on videofluoroscopy",
-      "More hospital-free days during longitudinal follow-up"
+      "Lower pneumonia rates at 3 months",
+      "Better hydration and fluid intake over time",
+      "Less aspiration seen on videofluoroscopy",
+      "More days out of hospital over follow-up"
     ],
     "c": 2,
     "accepted": [
       2
     ],
     "t": "Hazzard",
-    "explanation": "**Honey-thick liquids outperformed alternatives only for immediate aspiration reduction on videofluoroscopy.** Over 3 months in dementia and Parkinson disease trials, pneumonia incidence did not differ significantly between chin-down posture and thickened liquids (9.8% vs 11.6%). Thickened liquids also caused more dehydration (6% vs 2%), urinary infection, and fever.\n\n**A. Three-month pneumonia incidence.** Honey-thick liquids actually recorded the highest 3-month pneumonia rate among tested interventions.\n**B. Hydration and fluid intake.** Thickened liquids increased dehydration compared with chin-down posture during follow-up.\n**C. Immediate videofluoroscopic aspiration.** Honey-thick liquids eliminated thin-liquid aspiration most often during immediate videofluoroscopy (p. 450).\n**D. Longitudinal hospital-free days.** Honey-thick liquids demonstrated no long-term clinical advantage over chin-down posture or nectar-thick liquids.\n\nReference · Hazzard 8e, p. 450. Logemann, J Speech Lang Hear Res 2008. Robbins, Ann Intern Med 2008.",
+    "explanation": "**In the short term, aspiration is reduced with honey-thick liquids compared with nectar-thick liquids and chin-down posture, but pneumonia prevention over 3 months was equal.**\n\n**A. Pneumonia.** Rates were equal.\n**B. Hydration.** This was not the favored outcome.\n**C. Short-term aspiration.** This favored honey-thick liquids.\n**D. Hospital days.** This was not the favored outcome.\n\nReference · Hazzard 8e, Ch. 31, p. 450.",
     "ref": "Hazzard Ch 31 — DISORDERS OF SWALLOWING",
     "images": [],
     "topic": 42,
@@ -100051,46 +100054,46 @@
     "chapterTitle": "DISORDERS OF SWALLOWING",
     "sourceType": "Hazzard practice",
     "sourceChecked": {
-      "release": "v367",
-      "route": "full-treatment-r3",
-      "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed.",
+      "release": "v671",
+      "route": "fix70a-book-check",
+      "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 31",
       "locator": "p. 450",
       "outcome": "VERIFIED",
-      "changedAt": "2026-11-30T03:30:00+00:00"
+      "changedAt": "2026-12-12T22:40:00+02:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Three-month pneumonia incidence.** Honey-thick liquids actually recorded the highest 3-month pneumonia rate among tested interventions."
+          "body": ". Pneumonia.** Rates were equal."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Hydration and fluid intake.** Thickened liquids increased dehydration compared with chin-down posture during follow-up."
+          "body": ". Hydration.** This was not the favored outcome."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Immediate videofluoroscopic aspiration.** Honey-thick liquids eliminated thin-liquid aspiration most often during immediate videofluoroscopy (p. 450)."
+          "body": ". Short-term aspiration.** This favored honey-thick liquids."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Longitudinal hospital-free days.** Honey-thick liquids demonstrated no long-term clinical advantage over chin-down posture or nectar-thick liquids."
+          "body": ". Hospital days.** This was not the favored outcome."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Honey-thick liquids outperformed alternatives only for immediate aspiration reduction on videofluoroscopy.** Over 3 months in dementia and Parkinson disease trials, pneumonia incidence did not differ significantly between chin-down posture and thickened liquids (9.8% vs 11.6%). Thickened liquids also caused more dehydration (6% vs 2%), urinary infection, and fever.\n"
+        "text": "**In the short term, aspiration is reduced with honey-thick liquids compared with nectar-thick liquids and chin-down posture, but pneumonia prevention over 3 months was equal.**\n"
       },
       {
         "options": [
@@ -100113,7 +100116,7 @@
         ]
       },
       {
-        "text": "\nReference · Hazzard 8e, p. 450. Logemann, J Speech Lang Hear Res 2008. Robbins, Ann Intern Med 2008."
+        "text": "\nReference · Hazzard 8e, Ch. 31, p. 450."
       }
     ],
     "content_changed": true
@@ -117669,19 +117672,19 @@
     "id": "mcq-109fa96a0d117204c9db7536",
     "sourceIndex": 1423,
     "kind": "practice",
-    "q": "A 79-year-old woman with moderate Alzheimer dementia has completed treatment for aspiration pneumonia but still coughs when drinking. A speech-language pathologist recommends thickened liquids and a pureed diet. Her daughter asks to preserve her usual coffee and food for enjoyment. Which discussion addresses both swallowing risk and the patient’s preferences?",
+    "q": "A 79-year-old woman with moderate Alzheimer disease, treated for aspiration pneumonia, still coughs when drinking. Thickened liquids and a pureed diet are advised; her daughter wants her usual coffee and food. What discussion addresses both risk and preference?",
     "o": [
-      "Explain thin-liquid aspiration risk and explore diet acceptability and quality of life",
-      "Explain that thickened liquids are more easily aspirated and recommend usual coffee",
-      "Explain that viscosity does not affect aspiration and use the family’s texture preference",
-      "Explain that thin liquids protect the airway and omit discussion of dietary burden"
+      "Explain thin-liquid risk and explore acceptability and quality of life",
+      "Say thickened liquids are aspirated more and keep her coffee",
+      "Say thickness does not affect aspiration and follow family choice",
+      "Say thin liquids protect the airway and skip the diet burden"
     ],
     "c": 0,
     "accepted": [
       0
     ],
     "t": "Hazzard",
-    "explanation": "**Clinicians should explain thin-liquid aspiration risk while weighing patient enjoyment and actual intake.** Thickened liquids reduce immediate aspiration on videofluoroscopy, yet dietary restrictions burden quality of life and increase dehydration risk (6% vs 2%). Involving the patient and family supports adherence to realistic feeding goals.\n\n**A. Risk and diet acceptability.** Shared decision-making states thin-liquid aspiration risk honestly while exploring enjoyment and quality of life (pp. 449–451).\n**B. Thickened versus thin liquids.** Thin liquids move fastest and are aspirated most easily by older adults.\n**C. Viscosity and aspiration risk.** Altering liquid viscosity and food texture directly affects airway protection during swallowing.\n**D. Airway protection and burden.** Thin liquids pose the greatest aspiration hazard when airway closure is delayed. Preserving her favorite coffee warrants candid risk discussion rather than omitting dietary burden.\n\nReference · Hazzard 8e, pp. 442–444, 449–451. Harrison 22e, p. 296. Robbins, Ann Intern Med 2008.",
+    "explanation": "**Thin liquids such as coffee are most easily aspirated, but withholding them affects quality of life and lacks efficacy data, so the diet should also be acceptable to the patient and aligned with her goals.**\n\n**A. Risk and acceptability.** This addresses both.\n**B. Thickened worse.** Thin liquids are aspirated most easily.\n**C. No effect.** Thickness does affect aspiration.\n**D. Thin protects.** Thin liquids are aspirated most easily.\n\nReference · Hazzard 8e, Ch. 31, pp. 449–450.",
     "ref": "Hazzard Ch 31 — DISORDERS OF SWALLOWING",
     "images": [],
     "topic": 42,
@@ -117690,46 +117693,46 @@
     "chapterTitle": "DISORDERS OF SWALLOWING",
     "sourceType": "Hazzard practice",
     "sourceChecked": {
-      "release": "v393",
-      "route": "audit-g2",
-      "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed.",
-      "locator": "pp. 449–451",
+      "release": "v671",
+      "route": "fix70a-book-check",
+      "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 31",
+      "locator": "pp. 449–450",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-02"
+      "changedAt": "2026-12-12T22:40:00+02:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Risk and diet acceptability.** Shared decision-making states thin-liquid aspiration risk honestly while exploring enjoyment and quality of life (pp. 449–451)."
+          "body": ". Risk and acceptability.** This addresses both."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Thickened versus thin liquids.** Thin liquids move fastest and are aspirated most easily by older adults."
+          "body": ". Thickened worse.** Thin liquids are aspirated most easily."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Viscosity and aspiration risk.** Altering liquid viscosity and food texture directly affects airway protection during swallowing."
+          "body": ". No effect.** Thickness does affect aspiration."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Airway protection and burden.** Thin liquids pose the greatest aspiration hazard when airway closure is delayed. Preserving her favorite coffee warrants candid risk discussion rather than omitting dietary burden."
+          "body": ". Thin protects.** Thin liquids are aspirated most easily."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Clinicians should explain thin-liquid aspiration risk while weighing patient enjoyment and actual intake.** Thickened liquids reduce immediate aspiration on videofluoroscopy, yet dietary restrictions burden quality of life and increase dehydration risk (6% vs 2%). Involving the patient and family supports adherence to realistic feeding goals.\n"
+        "text": "**Thin liquids such as coffee are most easily aspirated, but withholding them affects quality of life and lacks efficacy data, so the diet should also be acceptable to the patient and aligned with her goals.**\n"
       },
       {
         "options": [
@@ -117752,9 +117755,10 @@
         ]
       },
       {
-        "text": "\nReference · Hazzard 8e, pp. 442–444, 449–451. Harrison 22e, p. 296. Robbins, Ann Intern Med 2008."
+        "text": "\nReference · Hazzard 8e, Ch. 31, pp. 449–450."
       }
-    ]
+    ],
+    "content_changed": true
   },
   {
     "id": "mcq-1de979eb6f87a866165b9192",
@@ -138518,19 +138522,19 @@
     "id": "mcq-b405bff777bf6fa7c48f0506",
     "sourceIndex": 1649,
     "kind": "practice",
-    "q": "An 82-year-old African American woman with ESRD on hemodialysis, severe peripheral arterial disease, and diabetes has right-foot gangrene. Vascular surgery recommends below-knee amputation. She refuses, saying she would rather die whole than live in pieces. Her son demands surgery, but psychiatric assessment confirms capacity for this decision. Which clinical action is most appropriate?",
+    "q": "An 82-year-old woman on hemodialysis with severe peripheral arterial disease refuses a below-knee amputation for gangrene, saying she would rather die whole. Her son demands surgery; she has capacity for this decision. What should be done?",
     "o": [
-      "Proceed with amputation because surgery offers a survival benefit",
-      "Honor her refusal and discuss symptom-focused comfort care",
-      "Proceed with amputation based on her son’s consent for surgery",
-      "Reclassify her as incapacitated because she declined recommended care"
+      "Operate because surgery offers survival",
+      "Honor her refusal and discuss comfort care",
+      "Operate on the basis of her son's consent",
+      "Declare her incapacitated for refusing"
     ],
     "c": 1,
     "accepted": [
       1
     ],
     "t": "Hazzard",
-    "explanation": "**Decision-making capacity is specific to the decision at hand.** Ask the patient to explain the options, apply their consequences to her circumstances, reason from her own values and communicate a choice.\n\n**A. Operate for survival benefit.** Performing surgery against the wishes of a patient with confirmed capacity violates self-determination and constitutes unjustified medical paternalism, regardless of survival advantage.\n**B. Honor refusal and provide comfort.** With understanding, appreciation, value-grounded reasoning, and a clear choice formally confirmed, her refusal of amputation is binding and care should focus on comfort and symptom relief.\n**C. Operate using son's consent.** Surrogate decision makers have authority only when the patient lacks capacity for the decision or voluntarily delegates informed consent; family members cannot override a capable patient.\n**D. Reassess solely because she declined.** Explore potentially reversible influences such as delirium or depression when reasoning is impaired. An unconventional choice alone does not establish incapacity.\n\nTrap: Refusing a life-saving intervention or facing strong family opposition may trigger a capacity evaluation, but never invalidates confirmed decision-making capacity.\n\nReference · Hazzard's Geriatric Medicine and Gerontology, 8e, Ch. 10, pp. 151–152, 154, Table 10-1",
+    "explanation": "**Patients have the right to decline medical interventions, and even a decision others see as irrational does not remove a capable person's right to self-determination.**\n\n**A. Operate.** She has capacity and refuses.\n**B. Honor refusal.** This respects her decision.\n**C. Son's consent.** A surrogate does not override a capable patient.\n**D. Declare incapacity.** Refusal itself does not show incapacity.\n\nReference · Hazzard 8e, Ch. 10, pp. 152, 154.",
     "ref": "Hazzard Ch 10 — ASSESSMENT OF DECISIONAL CAPACITY AND COMPETENCIES",
     "images": [],
     "topic": 29,
@@ -138539,46 +138543,46 @@
     "chapterTitle": "Assessment of Decisional Capacity and Competencies",
     "sourceType": "Hazzard practice",
     "sourceChecked": {
-      "release": "v367",
-      "route": "full-treatment-r3",
-      "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed.",
-      "locator": "pp. 151–152, 154",
+      "release": "v671",
+      "route": "fix70a-book-check",
+      "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 10",
+      "locator": "pp. 152, 154",
       "outcome": "VERIFIED",
-      "changedAt": "2026-11-30T03:30:00+00:00"
+      "changedAt": "2026-12-12T22:40:00+02:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Operate for survival benefit.** Performing surgery against the wishes of a patient with confirmed capacity violates self-determination and constitutes unjustified medical paternalism, regardless of survival advantage."
+          "body": ". Operate.** She has capacity and refuses."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Honor refusal and provide comfort.** With understanding, appreciation, value-grounded reasoning, and a clear choice formally confirmed, her refusal of amputation is binding and care should focus on comfort and symptom relief."
+          "body": ". Honor refusal.** This respects her decision."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Operate using son's consent.** Surrogate decision makers have authority only when the patient lacks capacity for the decision or voluntarily delegates informed consent; family members cannot override a capable patient."
+          "body": ". Son's consent.** A surrogate does not override a capable patient."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Reassess solely because she declined.** Explore potentially reversible influences such as delirium or depression when reasoning is impaired. An unconventional choice alone does not establish incapacity."
+          "body": ". Declare incapacity.** Refusal itself does not show incapacity."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Decision-making capacity is specific to the decision at hand.** Ask the patient to explain the options, apply their consequences to her circumstances, reason from her own values and communicate a choice.\n"
+        "text": "**Patients have the right to decline medical interventions, and even a decision others see as irrational does not remove a capable person's right to self-determination.**\n"
       },
       {
         "options": [
@@ -138601,7 +138605,7 @@
         ]
       },
       {
-        "text": "\nTrap: Refusing a life-saving intervention or facing strong family opposition may trigger a capacity evaluation, but never invalidates confirmed decision-making capacity.\n\nReference · Hazzard's Geriatric Medicine and Gerontology, 8e, Ch. 10, pp. 151–152, 154, Table 10-1"
+        "text": "\nReference · Hazzard 8e, Ch. 10, pp. 152, 154."
       }
     ],
     "content_changed": true
@@ -138610,19 +138614,19 @@
     "id": "mcq-d8e73631331c186fe16dd925",
     "sourceIndex": 1650,
     "kind": "practice",
-    "q": "A 79-year-old woman with mild cognitive impairment, legal blindness from macular degeneration, and a recent hip fracture is preparing for discharge from rehabilitation. She lives alone and wants to return home, despite two falls during rehabilitation and a physical therapist's finding that she needs supervision for safe walking. Her daughter requests nursing-home placement. MMSE is 27/30, with orientation and memory errors. What should guide assessment of her ability to decide about returning home?",
+    "q": "A 79-year-old woman with mild cognitive impairment, legal blindness and a recent hip fracture wants to go home alone despite two falls in rehabilitation and needing supervision to walk; her daughter wants nursing-home placement. MMSE is 27. What should guide assessment of her decision?",
     "o": [
-      "Treat the MMSE score of 27/30 as sufficient proof of capacity",
-      "Accept a firm preference for home as proof of intact capacity",
-      "Evaluate her understanding and reasoning about home safety risks",
-      "Adopt her daughter’s safety judgment as the capacity determination"
+      "The MMSE score as proof of capacity",
+      "A firm preference for home as proof of capacity",
+      "Her reasoning about the safety risks at home",
+      "Her daughter's judgment of her safety at home"
     ],
     "c": 2,
     "accepted": [
       2
     ],
     "t": "Hazzard",
-    "explanation": "**Discharge capacity requires assessing the patient's understanding and reasoning about specific home safety risks.** Subtle frontal executive deficits can severely impair safe self-care despite a high MMSE score of 27. Clinicians must deliver risk information accessibly for her blindness and test how she weighs supervision options.\n\n**A. Rely on MMSE score 27/30.** A high screening score never guarantees capacity when frontal executive dysfunction impairs safety.\n**B. Accept firm preference for home.** Stating a preference alone does not prove appreciation of fall risks or supports.\n**C. Evaluate home safety risk reasoning.** An accessible interview tests whether she grasps her supervision needs and fall risks (pp. 152–154).\n**D. Adopt daughter's safety judgment.** Relatives provide useful collateral history, but family opinions never determine decisional capacity.\n\nTrap: A near-normal MMSE score often masks frontal executive deficits that impair safe self-care.",
+    "explanation": "**For self-care decisions, a structured assessment asks the person to understand and appreciate the functional problem, weigh the practicality, risks and benefits of options, choose, and explain why the choice is preferable.**\n\n**A. MMSE.** A score does not settle the decision.\n**B. Firm preference.** Expressing a choice is only one element.\n**C. Understanding risks.** This is the assessment.\n**D. Daughter's view.** Capacity is hers to demonstrate.\n\nReference · Hazzard 8e, Ch. 10, pp. 152, 154.",
     "ref": "Hazzard Ch 10 — ASSESSMENT OF DECISIONAL CAPACITY AND COMPETENCIES",
     "images": [],
     "topic": 29,
@@ -138631,46 +138635,46 @@
     "chapterTitle": "Assessment of Decisional Capacity and Competencies",
     "sourceType": "Hazzard practice",
     "sourceChecked": {
-      "release": "v367",
-      "route": "full-treatment-r3",
-      "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed.",
-      "locator": "pp. 152–154",
+      "release": "v671",
+      "route": "fix70a-book-check",
+      "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 10",
+      "locator": "p. 154",
       "outcome": "VERIFIED",
-      "changedAt": "2026-11-30T03:30:00+00:00"
+      "changedAt": "2026-12-12T22:40:00+02:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Rely on MMSE score 27/30.** A high screening score never guarantees capacity when frontal executive dysfunction impairs safety."
+          "body": ". MMSE.** A score does not settle the decision."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Accept firm preference for home.** Stating a preference alone does not prove appreciation of fall risks or supports."
+          "body": ". Firm preference.** Expressing a choice is only one element."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Evaluate home safety risk reasoning.** An accessible interview tests whether she grasps her supervision needs and fall risks (pp. 152–154)."
+          "body": ". Understanding risks.** This is the assessment."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Adopt daughter's safety judgment.** Relatives provide useful collateral history, but family opinions never determine decisional capacity."
+          "body": ". Daughter's view.** Capacity is hers to demonstrate."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Discharge capacity requires assessing the patient's understanding and reasoning about specific home safety risks.** Subtle frontal executive deficits can severely impair safe self-care despite a high MMSE score of 27. Clinicians must deliver risk information accessibly for her blindness and test how she weighs supervision options.\n"
+        "text": "**For self-care decisions, a structured assessment asks the person to understand and appreciate the functional problem, weigh the practicality, risks and benefits of options, choose, and explain why the choice is preferable.**\n"
       },
       {
         "options": [
@@ -138693,7 +138697,7 @@
         ]
       },
       {
-        "text": "\nTrap: A near-normal MMSE score often masks frontal executive deficits that impair safe self-care."
+        "text": "\nReference · Hazzard 8e, Ch. 10, pp. 152, 154."
       }
     ],
     "content_changed": true
@@ -226464,19 +226468,19 @@
     "id": "mcq-1ef9317d38505c47a9f03c80",
     "sourceIndex": 3681,
     "kind": "practice",
-    "q": "After a stroke, a patient has swallowing difficulty and a wet voice after drinking. No cough occurs during bedside assessment. The team wants to characterize bolus flow and test swallowing adjustments in real time. Which assessment fits this purpose?",
+    "q": "After a stroke, a patient has a wet voice after drinking but no cough at the bedside. The team wants to see bolus flow and test adjustments in real time. Which assessment fits?",
     "o": [
-      "Videofluoroscopic swallowing study with trials of adjustments",
-      "Bedside voice assessment with trials of adjustments",
-      "Observation of a regular meal with trials of adjustments",
-      "Oral motor examination with trials of adjustments"
+      "Videofluoroscopy with trial adjustments",
+      "Bedside voice assessment with trial adjustments",
+      "Watching a regular meal with trial adjustments",
+      "Oral motor examination with trial adjustments"
     ],
     "c": 0,
     "accepted": [
       0
     ],
     "t": "Hazzard",
-    "explanation": "**Videofluoroscopy visualizes bolus flow and permits real-time trials of swallowing adjustments.** Bedside examination can only suspect aspiration from a wet voice because silent aspiration produces no cough. Modified barium swallow imaging captures timing, range of motion, and response to posture or texture changes.\n\n**A. Videofluoroscopy with adjustment trials.** Videofluoroscopy tracks bolus movement in real time while testing postures and consistencies (p. 448). A wet voice after drinking without cough warrants instrumental evaluation for silent aspiration.\n**B. Bedside voice quality check.** Post-swallow voice quality raises suspicion of aspiration during bedside screening. Voice assessment alone cannot image bolus flow or confirm effective adjustments.\n**C. Regular meal observation.** Observing a regular meal completes the bedside evaluation without radiographic visualization. Meal observation misses silent aspiration and cannot trace pharyngeal bolus clearance.\n**D. Oral motor examination.** Oral motor testing evaluates lips, tongue, jaw, palate, and volitional cough. Clinical inspection of oral structures does not visualize pharyngeal bolus transit.\n\nReference · Hazzard 8e, pp. 448–449, Table 31-7. Harrison 22e, p. 296. Stroke Rehabilitation Clinician Handbook, 2020, chapter 6, p. 10.",
+    "explanation": "**A bedside evaluation can only raise suspicion of aspiration, and coughing may be absent; videofluoroscopy records the swallow in motion and allows trial interventions.**\n\n**A. Videofluoroscopy.** This shows bolus flow and tests adjustments.\n**B. Voice.** Bedside signs only raise suspicion.\n**C. Meal.** Observation cannot show bolus flow.\n**D. Oral motor.** This does not show bolus flow.\n\nReference · Hazzard 8e, Ch. 31, pp. 448–449.",
     "ref": "Hazzard Ch 31 — DISORDERS OF SWALLOWING",
     "images": [],
     "topic": 42,
@@ -226485,46 +226489,46 @@
     "chapterTitle": "DISORDERS OF SWALLOWING",
     "sourceType": "Hazzard practice",
     "sourceChecked": {
-      "release": "v435",
-      "route": "section-I-recheck",
-      "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed.",
+      "release": "v671",
+      "route": "fix70a-book-check",
+      "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 31",
       "locator": "p. 448",
       "outcome": "VERIFIED",
-      "changedAt": "2026-10-11T17:02:00.731168+03:00"
+      "changedAt": "2026-12-12T22:40:00+02:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Videofluoroscopy with adjustment trials.** Videofluoroscopy tracks bolus movement in real time while testing postures and consistencies (p. 448). A wet voice after drinking without cough warrants instrumental evaluation for silent aspiration."
+          "body": ". Videofluoroscopy.** This shows bolus flow and tests adjustments."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Bedside voice quality check.** Post-swallow voice quality raises suspicion of aspiration during bedside screening. Voice assessment alone cannot image bolus flow or confirm effective adjustments."
+          "body": ". Voice.** Bedside signs only raise suspicion."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Regular meal observation.** Observing a regular meal completes the bedside evaluation without radiographic visualization. Meal observation misses silent aspiration and cannot trace pharyngeal bolus clearance."
+          "body": ". Meal.** Observation cannot show bolus flow."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Oral motor examination.** Oral motor testing evaluates lips, tongue, jaw, palate, and volitional cough. Clinical inspection of oral structures does not visualize pharyngeal bolus transit."
+          "body": ". Oral motor.** This does not show bolus flow."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Videofluoroscopy visualizes bolus flow and permits real-time trials of swallowing adjustments.** Bedside examination can only suspect aspiration from a wet voice because silent aspiration produces no cough. Modified barium swallow imaging captures timing, range of motion, and response to posture or texture changes.\n"
+        "text": "**A bedside evaluation can only raise suspicion of aspiration, and coughing may be absent; videofluoroscopy records the swallow in motion and allows trial interventions.**\n"
       },
       {
         "options": [
@@ -226547,9 +226551,10 @@
         ]
       },
       {
-        "text": "\nReference · Hazzard 8e, pp. 448–449, Table 31-7. Harrison 22e, p. 296. Stroke Rehabilitation Clinician Handbook, 2020, chapter 6, p. 10."
+        "text": "\nReference · Hazzard 8e, Ch. 31, pp. 448–449."
       }
-    ]
+    ],
+    "content_changed": true
   },
   {
     "id": "mcq-02827a86adff1a68480419d1",
