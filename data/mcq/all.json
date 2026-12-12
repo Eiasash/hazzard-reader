@@ -29743,10 +29743,10 @@
     "id": "mcq-f841cf856a7aeaf4bfa51422",
     "sourceIndex": 468,
     "kind": "practice",
-    "q": "A patient with advanced disease is about to discuss prognosis. Which opening step matches the communication approach described in Hazzard?",
+    "q": "A patient with advanced disease is about to discuss prognosis. Which opening step is most appropriate?",
     "o": [
       "Give a numerical estimate before exploring the patient's wish for information",
-      "Explore current understanding and readiness to discuss the medical future",
+      "Explore current understanding and readiness to talk about the future",
       "Avoid the discussion because it worsens depression and hopelessness",
       "Give a definite estimate to reduce the uncertainty of the prognosis"
     ],
@@ -29755,7 +29755,7 @@
       1
     ],
     "t": "Hazzard",
-    "explanation": "**Ask what the patient understands and wants to know before sharing any prognostic estimate.** Tailor information to their readiness and frame uncertainty as ranges or best-case, worst-case, and typical scenarios. Empathic statements and silence support emotional reactions.\n\n**A. Number first.** Giving numbers before learning what the patient knows skips the opening communication step.\n**B. Understanding and readiness.** Exploring illness understanding and asking permission first guides how much detail to share (p. 1051).\n**C. Avoid the discussion.** Sensitive end-of-life communication helps patients without worsening anxiety, hopelessness, or depression.\n**D. Definite estimate.** Prognostic estimates carry inherent uncertainty and clinicians often overestimate survival three- to fivefold.\n\nTrap: Giving a numerical estimate prematurely skips assessing what the patient wants to hear.",
+    "explanation": "**Before delivering prognosis, it helps to ask about the patient's understanding of the illness and view of the future, and to assess readiness by asking permission to talk about it; the information is then tailored to the patient's wishes.** Good end-of-life communication helps without worsening anxiety, hopelessness or depression.\n\n**A. Number first.** The patient's wish for information is explored before any estimate.\n**B. Explore understanding and readiness.** This is the opening step.\n**C. Avoid the discussion.** Prognosis talk does not worsen anxiety, hopelessness or depression.\n**D. A definite estimate.** Estimates carry uncertainty that should be acknowledged.\n\nReference · Hazzard 8e, pp. 1051–1052.",
     "ref": "Hazzard Ch 67 — PALLIATIVE CARE AND SPECIAL MANAGEMENT ISSUES",
     "images": [],
     "topic": 28,
@@ -29764,46 +29764,46 @@
     "chapterTitle": "PALLIATIVE CARE AND SPECIAL MANAGEMENT ISSUES",
     "sourceType": "Hazzard practice",
     "sourceChecked": {
-      "release": "v435",
-      "route": "section-I-recheck",
+      "release": "v670",
+      "route": "source-review",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed.",
       "locator": "p. 1051",
       "outcome": "VERIFIED",
-      "changedAt": "2026-10-11T17:25:45.066666+03:00"
+      "changedAt": "2026-12-12T23:00:46+02:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Number first.** Giving numbers before learning what the patient knows skips the opening communication step."
+          "body": ". Number first.** The patient's wish for information is explored before any estimate."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Understanding and readiness.** Exploring illness understanding and asking permission first guides how much detail to share (p. 1051)."
+          "body": ". Explore understanding and readiness.** This is the opening step."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Avoid the discussion.** Sensitive end-of-life communication helps patients without worsening anxiety, hopelessness, or depression."
+          "body": ". Avoid the discussion.** Prognosis talk does not worsen anxiety, hopelessness or depression."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Definite estimate.** Prognostic estimates carry inherent uncertainty and clinicians often overestimate survival three- to fivefold."
+          "body": ". A definite estimate.** Estimates carry uncertainty that should be acknowledged."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Ask what the patient understands and wants to know before sharing any prognostic estimate.** Tailor information to their readiness and frame uncertainty as ranges or best-case, worst-case, and typical scenarios. Empathic statements and silence support emotional reactions.\n"
+        "text": "**Before delivering prognosis, it helps to ask about the patient's understanding of the illness and view of the future, and to assess readiness by asking permission to talk about it; the information is then tailored to the patient's wishes.** Good end-of-life communication helps without worsening anxiety, hopelessness or depression.\n"
       },
       {
         "options": [
@@ -29826,9 +29826,10 @@
         ]
       },
       {
-        "text": "\nTrap: Giving a numerical estimate prematurely skips assessing what the patient wants to hear."
+        "text": "\nReference · Hazzard 8e, pp. 1051–1052."
       }
-    ]
+    ],
+    "content_changed": true
   },
   {
     "id": "mcq-138f1df2e5be3c80cb55da87",
@@ -38774,7 +38775,7 @@
     "id": "mcq-11f5a319e218a10a4f547462",
     "sourceIndex": 566,
     "kind": "practice",
-    "q": "A patient with advanced dementia (FAST 7c) develops aspiration pneumonia. Which statement best describes the evidence summarized in Hazzard?",
+    "q": "A patient with advanced dementia (FAST 7c) develops aspiration pneumonia. Which statement about antibiotic treatment is correct?",
     "o": [
       "Antibiotics are associated with longer survival but not improved comfort; treatment should reflect goals of care",
       "Antibiotics are associated with improved comfort more than survival; treatment primarily relieves suffering",
@@ -38786,7 +38787,7 @@
       0
     ],
     "t": "Hazzard",
-    "explanation": "**Antibiotics for pneumonia in advanced dementia extend survival without improving patient comfort.** Treatment choices therefore depend on whether the primary goal is life prolongation or comfort. Opioids, fans, and acetaminophen relieve breathlessness, pain, and fever regardless of antibiotic use.\n\n**A. Longer survival without improved comfort.** Antibiotic therapy prolongs survival in advanced dementia pneumonia without improving comfort scores (p. 1048).\n**B. Improved comfort over survival.** Antibiotics do not improve comfort in advanced dementia and may worsen distress.\n**C. Intravenous therapy adds survival.** Survival does not differ by antibiotic route, while hospitalization and intravenous therapy increase discomfort.\n**D. No survival benefit exists.** Antibiotic treatment does extend survival in advanced dementia pneumonia. Antibiotics remain reasonable when life prolongation matches the patient's goals of care.\n\nTrap: Antibiotics extend survival in advanced dementia, not comfort or symptom relief.",
+    "explanation": "**In advanced dementia, antibiotics for aspiration pneumonia have been associated with improved survival but not improved comfort; IV therapy and hospitalization brought the most discomfort, and the survival benefit was similar regardless of route.** Treatment follows the patient's goals.\n\n**A. Longer survival, not comfort; follow goals.** This matches the evidence.\n**B. Comfort more than survival.** Comfort did not improve.\n**C. IV and hospital better.** The survival benefit was similar across routes.\n**D. No survival benefit.** Antibiotics were associated with improved survival.\n\nReference · Hazzard 8e, p. 1048.",
     "ref": "Hazzard 8e (marked) · p. 1048",
     "images": [],
     "topic": 28,
@@ -38796,46 +38797,46 @@
     "sourceType": "Hazzard practice",
     "label": "Source: Hazzard 8e (marked) · p. 1048",
     "sourceChecked": {
-      "release": "v435",
-      "route": "section-I-recheck",
+      "release": "v670",
+      "route": "source-review",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed.",
       "locator": "p. 1048",
       "outcome": "VERIFIED",
-      "changedAt": "2026-10-11T18:22:04.863896+03:00"
+      "changedAt": "2026-12-12T23:00:46+02:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Longer survival without improved comfort.** Antibiotic therapy prolongs survival in advanced dementia pneumonia without improving comfort scores (p. 1048)."
+          "body": ". Longer survival, not comfort; follow goals.** This matches the evidence."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Improved comfort over survival.** Antibiotics do not improve comfort in advanced dementia and may worsen distress."
+          "body": ". Comfort more than survival.** Comfort did not improve."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Intravenous therapy adds survival.** Survival does not differ by antibiotic route, while hospitalization and intravenous therapy increase discomfort."
+          "body": ". IV and hospital better.** The survival benefit was similar across routes."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". No survival benefit exists.** Antibiotic treatment does extend survival in advanced dementia pneumonia. Antibiotics remain reasonable when life prolongation matches the patient's goals of care."
+          "body": ". No survival benefit.** Antibiotics were associated with improved survival."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Antibiotics for pneumonia in advanced dementia extend survival without improving patient comfort.** Treatment choices therefore depend on whether the primary goal is life prolongation or comfort. Opioids, fans, and acetaminophen relieve breathlessness, pain, and fever regardless of antibiotic use.\n"
+        "text": "**In advanced dementia, antibiotics for aspiration pneumonia have been associated with improved survival but not improved comfort; IV therapy and hospitalization brought the most discomfort, and the survival benefit was similar regardless of route.** Treatment follows the patient's goals.\n"
       },
       {
         "options": [
@@ -38858,9 +38859,10 @@
         ]
       },
       {
-        "text": "\nTrap: Antibiotics extend survival in advanced dementia, not comfort or symptom relief."
+        "text": "\nReference · Hazzard 8e, p. 1048."
       }
-    ]
+    ],
+    "content_changed": true
   },
   {
     "id": "mcq-8316e2fc95e543f3f26c8898",
@@ -39238,7 +39240,7 @@
     "kind": "practice",
     "q": "What causes terminal respiratory secretions ('death rattle') in a dying patient, and what is the appropriate management?",
     "o": [
-      "Pooled airway secretions that cannot be cleared; reposition the patient and consider an antimuscarinic agent if distressing",
+      "Noisy breathing near death; reassure, use non-drug measures, and consider an antimuscarinic if distressing",
       "Acute bacterial respiratory infection; obtain a sputum culture and start broad-spectrum antibiotics",
       "Reversible bronchoconstriction; administer an inhaled short-acting bronchodilator",
       "Acute pulmonary vascular congestion; administer a loop diuretic and restrict fluids"
@@ -39248,7 +39250,7 @@
       0
     ],
     "t": "NICE NG31",
-    "explanation": "**Terminal secretions reflect pooled oropharyngeal fluid managed by repositioning and conditional antimuscarinics.** Loss of gag reflex and dysphagia prevent clearing saliva during the final days. Clinicians reassure families that the noisy breathing rarely causes the patient distress.\n\n**A. Pooled secretions and repositioning.** Repositioning drains pooled secretions while avoiding painful airway suctioning in dying patients (Harrison 22e, pp. 83, 91).\n**B. Bacterial infection and antibiotics.** Noisy terminal secretions do not indicate bacterial pneumonia in dying patients. Cultures and broad-spectrum antibiotics add burden without relieving pooled oral secretions.\n**C. Bronchoconstriction and bronchodilator.** Upper airway secretion rattles differ clinically from wheezing caused by narrowed bronchi.\n**D. Pulmonary congestion and diuretic.** Terminal airway noise stems from uncleared saliva rather than pulmonary vascular overload.\n\nTrap: Death rattle sounds alarming, yet suctioning causes discomfort and antibiotics are unnecessary.",
+    "explanation": "**Noisy respiratory secretions in the last days of life are assessed for likely causes, and those present are reassured that, though distressing, the noise is unlikely to cause the dying person discomfort.** Non-drug measures come first; if the secretions distress the patient, a trial of atropine, glycopyrronium or hyoscine is considered, watching for delirium and sedation.\n\n**A. Reassure, non-drug measures, antimuscarinic if distressing.** This is the recommended management.\n**B. Infection and antibiotics.** Noisy secretions in the dying are not treated as an acute infection.\n**C. Bronchospasm.** A bronchodilator is not the treatment for noisy secretions.\n**D. Pulmonary congestion.** Diuretics are not the recommended treatment.\n\nReference · NICE NG31, recommendations 1.5.29–1.5.34.",
     "ref": "NICE NG31, Care of dying adults in the last days of life, §§1.5.26–1.5.33 (not from Hazzard; Ch 67)",
     "images": [],
     "topic": 28,
@@ -39261,34 +39263,34 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Pooled secretions and repositioning.** Repositioning drains pooled secretions while avoiding painful airway suctioning in dying patients (Harrison 22e, pp. 83, 91)."
+          "body": ". Reassure, non-drug measures, antimuscarinic if distressing.** This is the recommended management."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Bacterial infection and antibiotics.** Noisy terminal secretions do not indicate bacterial pneumonia in dying patients. Cultures and broad-spectrum antibiotics add burden without relieving pooled oral secretions."
+          "body": ". Infection and antibiotics.** Noisy secretions in the dying are not treated as an acute infection."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Bronchoconstriction and bronchodilator.** Upper airway secretion rattles differ clinically from wheezing caused by narrowed bronchi."
+          "body": ". Bronchospasm.** A bronchodilator is not the treatment for noisy secretions."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Pulmonary congestion and diuretic.** Terminal airway noise stems from uncleared saliva rather than pulmonary vascular overload."
+          "body": ". Pulmonary congestion.** Diuretics are not the recommended treatment."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Terminal secretions reflect pooled oropharyngeal fluid managed by repositioning and conditional antimuscarinics.** Loss of gag reflex and dysphagia prevent clearing saliva during the final days. Clinicians reassure families that the noisy breathing rarely causes the patient distress.\n"
+        "text": "**Noisy respiratory secretions in the last days of life are assessed for likely causes, and those present are reassured that, though distressing, the noise is unlikely to cause the dying person discomfort.** Non-drug measures come first; if the secretions distress the patient, a trial of atropine, glycopyrronium or hyoscine is considered, watching for delirium and sedation.\n"
       },
       {
         "options": [
@@ -39311,17 +39313,17 @@
         ]
       },
       {
-        "text": "\nTrap: Death rattle sounds alarming, yet suctioning causes discomfort and antibiotics are unnecessary."
+        "text": "\nReference · NICE NG31, recommendations 1.5.29–1.5.34."
       }
     ],
     "content_changed": true,
     "sourceChecked": {
-      "release": "v393",
-      "route": "audit-1202-g5",
-      "source": "NICE NG31: Care of dying adults in the last days of life (not from Hazzard)",
-      "locator": "sections 1.5.26–1.5.33",
+      "release": "v670",
+      "route": "source-review",
+      "source": "NICE NG31, Care of dying adults in the last days of life",
+      "locator": "recommendations 1.5.29–1.5.34",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-02"
+      "changedAt": "2026-12-12T23:00:46+02:00"
     }
   },
   {
@@ -59102,7 +59104,7 @@
     "id": "mcq-e445579e30c9966d2042ad19",
     "sourceIndex": 787,
     "kind": "practice",
-    "q": "A 72-year-old woman with metastatic breast cancer diagnosed six months ago has worsening fatigue, reduced appetite, and mild dyspnea over a month. Chemotherapy is controlling the disease, but her ECOG performance status has declined from 1 to 2. Her daughter is concerned about quality of life. Alongside assessment of the new symptoms, which approach to palliative care is supported by Hazzard?",
+    "q": "A 72-year-old woman with metastatic breast cancer diagnosed six months ago has worsening fatigue, reduced appetite, and mild dyspnea over a month. Chemotherapy is controlling the disease, but her ECOG performance status has declined from 1 to 2. Her daughter is concerned about quality of life. Alongside assessment of the new symptoms, when should palliative care be involved?",
     "o": [
       "Offer a palliative consultation during her current oncology treatment.",
       "Refer at the end of the chemotherapy course.",
@@ -59114,7 +59116,7 @@
       0
     ],
     "t": "Hazzard",
-    "explanation": "**Offer palliative care early alongside active cancer treatment, not after it fails.** Concurrent palliative care improves quality of life, eases depression, and may lengthen survival. Early referral allows months for symptom and support benefits to develop.\n\n**A. Consult during current treatment.** Concurrent consultation addresses her fatigue, dyspnea, and family distress right away (pp. 1045, 1047).\n**B. Refer after chemotherapy ends.** Delaying palliative care until chemotherapy finishes sacrifices months of symptom relief. Ending chemotherapy is a time to revisit goals, not start support.\n**C. Wait for radiologic progression.** Palliative care follows symptom need rather than imaging progression. Her declining function and dyspnea justify support regardless of tumor stability.\n**D. Wait for terminal hospice referral.** Hospice applies to limited end-of-life prognosis after stopping disease therapy. Waiting for hospice eligibility leaves months of treatable symptoms unmanaged.\n\nReference · Hazzard 8e, pp. 1045, 1047. Temel et al. N Engl J Med 2010. Zimmermann et al. Lancet 2014.",
+    "explanation": "**Palliative care is appropriate at any stage of a serious illness and can be given together with curative treatment.** Early palliative care alongside cancer treatment improved quality of life, and early referral matters.\n\n**A. Consult now, during treatment.** Palliative care runs alongside her oncology care.\n**B. After chemotherapy.** Waiting loses the benefit of early concurrent care.\n**C. After progression.** Palliative care does not wait for progression.\n**D. Hospice once terminal.** Palliative care is not limited to the end of life.\n\nReference · Hazzard 8e, pp. 1045, 1047.",
     "ref": "Hazzard Ch 67 — PALLIATIVE CARE AND SPECIAL MANAGEMENT ISSUES",
     "images": [],
     "topic": 28,
@@ -59123,46 +59125,46 @@
     "chapterTitle": "PALLIATIVE CARE AND SPECIAL MANAGEMENT ISSUES",
     "sourceType": "Hazzard practice",
     "sourceChecked": {
-      "release": "v435",
-      "route": "section-I-recheck",
+      "release": "v670",
+      "route": "source-review",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed.",
       "locator": "pp. 1045, 1047",
       "outcome": "VERIFIED",
-      "changedAt": "2026-10-11T18:46:29.394019+03:00"
+      "changedAt": "2026-12-12T23:00:46+02:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Consult during current treatment.** Concurrent consultation addresses her fatigue, dyspnea, and family distress right away (pp. 1045, 1047)."
+          "body": ". Consult now, during treatment.** Palliative care runs alongside her oncology care."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Refer after chemotherapy ends.** Delaying palliative care until chemotherapy finishes sacrifices months of symptom relief. Ending chemotherapy is a time to revisit goals, not start support."
+          "body": ". After chemotherapy.** Waiting loses the benefit of early concurrent care."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Wait for radiologic progression.** Palliative care follows symptom need rather than imaging progression. Her declining function and dyspnea justify support regardless of tumor stability."
+          "body": ". After progression.** Palliative care does not wait for progression."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Wait for terminal hospice referral.** Hospice applies to limited end-of-life prognosis after stopping disease therapy. Waiting for hospice eligibility leaves months of treatable symptoms unmanaged."
+          "body": ". Hospice once terminal.** Palliative care is not limited to the end of life."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Offer palliative care early alongside active cancer treatment, not after it fails.** Concurrent palliative care improves quality of life, eases depression, and may lengthen survival. Early referral allows months for symptom and support benefits to develop.\n"
+        "text": "**Palliative care is appropriate at any stage of a serious illness and can be given together with curative treatment.** Early palliative care alongside cancer treatment improved quality of life, and early referral matters.\n"
       },
       {
         "options": [
@@ -59185,9 +59187,10 @@
         ]
       },
       {
-        "text": "\nReference · Hazzard 8e, pp. 1045, 1047. Temel et al. N Engl J Med 2010. Zimmermann et al. Lancet 2014."
+        "text": "\nReference · Hazzard 8e, pp. 1045, 1047."
       }
-    ]
+    ],
+    "content_changed": true
   },
   {
     "id": "mcq-d5b75af017acdfc07fa6a4a2",
@@ -59566,7 +59569,7 @@
     "q": "An 85-year-old woman has metastatic breast cancer. Palliative chemotherapy initially helped, but after eight months she has increasing fatigue, two recent falls, and a decline in ECOG performance status from 2 to 3. She wishes to stop chemotherapy, prioritize comfort, and remain at home. Her physicians estimate a prognosis of less than six months if the disease follows its expected course. Which plan best matches her stated goals?",
     "o": [
       "Continue the current chemotherapy and add fall-focused physical therapy",
-      "Arrange hospice care focused on comfort and support at home",
+      "Arrange hospice care focused on symptom relief and support",
       "Change to another chemotherapy regimen with a lower treatment burden",
       "Increase palliative visits while continuing the current chemotherapy"
     ],
@@ -59575,7 +59578,7 @@
       1
     ],
     "t": "Hazzard",
-    "explanation": "**Hospice fits patients with limited prognosis who stop disease therapy for home comfort.** Interdisciplinary hospice teams manage symptoms and support families without aiming to shorten or prolong life. Home hospice honors her choice to discontinue chemotherapy and remain in her residence.\n\n**A. Continue chemotherapy with therapy.** Continuing chemotherapy overrides her stated wish to stop cancer treatment and prioritize comfort at home.\n**B. Home hospice for comfort.** Home hospice delivers interdisciplinary symptom relief matching her prognosis after stopping disease-directed therapy (pp. 1045–1047).\n**C. Switch to lighter regimen.** Switching to a lower-burden regimen still delivers cancer-directed treatment that this patient has explicitly declined.\n**D. More palliative visits with chemotherapy.** Concurrent palliative care suits patients pursuing ongoing therapy, whereas stopping chemotherapy shifts care to hospice.\n\nTrap: Concurrent palliative care fits ongoing therapy, whereas stopping treatment shifts care to hospice.",
+    "explanation": "**Hospice is a specialized form of palliative care for patients with limited life expectancy, generally a prognosis of 6 months or less if the illness runs its usual course.** It neither shortens nor prolongs life, provides comfort and support, and allows patients to die at home when that is their wish.\n\n**A. Continue chemotherapy.** She has chosen to stop.\n**B. Hospice at home.** This fits her goals and prognosis.\n**C. Another regimen.** She wants to stop disease treatment.\n**D. Palliative visits with chemotherapy.** Concurrent care fits those still on treatment, which she is ending.\n\nReference · Hazzard 8e, pp. 1045–1047.",
     "ref": "Hazzard Ch 67 — PALLIATIVE CARE AND SPECIAL MANAGEMENT ISSUES",
     "images": [],
     "topic": 28,
@@ -59584,46 +59587,46 @@
     "chapterTitle": "PALLIATIVE CARE AND SPECIAL MANAGEMENT ISSUES",
     "sourceType": "Hazzard practice",
     "sourceChecked": {
-      "release": "v393",
-      "route": "audit-1202-g5",
+      "release": "v670",
+      "route": "source-review",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed.",
       "locator": "pp. 1045–1047",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-02"
+      "changedAt": "2026-12-12T23:00:46+02:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Continue chemotherapy with therapy.** Continuing chemotherapy overrides her stated wish to stop cancer treatment and prioritize comfort at home."
+          "body": ". Continue chemotherapy.** She has chosen to stop."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Home hospice for comfort.** Home hospice delivers interdisciplinary symptom relief matching her prognosis after stopping disease-directed therapy (pp. 1045–1047)."
+          "body": ". Hospice at home.** This fits her goals and prognosis."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Switch to lighter regimen.** Switching to a lower-burden regimen still delivers cancer-directed treatment that this patient has explicitly declined."
+          "body": ". Another regimen.** She wants to stop disease treatment."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". More palliative visits with chemotherapy.** Concurrent palliative care suits patients pursuing ongoing therapy, whereas stopping chemotherapy shifts care to hospice."
+          "body": ". Palliative visits with chemotherapy.** Concurrent care fits those still on treatment, which she is ending."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Hospice fits patients with limited prognosis who stop disease therapy for home comfort.** Interdisciplinary hospice teams manage symptoms and support families without aiming to shorten or prolong life. Home hospice honors her choice to discontinue chemotherapy and remain in her residence.\n"
+        "text": "**Hospice is a specialized form of palliative care for patients with limited life expectancy, generally a prognosis of 6 months or less if the illness runs its usual course.** It neither shortens nor prolongs life, provides comfort and support, and allows patients to die at home when that is their wish.\n"
       },
       {
         "options": [
@@ -59646,7 +59649,7 @@
         ]
       },
       {
-        "text": "\nTrap: Concurrent palliative care fits ongoing therapy, whereas stopping treatment shifts care to hospice."
+        "text": "\nReference · Hazzard 8e, pp. 1045–1047."
       }
     ],
     "content_changed": true
@@ -72111,7 +72114,7 @@
       2
     ],
     "t": "Hazzard",
-    "explanation": "**A capable patient's informed care preference determines the plan over family objections.** Treating clinicians assess capacity through understanding, appreciation, reasoning, and expressing a choice. Delirium, depression, and uncontrolled pain must be excluded before confirming capacity.\n\n**A. Let daughter choose care plan.** Surrogate decision-makers act only when a patient lacks medical decision-making capacity. Competent patients hold moral and legal authority to refuse life-prolonging treatment.\n**B. Require psychiatric capacity reconfirmation.** Treating clinicians routinely determine capacity without needing specialist confirmation when assessments are clear.\n**C. Document choice and plan comfort.** Recording her capacity assessment and informed choice lets the team build comfort care (pp. 151–152, 1045–1046).\n**D. Automatic ethics committee referral.** Routine ethics referral delays care when decision-making authority is already unambiguous. Ethics consultation is reserved for intractable conflicts or complex moral uncertainty.\n\nTrap: Family disagreement does not override or reopen a capable patient's informed decision.",
+    "explanation": "**A capable decision requires understanding, appreciation, reasoning and expressing a choice; once these are confirmed, the patient's own choice guides care.** Palliative care then matches care to her goals.\n\n**A. Daughter decides.** A capable patient makes her own decision.\n**B. Psychiatry first.** Capacity has already been assessed and confirmed.\n**C. Document her choice and plan comfort care.** This respects a capable decision.\n**D. Automatic ethics referral.** Family disagreement does not override a capable patient.\n\nReference · Hazzard 8e, pp. 151–152, 1045, Table 10-1.",
     "ref": "Hazzard Ch 67 — PALLIATIVE CARE AND SPECIAL MANAGEMENT ISSUES",
     "images": [],
     "topic": 29,
@@ -72124,34 +72127,34 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Let daughter choose care plan.** Surrogate decision-makers act only when a patient lacks medical decision-making capacity. Competent patients hold moral and legal authority to refuse life-prolonging treatment."
+          "body": ". Daughter decides.** A capable patient makes her own decision."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Require psychiatric capacity reconfirmation.** Treating clinicians routinely determine capacity without needing specialist confirmation when assessments are clear."
+          "body": ". Psychiatry first.** Capacity has already been assessed and confirmed."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Document choice and plan comfort.** Recording her capacity assessment and informed choice lets the team build comfort care (pp. 151–152, 1045–1046)."
+          "body": ". Document her choice and plan comfort care.** This respects a capable decision."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Automatic ethics committee referral.** Routine ethics referral delays care when decision-making authority is already unambiguous. Ethics consultation is reserved for intractable conflicts or complex moral uncertainty."
+          "body": ". Automatic ethics referral.** Family disagreement does not override a capable patient."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**A capable patient's informed care preference determines the plan over family objections.** Treating clinicians assess capacity through understanding, appreciation, reasoning, and expressing a choice. Delirium, depression, and uncontrolled pain must be excluded before confirming capacity.\n"
+        "text": "**A capable decision requires understanding, appreciation, reasoning and expressing a choice; once these are confirmed, the patient's own choice guides care.** Palliative care then matches care to her goals.\n"
       },
       {
         "options": [
@@ -72174,16 +72177,16 @@
         ]
       },
       {
-        "text": "\nTrap: Family disagreement does not override or reopen a capable patient's informed decision."
+        "text": "\nReference · Hazzard 8e, pp. 151–152, 1045, Table 10-1."
       }
     ],
     "sourceChecked": {
-      "release": "v393",
-      "route": "audit-1202-g5",
+      "release": "v670",
+      "route": "source-review",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed.",
-      "locator": "pp. 151–152, 1045–1046",
+      "locator": "p. 152, Table 10-1; p. 1045",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-02"
+      "changedAt": "2026-12-12T23:00:46+02:00"
     },
     "content_changed": true
   },
@@ -80073,7 +80076,7 @@
     "kind": "practice",
     "q": "An 86-year-old nursing-home resident with advanced Parkinson disease is hospitalized with aspiration pneumonia. She is bedbound, needs a pureed diet, and has lost 7 kg over three months. She takes carbidopa–levodopa, quetiapine 25 mg at bedtime for hallucinations, and mirtazapine 15 mg for depression; creatinine clearance is 32 mL/min. After stabilization, her daughter asks about tube feeding. The patient and family choose comfort-focused care, and her clinicians estimate a terminal prognosis of less than six months if the illness follows its expected course. Which service model fits these established goals and eligibility?",
     "o": [
-      "Hospice services for comfort and family support.",
+      "Hospice services for symptom relief and support.",
       "An intensive rehabilitation program with daily therapy targets.",
       "Disease-directed treatment aimed primarily at prolonging life.",
       "A procedural referral for feeding-tube assessment."
@@ -80083,7 +80086,7 @@
       0
     ],
     "t": "Hazzard",
-    "explanation": "**Hospice fits patients with limited life expectancy when comfort-focused goals are established.** Advanced neurologic illnesses with severe dependence, dysphagia, and aspiration pneumonia carry poor prognoses. Hospice provides medical, psychosocial, and family support without aiming to hasten or prolong death.\n\n**A. Hospice for comfort and support.** Hospice manages distressing symptoms and supports family caregivers right in the nursing home (pp. 1045–1047).\n**B. Intensive daily rehabilitation.** Intensive rehabilitation assumes restorative goals and physiological reserve that severe frailty lacks.\n**C. Life-prolonging disease treatment.** Organizing care around life prolongation contradicts the patient's and family's comfort goals.\n**D. Procedural feeding-tube referral.** Feeding tubes do not prevent aspiration of saliva or reflux in severe Parkinson dysphagia.\n\nReference · Hazzard 8e, pp. 1045–1048. Harrison 22e, pp. 76, 296.",
+    "explanation": "**Hospice provides medical, psychosocial and spiritual support and family support, including bereavement care, for patients with a prognosis of 6 months or less.** Feeding tubes are not recommended in advanced dementia; assisted oral feeding is preferred.\n\n**A. Hospice.** This fits comfort goals with a prognosis under 6 months.\n**B. Intensive rehabilitation.** Severely frail patients may not benefit and may be harmed.\n**C. Life-prolonging treatment.** The family has chosen comfort.\n**D. Feeding-tube referral.** Tube feeding does not fit comfort goals and has not shown benefit.\n\nReference · Hazzard 8e, pp. 1045–1046, 1048–1049.",
     "ref": "Hazzard Ch 67 — PALLIATIVE CARE AND SPECIAL MANAGEMENT ISSUES",
     "images": [],
     "topic": 28,
@@ -80092,46 +80095,46 @@
     "chapterTitle": "PALLIATIVE CARE AND SPECIAL MANAGEMENT ISSUES",
     "sourceType": "Hazzard practice",
     "sourceChecked": {
-      "release": "v393",
-      "route": "audit-1202-g5",
+      "release": "v670",
+      "route": "source-review",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed.",
-      "locator": "pp. 1045–1047",
+      "locator": "pp. 1045–1046; p. 1048",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-02"
+      "changedAt": "2026-12-12T23:00:46+02:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Hospice for comfort and support.** Hospice manages distressing symptoms and supports family caregivers right in the nursing home (pp. 1045–1047)."
+          "body": ". Hospice.** This fits comfort goals with a prognosis under 6 months."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Intensive daily rehabilitation.** Intensive rehabilitation assumes restorative goals and physiological reserve that severe frailty lacks."
+          "body": ". Intensive rehabilitation.** Severely frail patients may not benefit and may be harmed."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Life-prolonging disease treatment.** Organizing care around life prolongation contradicts the patient's and family's comfort goals."
+          "body": ". Life-prolonging treatment.** The family has chosen comfort."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Procedural feeding-tube referral.** Feeding tubes do not prevent aspiration of saliva or reflux in severe Parkinson dysphagia."
+          "body": ". Feeding-tube referral.** Tube feeding does not fit comfort goals and has not shown benefit."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Hospice fits patients with limited life expectancy when comfort-focused goals are established.** Advanced neurologic illnesses with severe dependence, dysphagia, and aspiration pneumonia carry poor prognoses. Hospice provides medical, psychosocial, and family support without aiming to hasten or prolong death.\n"
+        "text": "**Hospice provides medical, psychosocial and spiritual support and family support, including bereavement care, for patients with a prognosis of 6 months or less.** Feeding tubes are not recommended in advanced dementia; assisted oral feeding is preferred.\n"
       },
       {
         "options": [
@@ -80154,7 +80157,7 @@
         ]
       },
       {
-        "text": "\nReference · Hazzard 8e, pp. 1045–1048. Harrison 22e, pp. 76, 296."
+        "text": "\nReference · Hazzard 8e, pp. 1045–1046, 1048–1049."
       }
     ],
     "content_changed": true
@@ -82898,7 +82901,7 @@
       2
     ],
     "t": "Hazzard",
-    "explanation": "**Palliative care is added alongside disease treatment rather than replacing it.** For serious heart and lung disease, it relieves breathlessness and aligns care with patient goals. Clinicians balance symptom control, function, risk mitigation, and survival individually.\n\n**A. Only after curative treatment.** Palliative care applies at any illness stage alongside active treatment.\n**B. Life prolongation as primary goal.** Palliative care weighs life prolongation against function, harm reduction, and comfort. Survival is not a fixed primary target overriding the patient's wishes.\n**C. Symptoms alongside treatment and goals.** The palliative team treats breathlessness while cardiac and pulmonary therapies continue (p.1045).\n**D. Normalizing disease measurements.** Physiologic targets belong to disease-directed care rather than palliative goals. Palliative care measures success by symptoms, function, and quality of life.\n\nReference · Hazzard 8e, p. 1045. Harrison 22e, pp. 75, 77.",
+    "explanation": "**Palliative care relieves the symptoms, pain and stress of serious illness to improve quality of life for patient and family; it suits any diagnosis and any stage and can be provided together with curative treatment.**\n\n**A. Only at the final stage.** It fits any stage.\n**B. Prolonging life first.** Its aim is quality of life.\n**C. Symptoms alongside treatment and goals.** This is palliative care.\n**D. Normal measurements.** The focus is the patient, not the numbers.\n\nReference · Hazzard 8e, p. 1045.",
     "ref": "Hazzard 8e (marked) · p.1045",
     "images": [],
     "topic": 28,
@@ -82908,46 +82911,46 @@
     "sourceType": "Hazzard practice",
     "label": "Source: Hazzard 8e (marked) · p.1045",
     "sourceChecked": {
-      "release": "v354",
-      "route": "audit",
+      "release": "v670",
+      "route": "source-review",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed.",
       "locator": "p. 1045",
       "outcome": "VERIFIED",
-      "changedAt": "2026-11-29T18:00:00Z"
+      "changedAt": "2026-12-12T23:00:46+02:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Only after curative treatment.** Palliative care applies at any illness stage alongside active treatment."
+          "body": ". Only at the final stage.** It fits any stage."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Life prolongation as primary goal.** Palliative care weighs life prolongation against function, harm reduction, and comfort. Survival is not a fixed primary target overriding the patient's wishes."
+          "body": ". Prolonging life first.** Its aim is quality of life."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Symptoms alongside treatment and goals.** The palliative team treats breathlessness while cardiac and pulmonary therapies continue (p.1045)."
+          "body": ". Symptoms alongside treatment and goals.** This is palliative care."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Normalizing disease measurements.** Physiologic targets belong to disease-directed care rather than palliative goals. Palliative care measures success by symptoms, function, and quality of life."
+          "body": ". Normal measurements.** The focus is the patient, not the numbers."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Palliative care is added alongside disease treatment rather than replacing it.** For serious heart and lung disease, it relieves breathlessness and aligns care with patient goals. Clinicians balance symptom control, function, risk mitigation, and survival individually.\n"
+        "text": "**Palliative care relieves the symptoms, pain and stress of serious illness to improve quality of life for patient and family; it suits any diagnosis and any stage and can be provided together with curative treatment.**\n"
       },
       {
         "options": [
@@ -82970,7 +82973,7 @@
         ]
       },
       {
-        "text": "\nReference · Hazzard 8e, p. 1045. Harrison 22e, pp. 75, 77."
+        "text": "\nReference · Hazzard 8e, p. 1045."
       }
     ],
     "content_changed": true
@@ -85463,9 +85466,9 @@
     "id": "mcq-a93d9b13bbae2880c6d5dfc4",
     "sourceIndex": 1074,
     "kind": "practice",
-    "q": "A 77-year-old man with heart failure and multimorbidity has stabilized after hospitalization but continues to have symptoms and treatment burden. A palliative care consultation is being considered. Which description of its role matches Hazzard?",
+    "q": "A 77-year-old man with heart failure and multimorbidity has stabilized after hospitalization but continues to have symptoms and treatment burden. A palliative care consultation is being considered. What is its role?",
     "o": [
-      "Improve quality of life and relieve symptoms alongside disease treatment",
+      "Improve quality of life and relieve distress alongside disease treatment",
       "Replace disease treatment after determining that the illness is terminal",
       "Defer symptom treatment until a decision is made to stop curative care",
       "Shorten the remaining lifespan as the central purpose of supportive care"
@@ -85475,7 +85478,7 @@
       0
     ],
     "t": "Hazzard",
-    "explanation": "**Palliative care relieves symptoms and clarifies goals alongside ongoing disease-directed heart failure treatment.** It fits any stage of serious illness rather than replacing beneficial therapy. In multimorbidity, consultation weighs treatment burden against patient preferences.\n\n**A. Quality of life alongside treatment.** Concurrent palliative care eases symptoms and reduces hospitalizations in heart failure (p. 1045).\n**B. Replace treatment once terminal.** Palliative consultation requires neither a terminal label nor stopping disease therapy. Stopping treatment is a separate later choice such as hospice enrollment.\n**C. Defer symptom treatment.** Symptom relief is the core purpose of palliative care and begins immediately.\n**D. Shorten remaining lifespan.** Neither palliative care nor hospice aims to shorten a patient's lifespan. Supportive care focuses on living as fully and comfortably as possible.\n\nReference · Hazzard 8e, pp. 1045, 1047.",
+    "explanation": "**Palliative care aims to improve quality of life for the patient and family by relieving symptoms and stress; it can be provided together with disease-directed treatment at any stage.**\n\n**A. Quality of life with treatment.** This is its role.\n**B. Replaces treatment.** It works alongside treatment.\n**C. Defers symptom care.** Symptom relief is its core.\n**D. Shortens life.** Palliative care does not aim to shorten life.\n\nReference · Hazzard 8e, pp. 1045, 1047.",
     "ref": "Hazzard Ch 67 — PALLIATIVE CARE AND SPECIAL MANAGEMENT ISSUES",
     "images": [],
     "topic": 28,
@@ -85484,46 +85487,46 @@
     "chapterTitle": "PALLIATIVE CARE AND SPECIAL MANAGEMENT ISSUES",
     "sourceType": "Hazzard practice",
     "sourceChecked": {
-      "release": "v435",
-      "route": "section-I-recheck",
+      "release": "v670",
+      "route": "source-review",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed.",
       "locator": "p. 1045",
       "outcome": "VERIFIED",
-      "changedAt": "2026-10-11T17:02:00.731168+03:00"
+      "changedAt": "2026-12-12T23:00:46+02:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Quality of life alongside treatment.** Concurrent palliative care eases symptoms and reduces hospitalizations in heart failure (p. 1045)."
+          "body": ". Quality of life with treatment.** This is its role."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Replace treatment once terminal.** Palliative consultation requires neither a terminal label nor stopping disease therapy. Stopping treatment is a separate later choice such as hospice enrollment."
+          "body": ". Replaces treatment.** It works alongside treatment."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Defer symptom treatment.** Symptom relief is the core purpose of palliative care and begins immediately."
+          "body": ". Defers symptom care.** Symptom relief is its core."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Shorten remaining lifespan.** Neither palliative care nor hospice aims to shorten a patient's lifespan. Supportive care focuses on living as fully and comfortably as possible."
+          "body": ". Shortens life.** Palliative care does not aim to shorten life."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Palliative care relieves symptoms and clarifies goals alongside ongoing disease-directed heart failure treatment.** It fits any stage of serious illness rather than replacing beneficial therapy. In multimorbidity, consultation weighs treatment burden against patient preferences.\n"
+        "text": "**Palliative care aims to improve quality of life for the patient and family by relieving symptoms and stress; it can be provided together with disease-directed treatment at any stage.**\n"
       },
       {
         "options": [
@@ -85548,7 +85551,8 @@
       {
         "text": "\nReference · Hazzard 8e, pp. 1045, 1047."
       }
-    ]
+    ],
+    "content_changed": true
   },
   {
     "id": "mcq-7e0921b0b1e890a45f22581a",
@@ -106317,7 +106321,7 @@
       2
     ],
     "t": "Hazzard",
-    "explanation": "**Advance care planning aligns medical treatments with the patient's own values and preferences.** Ongoing conversations translate priorities such as staying home into concrete care decisions. Advance care planning raises patient and surrogate satisfaction without increasing anxiety.\n\n**A. Usual life-prolongation target.** Standard survival targets do not automatically reflect an individual patient's goals. Life prolongation leads care only when living longer is her stated priority.\n**B. Full single-disease protocols.** Applying every disease protocol ignores patient preferences and treatment complexity in multimorbidity.\n**C. Align treatments with values.** Goals discussions turn her desire to stay home into specific treatment choices (pp.1052, 1082).\n**D. Maximum intensity at home.** Delivering intensive care at home addresses location rather than treatment goals.\n\nReference · Hazzard 8e, pp. 1045, 1049, 1052.",
+    "explanation": "**Advance care planning helps people understand and share their values, goals and preferences; its focus is meaningful conversations that create a care plan aligning recommended treatments with those preferences.**\n\n**A. Usual life-prolongation target.** The plan follows her goals, not a disease target.\n**B. Full protocol for each disease.** The plan is individualized.\n**C. Align treatment with her values.** This is the purpose.\n**D. Maximum intensity at home.** Intensity is set by her goals.\n\nReference · Hazzard 8e, pp. 1045, 1052.",
     "ref": "Hazzard 8e (marked) · pp.1052, 1082",
     "images": [],
     "topic": 28,
@@ -106328,46 +106332,46 @@
     "topics": [],
     "label": "Source: Hazzard 8e (marked) · pp.1052, 1082",
     "sourceChecked": {
-      "release": "v435",
-      "route": "section-I-recheck",
+      "release": "v670",
+      "route": "source-review",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed.",
       "locator": "p. 1052",
       "outcome": "VERIFIED",
-      "changedAt": "2026-10-10T21:50:07.469320+03:00"
+      "changedAt": "2026-12-12T23:00:46+02:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Usual life-prolongation target.** Standard survival targets do not automatically reflect an individual patient's goals. Life prolongation leads care only when living longer is her stated priority."
+          "body": ". Usual life-prolongation target.** The plan follows her goals, not a disease target."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Full single-disease protocols.** Applying every disease protocol ignores patient preferences and treatment complexity in multimorbidity."
+          "body": ". Full protocol for each disease.** The plan is individualized."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Align treatments with values.** Goals discussions turn her desire to stay home into specific treatment choices (pp.1052, 1082)."
+          "body": ". Align treatment with her values.** This is the purpose."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Maximum intensity at home.** Delivering intensive care at home addresses location rather than treatment goals."
+          "body": ". Maximum intensity at home.** Intensity is set by her goals."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Advance care planning aligns medical treatments with the patient's own values and preferences.** Ongoing conversations translate priorities such as staying home into concrete care decisions. Advance care planning raises patient and surrogate satisfaction without increasing anxiety.\n"
+        "text": "**Advance care planning helps people understand and share their values, goals and preferences; its focus is meaningful conversations that create a care plan aligning recommended treatments with those preferences.**\n"
       },
       {
         "options": [
@@ -106390,7 +106394,7 @@
         ]
       },
       {
-        "text": "\nReference · Hazzard 8e, pp. 1045, 1049, 1052."
+        "text": "\nReference · Hazzard 8e, pp. 1045, 1052."
       }
     ]
   },
@@ -120347,7 +120351,7 @@
     "id": "mcq-dfe37bb79dbb60008ac1ddf5",
     "sourceIndex": 1453,
     "kind": "practice",
-    "q": "An 82-year-old man with hip osteoarthritis and early frailty is referred for prehabilitation before surgery. Inadequate nutritional intake is also identified. Which program is consistent with Hazzard's approach to early frailty?",
+    "q": "An 82-year-old man with hip osteoarthritis and early frailty is referred for prehabilitation before surgery. Inadequate nutritional intake is also identified. Which program is most appropriate for early frailty?",
     "o": [
       "Correct nutritional inadequacy and incorporate resistance exercise",
       "Correct nutritional inadequacy and postpone exercise until surgery",
@@ -120359,7 +120363,7 @@
       0
     ],
     "t": "Hazzard",
-    "explanation": "**Early frailty responds best to nutritional correction combined with resistance exercise.** Strengthening exercise improves muscle mass, strength, and walking speed in frail adults. Nutritional supplementation appears effective only when paired with resistance training.\n\n**A. Nutrition plus resistance exercise.** Combining resistance training with nutrition builds preoperative strength during early frailty (p. 1049).\n**B. Postpone exercise until surgery.** Waiting until after surgery forfeits the preoperative window for physical conditioning.\n**C. Reduce activity to conserve energy.** Cutting physical activity worsens the weakness and slowing that define early frailty.\n**D. Rely on prolonged rest.** Prolonged rest accelerates deconditioning and offers no muscle training stimulus.\n\nReference · Hazzard 8e, pp. 621, 1048–1049, Table 67-2.",
+    "explanation": "**Early frailty is most responsive to intervention: resistance and strength exercise improves muscle mass, strength and walking speed, nutritional supplementation appears effective only when added to resistance exercise, and 'prehabilitation' is offered before surgery.**\n\n**A. Nutrition with resistance exercise.** This follows the approach.\n**B. Postpone exercise.** Exercise is the core intervention.\n**C. Reduce activity.** Immobility is to be avoided.\n**D. Prolonged rest.** Rest worsens frailty.\n\nReference · Hazzard 8e, pp. 1048–1049, Table 67-2.",
     "ref": "Hazzard Ch 67 — PALLIATIVE CARE AND SPECIAL MANAGEMENT ISSUES",
     "images": [],
     "topic": 38,
@@ -120368,46 +120372,46 @@
     "chapterTitle": "PALLIATIVE CARE AND SPECIAL MANAGEMENT ISSUES",
     "sourceType": "Hazzard practice",
     "sourceChecked": {
-      "release": "v435",
-      "route": "section-I-recheck",
+      "release": "v670",
+      "route": "source-review",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed.",
       "locator": "p. 1049, Table 67-2",
       "outcome": "VERIFIED",
-      "changedAt": "2026-10-11T17:25:45.066666+03:00"
+      "changedAt": "2026-12-12T23:00:46+02:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Nutrition plus resistance exercise.** Combining resistance training with nutrition builds preoperative strength during early frailty (p. 1049)."
+          "body": ". Nutrition with resistance exercise.** This follows the approach."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Postpone exercise until surgery.** Waiting until after surgery forfeits the preoperative window for physical conditioning."
+          "body": ". Postpone exercise.** Exercise is the core intervention."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Reduce activity to conserve energy.** Cutting physical activity worsens the weakness and slowing that define early frailty."
+          "body": ". Reduce activity.** Immobility is to be avoided."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Rely on prolonged rest.** Prolonged rest accelerates deconditioning and offers no muscle training stimulus."
+          "body": ". Prolonged rest.** Rest worsens frailty."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Early frailty responds best to nutritional correction combined with resistance exercise.** Strengthening exercise improves muscle mass, strength, and walking speed in frail adults. Nutritional supplementation appears effective only when paired with resistance training.\n"
+        "text": "**Early frailty is most responsive to intervention: resistance and strength exercise improves muscle mass, strength and walking speed, nutritional supplementation appears effective only when added to resistance exercise, and 'prehabilitation' is offered before surgery.**\n"
       },
       {
         "options": [
@@ -120430,9 +120434,10 @@
         ]
       },
       {
-        "text": "\nReference · Hazzard 8e, pp. 621, 1048–1049, Table 67-2."
+        "text": "\nReference · Hazzard 8e, pp. 1048–1049, Table 67-2."
       }
-    ]
+    ],
+    "content_changed": true
   },
   {
     "id": "mcq-20a1c94987a2ae69e6f88bcc",
@@ -124762,19 +124767,19 @@
     "id": "mcq-e7566d2859ab10458ccbf5b7",
     "sourceIndex": 1501,
     "kind": "practice",
-    "q": "A woman with dementia and a painful fracture continues to show signs of pain despite an adequate trial of acetaminophen. What can be considered next under the stepwise pain-treatment approach described in Hazzard?",
+    "q": "A woman with dementia and a painful fracture continues to show signs of pain despite an adequate trial of acetaminophen. Under a stepwise pain-treatment approach, what can be considered next?",
     "o": [
       "Consider an antipsychotic as the initial treatment for persistent pain",
       "Consider waiting for a detailed verbal report before changing treatment",
       "Consider discontinuing analgesics because the patient has a dementia diagnosis",
-      "Consider an opioid trial while assessing the patient’s response"
+      "Consider an opioid while assessing the patient’s response"
     ],
     "c": 3,
     "accepted": [
       3
     ],
     "t": "Hazzard",
-    "explanation": "**Escalate to a monitored opioid trial when pain persists despite adequate acetaminophen.** In dementia, unrelieved fracture pain requires stepwise analgesia rather than antipsychotics. Observational scales such as PAINAD track treatment response when verbal reporting fails.\n\n**A. Antipsychotic for persistent pain.** Antipsychotics do not relieve fracture pain and are never first-line dementia care.\n**B. Wait for verbal report.** Waiting for a verbal report leaves severe fracture pain untreated in dementia.\n**C. Stop analgesics in dementia.** Dementia impairs pain communication without reducing pain sensation or suffering.\n**D. Monitored opioid trial.** Opioids are the next stepwise option for nonresponders to acetaminophen (p. 1048). Clinicians start a laxative concurrently and reassess pain and behavior closely.\n\nReference · Hazzard 8e, pp. 1047–1048, 1058, 1075. Harrison 22e, p. 3878.",
+    "explanation": "**In a stepwise pain protocol for nursing-home residents with dementia, acetaminophen came first and opioids could be tried for nonresponders; the approach reduced behavioral symptoms.** Antipsychotics are not first-line for behavioral symptoms of dementia.\n\n**A. Antipsychotic.** Not recommended as first-line for behavioral symptoms.\n**B. Wait for a verbal report.** Pain is treated without waiting for self-report.\n**C. Stop analgesics.** Dementia is no reason to stop pain treatment.\n**D. Opioid trial.** This is the next step for nonresponders.\n\nReference · Hazzard 8e, p. 1048.",
     "ref": "Hazzard Ch 67 — PALLIATIVE CARE AND SPECIAL MANAGEMENT ISSUES",
     "images": [],
     "topic": 36,
@@ -124783,46 +124788,46 @@
     "chapterTitle": "PALLIATIVE CARE AND SPECIAL MANAGEMENT ISSUES",
     "sourceType": "Hazzard practice",
     "sourceChecked": {
-      "release": "v435",
-      "route": "section-I-recheck",
+      "release": "v670",
+      "route": "source-review",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed.",
       "locator": "p. 1048",
       "outcome": "VERIFIED",
-      "changedAt": "2026-10-11T17:49:12.726697+03:00"
+      "changedAt": "2026-12-12T23:00:46+02:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Antipsychotic for persistent pain.** Antipsychotics do not relieve fracture pain and are never first-line dementia care."
+          "body": ". Antipsychotic.** Not recommended as first-line for behavioral symptoms."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Wait for verbal report.** Waiting for a verbal report leaves severe fracture pain untreated in dementia."
+          "body": ". Wait for a verbal report.** Pain is treated without waiting for self-report."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Stop analgesics in dementia.** Dementia impairs pain communication without reducing pain sensation or suffering."
+          "body": ". Stop analgesics.** Dementia is no reason to stop pain treatment."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Monitored opioid trial.** Opioids are the next stepwise option for nonresponders to acetaminophen (p. 1048). Clinicians start a laxative concurrently and reassess pain and behavior closely."
+          "body": ". Opioid trial.** This is the next step for nonresponders."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Escalate to a monitored opioid trial when pain persists despite adequate acetaminophen.** In dementia, unrelieved fracture pain requires stepwise analgesia rather than antipsychotics. Observational scales such as PAINAD track treatment response when verbal reporting fails.\n"
+        "text": "**In a stepwise pain protocol for nursing-home residents with dementia, acetaminophen came first and opioids could be tried for nonresponders; the approach reduced behavioral symptoms.** Antipsychotics are not first-line for behavioral symptoms of dementia.\n"
       },
       {
         "options": [
@@ -124845,9 +124850,10 @@
         ]
       },
       {
-        "text": "\nReference · Hazzard 8e, pp. 1047–1048, 1058, 1075. Harrison 22e, p. 3878."
+        "text": "\nReference · Hazzard 8e, p. 1048."
       }
-    ]
+    ],
+    "content_changed": true
   },
   {
     "id": "mcq-9fb5129af3039d03c380796e",
@@ -137577,7 +137583,7 @@
     "id": "mcq-1c4460dbe69d87593585bd76",
     "sourceIndex": 1640,
     "kind": "practice",
-    "q": "An 84-year-old transgender woman with COPD, frailty (CFS 6), and depression is hospitalized with pneumonia. She transitioned three years ago and is estranged from her biological family. Her chosen family of LGBTQ friends visits, but hospital security questions their status as family. She withdraws from participation in care. Which response follows Hazzard's guidance on families of choice?",
+    "q": "An 84-year-old transgender woman with COPD, frailty (CFS 6), and depression is hospitalized with pneumonia. She transitioned three years ago and is estranged from her biological family. Her chosen family of LGBTQ friends visits, but hospital security questions their status as family. She withdraws from participation in care. Which response is most appropriate?",
     "o": [
       "Recognize her biological relatives as family and classify her chosen supporters as visitors.",
       "Ask the care team to define her family membership before including her chosen supporters.",
@@ -137589,7 +137595,7 @@
       2
     ],
     "t": "Hazzard",
-    "explanation": "**The patient defines who constitutes her family, including chosen families of close friends.** Clinicians should ask open questions about trusted supporters and help document a health-care proxy. Respecting chosen families builds trust and prevents alienation among LGBTQ older adults.\n\n**A. Prioritize estranged biological relatives.** Defaulting to biological relatives ignores the patient's right to define her family. Biological kin enter decisions only if named by the patient or lacking proxy.\n**B. Care team defines family.** Clinicians cannot infer family membership from legal kinship or appearance alone. Open questions allow the patient to specify whom she wants included.\n**C. Respect and include chosen family.** Advocating for chosen supporters restores trust, preserves care engagement, and honors her wishes (p. 1050).\n**D. Require relatives to confirm status.** Estranged biological relatives have no authority to validate a patient's chosen support network.\n\nReference · Hazzard 8e, pp. 1050–1052, Tables 67-3 and 67-4.",
+    "explanation": "**LGBT older adults may rely on close friends rather than biological family; these 'families of choice' should be respected and included as family as identified by the patient.**\n\n**A. Biological relatives only.** Her chosen family is her family.\n**B. Team defines family.** The patient identifies her family.\n**C. Respect and include chosen family.** This follows the guidance.\n**D. Relatives confirm.** Estranged relatives do not decide who her family is.\n\nReference · Hazzard 8e, pp. 1050–1051, Table 67-3.",
     "ref": "Hazzard Ch 67 — PALLIATIVE CARE AND SPECIAL MANAGEMENT ISSUES",
     "images": [],
     "topic": 33,
@@ -137598,46 +137604,46 @@
     "chapterTitle": "PALLIATIVE CARE AND SPECIAL MANAGEMENT ISSUES",
     "sourceType": "Hazzard practice",
     "sourceChecked": {
-      "release": "v435",
-      "route": "section-I-recheck",
+      "release": "v670",
+      "route": "source-review",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed.",
-      "locator": "p. 1050, Table 67-3",
+      "locator": "p. 1050",
       "outcome": "VERIFIED",
-      "changedAt": "2026-10-11T18:22:04.863896+03:00"
+      "changedAt": "2026-12-12T23:00:46+02:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Prioritize estranged biological relatives.** Defaulting to biological relatives ignores the patient's right to define her family. Biological kin enter decisions only if named by the patient or lacking proxy."
+          "body": ". Biological relatives only.** Her chosen family is her family."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Care team defines family.** Clinicians cannot infer family membership from legal kinship or appearance alone. Open questions allow the patient to specify whom she wants included."
+          "body": ". Team defines family.** The patient identifies her family."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Respect and include chosen family.** Advocating for chosen supporters restores trust, preserves care engagement, and honors her wishes (p. 1050)."
+          "body": ". Respect and include chosen family.** This follows the guidance."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Require relatives to confirm status.** Estranged biological relatives have no authority to validate a patient's chosen support network."
+          "body": ". Relatives confirm.** Estranged relatives do not decide who her family is."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**The patient defines who constitutes her family, including chosen families of close friends.** Clinicians should ask open questions about trusted supporters and help document a health-care proxy. Respecting chosen families builds trust and prevents alienation among LGBTQ older adults.\n"
+        "text": "**LGBT older adults may rely on close friends rather than biological family; these 'families of choice' should be respected and included as family as identified by the patient.**\n"
       },
       {
         "options": [
@@ -137660,9 +137666,10 @@
         ]
       },
       {
-        "text": "\nReference · Hazzard 8e, pp. 1050–1052, Tables 67-3 and 67-4."
+        "text": "\nReference · Hazzard 8e, pp. 1050–1051, Table 67-3."
       }
-    ]
+    ],
+    "content_changed": true
   },
   {
     "id": "mcq-454342f7a604a563273fa8fb",
@@ -137680,7 +137687,7 @@
       2
     ],
     "t": "Hazzard",
-    "explanation": "**Begin goals-of-care conversations by assessing family understanding before exploring goals or procedures.** Tailored prognostic information and empathic responses to emotion come after hearing the family's perspective. Shared goals then guide specific decisions such as avoiding feeding tubes.\n\n**A. Review tube outcomes first.** Presenting tube evidence before hearing the son's fears often feels dismissive. Tube outcomes belong later in the discussion once his understanding is clear.\n**B. Finalize plan from prior wishes.** Announcing a final plan immediately skips essential relationship building and leaves fears unaddressed.\n**C. Assess understanding then explore goals.** Asking what the son understands uncovers fears of starvation and guides tailored information (pp. 1051–1053).\n**D. Decide tube placement first.** Choosing a procedure before clarifying goals inverts proper clinical communication sequence. Medical interventions exist to serve patient-centered goals rather than dictate them.\n\nReference · Hazzard 8e, pp. 1051–1052. Harrison 22e, pp. 77, 296.",
+    "explanation": "**Difficult conversations begin by asking about the family's understanding of the illness and readiness to talk; then the patient's goals and what matters most form the basis of any recommendation.**\n\n**A. Tube outcomes first.** Facts come after understanding is explored.\n**B. Finalize from past wishes.** The son is not yet engaged.\n**C. Understanding, then goals.** This opens the conversation well.\n**D. Decide the tube first.** Goals come before decisions.\n\nReference · Hazzard 8e, pp. 1051–1053, Table 67-5.",
     "ref": "Hazzard Ch 67 — PALLIATIVE CARE AND SPECIAL MANAGEMENT ISSUES",
     "images": [],
     "topic": 29,
@@ -137689,46 +137696,46 @@
     "chapterTitle": "PALLIATIVE CARE AND SPECIAL MANAGEMENT ISSUES",
     "sourceType": "Hazzard practice",
     "sourceChecked": {
-      "release": "v393",
-      "route": "audit-1202-g5",
+      "release": "v670",
+      "route": "source-review",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed.",
-      "locator": "pp. 1051–1053, Table 67-5",
+      "locator": "p. 1051; p. 1053, Table 67-5",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-02"
+      "changedAt": "2026-12-12T23:00:46+02:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Review tube outcomes first.** Presenting tube evidence before hearing the son's fears often feels dismissive. Tube outcomes belong later in the discussion once his understanding is clear."
+          "body": ". Tube outcomes first.** Facts come after understanding is explored."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Finalize plan from prior wishes.** Announcing a final plan immediately skips essential relationship building and leaves fears unaddressed."
+          "body": ". Finalize from past wishes.** The son is not yet engaged."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Assess understanding then explore goals.** Asking what the son understands uncovers fears of starvation and guides tailored information (pp. 1051–1053)."
+          "body": ". Understanding, then goals.** This opens the conversation well."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Decide tube placement first.** Choosing a procedure before clarifying goals inverts proper clinical communication sequence. Medical interventions exist to serve patient-centered goals rather than dictate them."
+          "body": ". Decide the tube first.** Goals come before decisions."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Begin goals-of-care conversations by assessing family understanding before exploring goals or procedures.** Tailored prognostic information and empathic responses to emotion come after hearing the family's perspective. Shared goals then guide specific decisions such as avoiding feeding tubes.\n"
+        "text": "**Difficult conversations begin by asking about the family's understanding of the illness and readiness to talk; then the patient's goals and what matters most form the basis of any recommendation.**\n"
       },
       {
         "options": [
@@ -137751,7 +137758,7 @@
         ]
       },
       {
-        "text": "\nReference · Hazzard 8e, pp. 1051–1052. Harrison 22e, pp. 77, 296."
+        "text": "\nReference · Hazzard 8e, pp. 1051–1053, Table 67-5."
       }
     ],
     "content_changed": true
@@ -137760,7 +137767,7 @@
     "id": "mcq-ec5c0a8705222336fc9d4d57",
     "sourceIndex": 1642,
     "kind": "practice",
-    "q": "A 76-year-old woman with advanced cancer expresses fear of death and asks to talk about the future. How does Hazzard recommend opening the prognosis discussion?",
+    "q": "A 76-year-old woman with advanced cancer expresses fear of death and asks to talk about the future. How should the prognosis discussion open?",
     "o": [
       "Assess her understanding and readiness, then tailor details to her wishes",
       "Present full survival details, then explore what she expects and understands",
@@ -137772,7 +137779,7 @@
       0
     ],
     "t": "Hazzard",
-    "explanation": "**Assess illness understanding and readiness first, then tailor prognostic details to patient wishes.** Asking permission before sharing uncertain ranges uncovers specific fears behind her question. Empathic prognostic communication supports coping without worsening anxiety or depression.\n\n**A. Assess readiness and tailor details.** Exploring understanding and readiness first respects her pace and reveals specific fears (p. 1051).\n**B. Share full survival details upfront.** Delivering full survival statistics before checking readiness can overwhelm the patient.\n**C. Postpone talk to limit anxiety.** Postponing discussion leaves her fear of death unaddressed despite her explicit request.\n**D. Follow family disclosure preferences.** A capable patient's own wishes govern prognostic disclosure, not family preferences. Deferring privately to relatives risks withholding desired information and undermining autonomy.\n\nReference · Hazzard 8e, pp. 152, 1051–1052. Harrison 22e, p. 77.",
+    "explanation": "**First ask about her understanding of the illness and what she thinks the future holds, and assess her readiness by asking permission; then deliver prognosis tailored to her wishes and understanding.**\n\n**A. Understanding and readiness first.** This is the opening.\n**B. Full survival details first.** Information follows her wishes.\n**C. Reassure and postpone.** Effective communication does not worsen anxiety.\n**D. Family first.** The patient's own wishes guide disclosure.\n\nReference · Hazzard 8e, p. 1051.",
     "ref": "Hazzard Ch 67 — PALLIATIVE CARE AND SPECIAL MANAGEMENT ISSUES",
     "images": [],
     "topic": 28,
@@ -137781,46 +137788,46 @@
     "chapterTitle": "PALLIATIVE CARE AND SPECIAL MANAGEMENT ISSUES",
     "sourceType": "Hazzard practice",
     "sourceChecked": {
-      "release": "v558",
-      "route": "v556-h8-option-balance",
+      "release": "v670",
+      "route": "source-review",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed.",
       "locator": "p. 1051",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-09T01:00:00+02:00"
+      "changedAt": "2026-12-12T23:00:46+02:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Assess readiness and tailor details.** Exploring understanding and readiness first respects her pace and reveals specific fears (p. 1051)."
+          "body": ". Understanding and readiness first.** This is the opening."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Share full survival details upfront.** Delivering full survival statistics before checking readiness can overwhelm the patient."
+          "body": ". Full survival details first.** Information follows her wishes."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Postpone talk to limit anxiety.** Postponing discussion leaves her fear of death unaddressed despite her explicit request."
+          "body": ". Reassure and postpone.** Effective communication does not worsen anxiety."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Follow family disclosure preferences.** A capable patient's own wishes govern prognostic disclosure, not family preferences. Deferring privately to relatives risks withholding desired information and undermining autonomy."
+          "body": ". Family first.** The patient's own wishes guide disclosure."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Assess illness understanding and readiness first, then tailor prognostic details to patient wishes.** Asking permission before sharing uncertain ranges uncovers specific fears behind her question. Empathic prognostic communication supports coping without worsening anxiety or depression.\n"
+        "text": "**First ask about her understanding of the illness and what she thinks the future holds, and assess her readiness by asking permission; then deliver prognosis tailored to her wishes and understanding.**\n"
       },
       {
         "options": [
@@ -137843,7 +137850,7 @@
         ]
       },
       {
-        "text": "\nReference · Hazzard 8e, pp. 152, 1051–1052. Harrison 22e, p. 77."
+        "text": "\nReference · Hazzard 8e, p. 1051."
       }
     ],
     "content_changed": true
@@ -139143,7 +139150,7 @@
     "id": "mcq-9c9604cbc9064e79ada26fe7",
     "sourceIndex": 1657,
     "kind": "practice",
-    "q": "A care-home resident with dementia and behavioral problems is assessed for possible pain. What was the first step in the empiric stepwise pain-treatment protocol described in Hazzard?",
+    "q": "A care-home resident with dementia and behavioral problems is assessed for possible pain. What is the first step in an empiric stepwise pain-treatment protocol?",
     "o": [
       "Begin an initial therapeutic trial of acetaminophen",
       "Begin an initial therapeutic trial of an antipsychotic",
@@ -139155,7 +139162,7 @@
       0
     ],
     "t": "Hazzard",
-    "explanation": "**Begin empiric acetaminophen first for suspected pain driving behavioral symptoms in dementia.** Pain triggers agitation in residents who cannot reliably self-report. Stepwise analgesia reduces agitation before escalating to opioids or reserving antipsychotics as a last resort.\n\n**A. Acetaminophen trial first.** An empiric acetaminophen trial relieves likely pain and tests whether behavior improves (p. 1048).\n**B. Antipsychotic first.** Antipsychotics are a last resort, not first-line care for behavioral symptoms.\n**C. Opioid first.** Opioids serve as the escalation step for residents not responding to acetaminophen.\n**D. Wait for verbal description.** Dementia impairs reliable self-report, so waiting leaves pain untreated.\n\nReference · Hazzard 8e, pp. 1047–1048, 1058. Husebo et al. BMJ 2011;343:d4065.",
+    "explanation": "**In a cluster randomized trial in nursing-home residents with behavioral problems, an empiric stepwise pain protocol reduced symptoms; most were treated with the first step, acetaminophen, and opioids could follow for nonresponders.**\n\n**A. Acetaminophen.** The first step.\n**B. Antipsychotic.** Not first-line for behavioral symptoms.\n**C. Opioid.** Reserved for nonresponders.\n**D. Wait for verbal description.** The protocol treats empirically.\n\nReference · Hazzard 8e, p. 1048.",
     "ref": "Hazzard Ch 67 — PALLIATIVE CARE AND SPECIAL MANAGEMENT ISSUES",
     "images": [],
     "topic": 14,
@@ -139164,46 +139171,46 @@
     "chapterTitle": "PALLIATIVE CARE AND SPECIAL MANAGEMENT ISSUES",
     "sourceType": "Hazzard practice",
     "sourceChecked": {
-      "release": "v435",
-      "route": "section-I-recheck",
+      "release": "v670",
+      "route": "source-review",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed.",
       "locator": "p. 1048",
       "outcome": "VERIFIED",
-      "changedAt": "2026-10-11T17:49:12.726697+03:00"
+      "changedAt": "2026-12-12T23:00:46+02:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Acetaminophen trial first.** An empiric acetaminophen trial relieves likely pain and tests whether behavior improves (p. 1048)."
+          "body": ". Acetaminophen.** The first step."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Antipsychotic first.** Antipsychotics are a last resort, not first-line care for behavioral symptoms."
+          "body": ". Antipsychotic.** Not first-line for behavioral symptoms."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Opioid first.** Opioids serve as the escalation step for residents not responding to acetaminophen."
+          "body": ". Opioid.** Reserved for nonresponders."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Wait for verbal description.** Dementia impairs reliable self-report, so waiting leaves pain untreated."
+          "body": ". Wait for verbal description.** The protocol treats empirically."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Begin empiric acetaminophen first for suspected pain driving behavioral symptoms in dementia.** Pain triggers agitation in residents who cannot reliably self-report. Stepwise analgesia reduces agitation before escalating to opioids or reserving antipsychotics as a last resort.\n"
+        "text": "**In a cluster randomized trial in nursing-home residents with behavioral problems, an empiric stepwise pain protocol reduced symptoms; most were treated with the first step, acetaminophen, and opioids could follow for nonresponders.**\n"
       },
       {
         "options": [
@@ -139226,9 +139233,10 @@
         ]
       },
       {
-        "text": "\nReference · Hazzard 8e, pp. 1047–1048, 1058. Husebo et al. BMJ 2011;343:d4065."
+        "text": "\nReference · Hazzard 8e, p. 1048."
       }
-    ]
+    ],
+    "content_changed": true
   },
   {
     "id": "mcq-ca7894e74a8f6a63b5660d9e",
@@ -142282,7 +142290,7 @@
       0
     ],
     "t": "Hazzard",
-    "explanation": "**Home palliative care starts alongside ongoing disease treatment without giving up therapy.** It provides symptom relief, care coordination, goal setting, and caregiver support at home. Hospice is reserved for limited prognosis after stopping disease-directed care.\n\n**A. Home care alongside treatment.** Home palliative care eases dyspnea and supports his exhausted wife immediately (pp. 1045–1047). Oxygen, inhalers, and cardiac therapy continue while discussing goals at his pace.\n**B. Begin after withdrawing treatment.** Palliative care never requires withdrawing beneficial COPD, heart, or kidney treatments. Continuing disease-directed therapy alongside comfort care suits patients not ready for hospice.\n**C. Requires six-month prognosis.** A limited six-month prognosis defines hospice eligibility rather than general palliative care.\n**D. Control symptoms before goals.** Goal discussions belong to palliative care from the very first visit. Waiting for complete symptom control delays care alignment and caregiver support.\n\nReference · Hazzard 8e, pp. 1045–1046. Harrison 22e, pp. 87–88. Key note: Hazzard 8e p. 1046 prints “less than 6 months” and, in the same paragraph, “6 months or less”; standard hospice criteria use a prognosis of 6 months or less (Harrison 22e p. 87).",
+    "explanation": "**Palliative care is appropriate for any serious illness at any stage and can be provided together with disease-directed treatment; hospice is the form limited to a short prognosis.**\n\n**A. Alongside treatment.** This offers help without giving up treatment.\n**B. After withdrawal.** Palliative care does not require stopping treatment.\n**C. Under six months.** That limit belongs to hospice, not palliative care.\n**D. Symptoms before goals.** Goals of care are part of palliative care from the start.\n\nReference · Hazzard 8e, pp. 1045–1046.",
     "ref": "Hazzard Ch 67 — PALLIATIVE CARE AND SPECIAL MANAGEMENT ISSUES",
     "images": [],
     "topic": 28,
@@ -142291,46 +142299,46 @@
     "chapterTitle": "PALLIATIVE CARE AND SPECIAL MANAGEMENT ISSUES",
     "sourceType": "Hazzard practice",
     "sourceChecked": {
-      "release": "v393",
-      "route": "audit-1202-g5",
+      "release": "v670",
+      "route": "source-review",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed.",
-      "locator": "pp. 1045–1047",
+      "locator": "p. 1045",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-02"
+      "changedAt": "2026-12-12T23:00:46+02:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Home care alongside treatment.** Home palliative care eases dyspnea and supports his exhausted wife immediately (pp. 1045–1047). Oxygen, inhalers, and cardiac therapy continue while discussing goals at his pace."
+          "body": ". Alongside treatment.** This offers help without giving up treatment."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Begin after withdrawing treatment.** Palliative care never requires withdrawing beneficial COPD, heart, or kidney treatments. Continuing disease-directed therapy alongside comfort care suits patients not ready for hospice."
+          "body": ". After withdrawal.** Palliative care does not require stopping treatment."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Requires six-month prognosis.** A limited six-month prognosis defines hospice eligibility rather than general palliative care."
+          "body": ". Under six months.** That limit belongs to hospice, not palliative care."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Control symptoms before goals.** Goal discussions belong to palliative care from the very first visit. Waiting for complete symptom control delays care alignment and caregiver support."
+          "body": ". Symptoms before goals.** Goals of care are part of palliative care from the start."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Home palliative care starts alongside ongoing disease treatment without giving up therapy.** It provides symptom relief, care coordination, goal setting, and caregiver support at home. Hospice is reserved for limited prognosis after stopping disease-directed care.\n"
+        "text": "**Palliative care is appropriate for any serious illness at any stage and can be provided together with disease-directed treatment; hospice is the form limited to a short prognosis.**\n"
       },
       {
         "options": [
@@ -142353,7 +142361,7 @@
         ]
       },
       {
-        "text": "\nReference · Hazzard 8e, pp. 1045–1046. Harrison 22e, pp. 87–88. Key note: Hazzard 8e p. 1046 prints “less than 6 months” and, in the same paragraph, “6 months or less”; standard hospice criteria use a prognosis of 6 months or less (Harrison 22e p. 87)."
+        "text": "\nReference · Hazzard 8e, pp. 1045–1046."
       }
     ],
     "content_changed": true
@@ -142458,7 +142466,7 @@
     "o": [
       "Present the group mean as her personal survival date for planning",
       "Postpone prognostic details until an exact survival date can be given",
-      "Present a range or scenarios and explain the uncertainty",
+      "Present a range or scenarios and say how sure the estimate is",
       "Focus on symptoms to reduce the need to discuss expected survival"
     ],
     "c": 2,
@@ -142466,7 +142474,7 @@
       2
     ],
     "t": "Hazzard",
-    "explanation": "**Communicate uncertain prognosis using time ranges or scenarios rather than withholding estimates.** Clinicians explain the factors shaping the estimate and invite questions. Honest range-based communication helps patients plan realistically without increasing hopelessness.\n\n**A. Group mean as exact date.** Presenting a population mean as a personal date misleads patient planning.\n**B. Wait for an exact date.** Exact individual survival dates rarely exist in advanced heart failure.\n**C. Ranges or scenarios with uncertainty.** Time ranges or best- and worst-case scenarios convey prognosis while acknowledging uncertainty (p. 1052).\n**D. Redirect focus to symptoms.** Deflecting to symptoms leaves her explicit question about time unanswered.\n\nReference · Hazzard 8e, pp. 1050–1052.",
+    "explanation": "**Prognostic estimates carry uncertainty, acknowledged by giving ranges (days to weeks, weeks to months, months to years) or best, worst and most common scenarios.** Empathic statements help with the emotions that follow.\n\n**A. Group mean as her date.** This hides the uncertainty.\n**B. Wait for an exact date.** No exact date can be given.\n**C. Range or scenarios with uncertainty.** This is the approach.\n**D. Focus on symptoms.** She has asked for prognosis to plan.\n\nReference · Hazzard 8e, pp. 1051–1052.",
     "ref": "Hazzard Ch 67 — PALLIATIVE CARE AND SPECIAL MANAGEMENT ISSUES",
     "images": [],
     "topic": 28,
@@ -142475,46 +142483,46 @@
     "chapterTitle": "PALLIATIVE CARE AND SPECIAL MANAGEMENT ISSUES",
     "sourceType": "Hazzard practice",
     "sourceChecked": {
-      "release": "v435",
-      "route": "section-I-recheck",
+      "release": "v670",
+      "route": "source-review",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed.",
       "locator": "p. 1052",
       "outcome": "VERIFIED",
-      "changedAt": "2026-10-11T17:02:00.731168+03:00"
+      "changedAt": "2026-12-12T23:00:46+02:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Group mean as exact date.** Presenting a population mean as a personal date misleads patient planning."
+          "body": ". Group mean as her date.** This hides the uncertainty."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Wait for an exact date.** Exact individual survival dates rarely exist in advanced heart failure."
+          "body": ". Wait for an exact date.** No exact date can be given."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Ranges or scenarios with uncertainty.** Time ranges or best- and worst-case scenarios convey prognosis while acknowledging uncertainty (p. 1052)."
+          "body": ". Range or scenarios with uncertainty.** This is the approach."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Redirect focus to symptoms.** Deflecting to symptoms leaves her explicit question about time unanswered."
+          "body": ". Focus on symptoms.** She has asked for prognosis to plan."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Communicate uncertain prognosis using time ranges or scenarios rather than withholding estimates.** Clinicians explain the factors shaping the estimate and invite questions. Honest range-based communication helps patients plan realistically without increasing hopelessness.\n"
+        "text": "**Prognostic estimates carry uncertainty, acknowledged by giving ranges (days to weeks, weeks to months, months to years) or best, worst and most common scenarios.** Empathic statements help with the emotions that follow.\n"
       },
       {
         "options": [
@@ -142537,9 +142545,10 @@
         ]
       },
       {
-        "text": "\nReference · Hazzard 8e, pp. 1050–1052."
+        "text": "\nReference · Hazzard 8e, pp. 1051–1052."
       }
-    ]
+    ],
+    "content_changed": true
   },
   {
     "id": "mcq-fe88a9900fd7e662f728e822",
@@ -142648,7 +142657,7 @@
       3
     ],
     "t": "Hazzard",
-    "explanation": "**Palliative care in severe frailty adapts home support to match patient goals.** Severe frailty carries high short-term mortality and responds poorly to aggressive restorative rehabilitation. Continuing disease-directed symptom treatments while increasing home support honors capable patients' preferences.\n\n**A. Prior services without reassessment.** Discharging her with unchanged help ignores functional decline from recent respiratory failure.\n**B. Residential care deferring preferences.** Capable patients who understand risks retain authority over their living setting.\n**C. Stop COPD therapy.** Palliative care runs concurrently with disease-directed medications that relieve breathlessness.\n**D. Home with matched palliative support.** Expanding home care, adding environmental adaptations, and planning dyspnea crises supports her goal (pp. 1045, 1049).\n\nReference · Hazzard 8e, pp. 152, 1045, 1048–1049, Table 67-2.",
+    "explanation": "**For severe frailty, palliative approaches focus on optimizing the abilities needed to reach the patient's own goals and compensate for losses by modifying the environment and adding caregiver support.** Palliative care runs alongside disease treatment.\n\n**A. Prior services.** Her needs have changed and need reassessing.\n**B. Residential care.** This overrides her goal.\n**C. Stop COPD treatment.** Palliative care does not require stopping treatment.\n**D. Home with matched palliative support.** This aligns care with her goal.\n\nReference · Hazzard 8e, pp. 1045, 1048–1049, Table 67-2.",
     "ref": "Hazzard Ch 67 — PALLIATIVE CARE AND SPECIAL MANAGEMENT ISSUES",
     "images": [],
     "topic": 28,
@@ -142657,46 +142666,46 @@
     "chapterTitle": "PALLIATIVE CARE AND SPECIAL MANAGEMENT ISSUES",
     "sourceType": "Hazzard practice",
     "sourceChecked": {
-      "release": "v354",
-      "route": "audit",
+      "release": "v670",
+      "route": "source-review",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed.",
-      "locator": "pp. 1045, 1049, Table 67-2",
+      "locator": "p. 1049, Table 67-2; p. 1045",
       "outcome": "VERIFIED",
-      "changedAt": "2026-11-29T18:00:00Z"
+      "changedAt": "2026-12-12T23:00:46+02:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Prior services without reassessment.** Discharging her with unchanged help ignores functional decline from recent respiratory failure."
+          "body": ". Prior services.** Her needs have changed and need reassessing."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Residential care deferring preferences.** Capable patients who understand risks retain authority over their living setting."
+          "body": ". Residential care.** This overrides her goal."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Stop COPD therapy.** Palliative care runs concurrently with disease-directed medications that relieve breathlessness."
+          "body": ". Stop COPD treatment.** Palliative care does not require stopping treatment."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Home with matched palliative support.** Expanding home care, adding environmental adaptations, and planning dyspnea crises supports her goal (pp. 1045, 1049)."
+          "body": ". Home with matched palliative support.** This aligns care with her goal."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Palliative care in severe frailty adapts home support to match patient goals.** Severe frailty carries high short-term mortality and responds poorly to aggressive restorative rehabilitation. Continuing disease-directed symptom treatments while increasing home support honors capable patients' preferences.\n"
+        "text": "**For severe frailty, palliative approaches focus on optimizing the abilities needed to reach the patient's own goals and compensate for losses by modifying the environment and adding caregiver support.** Palliative care runs alongside disease treatment.\n"
       },
       {
         "options": [
@@ -142719,7 +142728,7 @@
         ]
       },
       {
-        "text": "\nReference · Hazzard 8e, pp. 152, 1045, 1048–1049, Table 67-2."
+        "text": "\nReference · Hazzard 8e, pp. 1045, 1048–1049, Table 67-2."
       }
     ],
     "content_changed": true
@@ -143003,7 +143012,7 @@
     "id": "mcq-f60675b46fe23330a9170065",
     "sourceIndex": 1699,
     "kind": "practice",
-    "q": "A woman with advanced illness requests a survival estimate to plan her affairs. When a clinical estimate is available, how does Hazzard recommend communicating it?",
+    "q": "A woman with advanced illness requests a survival estimate to plan her affairs. When a clinical estimate is available, how should it be communicated?",
     "o": [
       "Provide a precise date and narrow the discussion of possible outcomes",
       "Provide a range and acknowledge uncertainty in the estimate",
@@ -143015,7 +143024,7 @@
       1
     ],
     "t": "Hazzard",
-    "explanation": "**Give a survival range with acknowledged uncertainty and make room for emotional responses.** Clinicians often overestimate survival three- to five-fold, so single dates mislead planning. Ranges or scenarios paired with empathic silence help patients absorb difficult news.\n\n**A. Precise date and narrow outcomes.** A precise date conveys false certainty and narrows her affair planning unduly.\n**B. Range with acknowledged uncertainty.** Giving a range such as weeks to months supports realistic planning (p. 1052).\n**C. Optimistic point estimate.** Clinicians already overestimate survival, and patients hold even more optimistic views.\n**D. Number without emotional response.** Sharing numbers alone leaves the emotional impact of prognosis unaddressed. Empathic statements and therapeutic silence help the patient process the estimate.\n\nReference · Hazzard 8e, pp. 1050–1052. Harrison 22e, p. 88.",
+    "explanation": "**Clinicians should acknowledge the inherent uncertainty in prognostic estimates, for example by giving ranges or best, worst and most common scenarios, and respond to the emotions that follow.**\n\n**A. Precise date.** Estimates are uncertain.\n**B. Range with uncertainty.** This is the recommended way.\n**C. Optimistic estimate.** Patients already tend to be more optimistic.\n**D. Set emotion aside.** Empathic statements and silence help.\n\nReference · Hazzard 8e, p. 1052.",
     "ref": "Hazzard Ch 67 — PALLIATIVE CARE AND SPECIAL MANAGEMENT ISSUES",
     "images": [],
     "topic": 28,
@@ -143024,46 +143033,46 @@
     "chapterTitle": "PALLIATIVE CARE AND SPECIAL MANAGEMENT ISSUES",
     "sourceType": "Hazzard practice",
     "sourceChecked": {
-      "release": "v435",
-      "route": "section-I-recheck",
+      "release": "v670",
+      "route": "source-review",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed.",
       "locator": "p. 1052",
       "outcome": "VERIFIED",
-      "changedAt": "2026-10-11T18:22:04.863896+03:00"
+      "changedAt": "2026-12-12T23:00:46+02:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Precise date and narrow outcomes.** A precise date conveys false certainty and narrows her affair planning unduly."
+          "body": ". Precise date.** Estimates are uncertain."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Range with acknowledged uncertainty.** Giving a range such as weeks to months supports realistic planning (p. 1052)."
+          "body": ". Range with uncertainty.** This is the recommended way."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Optimistic point estimate.** Clinicians already overestimate survival, and patients hold even more optimistic views."
+          "body": ". Optimistic estimate.** Patients already tend to be more optimistic."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Number without emotional response.** Sharing numbers alone leaves the emotional impact of prognosis unaddressed. Empathic statements and therapeutic silence help the patient process the estimate."
+          "body": ". Set emotion aside.** Empathic statements and silence help."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Give a survival range with acknowledged uncertainty and make room for emotional responses.** Clinicians often overestimate survival three- to five-fold, so single dates mislead planning. Ranges or scenarios paired with empathic silence help patients absorb difficult news.\n"
+        "text": "**Clinicians should acknowledge the inherent uncertainty in prognostic estimates, for example by giving ranges or best, worst and most common scenarios, and respond to the emotions that follow.**\n"
       },
       {
         "options": [
@@ -143086,9 +143095,10 @@
         ]
       },
       {
-        "text": "\nReference · Hazzard 8e, pp. 1050–1052. Harrison 22e, p. 88."
+        "text": "\nReference · Hazzard 8e, p. 1052."
       }
-    ]
+    ],
+    "content_changed": true
   },
   {
     "id": "mcq-0ad2e280b2ada605b831cf90",
@@ -144210,7 +144220,7 @@
       3
     ],
     "t": "Hazzard",
-    "explanation": "**The patient's weighing of benefits and burdens guides choices among competing reasonable options.** In multimorbidity, clinicians present real trade-offs across conditions and ask what matters most. Knowing which toxicities or admissions are unacceptable lets the team tailor recommendations.\n\n**A. Most intense protocol.** Maximally intense single-disease protocols often conflict and reduce net benefit in multimorbidity.\n**B. Specialist makes final decision.** Specialists provide evidence and prognosis, while a capable patient chooses the trade-off.\n**C. Relatives choose before trade-offs.** A patient with decision-making capacity sets her own priorities after hearing trade-offs.\n**D. Patient values and burdens.** Eliciting valued outcomes and unacceptable burdens identifies the plan matching her priorities (pp. 1045, 1049, 1052–1053).\n\nReference · Hazzard 8e, pp. 1045, 1049, 1052–1053, Table 67-5.",
+    "explanation": "**Care for older adults with multiple conditions starts from patient preferences, and goals-of-care conversations ask what matters most so that treatment aligns with the patient's values.**\n\n**A. Greatest intensity.** Intensity follows her goals.\n**B. Specialist decides.** The patient's preferences guide the choice.\n**C. Relatives choose first.** She is the decision maker.\n**D. What matters most.** This guides the choice.\n\nReference · Hazzard 8e, pp. 1045, 1049, 1052–1053, Table 67-5.",
     "ref": "Hazzard Ch 67 — PALLIATIVE CARE AND SPECIAL MANAGEMENT ISSUES",
     "images": [],
     "topic": 29,
@@ -144219,12 +144229,12 @@
     "chapterTitle": "PALLIATIVE CARE AND SPECIAL MANAGEMENT ISSUES",
     "sourceType": "Hazzard practice",
     "sourceChecked": {
-      "release": "v354",
-      "route": "audit",
+      "release": "v670",
+      "route": "source-review",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed.",
-      "locator": "pp. 1045, 1049, 1052–1053, Table 67-5",
+      "locator": "p. 1049; pp. 1052–1053, Table 67-5",
       "outcome": "VERIFIED",
-      "changedAt": "2026-11-29T18:00:00Z"
+      "changedAt": "2026-12-12T23:00:46+02:00"
     },
     "content_changed": true,
     "optionRationales": [
@@ -144232,34 +144242,34 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Most intense protocol.** Maximally intense single-disease protocols often conflict and reduce net benefit in multimorbidity."
+          "body": ". Greatest intensity.** Intensity follows her goals."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Specialist makes final decision.** Specialists provide evidence and prognosis, while a capable patient chooses the trade-off."
+          "body": ". Specialist decides.** The patient's preferences guide the choice."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Relatives choose before trade-offs.** A patient with decision-making capacity sets her own priorities after hearing trade-offs."
+          "body": ". Relatives choose first.** She is the decision maker."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Patient values and burdens.** Eliciting valued outcomes and unacceptable burdens identifies the plan matching her priorities (pp. 1045, 1049, 1052–1053)."
+          "body": ". What matters most.** This guides the choice."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**The patient's weighing of benefits and burdens guides choices among competing reasonable options.** In multimorbidity, clinicians present real trade-offs across conditions and ask what matters most. Knowing which toxicities or admissions are unacceptable lets the team tailor recommendations.\n"
+        "text": "**Care for older adults with multiple conditions starts from patient preferences, and goals-of-care conversations ask what matters most so that treatment aligns with the patient's values.**\n"
       },
       {
         "options": [
@@ -144853,7 +144863,7 @@
       1
     ],
     "t": "Hazzard",
-    "explanation": "**Clarify care goals with palliative input before deciding on aortic valve replacement.** Severe frailty, multiorgan impairment, and comfort-focused preferences require weighing procedural risks against life expectancy. Shared decision-making aligns cardiology options with the outcomes the patient values.\n\n**A. Proceed with TAVR first.** Stenosis severity proves TAVR is feasible, not that it fits his goals.\n**B. Palliative input clarifies goals.** Palliative input explores desired gains and acceptable recovery burdens before choosing TAVR (pp.1052, 1153). Cardiology and the family can then align the valve decision with his wishes.\n**C. Direct hospice on frailty.** Frailty alone settles neither valve candidacy nor a hospice prognosis. Hospice becomes appropriate only after goals discussion confirms palliative management.\n**D. Attribute preference to depression.** A consistent preference for home comfort does not indicate clinical depression.\n\nReference · Hazzard 8e, pp. 152, 1045, 1153, Table 75-3.",
+    "explanation": "**For severe frailty, limited life expectancy or goals that avoid unnecessary procedures, palliative care is an alternative to valve replacement; goals-of-care conversations come before the decision.**\n\n**A. Proceed with TAVR first.** His preferences come before the procedure.\n**B. Palliative input on goals.** This clarifies the decision.\n**C. Hospice without discussion.** The options are discussed with him first.\n**D. Blame depression.** His preference is a goal, not a symptom.\n\nReference · Hazzard 8e, pp. 1052, 1153, Table 75-3.",
     "ref": "Hazzard 8e (marked) · pp.1052, 1153",
     "images": [],
     "topic": 28,
@@ -144864,46 +144874,46 @@
     "topics": [],
     "label": "Source: Hazzard 8e (marked) · pp.1052, 1153",
     "sourceChecked": {
-      "release": "v393",
-      "route": "audit-1202-g5",
+      "release": "v670",
+      "route": "source-review",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed.",
-      "locator": "pp. 1052, 1153",
+      "locator": "p. 1153, Table 75-3; p. 1052",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-02"
+      "changedAt": "2026-12-12T23:00:46+02:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Proceed with TAVR first.** Stenosis severity proves TAVR is feasible, not that it fits his goals."
+          "body": ". Proceed with TAVR first.** His preferences come before the procedure."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Palliative input clarifies goals.** Palliative input explores desired gains and acceptable recovery burdens before choosing TAVR (pp.1052, 1153). Cardiology and the family can then align the valve decision with his wishes."
+          "body": ". Palliative input on goals.** This clarifies the decision."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Direct hospice on frailty.** Frailty alone settles neither valve candidacy nor a hospice prognosis. Hospice becomes appropriate only after goals discussion confirms palliative management."
+          "body": ". Hospice without discussion.** The options are discussed with him first."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Attribute preference to depression.** A consistent preference for home comfort does not indicate clinical depression."
+          "body": ". Blame depression.** His preference is a goal, not a symptom."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Clarify care goals with palliative input before deciding on aortic valve replacement.** Severe frailty, multiorgan impairment, and comfort-focused preferences require weighing procedural risks against life expectancy. Shared decision-making aligns cardiology options with the outcomes the patient values.\n"
+        "text": "**For severe frailty, limited life expectancy or goals that avoid unnecessary procedures, palliative care is an alternative to valve replacement; goals-of-care conversations come before the decision.**\n"
       },
       {
         "options": [
@@ -144926,7 +144936,7 @@
         ]
       },
       {
-        "text": "\nReference · Hazzard 8e, pp. 152, 1045, 1153, Table 75-3."
+        "text": "\nReference · Hazzard 8e, pp. 1052, 1153, Table 75-3."
       }
     ]
   },
@@ -156253,7 +156263,7 @@
     "o": [
       "Home-health nursing for medication administration.",
       "Adult day care for activities and respite.",
-      "Palliative consultation for symptoms and care goals.",
+      "Palliative consultation for symptoms and what matters to him.",
       "Case management for scheduling and service coordination."
     ],
     "c": 2,
@@ -156261,7 +156271,7 @@
       2
     ],
     "t": "Hazzard",
-    "explanation": "**Palliative consultation integrates symptom management, goals-of-care communication, and caregiver support.** In noncancer illnesses like advanced COPD, palliative care lowers hospitalizations and symptom burden. Coordinated planning addresses both the patient's exhaustion and his wife's caregiver strain.\n\n**A. Home-health nursing visits.** Home nursing simplifies medication administration and anticoagulation checks without addressing care goals.\n**B. Adult day care respite.** Adult day care offers caregiver respite without treating symptoms or clarifying care goals.\n**C. Palliative care consultation.** Palliative consultation treats dyspnea, explores goals regarding future admissions, and supports his wife (p. 1045).\n**D. Service case management.** Case management coordinates existing appointments without addressing symptom control or treatment preferences.\n\nReference · Hazzard 8e, pp. 1045, 1047.",
+    "explanation": "**Palliative care relieves symptoms and stress of serious illness and addresses goals of care and caregiver support; it can run alongside treatment at any stage.**\n\n**A. Home nursing for drugs.** This does not address his goals or symptoms.\n**B. Adult day care.** Respite does not address his symptoms and goals.\n**C. Palliative consultation.** This addresses symptoms, goals and caregiver strain.\n**D. Case management.** Coordination alone leaves the goals unaddressed.\n\nReference · Hazzard 8e, pp. 1045, 1047.",
     "ref": "Hazzard Ch 67 — PALLIATIVE CARE AND SPECIAL MANAGEMENT ISSUES",
     "images": [],
     "topic": 28,
@@ -156270,46 +156280,46 @@
     "chapterTitle": "PALLIATIVE CARE AND SPECIAL MANAGEMENT ISSUES",
     "sourceType": "Hazzard practice",
     "sourceChecked": {
-      "release": "v435",
-      "route": "section-I-recheck",
+      "release": "v670",
+      "route": "source-review",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed.",
       "locator": "p. 1045",
       "outcome": "VERIFIED",
-      "changedAt": "2026-10-11T18:46:29.394019+03:00"
+      "changedAt": "2026-12-12T23:00:46+02:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Home-health nursing visits.** Home nursing simplifies medication administration and anticoagulation checks without addressing care goals."
+          "body": ". Home nursing for drugs.** This does not address his goals or symptoms."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Adult day care respite.** Adult day care offers caregiver respite without treating symptoms or clarifying care goals."
+          "body": ". Adult day care.** Respite does not address his symptoms and goals."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Palliative care consultation.** Palliative consultation treats dyspnea, explores goals regarding future admissions, and supports his wife (p. 1045)."
+          "body": ". Palliative consultation.** This addresses symptoms, goals and caregiver strain."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Service case management.** Case management coordinates existing appointments without addressing symptom control or treatment preferences."
+          "body": ". Case management.** Coordination alone leaves the goals unaddressed."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Palliative consultation integrates symptom management, goals-of-care communication, and caregiver support.** In noncancer illnesses like advanced COPD, palliative care lowers hospitalizations and symptom burden. Coordinated planning addresses both the patient's exhaustion and his wife's caregiver strain.\n"
+        "text": "**Palliative care relieves symptoms and stress of serious illness and addresses goals of care and caregiver support; it can run alongside treatment at any stage.**\n"
       },
       {
         "options": [
@@ -156334,7 +156344,8 @@
       {
         "text": "\nReference · Hazzard 8e, pp. 1045, 1047."
       }
-    ]
+    ],
+    "content_changed": true
   },
   {
     "id": "mcq-d4695618f3c44a2bb123cb1d",
@@ -157086,7 +157097,7 @@
       2
     ],
     "t": "Hazzard",
-    "explanation": "**Careful assisted hand feeding is the preferred intervention for poor intake in advanced dementia.** Feeding tubes and appetite stimulants fail to improve survival, nutrition, or quality of life. Reversible factors like oral ulcers, ill-fitting dentures, and medications should still be checked.\n\n**A. Megestrol acetate appetite stimulant.** Megestrol produces minimal weight gain while raising risks of thrombosis and mortality. Appetite stimulants neither resolve swallowing difficulty nor improve outcomes in advanced dementia.\n**B. PEG feeding tube placement.** Feeding tubes fail to prolong survival, prevent aspiration, or heal pressure ulcers in dementia.\n**C. Careful assisted hand feeding.** Assisted hand feeding uses small bites, adapted textures, and slow pacing to support comfort (p. 1048).\n**D. Protein-restricted renal diet.** Dietary protein restriction worsens malnutrition without aiding comfort in advanced dementia. Moderate kidney dysfunction does not justify restrictive diets near the end of life.\n\nReference · Hazzard 8e, p. 1048. Harrison 22e, pp. 2626, 3878. AGS Beers Criteria, 2023.",
+    "explanation": "**In advanced dementia, nutritional supplements or appetite stimulants have not improved clinically important outcomes; guidelines recommend against feeding tubes and in favor of oral assisted feeding.** Feeding tubes do not prolong survival or prevent aspiration.\n\n**A. Megestrol.** Appetite stimulants have not improved important outcomes.\n**B. PEG tube.** Recommended against in advanced dementia.\n**C. Assisted hand feeding.** This is recommended.\n**D. Protein-restricted diet.** This does not address her poor intake.\n\nReference · Hazzard 8e, p. 1048.",
     "ref": "Hazzard Ch 67 — PALLIATIVE CARE AND SPECIAL MANAGEMENT ISSUES",
     "images": [],
     "topic": 28,
@@ -157099,34 +157110,34 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Megestrol acetate appetite stimulant.** Megestrol produces minimal weight gain while raising risks of thrombosis and mortality. Appetite stimulants neither resolve swallowing difficulty nor improve outcomes in advanced dementia."
+          "body": ". Megestrol.** Appetite stimulants have not improved important outcomes."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". PEG feeding tube placement.** Feeding tubes fail to prolong survival, prevent aspiration, or heal pressure ulcers in dementia."
+          "body": ". PEG tube.** Recommended against in advanced dementia."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Careful assisted hand feeding.** Assisted hand feeding uses small bites, adapted textures, and slow pacing to support comfort (p. 1048)."
+          "body": ". Assisted hand feeding.** This is recommended."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Protein-restricted renal diet.** Dietary protein restriction worsens malnutrition without aiding comfort in advanced dementia. Moderate kidney dysfunction does not justify restrictive diets near the end of life."
+          "body": ". Protein-restricted diet.** This does not address her poor intake."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Careful assisted hand feeding is the preferred intervention for poor intake in advanced dementia.** Feeding tubes and appetite stimulants fail to improve survival, nutrition, or quality of life. Reversible factors like oral ulcers, ill-fitting dentures, and medications should still be checked.\n"
+        "text": "**In advanced dementia, nutritional supplements or appetite stimulants have not improved clinically important outcomes; guidelines recommend against feeding tubes and in favor of oral assisted feeding.** Feeding tubes do not prolong survival or prevent aspiration.\n"
       },
       {
         "options": [
@@ -157149,17 +157160,17 @@
         ]
       },
       {
-        "text": "\nReference · Hazzard 8e, p. 1048. Harrison 22e, pp. 2626, 3878. AGS Beers Criteria, 2023."
+        "text": "\nReference · Hazzard 8e, p. 1048."
       }
     ],
     "content_changed": true,
     "sourceChecked": {
-      "release": "v393",
-      "route": "audit-1202-g5",
+      "release": "v670",
+      "route": "source-review",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed.",
       "locator": "p. 1048",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-02"
+      "changedAt": "2026-12-12T23:00:46+02:00"
     }
   },
   {
@@ -162691,7 +162702,7 @@
     "o": [
       "Which family member would you like to accompany you and organize clinic visits?",
       "Which route of medication administration would fit best into your daily schedule?",
-      "What side effects and burdens would you be willing to endure for a chance to live longer?",
+      "Which side effects and burdens would be acceptable to you for more time?",
       "Which treatment facility would be most convenient in terms of travel and lodging?"
     ],
     "c": 2,
@@ -162699,7 +162710,7 @@
       2
     ],
     "t": "Hazzard",
-    "explanation": "**Clarify treatment trade-offs by asking which burdens a patient will accept for longer survival.** In serious illness, clinicians explain risks and benefits before eliciting what matters most. Defining unacceptable side effects or functional losses aligns treatment recommendations with goals.\n\n**A. Ask about clinic visit companion.** Arranging family support helps logistics later but does not clarify treatment trade-offs.\n**B. Ask about medication route.** Scheduling and administration routes refine treatment once an overall path is chosen.\n**C. Ask acceptable burdens for survival.** Asking directly about tolerable side effects links her graduation goal to treatment price (p.1052).\n**D. Ask about facility convenience.** Travel convenience captures only a minor portion of overall treatment burden.\n\nReference · Hazzard 8e, pp. 1052–1053, Table 67-5.",
+    "explanation": "**For a seriously ill patient facing a real treatment choice, goals-of-care questions ask what matters most and which treatments would not be acceptable, so the recommendation follows her values.**\n\n**A. Who will accompany her.** A logistics question.\n**B. Route of medication.** A logistics question.\n**C. Burdens she would accept.** This clarifies the trade-off.\n**D. Convenient facility.** A logistics question.\n\nReference · Hazzard 8e, pp. 1052–1053, Table 67-5.",
     "ref": "Hazzard 8e (marked) · p.1052",
     "images": [],
     "topic": 28,
@@ -162710,46 +162721,46 @@
     "topics": [],
     "label": "Source: Hazzard 8e (marked) · p.1052",
     "sourceChecked": {
-      "release": "v393",
-      "route": "audit-1202-g5",
+      "release": "v670",
+      "route": "source-review",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed.",
       "locator": "pp. 1052–1053, Table 67-5",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-02"
+      "changedAt": "2026-12-12T23:00:46+02:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Ask about clinic visit companion.** Arranging family support helps logistics later but does not clarify treatment trade-offs."
+          "body": ". Who will accompany her.** A logistics question."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Ask about medication route.** Scheduling and administration routes refine treatment once an overall path is chosen."
+          "body": ". Route of medication.** A logistics question."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Ask acceptable burdens for survival.** Asking directly about tolerable side effects links her graduation goal to treatment price (p.1052)."
+          "body": ". Burdens she would accept.** This clarifies the trade-off."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Ask about facility convenience.** Travel convenience captures only a minor portion of overall treatment burden."
+          "body": ". Convenient facility.** A logistics question."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Clarify treatment trade-offs by asking which burdens a patient will accept for longer survival.** In serious illness, clinicians explain risks and benefits before eliciting what matters most. Defining unacceptable side effects or functional losses aligns treatment recommendations with goals.\n"
+        "text": "**For a seriously ill patient facing a real treatment choice, goals-of-care questions ask what matters most and which treatments would not be acceptable, so the recommendation follows her values.**\n"
       },
       {
         "options": [
@@ -257407,7 +257418,7 @@
       2
     ],
     "t": "Hazzard",
-    "explanation": "**Patients can receive palliative care alongside ongoing curative or disease-directed treatments.** Palliative care relieves symptoms, pain, and stress at any stage of serious illness. Unlike hospice, palliative care does not require limited life expectancy or stopping active therapy.\n\n**A. Begins after abandoning disease therapy.** Waiting until disease-directed therapy ends reflects an outdated end-of-life model. Early palliative care alongside oncology treatment improves quality of life and survival.\n**B. Curative treatment must stop.** Palliative care never requires stopping curative or disease-modifying therapies. Concurrent palliative support also helps manage side effects of active treatment.\n**C. Compatible with curative treatment.** Palliative and disease-directed treatments run concurrently to relieve symptoms and align care goals (pp. 1045–1046).\n**D. Requires prior hospice enrollment.** Hospice is a specialized subset of palliative care rather than a prerequisite.\n\nReference · Hazzard 8e, pp. 1045, 1047. Harrison 22e, p. 77.",
+    "explanation": "**Palliative care is appropriate for any diagnosis at any stage of serious illness and can be provided together with curative treatment.**\n\n**A. Yes, after abandoning treatment.** Treatment can continue.\n**B. Yes, curative care stops.** Curative care can continue.\n**C. No, compatible with cure.** This is correct.\n**D. No, needs hospice first.** Hospice is a separate form of care.\n\nReference · Hazzard 8e, p. 1045.",
     "ref": "Hazzard 8e Ch 67 · p1045",
     "images": [],
     "topic": 28,
@@ -257418,46 +257429,46 @@
     "source": "drill",
     "drillNumber": 1,
     "sourceChecked": {
-      "release": "v393",
-      "route": "audit-1202-g5",
+      "release": "v670",
+      "route": "source-review",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed.",
-      "locator": "pp. 1045–1046",
+      "locator": "p. 1045",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-02"
+      "changedAt": "2026-12-12T23:00:46+02:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Begins after abandoning disease therapy.** Waiting until disease-directed therapy ends reflects an outdated end-of-life model. Early palliative care alongside oncology treatment improves quality of life and survival."
+          "body": ". Yes, after abandoning treatment.** Treatment can continue."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Curative treatment must stop.** Palliative care never requires stopping curative or disease-modifying therapies. Concurrent palliative support also helps manage side effects of active treatment."
+          "body": ". Yes, curative care stops.** Curative care can continue."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Compatible with curative treatment.** Palliative and disease-directed treatments run concurrently to relieve symptoms and align care goals (pp. 1045–1046)."
+          "body": ". No, compatible with cure.** This is correct."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Requires prior hospice enrollment.** Hospice is a specialized subset of palliative care rather than a prerequisite."
+          "body": ". No, needs hospice first.** Hospice is a separate form of care."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Patients can receive palliative care alongside ongoing curative or disease-directed treatments.** Palliative care relieves symptoms, pain, and stress at any stage of serious illness. Unlike hospice, palliative care does not require limited life expectancy or stopping active therapy.\n"
+        "text": "**Palliative care is appropriate for any diagnosis at any stage of serious illness and can be provided together with curative treatment.**\n"
       },
       {
         "options": [
@@ -257480,7 +257491,7 @@
         ]
       },
       {
-        "text": "\nReference · Hazzard 8e, pp. 1045, 1047. Harrison 22e, p. 77."
+        "text": "\nReference · Hazzard 8e, p. 1045."
       }
     ]
   },
@@ -257850,7 +257861,7 @@
     "id": "mcq-a704076fdccd2728f9149140",
     "sourceIndex": 4790,
     "kind": "practice",
-    "q": "Why compare prognosis with time to benefit?",
+    "q": "Why is a patient's prognosis compared with the time to benefit of a preventive intervention?",
     "o": [
       "Short life expectancy tends to bring forward the benefit of preventive interventions",
       "Preventive interventions generally spare frail patients the immediate harms associated with treatment",
@@ -257862,7 +257873,7 @@
       2
     ],
     "t": "Hazzard",
-    "explanation": "**Compare prognosis with time to benefit to avoid immediate harms without delayed gain.** Preventive interventions like cancer screening often take years to help while causing immediate burdens. Clinicians target treatments only to patients likely to live long enough to benefit.\n\n**A. Short life speeds benefit.** Short life expectancy does not accelerate how fast an intervention works.\n**B. Prevention spares immediate harms.** Preventive screening and tight targets carry immediate harms while benefits take years.\n**C. Life ends before benefit.** Matching prognosis to time to benefit drops interventions offering only immediate harm (p. 1050).\n**D. Prognosis only for hospice.** Hospice eligibility is just one role of prognosis in geriatric care.\n\nReference · Hazzard 8e, p. 1050.",
+    "explanation": "**Preventive interventions such as cancer screening and tight glycemic control may take years to benefit; frail older adults whose life expectancy is shorter are exposed to their immediate harms without reaching the benefit.**\n\n**A. Brings benefit forward.** Short life does not speed benefit.\n**B. Spares immediate harms.** Frail patients are exposed to them.\n**C. Life may end before benefit.** This is the reason.\n**D. Only for hospice.** Prognosis also targets preventive care.\n\nReference · Hazzard 8e, p. 1050.",
     "ref": "Hazzard 8e Ch 67 · p1050",
     "images": [],
     "topic": 28,
@@ -257873,46 +257884,46 @@
     "source": "drill",
     "drillNumber": 12,
     "sourceChecked": {
-      "release": "v393",
-      "route": "audit-1202-g5",
+      "release": "v670",
+      "route": "source-review",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed.",
       "locator": "p. 1050",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-02"
+      "changedAt": "2026-12-12T23:00:46+02:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Short life speeds benefit.** Short life expectancy does not accelerate how fast an intervention works."
+          "body": ". Brings benefit forward.** Short life does not speed benefit."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Prevention spares immediate harms.** Preventive screening and tight targets carry immediate harms while benefits take years."
+          "body": ". Spares immediate harms.** Frail patients are exposed to them."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Life ends before benefit.** Matching prognosis to time to benefit drops interventions offering only immediate harm (p. 1050)."
+          "body": ". Life may end before benefit.** This is the reason."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Prognosis only for hospice.** Hospice eligibility is just one role of prognosis in geriatric care."
+          "body": ". Only for hospice.** Prognosis also targets preventive care."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Compare prognosis with time to benefit to avoid immediate harms without delayed gain.** Preventive interventions like cancer screening often take years to help while causing immediate burdens. Clinicians target treatments only to patients likely to live long enough to benefit.\n"
+        "text": "**Preventive interventions such as cancer screening and tight glycemic control may take years to benefit; frail older adults whose life expectancy is shorter are exposed to their immediate harms without reaching the benefit.**\n"
       },
       {
         "options": [
@@ -257937,7 +257948,8 @@
       {
         "text": "\nReference · Hazzard 8e, p. 1050."
       }
-    ]
+    ],
+    "content_changed": true
   },
   {
     "id": "mcq-2f01bc7a4adaf43dd22d7f4b",
@@ -257955,7 +257967,7 @@
       0
     ],
     "t": "Hazzard",
-    "explanation": "**Clinicians systematically overestimate survival by a factor of three to five.** Longer relationships with a patient often reduce prognostic accuracy further toward optimism. Prognostic indices combining age, multimorbidity, and function help correct subjective clinical judgment.\n\n**A. Overestimation by 3 to 5.** Clinical intuition tilts systematically toward optimism, overestimating survival three- to fivefold (pp. 1051–1052).\n**B. Uncorrelated random estimation error.** Clinician estimates correlate with actual survival rather than reflecting pure random noise.\n**C. Underestimation by 3 to 5.** Clinicians consistently overestimate rather than underestimate remaining survival time. Patients and surrogates often hold even more optimistic expectations than physicians.\n**D. No systematic directional bias.** Prognostic studies demonstrate a consistent optimistic bias in clinician survival estimates. Tools like prognostic indices exist specifically to counter this systematic overestimation.\n\nReference · Hazzard 8e, pp. 1051–1052. Harrison 22e, p. 88.",
+    "explanation": "**Clinician judgment of prognosis correlates with actual survival but is biased: clinicians tend to overestimate survival by a factor of 3 to 5.** Prognostic indices with age and function can improve accuracy.\n\n**A. Overestimate 3 to 5.** This is the bias.\n**B. Random error.** Estimates correlate with survival.\n**C. Underestimate.** The bias is toward overestimation.\n**D. No bias.** There is a systematic bias.\n\nReference · Hazzard 8e, p. 1051.",
     "ref": "Hazzard 8e Ch 67 · p1051",
     "images": [],
     "topic": 28,
@@ -257970,34 +257982,34 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Overestimation by 3 to 5.** Clinical intuition tilts systematically toward optimism, overestimating survival three- to fivefold (pp. 1051–1052)."
+          "body": ". Overestimate 3 to 5.** This is the bias."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Uncorrelated random estimation error.** Clinician estimates correlate with actual survival rather than reflecting pure random noise."
+          "body": ". Random error.** Estimates correlate with survival."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Underestimation by 3 to 5.** Clinicians consistently overestimate rather than underestimate remaining survival time. Patients and surrogates often hold even more optimistic expectations than physicians."
+          "body": ". Underestimate.** The bias is toward overestimation."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". No systematic directional bias.** Prognostic studies demonstrate a consistent optimistic bias in clinician survival estimates. Tools like prognostic indices exist specifically to counter this systematic overestimation."
+          "body": ". No bias.** There is a systematic bias."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Clinicians systematically overestimate survival by a factor of three to five.** Longer relationships with a patient often reduce prognostic accuracy further toward optimism. Prognostic indices combining age, multimorbidity, and function help correct subjective clinical judgment.\n"
+        "text": "**Clinician judgment of prognosis correlates with actual survival but is biased: clinicians tend to overestimate survival by a factor of 3 to 5.** Prognostic indices with age and function can improve accuracy.\n"
       },
       {
         "options": [
@@ -258020,17 +258032,17 @@
         ]
       },
       {
-        "text": "\nReference · Hazzard 8e, pp. 1051–1052. Harrison 22e, p. 88."
+        "text": "\nReference · Hazzard 8e, p. 1051."
       }
     ],
     "content_changed": true,
     "sourceChecked": {
-      "release": "v354",
-      "route": "audit",
+      "release": "v670",
+      "route": "source-review",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed.",
-      "locator": "pp. 1051–1052",
+      "locator": "p. 1051",
       "outcome": "VERIFIED",
-      "changedAt": "2026-11-29T18:00:00Z"
+      "changedAt": "2026-12-12T23:00:46+02:00"
     }
   },
   {
