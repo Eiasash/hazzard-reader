@@ -130,7 +130,7 @@ window.HazzardReading = (() => {
     if(!/[\p{L}\p{N}]/u.test(text))return;
     const match=href?.match(/[?&]chapter=(\d+)#p(\d+)$/);
     if(match){
-      const locator=text.match(/\bpp?\.?\s*(\d+(?:\s*[–—−-]\s*\d+)?(?:\s*,\s*\d+(?:\s*[–—−-]\s*\d+)?)*)/i)?.[1]||text;
+      const locator=text.match(new RegExp(String.raw`\bpp?\.?\s*(`+HazzardChapterContent.PAGE_LIST+')','iu'))?.[1]||text;
       const [first,...rest]=[...locator.matchAll(/(\d+)(?:\s*[–—−-]\s*(\d+))?/g)].map(m=>[Number(m[1]),Number(m[2]||m[1])]);
       const page=Number(match[2]),chapter=match[1];
       const ranges=first?.[0]===page?[first,...rest]:[];
