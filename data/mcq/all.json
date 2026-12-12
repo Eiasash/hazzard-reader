@@ -17166,7 +17166,7 @@
     "id": "mcq-a48c14291ff4540b68a2dd20",
     "sourceIndex": 217,
     "kind": "practice",
-    "q": "A 76-year-old woman has a DXA T-score of -2.8 and no previous fragility fracture. Which classification in Hazzard’s WHO criteria table fits these findings?",
+    "q": "A 76-year-old woman has a DXA T-score of -2.8 and no previous fragility fracture. How is her bone density classified by the WHO criteria?",
     "o": [
       "Bone density is classified as normal",
       "Bone density is classified as osteopenia",
@@ -17178,7 +17178,7 @@
       3
     ],
     "t": "Hazzard",
-    "explanation": "**A DXA T-score of −2.5 or lower defines osteoporosis, while a fragility fracture adds severity.** WHO categories classify −1.0 or higher as normal and values between −1.0 and −2.5 as osteopenia. Because her T-score is −2.8 without any fragility fracture, osteoporosis is the exact classification.\n\n**A. Normal bone density.** Normal bone density requires a T-score of −1.0 or higher. A T-score of −2.8 lies nearly two standard deviations below normal.\n**B. Low bone mass (osteopenia).** Osteopenia covers T-scores strictly between −1.0 and −2.5. At −2.8, her bone density has crossed into the osteoporosis range.\n**C. Severe osteoporosis.** Severe osteoporosis requires both a T-score of −2.5 or lower and a fragility fracture.\n**D. Osteoporosis classification.** Any T-score of −2.5 or lower defines osteoporosis even without a prior fracture (pp. 759–760).\n\nTrap: A very low T-score never creates severe osteoporosis without an accompanying fragility fracture.",
+    "explanation": "**By the WHO criteria, a T-score above −1 is normal, ≤ −1 but > −2.5 is osteopenia, ≤ −2.5 is osteoporosis, and ≤ −2.5 with a fragility fracture is severe osteoporosis.** Fracture risk roughly doubles with each 1-unit fall in T-score.\n\n**A. Normal.** That needs a T-score above −1.\n**B. Osteopenia.** That is a T-score between −1 and −2.5.\n**C. Severe osteoporosis.** That also needs a fragility fracture.\n**D. Osteoporosis.** A T-score of −2.8 without fracture is osteoporosis.\n\nReference · Hazzard 8e, pp. 759–760, Table 51-1.",
     "ref": "Hazzard Ch 51 — OSTEOPOROSIS",
     "images": [],
     "topic": 15,
@@ -17187,46 +17187,46 @@
     "chapterTitle": "Osteoporosis",
     "sourceType": "Hazzard practice",
     "sourceChecked": {
-      "release": "v369",
-      "route": "round5-audit",
+      "release": "v670",
+      "route": "source-review",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed.",
-      "locator": "pp. 759–760, Table 51-1",
+      "locator": "p. 760, Table 51-1; p. 759",
       "outcome": "VERIFIED",
-      "changedAt": "2026-11-30T07:00:00+00:00"
+      "changedAt": "2026-12-12T22:55:28+02:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Normal bone density.** Normal bone density requires a T-score of −1.0 or higher. A T-score of −2.8 lies nearly two standard deviations below normal."
+          "body": ". Normal.** That needs a T-score above −1."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Low bone mass (osteopenia).** Osteopenia covers T-scores strictly between −1.0 and −2.5. At −2.8, her bone density has crossed into the osteoporosis range."
+          "body": ". Osteopenia.** That is a T-score between −1 and −2.5."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Severe osteoporosis.** Severe osteoporosis requires both a T-score of −2.5 or lower and a fragility fracture."
+          "body": ". Severe osteoporosis.** That also needs a fragility fracture."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Osteoporosis classification.** Any T-score of −2.5 or lower defines osteoporosis even without a prior fracture (pp. 759–760)."
+          "body": ". Osteoporosis.** A T-score of −2.8 without fracture is osteoporosis."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**A DXA T-score of −2.5 or lower defines osteoporosis, while a fragility fracture adds severity.** WHO categories classify −1.0 or higher as normal and values between −1.0 and −2.5 as osteopenia. Because her T-score is −2.8 without any fragility fracture, osteoporosis is the exact classification.\n"
+        "text": "**By the WHO criteria, a T-score above −1 is normal, ≤ −1 but > −2.5 is osteopenia, ≤ −2.5 is osteoporosis, and ≤ −2.5 with a fragility fracture is severe osteoporosis.** Fracture risk roughly doubles with each 1-unit fall in T-score.\n"
       },
       {
         "options": [
@@ -17249,9 +17249,10 @@
         ]
       },
       {
-        "text": "\nTrap: A very low T-score never creates severe osteoporosis without an accompanying fragility fracture."
+        "text": "\nReference · Hazzard 8e, pp. 759–760, Table 51-1."
       }
-    ]
+    ],
+    "content_changed": true
   },
   {
     "id": "mcq-60eca205784455cbcd4cafdf",
@@ -18005,7 +18006,7 @@
       1
     ],
     "t": "Hazzard",
-    "explanation": "**New thigh or groin pain during long-term bisphosphonate therapy warrants urgent plain femur radiographs.** Atypical femoral fractures begin in the lateral subtrochanteric or shaft cortex after five to seven years of therapy. If initial x-rays look normal despite persistent pain, MRI or bone scan detects incomplete fractures.\n\n**A. Dual-energy x-ray absorptiometry.** DXA measures regional bone density rather than detecting focal cortical stress fractures.\n**B. Plain radiography of femur.** Femur radiographs identify lateral cortical thickening and transverse lucencies before complete fracture occurs (pp. 774, 776–777).\n**C. Serum bone-turnover markers.** Bone-turnover markers reflect whole-skeleton remodeling rather than localizing a femoral stress lesion.\n**D. Serum calcium and PTH.** Calcium and PTH screen for secondary osteoporosis causes like hyperparathyroidism.\n\nTrap: Ordering routine DXA instead of femur radiographs misses an impending incomplete atypical fracture.",
+    "explanation": "**The risk of atypical femoral fracture rises with prolonged bisphosphonate treatment, and groin or thigh pain should be investigated with x-ray because pain precedes the fracture in most cases; a bone scan or MRI may follow.**\n\n**A. DXA.** Density testing does not show an impending fracture.\n**B. Femur radiograph.** This is the first investigation.\n**C. Turnover markers.** These do not detect a stress fracture.\n**D. Calcium and PTH.** These do not image the femur.\n\nReference · Hazzard 8e, pp. 776–777.",
     "ref": "Hazzard Ch 51 — OSTEOPOROSIS",
     "images": [],
     "topic": 15,
@@ -18014,46 +18015,46 @@
     "chapterTitle": "Osteoporosis",
     "sourceType": "Hazzard practice",
     "sourceChecked": {
-      "release": "v369",
-      "route": "round5-audit",
+      "release": "v670",
+      "route": "source-review",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed.",
-      "locator": "pp. 774, 776–777, Table 51-5",
+      "locator": "p. 776; p. 777",
       "outcome": "VERIFIED",
-      "changedAt": "2026-11-30T07:00:00+00:00"
+      "changedAt": "2026-12-12T22:55:28+02:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Dual-energy x-ray absorptiometry.** DXA measures regional bone density rather than detecting focal cortical stress fractures."
+          "body": ". DXA.** Density testing does not show an impending fracture."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Plain radiography of femur.** Femur radiographs identify lateral cortical thickening and transverse lucencies before complete fracture occurs (pp. 774, 776–777)."
+          "body": ". Femur radiograph.** This is the first investigation."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Serum bone-turnover markers.** Bone-turnover markers reflect whole-skeleton remodeling rather than localizing a femoral stress lesion."
+          "body": ". Turnover markers.** These do not detect a stress fracture."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Serum calcium and PTH.** Calcium and PTH screen for secondary osteoporosis causes like hyperparathyroidism."
+          "body": ". Calcium and PTH.** These do not image the femur."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**New thigh or groin pain during long-term bisphosphonate therapy warrants urgent plain femur radiographs.** Atypical femoral fractures begin in the lateral subtrochanteric or shaft cortex after five to seven years of therapy. If initial x-rays look normal despite persistent pain, MRI or bone scan detects incomplete fractures.\n"
+        "text": "**The risk of atypical femoral fracture rises with prolonged bisphosphonate treatment, and groin or thigh pain should be investigated with x-ray because pain precedes the fracture in most cases; a bone scan or MRI may follow.**\n"
       },
       {
         "options": [
@@ -18076,7 +18077,7 @@
         ]
       },
       {
-        "text": "\nTrap: Ordering routine DXA instead of femur radiographs misses an impending incomplete atypical fracture."
+        "text": "\nReference · Hazzard 8e, pp. 776–777."
       }
     ],
     "content_changed": true
@@ -122012,7 +122013,7 @@
       2
     ],
     "t": "Hazzard",
-    "explanation": "**Denosumab is a monoclonal antibody that binds RANKL to inhibit osteoclast activation.** By mimicking endogenous osteoprotegerin, denosumab blocks RANK receptor signaling on osteoclast precursors and mature osteoclasts. Six-monthly dosing also fits her adherence needs and eGFR of 32 mL/min with calcium monitoring.\n\n**A. Zoledronic acid intravenous infusion.** Zoledronic acid is a bisphosphonate that binds hydroxyapatite rather than RANKL.\n**B. Teriparatide daily subcutaneous injection.** Teriparatide stimulates bone formation through the PTH receptor without binding RANKL.\n**C. Denosumab six-monthly subcutaneous injection.** Denosumab neutralizes RANKL every six months to block osteoclast formation and survival (pp. 773–776).\n**D. Alendronate weekly oral tablets.** Alendronate inhibits osteoclasts from within bone matrix rather than binding RANKL. Weekly oral bisphosphonates are also avoided below 35 mL/min creatinine clearance.\n\nTrap: Zoledronic acid solves daily adherence but is contraindicated below 35 mL/min clearance.",
+    "explanation": "**Denosumab is a monoclonal antibody that binds RANKL and inhibits osteoclast activation and activity; it is given as 60 mg subcutaneously every 6 months, which aids compliance.** Bisphosphonates such as alendronate and zoledronic acid are contraindicated with eGFR below 35 mL/min.\n\n**A. Zoledronic acid.** A bisphosphonate, and her eGFR of 32 is below its limit.\n**B. Teriparatide.** An anabolic PTH analogue, not a RANKL inhibitor.\n**C. Denosumab.** It binds RANKL and is given every 6 months.\n**D. Alendronate.** A bisphosphonate that inhibits osteoclast activity, not by binding RANKL.\n\nReference · Hazzard 8e, pp. 774, 776, Table 51-5.",
     "ref": "Hazzard Ch 51 — OSTEOPOROSIS",
     "images": [],
     "topic": 15,
@@ -122021,46 +122022,46 @@
     "chapterTitle": "Osteoporosis",
     "sourceType": "Hazzard practice",
     "sourceChecked": {
-      "release": "v369",
-      "route": "round5-audit",
+      "release": "v670",
+      "route": "source-review",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed.",
-      "locator": "pp. 773–776, Table 51-5",
+      "locator": "p. 776; p. 774, Table 51-5",
       "outcome": "VERIFIED",
-      "changedAt": "2026-11-30T07:00:00+00:00"
+      "changedAt": "2026-12-12T22:55:28+02:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Zoledronic acid intravenous infusion.** Zoledronic acid is a bisphosphonate that binds hydroxyapatite rather than RANKL."
+          "body": ". Zoledronic acid.** A bisphosphonate, and her eGFR of 32 is below its limit."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Teriparatide daily subcutaneous injection.** Teriparatide stimulates bone formation through the PTH receptor without binding RANKL."
+          "body": ". Teriparatide.** An anabolic PTH analogue, not a RANKL inhibitor."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Denosumab six-monthly subcutaneous injection.** Denosumab neutralizes RANKL every six months to block osteoclast formation and survival (pp. 773–776)."
+          "body": ". Denosumab.** It binds RANKL and is given every 6 months."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Alendronate weekly oral tablets.** Alendronate inhibits osteoclasts from within bone matrix rather than binding RANKL. Weekly oral bisphosphonates are also avoided below 35 mL/min creatinine clearance."
+          "body": ". Alendronate.** A bisphosphonate that inhibits osteoclast activity, not by binding RANKL."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Denosumab is a monoclonal antibody that binds RANKL to inhibit osteoclast activation.** By mimicking endogenous osteoprotegerin, denosumab blocks RANK receptor signaling on osteoclast precursors and mature osteoclasts. Six-monthly dosing also fits her adherence needs and eGFR of 32 mL/min with calcium monitoring.\n"
+        "text": "**Denosumab is a monoclonal antibody that binds RANKL and inhibits osteoclast activation and activity; it is given as 60 mg subcutaneously every 6 months, which aids compliance.** Bisphosphonates such as alendronate and zoledronic acid are contraindicated with eGFR below 35 mL/min.\n"
       },
       {
         "options": [
@@ -122083,7 +122084,7 @@
         ]
       },
       {
-        "text": "\nTrap: Zoledronic acid solves daily adherence but is contraindicated below 35 mL/min clearance."
+        "text": "\nReference · Hazzard 8e, pp. 774, 776, Table 51-5."
       }
     ],
     "content_changed": true
@@ -165358,7 +165359,7 @@
       2
     ],
     "t": "Hazzard",
-    "explanation": "**Denosumab binds RANK ligand to inhibit osteoclast activation and bone resorption.** Estrogen deficiency from androgen-deprivation therapy increases osteoblastic RANKL and reduces osteoprotegerin, accelerating bone loss. Denosumab blocks that RANKL signal downstream of sex steroids.\n\n**A. Farnesyl pyrophosphate synthase inhibition.** Nitrogen-containing bisphosphonates like alendronate and zoledronic acid inhibit osteoclast farnesyl pyrophosphate synthase.\n**B. Intermittent PTH receptor stimulation.** Daily intermittent teriparatide stimulates osteoblastic PTH receptors to build bone. Abaloparatide acts similarly as a PTHrP analogue, whereas denosumab is purely antiresorptive.\n**C. Binding RANK ligand.** Denosumab neutralizes RANK ligand to prevent osteoclast formation and bone resorption (pp. 763–764, 768, 774, 776–777).\n**D. Neutralization of sclerostin.** Romosozumab neutralizes sclerostin to boost bone formation and lower resorption. Romosozumab is given monthly for 12 months before transitioning to an antiresorptive.\n\nReference · Hazzard 8e, pp. 764–765, 768, 773–777, Table 51-5. Harrison 22e, pp. 3294, 3306–3307, 3309. Key note: p. 776 prints the denosumab dose as “60 μg”; Table 51-5 (p. 774).",
+    "explanation": "**Osteoclast formation depends on RANK activation by its ligand RANKL; denosumab, a humanized monoclonal antibody, binds RANKL and inhibits osteoclast activation and activity.** Androgen-deprivation therapy is a recognized cause of bone loss in men.\n\n**A. Farnesyl pyrophosphate synthase.** This is the bisphosphonate target.\n**B. Intermittent PTH receptor stimulation.** This is teriparatide.\n**C. Binding RANKL.** This is denosumab's mechanism.\n**D. Neutralizing sclerostin.** This is romosozumab.\n\nReference · Hazzard 8e, pp. 764, 768, 776.",
     "ref": "Hazzard Ch 51 — OSTEOPOROSIS",
     "images": [],
     "topic": 15,
@@ -165367,46 +165368,46 @@
     "chapterTitle": "Osteoporosis",
     "sourceType": "Hazzard practice",
     "sourceChecked": {
-      "release": "v369",
-      "route": "round5-audit",
+      "release": "v670",
+      "route": "source-review",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed.",
-      "locator": "pp. 763–764, 768, 774, 776–777",
+      "locator": "p. 776; p. 764",
       "outcome": "VERIFIED",
-      "changedAt": "2026-11-30T07:00:00+00:00"
+      "changedAt": "2026-12-12T22:55:28+02:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Farnesyl pyrophosphate synthase inhibition.** Nitrogen-containing bisphosphonates like alendronate and zoledronic acid inhibit osteoclast farnesyl pyrophosphate synthase."
+          "body": ". Farnesyl pyrophosphate synthase.** This is the bisphosphonate target."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Intermittent PTH receptor stimulation.** Daily intermittent teriparatide stimulates osteoblastic PTH receptors to build bone. Abaloparatide acts similarly as a PTHrP analogue, whereas denosumab is purely antiresorptive."
+          "body": ". Intermittent PTH receptor stimulation.** This is teriparatide."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Binding RANK ligand.** Denosumab neutralizes RANK ligand to prevent osteoclast formation and bone resorption (pp. 763–764, 768, 774, 776–777)."
+          "body": ". Binding RANKL.** This is denosumab's mechanism."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Neutralization of sclerostin.** Romosozumab neutralizes sclerostin to boost bone formation and lower resorption. Romosozumab is given monthly for 12 months before transitioning to an antiresorptive."
+          "body": ". Neutralizing sclerostin.** This is romosozumab."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Denosumab binds RANK ligand to inhibit osteoclast activation and bone resorption.** Estrogen deficiency from androgen-deprivation therapy increases osteoblastic RANKL and reduces osteoprotegerin, accelerating bone loss. Denosumab blocks that RANKL signal downstream of sex steroids.\n"
+        "text": "**Osteoclast formation depends on RANK activation by its ligand RANKL; denosumab, a humanized monoclonal antibody, binds RANKL and inhibits osteoclast activation and activity.** Androgen-deprivation therapy is a recognized cause of bone loss in men.\n"
       },
       {
         "options": [
@@ -165429,7 +165430,7 @@
         ]
       },
       {
-        "text": "\nReference · Hazzard 8e, pp. 764–765, 768, 773–777, Table 51-5. Harrison 22e, pp. 3294, 3306–3307, 3309. Key note: p. 776 prints the denosumab dose as “60 μg”; Table 51-5 (p. 774)."
+        "text": "\nReference · Hazzard 8e, pp. 764, 768, 776."
       }
     ]
   },
@@ -165819,7 +165820,7 @@
       2
     ],
     "t": "Hazzard",
-    "explanation": "**Osteonecrosis of the jaw is exposed, necrotic maxillofacial bone failing to heal within 8 weeks.** The clock starts when a clinician first observes exposed bone after antiresorptive exposure. At osteoporosis doses, osteonecrosis of the jaw remains far rarer than prevented fragility fractures.\n\n**A. Two weeks post-extraction.** At two weeks, an extraction socket still undergoes normal mucosal healing.\n**B. Four weeks post-extraction.** Delayed socket closure at four weeks still falls within normal variation.\n**C. Eight weeks without healing.** Persistent exposed necrotic maxillofacial bone past eight weeks defines osteonecrosis of the jaw (p. 777).\n**D. Twelve weeks without healing.** Waiting twelve weeks delays recognition because diagnostic criteria are met at eight weeks.\n\nTrap: Fear of rare jaw osteonecrosis should never delay treatment of high fracture risk.",
+    "explanation": "**Osteonecrosis of the jaw is exposed, necrotic maxillofacial bone that does not heal within 8 weeks; invasive dental work such as extraction raises the risk, which is very low in osteoporosis treatment.**\n\n**A. 2 weeks.** Too short.\n**B. 4 weeks.** Too short.\n**C. 8 weeks.** This is the defining interval.\n**D. 12 weeks.** Longer than the definition.\n\nReference · Hazzard 8e, pp. 776–777.",
     "ref": "Hazzard Ch 51 — OSTEOPOROSIS",
     "images": [],
     "topic": 26,
@@ -165828,46 +165829,46 @@
     "chapterTitle": "Osteoporosis",
     "sourceType": "Hazzard practice",
     "sourceChecked": {
-      "release": "v369",
-      "route": "round5-audit",
+      "release": "v670",
+      "route": "source-review",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed.",
       "locator": "p. 777",
       "outcome": "VERIFIED",
-      "changedAt": "2026-11-30T07:00:00+00:00"
+      "changedAt": "2026-12-12T22:55:28+02:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Two weeks post-extraction.** At two weeks, an extraction socket still undergoes normal mucosal healing."
+          "body": ". 2 weeks.** Too short."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Four weeks post-extraction.** Delayed socket closure at four weeks still falls within normal variation."
+          "body": ". 4 weeks.** Too short."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Eight weeks without healing.** Persistent exposed necrotic maxillofacial bone past eight weeks defines osteonecrosis of the jaw (p. 777)."
+          "body": ". 8 weeks.** This is the defining interval."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Twelve weeks without healing.** Waiting twelve weeks delays recognition because diagnostic criteria are met at eight weeks."
+          "body": ". 12 weeks.** Longer than the definition."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Osteonecrosis of the jaw is exposed, necrotic maxillofacial bone failing to heal within 8 weeks.** The clock starts when a clinician first observes exposed bone after antiresorptive exposure. At osteoporosis doses, osteonecrosis of the jaw remains far rarer than prevented fragility fractures.\n"
+        "text": "**Osteonecrosis of the jaw is exposed, necrotic maxillofacial bone that does not heal within 8 weeks; invasive dental work such as extraction raises the risk, which is very low in osteoporosis treatment.**\n"
       },
       {
         "options": [
@@ -165890,7 +165891,7 @@
         ]
       },
       {
-        "text": "\nTrap: Fear of rare jaw osteonecrosis should never delay treatment of high fracture risk."
+        "text": "\nReference · Hazzard 8e, pp. 776–777."
       }
     ],
     "content_changed": true
@@ -221977,7 +221978,7 @@
       1
     ],
     "t": "Hazzard",
-    "explanation": "**Denosumab is a monoclonal antibody that binds RANKL and inhibits osteoclast activation and activity.** Osteoclast formation and survival require RANKL signaling unless blocked by osteoprotegerin or denosumab. Because denosumab does not enter bone matrix, its effect fades quickly if doses lapse.\n\n**A. Intermittent PTH receptor binding.** Intermittent PTH-receptor stimulation describes the anabolic action of teriparatide rather than denosumab.\n**B. Binding RANKL to block osteoclasts.** Neutralizing RANKL prevents RANK receptor activation on osteoclasts and lowers bone resorption (pp. 763–764, 773–774, 776).\n**C. Incorporation into bone matrix.** Bisphosphonates bind hydroxyapatite in bone matrix, whereas denosumab stays outside bone.\n**D. Increasing osteoclast bone resorption.** Accelerating osteoclast resorption describes endogenous RANKL signaling rather than any osteoporosis drug.\n\nReference · Hazzard 8e, pp. 764, 773–776, Table 51-5. Harrison 22e, pp. 3294, 3306–3307.",
+    "explanation": "**Denosumab binds RANKL and inhibits osteoclast activation and activity; unlike bisphosphonates it is not incorporated into bone, so its effect fades after it is stopped.**\n\n**A. PTH receptor, intermittent.** This is teriparatide.\n**B. Binds RANKL.** This is denosumab.\n**C. Incorporated into bone.** This describes bisphosphonates.\n**D. Increases osteoclast activity.** Denosumab inhibits it.\n\nReference · Hazzard 8e, pp. 764, 774, 776, Table 51-5.",
     "ref": "Hazzard Ch 51 — OSTEOPOROSIS",
     "images": [],
     "topic": 15,
@@ -221986,46 +221987,46 @@
     "chapterTitle": "Osteoporosis",
     "sourceType": "Hazzard practice",
     "sourceChecked": {
-      "release": "v369",
-      "route": "round5-audit",
+      "release": "v670",
+      "route": "source-review",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed.",
-      "locator": "pp. 763–764, 773–774, 776",
+      "locator": "p. 776; p. 774, Table 51-5",
       "outcome": "VERIFIED",
-      "changedAt": "2026-11-30T07:00:00+00:00"
+      "changedAt": "2026-12-12T22:55:28+02:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Intermittent PTH receptor binding.** Intermittent PTH-receptor stimulation describes the anabolic action of teriparatide rather than denosumab."
+          "body": ". PTH receptor, intermittent.** This is teriparatide."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Binding RANKL to block osteoclasts.** Neutralizing RANKL prevents RANK receptor activation on osteoclasts and lowers bone resorption (pp. 763–764, 773–774, 776)."
+          "body": ". Binds RANKL.** This is denosumab."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Incorporation into bone matrix.** Bisphosphonates bind hydroxyapatite in bone matrix, whereas denosumab stays outside bone."
+          "body": ". Incorporated into bone.** This describes bisphosphonates."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Increasing osteoclast bone resorption.** Accelerating osteoclast resorption describes endogenous RANKL signaling rather than any osteoporosis drug."
+          "body": ". Increases osteoclast activity.** Denosumab inhibits it."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Denosumab is a monoclonal antibody that binds RANKL and inhibits osteoclast activation and activity.** Osteoclast formation and survival require RANKL signaling unless blocked by osteoprotegerin or denosumab. Because denosumab does not enter bone matrix, its effect fades quickly if doses lapse.\n"
+        "text": "**Denosumab binds RANKL and inhibits osteoclast activation and activity; unlike bisphosphonates it is not incorporated into bone, so its effect fades after it is stopped.**\n"
       },
       {
         "options": [
@@ -222048,7 +222049,7 @@
         ]
       },
       {
-        "text": "\nReference · Hazzard 8e, pp. 764, 773–776, Table 51-5. Harrison 22e, pp. 3294, 3306–3307."
+        "text": "\nReference · Hazzard 8e, pp. 764, 774, 776, Table 51-5."
       }
     ]
   },
@@ -222056,10 +222057,10 @@
     "id": "mcq-bf0452e320c4e68ee22b4ff9",
     "sourceIndex": 3545,
     "kind": "practice",
-    "q": "A 78-year-old man sustains a wrist fracture after a fall from standing height. According to Hazzard, which approach to osteoporosis evaluation and treatment is recommended?",
+    "q": "A 78-year-old man sustains a wrist fracture after a fall from standing height. Which approach to osteoporosis evaluation and treatment is appropriate?",
     "o": [
       "Confirm an osteoporotic DXA T-score before initiating pharmacologic therapy",
-      "Initiate approved pharmacologic therapy without requiring BMD testing first",
+      "Initiate approved pharmacologic therapy on the basis of the fracture",
       "Measure bone-turnover markers to establish the diagnosis before therapy",
       "Treat with calcium and vitamin D alone unless a spine or hip fracture occurs"
     ],
@@ -222068,7 +222069,7 @@
       1
     ],
     "t": "Hazzard",
-    "explanation": "**Low-trauma wrist, vertebral, or hip fractures warrant osteoporosis pharmacotherapy without awaiting an osteoporotic T-score.** A fragility fracture from standing height establishes clinical osteoporosis and carries a 20% first-year refracture risk. Baseline DXA remains useful to track treatment response, rather than gating initial therapy.\n\n**A. Confirm osteoporotic T-score first.** Requiring a T-score of −2.5 or lower withholds therapy after a clinical fragility fracture.\n**B. Initiate pharmacotherapy without delaying.** Low-trauma wrist, vertebral, and hip fractures trigger approved osteoporosis drug treatment directly (pp. 768, 771–772).\n**C. Turnover markers before therapy.** Bone-turnover markers overlap broadly with normal levels and cannot diagnose osteoporosis.\n**D. Calcium and vitamin D alone.** Calcium and vitamin D alone provide inadequate protection after a wrist fragility fracture.\n\nTrap: Withholding treatment until DXA confirms −2.5 leaves high-risk fragility fracture patients unprotected.",
+    "explanation": "**Wrist, vertebral and hip fractures with little or no trauma are fragility fractures that should trigger therapy with an approved agent; they do not require BMD testing, although a baseline BMD helps with adherence and response.**\n\n**A. Confirm a T-score first.** Fragility fracture does not need BMD to justify treatment.\n**B. Treat without requiring BMD.** This is the recommendation.\n**C. Turnover markers for diagnosis.** Markers are not recommended for diagnosis.\n**D. Calcium and vitamin D alone.** In osteoporotic patients needing treatment, these alone are not recommended.\n\nReference · Hazzard 8e, pp. 768, 771–772.",
     "ref": "Hazzard Ch 51 — OSTEOPOROSIS",
     "images": [],
     "topic": 15,
@@ -222077,46 +222078,46 @@
     "chapterTitle": "Osteoporosis",
     "sourceType": "Hazzard practice",
     "sourceChecked": {
-      "release": "v369",
-      "route": "round5-audit",
+      "release": "v670",
+      "route": "source-review",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed.",
-      "locator": "pp. 768, 771–772",
+      "locator": "p. 768; p. 771",
       "outcome": "VERIFIED",
-      "changedAt": "2026-11-30T07:00:00+00:00"
+      "changedAt": "2026-12-12T22:55:28+02:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Confirm osteoporotic T-score first.** Requiring a T-score of −2.5 or lower withholds therapy after a clinical fragility fracture."
+          "body": ". Confirm a T-score first.** Fragility fracture does not need BMD to justify treatment."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Initiate pharmacotherapy without delaying.** Low-trauma wrist, vertebral, and hip fractures trigger approved osteoporosis drug treatment directly (pp. 768, 771–772)."
+          "body": ". Treat without requiring BMD.** This is the recommendation."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Turnover markers before therapy.** Bone-turnover markers overlap broadly with normal levels and cannot diagnose osteoporosis."
+          "body": ". Turnover markers for diagnosis.** Markers are not recommended for diagnosis."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Calcium and vitamin D alone.** Calcium and vitamin D alone provide inadequate protection after a wrist fragility fracture."
+          "body": ". Calcium and vitamin D alone.** In osteoporotic patients needing treatment, these alone are not recommended."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Low-trauma wrist, vertebral, or hip fractures warrant osteoporosis pharmacotherapy without awaiting an osteoporotic T-score.** A fragility fracture from standing height establishes clinical osteoporosis and carries a 20% first-year refracture risk. Baseline DXA remains useful to track treatment response, rather than gating initial therapy.\n"
+        "text": "**Wrist, vertebral and hip fractures with little or no trauma are fragility fractures that should trigger therapy with an approved agent; they do not require BMD testing, although a baseline BMD helps with adherence and response.**\n"
       },
       {
         "options": [
@@ -222139,7 +222140,7 @@
         ]
       },
       {
-        "text": "\nTrap: Withholding treatment until DXA confirms −2.5 leaves high-risk fragility fracture patients unprotected."
+        "text": "\nReference · Hazzard 8e, pp. 768, 771–772."
       }
     ],
     "content_changed": true
@@ -222344,7 +222345,7 @@
       1
     ],
     "t": "Hazzard",
-    "explanation": "**A prior fragility fracture predicts another fracture similarly in men and women.** Age outweighs BMD in determining fracture risk, while smoking and falls add risk. Standard FRAX excludes falls, and current smoking is a potentially modifiable risk factor.\n\n**A. BMD stronger than age.** Age outweighs BMD as a determinant of fracture risk. At the same T-score, 10-year fracture probability at age 80 exceeds twice that at age 50.\n**B. Similar refracture risk in men.** A prior fragility fracture carries a similar refracture risk in both sexes (pp. 769–771). His wrist fracture makes him a treatment candidate just like an older woman.\n**C. Falls omitted from standard FRAX.** Standard FRAX omits falls, so it can underestimate risk in frequent fallers. Tools like Garvan or the FRAXplus add-on adjust probabilities for prior falls.\n**D. Smoking is modifiable.** Current cigarette smoking is a potentially modifiable fracture risk factor. Nonmodifiable factors include advanced age, female sex, dementia, and personal or family fracture history.\n\nReference · Hazzard 8e, pp. 769–771, Table 51-4. Harrison 22e, pp. 3292, 3297. FRAXplus website, 2026.",
+    "explanation": "**A prior recent fracture is a robust predictor of future fracture, with a similar increase in men and women; age is the most critical contributor.** FRAX does not include falls, and smoking is a potentially modifiable factor.\n\n**A. BMD stronger than age.** Age is more important than BMD.\n**B. Prior fracture predicts similarly in men.** This is correct.\n**C. Falls inside FRAX.** Falls are not included in FRAX.\n**D. Smoking nonmodifiable.** Smoking is modifiable.\n\nReference · Hazzard 8e, pp. 769–771, Table 51-4.",
     "ref": "Hazzard Ch 51 — OSTEOPOROSIS",
     "images": [],
     "topic": 15,
@@ -222353,46 +222354,46 @@
     "chapterTitle": "Osteoporosis",
     "sourceType": "Hazzard practice",
     "sourceChecked": {
-      "release": "v369",
-      "route": "round5-audit",
+      "release": "v670",
+      "route": "source-review",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed.",
-      "locator": "pp. 769–771, Table 51-4",
+      "locator": "pp. 769–770, Table 51-4",
       "outcome": "VERIFIED",
-      "changedAt": "2026-11-30T07:00:00+00:00"
+      "changedAt": "2026-12-12T22:55:28+02:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". BMD stronger than age.** Age outweighs BMD as a determinant of fracture risk. At the same T-score, 10-year fracture probability at age 80 exceeds twice that at age 50."
+          "body": ". BMD stronger than age.** Age is more important than BMD."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Similar refracture risk in men.** A prior fragility fracture carries a similar refracture risk in both sexes (pp. 769–771). His wrist fracture makes him a treatment candidate just like an older woman."
+          "body": ". Prior fracture predicts similarly in men.** This is correct."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Falls omitted from standard FRAX.** Standard FRAX omits falls, so it can underestimate risk in frequent fallers. Tools like Garvan or the FRAXplus add-on adjust probabilities for prior falls."
+          "body": ". Falls inside FRAX.** Falls are not included in FRAX."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Smoking is modifiable.** Current cigarette smoking is a potentially modifiable fracture risk factor. Nonmodifiable factors include advanced age, female sex, dementia, and personal or family fracture history."
+          "body": ". Smoking nonmodifiable.** Smoking is modifiable."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**A prior fragility fracture predicts another fracture similarly in men and women.** Age outweighs BMD in determining fracture risk, while smoking and falls add risk. Standard FRAX excludes falls, and current smoking is a potentially modifiable risk factor.\n"
+        "text": "**A prior recent fracture is a robust predictor of future fracture, with a similar increase in men and women; age is the most critical contributor.** FRAX does not include falls, and smoking is a potentially modifiable factor.\n"
       },
       {
         "options": [
@@ -222415,7 +222416,7 @@
         ]
       },
       {
-        "text": "\nReference · Hazzard 8e, pp. 769–771, Table 51-4. Harrison 22e, pp. 3292, 3297. FRAXplus website, 2026."
+        "text": "\nReference · Hazzard 8e, pp. 769–771, Table 51-4."
       }
     ],
     "content_changed": true
@@ -222436,7 +222437,7 @@
       1
     ],
     "t": "Hazzard",
-    "explanation": "**Prolonged bisphosphonate counseling covers osteonecrosis of the jaw and atypical femoral fracture.** Serious complications remain rare compared with prevented fragility fractures, and atypical fracture risk declines after stopping therapy. Clinicians ask about exposed jaw bone or new thigh or groin pain during long-term treatment.\n\n**A. Venous thromboembolism risks.** Deep vein thrombosis and pulmonary embolism complicate estrogen therapy and selective estrogen receptor modulators.\n**B. Jaw osteonecrosis and atypical fracture.** Osteonecrosis of the jaw and atypical femoral fractures are classic long-term antiresorptive complications (pp. 774–777).\n**C. Hypercalcemia and animal osteosarcoma.** Hypercalcemia and rodent osteosarcoma are safety cautions specific to teriparatide rather than bisphosphonates.\n**D. Myocardial infarction and breast cancer.** Cardiovascular events and breast cancer reflect risks of postmenopausal hormone replacement therapy.\n\nReference · Hazzard 8e, pp. 773–777, Table 51-5. Harrison 22e, pp. 3302–3304, 3308. ASBMR task force, J Bone Miner Res 2014 (abstract).",
+    "explanation": "**Long-term antiresorptive treatment is associated with two major complications, osteonecrosis of the jaw and atypical femoral fractures; both are rare, and the fractures prevented far outnumber them.**\n\n**A. Thrombosis.** This is a risk of estrogen and SERMs.\n**B. Jaw osteonecrosis and atypical fracture.** These are the two to discuss.\n**C. Hypercalcemia and osteosarcoma.** These relate to teriparatide.\n**D. Infarction and breast cancer.** These relate to hormone therapy.\n\nReference · Hazzard 8e, pp. 776–777.",
     "ref": "Hazzard Ch 51 — OSTEOPOROSIS",
     "images": [],
     "topic": 15,
@@ -222445,46 +222446,46 @@
     "chapterTitle": "Osteoporosis",
     "sourceType": "Hazzard practice",
     "sourceChecked": {
-      "release": "v369",
-      "route": "round5-audit",
+      "release": "v670",
+      "route": "source-review",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed.",
-      "locator": "pp. 774–777, Table 51-5",
+      "locator": "pp. 776–777",
       "outcome": "VERIFIED",
-      "changedAt": "2026-11-30T07:00:00+00:00"
+      "changedAt": "2026-12-12T22:55:28+02:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Venous thromboembolism risks.** Deep vein thrombosis and pulmonary embolism complicate estrogen therapy and selective estrogen receptor modulators."
+          "body": ". Thrombosis.** This is a risk of estrogen and SERMs."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Jaw osteonecrosis and atypical fracture.** Osteonecrosis of the jaw and atypical femoral fractures are classic long-term antiresorptive complications (pp. 774–777)."
+          "body": ". Jaw osteonecrosis and atypical fracture.** These are the two to discuss."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Hypercalcemia and animal osteosarcoma.** Hypercalcemia and rodent osteosarcoma are safety cautions specific to teriparatide rather than bisphosphonates."
+          "body": ". Hypercalcemia and osteosarcoma.** These relate to teriparatide."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Myocardial infarction and breast cancer.** Cardiovascular events and breast cancer reflect risks of postmenopausal hormone replacement therapy."
+          "body": ". Infarction and breast cancer.** These relate to hormone therapy."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Prolonged bisphosphonate counseling covers osteonecrosis of the jaw and atypical femoral fracture.** Serious complications remain rare compared with prevented fragility fractures, and atypical fracture risk declines after stopping therapy. Clinicians ask about exposed jaw bone or new thigh or groin pain during long-term treatment.\n"
+        "text": "**Long-term antiresorptive treatment is associated with two major complications, osteonecrosis of the jaw and atypical femoral fractures; both are rare, and the fractures prevented far outnumber them.**\n"
       },
       {
         "options": [
@@ -222507,7 +222508,7 @@
         ]
       },
       {
-        "text": "\nReference · Hazzard 8e, pp. 773–777, Table 51-5. Harrison 22e, pp. 3302–3304, 3308. ASBMR task force, J Bone Miner Res 2014 (abstract)."
+        "text": "\nReference · Hazzard 8e, pp. 776–777."
       }
     ],
     "content_changed": true
@@ -222701,7 +222702,7 @@
     "id": "mcq-6f28148135257446abfb6753",
     "sourceIndex": 3552,
     "kind": "practice",
-    "q": "A 79-year-old woman, many years after menopause, is being considered for osteoporosis treatment. Which treatment does Hazzard advise against for osteoporosis in this setting?",
+    "q": "A 79-year-old woman, many years after menopause, is being considered for osteoporosis treatment. Which treatment is not recommended for osteoporosis in this setting?",
     "o": [
       "Oral alendronate for treatment of osteoporosis",
       "Intravenous zoledronic acid for treatment of osteoporosis",
@@ -222713,7 +222714,7 @@
       3
     ],
     "t": "Hazzard",
-    "explanation": "**Estrogen replacement is not recommended for osteoporosis in older women late after menopause.** Starting systemic estrogen more than 5 to 10 years past menopause increases stroke, thromboembolism, and breast cancer risks. Safer first-line options such as bisphosphonates and denosumab offer superior benefit-to-risk profiles.\n\n**A. Oral alendronate.** Oral alendronate is a first-line bisphosphonate that cuts vertebral fractures in older women.\n**B. Intravenous zoledronic acid.** Annual zoledronic acid reduces vertebral, hip, and nonvertebral fractures in older women.\n**C. Subcutaneous denosumab.** Six-monthly denosumab strongly lowers hip and vertebral fracture risk in older women.\n**D. Estrogen replacement.** Late postmenopausal estrogen harms outweigh fracture benefits due to vascular and cancer risks (pp.773–775).\n\nReference · Hazzard 8e, pp. 773–776, Table 51-5. Harrison 22e, pp. 3302, 3304. Fosamax Plus D and Reclast prescribing information, 2026.",
+    "explanation": "**Better alternatives now exist, so estrogen is not recommended for osteoporosis in older women, particularly those at least 5 to 10 years after menopause.**\n\n**A. Alendronate.** An appropriate option.\n**B. Zoledronic acid.** An appropriate option.\n**C. Denosumab.** An appropriate option.\n**D. Estrogen.** Not recommended at this stage.\n\nReference · Hazzard 8e, p. 773.",
     "ref": "Hazzard 8e (marked) · pp.773–775, Table 51-5",
     "images": [],
     "topic": 15,
@@ -222724,46 +222725,46 @@
     "topics": [],
     "label": "Source: Hazzard 8e (marked) · pp.773–775, Table 51-5",
     "sourceChecked": {
-      "release": "v369",
-      "route": "round5-audit",
+      "release": "v670",
+      "route": "source-review",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed.",
-      "locator": "pp. 773–776, Table 51-5",
+      "locator": "p. 773",
       "outcome": "VERIFIED",
-      "changedAt": "2026-11-30T07:00:00+00:00"
+      "changedAt": "2026-12-12T22:55:28+02:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Oral alendronate.** Oral alendronate is a first-line bisphosphonate that cuts vertebral fractures in older women."
+          "body": ". Alendronate.** An appropriate option."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Intravenous zoledronic acid.** Annual zoledronic acid reduces vertebral, hip, and nonvertebral fractures in older women."
+          "body": ". Zoledronic acid.** An appropriate option."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Subcutaneous denosumab.** Six-monthly denosumab strongly lowers hip and vertebral fracture risk in older women."
+          "body": ". Denosumab.** An appropriate option."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Estrogen replacement.** Late postmenopausal estrogen harms outweigh fracture benefits due to vascular and cancer risks (pp.773–775)."
+          "body": ". Estrogen.** Not recommended at this stage."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Estrogen replacement is not recommended for osteoporosis in older women late after menopause.** Starting systemic estrogen more than 5 to 10 years past menopause increases stroke, thromboembolism, and breast cancer risks. Safer first-line options such as bisphosphonates and denosumab offer superior benefit-to-risk profiles.\n"
+        "text": "**Better alternatives now exist, so estrogen is not recommended for osteoporosis in older women, particularly those at least 5 to 10 years after menopause.**\n"
       },
       {
         "options": [
@@ -222786,9 +222787,10 @@
         ]
       },
       {
-        "text": "\nReference · Hazzard 8e, pp. 773–776, Table 51-5. Harrison 22e, pp. 3302, 3304. Fosamax Plus D and Reclast prescribing information, 2026."
+        "text": "\nReference · Hazzard 8e, p. 773."
       }
-    ]
+    ],
+    "content_changed": true
   },
   {
     "id": "mcq-5b3c5045c946b0fc76f2d3a4",
@@ -222988,7 +222990,7 @@
       1
     ],
     "t": "Hazzard",
-    "explanation": "**FRAX estimates an individual’s 10-year absolute fracture probability without including falls.** FRAX combines clinical risk factors with optional femoral-neck BMD against treatment thresholds of 20% major or 3% hip risk. Because falls are omitted, standard FRAX can underestimate fracture risk in frequent fallers.\n\n**A. Recent fall count as input.** Standard FRAX excludes fall history, which limits accuracy in frail older adults.\n**B. Ten-year absolute fracture risk.** FRAX calculates 10-year probabilities of hip and major osteoporotic fractures for treatment decisions (pp. 769–771).\n**C. Expected number of falls.** FRAX predicts fracture probability rather than future fall frequency. Clinicians assess fall risk through history, gait speed, and Timed Up and Go.\n**D. Measure bone mineral density.** DXA measures bone mineral density directly to report a T-score. FRAX only accepts femoral-neck BMD as an optional risk input.\n\nReference · Hazzard 8e, pp. 769–771. Harrison 22e, pp. 3291, 3297. FRAXplus website, 2026.",
+    "explanation": "**The FRAX index estimates the absolute risk of suffering a fracture in 10 years; a major limitation is that falls are not included, so it may underestimate risk in frequent fallers.** The Garvan tool includes falls.\n\n**A. Uses recent falls.** FRAX does not include falls.\n**B. 10-year absolute fracture risk.** This is its role.\n**C. Predicts falls.** It estimates fractures, not falls.\n**D. Measures BMD.** FRAX is a calculator, not a measurement.\n\nReference · Hazzard 8e, pp. 769–770.",
     "ref": "Hazzard Ch 51 — OSTEOPOROSIS",
     "images": [],
     "topic": 15,
@@ -222997,46 +222999,46 @@
     "chapterTitle": "Osteoporosis",
     "sourceType": "Hazzard practice",
     "sourceChecked": {
-      "release": "v369",
-      "route": "round5-audit",
+      "release": "v670",
+      "route": "source-review",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed.",
-      "locator": "pp. 769–771",
+      "locator": "p. 770",
       "outcome": "VERIFIED",
-      "changedAt": "2026-11-30T07:00:00+00:00"
+      "changedAt": "2026-12-12T22:55:28+02:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Recent fall count as input.** Standard FRAX excludes fall history, which limits accuracy in frail older adults."
+          "body": ". Uses recent falls.** FRAX does not include falls."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Ten-year absolute fracture risk.** FRAX calculates 10-year probabilities of hip and major osteoporotic fractures for treatment decisions (pp. 769–771)."
+          "body": ". 10-year absolute fracture risk.** This is its role."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Expected number of falls.** FRAX predicts fracture probability rather than future fall frequency. Clinicians assess fall risk through history, gait speed, and Timed Up and Go."
+          "body": ". Predicts falls.** It estimates fractures, not falls."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Measure bone mineral density.** DXA measures bone mineral density directly to report a T-score. FRAX only accepts femoral-neck BMD as an optional risk input."
+          "body": ". Measures BMD.** FRAX is a calculator, not a measurement."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**FRAX estimates an individual’s 10-year absolute fracture probability without including falls.** FRAX combines clinical risk factors with optional femoral-neck BMD against treatment thresholds of 20% major or 3% hip risk. Because falls are omitted, standard FRAX can underestimate fracture risk in frequent fallers.\n"
+        "text": "**The FRAX index estimates the absolute risk of suffering a fracture in 10 years; a major limitation is that falls are not included, so it may underestimate risk in frequent fallers.** The Garvan tool includes falls.\n"
       },
       {
         "options": [
@@ -223059,7 +223061,7 @@
         ]
       },
       {
-        "text": "\nReference · Hazzard 8e, pp. 769–771. Harrison 22e, pp. 3291, 3297. FRAXplus website, 2026."
+        "text": "\nReference · Hazzard 8e, pp. 769–770."
       }
     ]
   },
@@ -223079,7 +223081,7 @@
       1
     ],
     "t": "Hazzard",
-    "explanation": "**Teriparatide is an anabolic PTH analogue that builds new bone through intermittent daily dosing.** Anabolic agents suit patients who keep fracturing on antiresorptives or face very high fracture risk. After completing teriparatide, an antiresorptive must follow to preserve the newly formed bone.\n\n**A. Oral bisphosphonate alendronate.** Alendronate slows osteoclast bone resorption without stimulating new bone formation. Switching between oral antiresorptives fails to provide anabolic bone gain.\n**B. Anabolic agent teriparatide.** Daily subcutaneous teriparatide stimulates osteoblasts to build new bone and cut fractures (pp. 759, 774, 776).\n**C. RANKL antibody denosumab.** Denosumab blocks RANKL to suppress osteoclast resorption rather than forming new bone.\n**D. Oral bisphosphonate risedronate.** Risedronate is an antiresorptive bisphosphonate rather than a bone-forming anabolic drug.\n\nReference · Hazzard 8e, pp. 759, 773–777, Table 51-5. Harrison 22e, pp. 3302, 3308–3309. Forteo prescribing information, 2026, section 2.3.",
+    "explanation": "**Teriparatide, a synthetic PTH analogue given intermittently, has an anabolic effect, forming new bone; patients who keep fracturing or losing BMD after 2 years of bisphosphonate are candidates.** It is limited to 2 years.\n\n**A. Alendronate.** An antiresorptive bisphosphonate.\n**B. Teriparatide.** The anabolic option.\n**C. Denosumab.** An antiresorptive RANKL inhibitor.\n**D. Risedronate.** An antiresorptive bisphosphonate.\n\nReference · Hazzard 8e, pp. 774, 776, Table 51-5.",
     "ref": "Hazzard Ch 51 — OSTEOPOROSIS",
     "images": [],
     "topic": 15,
@@ -223088,46 +223090,46 @@
     "chapterTitle": "Osteoporosis",
     "sourceType": "Hazzard practice",
     "sourceChecked": {
-      "release": "v369",
-      "route": "round5-audit",
+      "release": "v670",
+      "route": "source-review",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed.",
-      "locator": "pp. 759, 774, 776, Table 51-5",
+      "locator": "p. 776; p. 774, Table 51-5",
       "outcome": "VERIFIED",
-      "changedAt": "2026-11-30T07:00:00+00:00"
+      "changedAt": "2026-12-12T22:55:28+02:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Oral bisphosphonate alendronate.** Alendronate slows osteoclast bone resorption without stimulating new bone formation. Switching between oral antiresorptives fails to provide anabolic bone gain."
+          "body": ". Alendronate.** An antiresorptive bisphosphonate."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Anabolic agent teriparatide.** Daily subcutaneous teriparatide stimulates osteoblasts to build new bone and cut fractures (pp. 759, 774, 776)."
+          "body": ". Teriparatide.** The anabolic option."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". RANKL antibody denosumab.** Denosumab blocks RANKL to suppress osteoclast resorption rather than forming new bone."
+          "body": ". Denosumab.** An antiresorptive RANKL inhibitor."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Oral bisphosphonate risedronate.** Risedronate is an antiresorptive bisphosphonate rather than a bone-forming anabolic drug."
+          "body": ". Risedronate.** An antiresorptive bisphosphonate."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Teriparatide is an anabolic PTH analogue that builds new bone through intermittent daily dosing.** Anabolic agents suit patients who keep fracturing on antiresorptives or face very high fracture risk. After completing teriparatide, an antiresorptive must follow to preserve the newly formed bone.\n"
+        "text": "**Teriparatide, a synthetic PTH analogue given intermittently, has an anabolic effect, forming new bone; patients who keep fracturing or losing BMD after 2 years of bisphosphonate are candidates.** It is limited to 2 years.\n"
       },
       {
         "options": [
@@ -223150,7 +223152,7 @@
         ]
       },
       {
-        "text": "\nReference · Hazzard 8e, pp. 759, 773–777, Table 51-5. Harrison 22e, pp. 3302, 3308–3309. Forteo prescribing information, 2026, section 2.3."
+        "text": "\nReference · Hazzard 8e, pp. 774, 776, Table 51-5."
       }
     ]
   },
@@ -223916,7 +223918,7 @@
       0
     ],
     "t": "Hazzard",
-    "explanation": "**Central DXA of the hip and spine is preferred to diagnose and stage osteoporosis.** Long-standing male hypogonadism is a major secondary cause of osteoporosis requiring bone density evaluation. Compared with quantitative CT, DXA offers lower radiation, lower cost, and superior reproducibility.\n\n**A. DXA of hip and spine.** Central DXA provides the T-score needed to diagnose osteoporosis and assess severity (pp. 768–769, 771).\n**B. Quantitative CT of spine.** Quantitative CT measures spinal bone density with higher cost and radiation than DXA.\n**C. Serum and urine turnover markers.** Bone-turnover markers overlap broadly with normal values and cannot establish an osteoporosis diagnosis.\n**D. Alkaline phosphatase and ionized calcium.** Alkaline phosphatase and ionized calcium screen for secondary causes rather than measuring bone density.\n\nReference · Hazzard 8e, pp. 768–769, 771, Table 51-3. Harrison 22e, pp. 3296–3297, 3299.",
+    "explanation": "**DXA is the preferred method of BMD measurement and is used to establish the diagnosis and severity of osteoporosis in men with diseases known to cause it, such as hypogonadism.** Turnover markers are not recommended for diagnosis.\n\n**A. DXA of hip and spine.** The preferred test.\n**B. Quantitative CT.** DXA has lower cost, less radiation and better reproducibility.\n**C. Turnover markers.** Not for diagnosis.\n**D. Alkaline phosphatase and calcium.** These screen for secondary causes, not bone density.\n\nReference · Hazzard 8e, pp. 768–769, 771, Table 51-3.",
     "ref": "Hazzard Ch 51 — OSTEOPOROSIS",
     "images": [],
     "topic": 15,
@@ -223925,46 +223927,46 @@
     "chapterTitle": "Osteoporosis",
     "sourceType": "Hazzard practice",
     "sourceChecked": {
-      "release": "v369",
-      "route": "round5-audit",
+      "release": "v670",
+      "route": "source-review",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed.",
-      "locator": "pp. 768–769, 771, Table 51-3",
+      "locator": "p. 771; pp. 768–769, Table 51-3",
       "outcome": "VERIFIED",
-      "changedAt": "2026-11-30T07:00:00+00:00"
+      "changedAt": "2026-12-12T22:55:28+02:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". DXA of hip and spine.** Central DXA provides the T-score needed to diagnose osteoporosis and assess severity (pp. 768–769, 771)."
+          "body": ". DXA of hip and spine.** The preferred test."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Quantitative CT of spine.** Quantitative CT measures spinal bone density with higher cost and radiation than DXA."
+          "body": ". Quantitative CT.** DXA has lower cost, less radiation and better reproducibility."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Serum and urine turnover markers.** Bone-turnover markers overlap broadly with normal values and cannot establish an osteoporosis diagnosis."
+          "body": ". Turnover markers.** Not for diagnosis."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Alkaline phosphatase and ionized calcium.** Alkaline phosphatase and ionized calcium screen for secondary causes rather than measuring bone density."
+          "body": ". Alkaline phosphatase and calcium.** These screen for secondary causes, not bone density."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Central DXA of the hip and spine is preferred to diagnose and stage osteoporosis.** Long-standing male hypogonadism is a major secondary cause of osteoporosis requiring bone density evaluation. Compared with quantitative CT, DXA offers lower radiation, lower cost, and superior reproducibility.\n"
+        "text": "**DXA is the preferred method of BMD measurement and is used to establish the diagnosis and severity of osteoporosis in men with diseases known to cause it, such as hypogonadism.** Turnover markers are not recommended for diagnosis.\n"
       },
       {
         "options": [
@@ -223987,7 +223989,7 @@
         ]
       },
       {
-        "text": "\nReference · Hazzard 8e, pp. 768–769, 771, Table 51-3. Harrison 22e, pp. 3296–3297, 3299."
+        "text": "\nReference · Hazzard 8e, pp. 768–769, 771, Table 51-3."
       }
     ],
     "sourceOptionOrder": true,
@@ -224460,7 +224462,7 @@
     "id": "mcq-a178299a90e8aaf7e236df88",
     "sourceIndex": 3661,
     "kind": "practice",
-    "q": "A 67-year-old woman attends follow-up. A previous bone-density measurement showed a femoral-neck T-score of -1.5. Which principle should guide assessment of her fracture risk according to Hazzard?",
+    "q": "A 67-year-old woman attends follow-up. A previous bone-density measurement showed a femoral-neck T-score of -1.5. Which principle should guide assessment of her fracture risk?",
     "o": [
       "Estimate fracture risk from bone mineral density without accounting for age",
       "Combine bone mineral density with age and other clinical risk factors",
@@ -224472,7 +224474,7 @@
       1
     ],
     "t": "Hazzard",
-    "explanation": "**Fracture risk assessment combines BMD with age and clinical risk factors, never T-score alone.** Her T-score of −1.5 indicates osteopenia, where age, prior fracture, low weight, smoking, glucocorticoids, and falls determine absolute risk. Risk calculators such as FRAX integrate clinical factors with BMD to guide treatment decisions.\n\n**A. BMD without accounting for age.** Age strongly outweighs bone density when estimating absolute fracture probability. An 80-year-old faces double the risk of a 50-year-old at equal T-scores.\n**B. Combine BMD with clinical factors.** Combining BMD with age, prior fracture, smoking, glucocorticoids, and falls yields true fracture risk (pp. 759, 769–772).\n**C. Turnover markers for diagnosis.** Bone-turnover markers overlap with normal values and cannot diagnose osteoporosis. Clinicians instead use markers to track response after starting therapy.\n**D. BMD measures microarchitecture directly.** DXA measures areal bone mineral density rather than trabecular microarchitecture or bone quality.\n\nReference · Hazzard 8e, pp. 759, 769–771. Harrison 22e, p. 3297. Kanis, Osteoporos Int 2001.",
+    "explanation": "**Most fractures occur in women with T-scores better than −2.5, so clinical risk factors are assessed with BMD; age is the most critical contributor, and an 80-year-old has more than twice the 10-year risk of a 50-year-old with the same T-score.**\n\n**A. BMD without age.** Age outweighs BMD.\n**B. BMD with age and clinical factors.** This is the principle.\n**C. Markers for diagnosis.** Not recommended for diagnosis.\n**D. BMD shows microarchitecture.** Microarchitecture is not assessed by densitometry.\n\nReference · Hazzard 8e, pp. 769–771.",
     "ref": "Hazzard 8e, chapter 51, pp. 759, 769–772.",
     "images": [],
     "topic": 15,
@@ -224481,46 +224483,46 @@
     "chapterTitle": "Osteoporosis",
     "sourceType": "Hazzard practice",
     "sourceChecked": {
-      "release": "v369",
-      "route": "round5-audit",
+      "release": "v670",
+      "route": "source-review",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed.",
-      "locator": "pp. 759, 769–771",
+      "locator": "pp. 769–771",
       "outcome": "VERIFIED",
-      "changedAt": "2026-11-30T07:00:00+00:00"
+      "changedAt": "2026-12-12T22:55:28+02:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". BMD without accounting for age.** Age strongly outweighs bone density when estimating absolute fracture probability. An 80-year-old faces double the risk of a 50-year-old at equal T-scores."
+          "body": ". BMD without age.** Age outweighs BMD."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Combine BMD with clinical factors.** Combining BMD with age, prior fracture, smoking, glucocorticoids, and falls yields true fracture risk (pp. 759, 769–772)."
+          "body": ". BMD with age and clinical factors.** This is the principle."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Turnover markers for diagnosis.** Bone-turnover markers overlap with normal values and cannot diagnose osteoporosis. Clinicians instead use markers to track response after starting therapy."
+          "body": ". Markers for diagnosis.** Not recommended for diagnosis."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". BMD measures microarchitecture directly.** DXA measures areal bone mineral density rather than trabecular microarchitecture or bone quality."
+          "body": ". BMD shows microarchitecture.** Microarchitecture is not assessed by densitometry."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Fracture risk assessment combines BMD with age and clinical risk factors, never T-score alone.** Her T-score of −1.5 indicates osteopenia, where age, prior fracture, low weight, smoking, glucocorticoids, and falls determine absolute risk. Risk calculators such as FRAX integrate clinical factors with BMD to guide treatment decisions.\n"
+        "text": "**Most fractures occur in women with T-scores better than −2.5, so clinical risk factors are assessed with BMD; age is the most critical contributor, and an 80-year-old has more than twice the 10-year risk of a 50-year-old with the same T-score.**\n"
       },
       {
         "options": [
@@ -224543,7 +224545,7 @@
         ]
       },
       {
-        "text": "\nReference · Hazzard 8e, pp. 759, 769–771. Harrison 22e, p. 3297. Kanis, Osteoporos Int 2001."
+        "text": "\nReference · Hazzard 8e, pp. 769–771."
       }
     ],
     "content_changed": true
@@ -253255,7 +253257,7 @@
     "id": "mcq-1dd24ddb96fdffc26b98b47f",
     "sourceIndex": 4741,
     "kind": "practice",
-    "q": "Hazzard notes that fracture risk approximately doubles for each 1-SD decrease in T-score, yet more than half of hip fractures occur in patients with T-scores better than −2.5. Which clinical approach follows from this observation?",
+    "q": "Fracture risk roughly doubles for each 1-unit decrease in T-score, yet most hip fractures occur in people with T-scores better than −2.5. Which clinical approach follows from this?",
     "o": [
       "Diagnose osteoporosis using biochemical turnover markers rather than DXA",
       "Repeat central DXA at 6-month intervals to track osteopenic bone loss",
@@ -253267,7 +253269,7 @@
       2
     ],
     "t": "Hazzard",
-    "explanation": "Each 1-standard-deviation decrease in bone mineral density (BMD) T-score approximately doubles fracture risk, yet greater than 50% of hip fractures occur in individuals with T-scores better than −2.5 because DXA cannot measure bone microarchitecture, bone quality, or fall propensity. **Effective fracture prevention therefore combines BMD testing with clinical risk factors—especially age, the single strongest predictor of fracture—while monitoring osteopenic patients for further bone loss.** Validated tools such as FRAX (10-year risk) and Garvan (5- and 10-year risk, incorporating falls) integrate clinical factors with BMD to guide treatment decisions.\n\nThe stem highlights the paradox that most hip fractures arise above the −2.5 osteoporosis T-score threshold. That limitation directly calls for pairing central DXA with clinical risk factors and ongoing osteopenia follow-up rather than replacing DXA, scanning too early, or prioritizing T-score over age.\n\n**A. Turnover markers instead of DXA.** Serum and urine bone turnover markers fall within the normal range in many osteoporotic patients and overlap substantially across high and low BMD. They are not recommended for screening or diagnosis, and are used mainly to monitor early response and adherence to therapy.\n**B. Repeat DXA every six months.** Bone mineral density changes slowly, so central DXA generally requires an interval of about 2 years between scans to yield accurate, clinically meaningful information. Scanning at 6 months cannot reliably distinguish true bone loss from measurement variation.\n**C. Combine BMD with clinical factors.** Integrating DXA with age, prior adult fracture, fall risk, family history, low body weight, smoking, and corticosteroid exposure captures patients at high fracture risk despite osteopenic T-scores. Monitoring osteopenic adults alongside nonpharmacologic bone protection prevents missed treatment opportunities.\n**D. Weight T-score over age.** Age is a far stronger determinant of absolute fracture probability than BMD alone: at the same T-score, an 80-year-old has more than twice the 10-year fracture probability of a 50-year-old. Weighting T-score more heavily than age underestimates risk in older adults.\n\nTrap: Reassuring an older adult solely because their T-score is above −2.5 misses over half of hip fractures, since age and clinical risk factors outweigh BMD alone.\n\nReference · Hazzard 8e, Ch 51, pp. 759, 769–771, Table 51-4",
+    "explanation": "**BMD is not the fundamental determinant of fracture risk: most fractures occur with T-scores better than −2.5, so clinical risk factors are assessed alongside BMD, and age outweighs BMD.** Repeat densitometry usually needs about 2 years to be informative.\n\n**A. Markers instead of DXA.** Markers are not recommended for diagnosis.\n**B. DXA every 6 months.** About 2 years between tests are needed.\n**C. BMD with clinical risk factors.** This follows from the observation.\n**D. BMD above age.** Age is the more significant factor.\n\nReference · Hazzard 8e, pp. 759, 769–771.",
     "ref": "Hazzard 8e Ch 51 · p759",
     "images": [],
     "topic": 15,
@@ -253278,46 +253280,46 @@
     "source": "drill",
     "drillNumber": 2,
     "sourceChecked": {
-      "release": "v369",
-      "route": "round5-audit",
+      "release": "v670",
+      "route": "source-review",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed.",
-      "locator": "pp. 759, 769–771",
+      "locator": "p. 759; pp. 769–771",
       "outcome": "VERIFIED",
-      "changedAt": "2026-11-30T07:00:00+00:00"
+      "changedAt": "2026-12-12T22:55:28+02:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Turnover markers instead of DXA.** Serum and urine bone turnover markers fall within the normal range in many osteoporotic patients and overlap substantially across high and low BMD. They are not recommended for screening or diagnosis, and are used mainly to monitor early response and adherence to therapy."
+          "body": ". Markers instead of DXA.** Markers are not recommended for diagnosis."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Repeat DXA every six months.** Bone mineral density changes slowly, so central DXA generally requires an interval of about 2 years between scans to yield accurate, clinically meaningful information. Scanning at 6 months cannot reliably distinguish true bone loss from measurement variation."
+          "body": ". DXA every 6 months.** About 2 years between tests are needed."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Combine BMD with clinical factors.** Integrating DXA with age, prior adult fracture, fall risk, family history, low body weight, smoking, and corticosteroid exposure captures patients at high fracture risk despite osteopenic T-scores. Monitoring osteopenic adults alongside nonpharmacologic bone protection prevents missed treatment opportunities."
+          "body": ". BMD with clinical risk factors.** This follows from the observation."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Weight T-score over age.** Age is a far stronger determinant of absolute fracture probability than BMD alone: at the same T-score, an 80-year-old has more than twice the 10-year fracture probability of a 50-year-old. Weighting T-score more heavily than age underestimates risk in older adults."
+          "body": ". BMD above age.** Age is the more significant factor."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "Each 1-standard-deviation decrease in bone mineral density (BMD) T-score approximately doubles fracture risk, yet greater than 50% of hip fractures occur in individuals with T-scores better than −2.5 because DXA cannot measure bone microarchitecture, bone quality, or fall propensity. **Effective fracture prevention therefore combines BMD testing with clinical risk factors—especially age, the single strongest predictor of fracture—while monitoring osteopenic patients for further bone loss.** Validated tools such as FRAX (10-year risk) and Garvan (5- and 10-year risk, incorporating falls) integrate clinical factors with BMD to guide treatment decisions.\n\nThe stem highlights the paradox that most hip fractures arise above the −2.5 osteoporosis T-score threshold. That limitation directly calls for pairing central DXA with clinical risk factors and ongoing osteopenia follow-up rather than replacing DXA, scanning too early, or prioritizing T-score over age.\n"
+        "text": "**BMD is not the fundamental determinant of fracture risk: most fractures occur with T-scores better than −2.5, so clinical risk factors are assessed alongside BMD, and age outweighs BMD.** Repeat densitometry usually needs about 2 years to be informative.\n"
       },
       {
         "options": [
@@ -253340,7 +253342,7 @@
         ]
       },
       {
-        "text": "\nTrap: Reassuring an older adult solely because their T-score is above −2.5 misses over half of hip fractures, since age and clinical risk factors outweigh BMD alone.\n\nReference · Hazzard 8e, Ch 51, pp. 759, 769–771, Table 51-4"
+        "text": "\nReference · Hazzard 8e, pp. 759, 769–771."
       }
     ],
     "content_changed": true
@@ -253349,7 +253351,7 @@
     "id": "mcq-ab72006e3e7d075045bdfef5",
     "sourceIndex": 4742,
     "kind": "practice",
-    "q": "Why does Hazzard advise against high-dose bolus vitamin D regimens (500,000 IU/year or 60,000 IU/month) in older adults?",
+    "q": "Why are high-dose bolus vitamin D regimens (500,000 IU/year or 60,000 IU/month) avoided in older adults?",
     "o": [
       "They increase fall risk and can increase subsequent fractures",
       "They impair intestinal calcium absorption and worsen bone loss",
@@ -253361,7 +253363,7 @@
       0
     ],
     "t": "Hazzard",
-    "explanation": "Vitamin D supports active intestinal calcium absorption and neuromuscular function, and deficiency increases fall risk in older adults. **High-dose intermittent vitamin D bolus regimens (such as 500,000 IU annually or 60,000 IU monthly) are avoided because they consistently increase the risk of falls and show a trend toward increased fractures.** Outside frank vitamin D deficiency (serum 25[OH]D ≤ 30 nmol/L), which warrants a 50,000 IU loading dose, routine management favors lower daily maintenance dosing of 1,000 to 4,000 IU of cholecalciferol.\n\n**A. Increased falls and fractures.** Large intermittent megadose vitamin D boluses paradoxically increase fall incidence and trend toward more fractures in older adults. Switching to steady daily cholecalciferol avoids this excess fall risk while maintaining vitamin D repletion.\n**B. Impaired intestinal calcium absorption.** Vitamin D promotes rather than impairs active intestinal calcium absorption; it is vitamin D deficiency that lowers calcium absorption and drives negative calcium balance. High-dose boluses cause harm through falls rather than malabsorption.\n**C. Osteoclast inhibition and jaw necrosis.** Osteonecrosis of the jaw (exposed necrotic maxillofacial bone failing to heal within 8 weeks) is a rare complication of long-term potent antiresorptives such as bisphosphonates and denosumab, not vitamin D.\n**D. Over-suppressed remodeling and femoral fractures.** Atypical subtrochanteric and diaphyseal femoral fractures result from prolonged antiresorptive suppression of bone remodeling with bisphosphonates or denosumab, not from bolus vitamin D administration.\n\nTrap: Do not assume higher or less frequent vitamin D doses are safer or more protective; intermittent megadoses paradoxically increase falls and fractures.\n\nReference · Hazzard 8e, Ch 51, pp. 767, 772–773, 777",
+    "explanation": "**High-dose bolus vitamin D (500,000 IU/year or 60,000 IU/month) has consistently been shown to increase the risk of falls and trends to increase fractures.** Deficiency is treated with a loading dose, then 1000–4000 IU daily.\n\n**A. More falls and fractures.** This is the reason.\n**B. Impaired calcium absorption.** Not the reported harm.\n**C. Jaw osteonecrosis.** This relates to antiresorptives.\n**D. Atypical fractures.** This relates to prolonged antiresorptives.\n\nReference · Hazzard 8e, p. 773.",
     "ref": "Hazzard 8e Ch 51 · p773",
     "images": [],
     "topic": 15,
@@ -253376,34 +253378,34 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Increased falls and fractures.** Large intermittent megadose vitamin D boluses paradoxically increase fall incidence and trend toward more fractures in older adults. Switching to steady daily cholecalciferol avoids this excess fall risk while maintaining vitamin D repletion."
+          "body": ". More falls and fractures.** This is the reason."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Impaired intestinal calcium absorption.** Vitamin D promotes rather than impairs active intestinal calcium absorption; it is vitamin D deficiency that lowers calcium absorption and drives negative calcium balance. High-dose boluses cause harm through falls rather than malabsorption."
+          "body": ". Impaired calcium absorption.** Not the reported harm."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Osteoclast inhibition and jaw necrosis.** Osteonecrosis of the jaw (exposed necrotic maxillofacial bone failing to heal within 8 weeks) is a rare complication of long-term potent antiresorptives such as bisphosphonates and denosumab, not vitamin D."
+          "body": ". Jaw osteonecrosis.** This relates to antiresorptives."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Over-suppressed remodeling and femoral fractures.** Atypical subtrochanteric and diaphyseal femoral fractures result from prolonged antiresorptive suppression of bone remodeling with bisphosphonates or denosumab, not from bolus vitamin D administration."
+          "body": ". Atypical fractures.** This relates to prolonged antiresorptives."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "Vitamin D supports active intestinal calcium absorption and neuromuscular function, and deficiency increases fall risk in older adults. **High-dose intermittent vitamin D bolus regimens (such as 500,000 IU annually or 60,000 IU monthly) are avoided because they consistently increase the risk of falls and show a trend toward increased fractures.** Outside frank vitamin D deficiency (serum 25[OH]D ≤ 30 nmol/L), which warrants a 50,000 IU loading dose, routine management favors lower daily maintenance dosing of 1,000 to 4,000 IU of cholecalciferol.\n"
+        "text": "**High-dose bolus vitamin D (500,000 IU/year or 60,000 IU/month) has consistently been shown to increase the risk of falls and trends to increase fractures.** Deficiency is treated with a loading dose, then 1000–4000 IU daily.\n"
       },
       {
         "options": [
@@ -253426,18 +253428,18 @@
         ]
       },
       {
-        "text": "\nTrap: Do not assume higher or less frequent vitamin D doses are safer or more protective; intermittent megadoses paradoxically increase falls and fractures.\n\nReference · Hazzard 8e, Ch 51, pp. 767, 772–773, 777"
+        "text": "\nReference · Hazzard 8e, p. 773."
       }
     ],
     "sourceOptionOrder": true,
     "content_changed": true,
     "sourceChecked": {
-      "release": "v558",
-      "route": "v556-h8-option-balance",
+      "release": "v670",
+      "route": "source-review",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed.",
-      "locator": "pp. 767, 772–773, 776–777",
+      "locator": "p. 773",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-09T01:00:00+02:00"
+      "changedAt": "2026-12-12T22:55:28+02:00"
     }
   },
   {
@@ -253449,14 +253451,14 @@
       "Denosumab acts via intermittent PTH signaling that ceases rapidly",
       "Denosumab acts by blocking sclerostin rather than osteoclast RANKL",
       "Denosumab is cleared faster due to binding by endogenous osteoprotegerin",
-      "Denosumab is not incorporated into bone during the course of therapy"
+      "Denosumab stays outside the bone matrix during therapy"
     ],
     "c": 3,
     "accepted": [
       3
     ],
     "t": "Hazzard",
-    "explanation": "**Denosumab is not incorporated into bone, so its antifracture effect fades after stopping.** Bisphosphonates bind hydroxyapatite and remain in bone matrix, whereas denosumab leaves no skeletal reservoir. Stopping denosumab causes rapid rebound bone turnover and vertebral fracture risk unless another antiresorptive follows.\n\n**A. Intermittent PTH signaling.** Teriparatide and abaloparatide act via intermittent PTH-receptor stimulation rather than denosumab.\n**B. Blocking sclerostin.** Romosozumab blocks sclerostin over 12 monthly doses, whereas denosumab binds RANKL.\n**C. Cleared by endogenous osteoprotegerin.** Endogenous osteoprotegerin binds RANKL as a decoy receptor rather than clearing denosumab.\n**D. Not incorporated into bone.** Denosumab leaves no skeletal store, so antifracture protection returns to baseline by 12 months (pp. 764, 776–777).\n\nReference · Hazzard 8e, pp. 764, 773, 776–777. Harrison 22e, pp. 3299, 3306–3307. Prolia prescribing information, 2026, section 5.6.",
+    "explanation": "**Unlike bisphosphonates, denosumab is not incorporated into bone, so its effect diminishes after it is stopped; antifracture benefit returns to baseline within 12 months, and fracture risk rises markedly in those with prior vertebral fracture.**\n\n**A. PTH signaling.** Denosumab inhibits RANKL, not PTH signaling.\n**B. Sclerostin blockade.** This is romosozumab.\n**C. Cleared by osteoprotegerin.** Not the stated reason.\n**D. Stays outside the bone matrix.** It is not incorporated into bone, which is why the effect fades.\n\nReference · Hazzard 8e, p. 776.",
     "ref": "Hazzard 8e Ch 51 · p776",
     "images": [],
     "topic": 15,
@@ -253467,46 +253469,46 @@
     "source": "drill",
     "drillNumber": 11,
     "sourceChecked": {
-      "release": "v369",
-      "route": "round5-audit",
+      "release": "v670",
+      "route": "source-review",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed.",
-      "locator": "pp. 764, 776–777",
+      "locator": "p. 776",
       "outcome": "VERIFIED",
-      "changedAt": "2026-11-30T07:00:00+00:00"
+      "changedAt": "2026-12-12T22:55:28+02:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Intermittent PTH signaling.** Teriparatide and abaloparatide act via intermittent PTH-receptor stimulation rather than denosumab."
+          "body": ". PTH signaling.** Denosumab inhibits RANKL, not PTH signaling."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Blocking sclerostin.** Romosozumab blocks sclerostin over 12 monthly doses, whereas denosumab binds RANKL."
+          "body": ". Sclerostin blockade.** This is romosozumab."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Cleared by endogenous osteoprotegerin.** Endogenous osteoprotegerin binds RANKL as a decoy receptor rather than clearing denosumab."
+          "body": ". Cleared by osteoprotegerin.** Not the stated reason."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Not incorporated into bone.** Denosumab leaves no skeletal store, so antifracture protection returns to baseline by 12 months (pp. 764, 776–777)."
+          "body": ". Stays outside the bone matrix.** It is not incorporated into bone, which is why the effect fades."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Denosumab is not incorporated into bone, so its antifracture effect fades after stopping.** Bisphosphonates bind hydroxyapatite and remain in bone matrix, whereas denosumab leaves no skeletal reservoir. Stopping denosumab causes rapid rebound bone turnover and vertebral fracture risk unless another antiresorptive follows.\n"
+        "text": "**Unlike bisphosphonates, denosumab is not incorporated into bone, so its effect diminishes after it is stopped; antifracture benefit returns to baseline within 12 months, and fracture risk rises markedly in those with prior vertebral fracture.**\n"
       },
       {
         "options": [
@@ -253529,7 +253531,7 @@
         ]
       },
       {
-        "text": "\nReference · Hazzard 8e, pp. 764, 773, 776–777. Harrison 22e, pp. 3299, 3306–3307. Prolia prescribing information, 2026, section 5.6."
+        "text": "\nReference · Hazzard 8e, p. 776."
       }
     ],
     "content_changed": true
