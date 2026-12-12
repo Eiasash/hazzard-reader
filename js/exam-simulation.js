@@ -314,7 +314,7 @@ window.HazzardSimulation = (() => {
     function summaryURL(q,target){
       const chapter=String(q.chapter||target.chapter||'');
       if(/^\d+$/.test(chapter))return HazzardEvidence.summaryTarget(q,{chapters:[chapter,...(target.parsed?.ranges||[]).map(r=>r.chapter).filter(Boolean)],readPage:target.page||0,
-        pages:[...new Set([...(target.page?[target.page]:[]),...(target.parsed?.pageSet||[])])],objects:(target.parsed?.objects||[]).map(o=>o.key),passages:studyPassages,harrison:harrisonSummaries});
+        pages:[...new Set([...(target.page?[target.page]:[]),...(target.parsed?.pageSet||[])])],passages:studyPassages,harrison:harrisonSummaries});
       if(/^ima-harrison-/.test(chapter))return '?chapter=articles&examBack=1&lawCard='+encodeURIComponent(chapter)+'#law-card-'+encodeURIComponent(chapter);
       if(target.href&&/[?&]chapter=(laws?|articles)\b/.test(target.href))return target.href;
       if(chapter==='law')return '?chapter=laws&examBack=1';

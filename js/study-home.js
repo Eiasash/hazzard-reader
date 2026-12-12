@@ -62,7 +62,7 @@ window.HazzardStudyHome = (() => {
       const changes=data.changes.map(([id,date])=>({id:typeof id==='number'?catalog[id].id:id,changedAt:data.changeDates[date]}));
       const studyPassages={};
       for(const [ch,row] of Object.entries(data.studyPassages||{})){
-        studyPassages[ch]={q:new Set(ids(row.q||[])),p:new Set(row.p||[]),o:new Set(row.o||[])};
+        studyPassages[ch]={q:new Set(ids(row.q||[])),p:new Set(row.p||[])};
       }
       const review={catalog,toc:{chapters:data.toc},topics:data.topics,collections:{israeliLawEthics:{ids:ids(data.law)},suppliedArticles:{enabled:data.articleFilterEnabled,ids:ids(data.articles||[])},topicFallbacks:data.topicFallbacks||{}},
         evidence:{questions:{},currentChapters,study:Object.fromEntries((data.studyIds||[]).map(ch=>[ch,true])),studyPassages}};

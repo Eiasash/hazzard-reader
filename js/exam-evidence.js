@@ -942,15 +942,15 @@ window.HazzardEvidence = (() => {
       .catch(()=>{harrisonSummaries=null;return new Set();});
   }
   // The one "Chapter summary" target of an explanation (question screens and the past-paper review): the Summary passage
-  // that cites the question, one of its pages or its table/figure, in the first of the question's chapters that has one;
-  // with no passage, a Harrison question's own Harrison chapter Summary; otherwise none (a Summary's top lands nowhere).
-  // passages: studyPassages by chapter ({q,p,o} sets); harrison: summaryPages()'s set.
-  function summaryTarget(q,{chapters=[],pages=[],objects=[],readPage=0,passages={},harrison=new Set()}={}){
+  // that names the question or cites one of its pages, in the first of the question's chapters that has one; with no
+  // passage, a Harrison question's own Harrison chapter Summary; otherwise none (a Summary's top lands nowhere).
+  // passages: studyPassages by chapter ({q,p} sets); harrison: summaryPages()'s set.
+  function summaryTarget(q,{chapters=[],pages=[],readPage=0,passages={},harrison=new Set()}={}){
     const id=window.HazzardMCQ?.currentId?.(q.id)||q.id;
     const cites=c=>{
       const sp=passages[c];if(!sp)return false;
       if(sp.q?.has(q.id)||sp.q?.has(id))return true;
-      return pages.some(p=>sp.p?.has(p))||objects.some(o=>sp.o?.has(o));
+      return pages.some(p=>sp.p?.has(p));
     };
     const chapter=[...new Set(chapters.map(String))].filter(c=>/^\d+$/.test(c)).find(cites);
     if(chapter){
