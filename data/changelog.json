@@ -2,6 +2,13 @@
   "schema": 1,
   "releases": [
     {
+      "version": "v651",
+      "date": "2026-12-12",
+      "changes": [
+        "Back from a past paper's result opened from the list goes to the list; a timed test's Time taken leaves out paused time; a highlight on a Harrison summary page is listed under Summary in the Notebook."
+      ]
+    },
+    {
       "version": "v650",
       "date": "2026-12-12",
       "changes": [
