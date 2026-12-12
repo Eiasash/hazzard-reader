@@ -326,9 +326,14 @@ window.HazzardCreateQuestionExplanation=({isProseRange, proseWalker, questionScr
     heading.className='mcq-explanation-title';heading.dataset.readerMetadata='answer-heading';
     heading.textContent=he?'\u05d4\u05e1\u05d1\u05e8':'Explanation';
     section.prepend(heading);
+    // The option he picked, when wrong, is marked in its explanation block as on the option rows above.
+    const owner=section.closest('.mcq-question,.mcq-page');
+    const pickedRow=owner?.querySelector('.mcq-options .mcq-option.wrong');
+    const picked=pickedRow?Number(pickedRow.dataset.option??pickedRow.dataset.choice):null;
     for(const option of body.querySelectorAll('.mcq-option-explanation')){
       const index=Number(option.dataset.optionIndex),right=accepted.includes(index);
       option.classList.toggle('correct',right);option.classList.toggle('wrong',!right);
+      option.classList.toggle('picked',!right&&index===picked);
       const letter=questionScript(q).letters[order.indexOf(index)];
       option.setAttribute('aria-label',he?'תשובה '+letter+(right?' נכונה':' שגויה'):'Option '+letter+(right?', correct':', incorrect'));
       const icon=option.querySelector('.mcq-explanation-icon');
@@ -347,7 +352,6 @@ window.HazzardCreateQuestionExplanation=({isProseRange, proseWalker, questionScr
         lead.before(alias);lead.classList.add('answer-option-original');
       }
     }
-    const owner=section.closest('.mcq-question,.mcq-page');
     for(const source of owner?.querySelectorAll(':scope > .mcq-citations,:scope > .mcq-source-note,:scope > .mcq-source')||[]){
       source.dataset.readerMetadata='answer-sources';source.hidden=false;section.append(source);
     }

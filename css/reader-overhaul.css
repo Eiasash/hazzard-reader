@@ -10,7 +10,6 @@
 #copy>h2,#copy.study-v2>h2 {margin:1.45em 0 .58em;padding-top:.78em;border-block-start:1px solid var(--rule);font-weight:600}
 #copy h3 {margin-block:1em .45em;font-weight:600}
 #copy li::marker {color:var(--accent)}
-#copy .study-current-practice .note {border:0;background:transparent;padding:0}
 #copy .clinical-sources>summary,#copy .read-references>summary {min-block-size:44px;cursor:pointer;align-content:center;color:var(--accent)}
 #copy .read-references {border-block:1px solid var(--rule);margin-block:1.5em .8em}
 #copy .read-references>summary h2 {font-size:var(--type-control);color:var(--accent)}

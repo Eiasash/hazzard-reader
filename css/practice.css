@@ -38,7 +38,6 @@ body :is(#mcqViewport,#statsViewport,#library) .directory-types.source-toggles [
 #mcqViewport .mcq-options,.sim-page .mcq-options {display:grid;gap:.5em}
 #mcqViewport .mcq-options .mcq-option,.sim-page .mcq-options .mcq-option {padding:var(--row-pad-block) var(--row-pad-inline);min-height:var(--row-min);border-radius:8px;font:400 var(--type-body)/1.48 var(--ui)}
 #mcqViewport .mcq-explanation,.sim-page .mcq-explanation {margin:.7em 0;padding:.8em .9em;background:var(--surface);border:1px solid var(--rule);border-radius:12px;color:var(--ink);font:400 var(--type-body)/1.55 var(--ui)}
-.mcq-explanation .mcq-option-explanation {border-width:0;border-inline-start:3px solid var(--rule);border-radius:0;padding:.4em .6em}
 .review-session {margin-bottom:.6em}
 .review-progress {display:flex;gap:.65em;align-items:center;margin:.35em 0 .2em;font:400 var(--type-label)/1.35 var(--ui)}
 .review-progress > span {flex:none;font-variant-numeric:tabular-nums;color:var(--ink)}
