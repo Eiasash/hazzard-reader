@@ -2,6 +2,13 @@
   "schema": 1,
   "releases": [
     {
+      "version": "v666",
+      "date": "2026-12-12",
+      "changes": [
+        "Practice fits one screen: Today, Past exams and Practice questions side by side, then the rest two to a row; Today's finish card puts Bonus practice and the other next steps right under the score."
+      ]
+    },
+    {
       "version": "v665",
       "date": "2026-12-12",
       "changes": [
