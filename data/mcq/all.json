@@ -18454,7 +18454,7 @@
     "id": "mcq-7075f28f69d5395b2656a308",
     "sourceIndex": 231,
     "kind": "practice",
-    "q": "A patient with a COPD exacerbation and a history of hypercarbia is receiving oxygen. Which approach to oxygen delivery and monitoring agrees with Hazzard?",
+    "q": "A patient with a COPD exacerbation and a history of hypercarbia is hypoxemic and needs oxygen. Which approach to oxygen delivery and monitoring is appropriate?",
     "o": [
       "Withhold supplemental oxygen and monitor because hypercarbia occurred previously",
       "Provide oxygen as needed and monitor for worsening carbon dioxide retention",
@@ -18466,7 +18466,7 @@
       1
     ],
     "t": "Hazzard",
-    "explanation": "**Patients with prior hypercarbia receive needed oxygen for hypoxemia alongside close CO2 monitoring.** Oxygen targets an arterial saturation of 88% to 92% because uncorrected hypoxemia is immediately dangerous. Pulse oximetry cannot detect rising carbon dioxide, so arterial blood gases remain essential.\n\n**A. Withhold oxygen for past hypercarbia.** Withholding oxygen from hypoxemic patients risks lethal hypoxia despite prior hypercarbia. Controlled oxygen targeting 88% to 92% saturation prevents severe hypoxemia while limiting CO2 rise.\n**B. Give oxygen and monitor CO2.** Controlled oxygen corrects hypoxemia while blood gases track PaCO2 and pH (p. 1261). Rising hypercapnic acidosis warrants adding bilevel noninvasive ventilation rather than withholding oxygen.\n**C. Titrate and monitor by breathlessness.** Perceived breathlessness correlates poorly with oxygenation and misses rising CO2. Oxygen dosing and monitoring require objective saturation and blood gas measurements.\n**D. Omit carbon dioxide monitoring.** Pulse oximetry misses rising carbon dioxide and worsening respiratory acidosis. Prior carbon dioxide retention demands repeated blood gas checks during oxygen therapy.\n\nTrap: Prior hypercarbia requires blood gas monitoring rather than withholding needed oxygen.",
+    "explanation": "**Oxygen is given as needed even when there is a history of hypercarbia, with close monitoring of CO2.** In an exacerbation, supplemental oxygen is provided to achieve an SaO2 above 88% at rest, during exertion and in sleep; patients with prior hypercarbia are watched for worsening CO2 retention.\n\n**A. Withhold oxygen.** Prior hypercarbia calls for monitoring, not for withholding the oxygen needed to keep SaO2 above 88%.\n**B. Give oxygen, monitor CO2.** Oxygen is given as needed, and a history of hypercarbia calls for close monitoring of CO2 retention.\n**C. Titrate to breathlessness.** Measured oxygen saturation often does not match perceived breathlessness, so symptoms cannot guide the dose or the monitoring.\n**D. Skip CO2 monitoring.** Saturation does not show CO2; with prior hypercarbia, worsening retention must be watched for.\n\nTrap: Prior hypercarbia calls for CO2 monitoring, not for withholding needed oxygen.\n\nReference · Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 81, pp. 1261–1262",
     "ref": "Hazzard Ch 81 — CHRONIC OBSTRUCTIVE PULMONARY DISEASE",
     "images": [],
     "topic": 21,
@@ -18475,46 +18475,46 @@
     "chapterTitle": "Chronic Obstructive Pulmonary Disease",
     "sourceType": "Hazzard practice",
     "sourceChecked": {
-      "release": "v369",
-      "route": "round5-audit",
+      "release": "v670",
+      "route": "fix70c-source-review",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed.",
-      "locator": "p. 1261, Supplemental oxygen",
+      "locator": "pp. 1261–1262",
       "outcome": "VERIFIED",
-      "changedAt": "2026-11-30T07:00:00+00:00"
+      "changedAt": "2026-12-12T23:22:24+02:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Withhold oxygen for past hypercarbia.** Withholding oxygen from hypoxemic patients risks lethal hypoxia despite prior hypercarbia. Controlled oxygen targeting 88% to 92% saturation prevents severe hypoxemia while limiting CO2 rise."
+          "body": ". Withhold oxygen.** Prior hypercarbia calls for monitoring, not for withholding the oxygen needed to keep SaO2 above 88%."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Give oxygen and monitor CO2.** Controlled oxygen corrects hypoxemia while blood gases track PaCO2 and pH (p. 1261). Rising hypercapnic acidosis warrants adding bilevel noninvasive ventilation rather than withholding oxygen."
+          "body": ". Give oxygen, monitor CO2.** Oxygen is given as needed, and a history of hypercarbia calls for close monitoring of CO2 retention."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Titrate and monitor by breathlessness.** Perceived breathlessness correlates poorly with oxygenation and misses rising CO2. Oxygen dosing and monitoring require objective saturation and blood gas measurements."
+          "body": ". Titrate to breathlessness.** Measured oxygen saturation often does not match perceived breathlessness, so symptoms cannot guide the dose or the monitoring."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Omit carbon dioxide monitoring.** Pulse oximetry misses rising carbon dioxide and worsening respiratory acidosis. Prior carbon dioxide retention demands repeated blood gas checks during oxygen therapy."
+          "body": ". Skip CO2 monitoring.** Saturation does not show CO2; with prior hypercarbia, worsening retention must be watched for."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Patients with prior hypercarbia receive needed oxygen for hypoxemia alongside close CO2 monitoring.** Oxygen targets an arterial saturation of 88% to 92% because uncorrected hypoxemia is immediately dangerous. Pulse oximetry cannot detect rising carbon dioxide, so arterial blood gases remain essential.\n"
+        "text": "**Oxygen is given as needed even when there is a history of hypercarbia, with close monitoring of CO2.** In an exacerbation, supplemental oxygen is provided to achieve an SaO2 above 88% at rest, during exertion and in sleep; patients with prior hypercarbia are watched for worsening CO2 retention.\n"
       },
       {
         "options": [
@@ -18537,9 +18537,10 @@
         ]
       },
       {
-        "text": "\nTrap: Prior hypercarbia requires blood gas monitoring rather than withholding needed oxygen."
+        "text": "\nTrap: Prior hypercarbia calls for CO2 monitoring, not for withholding needed oxygen.\n\nReference · Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 81, pp. 1261–1262"
       }
-    ]
+    ],
+    "content_changed": true
   },
   {
     "id": "mcq-df8d82c1297db051571bb46f",
@@ -69623,19 +69624,19 @@
     "id": "mcq-fa9340b846871c0f09e57cbd",
     "sourceIndex": 901,
     "kind": "practice",
-    "q": "A 78-year-old woman hospitalized with a COPD exacerbation is to receive empiric antibiotics. According to Hazzard, which principle should guide antibiotic management?",
+    "q": "A 78-year-old woman hospitalized with a COPD exacerbation is to receive empiric antibiotics. Which principle should guide antibiotic management?",
     "o": [
-      "Base selection on routine sputum cultures, Gram stain morphology, and pending sensitivities",
-      "Base prescribing on serum procalcitonin, C-reactive protein, and leukocyte thresholds",
-      "Base selection on disease severity, comorbidities, drug interactions, and local resistance",
-      "Base coverage on stable-state colonizers, chronic commensals, and baseline airway flora"
+      "Base selection on routine sputum culture and sensitivity results",
+      "Base the decision to treat on the serum procalcitonin level",
+      "Base selection on severity, comorbidities and local resistance",
+      "Use one standard regimen whatever the exacerbation severity"
     ],
     "c": 2,
     "accepted": [
       2
     ],
     "t": "Hazzard",
-    "explanation": "**Select empiric COPD exacerbation antibiotics by severity, comorbidities, drug interactions, and local resistance.** Prior treatment failure, drug tolerance, recent care within 90 days, long-term care residence, and FEV1 below 30% also guide coverage. Antibiotic treatment typically runs 3 to 7 days unless pneumonia or bronchiectasis is present.\n\n**A. Routine sputum cultures and sensitivities.** Routine sputum cultures miss key pathogens and cannot separate colonization from infection.\n**B. Serum biomarker thresholds alone.** Procalcitonin, C-reactive protein, and leukocyte counts are unreliable alone in older adults.\n**C. Severity, comorbidities, interactions, resistance.** Hazzard tailors empiric antibiotics to severity, comorbidities, drug interactions, and local resistance (pp. 1259–1261).\n**D. Stable-state colonizers and commensals.** COPD exacerbations usually involve newly acquired strains or resistant organisms, not commensals.\n\nReference · Hazzard 8e, pp. 1236, 1259–1261, Table 81-13. Harrison 22e, pp. 2258–2259. GOLD 2027 report, PDF p. 127.",
+    "explanation": "**Empiric antibiotics for an exacerbation are chosen by clinical factors.** History, tolerance, severity, comorbidities, drug interactions, prior treatment failure and local resistance patterns drive the choice; recent stays in acute or subacute care within 90 days, nursing-facility residence and severe airflow obstruction raise the chance of resistant organisms. The usual course is 3 to 7 days without pneumonia or bronchiectasis.\n\n**A. Routine sputum culture.** Sputum culture is not necessary in routine exacerbations; it does not separate colonizing flora from true pathogens and is unreliable for guiding decisions.\n**B. Procalcitonin.** Procalcitonin is not currently recommended to guide antibiotics in COPD exacerbations; it may not rise in bronchitis.\n**C. Severity, comorbidities, interactions, resistance.** These factors, with history, tolerance and prior treatment failure, drive the choice of empiric antibiotic.\n**D. One regimen for all.** Regimens differ by severity: none for mild, and broader or antipseudomonal choices for severe exacerbations.\n\nReference · Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 81, pp. 1260–1261, Table 81-13",
     "ref": "Hazzard Ch 81 — CHRONIC OBSTRUCTIVE PULMONARY DISEASE",
     "images": [],
     "topic": 21,
@@ -69644,46 +69645,46 @@
     "chapterTitle": "Chronic Obstructive Pulmonary Disease",
     "sourceType": "Hazzard practice",
     "sourceChecked": {
-      "release": "v558",
-      "route": "v556-h8-option-balance",
+      "release": "v670",
+      "route": "fix70c-source-review",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed.",
-      "locator": "pp. 1259–1261, Etiologies & Antibiotics",
+      "locator": "pp. 1260–1261, Table 81-13",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-09T01:00:00+02:00"
+      "changedAt": "2026-12-12T23:22:24+02:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Routine sputum cultures and sensitivities.** Routine sputum cultures miss key pathogens and cannot separate colonization from infection."
+          "body": ". Routine sputum culture.** Sputum culture is not necessary in routine exacerbations; it does not separate colonizing flora from true pathogens and is unreliable for guiding decisions."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Serum biomarker thresholds alone.** Procalcitonin, C-reactive protein, and leukocyte counts are unreliable alone in older adults."
+          "body": ". Procalcitonin.** Procalcitonin is not currently recommended to guide antibiotics in COPD exacerbations; it may not rise in bronchitis."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Severity, comorbidities, interactions, resistance.** Hazzard tailors empiric antibiotics to severity, comorbidities, drug interactions, and local resistance (pp. 1259–1261)."
+          "body": ". Severity, comorbidities, interactions, resistance.** These factors, with history, tolerance and prior treatment failure, drive the choice of empiric antibiotic."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Stable-state colonizers and commensals.** COPD exacerbations usually involve newly acquired strains or resistant organisms, not commensals."
+          "body": ". One regimen for all.** Regimens differ by severity: none for mild, and broader or antipseudomonal choices for severe exacerbations."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Select empiric COPD exacerbation antibiotics by severity, comorbidities, drug interactions, and local resistance.** Prior treatment failure, drug tolerance, recent care within 90 days, long-term care residence, and FEV1 below 30% also guide coverage. Antibiotic treatment typically runs 3 to 7 days unless pneumonia or bronchiectasis is present.\n"
+        "text": "**Empiric antibiotics for an exacerbation are chosen by clinical factors.** History, tolerance, severity, comorbidities, drug interactions, prior treatment failure and local resistance patterns drive the choice; recent stays in acute or subacute care within 90 days, nursing-facility residence and severe airflow obstruction raise the chance of resistant organisms. The usual course is 3 to 7 days without pneumonia or bronchiectasis.\n"
       },
       {
         "options": [
@@ -69706,7 +69707,7 @@
         ]
       },
       {
-        "text": "\nReference · Hazzard 8e, pp. 1236, 1259–1261, Table 81-13. Harrison 22e, pp. 2258–2259. GOLD 2027 report, PDF p. 127."
+        "text": "\nReference · Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 81, pp. 1260–1261, Table 81-13"
       }
     ],
     "content_changed": true
@@ -81776,7 +81777,7 @@
     "id": "mcq-ad9d83be9e99900482b72838",
     "sourceIndex": 1034,
     "kind": "practice",
-    "q": "An 82-year-old woman hospitalized for a COPD exacerbation receives systemic corticosteroids and develops acute confusion. While other causes are evaluated, which corticosteroid principle from Hazzard applies?",
+    "q": "An 82-year-old woman hospitalized for a COPD exacerbation receives systemic corticosteroids and develops acute confusion. While other causes are evaluated, which corticosteroid principle applies?",
     "o": [
       "Consider extending prednisone to 14 days because shorter treatment increases relapse",
       "Convert oral prednisone 40 mg/day to intravenous dosing because oral therapy carries higher toxicity",
@@ -81788,7 +81789,7 @@
       2
     ],
     "t": "Hazzard",
-    "explanation": "**Keep systemic steroids conservative because delirium risk rises above prednisone 60 mg daily.** Oral prednisone 40 mg daily for 5 days achieves noninferior recovery compared with longer tapers. While evaluating other causes of confusion, minimizing steroid dose and duration reduces neuropsychiatric toxicity.\n\n**A. Extend prednisone to 14 days.** Extending prednisone to 14 days adds toxicity without preventing COPD relapse. Five days of prednisone 40 mg daily provides noninferior recovery and shorter hospital stays.\n**B. Switch to intravenous dosing.** Switching to intravenous steroids does not lower delirium risk because toxicity tracks exposure.\n**C. Keep prednisone 60 mg or less.** Prednisone above 60 mg daily raises delirium risk in older adults (p. 1261). Standard 40 mg daily for 5 days stays safely below that neuropsychiatric threshold.\n**D. Start above 60 mg daily.** Starting above 60 mg daily increases delirium without accelerating lung-function recovery. Lower systemic doses achieve equivalent exacerbation resolution with fewer adverse effects.\n\nTrap: Steroid-associated confusion calls for minimizing dose and duration rather than switching routes.",
+    "explanation": "**Steroid adverse effects are dose- and duration-dependent, and delirium is more likely above 60 mg of prednisone a day.** Dose and duration should therefore be as conservative as possible; a 5-day course of oral prednisone 40 mg/day was noninferior to a 7- to 14-day taper.\n\n**A. Extend to 14 days.** A 5-day course was noninferior to a 7- to 14-day taper for event resolution and time to next exacerbation.\n**B. Switch to intravenous.** Steroid toxicity depends on dose and duration; changing the route addresses neither.\n**C. Keep to 60 mg or less.** Delirium is more likely with doses above 60 mg of prednisone a day.\n**D. Start above 60 mg.** Higher doses raise the delirium risk; the evidence supports 40 mg/day.\n\nReference · Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 81, p. 1261",
     "ref": "Hazzard Ch 81 — CHRONIC OBSTRUCTIVE PULMONARY DISEASE",
     "images": [],
     "topic": 5,
@@ -81797,46 +81798,46 @@
     "chapterTitle": "Chronic Obstructive Pulmonary Disease",
     "sourceType": "Hazzard practice",
     "sourceChecked": {
-      "release": "v393",
-      "route": "audit-1202-g5",
+      "release": "v670",
+      "route": "fix70c-source-review",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed.",
-      "locator": "p. 1261, Corticosteroids",
+      "locator": "p. 1261",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-02"
+      "changedAt": "2026-12-12T23:22:24+02:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Extend prednisone to 14 days.** Extending prednisone to 14 days adds toxicity without preventing COPD relapse. Five days of prednisone 40 mg daily provides noninferior recovery and shorter hospital stays."
+          "body": ". Extend to 14 days.** A 5-day course was noninferior to a 7- to 14-day taper for event resolution and time to next exacerbation."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Switch to intravenous dosing.** Switching to intravenous steroids does not lower delirium risk because toxicity tracks exposure."
+          "body": ". Switch to intravenous.** Steroid toxicity depends on dose and duration; changing the route addresses neither."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Keep prednisone 60 mg or less.** Prednisone above 60 mg daily raises delirium risk in older adults (p. 1261). Standard 40 mg daily for 5 days stays safely below that neuropsychiatric threshold."
+          "body": ". Keep to 60 mg or less.** Delirium is more likely with doses above 60 mg of prednisone a day."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Start above 60 mg daily.** Starting above 60 mg daily increases delirium without accelerating lung-function recovery. Lower systemic doses achieve equivalent exacerbation resolution with fewer adverse effects."
+          "body": ". Start above 60 mg.** Higher doses raise the delirium risk; the evidence supports 40 mg/day."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Keep systemic steroids conservative because delirium risk rises above prednisone 60 mg daily.** Oral prednisone 40 mg daily for 5 days achieves noninferior recovery compared with longer tapers. While evaluating other causes of confusion, minimizing steroid dose and duration reduces neuropsychiatric toxicity.\n"
+        "text": "**Steroid adverse effects are dose- and duration-dependent, and delirium is more likely above 60 mg of prednisone a day.** Dose and duration should therefore be as conservative as possible; a 5-day course of oral prednisone 40 mg/day was noninferior to a 7- to 14-day taper.\n"
       },
       {
         "options": [
@@ -81859,7 +81860,7 @@
         ]
       },
       {
-        "text": "\nTrap: Steroid-associated confusion calls for minimizing dose and duration rather than switching routes."
+        "text": "\nReference · Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 81, p. 1261"
       }
     ],
     "content_changed": true
@@ -112112,7 +112113,7 @@
       1
     ],
     "t": "Hazzard",
-    "explanation": "**Arterial blood gas analysis directly measures PaCO2 and pH to diagnose hypercapnia and acute retention.** Hypercapnia is defined as PaCO2 above 45 mm Hg, while acidemia signals acute ventilatory failure. Drowsiness or confusion in advanced COPD strongly indicates obtaining an arterial blood gas.\n\n**A. Finger pulse oximetry.** Pulse oximetry measures arterial oxygen saturation without detecting carbon dioxide levels. Oximetry cannot confirm or exclude hypercapnia in a drowsy patient with COPD.\n**B. Arterial blood gas analysis.** Arterial blood gas analysis directly measures PaCO2 and detects acute respiratory acidosis (p. 1245). Mental status changes in COPD warrant direct arterial measurement of carbon dioxide retention.\n**C. Whole-body plethysmography.** Whole-body plethysmography measures static lung volumes to assess hyperinflation and air trapping.\n**D. Transthoracic echocardiography.** Transthoracic echocardiography estimates pulmonary arterial pressure to detect pulmonary hypertension or cor pulmonale.\n\nReference · Hazzard 8e, p. 1245, Table 81-6. Harrison 22e, pp. 2254–2255, 2258.",
+    "explanation": "**Hypercapnia is shown by arterial blood gases.** In advanced COPD, gas exchange abnormalities can progress to hypoxemia and hypercapnia; hypoxemia can be found with pulse oximetry, but hypercapnia, awake, asleep or with exercise, needs an arterial blood gas.\n\n**A. Pulse oximetry.** Oximetry detects hypoxemia but does not measure CO2.\n**B. Arterial blood gas.** Arterial blood gases are the test for hypercapnia.\n**C. Plethysmography.** Whole-body plethysmography measures static lung volumes for hyperinflation and air trapping.\n**D. Echocardiography.** Echocardiography estimates pulmonary arterial systolic pressure for pulmonary hypertension.\n\nReference · Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 81, pp. 1241, 1245, Table 81-6",
     "ref": "Hazzard Ch 81 — CHRONIC OBSTRUCTIVE PULMONARY DISEASE",
     "images": [],
     "topic": 13,
@@ -112121,46 +112122,46 @@
     "chapterTitle": "Chronic Obstructive Pulmonary Disease",
     "sourceType": "Hazzard practice",
     "sourceChecked": {
-      "release": "v369",
-      "route": "round5-audit",
+      "release": "v670",
+      "route": "fix70c-source-review",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed.",
-      "locator": "p. 1245, Table 81-6",
+      "locator": "pp. 1241, 1245, Table 81-6",
       "outcome": "VERIFIED",
-      "changedAt": "2026-11-30T07:00:00+00:00"
+      "changedAt": "2026-12-12T23:22:24+02:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Finger pulse oximetry.** Pulse oximetry measures arterial oxygen saturation without detecting carbon dioxide levels. Oximetry cannot confirm or exclude hypercapnia in a drowsy patient with COPD."
+          "body": ". Pulse oximetry.** Oximetry detects hypoxemia but does not measure CO2."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Arterial blood gas analysis.** Arterial blood gas analysis directly measures PaCO2 and detects acute respiratory acidosis (p. 1245). Mental status changes in COPD warrant direct arterial measurement of carbon dioxide retention."
+          "body": ". Arterial blood gas.** Arterial blood gases are the test for hypercapnia."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Whole-body plethysmography.** Whole-body plethysmography measures static lung volumes to assess hyperinflation and air trapping."
+          "body": ". Plethysmography.** Whole-body plethysmography measures static lung volumes for hyperinflation and air trapping."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Transthoracic echocardiography.** Transthoracic echocardiography estimates pulmonary arterial pressure to detect pulmonary hypertension or cor pulmonale."
+          "body": ". Echocardiography.** Echocardiography estimates pulmonary arterial systolic pressure for pulmonary hypertension."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Arterial blood gas analysis directly measures PaCO2 and pH to diagnose hypercapnia and acute retention.** Hypercapnia is defined as PaCO2 above 45 mm Hg, while acidemia signals acute ventilatory failure. Drowsiness or confusion in advanced COPD strongly indicates obtaining an arterial blood gas.\n"
+        "text": "**Hypercapnia is shown by arterial blood gases.** In advanced COPD, gas exchange abnormalities can progress to hypoxemia and hypercapnia; hypoxemia can be found with pulse oximetry, but hypercapnia, awake, asleep or with exercise, needs an arterial blood gas.\n"
       },
       {
         "options": [
@@ -112183,7 +112184,7 @@
         ]
       },
       {
-        "text": "\nReference · Hazzard 8e, p. 1245, Table 81-6. Harrison 22e, pp. 2254–2255, 2258."
+        "text": "\nReference · Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 81, pp. 1241, 1245, Table 81-6"
       }
     ],
     "content_changed": true
@@ -124827,7 +124828,7 @@
     "id": "mcq-9fb5129af3039d03c380796e",
     "sourceIndex": 1502,
     "kind": "practice",
-    "q": "A 75-year-old man with COPD has a resting oxygen saturation of 92% that falls to 86% while walking. According to Hazzard, which rationale best supports prescribing exertional supplemental oxygen?",
+    "q": "A 75-year-old man with COPD has a resting oxygen saturation of 92% that falls to 86% while walking. Which finding would justify prescribing oxygen for exertion?",
     "o": [
       "Improved baseline lung function during exertional oxygen use",
       "Delayed first hospitalization from correcting exertional desaturation",
@@ -124839,7 +124840,7 @@
       2
     ],
     "t": "Hazzard",
-    "explanation": "**Exertional oxygen requires exercise desaturation plus documented dyspnea or walking improvement.** Long-term survival benefit applies only to severe chronic resting hypoxemia (SpO2 88% or less). In isolated exercise desaturation, randomized trials show no mortality, hospitalization, or spirometric benefit.\n\n**A. Improved baseline lung function.** Supplemental oxygen does not alter baseline airway obstruction or resting lung function.\n**B. Delayed first hospitalization.** Correcting isolated exertional desaturation has not delayed time to first hospital admission. Large randomized trials found no hospitalization reduction for moderate or exercise-only hypoxemia.\n**C. Better dyspnea or exercise capacity.** Exertional oxygen requires documented dyspnea or walking improvement during an oxygen trial (p. 1257). Walking desaturation to 86% alone is insufficient without documented symptomatic or functional gain.\n**D. Reduced overall mortality.** Survival benefit belongs strictly to severe chronic resting hypoxemia treated 15+ hours daily.\n\nTrap: Walking saturation below 88% still requires proven trial improvement to justify oxygen.",
+    "explanation": "**Exertional oxygen needs both desaturation and a documented benefit.** A recent trial found no clear benefit of oxygen on lung function, exercise capacity, quality of life, time to first hospitalization or mortality in moderate resting or exercise-induced desaturation; oxygen may still be used when saturation falls below 88% on exertion and dyspnea or exercise capacity improves with it.\n\n**A. Better baseline lung function.** Oxygen showed no clear benefit on lung function.\n**B. Delayed first hospitalization.** Time to first hospitalization did not improve in the trial of exercise-induced desaturation.\n**C. Less dyspnea or better exercise on a trial.** Documented improvement in dyspnea or exercise capacity with oxygen is the condition for exertional use.\n**D. Lower mortality.** The survival benefit belongs to long-term oxygen for severe resting hypoxemia, not to exertional desaturation.\n\nTrap: Desaturation below 88% on walking is not enough by itself; the oxygen must be shown to help.\n\nReference · Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 81, pp. 1256–1257, Table 81-11",
     "ref": "Hazzard 8e (marked) · p. 1257, Supplemental oxygen",
     "images": [],
     "topic": 21,
@@ -124850,46 +124851,46 @@
     "topics": [],
     "label": "Source: Hazzard 8e (marked) · p. 1257, Supplemental oxygen",
     "sourceChecked": {
-      "release": "v369",
-      "route": "round5-audit",
+      "release": "v670",
+      "route": "fix70c-source-review",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed.",
-      "locator": "pp. 1256–1257, Long-term oxygen therapy & Table 81-11",
+      "locator": "pp. 1256–1257, Table 81-11",
       "outcome": "VERIFIED",
-      "changedAt": "2026-11-30T07:00:00+00:00"
+      "changedAt": "2026-12-12T23:22:24+02:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Improved baseline lung function.** Supplemental oxygen does not alter baseline airway obstruction or resting lung function."
+          "body": ". Better baseline lung function.** Oxygen showed no clear benefit on lung function."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Delayed first hospitalization.** Correcting isolated exertional desaturation has not delayed time to first hospital admission. Large randomized trials found no hospitalization reduction for moderate or exercise-only hypoxemia."
+          "body": ". Delayed first hospitalization.** Time to first hospitalization did not improve in the trial of exercise-induced desaturation."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Better dyspnea or exercise capacity.** Exertional oxygen requires documented dyspnea or walking improvement during an oxygen trial (p. 1257). Walking desaturation to 86% alone is insufficient without documented symptomatic or functional gain."
+          "body": ". Less dyspnea or better exercise on a trial.** Documented improvement in dyspnea or exercise capacity with oxygen is the condition for exertional use."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Reduced overall mortality.** Survival benefit belongs strictly to severe chronic resting hypoxemia treated 15+ hours daily."
+          "body": ". Lower mortality.** The survival benefit belongs to long-term oxygen for severe resting hypoxemia, not to exertional desaturation."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Exertional oxygen requires exercise desaturation plus documented dyspnea or walking improvement.** Long-term survival benefit applies only to severe chronic resting hypoxemia (SpO2 88% or less). In isolated exercise desaturation, randomized trials show no mortality, hospitalization, or spirometric benefit.\n"
+        "text": "**Exertional oxygen needs both desaturation and a documented benefit.** A recent trial found no clear benefit of oxygen on lung function, exercise capacity, quality of life, time to first hospitalization or mortality in moderate resting or exercise-induced desaturation; oxygen may still be used when saturation falls below 88% on exertion and dyspnea or exercise capacity improves with it.\n"
       },
       {
         "options": [
@@ -124912,7 +124913,7 @@
         ]
       },
       {
-        "text": "\nTrap: Walking saturation below 88% still requires proven trial improvement to justify oxygen."
+        "text": "\nTrap: Desaturation below 88% on walking is not enough by itself; the oxygen must be shown to help.\n\nReference · Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 81, pp. 1256–1257, Table 81-11"
       }
     ],
     "content_changed": true
@@ -128422,10 +128423,10 @@
     "id": "mcq-6d9364163058775e4dd1dfa4",
     "sourceIndex": 1541,
     "kind": "practice",
-    "q": "An 83-year-old woman has a COPD exacerbation with acute hypercarbia and respiratory acidosis. She is an appropriate candidate for noninvasive positive pressure ventilation with no contraindications. What is the primary role of this treatment according to Hazzard?",
+    "q": "An 83-year-old woman has a COPD exacerbation with acute hypercarbia and respiratory acidosis. She is a candidate for noninvasive positive pressure ventilation with no contraindications. What is the main role of this treatment?",
     "o": [
       "To establish definitive airway protection and clear purulent sputum",
-      "To improve gas exchange and support the respiratory muscles acutely",
+      "To improve gas exchange and support the breathing muscles acutely",
       "To replace bronchodilator and steroid therapy during the acute flare",
       "To reverse bronchoconstriction directly through positive airway pressure"
     ],
@@ -128434,7 +128435,7 @@
       1
     ],
     "t": "Hazzard",
-    "explanation": "**Noninvasive positive pressure ventilation improves gas exchange and unloads fatigued respiratory muscles acutely.** Pressure support buys critical time while bronchodilators, corticosteroids, and antibiotics treat airway inflammation and airflow obstruction. Used without contraindications in acute hypercapnic acidosis, noninvasive ventilation lowers intubation and mortality rates.\n\n**A. Airway protection and sputum clearance.** Poor airway protection and copious purulent sputum contraindicate noninvasive mask ventilation. Patients requiring definitive airway protection or frequent suctioning need endotracheal intubation.\n**B. Gas exchange and muscle support.** Bilevel pressure support unloads tired respiratory muscles and improves alveolar gas exchange (p. 1257). Augmenting ventilation lowers carbon dioxide tension while medical therapy resolves the flare.\n**C. Replace bronchodilators and steroids.** Noninvasive ventilation supplements rather than replaces bronchodilators and systemic steroids during flares.\n**D. Reverse bronchoconstriction directly.** Positive airway pressure supports ventilation mechanically without acting as a direct bronchodilator.\n\nReference · Hazzard 8e, p. 1257. Harrison 22e, p. 2259. Key note: p. 1257 gives the hypercarbia threshold as “PaCO2 > 45–50 mm Hg” and names no pH; Harrison 22e (p. 2259) defines acute respiratory acidosis as PaCO2 above 45 mm Hg with pH 7.35 or less.",
+    "explanation": "**Noninvasive ventilation supports breathing while medical therapy works.** Usually bilevel, it improves gas exchange and the breathing pattern and supports the respiratory muscles, allowing time for bronchodilators, antibiotics and corticosteroids to improve airflow and reduce the work of breathing.\n\n**A. Airway protection, sputum clearance.** Inability to protect the airway and the need to clear purulent secretions are contraindications to NPPV.\n**B. Gas exchange and muscle support.** NPPV improves gas exchange and supports the respiratory muscles in the acute phase.\n**C. Replaces medical therapy.** NPPV buys time for bronchodilators, antibiotics and corticosteroids; it does not replace them.\n**D. Direct bronchodilation.** Airflow improves through the medical therapy; NPPV supports ventilation.\n\nReference · Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 81, p. 1257",
     "ref": "Hazzard Ch 81 — CHRONIC OBSTRUCTIVE PULMONARY DISEASE",
     "images": [],
     "topic": 5,
@@ -128443,46 +128444,46 @@
     "chapterTitle": "Chronic Obstructive Pulmonary Disease",
     "sourceType": "Hazzard practice",
     "sourceChecked": {
-      "release": "v369",
-      "route": "round5-audit",
+      "release": "v670",
+      "route": "fix70c-source-review",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed.",
-      "locator": "p. 1257, Noninvasive positive pressure ventilation",
+      "locator": "p. 1257",
       "outcome": "VERIFIED",
-      "changedAt": "2026-11-30T07:00:00+00:00"
+      "changedAt": "2026-12-12T23:22:24+02:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Airway protection and sputum clearance.** Poor airway protection and copious purulent sputum contraindicate noninvasive mask ventilation. Patients requiring definitive airway protection or frequent suctioning need endotracheal intubation."
+          "body": ". Airway protection, sputum clearance.** Inability to protect the airway and the need to clear purulent secretions are contraindications to NPPV."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Gas exchange and muscle support.** Bilevel pressure support unloads tired respiratory muscles and improves alveolar gas exchange (p. 1257). Augmenting ventilation lowers carbon dioxide tension while medical therapy resolves the flare."
+          "body": ". Gas exchange and muscle support.** NPPV improves gas exchange and supports the respiratory muscles in the acute phase."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Replace bronchodilators and steroids.** Noninvasive ventilation supplements rather than replaces bronchodilators and systemic steroids during flares."
+          "body": ". Replaces medical therapy.** NPPV buys time for bronchodilators, antibiotics and corticosteroids; it does not replace them."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Reverse bronchoconstriction directly.** Positive airway pressure supports ventilation mechanically without acting as a direct bronchodilator."
+          "body": ". Direct bronchodilation.** Airflow improves through the medical therapy; NPPV supports ventilation."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Noninvasive positive pressure ventilation improves gas exchange and unloads fatigued respiratory muscles acutely.** Pressure support buys critical time while bronchodilators, corticosteroids, and antibiotics treat airway inflammation and airflow obstruction. Used without contraindications in acute hypercapnic acidosis, noninvasive ventilation lowers intubation and mortality rates.\n"
+        "text": "**Noninvasive ventilation supports breathing while medical therapy works.** Usually bilevel, it improves gas exchange and the breathing pattern and supports the respiratory muscles, allowing time for bronchodilators, antibiotics and corticosteroids to improve airflow and reduce the work of breathing.\n"
       },
       {
         "options": [
@@ -128505,7 +128506,7 @@
         ]
       },
       {
-        "text": "\nReference · Hazzard 8e, p. 1257. Harrison 22e, p. 2259. Key note: p. 1257 gives the hypercarbia threshold as “PaCO2 > 45–50 mm Hg” and names no pH; Harrison 22e (p. 2259) defines acute respiratory acidosis as PaCO2 above 45 mm Hg with pH 7.35 or less."
+        "text": "\nReference · Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 81, p. 1257"
       }
     ],
     "content_changed": true
@@ -140121,7 +140122,7 @@
       1
     ],
     "t": "Hazzard",
-    "explanation": "**Add bilevel noninvasive positive pressure ventilation for acute hypercapnic acidosis without contraindications.** Compared with medical therapy alone, noninvasive ventilation lowers intubation, pneumonia, length of stay, and mortality. His PaCO2 of 58 mm Hg (7.7 kPa) and pH 7.29 meet criteria without airway or hemodynamic contraindications.\n\n**A. High-flow nasal cannula initially.** Bilevel noninvasive ventilation remains first-line because many patients started on high-flow oxygen switch.\n**B. Bilevel noninvasive face-mask ventilation.** Bilevel noninvasive ventilation supports breathing and lowers PaCO2 while medications take effect (pp. 1257, 1261).\n**C. Immediate endotracheal intubation.** Intubation is reserved for severe failure, noninvasive ventilation failure, or mask contraindications.\n**D. Low-flow nasal cannula alone.** Low-flow oxygen corrects hypoxemia to 88% to 92% without supporting ventilation.\n\nReference · Hazzard 8e, pp. 1257, 1261. Harrison 22e, p. 2259. GOLD 2027 report, PDF pp. 127–128.",
+    "explanation": "**Acute hypercarbia with respiratory acidosis in an exacerbation is the indication for bilevel noninvasive ventilation.** In patients without contraindications, NPPV compared with medical therapy alone reduces intubation, shortens hospital stay, reduces ventilator-associated pneumonia and improves survival.\n\n**A. High-flow nasal cannula.** High-flow nasal oxygen is described for reducing work of breathing after extubation, not as initial support for acute acidosis.\n**B. Bilevel NPPV.** He has acute hypercarbia and acidosis and no contraindication, the setting in which NPPV is indicated.\n**C. Immediate intubation.** Intubation is for severe respiratory failure, if consistent with goals of care; he is alert and protecting his airway.\n**D. Low-flow oxygen alone.** Oxygen treats hypoxemia but does not support ventilation, and CO2 retention must be watched.\n\nReference · Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 81, pp. 1257, 1261",
     "ref": "Hazzard Ch 81 — CHRONIC OBSTRUCTIVE PULMONARY DISEASE",
     "images": [],
     "topic": 18,
@@ -140130,46 +140131,46 @@
     "chapterTitle": "Chronic Obstructive Pulmonary Disease",
     "sourceType": "Hazzard practice",
     "sourceChecked": {
-      "release": "v369",
-      "route": "round5-audit",
+      "release": "v670",
+      "route": "fix70c-source-review",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed.",
-      "locator": "pp. 1257, 1261, Noninvasive positive pressure ventilation",
+      "locator": "pp. 1257, 1261",
       "outcome": "VERIFIED",
-      "changedAt": "2026-11-30T07:00:00+00:00"
+      "changedAt": "2026-12-12T23:22:24+02:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". High-flow nasal cannula initially.** Bilevel noninvasive ventilation remains first-line because many patients started on high-flow oxygen switch."
+          "body": ". High-flow nasal cannula.** High-flow nasal oxygen is described for reducing work of breathing after extubation, not as initial support for acute acidosis."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Bilevel noninvasive face-mask ventilation.** Bilevel noninvasive ventilation supports breathing and lowers PaCO2 while medications take effect (pp. 1257, 1261)."
+          "body": ". Bilevel NPPV.** He has acute hypercarbia and acidosis and no contraindication, the setting in which NPPV is indicated."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Immediate endotracheal intubation.** Intubation is reserved for severe failure, noninvasive ventilation failure, or mask contraindications."
+          "body": ". Immediate intubation.** Intubation is for severe respiratory failure, if consistent with goals of care; he is alert and protecting his airway."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Low-flow nasal cannula alone.** Low-flow oxygen corrects hypoxemia to 88% to 92% without supporting ventilation."
+          "body": ". Low-flow oxygen alone.** Oxygen treats hypoxemia but does not support ventilation, and CO2 retention must be watched."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Add bilevel noninvasive positive pressure ventilation for acute hypercapnic acidosis without contraindications.** Compared with medical therapy alone, noninvasive ventilation lowers intubation, pneumonia, length of stay, and mortality. His PaCO2 of 58 mm Hg (7.7 kPa) and pH 7.29 meet criteria without airway or hemodynamic contraindications.\n"
+        "text": "**Acute hypercarbia with respiratory acidosis in an exacerbation is the indication for bilevel noninvasive ventilation.** In patients without contraindications, NPPV compared with medical therapy alone reduces intubation, shortens hospital stay, reduces ventilator-associated pneumonia and improves survival.\n"
       },
       {
         "options": [
@@ -140192,7 +140193,7 @@
         ]
       },
       {
-        "text": "\nReference · Hazzard 8e, pp. 1257, 1261. Harrison 22e, p. 2259. GOLD 2027 report, PDF pp. 127–128."
+        "text": "\nReference · Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 81, pp. 1257, 1261"
       }
     ],
     "content_changed": true
@@ -141305,7 +141306,7 @@
     "id": "mcq-a3d289b01e0ebc03c9182d22",
     "sourceIndex": 1681,
     "kind": "practice",
-    "q": "A 78-year-old man with COPD, coronary artery disease, and chronic pain from lumbar spinal stenosis has increasing dyspnea that limits him to climbing one flight of stairs. He takes formoterol/budesonide, tiotropium, aspirin, metoprolol, and oxycodone 5 mg four times daily. Spirometry is unchanged from baseline, with FEV1 35% predicted. His MRC dyspnea score is 3/5 and cardiac evaluation is negative. Which statement should guide referral for pulmonary rehabilitation?",
+    "q": "A 78-year-old man with COPD, coronary artery disease and lumbar spinal stenosis has increasing dyspnea that limits him to one flight of stairs. He takes formoterol/budesonide and tiotropium. Spirometry is unchanged, with FEV1 35% predicted, and cardiac evaluation is negative. Which statement should guide referral for pulmonary rehabilitation?",
     "o": [
       "Reassess referral when spirometry improves",
       "Refer for persistent symptoms despite COPD therapy",
@@ -141317,7 +141318,7 @@
       1
     ],
     "t": "Hazzard",
-    "explanation": "**Refer all COPD patients who remain symptomatic despite optimized drugs for pulmonary rehabilitation.** Adults over 70 with severe airflow obstruction and comorbidities gain the same benefit as younger patients. Close coordination between clinicians and rehabilitation staff keeps training safe.\n\n**A. Wait for spirometric improvement.** Pulmonary rehabilitation improves dyspnea and endurance even when fixed spirometry remains unchanged. Waiting for better FEV1 withholds an intervention that reduces symptoms and hospitalizations.\n**B. Refer for persistent symptoms.** Persistent dyspnea despite optimized inhaled therapy is the primary indication for rehabilitation (pp. 1257–1258). Severe obstruction at 35% predicted does not preclude referral or meaningful recovery.\n**C. Use age cutoff for home program.** No upper age cutoff restricts supervised pulmonary rehabilitation or mandates home programs.\n**D. Treat comorbidities before considering rehab.** Stable coronary disease and spinal stenosis require safety coordination rather than delaying rehabilitation.\n\nReference · Hazzard 8e, pp. 1257–1258. Harrison 22e, p. 2258.",
+    "explanation": "**Everyone who remains symptomatic despite optimized drug therapy should be referred for pulmonary rehabilitation.** This includes people with severely impaired lung function; those over 70, even with severe impairment and comorbidities, benefit as much as younger people.\n\n**A. Wait for better spirometry.** Rehabilitation is for persistent symptoms; it reduces dyspnea and improves exercise tolerance without depending on spirometry.\n**B. Refer for persistent symptoms.** Symptoms despite optimized therapy are the indication, whatever the lung function.\n**C. Age cutoff for home program.** There is no age cutoff; people over 70 benefit to the same degree as younger people.\n**D. Comorbidities first.** People with comorbidities benefit to the same degree; close partnering with the rehabilitation staff keeps it safe.\n\nReference · Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 81, p. 1258",
     "ref": "Hazzard Ch 81 — CHRONIC OBSTRUCTIVE PULMONARY DISEASE",
     "images": [],
     "topic": 21,
@@ -141326,46 +141327,46 @@
     "chapterTitle": "Chronic Obstructive Pulmonary Disease",
     "sourceType": "Hazzard practice",
     "sourceChecked": {
-      "release": "v369",
-      "route": "round5-audit",
+      "release": "v670",
+      "route": "fix70c-source-review",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed.",
-      "locator": "pp. 1257–1258, Pulmonary rehabilitation",
+      "locator": "p. 1258",
       "outcome": "VERIFIED",
-      "changedAt": "2026-11-30T07:00:00+00:00"
+      "changedAt": "2026-12-12T23:22:24+02:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Wait for spirometric improvement.** Pulmonary rehabilitation improves dyspnea and endurance even when fixed spirometry remains unchanged. Waiting for better FEV1 withholds an intervention that reduces symptoms and hospitalizations."
+          "body": ". Wait for better spirometry.** Rehabilitation is for persistent symptoms; it reduces dyspnea and improves exercise tolerance without depending on spirometry."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Refer for persistent symptoms.** Persistent dyspnea despite optimized inhaled therapy is the primary indication for rehabilitation (pp. 1257–1258). Severe obstruction at 35% predicted does not preclude referral or meaningful recovery."
+          "body": ". Refer for persistent symptoms.** Symptoms despite optimized therapy are the indication, whatever the lung function."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Use age cutoff for home program.** No upper age cutoff restricts supervised pulmonary rehabilitation or mandates home programs."
+          "body": ". Age cutoff for home program.** There is no age cutoff; people over 70 benefit to the same degree as younger people."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Treat comorbidities before considering rehab.** Stable coronary disease and spinal stenosis require safety coordination rather than delaying rehabilitation."
+          "body": ". Comorbidities first.** People with comorbidities benefit to the same degree; close partnering with the rehabilitation staff keeps it safe."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Refer all COPD patients who remain symptomatic despite optimized drugs for pulmonary rehabilitation.** Adults over 70 with severe airflow obstruction and comorbidities gain the same benefit as younger patients. Close coordination between clinicians and rehabilitation staff keeps training safe.\n"
+        "text": "**Everyone who remains symptomatic despite optimized drug therapy should be referred for pulmonary rehabilitation.** This includes people with severely impaired lung function; those over 70, even with severe impairment and comorbidities, benefit as much as younger people.\n"
       },
       {
         "options": [
@@ -141388,7 +141389,7 @@
         ]
       },
       {
-        "text": "\nReference · Hazzard 8e, pp. 1257–1258. Harrison 22e, p. 2258."
+        "text": "\nReference · Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 81, p. 1258"
       }
     ],
     "content_changed": true
@@ -153893,7 +153894,7 @@
     "id": "mcq-c8011072b9bc4a0d8d109047",
     "sourceIndex": 1818,
     "kind": "practice",
-    "q": "A 78-year-old man with severe COPD (FEV1 35% predicted) presents with acute dyspnea and confusion. His daughter reports two days of memory difficulty and failure to recognize her this morning. His home medications include tiotropium, budesonide/formoterol, and lorazepam 0.5 mg three times daily, recently started for anxiety. Arterial blood gases show pH 7.32, pCO2 58, and pO2 65 on 2 L/min by nasal cannula. Chest radiography shows hyperinflation without infiltrates, and examination reveals asterixis. Medication review focuses on a possible benzodiazepine contribution. Which adverse effect described by Hazzard is relevant?",
+    "q": "A 78-year-old man with severe COPD presents with acute dyspnea and two days of confusion. Lorazepam 0.5 mg three times daily was recently started for anxiety. Arterial blood gases show pH 7.32, PaCO2 58 and PaO2 65 mm Hg on 2 L/min oxygen. Which adverse effect of the benzodiazepine is most relevant?",
     "o": [
       "Myopathic weakness of respiratory and ambulatory muscles",
       "Decreased ventilatory control and greater aspiration risk",
@@ -153905,7 +153906,7 @@
       1
     ],
     "t": "Hazzard",
-    "explanation": "**Benzodiazepines and opioids depress ventilatory control and increase aspiration risk in COPD.** Combined sedatives markedly elevate the risk of acute hypercapnic respiratory failure and delirium. Benzodiazepines do not reliably relieve dyspnea and require close respiratory monitoring.\n\n**A. Respiratory and ambulatory myopathy.** Statin therapy rather than benzodiazepines causes weakness of respiratory and walking muscles.\n**B. Blunted drive and aspiration risk.** Benzodiazepines blunt central ventilatory drive and impair airway protection, worsening hypercarbia (p. 1247). Recent lorazepam directly explains this patient's confusion and acute respiratory acidosis.\n**C. Worsened heart failure and bradycardia.** Beta-blockers rather than benzodiazepines provoke bradycardia and worsen decompensated heart failure.\n**D. Tachyarrhythmia and hypokalemia.** Beta2-agonists cause sympathetic tachyarrhythmia and intracellular potassium shifts rather than hypoventilation.\n\nReference · Hazzard 8e, pp. 1247, 1249, 1263–1264, Tables 81-10 and 81-14.",
+    "explanation": "**Opiates and benzodiazepines may decrease ventilatory control and increase the risk of aspiration in COPD.** This is one way polypharmacy, more common with age, harms people with COPD; his new lorazepam fits the rising CO2 and acidosis.\n\n**A. Respiratory and limb myopathy.** A myopathic effect on the muscles of respiration and ambulation is the concern with statins.\n**B. Less ventilatory control, aspiration.** Benzodiazepines may decrease ventilatory control and increase aspiration risk.\n**C. Heart failure and bradycardia.** Worsening heart failure and bradycardia are the concern with β-blockers.\n**D. Tachyarrhythmia and hypokalemia.** Reflex tachycardia, arrhythmia and hypokalemia are β2-agonist class effects.\n\nReference · Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 81, p. 1247, Table 81-10",
     "ref": "Hazzard Ch 81 — CHRONIC OBSTRUCTIVE PULMONARY DISEASE",
     "images": [],
     "topic": 21,
@@ -153914,46 +153915,46 @@
     "chapterTitle": "Chronic Obstructive Pulmonary Disease",
     "sourceType": "Hazzard practice",
     "sourceChecked": {
-      "release": "v369",
-      "route": "round5-audit",
+      "release": "v670",
+      "route": "fix70c-source-review",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed.",
-      "locator": "p. 1247, Clinical Manifestations; p. 1249, Table 81-10",
+      "locator": "p. 1247, Table 81-10",
       "outcome": "VERIFIED",
-      "changedAt": "2026-11-30T07:00:00+00:00"
+      "changedAt": "2026-12-12T23:22:24+02:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Respiratory and ambulatory myopathy.** Statin therapy rather than benzodiazepines causes weakness of respiratory and walking muscles."
+          "body": ". Respiratory and limb myopathy.** A myopathic effect on the muscles of respiration and ambulation is the concern with statins."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Blunted drive and aspiration risk.** Benzodiazepines blunt central ventilatory drive and impair airway protection, worsening hypercarbia (p. 1247). Recent lorazepam directly explains this patient's confusion and acute respiratory acidosis."
+          "body": ". Less ventilatory control, aspiration.** Benzodiazepines may decrease ventilatory control and increase aspiration risk."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Worsened heart failure and bradycardia.** Beta-blockers rather than benzodiazepines provoke bradycardia and worsen decompensated heart failure."
+          "body": ". Heart failure and bradycardia.** Worsening heart failure and bradycardia are the concern with β-blockers."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Tachyarrhythmia and hypokalemia.** Beta2-agonists cause sympathetic tachyarrhythmia and intracellular potassium shifts rather than hypoventilation."
+          "body": ". Tachyarrhythmia and hypokalemia.** Reflex tachycardia, arrhythmia and hypokalemia are β2-agonist class effects."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Benzodiazepines and opioids depress ventilatory control and increase aspiration risk in COPD.** Combined sedatives markedly elevate the risk of acute hypercapnic respiratory failure and delirium. Benzodiazepines do not reliably relieve dyspnea and require close respiratory monitoring.\n"
+        "text": "**Opiates and benzodiazepines may decrease ventilatory control and increase the risk of aspiration in COPD.** This is one way polypharmacy, more common with age, harms people with COPD; his new lorazepam fits the rising CO2 and acidosis.\n"
       },
       {
         "options": [
@@ -153976,7 +153977,7 @@
         ]
       },
       {
-        "text": "\nReference · Hazzard 8e, pp. 1247, 1249, 1263–1264, Tables 81-10 and 81-14."
+        "text": "\nReference · Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 81, p. 1247, Table 81-10"
       }
     ],
     "content_changed": true
@@ -154076,7 +154077,7 @@
     "id": "mcq-6921a113d635f5cbbcbc5dd9",
     "sourceIndex": 1820,
     "kind": "practice",
-    "q": "A 75-year-old man with COPD remains limited by dyspnea and leg fatigue despite optimized pharmacologic therapy. Which statement about pulmonary rehabilitation agrees with Hazzard?",
+    "q": "A 75-year-old man with COPD remains limited by dyspnea and leg fatigue despite optimized drug therapy. Which statement about pulmonary rehabilitation is correct?",
     "o": [
       "Prioritize resting spirometric gains as the primary outcome of pulmonary rehabilitation",
       "Expect smaller exercise gains after age 70 than in comparable younger adults",
@@ -154088,7 +154089,7 @@
       2
     ],
     "t": "Hazzard",
-    "explanation": "**Pulmonary rehabilitation combines thorough assessment, tailored exercise training, education, and behavior-change strategies.** In older adults limited despite optimized inhalers, integrated aerobic and resistance training reverses deconditioning and reduces dyspnea. Thorough baseline assessment adapts exercise intensity to comorbidities, balance, and functional goals.\n\n**A. Prioritize resting spirometric gains.** Pulmonary rehabilitation targets exercise capacity, muscle strength, and dyspnea rather than spirometry. Resting lung volumes rarely change even when endurance and quality of life improve substantially.\n**B. Expect smaller gains over 70.** Adults older than 70 achieve exercise and symptom gains comparable to younger patients.\n**C. Tailored exercise and education.** Integrated aerobic training, strength conditioning, education, and behavioral support break deconditioning (pp. 1257–1258). Baseline evaluation matches exercise prescription safely to comorbidities and functional goals.\n**D. Target mild-to-moderate obstruction.** Pulmonary rehabilitation benefits symptomatic patients across every severity stage, including advanced obstruction.\n\nReference · Hazzard 8e, pp. 1257–1258. Harrison 22e, p. 2258.",
+    "explanation": "**Pulmonary rehabilitation is a comprehensive intervention built on a thorough patient assessment.** It adds patient-tailored exercise training, education and behavior change, and it reduces dyspnea and leg fatigue, improves exercise tolerance and quality of life, and lowers the risk of hospitalization.\n\n**A. Spirometry as the outcome.** The outcomes are dyspnea, leg fatigue, exercise tolerance, quality of life and health care use, not resting spirometry.\n**B. Smaller gains after 70.** People over 70 benefit to the same degree as younger people.\n**C. Assessment, exercise, education.** Assessment followed by tailored exercise, education and behavior change is what rehabilitation is.\n**D. Mild to moderate disease only.** Patients with severely impaired lung function should also be referred.\n\nReference · Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 81, p. 1258",
     "ref": "Hazzard Ch 81 — CHRONIC OBSTRUCTIVE PULMONARY DISEASE",
     "images": [],
     "topic": 21,
@@ -154097,46 +154098,46 @@
     "chapterTitle": "Chronic Obstructive Pulmonary Disease",
     "sourceType": "Hazzard practice",
     "sourceChecked": {
-      "release": "v558",
-      "route": "v556-h8-option-balance",
+      "release": "v670",
+      "route": "fix70c-source-review",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed.",
-      "locator": "pp. 1257–1258, Pulmonary rehabilitation",
+      "locator": "p. 1258",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-09T01:00:00+02:00"
+      "changedAt": "2026-12-12T23:22:24+02:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Prioritize resting spirometric gains.** Pulmonary rehabilitation targets exercise capacity, muscle strength, and dyspnea rather than spirometry. Resting lung volumes rarely change even when endurance and quality of life improve substantially."
+          "body": ". Spirometry as the outcome.** The outcomes are dyspnea, leg fatigue, exercise tolerance, quality of life and health care use, not resting spirometry."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Expect smaller gains over 70.** Adults older than 70 achieve exercise and symptom gains comparable to younger patients."
+          "body": ". Smaller gains after 70.** People over 70 benefit to the same degree as younger people."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Tailored exercise and education.** Integrated aerobic training, strength conditioning, education, and behavioral support break deconditioning (pp. 1257–1258). Baseline evaluation matches exercise prescription safely to comorbidities and functional goals."
+          "body": ". Assessment, exercise, education.** Assessment followed by tailored exercise, education and behavior change is what rehabilitation is."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Target mild-to-moderate obstruction.** Pulmonary rehabilitation benefits symptomatic patients across every severity stage, including advanced obstruction."
+          "body": ". Mild to moderate disease only.** Patients with severely impaired lung function should also be referred."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Pulmonary rehabilitation combines thorough assessment, tailored exercise training, education, and behavior-change strategies.** In older adults limited despite optimized inhalers, integrated aerobic and resistance training reverses deconditioning and reduces dyspnea. Thorough baseline assessment adapts exercise intensity to comorbidities, balance, and functional goals.\n"
+        "text": "**Pulmonary rehabilitation is a comprehensive intervention built on a thorough patient assessment.** It adds patient-tailored exercise training, education and behavior change, and it reduces dyspnea and leg fatigue, improves exercise tolerance and quality of life, and lowers the risk of hospitalization.\n"
       },
       {
         "options": [
@@ -154159,7 +154160,7 @@
         ]
       },
       {
-        "text": "\nReference · Hazzard 8e, pp. 1257–1258. Harrison 22e, p. 2258."
+        "text": "\nReference · Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 81, p. 1258"
       }
     ],
     "content_changed": true
@@ -154262,7 +154263,7 @@
     "id": "mcq-6397e304176572de212cb7a4",
     "sourceIndex": 1822,
     "kind": "practice",
-    "q": "A woman with COPD uses albuterol frequently and remains symptomatic. After evaluation of the poor symptom control, a long-acting bronchodilator is being considered. How does Hazzard's drug table distinguish SABA from LABA therapy?",
+    "q": "A woman with COPD uses albuterol frequently and remains symptomatic. After review of her poor symptom control, a long-acting bronchodilator is being considered. How do the roles of the short-acting and long-acting β2-agonists differ?",
     "o": [
       "SABA for regular maintenance and LABA for rescue when symptoms occur",
       "Both SABA and LABA for rescue treatment when symptoms occur",
@@ -154274,7 +154275,7 @@
       2
     ],
     "t": "Hazzard",
-    "explanation": "**SABA inhalers provide rescue relief, while LABA inhalers provide scheduled maintenance therapy.** Adding a long-acting bronchodilator for persistent symptoms keeps the short-acting agent available for acute dyspnea. Current practice often initiates dual long-acting bronchodilator therapy for symptomatic patients.\n\n**A. SABA maintenance, LABA rescue.** Using a SABA for maintenance and a LABA for rescue reverses both roles. Short-acting bronchodilators relieve acute flares rapidly, whereas long-acting agents maintain daily airway patency.\n**B. Both agents for rescue.** Using a LABA solely for rescue leaves chronic daily symptoms untreated.\n**C. SABA rescue, LABA maintenance.** Albuterol remains the rescue inhaler while a LABA provides scheduled maintenance control (pp. 1248–1249).\n**D. Both agents for maintenance.** Scheduling short-acting albuterol regularly causes tremor and tachycardia without replacing long-acting agents.\n\nReference · Hazzard 8e, pp. 1248–1249, 1253, Table 81-10. Harrison 22e, pp. 2255–2256. GOLD 2027 report, PDF p. 79.",
+    "explanation": "**Short-acting β2-agonists are rescue therapy; long-acting bronchodilators are maintenance therapy.** Albuterol serves as needed rather than on a schedule; a long-acting agent is added when symptoms are inadequately controlled on short-acting drugs, and the short-acting agonist stays for acute symptoms.\n\n**A. SABA maintenance, LABA rescue.** The roles are reversed.\n**B. Both for rescue.** Long-acting agents are maintenance therapy, not rescue.\n**C. SABA rescue, LABA maintenance.** Albuterol stays as rescue therapy, and the long-acting agent is maintenance.\n**D. Both for maintenance.** Albuterol is used as needed rather than regularly scheduled.\n\nReference · Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 81, pp. 1248–1249, 1253, Table 81-10",
     "ref": "Hazzard Ch 81 — CHRONIC OBSTRUCTIVE PULMONARY DISEASE",
     "images": [],
     "topic": 4,
@@ -154283,46 +154284,46 @@
     "chapterTitle": "Chronic Obstructive Pulmonary Disease",
     "sourceType": "Hazzard practice",
     "sourceChecked": {
-      "release": "v369",
-      "route": "round5-audit",
+      "release": "v670",
+      "route": "fix70c-source-review",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed.",
-      "locator": "pp. 1248–1249, Table 81-10; p. 1253",
+      "locator": "pp. 1248–1249, 1253, Table 81-10",
       "outcome": "VERIFIED",
-      "changedAt": "2026-11-30T07:00:00+00:00"
+      "changedAt": "2026-12-12T23:22:24+02:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". SABA maintenance, LABA rescue.** Using a SABA for maintenance and a LABA for rescue reverses both roles. Short-acting bronchodilators relieve acute flares rapidly, whereas long-acting agents maintain daily airway patency."
+          "body": ". SABA maintenance, LABA rescue.** The roles are reversed."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Both agents for rescue.** Using a LABA solely for rescue leaves chronic daily symptoms untreated."
+          "body": ". Both for rescue.** Long-acting agents are maintenance therapy, not rescue."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". SABA rescue, LABA maintenance.** Albuterol remains the rescue inhaler while a LABA provides scheduled maintenance control (pp. 1248–1249)."
+          "body": ". SABA rescue, LABA maintenance.** Albuterol stays as rescue therapy, and the long-acting agent is maintenance."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Both agents for maintenance.** Scheduling short-acting albuterol regularly causes tremor and tachycardia without replacing long-acting agents."
+          "body": ". Both for maintenance.** Albuterol is used as needed rather than regularly scheduled."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**SABA inhalers provide rescue relief, while LABA inhalers provide scheduled maintenance therapy.** Adding a long-acting bronchodilator for persistent symptoms keeps the short-acting agent available for acute dyspnea. Current practice often initiates dual long-acting bronchodilator therapy for symptomatic patients.\n"
+        "text": "**Short-acting β2-agonists are rescue therapy; long-acting bronchodilators are maintenance therapy.** Albuterol serves as needed rather than on a schedule; a long-acting agent is added when symptoms are inadequately controlled on short-acting drugs, and the short-acting agonist stays for acute symptoms.\n"
       },
       {
         "options": [
@@ -154345,9 +154346,10 @@
         ]
       },
       {
-        "text": "\nReference · Hazzard 8e, pp. 1248–1249, 1253, Table 81-10. Harrison 22e, pp. 2255–2256. GOLD 2027 report, PDF p. 79."
+        "text": "\nReference · Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 81, pp. 1248–1249, 1253, Table 81-10"
       }
-    ]
+    ],
+    "content_changed": true
   },
   {
     "id": "mcq-86175617f99098e659f10da9",
@@ -154457,7 +154459,7 @@
       0
     ],
     "t": "Hazzard",
-    "explanation": "**The BODE index combines body mass index, airflow obstruction, dyspnea, and exercise capacity.** Multidimensional scoring predicts COPD mortality more accurately than FEV1 percent predicted alone. Unintentional weight loss and low body mass index independently signal advanced disease and worse prognosis.\n\n**A. BODE Index.** BODE integrates body mass index, FEV1 obstruction, dyspnea, and 6-minute walk distance (p. 1243). Every domain mentioned in the clinical vignette maps directly onto the BODE score.\n**B. ADO Index.** The ADO index scores age, dyspnea, and airflow obstruction without nutrition or walking.\n**C. COTE Index.** The COTE index quantifies comorbidity burden rather than spirometry, nutrition, or exercise. Comorbidity scoring complements but does not capture BMI, FEV1, dyspnea, and walk distance.\n**D. CAT score.** The COPD Assessment Test scores symptoms without measuring BMI, spirometry, or walking.\n\nReference · Hazzard 8e, pp. 1243, 1245, 1247, Table 81-4. Harrison 22e, pp. 2254, 2256.",
+    "explanation": "**The BODE Index informs overall impact and prognosis in COPD.** It combines body mass index (nutrition), FEV1 (obstruction), the Medical Research Council dyspnea score and the 6-minute walk distance (exercise), because FEV1 alone does not capture the burden of COPD.\n\n**A. BODE Index.** BMI, FEV1, MRC dyspnea and 6-minute walk: all four domains in the question.\n**B. ADO Index.** ADO scores age, dyspnea and airflow obstruction, without nutrition or exercise capacity.\n**C. COTE Index.** COTE is a COPD comorbidity index.\n**D. CAT score.** The COPD Assessment Test is a symptom assessment.\n\nReference · Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 81, pp. 1243, 1245, 1247, Table 81-4",
     "ref": "Hazzard Ch 81 — CHRONIC OBSTRUCTIVE PULMONARY DISEASE",
     "images": [],
     "topic": 21,
@@ -154466,46 +154468,46 @@
     "chapterTitle": "Chronic Obstructive Pulmonary Disease",
     "sourceType": "Hazzard practice",
     "sourceChecked": {
-      "release": "v393",
-      "route": "audit-1202-g5",
+      "release": "v670",
+      "route": "fix70c-source-review",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed.",
-      "locator": "p. 1243, Table 81-4; pp. 1245, 1247",
+      "locator": "pp. 1243, 1245, 1247, Table 81-4",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-02"
+      "changedAt": "2026-12-12T23:22:24+02:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". BODE Index.** BODE integrates body mass index, FEV1 obstruction, dyspnea, and 6-minute walk distance (p. 1243). Every domain mentioned in the clinical vignette maps directly onto the BODE score."
+          "body": ". BODE Index.** BMI, FEV1, MRC dyspnea and 6-minute walk: all four domains in the question."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". ADO Index.** The ADO index scores age, dyspnea, and airflow obstruction without nutrition or walking."
+          "body": ". ADO Index.** ADO scores age, dyspnea and airflow obstruction, without nutrition or exercise capacity."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". COTE Index.** The COTE index quantifies comorbidity burden rather than spirometry, nutrition, or exercise. Comorbidity scoring complements but does not capture BMI, FEV1, dyspnea, and walk distance."
+          "body": ". COTE Index.** COTE is a COPD comorbidity index."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". CAT score.** The COPD Assessment Test scores symptoms without measuring BMI, spirometry, or walking."
+          "body": ". CAT score.** The COPD Assessment Test is a symptom assessment."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**The BODE index combines body mass index, airflow obstruction, dyspnea, and exercise capacity.** Multidimensional scoring predicts COPD mortality more accurately than FEV1 percent predicted alone. Unintentional weight loss and low body mass index independently signal advanced disease and worse prognosis.\n"
+        "text": "**The BODE Index informs overall impact and prognosis in COPD.** It combines body mass index (nutrition), FEV1 (obstruction), the Medical Research Council dyspnea score and the 6-minute walk distance (exercise), because FEV1 alone does not capture the burden of COPD.\n"
       },
       {
         "options": [
@@ -154528,7 +154530,7 @@
         ]
       },
       {
-        "text": "\nReference · Hazzard 8e, pp. 1243, 1245, 1247, Table 81-4. Harrison 22e, pp. 2254, 2256."
+        "text": "\nReference · Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 81, pp. 1243, 1245, 1247, Table 81-4"
       }
     ],
     "content_changed": true
@@ -155187,10 +155189,10 @@
     "id": "mcq-28ebb6079ff29f1906f980f5",
     "sourceIndex": 1833,
     "kind": "practice",
-    "q": "An 84-year-old man is hospitalized with a COPD exacerbation, acute hypercarbia (PaCO2 62 mm Hg), and respiratory acidosis (pH 7.28). Before initiating bilevel noninvasive positive pressure ventilation, which finding listed by Hazzard is a contraindication to its use?",
+    "q": "An 84-year-old man is hospitalized with a COPD exacerbation, acute hypercarbia (PaCO2 62 mm Hg) and respiratory acidosis (pH 7.28). Bilevel noninvasive ventilation is being considered. Which finding is a contraindication to it?",
     "o": [
       "Coexisting obstructive sleep apnea treated with CPAP",
-      "Need to clear copious purulent respiratory secretions",
+      "Need to clear copious purulent secretions from the airway",
       "Documented preference to decline endotracheal intubation",
       "Advanced age with severe baseline airflow obstruction"
     ],
@@ -155199,7 +155201,7 @@
       1
     ],
     "t": "Hazzard",
-    "explanation": "**Inability to clear copious purulent secretions is a contraindication to noninvasive positive pressure ventilation.** Other contraindications include respiratory arrest, unstable vitals, facial trauma, poor airway protection, high aspiration risk, and recent gastroesophageal surgery. When no contraindication exists, bilevel ventilation in acute hypercapnic acidosis reduces intubation, hospital stay, and mortality.\n\n**A. Sleep apnea on CPAP.** Positive airway pressure treats obstructive sleep apnea and never precludes noninvasive ventilation. Overlap with chronic obstructive pulmonary disease worsens gas exchange and pulmonary hypertension.\n**B. Copious purulent secretions.** Copious purulent secretions requiring airway clearance preclude safe noninvasive mask ventilation (pp. 1257, 1262). Patients with high aspiration risk or heavy sputum may need intubation if goals allow.\n**C. Preference to decline intubation.** Noninvasive ventilation supports breathing without a tube when patients decline endotracheal intubation. Acute hypercapnic acidosis remains a prime indication when comfort and goals align.\n**D. Advanced age and severe obstruction.** Advanced age and severe baseline airflow obstruction do not contraindicate noninvasive ventilation. Acute hypercapnic respiratory acidosis justifies ventilatory support regardless of age or baseline spirometry.\n\nReference · Hazzard 8e, pp. 1257, 1261–1262. Harrison 22e, p. 2259.",
+    "explanation": "**NPPV needs a patient who can tolerate the mask and protect the airway.** Contraindications include cardiorespiratory arrest, unstable vital signs, mask intolerance, facial trauma, inability to protect the airway, combative behavior, severely impaired consciousness, the need to clear purulent secretions, high aspiration risk and recent gastric or esophageal surgery.\n\n**A. Sleep apnea on CPAP.** OSA is a common comorbidity, and NPPV is indicated in some people with COPD-OSA overlap; it is not a contraindication.\n**B. Copious purulent secretions.** The need to clear purulent secretions is a listed contraindication.\n**C. Declines intubation.** NPPV is a key tool in acute respiratory failure, including for patients who have declined endotracheal ventilation.\n**D. Age and severe obstruction.** Neither age nor baseline severity is a contraindication.\n\nReference · Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 81, pp. 1257, 1262",
     "ref": "Hazzard Ch 81 — CHRONIC OBSTRUCTIVE PULMONARY DISEASE",
     "images": [],
     "topic": 21,
@@ -155208,46 +155210,46 @@
     "chapterTitle": "Chronic Obstructive Pulmonary Disease",
     "sourceType": "Hazzard practice",
     "sourceChecked": {
-      "release": "v369",
-      "route": "round5-audit",
+      "release": "v670",
+      "route": "fix70c-source-review",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed.",
-      "locator": "pp. 1257, 1262, Noninvasive positive pressure ventilation",
+      "locator": "pp. 1257, 1262",
       "outcome": "VERIFIED",
-      "changedAt": "2026-11-30T07:00:00+00:00"
+      "changedAt": "2026-12-12T23:22:24+02:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Sleep apnea on CPAP.** Positive airway pressure treats obstructive sleep apnea and never precludes noninvasive ventilation. Overlap with chronic obstructive pulmonary disease worsens gas exchange and pulmonary hypertension."
+          "body": ". Sleep apnea on CPAP.** OSA is a common comorbidity, and NPPV is indicated in some people with COPD-OSA overlap; it is not a contraindication."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Copious purulent secretions.** Copious purulent secretions requiring airway clearance preclude safe noninvasive mask ventilation (pp. 1257, 1262). Patients with high aspiration risk or heavy sputum may need intubation if goals allow."
+          "body": ". Copious purulent secretions.** The need to clear purulent secretions is a listed contraindication."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Preference to decline intubation.** Noninvasive ventilation supports breathing without a tube when patients decline endotracheal intubation. Acute hypercapnic acidosis remains a prime indication when comfort and goals align."
+          "body": ". Declines intubation.** NPPV is a key tool in acute respiratory failure, including for patients who have declined endotracheal ventilation."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Advanced age and severe obstruction.** Advanced age and severe baseline airflow obstruction do not contraindicate noninvasive ventilation. Acute hypercapnic respiratory acidosis justifies ventilatory support regardless of age or baseline spirometry."
+          "body": ". Age and severe obstruction.** Neither age nor baseline severity is a contraindication."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Inability to clear copious purulent secretions is a contraindication to noninvasive positive pressure ventilation.** Other contraindications include respiratory arrest, unstable vitals, facial trauma, poor airway protection, high aspiration risk, and recent gastroesophageal surgery. When no contraindication exists, bilevel ventilation in acute hypercapnic acidosis reduces intubation, hospital stay, and mortality.\n"
+        "text": "**NPPV needs a patient who can tolerate the mask and protect the airway.** Contraindications include cardiorespiratory arrest, unstable vital signs, mask intolerance, facial trauma, inability to protect the airway, combative behavior, severely impaired consciousness, the need to clear purulent secretions, high aspiration risk and recent gastric or esophageal surgery.\n"
       },
       {
         "options": [
@@ -155270,7 +155272,7 @@
         ]
       },
       {
-        "text": "\nReference · Hazzard 8e, pp. 1257, 1261–1262. Harrison 22e, p. 2259."
+        "text": "\nReference · Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 81, pp. 1257, 1262"
       }
     ],
     "content_changed": true
@@ -155283,7 +155285,7 @@
     "o": [
       "Escalate handheld pMDI dosing frequency and add a second daily DPI inhaler",
       "Substitute once-daily oral roflumilast for her inhaled bronchodilator regimen",
-      "Transition to nebulized bronchodilators with support for setup and cleaning",
+      "Switch to nebulized therapy with support for setup and cleaning",
       "Substitute oral theophylline to bypass handheld inhaler coordination demands"
     ],
     "c": 2,
@@ -155291,7 +155293,7 @@
       2
     ],
     "t": "Hazzard",
-    "explanation": "**Nebulized bronchodilators with caregiver support simplify delivery when cognitive impairment impairs handheld inhaler technique.** Press-and-breathe handheld devices require memory, sequencing, grip strength, and adequate inspiratory flow. Because nebulizers require setup and cleaning, arranging helper support makes treatment safe and effective.\n\n**A. Escalate pMDI and add DPI.** Adding handheld inhalers worsens technique errors and confusion in patients with cognitive impairment. Dry-powder inhalers also demand capsule handling and peak inspiratory flow above 45 L/min.\n**B. Substitute oral roflumilast.** Roflumilast prevents exacerbations in severe chronic bronchitis but never replaces maintenance bronchodilators.\n**C. Transition to supported nebulized bronchodilators.** Nebulized bronchodilators bypass press-and-breathe coordination barriers when caregivers assist with setup and cleaning (pp.1248, 1254–1255). Arranging home support directly solves her adherence and delivery problem despite living alone.\n**D. Substitute oral theophylline.** Oral theophylline is generally avoided due to narrow therapeutic range and high toxicity. Reduced drug clearance in older adults increases risks of arrhythmias, tremor, and seizures.\n\nReference · Hazzard 8e, pp. 1248, 1252, 1254–1255, Figure 81-2. GOLD 2027 report, PDF p. 177.",
+    "explanation": "**When cognitive or functional impairment limits handheld inhalers, a nebulizer is the easiest device.** Cognitive impairment leads to uncoordinated \"press and breathe\" use and nonadherence, so nebulizers often replace handheld inhalers; they need setup and cleaning, which is why help with administration matters.\n\n**A. More handheld inhalers.** Adding devices increases the complexity and the confusion between devices that already defeat her.\n**B. Oral roflumilast.** Roflumilast is maintenance therapy to prevent exacerbations despite standard inhaled bronchodilators; it does not replace them.\n**C. Nebulizer with support.** A nebulizer bypasses handheld technique, and support covers its setup and cleaning.\n**D. Oral theophylline.** Theophylline is now usually not recommended for COPD because of its narrow therapeutic range, limited efficacy and side effects.\n\nReference · Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 81, pp. 1248, 1254–1255, Figure 81-2",
     "ref": "Hazzard 8e (marked) · pp.1248, 1254–1255",
     "images": [],
     "topic": 21,
@@ -155303,46 +155305,46 @@
     "topics": [],
     "label": "Source: Hazzard 8e · pp. 1255, 1248 (Figure 81-2)",
     "sourceChecked": {
-      "release": "v369",
-      "route": "round5-audit",
+      "release": "v670",
+      "route": "fix70c-source-review",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed.",
-      "locator": "p. 1248, Figure 81-2; pp. 1254–1255",
+      "locator": "pp. 1248, 1254–1255, Figure 81-2",
       "outcome": "VERIFIED",
-      "changedAt": "2026-11-30T07:00:00+00:00"
+      "changedAt": "2026-12-12T23:22:24+02:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Escalate pMDI and add DPI.** Adding handheld inhalers worsens technique errors and confusion in patients with cognitive impairment. Dry-powder inhalers also demand capsule handling and peak inspiratory flow above 45 L/min."
+          "body": ". More handheld inhalers.** Adding devices increases the complexity and the confusion between devices that already defeat her."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Substitute oral roflumilast.** Roflumilast prevents exacerbations in severe chronic bronchitis but never replaces maintenance bronchodilators."
+          "body": ". Oral roflumilast.** Roflumilast is maintenance therapy to prevent exacerbations despite standard inhaled bronchodilators; it does not replace them."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Transition to supported nebulized bronchodilators.** Nebulized bronchodilators bypass press-and-breathe coordination barriers when caregivers assist with setup and cleaning (pp.1248, 1254–1255). Arranging home support directly solves her adherence and delivery problem despite living alone."
+          "body": ". Nebulizer with support.** A nebulizer bypasses handheld technique, and support covers its setup and cleaning."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Substitute oral theophylline.** Oral theophylline is generally avoided due to narrow therapeutic range and high toxicity. Reduced drug clearance in older adults increases risks of arrhythmias, tremor, and seizures."
+          "body": ". Oral theophylline.** Theophylline is now usually not recommended for COPD because of its narrow therapeutic range, limited efficacy and side effects."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Nebulized bronchodilators with caregiver support simplify delivery when cognitive impairment impairs handheld inhaler technique.** Press-and-breathe handheld devices require memory, sequencing, grip strength, and adequate inspiratory flow. Because nebulizers require setup and cleaning, arranging helper support makes treatment safe and effective.\n"
+        "text": "**When cognitive or functional impairment limits handheld inhalers, a nebulizer is the easiest device.** Cognitive impairment leads to uncoordinated \"press and breathe\" use and nonadherence, so nebulizers often replace handheld inhalers; they need setup and cleaning, which is why help with administration matters.\n"
       },
       {
         "options": [
@@ -155365,7 +155367,7 @@
         ]
       },
       {
-        "text": "\nReference · Hazzard 8e, pp. 1248, 1252, 1254–1255, Figure 81-2. GOLD 2027 report, PDF p. 177."
+        "text": "\nReference · Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 81, pp. 1248, 1254–1255, Figure 81-2"
       }
     ],
     "content_changed": true
@@ -155466,7 +155468,7 @@
     "id": "mcq-cf3ac31f2f87da6603f4909c",
     "sourceIndex": 1836,
     "kind": "practice",
-    "q": "A 77-year-old man with COPD (FEV1 55% predicted), hypertension, and stage 3a chronic kidney disease (eGFR 52 mL/min/1.73 m²) is reviewed after a COPD exacerbation treated with prednisone 40 mg for 5 days. He remains breathless while dressing and can no longer shop independently. Room-air SpO2 is 93%. Alongside reviewing his medications, which statement about pulmonary rehabilitation agrees with Hazzard?",
+    "q": "A 77-year-old man with COPD (FEV1 55% predicted), hypertension and stage 3a chronic kidney disease is reviewed after an exacerbation. He remains breathless while dressing and can no longer shop independently. Room-air SpO2 is 93%. Which statement about pulmonary rehabilitation is correct?",
     "o": [
       "Adults over 70 with comorbidities achieve benefits comparable to younger adults",
       "Eligibility requires severe airflow obstruction with an FEV1 below 50% predicted",
@@ -155478,7 +155480,7 @@
       0
     ],
     "t": "Hazzard",
-    "explanation": "**Adults over 70 with comorbidities gain pulmonary rehabilitation benefits equal to younger adults.** Persistent functional limitation after an exacerbation warrants referral regardless of FEV1 or resting saturation. Early post-exacerbation participation improves survival, balance, and mood when clinicians coordinate safety.\n\n**A. Equal benefit despite age, comorbidities.** Older adults with hypertension and kidney disease achieve gains matching younger patients (p. 1258).\n**B. Requires FEV1 below 50%.** Pulmonary rehabilitation eligibility depends on persistent symptoms rather than an FEV1 cutoff.\n**C. Wait for resting hypoxemia.** Resting hypoxemia governs long-term oxygen prescription rather than pulmonary rehabilitation referral.\n**D. No effect on falls or anxiety.** Pulmonary rehabilitation improves balance, lowers fall risk, and reduces anxiety and depression.\n\nReference · Hazzard 8e, pp. 1256, 1258, Table 81-11. Harrison 22e, p. 2258.",
+    "explanation": "**People over 70 with comorbidities benefit from pulmonary rehabilitation as much as younger people.** All who remain symptomatic despite optimized therapy should be referred, and participation within 90 days of an exacerbation hospitalization is associated with improved survival.\n\n**A. Same benefit over 70.** Even with severe impairment and comorbidities, people over 70 benefit to the same degree.\n**B. FEV1 below 50% required.** Referral rests on persistent symptoms, including but not limited to severe impairment.\n**C. Wait for resting hypoxemia.** Resting hypoxemia is an indication for long-term oxygen, not a condition for rehabilitation.\n**D. No effect on falls or anxiety.** Rehabilitation can improve balance, reduce the risk of falls and reduce anxiety and depression.\n\nReference · Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 81, pp. 1256, 1258, Table 81-11",
     "ref": "Hazzard Ch 81 — CHRONIC OBSTRUCTIVE PULMONARY DISEASE",
     "images": [],
     "topic": 21,
@@ -155487,46 +155489,46 @@
     "chapterTitle": "Chronic Obstructive Pulmonary Disease",
     "sourceType": "Hazzard practice",
     "sourceChecked": {
-      "release": "v369",
-      "route": "round5-audit",
+      "release": "v670",
+      "route": "fix70c-source-review",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed.",
-      "locator": "p. 1258, Pulmonary rehabilitation",
+      "locator": "pp. 1256, 1258, Table 81-11",
       "outcome": "VERIFIED",
-      "changedAt": "2026-11-30T07:00:00+00:00"
+      "changedAt": "2026-12-12T23:22:24+02:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Equal benefit despite age, comorbidities.** Older adults with hypertension and kidney disease achieve gains matching younger patients (p. 1258)."
+          "body": ". Same benefit over 70.** Even with severe impairment and comorbidities, people over 70 benefit to the same degree."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Requires FEV1 below 50%.** Pulmonary rehabilitation eligibility depends on persistent symptoms rather than an FEV1 cutoff."
+          "body": ". FEV1 below 50% required.** Referral rests on persistent symptoms, including but not limited to severe impairment."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Wait for resting hypoxemia.** Resting hypoxemia governs long-term oxygen prescription rather than pulmonary rehabilitation referral."
+          "body": ". Wait for resting hypoxemia.** Resting hypoxemia is an indication for long-term oxygen, not a condition for rehabilitation."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". No effect on falls or anxiety.** Pulmonary rehabilitation improves balance, lowers fall risk, and reduces anxiety and depression."
+          "body": ". No effect on falls or anxiety.** Rehabilitation can improve balance, reduce the risk of falls and reduce anxiety and depression."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Adults over 70 with comorbidities gain pulmonary rehabilitation benefits equal to younger adults.** Persistent functional limitation after an exacerbation warrants referral regardless of FEV1 or resting saturation. Early post-exacerbation participation improves survival, balance, and mood when clinicians coordinate safety.\n"
+        "text": "**People over 70 with comorbidities benefit from pulmonary rehabilitation as much as younger people.** All who remain symptomatic despite optimized therapy should be referred, and participation within 90 days of an exacerbation hospitalization is associated with improved survival.\n"
       },
       {
         "options": [
@@ -155549,7 +155551,7 @@
         ]
       },
       {
-        "text": "\nReference · Hazzard 8e, pp. 1256, 1258, Table 81-11. Harrison 22e, p. 2258."
+        "text": "\nReference · Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 81, pp. 1256, 1258, Table 81-11"
       }
     ],
     "content_changed": true
@@ -155650,19 +155652,19 @@
     "id": "mcq-0798a3cfc1e1166c2c6e7d8a",
     "sourceIndex": 1838,
     "kind": "practice",
-    "q": "A 75-year-old man with stable COPD receives optimal inhaled treatment. Two resting room-air measurements show PaO2 58 mm Hg; PaCO2 is 52 mm Hg and pH is normal. He has cor pulmonale with edema and no recent exacerbation. Which recommendation follows the long-term oxygen indications and survival evidence in Hazzard?",
+    "q": "A 75-year-old man with stable COPD receives optimal inhaled treatment. Two resting room-air measurements show PaO2 58 mm Hg; PaCO2 is 52 mm Hg with a normal pH. He has cor pulmonale with edema. Which recommendation is appropriate?",
     "o": [
-      "Daily long-term oxygen because cor pulmonale expands resting-hypoxemia eligibility",
-      "Nocturnal ventilation because its survival benefit is better established in stable COPD",
-      "Exertional oxygen because his resting PaO2 exceeds the daily-treatment threshold",
-      "Nocturnal oxygen because daily-treatment eligibility requires a lower resting PaO2"
+      "Daily oxygen, since his PaO2 meets the raised threshold",
+      "Nocturnal ventilation, since its survival benefit is stronger",
+      "Exertional oxygen, since his resting PaO2 is too high for daily use",
+      "Nocturnal oxygen, since daily use needs a lower resting PaO2"
     ],
     "c": 0,
     "accepted": [
       0
     ],
     "t": "Hazzard",
-    "explanation": "**Cor pulmonale raises the daily long-term oxygen threshold to resting PaO2 59 mm Hg or less.** Standard eligibility requires resting PaO2 55 mm Hg or less, or SpO2 88 percent or lower. Wearing continuous oxygen at least 15 to 16 hours daily improves survival in chronic resting hypoxemia.\n\n**A. Daily oxygen for cor pulmonale.** Cor pulmonale raises the oxygen threshold to 59 mm Hg, qualifying this patient (pp. 1256–1257). Daily long-term oxygen therapy provides the proven survival benefit for stable resting hypoxemia.\n**B. Nocturnal ventilation for survival benefit.** Chronic nocturnal ventilation offers slight survival benefit and never replaces indicated daily oxygen. Hypercapnia of 52 mm Hg may merit adjunctive ventilation only alongside oxygen therapy.\n**C. Exertional oxygen due to PaO2.** Exertional oxygen alone leaves resting hypoxemia untreated despite qualifying cor pulmonale criteria. His PaO2 of 58 mm Hg falls below the expanded 59 mm Hg threshold.\n**D. Nocturnal oxygen for higher PaO2.** The stricter 55 mm Hg threshold applies only without cor pulmonale or erythrocytosis.\n\nReference · Hazzard 8e, pp. 1256–1257, Table 81-11. Harrison 22e, p. 2256. GOLD 2027 report, PDF pp. 98, 101.",
+    "explanation": "**Cor pulmonale raises the resting threshold for daily long-term oxygen to PaO2 59 mm Hg or SpO2 89%.** Without it, daily oxygen needs PaO2 55 mm Hg or less or SpO2 88% or less; long-term oxygen worn more than 16 hours a day improves survival in severe resting hypoxemia.\n\n**A. Daily oxygen.** With cor pulmonale, his PaO2 of 58 mm Hg meets the threshold of 59 mm Hg or less.\n**B. Nocturnal ventilation.** Chronic NPPV has only a very slight benefit on mortality; it does not replace indicated oxygen.\n**C. Exertional oxygen.** His resting PaO2 already qualifies for daily oxygen; exertional use is for desaturation on exercise with documented benefit.\n**D. Nocturnal oxygen.** The lower threshold of 55 mm Hg applies without cor pulmonale; with it, 59 mm Hg qualifies for daily use.\n\nReference · Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 81, pp. 1256–1257, Table 81-11",
     "ref": "Hazzard Ch 81 — CHRONIC OBSTRUCTIVE PULMONARY DISEASE",
     "images": [],
     "topic": 21,
@@ -155671,46 +155673,46 @@
     "chapterTitle": "Chronic Obstructive Pulmonary Disease",
     "sourceType": "Hazzard practice",
     "sourceChecked": {
-      "release": "v369",
-      "route": "round5-audit",
+      "release": "v670",
+      "route": "fix70c-source-review",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed.",
-      "locator": "pp. 1256–1257, Long-term oxygen therapy & Table 81-11",
+      "locator": "pp. 1256–1257, Table 81-11",
       "outcome": "VERIFIED",
-      "changedAt": "2026-11-30T07:00:00+00:00"
+      "changedAt": "2026-12-12T23:22:24+02:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Daily oxygen for cor pulmonale.** Cor pulmonale raises the oxygen threshold to 59 mm Hg, qualifying this patient (pp. 1256–1257). Daily long-term oxygen therapy provides the proven survival benefit for stable resting hypoxemia."
+          "body": ". Daily oxygen.** With cor pulmonale, his PaO2 of 58 mm Hg meets the threshold of 59 mm Hg or less."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Nocturnal ventilation for survival benefit.** Chronic nocturnal ventilation offers slight survival benefit and never replaces indicated daily oxygen. Hypercapnia of 52 mm Hg may merit adjunctive ventilation only alongside oxygen therapy."
+          "body": ". Nocturnal ventilation.** Chronic NPPV has only a very slight benefit on mortality; it does not replace indicated oxygen."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Exertional oxygen due to PaO2.** Exertional oxygen alone leaves resting hypoxemia untreated despite qualifying cor pulmonale criteria. His PaO2 of 58 mm Hg falls below the expanded 59 mm Hg threshold."
+          "body": ". Exertional oxygen.** His resting PaO2 already qualifies for daily oxygen; exertional use is for desaturation on exercise with documented benefit."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Nocturnal oxygen for higher PaO2.** The stricter 55 mm Hg threshold applies only without cor pulmonale or erythrocytosis."
+          "body": ". Nocturnal oxygen.** The lower threshold of 55 mm Hg applies without cor pulmonale; with it, 59 mm Hg qualifies for daily use."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Cor pulmonale raises the daily long-term oxygen threshold to resting PaO2 59 mm Hg or less.** Standard eligibility requires resting PaO2 55 mm Hg or less, or SpO2 88 percent or lower. Wearing continuous oxygen at least 15 to 16 hours daily improves survival in chronic resting hypoxemia.\n"
+        "text": "**Cor pulmonale raises the resting threshold for daily long-term oxygen to PaO2 59 mm Hg or SpO2 89%.** Without it, daily oxygen needs PaO2 55 mm Hg or less or SpO2 88% or less; long-term oxygen worn more than 16 hours a day improves survival in severe resting hypoxemia.\n"
       },
       {
         "options": [
@@ -155733,7 +155735,7 @@
         ]
       },
       {
-        "text": "\nReference · Hazzard 8e, pp. 1256–1257, Table 81-11. Harrison 22e, p. 2256. GOLD 2027 report, PDF pp. 98, 101."
+        "text": "\nReference · Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 81, pp. 1256–1257, Table 81-11"
       }
     ],
     "content_changed": true
@@ -155742,7 +155744,7 @@
     "id": "mcq-93f179bd5d621cc60c66e14a",
     "sourceIndex": 1839,
     "kind": "practice",
-    "q": "A 72-year-old woman with emphysema-predominant COPD (FEV1 42% predicted, DLCO 45% predicted) remains limited by exertional dyspnea despite optimized triple inhaled therapy and long-term smoking abstinence. Resting and walking oxygen saturations are 93%, and she has never completed a supervised exercise program. Which nonpharmacologic intervention is indicated now according to Hazzard?",
+    "q": "A 72-year-old woman with emphysema-predominant COPD (FEV1 42% predicted, DLCO 45% predicted) remains limited by exertional dyspnea despite optimized triple inhaled therapy and long-term smoking abstinence. Resting and walking saturations are 93%, and she has never done a supervised exercise program. Which intervention is indicated now?",
     "o": [
       "Referral for surgical lung volume reduction evaluation",
       "Initiation of daily long-term supplemental oxygen therapy",
@@ -155754,7 +155756,7 @@
       3
     ],
     "t": "Hazzard",
-    "explanation": "**Persistent dyspnea despite optimized inhalers indicates pulmonary rehabilitation before surgical or transplant referral.** Surgical lung volume reduction and lung transplantation require persistent limitation after completing rehabilitation. Long-term oxygen requires resting hypoxemia (PaO2 55 mm Hg or less, or SpO2 88% or less).\n\n**A. Surgical lung volume reduction.** Surgical lung volume reduction is premature before completing supervised pulmonary rehabilitation. Ideal surgical candidates remain limited despite both optimized drugs and rehabilitation.\n**B. Long-term supplemental oxygen.** Oxygen saturation of 93% at rest and walking meets no oxygen criterion. Chronic oxygen requires resting SpO2 of 88% or less, or 89% with cor pulmonale.\n**C. Lung transplantation workup.** Spirometry above 25% predicted and absent prior rehabilitation exclude current transplant referral.\n**D. Comprehensive pulmonary rehabilitation.** Pulmonary rehabilitation is the indicated step for persistent dyspnea despite triple therapy (pp. 1256, 1258). Supervised training improves exercise capacity, dyspnea, and quality of life before invasive options.\n\nReference · Hazzard 8e, pp. 1256, 1258, Table 81-11. Harrison 22e, p. 2258.",
+    "explanation": "**Rehabilitation comes before surgical options.** Everyone who remains symptomatic despite optimized drug therapy should be referred for pulmonary rehabilitation, and ideal candidates for lung volume reduction surgery are those who remain symptomatic despite both optimized drugs and rehabilitation.\n\n**A. Lung volume reduction.** LVRS candidates remain symptomatic after optimized drugs and rehabilitation; she has not had rehabilitation.\n**B. Long-term oxygen.** A saturation of 93% at rest and on walking meets no oxygen indication.\n**C. Lung transplantation.** Transplant referral needs, among other criteria, FEV1 and DLCO below 25% predicted.\n**D. Pulmonary rehabilitation.** Persistent symptoms despite optimized therapy are the indication for referral.\n\nReference · Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 81, pp. 1256, 1258, Table 81-11",
     "ref": "Hazzard Ch 81 — CHRONIC OBSTRUCTIVE PULMONARY DISEASE",
     "images": [],
     "topic": 21,
@@ -155763,46 +155765,46 @@
     "chapterTitle": "Chronic Obstructive Pulmonary Disease",
     "sourceType": "Hazzard practice",
     "sourceChecked": {
-      "release": "v369",
-      "route": "round5-audit",
+      "release": "v670",
+      "route": "fix70c-source-review",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed.",
-      "locator": "pp. 1256, 1258, Table 81-11, Pulmonary rehabilitation & Surgical therapies",
+      "locator": "pp. 1256, 1258, Table 81-11",
       "outcome": "VERIFIED",
-      "changedAt": "2026-11-30T07:00:00+00:00"
+      "changedAt": "2026-12-12T23:22:24+02:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Surgical lung volume reduction.** Surgical lung volume reduction is premature before completing supervised pulmonary rehabilitation. Ideal surgical candidates remain limited despite both optimized drugs and rehabilitation."
+          "body": ". Lung volume reduction.** LVRS candidates remain symptomatic after optimized drugs and rehabilitation; she has not had rehabilitation."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Long-term supplemental oxygen.** Oxygen saturation of 93% at rest and walking meets no oxygen criterion. Chronic oxygen requires resting SpO2 of 88% or less, or 89% with cor pulmonale."
+          "body": ". Long-term oxygen.** A saturation of 93% at rest and on walking meets no oxygen indication."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Lung transplantation workup.** Spirometry above 25% predicted and absent prior rehabilitation exclude current transplant referral."
+          "body": ". Lung transplantation.** Transplant referral needs, among other criteria, FEV1 and DLCO below 25% predicted."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Comprehensive pulmonary rehabilitation.** Pulmonary rehabilitation is the indicated step for persistent dyspnea despite triple therapy (pp. 1256, 1258). Supervised training improves exercise capacity, dyspnea, and quality of life before invasive options."
+          "body": ". Pulmonary rehabilitation.** Persistent symptoms despite optimized therapy are the indication for referral."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Persistent dyspnea despite optimized inhalers indicates pulmonary rehabilitation before surgical or transplant referral.** Surgical lung volume reduction and lung transplantation require persistent limitation after completing rehabilitation. Long-term oxygen requires resting hypoxemia (PaO2 55 mm Hg or less, or SpO2 88% or less).\n"
+        "text": "**Rehabilitation comes before surgical options.** Everyone who remains symptomatic despite optimized drug therapy should be referred for pulmonary rehabilitation, and ideal candidates for lung volume reduction surgery are those who remain symptomatic despite both optimized drugs and rehabilitation.\n"
       },
       {
         "options": [
@@ -155825,7 +155827,7 @@
         ]
       },
       {
-        "text": "\nReference · Hazzard 8e, pp. 1256, 1258, Table 81-11. Harrison 22e, p. 2258."
+        "text": "\nReference · Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 81, pp. 1256, 1258, Table 81-11"
       }
     ],
     "content_changed": true
@@ -156291,7 +156293,7 @@
     "id": "mcq-d4695618f3c44a2bb123cb1d",
     "sourceIndex": 1845,
     "kind": "practice",
-    "q": "A patient with COPD uses albuterol frequently. Which pair of adverse effects of short-acting beta-2 agonists is listed in Hazzard?",
+    "q": "A patient with COPD uses albuterol frequently. Which pair of adverse effects should be watched for?",
     "o": [
       "Slower heart rate and increased serum potassium",
       "Faster heart rate and decreased serum potassium",
@@ -156303,7 +156305,7 @@
       1
     ],
     "t": "Hazzard",
-    "explanation": "**Short-acting beta-2 agonists cause reflex tachycardia and hypokalemia by driving potassium into cells.** Other listed class effects include tremor, palpitations, arrhythmia, hyperglycemia, headache, insomnia, and mortality risk. Toxicity risk rises with cardiovascular disease, coexisting asthma, or excessive albuterol dosing.\n\n**A. Slower pulse, higher potassium.** Beta-2 stimulation speeds the heart rate and shifts potassium into cells.\n**B. Faster pulse, lower potassium.** Albuterol causes reflex tachycardia and hypokalemia via Na+/K+-ATPase activation (p. 1249). Cardiac and potassium effects matter most with cardiovascular disease or excessive dosing.\n**C. Slower pulse, lower potassium.** Potassium falls, but beta-2 agonists cause tachycardia rather than bradycardia.\n**D. Faster pulse, higher potassium.** Heart rate rises as expected, but beta-2 stimulation lowers serum potassium.\n\nReference · Hazzard 8e, pp. 1248–1249, Table 81-10. Harrison 22e, pp. 354, 2255.",
+    "explanation": "**β2-agonists speed the heart and can lower potassium.** The class effects include tremor, headache, insomnia, palpitations, reflex tachycardia, arrhythmia and hypokalemia, with particular concern in cardiovascular disease, coexisting asthma and excessive dosing.\n\n**A. Slower heart, higher potassium.** Both effects are reversed.\n**B. Faster heart, lower potassium.** Reflex tachycardia and hypokalemia are listed class effects.\n**C. Slower heart, lower potassium.** Potassium can fall, but the heart rate rises.\n**D. Faster heart, higher potassium.** The heart rate rises, but potassium falls.\n\nReference · Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 81, pp. 1248–1249, Table 81-10",
     "ref": "Hazzard Ch 81 — CHRONIC OBSTRUCTIVE PULMONARY DISEASE",
     "images": [],
     "topic": 21,
@@ -156312,46 +156314,46 @@
     "chapterTitle": "Chronic Obstructive Pulmonary Disease",
     "sourceType": "Hazzard practice",
     "sourceChecked": {
-      "release": "v435",
-      "route": "section-I-recheck",
+      "release": "v670",
+      "route": "fix70c-source-review",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed.",
-      "locator": "p. 1249, Table 81-10",
+      "locator": "pp. 1248–1249, Table 81-10",
       "outcome": "VERIFIED",
-      "changedAt": "2026-10-11T17:49:12.726697+03:00"
+      "changedAt": "2026-12-12T23:22:24+02:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Slower pulse, higher potassium.** Beta-2 stimulation speeds the heart rate and shifts potassium into cells."
+          "body": ". Slower heart, higher potassium.** Both effects are reversed."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Faster pulse, lower potassium.** Albuterol causes reflex tachycardia and hypokalemia via Na+/K+-ATPase activation (p. 1249). Cardiac and potassium effects matter most with cardiovascular disease or excessive dosing."
+          "body": ". Faster heart, lower potassium.** Reflex tachycardia and hypokalemia are listed class effects."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Slower pulse, lower potassium.** Potassium falls, but beta-2 agonists cause tachycardia rather than bradycardia."
+          "body": ". Slower heart, lower potassium.** Potassium can fall, but the heart rate rises."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Faster pulse, higher potassium.** Heart rate rises as expected, but beta-2 stimulation lowers serum potassium."
+          "body": ". Faster heart, higher potassium.** The heart rate rises, but potassium falls."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Short-acting beta-2 agonists cause reflex tachycardia and hypokalemia by driving potassium into cells.** Other listed class effects include tremor, palpitations, arrhythmia, hyperglycemia, headache, insomnia, and mortality risk. Toxicity risk rises with cardiovascular disease, coexisting asthma, or excessive albuterol dosing.\n"
+        "text": "**β2-agonists speed the heart and can lower potassium.** The class effects include tremor, headache, insomnia, palpitations, reflex tachycardia, arrhythmia and hypokalemia, with particular concern in cardiovascular disease, coexisting asthma and excessive dosing.\n"
       },
       {
         "options": [
@@ -156374,15 +156376,16 @@
         ]
       },
       {
-        "text": "\nReference · Hazzard 8e, pp. 1248–1249, Table 81-10. Harrison 22e, pp. 354, 2255."
+        "text": "\nReference · Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 81, pp. 1248–1249, Table 81-10"
       }
-    ]
+    ],
+    "content_changed": true
   },
   {
     "id": "mcq-e28704da0559b5fd4ed7a042",
     "sourceIndex": 1846,
     "kind": "practice",
-    "q": "A 79-year-old woman with COPD and osteoporosis is hospitalized with a severe COPD exacerbation requiring systemic corticosteroids. Which regimen and rationale align with the evidence cited in Hazzard?",
+    "q": "A 79-year-old woman with COPD and osteoporosis is hospitalized with a severe COPD exacerbation requiring systemic corticosteroids. Which regimen is appropriate, and why?",
     "o": [
       "Oral prednisone 40 mg/day for 14 days to prevent early exacerbation relapse",
       "Oral prednisone 40 mg/day for 5 days as noninferior to a 7- to 14-day taper",
@@ -156394,7 +156397,7 @@
       1
     ],
     "t": "Hazzard",
-    "explanation": "**Oral prednisone 40 mg/day for 5 days is recommended for hospitalized COPD exacerbations.** A 5-day course was noninferior to a 7- to 14-day taper and shortened hospital length of stay. Delirium, hyperglycemia, fluid retention, myopathy, and bleeding risks rise with higher steroid doses and duration.\n\n**A. Prednisone 40 mg for 14 days.** Longer 14-day steroid courses add cumulative toxicity without improving recovery or relapse time.\n**B. Prednisone 40 mg for 5 days.** Five days of prednisone 40 mg/day matches longer tapers while shortening hospital stay (p. 1261).\n**C. Prednisone 80 mg for 5 days.** Doses above 60 mg/day increase delirium risk without outperforming 40 mg/day.\n**D. Omit systemic corticosteroids.** Systemic corticosteroids improve symptoms, lung recovery, and treatment failure rates regardless of age.\n\nReference · Hazzard 8e, pp. 1236, 1261. Harrison 22e, p. 2259. GOLD 2027 report, PDF p. 125.",
+    "explanation": "**A 5-day course of oral prednisone 40 mg/day is enough.** In patients hospitalized with exacerbations it was noninferior to a 7- to 14-day taper for event resolution and time to the next exacerbation, with a shorter stay; steroid adverse effects are dose- and duration-dependent.\n\n**A. 40 mg for 14 days.** A longer course did not do better than 5 days and adds exposure.\n**B. 40 mg for 5 days.** Five days was noninferior to a 7- to 14-day taper.\n**C. 80 mg for 5 days.** Delirium is more likely above 60 mg of prednisone a day.\n**D. No systemic steroids.** Systemic steroids in moderate to severe exacerbations improve symptoms and lung function, decrease treatment failure and shorten hospitalization.\n\nReference · Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 81, p. 1261",
     "ref": "Hazzard Ch 81 — CHRONIC OBSTRUCTIVE PULMONARY DISEASE",
     "images": [],
     "topic": 15,
@@ -156403,46 +156406,46 @@
     "chapterTitle": "Chronic Obstructive Pulmonary Disease",
     "sourceType": "Hazzard practice",
     "sourceChecked": {
-      "release": "v369",
-      "route": "round5-audit",
+      "release": "v670",
+      "route": "fix70c-source-review",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed.",
-      "locator": "p. 1261, Corticosteroids",
+      "locator": "p. 1261",
       "outcome": "VERIFIED",
-      "changedAt": "2026-11-30T07:00:00+00:00"
+      "changedAt": "2026-12-12T23:22:24+02:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Prednisone 40 mg for 14 days.** Longer 14-day steroid courses add cumulative toxicity without improving recovery or relapse time."
+          "body": ". 40 mg for 14 days.** A longer course did not do better than 5 days and adds exposure."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Prednisone 40 mg for 5 days.** Five days of prednisone 40 mg/day matches longer tapers while shortening hospital stay (p. 1261)."
+          "body": ". 40 mg for 5 days.** Five days was noninferior to a 7- to 14-day taper."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Prednisone 80 mg for 5 days.** Doses above 60 mg/day increase delirium risk without outperforming 40 mg/day."
+          "body": ". 80 mg for 5 days.** Delirium is more likely above 60 mg of prednisone a day."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Omit systemic corticosteroids.** Systemic corticosteroids improve symptoms, lung recovery, and treatment failure rates regardless of age."
+          "body": ". No systemic steroids.** Systemic steroids in moderate to severe exacerbations improve symptoms and lung function, decrease treatment failure and shorten hospitalization."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Oral prednisone 40 mg/day for 5 days is recommended for hospitalized COPD exacerbations.** A 5-day course was noninferior to a 7- to 14-day taper and shortened hospital length of stay. Delirium, hyperglycemia, fluid retention, myopathy, and bleeding risks rise with higher steroid doses and duration.\n"
+        "text": "**A 5-day course of oral prednisone 40 mg/day is enough.** In patients hospitalized with exacerbations it was noninferior to a 7- to 14-day taper for event resolution and time to the next exacerbation, with a shorter stay; steroid adverse effects are dose- and duration-dependent.\n"
       },
       {
         "options": [
@@ -156465,7 +156468,7 @@
         ]
       },
       {
-        "text": "\nReference · Hazzard 8e, pp. 1236, 1261. Harrison 22e, p. 2259. GOLD 2027 report, PDF p. 125."
+        "text": "\nReference · Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 81, p. 1261"
       }
     ],
     "content_changed": true
@@ -176813,7 +176816,7 @@
     "id": "mcq-c3fddc2dc78844cbab2818cb",
     "sourceIndex": 2069,
     "kind": "practice",
-    "q": "An older man with COPD taking daily tiotropium and as-needed albuterol develops a mild exacerbation suitable for outpatient management. Which initial adjustment to therapy does Hazzard recommend?",
+    "q": "An older man with COPD taking daily tiotropium and as-needed albuterol develops a mild exacerbation suitable for outpatient management. Which initial adjustment to therapy is appropriate?",
     "o": [
       "Escalate short-acting inhaled bronchodilators while continuing usual maintenance",
       "Withhold daily long-acting bronchodilator therapy immediately during mild flares",
@@ -176825,7 +176828,7 @@
       0
     ],
     "t": "Hazzard",
-    "explanation": "**Every COPD exacerbation requires escalating short-acting inhaled bronchodilators while continuing usual maintenance therapy.** Increasing albuterol with or without ipratropium frequently suffices for mild outpatient exacerbations. Antibiotics are reserved for increased sputum purulence or volume, and maintenance inhalers stay unchanged.\n\n**A. Escalate short-acting, continue maintenance.** Escalating short-acting bronchodilators while continuing tiotropium addresses every mild COPD exacerbation (p. 1260).\n**B. Withhold daily maintenance bronchodilator.** Holding maintenance bronchodilators applies only to severe exacerbations needing frequent nebulizers.\n**C. Start macrolide, leave inhalers unchanged.** Mild exacerbations rarely require antibiotics unless sputum purulence and volume increase.\n**D. Replace inhalers with theophylline.** Oral theophylline offers minimal benefit and frequent toxicity during acute COPD exacerbations.\n\nReference · Hazzard 8e, pp. 1254–1255, 1260, Table 81-13. GOLD 2027 report, PDF p. 113.",
+    "explanation": "**Every exacerbation needs more bronchodilator, and mild ones may need nothing else.** The preferred agent is a short-acting inhaled β2-agonist with or without a short-acting anticholinergic, and usual maintenance therapy continues during mild exacerbations.\n\n**A. More short-acting, keep maintenance.** Escalating short-acting bronchodilators while continuing maintenance treats a mild exacerbation.\n**B. Stop the long-acting agent.** Withholding long-acting bronchodilators is considered only in severe exacerbations needing frequent nebulized doses.\n**C. Add a macrolide.** Mild exacerbations need no antibiotic.\n**D. Theophylline instead.** Theophylline is now usually not recommended for COPD or its exacerbations.\n\nReference · Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 81, pp. 1254–1255, 1260, Table 81-13",
     "ref": "Hazzard Ch 81 — CHRONIC OBSTRUCTIVE PULMONARY DISEASE",
     "images": [],
     "topic": 21,
@@ -176834,46 +176837,46 @@
     "chapterTitle": "Chronic Obstructive Pulmonary Disease",
     "sourceType": "Hazzard practice",
     "sourceChecked": {
-      "release": "v369",
-      "route": "round5-audit",
+      "release": "v670",
+      "route": "fix70c-source-review",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed.",
-      "locator": "p. 1260, Escalation of inhaled medications & Table 81-13; pp. 1254–1255",
+      "locator": "pp. 1254–1255, 1260, Table 81-13",
       "outcome": "VERIFIED",
-      "changedAt": "2026-11-30T07:00:00+00:00"
+      "changedAt": "2026-12-12T23:22:24+02:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Escalate short-acting, continue maintenance.** Escalating short-acting bronchodilators while continuing tiotropium addresses every mild COPD exacerbation (p. 1260)."
+          "body": ". More short-acting, keep maintenance.** Escalating short-acting bronchodilators while continuing maintenance treats a mild exacerbation."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Withhold daily maintenance bronchodilator.** Holding maintenance bronchodilators applies only to severe exacerbations needing frequent nebulizers."
+          "body": ". Stop the long-acting agent.** Withholding long-acting bronchodilators is considered only in severe exacerbations needing frequent nebulized doses."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Start macrolide, leave inhalers unchanged.** Mild exacerbations rarely require antibiotics unless sputum purulence and volume increase."
+          "body": ". Add a macrolide.** Mild exacerbations need no antibiotic."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Replace inhalers with theophylline.** Oral theophylline offers minimal benefit and frequent toxicity during acute COPD exacerbations."
+          "body": ". Theophylline instead.** Theophylline is now usually not recommended for COPD or its exacerbations."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Every COPD exacerbation requires escalating short-acting inhaled bronchodilators while continuing usual maintenance therapy.** Increasing albuterol with or without ipratropium frequently suffices for mild outpatient exacerbations. Antibiotics are reserved for increased sputum purulence or volume, and maintenance inhalers stay unchanged.\n"
+        "text": "**Every exacerbation needs more bronchodilator, and mild ones may need nothing else.** The preferred agent is a short-acting inhaled β2-agonist with or without a short-acting anticholinergic, and usual maintenance therapy continues during mild exacerbations.\n"
       },
       {
         "options": [
@@ -176896,7 +176899,7 @@
         ]
       },
       {
-        "text": "\nReference · Hazzard 8e, pp. 1254–1255, 1260, Table 81-13. GOLD 2027 report, PDF p. 113."
+        "text": "\nReference · Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 81, pp. 1254–1255, 1260, Table 81-13"
       }
     ],
     "content_changed": true
@@ -222493,7 +222496,7 @@
       1
     ],
     "t": "Hazzard",
-    "explanation": "**Airflow obstruction, air trapping, and lung hyperinflation are the core physiologic impairments of COPD.** Small-airway remodeling and alveolar destruction reduce elastic recoil and elevate residual volume and total lung capacity. Tachypnea from rib-fracture pain worsens dynamic hyperinflation atop baseline impairments.\n\n**A. Reduced lung volumes.** Reduced total lung capacity and residual volume characterize restrictive lung disease, not COPD. Chronic obstructive pulmonary disease instead elevates residual volume, functional residual capacity, and total lung capacity.\n**B. Obstruction, air trapping, hyperinflation.** Airflow obstruction with air trapping and hyperinflation exists at baseline in advanced COPD (pp. 1240–1241).\n**C. Increased elastic recoil.** Emphysema destroys alveolar walls and reduces lung elastic recoil rather than stiffening them.\n**D. Isolated large-airway narrowing.** Major airflow limitation in COPD occurs in small airways under 2 mm wide.\n\nReference · Hazzard 8e, pp. 1240–1241, 1245, Table 81-6. Harrison 22e, pp. 2205–2206.",
+    "explanation": "**COPD's physiologic impairments are airflow obstruction, air trapping and hyperinflation, with abnormal gas exchange.** Obstruction arises mainly in inflamed, remodeled small airways under 2 mm and from emphysema's loss of elastic recoil; anything that raises the respiratory rate, such as pain, worsens dynamic hyperinflation.\n\n**A. Reduced lung volumes.** COPD raises total lung capacity and residual volume rather than reducing them.\n**B. Obstruction, trapping, hyperinflation.** These are the core physiologic impairments of COPD.\n**C. Increased elastic recoil.** Emphysema decreases the elastic recoil of the lung.\n**D. Large airways only.** The major site of obstruction is the small airways under 2 mm in diameter.\n\nReference · Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 81, pp. 1240–1241, Table 81-6",
     "ref": "Hazzard Ch 81 — CHRONIC OBSTRUCTIVE PULMONARY DISEASE",
     "images": [],
     "topic": 21,
@@ -222502,46 +222505,46 @@
     "chapterTitle": "Chronic Obstructive Pulmonary Disease",
     "sourceType": "Hazzard practice",
     "sourceChecked": {
-      "release": "v369",
-      "route": "round5-audit",
+      "release": "v670",
+      "route": "fix70c-source-review",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed.",
-      "locator": "pp. 1240–1241, Physiologic Impairments; p. 1245, Table 81-6",
+      "locator": "pp. 1240–1241, Table 81-6",
       "outcome": "VERIFIED",
-      "changedAt": "2026-11-30T07:00:00+00:00"
+      "changedAt": "2026-12-12T23:22:24+02:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Reduced lung volumes.** Reduced total lung capacity and residual volume characterize restrictive lung disease, not COPD. Chronic obstructive pulmonary disease instead elevates residual volume, functional residual capacity, and total lung capacity."
+          "body": ". Reduced lung volumes.** COPD raises total lung capacity and residual volume rather than reducing them."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Obstruction, air trapping, hyperinflation.** Airflow obstruction with air trapping and hyperinflation exists at baseline in advanced COPD (pp. 1240–1241)."
+          "body": ". Obstruction, trapping, hyperinflation.** These are the core physiologic impairments of COPD."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Increased elastic recoil.** Emphysema destroys alveolar walls and reduces lung elastic recoil rather than stiffening them."
+          "body": ". Increased elastic recoil.** Emphysema decreases the elastic recoil of the lung."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Isolated large-airway narrowing.** Major airflow limitation in COPD occurs in small airways under 2 mm wide."
+          "body": ". Large airways only.** The major site of obstruction is the small airways under 2 mm in diameter."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Airflow obstruction, air trapping, and lung hyperinflation are the core physiologic impairments of COPD.** Small-airway remodeling and alveolar destruction reduce elastic recoil and elevate residual volume and total lung capacity. Tachypnea from rib-fracture pain worsens dynamic hyperinflation atop baseline impairments.\n"
+        "text": "**COPD's physiologic impairments are airflow obstruction, air trapping and hyperinflation, with abnormal gas exchange.** Obstruction arises mainly in inflamed, remodeled small airways under 2 mm and from emphysema's loss of elastic recoil; anything that raises the respiratory rate, such as pain, worsens dynamic hyperinflation.\n"
       },
       {
         "options": [
@@ -222564,7 +222567,7 @@
         ]
       },
       {
-        "text": "\nReference · Hazzard 8e, pp. 1240–1241, 1245, Table 81-6. Harrison 22e, pp. 2205–2206."
+        "text": "\nReference · Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 81, pp. 1240–1241, Table 81-6"
       }
     ],
     "content_changed": true
@@ -259943,7 +259946,7 @@
     "id": "mcq-df5d41f539edd7a15b86fb89",
     "sourceIndex": 4813,
     "kind": "practice",
-    "q": "An older patient with COPD needs long-term inhaled corticosteroids. Which approach to bone risk follows the discussion in Hazzard?",
+    "q": "An older patient with COPD needs long-term inhaled corticosteroids. Which approach to his bone health is appropriate?",
     "o": [
       "Evaluate for osteoporosis prevention because long-term ICS lowers bone mineral density",
       "Reserve osteoporosis prevention for oral steroids because liver metabolism clears ICS",
@@ -259955,7 +259958,7 @@
       0
     ],
     "t": "Hazzard",
-    "explanation": "**Consider osteoporosis prevention with long-term inhaled corticosteroids because they reduce bone mineral density.** Doses above 1000 mcg/day of fluticasone or equivalent accelerate bone loss and raise fracture risk. Systemic exposure depends on dose and duration, and cataracts with bone loss increase injurious fall risk.\n\n**A. Assess for osteoporosis prevention.** Long-term inhaled corticosteroids reduce bone mineral density and merit osteoporosis prevention assessment (p. 1253).\n**B. Reserve prevention for oral steroids.** First-pass liver metabolism clears most swallowed drug, not all systemic steroid exposure.\n**C. Focus only on inhaler technique.** Systemic inhaled corticosteroid toxicity depends directly on both dose and treatment duration.\n**D. Rely on mouth rinsing.** Mouth rinsing and gargling reduce local dysphonia and candidiasis, not systemic bone loss.\n\nReference · Hazzard 8e, pp. 1251, 1253, Table 81-10. Harrison 22e, p. 2256.",
+    "explanation": "**Long-term inhaled corticosteroids call for osteoporosis prevention.** Inhaled steroids are associated with decreased bone mineral density, doses above 1000 mcg/day of fluticasone or equivalent with accelerated bone loss and fracture, and their adverse effects are dose- and duration-dependent.\n\n**A. Consider osteoporosis prevention.** Osteoporosis prevention therapy should be considered for any patient receiving long-term inhaled steroids.\n**B. Only oral steroids matter.** Swallowed drug undergoes first-pass metabolism, but what is not inactivated is available systemically.\n**C. Technique only.** Adverse effects depend on dose and duration, not on technique alone.\n**D. Mouth rinsing.** Rinsing reduces local effects such as dysphonia and candidiasis, not systemic bone loss.\n\nReference · Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 81, p. 1253",
     "ref": "Hazzard 8e Ch 81 - p1253",
     "images": [],
     "topic": 21,
@@ -259966,46 +259969,46 @@
     "source": "drill",
     "drillNumber": 6,
     "sourceChecked": {
-      "release": "v369",
-      "route": "round5-audit",
+      "release": "v670",
+      "route": "fix70c-source-review",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed.",
-      "locator": "p. 1253, Inhaled Corticosteroids; p. 1251, Table 81-10",
+      "locator": "p. 1253",
       "outcome": "VERIFIED",
-      "changedAt": "2026-11-30T07:00:00+00:00"
+      "changedAt": "2026-12-12T23:22:24+02:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Assess for osteoporosis prevention.** Long-term inhaled corticosteroids reduce bone mineral density and merit osteoporosis prevention assessment (p. 1253)."
+          "body": ". Consider osteoporosis prevention.** Osteoporosis prevention therapy should be considered for any patient receiving long-term inhaled steroids."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Reserve prevention for oral steroids.** First-pass liver metabolism clears most swallowed drug, not all systemic steroid exposure."
+          "body": ". Only oral steroids matter.** Swallowed drug undergoes first-pass metabolism, but what is not inactivated is available systemically."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Focus only on inhaler technique.** Systemic inhaled corticosteroid toxicity depends directly on both dose and treatment duration."
+          "body": ". Technique only.** Adverse effects depend on dose and duration, not on technique alone."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Rely on mouth rinsing.** Mouth rinsing and gargling reduce local dysphonia and candidiasis, not systemic bone loss."
+          "body": ". Mouth rinsing.** Rinsing reduces local effects such as dysphonia and candidiasis, not systemic bone loss."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Consider osteoporosis prevention with long-term inhaled corticosteroids because they reduce bone mineral density.** Doses above 1000 mcg/day of fluticasone or equivalent accelerate bone loss and raise fracture risk. Systemic exposure depends on dose and duration, and cataracts with bone loss increase injurious fall risk.\n"
+        "text": "**Long-term inhaled corticosteroids call for osteoporosis prevention.** Inhaled steroids are associated with decreased bone mineral density, doses above 1000 mcg/day of fluticasone or equivalent with accelerated bone loss and fracture, and their adverse effects are dose- and duration-dependent.\n"
       },
       {
         "options": [
@@ -260028,7 +260031,7 @@
         ]
       },
       {
-        "text": "\nReference · Hazzard 8e, pp. 1251, 1253, Table 81-10. Harrison 22e, p. 2256."
+        "text": "\nReference · Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 81, p. 1253"
       }
     ],
     "content_changed": true
@@ -260037,7 +260040,7 @@
     "id": "mcq-2dc86b5f6cb8f95632dda5a4",
     "sourceIndex": 4814,
     "kind": "practice",
-    "q": "Optimal timing of palliative-care referral in COPD is difficult to predict. Which degree of airflow obstruction does Hazzard describe as very severe and able to help identify patients at risk for uncontrolled symptoms from advanced COPD?",
+    "q": "The best time to refer a person with COPD to palliative care is hard to predict. Which degree of airflow obstruction, called very severe, helps identify patients at risk of uncontrolled symptoms from advanced COPD?",
     "o": [
       "FEV1 < 50% predicted",
       "FEV1 < 25% predicted",
@@ -260049,7 +260052,7 @@
       2
     ],
     "t": "Hazzard",
-    "explanation": "**Very severe airflow obstruction (FEV1 below 30% predicted) helps identify patients needing palliative care.** Spirometry alone cannot time referral because symptom burden and disease trajectory vary widely. Hypoxemia, hypercarbia, weight loss, frequent hospitalizations, declining function, and an expected 1-year mortality signal unmet palliative needs.\n\n**A. FEV1 below 50% predicted.** An FEV1 below 50% defines severe rather than very severe airflow obstruction.\n**B. FEV1 below 25% predicted.** An FEV1 below 25% predicted forms part of lung-transplant referral criteria. Transplant evaluation also considers diffusing capacity below 25%, pulmonary hypertension, hypercarbia, or hypoxemia.\n**C. FEV1 below 30% predicted.** An FEV1 below 30% predicted defines very severe airflow obstruction (p. 1262). Very severe obstruction flags higher risk for uncontrolled symptoms and prompts palliative-care consideration.\n**D. FEV1 below 20% predicted.** An FEV1 below 20% predicted marks high surgical risk during lung volume reduction. Combining FEV1 below 20% with homogeneous emphysema or low diffusing capacity predicts poor surgical outcomes.\n\nReference · Hazzard 8e, pp. 1244, 1254, 1258, 1262, Table 81-5. Harrison 22e, pp. 2255, 2258. Key note: Table 81-5 (p. 1244) stages GOLD in three bands, with “severe” below 50% and no very severe band below 30%, which p. 1262 uses; p. 1258 words the surgical high-risk rule as FEV1 or DLCO “less than 20% of predicted and homogeneous distribution”, while Harrison 22e (p. 2258) gives FEV1 below 20% with either homogeneous emphysema or DLCO below 20%.",
+    "explanation": "**Very severe airway obstruction, FEV1 below 30% predicted, helps identify patients at risk of uncontrolled symptoms.** FEV1 alone is not sufficient: hypoxemia or hypercarbia, weight loss, frequent health care use and declining function also point to palliative needs.\n\n**A. FEV1 below 50%.** Below 50% predicted is severe obstruction in the staging table, not very severe.\n**B. FEV1 below 25%.** FEV1 and DLCO below 25% predicted are among the lung transplant referral criteria.\n**C. FEV1 below 30%.** FEV1 below 30% predicted defines very severe obstruction.\n**D. FEV1 below 20%.** FEV1 or DLCO below 20% with homogeneous emphysema predicts higher mortality after lung volume reduction surgery.\n\nReference · Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 81, pp. 1244, 1258, 1262",
     "ref": "Hazzard 8e Ch 81 - p1262",
     "images": [],
     "topic": 21,
@@ -260064,34 +260067,34 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". FEV1 below 50% predicted.** An FEV1 below 50% defines severe rather than very severe airflow obstruction."
+          "body": ". FEV1 below 50%.** Below 50% predicted is severe obstruction in the staging table, not very severe."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". FEV1 below 25% predicted.** An FEV1 below 25% predicted forms part of lung-transplant referral criteria. Transplant evaluation also considers diffusing capacity below 25%, pulmonary hypertension, hypercarbia, or hypoxemia."
+          "body": ". FEV1 below 25%.** FEV1 and DLCO below 25% predicted are among the lung transplant referral criteria."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". FEV1 below 30% predicted.** An FEV1 below 30% predicted defines very severe airflow obstruction (p. 1262). Very severe obstruction flags higher risk for uncontrolled symptoms and prompts palliative-care consideration."
+          "body": ". FEV1 below 30%.** FEV1 below 30% predicted defines very severe obstruction."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". FEV1 below 20% predicted.** An FEV1 below 20% predicted marks high surgical risk during lung volume reduction. Combining FEV1 below 20% with homogeneous emphysema or low diffusing capacity predicts poor surgical outcomes."
+          "body": ". FEV1 below 20%.** FEV1 or DLCO below 20% with homogeneous emphysema predicts higher mortality after lung volume reduction surgery."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Very severe airflow obstruction (FEV1 below 30% predicted) helps identify patients needing palliative care.** Spirometry alone cannot time referral because symptom burden and disease trajectory vary widely. Hypoxemia, hypercarbia, weight loss, frequent hospitalizations, declining function, and an expected 1-year mortality signal unmet palliative needs.\n"
+        "text": "**Very severe airway obstruction, FEV1 below 30% predicted, helps identify patients at risk of uncontrolled symptoms.** FEV1 alone is not sufficient: hypoxemia or hypercarbia, weight loss, frequent health care use and declining function also point to palliative needs.\n"
       },
       {
         "options": [
@@ -260114,16 +260117,16 @@
         ]
       },
       {
-        "text": "\nReference · Hazzard 8e, pp. 1244, 1254, 1258, 1262, Table 81-5. Harrison 22e, pp. 2255, 2258. Key note: Table 81-5 (p. 1244) stages GOLD in three bands, with “severe” below 50% and no very severe band below 30%, which p. 1262 uses; p. 1258 words the surgical high-risk rule as FEV1 or DLCO “less than 20% of predicted and homogeneous distribution”, while Harrison 22e (p. 2258) gives FEV1 below 20% with either homogeneous emphysema or DLCO below 20%."
+        "text": "\nReference · Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 81, pp. 1244, 1258, 1262"
       }
     ],
     "sourceChecked": {
-      "release": "v369",
-      "route": "round5-audit",
+      "release": "v670",
+      "route": "fix70c-source-review",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed.",
-      "locator": "p. 1262, Palliative Care; p. 1258, Surgical therapies",
+      "locator": "pp. 1258, 1262",
       "outcome": "VERIFIED",
-      "changedAt": "2026-11-30T07:00:00+00:00"
+      "changedAt": "2026-12-12T23:22:24+02:00"
     },
     "content_changed": true
   },
