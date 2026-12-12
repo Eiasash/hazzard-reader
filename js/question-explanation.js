@@ -243,7 +243,7 @@ window.HazzardCreateQuestionExplanation=({isProseRange, proseWalker, questionScr
       }
       // A bare label already printed inside another source line is not a source of its own.
       const words=text=>' '+citationKey(text).replace(/[^\p{L}\p{N}.]+/gu,' ').trim()+' ';
-      if(!href&&words([...fold.querySelectorAll('p')].map(p=>p.textContent).join('\n')).includes(words(entry.label)))continue;
+      if(!href&&words([...fold.querySelectorAll('p')].filter(p=>!p.closest('[hidden]')).map(p=>p.textContent).join('\n')).includes(words(entry.label)))continue;
       const row=document.createElement('p');row.dir='auto';
       const existing=book&&books.get(book);
       if(existing){
