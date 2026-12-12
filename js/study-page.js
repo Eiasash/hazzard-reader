@@ -867,9 +867,12 @@ window.HazzardStudyPage = (() => {
           const m=(a.getAttribute('href')||'').match(/#p(\d+)\b/);
           if(m&&Number(m[1])===p)return true;
         }
-        for(const pm of el.textContent.matchAll(/\b(?:pp?\.?\s*|p(?=\d))(\d{1,4})(?:\s*[–-]\s*(\d{1,4}))?/gi)){
-          const a=Number(pm[1]),b=pm[2]?Number(pm[2]):a;
-          if(a<=p&&p<=b)return true;
+        // "p. 12", "pp. 12–14", "Page 12" and lists such as "p. 194, 197–200" (generate_startup_data.py reads the same).
+        for(const pm of el.textContent.matchAll(/\b(?:pages?\s+|pp?\.?\s*)(?=\d)([\d\s,–-]+)/gi)){
+          for(const seg of pm[1].split(',')){
+            const ds=[...seg.matchAll(/\d+/g)].map(x=>Number(x[0]));
+            if(ds.length&&ds[0]<=p&&p<=(ds.length>1?ds[1]:ds[0]))return true;
+          }
         }
         return false;
       };
@@ -889,13 +892,14 @@ window.HazzardStudyPage = (() => {
           if(li&&aid.contains(li))return li;
           return resolveMemoryAid(aid,studyP);
         }
-        return el.closest('li,p,details.study-self-check,.study-question-row')||el;
+        // A book table or figure, a flow diagram or a table row holds its page cite in a caption or Source cell the layout hides.
+        return el.closest('li,p,tr,figure,details.study-self-check,.study-question-row')||el;
       };
-      // Every match in priority order; the first one the open view shows wins (a Revision-only memory hook is hidden on
-      // the full Summary, so landing there would leave the reader at the top), else the first match. "Test yourself"
-      // only links back to questions, so it is never a target: a passage naming the question, then a passage citing its
-      // page, then a bare Sources line or page link citing the page, then a section's Asked chip listing the question
-      // (generate_startup_data.py's studyPassages agree, so a question with none of these gets no link).
+      // Every match in priority order; the first one the open view shows wins: a passage (text, table row, book figure or
+      // diagram) naming the question, then one citing its page, then a section's Asked chip listing the question. Only
+      // teaching text is a target: never
+      // Test yourself, a bare Sources line or page link, a match the open view hides (a Revision-only memory hook) or a
+      // neighbour of one; with none, none (generate_startup_data.py's studyPassages agree, so such a question gets no link).
       const found=[],askedIn=[];
       if(studyQ){
         const matchesQ=el=>{
@@ -927,27 +931,18 @@ window.HazzardStudyPage = (() => {
           const m=(link.getAttribute('href')||'').match(/#p(\d+)\b/);
           if(m&&Number(m[1])===studyP)byPage.push(wrap(link));
         }
-        for(const block of copy.querySelectorAll('li,p,.memory-aid')){
+        for(const block of copy.querySelectorAll('li,p,tr,figure,pre:has(>code:is(.language-flow,.language-chart)),.memory-aid')){
           if(block.closest(skip)||block.matches('.memory-aid-source')||block.querySelector('li,p'))continue;
           if(itemMentionsPage(block,studyP))byPage.push(wrap(block));
         }
-        const bare=el=>!!el?.closest('.section-sources,.reading-source-former,.reading-sources,.reading-section-footer,.reading-page-choice');
-        found.push(...byPage.filter(el=>!bare(el)),...byPage.filter(bare));
+        found.push(...byPage.filter(el=>!el?.closest('.section-sources,.reading-source-former,.reading-sources,.reading-section-footer,.reading-page-choice')));
       }
       found.push(...askedIn);
       const mode=copy.dataset.summaryMode,hiddenHere=mode==='quick'?'[data-reading-full-only]':mode==='full'?'[data-reading-quick-only]':null;
-      // A match the reader can be shown (on screen, or inside a fold that reveal opens) wins over one moved into a hidden former line.
+      // Shown: on screen, or inside a fold that reveal opens.
       const here=el=>el&&!(hiddenHere&&el.closest(hiddenHere));
       const shown=el=>!el.closest('.reading-source-former,.reading-page-choice')&&(el.getClientRects().length||el.closest('details'));
-      const best=found.find(el=>here(el)&&shown(el));
-      if(best)return best;
-      // Only hidden matches (a Sources line the layout moved into its section's footer, a page chooser): land on the
-      // nearest passage above it that the reader can be shown, in the same section, never the Summary's top.
-      const hidden=found.find(here)||found[0];
-      for(let n=hidden;n&&n!==copy;n=n.parentElement){
-        for(let s=n.previousElementSibling;s;s=s.previousElementSibling)if(here(s)&&shown(s)&&!s.matches('h1,.study-test,[data-reader-metadata]'))return s;
-      }
-      return hidden||null;
+      return found.find(el=>here(el)&&shown(el))||null;
     }
     return {mount, applyTopicOrder, reveal, indexBookObjects, structured, hasNumbers, israelHeading, prepareWording, needsPriorWording, decorateAbbreviations, hideAbbrTip, linkifyCitations, findStudyTarget};
   })();

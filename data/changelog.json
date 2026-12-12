@@ -2,6 +2,13 @@
   "schema": 1,
   "releases": [
     {
+      "version": "v653",
+      "date": "2026-12-12",
+      "changes": [
+        "Chapter summary shows only when it opens teaching text: no link to a bare Sources line, a Revision-only memory hook or the passage beside it."
+      ]
+    },
+    {
       "version": "v652",
       "date": "2026-12-12",
       "changes": [
