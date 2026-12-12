@@ -17349,7 +17349,7 @@
     "id": "mcq-19128471fccacb87ec9849ba",
     "sourceIndex": 219,
     "kind": "practice",
-    "q": "An overweight woman with knee osteoarthritis asks for a structured weight-management plan. Which goal and approach best matches Hazzard's recommendations?",
+    "q": "An overweight woman with knee osteoarthritis asks for a structured weight-management plan. Which goal and approach is most appropriate?",
     "o": [
       "Lose >5% body weight within 4 weeks through gradual dietary change and aerobic exercise",
       "Lose >5% body weight within 20 weeks through steady dietary habits and physical activity",
@@ -17361,7 +17361,7 @@
       1
     ],
     "t": "Hazzard",
-    "explanation": "**Structured knee osteoarthritis weight loss targets over 5% body weight within 20 weeks.** Weight loss reduces knee pain, stiffness, and disability when built on steady eating and physical activity habits. Greater weight loss yields larger gains, while rapid fad dieting leads to regain.\n\n**A. Over 5% within 4 weeks.** Losing over 5% body weight in 4 weeks is overly rapid and causes regain.\n**B. Over 5% within 20 weeks.** Losing over 5% within 20 weeks via steady habits matches the recommended weight program (pp. 784, 786–787).\n**C. Over 15% with heat therapy.** A 15% initial target is unrealistic, and heat therapy does not produce weight loss.\n**D. Over 10% via rapid diet.** Rapid dieting causes short-term weight loss that patients usually regain over time. Although greater loss helps knee osteoarthritis, steady habits over 20 weeks are required.\n\nTrap: Losing over 5% in 4 weeks causes regain rather than lasting weight loss.",
+    "explanation": "**All guidelines recommend weight loss for overweight and obese people with hip or knee OA; a realistic goal is more than 5% of body weight over a 20-week period through steady healthy eating and physical activity.** Fad diets bring short-term loss and later regain.\n\n**A. 5% in 4 weeks.** Rapid loss tends to be regained.\n**B. 5% in 20 weeks.** This is the realistic goal.\n**C. 15% with heat therapy.** Heat is not a weight-loss method, and the target is unrealistic.\n**D. 10% in 8 weeks with rapid diet.** Rapid dieting leads to regain.\n\nReference · Hazzard 8e, p. 786.",
     "ref": "Hazzard Ch 52 — OSTEOARTHRITIS",
     "images": [],
     "topic": 16,
@@ -17370,46 +17370,46 @@
     "chapterTitle": "Osteoarthritis",
     "sourceType": "Hazzard practice",
     "sourceChecked": {
-      "release": "v369",
-      "route": "round5-audit",
+      "release": "v670",
+      "route": "source-review",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed.",
-      "locator": "pp. 784, 786–787",
+      "locator": "p. 786",
       "outcome": "VERIFIED",
-      "changedAt": "2026-11-30T07:00:00+00:00"
+      "changedAt": "2026-12-12T22:57:38+02:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Over 5% within 4 weeks.** Losing over 5% body weight in 4 weeks is overly rapid and causes regain."
+          "body": ". 5% in 4 weeks.** Rapid loss tends to be regained."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Over 5% within 20 weeks.** Losing over 5% within 20 weeks via steady habits matches the recommended weight program (pp. 784, 786–787)."
+          "body": ". 5% in 20 weeks.** This is the realistic goal."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Over 15% with heat therapy.** A 15% initial target is unrealistic, and heat therapy does not produce weight loss."
+          "body": ". 15% with heat therapy.** Heat is not a weight-loss method, and the target is unrealistic."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Over 10% via rapid diet.** Rapid dieting causes short-term weight loss that patients usually regain over time. Although greater loss helps knee osteoarthritis, steady habits over 20 weeks are required."
+          "body": ". 10% in 8 weeks with rapid diet.** Rapid dieting leads to regain."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Structured knee osteoarthritis weight loss targets over 5% body weight within 20 weeks.** Weight loss reduces knee pain, stiffness, and disability when built on steady eating and physical activity habits. Greater weight loss yields larger gains, while rapid fad dieting leads to regain.\n"
+        "text": "**All guidelines recommend weight loss for overweight and obese people with hip or knee OA; a realistic goal is more than 5% of body weight over a 20-week period through steady healthy eating and physical activity.** Fad diets bring short-term loss and later regain.\n"
       },
       {
         "options": [
@@ -17432,7 +17432,7 @@
         ]
       },
       {
-        "text": "\nTrap: Losing over 5% in 4 weeks causes regain rather than lasting weight loss."
+        "text": "\nReference · Hazzard 8e, p. 786."
       }
     ],
     "content_changed": true
@@ -26717,7 +26717,7 @@
       0
     ],
     "t": "Hazzard",
-    "explanation": "**Topical NSAIDs such as diclofenac gel are first-line drug therapy for knee osteoarthritis.** Topical diclofenac achieves roughly one-tenth the plasma concentration of oral NSAIDs, reducing systemic toxicity. Oral NSAIDs follow topical failure, while tramadol and glucosamine are avoided initially.\n\n**A. Topical diclofenac to knees.** Topical diclofenac gel is strongly recommended as initial drug therapy for knee osteoarthritis (p.787).\n**B. Full-dose oral ibuprofen.** Oral NSAIDs are second-line after topical therapy fails in knee osteoarthritis. Oral NSAIDs also start at the lowest effective dose rather than full anti-inflammatory dosing.\n**C. Initial oral tramadol.** Tramadol is reserved for patients with NSAID contraindications or refractory severe osteoarthritis pain.\n**D. Glucosamine and chondroitin.** Low-bias clinical trials show glucosamine and chondroitin offer no benefit over placebo.\n\nTrap: Starting full-dose oral ibuprofen skips first-line topical therapy and ignores low-dose oral initiation.",
+    "explanation": "**Topical NSAIDs such as diclofenac gel are recommended as first-line pharmacologic therapy for hand and knee OA before oral NSAIDs, because of their favorable safety profile.** Oral NSAIDs start at the lowest dose; tramadol is reserved for contraindications to NSAIDs; glucosamine and chondroitin are not recommended.\n\n**A. Topical diclofenac.** First-line for knee OA.\n**B. Full-dose ibuprofen.** Oral NSAIDs come after topical ones and start at the lowest dose.\n**C. Tramadol.** It is for patients who cannot take NSAIDs.\n**D. Glucosamine and chondroitin.** Guidelines recommend against them.\n\nReference · Hazzard 8e, pp. 787–788.",
     "ref": "Hazzard 8e (marked) · p.787",
     "images": [],
     "topic": 16,
@@ -26727,46 +26727,46 @@
     "sourceType": "Hazzard practice",
     "label": "Source: Hazzard 8e (marked) · p.787",
     "sourceChecked": {
-      "release": "v369",
-      "route": "round5-audit",
+      "release": "v670",
+      "route": "source-review",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed.",
       "locator": "pp. 787–788",
       "outcome": "VERIFIED",
-      "changedAt": "2026-11-30T07:00:00+00:00"
+      "changedAt": "2026-12-12T22:57:38+02:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Topical diclofenac to knees.** Topical diclofenac gel is strongly recommended as initial drug therapy for knee osteoarthritis (p.787)."
+          "body": ". Topical diclofenac.** First-line for knee OA."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Full-dose oral ibuprofen.** Oral NSAIDs are second-line after topical therapy fails in knee osteoarthritis. Oral NSAIDs also start at the lowest effective dose rather than full anti-inflammatory dosing."
+          "body": ". Full-dose ibuprofen.** Oral NSAIDs come after topical ones and start at the lowest dose."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Initial oral tramadol.** Tramadol is reserved for patients with NSAID contraindications or refractory severe osteoarthritis pain."
+          "body": ". Tramadol.** It is for patients who cannot take NSAIDs."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Glucosamine and chondroitin.** Low-bias clinical trials show glucosamine and chondroitin offer no benefit over placebo."
+          "body": ". Glucosamine and chondroitin.** Guidelines recommend against them."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Topical NSAIDs such as diclofenac gel are first-line drug therapy for knee osteoarthritis.** Topical diclofenac achieves roughly one-tenth the plasma concentration of oral NSAIDs, reducing systemic toxicity. Oral NSAIDs follow topical failure, while tramadol and glucosamine are avoided initially.\n"
+        "text": "**Topical NSAIDs such as diclofenac gel are recommended as first-line pharmacologic therapy for hand and knee OA before oral NSAIDs, because of their favorable safety profile.** Oral NSAIDs start at the lowest dose; tramadol is reserved for contraindications to NSAIDs; glucosamine and chondroitin are not recommended.\n"
       },
       {
         "options": [
@@ -26789,7 +26789,7 @@
         ]
       },
       {
-        "text": "\nTrap: Starting full-dose oral ibuprofen skips first-line topical therapy and ignores low-dose oral initiation."
+        "text": "\nReference · Hazzard 8e, pp. 787–788."
       }
     ],
     "content_changed": true
@@ -26798,7 +26798,7 @@
     "id": "mcq-9045174da3177fda13606848",
     "sourceIndex": 436,
     "kind": "practice",
-    "q": "An 82-year-old man with symptomatic osteoarthritis of several finger joints requests initial pharmacologic therapy. He has no drug allergies or comorbidities limiting medication choice. Which agent does Hazzard recommend first-line?",
+    "q": "An 82-year-old man with symptomatic osteoarthritis of several finger joints requests initial pharmacologic therapy. He has no drug allergies or comorbidities limiting medication choice. Which agent is recommended first-line?",
     "o": [
       "Oral ibuprofen as initial systemic anti-inflammatory therapy",
       "Topical diclofenac sodium gel applied to the affected joints",
@@ -26810,7 +26810,7 @@
       1
     ],
     "t": "Hazzard",
-    "explanation": "**Topical NSAIDs such as diclofenac gel are first-line drug therapy for hand osteoarthritis.** Finger joints lie directly beneath the skin, allowing local anti-inflammatory relief with low systemic absorption. Oral NSAIDs are reserved for failed topical treatment or widespread polyarticular pain.\n\n**A. Oral ibuprofen first-line.** Oral ibuprofen carries higher gastrointestinal, renal, and cardiovascular risk in an 82-year-old patient.\n**B. Topical diclofenac sodium gel.** Topical diclofenac gel is strongly recommended before oral NSAIDs for hand osteoarthritis (pp. 786–788).\n**C. Topical capsaicin for fingers.** Topical capsaicin is conditionally recommended against for hand osteoarthritis due to uncertain benefit.\n**D. Oral glucosamine sulfate.** Glucosamine shows no benefit over placebo in low-bias osteoarthritis trials. Guidelines strongly recommend against glucosamine for hand, knee, and hip osteoarthritis.\n\nReference · Hazzard 8e, pp. 785–788, Figures 52-4 and 52-5. Harrison 22e, p. 2955. ACR/Arthritis Foundation osteoarthritis guideline, 2019.",
+    "explanation": "**Topical NSAIDs (diclofenac sodium gel) are first-line pharmacologic therapy for hand and knee OA before oral NSAIDs; they have a high safety margin.** Topical capsaicin has not shown clear efficacy in hand OA, and glucosamine is not recommended.\n\n**A. Oral ibuprofen.** Oral NSAIDs come after topical NSAIDs.\n**B. Topical diclofenac.** First-line for hand OA.\n**C. Topical capsaicin.** Efficacy in hand OA is not well demonstrated, and eye contamination is a risk.\n**D. Glucosamine.** Not recommended and not disease modifying.\n\nReference · Hazzard 8e, pp. 786–788, Figure 52-5.",
     "ref": "Hazzard Ch 52 — OSTEOARTHRITIS",
     "images": [],
     "topic": 16,
@@ -26819,46 +26819,46 @@
     "chapterTitle": "Osteoarthritis",
     "sourceType": "Hazzard practice",
     "sourceChecked": {
-      "release": "v369",
-      "route": "round5-audit",
+      "release": "v670",
+      "route": "source-review",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed.",
-      "locator": "pp. 786–788",
+      "locator": "pp. 787–788",
       "outcome": "VERIFIED",
-      "changedAt": "2026-11-30T07:00:00+00:00"
+      "changedAt": "2026-12-12T22:57:38+02:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Oral ibuprofen first-line.** Oral ibuprofen carries higher gastrointestinal, renal, and cardiovascular risk in an 82-year-old patient."
+          "body": ". Oral ibuprofen.** Oral NSAIDs come after topical NSAIDs."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Topical diclofenac sodium gel.** Topical diclofenac gel is strongly recommended before oral NSAIDs for hand osteoarthritis (pp. 786–788)."
+          "body": ". Topical diclofenac.** First-line for hand OA."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Topical capsaicin for fingers.** Topical capsaicin is conditionally recommended against for hand osteoarthritis due to uncertain benefit."
+          "body": ". Topical capsaicin.** Efficacy in hand OA is not well demonstrated, and eye contamination is a risk."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Oral glucosamine sulfate.** Glucosamine shows no benefit over placebo in low-bias osteoarthritis trials. Guidelines strongly recommend against glucosamine for hand, knee, and hip osteoarthritis."
+          "body": ". Glucosamine.** Not recommended and not disease modifying."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Topical NSAIDs such as diclofenac gel are first-line drug therapy for hand osteoarthritis.** Finger joints lie directly beneath the skin, allowing local anti-inflammatory relief with low systemic absorption. Oral NSAIDs are reserved for failed topical treatment or widespread polyarticular pain.\n"
+        "text": "**Topical NSAIDs (diclofenac sodium gel) are first-line pharmacologic therapy for hand and knee OA before oral NSAIDs; they have a high safety margin.** Topical capsaicin has not shown clear efficacy in hand OA, and glucosamine is not recommended.\n"
       },
       {
         "options": [
@@ -26881,7 +26881,7 @@
         ]
       },
       {
-        "text": "\nReference · Hazzard 8e, pp. 785–788, Figures 52-4 and 52-5. Harrison 22e, p. 2955. ACR/Arthritis Foundation osteoarthritis guideline, 2019."
+        "text": "\nReference · Hazzard 8e, pp. 786–788, Figure 52-5."
       }
     ],
     "content_changed": true
@@ -37387,7 +37387,7 @@
     "id": "mcq-22f8c245f3b416b238fa20f9",
     "sourceIndex": 551,
     "kind": "practice",
-    "q": "An older patient has symptomatic osteoarthritis confined to one knee and has not yet tried pharmacologic treatment. There are no drug allergies or comorbidities restricting analgesic choice. Which initial drug treatment does Hazzard recommend?",
+    "q": "An older patient has symptomatic osteoarthritis confined to one knee and has not yet tried pharmacologic treatment. There are no drug allergies or comorbidities restricting analgesic choice. Which initial drug treatment is most appropriate?",
     "o": [
       "Diclofenac gel applied locally to the knee",
       "Celecoxib tablets at a standard oral dose",
@@ -37399,7 +37399,7 @@
       0
     ],
     "t": "Hazzard",
-    "explanation": "**When osteoarthritis pain is confined to a superficial joint, local treatment can limit systemic drug exposure.** The number and location of painful joints guide drug selection.\n\n**A. Topical diclofenac.** For one symptomatic knee, try a topical nonsteroidal anti-inflammatory drug before oral treatment. Plasma levels are roughly one tenth of those after an equivalent oral dose, reducing systemic and gastrointestinal toxicity.\n**B. Oral celecoxib tablets.** Oral celecoxib carries systemic cardiovascular and renal risks despite lower gastric toxicity.\n**C. Oral tramadol.** Reserve it for selected patients who cannot take anti-inflammatory drugs or have insufficient relief despite other measures. Dizziness and sedation increase fall risk.\n**D. Intra-articular triamcinolone.** Injection can provide temporary relief if pain persists despite pharmacologic treatment. This patient has yet to try a topical agent.\n\nReference · Hazzard 8e, pp. 785, 787–789, Figure 52-4. Harrison 22e, p. 2955. American College of Rheumatology, 2026 OA guideline update summary, pp. 2–3.",
+    "explanation": "**Topical NSAIDs are first-line pharmacologic therapy for knee OA, especially with one or few joints involved; systemic therapy is preferred when many joints are affected.** Intra-articular steroids suit joints that stay painful despite oral therapy.\n\n**A. Diclofenac gel.** The first-line drug for a single knee.\n**B. Celecoxib.** Oral therapy follows topical NSAIDs.\n**C. Tramadol.** It is for those who cannot take NSAIDs.\n**D. Triamcinolone injection.** Injection follows failure of oral therapy.\n\nReference · Hazzard 8e, pp. 787–789.",
     "ref": "Hazzard 8e · 787",
     "images": [],
     "topic": 16,
@@ -37408,12 +37408,12 @@
     "chapterTitle": "Osteoarthritis",
     "sourceType": "Hazzard practice",
     "sourceChecked": {
-      "release": "v369",
-      "route": "round5-audit",
+      "release": "v670",
+      "route": "source-review",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed.",
       "locator": "pp. 787–789",
       "outcome": "VERIFIED",
-      "changedAt": "2026-11-30T07:00:00+00:00"
+      "changedAt": "2026-12-12T22:57:38+02:00"
     },
     "label": "Source: Hazzard 8e · pp. 785, 787–789",
     "optionRationales": [
@@ -37421,34 +37421,34 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Topical diclofenac.** For one symptomatic knee, try a topical nonsteroidal anti-inflammatory drug before oral treatment. Plasma levels are roughly one tenth of those after an equivalent oral dose, reducing systemic and gastrointestinal toxicity."
+          "body": ". Diclofenac gel.** The first-line drug for a single knee."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Oral celecoxib tablets.** Oral celecoxib carries systemic cardiovascular and renal risks despite lower gastric toxicity."
+          "body": ". Celecoxib.** Oral therapy follows topical NSAIDs."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Oral tramadol.** Reserve it for selected patients who cannot take anti-inflammatory drugs or have insufficient relief despite other measures. Dizziness and sedation increase fall risk."
+          "body": ". Tramadol.** It is for those who cannot take NSAIDs."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Intra-articular triamcinolone.** Injection can provide temporary relief if pain persists despite pharmacologic treatment. This patient has yet to try a topical agent."
+          "body": ". Triamcinolone injection.** Injection follows failure of oral therapy."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**When osteoarthritis pain is confined to a superficial joint, local treatment can limit systemic drug exposure.** The number and location of painful joints guide drug selection.\n"
+        "text": "**Topical NSAIDs are first-line pharmacologic therapy for knee OA, especially with one or few joints involved; systemic therapy is preferred when many joints are affected.** Intra-articular steroids suit joints that stay painful despite oral therapy.\n"
       },
       {
         "options": [
@@ -37471,7 +37471,7 @@
         ]
       },
       {
-        "text": "\nReference · Hazzard 8e, pp. 785, 787–789, Figure 52-4. Harrison 22e, p. 2955. American College of Rheumatology, 2026 OA guideline update summary, pp. 2–3."
+        "text": "\nReference · Hazzard 8e, pp. 787–789."
       }
     ],
     "content_changed": true
@@ -37492,7 +37492,7 @@
       0
     ],
     "t": "AGS Beers 2023",
-    "explanation": "**Oral NSAIDs risk peptic ulcer bleeding, nephrotoxicity, and cardiovascular events in older adults.** Cyclooxygenase inhibition impairs gastric mucosal defense, renal perfusion, and sodium-water excretion. Clinicians avoid oral NSAIDs below a creatinine clearance of 30 mL/min and add gastroprotection if chronic use is unavoidable.\n\n**A. Ulcer bleeding, nephrotoxicity, cardiovascular events.** Older adults face high risks of gastrointestinal bleeding, acute kidney injury, and myocardial infarction (pp. 787–788).\n**B. Neuropathy, optic neuritis, pulmonary fibrosis.** Peripheral neuropathy, optic neuritis, and pulmonary fibrosis are not characteristic oral NSAID toxicities.\n**C. Marrow aplasia, hypoglycemia, thyroid disease.** Oral NSAIDs do not classically cause bone marrow aplasia, hypoglycemia, or thyroid dysfunction.\n**D. Parkinsonism, tardive dyskinesia, anticholinergic delirium.** Drug-induced parkinsonism, tardive dyskinesia, and anticholinergic delirium do not result from cyclooxygenase inhibition.\n\nReference · Hazzard 8e, pp. 787–788, 1173. Harrison 22e, p. 2955. AGS Beers Criteria 2023, Tables 2, 3 and 6.",
+    "explanation": "**Oral NSAIDs can cause peptic ulcers and bleeding (risk rises with age, steroids, anticoagulants and duration), nephrotoxicity (avoid with eGFR below 30) and cardiovascular events such as myocardial infarction and stroke.**\n\n**A. GI bleeding, kidney and heart.** These are the NSAID risks.\n**B. Neuropathy and fibrosis.** Not NSAID effects.\n**C. Marrow aplasia and hypoglycemia.** Not the NSAID concerns in OA.\n**D. Parkinsonism and delirium.** These are antipsychotic and anticholinergic effects.\n\nReference · Hazzard 8e, pp. 787–788.",
     "ref": "AGS Beers Criteria 2023 — Tables 2–3, pp 2062–2063, 2065 (IMA P005 required article 1)",
     "images": [],
     "topic": 16,
@@ -37503,46 +37503,46 @@
     "bookChapter": "articles",
     "suppliedArticle": true,
     "sourceChecked": {
-      "release": "v369",
-      "route": "round5-audit",
+      "release": "v670",
+      "route": "source-review",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed.",
       "locator": "pp. 787–788",
       "outcome": "VERIFIED",
-      "changedAt": "2026-11-30T07:00:00+00:00"
+      "changedAt": "2026-12-12T22:57:38+02:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Ulcer bleeding, nephrotoxicity, cardiovascular events.** Older adults face high risks of gastrointestinal bleeding, acute kidney injury, and myocardial infarction (pp. 787–788)."
+          "body": ". GI bleeding, kidney and heart.** These are the NSAID risks."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Neuropathy, optic neuritis, pulmonary fibrosis.** Peripheral neuropathy, optic neuritis, and pulmonary fibrosis are not characteristic oral NSAID toxicities."
+          "body": ". Neuropathy and fibrosis.** Not NSAID effects."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Marrow aplasia, hypoglycemia, thyroid disease.** Oral NSAIDs do not classically cause bone marrow aplasia, hypoglycemia, or thyroid dysfunction."
+          "body": ". Marrow aplasia and hypoglycemia.** Not the NSAID concerns in OA."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Parkinsonism, tardive dyskinesia, anticholinergic delirium.** Drug-induced parkinsonism, tardive dyskinesia, and anticholinergic delirium do not result from cyclooxygenase inhibition."
+          "body": ". Parkinsonism and delirium.** These are antipsychotic and anticholinergic effects."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Oral NSAIDs risk peptic ulcer bleeding, nephrotoxicity, and cardiovascular events in older adults.** Cyclooxygenase inhibition impairs gastric mucosal defense, renal perfusion, and sodium-water excretion. Clinicians avoid oral NSAIDs below a creatinine clearance of 30 mL/min and add gastroprotection if chronic use is unavoidable.\n"
+        "text": "**Oral NSAIDs can cause peptic ulcers and bleeding (risk rises with age, steroids, anticoagulants and duration), nephrotoxicity (avoid with eGFR below 30) and cardiovascular events such as myocardial infarction and stroke.**\n"
       },
       {
         "options": [
@@ -37565,7 +37565,7 @@
         ]
       },
       {
-        "text": "\nReference · Hazzard 8e, pp. 787–788, 1173. Harrison 22e, p. 2955. AGS Beers Criteria 2023, Tables 2, 3 and 6."
+        "text": "\nReference · Hazzard 8e, pp. 787–788."
       }
     ],
     "content_changed": true
@@ -37574,7 +37574,7 @@
     "id": "mcq-6d0c3476f213a8d66e51537c",
     "sourceIndex": 553,
     "kind": "practice",
-    "q": "After accounting for study bias, how does Hazzard summarize evidence for intra-articular hyaluronic acid injections in osteoarthritis?",
+    "q": "After accounting for study bias, how strong is the evidence for intra-articular hyaluronic acid injections in osteoarthritis?",
     "o": [
       "No clear symptomatic benefit once bias is addressed, especially at the hip",
       "No clear benefit at the knee, but consistent symptomatic relief at the hip",
@@ -37586,7 +37586,7 @@
       0
     ],
     "t": "Hazzard",
-    "explanation": "**Unbiased meta-analyses show no clear benefit from hyaluronic acid, especially in hip osteoarthritis.** Earlier positive reviews relied on trials with high risk of bias. Major osteoarthritis guidelines recommend against hyaluronic acid for hip osteoarthritis and most advise against knee injections.\n\n**A. No clear benefit, especially hip.** Restricting analysis to low-bias studies removes apparent benefit from hyaluronic acid injections (pp. 788–789). Evidence is weakest for hip osteoarthritis, where guidelines strongly recommend against injections.\n**B. Consistent hip osteoarthritis relief.** Hip osteoarthritis actually has the weakest support for hyaluronic acid injections. Guidelines strongly advise against hip viscosupplementation and restrict selective trials to the knee.\n**C. Consistent knee and hip relief.** Apparent consistent relief came solely from studies at high risk of bias. Low-bias trials demonstrate little efficacy for hyaluronic acid compared with placebo injections.\n**D. Proven cartilage preservation.** No intra-articular injection or drug has proven ability to prevent osteoarthritis cartilage loss.\n\nTrap: Viscosupplementation sounds restorative, yet unbiased trials show no clear osteoarthritis pain relief.",
+    "explanation": "**Recent meta-analyses found no clear benefit of intra-articular hyaluronic acid for OA symptoms after addressing bias, especially in hip OA; guidelines do not recommend it, though some patients may try it after all else fails.**\n\n**A. No clear benefit, especially hip.** This is the finding.\n**B. Hip relief.** The hip shows the least benefit.\n**C. Consistent relief.** No clear benefit was found.\n**D. Cartilage protection.** No structural protection was shown.\n\nReference · Hazzard 8e, p. 789.",
     "ref": "Hazzard Ch 52 — OSTEOARTHRITIS",
     "images": [],
     "topic": 16,
@@ -37595,46 +37595,46 @@
     "chapterTitle": "Osteoarthritis",
     "sourceType": "Hazzard practice",
     "sourceChecked": {
-      "release": "v369",
-      "route": "round5-audit",
+      "release": "v670",
+      "route": "source-review",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed.",
-      "locator": "pp. 788–789",
+      "locator": "p. 789",
       "outcome": "VERIFIED",
-      "changedAt": "2026-11-30T07:00:00+00:00"
+      "changedAt": "2026-12-12T22:57:38+02:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". No clear benefit, especially hip.** Restricting analysis to low-bias studies removes apparent benefit from hyaluronic acid injections (pp. 788–789). Evidence is weakest for hip osteoarthritis, where guidelines strongly recommend against injections."
+          "body": ". No clear benefit, especially hip.** This is the finding."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Consistent hip osteoarthritis relief.** Hip osteoarthritis actually has the weakest support for hyaluronic acid injections. Guidelines strongly advise against hip viscosupplementation and restrict selective trials to the knee."
+          "body": ". Hip relief.** The hip shows the least benefit."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Consistent knee and hip relief.** Apparent consistent relief came solely from studies at high risk of bias. Low-bias trials demonstrate little efficacy for hyaluronic acid compared with placebo injections."
+          "body": ". Consistent relief.** No clear benefit was found."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Proven cartilage preservation.** No intra-articular injection or drug has proven ability to prevent osteoarthritis cartilage loss."
+          "body": ". Cartilage protection.** No structural protection was shown."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Unbiased meta-analyses show no clear benefit from hyaluronic acid, especially in hip osteoarthritis.** Earlier positive reviews relied on trials with high risk of bias. Major osteoarthritis guidelines recommend against hyaluronic acid for hip osteoarthritis and most advise against knee injections.\n"
+        "text": "**Recent meta-analyses found no clear benefit of intra-articular hyaluronic acid for OA symptoms after addressing bias, especially in hip OA; guidelines do not recommend it, though some patients may try it after all else fails.**\n"
       },
       {
         "options": [
@@ -37657,7 +37657,7 @@
         ]
       },
       {
-        "text": "\nTrap: Viscosupplementation sounds restorative, yet unbiased trials show no clear osteoarthritis pain relief."
+        "text": "\nReference · Hazzard 8e, p. 789."
       }
     ],
     "content_changed": true
@@ -37678,7 +37678,7 @@
       0
     ],
     "t": "Hazzard",
-    "explanation": "**Total knee arthroplasty is indicated when severe pain and disability persist despite maximal conservative therapy.** Radiographic severity correlates poorly with symptoms and never justifies surgery alone. Shared decision-making aligns expectations, as roughly 20% to 30% of patients remain dissatisfied.\n\n**A. Refractory pain and functional loss.** Persistent pain, functional impairment, and failed maximal nonsurgical care justify surgical referral (p. 789).\n**B. Asymptomatic radiographic changes.** Asymptomatic radiographic osteoarthritis does not warrant irreversible joint replacement surgery. Radiographic damage correlates poorly with pain and requires no operation without symptoms.\n**C. Controlled mild pain.** Mild pain responding to conservative measures does not meet the surgical threshold.\n**D. Preserved function before trials.** Preserved function and incomplete conservative trials rule out immediate joint replacement.\n\nReference · Hazzard 8e, pp. 782, 789. Harrison 22e, pp. 2953, 2956. NICE guideline NG226, 2022, recommendation 1.6.1.",
+    "explanation": "**Surgery is considered for OA patients with significant pain and disability despite maximal nonpharmacologic and pharmacologic therapy who are healthy enough to undergo it; joint replacement is for severe OA with failed conservative care, persistent pain and lost function.**\n\n**A. Pain and lost function despite maximal care.** This supports replacement.\n**B. Radiographic changes without symptoms.** Imaging findings alone do not justify surgery.\n**C. Mild, controlled pain.** Conservative care is working.\n**D. Before conservative trials.** Conservative treatment comes first.\n\nReference · Hazzard 8e, p. 789.",
     "ref": "Hazzard Ch 52 — OSTEOARTHRITIS",
     "images": [],
     "topic": 16,
@@ -37687,46 +37687,46 @@
     "chapterTitle": "Osteoarthritis",
     "sourceType": "Hazzard practice",
     "sourceChecked": {
-      "release": "v435",
-      "route": "section-I-recheck",
+      "release": "v670",
+      "route": "source-review",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed.",
       "locator": "p. 789",
       "outcome": "VERIFIED",
-      "changedAt": "2026-10-11T18:22:04.863896+03:00"
+      "changedAt": "2026-12-12T22:57:38+02:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Refractory pain and functional loss.** Persistent pain, functional impairment, and failed maximal nonsurgical care justify surgical referral (p. 789)."
+          "body": ". Pain and lost function despite maximal care.** This supports replacement."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Asymptomatic radiographic changes.** Asymptomatic radiographic osteoarthritis does not warrant irreversible joint replacement surgery. Radiographic damage correlates poorly with pain and requires no operation without symptoms."
+          "body": ". Radiographic changes without symptoms.** Imaging findings alone do not justify surgery."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Controlled mild pain.** Mild pain responding to conservative measures does not meet the surgical threshold."
+          "body": ". Mild, controlled pain.** Conservative care is working."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Preserved function before trials.** Preserved function and incomplete conservative trials rule out immediate joint replacement."
+          "body": ". Before conservative trials.** Conservative treatment comes first."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Total knee arthroplasty is indicated when severe pain and disability persist despite maximal conservative therapy.** Radiographic severity correlates poorly with symptoms and never justifies surgery alone. Shared decision-making aligns expectations, as roughly 20% to 30% of patients remain dissatisfied.\n"
+        "text": "**Surgery is considered for OA patients with significant pain and disability despite maximal nonpharmacologic and pharmacologic therapy who are healthy enough to undergo it; joint replacement is for severe OA with failed conservative care, persistent pain and lost function.**\n"
       },
       {
         "options": [
@@ -37749,7 +37749,7 @@
         ]
       },
       {
-        "text": "\nReference · Hazzard 8e, pp. 782, 789. Harrison 22e, pp. 2953, 2956. NICE guideline NG226, 2022, recommendation 1.6.1."
+        "text": "\nReference · Hazzard 8e, p. 789."
       }
     ]
   },
@@ -37757,7 +37757,7 @@
     "id": "mcq-1f7a97c4c65a535d6b4ca620",
     "sourceIndex": 555,
     "kind": "practice",
-    "q": "A hand radiograph is being assessed for osteoarthritis. Which pattern is described in Hazzard as supporting this diagnosis?",
+    "q": "A hand radiograph is being assessed for osteoarthritis. Which pattern supports this diagnosis?",
     "o": [
       "Uneven joint-space narrowing with marginal osteophytes",
       "Uniform joint-space narrowing with marginal erosions",
@@ -37769,7 +37769,7 @@
       0
     ],
     "t": "Hazzard",
-    "explanation": "**Hand osteoarthritis often involves the thumb base and the distal and proximal finger joints.** Look for the distribution of cartilage loss and the bone response at the joint margins.\n\n**A. Uneven narrowing and osteophytes.** Focal cartilage loss narrows part of the joint space. Marginal bone growth, subchondral sclerosis and cysts support osteoarthritis.\n**B. Uniform narrowing and erosions.** Symmetric loss and marginal erosions suggest inflammatory arthritis, especially when several metacarpophalangeal joints are involved.\n**C. Uneven widening.** Osteophytes fit, but cartilage loss narrows the space where cartilage is lost.\n**D. Uniform widening.** Neither generalized widening nor marginal erosions explain the typical pattern. Erosive hand osteoarthritis can instead produce central erosions.\n\nReference · Hazzard 8e, pp. 781–783, Figure 52-2. Harrison 22e, pp. 2848, 2952.",
+    "explanation": "**Radiographic features of OA are joint space narrowing, osteophytes, subchondral sclerosis and cysts; in hand OA the joint space loss is typically nonuniform and asymmetric.** Involvement of more than two metacarpophalangeal joints suggests a different arthritis.\n\n**A. Uneven narrowing with osteophytes.** This is the OA pattern.\n**B. Uniform narrowing with marginal erosions.** This suggests inflammatory arthritis.\n**C. Widening with osteophytes.** OA narrows the joint space.\n**D. Uniform widening with erosions.** Neither fits OA.\n\nReference · Hazzard 8e, pp. 782–783, Figure 52-2.",
     "ref": "Hazzard Ch 52 — OSTEOARTHRITIS",
     "images": [],
     "topic": 16,
@@ -37778,46 +37778,46 @@
     "chapterTitle": "Osteoarthritis",
     "sourceType": "Hazzard practice",
     "sourceChecked": {
-      "release": "v663",
+      "release": "v670",
       "route": "source-review",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed.",
-      "locator": "pp. 781–783 · Harrison 22e pp. 2848, 2952",
+      "locator": "p. 782; p. 783, Figure 52-2",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-12T21:36:40+02:00"
+      "changedAt": "2026-12-12T22:57:38+02:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Uneven narrowing and osteophytes.** Focal cartilage loss narrows part of the joint space. Marginal bone growth, subchondral sclerosis and cysts support osteoarthritis."
+          "body": ". Uneven narrowing with osteophytes.** This is the OA pattern."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Uniform narrowing and erosions.** Symmetric loss and marginal erosions suggest inflammatory arthritis, especially when several metacarpophalangeal joints are involved."
+          "body": ". Uniform narrowing with marginal erosions.** This suggests inflammatory arthritis."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Uneven widening.** Osteophytes fit, but cartilage loss narrows the space where cartilage is lost."
+          "body": ". Widening with osteophytes.** OA narrows the joint space."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Uniform widening.** Neither generalized widening nor marginal erosions explain the typical pattern. Erosive hand osteoarthritis can instead produce central erosions."
+          "body": ". Uniform widening with erosions.** Neither fits OA."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Hand osteoarthritis often involves the thumb base and the distal and proximal finger joints.** Look for the distribution of cartilage loss and the bone response at the joint margins.\n"
+        "text": "**Radiographic features of OA are joint space narrowing, osteophytes, subchondral sclerosis and cysts; in hand OA the joint space loss is typically nonuniform and asymmetric.** Involvement of more than two metacarpophalangeal joints suggests a different arthritis.\n"
       },
       {
         "options": [
@@ -37840,7 +37840,7 @@
         ]
       },
       {
-        "text": "\nReference · Hazzard 8e, pp. 781–783, Figure 52-2. Harrison 22e, pp. 2848, 2952."
+        "text": "\nReference · Hazzard 8e, pp. 782–783, Figure 52-2."
       }
     ],
     "content_changed": true
@@ -37861,7 +37861,7 @@
       0
     ],
     "t": "Hazzard",
-    "explanation": "**Osteoarthritis crepitus is a palpable crackling or grating sensation during active joint motion.** Coarse crepitus reflects advanced cartilage degeneration and may also be audible during movement. Typical examination findings also include joint-line tenderness, bony enlargement, cool effusions, and eventual restricted motion.\n\n**A. Crackling sensation on palpation.** Palpating a moving osteoarthritic joint reveals a crackling, crinkly, or grating sensation (pp.781–782). Examiners may also hear coarse crepitus as rough cartilage surfaces rub together.\n**B. Distal interphalangeal joint enlargement.** Hard bony enlargement at distal interphalangeal joints represents Heberden nodes rather than crepitus.\n**C. Fluid swelling behind knee.** Fluid tracking behind the knee into the semimembranosus bursa forms a Baker cyst.\n**D. Reduced joint range of motion.** Restricted range of motion develops later in osteoarthritis and differs from crepitus. Passive and active arc testing measures joint stiffness rather than grating sensations.\n\nReference · Hazzard 8e, p. 782. Harrison 22e, p. 2942, Table 382-3.",
+    "explanation": "**On examination OA joints may show joint-line tenderness, crepitus (a peculiar crackling, crinkly or grating feeling on palpation, sometimes audible) and bony enlargement.**\n\n**A. Crackling or grating.** This is crepitus.\n**B. DIP enlargement.** This is a Heberden node.\n**C. Swelling behind the knee.** This is a popliteal (Baker's) cyst.\n**D. Reduced range.** This is loss of motion, not crepitus.\n\nReference · Hazzard 8e, p. 782.",
     "ref": "Hazzard 8e (marked) · pp.781–782",
     "images": [],
     "topic": 16,
@@ -37871,46 +37871,46 @@
     "sourceType": "Hazzard practice",
     "label": "Source: Hazzard 8e · p. 782, Physical examination",
     "sourceChecked": {
-      "release": "v435",
-      "route": "section-I-recheck",
+      "release": "v670",
+      "route": "source-review",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed.",
       "locator": "p. 782",
       "outcome": "VERIFIED",
-      "changedAt": "2026-10-11T18:22:04.863896+03:00"
+      "changedAt": "2026-12-12T22:57:38+02:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Crackling sensation on palpation.** Palpating a moving osteoarthritic joint reveals a crackling, crinkly, or grating sensation (pp.781–782). Examiners may also hear coarse crepitus as rough cartilage surfaces rub together."
+          "body": ". Crackling or grating.** This is crepitus."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Distal interphalangeal joint enlargement.** Hard bony enlargement at distal interphalangeal joints represents Heberden nodes rather than crepitus."
+          "body": ". DIP enlargement.** This is a Heberden node."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Fluid swelling behind knee.** Fluid tracking behind the knee into the semimembranosus bursa forms a Baker cyst."
+          "body": ". Swelling behind the knee.** This is a popliteal (Baker's) cyst."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Reduced joint range of motion.** Restricted range of motion develops later in osteoarthritis and differs from crepitus. Passive and active arc testing measures joint stiffness rather than grating sensations."
+          "body": ". Reduced range.** This is loss of motion, not crepitus."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Osteoarthritis crepitus is a palpable crackling or grating sensation during active joint motion.** Coarse crepitus reflects advanced cartilage degeneration and may also be audible during movement. Typical examination findings also include joint-line tenderness, bony enlargement, cool effusions, and eventual restricted motion.\n"
+        "text": "**On examination OA joints may show joint-line tenderness, crepitus (a peculiar crackling, crinkly or grating feeling on palpation, sometimes audible) and bony enlargement.**\n"
       },
       {
         "options": [
@@ -37933,7 +37933,7 @@
         ]
       },
       {
-        "text": "\nReference · Hazzard 8e, p. 782. Harrison 22e, p. 2942, Table 382-3."
+        "text": "\nReference · Hazzard 8e, p. 782."
       }
     ]
   },
@@ -78975,7 +78975,7 @@
     "id": "mcq-d66bfd5e27ea32e240f9635b",
     "sourceIndex": 1003,
     "kind": "practice",
-    "q": "A 77-year-old woman with COPD and knee osteoarthritis has persistent knee pain despite acetaminophen. She has fallen twice this month and attributes this to knee pain. She takes tiotropium, albuterol, calcium, and vitamin D, has an MMSE score of 28/30, uses a walker, and has a creatinine clearance of 38 mL/min. Which next pharmacologic treatment is best supported by Hazzard?",
+    "q": "A 77-year-old woman with COPD and knee osteoarthritis has persistent knee pain despite acetaminophen. She has fallen twice this month and attributes this to knee pain. She takes tiotropium, albuterol, calcium, and vitamin D, has an MMSE score of 28/30, uses a walker, and has a creatinine clearance of 38 mL/min. Which next pharmacologic treatment is most appropriate?",
     "o": [
       "Topical diclofenac gel applied to the affected knees",
       "Oral tramadol initiated for persistent knee pain",
@@ -78987,7 +78987,7 @@
       0
     ],
     "t": "Hazzard",
-    "explanation": "**Topical NSAIDs are first-line for knee osteoarthritis, preceding oral NSAIDs and opioids.** Topical diclofenac minimizes systemic exposure in patients with reduced renal function or fall risk. Oral NSAIDs carry renal toxicity, and opioids worsen dizziness and sedation.\n\n**A. Topical diclofenac to knees.** Topical diclofenac gel provides local knee relief without renal burden or sedation (pp. 787–789).\n**B. Oral tramadol for pain.** Tramadol causes dizziness and somnolence that worsen fall risk in an older walker user.\n**C. Oral celecoxib for pain.** Topical NSAIDs precede oral NSAIDs for knee osteoarthritis regardless of renal function.\n**D. Intra-articular hyaluronic acid.** Hyaluronic acid injections lack clear benefit in low-bias knee osteoarthritis trials.\n\nTrap: A creatinine clearance above 30 mL/min still favors topical NSAIDs over oral NSAIDs.",
+    "explanation": "**Topical NSAIDs are first-line for knee OA before oral NSAIDs and are particularly useful with cardiac, renal or gastrointestinal comorbidities.** Narcotics, including tramadol, raise fall risk in older people.\n\n**A. Topical diclofenac.** The appropriate next step.\n**B. Tramadol.** It is for those who cannot take NSAIDs, and opioids add fall risk.\n**C. Celecoxib.** Oral NSAIDs come after topical NSAIDs, and her kidney function is reduced.\n**D. Hyaluronic acid.** Guidelines do not recommend it.\n\nReference · Hazzard 8e, pp. 787–789.",
     "ref": "Hazzard Ch 52 — OSTEOARTHRITIS",
     "images": [],
     "topic": 14,
@@ -78996,46 +78996,46 @@
     "chapterTitle": "Osteoarthritis",
     "sourceType": "Hazzard practice",
     "sourceChecked": {
-      "release": "v369",
-      "route": "round5-audit",
+      "release": "v670",
+      "route": "source-review",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed.",
       "locator": "pp. 787–789",
       "outcome": "VERIFIED",
-      "changedAt": "2026-11-30T07:00:00+00:00"
+      "changedAt": "2026-12-12T22:57:38+02:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Topical diclofenac to knees.** Topical diclofenac gel provides local knee relief without renal burden or sedation (pp. 787–789)."
+          "body": ". Topical diclofenac.** The appropriate next step."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Oral tramadol for pain.** Tramadol causes dizziness and somnolence that worsen fall risk in an older walker user."
+          "body": ". Tramadol.** It is for those who cannot take NSAIDs, and opioids add fall risk."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Oral celecoxib for pain.** Topical NSAIDs precede oral NSAIDs for knee osteoarthritis regardless of renal function."
+          "body": ". Celecoxib.** Oral NSAIDs come after topical NSAIDs, and her kidney function is reduced."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Intra-articular hyaluronic acid.** Hyaluronic acid injections lack clear benefit in low-bias knee osteoarthritis trials."
+          "body": ". Hyaluronic acid.** Guidelines do not recommend it."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Topical NSAIDs are first-line for knee osteoarthritis, preceding oral NSAIDs and opioids.** Topical diclofenac minimizes systemic exposure in patients with reduced renal function or fall risk. Oral NSAIDs carry renal toxicity, and opioids worsen dizziness and sedation.\n"
+        "text": "**Topical NSAIDs are first-line for knee OA before oral NSAIDs and are particularly useful with cardiac, renal or gastrointestinal comorbidities.** Narcotics, including tramadol, raise fall risk in older people.\n"
       },
       {
         "options": [
@@ -79058,7 +79058,7 @@
         ]
       },
       {
-        "text": "\nTrap: A creatinine clearance above 30 mL/min still favors topical NSAIDs over oral NSAIDs."
+        "text": "\nReference · Hazzard 8e, pp. 787–789."
       }
     ],
     "content_changed": true
@@ -82606,7 +82606,7 @@
     "id": "mcq-972e076c866a224901bfd4bd",
     "sourceIndex": 1043,
     "kind": "practice",
-    "q": "An older woman with osteoarthritis develops a warm, swollen knee. Arthrocentesis yields 45,000 white blood cells/mm3 and no crystals. Which interpretation follows from Hazzard?",
+    "q": "An older woman with osteoarthritis develops a warm, swollen knee. Arthrocentesis yields 45,000 white blood cells/mm3 and no crystals. Which interpretation is correct?",
     "o": [
       "The fluid fits the expected noninflammatory pattern of osteoarthritis",
       "The fluid establishes septic arthritis rather than sterile inflammation",
@@ -82618,7 +82618,7 @@
       2
     ],
     "t": "Hazzard",
-    "explanation": "**Osteoarthritis synovial fluid has under 2000 white cells/mm³, so higher counts indicate inflammation or infection.** Polarized microscopy evaluates for gout or pseudogout crystals when effusions turn inflammatory. Any inflammatory cell count requires Gram stain and culture because leukocyte elevation alone cannot exclude septic arthritis.\n\n**A. Noninflammatory osteoarthritis fluid.** Osteoarthritis fluid stays below 2000 white cells/mm³. A count of 45,000 cells/mm³ indicates an acute inflammatory or infectious process.\n**B. Establishes septic arthritis.** An elevated leukocyte count raises concern for infection without proving septic arthritis. Gram stain and culture are needed to distinguish infection from sterile inflammation.\n**C. Inflammatory or infectious etiology.** A leukocyte count of 45,000 cells/mm³ clearly places the effusion in the inflammatory range (p. 783).\n**D. Crystal deposition disease.** Crystal arthropathy is diagnosed by finding monosodium urate or calcium pyrophosphate crystals.\n\nReference · Hazzard 8e, p. 783. Harrison 22e, p. 2946.",
+    "explanation": "**Synovial fluid in OA usually has fewer than 2000 white cells/mm³ and no crystals; counts above 2000 suggest an inflammatory or infectious arthritis.**\n\n**A. Fits OA.** OA fluid is below 2000 cells/mm³.\n**B. Establishes septic arthritis.** The count suggests, but does not establish, infection.\n**C. Inflammatory or infectious.** This is the interpretation.\n**D. Crystal disease.** No crystals were seen.\n\nReference · Hazzard 8e, p. 783.",
     "ref": "Hazzard Ch 52 — OSTEOARTHRITIS",
     "images": [],
     "topic": 27,
@@ -82628,46 +82628,46 @@
     "sourceType": "Hazzard practice",
     "topics": [],
     "sourceChecked": {
-      "release": "v369",
-      "route": "round5-audit",
+      "release": "v670",
+      "route": "source-review",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed.",
       "locator": "p. 783",
       "outcome": "VERIFIED",
-      "changedAt": "2026-11-30T07:00:00+00:00"
+      "changedAt": "2026-12-12T22:57:38+02:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Noninflammatory osteoarthritis fluid.** Osteoarthritis fluid stays below 2000 white cells/mm³. A count of 45,000 cells/mm³ indicates an acute inflammatory or infectious process."
+          "body": ". Fits OA.** OA fluid is below 2000 cells/mm³."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Establishes septic arthritis.** An elevated leukocyte count raises concern for infection without proving septic arthritis. Gram stain and culture are needed to distinguish infection from sterile inflammation."
+          "body": ". Establishes septic arthritis.** The count suggests, but does not establish, infection."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Inflammatory or infectious etiology.** A leukocyte count of 45,000 cells/mm³ clearly places the effusion in the inflammatory range (p. 783)."
+          "body": ". Inflammatory or infectious.** This is the interpretation."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Crystal deposition disease.** Crystal arthropathy is diagnosed by finding monosodium urate or calcium pyrophosphate crystals."
+          "body": ". Crystal disease.** No crystals were seen."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Osteoarthritis synovial fluid has under 2000 white cells/mm³, so higher counts indicate inflammation or infection.** Polarized microscopy evaluates for gout or pseudogout crystals when effusions turn inflammatory. Any inflammatory cell count requires Gram stain and culture because leukocyte elevation alone cannot exclude septic arthritis.\n"
+        "text": "**Synovial fluid in OA usually has fewer than 2000 white cells/mm³ and no crystals; counts above 2000 suggest an inflammatory or infectious arthritis.**\n"
       },
       {
         "options": [
@@ -82690,7 +82690,7 @@
         ]
       },
       {
-        "text": "\nReference · Hazzard 8e, p. 783. Harrison 22e, p. 2946."
+        "text": "\nReference · Hazzard 8e, p. 783."
       }
     ],
     "content_changed": true
@@ -83626,7 +83626,7 @@
     "id": "mcq-c5a00bbe977c93453b987289",
     "sourceIndex": 1054,
     "kind": "practice",
-    "q": "An 84-year-old woman with osteoarthritis becomes drowsy while taking oxycodone. The team is reducing it and considering nonopioid treatment. Oral NSAIDs are unsuitable; she has no liver disease and no described neuropathic pain. If treatment continues for a prolonged period, which acetaminophen plan is consistent with the osteoarthritis chapter of Hazzard?",
+    "q": "An 84-year-old woman with osteoarthritis becomes drowsy while taking oxycodone. The team is reducing it and considering nonopioid treatment. Oral NSAIDs are unsuitable; she has no liver disease and no described neuropathic pain. If acetaminophen is continued for a prolonged period, which plan is appropriate?",
     "o": [
       "Give 1 g at six-hour intervals and review both pain relief and liver tests",
       "Give 1 g three times daily and defer liver tests while reviewing pain",
@@ -83638,7 +83638,7 @@
       2
     ],
     "t": "Hazzard",
-    "explanation": "**Acetaminophen provides little pain relief in osteoarthritis and in some analyses performed no better than placebo.** A short trial can be reasonable when nonsteroidal anti-inflammatory drugs are unsuitable.\n\n**A. Four grams with surveillance.** Four doses a day exceed the chapter’s 3 g daily maximum even if liver tests are followed.\n**B. Three grams with pain review alone.** Prolonged treatment at the daily maximum calls for regular liver monitoring, even with normal baseline function.\n**C. Three grams with both checks.** This regimen stays within the daily limit. Reassess pain relief because the benefit can be small, and monitor for hepatotoxicity during prolonged use.\n**D. Four grams with pain review alone.** The total dose exceeds the daily limit and pain assessment cannot detect liver injury.\n\nTrap: Normal baseline liver function neither allows 4 g/day of acetaminophen nor permits skipping hepatotoxicity monitoring during prolonged maximum-dose therapy.\n\nReference · Hazzard 8e, Ch 52, p. 787",
+    "explanation": "**The FDA reduced the maximum daily dose of acetaminophen to 3 g/day, and regular monitoring for hepatotoxicity is recommended with prolonged use, especially at the maximum dose.** Acetaminophen may help in short courses or when NSAIDs are contraindicated.\n\n**A. 1 g every 6 hours, monitor.** This gives 4 g, above the 3 g limit.\n**B. 1 g three times, no liver tests.** Prolonged use needs liver monitoring.\n**C. 1 g three times, monitor.** This keeps within 3 g and monitors.\n**D. 1 g every 6 hours, no tests.** Above the limit and unmonitored.\n\nReference · Hazzard 8e, p. 787.",
     "ref": "Hazzard Ch 52 — OSTEOARTHRITIS",
     "images": [],
     "topic": 14,
@@ -83647,46 +83647,46 @@
     "chapterTitle": "Osteoarthritis",
     "sourceType": "Hazzard practice",
     "sourceChecked": {
-      "release": "v663",
+      "release": "v670",
       "route": "source-review",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed.",
       "locator": "p. 787",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-12T21:36:40+02:00"
+      "changedAt": "2026-12-12T22:57:38+02:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Four grams with surveillance.** Four doses a day exceed the chapter’s 3 g daily maximum even if liver tests are followed."
+          "body": ". 1 g every 6 hours, monitor.** This gives 4 g, above the 3 g limit."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Three grams with pain review alone.** Prolonged treatment at the daily maximum calls for regular liver monitoring, even with normal baseline function."
+          "body": ". 1 g three times, no liver tests.** Prolonged use needs liver monitoring."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Three grams with both checks.** This regimen stays within the daily limit. Reassess pain relief because the benefit can be small, and monitor for hepatotoxicity during prolonged use."
+          "body": ". 1 g three times, monitor.** This keeps within 3 g and monitors."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Four grams with pain review alone.** The total dose exceeds the daily limit and pain assessment cannot detect liver injury."
+          "body": ". 1 g every 6 hours, no tests.** Above the limit and unmonitored."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Acetaminophen provides little pain relief in osteoarthritis and in some analyses performed no better than placebo.** A short trial can be reasonable when nonsteroidal anti-inflammatory drugs are unsuitable.\n"
+        "text": "**The FDA reduced the maximum daily dose of acetaminophen to 3 g/day, and regular monitoring for hepatotoxicity is recommended with prolonged use, especially at the maximum dose.** Acetaminophen may help in short courses or when NSAIDs are contraindicated.\n"
       },
       {
         "options": [
@@ -83709,7 +83709,7 @@
         ]
       },
       {
-        "text": "\nTrap: Normal baseline liver function neither allows 4 g/day of acetaminophen nor permits skipping hepatotoxicity monitoring during prolonged maximum-dose therapy.\n\nReference · Hazzard 8e, Ch 52, p. 787"
+        "text": "\nReference · Hazzard 8e, p. 787."
       }
     ],
     "content_changed": true
@@ -117287,7 +117287,7 @@
     "id": "mcq-5db7d0094ef0c576935f2fe8",
     "sourceIndex": 1420,
     "kind": "practice",
-    "q": "An 85-year-old woman with severe osteoarthritis and stage 3a CKD (eGFR 52; Cockcroft–Gault creatinine clearance 38) has inadequate relief from acetaminophen 1 g three times daily. She has hypertension and heart failure with an ejection fraction of 45%, and takes lisinopril, carvedilol, and furosemide. If an opioid trial is warranted after other treatments have been reviewed, which agent does Hazzard place before other opioids?",
+    "q": "An 85-year-old woman with severe osteoarthritis and stage 3a CKD (eGFR 52; Cockcroft–Gault creatinine clearance 38) has inadequate relief from acetaminophen 1 g three times daily. She has hypertension and heart failure with an ejection fraction of 45%, and takes lisinopril, carvedilol, and furosemide. If an opioid trial is warranted after other treatments have been reviewed, which agent should be tried before other opioids?",
     "o": [
       "Tramadol",
       "Morphine",
@@ -117299,7 +117299,7 @@
       0
     ],
     "t": "Hazzard",
-    "explanation": "**If an osteoarthritis opioid trial is required, tramadol is attempted before stronger opioids.** Heart failure and chronic kidney disease preclude oral NSAIDs when acetaminophen fails. Clinicians must still monitor tramadol for falls, hyponatremia, seizures, serotonergic interactions, and creatinine clearance below 30 mL/min.\n\n**A. Tramadol first-line opioid trial.** Tramadol causes less constipation and respiratory depression than potent opioids, so it comes first (p. 3).\n**B. Potent opioid morphine.** Morphine is reserved until all non-opioid options and tramadol fail or surgery is impossible.\n**C. Potent opioid oxycodone.** Oxycodone is a strong opioid that never precedes tramadol for osteoarthritis pain. Inadequate relief from acetaminophen alone does not justify jumping directly to oxycodone.\n**D. Potent opioid hydrocodone.** Hydrocodone is a potent opioid that often contains extra acetaminophen. Adding combination hydrocodone risks exceeding this patient's 3 g daily acetaminophen maximum.\n\nReference · Hazzard 8e, pp. 787–788, 1061, Table 68-6. ACR/Arthritis Foundation osteoarthritis guideline, 2019. AGS Beers Criteria 2023, Tables 4 and 6.",
+    "explanation": "**Tramadol, a weak μ-opioid agonist that also inhibits serotonin and norepinephrine reuptake, is used when NSAIDs are contraindicated and should be tried before any nontramadol opioid.** More potent opioids are for failure of all other treatments.\n\n**A. Tramadol.** It comes before other opioids.\n**B. Morphine.** A potent opioid for later.\n**C. Oxycodone.** A potent opioid for later.\n**D. Hydrocodone.** A potent opioid for later.\n\nReference · Hazzard 8e, p. 788.",
     "ref": "Hazzard Ch 52 — OSTEOARTHRITIS",
     "images": [],
     "topic": 14,
@@ -117308,46 +117308,46 @@
     "chapterTitle": "Osteoarthritis",
     "sourceType": "Hazzard practice",
     "sourceChecked": {
-      "release": "v382",
-      "route": "v382-sources-current",
-      "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed.; ACR 2026 Osteoarthritis Guideline Summary, Sept 2026",
-      "locator": "Pharmacologic Approaches table, p. 3",
+      "release": "v670",
+      "route": "source-review",
+      "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed.",
+      "locator": "p. 788",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-01T15:40:00+00:00"
+      "changedAt": "2026-12-12T22:57:38+02:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Tramadol first-line opioid trial.** Tramadol causes less constipation and respiratory depression than potent opioids, so it comes first (p. 3)."
+          "body": ". Tramadol.** It comes before other opioids."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Potent opioid morphine.** Morphine is reserved until all non-opioid options and tramadol fail or surgery is impossible."
+          "body": ". Morphine.** A potent opioid for later."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Potent opioid oxycodone.** Oxycodone is a strong opioid that never precedes tramadol for osteoarthritis pain. Inadequate relief from acetaminophen alone does not justify jumping directly to oxycodone."
+          "body": ". Oxycodone.** A potent opioid for later."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Potent opioid hydrocodone.** Hydrocodone is a potent opioid that often contains extra acetaminophen. Adding combination hydrocodone risks exceeding this patient's 3 g daily acetaminophen maximum."
+          "body": ". Hydrocodone.** A potent opioid for later."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**If an osteoarthritis opioid trial is required, tramadol is attempted before stronger opioids.** Heart failure and chronic kidney disease preclude oral NSAIDs when acetaminophen fails. Clinicians must still monitor tramadol for falls, hyponatremia, seizures, serotonergic interactions, and creatinine clearance below 30 mL/min.\n"
+        "text": "**Tramadol, a weak μ-opioid agonist that also inhibits serotonin and norepinephrine reuptake, is used when NSAIDs are contraindicated and should be tried before any nontramadol opioid.** More potent opioids are for failure of all other treatments.\n"
       },
       {
         "options": [
@@ -117370,9 +117370,10 @@
         ]
       },
       {
-        "text": "\nReference · Hazzard 8e, pp. 787–788, 1061, Table 68-6. ACR/Arthritis Foundation osteoarthritis guideline, 2019. AGS Beers Criteria 2023, Tables 4 and 6."
+        "text": "\nReference · Hazzard 8e, p. 788."
       }
-    ]
+    ],
+    "content_changed": true
   },
   {
     "id": "mcq-850edf61e2f74862653cbfb5",
@@ -118879,7 +118880,7 @@
       1
     ],
     "t": "Hazzard",
-    "explanation": "**Combined strengthening and neuromuscular training improves knee osteoarthritis symptoms and buckling from quadriceps weakness.** Exercise is the core treatment for knee osteoarthritis, with supervised programs yielding better outcomes. A tibiofemoral brace is reserved for varus or valgus instability, which this patient lacks.\n\n**A. Transcutaneous electrical nerve stimulation.** Small low-quality trials show transcutaneous electrical nerve stimulation offers no knee osteoarthritis benefit.\n**B. Supervised resistance and neuromuscular training.** Supervised resistance and neuromuscular training strengthens the weak knee extensors causing buckling (pp. 784–786, 789). Exercise is strongly recommended for knee osteoarthritis and works best when supervised.\n**C. Laterally wedged shoe insoles.** Laterally wedged insoles lack clear benefit and fail to strengthen weak knee extensors.\n**D. Arthroscopic debridement and lavage.** Arthroscopic debridement provides no better relief than sham surgery in knee osteoarthritis.\n\nReference · Hazzard 8e, pp. 780, 784–786, 789, Figures 52-4 and 52-5. Harrison 22e, pp. 2953–2954, 2956. ACR/Arthritis Foundation osteoarthritis guideline, 2019.",
+    "explanation": "**Quadriceps strengthening helps knee OA, and a physical therapy regimen with strengthening and neuromuscular training improves symptoms in two-thirds of patients with advanced knee OA.** TENS and wedged insoles are recommended against; arthroscopic debridement is no better than placebo.\n\n**A. TENS.** Strongly recommended against for knee OA.\n**B. Resistance and neuromuscular training.** This addresses weakness and instability.\n**C. Lateral wedged insoles.** Recommended against; no clear benefit.\n**D. Arthroscopic debridement.** No better than placebo for knee OA.\n\nReference · Hazzard 8e, pp. 784–786, 789, Figure 52-5.",
     "ref": "Hazzard Ch 52 — OSTEOARTHRITIS",
     "images": [],
     "topic": 4,
@@ -118888,46 +118889,46 @@
     "chapterTitle": "Osteoarthritis",
     "sourceType": "Hazzard practice",
     "sourceChecked": {
-      "release": "v369",
-      "route": "round5-audit",
+      "release": "v670",
+      "route": "source-review",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed.",
-      "locator": "pp. 784–786, 789",
+      "locator": "pp. 784–786; Figure 52-5",
       "outcome": "VERIFIED",
-      "changedAt": "2026-11-30T07:00:00+00:00"
+      "changedAt": "2026-12-12T22:57:38+02:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Transcutaneous electrical nerve stimulation.** Small low-quality trials show transcutaneous electrical nerve stimulation offers no knee osteoarthritis benefit."
+          "body": ". TENS.** Strongly recommended against for knee OA."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Supervised resistance and neuromuscular training.** Supervised resistance and neuromuscular training strengthens the weak knee extensors causing buckling (pp. 784–786, 789). Exercise is strongly recommended for knee osteoarthritis and works best when supervised."
+          "body": ". Resistance and neuromuscular training.** This addresses weakness and instability."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Laterally wedged shoe insoles.** Laterally wedged insoles lack clear benefit and fail to strengthen weak knee extensors."
+          "body": ". Lateral wedged insoles.** Recommended against; no clear benefit."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Arthroscopic debridement and lavage.** Arthroscopic debridement provides no better relief than sham surgery in knee osteoarthritis."
+          "body": ". Arthroscopic debridement.** No better than placebo for knee OA."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Combined strengthening and neuromuscular training improves knee osteoarthritis symptoms and buckling from quadriceps weakness.** Exercise is the core treatment for knee osteoarthritis, with supervised programs yielding better outcomes. A tibiofemoral brace is reserved for varus or valgus instability, which this patient lacks.\n"
+        "text": "**Quadriceps strengthening helps knee OA, and a physical therapy regimen with strengthening and neuromuscular training improves symptoms in two-thirds of patients with advanced knee OA.** TENS and wedged insoles are recommended against; arthroscopic debridement is no better than placebo.\n"
       },
       {
         "options": [
@@ -118950,7 +118951,7 @@
         ]
       },
       {
-        "text": "\nReference · Hazzard 8e, pp. 780, 784–786, 789, Figures 52-4 and 52-5. Harrison 22e, pp. 2953–2954, 2956. ACR/Arthritis Foundation osteoarthritis guideline, 2019."
+        "text": "\nReference · Hazzard 8e, pp. 784–786, 789, Figure 52-5."
       }
     ],
     "content_changed": true
@@ -119513,7 +119514,7 @@
     "id": "mcq-8cee10b8506b4b71e789a92f",
     "sourceIndex": 1444,
     "kind": "practice",
-    "q": "An 84-year-old woman with knee osteoarthritis still has substantial pain despite conservative measures and oral medication. She wants a local procedure for short-term pain relief. Which intervention is supported by Hazzard and guidelines?",
+    "q": "An 84-year-old woman with knee osteoarthritis still has substantial pain despite conservative measures and oral medication. She wants a local procedure for short-term pain relief. Which intervention is most appropriate?",
     "o": [
       "Intra-articular hyaluronic acid injection",
       "Intra-articular methylprednisolone injection",
@@ -119525,7 +119526,7 @@
       1
     ],
     "t": "Hazzard",
-    "explanation": "**Intra-articular glucocorticoids are strongly recommended for knee osteoarthritis and give short-term pain relief.** Injections such as methylprednisolone or triamcinolone typically relieve pain for up to 2 months. Clinicians avoid giving more than three intra-articular injections within 6 months.\n\n**A. Intra-articular hyaluronic acid.** Hyaluronic acid injections lack clear benefit in low-bias trials and are recommended against.\n**B. Intra-articular methylprednisolone.** Intra-articular methylprednisolone is strongly recommended for refractory knee osteoarthritis pain (pp.787–789).\n**C. Mesenchymal stem cell injection.** Mesenchymal stem cell injections are experimental and strongly recommended against for knee osteoarthritis.\n**D. Arthroscopic debridement and lavage.** Arthroscopic debridement performs no better than sham surgery for knee osteoarthritis pain.\n\nReference · Hazzard 8e, pp. 788–789. Harrison 22e, pp. 2955–2956. ACR/Arthritis Foundation osteoarthritis guideline, 2019.",
+    "explanation": "**Intra-articular glucocorticoids (methylprednisolone, triamcinolone) can significantly relieve OA pain in one or a few joints that stay bothersome despite oral therapy; relief may last up to 2 months.** Hyaluronic acid, PRP and stem cells lack support, and arthroscopic lavage is not recommended.\n\n**A. Hyaluronic acid.** No clear benefit after accounting for bias.\n**B. Methylprednisolone injection.** This gives short-term relief.\n**C. Stem cells.** Experimental and not FDA approved.\n**D. Debridement and lavage.** Not recommended for knee OA.\n\nReference · Hazzard 8e, pp. 788–789.",
     "ref": "Hazzard 8e (marked) · pp.787–789",
     "images": [],
     "topic": 16,
@@ -119536,46 +119537,46 @@
     "topics": [],
     "label": "Source: Hazzard 8e · pp. 788–789",
     "sourceChecked": {
-      "release": "v369",
-      "route": "round5-audit",
+      "release": "v670",
+      "route": "source-review",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed.",
-      "locator": "pp. 785–786, 788–789",
+      "locator": "pp. 788–789",
       "outcome": "VERIFIED",
-      "changedAt": "2026-11-30T07:00:00+00:00"
+      "changedAt": "2026-12-12T22:57:38+02:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Intra-articular hyaluronic acid.** Hyaluronic acid injections lack clear benefit in low-bias trials and are recommended against."
+          "body": ". Hyaluronic acid.** No clear benefit after accounting for bias."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Intra-articular methylprednisolone.** Intra-articular methylprednisolone is strongly recommended for refractory knee osteoarthritis pain (pp.787–789)."
+          "body": ". Methylprednisolone injection.** This gives short-term relief."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Mesenchymal stem cell injection.** Mesenchymal stem cell injections are experimental and strongly recommended against for knee osteoarthritis."
+          "body": ". Stem cells.** Experimental and not FDA approved."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Arthroscopic debridement and lavage.** Arthroscopic debridement performs no better than sham surgery for knee osteoarthritis pain."
+          "body": ". Debridement and lavage.** Not recommended for knee OA."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Intra-articular glucocorticoids are strongly recommended for knee osteoarthritis and give short-term pain relief.** Injections such as methylprednisolone or triamcinolone typically relieve pain for up to 2 months. Clinicians avoid giving more than three intra-articular injections within 6 months.\n"
+        "text": "**Intra-articular glucocorticoids (methylprednisolone, triamcinolone) can significantly relieve OA pain in one or a few joints that stay bothersome despite oral therapy; relief may last up to 2 months.** Hyaluronic acid, PRP and stem cells lack support, and arthroscopic lavage is not recommended.\n"
       },
       {
         "options": [
@@ -119598,7 +119599,7 @@
         ]
       },
       {
-        "text": "\nReference · Hazzard 8e, pp. 788–789. Harrison 22e, pp. 2955–2956. ACR/Arthritis Foundation osteoarthritis guideline, 2019."
+        "text": "\nReference · Hazzard 8e, pp. 788–789."
       }
     ],
     "content_changed": true
@@ -119791,7 +119792,7 @@
     "id": "mcq-2f42f6363b2175ea8ad89189",
     "sourceIndex": 1447,
     "kind": "practice",
-    "q": "A 79-year-old man has disabling pain from hip osteoarthritis. Oral NSAIDs were stopped after kidney injury, and nonpharmacologic and nonopioid treatments have provided inadequate relief. He is not a suitable surgical candidate and has never tried an opioid. Which drug should be tried before the other opioid options according to Hazzard's osteoarthritis chapter?",
+    "q": "A 79-year-old man has disabling pain from hip osteoarthritis. Oral NSAIDs were stopped after kidney injury, and nonpharmacologic and nonopioid treatments have provided inadequate relief. He is not a suitable surgical candidate and has never tried an opioid. Which drug should be tried before the other opioid options?",
     "o": [
       "A trial of low-dose oxycodone with reassessment",
       "A trial of low-dose hydrocodone with reassessment",
@@ -119803,7 +119804,7 @@
       2
     ],
     "t": "Hazzard",
-    "explanation": "**When an opioid trial is warranted for osteoarthritis, tramadol precedes all stronger opioids.** Tramadol is considered only when NSAIDs are contraindicated, other therapies fail, and surgery is unsuitable. Stronger opioids carry high toxicity in older adults, and recent guidelines conditionally advise against all opioids.\n\n**A. Low-dose oxycodone trial.** Oxycodone is a potent opioid reserved only after tramadol and all alternatives fail.\n**B. Low-dose hydrocodone trial.** Hydrocodone is a potent opioid poorly tolerated by older adults. Strong opioids increase constipation, urinary retention, confusion, sedation, and fall risk.\n**C. Low-dose tramadol trial.** Tramadol comes before stronger opioids during a cautious, time-limited osteoarthritis trial (p. 3). Clinicians must set functional goals, check renal function and drug interactions, and stop if ineffective.\n**D. Low-dose morphine trial.** Morphine is reserved for severe pain only after all other options fail.\n\nReference · Hazzard 8e, p. 788. ACR/Arthritis Foundation osteoarthritis guideline, 2019. AGS Beers Criteria 2023, Table 6.",
+    "explanation": "**Tramadol is for patients with contraindications to NSAIDs, inadequate response to other treatments, or who are poor surgical candidates, and should be trialed before any nontramadol opioid.** Opioids start at the lowest dose for the shortest time.\n\n**A. Oxycodone.** A potent opioid after all else fails.\n**B. Hydrocodone.** A potent opioid after all else fails.\n**C. Tramadol.** It comes first.\n**D. Morphine.** A potent opioid after all else fails.\n\nReference · Hazzard 8e, p. 788.",
     "ref": "Hazzard Ch 52 — OSTEOARTHRITIS",
     "images": [],
     "topic": 14,
@@ -119812,46 +119813,46 @@
     "chapterTitle": "Osteoarthritis",
     "sourceType": "Hazzard practice",
     "sourceChecked": {
-      "release": "v382",
-      "route": "v382-sources-current",
-      "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed.; ACR 2026 Osteoarthritis Guideline Summary, Sept 2026",
-      "locator": "Pharmacologic Approaches table, p. 3",
+      "release": "v670",
+      "route": "source-review",
+      "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed.",
+      "locator": "p. 788",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-01T15:40:00+00:00"
+      "changedAt": "2026-12-12T22:57:38+02:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Low-dose oxycodone trial.** Oxycodone is a potent opioid reserved only after tramadol and all alternatives fail."
+          "body": ". Oxycodone.** A potent opioid after all else fails."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Low-dose hydrocodone trial.** Hydrocodone is a potent opioid poorly tolerated by older adults. Strong opioids increase constipation, urinary retention, confusion, sedation, and fall risk."
+          "body": ". Hydrocodone.** A potent opioid after all else fails."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Low-dose tramadol trial.** Tramadol comes before stronger opioids during a cautious, time-limited osteoarthritis trial (p. 3). Clinicians must set functional goals, check renal function and drug interactions, and stop if ineffective."
+          "body": ". Tramadol.** It comes first."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Low-dose morphine trial.** Morphine is reserved for severe pain only after all other options fail."
+          "body": ". Morphine.** A potent opioid after all else fails."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**When an opioid trial is warranted for osteoarthritis, tramadol precedes all stronger opioids.** Tramadol is considered only when NSAIDs are contraindicated, other therapies fail, and surgery is unsuitable. Stronger opioids carry high toxicity in older adults, and recent guidelines conditionally advise against all opioids.\n"
+        "text": "**Tramadol is for patients with contraindications to NSAIDs, inadequate response to other treatments, or who are poor surgical candidates, and should be trialed before any nontramadol opioid.** Opioids start at the lowest dose for the shortest time.\n"
       },
       {
         "options": [
@@ -119874,9 +119875,10 @@
         ]
       },
       {
-        "text": "\nReference · Hazzard 8e, p. 788. ACR/Arthritis Foundation osteoarthritis guideline, 2019. AGS Beers Criteria 2023, Table 6."
+        "text": "\nReference · Hazzard 8e, p. 788."
       }
-    ]
+    ],
+    "content_changed": true
   },
   {
     "id": "mcq-40b800772ec144cc22872979",
@@ -119894,7 +119896,7 @@
       3
     ],
     "t": "Hazzard",
-    "explanation": "**Multicompartment knee osteoarthritis refractory to maximal conservative therapy requires total knee replacement.** Unicompartmental replacement or osteotomy only suits disease isolated to a single compartment. Age and comorbidities inform shared decision-making rather than blocking surgery in fit candidates.\n\n**A. Arthroscopic debridement and lavage.** Arthroscopic debridement offers no benefit over sham surgery in knee osteoarthritis. Washing out the joint cannot restore cartilage lost across all compartments.\n**B. Platelet-rich plasma injection.** Platelet-rich plasma is experimental and strongly recommended against for knee osteoarthritis.\n**C. High tibial osteotomy.** High tibial osteotomy shifts load onto an intact lateral knee compartment. With every compartment damaged, no healthy compartment remains to bear weight.\n**D. Total knee replacement.** Total knee replacement treats multicompartment osteoarthritis and relieves refractory disabling pain (p. 789). Most patients regain substantial function, and implants typically last 15 years or more.\n\nReference · Hazzard 8e, p. 789. Harrison 22e, p. 2956. American College of Rheumatology, 2026 OA guideline update summary, p. 3.",
+    "explanation": "**Joint replacement is used for severe OA after failed conservative treatment with persistent pain and lost function, and brings substantial gains in pain, quality of life and function.** Osteotomy suits unicompartmental varus disease, and arthroscopy and PRP lack support.\n\n**A. Arthroscopic debridement.** No better than placebo.\n**B. PRP injection.** Experimental and not FDA approved.\n**C. High tibial osteotomy.** For unilateral varus disease, not all compartments.\n**D. Total knee replacement.** Fits severe tricompartmental disease after failed treatment.\n\nReference · Hazzard 8e, p. 789.",
     "ref": "Hazzard 8e (marked) · p. 789",
     "images": [],
     "topic": 16,
@@ -119905,46 +119907,46 @@
     "topics": [],
     "label": "Source: Hazzard 8e (marked) · p. 789",
     "sourceChecked": {
-      "release": "v369",
-      "route": "round5-audit",
+      "release": "v670",
+      "route": "source-review",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed.",
       "locator": "p. 789",
       "outcome": "VERIFIED",
-      "changedAt": "2026-11-30T07:00:00+00:00"
+      "changedAt": "2026-12-12T22:57:38+02:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Arthroscopic debridement and lavage.** Arthroscopic debridement offers no benefit over sham surgery in knee osteoarthritis. Washing out the joint cannot restore cartilage lost across all compartments."
+          "body": ". Arthroscopic debridement.** No better than placebo."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Platelet-rich plasma injection.** Platelet-rich plasma is experimental and strongly recommended against for knee osteoarthritis."
+          "body": ". PRP injection.** Experimental and not FDA approved."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". High tibial osteotomy.** High tibial osteotomy shifts load onto an intact lateral knee compartment. With every compartment damaged, no healthy compartment remains to bear weight."
+          "body": ". High tibial osteotomy.** For unilateral varus disease, not all compartments."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Total knee replacement.** Total knee replacement treats multicompartment osteoarthritis and relieves refractory disabling pain (p. 789). Most patients regain substantial function, and implants typically last 15 years or more."
+          "body": ". Total knee replacement.** Fits severe tricompartmental disease after failed treatment."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Multicompartment knee osteoarthritis refractory to maximal conservative therapy requires total knee replacement.** Unicompartmental replacement or osteotomy only suits disease isolated to a single compartment. Age and comorbidities inform shared decision-making rather than blocking surgery in fit candidates.\n"
+        "text": "**Joint replacement is used for severe OA after failed conservative treatment with persistent pain and lost function, and brings substantial gains in pain, quality of life and function.** Osteotomy suits unicompartmental varus disease, and arthroscopy and PRP lack support.\n"
       },
       {
         "options": [
@@ -119967,7 +119969,7 @@
         ]
       },
       {
-        "text": "\nReference · Hazzard 8e, p. 789. Harrison 22e, p. 2956. American College of Rheumatology, 2026 OA guideline update summary, p. 3."
+        "text": "\nReference · Hazzard 8e, p. 789."
       }
     ]
   },
@@ -120069,7 +120071,7 @@
     "id": "mcq-8935bc64881038952dbb8e30",
     "sourceIndex": 1450,
     "kind": "practice",
-    "q": "An 83-year-old man with a painful, swollen knee undergoes arthrocentesis. The synovial fluid white blood cell count is 58,000 cells/mm3. In an evaluation for suspected osteoarthritis, how should this result be interpreted according to Hazzard?",
+    "q": "An 83-year-old man with a painful, swollen knee undergoes arthrocentesis. The synovial fluid white blood cell count is 58,000 cells/mm3. In an evaluation for suspected osteoarthritis, how should this result be interpreted?",
     "o": [
       "Consistent with noninflammatory osteoarthritis given the patient's age",
       "Suggestive of an inflammatory or infectious arthritis etiology",
@@ -120081,7 +120083,7 @@
       1
     ],
     "t": "Hazzard",
-    "explanation": "**Synovial white blood cell counts above 2000 cells/mm³ indicate inflammatory or infectious arthritis.** Uncomplicated osteoarthritis produces noninflammatory fluid with fewer than 2000 cells/mm³ regardless of patient age. Any inflammatory count requires polarized microscopy for crystals plus Gram stain and culture to exclude infection.\n\n**A. Noninflammatory OA from age.** Osteoarthritic synovial fluid remains below 2000 cells/mm³ in older adults too.\n**B. Inflammatory or infectious arthritis.** A count of 58,000 cells/mm³ far exceeds the 2000 cells/mm³ osteoarthritis threshold (p. 783).\n**C. Diagnostic of gout.** Gout requires monosodium urate crystals under polarized microscopy rather than leukocyte count alone.\n**D. Calcium pyrophosphate crystal disease.** Pseudogout requires identifying calcium pyrophosphate crystals under polarized microscopy. Synovial leukocytosis alone cannot confirm crystals or exclude coexisting infection.\n\nReference · Hazzard 8e, p. 783. Harrison 22e, pp. 2946, 2956, 2959, Figure 384-3.",
+    "explanation": "**Synovial fluid in OA often has fewer than 2000 white cells/mm³; counts above 2000 suggest an inflammatory or infectious arthritis, and crystals point to gout or pseudogout.**\n\n**A. Noninflammatory OA.** The count is far above the OA range.\n**B. Inflammatory or infectious.** This is the interpretation.\n**C. Diagnostic of gout.** Gout needs crystals on polarized microscopy.\n**D. Diagnostic of CPPD.** CPPD also needs crystals.\n\nReference · Hazzard 8e, p. 783.",
     "ref": "Hazzard Ch 52 — OSTEOARTHRITIS",
     "images": [],
     "topic": 27,
@@ -120091,46 +120093,46 @@
     "sourceType": "Hazzard practice",
     "topics": [],
     "sourceChecked": {
-      "release": "v369",
-      "route": "round5-audit",
+      "release": "v670",
+      "route": "source-review",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed.",
       "locator": "p. 783",
       "outcome": "VERIFIED",
-      "changedAt": "2026-11-30T07:00:00+00:00"
+      "changedAt": "2026-12-12T22:57:38+02:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Noninflammatory OA from age.** Osteoarthritic synovial fluid remains below 2000 cells/mm³ in older adults too."
+          "body": ". Noninflammatory OA.** The count is far above the OA range."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Inflammatory or infectious arthritis.** A count of 58,000 cells/mm³ far exceeds the 2000 cells/mm³ osteoarthritis threshold (p. 783)."
+          "body": ". Inflammatory or infectious.** This is the interpretation."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Diagnostic of gout.** Gout requires monosodium urate crystals under polarized microscopy rather than leukocyte count alone."
+          "body": ". Diagnostic of gout.** Gout needs crystals on polarized microscopy."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Calcium pyrophosphate crystal disease.** Pseudogout requires identifying calcium pyrophosphate crystals under polarized microscopy. Synovial leukocytosis alone cannot confirm crystals or exclude coexisting infection."
+          "body": ". Diagnostic of CPPD.** CPPD also needs crystals."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Synovial white blood cell counts above 2000 cells/mm³ indicate inflammatory or infectious arthritis.** Uncomplicated osteoarthritis produces noninflammatory fluid with fewer than 2000 cells/mm³ regardless of patient age. Any inflammatory count requires polarized microscopy for crystals plus Gram stain and culture to exclude infection.\n"
+        "text": "**Synovial fluid in OA often has fewer than 2000 white cells/mm³; counts above 2000 suggest an inflammatory or infectious arthritis, and crystals point to gout or pseudogout.**\n"
       },
       {
         "options": [
@@ -120153,7 +120155,7 @@
         ]
       },
       {
-        "text": "\nReference · Hazzard 8e, p. 783. Harrison 22e, pp. 2946, 2956, 2959, Figure 384-3."
+        "text": "\nReference · Hazzard 8e, p. 783."
       }
     ],
     "content_changed": true
@@ -120162,7 +120164,7 @@
     "id": "mcq-254179300c957a87a5de164a",
     "sourceIndex": 1451,
     "kind": "practice",
-    "q": "An 80-year-old woman with end-stage knee osteoarthritis asks about knee replacement. She has COPD with FEV1 45% predicted, coronary disease with a stent placed two years ago, and continuous oxygen at 2 L. She lives in a two-story home and currently climbs the stairs on her hands and knees. Her cardiologist has cleared her for surgery. Which counseling principle about joint replacement is supported by Hazzard?",
+    "q": "An 80-year-old woman with end-stage knee osteoarthritis asks about knee replacement. She has COPD with FEV1 45% predicted, coronary disease with a stent placed two years ago, and continuous oxygen at 2 L. She lives in a two-story home and currently climbs the stairs on her hands and knees. Her cardiologist has cleared her for surgery. Which counseling principle about joint replacement is appropriate?",
     "o": [
       "Advanced age and comorbidities raise complications and prevent gains, precluding joint replacement",
       "Advanced age and comorbidities lower implant survival and raise revisions, exceeding patients under 65",
@@ -120174,7 +120176,7 @@
       2
     ],
     "t": "Hazzard",
-    "explanation": "**Age and comorbidities raise surgical risks and temper gains, guiding shared decisions on arthroplasty.** Most patients with severe osteoarthritis still achieve substantial pain relief and improved function after total joint replacement. Maximal recovery typically occurs within 3 to 6 months and plateaus by 9 to 12 months.\n\n**A. Comorbidities preclude joint replacement.** Advanced age and comorbidities raise perioperative risks without disqualifying patients from joint replacement.\n**B. Higher revisions in older adults.** Joint prostheses usually last 15 years or longer regardless of advanced age.\n**C. Risks inform shared decision-making.** Open discussion of surgical risks and modest ceilings enables informed patient choices (p. 789). Weighing complications against severe disability such as stair crawling guides shared decisions.\n**D. Recovery delayed until 24 months.** Functional recovery after joint replacement usually peaks within 3 to 6 months. Improvement plateaus around 9 to 12 months rather than waiting until 24 months.\n\nReference · Hazzard 8e, p. 789. Harrison 22e, p. 2956. NICE guideline NG226, 2022, recommendations 1.6.3–1.6.4.",
+    "explanation": "**Advanced age, obesity and comorbidities may limit improvement after joint replacement and increase complications, but they should not prevent surgery; they inform shared decision-making.** Revision risk is higher in those operated on before 65.\n\n**A. Preclude replacement.** These factors do not prevent surgery.\n**B. Lower implant survival in older patients.** Revision is higher in those under 65.\n**C. Inform shared decisions.** This is the principle.\n**D. Plateau at 24 months.** Benefit plateaus after 9 to 12 months.\n\nReference · Hazzard 8e, p. 789.",
     "ref": "Hazzard Ch 52 — OSTEOARTHRITIS",
     "images": [],
     "topic": 38,
@@ -120183,46 +120185,46 @@
     "chapterTitle": "Osteoarthritis",
     "sourceType": "Hazzard practice",
     "sourceChecked": {
-      "release": "v558",
-      "route": "v556-h8-option-balance",
+      "release": "v670",
+      "route": "source-review",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed.",
       "locator": "p. 789",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-09T01:00:00+02:00"
+      "changedAt": "2026-12-12T22:57:38+02:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Comorbidities preclude joint replacement.** Advanced age and comorbidities raise perioperative risks without disqualifying patients from joint replacement."
+          "body": ". Preclude replacement.** These factors do not prevent surgery."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Higher revisions in older adults.** Joint prostheses usually last 15 years or longer regardless of advanced age."
+          "body": ". Lower implant survival in older patients.** Revision is higher in those under 65."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Risks inform shared decision-making.** Open discussion of surgical risks and modest ceilings enables informed patient choices (p. 789). Weighing complications against severe disability such as stair crawling guides shared decisions."
+          "body": ". Inform shared decisions.** This is the principle."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Recovery delayed until 24 months.** Functional recovery after joint replacement usually peaks within 3 to 6 months. Improvement plateaus around 9 to 12 months rather than waiting until 24 months."
+          "body": ". Plateau at 24 months.** Benefit plateaus after 9 to 12 months."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Age and comorbidities raise surgical risks and temper gains, guiding shared decisions on arthroplasty.** Most patients with severe osteoarthritis still achieve substantial pain relief and improved function after total joint replacement. Maximal recovery typically occurs within 3 to 6 months and plateaus by 9 to 12 months.\n"
+        "text": "**Advanced age, obesity and comorbidities may limit improvement after joint replacement and increase complications, but they should not prevent surgery; they inform shared decision-making.** Revision risk is higher in those operated on before 65.\n"
       },
       {
         "options": [
@@ -120245,7 +120247,7 @@
         ]
       },
       {
-        "text": "\nReference · Hazzard 8e, p. 789. Harrison 22e, p. 2956. NICE guideline NG226, 2022, recommendations 1.6.3–1.6.4."
+        "text": "\nReference · Hazzard 8e, p. 789."
       }
     ],
     "content_changed": true
@@ -125592,7 +125594,7 @@
     "id": "mcq-8e1b21ca4feeddbeacb05f58",
     "sourceIndex": 1510,
     "kind": "practice",
-    "q": "A woman with symptomatic knee osteoarthritis has not yet tried an anti-inflammatory medication and wants topical treatment before an oral drug. Which rationale supports topical diclofenac according to Hazzard?",
+    "q": "A woman with symptomatic knee osteoarthritis has not yet tried an anti-inflammatory medication and wants topical treatment before an oral drug. Which rationale supports topical diclofenac?",
     "o": [
       "Deep joint penetration that extends efficacy to deeper joints such as the hip",
       "Broad systemic action that makes it ideal when a large number of joints hurt",
@@ -125604,7 +125606,7 @@
       2
     ],
     "t": "Hazzard",
-    "explanation": "**Topical diclofenac is first-line for knee osteoarthritis because it relieves pain with minimal systemic exposure.** Topical NSAIDs penetrate superficial joints like the knee and hand while keeping plasma concentrations roughly one-tenth of oral doses. Lower systemic levels reduce gastrointestinal and renal risk, though local skin irritation can occur.\n\n**A. Deep penetration to the hip.** Topical NSAIDs cannot penetrate deeply enough to reach the hip joint. Topical diclofenac works only on superficial joints such as knees and hands.\n**B. Broad systemic polyarticular action.** Topical diclofenac acts locally rather than systemically and covers at most two body areas.\n**C. Effective relief with systemic safety.** Topical diclofenac relieves knee osteoarthritis pain effectively while causing far fewer systemic adverse effects (pp. 787–788).\n**D. Disease-modifying cartilage action.** Topical diclofenac treats osteoarthritis symptoms and does not halt structural joint damage.\n\nReference · Hazzard 8e, pp. 787–788. Harrison 22e, p. 2955. Voltaren Arthritis Pain (diclofenac sodium topical gel 1%) drug facts label.",
+    "explanation": "**Topical NSAIDs relieve pain effectively with a high safety margin and no association with acute renal failure or gastrointestinal adverse events; they are less ideal for many joints and are not recommended for the hip because of its depth.**\n\n**A. Reaches the hip.** The hip is too deep for topical agents.\n**B. Systemic action for many joints.** Systemic therapy is preferred for many joints.\n**C. Local relief, safe profile.** This is the rationale.\n**D. Disease modifying.** No disease-modifying OA drugs are available.\n\nReference · Hazzard 8e, pp. 787–788.",
     "ref": "Hazzard Ch 52 — OSTEOARTHRITIS",
     "images": [],
     "topic": 14,
@@ -125613,46 +125615,46 @@
     "chapterTitle": "Osteoarthritis",
     "sourceType": "Hazzard practice",
     "sourceChecked": {
-      "release": "v369",
-      "route": "round5-audit",
+      "release": "v670",
+      "route": "source-review",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed.",
-      "locator": "pp. 787–788",
+      "locator": "p. 787",
       "outcome": "VERIFIED",
-      "changedAt": "2026-11-30T07:00:00+00:00"
+      "changedAt": "2026-12-12T22:57:38+02:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Deep penetration to the hip.** Topical NSAIDs cannot penetrate deeply enough to reach the hip joint. Topical diclofenac works only on superficial joints such as knees and hands."
+          "body": ". Reaches the hip.** The hip is too deep for topical agents."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Broad systemic polyarticular action.** Topical diclofenac acts locally rather than systemically and covers at most two body areas."
+          "body": ". Systemic action for many joints.** Systemic therapy is preferred for many joints."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Effective relief with systemic safety.** Topical diclofenac relieves knee osteoarthritis pain effectively while causing far fewer systemic adverse effects (pp. 787–788)."
+          "body": ". Local relief, safe profile.** This is the rationale."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Disease-modifying cartilage action.** Topical diclofenac treats osteoarthritis symptoms and does not halt structural joint damage."
+          "body": ". Disease modifying.** No disease-modifying OA drugs are available."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Topical diclofenac is first-line for knee osteoarthritis because it relieves pain with minimal systemic exposure.** Topical NSAIDs penetrate superficial joints like the knee and hand while keeping plasma concentrations roughly one-tenth of oral doses. Lower systemic levels reduce gastrointestinal and renal risk, though local skin irritation can occur.\n"
+        "text": "**Topical NSAIDs relieve pain effectively with a high safety margin and no association with acute renal failure or gastrointestinal adverse events; they are less ideal for many joints and are not recommended for the hip because of its depth.**\n"
       },
       {
         "options": [
@@ -125675,7 +125677,7 @@
         ]
       },
       {
-        "text": "\nReference · Hazzard 8e, pp. 787–788. Harrison 22e, p. 2955. Voltaren Arthritis Pain (diclofenac sodium topical gel 1%) drug facts label."
+        "text": "\nReference · Hazzard 8e, pp. 787–788."
       }
     ],
     "content_changed": true
@@ -139324,7 +139326,7 @@
     "id": "mcq-4f5d5e1faeb9ad4a1e952c6c",
     "sourceIndex": 1659,
     "kind": "practice",
-    "q": "An 80-year-old woman with severe knee osteoarthritis has recurrent pain rated 7/10 that limits shopping. A course of three hyaluronic acid injections six months ago initially helped. She has heart failure with an ejection fraction of 35% and stage 3b CKD, and takes furosemide, lisinopril, and carvedilol. Examination shows an effusion and crepitus. She is reluctant to undergo the knee replacement recommended by her surgeon. Which intra-articular option has the strongest guideline support for short-term relief of her knee pain?",
+    "q": "An 80-year-old woman with severe knee osteoarthritis has recurrent pain rated 7/10 that limits shopping. A course of three hyaluronic acid injections six months ago initially helped. She has heart failure with an ejection fraction of 35% and stage 3b CKD, and takes furosemide, lisinopril, and carvedilol. Examination shows an effusion and crepitus. She is reluctant to undergo the knee replacement recommended by her surgeon. Which intra-articular option is most appropriate for short-term relief of her knee pain?",
     "o": [
       "Intra-articular injection using hyaluronic acid",
       "Intra-articular injection using a glucocorticoid",
@@ -139336,7 +139338,7 @@
       1
     ],
     "t": "Hazzard",
-    "explanation": "**Intra-articular glucocorticoids provide the strongest evidence for short-term knee osteoarthritis pain relief.** Glucocorticoid injections typically relieve pain for up to 2 months when oral NSAIDs are unsafe due to heart failure or kidney disease. Clinicians should limit injections to no more than three within 6 months.\n\n**A. Intra-articular hyaluronic acid.** Guidelines conditionally recommend against hyaluronic acid because low-bias trials show minimal benefit.\n**B. Intra-articular glucocorticoid injection.** Glucocorticoid injection is strongly recommended for painful knee osteoarthritis when oral NSAIDs are unsafe (pp. 788–789).\n**C. Platelet-rich plasma injection.** Guidelines strongly recommend against platelet-rich plasma for knee and hip osteoarthritis. Unstandardized preparations remain experimental and belong only in approved clinical trials.\n**D. Mesenchymal stem cell injection.** Mesenchymal stem cell injections are experimental and strongly recommended against for osteoarthritis.\n\nReference · Hazzard 8e, pp. 788–789. Harrison 22e, pp. 2955–2956. ACR/Arthritis Foundation osteoarthritis guideline, 2019.",
+    "explanation": "**Intra-articular glucocorticoid injection can significantly relieve knee OA pain for up to about 2 months; guidelines do not recommend hyaluronic acid, and PRP and stem cell therapy remain experimental.**\n\n**A. Hyaluronic acid.** Not recommended by guidelines.\n**B. Glucocorticoid.** The supported short-term option.\n**C. PRP.** Experimental.\n**D. Stem cells.** Experimental.\n\nReference · Hazzard 8e, pp. 788–789.",
     "ref": "Hazzard Ch 52 — OSTEOARTHRITIS",
     "images": [],
     "topic": 16,
@@ -139345,46 +139347,46 @@
     "chapterTitle": "Osteoarthritis",
     "sourceType": "Hazzard practice",
     "sourceChecked": {
-      "release": "v435",
-      "route": "section-I-recheck",
+      "release": "v670",
+      "route": "source-review",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed.",
       "locator": "pp. 788–789",
       "outcome": "VERIFIED",
-      "changedAt": "2026-11-27T14:52:58+00:00"
+      "changedAt": "2026-12-12T22:57:38+02:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Intra-articular hyaluronic acid.** Guidelines conditionally recommend against hyaluronic acid because low-bias trials show minimal benefit."
+          "body": ". Hyaluronic acid.** Not recommended by guidelines."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Intra-articular glucocorticoid injection.** Glucocorticoid injection is strongly recommended for painful knee osteoarthritis when oral NSAIDs are unsafe (pp. 788–789)."
+          "body": ". Glucocorticoid.** The supported short-term option."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Platelet-rich plasma injection.** Guidelines strongly recommend against platelet-rich plasma for knee and hip osteoarthritis. Unstandardized preparations remain experimental and belong only in approved clinical trials."
+          "body": ". PRP.** Experimental."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Mesenchymal stem cell injection.** Mesenchymal stem cell injections are experimental and strongly recommended against for osteoarthritis."
+          "body": ". Stem cells.** Experimental."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Intra-articular glucocorticoids provide the strongest evidence for short-term knee osteoarthritis pain relief.** Glucocorticoid injections typically relieve pain for up to 2 months when oral NSAIDs are unsafe due to heart failure or kidney disease. Clinicians should limit injections to no more than three within 6 months.\n"
+        "text": "**Intra-articular glucocorticoid injection can significantly relieve knee OA pain for up to about 2 months; guidelines do not recommend hyaluronic acid, and PRP and stem cell therapy remain experimental.**\n"
       },
       {
         "options": [
@@ -139407,7 +139409,7 @@
         ]
       },
       {
-        "text": "\nReference · Hazzard 8e, pp. 788–789. Harrison 22e, pp. 2955–2956. ACR/Arthritis Foundation osteoarthritis guideline, 2019."
+        "text": "\nReference · Hazzard 8e, pp. 788–789."
       }
     ],
     "content_changed": true
@@ -139508,19 +139510,19 @@
     "id": "mcq-72676570be120cbd0d5fbd6d",
     "sourceIndex": 1661,
     "kind": "practice",
-    "q": "An 82-year-old woman hospitalized with pneumonia becomes irritable on the third hospital day, grimaces with movement, and resists care. She has moderate dementia, a positive delirium screen, and difficulty localizing her reported severe generalized pain. Temperature is 37.8°C, heart rate 102, and blood pressure 160/95. Her home medications include donepezil, amlodipine, and acetaminophen 500 mg twice daily for arthritis. While evaluating the new pain and delirium, the team considers acetaminophen as one component of treatment for her osteoarthritis pain. Which approach follows Hazzard's discussion of this drug?",
+    "q": "An 82-year-old woman hospitalized with pneumonia becomes irritable on the third hospital day, grimaces with movement, and resists care. She has moderate dementia, a positive delirium screen, and difficulty localizing her reported severe generalized pain. Temperature is 37.8°C, heart rate 102, and blood pressure 160/95. Her home medications include donepezil, amlodipine, and acetaminophen 500 mg twice daily for arthritis. While evaluating the new pain and delirium, the team considers acetaminophen as one component of treatment for her osteoarthritis pain. Which approach to acetaminophen is appropriate?",
     "o": [
-      "Use a short treatment course within the 3 g/day limit and monitor liver function if prolonged",
+      "Use a short course within the 3 g/day limit and monitor liver tests if prolonged",
       "Use acetaminophen as the most potent oral analgesic for moderate-to-severe osteoarthritis",
       "Titrate acetaminophen up to 4 g/day while reserving liver monitoring for preexisting cirrhosis",
-      "Avoid acetaminophen entirely because trials excluded any role when NSAIDs are contraindicated"
+      "Avoid acetaminophen, since trials leave it no role when NSAIDs are contraindicated"
     ],
     "c": 0,
     "accepted": [
       0
     ],
     "t": "Hazzard",
-    "explanation": "**Limit acetaminophen in osteoarthritis to short courses within 3 g/day and monitor liver function.** Acetaminophen provides only minimal average pain relief in osteoarthritis compared with placebo. The drug remains a conditional option for short courses when oral and topical NSAIDs are contraindicated.\n\n**A. Short course within 3 g/day.** Short courses under 3 g daily with liver monitoring safely frame acetaminophen osteoarthritis use (p. 787).\n**B. Most potent oral analgesic.** Acetaminophen provides relatively weak pain relief compared with oral NSAIDs in osteoarthritis.\n**C. Titrate up to 4 g/day.** Regular osteoarthritis dosing caps acetaminophen at 3 g daily rather than 4 g.\n**D. Avoid acetaminophen completely.** Acetaminophen retains a conditional role when NSAIDs are contraindicated despite modest efficacy.\n\nReference · Hazzard 8e, pp. 787, 1062. Harrison 22e, pp. 2670, 2955. ACR/Arthritis Foundation osteoarthritis guideline, 2019.",
+    "explanation": "**Acetaminophen may help for short treatment courses or when NSAIDs are contraindicated, though some meta-analyses found it no better than placebo; the maximum is 3 g/day, with hepatotoxicity monitoring for prolonged use.**\n\n**A. Short course within 3 g, monitor if prolonged.** This follows the guidance.\n**B. Most potent analgesic.** Its benefit is minimal in some analyses.\n**C. Up to 4 g.** The maximum is 3 g/day, and monitoring is for prolonged use.\n**D. Avoid entirely.** It may help when NSAIDs are contraindicated.\n\nReference · Hazzard 8e, p. 787.",
     "ref": "Hazzard Ch 52 — OSTEOARTHRITIS",
     "images": [],
     "topic": 14,
@@ -139529,46 +139531,46 @@
     "chapterTitle": "Osteoarthritis",
     "sourceType": "Hazzard practice",
     "sourceChecked": {
-      "release": "v369",
-      "route": "round5-audit",
+      "release": "v670",
+      "route": "source-review",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed.",
       "locator": "p. 787",
       "outcome": "VERIFIED",
-      "changedAt": "2026-11-30T07:00:00+00:00"
+      "changedAt": "2026-12-12T22:57:38+02:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Short course within 3 g/day.** Short courses under 3 g daily with liver monitoring safely frame acetaminophen osteoarthritis use (p. 787)."
+          "body": ". Short course within 3 g, monitor if prolonged.** This follows the guidance."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Most potent oral analgesic.** Acetaminophen provides relatively weak pain relief compared with oral NSAIDs in osteoarthritis."
+          "body": ". Most potent analgesic.** Its benefit is minimal in some analyses."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Titrate up to 4 g/day.** Regular osteoarthritis dosing caps acetaminophen at 3 g daily rather than 4 g."
+          "body": ". Up to 4 g.** The maximum is 3 g/day, and monitoring is for prolonged use."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Avoid acetaminophen completely.** Acetaminophen retains a conditional role when NSAIDs are contraindicated despite modest efficacy."
+          "body": ". Avoid entirely.** It may help when NSAIDs are contraindicated."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Limit acetaminophen in osteoarthritis to short courses within 3 g/day and monitor liver function.** Acetaminophen provides only minimal average pain relief in osteoarthritis compared with placebo. The drug remains a conditional option for short courses when oral and topical NSAIDs are contraindicated.\n"
+        "text": "**Acetaminophen may help for short treatment courses or when NSAIDs are contraindicated, though some meta-analyses found it no better than placebo; the maximum is 3 g/day, with hepatotoxicity monitoring for prolonged use.**\n"
       },
       {
         "options": [
@@ -139591,7 +139593,7 @@
         ]
       },
       {
-        "text": "\nReference · Hazzard 8e, pp. 787, 1062. Harrison 22e, pp. 2670, 2955. ACR/Arthritis Foundation osteoarthritis guideline, 2019."
+        "text": "\nReference · Hazzard 8e, p. 787."
       }
     ],
     "content_changed": true
@@ -253540,7 +253542,7 @@
     "id": "mcq-d600c9a0d4fecd98b6747ab0",
     "sourceIndex": 4744,
     "kind": "practice",
-    "q": "An older adult with symptomatic knee osteoarthritis asks how conservative treatment and joint replacement fit together. Which account follows Hazzard?",
+    "q": "An older adult with symptomatic knee osteoarthritis asks how conservative treatment and joint replacement fit together. Which account is correct?",
     "o": [
       "Medication modifies disease progression, while nonpharmacologic treatment is directed toward relief of symptoms.",
       "Joint replacement precedes conservative treatment, which is introduced afterward for persistent symptomatic disease.",
@@ -253552,7 +253554,7 @@
       2
     ],
     "t": "Hazzard",
-    "explanation": "**Conservative therapies treat osteoarthritis symptoms, and joint replacement is considered when conservative care fails.** No approved medication modifies structural joint progression in osteoarthritis. Surgery is an irreversible step reserved for persistent severe pain and disability in fit candidates.\n\n**A. Medication modifies disease progression.** Current osteoarthritis drugs relieve pain and stiffness without altering structural progression.\n**B. Replacement precedes conservative care.** Joint replacement follows failed conservative care rather than preceding it. Surgery is reserved for severe refractory disability after maximal nonsurgical treatment.\n**C. Symptoms first then replacement.** Nonsurgical therapies manage osteoarthritis symptoms before shared decision-making considers joint replacement (p. 779). Persistent pain and functional loss despite maximal therapy warrant surgical evaluation.\n**D. Disease-modifying medication next.** No disease-modifying osteoarthritis drug exists as an escalation step.\n\nReference · Hazzard 8e, pp. 779, 788–790. Harrison 22e, pp. 2955–2956.",
+    "explanation": "**Nonpharmacologic and pharmacologic therapies treat OA symptoms, with no disease-modifying treatments currently available; joint replacement and other surgery are considered when conservative therapies fail.**\n\n**A. Drugs modify disease.** No disease-modifying drugs exist.\n**B. Replacement first.** Surgery comes after conservative care fails.\n**C. Conservative care for symptoms, then replacement.** This is the sequence.\n**D. DMOAD next.** None are available.\n\nReference · Hazzard 8e, pp. 779, 788–789.",
     "ref": "Hazzard 8e Ch 52 · p779",
     "images": [],
     "topic": 16,
@@ -253563,46 +253565,46 @@
     "source": "drill",
     "drillNumber": 2,
     "sourceChecked": {
-      "release": "v435",
-      "route": "section-I-recheck",
+      "release": "v670",
+      "route": "source-review",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed.",
-      "locator": "p. 779",
+      "locator": "p. 779; pp. 788–789",
       "outcome": "VERIFIED",
-      "changedAt": "2026-10-10T18:59:20.876573+03:00"
+      "changedAt": "2026-12-12T22:57:38+02:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Medication modifies disease progression.** Current osteoarthritis drugs relieve pain and stiffness without altering structural progression."
+          "body": ". Drugs modify disease.** No disease-modifying drugs exist."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Replacement precedes conservative care.** Joint replacement follows failed conservative care rather than preceding it. Surgery is reserved for severe refractory disability after maximal nonsurgical treatment."
+          "body": ". Replacement first.** Surgery comes after conservative care fails."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Symptoms first then replacement.** Nonsurgical therapies manage osteoarthritis symptoms before shared decision-making considers joint replacement (p. 779). Persistent pain and functional loss despite maximal therapy warrant surgical evaluation."
+          "body": ". Conservative care for symptoms, then replacement.** This is the sequence."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Disease-modifying medication next.** No disease-modifying osteoarthritis drug exists as an escalation step."
+          "body": ". DMOAD next.** None are available."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Conservative therapies treat osteoarthritis symptoms, and joint replacement is considered when conservative care fails.** No approved medication modifies structural joint progression in osteoarthritis. Surgery is an irreversible step reserved for persistent severe pain and disability in fit candidates.\n"
+        "text": "**Nonpharmacologic and pharmacologic therapies treat OA symptoms, with no disease-modifying treatments currently available; joint replacement and other surgery are considered when conservative therapies fail.**\n"
       },
       {
         "options": [
@@ -253625,15 +253627,16 @@
         ]
       },
       {
-        "text": "\nReference · Hazzard 8e, pp. 779, 788–790. Harrison 22e, pp. 2955–2956."
+        "text": "\nReference · Hazzard 8e, pp. 779, 788–789."
       }
-    ]
+    ],
+    "content_changed": true
   },
   {
     "id": "mcq-edd8a68dfbe51469e43da126",
     "sourceIndex": 4745,
     "kind": "practice",
-    "q": "Hazzard describes 90 genome-wide significant genetic risk loci for osteoarthritis. Which interpretation of these findings is supported by the chapter?",
+    "q": "Genome-wide studies have identified 90 significant genetic risk loci for osteoarthritis. Which interpretation is correct?",
     "o": [
       "Small effects across cartilage structure and inflammatory pathways",
       "Large effects across cartilage structure and inflammatory pathways",
@@ -253645,7 +253648,7 @@
       0
     ],
     "t": "Hazzard",
-    "explanation": "**Osteoarthritis susceptibility is polygenic and varies by joint.** Shared genes may account for roughly 60%–65% of susceptibility at the hip or hand.\n\n**A. Small effects across pathways.** Individual loci have small effects. The associated genes include those encoding type II collagen and several interleukins.\n**B. Large effects across pathways.** The range of pathways fits, but each locus contributes only a small increment in risk.\n**C. Small effects confined to matrix structure.** This omits inflammatory signaling genes such as those encoding interleukins.\n**D. Large effects confined to matrix structure.** Both the effect size and the proposed restriction are wrong. A structural gene such as COL2A1 is one of many contributors.\n\nReference · Hazzard 8e, p. 780. Harrison 22e, p. 2951.",
+    "explanation": "**The 90 OA loci each have a small effect; they include genes for cartilage matrix proteins such as type II collagen and for interleukins, as well as estrogen and vitamin D receptor genes and genes related to height, hip shape and bone area.**\n\n**A. Small effects, cartilage and inflammation.** This is correct.\n**B. Large effects.** The effects are small.\n**C. Cartilage only.** Inflammatory and other pathways are involved.\n**D. Large effects, cartilage only.** Both parts are wrong.\n\nReference · Hazzard 8e, p. 780.",
     "ref": "Hazzard 8e Ch 52 · p780",
     "images": [],
     "topic": 16,
@@ -253656,46 +253659,46 @@
     "source": "drill",
     "drillNumber": 4,
     "sourceChecked": {
-      "release": "v663",
+      "release": "v670",
       "route": "source-review",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed.",
-      "locator": "pp. 780 · Harrison 22e p. 2951",
+      "locator": "p. 780",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-12T21:36:40+02:00"
+      "changedAt": "2026-12-12T22:57:38+02:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Small effects across pathways.** Individual loci have small effects. The associated genes include those encoding type II collagen and several interleukins."
+          "body": ". Small effects, cartilage and inflammation.** This is correct."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Large effects across pathways.** The range of pathways fits, but each locus contributes only a small increment in risk."
+          "body": ". Large effects.** The effects are small."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Small effects confined to matrix structure.** This omits inflammatory signaling genes such as those encoding interleukins."
+          "body": ". Cartilage only.** Inflammatory and other pathways are involved."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Large effects confined to matrix structure.** Both the effect size and the proposed restriction are wrong. A structural gene such as COL2A1 is one of many contributors."
+          "body": ". Large effects, cartilage only.** Both parts are wrong."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Osteoarthritis susceptibility is polygenic and varies by joint.** Shared genes may account for roughly 60%–65% of susceptibility at the hip or hand.\n"
+        "text": "**The 90 OA loci each have a small effect; they include genes for cartilage matrix proteins such as type II collagen and for interleukins, as well as estrogen and vitamin D receptor genes and genes related to height, hip shape and bone area.**\n"
       },
       {
         "options": [
@@ -253718,7 +253721,7 @@
         ]
       },
       {
-        "text": "\nReference · Hazzard 8e, p. 780. Harrison 22e, p. 2951."
+        "text": "\nReference · Hazzard 8e, p. 780."
       }
     ],
     "content_changed": true
@@ -253739,7 +253742,7 @@
       3
     ],
     "t": "Hazzard",
-    "explanation": "**A 2000 cells/mm³ synovial leukocyte threshold separates noninflammatory osteoarthritis from inflammatory or infectious arthritis.** Noninflammatory osteoarthritis fluid is clear and viscous with fewer than 2000 white cells/mm³. Inflammatory fluid contains 2000 to 50,000 cells/mm³ and requires crystal microscopy plus Gram stain and culture.\n\n**A. 500 cells/mm³ threshold.** A 500 cells/mm³ cutoff is too low and misclassifies typical osteoarthritis effusions.\n**B. 10,000 cells/mm³ threshold.** A 10,000 cells/mm³ cutoff misses inflammatory effusions between 2000 and 10,000 cells/mm³.\n**C. 50,000 cells/mm³ threshold.** A 50,000 cells/mm³ cutoff marks the upper inflammatory range rather than the osteoarthritis boundary.\n**D. 2000 cells/mm³ threshold.** Synovial fluid below 2000 cells/mm³ is noninflammatory and fits osteoarthritis (p. 783). Counts above 2000 cells/mm³ require excluding inflammatory, crystal, and infectious arthritis.\n\nReference · Hazzard 8e, p. 783. Harrison 22e, p. 2946.",
+    "explanation": "**Synovial fluid in OA often shows a white cell count below 2000 cells/mm³; above 2000 suggests an inflammatory or infectious arthritis.**\n\n**A. 500.** Not the cutoff.\n**B. 10,000.** Not the cutoff.\n**C. 50,000.** Not the cutoff.\n**D. 2000.** This is the cutoff.\n\nReference · Hazzard 8e, p. 783.",
     "ref": "Hazzard 8e Ch 52 · p783",
     "images": [],
     "topic": 16,
@@ -253754,34 +253757,34 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". 500 cells/mm³ threshold.** A 500 cells/mm³ cutoff is too low and misclassifies typical osteoarthritis effusions."
+          "body": ". 500.** Not the cutoff."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". 10,000 cells/mm³ threshold.** A 10,000 cells/mm³ cutoff misses inflammatory effusions between 2000 and 10,000 cells/mm³."
+          "body": ". 10,000.** Not the cutoff."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". 50,000 cells/mm³ threshold.** A 50,000 cells/mm³ cutoff marks the upper inflammatory range rather than the osteoarthritis boundary."
+          "body": ". 50,000.** Not the cutoff."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". 2000 cells/mm³ threshold.** Synovial fluid below 2000 cells/mm³ is noninflammatory and fits osteoarthritis (p. 783). Counts above 2000 cells/mm³ require excluding inflammatory, crystal, and infectious arthritis."
+          "body": ". 2000.** This is the cutoff."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**A 2000 cells/mm³ synovial leukocyte threshold separates noninflammatory osteoarthritis from inflammatory or infectious arthritis.** Noninflammatory osteoarthritis fluid is clear and viscous with fewer than 2000 white cells/mm³. Inflammatory fluid contains 2000 to 50,000 cells/mm³ and requires crystal microscopy plus Gram stain and culture.\n"
+        "text": "**Synovial fluid in OA often shows a white cell count below 2000 cells/mm³; above 2000 suggests an inflammatory or infectious arthritis.**\n"
       },
       {
         "options": [
@@ -253804,24 +253807,24 @@
         ]
       },
       {
-        "text": "\nReference · Hazzard 8e, p. 783. Harrison 22e, p. 2946."
+        "text": "\nReference · Hazzard 8e, p. 783."
       }
     ],
     "content_changed": true,
     "sourceChecked": {
-      "release": "v369",
-      "route": "round5-audit",
+      "release": "v670",
+      "route": "source-review",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed.",
       "locator": "p. 783",
       "outcome": "VERIFIED",
-      "changedAt": "2026-11-30T07:00:00+00:00"
+      "changedAt": "2026-12-12T22:57:38+02:00"
     }
   },
   {
     "id": "mcq-ec192fada41f3259be29772f",
     "sourceIndex": 4747,
     "kind": "practice",
-    "q": "Which physical-therapy plan best reflects the chapter's approach to advanced knee osteoarthritis?",
+    "q": "Which physical-therapy plan is appropriate for advanced knee osteoarthritis?",
     "o": [
       "Begin with isotonic squats and stair-climbing drills, then taper toward flexibility stretching",
       "Begin with mobilization and isometric exercises, then progress to isotonic and aerobic work",
@@ -253833,7 +253836,7 @@
       1
     ],
     "t": "Hazzard",
-    "explanation": "**Advanced knee osteoarthritis exercise starts with mobilization and isometrics before isotonic and aerobic work.** Isometric training strengthens quadriceps without moving painful joints, whereas isotonic exercises load the joint through motion. Water-based exercise offers a gentler option for severely deconditioned patients.\n\n**A. Isotonic squats before stretching.** Starting with loaded squats and stairs reverses the safe rehabilitation sequence.\n**B. Mobilization and isometrics first.** Stepwise progression from flexibility and isometrics to isotonic and aerobic work builds strength safely (pp. 784, 786).\n**C. Electrical stimulation and manual therapy.** Transcutaneous electrical nerve stimulation and standalone manual therapy do not rebuild muscle strength.\n**D. Heavy weightlifting and running.** Heavy weightlifting and brisk running place excessive mechanical stress on arthritic knees.\n\nReference · Hazzard 8e, pp. 784–786, Figure 52-5. Harrison 22e, p. 2954. NICE guideline NG226, 2022, recommendation 1.3.6.",
+    "explanation": "**In advanced OA, mobilization (stretching and flexibility) and isometric strengthening exercises come first, progressing toward isotonic strengthening and aerobic exercise; strenuous exercise such as stair climbing, heavy weightlifting and running is approached cautiously.**\n\n**A. Isotonic squats first.** Isotonic work comes later.\n**B. Mobilization and isometrics, then progress.** This is the plan.\n**C. TENS and manual therapy.** Both are recommended against for knee OA.\n**D. Heavy lifting and running.** These are approached with caution.\n\nReference · Hazzard 8e, pp. 784–786, Figure 52-5.",
     "ref": "Hazzard 8e Ch 52 · p784",
     "images": [],
     "topic": 16,
@@ -253844,46 +253847,46 @@
     "source": "drill",
     "drillNumber": 8,
     "sourceChecked": {
-      "release": "v369",
-      "route": "round5-audit",
+      "release": "v670",
+      "route": "source-review",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed.",
-      "locator": "pp. 784, 786",
+      "locator": "p. 784; p. 786",
       "outcome": "VERIFIED",
-      "changedAt": "2026-11-30T07:00:00+00:00"
+      "changedAt": "2026-12-12T22:57:38+02:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Isotonic squats before stretching.** Starting with loaded squats and stairs reverses the safe rehabilitation sequence."
+          "body": ". Isotonic squats first.** Isotonic work comes later."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Mobilization and isometrics first.** Stepwise progression from flexibility and isometrics to isotonic and aerobic work builds strength safely (pp. 784, 786)."
+          "body": ". Mobilization and isometrics, then progress.** This is the plan."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Electrical stimulation and manual therapy.** Transcutaneous electrical nerve stimulation and standalone manual therapy do not rebuild muscle strength."
+          "body": ". TENS and manual therapy.** Both are recommended against for knee OA."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Heavy weightlifting and running.** Heavy weightlifting and brisk running place excessive mechanical stress on arthritic knees."
+          "body": ". Heavy lifting and running.** These are approached with caution."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Advanced knee osteoarthritis exercise starts with mobilization and isometrics before isotonic and aerobic work.** Isometric training strengthens quadriceps without moving painful joints, whereas isotonic exercises load the joint through motion. Water-based exercise offers a gentler option for severely deconditioned patients.\n"
+        "text": "**In advanced OA, mobilization (stretching and flexibility) and isometric strengthening exercises come first, progressing toward isotonic strengthening and aerobic exercise; strenuous exercise such as stair climbing, heavy weightlifting and running is approached cautiously.**\n"
       },
       {
         "options": [
@@ -253906,7 +253909,7 @@
         ]
       },
       {
-        "text": "\nReference · Hazzard 8e, pp. 784–786, Figure 52-5. Harrison 22e, p. 2954. NICE guideline NG226, 2022, recommendation 1.3.6."
+        "text": "\nReference · Hazzard 8e, pp. 784–786, Figure 52-5."
       }
     ],
     "content_changed": true
@@ -253927,7 +253930,7 @@
       2
     ],
     "t": "Hazzard",
-    "explanation": "**Topical treatment depends on reaching the painful tissue through the skin.** A nonsteroidal anti-inflammatory drug or capsaicin applied over the knee can relieve local pain.\n\n**A. Renal failure and ulcer bleeding.** Topical NSAIDs have high safety with minimal systemic toxicity compared with oral drugs.\n**B. Higher systemic drug levels.** Skin absorption produces plasma NSAID levels roughly one-tenth of an equivalent oral dose.\n**C. Depth of the joint.** The hip lies too far beneath the skin for either agent to reach its target effectively.\n**D. Cutaneous pain fibers.** Capsaicin acts on peripheral sensory fibers. Hip joint depth, not an absence of these fibers in the skin, limits its efficacy.\n\nReference · Hazzard 8e, p. 787. Harrison 22e, p. 2955. ACR/Arthritis Foundation osteoarthritis guideline, 2019.",
+    "explanation": "**Topical capsaicin has not shown benefit for hip OA, and topical NSAIDs are not recommended there, because the joint lies too deep under the skin for topical agents to work.**\n\n**A. Renal failure and bleeding.** Topical NSAIDs are not linked to these.\n**B. Higher systemic levels.** Topical use gives lower systemic exposure.\n**C. Joint too deep.** This is the reason.\n**D. No skin nociceptors.** Capsaicin acts on c-nociceptors; depth is the problem.\n\nReference · Hazzard 8e, p. 787.",
     "ref": "Hazzard 8e Ch 52 · p787",
     "images": [],
     "topic": 16,
@@ -253942,34 +253945,34 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Renal failure and ulcer bleeding.** Topical NSAIDs have high safety with minimal systemic toxicity compared with oral drugs."
+          "body": ". Renal failure and bleeding.** Topical NSAIDs are not linked to these."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Higher systemic drug levels.** Skin absorption produces plasma NSAID levels roughly one-tenth of an equivalent oral dose."
+          "body": ". Higher systemic levels.** Topical use gives lower systemic exposure."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Depth of the joint.** The hip lies too far beneath the skin for either agent to reach its target effectively."
+          "body": ". Joint too deep.** This is the reason."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Cutaneous pain fibers.** Capsaicin acts on peripheral sensory fibers. Hip joint depth, not an absence of these fibers in the skin, limits its efficacy."
+          "body": ". No skin nociceptors.** Capsaicin acts on c-nociceptors; depth is the problem."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Topical treatment depends on reaching the painful tissue through the skin.** A nonsteroidal anti-inflammatory drug or capsaicin applied over the knee can relieve local pain.\n"
+        "text": "**Topical capsaicin has not shown benefit for hip OA, and topical NSAIDs are not recommended there, because the joint lies too deep under the skin for topical agents to work.**\n"
       },
       {
         "options": [
@@ -253992,24 +253995,24 @@
         ]
       },
       {
-        "text": "\nReference · Hazzard 8e, p. 787. Harrison 22e, p. 2955. ACR/Arthritis Foundation osteoarthritis guideline, 2019."
+        "text": "\nReference · Hazzard 8e, p. 787."
       }
     ],
     "content_changed": true,
     "sourceChecked": {
-      "release": "v369",
-      "route": "round5-audit",
+      "release": "v670",
+      "route": "source-review",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed.",
       "locator": "p. 787",
       "outcome": "VERIFIED",
-      "changedAt": "2026-11-30T07:00:00+00:00"
+      "changedAt": "2026-12-12T22:57:38+02:00"
     }
   },
   {
     "id": "mcq-cb17c35c722f778617411a6e",
     "sourceIndex": 4749,
     "kind": "practice",
-    "q": "An older adult with hip osteoarthritis has stable CKD stage IV and an eGFR of 24 cc/min. An oral analgesic is being considered for a brief pain flare; there is no liver disease. Which approach best follows the chapter's renal-safety advice?",
+    "q": "An older adult with hip osteoarthritis has stable CKD stage IV and an eGFR of 24 cc/min. An oral analgesic is being considered for a brief pain flare; there is no liver disease. Which approach is safest for her kidneys?",
     "o": [
       "Use oral celecoxib for pain control and monitor kidney function closely.",
       "Use oral ibuprofen with a proton-pump inhibitor and reassess pain control.",
@@ -254021,7 +254024,7 @@
       2
     ],
     "t": "Hazzard",
-    "explanation": "**Patients with CKD stage 4 or eGFR below 30 mL/min should avoid all NSAIDs.** Nonselective NSAIDs, COX-2 inhibitors, and salicylates risk acute kidney injury and worsening renal function. Short-course acetaminophen is safer for a hip flare because topical NSAIDs cannot reach the hip.\n\n**A. Oral celecoxib with monitoring.** COX-2 inhibitors are nephrotoxic and remain contraindicated when eGFR is below 30 mL/min.\n**B. Ibuprofen with proton-pump inhibitor.** Proton-pump inhibitors protect the stomach but do not prevent NSAID nephrotoxicity.\n**C. Short-course oral acetaminophen.** Short-course acetaminophen avoids NSAID kidney injury in stage 4 chronic kidney disease (pp. 787–788).\n**D. Brief low-dose naproxen.** Even brief low-dose naproxen is contraindicated when eGFR falls below 30 mL/min.\n\nReference · Hazzard 8e, pp. 787–788. Harrison 22e, p. 2955. AGS Beers Criteria 2023, Table 6.",
+    "explanation": "**Patients with CKD stage IV or V (eGFR below 30) should avoid NSAIDs, COX-2 inhibitors included; acetaminophen may help for short courses or when NSAIDs are contraindicated.**\n\n**A. Celecoxib.** NSAIDs are avoided below an eGFR of 30.\n**B. Ibuprofen with a PPI.** A PPI protects the stomach, not the kidney.\n**C. Short-course acetaminophen.** This fits stage IV CKD.\n**D. Low-dose naproxen.** Still an NSAID to avoid.\n\nReference · Hazzard 8e, pp. 787–788.",
     "ref": "Hazzard 8e Ch 52 · p788",
     "images": [],
     "topic": 16,
@@ -254032,46 +254035,46 @@
     "source": "drill",
     "drillNumber": 13,
     "sourceChecked": {
-      "release": "v369",
-      "route": "round5-audit",
+      "release": "v670",
+      "route": "source-review",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed.",
       "locator": "pp. 787–788",
       "outcome": "VERIFIED",
-      "changedAt": "2026-11-30T07:00:00+00:00"
+      "changedAt": "2026-12-12T22:57:38+02:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Oral celecoxib with monitoring.** COX-2 inhibitors are nephrotoxic and remain contraindicated when eGFR is below 30 mL/min."
+          "body": ". Celecoxib.** NSAIDs are avoided below an eGFR of 30."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Ibuprofen with proton-pump inhibitor.** Proton-pump inhibitors protect the stomach but do not prevent NSAID nephrotoxicity."
+          "body": ". Ibuprofen with a PPI.** A PPI protects the stomach, not the kidney."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Short-course oral acetaminophen.** Short-course acetaminophen avoids NSAID kidney injury in stage 4 chronic kidney disease (pp. 787–788)."
+          "body": ". Short-course acetaminophen.** This fits stage IV CKD."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Brief low-dose naproxen.** Even brief low-dose naproxen is contraindicated when eGFR falls below 30 mL/min."
+          "body": ". Low-dose naproxen.** Still an NSAID to avoid."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Patients with CKD stage 4 or eGFR below 30 mL/min should avoid all NSAIDs.** Nonselective NSAIDs, COX-2 inhibitors, and salicylates risk acute kidney injury and worsening renal function. Short-course acetaminophen is safer for a hip flare because topical NSAIDs cannot reach the hip.\n"
+        "text": "**Patients with CKD stage IV or V (eGFR below 30) should avoid NSAIDs, COX-2 inhibitors included; acetaminophen may help for short courses or when NSAIDs are contraindicated.**\n"
       },
       {
         "options": [
@@ -254094,7 +254097,7 @@
         ]
       },
       {
-        "text": "\nReference · Hazzard 8e, pp. 787–788. Harrison 22e, p. 2955. AGS Beers Criteria 2023, Table 6."
+        "text": "\nReference · Hazzard 8e, pp. 787–788."
       }
     ],
     "content_changed": true
