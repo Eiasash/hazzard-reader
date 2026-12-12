@@ -2,6 +2,13 @@
   "schema": 1,
   "releases": [
     {
+      "version": "v658",
+      "date": "2026-12-12",
+      "changes": [
+        "Book pages: a How to read box with a memory hook now sits under 35 scoring, staging and criteria tables (CURB-65, NIA-AA, pressure-injury stages, RA and lupus criteria, fall screens and more); 55 question explanations drop the paragraph that only repeated the question."
+      ]
+    },
+    {
       "version": "v657",
       "date": "2026-12-12",
       "changes": [

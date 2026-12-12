@@ -42,6 +42,14 @@ Type 1 diabetes is a condition characterized by destruction of the insulin-produ
 
 ![Table 99-1](hazzard8e_ch99_table99-1_p1560.webp)
 
+<p data-content-block="how-to-read"><strong>How to read the diagnostic criteria for diabetes and prediabetes</strong></p>
+
+- **What it is for:** three tests that classify glycemic status in every adult, with the same cut-offs at any age: glycated hemoglobin (A1C), fasting plasma glucose (FPG, after at least 8 hours without calories) and the 2-hour value of the oral glucose tolerance test (OGTT).
+- **Diabetes:** A1C 6.5% or more, FPG 7.0 mmol/L (126 mg/dL) or more, or 2-hour glucose 11.1 mmol/L (200 mg/dL) or more.
+- **Prediabetes:** A1C 5.7–6.4%, FPG 5.6–6.9 mmol/L (100–125 mg/dL), 2-hour glucose 7.8–11.0 mmol/L (140–199 mg/dL); below these is normal.
+- **Exam trap:** one abnormal value is not yet the diagnosis; it is confirmed on a separate day. Anything that shortens red-cell survival (blood loss, hemolysis, hemoglobinopathy, severe liver or kidney disease) falsely lowers A1C, so a glucose test decides then.
+- **Memory hook:** the diabetes thresholds climb with the test's length: the **A**1C crosses 6.5%, the **F**ast crosses 7 mmol/L, the **O**GTT crosses 11.1 mmol/L, in the order **A-F-O**, "**A** **F**ull **O**verdose" of sugar.
+
 > Current practice (not the book): A random plasma glucose ≥200 mg/dL with classic symptoms of hyperglycemia or a hyperglycemic crisis also establishes diabetes; without unequivocal hyperglycemia, the diagnosis needs two abnormal results, either from two different tests, which may be drawn at the same time (e.g., A1C and fasting plasma glucose), or from the same test at two time points — ADA Standards of Care, 2026 (Section 2, recommendations 2.1a–2.1b, Table 2.1).
 
 ![Table 99-2: Drugs that may increase glucose levels (p. 1560)](hazzard8e_ch99_table99-2_p1560.webp)
@@ -392,6 +400,15 @@ Some of the risk factors for CVD among diabetic patients include hyperglycemia, 
 <span id="exam-mcq-dfd19ed053a8fd2e83f6dd49" data-exam-ids="mcq-05fcd2cc3d52e4ec75c5cf4b mcq-25bc482e2e15dfa244621080 mcq-dfd19ed053a8fd2e83f6dd49" data-exam-read-page="1571" data-reader-metadata="exam"></span>
 
 ![Table 99-6](hazzard8e_ch99_table99-6_p1571.webp)
+
+<p data-content-block="how-to-read"><strong>How to read the overall-health framework for glycemic targets (age 65 and older)</strong></p>
+
+- **What it is for:** the 2019 Endocrine Society framework sorts older adults with diabetes into three health groups by comorbidity, cognition and function, then sets glucose and A1C (glycated hemoglobin) targets; age alone is not used.
+- **Group 1, good health:** no comorbidity or 1–2 non-diabetes chronic illnesses, no impairment in activities of daily living (ADL) and at most 1 in instrumental activities (IADL). **Group 2, intermediate:** 3 or more chronic illnesses, mild cognitive impairment or early dementia, or 2 or more IADL impairments. **Group 3, poor health:** any one of an end-stage condition (metastatic cancer, oxygen-dependent lung disease, dialysis, advanced heart failure), moderate to severe dementia, 2 or more ADL impairments or long-term nursing-home residence.
+- **A1C ceilings:** under 7.5% (group 1), under 8.0% (group 2), under 8.5% (group 3).
+- **With insulin, sulfonylureas or glinides:** each ceiling gains a floor: 7.0–7.5%, 7.5–8.0%, 8.0–8.5%, and glucose targets rise (fasting 5.0–8.3, 5.6–8.3 and 5.6–10.0 mmol/L, that is 90–150, 100–150 and 100–180 mg/dL).
+- **Exam trap:** an A1C below the floor on insulin signals overtreatment, not success, yet the floor does not replace asking about hypoglycemia; above 8.5% (mean glucose about 11.1 mmol/L, 200 mg/dL) brings glycosuria, dehydration, hyperglycemic crisis and poor wound healing.
+- **Memory hook:** **Good, Middle, Poor = 7.5, 8, 8.5**: each step down in health lets the A1C ceiling **rise half a point**, and a hypoglycemia drug adds a **floor half a point below** it.
 
 > Current practice (not the book): For healthy older adults an A1C goal below 7.0–7.5% is reasonable. With CGM, aim for more than 70% in 70–180 mg/dL and less than 4% below 70 mg/dL. In complex/intermediate health, individualize toward A1C below 8%, more than 50% in range and less than 1% below 70 mg/dL. In very complex/poor health, use symptoms and glucose readings to avoid hypoglycemia and symptomatic hyperglycemia. For short-term skilled nursing after hospitalization, use glucose 100–200 mg/dL. [ADA Standards of Care, 2026, §13](https://doi.org/10.2337/dc26-s013) (13.7a–c, Tables 13.2–13.3; Table 13.2 prints ≥70%, ≤4% at ≤70 mg/dL and ≥50%); CGM targets: [International Consensus on Time in Range, 2019](https://doi.org/10.2337/dci19-0028) (Table 3).
 

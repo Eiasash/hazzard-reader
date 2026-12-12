@@ -143,6 +143,15 @@ Acute onset and inattention are the central features of delirium. Determining th
 
 <sub>A complete listing of information about delirium tools, along with critical performance characteristics, can be found online from the Network for Investigation of Delirium: Unifying Scientists at https://deliriumnetwork.org/measurement/adult-delirium-info-cards/.</sub>
 
+<p data-content-block="how-to-read"><strong>How to read the delirium screening tests</strong></p>
+
+- **What they are for:** bedside screens for delirium in older patients; pick the one built for the setting: ward and general (Confusion Assessment Method [CAM], 4AT), intensive care unit (CAM-ICU, nonverbal tasks), emergency department (Delirium Triage Screen then brief CAM), nurses' routine rounds (Nursing Delirium Screening Scale, 0–10), nursing home and emergency department (Recognizing Acute Delirium as part of Routine [RADAR], 3 observed items).
+- **The CAM rule behind most of them:** feature 1 acute onset or fluctuating course plus feature 2 inattention, plus either feature 3 disorganized thinking or feature 4 altered level of consciousness (3 of 4 features, the first two required).
+- **Two-step tools:** the Ultra-Brief 2-item screen (day of the week; months of the year backwards from December) is positive if either answer is wrong, and then the 3-minute CAM interview confirms; the Delirium Triage Screen ("LUNCH" spelled backwards) is followed by the brief CAM.
+- **Cut-off to remember:** 4AT scores 0–12 in about 2 minutes; 4 or more suggests possible delirium.
+- **Exam trap:** a screen is not the diagnosis (delirium is a clinical diagnosis from bedside observation, cognitive testing and an informant's account of change from baseline); hypoactive delirium is the common form in older patients and the one most often missed.
+- **Memory hook:** CAM = **C**hange (acute, fluctuating), **A**ttention lost, then **M**uddled thinking or **M**uted consciousness.
+
 ### Prognosis
 
 <span id="ch58-prognosis" data-reader-metadata="exam"></span>Delirium is an important independent determinant of prolonged length of hospital stay, increased mortality, increased rates of nursing home placement, and functional and cognitive decline. Delirium has long been thought to be a reversible, transient condition; however, accumulating evidence brings this into question. Delirium symptoms generally persist for a month or more; as few as 20% of patients attain complete symptom resolution at 6-month follow-up. Cognitive function is impacted for up to a year following delirium, and patients who develop delirium are at increased risk for development of dementia. The chronic detrimental effects are likely related to the duration, severity, and underlying cause(s) of the delirium in addition to the baseline vulnerability of the patient.

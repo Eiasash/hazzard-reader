@@ -37,6 +37,14 @@ Primary or idiopathic osteoporosis has been historically classified as postmenop
 
 > *[sic — The osteopenia cell prints “≤1 but >−2.5”, with a missing minus sign in the upper boundary. Low bone mass has a T-score below −1.0 and above −2.5.]* [DXA practice guideline, 2024](https://pmc.ncbi.nlm.nih.gov/articles/PMC11732917/).
 
+<p data-content-block="how-to-read"><strong>How to read the WHO criteria for osteoporosis</strong></p>
+
+- **What it is for:** the World Health Organization (WHO) classification of bone mineral density (BMD) by T-score, the number of standard deviations from the young-adult peak.
+- **Categories:** normal, above −1; osteopenia (low bone mass), below −1 and above −2.5; osteoporosis, −2.5 or lower; severe osteoporosis, −2.5 or lower with a fragility fracture.
+- **Reading the number:** each 1-unit fall in T-score roughly doubles a woman's fracture risk; osteopenia still needs follow-up for further bone loss.
+- **Exam trap:** a fragility fracture (from standing height or less) defines osteoporosis without any BMD value, and more than half of hip fractures occur with a T-score better than −2.5, so the T-score alone misses many people at risk.
+- **Memory hook:** **One** below is **O**steopenia, **two and a half** below is **P**orosis: "**minus one, pen; minus two-point-five, pores**".
+
 ## Epidemiology
 
 Due to the increasing osteoporosis prevalence with age, the worldwide aging of the population and the changing lifestyle habits, the prevalence of osteoporosis has risen significantly and will continue to in the future. In 2018, the National Osteoporosis Foundation (NOF) announced that 54 million Americans, half of all adults age 50 and older, are at risk of breaking a bone and should be concerned about bone health; this means that approximately 10 million adults in the United States have osteoporosis, with an additional 43 million having low bone mass. In addition, women have more than 250,000 and 500,000 hip and spine fractures per year, respectively. Men account for an additional 250,000 fractures per year, of which 75,000 are hip fractures.

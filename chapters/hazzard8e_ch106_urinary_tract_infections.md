@@ -104,6 +104,15 @@ Based on above-mentioned evidence, it is reasonable to delay empiric antibiotics
 
 ![Table 106-3](hazzard8e_ch106_table-106-3_p1705.webp)
 
+<p data-content-block="how-to-read"><strong>How to read the 2012 SHEA (revised McGeer) surveillance definitions for UTI without a catheter</strong></p>
+
+- **What it is for:** the Society for Healthcare Epidemiology of America (SHEA) revision of the McGeer criteria counts urinary tract infections (UTI) in long-term care residents without an indwelling catheter for infection surveillance, not for deciding treatment.
+- **Clinical arm, any one of three:** (1) acute dysuria, or acute pain, swelling or tenderness of the testes, epididymis or prostate; (2) fever or leukocytosis plus 1 or more localizing signs (costovertebral angle pain, suprapubic pain, gross hematuria, new or marked increase in incontinence, urgency or frequency); (3) without fever, 2 or more of those localizing signs.
+- **Microbiology arm, required as well:** at least 10⁵ colony-forming units (cfu)/mL of no more than 2 species in a voided sample, or at least 10² cfu/mL of any organisms from an in-and-out catheter.
+- **Definitions:** fever is a single oral temperature over 37.8°C, repeated oral over 37.2°C, rectal over 37.5°C or a rise of more than 1.1°C over baseline; leukocytosis is neutrophils over 14 × 10⁹/L or a left shift (bands over 6% or 1.5 × 10⁹/L or more).
+- **Exam trap:** McGeer and the 2012 revision are surveillance definitions and are not recommended for clinical decisions (that is Loeb, Table 106-4); a behavior change or a fall alone does not qualify.
+- **Memory hook:** **McGeer counts, Loeb treats**: surveillance needs **symptoms AND a culture**.
+
 Both original McGeer and revised McGeer criteria were developed to perform surveillance in nursing homes and therefore are not recommended for clinical decision-making. Loeb minimum criteria were specifically developed for clinical decision-making and require presence of localizing signs and symptoms making these challenging for clinicians to proceed with decision-making when nonspecific signs and symptoms are present. As in community-dwelling older adults, LTC residents with vague, nonspecific symptoms should first be observed for the evolution of symptoms, hydration should be optimized, and alternative diagnoses should be considered. Providers should consider holding medications such as antipsychotics and/or diuretics, if possible, to see if symptoms improve. In PALTC settings, these observation, evaluation, and intervention measures can be combined in an order set which is usually referred to as “active monitoring” protocol. An active monitoring protocol usually consists of an order set that specifies frequent monitoring intervals for vital signs, hydration status (eg, fluid intake), and clinical signs and symptoms. This helps nursing home staff to identify any further change in condition. The protocol also includes orders on how to maintain hydration status of the resident (eg, by specifying the amount of fluid the resident should be offered at predefined intervals). Finally, the protocol outlines when a physician should be notified (eg, if signs and symptoms worsen or do not resolve, if new signs and symptoms arise, or if fluid intake is less than a certain predefined amount).
 
 More recent consensus-based criteria incorporate the use of active monitoring protocol. These consensus-based criteria/guidance include the Agency for Healthcare Research and Quality (AHRQ) decision tool, Improving Outcomes of UTI (IOU) Consensus Guideline, and International Delphi Consensus decision tool (Table 106-4).
@@ -111,6 +120,15 @@ More recent consensus-based criteria incorporate the use of active monitoring pr
 <a id="p1706"></a>**[p. 1706]**
 
 ![Table 106-4](hazzard8e_ch106_table-106-4_p1706.webp)
+
+<p data-content-block="how-to-read"><strong>How to read the consensus criteria for suspected UTI in postacute and long-term care</strong></p>
+
+- **What it is for:** four bedside rules for when to start antibiotics for a suspected urinary tract infection (UTI) in a postacute or long-term care resident; read each row first without a catheter, then with one.
+- **Loeb minimum criteria (no catheter):** acute dysuria alone, or fever (37.8°C, or 1.3°C over baseline) with at least 1 new or worse sign: urgency, frequency, gross hematuria, suprapubic or costovertebral angle tenderness, incontinence. **With a catheter:** at least 1 of fever, rigors, new delirium or costovertebral angle tenderness.
+- **Agency for Healthcare Research and Quality (AHRQ) tool:** the same frame plus a third route, 2 or more localizing signs without fever, and an active monitoring order set (repeated observations, set fluid offers, triggers to call the physician) when criteria are not met; with a catheter it adds back or flank pain, a dramatic change in mental status and hypotension.
+- **Improving Outcomes of UTI (IOU) and the International Delphi tool:** IOU calls uncomplicated cystitis likely with dysuria plus gross hematuria, suprapubic pain or frequency/urgency, or with hematuria plus suprapubic pain, and lists warning signs of complicated infection (fever, flank pain, rigors, prostate or scrotal pain, catheter, hypotension, high white cell count). Delphi treats localizing signs with systemic signs, unless the dipstick is negative for both nitrite and leukocyte esterase; with a catheter, remove or replace it and culture before the first dose.
+- **Exam trap:** nonspecific change (behavior change short of delirium, functional decline, a fall, anorexia, foul-smelling urine) without localizing signs is not a UTI by any of these rules: monitor, hydrate and look for another cause; a positive culture or pyuria alone (asymptomatic bacteriuria) is not treated.
+- **Memory hook:** **Loeb = Look for Local signs before the Lab**: no localizing sign, no antibiotic.
 
 <a id="p1707"></a>**[p. 1707]**
 
