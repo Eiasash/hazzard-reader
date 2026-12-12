@@ -837,10 +837,11 @@ function closePanel(){
 }
 const settingsPage=$('[data-pane="tools"]');
 const settingsParts=new Map([['exam-date',$('.settings-exam-date')]]);
-const backupPart=$('[data-pane="backup"]'),settingsBackup=document.createElement('details'),backupSummary=document.createElement('summary');
-settingsBackup.className='settings-group';settingsBackup.id='settingsBackup';backupSummary.textContent='Backup';
-settingsBackup.append(backupSummary,backupPart);settingsPage.append(settingsBackup);
-settingsBackup.addEventListener('toggle',()=>{backupPart.hidden=!settingsBackup.open;});
+// Backup is always open on the Settings page; ?tab=settings&panel=backup shows it alone.
+const backupPart=$('[data-pane="backup"]'),settingsBackup=document.createElement('section');
+settingsBackup.className='settings-appearance';settingsBackup.id='settingsBackup';settingsBackup.setAttribute('aria-labelledby','backupHeading');
+settingsBackup.innerHTML='<h2 id="backupHeading">'+HazzardIcon('box')+'<span>Backup</span></h2>';
+backupPart.hidden=false;settingsBackup.append(backupPart);settingsPage.append(settingsBackup);
 settingsParts.set('backup',settingsBackup);
  // Exam links stay on and printed-book highlighting stays off.
 const examLinkLabel=document.createElement('label'),examLinksToggle=document.createElement('input');
@@ -857,19 +858,24 @@ advanced.append($('#keepOnPhone'),$('#storageProtectionHelp'));
 settingsParts.set('diagnostics',$('#readerDebug'));
 settingsPage.append(settingsPage.querySelector('.settings-exam-date'),offlineGroup,advanced,settingsBackup);
 const appearanceGroup=document.createElement('section');appearanceGroup.className='settings-appearance';
-for(const [selector,icon] of [['#themeLabel','sun'],['#fontLabel','page'],['.settings-controls .settings-label:first-child','text'],['.settings-exam-date label','calendar'],['#settingsBackup>summary','box']]){
+for(const [selector,icon] of [['#themeLabel','sun'],['#fontLabel','page'],['.settings-controls .settings-label:first-child','text'],['.settings-exam-date label','calendar']]){
   document.querySelector(selector)?.insertAdjacentHTML('afterbegin',HazzardIcon(icon)+' ');
 }
  const displayHeading=document.createElement('h2');displayHeading.textContent='Text and theme';appearanceGroup.append(displayHeading,settingsPage.querySelector('.settings-controls'));settingsPage.prepend(appearanceGroup);
 const sectionHeading=document.createElement('div');sectionHeading.className='nav-page-title';
 const sectionTitle=document.createElement('h1');
 sectionHeading.append(sectionTitle);libraryHeader.after(sectionHeading);
-// The Weak spots card's label is in the page's markup; this adds only its topic count.
-function showPracticeWeakSpots(){
+// The Weak spots and Saved questions cards' labels are in the page's markup; this adds only their counts.
+function showPracticeCounts(){
    const label=$('#practiceWeakSpots strong').lastChild;
    HazzardLoadScript('js/mistake-cards.js').then(()=>HazzardMistakeCards.weakSpots()).then(rows=>{
       label.data='Weak spots ('+rows.length+(rows.length===1?' topic)':' topics)');
    }).catch(()=>{label.data='Weak spots';});
+   // The Saved questions card adds the Saved screen's count (HazzardMCQ.savedQuestions).
+   const saved=$('#practiceSaved strong').lastChild;
+   Promise.all([HazzardStudyHome.catalog(),HazzardMCQ.loadAliases()]).then(([all])=>{
+      saved.data='Saved questions ('+HazzardMCQ.savedQuestions(all).length+')';
+   }).catch(()=>{saved.data='Saved questions';});
 }
 let requestedFlashcardScope;
 function displayPane(name,snap=null){
@@ -897,7 +903,7 @@ function displayPane(name,snap=null){
   for(const p of panel.querySelectorAll(':scope > [data-pane]'))p.hidden=p!==pane;
   $('#panelTitle').textContent=pane.dataset.title;
   if(pane.querySelector(':scope > .route-heading'))sectionHeading.setAttribute('aria-hidden','true');else sectionHeading.removeAttribute('aria-hidden');
-  if(name==='practice')showPracticeWeakSpots();
+  if(name==='practice')showPracticeCounts();
   let paneReady=null;
   if(name==='syllabus'){
     const content=$('#syllabusContent');
@@ -965,8 +971,7 @@ function displayPane(name,snap=null){
     HazzardPlan.syncSettings(true);
     const diagnostics=$('#readerDebug');diagnostics.hidden=sectionPage!==diagnostics;
     if(!diagnostics.hidden)paneReady=HazzardLoadScript('js/reader-debug.js').then(()=>HazzardDebug.show());
-    const backupGroup=settingsParts.get('backup');if(backupGroup){backupGroup.open=section===backupGroup||!sectionPage&&!!snap?.surface?.details?.settingsBackup;backupGroup.querySelector('[data-pane]').hidden=!backupGroup.open;}
-    if(section||debug)sectionTitle.textContent=debug?'Diagnostics':section.id==='readerDebug'?'Diagnostics':section.querySelector(':scope>summary,:scope>label')?.textContent||'Settings';
+    if(section||debug)sectionTitle.textContent=debug?'Diagnostics':section.id==='readerDebug'?'Diagnostics':section.querySelector(':scope>summary,:scope>label,:scope>h2')?.textContent||'Settings';
     if(section){if(section.tagName==='DETAILS')section.open=true;const child=section.querySelector('[data-pane]');if(child)child.hidden=false;requestAnimationFrame(()=>{
       section.scrollIntoView({block:'start'});
       for(let host=section.parentElement;host;host=host.parentElement)scrollPositions.set(host,{y:host.scrollTop,from:host.scrollTop});

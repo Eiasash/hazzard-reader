@@ -108,12 +108,11 @@ body #mcqViewport :is(.mcq-result.correct,.mcq-result.wrong,.answer-preview .res
 
 /* Settings follows the same four type roles as the text being adjusted. */
 body #panel[open] [data-pane=tools]:not([hidden]){display:flex;flex-direction:column;gap:14px;padding-block-end:calc(var(--tabs-height) + 24px)}
-#panel [data-pane=tools]>:is(.settings-appearance,.settings-exam-date,#settingsBackup){
+#panel [data-pane=tools]>:is(.settings-appearance,.settings-exam-date){
   display:block;margin:0;padding:14px 16px;border:1px solid var(--panel-edge);border-radius:var(--radius);background:var(--surface);color:var(--ink);font:400 var(--type-body)/1.5 var(--ui)
 }
 #panel [data-pane=tools] :is(.settings-label,.settings-exam-date>label){color:var(--ink);font:600 var(--type-body)/1.5 var(--ui);white-space:nowrap}
-#panel [data-pane=tools] :is(h2,#settingsBackup>summary){color:var(--ink);font:600 var(--type-heading)/1.4 var(--ui)}
-#panel #settingsBackup:not([open])>:not(summary){display:none!important}
+#panel [data-pane=tools] h2{color:var(--ink);font:600 var(--type-heading)/1.4 var(--ui)}
 #panel [data-pane=tools] :is(.settings-controls,.settings-exam-date) :is(small,p[role=status],.meta){font:400 var(--type-small)/1.5 var(--ui)}
 #panel [data-pane=tools] .settings-exam-date #examDateInput{display:inline-block;width:10em;max-width:100%;height:44px;border:1px solid var(--control);border-radius:8px;background:var(--page);color:var(--ink);font:400 var(--type-body)/1.5 var(--ui);padding:6px 10px}
 #panel [data-pane=tools] .settings-exam-date>label{display:block;margin-bottom:6px}
@@ -123,7 +122,6 @@ body #panel[open] [data-pane=tools]:not([hidden]){display:flex;flex-direction:co
 #desk .dashboard-resume{background:var(--surface);border-inline-start:4px solid var(--panel-edge)}
 #readerViewport .reading-sources,#cramBody .reading-sources {font-family:var(--reading)}
 #reader #copy th,#cramBody th{color:var(--muted);font-weight:600}
-#panel #settingsBackup>summary{padding:0;min-height:36px;align-content:center;font-weight:600}
 
 body #chapterHeader[data-tab-root]{padding-inline:16px!important}
 body #chapterHeader[data-tab-root] :is(.library-header,.nav-page-title){padding-inline:0!important;margin-inline:0}
@@ -169,7 +167,7 @@ body #panel[open][data-primary=true]>[data-pane=practice]:not([hidden]){
 #panel[open][data-primary=true]>[data-pane=tools]:not([hidden]){padding-block-start:calc(var(--active-header-height,48px) + 4px);gap:12px}
 #panel [data-pane=tools] [data-theme-choice]{min-width:44px!important;height:auto!important;min-height:40px!important;gap:2px;padding:3px}
 #panel [data-pane=tools] [data-theme-choice] span{font:400 var(--type-small)/1.15 var(--ui)}
-#panel [data-pane=tools] :is(.settings-appearance>h2,#settingsBackup>summary){margin:0;font:600 var(--type-body)/1.45 var(--ui)}
+#panel [data-pane=tools] .settings-appearance>h2{margin:0;font:600 var(--type-body)/1.45 var(--ui)}
 #panel [data-pane=tools] .settings-exam-date{display:grid;grid-template-columns:auto minmax(0,1fr) auto;align-items:center;gap:4px 8px}
 #panel [data-pane=tools] .settings-exam-date>label{margin:0}
 #panel [data-pane=tools] .settings-exam-date #examDateInput{width:100%;min-width:0;height:40px}
@@ -206,7 +204,6 @@ body #chapterHeader.study-header .chapter-heading #chapterHeaderTitle {
 #panel [data-pane=tools] .settings-exam-date {padding-block:4px;grid-template-columns:auto minmax(7em,10em) auto;justify-content:space-between}
 #panel [data-pane=tools] .settings-exam-date #examDateInput {height:36px}
 #panel [data-pane=tools] .settings-exam-date .exam-date-purpose {display:none}
-#panel [data-pane=tools] #settingsBackup {padding-block:3px}
 
 /* Action hierarchy across the reader, question bank and exam modes. */
 body #mcqViewport :is(button.primary,[data-sim-start] button[type=submit]:not(.sitting-row),[data-mcq=next],[data-sim=next]):not(:disabled),
