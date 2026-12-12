@@ -59201,7 +59201,7 @@
     "id": "mcq-d5b75af017acdfc07fa6a4a2",
     "sourceIndex": 788,
     "kind": "practice",
-    "q": "An 81-year-old man has a 2 cm breast mass. Biopsy shows invasive ductal carcinoma that is estrogen-receptor positive, progesterone-receptor positive, and HER2 negative. He has mild cognitive impairment (MMSE 24/30), lives independently with home-aide support, and has well-controlled diabetes and hypertension. Geriatric assessment shows mild functional limitations and good social support. Which drug does Hazzard prefer for adjuvant endocrine therapy in men?",
+    "q": "An 81-year-old man has a 2-cm invasive ductal carcinoma of the breast that is estrogen- and progesterone-receptor positive and HER2 negative. He lives independently with home-aide support, and geriatric assessment shows mild functional limitations. Which drug is preferred for his adjuvant endocrine therapy?",
     "o": [
       "Anastrozole endocrine therapy",
       "Tamoxifen endocrine therapy",
@@ -59213,7 +59213,7 @@
       1
     ],
     "t": "Hazzard",
-    "explanation": "**Tamoxifen is the preferred adjuvant endocrine therapy for hormone receptor-positive male breast cancer.** Clinicians offer tamoxifen for an initial 5 years unless contraindications like thromboembolism exist. Every man with breast cancer also needs a family history and genetic testing evaluation.\n\n**A. Anastrozole endocrine therapy.** Aromatase inhibitors alone fail in men unless paired with gonadal suppression. Clinicians use anastrozole plus GnRH suppression only when tamoxifen is contraindicated.\n**B. Tamoxifen endocrine therapy.** Tamoxifen is the standard first-line adjuvant endocrine agent in men for 5 years (pp. 1404–1406).\n**C. Fulvestrant endocrine therapy.** Fulvestrant is an injected estrogen receptor degrader used for advanced or metastatic disease.\n**D. LHRH agonist therapy.** GnRH agonists suppress testicular hormone production but do not replace adjuvant tamoxifen. Gonadal suppression is paired with an aromatase inhibitor only when tamoxifen is contraindicated.\n\nTrap: Aromatase inhibitors cannot be given alone in men without concurrent gonadal suppression.",
+    "explanation": "**Tamoxifen is the preferred adjuvant endocrine therapy in men.** Male breast cancer is treated with the same adjuvant guidelines used in women of similar stage and receptor status, and a careful family history is mandatory in every man with breast cancer.\n\n**A. Anastrozole.** Aromatase inhibitors are among the agents men with metastatic disease respond to; tamoxifen is the preferred adjuvant drug.\n**B. Tamoxifen.** Tamoxifen is the preferred adjuvant endocrine therapy in men.\n**C. Fulvestrant.** Fulvestrant is not the preferred adjuvant agent in men.\n**D. LHRH agonist.** Androgen deprivation with LHRH agonists is used for metastatic disease, not as the preferred adjuvant drug.\n\nReference · Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 89, pp. 1405–1406",
     "ref": "Hazzard Ch 89 — BREAST DISEASE",
     "images": [],
     "topic": 26,
@@ -59222,46 +59222,46 @@
     "chapterTitle": "BREAST DISEASE",
     "sourceType": "Hazzard practice",
     "sourceChecked": {
-      "release": "v369",
-      "route": "round5-audit",
+      "release": "v670",
+      "route": "fix70c-source-review",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed.",
-      "locator": "pp. 1404–1406, Table 89-4 and Male Breast Cancer",
+      "locator": "pp. 1405–1406",
       "outcome": "VERIFIED",
-      "changedAt": "2026-11-30T07:00:00+00:00"
+      "changedAt": "2026-12-12T23:23:05+02:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Anastrozole endocrine therapy.** Aromatase inhibitors alone fail in men unless paired with gonadal suppression. Clinicians use anastrozole plus GnRH suppression only when tamoxifen is contraindicated."
+          "body": ". Anastrozole.** Aromatase inhibitors are among the agents men with metastatic disease respond to; tamoxifen is the preferred adjuvant drug."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Tamoxifen endocrine therapy.** Tamoxifen is the standard first-line adjuvant endocrine agent in men for 5 years (pp. 1404–1406)."
+          "body": ". Tamoxifen.** Tamoxifen is the preferred adjuvant endocrine therapy in men."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Fulvestrant endocrine therapy.** Fulvestrant is an injected estrogen receptor degrader used for advanced or metastatic disease."
+          "body": ". Fulvestrant.** Fulvestrant is not the preferred adjuvant agent in men."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". LHRH agonist therapy.** GnRH agonists suppress testicular hormone production but do not replace adjuvant tamoxifen. Gonadal suppression is paired with an aromatase inhibitor only when tamoxifen is contraindicated."
+          "body": ". LHRH agonist.** Androgen deprivation with LHRH agonists is used for metastatic disease, not as the preferred adjuvant drug."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Tamoxifen is the preferred adjuvant endocrine therapy for hormone receptor-positive male breast cancer.** Clinicians offer tamoxifen for an initial 5 years unless contraindications like thromboembolism exist. Every man with breast cancer also needs a family history and genetic testing evaluation.\n"
+        "text": "**Tamoxifen is the preferred adjuvant endocrine therapy in men.** Male breast cancer is treated with the same adjuvant guidelines used in women of similar stage and receptor status, and a careful family history is mandatory in every man with breast cancer.\n"
       },
       {
         "options": [
@@ -59284,9 +59284,10 @@
         ]
       },
       {
-        "text": "\nTrap: Aromatase inhibitors cannot be given alone in men without concurrent gonadal suppression."
+        "text": "\nReference · Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 89, pp. 1405–1406"
       }
-    ]
+    ],
+    "content_changed": true
   },
   {
     "id": "mcq-5ce88935d68b9e6531f1c354",
@@ -59675,7 +59676,7 @@
       2
     ],
     "t": "Hazzard",
-    "explanation": "**Comprehensive geriatric assessment uncovers hidden deficits and predicts hospitalization and functional decline.** Routine examinations often miss fall risk, cognitive impairment, polypharmacy, and poor nutrition before systemic therapy. Assessment-guided interventions reduce chemotherapy toxicity and improve quality of life in adults over 65.\n\n**A. Genomic expression profiling.** Oncotype Dx analyzes tumor gene expression to estimate adjuvant chemotherapy benefit. Tumor genomic testing evaluates cancer biology rather than falls or cognitive decline.\n**B. Life expectancy calculator.** Prognostic calculators estimate noncancer survival using baseline age and medical comorbidities. Survival calculators frame overall decisions without uncovering specific treatable geriatric deficits.\n**C. Comprehensive geriatric assessment.** Geriatric assessment systematically evaluates falls, cognition, comorbidities, nutrition, medications, and social support (pp.1401–1402). Identifying those deficits predicts treatment tolerance and guides supportive interventions before systemic therapy.\n**D. Chemotherapy survival calculator.** Survival calculators like PREDICT estimate survival gains from adjuvant breast cancer therapies. Outcome models rely on tumor features rather than screening for functional vulnerability.\n\nTrap: Prognostic calculators and tumor genomics cannot uncover falls, cognitive decline, or hidden frailty.",
+    "explanation": "**A geriatric assessment uncovers age-related deficits not routinely found in a history and physical examination.** Patients over 70 or with multiple comorbidities are first screened with a brief tool such as VES-13 or G8; the cancer-specific assessment identifies older adults with diminished life expectancy or at risk of hospitalization and functional decline.\n\n**A. Oncotype Dx.** Genomic profiling predicts the benefit of chemotherapy from the tumor, not the patient's deficits.\n**B. ePrognosis.** ePrognosis estimates noncancer life expectancy from medical history.\n**C. Geriatric assessment.** This is the structured evaluation that uncovers hidden deficits and risk of decline.\n**D. PREDICT.** PREDICT estimates survival with and without chemotherapy.\n\nReference · Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 89, pp. 1401–1402",
     "ref": "Hazzard 8e (marked) · pp.1401–1402",
     "images": [],
     "topic": 2,
@@ -59686,46 +59687,46 @@
     "topics": [],
     "label": "Source: Hazzard 8e (marked) · pp.1401–1402",
     "sourceChecked": {
-      "release": "v393",
-      "route": "g6-audit",
+      "release": "v670",
+      "route": "fix70c-source-review",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed.",
       "locator": "pp. 1401–1402",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-02"
+      "changedAt": "2026-12-12T23:23:05+02:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Genomic expression profiling.** Oncotype Dx analyzes tumor gene expression to estimate adjuvant chemotherapy benefit. Tumor genomic testing evaluates cancer biology rather than falls or cognitive decline."
+          "body": ". Oncotype Dx.** Genomic profiling predicts the benefit of chemotherapy from the tumor, not the patient's deficits."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Life expectancy calculator.** Prognostic calculators estimate noncancer survival using baseline age and medical comorbidities. Survival calculators frame overall decisions without uncovering specific treatable geriatric deficits."
+          "body": ". ePrognosis.** ePrognosis estimates noncancer life expectancy from medical history."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Comprehensive geriatric assessment.** Geriatric assessment systematically evaluates falls, cognition, comorbidities, nutrition, medications, and social support (pp.1401–1402). Identifying those deficits predicts treatment tolerance and guides supportive interventions before systemic therapy."
+          "body": ". Geriatric assessment.** This is the structured evaluation that uncovers hidden deficits and risk of decline."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Chemotherapy survival calculator.** Survival calculators like PREDICT estimate survival gains from adjuvant breast cancer therapies. Outcome models rely on tumor features rather than screening for functional vulnerability."
+          "body": ". PREDICT.** PREDICT estimates survival with and without chemotherapy."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Comprehensive geriatric assessment uncovers hidden deficits and predicts hospitalization and functional decline.** Routine examinations often miss fall risk, cognitive impairment, polypharmacy, and poor nutrition before systemic therapy. Assessment-guided interventions reduce chemotherapy toxicity and improve quality of life in adults over 65.\n"
+        "text": "**A geriatric assessment uncovers age-related deficits not routinely found in a history and physical examination.** Patients over 70 or with multiple comorbidities are first screened with a brief tool such as VES-13 or G8; the cancer-specific assessment identifies older adults with diminished life expectancy or at risk of hospitalization and functional decline.\n"
       },
       {
         "options": [
@@ -59748,7 +59749,7 @@
         ]
       },
       {
-        "text": "\nTrap: Prognostic calculators and tumor genomics cannot uncover falls, cognitive decline, or hidden frailty."
+        "text": "\nReference · Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 89, pp. 1401–1402"
       }
     ],
     "content_changed": true
@@ -59852,7 +59853,7 @@
     "q": "A 76-year-old woman with limited proficiency in the clinic language presents with her son for a breast lump first noticed four months ago. Imaging and biopsy show a 3.5-cm invasive ductal carcinoma with axillary lymph node involvement. She has limited financial resources, lives in a rural area 145 km from the cancer center, and lacks reliable transportation. Her son works two jobs and has limited availability. In addition to planning guideline-concordant oncologic treatment, which referral is most appropriate to address her barriers to care?",
     "o": [
       "Hospice enrollment, end-of-life counseling, and home comfort care to avoid travel",
-      "Patient navigation, social work, and resource assistance to support treatment delivery",
+      "Patient navigation, social work, and resource assistance to overcome access barriers",
       "Genetic counseling, hereditary testing, and familial risk assessment to guide surgery",
       "Plastic surgery, reconstructive planning, and cosmetic counseling to follow local therapy"
     ],
@@ -59861,7 +59862,7 @@
       1
     ],
     "t": "Hazzard",
-    "explanation": "**Refer patients facing travel, cost, or social barriers to navigation and social work.** Addressing logistical obstacles prevents dangerous treatment delays and undertreatment in curable breast cancer. Patients with limited clinic-language proficiency also require a trained medical interpreter.\n\n**A. Hospice and end-of-life counseling.** Curable node-positive breast cancer warrants timely oncologic therapy rather than hospice enrollment.\n**B. Navigation, social work, and resources.** Patient navigation and social work directly address transportation, financial strain, and caregiver constraints (p. 1406).\n**C. Genetic counseling and hereditary testing.** Hereditary testing guides surgical choices but cannot resolve rural travel or financial barriers.\n**D. Plastic surgery and reconstructive planning.** Post-treatment reconstructive planning fails to solve immediate travel, cost, and support obstacles. Practical resource coordination must occur first so standard cancer therapy can proceed.\n\nReference · Hazzard Ch 89 — BREAST DISEASE.",
+    "explanation": "**Patients at risk of problems with system navigation and social issues should be referred for patient navigation, social work and resource assistance.** Older patients and those with less access to care or lower socioeconomic status have worse breast cancer outcomes, including more delays and less standard therapy.\n\n**A. Hospice.** Her node-positive cancer is treatable; hospice does not address access to treatment.\n**B. Navigation, social work, resources.** This is the referral for navigation and social barriers.\n**C. Genetic counseling.** Genetic testing does not solve transport, cost or support problems.\n**D. Reconstruction planning.** Reconstruction does not address the barriers to getting treatment.\n\nReference · Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 89, p. 1406",
     "ref": "Hazzard Ch 89 — BREAST DISEASE",
     "images": [],
     "topic": 26,
@@ -59870,46 +59871,46 @@
     "chapterTitle": "BREAST DISEASE",
     "sourceType": "Hazzard practice",
     "sourceChecked": {
-      "release": "v558",
-      "route": "v556-h8-option-balance",
+      "release": "v670",
+      "route": "fix70c-source-review",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed.",
-      "locator": "p. 1406, Disparities",
+      "locator": "p. 1406",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-09T01:00:00+02:00"
+      "changedAt": "2026-12-12T23:23:05+02:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Hospice and end-of-life counseling.** Curable node-positive breast cancer warrants timely oncologic therapy rather than hospice enrollment."
+          "body": ". Hospice.** Her node-positive cancer is treatable; hospice does not address access to treatment."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Navigation, social work, and resources.** Patient navigation and social work directly address transportation, financial strain, and caregiver constraints (p. 1406)."
+          "body": ". Navigation, social work, resources.** This is the referral for navigation and social barriers."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Genetic counseling and hereditary testing.** Hereditary testing guides surgical choices but cannot resolve rural travel or financial barriers."
+          "body": ". Genetic counseling.** Genetic testing does not solve transport, cost or support problems."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Plastic surgery and reconstructive planning.** Post-treatment reconstructive planning fails to solve immediate travel, cost, and support obstacles. Practical resource coordination must occur first so standard cancer therapy can proceed."
+          "body": ". Reconstruction planning.** Reconstruction does not address the barriers to getting treatment."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Refer patients facing travel, cost, or social barriers to navigation and social work.** Addressing logistical obstacles prevents dangerous treatment delays and undertreatment in curable breast cancer. Patients with limited clinic-language proficiency also require a trained medical interpreter.\n"
+        "text": "**Patients at risk of problems with system navigation and social issues should be referred for patient navigation, social work and resource assistance.** Older patients and those with less access to care or lower socioeconomic status have worse breast cancer outcomes, including more delays and less standard therapy.\n"
       },
       {
         "options": [
@@ -59932,7 +59933,7 @@
         ]
       },
       {
-        "text": "\nReference · Hazzard Ch 89 — BREAST DISEASE."
+        "text": "\nReference · Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 89, p. 1406"
       }
     ],
     "content_changed": true
@@ -163236,7 +163237,7 @@
     "id": "mcq-52bf851ce3b7623b16e2cae1",
     "sourceIndex": 1921,
     "kind": "practice",
-    "q": "A 77-year-old woman has undergone breast-conserving surgery for a small, hormone receptor-positive, node-negative tumor. She plans endocrine therapy and is considering omission of radiation. What oncologic trade-off does Hazzard describe for appropriately selected patients?",
+    "q": "A 77-year-old woman has had breast-conserving surgery for a small, hormone receptor-positive, node-negative tumor. She plans endocrine therapy and is considering omitting radiation. What trade-off applies?",
     "o": [
       "Higher mortality with a similar rate of recurrence in the breast",
       "More recurrence in the breast with similar overall survival",
@@ -163248,7 +163249,7 @@
       1
     ],
     "t": "Hazzard",
-    "explanation": "**Omitting adjuvant radiation increases local breast recurrence while maintaining similar overall survival.** Selected women aged 65 or older with small, node-negative, hormone-positive tumors on endocrine therapy may skip radiation. Healthy patients with larger tumors or positive nodes still benefit from irradiation.\n\n**A. Higher mortality with similar recurrence.** Omitting radiation in selected older women changes local control rather than survival.\n**B. More breast recurrence, similar survival.** Ten-year local breast recurrence rises to roughly 10% without radiation versus 2% to 3% (p. 1400).\n**C. Less recurrence with higher mortality.** Radiation lowers local recurrence, whereas omitting it increases in-breast recurrence without raising mortality.\n**D. Less recurrence with similar survival.** Adding radiation lowers local recurrence, whereas omitting radiation increases in-breast recurrence.\n\nTrap: Assuming radiation omission increases mortality ignores trial data showing unchanged survival.",
+    "explanation": "**Older women with small hormone receptor-positive cancers who take endocrine therapy may be spared breast irradiation.** Survival is identical, but the 10-year risk of recurrence in the breast is somewhat higher, about 10% without radiation against 2%–3% with it.\n\n**A. Higher mortality, same recurrence.** Survival is identical; recurrence is what differs.\n**B. More recurrence, same survival.** This is the trade-off.\n**C. Less recurrence, more deaths.** Omitting radiation raises recurrence, and survival is unchanged.\n**D. Less recurrence, same survival.** Omitting radiation raises recurrence in the breast.\n\nReference · Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 89, p. 1400",
     "ref": "Hazzard Ch 89 — BREAST DISEASE",
     "images": [],
     "topic": 26,
@@ -163257,46 +163258,46 @@
     "chapterTitle": "BREAST DISEASE",
     "sourceType": "Hazzard practice",
     "sourceChecked": {
-      "release": "v369",
-      "route": "round5-audit",
+      "release": "v670",
+      "route": "fix70c-source-review",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed.",
-      "locator": "p. 1400, Radiation after lumpectomy",
+      "locator": "p. 1400",
       "outcome": "VERIFIED",
-      "changedAt": "2026-11-30T07:00:00+00:00"
+      "changedAt": "2026-12-12T23:23:05+02:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Higher mortality with similar recurrence.** Omitting radiation in selected older women changes local control rather than survival."
+          "body": ". Higher mortality, same recurrence.** Survival is identical; recurrence is what differs."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". More breast recurrence, similar survival.** Ten-year local breast recurrence rises to roughly 10% without radiation versus 2% to 3% (p. 1400)."
+          "body": ". More recurrence, same survival.** This is the trade-off."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Less recurrence with higher mortality.** Radiation lowers local recurrence, whereas omitting it increases in-breast recurrence without raising mortality."
+          "body": ". Less recurrence, more deaths.** Omitting radiation raises recurrence, and survival is unchanged."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Less recurrence with similar survival.** Adding radiation lowers local recurrence, whereas omitting radiation increases in-breast recurrence."
+          "body": ". Less recurrence, same survival.** Omitting radiation raises recurrence in the breast."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Omitting adjuvant radiation increases local breast recurrence while maintaining similar overall survival.** Selected women aged 65 or older with small, node-negative, hormone-positive tumors on endocrine therapy may skip radiation. Healthy patients with larger tumors or positive nodes still benefit from irradiation.\n"
+        "text": "**Older women with small hormone receptor-positive cancers who take endocrine therapy may be spared breast irradiation.** Survival is identical, but the 10-year risk of recurrence in the breast is somewhat higher, about 10% without radiation against 2%–3% with it.\n"
       },
       {
         "options": [
@@ -163319,9 +163320,10 @@
         ]
       },
       {
-        "text": "\nTrap: Assuming radiation omission increases mortality ignores trial data showing unchanged survival."
+        "text": "\nReference · Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 89, p. 1400"
       }
-    ]
+    ],
+    "content_changed": true
   },
   {
     "id": "mcq-9703271a3822b475e3b6d38d",
@@ -163419,19 +163421,19 @@
     "id": "mcq-62582f4cfcbb70a0a0c01001",
     "sourceIndex": 1923,
     "kind": "practice",
-    "q": "An older woman newly diagnosed with metastatic breast cancer has symptoms and is continuing oncologic assessment and treatment. When does Hazzard recommend considering palliative care?",
+    "q": "An older woman newly diagnosed with metastatic breast cancer has symptoms and is continuing oncologic treatment. When should palliative care be considered?",
     "o": [
       "When dependence on other people becomes complete",
-      "After the available oncologic treatments are exhausted",
+      "After the available cancer therapies are exhausted",
       "During the transition to care in the final days",
-      "Early in the course alongside oncologic treatment"
+      "Early in the course, alongside cancer therapy"
     ],
     "c": 3,
     "accepted": [
       3
     ],
     "t": "Hazzard",
-    "explanation": "**Consider palliative care early at diagnosis alongside active oncologic treatment for metastatic breast cancer.** Specialist symptom control, family support, and goals-of-care discussions run concurrently with cancer therapy. Early integration improves quality of life and eases later hospice transitions.\n\n**A. When functional dependence becomes complete.** Waiting for complete dependence delays symptom relief during active cancer treatment.\n**B. After oncologic treatments are exhausted.** Deferring palliative care until treatments fail reflects an outdated sequential care model.\n**C. During the final days transition.** Care during the final days describes end-of-life hospice rather than palliative care. Patients who receive earlier palliative involvement transition more smoothly to hospice later.\n**D. Early alongside active oncologic treatment.** Early palliative consultation at diagnosis of metastatic disease runs alongside active cancer therapy (p. 1406).\n\nTrap: Palliative care begins alongside cancer treatment rather than waiting for hospice.",
+    "explanation": "**Palliative care is not the same as end-of-life care.** A palliative care consultation should be considered for all older patients with metastatic breast cancer early in their course, preferably at diagnosis, alongside cancer treatment; integration has improved quality of life and even survival.\n\n**A. When fully dependent.** Waiting for dependence delays care that helps from the start.\n**B. After treatment is exhausted.** Palliative care runs alongside standard cancer treatment.\n**C. In the final days.** That describes end-of-life and hospice care.\n**D. Early, alongside treatment.** Early palliative care at diagnosis of metastases is recommended.\n\nReference · Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 89, p. 1406",
     "ref": "Hazzard Ch 89 — BREAST DISEASE",
     "images": [],
     "topic": 28,
@@ -163440,46 +163442,46 @@
     "chapterTitle": "BREAST DISEASE",
     "sourceType": "Hazzard practice",
     "sourceChecked": {
-      "release": "v369",
-      "route": "round5-audit",
+      "release": "v670",
+      "route": "fix70c-source-review",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed.",
-      "locator": "p. 1406, Palliative Care, End-of-Life Care, and Hospice",
+      "locator": "p. 1406",
       "outcome": "VERIFIED",
-      "changedAt": "2026-11-30T07:00:00+00:00"
+      "changedAt": "2026-12-12T23:23:05+02:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". When functional dependence becomes complete.** Waiting for complete dependence delays symptom relief during active cancer treatment."
+          "body": ". When fully dependent.** Waiting for dependence delays care that helps from the start."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". After oncologic treatments are exhausted.** Deferring palliative care until treatments fail reflects an outdated sequential care model."
+          "body": ". After treatment is exhausted.** Palliative care runs alongside standard cancer treatment."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". During the final days transition.** Care during the final days describes end-of-life hospice rather than palliative care. Patients who receive earlier palliative involvement transition more smoothly to hospice later."
+          "body": ". In the final days.** That describes end-of-life and hospice care."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Early alongside active oncologic treatment.** Early palliative consultation at diagnosis of metastatic disease runs alongside active cancer therapy (p. 1406)."
+          "body": ". Early, alongside treatment.** Early palliative care at diagnosis of metastases is recommended."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Consider palliative care early at diagnosis alongside active oncologic treatment for metastatic breast cancer.** Specialist symptom control, family support, and goals-of-care discussions run concurrently with cancer therapy. Early integration improves quality of life and eases later hospice transitions.\n"
+        "text": "**Palliative care is not the same as end-of-life care.** A palliative care consultation should be considered for all older patients with metastatic breast cancer early in their course, preferably at diagnosis, alongside cancer treatment; integration has improved quality of life and even survival.\n"
       },
       {
         "options": [
@@ -163502,9 +163504,10 @@
         ]
       },
       {
-        "text": "\nTrap: Palliative care begins alongside cancer treatment rather than waiting for hospice."
+        "text": "\nReference · Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 89, p. 1406"
       }
-    ]
+    ],
+    "content_changed": true
   },
   {
     "id": "mcq-ed1780e7e9c21bbbae2bc8ef",
@@ -163602,7 +163605,7 @@
     "id": "mcq-4984f7f1c3a21e7dcc93c8e2",
     "sourceIndex": 1925,
     "kind": "practice",
-    "q": "An older woman has had lumpectomy for a small, hormone receptor-positive, node-negative breast cancer. She plans to take endocrine therapy and is discussing omission of breast irradiation. In the selected population described by Hazzard, what difference is expected compared with adding irradiation?",
+    "q": "An older woman has had a lumpectomy for a small, hormone receptor-positive, node-negative breast cancer and plans endocrine therapy. If breast irradiation is omitted, what difference is expected compared with giving it?",
     "o": [
       "Lower local recurrence with similar survival",
       "Higher local recurrence with similar survival",
@@ -163614,7 +163617,7 @@
       1
     ],
     "t": "Hazzard",
-    "explanation": "**Omitting breast irradiation after lumpectomy raises local recurrence but leaves overall survival unchanged.** This trade-off applies to adults aged 65 or older taking endocrine therapy for small, node-negative, hormone receptor-positive tumors. Healthy older patients with larger tumors or positive nodes still need radiation.\n\n**A. Lower recurrence with similar survival.** Adding whole-breast radiation lowers local recurrence compared with omitting irradiation. Without radiation, 10-year in-breast recurrence rises to roughly 10% while survival remains similar.\n**B. Higher recurrence with similar survival.** Omitting radiation raises 10-year local recurrence to roughly 10% versus 2% to 3% (p. 1400). Overall survival remains nearly identical in appropriately selected older patients taking endocrine therapy.\n**C. Higher recurrence with improved survival.** Omitting irradiation raises local recurrence without improving overall patient survival. Clinical trials show virtually identical long-term survival with or without breast irradiation.\n**D. Lower recurrence with improved survival.** Omitting radiation increases local recurrence and does not improve overall survival. Radiation lowers in-breast recurrence, though survival stays unchanged in these low-risk tumors.\n\nTrap: Omitting radiation raises local breast recurrence, yet overall survival stays completely unchanged.",
+    "explanation": "**Omitting irradiation in this group raises local recurrence but not mortality.** Over 10 years, recurrence in the breast is about 10% without radiation and 2%–3% with it, while survival is identical; healthy older women with tumors of 3 cm or more or positive nodes should still receive radiation.\n\n**A. Lower recurrence, same survival.** Omitting radiation raises recurrence.\n**B. Higher recurrence, same survival.** This is the expected difference.\n**C. Higher recurrence, better survival.** Survival is identical, not better.\n**D. Lower recurrence, better survival.** Both halves are wrong.\n\nReference · Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 89, p. 1400",
     "ref": "Hazzard Ch 89 — BREAST DISEASE",
     "images": [],
     "topic": 26,
@@ -163623,46 +163626,46 @@
     "chapterTitle": "BREAST DISEASE",
     "sourceType": "Hazzard practice",
     "sourceChecked": {
-      "release": "v369",
-      "route": "round5-audit",
+      "release": "v670",
+      "route": "fix70c-source-review",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed.",
-      "locator": "p. 1400, Radiation after lumpectomy",
+      "locator": "p. 1400",
       "outcome": "VERIFIED",
-      "changedAt": "2026-11-30T07:00:00+00:00"
+      "changedAt": "2026-12-12T23:23:05+02:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Lower recurrence with similar survival.** Adding whole-breast radiation lowers local recurrence compared with omitting irradiation. Without radiation, 10-year in-breast recurrence rises to roughly 10% while survival remains similar."
+          "body": ". Lower recurrence, same survival.** Omitting radiation raises recurrence."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Higher recurrence with similar survival.** Omitting radiation raises 10-year local recurrence to roughly 10% versus 2% to 3% (p. 1400). Overall survival remains nearly identical in appropriately selected older patients taking endocrine therapy."
+          "body": ". Higher recurrence, same survival.** This is the expected difference."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Higher recurrence with improved survival.** Omitting irradiation raises local recurrence without improving overall patient survival. Clinical trials show virtually identical long-term survival with or without breast irradiation."
+          "body": ". Higher recurrence, better survival.** Survival is identical, not better."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Lower recurrence with improved survival.** Omitting radiation increases local recurrence and does not improve overall survival. Radiation lowers in-breast recurrence, though survival stays unchanged in these low-risk tumors."
+          "body": ". Lower recurrence, better survival.** Both halves are wrong."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Omitting breast irradiation after lumpectomy raises local recurrence but leaves overall survival unchanged.** This trade-off applies to adults aged 65 or older taking endocrine therapy for small, node-negative, hormone receptor-positive tumors. Healthy older patients with larger tumors or positive nodes still need radiation.\n"
+        "text": "**Omitting irradiation in this group raises local recurrence but not mortality.** Over 10 years, recurrence in the breast is about 10% without radiation and 2%–3% with it, while survival is identical; healthy older women with tumors of 3 cm or more or positive nodes should still receive radiation.\n"
       },
       {
         "options": [
@@ -163685,9 +163688,10 @@
         ]
       },
       {
-        "text": "\nTrap: Omitting radiation raises local breast recurrence, yet overall survival stays completely unchanged."
+        "text": "\nReference · Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 89, p. 1400"
       }
-    ]
+    ],
+    "content_changed": true
   },
   {
     "id": "mcq-d41f93795051f8d1fc730304",
@@ -163785,7 +163789,7 @@
     "id": "mcq-128dd7b51db5c96a286ad396",
     "sourceIndex": 1927,
     "kind": "practice",
-    "q": "What does comprehensive geriatric assessment add to treatment planning for an older woman with breast cancer?",
+    "q": "A 79-year-old woman with early breast cancer is being planned for treatment. What does a comprehensive geriatric assessment add?",
     "o": [
       "Estimating tumor extent and receptor status to guide treatment planning",
       "Identifying functional and cognitive deficits to guide treatment planning",
@@ -163797,7 +163801,7 @@
       1
     ],
     "t": "Hazzard",
-    "explanation": "**Comprehensive geriatric assessment uncovers functional and cognitive deficits missed by routine exams.** Alongside tumor biology and patient preferences, measured patient health guides treatment intensity and support. Identifying hidden vulnerabilities predicts treatment tolerance and helps reduce chemotherapy toxicity.\n\n**A. Estimating tumor extent and receptors.** Staging imaging and biopsy pathology determine tumor size, nodal spread, and receptor status.\n**B. Identifying functional and cognitive deficits.** Geriatric assessment measures function, cognition, mood, nutrition, medications, and social support (pp. 1401–1402). Uncovering these deficits guides supportive interventions and matches therapy to true tolerance.\n**C. Selecting intensity by chronological age.** Chronological age alone poorly predicts treatment tolerance among diverse older adults. Geriatric assessment replaces age-based assumptions with objective functional and medical evaluation.\n**D. Predicting genomic chemotherapy benefit.** Tumor gene-expression assays estimate how much adjuvant chemotherapy lowers recurrence risk. Genomic assays analyze tumor tissue rather than assessing the patient's functional reserve.\n\nTrap: Chronological age and tumor pathology never substitute for measuring functional and cognitive reserve.",
+    "explanation": "**Treatment of breast cancer in older women is individualized on tumor markers, global health and preference, not chronological age.** The geriatric assessment evaluates functional status, comorbidity, cognition, psychological state, social support, nutrition and medications, uncovering deficits a routine history and physical examination miss.\n\n**A. Tumor extent and receptors.** Staging and pathology describe the tumor.\n**B. Functional and cognitive deficits.** This is what the assessment adds.\n**C. Intensity by age.** Decisions are not based on chronological age.\n**D. Genomic benefit.** Oncotype Dx predicts chemotherapy benefit from the tumor.\n\nReference · Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 89, pp. 1401–1402",
     "ref": "Hazzard Ch 89 — BREAST DISEASE",
     "images": [],
     "topic": 26,
@@ -163806,46 +163810,46 @@
     "chapterTitle": "BREAST DISEASE",
     "sourceType": "Hazzard practice",
     "sourceChecked": {
-      "release": "v369",
-      "route": "round5-audit",
+      "release": "v670",
+      "route": "fix70c-source-review",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed.",
       "locator": "pp. 1401–1402",
       "outcome": "VERIFIED",
-      "changedAt": "2026-11-30T07:00:00+00:00"
+      "changedAt": "2026-12-12T23:23:05+02:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Estimating tumor extent and receptors.** Staging imaging and biopsy pathology determine tumor size, nodal spread, and receptor status."
+          "body": ". Tumor extent and receptors.** Staging and pathology describe the tumor."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Identifying functional and cognitive deficits.** Geriatric assessment measures function, cognition, mood, nutrition, medications, and social support (pp. 1401–1402). Uncovering these deficits guides supportive interventions and matches therapy to true tolerance."
+          "body": ". Functional and cognitive deficits.** This is what the assessment adds."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Selecting intensity by chronological age.** Chronological age alone poorly predicts treatment tolerance among diverse older adults. Geriatric assessment replaces age-based assumptions with objective functional and medical evaluation."
+          "body": ". Intensity by age.** Decisions are not based on chronological age."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Predicting genomic chemotherapy benefit.** Tumor gene-expression assays estimate how much adjuvant chemotherapy lowers recurrence risk. Genomic assays analyze tumor tissue rather than assessing the patient's functional reserve."
+          "body": ". Genomic benefit.** Oncotype Dx predicts chemotherapy benefit from the tumor."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Comprehensive geriatric assessment uncovers functional and cognitive deficits missed by routine exams.** Alongside tumor biology and patient preferences, measured patient health guides treatment intensity and support. Identifying hidden vulnerabilities predicts treatment tolerance and helps reduce chemotherapy toxicity.\n"
+        "text": "**Treatment of breast cancer in older women is individualized on tumor markers, global health and preference, not chronological age.** The geriatric assessment evaluates functional status, comorbidity, cognition, psychological state, social support, nutrition and medications, uncovering deficits a routine history and physical examination miss.\n"
       },
       {
         "options": [
@@ -163868,7 +163872,7 @@
         ]
       },
       {
-        "text": "\nTrap: Chronological age and tumor pathology never substitute for measuring functional and cognitive reserve."
+        "text": "\nReference · Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 89, pp. 1401–1402"
       }
     ],
     "content_changed": true
@@ -164336,7 +164340,7 @@
     "id": "mcq-c9be0054fbc68b730b224631",
     "sourceIndex": 1933,
     "kind": "practice",
-    "q": "A woman with breast cancer and bone metastases asks why denosumab or a bisphosphonate has been proposed. What role does Hazzard describe for this treatment?",
+    "q": "A woman with breast cancer and bone metastases asks why denosumab or a bisphosphonate has been proposed. What is the purpose of this treatment?",
     "o": [
       "Inhibit osteoclasts and reduce the risk of skeletal-related events",
       "Stimulate osteoblasts to accelerate the formation of new bone tissue",
@@ -164348,7 +164352,7 @@
       0
     ],
     "t": "Hazzard",
-    "explanation": "**Bisphosphonates and denosumab inhibit osteoclasts to reduce skeletal-related events from bone metastases.** Clinicians administer these antiresorptive agents alongside systemic anticancer therapy rather than replacing it. Before starting treatment, clinicians correct hypocalcemia, supplement vitamin D, and evaluate oral osteonecrosis risk.\n\n**A. Inhibit osteoclasts and skeletal events.** Blocking osteoclast bone resorption lowers pathologic fractures, bone pain, and surgical need (p. 1404).\n**B. Stimulate osteoblasts to build bone.** Bisphosphonates and denosumab act purely as antiresorptive agents targeting osteoclasts rather than stimulating osteoblast bone formation.\n**C. Block tumor estrogen receptors.** Estrogen receptor blockers like tamoxifen suppress hormone-sensitive tumors, whereas bone-modifying drugs protect skeletal integrity.\n**D. Block HER2 tumor division.** Targeted HER2 blockers such as trastuzumab inhibit tumor proliferation rather than altering osteoclast-mediated bone turnover.\n\nTrap: Bone-protective drugs inhibit osteoclast breakdown rather than stimulating osteoblasts to form new bone.",
+    "explanation": "**Osteoclast inhibition with bisphosphonates or denosumab significantly reduces the risk of skeletal-related events in women with bone metastases.** It is given alongside the treatment of the cancer itself.\n\n**A. Inhibit osteoclasts.** Osteoclast inhibition reduces skeletal-related events.\n**B. Stimulate osteoblasts.** These drugs inhibit osteoclasts; they do not stimulate bone formation.\n**C. Block estrogen receptors.** Receptor blockade is endocrine therapy such as tamoxifen.\n**D. Block HER2.** HER2 blockade is targeted therapy such as trastuzumab.\n\nReference · Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 89, p. 1404",
     "ref": "Hazzard Ch 89 — BREAST DISEASE",
     "images": [],
     "topic": 26,
@@ -164357,46 +164361,46 @@
     "chapterTitle": "BREAST DISEASE",
     "sourceType": "Hazzard practice",
     "sourceChecked": {
-      "release": "v369",
-      "route": "round5-audit",
+      "release": "v670",
+      "route": "fix70c-source-review",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed.",
-      "locator": "p. 1404, Metastatic Breast Cancer and Table 89-4",
+      "locator": "p. 1404",
       "outcome": "VERIFIED",
-      "changedAt": "2026-11-30T07:00:00+00:00"
+      "changedAt": "2026-12-12T23:23:05+02:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Inhibit osteoclasts and skeletal events.** Blocking osteoclast bone resorption lowers pathologic fractures, bone pain, and surgical need (p. 1404)."
+          "body": ". Inhibit osteoclasts.** Osteoclast inhibition reduces skeletal-related events."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Stimulate osteoblasts to build bone.** Bisphosphonates and denosumab act purely as antiresorptive agents targeting osteoclasts rather than stimulating osteoblast bone formation."
+          "body": ". Stimulate osteoblasts.** These drugs inhibit osteoclasts; they do not stimulate bone formation."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Block tumor estrogen receptors.** Estrogen receptor blockers like tamoxifen suppress hormone-sensitive tumors, whereas bone-modifying drugs protect skeletal integrity."
+          "body": ". Block estrogen receptors.** Receptor blockade is endocrine therapy such as tamoxifen."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Block HER2 tumor division.** Targeted HER2 blockers such as trastuzumab inhibit tumor proliferation rather than altering osteoclast-mediated bone turnover."
+          "body": ". Block HER2.** HER2 blockade is targeted therapy such as trastuzumab."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Bisphosphonates and denosumab inhibit osteoclasts to reduce skeletal-related events from bone metastases.** Clinicians administer these antiresorptive agents alongside systemic anticancer therapy rather than replacing it. Before starting treatment, clinicians correct hypocalcemia, supplement vitamin D, and evaluate oral osteonecrosis risk.\n"
+        "text": "**Osteoclast inhibition with bisphosphonates or denosumab significantly reduces the risk of skeletal-related events in women with bone metastases.** It is given alongside the treatment of the cancer itself.\n"
       },
       {
         "options": [
@@ -164419,9 +164423,10 @@
         ]
       },
       {
-        "text": "\nTrap: Bone-protective drugs inhibit osteoclast breakdown rather than stimulating osteoblasts to form new bone."
+        "text": "\nReference · Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 89, p. 1404"
       }
-    ]
+    ],
+    "content_changed": true
   },
   {
     "id": "mcq-ce098211e4e11d13990ecb09",
@@ -164713,7 +164718,7 @@
       0
     ],
     "t": "Hazzard",
-    "explanation": "**Endocrine therapy and palliative bone radiation treat indolent hormone-sensitive metastatic breast cancer.** Endocrine therapy controls systemic disease with low toxicity when no visceral crisis threatens organ function. Bone-targeted agents are added to reduce skeletal events while radiation relieves focal vertebral pain.\n\n**A. Endocrine therapy with palliative radiation.** Endocrine therapy controls hormone-sensitive disease with minimal toxicity in frail older adults (pp. 1403–1404).\n**B. Combination cytotoxic chemotherapy.** Combination chemotherapy adds substantial toxicity without improving survival over sequential single agents.\n**C. Single-agent methotrexate with radiation.** Cytotoxic chemotherapy is reserved for endocrine-refractory disease, triple-negative tumors, or visceral crisis. Starting methotrexate unnecessarily exposes an older woman with mild cognitive impairment to toxicity.\n**D. Vertebral resection with adjuvant chemotherapy.** Multiple vertebral metastases without spinal instability do not warrant major surgical resection.\n\nTrap: Aggressive chemotherapy adds unnecessary toxicity when metastatic breast cancer lacks life-threatening visceral crisis.",
+    "explanation": "**Hormone receptor-positive metastatic disease that is not rapidly progressive starts with endocrine therapy.** Symptomatic bone lesions are considered for palliative radiation; chemotherapy is for endocrine-refractory or triple-negative disease or a visceral crisis, and sequential single agents are as effective as combinations and less toxic.\n\n**A. Endocrine therapy plus palliative radiation.** This is the initial plan for her disease.\n**B. Combination chemotherapy.** Sequential single agents are equally effective and less toxic, and chemotherapy is not first here.\n**C. Single-agent methotrexate.** Chemotherapy is for endocrine-refractory disease or visceral crisis.\n**D. Resect the metastases.** Symptomatic bone lesions are treated with palliative radiation.\n\nReference · Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 89, pp. 1403–1405",
     "ref": "Hazzard Ch 89 — BREAST DISEASE",
     "images": [],
     "topic": 26,
@@ -164722,46 +164727,46 @@
     "chapterTitle": "BREAST DISEASE",
     "sourceType": "Hazzard practice",
     "sourceChecked": {
-      "release": "v393",
-      "route": "g6-audit",
+      "release": "v670",
+      "route": "fix70c-source-review",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed.",
-      "locator": "pp. 1403–1404, Metastatic Breast Cancer",
+      "locator": "pp. 1403–1405",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-02"
+      "changedAt": "2026-12-12T23:23:05+02:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Endocrine therapy with palliative radiation.** Endocrine therapy controls hormone-sensitive disease with minimal toxicity in frail older adults (pp. 1403–1404)."
+          "body": ". Endocrine therapy plus palliative radiation.** This is the initial plan for her disease."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Combination cytotoxic chemotherapy.** Combination chemotherapy adds substantial toxicity without improving survival over sequential single agents."
+          "body": ". Combination chemotherapy.** Sequential single agents are equally effective and less toxic, and chemotherapy is not first here."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Single-agent methotrexate with radiation.** Cytotoxic chemotherapy is reserved for endocrine-refractory disease, triple-negative tumors, or visceral crisis. Starting methotrexate unnecessarily exposes an older woman with mild cognitive impairment to toxicity."
+          "body": ". Single-agent methotrexate.** Chemotherapy is for endocrine-refractory disease or visceral crisis."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Vertebral resection with adjuvant chemotherapy.** Multiple vertebral metastases without spinal instability do not warrant major surgical resection."
+          "body": ". Resect the metastases.** Symptomatic bone lesions are treated with palliative radiation."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Endocrine therapy and palliative bone radiation treat indolent hormone-sensitive metastatic breast cancer.** Endocrine therapy controls systemic disease with low toxicity when no visceral crisis threatens organ function. Bone-targeted agents are added to reduce skeletal events while radiation relieves focal vertebral pain.\n"
+        "text": "**Hormone receptor-positive metastatic disease that is not rapidly progressive starts with endocrine therapy.** Symptomatic bone lesions are considered for palliative radiation; chemotherapy is for endocrine-refractory or triple-negative disease or a visceral crisis, and sequential single agents are as effective as combinations and less toxic.\n"
       },
       {
         "options": [
@@ -164784,7 +164789,7 @@
         ]
       },
       {
-        "text": "\nTrap: Aggressive chemotherapy adds unnecessary toxicity when metastatic breast cancer lacks life-threatening visceral crisis."
+        "text": "\nReference · Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 89, pp. 1403–1405"
       }
     ],
     "content_changed": true
