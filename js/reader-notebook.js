@@ -352,7 +352,7 @@ function notebookSource(ch,item={}){
   if(item.displaySource)return item.displaySource;
    if(item.kind==='table')return 'Tables';
   if(ch==='drugs')return 'Medicines';
-  if(item.readingLayout==='full'||/^(?:\d+|law)s$/.test(ch)||ch==='articles')return 'Summary';
+  if(item.readingLayout==='full'||/^(?:\d+|law|H\d+)s$/.test(ch)||ch==='articles')return 'Summary';
   if(/^(?:\d+|law)$/.test(ch))return 'Book';
   return 'Saved';
 }
