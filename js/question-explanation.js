@@ -154,18 +154,22 @@ window.HazzardCreateQuestionExplanation=({isProseRange, proseWalker, questionScr
     // and the label's section name joins it after that page only when it adds words.
     function sameSource(row,key,book,existing){
       // Every page (each page of a range), table, figure and chapter the label names must already be cited.
-      const locator=key.slice(book.length).trim().match(/^(?:(?:p\.|table|figure|ch\.)\s+\d+(?:-\d+)?(?:\s+\d+(?:-\d+)?)*\s*)+/)?.[0].trim();
+      const detail=key.slice(book.length).trim(),locator=detail.match(/^(?:(?:p\.|table|figure|ch\.)\s+\d+(?:-\d+)?(?:\s+\d+(?:-\d+)?)*\s*)+/)?.[0].trim();
       const known=citationKey(lineText(existing));
-      const parts=(locator?.match(/(?:p\.|table|figure|ch\.)\s+\d+(?:-\d+)?(?:\s+\d+(?:-\d+)?)*/g)||[]).flatMap(part=>{
+      const parts=(locator?detail.match(/\b(?:p\.|table|figure|ch\.)\s+\d+(?:-\d+)?(?:\s+\d+(?:-\d+)?)*/g)||[]:[]).flatMap(part=>{
         const [kind,...items]=part.split(/\s+/);
         if(kind!=='p.')return [part];
         return items.flatMap(item=>{const [a,b=a]=item.split('-').map(Number);return b>=a&&b-a<=40?Array.from({length:b-a+1},(_,i)=>'p. '+(a+i)):['p. '+item];});
       });
       if(!parts.length||!parts.every(part=>covers(known,part)))return false;
-      const section=lineText(row).replace(/^\s*(?:Sources?|מקור)\s*:\s*/iu,'')
-        .match(/^.*?\d+e\b[\s·,:]*(?:(?:pp?\.|pages?|tables?|fig(?:ure)?s?\.?|ch(?:apter)?\.?)\s*\d[\d\s,–—−-]*[\s,;·]*)+(.*)$/iu)?.[1].replace(/[\s.;,·]+$/u,'')||'';
+      // The section names only: page, table and figure locators and joining words leave; names the line already says stay out.
       const have=new Set(known.replace(/[^\p{L}\p{N}.]+/gu,' ').split(' '));
-      if(section&&!citationKey(section).replace(/[^\p{L}\p{N}.]+/gu,' ').trim().split(' ').every(w=>have.has(w))){
+      const section=(lineText(row).replace(/^\s*(?:Sources?|מקור)\s*:\s*/iu,'')
+        .match(/^.*?\d+e\b[\s·,:]*(?:(?:pp?\.|pages?|tables?|fig(?:ure)?s?\.?|ch(?:apter)?\.?)\s*\d[\d\s,–—−-]*[\s,;·]*)+(.*)$/iu)?.[1]||'')
+        .replace(/\b(?:pp?\.|pages?)\s*\d[\d\s,–—−-]*/giu,';').replace(/\b(?:tables?|fig(?:ure)?s?\.?|box(?:es)?)\s*\d+(?:[-–]\d+)?[a-z]?/giu,';')
+        .split(/\s*[;,]\s*/u).map(part=>part.replace(/^[\s().]+|[\s().]+$/gu,'').replace(/^(?:and|or|&)\b\s*|\s*\b(?:and|or|&)$/giu,'').trim())
+        .filter(part=>part&&!citationKey(part).replace(/[^\p{L}\p{N}.]+/gu,' ').trim().split(' ').every(w=>have.has(w))).join(', ');
+      if(section){
         const page=Number(locator.match(/^p\. (\d+)/)?.[1]),nodes=[],walker=document.createTreeWalker(existing,NodeFilter.SHOW_TEXT);
         let all='';
         while(walker.nextNode()){const n=walker.currentNode;if(n.parentElement.closest('[data-reader-metadata="ref-links"]'))continue;nodes.push([n,all.length]);all+=n.data;}
