@@ -2,6 +2,13 @@
   "schema": 1,
   "releases": [
     {
+      "version": "v664",
+      "date": "2026-12-12",
+      "changes": [
+        "Today's finish card lists the topics you saved today to read first, saved questions count in Weak spots with a Read the summary link, Practice has a Saved questions card, and Backup is always open in Settings."
+      ]
+    },
+    {
       "version": "v663",
       "date": "2026-12-12",
       "changes": [
