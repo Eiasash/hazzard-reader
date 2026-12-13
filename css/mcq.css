@@ -295,7 +295,7 @@ body.statistics-open #readerViewport #statsViewport{padding-top:48px}
 #mcqViewport .mcq-explanation .mcq-option-explanation.correct{border-inline-start-color:var(--mcq-right)}
 #mcqViewport .mcq-explanation .mcq-option-explanation.picked{border-inline-start-color:var(--mcq-wrong)}
 #mcqViewport .mcq-explanation .mcq-option-reason>p{margin:0;line-height:1.5}
-#mcqViewport .mcq-explanation :is(.mcq-option-lead,.answer-option-alias){
+#mcqViewport .mcq-explanation .mcq-option-lead{
   display:block;unicode-bidi:isolate;text-align:start;
   padding:0;margin:0 0 .3em;line-height:1.4;font-size:1.1em;font-weight:700
 }
@@ -304,8 +304,7 @@ body.statistics-open #readerViewport #statsViewport{padding-top:48px}
   position:static;flex:none;width:auto;padding:0;margin:0;border:0;background:none;line-height:inherit;font-size:1.15em;font-weight:700
 }
 #mcqViewport .mcq-explanation .mcq-option-rationale{display:block;margin:0;padding:0;line-height:inherit}
-#mcqViewport .mcq-explanation .answer-source-original,
-#mcqViewport .mcq-explanation .answer-option-original{display:none!important}
+#mcqViewport .mcq-explanation .answer-source-original{display:none!important}
 #mcqViewport .mcq-explanation .show-saved-reference{display:inline!important}
 #mcqViewport .mcq-explanation .answer-sources,
 #mcqViewport .mcq-explanation .answer-key-note{display:block;font:400 max(13px,.83em)/1.5 var(--reading);color:var(--muted);padding:0;margin:.9em 0;text-align:start}
