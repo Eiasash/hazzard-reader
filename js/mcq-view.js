@@ -1339,7 +1339,7 @@ window.HazzardMCQView = function({chapter,viewport,readerScroll,onShow,onNotes,o
         for(const node of content.querySelectorAll(':scope > .mcq-result,:scope > .mcq-result-saved,:scope > .mcq-explanation,:scope > .mcq-citations,:scope > .mcq-official-order,:scope > [data-answer-citation],:scope > [data-mcq="next-unanswered"],:scope > .mcq-last-time,:scope > [data-mcq="try-again"]'))node.remove();
         actions.insertAdjacentHTML('afterend',answerFeedback);
       }else{
-       content.innerHTML=navigator+'<p class="meta mcq-topic-label"><span class="mcq-topic-text"><span class="'+(q.kind==='past'?'exam-badge':'mcq-practice-tag')+'">'+(escape(shortSource))+'</span>'+(displayedChapter?' · '+escape(displayedChapter):'')+'</span>'+'</p>'+pastNote+'<div class="mcq-stem mcq-mixed" tabindex="-1" dir="'+script.dir+'" lang="'+script.lang+'">'+stemHTML(q)+'</div>'+
+       content.innerHTML=navigator+'<p class="meta mcq-topic-label"><span class="mcq-topic-text"><span dir="auto" class="'+(q.kind==='past'?'exam-badge':'mcq-practice-tag')+'">'+(escape(shortSource))+'</span>'+(displayedChapter?' · '+escape(displayedChapter):'')+'</span>'+'</p>'+pastNote+'<div class="mcq-stem mcq-mixed" tabindex="-1" dir="'+script.dir+'" lang="'+script.lang+'">'+stemHTML(q)+'</div>'+
         '<div class="mcq-confidence">'+revisionButtons(q)+'</div>'+revisionStatus()+
         (q.images||[]).map((url,i)=>questionImageHTML(url,i)).join('')+
           answerOptions()+answerActions()+answerFeedback+(!timedRun()?notes.html(q,atErrorNote(q)):'');

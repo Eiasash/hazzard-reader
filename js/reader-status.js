@@ -95,11 +95,16 @@
     const versions=new WeakMap();
     const waiting = () => registration?.waiting || (newerController && sw?.controller);
     let refreshWorker;
+    // A repeated hidden attribute write can invalidate :has() across the entire reader
+    // on every download progress message, even when the control stays hidden.
+    function setFlag(control, name, value) {
+      if (control[name] !== value) control[name] = value;
+    }
     function render() {
       const slowNet = isSlowNet();
       const offline=document.getElementById('readerConnection');
       if(offline){
-        offline.hidden=navigator.onLine;
+        setFlag(offline, 'hidden', navigator.onLine);
         const message=complete||newerController?'Offline · everything saved on this phone':'Offline';
         if(!offline.hidden&&offline.textContent!==message)offline.textContent=message;
       }
@@ -116,13 +121,14 @@
       else { state = complete ? 'ready' : 'downloading'; text = (complete ? 'Available offline' : 'Preparing offline reading'); }
       if (complete) fallbackNotice = false;
       else if (fallbackNotice && !prepareError && !waiting() && !applying && navigator.onLine) text = FALLBACK_NOTICE;
-      detail.dataset.readiness = waiting() || applying || preparing || registration?.installing ? 'pending' : complete ? 'ready' : 'incomplete';
-      detail.dataset.status = state;
-      updateButton.hidden = state !== 'waiting';
-      updateButton.textContent = text;
-      updateButton.disabled = applying;
+      const readiness = waiting() || applying || preparing || registration?.installing ? 'pending' : complete ? 'ready' : 'incomplete';
+      if (detail.dataset.readiness !== readiness) detail.dataset.readiness = readiness;
+      if (detail.dataset.status !== state) detail.dataset.status = state;
+      setFlag(updateButton, 'hidden', state !== 'waiting');
+      if (updateButton.textContent !== text) updateButton.textContent = text;
+      setFlag(updateButton, 'disabled', applying);
       const chapterUpdate = document.querySelector('[data-chapter-update]');
-      if (chapterUpdate) { chapterUpdate.hidden = !waiting(); chapterUpdate.disabled = applying; chapterUpdate.onclick = applyUpdate; }
+      if (chapterUpdate) { setFlag(chapterUpdate, 'hidden', !waiting()); setFlag(chapterUpdate, 'disabled', applying); chapterUpdate.onclick = applyUpdate; }
       const download=document.getElementById('downloadOffline'),status=document.getElementById('settingsOfflineStatus');
       const again=document.getElementById('redownloadOffline');
       if(download&&again&&status){
@@ -151,10 +157,11 @@
         const label=downloadSize===null?'Checking download size…':'Download again'+downloadSize;
         const name=again.querySelector('span');
         if(name.textContent!==label)name.textContent=label;
-        again.disabled=downloadSize===null;
-        again.setAttribute('aria-label',downloadSize===null?label:'Download the offline copy again'+downloadSize);
-        again.hidden=action!=='Download again';
-        download.hidden=action!=='Download'&&action!=='Retry';
+        setFlag(again, 'disabled', downloadSize===null);
+        const description=downloadSize===null?label:'Download the offline copy again'+downloadSize;
+        if(again.getAttribute('aria-label')!==description)again.setAttribute('aria-label',description);
+        setFlag(again, 'hidden', action!=='Download again');
+        setFlag(download, 'hidden', action!=='Download'&&action!=='Retry');
         if(!download.hidden&&download.dataset.label!==action){
           download.dataset.label=action;
           download.innerHTML=HazzardIcon(action==='Retry'?'redo':'download')+'<span>'+action+'</span>';
@@ -163,7 +170,7 @@
       }
       // Home already observes this element; keep one status source for both views.
       if (legacy.textContent !== text) legacy.textContent = text;
-      legacy.hidden = false;
+      setFlag(legacy, 'hidden', false);
     }
     function requestStatus() {
       const message={type:'HAZZARD_OFFLINE_STATUS'};

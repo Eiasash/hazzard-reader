@@ -1,4 +1,29 @@
 /* Shared reading rhythm for Book, Summary and Key numbers. */
+@media(width < 700px){
+  /* A single long clinical term must not widen the entire inline grid. */
+  body :is(#reader #copy,#mcqViewport,#panel) table:not(.phone-records) {
+    table-layout:fixed;inline-size:100%;
+  }
+  body :is(#reader #copy,#mcqViewport,#panel) table:not(.phone-records) :is(td,th) {
+    min-inline-size:0;overflow-wrap:anywhere;
+  }
+}
+body :is(#reader #copy,#mcqViewport,#panel) details.reader-long {
+  padding:0;margin-block:0;border:0;background:none;min-inline-size:0;
+}
+body :is(#reader #copy,#mcqViewport,#panel) details.reader-long>summary {
+  display:flex;align-items:center;gap:.75em;min-block-size:44px;cursor:pointer;
+  font:600 var(--type-label)/1.35 var(--ui);color:var(--accent);white-space:nowrap;
+}
+details.reader-long>summary bdi {
+  min-inline-size:0;overflow:hidden;text-overflow:ellipsis;font-weight:400;color:var(--ink);
+}
+body #reader #copy .table-wrap:has(>details.reader-long)>.table-actions {
+  position:relative;z-index:1;width:max-content;max-inline-size:100%;margin-inline-start:auto;
+}
+body #reader #copy .table-wrap>.table-actions+details.reader-long>summary {
+  margin-block-start:-44px;inline-size:calc(100% - 11em);box-sizing:border-box;
+}
 .study-flashcards {
   margin-block: .4em .7em;
   min-block-size: 44px;
