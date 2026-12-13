@@ -126506,20 +126506,20 @@
     "id": "mcq-43cb5bf2bd92d208aafa06e4",
     "sourceIndex": 1516,
     "kind": "practice",
-    "q": "A daughter caring for her father with Alzheimer disease, who wakes several times a night, asks whether mirtazapine would help his sleep, since her friend's mother was given it for that. What did a placebo-controlled trial of mirtazapine in dementia with sleep disturbance find?",
+    "q": "A daughter caring for her 82-year-old father with Alzheimer disease, who wakes three or four times a night, asks for mirtazapine because her friend's mother sleeps well on it. He naps for 2 hours after lunch and drinks tea in the evening; he has no depression. What should she be told?",
     "o": [
-      "Longer sleep, with less sleepiness during the day",
-      "No better sleep, with more sleepiness during the day",
-      "Longer sleep, at the cost of more daytime sleepiness",
-      "No better sleep, but less sleepiness during the day"
+      "Mirtazapine is a good choice, since a trial in dementia showed longer sleep",
+      "A trial in dementia found no sleep benefit and more daytime sleepiness; start with sleep habits",
+      "Mirtazapine at 7.5 mg is safe for sleep, since low doses avoid daytime drowsiness",
+      "Melatonin 10 mg is better, since a Cochrane review proved it improves sleep in dementia"
     ],
     "c": 1,
     "accepted": [
       1
     ],
     "t": "Hazzard",
-    "explanation": "**In a placebo-controlled trial in dementia with sleep disturbance, mirtazapine gave no benefit in sleep duration or efficiency, and the mirtazapine group had more daytime sleepiness, which limits its use.** Sleep hygiene is the first approach.\n\n**A. Longer sleep, less sleepiness.** Neither occurred.\n**B. No better sleep, more sleepiness.** This is what the trial found.\n**C. Longer sleep with sleepiness.** Sleep duration did not improve.\n**D. No benefit, less sleepiness.** Daytime sleepiness increased, not decreased.\n\nTrap: Longer sleep at the cost of more daytime sleepiness tempts because mirtazapine is sedating, but the trial found no gain in sleep at all, only more daytime sleepiness.\n\nReference · Hazzard 8e, p. 930.",
-    "ref": "Hazzard 8e, p. 930",
+    "explanation": "**In a placebo-controlled trial in dementia with sleep disturbance, mirtazapine gave no benefit in sleep duration or efficiency and caused more daytime sleepiness.** Sleep hygiene comes first: limit daytime naps, cut caffeinated drinks, and keep a quiet bedtime routine.\n\n**A. Longer sleep shown.** The trial found no improvement in sleep duration or efficiency.\n**B. No benefit, more sleepiness, sleep habits.** The trial result and his long nap and evening tea point to sleep hygiene as the first step.\n**C. Low dose avoids drowsiness.** Mirtazapine is sedating at lower doses, and the trial found more daytime sleepiness.\n**D. Melatonin proven.** A Cochrane review found low-certainty evidence that melatonin up to 10 mg has little or no effect on sleep in dementia.\n\nTrap: Melatonin 10 mg as proven by a Cochrane review tempts as the safer sleep aid, but the review found low-certainty evidence of little or no effect on sleep in dementia.\n\nReference · Hazzard 8e, pp. 926, 930–931, Table 60-6.",
+    "ref": "Hazzard 8e, pp. 926, 930–931, Table 60-6",
     "images": [],
     "topic": 8,
     "law": false,
@@ -126530,7 +126530,7 @@
       "release": "v689",
       "route": "fix78-harden",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 60",
-      "locator": "p. 930",
+      "locator": "pp. 926, 930–931, Table 60-6",
       "outcome": "VERIFIED",
       "changedAt": "2026-12-13T11:00:00+02:00"
     },
@@ -126539,34 +126539,34 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Longer sleep, less sleepiness.** Neither occurred."
+          "body": ". Longer sleep shown.** The trial found no improvement in sleep duration or efficiency."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". No better sleep, more sleepiness.** This is what the trial found."
+          "body": ". No benefit, more sleepiness, sleep habits.** The trial result and his long nap and evening tea point to sleep hygiene as the first step."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Longer sleep with sleepiness.** Sleep duration did not improve."
+          "body": ". Low dose avoids drowsiness.** Mirtazapine is sedating at lower doses, and the trial found more daytime sleepiness."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". No benefit, less sleepiness.** Daytime sleepiness increased, not decreased."
+          "body": ". Melatonin proven.** A Cochrane review found low-certainty evidence that melatonin up to 10 mg has little or no effect on sleep in dementia."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**In a placebo-controlled trial in dementia with sleep disturbance, mirtazapine gave no benefit in sleep duration or efficiency, and the mirtazapine group had more daytime sleepiness, which limits its use.** Sleep hygiene is the first approach.\n"
+        "text": "**In a placebo-controlled trial in dementia with sleep disturbance, mirtazapine gave no benefit in sleep duration or efficiency and caused more daytime sleepiness.** Sleep hygiene comes first: limit daytime naps, cut caffeinated drinks, and keep a quiet bedtime routine.\n"
       },
       {
         "options": [
@@ -126589,7 +126589,7 @@
         ]
       },
       {
-        "text": "\nTrap: Longer sleep at the cost of more daytime sleepiness tempts because mirtazapine is sedating, but the trial found no gain in sleep at all, only more daytime sleepiness.\n\nReference · Hazzard 8e, p. 930."
+        "text": "\nTrap: Melatonin 10 mg as proven by a Cochrane review tempts as the safer sleep aid, but the review found low-certainty evidence of little or no effect on sleep in dementia.\n\nReference · Hazzard 8e, pp. 926, 930–931, Table 60-6."
       }
     ],
     "content_changed": true
