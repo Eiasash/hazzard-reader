@@ -300190,7 +300190,7 @@
       2
     ],
     "t": "Harrison 22e",
-    "explanation": "**Ampicillin plus ceftriaxone treats susceptible Enterococcus faecalis endocarditis while avoiding aminoglycoside nephrotoxicity.** Dual beta-lactam therapy matches gentamicin synergy efficacy in patients with chronic kidney disease. Prostate procedures commonly seed enterococcal bacteremia, requiring six weeks of bactericidal intravenous therapy.\n\n**A. Vancomycin plus ceftriaxone.** Vancomycin plus ceftriaxone lacks bactericidal synergy against Enterococcus faecalis endocarditis.\n**B. Penicillin G plus gentamicin.** Prolonged gentamicin synergy causes substantial nephrotoxicity in patients with reduced kidney function. Penicillin plus gentamicin suits patients with normal renal function and no high-level resistance.\n**C. Ampicillin plus ceftriaxone.** High-dose ampicillin with ceftriaxone provides bactericidal enterococcal synergy without renal toxicity (Harrison 22e, pp. 1037, 1041–1043, 1045). Dual beta-lactam therapy is preferred when baseline eGFR is reduced to 32 mL/min/1.73 m².\n**D. Vancomycin plus gentamicin.** Combining vancomycin and gentamicin risks severe nephrotoxicity and is unnecessary without penicillin allergy.\n\nTrap: Absence of high-level gentamicin resistance does not make aminoglycosides safe in chronic kidney disease.",
+    "explanation": "**Ampicillin plus ceftriaxone treats susceptible Enterococcus faecalis endocarditis while avoiding aminoglycoside nephrotoxicity.** Dual beta-lactam therapy matches gentamicin synergy efficacy in patients with chronic kidney disease. Prostate procedures commonly seed enterococcal bacteremia, requiring six weeks of bactericidal intravenous therapy.\n\n**A. Vancomycin plus ceftriaxone.** Vancomycin plus ceftriaxone lacks bactericidal synergy against Enterococcus faecalis endocarditis.\n**B. Penicillin G plus gentamicin.** Prolonged gentamicin synergy causes substantial nephrotoxicity in patients with reduced kidney function. Penicillin plus gentamicin suits patients with normal renal function and no high-level resistance.\n**C. Ampicillin plus ceftriaxone.** High-dose ampicillin with ceftriaxone provides bactericidal enterococcal synergy without renal toxicity. Dual beta-lactam therapy is preferred when baseline eGFR is reduced to 32 mL/min/1.73 m².\n**D. Vancomycin plus gentamicin.** Combining vancomycin and gentamicin risks severe nephrotoxicity and is unnecessary without penicillin allergy.\n\nTrap: Absence of high-level gentamicin resistance does not make aminoglycosides safe in chronic kidney disease.\n\nReference · Harrison 22e, Ch. 133, pp. 1037, 1041–1043, 1045.",
     "ref": "Harrison 22e Ch 133 · pp. 1037, 1041–1043, 1045",
     "images": [],
     "topic": 27,
@@ -300226,7 +300226,7 @@
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Ampicillin plus ceftriaxone.** High-dose ampicillin with ceftriaxone provides bactericidal enterococcal synergy without renal toxicity (Harrison 22e, pp. 1037, 1041–1043, 1045). Dual beta-lactam therapy is preferred when baseline eGFR is reduced to 32 mL/min/1.73 m²."
+          "body": ". Ampicillin plus ceftriaxone.** High-dose ampicillin with ceftriaxone provides bactericidal enterococcal synergy without renal toxicity. Dual beta-lactam therapy is preferred when baseline eGFR is reduced to 32 mL/min/1.73 m²."
         }
       ],
       [
@@ -300262,7 +300262,7 @@
         ]
       },
       {
-        "text": "\nTrap: Absence of high-level gentamicin resistance does not make aminoglycosides safe in chronic kidney disease."
+        "text": "\nTrap: Absence of high-level gentamicin resistance does not make aminoglycosides safe in chronic kidney disease.\n\nReference · Harrison 22e, Ch. 133, pp. 1037, 1041–1043, 1045."
       }
     ]
   },
@@ -300650,7 +300650,7 @@
       1
     ],
     "t": "Harrison 22e",
-    "explanation": "**Kussmaul's sign, steep y descent, and a pericardial knock identify constrictive pericarditis.** Rigid pericardial scarring impairs ventricular filling in mid-to-late diastole following prior acute pericarditis. Prominent ascites with minimal peripheral edema frequently mimics cirrhosis on initial presentation.\n\n**A. Cardiac tamponade.** Cardiac tamponade produces pulsus paradoxus above 10 mmHg and an absent y descent.\n**B. Constrictive pericarditis.** Prior pericarditis with Kussmaul's sign, rapid y descent, and knock defines constrictive pericarditis (Harrison 22e, pp. 1860–1861, 1863).\n**C. Cirrhosis with ascites.** Cirrhosis causes ascites and edema without elevating jugular venous pressure above the jaw. Markedly elevated neck veins prove a cardiac or pericardial cause of fluid retention.\n**D. Cor pulmonale.** Cor pulmonale causes right heart failure without an early-diastolic pericardial knock. Sharp early-diastolic y collapse and prior pericarditis point specifically to pericardial constriction.\n\nTrap: Prominent ascites after remote pericarditis often mimics cirrhosis if jugular veins go unexamined.",
+    "explanation": "**Kussmaul's sign, steep y descent, and a pericardial knock identify constrictive pericarditis.** Rigid pericardial scarring impairs ventricular filling in mid-to-late diastole following prior acute pericarditis. Prominent ascites with minimal peripheral edema frequently mimics cirrhosis on initial presentation.\n\n**A. Cardiac tamponade.** Cardiac tamponade produces pulsus paradoxus above 10 mmHg and an absent y descent.\n**B. Constrictive pericarditis.** Prior pericarditis with Kussmaul's sign, rapid y descent, and knock defines constrictive pericarditis.\n**C. Cirrhosis with ascites.** Cirrhosis causes ascites and edema without elevating jugular venous pressure above the jaw. Markedly elevated neck veins prove a cardiac or pericardial cause of fluid retention.\n**D. Cor pulmonale.** Cor pulmonale causes right heart failure without an early-diastolic pericardial knock. Sharp early-diastolic y collapse and prior pericarditis point specifically to pericardial constriction.\n\nTrap: Prominent ascites after remote pericarditis often mimics cirrhosis if jugular veins go unexamined.\n\nReference · Harrison 22e, Ch. 246, pp. 1860–1861, 1863.",
     "ref": "Harrison 22e Ch 246 · pp. 1860–1861, 1863",
     "images": [],
     "topic": 17,
@@ -300679,7 +300679,7 @@
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Constrictive pericarditis.** Prior pericarditis with Kussmaul's sign, rapid y descent, and knock defines constrictive pericarditis (Harrison 22e, pp. 1860–1861, 1863)."
+          "body": ". Constrictive pericarditis.** Prior pericarditis with Kussmaul's sign, rapid y descent, and knock defines constrictive pericarditis."
         }
       ],
       [
@@ -300722,7 +300722,7 @@
         ]
       },
       {
-        "text": "\nTrap: Prominent ascites after remote pericarditis often mimics cirrhosis if jugular veins go unexamined."
+        "text": "\nTrap: Prominent ascites after remote pericarditis often mimics cirrhosis if jugular veins go unexamined.\n\nReference · Harrison 22e, Ch. 246, pp. 1860–1861, 1863."
       }
     ]
   },

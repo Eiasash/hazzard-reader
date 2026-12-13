@@ -88,8 +88,77 @@ def clean_question(question):
     return cleaned
 
 
+OPTION_HEADING = re.compile(r'^\*\*([A-Jא-י])\. (.*?)\*\*', re.M)
+HEADING_INDEX = {c: i for letters in ('ABCDEFGHIJ', 'אבגדהוזחטי') for i, c in enumerate(letters)}
+REFERENCE_LINE = ('Reference ·', 'אסמכתא ·', 'מקור ·')
+TRAP_LINE = ('Trap:', 'מלכודת:')
+FORMAT_PENDING = 'tools/explanation-format-pending.json'
+
+
+def _shown_option(text):
+    # The option as the screen shows it: markdown italics (*Yersinia pestis*) render without their asterisks.
+    text = re.sub(r'(?<!\*)\*(?!\*)', '', str(text)).strip()
+    return text[:-1] if text.endswith('.') else text
+
+
+def explanation_format_faults(q):
+    """The canonical explanation layout every served item must keep: one '**X. <exact option text>.**' heading per
+    option (A-J or א-י; the text equals the option after trimming a final period), a Trap line on practice items, and
+    exactly one Reference line, last."""
+    expl = q.get('explanation') or ''
+    lines = [l.strip() for l in expl.split('\n') if l.strip()]
+    options = [_shown_option(o) for o in q.get('o') or []]
+    faults, seen = [], set()
+    for letter, text in OPTION_HEADING.findall(expl):
+        i = HEADING_INDEX[letter]
+        text = text[:-1] if text.endswith('.') else text
+        if i >= len(options):
+            faults.append(f'heading {letter}. has no option')
+        elif text != options[i]:
+            faults.append(f'heading {letter}. is not the option text: {text[:60]!r}')
+        seen.add(i)
+    missing = [i for i in range(len(options)) if i not in seen]
+    if missing:
+        faults.append('no heading for option(s) ' + ', '.join(str(i + 1) for i in missing))
+    if q.get('kind') == 'practice' and not any(l.startswith(TRAP_LINE) for l in lines):
+        faults.append('no Trap line')
+    refs = [i for i, l in enumerate(lines) if l.startswith(REFERENCE_LINE)]
+    if len(refs) != 1:
+        faults.append(f'{len(refs)} Reference lines (one is required)')
+    elif refs[0] != len(lines) - 1:
+        faults.append('Reference line is not last')
+    return faults
+
+
+def check_explanation_format(all_questions, root=ROOT):
+    """Refuse to generate while a served item breaks the explanation layout. Items not yet rewritten (official items and
+    the published Harrison review questions, pq-) are listed in FORMAT_PENDING and reported, not refused; each catch-up
+    batch removes the ids it fixes (a listed id that now passes is refused too, so the list only shrinks). Returns the
+    number still pending."""
+    pending_path = root / FORMAT_PENDING
+    pending = set(json.loads(pending_path.read_text(encoding='utf-8'))['ids']) if pending_path.exists() else set()
+    errors, still_pending = [], 0
+    for q in all_questions:
+        if q.get('retired'):
+            continue
+        faults = explanation_format_faults(q)
+        if q['id'] in pending:
+            if q.get('kind') != 'past' and not q['id'].startswith('pq-'):
+                errors.append(f"{q['id']}: only official items and Harrison review questions may be listed in {FORMAT_PENDING}")
+            elif not faults:
+                errors.append(f"{q['id']}: now in canonical format; remove it from {FORMAT_PENDING}")
+            else:
+                still_pending += 1
+        elif faults:
+            errors.append(f"{q['id']} ({q.get('kind')}, ch {q.get('chapter')}): " + '; '.join(faults))
+    if errors:
+        raise ValueError(f'{len(errors)} explanation(s) break the canonical layout:\n  ' + '\n  '.join(errors[:40]))
+    return still_pending
+
+
 def generate(root=ROOT):
     all_questions = [clean_question(q) for q in json.loads((root / 'data/mcq/all.json').read_text(encoding='utf-8'))]
+    pending = check_explanation_format(all_questions, root)
     # The save validator runs before fetch; derive its exact Basic sitting IDs here.
     sittings = json.loads((root / 'data/mcq/exam-catalog.json').read_text(encoding='utf-8')).get('basicSittings', {})
     simulation = root / 'js/exam-attempt-store.js'
@@ -180,4 +249,6 @@ if __name__ == '__main__':
             print(json.dumps(item, ensure_ascii=False))
     else:
         outputs = generate()
-        print(f'Generated catalogue and {sum("/chunks/" in name for name in outputs)} question chunks')
+        pending = len(json.loads((ROOT / FORMAT_PENDING).read_text(encoding='utf-8'))['ids']) if (ROOT / FORMAT_PENDING).exists() else 0
+        print(f'Generated catalogue and {sum("/chunks/" in name for name in outputs)} question chunks; '
+              f'explanation layout PASS, {pending} items pending rewrite ({FORMAT_PENDING})')
