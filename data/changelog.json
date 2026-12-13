@@ -2,10 +2,17 @@
   "schema": 1,
   "releases": [
     {
-      "version": "v688",
+      "version": "v692",
       "date": "2026-12-13",
       "changes": [
-        "28 dementia practice questions are now full clinical cases that turn on the book's own numbers and criteria, with choices of the same kind and explanations that teach each choice."
+        "28 dementia practice questions are now full clinical cases that turn on the book's own numbers and criteria, with every choice named exactly as shown in the explanation."
+      ]
+    },
+    {
+      "version": "v690",
+      "date": "2026-12-13",
+      "changes": [
+        "All 68 incontinence practice questions rebuilt again at board-exam level: each decision turns on a fact from the book, no question gives away its wrong choices, and each explanation names every choice exactly as shown."
       ]
     },
     {
