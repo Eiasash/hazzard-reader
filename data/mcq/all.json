@@ -16165,12 +16165,12 @@
     "chapterTitle": "Cardiac Arrhythmias",
     "sourceType": "Hazzard practice",
     "sourceChecked": {
-      "release": "v737",
+      "release": "v738",
       "route": "fix78-harden",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 77, Table 77-7",
       "locator": "ch. 77, p. 1202, Table 77-7",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-13T23:38:11+00:00"
+      "changedAt": "2026-12-13T23:53:07+00:00"
     },
     "optionRationales": [
       [
@@ -17370,12 +17370,12 @@
     "chapterTitle": "Osteoarthritis",
     "sourceType": "Hazzard practice",
     "sourceChecked": {
-      "release": "v737",
+      "release": "v738",
       "route": "fix78-harden",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 52",
       "locator": "ch. 52, p. 786",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-13T23:38:11+00:00"
+      "changedAt": "2026-12-13T23:53:07+00:00"
     },
     "optionRationales": [
       [
@@ -21598,12 +21598,12 @@
     "chapterTitle": "PERIOPERATIVE CARE: EVALUATION AND MANAGEMENT",
     "sourceType": "Hazzard practice",
     "sourceChecked": {
-      "release": "v737",
+      "release": "v738",
       "route": "fix78-harden",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 27",
       "locator": "ch. 27, p. 375",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-13T23:38:11+00:00"
+      "changedAt": "2026-12-13T23:53:07+00:00"
     },
     "optionRationales": [
       [
@@ -21690,12 +21690,12 @@
     "chapterTitle": "PERIOPERATIVE CARE: EVALUATION AND MANAGEMENT",
     "sourceType": "Hazzard practice",
     "sourceChecked": {
-      "release": "v737",
+      "release": "v738",
       "route": "fix78-harden",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 27, Table 27-3",
       "locator": "ch. 27, pp. 375–376, Table 27-3",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-13T23:38:11+00:00"
+      "changedAt": "2026-12-13T23:53:07+00:00"
     },
     "optionRationales": [
       [
@@ -25372,12 +25372,12 @@
     "chapterTitle": "PERIOPERATIVE CARE: EVALUATION AND MANAGEMENT",
     "sourceType": "Hazzard practice",
     "sourceChecked": {
-      "release": "v737",
+      "release": "v738",
       "route": "fix78-harden",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 27",
       "locator": "ch. 27, pp. 375–376",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-13T23:38:11+00:00"
+      "changedAt": "2026-12-13T23:53:07+00:00"
     },
     "optionRationales": [
       [
@@ -26381,12 +26381,12 @@
     "sourceType": "Hazzard practice",
     "topics": [],
     "sourceChecked": {
-      "release": "v737",
+      "release": "v738",
       "route": "fix78-harden",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 27",
       "locator": "ch. 27, p. 376",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-13T23:38:11+00:00"
+      "changedAt": "2026-12-13T23:53:07+00:00"
     },
     "optionRationales": [
       [
@@ -32855,12 +32855,12 @@
     "sourceType": "Hazzard practice",
     "topics": [],
     "sourceChecked": {
-      "release": "v737",
+      "release": "v738",
       "route": "fix78-harden",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 77, Table 77-8",
       "locator": "ch. 77, p. 1202, Table 77-8",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-13T23:38:11+00:00"
+      "changedAt": "2026-12-13T23:53:07+00:00"
     },
     "optionRationales": [
       [
@@ -37465,12 +37465,12 @@
     "chapterTitle": "Osteoarthritis",
     "sourceType": "Hazzard practice",
     "sourceChecked": {
-      "release": "v737",
+      "release": "v738",
       "route": "fix78-harden",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 52",
       "locator": "ch. 52, p. 787",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-13T23:38:11+00:00"
+      "changedAt": "2026-12-13T23:53:07+00:00"
     },
     "optionRationales": [
       [
@@ -37559,12 +37559,12 @@
     "bookChapter": "articles",
     "suppliedArticle": true,
     "sourceChecked": {
-      "release": "v737",
+      "release": "v738",
       "route": "fix78-harden",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 52; American Geriatrics Society 2023 Updated AGS Beers Criteria",
       "locator": "ch. 52; Table 2",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-13T23:38:11+00:00"
+      "changedAt": "2026-12-13T23:53:07+00:00"
     },
     "optionRationales": [
       [
@@ -37651,12 +37651,12 @@
     "chapterTitle": "Osteoarthritis",
     "sourceType": "Hazzard practice",
     "sourceChecked": {
-      "release": "v737",
+      "release": "v738",
       "route": "fix78-harden",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 52",
       "locator": "ch. 52, pp. 789–790",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-13T23:38:11+00:00"
+      "changedAt": "2026-12-13T23:53:07+00:00"
     },
     "optionRationales": [
       [
@@ -37743,12 +37743,12 @@
     "chapterTitle": "Osteoarthritis",
     "sourceType": "Hazzard practice",
     "sourceChecked": {
-      "release": "v737",
+      "release": "v738",
       "route": "fix78-harden",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 52",
       "locator": "ch. 52, p. 789",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-13T23:38:11+00:00"
+      "changedAt": "2026-12-13T23:53:07+00:00"
     },
     "optionRationales": [
       [
@@ -37835,12 +37835,12 @@
     "chapterTitle": "Osteoarthritis",
     "sourceType": "Hazzard practice",
     "sourceChecked": {
-      "release": "v737",
+      "release": "v738",
       "route": "fix78-harden",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 52",
       "locator": "ch. 52, p. 782",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-13T23:38:11+00:00"
+      "changedAt": "2026-12-13T23:53:07+00:00"
     },
     "optionRationales": [
       [
@@ -37927,12 +37927,12 @@
     "chapterTitle": "Osteoarthritis",
     "sourceType": "Hazzard practice",
     "sourceChecked": {
-      "release": "v737",
+      "release": "v738",
       "route": "fix78-harden",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 52",
       "locator": "ch. 52, pp. 781–782",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-13T23:38:11+00:00"
+      "changedAt": "2026-12-13T23:53:07+00:00"
     },
     "optionRationales": [
       [
@@ -45789,12 +45789,12 @@
     "chapterTitle": "PERIOPERATIVE CARE: EVALUATION AND MANAGEMENT",
     "sourceType": "Hazzard practice",
     "sourceChecked": {
-      "release": "v737",
+      "release": "v738",
       "route": "fix78-harden",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 27",
       "locator": "ch. 27, p. 375",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-13T23:38:11+00:00"
+      "changedAt": "2026-12-13T23:53:07+00:00"
     },
     "optionRationales": [
       [
@@ -45973,12 +45973,12 @@
     "chapterTitle": "PERIOPERATIVE CARE: EVALUATION AND MANAGEMENT",
     "sourceType": "Hazzard practice",
     "sourceChecked": {
-      "release": "v737",
+      "release": "v738",
       "route": "fix78-harden",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 27",
       "locator": "ch. 27, pp. 376, 379",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-13T23:38:11+00:00"
+      "changedAt": "2026-12-13T23:53:07+00:00"
     },
     "optionRationales": [
       [
@@ -46257,12 +46257,12 @@
       48
     ],
     "sourceChecked": {
-      "release": "v737",
+      "release": "v738",
       "route": "fix78-harden",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 27",
       "locator": "ch. 27, pp. 374, 379",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-13T23:38:11+00:00"
+      "changedAt": "2026-12-13T23:53:07+00:00"
     },
     "optionRationales": [
       [
@@ -49050,12 +49050,12 @@
     "sourceType": "Hazzard practice",
     "topics": [],
     "sourceChecked": {
-      "release": "v737",
+      "release": "v738",
       "route": "fix78-harden",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 27, Table 27-2",
       "locator": "ch. 27, p. 373, Table 27-2",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-13T23:38:11+00:00"
+      "changedAt": "2026-12-13T23:53:07+00:00"
     },
     "optionRationales": [
       [
@@ -49794,12 +49794,12 @@
       47
     ],
     "sourceChecked": {
-      "release": "v737",
+      "release": "v738",
       "route": "fix78-harden",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 27",
       "locator": "ch. 27, p. 373",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-13T23:38:11+00:00"
+      "changedAt": "2026-12-13T23:53:07+00:00"
     },
     "optionRationales": [
       [
@@ -57661,12 +57661,12 @@
     "chapterTitle": "PERIOPERATIVE CARE: EVALUATION AND MANAGEMENT",
     "sourceType": "Hazzard practice",
     "sourceChecked": {
-      "release": "v737",
+      "release": "v738",
       "route": "fix78-harden",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 27, Table 27-3",
       "locator": "ch. 27, p. 375, Table 27-3",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-13T23:38:11+00:00"
+      "changedAt": "2026-12-13T23:53:07+00:00"
     },
     "optionRationales": [
       [
@@ -72349,12 +72349,12 @@
     "chapterTitle": "PERIOPERATIVE CARE: EVALUATION AND MANAGEMENT",
     "sourceType": "Hazzard practice",
     "sourceChecked": {
-      "release": "v737",
+      "release": "v738",
       "route": "fix78-harden",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 27, Table 27-4",
       "locator": "ch. 27, pp. 378–379, Table 27-4",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-13T23:38:11+00:00"
+      "changedAt": "2026-12-13T23:53:07+00:00"
     },
     "optionRationales": [
       [
@@ -79166,12 +79166,12 @@
     "chapterTitle": "Osteoarthritis",
     "sourceType": "Hazzard practice",
     "sourceChecked": {
-      "release": "v737",
+      "release": "v738",
       "route": "fix78-harden",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 52",
       "locator": "ch. 52, pp. 787–788",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-13T23:38:11+00:00"
+      "changedAt": "2026-12-13T23:53:07+00:00"
     },
     "optionRationales": [
       [
@@ -81704,12 +81704,12 @@
     "chapterTitle": "Cardiac Arrhythmias",
     "sourceType": "Hazzard practice",
     "sourceChecked": {
-      "release": "v737",
+      "release": "v738",
       "route": "fix78-harden",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 77, Table 77-9",
       "locator": "ch. 77, p. 1205, Table 77-9",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-13T23:38:11+00:00"
+      "changedAt": "2026-12-13T23:53:07+00:00"
     },
     "optionRationales": [
       [
@@ -82807,12 +82807,12 @@
     "sourceType": "Hazzard practice",
     "topics": [],
     "sourceChecked": {
-      "release": "v737",
+      "release": "v738",
       "route": "fix78-harden",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 52",
       "locator": "ch. 52, p. 783",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-13T23:38:11+00:00"
+      "changedAt": "2026-12-13T23:53:07+00:00"
     },
     "optionRationales": [
       [
@@ -83827,12 +83827,12 @@
     "chapterTitle": "Osteoarthritis",
     "sourceType": "Hazzard practice",
     "sourceChecked": {
-      "release": "v737",
+      "release": "v738",
       "route": "fix78-harden",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 52",
       "locator": "ch. 52, pp. 787–788",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-13T23:38:11+00:00"
+      "changedAt": "2026-12-13T23:53:07+00:00"
     },
     "optionRationales": [
       [
@@ -89884,12 +89884,12 @@
     "chapterTitle": "Cardiac Arrhythmias",
     "sourceType": "Hazzard practice",
     "sourceChecked": {
-      "release": "v737",
+      "release": "v738",
       "route": "fix78-harden",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 77, Table 77-9",
       "locator": "ch. 77, p. 1205, Table 77-9",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-13T23:38:11+00:00"
+      "changedAt": "2026-12-13T23:53:07+00:00"
     },
     "optionRationales": [
       [
@@ -91176,12 +91176,12 @@
     "chapterTitle": "Cardiac Arrhythmias",
     "sourceType": "Hazzard practice",
     "sourceChecked": {
-      "release": "v737",
+      "release": "v738",
       "route": "fix78-harden",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 77, Table 77-9",
       "locator": "ch. 77, p. 1205, Table 77-9",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-13T23:38:11+00:00"
+      "changedAt": "2026-12-13T23:53:07+00:00"
     },
     "optionRationales": [
       [
@@ -94033,12 +94033,12 @@
     "chapterTitle": "PERIOPERATIVE CARE: EVALUATION AND MANAGEMENT",
     "sourceType": "Hazzard practice",
     "sourceChecked": {
-      "release": "v737",
+      "release": "v738",
       "route": "fix78-harden",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 27",
       "locator": "ch. 27, p. 380",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-13T23:38:11+00:00"
+      "changedAt": "2026-12-13T23:53:07+00:00"
     },
     "optionRationales": [
       [
@@ -94125,12 +94125,12 @@
     "chapterTitle": "Cardiac Arrhythmias",
     "sourceType": "Hazzard practice",
     "sourceChecked": {
-      "release": "v737",
+      "release": "v738",
       "route": "fix78-harden",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 77",
       "locator": "ch. 77, p. 1200",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-13T23:38:11+00:00"
+      "changedAt": "2026-12-13T23:53:07+00:00"
     },
     "optionRationales": [
       [
@@ -94954,12 +94954,12 @@
     "chapterTitle": "PERIOPERATIVE CARE: EVALUATION AND MANAGEMENT",
     "sourceType": "Hazzard practice",
     "sourceChecked": {
-      "release": "v737",
+      "release": "v738",
       "route": "fix78-harden",
       "source": "American Geriatrics Society 2023 Updated AGS Beers Criteria",
       "locator": "Table 6",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-13T23:38:11+00:00"
+      "changedAt": "2026-12-13T23:53:07+00:00"
     },
     "optionRationales": [
       [
@@ -95138,12 +95138,12 @@
     "chapterTitle": "Cardiac Arrhythmias",
     "sourceType": "Hazzard practice",
     "sourceChecked": {
-      "release": "v737",
+      "release": "v738",
       "route": "fix78-harden",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 77",
       "locator": "ch. 77, p. 1201",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-13T23:38:11+00:00"
+      "changedAt": "2026-12-13T23:53:07+00:00"
     },
     "optionRationales": [
       [
@@ -95230,12 +95230,12 @@
     "chapterTitle": "PERIOPERATIVE CARE: EVALUATION AND MANAGEMENT",
     "sourceType": "Hazzard practice",
     "sourceChecked": {
-      "release": "v737",
+      "release": "v738",
       "route": "fix78-harden",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 27",
       "locator": "ch. 27, pp. 374, 376",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-13T23:38:11+00:00"
+      "changedAt": "2026-12-13T23:53:07+00:00"
     },
     "optionRationales": [
       [
@@ -95414,12 +95414,12 @@
     "chapterTitle": "Cardiac Arrhythmias",
     "sourceType": "Hazzard practice",
     "sourceChecked": {
-      "release": "v737",
+      "release": "v738",
       "route": "fix78-harden",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 77, Figure 77-4",
       "locator": "ch. 77, p. 1198, Figure 77-4",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-13T23:38:11+00:00"
+      "changedAt": "2026-12-13T23:53:07+00:00"
     },
     "optionRationales": [
       [
@@ -95782,12 +95782,12 @@
     "chapterTitle": "PERIOPERATIVE CARE: EVALUATION AND MANAGEMENT",
     "sourceType": "Hazzard practice",
     "sourceChecked": {
-      "release": "v737",
+      "release": "v738",
       "route": "fix78-harden",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 27",
       "locator": "ch. 27, pp. 372, 377",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-13T23:38:11+00:00"
+      "changedAt": "2026-12-13T23:53:07+00:00"
     },
     "optionRationales": [
       [
@@ -105195,12 +105195,12 @@
     "chapterTitle": "PERIOPERATIVE CARE: EVALUATION AND MANAGEMENT",
     "sourceType": "Hazzard practice",
     "sourceChecked": {
-      "release": "v737",
+      "release": "v738",
       "route": "fix78-harden",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 27",
       "locator": "ch. 27, p. 376",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-13T23:38:11+00:00"
+      "changedAt": "2026-12-13T23:53:07+00:00"
     },
     "optionRationales": [
       [
@@ -108424,12 +108424,12 @@
     "chapterTitle": "Cardiac Arrhythmias",
     "sourceType": "Hazzard practice",
     "sourceChecked": {
-      "release": "v737",
+      "release": "v738",
       "route": "fix78-harden",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 77, Tables 77-8 and 77-9",
       "locator": "ch. 77, pp. 1203, 1205, Tables 77-8 and 77-9",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-13T23:38:11+00:00"
+      "changedAt": "2026-12-13T23:53:07+00:00"
     },
     "optionRationales": [
       [
@@ -109261,12 +109261,12 @@
     "chapterTitle": "PERIOPERATIVE CARE: EVALUATION AND MANAGEMENT",
     "sourceType": "Hazzard practice",
     "sourceChecked": {
-      "release": "v737",
+      "release": "v738",
       "route": "fix78-harden",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 27",
       "locator": "ch. 27, p. 373",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-13T23:38:11+00:00"
+      "changedAt": "2026-12-13T23:53:07+00:00"
     },
     "optionRationales": [
       [
@@ -113707,12 +113707,12 @@
     "chapterTitle": "Cardiac Arrhythmias",
     "sourceType": "Hazzard practice",
     "sourceChecked": {
-      "release": "v737",
+      "release": "v738",
       "route": "fix78-harden",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 77, Table 77-3",
       "locator": "ch. 77, pp. 1196–1197, Table 77-3",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-13T23:38:11+00:00"
+      "changedAt": "2026-12-13T23:53:07+00:00"
     },
     "optionRationales": [
       [
@@ -113799,12 +113799,12 @@
     "chapterTitle": "Cardiac Arrhythmias",
     "sourceType": "Hazzard practice",
     "sourceChecked": {
-      "release": "v737",
+      "release": "v738",
       "route": "fix78-harden",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 77",
       "locator": "ch. 77, p. 1201",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-13T23:38:11+00:00"
+      "changedAt": "2026-12-13T23:53:07+00:00"
     },
     "optionRationales": [
       [
@@ -117593,12 +117593,12 @@
     "chapterTitle": "Osteoarthritis",
     "sourceType": "Hazzard practice",
     "sourceChecked": {
-      "release": "v737",
+      "release": "v738",
       "route": "fix78-harden",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 52",
       "locator": "ch. 52, p. 788",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-13T23:38:11+00:00"
+      "changedAt": "2026-12-13T23:53:07+00:00"
     },
     "optionRationales": [
       [
@@ -119173,12 +119173,12 @@
     "chapterTitle": "Osteoarthritis",
     "sourceType": "Hazzard practice",
     "sourceChecked": {
-      "release": "v737",
+      "release": "v738",
       "route": "fix78-harden",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 52, Figure 52-5",
       "locator": "ch. 52, pp. 784, 786, Figure 52-5",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-13T23:38:11+00:00"
+      "changedAt": "2026-12-13T23:53:07+00:00"
     },
     "optionRationales": [
       [
@@ -119821,12 +119821,12 @@
     "sourceType": "Hazzard practice",
     "topics": [],
     "sourceChecked": {
-      "release": "v737",
+      "release": "v738",
       "route": "fix78-harden",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 52",
       "locator": "ch. 52, p. 789",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-13T23:38:11+00:00"
+      "changedAt": "2026-12-13T23:53:07+00:00"
     },
     "optionRationales": [
       [
@@ -120190,12 +120190,12 @@
     "sourceType": "Hazzard practice",
     "topics": [],
     "sourceChecked": {
-      "release": "v737",
+      "release": "v738",
       "route": "fix78-harden",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 52",
       "locator": "ch. 52, p. 789",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-13T23:38:11+00:00"
+      "changedAt": "2026-12-13T23:53:07+00:00"
     },
     "optionRationales": [
       [
@@ -120377,12 +120377,12 @@
     "sourceType": "Hazzard practice",
     "topics": [],
     "sourceChecked": {
-      "release": "v737",
+      "release": "v738",
       "route": "fix78-harden",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 52",
       "locator": "ch. 52, p. 783",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-13T23:38:11+00:00"
+      "changedAt": "2026-12-13T23:53:07+00:00"
     },
     "optionRationales": [
       [
@@ -120469,12 +120469,12 @@
     "chapterTitle": "Osteoarthritis",
     "sourceType": "Hazzard practice",
     "sourceChecked": {
-      "release": "v737",
+      "release": "v738",
       "route": "fix78-harden",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 52",
       "locator": "ch. 52, p. 789",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-13T23:38:11+00:00"
+      "changedAt": "2026-12-13T23:53:07+00:00"
     },
     "optionRationales": [
       [
@@ -125918,12 +125918,12 @@
     "chapterTitle": "Osteoarthritis",
     "sourceType": "Hazzard practice",
     "sourceChecked": {
-      "release": "v737",
+      "release": "v738",
       "route": "fix78-harden",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 52",
       "locator": "ch. 52, pp. 787–788",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-13T23:38:11+00:00"
+      "changedAt": "2026-12-13T23:53:07+00:00"
     },
     "optionRationales": [
       [
@@ -126010,12 +126010,12 @@
     "chapterTitle": "Cardiac Arrhythmias",
     "sourceType": "Hazzard practice",
     "sourceChecked": {
-      "release": "v737",
+      "release": "v738",
       "route": "fix78-harden",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 77",
       "locator": "ch. 77, p. 1202",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-13T23:38:11+00:00"
+      "changedAt": "2026-12-13T23:53:07+00:00"
     },
     "optionRationales": [
       [
@@ -139676,12 +139676,12 @@
     "chapterTitle": "Osteoarthritis",
     "sourceType": "Hazzard practice",
     "sourceChecked": {
-      "release": "v737",
+      "release": "v738",
       "route": "fix78-harden",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 52",
       "locator": "ch. 52, p. 789",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-13T23:38:11+00:00"
+      "changedAt": "2026-12-13T23:53:07+00:00"
     },
     "optionRationales": [
       [
@@ -146503,12 +146503,12 @@
     "chapterTitle": "Cardiac Arrhythmias",
     "sourceType": "Hazzard practice",
     "sourceChecked": {
-      "release": "v737",
+      "release": "v738",
       "route": "fix78-harden",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 77, Table 77-9",
       "locator": "ch. 77, p. 1205, Table 77-9",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-13T23:38:11+00:00"
+      "changedAt": "2026-12-13T23:53:07+00:00"
     },
     "optionRationales": [
       [
@@ -147059,12 +147059,12 @@
     "chapterTitle": "Cardiac Arrhythmias",
     "sourceType": "Hazzard practice",
     "sourceChecked": {
-      "release": "v737",
+      "release": "v738",
       "route": "fix78-harden",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 77",
       "locator": "ch. 77, p. 1207",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-13T23:38:11+00:00"
+      "changedAt": "2026-12-13T23:53:07+00:00"
     },
     "optionRationales": [
       [
@@ -147335,12 +147335,12 @@
     "chapterTitle": "Cardiac Arrhythmias",
     "sourceType": "Hazzard practice",
     "sourceChecked": {
-      "release": "v737",
+      "release": "v738",
       "route": "fix78-harden",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 77",
       "locator": "ch. 77, p. 1200",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-13T23:38:11+00:00"
+      "changedAt": "2026-12-13T23:53:07+00:00"
     },
     "optionRationales": [
       [
@@ -148441,12 +148441,12 @@
     "chapterTitle": "Cardiac Arrhythmias",
     "sourceType": "Hazzard practice",
     "sourceChecked": {
-      "release": "v737",
+      "release": "v738",
       "route": "fix78-harden",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 77, Table 77-7",
       "locator": "ch. 77, p. 1202, Table 77-7",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-13T23:38:11+00:00"
+      "changedAt": "2026-12-13T23:53:07+00:00"
     },
     "optionRationales": [
       [
@@ -148626,12 +148626,12 @@
     "chapterTitle": "Cardiac Arrhythmias",
     "sourceType": "Hazzard practice",
     "sourceChecked": {
-      "release": "v737",
+      "release": "v738",
       "route": "fix78-harden",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 77, Table 77-9",
       "locator": "ch. 77, p. 1205, Table 77-9",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-13T23:38:11+00:00"
+      "changedAt": "2026-12-13T23:53:07+00:00"
     },
     "optionRationales": [
       [
@@ -150191,12 +150191,12 @@
     "chapterTitle": "Cardiac Arrhythmias",
     "sourceType": "Hazzard practice",
     "sourceChecked": {
-      "release": "v737",
+      "release": "v738",
       "route": "fix78-harden",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 77",
       "locator": "ch. 77, p. 1201",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-13T23:38:11+00:00"
+      "changedAt": "2026-12-13T23:53:07+00:00"
     },
     "optionRationales": [
       [
@@ -150467,12 +150467,12 @@
     "chapterTitle": "Cardiac Arrhythmias",
     "sourceType": "Hazzard practice",
     "sourceChecked": {
-      "release": "v737",
+      "release": "v738",
       "route": "fix78-harden",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 77, Table 77-9",
       "locator": "ch. 77, p. 1204, Table 77-9",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-13T23:38:11+00:00"
+      "changedAt": "2026-12-13T23:53:07+00:00"
     },
     "optionRationales": [
       [
@@ -150744,12 +150744,12 @@
     "chapterTitle": "Cardiac Arrhythmias",
     "sourceType": "Hazzard practice",
     "sourceChecked": {
-      "release": "v737",
+      "release": "v738",
       "route": "fix78-harden",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 77",
       "locator": "ch. 77, p. 1201",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-13T23:38:11+00:00"
+      "changedAt": "2026-12-13T23:53:07+00:00"
     },
     "optionRationales": [
       [
@@ -150836,12 +150836,12 @@
     "chapterTitle": "Cardiac Arrhythmias",
     "sourceType": "Hazzard practice",
     "sourceChecked": {
-      "release": "v737",
+      "release": "v738",
       "route": "fix78-harden",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 77",
       "locator": "ch. 77, p. 1201",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-13T23:38:11+00:00"
+      "changedAt": "2026-12-13T23:53:07+00:00"
     },
     "optionRationales": [
       [
@@ -151204,12 +151204,12 @@
     "chapterTitle": "Cardiac Arrhythmias",
     "sourceType": "Hazzard practice",
     "sourceChecked": {
-      "release": "v737",
+      "release": "v738",
       "route": "fix78-harden",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 77",
       "locator": "ch. 77, p. 1201",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-13T23:38:11+00:00"
+      "changedAt": "2026-12-13T23:53:07+00:00"
     },
     "optionRationales": [
       [
@@ -151296,12 +151296,12 @@
     "chapterTitle": "Cardiac Arrhythmias",
     "sourceType": "Hazzard practice",
     "sourceChecked": {
-      "release": "v737",
+      "release": "v738",
       "route": "fix78-harden",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 77",
       "locator": "ch. 77, pp. 1206–1207",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-13T23:38:11+00:00"
+      "changedAt": "2026-12-13T23:53:07+00:00"
     },
     "optionRationales": [
       [
@@ -152126,12 +152126,12 @@
     "chapterTitle": "PERIOPERATIVE CARE: EVALUATION AND MANAGEMENT",
     "sourceType": "Hazzard practice",
     "sourceChecked": {
-      "release": "v737",
+      "release": "v738",
       "route": "fix78-harden",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 27, Table 27-2",
       "locator": "ch. 27, p. 373, Table 27-2",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-13T23:38:11+00:00"
+      "changedAt": "2026-12-13T23:53:07+00:00"
     },
     "optionRationales": [
       [
@@ -155446,12 +155446,12 @@
     "chapterTitle": "Cardiac Arrhythmias",
     "sourceType": "Hazzard practice",
     "sourceChecked": {
-      "release": "v737",
+      "release": "v738",
       "route": "fix78-harden",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 77",
       "locator": "ch. 77, p. 1201",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-13T23:38:11+00:00"
+      "changedAt": "2026-12-13T23:53:07+00:00"
     },
     "optionRationales": [
       [
@@ -157382,12 +157382,12 @@
     "chapterTitle": "Cardiac Arrhythmias",
     "sourceType": "Hazzard practice",
     "sourceChecked": {
-      "release": "v737",
+      "release": "v738",
       "route": "fix78-harden",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 77, Table 77-8",
       "locator": "ch. 77, p. 1203, Table 77-8",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-13T23:38:11+00:00"
+      "changedAt": "2026-12-13T23:53:07+00:00"
     },
     "optionRationales": [
       [
@@ -158119,12 +158119,12 @@
     "chapterTitle": "Cardiac Arrhythmias",
     "sourceType": "Hazzard practice",
     "sourceChecked": {
-      "release": "v737",
+      "release": "v738",
       "route": "fix78-harden",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 77",
       "locator": "ch. 77, p. 1202",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-13T23:38:11+00:00"
+      "changedAt": "2026-12-13T23:53:07+00:00"
     },
     "optionRationales": [
       [
@@ -171965,12 +171965,12 @@
       48
     ],
     "sourceChecked": {
-      "release": "v737",
+      "release": "v738",
       "route": "fix78-harden",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 27",
       "locator": "ch. 27, p. 380",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-13T23:38:11+00:00"
+      "changedAt": "2026-12-13T23:53:07+00:00"
     },
     "optionRationales": [
       [
@@ -212805,7 +212805,7 @@
       2
     ],
     "t": "2024-Sep-Subspec",
-    "explanation": "**Newer oral anticoagulants such as rivaroxaban need no perioperative bridging because of their short half-lives, and they are stopped 1 to 4 days before surgery.**\n\n**A. מומלץ להמתין חודש ימים לאחר אירוע של DVT לפני ביצוע ניתוח אלקטיבי.** Elective surgery is best avoided for at least 3 months after a venous thrombosis, rather than 1 month.\n**B. מטופל המקבל COUMADIN יכול להפסיק טיפול ללא צורך בגישור על ידי CLEXAN ולחדש בהמשך.** Within 3 months of a thrombosis, warfarin is bridged with low-molecular-weight heparin while the ratio is below 2.\n**C. מטופל המקבל RIVAROXABAN יכול להפסיק טיפול ללא צורך בגישור על-ידי CLEXAN ולחדש בהמשך.** Its short half-life removes the need for bridging, and the stop is set by bleeding risk and kidney function.\n**D. במטופל לאחר תסחיף ריאתי לא מומלץ לבצע ניתוח אלקטיבי עד שנה לאחר האירוע.** Surgery is best delayed for at least 3 months after a pulmonary embolism, rather than a year.\n\nTrap: Stopping warfarin without bridging is tempting by analogy, but bridging may be needed after a recent thrombosis.\n\nReference · Hazzard 8e, ch. 27, p. 380.",
+    "explanation": "**Newer oral anticoagulants such as rivaroxaban need no perioperative bridging because of their short half-lives, and they are stopped 1 to 4 days before surgery.**\n\n**A. מומלץ להמתין חודש ימים לאחר אירוע של DVT לפני ביצוע ניתוח אלקטיבי.** Elective surgery is best avoided for at least 3 months after a venous thrombosis, rather than 1 month.\n**B. מטופל המקבל COUMADIN יכול להפסיק טיפול ללא צורך בגישור על ידי CLEXAN ולחדש בהמשך.** Within 3 months of a thrombosis, warfarin is bridged with a low-molecular-weight heparin such as enoxaparin while the ratio is below 2.\n**C. מטופל המקבל RIVAROXABAN יכול להפסיק טיפול ללא צורך בגישור על-ידי CLEXAN ולחדש בהמשך.** Its short half-life removes the need for bridging, and the stop is set by bleeding risk and kidney function.\n**D. במטופל לאחר תסחיף ריאתי לא מומלץ לבצע ניתוח אלקטיבי עד שנה לאחר האירוע.** Surgery is best delayed for at least 3 months after a pulmonary embolism, rather than a year.\n\nTrap: Stopping warfarin without bridging is tempting by analogy, but bridging may be needed after a recent thrombosis.\n\nReference · Hazzard 8e, ch. 27, p. 380.",
     "ref": "Hazzard 8e · p. 380",
     "images": [],
     "topic": 38,
@@ -212830,7 +212830,7 @@
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". מטופל המקבל COUMADIN יכול להפסיק טיפול ללא צורך בגישור על ידי CLEXAN ולחדש בהמשך.** Within 3 months of a thrombosis, warfarin is bridged with low-molecular-weight heparin while the ratio is below 2."
+          "body": ". מטופל המקבל COUMADIN יכול להפסיק טיפול ללא צורך בגישור על ידי CLEXAN ולחדש בהמשך.** Within 3 months of a thrombosis, warfarin is bridged with a low-molecular-weight heparin such as enoxaparin while the ratio is below 2."
         }
       ],
       [
@@ -253112,12 +253112,12 @@
     "source": "drill",
     "drillNumber": 6,
     "sourceChecked": {
-      "release": "v737",
+      "release": "v738",
       "route": "fix78-harden",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 27",
       "locator": "ch. 27, p. 376",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-13T23:38:11+00:00"
+      "changedAt": "2026-12-13T23:53:07+00:00"
     },
     "content_changed": true,
     "optionRationales": [
@@ -253265,12 +253265,12 @@
     ],
     "content_changed": true,
     "sourceChecked": {
-      "release": "v737",
+      "release": "v738",
       "route": "fix78-harden",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 27",
       "locator": "ch. 27, p. 376",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-13T23:38:11+00:00"
+      "changedAt": "2026-12-13T23:53:07+00:00"
     }
   },
   {
@@ -253300,12 +253300,12 @@
     "source": "drill",
     "drillNumber": 9,
     "sourceChecked": {
-      "release": "v737",
+      "release": "v738",
       "route": "fix78-harden",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 27",
       "locator": "ch. 27, p. 376",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-13T23:38:11+00:00"
+      "changedAt": "2026-12-13T23:53:07+00:00"
     },
     "optionRationales": [
       [
@@ -253958,12 +253958,12 @@
     "source": "drill",
     "drillNumber": 2,
     "sourceChecked": {
-      "release": "v737",
+      "release": "v738",
       "route": "fix78-harden",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 52",
       "locator": "ch. 52, p. 788",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-13T23:38:11+00:00"
+      "changedAt": "2026-12-13T23:53:07+00:00"
     },
     "optionRationales": [
       [
@@ -254052,12 +254052,12 @@
     "source": "drill",
     "drillNumber": 4,
     "sourceChecked": {
-      "release": "v737",
+      "release": "v738",
       "route": "fix78-harden",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 52",
       "locator": "ch. 52, pp. 780, 782",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-13T23:38:11+00:00"
+      "changedAt": "2026-12-13T23:53:07+00:00"
     },
     "optionRationales": [
       [
@@ -254205,12 +254205,12 @@
     ],
     "content_changed": true,
     "sourceChecked": {
-      "release": "v737",
+      "release": "v738",
       "route": "fix78-harden",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 52",
       "locator": "ch. 52, p. 783",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-13T23:38:11+00:00"
+      "changedAt": "2026-12-13T23:53:07+00:00"
     }
   },
   {
@@ -254240,12 +254240,12 @@
     "source": "drill",
     "drillNumber": 8,
     "sourceChecked": {
-      "release": "v737",
+      "release": "v738",
       "route": "fix78-harden",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 52, Figure 52-5",
       "locator": "ch. 52, pp. 784, 786, Figure 52-5",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-13T23:38:11+00:00"
+      "changedAt": "2026-12-13T23:53:07+00:00"
     },
     "optionRationales": [
       [
@@ -254393,12 +254393,12 @@
     ],
     "content_changed": true,
     "sourceChecked": {
-      "release": "v737",
+      "release": "v738",
       "route": "fix78-harden",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 52",
       "locator": "ch. 52, pp. 787–788",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-13T23:38:11+00:00"
+      "changedAt": "2026-12-13T23:53:07+00:00"
     }
   },
   {
@@ -254428,12 +254428,12 @@
     "source": "drill",
     "drillNumber": 13,
     "sourceChecked": {
-      "release": "v737",
+      "release": "v738",
       "route": "fix78-harden",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 52",
       "locator": "ch. 52, pp. 787–788",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-13T23:38:11+00:00"
+      "changedAt": "2026-12-13T23:53:07+00:00"
     },
     "optionRationales": [
       [
@@ -259262,12 +259262,12 @@
     ],
     "content_changed": true,
     "sourceChecked": {
-      "release": "v737",
+      "release": "v738",
       "route": "fix78-harden",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 73",
       "locator": "ch. 73, p. 1116",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-13T23:38:11+00:00"
+      "changedAt": "2026-12-13T23:53:07+00:00"
     }
   },
   {
@@ -259297,12 +259297,12 @@
     "source": "drill",
     "drillNumber": 7,
     "sourceChecked": {
-      "release": "v737",
+      "release": "v738",
       "route": "fix78-harden",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 73",
       "locator": "ch. 73, p. 1119",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-13T23:38:11+00:00"
+      "changedAt": "2026-12-13T23:53:07+00:00"
     },
     "optionRationales": [
       [
@@ -259450,12 +259450,12 @@
     ],
     "content_changed": true,
     "sourceChecked": {
-      "release": "v737",
+      "release": "v738",
       "route": "fix78-harden",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 73",
       "locator": "ch. 73, p. 1119",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-13T23:38:11+00:00"
+      "changedAt": "2026-12-13T23:53:07+00:00"
     }
   },
   {
@@ -259485,12 +259485,12 @@
     "source": "drill",
     "drillNumber": 9,
     "sourceChecked": {
-      "release": "v737",
+      "release": "v738",
       "route": "fix78-harden",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 73",
       "locator": "ch. 73, p. 1120",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-13T23:38:11+00:00"
+      "changedAt": "2026-12-13T23:53:07+00:00"
     },
     "optionRationales": [
       [
@@ -259638,12 +259638,12 @@
     ],
     "content_changed": true,
     "sourceChecked": {
-      "release": "v737",
+      "release": "v738",
       "route": "fix78-harden",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 73",
       "locator": "ch. 73, p. 1120",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-13T23:38:11+00:00"
+      "changedAt": "2026-12-13T23:53:07+00:00"
     }
   },
   {
@@ -259731,12 +259731,12 @@
       }
     ],
     "sourceChecked": {
-      "release": "v737",
+      "release": "v738",
       "route": "fix78-harden",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 73",
       "locator": "ch. 73, p. 1131",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-13T23:38:11+00:00"
+      "changedAt": "2026-12-13T23:53:07+00:00"
     },
     "content_changed": true
   },
@@ -260223,12 +260223,12 @@
     "source": "drill",
     "drillNumber": 7,
     "sourceChecked": {
-      "release": "v737",
+      "release": "v738",
       "route": "fix78-harden",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 77",
       "locator": "ch. 77, p. 1199",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-13T23:38:11+00:00"
+      "changedAt": "2026-12-13T23:53:07+00:00"
     },
     "optionRationales": [
       [
@@ -260375,12 +260375,12 @@
       }
     ],
     "sourceChecked": {
-      "release": "v737",
+      "release": "v738",
       "route": "fix78-harden",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 77",
       "locator": "ch. 77, p. 1201",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-13T23:38:11+00:00"
+      "changedAt": "2026-12-13T23:53:07+00:00"
     },
     "content_changed": true
   },
