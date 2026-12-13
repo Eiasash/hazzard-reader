@@ -1372,7 +1372,7 @@ document.addEventListener('pointerdown',e=>{
   const root=e.target.closest?.(readingText);if(!root)return;
   // Annotations and question links can be rendered again after the chapter opens.
   for(let el=e.target;el&&root.contains(el);el=el.parentElement){
-    if(el===root||el.matches('span,a'))el.draggable=false;
+    if((el===root||el.matches('span,a'))&&el.draggable)el.draggable=false;
   }
 },true);
 function disableTextDrag(root){root.draggable=false;for(const link of root.querySelectorAll('a'))if(HazzardChapterContent.isProseNode(link))link.draggable=false;}
@@ -4495,7 +4495,7 @@ if(matchMedia('(pointer: coarse)').matches){
   }
   function reset(){
     pull=null;
-    if(!refreshing)indicator.hidden=true;
+    if(!refreshing&&!indicator.hidden)indicator.hidden=true;
   }
   async function refresh(){
     refreshing=true;
@@ -4507,7 +4507,7 @@ if(matchMedia('(pointer: coarse)').matches){
     }catch(error){
       refreshing=false;
       indicator.textContent='Not refreshed · '+HazzardHealth.plain(error,'Your changes could not be saved.');
-      setTimeout(()=>{if(!refreshing)indicator.hidden=true;},4000);
+      setTimeout(()=>{if(!refreshing&&!indicator.hidden)indicator.hidden=true;},4000);
       return;
     }
     location.reload();
@@ -4542,7 +4542,7 @@ if(matchMedia('(pointer: coarse)').matches){
     if(pull.ready&&indicator.hidden){
       indicator.textContent='Release to refresh';
       indicator.hidden=false;
-    }else if(!pull.ready)indicator.hidden=true;
+    }else if(!pull.ready&&!indicator.hidden)indicator.hidden=true;
   },{capture:true,passive:false});
   addEventListener('touchend',event=>{
     const finger=event.changedTouches[0];
