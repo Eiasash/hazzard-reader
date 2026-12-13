@@ -810,7 +810,7 @@
       1
     ],
     "t": "2020-Subspec",
-    "explanation": "**Recombinant zoster vaccine reduces shingles and postherpetic neuralgia in adults aged 50 and older.** Nearly all older adults harbor latent varicella-zoster virus from childhood chickenpox, so risk rises independently of household exposure. Prior chickenpox testing is unnecessary before giving two doses 2 to 6 months apart.\n\n**A. No need after chickenpox.** Childhood chickenpox leaves latent virus that later reactivates as shingles. Prior infection makes zoster vaccination protective rather than unnecessary.\n**B. Reduces postherpetic neuralgia risk.** Recombinant zoster vaccine prevents over 90% of shingles and postherpetic neuralgia. At age 67, the patient's wife qualifies immediately for two vaccine doses.\n**C. More important if immunosuppressed.** Older live zoster vaccines were contraindicated in severe immunosuppression. Current guidelines recommend recombinant zoster vaccine from age 19 for immunocompromised adults.\n**D. Wait until older age.** Herpes zoster incidence already climbs steadily starting around age 50. Delaying vaccination leaves adults unprotected during a period of rising risk.\n\nTrap: Past chickenpox looks like a reason to skip the vaccine, but it leaves latent virus that later reactivates as shingles, which is exactly what vaccination protects against.\n\nKey note: The recombinant zoster vaccine is now also recommended, as 2 doses, for adults aged 19 or older with immunocompromising conditions (Harrison 22e, p. 1004), so the immunosuppression statement holds as well.\n\nReference · Hazzard 8e, pp. 165, 1728. Harrison 22e, p. 1004.",
+    "explanation": "**Recombinant zoster vaccine reduces shingles and postherpetic neuralgia in adults aged 50 and older.** Nearly all older adults harbor latent varicella-zoster virus from childhood chickenpox, so risk rises independently of household exposure. Prior chickenpox testing is unnecessary before giving two doses 2 to 6 months apart.\n\n**A. No need after chickenpox.** Childhood chickenpox leaves latent virus that later reactivates as shingles. Prior infection makes zoster vaccination protective rather than unnecessary.\n**B. Reduces postherpetic neuralgia risk.** Recombinant zoster vaccine prevents over 90% of shingles and postherpetic neuralgia. At age 67, the patient's wife qualifies immediately for two vaccine doses.\n**C. More important if immunosuppressed.** Older live zoster vaccines were contraindicated in severe immunosuppression. Current guidelines recommend recombinant zoster vaccine from age 19 for immunocompromised adults.\n**D. Wait until older age.** Herpes zoster incidence already climbs steadily starting around age 50. Delaying vaccination leaves adults unprotected during a period of rising risk.\n\nTrap: Past chickenpox looks like a reason to skip the vaccine, but it leaves latent virus that later reactivates as shingles, which is exactly what vaccination protects against.\n\nKey note: Harrison 22e now also recommends the recombinant zoster vaccine, as 2 doses, for adults aged 19 or older with immunocompromising conditions, so the immunosuppression statement holds as well.\n\nReference · Hazzard 8e, pp. 165, 1728. Harrison 22e, p. 1004.",
     "ref": "Hazzard 7e · p. 1998",
     "images": [],
     "topic": 44,
@@ -884,7 +884,7 @@
         ]
       },
       {
-        "text": "\nTrap: Past chickenpox looks like a reason to skip the vaccine, but it leaves latent virus that later reactivates as shingles, which is exactly what vaccination protects against.\n\nKey note: The recombinant zoster vaccine is now also recommended, as 2 doses, for adults aged 19 or older with immunocompromising conditions (Harrison 22e, p. 1004), so the immunosuppression statement holds as well.\n\nReference · Hazzard 8e, pp. 165, 1728. Harrison 22e, p. 1004."
+        "text": "\nTrap: Past chickenpox looks like a reason to skip the vaccine, but it leaves latent virus that later reactivates as shingles, which is exactly what vaccination protects against.\n\nKey note: Harrison 22e now also recommends the recombinant zoster vaccine, as 2 doses, for adults aged 19 or older with immunocompromising conditions, so the immunosuppression statement holds as well.\n\nReference · Hazzard 8e, pp. 165, 1728. Harrison 22e, p. 1004."
       }
     ]
   },
@@ -8884,7 +8884,7 @@
       3
     ],
     "t": "2021-Dec-Subspec",
-    "explanation": "**A lacunar infarct localizes the occlusion to a small penetrating vessel. In contrast, a diseased carotid artery can send emboli into its downstream circulation.**\n\n**A. Patent foramen ovale always implies a venous clot.** Paradoxical embolism is one mechanism. Thrombus can also form within the opening itself.\n**B. Embolism commonly from the common carotid.** A typical site of symptomatic atherosclerotic disease is the origin of the internal carotid artery.\n**C. Embolus in a penetrating artery.** Occlusion of the small branch fits a lacune. Disease of the penetrating vessel itself is common, so the pattern alone cannot establish embolism.\n**D. Artery-to-artery embolism with severe stenosis.** Narrowing of 70% or more is a high-risk setting, but plaque features and evidence of microembolization also matter at lesser degrees of stenosis.\n\nTrap: The familiar 70% threshold for carotid intervention can sound like a threshold for forming emboli. These are different clinical questions.\n\nReference · Hazzard 8e, pp. 957–958, 960, 962. ESVS carotid guidelines 2023, PDF pp. 11, 19 and Frontiers in Neurology 2026, 1889405, PDF p. 2.",
+    "explanation": "**A lacunar infarct localizes the occlusion to a small penetrating vessel. In contrast, a diseased carotid artery can send emboli into its downstream circulation.**\n\n**A. Patent foramen ovale always implies a venous clot.** Paradoxical embolism is one mechanism. Thrombus can also form within the opening itself.\n**B. Embolism commonly from the common carotid.** A typical site of symptomatic atherosclerotic disease is the origin of the internal carotid artery.\n**C. Embolus in a penetrating artery.** A lacune is the occlusion of a single small penetrating artery arising from the circle of Willis, and an embolus is one way that artery closes.\n**D. Artery-to-artery embolism with severe stenosis.** Plaque at the internal carotid origin usually becomes symptomatic once it narrows the lumen enough to drop the pressure across it; embolism at 50% to 70% stenosis is less common, and below that it is rare.\n\nTrap: The common carotid sounds like the natural source of carotid emboli, but atheroma forms at the bifurcation and usually begins at the origin of the internal carotid artery, where symptomatic emboli arise.\n\nKey note: The key also accepts an embolus in a penetrating artery, but a lacunar infarct is usually caused by disease of the penetrating artery itself: lipohyalinotic narrowing or occlusion in its mid or distal part, or an atherothrombotic lesion at its origin; embolism is the less common cause.\n\nCurrent practice (not the book): plaque features and evidence of microembolization also signal embolic risk at lesser degrees of carotid stenosis (ESVS carotid guidelines, 2023).\n\nReference · Hazzard 8e, pp. 957–958, 960, 962. ESVS carotid guidelines 2023, PDF pp. 11, 19 and Frontiers in Neurology 2026, 1889405, PDF p. 2.",
     "ref": "Hazzard 7e · p. 969-976",
     "images": [],
     "topic": 20,
@@ -8921,14 +8921,14 @@
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Embolus in a penetrating artery.** Occlusion of the small branch fits a lacune. Disease of the penetrating vessel itself is common, so the pattern alone cannot establish embolism."
+          "body": ". Embolus in a penetrating artery.** A lacune is the occlusion of a single small penetrating artery arising from the circle of Willis, and an embolus is one way that artery closes."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Artery-to-artery embolism with severe stenosis.** Narrowing of 70% or more is a high-risk setting, but plaque features and evidence of microembolization also matter at lesser degrees of stenosis."
+          "body": ". Artery-to-artery embolism with severe stenosis.** Plaque at the internal carotid origin usually becomes symptomatic once it narrows the lumen enough to drop the pressure across it; embolism at 50% to 70% stenosis is less common, and below that it is rare."
         }
       ]
     ],
@@ -8957,7 +8957,7 @@
         ]
       },
       {
-        "text": "\nTrap: The familiar 70% threshold for carotid intervention can sound like a threshold for forming emboli. These are different clinical questions.\n\nReference · Hazzard 8e, pp. 957–958, 960, 962. ESVS carotid guidelines 2023, PDF pp. 11, 19 and Frontiers in Neurology 2026, 1889405, PDF p. 2."
+        "text": "\nTrap: The common carotid sounds like the natural source of carotid emboli, but atheroma forms at the bifurcation and usually begins at the origin of the internal carotid artery, where symptomatic emboli arise.\n\nKey note: The key also accepts an embolus in a penetrating artery, but a lacunar infarct is usually caused by disease of the penetrating artery itself: lipohyalinotic narrowing or occlusion in its mid or distal part, or an atherothrombotic lesion at its origin; embolism is the less common cause.\n\nCurrent practice (not the book): plaque features and evidence of microembolization also signal embolic risk at lesser degrees of carotid stenosis (ESVS carotid guidelines, 2023).\n\nReference · Hazzard 8e, pp. 957–958, 960, 962. ESVS carotid guidelines 2023, PDF pp. 11, 19 and Frontiers in Neurology 2026, 1889405, PDF p. 2."
       }
     ],
     "sourceOptionOrder": true
@@ -12445,7 +12445,7 @@
       1
     ],
     "t": "2021-Dec-Subspec",
-    "explanation": "**Female sex predicts better survival in heart failure compared with male sex.** Overall long-term survival in older adults with heart failure remains poor, with 5-year survival below 50%.\n\n**A. Reduced ejection fraction.** Reduced ejection fraction of 30% reflects severe systolic dysfunction and independently worsens prognosis.\n**B. Female sex prognosis.** Female sex confers better heart failure survival compared with male sex.\n**C. Ischemic heart disease.** Ischemic etiology independently increases mortality and carries worse outcomes than nonischemic heart failure.\n**D. Elevated BNP level.** Elevated BNP at 400 pg/mL reflects high ventricular wall tension and predicts adverse outcomes.\n\nTrap: Female sex improves relative survival despite generally poor heart failure outcomes.\n\nReference · Hazzard 8e, pp. 1171, 1173, 1190. Harrison 22e, p. 1977.",
+    "explanation": "**Female sex predicts better survival in heart failure compared with male sex.** Overall long-term survival in older adults with heart failure remains poor, with 5-year survival below 50%.\n\n**A. Reduced ejection fraction.** Reduced ejection fraction of 30% reflects severe systolic dysfunction and independently worsens prognosis.\n**B. Female sex prognosis.** Female sex confers better heart failure survival compared with male sex.\n**C. Ischemic heart disease.** Ischemic etiology independently increases mortality and carries worse outcomes than nonischemic heart failure.\n**D. Elevated BNP level.** Elevated BNP at 400 pg/mL reflects high ventricular wall tension and predicts adverse outcomes.\n\nTrap: Reduced ejection fraction can look like the better type because drugs proven to lower mortality exist for it, but an ejection fraction of 30% is severe systolic dysfunction and worsens the outlook; female sex is the factor that predicts better survival.\n\nReference · Hazzard 8e, pp. 1171, 1173, 1190. Harrison 22e, p. 1977.",
     "ref": "Hazzard 7e · p. 1202",
     "images": [],
     "topic": 18,
@@ -12521,7 +12521,7 @@
         ]
       },
       {
-        "text": "\nTrap: Female sex improves relative survival despite generally poor heart failure outcomes."
+        "text": "\nTrap: Reduced ejection fraction can look like the better type because drugs proven to lower mortality exist for it, but an ejection fraction of 30% is severe systolic dysfunction and worsens the outlook; female sex is the factor that predicts better survival."
       },
       {
         "text": "\nReference · Hazzard 8e, pp. 1171, 1173, 1190. Harrison 22e, p. 1977."
@@ -13554,7 +13554,7 @@
       3
     ],
     "t": "2021-Dec-Subspec",
-    "explanation": "**Depression in patients with cancer correlates strongly with pain severity.** Depression affects 17% to 25% of cancer patients, especially those with lung cancer, advanced disease, or poor function. Clinicians should exclude reversible causes like thyroid, vitamin B12, calcium, and liver abnormalities first.\n\n**A. Male predominance in cancer.** Depression overall is twice as common in women, while cancer risk involves unmarried men specifically.\n**B. ACE inhibitor side effect.** Late-life depressive triggers include beta-blockers, reserpine, and clonidine rather than angiotensin-converting enzyme inhibitors.\n**C. Chronic post-fracture depression.** Depressive symptoms after hip fracture typically resolve within two months with peak recovery by four.\n**D. Pain severity in cancer.** Pain severity links strongly with cancer depression and raises suicidal ideation.\n\nTrap: Depressive symptoms after hip fracture are usually transient rather than persistently chronic.\n\nReference · Hazzard 8e, pp. 136, 799–801, 1018, 1392, Table 9-2. Harrison 22e, pp. 3664–3665.",
+    "explanation": "**Depression in patients with cancer correlates strongly with pain severity.** Depression affects 17% to 25% of cancer patients, especially those with lung cancer, advanced disease, or poor function. Clinicians should exclude reversible causes like thyroid, vitamin B12, calcium, and liver abnormalities first.\n\n**A. Male predominance in cancer.** Depression overall is twice as common in women, while cancer risk involves unmarried men specifically.\n**B. ACE inhibitor side effect.** Late-life depressive triggers include beta-blockers, reserpine, and clonidine rather than angiotensin-converting enzyme inhibitors.\n**C. Chronic post-fracture depression.** Depressive symptoms after hip fracture typically resolve within two months with peak recovery by four.\n**D. Pain severity in cancer.** Pain severity links strongly with cancer depression and raises suicidal ideation.\n\nTrap: Depression after a hip fracture sounds likely to last, given the lasting loss of function, but depressive symptoms usually resolve within about 2 months and reach their best recovery by about 4 months.\n\nReference · Hazzard 8e, pp. 136, 799–801, 1018, 1392, Table 9-2. Harrison 22e, pp. 3664–3665.",
     "ref": "Hazzard 7e · p. 1831,1438,1439",
     "images": [],
     "topic": 7,
@@ -13627,7 +13627,7 @@
         ]
       },
       {
-        "text": "\nTrap: Depressive symptoms after hip fracture are usually transient rather than persistently chronic."
+        "text": "\nTrap: Depression after a hip fracture sounds likely to last, given the lasting loss of function, but depressive symptoms usually resolve within about 2 months and reach their best recovery by about 4 months."
       },
       {
         "text": "\nReference · Hazzard 8e, pp. 136, 799–801, 1018, 1392, Table 9-2. Harrison 22e, pp. 3664–3665."
@@ -29710,7 +29710,7 @@
       3
     ],
     "t": "Hazzard",
-    "explanation": "**Decoding a degraded speech signal demands increased cognitive effort and causes listening fatigue.** Separating a speaker's words from competing background noise forces the brain to reconstruct missing cues. Sustained mental effort explains why noisy gatherings feel exhausting.\n\n**A. Noise improves signal quality.** Competing background noise masks target speech sounds and degrades signal clarity.\n**B. Better decoding with physical effort.** Hearing loss impairs speech decoding rather than improving it. Extra fatigue comes from cognitive processing rather than physical exertion.\n**C. Less attention for poorer input.** Poorer speech-signal quality demands more attention rather than less. Missing phonetic cues force listeners to infer words from context.\n**D. Increased cognitive effort required.** Reconstructing degraded speech in noisy rooms requires sustained cognitive effort (p. 1506).\n\nTrap: Loudness seems to be the whole problem, but the tiredness comes from the mental work of decoding a degraded signal.\n\nReference · Lin, Age-Related Hearing Loss, N Engl J Med 2024, p. 1506.",
+    "explanation": "**Decoding a degraded speech signal demands increased cognitive effort and causes listening fatigue.** Separating a speaker's words from competing background noise forces the brain to reconstruct missing cues. Sustained mental effort explains why noisy gatherings feel exhausting.\n\n**A. Noise improves signal quality.** Competing background noise masks target speech sounds and degrades signal clarity.\n**B. Better decoding with physical effort.** Hearing loss impairs speech decoding rather than improving it. Extra fatigue comes from cognitive processing rather than physical exertion.\n**C. Less attention for poorer input.** Poorer speech-signal quality demands more attention rather than less. Missing phonetic cues force listeners to infer words from context.\n**D. Increased cognitive effort required.** Reconstructing degraded speech in noisy rooms requires sustained cognitive effort.\n\nTrap: Loudness seems to be the whole problem, but the tiredness comes from the mental work of decoding a degraded signal.\n\nReference · Lin, Age-Related Hearing Loss, N Engl J Med 2024, p. 1506.",
     "ref": "Lin, Age-Related Hearing Loss, NEJM 2024 · p. 1506",
     "images": [],
     "topic": 4,
@@ -29752,7 +29752,7 @@
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Increased cognitive effort required.** Reconstructing degraded speech in noisy rooms requires sustained cognitive effort (p. 1506)."
+          "body": ". Increased cognitive effort required.** Reconstructing degraded speech in noisy rooms requires sustained cognitive effort."
         }
       ]
     ],
@@ -45336,7 +45336,7 @@
       0
     ],
     "t": "Hazzard",
-    "explanation": "**Incident dementia risk rose progressively with worsening baseline hearing loss in Lin's cohort.** Compared with normal hearing, adjusted hazard ratios climbed across mild, moderate, and severe loss. Observational associations alone do not prove that hearing rehabilitation prevents dementia.\n\n**A. Progressive risk across severity.** Adjusted hazard ratios increased monotonically from mild to moderate and severe hearing loss (p. 500).\n**B. Risk disappeared after adjustment.** Graded dementia risk persisted after adjusting for age, sex, education, and vascular factors.\n**C. Restricted to severe loss.** Mild and moderate hearing loss also carried elevated dementia hazard ratios.\n**D. Driven by baseline dementia.** Participants were free of dementia at baseline before prospective follow-up began.\n\nTrap: A graded risk that survives adjustment is still an observational link; it does not show that treating hearing loss prevents dementia.\n\nReference · Lin 2011, Arch Neurol.",
+    "explanation": "**Incident dementia risk rose progressively with worsening baseline hearing loss in Lin's cohort.** Compared with normal hearing, adjusted hazard ratios climbed across mild, moderate, and severe loss. Observational associations alone do not prove that hearing rehabilitation prevents dementia.\n\n**A. Progressive risk across severity.** Adjusted hazard ratios increased monotonically from mild to moderate and severe hearing loss.\n**B. Risk disappeared after adjustment.** Graded dementia risk persisted after adjusting for age, sex, education, and vascular factors.\n**C. Restricted to severe loss.** Mild and moderate hearing loss also carried elevated dementia hazard ratios.\n**D. Driven by baseline dementia.** Participants were free of dementia at baseline before prospective follow-up began.\n\nTrap: A graded risk that survives adjustment is still an observational link; it does not show that treating hearing loss prevents dementia.\n\nReference · Lin 2011, Arch Neurol.",
     "ref": "Lin et al., Hearing Loss and Incident Dementia, Arch Neurol 2011;68:214–220.",
     "images": [],
     "topic": 37,
@@ -45349,7 +45349,7 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Progressive risk across severity.** Adjusted hazard ratios increased monotonically from mild to moderate and severe hearing loss (p. 500)."
+          "body": ". Progressive risk across severity.** Adjusted hazard ratios increased monotonically from mild to moderate and severe hearing loss."
         }
       ],
       [
@@ -45428,7 +45428,7 @@
       0
     ],
     "t": "Hazzard",
-    "explanation": "**Bilateral nonpulsatile tinnitus without red flags requires history, otoscopy, medication review, and audiometry.** Identifying cerumen impaction, ototoxic drugs, or hearing loss guides targeted therapy such as hearing aids or sound therapy. Neuroimaging and empiric antimicrobials are unnecessary without focal deficits, pulsatility, or infection.\n\n**A. History, otoscopy, and audiometry.** Guideline-recommended evaluation checks sound quality, ototoxic drugs, ear canals, and hearing thresholds (pp. 1506–1508).\n**B. Deferred audiometry and masking.** Deferring ear examination and audiometry risks missing cerumen impaction or sensorineural hearing loss.\n**C. Urgent MRI and vascular imaging.** Brain MRI and vascular imaging target pulsatile, unilateral, or asymmetric tinnitus.\n**D. Empiric antibiotics and decongestants.** Empiric antibiotics, decongestants, and drops lack benefit without otoscopic signs of infection.\n\nTrap: Tinnitus in an older adult tempts urgent imaging, but without pulsatility, asymmetry or focal signs the first step is history, otoscopy and audiometry.\n\nReference · AAO-HNSF Clinical Practice Guideline: Tinnitus Update (2026), KAS 1–2, 5–6.",
+    "explanation": "**Bilateral nonpulsatile tinnitus without red flags requires history, otoscopy, medication review, and audiometry.** Identifying cerumen impaction, ototoxic drugs, or hearing loss guides targeted therapy such as hearing aids or sound therapy. Neuroimaging and empiric antimicrobials are unnecessary without focal deficits, pulsatility, or infection.\n\n**A. History, otoscopy, and audiometry.** Guideline-recommended evaluation checks sound quality, ototoxic drugs, ear canals, and hearing thresholds.\n**B. Deferred audiometry and masking.** Deferring ear examination and audiometry risks missing cerumen impaction or sensorineural hearing loss.\n**C. Urgent MRI and vascular imaging.** Brain MRI and vascular imaging target pulsatile, unilateral, or asymmetric tinnitus.\n**D. Empiric antibiotics and decongestants.** Empiric antibiotics, decongestants, and drops lack benefit without otoscopic signs of infection.\n\nTrap: Tinnitus in an older adult tempts urgent imaging, but without pulsatility, asymmetry or focal signs the first step is history, otoscopy and audiometry.\n\nReference · AAO-HNSF Clinical Practice Guideline: Tinnitus Update (2026), KAS 1–2, 5–6.",
     "ref": "AAO-HNSF Clinical Practice Guideline: Tinnitus Update, 2026, KAS 1–2, 5–6, 10–11.",
     "images": [],
     "topic": 37,
@@ -45441,7 +45441,7 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". History, otoscopy, and audiometry.** Guideline-recommended evaluation checks sound quality, ototoxic drugs, ear canals, and hearing thresholds (pp. 1506–1508)."
+          "body": ". History, otoscopy, and audiometry.** Guideline-recommended evaluation checks sound quality, ototoxic drugs, ear canals, and hearing thresholds."
         }
       ],
       [
@@ -45520,7 +45520,7 @@
       0
     ],
     "t": "Hazzard",
-    "explanation": "**Complete cerumen impaction causes reversible conductive hearing loss by blocking sound waves.** The external canal, tympanic membrane, and ossicles mechanically transmit vibrations to the cochlea. Removing occluding cerumen restores sound conduction without permanent inner-ear damage.\n\n**A. External canal conductive block.** Complete cerumen occlusion mechanically blocks sound waves from reaching the tympanic membrane (pp. 1506, 1508).\n**B. Cochlear hair-cell degeneration.** Cochlear hair-cell loss produces irreversible sensorineural presbycusis rather than acute canal blockage.\n**C. Middle-ear fluid accumulation.** Middle-ear effusion also causes conductive hearing loss behind an intact tympanic membrane. Direct otoscopy here confirms an obstructing cerumen plug within the external canal.\n**D. Central cortical decoding impairment.** Central auditory impairment involves cortical speech decoding rather than outer-ear obstruction. Normal cortical processing cannot overcome a physical cerumen barrier blocking sound waves.\n\nTrap: Age makes presbycusis the reflex answer, but a canal fully blocked by cerumen causes a conductive loss that clears once the plug is removed.\n\nReference · Lin 2024, N Engl J Med.",
+    "explanation": "**Complete cerumen impaction causes reversible conductive hearing loss by blocking sound waves.** The external canal, tympanic membrane, and ossicles mechanically transmit vibrations to the cochlea. Removing occluding cerumen restores sound conduction without permanent inner-ear damage.\n\n**A. External canal conductive block.** Complete cerumen occlusion mechanically blocks sound waves from reaching the tympanic membrane.\n**B. Cochlear hair-cell degeneration.** Cochlear hair-cell loss produces irreversible sensorineural presbycusis rather than acute canal blockage.\n**C. Middle-ear fluid accumulation.** Middle-ear effusion also causes conductive hearing loss behind an intact tympanic membrane. Direct otoscopy here confirms an obstructing cerumen plug within the external canal.\n**D. Central cortical decoding impairment.** Central auditory impairment involves cortical speech decoding rather than outer-ear obstruction. Normal cortical processing cannot overcome a physical cerumen barrier blocking sound waves.\n\nTrap: Age makes presbycusis the reflex answer, but a canal fully blocked by cerumen causes a conductive loss that clears once the plug is removed.\n\nReference · Lin, Age-Related Hearing Loss, N Engl J Med 2024, pp. 1506, 1508, Table 1.",
     "ref": "Lin FR. Age-Related Hearing Loss. N Engl J Med 2024;390:1505–1512, pp. 1506, 1508 (Table 1).",
     "images": [],
     "topic": 37,
@@ -45533,7 +45533,7 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". External canal conductive block.** Complete cerumen occlusion mechanically blocks sound waves from reaching the tympanic membrane (pp. 1506, 1508)."
+          "body": ". External canal conductive block.** Complete cerumen occlusion mechanically blocks sound waves from reaching the tympanic membrane."
         }
       ],
       [
@@ -45583,7 +45583,7 @@
         ]
       },
       {
-        "text": "\nTrap: Age makes presbycusis the reflex answer, but a canal fully blocked by cerumen causes a conductive loss that clears once the plug is removed.\n\nReference · Lin 2024, N Engl J Med."
+        "text": "\nTrap: Age makes presbycusis the reflex answer, but a canal fully blocked by cerumen causes a conductive loss that clears once the plug is removed.\n\nReference · Lin, Age-Related Hearing Loss, N Engl J Med 2024, pp. 1506, 1508, Table 1."
       }
     ],
     "content_changed": true,
@@ -100711,7 +100711,7 @@
       0
     ],
     "t": "Hazzard",
-    "explanation": "**Dual sensory impairment requires face-to-face speech in quiet rooms plus large-print written instructions.** Visual lip and facial cues reinforce spoken words when background noise is minimized. High-contrast large print accommodates visual-field defects and supports accurate home medication use.\n\n**A. Face-to-face plus large print.** Close face-to-face conversation provides visual lip cues that clarify speech (pp. 495, 497). High-contrast large-print instructions give a reliable home reference despite visual-field loss.\n**B. Louder speech, verbal only.** Shouting distorts speech without restoring indistinct high-frequency consonant sounds. Verbal-only counseling leaves no accessible written schedule for home adherence.\n**C. Instructing a relative instead.** Bypassing an independent adult undermines autonomy when communication can be adapted directly.\n**D. Post-visit emailed summary.** Emailed summaries prevent verifying understanding during the clinic visit. Small digital text can also be difficult to read with visual-field defects.\n\nTrap: Raising the voice feels helpful, but it distorts speech and still leaves her with nothing to read at home.\n\nReference · Hazzard 8e, pp. 495, 497; Lin, NEJM 2024, pp. 1509–1510, Figure 2.",
+    "explanation": "**Dual sensory impairment requires face-to-face speech in quiet rooms plus large-print written instructions.** Visual lip and facial cues reinforce spoken words when background noise is minimized. High-contrast large print accommodates visual-field defects and supports accurate home medication use.\n\n**A. Face-to-face plus large print.** Close face-to-face conversation provides visual lip cues that clarify speech. High-contrast large-print instructions give a reliable home reference despite visual-field loss.\n**B. Louder speech, verbal only.** Shouting distorts speech without restoring indistinct high-frequency consonant sounds. Verbal-only counseling leaves no accessible written schedule for home adherence.\n**C. Instructing a relative instead.** Bypassing an independent adult undermines autonomy when communication can be adapted directly.\n**D. Post-visit emailed summary.** Emailed summaries prevent verifying understanding during the clinic visit. Small digital text can also be difficult to read with visual-field defects.\n\nTrap: Raising the voice feels helpful, but it distorts speech and still leaves her with nothing to read at home.\n\nReference · Hazzard 8e, pp. 495, 497; Lin, NEJM 2024, pp. 1509–1510, Figure 2.",
     "ref": "Hazzard Ch 34 — HEARING LOSS: ASSESSMENT AND MANAGEMENT",
     "images": [],
     "topic": 37,
@@ -100724,7 +100724,7 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Face-to-face plus large print.** Close face-to-face conversation provides visual lip cues that clarify speech (pp. 495, 497). High-contrast large-print instructions give a reliable home reference despite visual-field loss."
+          "body": ". Face-to-face plus large print.** Close face-to-face conversation provides visual lip cues that clarify speech. High-contrast large-print instructions give a reliable home reference despite visual-field loss."
         }
       ],
       [
@@ -110602,7 +110602,7 @@
       1
     ],
     "t": "AGS Beers 2023",
-    "explanation": "**All benzodiazepines impair cognition and balance in older adults and cause physical dependence.** Short-acting agents such as alprazolam carry the same fall and fracture risks as long-acting agents, plus interdose rebound anxiety. Beers Criteria advise avoiding benzodiazepines whenever possible and rarely continuing them beyond 6 weeks.\n\n**A. Short action improves balance safety.** All benzodiazepines impair psychomotor function and increase fall risk regardless of half-life.\n**B. Impaired cognition, balance, and dependence.** Regular benzodiazepine use impairs cognition and balance while producing clinically significant dependence (p. 1034). Psychomotor tolerance develops poorly, so fall and fracture risk persists despite continued dosing.\n**C. Cholinergic urinary adverse effects.** Benzodiazepines cause falls through central ataxia and psychomotor slowing rather than anticholinergic effects.\n**D. Rebound excludes physical dependence.** Interdose rebound anxiety or insomnia reflects emerging physical dependence rather than excluding it.\n\nTrap: Assuming short-acting benzodiazepines spare balance misses their psychomotor toxicity and rebound dependence.\n\nReference · Hazzard 8e, p. 1034. AGS Beers Criteria, 2023.",
+    "explanation": "**All benzodiazepines impair cognition and balance in older adults and cause physical dependence.** Short-acting agents such as alprazolam carry the same fall and fracture risks as long-acting agents, plus interdose rebound anxiety. Beers Criteria advise avoiding benzodiazepines whenever possible and rarely continuing them beyond 6 weeks.\n\n**A. Short action improves balance safety.** All benzodiazepines impair psychomotor function and increase fall risk regardless of half-life.\n**B. Impaired cognition, balance, and dependence.** Regular benzodiazepine use impairs cognition and balance while producing clinically significant dependence. Psychomotor tolerance develops poorly, so fall and fracture risk persists despite continued dosing.\n**C. Cholinergic urinary adverse effects.** Benzodiazepines cause falls through central ataxia and psychomotor slowing rather than anticholinergic effects.\n**D. Rebound excludes physical dependence.** Interdose rebound anxiety or insomnia reflects emerging physical dependence rather than excluding it.\n\nTrap: Assuming short-acting benzodiazepines spare balance misses their psychomotor toxicity and rebound dependence.\n\nReference · Hazzard 8e, p. 1034. AGS Beers Criteria, 2023.",
     "ref": "AGS Beers Criteria 2023 — pp 2060",
     "images": [],
     "topic": 4,
@@ -110630,7 +110630,7 @@
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Impaired cognition, balance, and dependence.** Regular benzodiazepine use impairs cognition and balance while producing clinically significant dependence (p. 1034). Psychomotor tolerance develops poorly, so fall and fracture risk persists despite continued dosing."
+          "body": ". Impaired cognition, balance, and dependence.** Regular benzodiazepine use impairs cognition and balance while producing clinically significant dependence. Psychomotor tolerance develops poorly, so fall and fracture risk persists despite continued dosing."
         }
       ],
       [
@@ -184326,7 +184326,7 @@
       2
     ],
     "t": "2021-Dec-Subspec",
-    "explanation": "**Chronic severe aortic regurgitation classically produces a rapidly rising, collapsing Corrigan water-hammer pulse.** High stroke volume elevates systolic pressure while diastolic runoff lowers diastolic pressure, widening pulse pressure. Associated signs include an Austin Flint rumble, Duroziez murmur, Quincke pulsations, and Hill sign.\n\n**A. Pulsus parvus et tardus.** A weak, delayed carotid upstroke characterizes severe aortic stenosis rather than aortic regurgitation.\n**B. Pulsus paradoxus.** An inspiratory systolic drop exceeding 10 mm Hg indicates cardiac tamponade or severe obstructive lung disease.\n**C. Corrigan water-hammer pulse.** High stroke volume and diastolic runoff create a wide, rapidly collapsing pulse.\n**D. Pericardial knock.** A pericardial knock reflects abrupt cessation of ventricular filling in chronic constrictive pericarditis.\n\nTrap: Bounding Corrigan pulses mark aortic regurgitation, unlike the weak pulses of stenosis.\n\nReference · Hazzard 8e, pp. 1150, 1154, Table 75-4. Harrison 22e, pp. 1862–1863, 2044, 2083.",
+    "explanation": "**Chronic severe aortic regurgitation classically produces a rapidly rising, collapsing Corrigan water-hammer pulse.** High stroke volume elevates systolic pressure while diastolic runoff lowers diastolic pressure, widening pulse pressure. Associated signs include an Austin Flint rumble, Duroziez murmur, Quincke pulsations, and Hill sign.\n\n**A. Pulsus parvus et tardus.** A weak, delayed carotid upstroke characterizes severe aortic stenosis rather than aortic regurgitation.\n**B. Pulsus paradoxus.** An inspiratory systolic drop exceeding 10 mm Hg indicates cardiac tamponade or severe obstructive lung disease.\n**C. Corrigan water-hammer pulse.** High stroke volume and diastolic runoff create a wide, rapidly collapsing pulse.\n**D. Pericardial knock.** A pericardial knock reflects abrupt cessation of ventricular filling in chronic constrictive pericarditis.\n\nTrap: Pulsus parvus et tardus is the aortic-valve pulse that comes to mind first, but it is the weak, late-rising pulse of aortic stenosis; regurgitation gives the opposite, a wide pulse pressure with a pulse that rises and falls rapidly.\n\nReference · Hazzard 8e, pp. 1150, 1154, Table 75-4. Harrison 22e, pp. 1862–1863, 2044, 2083.",
     "ref": "Hazzard 7e · p. 1171 · Table 78-3",
     "images": [],
     "topic": 17,
@@ -184405,7 +184405,7 @@
         ]
       },
       {
-        "text": "\nTrap: Bounding Corrigan pulses mark aortic regurgitation, unlike the weak pulses of stenosis."
+        "text": "\nTrap: Pulsus parvus et tardus is the aortic-valve pulse that comes to mind first, but it is the weak, late-rising pulse of aortic stenosis; regurgitation gives the opposite, a wide pulse pressure with a pulse that rises and falls rapidly."
       },
       {
         "text": "\nReference · Hazzard 8e, pp. 1150, 1154, Table 75-4. Harrison 22e, pp. 1862–1863, 2044, 2083."
@@ -185157,7 +185157,7 @@
       3
     ],
     "t": "2022-Jun-Subspec",
-    "explanation": "**Outpatient community-acquired pneumonia treatment pairs a beta-lactam with atypical coverage or uses a fluoroquinolone.** This fit 88-year-old has a CURB-65 score of 1 and normal renal function, making home therapy reasonable. Pairing cefuroxime with a macrolide covers both typical respiratory bacteria and Legionella.\n\n**A. Amoxicillin-clavulanate alone.** Amoxicillin-clavulanate treats typical respiratory bacteria but misses atypical pathogens like Legionella. Pairing amoxicillin-clavulanate with a macrolide or doxycycline provides complete outpatient coverage.\n**B. Cefuroxime alone.** Cefuroxime covers typical respiratory bacteria but lacks activity against atypical pathogens. Adding a macrolide or doxycycline prevents untreated Legionella or Mycoplasma infection.\n**C. Cefuroxime plus clindamycin.** Clindamycin adds anaerobic coverage rather than activity against atypical respiratory pathogens. Routine anaerobic coverage is reserved for frail patients, abscess, or empyema.\n**D. Cefuroxime plus azithromycin.** Cefuroxime covers typical bacteria while azithromycin targets atypical respiratory pathogens. Combining both suits a non-frail older outpatient managed at home.\n\nTrap: Amoxicillin-clavulanate looks like broad enough cover, but it misses atypical pathogens such as Legionella; outpatient pneumonia needs a beta-lactam paired with a macrolide or doxycycline.\n\nKey note: For an outpatient with no comorbidities, Harrison 22e Table 131-4 (p. 1027) also gives doxycycline or a macrolide alone, or amoxicillin with a macrolide or doxycycline; a cephalosporin with a macrolide is its regimen when comorbidities are present.\n\nReference · Hazzard 8e, p. 1688, Table 105-8. Harrison 22e, p. 1027, Table 131-4.",
+    "explanation": "**Outpatient community-acquired pneumonia treatment pairs a beta-lactam with atypical coverage or uses a fluoroquinolone.** This fit 88-year-old has a CURB-65 score of 1 and normal renal function, making home therapy reasonable. Pairing cefuroxime with a macrolide covers both typical respiratory bacteria and Legionella.\n\n**A. Amoxicillin-clavulanate alone.** Amoxicillin-clavulanate treats typical respiratory bacteria but misses atypical pathogens like Legionella. Pairing amoxicillin-clavulanate with a macrolide or doxycycline provides complete outpatient coverage.\n**B. Cefuroxime alone.** Cefuroxime covers typical respiratory bacteria but lacks activity against atypical pathogens. Adding a macrolide or doxycycline prevents untreated Legionella or Mycoplasma infection.\n**C. Cefuroxime plus clindamycin.** Clindamycin adds anaerobic coverage rather than activity against atypical respiratory pathogens. Routine anaerobic coverage is reserved for frail patients, abscess, or empyema.\n**D. Cefuroxime plus azithromycin.** Cefuroxime covers typical bacteria while azithromycin targets atypical respiratory pathogens. Combining both suits a non-frail older outpatient managed at home.\n\nTrap: Amoxicillin-clavulanate looks like broad enough cover, but it misses atypical pathogens such as Legionella; outpatient pneumonia needs a beta-lactam paired with a macrolide or doxycycline.\n\nKey note: For an outpatient with no comorbidities, Harrison 22e Table 131-4 also gives doxycycline or a macrolide alone, or amoxicillin with a macrolide or doxycycline; a cephalosporin with a macrolide is its regimen when comorbidities are present.\n\nReference · Hazzard 8e, p. 1688, Table 105-8. Harrison 22e, p. 1027, Table 131-4.",
     "ref": "Hazzard 7e · p. 1966 · Table 126-8",
     "images": [],
     "topic": 27,
@@ -185230,7 +185230,7 @@
         ]
       },
       {
-        "text": "\nTrap: Amoxicillin-clavulanate looks like broad enough cover, but it misses atypical pathogens such as Legionella; outpatient pneumonia needs a beta-lactam paired with a macrolide or doxycycline.\n\nKey note: For an outpatient with no comorbidities, Harrison 22e Table 131-4 (p. 1027) also gives doxycycline or a macrolide alone, or amoxicillin with a macrolide or doxycycline; a cephalosporin with a macrolide is its regimen when comorbidities are present.\n\nReference · Hazzard 8e, p. 1688, Table 105-8. Harrison 22e, p. 1027, Table 131-4."
+        "text": "\nTrap: Amoxicillin-clavulanate looks like broad enough cover, but it misses atypical pathogens such as Legionella; outpatient pneumonia needs a beta-lactam paired with a macrolide or doxycycline.\n\nKey note: For an outpatient with no comorbidities, Harrison 22e Table 131-4 also gives doxycycline or a macrolide alone, or amoxicillin with a macrolide or doxycycline; a cephalosporin with a macrolide is its regimen when comorbidities are present.\n\nReference · Hazzard 8e, p. 1688, Table 105-8. Harrison 22e, p. 1027, Table 131-4."
       }
     ]
   },
@@ -191355,7 +191355,7 @@
       1
     ],
     "t": "2022-Jun-Subspec",
-    "explanation": "**Testosterone suppression causes an androgen-deprivation syndrome that includes cognitive decline with a possible increased risk of dementia.** The syndrome also includes hot flashes, fatigue, sarcopenia, bone mineral density loss (2%–3% per year initially) with fracture risk, anemia, depression, and metabolic-cardiovascular risk. Androgen deprivation therapy (ADT) with GnRH agonists or antagonists (plus antiandrogen cover for at least 30 days starting 7–10 days before an LHRH agonist to blunt initial testosterone flare) is palliative rather than curative in metastatic prostate cancer: measurable disease regresses in over 50% of men and PSA normalizes in 60% to 70%, with a typical first-line response duration of 18 to 24 months before castration-resistant progression.\n\nThis independent, cognitively intact 75-year-old man with hypertension, stable ischemic heart disease, and bone-metastatic prostate cancer is starting GnRH therapy plus an antiandrogen and needs accurate counseling on treatment expectations and harms. Counseling him about the increased risk of cognitive decline and dementia is clinically accurate.\n\n**A. Complete cure in 50%.** Androgen deprivation therapy is palliative rather than curative because castration-resistant clones are already present at diagnosis; although >50% of patients have measurable tumor regression, disease eventually progresses.\n**B. Increased risk of dementia.** Testosterone deprivation is associated with cognitive and personality changes as well as an elevated risk of cognitive impairment and dementia in observational studies, making cognitive counseling important for a cognitively intact older man.\n**C. Drop in blood pressure.** Androgen deprivation increases metabolic and cardiovascular risk—promoting weight gain, fluid retention, dyslipidemia, insulin resistance, diabetes, and cardiovascular events—rather than lowering blood pressure.\n**D. Secondary polycythemia.** Testosterone suppression causes anemia because erythropoiesis is androgen-stimulated; secondary erythrocytosis/polycythemia is an adverse effect of exogenous testosterone replacement, not androgen deprivation.\n\nTrap: Do not confuse >50% measurable tumor regression with a 50% cure rate, or confuse exogenous testosterone's polycythemia with ADT-induced anemia.\n\nCurrent practice (not the book): For newly diagnosed metastatic hormone-sensitive prostate cancer with life expectancy ≥1 year, ADT alone is no longer standard; ADT is intensified with an androgen-receptor pathway inhibitor (abiraterone with prednisone, apalutamide, enzalutamide, or darolutamide), adding docetaxel only as triplet therapy with abiraterone or darolutamide (Harrison 22e, p. 702; EAU Prostate Cancer Guideline, 2026).\n\nReference · Hazzard 8e, pp. 1416–1417. Harrison 22e, pp. 701–702. Jayadevappa et al., JAMA Netw Open 2019 (androgen deprivation and dementia).",
+    "explanation": "**Testosterone suppression causes an androgen-deprivation syndrome that includes cognitive decline with a possible increased risk of dementia.** The syndrome also includes hot flashes, fatigue, sarcopenia, bone mineral density loss (2%–3% per year initially) with fracture risk, anemia, depression, and metabolic-cardiovascular risk. Androgen deprivation therapy (ADT) with GnRH agonists or antagonists (plus antiandrogen cover for at least 30 days starting 7–10 days before an LHRH agonist to blunt initial testosterone flare) is palliative rather than curative in metastatic prostate cancer: measurable disease regresses in over 50% of men and PSA normalizes in 60% to 70%, with a typical first-line response duration of 18 to 24 months before castration-resistant progression.\n\nThis independent, cognitively intact 75-year-old man with hypertension, stable ischemic heart disease, and bone-metastatic prostate cancer is starting GnRH therapy plus an antiandrogen and needs accurate counseling on treatment expectations and harms. Counseling him about the increased risk of cognitive decline and dementia is clinically accurate.\n\n**A. Complete cure in 50%.** Androgen deprivation therapy is palliative rather than curative because castration-resistant clones are already present at diagnosis; although >50% of patients have measurable tumor regression, disease eventually progresses.\n**B. Increased risk of dementia.** Testosterone deprivation is associated with cognitive and personality changes as well as an elevated risk of cognitive impairment and dementia in observational studies, making cognitive counseling important for a cognitively intact older man.\n**C. Drop in blood pressure.** Androgen deprivation increases metabolic and cardiovascular risk—promoting weight gain, fluid retention, dyslipidemia, insulin resistance, diabetes, and cardiovascular events—rather than lowering blood pressure.\n**D. Secondary polycythemia.** Testosterone suppression causes anemia because erythropoiesis is androgen-stimulated; secondary erythrocytosis/polycythemia is an adverse effect of exogenous testosterone replacement, not androgen deprivation.\n\nTrap: Do not confuse >50% measurable tumor regression with a 50% cure rate, or confuse exogenous testosterone's polycythemia with ADT-induced anemia.\n\nCurrent practice (not the book): For newly diagnosed metastatic hormone-sensitive prostate cancer with life expectancy ≥1 year, ADT alone is no longer standard; ADT is intensified with an androgen-receptor pathway inhibitor (abiraterone with prednisone, apalutamide, enzalutamide, or darolutamide), adding docetaxel only as triplet therapy with abiraterone or darolutamide (Harrison 22e; EAU Prostate Cancer Guideline, 2026).\n\nReference · Hazzard 8e, pp. 1416–1417. Harrison 22e, pp. 701–702. Jayadevappa et al., JAMA Netw Open 2019 (androgen deprivation and dementia).",
     "ref": "GRS — Oncology",
     "images": [],
     "topic": 26,
@@ -191422,7 +191422,7 @@
         ]
       },
       {
-        "text": "\nTrap: Do not confuse >50% measurable tumor regression with a 50% cure rate, or confuse exogenous testosterone's polycythemia with ADT-induced anemia.\n\nCurrent practice (not the book): For newly diagnosed metastatic hormone-sensitive prostate cancer with life expectancy ≥1 year, ADT alone is no longer standard; ADT is intensified with an androgen-receptor pathway inhibitor (abiraterone with prednisone, apalutamide, enzalutamide, or darolutamide), adding docetaxel only as triplet therapy with abiraterone or darolutamide (Harrison 22e, p. 702; EAU Prostate Cancer Guideline, 2026).\n\nReference · Hazzard 8e, pp. 1416–1417. Harrison 22e, pp. 701–702. Jayadevappa et al., JAMA Netw Open 2019 (androgen deprivation and dementia)."
+        "text": "\nTrap: Do not confuse >50% measurable tumor regression with a 50% cure rate, or confuse exogenous testosterone's polycythemia with ADT-induced anemia.\n\nCurrent practice (not the book): For newly diagnosed metastatic hormone-sensitive prostate cancer with life expectancy ≥1 year, ADT alone is no longer standard; ADT is intensified with an androgen-receptor pathway inhibitor (abiraterone with prednisone, apalutamide, enzalutamide, or darolutamide), adding docetaxel only as triplet therapy with abiraterone or darolutamide (Harrison 22e; EAU Prostate Cancer Guideline, 2026).\n\nReference · Hazzard 8e, pp. 1416–1417. Harrison 22e, pp. 701–702. Jayadevappa et al., JAMA Netw Open 2019 (androgen deprivation and dementia)."
       }
     ]
   },
@@ -191802,7 +191802,7 @@
       2
     ],
     "t": "2022-Jun-Subspec",
-    "explanation": "**Thiamine supplementation can improve cardiac function in diuretic-treated heart failure patients.** Diuretics and poor nutritional intake deplete thiamine, whereas severe deficiency causes high-output beriberi heart failure. Because trial data are small, supplementation targets suspected or confirmed deficiency rather than routine prophylaxis.\n\n**A. Vitamin B12 and AMD.** AREDS slowed macular degeneration using antioxidants, zinc, and copper rather than vitamin B12.\n**B. Vitamin E and stroke.** Vitamin E fails to lower stroke incidence and may increase hemorrhagic stroke and mortality.\n**C. Thiamine in diuretic-treated HF.** Diuretics deplete thiamine, so repletion corrects reversible heart failure worsening.\n**D. Vitamin D pressure prevention.** Vitamin D does not prevent pressure injuries, whereas optimizing calories and protein remains primary.\n\nTrap: Routine high-dose vitamin E supplementation lacks stroke benefit and may raise mortality.\n\nReference · Hazzard 8e, pp. 418–419, 421, 685, 1171–1172, Table 76-3. Harrison 22e, pp. 1997, 2018.",
+    "explanation": "**Thiamine supplementation can improve cardiac function in diuretic-treated heart failure patients.** Diuretics and poor nutritional intake deplete thiamine, whereas severe deficiency causes high-output beriberi heart failure. Because trial data are small, supplementation targets suspected or confirmed deficiency rather than routine prophylaxis.\n\n**A. Vitamin B12 and AMD.** AREDS slowed macular degeneration using antioxidants, zinc, and copper rather than vitamin B12.\n**B. Vitamin E and stroke.** Vitamin E fails to lower stroke incidence and may increase hemorrhagic stroke and mortality.\n**C. Thiamine in diuretic-treated HF.** Diuretics deplete thiamine, so repletion corrects reversible heart failure worsening.\n**D. Vitamin D pressure prevention.** Vitamin D does not prevent pressure injuries, whereas optimizing calories and protein remains primary.\n\nTrap: Vitamin E sounds protective for the vessels as an antioxidant, but supplements did not lower stroke, and high doses may raise hemorrhagic stroke and all-cause mortality.\n\nReference · Hazzard 8e, pp. 418–419, 421, 685, 1171–1172, Table 76-3. Harrison 22e, pp. 1997, 2018.",
     "ref": "Hazzard 7e · pp. 500-505; GRS — Heart Failure",
     "images": [],
     "topic": 18,
@@ -191870,7 +191870,7 @@
         ]
       },
       {
-        "text": "\nTrap: Routine high-dose vitamin E supplementation lacks stroke benefit and may raise mortality."
+        "text": "\nTrap: Vitamin E sounds protective for the vessels as an antioxidant, but supplements did not lower stroke, and high doses may raise hemorrhagic stroke and all-cause mortality."
       },
       {
         "text": "\nReference · Hazzard 8e, pp. 418–419, 421, 685, 1171–1172, Table 76-3. Harrison 22e, pp. 1997, 2018."
@@ -192349,7 +192349,7 @@
       2
     ],
     "t": "2022-Jun-Subspec",
-    "explanation": "**Postoperative depressive symptoms after hip fracture slow functional recovery even when transient.** Symptoms may start in the hospital and last up to 6 months, typically peaking by 4 months. Whenever rehabilitation lags, clinicians should screen for depression alongside delirium, polypharmacy, poor nutrition, and social isolation.\n\n**A. Depression duration after fracture.** Postfracture depressive symptoms usually resolve within 2 to 6 months, unlike year-long functional recovery.\n**B. Functional impact of depression.** Even transient depressive symptoms after hip fracture significantly impair rehabilitation and worsen functional outcomes.\n**C. Depression slows rehabilitation pace.** Depression impairs rehabilitation recovery and warrants multidisciplinary assessment whenever progress slows.\n**D. Antidepressant therapy when indicated.** Treating even mild postfracture depression can prevent lingering mood symptoms rather than withholding pharmacotherapy.\n\nTrap: Dismissing postfracture depression as reactive and withholding screening or pharmacotherapy.\n\nReference · Hazzard 8e, pp. 799–801, Figure 53-5. Harrison 22e, p. 3664.",
+    "explanation": "**Postoperative depressive symptoms after hip fracture slow functional recovery even when transient.** Symptoms may start in the hospital and last up to 6 months, typically peaking by 4 months. Whenever rehabilitation lags, clinicians should screen for depression alongside delirium, polypharmacy, poor nutrition, and social isolation.\n\n**A. Depression duration after fracture.** Postfracture depressive symptoms usually resolve within 2 to 6 months, unlike year-long functional recovery.\n**B. Functional impact of depression.** Even transient depressive symptoms after hip fracture significantly impair rehabilitation and worsen functional outcomes.\n**C. Depression slows rehabilitation pace.** Depression impairs rehabilitation recovery and warrants multidisciplinary assessment whenever progress slows.\n**D. Antidepressant therapy when indicated.** Treating even mild postfracture depression can prevent lingering mood symptoms rather than withholding pharmacotherapy.\n\nTrap: Calling the depression reactive makes withholding antidepressants sound sensible, but even transient depressive symptoms after hip fracture go with poorer recovery, and treating mild depression helps avoid lingering mood symptoms.\n\nReference · Hazzard 8e, pp. 799–801, Figure 53-5. Harrison 22e, p. 3664.",
     "ref": "Hazzard 7e · p. 1831-1832",
     "images": [],
     "topic": 7,
@@ -192421,7 +192421,7 @@
         ]
       },
       {
-        "text": "\nTrap: Dismissing postfracture depression as reactive and withholding screening or pharmacotherapy."
+        "text": "\nTrap: Calling the depression reactive makes withholding antidepressants sound sensible, but even transient depressive symptoms after hip fracture go with poorer recovery, and treating mild depression helps avoid lingering mood symptoms."
       },
       {
         "text": "\nReference · Hazzard 8e, pp. 799–801, Figure 53-5. Harrison 22e, p. 3664."
@@ -192444,7 +192444,7 @@
       0
     ],
     "t": "2022-Jun-Subspec",
-    "explanation": "**Citalopram is preferred over paroxetine in older adults because paroxetine carries strong anticholinergic toxicity.** Anticholinergic drugs worsen cognitive impairment, trigger delirium, and precipitate urinary retention in prostatic enlargement. Above age 60, citalopram requires a 20 mg daily limit due to dose-dependent QTc prolongation.\n\n**A. Citalopram over paroxetine.** Paroxetine has strong anticholinergic activity that worsens cognition and prostatic retention.\n**B. Mirtazapine over bupropion.** Bupropion causes fewer sexual side effects than SSRIs, whereas mirtazapine causes somnolence and weight gain.\n**C. Citalopram over escitalopram.** Citalopram and escitalopram carry comparable hyponatremia and SIADH risks requiring serum sodium monitoring.\n**D. Citalopram over mirtazapine.** Citalopram causes dose-dependent QTc prolongation and torsades, whereas mirtazapine shows no clinically meaningful QT prolongation.\n\nTrap: Citalopram above age 60 still requires a 20 mg cap for QTc safety.\n\nReference · Hazzard 8e, pp. 929–930, Table 60-9. Harrison 22e, pp. 3659, 3666–3667, Table 463-1. AGS Beers Criteria, 2023, Tables 2–4.",
+    "explanation": "**Citalopram is preferred over paroxetine in older adults because paroxetine carries strong anticholinergic toxicity.** Anticholinergic drugs worsen cognitive impairment, trigger delirium, and precipitate urinary retention in prostatic enlargement. Above age 60, citalopram requires a 20 mg daily limit due to dose-dependent QTc prolongation.\n\n**A. Citalopram over paroxetine.** Paroxetine has strong anticholinergic activity that worsens cognition and prostatic retention.\n**B. Mirtazapine over bupropion.** Bupropion causes fewer sexual side effects than SSRIs, whereas mirtazapine causes somnolence and weight gain.\n**C. Citalopram over escitalopram.** Citalopram and escitalopram carry comparable hyponatremia and SIADH risks requiring serum sodium monitoring.\n**D. Citalopram over mirtazapine.** Citalopram prolongs QTc at doses above 20 mg, and mirtazapine can prolong QT as well, so arrhythmia risk gives no reason to prefer citalopram.\n\nTrap: Hyponatremia is a real SSRI risk in older adults, so preferring citalopram over escitalopram sounds careful, but both carry hyponatremia and SIADH, which gives no reason to choose one over the other.\n\nReference · Hazzard 8e, pp. 929–930, Table 60-9. Harrison 22e, pp. 3659, 3666–3667, Table 463-1. AGS Beers Criteria, 2023, Tables 2–4.",
     "ref": "Hazzard 7e · p. 1078",
     "images": [],
     "topic": 7,
@@ -192487,7 +192487,7 @@
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Citalopram over mirtazapine.** Citalopram causes dose-dependent QTc prolongation and torsades, whereas mirtazapine shows no clinically meaningful QT prolongation."
+          "body": ". Citalopram over mirtazapine.** Citalopram prolongs QTc at doses above 20 mg, and mirtazapine can prolong QT as well, so arrhythmia risk gives no reason to prefer citalopram."
         }
       ]
     ],
@@ -192516,7 +192516,7 @@
         ]
       },
       {
-        "text": "\nTrap: Citalopram above age 60 still requires a 20 mg cap for QTc safety."
+        "text": "\nTrap: Hyponatremia is a real SSRI risk in older adults, so preferring citalopram over escitalopram sounds careful, but both carry hyponatremia and SIADH, which gives no reason to choose one over the other."
       },
       {
         "text": "\nReference · Hazzard 8e, pp. 929–930, Table 60-9. Harrison 22e, pp. 3659, 3666–3667, Table 463-1. AGS Beers Criteria, 2023, Tables 2–4."
@@ -217408,7 +217408,7 @@
       1
     ],
     "t": "2024-Sep-Subspec",
-    "explanation": "**Like other narcotic agents, tramadol carries an increased mortality risk.** Tramadol is a weak mu-opioid agonist and SNRI that also lowers the seizure threshold. Its risks remain dose-sensitive.\n\n**A. It raises the seizure threshold.** Reversed: tramadol lowers the seizure threshold and is among the drugs that can cause seizures.\n**B. It raises the risk of death.** Tramadol can cause nausea, dizziness, somnolence and vomiting and carries an increased mortality risk (p. 788).\n**C. It causes constipation more often than other opioids.** More constipation than other opioids is not a described feature; its listed effects are nausea, dizziness, somnolence and vomiting (p. 788).\n**D. It causes respiratory depression more often than other opioids.** As a weak mu-opioid agonist, tramadol causes less respiratory depression than potent opioid analgesics.\n\nTrap: Tramadol lowers the seizure threshold rather than raising it and carries higher mortality.\n\nReference · Hazzard 8e, p. 788. Harrison 21e, p. 3311.",
+    "explanation": "**Like other narcotic agents, tramadol carries an increased mortality risk.** Tramadol is a weak mu-opioid agonist and SNRI that also lowers the seizure threshold. Its risks remain dose-sensitive.\n\n**A. It raises the seizure threshold.** Reversed: tramadol lowers the seizure threshold and is among the drugs that can cause seizures.\n**B. It raises the risk of death.** Tramadol can cause nausea, dizziness, somnolence and vomiting and carries an increased mortality risk.\n**C. It causes constipation more often than other opioids.** More constipation than other opioids is not a described feature; its listed effects are nausea, dizziness, somnolence and vomiting.\n**D. It causes respiratory depression more often than other opioids.** As a weak mu-opioid agonist, tramadol causes less respiratory depression than potent opioid analgesics.\n\nTrap: Tramadol lowers the seizure threshold rather than raising it and carries higher mortality.\n\nReference · Hazzard 8e, p. 788. Harrison 21e, p. 3311.",
     "ref": "Hazzard 8e · p. 788",
     "images": [],
     "topic": 14,
@@ -217433,14 +217433,14 @@
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". It raises the risk of death.** Tramadol can cause nausea, dizziness, somnolence and vomiting and carries an increased mortality risk (p. 788)."
+          "body": ". It raises the risk of death.** Tramadol can cause nausea, dizziness, somnolence and vomiting and carries an increased mortality risk."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". It causes constipation more often than other opioids.** More constipation than other opioids is not a described feature; its listed effects are nausea, dizziness, somnolence and vomiting (p. 788)."
+          "body": ". It causes constipation more often than other opioids.** More constipation than other opioids is not a described feature; its listed effects are nausea, dizziness, somnolence and vomiting."
         }
       ],
       [
@@ -268762,7 +268762,7 @@
     "suppliedArticle": false,
     "explanationIncomplete": false,
     "images": [],
-    "explanation": "**Unexplained chronic thrombocytopenia with recurrent thrombosis strongly suggests antiphospholipid syndrome.** Antiphospholipid syndrome is a cause of increased platelet destruction, and antiphospholipid antibodies are part of the workup of cryptogenic stroke in older patients.\n\n**A. Intermittent palpitations over the last 6 months.** Episodic palpitations suggest paroxysmal atrial fibrillation and warrant rhythm monitoring rather than APS testing.\n**B. Thrombocytopenia around 100 × 10⁶/mL over the past year.** Antiphospholipid syndrome destroys platelets and causes arterial thrombosis, so it explains both the low platelets and the recurrent strokes.\n**C. Intermittent fever for 6 months.** Prolonged fever with recurrent strokes suggests infective endocarditis, occult malignancy, or vasculitis rather than APS.\n**D. Father died of a heart attack at 80.** One parent's myocardial infarction at age 80 reflects common atherosclerosis rather than autoimmune thrombophilia.\n\nTrap: Dismissing low platelets misses APS, which causes both thrombocytopenia and recurrent strokes.\n\nReference · Hazzard 8e, pp. 964, 1513.",
+    "explanation": "**Unexplained chronic thrombocytopenia with recurrent thrombosis strongly suggests antiphospholipid syndrome.** Antiphospholipid syndrome is a cause of increased platelet destruction, and antiphospholipid antibodies are part of the workup of cryptogenic stroke in older patients.\n\n**A. Intermittent palpitations over the last 6 months.** Episodic palpitations suggest paroxysmal atrial fibrillation and warrant rhythm monitoring rather than APS testing.\n**B. Thrombocytopenia around 100 × 10⁶/mL over the past year.** Antiphospholipid syndrome destroys platelets and causes arterial thrombosis, so it explains both the low platelets and the recurrent strokes.\n**C. Intermittent fever for 6 months.** Prolonged fever with recurrent strokes suggests infective endocarditis, occult malignancy, or vasculitis rather than APS.\n**D. Father died of a heart attack at 80.** One parent's myocardial infarction at age 80 reflects common atherosclerosis rather than autoimmune thrombophilia.\n\nTrap: Palpitations tempt because paroxysmal atrial fibrillation is a common cause of recurrent stroke, but they call for rhythm monitoring, not antiphospholipid testing; the clue to APS is the chronic thrombocytopenia, since it destroys platelets and also causes arterial thrombosis.\n\nReference · Hazzard 8e, pp. 964, 1513.",
     "optionRationales": [
       [
         {
@@ -268818,7 +268818,7 @@
         ]
       },
       {
-        "text": "\nTrap: Dismissing low platelets misses APS, which causes both thrombocytopenia and recurrent strokes.\n\nReference · Hazzard 8e, pp. 964, 1513."
+        "text": "\nTrap: Palpitations tempt because paroxysmal atrial fibrillation is a common cause of recurrent stroke, but they call for rhythm monitoring, not antiphospholipid testing; the clue to APS is the chronic thrombocytopenia, since it destroys platelets and also causes arterial thrombosis.\n\nReference · Hazzard 8e, pp. 964, 1513."
       }
     ]
   },
@@ -276054,20 +276054,20 @@
     "explanationIncomplete": false,
     "images": [],
     "edition": 8,
-    "explanation": "**For penicillin allergy before a dental procedure, the prophylaxis table gives clindamycin 600 mg or cephalexin 2 g by mouth an hour before.** Prophylaxis is a single dose before the procedure; patients who cannot take oral drugs receive clindamycin 600 mg or cefazolin 1 g IV.\n\n**A. Vancomycin 750 mg.** Vancomycin is not in the regimen; the IV option for penicillin allergy is clindamycin or cefazolin (p. 1161).\n**B. Clindamycin 600 mg.** Clindamycin 600 mg by mouth an hour before the procedure is the penicillin-allergy regimen in the table (p. 1161).\n**C. Azithromycin 500 mg.** Azithromycin 500 mg by mouth an hour before is also a penicillin-allergy regimen.\n**D. Ciprofloxacin 500 g.** Ciprofloxacin is not an endocarditis prophylaxis drug, and a dose of 500 grams is impossible.\n\nTrap: Vancomycin is the usual penicillin-allergy fallback, but it is not part of dental endocarditis prophylaxis.\n\nKey note: Harrison 22e (Table 133-8, p. 1048) no longer lists clindamycin for penicillin allergy and gives azithromycin or clarithromycin 500 mg instead, because of clindamycin's Clostridioides difficile reactions.\n\nReference · Hazzard 8e, p. 1161, Table 75-14. Harrison 22e, p. 1048, Table 133-8.",
+    "explanation": "**For penicillin allergy before a dental procedure, the prophylaxis table gives clindamycin 600 mg or cephalexin 2 g by mouth an hour before.** Prophylaxis is a single dose before the procedure; patients who cannot take oral drugs receive clindamycin 600 mg or cefazolin 1 g IV.\n\n**A. Vancomycin 750 mg.** Vancomycin is not in the regimen; the IV option for penicillin allergy is clindamycin or cefazolin.\n**B. Clindamycin 600 mg.** Clindamycin 600 mg by mouth an hour before the procedure is a penicillin-allergy regimen.\n**C. Azithromycin 500 mg.** Azithromycin 500 mg by mouth an hour before is also a penicillin-allergy regimen.\n**D. Ciprofloxacin 500 g.** Ciprofloxacin is not an endocarditis prophylaxis drug, and a dose of 500 grams is impossible.\n\nTrap: Vancomycin is the usual penicillin-allergy fallback, but it is not part of dental endocarditis prophylaxis.\n\nKey note: Harrison 22e (Table 133-8) no longer lists clindamycin for penicillin allergy and gives azithromycin or clarithromycin 500 mg instead, because of clindamycin's Clostridioides difficile reactions.\n\nReference · Hazzard 8e, p. 1161, Table 75-14. Harrison 22e, p. 1048, Table 133-8.",
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Vancomycin 750 mg.** Vancomycin is not in the regimen; the IV option for penicillin allergy is clindamycin or cefazolin (p. 1161)."
+          "body": ". Vancomycin 750 mg.** Vancomycin is not in the regimen; the IV option for penicillin allergy is clindamycin or cefazolin."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Clindamycin 600 mg.** Clindamycin 600 mg by mouth an hour before the procedure is the penicillin-allergy regimen in the table (p. 1161)."
+          "body": ". Clindamycin 600 mg.** Clindamycin 600 mg by mouth an hour before the procedure is a penicillin-allergy regimen."
         }
       ],
       [
@@ -276110,7 +276110,7 @@
         ]
       },
       {
-        "text": "\nTrap: Vancomycin is the usual penicillin-allergy fallback, but it is not part of dental endocarditis prophylaxis.\n\nKey note: Harrison 22e (Table 133-8, p. 1048) no longer lists clindamycin for penicillin allergy and gives azithromycin or clarithromycin 500 mg instead, because of clindamycin's Clostridioides difficile reactions.\n\nReference · Hazzard 8e, p. 1161, Table 75-14. Harrison 22e, p. 1048, Table 133-8."
+        "text": "\nTrap: Vancomycin is the usual penicillin-allergy fallback, but it is not part of dental endocarditis prophylaxis.\n\nKey note: Harrison 22e (Table 133-8) no longer lists clindamycin for penicillin allergy and gives azithromycin or clarithromycin 500 mg instead, because of clindamycin's Clostridioides difficile reactions.\n\nReference · Hazzard 8e, p. 1161, Table 75-14. Harrison 22e, p. 1048, Table 133-8."
       }
     ],
     "sourceOptionOrder": true
@@ -283816,13 +283816,13 @@
     "suppliedArticle": false,
     "explanationIncomplete": false,
     "images": [],
-    "explanation": "**Normal radiography in nonmassive hemoptysis without malignancy risk factors supports managing acute viral bronchitis.** Acute viral bronchitis is the commonest cause of small-volume hemoptysis and can be evaluated with a respiratory viral panel. Patients over 40 or with malignancy risk factors still require chest CT, while massive hemoptysis requires immediate airway protection.\n\n**A. Respiratory viral panel.** Low-grade fever, wheezing, and small-volume hemoptysis with a normal radiograph fit acute viral bronchitis (p. 270).\n**B. Chest CT.** Chest CT is recommended after radiography in patients over 40 to exclude tumor.\n**C. Bronchoscopy.** Bronchoscopy detects subtle mucosal lesions missed by CT, ideally during active bleeding.\n**D. Sputum for tuberculosis.** Acid-fast bacillus sputum culture is performed when clinical clues suggest pulmonary tuberculosis. Acute febrile wheezing without exposure or cavitary findings points away from tuberculosis.\n\nTrap: Bronchoscopy sounds thorough, but after a normal radiograph with small-volume bleeding, fever and wheeze it is not the next test.\n\nKey note: Harrison 22e recommends chest CT for patients with risk factors for malignancy, age over 40 included; by that rule a 72-year-old with hemoptysis and a normal radiograph should have a CT, and a positive viral panel does not replace it.\n\nReference · Harrison 22e, pp. 274–276, Figure 41-1.",
+    "explanation": "**Normal radiography in nonmassive hemoptysis without malignancy risk factors supports managing acute viral bronchitis.** Acute viral bronchitis is the commonest cause of small-volume hemoptysis and can be evaluated with a respiratory viral panel. Patients over 40 or with malignancy risk factors still require chest CT, while massive hemoptysis requires immediate airway protection.\n\n**A. Respiratory viral panel.** Low-grade fever, wheezing, and small-volume hemoptysis with a normal radiograph fit acute viral bronchitis.\n**B. Chest CT.** Chest CT is recommended after radiography in patients over 40 to exclude tumor.\n**C. Bronchoscopy.** Bronchoscopy detects subtle mucosal lesions missed by CT, ideally during active bleeding.\n**D. Sputum for tuberculosis.** Acid-fast bacillus sputum culture is performed when clinical clues suggest pulmonary tuberculosis. Acute febrile wheezing without exposure or cavitary findings points away from tuberculosis.\n\nTrap: Bronchoscopy sounds thorough, but after a normal radiograph with small-volume bleeding, fever and wheeze it is not the next test.\n\nKey note: Harrison 22e recommends chest CT for patients with risk factors for malignancy, age over 40 included; by that rule a 72-year-old with hemoptysis and a normal radiograph should have a CT, and a positive viral panel does not replace it.\n\nReference · Harrison 22e, pp. 274–276, Figure 41-1.",
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Respiratory viral panel.** Low-grade fever, wheezing, and small-volume hemoptysis with a normal radiograph fit acute viral bronchitis (p. 270)."
+          "body": ". Respiratory viral panel.** Low-grade fever, wheezing, and small-volume hemoptysis with a normal radiograph fit acute viral bronchitis."
         }
       ],
       [
@@ -286986,7 +286986,7 @@
     "suppliedArticle": false,
     "explanationIncomplete": false,
     "images": [],
-    "explanation": "**Hypoalbuminemia lowers measured calcium, while hyperglycemia dilutes sodium requiring upward correction of both.** Adding 0.8 mg/dL per 1 g/dL albumin deficit below 4.0 g/dL yields 9.32 mg/dL calcium. Hyperglycemia shifts water into vessels, so corrected sodium must rise above the measured 144 mmol/L.\n\n**A. Corrected Ca 9.4, corrected Na 151.** Albumin correction gives 9.32 calcium and hyperglycemia raises sodium to 151.\n**B. Corrected Ca 10.8, corrected Na 151.** Adding 3.0 mg/dL overcorrects calcium because the 1.9 g/dL albumin deficit adds only 1.52 mg/dL.\n**C. Corrected Ca 10.8, corrected Na 128.** Calcium and sodium both err because albumin adds 1.52 mg/dL and hyperglycemia raises sodium.\n**D. Corrected Ca 9.4, corrected Na 128.** Corrected calcium of 9.4 mg/dL fits, whereas hyperglycemia must raise sodium above 144 mmol/L.\n\nTrap: Hyperglycemia always requires adding to measured sodium rather than subtracting the correction.\n\nReference · Hazzard 8e, pp. 586, 1538. Harrison 22e, pp. 350, 364. Key note: The printed sodium correction adds 1.5 mmol/L for each 100 mg/dL of glucose above 100.",
+    "explanation": "**Hypoalbuminemia lowers measured calcium, while hyperglycemia dilutes sodium requiring upward correction of both.** Adding 0.8 mg/dL per 1 g/dL albumin deficit below 4.0 g/dL yields 9.32 mg/dL calcium. Hyperglycemia shifts water into vessels, so corrected sodium must rise above the measured 144 mmol/L.\n\n**A. Corrected Ca 9.4, corrected Na 151.** Albumin correction gives 9.32 calcium and hyperglycemia raises sodium to 151.\n**B. Corrected Ca 10.8, corrected Na 151.** Adding 3.0 mg/dL overcorrects calcium because the 1.9 g/dL albumin deficit adds only 1.52 mg/dL.\n**C. Corrected Ca 10.8, corrected Na 128.** Calcium and sodium both err because albumin adds 1.52 mg/dL and hyperglycemia raises sodium.\n**D. Corrected Ca 9.4, corrected Na 128.** Corrected calcium of 9.4 mg/dL fits, whereas hyperglycemia must raise sodium above 144 mmol/L.\n\nTrap: Hyperglycemia always requires adding to measured sodium rather than subtracting the correction.\n\nKey note: The printed sodium correction adds 1.5 mmol/L for each 100 mg/dL of glucose above 100.\n\nReference · Hazzard 8e, pp. 586, 1538. Harrison 22e, pp. 350, 364.",
     "labTable": {
       "header": [
         "מדד ויחידות",
@@ -287095,7 +287095,7 @@
         "text": "\nTrap: Hyperglycemia always requires adding to measured sodium rather than subtracting the correction."
       },
       {
-        "text": "\nReference · Hazzard 8e, pp. 586, 1538. Harrison 22e, pp. 350, 364. Key note: The printed sodium correction adds 1.5 mmol/L for each 100 mg/dL of glucose above 100."
+        "text": "\nKey note: The printed sodium correction adds 1.5 mmol/L for each 100 mg/dL of glucose above 100.\n\nReference · Hazzard 8e, pp. 586, 1538. Harrison 22e, pp. 350, 364."
       }
     ]
   },
@@ -290189,7 +290189,7 @@
     "suppliedArticle": false,
     "explanationIncomplete": false,
     "images": [],
-    "explanation": "**Severe coughing during swallowing signals a tracheoesophageal fistula allowing food directly into the airway.** A targeted dysphagia history localizes the defect to either the oropharynx or esophagus. Symptom patterns also distinguish structural narrowing from neuromuscular or motor swallowing disorders.\n\n**A. Dysphagia for solids suggests myasthenia gravis.** Solid-only dysphagia suggests structural esophageal narrowing, whereas myasthenia gravis causes liquid-predominant oropharyngeal dysphagia.\n**B. Severe coughing while swallowing suggests a tracheoesophageal fistula.** Immediate swallow-triggered coughing indicates direct airway communication from a tracheoesophageal fistula.\n**C. Dysphagia for liquids only suggests a motility disorder such as achalasia.** Achalasia classically impairs both solids and liquids from onset rather than liquids alone.\n**D. Odynophagia suggests a neuromuscular swallowing disorder.** Odynophagia reflects painful mucosal ulceration or esophagitis rather than primary neuromuscular swallowing dysfunction.\n\nTrap: Achalasia causes both solid and liquid dysphagia from onset, unlike solid-only mechanical obstruction.\n\nReference · Hazzard 8e, ch. 85, p. 1317. Harrison 22e, ch. 47, pp. 293, 295, Figure 47-2.",
+    "explanation": "**Severe coughing during swallowing signals a tracheoesophageal fistula allowing food directly into the airway.** A targeted dysphagia history localizes the defect to either the oropharynx or esophagus. Symptom patterns also distinguish structural narrowing from neuromuscular or motor swallowing disorders.\n\n**A. Dysphagia for solids suggests myasthenia gravis.** Solid-only dysphagia suggests structural esophageal narrowing, whereas myasthenia gravis causes liquid-predominant oropharyngeal dysphagia.\n**B. Severe coughing while swallowing suggests a tracheoesophageal fistula.** Immediate swallow-triggered coughing indicates direct airway communication from a tracheoesophageal fistula.\n**C. Dysphagia for liquids only suggests a motility disorder such as achalasia.** Achalasia classically impairs both solids and liquids from onset rather than liquids alone.\n**D. Odynophagia suggests a neuromuscular swallowing disorder.** Odynophagia reflects painful mucosal ulceration or esophagitis rather than primary neuromuscular swallowing dysfunction.\n\nTrap: Dysphagia for liquids only sounds like a motility disorder such as achalasia, but a motor disorder gives constant dysphagia for both solids and liquids; difficulty mainly with liquids points rather to oropharyngeal dysphagia.\n\nReference · Hazzard 8e, ch. 85, p. 1317. Harrison 22e, ch. 47, pp. 293, 295, Figure 47-2.",
     "optionRationales": [
       [
         {
@@ -290245,7 +290245,7 @@
         ]
       },
       {
-        "text": "\nTrap: Achalasia causes both solid and liquid dysphagia from onset, unlike solid-only mechanical obstruction."
+        "text": "\nTrap: Dysphagia for liquids only sounds like a motility disorder such as achalasia, but a motor disorder gives constant dysphagia for both solids and liquids; difficulty mainly with liquids points rather to oropharyngeal dysphagia."
       },
       {
         "text": "\nReference · Hazzard 8e, ch. 85, p. 1317. Harrison 22e, ch. 47, pp. 293, 295, Figure 47-2."
@@ -290652,40 +290652,40 @@
     "images": [
       "data/mcq/images/geri_2023jun_basic_q138.webp"
     ],
-    "explanation": "**Thrombocytosis is the platelet-count diagnosis suggested by platelet aggregates, requiring a clump-free confirmatory count.** The large purple cluster on the smear consists of aggregated platelets. Platelet clumping in one field makes counts unreliable and can cause automated counters to underestimate them.\n\n**A. Thalassemia minor.** Thalassemia minor is diagnosed via red-cell morphology and hemoglobin studies rather than platelet findings.\n**B. Chronic lymphocytic leukemia.** Chronic lymphatic leukemia features increased small mature lymphocytes and smudge cells rather than platelets.\n**C. Thrombocytosis.** Thrombocytosis explains purple platelet clusters, requiring separate platelet count confirmation.\n**D. Acute myelogenous leukemia.** Acute myelogenous leukemia diagnosis rests on identifying myeloid blasts rather than abnormal platelet clusters.\n\nTrap: Mistaking one platelet aggregate for true thrombocytosis ignores pseudothrombocytopenia from specimen clumping.\n\nKey note: A platelet aggregate alone does not establish thrombocytosis.\n\nReference · Harrison 22e, p. 437. Harrison 21e, pp. 424–425.",
+    "explanation": "**Read a smear one cell line at a time: here the platelets are the abnormal line, plentiful across the field between the red cells and gathered into a large purple clump.** A raised platelet count usually signals a myeloproliferative disorder or a reaction to systemic inflammation.\n\n**A. Thalassemia minor.** Its smear changes are in the red cells, small cells of uniform size and target cells, not in the platelets that stand out here.\n**B. Chronic lymphocytic leukemia.** Its smear shows many small lymphocytes and smudge cells; the cells in excess here are platelets.\n**C. Thrombocytosis.** Platelets crowd the field and form a large clump, the picture of a raised platelet count.\n**D. Acute myelogenous leukemia.** It needs myeloid blasts on the smear; none are seen, and the purple cluster is made of platelets, not blasts.\n\nTrap: The large purple cluster can look like a nest of leukemic cells and pull toward acute myelogenous leukemia, but it is a clump of small platelets without nuclei, and no blasts are seen.\n\nKey note: The key gives thrombocytosis, but a platelet clump alone does not prove a raised count: clumping can be caused by the anticoagulant the blood is drawn into and gives falsely low automated counts (pseudothrombocytopenia), so the platelet count decides.\n\nReference · Harrison 22e, pp. 437, 443. Harrison 21e, pp. 424–425.",
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Thalassemia minor.** Thalassemia minor is diagnosed via red-cell morphology and hemoglobin studies rather than platelet findings."
+          "body": ". Thalassemia minor.** Its smear changes are in the red cells, small cells of uniform size and target cells, not in the platelets that stand out here."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Chronic lymphocytic leukemia.** Chronic lymphatic leukemia features increased small mature lymphocytes and smudge cells rather than platelets."
+          "body": ". Chronic lymphocytic leukemia.** Its smear shows many small lymphocytes and smudge cells; the cells in excess here are platelets."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Thrombocytosis.** Thrombocytosis explains purple platelet clusters, requiring separate platelet count confirmation."
+          "body": ". Thrombocytosis.** Platelets crowd the field and form a large clump, the picture of a raised platelet count."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Acute myelogenous leukemia.** Acute myelogenous leukemia diagnosis rests on identifying myeloid blasts rather than abnormal platelet clusters."
+          "body": ". Acute myelogenous leukemia.** It needs myeloid blasts on the smear; none are seen, and the purple cluster is made of platelets, not blasts."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Thrombocytosis is the platelet-count diagnosis suggested by platelet aggregates, requiring a clump-free confirmatory count.** The large purple cluster on the smear consists of aggregated platelets. Platelet clumping in one field makes counts unreliable and can cause automated counters to underestimate them.\n"
+        "text": "**Read a smear one cell line at a time: here the platelets are the abnormal line, plentiful across the field between the red cells and gathered into a large purple clump.** A raised platelet count usually signals a myeloproliferative disorder or a reaction to systemic inflammation.\n"
       },
       {
         "options": [
@@ -290708,10 +290708,10 @@
         ]
       },
       {
-        "text": "\nTrap: Mistaking one platelet aggregate for true thrombocytosis ignores pseudothrombocytopenia from specimen clumping."
+        "text": "\nTrap: The large purple cluster can look like a nest of leukemic cells and pull toward acute myelogenous leukemia, but it is a clump of small platelets without nuclei, and no blasts are seen."
       },
       {
-        "text": "\nKey note: A platelet aggregate alone does not establish thrombocytosis.\n\nReference · Harrison 22e, p. 437. Harrison 21e, pp. 424–425."
+        "text": "\nKey note: The key gives thrombocytosis, but a platelet clump alone does not prove a raised count: clumping can be caused by the anticoagulant the blood is drawn into and gives falsely low automated counts (pseudothrombocytopenia), so the platelet count decides.\n\nReference · Harrison 22e, pp. 437, 443. Harrison 21e, pp. 424–425."
       }
     ]
   },
@@ -291874,7 +291874,7 @@
     "suppliedArticle": false,
     "explanationIncomplete": false,
     "images": [],
-    "explanation": "**CT colonography images extracolonic organs, uncovering incidental findings that can trigger unnecessary diagnostic workups.** Incidental extracolonic abnormalities often prompt further scans, invasive procedures of no clinical consequence, and anxiety. Discussing this risk beforehand is part of shared decision-making.\n\n**A. Fecal occult blood plus sigmoidoscopy equals colonoscopy in effectiveness.** Fecal occult blood testing plus sigmoidoscopy evaluates different segments and lacks identical colonoscopy efficacy.\n**B. CT colonography is less good than colonoscopy at finding small lesions.** Expert CT colonography detection of polyps at least 6 mm approaches full colonoscopy performance.\n**C. CT colonography can show irrelevant incidental findings leading to unnecessary workups.** CT colonography images extracolonic organs, prompting workups for inconsequential incidental findings.\n**D. Fecal occult blood testing has not been shown to prevent colorectal cancer deaths.** Repeated fecal occult blood screening significantly reduced colorectal cancer mortality in randomized trials.\n\nTrap: Dismissing extracolonic imaging misses how incidental abnormalities drive unnecessary CT colonography workups.\n\nReference · Hazzard 8e, pp. 1302, 1439. Harrison 22e, pp. 517–518. Harrison 21e, p. 497.",
+    "explanation": "**CT colonography images extracolonic organs, uncovering incidental findings that can trigger unnecessary diagnostic workups.** Incidental extracolonic abnormalities often prompt further scans, invasive procedures of no clinical consequence, and anxiety. Discussing this risk beforehand is part of shared decision-making.\n\n**A. Fecal occult blood plus sigmoidoscopy equals colonoscopy in effectiveness.** Fecal occult blood testing plus sigmoidoscopy evaluates different segments and lacks identical colonoscopy efficacy.\n**B. CT colonography is less good than colonoscopy at finding small lesions.** Expert CT colonography detection of polyps at least 6 mm approaches full colonoscopy performance.\n**C. CT colonography can show irrelevant incidental findings leading to unnecessary workups.** CT colonography images extracolonic organs, prompting workups for inconsequential incidental findings.\n**D. Fecal occult blood testing has not been shown to prevent colorectal cancer deaths.** Repeated fecal occult blood screening significantly reduced colorectal cancer mortality in randomized trials.\n\nTrap: That CT colonography misses small lesions sounds right, but in trials its detection of polyps larger than 5 mm matches colonoscopy; the drawback that holds is extracolonic incidental findings that set off needless workups.\n\nReference · Hazzard 8e, pp. 1302, 1439. Harrison 22e, pp. 517–518. Harrison 21e, p. 497.",
     "optionRationales": [
       [
         {
@@ -291930,7 +291930,7 @@
         ]
       },
       {
-        "text": "\nTrap: Dismissing extracolonic imaging misses how incidental abnormalities drive unnecessary CT colonography workups."
+        "text": "\nTrap: That CT colonography misses small lesions sounds right, but in trials its detection of polyps larger than 5 mm matches colonoscopy; the drawback that holds is extracolonic incidental findings that set off needless workups."
       },
       {
         "text": "\nReference · Hazzard 8e, pp. 1302, 1439. Harrison 22e, pp. 517–518. Harrison 21e, p. 497."
@@ -333328,7 +333328,7 @@
     "source": "harrison-rq",
     "sourceLine": "Harrison 22e review question · Harrison ch. 341, Acute Intestinal Obstruction",
     "ref": "Harrison 22e review question · Harrison ch. 341, Acute Intestinal Obstruction",
-    "explanation": "**The answer is E.** *(Chap. 341)* This patient likely has a small bowel obstruction as evidenced by his symptoms, exam findings, and presence of air-fluid levels and dilated small bowel loops on the CT scan. While the most common cause of small bowel obstruction is postsurgical adhesions, a number of other conditions can lead to acute small bowel obstruction. While he does have a history of atrial fibrillation in the past, the presentation is not consistent with acute mesenteric ischemia, and he is currently in sinus rhythm. He has no clear signs or symptoms of acute cholecystitis, and the normal ultrasound is reassuring that he does not have gallstone pancreatitis with a resulting ileus.\n\n**A. Acute mesenteric ischemia.** Atrial fibrillation raises the concern, but he is in sinus rhythm and the CT shows dilated small-bowel loops with air–fluid levels.\n**B. Acute cholecystitis.** He has no signs of it, and right upper quadrant ultrasound shows no gallstones or duct dilatation.\n**C. Cecal volvulus.** A twisted cecum distends the right colon and most often needs laparotomy or laparoscopic correction; here the dilated loops are small bowel.\n**D. Colonic pseudo-obstruction.** Ogilvie syndrome is colonic dilatation without a mechanical block, often from colonic dysmotility; it does not give dilated small-bowel loops with air–fluid levels.\n**E. Small bowel obstruction.** Pain in intense waves, vomiting that briefly relieves it, distension, high-pitched bowel sounds and dilated small-bowel loops with air–fluid levels fit it, even without prior surgery.\n\nTrap: Atrial fibrillation in the history draws the eye to mesenteric ischemia, but he is in sinus rhythm and the findings are those of a mechanical small-bowel obstruction.\n\nReference · Harrison 22e, ch. 341, pp. 2590, 2593. Figure VII-9 reproduced with permission from D Longo et al.: *Harrison’s Principles of Internal Medicine*, 18th ed. New York: McGraw-Hill; 2012.",
+    "explanation": "**This patient likely has a small bowel obstruction as evidenced by his symptoms, exam findings, and presence of air-fluid levels and dilated small bowel loops on the CT scan.** While the most common cause of small bowel obstruction is postsurgical adhesions, a number of other conditions can lead to acute small bowel obstruction. While he does have a history of atrial fibrillation in the past, the presentation is not consistent with acute mesenteric ischemia, and he is currently in sinus rhythm. He has no clear signs or symptoms of acute cholecystitis, and the normal ultrasound is reassuring that he does not have gallstone pancreatitis with a resulting ileus.\n\n**A. Acute mesenteric ischemia.** Atrial fibrillation raises the concern, but he is in sinus rhythm and the CT shows dilated small-bowel loops with air–fluid levels.\n**B. Acute cholecystitis.** He has no signs of it, and right upper quadrant ultrasound shows no gallstones or duct dilatation.\n**C. Cecal volvulus.** A twisted cecum distends the right colon and most often needs laparotomy or laparoscopic correction; here the dilated loops are small bowel.\n**D. Colonic pseudo-obstruction.** Ogilvie syndrome is colonic dilatation without a mechanical block, often from colonic dysmotility; it does not give dilated small-bowel loops with air–fluid levels.\n**E. Small bowel obstruction.** Pain in intense waves, vomiting that briefly relieves it, distension, high-pitched bowel sounds and dilated small-bowel loops with air–fluid levels fit it, even without prior surgery.\n\nTrap: Atrial fibrillation in the history draws the eye to mesenteric ischemia, but he is in sinus rhythm and the findings are those of a mechanical small-bowel obstruction.\n\nReference · Harrison 22e, ch. 341, pp. 2590, 2593. Figure VII-9 reproduced with permission from D Longo et al.: *Harrison’s Principles of Internal Medicine*, 18th ed. New York: McGraw-Hill; 2012.",
     "images": [
       "data/mcq/images/0319ecbbe4e508e1ffc9.jpg"
     ],
@@ -333344,7 +333344,7 @@
     "harrisonChapter": 341,
     "explanationParts": [
       {
-        "text": "**The answer is E.** *(Chap. 341)* This patient likely has a small bowel obstruction as evidenced by his symptoms, exam findings, and presence of air-fluid levels and dilated small bowel loops on the CT scan. While the most common cause of small bowel obstruction is postsurgical adhesions, a number of other conditions can lead to acute small bowel obstruction. While he does have a history of atrial fibrillation in the past, the presentation is not consistent with acute mesenteric ischemia, and he is currently in sinus rhythm. He has no clear signs or symptoms of acute cholecystitis, and the normal ultrasound is reassuring that he does not have gallstone pancreatitis with a resulting ileus.\n"
+        "text": "**This patient likely has a small bowel obstruction as evidenced by his symptoms, exam findings, and presence of air-fluid levels and dilated small bowel loops on the CT scan.** While the most common cause of small bowel obstruction is postsurgical adhesions, a number of other conditions can lead to acute small bowel obstruction. While he does have a history of atrial fibrillation in the past, the presentation is not consistent with acute mesenteric ischemia, and he is currently in sinus rhythm. He has no clear signs or symptoms of acute cholecystitis, and the normal ultrasound is reassuring that he does not have gallstone pancreatitis with a resulting ileus.\n"
       },
       {
         "options": [
@@ -342913,7 +342913,7 @@
     "source": "harrison-rq",
     "sourceLine": "Harrison 22e review question · Harrison ch. 176, Plague and Other Yersinia Infections",
     "ref": "Harrison 22e review question · Harrison ch. 176, Plague and Other Yersinia Infections",
-    "explanation": "**The answer is E.** *(Chap. 176)* This patient has a case of bubonic plague. Prairie dogs and other small mammals serve as a reservoir. After an incubation period of 2–6 days, the onset of bubonic plague is sudden and is characterized by fever (>38°C), malaise, myalgia, dizziness, and increasing pain due to progressive lymphadenitis in the regional lymph nodes near the fleabite or other inoculation site. Lymphadenitis manifests as a tense, tender swelling (bubo) that, when palpated, has a boggy consistency with an underlying hard core. Generally, there is one painful and erythematous bubo with surrounding peri-ganglionic edema. The bubo is most commonly inguinal but can also be crural, axillary, cervical, or submaxillary, depending on the site of the bite. There is often an eschar at the site of the fleabite or inoculation. *Yersinia* species are gram-negative coccobacilli (short rods with rounded ends) 1–3 μm in length and 0.5–0.8 μm in diameter. *Y. pestis* in particular appears bipolar (with a “closed safety pin” appearance) as shown in the Gram stain. The appropriate specimens for diagnosis of bubonic, pneumonic, and septicemic plague are bubo aspirate, bronchoalveolar lavage fluid or sputum, and blood, respectively. *Clostridium* and staphylococcal species are gram positive and lack the bipolar staining pattern. *Pseudomonas*, a gram-negative rod, may cause skin infections, most strikingly pyoderma gangrenosum, although this is clinically characterized by a green, foul-smelling erosion with purulent drainage as opposed to eschar and bubo formation. The filamentous fungus *Rhizopus arrhizus* is one of the most common causes of mucormycosis.\n\n**A. Clostridium gangrenosum.** Clostridia are gram positive and lack the bipolar staining, and they do not explain an eschar with a regional bubo after rodent work.\n**B. Pseudomonas aeruginosa.** This gram-negative rod can infect skin, but as a green, foul-smelling erosion with purulent drainage, not an eschar and a bubo.\n**C. Rhizopus arrhizus.** A filamentous fungus and one of the commonest causes of mucormycosis, not a coccobacillus on Gram stain.\n**D. Staphylococcus aureus.** Staphylococci are gram-positive cocci and lack the bipolar \"safety pin\" staining seen here.\n**E. Yersinia pestis.** Prairie-dog exposure, sudden fever, a tense, boggy axillary bubo with a hard core, an eschar at the inoculation site and bipolar gram-negative coccobacilli in the aspirate make bubonic plague.\n\nTrap: A tender axillary swelling tempts as a staphylococcal abscess, but the eschar, the rodent exposure and the bipolar gram-negative coccobacilli point to plague.\n\nReference · Harrison 22e, ch. 176. Figure III-140 reproduced with permission from Fauci AS et al: *Harrison’s Principles of Internal Medicine*, 17th ed. New York: McGraw Hill, 2008.",
+    "explanation": "**This patient has a case of bubonic plague.** Prairie dogs and other small mammals serve as a reservoir. After an incubation period of 2–6 days, the onset of bubonic plague is sudden and is characterized by fever (>38°C), malaise, myalgia, dizziness, and increasing pain due to progressive lymphadenitis in the regional lymph nodes near the fleabite or other inoculation site. Lymphadenitis manifests as a tense, tender swelling (bubo) that, when palpated, has a boggy consistency with an underlying hard core. Generally, there is one painful and erythematous bubo with surrounding peri-ganglionic edema. The bubo is most commonly inguinal but can also be crural, axillary, cervical, or submaxillary, depending on the site of the bite. There is often an eschar at the site of the fleabite or inoculation. *Yersinia* species are gram-negative coccobacilli (short rods with rounded ends) 1–3 μm in length and 0.5–0.8 μm in diameter. *Y. pestis* in particular appears bipolar (with a “closed safety pin” appearance) as shown in the Gram stain. The appropriate specimens for diagnosis of bubonic, pneumonic, and septicemic plague are bubo aspirate, bronchoalveolar lavage fluid or sputum, and blood, respectively. *Clostridium* and staphylococcal species are gram positive and lack the bipolar staining pattern. *Pseudomonas*, a gram-negative rod, may cause skin infections, most strikingly pyoderma gangrenosum, although this is clinically characterized by a green, foul-smelling erosion with purulent drainage as opposed to eschar and bubo formation. The filamentous fungus *Rhizopus arrhizus* is one of the most common causes of mucormycosis.\n\n**A. Clostridium gangrenosum.** Clostridia are gram positive and lack the bipolar staining, and they do not explain an eschar with a regional bubo after rodent work.\n**B. Pseudomonas aeruginosa.** This gram-negative rod can infect skin, but as a green, foul-smelling erosion with purulent drainage, not an eschar and a bubo.\n**C. Rhizopus arrhizus.** A filamentous fungus and one of the commonest causes of mucormycosis, not a coccobacillus on Gram stain.\n**D. Staphylococcus aureus.** Staphylococci are gram-positive cocci and lack the bipolar \"safety pin\" staining seen here.\n**E. Yersinia pestis.** Prairie-dog exposure, sudden fever, a tense, boggy axillary bubo with a hard core, an eschar at the inoculation site and bipolar gram-negative coccobacilli in the aspirate make bubonic plague.\n\nTrap: A tender axillary swelling tempts as a staphylococcal abscess, but the eschar, the rodent exposure and the bipolar gram-negative coccobacilli point to plague.\n\nReference · Harrison 22e, ch. 176. Figure III-140 reproduced with permission from Fauci AS et al: *Harrison’s Principles of Internal Medicine*, 17th ed. New York: McGraw Hill, 2008.",
     "images": [
       "data/mcq/images/45925bfba6f16893d611.jpg"
     ],
@@ -342929,7 +342929,7 @@
     "harrisonChapter": 176,
     "explanationParts": [
       {
-        "text": "**The answer is E.** *(Chap. 176)* This patient has a case of bubonic plague. Prairie dogs and other small mammals serve as a reservoir. After an incubation period of 2–6 days, the onset of bubonic plague is sudden and is characterized by fever (>38°C), malaise, myalgia, dizziness, and increasing pain due to progressive lymphadenitis in the regional lymph nodes near the fleabite or other inoculation site. Lymphadenitis manifests as a tense, tender swelling (bubo) that, when palpated, has a boggy consistency with an underlying hard core. Generally, there is one painful and erythematous bubo with surrounding peri-ganglionic edema. The bubo is most commonly inguinal but can also be crural, axillary, cervical, or submaxillary, depending on the site of the bite. There is often an eschar at the site of the fleabite or inoculation. *Yersinia* species are gram-negative coccobacilli (short rods with rounded ends) 1–3 μm in length and 0.5–0.8 μm in diameter. *Y. pestis* in particular appears bipolar (with a “closed safety pin” appearance) as shown in the Gram stain. The appropriate specimens for diagnosis of bubonic, pneumonic, and septicemic plague are bubo aspirate, bronchoalveolar lavage fluid or sputum, and blood, respectively. *Clostridium* and staphylococcal species are gram positive and lack the bipolar staining pattern. *Pseudomonas*, a gram-negative rod, may cause skin infections, most strikingly pyoderma gangrenosum, although this is clinically characterized by a green, foul-smelling erosion with purulent drainage as opposed to eschar and bubo formation. The filamentous fungus *Rhizopus arrhizus* is one of the most common causes of mucormycosis.\n"
+        "text": "**This patient has a case of bubonic plague.** Prairie dogs and other small mammals serve as a reservoir. After an incubation period of 2–6 days, the onset of bubonic plague is sudden and is characterized by fever (>38°C), malaise, myalgia, dizziness, and increasing pain due to progressive lymphadenitis in the regional lymph nodes near the fleabite or other inoculation site. Lymphadenitis manifests as a tense, tender swelling (bubo) that, when palpated, has a boggy consistency with an underlying hard core. Generally, there is one painful and erythematous bubo with surrounding peri-ganglionic edema. The bubo is most commonly inguinal but can also be crural, axillary, cervical, or submaxillary, depending on the site of the bite. There is often an eschar at the site of the fleabite or inoculation. *Yersinia* species are gram-negative coccobacilli (short rods with rounded ends) 1–3 μm in length and 0.5–0.8 μm in diameter. *Y. pestis* in particular appears bipolar (with a “closed safety pin” appearance) as shown in the Gram stain. The appropriate specimens for diagnosis of bubonic, pneumonic, and septicemic plague are bubo aspirate, bronchoalveolar lavage fluid or sputum, and blood, respectively. *Clostridium* and staphylococcal species are gram positive and lack the bipolar staining pattern. *Pseudomonas*, a gram-negative rod, may cause skin infections, most strikingly pyoderma gangrenosum, although this is clinically characterized by a green, foul-smelling erosion with purulent drainage as opposed to eschar and bubo formation. The filamentous fungus *Rhizopus arrhizus* is one of the most common causes of mucormycosis.\n"
       },
       {
         "options": [
