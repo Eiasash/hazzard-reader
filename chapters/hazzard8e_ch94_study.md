@@ -219,7 +219,7 @@ yes: Treat iron, nutritional, renal, inflammatory, thyroid, or liver cause (p. 1
 no: Tier 2 labs: EPO, copper, zinc, CRP, LDH, haptoglobin, serum electrophoresis; mandatory bone marrow biopsy if MDS or leukemia suspected (p. 1480)
 ```
 
-> **Current practice (not the book):** Diagnose iron deficiency at ferritin <30 ng/mL, or at ferritin <100 ng/mL with TSAT <20% in inflammation or chronic disease. Investigate further, including endoscopy, when anemia fails to respond to iron or falls quickly — Israeli Medical Association (IMA) iron-deficiency guideline, 2025.
+> **Current practice (not the book):** Diagnose iron deficiency at ferritin <30 ng/mL, or at ferritin <100 ng/mL with TSAT <20% in inflammation or chronic disease (Israeli Medical Association [IMA] iron-deficiency guideline). In a man or a postmenopausal woman, trace the cause of new iron deficiency up front with imaging and gastrointestinal endoscopy to rule out malignancy or other serious bleeding (Harrison 22e, p. 765). Investigate further, including endoscopy, when anemia fails to respond to iron or falls quickly (IMA). In pernicious anemia, large daily oral cyanocobalamin doses (1000–2000 µg) may be used for replacement and maintenance, though Harrison's author prefers injections to start, especially with severe anemia or neuropathy (Harrison 22e, p. 789) — IMA iron-deficiency guideline, 2025; Harrison 22e, 2025.
 
 ### Management
 
@@ -256,7 +256,7 @@ AABB transfusion cutoff in general population | 7 | p. 1480
 
 > **Current practice (not the book):** AABB 2023 recommends <7 g/dL generally. Clinicians may choose <7.5 g/dL for cardiac surgery and <8 g/dL for orthopedic surgery or preexisting CVD. AABB 2025 conditionally suggests <10 g/dL in acute myocardial infarction (AMI) — Carson et al., JAMA, 2023; Pagano et al., Ann Intern Med, 2025.
 
-<p class="section-sources">Sources: <a href="?chapter=94#p1474">Hazzard p. 1474</a>, <a href="?chapter=94#p1479">1479</a>–<a href="?chapter=94#p1480">1480</a>; Harrison 22e pp. 450, 807; Halm et al. 2004; KDIGO 2026; IMA 2025</p>
+<p class="section-sources">Sources: <a href="?chapter=94#p1474">Hazzard p. 1474</a>, <a href="?chapter=94#p1479">1479</a>–<a href="?chapter=94#p1480">1480</a>; Harrison 22e pp. 450, 765, 789, 807; Halm et al. 2004; KDIGO 2026; IMA 2025</p>
 
 ## Book quirks
 
@@ -271,7 +271,7 @@ AABB transfusion cutoff in general population | 7 | p. 1480
 | Estimated glomerular filtration rate (eGFR) <30 mL/min/1.73 m² | Renal erythropoietin (EPO)-deficiency anemia almost always present (Harrison 22e) | 2024 |
 | Ferritin <100 ng/mL with transferrin saturation (TSAT) <40%, or 100–<300 with TSAT <25% | Kidney Disease: Improving Global Outcomes (KDIGO) 2026: start iron in nondialysis chronic kidney disease (CKD) | 2022 |
 | Hemoglobin (Hb) <13 g/dL (men); <12 g/dL (women) | World Health Organization (WHO) anemia cutoff, unchanged by healthy aging | — |
-| Ferritin <30 ng/mL | Iron deficiency (Israeli Medical Association, IMA, 2025); <100 with TSAT <20% in inflammation | 2020 |
+| Ferritin <30 ng/mL | Iron deficiency (Israeli Medical Association, IMA, 2025); <100 with TSAT <20% in inflammation; in men and postmenopausal women, endoscopy up front to find the cause (Harrison 22e) | 2020 |
 | 30–80 mg/day | Elemental oral iron (IMA); hepcidin stays up for 24 h, so salts every other day | — |
 | Hb <7 g/dL; <8 g/dL | Transfusion threshold in Hazzard (Association for the Advancement of Blood & Biotherapies, AABB): general; end-organ ischemia | — |
 | 34%–44% | Older-adult anemia classified as unexplained anemia of the elderly (UAE) | — |
@@ -392,7 +392,7 @@ Avoid intravenous iron <strong>during active infection</strong>, as exogenous ir
 
 <details class="study-self-check" data-check-key="94s:recall-15"><summary>What serum ferritin thresholds diagnose iron deficiency in uncomplicated older adults versus inflammatory states, heart failure, or CKD?</summary>
 
-<strong>Ferritin <30 ng/mL</strong> diagnoses uncomplicated deficiency; chronic inflammation, heart failure, or CKD uses <100 ng/mL with TSAT <20% (Israeli Medical Association guideline, 2025; not in Hazzard). Hazzard lists ferritin in the first-tier anemia work-up but gives no cut-off (<a href="?chapter=94#p1480">p. 1480</a>).
+<strong>Ferritin <30 ng/mL</strong> diagnoses uncomplicated deficiency; chronic inflammation, heart failure, or CKD uses <100 ng/mL with TSAT <20% (Israeli Medical Association guideline, 2025). Hazzard lists ferritin in the first-tier anemia work-up but gives no cut-off (<a href="?chapter=94#p1480">p. 1480</a>).
 
 </details>
 

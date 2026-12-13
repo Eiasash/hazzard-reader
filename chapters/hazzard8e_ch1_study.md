@@ -316,15 +316,15 @@ Several past-exam questions filed under Chapter 1 come from organ-system chapter
 | Water and salt | Baseline and hyperosmolar antidiuretic hormone (ADH, arginine vasopressin) rise, but renal ADH responsiveness and concentrating ability drop; renin, aldosterone, and thirst fall, promoting salt wasting, dehydration, and hypernatremia. |
 | Drug handling | Absorption is largely unchanged; higher body fat raises lipid-soluble drug (e.g. benzodiazepine) volume of distribution; hepatic phase I metabolism (not phase II) and renal clearance decline. |
 | Heart and vessels | Left ventricular mass is unchanged, cavity shrinks with sigmoid septum, left atrium dilates, valves calcify, coronary arteries dilate/calcify, and ~75% of sinoatrial pacemaker cells are lost; 90% of healthy 80-year-olds have mild central valvular regurgitation; electrocardiogram (ECG) PR, QRS, and QT lengthen with left axis deviation; arterial stiffness widens pulse pressure; atherosclerosis is disease, whereas Mönckeberg medial calcification probably reflects aging. |
-| Cognition and social life | Vocabulary, comprehension, and syntax stay preserved while spontaneous word finding and verbal fluency decline; social networks shrink but keep close partners; older adults can still revise a first impression when given contradictory information (exam explanation citing Hess and Pullen, 1994). |
+| Cognition and social life | Vocabulary, comprehension, and syntax stay preserved while spontaneous word finding and verbal fluency decline; social networks shrink but keep close partners; older adults tend to revise initial social judgments less readily, though one study found no age difference (Hess and Pullen, Psychol Aging, 1994). |
 | Brain protection | Physical exercise (preserving brain volume and neurogenesis), intellectual activity, a modestly lower-calorie diet rich in fruit and vegetables, and treating hypertension, diabetes, and hypercholesterolemia protect the aging brain. |
 | Immunity | Basal interleukin-6 (IL-6) and tumor necrosis factor-α (TNF-α) rise; neutrophil chemotaxis and phagocytosis fall; naïve T cells decline while memory-phenotype T cells expand proportionally. |
 | Lung | Loss of elastic recoil causes air trapping, raising residual volume (RV) and functional residual capacity (FRC); total lung capacity (TLC) stays unchanged or falls slightly; diffusing capacity for carbon monoxide (DLCO) declines. |
 | Kidney | About 30% of older adults have no decline in glomerular filtration rate (GFR); most lose ~10% per decade after age 40; afferent and efferent arteriolar resistance both rise; proteinuria is always pathologic. |
 | Pancreas | Fat, fibrosis, and lower weight appear after age 70; bicarbonate output falls after age 40; maximal secretin–cholecystokinin (CCK) output rises until age 50 then falls; duct widens slightly; overt exocrine insufficiency is rare without disease. |
-| Skin | Estrogen loss may remove about 30% of skin collagen in the first 5 years after menopause (exam explanation citing Medicine Today 2024, not Hazzard); dry, cracked, itchy leg skin (asteatotic eczema) responds to moisturizers and avoiding irritants. |
+| Skin | Estrogen loss may remove about 30% of skin collagen in the first 5 years after menopause (Medicine Today, 2024); dry, cracked, itchy leg skin (asteatotic eczema) responds to moisturizers and avoiding irritants. |
 
-<p class="section-sources">Sources: Hazzard 8e, pp. 50–51, 56, 68, 302, 513, 586, 666, 848 (Table 56-4), 855, 1116, 1120–1121, 1131, 1237–1238 (Table 81-1), 1267–1269, 1270, 1296, 1300, 1338, 1348 (Table 86-7), 1530, 1533.</p>
+<p class="section-sources">Sources: Hazzard 8e, pp. 50–51, 56, 68, 302, 513, 586, 666, 848 (Table 56-4), 855, 1116, 1120–1121, 1131, 1237–1238 (Table 81-1), 1267–1269, 1270, 1296, 1300, 1338, 1348 (Table 86-7), 1530, 1533; Hess and Pullen, Psychol Aging, 1994; Medicine Today, 2024.</p>
 
 ## Book quirks
 
@@ -335,7 +335,7 @@ Several past-exam questions filed under Chapter 1 come from organ-system chapter
 
 | Number | What it means | Asked? |
 |---|---|---|
-| 15%–20% | Human lifespan variation explained by genetics | — |
+| 15%–20% | Human lifespan variation explained by genetics (of the candidate loci FOXO3A, APOE and SIRT3, only APOE replicates in genome-wide screens) | — |
 | ~50–60 years | Delay of major late-life diseases by evolved human genome alleles | — |
 | 5–10 years | Possible follow-up for agents active in already-old adults (disease/marker endpoints; lifespan trials take decades) | — |
 | ~10-fold | Larger life-expectancy gain from rodent-scale aging delay than from eliminating cancer or myocardial infarction (model at age 50) | — |

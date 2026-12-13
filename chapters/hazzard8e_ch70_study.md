@@ -12,7 +12,17 @@ Palliative care improves **quality of life (QOL)** in serious illness by relievi
 
 ### Aging trajectories and clinical epidemiology
 
-Most older adults live with **at least one chronic condition**, and many with two or more. A substantial share of community-dwelling older adults are frail or prefrail. Frailty prevalence rises steeply with age. In Israel, only about 11 of the 20.2 (men) or 23.0 (women) years of life expected at 65 are healthy years (Central Bureau of Statistics [CBS] press release 344/2026, data 2025). Both geriatrics and palliative care target the sickest 5% at highest risk.
+Across older populations, **80%** have at least one chronic condition, and 50% have at least two. Among community-dwelling older adults, roughly 15% are frail and 45% are prefrail. Frailty prevalence rises steeply with age. In Israel, a man of 65 can expect 20.2 more years, about 11.7 of them healthy, and a woman of 65 can expect 23.0 more years, about 11.0 of them healthy (Central Bureau of Statistics [CBS] press release 344/2026, data 2025). Both geriatrics and palliative care target the sickest 5% at highest risk.
+
+```chart
+type: bar
+title: Older-adult morbidity and frailty prevalence (%)
+At least one chronic condition | 80% | p. 1078
+At least two chronic conditions | 50% | p. 1078
+Community-dwelling prefrail | 45% | p. 1078
+Community-dwelling frail (approximately) | 15% | p. 1078
+Highest-risk sickest target group | 5% | p. 1079
+```
 
 Unlike younger patients with one sudden illness, frail older adults face prolonged, fluctuating functional and cognitive decline. Acute exacerbations punctuate this course and drive nonlinear transitions across home, hospital, rehabilitation, and nursing facilities. Five longitudinal pillars support these trajectories:
 
@@ -77,7 +87,7 @@ Upstream integration targets three hospital interfaces. Each setting pairs early
 
 ### Inpatient palliative care consultation triggers
 
-For inpatients with **life-threatening or life-limiting illness**, primary teams apply the two-stage screen in Figure 70-3. Difficult-to-control physical or psychological symptoms are a trigger on any day. The 2024 exam keyed pain needing opioids and also accepted delirium and a same-problem readmission a month earlier.
+For inpatients with **life-threatening or life-limiting illness**, primary teams apply the two-stage screen in Figure 70-3. Difficult-to-control physical or psychological symptoms are a trigger on any day. Pain that needs opioids and delirium are examples, and on admission day a readmission for the same problem within recent months is a trigger too.
 
 **Palliative care consultation triggers by hospital day**
 
@@ -91,8 +101,6 @@ For inpatients with **life-threatening or life-limiting illness**, primary teams
 
 - **Entry and threshold:** the screen applies only to inpatients with a life-threatening or life-limiting illness; any one box on the day it applies prompts a consultation request. (p. 1082)
 - **Which day:** the surprise question and difficult-to-control symptoms count every day; repeat same-reason admission, a complex home or transition, and failure to thrive are judged on admission; an ICU stay over 7 days, goals or resuscitation questions, and help with prognosis apply on later days. (p. 1082)
-
-> **Current practice (not the book):** The original Center to Advance Palliative Care (CAPC) consensus criteria use an inclusive cutoff: the ICU length-of-stay trigger is **7 days or more (≥7 days)** — Weissman and Meier, J Palliat Med, 2011 (unread on this PC).
 
 **Chronological age alone is never a consultation trigger.** A trigger does not imply imminent death or require stopping disease-directed therapy. It flags unmet palliative needs while the team treats reversible illness and prepares clear outpatient handovers.
 
@@ -147,7 +155,7 @@ Access to outpatient clinics remains limited. Four operational barriers restrict
 - Palliative staffing shortages
 - Reliance on clinician referrals
 
-> **Current practice (not the book):** 2024 American Society of Clinical Oncology (ASCO) guidelines extend early referral to hematologic cancers, phase I trials, and caregivers. Noncancer trials show fewer emergency visits (20% vs 24%) and hospitalizations (38% vs 42%) — Sanders et al., ASCO guideline, 2024; Quinn et al., JAMA, 2020 (both unread on this PC).
+> **Current practice (not the book):** Palliative care is not only for cancer. In noncancer serious illness, palliative care trials show fewer emergency visits (20% vs 24%) and hospitalizations (38% vs 42%) — Quinn et al., JAMA, 2020.
 
 <p class="section-sources">Sources: <a href="?chapter=70#p1082">Hazzard p. 1082–1084</a>; Kluger et al. <em>JAMA Neurol</em> 2020; CBS press release 344/2026.</p>
 
@@ -215,7 +223,7 @@ Several systemic barriers impede palliative delivery in nursing homes. Four fact
 
 Hospice delivers holistic physical, emotional, spiritual, and planning care for life-limiting illness. In Israel, the health funds must provide it within the health basket, including a dedicated home palliative service available **24 hours a day**, for advanced incurable cancer and noncancer illness (Ministry of Health circular 30/2009). Services vary; larger hospice organizations can offer 24-hour physician staffing, ethics committees, and standardized symptom assessment.
 
-Treating palliative care and hospice as identical blocks upstream palliation and delays referral until death nears. As a result, **hospice stays are often short**. Many patients enroll only in their last weeks, and a sizeable share die within the first week. Basing access on vulnerability rather than rigid survival cutoffs, alongside disease-modifying care, may allow longer holistic support.
+Treating palliative care and hospice as identical blocks upstream palliation and delays referral until death nears. Hazzard reports a **median hospice stay of 18 days**. Over half enroll for 30 days or less, and 28% die within the first 7 days. Basing access on vulnerability rather than rigid survival cutoffs, alongside disease-modifying care, may allow longer holistic support.
 
 ### Israeli Dying Patient Law (2005)
 
@@ -247,8 +255,14 @@ In Israel, end-of-life decisions follow the **Dying Patient Law (2005)**. The la
 | >7 days | Intensive care unit (ICU) stay triggering a later-day consult (Center to Advance Palliative Care criteria: ≥7 days) | — |
 | ~40% | Two-year mortality in completely homebound older adults | — |
 | ~5% | Sickest older adults targeted by palliative and geriatric care | — |
+| 80%; 50% | Older adults with at least one; at least two chronic conditions | — |
+| ~15%; 45% | Community-dwelling older adults who are frail; prefrail | — |
+| 18 days | Median hospice stay in Hazzard (over half enrolled 30 days or less; 28% die within 7 days) | — |
+| ≤6 months | Dying patient under the Israeli Dying Patient Law (life expectancy despite treatment) | — |
+| ≤2 weeks | Final-stage patient under the same law (several vital systems failing) | — |
+| 5 years | Validity of advance directives and proxy appointment, renewable | — |
 
-<p class="section-sources">Sources: <a href="?chapter=70#p1077">Hazzard pp. 1077–1086</a></p>
+<p class="section-sources">Sources: <a href="?chapter=70#p1077">Hazzard pp. 1077–1086</a>; Dying Patient Act 2005 (sections 8, 34, 39)</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;q=mcq-a4591cf08e389264496b6571">Asked 1x · 2024</a></p>
 
 ## Israeli context

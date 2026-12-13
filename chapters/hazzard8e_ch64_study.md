@@ -93,7 +93,7 @@ Examination screens for LBD, parkinsonism, and language deficits. Clinicians als
 
 Every patient needs neuropsychological testing of memory, attention, language, and visuospatial function. Routine laboratory tests and brain magnetic resonance imaging (MRI) are also standard.
 
-Amyloid or tau PET may be considered to confirm tau deposition. Cerebrospinal fluid (CSF) assays for amyloid and tau serve the same role. However, none of these tools can resolve perivascular neuronal tau at a cortical sulcal depth.
+Amyloid or tau PET may be considered to evaluate differential diagnoses. Cerebrospinal fluid (CSF) assays for amyloid and tau serve the same role. However, none of these tools can resolve perivascular neuronal tau at a cortical sulcal depth.
 
 **Workflow — evaluating a living patient with suspected CTE or remote TBI (p. 997, p. 1000)**
 
@@ -271,6 +271,7 @@ Post-traumatic seizure disorder develops in about **17%** of patients with brain
 
 - Hazzard prints the shorter loss-of-consciousness category in Crane et al. as '< 1 hour' rather than '≤ 1 hour' as defined in the original study (p. 999).
 - Hazzard's chapter summary misprints the four chronic traumatic encephalopathy stages as 'I–VI' instead of I–IV as described, tabulated, and illustrated in the text (p. 1005).
+- Hazzard says amyloid and tau PET scans "could be considered to confirm tau deposition", although amyloid PET images amyloid, not tau; the same paragraph frames the living work-up as excluding other diseases (p. 1000).
 
 ## Key numbers
 

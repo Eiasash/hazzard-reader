@@ -28,7 +28,7 @@ Still, the authors advise against using screening tools to diagnose fibromyalgia
 
 ### American College of Rheumatology 1990
 
-The American College of Rheumatology (ACR) 1990 criteria separate fibromyalgia from other rheumatic diseases with widespread pain. Diagnosis requires widespread pain on examination for at least **3 months** (<a href="?chapter=103#book-table-103-1">Table 103-1</a>). It also requires tenderness at 11 or more of 18 tender points without another cause. In the 1990 validation study (Wolfe 1990), sensitivity was 88.4% and specificity was 81.1%; Hazzard p. 1644 prints these reversed.
+The American College of Rheumatology (ACR) 1990 criteria separate fibromyalgia from other rheumatic diseases with widespread pain. Diagnosis requires widespread pain on examination for at least **3 months** (<a href="?chapter=103#book-table-103-1">Table 103-1</a>). It also requires tenderness at 11 or more of 18 tender points without another cause. In the 1990 validation study (Wolfe 1990), sensitivity was 88.4% and specificity was 81.1%.
 
 ### The 2010 criteria and the 2011 self-report survey
 
@@ -230,7 +230,7 @@ Favoring an SNRI over a TCA reflects tolerability, not a mandate to medicate eve
 
 Selective serotonin reuptake inhibitors (SSRIs) may be less effective than SNRIs for chronic pain. Some clinicians still find them better for depression and better tolerated than TCAs. <a href="?chapter=103#book-table-103-6">Table 103-6</a> lists fluoxetine 20–80 mg daily and citalopram **20–40 mg** daily.
 
-> Current practice (not the book): The Israeli citalopram label limits dosing to **20 mg/day over age 65** due to QT prolongation risk. SSRIs and SNRIs can also cause hyponatremia, especially after dose changes.
+> Current practice (not the book): The Israeli citalopram label limits dosing to **20 mg/day over age 65** due to QT prolongation risk, as in the European restriction (Medicines and Healthcare products Regulatory Agency [MHRA] Drug Safety Update, 2011). SSRIs and SNRIs can also cause hyponatremia, especially after dose changes.
 
 ### Gabapentinoids
 
@@ -414,14 +414,14 @@ Conversely, if widespread pain settles while one movement stays restricted, retu
 | ≥30% | Target pain reduction alongside improved function on the 20-item Fibromyalgia Impact Questionnaire (FIQ); same target in myofascial pain | — |
 | 20 min, 2–3×/wk | Aerobic exercise regimen; exercise is the only "strong for" therapy (European League Against Rheumatism, EULAR) | — |
 | ≥3 mo | Minimum widespread pain duration required across diagnostic criteria | — |
-| ≥11/18 | American College of Rheumatology (ACR) 1990 tender-point cutoff (sensitivity 88.4%, specificity 81.1% per Wolfe 1990; p. 1644 prints them reversed) | — |
+| ≥11/18 | American College of Rheumatology (ACR) 1990 tender-point cutoff (sensitivity 88.4%, specificity 81.1%; Wolfe 1990) | — |
 | WPI ≥7 + SS ≥5 | Widespread pain index (WPI) with symptom severity (SS) score, 2011 and 2016; or WPI 3–6 + SS ≥9 (2016: 4–6); 2016 adds ≥4/5 regions | — |
 | Total ≥13 | 2010/2011 WPI+SS cutoff (96.6% sensitivity, 91.8% specificity) | — |
 | ≥6/9 regions | ACTTION-APS Pain Taxonomy (AAPT) 2019 pain-site cutoff plus moderate-to-severe sleep/fatigue | — |
 | ≥30 mg/day | High-dose prednisone equivalent linked to toxic steroid myopathy (exclude) | — |
 | 20–60 mg/day | Duloxetine: authors start 20 mg and reach 60 mg over weeks; avoid at creatinine clearance (CrCl) <30 mL/min | — |
 | 75–100 mg/day | Venlafaxine dose (reduce 25%–50% at CrCl 30–89 mL/min) | — |
-| ≤20 mg/day | Citalopram cap in older adults (QT risk; not the book) | — |
+| ≤20 mg/day | Maximum citalopram dose over age 65 (QT prolongation) | — |
 | 150–300 mg/day | Pregabalin target (max 450 mg/day; reduce at CrCl <60 mL/min) | — |
 | 100–600 mg/day | Gabapentin dose (max 1800 mg/day; reduce at CrCl <60 mL/min) | — |
 | 50–100 mg every 6 h | Tramadol immediate-release as needed; max 300 mg/day over 75 yr; every 12 h, max 200 mg/day, at CrCl <30 mL/min | — |

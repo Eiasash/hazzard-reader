@@ -1958,7 +1958,7 @@
             ]
           }
         ],
-        "source": "Hazzard 8e, Chapter 11, Table 11-1 and Figure 11-1, p158, 160–162; USPSTF breast cancer screening, 2024",
+        "source": "Hazzard 8e, Chapter 11, Table 11-1 and Figure 11-1, p158, 160–162",
         "tested": [
           {
             "sitting": "2024-Sep",
@@ -1987,7 +1987,7 @@
             ]
           }
         ],
-        "source": "Hazzard 8e, Chapter 11, Table 11-1, p161–163; USPSTF colorectal cancer screening, 2021; COLONPREV, 2025",
+        "source": "Hazzard 8e, Chapter 11, Table 11-1, p161–163; COLONPREV, 2025",
         "tested": [
           {
             "sitting": "2022-Jun",
@@ -2040,7 +2040,7 @@
             ]
           }
         ],
-        "source": "Hazzard 8e, Chapter 11, Table 11-1, p162–164; USPSTF cervical 2018, lung 2021 and prostate 2018; ACS lung 2023; AUA/SUO 2023",
+        "source": "Hazzard 8e, Chapter 11, Table 11-1, p162–164",
         "revisionGroup": "Cancer screening: cervix, lung, prostate"
       },
       {
@@ -2057,7 +2057,7 @@
             ]
           }
         ],
-        "source": "Hazzard 8e, Chapter 11, Table 11-2, p157, 164–165; p1142; Chen 2022; Yourman 2021; USPSTF statins, 2022",
+        "source": "Hazzard 8e, Chapter 11, Table 11-2, p157, 164–165; p1142; Chen 2022; Yourman 2021",
         "tested": [
           {
             "sitting": "2022-Jun",
@@ -2081,7 +2081,7 @@
             ]
           }
         ],
-        "source": "Hazzard 8e, Chapter 11, p165; p61, 232, 1256, 1690; ACIP (Tomczyk 2014; Kobayashi 2022, 2025); CDC pneumococcal recommendations, 2026; Harrison 22e, pp1118, 1195",
+        "source": "Hazzard 8e, Chapter 11, p165; p61, 232, 1256, 1690; Israeli Ministry of Health pneumococcal vaccines guide 330, 2025; Harrison 22e, pp1002, 1005, 1118, 1195",
         "tested": [
           {
             "sitting": "2023-Jun",
@@ -2115,7 +2115,7 @@
             ]
           }
         ],
-        "source": "Hazzard 8e, Chapter 11, p165; p60, 1725–1729, 1737; ACIP (Dooling 2018; Anderson 2022); CDC influenza 2026–27, pertussis 2025, shingles 2024 and RSV 2026; Harrison 22e, pp1004–1005, 3617",
+        "source": "Hazzard 8e, Chapter 11, p165; p60, 1725–1729, 1737; Israeli Ministry of Health older-adult vaccine and shingles pages, 2024; Harrison 22e, pp1004–1005, 3617; Israeli Ministry of Health immunization guides: RSV vaccines (380) and influenza vaccines (360), August 2026",
         "tested": [
           {
             "sitting": "2020",
@@ -2139,7 +2139,7 @@
             "title": "",
             "items": [
               "Food: track weight and use Mini Nutritional Assessment or Malnutrition Screening Tool, not albumin; encourage Mediterranean diet and avoid unnecessary diet restrictions.",
-              "Feet: by 75, 1 in 3 men and 1 in 2 women are inactive; aim for 30 moderate minutes on 5 or more days weekly.",
+              "Feet: by 75, 1 in 3 men and 1 in 2 women are inactive; aim for 30 moderate minutes on 5 days a week, with flexibility, stretching and balance work alongside strength and endurance training.",
               "Friends and Feelings: social ties act behaviorally, psychologically, and physiologically; screen depression (older than 55: 2% major, 14% symptoms) with Patient Health Questionnaire."
             ]
           }
@@ -15301,7 +15301,7 @@
             "title": "",
             "items": [
               "Screen inpatients with life-threatening or life-limiting illness in two stages; age alone is not a trigger, and a trigger does not mean imminent death or stopping active treatment.",
-              "Every day, the Two S's: 'No' to the Surprise question, or difficult-to-control physical or psychological Symptoms; the 2024 exam keyed pain needing opioids and also accepted delirium.",
+              "Every day, the Two S's: 'No' to the Surprise question, or difficult-to-control physical or psychological Symptoms, such as pain needing opioids or delirium.",
               "Day 1 only: repeat same-reason admission, complex home or care transition, failure to thrive (functional decline, anorexia, weight loss). Later days only: long ICU stay, goals or resuscitation clarification, help with prognosis."
             ]
           }
@@ -19278,7 +19278,7 @@
             ]
           }
         ],
-        "source": "Hazzard 8e, p1340–1341 (hepatotropic viral disease table, p1341); Conners et al., HBV screening, 2023 (PMID 36893044); AGA HBV reactivation guideline, 2025 (PMID 39863345); HBV reactivation review, 2025 (PMC12651630); hepatitis C testing guidance, 2025; Harrison 22e, pp2678–2681",
+        "source": "Hazzard 8e, p1340–1341 (hepatotropic viral disease table, p1341); Conners et al., HBV screening, 2023 (PMID 36893044); Harrison 22e, pp2683–2684 (HBV reactivation); HBV reactivation review, 2025 (PMC12651630); hepatitis C testing guidance, 2025; Harrison 22e, pp2678–2681",
         "revisionGroup": "Liver aging and injury"
       },
       {
@@ -19329,7 +19329,7 @@
             ]
           }
         ],
-        "source": "Hazzard 8e, p1337, p1343–1344; BSG ascites guideline, 2021 (PMC7788190); AASLD malnutrition, frailty and sarcopenia guidance, 2021 (PMC9134787)",
+        "source": "Hazzard 8e, p1337, p1343–1344; BSG ascites guideline, 2021 (PMC7788190); ESPEN liver disease nutrition guideline, 2019 (PMC6686849)",
         "revisionGroup": "Chronic liver disease and cancer"
       },
       {
@@ -19428,7 +19428,7 @@
             ]
           }
         ],
-        "source": "Hazzard 8e, p1349–1350 (pancreatic cysts table and EUS-FNA figure, p1350); Harrison 22e, pp671–674; Owens et al., JAMA 2019 (PMID 31386141); CAPS consortium update, 2020 (PMC7295005)",
+        "source": "Hazzard 8e, p1349–1350 (pancreatic cysts table and EUS-FNA figure, p1350); Harrison 22e, pp671–674; CAPS consortium update, 2020 (PMC7295005)",
         "revisionGroup": "Pancreatic disease"
       }
     ],
