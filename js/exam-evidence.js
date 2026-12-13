@@ -87,7 +87,7 @@ window.HazzardEvidence = (() => {
   function openPage(page, view) {
     // The source history entry holds its own view, including Study/mock context.
     // A browser Back never writes an answer or changes a saved paper's identity.
-    history.replaceState({...history.state, mcqView: view}, '');
+    HazzardScreenResume.keep({mcqView: view});
     const href = pageURL(page);
     if (href) HazzardRouter.go(new URL(href, location.href));
   }
@@ -302,7 +302,7 @@ window.HazzardEvidence = (() => {
       const url=new URL(location.href);if(anchorId)url.hash=anchorId;
       const offset=group.getBoundingClientRect().top-scroller.getBoundingClientRect().top;
       const expanded=group.querySelector('button[aria-expanded="true"]')!==null||Boolean(group.closest('details[open]'));
-      history.replaceState({...history.state,hazzardReaderY:scroller.scrollTop,examReturn:{anchor:anchorId,offset,expanded}},'',url);
+      HazzardScreenResume.keep({hazzardReaderY:scroller.scrollTop,examReturn:{anchor:anchorId,offset,expanded}},url);
     });
   }
   const EXAM_LIST_TRAILING='.chapter-nav,.study-flashcards,[data-study-flashcards],.memory-aids,#memory-aids,[data-reader-metadata="memory-aids"],.study-cram,.endcap,script,template';

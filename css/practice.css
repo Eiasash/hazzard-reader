@@ -14,7 +14,6 @@
 .practice-due strong {font:600 var(--type-body)/1.3 var(--ui)}
 .practice-due [data-practice-due] {grid-column:1;font:400 var(--type-label)/1.25 var(--ui)}
 .practice-due > [aria-hidden] {grid-column:2;grid-row:1 / span 2;font-size:var(--type-title)}
-.stats-disclosure>summary{padding:.5em .1em;min-height:44px;align-content:center;color:var(--accent);cursor:pointer;font:600 var(--type-control)/1.4 var(--ui)}
 :where(.practice-directory,.mcq-page,.stats-page) h1,#flashcardView .flash-screen-title{font:600 var(--type-title)/1.13 var(--ui);letter-spacing:-.025em;color:var(--ink);margin:0 0 .6em}
 #mcqViewport .practice-directory {padding-block-start:.65em}
 .directory-search {display:block;width:100%;min-height:var(--row-min);padding:var(--row-pad-block) var(--row-pad-inline);color:var(--ink);background:var(--surface);border:1px solid var(--control);border-radius:8px;font:400 var(--type-control)/1.4 var(--ui)}
@@ -70,7 +69,6 @@ body #mcqViewport .today-reset button {
 .mcq-page:has([data-mcq="start"]) h2 {margin:1em 0 .4em;font:600 var(--type-control)/1.4 var(--ui)}
 #statsViewport .stats-page>.stats-section {margin:.75em 0;padding:.75em .85em;border:1px solid var(--rule);border-radius:8px;background:var(--surface)}
 .stats-page .stats-section>h2 {margin:0 0 .45em;font:600 var(--type-control)/1.4 var(--ui)}
-.stats-page .stats-disclosure {padding-block:.15em}
 #flashcardView #flashcardFront {font:600 var(--type-body)/1.45 var(--ui);margin:.2em 0 .8em}
 #flashcardView #flashcardCount {margin:.6em 0;color:var(--muted);font:400 var(--type-label)/1.45 var(--ui)}
 #flashcardView #flashcardAnswer {border-top:1px solid var(--rule);padding-top:.15em}
@@ -78,7 +76,7 @@ body #mcqViewport .today-reset button {
 @media(min-width:720px){.practice-directory,.stats-page,.sim-page {max-width:46rem;margin-inline:auto}}
 #mcqViewport .mcq-page.practice-directory h1,#mcqViewport .mcq-page h1,#statsViewport .stats-page h1,#flashcardView .flash-screen-title {
   font-family:var(--ui);letter-spacing:-.025em;
-}#mcqViewport .mcq-filters :is([data-length],[data-mock-status],[data-mock-timing])[aria-pressed=true]{color:var(--accent);background:var(--accent-soft);border-color:var(--accent)}
+}
 .mcq-page [data-mcq=start],.mcq-page [data-mcq=resume] {margin-top:16px}
 #flashcardView #flashcardAnswer[hidden]~.flashcard-actions {display:none}
 
@@ -92,21 +90,12 @@ body:has(#mcqViewport:not([hidden]) .review-session) #findToggle {display:none!i
 #statsViewport .stats-week-line h3 {grid-area:week;display:flex;align-items:baseline;flex-wrap:wrap;gap:.25em;margin:0;font:600 var(--type-body)/1.35 var(--ui)}
 .stats-week-line time {white-space:nowrap;overflow-wrap:normal;font-variant-numeric:tabular-nums}
 #statsViewport .stats-week-line p {grid-area:activity;margin:0;color:var(--muted);font:400 var(--type-label)/1.4 var(--ui)}
-#statsViewport .stats-week-line .stats-pill {grid-area:clean;align-self:center;justify-self:end;width:max-content;white-space:nowrap;font-size:var(--type-label)}
 #statsViewport .stats-weak-link {display:grid;grid-template-columns:minmax(0,1fr) auto;align-items:center;gap:var(--row-gap) .5em;padding-block:var(--row-pad-block);min-height:var(--row-min)}
-#statsViewport .stats-weak-link .stats-pill,#statsViewport .stats-sitting .stats-pill {font-size:var(--type-label);white-space:nowrap}
 #statsViewport [data-stats-sitting] {--sitting-icon:calc(2.65 * var(--type-body));--sitting-space:calc(.55 * var(--type-body));padding-block:var(--row-pad-block)}
-#statsViewport .stats-sitting {display:grid;grid-template-columns:var(--sitting-icon) minmax(0,1fr);column-gap:var(--sitting-space);min-height:var(--row-min)}
-#statsViewport .stats-sitting .stats-donut-small,#statsViewport .stats-sitting .stats-donut-small svg {width:var(--sitting-icon);max-width:100%}
-/* The sitting's title takes the row's width (a basic-track title no longer wraps beside its pill). */
-#statsViewport .stats-sitting>div {display:grid;grid-template-columns:minmax(0,1fr) auto;grid-template-areas:"sitting sitting" "progress clean";align-items:center;gap:var(--row-gap) .45em}
-#statsViewport .stats-sitting h3 {grid-area:sitting;margin:0;font:600 var(--type-body)/1.35 var(--ui)}
-#statsViewport .stats-sitting .meta {grid-area:progress;margin:0;font-size:var(--type-label)}
-#statsViewport .stats-sitting .stats-pill {grid-area:clean;justify-self:end}
 #statsViewport .stats-basic-line {margin:0;padding:0;padding-inline-start:calc(var(--sitting-icon) + var(--sitting-space))}
 #statsViewport .stats-basic-line a {min-height:var(--row-min);font-size:var(--type-label)}
 #statsViewport .stats-category>summary {display:grid;grid-template-columns:auto minmax(0,1fr) auto auto;align-items:center;gap:var(--row-gap) .45em;min-height:var(--row-min);padding-block:var(--row-pad-block)}
-#statsViewport .stats-category>summary>.stats-topic-count,#statsViewport .stats-category>summary>.stats-pill {grid-area:auto;font-size:var(--type-label);white-space:nowrap}
+#statsViewport .stats-category>summary>.stats-topic-count {grid-area:auto;font-size:var(--type-label);white-space:nowrap}
 
 /* Keep labels and values intact while leaving room for the surrounding text to wrap. */
 .stats-figure {white-space:nowrap;overflow-wrap:normal;font-variant-numeric:tabular-nums}
@@ -319,13 +308,6 @@ body #copy .tested-repeat {display:none}
 }
 .mcq-page:has([data-mcq="start"]) > h1.practice-sr-title + h2 {
   margin-top: 0;
-}
-.mcq-page:has([data-mcq="start"]) .mcq-filters {
-  gap: calc(5px * var(--fs, 1));
-}
-.mcq-page:has([data-mcq="start"]) .mcq-filters button {
-  min-height: 44px;
-  padding: calc(5px * var(--fs, 1)) calc(10px * var(--fs, 1));
 }
 .mcq-page:has([data-mcq="start"]) > p.meta{
   margin: calc(6px * var(--fs, 1)) 0;

@@ -14,7 +14,7 @@ window.HazzardQuestionSearch = (() => {
     screen.querySelector('.question-search-help').textContent=allowAll?'Searches stems, options and explanations.':'Current paper only · stems and options. No explanations or answer keys.';
     const indexed=new Map();
     let serial=0,restoring=false,timer,groups={};
-    function remember(){if(!restoring&&history.state?.hazzardQuestionSearch)history.replaceState({...history.state,hazzardQuestionSearch:{query:input.value,scope:scope.value,scroll:results.scrollTop,groups}},'');}
+    function remember(){if(!restoring&&history.state?.hazzardQuestionSearch)HazzardScreenResume.keep({hazzardQuestionSearch:{query:input.value,scope:scope.value,scroll:results.scrollTop,groups}});}
     async function render(scroll=0){
       clearTimeout(timer);
       const turn=++serial,query=HazzardSearchTerms.compile(input.value);let matches=[];results.replaceChildren();status.textContent=query.text?'Searching…':'Enter words to search.';
@@ -43,7 +43,7 @@ window.HazzardQuestionSearch = (() => {
         HazzardPracticeDirectory.renderGroups(results,matches,{state:groups,remember,renderRow:q=>HazzardPracticeDirectory.row({...q,q:formatSnippet(q.stem)},{
           grouped:true,note:q.note,answer:q.answer,saved:q.saved,open:()=>{
             remember();input.blur();
-            openQuestion(q.id,()=>{const next={...history.state,hazzardQuestionSearch:null};if(window.HazzardRouter?.commitUI)HazzardRouter.commitUI(location.href,next,false);else history.pushState(next,'');hide();},input.value.trim());
+            openQuestion(q.id,()=>{const next={...history.state,hazzardQuestionSearch:null};HazzardRouter.commitUI(location.href,next,false);hide();},input.value.trim());
           }
         })});
         requestAnimationFrame(()=>{if(turn===serial)results.scrollTop=scroll;});
@@ -63,7 +63,7 @@ window.HazzardQuestionSearch = (() => {
     results.addEventListener('scroll',remember,{passive:true});
     screen.addEventListener('keydown',event=>{if(event.key==='Escape'){event.preventDefault();close();}});
     addEventListener('popstate',restore);addEventListener('pageshow',restore);
-    return {restore,dispose(){clearTimeout(timer);serial++;removeEventListener('popstate',restore);removeEventListener('pageshow',restore);screen.remove();},open(){if(!screen.hidden){close();return;}const next={...history.state,hazzardQuestionSearch:{query:input.value,scope:scope.value,scroll:0}};if(window.HazzardRouter?.commitUI)HazzardRouter.commitUI(location.href,next,false);else history.pushState(next,'');restore();input.focus({preventScroll:true});}};
+    return {restore,dispose(){clearTimeout(timer);serial++;removeEventListener('popstate',restore);removeEventListener('pageshow',restore);screen.remove();},open(){if(!screen.hidden){close();return;}const next={...history.state,hazzardQuestionSearch:{query:input.value,scope:scope.value,scroll:0}};HazzardRouter.commitUI(location.href,next,false);restore();input.focus({preventScroll:true});}};
   }
   function land(host,query){
     const terms=[query.toLowerCase(),...query.toLowerCase().split(/\s+/)].filter(Boolean);

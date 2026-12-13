@@ -1,6 +1,6 @@
 /* Release status is transient UI only; it never writes notebook data. */
 (() => {
-  const VERSION = 'v681', RELEASED = '13.12.2026';
+  const VERSION = 'v682', RELEASED = '13.12.2026';
   window.HazzardRelease = Object.freeze({version:VERSION});
   function isSlowNet() {
     const conn = navigator.connection;
@@ -367,7 +367,7 @@
           render();
           return;
         }
-        if (fellBack) try { history.replaceState({...history.state, hazzardUpdateFallback: true}, ''); } catch {}
+        if (fellBack) try { HazzardScreenResume.keep({hazzardUpdateFallback: true}); } catch {}
         location.reload();
       } catch (error) {
         HazzardHealth.error('update activation',error);

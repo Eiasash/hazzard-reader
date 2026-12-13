@@ -87,8 +87,9 @@ window.HazzardPracticeDirectory = (() => {
   }
   // A row's tick, cross, saved mark or empty circle.
   function statusMark(q,{answer,saved,timed=false}){
-    // An answer from before the question was reworded counts as answered (its right or wrong is not shown again).
-    const status=timed&&answer?.selected!=null||answer?.olderVersion?['done','Answered']:answer?.checked?q.accepted.includes(answer.selected)?['done','Correct']:['missed','Missed']:saved?['bookmark','Saved']:['','Unanswered'];
+    // Answered by the one rule (HazzardMCQ.answered); one from before a rewording shows done without its right or wrong.
+    const status=timed&&answer?.selected!=null?['done','Answered']:!HazzardMCQ.answered(q,answer)?saved?['bookmark','Saved']:['','Unanswered']:
+      answer.checked?q.accepted.includes(answer.selected)?['done','Correct']:['missed','Missed']:['done','Answered'];
     const mark=element('span','directory-mark directory-'+(status[0]||'unanswered'));
     mark.title=status[1];
     if(status[0])mark.innerHTML=HazzardIcon(status[0]);
@@ -178,17 +179,6 @@ window.HazzardPracticeDirectory = (() => {
       sitting:params.get('examSitting')??params.get('year')??prior.sitting??prior.year??'',
       term:params.get('term')??prior.term??''
     };
-  }
-  // The questions with no recorded answer (HazzardMCQ.answered, the rule every count uses), in list order.
-  function unansweredOf(rows,answers){
-    return rows.filter(q=>!HazzardMCQ.answered(q,answers.get(q.id)));
-  }
-  // The one practice set every start builds (Start questions, a chapter's Questions tab, Asked links, Progress rows,
-  // the weak-topic mix, Weak spots): only the unanswered questions, or all of them for Redo these, in a fresh random
-  // order each start; size caps a drawn set. ids is empty when nothing is left unanswered.
-  function startSet(rows,answers,redo=false,size=0){
-    const open=redo?rows:unansweredOf(rows,answers),ids=HazzardMCQ.shuffle(open).map(q=>q.id);
-    return {ids:size>0?ids.slice(0,size):ids,open:redo?null:open.length};
   }
   function selected(rows,{kind='all',term='',sitting='',topics=[]},chapterMembers){
     if(topics.includes(NO_TOPICS))return [];
@@ -401,7 +391,7 @@ window.HazzardPracticeDirectory = (() => {
       const state={...selection,scroll:host.scrollTop};
       HazzardScreenResume.set(routeKey,state);
     }
-    // A row opens its question in list order; Start questions starts the filter's practice set (startSet).
+    // A row opens its question in list order; Start questions starts the filter's practice set (HazzardMCQ.pick 'set').
     function questionURL(q){
       const url=new URL(location.href);
       for(const key of ['browse','startPractice','set','redoSet'])url.searchParams.delete(key);
@@ -435,11 +425,11 @@ window.HazzardPracticeDirectory = (() => {
         if(batch.some(q=>q.q==null)){addStems(batch,await startStems());await fullStems(batch);}
       },renderRow:q=>row(q,{href:questionURL(q),answer:HazzardChanged.priorAnswer(q,answers.get(q.id)),saved:saved.questions[q.id]?.saved})});
     }
-    // The count line, Start questions and the row marks read the answers the set is built from (startSet); the view
+    // The count line, Start questions and the row marks read the answers the set is built from (HazzardMCQ.pick); the view
     // calls refresh whenever it re-reads them (an answer saved in another window, a return to the page).
     let shown=null;
     function count(){
-      const open=unansweredOf(shown,answers),number=n=>n.toLocaleString('en-US');
+      const open=HazzardMCQ.unanswered(shown,answers),number=n=>n.toLocaleString('en-US');
       if(shown.length){
         start.href=setURL(!open.length);
         start.textContent=open.length?'Start questions':'All answered · Redo these';
@@ -471,5 +461,5 @@ window.HazzardPracticeDirectory = (() => {
     remember.refresh=refresh;
     return remember;
   }
-  return {ordered,matches,selected,unansweredOf,startSet,mount,row,list,sourceToggle,restoreFilters,filterState,writeFilters,chapterMembership,topicOptions,renderGroups,addStems,fullStems,prepareSearch,chapterIds};
+  return {ordered,matches,selected,mount,row,list,sourceToggle,restoreFilters,filterState,writeFilters,chapterMembership,topicOptions,renderGroups,addStems,fullStems,prepareSearch,chapterIds};
 })();

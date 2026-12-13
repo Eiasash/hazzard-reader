@@ -86,7 +86,7 @@ window.HazzardStudyHome = (() => {
     meter('homeStudied',reading?.[1].read,reading?.[1].total);
     if(card.hidden&&completed.length){
       // The reading meters are ready without downloading the question catalog.
-      meter('homeAnswered',null,0);
+      meter('homeAnswered',null,0);meter('homePractice',null,0);
       card.querySelector('#homeCoverageLine').previousElementSibling.hidden=true;
       card.querySelector('.home-ring').hidden=true;
       card.setAttribute('aria-label',['Reading progress',...completed].join(', '));
@@ -122,8 +122,8 @@ window.HazzardStudyHome = (() => {
     pace.hidden=true;
     if (hasCatalog && changes.status === 'fulfilled' && stores.answers.ok && stores.bad.ok) {
       const model = HazzardStats.model({all:catalog.value, changes:changes.value}, stores);
-      const coverage=HazzardStats.officialCoverage(model);
-      answered=coverage.answered;total=coverage.total;
+      const counts=HazzardStats.progressCounts(model),coverage=counts.coverage;
+      answered=counts.past.answered;total=counts.past.total;
       const tried=model.questions.filter(q=>model.answered(q)).length;
       const firstActivity=Object.values(stores.log.value||{}).flat().reduce((first,event)=>Number.isFinite(event[0])?Math.min(first,event[0]*60000):first,Infinity);
       const earliest=Object.values(stores.answers.value||{}).reduce((first,a)=>a?.at>0?Math.min(first,a.at):first,firstActivity);
@@ -136,7 +136,7 @@ window.HazzardStudyHome = (() => {
         card.hidden=false;
         card.querySelector('#homeCoverageLine').previousElementSibling.hidden=false;
         card.querySelector('.home-ring').hidden=false;
-        meter('homeAnswered',answered,total);
+        meter('homeAnswered',answered,total);meter('homePractice',counts.practice.answered,counts.practice.total);
         const accuracyLabel=element('homeFirstTry');
         accuracyLabel.textContent=accuracy.enough?accuracy.percent+'%':'–';
         const caption=card.querySelector('.home-ring>span');
@@ -147,12 +147,12 @@ window.HazzardStudyHome = (() => {
           caption.append(count);
         }
         element('homeArc').setAttribute('stroke-dasharray',(accuracy.enough?accuracy.percent:0)+' 100');
-        card.setAttribute('aria-label',['Progress: '+answered+' of '+total.toLocaleString('en-GB')+' exam questions',
+        card.setAttribute('aria-label',['Progress: '+answered+' of '+total.toLocaleString('en-GB')+' exam questions',counts.practice.answered+' of '+counts.practice.total.toLocaleString('en-GB')+' practice questions',
           ...(accuracy.enough?[accuracy.percent+'% right first time']:[]),...completed].join(', '));
       }
     }
     if(!total){
-      meter('homeAnswered',null,0);
+      meter('homeAnswered',null,0);meter('homePractice',null,0);
       card.querySelector('#homeCoverageLine').previousElementSibling.hidden=true;
       card.querySelector('.home-ring').hidden=true;
       card.hidden=!completed.length;

@@ -18,7 +18,7 @@ Personal, phone-first study site for *Hazzard's Geriatric Medicine and Gerontolo
 
 The original 32 chapters were reviewed against the book (two-way text diff plus page images), every study page was read against the book twice, and every crop was compared full-size with its page.
 
-The remaining chapters are fast builds from the marked book, with rendered table/figure checks; they are not lane-reviewed.
+The remaining chapters are fast builds from the book, with rendered table/figure checks; they are not lane-reviewed.
 
 Conventions on the pages:
 - *[sic — the book's own …]* marks a book misprint that the book itself contradicts elsewhere (e.g. units).
@@ -31,4 +31,4 @@ Conventions on the pages:
 - `sw.js` installs the files listed in `asset-list.json` from content-addressed packs, verifies every file by hash and serves one complete release from the cache, online as well as offline. A new release activates on the reader's Update tap. It only ever deletes its own `hazzard-*` caches (the eiasash.github.io origin is shared with other apps). The cache version is bumped on every deploy.
 - `tools/`: `lane_diff.py` (chapter vs book text diff), `verify_study_pages.py` (every bolded study-page number vs its cited page), and the briefs used for the review and audit passes.
 
-Working notes for Claude: `CLAUDE.md`. Full build/review log: `HISTORY.md`.
+Working notes for Claude: `CLAUDE.md`.
