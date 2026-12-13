@@ -2,6 +2,13 @@
   "schema": 1,
   "releases": [
     {
+      "version": "v702",
+      "date": "2026-12-13",
+      "changes": [
+        "The explanations of the 38 official exam questions on major depression and frailty now follow the canonical layout: a bold key point, one block per choice headed by its exact text, a trap, a key note where the book differs from the key, and one reference line."
+      ]
+    },
+    {
       "version": "v700",
       "date": "2026-12-13",
       "changes": [
