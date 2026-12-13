@@ -71752,8 +71752,8 @@
       1
     ],
     "t": "Hazzard",
-    "explanation": "**Delirium found in the emergency department is a warning sign, not a side effect to wait out.** It carries a sevenfold risk of death at 6 months, and clinicians miss up to 70% to 85% of cases across settings, so a calm manner is no reassurance.\n\n**A. Discharge as planned.** Quiet delirium is still delirium. In the emergency department it carries a sevenfold increase in 6-month mortality, so treating the infection alone does not settle the plan.\n**B. Delirium as a high-risk marker.** Acute onset with a fluctuating course, inattention, disorganized thinking, and drowsiness meet the CAM algorithm. Delirium marks a patient at high risk of poor outcomes, so its causes are sought before she leaves.\n**C. Outpatient memory testing.** Dementia does not begin over 1 to 2 days. An acute change with a fluctuating course and inattention is delirium, which clinicians miss in up to 70% to 85% of patients.\n**D. Head CT first.** Delirium is thought to be a functional rather than a structural brain disorder, with generalized slowing on EEG; with an infection and no focal signs, brain imaging is not the first step.\n\nTrap: Sending her home because she is calm and her vital signs are stable tempts, but delirium found in the emergency department carries a sevenfold risk of death at 6 months, so it calls for a full search for causes first.\n\nReference · Hazzard 8e, pp. 879–880.",
-    "ref": "Hazzard 8e, pp. 879–880",
+    "explanation": "**Delirium found in the emergency department is a warning sign, not a side effect to wait out.** It carries a sevenfold risk of death at 6 months, and clinicians miss up to 70% to 85% of cases across settings, so a calm manner is no reassurance.\n\n**A. Discharge as planned.** Quiet delirium is still delirium. In the emergency department it carries a sevenfold increase in 6-month mortality, so treating the infection alone does not settle the plan.\n**B. Delirium as a high-risk marker.** Acute onset with a fluctuating course, inattention, disorganized thinking, and drowsiness meet the CAM algorithm. Delirium marks a patient at high risk of poor outcomes, so its causes are sought before she leaves.\n**C. Outpatient memory testing.** Dementia does not begin over 1 to 2 days. An acute change with a fluctuating course and inattention is delirium, which clinicians miss in up to 70% to 85% of patients.\n**D. Head CT first.** Delirium is thought to be a functional rather than a structural brain disorder, with generalized slowing on EEG; with an infection and no focal signs, brain imaging is not the first step.\n\nTrap: Sending her home because she is calm and her vital signs are stable tempts, but delirium found in the emergency department carries a sevenfold risk of death at 6 months, so it calls for a full search for causes first.\n\nReference · Hazzard 8e, pp. 879–880, 885.",
+    "ref": "Hazzard 8e, pp. 879–880, 885",
     "images": [],
     "topic": 5,
     "law": false,
@@ -71764,7 +71764,7 @@
       "release": "v683",
       "route": "fix78-harden",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 58",
-      "locator": "pp. 879-880",
+      "locator": "pp. 879-880, 885",
       "outcome": "VERIFIED",
       "changedAt": "2026-12-13T08:00:00+02:00"
     },
@@ -71823,7 +71823,7 @@
         ]
       },
       {
-        "text": "\nTrap: Sending her home because she is calm and her vital signs are stable tempts, but delirium found in the emergency department carries a sevenfold risk of death at 6 months, so it calls for a full search for causes first.\n\nReference · Hazzard 8e, pp. 879–880."
+        "text": "\nTrap: Sending her home because she is calm and her vital signs are stable tempts, but delirium found in the emergency department carries a sevenfold risk of death at 6 months, so it calls for a full search for causes first.\n\nReference · Hazzard 8e, pp. 879–880, 885."
       }
     ],
     "content_changed": true
