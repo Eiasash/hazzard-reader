@@ -118,7 +118,8 @@ def generate(root=ROOT):
         row = {k: v for k, v in q.items() if k in FIELDS}
         row['o'] = [None] * len(q['o'])
         if 'sourceChecked' in q:
-            row['sourceChecked'] = {k: v for k, v in q['sourceChecked'].items() if k == 'changedAt'}
+            row['sourceChecked'] = {k: v for k, v in q['sourceChecked'].items()
+                                    if k == 'changedAt' or (k == 'source' and not q.get('sourceLine'))}
         catalog.append(row)
     outputs = {'data/mcq/reader-chapters.json': reader_chapters, 'data/mcq/catalog.json': catalog, 'data/mcq/content-changes.json': [{'id': q['id'], 'label': 'Practice \u00b7 '+q['q'][:90], 'changedAt': q['sourceChecked']['changedAt'], 'release': q['sourceChecked']['release'], 'content_changed': True} for q in all_questions if q.get('content_changed')]}
     # Chapters search uses catalogue stems and these options; full-bank search uses search-text.json.

@@ -180,7 +180,7 @@ body.statistics-open #readerViewport #statsViewport{padding-top:48px}
 
 /* Compact bank filter controls and a single-line topic label. */
 .mcq-topic-label{flex-wrap:nowrap;min-width:0}
-.mcq-topic-text{display:block;min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.mcq-topic-text{display:block;min-width:0;overflow-wrap:anywhere}
 
 .mcq-explanation {block-size:auto;max-block-size:none;overflow:visible}
 
@@ -270,7 +270,6 @@ body.statistics-open #readerViewport #statsViewport{padding-top:48px}
 #mcqViewport .question-topline>button.quiet{flex:none;min-block-size:44px;padding:0 6px;border:0;background:none;color:var(--accent);font:600 var(--type-label)/1.2 var(--ui)}
 #mcqViewport .mcq-topic-label>.question-counter{flex:none;margin-inline-end:2px}
 #mcqViewport [data-review-later][aria-pressed=true] .ic{fill:currentColor}
-#mcqViewport.question-run .mcq-topic-label .mcq-topic-text{white-space:nowrap;text-overflow:ellipsis;overflow:hidden;display:block}
 
 /* Explanations read as one column. Only source and key-note text use the caption size. */
 #mcqViewport .mcq-question .mcq-explanation,
