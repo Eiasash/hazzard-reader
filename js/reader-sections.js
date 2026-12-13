@@ -349,14 +349,23 @@ window.HazzardSections = (() => {
     const handle=document.createElement('div');
     handle.className='panel-resizer';handle.tabIndex=0;handle.setAttribute('role','separator');
     handle.setAttribute('aria-orientation','vertical');handle.setAttribute('aria-label','Resize '+side+' panel');
+    const minimum=side==='sections'?224:180,maximum=()=>Math.round(innerWidth*.35);
     const initial=Number(panelPreference(side));
+    const describe=()=>{
+      const width=panel.offsetWidth;
+      if(!width)return;
+      handle.setAttribute('aria-valuemin',minimum);
+      handle.setAttribute('aria-valuemax',maximum());
+      handle.setAttribute('aria-valuenow',width);
+      handle.setAttribute('aria-valuetext',width+' pixels');
+    };
     const set=width=>{
-      width=Math.round(Math.max(180,Math.min(innerWidth*.35,width)));
+      width=Math.round(Math.max(minimum,Math.min(maximum(),width)));
       document.body.style.setProperty('--preferred-'+side,width+'px');
-      handle.setAttribute('aria-valuenow',width);return width;
+      return width;
     };
     if(initial)set(initial);
-    const sign=side==='sections'?-1:1;
+    const sign=side==='sections'?1:-1;
     let start=null;
     handle.onpointerdown=e=>{start={x:e.clientX,width:panel.offsetWidth};handle.setPointerCapture(e.pointerId);};
     handle.onpointermove=e=>{if(start)set(start.width+sign*(e.clientX-start.x));};
@@ -366,6 +375,9 @@ window.HazzardSections = (() => {
       e.preventDefault();setPanelPreference(side,set(panel.offsetWidth+sign*(e.key==='ArrowRight'?24:-24)));
     };
     panel.append(handle);
+    const observer=new ResizeObserver(describe);
+    observer.observe(panel);
+    return ()=>observer.disconnect();
   }
   let release=()=>{};
   function mount({copy, scroll, scrollFromReadingGutter, landOnHeading, title, questions}) {
@@ -539,7 +551,7 @@ window.HazzardSections = (() => {
         const head=document.createElement('header');head.append(label,hide);
         outline.append(head,links);
         outline.addEventListener('wheel',scrollFromReadingGutter,{passive:false});
-        addPanelHandle(outline,'sections');
+        disposers.push(addPanelHandle(outline,'sections'));
         hide.onclick=()=>{setPanelPreference('sectionsHidden',true);layout();};
          outlineSlot=document.createElement('div');outlineSlot.className='section-outline-slot';
          outlineSlot.append(outline);scroll.prepend(outlineSlot);

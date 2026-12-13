@@ -9,10 +9,10 @@
   body.with-section-outline #readerScroll {
     --column-start:max(var(--column-inset),calc(var(--reader-outline-width) + 8px));
   }
-  #readerScroll:has(>.companion-slot>#chapterCompanion:not([hidden])) {
+  #readerScroll[data-passage-space=panel] {
     --column-end:max(var(--column-inset),calc(var(--companion-width) + 8px));
   }
-  #readerScroll:has(>.companion-slot>#companionReopen:not([hidden])) {
+  #readerScroll[data-passage-space=button] {
     --column-end:max(var(--column-inset),calc(var(--passage-trigger-width) + 8px));
   }
   /* A sticky slot keeps the passage beside the text, on the same scroll surface. */

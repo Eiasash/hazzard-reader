@@ -74,7 +74,7 @@ paths.update({'css/reader-accessibility.css', 'css/reader-theme.css', 'css/reade
 paths.add('css/reader-fonts.css')
 paths.add('css/reader-navigation.css')
 paths.update(p.relative_to(ROOT).as_posix() for p in (ROOT/'fonts').iterdir() if p.is_file() and (p.suffix=='.woff2' or p.name.endswith('-OFL.txt')))
-paths.update({'app.webmanifest','icons/hazzard-192.png','icons/hazzard-512.png','data/highlight-aliases.json'})
+paths.update({'app.webmanifest','icons/hazzard-192.png','icons/hazzard-512.png'})
 # The picture guide (tools/build_guide.py): a static page and its screenshots.
 paths.update({'guide.html', 'js/standalone-display.js'})
 paths.update(path.relative_to(ROOT).as_posix() for path in (ROOT / 'guide').glob('*.webp'))
