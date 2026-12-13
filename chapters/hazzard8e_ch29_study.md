@@ -6,16 +6,17 @@ Surgical care in older adults requires looking beyond short-term operative survi
 
 ## Redefining surgical success in older adults
 
-Surgery is now routine for adults in their 80s, 90s, and beyond. Procedures range from ambulatory interventions to emergency abdominal surgery. Surgical risk varies widely by setting. Clinicians must match study estimates to the specific operation and patient cohort.
+Surgery is now not uncommon in adults in their 80s, 90s, and beyond. Procedures range from ambulatory interventions to emergency abdominal surgery. Surgical risk varies widely by setting. Clinicians must match study estimates to the specific operation and patient cohort.
 
 Older adults face substantial risks of prolonged hospitalization, complications, and functional decline after surgery. Many prioritize maintaining independence and quality of life (QOL) over longevity alone when weighing operative decisions.
 
 Traditional metrics include short hospital stay, low complication rates, and avoiding 30-day readmission. These metrics remain important, yet they miss patient-centered goals. A surgeon may focus on tumor resection and survival to discharge.
 
-By contrast, a patient values climbing stairs and living without assistance. **Functional recovery over a year or longer now defines surgical success across five domains:**
+By contrast, a patient values climbing stairs and living without assistance. **Functional recovery over a year or longer is now perhaps the most important measure of surgical success, across six domains:**
 
 - Physical
 - Cognitive
+- Psychological
 - Emotional
 - Social
 - Economic
@@ -62,7 +63,7 @@ Event rates rise with age and surgical intensity, with dehydration and delirium 
 
 High-risk geriatric surgery carries greater than 1% inpatient mortality in patients aged 65 years or older. One study evaluated over 500,000 patients undergoing these operations. Overall inpatient mortality was 4.6%, median postoperative stay was 5.4 days, and nursing-facility discharge reached 28.8%.
 
-**A higher hospital proportion of high-risk geriatric operations correlated with lower mortality and shorter stays.** This pattern reflects greater institutional geriatric expertise.
+**A higher hospital proportion of high-risk geriatric operations correlated with lower mortality and shorter stays.** This suggests that these centers may be better equipped to care for older adults having high-risk surgery.
 
 ### Geriatric-focused care systems
 
@@ -73,17 +74,9 @@ Older adults achieve better surgical outcomes within geriatric-focused health sy
 - Mentation
 - Mobility
 
-Separately, the American College of Surgeons (ACS) Geriatric Surgery Verification Program sets 32 surgical standards. These standards span five institutional domains:
-
-- Preoperative care
-- Postoperative care
-- Transitions
-- Facilities
-- Data surveillance
-
 ### Geriatric co-management and tailored recovery pathways
 
-**Geriatric co-management reduces length of stay, postoperative complications, and mortality in older surgical patients.** The most established model is orthogeriatric care for hip fractures, structured in three ways:
+**Geriatric co-management is associated with shorter length of stay and fewer postoperative complications and deaths in older surgical patients.** The most established model is orthogeriatric care for hip fractures, structured in three ways:
 
 **Orthogeriatric care models and inpatient team structure**
 
@@ -97,7 +90,7 @@ Most orthogeriatric studies show improved outcomes over standard care, though sp
 
 However, **90-day mortality probability was 4.3% with geriatric co-management versus 8.9% with surgical care alone**. Co-managed patients also received more physical therapy, occupational therapy, speech rehabilitation, and nutrition.
 
-Most hospitals use procedure-specific enhanced recovery after surgery (ERAS) pathways. However, standard protocols treat fit and frail patients identically. Tailored geriatric pathways add automated physical therapy and nutrition consults. They also adapt mobilization and medication plans for frailty, cognitive impairment, or limited home support.
+Most hospitals use procedure-specific enhanced recovery after surgery (ERAS) pathways, which have cut complications and length of stay. However, the same pathway serves young and old, fit and frail. Tailoring ERAS to older patients is an area of innovation; it often adds automated physical therapy and nutrition consults triggered by screening criteria.
 
 <p class="section-sources">Sources: <a href="?chapter=29#p399">Hazzard pp. 399–401</a></p>
 
@@ -116,7 +109,7 @@ The Precipitating Events Project (PEP) followed 754 community-dwelling adults ag
 
 Basic and complex tasks recover at different speeds. **Ward ambulation does not ensure independent medication management or shopping at home.**
 
-Among 350 major surgery admissions in PEP, 69 showed no worsening or improved disability at initial follow-up. In 266 surgeries (216 participants) with initial worsening, **65.4% (174) recovered to baseline at 6 months**. Another 28.6% (76) survived below baseline, and 6% (16) died. Elective surgery (hazard ratio [HR] 1.72) and nonfrail status (HR 1.60) significantly increased recovery likelihood.
+Among 350 major surgery admissions in PEP, 69 showed no worsening or improved disability at initial follow-up. In 266 surgeries (216 participants) with initial worsening, **65.4% (174) recovered to baseline at 6 months**. Another 28.6% (76) survived below baseline, and 6% (16) died. Elective surgery (hazard ratio [HR] 1.72) and nonfrail status (HR 1.60) were significantly associated with a higher likelihood of recovery.
 
 ### Intercurrent illness and readmissions
 
@@ -124,11 +117,11 @@ Intervening illnesses or injuries requiring hospitalization, emergency departmen
 
 The Successful Aging after Elective Surgery (SAGES) cohort followed 566 adults aged 70 years or older. All underwent major noncardiac surgery, where readmissions delayed recovery. Over 18 months, 45% had 503 readmissions (up to 12 per patient).
 
-Unrelated readmissions affected 36% of patients (203 patients, 345 readmissions). **Functional impairment worsened with each additional readmission.** Drivers included delirium, immobilization, sleep loss, malnutrition, and stress. Follow-up visits should screen for intercurrent illness, ED visits, and new care needs.
+Unrelated readmissions affected 36% of patients (203 patients, 345 readmissions). **Functional impairment worsened with each additional readmission.** Possible drivers are delirium, immobilization, sleep loss, malnutrition, and stress during each admission. Follow-up visits should screen for intercurrent illness, ED visits, and new care needs.
 
 ### Loss of independence at discharge
 
-**Loss of independence (LOI) at discharge measures postoperative functional decline or increased care needs.** LOI prevalence rises steeply with age. Quality initiatives define LOI as any of three overlapping changes:
+**Loss of independence (LOI) at discharge measures postoperative functional decline or increased care needs.** Definitions vary; one surgical quality study defined LOI as any of three overlapping changes, and LOI was more common with each older age band:
 
 - ADL decline
 - New mobility-aid need
@@ -136,21 +129,13 @@ Unrelated readmissions affected 36% of patients (203 patients, 345 readmissions)
 
 One patient may meet multiple LOI criteria simultaneously. Composite LOI therefore cannot be summed from individual components and does not equal permanent nursing-home placement. The practical impact depends on baseline function, dependents relying on the patient, and temporary caregiver support.
 
-```chart
-type: bar
-title: Loss of independence at hospital discharge by age group (%)
-65–74 | 50% | p. 402
-75–84 | 67% | p. 402
-85+ | 84% | p. 402
-```
-
 ### Postoperative delirium
 
 **Delirium is the most common surgical complication in older adults, affecting up to 50% postoperatively.** Despite its frequency, delirium remains underrecognized and undertreated. Delirium carries a two- to fivefold higher risk of major complications and a threefold higher risk of institutional discharge.
 
 Affected patients also experience longer hospital stays, more readmissions, and higher mortality. Up to 40% of cases are preventable with simple perioperative care adjustments. Confirming baseline cognition with an informant is therefore essential.
 
-> Current practice (not the book): Use structured baseline and ongoing delirium assessments plus multicomponent nonpharmacological bundles. Avoid antipsychotics, melatonin, ramelteon, and unindicated benzodiazepines. Prefer dexmedetomidine for sedation in major surgery or intensive care.
+> Current practice (not the book): Establish baseline cognition and assess delirium regularly with structured tools, and use multicomponent nonpharmacological prevention. Do not use antipsychotics to prevent delirium or hasten its resolution, avoid benzodiazepines without a specific indication, and do not use melatonin or ramelteon to prevent or treat it. Dexmedetomidine is suggested over other sedatives for patients having major surgery or mechanical ventilation in critical care — American Psychiatric Association delirium guideline, 2025.
 
 Delirium worsens outcomes as severely as major surgical complications. One cohort studied patients aged 70 years or older undergoing major orthopedic, vascular, or abdominal surgery. Overall, 8.3% developed a major complication and 24% developed delirium:
 
@@ -168,7 +153,7 @@ Delirium can follow an uncomplicated operation, while surgical complications can
 
 Postoperative delirium and postoperative cognitive dysfunction (POCD) share risk factors. After noncardiac surgery, delirium predicted POCD at 1 month, with no association at 2 or 6 months.
 
-> Current practice (not the book): Postoperative cognitive dysfunction now falls under perioperative neurocognitive disorders. Categories include acute delirium and delayed neurocognitive recovery (up to 30 days). Persistence up to 12 months is postoperative neurocognitive disorder.
+Chapter 28 (<a href="?chapter=28#p389">p389</a>) files postoperative cognitive dysfunction under the 2018 perioperative neurocognitive disorders: postoperative delirium, delayed neurocognitive recovery (up to 30 days), and postoperative neurocognitive disorder (up to 12 months).
 
 The Postoperative Cognitive Dysfunction in Elderly Cancer patients (PICNIC) study tested 219 adults aged 65 years or older. Cognitive testing occurred 2 weeks preoperatively and 3 months postoperatively. At 3 months, 12% (26) had cognitive decline, 53% (117) improved, and 10% experienced delirium.
 
@@ -248,31 +233,26 @@ Older adults vary widely in health status and priorities, making surgical qualit
 ## Book quirks
 
 - Text on p400 describes the Age-Friendly Health System as built on 4Ms (treating Multicomplexity as implicit), whereas Figure 29-1 on p403 presents all 5Ms explicitly.
-- On p401, the SAGES readmission count is printed as 253 participants (45%), although the reported subgroups (143 with one readmission and 112 with two or more) sum to 255 in the source study.
+- On p401, the SAGES readmission count is printed as 253 participants (45%), although its own subgroups (143 with one readmission and 112 with two or more) sum to 255.
 
 ## Key numbers
 
 | Number | What it means | Asked? |
 | :--- | :--- | :--- |
-| 6–12 months | Window in which most patients recover close to presurgery function (most cohorts); surgical success is ≥1 year | — |
-| 3–6 months | QOL recovery to baseline or better in older colorectal/gastric cancer surgery cohort (by 6 months in pancreatic resection) | — |
+| 6–12 months | Most patients recover close to presurgery function after an initial dip; success is judged over ≥1 year | — |
+| 3–6 months | Quality of life (QOL) back to baseline or better after cancer surgery at ≥75 years (by 6 months after pancreatic resection) | — |
 | Up to 50% | Older surgical patients who develop postoperative delirium | — |
-| Up to 40% | Delirium cases preventable with structured multicomponent nonpharmacologic bundles | — |
-| 5 inpatient harms | Delirium, dehydration, falls or fractures, failure to thrive, pressure ulcers | — |
-| 6 predictors / 4 outcomes | Risk inputs (residence, falls, mobility, cognition, surrogate, palliative) forecasting 4 harms | — |
-| 4Ms / 5Ms | Age-Friendly Health System framework (5Ms in Figure 29-1) | — |
-| 32 standards | American College of Surgeons geriatric surgical quality standards | — |
-| >1% inpatient mortality | High-risk surgery cutoff (age ≥65); one study (>500,000): 4.6% mortality, 5.4-day median postop stay, 28.8% nursing facility | — |
-| 4.3% vs 8.9% | 90-day mortality probability after elective cancer surgery (age ≥75, one retrospective study): geriatric co-management vs surgery alone | — |
-| 23% vs 5% | Postoperative gastric cancer mortality in one study (n = 180): frail vs fit patients | — |
-| OR 1.4–8.33 / 1.1–4.97 | Frailty mortality odds ratios at 30 days and 1 year | — |
-| >75 yr or >210 min | PICNIC cancer surgery (age ≥65): age or anesthesia cutoff with 18% 3-month cognitive decline | — |
-| 37% | PICNIC cancer surgery: 3-month cognitive decline if age >75 yr or anesthesia >210 min plus lower baseline MMSE | — |
-| 65.4% / 25% | PEP (age ≥70, major surgery with initial decline): recovered at 6 months / still unrecovered at 1 year | — |
-| 45% | SAGES (age ≥70, major elective noncardiac surgery): readmitted within 18 months (36% of cohort had unrelated readmissions) | — |
-| RR 1.9 / 1.5 / 2.3 | Delirium alone (age ≥70): stay, facility discharge, readmission relative risks | — |
-| RR 1.8 / 3.0 | Delirium plus major complication: facility discharge and readmission relative risks | — |
-| >98% / ≤14 days/yr | 5-year cancer surgery time at home / institution days per year for most survivors (years 1–4; 50% >14 institution days in year 5) | — |
+| Up to 40% | Delirium preventable with relatively simple changes in perioperative care | — |
+| >1% | Inpatient mortality that defines high-risk geriatric surgery (age ≥65); in >500,000 such patients 4.6% died, median stay 5.4 days, 28.8% went to a nursing facility | — |
+| 4.3% vs 8.9% | 90-day mortality after elective cancer surgery at ≥75 years: geriatric co-management vs surgical team alone (one retrospective study) | — |
+| 23% vs 5% | Mortality after gastric cancer surgery, frail vs fit (n = 180) | — |
+| OR 1.4–8.33 / 1.1–4.97 | Frailty odds ratios (OR) for death at 30 days / 1 year (23-study review, 21 tools) | — |
+| 65.4% / 25% | Recovered by 6 months after major surgery with initial decline / still not recovered at 1 year (cohort aged ≥70) | — |
+| 45% / 36% | Readmitted within 18 months / readmitted for unrelated reasons, after major elective noncardiac surgery at ≥70 | — |
+| RR 1.9 / 1.5 / 2.3 | Delirium without a major complication: relative risk (RR) of prolonged stay / institutional discharge / 30-day readmission | — |
+| RR 1.8 / 3.0 | Delirium plus a major complication: institutional discharge / 30-day readmission | — |
+| 12% / 18% / 37% | Cognitive decline 3 months after cancer surgery at ≥65: all / age >75 or anesthesia >210 minutes / plus a lower Mini-Mental State Examination (MMSE) score | — |
+| >98% | Share of 5 years spent at home after cancer surgery; most survivors have ≤14 institution days a year in years 1–4 | — |
 
 <p class="section-sources">Sources: <a href="?chapter=29#p399">Hazzard pp. 399–404</a></p>
 
@@ -309,7 +289,7 @@ No past-exam questions are currently linked to this chapter.
 
 <details class="study-self-check" data-check-key="29s:4"><summary>How should advanced chronological age influence consideration of a high-risk operation?</summary>
 
-<strong>Age alone should not deny surgery</strong>; assess frailty and goals because well-selected older adults benefit even from very high-risk operations. (p. 399)
+<strong>Age alone should not deny surgery</strong>; assess frailty and goals because well-selected older adults benefit even from very high-risk operations. (p. 400)
 
 </details>
 
@@ -321,19 +301,19 @@ No past-exam questions are currently linked to this chapter.
 
 <details class="study-self-check" data-check-key="29s:6"><summary>Which outcomes have been associated with geriatric co-management in surgical patients?</summary>
 
-<strong>Shorter stay, fewer complications, and lower mortality</strong>; in >1800 elective cancer surgeries (age ≥75), 90-day mortality fell (4.3% vs 8.9%) despite similar events. (p. 401)
+<strong>Shorter stay, fewer complications, and lower mortality</strong>; in >1800 elective cancer surgeries (age ≥75), 90-day mortality was lower (4.3% vs 8.9%) despite similar surgical events. (p. 401)
 
 </details>
 
 <details class="study-self-check" data-check-key="29s:7"><summary>What changes define loss of independence (LOI) at hospital discharge?</summary>
 
-<strong>ADL decline, mobility drop needing a new aid, or higher care needs</strong> (new home support or nonhome discharge) define overlapping post-hospital functional loss. (p. 401)
+<strong>ADL decline, mobility drop needing a new aid, or higher care needs</strong> (new home support or nonhome discharge) define overlapping post-hospital functional loss. (pp. 401–402)
 
 </details>
 
-<details class="study-self-check" data-check-key="29s:8"><summary>What proportion of older surgical patients experienced loss of independence at discharge in the geriatric surgery pilot cohort, and how did it vary with age?</summary>
+<details class="study-self-check" data-check-key="29s:8"><summary>How should a composite loss-of-independence rate at discharge be read?</summary>
 
-<strong>Common at discharge and rises steeply with age</strong>; overlapping categories mean the composite is neither the sum of components nor permanent nursing-home placement. (p. 402)
+<strong>As a composite of overlapping changes</strong>: it is neither the sum of its components nor permanent nursing-home placement, and it is more common at older ages. (p. 402)
 
 </details>
 
@@ -369,7 +349,7 @@ No past-exam questions are currently linked to this chapter.
 
 <details class="study-self-check" data-check-key="29s:14"><summary>What patient-centered information does time at home add to a survival estimate after cancer surgery?</summary>
 
-<strong>Shows survival spent outside institutions</strong>; in >80,000 patients, >98% of 5 years was home, though half had >14 institution days/year by year 5. (p. 402)
+<strong>Shows survival spent outside institutions</strong>; in >80,000 patients, >98% of 5 years was home, though half had >14 institution days/year by year 5. (pp. 402–403)
 
 </details>
 
