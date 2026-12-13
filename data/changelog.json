@@ -2,6 +2,13 @@
   "schema": 1,
   "releases": [
     {
+      "version": "v690",
+      "date": "2026-12-13",
+      "changes": [
+        "All 68 incontinence practice questions rebuilt again at board-exam level: each decision turns on a fact from the book, no question gives away its wrong choices, and each explanation names every choice exactly as shown."
+      ]
+    },
+    {
       "version": "v687",
       "date": "2026-12-13",
       "changes": [
