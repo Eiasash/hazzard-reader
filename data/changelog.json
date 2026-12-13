@@ -2,6 +2,13 @@
   "schema": 1,
   "releases": [
     {
+      "version": "v699",
+      "date": "2026-12-13",
+      "changes": [
+        "18 delirium questions that were single-step or had giveaway choices are now two-step cases with plausible choices that only a specific fact rules out."
+      ]
+    },
+    {
       "version": "v698",
       "date": "2026-12-13",
       "changes": [
