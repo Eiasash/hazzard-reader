@@ -75,6 +75,8 @@
     const detail = document.getElementById('releaseStatus'), legacy = document.getElementById('offlineReady');
     detail.dataset.released=RELEASED;
     const sw = navigator.serviceWorker;
+    // Also prune at startup after a previously installed worker updates offline.
+    HazzardHealth.release(VERSION);
     let registration, complete = false, progress = null, progressVersion = VERSION, otherCopyReady = false, applying = false, applyPhase = '', saveError = '', updateError = '';
     let starting = null, preparing = false, prepareError = '', offlineUnsupported = false;
     let metrics=null, rebuilding=false, retryRebuild=false, downloadSize=null, packSizeRequest;

@@ -144,12 +144,52 @@ self.HazzardHealth = (() => {
       return Promise.all([log,trace(source+' failed',row,row)]);
     return log;
   }
-  function release(version,via){
-    if(!/^v\d+$/.test(version))return;
-    return write('releases',s=>{
-      const get=s.get(version);
-      get.onsuccess=()=>{if(!get.result)s.put({version,at:now(),via})};
-    });
+  // A device can skip releases. Retain its two most recent builds, never the
+  // untraceable history before v700. Only the diagnostics database is opened.
+  // Serialize this with worker writes so a failed update cannot lose its record.
+  async function release(current,via){
+    if(!version(current))return;
+    try{
+      const db=await database();
+      await new Promise((resolve,reject)=>{
+        const tx=db.transaction(['releases','errors','last'],'readwrite');
+        tx.oncomplete=resolve;tx.onabort=()=>reject(tx.error);
+        const history=tx.objectStore('releases'),errors=tx.objectStore('errors'),last=tx.objectStore('last');
+        const list=history.getAll();
+        list.onsuccess=()=>{
+          const known=list.result.filter(r=>version(r.version)).sort((a,b)=>Number(b.version.slice(1))-Number(a.version.slice(1)));
+          const number=Number(current.slice(1));
+          // A suspended tab waking after an update must not discard the newly active release.
+          if(known.some(r=>Number(r.version.slice(1))>number))return;
+          const prior=known.find(r=>r.version!==current&&Number(r.version.slice(1))>=700);
+          const keep=new Set([current]);if(prior)keep.add(prior.version);
+          const start=known.find(r=>r.version===current)?.at||now();
+          if(via&&!known.some(r=>r.version===current))history.put({version:current,at:start,via});
+          for(const entry of list.result)if(!keep.has(entry.version))history.delete(entry.version);
+          // Older pages omitted the build. Their timestamp must fall in the
+          // retained interval. Never infer a release from the export date.
+          const since=prior?.at||start;
+          const recent=row=>version(row?.version)?keep.has(row.version):!!(date(row?.at)&&date(since)&&row.at>=since);
+          const cursor=errors.openCursor();
+          cursor.onsuccess=()=>{
+            const c=cursor.result;if(!c)return;
+            if(!recent(c.value))c.delete();
+            c.continue();
+          };
+          const old=last.get('updateError');
+          old.onsuccess=()=>{
+            if(!old.result)return;
+            const data=state(old.result),failure=recent(data.failure)?data.failure:null,timeline=data.timeline.filter(recent);
+            if(!failure&&!timeline.length)last.delete('updateError');
+            else if(failure!==data.failure||timeline.length!==data.timeline.length)last.put({failure,timeline},'updateError');
+          };
+        };
+      });
+    }catch{} // Optional diagnostics must never block the reader or its update.
+  }
+  async function totals(){
+    const [errors,releases,updates,failure]=await Promise.all([rows('errors'),rows('releases'),timeline(),lastUpdateError()]);
+    return {errors:errors.length,releases:releases.length,updateEvents:updates.length,lastUpdateError:!!failure};
   }
   async function rows(name){
     const db=await database();
@@ -174,6 +214,6 @@ self.HazzardHealth = (() => {
     if(!message||(e?.name&&e.name!=='Error')||/\b(?:undefined|null|is not a function|is not defined|Unexpected token|JSON\.parse|not valid JSON|properties of)\b/.test(message))return fallback;
     return message;
   }
-  return {errorType,pathOnly,frames,error,release,rows,trace,timeline,lastUpdateError,context:current,setContext:get=>{context=get;},
+  return {errorType,pathOnly,frames,error,release,totals,rows,trace,timeline,lastUpdateError,context:current,setContext:get=>{context=get;},
     isQuota,isNetwork,plain,STORAGE_FULL,clear:()=>Promise.all(['errors','last'].map(k=>write(k,s=>s.clear())))};
 })();
