@@ -2,6 +2,13 @@
   "schema": 1,
   "releases": [
     {
+      "version": "v738",
+      "date": "2026-12-14",
+      "changes": [
+        "Chapters 9, 39, 108, 107, 78, 90, 85, 100 and 88: 144 questions to the question standard"
+      ]
+    },
+    {
       "version": "v737",
       "date": "2026-12-14",
       "changes": [
