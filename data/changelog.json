@@ -2,6 +2,13 @@
   "schema": 1,
   "releases": [
     {
+      "version": "v713",
+      "date": "2026-12-13",
+      "changes": [
+        "Delirium questions: 30 past-exam explanations and 15 practice questions rewritten so every choice explains why it is right or wrong."
+      ]
+    },
+    {
       "version": "v712",
       "date": "2026-12-13",
       "changes": [
