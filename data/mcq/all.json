@@ -5115,7 +5115,7 @@
       3
     ],
     "t": "2020-Subspec",
-    "explanation": "**Early autonomic failure alongside parkinsonism and cerebellar signs favors multiple system atrophy.**\n\n**A. מחלת פרקינסון.** Prominent early autonomic and cerebellar findings make uncomplicated Parkinson disease less likely.\n**B. Lewy Body Disease.** Preserved cognition and no reported hallucinations argue against a dementia syndrome.\n**C. Progressive supranuclear palsy.** Falls fit, but eye movements remain normal without the characteristic vertical gaze deficit.\n**D. Multisystem Atrophy.** Orthostasis, urinary symptoms, limb incoordination and poorly responsive parkinsonism fit this combined pattern.\n\nTrap: Falls suggest progressive supranuclear palsy, but the examination lacks its characteristic eye movement abnormality.\n\nReference · Hazzard 8e, ch. 63, AccessMedicine pp. 5, 10, 21, 23.",
+    "explanation": "**Parkinsonism with no levodopa response, pronounced orthostatic hypotension, urinary symptoms and cerebellar incoordination, with cognition preserved, points to multiple system atrophy.**\n\n**A. מחלת פרקינסון.** Parkinson disease almost always responds to levodopa and often starts with asymmetric rest tremor, whereas he had neither.\n**B. Lewy Body Disease.** Dementia with Lewy bodies requires a progressive dementia with features such as hallucinations, whereas his cognitive score is 29 of 30.\n**C. Progressive supranuclear palsy.** Progressive supranuclear palsy causes early falls with loss of downward eye movements, whereas his eye movements are normal.\n**D. Multisystem Atrophy.** Severe autonomic failure, cerebellar signs and a poor levodopa response fit this disorder, in which cognitive impairment is not typical.\n\nTrap: Early falls suggest progressive supranuclear palsy, but his eye movements are normal, whereas autonomic and cerebellar signs point to multiple system atrophy.\n\nReference · Hazzard 8e, ch. 61, pp. 939, 943, Table 61-3.",
     "ref": "Hazzard 7e · p. 1035,1021",
     "images": [],
     "topic": 40,
@@ -5133,34 +5133,34 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". מחלת פרקינסון.** Prominent early autonomic and cerebellar findings make uncomplicated Parkinson disease less likely."
+          "body": ". מחלת פרקינסון.** Parkinson disease almost always responds to levodopa and often starts with asymmetric rest tremor, whereas he had neither."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Lewy Body Disease.** Preserved cognition and no reported hallucinations argue against a dementia syndrome."
+          "body": ". Lewy Body Disease.** Dementia with Lewy bodies requires a progressive dementia with features such as hallucinations, whereas his cognitive score is 29 of 30."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Progressive supranuclear palsy.** Falls fit, but eye movements remain normal without the characteristic vertical gaze deficit."
+          "body": ". Progressive supranuclear palsy.** Progressive supranuclear palsy causes early falls with loss of downward eye movements, whereas his eye movements are normal."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Multisystem Atrophy.** Orthostasis, urinary symptoms, limb incoordination and poorly responsive parkinsonism fit this combined pattern."
+          "body": ". Multisystem Atrophy.** Severe autonomic failure, cerebellar signs and a poor levodopa response fit this disorder, in which cognitive impairment is not typical."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Early autonomic failure alongside parkinsonism and cerebellar signs favors multiple system atrophy.**\n"
+        "text": "**Parkinsonism with no levodopa response, pronounced orthostatic hypotension, urinary symptoms and cerebellar incoordination, with cognition preserved, points to multiple system atrophy.**\n"
       },
       {
         "options": [
@@ -5183,7 +5183,7 @@
         ]
       },
       {
-        "text": "\nTrap: Falls suggest progressive supranuclear palsy, but the examination lacks its characteristic eye movement abnormality.\n\nReference · Hazzard 8e, ch. 63, AccessMedicine pp. 5, 10, 21, 23."
+        "text": "\nTrap: Early falls suggest progressive supranuclear palsy, but his eye movements are normal, whereas autonomic and cerebellar signs point to multiple system atrophy.\n\nReference · Hazzard 8e, ch. 61, pp. 939, 943, Table 61-3."
       }
     ]
   },
@@ -5481,7 +5481,7 @@
       2
     ],
     "t": "2020-Subspec",
-    "explanation": "**A ventriculoperitoneal shunt may improve gait in selected patients with normal pressure hydrocephalus.**\n\n**A. DOPICAR.** Dopaminergic treatment does not relieve impaired cerebrospinal fluid circulation.\n**B. RIVASTIGMINE (EXELON).** Symptomatic dementia therapy does not correct ventricular dilation.\n**C. ניתוח VENTRICULO-PRITONEAL SHANT.** A shunt diverts cerebrospinal fluid in selected patients. Gait improves more often than cognition, and benefit may diminish over time.\n**D. קרינה לאזור הפריאטלי מימין.** This does not address the fluid circulation problem.\n\nTrap: A gait problem may suggest levodopa, but accompanying bladder and cognitive changes call for a broader explanation.\n\nReference · Hazzard 8e, ch. 57, AccessMedicine pp. 35–36.",
+    "explanation": "**Falls, urinary incontinence and progressive cognitive decline with enlarged ventricles suggest normal pressure hydrocephalus, treated by diverting cerebrospinal fluid through a ventriculoperitoneal shunt.**\n\n**A. DOPICAR.** Normal pressure hydrocephalus is among the causes of parkinsonism with a poor levodopa response, so levodopa does not treat it.\n**B. RIVASTIGMINE (EXELON).** A cholinesterase inhibitor treats dementia symptoms but does not divert the cerebrospinal fluid behind his gait and bladder problems.\n**C. ניתוח VENTRICULO-PRITONEAL SHANT.** A shunt diverts cerebrospinal fluid, and gait improves most often while cognition improves in the fewest patients.\n**D. קרינה לאזור הפריאטלי מימין.** Radiation treats a tumor, whereas his problem is impaired absorption of cerebrospinal fluid, which radiation does not address.\n\nTrap: Dopicar is tempting for falls and slowness, but enlarged ventricles with incontinence and cognitive decline point to hydrocephalus, which needs a shunt.\n\nReference · Hazzard 8e, ch. 57, p. 876, and ch. 61, p. 940, Table 61-3.",
     "ref": "Hazzard 7e · p. 948-950",
     "images": [
       "data/mcq/images/40320c3ca7e187114de0.png"
@@ -5501,34 +5501,34 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". DOPICAR.** Dopaminergic treatment does not relieve impaired cerebrospinal fluid circulation."
+          "body": ". DOPICAR.** Normal pressure hydrocephalus is among the causes of parkinsonism with a poor levodopa response, so levodopa does not treat it."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". RIVASTIGMINE (EXELON).** Symptomatic dementia therapy does not correct ventricular dilation."
+          "body": ". RIVASTIGMINE (EXELON).** A cholinesterase inhibitor treats dementia symptoms but does not divert the cerebrospinal fluid behind his gait and bladder problems."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". ניתוח VENTRICULO-PRITONEAL SHANT.** A shunt diverts cerebrospinal fluid in selected patients. Gait improves more often than cognition, and benefit may diminish over time."
+          "body": ". ניתוח VENTRICULO-PRITONEAL SHANT.** A shunt diverts cerebrospinal fluid, and gait improves most often while cognition improves in the fewest patients."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". קרינה לאזור הפריאטלי מימין.** This does not address the fluid circulation problem."
+          "body": ". קרינה לאזור הפריאטלי מימין.** Radiation treats a tumor, whereas his problem is impaired absorption of cerebrospinal fluid, which radiation does not address."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**A ventriculoperitoneal shunt may improve gait in selected patients with normal pressure hydrocephalus.**\n"
+        "text": "**Falls, urinary incontinence and progressive cognitive decline with enlarged ventricles suggest normal pressure hydrocephalus, treated by diverting cerebrospinal fluid through a ventriculoperitoneal shunt.**\n"
       },
       {
         "options": [
@@ -5551,7 +5551,7 @@
         ]
       },
       {
-        "text": "\nTrap: A gait problem may suggest levodopa, but accompanying bladder and cognitive changes call for a broader explanation.\n\nReference · Hazzard 8e, ch. 57, AccessMedicine pp. 35–36."
+        "text": "\nTrap: Dopicar is tempting for falls and slowness, but enlarged ventricles with incontinence and cognitive decline point to hydrocephalus, which needs a shunt.\n\nReference · Hazzard 8e, ch. 57, p. 876, and ch. 61, p. 940, Table 61-3."
       }
     ]
   },
@@ -10532,7 +10532,7 @@
       1
     ],
     "t": "2021-Dec-Subspec",
-    "explanation": "**Quetiapine may help persistent hallucinations in Parkinson disease after review of medications that aggravate psychosis.**\n\n**A. עליה במינון ה- DOPICAR.** More dopaminergic stimulation can worsen hallucinations.\n**B. מתן QUETIAPINE ( SEROQUEL).** This is an option for persistent psychosis after medication review. Evidence for benefit is limited, and severe frightening symptoms may warrant consideration of clozapine.\n**C. הוספת תרופה ממשפחת האנטיכולינרגים.** Anticholinergic effects can aggravate confusion.\n**D. הוספת טיפול בתרופה ממשפחת הבנזודיאזפינים.** Sedation can worsen mental status without treating the psychosis.\n\nTrap: Increasing levodopa can help motor symptoms while worsening the problem that prompted this visit.\n\nReference · Hazzard 8e, ch. 61, AccessMedicine pp. 24, 26.",
+    "explanation": "**Hallucinations in advanced Parkinson disease are managed by lowering dopaminergic drugs where tolerated and adding low-dose quetiapine, which controls psychosis without worsening parkinsonism.**\n\n**A. עליה במינון ה- DOPICAR.** Dopaminergic drugs cause these hallucinations, so their total dose is reduced rather than raised.\n**B. מתן QUETIAPINE ( SEROQUEL).** Quetiapine at 25 mg at bedtime controls drug-induced psychosis without worsening parkinsonism, and it is tried before clozapine.\n**C. הוספת תרופה ממשפחת האנטיכולינרגים.** Antimuscarinic drugs frequently cause cognitive impairment and hallucinations in older people, so they are avoided after age 70.\n**D. הוספת טיפול בתרופה ממשפחת הבנזודיאזפינים.** Benzodiazepines are among the drugs reviewed and removed because they can worsen confusion, rather than added.\n\nTrap: Raising the levodopa dose is tempting in advanced disease, but dopaminergic drugs cause the hallucinations, whereas quetiapine controls them.\n\nReference · Hazzard 8e, ch. 61, p. 946.",
     "ref": "Hazzard 7e · p. 1025",
     "images": [],
     "topic": 40,
@@ -10550,34 +10550,34 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". עליה במינון ה- DOPICAR.** More dopaminergic stimulation can worsen hallucinations."
+          "body": ". עליה במינון ה- DOPICAR.** Dopaminergic drugs cause these hallucinations, so their total dose is reduced rather than raised."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". מתן QUETIAPINE ( SEROQUEL).** This is an option for persistent psychosis after medication review. Evidence for benefit is limited, and severe frightening symptoms may warrant consideration of clozapine."
+          "body": ". מתן QUETIAPINE ( SEROQUEL).** Quetiapine at 25 mg at bedtime controls drug-induced psychosis without worsening parkinsonism, and it is tried before clozapine."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". הוספת תרופה ממשפחת האנטיכולינרגים.** Anticholinergic effects can aggravate confusion."
+          "body": ". הוספת תרופה ממשפחת האנטיכולינרגים.** Antimuscarinic drugs frequently cause cognitive impairment and hallucinations in older people, so they are avoided after age 70."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". הוספת טיפול בתרופה ממשפחת הבנזודיאזפינים.** Sedation can worsen mental status without treating the psychosis."
+          "body": ". הוספת טיפול בתרופה ממשפחת הבנזודיאזפינים.** Benzodiazepines are among the drugs reviewed and removed because they can worsen confusion, rather than added."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Quetiapine may help persistent hallucinations in Parkinson disease after review of medications that aggravate psychosis.**\n"
+        "text": "**Hallucinations in advanced Parkinson disease are managed by lowering dopaminergic drugs where tolerated and adding low-dose quetiapine, which controls psychosis without worsening parkinsonism.**\n"
       },
       {
         "options": [
@@ -10600,7 +10600,7 @@
         ]
       },
       {
-        "text": "\nTrap: Increasing levodopa can help motor symptoms while worsening the problem that prompted this visit.\n\nReference · Hazzard 8e, ch. 61, AccessMedicine pp. 24, 26."
+        "text": "\nTrap: Raising the levodopa dose is tempting in advanced disease, but dopaminergic drugs cause the hallucinations, whereas quetiapine controls them.\n\nReference · Hazzard 8e, ch. 61, p. 946."
       }
     ]
   },
@@ -14480,7 +14480,7 @@
       1
     ],
     "t": "2021-Dec-Subspec",
-    "explanation": "**Bilateral action tremor involving the hands and head suggests essential tremor. A nonselective beta blocker can help when eating becomes difficult.**\n\n**A. LEVODOPA+CARBIDOPA (DOPICAR).** These treat Parkinson disease, which usually has other motor signs and often a resting tremor.\n**B. Beta blockers.** Propranolol is a first-line option for functionally limiting essential tremor if tolerated.\n**C. Calcium channel blockers.** These are not standard first-line treatment for this tremor pattern.\n**D. AMANTADINE.** The history lacks a parkinsonian syndrome that would suggest this treatment.\n\nTrap: A tremor in an older adult may suggest Parkinson disease, but its appearance during purposeful movement is a crucial clue.\n\nReference · Hazzard 8e, pp. 137, 146, 940. Harrison 22e, p. 3509.",
+    "explanation": "**Years of symmetric hand and head tremor during action, eased by alcohol and with an otherwise normal examination, is essential tremor, for which beta blockers are a standard drug treatment.**\n\n**A. LEVODOPA+CARBIDOPA (DOPICAR).** Levodopa treats Parkinson disease, whose tremor is mainly at rest and asymmetric, whereas hers appears with action.\n**B. Beta blockers.** Beta blockers and primidone are the standard drug treatments for essential tremor and help about half of patients.\n**C. Calcium channel blockers.** Calcium channel blockers are not among the standard drug treatments for essential tremor.\n**D. AMANTADINE.** Amantadine is an adjunct for Parkinson disease and its dyskinesias, which she does not have.\n\nTrap: Levodopa is tempting for tremor in an older woman, but her tremor appears with action and eases with alcohol, whereas Parkinson tremor is at rest.\n\nReference · Hazzard 8e, ch. 9, p. 146, and ch. 61, pp. 940, 944; Harrison 22e, p. 3509.",
     "ref": "Hazzard 7e · p. 3133",
     "images": [],
     "topic": 40,
@@ -14499,34 +14499,34 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". LEVODOPA+CARBIDOPA (DOPICAR).** These treat Parkinson disease, which usually has other motor signs and often a resting tremor."
+          "body": ". LEVODOPA+CARBIDOPA (DOPICAR).** Levodopa treats Parkinson disease, whose tremor is mainly at rest and asymmetric, whereas hers appears with action."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Beta blockers.** Propranolol is a first-line option for functionally limiting essential tremor if tolerated."
+          "body": ". Beta blockers.** Beta blockers and primidone are the standard drug treatments for essential tremor and help about half of patients."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Calcium channel blockers.** These are not standard first-line treatment for this tremor pattern."
+          "body": ". Calcium channel blockers.** Calcium channel blockers are not among the standard drug treatments for essential tremor."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". AMANTADINE.** The history lacks a parkinsonian syndrome that would suggest this treatment."
+          "body": ". AMANTADINE.** Amantadine is an adjunct for Parkinson disease and its dyskinesias, which she does not have."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Bilateral action tremor involving the hands and head suggests essential tremor. A nonselective beta blocker can help when eating becomes difficult.**\n"
+        "text": "**Years of symmetric hand and head tremor during action, eased by alcohol and with an otherwise normal examination, is essential tremor, for which beta blockers are a standard drug treatment.**\n"
       },
       {
         "options": [
@@ -14549,7 +14549,7 @@
         ]
       },
       {
-        "text": "\nTrap: A tremor in an older adult may suggest Parkinson disease, but its appearance during purposeful movement is a crucial clue.\n\nReference · Hazzard 8e, pp. 137, 146, 940. Harrison 22e, p. 3509."
+        "text": "\nTrap: Levodopa is tempting for tremor in an older woman, but her tremor appears with action and eases with alcohol, whereas Parkinson tremor is at rest.\n\nReference · Hazzard 8e, ch. 9, p. 146, and ch. 61, pp. 940, 944; Harrison 22e, p. 3509."
       }
     ]
   },
@@ -186415,7 +186415,7 @@
       0
     ],
     "t": "2022-Jun-Subspec",
-    "explanation": "**Constipation is an early nonmotor autonomic feature of Parkinson disease preceding classic motor signs.** Lewy pathology in enteric nerves slows gut motility. Three or more unexplained nonmotor features in an older adult should prompt evaluation for parkinsonism.\n\n**A. Constipation.** Enteric Lewy pathology causes early premotor constipation in Parkinson disease (p. 3120).\n**B. Dysphagia.** Dysphagia is an axial motor feature alongside hypophonia and postural instability.\n**C. Drooling.** Drooling stems from slowed swallowing and is grouped among motor features.\n**D. Masked facies (hypomimia).** Loss of spontaneous facial expression is a classic motor sign.\n\nTrap: Drooling and dysphagia sound autonomic, but both stem from slowed axial motor function; constipation from enteric Lewy pathology is the nonmotor feature.\n\nKey note: Hazzard (p. 942) lists both chronic constipation and drooling among early nonmotor features of Parkinson disease; Harrison 22e Table 446-1 (p. 3494) groups drooling with the motor features.",
+    "explanation": "**Chronic constipation is an early nonmotor feature of Parkinson disease, arising from Lewy body changes in the enteric nerves.**\n\n**A. Constipation.** Constipation from enteric Lewy body pathology is a nonmotor feature and can precede the motor signs.\n**B. Dysphagia.** Dysphagia is an axial motor feature, together with hypophonia and postural instability, and often resists dopaminergic treatment.\n**C. Drooling.** Drooling follows reduced swallowing of saliva and is grouped with the motor features in the motor and nonmotor table used here.\n**D. Masked facies (hypomimia).** Loss of facial expression is a motor sign of bradykinesia affecting the face, rather than a nonmotor feature.\n\nTrap: Drooling sounds autonomic, but it is grouped with the motor features, whereas constipation is the nonmotor one.\n\nKey note: The chapter lists drooling among the early nonmotor features of Parkinson disease, whereas Harrison's Table 446-1 groups drooling with the other motor features; only constipation was credited.\n\nReference · Hazzard 8e, ch. 61, pp. 939, 942; Harrison 22e, p. 3494, Table 446-1.",
     "ref": "Harrison · p. 3120 · Table 427-1",
     "images": [],
     "topic": 40,
@@ -186432,34 +186432,34 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Constipation.** Enteric Lewy pathology causes early premotor constipation in Parkinson disease (p. 3120)."
+          "body": ". Constipation.** Constipation from enteric Lewy body pathology is a nonmotor feature and can precede the motor signs."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Dysphagia.** Dysphagia is an axial motor feature alongside hypophonia and postural instability."
+          "body": ". Dysphagia.** Dysphagia is an axial motor feature, together with hypophonia and postural instability, and often resists dopaminergic treatment."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Drooling.** Drooling stems from slowed swallowing and is grouped among motor features."
+          "body": ". Drooling.** Drooling follows reduced swallowing of saliva and is grouped with the motor features in the motor and nonmotor table used here."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Masked facies (hypomimia).** Loss of spontaneous facial expression is a classic motor sign."
+          "body": ". Masked facies (hypomimia).** Loss of facial expression is a motor sign of bradykinesia affecting the face, rather than a nonmotor feature."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Constipation is an early nonmotor autonomic feature of Parkinson disease preceding classic motor signs.** Lewy pathology in enteric nerves slows gut motility. Three or more unexplained nonmotor features in an older adult should prompt evaluation for parkinsonism.\n"
+        "text": "**Chronic constipation is an early nonmotor feature of Parkinson disease, arising from Lewy body changes in the enteric nerves.**\n"
       },
       {
         "options": [
@@ -186482,7 +186482,7 @@
         ]
       },
       {
-        "text": "\nTrap: Drooling and dysphagia sound autonomic, but both stem from slowed axial motor function; constipation from enteric Lewy pathology is the nonmotor feature.\n\nKey note: Hazzard (p. 942) lists both chronic constipation and drooling among early nonmotor features of Parkinson disease; Harrison 22e Table 446-1 (p. 3494) groups drooling with the motor features."
+        "text": "\nTrap: Drooling sounds autonomic, but it is grouped with the motor features, whereas constipation is the nonmotor one.\n\nKey note: The chapter lists drooling among the early nonmotor features of Parkinson disease, whereas Harrison's Table 446-1 groups drooling with the other motor features; only constipation was credited.\n\nReference · Hazzard 8e, ch. 61, pp. 939, 942; Harrison 22e, p. 3494, Table 446-1."
       }
     ]
   },
@@ -187896,7 +187896,7 @@
       0
     ],
     "t": "2022-Jun-Subspec",
-    "explanation": "**A cane in the hand opposite a weak leg can provide unilateral support during gait.**\n\n**A. חולה הסובל מהמיפרזיס ברגל ימין – קוודריפוד ביד שמאל.** The opposite hand supports the affected leg. The wider base can help after stroke.\n**B. חולה הסובל מורטיגו – מקל הליכה.** A cane gives unilateral support. Vertigo alone does not establish that this is adequate.\n**C. חולה עם דמנציה- כיסא גלגלים ממנוע.** Safe operation requires sufficient cognition and judgment.\n**D. חולה פרקינסון מתקדם – רולטור.** Hand brakes demand coordination. A two-wheeled walker offers more stability.\n\nTrap: A rollator looks easier to advance, but brake control may be difficult in advanced parkinsonism.\n\nReference · Hazzard 8e, ch. 55, AccessMedicine pp. 19, 21–23, Table 55-5.",
+    "explanation": "**A quad cane in the hand opposite the weak leg suits stroke with hemiparesis, because canes are held on the side opposite the involved extremity.**\n\n**A. חולה הסובל מהמיפרזיס ברגל ימין – קוודריפוד ביד שמאל.** A quad cane is more stable than a straight cane and is listed for stroke with hemiparesis, held opposite the weak right leg.\n**B. חולה הסובל מורטיגו – מקל הליכה.** A cane gives only unilateral support and may not provide enough support for an unsteady patient.\n**C. חולה עם דמנציה- כיסא גלגלים ממנוע.** A power wheelchair needs the cognitive ability to operate it safely, which dementia undermines.\n**D. חולה פרקינסון מתקדם – רולטור.** A rollator requires more coordination because of its brakes and is less stable, whereas the two-wheeled rolling walker is listed for Parkinson disease.\n\nTrap: A rollator is tempting because it rolls easily, but its brakes demand coordination, whereas a two-wheeled rolling walker suits Parkinson disease.\n\nReference · Hazzard 8e, ch. 55, pp. 827–828, Table 55-5.",
     "ref": "Hazzard 7e · p. 434 · Table 29-5",
     "images": [],
     "topic": 36,
@@ -187918,34 +187918,34 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". חולה הסובל מהמיפרזיס ברגל ימין – קוודריפוד ביד שמאל.** The opposite hand supports the affected leg. The wider base can help after stroke."
+          "body": ". חולה הסובל מהמיפרזיס ברגל ימין – קוודריפוד ביד שמאל.** A quad cane is more stable than a straight cane and is listed for stroke with hemiparesis, held opposite the weak right leg."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". חולה הסובל מורטיגו – מקל הליכה.** A cane gives unilateral support. Vertigo alone does not establish that this is adequate."
+          "body": ". חולה הסובל מורטיגו – מקל הליכה.** A cane gives only unilateral support and may not provide enough support for an unsteady patient."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". חולה עם דמנציה- כיסא גלגלים ממנוע.** Safe operation requires sufficient cognition and judgment."
+          "body": ". חולה עם דמנציה- כיסא גלגלים ממנוע.** A power wheelchair needs the cognitive ability to operate it safely, which dementia undermines."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". חולה פרקינסון מתקדם – רולטור.** Hand brakes demand coordination. A two-wheeled walker offers more stability."
+          "body": ". חולה פרקינסון מתקדם – רולטור.** A rollator requires more coordination because of its brakes and is less stable, whereas the two-wheeled rolling walker is listed for Parkinson disease."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**A cane in the hand opposite a weak leg can provide unilateral support during gait.**\n"
+        "text": "**A quad cane in the hand opposite the weak leg suits stroke with hemiparesis, because canes are held on the side opposite the involved extremity.**\n"
       },
       {
         "options": [
@@ -187968,7 +187968,7 @@
         ]
       },
       {
-        "text": "\nTrap: A rollator looks easier to advance, but brake control may be difficult in advanced parkinsonism.\n\nReference · Hazzard 8e, ch. 55, AccessMedicine pp. 19, 21–23, Table 55-5."
+        "text": "\nTrap: A rollator is tempting because it rolls easily, but its brakes demand coordination, whereas a two-wheeled rolling walker suits Parkinson disease.\n\nReference · Hazzard 8e, ch. 55, pp. 827–828, Table 55-5."
       }
     ]
   },
@@ -188913,7 +188913,7 @@
       3
     ],
     "t": "2022-Jun-Subspec",
-    "explanation": "**Continuous intestinal levodopa/carbidopa infusion flattens plasma peaks, preserving motor benefit while reducing peak-dose dyskinesias.** Peak-dose dyskinesias arise from pulsatile oral dosing and erratic gastric emptying causing excessive synaptic dopamine peaks. Continuous jejunal delivery treats advanced fluctuations unresponsive to oral fractioning despite surgical pump care.\n\n**A. פיזיותרפיה מכוונת לשעות של הדיסקינזיות.** Physiotherapy improves gait and balance in Parkinson disease but cannot flatten fluctuating plasma levodopa peaks.\n**B. עליה במינון ה Dopicar.** Raising individual oral levodopa doses elevates peak plasma dopamine levels and worsens peak-dose dyskinesias.\n**C. הפסקת הטיפול ב Dopicar.** Abruptly stopping levodopa sacrifices essential motor control and risks triggering a neuroleptic malignant-like syndrome.\n**D. מתן רציף של Levodopa/carbidopa בעזרת משאבה ישירות למעי.** Continuous jejunal delivery maintains steady plasma levodopa, eliminating peaks while preserving motor function (pp. 3126-3127).\n\nTrap: Increasing individual levodopa doses worsens peak-dose dyskinesias rather than stabilizing motor control.",
+    "explanation": "**Peak-dose dyskinesias come from high levodopa levels, and continuous intestinal infusion of levodopa reduces both off time and dyskinesia in advanced disease.**\n\n**A. פיזיותרפיה מכוונת לשעות של הדיסקינזיות.** Physiotherapy helps mobility and gait, but it does not change the levodopa peaks that drive his dyskinesias.\n**B. עליה במינון ה Dopicar.** Raising the dose raises the peak concentration, which worsens dyskinesias that occur at peak levels.\n**C. הפסקת הטיפול ב Dopicar.** Stopping levodopa removes his good motor response, and sudden withdrawal risks a neuroleptic malignant-like syndrome.\n**D. מתן רציף של Levodopa/carbidopa בעזרת משאבה ישירות למעי.** Continuous intestinal delivery keeps levodopa levels steady, which reduces both off time and dyskinesia while preserving function.\n\nTrap: A higher levodopa dose is tempting to protect function, but it raises the peaks that cause peak-dose dyskinesia, whereas continuous infusion smooths them.\n\nReference · Hazzard 8e, ch. 61, pp. 945–946; Harrison 22e, p. 3503.",
     "ref": "Harrison · pp. 3126-3127",
     "images": [],
     "topic": 40,
@@ -188930,34 +188930,34 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". פיזיותרפיה מכוונת לשעות של הדיסקינזיות.** Physiotherapy improves gait and balance in Parkinson disease but cannot flatten fluctuating plasma levodopa peaks."
+          "body": ". פיזיותרפיה מכוונת לשעות של הדיסקינזיות.** Physiotherapy helps mobility and gait, but it does not change the levodopa peaks that drive his dyskinesias."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". עליה במינון ה Dopicar.** Raising individual oral levodopa doses elevates peak plasma dopamine levels and worsens peak-dose dyskinesias."
+          "body": ". עליה במינון ה Dopicar.** Raising the dose raises the peak concentration, which worsens dyskinesias that occur at peak levels."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". הפסקת הטיפול ב Dopicar.** Abruptly stopping levodopa sacrifices essential motor control and risks triggering a neuroleptic malignant-like syndrome."
+          "body": ". הפסקת הטיפול ב Dopicar.** Stopping levodopa removes his good motor response, and sudden withdrawal risks a neuroleptic malignant-like syndrome."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". מתן רציף של Levodopa/carbidopa בעזרת משאבה ישירות למעי.** Continuous jejunal delivery maintains steady plasma levodopa, eliminating peaks while preserving motor function (pp. 3126-3127)."
+          "body": ". מתן רציף של Levodopa/carbidopa בעזרת משאבה ישירות למעי.** Continuous intestinal delivery keeps levodopa levels steady, which reduces both off time and dyskinesia while preserving function."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Continuous intestinal levodopa/carbidopa infusion flattens plasma peaks, preserving motor benefit while reducing peak-dose dyskinesias.** Peak-dose dyskinesias arise from pulsatile oral dosing and erratic gastric emptying causing excessive synaptic dopamine peaks. Continuous jejunal delivery treats advanced fluctuations unresponsive to oral fractioning despite surgical pump care.\n"
+        "text": "**Peak-dose dyskinesias come from high levodopa levels, and continuous intestinal infusion of levodopa reduces both off time and dyskinesia in advanced disease.**\n"
       },
       {
         "options": [
@@ -188980,7 +188980,7 @@
         ]
       },
       {
-        "text": "\nTrap: Increasing individual levodopa doses worsens peak-dose dyskinesias rather than stabilizing motor control."
+        "text": "\nTrap: A higher levodopa dose is tempting to protect function, but it raises the peaks that cause peak-dose dyskinesia, whereas continuous infusion smooths them.\n\nReference · Hazzard 8e, ch. 61, pp. 945–946; Harrison 22e, p. 3503."
       }
     ]
   },
@@ -192073,7 +192073,7 @@
       2
     ],
     "t": "2022-Jun-Subspec",
-    "explanation": "**Systematized delusions support Lewy body dementia without counting as a core clinical feature.**\n\n**A. פלקטואציות בערנות ובריכוז.** Marked fluctuations are a core feature.\n**B. הזיות ויזואליות חוזרות.** Repeated, well-formed visual experiences are a core feature.\n**C. מחשבות שווא סיסטמיות.** Organized false beliefs support the diagnosis but fall outside the core group.\n**D. פרקינסוניזם ספונטאני.** Spontaneous motor signs such as rigidity belong to the core group.\n\nTrap: Delusions and visual hallucinations can coexist, but their roles in classification differ.\n\nReference · Hazzard 8e, ch. 63, AccessMedicine pp. 5, 7, Table 63-3.",
+    "explanation": "**The core features of dementia with Lewy bodies are parkinsonism, cognitive fluctuations, rapid eye movement sleep behavior disorder and recurrent visual hallucinations.** Systematized delusions are not among them.\n\n**A. פלקטואציות בערנות ובריכוז.** Fluctuations in alertness and attention are a core feature, often among the earliest clues to the diagnosis.\n**B. הזיות ויזואליות חוזרות.** Recurrent visual hallucinations are a core feature and among the most characteristic findings.\n**C. מחשבות שווא סיסטמיות.** Delusions are not one of the four core features, so they do not count toward a probable diagnosis.\n**D. פרקינסוניזם ספונטאני.** Spontaneous parkinsonism is a core feature, occurring in up to 70% of cases.\n\nTrap: Delusions sound typical of a psychotic dementia, but the four core features are parkinsonism, fluctuations, dream enactment and visual hallucinations.\n\nReference · Hazzard 8e, ch. 61, p. 942, and ch. 63, p. 983.",
     "ref": "Hazzard 7e · p. 1034 · Table 68-3",
     "images": [],
     "topic": 6,
@@ -192095,34 +192095,34 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". פלקטואציות בערנות ובריכוז.** Marked fluctuations are a core feature."
+          "body": ". פלקטואציות בערנות ובריכוז.** Fluctuations in alertness and attention are a core feature, often among the earliest clues to the diagnosis."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". הזיות ויזואליות חוזרות.** Repeated, well-formed visual experiences are a core feature."
+          "body": ". הזיות ויזואליות חוזרות.** Recurrent visual hallucinations are a core feature and among the most characteristic findings."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". מחשבות שווא סיסטמיות.** Organized false beliefs support the diagnosis but fall outside the core group."
+          "body": ". מחשבות שווא סיסטמיות.** Delusions are not one of the four core features, so they do not count toward a probable diagnosis."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". פרקינסוניזם ספונטאני.** Spontaneous motor signs such as rigidity belong to the core group."
+          "body": ". פרקינסוניזם ספונטאני.** Spontaneous parkinsonism is a core feature, occurring in up to 70% of cases."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Systematized delusions support Lewy body dementia without counting as a core clinical feature.**\n"
+        "text": "**The core features of dementia with Lewy bodies are parkinsonism, cognitive fluctuations, rapid eye movement sleep behavior disorder and recurrent visual hallucinations.** Systematized delusions are not among them.\n"
       },
       {
         "options": [
@@ -192145,7 +192145,7 @@
         ]
       },
       {
-        "text": "\nTrap: Delusions and visual hallucinations can coexist, but their roles in classification differ.\n\nReference · Hazzard 8e, ch. 63, AccessMedicine pp. 5, 7, Table 63-3."
+        "text": "\nTrap: Delusions sound typical of a psychotic dementia, but the four core features are parkinsonism, fluctuations, dream enactment and visual hallucinations.\n\nReference · Hazzard 8e, ch. 61, p. 942, and ch. 63, p. 983."
       }
     ]
   },
@@ -192536,7 +192536,7 @@
       1
     ],
     "t": "2022-Jun-Subspec",
-    "explanation": "**Sudden daytime sleep attacks and new impulse control disorders point to ropinirole.** Non-ergot dopamine agonists improve bradykinesia and rigidity but cause these dose-dependent effects far more often than levodopa. Management requires reducing or stopping the agonist and warning against driving while drowsy.\n\n**A. Dopicar.** Levodopa rarely triggers sleep attacks or gambling, instead causing dopamine dysregulation syndrome and punding.\n**B. Ropinirole (רופינידול)-דופמין אגוניסט.** Dopamine agonist ropinirole classically triggers daytime sleep attacks, gambling, and compulsive shopping (pp. 3127-3128).\n**C. Amantadine (PK- merz).** Amantadine treats levodopa-induced dyskinesias and causes livedo reticularis, ankle edema, hallucinations, and confusion.\n**D. Rasageline (אזילקט) - מעכב MAO-B.** Rasagiline provides mild symptomatic relief and does not characteristically trigger sleep attacks or impulse disorders.\n\nTrap: Do not confuse dopamine agonist impulse control disorders with levodopa dysregulation syndrome.",
+    "explanation": "**Sudden sleep attacks, including falling asleep while driving, and new impulse control problems such as gambling and compulsive shopping are more typical of dopamine agonists than of levodopa.**\n\n**A. Dopicar.** Sleep attacks and impulse control disorders can occur with levodopa, but they are much less common and less severe.\n**B. Ropinirole (רופינידול)-דופמין אגוניסט.** Dopamine agonists such as ropinirole cause sleep attacks and impulse control disorders, which usually need a dose reduction or stopping.\n**C. Amantadine (PK- merz).** Amantadine causes livedo reticularis, ankle edema, hallucinations and confusion rather than gambling and sleep attacks.\n**D. Rasageline (אזילקט) - מעכב MAO-B.** Monoamine oxidase B inhibitors give mild symptomatic benefit and are not linked to this pattern of sleep attacks and gambling.\n\nTrap: Dopicar is tempting because levodopa is the usual first drug, but sleep attacks with gambling and shopping point to a dopamine agonist.\n\nReference · Hazzard 8e, ch. 61, p. 944.",
     "ref": "Harrison · pp. 3127-3128",
     "images": [],
     "topic": 40,
@@ -192553,34 +192553,34 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Dopicar.** Levodopa rarely triggers sleep attacks or gambling, instead causing dopamine dysregulation syndrome and punding."
+          "body": ". Dopicar.** Sleep attacks and impulse control disorders can occur with levodopa, but they are much less common and less severe."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Ropinirole (רופינידול)-דופמין אגוניסט.** Dopamine agonist ropinirole classically triggers daytime sleep attacks, gambling, and compulsive shopping (pp. 3127-3128)."
+          "body": ". Ropinirole (רופינידול)-דופמין אגוניסט.** Dopamine agonists such as ropinirole cause sleep attacks and impulse control disorders, which usually need a dose reduction or stopping."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Amantadine (PK- merz).** Amantadine treats levodopa-induced dyskinesias and causes livedo reticularis, ankle edema, hallucinations, and confusion."
+          "body": ". Amantadine (PK- merz).** Amantadine causes livedo reticularis, ankle edema, hallucinations and confusion rather than gambling and sleep attacks."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Rasageline (אזילקט) - מעכב MAO-B.** Rasagiline provides mild symptomatic relief and does not characteristically trigger sleep attacks or impulse disorders."
+          "body": ". Rasageline (אזילקט) - מעכב MAO-B.** Monoamine oxidase B inhibitors give mild symptomatic benefit and are not linked to this pattern of sleep attacks and gambling."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Sudden daytime sleep attacks and new impulse control disorders point to ropinirole.** Non-ergot dopamine agonists improve bradykinesia and rigidity but cause these dose-dependent effects far more often than levodopa. Management requires reducing or stopping the agonist and warning against driving while drowsy.\n"
+        "text": "**Sudden sleep attacks, including falling asleep while driving, and new impulse control problems such as gambling and compulsive shopping are more typical of dopamine agonists than of levodopa.**\n"
       },
       {
         "options": [
@@ -192603,7 +192603,7 @@
         ]
       },
       {
-        "text": "\nTrap: Do not confuse dopamine agonist impulse control disorders with levodopa dysregulation syndrome."
+        "text": "\nTrap: Dopicar is tempting because levodopa is the usual first drug, but sleep attacks with gambling and shopping point to a dopamine agonist.\n\nReference · Hazzard 8e, ch. 61, p. 944."
       }
     ]
   },
@@ -193169,7 +193169,7 @@
       3
     ],
     "t": "2022-Jun-Subspec",
-    "explanation": "**Bradykinesia is a motor feature associated with later cognitive decline in Parkinson disease.**\n\n**A. הופעת סימנים מוטורים חד צדדיים.** Bilateral motor onset is the reported risk pattern.\n**B. אבחנת מחלה בגיל צעיר.** Older age at motor onset carries the greater risk.\n**C. חומרת הרעד.** A presentation dominated by features other than tremor raises more concern.\n**D. ברדיקינזיה.** Slowness of movement is among the reported predictors of later dementia.\n\nTrap: Severe tremor can be highly disabling without identifying the motor phenotype at greater dementia risk.\n\nReference · Hazzard 8e, ch. 63, AccessMedicine p. 9.",
+    "explanation": "**Possible predictors of dementia in Parkinson disease include older age at motor onset, bradykinesia, a disease without prominent tremor, bilateral onset and a declining levodopa response.**\n\n**A. הופעת סימנים מוטורים חד צדדיים.** Bilateral rather than one-sided onset of motor signs is the pattern linked to later dementia.\n**B. אבחנת מחלה בגיל צעיר.** Older age at the onset of motor symptoms is the predictor, so young onset carries less risk.\n**C. חומרת הרעד.** A disease without prominent tremor is the higher-risk pattern, so severe tremor does not signal dementia risk.\n**D. ברדיקינזיה.** Bradykinesia is among the listed predictors of later dementia in Parkinson disease, unlike tremor.\n\nTrap: Severe tremor is tempting as a marker of severe disease, but the nontremor pattern with bradykinesia carries the dementia risk.\n\nReference · Hazzard 8e, ch. 63, p. 985.",
     "ref": "Hazzard 7e · p. 1034-1035",
     "images": [],
     "topic": 40,
@@ -193191,34 +193191,34 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". הופעת סימנים מוטורים חד צדדיים.** Bilateral motor onset is the reported risk pattern."
+          "body": ". הופעת סימנים מוטורים חד צדדיים.** Bilateral rather than one-sided onset of motor signs is the pattern linked to later dementia."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". אבחנת מחלה בגיל צעיר.** Older age at motor onset carries the greater risk."
+          "body": ". אבחנת מחלה בגיל צעיר.** Older age at the onset of motor symptoms is the predictor, so young onset carries less risk."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". חומרת הרעד.** A presentation dominated by features other than tremor raises more concern."
+          "body": ". חומרת הרעד.** A disease without prominent tremor is the higher-risk pattern, so severe tremor does not signal dementia risk."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". ברדיקינזיה.** Slowness of movement is among the reported predictors of later dementia."
+          "body": ". ברדיקינזיה.** Bradykinesia is among the listed predictors of later dementia in Parkinson disease, unlike tremor."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Bradykinesia is a motor feature associated with later cognitive decline in Parkinson disease.**\n"
+        "text": "**Possible predictors of dementia in Parkinson disease include older age at motor onset, bradykinesia, a disease without prominent tremor, bilateral onset and a declining levodopa response.**\n"
       },
       {
         "options": [
@@ -193241,7 +193241,7 @@
         ]
       },
       {
-        "text": "\nTrap: Severe tremor can be highly disabling without identifying the motor phenotype at greater dementia risk.\n\nReference · Hazzard 8e, ch. 63, AccessMedicine p. 9."
+        "text": "\nTrap: Severe tremor is tempting as a marker of severe disease, but the nontremor pattern with bradykinesia carries the dementia risk.\n\nReference · Hazzard 8e, ch. 63, p. 985."
       }
     ]
   },
@@ -200912,7 +200912,7 @@
       2
     ],
     "t": "2023-Jun-Subspec",
-    "explanation": "**Idiopathic Parkinson disease requires bradykinesia and accepts postural instability under UK Brain Bank criteria.** Diagnosis also excludes secondary parkinsonian causes. Symmetric onset, poor levodopa response, and downward gaze palsy instead indicate atypical parkinsonism.\n\n**A. קיימים נוקשות ורעד סימטריים.** Idiopathic Parkinson disease begins asymmetrically, whereas symmetric parkinsonism suggests progressive supranuclear palsy.\n**B. ישנה תגובה מינימלית לטיפול ב- Levodopa אשר ניתן על ידי רופא המשפחה.** Idiopathic Parkinson disease typically responds to levodopa, whereas poor response signals atypical parkinsonism.\n**C. ברדיקינזיה והפרעה בהחזרים הפוסטוראלים.** Bradykinesia is mandatory, and UK Brain Bank criteria include impaired postural reflexes (p. 939-940).\n**D. הפרעה בתנועות עיניים כלפי מטה.** Downward gaze palsy characterizes progressive supranuclear palsy and argues against idiopathic Parkinson disease.\n\nTrap: Symmetric symptoms, downward gaze palsy, or levodopa nonresponse point toward atypical parkinsonism.",
+    "explanation": "**Bradykinesia must be present for a diagnosis of Parkinson disease, and the UK Brain Bank criteria use postural instability as an inclusion criterion.**\n\n**A. קיימים נוקשות ורעד סימטריים.** A symmetrical onset is one of the most helpful clues to a cause other than Parkinson disease, which usually starts on one side.\n**B. ישנה תגובה מינימלית לטיפול ב- Levodopa אשר ניתן על ידי רופא המשפחה.** A lack of substantial levodopa response points to another cause, because Parkinson disease almost always responds.\n**C. ברדיקינזיה והפרעה בהחזרים הפוסטוראלים.** Bradykinesia is required and postural instability is an inclusion criterion in the UK Brain Bank criteria.\n**D. הפרעה בתנועות עיניים כלפי מטה.** Loss of downward eye movements is a red flag for progressive supranuclear palsy rather than Parkinson disease.\n\nTrap: Symmetric tremor and rigidity are tempting as classic signs, but symmetry favors another cause, whereas bradykinesia is required.\n\nReference · Hazzard 8e, ch. 61, p. 939, Table 61-3.",
     "ref": "Hazzard 8e · p. 939-940 · Table 61-3,61-4",
     "images": [],
     "topic": 40,
@@ -200931,34 +200931,34 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". קיימים נוקשות ורעד סימטריים.** Idiopathic Parkinson disease begins asymmetrically, whereas symmetric parkinsonism suggests progressive supranuclear palsy."
+          "body": ". קיימים נוקשות ורעד סימטריים.** A symmetrical onset is one of the most helpful clues to a cause other than Parkinson disease, which usually starts on one side."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". ישנה תגובה מינימלית לטיפול ב- Levodopa אשר ניתן על ידי רופא המשפחה.** Idiopathic Parkinson disease typically responds to levodopa, whereas poor response signals atypical parkinsonism."
+          "body": ". ישנה תגובה מינימלית לטיפול ב- Levodopa אשר ניתן על ידי רופא המשפחה.** A lack of substantial levodopa response points to another cause, because Parkinson disease almost always responds."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". ברדיקינזיה והפרעה בהחזרים הפוסטוראלים.** Bradykinesia is mandatory, and UK Brain Bank criteria include impaired postural reflexes (p. 939-940)."
+          "body": ". ברדיקינזיה והפרעה בהחזרים הפוסטוראלים.** Bradykinesia is required and postural instability is an inclusion criterion in the UK Brain Bank criteria."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". הפרעה בתנועות עיניים כלפי מטה.** Downward gaze palsy characterizes progressive supranuclear palsy and argues against idiopathic Parkinson disease."
+          "body": ". הפרעה בתנועות עיניים כלפי מטה.** Loss of downward eye movements is a red flag for progressive supranuclear palsy rather than Parkinson disease."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Idiopathic Parkinson disease requires bradykinesia and accepts postural instability under UK Brain Bank criteria.** Diagnosis also excludes secondary parkinsonian causes. Symmetric onset, poor levodopa response, and downward gaze palsy instead indicate atypical parkinsonism.\n"
+        "text": "**Bradykinesia must be present for a diagnosis of Parkinson disease, and the UK Brain Bank criteria use postural instability as an inclusion criterion.**\n"
       },
       {
         "options": [
@@ -200981,7 +200981,7 @@
         ]
       },
       {
-        "text": "\nTrap: Symmetric symptoms, downward gaze palsy, or levodopa nonresponse point toward atypical parkinsonism."
+        "text": "\nTrap: Symmetric tremor and rigidity are tempting as classic signs, but symmetry favors another cause, whereas bradykinesia is required.\n\nReference · Hazzard 8e, ch. 61, p. 939, Table 61-3."
       }
     ]
   },
@@ -206053,7 +206053,7 @@
       1
     ],
     "t": "2024-May-Subspec",
-    "explanation": "**Parkinson disease features nigral dopaminergic neuron loss and misfolded α-synuclein Lewy body accumulation.** Substantia nigra pars compacta degeneration depletes striatal dopamine, causing bradykinesia and motor symptoms. Lewy pathology also involves nondopaminergic pathways like basal forebrain cholinergic neurons, driving nonmotor features.\n\n**A. קיפול לא תקין של חלבון TAU ששוקע במוח.** Tau protein accumulation defines progressive supranuclear palsy and corticobasal syndrome rather than Parkinson disease.\n**B. אובדן של נוירונים דופמינרגיים ב- SUBSTANTIA NIGRA.** Substantia nigra pars compacta degeneration depletes striatal dopamine, causing bradykinesia and motor symptoms (p. 938).\n**C. אובדן נוירונים כולינרגיים ב- BASAL GANGLIA.** Cholinergic deficits affect basal forebrain cortical projections causing cognitive decline, not primary motor dysfunction.\n**D. הפחתת ייצור של החלבון הסינפטי הנקרא α-SYNUCLEIN.** Parkinson pathology results from toxic α-synuclein misfolding and Lewy aggregation rather than reduced production.\n\nTrap: Parkinson disease involves toxic α-synuclein aggregation, not tau deposition or reduced synuclein synthesis.",
+    "explanation": "**Parkinson disease is defined by loss of dopaminergic neurons in the substantia nigra pars compacta and by Lewy bodies made of misfolded alpha-synuclein.**\n\n**A. קיפול לא תקין של חלבון TAU ששוקע במוח.** Misfolded tau underlies progressive supranuclear palsy and corticobasal syndrome, rather than Parkinson disease.\n**B. אובדן של נוירונים דופמינרגיים ב- SUBSTANTIA NIGRA.** Loss of dopaminergic neurons in the substantia nigra pars compacta is a postmortem hallmark of Parkinson disease.\n**C. אובדן נוירונים כולינרגיים ב- BASAL GANGLIA.** The motor deficit comes from loss of dopaminergic input to the basal ganglia, rather than loss of cholinergic neurons there.\n**D. הפחתת ייצור של החלבון הסינפטי הנקרא α-SYNUCLEIN.** Alpha-synuclein accumulates and misfolds into Lewy bodies, rather than being produced in smaller amounts.\n\nTrap: Abnormal protein folding is tempting because it is central to the disease, but the protein is alpha-synuclein, whereas tau defines the atypical syndromes.\n\nReference · Hazzard 8e, ch. 61, pp. 935, 939.",
     "ref": "Hazzard 8e · p. 938",
     "images": [],
     "topic": 40,
@@ -206071,34 +206071,34 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". קיפול לא תקין של חלבון TAU ששוקע במוח.** Tau protein accumulation defines progressive supranuclear palsy and corticobasal syndrome rather than Parkinson disease."
+          "body": ". קיפול לא תקין של חלבון TAU ששוקע במוח.** Misfolded tau underlies progressive supranuclear palsy and corticobasal syndrome, rather than Parkinson disease."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". אובדן של נוירונים דופמינרגיים ב- SUBSTANTIA NIGRA.** Substantia nigra pars compacta degeneration depletes striatal dopamine, causing bradykinesia and motor symptoms (p. 938)."
+          "body": ". אובדן של נוירונים דופמינרגיים ב- SUBSTANTIA NIGRA.** Loss of dopaminergic neurons in the substantia nigra pars compacta is a postmortem hallmark of Parkinson disease."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". אובדן נוירונים כולינרגיים ב- BASAL GANGLIA.** Cholinergic deficits affect basal forebrain cortical projections causing cognitive decline, not primary motor dysfunction."
+          "body": ". אובדן נוירונים כולינרגיים ב- BASAL GANGLIA.** The motor deficit comes from loss of dopaminergic input to the basal ganglia, rather than loss of cholinergic neurons there."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". הפחתת ייצור של החלבון הסינפטי הנקרא α-SYNUCLEIN.** Parkinson pathology results from toxic α-synuclein misfolding and Lewy aggregation rather than reduced production."
+          "body": ". הפחתת ייצור של החלבון הסינפטי הנקרא α-SYNUCLEIN.** Alpha-synuclein accumulates and misfolds into Lewy bodies, rather than being produced in smaller amounts."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Parkinson disease features nigral dopaminergic neuron loss and misfolded α-synuclein Lewy body accumulation.** Substantia nigra pars compacta degeneration depletes striatal dopamine, causing bradykinesia and motor symptoms. Lewy pathology also involves nondopaminergic pathways like basal forebrain cholinergic neurons, driving nonmotor features.\n"
+        "text": "**Parkinson disease is defined by loss of dopaminergic neurons in the substantia nigra pars compacta and by Lewy bodies made of misfolded alpha-synuclein.**\n"
       },
       {
         "options": [
@@ -206121,7 +206121,7 @@
         ]
       },
       {
-        "text": "\nTrap: Parkinson disease involves toxic α-synuclein aggregation, not tau deposition or reduced synuclein synthesis."
+        "text": "\nTrap: Abnormal protein folding is tempting because it is central to the disease, but the protein is alpha-synuclein, whereas tau defines the atypical syndromes.\n\nReference · Hazzard 8e, ch. 61, pp. 935, 939."
       }
     ]
   },
@@ -207174,7 +207174,7 @@
       0
     ],
     "t": "2024-May-Subspec",
-    "explanation": "**A predominant rest tremor that diminishes with voluntary movement is characteristic of Parkinson disease.** Parkinson disease typically begins asymmetrically, whereas essential tremor is a bilateral, symmetric postural and action tremor at 6–10 Hz. Tremor timing at rest versus during action distinguishes the two conditions.\n\n**A. רעד במנוחה.** Rest tremor is a supportive diagnostic criterion for Parkinson disease (p. 940-941).\n**B. רעד סימטרי.** Parkinson disease usually starts asymmetrically, and early symmetry suggests another parkinsonian syndrome.\n**C. רעד מתגבר בהושטת הידיים.** Tremor with outstretched arms is a postural tremor typical of essential tremor.\n**D. רעד מתגבר בכתיבה.** Kinetic tremor worsening during writing characterizes essential tremor, producing large, tremulous script.\n\nTrap: A tremor in both hands seems more convincing, but Parkinson disease usually starts asymmetrically; symmetric postural and action tremor is essential tremor.",
+    "explanation": "**The tremor of Parkinson disease is mainly a rest tremor, whereas essential tremor appears with posture and increases with action such as writing.**\n\n**A. רעד במנוחה.** Rest tremor is the characteristic tremor of Parkinson disease and one of the supportive criteria for its diagnosis.\n**B. רעד סימטרי.** Parkinson disease usually begins asymmetrically, and a symmetrical onset suggests another cause.\n**C. רעד מתגבר בהושטת הידיים.** Tremor on holding the arms out is postural tremor, which is typical of essential tremor.\n**D. רעד מתגבר בכתיבה.** Tremor increasing with writing is kinetic or action tremor, which also points to essential tremor.\n\nTrap: Tremor worsening with writing is tempting because it disables patients, but action tremor is typical of essential tremor, whereas Parkinson tremor is at rest.\n\nReference · Hazzard 8e, ch. 61, pp. 939–940.",
     "ref": "Hazzard 8e · p. 940-941 · Table 61-4",
     "images": [],
     "topic": 40,
@@ -207192,34 +207192,34 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". רעד במנוחה.** Rest tremor is a supportive diagnostic criterion for Parkinson disease (p. 940-941)."
+          "body": ". רעד במנוחה.** Rest tremor is the characteristic tremor of Parkinson disease and one of the supportive criteria for its diagnosis."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". רעד סימטרי.** Parkinson disease usually starts asymmetrically, and early symmetry suggests another parkinsonian syndrome."
+          "body": ". רעד סימטרי.** Parkinson disease usually begins asymmetrically, and a symmetrical onset suggests another cause."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". רעד מתגבר בהושטת הידיים.** Tremor with outstretched arms is a postural tremor typical of essential tremor."
+          "body": ". רעד מתגבר בהושטת הידיים.** Tremor on holding the arms out is postural tremor, which is typical of essential tremor."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". רעד מתגבר בכתיבה.** Kinetic tremor worsening during writing characterizes essential tremor, producing large, tremulous script."
+          "body": ". רעד מתגבר בכתיבה.** Tremor increasing with writing is kinetic or action tremor, which also points to essential tremor."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**A predominant rest tremor that diminishes with voluntary movement is characteristic of Parkinson disease.** Parkinson disease typically begins asymmetrically, whereas essential tremor is a bilateral, symmetric postural and action tremor at 6–10 Hz. Tremor timing at rest versus during action distinguishes the two conditions.\n"
+        "text": "**The tremor of Parkinson disease is mainly a rest tremor, whereas essential tremor appears with posture and increases with action such as writing.**\n"
       },
       {
         "options": [
@@ -207242,7 +207242,7 @@
         ]
       },
       {
-        "text": "\nTrap: A tremor in both hands seems more convincing, but Parkinson disease usually starts asymmetrically; symmetric postural and action tremor is essential tremor."
+        "text": "\nTrap: Tremor worsening with writing is tempting because it disables patients, but action tremor is typical of essential tremor, whereas Parkinson tremor is at rest.\n\nReference · Hazzard 8e, ch. 61, pp. 939–940."
       }
     ]
   },
@@ -208175,7 +208175,7 @@
       2
     ],
     "t": "2024-May-Subspec",
-    "explanation": "**Parkinson therapy past age 70 should start with levodopa at 400 mg/day or less.** Levodopa with carbidopa provides the greatest symptomatic relief with safer tolerability than dopamine agonists. Constipation requires separate non-anticholinergic measures such as dietary fiber or lubiprostone.\n\n**A. AMANTADINE.** Amantadine mainly treats levodopa-induced dyskinesia and causes confusion and hallucinations in older adults.\n**B. PRAMIPEXOLE.** Pramipexole causes hallucinations, confusion, sleep attacks, and edema more frequently in older adults.\n**C. LEVODOPA.** Levodopa with carbidopa offers the strongest relief with fewer neuropsychiatric effects in elders (p. 943).\n**D. ENTACAPONE.** Entacapone is a COMT inhibitor added to levodopa for fluctuations rather than untreated initial monotherapy.\n\nTrap: Avoid dopamine agonists or amantadine as initial Parkinson therapy past age 70.\n\nReference · Hazzard 8e, pp. 939, 943–944, 948, Table 61-5. Harrison 22e, pp. 3501–3503, 3507. Key note: Hazzard 8e p. 944 frames the choice by age (levodopa is “safer … in patients older than 70 years”); Harrison 22e p. 3507 reports the current recommendation to start levodopa immediately at low doses (400 mg/day or less).",
+    "explanation": "**Levodopa is the most effective drug for Parkinson symptoms, and it is safer than dopamine agonists in people older than 70.**\n\n**A. AMANTADINE.** Amantadine is an adjunct that older people often tolerate poorly because of confusion and hallucinations.\n**B. PRAMIPEXOLE.** Dopamine agonists cause more hallucinations and confusion in older adults, so levodopa is preferred after age 70.\n**C. LEVODOPA.** Levodopa is the most effective drug and the safer choice at 78, when symptoms affect his quality of life.\n**D. ENTACAPONE.** Entacapone only prolongs each levodopa dose and is taken with levodopa, so it cannot be started alone.\n\nTrap: Pramipexole is tempting because agonists delay dyskinesias, but at 78 they bring more hallucinations and confusion, whereas levodopa is safer.\n\nReference · Hazzard 8e, ch. 61, p. 944.",
     "ref": "Hazzard 8e · p. 943",
     "images": [],
     "topic": 40,
@@ -208193,34 +208193,34 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". AMANTADINE.** Amantadine mainly treats levodopa-induced dyskinesia and causes confusion and hallucinations in older adults."
+          "body": ". AMANTADINE.** Amantadine is an adjunct that older people often tolerate poorly because of confusion and hallucinations."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". PRAMIPEXOLE.** Pramipexole causes hallucinations, confusion, sleep attacks, and edema more frequently in older adults."
+          "body": ". PRAMIPEXOLE.** Dopamine agonists cause more hallucinations and confusion in older adults, so levodopa is preferred after age 70."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". LEVODOPA.** Levodopa with carbidopa offers the strongest relief with fewer neuropsychiatric effects in elders (p. 943)."
+          "body": ". LEVODOPA.** Levodopa is the most effective drug and the safer choice at 78, when symptoms affect his quality of life."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". ENTACAPONE.** Entacapone is a COMT inhibitor added to levodopa for fluctuations rather than untreated initial monotherapy."
+          "body": ". ENTACAPONE.** Entacapone only prolongs each levodopa dose and is taken with levodopa, so it cannot be started alone."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Parkinson therapy past age 70 should start with levodopa at 400 mg/day or less.** Levodopa with carbidopa provides the greatest symptomatic relief with safer tolerability than dopamine agonists. Constipation requires separate non-anticholinergic measures such as dietary fiber or lubiprostone.\n"
+        "text": "**Levodopa is the most effective drug for Parkinson symptoms, and it is safer than dopamine agonists in people older than 70.**\n"
       },
       {
         "options": [
@@ -208243,10 +208243,7 @@
         ]
       },
       {
-        "text": "\nTrap: Avoid dopamine agonists or amantadine as initial Parkinson therapy past age 70."
-      },
-      {
-        "text": "\nReference · Hazzard 8e, pp. 939, 943–944, 948, Table 61-5. Harrison 22e, pp. 3501–3503, 3507. Key note: Hazzard 8e p. 944 frames the choice by age (levodopa is “safer … in patients older than 70 years”); Harrison 22e p. 3507 reports the current recommendation to start levodopa immediately at low doses (400 mg/day or less)."
+        "text": "\nTrap: Pramipexole is tempting because agonists delay dyskinesias, but at 78 they bring more hallucinations and confusion, whereas levodopa is safer.\n\nReference · Hazzard 8e, ch. 61, p. 944."
       }
     ]
   },
@@ -211117,7 +211114,7 @@
       2
     ],
     "t": "2024-May-Subspec",
-    "explanation": "**Parkinson depression is an intrinsic feature requiring antidepressants or behavioral therapy, not dopaminergic reduction.** In contrast, impulse control disorders are dose-related dopaminergic toxicities. Off-state behavioral depression actually improves when dopaminergic control is optimized.\n\n**A. הפרעות שינה.** Dopamine agonists cause dose-dependent daytime sleepiness and sleep attacks that improve after dose reduction.\n**B. הזיות.** Excess cortical dopaminergic stimulation causes visual hallucinations that typically improve after lowering dopaminergic doses.\n**C. דיכאון.** Depression reflects intrinsic disease pathology rather than drug toxicity and needs targeted treatment (p. 947).\n**D. פסיכוזה.** Levodopa and agonist psychosis reflects dopaminergic excess and improves when medication is tapered down.\n\nTrap: Candidates often mistake intrinsic Parkinson depression for a dose-dependent dopaminergic medication toxicity.",
+    "explanation": "**Depression is part of Parkinson disease, often preceding the motor signs, so it is treated with antidepressants or cognitive behavioral therapy rather than by lowering dopaminergic drugs.**\n\n**A. הפרעות שינה.** Daytime sleepiness and sleep attacks from dopamine agonists are dose dependent and improve when the dose is reduced.\n**B. הזיות.** Drug-induced hallucinations improve when the total dopaminergic dose is reduced as far as tolerated.\n**C. דיכאון.** Depression is common and often precedes the motor signs, so it does not improve when dopaminergic drugs are lowered.\n**D. פסיכוזה.** Psychosis from levodopa and agonists improves with a reduction in these drugs, sometimes with quetiapine added.\n\nTrap: Hallucinations are tempting because they persist in advanced disease, but they improve with dose reduction, whereas depression is part of the disease.\n\nReference · Hazzard 8e, ch. 61, pp. 946–947.",
     "ref": "Hazzard 8e · p. 947",
     "images": [],
     "topic": 40,
@@ -211135,34 +211132,34 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". הפרעות שינה.** Dopamine agonists cause dose-dependent daytime sleepiness and sleep attacks that improve after dose reduction."
+          "body": ". הפרעות שינה.** Daytime sleepiness and sleep attacks from dopamine agonists are dose dependent and improve when the dose is reduced."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". הזיות.** Excess cortical dopaminergic stimulation causes visual hallucinations that typically improve after lowering dopaminergic doses."
+          "body": ". הזיות.** Drug-induced hallucinations improve when the total dopaminergic dose is reduced as far as tolerated."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". דיכאון.** Depression reflects intrinsic disease pathology rather than drug toxicity and needs targeted treatment (p. 947)."
+          "body": ". דיכאון.** Depression is common and often precedes the motor signs, so it does not improve when dopaminergic drugs are lowered."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". פסיכוזה.** Levodopa and agonist psychosis reflects dopaminergic excess and improves when medication is tapered down."
+          "body": ". פסיכוזה.** Psychosis from levodopa and agonists improves with a reduction in these drugs, sometimes with quetiapine added."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Parkinson depression is an intrinsic feature requiring antidepressants or behavioral therapy, not dopaminergic reduction.** In contrast, impulse control disorders are dose-related dopaminergic toxicities. Off-state behavioral depression actually improves when dopaminergic control is optimized.\n"
+        "text": "**Depression is part of Parkinson disease, often preceding the motor signs, so it is treated with antidepressants or cognitive behavioral therapy rather than by lowering dopaminergic drugs.**\n"
       },
       {
         "options": [
@@ -211185,7 +211182,7 @@
         ]
       },
       {
-        "text": "\nTrap: Candidates often mistake intrinsic Parkinson depression for a dose-dependent dopaminergic medication toxicity."
+        "text": "\nTrap: Hallucinations are tempting because they persist in advanced disease, but they improve with dose reduction, whereas depression is part of the disease.\n\nReference · Hazzard 8e, ch. 61, pp. 946–947."
       }
     ]
   },
@@ -213778,7 +213775,7 @@
       1
     ],
     "t": "2024-Sep-Subspec",
-    "explanation": "**Limb rest tremor is one of four MDS supportive criteria for Parkinson disease.** The other supportive criteria are a clear dopaminergic response, levodopa-induced dyskinesia, and olfactory loss or cardiac sympathetic denervation on MIBG scintigraphy. Clinically established disease requires parkinsonism, at least two supportive criteria, no absolute exclusions, and no red flags.\n\n**A. ריור מוגבר.** Drooling occurs in Parkinson disease, yet it is not a supportive criterion.\n**B. רעד במנוחה.** Rest tremor is one of the four supportive criteria (p. 940).\n**C. אטרופיה צרבלרית בהדמייה.** Cerebellar atrophy suggests multiple system atrophy or a primary ataxia. Unequivocal cerebellar signs are an absolute exclusion criterion ruling out Parkinson disease.\n**D. נפילות או קפאון בהליכה בשלב מוקדם.** Falling or freezing of gait early in the course points away from Parkinson disease, toward progressive supranuclear palsy (p. 940).\n\nTrap: Early falls and freezing sound like Parkinson disease, but they point toward progressive supranuclear palsy; rest tremor is the supportive criterion.",
+    "explanation": "**The Movement Disorder Society criteria need bradykinesia, no exclusion criteria and at least two supportive criteria: levodopa response, levodopa-induced dyskinesia, rest tremor, and olfactory loss or cardiac denervation.**\n\n**A. ריור מוגבר.** Excessive drooling is a red flag for multiple system atrophy rather than a supportive criterion for Parkinson disease.\n**B. רעד במנוחה.** Rest tremor is one of the four supportive criteria for clinically established Parkinson disease.\n**C. אטרופיה צרבלרית בהדמייה.** Cerebellar atrophy on imaging points to multiple system atrophy or a primary ataxic disorder.\n**D. נפילות או קפאון בהליכה בשלב מוקדם.** Falling or freezing early in the course is a red flag for progressive supranuclear palsy.\n\nTrap: Early falls are tempting as a Parkinson feature, but early falling or freezing is a red flag for progressive supranuclear palsy, whereas rest tremor supports Parkinson disease.\n\nReference · Hazzard 8e, ch. 61, p. 940, Table 61-3.",
     "ref": "Hazzard 8e · p. 940",
     "images": [],
     "topic": 40,
@@ -213796,34 +213793,34 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". ריור מוגבר.** Drooling occurs in Parkinson disease, yet it is not a supportive criterion."
+          "body": ". ריור מוגבר.** Excessive drooling is a red flag for multiple system atrophy rather than a supportive criterion for Parkinson disease."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". רעד במנוחה.** Rest tremor is one of the four supportive criteria (p. 940)."
+          "body": ". רעד במנוחה.** Rest tremor is one of the four supportive criteria for clinically established Parkinson disease."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". אטרופיה צרבלרית בהדמייה.** Cerebellar atrophy suggests multiple system atrophy or a primary ataxia. Unequivocal cerebellar signs are an absolute exclusion criterion ruling out Parkinson disease."
+          "body": ". אטרופיה צרבלרית בהדמייה.** Cerebellar atrophy on imaging points to multiple system atrophy or a primary ataxic disorder."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". נפילות או קפאון בהליכה בשלב מוקדם.** Falling or freezing of gait early in the course points away from Parkinson disease, toward progressive supranuclear palsy (p. 940)."
+          "body": ". נפילות או קפאון בהליכה בשלב מוקדם.** Falling or freezing early in the course is a red flag for progressive supranuclear palsy."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Limb rest tremor is one of four MDS supportive criteria for Parkinson disease.** The other supportive criteria are a clear dopaminergic response, levodopa-induced dyskinesia, and olfactory loss or cardiac sympathetic denervation on MIBG scintigraphy. Clinically established disease requires parkinsonism, at least two supportive criteria, no absolute exclusions, and no red flags.\n"
+        "text": "**The Movement Disorder Society criteria need bradykinesia, no exclusion criteria and at least two supportive criteria: levodopa response, levodopa-induced dyskinesia, rest tremor, and olfactory loss or cardiac denervation.**\n"
       },
       {
         "options": [
@@ -213846,7 +213843,7 @@
         ]
       },
       {
-        "text": "\nTrap: Early falls and freezing sound like Parkinson disease, but they point toward progressive supranuclear palsy; rest tremor is the supportive criterion."
+        "text": "\nTrap: Early falls are tempting as a Parkinson feature, but early falling or freezing is a red flag for progressive supranuclear palsy, whereas rest tremor supports Parkinson disease.\n\nReference · Hazzard 8e, ch. 61, p. 940, Table 61-3."
       }
     ]
   },
@@ -217034,7 +217031,7 @@
       1
     ],
     "t": "2024-Sep-Subspec",
-    "explanation": "**Heavy-metal exposure, pesticides, and industrial solvents are associated with higher Parkinson disease risk.** By contrast, cigarette smoking, caffeinated coffee, higher plasma uric acid, and endogenous estrogen show an inverse association with risk. No environmental factor has yet been proven to cause sporadic disease.\n\n**A. עישון סיגריות.** Cigarette smoking shows an inverse association with Parkinson disease risk in epidemiologic studies.\n**B. חשיפה למתכות כבדות כמו מנגנז.** Heavy-metal exposure is an epidemiologic risk factor for incident Parkinson disease (p. 936).\n**C. שתיית קפה מעל 5 כוסות ליום.** Caffeinated coffee shows an inverse association with Parkinson disease frequency.\n**D. מגדר נשי.** Parkinson disease is roughly 1.5 times more common in men than women.\n\nTrap: Smoking and heavy coffee sound like risks, but both show an inverse association with Parkinson disease; heavy metals such as manganese raise it.",
+    "explanation": "**Pesticides, industrial solvents and heavy metals such as manganese have been associated with a higher risk of Parkinson disease, whereas smoking and coffee are linked to lower risk.**\n\n**A. עישון סיגריות.** Cigarette smoking has a consistent inverse relationship with the risk of Parkinson disease.\n**B. חשיפה למתכות כבדות כמו מנגנז.** Heavy metals, including manganese, have been associated with a higher risk of incident Parkinson disease.\n**C. שתיית קפה מעל 5 כוסות ליום.** Caffeinated coffee consumption is consistently associated with a lower risk of Parkinson disease.\n**D. מגדר נשי.** Parkinson disease is about 1.5 times more common in men than in women.\n\nTrap: Smoking is tempting as a general risk factor, but it is consistently associated with lower risk, whereas manganese raises it.\n\nReference · Hazzard 8e, ch. 61, pp. 936–937.",
     "ref": "Hazzard 8e · p. 936",
     "images": [],
     "topic": 40,
@@ -217052,34 +217049,34 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". עישון סיגריות.** Cigarette smoking shows an inverse association with Parkinson disease risk in epidemiologic studies."
+          "body": ". עישון סיגריות.** Cigarette smoking has a consistent inverse relationship with the risk of Parkinson disease."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". חשיפה למתכות כבדות כמו מנגנז.** Heavy-metal exposure is an epidemiologic risk factor for incident Parkinson disease (p. 936)."
+          "body": ". חשיפה למתכות כבדות כמו מנגנז.** Heavy metals, including manganese, have been associated with a higher risk of incident Parkinson disease."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". שתיית קפה מעל 5 כוסות ליום.** Caffeinated coffee shows an inverse association with Parkinson disease frequency."
+          "body": ". שתיית קפה מעל 5 כוסות ליום.** Caffeinated coffee consumption is consistently associated with a lower risk of Parkinson disease."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". מגדר נשי.** Parkinson disease is roughly 1.5 times more common in men than women."
+          "body": ". מגדר נשי.** Parkinson disease is about 1.5 times more common in men than in women."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Heavy-metal exposure, pesticides, and industrial solvents are associated with higher Parkinson disease risk.** By contrast, cigarette smoking, caffeinated coffee, higher plasma uric acid, and endogenous estrogen show an inverse association with risk. No environmental factor has yet been proven to cause sporadic disease.\n"
+        "text": "**Pesticides, industrial solvents and heavy metals such as manganese have been associated with a higher risk of Parkinson disease, whereas smoking and coffee are linked to lower risk.**\n"
       },
       {
         "options": [
@@ -217102,7 +217099,7 @@
         ]
       },
       {
-        "text": "\nTrap: Smoking and heavy coffee sound like risks, but both show an inverse association with Parkinson disease; heavy metals such as manganese raise it."
+        "text": "\nTrap: Smoking is tempting as a general risk factor, but it is consistently associated with lower risk, whereas manganese raises it.\n\nReference · Hazzard 8e, ch. 61, pp. 936–937."
       }
     ]
   },
@@ -218320,7 +218317,7 @@
       1
     ],
     "t": "2024-Sep-Subspec",
-    "explanation": "**Repetitive head impacts in contact sports raise the risk of Lewy body dementia and parkinsonism.** Dementia with Lewy bodies is the most common atypical parkinsonism. Progressive supranuclear palsy, multiple system atrophy, and corticobasal syndrome each have a prevalence roughly 5%–10% that of Parkinson disease.\n\n**A. חולי פרקינסוניזם אטיפי מהווים כשליש ממקרי הפרקינסון.** Atypical syndromes are far rarer: PSP, MSA and CBS each have a prevalence about 5% to 10% of that of Parkinson disease (p. 938).\n**B. אנשים שעסקו בספורט מגע ( contact sport ) נמצאים בסיכון מוגבר לדמנציה על רקע גופיפי לוי.** Years of repetitive head impacts in contact sports are associated with neocortical Lewy body disease, which in turn is associated with parkinsonism and dementia (p. 999).\n**C. PSP- Progressive supranuclear palsy מתחיל בגילאי 80 ומעלה.** No such age rule defines PSP; it is one of the rarer atypical syndromes (p. 938).\n**D. MSA- Multiple system atrophy הינה השכיחה ביותר בקרב הפרקניסוניזם האטיפי.** Dementia with Lewy bodies is more common than the other atypical parkinsonisms (p. 938).\n\nTrap: Multiple system atrophy is the best-known parkinson-plus syndrome, but dementia with Lewy bodies is the most common atypical parkinsonism.",
+    "explanation": "**Years of repetitive head impacts in contact sports are associated with neocortical Lewy body disease, which is associated with parkinsonism and dementia.**\n\n**A. חולי פרקינסוניזם אטיפי מהווים כשליש ממקרי הפרקינסון.** Progressive supranuclear palsy, multiple system atrophy and corticobasal syndrome have a prevalence of roughly 5% to 10% of that of Parkinson disease.\n**B. אנשים שעסקו בספורט מגע ( contact sport ) נמצאים בסיכון מוגבר לדמנציה על רקע גופיפי לוי.** The number of years of contact sport exposure was associated with neocortical Lewy body disease, linked to parkinsonism and dementia.\n**C. PSP- Progressive supranuclear palsy מתחיל בגילאי 80 ומעלה.** Progressive supranuclear palsy tends to present in the sixth and seventh decades rather than after 80.\n**D. MSA- Multiple system atrophy הינה השכיחה ביותר בקרב הפרקניסוניזם האטיפי.** Dementia with Lewy bodies is more common than the other atypical parkinsonian conditions.\n\nTrap: Multiple system atrophy is tempting as the best-known atypical syndrome, but dementia with Lewy bodies is more common than the others.\n\nReference · Hazzard 8e, ch. 61, pp. 938, 943, and ch. 64, p. 999.",
     "ref": "Hazzard 8e · p. 938,941",
     "images": [],
     "topic": 40,
@@ -218338,34 +218335,34 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". חולי פרקינסוניזם אטיפי מהווים כשליש ממקרי הפרקינסון.** Atypical syndromes are far rarer: PSP, MSA and CBS each have a prevalence about 5% to 10% of that of Parkinson disease (p. 938)."
+          "body": ". חולי פרקינסוניזם אטיפי מהווים כשליש ממקרי הפרקינסון.** Progressive supranuclear palsy, multiple system atrophy and corticobasal syndrome have a prevalence of roughly 5% to 10% of that of Parkinson disease."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". אנשים שעסקו בספורט מגע ( contact sport ) נמצאים בסיכון מוגבר לדמנציה על רקע גופיפי לוי.** Years of repetitive head impacts in contact sports are associated with neocortical Lewy body disease, which in turn is associated with parkinsonism and dementia (p. 999)."
+          "body": ". אנשים שעסקו בספורט מגע ( contact sport ) נמצאים בסיכון מוגבר לדמנציה על רקע גופיפי לוי.** The number of years of contact sport exposure was associated with neocortical Lewy body disease, linked to parkinsonism and dementia."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". PSP- Progressive supranuclear palsy מתחיל בגילאי 80 ומעלה.** No such age rule defines PSP; it is one of the rarer atypical syndromes (p. 938)."
+          "body": ". PSP- Progressive supranuclear palsy מתחיל בגילאי 80 ומעלה.** Progressive supranuclear palsy tends to present in the sixth and seventh decades rather than after 80."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". MSA- Multiple system atrophy הינה השכיחה ביותר בקרב הפרקניסוניזם האטיפי.** Dementia with Lewy bodies is more common than the other atypical parkinsonisms (p. 938)."
+          "body": ". MSA- Multiple system atrophy הינה השכיחה ביותר בקרב הפרקניסוניזם האטיפי.** Dementia with Lewy bodies is more common than the other atypical parkinsonian conditions."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Repetitive head impacts in contact sports raise the risk of Lewy body dementia and parkinsonism.** Dementia with Lewy bodies is the most common atypical parkinsonism. Progressive supranuclear palsy, multiple system atrophy, and corticobasal syndrome each have a prevalence roughly 5%–10% that of Parkinson disease.\n"
+        "text": "**Years of repetitive head impacts in contact sports are associated with neocortical Lewy body disease, which is associated with parkinsonism and dementia.**\n"
       },
       {
         "options": [
@@ -218388,7 +218385,7 @@
         ]
       },
       {
-        "text": "\nTrap: Multiple system atrophy is the best-known parkinson-plus syndrome, but dementia with Lewy bodies is the most common atypical parkinsonism."
+        "text": "\nTrap: Multiple system atrophy is tempting as the best-known atypical syndrome, but dementia with Lewy bodies is more common than the others.\n\nReference · Hazzard 8e, ch. 61, pp. 938, 943, and ch. 64, p. 999."
       }
     ]
   },
@@ -218499,7 +218496,7 @@
       3
     ],
     "t": "2024-Sep-Subspec",
-    "explanation": "**Repeated binge eating in Parkinson disease is an impulse control disorder from dopamine agonists.** Other impulse control behaviors include compulsive gambling, shopping, and hypersexuality, requiring dose reduction or cessation. Levodopa more characteristically causes compulsive self-dosing known as dopamine dysregulation syndrome.\n\n**A. Levodopa.** Levodopa less often causes impulse control disorders and instead drives compulsive self-dosing dysregulation.\n**B. Amantadine.** Amantadine causes livedo reticularis, ankle edema, confusion, and hallucinations rather than binge eating.\n**C. COMT inhibitor.** Entacapone and opicapone cause dyskinesias, diarrhea, and urine discoloration rather than compulsive eating.\n**D. Dopamine Agonist.** Dopamine agonists trigger dose-dependent impulse control disorders like binge eating, requiring dose reduction (p. 944).\n\nTrap: Do not blame levodopa first when compulsive eating, gambling, or shopping emerges.",
+    "explanation": "**Binge eating is an impulse control disorder, which dopamine agonists cause far more often than levodopa.**\n\n**A. Levodopa.** Impulse control disorders can occur with levodopa, but they are much less common and less severe than with agonists.\n**B. Amantadine.** Amantadine causes livedo reticularis, ankle edema, hallucinations and confusion rather than binge eating.\n**C. COMT inhibitor.** Entacapone prolongs each levodopa dose and can increase dyskinesias, rather than causing impulse control disorders.\n**D. Dopamine Agonist.** Dopamine agonists cause compulsive gambling, shopping and binge eating, which usually need a dose reduction or stopping.\n\nTrap: Levodopa is tempting as the main dopaminergic drug, but impulse control disorders such as binge eating are much more typical of agonists.\n\nReference · Hazzard 8e, ch. 61, p. 944.",
     "ref": "Hazzard 8e · p. 944",
     "images": [],
     "topic": 40,
@@ -218517,34 +218514,34 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Levodopa.** Levodopa less often causes impulse control disorders and instead drives compulsive self-dosing dysregulation."
+          "body": ". Levodopa.** Impulse control disorders can occur with levodopa, but they are much less common and less severe than with agonists."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Amantadine.** Amantadine causes livedo reticularis, ankle edema, confusion, and hallucinations rather than binge eating."
+          "body": ". Amantadine.** Amantadine causes livedo reticularis, ankle edema, hallucinations and confusion rather than binge eating."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". COMT inhibitor.** Entacapone and opicapone cause dyskinesias, diarrhea, and urine discoloration rather than compulsive eating."
+          "body": ". COMT inhibitor.** Entacapone prolongs each levodopa dose and can increase dyskinesias, rather than causing impulse control disorders."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Dopamine Agonist.** Dopamine agonists trigger dose-dependent impulse control disorders like binge eating, requiring dose reduction (p. 944)."
+          "body": ". Dopamine Agonist.** Dopamine agonists cause compulsive gambling, shopping and binge eating, which usually need a dose reduction or stopping."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Repeated binge eating in Parkinson disease is an impulse control disorder from dopamine agonists.** Other impulse control behaviors include compulsive gambling, shopping, and hypersexuality, requiring dose reduction or cessation. Levodopa more characteristically causes compulsive self-dosing known as dopamine dysregulation syndrome.\n"
+        "text": "**Binge eating is an impulse control disorder, which dopamine agonists cause far more often than levodopa.**\n"
       },
       {
         "options": [
@@ -218567,7 +218564,7 @@
         ]
       },
       {
-        "text": "\nTrap: Do not blame levodopa first when compulsive eating, gambling, or shopping emerges."
+        "text": "\nTrap: Levodopa is tempting as the main dopaminergic drug, but impulse control disorders such as binge eating are much more typical of agonists.\n\nReference · Hazzard 8e, ch. 61, p. 944."
       }
     ]
   },
@@ -218956,7 +218953,7 @@
       1
     ],
     "t": "2024-Sep-Subspec",
-    "explanation": "**Melatonin helps treat REM sleep behavior disorder in patients with Parkinson disease.** Exogenous melatonin also shortens sleep-onset latency in primary insomnia, delayed sleep-phase syndrome, and blind patients.\n\n**A. הוכח כמשפר קושי להירדם, נדודי שינה וקושי לשמור על שינה רצופה למטופלים עם דמנציה.** This overstates the evidence; in this setting melatonin's role is for REM sleep behavior disorder (p. 947).\n**B. יכול לעזור בטיפול של הפרעת התנהגות שמתרחשת בעת חלום (RBD) למטופלים עם מחלת פרקינסון.** Melatonin treats REM sleep behavior disorder in Parkinson disease alone or alongside clonazepam (p. 947).\n**C. בנזודיאזפינים מעלים רמת מלטונין אנדוגני, לכן טיפול משולב מומלץ ביותר לשיפור השינה.** The premise is wrong; melatonin is combined with clonazepam only for REM sleep behavior disorder, not to raise melatonin levels (p. 947).\n**D. הפסקה מהירה גורמת לתסמונת גמילה.** Stopping prolonged-release melatonin lets sleep return gradually to baseline without rebound insomnia or withdrawal.\n\nTrap: Assuming melatonin treats dementia insomnia or causes withdrawal contradicts clinical trial findings.",
+    "explanation": "**Melatonin can be tried for rapid eye movement sleep behavior disorder in Parkinson disease, alone or with clonazepam, although it is less effective than clonazepam.**\n\n**A. הוכח כמשפר קושי להירדם, נדודי שינה וקושי לשמור על שינה רצופה למטופלים עם דמנציה.** A Cochrane review found low-certainty evidence that melatonin up to 10 mg may have little or no effect on sleep in dementia.\n**B. יכול לעזור בטיפול של הפרעת התנהגות שמתרחשת בעת חלום (RBD) למטופלים עם מחלת פרקינסון.** Melatonin may be tried first for dream enactment behavior in Parkinson disease and can be combined with clonazepam.\n**C. בנזודיאזפינים מעלים רמת מלטונין אנדוגני, לכן טיפול משולב מומלץ ביותר לשיפור השינה.** Melatonin is combined with clonazepam for dream enactment because each treats it, rather than because benzodiazepines raise melatonin.\n**D. הפסקה מהירה גורמת לתסמונת גמילה.** Even the melatonin-receptor agonist ramelteon shows no significant rebound insomnia or withdrawal on stopping, so withdrawal is not expected.\n\nTrap: Melatonin for insomnia in dementia is tempting because it is widely used, but evidence there is weak, whereas it may help dream enactment.\n\nReference · Hazzard 8e, ch. 44, p. 660, and ch. 60, p. 931, and ch. 61, p. 947.",
     "ref": "Hazzard 8e · p. 947",
     "images": [],
     "topic": 13,
@@ -218974,34 +218971,34 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". הוכח כמשפר קושי להירדם, נדודי שינה וקושי לשמור על שינה רצופה למטופלים עם דמנציה.** This overstates the evidence; in this setting melatonin's role is for REM sleep behavior disorder (p. 947)."
+          "body": ". הוכח כמשפר קושי להירדם, נדודי שינה וקושי לשמור על שינה רצופה למטופלים עם דמנציה.** A Cochrane review found low-certainty evidence that melatonin up to 10 mg may have little or no effect on sleep in dementia."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". יכול לעזור בטיפול של הפרעת התנהגות שמתרחשת בעת חלום (RBD) למטופלים עם מחלת פרקינסון.** Melatonin treats REM sleep behavior disorder in Parkinson disease alone or alongside clonazepam (p. 947)."
+          "body": ". יכול לעזור בטיפול של הפרעת התנהגות שמתרחשת בעת חלום (RBD) למטופלים עם מחלת פרקינסון.** Melatonin may be tried first for dream enactment behavior in Parkinson disease and can be combined with clonazepam."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". בנזודיאזפינים מעלים רמת מלטונין אנדוגני, לכן טיפול משולב מומלץ ביותר לשיפור השינה.** The premise is wrong; melatonin is combined with clonazepam only for REM sleep behavior disorder, not to raise melatonin levels (p. 947)."
+          "body": ". בנזודיאזפינים מעלים רמת מלטונין אנדוגני, לכן טיפול משולב מומלץ ביותר לשיפור השינה.** Melatonin is combined with clonazepam for dream enactment because each treats it, rather than because benzodiazepines raise melatonin."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". הפסקה מהירה גורמת לתסמונת גמילה.** Stopping prolonged-release melatonin lets sleep return gradually to baseline without rebound insomnia or withdrawal."
+          "body": ". הפסקה מהירה גורמת לתסמונת גמילה.** Even the melatonin-receptor agonist ramelteon shows no significant rebound insomnia or withdrawal on stopping, so withdrawal is not expected."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Melatonin helps treat REM sleep behavior disorder in patients with Parkinson disease.** Exogenous melatonin also shortens sleep-onset latency in primary insomnia, delayed sleep-phase syndrome, and blind patients.\n"
+        "text": "**Melatonin can be tried for rapid eye movement sleep behavior disorder in Parkinson disease, alone or with clonazepam, although it is less effective than clonazepam.**\n"
       },
       {
         "options": [
@@ -219024,7 +219021,7 @@
         ]
       },
       {
-        "text": "\nTrap: Assuming melatonin treats dementia insomnia or causes withdrawal contradicts clinical trial findings."
+        "text": "\nTrap: Melatonin for insomnia in dementia is tempting because it is widely used, but evidence there is weak, whereas it may help dream enactment.\n\nReference · Hazzard 8e, ch. 44, p. 660, and ch. 60, p. 931, and ch. 61, p. 947."
       }
     ]
   },
@@ -219396,7 +219393,7 @@
       2
     ],
     "t": "2024-Sep-Subspec",
-    "explanation": "**The primary management of peak-dose choreiform dyskinesias is reducing each individual levodopa dose—often giving smaller doses more frequently to maintain overall motor control without excessive peak synaptic dopamine spikes.** Peak-dose dyskinesias are involuntary choreiform (irregular, nonrhythmic, flowing, dance-like) or dystonic movements that emerge in long-standing Parkinson disease when plasma and synaptic brain dopamine concentrations peak after levodopa or dopamine agonist dosing. When dose adjustment alone is insufficient, adding amantadine (starting at 100 mg twice daily, up to 200 mg twice daily) can suppress dyskinesias via antiglutamatergic activity, though confusion and hallucinations limit its use in older adults.\n\nCheck when the movements occur relative to carbidopa/levodopa dosing. Diphasic dyskinesia appears as the dose starts and wears off.\n\n**A. להוסיף טיפול ב – Dopamine Agonist.** Adding a dopamine agonist increases overall dopaminergic stimulation and worsens peak-dose dyskinesias (as well as hallucinations, sleep attacks, and impulse control disorders in older adults); agonists are used to smooth motor wearing-off rather than treat chorea.\n**B. להמשיך טיפול ב- Dopicar ללא שינוי.** Leaving the current four-times-daily levodopa dose unchanged allows excessive peak synaptic dopamine concentrations to persist and continue triggering disabling choreiform movements.\n**C. להפחית מינון של Dopicar.** Lowering the individual carbidopa/levodopa dose directly blunts peak synaptic dopamine surges responsible for choreiform dyskinesias, often paired with slightly more frequent smaller doses to preserve motor benefit.\n**D. להוסיף טיפול ב-MAO-B Inhibitor.** MAO-B inhibitors slow synaptic dopamine breakdown and potentiate levodopa, exacerbating peak-dose dyskinesias unless the levodopa dose is reduced; they are instead useful for wearing-off motor fluctuations.\n\nTrap: Mistaking involuntary dance-like movements for undertreated Parkinson disease leads to adding dopaminergic enhancers, which further intensify peak-dose chorea.\n\nReference · Hazzard's Geriatric Medicine and Gerontology, 8e, Ch. 61, p. 946.",
+    "explanation": "**Dance-like chorea after years of levodopa is a peak-dose dyskinesia, which settles when each individual dose is reduced, if necessary taken more often.**\n\n**A. להוסיף טיפול ב – Dopamine Agonist.** Adding a dopamine agonist increases dopaminergic stimulation and so worsens dyskinesias that occur at peak levels.\n**B. להמשיך טיפול ב- Dopicar ללא שינוי.** Peak-dose dyskinesias reflect too much dopamine at the peak, so leaving the dose unchanged leaves the movements.\n**C. להפחית מינון של Dopicar.** Reducing the individual dose resolves peak-dose dyskinesias, although doses may need to be taken more often.\n**D. להוסיף טיפול ב-MAO-B Inhibitor.** A monoamine oxidase B inhibitor potentiates levodopa, which would worsen peak-dose dyskinesias.\n\nTrap: Adding a monoamine oxidase B inhibitor is tempting for advanced disease, but it potentiates levodopa and worsens peak-dose movements.\n\nReference · Hazzard 8e, ch. 61, pp. 945–946.",
     "ref": "Hazzard 8e · p. 946",
     "images": [],
     "topic": 40,
@@ -219414,34 +219411,34 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". להוסיף טיפול ב – Dopamine Agonist.** Adding a dopamine agonist increases overall dopaminergic stimulation and worsens peak-dose dyskinesias (as well as hallucinations, sleep attacks, and impulse control disorders in older adults); agonists are used to smooth motor wearing-off rather than treat chorea."
+          "body": ". להוסיף טיפול ב – Dopamine Agonist.** Adding a dopamine agonist increases dopaminergic stimulation and so worsens dyskinesias that occur at peak levels."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". להמשיך טיפול ב- Dopicar ללא שינוי.** Leaving the current four-times-daily levodopa dose unchanged allows excessive peak synaptic dopamine concentrations to persist and continue triggering disabling choreiform movements."
+          "body": ". להמשיך טיפול ב- Dopicar ללא שינוי.** Peak-dose dyskinesias reflect too much dopamine at the peak, so leaving the dose unchanged leaves the movements."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". להפחית מינון של Dopicar.** Lowering the individual carbidopa/levodopa dose directly blunts peak synaptic dopamine surges responsible for choreiform dyskinesias, often paired with slightly more frequent smaller doses to preserve motor benefit."
+          "body": ". להפחית מינון של Dopicar.** Reducing the individual dose resolves peak-dose dyskinesias, although doses may need to be taken more often."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". להוסיף טיפול ב-MAO-B Inhibitor.** MAO-B inhibitors slow synaptic dopamine breakdown and potentiate levodopa, exacerbating peak-dose dyskinesias unless the levodopa dose is reduced; they are instead useful for wearing-off motor fluctuations."
+          "body": ". להוסיף טיפול ב-MAO-B Inhibitor.** A monoamine oxidase B inhibitor potentiates levodopa, which would worsen peak-dose dyskinesias."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**The primary management of peak-dose choreiform dyskinesias is reducing each individual levodopa dose—often giving smaller doses more frequently to maintain overall motor control without excessive peak synaptic dopamine spikes.** Peak-dose dyskinesias are involuntary choreiform (irregular, nonrhythmic, flowing, dance-like) or dystonic movements that emerge in long-standing Parkinson disease when plasma and synaptic brain dopamine concentrations peak after levodopa or dopamine agonist dosing. When dose adjustment alone is insufficient, adding amantadine (starting at 100 mg twice daily, up to 200 mg twice daily) can suppress dyskinesias via antiglutamatergic activity, though confusion and hallucinations limit its use in older adults.\n\nCheck when the movements occur relative to carbidopa/levodopa dosing. Diphasic dyskinesia appears as the dose starts and wears off.\n"
+        "text": "**Dance-like chorea after years of levodopa is a peak-dose dyskinesia, which settles when each individual dose is reduced, if necessary taken more often.**\n"
       },
       {
         "options": [
@@ -219464,7 +219461,7 @@
         ]
       },
       {
-        "text": "\nTrap: Mistaking involuntary dance-like movements for undertreated Parkinson disease leads to adding dopaminergic enhancers, which further intensify peak-dose chorea.\n\nReference · Hazzard's Geriatric Medicine and Gerontology, 8e, Ch. 61, p. 946."
+        "text": "\nTrap: Adding a monoamine oxidase B inhibitor is tempting for advanced disease, but it potentiates levodopa and worsens peak-dose movements.\n\nReference · Hazzard 8e, ch. 61, pp. 945–946."
       }
     ],
     "sourceOptionOrder": true
@@ -228341,7 +228338,7 @@
       2
     ],
     "t": "2026-Jun-Subspec",
-    "explanation": "**Bradykinesia, especially fine distal motor dexterity, and rigidity in the arms and legs improve the most with levodopa.** Levodopa replaces the nigrostriatal dopamine deficit; features driven by nondopaminergic changes respond poorly.\n\n**A. רעד ודיספגיה.** Rest tremor improves in some patients, but dysphagia is an axial feature that is often medication refractory (p. 939).\n**B. רעד והפרעה אוטונומית.** Rest tremor improves in some patients, but autonomic symptoms come from Lewy body disease outside the nigrostriatal pathway and often predate the motor features by years (p. 939).\n**C. ברדיקינזיה ונוקשות בגפיים.** Both are the features that improve most with levodopa (p. 939).\n**D. ברדיקינזיה והיפופניה.** Bradykinesia responds, but hypophonia is an axial feature that is often medication refractory (p. 939).\n\nTrap: Pairing a classic levodopa-responsive sign (bradykinesia or tremor) with an axial nondopaminergic feature (hypophonia or dysphagia) disqualifies the entire combination.\n\nReference · Hazzard's Geriatric Medicine and Gerontology, 8e, Ch. 61, p. 939.",
+    "explanation": "**Bradykinesia, especially fine distal dexterity, and rigidity of the arms and legs improve most with levodopa, whereas axial features such as hypophonia and dysphagia often do not.**\n\n**A. רעד ודיספגיה.** Dysphagia is an axial feature that is often medication refractory, and tremor responds less predictably.\n**B. רעד והפרעה אוטונומית.** Autonomic dysfunction does not improve with levodopa, which may even lower blood pressure.\n**C. ברדיקינזיה ונוקשות בגפיים.** Bradykinesia and limb rigidity are the features that improve most with levodopa or dopamine agonists.\n**D. ברדיקינזיה והיפופניה.** Hypophonia is an axial feature that is often medication refractory, despite the bradykinesia improving.\n\nTrap: Bradykinesia with hypophonia is tempting because bradykinesia responds, but hypophonia is an axial feature that often resists levodopa.\n\nReference · Hazzard 8e, ch. 61, pp. 939, 948.",
     "ref": "Hazzard 8e · p. 939",
     "images": [],
     "topic": 40,
@@ -228359,34 +228356,34 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". רעד ודיספגיה.** Rest tremor improves in some patients, but dysphagia is an axial feature that is often medication refractory (p. 939)."
+          "body": ". רעד ודיספגיה.** Dysphagia is an axial feature that is often medication refractory, and tremor responds less predictably."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". רעד והפרעה אוטונומית.** Rest tremor improves in some patients, but autonomic symptoms come from Lewy body disease outside the nigrostriatal pathway and often predate the motor features by years (p. 939)."
+          "body": ". רעד והפרעה אוטונומית.** Autonomic dysfunction does not improve with levodopa, which may even lower blood pressure."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". ברדיקינזיה ונוקשות בגפיים.** Both are the features that improve most with levodopa (p. 939)."
+          "body": ". ברדיקינזיה ונוקשות בגפיים.** Bradykinesia and limb rigidity are the features that improve most with levodopa or dopamine agonists."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". ברדיקינזיה והיפופניה.** Bradykinesia responds, but hypophonia is an axial feature that is often medication refractory (p. 939)."
+          "body": ". ברדיקינזיה והיפופניה.** Hypophonia is an axial feature that is often medication refractory, despite the bradykinesia improving."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Bradykinesia, especially fine distal motor dexterity, and rigidity in the arms and legs improve the most with levodopa.** Levodopa replaces the nigrostriatal dopamine deficit; features driven by nondopaminergic changes respond poorly.\n"
+        "text": "**Bradykinesia, especially fine distal dexterity, and rigidity of the arms and legs improve most with levodopa, whereas axial features such as hypophonia and dysphagia often do not.**\n"
       },
       {
         "options": [
@@ -228409,7 +228406,7 @@
         ]
       },
       {
-        "text": "\nTrap: Pairing a classic levodopa-responsive sign (bradykinesia or tremor) with an axial nondopaminergic feature (hypophonia or dysphagia) disqualifies the entire combination.\n\nReference · Hazzard's Geriatric Medicine and Gerontology, 8e, Ch. 61, p. 939."
+        "text": "\nTrap: Bradykinesia with hypophonia is tempting because bradykinesia responds, but hypophonia is an axial feature that often resists levodopa.\n\nReference · Hazzard 8e, ch. 61, pp. 939, 948."
       }
     ]
   },
@@ -229752,7 +229749,7 @@
       3
     ],
     "t": "2026-Jun-Subspec",
-    "explanation": "**Asymmetric hand rest tremor favors idiopathic Parkinson disease over atypical parkinsonian syndromes.** Substantial levodopa responsiveness, levodopa-induced dyskinesias, and olfactory loss further support this diagnosis.\n\n**A. התפתחות דיסטוניה תחת טיפול ב-Levodopa במינון נמוך.** Early craniocervical dystonia triggered by low-dose levodopa without limb dyskinesia suggests multiple system atrophy.\n**B. Freezing gait ולחץ דם תנוחתי כתסמינים התחלתיים.** Early freezing indicates progressive supranuclear palsy, whereas non-drug orthostatic hypotension indicates multiple system atrophy.\n**C. התפתחות דמנציה שנה מהופעת תסמינים מוטוריים.** Dementia appearing within 1 year of motor onset defines Lewy body dementia, not Parkinson disease.\n**D. התחלת רעד א-סימטרי בידיים במנוחה.** Asymmetric onset and rest tremor with good levodopa response predict idiopathic Parkinson disease (p. 939-940).\n\nTrap: Early dysautonomia, freezing, or dementia mimics Parkinson disease despite signaling atypical parkinsonism.",
+    "explanation": "**Parkinson disease usually starts asymmetrically with rest tremor, whereas early falls, early autonomic failure and early dementia point to atypical parkinsonism.**\n\n**A. התפתחות דיסטוניה תחת טיפול ב-Levodopa במינון נמוך.** Dystonia induced by low-dose levodopa is a red flag for multiple system atrophy.\n**B. Freezing gait ולחץ דם תנוחתי כתסמינים התחלתיים.** Early falls or freezing suggest progressive supranuclear palsy, and pronounced postural hypotension suggests multiple system atrophy.\n**C. התפתחות דמנציה שנה מהופעת תסמינים מוטוריים.** Dementia within 1 year of motor onset defines dementia with Lewy bodies rather than Parkinson disease.\n**D. התחלת רעד א-סימטרי בידיים במנוחה.** An asymmetric onset with rest tremor is the typical beginning of Parkinson disease.\n\nTrap: Dementia within a year is tempting because cognitive decline occurs in Parkinson disease, but the 1-year rule assigns it to dementia with Lewy bodies.\n\nReference · Hazzard 8e, ch. 61, pp. 939–940, Table 61-3.",
     "ref": "Hazzard 8e · p. 939-940 · Table 61-3",
     "images": [],
     "topic": 40,
@@ -229770,34 +229767,34 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". התפתחות דיסטוניה תחת טיפול ב-Levodopa במינון נמוך.** Early craniocervical dystonia triggered by low-dose levodopa without limb dyskinesia suggests multiple system atrophy."
+          "body": ". התפתחות דיסטוניה תחת טיפול ב-Levodopa במינון נמוך.** Dystonia induced by low-dose levodopa is a red flag for multiple system atrophy."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Freezing gait ולחץ דם תנוחתי כתסמינים התחלתיים.** Early freezing indicates progressive supranuclear palsy, whereas non-drug orthostatic hypotension indicates multiple system atrophy."
+          "body": ". Freezing gait ולחץ דם תנוחתי כתסמינים התחלתיים.** Early falls or freezing suggest progressive supranuclear palsy, and pronounced postural hypotension suggests multiple system atrophy."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". התפתחות דמנציה שנה מהופעת תסמינים מוטוריים.** Dementia appearing within 1 year of motor onset defines Lewy body dementia, not Parkinson disease."
+          "body": ". התפתחות דמנציה שנה מהופעת תסמינים מוטוריים.** Dementia within 1 year of motor onset defines dementia with Lewy bodies rather than Parkinson disease."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". התחלת רעד א-סימטרי בידיים במנוחה.** Asymmetric onset and rest tremor with good levodopa response predict idiopathic Parkinson disease (p. 939-940)."
+          "body": ". התחלת רעד א-סימטרי בידיים במנוחה.** An asymmetric onset with rest tremor is the typical beginning of Parkinson disease."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Asymmetric hand rest tremor favors idiopathic Parkinson disease over atypical parkinsonian syndromes.** Substantial levodopa responsiveness, levodopa-induced dyskinesias, and olfactory loss further support this diagnosis.\n"
+        "text": "**Parkinson disease usually starts asymmetrically with rest tremor, whereas early falls, early autonomic failure and early dementia point to atypical parkinsonism.**\n"
       },
       {
         "options": [
@@ -229820,7 +229817,7 @@
         ]
       },
       {
-        "text": "\nTrap: Early dysautonomia, freezing, or dementia mimics Parkinson disease despite signaling atypical parkinsonism."
+        "text": "\nTrap: Dementia within a year is tempting because cognitive decline occurs in Parkinson disease, but the 1-year rule assigns it to dementia with Lewy bodies.\n\nReference · Hazzard 8e, ch. 61, pp. 939–940, Table 61-3."
       }
     ]
   },
@@ -232336,7 +232333,7 @@
       1
     ],
     "t": "2026-Jun-Subspec",
-    "explanation": "**Severe early autonomic failure favors multiple system atrophy (MSA) over Parkinson disease (PD).** Prominent orthostatic hypotension, urinary incontinence, and erectile dysfunction alongside cerebellar ataxia and preserved cognition characterize MSA. Although mild-to-moderate dysautonomia occurs in PD, severe early multisystem failure points to MSA.\n\n**A. נוכחות רעד.** Rest tremor is an inclusion criterion for Parkinson disease, not a pointer to MSA (p. 941).\n**B. דיספונקציה אוטונומית קשה ומוקדמת.** Pronounced postural hypotension and autonomic dysfunction not due to medication point to MSA rather than Parkinson disease (pp. 940–941).\n**C. התחלה אסימטרית של המחלה.** Asymmetric onset supports Parkinson disease (p. 941).\n**D. הזיות ראייה.** Early dementia or hallucinations point to dementia with Lewy bodies, not MSA (p. 940).\n\nTrap: Mild dysautonomia occurs in Parkinson disease, unlike severe early multisystem failure in MSA.",
+    "explanation": "**Severe early autonomic failure, with orthostatic hypotension, urinary and erectile dysfunction, alongside cerebellar ataxia and preserved cognition, favors multiple system atrophy over Parkinson disease.**\n\n**A. נוכחות רעד.** Tremor occurs in Parkinson disease and does not separate the two conditions.\n**B. דיספונקציה אוטונומית קשה ומוקדמת.** Autonomic failure is seen mildly in Parkinson disease but is prominent and early in multiple system atrophy.\n**C. התחלה אסימטרית של המחלה.** An asymmetric onset favors Parkinson disease rather than multiple system atrophy.\n**D. הזיות ראייה.** Visual hallucinations point to dementia with Lewy bodies or medication effects, whereas cognition is not typically affected in multiple system atrophy.\n\nTrap: Visual hallucinations are tempting as an atypical feature, but they point to Lewy body disease, whereas severe early dysautonomia points to multiple system atrophy.\n\nReference · Hazzard 8e, ch. 61, pp. 939, 943.",
     "ref": "Hazzard 8e · p. 941 · Table 61-4",
     "images": [],
     "topic": 40,
@@ -232354,34 +232351,34 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". נוכחות רעד.** Rest tremor is an inclusion criterion for Parkinson disease, not a pointer to MSA (p. 941)."
+          "body": ". נוכחות רעד.** Tremor occurs in Parkinson disease and does not separate the two conditions."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". דיספונקציה אוטונומית קשה ומוקדמת.** Pronounced postural hypotension and autonomic dysfunction not due to medication point to MSA rather than Parkinson disease (pp. 940–941)."
+          "body": ". דיספונקציה אוטונומית קשה ומוקדמת.** Autonomic failure is seen mildly in Parkinson disease but is prominent and early in multiple system atrophy."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". התחלה אסימטרית של המחלה.** Asymmetric onset supports Parkinson disease (p. 941)."
+          "body": ". התחלה אסימטרית של המחלה.** An asymmetric onset favors Parkinson disease rather than multiple system atrophy."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". הזיות ראייה.** Early dementia or hallucinations point to dementia with Lewy bodies, not MSA (p. 940)."
+          "body": ". הזיות ראייה.** Visual hallucinations point to dementia with Lewy bodies or medication effects, whereas cognition is not typically affected in multiple system atrophy."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Severe early autonomic failure favors multiple system atrophy (MSA) over Parkinson disease (PD).** Prominent orthostatic hypotension, urinary incontinence, and erectile dysfunction alongside cerebellar ataxia and preserved cognition characterize MSA. Although mild-to-moderate dysautonomia occurs in PD, severe early multisystem failure points to MSA.\n"
+        "text": "**Severe early autonomic failure, with orthostatic hypotension, urinary and erectile dysfunction, alongside cerebellar ataxia and preserved cognition, favors multiple system atrophy over Parkinson disease.**\n"
       },
       {
         "options": [
@@ -232404,7 +232401,7 @@
         ]
       },
       {
-        "text": "\nTrap: Mild dysautonomia occurs in Parkinson disease, unlike severe early multisystem failure in MSA."
+        "text": "\nTrap: Visual hallucinations are tempting as an atypical feature, but they point to Lewy body disease, whereas severe early dysautonomia points to multiple system atrophy.\n\nReference · Hazzard 8e, ch. 61, pp. 939, 943."
       }
     ]
   },
@@ -233751,7 +233748,7 @@
       2
     ],
     "t": "2026-Jun-Subspec",
-    "explanation": "**Drug-induced hallucinations in Parkinson disease are treated first by reducing the total dopaminergic dose as far as the patient tolerates.** Hallucinations, confusion and delusions are complications of dopaminergic therapy; a review also stops other drugs that worsen encephalopathy, such as benzodiazepines, anticholinergics and opioids.\n\n**A. התחלת Haloperidol.** Haloperidol blocks dopamine and worsens parkinsonism; when an antipsychotic is needed, it is quetiapine or pimavanserin, then clozapine, which does not worsen motor features (p. 946).\n**B. התחלת Entacapone.** Reversed: entacapone, a COMT inhibitor, prolongs each levodopa dose and so adds to the dopaminergic load that causes the hallucinations (p. 945).\n**C. הפחתת העומס התרופתי הדופמינרגי.** Lowering the total dopaminergic dose, as far as tolerated, treats the cause (p. 946).\n**D. הפסקה מיידית של כל התרופות לפרקינסון.** Sudden withdrawal of levodopa can cause a neuroleptic malignant-like syndrome; even a temporary withdrawal is done stepwise over 3 days (p. 946).\n\nTrap: Stopping every Parkinson drug seems the fastest fix, but sudden withdrawal of levodopa can cause a neuroleptic malignant-like syndrome; reduce the dopaminergic load stepwise.",
+    "explanation": "**When infection, metabolic causes and acute brain lesions are excluded, drug-induced hallucinations are first managed by reducing the total dopaminergic dose as far as tolerated.**\n\n**A. התחלת Haloperidol.** Typical neuroleptics such as haloperidol worsen parkinsonism and should be avoided.\n**B. התחלת Entacapone.** Entacapone enhances levodopa's effect, which would increase rather than reduce dopaminergic stimulation.\n**C. הפחתת העומס התרופתי הדופמינרגי.** Reducing dopaminergic medication is the first step, because these drugs cause the hallucinations and confusion.\n**D. הפסקה מיידית של כל התרופות לפרקינסון.** Withdrawal is done stepwise over 3 days, because sudden levodopa withdrawal can cause a neuroleptic malignant-like syndrome.\n\nTrap: Stopping all Parkinson drugs at once is tempting for severe confusion, but sudden withdrawal risks a neuroleptic malignant-like syndrome.\n\nReference · Hazzard 8e, ch. 61, pp. 946–947.",
     "ref": "Hazzard 8e · p. 946",
     "images": [],
     "topic": 40,
@@ -233769,34 +233766,34 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". התחלת Haloperidol.** Haloperidol blocks dopamine and worsens parkinsonism; when an antipsychotic is needed, it is quetiapine or pimavanserin, then clozapine, which does not worsen motor features (p. 946)."
+          "body": ". התחלת Haloperidol.** Typical neuroleptics such as haloperidol worsen parkinsonism and should be avoided."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". התחלת Entacapone.** Reversed: entacapone, a COMT inhibitor, prolongs each levodopa dose and so adds to the dopaminergic load that causes the hallucinations (p. 945)."
+          "body": ". התחלת Entacapone.** Entacapone enhances levodopa's effect, which would increase rather than reduce dopaminergic stimulation."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". הפחתת העומס התרופתי הדופמינרגי.** Lowering the total dopaminergic dose, as far as tolerated, treats the cause (p. 946)."
+          "body": ". הפחתת העומס התרופתי הדופמינרגי.** Reducing dopaminergic medication is the first step, because these drugs cause the hallucinations and confusion."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". הפסקה מיידית של כל התרופות לפרקינסון.** Sudden withdrawal of levodopa can cause a neuroleptic malignant-like syndrome; even a temporary withdrawal is done stepwise over 3 days (p. 946)."
+          "body": ". הפסקה מיידית של כל התרופות לפרקינסון.** Withdrawal is done stepwise over 3 days, because sudden levodopa withdrawal can cause a neuroleptic malignant-like syndrome."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Drug-induced hallucinations in Parkinson disease are treated first by reducing the total dopaminergic dose as far as the patient tolerates.** Hallucinations, confusion and delusions are complications of dopaminergic therapy; a review also stops other drugs that worsen encephalopathy, such as benzodiazepines, anticholinergics and opioids.\n"
+        "text": "**When infection, metabolic causes and acute brain lesions are excluded, drug-induced hallucinations are first managed by reducing the total dopaminergic dose as far as tolerated.**\n"
       },
       {
         "options": [
@@ -233819,7 +233816,7 @@
         ]
       },
       {
-        "text": "\nTrap: Stopping every Parkinson drug seems the fastest fix, but sudden withdrawal of levodopa can cause a neuroleptic malignant-like syndrome; reduce the dopaminergic load stepwise."
+        "text": "\nTrap: Stopping all Parkinson drugs at once is tempting for severe confusion, but sudden withdrawal risks a neuroleptic malignant-like syndrome.\n\nReference · Hazzard 8e, ch. 61, pp. 946–947."
       }
     ]
   },
@@ -234458,7 +234455,7 @@
       0
     ],
     "t": "2026-Jun-Subspec",
-    "explanation": "**End-of-dose wearing-off is treated by giving levodopa more frequently or adding a COMT inhibitor.** With time the \"on\" response to each dose becomes shorter; more frequent dosing is the simplest approach, and an MAO-B inhibitor or a dopamine agonist can also help.\n\n**A. העלאת תדירות מתן Levodopa או הוספת מעכב COMT.** More frequent dosing is the simplest approach to wearing-off, and COMT inhibitors such as entacapone, given with each levodopa dose, are useful for it (p. 945).\n**B. הפסקת Carbidopa/Levodopa ומעבר למונותרפיה באגוניסט דופמינרגי.** Dopamine agonists are weaker than levodopa and are added rather than substituted.\n**C. טיפול ב- Quetiapine להפחתת התנודותיות.** Quetiapine treats drug-induced psychosis in Parkinson disease, not motor fluctuations. Antipsychotics do not treat wearing-off and are avoided without psychosis.\n**D. התחלת Deep Brain Stimulation בהקדם.** Deep brain stimulation is reserved for complications failing medical therapy adjustments.\n\nTrap: Switching to a dopamine agonist seems to smooth fluctuations, but agonists are weaker than levodopa and are added, not substituted; shorten the dosing interval or add a COMT inhibitor.",
+    "explanation": "**Symptoms returning before each dose are wearing-off, managed by more frequent levodopa dosing or by adding a catechol-O-methyltransferase inhibitor that prolongs each dose.**\n\n**A. העלאת תדירות מתן Levodopa או הוספת מעכב COMT.** More frequent dosing is the simplest approach, and a catechol-O-methyltransferase inhibitor extends each dose's action.\n**B. הפסקת Carbidopa/Levodopa ומעבר למונותרפיה באגוניסט דופמינרגי.** Dopamine agonists are less potent than levodopa and cause more hallucinations, so they are added rather than substituted.\n**C. טיפול ב- Quetiapine להפחתת התנודותיות.** Quetiapine treats drug-induced psychosis and does not reduce motor fluctuations.\n**D. התחלת Deep Brain Stimulation בהקדם.** Deep brain stimulation is for motor complications that remain difficult despite medication adjustment.\n\nTrap: Deep brain stimulation is tempting for motor fluctuations, but wearing-off is first managed by adjusting levodopa dosing.\n\nReference · Hazzard 8e, ch. 61, pp. 945, 949.",
     "ref": "Hazzard 8e · p. 945",
     "images": [],
     "topic": 40,
@@ -234476,34 +234473,34 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". העלאת תדירות מתן Levodopa או הוספת מעכב COMT.** More frequent dosing is the simplest approach to wearing-off, and COMT inhibitors such as entacapone, given with each levodopa dose, are useful for it (p. 945)."
+          "body": ". העלאת תדירות מתן Levodopa או הוספת מעכב COMT.** More frequent dosing is the simplest approach, and a catechol-O-methyltransferase inhibitor extends each dose's action."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". הפסקת Carbidopa/Levodopa ומעבר למונותרפיה באגוניסט דופמינרגי.** Dopamine agonists are weaker than levodopa and are added rather than substituted."
+          "body": ". הפסקת Carbidopa/Levodopa ומעבר למונותרפיה באגוניסט דופמינרגי.** Dopamine agonists are less potent than levodopa and cause more hallucinations, so they are added rather than substituted."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". טיפול ב- Quetiapine להפחתת התנודותיות.** Quetiapine treats drug-induced psychosis in Parkinson disease, not motor fluctuations. Antipsychotics do not treat wearing-off and are avoided without psychosis."
+          "body": ". טיפול ב- Quetiapine להפחתת התנודותיות.** Quetiapine treats drug-induced psychosis and does not reduce motor fluctuations."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". התחלת Deep Brain Stimulation בהקדם.** Deep brain stimulation is reserved for complications failing medical therapy adjustments."
+          "body": ". התחלת Deep Brain Stimulation בהקדם.** Deep brain stimulation is for motor complications that remain difficult despite medication adjustment."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**End-of-dose wearing-off is treated by giving levodopa more frequently or adding a COMT inhibitor.** With time the \"on\" response to each dose becomes shorter; more frequent dosing is the simplest approach, and an MAO-B inhibitor or a dopamine agonist can also help.\n"
+        "text": "**Symptoms returning before each dose are wearing-off, managed by more frequent levodopa dosing or by adding a catechol-O-methyltransferase inhibitor that prolongs each dose.**\n"
       },
       {
         "options": [
@@ -234526,7 +234523,7 @@
         ]
       },
       {
-        "text": "\nTrap: Switching to a dopamine agonist seems to smooth fluctuations, but agonists are weaker than levodopa and are added, not substituted; shorten the dosing interval or add a COMT inhibitor."
+        "text": "\nTrap: Deep brain stimulation is tempting for motor fluctuations, but wearing-off is first managed by adjusting levodopa dosing.\n\nReference · Hazzard 8e, ch. 61, pp. 945, 949."
       }
     ]
   },
@@ -236957,7 +236954,7 @@
       3
     ],
     "t": "2025-Jun-Subspec",
-    "explanation": "**Levodopa causes more motor fluctuations and dyskinesias than dopamine agonists in Parkinson disease.** Higher potency and a shorter half-life lead to wearing-off and dyskinesias in over half of patients within 5 years. Dopamine agonists also carry higher rates of impulse control disorders.\n\n**A. בצקת בקרסוליים.** Peripheral ankle edema occurs significantly more often with dopamine agonists than with levodopa therapy.\n**B. ישנוניות בשעות היום.** Daytime somnolence and sudden sleep attacks occur more frequently with dopamine agonists than levodopa.\n**C. הלוצינציות.** Hallucinations, confusion, and psychosis are substantially more common with dopamine agonists in older adults.\n**D. פלוקטואציות מוטוריות.** Levodopa's short duration and high potency cause more motor fluctuations than dopamine agonists (p. 943,964).\n\nTrap: Confusing agonist neuropsychiatric side effects with levodopa reverses the risk of motor fluctuations.",
+    "explanation": "**Levodopa causes more wearing-off and dyskinesias than dopamine agonists, whereas agonists cause more hallucinations, daytime drowsiness and ankle edema.**\n\n**A. בצקת בקרסוליים.** Ankle edema is more likely with dopamine agonists, whereas levodopa causes it less often.\n**B. ישנוניות בשעות היום.** Daytime drowsiness and sleep attacks are more likely with dopamine agonists than with levodopa.\n**C. הלוצינציות.** Dopamine agonists are more likely than levodopa to cause hallucinations, especially in older adults.\n**D. פלוקטואציות מוטוריות.** Over half of patients develop wearing-off or dyskinesias after 5 years of levodopa, more than with agonists.\n\nTrap: Hallucinations are tempting as a levodopa effect, but agonists cause them more often, whereas motor fluctuations are more common with levodopa.\n\nReference · Hazzard 8e, ch. 61, pp. 943–944.",
     "ref": "Hazzard 8e · p. 943,964",
     "images": [],
     "topic": 40,
@@ -236977,34 +236974,34 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". בצקת בקרסוליים.** Peripheral ankle edema occurs significantly more often with dopamine agonists than with levodopa therapy."
+          "body": ". בצקת בקרסוליים.** Ankle edema is more likely with dopamine agonists, whereas levodopa causes it less often."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". ישנוניות בשעות היום.** Daytime somnolence and sudden sleep attacks occur more frequently with dopamine agonists than levodopa."
+          "body": ". ישנוניות בשעות היום.** Daytime drowsiness and sleep attacks are more likely with dopamine agonists than with levodopa."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". הלוצינציות.** Hallucinations, confusion, and psychosis are substantially more common with dopamine agonists in older adults."
+          "body": ". הלוצינציות.** Dopamine agonists are more likely than levodopa to cause hallucinations, especially in older adults."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". פלוקטואציות מוטוריות.** Levodopa's short duration and high potency cause more motor fluctuations than dopamine agonists (p. 943,964)."
+          "body": ". פלוקטואציות מוטוריות.** Over half of patients develop wearing-off or dyskinesias after 5 years of levodopa, more than with agonists."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Levodopa causes more motor fluctuations and dyskinesias than dopamine agonists in Parkinson disease.** Higher potency and a shorter half-life lead to wearing-off and dyskinesias in over half of patients within 5 years. Dopamine agonists also carry higher rates of impulse control disorders.\n"
+        "text": "**Levodopa causes more wearing-off and dyskinesias than dopamine agonists, whereas agonists cause more hallucinations, daytime drowsiness and ankle edema.**\n"
       },
       {
         "options": [
@@ -237027,7 +237024,7 @@
         ]
       },
       {
-        "text": "\nTrap: Confusing agonist neuropsychiatric side effects with levodopa reverses the risk of motor fluctuations."
+        "text": "\nTrap: Hallucinations are tempting as a levodopa effect, but agonists cause them more often, whereas motor fluctuations are more common with levodopa.\n\nReference · Hazzard 8e, ch. 61, pp. 943–944."
       }
     ]
   },
@@ -241735,7 +241732,7 @@
       2
     ],
     "t": "2025-Jun-Subspec",
-    "explanation": "**Dopamine transporter SPECT distinguishes Parkinson disease from essential tremor (and drug-induced parkinsonism), but it cannot differentiate Parkinson disease from neurodegenerative atypical parkinsonian syndromes.** Dopamine transporter single-photon emission computed tomography (I-123 ioflupane SPECT, or DaTscan) provides molecular imaging of presynaptic nigrostriatal dopaminergic nerve terminals.\n\n**A. Progressive Supranuclear Palsy (PSP).** PSP causes tau-mediated degeneration of the substantia nigra and basal ganglia, yielding abnormal reduced striatal uptake indistinguishable from Parkinson disease on DaT SPECT; it is separated clinically by vertical gaze palsy and early falls.\n**B. Dementia with Lewy Bodies (DLB).** DLB involves cortical and nigrostriatal α-synucleinopathy with loss of dopaminergic terminals, producing an abnormal DaT SPECT scan similar to Parkinson disease; early dementia within 1 year of motor onset and visual hallucinations distinguish it clinically.\n**C. Essential Tremor.** Essential tremor does not involve nigrostriatal dopaminergic degeneration, so striatal I-123 ioflupane uptake remains normal—making DaT SPECT specifically approved to separate atypical essential tremor from Parkinson disease.\n**D. Multiple System Atrophy (MSA).** MSA causes α-synuclein glial degeneration affecting nigrostriatal pathways and likewise yields an abnormal DaT SPECT scan; prominent early dysautonomia, cerebellar ataxia, and poor levodopa response differentiate it clinically.\n\nTrap: Assuming DaT SPECT is specific for idiopathic Parkinson disease overlooks that all neurodegenerative parkinsonisms (PSP, MSA, DLB) share presynaptic nigrostriatal loss.\n\nReference · Hazzard's Geriatric Medicine and Gerontology, 8e, Ch. 61, pp. 940–941, Tables 61-3 and 61-4.",
+    "explanation": "**Dopamine transporter imaging confirms loss of nigrostriatal terminals and is approved to separate Parkinson disease from essential tremor.** It cannot separate Parkinson disease from other degenerative parkinsonism.\n\n**A. Progressive Supranuclear Palsy (PSP).** Progressive supranuclear palsy also causes nigrostriatal loss, so dopamine transporter imaging cannot separate it from Parkinson disease.\n**B. Dementia with Lewy Bodies (DLB).** Dementia with Lewy bodies also shows nigrostriatal loss on dopamine transporter imaging, so the scan does not separate it.\n**C. Essential Tremor.** Essential tremor leaves nigrostriatal terminals intact, so a normal scan separates it from Parkinson disease.\n**D. Multiple System Atrophy (MSA).** Multiple system atrophy also shows nigrostriatal loss, so dopamine transporter imaging cannot distinguish it.\n\nTrap: Multiple system atrophy is tempting because it differs clinically, but it also shows nigrostriatal loss, whereas essential tremor gives a normal scan.\n\nReference · Hazzard 8e, ch. 61, pp. 940–941, Figure 61-1.",
     "ref": "Hazzard 8e · p. 940-941",
     "images": [],
     "topic": 40,
@@ -241753,34 +241750,34 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Progressive Supranuclear Palsy (PSP).** PSP causes tau-mediated degeneration of the substantia nigra and basal ganglia, yielding abnormal reduced striatal uptake indistinguishable from Parkinson disease on DaT SPECT; it is separated clinically by vertical gaze palsy and early falls."
+          "body": ". Progressive Supranuclear Palsy (PSP).** Progressive supranuclear palsy also causes nigrostriatal loss, so dopamine transporter imaging cannot separate it from Parkinson disease."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Dementia with Lewy Bodies (DLB).** DLB involves cortical and nigrostriatal α-synucleinopathy with loss of dopaminergic terminals, producing an abnormal DaT SPECT scan similar to Parkinson disease; early dementia within 1 year of motor onset and visual hallucinations distinguish it clinically."
+          "body": ". Dementia with Lewy Bodies (DLB).** Dementia with Lewy bodies also shows nigrostriatal loss on dopamine transporter imaging, so the scan does not separate it."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Essential Tremor.** Essential tremor does not involve nigrostriatal dopaminergic degeneration, so striatal I-123 ioflupane uptake remains normal—making DaT SPECT specifically approved to separate atypical essential tremor from Parkinson disease."
+          "body": ". Essential Tremor.** Essential tremor leaves nigrostriatal terminals intact, so a normal scan separates it from Parkinson disease."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Multiple System Atrophy (MSA).** MSA causes α-synuclein glial degeneration affecting nigrostriatal pathways and likewise yields an abnormal DaT SPECT scan; prominent early dysautonomia, cerebellar ataxia, and poor levodopa response differentiate it clinically."
+          "body": ". Multiple System Atrophy (MSA).** Multiple system atrophy also shows nigrostriatal loss, so dopamine transporter imaging cannot distinguish it."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Dopamine transporter SPECT distinguishes Parkinson disease from essential tremor (and drug-induced parkinsonism), but it cannot differentiate Parkinson disease from neurodegenerative atypical parkinsonian syndromes.** Dopamine transporter single-photon emission computed tomography (I-123 ioflupane SPECT, or DaTscan) provides molecular imaging of presynaptic nigrostriatal dopaminergic nerve terminals.\n"
+        "text": "**Dopamine transporter imaging confirms loss of nigrostriatal terminals and is approved to separate Parkinson disease from essential tremor.** It cannot separate Parkinson disease from other degenerative parkinsonism.\n"
       },
       {
         "options": [
@@ -241803,7 +241800,7 @@
         ]
       },
       {
-        "text": "\nTrap: Assuming DaT SPECT is specific for idiopathic Parkinson disease overlooks that all neurodegenerative parkinsonisms (PSP, MSA, DLB) share presynaptic nigrostriatal loss.\n\nReference · Hazzard's Geriatric Medicine and Gerontology, 8e, Ch. 61, pp. 940–941, Tables 61-3 and 61-4."
+        "text": "\nTrap: Multiple system atrophy is tempting because it differs clinically, but it also shows nigrostriatal loss, whereas essential tremor gives a normal scan.\n\nReference · Hazzard 8e, ch. 61, pp. 940–941, Figure 61-1."
       }
     ]
   },
@@ -243344,7 +243341,7 @@
       0
     ],
     "t": "2025-Jun-Subspec",
-    "explanation": "**Deep brain stimulation is indicated for medication-refractory tremor, motor fluctuations, or troublesome dyskinesias.** Among levodopa-unresponsive symptoms, tremor still improves reliably after stimulation, unlike postural instability or freezing. Significant cognitive decline, axial falls, and suicidal depression are contraindications.\n\n**A. מטופל עם רעד בלתי נשלט.** Parkinsonian tremor responds reliably to deep brain stimulation even when dopaminergic drugs fail (p. 949).\n**B. מטופל עם נפילות.** Axial gait dysfunction and postural falls do not improve with stimulation and may worsen.\n**C. מטופל עם דיכאון ומחשבות אובדנות.** Suicidal depression contraindicates surgery because mood symptoms persist and postoperative suicide risk may increase.\n**D. מטופל עם דמנציה.** Significant cognitive impairment contraindicates deep brain stimulation because cognition fails to improve and worsens.\n\nTrap: Assuming surgery relieves all drug-resistant features overlooks axial falls, dementia, and suicidality.",
+    "explanation": "**Deep brain stimulation is indicated for difficult motor complications or medication-refractory parkinsonian tremor.** Falls, depression with suicidal ideas and cognitive difficulties do not respond and may worsen.\n\n**A. מטופל עם רעד בלתי נשלט.** Deep brain stimulation is indicated for medication-refractory parkinsonian tremor, which it controls.\n**B. מטופל עם נפילות.** Postural instability and other axial features that resist medication also do not improve with stimulation.\n**C. מטופל עם דיכאון ומחשבות אובדנות.** Depression with suicidal ideation makes a poor candidate, because stimulation can worsen it, including suicide risk.\n**D. מטופל עם דמנציה.** Cognitive difficulties make a poor candidate, because they do not respond and may worsen after surgery.\n\nTrap: Falls are tempting as a disabling problem to fix, but postural instability does not improve with stimulation, whereas refractory tremor does.\n\nReference · Hazzard 8e, ch. 61, pp. 936, 949.",
     "ref": "Hazzard 8e · p. 949",
     "images": [],
     "topic": 40,
@@ -243362,34 +243359,34 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". מטופל עם רעד בלתי נשלט.** Parkinsonian tremor responds reliably to deep brain stimulation even when dopaminergic drugs fail (p. 949)."
+          "body": ". מטופל עם רעד בלתי נשלט.** Deep brain stimulation is indicated for medication-refractory parkinsonian tremor, which it controls."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". מטופל עם נפילות.** Axial gait dysfunction and postural falls do not improve with stimulation and may worsen."
+          "body": ". מטופל עם נפילות.** Postural instability and other axial features that resist medication also do not improve with stimulation."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". מטופל עם דיכאון ומחשבות אובדנות.** Suicidal depression contraindicates surgery because mood symptoms persist and postoperative suicide risk may increase."
+          "body": ". מטופל עם דיכאון ומחשבות אובדנות.** Depression with suicidal ideation makes a poor candidate, because stimulation can worsen it, including suicide risk."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". מטופל עם דמנציה.** Significant cognitive impairment contraindicates deep brain stimulation because cognition fails to improve and worsens."
+          "body": ". מטופל עם דמנציה.** Cognitive difficulties make a poor candidate, because they do not respond and may worsen after surgery."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Deep brain stimulation is indicated for medication-refractory tremor, motor fluctuations, or troublesome dyskinesias.** Among levodopa-unresponsive symptoms, tremor still improves reliably after stimulation, unlike postural instability or freezing. Significant cognitive decline, axial falls, and suicidal depression are contraindications.\n"
+        "text": "**Deep brain stimulation is indicated for difficult motor complications or medication-refractory parkinsonian tremor.** Falls, depression with suicidal ideas and cognitive difficulties do not respond and may worsen.\n"
       },
       {
         "options": [
@@ -243412,7 +243409,7 @@
         ]
       },
       {
-        "text": "\nTrap: Assuming surgery relieves all drug-resistant features overlooks axial falls, dementia, and suicidality."
+        "text": "\nTrap: Falls are tempting as a disabling problem to fix, but postural instability does not improve with stimulation, whereas refractory tremor does.\n\nReference · Hazzard 8e, ch. 61, pp. 936, 949."
       }
     ]
   },
