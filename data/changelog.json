@@ -2,6 +2,13 @@
   "schema": 1,
   "releases": [
     {
+      "version": "v733",
+      "date": "2026-12-13",
+      "changes": [
+        "Questions for Urinary Tract Infections, Aging of the Endocrine System and Non-Thyroid Endocrine Disorders, Kidney Diseases, Rheumatoid Arthritis and Other Autoimmune Diseases, Hip Fractures: rewritten so every choice explains why it is right or wrong."
+      ]
+    },
+    {
       "version": "v732",
       "date": "2026-12-13",
       "changes": [
