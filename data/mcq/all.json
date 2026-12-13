@@ -172761,7 +172761,7 @@
     "sourceType": "Hazzard practice",
     "topics": [],
     "sourceChecked": {
-      "release": "v717",
+      "release": "v714",
       "route": "fix78-harden",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 105",
       "locator": "p. 1681",
@@ -176822,7 +176822,7 @@
     "sourceType": "Hazzard practice",
     "topics": [],
     "sourceChecked": {
-      "release": "v717",
+      "release": "v714",
       "route": "fix78-harden",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 105",
       "locator": "pp. 1683, 1685, 1689, Table 105-3",
@@ -267079,7 +267079,7 @@
     "source": "drill",
     "drillNumber": 1,
     "sourceChecked": {
-      "release": "v717",
+      "release": "v714",
       "route": "fix78-harden",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 105",
       "locator": "pp. 1681, 1683",
@@ -267232,7 +267232,7 @@
     ],
     "content_changed": true,
     "sourceChecked": {
-      "release": "v717",
+      "release": "v714",
       "route": "fix78-harden",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 105",
       "locator": "p. 1685",
@@ -267267,7 +267267,7 @@
     "source": "drill",
     "drillNumber": 11,
     "sourceChecked": {
-      "release": "v717",
+      "release": "v714",
       "route": "fix78-harden",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 105",
       "locator": "pp. 1688–1689, 1694, Table 105-8",
