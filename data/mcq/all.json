@@ -55558,7 +55558,7 @@
       0
     ],
     "t": "Hazzard",
-    "explanation": "**Surgery should be considered for women with stress incontinence and a significant degree of pelvic prolapse who do not respond to nonsurgical treatment; marked prolapse is itself a criterion for referral.** No drug is approved for stress incontinence, and drug treatment of it is less effective than for urgency incontinence.\n\n**A. Surgical evaluation.** A prolapse descending the full vaginal height with stress leakage after failed exercises meets the referral criterion, and surgery corrects urethral closure and support.\n**B. Pseudoephedrine.** An alpha agonist raises blood pressure and is contraindicated in hypertension, and no drug is approved for stress incontinence.\n**C. Duloxetine.** It is recommended in some countries only as second-line treatment for women who prefer medication to surgery; she wants surgery.\n**D. Mirabegron.** A bladder relaxant treats urgency incontinence; she has none.\n\nTrap: Starting duloxetine for its alpha-adrenergic effect on the urethra tempts, but it is a second-line option only for women who prefer medication to surgery, and she has marked prolapse and wants surgery.\n\nReference · Hazzard 8e, pp. 708, 712–714, Tables 47-7 and 47-12.",
+    "explanation": "**Surgery should be considered for women with stress incontinence and a significant degree of pelvic prolapse who do not respond to nonsurgical treatment; marked prolapse is itself a criterion for referral.** The primary initial treatment of stress incontinence is behavioral, and drug treatment of it is less effective than for urgency incontinence.\n\n**A. Surgical evaluation.** A prolapse descending the full vaginal height with stress leakage after failed exercises meets the referral criterion, and surgery corrects urethral closure and support.\n**B. Pseudoephedrine.** An alpha agonist raises blood pressure and is contraindicated in hypertension, and drugs are not the primary treatment of stress incontinence.\n**C. Duloxetine.** It is recommended in some countries only as second-line treatment for women who prefer medication to surgery; she wants surgery.\n**D. Mirabegron.** A bladder relaxant treats urgency incontinence; she has none.\n\nTrap: Starting duloxetine for its alpha-adrenergic effect on the urethra tempts, but it is a second-line option only for women who prefer medication to surgery, and she has marked prolapse and wants surgery.\n\nReference · Hazzard 8e, pp. 708, 712–714, Tables 47-7 and 47-12.",
     "ref": "Hazzard 8e, pp. 708, 712–714, Tables 47-7 and 47-12",
     "images": [],
     "topic": 11,
@@ -55589,7 +55589,7 @@
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Pseudoephedrine.** An alpha agonist raises blood pressure and is contraindicated in hypertension, and no drug is approved for stress incontinence."
+          "body": ". Pseudoephedrine.** An alpha agonist raises blood pressure and is contraindicated in hypertension, and drugs are not the primary treatment of stress incontinence."
         }
       ],
       [
@@ -55609,7 +55609,7 @@
     ],
     "explanationParts": [
       {
-        "text": "**Surgery should be considered for women with stress incontinence and a significant degree of pelvic prolapse who do not respond to nonsurgical treatment; marked prolapse is itself a criterion for referral.** No drug is approved for stress incontinence, and drug treatment of it is less effective than for urgency incontinence.\n"
+        "text": "**Surgery should be considered for women with stress incontinence and a significant degree of pelvic prolapse who do not respond to nonsurgical treatment; marked prolapse is itself a criterion for referral.** The primary initial treatment of stress incontinence is behavioral, and drug treatment of it is less effective than for urgency incontinence.\n"
       },
       {
         "options": [
@@ -55838,7 +55838,7 @@
       1
     ],
     "t": "Hazzard",
-    "explanation": "**Treatment of mixed incontinence should first target the symptoms the person finds most bothersome.** Her diary shows urgency leaks dominating, so urgency treatment, bladder training and if needed a bladder relaxant, comes first.\n\n**A. Sling first.** A sling treats stress leakage, which she rarely has and does not mind.\n**B. Bladder training, then a relaxant.** Urgency is her bothersome component, and bladder training with urge suppression, followed by a bladder relaxant if needed, treats it.\n**C. Pseudoephedrine.** An alpha agonist increases urethral smooth-muscle contraction for stress leakage; it does not treat urgency, and no drug is approved for stress incontinence.\n**D. Collagen injection.** Periurethral injection treats stress incontinence, the component that does not bother her.\n\nTrap: A mid-urethral sling tempts because stress leakage has a definitive surgical fix, but treatment of mixed incontinence starts with the most bothersome component, here her urgency.\n\nReference · Hazzard 8e, pp. 709, 712–714, Tables 47-9 and 47-12.",
+    "explanation": "**Treatment of mixed incontinence should first target the symptoms the person finds most bothersome.** Her diary shows urgency leaks dominating, so urgency treatment, bladder training and if needed a bladder relaxant, comes first.\n\n**A. Sling first.** A sling treats stress leakage, which she rarely has and does not mind.\n**B. Bladder training, then a relaxant.** Urgency is her bothersome component, and bladder training with urge suppression, followed by a bladder relaxant if needed, treats it.\n**C. Pseudoephedrine.** An alpha agonist increases urethral smooth-muscle contraction for stress leakage; it does not treat urgency, and stress incontinence is treated first with behavioral measures.\n**D. Collagen injection.** Periurethral injection treats stress incontinence, the component that does not bother her.\n\nTrap: A mid-urethral sling tempts because stress leakage has a definitive surgical fix, but treatment of mixed incontinence starts with the most bothersome component, here her urgency.\n\nReference · Hazzard 8e, pp. 709, 712–714, Tables 47-9 and 47-12.",
     "ref": "Hazzard 8e, pp. 709, 712–714, Tables 47-9 and 47-12",
     "images": [],
     "topic": 11,
@@ -55874,7 +55874,7 @@
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Pseudoephedrine.** An alpha agonist increases urethral smooth-muscle contraction for stress leakage; it does not treat urgency, and no drug is approved for stress incontinence."
+          "body": ". Pseudoephedrine.** An alpha agonist increases urethral smooth-muscle contraction for stress leakage; it does not treat urgency, and stress incontinence is treated first with behavioral measures."
         }
       ],
       [
