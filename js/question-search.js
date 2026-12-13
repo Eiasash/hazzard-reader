@@ -39,7 +39,7 @@ window.HazzardQuestionSearch = (() => {
           matches=ranked.filter(row=>!literal||row.rank<3).sort((a,b)=>a.rank-b.rank).map(row=>row.q);
         }
         status.textContent=matches.length+' matching questions';
-        HazzardPracticeDirectory.renderGroups(results,matches,{state:groups,remember,renderRow:q=>HazzardPracticeDirectory.row({...q,q:q.stem},{
+        await HazzardPracticeDirectory.renderGroups(results,matches,{state:groups,remember,renderRow:q=>HazzardPracticeDirectory.row({...q,q:q.stem},{
           grouped:true,note:q.note,answer:q.answer,saved:q.saved,open:()=>{
             remember();input.blur();
             openQuestion(q.id,()=>{const next={...history.state,hazzardQuestionSearch:null};HazzardRouter.commitUI(location.href,next,false);hide();},input.value.trim());

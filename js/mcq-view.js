@@ -465,7 +465,21 @@ window.HazzardMCQView = function({chapter,viewport,readerScroll,onShow,onNotes,o
       if(whole&&targets.refLinkHref)whole.href=targets.refLinkHref;
       for(const a of line.querySelectorAll('a.mcq-ref-link,a.mcq-ref-page'))shown.add(a.href);
       const pages=[...(targets.readPage&&targets.readHref?[{page:targets.readPage,href:targets.readHref}]:[]),...(targets.extraReadLinks||[]).filter(l=>l.page)].filter(l=>!shown.has(same(l.href)));
-      if(pages.length&&!whole&&!targets.supportOnly){
+      if(pages.length&&targets.supportOnly){
+        // Supporting book pages belong to a separate work. Register one line, so both the
+        // Sources count and the page links retain their identity beside the primary source.
+        const support=document.createElement('p');
+        support.dataset.answerCitation='';support.dir='ltr';support.lang='en';
+        support.append('Hazzard 8e, '+(pages.length>1?'pp. ':'p. '));
+        for(const {href,page} of pages){
+          if(shown.has(same(href)))continue;
+          if(support.childElementCount)support.append(', ');
+          const link=document.createElement('a');link.href=href;link.textContent=page;
+          link.className='mcq-ref-page';link.dataset.standaloneLink='';
+          support.append(link);shown.add(link.href);
+        }
+        section.append(support);
+      }else if(pages.length&&!whole){
         const text=line.querySelector('.mcq-source-text')||line,walker=proseWalker(text),nodes=[];
         while(walker.nextNode())if(!walker.currentNode.parentElement.closest('a'))nodes.push(walker.currentNode);
         for(const node of nodes){
@@ -505,8 +519,8 @@ window.HazzardMCQView = function({chapter,viewport,readerScroll,onShow,onNotes,o
         shown.add(same(href));
         const link=document.createElement('a');
         const pageLabel=page&&!/^(?:#book-(?:table|figure)|#table-|#figure-)/i.test(new URL(href,location.href).hash);
-        if(pageLabel&&!targets.supportOnly&&printed.some(([first,last])=>first<=Number(page)&&Number(page)<=last))return;
-        link.href=href;link.textContent=pageLabel?(targets.supportOnly?'Hazzard 8e p. ':'p. ')+page:sourceLinkLabel(label.replace(/^Teaching passage\s*·\s*/i,''),he);
+        if(pageLabel&&printed.some(([first,last])=>first<=Number(page)&&Number(page)<=last))return;
+        link.href=href;link.textContent=pageLabel?'p. '+page:sourceLinkLabel(label.replace(/^Teaching passage\s*·\s*/i,''),he);
         if(pageLabel){link.dir='ltr';link.lang='en';}
         link.setAttribute('data-standalone-link','');
         extra.append(' · ',link);
@@ -738,12 +752,17 @@ window.HazzardMCQView = function({chapter,viewport,readerScroll,onShow,onNotes,o
           const row=HazzardPracticeDirectory.row(q,{href:'?chapter=bank&q='+encodeURIComponent(q.id),grouped:true,saved:true,
             answer:HazzardChanged.priorAnswer(q,answers.get(q.id))});
           const link=row.querySelector('a');
-          if(visit.row===q.id)requestAnimationFrame(()=>{
-            if(link.isConnected&&link.closest('details')?.open)link.scrollIntoView({block:'nearest'});
+          link.addEventListener('click',()=>{
+            visit.row=q.id;visit.scrollTop=host.scrollTop;remember();
           });
-          link.addEventListener('click',()=>{visit.row=q.id;remember();});
           return row;
-        }});
+        }}).then(()=>{
+          if(!list.isConnected||!visit.row)return;
+          const link=list.querySelector('[data-question-id="'+CSS.escape(visit.row)+'"]');
+          if(!link?.closest('details')?.open)return;
+          if(Number.isFinite(visit.scrollTop))HazzardScreenResume.restoreSurface(host,visit);
+          else link.scrollIntoView({block:'nearest'});
+        });
     }
     function paperId(q){return paper.ids.filter(id=>currentId(id)===q.id).sort((a,b)=>(paper.answers[b]?.at??-1)-(paper.answers[a]?.at??-1))[0]||q.id;}
     function stateFor(q){const saved=reviewMode?(inReviewBatch(q)?(reviewBatch?.answers[q.id]||empty()):todayMode?(todayNewAnswers.get(q.id)||empty()):empty()):mockMode?(paper.answers[paperId(q)]||empty()):freshSitting()||retakes.has(q.id)?(retryAnswers.get(q.id)||empty()):(answers.get(q.id)||empty());return HazzardChanged.priorAnswer(q,saved);}

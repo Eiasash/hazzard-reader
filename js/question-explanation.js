@@ -431,6 +431,24 @@ window.HazzardCreateQuestionExplanation=({isProseRange, proseWalker, questionScr
     if(!text||/^(?:Reference|אסמכתא) · /mu.test(q.explanation||''))return '';
     return '<p class="mcq-source-note" role="note" dir="ltr" lang="en">'+escape(text)+'</p>';
   }
+  // The review export writes superscripts with a caret, sometimes followed by an italic footnote.
+  // Keep the original marker in the text index so saved quotes still include it.
+  function superscripts(box){
+    const walk=proseWalker(box),nodes=[];
+    while(walk.nextNode())if(walk.currentNode.data.includes('^'))nodes.push(walk.currentNode);
+    for(const node of nodes){
+      for(const hit of [...node.data.matchAll(/\^(\d+m(?=[A-Z])|\d*[−–+]|\d+(?!\w)|[a-z](?![a-z])|†|$)/gu)].reverse()){
+        const italic=!hit[1]&&node.nextSibling;
+        if(!hit[1]&&!(italic?.nodeName==='EM'&&/^[a-z]$/u.test(italic.textContent)))continue;
+        const marker=document.createElement('span'),sup=document.createElement('sup');
+        marker.hidden=true;marker.textContent='^';
+        const rest=node.splitText(hit.index+hit[0].length);
+        node.deleteData(hit.index,hit[0].length);
+        if(italic)sup.append(italic);else sup.textContent=hit[1];
+        rest.before(marker,sup);
+      }
+    }
+  }
   function explanationHTML(q,order=optionOrder(q)){
     const box=document.createElement('div');
     const lines=explanationLines(q,order),acceptedOptions=q.accepted||[q.c];
@@ -440,10 +458,11 @@ window.HazzardCreateQuestionExplanation=({isProseRange, proseWalker, questionScr
     // to the adjacent words. Separate the boundaries before Markdown parses the surrounding prose.
     const prose=text=>rich(text.replace(/^[ \t]*\|\|[ \t]*$/gmu,'')
       .replace(/^(\*\*(?:FIGURE|TABLE) [IVX]+-\d+)\*([A-Z]|\([A-Z]\))\*\*/gmu,'$1** *$2')
-      .replace(/^((?:\*\*)?(?:FIGURE|TABLE) [IVX]+-\d+[A-Z]?\.?)(?=[A-Z][a-z]|A\s)/gmu,'$1 ')
+      .replace(/^((?:\*\*)?(?:FIGURE|TABLE) [IVX]+-\d+[A-Z]?\.?)(?=[A-Z][a-z]|A[ \t][a-z])/gmu,'$1 ')
       .replace(/\*\*([-–—≤≥<>])\*\*/gu,'$1')
-      .replace(/(\w)(?=\*[A-Z][^*|\n]{1,20}\*[a-z])/gu,'$1 ')
-      .replace(/(\*[A-Z][^*|\n]{1,20}\*)(?=[a-z])/gu,'$1 ')
+      .replace(/^\|.*\|[ \t]*$/gmu,row=>row
+        .replace(/(\w)(?=\*[A-Z][^*|\n]{1,20}\*[a-z])/gu,'$1 ')
+        .replace(/(\*[A-Z][^*|\n]{1,20}\*)(?=[a-z])/gu,'$1 '))
       .replace(/(?<!\n)\n(?=["\u201c\u201e\u05f4']|Key note: )/gu,'\n\n').replace(guidanceBreak,'\n\n'));
     let pending=[];
     const flush=()=>{if(pending.length){box.insertAdjacentHTML('beforeend',prose(pending.join('\n')));pending=[];}};
@@ -460,6 +479,7 @@ window.HazzardCreateQuestionExplanation=({isProseRange, proseWalker, questionScr
     }
     flush();
     const finish=()=>{
+      if(q.explanation?.includes('^'))superscripts(box);
       HazzardChapterContent.decorateBlocks(box);
       for(const block of box.querySelectorAll('.mcq-option-explanation')){
         const icon=document.createElement('span');icon.className='mcq-explanation-icon';icon.setAttribute('aria-hidden','true');
