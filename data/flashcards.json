@@ -24658,7 +24658,7 @@
     "id": "ch91-study-1",
     "chapter": "91",
     "front": "What did NLST and NELSON show, and who qualifies for low-dose CT screening in Israel?",
-    "back": "LDCT cut lung cancer deaths 20% (NLST), 24% (NELSON men); Israel's health basket covers LDCT for high-risk current and former smokers aged 60–74 from 2026. (p. 1422)",
+    "back": "LDCT cut lung cancer deaths 20% (NLST), 24% (NELSON men); Israel's health basket covers ages 60–74 with ≥20 pack-years, smoking now or quit ≤15 years ago, every 2 years. (p. 1422)",
     "questionIds": [],
     "recallKeys": [
       "91s:1"
@@ -26440,7 +26440,7 @@
     "id": "ch28-study-5",
     "chapter": "28",
     "front": "Why verify recovery from a neuromuscular block before extubation?",
-    "back": "Even minimal residual blockade impairs pharyngeal function, risking silent aspiration and pneumonia; confirm complete reversal with a peripheral nerve stimulator before extubation. (p. 385)",
+    "back": "Even minimal residual blockade impairs pharyngeal function, risking silent aspiration and pneumonia; confirm a quantitative train-of-four ratio ≥0.9 at the adductor pollicis before extubation. (p. 385)",
     "questionIds": [],
     "recallKeys": [
       "28s:5"
@@ -26544,7 +26544,7 @@
     "id": "ch28-study-13",
     "chapter": "28",
     "front": "Which preventive measures matter for postoperative delirium?",
-    "back": "Multicomponent nonpharmacologic care (orientation, sensory aids, sleep protection, mobilization, pain control, hydration, catheter removal) plus avoiding benzodiazepines and anticholinergics is what consensus guidelines advocate against postoperative delirium. (p. 384)",
+    "back": "Multicomponent nonpharmacologic care (orientation, sensory aids, sleep protection, mobilization, pain control, hydration, catheter removal) plus avoiding benzodiazepines and anticholinergics is what consensus guidelines recommend to prevent postoperative delirium. (p. 384)",
     "questionIds": [],
     "recallKeys": [
       "28s:13"
@@ -26673,8 +26673,8 @@
   {
     "id": "ch29-study-8",
     "chapter": "29",
-    "front": "How should a composite loss-of-independence rate at discharge be read?",
-    "back": "As a composite of overlapping changes: it is neither the sum of its components nor permanent nursing-home placement, and it is more common at older ages. (p. 402)",
+    "front": "What proportion of older surgical patients lost independence at discharge, and how did it vary with age?",
+    "back": "60% overall: 50% at 65–74, 67% at 75–84, and 84% at 85 or older; the categories overlap, so the composite is neither the sum of its components nor permanent nursing-home placement. (p. 402)",
     "questionIds": [],
     "recallKeys": [
       "29s:8"
@@ -27415,7 +27415,7 @@
     "id": "ch37-study-5",
     "chapter": "37",
     "front": "Which oral phosphodiesterase-5 (PDE-5) inhibitors does Hazzard direct on an empty stomach, which cause a \"blue haze,\" and what is the maximum constriction-ring time for a vacuum erection device?",
-    "back": "Sildenafil and vardenafil (both); ring max 30 minutes. Fat/alcohol delays absorption, PDE-6 cross-reaction causes haze, and nitrates are contraindicated. (p. 552)",
+    "back": "Sildenafil and vardenafil (both); ring max 30 minutes. Fat/alcohol delays absorption, PDE-6 cross-reaction causes haze, and nitrates or riociguat (an sGC stimulator) are contraindicated. (p. 552)",
     "questionIds": [],
     "recallKeys": [
       "37s:5"
@@ -27466,8 +27466,8 @@
   {
     "id": "ch37-study-9",
     "chapter": "37",
-    "front": "How does inability to climax change with aging, and what proportion of men with multiple sclerosis present initially with erectile dysfunction?",
-    "back": "Inability to climax becomes more common with age; ~50% with multiple sclerosis (MS) present initially with ED, which may come and go with relapses. (pp. 550–551)",
+    "front": "How common is inability to climax/ejaculate with aging, and what proportion of men with multiple sclerosis present initially with erectile dysfunction?",
+    "back": "~16% (ages 57–64) to 33% (≥75) cannot climax; ~50% with multiple sclerosis (MS) present initially with ED, which may come and go with relapses. (pp. 550–551)",
     "questionIds": [],
     "recallKeys": [
       "37s:9"
@@ -27545,7 +27545,7 @@
     "id": "ch37-study-15",
     "chapter": "37",
     "front": "What diagnostic confirmation and baseline contraindication screening are needed before starting testosterone therapy in older men?",
-    "back": "Symptoms and signs plus ≥2 low morning testosterone levels (p. 552); the work-up and contraindication list (luteinizing and follicle-stimulating hormones; breast or prostate cancer, prostate nodule, prostate-specific antigen >4.0 ng/mL, hematocrit >48%, severe sleep apnea or urinary symptoms, uncontrolled heart failure, recent infarction or stroke, thrombophilia) is current practice, not this chapter.",
+    "back": "Symptoms and signs plus ≥2 low morning testosterone levels (p. 552); the work-up and contraindication list (luteinizing and follicle-stimulating hormones; breast or prostate cancer, prostate nodule, prostate-specific antigen >4.0 ng/mL, hematocrit >48%, severe sleep apnea or urinary symptoms, uncontrolled heart failure, recent infarction or stroke, thrombophilia) follows current practice (Endocrine Society, 2018).",
     "questionIds": [],
     "recallKeys": [
       "37s:15"
@@ -27584,7 +27584,7 @@
     "id": "ch54-study-3",
     "chapter": "54",
     "front": "Which group in LIFE showed the larger reduction in mobility disability?",
-    "back": "Participants with lower baseline physical function had the greatest risk reduction (HR 0.75), versus HR 0.95 with moderate impairment. (p. 807)",
+    "back": "Participants with lower baseline physical function had HR 0.75 vs 0.95 with moderate impairment, but the difference was not significant (interaction P=0.19); overall HR 0.82 (P=0.03). (p. 807)",
     "questionIds": [],
     "recallKeys": [
       "54s:3"
@@ -27701,7 +27701,7 @@
     "id": "ch54-study-12",
     "chapter": "54",
     "front": "How should exercise intensity be judged in an older adult with low reserve?",
-    "back": "Relative to the person's own fitness level, starting low in the deconditioned and progressing to tolerance. (p. 814)",
+    "back": "Relative to the person's own fitness level, starting low in the deconditioned and progressing to tolerance; use Borg RPE 6–20 or the talk test when beta-blockers blunt heart rate. (p. 814)",
     "questionIds": [],
     "recallKeys": [
       "54s:12"
@@ -27727,7 +27727,7 @@
     "id": "ch54-study-14",
     "chapter": "54",
     "front": "Why can low blood glucose occur well after vigorous activity?",
-    "back": "Insulin sensitivity persists 24–48 h (risk: insulin/secretagogues); avoid isometric lifting with Valsalva in proliferative retinopathy. (p. 813)",
+    "back": "Insulin sensitivity persists 24–48 h (risk: insulin/secretagogues); delay exercise if >14 mmol/L (250 mg/dL) with ketones; carbohydrate first if <5.0 (90); avoid isometric lifting with Valsalva in proliferative retinopathy. (p. 813)",
     "questionIds": [],
     "recallKeys": [
       "54s:14"
@@ -27740,7 +27740,7 @@
     "id": "ch54-study-15",
     "chapter": "54",
     "front": "Does an asymptomatic person planning moderate exercise require routine pre-exercise screening?",
-    "back": "No: asymptomatic people planning moderate-intensity exercise need no screening; start low and go slow, and tell the clinician because medications may need adjusting. (pp. 813–814)",
+    "back": "No: asymptomatic people planning moderate-intensity exercise need no screening; start low and go slow, and tell the clinician because medications may need adjusting (on a beta-blocker, go by perceived exertion, not pulse). (pp. 813–814)",
     "questionIds": [],
     "recallKeys": [
       "54s:15"
@@ -27986,8 +27986,8 @@
   {
     "id": "ch71-study-4",
     "chapter": "71",
-    "front": "What are the three steps of ASK–TELL–ASK, and what misprint appears in Hazzard's text?",
-    "back": "Ask baseline understanding, Tell short jargon-free chunks, Ask patient summary; repeat as needed to confirm true comprehension. Hazzard misprints the second ASK as a second \"TELL\". (p. 1091)",
+    "front": "What are the three steps of ASK–TELL–ASK?",
+    "back": "Ask baseline understanding, Tell short jargon-free chunks, Ask patient summary; repeat as needed to confirm true comprehension. (p. 1091)",
     "questionIds": [],
     "recallKeys": [
       "71s:4"

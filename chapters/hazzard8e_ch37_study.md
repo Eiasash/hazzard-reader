@@ -2,7 +2,7 @@
 
 # Sexuality, Sexual Function, and the Aging Man
 
-Sexuality remains a core component of quality of life into late life, yet clinical communication lags far behind patient interest: in a large sample study, 70% of adults viewed sexual matters as an appropriate topic for a general clinician or geriatrician, whereas sexual problems appeared in fewer than 2% of primary care notes (<a href="?chapter=37#p547">p547</a>). Evaluating an older man's sexual health starts by separating expected age-related slowing from treatable dysfunction, recognizing new erectile dysfunction (ED) under age 70 as a vascular warning sign, checking reversible systemic and medication causes before prescribing direct therapy, and restricting testosterone replacement strictly to men with confirmed symptomatic hypogonadism.
+Sexuality remains a core component of quality of life into late life, yet clinical communication lags far behind patient interest: in a large sample study, 70% of adults viewed sexual matters as an appropriate topic for a general clinician or geriatrician, whereas sexual problems appeared in fewer than 2% of primary care notes (<a href="?chapter=37#p547">p. 547</a>). Evaluating an older man's sexual health starts by separating expected age-related slowing from treatable dysfunction, recognizing new erectile dysfunction (ED) under age 70 as a vascular warning sign, checking reversible systemic and medication causes before prescribing direct therapy, and restricting testosterone replacement strictly to men with confirmed symptomatic hypogonadism.
 
 ## Sexuality, sexual physiology, and aging men
 
@@ -67,7 +67,7 @@ ISB creates ethical tension between patient autonomy and preventing trauma to fa
 - **Environmental and behavioral strategies:** Redirection, distraction, clothing modification, and avoiding external cues; single rooms in long-term care. Supportive psychotherapy can help spouses and families.
 - **Off-label pharmacotherapy:** Hazzard notes no controlled trials exist. Medications reported to reduce ISB include selective serotonin reuptake inhibitors (SSRIs), venlafaxine, and first-generation and atypical antipsychotics. Other reports describe medroxyprogesterone acetate, gonadotropin-releasing hormone (GnRH) analogues, cyproterone acetate, cholinesterase inhibitors, pindolol, and gabapentin.
 
-> Current practice (not the book): A 2025 review (74 studies, 1 small randomized trial) confirmed scarce controlled evidence. Use person-centered nonpharmacologic care first, reserving drugs for refractory, unsafe, or distressing behaviors.
+> Current practice (not the book): A 2025 review (74 studies, 1 small randomized trial) confirmed scarce controlled evidence. Use person-centered nonpharmacologic care first, reserving drugs for refractory, unsafe, or distressing behaviors — J Am Geriatr Soc 2025.
 
 <p class="section-sources">Sources: <a href="?chapter=37#p549">Hazzard p. 549</a> (<a href="?chapter=37#book-figure-37-1">Figure 37-1B</a>)</p>
 
@@ -77,10 +77,18 @@ ISB creates ethical tension between patient autonomy and preventing trauma to fa
 
 **Erectile dysfunction (ED)** is the most prevalent male sexual disorder. It means an inability to obtain and sustain an erection adequate for intercourse. The four major dysfunction categories in older men are:
 
-- **ED:** age alone is a major risk factor; incidence, prevalence, and severity all rise with age (<a href="?chapter=37#book-figure-37-2">Figure 37-2</a>).
+- **ED:** age alone is a major risk factor; incidence, prevalence, and severity all rise with age. In the Massachusetts Male Aging Study, some ED affected 55% of men at age 60 and 65% at age 70. Total ED affected 15% at age 70. In the Olmsted County cohort, ED prevalence rose from 6% (ages 50–59) to 17% (60–69) and 39% (≥ 70) (<a href="?chapter=37#book-figure-37-2">Figure 37-2</a>).
 - **Low libido:** Depends on learned responses, health-related quality of life, and, to some extent, serum testosterone. Androgen deprivation therapy (ADT) for prostate cancer, producing severe testosterone deficiency, can be associated with loss of libido.
 - **Performance anxiety and widower's syndrome:** Equating masculinity with sexual speed and magnitude fuels self-reinforcing anxiety, depression, and stress. Widower's syndrome is failure to achieve erection after a spouse's death.
-- **Inability to climax or resolution without ejaculation:** becomes more common with age.
+- **Inability to climax or resolution without ejaculation:** becomes more common with age, from about 16% at ages 57 to 64 to 33% at age 75 and older in one large survey.
+
+```chart
+type: bar
+title: Erectile dysfunction prevalence by age group (Olmsted County cohort, %)
+50–59 | 6% | p. 550
+60–69 | 17% | p. 550
+70+ | 39% | p. 550
+```
 
 ### Vascular disease and sentinel cardiovascular risk
 
@@ -91,7 +99,7 @@ ED requires high arterial flow and shares key risk factors with cardiovascular d
 - Shared vascular risk factors: diabetes mellitus, hypertension, hyperlipidemia, and smoking.
 - Screen all men under age 70 presenting with ED for occult CVD.
 
-> Current practice (not the book): Stratify atherosclerotic CVD risk before ED therapy per Princeton Consensus IV. Use coronary calcium scoring for borderline or intermediate risk, and stress testing for indeterminate risk.
+> Current practice (not the book): Stratify atherosclerotic CVD risk before ED therapy per Princeton Consensus IV. Use coronary calcium scoring for borderline or intermediate risk, and stress testing for indeterminate risk. Before starting ED therapy, assess for ischemic heart disease: ask about exertional chest discomfort and exercise tolerance, and stabilize unstable or severely symptomatic heart disease first — European Association of Urology (EAU) sexual health guideline, 2026 (Princeton Consensus IV, 2024).
 
 ### Diabetes mellitus
 
@@ -114,7 +122,7 @@ ED requires high arterial flow and shares key risk factors with cardiovascular d
 - **Rows are cause groups:** in a new case, run down every group; causes often coexist, and diabetes works through both vessels and nerves.
 - **Look for the correctable:** thyroid disease, hypoxemia, lifestyle, and offending drugs may improve when corrected; in renal failure neither dialysis nor testosterone has been shown to help.
 
-> Current practice (not the book): A small uncontrolled hemodialysis series reported higher International Index of Erectile Function-5 (IIEF-5) scores on intramuscular testosterone. Without a randomized placebo group, benefit remains unproven.
+> Current practice (not the book): A small uncontrolled hemodialysis series reported higher International Index of Erectile Function-5 (IIEF-5) scores on intramuscular testosterone. Without a randomized placebo group, benefit remains unproven — Skiba et al., Nutrients 2022.
 
 <p class="section-sources">Sources: <a href="?chapter=37#p549">Hazzard p. 549–551</a> (<a href="?chapter=37#book-figure-37-2">Figure 37-2</a>; <a href="?chapter=37#book-table-37-2">Table 37-2</a>)</p>
 
@@ -142,6 +150,8 @@ Oral **phosphodiesterase type 5 (PDE-5) inhibitors** are first-line ED therapy (
 - **Reduced responders:** Men with diabetes or prior radical prostatectomy have worse baseline ED and respond less well. Hypogonadal men may respond better when testosterone is combined with a PDE-5 inhibitor.
 - **Contraindications and interactions:** Strictly contraindicated with nitrates because synergistic vasodilation causes severe hypotension. Use caution with alpha-adrenergic blockers for LUTS/BPH due to additive hypotension.
 - **Adverse effects:** Headache, flushing, rhinitis, dyspepsia, myalgias, dizziness, back pain, and lowered blood pressure. Sildenafil and vardenafil cross-react with retinal phosphodiesterase type 6 (PDE-6), which may explain reported visual disturbances, usually a "blue haze."
+
+> Current practice (not the book): Never combine a PDE-5 inhibitor with riociguat, a soluble guanylate cyclase (sGC) stimulator for pulmonary hypertension: the pair causes hypotension and is contraindicated — Galiè et al., Eur Respir J 2015.
 
 **Algorithm — evaluation and stepped management of erectile dysfunction (p. 551)**
 
@@ -177,7 +187,7 @@ Studies linking age-related testosterone decline to ED show inconsistent results
 
 | Cohort | Population | Testosterone and ED finding |
 | --- | --- | --- |
-| **Massachusetts Male Aging Study** | Men without baseline ED (8 years) | 16% developed ED; of these, 22% were in the lowest testosterone tertile and 12% in the highest |
+| **Massachusetts Male Aging Study** | Men without baseline ED (8 years) | 16% developed ED: 22% of men in the lowest testosterone tertile vs 12% in the highest |
 | **Concord Health and Ageing in Men** | Men aged ≥ 70 years | No association between testosterone and ED |
 | **European Male Ageing Study** | Men aged 40–79 years | Linked incident hypogonadism (total testosterone < 10.5 nmol/L) to ED |
 
@@ -190,7 +200,7 @@ Testosterone therapy is indicated only for men with confirmed hypogonadism. Per 
 
 Check calculated or equilibrium-dialysis free testosterone when sex hormone-binding globulin (SHBG) is altered, as in obesity or aging. Measure luteinizing hormone and follicle-stimulating hormone to separate primary from secondary causes. Evaluate potentially reversible functional hypogonadism, such as obesity or chronic opioids. Screen for contraindications, including **untreated obstructive sleep apnea (OSA)** in men with loud snoring and poor sleep.
 
-> Current practice (not the book): Defer with breast/prostate cancer, nodule, prostate-specific antigen >4.0 ng/mL (>3.0 high risk), or hematocrit >48%. Also defer with severe OSA, International Prostate Symptom Score >19, uncontrolled heart failure, stroke/infarction ≤6 months, or thrombophilia.
+> Current practice (not the book): Defer with breast/prostate cancer, nodule, prostate-specific antigen >4.0 ng/mL (>3.0 high risk), or hematocrit >48%. Also defer with severe OSA, International Prostate Symptom Score >19, uncontrolled heart failure, stroke/infarction ≤6 months, or thrombophilia — Endocrine Society guideline (Bhasin et al.), 2018.
 
 ### Trial evidence and limits of testosterone benefit
 
@@ -206,12 +216,13 @@ yes: Confirmed hypogonadism, testosterone therapy yields modest-to-moderate gain
 no: Eugonadal man, testosterone does NOT improve libido, activity, or ED, treat ED directly instead (p. 553)
 ```
 
-> Current practice (not the book): In TRAVERSE, testosterone was noninferior for major cardiovascular events (**7.0% vs 7.3%**). It increased atrial fibrillation, acute kidney injury, pulmonary embolism, and fractures (hazard ratio 1.43). Desire and activity improved, not erectile function.
+> Current practice (not the book): In TRAVERSE, testosterone was noninferior for major cardiovascular events (**7.0% vs 7.3%**). It increased atrial fibrillation, acute kidney injury, pulmonary embolism, and fractures (hazard ratio 1.43). Desire and activity improved, not erectile function — Lincoff et al., N Engl J Med 2023; Pencina et al., 2023.
 
 <p class="section-sources">Sources: <a href="?chapter=37#p551">Hazzard p. 551–553</a>; <a href="?chapter=44#p647">Ch. 44 p. 647</a>; <a href="?chapter=97#p1534">Ch. 97 p. 1534</a></p>
 
 ## Book quirks
 
+- Hazzard p. 551 words the Massachusetts Male Aging Study result as "of the men who developed ED, 22% were in the lowest tertile … but 12% were in the highest," which would leave 66% in the middle tertile. Read as the ED rate within each tertile, 22% and 12% fit the overall 16%.
 - Hazzard p. 552 prose misprints Table 37-3's papaverine as a "PDE-5 inhibitor" and mistakenly attributes oral PDE-5 inhibitor adverse effects (rhinitis, anterior optic neuropathy) to local alprostadil.
 
 ## Key numbers
@@ -233,9 +244,9 @@ no: Eugonadal man, testosterone does NOT improve libido, activity, or ED, treat 
 | < 275 ng/dL (≈ < 9.5 nmol/L, calculated) | Testosterone Trials entry total testosterone threshold | — |
 | < 200 ng/dL (≈ < 6.9 nmol/L, calculated) | Slight drop in sexual function on suppression | — |
 | < 100 ng/dL (≈ < 3.5 nmol/L, calculated) | Significant loss of sexual function on suppression | — |
-| Hazard ratio 1.43 | Fractures on testosterone in the TRAVERSE trial, which found no rise in major cardiovascular events (7.0% vs 7.3%) but more atrial fibrillation, acute kidney injury, and pulmonary embolism (current practice, not the book) | — |
+| Hazard ratio 1.43 | Fractures on testosterone in the TRAVERSE trial, which found no rise in major cardiovascular events (7.0% vs 7.3%) but more atrial fibrillation, acute kidney injury, and pulmonary embolism | — |
 
-<p class="section-sources">Sources: <a href="?chapter=37#p547">Hazzard pp. 547–553</a></p>
+<p class="section-sources">Sources: <a href="?chapter=37#p547">Hazzard pp. 547–553</a>; TRAVERSE trial, 2023</p>
 
 ## Israeli context
 
@@ -271,7 +282,7 @@ no: Eugonadal man, testosterone does NOT improve libido, activity, or ED, treat 
 
 <details class="study-self-check" data-check-key="37s:5"><summary>Which oral phosphodiesterase-5 (PDE-5) inhibitors does Hazzard direct on an empty stomach, which cause a "blue haze," and what is the maximum constriction-ring time for a vacuum erection device?</summary>
 
-<strong>Sildenafil and vardenafil (both); ring max 30 minutes.</strong> Fat/alcohol delays absorption, PDE-6 cross-reaction causes haze, and nitrates are contraindicated. (p. 552)
+<strong>Sildenafil and vardenafil (both); ring max 30 minutes.</strong> Fat/alcohol delays absorption, PDE-6 cross-reaction causes haze, and nitrates or riociguat (an sGC stimulator) are contraindicated. (p. 552)
 
 </details>
 
@@ -293,9 +304,9 @@ no: Eugonadal man, testosterone does NOT improve libido, activity, or ED, treat 
 
 </details>
 
-<details class="study-self-check" data-check-key="37s:9"><summary>How does inability to climax change with aging, and what proportion of men with multiple sclerosis present initially with erectile dysfunction?</summary>
+<details class="study-self-check" data-check-key="37s:9"><summary>How common is inability to climax/ejaculate with aging, and what proportion of men with multiple sclerosis present initially with erectile dysfunction?</summary>
 
-<strong>Inability to climax becomes more common with age; ~50% with multiple sclerosis (MS)</strong> present initially with ED, which may come and go with relapses. (<a href="?chapter=37#p550">pp. 550–551</a>)
+<strong>~16% (ages 57–64) to 33% (≥75) cannot climax; ~50% with multiple sclerosis (MS)</strong> present initially with ED, which may come and go with relapses. (<a href="?chapter=37#p550">pp. 550–551</a>)
 
 </details>
 
@@ -331,7 +342,7 @@ no: Eugonadal man, testosterone does NOT improve libido, activity, or ED, treat 
 
 <details class="study-self-check" data-check-key="37s:15"><summary>What diagnostic confirmation and baseline contraindication screening are needed before starting testosterone therapy in older men?</summary>
 
-<strong>Symptoms and signs plus ≥2 low morning testosterone levels</strong> (<a href="?chapter=37#p552">p. 552</a>); the work-up and contraindication list (luteinizing and follicle-stimulating hormones; breast or prostate cancer, prostate nodule, prostate-specific antigen >4.0 ng/mL, hematocrit >48%, severe sleep apnea or urinary symptoms, uncontrolled heart failure, recent infarction or stroke, thrombophilia) is current practice, not this chapter.
+<strong>Symptoms and signs plus ≥2 low morning testosterone levels</strong> (<a href="?chapter=37#p552">p. 552</a>); the work-up and contraindication list (luteinizing and follicle-stimulating hormones; breast or prostate cancer, prostate nodule, prostate-specific antigen >4.0 ng/mL, hematocrit >48%, severe sleep apnea or urinary symptoms, uncontrolled heart failure, recent infarction or stroke, thrombophilia) follows current practice (Endocrine Society, 2018).
 
 </details>
 

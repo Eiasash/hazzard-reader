@@ -41,9 +41,13 @@ Preventing both excessive depth and awareness protects frail organs. Avoiding ex
 
 Keep BP within **20%** of baseline. Maintain mean arterial pressure (MAP) ≥65 mm Hg and systolic blood pressure (SBP) ≥100 mm Hg. In chronic hypertension, target MAP well above 65 mm Hg. Even brief periods (≥10 minutes) at SBP <100 mm Hg or MAP <60–70 mm Hg are associated with adverse cardiac events.
 
-Maintaining normothermia and avoiding excessive BP fluctuations belong to the standard perioperative bundle (p392).
+Maintaining normothermia and avoiding excessive BP fluctuations belong to the standard perioperative bundle (<a href="?chapter=28#p392">p. 392</a>).
 
-<p class="section-sources">Sources: <a href="?chapter=28#p383">Hazzard 8e p383–385</a>, <a href="?chapter=28#p388">p388</a> (<a href="?chapter=28#book-figure-28-1">Figure 28-1</a>).</p>
+> Current practice (not the book): Actively warm patients from induction when anesthesia lasts more than 30 minutes — National Institute for Health and Care Excellence (NICE) guideline CG65, 2016.
+
+> Current practice (not the book): When BP falls, look for the reversible cause: active bleeding, excessive anesthetic depth, a cardiac rhythm disturbance, altered vascular tone, or impaired ventricular function — Kouz et al., Br J Anaesth 2023.
+
+<p class="section-sources">Sources: <a href="?chapter=28#p383">Hazzard pp. 383–385</a>, <a href="?chapter=28#p388">388</a>, <a href="?chapter=28#p392">392</a> (<a href="?chapter=28#book-figure-28-1">Figure 28-1</a>); NICE guideline CG65, 2016; causes of intraoperative hypotension: Kouz et al., Br J Anaesth 2023, and Zhu et al., Perioper Med 2025.</p>
 
 ## Intravenous anesthetics, opioids, and neuromuscular blockers
 
@@ -80,13 +84,13 @@ NMBAs act more slowly and last longer in older adults. One exception is **cisatr
 
 Favor organ-independent agents whenever possible. Confirm full recovery objectively with a peripheral nerve stimulator before extubation. Avoid nondepolarizing NMBAs in neuromuscular diseases such as myasthenia gravis because of prolonged weakness.
 
-> Current practice (not the book): Recovery from neuromuscular blockade is judged by a train-of-four (TOF) ratio of 0.9 or more, the recovery endpoint in the sugammadex label; the 2023 American Society of Anesthesiologists guideline covers the type and site of neuromuscular monitoring and its reversal to prevent residual blockade — sugammadex (Bridion) FDA label, 2025; Thilen et al., Anesthesiology 2023.
+> Current practice (not the book): Use quantitative monitoring at the adductor pollicis for neuromuscular blockers. Confirm a train-of-four (TOF) ratio ≥0.9 before extubation. Watching or feeling the twitches with a simple stimulator does not exclude residual blockade — European Society of Anaesthesiology and Intensive Care (ESAIC) neuromuscular blockade guideline (Fuchs-Buder et al.), 2023.
 
 Pancuronium is a long-acting nondepolarizer excreted **30% to 70%** unchanged in urine. Avoid it in renal disease, and note it can transiently raise heart rate.
 
 Rocuronium and vecuronium are intermediate-acting steroidal nondepolarizers reversed by neostigmine or sugammadex. Sugammadex reverses steroidal agents, not benzylisoquinoliniums. Succinylcholine is a short-acting depolarizer given IV or intramuscularly. Use it for rapid sequence induction, ECT, and breaking laryngospasm.
 
-<p class="section-sources">Sources: <a href="?chapter=28#p385">Hazzard 8e p385–387</a> (<a href="?chapter=28#book-table-28-1">Table 28-1</a>).</p>
+<p class="section-sources">Sources: <a href="?chapter=28#p385">Hazzard pp. 385–387</a> (<a href="?chapter=28#book-table-28-1">Table 28-1</a>).</p>
 
 ## Regional anesthesia, anticoagulation, and monitored sedation
 
@@ -104,13 +108,15 @@ Anticoagulants and antiplatelets raise **epidural hematoma** risk during neuraxi
 
 Hazzard cites the 2018 American Society of Regional Anesthesia and Pain Medicine (ASRA) fourth edition guidelines. These hold apixaban for 72 hours and clopidogrel for 5 to 7 days. Clopidogrel is a prodrug activated by hepatic cytochrome P450 enzymes. Among the direct oral anticoagulants, kidney function matters most for dabigatran (>80% renal excretion) and much less for apixaban (about 27% renal clearance), per ASRA 2018.
 
+> Current practice (not the book): Stop high-dose apixaban at least 72 hours, and low-dose apixaban (2.5 mg twice daily for prophylaxis) at least 36 hours, before a neuraxial or deep plexus block. If less time has passed after a high dose, a plasma level <30 ng/mL or anti-Xa activity ≤0.1 IU/mL is acceptable — ASRA fifth edition (Kopp et al.), 2025.
+
 ### Monitored anesthesia care
 
 Minor procedures include colonoscopy, transesophageal echocardiography (TEE), and interventional radiology. Avoid benzodiazepines and use reduced doses of propofol, ketamine, or dexmedetomidine. Light sedation deepens rapidly in older adults, and supplemental oxygen can mask severe hypoventilation. Continuously monitor **respiratory rate, oxygen saturation (SpO2), and capnography** alongside standard monitors.
 
 Match airway management to procedure length and patient tolerance. GA may be the better choice when patients cannot cooperate, prefer not to stay awake, or need a longer procedure.
 
-<p class="section-sources">Sources: <a href="?chapter=28#p384">Hazzard 8e p384</a>, <a href="?chapter=28#p388">p388–389</a></p>
+<p class="section-sources">Sources: <a href="?chapter=28#p384">Hazzard pp. 384</a>, <a href="?chapter=28#p388">388–389</a>; ASRA guidelines, fourth edition, 2018</p>
 
 ## Perioperative neurocognitive disorders, delirium, and cognitive dysfunction
 
@@ -212,12 +218,12 @@ No drug prevents POD across the **four major guidelines**. These panels are the 
 | Category or drug | Recommended or threshold | Geriatric precautions and avoided drugs |
 | --- | --- | --- |
 | Postoperative nausea and vomiting (PONV) | Ondansetron 4 mg IV every 6 hours; haloperidol 0.5–1 mg every 6 hours; metoclopramide 5 mg IV once; propofol or aprepitant | Avoid dexamethasone (>4 mg), diphenhydramine, hydroxyzine, lorazepam, prochlorperazine, scopolamine; Beers 2023 avoids metoclopramide except gastroparesis |
-| Nonsteroidal anti-inflammatory drugs (NSAIDs) | Limit in gastrointestinal (GI) bleeding or peptic ulcer disease (PUD) risk, age ≥75 years (Beers 2023: >75), steroids, or antithrombotics | Avoid ketorolac (GI bleed, PUD, acute kidney injury); indomethacin has highest CNS toxicity |
+| Nonsteroidal anti-inflammatory drugs (NSAIDs) | Limit in gastrointestinal (GI) bleeding or peptic ulcer disease (PUD) risk, age >75 years (Beers 2023), steroids, or antithrombotics | Avoid ketorolac (GI bleed, PUD, acute kidney injury); indomethacin has highest CNS toxicity |
 | CNS, renal, and anticholinergic drugs | Reduce gabapentin if glomerular filtration rate (GFR) / creatinine clearance <60 mL/min; avoid in end-stage renal disease | Avoid benzodiazepines, meperidine (normeperidine causes delirium and naloxone-refractory seizures), anticholinergics, and routine steroids or antipsychotics; avoid opioid–gabapentinoid co-use (Beers 2023) |
 
-> Current practice (not the book): Table 28-4 omits a route for haloperidol. Intravenous use or higher-than-recommended doses appear to carry a higher risk of corrected QT (QTc) prolongation and torsades de pointes; the injection is not approved for intravenous use, and if it is given intravenously the ECG should be monitored — haloperidol lactate injection FDA label, 2026.
+> Current practice (not the book): Table 28-4 omits a route for haloperidol. Intravenous haloperidol can prolong the corrected QT (QTc) and cause torsades de pointes, mostly in patients with other risk factors. Take a baseline ECG, correct electrolytes, give the lowest dose for the shortest time, and repeat the ECG during treatment; do not use it in Parkinson disease or dementia with Lewy bodies — Medicines and Healthcare products Regulatory Agency (MHRA), 2021.
 
-<p class="section-sources">Sources: <a href="?chapter=28#p389">Hazzard 8e p389–392</a> (<a href="?chapter=28#book-table-28-2">Table 28-2</a>, <a href="?chapter=28#book-table-28-3">Table 28-3</a>, <a href="?chapter=28#book-table-28-4">Table 28-4</a>); Evered et al. Br J Anaesth 2018; <a href="https://pubmed.ncbi.nlm.nih.gov/30721296/">Wildes et al. JAMA 2019</a></p>
+<p class="section-sources">Sources: <a href="?chapter=28#p389">Hazzard pp. 389–392</a> (<a href="?chapter=28#book-table-28-2">Table 28-2</a>, <a href="?chapter=28#book-table-28-3">Table 28-3</a>, <a href="?chapter=28#book-table-28-4">Table 28-4</a>); Evered et al. Br J Anaesth 2018; <a href="https://pubmed.ncbi.nlm.nih.gov/30721296/">Wildes et al. JAMA 2019</a>; Meyer-Massetti et al. J Hosp Med 2010 (intravenous haloperidol)</p>
 
 ## Cardiac procedures common to older adults
 
@@ -233,7 +239,7 @@ Off-pump CABG (OPCAB) avoids cardiopulmonary bypass (CPB) and aortic manipulatio
 
 Aortic stenosis (AS) affects **2%–10%** of adults past age 75. Surgical aortic valve replacement (SAVR) on CPB carries a 1.2% stroke risk. Transcatheter aortic valve replacement (TAVR; mean age 83 years) places a retrograde femoral valve without removing the native valve. Use GA or local anesthesia plus sedation with arterial BP monitoring and robust IV access.
 
-> Current practice (not the book): Hazzard lists symptomatic moderate AS for replacement. The 2020 American College of Cardiology/American Heart Association (ACC/AHA) guideline restricts Class 1 indications to severe AS (symptomatic or selected asymptomatic); moderate AS is considered only during cardiac surgery for other indications (Class 2b). For symptomatic severe AS at >80 years, transfemoral TAVR is recommended over SAVR (Class 1) — Otto et al., 2020 ACC/AHA valvular heart disease guideline, Circulation 2021.
+> Current practice (not the book): Hazzard lists symptomatic moderate AS for replacement. The European guideline recommends intervention for severe AS (symptomatic, or asymptomatic with ejection fraction <50%); moderate AS is treated only during other cardiac surgery. From age 70, TAVR is recommended when the anatomy is suitable (Class I) — European Society of Cardiology/European Association for Cardio-Thoracic Surgery (ESC/EACTS) valvular heart disease guideline (Praz et al.), 2025.
 
 TAVR now extends to the youngest-old (65–74 years) and to low-risk patients. Surgical arterial cutdown requires GA and intubation. Conversion from sedation to GA is common for motion, inability to lie flat, TEE guidance, or complications. Patients lie supine for hours and often avoid ICU (**1- to 2-day** discharge).
 
@@ -254,7 +260,7 @@ Mitral regurgitation (MR) affects **up to 50%** of patients with left ventricula
 
 MitraClip performs transcatheter edge-to-edge repair (TEER) for MR in patients at prohibitive surgical risk. MitraClip requires GA, an arterial line, continuous TEE, and hours supine. Keep patients who cannot lie flat intubated.
 
-> Current practice (not the book): TEER for secondary MR uses the COAPT trial criteria, including left ventricular ejection fraction 20%–50% — Otto et al., 2020 ACC/AHA valvular heart disease guideline, Circulation 2021.
+> Current practice (not the book): TEER for secondary MR is for patients who still have symptoms on optimized drug treatment and meet the COAPT trial criteria, including left ventricular ejection fraction 20%–50% — ESC/EACTS valvular heart disease guideline (Praz et al.), 2025.
 
 ### Atrial fibrillation and cardiac rhythm devices
 
@@ -262,7 +268,7 @@ Atrial fibrillation (AF) has a **75-year** median age and likely causes >20% of 
 
 Left atrial appendage (LAA) occluders target the site where **90%** of left atrial thrombi arise. They require similar GA, TEE, and arterial monitoring. Cardiac implantable electrical devices (CIEDs) are commonly placed for sinus node dysfunction. Use sedation if patients lie still, or GA for anxiety, obstructive sleep apnea, pain, or dyspnea.
 
-<p class="section-sources">Sources: <a href="?chapter=28#p384">Hazzard 8e p384</a>, <a href="?chapter=28#p392">p392–395</a></p>
+<p class="section-sources">Sources: <a href="?chapter=28#p384">Hazzard pp. 384</a>, <a href="?chapter=28#p392">392–395</a></p>
 
 ## Allow Natural Death orders, ethical tenets, and cardiac rhythm devices
 
@@ -288,7 +294,7 @@ During surgery, protect cardiac rhythm devices with strict precautions. Follow t
 - Place electrosurgical return pads away from the generator and leads
 - Use bipolar cautery
 
-<p class="section-sources">Sources: <a href="?chapter=28#p384">Hazzard 8e p384</a>, <a href="?chapter=28#p395">p395–396</a></p>
+<p class="section-sources">Sources: <a href="?chapter=28#p384">Hazzard pp. 384</a>, <a href="?chapter=28#p395">395–396</a></p>
 
 ## Book quirks
 
@@ -315,10 +321,10 @@ During surgery, protect cardiac rhythm devices with strict precautions. Follow t
 | 50% dose cut | Recommended opioid reduction at age ≥80 years | — |
 | 100× morphine | Relative potency of fentanyl for opioid conversion | — |
 | >4 mg | Dexamethasone dose to especially avoid (steroids are associated with delirium risk) | — |
-| TOF ratio ≥0.9 | Train-of-four (TOF) recovery endpoint for neuromuscular blockade (sugammadex label 2025; not the book) | — |
+| TOF ratio ≥0.9 | Train-of-four (TOF) ratio, measured quantitatively at the adductor pollicis, required before extubation | — |
 | 30%–70% renal | Pancuronium excretion; avoid in renal disease (use cisatracurium) | — |
-| 72 hours | Apixaban hold before a neuraxial block (American Society of Regional Anesthesia and Pain Medicine [ASRA] 2018, the edition Hazzard cites; not in the book) | — |
-| 5–7 days | Clopidogrel hold before a neuraxial block (ASRA 2018; not in the book) | — |
+| ≥72 h / ≥36 h | Apixaban hold before a neuraxial block: high dose / low-dose prophylaxis | — |
+| 5–7 days | Clopidogrel hold before a neuraxial block | — |
 | 8–12 hours | Expected duration of regional nerve block | — |
 | ≤30 days | Diagnostic window for delayed neurocognitive recovery | — |
 | >30 days–12 months | Diagnostic window for postoperative neurocognitive disorder | — |
@@ -326,11 +332,11 @@ During surgery, protect cardiac rhythm devices with strict precautions. Follow t
 | 0.5–1 mg q6h | Haloperidol PONV dosing (route unspecified; monitor the electrocardiogram if given IV) | — |
 | 5 mg IV once | Single-dose metoclopramide for postoperative nausea and vomiting | — |
 | GFR <60 mL/min | Glomerular filtration rate (GFR) at which gabapentin dose is reduced | — |
-| Age ≥75 years | Age at which nonsteroidal anti-inflammatory drug (NSAID) bleeding risk rises (Beers 2023: >75) | — |
+| Age >75 years | Age at which nonsteroidal anti-inflammatory drug (NSAID) bleeding risk rises | — |
 | ACT 250 seconds | Target activated clotting time (ACT) while the catheter is in the left atrium | — |
 | 90% in LAA | Share of left atrial thrombi in atrial fibrillation that sit in the left atrial appendage (LAA) | — |
 
-<p class="section-sources">Sources: <a href="?chapter=28#p383">Hazzard pp. 383–396</a></p>
+<p class="section-sources">Sources: <a href="?chapter=28#p383">Hazzard pp. 383–396</a>; ESAIC neuromuscular blockade guideline, 2023; American Society of Regional Anesthesia and Pain Medicine (ASRA) guidelines, 2018 and 2025; AGS Beers Criteria, 2023</p>
 
 ## Israeli context
 
@@ -372,7 +378,7 @@ No past exam questions are mapped to this chapter in the 2020–2026 reference l
 
 <details class="study-self-check" data-check-key="28s:5"><summary>Why verify recovery from a neuromuscular block before extubation?</summary>
 
-<strong>Even minimal residual blockade impairs pharyngeal function</strong>, risking silent aspiration and pneumonia; confirm complete reversal with a peripheral nerve stimulator before extubation. (<a href="?chapter=28#p385">p. 385</a>)
+<strong>Even minimal residual blockade impairs pharyngeal function</strong>, risking silent aspiration and pneumonia; confirm a quantitative train-of-four ratio ≥0.9 at the adductor pollicis before extubation. (<a href="?chapter=28#p385">p. 385</a>)
 
 </details>
 
@@ -420,7 +426,7 @@ No past exam questions are mapped to this chapter in the 2020–2026 reference l
 
 <details class="study-self-check" data-check-key="28s:13"><summary>Which preventive measures matter for postoperative delirium?</summary>
 
-<strong>Multicomponent nonpharmacologic care</strong> (orientation, sensory aids, sleep protection, mobilization, pain control, hydration, catheter removal) plus avoiding benzodiazepines and anticholinergics is what consensus guidelines advocate against postoperative delirium. (<a href="?chapter=28#p384">p. 384</a>)
+<strong>Multicomponent nonpharmacologic care</strong> (orientation, sensory aids, sleep protection, mobilization, pain control, hydration, catheter removal) plus avoiding benzodiazepines and anticholinergics is what consensus guidelines recommend to prevent postoperative delirium. (<a href="?chapter=28#p384">p. 384</a>)
 
 </details>
 

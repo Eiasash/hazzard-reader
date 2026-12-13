@@ -121,7 +121,7 @@ Unrelated readmissions affected 36% of patients (203 patients, 345 readmissions)
 
 ### Loss of independence at discharge
 
-**Loss of independence (LOI) at discharge measures postoperative functional decline or increased care needs.** Definitions vary; one surgical quality study defined LOI as any of three overlapping changes, and LOI was more common with each older age band:
+**Loss of independence (LOI) at discharge measures postoperative functional decline or increased care needs.** Definitions vary; one surgical quality study defined LOI as any of three overlapping changes, and 60% of older inpatients lost some independence. LOI rose steeply with age, from 50% at 65–74 years to 67% at 75–84 and 84% at 85 or older. The three changes are:
 
 - ADL decline
 - New mobility-aid need
@@ -129,13 +129,21 @@ Unrelated readmissions affected 36% of patients (203 patients, 345 readmissions)
 
 One patient may meet multiple LOI criteria simultaneously. Composite LOI therefore cannot be summed from individual components and does not equal permanent nursing-home placement. The practical impact depends on baseline function, dependents relying on the patient, and temporary caregiver support.
 
+```chart
+type: bar
+title: Loss of independence at hospital discharge by age group (%)
+65–74 | 50% | p. 402
+75–84 | 67% | p. 402
+85+ | 84% | p. 402
+```
+
 ### Postoperative delirium
 
 **Delirium is the most common surgical complication in older adults, affecting up to 50% postoperatively.** Despite its frequency, delirium remains underrecognized and undertreated. Delirium carries a two- to fivefold higher risk of major complications and a threefold higher risk of institutional discharge.
 
 Affected patients also experience longer hospital stays, more readmissions, and higher mortality. Up to 40% of cases are preventable with simple perioperative care adjustments. Confirming baseline cognition with an informant is therefore essential.
 
-> Current practice (not the book): Establish baseline cognition and assess delirium regularly with structured tools, and use multicomponent nonpharmacological prevention. Do not use antipsychotics to prevent delirium or hasten its resolution, avoid benzodiazepines without a specific indication, and do not use melatonin or ramelteon to prevent or treat it. Dexmedetomidine is suggested over other sedatives for patients having major surgery or mechanical ventilation in critical care — American Psychiatric Association delirium guideline, 2025.
+> Current practice (not the book): Screen for risk factors before surgery (older age, comorbidity, Mini-Mental State Examination score below 25), and test for delirium with a validated tool at least once a day for 3 days, starting in the recovery room. Give multicomponent nonpharmacological prevention to everyone at risk; no drug is suggested for routine prevention, and dexmedetomidine needs its benefit weighed against bradycardia and hypotension. Do not treat delirium with benzodiazepines, except in alcohol withdrawal; low-dose haloperidol is a short-term option only when nonpharmacological measures fail — European Society of Anaesthesiology and Intensive Care (ESAIC) postoperative delirium guideline (Aldecoa et al.), 2023.
 
 Delirium worsens outcomes as severely as major surgical complications. One cohort studied patients aged 70 years or older undergoing major orthopedic, vascular, or abdominal surgery. Overall, 8.3% developed a major complication and 24% developed delirium:
 
@@ -153,7 +161,7 @@ Delirium can follow an uncomplicated operation, while surgical complications can
 
 Postoperative delirium and postoperative cognitive dysfunction (POCD) share risk factors. After noncardiac surgery, delirium predicted POCD at 1 month, with no association at 2 or 6 months.
 
-Chapter 28 (<a href="?chapter=28#p389">p389</a>) files postoperative cognitive dysfunction under the 2018 perioperative neurocognitive disorders: postoperative delirium, delayed neurocognitive recovery (up to 30 days), and postoperative neurocognitive disorder (up to 12 months).
+Postoperative cognitive dysfunction now belongs to the 2018 perioperative neurocognitive disorders (<a href="?chapter=28#p389">p. 389</a>): postoperative delirium, delayed neurocognitive recovery (up to 30 days), and postoperative neurocognitive disorder (up to 12 months).
 
 The Postoperative Cognitive Dysfunction in Elderly Cancer patients (PICNIC) study tested 219 adults aged 65 years or older. Cognitive testing occurred 2 weeks preoperatively and 3 months postoperatively. At 3 months, 12% (26) had cognitive decline, 53% (117) improved, and 10% experienced delirium.
 
@@ -241,6 +249,7 @@ Older adults vary widely in health status and priorities, making surgical qualit
 | :--- | :--- | :--- |
 | 6–12 months | Most patients recover close to presurgery function after an initial dip; success is judged over ≥1 year | — |
 | 3–6 months | Quality of life (QOL) back to baseline or better after cancer surgery at ≥75 years (by 6 months after pancreatic resection) | — |
+| 50% / 67% / 84% | Loss of independence at discharge at age 65–74 / 75–84 / 85 or older | — |
 | Up to 50% | Older surgical patients who develop postoperative delirium | — |
 | Up to 40% | Delirium preventable with relatively simple changes in perioperative care | — |
 | >1% | Inpatient mortality that defines high-risk geriatric surgery (age ≥65); in >500,000 such patients 4.6% died, median stay 5.4 days, 28.8% went to a nursing facility | — |
@@ -311,9 +320,9 @@ No past-exam questions are currently linked to this chapter.
 
 </details>
 
-<details class="study-self-check" data-check-key="29s:8"><summary>How should a composite loss-of-independence rate at discharge be read?</summary>
+<details class="study-self-check" data-check-key="29s:8"><summary>What proportion of older surgical patients lost independence at discharge, and how did it vary with age?</summary>
 
-<strong>As a composite of overlapping changes</strong>: it is neither the sum of its components nor permanent nursing-home placement, and it is more common at older ages. (p. 402)
+<strong>60% overall: 50% at 65–74, 67% at 75–84, and 84% at 85 or older</strong>; the categories overlap, so the composite is neither the sum of its components nor permanent nursing-home placement. (p. 402)
 
 </details>
 

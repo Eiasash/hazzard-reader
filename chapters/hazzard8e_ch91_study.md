@@ -2,19 +2,19 @@
 
 # Lung Cancer
 
-Lung cancer is predominantly a disease of older adults, and most cases are diagnosed at locally advanced (stage III) or metastatic (stage IV) stages. Optimal geriatric care combines precise tissue, staging, and molecular profiling with comprehensive geriatric assessment (CGA), weighing curative local options, oral targeted therapies, and immunotherapy against organ reserve, competing comorbidities, and early integration of palliative care.
+Lung cancer is predominantly a disease of older adults (median age at diagnosis **71 years**, <a href="?chapter=91#p1421">p. 1421</a>) and remains the leading cause of cancer-related death worldwide, with roughly **75%** of cases diagnosed at locally advanced (stage III) or metastatic (stage IV) stages. Optimal geriatric care combines precise tissue, staging, and molecular profiling with comprehensive geriatric assessment (CGA), weighing curative local options, oral targeted therapies, and immunotherapy against organ reserve, competing comorbidities, and early integration of palliative care.
 
 ## Epidemiology, risk factors, and screening
 
 ### Epidemiology
 
-Lung cancer risk **rises with age**, and most patients are diagnosed after spread to regional lymph nodes or distant sites (stage III or IV). Falling lung cancer death rates reflect less smoking, newer systemic therapies, and screening of high-risk people.
+Lung cancer is the **leading cause of cancer death** worldwide. Risk **rises with age**: the median age at diagnosis is 71 years, and about 75% are diagnosed after spread to regional lymph nodes or distant sites (stage III or IV). Falling lung cancer death rates reflect less smoking, newer systemic therapies, and screening of high-risk people.
 
 ### Risk factors and exposures
 
 Tobacco is the **main modifiable risk factor**, causing ~80% of cases and roughly a 10-fold higher risk. Risk rises proportionally with pack-years and tar content. Cigars and pipes also raise risk, likely less than cigarettes. Smoking cessation lowers risk even in long-time smokers.
 
-Passive tobacco smoke also carries risk; the book attributes 25% of lung cancer cases to it (see Book quirks). Never-smokers are a minority of patients and are disproportionately women. Their tumors are enriched for **epidermal growth factor receptor (EGFR)** mutations and anaplastic lymphoma kinase (ALK) rearrangements.
+Passive tobacco smoke accounts for roughly 25% of lung cancers in never-smokers. Never-smokers represent about 13% of all cases and are disproportionately women. Their tumors are enriched for **epidermal growth factor receptor (EGFR)** mutations and anaplastic lymphoma kinase (ALK) rearrangements.
 
 Non-tobacco exposures also increase lung cancer risk. Prior chest radiation therapy raises risk further, particularly among smokers. Key environmental and occupational contributors include:
 - Asbestos and radon
@@ -37,9 +37,9 @@ Only 25% of NLST participants were aged 65–74 years, and <1% were aged ≥75 y
 - Higher false-positive rates and biopsy or surgical complications
 - Competing mortality, lead-time bias, and overdiagnosis
 
-> Current practice (not the book): Israel added LDCT screening of high-risk current and former smokers aged 65–74 to the health basket in September 2025, expanding to ages 60–74 in 2026 — Maya et al., *Lung Cancer*, 2026.
+> Current practice (not the book): In Israel, LDCT screening has been in the health basket since September 2025 for ages 65–74, and for ages 60–74 from 2026. Those eligible have ≥20 pack-years and smoke now or quit within the past 15 years. The scan is repeated every two years — Ministry of Health national screening programs, 2025.
 
-<p class="section-sources">Sources: <a href="?chapter=91#p1421">Hazzard pp. 1421–1422</a>; Maya et al. <em>Lung Cancer</em> 2026 (abstract).</p>
+<p class="section-sources">Sources: <a href="?chapter=91#p1421">Hazzard pp. 1421–1422</a>; Bray et al. (GLOBOCAN 2022), <em>CA Cancer J Clin</em>, 2024; <a href="https://www.gov.il/he/pages/national-screening-programs-field?chapterIndex=4">Ministry of Health, national screening programs</a>; Maya et al. <em>Lung Cancer</em> 2026.</p>
 
 ## Pathology, clinical presentation, and paraneoplastic syndromes
 
@@ -117,7 +117,7 @@ Staging begins with chest and abdominal CT covering the liver and adrenal glands
 
 | Staging or physiologic category | Criteria or threshold | Clinical outcome or implication |
 | --- | --- | --- |
-| Stage I NSCLC | T1a–T2a N0 M0 (`≤4 cm`, node-negative) | 5-year survival 54% in Table 91-1, with 68%–92% across substages (IA1 `≤1 cm`, IA2 `>1–≤2 cm`, IA3 `>2–≤3 cm`, IB `>3–≤4 cm`) |
+| Stage I NSCLC | T1a–T2a N0 M0 (`≤4 cm`, node-negative) | 5-year survival 68%–92% (IA1 `≤1 cm`, IA2 `>1–≤2 cm`, IA3 `>2–≤3 cm`, IB `>3–≤4 cm`) |
 | Stage II NSCLC | T2b N0 (`>4–≤5 cm`), T1a–T2b N1, or T3 N0 (`>5–≤7 cm` or chest wall invasion) | 5-year survival 53%–60% |
 | Stage III NSCLC | T3 N1–N3, T4 (`>7 cm` or mediastinal/great-vessel/spine invasion), or any N2–N3 | 5-year survival 13%–36% (IIIA, IIIB, IIIC) |
 | Stage IV NSCLC | M1a (contralateral lung or malignant effusion), M1b (single extrathoracic, IVA), or M1c (multiple extrathoracic, IVB) | 5-year survival `<10%` |
@@ -126,7 +126,7 @@ Staging begins with chest and abdominal CT covering the liver and adrenal glands
 
 **How to read NSCLC 8th-edition stages and operability thresholds**
 
-- **Anatomic survival ladder (Table 91-1, 5-year survival):** **Stage I** (≤4 cm, N0 M0: 54%; 68%–92% by substage) → **Stage II** (>4–7 cm or N1: 53%–60%) → **Stage III** (T4 or N2–N3: 13%–36%) → **Stage IV** (M1a–c: <10%).
+- **Anatomic survival ladder (Table 91-1, 5-year survival):** **Stage I** (≤4 cm, N0 M0: 68%–92%) → **Stage II** (>4–7 cm or N1: 53%–60%) → **Stage III** (T4 or N2–N3: 13%–36%) → **Stage IV** (M1a–c: <10%).
 - **Pulmonary resection cutoffs (Harrison 22e):** **FEV₁ >2 L (>80%)** may tolerate pneumonectomy and **>1.5 L** lobectomy; resection is contraindicated if **FEV₁ <1 L**, **PCO₂ >45 mm Hg**, or **DLCO <40%**; predicted postoperative FEV₁ <0.8 L or **VO₂max <10–15 mL/kg/min** flag high surgical risk.
 - **Cardiac contraindications:** MI within **3 months** (relative within 6 months), uncontrolled arrhythmia, or severe pulmonary hypertension preclude major thoracic resection.
 - **Memory hook:** "**I** is **I**n place, **II** reaches the **nodes** nearby, **III** the **mediastinum**, **IV** goes **far**"; small-cell is only "**limited** (one radiation field) or **extensive**".
@@ -184,7 +184,7 @@ In **PACIFIC** (*n* = 713), consolidation durvalumab (10 mg/kg every 2 weeks × 
 
 > Current practice (not the book): At the 5-year PACIFIC update, median OS with durvalumab was 47.5 vs 29.1 months and 5-year OS 42.9% vs 33.4%. In unresectable *EGFR*-mutated stage III disease, consolidation osimertinib prolongs PFS (LAURA: 39.1 vs 5.6 months, HR 0.16) — PACIFIC (*J Clin Oncol*, 2022); LAURA (*NEJM*, 2024).
 
-<p class="section-sources">Sources: <a href="?chapter=91#p1425">Hazzard pp. 1425–1427</a>; Harrison 22e, Chap. 83 (LACE); trial abstracts named in the current-practice lines.</p>
+<p class="section-sources">Sources: <a href="?chapter=91#p1425">Hazzard pp. 1425–1427</a>; Harrison 22e, Chap. 83 (LACE); trials named in the current-practice lines.</p>
 
 ## Metastatic non–small-cell lung cancer: targeted therapy, immunotherapy, and chemotherapy
 
@@ -321,7 +321,7 @@ Chronological age, Eastern Cooperative Oncology Group (ECOG) PS, and physician g
 
 The phase III ESOGIA trial (Elderly Selection on Geriatric Index Assessment) studied stage IV NSCLC at age `≥70` years. CGA-directed allocation (carboplatin doublet, docetaxel, or supportive care) matched standard OS with lower toxicity. In a prospective Cancer and Leukemia Group B (CALGB) study (`>500` adults `>65` years), self-administered CGA predicted toxicity. It outperformed physician-rated PS for predicting chemotherapy toxicity.
 
-> Current practice (not the book): American Society of Clinical Oncology (ASCO) advises geriatric assessment for all adults aged ≥65 years with cancer, and assessment-guided management when it finds deficits in those receiving systemic therapy. ASCO also recommends early interdisciplinary palliative care for advanced malignancies — Dale et al., ASCO guideline, 2023; Sanders et al., ASCO guideline, 2024.
+> Current practice (not the book): Geriatric assessment, followed by management of the problems it finds, is recommended in older adults with cancer to guide treatment and supportive care — European Society for Medical Oncology/International Society of Geriatric Oncology (ESMO/SIOG) position paper (Loh et al.), 2024.
 
 <p class="section-sources">Sources: <a href="?chapter=91#p1432">Hazzard pp. 1432–1433</a></p>
 
@@ -329,6 +329,7 @@ The phase III ESOGIA trial (Elderly Selection on Geriatric Index Assessment) stu
 
 - Hazzard p. 1421 states that passive tobacco smoke accounts for 25% of all lung cancer cases, whereas it accounts for roughly 25% of lung cancers in never-smokers.
 - Hazzard p. 1423 misprints the multidisciplinary lung adenocarcinoma classification acronym (IASLC/ATS/ERS) as IASLC/ATC/ERSI.
+- Hazzard p. 1423 (Table 91-1) prints stage I 5-year survival as "54% (68%–92%)"; 54% lies outside its own substage range and below stage II at its best, so use 68%–92%.
 - Hazzard p. 1423 duplicates the 22% frequency across Stages II and III (making stage percentages sum to 116%) and omits stage IVB (M1c).
 - Hazzard p. 1424 erroneously links hypertrophic pulmonary osteoarthropathy to hypercalcemia rather than treating them as separate paraneoplastic syndromes.
 - Hazzard p. 1426 accidentally omits the word "not" in its opening sentence on postoperative radiotherapy after complete resection of N2 disease.
@@ -346,7 +347,9 @@ The phase III ESOGIA trial (Elderly Selection on Geriatric Index Assessment) stu
 | ~85% | P/Q-type calcium-channel antibodies in Lambert–Eaton myasthenic syndrome (LEMS); virtually all paraneoplastic cases (Harrison 22e, Chap. 459) | 2026 |
 | 20% / 24% | Lung cancer deaths cut by low-dose computed tomography (LDCT) screening: National Lung Screening Trial (NLST) / NELSON (men) | — |
 | 25% / <1% | NLST participants aged 65–74 / ≥75 years | — |
-| 60–74 yr | Israel: LDCT for high-risk smokers in the health basket from 2026 (65–74 since September 2025) | — |
+| 71 years / 75% | Median age at diagnosis / share diagnosed at stage III or IV | — |
+| 60–74 yr; ≥20 pack-years | Israel: LDCT screening in the health basket for current smokers or those who quit ≤15 years ago | — |
+| Every 2 yr | Israel: LDCT screening interval | — |
 | >92% | Local control with stereotactic body radiotherapy in medically inoperable early non–small-cell lung cancer (NSCLC) | — |
 | 10 mg/kg every 2 weeks × 12 months | Consolidation durvalumab after concurrent chemoradiation, unresectable stage III NSCLC (PACIFIC) | — |
 | PD-L1 ≥50% | Programmed death-ligand 1 level for single-agent pembrolizumab in driver-negative metastatic NSCLC | — |
@@ -356,7 +359,7 @@ The phase III ESOGIA trial (Elderly Selection on Geriatric Index Assessment) stu
 | 11.6 vs 8.9 months | Median survival, early palliative care vs standard care (Temel) | — |
 | 69% | Patients on palliative chemotherapy who did not understand it was very unlikely to cure | — |
 
-<p class="section-sources">Sources: <a href="?chapter=91#p1421">Hazzard pp. 1421–1433</a>; Harrison 22e, Chap. 459; Maya et al. <em>Lung Cancer</em> 2026.</p>
+<p class="section-sources">Sources: <a href="?chapter=91#p1421">Hazzard pp. 1421–1433</a>; Harrison 22e, Chap. 459; Ministry of Health national screening programs, 2025; Maya et al. <em>Lung Cancer</em> 2026.</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;q=mcq-c74de0a0c671ce548b7cd01d">Asked 1x · 2026</a></p>
 
 ## Israeli context
@@ -369,7 +372,7 @@ The phase III ESOGIA trial (Elderly Selection on Geriatric Index Assessment) stu
 
 <details class="study-self-check" data-check-key="91s:1"><summary>What did NLST and NELSON show, and who qualifies for low-dose CT screening in Israel?</summary>
 
-<strong>LDCT cut lung cancer deaths 20% (NLST), 24% (NELSON men)</strong>; Israel's health basket covers LDCT for high-risk current and former smokers aged 60–74 from 2026. (<a href="?chapter=91#p1422">p. 1422</a>)
+<strong>LDCT cut lung cancer deaths 20% (NLST), 24% (NELSON men)</strong>; Israel's health basket covers ages 60–74 with ≥20 pack-years, smoking now or quit ≤15 years ago, every 2 years. (<a href="?chapter=91#p1422">p. 1422</a>)
 
 </details>
 

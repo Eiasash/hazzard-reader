@@ -2,7 +2,7 @@
 
 # Gynecologic Disorders
 
-Gynecologic problems in older women are common and often go unspoken: lifetime risk of a gynecologic cancer (excluding breast cancer) is over 5%, and pelvic floor symptoms bother at least 40% of women aged 70 to 79 (p527). The chapter moves through the body in the order of a pelvic examination, from the breast and vulva to the vagina, cervix, uterus, ovaries, urethra and pelvic floor, and one idea runs through it: a symptom such as bleeding, itching, discharge or pain is examined at its source and given a diagnosis, not assumed to be estrogen deficiency.
+Gynecologic problems in older women are common and often go unspoken: lifetime risk of a gynecologic cancer (excluding breast cancer) is over 5%, and pelvic floor symptoms bother at least 40% of women aged 70 to 79 (<a href="?chapter=36#p527">p. 527</a>). The chapter moves through the body in the order of a pelvic examination, from the breast and vulva to the vagina, cervix, uterus, ovaries, urethra and pelvic floor, and one idea runs through it: a symptom such as bleeding, itching, discharge or pain is examined at its source and given a diagnosis, not assumed to be estrogen deficiency.
 
 ## The gynecologic visit
 
@@ -147,7 +147,7 @@ LS is a chronic inflammatory, possibly autoimmune dermatosis peaking after menop
 
 Hazzard's regimen uses moderate-strength topical glucocorticoids for at least 4 weeks, tapering before starting daily emollients. Estrogen does not treat LS directly, though estrogen cream can serve as an emollient and improve surrounding tissue resilience.
 
-> Current practice (not the book): Ultrapotent or potent topical corticosteroids (clobetasol propionate 0.05% ointment) with emollients are standard. Use daily for 3 months, then long-term maintenance, even without symptoms.
+> Current practice (not the book): Ultrapotent or potent topical corticosteroids (clobetasol propionate 0.05% ointment) with emollients are standard. Use daily for 3 months, then long-term maintenance, even without symptoms — EuroGuiderm lichen sclerosus guideline (Kirtschig et al.), 2024.
 
 ### Lichen planus, psoriasis, and other dermatoses
 
@@ -171,7 +171,7 @@ Vulvar carcinoma represents under 5% of female genital tract cancers. Average ag
 
 VIN refers only to high-grade precursors along two pathways. Human papillomavirus (HPV)-associated VIN affects younger women, links mainly to HPV 16, and progresses slowly. **HPV-independent (differentiated) VIN affects older women and arises from chronic inflammation in LS or lichen planus.** This differentiated pathway is more likely to progress rapidly to invasive SCC.
 
-> Current practice (not the book): HPV-associated VIN is now termed vulvar high-grade squamous intraepithelial lesion (HSIL), which can regress. Differentiated lesions occur mainly in older women and carry higher malignant potential.
+> Current practice (not the book): HPV-associated VIN is now termed vulvar high-grade squamous intraepithelial lesion (HSIL), which can regress. Differentiated lesions occur mainly in older women and carry higher malignant potential — European guideline on vulval conditions, 2021.
 
 Vulvar cancer is surgically staged. **Lymph node metastasis is the strongest prognostic factor.** Five-year survival drops from 91% when nodes are negative to 57% when positive.
 
@@ -239,7 +239,7 @@ A cytologic maturation index shows **60% to 100%** parabasal cells, though it is
 - **Grams, not product, set the tier:** the same conjugated estrogen cream is moderate at 0.5 g and higher at 1 g or more; the larger approved cream doses may raise systemic absorption.
 - **Trap:** the 7.5-microgram ring is local; Femring is a systemic estrogen ring.
 
-> Current practice (not the book): The 2-mg estradiol ring releases about 7.5 micrograms daily for 90 days. That is a daily release rate, not a 90-day total dose.
+> Current practice (not the book): The 2-mg estradiol ring releases about 7.5 micrograms daily for 90 days. That is a daily release rate, not a 90-day total dose — estradiol vaginal ring product information, 2026.
 
 **With low-dose local regimens, progestins and routine endometrial surveillance are unnecessary.** However, individual absorption varies, and any brown or red discharge requires endometrial evaluation. Systemic exposure is low rather than zero, and systemic therapy decisions are weighed separately.
 
@@ -249,7 +249,7 @@ A cytologic maturation index shows **60% to 100%** parabasal cells, though it is
 
 Ospemifene is an oral selective estrogen receptor modulator (SERM) effective for dyspareunia due to atrophy. It causes bothersome vasomotor symptoms in **10%** of users. Its risks and contraindications resemble estrogen's, including venous thromboembolism, though the book reports neutral effects on the endometrium and cardiovascular system. Ospemifene is contraindicated in known, suspected, or past breast cancer. Regular moisturizers, coital lubricants, and frequent sexual activity often relieve mild symptoms.
 
-> Current practice (not the book): When over-the-counter options fail for bothersome GSM, prescription options are recommended. Use low-dose vaginal estrogen, vaginal prasterone (DHEA 6.5 mg daily), or oral ospemifene.
+> Current practice (not the book): When over-the-counter options fail for bothersome GSM, prescription options are recommended. Use low-dose vaginal estrogen first, vaginal prasterone (DHEA 6.5 mg daily) if it fails, or oral ospemifene if local treatment is impractical — National Institute for Health and Care Excellence (NICE) guideline NG23, 2024.
 
 Symptoms persisting despite local therapy warrant prompt re-evaluation. Especially when focal, bleeding, or paired with architectural loss, assess for an underlying vulvar dermatosis or neoplasia.
 
@@ -275,6 +275,8 @@ In older women, the squamocolumnar junction usually recedes into the endocervica
 In Hazzard, cervical cancer is the fourth most common cancer in women worldwide. About **87%** of deaths occur in less-developed regions lacking screening. Incidence and case fatality rise with age, mainly among unscreened or under-screened women.
 
 Three-fourths of cervical cancers are SCC, whereas adenocarcinoma, adenosquamous, and clear cell carcinomas carry higher mortality. Only half to two-thirds of cervical cancers in older women are HPV-associated. Postcoital bleeding may occur early without pain. Radical hysterectomy is the primary treatment for early-stage disease; radiation treats locally advanced disease, serves as adjunctive therapy or replaces surgery when it is not an option, and joins chemotherapy for palliation.
+
+> Current practice (not the book): The standard for locally advanced cervical cancer is concurrent chemoradiation with curative intent: external-beam radiotherapy with weekly cisplatin, followed by brachytherapy — European gynecological oncology, radiotherapy, and pathology societies (ESGO/ESTRO/ESP) guideline (Cibula et al.), 2023.
 
 ### When to stop screening
 
@@ -311,7 +313,7 @@ yes: Stop routine cervical screening; a new sexual partner after age 65 does not
 no: Continue screening until criteria met, for at least 25 years after CIN 2+, or annually indefinitely if HIV-positive (p. 537)
 ```
 
-> Current practice (not the book): Israel's health basket covers cervical screening for women aged 25–65. Women 65 or older without screening in the past 10 years qualify for one test.
+> Current practice (not the book): Israel's health basket covers cervical screening for women aged 25–65. Women 65 or older without screening in the past 10 years qualify for one test — National Health Insurance Law services list, 2026.
 
 <p class="section-sources">Sources: <a href="?chapter=36#p535">Hazzard pp. 535–537, 539</a></p>
 
@@ -330,9 +332,9 @@ Endometrial cancer is the most common gynecologic malignancy in developed nation
 
 Type II cancers, including clear cell and papillary serous, behave far more aggressively. **Papillary serous carcinoma accounts for only 10% of uterine cancers but causes 40% of uterine cancer deaths.**
 
-Autosomal dominant Lynch syndrome, from germline mismatch-repair mutations, causes 2% to 5% of endometrial cancers. Endometrial disease is often the first presentation. The book quotes the 2014 Society of Gynecologic Oncology statement: every woman with endometrial cancer should have systematic clinical screening for Lynch syndrome (personal and family history) and/or molecular screening, molecular being preferred where resources allow.
+Autosomal dominant Lynch syndrome, from germline mismatch-repair mutations, causes 2% to 5% of endometrial cancers. Endometrial disease is often the first presentation. Every woman with endometrial cancer should have systematic clinical screening for Lynch syndrome (personal and family history) and/or molecular screening, molecular being preferred where resources allow (Society of Gynecologic Oncology, 2014).
 
-> Current practice (not the book): International Federation of Gynecology and Obstetrics (FIGO) 2023 staging adds molecular classification and mismatch-repair testing. Sentinel node mapping replaces lymphadenectomy, which does not improve outcomes.
+> Current practice (not the book): International Federation of Gynecology and Obstetrics (FIGO) 2023 staging adds molecular classification and mismatch-repair testing. Sentinel node mapping replaces lymphadenectomy, which does not improve outcomes — FIGO staging (Berek et al.), 2023.
 
 Hysterectomy with bilateral salpingo-oophorectomy is the mainstay of treatment. Radiation or chemotherapy is reserved for adjunctive care or frail patients. Overall 5-year survival reaches **82%** because bleeding appears early. Older age worsens prognosis due to aggressive histologies, comorbidities, and delayed care.
 
@@ -362,7 +364,7 @@ Inspect the vulva, vagina, and cervix, and perform cytology or HPV cotesting if 
 
 Office biopsy sensitivity exceeds 99% for some devices. Hazzard favors biopsy over ultrasound alone in older women or recurrent bleeding. Aggressive cancers can still be missed below 4 mm.
 
-> Current practice (not the book): Most postmenopausal bleeding warrants both ultrasound and endometrial sampling initially. Ultrasound alone requires one episode, a fully seen lining 4 mm or thinner, low cancer risk, and prompt follow-up.
+> Current practice (not the book): Most postmenopausal bleeding warrants both ultrasound and endometrial sampling initially. Ultrasound alone requires one episode, a fully seen lining 4 mm or thinner, low cancer risk, and prompt follow-up — American College of Obstetricians and Gynecologists practice update, 2026.
 
 No formal guidelines govern frail, impaired older women, yet understanding the diagnosis improves palliative care. **Endometrial evaluation including biopsy can always be offered, guided by clinical judgment and patient wishes.**
 
@@ -389,7 +391,7 @@ yes: Repeat transvaginal ultrasound and CA-125 in 3 to 6 months, as half resolve
 no: Urgent gynecologic consultation for cyst 10 cm or larger, complex features, or elevated CA-125 (p. 539)
 ```
 
-> Current practice (not the book): Postmenopausal asymptomatic unilateral, unilocular simple cysts 3 cm or less need no routine follow-up. This modifies the book's rule for cysts under 10 cm.
+> Current practice (not the book): Postmenopausal asymptomatic unilateral, unilocular simple cysts 3 cm or less need no routine follow-up. This modifies the book's rule for cysts under 10 cm — Royal College of Obstetricians and Gynaecologists guideline 34, 2025 amendment.
 
 ### Ovarian cancer
 
@@ -407,7 +409,7 @@ ACOG recommends incidental bilateral salpingectomy when feasible. Older women al
 
 Most women with ovarian cancer warrant surgery, even at advanced age, for staging and optimal debulking. **Outcomes are better on average when a gynecologic oncologist performs the initial surgery; a first partial operation followed by a second to finish staging is associated with worse outcomes.**
 
-> Current practice (not the book): Germline *BRCA1/2* testing is recommended for all epithelial ovarian cancers. Maintenance oral poly-ADP ribose polymerase (PARP) inhibitors (niraparib, olaparib, rucaparib) after platinum chemotherapy improve survival.
+> Current practice (not the book): Germline *BRCA1/2* testing is recommended for all epithelial ovarian cancers. Maintenance oral poly-ADP ribose polymerase (PARP) inhibitors (niraparib, olaparib, rucaparib) after platinum chemotherapy improve survival — Harrison 22e, p. 712, 2025.
 
 <p class="section-sources">Sources: <a href="?chapter=36#p539">Hazzard pp. 527, 539–540</a></p>
 
@@ -440,7 +442,7 @@ Estrogen plus progestin, pulmonary embolism | 2.13 | p. 540
 
 Hazzard considers initiating systemic HT after age **65** contraindicated. Continuing prior therapy should be individualized at the lowest effective dose and never used solely for disease prevention. Add progestin whenever the uterus is intact. Given stroke and cardiovascular associations, most women older than 65 choose to discontinue systemic therapy.
 
-> Current practice (not the book): Systemic HT starting after 60 or >10 years post-menopause is individualized, not strictly contraindicated. Absolute cardiovascular, thromboembolic, and dementia risks are higher.
+> Current practice (not the book): Systemic HT starting after 60 or >10 years post-menopause is individualized, not strictly contraindicated: consider it with caution, and avoid it if breast cancer or cardiovascular risk is moderate or high. Absolute cardiovascular, thromboembolic, and dementia risks are higher — Harrison 22e, pp. 3144–3148, 2025.
 
 Decisions about systemic HT and low-dose local vaginal estrogen are separate. Risks from one route should not be extrapolated to the other.
 
@@ -452,7 +454,7 @@ Unless urgent cessation is needed, taper systemic HT gradually. Lower the dose e
 
 Nonhormonal options in Hazzard include **paroxetine**, clonidine, and gabapentin. Each agent carries significant adverse effects in older adults.
 
-> Current practice (not the book): Paroxetine mesylate and fezolinetant (a neurokinin-3 receptor antagonist) are nonhormonal options for vasomotor symptoms. Evidence for clonidine is inconsistent.
+> Current practice (not the book): Paroxetine mesylate and fezolinetant (a neurokinin-3 receptor antagonist) are nonhormonal options for vasomotor symptoms. Evidence for clonidine is inconsistent — Harrison 22e, p. 3143, 2025.
 
 ### New vasomotor symptoms in an older woman
 
@@ -526,7 +528,8 @@ The Baden-Walker system grades prolapse relative to the vaginal midpoint and int
 - **Reference line:** the hymenal ring marks the introitus; record the leading edge at rest and with cough, Valsalva, or standing.
 - **Baden-Walker:** asks whether the prolapse passes the vaginal midpoint, then the introitus; beyond the introitus it is more likely to cause symptoms and responds less to pelvic floor exercises.
 - **POP-Q grid:** a three-by-three record of the anterior wall (Aa, Ba) and cervix or cuff (C); genital hiatus, perineal body, and total vaginal length; posterior wall (Ap, Bp) and posterior fornix (D). A wide hiatus and a short vagina predict pessary failure.
-- **Stages:** the chapter uses stage II–III (ring pessary) and stage IV (Gellhorn) without defining the numbered stages.
+- **POP-Q stages, by the leading edge on straining:** stage 0, no prolapse; stage I, more than 1 cm above the hymen; stage II, within 1 cm above or below the hymen; stage III, more than 1 cm beyond the hymen but not complete; stage IV, complete eversion (within 2 cm of the total vaginal length).
+- **Use the stage:** a ring pessary usually fits stage II or III; stage IV usually needs a Gellhorn.
 
 ### Observation, referral, and local care
 
@@ -534,7 +537,7 @@ Base management on symptom bother, overall health, and patient goals (<a href="?
 
 **Preventive vaginal estrogen cream once or twice weekly** reduces mucosal irritation and ulceration. Pair it with barrier ointments or supportive underwear. In older women preferring conservative care, start with pelvic floor muscle exercises, medications, and support devices. Pelvic floor exercises work best before prolapse extends past the introitus.
 
-> Current practice (not the book): National Institute for Health and Care Excellence (NICE) advises 16 weeks of supervised pelvic floor training. Use it first for symptomatic POP-Q stage 1–2 prolapse, adding vaginal estrogen if needed.
+> Current practice (not the book): National Institute for Health and Care Excellence (NICE) advises 16 weeks of supervised pelvic floor training. Use it first for symptomatic POP-Q stage 1–2 prolapse, adding vaginal estrogen if needed — NICE guideline NG123, 2019.
 
 ### Pessaries
 
@@ -548,7 +551,7 @@ Pessaries require regular monitoring for local and urinary side effects. Watch c
 
 **Women who cannot remove and clean a pessary themselves, often less mobile or cognitively impaired, may need very close follow-up within 1 to 3 months.** Tailor follow-up to tissue health, pessary type, and living situation. Add vaginal estrogen cream to protect the mucosa.
 
-> Current practice (not the book): Remove pessaries at least every 6 months to prevent complications. Women unable to manage self-care due to physical or cognitive impairment need clinic follow-up every 6 months.
+> Current practice (not the book): Remove pessaries at least every 6 months to prevent complications. Women unable to manage self-care due to physical or cognitive impairment need clinic follow-up every 6 months — NICE guideline NG123, 2019.
 
 ### Surgery
 
@@ -569,8 +572,8 @@ Treat rectal prolapse surgically by reduction, fixation, or excision. Prescribe 
 
 - Text on p531 expands ISSVD as "International Society for the Study of Vulvar Diseases", whereas Table 36-2 on p532 uses "International Society for the Study of Vulvovaginal Disease".
 - Text on p535 states that dehydroepiandrosterone (DHEA) is not yet sufficiently studied, even though Table 36-3 on p536 lists the 6.5-mg prasterone (DHEA) vaginal insert.
-- Key Clinical Point 2 and text use age 65 or older for stopping cervical screening, whereas Table 36-4 states older than 65 (p527, p537).
-- Figure 36-7 is misprinted with the caption "Treatment of pelvic organ prolapse" despite illustrating Pelvic Organ Prolapse Quantification (POP-Q) landmarks (p545).
+- Key Clinical Point 2 and text use age 65 or older for stopping cervical screening, whereas Table 36-4 states older than 65 (<a href="?chapter=36#p527">pp. 527</a>, <a href="?chapter=36#p537">537</a>).
+- Figure 36-7 is misprinted with the caption "Treatment of pelvic organ prolapse" despite illustrating Pelvic Organ Prolapse Quantification (POP-Q) landmarks (<a href="?chapter=36#p545">p. 545</a>).
 
 ## Key numbers
 
@@ -596,7 +599,7 @@ Treat rectal prolapse surgically by reduction, fixation, or excision. Prescribe 
 | ≥60 yr / >10 yr | Starting systemic hormone therapy at or after these carries higher absolute risk (current practice; Hazzard: starting after 65 contraindicated) | — |
 | ~6%–9% | Malignancy risk in urethral diverticulum | — |
 | 1–3 months | Close pessary follow-up that less mobile or cognitively impaired patients may need | — |
-| 6 months | Maximum interval between pessary removal and inspection (current practice, not the book) | — |
+| 6 months | Maximum interval between pessary removals for cleaning and inspection | — |
 
 <p class="section-sources">Sources: <a href="?chapter=36#p527">Hazzard pp. 527–545</a></p>
 

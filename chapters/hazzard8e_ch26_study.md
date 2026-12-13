@@ -165,7 +165,7 @@ Traffic Ordinance §12B requires reporting patients aged 16 or older to the Medi
 | Number | What it means | Asked? |
 | --- | --- | --- |
 | ~3 business days | Typical Administrator General confirmation time to activate an enduring power of attorney | 2026 |
-| MMSE 21/30 | Not a reporting cut-off: the June 2023 truck driver scored 21 on the Mini-Mental State Examination (MMSE); dementia with impaired judgment in a driver who keeps driving is what requires the *מרב״ד* report | 2023 |
+| No MMSE cut-off | Dementia with impaired judgment in an active driver requires a *מרב״ד* report, whatever the Mini-Mental State Examination (MMSE) score | 2023 |
 | ≥ 16 years | Minimum age for mandatory *מרב״ד* driving-safety reporting (Traffic §12B) | 2023 |
 | 5 specialties | Guardianship certificate: geriatrics, psychiatry, neurology, family, internal medicine | 2021 |
 | 4 elements | Malpractice proof (preponderance): duty, breach, damage, causation | — |

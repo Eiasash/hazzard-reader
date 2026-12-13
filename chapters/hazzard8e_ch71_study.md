@@ -47,7 +47,7 @@ In that cohort (332 patient–caregiver pairs), EOL talks were associated with l
 
 American Society of Clinical Oncology (ASCO) guidelines also recommend early interdisciplinary specialist palliative care. Clinicians should provide it alongside active disease-directed therapy and caregiver support.
 
-<p class="section-sources">Sources: <a href="?chapter=71#p1089">Hazzard p. 1089–1090</a>; Wright et al. <em>JAMA</em> 2008 (abstract).</p>
+<p class="section-sources">Sources: <a href="?chapter=71#p1089">Hazzard p. 1089–1090</a>; Wright et al. <em>JAMA</em> 2008.</p>
 
 ## Six-step approach to serious-illness communication
 
@@ -142,7 +142,7 @@ In Israel, three statutes govern informed consent, surrogate authority, and end-
 | --- | --- | --- |
 | Patient's Rights Law (1996) | Temporary medical decision-maker valid **6 months** for urgent care (§14) | Informed consent requires disclosing diagnosis, prognosis, risks, benefits, and alternatives (§13); withholding info for serious harm needs ethics committee approval. |
 | Legal Capacity Law (1962, Ch. 2-1) | Enduring or medical power of attorney (POA; §32); unfiled medical POA valid **1 year** | Follows four-step ladder (prior directives, current wishes, prior worldview, best interest); does not authorize Dying Patient Law actions. |
-| Dying Patient Law (2005) | Dying patient **≤6 months** (§8(a)); final stage **≤2 weeks** (§8(b)); capacity age **17** (§6); AD/POA binding **5 years** (renewable, §§34, 39) | Bans active euthanasia, assisted suicide, and stopping continuous treatment; allows withholding or non-renewal of cyclic treatment (§§19–21). |
+| Dying Patient Law (2005) | Dying patient **≤6 months** (§8(a)); final stage **≤2 weeks** (§8(b)); capacity age **17** (§6); AD/POA binding **5 years** (renewable, §§34, 39) | Bans active euthanasia, assisted suicide, and stopping continuous treatment; allows withholding or non-renewal of cyclic treatment (§§19–21). Without capacity: food may be withheld only in the final stage; fluids only if they cause suffering or harm (§§16–17). |
 
 ### Discussing prognosis in multimorbidity
 
@@ -158,7 +158,7 @@ Combine clinical judgment with prognostic indexes such as ePrognosis. Six practi
 - Ask open-ended questions about QoL, quantity-versus-quality trade-offs, and hopes.
 - After addressing emotion, gently refocus on what can be done now.
 
-<p class="section-sources">Sources: <a href="?chapter=71#p1092">Hazzard p. 1092–1094</a>; Givens et al. <em>JAGS</em> 2009; Mitchell et al. <em>NEJM</em> 2009; Fried et al. <em>JAGS</em> 2003 (abstracts).</p>
+<p class="section-sources">Sources: <a href="?chapter=71#p1092">Hazzard p. 1092–1094</a>; Givens et al. <em>JAGS</em> 2009; Mitchell et al. <em>NEJM</em> 2009; Fried et al. <em>JAGS</em> 2003.</p>
 
 ## Special situations: difficult news, tube feeding in advanced dementia, and end-of-life preferences
 
@@ -207,7 +207,7 @@ Frame careful hand feeding as active comfort-focused care. Clarify that it does 
 
 ### Israeli rules on nutrition and home hospice
 
-International guidance lets surrogates decline artificial nutrition via ADs. In contrast, **Israel's Dying Patient Law (§§16–17) mandates food and fluids** as accompanying treatment. This rule applies to dying patients who lack capacity and are not in the final stage, even against a prior AD. The Ministry of Health (MoH) National Panel (11.08.2016) prefers slow multidisciplinary oral feeding without automatic PEG obligation.
+International guidance lets surrogates decline artificial nutrition via ADs. In contrast, **Israel's Dying Patient Law (§§16–17) mandates food and fluids** as accompanying treatment. This rule applies to dying patients who lack capacity and are not in the final stage, even against a prior AD. In the **final stage** (≤2 weeks), a patient without capacity who suffers significantly and is known not to want life prolonged is no longer given food, according to those wishes. **Fluids stay mandatory** even then, unless the responsible physician finds that they cause suffering or harm (§17). The Ministry of Health (MoH) National Panel (11.08.2016) prefers slow multidisciplinary oral feeding without automatic PEG obligation.
 
 Artificial feeding may be avoided when there is clear medical contraindication or harm. PEG placement is prohibited during acute illness or the ≤2-week final stage. Meanwhile, MoH Circular 30/2009 covers 24/7 home palliative and hospice care in the health-fund basket. Eligible diagnoses include cancer and end-stage heart, lung, liver, kidney, stroke, and advanced neurodegenerative disease.
 
@@ -217,7 +217,7 @@ Near the end of life, confirm preferences for CPR and ICU care. Also ask about h
 
 Revisit preferences as health evolves, and include surrogates so they grasp **nuances uncaptured on forms**. In the last days of life, designate a named lead clinician. Document an individualized care plan covering goals, preferred setting, and symptom control. Reassess patient and family understanding regularly.
 
-<p class="section-sources">Sources: <a href="?chapter=71#p1093">Hazzard p. 1093–1095</a>; Davies et al. Cochrane 2021 (abstract); ESPEN geriatrics guideline 2022; Dying Patient Law 2005.</p>
+<p class="section-sources">Sources: <a href="?chapter=71#p1093">Hazzard p. 1093–1095</a>; Davies et al. Cochrane 2021; ESPEN geriatrics guideline 2022; Dying Patient Law 2005.</p>
 
 ## Book quirks
 
@@ -246,7 +246,7 @@ Revisit preferences as health evolves, and include surrogates so they grasp **nu
 | 6 months | Temporary decision-maker validity (Patient's Rights Law §14) | — |
 | 1 year | Medical power of attorney not filed with the Administrator General (Legal Capacity Law §32) | — |
 | ≤6 months | Dying patient: life expectancy cutoff (Dying Patient Law 2005, §8(a)) | — |
-| ≤2 weeks | Final stage: several vital systems failed (Dying Patient Law §8(b)) | — |
+| ≤2 weeks | Final stage, several vital systems failed (Dying Patient Law §8(b)): in a suffering patient without capacity, food may be withheld according to known wishes; fluids stay mandatory unless they cause suffering or harm (§17) | — |
 | 17 years | Minimum age for medical capacity (Dying Patient Law, 2005) | — |
 | 5 years | Advance directive and power of attorney validity under the Dying Patient Law (renewable) | — |
 | 24/7 | Home hospice in the health-fund basket (Ministry of Health Circular 30/2009) | — |
@@ -291,9 +291,9 @@ Revisit preferences as health evolves, and include surrogates so they grasp **nu
 
 </details>
 
-<details class="study-self-check" data-check-key="71s:4"><summary>What are the three steps of ASK–TELL–ASK, and what misprint appears in Hazzard's text?</summary>
+<details class="study-self-check" data-check-key="71s:4"><summary>What are the three steps of ASK–TELL–ASK?</summary>
 
-<strong>Ask baseline understanding, Tell short jargon-free chunks, Ask patient summary</strong>; repeat as needed to confirm true comprehension. Hazzard misprints the second ASK as a second "TELL". (<a href="?chapter=71#p1091">p. 1091</a>)
+<strong>Ask baseline understanding, Tell short jargon-free chunks, Ask patient summary</strong>; repeat as needed to confirm true comprehension. (<a href="?chapter=71#p1091">p. 1091</a>)
 
 </details>
 
