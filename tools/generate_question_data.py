@@ -142,17 +142,6 @@ def generate(root=ROOT):
             f'RETIRED_IDS in js/mcq.js out of sync with data/mcq/all.json: '
             f'missing={sorted(expected_retired - retired_ui)}, extra={sorted(retired_ui - expected_retired)}'
         )
-    included = set(json.loads(re.search(r'const STANDOUT_IDS=new Set\((\[[^\n]+?\])\);', source).group(1)))
-    counts = {}
-    for q in catalog:
-        if q['id'] in included and not q.get('retired'):
-            chapter = str(reader_chapters.get(q['id'], [q.get('chapter')])[0])
-            counts[chapter] = counts.get(chapter, 0) + 1
-    encoded = json.dumps(counts, sort_keys=True, separators=(',', ':'))
-    source, matches = re.subn(r'const STANDOUT_CHAPTER_COUNTS=\{[^\n]+?\};', lambda _: 'const STANDOUT_CHAPTER_COUNTS=' + encoded + ';', source)
-    if matches != 1:
-        raise ValueError('Missing hidden-practice count declaration')
-    ui.write_text(source, encoding='utf-8', newline='\n')
     return outputs
 
 

@@ -188,7 +188,7 @@ async function notebookSections(ch,items){
 function rememberNotebookRow(row,chapter,key,kind='highlight'){
   const pane=$('[data-pane="notebook"]'),top=Math.max(pane.getBoundingClientRect().top,chapterHeader.getBoundingClientRect().bottom);
   const view=row.closest('[data-notebook-view]')?.dataset.notebookView;
-  history.replaceState({...history.state,notebookRow:{chapter:notebookBaseChapter(chapter),view,key,kind,offset:row.getBoundingClientRect().top-top,fromSearch:Boolean($('#notebookSearch')?.value.trim())}},'');
+  HazzardScreenResume.keep({notebookRow:{chapter:notebookBaseChapter(chapter),view,key,kind,offset:row.getBoundingClientRect().top-top,fromSearch:Boolean($('#notebookSearch')?.value.trim())}});
 }
 function restoreNotebookRow(){
   const place=history.state?.notebookRow;if(!place||!panel.open||panel.dataset.currentPane!=='notebook')return;
@@ -199,7 +199,7 @@ function restoreNotebookRow(){
     pane.scrollTop+=row.getBoundingClientRect().top-top-place.offset;
     scrollPositions.set(pane,{y:pane.scrollTop,from:pane.scrollTop});
     if(notebookRendering||notebookBusyDepth)return;
-    const {notebookRow,...rest}=history.state;history.replaceState(rest,'');
+    HazzardScreenResume.drop('notebookRow');
   };
   if($('#notebookSearch')?.value.trim()&&!$('#notebookSearchResults').hidden){
     const searchRow=$('#notebookSearchResults').querySelector('['+attr+'="'+CSS.escape(place.key)+'"]');
@@ -374,7 +374,7 @@ function notebookRefresh(){
   else notebookCache=null;
 }
 addEventListener('hazzard-answer-highlights-change',()=>{notebookPlacedAnswers=null;notebookRefresh();});
-for(const ev of ['hazzard-saved-change','hazzard-review-change','hazzard-bad-change','hazzard-practice-settings-change','hazzard-standout-change'])addEventListener(ev,notebookRefresh);
+for(const ev of ['hazzard-saved-change','hazzard-review-change','hazzard-practice-settings-change'])addEventListener(ev,notebookRefresh);
 addEventListener('storage',e=>{if(!e.key||e.key===HazzardAnswerHighlights.KEY){notebookPlacedAnswers=null;}if(!e.key||[HazzardAnswerHighlights.KEY,HazzardMCQ.SAVED_KEY,HazzardReview.KEY,HazzardMCQ.BAD_KEY,HazzardMCQ.SETTINGS_KEY].includes(e.key)||e.key.startsWith('stage-a-highlights-v1:'))notebookRefresh();});
 function notebookAnswerRow(item,chapter,q){
   const li=notebookElement('li','nb-item nb-highlight nb-answer-highlight'),text=notebookElement('span','nb-answer-text nb-quote-text');
@@ -651,7 +651,7 @@ function restoreNotebookSnapshot(snap){
   const surface=snap.surface||{scrollTop:snap.surfaceY,details:Object.fromEntries((snap.panelOpenDetails||[]).map(id=>[id,true]))};
   HazzardScreenResume.restoreSurface(pane,surface);
   if(snap.notebookRow&&!history.state?.notebookRow){
-    history.replaceState({...history.state,notebookRow:snap.notebookRow},'');
+    HazzardScreenResume.keep({notebookRow:snap.notebookRow});
   }
   if(history.state?.notebookRow)restoreNotebookRow();
 }
