@@ -160,14 +160,6 @@ window.HazzardStats=(()=>{
   const ratio=(value,total)=>number(value)+' / '+number(total);
   const count=(r,total=r.total)=>{const f=firstTry(r);return 'answered '+ratio(r.answered,total)+(f.enough?', first-try accuracy '+f.percent+'%':r.answered?', too few answers':'');};
   const section=(id,title,html)=>'<section class="stats-section" id="stats-'+id+'"><h2>'+title+'</h2>'+html+'</section>';
-  const date=at=>new Intl.DateTimeFormat('en-GB',{timeZone:'Asia/Jerusalem',dateStyle:'short',timeStyle:'short',hour12:false}).format(at).replaceAll('/','.');
-  const disclosure=(id,title,html)=>'<details class="stats-section stats-disclosure" id="stats-'+id+'"><summary>'+title+'</summary>'+html+'</details>';
-  const BANDS={amber:60,green:80};
-  const pill=(r,answers=false)=>{const f=firstTry(r),n=f.percent;if(!f.enough)return '<span class="stats-pill stats-too-few">'+f.label+'</span>';return '<span class="stats-pill '+(n<BANDS.amber?'stats-red':n<BANDS.green?'stats-amber':'stats-green')+'">'+f.label+(answers?' \u00b7 '+number(r.answered)+' answers':'')+'</span>';};
-  function donut(value,total,label,legend,small=false,legendHTML=null){
-    const percent=total?Math.round(100*value/total):0;
-    return '<figure class="stats-donut'+(small?' stats-donut-small':'')+'"><svg viewBox="0 0 100 100" role="img" aria-label="'+esc(label+': '+number(value)+' of '+number(total)+'; '+(legend||number(total-value)+' not yet answered'))+'"><circle class="stats-ring" cx="50" cy="50" r="40"/><circle class="stats-arc" cx="50" cy="50" r="40" pathLength="100" stroke-dasharray="'+percent+' 100" transform="rotate(-90 50 50)"/><text x="50" y="51" text-anchor="middle" dominant-baseline="middle">'+(total?(value>0&&percent===0?'&lt;1%':percent+'%'):'\u2014')+'</text></svg>'+(small?'':'<figcaption><strong>'+esc(label)+'</strong><span>'+(legendHTML||esc(legend))+'</span></figcaption>')+'</figure>';
-  }
   function officialCoverage(m){
     const available=officialAvailable(m),current=available.filter(q=>m.live.has(q.id));
     // A correction invalidates the old attempt, not the question's place in the exam.
@@ -331,16 +323,6 @@ window.HazzardStats=(()=>{
       first.map(row).join('')+'<details class="stats-more"><summary>Show all topics</summary>'+
       (hasWeakTopics?'<a class="quiet" href="#" data-weak-drill>Practice a mix of weak topics</a>':'')+remaining.map(row).join('')+'</details></details>';
   }
-  // Home and Progress use the same past-exam pool.
-  async function headline(){
-    const data=await files(),m=model(data);if(!m.ready)return null;
-    const r=m.measure(officialAvailable(m)),top=weakSpotRows(data,m)[0]||null;
-    // tone: the colour band the Progress pills use (red below 60%, amber below 80%, else green).
-    const tone=f=>f.enough?(f.percent<BANDS.amber?'red':f.percent<BANDS.green?'amber':'green'):'';
-    const acc=firstTry(r),weak=top?firstTry(top):null;
-    return {accuracy:{...acc,tone:tone(acc),answered:r.answered,clean:r.clean,missed:r.answered-r.clean},
-      weakest:top?{id:top.id,name:top.name,answered:top.answered,...weak,tone:tone(weak)}:null};
-  }
   // A practice set of 20 official subspecialty questions from the three top-ranked weak topics (the picker draws them, HazzardMCQ.pick 'set').
   async function weakDrillURL(){
     const data=await files(),m=model(data);if(!m.ready)throw Error('The question record is unavailable.');
@@ -359,22 +341,6 @@ window.HazzardStats=(()=>{
       note.textContent=' '+error.message;
     });
   },true);
-  function sittingRows(m){return [...new Set(m.all.filter(q=>q.kind==='past').map(q=>q.t))].sort().reverse().map(t=>{const list=m.questions.filter(q=>q.kind==='past'&&q.t===t),r=m.measure(list),ordered=list.slice().sort((a,b)=>a.examNumber-b.examNumber),first=ordered.find(q=>!m.answered(q))||ordered[0];return {t,...r,size:m.all.filter(q=>q.kind==='past'&&q.t===t).length,first};});}
-  const sittingLink=r=>'?chapter=bank&amp;sitting='+encodeURIComponent(r.t)+'&amp;q='+encodeURIComponent(r.first.id);
-  function sittings(m){
-    if(!m.ready)return '<p>unavailable</p>';
-    return sittingRows(m).filter(r=>r.answered>0).map(r=>{
-      const content=donut(r.answered,r.size,HazzardEvidence.sittingLabel(r.t)+' answered','',true)+'<div><h3>'+esc(HazzardEvidence.sittingLabel(r.t))+'</h3><p class="meta">'+r.answered+' / '+r.size+'</p>'+pill(r)+'</div>';
-      const line=r.first?'<a class="stats-sitting" href="'+sittingLink(r)+'">'+content+'</a>':'<div class="stats-sitting">'+content+'</div>';
-      return '<article data-stats-sitting="'+r.t+'">'+line+'</article>';
-    }).join('');
-  }
-  function simulations(m){const rows=[],s=m.s;let warning='';if(s.simulation.ok)for(const r of Object.values(s.simulation.value.history))rows.push({at:r.at,label:'Past exam · '+HazzardEvidence.sittingLabel(r.sitting),correct:r.correct,total:r.total});else warning+='<p>Simulations unavailable</p>';
-    if(!s.paper.ok)warning+='<p>Practice exam unavailable</p>';else if(s.paper.value?.paper?.finished){const p=s.paper.value.paper,byId=new Map(m.all.map(q=>[q.id,q])),list=p.ids.map(id=>({q:byId.get(M().currentId(id)),a:p.answers[id]}));rows.push({at:p.at||s.paper.value.at,label:'Practice exam \u00b7 last saved',correct:list.filter(({q,a})=>{if(!q)return false;const prior=HazzardChanged.priorAnswer(q,a);return prior?.checked&&q.accepted.includes(prior.selected);}).length,total:p.ids.length});}
-    return warning+(rows.length?rows.sort((a,b)=>b.at-a.at).map(r=>'<p>'+esc(r.label)+' \u00b7 '+date(r.at)+'<br><strong>'+r.correct+' / '+r.total+'</strong> \u00b7 includes questions seen before</p>').join(''):'');
-  }
-  const day=at=>new Intl.DateTimeFormat('en-CA',{timeZone:'Asia/Jerusalem',year:'numeric',month:'2-digit',day:'2-digit'}).format(at);
-  function week(at){const d=day(at),n=Date.parse(d+'T12:00:00Z');return new Date(n-new Date(n).getUTCDay()*86400000).toISOString().slice(0,10);}
   function captureState(){
     const host=document.getElementById('statsViewport');
     if(!host||host.hidden)return null;
@@ -422,5 +388,5 @@ window.HazzardStats=(()=>{
     open(host.parentElement,captureState());
   });
   addEventListener('hazzard-saved-change',()=>{const host=document.getElementById('statsViewport');if(!active||!host)return;try{const saved=M().readSaved();for(const b of host.querySelectorAll('[data-revision="topics"]')){const on=!!saved.topics[b.dataset.revisionIds]?.saved;b.textContent=on?'\u2605':'\u2606';b.setAttribute('aria-label',on?'Topic saved':'Save topic');b.title=on?'Topic saved':'Save topic';b.setAttribute('aria-pressed',String(on));}}catch{}});
-  return {get active(){return active;},open,close,captureState,restoreState,chapter,firstTry,MIN_FIRST_TRY,MIN_TOPIC_MISSES,isWeak,chapterMeasure,files,snapshot,model,officialCoverage,progressCounts,week,weakDrillURL,weakSpots,topicRow,summaryURL,poolChoice,poolControl,poolNoun,todayDrawTopics,rankChapters,cramOrder,headline};
+  return {get active(){return active;},open,close,captureState,restoreState,chapter,firstTry,MIN_FIRST_TRY,MIN_TOPIC_MISSES,isWeak,chapterMeasure,files,snapshot,model,officialCoverage,progressCounts,weakDrillURL,weakSpots,topicRow,summaryURL,poolChoice,poolControl,poolNoun,todayDrawTopics,rankChapters,cramOrder};
 })();
