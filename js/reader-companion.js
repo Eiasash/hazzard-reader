@@ -10,14 +10,22 @@ companionReopen.id='companionReopen';companionReopen.type='button';companionReop
 companionSlot.append(desktopCompanion,companionReopen);
 let requestedStudyPassage='';
 let companionCollapsed=false;try{companionCollapsed=sessionStorage.getItem('hazzard-companion-collapsed')==='1';}catch{}
+// The matched passage can arrive after the first frame, or temporarily disappear
+// between sections. Keep the column width stable until the reader changes the layout.
+function reserveReadingColumn(){
+  const id=reader.cid;
+  const paired=/^(?:\d+s?|laws?)$/.test(id);
+  const full=reader.currentMode==='study'?requestedStudyPassage===id:!companionCollapsed;
+  readerScroll.dataset.passageSpace=paired?(full?'panel':'button'):'';
+}
 function toggleCompanionCollapsed(){
   if(reader.currentMode==='study'){
     requestedStudyPassage=requestedStudyPassage===reader.cid?'':reader.cid;
-    relatedPassage();return;
+    reserveReadingColumn();relatedPassage();return;
   }
   companionCollapsed=!companionCollapsed;HazzardSections.setPanelPreference('companionHidden',companionCollapsed);
   try{if(companionCollapsed)sessionStorage.setItem('hazzard-companion-collapsed','1');else sessionStorage.removeItem('hazzard-companion-collapsed');}catch{}
-  relatedPassage();
+  reserveReadingColumn();relatedPassage();
 }
 HazzardSections.addPanelHandle(desktopCompanion,'companion');
 if(HazzardSections.panelPreference('companionHidden')!==null)companionCollapsed=!!HazzardSections.panelPreference('companionHidden');
@@ -692,10 +700,10 @@ function scheduleCompanion(){
     relatedPassage();
   },0));
 }
-wideReader.addEventListener('change',scheduleCompanion);
+wideReader.addEventListener('change',()=>{reserveReadingColumn();scheduleCompanion();});
 readerScroll.addEventListener('scroll',()=>{if(wideReader.matches)scheduleCompanion();},{passive:true});
 readerScroll.addEventListener('toggle',e=>{if(wideReader.matches&&e.target?.closest?.('#copy'))scheduleCompanion();},true);
 document.addEventListener('reader-route-ready',scheduleCompanion);
 document.addEventListener('hazzard-question-change',scheduleCompanion);
-return {renderCompanionState, scheduleCompanion};
+return {renderCompanionState, scheduleCompanion, reserveReadingColumn};
 };

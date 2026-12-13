@@ -161,7 +161,7 @@ window.HazzardDiagrams=(()=>{
     const description=data.map(d=>d.label+' · '+d.value+(d.page?' · '+d.page:'')).join('\n');
     return {height:height+4,title,description,pages:[...new Set(data.map(d=>d.page).filter(Boolean))]};
   }
-  const pendingFolds=new WeakSet(),layouts=new WeakMap();
+  const layouts=new WeakMap();
   function mount(root){
     const style=getComputedStyle(document.documentElement);
     const width=352;
@@ -171,18 +171,8 @@ window.HazzardDiagrams=(()=>{
     for(const code of root.querySelectorAll('pre>code.language-flow,pre>code.language-chart')){
       const pre=code.parentNode,existing=pre.closest('.study-diagram');
       if(existing&&layouts.get(existing)===layout)continue;
-      const fold=pre.closest('details:not([open])');
-      if(fold){
-        if(!pendingFolds.has(fold)){
-          pendingFolds.add(fold);
-          const reveal=()=>{
-            if(!fold.open)return;
-            fold.removeEventListener('toggle',reveal);pendingFolds.delete(fold);mount(fold);
-          };
-          fold.addEventListener('toggle',reveal);
-        }
-        continue;
-      }
+      // Closed disclosures can be restored open on entry. Build their vector layout
+      // with the same fixed viewBox before the saved reading position is measured.
       const svg=existing?.querySelector(':scope>svg')||node('svg',{role:'button',tabindex:0,'aria-haspopup':'dialog'});
        const isFlow=code.classList.contains('language-flow');
        const hideSources=!!pre.closest('[data-reading-arranged]');

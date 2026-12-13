@@ -1,4 +1,7 @@
 /* Shared reading rhythm for Book, Summary and Key numbers. */
+/* Chapter swipes change tabs. Keep native Back from following the same swipe.
+   Nested table scrollers still handle their own horizontal movement. */
+#readerScroll,#mcqViewport.is-directory {touch-action:pan-y pinch-zoom}
 @media(width < 700px){
   /* A single long clinical term must not widen the entire inline grid. */
   body :is(#reader #copy,#mcqViewport,#panel) table:not(.phone-records) {
