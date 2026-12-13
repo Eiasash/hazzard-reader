@@ -3283,7 +3283,7 @@
       3
     ],
     "t": "2020-Subspec",
-    "explanation": "**Advanced age is among the strongest fall risk factors in older people, and vitamin B12 deficiency, the other accepted answer, impairs position sense and balance.** Male sex and nonsteroidal anti-inflammatory drugs show no consistent link with falls.\n\n**A. גיל מבוגר.** Advanced age has strong evidence as a fall risk factor, found consistently in high-quality studies, and fall rates rise from 32% to 40% at 65 and older to 40% to 50% beyond 75.\n**B. מין זכר.** Female sex, not male sex, carries the risk in the community, because more women live alone, are underweight, use psychotropic drugs and have reduced muscle strength.\n**C. טיפול בתרופות מסוג NSAID.** The link with these drugs is inconsistent, and the most comprehensive systematic review found they do not increase fall risk in an adjusted analysis, unlike psychoactive drugs.\n**D. חסר ויטמין B 12.** Deficiency can cause loss of vibration and position sense, sensory ataxia, limb weakness and orthostatic hypotension, each of which undermines balance, so this answer is also accepted.\n\nTrap: Nonsteroidal anti-inflammatory drugs tempt as a medication fall risk like sedatives, but adjusted analyses show they do not raise fall risk, whereas psychoactive drugs double to triple it.\n\nReference · Hazzard 8e, Ch. 43, pp. 633–636, Table 43-1, and Ch. 30, p. 419.",
+    "explanation": "**Advanced age is among the strongest fall risk factors in older people, and vitamin B12 deficiency impairs position sense and balance.** Male sex and nonsteroidal anti-inflammatory drugs show no consistent link with falls.\n\n**A. גיל מבוגר.** Advanced age has strong evidence as a fall risk factor, found consistently in high-quality studies, and fall rates rise from 32% to 40% at 65 and older to 40% to 50% beyond 75.\n**B. מין זכר.** Female sex, not male sex, carries the risk in the community, because more women live alone, are underweight, use psychotropic drugs and have reduced muscle strength.\n**C. טיפול בתרופות מסוג NSAID.** The link with these drugs is inconsistent, and the most comprehensive systematic review found they do not increase fall risk in an adjusted analysis, unlike psychoactive drugs.\n**D. חסר ויטמין B 12.** Deficiency can cause loss of vibration and position sense, sensory ataxia, limb weakness and orthostatic hypotension, each of which undermines balance, so it is also a risk factor.\n\nTrap: Nonsteroidal anti-inflammatory drugs tempt as a medication fall risk like sedatives, but adjusted analyses show they do not raise fall risk, whereas psychoactive drugs double to triple it.\n\nReference · Hazzard 8e, Ch. 43, pp. 633–636, Table 43-1, and Ch. 30, p. 419.",
     "ref": "Hazzard 7e · p. 724-725",
     "images": [],
     "topic": 4,
@@ -3329,13 +3329,13 @@
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". חסר ויטמין B 12.** Deficiency can cause loss of vibration and position sense, sensory ataxia, limb weakness and orthostatic hypotension, each of which undermines balance, so this answer is also accepted."
+          "body": ". חסר ויטמין B 12.** Deficiency can cause loss of vibration and position sense, sensory ataxia, limb weakness and orthostatic hypotension, each of which undermines balance, so it is also a risk factor."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Advanced age is among the strongest fall risk factors in older people, and vitamin B12 deficiency, the other accepted answer, impairs position sense and balance.** Male sex and nonsteroidal anti-inflammatory drugs show no consistent link with falls.\n"
+        "text": "**Advanced age is among the strongest fall risk factors in older people, and vitamin B12 deficiency impairs position sense and balance.** Male sex and nonsteroidal anti-inflammatory drugs show no consistent link with falls.\n"
       },
       {
         "options": [
@@ -227180,7 +227180,7 @@
       3
     ],
     "t": "2026-Jun-Subspec",
-    "explanation": "**The Timed Up and Go (TUG) is recommended as a simple screen for who needs a balance and gait assessment, but its predictive value for falls in community dwellers is limited and no cut-point can be recommended.** Simple alternatives with good predictive accuracy include the Alternate Step Test, the Sit to Stand Test and the Short Physical Performance Battery.\n\n**A. זמן ביצוע גבוה מעיד באופן חד משמעי על סיכון גבוה לנפילות, שכן למבחן TUG יש ערך ניבוי גבוה.** This answer was also accepted, but a review of 25 studies found the test's predictive value limited in community dwellers, so a slow time flags her for assessment rather than proving high risk.\n**B. מבחן TUG אינו מתאים להערכת סיכון לנפילות בקהילה ולכן אין להשתמש בו במקרה זה.** Best practice guidelines recommend the test for community dwellers as a simple screen for who needs a balance and gait assessment.\n**C. מבחן TUG בודק בעיקר כוח שרירי ירך ולכן אינו רלוונטי להערכת סיכון לנפילות.** The test times rising from a chair, walking 3 meters, turning, returning and sitting, and the quality of the walk and transfers is recorded, so it tests mobility and balance rather than thigh strength alone.\n**D. מבחן TUG מתאים כסקר ראשוני פשוט, אך ערכו הניבויי מוגבל ואין לו נקודת סף מוסכמת.** It is recommended as a simple screen, yet a review of 25 studies found limited predictive value in community dwellers and no cut-point that could be recommended.\n\nTrap: Discarding the test because its predictive value is limited tempts, but guidelines still recommend it as a simple screen for who needs a balance and gait assessment.\n\nReference · Hazzard 8e, Ch. 43, p. 637, Table 43-2.",
+    "explanation": "**The Timed Up and Go (TUG) is recommended as a simple screen for who needs a balance and gait assessment, but its predictive value for falls in community dwellers is limited and no cut-point can be recommended.** Simple alternatives with good predictive accuracy include the Alternate Step Test, the Sit to Stand Test and the Short Physical Performance Battery.\n\n**A. זמן ביצוע גבוה מעיד באופן חד משמעי על סיכון גבוה לנפילות, שכן למבחן TUG יש ערך ניבוי גבוה.** A slow time does flag her for a balance and gait assessment, but a review of 25 studies found the test's predictive value limited in community dwellers, so it does not unequivocally prove high risk.\n**B. מבחן TUG אינו מתאים להערכת סיכון לנפילות בקהילה ולכן אין להשתמש בו במקרה זה.** Best practice guidelines recommend the test for community dwellers as a simple screen for who needs a balance and gait assessment.\n**C. מבחן TUG בודק בעיקר כוח שרירי ירך ולכן אינו רלוונטי להערכת סיכון לנפילות.** The test times rising from a chair, walking 3 meters, turning, returning and sitting, and the quality of the walk and transfers is recorded, so it tests mobility and balance rather than thigh strength alone.\n**D. מבחן TUG מתאים כסקר ראשוני פשוט, אך ערכו הניבויי מוגבל ואין לו נקודת סף מוסכמת.** It is recommended as a simple screen, yet a review of 25 studies found limited predictive value in community dwellers and no cut-point that could be recommended.\n\nTrap: Discarding the test because its predictive value is limited tempts, but guidelines still recommend it as a simple screen for who needs a balance and gait assessment.\n\nReference · Hazzard 8e, Ch. 43, p. 637, Table 43-2.",
     "ref": "Hazzard 8e · p. 637",
     "images": [],
     "topic": 4,
@@ -227209,7 +227209,7 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". זמן ביצוע גבוה מעיד באופן חד משמעי על סיכון גבוה לנפילות, שכן למבחן TUG יש ערך ניבוי גבוה.** This answer was also accepted, but a review of 25 studies found the test's predictive value limited in community dwellers, so a slow time flags her for assessment rather than proving high risk."
+          "body": ". זמן ביצוע גבוה מעיד באופן חד משמעי על סיכון גבוה לנפילות, שכן למבחן TUG יש ערך ניבוי גבוה.** A slow time does flag her for a balance and gait assessment, but a review of 25 studies found the test's predictive value limited in community dwellers, so it does not unequivocally prove high risk."
         }
       ],
       [
@@ -237514,7 +237514,7 @@
       3
     ],
     "t": "2025-Jun-Subspec",
-    "explanation": "**Expedited cataract surgery in the first eye is a proven single strategy, cutting the fall rate by 34%.** Single-lens distance glasses for regular multifocal wearers who go outdoors also cut falls, by 40%, which is why adjusting glasses was accepted as well.\n\n**A. שימוש במכשיר שמיעה.** Hearing aids are not among the single strategies shown in randomized trials to reduce falls, which are exercise, podiatry, occupational therapy, cataract extraction, single-lens glasses for multifocal wearers and cardiac pacing.\n**B. ניתוח קטרקט.** First-eye cataract surgery lowered the fall rate by 34% against controls, whereas second-eye surgery reduced falls by 32% without reaching statistical significance.\n**C. תוספת ויטמין D באנשים החיים בקהילה.** Vitamin D does not prevent falls in community dwellers, even when they are deficient, and may reduce falls only in residential aged care.\n**D. התאמת משקפיים על ידי אופטימטריסט מומחה.** Single-lens distance glasses with counseling for regular multifocal wearers cut falls by 40%, so this answer was also accepted, although a trial of general vision assessment with treatment raised falls by about 50%.\n\nTrap: Vitamin D tempts as a standard prevention step, but for community dwellers it does not prevent falls even with deficiency, whereas first-eye cataract surgery does.\n\nReference · Hazzard 8e, Ch. 43, pp. 638–639.",
+    "explanation": "**Expedited cataract surgery in the first eye is a proven single strategy, cutting the fall rate by 34%.** Single-lens distance glasses for regular multifocal wearers who go outdoors also cut falls, by 40%.\n\n**A. שימוש במכשיר שמיעה.** Hearing aids are not among the single strategies shown in randomized trials to reduce falls, which are exercise, podiatry, occupational therapy, cataract extraction, single-lens glasses for multifocal wearers and cardiac pacing.\n**B. ניתוח קטרקט.** First-eye cataract surgery lowered the fall rate by 34% against controls, whereas second-eye surgery reduced falls by 32% without reaching statistical significance.\n**C. תוספת ויטמין D באנשים החיים בקהילה.** Vitamin D does not prevent falls in community dwellers, even when they are deficient, and may reduce falls only in residential aged care.\n**D. התאמת משקפיים על ידי אופטימטריסט מומחה.** Single-lens distance glasses with counseling for regular multifocal wearers cut falls by 40%, although a trial of general vision assessment with treatment raised falls by about 50%.\n\nTrap: Vitamin D tempts as a standard prevention step, but for community dwellers it does not prevent falls even with deficiency, whereas first-eye cataract surgery does.\n\nReference · Hazzard 8e, Ch. 43, pp. 638–639.",
     "ref": "Hazzard 8e · p. 638,641",
     "images": [],
     "topic": 4,
@@ -237563,13 +237563,13 @@
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". התאמת משקפיים על ידי אופטימטריסט מומחה.** Single-lens distance glasses with counseling for regular multifocal wearers cut falls by 40%, so this answer was also accepted, although a trial of general vision assessment with treatment raised falls by about 50%."
+          "body": ". התאמת משקפיים על ידי אופטימטריסט מומחה.** Single-lens distance glasses with counseling for regular multifocal wearers cut falls by 40%, although a trial of general vision assessment with treatment raised falls by about 50%."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Expedited cataract surgery in the first eye is a proven single strategy, cutting the fall rate by 34%.** Single-lens distance glasses for regular multifocal wearers who go outdoors also cut falls, by 40%, which is why adjusting glasses was accepted as well.\n"
+        "text": "**Expedited cataract surgery in the first eye is a proven single strategy, cutting the fall rate by 34%.** Single-lens distance glasses for regular multifocal wearers who go outdoors also cut falls, by 40%.\n"
       },
       {
         "options": [
