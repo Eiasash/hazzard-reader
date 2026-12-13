@@ -2,10 +2,17 @@
   "schema": 1,
   "releases": [
     {
+      "version": "v683",
+      "date": "2026-12-13",
+      "changes": [
+        "Harder Delirium practice questions: 45 Chapter 58 items are now full clinical cases with evenly matched choices, each fact checked against the book or the cited study."
+      ]
+    },
+    {
       "version": "v681",
       "date": "2026-12-13",
       "changes": [
-        "Hardened 45 clinical-vignette practice questions in Chapter 58 (Delirium) with balanced choices and landmark acute-cognition evidence."
+        "Explanations no longer cite the Geriatrics Review Syllabus: each point now rests on the book or a named guideline. Sources moved out of explanation text, missing trap lines added, and one back-pain explanation corrected."
       ]
     },
     {
