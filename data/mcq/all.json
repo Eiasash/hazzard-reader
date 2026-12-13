@@ -31360,20 +31360,20 @@
     "id": "mcq-46644f55b2fbd697efeaa5d0",
     "sourceIndex": 485,
     "kind": "practice",
-    "q": "Two older patients admitted to the same medical floor are compared during geriatric rounds. Patient 1 is an 84-year-old man with moderate Alzheimer dementia, severe bilateral hearing impairment, prior ischemic stroke, and bathing dependence who was admitted for mild ankle cellulitis; overnight he received one dose of zolpidem 5 mg and an indwelling bladder catheter for urine measurement, and by morning he is acutely inattentive and disoriented. Patient 2 is a 72-year-old masters swimmer with intact cognition, vision, and hearing who remains cognitively clear after taking zolpidem 5 mg on the neighboring bed. Which principle of the multifactorial delirium risk model best explains Patient 1's course and guides his management?",
+    "q": "Two patients on a medical ward each received zolpidem 5 mg and an indwelling urinary catheter on the first night. An 84-year-old man with moderate Alzheimer disease, severe hearing loss, and a prior stroke, admitted for mild ankle cellulitis, is inattentive and disoriented by morning; a 72-year-old with intact cognition and hearing stays clear. The man's zolpidem is stopped, but on day 3 he is no better. What best explains this, and what follows?",
     "o": [
-      "Severe baseline brain vulnerability indicates that his morning confusion represents irreversible dementia progression rather than hospital triggers",
-      "Discontinuing the bedtime hypnotic while leaving the urinary catheter in place suffices because a single trigger drives high-vulnerability episodes",
-      "High baseline vulnerability lowers the noxious insult threshold, and symptom resolution requires addressing cumulative modifiable factors together",
-      "Low-vulnerability older adults share an identical single-dose hypnotic threshold unless prophylactic antipsychotics are prescribed upon admission"
+      "Insults add up; remove the catheter and address each factor",
+      "Zolpidem lingers; keep the catheter and wait 3 days",
+      "His dementia has advanced; further work-up adds little",
+      "The cellulitis is the cause; broaden the antibiotic cover"
     ],
-    "c": 2,
+    "c": 0,
     "accepted": [
-      2
+      0
     ],
     "t": "Hazzard",
-    "explanation": "**Delirium comes from the interaction of baseline vulnerability and acute insults, and their effects add up.** With high vulnerability (dementia, sensory loss, stroke, dependence, age over 70), a minor insult such as one hypnotic dose or a bladder catheter can trigger delirium. Removing a single precipitant often fails, so every modifiable factor is addressed together.\n\n**A. Severe baseline brain vulnerability indicates that his morning confusion represents irreversible dementia progression rather than hospital triggers.** Abrupt overnight onset of inattention following new psychoactive drug exposure and catheterization defines acute delirium superimposed on dementia rather than chronic progression.\n**B. Discontinuing the bedtime hypnotic while leaving the urinary catheter in place suffices because a single trigger drives high-vulnerability episodes.** Validated hospital models show each precipitant—including indwelling bladder catheters—adds a two- to fourfold cumulative risk, and removing one factor alone frequently fails.\n**C. High baseline vulnerability lowers the noxious insult threshold, and symptom resolution requires addressing cumulative modifiable factors together.** High predisposing burden lets mild insults precipitate delirium, and simultaneous removal of psychoactive drugs, catheter tethers, and sensory barriers is needed for recovery.\n**D. Low-vulnerability older adults share an identical single-dose hypnotic threshold unless prophylactic antipsychotics are prescribed upon admission.** Low-vulnerability older adults are relatively resistant to delirium unless exposed to multiple major insults, and antipsychotics have no proven prophylactic efficacy.\n\nTrap: Discontinuing the bedtime hypnotic while leaving the urinary catheter in place tempts clinicians looking for a single culprit drug, yet validated predictive models demonstrate cumulative risk across precipitants where single-factor removal frequently fails to resolve delirium.\n\nReference · Hazzard 8e, pp. 881–882, Figure 58-1, Table 58-1.",
-    "ref": "Hazzard 8e, pp. 881–882, Figure 58-1, Table 58-1",
+    "explanation": "**Delirium arises from an acute stressor on a vulnerable brain: as vulnerability rises, minor insults can trigger it, and multiple precipitating factors have a cumulative effect, each potentially modifiable; indwelling bladder catheters are among them, so removing one factor is seldom enough.**\n\n**A. Insults add up; remove the catheter and address each factor.** High vulnerability lets small insults add up; the catheter is itself a precipitating factor.\n**B. Zolpidem lingers; keep the catheter and wait 3 days.** One factor removed rarely resolves delirium; others remain, including the catheter.\n**C. His dementia has advanced; further work-up adds little.** Acute inattention after hospital insults is delirium, not progression, and the search continues.\n**D. The cellulitis is the cause; broaden the antibiotic cover.** Mild cellulitis on treatment does not alone explain persisting delirium.\n\nTrap: Keeping the catheter and waiting 3 days because zolpidem lingers tempts because the hypnotic was the obvious trigger, but precipitants act cumulatively, and the catheter and other factors must also go.\n\nReference · Hazzard 8e, pp. 881–882, Tables 58-1 and 58-2.",
+    "ref": "Hazzard 8e, pp. 881–882, Tables 58-1 and 58-2",
     "images": [],
     "topic": 5,
     "law": false,
@@ -31381,10 +31381,10 @@
     "chapterTitle": "Delirium",
     "sourceType": "Hazzard practice",
     "sourceChecked": {
-      "release": "v691",
+      "release": "v699",
       "route": "fix78-harden",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 58",
-      "locator": "pp. 881–882, Figure 58-1, Table 58-1",
+      "locator": "pp. 881–882, Tables 58-1 and 58-2",
       "outcome": "VERIFIED",
       "changedAt": "2026-12-13T12:00:00+02:00"
     },
@@ -31393,34 +31393,34 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Severe baseline brain vulnerability indicates that his morning confusion represents irreversible dementia progression rather than hospital triggers.** Abrupt overnight onset of inattention following new psychoactive drug exposure and catheterization defines acute delirium superimposed on dementia rather than chronic progression."
+          "body": ". Insults add up; remove the catheter and address each factor.** High vulnerability lets small insults add up; the catheter is itself a precipitating factor."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Discontinuing the bedtime hypnotic while leaving the urinary catheter in place suffices because a single trigger drives high-vulnerability episodes.** Validated hospital models show each precipitant—including indwelling bladder catheters—adds a two- to fourfold cumulative risk, and removing one factor alone frequently fails."
+          "body": ". Zolpidem lingers; keep the catheter and wait 3 days.** One factor removed rarely resolves delirium; others remain, including the catheter."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". High baseline vulnerability lowers the noxious insult threshold, and symptom resolution requires addressing cumulative modifiable factors together.** High predisposing burden lets mild insults precipitate delirium, and simultaneous removal of psychoactive drugs, catheter tethers, and sensory barriers is needed for recovery."
+          "body": ". His dementia has advanced; further work-up adds little.** Acute inattention after hospital insults is delirium, not progression, and the search continues."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Low-vulnerability older adults share an identical single-dose hypnotic threshold unless prophylactic antipsychotics are prescribed upon admission.** Low-vulnerability older adults are relatively resistant to delirium unless exposed to multiple major insults, and antipsychotics have no proven prophylactic efficacy."
+          "body": ". The cellulitis is the cause; broaden the antibiotic cover.** Mild cellulitis on treatment does not alone explain persisting delirium."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Delirium comes from the interaction of baseline vulnerability and acute insults, and their effects add up.** With high vulnerability (dementia, sensory loss, stroke, dependence, age over 70), a minor insult such as one hypnotic dose or a bladder catheter can trigger delirium. Removing a single precipitant often fails, so every modifiable factor is addressed together.\n"
+        "text": "**Delirium arises from an acute stressor on a vulnerable brain: as vulnerability rises, minor insults can trigger it, and multiple precipitating factors have a cumulative effect, each potentially modifiable; indwelling bladder catheters are among them, so removing one factor is seldom enough.**\n"
       },
       {
         "options": [
@@ -31443,7 +31443,7 @@
         ]
       },
       {
-        "text": "\nTrap: Discontinuing the bedtime hypnotic while leaving the urinary catheter in place tempts clinicians looking for a single culprit drug, yet validated predictive models demonstrate cumulative risk across precipitants where single-factor removal frequently fails to resolve delirium.\n\nReference · Hazzard 8e, pp. 881–882, Figure 58-1, Table 58-1."
+        "text": "\nTrap: Keeping the catheter and waiting 3 days because zolpidem lingers tempts because the hypnotic was the obvious trigger, but precipitants act cumulatively, and the catheter and other factors must also go.\n\nReference · Hazzard 8e, pp. 881–882, Tables 58-1 and 58-2."
       }
     ],
     "content_changed": true
@@ -69434,20 +69434,20 @@
     "id": "mcq-0af80d9e5951ed14752b3789",
     "sourceIndex": 897,
     "kind": "practice",
-    "q": "A 77-year-old woman hospitalized for obstructive nephrolithiasis receives intravenous promethazine for nausea and oral oxybutynin for ureteral stent spasms. Eight hours later she develops waxing and waning lethargy, visual illusions of threads drifting above her blanket, inability to repeat three digits backward, dry oral mucosa, and sluggishly reactive dilated pupils. Temperature is 36.9°C, heart rate 94/min, blood pressure 138/78 mm Hg, and oxygen saturation 97% on ambient air; serum electrolytes, creatinine, and leukocyte count are unchanged, and repeat urinalysis shows clearing hematuria without pyuria. Which central neurotransmitter mechanism directly mediates this syndrome and explains its specific pharmacologic reversibility?",
+    "q": "A 77-year-old woman with obstructive nephrolithiasis received intravenous promethazine for nausea and oral oxybutynin for stent spasms. Eight hours later she has fluctuating lethargy, sees threads drifting above her blanket, cannot repeat three digits backward, and has dry mucosa and dilated, sluggish pupils. Electrolytes, creatinine, and blood count are unchanged, and she is calm. Which plan addresses the mechanism?",
     "o": [
-      "Excessive central acetylcholine signaling paired with mesolimbic dopaminergic depletion that reverses after antimuscarinic drugs",
-      "Deficient central acetylcholine signaling with relative dopaminergic excess and raised anticholinergic tone reversible by physostigmine",
-      "Uniform brainstem serotonin depletion paired with excessive glutamatergic receptor firing that reverses with serotonin reuptake therapy",
-      "Nigrostriatal dopaminergic depletion paired with excessive thalamic gamma-aminobutyric acid inhibition reversible by levodopa treatment"
+      "Add haloperidol 0.5 mg for the perceptual disturbance",
+      "Stop both drugs, as their anticholinergic load is the cause",
+      "Keep oxybutynin and swap promethazine for metoclopramide",
+      "Give lorazepam 0.5 mg so that she can sleep it off safely"
     ],
     "c": 1,
     "accepted": [
       1
     ],
     "t": "Hazzard",
-    "explanation": "**Delirium is strongly linked to reduced central cholinergic transmission—critical for consciousness and attentional networks—paired with elevated or relatively unbalanced dopaminergic activity and increased serum anticholinergic activity.** Antimuscarinic and antihistamine drugs (such as oxybutynin and promethazine) precipitate this cholinergic deficit, and the cholinesterase inhibitor physostigmine can reverse anticholinergic drug-induced delirium.\n\n**A. Excessive central acetylcholine signaling paired with mesolimbic dopaminergic depletion that reverses after antimuscarinic drugs.** Delirium involves reduced rather than excessive cholinergic function alongside elevated dopaminergic function; adding antimuscarinic blockade worsens acute confusion.\n**B. Deficient central acetylcholine signaling with relative dopaminergic excess and raised anticholinergic tone reversible by physostigmine.** Acetylcholine governs arousal and attention; anticholinergic drugs raise serum anticholinergic activity to induce delirium, which physostigmine reverses by restoring synaptic acetylcholine.\n**C. Uniform brainstem serotonin depletion paired with excessive glutamatergic receptor firing that reverses with serotonin reuptake therapy.** Serotonergic activity in delirium may be either increased or decreased as a modulator of cholinergic-dopaminergic balance rather than showing uniform depletion.\n**D. Nigrostriatal dopaminergic depletion paired with excessive thalamic gamma-aminobutyric acid inhibition reversible by levodopa treatment.** Antiparkinsonian dopaminergic agents actually precipitate or worsen delirium because elevated brain dopaminergic tone contributes to acute confusional and perceptual symptoms.\n\nTrap: Uniform brainstem serotonin depletion tempts clinicians familiar with monoamine models of mood and sleep, yet serotonin levels in delirium fluctuate in either direction while central cholinergic deficiency with relative dopaminergic excess is the core reversible neurotransmitter derangement.\n\nReference · Hazzard 8e, pp. 881, 883, Table 58-2.",
-    "ref": "Hazzard 8e, pp. 881, 883, Table 58-2",
+    "explanation": "**Cholinergic deficiency is the best-supported mechanism of delirium: anticholinergic drugs induce it, serum anticholinergic activity is raised, and physostigmine can reverse drug-induced cases; antiemetics such as promethazine and antimuscarinics such as oxybutynin are anticholinergic culprits.**\n\n**A. Add haloperidol 0.5 mg for the perceptual disturbance.** Antipsychotics are kept for dangerous agitation; she is calm, and the drugs are the cause.\n**B. Stop both drugs, as their anticholinergic load is the cause.** Removing both anticholinergic drugs addresses the cholinergic deficit behind her delirium.\n**C. Keep oxybutynin and swap promethazine for metoclopramide.** Oxybutynin is itself an anticholinergic culprit, so keeping it leaves the cause in place.\n**D. Give lorazepam 0.5 mg so that she can sleep it off safely.** Benzodiazepines worsen delirium and are not first-line.\n\nTrap: Keeping oxybutynin and swapping promethazine tempts because the antiemetic looks like the newer culprit, but oxybutynin is also anticholinergic and must stop too.\n\nReference · Hazzard 8e, pp. 881, 883, 889, Table 58-2.",
+    "ref": "Hazzard 8e, pp. 881, 883, 889, Table 58-2",
     "images": [],
     "topic": 5,
     "law": false,
@@ -69455,10 +69455,10 @@
     "chapterTitle": "Delirium",
     "sourceType": "Hazzard practice",
     "sourceChecked": {
-      "release": "v691",
+      "release": "v699",
       "route": "fix78-harden",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 58",
-      "locator": "pp. 881, 883, Table 58-2",
+      "locator": "pp. 881, 883, 889, Table 58-2",
       "outcome": "VERIFIED",
       "changedAt": "2026-12-13T12:00:00+02:00"
     },
@@ -69467,34 +69467,34 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Excessive central acetylcholine signaling paired with mesolimbic dopaminergic depletion that reverses after antimuscarinic drugs.** Delirium involves reduced rather than excessive cholinergic function alongside elevated dopaminergic function; adding antimuscarinic blockade worsens acute confusion."
+          "body": ". Add haloperidol 0.5 mg for the perceptual disturbance.** Antipsychotics are kept for dangerous agitation; she is calm, and the drugs are the cause."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Deficient central acetylcholine signaling with relative dopaminergic excess and raised anticholinergic tone reversible by physostigmine.** Acetylcholine governs arousal and attention; anticholinergic drugs raise serum anticholinergic activity to induce delirium, which physostigmine reverses by restoring synaptic acetylcholine."
+          "body": ". Stop both drugs, as their anticholinergic load is the cause.** Removing both anticholinergic drugs addresses the cholinergic deficit behind her delirium."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Uniform brainstem serotonin depletion paired with excessive glutamatergic receptor firing that reverses with serotonin reuptake therapy.** Serotonergic activity in delirium may be either increased or decreased as a modulator of cholinergic-dopaminergic balance rather than showing uniform depletion."
+          "body": ". Keep oxybutynin and swap promethazine for metoclopramide.** Oxybutynin is itself an anticholinergic culprit, so keeping it leaves the cause in place."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Nigrostriatal dopaminergic depletion paired with excessive thalamic gamma-aminobutyric acid inhibition reversible by levodopa treatment.** Antiparkinsonian dopaminergic agents actually precipitate or worsen delirium because elevated brain dopaminergic tone contributes to acute confusional and perceptual symptoms."
+          "body": ". Give lorazepam 0.5 mg so that she can sleep it off safely.** Benzodiazepines worsen delirium and are not first-line."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Delirium is strongly linked to reduced central cholinergic transmission—critical for consciousness and attentional networks—paired with elevated or relatively unbalanced dopaminergic activity and increased serum anticholinergic activity.** Antimuscarinic and antihistamine drugs (such as oxybutynin and promethazine) precipitate this cholinergic deficit, and the cholinesterase inhibitor physostigmine can reverse anticholinergic drug-induced delirium.\n"
+        "text": "**Cholinergic deficiency is the best-supported mechanism of delirium: anticholinergic drugs induce it, serum anticholinergic activity is raised, and physostigmine can reverse drug-induced cases; antiemetics such as promethazine and antimuscarinics such as oxybutynin are anticholinergic culprits.**\n"
       },
       {
         "options": [
@@ -69517,7 +69517,7 @@
         ]
       },
       {
-        "text": "\nTrap: Uniform brainstem serotonin depletion tempts clinicians familiar with monoamine models of mood and sleep, yet serotonin levels in delirium fluctuate in either direction while central cholinergic deficiency with relative dopaminergic excess is the core reversible neurotransmitter derangement.\n\nReference · Hazzard 8e, pp. 881, 883, Table 58-2."
+        "text": "\nTrap: Keeping oxybutynin and swapping promethazine tempts because the antiemetic looks like the newer culprit, but oxybutynin is also anticholinergic and must stop too.\n\nReference · Hazzard 8e, pp. 881, 883, 889, Table 58-2."
       }
     ],
     "content_changed": true
@@ -69988,18 +69988,18 @@
     "kind": "practice",
     "q": "An 82-year-old man with mild Alzheimer disease undergoes urgent laparoscopic cholecystectomy for gangrenous cholecystitis using opioid-sparing multimodal analgesia without benzodiazepines, antihistamines, or antimuscarinics. On postoperative day 1 he is normotensive on intravenous antibiotics with oxygen saturation 96% and normal serum sodium, creatinine, and glucose, yet he develops waxing and waning inattention, illogical speech, and daytime drowsiness. Noncontrast head computed tomography shows age-related generalized atrophy without acute stroke or hemorrhage, and electroencephalography reveals generalized slowing of cortical background alpha activity. Which pathophysiologic process best explains how systemic sepsis and preexisting neurodegeneration interact to produce his acute brain dysfunction?",
     "o": [
-      "Neurodegeneration suppresses microglial cytokine release while blunted adrenal cortisol output slows cortical alpha background rhythms",
-      "Circulating endotoxins selectively infarct dominant-hemisphere language cortex while preserving blood-brain barrier tight junctions",
-      "Primed microglia and astrocytes mount an amplified neurotoxic cytokine cascade alongside endothelial disruption and hypercortisolism",
-      "Surgical sympathetic activation seals blood-brain barrier permeability while primary hyperthyroidism disrupts striatal motor circuits"
+      "A small structural lesion that CT has missed",
+      "Cholinergic excess, as acetylcholine rises in sepsis",
+      "Primed glia amplify sepsis-driven neuroinflammation",
+      "Opioid narcosis from drugs given during surgery"
     ],
     "c": 2,
     "accepted": [
       2
     ],
     "t": "Hazzard",
-    "explanation": "**Preexisting neurodegeneration primes astrocytes and microglia and alters blood-brain barrier vasculature, so systemic infection or surgical stress triggers an exaggerated central neuroinflammatory and microglial neurotoxic cascade alongside endothelial activation, impaired blood flow, and hypothalamic-pituitary-adrenal (HPA) axis hypercortisolism.** Together with cerebral cytokine effects on neurotransmitters and the thyroid axis, these functional network disruptions manifest on EEG as generalized slowing of cortical background alpha activity.\n\n**A. Neurodegeneration suppresses microglial cytokine release while blunted adrenal cortisol output slows cortical alpha background rhythms.** Neurodegeneration primes rather than suppresses glial reactivity, and severe illness or surgery activates the HPA axis to produce hypercortisolism rather than adrenal suppression.\n**B. Circulating endotoxins selectively infarct dominant-hemisphere language cortex while preserving blood-brain barrier tight junctions.** Delirium represents global functional network disruption—often localizing to nondominant prefrontal, thalamic, and temporoparietal regions—with blood-brain barrier breakdown rather than focal dominant infarction.\n**C. Primed microglia and astrocytes mount an amplified neurotoxic cytokine cascade alongside endothelial disruption and hypercortisolism.** Primed microglia and astrocytes amplify brain neuroinflammation during sepsis, while endothelial activation, altered blood-brain barrier permeability, and hypercortisolism disrupt large-scale neural networks.\n**D. Surgical sympathetic activation seals blood-brain barrier permeability while primary hyperthyroidism disrupts striatal motor circuits.** Sympathetic and cytokine stress responses modify and weaken blood-brain barrier permeability while altering—not inducing primary hyperfunction of—the central thyroid axis.\n\nTrap: Selective dominant-hemisphere ischemic injury tempts clinicians when speech becomes illogical during sepsis, yet delirium is fundamentally a functional network disorder marked by diffuse EEG background alpha slowing, nondominant cortical dysfunction, primed microglial overactivation, and HPA hypercortisolism.\n\nReference · Hazzard 8e, p. 881.",
-    "ref": "Hazzard 8e, p. 881",
+    "explanation": "**In sepsis, systemic inflammation triggers brain neuroinflammation with endothelial activation, impaired blood flow, and neurotransmitter dysfunction; neurodegeneration primes astrocytes and microglia for a greater response, and delirium is a functional rather than structural lesion with generalized EEG slowing.**\n\n**A. A small structural lesion that CT has missed.** Delirium is thought to be a functional rather than structural lesion, and his EEG shows generalized slowing.\n**B. Cholinergic excess, as acetylcholine rises in sepsis.** The evidence supports cholinergic deficiency, not excess.\n**C. Primed glia amplify sepsis-driven neuroinflammation.** Neurodegeneration primes glia, so sepsis-driven neuroinflammation is amplified in his brain.\n**D. Opioid narcosis from drugs given during surgery.** His analgesia was opioid-sparing, and narcosis would not explain fluctuation with normal oxygenation.\n\nTrap: Cholinergic excess tempts because acetylcholine is central to delirium, but the evidence points to cholinergic deficiency; his mechanism is amplified neuroinflammation.\n\nReference · Hazzard 8e, pp. 880–881.",
+    "ref": "Hazzard 8e, pp. 880–881",
     "images": [],
     "topic": 5,
     "law": false,
@@ -70007,10 +70007,10 @@
     "chapterTitle": "Delirium",
     "sourceType": "Hazzard practice",
     "sourceChecked": {
-      "release": "v691",
+      "release": "v699",
       "route": "fix78-harden",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 58",
-      "locator": "p. 881",
+      "locator": "pp. 880–881",
       "outcome": "VERIFIED",
       "changedAt": "2026-12-13T12:00:00+02:00"
     },
@@ -70019,34 +70019,34 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Neurodegeneration suppresses microglial cytokine release while blunted adrenal cortisol output slows cortical alpha background rhythms.** Neurodegeneration primes rather than suppresses glial reactivity, and severe illness or surgery activates the HPA axis to produce hypercortisolism rather than adrenal suppression."
+          "body": ". A small structural lesion that CT has missed.** Delirium is thought to be a functional rather than structural lesion, and his EEG shows generalized slowing."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Circulating endotoxins selectively infarct dominant-hemisphere language cortex while preserving blood-brain barrier tight junctions.** Delirium represents global functional network disruption—often localizing to nondominant prefrontal, thalamic, and temporoparietal regions—with blood-brain barrier breakdown rather than focal dominant infarction."
+          "body": ". Cholinergic excess, as acetylcholine rises in sepsis.** The evidence supports cholinergic deficiency, not excess."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Primed microglia and astrocytes mount an amplified neurotoxic cytokine cascade alongside endothelial disruption and hypercortisolism.** Primed microglia and astrocytes amplify brain neuroinflammation during sepsis, while endothelial activation, altered blood-brain barrier permeability, and hypercortisolism disrupt large-scale neural networks."
+          "body": ". Primed glia amplify sepsis-driven neuroinflammation.** Neurodegeneration primes glia, so sepsis-driven neuroinflammation is amplified in his brain."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Surgical sympathetic activation seals blood-brain barrier permeability while primary hyperthyroidism disrupts striatal motor circuits.** Sympathetic and cytokine stress responses modify and weaken blood-brain barrier permeability while altering—not inducing primary hyperfunction of—the central thyroid axis."
+          "body": ". Opioid narcosis from drugs given during surgery.** His analgesia was opioid-sparing, and narcosis would not explain fluctuation with normal oxygenation."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Preexisting neurodegeneration primes astrocytes and microglia and alters blood-brain barrier vasculature, so systemic infection or surgical stress triggers an exaggerated central neuroinflammatory and microglial neurotoxic cascade alongside endothelial activation, impaired blood flow, and hypothalamic-pituitary-adrenal (HPA) axis hypercortisolism.** Together with cerebral cytokine effects on neurotransmitters and the thyroid axis, these functional network disruptions manifest on EEG as generalized slowing of cortical background alpha activity.\n"
+        "text": "**In sepsis, systemic inflammation triggers brain neuroinflammation with endothelial activation, impaired blood flow, and neurotransmitter dysfunction; neurodegeneration primes astrocytes and microglia for a greater response, and delirium is a functional rather than structural lesion with generalized EEG slowing.**\n"
       },
       {
         "options": [
@@ -70069,7 +70069,7 @@
         ]
       },
       {
-        "text": "\nTrap: Selective dominant-hemisphere ischemic injury tempts clinicians when speech becomes illogical during sepsis, yet delirium is fundamentally a functional network disorder marked by diffuse EEG background alpha slowing, nondominant cortical dysfunction, primed microglial overactivation, and HPA hypercortisolism.\n\nReference · Hazzard 8e, p. 881."
+        "text": "\nTrap: Cholinergic excess tempts because acetylcholine is central to delirium, but the evidence points to cholinergic deficiency; his mechanism is amplified neuroinflammation.\n\nReference · Hazzard 8e, pp. 880–881."
       }
     ],
     "content_changed": true
@@ -74224,18 +74224,18 @@
     "kind": "practice",
     "q": "A 76-year-old mechanically ventilated man in the surgical intensive care unit on postoperative day 2 after emergent colectomy develops acute agitation, pulls repeatedly at his endotracheal tube and central venous line, and tests positive on nonverbal CAM-ICU assessment. Hypoxemia, pain, urinary retention, electrolyte derangements, and alcohol or sedative withdrawal have been excluded, and bedside reorientation with family presence has not stopped dangerous tube-pulling. Nurses and physicians track his arousal and agitation across shifts using the Richmond Agitation-Sedation Scale (RASS) while titrating pharmacotherapy. Which approach accurately integrates RASS structure with delirium management goals in this patient?",
     "o": [
-      "Titrate intravenous lorazepam toward a RASS rating of -5 unarousable so deep unresponsiveness protects the endotracheal tube during care",
-      "Replace RASS monitoring with a visual analog score because the ten-level instrument lacks interrater reliability in ventilated surgical patients",
-      "Use the ten-level +4 combative to -5 unarousable RASS to titrate minimal medication toward an awake, manageable patient rather than deep sedation",
-      "Titrate low-dose haloperidol toward positive RASS ratings of +2 to +4 because positive values denote deeper calm analogous to higher Ramsay levels"
+      "Use another scale, as the RASS is unreliable in surgical ICUs",
+      "Titrate on the RASS toward deep sedation at -4 for safety",
+      "Titrate toward +2, as positive RASS scores mean deeper sedation",
+      "Titrate on the 10-level RASS toward an awake, manageable patient"
     ],
-    "c": 2,
+    "c": 3,
     "accepted": [
-      2
+      3
     ],
     "t": "Hazzard",
-    "explanation": "**The Richmond Agitation-Sedation Scale (RASS) runs from +4 (combative) to -5 (unarousable). When drugs are needed for dangerous agitation, the target is an awake, manageable patient, not deep sedation.** The scale is reliable in medical and surgical, ventilated and nonventilated, sedated and nonsedated ICU patients (kappa 0.73 to 0.80). Positive scores mean agitation, so RASS runs opposite to the Ramsay scale (r = -0.78).\n\n**A. Titrate intravenous lorazepam toward a RASS rating of -5 unarousable so deep unresponsiveness protects the endotracheal tube during care.** Benzodiazepines oversedate and worsen non-withdrawal delirium, and targeting -5 ('unarousable') violates the therapeutic endpoint of an awake, manageable patient.\n**B. Replace RASS monitoring with a visual analog score because the ten-level instrument lacks interrater reliability in ventilated surgical patients.** The original validation cohort demonstrated robust inter-rater reliability (r = 0.922–0.983, kappa = 0.64–0.82) across medical, surgical, cardiac, and neuroscience ICUs regardless of mechanical ventilation.\n**C. Use the ten-level +4 combative to -5 unarousable RASS to titrate minimal medication toward an awake, manageable patient rather than deep sedation.** Using the 10-level +4 combative to -5 unarousable scale guides minimal lowest-effective dosing (or ICU dexmedetomidine) so essential lines stay safe without inducing deep coma.\n**D. Titrate low-dose haloperidol toward positive RASS ratings of +2 to +4 because positive values denote deeper calm analogous to higher Ramsay levels.** RASS correlates negatively with the Ramsay sedation scale (r = -0.78): positive RASS scores up to +4 indicate worsening agitation toward combative behavior, not calm sedation.\n\nTrap: Targeting positive RASS values of +2 to +4 by analogy to higher Ramsay sedation scores tempts clinicians switching between ICU scales, yet RASS is polarity-reversed relative to Ramsay (r = -0.78), with +4 anchoring combative agitation and -5 anchoring unarousable deep sedation.\n\nReference · Sessler et al., Am J Respir Crit Care Med 2002;166(10):1338–1344, abstract; Hazzard 8e, pp. 884, 889.",
-    "ref": "Sessler et al., Am J Respir Crit Care Med 2002;166(10):1338–1344, abstract; Hazzard 8e, pp. 884, 889",
+    "explanation": "**The Richmond Agitation-Sedation Scale has 10 levels, from +4 combative to -5 unarousable, with robust interrater reliability across medical and surgical ICUs; when drugs are needed for delirium, the end point is an awake but manageable patient, not deep sedation.**\n\n**A. Use another scale, as the RASS is unreliable in surgical ICUs.** The RASS showed robust interrater reliability in surgical ICUs among others.\n**B. Titrate on the RASS toward deep sedation at -4 for safety.** The goal is an awake but manageable patient, not deep sedation.\n**C. Titrate toward +2, as positive RASS scores mean deeper sedation.** Positive RASS scores mean agitation, up to +4 combative; negative scores mean sedation.\n**D. Titrate on the 10-level RASS toward an awake, manageable patient.** The 10-level RASS guides the least drug toward an awake but manageable patient.\n\nTrap: Titrating toward deep sedation at -4 for safety tempts because the tube is at risk, but the goal is an awake but manageable patient.\n\nReference · Sessler et al., Am J Respir Crit Care Med 2002;166:1338–1344; Hazzard 8e, p. 889.",
+    "ref": "Sessler et al., Am J Respir Crit Care Med 2002;166:1338–1344; Hazzard 8e, p. 889",
     "images": [],
     "topic": 5,
     "law": false,
@@ -74243,10 +74243,10 @@
     "chapterTitle": "Delirium",
     "sourceType": "Hazzard practice",
     "sourceChecked": {
-      "release": "v691",
+      "release": "v699",
       "route": "fix78-harden",
-      "source": "Sessler et al., Am J Respir Crit Care Med 2002;166(10):1338–1344 (RASS); Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 58",
-      "locator": "Sessler 2002 abstract; Hazzard pp. 884, 889",
+      "source": "Sessler CN et al., The Richmond Agitation-Sedation Scale, Am J Respir Crit Care Med 2002;166:1338–1344; Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 58",
+      "locator": "Sessler 2002 abstract; Hazzard p. 889",
       "outcome": "VERIFIED",
       "changedAt": "2026-12-13T12:00:00+02:00"
     },
@@ -74255,34 +74255,34 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Titrate intravenous lorazepam toward a RASS rating of -5 unarousable so deep unresponsiveness protects the endotracheal tube during care.** Benzodiazepines oversedate and worsen non-withdrawal delirium, and targeting -5 ('unarousable') violates the therapeutic endpoint of an awake, manageable patient."
+          "body": ". Use another scale, as the RASS is unreliable in surgical ICUs.** The RASS showed robust interrater reliability in surgical ICUs among others."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Replace RASS monitoring with a visual analog score because the ten-level instrument lacks interrater reliability in ventilated surgical patients.** The original validation cohort demonstrated robust inter-rater reliability (r = 0.922–0.983, kappa = 0.64–0.82) across medical, surgical, cardiac, and neuroscience ICUs regardless of mechanical ventilation."
+          "body": ". Titrate on the RASS toward deep sedation at -4 for safety.** The goal is an awake but manageable patient, not deep sedation."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Use the ten-level +4 combative to -5 unarousable RASS to titrate minimal medication toward an awake, manageable patient rather than deep sedation.** Using the 10-level +4 combative to -5 unarousable scale guides minimal lowest-effective dosing (or ICU dexmedetomidine) so essential lines stay safe without inducing deep coma."
+          "body": ". Titrate toward +2, as positive RASS scores mean deeper sedation.** Positive RASS scores mean agitation, up to +4 combative; negative scores mean sedation."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Titrate low-dose haloperidol toward positive RASS ratings of +2 to +4 because positive values denote deeper calm analogous to higher Ramsay levels.** RASS correlates negatively with the Ramsay sedation scale (r = -0.78): positive RASS scores up to +4 indicate worsening agitation toward combative behavior, not calm sedation."
+          "body": ". Titrate on the 10-level RASS toward an awake, manageable patient.** The 10-level RASS guides the least drug toward an awake but manageable patient."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**The Richmond Agitation-Sedation Scale (RASS) runs from +4 (combative) to -5 (unarousable). When drugs are needed for dangerous agitation, the target is an awake, manageable patient, not deep sedation.** The scale is reliable in medical and surgical, ventilated and nonventilated, sedated and nonsedated ICU patients (kappa 0.73 to 0.80). Positive scores mean agitation, so RASS runs opposite to the Ramsay scale (r = -0.78).\n"
+        "text": "**The Richmond Agitation-Sedation Scale has 10 levels, from +4 combative to -5 unarousable, with robust interrater reliability across medical and surgical ICUs; when drugs are needed for delirium, the end point is an awake but manageable patient, not deep sedation.**\n"
       },
       {
         "options": [
@@ -74305,7 +74305,7 @@
         ]
       },
       {
-        "text": "\nTrap: Targeting positive RASS values of +2 to +4 by analogy to higher Ramsay sedation scores tempts clinicians switching between ICU scales, yet RASS is polarity-reversed relative to Ramsay (r = -0.78), with +4 anchoring combative agitation and -5 anchoring unarousable deep sedation.\n\nReference · Sessler et al., Am J Respir Crit Care Med 2002;166(10):1338–1344, abstract; Hazzard 8e, pp. 884, 889."
+        "text": "\nTrap: Titrating toward deep sedation at -4 for safety tempts because the tube is at risk, but the goal is an awake but manageable patient.\n\nReference · Sessler et al., Am J Respir Crit Care Med 2002;166:1338–1344; Hazzard 8e, p. 889."
       }
     ],
     "content_changed": true
@@ -104116,18 +104116,18 @@
     "kind": "practice",
     "q": "An 83-year-old man with chronic obstructive pulmonary disease and hypertension is on hospital day 3 for community-acquired pneumonia. Prior to admission he lived independently, walked outdoors daily, and had full urinary continence. Today he is afebrile, oxygen saturation is 95% on room air, oral fluid intake exceeds 1.5 L/day, and 48 hours of cardiac telemetry show normal sinus rhythm. At 10:30 PM he becomes acutely disoriented and inattentive, attempting to climb over four raised bedrails while tugging at a continuous intravenous fluid line, chest telemetry leads, and an indwelling urethral catheter inserted in the emergency department without ongoing indication. He has not struck staff and requires no airway or central venous support. Which immediate step best reduces his risk of injury and prolonged delirium?",
     "o": [
-      "Apply soft bilateral wrist restraints, keep four bedrails elevated, and retain urethral catheter drainage overnight.",
-      "Discontinue the urethral catheter, intravenous fluid line, and telemetry leads, lower the bed, and place a sitter.",
-      "Administer intravenous lorazepam for nocturnal calming while keeping telemetry leads and urethral catheter drainage.",
-      "Initiate standing oral haloperidol every six hours while retaining the intravenous fluid line and urethral catheter."
+      "Remove the catheter, fluids, and telemetry; low bed and a sitter",
+      "Soft wrist restraints overnight, with the catheter kept for output",
+      "Lorazepam 0.5 mg at night, keeping the lines in place",
+      "Haloperidol 0.25 mg, keeping the catheter and the telemetry"
     ],
-    "c": 1,
+    "c": 0,
     "accepted": [
-      1
+      0
     ],
     "t": "Hazzard",
-    "explanation": "**Indwelling bladder catheters, unneeded lines, raised four-rail enclosures, and physical restraints act as immobilizing tethers that independently precipitate and prolong delirium while increasing serious fall and entrapment injury.** When medical indications have resolved, untethering the patient, lowering the bed, and providing direct observation via family or a bedside sitter safely de-escalates restlessness without sedative toxicity.\n\n**A. Apply soft bilateral wrist restraints, keep four bedrails elevated, and retain urethral catheter drainage overnight.** Physical restraints and full enclosure rails confer a two- to fourfold higher delirium risk, intensify psychomotor agitation, promote immobilization, and cause severe fall or strangulation injuries.\n**B. Discontinue the urethral catheter, intravenous fluid line, and telemetry leads, lower the bed, and place a sitter.** Eliminating unindicated bladder catheters, maintenance infusions, and telemetry cables removes direct delirium precipitants while low bed height and a one-to-one sitter prevent falls without chemical sedation.\n**C. Administer intravenous lorazepam for nocturnal calming while keeping telemetry leads and urethral catheter drainage.** Benzodiazepines cause paradoxical disinhibition, oversedation, falls, and worsened delirium outside alcohol or sedative withdrawal, while leaving the inciting mechanical tethers in place.\n**D. Initiate standing oral haloperidol every six hours while retaining the intravenous fluid line and urethral catheter.** Antipsychotics are reserved for imminent physical danger refractory to behavioral care; routine scheduled dosing does not shorten delirium and fails to remove unnecessary immobilizing devices.\n\nTrap: Applying soft bilateral wrist restraints and keeping four bedrails elevated tempts staff trying to prevent an unsteady nocturnal fall, but restraints and raised rails provoke climbing, worsen agitation and immobility, and increase severe injury.\n\nReference · Hazzard 8e, pp. 882, 888, Tables 58-1 and 58-5; APA Practice Guideline on Delirium (2025).",
-    "ref": "Hazzard 8e, pp. 882, 888, Tables 58-1 and 58-5; APA Practice Guideline on Delirium (2025)",
+    "explanation": "**Physical restraints and indwelling bladder catheters are precipitating factors for delirium and add immobility; tethers without a current indication are removed, and supervision replaces restraint, with drugs kept for danger that persists.**\n\n**A. Remove the catheter, fluids, and telemetry; low bed and a sitter.** Removing the unneeded catheter, fluids, and leads, with a low bed and a sitter, cuts both injury risk and precipitants.\n**B. Soft wrist restraints overnight, with the catheter kept for output.** Restraints are a precipitating factor and add to immobility and injury.\n**C. Lorazepam 0.5 mg at night, keeping the lines in place.** Benzodiazepines worsen delirium and are not first-line.\n**D. Haloperidol 0.25 mg, keeping the catheter and the telemetry.** The tethers he pulls at have no current indication and can simply be removed first.\n\nTrap: Haloperidol 0.25 mg while keeping the catheter and telemetry tempts because it is the low starting dose, but the tethers he pulls at have no current indication and should go first.\n\nReference · Hazzard 8e, pp. 882, 888–889, Tables 58-1 and 58-5.",
+    "ref": "Hazzard 8e, pp. 882, 888–889, Tables 58-1 and 58-5",
     "images": [],
     "topic": 5,
     "law": false,
@@ -104135,10 +104135,10 @@
     "chapterTitle": "Delirium",
     "sourceType": "Hazzard practice",
     "sourceChecked": {
-      "release": "v691",
+      "release": "v699",
       "route": "fix78-harden",
-      "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed.; APA Practice Guideline on Delirium (2025)",
-      "locator": "pp. 882, 888, Tables 58-1 and 58-5; APA 2025 slide 24",
+      "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 58",
+      "locator": "pp. 882, 888–889, Tables 58-1 and 58-5",
       "outcome": "VERIFIED",
       "changedAt": "2026-12-13T12:00:00+02:00"
     },
@@ -104147,34 +104147,34 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Apply soft bilateral wrist restraints, keep four bedrails elevated, and retain urethral catheter drainage overnight.** Physical restraints and full enclosure rails confer a two- to fourfold higher delirium risk, intensify psychomotor agitation, promote immobilization, and cause severe fall or strangulation injuries."
+          "body": ". Remove the catheter, fluids, and telemetry; low bed and a sitter.** Removing the unneeded catheter, fluids, and leads, with a low bed and a sitter, cuts both injury risk and precipitants."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Discontinue the urethral catheter, intravenous fluid line, and telemetry leads, lower the bed, and place a sitter.** Eliminating unindicated bladder catheters, maintenance infusions, and telemetry cables removes direct delirium precipitants while low bed height and a one-to-one sitter prevent falls without chemical sedation."
+          "body": ". Soft wrist restraints overnight, with the catheter kept for output.** Restraints are a precipitating factor and add to immobility and injury."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Administer intravenous lorazepam for nocturnal calming while keeping telemetry leads and urethral catheter drainage.** Benzodiazepines cause paradoxical disinhibition, oversedation, falls, and worsened delirium outside alcohol or sedative withdrawal, while leaving the inciting mechanical tethers in place."
+          "body": ". Lorazepam 0.5 mg at night, keeping the lines in place.** Benzodiazepines worsen delirium and are not first-line."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Initiate standing oral haloperidol every six hours while retaining the intravenous fluid line and urethral catheter.** Antipsychotics are reserved for imminent physical danger refractory to behavioral care; routine scheduled dosing does not shorten delirium and fails to remove unnecessary immobilizing devices."
+          "body": ". Haloperidol 0.25 mg, keeping the catheter and the telemetry.** The tethers he pulls at have no current indication and can simply be removed first."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Indwelling bladder catheters, unneeded lines, raised four-rail enclosures, and physical restraints act as immobilizing tethers that independently precipitate and prolong delirium while increasing serious fall and entrapment injury.** When medical indications have resolved, untethering the patient, lowering the bed, and providing direct observation via family or a bedside sitter safely de-escalates restlessness without sedative toxicity.\n"
+        "text": "**Physical restraints and indwelling bladder catheters are precipitating factors for delirium and add immobility; tethers without a current indication are removed, and supervision replaces restraint, with drugs kept for danger that persists.**\n"
       },
       {
         "options": [
@@ -104197,7 +104197,7 @@
         ]
       },
       {
-        "text": "\nTrap: Applying soft bilateral wrist restraints and keeping four bedrails elevated tempts staff trying to prevent an unsteady nocturnal fall, but restraints and raised rails provoke climbing, worsen agitation and immobility, and increase severe injury.\n\nReference · Hazzard 8e, pp. 882, 888, Tables 58-1 and 58-5; APA Practice Guideline on Delirium (2025)."
+        "text": "\nTrap: Haloperidol 0.25 mg while keeping the catheter and telemetry tempts because it is the low starting dose, but the tethers he pulls at have no current indication and should go first.\n\nReference · Hazzard 8e, pp. 882, 888–889, Tables 58-1 and 58-5."
       }
     ],
     "content_changed": true
@@ -106249,20 +106249,20 @@
     "id": "mcq-5247ac9361ebd454c1b5a0c4",
     "sourceIndex": 1297,
     "kind": "practice",
-    "q": "A 78-year-old woman with chronic hypertension, type 2 diabetes mellitus, ischemic cardiomyopathy (left ventricular ejection fraction 38%), and baseline first-degree atrioventricular block (PR interval 228 ms, heart rate 56/min) develops severe agitated delirium while mechanically ventilated after lower-extremity arterial bypass. She receives a 1 mcg/kg intravenous dexmedetomidine loading infusion over 10 minutes followed by a 1.0 mcg/kg/h maintenance infusion. Forty minutes later, telemetry shows heart rate 34/min punctuated by a 4.5-second sinus pause, while arterial blood pressure drops from 126/68 mm Hg to 72/44 mm Hg. Oxygen saturation is 98%, temperature is 36.8°C, and hemoglobin and arterial blood gases are unchanged. Which mechanism and immediate intervention best address this event?",
+    "q": "A 78-year-old woman with ischemic cardiomyopathy (ejection fraction 38%) and first-degree atrioventricular block, heart rate 56/min, is ventilated after leg bypass surgery. She has severe agitated delirium, and her propofol infusion is being changed to dexmedetomidine to allow lighter sedation before extubation. How should the dexmedetomidine be started?",
     "o": [
-      "Central alpha-2 sympatholysis causing nodal arrest and systemic hypotension; stop the infusion and administer atropine.",
-      "Delayed potassium-channel blockade causing polymorphic ventricular arrhythmia; keep sedation and infuse magnesium sulfate.",
-      "Abrupt alpha-2 receptor withdrawal rebound crisis; double the maintenance infusion rate and start enteral clonidine dosing.",
-      "Medullary respiratory-center depression causing hypercapnic circulatory shock; raise ventilator rate and keep the infusion."
+      "The full 1 mcg/kg loading infusion over 10 minutes",
+      "A reduced dose for age, with the load reconsidered",
+      "A 1 mcg/kg bolus over 2 minutes for a faster effect",
+      "Twice the usual maintenance rate as propofol stops"
     ],
-    "c": 0,
+    "c": 1,
     "accepted": [
-      0
+      1
     ],
     "t": "Precedex label 2026; APA 2025",
-    "explanation": "**Dexmedetomidine causes dose-dependent hypotension (reported in 72%–74% of treated patients aged 65–75 years and older), clinically significant bradycardia, and sinus arrest via central alpha-2 adrenergic sympatholysis and unopposed vagal tone.** Older age, loading boluses, chronic hypertension, diabetes mellitus, hypovolemia, conduction disease, and ventricular dysfunction markedly amplify this risk, requiring immediate infusion interruption or reduction alongside fluids, vagolytics, or vasopressors.\n\n**A. Central alpha-2 sympatholysis causing nodal arrest and systemic hypotension; stop the infusion and administer atropine.** Presynaptic alpha-2 activation blunts sympathetic outflow and augments vagal bradycardia to the point of sinus arrest, requiring prompt cessation of dexmedetomidine plus atropine, volume, or pressors.\n**B. Delayed potassium-channel blockade causing polymorphic ventricular arrhythmia; keep sedation and infuse magnesium sulfate.** Polymorphic ventricular tachycardia from delayed rectifier potassium-channel blockade characterizes intravenous butyrophenones when QTc exceeds 500 ms rather than alpha-2 agonist sinus node suppression.\n**C. Abrupt alpha-2 receptor withdrawal rebound crisis; double the maintenance infusion rate and start enteral clonidine dosing.** Rebound hypertension, tachycardia, and agitation occur after abrupt discontinuation of prolonged dexmedetomidine infusions, not forty minutes after an acute loading bolus.\n**D. Medullary respiratory-center depression causing hypercapnic circulatory shock; raise ventilator rate and keep the infusion.** Unlike propofol, opioids, or benzodiazepines, dexmedetomidine spares medullary respiratory drive, and her unchanged blood gases exclude hypercapnic shock.\n\nTrap: Calling this an alpha-2 withdrawal rebound and doubling the infusion tempts because the drug acts like clonidine, but withdrawal follows stopping the drug, within 24 to 48 hours, not 40 minutes into a loading dose; the slow pulse, sinus pause, and low pressure are the drug's own effect, so the infusion is stopped.\n\nReference · Dexmedetomidine (Precedex) Prescribing Information (2026), Sections 2.2, 5.2, and 8.5; APA Practice Guideline on Delirium (2025).",
-    "ref": "Dexmedetomidine (Precedex) Prescribing Information (2026), Sections 2.2, 5.2, and 8.5; APA Practice Guideline on Delirium (2025)",
+    "explanation": "**Dexmedetomidine's label advises considering a dose reduction in patients over 65 and notes that a loading dose may not be required when converting from another sedative; bradycardia and hypotension are its main hazards, managed by slowing or stopping the infusion.**\n\n**A. The full 1 mcg/kg loading infusion over 10 minutes.** The standard load ignores her age and slow conduction; a dose reduction is advised over 65.\n**B. A reduced dose for age, with the load reconsidered.** A lower dose for age, reconsidering the load when switching sedatives, limits bradycardia and hypotension.\n**C. A 1 mcg/kg bolus over 2 minutes for a faster effect.** A rapid bolus raises the risk of bradycardia and hypotension.\n**D. Twice the usual maintenance rate as propofol stops.** Maintenance is titrated to the sedation goal, not doubled, and her heart rate is already 56.\n\nTrap: The full 1 mcg/kg loading infusion tempts as the labeled start, but over 65 a dose reduction is advised, and a load may be unneeded when converting from propofol.\n\nReference · Dexmedetomidine (Precedex) Prescribing Information (2026), Section 2.2; Hazzard 8e, p. 889.",
+    "ref": "Dexmedetomidine (Precedex) Prescribing Information (2026), Section 2.2; Hazzard 8e, p. 889",
     "images": [],
     "topic": 5,
     "law": false,
@@ -106270,10 +106270,10 @@
     "chapterTitle": "Delirium",
     "sourceType": "Hazzard practice",
     "sourceChecked": {
-      "release": "v691",
+      "release": "v699",
       "route": "fix78-harden",
-      "source": "Dexmedetomidine (Precedex) Prescribing Information (2026); APA Practice Guideline on Delirium (2025)",
-      "locator": "Precedex Label Sections 2.2, 5.2, 6.1, and 8.5; APA 2025 slide 58",
+      "source": "Dexmedetomidine (Precedex) Prescribing Information, 2026; Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 58",
+      "locator": "Precedex label Section 2.2 and Warnings (bradycardia); Hazzard p. 889",
       "outcome": "VERIFIED",
       "changedAt": "2026-12-13T12:00:00+02:00"
     },
@@ -106282,34 +106282,34 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Central alpha-2 sympatholysis causing nodal arrest and systemic hypotension; stop the infusion and administer atropine.** Presynaptic alpha-2 activation blunts sympathetic outflow and augments vagal bradycardia to the point of sinus arrest, requiring prompt cessation of dexmedetomidine plus atropine, volume, or pressors."
+          "body": ". The full 1 mcg/kg loading infusion over 10 minutes.** The standard load ignores her age and slow conduction; a dose reduction is advised over 65."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Delayed potassium-channel blockade causing polymorphic ventricular arrhythmia; keep sedation and infuse magnesium sulfate.** Polymorphic ventricular tachycardia from delayed rectifier potassium-channel blockade characterizes intravenous butyrophenones when QTc exceeds 500 ms rather than alpha-2 agonist sinus node suppression."
+          "body": ". A reduced dose for age, with the load reconsidered.** A lower dose for age, reconsidering the load when switching sedatives, limits bradycardia and hypotension."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Abrupt alpha-2 receptor withdrawal rebound crisis; double the maintenance infusion rate and start enteral clonidine dosing.** Rebound hypertension, tachycardia, and agitation occur after abrupt discontinuation of prolonged dexmedetomidine infusions, not forty minutes after an acute loading bolus."
+          "body": ". A 1 mcg/kg bolus over 2 minutes for a faster effect.** A rapid bolus raises the risk of bradycardia and hypotension."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Medullary respiratory-center depression causing hypercapnic circulatory shock; raise ventilator rate and keep the infusion.** Unlike propofol, opioids, or benzodiazepines, dexmedetomidine spares medullary respiratory drive, and her unchanged blood gases exclude hypercapnic shock."
+          "body": ". Twice the usual maintenance rate as propofol stops.** Maintenance is titrated to the sedation goal, not doubled, and her heart rate is already 56."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Dexmedetomidine causes dose-dependent hypotension (reported in 72%–74% of treated patients aged 65–75 years and older), clinically significant bradycardia, and sinus arrest via central alpha-2 adrenergic sympatholysis and unopposed vagal tone.** Older age, loading boluses, chronic hypertension, diabetes mellitus, hypovolemia, conduction disease, and ventricular dysfunction markedly amplify this risk, requiring immediate infusion interruption or reduction alongside fluids, vagolytics, or vasopressors.\n"
+        "text": "**Dexmedetomidine's label advises considering a dose reduction in patients over 65 and notes that a loading dose may not be required when converting from another sedative; bradycardia and hypotension are its main hazards, managed by slowing or stopping the infusion.**\n"
       },
       {
         "options": [
@@ -106332,7 +106332,7 @@
         ]
       },
       {
-        "text": "\nTrap: Calling this an alpha-2 withdrawal rebound and doubling the infusion tempts because the drug acts like clonidine, but withdrawal follows stopping the drug, within 24 to 48 hours, not 40 minutes into a loading dose; the slow pulse, sinus pause, and low pressure are the drug's own effect, so the infusion is stopped.\n\nReference · Dexmedetomidine (Precedex) Prescribing Information (2026), Sections 2.2, 5.2, and 8.5; APA Practice Guideline on Delirium (2025)."
+        "text": "\nTrap: The full 1 mcg/kg loading infusion tempts as the labeled start, but over 65 a dose reduction is advised, and a load may be unneeded when converting from propofol.\n\nReference · Dexmedetomidine (Precedex) Prescribing Information (2026), Section 2.2; Hazzard 8e, p. 889."
       }
     ],
     "content_changed": true
@@ -110415,20 +110415,20 @@
     "id": "mcq-62ca0466aaece5402ce7df47",
     "sourceIndex": 1342,
     "kind": "practice",
-    "q": "An 84-year-old antipsychotic-naive man in a telemetry-monitored surgical step-down unit develops acute hyperactive delirium 24 hours after chest-tube insertion for tension pneumothorax. Despite multimodal nonopioid analgesia, nasal oxygen, calm verbal de-escalation, and his daughter's continuous bedside presence, he strikes staff and repeatedly pulls forcefully at the chest-tube suture to avulse the drain. Blood pressure is 138/78 mm Hg, pulse 96/min, respiratory rate 20/min, and oxygen saturation 95% on 2 L/min oxygen. Serum potassium is 4.3 mEq/L, magnesium is 2.1 mg/dL, and electrocardiography shows sinus rhythm with QTc 444 ms. He has no parkinsonism or alcohol history. Which emergency pharmacologic regimen is appropriate?",
+    "q": "An 84-year-old antipsychotic-naive man on a telemetry step-down unit pulls at his chest-tube sutures and strikes staff 24 hours after drain insertion, despite analgesia, calm de-escalation, and his daughter at the bedside. QTc is 444 ms, and he has no parkinsonism. The team prefers an oral atypical agent. Which order fits the recommended starting dose and 24-hour limit?",
     "o": [
-      "Administer intravenous haloperidol 5 mg boluses repeated hourly until sustained deep sleep prevents further drain traction.",
-      "Administer intravenous lorazepam 2 mg boluses every two hours to produce rapid sedation and continuous overnight bed rest.",
-      "Administer haloperidol 0.25 mg with cardiac monitoring, repeating at 30-minute vital-sign checks toward calm wakefulness.",
-      "Administer oral risperidone 2 mg twice daily on a standing maintenance schedule throughout the remaining hospitalization."
+      "Olanzapine 5 mg, repeated up to 20 mg in 24 hours",
+      "Risperidone 1 mg twice daily, up to 3 mg in 24 hours",
+      "Quetiapine 12.5 mg, no more than 25 mg in 24 hours",
+      "Quetiapine 50 mg at night, up to 100 mg in 24 hours"
     ],
     "c": 2,
     "accepted": [
       2
     ],
     "t": "Hazzard",
-    "explanation": "**When severe agitation threatens essential life-sustaining therapy despite behavioral measures, geriatric haloperidol begins at 0.25–0.5 mg, repeated every 30 minutes after vital-sign reassessment toward an awake, manageable state (total loading rarely exceeding 2.5 mg in antipsychotic-naive older adults).** Parenteral administration requires electrocardiographic monitoring because intravenous dosing and QTc prolongation exceeding 500 ms elevate the risk of torsades de pointes and sudden death.\n\n**A. Administer intravenous haloperidol 5 mg boluses repeated hourly until sustained deep sleep prevents further drain traction.** Conventional young-adult 5 mg boluses exceed the entire 2.5 mg geriatric 24-hour loading ceiling, provoke acute dystonia and extrapyramidal rigidity, raise QTc arrhythmia risk, and oversedate.\n**B. Administer intravenous lorazepam 2 mg boluses every two hours to produce rapid sedation and continuous overnight bed rest.** Outside alcohol or sedative withdrawal, high-dose benzodiazepines worsen acute confusion, suppress respiratory drive, and prolong delirium rather than restoring cooperative orientation.\n**C. Administer haloperidol 0.25 mg with cardiac monitoring, repeating at 30-minute vital-sign checks toward calm wakefulness.** Starting at 0.25 mg under cardiac telemetry with normal electrolytes and QTc below 500 ms follows start-low, go-slow titration toward an awake, safe patient.\n**D. Administer oral risperidone 2 mg twice daily on a standing maintenance schedule throughout the remaining hospitalization.** Four milligrams daily nearly triples the 1.5 mg geriatric 24-hour risperidone maximum, and antipsychotics are never continued on an open-ended standing schedule across hospitalization.\n\nTrap: Administering intravenous haloperidol 5 mg boluses until sustained deep sleep prevents drain traction tempts clinicians trained on young-adult emergency agitation protocols, but older antipsychotic-naive patients require 0.25–0.5 mg starting doses aimed at calm wakefulness rather than deep sedation.\n\nReference · Hazzard 8e, pp. 888–889; Haloperidol Lactate Injection Prescribing Information (2026).",
-    "ref": "Hazzard 8e, pp. 888–889; Haloperidol Lactate Injection Prescribing Information (2026)",
+    "explanation": "**If an atypical antipsychotic is used for dangerous agitation, starting doses are low: quetiapine 12.5 mg (24-hour maximum 25 mg), olanzapine 2.5 mg (maximum 10 mg), or risperidone 0.25 to 0.5 mg (maximum 1.5 mg), with reassessment and tapering as soon as possible.**\n\n**A. Olanzapine 5 mg, repeated up to 20 mg in 24 hours.** Olanzapine starts at 2.5 mg, with a 10 mg daily maximum.\n**B. Risperidone 1 mg twice daily, up to 3 mg in 24 hours.** Risperidone starts at 0.25 to 0.5 mg, with a 1.5 mg daily maximum.\n**C. Quetiapine 12.5 mg, no more than 25 mg in 24 hours.** It matches the starting dose and the 25 mg daily maximum.\n**D. Quetiapine 50 mg at night, up to 100 mg in 24 hours.** That dose and limit are several times the recommended ones.\n\nTrap: Risperidone 1 mg twice daily tempts as a common dose in younger adults, but in delirium risperidone starts at 0.25 to 0.5 mg with a 1.5 mg daily maximum.\n\nReference · Hazzard 8e, p. 889.",
+    "ref": "Hazzard 8e, p. 889",
     "images": [],
     "topic": 5,
     "law": false,
@@ -110436,10 +110436,10 @@
     "chapterTitle": "Delirium",
     "sourceType": "Hazzard practice",
     "sourceChecked": {
-      "release": "v691",
+      "release": "v699",
       "route": "fix78-harden",
-      "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed.; Haloperidol Lactate Injection Prescribing Information (2026)",
-      "locator": "pp. 888–889; Haloperidol Injection Label (Warnings: Cardiovascular Effects)",
+      "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 58",
+      "locator": "p. 889",
       "outcome": "VERIFIED",
       "changedAt": "2026-12-13T12:00:00+02:00"
     },
@@ -110448,34 +110448,34 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Administer intravenous haloperidol 5 mg boluses repeated hourly until sustained deep sleep prevents further drain traction.** Conventional young-adult 5 mg boluses exceed the entire 2.5 mg geriatric 24-hour loading ceiling, provoke acute dystonia and extrapyramidal rigidity, raise QTc arrhythmia risk, and oversedate."
+          "body": ". Olanzapine 5 mg, repeated up to 20 mg in 24 hours.** Olanzapine starts at 2.5 mg, with a 10 mg daily maximum."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Administer intravenous lorazepam 2 mg boluses every two hours to produce rapid sedation and continuous overnight bed rest.** Outside alcohol or sedative withdrawal, high-dose benzodiazepines worsen acute confusion, suppress respiratory drive, and prolong delirium rather than restoring cooperative orientation."
+          "body": ". Risperidone 1 mg twice daily, up to 3 mg in 24 hours.** Risperidone starts at 0.25 to 0.5 mg, with a 1.5 mg daily maximum."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Administer haloperidol 0.25 mg with cardiac monitoring, repeating at 30-minute vital-sign checks toward calm wakefulness.** Starting at 0.25 mg under cardiac telemetry with normal electrolytes and QTc below 500 ms follows start-low, go-slow titration toward an awake, safe patient."
+          "body": ". Quetiapine 12.5 mg, no more than 25 mg in 24 hours.** It matches the starting dose and the 25 mg daily maximum."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Administer oral risperidone 2 mg twice daily on a standing maintenance schedule throughout the remaining hospitalization.** Four milligrams daily nearly triples the 1.5 mg geriatric 24-hour risperidone maximum, and antipsychotics are never continued on an open-ended standing schedule across hospitalization."
+          "body": ". Quetiapine 50 mg at night, up to 100 mg in 24 hours.** That dose and limit are several times the recommended ones."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**When severe agitation threatens essential life-sustaining therapy despite behavioral measures, geriatric haloperidol begins at 0.25–0.5 mg, repeated every 30 minutes after vital-sign reassessment toward an awake, manageable state (total loading rarely exceeding 2.5 mg in antipsychotic-naive older adults).** Parenteral administration requires electrocardiographic monitoring because intravenous dosing and QTc prolongation exceeding 500 ms elevate the risk of torsades de pointes and sudden death.\n"
+        "text": "**If an atypical antipsychotic is used for dangerous agitation, starting doses are low: quetiapine 12.5 mg (24-hour maximum 25 mg), olanzapine 2.5 mg (maximum 10 mg), or risperidone 0.25 to 0.5 mg (maximum 1.5 mg), with reassessment and tapering as soon as possible.**\n"
       },
       {
         "options": [
@@ -110498,7 +110498,7 @@
         ]
       },
       {
-        "text": "\nTrap: Administering intravenous haloperidol 5 mg boluses until sustained deep sleep prevents drain traction tempts clinicians trained on young-adult emergency agitation protocols, but older antipsychotic-naive patients require 0.25–0.5 mg starting doses aimed at calm wakefulness rather than deep sedation.\n\nReference · Hazzard 8e, pp. 888–889; Haloperidol Lactate Injection Prescribing Information (2026)."
+        "text": "\nTrap: Risperidone 1 mg twice daily tempts as a common dose in younger adults, but in delirium risperidone starts at 0.25 to 0.5 mg with a 1.5 mg daily maximum.\n\nReference · Hazzard 8e, p. 889."
       }
     ],
     "content_changed": true
@@ -122727,20 +122727,20 @@
     "id": "mcq-75c8b91ee216b1bffa22c487",
     "sourceIndex": 1475,
     "kind": "practice",
-    "q": "An 83-year-old woman who lived alone and managed her own finances and shopping before emergency resection of a perforated sigmoid diverticulum experienced six days of acute postoperative delirium. On hospital day 11 her intra-abdominal infection, hypokalemia, and acute kidney injury have resolved, and she is transferring to a short-term postacute rehabilitation facility. At transfer she remains mildly distractible on digit span with intermittent evening disorientation to date. Her daughter fears that ongoing cognitive symptoms after infection cure prove irreversible dementia and asks what governs her mother's functional and cognitive recovery. Which counseling and post-transfer follow-up plan is accurate?",
+    "q": "An 83-year-old woman who lived alone and managed her own finances before emergency resection of a perforated sigmoid diverticulum had 6 days of postoperative delirium. On day 11 her infection, hypokalemia, and kidney injury have resolved, and she is moving to a rehabilitation unit; she is still distractible on digit span and disoriented to the date in the evenings. Her daughter asks what to expect. What is accurate?",
     "o": [
-      "Explain that deficits persist for weeks to months, track two-week clearance tied to functional recovery, and assess medications and sequelae.",
-      "Reassure that postoperative confusion clears within 72 hours of infection cure and defer cognitive or psychological screening for twelve months.",
-      "Confirm irreversible Alzheimer dementia immediately on transfer and initiate memantine therapy before beginning physical rehabilitation sessions.",
-      "Start prophylactic bedtime risperidone during postacute rehabilitation to speed cognitive recovery and restore baseline functional independence."
+      "Symptoms settle faster with low-dose risperidone during rehab",
+      "Confusion clears within days once the infection is cured",
+      "Persisting symptoms mean dementia; start a cholinesterase inhibitor",
+      "Effects last up to a year; track her recovery after rehab"
     ],
-    "c": 0,
+    "c": 3,
     "accepted": [
-      0
+      3
     ],
     "t": "Hazzard",
-    "explanation": "**Delirium often lasts weeks to months after its cause is treated, and recovery of function depends on how soon it clears.** Over 50% of patients admitted to post-acute care with delirium are still delirious a month later, as few as 20% resolve fully by 6 months, and only those clearing within 2 weeks regain their prehospital function. Follow-up therefore includes serial delirium checks, medication review, caregiver education, and screening for lasting cognitive and psychological effects.\n\n**A. Explain that deficits persist for weeks to months, track two-week clearance tied to functional recovery, and assess medications and sequelae.** Educating caregivers on weeks-to-months recovery, monitoring for delirium resolution within 2 weeks of rehabilitation admission, reconciling medications, and screening cognitive or posttraumatic sequelae matches postacute prognosis.\n**B. Reassure that postoperative confusion clears within 72 hours of infection cure and defer cognitive or psychological screening for twelve months.** Sixteen percent of postacute admissions meet full delirium criteria and another 50% show subsyndromal features, with cognitive impairment persisting up to 1 year rather than clearing in 72 hours.\n**C. Confirm irreversible Alzheimer dementia immediately on transfer and initiate memantine therapy before beginning physical rehabilitation sessions.** Subsyndromal or persistent delirium during convalescence cannot be equated with baseline dementia; accurate dementia diagnosis requires longitudinal reassessment after protracted delirium resolves.\n**D. Start prophylactic bedtime risperidone during postacute rehabilitation to speed cognitive recovery and restore baseline functional independence.** Antipsychotics do not accelerate delirium clearance or functional rehabilitation and increase falls, stroke, sedation, and mortality in postacute older adults.\n\nTrap: Diagnosing irreversible Alzheimer dementia immediately when confusion outlasts acute infection cure tempts families and clinicians unfamiliar with persistent delirium, yet more than half of patients entering postacute care with delirium remain symptomatic at 1 month and only 20% achieve full symptom resolution by 6 months.\n\nReference · Hazzard 8e, pp. 884, 890; APA Practice Guideline on Delirium (2025).",
-    "ref": "Hazzard 8e, pp. 884, 890; APA Practice Guideline on Delirium (2025)",
+    "explanation": "**Delirium, long thought transient, often persists: cognitive and functional sequelae can last up to 1 year after surgery, with longer stays and institutionalization, and partial forms during resolution also worsen long-term outcomes, so recovery is followed after discharge.**\n\n**A. Symptoms settle faster with low-dose risperidone during rehab.** Antipsychotics are kept for dangerous agitation and are tapered as soon as possible.\n**B. Confusion clears within days once the infection is cured.** Persistence after the trigger is treated is common.\n**C. Persisting symptoms mean dementia; start a cholinesterase inhibitor.** Persisting delirium is not proof of dementia, and drug treatment is not indicated on that basis.\n**D. Effects last up to a year; track her recovery after rehab.** Sequelae can last up to a year postoperatively, so cognition and function are followed.\n\nTrap: Persisting symptoms meaning dementia, with a cholinesterase inhibitor started, tempts because symptoms outlast the infection, but delirium itself can persist for months, so recovery is followed first.\n\nReference · Hazzard 8e, pp. 880, 883–884, 889.",
+    "ref": "Hazzard 8e, pp. 880, 883–884, 889",
     "images": [],
     "topic": 5,
     "law": false,
@@ -122748,10 +122748,10 @@
     "chapterTitle": "Delirium",
     "sourceType": "Hazzard practice",
     "sourceChecked": {
-      "release": "v691",
+      "release": "v699",
       "route": "fix78-harden",
-      "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed.; APA Practice Guideline on Delirium (2025)",
-      "locator": "pp. 884, 890; APA 2025 slide 69",
+      "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 58",
+      "locator": "pp. 880, 883–884, 889",
       "outcome": "VERIFIED",
       "changedAt": "2026-12-13T12:00:00+02:00"
     },
@@ -122760,34 +122760,34 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Explain that deficits persist for weeks to months, track two-week clearance tied to functional recovery, and assess medications and sequelae.** Educating caregivers on weeks-to-months recovery, monitoring for delirium resolution within 2 weeks of rehabilitation admission, reconciling medications, and screening cognitive or posttraumatic sequelae matches postacute prognosis."
+          "body": ". Symptoms settle faster with low-dose risperidone during rehab.** Antipsychotics are kept for dangerous agitation and are tapered as soon as possible."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Reassure that postoperative confusion clears within 72 hours of infection cure and defer cognitive or psychological screening for twelve months.** Sixteen percent of postacute admissions meet full delirium criteria and another 50% show subsyndromal features, with cognitive impairment persisting up to 1 year rather than clearing in 72 hours."
+          "body": ". Confusion clears within days once the infection is cured.** Persistence after the trigger is treated is common."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Confirm irreversible Alzheimer dementia immediately on transfer and initiate memantine therapy before beginning physical rehabilitation sessions.** Subsyndromal or persistent delirium during convalescence cannot be equated with baseline dementia; accurate dementia diagnosis requires longitudinal reassessment after protracted delirium resolves."
+          "body": ". Persisting symptoms mean dementia; start a cholinesterase inhibitor.** Persisting delirium is not proof of dementia, and drug treatment is not indicated on that basis."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Start prophylactic bedtime risperidone during postacute rehabilitation to speed cognitive recovery and restore baseline functional independence.** Antipsychotics do not accelerate delirium clearance or functional rehabilitation and increase falls, stroke, sedation, and mortality in postacute older adults."
+          "body": ". Effects last up to a year; track her recovery after rehab.** Sequelae can last up to a year postoperatively, so cognition and function are followed."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Delirium often lasts weeks to months after its cause is treated, and recovery of function depends on how soon it clears.** Over 50% of patients admitted to post-acute care with delirium are still delirious a month later, as few as 20% resolve fully by 6 months, and only those clearing within 2 weeks regain their prehospital function. Follow-up therefore includes serial delirium checks, medication review, caregiver education, and screening for lasting cognitive and psychological effects.\n"
+        "text": "**Delirium, long thought transient, often persists: cognitive and functional sequelae can last up to 1 year after surgery, with longer stays and institutionalization, and partial forms during resolution also worsen long-term outcomes, so recovery is followed after discharge.**\n"
       },
       {
         "options": [
@@ -122810,7 +122810,7 @@
         ]
       },
       {
-        "text": "\nTrap: Diagnosing irreversible Alzheimer dementia immediately when confusion outlasts acute infection cure tempts families and clinicians unfamiliar with persistent delirium, yet more than half of patients entering postacute care with delirium remain symptomatic at 1 month and only 20% achieve full symptom resolution by 6 months.\n\nReference · Hazzard 8e, pp. 884, 890; APA Practice Guideline on Delirium (2025)."
+        "text": "\nTrap: Persisting symptoms meaning dementia, with a cholinesterase inhibitor started, tempts because symptoms outlast the infection, but delirium itself can persist for months, so recovery is followed first.\n\nReference · Hazzard 8e, pp. 880, 883–884, 889."
       }
     ],
     "content_changed": true
@@ -124014,19 +124014,19 @@
     "id": "mcq-79730f93e221f40840abb513",
     "sourceIndex": 1489,
     "kind": "practice",
-    "q": "An 85-year-old man with metastatic pancreatic adenocarcinoma enrolled in inpatient palliative care has entered the active dying phase, with Cheyne-Stokes respirations, peripheral mottling, and an estimated life expectancy of 24 to 48 hours. Over the past six hours he has developed severe agitated terminal delirium with continuous moaning, grimacing, and thrashing despite a quiet room, family bedside presence, nasal oxygen, bladder catheterization excluding urinary retention, continuation of baseline hydromorphone for cancer pain, and two 0.5 mg subcutaneous doses of haloperidol. His wife and children confirm that his primary goal in dying was peaceful comfort, even at the cost of wakefulness and verbal interaction. Which next step best aligns with end-of-life delirium care?",
+    "q": "An 85-year-old man with metastatic pancreatic cancer in inpatient palliative care, expected to live only days, becomes drowsy and muddled, mumbling and picking at the sheets; he does not seem distressed. His son asks for a head CT and full blood tests to find the cause. What is the best response?",
     "o": [
-      "Transfer for urgent brain computed tomography and broad metabolic panels to exclude occult structural or electrolyte precipitants.",
-      "Discontinue hydromorphone abruptly to eliminate opioid neurotoxicity while applying soft wrist restraints to prevent bed falls.",
-      "Withhold benzodiazepines because sedative-hypnotics worsen confusion and escalate subcutaneous haloperidol to 5 mg every two hours.",
-      "Add titrated subcutaneous lorazepam 0.5 to 1.0 mg for refractory distress aligned with comfort-focused surrogate priorities."
+      "Discuss goals; testing is matched to his comfort and wishes",
+      "Order the CT and bloods, as every delirium needs a full search",
+      "Start lorazepam 0.5 mg, the agent of choice for terminal delirium",
+      "Start haloperidol 0.5 mg every 30 minutes until he is settled"
     ],
-    "c": 3,
+    "c": 0,
     "accepted": [
-      3
+      0
     ],
     "t": "Hazzard",
-    "explanation": "**When terminal agitated delirium causes distress that comfort measures and an antipsychotic have not relieved, palliative sedation with a short-acting benzodiazepine is appropriate if it fits the family's goals.** Lorazepam 0.5 to 1.0 mg by mouth, vein, or under the skin is the agent of choice. Delirium affects more than 80% of patients at the end of life, and sedation trades alertness for comfort, so confirm that priority first.\n\n**A. Transfer for urgent brain computed tomography and broad metabolic panels to exclude occult structural or electrolyte precipitants.** In an actively dying patient within 24 to 48 hours of death, burdensome diagnostic transfers conflict with comfort-only goals after bedside checks have already addressed retention and hypoxia.\n**B. Discontinue hydromorphone abruptly to eliminate opioid neurotoxicity while applying soft wrist restraints to prevent bed falls.** Abruptly withdrawing chronic cancer-pain opioids provokes severe rebound pain and opioid withdrawal that worsen terminal agitation, while physical restraints inflict distress and injury.\n**C. Withhold benzodiazepines because sedative-hypnotics worsen confusion and escalate subcutaneous haloperidol to 5 mg every two hours.** Randomized palliative care trial data do not support escalating haloperidol for terminal delirium, and avoiding sedatives when wakefulness is no longer the goal leaves refractory dying distress untreated.\n**D. Add titrated subcutaneous lorazepam 0.5 to 1.0 mg for refractory distress aligned with comfort-focused surrogate priorities.** When refractory agitated delirium causes severe suffering in the terminal phase and surrogates prioritize comfort over alertness, short-acting titratable lorazepam 0.5–1.0 mg is the agent of choice.\n\nTrap: Withholding benzodiazepines because sedative-hypnotics worsen confusion tempts clinicians applying general medical ward delirium rules, yet in active dying with intractable terminal agitation refractory to nonpharmacologic care and haloperidol, comfort-aligned palliative sedation with short-acting lorazepam (0.5–1.0 mg) relieves severe end-of-life suffering.\n\nReference · Hazzard 8e, p. 890.",
+    "explanation": "**Delirium occurs in more than 80% of patients at the end of life and may mark approaching death; goals of care with the family, including how intensive an evaluation fits, come first, and sedation is kept for distressing agitation.**\n\n**A. Discuss goals; testing is matched to his comfort and wishes.** Discussing the causes and how far to investigate with the family is the crucial first step.\n**B. Order the CT and bloods, as every delirium needs a full search.** The intensity of evaluation is set with the family by the goals of care.\n**C. Start lorazepam 0.5 mg, the agent of choice for terminal delirium.** Lorazepam is the agent of choice when sedation is needed for distress; he is not distressed.\n**D. Start haloperidol 0.5 mg every 30 minutes until he is settled.** Calm hypoactive delirium does not call for antipsychotics.\n\nTrap: Lorazepam 0.5 mg tempts because it is the agent of choice for terminal sedation, but he is not distressed; goals of care and the extent of testing come first.\n\nReference · Hazzard 8e, p. 890.",
     "ref": "Hazzard 8e, p. 890",
     "images": [],
     "topic": 5,
@@ -124035,9 +124035,9 @@
     "chapterTitle": "Delirium",
     "sourceType": "Hazzard practice",
     "sourceChecked": {
-      "release": "v691",
+      "release": "v699",
       "route": "fix78-harden",
-      "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed.",
+      "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 58",
       "locator": "p. 890",
       "outcome": "VERIFIED",
       "changedAt": "2026-12-13T12:00:00+02:00"
@@ -124047,34 +124047,34 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Transfer for urgent brain computed tomography and broad metabolic panels to exclude occult structural or electrolyte precipitants.** In an actively dying patient within 24 to 48 hours of death, burdensome diagnostic transfers conflict with comfort-only goals after bedside checks have already addressed retention and hypoxia."
+          "body": ". Discuss goals; testing is matched to his comfort and wishes.** Discussing the causes and how far to investigate with the family is the crucial first step."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Discontinue hydromorphone abruptly to eliminate opioid neurotoxicity while applying soft wrist restraints to prevent bed falls.** Abruptly withdrawing chronic cancer-pain opioids provokes severe rebound pain and opioid withdrawal that worsen terminal agitation, while physical restraints inflict distress and injury."
+          "body": ". Order the CT and bloods, as every delirium needs a full search.** The intensity of evaluation is set with the family by the goals of care."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Withhold benzodiazepines because sedative-hypnotics worsen confusion and escalate subcutaneous haloperidol to 5 mg every two hours.** Randomized palliative care trial data do not support escalating haloperidol for terminal delirium, and avoiding sedatives when wakefulness is no longer the goal leaves refractory dying distress untreated."
+          "body": ". Start lorazepam 0.5 mg, the agent of choice for terminal delirium.** Lorazepam is the agent of choice when sedation is needed for distress; he is not distressed."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Add titrated subcutaneous lorazepam 0.5 to 1.0 mg for refractory distress aligned with comfort-focused surrogate priorities.** When refractory agitated delirium causes severe suffering in the terminal phase and surrogates prioritize comfort over alertness, short-acting titratable lorazepam 0.5–1.0 mg is the agent of choice."
+          "body": ". Start haloperidol 0.5 mg every 30 minutes until he is settled.** Calm hypoactive delirium does not call for antipsychotics."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**When terminal agitated delirium causes distress that comfort measures and an antipsychotic have not relieved, palliative sedation with a short-acting benzodiazepine is appropriate if it fits the family's goals.** Lorazepam 0.5 to 1.0 mg by mouth, vein, or under the skin is the agent of choice. Delirium affects more than 80% of patients at the end of life, and sedation trades alertness for comfort, so confirm that priority first.\n"
+        "text": "**Delirium occurs in more than 80% of patients at the end of life and may mark approaching death; goals of care with the family, including how intensive an evaluation fits, come first, and sedation is kept for distressing agitation.**\n"
       },
       {
         "options": [
@@ -124097,7 +124097,7 @@
         ]
       },
       {
-        "text": "\nTrap: Withholding benzodiazepines because sedative-hypnotics worsen confusion tempts clinicians applying general medical ward delirium rules, yet in active dying with intractable terminal agitation refractory to nonpharmacologic care and haloperidol, comfort-aligned palliative sedation with short-acting lorazepam (0.5–1.0 mg) relieves severe end-of-life suffering.\n\nReference · Hazzard 8e, p. 890."
+        "text": "\nTrap: Lorazepam 0.5 mg tempts because it is the agent of choice for terminal sedation, but he is not distressed; goals of care and the extent of testing come first.\n\nReference · Hazzard 8e, p. 890."
       }
     ],
     "content_changed": true
@@ -128729,19 +128729,19 @@
     "id": "mcq-bf6b65669c6fe9c597811d38",
     "sourceIndex": 1540,
     "kind": "practice",
-    "q": "A 74-year-old man is on day 3 in the intensive care unit after emergency laparotomy and remains intubated on a ventilator. He opens his eyes to voice, squeezes the nurse's hand on request, and nods or shakes his head to questions, but cannot speak. The night nurse reports that he seemed bewildered at times and calm at others. Which instrument is designed to assess him for delirium?",
+    "q": "A 74-year-old man is on day 3 in intensive care after emergency laparotomy, still intubated. He opens his eyes to voice, squeezes hands on request, and nods or shakes his head; the night nurse noted he seemed bewildered at times. A new nurse scores the 4AT, rating the spoken items untestable, and records a total of 8 as possible delirium. What should be done?",
     "o": [
-      "The Ultra-Brief CAM, opening with the day of the week and months backward",
-      "The CAM-ICU, which applies the CAM algorithm through nonverbal tasks",
-      "The Delirium Triage Screen, scoring attention by spelling LUNCH backward",
-      "The 4AT, a 2-minute, 4-item test scored from 0 to 12 for general practice"
+      "Accept the 4AT score of 8 and start the delirium work-up",
+      "Assess him with the CAM-ICU, built for ventilated patients",
+      "Wait for extubation, as delirium cannot be rated before then",
+      "Use the UB-CAM, starting with the day of the week aloud"
     ],
     "c": 1,
     "accepted": [
       1
     ],
     "t": "Hazzard",
-    "explanation": "**The CAM-ICU adapts the four-feature CAM algorithm with nonverbal tasks so that intubated patients who cannot speak can be assessed.** The UB-CAM, Delirium Triage Screen, and 4AT all depend on spoken answers.\n\n**A. The Ultra-Brief CAM, opening with the day of the week and months backward.** Its first step, the UB-2, asks him to say the day of the week and recite the months backward from December, which an intubated patient cannot do.\n**B. The CAM-ICU, which applies the CAM algorithm through nonverbal tasks.** It keeps the CAM features (acute onset and fluctuation, inattention, disorganized thinking, altered consciousness) but tests them with nonverbal tasks such as hand squeezes and yes-or-no nods.\n**C. The Delirium Triage Screen, scoring attention by spelling LUNCH backward.** It was validated among emergency department patients and tests attention by spelling LUNCH backward aloud.\n**D. The 4AT, a 2-minute, 4-item test scored from 0 to 12 for general practice.** A 2-minute, 4-item instrument for general practice scored 0 to 12, with spoken items that a ventilated patient cannot answer.\n\nTrap: The Ultra-Brief CAM tempts because it is the quickest ward screen, but its UB-2 step needs spoken answers, which a ventilated patient cannot give.\n\nReference · Hazzard 8e, p. 884, Table 58-3.",
+    "explanation": "**The CAM has been adapted for specific settings, including the intensive care unit (CAM-ICU), nursing homes (NH-CAM), and emergency departments (CAM-ED and B-CAM); an intubated patient who cannot speak is assessed with the CAM-ICU.**\n\n**A. Accept the 4AT score of 8 and start the delirium work-up.** Spoken items cannot be tested through an endotracheal tube, so this 4AT total says little.\n**B. Assess him with the CAM-ICU, built for ventilated patients.** The CAM-ICU is the CAM adaptation for ventilated ICU patients.\n**C. Wait for extubation, as delirium cannot be rated before then.** Delirium is assessed during ventilation with the ICU adaptation.\n**D. Use the UB-CAM, starting with the day of the week aloud.** The UB-CAM's spoken items need a patient who can talk.\n\nTrap: Accepting the 4AT score of 8 tempts because 4 or more suggests delirium, but its spoken items cannot be tested through a tube; the CAM-ICU is built for ventilated patients.\n\nReference · Hazzard 8e, p. 884, Table 58-3.",
     "ref": "Hazzard 8e, p. 884, Table 58-3",
     "images": [],
     "topic": 5,
@@ -128750,7 +128750,7 @@
     "chapterTitle": "Delirium",
     "sourceType": "Hazzard practice",
     "sourceChecked": {
-      "release": "v691",
+      "release": "v699",
       "route": "fix78-harden",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 58",
       "locator": "p. 884, Table 58-3",
@@ -128760,7 +128760,7 @@
     "content_changed": true,
     "explanationParts": [
       {
-        "text": "**The CAM-ICU adapts the four-feature CAM algorithm with nonverbal tasks so that intubated patients who cannot speak can be assessed.** The UB-CAM, Delirium Triage Screen, and 4AT all depend on spoken answers.\n"
+        "text": "**The CAM has been adapted for specific settings, including the intensive care unit (CAM-ICU), nursing homes (NH-CAM), and emergency departments (CAM-ED and B-CAM); an intubated patient who cannot speak is assessed with the CAM-ICU.**\n"
       },
       {
         "options": [
@@ -128783,7 +128783,7 @@
         ]
       },
       {
-        "text": "\nTrap: The Ultra-Brief CAM tempts because it is the quickest ward screen, but its UB-2 step needs spoken answers, which a ventilated patient cannot give.\n\nReference · Hazzard 8e, p. 884, Table 58-3."
+        "text": "\nTrap: Accepting the 4AT score of 8 tempts because 4 or more suggests delirium, but its spoken items cannot be tested through a tube; the CAM-ICU is built for ventilated patients.\n\nReference · Hazzard 8e, p. 884, Table 58-3."
       }
     ],
     "optionRationales": [
@@ -128791,28 +128791,28 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". The Ultra-Brief CAM, opening with the day of the week and months backward.** Its first step, the UB-2, asks him to say the day of the week and recite the months backward from December, which an intubated patient cannot do."
+          "body": ". Accept the 4AT score of 8 and start the delirium work-up.** Spoken items cannot be tested through an endotracheal tube, so this 4AT total says little."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". The CAM-ICU, which applies the CAM algorithm through nonverbal tasks.** It keeps the CAM features (acute onset and fluctuation, inattention, disorganized thinking, altered consciousness) but tests them with nonverbal tasks such as hand squeezes and yes-or-no nods."
+          "body": ". Assess him with the CAM-ICU, built for ventilated patients.** The CAM-ICU is the CAM adaptation for ventilated ICU patients."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". The Delirium Triage Screen, scoring attention by spelling LUNCH backward.** It was validated among emergency department patients and tests attention by spelling LUNCH backward aloud."
+          "body": ". Wait for extubation, as delirium cannot be rated before then.** Delirium is assessed during ventilation with the ICU adaptation."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". The 4AT, a 2-minute, 4-item test scored from 0 to 12 for general practice.** A 2-minute, 4-item instrument for general practice scored 0 to 12, with spoken items that a ventilated patient cannot answer."
+          "body": ". Use the UB-CAM, starting with the day of the week aloud.** The UB-CAM's spoken items need a patient who can talk."
         }
       ]
     ]
@@ -129559,20 +129559,20 @@
     "id": "mcq-5e435f15574910b998bfb83d",
     "sourceIndex": 1549,
     "kind": "practice",
-    "q": "An 84-year-old woman with stable dementia has been inattentive and muddled since yesterday, worse in the evening. She has no fever, head injury, or focal neurologic deficit. Her history from her daughter, vital signs, and a full examination have been done; blood count, chemistries, glucose, renal and liver tests, and urinalysis are normal, and the chest radiograph is clear. What is the next step in her routine evaluation?",
+    "q": "An 80-year-old man with alcohol-related cirrhosis has been drowsy and muddled since yesterday, with flapping of the outstretched hands. Blood count, electrolytes, glucose, renal tests, urinalysis, and chest radiograph are normal; he is afebrile, his drugs are unchanged, and the neurologic examination is nonfocal apart from the flapping. Which further test fits his presentation?",
     "o": [
-      "Thyroid function, vitamin B12, cortisol, and ammonia levels sent with the next bloods",
-      "Noncontrast head CT, as a new confusion in dementia may conceal a silent stroke",
-      "An EEG to look for nonconvulsive seizures before any cause is accepted",
-      "A full review of every medicine, including over-the-counter and as-needed ones"
+      "Head CT, as every new confusion needs brain imaging",
+      "Lumbar puncture, in case of meningitis without fever",
+      "Ammonia, chosen for his liver disease and asterixis",
+      "EEG first, as the flapping may be seizure activity"
     ],
-    "c": 3,
+    "c": 2,
     "accepted": [
-      3
+      2
     ],
     "t": "Hazzard",
-    "explanation": "**A complete medication review, including over-the-counter medications, is part of every delirium evaluation; with the history, examination, and focused tests it identifies most contributors.** Thyroid, B12, cortisol, toxicology, syphilis, and ammonia tests, and imaging or EEG, follow the specific presentation.\n\n**A. Thyroid function, vitamin B12, cortisol, and ammonia levels sent with the next bloods.** These are sent when the clinical picture points to them, not as routine first-line tests.\n**B. Noncontrast head CT, as a new confusion in dementia may conceal a silent stroke.** Brain imaging is reserved for new focal signs, head trauma, or delirium without another identifiable cause, and the drug review has not yet been done.\n**C. An EEG to look for nonconvulsive seizures before any cause is accepted.** EEG is mainly used to detect subclinical seizures or to separate delirium from nonorganic psychiatric illness, and its false-negative rate is 17%.\n**D. A full review of every medicine, including over-the-counter and as-needed ones.** Drugs contribute in 30% or more of cases and are the most common remediable cause, and over-the-counter sleep or cold remedies are easily missed.\n\nTrap: The thyroid, B12, cortisol, and ammonia panel tempts as being thorough, but these tests follow the specific presentation; the medicine review, including over-the-counter products, is the routine step still missing.\n\nReference · Hazzard 8e, pp. 882, 885.",
-    "ref": "Hazzard 8e, pp. 882, 885",
+    "explanation": "**Beyond the basic tests, levels such as thyroid function, vitamin B12, cortisol, drug levels, and ammonia are chosen by the clinical presentation; lumbar puncture is for febrile delirium with suspected meningitis or encephalitis, and imaging for focal signs, head trauma, or no other cause.**\n\n**A. Head CT, as every new confusion needs brain imaging.** Imaging is reserved for new focal signs, head trauma, or no other identifiable cause.\n**B. Lumbar puncture, in case of meningitis without fever.** It is indicated for febrile delirium with suspected meningitis or encephalitis.\n**C. Ammonia, chosen for his liver disease and asterixis.** His cirrhosis and asterixis make ammonia the test his presentation calls for.\n**D. EEG first, as the flapping may be seizure activity.** Asterixis is a known nonspecific finding in delirium, and EEG yield is low.\n\nTrap: A head CT, as every new confusion needs brain imaging, tempts because new confusion raises fear of a bleed, but imaging is for focal signs, head trauma, or no other cause; his liver disease points to ammonia.\n\nReference · Hazzard 8e, p. 885.",
+    "ref": "Hazzard 8e, p. 885",
     "images": [],
     "topic": 5,
     "law": false,
@@ -129580,10 +129580,10 @@
     "chapterTitle": "Delirium",
     "sourceType": "Hazzard practice",
     "sourceChecked": {
-      "release": "v691",
+      "release": "v699",
       "route": "fix78-harden",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 58",
-      "locator": "pp. 882, 885",
+      "locator": "p. 885",
       "outcome": "VERIFIED",
       "changedAt": "2026-12-13T12:00:00+02:00"
     },
@@ -129592,34 +129592,34 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Thyroid function, vitamin B12, cortisol, and ammonia levels sent with the next bloods.** These are sent when the clinical picture points to them, not as routine first-line tests."
+          "body": ". Head CT, as every new confusion needs brain imaging.** Imaging is reserved for new focal signs, head trauma, or no other identifiable cause."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Noncontrast head CT, as a new confusion in dementia may conceal a silent stroke.** Brain imaging is reserved for new focal signs, head trauma, or delirium without another identifiable cause, and the drug review has not yet been done."
+          "body": ". Lumbar puncture, in case of meningitis without fever.** It is indicated for febrile delirium with suspected meningitis or encephalitis."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". An EEG to look for nonconvulsive seizures before any cause is accepted.** EEG is mainly used to detect subclinical seizures or to separate delirium from nonorganic psychiatric illness, and its false-negative rate is 17%."
+          "body": ". Ammonia, chosen for his liver disease and asterixis.** His cirrhosis and asterixis make ammonia the test his presentation calls for."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". A full review of every medicine, including over-the-counter and as-needed ones.** Drugs contribute in 30% or more of cases and are the most common remediable cause, and over-the-counter sleep or cold remedies are easily missed."
+          "body": ". EEG first, as the flapping may be seizure activity.** Asterixis is a known nonspecific finding in delirium, and EEG yield is low."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**A complete medication review, including over-the-counter medications, is part of every delirium evaluation; with the history, examination, and focused tests it identifies most contributors.** Thyroid, B12, cortisol, toxicology, syphilis, and ammonia tests, and imaging or EEG, follow the specific presentation.\n"
+        "text": "**Beyond the basic tests, levels such as thyroid function, vitamin B12, cortisol, drug levels, and ammonia are chosen by the clinical presentation; lumbar puncture is for febrile delirium with suspected meningitis or encephalitis, and imaging for focal signs, head trauma, or no other cause.**\n"
       },
       {
         "options": [
@@ -129642,7 +129642,7 @@
         ]
       },
       {
-        "text": "\nTrap: The thyroid, B12, cortisol, and ammonia panel tempts as being thorough, but these tests follow the specific presentation; the medicine review, including over-the-counter products, is the routine step still missing.\n\nReference · Hazzard 8e, pp. 882, 885."
+        "text": "\nTrap: A head CT, as every new confusion needs brain imaging, tempts because new confusion raises fear of a bleed, but imaging is for focal signs, head trauma, or no other cause; his liver disease points to ammonia.\n\nReference · Hazzard 8e, p. 885."
       }
     ],
     "content_changed": true
@@ -130116,20 +130116,20 @@
     "id": "mcq-1a5d9fad15c87c0f2916d2b8",
     "sourceIndex": 1555,
     "kind": "practice",
-    "q": "An 82-year-old man with vascular dementia is in hospital with acute decompensated heart failure. At home he is usually oriented to person, dresses with prompting, and chats with his family. On day 2 he spent the night trying to leave to catch a bus to work; this morning he is drowsy, dozes off between questions, fails to recognize his daughter, and cannot repeat four digits. He says he feels fine and is not sad. Which interpretation best fits his presentation?",
+    "q": "An 82-year-old man with vascular dementia had delirium on days 2 to 4 of a heart-failure admission. On day 6 he no longer meets the full CAM algorithm: he is alert and his thinking is organized, but he still loses track reciting the months backward and is worse in the evenings. The team plans to stop the delirium measures and discharge him to a care home tomorrow. What should guide the plan?",
     "o": [
-      "Stepwise progression of his vascular dementia",
-      "Delirium superimposed on his vascular dementia",
-      "An acute psychotic disorder with nocturnal agitation",
-      "Major depression with insomnia and poor concentration"
+      "Delirium has resolved, as the CAM algorithm is no longer met",
+      "Restart haloperidol to finish treating the remaining symptoms",
+      "His inattention is baseline dementia and needs no further action",
+      "Partial delirium persists and harms outcomes; continue care"
     ],
-    "c": 1,
+    "c": 3,
     "accepted": [
-      1
+      3
     ],
     "t": "Hazzard",
-    "explanation": "**Dementia is the leading risk factor for delirium; an acute change in attention and level of consciousness during an illness is delirium superimposed on dementia.** In dementia, attention and consciousness stay normal until end-stage disease.\n\n**A. Stepwise progression of his vascular dementia.** Dementia keeps attention and alertness normal until end-stage disease; a change over a day with drowsiness is not progression.\n**B. Delirium superimposed on his vascular dementia.** Acute onset during heart failure, inattention (failing to repeat five digits forward marks it, and he cannot repeat four), and an altered level of consciousness define delirium superimposed on dementia.\n**C. An acute psychotic disorder with nocturnal agitation.** Acute psychosis comes with a normal level of consciousness and usually auditory hallucinations; his drowsiness does not fit.\n**D. Major depression with insomnia and poor concentration.** Depression keeps consciousness normal and orientation usually intact, and he denies low mood.\n\nTrap: Stepwise progression of vascular dementia tempts because vascular dementia can worsen abruptly, but dementia leaves attention and alertness normal until end-stage disease; drowsiness and failed digit span mark delirium.\n\nReference · Hazzard 8e, pp. 883, 885–886, Table 58-4.",
-    "ref": "Hazzard 8e, pp. 883, 885–886, Table 58-4",
+    "explanation": "**Partial or subsyndromal delirium, with some features persisting during resolution, is common in older patients and adversely influences long-term outcomes; delirium, once thought transient, often persists, so preventive measures and follow-up continue through the transition.**\n\n**A. Delirium has resolved, as the CAM algorithm is no longer met.** Failing to meet the full algorithm does not mean recovery; partial forms persist.\n**B. Restart haloperidol to finish treating the remaining symptoms.** Antipsychotics are kept for dangerous agitation, not residual inattention.\n**C. His inattention is baseline dementia and needs no further action.** New inattention with evening worsening after delirium is not his baseline.\n**D. Partial delirium persists and harms outcomes; continue care.** Persisting inattention during resolution is partial delirium, which worsens outcomes.\n\nTrap: Delirium has resolved, as the CAM algorithm is no longer met, tempts because the algorithm is negative, but partial delirium persists during resolution and still harms outcomes.\n\nReference · Hazzard 8e, p. 883.",
+    "ref": "Hazzard 8e, p. 883",
     "images": [],
     "topic": 5,
     "law": false,
@@ -130137,10 +130137,10 @@
     "chapterTitle": "Delirium",
     "sourceType": "Hazzard practice",
     "sourceChecked": {
-      "release": "v691",
+      "release": "v699",
       "route": "fix78-harden",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 58",
-      "locator": "pp. 883, 885–886, Table 58-4",
+      "locator": "p. 883",
       "outcome": "VERIFIED",
       "changedAt": "2026-12-13T12:00:00+02:00"
     },
@@ -130149,34 +130149,34 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Stepwise progression of his vascular dementia.** Dementia keeps attention and alertness normal until end-stage disease; a change over a day with drowsiness is not progression."
+          "body": ". Delirium has resolved, as the CAM algorithm is no longer met.** Failing to meet the full algorithm does not mean recovery; partial forms persist."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Delirium superimposed on his vascular dementia.** Acute onset during heart failure, inattention (failing to repeat five digits forward marks it, and he cannot repeat four), and an altered level of consciousness define delirium superimposed on dementia."
+          "body": ". Restart haloperidol to finish treating the remaining symptoms.** Antipsychotics are kept for dangerous agitation, not residual inattention."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". An acute psychotic disorder with nocturnal agitation.** Acute psychosis comes with a normal level of consciousness and usually auditory hallucinations; his drowsiness does not fit."
+          "body": ". His inattention is baseline dementia and needs no further action.** New inattention with evening worsening after delirium is not his baseline."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Major depression with insomnia and poor concentration.** Depression keeps consciousness normal and orientation usually intact, and he denies low mood."
+          "body": ". Partial delirium persists and harms outcomes; continue care.** Persisting inattention during resolution is partial delirium, which worsens outcomes."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Dementia is the leading risk factor for delirium; an acute change in attention and level of consciousness during an illness is delirium superimposed on dementia.** In dementia, attention and consciousness stay normal until end-stage disease.\n"
+        "text": "**Partial or subsyndromal delirium, with some features persisting during resolution, is common in older patients and adversely influences long-term outcomes; delirium, once thought transient, often persists, so preventive measures and follow-up continue through the transition.**\n"
       },
       {
         "options": [
@@ -130199,7 +130199,7 @@
         ]
       },
       {
-        "text": "\nTrap: Stepwise progression of vascular dementia tempts because vascular dementia can worsen abruptly, but dementia leaves attention and alertness normal until end-stage disease; drowsiness and failed digit span mark delirium.\n\nReference · Hazzard 8e, pp. 883, 885–886, Table 58-4."
+        "text": "\nTrap: Delirium has resolved, as the CAM algorithm is no longer met, tempts because the algorithm is negative, but partial delirium persists during resolution and still harms outcomes.\n\nReference · Hazzard 8e, p. 883."
       }
     ],
     "content_changed": true
@@ -134276,20 +134276,20 @@
     "id": "mcq-8a96f6dc4fc2a4b4a03b9cba",
     "sourceIndex": 1600,
     "kind": "practice",
-    "q": "An 85-year-old man was admitted after a fall at home and developed delirium on day 2. A urinary infection and dehydration have been treated, and he is now restless at times but settles with reorientation; he is not harming himself or interfering with care. He walked with a stick before admission. The night nurse is worried he will fall again. Which plan is best?",
+    "q": "An 85-year-old man was admitted after a fall at home and developed delirium on day 2. A urinary infection and dehydration have been treated, and he is now restless at times but settles with reorientation; he is not harming himself or interfering with care. He walked with a stick before admission. The night nurse is worried he will fall again. Which plan matches the tested intervention for his risk?",
     "o": [
-      "Bed rest with both bedrails raised until the delirium has cleared",
-      "A lap belt in the chair during his restless spells to prevent falls",
-      "Walking with physiotherapy daily, with repeated orienting cues",
-      "Haloperidol 0.25 mg at night to prevent restless spells"
+      "Walking or bedside exercises daily, with tethers kept minimal",
+      "Bed rest with a bed alarm until the delirium clears",
+      "Bedrails up and a lap belt in the chair during restless spells",
+      "Haloperidol 0.25 mg at night to prevent restless wandering"
     ],
-    "c": 2,
+    "c": 0,
     "accepted": [
-      2
+      0
     ],
     "t": "Hazzard",
-    "explanation": "**Early mobilization and repeated reorientation are tested delirium interventions, while immobility and restraints worsen delirium.** Restraints increase agitation, injury, and delirium; drugs are kept for agitation that endangers the patient or needed care.\n\n**A. Bed rest with both bedrails raised until the delirium has cleared.** Decreased mobility is strongly associated with delirium and functional decline, and bed rest takes away his walking.\n**B. A lap belt in the chair during his restless spells to prevent falls.** A lap belt is a physical restraint; restraints lead to decreased mobility, increased agitation, and a greater risk of injury.\n**C. Walking with physiotherapy daily, with repeated orienting cues.** Early mobilization with ambulation or bedside exercises and orienting communication address the immobility and confusion that sustain delirium.\n**D. Haloperidol 0.25 mg at night to prevent restless spells.** He settles with reorientation and endangers no one, so there is no indication, and antipsychotics may prolong delirium.\n\nTrap: The lap belt in the chair tempts because a second fall is the nurse's worry, but restraints lead to decreased mobility, increased agitation, greater injury risk, and worsening delirium.\n\nReference · Hazzard 8e, pp. 882, 888–889, Table 58-5.",
-    "ref": "Hazzard 8e, pp. 882, 888–889, Table 58-5",
+    "explanation": "**For immobilization, the tested protocol is early mobilization, such as walking or bedside exercises, with immobilizing equipment like restraints and bladder catheters kept to a minimum; decreased mobility is strongly linked to delirium and functional decline.**\n\n**A. Walking or bedside exercises daily, with tethers kept minimal.** Walking or bedside exercises with tethers minimized is the protocol for immobilization.\n**B. Bed rest with a bed alarm until the delirium clears.** Immobility worsens delirium and function; early mobilization is the tested intervention.\n**C. Bedrails up and a lap belt in the chair during restless spells.** Restraints are a precipitating factor and immobilize him.\n**D. Haloperidol 0.25 mg at night to prevent restless wandering.** He settles with reorientation and is not dangerous; antipsychotics are not for prevention.\n\nTrap: Bedrails up and a lap belt during restless spells tempt because they seem to prevent falls, but restraints precipitate delirium and immobilize him; early mobilization is the tested measure.\n\nReference · Hazzard 8e, pp. 882, 888, Table 58-5.",
+    "ref": "Hazzard 8e, pp. 882, 888, Table 58-5",
     "images": [],
     "topic": 5,
     "law": false,
@@ -134297,10 +134297,10 @@
     "chapterTitle": "Delirium",
     "sourceType": "Hazzard practice",
     "sourceChecked": {
-      "release": "v691",
+      "release": "v699",
       "route": "fix78-harden",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 58",
-      "locator": "pp. 882, 888–889, Table 58-5",
+      "locator": "pp. 882, 888, Table 58-5",
       "outcome": "VERIFIED",
       "changedAt": "2026-12-13T12:00:00+02:00"
     },
@@ -134309,34 +134309,34 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Bed rest with both bedrails raised until the delirium has cleared.** Decreased mobility is strongly associated with delirium and functional decline, and bed rest takes away his walking."
+          "body": ". Walking or bedside exercises daily, with tethers kept minimal.** Walking or bedside exercises with tethers minimized is the protocol for immobilization."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". A lap belt in the chair during his restless spells to prevent falls.** A lap belt is a physical restraint; restraints lead to decreased mobility, increased agitation, and a greater risk of injury."
+          "body": ". Bed rest with a bed alarm until the delirium clears.** Immobility worsens delirium and function; early mobilization is the tested intervention."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Walking with physiotherapy daily, with repeated orienting cues.** Early mobilization with ambulation or bedside exercises and orienting communication address the immobility and confusion that sustain delirium."
+          "body": ". Bedrails up and a lap belt in the chair during restless spells.** Restraints are a precipitating factor and immobilize him."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Haloperidol 0.25 mg at night to prevent restless spells.** He settles with reorientation and endangers no one, so there is no indication, and antipsychotics may prolong delirium."
+          "body": ". Haloperidol 0.25 mg at night to prevent restless wandering.** He settles with reorientation and is not dangerous; antipsychotics are not for prevention."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Early mobilization and repeated reorientation are tested delirium interventions, while immobility and restraints worsen delirium.** Restraints increase agitation, injury, and delirium; drugs are kept for agitation that endangers the patient or needed care.\n"
+        "text": "**For immobilization, the tested protocol is early mobilization, such as walking or bedside exercises, with immobilizing equipment like restraints and bladder catheters kept to a minimum; decreased mobility is strongly linked to delirium and functional decline.**\n"
       },
       {
         "options": [
@@ -134359,7 +134359,7 @@
         ]
       },
       {
-        "text": "\nTrap: The lap belt in the chair tempts because a second fall is the nurse's worry, but restraints lead to decreased mobility, increased agitation, greater injury risk, and worsening delirium.\n\nReference · Hazzard 8e, pp. 882, 888–889, Table 58-5."
+        "text": "\nTrap: Bedrails up and a lap belt during restless spells tempt because they seem to prevent falls, but restraints precipitate delirium and immobilize him; early mobilization is the tested measure.\n\nReference · Hazzard 8e, pp. 882, 888, Table 58-5."
       }
     ],
     "content_changed": true
@@ -140822,20 +140822,20 @@
     "id": "mcq-393f296fe6cc0969c6f03c73",
     "sourceIndex": 1671,
     "kind": "practice",
-    "q": "A 79-year-old woman is admitted for an elective colectomy. She has mild cognitive impairment, severe hearing loss (her hearing aid is broken), and poor oral intake before admission. The ward is drawing up a delirium-prevention plan for her. Which plan matches her risk factors to tested interventions?",
+    "q": "A 79-year-old woman is admitted for an elective colectomy. She has mild cognitive impairment, severe hearing loss (her hearing aid is broken), and poor oral intake before admission. The ward is drawing up a delirium-prevention plan for her. Which planned measure matches a tested intervention for her risk factors?",
     "o": [
-      "Hearing aid repair after discharge, fluids restricted after 18:00, and melatonin nightly",
-      "A bed near the nurses' station, bedrails raised, and as-needed zolpidem for night waking",
-      "An orientation board, her hearing aid repaired, early fluids, and night care timed for sleep",
-      "Daily cognitive tests, a urinary catheter to track intake and output, and bed rest after surgery"
+      "Plan IV fluids after her intake is charted for 48 hours",
+      "Repair her aid now and teach staff how to speak with her",
+      "Offer as-needed zolpidem so that night care can go on as usual",
+      "Defer the orientation board until any confusion first appears"
     ],
-    "c": 2,
+    "c": 1,
     "accepted": [
-      2
+      1
     ],
     "t": "Hazzard",
-    "explanation": "**Tested delirium prevention matches each risk factor to an intervention: orienting communication for cognitive impairment, repaired hearing aids for hearing loss, early volume repletion for dehydration, and night care scheduled to allow sleep.** In a controlled trial this approach cut delirium risk by 40%.\n\n**A. Hearing aid repair after discharge, fluids restricted after 18:00, and melatonin nightly.** Her hearing loss needs correcting during the admission, restricting fluids works against her poor intake, and melatonin trials have been mixed.\n**B. A bed near the nurses' station, bedrails raised, and as-needed zolpidem for night waking.** Raised bedrails immobilize, and as-needed sleep and psychoactive drugs are exactly what the protocol restricts.\n**C. An orientation board, her hearing aid repaired, early fluids, and night care timed for sleep.** Each risk factor gets its tested intervention: orientation board, repaired hearing aid, early volume repletion, and uninterrupted sleep.\n**D. Daily cognitive tests, a urinary catheter to track intake and output, and bed rest after surgery.** A bladder catheter and bed rest immobilize her; the protocol minimizes immobilizing equipment and promotes early mobilization.\n\nTrap: A bed near the nurses' station with raised bedrails tempts as safety, but bedrails immobilize, and the as-needed zolpidem it brings is a drug the prevention protocol restricts.\n\nReference · Hazzard 8e, pp. 886, 888–889, Table 58-5.",
-    "ref": "Hazzard 8e, pp. 886, 888–889, Table 58-5",
+    "explanation": "**The tested prevention protocol pairs each risk factor with an intervention: hearing impairment, amplifying devices and repaired hearing aids with staff instructed in communication; dehydration, early recognition and volume repletion; cognitive impairment, orienting communication; sleep, nonpharmacologic protocols and timed night care.**\n\n**A. Plan IV fluids after her intake is charted for 48 hours.** Dehydration calls for early recognition and repletion, not 48 hours of charting.\n**B. Repair her aid now and teach staff how to speak with her.** Repaired hearing aids and staff communication methods are the protocol for hearing impairment.\n**C. Offer as-needed zolpidem so that night care can go on as usual.** As-needed sleep drugs are restricted; night care is rescheduled to allow sleep.\n**D. Defer the orientation board until any confusion first appears.** Orienting communication is preventive, and prevention starts early in the admission.\n\nTrap: Deferring the orientation board until confusion appears tempts because she is not yet confused, but prevention starts early, before delirium develops.\n\nReference · Hazzard 8e, pp. 886–888, Table 58-5.",
+    "ref": "Hazzard 8e, pp. 886–888, Table 58-5",
     "images": [],
     "topic": 5,
     "law": false,
@@ -140843,17 +140843,17 @@
     "chapterTitle": "Delirium",
     "sourceType": "Hazzard practice",
     "sourceChecked": {
-      "release": "v691",
+      "release": "v699",
       "route": "fix78-harden",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 58",
-      "locator": "pp. 886, 888–889, Table 58-5",
+      "locator": "pp. 886–888, Table 58-5",
       "outcome": "VERIFIED",
       "changedAt": "2026-12-13T12:00:00+02:00"
     },
     "content_changed": true,
     "explanationParts": [
       {
-        "text": "**Tested delirium prevention matches each risk factor to an intervention: orienting communication for cognitive impairment, repaired hearing aids for hearing loss, early volume repletion for dehydration, and night care scheduled to allow sleep.** In a controlled trial this approach cut delirium risk by 40%.\n"
+        "text": "**The tested prevention protocol pairs each risk factor with an intervention: hearing impairment, amplifying devices and repaired hearing aids with staff instructed in communication; dehydration, early recognition and volume repletion; cognitive impairment, orienting communication; sleep, nonpharmacologic protocols and timed night care.**\n"
       },
       {
         "options": [
@@ -140876,7 +140876,7 @@
         ]
       },
       {
-        "text": "\nTrap: A bed near the nurses' station with raised bedrails tempts as safety, but bedrails immobilize, and the as-needed zolpidem it brings is a drug the prevention protocol restricts.\n\nReference · Hazzard 8e, pp. 886, 888–889, Table 58-5."
+        "text": "\nTrap: Deferring the orientation board until confusion appears tempts because she is not yet confused, but prevention starts early, before delirium develops.\n\nReference · Hazzard 8e, pp. 886–888, Table 58-5."
       }
     ],
     "optionRationales": [
@@ -140884,28 +140884,28 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Hearing aid repair after discharge, fluids restricted after 18:00, and melatonin nightly.** Her hearing loss needs correcting during the admission, restricting fluids works against her poor intake, and melatonin trials have been mixed."
+          "body": ". Plan IV fluids after her intake is charted for 48 hours.** Dehydration calls for early recognition and repletion, not 48 hours of charting."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". A bed near the nurses' station, bedrails raised, and as-needed zolpidem for night waking.** Raised bedrails immobilize, and as-needed sleep and psychoactive drugs are exactly what the protocol restricts."
+          "body": ". Repair her aid now and teach staff how to speak with her.** Repaired hearing aids and staff communication methods are the protocol for hearing impairment."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". An orientation board, her hearing aid repaired, early fluids, and night care timed for sleep.** Each risk factor gets its tested intervention: orientation board, repaired hearing aid, early volume repletion, and uninterrupted sleep."
+          "body": ". Offer as-needed zolpidem so that night care can go on as usual.** As-needed sleep drugs are restricted; night care is rescheduled to allow sleep."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Daily cognitive tests, a urinary catheter to track intake and output, and bed rest after surgery.** A bladder catheter and bed rest immobilize her; the protocol minimizes immobilizing equipment and promotes early mobilization."
+          "body": ". Defer the orientation board until any confusion first appears.** Orienting communication is preventive, and prevention starts early in the admission."
         }
       ]
     ]
@@ -152076,20 +152076,20 @@
     "id": "mcq-aaaff8a7e448bd8cbc4f3b98",
     "sourceIndex": 1793,
     "kind": "practice",
-    "q": "Four older patients on a surgical ward have delirium after their operations. Each has had causes sought and treated, with family at the bedside and reorientation. In which patient is a short trial of an antipsychotic indicated?",
+    "q": "An 83-year-old woman in the emergency department is drowsy, cannot recite the months backward, and has fluctuated since morning; a urinary infection is found. Her son, keen to take her home tonight, asks whether the confusion matters for her outlook. What does the evidence say?",
     "o": [
-      "A woman who calmly reports insects on the wall and is not distressed",
-      "A man with hypoactive delirium who eats little and sleeps most of the day",
-      "A man pulling at his central line and arterial line despite a sitter at hand",
-      "A woman who calls out at night but settles when her daughter talks to her"
+      "It doubles her risk at 6 months, less than in the ICU",
+      "It adds no risk once the infection has been treated",
+      "It carries about a sevenfold risk of death at 6 months",
+      "It raises in-hospital death fourfold but not later risk"
     ],
     "c": 2,
     "accepted": [
       2
     ],
     "t": "Hazzard",
-    "explanation": "**Antipsychotics are reserved for delirium whose symptoms would interrupt needed therapy, such as mechanical ventilation or central lines, or would endanger the patient or others.** Calm hallucinations, hypoactive delirium, and agitation that settles with nondrug care do not qualify.\n\n**A. A woman who calmly reports insects on the wall and is not distressed.** Perceptual disturbance without distress or danger is managed without drugs.\n**B. A man with hypoactive delirium who eats little and sleeps most of the day.** Drowsy, withdrawn delirium needs its causes treated and nutrition supported; a sedating drug would deepen it.\n**C. A man pulling at his central line and arterial line despite a sitter at hand.** Agitation that interrupts needed therapy despite a sitter meets the indication, with an awake but manageable patient as the end point.\n**D. A woman who calls out at night but settles when her daughter talks to her.** Agitation that settles with a familiar voice is managed by family presence, the nonpharmacologic mainstay.\n\nTrap: Hypoactive delirium with poor intake tempts because it carries a poorer prognosis and seems to call for treatment, but a sedating antipsychotic deepens it; the indication is danger to the patient or to needed therapy.\n\nReference · Hazzard 8e, pp. 883, 888–889.",
-    "ref": "Hazzard 8e, pp. 883, 888–889",
+    "explanation": "**Delirium in the emergency department is associated with a sevenfold increased risk of death at 6 months; in the ICU it carries a fourfold in-hospital and sixfold 6-month mortality risk, and clinicians miss up to 70% to 85% of cases.**\n\n**A. It doubles her risk at 6 months, less than in the ICU.** The emergency department figure is sevenfold, above even the sixfold 6-month risk in the ICU.\n**B. It adds no risk once the infection has been treated.** Delirium is a marker of poor prognosis in its own right, not only of the infection.\n**C. It carries about a sevenfold risk of death at 6 months.** Emergency department delirium carries about a sevenfold 6-month mortality risk.\n**D. It raises in-hospital death fourfold but not later risk.** That figure is the ICU in-hospital risk; emergency department delirium raises 6-month mortality.\n\nTrap: Fourfold in-hospital death without later risk tempts because fourfold is a quoted delirium figure, but that is the ICU in-hospital risk; emergency department delirium carries a sevenfold 6-month risk.\n\nReference · Hazzard 8e, p. 880.",
+    "ref": "Hazzard 8e, p. 880",
     "images": [],
     "topic": 5,
     "law": false,
@@ -152097,10 +152097,10 @@
     "chapterTitle": "Delirium",
     "sourceType": "Hazzard practice",
     "sourceChecked": {
-      "release": "v691",
+      "release": "v699",
       "route": "fix78-harden",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 58",
-      "locator": "pp. 883, 888–889",
+      "locator": "p. 880",
       "outcome": "VERIFIED",
       "changedAt": "2026-12-13T12:00:00+02:00"
     },
@@ -152109,34 +152109,34 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". A woman who calmly reports insects on the wall and is not distressed.** Perceptual disturbance without distress or danger is managed without drugs."
+          "body": ". It doubles her risk at 6 months, less than in the ICU.** The emergency department figure is sevenfold, above even the sixfold 6-month risk in the ICU."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". A man with hypoactive delirium who eats little and sleeps most of the day.** Drowsy, withdrawn delirium needs its causes treated and nutrition supported; a sedating drug would deepen it."
+          "body": ". It adds no risk once the infection has been treated.** Delirium is a marker of poor prognosis in its own right, not only of the infection."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". A man pulling at his central line and arterial line despite a sitter at hand.** Agitation that interrupts needed therapy despite a sitter meets the indication, with an awake but manageable patient as the end point."
+          "body": ". It carries about a sevenfold risk of death at 6 months.** Emergency department delirium carries about a sevenfold 6-month mortality risk."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". A woman who calls out at night but settles when her daughter talks to her.** Agitation that settles with a familiar voice is managed by family presence, the nonpharmacologic mainstay."
+          "body": ". It raises in-hospital death fourfold but not later risk.** That figure is the ICU in-hospital risk; emergency department delirium raises 6-month mortality."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Antipsychotics are reserved for delirium whose symptoms would interrupt needed therapy, such as mechanical ventilation or central lines, or would endanger the patient or others.** Calm hallucinations, hypoactive delirium, and agitation that settles with nondrug care do not qualify.\n"
+        "text": "**Delirium in the emergency department is associated with a sevenfold increased risk of death at 6 months; in the ICU it carries a fourfold in-hospital and sixfold 6-month mortality risk, and clinicians miss up to 70% to 85% of cases.**\n"
       },
       {
         "options": [
@@ -152159,7 +152159,7 @@
         ]
       },
       {
-        "text": "\nTrap: Hypoactive delirium with poor intake tempts because it carries a poorer prognosis and seems to call for treatment, but a sedating antipsychotic deepens it; the indication is danger to the patient or to needed therapy.\n\nReference · Hazzard 8e, pp. 883, 888–889."
+        "text": "\nTrap: Fourfold in-hospital death without later risk tempts because fourfold is a quoted delirium figure, but that is the ICU in-hospital risk; emergency department delirium carries a sevenfold 6-month risk.\n\nReference · Hazzard 8e, p. 880."
       }
     ],
     "content_changed": true
@@ -245016,20 +245016,20 @@
     "id": "mcq-14048e7f3bac621d08d5fd03",
     "sourceIndex": 4647,
     "kind": "practice",
-    "q": "An 80-year-old woman admitted with pneumonia was chatting normally yesterday. Today her nurse finds her drowsy, dozing off mid-sentence, then briefly alert again. She stops at September when reciting the months backward. Her answers, when she gives them, are coherent and logical, and she knows she is in hospital. Does she meet the CAM algorithm for delirium?",
+    "q": "An 84-year-old man at home recovering from pneumonia seems \"off\" to his daughter. The visiting nurse cannot come today, so the daughter completes a family-informed delirium questionnaire by phone, and the result is negative. She asks whether she can stop worrying. What is accurate?",
     "o": [
-      "No, because her thinking stays organized, and disorganized thinking is required",
-      "Yes, through acute fluctuating onset, inattention, and altered consciousness",
-      "No, because she is oriented to place, and disorientation is a required feature",
-      "Yes, through acute fluctuating onset and inattention alone, without a third"
+      "Yes; a negative result excludes delirium at home",
+      "Not yet; an EEG is needed to exclude delirium",
+      "Yes, if he also sleeps normally tonight at home",
+      "Not yet; such tools miss up to a third of cases"
     ],
-    "c": 1,
+    "c": 3,
     "accepted": [
-      1
+      3
     ],
     "t": "Hazzard",
-    "explanation": "**The CAM algorithm requires acute onset with a fluctuating course and inattention, plus either disorganized thinking or an altered level of consciousness.** It has a sensitivity of 94% to 100% and a specificity of 90% to 95%.\n\n**A. No, because her thinking stays organized, and disorganized thinking is required.** Disorganized thinking is one of two alternatives; an altered level of consciousness satisfies the fourth feature instead.\n**B. Yes, through acute fluctuating onset, inattention, and altered consciousness.** She has an acute fluctuating change, fails the months backward, and dozes mid-sentence, so all required features are present.\n**C. No, because she is oriented to place, and disorientation is a required feature.** Disorientation is an associated feature, not part of the algorithm.\n**D. Yes, through acute fluctuating onset and inattention alone, without a third.** The algorithm needs a third feature, disorganized thinking or altered consciousness, beyond the first two.\n\nTrap: Requiring disorganized thinking tempts because her coherent answers seem reassuring, but the algorithm accepts either disorganized thinking or an altered level of consciousness, and her dozing supplies the latter.\n\nReference · Hazzard 8e, pp. 880, 883.",
-    "ref": "Hazzard 8e, pp. 880, 883",
+    "explanation": "**Family-informed delirium tools, completed by clinicians or families, have sensitivities of 67% to 90% and specificities of 56% to 90%; a negative result can miss up to a third of cases, so a clinician's assessment follows when concern persists.**\n\n**A. Yes; a negative result excludes delirium at home.** With sensitivity as low as 67%, a negative result can miss up to a third of cases.\n**B. Not yet; an EEG is needed to exclude delirium.** Delirium is diagnosed clinically; EEG is for selected cases.\n**C. Yes, if he also sleeps normally tonight at home.** A good night does not exclude a fluctuating disorder.\n**D. Not yet; such tools miss up to a third of cases.** Sensitivity of 67% to 90% means a negative tool does not exclude delirium.\n\nTrap: Accepting that a negative result excludes delirium at home tempts because the family knows him best, but these tools have sensitivities as low as 67%.\n\nReference · Hazzard 8e, p. 884.",
+    "ref": "Hazzard 8e, p. 884",
     "images": [],
     "topic": 5,
     "law": false,
@@ -245039,10 +245039,10 @@
     "source": "drill",
     "drillNumber": 4,
     "sourceChecked": {
-      "release": "v691",
+      "release": "v699",
       "route": "fix78-harden",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 58",
-      "locator": "pp. 880, 883",
+      "locator": "p. 884",
       "outcome": "VERIFIED",
       "changedAt": "2026-12-13T12:00:00+02:00"
     },
@@ -245051,34 +245051,34 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". No, because her thinking stays organized, and disorganized thinking is required.** Disorganized thinking is one of two alternatives; an altered level of consciousness satisfies the fourth feature instead."
+          "body": ". Yes; a negative result excludes delirium at home.** With sensitivity as low as 67%, a negative result can miss up to a third of cases."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Yes, through acute fluctuating onset, inattention, and altered consciousness.** She has an acute fluctuating change, fails the months backward, and dozes mid-sentence, so all required features are present."
+          "body": ". Not yet; an EEG is needed to exclude delirium.** Delirium is diagnosed clinically; EEG is for selected cases."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". No, because she is oriented to place, and disorientation is a required feature.** Disorientation is an associated feature, not part of the algorithm."
+          "body": ". Yes, if he also sleeps normally tonight at home.** A good night does not exclude a fluctuating disorder."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Yes, through acute fluctuating onset and inattention alone, without a third.** The algorithm needs a third feature, disorganized thinking or altered consciousness, beyond the first two."
+          "body": ". Not yet; such tools miss up to a third of cases.** Sensitivity of 67% to 90% means a negative tool does not exclude delirium."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**The CAM algorithm requires acute onset with a fluctuating course and inattention, plus either disorganized thinking or an altered level of consciousness.** It has a sensitivity of 94% to 100% and a specificity of 90% to 95%.\n"
+        "text": "**Family-informed delirium tools, completed by clinicians or families, have sensitivities of 67% to 90% and specificities of 56% to 90%; a negative result can miss up to a third of cases, so a clinician's assessment follows when concern persists.**\n"
       },
       {
         "options": [
@@ -245101,7 +245101,7 @@
         ]
       },
       {
-        "text": "\nTrap: Requiring disorganized thinking tempts because her coherent answers seem reassuring, but the algorithm accepts either disorganized thinking or an altered level of consciousness, and her dozing supplies the latter.\n\nReference · Hazzard 8e, pp. 880, 883."
+        "text": "\nTrap: Accepting that a negative result excludes delirium at home tempts because the family knows him best, but these tools have sensitivities as low as 67%.\n\nReference · Hazzard 8e, p. 884."
       }
     ],
     "content_changed": true
@@ -245298,20 +245298,20 @@
     "id": "mcq-b5c7f56bdf42643d32830b5d",
     "sourceIndex": 4650,
     "kind": "practice",
-    "q": "A family doctor visits an 83-year-old woman at home because her husband says she has been muddled for 2 days. The doctor completes the 4AT, a 2-minute, 4-item tool scored from 0 to 12, and her total is 4. Her temperature is 37.8°C. How should the score be read and acted on?",
+    "q": "An 83-year-old woman with postoperative delirium has been CAM-positive every day for 4 days. Her family asks whether she is getting better, and the team wants a measure that tracks change and predicts how she will do. What should they use?",
     "o": [
-      "Below the delirium range, which starts at 6; review her at the next visit",
-      "In the range suggesting possible delirium; assess her for causes today",
-      "A sign of cognitive impairment, as delirium needs a total of 8 or more",
-      "Not interpretable until a Delirium Triage Screen has been done first"
+      "The CAM-S, which rates severity and forecasts outcomes",
+      "The CAM short form, rescored each day as positive or negative",
+      "The 4AT daily, as scores above 4 grade the severity",
+      "The UB-2 screener twice daily, counting the errors made"
     ],
-    "c": 1,
+    "c": 0,
     "accepted": [
-      1
+      0
     ],
     "t": "Hazzard",
-    "explanation": "**On the 4AT, a total of 4 or more of 12 suggests possible delirium.** A positive screen is followed by a full assessment, and the search for causes starts at once because delirium often heralds serious illness.\n\n**A. Below the delirium range, which starts at 6; review her at the next visit.** The 4AT cut-off for possible delirium is 4, not 6.\n**B. In the range suggesting possible delirium; assess her for causes today.** Her total of 4 reaches the cut-off, and with a 2-day change and a temperature of 37.8°C the search for causes starts today.\n**C. A sign of cognitive impairment, as delirium needs a total of 8 or more.** A score of 4 or more already suggests possible delirium; no higher cut-off is used.\n**D. Not interpretable until a Delirium Triage Screen has been done first.** The Delirium Triage Screen is an emergency department tool paired with the bCAM, not a prerequisite for the 4AT.\n\nTrap: Treating a total of 4 as below a delirium range starting at 6 tempts because 4 is a third of the maximum, but 4 or more is the 4AT cut-off for possible delirium.\n\nReference · Hazzard 8e, pp. 884–885, Table 58-3.",
-    "ref": "Hazzard 8e, pp. 884–885, Table 58-3",
+    "explanation": "**The CAM-S, derived from the CAM, rates delirium severity and has shown predictive validity for clinical outcomes; the CAM algorithm gives a positive or negative diagnosis, and screening tools such as the 4AT and UB-2 detect rather than grade delirium.**\n\n**A. The CAM-S, which rates severity and forecasts outcomes.** The CAM-S rates severity and predicts outcomes.\n**B. The CAM short form, rescored each day as positive or negative.** The CAM algorithm gives a yes-or-no diagnosis, which cannot show improvement while it stays positive.\n**C. The 4AT daily, as scores above 4 grade the severity.** The 4AT is a screening tool; a score of 4 or more suggests possible delirium but does not grade it.\n**D. The UB-2 screener twice daily, counting the errors made.** The UB-2 is a 2-item screen that triggers a fuller assessment.\n\nTrap: Rescoring the CAM short form each day tempts because it is the standard instrument, but it gives only positive or negative; the CAM-S grades severity.\n\nReference · Hazzard 8e, p. 884, Table 58-3.",
+    "ref": "Hazzard 8e, p. 884, Table 58-3",
     "images": [],
     "topic": 5,
     "law": false,
@@ -245325,34 +245325,34 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Below the delirium range, which starts at 6; review her at the next visit.** The 4AT cut-off for possible delirium is 4, not 6."
+          "body": ". The CAM-S, which rates severity and forecasts outcomes.** The CAM-S rates severity and predicts outcomes."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". In the range suggesting possible delirium; assess her for causes today.** Her total of 4 reaches the cut-off, and with a 2-day change and a temperature of 37.8°C the search for causes starts today."
+          "body": ". The CAM short form, rescored each day as positive or negative.** The CAM algorithm gives a yes-or-no diagnosis, which cannot show improvement while it stays positive."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". A sign of cognitive impairment, as delirium needs a total of 8 or more.** A score of 4 or more already suggests possible delirium; no higher cut-off is used."
+          "body": ". The 4AT daily, as scores above 4 grade the severity.** The 4AT is a screening tool; a score of 4 or more suggests possible delirium but does not grade it."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Not interpretable until a Delirium Triage Screen has been done first.** The Delirium Triage Screen is an emergency department tool paired with the bCAM, not a prerequisite for the 4AT."
+          "body": ". The UB-2 screener twice daily, counting the errors made.** The UB-2 is a 2-item screen that triggers a fuller assessment."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**On the 4AT, a total of 4 or more of 12 suggests possible delirium.** A positive screen is followed by a full assessment, and the search for causes starts at once because delirium often heralds serious illness.\n"
+        "text": "**The CAM-S, derived from the CAM, rates delirium severity and has shown predictive validity for clinical outcomes; the CAM algorithm gives a positive or negative diagnosis, and screening tools such as the 4AT and UB-2 detect rather than grade delirium.**\n"
       },
       {
         "options": [
@@ -245375,14 +245375,14 @@
         ]
       },
       {
-        "text": "\nTrap: Treating a total of 4 as below a delirium range starting at 6 tempts because 4 is a third of the maximum, but 4 or more is the 4AT cut-off for possible delirium.\n\nReference · Hazzard 8e, pp. 884–885, Table 58-3."
+        "text": "\nTrap: Rescoring the CAM short form each day tempts because it is the standard instrument, but it gives only positive or negative; the CAM-S grades severity.\n\nReference · Hazzard 8e, p. 884, Table 58-3."
       }
     ],
     "sourceChecked": {
-      "release": "v691",
+      "release": "v699",
       "route": "fix78-harden",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 58",
-      "locator": "pp. 884–885, Table 58-3",
+      "locator": "p. 884, Table 58-3",
       "outcome": "VERIFIED",
       "changedAt": "2026-12-13T12:00:00+02:00"
     },
@@ -245392,19 +245392,19 @@
     "id": "mcq-794282c10b77e5fd9c7d1b79",
     "sourceIndex": 4651,
     "kind": "practice",
-    "q": "Four older inpatients have delirium, and each has had a history, examination, medication review, and basic blood tests. In which patient is brain imaging indicated?",
+    "q": "A hospital's delirium order set sends every confused older patient for head CT, EEG, and lumbar puncture on admission. Auditing the set, which statement about these tests is accurate?",
     "o": [
-      "A man with fever, a productive cough, and crackles at the right lung base",
-      "A woman with brief staring spells and lip smacking, and no other deficit",
-      "A man with new weakness of the left hand and a drift of the left arm",
-      "A woman with dry mouth and urinary retention since oxybutynin 3 days ago"
+      "They find a cause in about half of cases and belong in every work-up",
+      "They suit under 5% to 10% of cases, each for specific features",
+      "CT is routine, while EEG and lumbar puncture are kept for fever",
+      "They are needed before delirium can be diagnosed at the bedside"
     ],
-    "c": 2,
+    "c": 1,
     "accepted": [
-      2
+      1
     ],
     "t": "Hazzard",
-    "explanation": "**Brain imaging in delirium is reserved for new focal neurologic signs, a history or signs of head trauma, or delirium without another identifiable cause.** New focal deficits raise suspicion of a stroke or subdural hematoma; tremor and asterixis are nonspecific.\n\n**A. A man with fever, a productive cough, and crackles at the right lung base.** Fever, cough, and focal crackles identify a cause, pneumonia, which is treated without imaging.\n**B. A woman with brief staring spells and lip smacking, and no other deficit.** A suspected subclinical seizure disorder is the main use of EEG, not brain imaging.\n**C. A man with new weakness of the left hand and a drift of the left arm.** A new hand weakness with arm drift is a focal sign that raises suspicion of stroke or subdural hematoma and warrants imaging.\n**D. A woman with dry mouth and urinary retention since oxybutynin 3 days ago.** Dry mouth and retention after oxybutynin point to an anticholinergic drug cause; stopping it comes first.\n\nTrap: The staring spells tempt because seizures are a brain cause, but a suspected subclinical seizure disorder is the main indication for EEG, not imaging.\n\nReference · Hazzard 8e, p. 885.",
+    "explanation": "**Lumbar puncture, brain imaging, and EEG have a low yield in delirium and are probably indicated in fewer than 5% to 10% of cases: lumbar puncture for fever with suspected meningitis, imaging for focal signs, head trauma, or no other cause.**\n\n**A. They find a cause in about half of cases and belong in every work-up.** Their overall diagnostic yield is low, not about half.\n**B. They suit under 5% to 10% of cases, each for specific features.** Each test is kept for its specific indication.\n**C. CT is routine, while EEG and lumbar puncture are kept for fever.** Imaging is not routine; it is reserved for focal signs, head trauma, or no other cause.\n**D. They are needed before delirium can be diagnosed at the bedside.** Delirium is a clinical diagnosis, made with tools such as the CAM.\n\nTrap: Routine CT with EEG and lumbar puncture kept for fever tempts because CT seems a safe default, but imaging too is reserved for focal signs, head trauma, or no other identifiable cause.\n\nReference · Hazzard 8e, p. 885.",
     "ref": "Hazzard 8e, p. 885",
     "images": [],
     "topic": 5,
@@ -245415,7 +245415,7 @@
     "source": "drill",
     "drillNumber": 11,
     "sourceChecked": {
-      "release": "v691",
+      "release": "v699",
       "route": "fix78-harden",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 58",
       "locator": "p. 885",
@@ -245427,34 +245427,34 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". A man with fever, a productive cough, and crackles at the right lung base.** Fever, cough, and focal crackles identify a cause, pneumonia, which is treated without imaging."
+          "body": ". They find a cause in about half of cases and belong in every work-up.** Their overall diagnostic yield is low, not about half."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". A woman with brief staring spells and lip smacking, and no other deficit.** A suspected subclinical seizure disorder is the main use of EEG, not brain imaging."
+          "body": ". They suit under 5% to 10% of cases, each for specific features.** Each test is kept for its specific indication."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". A man with new weakness of the left hand and a drift of the left arm.** A new hand weakness with arm drift is a focal sign that raises suspicion of stroke or subdural hematoma and warrants imaging."
+          "body": ". CT is routine, while EEG and lumbar puncture are kept for fever.** Imaging is not routine; it is reserved for focal signs, head trauma, or no other cause."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". A woman with dry mouth and urinary retention since oxybutynin 3 days ago.** Dry mouth and retention after oxybutynin point to an anticholinergic drug cause; stopping it comes first."
+          "body": ". They are needed before delirium can be diagnosed at the bedside.** Delirium is a clinical diagnosis, made with tools such as the CAM."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Brain imaging in delirium is reserved for new focal neurologic signs, a history or signs of head trauma, or delirium without another identifiable cause.** New focal deficits raise suspicion of a stroke or subdural hematoma; tremor and asterixis are nonspecific.\n"
+        "text": "**Lumbar puncture, brain imaging, and EEG have a low yield in delirium and are probably indicated in fewer than 5% to 10% of cases: lumbar puncture for fever with suspected meningitis, imaging for focal signs, head trauma, or no other cause.**\n"
       },
       {
         "options": [
@@ -245477,7 +245477,7 @@
         ]
       },
       {
-        "text": "\nTrap: The staring spells tempt because seizures are a brain cause, but a suspected subclinical seizure disorder is the main indication for EEG, not imaging.\n\nReference · Hazzard 8e, p. 885."
+        "text": "\nTrap: Routine CT with EEG and lumbar puncture kept for fever tempts because CT seems a safe default, but imaging too is reserved for focal signs, head trauma, or no other identifiable cause.\n\nReference · Hazzard 8e, p. 885."
       }
     ],
     "content_changed": true
