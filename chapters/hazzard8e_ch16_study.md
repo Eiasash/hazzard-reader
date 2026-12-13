@@ -6,7 +6,7 @@ Caring for older adults in a nursing home (NH) is not hospital medicine delivere
 
 ## Goals of nursing home care and resident subgroups
 
-Many older adults who once lived in a nursing home (`NH`) now reside in assisted living or at home. Modern NHs therefore deliver both short-term post-acute care and long-term residential care. Traditional disease management rests on **eight** person-centered goals (<a href="?chapter=16#book-table-16-1">Table 16-1</a>):
+Many older adults who previously would have lived in a nursing home (`NH`) now reside in assisted living or at home. Modern NHs therefore deliver both short-term post-acute care and long-term residential care. Traditional disease management rests on **eight** person-centered goals (<a href="?chapter=16#book-table-16-1">Table 16-1</a>):
 
 **Core clinical goal domains in nursing home care**
 
@@ -31,7 +31,7 @@ Grouping residents by clinical trajectory focuses care planning on realistic goa
 
 A facility label such as "rehab" describes the building rather than an individual prognosis. Short-stay and long-stay groups overlap in multimorbidity and medication risk. Residents often move between groups without changing buildings.
 
-Social determinants often decide discharge. Limited family support, housing access, or finances can keep a medically ready patient long term. Yet "long term" never precludes treating reversible disability.
+Social determinants can decide discharge. Limited family or caregiver support, scarce home-based services, or inability to pay for home care can turn some short-stay patients into long-stay residents. Yet a long stay does not preclude a search for potentially remediable conditions.
 
 Living environment priorities shift across these trajectories. Short-stay recovery patients tolerate hospital-like routines when treatment benefits outweigh inconvenience. Terminally ill residents need maximum flexibility so comfort comes first. Long-stay residents need active primary care in a homelike setting guided by asking their daily preferences.
 
@@ -46,9 +46,9 @@ no: Long-stay care: if life-limiting illness (time to benefit exceeds life expec
 
 ### Israeli long-term care scale and functional classification
 
-In Israel, about **54,000** adults aged 65 years or older lived in institutions in 2025. This represents around 4% of older adults, with roughly two-thirds in nursing homes or sheltered housing. Nationally, 95% of older Israelis needing long-term care receive it at home.
+In Israel, about **54,000** adults aged 65 years or older lived in institutions in 2025. This represents around 4% of older adults, with roughly two-thirds in nursing homes or sheltered housing (Central Bureau of Statistics, 2026). Nationally, 95% of older Israelis needing long-term care receive it at home (State Comptroller, 2026).
 
-Israel Ministry of Health (`MoH`) institutions held 21,492 supervised beds at the end of 2022. Of these, 78.5% were nursing beds and 21.5% were for cognitively frail residents. Israeli MoH Procedure 0.2.1 and related circulars classify adult placement into six functional categories:
+Israel Ministry of Health (`MoH`) institutions held 21,492 supervised beds at the end of 2022. Of these, 78.5% were nursing beds and 21.5% were for cognitively frail residents (Myers-JDC-Brookdale yearbook, 2025). Israeli MoH Procedure 0.2.1 and related circulars classify adult placement into six functional categories:
 
 **Israeli nursing home resident categories and defining criteria**
 
@@ -58,8 +58,8 @@ Israel Ministry of Health (`MoH`) institutions held 21,492 supervised beds at th
 | **Nursing** (סיעודי) | Chronic illness or permanent impairment needing prolonged skilled medical follow-up, plus bedbound/wheelchair status, incontinence, or severe pathologic gait difficulty | Regular nursing ward; pressure ulcers grade 2 or lower stay here |
 | **Cognitively Frail** (תשוש נפש) | Ambulatory resident with severe decline in memory, orientation, and intellect needing full ADL help and 24-hour safety supervision | Dedicated cognitively frail ward |
 | **Complex Nursing** (סיעודי מורכב) | Permanently Nursing or Cognitively Frail, plus one of seven high medical or nursing burden conditions | Complex nursing ward; dialysis or ulcer alone without permanent dependence does not qualify |
-| **Chronic Ventilated** (*Munsham Chroni*) | Prolonged mechanical ventilation via tracheostomy after at least 1 month in a general hospital and at least 3 failed weaning attempts | Prolonged mechanical ventilation ward |
-| **Mentally Disabled** (*Neche Nefesh*) | Daily-living disability from chronic psychiatric illness (e.g. schizophrenia) with intact basic ADLs and instrumental ADL (`IADL`) or sheltered-work support | Mental-health community rehabilitation basket; not geriatric wards |
+| **Chronic Ventilated** (מונשם כרוני) | Prolonged mechanical ventilation via tracheostomy after at least 1 month in a general hospital and at least 3 failed weaning attempts | Prolonged mechanical ventilation ward |
+| **Mentally Disabled** (נכה נפש) | Daily-living disability from chronic psychiatric illness (e.g. schizophrenia) with intact basic ADLs and instrumental ADL (`IADL`) or sheltered-work support | Mental-health community rehabilitation basket; not geriatric wards |
 
 **How to read the Israeli care classifications for older adults**
 
@@ -106,7 +106,7 @@ A single fall shows why a diagnosis list cannot replace bedside interdisciplinar
 
 ## Process of care and interdisciplinary assessment
 
-Most physicians visit NHs intermittently, often once or twice monthly across multiple facilities. Many sites also lack rapid laboratory, radiology, or pharmacy services. Safe care therefore depends on structured schedules, timely onsite evaluation, and early goal setting.
+Many physicians visit NHs intermittently, often once or twice monthly across multiple facilities. Many sites also lack rapid laboratory, radiology, or pharmacy services. Safe care therefore depends on structured schedules, timely onsite evaluation, and early goal setting.
 
 On admission, the team helps the resident or surrogate define the overall care goal. Clinicians reconstruct the pre-illness trajectory and flag pending hospital tests or medication stop dates. They also screen for overlooked barriers such as hearing loss or foot pain. Each discipline contributes a distinct clinical perspective (<a href="?chapter=16#book-table-16-4">Table 16-4</a>):
 
@@ -132,7 +132,7 @@ Admission: nursing baseline, PT and OT functional assessment, and daily monitori
 
 Acute changes demand **onsite evaluation by a physician, nurse practitioner (`NP`), or physician assistant (`PA`)**. Onsite assessment yields better diagnoses, more accurate treatment, and fewer emergency department (`ED`) visits than telephone management. Infection, dehydration, and adverse drug effects top the differential. Clinicians must promptly check vital signs, oral intake, and mental status.
 
-Daily care plans must balance medical targets with comfort and autonomy. Restrictive diets are often unnecessary and unappetizing, so comfort replaces weight gain in advanced illness. Direct meal observation helps distinguish dysphagia or poor dentition from unappealing menus.
+Daily care plans must balance medical targets with comfort and autonomy. Restrictive diets may not be medically necessary and can be unappetizing, and weight loss should be reported to nursing and medical staff. Direct meal observation helps distinguish dysphagia or poor dentition from unappealing menus.
 
 Residents with dementia can still participate in many care decisions. Because capacity fluctuates, treatable barriers must be addressed first:
 
@@ -147,7 +147,7 @@ The interdisciplinary team meets with the resident and family **within 1 to 2 we
 
 ## Strategies to improve nursing home care
 
-Preventable harms drive many nursing home complications and transfers. Four core strategies reduce chronic-disease exacerbations, iatrogenic harms, and avoidable hospital transfers:
+Preventable harms drive many nursing home complications and transfers. Four strategies might reduce chronic-disease exacerbations, iatrogenic harms, and avoidable hospital transfers:
 
 - Improved documentation and handoffs
 - Systematic screening and infection prevention
@@ -175,7 +175,7 @@ Preventive care must always be **individualized to prognosis and goals** (<a hre
 | Screening or monitoring area | Recommended schedule | Clinical action or threshold |
 |---|---|---|
 | **Routine long-stay screening** | Monthly weight and vital signs; yearly focused exam (rectal, breast, selected pelvic), functional/gait/mental/depression screen, vision (acuity, intraocular pressure [`IOP`]), hearing, dental, podiatry, and selected labs | Persistent weight loss prompts workup; more frequent podiatry in diabetes or peripheral vascular disease (`PVD`); labs include fecal occult blood, complete blood count (`CBC`), glucose, electrolytes, renal panel, albumin, calcium, phosphorus, thyroid |
-| **Tuberculosis (`TB`) testing** | On admission and yearly for residents and staff (with booster testing per local policy) | High-risk skin-test converters require active TB exclusion before prophylaxis |
+| **Tuberculosis (`TB`) testing** | On admission and yearly for residents and staff (frequency may vary locally); booster testing recommended for residents | Selected high-risk skin-test converters receive isoniazid prophylaxis (below) |
 | **Diabetes mellitus** | Fasting/postprandial glucose every 1–2 months when stable; glycosylated hemoglobin (`HbA1c`) every 4–6 months | **Avoid sliding-scale insulin** and excessive glucometer checks in stable residents |
 | **Diuretics or renal insufficiency** | Electrolytes, blood urea nitrogen (`BUN`), and creatinine every 2–3 months | High risk for dehydration, azotemia, hyponatremia, and hypokalemia |
 | **Anemia** | Hemoglobin and hematocrit monthly until stable, then every 2–3 months if on iron or hemoglobin <10 g/dL | **Stop iron and erythropoietin** once hemoglobin stabilizes |
@@ -185,7 +185,7 @@ Preventive care must always be **individualized to prognosis and goals** (<a hre
 
 Give **influenza vaccine yearly** to all residents and close-contact staff. Start oseltamivir or zanamivir within 24 to 48 hours of a suspected outbreak. Continue antiviral prophylaxis throughout the outbreak duration.
 
-Give a **tetanus booster every 10 years**, or every 5 years for tetanus-prone wounds. Unimmunized older adults need tetanus toxoid plus 250 to 500 units of tetanus immune globulin. Follow with repeat toxoid doses at 4 to 6 weeks and 6 to 12 months.
+Give a **tetanus booster every 10 years**, or every 5 years for tetanus-prone wounds. Unimmunized older adults need tetanus toxoid plus 250 to 500 units of tetanus immune globulin. Complete the series with toxoid 4 to 6 weeks later and again 6 to 12 months after the second dose.
 
 <a href="?chapter=16#book-table-16-6">Table 16-6</a> lists pneumococcal and zoster vaccines once for unvaccinated or selected residents. High-risk residents with **latent TB skin-test conversion** receive isoniazid 300 mg/day for 9 to 12 months. High-risk criteria include:
 
@@ -194,17 +194,17 @@ Give a **tetanus booster every 10 years**, or every 5 years for tetanus-prone wo
 - Hematologic malignancy or immunosuppression
 - Malnutrition
 
-> Current practice (not the book): In Israel, a single 20-valent pneumococcal conjugate vaccine (`PCV20`) dose suits adults aged 65 or older. High-risk adults aged 18 or older also receive it, at least 1 year after prior pneumococcal vaccines.
+> Current practice (not the book): In Israel, a single 20-valent pneumococcal conjugate vaccine (`PCV20`) dose suits adults aged 65 or older. High-risk adults aged 18 or older also receive it, at least 1 year after prior pneumococcal vaccines — Israel Ministry of Health pneumococcal vaccine guide, May 2025.
 
 ### Catheter management and environmental safety
 
-**Chronically catheterized residents should not receive continuous antibiotic prophylaxis.** Short-term prophylaxis still applies to selected dental, genitourinary, or surgical procedures. Chronic indwelling catheters inevitably cause bacteriuria. They also increase risks of bladder stones, periurethral abscess, urethral injury, and bladder cancer.
+**Chronically catheterized residents should not receive continuous antibiotic prophylaxis.** Short-term prophylaxis still applies to selected dental, genitourinary, or surgical procedures. Chronic indwelling catheterization over months to years increases chronic bacteriuria. It also increases risks of bladder stones, periurethral abscess, urethral injury, and bladder cancer.
 
 When neurogenic bladder after paraplegia prevents emptying, **intermittent straight catheterization** lowers symptomatic urinary tract infection (`UTI`) risk. Perform it 2 to 4 or more times daily, keeping residual urine below 300 to 400 mL. Clean technique suffices at home and outperforms chronic indwelling drainage.
 
-Reserve chronic indwelling catheters for uncorrectable retention or severe pressure injuries worsened by urine. Anatomic barriers, resistant flora, and tray costs can limit intermittent catheterization in frail older men. Routine monthly urine cultures and arbitrary monthly catheter changes do not prevent catheter-associated urinary tract infection (`CAUTI`). Replace catheters only for clinical indications such as obstruction or breach of closed drainage.
+Reserve chronic indwelling catheters for retention that cannot be corrected or managed with intermittent catheterization, wounds or pressure sores kept moist by urine, terminal or severe impairment where bed and clothing changes are disruptive, or patient preference. Anatomic barriers, resistant flora, and tray costs can limit intermittent catheterization in frail older men. Routine monthly urine cultures mainly detect the expected bacteriuria, and the limited evidence does not support changing catheters at arbitrary fixed intervals to prevent catheter-associated urinary tract infection (`CAUTI`). Replace catheters only for clinical indications such as obstruction or breach of closed drainage.
 
-> Current practice (not the book): Consider external collection devices before indwelling catheters, and remove catheters promptly once indications resolve. For catheters in place over 7 days, consider replacement before collecting a fresh urine specimen.
+> Current practice (not the book): Consider external collection devices before indwelling catheters, and remove catheters promptly once indications resolve. For catheters in place over 7 days, consider replacement before collecting a fresh urine specimen — SHEA/IDSA/APIC catheter-associated urinary tract infection prevention update, 2022.
 
 Ongoing physical and environmental safety measures complete daily prevention. Staff integrate these steps into routine care plans:
 
@@ -223,7 +223,7 @@ Ongoing physical and environmental safety measures complete daily prevention. St
 
 ### Collaborative practice and quality improvement
 
-Partnering with **NPs and PAs** is cost-effective, improves care and family satisfaction, and reduces hospitalizations. They deliver preventive care and communicate with families when physicians are offsite. They also evaluate acute changes using structured care paths.
+Partnering with **NPs and PAs** appears cost-effective, and physician–NP teams have been shown to improve care and family satisfaction and reduce hospitalizations. They deliver preventive care and communicate with families when physicians are offsite. They also evaluate acute changes using structured care paths.
 
 Recurring adverse events stem from flawed processes rather than individual carelessness. **Quality assessment and assurance (`QAA`)** committees and Quality Assurance and Performance Improvement (`QAPI`) programs address these gaps. Both apply continuous quality improvement (`CQI`) and rapid-cycle performance improvement projects (`PIPs`).
 
@@ -236,18 +236,20 @@ Frontline teams routinely track falls, incontinence, ADRs, and skin breakdown. T
 
 Transitions between NHs and acute hospitals carry substantial risk. Newly admitted residents experience frequent adverse events during the **first 1 to 2 months**. Common events include medication side effects, falls, electrolyte disturbances, and infections. Early post-acute hospital readmissions are also common.
 
-Hospital transfer is **especially hazardous for residents with dementia**. Inpatient stays trigger delirium, deconditioning, polypharmacy, pressure ulcers, urinary catheterization, and hospital-acquired infections. Transfer decisions balance clinical severity, facility capabilities, resident preferences, and logistics. When trained staff give intravenous (`IV`) therapy safely and an NP or PA reassesses, stable infections stay on site.
+Hospital transfer is **especially hazardous for residents with dementia**. Inpatient stays trigger delirium, deconditioning, polypharmacy, pressure ulcers, urinary catheterization, and hospital-acquired infections. Transfer decisions balance clinical severity, facility capabilities, resident preferences, and logistics. When trained staff give intravenous (`IV`) therapy safely and an NP or PA reassesses, a stable resident with an acute infection may best be managed on site.
 
 ### INTERACT and onsite respiratory management
 
 The **Interventions to Reduce Acute Care Transfers (`INTERACT`)** program provides care paths for 10 common transfer conditions. It uses six core strategies:
 
-- Early recognition and safe onsite treatment
+- Early identification of conditions before they need hospital care
+- Safe onsite management when feasible
 - Advance care planning
-- Stronger documentation and better NH-hospital communication
+- Stronger documentation
+- Better communication within the NH and with the hospital
 - Electronic health record workflow integration
 
-> Current practice (not the book): A cluster-randomized trial across 85 nursing homes found INTERACT alone did not significantly reduce hospitalizations or emergency visits. This finding underscores the need for sustained staffing and organizational support.
+> Current practice (not the book): In a randomized implementation trial across 85 nursing homes, training and support for INTERACT did not significantly reduce hospitalizations or emergency visits overall. Implementation support alone was not enough in that trial — Kane et al., JAMA Internal Medicine, 2017.
 
 <a href="?chapter=16#book-figure-16-3">Figure 16-3</a> details the INTERACT care path for **possible lower respiratory infection**. New or worsened cough, sputum, dyspnea, pleuritic pain, or abnormal lung sounds trigger immediate checks. Measure vital signs and oxygen saturation (`SpO2`), plus finger-stick glucose in residents with diabetes:
 
@@ -267,10 +269,10 @@ The **Interventions to Reduce Acute Care Transfers (`INTERACT`)** program provid
 
 **How to read nursing home immediate notification triggers**
 
-- **Any-one rule:** crossing **any single** threshold (Temp >38.1°C, HR >100 or <50, RR >28 or <10, SBP <90 or >200, SpO₂ <90%, glucose <70 or >300, unable to eat/drink, acute mental/exam change, or critical labs) requires immediate clinician notification.
-- **Exam trap:** over half of infected nursing home residents lack fever — do not wait for Temp >38.1°C when mental status, SpO₂, or oral intake worsens.
+- **Any-one rule:** crossing **any single** threshold (temperature >38.1°C, heart rate (`HR`) >100 or <50, respiratory rate (`RR`) >28 or <10, systolic BP (`SBP`) <90 or >200, SpO₂ <90%, glucose <70 or >300, unable to eat/drink, acute mental/exam change, or critical labs) requires immediate clinician notification.
+- **Exam trap:** fever is often absent (next line) — do not wait for a temperature >38.1°C when mental status, SpO₂, or oral intake worsens.
 
-> Current practice (not the book): Fever is absent in over half of infected residents. Infectious Diseases Society of America (`IDSA`) defines fever as single oral >37.8 °C or >1.1 °C over baseline. Repeated oral >37.2 °C or rectal >37.5 °C also qualifies.
+> Current practice (not the book): Typically defined fever is absent in over half of residents with serious infection. Infectious Diseases Society of America (`IDSA`) defines fever as single oral >37.8 °C or >1.1 °C over baseline. Repeated oral >37.2 °C or rectal >37.5 °C also qualifies — IDSA long-term care fever guideline, 2009; revised McGeer criteria, 2012.
 
 When managing on site, monitor vital signs **every 4 to 8 hours**. Provide oral, IV, or subcutaneous hydration, give oxygen or nebulizers, consider antibiotics, and update advance directives. Set clear escalation triggers in advance. If transfer is necessary, send the face sheet and acute summary, then reconcile all changes upon return.
 
@@ -278,7 +280,7 @@ When managing on site, monitor vital signs **every 4 to 8 hours**. Provide oral,
 
 ```flow
 Recognize new or worsened cough, sputum, dyspnea, pleuritic pain, or abnormal lung exam (p. 233) -> Check vital signs, SpO2, and finger-stick glucose in residents with diabetes (p. 233)
-Immediate notification trigger met: Temp > 38.1 C (100.5 F), HR > 100 or < 50/min, RR > 28 or < 10/min, SBP < 90 or > 200 mm Hg, SpO2 < 90%, glucose < 70 or > 300 mg/dL, unable to eat or drink, or acute exam or mental change (p. 233)?
+Immediate notification trigger met: Temp > 38.1 C, HR > 100 or < 50/min, RR > 28 or < 10/min, SBP < 90 or > 200 mm Hg, SpO2 < 90%, glucose < 70 or > 300 mg/dL, unable to eat or drink, or acute exam or mental change (p. 233)?
 yes: Notify MD, NP, or PA immediately for urgent onsite evaluation or transfer decision (p. 233)
 no: Consider clinician orders for chest X-ray, CBC, or BMP and notify immediately if WBC > 14,000, neutrophils > 90%, critical lab, or pneumonia (p. 233)
 Safe and consistent with goals to manage onsite (p. 232–233)?
@@ -297,15 +299,15 @@ Circular 26/2010 governs functional status determination for adult general-hospi
 | **Nursing or Cognitively Frail (no Code)** | Geriatrics specialist |
 | **Nursing or Cognitively Frail (for MoH "Code")** | **MoH District Geriatrician only** (hospital geriatrician recommends; cannot approve Code directly) |
 | **Complex Nursing (סיעודי מורכב)** | Geriatrics specialist |
-| **Rehabilitation (*Shikumi*)** | Geriatrics specialist or rehabilitation specialist |
-| **Subacute (*Tat-Akuti*)** | Any attending physician (geriatrics specialist recommended) |
-| **Chronic Ventilated (*Munsham Chroni*)** | Respiratory intensive care unit (`ICU`) and/or pulmonology specialist (**outside geriatrics specialist authority alone**) |
+| **Rehabilitation (שיקומי)** | Geriatrics specialist or rehabilitation specialist |
+| **Subacute (תת־אקוטי)** | Any attending physician (geriatrics specialist recommended) |
+| **Chronic Ventilated (מונשם כרוני)** | Respiratory intensive care unit (`ICU`) and/or pulmonology specialist (**outside geriatrics specialist authority alone**) |
 
 **How to read Israeli inpatient LTC status tiers (Circular 26/2010)**
 
 - **Standard vs MoH Code:** a hospital geriatrics specialist can classify Nursing, Cognitively Frail, or Complex Nursing, but **only the MoH District Geriatrician** can approve a MoH Code.
-- **Rehabilitation vs Subacute:** Rehabilitation (*Shikumi*) requires a geriatrics or rehabilitation specialist; Subacute (*Tat-Akuti*) can be assigned by any attending physician.
-- **Exam trap:** Chronic Ventilated (*Munsham Chroni*) requires respiratory ICU and/or pulmonology — **outside a geriatrics specialist's sole authority**; non-rehab disputes go to the District Geriatrician (2 working days).
+- **Rehabilitation vs Subacute:** Rehabilitation (שיקומי) requires a geriatrics or rehabilitation specialist; Subacute (תת־אקוטי) can be assigned by any attending physician.
+- **Exam trap:** Chronic Ventilated (מונשם כרוני) requires respiratory ICU and/or pulmonology — **outside a geriatrics specialist's sole authority**; non-rehab disputes go to the District Geriatrician (2 working days).
 
 Non-rehabilitation disputes escalate to the MoH District Geriatrician, who must decide within **2 working days**. Unresolved cases go to the Head of the Geriatrics Division. Rehabilitation disputes require an inpatient rehabilitation evaluation or an agreed second opinion from a geriatrics or rehabilitation specialist.
 
@@ -330,7 +332,7 @@ A 36-bed Complex Nursing ward must meet strict licensing and staffing standards.
 
 ### Geriatric rehabilitation
 
-**Geriatric Rehabilitation (*Shikumi*, Circular 4/2009)** covers orthopedic, brain neurological, spinal or peripheral neuromuscular, and post-illness deconditioning groups. Prior partial deficits do not disqualify cooperative patients with recovery potential. Pressure ulcers (including stage 3), temporary non-weight-bearing, and nasogastric (`NG`) or percutaneous endoscopic gastrostomy (`PEG`) feeding never bar referral.
+**Geriatric Rehabilitation (שיקומי, Circular 4/2009)** covers orthopedic, brain neurological, spinal or peripheral neuromuscular, and post-illness deconditioning groups. Prior partial deficits do not disqualify cooperative patients with recovery potential. Pressure ulcers (including stage 3) and nasogastric (`NG`) or percutaneous endoscopic gastrostomy (`PEG`) feeding that do not prevent therapy, and temporary non-weight-bearing, do not bar referral.
 
 Six criteria qualify patients for inpatient rather than community rehabilitation. Meeting any one criterion supports inpatient referral:
 
@@ -364,7 +366,7 @@ Code means-testing evaluates household resources in a strict sequence. Assessmen
 
 Copayments start at **37%** of a single old-age pension up to the MoH rate. A spouse at home retains 18 tax credit points, personal benefits, and housing or supplemental insurance costs. The spouse also retains 3 credit points for home help and 0.5 for telephone. Rules from 2018 abolished entrance fees and guarantors and widened exempt stipends.
 
-Circular 20/2009 defines urgent admission (*Hechrach Ishpuz*) and strict administrative timelines. Teams must track five operational deadlines:
+Circular 20/2009 defines urgent admission (הכרח אשפוז) and strict administrative timelines. Teams must track five operational deadlines:
 
 - District Geriatrician approves immediate urgent admission for self or other danger, abuse or neglect, or unlicensed facilities.
 - Living-alone referrals are reported the same working day, and files transfer within **2 working days**.
@@ -423,29 +425,29 @@ The **coronavirus disease 2019 (`COVID-19`)** pandemic exposed widespread NH vul
 | Number | What it means | Asked? |
 |---|---|---|
 | Stage 3–4 or unstageable ulcer | Complex nursing if permanently dependent; does not bar rehab unless preventing therapy | 2026, 2025, 2022 |
-| 2–4+/day; <300–400 mL residual | Intermittent catheterization schedule and residual target lowering symptomatic UTI risk vs chronic catheter | 2025 |
-| ≥40% mental disability (age ≥18) | Community mental-health rehab eligibility (*Neche Nefesh*) | 2024 |
+| 2–4+/day; <300–400 mL residual | Intermittent catheterization schedule and residual target lowering symptomatic urinary tract infection risk vs chronic catheter | 2025 |
+| ≥40% mental disability (age ≥18) | Community mental-health rehabilitation eligibility (נכה נפש) | 2024 |
 | Stage ≤2 pressure ulcer | Managed in regular nursing (סיעודי) ward | 2023 |
 | 24 h/day safety supervision | Ambulatory dementia criterion for cognitively frail (תשוש נפש) | 2022, 2020 |
 | First 1–2 months | High-frequency window for adverse events after admission | — |
 | Within 72 h (table: 72 h–1 wk) | Initial medical evaluation, med reconciliation, baseline status | — |
-| Monthly × 90 d, then q1–2 mo | Periodic medical visits; major reassessment annually | — |
-| Within 1–2 wk, then q3 mo | Interdisciplinary care-plan meeting and quarterly updates | — |
-| Monthly wt/vitals; annual exam | Long-stay vision, hearing, dental, podiatry, TB screening | — |
-| Glucose q1–2 mo; HbA1c q4–6 mo | Stable diabetes monitoring; avoid sliding-scale insulin | — |
-| Electrolytes/Cr q2–3 mo | Monitoring on diuretics or renal insufficiency | — |
-| Hb <10 g/dL: monthly, then q2–3 mo | Anemia monitoring; stop iron/EPO once stable | — |
-| Drug levels q3–6 mo | Anticonvulsants, digoxin, lithium (more often at start) | — |
+| Monthly × 90 d, then every 1–2 mo | Periodic medical visits; major reassessment annually | — |
+| Within 1–2 wk, then every 3 mo | Interdisciplinary care-plan meeting and quarterly updates | — |
+| Monthly weight/vitals; annual exam | Long-stay vision, hearing, dental, podiatry, tuberculosis screening | — |
+| Glucose every 1–2 mo; glycated hemoglobin (HbA1c) every 4–6 mo | Stable diabetes monitoring; avoid sliding-scale insulin | — |
+| Electrolytes/creatinine every 2–3 mo | Monitoring on diuretics or renal insufficiency | — |
+| On iron or hemoglobin <10 g/dL: monthly, then every 2–3 mo | Anemia monitoring; stop iron/erythropoietin once stable | — |
+| Drug levels every 3–6 mo | Anticonvulsants, digoxin, lithium (more often at start) | — |
 | Within 24–48 h | Start oseltamivir/zanamivir in suspected influenza outbreak | — |
-| q10 yr (q5 yr if prone); TIG 250–500 U | Tetanus booster; unimmunized: toxoid + TIG, repeat 4–6 wk, 6–12 mo | — |
-| Isoniazid 300 mg/day × 9–12 mo | Latent TB conversion prophylaxis in high-risk residents | — |
-| Temp >38.1 °C (100.5 °F); SpO2 <90% | INTERACT respiratory alert for immediate clinician notification | — |
-| HR >100 or <50/min; RR >28 or <10/min | INTERACT respiratory alert for immediate clinician notification | — |
-| SBP <90 or >200 mm Hg | INTERACT respiratory alert for immediate clinician notification | — |
+| Every 10 yr (5 yr if tetanus-prone wound); tetanus immune globulin (TIG) 250–500 units | Tetanus booster; unimmunized: toxoid + TIG, toxoid again at 4–6 wk, then 6–12 mo after the second dose | — |
+| Isoniazid 300 mg/day × 9–12 mo | Latent tuberculosis skin-test conversion prophylaxis in high-risk residents | — |
+| Temperature >38.1 °C; oxygen saturation (SpO2) <90% | Interventions to Reduce Acute Care Transfers (INTERACT) respiratory alert for immediate clinician notification | — |
+| Heart rate (HR) >100 or <50/min; respiratory rate (RR) >28 or <10/min | INTERACT respiratory alert for immediate clinician notification | — |
+| Systolic blood pressure (BP) <90 or >200 mm Hg | INTERACT respiratory alert for immediate clinician notification | — |
 | Glucose <70 or >300 mg/dL | INTERACT alert (≈ <3.9 or >16.7 mmol/L, calculated); unable to eat/drink | — |
-| WBC >14,000/µL; neutrophils >90% | INTERACT CBC threshold for immediate clinician notification | — |
-| Vitals q4–8 h | Onsite monitoring interval during INTERACT respiratory care | — |
-| ≥14 days (early COVID-19 pandemic) | Book-era nursing-home staff work quarantine after a positive viral test or close exposure (historical context, not current policy) | — |
+| White blood cells (WBC) >14,000/µL; neutrophils >90% | INTERACT complete blood count threshold for immediate clinician notification | — |
+| Vitals every 4–8 h | Onsite monitoring interval during INTERACT respiratory care | — |
+| ≥14 days (early coronavirus disease 2019 [COVID-19] pandemic) | Book-era nursing-home staff work quarantine after a positive viral test or close exposure (historical context, not current policy) | — |
 
 <p class="section-sources">Sources: <a href="?chapter=16#p221">Hazzard pp. 221–235</a></p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-f236daa600ddb2c31e2d699f,mcq-911d970243b87dbe2fe1c675,mcq-1bbe7663ed422d20fc60e429,mcq-ff5dff1131122d86e4378271,mcq-a02930b506592f438ff8cb02,mcq-3743629a1b555477421d2cd9,mcq-4b44b39c5b0c8af6453401f9,mcq-971cda5e21170c33b0d0b53a,mcq-693f1143542d4d4e9cf87a06,mcq-fb612354b8ab97a21a687655,mcq-ddef9cf1f78256b78075c984,mcq-f5025ceee46f239e675bf3b4,mcq-e67fa2aa6374604736fbf3dd,mcq-914ae4da60a23fa3609f9656,mcq-9af80dd50d3021366172470f,mcq-f7cdd68518d6671b51791c12,mcq-64017e896e68192670a11fe2,mcq-08f6970a2d4d053f15197beb">Asked 18x · 2026, 2025, 2024, 2023, 2022, 2021, 2020</a></p>
