@@ -2,10 +2,17 @@
   "schema": 1,
   "releases": [
     {
-      "version": "v711",
+      "version": "v712",
       "date": "2026-12-13",
       "changes": [
         "Delirium questions: 30 past-exam explanations and 15 practice questions rewritten so every choice explains why it is right or wrong."
+      ]
+    },
+    {
+      "version": "v711",
+      "date": "2026-12-13",
+      "changes": [
+        " Depression questions: 16 past-exam explanations and 18 practice questions rewritten so every choice explains why it is right or wrong."
       ]
     },
     {
