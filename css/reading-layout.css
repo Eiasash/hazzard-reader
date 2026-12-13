@@ -11,21 +11,15 @@
     min-inline-size:0;overflow-wrap:anywhere;
   }
 }
-body :is(#reader #copy,#mcqViewport,#panel) details.reader-long {
+body :is(#mcqViewport,#panel) details.reader-long {
   padding:0;margin-block:0;border:0;background:none;min-inline-size:0;
 }
-body :is(#reader #copy,#mcqViewport,#panel) details.reader-long>summary {
+body :is(#mcqViewport,#panel) details.reader-long>summary {
   display:flex;align-items:center;gap:.75em;min-block-size:44px;cursor:pointer;
   font:600 var(--type-label)/1.35 var(--ui);color:var(--accent);white-space:nowrap;
 }
 details.reader-long>summary bdi {
   min-inline-size:0;overflow:hidden;text-overflow:ellipsis;font-weight:400;color:var(--ink);
-}
-body #reader #copy .table-wrap:has(>details.reader-long)>.table-actions {
-  position:relative;z-index:1;width:max-content;max-inline-size:100%;margin-inline-start:auto;
-}
-body #reader #copy .table-wrap>.table-actions+details.reader-long>summary {
-  margin-block-start:-44px;inline-size:calc(100% - 11em);box-sizing:border-box;
 }
 .study-flashcards {
   margin-block: .4em .7em;
@@ -63,9 +57,6 @@ body #reader #copy[data-reading-book] :is(.exam-page-badge,.exam-missed) {displa
 body #reader #copy p:has(>.reading-source-former:only-child):not(:has(.reading-revealed-target)) {display:none}.reading-byline{color:var(--muted);font:400 var(--type-small)/1.45 var(--ui)}
 #copy .reading-byline {margin:0 0 .85em}
 #copy .reading-byline>p {display:inline;font:inherit;margin:0}
-#copy .reading-number-table,#cramBody .reading-number-table {width:100%;table-layout:auto;border-collapse:collapse;margin:.55em 0;font:400 var(--type-body)/1.45 var(--ui)}
-.reading-number-table th,.reading-number-table td {text-align:start;vertical-align:top;border-bottom:1px solid var(--rule);padding:8px 6px;overflow-wrap:anywhere}
-.reading-number-table th {width:34%;font-weight:600}
 #reader #copy :is(.memory-aids-body,.study-cram-body) {padding-inline:0}
 #reader #copy :is(.memory-aid,.memory-hook,.study-cram) {margin-inline:0}
 body #reader .chapter-nav.reading-finished {display:flex;flex-wrap:wrap;align-items:center;gap:7px 14px;margin:1.5em 0 .7em;padding:1em 0 .3em;border-block-start:1px solid var(--rule);direction:inherit}
@@ -121,7 +112,6 @@ body #panel :is(#cramBody,#revisionCards) .reading-source-former:not(.reading-re
 body #mcqViewport .mcq-explanation .reading-source-former:not(.reading-revealed-target) {display:none!important}
 body #reader #copy h1.chapter-canonical-title,body #reader #copy h1.chapter-canonical-title * {font-size:var(--type-title)!important}
 
-#reader #copy .reading-number-table th {color:var(--muted);font-weight:600}
 
 @media(max-width:480px){:root[data-text-size=large] #copy :is(p,li,td){letter-spacing:-.012em}}
 
@@ -198,4 +188,6 @@ html body :is(#reader #copy,#revisionCards,#cramBody,#tableViewer) :is(.inline-c
 
 #copy details.book-note-entry:not([open]){display:none!important}
 #copy details.book-note-entry[open]{margin:.45em 0;border:0}
+/* A chapter behind Questions keeps its original nodes but needs no layout. */
+#readerViewport:has(>#mcqViewport:not([hidden])) > #readerScroll > #reader,
 #readerScroll[data-pending-layout] > #reader {content-visibility:hidden}

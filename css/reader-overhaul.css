@@ -178,9 +178,6 @@ html:not([data-keyboard-navigation]) :is(#bookmark,.practice-due):focus {outline
 #notebookBackupWarning button {display:inline;padding:.2em;border:0;background:transparent;color:var(--accent);text-decoration:none}
 #backupOverview {font:600 var(--type-control)/1.4 var(--ui)}
 
-#copy figure.printed-table-source {padding:0;border:0;margin:.6em 0;background:transparent}
-#copy figure.printed-table-source>img,#copy figure.printed-table-source>figcaption {display:none}
-.printed-table-link {padding:.25em 0;border:0;color:var(--accent);background:none;font:600 var(--type-label)/1.4 var(--ui);text-decoration:none}
 #copy .rehab-table {overflow:auto;max-width:100%;margin:.45em 0 1em}
 #copy .rehab-table table {table-layout:auto;font-family:var(--ui);font-size:var(--type-body);line-height:1.45}
 #copy .rehab-table th,#copy .rehab-table td {min-width:8em;padding:.5em;vertical-align:top;word-break:normal;overflow-wrap:normal}

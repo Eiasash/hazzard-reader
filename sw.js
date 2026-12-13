@@ -107,7 +107,12 @@ async function downloadBytes(url, hash, priority, cacheMode, headers={'x-hazzard
       const bytes=await response.arrayBuffer();
       if(hash && await fingerprintBuffer(bytes)!==hash)throw downloadError('Hash mismatch',url,response.status);
       return bytes;
-    } catch(error){failure=error;}
+    } catch(error){
+      failure=error;
+      if(!error.asset&&error.name==='TypeError'){
+        error.asset=url;error.status=0;error.code='Network request failed';
+      }
+    }
   }
   throw failure;
 }
@@ -410,7 +415,14 @@ self.addEventListener('message', event => {
   if (!self.registration) {
     if (event.data?.type !== 'HAZZARD_PREPARE_COLD') return;
     const scope = new URL('./', self.location.href).href;
-    if (event.data.version !== CACHE_VERSION) { self.postMessage({nextVersion:CACHE_VERSION,error:'Release changed. Reload the reader.'}); return; }
+    if (event.data.version !== CACHE_VERSION) {
+      // Tabs opened before this release still request a cold download after another tab
+      // updates. They understand "prepared" only. Confirm the actual new copy first.
+      const changed=()=>self.postMessage({nextVersion:CACHE_VERSION,error:'Release changed. Reload the reader.'});
+      if(freshLoader)changed();
+      else checkOfflineCopy().then(()=>self.postMessage({nextVersion:CACHE_VERSION,prepared:true}),changed);
+      return;
+    }
     const shared=typeof BroadcastChannel==='function'?new BroadcastChannel(SHELL_CACHE+'@'+scope):null;
     if(shared)shared.onmessage=e=>{if(Number.isFinite(e.data?.progress))self.postMessage(e.data);};
     const fresh=freshLoader;

@@ -121,16 +121,16 @@ window.HazzardStudyHome = (() => {
     pace.hidden=true;
     if (hasCatalog && changes.status === 'fulfilled' && stores.answers.ok && stores.bad.ok) {
       const model = HazzardStats.model({all:catalog.value, changes:changes.value}, stores);
-      const counts=HazzardStats.progressCounts(model),coverage=counts.coverage;
+      const counts=HazzardStats.progressCounts(model);
       answered=counts.past.answered;total=counts.past.total;
-      const tried=model.questions.filter(q=>model.answered(q)).length;
+      const tried=counts.past.answered+counts.practice.answered;
       const firstActivity=Object.values(stores.log.value||{}).flat().reduce((first,event)=>Number.isFinite(event[0])?Math.min(first,event[0]*60000):first,Infinity);
       const earliest=Object.values(stores.answers.value||{}).reduce((first,a)=>a?.at>0?Math.min(first,a.at):first,firstActivity);
       element('desk').dataset.firstActivity=String(Number.isFinite(earliest)?earliest:0);
       element('desk').dataset.answered=String(tried);
       window.dispatchEvent(new Event('hazzard-home-counted'));
       for(const button of element('desk').querySelectorAll('[data-home-experienced]'))button.hidden=tried===0;
-      const measure=model.measure(coverage.current),accuracy=HazzardStats.firstTry(measure);
+      const measure=counts.past,accuracy=HazzardStats.firstTry(measure);
       if(total){
         card.hidden=false;
         card.querySelector('#homeCoverageLine').previousElementSibling.hidden=false;
@@ -142,7 +142,7 @@ window.HazzardStudyHome = (() => {
         caption.textContent='Right first time';
         if(accuracy.enough){
           const count=document.createElement('small');
-          count.textContent=measure.clean+' of '+measure.answered+' answered';
+          count.append('Past exams',document.createElement('br'),measure.clean+' of '+measure.answered);
           caption.append(count);
         }
         element('homeArc').setAttribute('stroke-dasharray',(accuracy.enough?accuracy.percent:0)+' 100');

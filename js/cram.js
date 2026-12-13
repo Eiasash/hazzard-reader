@@ -152,7 +152,6 @@ window.HazzardCram = (() => {
           window.HazzardStudyPage?.linkifyCitations?.(el, chapter, {allowCram: true});
           window.HazzardChapterContent?.wrapInlineCitations?.(el,{studySources:true});
           HazzardReading.limitBold(el);HazzardReading.sourceSections(el);
-          for(const list of [...el.querySelectorAll('ul,ol')])HazzardReading.tableFor(list,chapter==='law');
         }
         window.HazzardStudyPage?.decorateAbbreviations?.(el, chapter, {allowMetadata: true});
       }

@@ -332,7 +332,7 @@ window.HazzardStudyPage = (() => {
         if(!group)continue;
         const details=document.createElement('details'),summary=document.createElement('summary');
         details.className='study-group';details.dataset.studyGroup=group;
-        details.open=group==='summary';heading.before(details);summary.append(heading);details.append(summary);
+        heading.before(details);summary.append(heading);details.append(summary);
         while(details.nextSibling&&!details.nextSibling.matches?.('h2,.chapter-nav,.study-flashcards,.law-cards,.article-cards,.memory-aids,#memory-aids,[data-reader-metadata="memory-aids"],.chapter-exam-membership[data-exam-list-standalone]'))details.append(details.nextSibling);
       }
       mountNumbers(copy);
