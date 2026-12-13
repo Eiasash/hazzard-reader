@@ -146815,20 +146815,20 @@
     "id": "mcq-3c86ef89ef6a414026d4e589",
     "sourceIndex": 1736,
     "kind": "practice",
-    "q": "An 80-year-old man with heart failure with reduced ejection fraction (ejection fraction 30%) has had mild exertional breathlessness for 2 years on sacubitril/valsartan, metoprolol, dapagliflozin and spironolactone 25 mg daily. For 3 months he has had tender, enlarging tissue beneath both nipples and asks to stop the tablet causing it. Creatinine is 1.3 mg/dL and potassium 4.7 mEq/L. Which change is most appropriate?",
+    "q": "An older woman is starting a mineralocorticoid receptor antagonist. Which pair of measurements is particularly important during initiation and dose titration?",
     "o": [
-      "Stop spironolactone and leave the rest unchanged",
-      "Lower spironolactone to 12.5 mg once daily",
-      "Keep spironolactone and offer reassurance",
-      "Replace spironolactone with eplerenone"
+      "Monitor renal function and the complete blood count",
+      "Monitor renal function and the serum potassium level",
+      "Monitor liver enzymes and the serum potassium level",
+      "Monitor liver enzymes and the complete blood count"
     ],
-    "c": 3,
+    "c": 1,
     "accepted": [
-      3
+      1
     ],
     "t": "Hazzard",
-    "explanation": "**Up to 10% of patients on long-term spironolactone develop painful gynecomastia requiring discontinuation, whereas it occurs rarely with eplerenone.** Switching keeps aldosterone blockade, which lowered cardiovascular death or heart failure admission in mild symptoms, with similar results above age 75.\n\n**A. Stop spironolactone and leave the rest unchanged.** Dropping aldosterone blockade gives up a proven benefit, because eplerenone reduced cardiovascular death or heart failure admission in mild symptoms with similar results above age 75.\n**B. Lower spironolactone to 12.5 mg once daily.** Painful gynecomastia from spironolactone requires stopping the drug rather than trimming it, so a lower dose leaves the cause in place.\n**C. Keep spironolactone and offer reassurance.** Tender breast enlargement on spironolactone is the painful gynecomastia that leads to discontinuation in up to 10% of patients, so reassurance leaves him in pain on the culprit drug.\n**D. Replace spironolactone with eplerenone.** Eplerenone blocks aldosterone like spironolactone but rarely causes gynecomastia, and his creatinine of 1.3 mg/dL is well below the 2.5 mg/dL contraindication.\n\nTrap: Stopping spironolactone and leaving the rest unchanged tempts because it removes the cause, but it gives up aldosterone blockade, which eplerenone keeps while rarely causing gynecomastia.\n\nReference · Hazzard 8e, p. 1181.",
-    "ref": "Hazzard 8e, p. 1181",
+    "explanation": "**MRAs are potassium-sparing and contraindicated in significant renal dysfunction, so renal function and potassium are monitored within 3–14 days of starting or increasing the dose.**\n\n**A. Monitor renal function and the complete blood count.** The blood count is not the concern.\n**B. Monitor renal function and the serum potassium level.** An aldosterone blocker retains potassium and is contraindicated once creatinine reaches 2.5 mg/dL, so potassium and renal function are rechecked within 3-14 days of each start or dose rise.\n**C. Monitor liver enzymes and the serum potassium level.** Renal function, not liver enzymes, pairs with potassium.\n**D. Monitor liver enzymes and the complete blood count.** Neither is the main concern.\n\nTrap: Liver enzymes with potassium gets potassium right, but the partner test is renal function, which determines the hyperkalemia risk.\n\nReference · Hazzard 8e, p. 1181.",
+    "ref": "Hazzard Ch 76 — HEART FAILURE",
     "images": [],
     "topic": 18,
     "law": false,
@@ -146836,46 +146836,46 @@
     "chapterTitle": "Heart Failure",
     "sourceType": "Hazzard practice",
     "sourceChecked": {
-      "release": "v713",
-      "route": "fix78-harden",
-      "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 76",
+      "release": "v675",
+      "route": "source-review",
+      "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed.",
       "locator": "p. 1181",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-13T18:19:00+02:00"
+      "changedAt": "2026-12-12T22:48:04+02:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Stop spironolactone and leave the rest unchanged.** Dropping aldosterone blockade gives up a proven benefit, because eplerenone reduced cardiovascular death or heart failure admission in mild symptoms with similar results above age 75."
+          "body": ". Monitor renal function and the complete blood count.** The blood count is not the concern."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Lower spironolactone to 12.5 mg once daily.** Painful gynecomastia from spironolactone requires stopping the drug rather than trimming it, so a lower dose leaves the cause in place."
+          "body": ". Monitor renal function and the serum potassium level.** An aldosterone blocker retains potassium and is contraindicated once creatinine reaches 2.5 mg/dL, so potassium and renal function are rechecked within 3-14 days of each start or dose rise."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Keep spironolactone and offer reassurance.** Tender breast enlargement on spironolactone is the painful gynecomastia that leads to discontinuation in up to 10% of patients, so reassurance leaves him in pain on the culprit drug."
+          "body": ". Monitor liver enzymes and the serum potassium level.** Renal function, not liver enzymes, pairs with potassium."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Replace spironolactone with eplerenone.** Eplerenone blocks aldosterone like spironolactone but rarely causes gynecomastia, and his creatinine of 1.3 mg/dL is well below the 2.5 mg/dL contraindication."
+          "body": ". Monitor liver enzymes and the complete blood count.** Neither is the main concern."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Up to 10% of patients on long-term spironolactone develop painful gynecomastia requiring discontinuation, whereas it occurs rarely with eplerenone.** Switching keeps aldosterone blockade, which lowered cardiovascular death or heart failure admission in mild symptoms, with similar results above age 75.\n"
+        "text": "**MRAs are potassium-sparing and contraindicated in significant renal dysfunction, so renal function and potassium are monitored within 3–14 days of starting or increasing the dose.**\n"
       },
       {
         "options": [
@@ -146898,10 +146898,9 @@
         ]
       },
       {
-        "text": "\nTrap: Stopping spironolactone and leaving the rest unchanged tempts because it removes the cause, but it gives up aldosterone blockade, which eplerenone keeps while rarely causing gynecomastia.\n\nReference · Hazzard 8e, p. 1181."
+        "text": "\nTrap: Liver enzymes with potassium gets potassium right, but the partner test is renal function, which determines the hyperkalemia risk.\n\nReference · Hazzard 8e, p. 1181."
       }
-    ],
-    "content_changed": true
+    ]
   },
   {
     "id": "mcq-4be5e3d7aa22af8252cd7e38",
