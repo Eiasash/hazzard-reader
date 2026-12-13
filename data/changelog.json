@@ -2,10 +2,17 @@
   "schema": 1,
   "releases": [
     {
-      "version": "v735",
+      "version": "v736",
       "date": "2026-12-14",
       "changes": [
         "Questions for Medication Prescribing and De-Prescribing: rewritten so every choice explains why it is right or wrong."
+      ]
+    },
+    {
+      "version": "v735",
+      "date": "2026-12-14",
+      "changes": [
+        "Chapters 32, 36, 37, 40, 41, 48, 54, 71 and 91: 91 questions to the question standard"
       ]
     },
     {
