@@ -407,15 +407,14 @@ window.HazzardCreateQuestionExplanation=({isProseRange, proseWalker, questionScr
       if(icon)icon.textContent=right?'✓':'✗';
       const lead=option.querySelector('.mcq-option-lead');
       if(!lead)continue;
-      const label=lead.querySelector(':scope > bdi');
+      const label=lead.querySelector(':scope > .mcq-option-letter');
       if(lead.dataset.previousOptionLead){
         // The explanation can name an option differently from the paper. Retain the paper wording for old marks.
-        const alias=document.createElement('span'),name=document.createElement('bdi');
+        const alias=document.createElement('span'),name=document.createElement('span');
         alias.className='answer-option-alias';alias.dataset.readerMetadata='option-alias';
         name.textContent=lead.dataset.previousOptionLead.slice(label.textContent.length).trim();
-        alias.dir=name.dir=option.dir=answerDirection(name.textContent);
-        const shownLabel=label.cloneNode(true);shownLabel.dir=alias.dir;
-        alias.append(icon.cloneNode(true),' ',shownLabel,' ',name);
+        alias.dir='auto';name.dir=option.dir=answerDirection(name.textContent);
+        alias.append(icon.cloneNode(true),' ',label.cloneNode(true),' ',name);
         lead.before(alias);lead.classList.add('answer-option-original');
       }
     }
@@ -498,16 +497,16 @@ window.HazzardCreateQuestionExplanation=({isProseRange, proseWalker, questionScr
           const option=document.createElement('div');option.innerHTML=rich(q.o[sourceIndex]||'');
           const actual=option.textContent.trim().replace(/\s+/g,' ');
           if(actual&&original!==letter+' '+actual)lead.dataset.previousOptionLead=original;
-          const label=document.createElement('bdi'),name=document.createElement('bdi');
-          label.textContent=letter;
+          // A plain inline letter sets the heading's own base direction. The choice
+          // may wrap beside it, even inside a rationale written in the other language.
+          const label=document.createElement('span'),name=document.createElement('span');
+          label.className='mcq-option-letter';label.textContent=letter;
           name.dir=answerDirection(actual||original.slice(letter.length));
-          label.dir=name.dir;
           const richName=option.firstElementChild;
           if(richName?.matches('p:only-child'))name.append(...richName.childNodes);
           else name.textContent=actual||original.slice(letter.length).trim();
           lead.replaceChildren(label,' ',name);
-          const leadDir=name.dir;
-          lead.className='mcq-option-lead';lead.dir=leadDir;block.dir=leadDir;
+          lead.className='mcq-option-lead';lead.dir='auto';block.dir=name.dir;
           const reasoning=document.createElement('span');reasoning.className='mcq-option-rationale';
           while(lead.nextSibling)reasoning.append(lead.nextSibling);
           if(reasoning.textContent.trim()){

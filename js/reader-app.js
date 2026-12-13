@@ -994,7 +994,7 @@ function displayPane(name,snap=null){
     $('#examDateSave').hidden=section!==settingsParts.get('exam-date');
     HazzardPlan.syncSettings(true);
     const diagnostics=$('#readerDebug');diagnostics.hidden=sectionPage!==diagnostics;
-    if(!diagnostics.hidden)HazzardDebug.show();
+    if(!diagnostics.hidden)paneReady=HazzardLoadScript('js/reader-debug-export.js').then(()=>HazzardDebug.show());
     if(section||debug)sectionTitle.textContent=debug?'Diagnostics':section.id==='readerDebug'?'Diagnostics':section.querySelector(':scope>summary,:scope>label,:scope>h2')?.textContent||'Settings';
     // A settings subpage is the only visible section. Scrolling that section
     // to y=0 would hide its first row under the fixed header.
@@ -1241,9 +1241,7 @@ function holdReadingAnchor(anchor){
       const targetTop=anchor.offset!==undefined?readingTopEdge()+anchor.offset:anchor.top;
       delta=anchor.range.getBoundingClientRect().top-targetTop;
     }
-    const wanted=readerScroll.scrollTop+delta;
-     if(Math.abs(delta)>.5)readerScroll.scrollTop=wanted;
-     window.HazzardDebug?.expectScroll(readerScroll,wanted,'reading line');
+    if(Math.abs(delta)>.5)readerScroll.scrollTop+=delta;
     lastReadingAnchor=anchor;
   }
   restore();cancelAnimationFrame(anchorFrame);
@@ -1501,7 +1499,9 @@ function readingReturnAnchor(){
     const range=document.createRange();range.setStart(node,offset);range.setEnd(node,offset+1);
      const top=readingTopEdge()+saved.y;
      const delta=range.getBoundingClientRect().top-top;
-     if(Math.abs(delta)>.5)readerScroll.scrollTop+=delta;
+     const wanted=readerScroll.scrollTop+delta;
+     if(Math.abs(delta)>.5)readerScroll.scrollTop=wanted;
+     window.HazzardDebug?.expectScroll(readerScroll,wanted,'reading line');
      lastReadingAnchor={range,top,offset:saved.y};
      readerHasScrolled=readerScroll.scrollTop>0;
      landedScrollTop=readerScroll.scrollTop;
@@ -3402,7 +3402,7 @@ function reopenSavedTable(root,route){
 }
 // Keep the table itself and its cell nodes intact. The title and controls are
 // reader metadata, outside the saved text index and the full-screen copy.
-function readingTableFrame(table,wrap,bar,caption,above,record,scan,he){
+function readingTableFrame(table,wrap,bar,caption,above,record,scan,he,boldCaption){
   const fold=HazzardChapterContent.disclosure('','reading-table');
   fold.dataset.longKey=record.tableId;
   const summary=fold.firstElementChild;
@@ -3438,7 +3438,7 @@ function readingTableFrame(table,wrap,bar,caption,above,record,scan,he){
   summary.append(label,subject);
   wrap.classList.add('reading-table-frame');
   wrap.dir=summary.dir;
-  if(above?.matches('p,.book-caption')&&isTableHeading(prev)&&prev===caption&&!above.querySelector('a[href],button,img,svg,[data-mark-key]')){
+  if(above?.matches('p,.book-caption')&&(boldCaption||isTableHeading(prev))&&prev===caption&&!above.querySelector('a[href],button,img,svg,[data-mark-key]')){
     // The original caption keeps its units and anchor for search and Notebook.
     above.dataset.tableHeadingCopy='';
   }
@@ -3551,7 +3551,7 @@ function addTableControls(table,root,chapter,route,title,kind,counts,ordinal){
    }
    bar.append(tableBookmarkButton(record,he));
   if(root===copy&&readingPage){
-    readingTableFrame(table,wrap,bar,displayCaption,above,record,scan,he);
+    readingTableFrame(table,wrap,bar,displayCaption,above,record,scan,he,boldCaption);
   }else if(!scan&&!root.matches('#copy')&&!wrap.matches('.mcq-lab-scroll,.private-table-scroll')){
     const scroll=document.createElement('div');scroll.className='table-content-scroll';
     table.before(bar,scroll);scroll.append(table);
@@ -4185,7 +4185,9 @@ function goToPlace(p,exact=false){
     if(p.snippet&&here&&here.id===p.unit&&highlightText(here).slice(0,100)===p.snippet)return;
   }
   if(exact&&Number.isFinite(p.ratio)){
-    readerScroll.scrollTo(0,p.ratio*(readerScroll.scrollHeight-readerScroll.clientHeight));
+    const targetY=p.ratio*(readerScroll.scrollHeight-readerScroll.clientHeight);
+    readerScroll.scrollTo(0,targetY);
+    window.HazzardDebug?.expectScroll(readerScroll,targetY,'saved ratio');
     landedScrollTop=readerScroll.scrollTop;
     // Same layout: the percentage lands on the saved sentence and is kept (it is the more precise).
     // Changed layout (a rewrite, another screen width): go to the saved sentence instead.
@@ -4197,6 +4199,7 @@ function goToPlace(p,exact=false){
     const el=placePart(target);
     revealReading(el,{block:'start'});
     const delta=el.getBoundingClientRect().top-(readingTopEdge()+8);
+    window.HazzardDebug?.expectScroll(readerScroll,readerScroll.scrollTop+delta,'saved unit');
     if(Math.abs(delta)>1)readerScroll.scrollBy(0,delta);
     landedScrollTop=readerScroll.scrollTop;
     return;

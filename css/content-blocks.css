@@ -278,5 +278,6 @@ body #reader #copy.reading-copy details.reading-table>table:not(.phone-records) 
   body #reader #copy.reading-copy details.reading-table>table.phone-records tbody tr:first-child {border-block-start:0}
 }
 @media (width >= 700px) {
+  body #reader #copy.reading-copy details.reading-table>table:has(th:nth-child(5)) {table-layout:fixed}
   body #reader #copy.reading-copy details.reading-table>table :is(td,th) {min-inline-size:0;overflow-wrap:anywhere;padding:8px 12px}
 }
