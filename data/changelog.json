@@ -2,10 +2,17 @@
   "schema": 1,
   "releases": [
     {
-      "version": "v686",
+      "version": "v687",
       "date": "2026-12-13",
       "changes": [
         "Long tables and lists now fold away. See the source of practice questions, topic counts for your search and larger controls."
+      ]
+    },
+    {
+      "version": "v686",
+      "date": "2026-12-13",
+      "changes": [
+        "The other 34 incontinence practice questions are now full clinical cases with choices of the same kind and explanations that teach each choice."
       ]
     },
     {
