@@ -239,6 +239,10 @@ body.nav-page-open.keyboard-open #panel[data-primary=true]{inset-block-end:var(-
 /* Desktop has no reading bar: it appears as one slim row only while the note is shown. */
 #readerActions:not(.show-resume)>#resumeNotice{display:none}
 #readerActions.show-resume{display:flex;align-items:center;min-block-size:36px}
+/* Leave the two jump buttons their tap targets on the phone's Sections strip. */
+@media(max-width:1199px){
+  #readerActions.show-resume>#resumeNotice{margin-inline-end:calc(84px + env(safe-area-inset-right,0px));white-space:normal}
+}
 @media(prefers-reduced-motion:no-preference){
   #readerActions.show-resume>#resumeNotice{animation:resume-notice-fade .25s ease-out 2.75s forwards}
   @keyframes resume-notice-fade{to{opacity:0}}
@@ -337,7 +341,7 @@ body.nav-page-open #readerViewport,body.nav-page-open #library,body.nav-page-ope
   #fastScroll { transition: none; }
 }
 #fastScroll.bars-hidden:not(.reading-scroll-tools) {top:calc(var(--vv-top,0px) + 8px)}
-body.mark-bar-open #fastScroll, body:has(#highlightEditor:not([hidden])) #fastScroll { display: none; }
+#fastScroll.scroll-inactive, body.mark-bar-open #fastScroll, body:has(#highlightEditor:not([hidden])) #fastScroll { display: none; }
 #fastScroll.is-visible {
   opacity: 1;
   pointer-events: auto;

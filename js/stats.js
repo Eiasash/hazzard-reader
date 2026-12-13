@@ -91,12 +91,7 @@ window.HazzardStats=(()=>{
       const at=changes.get(q.id),a=s.answers.value?.[q.id];
       return q.content_changed&&!HazzardChanged.wordingOnly(q.id,at)&&!(a?.checked===true&&a.at<at)?at:undefined;
     };
-    const standing=q=>{
-      const raw=s.answers.value?.[q.id],a=HazzardChanged.priorAnswer(q,raw);
-      if(!a?.olderVersion)return a;
-      const last=(s.log.ok?s.log.value?.[q.id]||[]:[]).filter(e=>e[4]==='answer'&&!e[5]).at(-1);
-      return {...raw,checked:true,right:last?last[1]==='c':q.accepted.includes(raw.selected)};
-    };
+    const standing=q=>M().standing(q,s.answers.value?.[q.id],s.log.ok?s.log.value?.[q.id]||[]:[]);
     const rightNow=(q,a)=>a?.right??q.accepted.includes(a?.selected);
     const questions=all.filter(eligible);
     const answered=q=>M().answered(q,s.answers.value?.[q.id]);
@@ -181,11 +176,9 @@ window.HazzardStats=(()=>{
   // The progress lines of Home and Progress, one count (measure): past-exam and practice questions answered at least once,
   // and today's answers split into new and reviews.
   function progressCounts(m){
-    // The practice line needs only how many are answered (HazzardMCQ.answered), not first-try results: Home stays as fast as before.
     const coverage=officialCoverage(m),pool=m.all.filter(q=>q.kind==='practice'&&!M().excluded(q.id)&&m.eligible(q));
-    const practice={total:pool.length,answered:pool.filter(q=>m.live.has(q.id)&&m.answered(q)).length};
     let today=null;try{today=M().answeredToday();}catch{}
-    return {coverage,past:m.measure(coverage.available),practice,today};
+    return {coverage,past:m.measure(coverage.available),practice:m.measure(pool),today};
   }
   function overview(m){
     if(!m.ready)return '<p>Saved progress is unavailable.</p>';
@@ -193,7 +186,7 @@ window.HazzardStats=(()=>{
     return '<p>Past-exam questions · '+ratio(past.answered,past.total)+' answered</p><p class="meta">Subspecialty '+
       ratio(coverage.subspecialty.answered,coverage.subspecialty.total)+' · Basic track '+ratio(coverage.basic.answered,coverage.basic.total)+
       '</p><p>Practice questions · '+ratio(practice.answered,practice.total)+' answered</p>'+
-      (today?'<p>Today · '+number(today.answered)+' answered: '+number(today.new)+' new, '+number(today.reviews)+(today.reviews===1?' review':' reviews')+'</p>':'');
+      (today?'<p>'+M().attemptsLabel(today)+'</p>':'');
   }
   // Expected exam questions lost: exam weight times the chance of missing, starting
   // from a 65% prior so untried high-yield topics rank beside missed ones.
@@ -363,7 +356,7 @@ window.HazzardStats=(()=>{
          if(snap)restoreState(snap);
          return;
        }
-        host.innerHTML='<div class="mcq-page stats-page"><h1 class="stats-screen-title">Progress</h1>'+recovery()+section('overview','Questions answered',overview(m))+weakTopics(data,m)+'</div>';
+        host.innerHTML='<div class="mcq-page stats-page"><h1 class="stats-screen-title">Progress</h1>'+recovery()+section('overview','Questions answered at least once',overview(m))+weakTopics(data,m)+'</div>';
       // The topic section redraws in place when its order or its question pool changes.
       const topics=focus=>{
         const old=host.querySelector('#stats-weak'),all=old.querySelector('.stats-more')?.open,next=document.createElement('template');
