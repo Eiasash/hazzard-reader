@@ -38,6 +38,8 @@ Start with past-paper explanations and the questions readers miss or save. Work 
 | Absolutes, a hedge only in the key, or unique grammatical fit | `mcq-03e28da92e27e549e85f18d3` uses “at all”. `mcq-3f99c17a0288f5635d22445f` singles out the key with a hedge. |
 | Longest choice more than 1.5 times the shortest, uniquely longest or most number-packed key | `mcq-0122d91a2660bd30819dca8b` has the longest key. `mcq-08365612ee9cd565c6be52ce` concentrates numbers in the answer. |
 | Convergence of the most repeated clauses in the key | `mcq-00384be657f1e1694df1efb6` warrants a wording-only read. |
+| Only the key explains itself | `mcq-0af80d9e5951ed14752b3789` gives its own reason after “as”. `mcq-52919ee9b949f047034c8ca0` uses “since”. Compare `mcq-38291965ee27947e59371896`, where every choice gives a reason. |
+| Only distractors use absolutes | In `mcq-075934150905206a93ff7f1d`, “regardless” singles out a wrong answer. The parallel schedules above avoid this cue. |
 
 **Check.** Balance stored keys across A–D in each practice batch, or A–E for five choices. Rotate positions so their counts differ by at most one. Only eligible Hazzard practice choices shuffle. Check each changed chapter and the batch, grouped by choice count. A chapter group of eight or more also fails if any position exceeds 40% rounded up. The batch containing `mcq-46644f55b2fbd697efeaa5d0` spread keys 5, 5, 4, 4. Compare the B cluster containing `mcq-1dddbf5cbecf18ddb2743abe`.
 
@@ -49,14 +51,14 @@ Start with past-paper explanations and the questions readers miss or save. Work 
 
 **Check and read.** Start each English reason with a capital or number. Give one or two complete sentences. State the deciding fact and why it supports the key or excludes the distractor, such as a reversed direction, other population, wrong threshold or a true fact answering a different question. A short specific reason can pass. An unsupported restatement fails even when long. The screen combines brevity with causal, numerical or contrast signals and known filler. Compare the concrete adverse effect in `mcq-bb6e805087c5876543ba01e2` D with “This matches the human evidence” in `mcq-10df7b76df38a9f088ca263b` B, the brief restatement in official `mcq-29b5d2cb0031081c25ada235` C and the lowercase start in `mcq-0d3ff64837468b8681ddccff`.
 
-**Check.** Give each reason a compact page or section locator, for example `(p. 1480)`. One unambiguous shared page or section in the final citation suffices for all choices, as in `mcq-38291965ee27947e59371896`. A page range or multiple sources such as `mcq-79bfe3e8ec7ff4a5fc6fbe82` needs individual pointers. A compact locator belongs beside its fact. Source names and bibliographic prose belong in the reference.
+**Check.** Put every page number on the single final Reference line. Keep the deciding number, threshold, mechanism or population in the reason. `mcq-79bfe3e8ec7ff4a5fc6fbe82` cites two books together at the end. `mcq-765f7737231c2578f2a85a38` interrupts a reason with page numbers.
 
 ## Trap, key note and current practice
 
 **Check and read.** After the blocks, use these sections in order, separated by blank lines.
 
 - `Trap:` or `מלכודת:` names a tempting distractor by content and explains why it fails. Leave a blank line after it. Compare the wrong mechanism in `mcq-38291965ee27947e59371896` with the weak content match in `mcq-005ee8f87adc36c891e43a8b` or missing separator in `mcq-0081f896ab2a7645732697e6`. Review translated alternatives and all-accepted questions by meaning.
-- `Key note:` or `הערת מפתח:` applies only to a genuine source conflict. Give the differing claim and page. If a practice item follows newer guidance, explain Hazzard's version with its page. Compare the cited older definition on `mcq-0455ddd0fbd88a1d8794fc36` with the unlocated note on `mcq-186034b9ada01a15d0310a5d`.
+- `Key note:` or `הערת מפתח:` applies only to a genuine source conflict. If a practice item follows newer guidance, explain Hazzard’s version here and give its page only in the final reference. `mcq-186034b9ada01a15d0310a5d` separates the key discrepancy from its citation. `mcq-0455ddd0fbd88a1d8794fc36` needs its inline page removed.
 - `Current practice` identifies a replacement treatment, drug limit or schedule, its source and year. State what was taught at the time. Compare `mcq-fd265aa00a76f0d393b73d2a` with the missing year in `mcq-834756aabc08598d8f45a7f5`.
 
 ## Language, units and references
@@ -75,10 +77,16 @@ Only `mcq-1b9947447ef263b529e44bd0` (2020 Q62) and `mcq-3d120d60b44ebbce0e55c23d
 
 **Read on screen.** Keep the mark, letter, period and full choice in one bold heading, larger than the reason, with the mark and letter larger again. Check the complete HAND GRIP ending on `mcq-29b5d2cb0031081c25ada235`. A label alone on a line is wrong. Verify left-pointing arrows in 2022 subspecialty Q20 and Q26, 2023 subspecialty Q34 and 2023 basic Q132. Preserve U+200F and the printed comparison positions on 2022 basic Q144 A/B and 2023 basic Q141 B. Losing those marks can reverse the comparison.
 
+**Check and read.** The fixed phone screens in `vet_pr.py` include the Fried item above, the mineral-oil arrow on `mcq-0b0784b75b4373eb612a632d` and a Harrison review item. Keep the English tail with the choice as in the full Fried wording. Leaving HAND GRIP in the reason would fail. On a bank-wide explanation change, measure every rendered heading against its answer button on every non-retired item with structured explanations. Check missing blocks separately.
+
 ## Revisions and enforcement
 
 **Check.** Practice rewrites retain ID, order, kind, chapter and topic. Mark wording and key changes with `content_changed: true` and `sourceChecked` containing source, locator, release, verified outcome and a new timezone-aware past `changedAt`. An earlier answer retains credit. Compare the revision record on `mcq-30c82a2cc97c7930197d674a` with the error of attaching practice metadata to the official item `mcq-29b5d2cb0031081c25ada235`.
 
 **Read.** Record VERIFIED when checked. For CONTRADICTED, quote the source and re-key or retire the practice item. Preserve official keys and explain the conflict. For NOT IN HAND, keep the item unchanged after searching every source folder. Re-read newer upstream wording before applying a patch. Record changed IDs, removed cues and source findings by chapter. A reviewer reads every changed item before merge for difficulty, plausibility, scope, factual support and actual teaching value.
 
-**Check.** The generator, push and vet use the same Python check. Retired items are excluded from content rules. The [pending file](../data/mcq/standard-pending.json) records existing failures by rule and ID. An edited explanation must pass its explanation rules. Rewritten choices and stems must pass their own rules. Adding a failure, shifting it to another ID or retaining a resolved listing fails. Run `python tools/question_standard.py --base-ref origin/main --write-pending` to remove resolved entries, then run the same command without `--write-pending`. For an exported tree, supply an independent `--base-root` or `READER_BASE_DIR`. A truncated header on a formerly compliant ID cannot be added to the list to make a release pass.
+**Check.** The generator runs the repository check against the base. Push and vet use the trusted copy from main, with the independent official guard pinned in `ext_write.py`. A branch cannot relax its own gate. Changing either standards checker requires coordinator approval.
+
+The [pending file](../data/mcq/standard-pending.json) lists non-retired failures by rule and ID. An edited explanation must pass the explanation rules. Rewritten choices and stems must pass their own rules. Adding, transferring or retaining a resolved entry fails. Fixing the italic header on `pq-cc5f0ce5d1a2506f` removes its listing. Moving that listing to `mcq-38291965ee27947e59371896` fails.
+
+Run `python tools/question_standard.py --base-ref origin/main --write-pending` to remove resolved entries. Then run the same command without `--write-pending`. For an exported tree, supply an independent `--base-root` or `READER_BASE_DIR`.
