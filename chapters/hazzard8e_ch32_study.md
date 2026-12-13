@@ -23,7 +23,7 @@ By contrast, medically complex older adults decline across all six oral-pharynge
 
 ### Local oral infections
 
-| Infection type | Classic presentation | Management notes (general practice, not in the book) |
+| Infection type | Classic presentation | Management notes |
 | :--- | :--- | :--- |
 | Dental caries | Soft-to-hard discolored tooth surface defects | Preventive fluoride and dental restoration |
 | Gingivitis and periodontitis | Red, swollen, bleeding gums; recession or loose teeth | Mechanical plaque control and scaling |
@@ -40,7 +40,7 @@ By contrast, medically complex older adults decline across all six oral-pharynge
 
 > Current practice (not the book): Treat **mild oropharyngeal candidiasis** for 7 to 14 days with clotrimazole troches 10 mg five times daily or a miconazole 50-mg mucoadhesive buccal tablet once daily; alternatives are nystatin suspension (100,000 units/mL, 4 to 6 mL four times daily) or 1 to 2 nystatin pastilles (200,000 units each) four times daily. Moderate-to-severe disease: oral fluconazole 100 to 200 mg daily for 7 to 14 days. In denture-related candidiasis, disinfect the denture as well as giving antifungal therapy — Infectious Diseases Society of America (IDSA) candidiasis guideline (Pappas et al.), 2016.
 
-<p class="section-sources">Sources: Hazzard 8e, <a href="?chapter=32#p453">pp. 453–454</a>, <a href="?chapter=32#p458">p. 458</a></p>
+<p class="section-sources">Sources: Hazzard 8e, <a href="?chapter=32#p453">pp. 453–454</a>, <a href="?chapter=32#p458">p. 458</a>; Harrison 22e, pp. 261–266 (management notes); Infectious Diseases Society of America candidiasis guideline, 2016</p>
 
 ## Tooth loss and dental caries
 
@@ -102,7 +102,7 @@ Oropharyngeal colonization from periodontitis raises **aspiration pneumonia** ri
 
 > Current practice (not the book): In nursing-home trials, professional oral care may reduce pneumonia-associated mortality at 24 months compared with usual care (risk ratio 0.43, 95% confidence interval 0.25–0.76; low-certainty evidence); effects on pneumonia incidence and all-cause mortality were unclear — Cao et al., Cochrane Database Syst Rev 2022.
 
-Debilitated older patients without adequate oral hygiene care are highly susceptible to aspiration pneumonia (p456), so daily oral hygiene remains essential.
+Debilitated older patients without adequate oral hygiene care are highly susceptible to aspiration pneumonia (<a href="?chapter=32#p456">p. 456</a>), so daily oral hygiene remains essential.
 
 ### Plaque control and periodontal medications
 
@@ -122,7 +122,7 @@ Hazzard groups five antimicrobial or anticollagenase drugs as periodontal treatm
 
 Postsurgical healing is slower in older adults, but long-term outcomes match younger adults. Health and functional status, rather than age itself, guide whether to save or extract teeth.
 
-> Current practice (not the book): Chlorhexidine 0.12% is labelled for gingivitis (15 mL rinsed for 30 seconds twice daily, then spat out; its effect on periodontitis is not established) and commonly stains teeth, increases calculus, and alters taste. Subantimicrobial doxycycline is 20 mg twice daily after scaling and root planing, for up to 9 months — Peridex label, 2024; doxycycline hyclate 20 mg label, 2026.
+> Current practice (not the book): Systemic antibiotics, including clindamycin and metronidazole, are not routine alongside scaling and root planing, and clindamycin carries a high *Clostridioides difficile* risk. Subantimicrobial doxycycline is not suggested either. Locally placed sustained-release antibiotics may be considered in selected patients, and chlorhexidine rinse (which can stain teeth and alter taste) only for a limited period — European Federation of Periodontology guideline (Sanz et al.), 2020; European Society of Cardiology (ESC) endocarditis guideline, 2023 (clindamycin risk).
 
 <p class="section-sources">Sources: Hazzard 8e, <a href="?chapter=32#p456">pp. 456–457</a></p>
 
@@ -134,7 +134,7 @@ Whole saliva comes from three major gland pairs: parotid, submandibular, and sub
 
 Major causes fall into four categories: medications, head-and-neck oncology therapy, local gland disorders, and systemic illnesses. At the bedside, palpate all major glands and milk duct orifices for patency. Apply mild citric acid or lemon juice to test gustatory output.
 
-Sjögren syndrome, an autoimmune exocrinopathy mainly of postmenopausal women, is the most common disease of the salivary glands (p457).
+Sjögren syndrome, an autoimmune exocrinopathy mainly of postmenopausal women, is the most common disease of the salivary glands (<a href="?chapter=32#p457">p. 457</a>).
 
 > Current practice (not the book): The 2016 American College of Rheumatology/European League Against Rheumatism (ACR/EULAR) classification scores five items. How to read: anti-SSA/Ro antibodies and a labial gland focus score of ≥1 focus/4 mm² score 3 points each; an ocular staining score ≥5 (or van Bijsterveld ≥4), a Schirmer test ≤5 mm/5 minutes, and unstimulated salivary flow ≤0.1 mL/minute score 1 point each; a total of ≥4 in a person with signs or symptoms suggesting Sjögren classifies primary Sjögren — Shiboski et al., Arthritis Rheumatol 2017.
 
@@ -170,9 +170,9 @@ no: Provide saliva substitutes, rinses, moisturizing gels, and frequent sugar-fr
 Protect teeth and mucosa with topical fluoride, at least twice-daily hygiene, lip lubrication, and overnight denture removal (p. 458)
 ```
 
-> Current practice (not the book): Pilocarpine is labelled for dry mouth after head-and-neck radiotherapy (5 mg three times daily, usual range up to 15–30 mg/day, not more than 10 mg per dose) and in Sjögren syndrome (5 mg four times daily); start 5 mg twice daily in moderate hepatic impairment and avoid it in severe impairment; use it with caution in significant cardiovascular disease, chronic obstructive pulmonary disease, gallstones, and kidney stones. Cevimeline 30 mg three times daily is labelled for Sjögren dry mouth only. Both are contraindicated in uncontrolled asthma, narrow-angle glaucoma, and acute iritis. Tumor necrosis factor-α inhibitors should not be used to treat sicca symptoms — Salagen label, 2024; Evoxac label, 2026; Sjögren's Foundation guidelines (Carsons et al.), 2016.
+> Current practice (not the book): Pilocarpine is for dry mouth after head-and-neck radiotherapy (5 mg three times daily, up to 30 mg/day) and in Sjögren syndrome (5 mg four times daily); in Sjögren, build up from 5 mg once daily while some gland function remains. Start lower in hepatic impairment. Use it with caution in significant cardiovascular disease, chronic obstructive pulmonary disease, gallstones, and kidney stones. It is contraindicated in uncontrolled asthma, narrow-angle glaucoma, and acute iritis; apply the same cautions to cevimeline, which is used for Sjögren dry mouth only. Tumor necrosis factor-α inhibitors should not be used to treat sicca symptoms — European product information for pilocarpine 5 mg; British Society for Rheumatology Sjögren guideline, 2025.
 
-<p class="section-sources">Sources: Hazzard 8e, <a href="?chapter=32#p457">pp. 457–458</a></p>
+<p class="section-sources">Sources: Hazzard 8e, <a href="?chapter=32#p457">pp. 457–458</a>; Shiboski et al., Arthritis Rheumatol 2017; Carsons et al., 2016</p>
 
 ## Taste and smell
 
@@ -203,7 +203,9 @@ Stop culprit medications causing oral lichenoid reactions, which typically resol
 
 Bisphosphonates for cancer metastasis and osteoporosis, especially intravenous ones, are associated with a higher risk of jaw osteonecrosis, a severe destruction of oral mucosa and bone. Weigh this rare event against preventing common osteoporotic fractures.
 
-> Current practice (not the book): Now termed medication-related osteonecrosis of the jaw (MRONJ): current or previous treatment with a bone-modifying agent or angiogenic inhibitor, exposed or probeable jawbone persisting >8 weeks, and no jaw radiation or jaw metastasis. In cancer patients starting a bone-modifying agent, give a comprehensive dental assessment and avoid elective dentoalveolar surgery during treatment — Yarom et al., Multinational Association of Supportive Care in Cancer/International Society of Oral Oncology/American Society of Clinical Oncology (MASCC/ISOO/ASCO) guideline, J Clin Oncol 2019.
+> Current practice (not the book): The risk depends on the dose. It is very low with osteoporosis doses (0.01%–0.06%), and highest with the high, frequent doses used in cancer, especially with tooth extraction or other dentoalveolar surgery. Examine the teeth before bone-modifying therapy in everyone: before cancer doses, treat dental infection and finish extractions first; in osteoporosis, a dental examination can also be done soon after starting — European Calcified Tissue Society review (Anastasilakis et al.), J Clin Endocrinol Metab 2022.
+
+> Current practice (not the book): Now termed medication-related osteonecrosis of the jaw (MRONJ): current or previous treatment with a bone-modifying agent or angiogenic inhibitor, exposed or probeable jawbone persisting >8 weeks, and no jaw radiation or jaw metastasis. In cancer patients starting a bone-modifying agent, give a comprehensive dental assessment and avoid elective dentoalveolar surgery during treatment — international supportive-care and oral-oncology (MASCC/ISOO/ASCO) guideline, 2019.
 
 ### Vesiculobullous and erosive oral disorders
 
@@ -225,9 +227,9 @@ no: Perform tissue biopsy to rule out oral squamous cell carcinoma, adding direc
 
 ### Bullous and mucous membrane pemphigoid
 
-Beyond the book (Harrison 22e, pp411–412; exam-linked): **bullous pemphigoid** causes absent-to-severe pruritus and tense blisters over normal or urticarial skin. A subepidermal split shows linear immunoglobulin G and complement C3 at the basement membrane. Blisters typically heal without scarring. Common drug triggers include furosemide, dipeptidyl peptidase-4 inhibitors, and immune checkpoint inhibitors.
+**Bullous pemphigoid** causes absent-to-severe pruritus and tense blisters over normal or urticarial skin. A subepidermal split shows linear immunoglobulin G and complement C3 at the basement membrane. Blisters typically heal without scarring. Common drug triggers include furosemide, dipeptidyl peptidase-4 inhibitors, and immune checkpoint inhibitors.
 
-In a northern Israeli cohort of 328 bullous pemphigoid patients, 17.1% had mucosal lesions: 13.7% oral, 4.9% laryngeal, and 3.0% genital (Kridin and Bergman, JAMA Dermatol 2019). By contrast, mucous membrane pemphigoid (Harrison 22e) causes chronic scarring erosions mainly on the oral mucosa, especially gingiva, and conjunctiva. These scarring lesions risk blindness or laryngeal and esophageal strictures.
+In a northern Israeli cohort of 328 bullous pemphigoid patients, 17.1% had mucosal lesions: 13.7% oral, 4.9% laryngeal, and 3.0% genital. By contrast, mucous membrane pemphigoid causes chronic scarring erosions mainly on the oral mucosa, especially gingiva, and conjunctiva. These scarring lesions risk blindness or laryngeal and esophageal strictures.
 
 Reserve immunomodulators for confirmed immunologic disease rather than unexplained solitary ulcers or denture trauma. Always monitor treated patients for secondary oral candidiasis.
 
@@ -245,7 +247,7 @@ Oral squamous cell carcinoma carries the highest morbidity and mortality among m
 
 **Early tumors are often painless**, underscoring the 2- to 3-week biopsy rule. Tumors frequently hide in the floor of mouth, soft palate, retromolar pad, and ventral or lateral tongue. Before cancer surgery, radiation, or chemotherapy, clear all focal dental infections. Counsel patients about mucositis, salivary hypofunction, immunosuppression, and osteoradionecrosis.
 
-<p class="section-sources">Sources: Hazzard 8e, <a href="?chapter=32#p459">pp. 459–461</a></p>
+<p class="section-sources">Sources: Hazzard 8e, <a href="?chapter=32#p459">pp. 459–461</a>; Harrison 22e, pp. 411–412 (pemphigoid); Kridin and Bergman, JAMA Dermatol 2019; Yarom et al., J Clin Oncol 2019; Anastasilakis et al., J Clin Endocrinol Metab 2022</p>
 
 ## Oral motor function and temporomandibular disorders
 
@@ -296,25 +298,25 @@ Remove all dentures before examining the mouth. Use a strong light, mirror or to
 
 Document any mobile, decayed, missing, or fractured teeth. Record any structure showing abnormal looseness, size, color, or texture. Report signs of abscess or infection **immediately**. Document any physician-started antibiotic to prevent duplication, and coordinate antianxiety premedication when needed.
 
-Beyond the book (Harrison 22e, p266): do not routinely interrupt therapeutic warfarin or low-dose aspirin (81 to 325 mg) for dental procedures, because embolic complications and deaths have been reported during subtherapeutic anticoagulation. With direct oral anticoagulants, simple extraction of 1 to 3 teeth, periodontal surgery, abscess drainage, and implant placement do not typically require interruption.
+Do not routinely interrupt therapeutic warfarin or low-dose aspirin (81 to 325 mg) for dental procedures, because embolic complications and deaths have been reported during subtherapeutic anticoagulation. With direct oral anticoagulants, simple extraction of 1 to 3 teeth, periodontal surgery, abscess drainage, and implant placement do not typically require interruption.
 
 ### Antibiotic prophylaxis before dental procedures
 
 Hazzard notes that antibiotic premedication is often considered for endocarditis risk, autoimmune disease, chemotherapy, joint replacements, or heart murmurs. However, current guidelines substantially restrict routine antibiotic prophylaxis.
 
-> Current practice (not the book): Endocarditis prophylaxis is reasonable only for the highest-risk cardiac conditions before procedures that manipulate the gingiva or periapical region or perforate the mucosa, not for murmurs in general; the adult oral regimen is amoxicillin 2 g, and clindamycin is no longer recommended. In general, prophylaxis is not recommended before dental procedures for prosthetic joints — American Heart Association (AHA) statement (Wilson et al.), 2021, and AHA wallet card, 2026; American Dental Association (Sollecito et al.), 2015.
+> Current practice (not the book): Endocarditis prophylaxis is recommended only for high-risk cardiac conditions before dental extractions, oral surgery, or procedures that manipulate the gingiva or periapical region, not for murmurs in general. The adult oral regimen is amoxicillin 2 g, and clindamycin is not recommended. Prophylaxis is not indicated before dental procedures to protect prosthetic joints — European Society of Cardiology (ESC) endocarditis guideline (Delgado et al.), 2023; Dutch orthopaedic and dental societies (Rademacher et al.), Acta Orthop 2017.
 
-**Endocarditis antibiotic prophylaxis criteria and dental regimens (AHA; not the book)**
+**Endocarditis antibiotic prophylaxis criteria and dental regimens**
 
 | Prophylaxis element | Specific criteria or regimen |
 | :--- | :--- |
-| Highest-risk cardiac conditions | Prosthetic valves (including transcatheter or homografts); prosthetic valve repair material; prior infective endocarditis; unrepaired cyanotic congenital heart disease or repaired defects with residual shunts/regurgitation; cardiac transplant with valvulopathy |
-| Procedures not needing prophylaxis | Routine anesthetic injections through noninfected tissue, dental radiographs, placement or adjustment of removable appliances |
+| Highest-risk cardiac conditions | Prior infective endocarditis; prosthetic valves (surgical or transcatheter) or prosthetic valve repair material; untreated cyanotic congenital heart disease, or repair with shunts, conduits, or residual defects; ventricular assist devices. Consider it after transcatheter mitral or tricuspid repair; it may be considered after heart transplant |
+| Procedures needing prophylaxis | Dental extractions; periodontal, implant, or other oral surgery and oral biopsies; scaling and root canal treatment. Other situations do not need it |
 | Standard adult oral regimen (30–60 min prior) | Amoxicillin 2 g orally |
 | Unable to take oral (30–60 min prior) | Ampicillin 2 g, or cefazolin/ceftriaxone 1 g intramuscularly or intravenously |
-| Penicillin-allergic oral (30–60 min prior) | Cephalexin 2 g (avoid if anaphylaxis, angioedema, or urticaria), azithromycin or clarithromycin 500 mg, or doxycycline 100 mg (clindamycin no longer recommended) |
+| Penicillin-allergic oral (30–60 min prior) | Cephalexin 2 g (avoid if anaphylaxis, angioedema, or urticaria), azithromycin or clarithromycin 500 mg, or doxycycline 100 mg (clindamycin not recommended) |
 
-<p class="section-sources">Sources: Hazzard 8e, <a href="?chapter=32#p463">pp. 463–465</a></p>
+<p class="section-sources">Sources: Hazzard 8e, <a href="?chapter=32#p463">pp. 463–465</a>; Harrison 22e, p. 266 (anticoagulants and dental procedures); ESC endocarditis guideline, 2023</p>
 
 ## Oral health in long-term care
 
@@ -343,20 +345,20 @@ Schedule routine dental follow-up every 3 to 6 months, or annually for edentulou
 | :--- | :--- | :--- |
 | 20 teeth | Minimum threshold for a functional dentition | — |
 | 2–3 weeks | Biopsy any unhealed oral mucosal lesion | — |
-| > 8 weeks | Exposed jawbone duration defining medication-related osteonecrosis (cancer supportive-care guideline 2019; not the book) | — |
+| > 8 weeks | Exposed jawbone duration defining medication-related osteonecrosis | — |
 | < 40 mm | Painful incisor opening suggesting temporomandibular disorder | — |
-| ≤ 0.1 mL/min | Unstimulated salivary flow item (1 point) in the 2016 Sjögren classification criteria (not the book) | — |
+| ≤ 0.1 mL/min | Unstimulated salivary flow item (1 point) in the 2016 Sjögren classification criteria | — |
 | 2 min, 2×/day | Recommended toothbrushing duration and frequency (plus daily flossing) | — |
 | ≥ 2×/day | Assisted long-term care mouth hygiene; remove dentures overnight | — |
 | 3–6 months | Routine dental visit interval (yearly if edentulous) | — |
-| 10 mg, 5×/day | Clotrimazole for mild oral candidiasis, 7–14 days, or miconazole 50 mg/day (Infectious Diseases Society of America 2016; not the book) | — |
-| 100–200 mg/day | Fluconazole for moderate-to-severe oral candidiasis, 7–14 days (same guideline; not the book) | — |
+| 10 mg, 5×/day | Clotrimazole for mild oral candidiasis, 7–14 days, or miconazole 50 mg/day | — |
+| 100–200 mg/day | Fluconazole for moderate-to-severe oral candidiasis, 7–14 days | — |
 | 5 mg, 3×/day + bedtime | Pilocarpine when residual gland function remains (or cevimeline 30 mg 3×/day) | — |
-| 2 g, 30–60 min prior | Amoxicillin endocarditis prophylaxis for highest-risk cardiac conditions; clindamycin no longer recommended (American Heart Association; not the book) | — |
-| 500 mg / 100 mg / 2 g | Penicillin-allergic prophylaxis: azithromycin/clarithromycin, doxycycline, or cephalexin (not after anaphylaxis, angioedema, or urticaria) (AHA; not the book) | — |
-| 17.1% mucosal | Bullous pemphigoid with mucosal lesions, northern Israeli cohort of 328 (oral 13.7%, laryngeal 4.9%, genital 3.0%); ocular involvement is rare (Kridin 2019; Kate 2021; not the book) | 2024, 2022 |
+| 2 g, 30–60 min prior | Amoxicillin endocarditis prophylaxis for highest-risk cardiac conditions; clindamycin not recommended | — |
+| 500 mg / 100 mg / 2 g | Penicillin-allergic prophylaxis: azithromycin/clarithromycin, doxycycline, or cephalexin (not after anaphylaxis, angioedema, or urticaria) | — |
+| 17.1% mucosal | Bullous pemphigoid with mucosal lesions, northern Israeli cohort of 328 (oral 13.7%, laryngeal 4.9%, genital 3.0%); ocular involvement is rare | 2024, 2022 |
 
-<p class="section-sources">Sources: <a href="?chapter=32#p453">Hazzard pp. 453–466</a></p>
+<p class="section-sources">Sources: <a href="?chapter=32#p453">Hazzard pp. 453–466</a>; Yarom et al., J Clin Oncol 2019; Shiboski et al., Arthritis Rheumatol 2017; Infectious Diseases Society of America candidiasis guideline, 2016; ESC endocarditis guideline, 2023; Kridin and Bergman, JAMA Dermatol 2019; Kate et al., 2021</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-2035d983cbbeddc401646b0e,mcq-b53c26359f2994f24955cccd">Asked 2x · 2024, 2022</a></p>
 
 ## Israeli context

@@ -107,7 +107,7 @@ Older adults vary widely in health and function. <a href="?chapter=25#book-figur
 
 Most clinical practice guidelines come from narrowly designed single-disease RCTs. Those trials routinely exclude people with MCC, cognitive impairment, advanced age, serious illness, or disability. Thus, results cannot simply be extrapolated to complex older patients.
 
-Complex geriatric decisions are often organized around the 5Ms of geriatrics:
+In cardiovascular guidelines, fewer than **15%** of recommendations rest on the highest level of trial evidence. Complex geriatric decisions are often organized around the 5Ms of geriatrics:
 
 - Mentation
 - Medication
@@ -126,7 +126,7 @@ yes: Prioritize short-term quality of life, urgent symptom control, advance care
 no: If multimorbidity, functional impairment, or high treatment burden is present, shift to goal-directed Patient Priorities Care to weigh trade-offs (p. 350); otherwise apply single-disease clinical practice guidelines with structured self-management support (p. 349)
 ```
 
-<p class="section-sources">Sources: <a href="?chapter=25#p349">Hazzard p. 349–350</a></p>
+<p class="section-sources">Sources: <a href="?chapter=25#p349">Hazzard p. 349–350</a>; Harrison 22e, p. 29 (cardiovascular guideline evidence)</p>
 
 ## Disease-specific self-management support
 
@@ -323,7 +323,7 @@ His HbA1c has ranged from **7.5% to 7.8%** (a case baseline, not a universal tar
 | **6 scheduled clinicians** | Primary care and podiatry every 3 months; cardiology, endocrinology, and ophthalmology every 6 months; urology yearly |
 | **Monitoring, diet, and tests** | Twice-daily glucose checks; daily foot checks and weights; Dietary Approaches to Stop Hypertension (DASH) diet; quarterly HbA1c and metabolic panels; annual prostate-specific antigen (PSA), lipid panel, echocardiogram, and electrocardiogram |
 
-> Current practice (not the book): the American Geriatrics Society (AGS) Beers Criteria advise avoiding all sulfonylureas as first- or second-line monotherapy or add-on therapy unless there are substantial barriers to safer agents, because of higher cardiovascular-event, mortality and hypoglycemia risk; long-acting agents such as glyburide carry more prolonged hypoglycemia. The American Diabetes Association (ADA) recommends simplifying or de-intensifying complex regimens to reduce hypoglycemia and polypharmacy when the individualized HbA1c target allows. — AGS Beers Criteria, 2023; ADA Standards of Care, section 13 (Older Adults), 2022.
+> Current practice (not the book): the American Geriatrics Society (AGS) Beers Criteria advise avoiding all sulfonylureas as first- or second-line monotherapy or add-on therapy unless there are substantial barriers to safer agents, because of higher cardiovascular-event, mortality and hypoglycemia risk; long-acting agents such as glyburide carry more prolonged hypoglycemia. The American Diabetes Association (ADA) recommends de-intensifying insulin, sulfonylureas, and meglitinides, or switching to a low-hypoglycemia class, in people at high risk of hypoglycemia, and simplifying complex regimens, especially insulin. — AGS Beers Criteria, 2023; ADA Standards of Care, section 13 (Older Adults), 2026.
 
 After acute illness was ruled out, Mr. T's chief complaint is **weakness and fatigue** keeping him off church steps. Unilateral drug changes failed. His primary clinician lowered his beta-blocker and insulin, only for cardiology and endocrinology to raise them back. He and his wife feel frightened, wanting more energy, church attendance, and less "work of being a patient".
 
@@ -390,9 +390,9 @@ Both PPC and Whole Health rest on one unifying rule. **Adherence to evidence and
 
 ## Book quirks
 
-- Health Belief Model prevention level differs between text and table: text links it most often to primary prevention (p347), whereas Table 25-1 lists secondary prevention (p348).
-- Case of Mr. T lists primary care alongside podiatry, cardiology, endocrinology, ophthalmology, and urology, but describes all six clinicians in the text as "six specialists" (p357).
-- Figure 25-3 caption misprints "serial trails" instead of "serial trials" (p356, p358).
+- Health Belief Model prevention level differs between text and table: text links it most often to primary prevention (<a href="?chapter=25#p347">p. 347</a>), whereas Table 25-1 lists secondary prevention (<a href="?chapter=25#p348">p. 348</a>).
+- Case of Mr. T lists primary care alongside podiatry, cardiology, endocrinology, ophthalmology, and urology, but describes all six clinicians in the text as "six specialists" (<a href="?chapter=25#p357">p. 357</a>).
+- Figure 25-3 caption misprints "serial trails" instead of "serial trials" (<a href="?chapter=25#p356">pp. 356</a>, <a href="?chapter=25#p358">358</a>).
 
 ## Key numbers
 
@@ -417,14 +417,14 @@ Both PPC and Whole Health rest on one unifying rule. **Adherence to evidence and
 
 ## Israeli context
 
-**מעקב מחלות כרוניות בקופות החולים (דוח QICH – Quality Indicators in Community Healthcare, נתוני 2025).** ארבע קופות החולים בישראל מנהלות רישומים ממוחשבים של חולים כרוניים ונמדדות מדי שנה בתוכנית הלאומית למדדי איכות בקהילה. שיעור הימצאות הסוכרת במבוגרים (18+) הגיע ב־2025 ל־**11.0%** מתוקנן לגיל (**10.6%** בהגדרה המדויקת, כ־**648,786** חולים).
+**מעקב מחלות כרוניות בקופות החולים (דוח QICH, נתוני 2025).** ארבע קופות החולים בישראל מנהלות רישומים ממוחשבים של חולים כרוניים ונמדדות מדי שנה בתוכנית הלאומית למדדי איכות בקהילה. שיעור הימצאות הסוכרת במבוגרים (18+) הגיע ב־2025 ל־**11.0%** מתוקנן לגיל (**10.6%** בהגדרה המדויקת, כ־**648,786** חולים).
 
 | תחום כרוני (2025) | מדד איכות לאומי (QICH) | ביצוע ארצי (דוח 2026) |
 |---|---|---|
 | סוכרת (גיל 18–84) | ביצוע HbA1c; איזון (עד 7%, או עד 8% בגיל 75–84 ובוותיקים); חוסר איזון (מעל 9%) | **86.8%** ביצוע; **79.0%** מאוזנים; **7.1%** לא מאוזנים (שקף 34) |
-| סיבוכי סוכרת (גיל 18–84) | תיעוד eGFR (estimated glomerular filtration rate, קצב סינון כליתי משוער); חלבון בשתן; עיניים; איזון לח״ד (עד 140/90); בדיקת כף רגל | תיעוד eGFR ב־**90.3%**, חלבון בשתן **74.3%**, עיניים **71.4%**, לח״ד **79.4%**, כף רגל **63.7%** (שקפים 37, 42–43) |
-| הגנה כלייתית בסוכרת | טיפול ב־SGLT-2i (sodium–glucose cotransporter-2 inhibitor) ו/או GLP-1RA (glucagon-like peptide-1 receptor agonist) בחולי סוכרת עם פגיעה כלייתית | **75.4%**, עלייה מ־**53.8%** ב־2021 (שקף 39) |
-| מניעה שניונית לבבית | LDL (low-density lipoprotein) עד 55 מ״ג/ד״ל או סטטין בעצימות גבוהה לאחר צנתור/מעקפים (גיל 35–74) | **58.5%**; ב־2024: **76.3%** לפי סף עד 70 (שקף 100) |
+| סיבוכי סוכרת (גיל 18–84) | תיעוד eGFR (קצב סינון כלייתי משוער); חלבון בשתן; עיניים; איזון לח״ד (עד 140/90); בדיקת כף רגל | תיעוד eGFR ב־**90.3%**, חלבון בשתן **74.3%**, עיניים **71.4%**, לח״ד **79.4%**, כף רגל **63.7%** (שקפים 37, 42–43) |
+| הגנה כלייתית בסוכרת | טיפול ב־SGLT-2i ו/או GLP-1RA בחולי סוכרת עם פגיעה כלייתית | **75.4%**, עלייה מ־**53.8%** ב־2021 (שקף 39) |
+| מניעה שניונית לבבית | LDL עד 55 מ״ג/ד״ל או סטטין בעצימות גבוהה לאחר צנתור/מעקפים (גיל 35–74) | **58.5%**; ב־2024: **76.3%** לפי סף עד 70 (שקף 100) |
 
 **ניהול תרופות וריבוי תרופות בחולה הכרוני.** חוזר מינהל רפואה **3/2013** מחייב בדיקת מכלול הטיפול התרופתי בעת מרשם חדש, חידוש מרשם כרוני וסמוך לשחרור מאשפוז (סעיפים 4.1, 4.3), ממליץ על **בדיקה ייעודית שנתית** (סעיף 4.2) ומחייב מסירת **תמצית כתובה בעברית** עם שמות התכשירים באותיות לטיניות (סעיפים 5.1–5.5). בפועל, בדוח מבקר המדינה (יוני 2026) נמצא שב־2024 ביצעו קופות החולים בדיקות מובנות לריבוי תרופות רק לכ־**4%** מבני 65+, למרות שבאחת הקופות ל־**27%** מהם נרשמו מעל 7 תרופות.
 

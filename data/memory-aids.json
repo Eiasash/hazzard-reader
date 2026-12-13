@@ -5263,11 +5263,11 @@
             "items": [
               "Give reduced hypnotic doses slowly in increments; propofol causes hypotension, etomidate inhibits cortisol (not ideal in sepsis), and midazolam contributes to delirium.",
               "Halve opioid doses at 80 years or older; morphine-6-glucuronide accumulates in kidney failure, causing prolonged respiratory depression, while remifentanil clears rapidly.",
-              "Favor organ-independent cisatracurium (avoid pancuronium in kidney disease); confirm complete reversal with a nerve stimulator before extubation, because even slight residual block invites silent aspiration."
+              "Favor organ-independent cisatracurium (avoid pancuronium in kidney disease); confirm a quantitative train-of-four ratio of at least 0.9 at the adductor pollicis before extubation, because even slight residual block invites silent aspiration."
             ]
           }
         ],
-        "source": "Hazzard 8e, pp385–387, Table 28-1; ASA NMB Guideline, 2023; FDA labels (MS Contin 2026; Bridion 2025; cisatracurium besylate).",
+        "source": "Hazzard 8e, pp385–387, Table 28-1; European Society of Anaesthesiology and Intensive Care neuromuscular blockade guideline, 2023.",
         "tested": [],
         "revisionGroup": "Choose and monitor anesthesia"
       },
@@ -5285,7 +5285,7 @@
             ]
           }
         ],
-        "source": "Hazzard 8e, pp384, 388–389; REGAIN 2021/2024; RAGA 2022; ASRA 4th ed (2018); FDA Plavix label 2025; ASA Geriatric Advisory 2025.",
+        "source": "Hazzard 8e, pp384, 388–389; REGAIN 2021/2024; RAGA 2022; ASRA guidelines, 4th ed (2018) and 5th ed (2025).",
         "tested": [],
         "revisionGroup": "Choose and monitor anesthesia"
       },
@@ -5321,7 +5321,7 @@
             ]
           }
         ],
-        "source": "Hazzard 8e, pp390–391; Wildes et al., JAMA, 2019; FDA Precedex label, 2026.",
+        "source": "Hazzard 8e, pp390–391; Wildes et al., JAMA, 2019.",
         "tested": [],
         "revisionGroup": "Cognition and medicines"
       },
@@ -5339,7 +5339,7 @@
             ]
           }
         ],
-        "source": "Hazzard 8e, pp390–392, Tables 28-3 & 28-4; AGS 2015 POD Guideline; AGS Beers Criteria 2023; FDA labels (haloperidol 2026, ondansetron, Neurontin, ketorolac); Harrison 22e, pp98, 488.",
+        "source": "Hazzard 8e, pp390–392, Tables 28-3 & 28-4; AGS 2015 POD Guideline; AGS Beers Criteria 2023; MHRA haloperidol safety update, 2021; Harrison 22e, pp98, 488.",
         "tested": [],
         "revisionGroup": "Cognition and medicines"
       },
@@ -5529,11 +5529,11 @@
               "Delirium is the commonest surgical complication of older adults and is underrecognized; even without a surgical complication it lengthens stay and raises institutional discharge and readmission.",
               "Screen for delirium and for surgical complications separately, from a baseline cognitive check.",
               "Delirium raised postoperative cognitive dysfunction at 1 month but not at 2 or 6 months; after cancer surgery more patients improved (53%) than declined (12%) at 3 months.",
-              "Current practice: no antipsychotics to prevent delirium; dexmedetomidine is suggested for sedation in major surgery (American Psychiatric Association, 2025)."
+              "Current practice: test for delirium at least daily for 3 days, starting in the recovery room; no drug is suggested for routine prevention (European Society of Anaesthesiology and Intensive Care, 2023)."
             ]
           }
         ],
-        "source": "Hazzard 8e, p402; American Psychiatric Association Delirium Guideline 2025",
+        "source": "Hazzard 8e, p402; European Society of Anaesthesiology and Intensive Care postoperative delirium guideline, 2023",
         "revisionGroup": "Patient-centered surgical outcomes"
       },
       {
@@ -6288,7 +6288,7 @@
             ]
           }
         ],
-        "source": "Hazzard 8e, pp. 456–457, Figure 32-3. Harrison 22e, pp. 260–261, 267, 1082, 1086. Tonetti et al., 2018. Cao et al., Cochrane 2022. FDA labels (Peridex, Arestin, doxycycline 20 mg), 2024–2026.",
+        "source": "Hazzard 8e, pp. 456–457, Figure 32-3. Harrison 22e, pp. 260–261, 267, 1082, 1086. Tonetti et al., 2018. Cao et al., Cochrane 2022. European Federation of Periodontology guideline, 2020.",
         "tested": [],
         "revisionGroup": "Functions, infections, and caries"
       },
@@ -6305,7 +6305,7 @@
             ]
           }
         ],
-        "source": "Hazzard 8e, pp. 457–458, Table 32-4, Figure 32-4. Harrison 22e, pp. 266–267, 2876–2879. FDA labels (Salagen 2024, Evoxac 2026). BSR Sjögren Guideline, 2025.",
+        "source": "Hazzard 8e, pp. 457–458, Table 32-4, Figure 32-4. Harrison 22e, pp. 266–267, 2876–2879. BSR Sjögren Guideline, 2025.",
         "tested": [],
         "revisionGroup": "Dry mouth, senses, and mucosa"
       },
@@ -6335,11 +6335,11 @@
             "title": "",
             "items": [
               "Always remove dentures before examining; relieve the denture or stop the suspect drug, then biopsy any lesion unhealed at 2–3 weeks.",
-              "Medication-related osteonecrosis of the jaw (MRONJ): bare jawbone for more than 8 weeks, without jaw radiation; check the teeth before bone-modifying cancer therapy."
+              "Medication-related osteonecrosis of the jaw (MRONJ): bare jawbone for more than 8 weeks, without jaw radiation; very low risk with osteoporosis doses, highest with high cancer doses plus a tooth extraction. Check the teeth before any bone-modifying therapy."
             ]
           }
         ],
-        "source": "Hazzard 8e, pp. 459–461, Table 32-5, Figure 32-5. Harrison 22e, pp. 263, 266–267. MASCC/ISOO/ASCO 2019. AAOMS 2022.",
+        "source": "Hazzard 8e, pp. 459–461, Table 32-5, Figure 32-5. Harrison 22e, pp. 263, 266–267. MASCC/ISOO/ASCO 2019. European Calcified Tissue Society review, 2022.",
         "tested": [],
         "revisionGroup": "Dry mouth, senses, and mucosa"
       },
@@ -6421,11 +6421,11 @@
             "items": [
               "Ask about mouth pain and trouble chewing; remove dentures and retract the tongue with gauze to see the floor of the mouth.",
               "Report abscesses at once and note any antibiotic already started.",
-              "Amoxicillin 2 g only for the highest-risk hearts before gingival or mucosal procedures; clindamycin no longer recommended; no routine prophylaxis for prosthetic joints (American Heart Association 2021; American Dental Association 2015)."
+              "Amoxicillin 2 g only for the highest-risk hearts before gingival or mucosal procedures; clindamycin not recommended; no prophylaxis for prosthetic joints (European Society of Cardiology, 2023; Dutch orthopaedic and dental societies, 2017)."
             ]
           }
         ],
-        "source": "Hazzard 8e, pp. 463–465. Harrison 22e, p. 266. AHA Statement 2021 & Wallet Card 2026. ADA Prosthetic Joints Guideline, 2015.",
+        "source": "Hazzard 8e, pp. 463–465. Harrison 22e, p. 266. ESC endocarditis guideline, 2023. Dutch orthopaedic and dental societies, 2017.",
         "tested": [],
         "revisionGroup": "Function, screening, and long-term care"
       },
@@ -7034,7 +7034,7 @@
             ]
           }
         ],
-        "source": "Hazzard 8e, p527, 534–536 (local vaginal hormonal treatments table, p536); NAMS hormone therapy position statement, 2022 (PMID 35797481); Harrison 22e, pp3145, 3149, 3161; Estring label (DailyMed, 2026); Osphena label (openFDA, 2026)",
+        "source": "Hazzard 8e, p527, 534–536 (local vaginal hormonal treatments table, p536); NICE guideline NG23, 2024; Harrison 22e, pp3145, 3149, 3161; estradiol ring and ospemifene product information, 2026",
         "revisionGroup": "Vulva and vagina"
       },
       {
@@ -7050,7 +7050,7 @@
             ]
           }
         ],
-        "source": "Hazzard 8e, p527, 536–537 (criteria table for discontinuing cervical screening, p537); USPSTF cervical cancer screening recommendation, 2018; American Cancer Society cervical cancer screening guideline, 2020 (PMID 32729638); WHO cervical cancer fact sheet, 2026; Harrison 22e, pp516, 713",
+        "source": "Hazzard 8e, p527, 536–537 (criteria table for discontinuing cervical screening, p537); WHO cervical cancer fact sheet, 2026; Harrison 22e, pp516, 713",
         "revisionGroup": "Cervix, uterus and ovary"
       },
       {
@@ -7082,7 +7082,7 @@
             ]
           }
         ],
-        "source": "Hazzard 8e, p527, 539–540; USPSTF ovarian cancer screening, 2018 (PMID 29450531); RCOG Green-top Guideline 34, 2025 amendment; Harrison 22e, pp518, 710–712",
+        "source": "Hazzard 8e, p527, 539–540; RCOG Green-top Guideline 34, 2025 amendment; Harrison 22e, pp518, 710–712",
         "revisionGroup": "Cervix, uterus and ovary"
       },
       {
@@ -7098,7 +7098,7 @@
             ]
           }
         ],
-        "source": "Hazzard 8e, p540; NAMS hormone therapy position statement, 2022 (PMID 35797481); FDA press release on menopausal hormone therapy labeling, 10.11.2025; Harrison 22e, pp3143–3145",
+        "source": "Hazzard 8e, p540; NICE guideline NG23, 2024; Harrison 22e, pp3143–3148",
         "revisionGroup": "Menopause and hormone therapy"
       },
       {
@@ -7278,7 +7278,7 @@
             "items": [
               "In hypogonadal men (Testosterone Trials, meta-analysis) gains in libido, activity and erections are modest to moderate; the erection gain is smaller than with a PDE-5 inhibitor.",
               "Eugonadal men gain nothing; for a PDE-5 inhibitor nonresponder, add testosterone only in severe hypogonadism.",
-              "Current practice (not the book): in TRAVERSE, testosterone did not raise major cardiovascular events but raised atrial fibrillation, acute kidney injury, pulmonary embolism and fractures."
+              "In the TRAVERSE trial (2023), testosterone did not raise major cardiovascular events but raised atrial fibrillation, acute kidney injury, pulmonary embolism and fractures."
             ]
           }
         ],
@@ -7822,7 +7822,7 @@
             "items": [
               "Hypothesis: shared aging biology drives many chronic diseases at once, which is why age is the biggest shared risk factor for death from most of them (Figure 40-2).",
               "Trap: healthspan is healthy, active life before functional limitation and dependence; lifespan (usually the median) can include years with disability.",
-              "Trap: Hazzard counts 8 pillars; the 2023 canonical list has 12, adding disabled macroautophagy, chronic inflammation and dysbiosis (López-Otín, Cell 2023, not the book)."
+              "Trap: Hazzard counts 8 pillars; the 2023 canonical list has 12, adding disabled macroautophagy, chronic inflammation and dysbiosis (López-Otín, Cell 2023)."
             ]
           }
         ],
@@ -7870,9 +7870,9 @@
           {
             "title": "",
             "items": [
-              "The book's asterisk marks acarbose, protandim and 17-α-estradiol as mainly effective in males; nordihydroguaiaretic acid and aspirin also helped only males, and aspirin did not replicate in 2019.",
+              "Acarbose, protandim and 17-α-estradiol work mainly in males; nordihydroguaiaretic acid and aspirin also helped only males, and aspirin did not replicate in 2019.",
               "Trap: Table 40-3 lists metformin and exercise under healthspan plus lifespan, yet metformin alone did not extend lifespan in the Interventions Testing Program; only rapamycin plus metformin did.",
-              "Later cohorts (not the book): male-only gains with canagliflozin (+14% median), astaxanthin (+12%) and meclizine (+8%); fisetin did not extend lifespan."
+              "Later cohorts (2020, 2024): male-only gains with canagliflozin (+14% median), astaxanthin (+12%) and meclizine (+8%); fisetin did not extend lifespan."
             ]
           }
         ],
@@ -7889,7 +7889,7 @@
             "items": [
               "Senolytics kill senescent cells by blocking their anti-apoptotic defences; senomorphics only quiet the senescence-associated secretory phenotype.",
               "Book's human examples: a rapamycin analogue improved influenza vaccine response and cut reported infections; dasatinib plus quercetin was safe in idiopathic pulmonary fibrosis; Targeting Aging with Metformin (TAME) aims to make aging a regulatory drug target.",
-              "After the book: phase 3 RTB101 missed its endpoint (26% vs 25%), CALERIE achieved only 11.7% restriction, and dasatinib plus quercetin missed its bone endpoint in 60 women."
+              "Later trials: phase 3 RTB101 missed its endpoint (26% vs 25%), CALERIE achieved only 11.7% restriction, and dasatinib plus quercetin missed its bone endpoint in 60 women."
             ]
           }
         ],
@@ -9501,7 +9501,7 @@
             ]
           }
         ],
-        "source": "Hazzard 8e, Figure 48-1 and Table 48-3, p722–724; Yaffe et al., J Elder Abuse Negl, 2008; McGill EASI; USPSTF, JAMA, 2025",
+        "source": "Hazzard 8e, Figure 48-1 and Table 48-3, p722–724; Yaffe et al., J Elder Abuse Negl, 2008; McGill EASI",
         "tested": [
           {
             "sitting": "2022-Jun",
@@ -10878,7 +10878,7 @@
           {
             "title": "",
             "items": [
-              "Power (rate of force development) appears to fall faster than strength and matters more for function; strength falls faster than muscle mass.",
+              "Power (force × velocity) appears to fall faster than strength and matters more for function; strength falls faster than muscle mass.",
               "Trainability is preserved: older adults gain aerobic capacity and muscle size about as well as younger adults, with extra neural gains in strength.",
               "Threshold trap: the same fitness gain can greatly improve function in frail adults but barely changes healthy adults' basic daily activities."
             ]
@@ -10965,7 +10965,7 @@
             "items": [
               "Soft-tissue overuse injuries are by far the commonest; eccentric (lowering) work may add muscle injury.",
               "Sudden death rises briefly during vigorous bouts, yet regular activity lowers the overall risk.",
-              "Diabetes: watch for delayed hypoglycemia, care for the feet, and keep proliferative retinopathy away from isometric lifting with Valsalva."
+              "Diabetes: delay exercise if glucose is above 14 mmol/L (250 mg/dL) with ketones, watch for delayed hypoglycemia, care for the feet, and keep proliferative retinopathy away from isometric lifting with Valsalva."
             ]
           }
         ],
@@ -15109,7 +15109,7 @@
           {
             "title": "",
             "items": [
-              "Trap: patients want the physician to start the talk, early in the illness and honestly; do not wait for them to raise it (p1089).",
+              "Trap: patients want the physician to start the talk, early in the illness and honestly; do not wait for them to raise it ([p. 1089](?chapter=71#p1089)).",
               "Four barriers, four fixes (Table 71-1, p1090): time → protected, repeated short visits; training → communication courses such as VitalTalk; prognostic uncertainty → best, worst and most likely scenarios plus ePrognosis; fear of offending → make the talk routine for everyone and ask permission first."
             ]
           }
@@ -15125,9 +15125,9 @@
           {
             "title": "",
             "items": [
-              "Step 1 Prepare: protected time, the family the patient chooses, and a clinician premeeting to agree on agenda and prognosis before the patient hears it (p1090).",
-              "Step 2 asks two different preferences: how much information (and given to whom), and what decision role (alone, shared, or the doctor decides); a significant minority want less (p1090).",
-              "Second ASK = teach-back ('can you summarize what I just said?'); repeat the cycle in small chunks (p1091)."
+              "Step 1 Prepare: protected time, the family the patient chooses, and a clinician premeeting to agree on agenda and prognosis before the patient hears it ([p. 1090](?chapter=71#p1090)).",
+              "Step 2 asks two different preferences: how much information (and given to whom), and what decision role (alone, shared, or the doctor decides); a significant minority want less ([p. 1090](?chapter=71#p1090)).",
+              "Second ASK = teach-back ('can you summarize what I just said?'); repeat the cycle in small chunks ([p. 1091](?chapter=71#p1091))."
             ]
           }
         ],
@@ -15142,9 +15142,9 @@
           {
             "title": "",
             "items": [
-              "Emotion before information: answer the emotional cue first, with nonverbal empathy too (eye contact, open posture, leaning in, light touch when appropriate) (p1091).",
+              "Emotion before information: answer the emotional cue first, with nonverbal empathy too (eye contact, open posture, leaning in, light touch when appropriate) ([p. 1091](?chapter=71#p1091)).",
               "Respect = praise ('you've taken incredible care of your mother'); Support = 'No matter what decision we make, I'll be here for you' (Table 71-5, p1091).",
-              "Step 5 trap: you need not list every possible option, least of all those that conflict with the patient's goals; ask permission before recommending, and do not expect a hospice or nursing-home decision at one visit (p1091)."
+              "Step 5 trap: you need not list every possible option, least of all those that conflict with the patient's goals; ask permission before recommending, and do not expect a hospice or nursing-home decision at one visit ([p. 1091](?chapter=71#p1091))."
             ]
           }
         ],
@@ -15159,9 +15159,9 @@
           {
             "title": "",
             "items": [
-              "Trap: shouting raises vocal pitch, so a patient with hearing loss understands less; speak slightly louder and slower instead (p1092).",
-              "Working memory: one idea per sentence, no embedded clauses; confirm with teach-back (p1092).",
-              "Caregiver speaking for a capable patient: look at the patient, wait longer, no third person, redirect back to the patient (p1093). Older patients may also hide pain as 'normal for their age' (p1092)."
+              "Trap: shouting raises vocal pitch, so a patient with hearing loss understands less; speak slightly louder and slower instead ([p. 1092](?chapter=71#p1092)).",
+              "Working memory: one idea per sentence, no embedded clauses; confirm with teach-back ([p. 1092](?chapter=71#p1092)).",
+              "Caregiver speaking for a capable patient: look at the patient, wait longer, no third person, redirect back to the patient ([p. 1093](?chapter=71#p1093)). Older patients may also hide pain as 'normal for their age' ([p. 1092](?chapter=71#p1092))."
             ]
           }
         ],
@@ -15176,9 +15176,9 @@
           {
             "title": "",
             "items": [
-              "Feeding first, fevers second: of 323 proxies in advanced dementia, 40% recalled making at least one medical decision, most often about feeding (27%) and infections (21%) (p1092).",
-              "Foreshadow: proxies who understood the poor prognosis and expected complications were much less likely to choose burdensome interventions in the last 3 months, so teach the family early what is coming (p1092–1093).",
-              "Substituted judgment brings the patient's voice in ('Tell us about your mother') and eases guilt by framing the choice as hers; under best interest, clinician recommendations are encouraged, and persistent conflict goes to the medical center administration (p1093).",
+              "Feeding first, fevers second: of 323 proxies in advanced dementia, 40% recalled making at least one medical decision, most often about feeding (27%) and infections (21%) ([p. 1092](?chapter=71#p1092)).",
+              "Foreshadow: proxies who understood the poor prognosis and expected complications were much less likely to choose burdensome interventions in the last 3 months, so teach the family early what is coming ([pp. 1092–1093](?chapter=71#p1092)).",
+              "Substituted judgment brings the patient's voice in ('Tell us about your mother') and eases guilt by framing the choice as hers; under best interest, clinician recommendations are encouraged, and persistent conflict goes to the medical center administration ([p. 1093](?chapter=71#p1093)).",
               "Israel trap: an ordinary enduring power of attorney does not authorize Dying Patient Law decisions (Legal Capacity Law, chapter 2-1); use the Dying Patient Law forms. The law's own ladder mirrors the book's: directives, current wishes, prior worldview, best interest."
             ]
           }
@@ -15194,7 +15194,7 @@
           {
             "title": "",
             "items": [
-              "Multimorbidity is harder to forecast than metastatic cancer; uncertainty is a reason to frame the talk, not to skip it (p1093).",
+              "Multimorbidity is harder to forecast than metastatic cancer; uncertainty is a reason to frame the talk, not to skip it ([p. 1093](?chapter=71#p1093)).",
               "Give a range ('weeks to months'), not a date, and quote patients like this one rather than predicting this one (Table 71-7, p1094)."
             ]
           }
@@ -15210,9 +15210,9 @@
           {
             "title": "",
             "items": [
-              "Most want to know, but culture, religion and past illness shape how much; the Invitation step asks before telling (p1094).",
+              "Most want to know, but culture, religion and past illness shape how much; the Invitation step asks before telling ([p. 1094](?chapter=71#p1094)).",
               "Empathize trap: resist the urge to make things better (no premature reassurance); say 'I wish I had better news' (Table 71-8, p1095).",
-              "Poor delivery harms the clinician too: anxiety now, regret and burnout later (p1094). VitalTalk GUIDE (Get ready, Understand, Inform, Demonstrate empathy, Equip) is the alternative the book names (p1094)."
+              "Poor delivery harms the clinician too: anxiety now, regret and burnout later ([p. 1094](?chapter=71#p1094)). VitalTalk GUIDE (Get ready, Understand, Inform, Demonstrate empathy, Equip) is the alternative the book names ([p. 1094](?chapter=71#p1094))."
             ]
           }
         ],
@@ -15227,10 +15227,10 @@
           {
             "title": "",
             "items": [
-              "Trap: tube feeding is no better for death or aspiration pneumonia, and appears to add agitation, restraints, hospital visits and pressure ulcers; American Geriatrics Society Choosing Wisely: no percutaneous feeding tubes, offer oral assisted feeding (p1094).",
-              "Start feeding talks early, while the patient can still say what they want; rule out reversible causes first; ask 'What do you hope a feeding tube would do?' (p1094–1095).",
+              "Trap: tube feeding is no better for death or aspiration pneumonia, and appears to add agitation, restraints, hospital visits and pressure ulcers; American Geriatrics Society Choosing Wisely: no percutaneous feeding tubes, offer oral assisted feeding ([p. 1094](?chapter=71#p1094)).",
+              "Start feeding talks early, while the patient can still say what they want; rule out reversible causes first; ask 'What do you hope a feeding tube would do?' ([pp. 1094–1095](?chapter=71#p1094)).",
               "Israel trap: for a dying patient without capacity, food and fluids are accompanying treatment that must not be withheld even against an advance directive (Dying Patient Law §16); only in the final stage may food be withheld, and fluids only if they cause suffering or harm (§17). The 2016 Ministry of Health National Panel prefers slow careful oral feeding: no automatic percutaneous endoscopic gastrostomy (PEG), and no PEG in acute illness or the final stage.",
-              "Beyond resuscitation: ask about hospitalization, what matters most at the end, and where they want to die; bring the surrogate so nuances beyond the forms are heard (p1095)."
+              "Beyond resuscitation: ask about hospitalization, what matters most at the end, and where they want to die; bring the surrogate so nuances beyond the forms are heard ([p. 1095](?chapter=71#p1095))."
             ]
           }
         ],
@@ -19897,9 +19897,9 @@
           {
             "title": "",
             "items": [
-              "Never-smoker with lung cancer: think woman, adenocarcinoma and a targetable driver (EGFR, ALK) (p1421).",
-              "Ask about asbestos, radon, construction or shipyard work, diesel, cooking or heating smoke, and prior chest radiation (worse in smokers) (p1421).",
-              "Screening trap in the old: trials enrolled few older adults and over 96% of positive screens were false positives; weigh competing mortality, overdiagnosis and biopsy harm (p1422)."
+              "Never-smoker with lung cancer: think woman, adenocarcinoma and a targetable driver (EGFR, ALK) ([p. 1421](?chapter=91#p1421)).",
+              "Ask about asbestos, radon, construction or shipyard work, diesel, cooking or heating smoke, and prior chest radiation (worse in smokers) ([p. 1421](?chapter=91#p1421)).",
+              "Screening trap in the old: trials enrolled few older adults and over 96% of positive screens were false positives; weigh competing mortality, overdiagnosis and biopsy harm ([p. 1422](?chapter=91#p1422))."
             ]
           }
         ],
@@ -19915,8 +19915,8 @@
             "title": "",
             "items": [
               "Lambert–Eaton versus myasthenia: weakness with dry mouth, orthostasis and depressed reflexes; brief exercise or 20–50 Hz stimulation gives an incremental response; treat the cancer plus 3,4-diaminopyridine and pyridostigmine (Harrison 22e, Chap. 459).",
-              "Shoulder pain plus Horner syndrome = Pancoast tumor at the apex; facial swelling with dilated neck and chest veins = superior vena cava syndrome, often small-cell or right-sided (p1424).",
-              "Solitary asymptomatic brain metastasis after curative treatment: stereotactic radiosurgery, sparing the late cognitive harm of whole-brain radiation (p1424)."
+              "Shoulder pain plus Horner syndrome = Pancoast tumor at the apex; facial swelling with dilated neck and chest veins = superior vena cava syndrome, often small-cell or right-sided ([p. 1424](?chapter=91#p1424)).",
+              "Solitary asymptomatic brain metastasis after curative treatment: stereotactic radiosurgery, sparing the late cognitive harm of whole-brain radiation ([p. 1424](?chapter=91#p1424))."
             ]
           }
         ],
@@ -19938,10 +19938,10 @@
           {
             "title": "",
             "items": [
-              "Central mass → bronchoscopy; outer third → navigational bronchoscopy, radial ultrasound or needle; nodes → endobronchial or endoscopic ultrasound, or mediastinoscopy (left upper lobe); a reachable distant lesion → biopsy it, it stages too (p1424).",
-              "Trap: one negative pleural cytology does not exclude pleural spread; tap again or do thoracoscopy (p1424).",
-              "PET/CT is for the operable candidate's mediastinum; if CT already shows metastases it rarely changes management (p1425).",
-              "Panel for every advanced non–small-cell lung cancer: EGFR, ALK, ROS1, RET, MET, NTRK, BRAF, plus ERBB2 and KRAS (p1425)."
+              "Central mass → bronchoscopy; outer third → navigational bronchoscopy, radial ultrasound or needle; nodes → endobronchial or endoscopic ultrasound, or mediastinoscopy (left upper lobe); a reachable distant lesion → biopsy it, it stages too ([p. 1424](?chapter=91#p1424)).",
+              "Trap: one negative pleural cytology does not exclude pleural spread; tap again or do thoracoscopy ([p. 1424](?chapter=91#p1424)).",
+              "PET/CT is for the operable candidate's mediastinum; if CT already shows metastases it rarely changes management ([p. 1425](?chapter=91#p1425)).",
+              "Panel for every advanced non–small-cell lung cancer: EGFR, ALK, ROS1, RET, MET, NTRK, BRAF, plus ERBB2 and KRAS ([p. 1425](?chapter=91#p1425))."
             ]
           }
         ],
@@ -19956,11 +19956,11 @@
           {
             "title": "",
             "items": [
-              "Medically inoperable early cancer (severe COPD, heart disease, diabetes): stereotactic body radiotherapy, not observation (p1425).",
-              "STARS/ROSEL trap: SBRT beat lobectomy on 3-year survival in operable patients, but the trials were small and the gap may reflect surgical deaths; surgery stays standard (p1426).",
-              "Adjuvant chemotherapy helps stage II most; its trials had median age 60–65 and excluded people ≥75; given late after a slow recovery it still works; there are no data for it after SBRT (p1426).",
-              "Postoperative radiation only for a positive margin; in N2 disease Lung ART showed more cardiopulmonary toxicity and no survival gain (p1426).",
-              "Stage III: chest-wall T3 → assess for surgery; N2 → usually no upfront surgery; concurrent chemoradiation for the fit, with more esophagitis and neutropenia (p1426)."
+              "Medically inoperable early cancer (severe COPD, heart disease, diabetes): stereotactic body radiotherapy, not observation ([p. 1425](?chapter=91#p1425)).",
+              "STARS/ROSEL trap: SBRT beat lobectomy on 3-year survival in operable patients, but the trials were small and the gap may reflect surgical deaths; surgery stays standard ([p. 1426](?chapter=91#p1426)).",
+              "Adjuvant chemotherapy helps stage II most; its trials had median age 60–65 and excluded people ≥75; given late after a slow recovery it still works; there are no data for it after SBRT ([p. 1426](?chapter=91#p1426)).",
+              "Postoperative radiation only for a positive margin; in N2 disease Lung ART showed more cardiopulmonary toxicity and no survival gain ([p. 1426](?chapter=91#p1426)).",
+              "Stage III: chest-wall T3 → assess for surgery; N2 → usually no upfront surgery; concurrent chemoradiation for the fit, with more esophagitis and neutropenia ([p. 1426](?chapter=91#p1426))."
             ]
           }
         ],
@@ -19975,8 +19975,8 @@
           {
             "title": "",
             "items": [
-              "Drivers cluster in never or light smokers and are usually mutually exclusive; MET exon 14 skipping tends to affect older women (p1427).",
-              "Osimertinib also blocks T790M, the commonest resistance mutation to earlier EGFR inhibitors; its benefit held in the 46% of FLAURA patients aged ≥65 (p1427–1428).",
+              "Drivers cluster in never or light smokers and are usually mutually exclusive; MET exon 14 skipping tends to affect older women ([p. 1427](?chapter=91#p1427)).",
+              "Osimertinib also blocks T790M, the commonest resistance mutation to earlier EGFR inhibitors; its benefit held in the 46% of FLAURA patients aged ≥65 ([pp. 1427–1428](?chapter=91#p1427)).",
               "Watch osimertinib for pneumonitis, cardiomyopathy and QT prolongation, and dabrafenib plus trametinib for fever, uveitis and skin squamous cell cancers (Table 91-2, p1428)."
             ]
           }
@@ -19992,10 +19992,10 @@
           {
             "title": "",
             "items": [
-              "Pembrolizumab alone had fewer severe adverse events than chemotherapy (27% vs 53%) (p1427).",
-              "Immune adverse events hit skin, colon, thyroid, lung, pituitary and liver; most settle with steroids and holding the drug; rates were similar above age 75 (p1427).",
-              "Age alone does not bar chemotherapy: fit older adults get 4–6 cycles of a platinum doublet, with pemetrexed for nonsquamous disease (p1429).",
-              "In older subgroups, ramucirumab added nothing to docetaxel, and maintenance pemetrexed delayed progression without longer survival (p1431)."
+              "Pembrolizumab alone had fewer severe adverse events than chemotherapy (27% vs 53%) ([p. 1427](?chapter=91#p1427)).",
+              "Immune adverse events hit skin, colon, thyroid, lung, pituitary and liver; most settle with steroids and holding the drug; rates were similar above age 75 ([p. 1427](?chapter=91#p1427)).",
+              "Age alone does not bar chemotherapy: fit older adults get 4–6 cycles of a platinum doublet, with pemetrexed for nonsquamous disease ([p. 1429](?chapter=91#p1429)).",
+              "In older subgroups, ramucirumab added nothing to docetaxel, and maintenance pemetrexed delayed progression without longer survival ([p. 1431](?chapter=91#p1431))."
             ]
           }
         ],
@@ -20010,10 +20010,10 @@
           {
             "title": "",
             "items": [
-              "Limited stage = fits one radiation port (up to stage IIIB); extensive = stage IV (p1431).",
-              "Carboplatin can replace cisplatin in older or cisplatin-intolerant patients, in either stage (p1431).",
-              "Prophylactic cranial irradiation in limited-stage responders: survival gain even at 70–80, but late cognitive harm, possibly more with baseline mild cognitive impairment; in imaging-followed extensive stage one study linked it to worse survival (p1432).",
-              "Resistant relapse: topotecan is very toxic for little gain; lurbinectedin (35.2% response) has manageable toxicity with granulocyte colony-stimulating factor support (p1432)."
+              "Limited stage = fits one radiation port (up to stage IIIB); extensive = stage IV ([p. 1431](?chapter=91#p1431)).",
+              "Carboplatin can replace cisplatin in older or cisplatin-intolerant patients, in either stage ([p. 1431](?chapter=91#p1431)).",
+              "Prophylactic cranial irradiation in limited-stage responders: survival gain even at 70–80, but late cognitive harm, possibly more with baseline mild cognitive impairment; in imaging-followed extensive stage one study linked it to worse survival ([p. 1432](?chapter=91#p1432)).",
+              "Resistant relapse: topotecan is very toxic for little gain; lurbinectedin (35.2% response) has manageable toxicity with granulocyte colony-stimulating factor support ([p. 1432](?chapter=91#p1432))."
             ]
           }
         ],
@@ -20028,10 +20028,10 @@
           {
             "title": "",
             "items": [
-              "Most patients on palliative chemotherapy thought it might cure; misunderstanding trended higher at 70–79 and was unrelated to education, so state the goal of treatment plainly (p1432).",
-              "Cisplatin needs three antiemetics: dexamethasone, a 5-hydroxytryptamine type 3 antagonist and a neurokinin-1 antagonist (p1433).",
-              "Fatigue: steroids beat usual care and methylphenidate; taxane neuropathy: gabapentin (p1433).",
-              "Performance status oversimplifies older adults; in ESOGIA (≥70, stage IV) geriatric-assessment-directed treatment kept survival with less toxicity (p1433)."
+              "Most patients on palliative chemotherapy thought it might cure; misunderstanding trended higher at 70–79 and was unrelated to education, so state the goal of treatment plainly ([p. 1432](?chapter=91#p1432)).",
+              "Cisplatin needs three antiemetics: dexamethasone, a 5-hydroxytryptamine type 3 antagonist and a neurokinin-1 antagonist ([p. 1433](?chapter=91#p1433)).",
+              "Fatigue: steroids beat usual care and methylphenidate; taxane neuropathy: gabapentin ([p. 1433](?chapter=91#p1433)).",
+              "Performance status oversimplifies older adults; in ESOGIA (≥70, stage IV) geriatric-assessment-directed treatment kept survival with less toxicity ([p. 1433](?chapter=91#p1433))."
             ]
           }
         ],

@@ -2,7 +2,7 @@
 
 # Elder Mistreatment
 
-Elder mistreatment — physical, sexual or psychological abuse, neglect, abandonment and financial exploitation — is common and underrecognized: studies suggest as many as 10% of community-dwelling older adults are affected each year, yet as few as 1 in 24 cases reach the authorities (p720). With no reliable forensic marker yet, a high index of suspicion, separate interviews and a system-by-system examination are the tools for finding it (pp719, 722–724); management starts with the victim's safety and turns on decision-making capacity (pp723–725). In Israel, a reasonable ground to think that the person responsible for a helpless older adult has harmed or neglected him obliges the physician to report (Israeli context, below).
+Elder mistreatment — physical, sexual or psychological abuse, neglect, abandonment and financial exploitation — is common and underrecognized: studies suggest as many as 10% of community-dwelling older adults are affected each year, yet as few as 1 in 24 cases reach the authorities (<a href="?chapter=48#p720">p. 720</a>). With no reliable forensic marker yet, a high index of suspicion, separate interviews and a system-by-system examination are the tools for finding it (<a href="?chapter=48#p719">pp. 719</a>, <a href="?chapter=48#p722">722–724</a>); management starts with the victim's safety and turns on decision-making capacity (<a href="?chapter=48#p723">pp. 723–725</a>). In Israel, a reasonable ground to think that the person responsible for a helpless older adult has harmed or neglected him obliges the physician to report (Israeli context, below).
 
 ## Definitions and forms of mistreatment
 
@@ -82,7 +82,7 @@ Victim disability relates inconsistently to mistreatment. Instead, **perpetrator
 | Dependency and caregiver stress | Victim frailty or cognitive disability creates overwhelming impairments in activities of daily living (ADL) and care demands |
 | Abuser psychopathology | Personality disorders, undertreated schizophrenia, alcoholism, or other substance misuse in the perpetrator |
 
-Discerning which mechanism drives the mistreatment allows the team to match the response to the household. For example, a victim with severe chronic obstructive pulmonary disease abused by a child-caregiver with schizophrenia needs an entirely different set of interventions from a spouse with progressive dementia whose lifelong domestic violence is now worsening (p723).
+Discerning which mechanism drives the mistreatment allows the team to match the response to the household. For example, a victim with severe chronic obstructive pulmonary disease abused by a child-caregiver with schizophrenia needs an entirely different set of interventions from a spouse with progressive dementia whose lifelong domestic violence is now worsening (<a href="?chapter=48#p723">p. 723</a>).
 
 <p class="section-sources">Sources: <a href="?chapter=48#p721">Hazzard p. 721–722</a></p>
 
@@ -242,11 +242,13 @@ The social worker forwards the report with a recommendation to the police. Polic
 
 ## Mistreatment in long-term care
 
-**Resident-to-resident aggression is now the larger institutional concern.** Safeguards since the 1970s include criminal background checks, independent complaint review, and restraint minimization. Failing to implement a reasonable care plan may constitute neglect or abuse. Staff-on-resident abuse is probably far less common under scrutiny, whereas resident-to-resident verbal, physical, and sexual mistreatment is probably far more common: there are no prevalence data, but indirect evidence suggests it is highly prevalent.
+**Resident-to-resident aggression is now the larger institutional concern.** Safeguards since the 1970s include criminal background checks, independent complaint review, and restraint minimization. Failing to implement a reasonable care plan may constitute neglect or abuse. Staff-on-resident abuse is probably far less common under scrutiny, whereas resident-to-resident verbal, physical, and sexual mistreatment is probably far more common. Hazzard notes no prevalence data, only indirect evidence that it is highly prevalent; a later study measured it (below).
 
 Over 50% of nursing aides report being hit by a resident in the past year. These blows typically come during direct care; with dementia and behavioral disturbance common in long-term care, similar aggression between residents is likely frequent. Assisted-living and board-and-care facilities face far less regulation while caring for sicker residents, and abuse data there remain scarce. Clinicians may encounter institutional mistreatment either inside facilities or in the ED.
 
-<p class="section-sources">Sources: <a href="?chapter=48#p725">Hazzard p. 725–726</a></p>
+> **Current data: resident-to-resident mistreatment.** A 1-month study followed 2,011 residents across 10 nursing homes. Overall, 20.2% experienced at least one mistreatment event (verbal 9.1%, physical 5.2%, sexual 0.6%).
+
+<p class="section-sources">Sources: <a href="?chapter=48#p725">Hazzard p. 725–726</a>; <a href="https://pubmed.ncbi.nlm.nih.gov/27295575/">Lachs et al. Ann Intern Med, 2016</a></p>
 
 ## Book quirks
 
@@ -264,15 +266,16 @@ Over 50% of nursing aides report being hit by a resident in the past year. These
 | As few as 1 in 24 | Estimated proportion of mistreatment cases identified by authorities | — |
 | 3× | Mortality risk multiplier associated with elder mistreatment | — |
 | > 5 cm | Bruises more often large (> 5 cm) in physical abuse (face, lateral right arm, posterior torso; one study) | — |
-| 22% vs 3% | Left cheek or zygoma injury: abuse versus accidental fall (Rosen et al. 2020; the book names the sites without figures) | — |
-| 15% vs 0% | Neck injury frequency: abuse versus accidental fall (Rosen et al. 2020) | — |
-| 6% vs 0% | Ear injury frequency: abuse versus accidental fall (Rosen et al. 2020) | — |
+| 22% vs 3% | Left cheek or zygoma injury: abuse versus accidental fall | — |
+| 15% vs 0% | Neck injury frequency: abuse versus accidental fall | — |
+| 6% vs 0% | Ear injury frequency: abuse versus accidental fall | — |
 | 5 + 1 items | Elder Abuse Suspicion Index (EASI) over 12 months; "yes" on Q2–6 prompts concern | — |
 | 0.47 / 0.75 | EASI sensitivity / specificity, validated only in cognitively intact primary-care patients | — |
 | > 50% | Long-term care nursing aides hit by a resident yearly | — |
+| 20.2% | Monthly resident-to-resident mistreatment in long-term care | — |
 | Caregiver-present silence | Refusal to answer while caregiver is present signals psychological mistreatment; interview patient alone | 2022 |
 
-<p class="section-sources">Sources: <a href="?chapter=48#p719">Hazzard pp. 719–726</a></p>
+<p class="section-sources">Sources: <a href="?chapter=48#p719">Hazzard pp. 719–726</a>; Rosen et al., Ann Emerg Med, 2020; Lachs et al., Ann Intern Med, 2016</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-632ba530eb4611e16d60adfe,mcq-e8ba38432f0a33923c977eb3,mcq-e3c3ec0e57070e39c010d2fe">Asked 3x · 2026, 2023, 2022</a></p>
 
 ## Israeli context

@@ -93,7 +93,7 @@ The **National Institute on Aging (NIA)** runs the Interventions Testing Program
 
 Sex and replication details change how these results read, both in the program and in <a href="?chapter=40#book-table-40-3">Table 40-3</a>:
 
-- Mainly in males: the book marks acarbose, protandim, and 17-α-estradiol as mainly effective in males. Nordihydroguaiaretic acid (NDGA) and aspirin also extended lifespan only in males in their first program reports (Strong et al. 2008; Harrison et al. 2014).
+- Mainly in males: acarbose, protandim, and 17-α-estradiol. Nordihydroguaiaretic acid (NDGA) and aspirin also extended lifespan only in males in their first program reports (Strong et al. 2008; Harrison et al. 2014).
 - Aspirin caveat: no benefit at either of two doses in a 2019 program cohort (Miller et al. 2019).
 - Both sexes: rapamycin (larger effect in females) and glycine (small 4%–6% gain) (Miller et al. 2014, 2019).
 - Metformin: alone (0.1% of the diet) it did not extend lifespan in the program; only the rapamycin-plus-metformin combination counted (Strong et al. 2016). Table 40-3 still lists metformin and exercise under healthspan plus lifespan.
@@ -219,7 +219,7 @@ Four major classes of candidate aging biomarkers are currently under study. Each
 | Multivariable blood panels | A five-biomarker index: insulin-like growth factor 1 (IGF-1), insulin-like growth factor-binding protein 3 (IGFBP-3), N-terminal pro-B-type natriuretic peptide (NT-proBNP), dehydroepiandrosterone sulfate (DHEAS), and IL-6 (Sanders et al. 2019) | Hazard ratio for death 1.30 per index point; it attenuated the age–mortality association by 25%. Still prognostic tools, not validated surrogates |
 | Physiologic composites | Homeostatic dysregulation, phenotypic age, and the **Klemera-Doubal method (KDM)** estimate biological age against a reference population | Post-hoc CALERIE analysis showed 2 years of calorie restriction slowed KDM physiologic-age advancement |
 | Telomere length | Progressive erosion limits a cell's replicative capacity in vitro (the Hayflick limit) | Wide inter-individual and temporal variability in peripheral white blood cell telomere length limits clinical use |
-| Epigenetic clocks | Calibrate DNA methylation patterns to chronologic age, phenotypes, or biomarkers | Detect age-related disease, predict mortality, and flag people physiologically older than their age; a few small studies suggest methylation can change with an intervention (CALERIE calorie restriction slowed DunedinPACE but not PhenoAge or GrimAge — Waziry et al., *Nat Aging*, 2023, not the book) |
+| Epigenetic clocks | Calibrate DNA methylation patterns to chronologic age, phenotypes, or biomarkers | Detect age-related disease, predict mortality, and flag people physiologically older than their age; a few small studies suggest methylation can change with an intervention (CALERIE calorie restriction slowed DunedinPACE but not PhenoAge or GrimAge — Waziry et al., *Nat Aging*, 2023) |
 
 <p class="section-sources">Sources: <a href="?chapter=40#p601">Hazzard pp. 601–602</a></p>
 
@@ -266,19 +266,19 @@ Geriatricians must build **geroscience fluency** today to counsel patients accur
 
 | Number | What it means | Asked? |
 |---|---|---|
-| 8 / 12 | Aging pillars in Hazzard (8) vs. the 2023 canonical hallmarks (12, not the book) | — |
+| 8 / 12 | Aging pillars in Hazzard (8) vs. the 2023 canonical hallmarks (12) | — |
 | Up to 40% | Rodent lifespan gain from food restriction without malnutrition, first seen in the 1930s | — |
 | 7 of 26 | Drugs that significantly extended mouse lifespan in the Interventions Testing Program (plus rapamycin + metformin) | — |
 | 4 → 3 | Four shared predisposing factors predict three syndromes: urinary incontinence, falls, functional dependence | — |
 | 2 models | Geroscience trial designs: healthspan (slow decline) vs. resilience (acute stressor) | — |
-| 25% | CALERIE prescribed calorie restriction for 2 years in nonobese adults (11.7% achieved, not the book) | — |
+| 25% | CALERIE prescribed calorie restriction for 2 years in nonobese adults; 11.7% was achieved | — |
 | 30 days | Resilience-trial endpoint example: survival after myocardial infarction | — |
 | 6 criteria | Progressive steps to validate an aging biomarker (Table 40-5) | — |
 | 2 prerequisites | Step 6 (mediation) needs an accepted geroscience outcome and an intervention proven to change it | — |
 | 1.30 | Hazard ratio for death per point of a five-biomarker blood index | — |
-| 0 | Drugs approved to treat aging: use clinical judgment ahead of rigorous trials and approval | — |
+| 0 drugs | None is approved to treat aging; counsel patients against unproven commercial regimens | — |
 
-<p class="section-sources">Sources: <a href="?chapter=40#p593">Hazzard pp. 593–602</a></p>
+<p class="section-sources">Sources: <a href="?chapter=40#p593">Hazzard pp. 593–602</a>; López-Otín et al., <em>Cell</em>, 2023; Ravussin et al., <em>J Gerontol A</em>, 2015</p>
 
 ## Test yourself
 
