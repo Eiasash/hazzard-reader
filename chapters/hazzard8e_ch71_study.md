@@ -2,7 +2,7 @@
 
 # Effective Communication Strategies For Patients with Serious Illness
 
-Older adults are living longer with multiple chronic conditions, so most people nearing the end of life now navigate prolonged noncancer trajectories—such as heart failure, chronic obstructive pulmonary disease (COPD), or dementia—rather than a single predictable terminal phase. Serious-illness communication is a longitudinal clinical skill that aligns treatments with what matters most to each patient (function, comfort, and family support), using structured frameworks (ASK–TELL–ASK, NURSE, and SPIKES), age-appropriate sensory and cognitive adaptations, and disciplined surrogate decision-making.
+Older adults are living longer with multiple chronic conditions, so most hospice diagnoses are now noncancer illnesses—such as heart failure, chronic obstructive pulmonary disease (COPD), or dementia—with long trajectories of chronic illness and decline. Serious-illness communication is a longitudinal clinical skill that aligns treatments with what matters most to each patient (function, comfort, and family support), using structured frameworks (ASK–TELL–ASK, NURSE, and SPIKES), age-appropriate sensory and cognitive adaptations, and disciplined surrogate decision-making.
 
 ## Rationale, communication gaps, and provider barriers
 
@@ -12,7 +12,7 @@ Advance care planning (ACP) is an ongoing process rather than a one-time legal f
 
 ### Communication gaps and provider barriers
 
-In a systematic review, **61%–91%** of older adults wanted physicians to start early, honest end-of-life (EOL) discussions. Yet across separate cohorts, only 2%–29% of frail older adults had discussed EOL plans with a clinician. Across 60 recorded advance directive (AD) visits, physicians spoke 70% of the time. They explored patient values in detail `<33%` of the time.
+In a systematic review, **61%–91%** of older adults wanted to discuss their end-of-life (EOL) care with their providers. They wanted physicians to start these talks, early and honestly. Yet across separate cohorts, only 2%–29% of frail older adults had discussed EOL plans with a clinician. Across 60 recorded advance directive (AD) visits, physicians spoke 70% of the time. They explored patient values in detail `<33%` of the time.
 
 ```chart
 type: bar
@@ -33,21 +33,21 @@ Four recurring clinician barriers explain much of this gap. Each has a practical
 | Time constraints | Reserve dedicated visits for goals-of-care (GOC) and ACP talks. Work iteratively in small chunks and use reflection tools such as prepareforyourcare.org. |
 | Limited training | Pursue structured communication training across medical school, residency, and continuing medical education (CME), such as VitalTalk or the Academy of Communication in Healthcare. |
 | Prognostic uncertainty | Acknowledge uncertainty upfront and frame expectations using best-case, worst-case, and most likely scenarios. Supplement clinical judgment with prognostic indexes such as ePrognosis. |
-| Fear of distressing patients | Normalize GOC and ACP talks as routine care for all older adults. Ask explicit permission and gauge how much information the patient wants. |
+| Fear of offending patients | Normalize GOC and ACP talks as routine care for all older adults. Ask explicit permission and gauge how much information the patient wants. |
 
 ### Impact of end-of-life discussions
 
-Effective communication improves diagnostic accuracy, health outcomes, treatment adherence, and satisfaction. Contrary to clinician fears, **EOL discussions do not increase patient depression or worry**. Instead, these talks improve quality of life (QoL) and quality of dying.
+Effective communication improves diagnostic accuracy, health outcomes, treatment adherence, and satisfaction. Contrary to clinician fears, **EOL discussions were not associated with more patient depression or worry** in one advanced cancer cohort. Effective EOL communication is associated with less intensive care, better quality of life (QoL), and better quality of dying.
 
-In advanced cancer (332 dyads), EOL talks reshaped care near death. These conversations lowered major depression in bereaved caregivers and changed treatment rates:
+In that cohort (332 patient–caregiver pairs), EOL talks were associated with less aggressive care near death, and aggressive care was in turn associated with more major depression in bereaved caregivers. Associations with care near death:
 - Mechanical ventilation: adjusted odds ratio (OR) 0.26
 - Cardiopulmonary resuscitation (CPR): OR 0.16
 - Intensive care unit (ICU) admission: OR 0.35
 - Earlier hospice referral: OR 1.65
 
-Therefore, American Society of Clinical Oncology (ASCO) guidelines recommend early interdisciplinary specialist palliative care. Clinicians should provide it alongside active disease-directed therapy and caregiver support.
+American Society of Clinical Oncology (ASCO) guidelines also recommend early interdisciplinary specialist palliative care. Clinicians should provide it alongside active disease-directed therapy and caregiver support.
 
-<p class="section-sources">Sources: <a href="?chapter=71#p1089">Hazzard p. 1089–1090</a></p>
+<p class="section-sources">Sources: <a href="?chapter=71#p1089">Hazzard p. 1089–1090</a>; Wright et al. <em>JAMA</em> 2008 (abstract).</p>
 
 ## Six-step approach to serious-illness communication
 
@@ -98,7 +98,7 @@ Emotional reactions require empathy before clinical problem-solving. Use **NURSE
 
 Age-related sensory loss, working-memory decline, and slower processing shape communication with older adults. Psychosocial stressors such as lost autonomy or identity also affect visits. Clinicians often spend less time and act more paternalistically. Older patients may dismiss treatable pain as normal aging.
 
-**Hearing loss is the third most common chronic condition** in older adults. Extra listening effort reduces capacity to encode long-term memories, draw inferences, and follow complex discussions. Speak slightly louder, slightly slower, and clearly, but never shout. Shouting raises vocal pitch and worsens speech comprehension in high-frequency hearing loss.
+**Hearing loss is the third most common chronic condition** in older adults. Extra listening effort may reduce capacity to encode long-term memories, draw inferences, and follow complex discussions. Speak slightly louder, slightly slower, and clearly, but avoid shouting. Shouting raises vocal pitch, making speech harder for people with hearing impairment to understand.
 
 Optimize the room for lip-reading and clear audio. Use these practical steps during every visit:
 - Sit directly facing the patient with eye contact and lips at face level.
@@ -111,9 +111,9 @@ Declining working memory impairs processing of embedded clauses. Break informati
 
 Inviting patient-identified caregivers and future surrogate decision-makers into GOC talks ensures they understand the patient's wishes firsthand. However, caregivers often slip into speaking for a capable older adult. **Keep caregiver input supplemental** by maintaining direct eye contact with the patient and allowing extra response time. Avoid third-person references and redirect the conversation back to the patient.
 
-When advanced dementia or acute delirium precludes independent choice, structured surrogate guidance is essential. Among 323 nursing home proxies followed for 18 months, 40% (38.1% exact) recalled making a medical decision. Those decisions most often involved feeding (27%; 27.2% exact) and infections (21%; 20.7% exact).
+When advanced dementia or acute delirium precludes independent choice, structured surrogate guidance is essential. Among 323 health care proxies of nursing home residents with advanced dementia, followed for 18 months, 40% recalled making at least one medical decision. Those decisions most often involved feeding (27%) and infections (21%).
 
-In the last 3 months of life, **proxy prognostic understanding lowered burdensome interventions**. The adjusted OR was 0.12 (95% confidence interval [CI] 0.04–0.37). Avoided interventions included hospitalization, emergency department (ED) visits, parenteral therapy, and tube feeding.
+In the last 3 months of life, **proxies who understood the poor prognosis and expected complications were much less likely to choose burdensome interventions**. The adjusted OR was 0.12 (95% confidence interval [CI] 0.04–0.37). Avoided interventions included hospitalization, emergency department (ED) visits, parenteral therapy, and tube feeding.
 
 **Stepwise surrogate decision-making standards and guiding principles**
 
@@ -146,7 +146,7 @@ In Israel, three statutes govern informed consent, surrogate authority, and end-
 
 ### Discussing prognosis in multimorbidity
 
-Multimorbidity makes survival harder to predict than metastatic cancer. One study surveyed frail older adults (mean age 73, ≥1 instrumental activity of daily living [IADL] need). None had a prior talk, yet **over 50% wanted to discuss prognosis** (60% agreed, 40% declined).
+Multimorbidity makes survival harder to predict than metastatic cancer. One study surveyed frail older adults (mean age 73, a life-limiting illness, needing help with ≥1 instrumental activity of daily living [IADL]). Among those whose physician had never discussed prognosis, **over half wanted to discuss it** (60%; the other 40% did not want to).
 
 Always ask permission before sharing prognostic estimates. Prognosis guides clinical decisions on chronic disease targets, cancer screening, dialysis, and ACP. It also supports personal planning for finances, housing or long-term care, and family time.
 
@@ -158,7 +158,7 @@ Combine clinical judgment with prognostic indexes such as ePrognosis. Six practi
 - Ask open-ended questions about QoL, quantity-versus-quality trade-offs, and hopes.
 - After addressing emotion, gently refocus on what can be done now.
 
-<p class="section-sources">Sources: <a href="?chapter=71#p1092">Hazzard p. 1092–1094</a>; Mitchell et al. <em>NEJM</em> 2009.</p>
+<p class="section-sources">Sources: <a href="?chapter=71#p1092">Hazzard p. 1092–1094</a>; Givens et al. <em>JAGS</em> 2009; Mitchell et al. <em>NEJM</em> 2009; Fried et al. <em>JAGS</em> 2003 (abstracts).</p>
 
 ## Special situations: difficult news, tube feeding in advanced dementia, and end-of-life preferences
 
@@ -168,7 +168,7 @@ Difficult news drastically and negatively alters a patient's view of their futur
 
 Across studies, **75%–90%** of patients want to know difficult news. However, preferences and reactions vary across individuals. Key influences include culture, ethnicity, religion, personality, coping skills, social support, and prior illness experiences.
 
-Skillful delivery increases satisfaction and lowers patient anxiety and depression. Poor delivery worsens patient outcomes and harms clinicians. It causes short-term anxiety alongside long-term regret, sense of failure, and burnout.
+Skillful delivery can increase satisfaction and lower patient anxiety and depression. Poor delivery can worsen patient outcomes and harm clinicians. It can cause short-term anxiety and long-term regret, sense of failure, and burnout.
 
 Follow the six-step SPIKES roadmap, expanded as P-SPIKES by adding mental preparation. Each step structures delivery from setup through follow-up:
 
@@ -188,36 +188,36 @@ The VitalTalk GUIDE framework offers a concise alternative roadmap. GUIDE stands
 
 ### Tube feeding in advanced dementia
 
-Advanced dementia means bed-bound, nonambulatory status, minimal speech, and dysphagia or food refusal. Here, **careful hand feeding matches or beats tube feeding** for survival, aspiration pneumonia, function, and comfort. By contrast, tube feeding raises risks of hospitalization, ED visits, and agitation. It also increases physical or chemical restraints and pressure ulcers.
+Advanced dementia means bed-bound, nonambulatory status, minimal speech, and dysphagia or food refusal. Here, **careful hand feeding is similar to, and in some cases better than, tube feeding** for survival, aspiration pneumonia, function, and comfort. By contrast, the risks of hospitalization, ED visits, and agitation appear higher with tube feeding. Physical or chemical restraints and pressure ulcers also appear more common.
 
-No randomized controlled trials (RCTs) exist on tube feeding in advanced dementia. Fourteen non-randomized studies showed no gain in QoL, pain, or nutrition. Four percutaneous endoscopic gastrostomy (PEG) studies (*n* = 36,816, low-certainty evidence) showed no survival benefit. Moderate-certainty evidence (*n* = 4,421) showed higher risks of pressure ulcers and pneumonia.
+No randomized controlled trials (RCTs) exist on tube feeding in advanced dementia. A 2021 Cochrane review found 14 non-randomized studies: none assessed QoL, and they gave no evidence that tube feeding reduces pain or improves nourishment. Four percutaneous endoscopic gastrostomy (PEG) studies (*n* = 36,816, low-certainty evidence) showed no survival benefit. One PEG study (*n* = 4,421, moderate-certainty evidence) showed more pressure ulcers, and the balance of evidence suggested more pneumonia.
 
 ### Feeding guidelines and family discussions
 
-The American Geriatrics Society (AGS) Choosing Wisely campaign advises against PEG tubes in advanced dementia. European Society for Clinical Nutrition and Metabolism (ESPEN) 2022 guidelines agree. Both recommend oral assisted comfort feeding instead. With 100% consensus, they prohibit pharmacological sedation or physical restraints to enable tube feeding.
+The American Geriatrics Society (AGS) Choosing Wisely campaign advises against PEG tubes in advanced dementia. European Society for Clinical Nutrition and Metabolism (ESPEN) 2022 guidelines agree. Both recommend oral assisted or comfort feeding instead. ESPEN adds, with 100% consensus, that older patients should not receive pharmacological sedation or physical restraints to make tube feeding possible.
 
-Begin feeding discussions early while cognition still permits. Food carries deep cultural, religious, and symbolic meaning for families. Moreover, relatives are rarely educated about feeding tube risks beforehand.
+Begin feeding discussions early while cognition still permits. Food carries deep cultural, religious, and symbolic meaning for families. Moreover, patients and surrogates are often not taught the potential risks of tube feeding.
 
 First, rule out reversible causes of poor oral intake. Then use ASK–TELL–ASK to explain that dysphagia is an expected feature of progressive dementia. Explore the family's hopes and worries directly:
 - *"What do you hope a feeding tube would do?"*
 - *"What worries do you have?"*
 - *"Have you seen someone with severe dementia with a feeding tube?"*
 
-Frame careful hand feeding as active comfort-focused care. Clarify that it never means withholding food or abandoning the patient.
+Frame careful hand feeding as active comfort-focused care. Clarify that it does not mean withholding food or abandoning the patient.
 
 ### Israeli rules on nutrition and home hospice
 
-International guidance lets surrogates decline artificial nutrition via ADs. In contrast, **Israel's Dying Patient Law (§§16–17) mandates food and fluids** as accompanying treatment. This rule applies to non-final-stage dying patients, even against a prior AD. The Ministry of Health (MoH) National Panel (11.08.2016) prefers slow multidisciplinary oral feeding without automatic PEG obligation.
+International guidance lets surrogates decline artificial nutrition via ADs. In contrast, **Israel's Dying Patient Law (§§16–17) mandates food and fluids** as accompanying treatment. This rule applies to dying patients who lack capacity and are not in the final stage, even against a prior AD. The Ministry of Health (MoH) National Panel (11.08.2016) prefers slow multidisciplinary oral feeding without automatic PEG obligation.
 
 Artificial feeding may be avoided when there is clear medical contraindication or harm. PEG placement is prohibited during acute illness or the ≤2-week final stage. Meanwhile, MoH Circular 30/2009 covers 24/7 home palliative and hospice care in the health-fund basket. Eligible diagnoses include cancer and end-stage heart, lung, liver, kidney, stroke, and advanced neurodegenerative disease.
 
 ### End-of-life preferences beyond resuscitation
 
-Near the end of life, confirm preferences for CPR and ICU care. Also ask about hospitalization, what matters most near death, and preferred place of care or death. Acute-care transfers and ICU admissions remain frequent in the final month. Therefore, explicit talks about comfort-focused alternatives are essential.
+Near the end of life, confirm preferences for CPR and ICU care. Also ask about hospitalization, what matters most near death, and preferred place of care or death.
 
 Revisit preferences as health evolves, and include surrogates so they grasp **nuances uncaptured on forms**. In the last days of life, designate a named lead clinician. Document an individualized care plan covering goals, preferred setting, and symptom control. Reassess patient and family understanding regularly.
 
-<p class="section-sources">Sources: <a href="?chapter=71#p1093">Hazzard p. 1093–1095</a></p>
+<p class="section-sources">Sources: <a href="?chapter=71#p1093">Hazzard p. 1093–1095</a>; Davies et al. Cochrane 2021 (abstract); ESPEN geriatrics guideline 2022; Dying Patient Law 2005.</p>
 
 ## Book quirks
 
@@ -235,26 +235,23 @@ Revisit preferences as health evolves, and include surrogates so they grasp **nu
 | --- | --- | --- |
 | 10–15 seconds | Silent pause after delivering difficult news | — |
 | 6 steps | Serious-illness roadmap: Prepare, Clarify, Educate, Respond, Guide, Summarize | — |
-| 3 steps | Surrogate hierarchy: written AD, substituted judgment, best interest | — |
-| 61%–91% | Older adults wanting early, honest end-of-life (EOL) talks | — |
+| 3 steps | Surrogate hierarchy: written advance directive (AD), substituted judgment, best interest | — |
+| 61%–91% | Older adults wanting to discuss end-of-life (EOL) care with their providers (systematic review) | — |
 | 2%–29% | Estimated frail older adults who have discussed EOL plans with a clinician | — |
-| 70% | Physician talk time during advance directive (AD) visits (in one study) | — |
+| 70% | Physician talk time during AD visits (in one study) | — |
 | <33% | AD visits exploring patient values in detail (in one study) | — |
-| 75%–90% | Patients wanting direct disclosure of bad news | — |
+| 75%–90% | Patients wanting to know difficult news (in studies) | — |
 | >50% | Frail older adults without prior talk wanting prognosis (in one study; ask permission first) | — |
-| OR 0.16 / 0.26 / 0.35 | EOL talks associated with lower CPR, mechanical ventilation, and ICU admission in advanced cancer | — |
-| 3 months | Proxy understanding in last 3 months of advanced dementia associated with less burdensome care (OR 0.12) | — |
-| 0 | Randomized trials showing survival gain from dementia tube feeding | — |
-| 3rd | Hearing loss rank among chronic conditions in older adults; speak slower, avoid shouting | — |
+| 3rd | Hearing loss rank among chronic conditions reported by older adults | — |
 | 6 months | Temporary decision-maker validity (Patient's Rights Law §14) | — |
-| 1 year | Unfiled medical POA validity (Legal Capacity Law §32; 4-step ladder) | — |
-| ≤6 months | Dying patient prognosis cutoff (Dying Patient Law, 2005) | — |
-| ≤2 weeks | Final-stage cutoff; food may be withheld at ≤2 weeks, while fluids remain mandatory unless causing suffering/harm | — |
+| 1 year | Medical power of attorney not filed with the Administrator General (Legal Capacity Law §32) | — |
+| ≤6 months | Dying patient: life expectancy cutoff (Dying Patient Law 2005, §8(a)) | — |
+| ≤2 weeks | Final stage: several vital systems failed (Dying Patient Law §8(b)) | — |
 | 17 years | Minimum age for medical capacity (Dying Patient Law, 2005) | — |
-| 5 years | Advance directive and POA validity (Dying Patient Law, 2005) | — |
-| 24/7 | Home hospice care basket (MoH Circular 30/2009) | — |
+| 5 years | Advance directive and power of attorney validity under the Dying Patient Law (renewable) | — |
+| 24/7 | Home hospice in the health-fund basket (Ministry of Health Circular 30/2009) | — |
 
-<p class="section-sources">Sources: <a href="?chapter=71#p1089">Hazzard pp. 1089–1095</a></p>
+<p class="section-sources">Sources: <a href="?chapter=71#p1089">Hazzard pp. 1089–1095</a>; Patient's Rights Law 1996; Legal Capacity Law 1962; Dying Patient Law 2005; Ministry of Health Circular 30/2009.</p>
 
 ## Israeli context
 
@@ -296,7 +293,7 @@ Revisit preferences as health evolves, and include surrogates so they grasp **nu
 
 <details class="study-self-check" data-check-key="71s:4"><summary>What are the three steps of ASK–TELL–ASK, and what misprint appears in Hazzard's text?</summary>
 
-<strong>Ask baseline understanding, Tell short jargon-free chunks, Ask patient summary</strong>; repeat as needed to confirm true comprehension. (<a href="?chapter=71#p1090">p. 1090</a>)
+<strong>Ask baseline understanding, Tell short jargon-free chunks, Ask patient summary</strong>; repeat as needed to confirm true comprehension. Hazzard misprints the second ASK as a second "TELL". (<a href="?chapter=71#p1091">p. 1091</a>)
 
 </details>
 
@@ -320,7 +317,7 @@ Revisit preferences as health evolves, and include surrogates so they grasp **nu
 
 <details class="study-self-check" data-check-key="71s:8"><summary>How should you adapt communication for an older adult with hearing loss, and why must you avoid shouting?</summary>
 
-<strong>Face patient, eliminate noise, use amplifiers, speak slightly louder and slower</strong>; never shout because shouting raises pitch, reducing comprehension. (<a href="?chapter=71#p1092">p. 1092</a>)
+<strong>Face patient, eliminate noise, use amplifiers, speak slightly louder and slower</strong>; avoid shouting because it raises pitch, reducing comprehension. (<a href="?chapter=71#p1092">p. 1092</a>)
 
 </details>
 
@@ -350,13 +347,13 @@ Revisit preferences as health evolves, and include surrogates so they grasp **nu
 
 <details class="study-self-check" data-check-key="71s:13"><summary>What evidence should guide discussions about feeding tubes versus careful hand feeding in advanced dementia?</summary>
 
-<strong>Prefer careful hand feeding over feeding tubes</strong>: Cochrane 2021 shows similar or better survival and comfort; tubes increase agitation, restraints, and pressure ulcers. (<a href="?chapter=71#p1094">p. 1094</a>)
+<strong>Prefer careful hand feeding over feeding tubes</strong>: outcomes such as survival and comfort are similar or better with hand feeding; tubes appear to increase agitation, restraints, and pressure ulcers. (<a href="?chapter=71#p1094">p. 1094</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="71s:14"><summary>What are the six steps of SPIKES for delivering difficult news, and how long should you pause after giving the news?</summary>
 
-<strong>Setup, Perception, Invitation, Knowledge, Empathize, Summarize/Strategize; pause silently 10–15 seconds</strong> after giving news so patients absorb it before empathizing and planning. (<a href="?chapter=71#p1094">p. 1094</a>)
+<strong>Setup, Perception, Invitation, Knowledge, Empathize, Summarize/Strategize; pause silently 10–15 seconds</strong> after giving news so patients absorb it before empathizing and planning. (<a href="?chapter=71#p1095">p. 1095</a>)
 
 </details>
 

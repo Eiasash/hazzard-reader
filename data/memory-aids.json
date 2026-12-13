@@ -4557,7 +4557,7 @@
             "title": "",
             "items": [
               "Diabetes is most studied; Lorig's 1979 arthritis program improved self-efficacy and inspired the two-facilitator Chronic Disease Self-Management Program.",
-              "Fewer than 5% of heart failure patients have heart failure alone; most carry five to six comorbidities, yielding small-to-moderate program effects.",
+              "Fewer than 5% of heart failure patients have heart failure alone; most carry five to six comorbidities, and heart failure programs show only small-to-moderate effects on some outcomes.",
               "Older body mass index likely forms a U-shaped curve: overweight may protect, weight loss can worsen sarcopenia, and pairing exercise helps mobility."
             ]
           }
@@ -4626,11 +4626,12 @@
             "items": [
               "Eighty-year-old Mr. T has seven diagnoses, eleven medications, six specialists, and fatigue blocking church steps; unilateral dose cuts were reversed by specialists.",
               "First identify his goals—more energy, church attendance, less patient workload—plus community resources like physical therapy and age-appropriate disease targets.",
-              "Then coordinate regimen simplification, joint specialist telehealth (keeping in-person ophthalmology), home monitoring, and shared goals visible in the electronic health record."
+              "Then coordinate regimen simplification, joint specialist telehealth (keeping in-person ophthalmology), home monitoring, and shared goals visible in the electronic health record.",
+              "Israel: Medical Administration circular 3/2013 makes a full medication review mandatory at every new or renewed chronic prescription and before discharge, recommends a dedicated yearly review, and requires a written Hebrew medication summary."
             ]
           }
         ],
-        "source": "Hazzard 8e, p357–358; AGS Beers Criteria 2023; ADA Standards of Care 2026 (Section 13); Harrison 22e, p3882",
+        "source": "Hazzard 8e, p357–358; Harrison 22e, p3882; Ministry of Health Medical Administration circular 3/2013, sections 4–5",
         "revisionGroup": "Care around priorities"
       },
       {
@@ -4717,7 +4718,7 @@
             ]
           }
         ],
-        "source": "Hazzard 8e, p365–366, Table 26-4; p152; Harrison 22e, p3877",
+        "source": "Hazzard 8e, p365–366, Table 26-4; p152–153; Harrison 22e, p3877",
         "revisionGroup": "Valid decisions & capacity"
       },
       {
@@ -5236,7 +5237,7 @@
     ],
     "28s": [
       {
-        "title": "Anesthetic depth and BP",
+        "title": "Anesthetic depth and blood pressure",
         "mnemonic": "Not too deep, not too low—watch brain depth and hold pressure near baseline.",
         "page": "383–385, 388",
         "groups": [
@@ -5244,8 +5245,7 @@
             "title": "",
             "items": [
               "Four modalities—general anesthesia, regional or neuraxial blocks, combined techniques, or conscious sedation—show no conclusive superiority for survival or delirium.",
-              "Age heightens drug sensitivity; processed electroencephalography (pEEG) or bispectral index (BIS) monitoring often helps guide depth to reduce awareness, neurotoxicity, and ischemic risk.",
-              "Keep pressure within 20% of baseline, systolic ≥100 and mean ≥65 mm Hg (higher if hypertensive); ≥10 minutes lower associates with cardiac events."
+              "Age heightens drug sensitivity; processed electroencephalography (pEEG) or bispectral index (BIS) monitoring often helps guide depth to reduce awareness, neurotoxicity, and ischemic risk."
             ]
           }
         ],
@@ -5254,7 +5254,7 @@
         "revisionGroup": "Choose and monitor anesthesia"
       },
       {
-        "title": "IV hypnotics and blockers",
+        "title": "Intravenous hypnotics and blockers",
         "mnemonic": "Slow drip, half sip, clean cisatracurium—test four twitches before the tube slips.",
         "page": "385–387",
         "groups": [
@@ -5263,7 +5263,7 @@
             "items": [
               "Give reduced hypnotic doses slowly in increments; propofol causes hypotension, etomidate inhibits cortisol (not ideal in sepsis), and midazolam contributes to delirium.",
               "Halve opioid doses at 80 years or older; morphine-6-glucuronide accumulates in kidney failure, causing prolonged respiratory depression, while remifentanil clears rapidly.",
-              "Favor organ-independent cisatracurium (avoid pancuronium in kidney disease); confirm quantitative train-of-four (TOF) ratio at least 0.9 before extubation to prevent silent aspiration."
+              "Favor organ-independent cisatracurium (avoid pancuronium in kidney disease); confirm complete reversal with a nerve stimulator before extubation, because even slight residual block invites silent aspiration."
             ]
           }
         ],
@@ -5280,12 +5280,12 @@
             "title": "",
             "items": [
               "Regional blocks can last eight to twelve hours and spare opioids, yet hip-fracture trials (REGAIN, RAGA) show no delirium, walking, or survival edge over general anesthesia.",
-              "Antithrombotics risk epidural hematoma in neuraxial or deep noncompressible blocks; hold low-dose apixaban at least 36 hours and high-dose 72 hours.",
+              "Antithrombotics risk epidural hematoma in neuraxial or deep noncompressible blocks; time the stop, bridge, catheter removal and restart by half-life and kidney function.",
               "During monitored anesthesia care (MAC), avoid benzodiazepines, reduce sedative doses, and monitor respiratory rate plus end-tidal carbon dioxide waveforms alongside pulse oximetry."
             ]
           }
         ],
-        "source": "Hazzard 8e, pp384, 388–389; REGAIN 2021/2024; RAGA 2022; ASRA 4th ed (2018) & 5th ed (2026); FDA Plavix label 2025; ASA Geriatric Advisory 2025.",
+        "source": "Hazzard 8e, pp384, 388–389; REGAIN 2021/2024; RAGA 2022; ASRA 4th ed (2018); FDA Plavix label 2025; ASA Geriatric Advisory 2025.",
         "tested": [],
         "revisionGroup": "Choose and monitor anesthesia"
       },
@@ -5308,7 +5308,7 @@
         "revisionGroup": "Cognition and medicines"
       },
       {
-        "title": "Processed EEG and dexmedetomidine",
+        "title": "Processed electroencephalography and dexmedetomidine",
         "mnemonic": "Not the gas, the cut's size—and dexmedetomidine trims noncardiac delirium.",
         "page": "390–391",
         "groups": [
@@ -5334,7 +5334,7 @@
             "title": "",
             "items": [
               "No drug is recommended to prevent delirium; all five panels screen cognition, and four endorse bedside bundles (orientation, sensory aids, sleep, mobility, hydration) plus drug caution.",
-              "For nausea: intravenous ondansetron 4 mg or haloperidol (continuous electrocardiogram if intravenous for QT risk); avoid dexamethasone (especially over 4 mg), scopolamine, diphenhydramine.",
+              "For nausea: intravenous ondansetron 4 mg or haloperidol (monitor the electrocardiogram if given intravenously, for QT risk); avoid dexamethasone (especially over 4 mg), scopolamine, diphenhydramine.",
               "Avoid benzodiazepines, anticholinergics, ketorolac, meperidine; reduce gabapentin if glomerular filtration rate under 60 mL/min (avoid in end-stage renal disease); watch nonsteroidal anti-inflammatory bleeding."
             ]
           }
@@ -5380,7 +5380,7 @@
         "revisionGroup": "Cardiac procedures and goals"
       },
       {
-        "title": "Perioperative AND and ICDs",
+        "title": "Allow Natural Death orders and defibrillators",
         "mnemonic": "Allow Natural Death isn't Do Not Treat—time the pause, and keep cautery bipolar.",
         "page": "384, 395–396",
         "groups": [
@@ -5419,15 +5419,15 @@
     "29s": [
       {
         "title": "Redefining surgical success in older adults",
-        "mnemonic": "Surgical Success = ≥1-Year Function Across 6 Domains (Physical, Cognitive, Psychological, Emotional, Social, Economic), Not Just Discharge Survival.",
+        "mnemonic": "Success is a year-long story, not a discharge-day snapshot.",
         "page": "399",
         "groups": [
           {
             "title": "",
             "items": [
-              "Surgery is now not uncommon in adults in their 80s, 90s, and beyond across inpatient and outpatient procedures, so risk estimates must match the specific operation, setting, and baseline cohort.",
-              "Many older adults value functional independence and quality of life as much as or more than longevity alone. Traditional metrics — short hospital stay, few complications, avoiding 30-day readmission — remain useful yet miss lasting postdischarge disability.",
-              "While surgeons may judge success by tumor resection and survival to discharge, older patients prioritize climbing stairs and living unassisted. Functional recovery over a year or longer across six domains — physical, cognitive, psychological, emotional, social, and economic — is perhaps the most important measure of surgical success."
+              "Traditional yardsticks (short stay, few complications, no 30-day readmission) can all look good while independence is lost.",
+              "Judge recovery over a year or more in six domains: physical, cognitive, psychological, emotional, social and economic.",
+              "Many older patients weigh independence and quality of life as much as, or more than, length of life."
             ]
           }
         ],
@@ -5436,15 +5436,15 @@
       },
       {
         "title": "Traditional outcomes and frailty risk prediction",
-        "mnemonic": "Frailty Beats Candles (May Differ From ASA): Assess Reserve Across Inpatient Morbidity and Outpatient Unplanned Admission.",
+        "mnemonic": "Count frailty, not candles: the birthday cake does not predict the operation.",
         "page": "399–400",
         "groups": [
           {
             "title": "",
             "items": [
-              "Older surgical patients as a group have more comorbidities, lower reserve, often weaker social support, higher postoperative morbidity and 30-day mortality, and more prolonged stays after major gastrointestinal surgery above age 75. Yet chronological age alone is insufficient to predict surgical risk or forbid surgery, as appropriately selected older adults can benefit even from high-risk operations.",
-              "Frailty (physiologic vulnerability to stressors) predicts perioperative morbidity and mortality better than age alone and may not correlate with the American Society of Anesthesiologists (ASA) physical status score. Use standardized preoperative frailty screening, noting effect sizes vary across tools.",
-              "In 180 gastric cancer surgeries, mortality reached 23% frail versus 5% fit; a 23-study review (mean age 75–87, 21 tools) showed mortality odds ratios of 1.4–8.33 at 30 days, 1.1–4.97 at 1 year, 4.01 at 2 years, and 3.6 at 5 years; in >14,000 mixed operations, frailty raised inpatient morbidity, readmission, mortality, and facility discharge plus outpatient unplanned admission."
+              "Age alone neither predicts risk nor rules out surgery; well-selected older adults can do well even after very high-risk operations.",
+              "Frailty predicts morbidity and mortality better than age and may not match the American Society of Anesthesiologists (ASA) physical status score.",
+              "Trap: the odds ratios come from 21 different frailty tools and are not interchangeable; after outpatient surgery, frailty predicts unplanned admission."
             ]
           }
         ],
@@ -5453,15 +5453,14 @@
       },
       {
         "title": "Perioperative geriatric events and hospital volume",
-        "mnemonic": "Five Inpatient Geriatric Events = Dry, Delirious, Falling, Failing, Pressure — High Geriatric Volume Protects.",
+        "mnemonic": "Dry, Delirious, Falling, Failing, Pressed: five events the surgical checklist misses.",
         "page": "399–400",
         "groups": [
           {
             "title": "",
             "items": [
-              "Hospitalized older surgical patients require proactive surveillance for five perioperative geriatric events beyond surgical complications: delirium, dehydration, falls or fractures, failure to thrive, and pressure ulcers.",
-              "Recorded event rates climb with age and surgical intensity across elective procedures, led by dehydration and delirium, though administrative coding undercaptures bedside syndromes compared with prospective delirium screening.",
-              "High-risk geriatric surgery (>1% inpatient mortality at age ≥65) in >500,000 patients showed 4.6% overall inpatient mortality, 5.4-day median postoperative stay, and 28.8% nursing-facility discharge. A higher hospital proportion of high-risk geriatric operations was associated with lower mortality and shorter stays, suggesting these centers may be better equipped for geriatric-focused care."
+              "Five geriatric events beyond surgical complications: dehydration, delirium, falls or fractures, failure to thrive, pressure ulcers; rates rise with age.",
+              "Hospitals doing a higher share of high-risk operations on older patients had lower mortality and shorter stays, perhaps because they are better equipped."
             ]
           }
         ],
@@ -5469,16 +5468,17 @@
         "revisionGroup": "Traditional surgical outcomes"
       },
       {
-        "title": "Geriatric systems, co-management, and tailored ERAS",
-        "mnemonic": "4Ms + 32 Verification Standards + 3 Orthogeriatric Models (Consult, Ward, Share) + Tailored ERAS Pathways.",
+        "title": "Geriatric systems, co-management, and tailored enhanced recovery",
+        "mnemonic": "Consult, Ward, Share: three doors for the orthogeriatrician.",
         "page": "400–401, 403",
         "groups": [
           {
             "title": "",
             "items": [
-              "Age-Friendly Health Systems (begun 2017) apply the 4Ms — What Matters Most, Medication, Mentation, Mobility (Multicomplexity implicit in text, explicit as 5Ms in Figure 29-1) — while the American College of Surgeons Geriatric Surgery Verification Program sets 32 standards bridging preoperative, postoperative, and transitions of care plus facilities, equipment, data surveillance, and community outreach.",
-              "Geriatric co-management has been associated with shorter length of stay and lower rates of complications and mortality. Three orthogeriatric hip-fracture models are Routine Geriatric Consultation on an orthopedic ward (commonest), Geriatric Ward with surgical consult, and Shared Care; most studies of the routine consultation model show improved outcomes versus standard care, though specific outcomes differ.",
-              "In a retrospective study of >1,800 elective cancer surgeries (aged ≥75), geriatric co-management was associated with roughly halved 90-day mortality probability (4.3% versus 8.9%) despite similar surgical complications while increasing physical, occupational, speech, and nutrition services. Tailored geriatric enhanced recovery after surgery (ERAS) adapts uniform protocols via automated physical therapy and nutrition consults based on screening criteria."
+              "4Ms: What Matters Most, Medication, Mentation, Mobility; Multicomplexity is the implied fifth M, drawn in Figure 29-1.",
+              "Orthogeriatric models: routine geriatric consultation on the orthopedic ward (commonest), a geriatric ward with orthopedic consultation, or shared care.",
+              "Co-management is associated with shorter stays and fewer complications and deaths; in elective cancer surgery the lower 90-day mortality came with similar surgical complications and more therapy and nutrition input.",
+              "Tailored enhanced recovery after surgery (ERAS): automated physical therapy and nutrition consults triggered by screening."
             ]
           }
         ],
@@ -5487,15 +5487,15 @@
       },
       {
         "title": "Functional recovery and intercurrent readmissions",
-        "mnemonic": "Fear Impairment Over Death: PEP Rebounds 65% by 6 Months, SAGES Readmissions Rewind Recovery.",
+        "mnemonic": "Disabled scares more than dead: ask about function before consent.",
         "page": "401",
         "groups": [
           {
             "title": "",
             "items": [
-              "In a seminal 2002 survey, seriously ill older adults were more willing to risk death than severe cognitive or functional impairment. Most cohorts dip initially after major surgery and recover near baseline over 6–12 months, though basic and complex tasks recover at different speeds — ward walking does not guarantee managing medications or shopping.",
-              "The Precipitating Events Project (PEP; 754 community adults ≥70) tracked 4 basic activities of daily living, 5 instrumental activities, driving, and 3 mobility tasks (400 meters, 7 stairs, 4.5 kilograms). Among 266 major surgeries with initial decline, 65.4% recovered at 6 months (favored by elective surgery hazard ratio 1.72 and nonfrail status 1.60), 28.6% survived below baseline, 6% died, and 25% stayed unrecovered at 1 year.",
-              "Intervening illnesses or injuries leading to hospitalization, emergency visits, or restricted activity were more closely associated with functional decline than baseline chronic diseases, obesity, depressive symptoms, or hearing loss. In Successful Aging after Elective Surgery (SAGES; 566 adults ≥70), 45% had readmissions over 18 months (36% of participants had unrelated readmissions), with impairment rising progressively with readmission count, potentially due to delirium, immobilization, sleep loss, malnutrition, and stress."
+              "In a 2002 study, seriously ill older adults accepted a risk of death more readily than one of severe cognitive or functional impairment.",
+              "Recovery is likelier after elective surgery and in nonfrail patients; walking on the ward does not mean shopping or managing medications at home.",
+              "Trap: a new illness, injury or readmission in the following year predicts decline more than baseline chronic disease, and each readmission adds impairment."
             ]
           }
         ],
@@ -5504,15 +5504,14 @@
       },
       {
         "title": "Loss of independence at hospital discharge",
-        "mnemonic": "Discharge Loss of Independence = Self-Care, Stride, or Support — Climbs Steeply 50% → 67% → 84% With Age.",
+        "mnemonic": "Self-care, Stride, Support: lose any one and independence is lost.",
         "page": "401–402",
         "groups": [
           {
             "title": "",
             "items": [
-              "Loss of independence (LOI) at hospital discharge captures postoperative functional decline or heightened support needs via three overlapping changes: activities of daily living decline, new mobility-aid need, or increased care needs (new home supportive services or nonhome facility discharge).",
-              "Discharge loss of independence is common after inpatient surgery and rises steeply with advancing age: 50% at ages 65–74, 67% at ages 75–84, and 84% at age ≥85.",
-              "Because patients frequently meet multiple criteria simultaneously, composite loss of independence cannot be summed from separate components and does not equal permanent nursing-home placement; practical impact depends on baseline reserve, dependents, and temporary caregiver support."
+              "Loss of independence (LOI): decline in activities of daily living, a new mobility aid, or more care (home services or nonhome discharge); more common at older ages.",
+              "Trap: the three overlap, so their rates cannot be summed, and LOI at discharge is not permanent nursing-home placement."
             ]
           }
         ],
@@ -5521,32 +5520,33 @@
       },
       {
         "title": "Postoperative delirium and neurocognitive disorders",
-        "mnemonic": "Delirium = Up to Half Affected, Up to 40% Preventable, Rivals Major Surgical Complications; PICNIC Warns >75 Years or >210 Minutes.",
+        "mnemonic": "A long PICNIC spoils an old memory: age over 75 or anesthesia over 210 minutes.",
         "page": "402",
         "groups": [
           {
             "title": "",
             "items": [
-              "Postoperative delirium affects up to 50% of older surgical patients (underrecognized and undertreated), carrying 2–5× major complications, 3× institutional discharge, longer stays, readmissions, and mortality. Up to 40% is preventable with baseline informant checks and multicomponent nonpharmacologic bundles (current guidelines advise against antipsychotics, melatonin, ramelteon, and unindicated benzodiazepines, favoring dexmedetomidine when sedation is required).",
-              "Delirium rivals major surgical complications: in one cohort aged ≥70 (24% delirium, 8.3% major complication), delirium alone raised prolonged stay (relative risk 1.9), institutional discharge (1.5), and 30-day readmission (2.3), while both together drove mean 13-day stay, institutional discharge (1.8), and readmission (3.0). Screen both independently and relay delirium at handoffs.",
-              "Updated terms group postoperative cognitive dysfunction under perioperative neurocognitive disorders: acute delirium, delayed neurocognitive recovery (≤30 days), and postoperative neurocognitive disorder (≤12 months); in one major noncardiac surgery study, delirium increased 1-month but not 2- or 6-month dysfunction. In the Postoperative Cognitive Dysfunction in Elderly Cancer patients (PICNIC) study (219 patients aged ≥65), 53% improved versus 12% declined at 3 months (10% had delirium), rising to 18% if age >75 or anesthesia >210 minutes and 37% if they additionally had a lower preoperative Mini-Mental State Examination score."
+              "Delirium is the commonest surgical complication of older adults and is underrecognized; even without a surgical complication it lengthens stay and raises institutional discharge and readmission.",
+              "Screen for delirium and for surgical complications separately, from a baseline cognitive check.",
+              "Delirium raised postoperative cognitive dysfunction at 1 month but not at 2 or 6 months; after cancer surgery more patients improved (53%) than declined (12%) at 3 months.",
+              "Current practice: no antipsychotics to prevent delirium; dexmedetomidine is suggested for sedation in major surgery (American Psychiatric Association, 2025)."
             ]
           }
         ],
-        "source": "Hazzard 8e, p402; American Psychiatric Association Delirium Guideline 2025; Evered et al. 2018",
+        "source": "Hazzard 8e, p402; American Psychiatric Association Delirium Guideline 2025",
         "revisionGroup": "Patient-centered surgical outcomes"
       },
       {
         "title": "Quality of life, time at home, and approach",
-        "mnemonic": "Safety Beats Scopes: Quality of Life Rebounds by 3–6 Months and Over 98% of 5 Years Is Spent at Home.",
+        "mnemonic": "Safety beats scopes: the complication, not the incision, steals quality of life.",
         "page": "402–403",
         "groups": [
           {
             "title": "",
             "items": [
-              "Quality of life can match or exceed baseline even after transient decline or complications. After colorectal or gastric cancer surgery (aged ≥75), activities of daily living decline dropped from 24% (1 month) to 3% (6 months) while quality of life rebounded by 3–6 months; after elective colorectal resection (aged ≥70), quality-of-life scores rose at 3 months and stayed above baseline at median 22 months in both frail and nonfrail groups.",
-              "In >80,000 older cancer-surgery patients, survivors spent >98% of 5 years at home (highest breast, lowest gastrointestinal), with most survivors having ≤14 institution days/year in years 1–4 before 50% of living patients exceeded 14 days in year 5. Less home time linked to older age, frailty, lower socioeconomic standing, rural residence, high-intensity operations, and gastrointestinal, gynecologic, or oropharyngeal cancers.",
-              "Minimally invasive technique does not guarantee superior quality of life: in laparoscopic versus open pancreatic resection, both groups rebounded by 6 months, whereas severe complications drove steeper quality-of-life drops regardless of approach — a safe operation best preserves quality of life."
+              "Quality of life can return to or exceed baseline after a temporary decline or complication; after cancer surgery at ≥75 years, decline in activities of daily living fell from 24% at 1 month to 3% at 6 months.",
+              "Least time at home: older, frail, poorer and rural patients, high-intensity operations, and gastrointestinal, gynecologic or oropharyngeal cancers.",
+              "Laparoscopic and open pancreatic resection recovered equally by 6 months."
             ]
           }
         ],
@@ -5555,19 +5555,19 @@
       },
       {
         "title": "Geriatric risk prediction and personalized care",
-        "mnemonic": "Six Geriatric Inputs Predict Four Harms; Ask 'What Matters Most?' Across Four Personalized Care Phases.",
+        "mnemonic": "What matters most comes before what can be done.",
         "page": "403–404",
         "groups": [
           {
             "title": "",
             "items": [
-              "Geriatric-enhanced surgical risk calculation adds six preoperative predictors — living situation, fall history, mobility aid use, cognitive impairment, surrogate-signed consent, and palliative care on admission — to forecast four outcomes: pressure ulcer, delirium, new mobility aid use, and functional decline, informing shared decisions rather than forbidding surgery.",
-              "Personalized care spans four longitudinal phases: an eight-vulnerability complexity profile (polypharmacy, multimorbidity, cognition, frailty, impaired independence, anxiety/depression, sensory loss, social isolation); 5Ms initial evaluation (Matters most, Mobility, Medication, Multicomplexity, Mind); preoperative interdisciplinary optimization; and inpatient/outpatient co-management through recovery (Israeli 2024 surgical guidelines likewise screen elective candidates ≥75 with frailty tools and early nutrition, social-work, and advance-directive planning).",
-              "Perhaps the single most important preoperative question is: 'What matters most to you?' Comparing expected trajectories with and without surgery aligns care with curative resection, independent living, or nonoperative palliative symptom relief."
+              "Six geriatric risk predictors (living situation, fall history, mobility aid, cognitive impairment, surrogate-signed consent, palliative care on admission) forecast pressure ulcer, delirium, new mobility aid and functional decline.",
+              "5Ms evaluation: Matters most, Mobility, Medication, Multicomplexity, Mind.",
+              "Israel (Israeli Medical Association, 2024): elective candidates aged 75 or older with a risk factor get a geriatric assessment and a multidisciplinary discussion; the guideline lists a surgical risk calculator and ePrognosis."
             ]
           }
         ],
-        "source": "Hazzard 8e, p403–404; Israel Medical Association Geriatric Surgical Guidelines 2024",
+        "source": "Hazzard 8e, p403–404; Israel Medical Association, recommendations for assessing and preparing the older patient for surgery, December 2024",
         "revisionGroup": "Patient-centered surgical outcomes"
       }
     ],
@@ -6231,9 +6231,8 @@
           {
             "title": "",
             "items": [
-              "Healthy aging keeps salivary output, taste, and food enjoyment intact, diminishes smell, and slightly diminishes chewing efficiency and swallowing.",
-              "Medically complex older adults show decline across all six oral-pharyngeal processes, signaling disease or medication effects rather than normal aging.",
-              "Saliva shields teeth and mucosa via antimicrobial proteins and calcium-phosphate supersaturation that remineralizes early caries, and also contains biomarkers of systemic and oral inflammation (such as CRP and IL-6)."
+              "Healthy aging keeps salivary output, taste, and food enjoyment; smell declines, and chewing and swallowing slow slightly.",
+              "Medically complex older adults decline in all six oral-pharyngeal processes: think disease or drugs, not age."
             ]
           }
         ],
@@ -6249,9 +6248,8 @@
           {
             "title": "",
             "items": [
-              "Pseudomembranous thrush wipes off to reveal red mucosa; hyperplastic resists scraping; atrophic leaves a bald tongue; angular cheilitis fissures lip corners.",
-              "Treat mild thrush for seven to fourteen days with topical clotrimazole or miconazole, moderate-to-severe with oral fluconazole, and disinfect dentures.",
-              "Herpes zoster tracks unilateral trigeminal branches, primary herpes ulcerates all mucosa, and acute sialoadenitis expresses pus on duct palpation."
+              "Pseudomembranous thrush wipes off to red mucosa; hyperplastic resists scraping; erythematous leaves a bald tongue; angular cheilitis fissures the lip corners.",
+              "Mild thrush: topical clotrimazole or miconazole for 7–14 days; moderate-to-severe: oral fluconazole; disinfect the denture too (Infectious Diseases Society of America, 2016)."
             ]
           }
         ],
@@ -6267,9 +6265,8 @@
           {
             "title": "",
             "items": [
-              "Dental disease, not normal aging, causes tooth loss; gum recession exposes root cementum to Streptococcus mutans acid and enzyme decay.",
-              "Mineralization drops from about ninety-five percent in crown enamel, to seventy-two percent in dentin, to fifty percent in vulnerable root cementum.",
-              "Prevent decay with repeated fluoride, daily hygiene, and sugar control, since even fluoridated teeth decay when plaque meets dry mouth."
+              "Dental disease, not aging, causes tooth loss; gum recession exposes root cementum, the least mineralized layer, to plaque acid.",
+              "Trap: even fluoride-hardened teeth decay when hygiene fails and the mouth is dry."
             ]
           }
         ],
@@ -6285,9 +6282,9 @@
           {
             "title": "",
             "items": [
-              "Gingivitis inflames gums alone, while periodontitis destroys bone; nifedipine (some calcium channel blockers), phenytoin, and cyclosporine (NPC) can cause gingival hyperplasia.",
-              "Untreated periodontitis may impair diabetes glucose control, links to cardiovascular disease, and—especially with overnight dentures—raises aspiration pneumonia risk.",
-              "Brush two minutes twice daily and floss daily; electric brushes aid dexterity, and health status—never chronological age—guides periodontal therapy."
+              "Gingivitis inflames gums alone; periodontitis destroys attachment and bone. Nifedipine (and other calcium channel blockers), phenytoin, and cyclosporine (NPC) cause gingival overgrowth.",
+              "Untreated periodontitis may upset diabetic glucose control and, with dentures worn overnight, raises aspiration pneumonia risk.",
+              "Health and function, rather than age, decide how much periodontal treatment to give."
             ]
           }
         ],
@@ -6303,9 +6300,8 @@
           {
             "title": "",
             "items": [
-              "Glands lose about thirty percent of acinar tissue yet preserve output; dry mouth signals drugs, radiation, or diseases like Sjögren syndrome.",
-              "Palpate glands, milk ducts, and test tongue lemon juice; first stop, lower, or split xerogenic drugs before adding secretagogues.",
-              "Use pilocarpine or cevimeline only if residual function remains (avoid in uncontrolled asthma or narrow-angle glaucoma); otherwise use saliva substitutes."
+              "Glands lose about 30% of their tissue yet keep output; dry mouth means drugs, radiation, or disease such as Sjögren syndrome.",
+              "First stop, lower, switch, or split xerogenic drugs; then secretagogues only if gland tissue still responds, otherwise saliva substitutes."
             ]
           }
         ],
@@ -6321,9 +6317,8 @@
           {
             "title": "",
             "items": [
-              "Lingual taste bud counts remain unchanged with age; healthy elders show modest, taste-quality-specific changes (for example, slight salt decline and unchanged sweet detection).",
-              "Blunted flavor and food enjoyment stem mainly from declining smell, while prescription drugs triple subjective taste complaints.",
-              "Sudden smell or taste loss may signal brain tumor or coronavirus disease; gradual loss suggests drugs, dry mouth, thrush, or loose dentures."
+              "Taste bud counts do not fall with age; salt detection dips slightly, sweet does not.",
+              "Trap: sudden loss of smell or taste may mean brain tumor or COVID-19; gradual loss suggests drugs, dry mouth, thrush, or loose dentures."
             ]
           }
         ],
@@ -6332,16 +6327,15 @@
         "revisionGroup": "Dry mouth, senses, and mucosa"
       },
       {
-        "title": "Denture trauma and ONJ",
+        "title": "Denture trauma and jaw osteonecrosis",
         "mnemonic": "Pull plates to peek: biopsy at three weeks, bare bone at eight",
         "page": "459–461",
         "groups": [
           {
             "title": "",
             "items": [
-              "Always remove dentures before examining; relieve offending appliances or stop suspect drugs, and biopsy any lesion unhealed after two to three weeks.",
-              "Aging mucosa thins without changing clinical appearance; loose dentures can cause ulcers, hyperplasia, and denture-bearing candidiasis with angular cheilitis.",
-              "Medication-related osteonecrosis of the jaw (MRONJ) means exposed jawbone past eight weeks without radiation; check teeth before bone-modifying cancer therapy."
+              "Always remove dentures before examining; relieve the denture or stop the suspect drug, then biopsy any lesion unhealed at 2–3 weeks.",
+              "Medication-related osteonecrosis of the jaw (MRONJ): bare jawbone for more than 8 weeks, without jaw radiation; check the teeth before bone-modifying cancer therapy."
             ]
           }
         ],
@@ -6357,9 +6351,8 @@
           {
             "title": "",
             "items": [
-              "Group lesions as acute multiple, recurring ulcers, or chronic multiple; biopsy any lesion unhealed at two to three weeks.",
-              "Include perilesional direct immunofluorescence when suspecting pemphigus vulgaris, mucous membrane pemphigoid, or lichen planus.",
-              "Treat diagnosed autoimmune disease with topical steroid gels, steroid rinses, or prednisone plus azathioprine, while watching for secondary candidiasis."
+              "Three tracks: acute multiple lesions, recurring ulcers, chronic multiple lesions; add perilesional direct immunofluorescence when pemphigus, pemphigoid, or lichen planus is suspected.",
+              "Treat proven autoimmune disease with steroid gels, steroid rinses, or prednisone plus azathioprine, and watch for secondary candidiasis."
             ]
           }
         ],
@@ -6375,9 +6368,8 @@
           {
             "title": "",
             "items": [
-              "Greatest oral cancer risks are age, tobacco, heavy alcohol, and human papillomavirus, with over twofold higher risk in men.",
-              "Inspect concealed sites—floor of mouth, soft palate, and retromolar pad—and biopsy any lesion unhealed two to three weeks after removing triggers.",
-              "Treat focal dental infections before cancer therapy, and counsel patients on mucositis, salivary hypofunction, and radiotherapy-induced osteoradionecrosis."
+              "Risks: age, tobacco, heavy alcohol, human papillomavirus; men more than twice as often.",
+              "Look where cancer hides (floor of mouth, soft palate, retromolar pad); clear dental infection before cancer therapy and warn about mucositis, dry mouth, and osteoradionecrosis."
             ]
           }
         ],
@@ -6386,16 +6378,15 @@
         "revisionGroup": "Dry mouth, senses, and mucosa"
       },
       {
-        "title": "Oral motor and TMD",
+        "title": "Oral motor function and temporomandibular disorders",
         "mnemonic": "Teeth chew, weak lips drool, under forty hurts the jaw",
         "page": "461–462",
         "groups": [
           {
             "title": "",
             "items": [
-              "Tooth count—not age—drives chewing; healthy aging spares speech and safe swallowing, while neuropathies reportedly slow oral swallow times four- to sixfold.",
-              "Drooling in older adults usually reflects hard-tissue loss and weak lip-closing muscles rather than excess saliva; phenothiazines can trigger tardive dyskinesia.",
-              "Jaw or facial pain affects 3 to 6 percent at 65 or older; opening under 40 millimeters with chewing pain may indicate temporomandibular disorder."
+              "Tooth count, not age, drives chewing; drooling usually means weak lip closure, not excess saliva; phenothiazines can cause oral tardive dyskinesia.",
+              "Jaw or facial pain affects 3%–6% at 65 or older; opening under 40 mm with painful movement suggests temporomandibular disorder."
             ]
           }
         ],
@@ -6411,9 +6402,8 @@
           {
             "title": "",
             "items": [
-              "Twenty teeth are the minimum functional dentition; poor general health links to two to four fewer teeth, oral pain, and food avoidance.",
-              "Chronic arthritis, chronic obstructive pulmonary disease, cardiovascular disease, diabetes, and poor vision raise the odds of painful oral aching.",
-              "Four care barriers block dental visits: finances, perceived need, physical access, and clinicians unable to manage geriatric complexity."
+              "Twenty teeth are the minimum functional dentition; poor general health goes with fewer teeth, oral pain, and food avoidance.",
+              "Four barriers to dental care: cost, perceived need, physical access, and clinicians unprepared for geriatric complexity."
             ]
           }
         ],
@@ -6429,9 +6419,9 @@
           {
             "title": "",
             "items": [
-              "Ask about mouth pain and chewing trouble, remove dentures, and retract the tongue with gauze to inspect the floor of the mouth.",
-              "Report abscesses immediately, document any loose, decayed, or abnormal structures, and note started antibiotics to avoid duplicate prescribing.",
-              "Give two grams oral amoxicillin only for highest-risk cardiac lesions before invasive procedures; avoid clindamycin and skip routine prosthetic-joint prophylaxis."
+              "Ask about mouth pain and trouble chewing; remove dentures and retract the tongue with gauze to see the floor of the mouth.",
+              "Report abscesses at once and note any antibiotic already started.",
+              "Amoxicillin 2 g only for the highest-risk hearts before gingival or mucosal procedures; clindamycin no longer recommended; no routine prophylaxis for prosthetic joints (American Heart Association 2021; American Dental Association 2015)."
             ]
           }
         ],
@@ -6440,16 +6430,15 @@
         "revisionGroup": "Function, screening, and long-term care"
       },
       {
-        "title": "LTC adaptive oral hygiene",
+        "title": "Adaptive oral hygiene in long-term care",
         "mnemonic": "Sponge, ball, bike, or buzz—brush twice daily, visit quarterly to yearly.",
         "page": "465–466",
         "groups": [
           {
             "title": "",
             "items": [
-              "Prioritize comfort, dignity, pain relief, and preventing tooth or denture aspiration near end of life, supported by staff training.",
-              "Clean ideally on waking, after meals, and at bedtime (at least twice daily); adapt grips with sponges, balls, bike handles, or electric brushes.",
-              "Schedule dental checkups every three to six months, or yearly if toothless, and update the dental team on major health changes."
+              "Near the end of life: comfort, dignity, pain relief, and no aspiration of teeth or dentures.",
+              "Brush on waking, after meals, and at bedtime, at least twice daily; widen grips with sponge, ball, or bicycle handle, or use an electric brush; dental visits every 3–6 months, yearly if edentulous."
             ]
           }
         ],
@@ -6928,9 +6917,8 @@
           {
             "title": "",
             "items": [
-              "Ask every new patient at minimum about vaginal bleeding and pelvic or vulvovaginal pain, plus prior surgery indications and symptom resolution.",
-              "Inspect external genitalia yearly after 65, especially with cognitive impairment; liberal topical lidocaine helps, and rule out fecal impaction on difficult exams.",
-              "Continue annual internal pelvic examinations indefinitely, even after hysterectomy, in daughters exposed in utero to diethylstilbestrol."
+              "Every new visit: ask at least about vaginal bleeding and pelvic or vulvovaginal pain, the symptoms most likely to signal an urgent problem.",
+              "Trap: a difficult vaginal exam, or new urinary symptoms with abdominal discomfort, may be fecal impaction pressing on the urethra and bladder."
             ]
           }
         ],
@@ -6945,9 +6933,8 @@
           {
             "title": "",
             "items": [
-              "Refer every discrete breast lump to a specialist because clinical examination alone cannot distinguish benign from malignant or solid from cystic masses.",
-              "Breast pain alone is not an indication for diagnostic mammography; check for chest-wall causes and treat interference with supportive brassieres and simple analgesics.",
-              "Spontaneous single-duct bloody or serous discharge carries about 20% malignancy risk in older women, unlike bilateral expressed non-bloody multiduct discharge."
+              "Examination cannot tell benign from malignant or solid from cystic, so every discrete lump goes to a breast specialist.",
+              "Breast pain alone is no indication for diagnostic mammography; look for chest-wall, nerve, zoster, cardiac or gallbladder sources first."
             ]
           }
         ],
@@ -6962,9 +6949,8 @@
           {
             "title": "",
             "items": [
-              "Postmenopausal ovaries shrink to almond size, making painful cysts rare and torsion unlikely; pelvic pain usually stems from bowel, urinary, bone, or zoster.",
-              "A positive Carnett test (worse tenderness on partial sit-up) points to myofascial pain (30% of chronic abdominal pain) without excluding internal disease.",
-              "When the abdomen is tender, begin pelvic examination with the vaginal hand alone, and repeat examinations over time when findings stay unclear."
+              "Almond-sized postmenopausal ovaries rarely form painful cysts or twist; gynecologic cancer more often causes fullness than pain.",
+              "Carnett test: tenderness that worsens on a partial sit-up points to the abdominal wall (myofascial pain, found in 30% of patients with chronic abdominal pain) but does not exclude internal disease."
             ]
           }
         ],
@@ -6979,9 +6965,8 @@
           {
             "title": "",
             "items": [
-              "Drain and biopsy symptomatic postmenopausal Bartholin cysts; suspect a vulvar condition when presumed atrophy resists estrogen, and treat lichen simplex with topical steroids.",
-              "Lichen sclerosus forms porcelain-white figure-of-eight plaques with up to 4% to 5% cancer risk; biopsy, inspect at least yearly, and apply topical corticosteroids.",
-              "About 20% to 25% of women with oral lichen planus have vulvovaginal lesions; genital psoriasis appears red without silver scale."
+              "Lichen sclerosus: porcelain-white plaques and a perianal figure-of-eight; confirm by biopsy and inspect at least yearly, since cancer can follow.",
+              "Trap: \"atrophy\" that does not respond to estrogen is often a vulvar dermatosis; genital psoriasis is red without silver scale."
             ]
           }
         ],
@@ -6996,9 +6981,8 @@
           {
             "title": "",
             "items": [
-              "In older women with vulvar ulcers, biopsy to exclude neoplasia; third sacral herpes zoster can inhibit detrusor function and prevent voiding.",
-              "Vulvar squamous cell carcinoma follows two pathways: slow human papillomavirus lesions in younger women versus rapid differentiated lesions from lichen sclerosus in older women.",
-              "Lymph node status drives vulvar carcinoma prognosis (91% 5-year survival node-negative versus 57% node-positive); vulvar melanoma 5-year survival stays under 50%."
+              "Human papillomavirus (HPV)-associated vulvar intraepithelial neoplasia affects younger women and grows slowly; the differentiated type arises from lichen sclerosus or planus in older women and is more likely to progress rapidly.",
+              "Node status is the strongest prognostic factor in vulvar cancer; third sacral (S3) herpes zoster can inhibit the detrusor and cause retention."
             ]
           }
         ],
@@ -7013,9 +6997,8 @@
           {
             "title": "",
             "items": [
-              "Map vulvar tenderness with a cotton swab around the introitus; diagnose vulvodynia only after excluding specific causes for at least 3 months.",
-              "Treat vulvodynia multimodally with pelvic floor physical therapy, cognitive behavioral therapy, neuropathic pain modulators, and topical estrogen if atrophy contributes.",
-              "Isolated vaginal pain without intercourse points toward pelvic floor muscles, urinary tract, or bowel; estrogen-refractory dyspareunia often hides a vulvar disorder."
+              "Vulvodynia means vulvar pain for at least 3 months without an identifiable cause; map tenderness with a cotton swab, not a finger.",
+              "Treat it as a team (pelvic floor physical therapy, cognitive behavioral or sexual therapy, neuropathic drugs, estrogen if atrophy contributes); isolated vaginal pain without intercourse points to pelvic floor, bladder or bowel."
             ]
           }
         ],
@@ -7030,9 +7013,8 @@
           {
             "title": "",
             "items": [
-              "Evaluate the endometrium for any brown or red discharge; rely on examination and microscopy rather than history alone.",
-              "Bacterial vaginosis gives thin, malodorous gray discharge with clue cells and needs treatment only for bothersome symptoms or planned vaginal surgery.",
-              "Yeast declines after menopause yet causes thick white pruritic discharge with pseudohyphae; trichomoniasis prompts sexually transmitted infection screening and partner treatment."
+              "Candida: thick, odorless white discharge with pseudohyphae; bacterial vaginosis: thin, gray, malodorous discharge with clue cells, treated only if bothersome or before vaginal surgery.",
+              "Trichomonas: treat partners and screen for other sexually transmitted infections; brown or red discharge always means endometrial evaluation."
             ]
           }
         ],
@@ -7040,16 +7022,15 @@
         "revisionGroup": "Vulva and vagina"
       },
       {
-        "title": "GSM local estrogen",
+        "title": "Genitourinary syndrome of menopause: local estrogen",
         "mnemonic": "Two weeks to build, twice weekly to keep; Estring stays local, Femring runs deep.",
         "page": "534–536",
         "groups": [
           {
             "title": "",
             "items": [
-              "Genitourinary syndrome of menopause raises vaginal pH above 4.5 and predisposes to urinary tract infections; low-dose vaginal estrogen helps both.",
-              "Insert 10-microgram estradiol tablets nightly for 2 weeks to remodel mucosa, then twice weekly; replace local Estring (not systemic Femring) every 90 days.",
-              "Low-dose vaginal estrogen needs no progestin, yet brown or red discharge still requires endometrial evaluation; after breast cancer, try nonhormonal measures first."
+              "Creams are cheap and soothing but dose less exactly: about a pea-size 1/4 to 1/2 g twice weekly is enough.",
+              "Low-dose vaginal estrogen needs no progestin or routine endometrial surveillance; after breast cancer try nonhormonal measures first, and women on aromatase inhibitors need oncology input."
             ]
           }
         ],
@@ -7064,9 +7045,8 @@
           {
             "title": "",
             "items": [
-              "Stop screening only when over 65, low risk (no moderate/severe dysplasia in 25 years, immunosuppression, genital cancer, or diethylstilbestrol), and adequately screened.",
-              "Adequate means 3 consecutive negative cytologies or 2 negative cytology-human papillomavirus cotests in 10 years, latest within 5; new partners do not restart.",
-              "Skip screening after benign total hysterectomy (unless diethylstilbestrol-exposed) once exam confirms no cervix; biopsy visible suspicious lesions rather than relying on cytology."
+              "Low risk excludes cervical intraepithelial neoplasia grade 2–3 within 25 years, HIV or other immunosuppression, prior genital tract cancer and in-utero diethylstilbestrol; a new partner after 65 does not restart screening.",
+              "No screening after total hysterectomy for benign disease, but confirm the cervix is really gone; a visible lesion needs biopsy, not cytology."
             ]
           }
         ],
@@ -7081,9 +7061,8 @@
           {
             "title": "",
             "items": [
-              "In postmenopausal bleeding, examine every pelvic source yet always evaluate the endometrium; prefer biopsy in older or recurrent bleeding despite thin scans.",
-              "Endometrial cancers are 90% of uterine cancers: type 1 endometrioid reflects unopposed estrogen, while papillary serous (10% of cases) causes 40% of uterine deaths.",
-              "Screen endometrial cancer patients clinically or molecularly for Lynch syndrome; suspect leiomyosarcoma when a postmenopausal uterus or fibroid enlarges without early bleeding."
+              "Postmenopausal bleeding always needs endometrial biopsy or transvaginal ultrasound; prefer biopsy when older or when bleeding recurs, as thin linings can hide aggressive cancers.",
+              "Papillary serous carcinoma is 10% of uterine cancers but 40% of uterine cancer deaths; screen every endometrial cancer for Lynch syndrome."
             ]
           }
         ],
@@ -7098,9 +7077,8 @@
           {
             "title": "",
             "items": [
-              "Asymptomatic simple cysts under 10 centimeters with normal cancer antigen 125 can repeat transvaginal ultrasound and blood testing in 3 to 6 months.",
-              "Refer urgently for cysts 10 centimeters or larger, complex parts, or elevated cancer antigen 125; magnetic resonance imaging clarifies ultrasound, computed tomography checks extraovarian spread.",
-              "Do not screen low-risk asymptomatic women, yet investigate persistent bloating or pelvic, bowel, or urinary symptoms; initial gynecologic-oncologist surgery improves outcomes on average."
+              "Most postmenopausal adnexal masses are benign, and half of simple cysts under 10 cm resolve, so repeat ultrasound and cancer antigen 125 (CA-125) before operating.",
+              "Ultrasound and CA-125 fail as screening in low-risk women but help when bloating, pelvic, bowel or urinary symptoms persist; first surgery by a gynecologic oncologist gives better outcomes on average."
             ]
           }
         ],
@@ -7115,9 +7093,8 @@
           {
             "title": "",
             "items": [
-              "Menopause follows 12 months of amenorrhea with low estradiol and high follicle-stimulating hormone; never use systemic hormone therapy for disease prevention.",
-              "Systemic estrogen raises stroke; adding progestin raises coronary, breast cancer, and pulmonary embolism risks; starting after 65 is contraindicated, so taper nonurgently.",
-              "Consider paroxetine, clonidine, or gabapentin; for new late flushes, check drugs and thyroid first, then trial transdermal estrogen (1–3 months) skipping liver first-pass."
+              "Hazzard: starting systemic hormone therapy after 65 is contraindicated; continuing is individualized at the lowest dose and never for disease prevention; taper unless stopping is urgent.",
+              "New flushes years after menopause are not hormonal until proven: check medications, supplements and thyroid; if still unsure, try transdermal estrogen for 1 to 3 months."
             ]
           }
         ],
@@ -7132,9 +7109,8 @@
           {
             "title": "",
             "items": [
-              "A soft red 6 o'clock urethral caruncle or circumferential prolapse usually resolves with topical estrogen, whereas a firm or hard urethral mass suggests cancer.",
-              "Urethral diverticulum causes the 3 Ds (dysuria, dyspareunia, dribbling) plus recurrent infections; obtain magnetic resonance imaging before excision, since roughly 6%–9% harbor cancer.",
-              "Interstitial cystitis causes bladder-filling pain eased by voiding with negative cultures; avoid routine urethral dilation, and exclude bladder cancer via cystoscopy in older women."
+              "Caruncle: a soft red 6 o'clock mass that shrinks with topical estrogen; a firm or hard urethral mass suggests cancer.",
+              "Diverticulum: the 3 Ds (dysuria, dyspareunia, dribbling) and magnetic resonance imaging before excision; interstitial cystitis pain worsens as the bladder fills and eases on voiding."
             ]
           }
         ],
@@ -7149,9 +7125,8 @@
           {
             "title": "",
             "items": [
-              "Enterocele is the only true hernia; check postvoid residual and refer for nonhealing ulcers, bleeding, elevated residual with recurrent urinary infections, or hydronephrosis.",
-              "Most stage 2–3 prolapses fit ring pessaries, stage 4 usually needs Gellhorn; reduction can unmask stress incontinence, and impaired women may need 1–3 month follow-up.",
-              "Mesh-augmented reconstructive repairs (e.g., sacrocolpopexy) risk mesh erosion, whereas colpocleisis closes the vagina for frail women who forego penetrative intercourse; prevent constipation after every prolapse repair."
+              "Refer for nonhealing ulcers, bleeding, raised postvoid residual with recurrent urinary infections, or hydronephrosis; otherwise observe and add estrogen cream once or twice weekly.",
+              "Enterocele is the only true hernia; colpocleisis suits frail women who forgo intercourse; reducing prolapse can unmask stress incontinence."
             ]
           }
         ],
@@ -7162,15 +7137,15 @@
     "37s": [
       {
         "title": "Male sexual aging and inclusive history",
-        "mnemonic": "Slowed, Not Stopped (70% Welcome Questions, <2% Charted): 6 Hormone-Free Delays versus 4 Testosterone-Sensitive Changes.",
+        "mnemonic": "Slowed, not stopped: age stretches every phase, and the patient waits for you to ask.",
         "page": "547–549",
         "groups": [
           {
             "title": "",
             "items": [
-              "While 70% of adults welcome clinician sexual discussion, sexual problems appear in <2% of primary-care notes. Nearly 40% of men aged 75–80 reported partnered sex in the past year (54% of active men ≥2–3 times monthly), with cessation reflecting partner factors (unavailable, uninterested, physically limited), anxiety/depression, or medical illness.",
-              "Aging slows response across 10 changes: six unaffected by testosterone (longer plateau, longer time to ejaculation, fewer/weaker urethral contractions, lower volume, faster detumescence, longer refractory period) versus four possibly testosterone-affected (less rigidity, blunted impending orgasm, shorter ejaculation/orgasm, more resolution without ejaculation).",
-              "Between 1.4% and 2.4% of older men identified as gay, bisexual, or transgender (2017) and face discrimination and residential partner exclusion. Take an inclusive history: ~10% of older gay men report unprotected sex with less sexually transmitted disease testing despite rising human immunodeficiency virus and acquired immunodeficiency syndrome; screen regularly for anal cancer after prior anal sex, and encourage advance directives and an enduring health-care proxy."
+              "Most adults think sex is a fit topic for their doctor, yet it is rarely charted (70% versus under 2%): raise it yourself.",
+              "Testosterone trap: only four changes may be somewhat testosterone-sensitive (less rigidity, vaguer sense of impending orgasm, shorter orgasm, resolution without ejaculation); the rest is normal slowing.",
+              "Gay, bisexual or transgender men: take an inclusive history, test for sexually transmitted infections, check for anal cancer after anal sex, and encourage a named health-care proxy."
             ]
           }
         ],
@@ -7179,66 +7154,65 @@
       },
       {
         "title": "Long-term care consent and dementia sexuality",
-        "mnemonic": "No Surrogate for Sex: Verify Knowledge, Capacity, Voluntariness — Redirect Inappropriate Behavior Before Unproven Drugs.",
+        "mnemonic": "No proxy in the bedroom: only the resident's own knowledge, capacity and voluntariness can consent.",
         "page": "548–549",
         "groups": [
           {
             "title": "",
             "items": [
-              "Intimacy desire continues in long-term care despite privacy limits and couple separation. Sexual consent requires individual knowledge, capacity, and voluntariness, and NO surrogate can consent — assess individual capacity and consider formal psychological evaluation when cognition is impaired.",
-              "In one study, >40% of partnered men aged 80–91 screening positive for dementia stayed active, though reporting more obligatory sex without arousal. Address caregiver-role conflict and lost recognition by framing changes as dementia and suggesting nonsexual intimacy (touch, holding hands, massage).",
-              "Inappropriate sexual behavior affects 7%–25% in dementia (higher in men, nursing facilities, severe impairment): unwanted remarks, touching, aggression, or public disrobing/masturbation. With controlled trials lacking (2025 review), use nonpharmacologic care first (redirection, distraction, clothing changes, trigger avoidance, single rooms, family therapy) before off-label drugs (selective serotonin reuptake inhibitors, venlafaxine, antipsychotics, antiandrogens, cholinesterase inhibitors, pindolol, gabapentin) for refractory unsafe behavior."
+              "When cognition is impaired, assess capacity for this decision; a formal psychological evaluation may be needed.",
+              "Dementia does not end sexuality: most partnered men with dementia living at home stay active; ask the spouse, frame conflicts as part of dementia, suggest touch, holding hands, massage.",
+              "Inappropriate sexual behavior (7%–25%; more in men, nursing homes, severe dementia) has no established protocol or controlled drug trial: try redirection, distraction, clothing changes, single rooms, family support."
             ]
           }
         ],
-        "source": "Hazzard 8e, p548–549; Lane et al. 2025",
+        "source": "Hazzard 8e, p548–549",
         "revisionGroup": "Sex in long-term care and dementia"
       },
       {
         "title": "Erectile dysfunction as a vascular sentinel",
-        "mnemonic": "Erectile Decline = Endothelial Distress: Screen Occult Cardiovascular Disease (<70 Years) and Diabetes First.",
+        "mnemonic": "ED = Endothelial Distress: under 70, look for the heart disease and diabetes behind the erection.",
         "page": "549–550",
         "groups": [
           {
             "title": "",
             "items": [
-              "Four categories affect older men: erectile dysfunction (commonest; Massachusetts Male Aging Study 55% some degree at 60, 65% at 70, 15% total at 70; Olmsted County 6% ages 50–59, 17% ages 60–69, 39% ≥70), low libido (learned responses, quality of life, testosterone or androgen deprivation), performance anxiety and widower's syndrome (post-bereavement failure), and inability to climax (~16% ages 57–64 rising to 33% ≥75).",
-              "Vascular disease (arterial occlusion and cavernosal venous leak from hypoxic smooth-muscle replacement by connective tissue) is the top cause. Sharing vascular risks (diabetes, hypertension, hyperlipidemia, smoking), erectile dysfunction signals occult cardiovascular disease; screen and treat men <70 years (evaluate exertional chest pain first; Princeton Consensus IV stratifies risk with coronary calcium or stress testing).",
-              "Diabetes mellitus is the top single disease causing erectile dysfunction via vascular and autonomic nerve injury; age, duration, autonomic neuropathy, and complications outpredict hyperglycemia severity, so screen all new cases for diabetes."
+              "Erectile dysfunction (ED) is the commonest male sexual disorder; the others are low libido, performance anxiety (including widower's syndrome) and inability to climax. Age alone is a major risk factor.",
+              "Vascular disease is the commonest cause and diabetes the commonest single disease: test every new case for diabetes, and screen men under 70 for occult cardiovascular disease.",
+              "Shared risks (diabetes, hypertension, hyperlipidemia, smoking) mean the penis, a high-flow organ, may show atherosclerosis before the heart does."
             ]
           }
         ],
-        "source": "Hazzard 8e, p549–550; Princeton Consensus IV",
+        "source": "Hazzard 8e, p549–550",
         "revisionGroup": "Categories and etiologies of erectile dysfunction"
       },
       {
         "title": "Neurologic, systemic, endocrine, and urologic causes",
-        "mnemonic": "Organs Echo Below: Multiple Sclerosis Relapses, Oxygen Helps Hypoxemic Lungs, Dialysis Fails Kidneys, Thyroid Takes 6 Months.",
+        "mnemonic": "Multiple sclerosis comes and goes, oxygen may help the lungs, dialysis won't fix the kidneys, thyroid takes six months.",
         "page": "550–551",
         "groups": [
           {
             "title": "",
             "items": [
-              "Neurologic causes include peripheral neuropathy, spinal cord injury, stroke (often with ejaculatory dysfunction), temporal lobe epilepsy, Parkinson disease, and multiple sclerosis (~50% developing multiple sclerosis present initially with relapsing-remitting erectile dysfunction).",
-              "Chronic renal failure acts via vascular disease, autonomic neuropathy, and hypogonadism, yet neither hemodialysis nor testosterone has been shown to improve erectile dysfunction; hypoxemic chronic obstructive pulmonary disease lowers cavernosal nitric oxide, and oxygen may help some hypoxemic men. Hypercortisolemia and thyroid disorders (hypothyroidism: delayed ejaculation; hyperthyroidism: premature ejaculation) are associated with erectile dysfunction; normalizing thyroid function frequently improves both, though it may take up to 6 months after euthyroidism.",
-              "Benign prostatic hyperplasia urinary symptoms often coexist (sildenafil improved both in one study). Transurethral resection seldom causes erectile dysfunction, whereas radical prostatectomy causes some degree in ~60% (nerve-sparing helps; Hazzard supports immediate phosphodiesterase type 5 inhibitor rehabilitation while 2026 European guidelines find no proof of higher unassisted recovery), pelvic radiation up to 36%, and Peyronie disease causes cavernosal fibrosis."
+              "About half of men who develop multiple sclerosis first present with ED, which can come and go with relapses.",
+              "Stroke-related ED often brings ejaculatory problems; hypothyroidism delays ejaculation, hyperthyroidism hastens it.",
+              "Prostate: transurethral resection seldom causes ED; radical prostatectomy causes some ED in about 60% (nerve-sparing helps); pelvic radiation in up to 36%."
             ]
           }
         ],
-        "source": "Hazzard 8e, p550–551; European Association of Urology Guidelines 2026",
+        "source": "Hazzard 8e, p550–551",
         "revisionGroup": "Categories and etiologies of erectile dysfunction"
       },
       {
         "title": "Lifestyle risks and medication-induced dysfunction",
-        "mnemonic": "Meds Unmask Mild Erectile Dysfunction: Fix Obesity, Smoking, Heavy Alcohol (>3 Drinks/Day), and Offending Classes First.",
+        "mnemonic": "Drugs unmask, they rarely create: a fully potent man seldom loses erections to a pill.",
         "page": "551",
         "groups": [
           {
             "title": "",
             "items": [
-              "Modifiable lifestyle drivers include obesity (+20% risk alone; weight loss may help), physical inactivity (exercise improves or delays dysfunction regardless of weight), smoking (impairs smooth muscle and accelerates atherosclerosis), and heavy alcohol (>3 drinks/day).",
-              "Medication-induced sexual dysfunction is largely a class effect unmasking mild preexisting erectile dysfunction rather than striking men with completely intact erections.",
-              "Major offenders are beta blockers, diuretics, antiandrogens, chronic opioids, and antidepressants (selective serotonin reuptake inhibitors, venlafaxine, tricyclics). Address lifestyle, drugs, and reversible causes before direct therapy."
+              "Offenders by class: beta blockers, diuretics, antiandrogens, chronic opioids, and antidepressants (selective serotonin reuptake inhibitors, venlafaxine, tricyclics).",
+              "Obesity alone adds 20% risk and exercise protects whatever the weight; smoking and heavy alcohol also harm. Fix lifestyle, drugs and reversible causes before direct therapy."
             ]
           }
         ],
@@ -7247,15 +7221,15 @@
       },
       {
         "title": "Evaluation and oral phosphodiesterase-5 inhibitors",
-        "mnemonic": "PDE-5 Pills Need a Spark, Never Nitrates: Tadalafil Lasts Longest, Sildenafil/Vardenafil = Empty Stomach & Blue Haze.",
+        "mnemonic": "Phosphodiesterase-5 (PDE-5) pills need a spark and never meet nitrates; sildenafil and vardenafil want an empty stomach and can tint the world blue.",
         "page": "551–552",
         "groups": [
           {
             "title": "",
             "items": [
-              "Use normalizing prompts ('Are you satisfied with your sexual activity?' or 'How has your illness affected your sex life?'), then take medical, sexual, and partner history plus vascular, neurologic, genital, and prostate exam, screening for cardiovascular disease, diabetes, depression, and drugs.",
-              "Oral phosphodiesterase type 5 (PDE-5) inhibitors (sildenafil, vardenafil, tadalafil, avanafil) are first-line (45%–90% efficacy) and need sexual stimulation to release nitric oxide and preserve cyclic guanosine monophosphate. Tadalafil acts longest and avanafil may act fastest; Hazzard advises an empty stomach for sildenafil and vardenafil (high-fat meals or alcohol delay absorption) without interfering with tadalafil or avanafil, while diabetes or prostatectomy lowers response.",
-              "Strictly contraindicated with nitrates (and soluble guanylate cyclase stimulators) due to severe hypotension; use caution with alpha-adrenergic blockers. Side effects include headache, flushing, rhinitis, dyspepsia, myalgias, dizziness, back pain, and hypotension; sildenafil and vardenafil cross-react with retinal phosphodiesterase type 6 to cause a 'blue haze.'"
+              "Open with a normalizing question (\"Are you satisfied with your sexual activity?\"), then history from patient and partner, vascular and diabetes screen, depression and drug review.",
+              "Tadalafil lasts longest and avanafil may act fastest, with little food effect; diabetes or prostatectomy blunts the response; caution with alpha-blockers for urinary symptoms.",
+              "Common side effects: headache, flushing, rhinitis, dyspepsia, myalgia, dizziness, back pain, lower blood pressure."
             ]
           }
         ],
@@ -7264,32 +7238,30 @@
       },
       {
         "title": "Local therapy, vacuum devices, and implants",
-        "mnemonic": "Bypass Nitrates Locally: Inject Alprostadil (65%–90%), Cap Vacuum Ring at 30 Minutes, Watch Implant Infection (<1%–16%).",
+        "mnemonic": "When pills can't be used, go local: needle, urethra, vacuum, then implant.",
         "page": "552",
         "groups": [
           {
             "title": "",
             "items": [
-              "Intracavernous alprostadil (prostaglandin E1 via cyclic adenosine monophosphate) or papaverine ± phentolamine achieves 65%–90% efficacy and avoids the oral phosphodiesterase type 5 inhibitor–nitrate interaction in cardiac-cleared nitrate users (10%–15% mild penile pain, fibrosis, prolonged erections/priapism; Hazzard prose misattributes oral rhinitis/optic neuropathy here). Transurethral alprostadil works 45%–65% with vigorous massage (urethral suppositories discontinued June 2024).",
-              "Vacuum erection devices produce erections in 75%–90% (65%–70% satisfaction; only ~12% initial choice). Never leave the constriction ring on >30 minutes; Hazzard advises anticoagulant caution, whereas 2026 European guidelines consider anticoagulation or bleeding disorders contraindicated.",
-              "Semirigid or inflatable penile implants have low 5-year inflatable failure when nonsurgical options fail, with infection (<1%–16%) as the major complication. Oral alpha-blockers (yohimbine, phentolamine) have only 10%–20% efficacy and are rarely used."
+              "Intracavernous alprostadil (prostaglandin E1) works without the nitrate interaction; the costs are mild pain, fibrosis and prolonged erections. Transurethral alprostadil needs vigorous penile massage after insertion.",
+              "Vacuum device: ring off by 30 minutes, care with anticoagulants; only about 12% of men choose it first. Implants come last, with infection the main risk; oral yohimbine or phentolamine is weak and rarely used."
             ]
           }
         ],
-        "source": "Hazzard 8e, p552; American Society of Health-System Pharmacists 2024; European Association of Urology Guidelines 2026",
+        "source": "Hazzard 8e, p552",
         "revisionGroup": "Evaluation and treatments for erectile dysfunction"
       },
       {
         "title": "Androgen physiology and diagnosing hypogonadism",
-        "mnemonic": "Two Dawn Lows Plus Symptoms to Diagnose; Sexual Function Drops Significantly Below 3.5 nmol/L (100 ng/dL).",
+        "mnemonic": "Two dawn lows plus symptoms: no hypogonadism without both.",
         "page": "551–552",
         "groups": [
           {
             "title": "",
             "items": [
-              "Testosterone and active metabolite estradiol maintain male sexual function, and castration-range deprivation sharply lowers libido, activity, and erections. In a 16-week suppression/add-back trial in healthy older men, desire and erections dipped slightly <6.9 nmol/L (200 ng/dL) and fell significantly only <3.5 nmol/L (100 ng/dL); observational erectile links vary (European Male Ageing Study <10.5 nmol/L linked; Concord ≥70 null), while libido tracks testosterone more consistently.",
-              "Endocrine Society criteria require confirmed hypogonadism: BOTH compatible manifestations (low libido, lost spontaneous erections, erectile dysfunction, reduced activity) AND consistently low morning (preferably fasting) serum testosterone on ≥2 separate occasions.",
-              "Check free testosterone if sex hormone-binding globulin is altered (obesity, aging), measure luteinizing and follicle-stimulating hormones, address reversible causes (obesity, chronic opioids), and defer with contraindications: breast/prostate cancer, nodule, prostate-specific antigen >4.0 ng/mL (>3.0 high risk), hematocrit >48%, untreated/severe obstructive sleep apnea, severe urinary symptoms (>19), uncontrolled heart failure, infarction/stroke ≤6 months, or thrombophilia."
+              "Trap: sexual function needs surprisingly little testosterone; libido tracks the level more consistently than erections do. Castration-range androgen deprivation for prostate cancer does cut libido, activity and erections.",
+              "Before treating: free testosterone if sex hormone-binding globulin is altered (obesity, ageing), luteinizing and follicle-stimulating hormones, reversible causes (obesity, opioids), and contraindications such as untreated sleep apnea."
             ]
           }
         ],
@@ -7298,15 +7270,15 @@
       },
       {
         "title": "Testosterone therapy evidence and TRAVERSE safety",
-        "mnemonic": "Testosterone Helps Hypogonadal Desire More Than Erections, Zero Gain If Eugonadal, Watch TRAVERSE Clots & Fractures.",
+        "mnemonic": "Testosterone fuels desire more than erections, and only when the level is truly low.",
         "page": "553",
         "groups": [
           {
             "title": "",
             "items": [
-              "A meta-analysis of 1,779 symptomatic hypogonadal men (morning testosterone ≤10.4 nmol/L or ≤300 ng/dL, ≥12 weeks) showed modest, significant gains in libido, erectile function, and sexual satisfaction versus placebo.",
-              "In the Testosterone Trials Sexual Function Trial (459 men, mean age 72, low libido, two morning levels <9.5 nmol/L or <275 ng/dL), 1 year of therapy gave moderate, sustained gains in activity, libido, and erections (meaningful International Index of Erectile Function gain, smaller than phosphodiesterase type 5 inhibitors; libido/activity tracked steroid rises without one threshold, erections did not).",
-              "In eugonadal men, testosterone gives ZERO sexual benefit; adding it to phosphodiesterase type 5 inhibitor nonresponders may help in severe hypogonadism (not eugonadal men). In TRAVERSE, transdermal testosterone was noninferior for major cardiovascular events (7.0% versus 7.3%) and improved desire/activity without erectile gain, but raised atrial fibrillation, acute kidney injury, pulmonary embolism, and fractures (hazard ratio 1.43)."
+              "In hypogonadal men (Testosterone Trials, meta-analysis) gains in libido, activity and erections are modest to moderate; the erection gain is smaller than with a PDE-5 inhibitor.",
+              "Eugonadal men gain nothing; for a PDE-5 inhibitor nonresponder, add testosterone only in severe hypogonadism.",
+              "Current practice (not the book): in TRAVERSE, testosterone did not raise major cardiovascular events but raised atrial fibrillation, acute kidney injury, pulmonary embolism and fractures."
             ]
           }
         ],
@@ -7848,9 +7820,9 @@
           {
             "title": "",
             "items": [
-              "The geroscience hypothesis holds that shared biological aging mechanisms drive susceptibility to cardiovascular disease, type 2 diabetes, malignancy, and dementia, making age the top shared risk factor for chronic-disease death. Healthspan is active life before dependence, whereas lifespan is species survival (often median) and may include years with disability.",
-              "Hazzard defines eight interacting pillars: epigenetics (deoxyribonucleic acid methylation and chromatin changes), proteostasis (misfolded protein accumulation), chronic inflammation ('inflammaging'), cellular senescence (arrested cells secreting proinflammatory factors), macromolecular damage, altered metabolism, stress adaptation, and stem-cell depletion.",
-              "Current practice expanded the canonical framework from 9 to 12 hallmarks of aging (2023), adding disabled macroautophagy, chronic inflammation, and dysbiosis."
+              "Hypothesis: shared aging biology drives many chronic diseases at once, which is why age is the biggest shared risk factor for death from most of them (Figure 40-2).",
+              "Trap: healthspan is healthy, active life before functional limitation and dependence; lifespan (usually the median) can include years with disability.",
+              "Trap: Hazzard counts 8 pillars; the 2023 canonical list has 12, adding disabled macroautophagy, chronic inflammation and dysbiosis (López-Otín, Cell 2023, not the book)."
             ]
           }
         ],
@@ -7859,15 +7831,14 @@
       },
       {
         "title": "Caloric restriction and malleable aging biology",
-        "mnemonic": "Healthspan = Healthy span before help; Restrict calories (not nutrition) so nutrient pathways slow and rodents gain up to 40%.",
+        "mnemonic": "Forty from the Thirties: 1930s rodents eating less, without malnutrition, lived up to 40% longer.",
         "page": "593–595",
         "groups": [
           {
             "title": "",
             "items": [
-              "Four observations support geroscience: aging comprises interacting hallmarks, genetic and drug tools modify them in animals, manipulations shift healthspan or lifespan or both, and aging remains the leading shared chronic-disease risk.",
-              "Model-organism studies prove aging is biologically malleable across worms (Caenorhabditis elegans), fruit flies (Drosophila), rodents, and non-human primates.",
-              "Dietary restriction without malnutrition extended laboratory rodent lifespan by up to 40% (first noted in the 1930s), mediated partly by nutrient-sensing pathways such as mechanistic target of rapamycin (mTOR) signaling that can also be targeted pharmacologically."
+              "Hook: the restriction works only without malnutrition, and it has been repeated in many species, including non-human primates.",
+              "Link: many of its effects run through signaling pathways such as mechanistic target of rapamycin (mTOR), the pathway rapamycin blocks."
             ]
           }
         ],
@@ -7882,9 +7853,9 @@
           {
             "title": "",
             "items": [
-              "Unlike single-gene phenylketonuria (where early lifelong dietary phenylalanine restriction prevents neurodevelopmental decline), geriatric syndromes—delirium, falls, urinary incontinence, pressure ulcers, frailty, and functional decline—span distant organs through modest chronic predisposing factors plus acute precipitants.",
-              "Four independent shared predisposing factors jointly predict urinary incontinence, falls, and functional dependence: slow-timed chair stands, decreased arm strength, decreased vision and hearing, and a high anxiety or depression score.",
-              "Because aging hallmarks form an interacting network, targeting an upstream driver such as cellular senescence (or multicomponent exercise) calms multiple downstream pathways including inflammation across syndromes, whereas blocking one downstream mediator has narrower effect; acute precipitants like infection or drug toxicity still require immediate treatment."
+              "Exam link: the four shared factors predict three different outcomes (urinary incontinence, falls, functional dependence), so one intervention such as exercise can help all three.",
+              "Trap: a single-gene disease such as phenylketonuria fits the linear model; geriatric syndromes do not (many small chronic predisposing factors, then an acute precipitant).",
+              "Upstream beats downstream: targeting senescence reaches inflammation and other pathways, whereas downstream anti-inflammatory approaches have at times shown less clinical benefit."
             ]
           }
         ],
@@ -7893,36 +7864,36 @@
       },
       {
         "title": "Preclinical aging drugs and sex-specific findings",
-        "mnemonic": "Outbred mice test true: Rapamycin and Glycine gain Both sexes; Acarbose, Protandim, and Estradiol boost Males; Metformin alone misses.",
+        "mnemonic": "Outbred mice test true: Rapamycin and Glycine help Both sexes; Acarbose, Protandim and Estradiol help mainly Males; Metformin alone misses.",
         "page": "597–598",
         "groups": [
           {
             "title": "",
             "items": [
-              "In mouse models, low-dose rapamycin (a mechanistic target of rapamycin inhibitor) extends lifespan and healthspan, while senolytics like dasatinib plus quercetin clear senescent cells and improve lifespan, mobility, cognition, frailty, sarcopenia, and late-life osteoporosis.",
-              "In genetically heterogeneous outbred mice (National Institute on Aging Interventions Testing Program), 7 of 26 single agents plus synergistic rapamycin-with-metformin extended lifespan; rapamycin (larger in females) and glycine (4%–6%) helped both sexes, acarbose helped mainly males (smaller benefit in females), and protandim, 17-alpha-estradiol, nordihydroguaiaretic acid, and aspirin helped only males (aspirin failed 2019 replication; metformin alone did not extend lifespan; Table 40-3 lists exercise under healthspan and lifespan).",
-              "Preclinical outcome lists separate dual healthspan-lifespan agents (rapamycin), healthspan-only (resveratrol, sirtuin activators, ruxolitinib), lifespan-only (acarbose, methionine restriction), and emerging candidates—in some cases omissions reflect unavailable data rather than negative proof. Later cohorts showed male-only median lifespan gains for canagliflozin (+14%), astaxanthin (+12%), and meclizine (+8%), while fisetin did not significantly extend lifespan at the doses tested."
+              "The book's asterisk marks acarbose, protandim and 17-α-estradiol as mainly effective in males; nordihydroguaiaretic acid and aspirin also helped only males, and aspirin did not replicate in 2019.",
+              "Trap: Table 40-3 lists metformin and exercise under healthspan plus lifespan, yet metformin alone did not extend lifespan in the Interventions Testing Program; only rapamycin plus metformin did.",
+              "Later cohorts (not the book): male-only gains with canagliflozin (+14% median), astaxanthin (+12%) and meclizine (+8%); fisetin did not extend lifespan."
             ]
           }
         ],
-        "source": "Hazzard 8e, p597–598; Miller et al., JCI Insight 2020; Harrison et al., GeroScience 2024",
+        "source": "Hazzard 8e, p597–598; Strong et al., Aging Cell 2008 and 2016; Miller et al., Aging Cell 2019; Miller et al., JCI Insight 2020; Harrison et al., GeroScience 2024",
         "revisionGroup": "Preclinical evidence and early human translational studies"
       },
       {
         "title": "Senotherapeutics and early human translational trials",
-        "mnemonic": "Senolytics Snap anti-apoptotic shields; Senomorphics Silence inflammatory signals — human pilots test target safety, never proven lifespan.",
+        "mnemonic": "Senolytics Snap anti-apoptotic shields; Senomorphics Silence inflammatory signals — human pilots test safety and target engagement, not lifespan.",
         "page": "598–599, 602",
         "groups": [
           {
             "title": "",
             "items": [
-              "Senescent cells evade apoptosis via senescent cell anti-apoptotic pathways; senolytics transiently inhibit these pathways to clear senescent cells, whereas senomorphics suppress the proinflammatory senescence-associated secretory phenotype. Intermittent dasatinib plus quercetin proved feasible in an idiopathic pulmonary fibrosis pilot (14 patients) and Alzheimer pilots (5 patients), but missed its primary bone-resorption endpoint in a phase 2 osteoporosis trial (60 participants).",
-              "In community-dwelling older adults, early phase 2a trials of rapamycin analogues (everolimus alone or combined with RTB101) improved influenza vaccine responses and reduced reported infections, and phase 2b oral RTB101 (10 mg daily) reduced laboratory-confirmed respiratory infections (19% vs 28%, p = 0.02), yet the phase 3 RTB101 trial (1,024 participants) missed its primary endpoint of clinically symptomatic respiratory illness (26% vs 25%, p = 0.65).",
-              "In the 2-year Comprehensive Assessment of Long-term Effects of Reducing Intake of Energy (CALERIE) trial (218 nonobese adults aged 21–51 years, body mass index 21.9–28.0 kg/m²), 25% prescribed restriction achieved ~11.7%–11.9% and improved cardiometabolic and aging markers, though prolonged restriction risks bone loss, lean-mass loss, and malnutrition in older adults; Targeting Aging with Metformin (~3,000 nondiabetic adults aged 65–79 years over 6 years) aims to build a regulatory path but remains unlaunched, with zero approved anti-aging drugs."
+              "Senolytics kill senescent cells by blocking their anti-apoptotic defences; senomorphics only quiet the senescence-associated secretory phenotype.",
+              "Book's human examples: a rapamycin analogue improved influenza vaccine response and cut reported infections; dasatinib plus quercetin was safe in idiopathic pulmonary fibrosis; Targeting Aging with Metformin (TAME) aims to make aging a regulatory drug target.",
+              "After the book: phase 3 RTB101 missed its endpoint (26% vs 25%), CALERIE achieved only 11.7% restriction, and dasatinib plus quercetin missed its bone endpoint in 60 women."
             ]
           }
         ],
-        "source": "Hazzard 8e, p598–599, 602; Harrison 22e, p3874–3875; Mannick et al., Lancet Healthy Longev 2021; Farr et al., Nat Med 2024",
+        "source": "Hazzard 8e, p598–599, 602; Mannick et al., Lancet Healthy Longev 2021; Ravussin et al., J Gerontol A 2015; Farr et al., Nat Med 2024",
         "revisionGroup": "Preclinical evidence and early human translational studies"
       },
       {
@@ -7933,9 +7904,9 @@
           {
             "title": "",
             "items": [
-              "Translational trials target primary aging mechanisms, de-risk through pilot safety, dosing, and target-engagement studies, and use two frameworks: healthspan trials slow gradual multimorbidity and decline (high impact, but hard to separate single-disease from aging effects), whereas resilience trials test rebound after acute stressors like surgery, trauma, or myocardial infarction (short-term outcomes like 30-day survival or length of stay, but heterogeneous stressors and higher acute harm risk).",
-              "Primary endpoints track time to new chronic diseases across etiologically diverse disease families (or all-cause mortality or disability-free survival); secondary endpoints measure mobility, gait speed, grip strength, frailty indices, digit symbol substitution, basic and instrumental activities of daily living, Charlson Comorbidity Index, and prescription counts; tertiary endpoints test aging biomarkers.",
-              "Geriatric-centric enrollment includes very old, multimorbid, diverse, hospitalized, and skilled-nursing adults—stratifying by baseline function, comorbidities, or biomarkers to boost power while avoiding futile end-stage impairment or ultra-healthy cohorts with too few events."
+              "Healthspan trial: slows gradual decline; high impact on multimorbidity, but hard to separate a single-disease effect from an aging effect.",
+              "Resilience trial: rebound after surgery, trauma or myocardial infarction; short-term endpoints (30-day survival, length of stay after elective surgery), but heterogeneous stressors and more risk of harm.",
+              "Primary endpoint: time to a new chronic disease from unrelated disease families. Enrol very old and multimorbid people, avoiding both the near-futile and the ultra-healthy (too few events)."
             ]
           }
         ],
@@ -7944,15 +7915,15 @@
       },
       {
         "title": "Aging biomarkers: six validation steps and classes",
-        "mnemonic": "Six steps climb from Age to Mediation: Age, Mortality, Multi-disease, Moves with time, Risk shift, Mediation — composites and methylation clocks beat noisy telomeres.",
+        "mnemonic": "Six steps climb from Age to Mediation: Age, Mortality, Multi-disease, Moves with time, Risk shift, Mediation — telomeres too noisy, methylation clocks calibration-bound.",
         "page": "601–602",
         "groups": [
           {
             "title": "",
             "items": [
-              "Unlike causal low-density lipoprotein cholesterol in atherosclerosis, longevity has no single causal pathway; anti-cytokine biologics—anakinra (interleukin-1 receptor antagonist), canakinumab (anti-interleukin-1 beta), and tocilizumab (anti-interleukin-6 receptor)—treat inflammatory disease without proving healthy-aging lifespan gain, though inflammation remains a useful response biomarker.",
-              "Biomarkers climb six progressive criteria: (1) chronologic age, (2) long-term mortality, (3) multiple age-related conditions, (4) sensitivity to change, (5) biomarker-change linkage to risk change, and (6) mediation within an effective therapy—requiring two prerequisites: an accepted clinical outcome and a proven effective intervention.",
-              "Multivariable blood panels (insulin-like growth factor 1, insulin-like growth factor-binding protein 3, N-terminal pro-B-type natriuretic peptide, dehydroepiandrosterone sulfate, interleukin-6) and physiologic composites (homeostatic dysregulation, phenotypic age, Klemera-Doubal method—which slowed in calorie restriction) remain prognostic rather than validated surrogates; wide leukocyte variability limits telomere length (in vitro Hayflick limit ~50 divisions), while deoxyribonucleic acid methylation clocks vary by calibration (calorie restriction slowed DunedinPACE but not PhenoAge or GrimAge)."
+              "Trap: low-density lipoprotein cholesterol can stand in for heart disease because it is causal; aging has no single causal pathway, so no single biomarker can stand in for it.",
+              "Anti-cytokine drugs (anakinra, canakinumab, tocilizumab) treat inflammatory disease but show little evidence of slowing aging itself; inflammation still works as a response marker.",
+              "Classes: blood index, physiologic composites (Klemera-Doubal age slowed by 2 years of CALERIE restriction), telomere length (too variable), deoxyribonucleic acid (DNA) methylation clocks (each tied to its calibration)."
             ]
           }
         ],
@@ -7967,9 +7938,9 @@
           {
             "title": "",
             "items": [
-              "Counsel patients against repurposed drugs, over-the-counter supplements, or commercial anti-aging clinic regimens ahead of controlled human clinical trials and regulatory approval, because animal survival or biomarker shifts never prove clinical benefit or safety.",
-              "Mechanistic plausibility is not clinical proof, unregulated clinics lack randomization and safety monitoring, some age-related physiologic changes may be adaptive or consequences rather than causes, most investigational drugs fail, and older adults face heightened harm from misuse.",
-              "Translational progress remains slow because few investigators combine all four required skills—geriatric medicine, aging biology, clinical research methods, and older-adult clinical trials—making geroscience fluency vital for geriatricians counseling patients today."
+              "Answer pattern: common-sense clinical judgment ahead of rigorous trials and regulatory approval; a plausible mechanism or a mouse survival curve is not enough.",
+              "Why caution: most investigational drugs fail, and older adults are at greater risk of harm from misused medications or procedures.",
+              "Barrier: few investigators combine geriatric medicine, aging biology, research methods and trials in older adults, so geriatricians need geroscience knowledge."
             ]
           }
         ],
@@ -7986,9 +7957,9 @@
           {
             "title": "",
             "items": [
-              "A chronic condition lasts at least 1 year and requires ongoing medical care or limits activities of daily living (ADLs); multiple chronic conditions (MCC) mean two or more concurrent chronic conditions impairing health, function, or quality of life and requiring complex coordination.",
-              "Comorbidity frames a second illness around one index disease (such as chronic kidney disease alongside hypertension), whereas treating each illness sequentially as an index condition becomes disjointed because no single disease stays central to the patient over time.",
-              "Simply counting diagnoses misses disease interactions: disparate conditions (osteoarthritis and hypothyroidism) differ from tightly coupled pairs (congestive heart failure and chronic kidney disease), and incidental chart diagnoses do not define current clinical priorities."
+              "Trap: comorbidity is always relative to one index disease; multiple chronic conditions (MCC) have no index disease, and the patient's main problem shifts from week to week.",
+              "MCC (National Quality Forum): two or more concurrent chronic conditions that together harm health, function or quality of life and need complex management.",
+              "Counting misleads: heart failure with chronic kidney disease are coupled (treating one changes the other), unlike osteoarthritis with hypothyroidism."
             ]
           }
         ],
@@ -8003,9 +7974,10 @@
           {
             "title": "",
             "items": [
-              "Worldwide, 1 in 3 adults has multiple chronic conditions, though estimates vary by five methodological factors—eligible physical or mental illnesses, age, care setting, time period, and ascertainment—so always verify shared denominators; chronic kidney disease frequently clusters with diabetes or heart failure, as does chronic obstructive pulmonary disease.",
-              "In cross-sectional data (without proving causation), depression in adults aged 50 to 74 years rose stepwise across 1, 2, 3, and 4 physical chronic conditions: 14%, 21%, 30%, and 37%.",
-              "In a 2012 Scottish study, poorest areas developed multimorbidity on average 10 to 15 years earlier (strongly tied to mental illness), widening from the second decade, surging at age 50 (18.3% affluent vs 36.8% deprived at 50–54), and narrowing by the eighth decade (80.6%–82.9% at ≥85, possibly survival bias); globally socioeconomic correlation is weak, potentially because smoking, inactivity, alcohol, and unhealthy diet cluster in lower strata in high-income nations but higher strata in low- and middle-income nations."
+              "Estimates swing with which conditions are counted, so check the denominator before comparing two figures.",
+              "Chronic kidney disease is the condition most often accompanied by another (usually diabetes or heart failure).",
+              "Scotland 2012: the poorest areas start multimorbidity 10–15 years earlier, with more mental illness; the gap opens in the second decade and closes in the eighth (perhaps survival bias).",
+              "Trap: globally the link with socioeconomic status is weak, possibly because risk behaviours cluster in the poor in rich countries but in the better-off in low- and middle-income countries."
             ]
           }
         ],
@@ -8020,13 +7992,13 @@
           {
             "title": "",
             "items": [
-              "Accumulating conditions markedly increase medication spending, outpatient visits, hospital admission risk, and hospital nights; cost barriers also limit care (in 2022–2024, 8.0% of Israelis aged ≥65 years needing care forwent non-dental care and 5.7% forwent needed medications due to cost).",
-              "Despite heavy utilization, older adults with multiple chronic conditions often receive lower care quality, face more adverse drug events and drug–drug interactions, and suffer condition-specific gaps—such as untreated arthritis alongside psychoses—whereas somatic illness like diabetes raises psychiatric treatment rates.",
-              "Basic activities of daily living, instrumental activities of daily living, and cognitive limitations rise with condition count and impair older adults more than younger adults with the same count; in a 2014 Spanish study over age 50 (10 conditions), depression, anxiety, and stroke hurt quality of life and disability most, hypertension least, women scored worse than men for 2 conditions (9.9 vs 7.3; worse in women for anxiety/angina, men for edentulism/asthma), and overlapping chronic obstructive pulmonary disease and asthma did not worsen quality of life beyond having one."
+              "More care, worse care: more adverse drug events and interactions; psychosis plus arthritis means less arthritis treatment, yet a somatic illness such as diabetes makes psychiatric treatment more likely.",
+              "Spain 2014 (over 50): women had worse disability than men (9.9 vs 7.3 with two conditions); chronic obstructive pulmonary disease plus asthma was no worse than either alone.",
+              "Israel: of people 65 and over who needed care, 8.0% forwent medical care and 5.7% forwent medicines for economic reasons (Central Bureau of Statistics social survey 2022–2024; Brookdale yearbook 2025, Table 3.24)."
             ]
           }
         ],
-        "source": "Hazzard 8e, p607–609; Brookdale 2025, Table 3.24",
+        "source": "Hazzard 8e, p607–609; Brookdale yearbook 2025, Table 3.24",
         "revisionGroup": "Impact on utilization, care quality, and function"
       },
       {
@@ -8037,9 +8009,8 @@
           {
             "title": "",
             "items": [
-              "Single-disease clinical practice guidelines promote disease-focused rather than person-centered care, minimally address multiple chronic conditions, and omit patient preferences, requiring active clinician reconciliation.",
-              "Applying 2005 single-disease guidelines to one older woman with five conditions—chronic obstructive pulmonary disease, hypertension, diabetes, osteoarthritis, and osteoporosis—yielded 12 medications in 19 daily doses (8 oral drugs at 8 AM), conflicting exercise rules (non-weight-bearing foot protection vs weight-bearing osteoporosis work), and dense diet, laboratory, and referral tasks.",
-              "Treat that historical 2005 schedule as a workload illustration rather than modern prescribing: the 2023 American Geriatrics Society Beers Criteria avoid sulfonylureas like glyburide, primary-prevention aspirin, and chronic systemic nonsteroidal anti-inflammatory drugs."
+              "Boyd 2005 (Table 41-1): one woman with chronic obstructive pulmonary disease, hypertension, diabetes, osteoarthritis and osteoporosis; her guidelines gave opposite exercise advice (non-weight-bearing for severe foot disease, weight-bearing for osteoporosis).",
+              "Trap: that regimen illustrates workload, not good prescribing; the 2023 Beers Criteria avoid sulfonylureas such as glyburide, starting aspirin for primary prevention, and chronic nonsteroidal anti-inflammatory drugs."
             ]
           }
         ],
@@ -8054,9 +8025,9 @@
           {
             "title": "",
             "items": [
-              "About 50% of adults aged ≥65 years take more than five regular medications (and up to 91% in long-term care take five or more), and 20%–79% take at least one potentially inappropriate medication (increasing adverse drug event and mortality risk); taking more than four medications is associated with higher injurious fall risk regardless of drug class.",
-              "Explicit criteria—American Geriatrics Society Beers Criteria (2023 update plus 2025 Alternatives across 21 conditions; for nonvalvular atrial fibrillation or venous thromboembolism, avoid rivaroxaban and avoid warfarin as initial therapy in favor of safer direct oral anticoagulants such as apixaban; caution with sodium-glucose co-transporter-2 inhibitors) and Screening Tool of Older People's Prescriptions / Screening Tool to Alert to the Right Treatment (STOPP/START v3, 2023: 133 STOPP, 57 START)—are faster than the implicit 10-question Medication Appropriateness Index, though alerts still require clinician judgment.",
-              "Physician recommendation promotes deprescribing; reconcile all actual drugs (including over-the-counter items and prescribing cascades like a diuretic for amlodipine edema), screen eight triggers (no valid indication, duplication like proton pump inhibitor plus histamine-2 blocker, renal/hepatic impairment, interactions, lack of time to benefit, low effect, adverse events, high cost), taper with monitoring, and communicate teamwide (Israel Ministry of Health Circular 3/2013 mandates full review at chronic initiation, renewal, and hospital discharge)."
+              "Explicit tools are lists and fast: Beers, the Screening Tool of Older People's Prescriptions (STOPP) and the Screening Tool to Alert to the Right Treatment (START; version 3, 2023: 190 criteria). The implicit Medication Appropriateness Index is tailored but slow.",
+              "Deprescribing triggers (not a complete list): no valid indication, duplication (proton pump inhibitor plus histamine-2 blocker), renal or hepatic dose change, interactions, no time to benefit, small effect, adverse effects, cost. Then taper, monitor and tell the other prescribers.",
+              "Israel: Ministry of Health circular 3/2013 makes a full medication review mandatory with every new or renewed chronic prescription and before hospital discharge, and recommends one yearly."
             ]
           }
         ],
@@ -8071,9 +8042,9 @@
           {
             "title": "",
             "items": [
-              "The average clinical trial participant has half the chronic conditions of the average primary care patient, so apply five American Geriatrics Society appraisal questions: check multimorbid enrollment and effect modification (for example, whether chronic kidney disease alters benefit or harm) and favor patient-important outcomes (hospitalized stroke, dyspnea-limited walking) over surrogates (low-density lipoprotein, forced expiratory volume in 1 second).",
-              "Anchor decisions in absolute risk reduction (ARR) rather than relative risk reduction (RRR): lowering risk from 2% to 1% equals 1% ARR but 50% RRR, so RRR alone exaggerates benefit while competing risks blunt real-world gains.",
-              "Weigh harms, drug interactions, cost, and regimen complexity against time to benefit versus time to harm: treatment burden and early harms often begin soon after starting, so it may not be helpful to start preventive drugs whose time to benefit (for example, 5 years) exceeds life expectancy."
+              "Ask: were people with multiple conditions in the trial, and did a condition such as chronic kidney disease change benefit or harm?",
+              "Prefer outcomes patients feel (stroke needing admission, walking limited by breathlessness) over markers (low-density lipoprotein, forced expiratory volume in 1 second).",
+              "Relative risk reduction inflates benefit, and multiple conditions shift baseline risk; if time to benefit (for example 5 years) exceeds likely survival, starting may not help."
             ]
           }
         ],
@@ -8088,9 +8059,9 @@
           {
             "title": "",
             "items": [
-              "Seeing multiple specialists in an episodic single-disease system fragments care, driving unnecessary tests, procedures, patient harm, and family burden; nurse or social-worker care managers show mixed evidence, so clinicians must explicitly assign who tracks tests, side effects, and shared regimens.",
-              "Caring for patients with multiple chronic conditions by unpaid informal caregivers—increasingly called 'care partners' to reflect bidirectional help—is associated with higher caregiver burden and lower health-related quality of life, while having a caregiver is associated with improved patient medication adherence, healthy lifestyle behaviors, and reduced emergency services use.",
-              "Almost half of caregivers assist with health tasks, yet almost half were not asked during routine health care encounters if they needed help; follow three steps while protecting patient privacy and autonomy: routinely identify involved caregivers and sustainable tasks, assess their needs and capacity, and connect them to health-system and community support."
+              "Scattered, episodic care brings unnecessary tests and procedures, harm and family burden; care or case managers (usually nurses or social workers) have mixed evidence.",
+              "Having a caregiver is associated with better adherence, healthier behaviour and fewer emergency visits; caregiving is associated with more burden and worse quality of life for the caregiver.",
+              "Almost half of caregivers help with health tasks, and almost half were not asked whether they needed help (National Academies: identify, assess, support)."
             ]
           }
         ],
@@ -8099,15 +8070,15 @@
       },
       {
         "title": "Priorities, health trajectory, and treatment burden",
-        "mnemonic": "Geriatric 5Ms lead with Matters Most: Ask permission before Horizon and Lag (10-year screen vs 2–3-year pressure), then Trim the 2-hour daily burden.",
+        "mnemonic": "Matters Most comes first: Ask permission, then Horizon and Lag (screening 10 years, blood pressure 2–3), then Trim the 2-hour daily burden.",
         "page": "612–613",
         "groups": [
           {
             "title": "",
             "items": [
-              "Anchored in the geriatric 5Ms (mentation, medications, mobility, multicomplexity, what matters most), first elicit concrete health priorities (staying home, walking to a shop) using validated tools (Patient Priorities Identification broadly; VITALtalk or Prepare for your Care in advanced illness), document teamwide, and revisit after functional decline or bereavement.",
-              "Ask permission and desired detail ('big picture,' 'lots of details,' or 'not now') before framing health trajectory across four horizons (1–2, 2–5, 6–10, or 10+ years, aided by ePrognosis) and weighing lag time to benefit (about 10 years for many cancer screenings vs 2 to 3 years for antihypertensives).",
-              "Approximately 40% of older adults report treatment burden—averaging 2 hours daily on health tasks and 2 hours per visit—which fuels a self-reinforcing cycle of nonadherence, poor disease control, and further therapy escalation; walk through a real day to cut low-value tasks."
+              "Step 1 is always goals and priorities in concrete terms (stay at home, walk to the shop): Patient Priorities Identification for everyone, VITALtalk or Prepare for your Care in advanced illness; revisit after decline or widowhood.",
+              "Ask permission and how much detail is wanted ('big picture', 'lots of details', or not at all) before discussing trajectory; frame it in year bands (ePrognosis).",
+              "Burden cycle: heavy workload, then nonadherence, then poor control (for example blood pressure), then more treatment. Walk through a real day with the patient and caregiver."
             ]
           }
         ],
@@ -8122,9 +8093,9 @@
           {
             "title": "",
             "items": [
-              "Periodically review all medications, visits, and tasks against documented priorities and trajectory, stopping harmful or misaligned care; when patients disagree, explore goal-versus-preference disconnects and respect informed choices, and when clinicians disagree, use four-step collaborative negotiation (common goal, shared data, sources of difference, brainstorm alternatives).",
-              "A 2015 Cochrane review of 17 multimorbidity trials (12 organizational care-manager models, 5 patient self-management education workshops) found modest mental health gains and possible functional gains, without clear benefit for blood pressure, symptoms, utilization, costs, adherence, or clinician behavior; system-integrated, problem-targeted models perform best.",
-              "In Israel, health-fund multidisciplinary geriatric consultation and comprehensive geriatric assessment are covered upon family-physician referral—prioritizing adults taking ≥6 regular medications, experiencing recurrent hospitalizations, or seeing multiple specialists—with family participation and written summary returned to the primary physician."
+              "Patient disagrees: look for a gap between goals and what the patient is willing to do; if it persists, accept the choice and revisit. Clinicians disagree: negotiate around the patient's priorities.",
+              "Cochrane 2015 (17 studies, 12 with care managers): modest mental-health gain, no clear effect on clinical outcomes, service use, adherence or costs.",
+              "Israel: health funds cover geriatric consultation and comprehensive geriatric assessment on family-physician referral, especially for people taking six or more regular drugs, with repeated admissions or seeing many specialists (Ministry of Health, 2023)."
             ]
           }
         ],
@@ -9559,7 +9530,7 @@
         "revisionGroup": "Safety & response"
       },
       {
-        "title": "LTC elder mistreatment",
+        "title": "Long-term care mistreatment",
         "mnemonic": "Peer-on-peer outpaces staff; light rules meet heavy illness.",
         "page": "725–726",
         "groups": [
@@ -10884,15 +10855,15 @@
     "54s": [
       {
         "title": "Mortality benefits of exercise and breaking sedentary time",
-        "mnemonic": "Break the Chair (≤1.5 metabolic equivalents), Pair Strength with Air: 150 minutes cuts death 28%, Strength plus Aerobic cuts 40%, Elite fitness cuts 80%.",
+        "mnemonic": "Lift plus walk beats either alone; the fittest live longest.",
         "page": "805–806",
         "groups": [
           {
             "title": "",
             "items": [
-              "Much physical decline blamed on aging stems from disuse, lifestyle, and disease; in adults >60 years, ≥150 minutes/week of moderate-to-vigorous activity links to 28% lower all-cause mortality (even modest activity beats inactivity), and elite cardiorespiratory fitness (>2 standard deviations above mean for age/sex) links to 80% lower mortality than the lowest performers.",
-              "Across >1,400 studies, any resistance training linked to 21% lower all-cause mortality and resistance plus aerobic to 40% lower; guideline strength training linked to 46% lower mortality odds (46% lower risk in older women combining strength with ≥150 minutes/week aerobic), yet only 35% >60 meet goals.",
-              "Sedentary behavior (waking sitting, reclining, or lying at ≤1.5 metabolic equivalents) peaks in older age and is associated with sarcopenia and metabolic risk; frequent sitting breaks independently correlate with higher function, and in one study reducing sedentary time over 2 years linked to lower mortality."
+              "Every mortality figure in Key numbers is an association from cohorts and meta-analyses, not a trial result.",
+              "Sedentary means a waking posture at low energy use, and more breaks in sitting go with better function, independent of exercise sessions.",
+              "Trap: most people over 60 fall short of the recommendations, so the opening message is that any activity beats none."
             ]
           }
         ],
@@ -10901,15 +10872,15 @@
       },
       {
         "title": "Aerobic reserve, muscle power, and the functional threshold",
-        "mnemonic": "Power = Force × Velocity drops fastest; below the 3.2-metabolic-equivalent walking floor, frail elders leap highest.",
+        "mnemonic": "Power fades first; the frail gain most.",
         "page": "806–807",
         "groups": [
           {
             "title": "",
             "items": [
-              "Maximal or peak oxygen consumption (VO₂max/VO₂peak) drops >20% per decade from the seventies onward via lower maximal heart rate and muscle-loss oxygen extraction limits, yet previously sedentary healthy older adults have reported VO₂max gains of 6%–30%, with significant improvements in as little as 3 weeks.",
-              "Muscle strength drops to ~30%–40% of peak by age 80 (faster than mass via neuromuscular loss), while muscle power (force × velocity) falls faster and predicts chair-rise function better; resistance training yields comparable fiber hypertrophy across ages plus neural coordination gains.",
-              "Function follows a nonlinear threshold (walking 5 km/h needs 3.2 metabolic equivalents [METs]; 1 MET = 3.5 mL oxygen/kg/min), so equal fitness gains yield large functional gains in frail adults but no daily-activity change in healthy adults. In the Lifestyle Interventions and Independence for Elders trial (ages 70–89), moderate activity cut major mobility disability (hazard ratio [HR] 0.82, p = 0.03), trending stronger for baseline Short Physical Performance Battery <8 (HR 0.75 vs 0.95 for 8–9; interaction p = 0.19)."
+              "Power (rate of force development) appears to fall faster than strength and matters more for function; strength falls faster than muscle mass.",
+              "Trainability is preserved: older adults gain aerobic capacity and muscle size about as well as younger adults, with extra neural gains in strength.",
+              "Threshold trap: the same fitness gain can greatly improve function in frail adults but barely changes healthy adults' basic daily activities."
             ]
           }
         ],
@@ -10918,66 +10889,66 @@
       },
       {
         "title": "Cardiovascular disease exercise and seven cardiac stop signs",
-        "mnemonic": "Walk claudication, Rehab failing hearts, Halt for Three Un's and Recent SAD: Unstable angina, Uncontrolled pressure/arrhythmia, Recent infarction, Severe aortic stenosis, Acute pericarditis, Decompensated failure.",
+        "mnemonic": "Three Un's and a Recent SAD heart: Unstable angina, Uncontrolled pressure, Uncontrolled rhythm; Recent infarction, Severe aortic stenosis, Acute pericarditis, Decompensated failure.",
         "page": "807–809",
         "groups": [
           {
             "title": "",
             "items": [
-              "Aerobic fitness predicts cardiovascular death as strongly as blood pressure, obesity, smoking, or diabetes; equal-energy short bouts equal longer sessions for coronary risk, even low-to-moderate activity can lower CVD death without extra vigorous gain, and strength training may show a J-shaped CVD mortality curve (lowest risk at 1–50 minutes/week).",
-              "Combined training aids stable coronary disease (beating percutaneous coronary intervention in one trial); supervised chronic heart failure aerobic exercise (Class 1; heart failure (HF)-ACTION confirmed safety) links to 35% lower mortality and 28% fewer readmissions; peripheral arterial disease needs supervised walking 3 times/week for ≥12 weeks guided by claudication pain to extend claudication distance. Training lifts maximal oxygen consumption 15%–25% (mainly peripheral mitochondrial extraction in depressed left ventricular function), improves endothelial function (attenuated in postmenopausal women off estrogen), and may increase endothelial progenitor cells.",
-              "Seven cardiac contraindications: unstable angina, uncontrolled hypertension, uncontrolled arrhythmias, recent myocardial infarction, severe aortic stenosis/valvular disease, acute pericarditis, and decompensated heart failure. Refer stabilized acute coronary syndrome patients to cardiac rehab before discharge; avoid exercise testing in symptomatic severe aortic stenosis (gradient ≥40 mm Hg, velocity ≥4.0 m/s)."
+              "Low-to-moderate aerobic activity already lowers cardiovascular death, and short bouts equal long sessions when total energy matches.",
+              "With a depressed left ventricle, training gains may come mainly from the muscles' oxygen extraction rather than the heart.",
+              "Peripheral arterial disease: supervised walking, dosed by claudication pain, is the initial noninvasive approach; resistance data are insufficient."
             ]
           }
         ],
-        "source": "Hazzard 8e, p807–809; AHA/ACC/HFSA Heart Failure 2022; AHA/ACC ACS 2025; ACC/AHA Valvular 2020",
+        "source": "Hazzard 8e, p807–809",
         "revisionGroup": "Cardiovascular Disease and Hypertension"
       },
       {
         "title": "Hypertension, lipid adaptations, and Valsalva precautions",
-        "mnemonic": "Moderate drops pressure (4–10 systolic), Valsalva spikes it; Aerobic lifts high-density lipoprotein, Resistance leaves lipids flat.",
+        "mnemonic": "Walk the pressure down; breathe out, don't bear down.",
         "page": "808–809, 813–814",
         "groups": [
           {
             "title": "",
             "items": [
-              "Over 80% of hypertensive adults ≥60 take antihypertensives (>30% ≥80 take ≥3 classes); under older stage 1 criteria, moderate aerobic training drops systolic blood pressure 4–10 mm Hg and diastolic 3–8 mm Hg across ages and sexes, and lowers 24-hour ambulatory pressure in resistant hypertension.",
-              "Low-to-moderate activity (even light walking or Tai chi) may lower pressure as well as or better than vigorous exertion, and weight loss adds reduction; current guidelines (stage 1: 130–139/80–89 mm Hg) pair aerobic (~5 mm Hg systolic drop), dynamic resistance (+1.5–2 mm Hg), and isometric resistance with drugs—avoid Valsalva breath-holding during lifting to prevent spikes.",
-              "Aerobic training raises high-density lipoprotein cholesterol and apolipoprotein A-I while lowering triglycerides, very-low-density lipoprotein, and apolipoprotein B, whereas resistance leaves lipids unchanged; review antihypertensives, check orthostatic pressure, and use perceived exertion when beta-blockers blunt heart rate."
+              "Gentle beats hard: limited data suggest low-to-moderate intensity may lower blood pressure more than vigorous exercise; adding weight loss lowers it further.",
+              "Resistance training barely moves pressure in hypertension; the danger is the Valsalva spike at high intensity, avoided with moderate loads and proper breathing.",
+              "Lipid trap: Table 54-2 prints apolipoprotein A-I as reduced (a misprint; it rises with HDL), and resistance training has no consistent lipid effect."
             ]
           }
         ],
-        "source": "Hazzard 8e, p808–809, 813–814; AHA/ACC High Blood Pressure 2025; Israeli Hypertension & Geriatric Societies 2026",
+        "source": "Hazzard 8e, p808–809",
         "revisionGroup": "Cardiovascular Disease and Hypertension"
       },
       {
         "title": "Obesity, osteoporosis bone loading, and cancer exercise",
-        "mnemonic": "Spare lean and bone on diets, Pulse bone with dynamic fast rest, Move to cut cancer (skip impact with bone metastases).",
+        "mnemonic": "Diet shrinks muscle and bone, so add exercise; bone likes few, fast, hard, rested loads.",
         "page": "810–811",
         "groups": [
           {
             "title": "",
             "items": [
-              "Weight loss alone reduces fat-free mass and bone mineral density (BMD); in the Diabetes Prevention Program (ages 60–85), ≥150 minutes/week plus 7% weight loss prevented diabetes, and in the 52-week Villareal trial, diet plus combined aerobic and resistance training maximized function while blunting lean and BMD losses (Israeli 2026 guidance avoids routine weight loss in most adults ≥80 due to sarcopenia risk).",
-              "Bone responds to five osteogenic rules—few high-magnitude loads, dynamic motion, fast strain rates, site-specific loading, and rest intervals (in animal studies, 4×90 loads beat 360 continuous and 8-hour rests beat 0.5-hour); postmenopausal BMD gains average 1%–3% (up to 5%), cohorts suggest ~50% fewer hip fractures in the most active quintile, and 11 pooled trials showed ~50% fewer total and ~40% fewer vertebral fractures despite publication bias (12-year Erlangen trial nonsignificant). In osteoporosis/vertebral fracture, use spine-sparing multicomponent work—no high-impact jumping or loaded spinal flexion/twisting.",
-              "Activity links to ~30% lower male cancer risk, colon cancer relative risk 0.4–0.9 (postdiagnosis all-cause mortality −24% to −39%), and 15%–20% lower breast cancer (20%–80% postmenopausal); postdiagnosis exercise aids surgical, functional, and mood outcomes, but skip high-impact loading with bone metastases."
+              "Weight loss alone costs fat-free mass and bone; diet plus aerobic and resistance training attenuates the losses but does not reverse them.",
+              "Israeli context: at age 80 and over, the 2026 Israeli hypertension position paper advises against routine weight loss (except very fit elders or morbid obesity) for fear of muscle loss.",
+              "Fracture trap: pooled trials suggest fewer fractures, but publication bias is likely and the 12-year Erlangen trial was not significant."
             ]
           }
         ],
-        "source": "Hazzard 8e, p810–811; BHOF 2022; ICFSR 2025; Israeli Hypertension & Geriatric Societies 2026",
+        "source": "Hazzard 8e, p810–811; Israeli Society of Hypertension and Israeli Geriatrics Society position paper, 2026",
         "revisionGroup": "Obesity, Osteoporosis, and Cancer"
       },
       {
         "title": "Mood, cognition, sleep, Parkinson disease, and stroke",
-        "mnemonic": "Mix mends Mood and Mind; Daily sweat deepens Slow-Wave Sleep; Treadmill plus Eccentric powers Parkinson; Stroke chases Three Rehab Goals.",
+        "mnemonic": "Mix for mood and mind; move daily for deep sleep; treadmill for Parkinson.",
         "page": "811–813",
         "groups": [
           {
             "title": "",
             "items": [
-              "Mixed exercise modestly cuts depression severity (matching behavioral or drug therapy) via endorphins, monoamines, social contact, and self-efficacy; cohorts link activity to lower dementia risk, aerobic work aids normal cognition (8 of 11 trials), a 16-trial dementia meta-analysis was positive despite high heterogeneity, and mixed training best boosts executive control.",
-              "Ten to 16 weeks of aerobic training improves Pittsburgh Sleep Quality Index scores (>40 years); slow-wave sleep rises specifically on exercise days in older men (favoring near-daily activity), stretching/mind-body/resistance also help, and better sleep predicts more next-day activity.",
-              "In Parkinson disease, treadmill aerobic and resistance work improve gait, mobility, and daily activities, and in one study 12 weeks of high-force eccentric resistance safely linked to 6% higher hypertrophy, 24% higher torque, and 18% better 6-minute walk time; since 20%–25% of stroke survivors need daily help, ongoing rehab targets three American Heart Association goals—preventing inactivity complications, reducing recurrent vascular events, and raising aerobic fitness."
+              "Mixed programs give the largest cognitive effect, strongest in executive control; for depression the effect is modest, appearing comparable to behavioral or drug therapy.",
+              "Slow-wave sleep rose on exercise days but not on sedentary days (one study, older men), so aim for most days; better sleep in turn predicts more activity.",
+              "Stroke: the American Heart Association's three goals are preventing inactivity complications, cutting recurrent events and raising aerobic fitness."
             ]
           }
         ],
@@ -10986,36 +10957,36 @@
       },
       {
         "title": "Exercise risks, diabetes guards, and pre-exercise screening",
-        "mnemonic": "Overuse leads injury; Guard Diabetic glucose 24–48 hours (Carbs <5.0, Hold >14 with ketones, No Valsalva in proliferative retinopathy); Skip routine stress tests if asymptomatic.",
+        "mnemonic": "Overuse is the usual injury; start low and go slow; no stress test before a moderate start.",
         "page": "813–814",
         "groups": [
           {
             "title": "",
             "items": [
-              "Soft-tissue overuse injuries lead exercise injuries (rising with age and eccentric lowering), curbed by warm-ups, cool-downs, stretching, and slow progression; active men carry only 30% of sedentary overall sudden-death risk despite transient vigorous-bout risk.",
-              "In diabetes, post-exercise insulin sensitivity lasts 24–48 hours (delayed hypoglycemia with insulin or secretagogues): delay if glucose >14 mmol/L (250 mg/dL) with ketones, give carbohydrate if <5.0 mmol/L (90 mg/dL), protect feet with fitted shoes, and avoid heavy isometric lifting/Valsalva in proliferative retinopathy (vitreous hemorrhage/retinal detachment risk).",
-              "Asymptomatic moderate starters skip routine stress testing (clear inactive patients with symptoms or cardiovascular, metabolic, or renal disease first; chronic kidney disease targets ≥150 minutes/week as tolerated); start low, go slow, adjust antihypertensives, insulin, sulfonylureas, diuretics, and renin-angiotensin-aldosterone blockers, and guide intensity by Borg Rating of Perceived Exertion (6–20 scale: 12–14 aerobic, 15–18 resistance) when heart rate is blunted."
+              "Soft-tissue overuse injuries are by far the commonest; eccentric (lowering) work may add muscle injury.",
+              "Sudden death rises briefly during vigorous bouts, yet regular activity lowers the overall risk.",
+              "Diabetes: watch for delayed hypoglycemia, care for the feet, and keep proliferative retinopathy away from isometric lifting with Valsalva."
             ]
           }
         ],
-        "source": "Hazzard 8e, p813–814; ACSM 2015; KDIGO 2024; ICFSR 2025; Harrison 22e, p3206",
+        "source": "Hazzard 8e, p813–814",
         "revisionGroup": "Risks, Diabetes Precautions, and Pre-Exercise Screening"
       },
       {
         "title": "Written exercise prescriptions, frailty modifications, and adherence",
-        "mnemonic": "Write all Four domains: 150–300 Endurance, 8–10 Strength, ≥2 Stretch, Stepwise Balance — Start low, go slow, Time goals beat distance.",
+        "mnemonic": "Write it down for all four: endurance, strength, stretch, balance; set goals in time, not distance.",
         "page": "813–814",
         "groups": [
           {
             "title": "",
             "items": [
-              "Prescribe four domains: endurance (150–300 minutes/week moderate or 75–150 vigorous; World Health Organization 2020 counts any bout duration), strength (8–10 exercises, 8–12 repetitions, ≥2 days/week), flexibility (static stretches ≥2 days/week), and stepwise balance (narrow base → tandem/turns → heel/toe stands → eyes closed; multicomponent balance-strength ≥3 days/week at ≥65).",
-              "When 150 minutes/week is unattainable, stay as active as chronic conditions allow, add balance work if fall-prone, judge effort relative to personal fitness, and adapt for comorbidities; in very frail adults, strength or balance may precede aerobic work, and sustained low-intensity training still yields cardiovascular gains.",
-              "Written prescriptions (especially with trackers) beat generic advice; curb recidivism with warm-ups and slow progression, enthusiastic leaders, feedback with praise, family or group support (emphasized at ≥80), flexible participant-set time goals, and music."
+              "Very frail: strength or balance training may need to come before aerobic work; start low and progress to tolerance.",
+              "If 150 minutes is out of reach: be as active as conditions allow, add balance if at risk of falling, and judge effort against personal fitness.",
+              "Adherence: written prescriptions beat generic advice; warm-ups, slow progression, praise and family support may cut dropout. Israeli context: the 2026 position paper favors group activity at age 80 and over against loneliness and depression."
             ]
           }
         ],
-        "source": "Hazzard 8e, p813–814; WHO 2020; World Falls Guidelines 2022; ICFSR 2025; Israel MoH Physiotherapy 2025",
+        "source": "Hazzard 8e, p813–814; Israeli Society of Hypertension and Israeli Geriatrics Society position paper, 2026",
         "revisionGroup": "Exercise Prescription, Progression, and Adherence"
       }
     ],
@@ -15132,32 +15103,31 @@
     "71s": [
       {
         "title": "Communication gaps, clinician barriers, and end-of-life talk impact",
-        "mnemonic": "Patients want talks (61%–91%), Frail rarely get them (2%–29%), Doctors talk 70% — honest talks calm care without causing depression.",
+        "mnemonic": "Wanted, rarely had: most older adults want the end-of-life talk and expect the doctor to open it, yet few frail patients have had one.",
         "page": "1089–1090",
         "groups": [
           {
             "title": "",
             "items": [
-              "Noncancer illnesses (congestive heart failure, chronic obstructive pulmonary disease, dementia) now represent most hospice diagnoses; advance care planning is an ongoing longitudinal process aligning care with values (function, comfort, family support), not a one-time legal form.",
-              "While 61%–91% of older adults want early, honest end-of-life (EOL) talks, only an estimated 2%–29% of frail older adults had one; in 60 recorded advance directive visits, physicians talked 70% of the time and explored values in detail <33%. Fix four barriers—time (protected visits, prepareforyourcare.org), training (VitalTalk), prognostic uncertainty (best-worst-most-likely scenarios, ePrognosis), and fear of distress (normalize routine talks, ask permission).",
-              "EOL discussions are not associated with increased patient depression or worry; they are associated with better quality of life, quality of dying, and lower bereaved-caregiver depression, and in an advanced cancer cohort (332 dyads) were associated with lower mechanical ventilation (adjusted odds ratio [OR] 0.26), cardiopulmonary resuscitation (OR 0.16), and intensive care admission (OR 0.35) and higher earlier hospice referral (OR 1.65)—supporting early specialist palliative care alongside disease therapy."
+              "Trap: patients want the physician to start the talk, early in the illness and honestly; do not wait for them to raise it (p1089).",
+              "Four barriers, four fixes (Table 71-1, p1090): time → protected, repeated short visits; training → communication courses such as VitalTalk; prognostic uncertainty → best, worst and most likely scenarios plus ePrognosis; fear of offending → make the talk routine for everyone and ask permission first."
             ]
           }
         ],
-        "source": "Hazzard 8e, p1089–1090; Sudore et al., 2017; Tulsky et al., Ann Intern Med 1998; Wright et al., JAMA 2008; ASCO 2024",
+        "source": "Hazzard 8e, p1089–1090",
         "revisionGroup": "Rationale, communication gaps, and provider barriers"
       },
       {
         "title": "Preparing, clarifying preferences, and ASK–TELL–ASK education",
-        "mnemonic": "ASK–TELL–ASK after Prep: Ask baseline, separate Information from Decision roles, Tell short plain chunks, Ask back.",
+        "mnemonic": "ASK–TELL–ASK is a sandwich: the facts (TELL) sit between two questions — what do you know already, and what did you just hear?",
         "page": "1090–1091",
         "groups": [
           {
             "title": "",
             "items": [
-              "Step 1 (Prepare): in clinic, protect dedicated time, invite patient-chosen caregivers, and align prognosis with other clinicians beforehand; in hospital, use a private seated room with the interdisciplinary team (physicians, nurses, chaplains) after a brief provider premeeting.",
-              "Step 2 (Clarify understanding and preferences): check what the patient (or surrogate) has heard, then separately clarify information preference (how much detail and to whom) and decision-making preference (independent, shared, or clinician-led), because a significant minority decline full details.",
-              "Step 3 (Educate and explore values): apply ASK–TELL–ASK—first ASK baseline understanding, TELL short jargon-free chunks, second ASK comprehension ('can you summarize what I just said?')—and explore psychosocial burden, life meaning (quantity-versus-quality trade-offs), and hopes or concerns before weighing interventions."
+              "Step 1 Prepare: protected time, the family the patient chooses, and a clinician premeeting to agree on agenda and prognosis before the patient hears it (p1090).",
+              "Step 2 asks two different preferences: how much information (and given to whom), and what decision role (alone, shared, or the doctor decides); a significant minority want less (p1090).",
+              "Second ASK = teach-back ('can you summarize what I just said?'); repeat the cycle in small chunks (p1091)."
             ]
           }
         ],
@@ -15172,9 +15142,9 @@
           {
             "title": "",
             "items": [
-              "Step 4 (Respond to emotions): meet emotional cues before medical problem-solving, pairing nonverbal empathy (eye contact, open posture, leaning in, appropriate light touch) with verbal NURSE statements.",
-              "NURSE spans five tools: Name the feeling ('this has been frustrating'), Understand/legitimize ('I understand why you're nervous'), Respect/praise strengths ('you've taken incredible care of your mother'), Support/promise presence ('I'll be here for you'), and Explore ('tell me more').",
-              "Step 5 (Guide decisions) focuses on goal-concordant options (no need to list every goal-inconsistent option), confirms goals, asks permission before recommending (for example, hospice or comfort care over resuscitation), and allows multiple visits for major transitions; Step 6 (Summarize and plan) reviews decisions, invites questions, sets follow-up, and reaffirms nonabandonment."
+              "Emotion before information: answer the emotional cue first, with nonverbal empathy too (eye contact, open posture, leaning in, light touch when appropriate) (p1091).",
+              "Respect = praise ('you've taken incredible care of your mother'); Support = 'No matter what decision we make, I'll be here for you' (Table 71-5, p1091).",
+              "Step 5 trap: you need not list every possible option, least of all those that conflict with the patient's goals; ask permission before recommending, and do not expect a hospice or nursing-home decision at one visit (p1091)."
             ]
           }
         ],
@@ -15189,9 +15159,9 @@
           {
             "title": "",
             "items": [
-              "Hearing loss is the third most common chronic condition reported by older adults; extra listening effort may limit long-term memory encoding and inference capacity. Speak slightly louder, slightly slower, and clearly, and avoid shouting—shouting raises vocal pitch and makes speech harder to understand.",
-              "Optimize audio and lip-reading by facing the patient with lips at face level, minimizing computer use, closing doors, silencing televisions or music, and ensuring hearing aids or pocket-talkers; because declining working memory impairs embedded clauses, use short standalone sentences and verify with ASK–TELL–ASK (Ask baseline, Tell chunks, Ask summary).",
-              "Invite chosen caregivers and future surrogates into goals-of-care talks, yet keep caregiver input supplemental for capable patients—keep direct eye contact with the patient, allow extra response time, avoid third-person references, and redirect overtalking relatives back to the patient (also watch for older adults dismissing treatable pain as normal aging)."
+              "Trap: shouting raises vocal pitch, so a patient with hearing loss understands less; speak slightly louder and slower instead (p1092).",
+              "Working memory: one idea per sentence, no embedded clauses; confirm with teach-back (p1092).",
+              "Caregiver speaking for a capable patient: look at the patient, wait longer, no third person, redirect back to the patient (p1093). Older patients may also hide pain as 'normal for their age' (p1092)."
             ]
           }
         ],
@@ -15200,19 +15170,20 @@
       },
       {
         "title": "Surrogate decision-making hierarchy and Israeli statutory rules",
-        "mnemonic": "Surrogate Three-Step Ladder: Directive first, Substituted judgment ('What would she choose?'), Best interest last — Israel adds 6-month dying, 2-week final, 5-year directives.",
+        "mnemonic": "Surrogate ladder: Directive first, then 'What would she choose?', and Best interest only when her wishes cannot be inferred.",
         "page": "1092–1093",
         "groups": [
           {
             "title": "",
             "items": [
-              "Foreshadow dementia complications early: in a study of 323 nursing-home proxies over 18 months, 40% recalled making a medical decision (feeding 27%, infections 21%), and proxy prognostic understanding in the last 3 months was associated with much lower burdensome care—hospitalization, emergency visits, parenteral therapy, and tube feeding (adjusted odds ratio 0.12, 95% confidence interval 0.04–0.37).",
-              "Follow the three-step surrogate ladder: (1) honor applicable written advance directives, (2) use substituted judgment ('Tell us about your mother,' 'What would she choose if she could tell us?') to ease surrogate guilt, and (3) apply the best-interest standard only when wishes cannot be inferred (weighing suffering, benefit, impairments, culture, and spirituality; escalate persistent conflict to institutional ethics or administration).",
-              "Israel's statutory rules: Patient's Rights Law (1996) requires full informed consent (§13; withholding info needs ethics approval) and allows a 6-month temporary urgent decision-maker (§14); Legal Capacity Law (1962, Ch. 2-1) governs enduring/medical power of attorney (unfiled medical power of attorney valid 1 year) on a four-step ladder without authorizing Dying Patient Law actions; Dying Patient Law (2005) sets ≤6 months dying (§8(a)), ≤2 weeks final stage (§8(b)), capacity age 17 (§6), 5-year renewable directives (§§34, 39), bans active euthanasia and stopping continuous therapy, and permits withholding or non-renewal of cyclic therapy."
+              "Feeding first, fevers second: of 323 proxies in advanced dementia, 40% recalled making at least one medical decision, most often about feeding (27%) and infections (21%) (p1092).",
+              "Foreshadow: proxies who understood the poor prognosis and expected complications were much less likely to choose burdensome interventions in the last 3 months, so teach the family early what is coming (p1092–1093).",
+              "Substituted judgment brings the patient's voice in ('Tell us about your mother') and eases guilt by framing the choice as hers; under best interest, clinician recommendations are encouraged, and persistent conflict goes to the medical center administration (p1093).",
+              "Israel trap: an ordinary enduring power of attorney does not authorize Dying Patient Law decisions (Legal Capacity Law, chapter 2-1); use the Dying Patient Law forms. The law's own ladder mirrors the book's: directives, current wishes, prior worldview, best interest."
             ]
           }
         ],
-        "source": "Hazzard 8e, p1092–1093; Givens et al., JAGS 2009; Mitchell et al., NEJM 2009; Israel Patient's Rights Law 1996, Legal Capacity Law 1962, Dying Patient Law 2005",
+        "source": "Hazzard 8e, p1092–1093; Israel Legal Capacity Law 1962, Dying Patient Law 2005",
         "revisionGroup": "Age-specific communication barriers, supportive networks, and surrogate decision-making"
       },
       {
@@ -15223,47 +15194,47 @@
           {
             "title": "",
             "items": [
-              "Multimorbidity can make survival less predictable than metastatic cancer, yet in one study of frail older adults (mean age 73 years, life-limiting illness, ≥1 instrumental activity of daily living need) without a prior talk, over half (60%) wanted to discuss prognosis (40% declined)—ask permission first.",
-              "Prognosis informs both medical choices (chronic disease targets, cancer screening, dialysis, advance care planning) and life planning (finances, housing or long-term care, family time); pair clinical judgment with prognostic indexes like ePrognosis.",
-              "Handle uncertainty with six tools: admit 100% accuracy is impossible (weather-forecast analogy), validate frustration with NURSE (Name, Understand, Respect, Support, Explore) statements, give time ranges (days to weeks, weeks to months, months to years), anchor estimates to similar patient populations, ask about quality-versus-quantity trade-offs and hopes, and refocus on what can be done now."
+              "Multimorbidity is harder to forecast than metastatic cancer; uncertainty is a reason to frame the talk, not to skip it (p1093).",
+              "Give a range ('weeks to months'), not a date, and quote patients like this one rather than predicting this one (Table 71-7, p1094)."
             ]
           }
         ],
-        "source": "Hazzard 8e, p1093–1094; Fried et al., JAGS 2003; ePrognosis",
+        "source": "Hazzard 8e, p1093–1094",
         "revisionGroup": "Age-specific communication barriers, supportive networks, and surrogate decision-making"
       },
       {
         "title": "Delivering difficult news with SPIKES and GUIDE",
-        "mnemonic": "P-SPIKES pauses 10–15 seconds: Prepare, Setup, Perception, Invitation, Knowledge (silence!), Empathize ('I wish'), Summarize and Strategize.",
+        "mnemonic": "SPIKES: Setup, Perception, Invitation, Knowledge — then silence — Empathize ('I wish…'), Summarize and Strategize.",
         "page": "1093–1095",
         "groups": [
           {
             "title": "",
             "items": [
-              "Difficult news drastically and negatively alters a patient's future—including new diagnoses, progression, medical errors, or geriatric losses like stopping driving or leaving a longtime home; 75%–90% want disclosure, shaped by culture, religion, coping, and prior illness, so ask information and decision preferences first.",
-              "Skillful delivery can improve satisfaction and decrease patient anxiety and depression, whereas poor delivery can negatively impact patient outcomes and cause clinician anxiety, regret, sense of failure, and burnout.",
-              "Apply P-SPIKES—Prepare mentally, Setup (private seated room), Perception (Ask–Tell–Ask baseline), Invitation (desired detail), Knowledge (plain jargon-free facts, then pause silently 10–15 seconds), Empathize (Name-Understand-Respect-Support-Explore and 'I wish' statements without premature reassurance), and Summarize and Strategize (reaffirm nonabandonment, check recall)—or VitalTalk GUIDE (Get ready, Understand, Inform, Demonstrate empathy, Equip)."
+              "Most want to know, but culture, religion and past illness shape how much; the Invitation step asks before telling (p1094).",
+              "Empathize trap: resist the urge to make things better (no premature reassurance); say 'I wish I had better news' (Table 71-8, p1095).",
+              "Poor delivery harms the clinician too: anxiety now, regret and burnout later (p1094). VitalTalk GUIDE (Get ready, Understand, Inform, Demonstrate empathy, Equip) is the alternative the book names (p1094)."
             ]
           }
         ],
-        "source": "Hazzard 8e, p1093–1095; Baile et al., Oncologist 2000; Harrison 22e, Ch. 13",
+        "source": "Hazzard 8e, p1093–1095",
         "revisionGroup": "Special situations: difficult news, tube feeding in advanced dementia, and end-of-life preferences"
       },
       {
         "title": "Advanced dementia tube feeding and end-of-life preferences",
-        "mnemonic": "Hands beat Tubes in dementia; confirm resuscitation, hospital, and death place — Israel mandates food/fluids (food may stop at ≤2-week final stage; fluids only if causing suffering/harm).",
+        "mnemonic": "Hands, not tubes, in advanced dementia; in Israel, food and fluids count as 'accompanying treatment'.",
         "page": "1094–1095",
         "groups": [
           {
             "title": "",
             "items": [
-              "In advanced dementia (bed-bound, minimal speech, dysphagia or food refusal), careful hand feeding has similar or better outcomes than tube feeding for survival, aspiration pneumonia, function, and comfort: no randomized controlled trials exist, 14 non-randomized studies provided no evidence of quality-of-life or nutritional benefit (none assessed quality of life), 4 percutaneous endoscopic gastrostomy (PEG) studies (36,816 patients, low-certainty) found no survival effect, and 1 PEG study (4,421 patients, moderate-certainty) showed higher pressure ulcer risk, while enteral feeding appears to increase pneumonia, agitation, restraints, hospitalizations, and emergency visits.",
-              "American Geriatrics Society Choosing Wisely and European Society for Clinical Nutrition and Metabolism 2022 recommend oral assisted comfort feeding and prohibit sedation or restraints for tube feeding (100% consensus); start talks early, rule out reversible dysphagia causes, explore family hopes and fears, and frame hand feeding as active comfort care. Under Israel's Dying Patient Law (§§16–17), food and fluids are mandatory in non-final-stage dying patients, yet the 2016 Ministry of Health National Panel favors slow multidisciplinary oral feeding without automatic PEG and bans PEG during acute illness or the ≤2-week final stage.",
-              "Beyond resuscitation, confirm and revisit intensive care, hospitalization, priorities, and preferred place of care or death with surrogates present so nuances beyond forms are understood; assign a named lead clinician in the last days of life (Israel Ministry of Health Circular 30/2009 covers 24/7 home hospice for cancer and end-stage organ, stroke, and neurodegenerative disease)."
+              "Trap: tube feeding is no better for death or aspiration pneumonia, and appears to add agitation, restraints, hospital visits and pressure ulcers; American Geriatrics Society Choosing Wisely: no percutaneous feeding tubes, offer oral assisted feeding (p1094).",
+              "Start feeding talks early, while the patient can still say what they want; rule out reversible causes first; ask 'What do you hope a feeding tube would do?' (p1094–1095).",
+              "Israel trap: for a dying patient without capacity, food and fluids are accompanying treatment that must not be withheld even against an advance directive (Dying Patient Law §16); only in the final stage may food be withheld, and fluids only if they cause suffering or harm (§17). The 2016 Ministry of Health National Panel prefers slow careful oral feeding: no automatic percutaneous endoscopic gastrostomy (PEG), and no PEG in acute illness or the final stage.",
+              "Beyond resuscitation: ask about hospitalization, what matters most at the end, and where they want to die; bring the surrogate so nuances beyond the forms are heard (p1095)."
             ]
           }
         ],
-        "source": "Hazzard 8e, p1094–1095; Cochrane 2021; AGS Choosing Wisely; ESPEN 2022; NICE NG31; Israel Dying Patient Law 2005; MoH Panel 2016; MoH Circular 30/2009",
+        "source": "Hazzard 8e, p1094–1095; Israel Dying Patient Law 2005; Ministry of Health National Panel 2016",
         "revisionGroup": "Special situations: difficult news, tube feeding in advanced dementia, and end-of-life preferences"
       }
     ],
@@ -19920,19 +19891,19 @@
     "91s": [
       {
         "title": "Epidemiology, risk factors, and low-dose screening",
-        "mnemonic": "Lung's Three Ls: Late stage (75% III–IV), Lifetime smoking (80%), Low-dose computed tomography cuts deaths 20%–24% (Israel screens 60–74, ≥20 pack-years).",
+        "mnemonic": "Screen the Smoker, not the Frail: low-dose CT saves lives in heavy smokers, but older, sicker patients get more false alarms and often die of something else first.",
         "page": "1421–1422",
         "groups": [
           {
             "title": "",
             "items": [
-              "Lung cancer leads cancer deaths in both sexes (median diagnosis age 71; ~75% stage III–IV). Tobacco drives ~80% (~10-fold risk); passive smoke accounts for ~25% of never-smoker cases, while never-smokers (~13%, disproportionately women) enrich for targetable drivers; other risks include asbestos, radon, shipyards, pollution, and chest radiation.",
-              "Low-dose computed tomography (LDCT) cut lung cancer mortality 20% (16% updated; 6.7% all-cause; number needed to screen 303; 23.3% false positives/round, 96.4% benign, 0.06% major complication) in the National Lung Screening Trial (NLST; ages 55–74, ≥30 pack-years; 25% 65–74, <1% ≥75) and 24% in men in NELSON (10.4% false positives/round); Lung Imaging Reporting and Data System (Lung-RADS) criteria may yield a somewhat lower false-positive rate than NLST.",
-              "Weigh false positives, biopsy harm, overdiagnosis, and competing mortality in shared decision-making; Israel (Ministry of Health 1/2026) screens ages 60–74 with ≥20 pack-years (current or quit ≤15 years), repeating every 2 years after negative Lung-RADS 1."
+              "Never-smoker with lung cancer: think woman, adenocarcinoma and a targetable driver (EGFR, ALK) (p1421).",
+              "Ask about asbestos, radon, construction or shipyard work, diesel, cooking or heating smoke, and prior chest radiation (worse in smokers) (p1421).",
+              "Screening trap in the old: trials enrolled few older adults and over 96% of positive screens were false positives; weigh competing mortality, overdiagnosis and biopsy harm (p1422)."
             ]
           }
         ],
-        "source": "Hazzard 8e, p1421–1422; Harrison 22e, p618; Israel MoH 1/2026; Maya et al., Lung Cancer 2026",
+        "source": "Hazzard 8e, p1421–1422; Maya et al., Lung Cancer 2026",
         "revisionGroup": "Epidemiology, risk factors, and screening"
       },
       {
@@ -19943,13 +19914,13 @@
           {
             "title": "",
             "items": [
-              "Non–small-cell lung cancer (NSCLC, ≤85%) includes peripheral adenocarcinoma (thyroid transcription factor-1+, effusions, early brain/bone metastases) and central cavitating squamous carcinoma (p40/p63+, hemoptysis, collapse); small-cell lung cancer (SCLC, <15%) forms rapid central masses. Watch for left laryngeal hoarseness, superior vena cava syndrome (urgent chemotherapy/radiation/stent), apical Pancoast tumors (ulnar pain, Horner triad: miosis, ptosis, anhidrosis), and asymptomatic solitary brain metastasis (prefer stereotactic radiosurgery over whole-brain radiation).",
-              "SCLC classically causes syndrome of inappropriate antidiuretic hormone secretion, ectopic adrenocorticotropic hormone/Cushing syndrome with hypokalemia, and Lambert–Eaton myasthenic syndrome (presynaptic P/Q-type calcium-channel antibodies in ~85% overall and ~100% paraneoplastic → proximal weakness, hyporeflexia, dry mouth, orthostasis, 20–50 Hz increment; treat SCLC plus 3,4-diaminopyridine and pyridostigmine).",
-              "Squamous carcinoma causes humoral hypercalcemia via parathyroid hormone–related peptide, adenocarcinoma predominantly causes hypertrophic pulmonary osteoarthropathy (periostitis, clubbing in 1%–10%), and hypercoagulability drives venous thromboembolism."
+              "Lambert–Eaton versus myasthenia: weakness with dry mouth, orthostasis and depressed reflexes; brief exercise or 20–50 Hz stimulation gives an incremental response; treat the cancer plus 3,4-diaminopyridine and pyridostigmine (Harrison 22e, Chap. 459).",
+              "Shoulder pain plus Horner syndrome = Pancoast tumor at the apex; facial swelling with dilated neck and chest veins = superior vena cava syndrome, often small-cell or right-sided (p1424).",
+              "Solitary asymptomatic brain metastasis after curative treatment: stereotactic radiosurgery, sparing the late cognitive harm of whole-brain radiation (p1424)."
             ]
           }
         ],
-        "source": "Hazzard 8e, p1422–1424, 1431; Harrison 22e, p616, 619, 3627–3628",
+        "source": "Hazzard 8e, p1422–1424, 1431; Harrison 22e, Chap. 459",
         "tested": [
           {
             "sitting": "2026-Jun",
@@ -19961,104 +19932,110 @@
       },
       {
         "title": "Biopsy strategy, staging, operability, and molecular panels",
-        "mnemonic": "Least Cut, Most Clues: softest core biopsy, one multigene panel; Resection needs forced expiratory volume >1.5 L lobectomy (>2 L pneumonectomy) and halts below 1 L, diffusing capacity <40%, or carbon dioxide >45.",
+        "mnemonic": "Least invasive, most tissue: one biopsy that both diagnoses and stages, then one multigene panel.",
         "page": "1423–1425",
         "groups": [
           {
             "title": "",
             "items": [
-              "Pick the least invasive, highest-yield core biopsy preserving molecular tissue: bronchoscopy centrally, radial endobronchial ultrasound (EBUS) or needle peripherally, EBUS/mediastinoscopy for nodes, percutaneous biopsy for metastases, or thoracentesis for effusions (one negative cytology never rules out malignancy); operable high-suspicion nodules may go directly to video-assisted thoracoscopic surgery.",
-              "Stage chest/abdomen by computed tomography (CT), add positron emission tomography/CT for resectable stage I–II/select IIIA non–small-cell lung cancer (NSCLC), and order brain magnetic resonance imaging (MRI) for all small-cell lung cancer, stage III–IV NSCLC, or neurologic symptoms (National Institute for Health and Care Excellence: skip asymptomatic stage I, CT stage II, MRI stage III).",
-              "Resection needs forced expiratory volume in 1 second (FEV1) >2 L (pneumonectomy) or >1.5 L (lobectomy); avoid if FEV1 <1 L (predicted postoperative <0.8 L), carbon dioxide >45 mm Hg, diffusing capacity <40%, maximal oxygen uptake <15 mL/kg/min, myocardial infarction <3 months, uncontrolled arrhythmias, or severe pulmonary hypertension. Run one next-generation sequencing panel (epidermal growth factor receptor, anaplastic lymphoma kinase, ROS1, RET, MET, NTRK, BRAF, human epidermal growth factor receptor 2, KRAS) plus programmed death-ligand 1."
+              "Central mass → bronchoscopy; outer third → navigational bronchoscopy, radial ultrasound or needle; nodes → endobronchial or endoscopic ultrasound, or mediastinoscopy (left upper lobe); a reachable distant lesion → biopsy it, it stages too (p1424).",
+              "Trap: one negative pleural cytology does not exclude pleural spread; tap again or do thoracoscopy (p1424).",
+              "PET/CT is for the operable candidate's mediastinum; if CT already shows metastases it rarely changes management (p1425).",
+              "Panel for every advanced non–small-cell lung cancer: EGFR, ALK, ROS1, RET, MET, NTRK, BRAF, plus ERBB2 and KRAS (p1425)."
             ]
           }
         ],
-        "source": "Hazzard 8e, p1423–1425; Harrison 22e, p620–622, 624; NICE NG122",
+        "source": "Hazzard 8e, p1423–1425",
         "revisionGroup": "Diagnostic evaluation, staging, and molecular markers"
       },
       {
         "title": "Early-stage (I–II) and stage III non–small-cell lung cancer",
-        "mnemonic": "Cut the Fit (sublobar ≤2 cm), Beam the Frail (stereotactic >92% control), Adjuvant Stage II, Consolidate Stage III (PACIFIC durvalumab or LAURA osimertinib).",
+        "mnemonic": "Cut the Fit, Beam the Frail, Chemo after Stage II, Durvalumab after chemoradiation for Stage III.",
         "page": "1425–1427",
         "groups": [
           {
             "title": "",
             "items": [
-              "Stages I–II (~30% of non–small-cell lung cancer, 5-year overall survival [overall survival (OS)] 53%–92%) favor thoracoscopic lobectomy if fit (sublobar matched lobectomy in peripheral node-negative stage IA ≤2 cm: CALGB 140503 5-year OS 80.3% vs 78.9%), or stereotactic body radiotherapy (≤5 cm; >92% local control, 56%–60% 3-year OS) if inoperable, without post-radiation chemotherapy.",
-              "Resected stage II (>4 cm or N1) gains +5.4% 5-year OS from adjuvant cisplatin doublet (carboplatin if renal impairment; avoid in stage IA or performance status 2), plus perioperative chemo-immunotherapy without drivers (CheckMate 816, KEYNOTE-671) or adjuvant osimertinib (ADAURA 5-year OS 85% vs 73%) and alectinib (ALINA); reserve postoperative radiation for positive margins, not routine N2 nodes (Lung ART toxicity 11% vs 5%, no OS gain).",
-              "Unresectable stage IIIA/IIIB receives concurrent chemoradiation (even fit ≥70 despite esophagitis/neutropenia; T3 N0 chest wall is stage IIB), followed by 12-month durvalumab (PACIFIC: progression-free survival [PFS] 16.8 vs 5.6 months, median OS 47.5 vs 29.1 months, 5-year OS 42.9% vs 33.4%) or osimertinib if epidermal growth factor receptor–mutated (LAURA: PFS 39.1 vs 5.6 months) after geriatric assessment."
+              "Medically inoperable early cancer (severe COPD, heart disease, diabetes): stereotactic body radiotherapy, not observation (p1425).",
+              "STARS/ROSEL trap: SBRT beat lobectomy on 3-year survival in operable patients, but the trials were small and the gap may reflect surgical deaths; surgery stays standard (p1426).",
+              "Adjuvant chemotherapy helps stage II most; its trials had median age 60–65 and excluded people ≥75; given late after a slow recovery it still works; there are no data for it after SBRT (p1426).",
+              "Postoperative radiation only for a positive margin; in N2 disease Lung ART showed more cardiopulmonary toxicity and no survival gain (p1426).",
+              "Stage III: chest-wall T3 → assess for surgery; N2 → usually no upfront surgery; concurrent chemoradiation for the fit, with more esophagitis and neutropenia (p1426)."
             ]
           }
         ],
-        "source": "Hazzard 8e, p1425–1427; CALGB 140503; Lung ART; CheckMate 816; KEYNOTE-671; ADAURA; ALINA; PACIFIC; LAURA",
+        "source": "Hazzard 8e, p1425–1427",
         "revisionGroup": "Non–small-cell lung cancer: early-stage and stage III management"
       },
       {
         "title": "Metastatic non–small-cell lung cancer: targeted inhibitors",
-        "mnemonic": "Drivers Beat Checkpoints even at high ligand scores: Osimertinib (epidermal growth factor receptor), Alectinib (anaplastic lymphoma kinase), and matched oral kinase inhibitors.",
+        "mnemonic": "Find the Driver before the Checkpoint: test first, then match the pill (osimertinib for EGFR, alectinib for ALK).",
         "page": "1427–1429",
         "groups": [
           {
             "title": "",
             "items": [
-              "Matched oral tyrosine kinase inhibitors beat chemotherapy and immunotherapy for actionable drivers regardless of programmed death-ligand 1 level, with strong brain penetration; drivers enrich in never/light smokers (<15 pack-years), and MET exon 14 skipping favors older women.",
-              "For epidermal growth factor receptor (EGFR) exon 19/L858R, osimertinib (hits T790M; FLAURA, 46.4% ≥65) extended progression-free survival (18.9 vs 10.2 months, hazard ratio [HR] 0.46) and overall survival (OS; 38.6 vs 31.8 months)—monitor pneumonitis, cardiomyopathy, QTc; FLAURA2 (plus chemotherapy; grade ≥3 adverse events 70% vs 34%) and MARIPOSA (amivantamab + lazertinib; 80% vs 52%) prolong OS with substantially higher severe toxicity, requiring geriatric assessment.",
-              "Other drivers: anaplastic lymphoma kinase (alectinib [≥65 hazard ratio (HR) 0.45], brigatinib, lorlatinib), ROS1 (crizotinib, entrectinib, repotrectinib), BRAF V600E (dabrafenib + trametinib), RET (selpercatinib), MET exon 14 (capmatinib, tepotinib), NTRK (larotrectinib, entrectinib), EGFR exon 20 (amivantamab + chemotherapy), second-line KRAS G12C (sotorasib, adagrasib), and human epidermal growth factor receptor 2 (trastuzumab deruxtecan, 12.9% interstitial lung disease)."
+              "Drivers cluster in never or light smokers and are usually mutually exclusive; MET exon 14 skipping tends to affect older women (p1427).",
+              "Osimertinib also blocks T790M, the commonest resistance mutation to earlier EGFR inhibitors; its benefit held in the 46% of FLAURA patients aged ≥65 (p1427–1428).",
+              "Watch osimertinib for pneumonitis, cardiomyopathy and QT prolongation, and dabrafenib plus trametinib for fever, uveitis and skin squamous cell cancers (Table 91-2, p1428)."
             ]
           }
         ],
-        "source": "Hazzard 8e, p1427–1429; FLAURA2; MARIPOSA; PAPILLON; CodeBreaK 200; KRYSTAL-12; DESTINY-Lung02",
+        "source": "Hazzard 8e, p1427–1429",
         "revisionGroup": "Metastatic non–small-cell lung cancer: targeted therapy, immunotherapy, and chemotherapy"
       },
       {
         "title": "Driver-negative immunotherapy and older-adult chemotherapy",
-        "mnemonic": "Fifty stands alone (pembrolizumab), Below pairs platinum; Autoimmune or interstitial lung disease bars checkpoints; Weekly albumin-bound paclitaxel beats three-weekly at 70+.",
+        "mnemonic": "Fifty stands alone (pembrolizumab), below fifty pairs with platinum; autoimmune or interstitial lung disease bars checkpoint inhibitors; weekly albumin-bound paclitaxel wins at 70+.",
         "page": "1427, 1429–1431",
         "groups": [
           {
             "title": "",
             "items": [
-              "Without drivers, programmed death-ligand 1 (PD-L1) ≥50% favors single-agent pembrolizumab (KEYNOTE-024, 53.8% ≥65: overall survival [OS] 30.0 vs 14.2 months, severe toxicity 27% vs 53%); across any PD-L1 tier, chemo-immunotherapy improved OS in nonsquamous (KEYNOTE-189 platinum–pemetrexed–pembrolizumab, hazard ratio [HR] 0.49; IMpower150 carboplatin–paclitaxel–atezolizumab–bevacizumab) and squamous disease (KEYNOTE-407, OS 15.9 vs 11.3 months).",
-              "Immune checkpoint inhibitor (ICI) toxicities match younger rates >75 years (CheckMate 153/171) and usually respond to holding ICI plus steroids; ICIs are contraindicated in interstitial lung disease and autoimmune disease (lupus, rheumatoid arthritis, connective tissue or inflammatory bowel disease)—give chemotherapy instead.",
-              "Age alone is not a contraindication to chemotherapy: fit older adults tolerate 4–6 platinum cycles (pemetrexed in nonsquamous); in ≥70 subgroup analyses, weekly albumin-bound paclitaxel plus carboplatin beat three-weekly paclitaxel (19.9 vs 10.4 months), maintenance pemetrexed cut progression (PARAMOUNT >70 PFS HR 0.35) without OS gain, ramucirumab plus docetaxel showed no OS gain (≥70 HR 0.96; anti-angiogenic additions increase older-adult toxicity), and second-line ICIs beat docetaxel if ICI-naive."
+              "Pembrolizumab alone had fewer severe adverse events than chemotherapy (27% vs 53%) (p1427).",
+              "Immune adverse events hit skin, colon, thyroid, lung, pituitary and liver; most settle with steroids and holding the drug; rates were similar above age 75 (p1427).",
+              "Age alone does not bar chemotherapy: fit older adults get 4–6 cycles of a platinum doublet, with pemetrexed for nonsquamous disease (p1429).",
+              "In older subgroups, ramucirumab added nothing to docetaxel, and maintenance pemetrexed delayed progression without longer survival (p1431)."
             ]
           }
         ],
-        "source": "Hazzard 8e, p1427, 1429–1431; Harrison 22e, p628–629",
+        "source": "Hazzard 8e, p1427, 1429–1431",
         "revisionGroup": "Metastatic non–small-cell lung cancer: targeted therapy, immunotherapy, and chemotherapy"
       },
       {
         "title": "Small-cell lung cancer staging, immunotherapy, and relapse",
-        "mnemonic": "Small-Cell Scans the Brain first: Limited gets chemoradiation plus durvalumab (ADRIATIC); Extensive adds atezolizumab or durvalumab; Relapse >3 months repeats platinum, ≤3 months uses tarlatamab.",
+        "mnemonic": "Small-cell Scans the Brain first: platinum–etoposide backbone; Limited gets concurrent chemoradiation, Extensive adds a checkpoint inhibitor; a Sensitive relapse repeats platinum.",
         "page": "1423, 1431–1432",
         "groups": [
           {
             "title": "",
             "items": [
-              "Every small-cell lung cancer (SCLC, <15%) needs initial brain magnetic resonance imaging (MRI) and platinum–etoposide (carboplatin if cisplatin-intolerant); limited-stage SCLC (35%–40%, one radiation port) reaches 12–18 months median overall survival (OS), versus 8–12 months (≤2% 5-year OS) in extensive-stage SCLC (60%–65%).",
-              "Limited-stage gets early concurrent chemoradiation plus consolidation durvalumab (ADRIATIC: every 4 weeks × 24 months, OS 55.9 vs 33.4 months, hazard ratio [HR] 0.73), while prophylactic cranial irradiation (+5.4% 3-year OS) risks cognitive decline (avoid in MRI-monitored extensive-stage); extensive-stage adds atezolizumab (IMpower133: 12.3 vs 10.3 months, ≥65 hazard ratio (HR) 0.53) or durvalumab (CASPIAN).",
-              "Sensitive relapse (>3 months) reuses platinum–etoposide; resistant relapse (≤3 months) favors tarlatamab (DeLLphi-304: OS 13.6 vs 8.3 months, HR 0.60, fewer grade ≥3 events; monitor cycle-1 cytokine-release syndrome) over topotecan or lurbinectedin (35.2% response with granulocyte colony-stimulating factor)."
+              "Limited stage = fits one radiation port (up to stage IIIB); extensive = stage IV (p1431).",
+              "Carboplatin can replace cisplatin in older or cisplatin-intolerant patients, in either stage (p1431).",
+              "Prophylactic cranial irradiation in limited-stage responders: survival gain even at 70–80, but late cognitive harm, possibly more with baseline mild cognitive impairment; in imaging-followed extensive stage one study linked it to worse survival (p1432).",
+              "Resistant relapse: topotecan is very toxic for little gain; lurbinectedin (35.2% response) has manageable toxicity with granulocyte colony-stimulating factor support (p1432)."
             ]
           }
         ],
-        "source": "Hazzard 8e, p1423, 1431–1432; ADRIATIC; DeLLphi-304",
+        "source": "Hazzard 8e, p1423, 1431–1432",
         "revisionGroup": "Small-cell lung cancer"
       },
       {
         "title": "Early palliative care, supportive regimens, and geriatric assessment",
-        "mnemonic": "Comfort Adds Months (11.6 vs 8.9), Triple antiemetics tame cisplatin, Geriatric Assessment cuts chemotherapy toxicity without losing survival.",
+        "mnemonic": "Comfort Adds Months: early palliative care meant better mood, less aggressive end-of-life care and longer survival.",
         "page": "1432–1433",
         "groups": [
           {
             "title": "",
             "items": [
-              "In Temel (151 metastatic non–small-cell lung cancer patients), early palliative care improved quality of life (98.0 vs 91.5), reduced depressive symptoms (16% vs 38%), reduced aggressive end-of-life care (33% vs 54%), improved prognostic accuracy (83% vs 60%; 69% misunderstood palliative intent in Weeks), lowered near-death intravenous chemotherapy among early-palliative-care patients with accurate prognostic perception (9.4% vs 50%), and prolonged survival (11.6 vs 8.9 months).",
-              "Supportive care covers triple cisplatin antiemetics (dexamethasone, 5-hydroxytryptamine type 3 antagonist, neurokinin-1 antagonist), nutrition/hydration for chemoradiation esophagitis, steroids for fatigue (beating methylphenidate), opioids/nonsteroidal anti-inflammatory drugs/gabapentin (taxane neuropathy) for pain, and bisphosphonates for bone metastases.",
-              "Comprehensive geriatric assessment (CGA)—comorbidity, polypharmacy, nutrition, cognition, function, social support—predicted chemotherapy toxicity better than performance status (>500 adults >65) and cut toxicity without losing survival at ≥70 (ESOGIA); American Society of Clinical Oncology advises CGA-guided care for all adults ≥65 starting systemic therapy plus early palliative care."
+              "Most patients on palliative chemotherapy thought it might cure; misunderstanding trended higher at 70–79 and was unrelated to education, so state the goal of treatment plainly (p1432).",
+              "Cisplatin needs three antiemetics: dexamethasone, a 5-hydroxytryptamine type 3 antagonist and a neurokinin-1 antagonist (p1433).",
+              "Fatigue: steroids beat usual care and methylphenidate; taxane neuropathy: gabapentin (p1433).",
+              "Performance status oversimplifies older adults; in ESOGIA (≥70, stage IV) geriatric-assessment-directed treatment kept survival with less toxicity (p1433)."
             ]
           }
         ],
-        "source": "Hazzard 8e, p1432–1433; ASCO GA 2023; ASCO Palliative Care 2024",
+        "source": "Hazzard 8e, p1432–1433",
         "revisionGroup": "Palliative care, supportive care, and geriatric assessment"
       }
     ],

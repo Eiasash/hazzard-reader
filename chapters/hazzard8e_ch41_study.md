@@ -24,13 +24,11 @@ Simply counting conditions misses how illnesses interact with each other, treatm
 
 ### Global prevalence, denominators, and disease clustering
 
-Worldwide, **1 in 3 adults** has more than one chronic condition. Always verify that two statistics share the same denominator and eligible condition list before comparing them. Prevalence estimates vary widely based on five methodological factors:
+Worldwide, **1 in 3 adults** has more than one chronic condition. Always verify that two statistics share the same denominator and eligible condition list before comparing them. Prevalence estimates vary dramatically with which conditions are counted:
 
-- Eligible physical or mental illnesses
-- Population age
-- Care setting
-- Time period
-- Ascertainment method
+- A handful of common chronic conditions
+- Dozens of physical conditions
+- Any physical or mental condition that lasts more than 1 year and needs ongoing medical attention or limits activities of daily living
 
 Specific chronic diseases rarely occur in isolation. **Chronic kidney disease (CKD)** frequently co-occurs with other illnesses, most often diabetes or congestive heart failure. Heart failure and chronic obstructive pulmonary disease (COPD) also commonly cluster with additional chronic diagnoses.
 
@@ -52,13 +50,13 @@ title: Depression prevalence in adults aged 50 to 74 by physical condition count
 4 conditions | 37% | p. 607
 ```
 
-In high-income countries, **socioeconomic status (SES)** strongly affects the age at which multimorbidity begins. In a 2012 Scottish study (<a href="?chapter=41#book-figure-41-3">Figure 41-3</a>), people in the poorest areas developed MCC earlier. Their onset occurred 10 to 15 years earlier on average than peers in the most affluent neighborhoods. Low SES in that study was particularly linked to mental health disorders co-occurring with MCC.
+In high-income countries, **socioeconomic status (SES)** affects the age at which multimorbidity begins. In a 2012 Scottish study (<a href="?chapter=41#book-figure-41-3">Figure 41-3</a>), people in the poorest areas developed MCC earlier. Their onset occurred 10 to 15 years earlier on average than peers in the most affluent neighborhoods. Low SES in that study was particularly linked to mental health disorders co-occurring with MCC.
 
 This area-level disparity begins in the second decade of life and disappears in the eighth decade. Survival bias may explain why this gap narrows in very old age. All groups show a **steep rise at age 50**, reaching 80.6% to 82.9% by age 85 and older. At ages 50 to 54, prevalence is 18.3% in the most affluent decile versus 36.8% in the most deprived.
 
 ### Global socioeconomic patterns
 
-Globally, SES correlates only weakly with MCC prevalence. Risk behaviors cluster in lower SES in high-income nations, but in higher SES in low- and middle-income nations. Four key behaviors drive this contrasting pattern:
+Globally, SES correlates only weakly with MCC prevalence. This may be because risk behaviors cluster in lower SES in high-income nations, but in higher SES in low- and middle-income nations. Examples of such behaviors:
 
 - Smoking
 - Inactivity
@@ -78,7 +76,7 @@ Patients with MCC require substantially more care across the entire health syste
 - Hospital admission risk
 - Total hospital nights
 
-Financial barriers also limit access to needed care. In 2022–2024, among Israelis aged 65 or older needing care, 8.0% forwent non-dental care due to cost. In that same group, 5.7% forwent needed medications because of cost.
+Financial barriers also limit access to needed care. In 2022–2024, among Israelis aged 65 or older who needed medical care, 8.0% forwent non-dental care because of economic difficulties; among those who needed medications, 5.7% forwent them (Central Bureau of Statistics (CBS) social survey; Brookdale yearbook 2025, Table 3.24).
 
 ### Quality of care, functional disability, and quality of life
 
@@ -125,27 +123,28 @@ A landmark illustration (<a href="?chapter=41#book-table-41-1">Table 41-1</a>) a
 | 7 AM | Ipratropium metered-dose inhaler (MDI); weekly alendronate 70 mg | Check feet, sit upright 30 minutes, check blood sugar |
 | 8 AM (8 oral drugs) | Hydrochlorothiazide 12.5 mg, lisinopril 40 mg, glyburide 10 mg, aspirin 81 mg, metformin 850 mg, naproxen 250 mg, omeprazole 20 mg, calcium + vitamin D 500 mg | 2.4 g sodium, 90 mmol potassium, adequate magnesium, low cholesterol/saturated fat, diabetes medical nutrition therapy, Dietary Approaches to Stop Hypertension (DASH) diet |
 | 12 PM | Ipratropium MDI; calcium + vitamin D 500 mg | Continue combined diet at lunch |
-| 7 PM | Ipratropium MDI; calcium + vitamin D 500 mg; metformin 850 mg; naproxen 250 mg; lovastatin 40 mg | Continue combined diet at dinner |
+| 5 PM | None | Eat dinner; continue combined diet |
+| 7 PM | Ipratropium MDI; calcium + vitamin D 500 mg; metformin 850 mg; naproxen 250 mg; lovastatin 40 mg | None |
 | 11 PM and as needed | Ipratropium MDI at 11 PM; as-needed albuterol MDI | Avoid COPD triggers; proper footwear; limit alcohol; maintain normal weight |
 | All-day exercise | None | Joint protection, energy conservation, strengthening, aerobic, and range-of-motion (ROM) exercises; conflicting advice (non-weight-bearing for severe foot disease versus weight-bearing for osteoporosis) |
 | Periodic care | Pneumonia and yearly influenza vaccines | Visit: glucose review, foot exam, blood pressure (BP). Quarterly: hemoglobin A1c (HbA1c). Biannual: liver function tests (LFTs). Yearly: creatinine, electrolytes, microalbuminuria, cholesterol, eye exam. Every 2 years: dual-energy x-ray absorptiometry (DEXA). Referrals: pulmonary rehab, physical therapy, nutrition, multi-condition education |
 
-> Current practice (not the book): Table 41-1 is a 2005 illustration. The 2023 American Geriatrics Society (AGS) Beers Criteria avoid sulfonylureas like glyburide. They also avoid primary-prevention aspirin and chronic systemic nonsteroidal anti-inflammatory drugs (NSAIDs).
+> Current practice (not the book): Table 41-1 is a 2005 illustration. The 2023 American Geriatrics Society (AGS) Beers Criteria avoid sulfonylureas like glyburide. They also advise against starting aspirin for primary prevention and against chronic systemic nonsteroidal anti-inflammatory drugs (NSAIDs) unless alternatives fail and a gastroprotective agent is taken — American Geriatrics Society, 2023.
 
 ### Polypharmacy, potentially inappropriate medications, and deprescribing
 
-MCC drives polypharmacy: **about 50%** of adults aged 65 or older take over five regular medications. In long-term care, up to 91% of residents take five or more regular medications. Exceeding four drugs raises injurious fall risk, increasing further with each added drug regardless of class. Even individually recommended drugs can become unsafe or ineffective when combined.
+MCC drives polypharmacy: **about 50%** of adults aged 65 or older take over five regular medications. In long-term care, up to 91% of residents take five or more regular medications. Taking more than four drugs is associated with a higher risk of injurious falls, and fall risk rises further with each added drug regardless of class. Even individually recommended drugs can become unsafe or ineffective when combined.
 
 Many patients with polypharmacy take **potentially inappropriate medications (PIMs)**. These are drugs whose risks may outweigh their benefits. Between 20% and 79% of older adults take at least one PIM, raising adverse drug events and mortality. Two complementary tool families guide systematic medication review:
 
 - **Explicit criteria (standardized lists):** The AGS Beers Criteria list drugs whose adverse risks may exceed benefits. The Screening Tool of Older People's Prescriptions (STOPP) flags risky medications. The Screening Tool to Alert to the Right Treatment (START) flags omitted indicated therapies.
 - **Implicit criteria (judgment-based):** The Medication Appropriateness Index (MAI) asks 10 questions per medication using physician judgment. It enables individualized review but takes much more time than explicit tools.
 
-> Current practice (not the book): 2023 Beers Criteria (2025 Alternatives cover 21 conditions) avoid sulfonylureas, primary-prevention aspirin, and chronic NSAIDs. Prefer apixaban over rivaroxaban or initial warfarin. Use caution with sodium-glucose co-transporter-2 (SGLT2) inhibitors.
+> Current practice (not the book): The 2023 Beers Criteria also avoid rivaroxaban for long-term treatment of atrial fibrillation or venous thromboembolism and warfarin as initial therapy, in favor of safer alternatives such as apixaban, and advise caution with sodium-glucose co-transporter-2 (SGLT2) inhibitors; the 2025 companion list gives alternatives for 21 conditions — American Geriatrics Society, 2023 and 2025.
 
-> Current practice (not the book): STOPP/START version 3 (2023) expanded to 190 criteria (133 STOPP, 57 START). Trials confirm automated alerts still require clinician judgment for individual relevance.
+> Current practice (not the book): STOPP/START version 3 (2023) expanded to 190 criteria (133 STOPP, 57 START). In the OPERAM trial, over half of software-generated STOPP/START recommendations were not clinically relevant for the individual patient, so a trained clinician must interpret them — O'Mahony et al., *Eur Geriatr Med*, 2023.
 
-**Deprescribing** means stopping or reducing medications. Guidance on stopping drugs lags behind starting them, yet physician recommendations make patients more open to deprescribing. First review every product actually taken, including over-the-counter items, intermittent drugs, and outside prescriptions. Then screen each medication for eight reasons to deprescribe:
+**Deprescribing** means stopping or reducing medications. Guidance on stopping drugs lags behind starting them, yet physician recommendations make patients more open to deprescribing. First review every product actually taken, including over-the-counter items, intermittent drugs, and outside prescriptions. Then screen each medication for reasons to deprescribe; the book's eight are not a complete list:
 
 **Clinical reasons to consider deprescribing medications**
 
@@ -155,7 +154,7 @@ Many patients with polypharmacy take **potentially inappropriate medications (PI
 | Duplicative therapy | Example: taking both a proton pump inhibitor (PPI) and a histamine-2 (H2)-blocker |
 | Organ impairment | Adjust doses for hepatic or renal impairment |
 | Interactions | Check drug-drug, drug-food, and drug-disease interactions |
-| Lack of time to benefit | Expected benefit exceeds the patient's health trajectory |
+| Lack of time to benefit | Time to benefit is longer than the patient's likely remaining life |
 | Low magnitude of effect | Minimal clinically meaningful benefit |
 | Adverse drug events | Side effects outweigh therapeutic value |
 | Medication cost | Financial burden affecting adherence or well-being |
@@ -171,21 +170,21 @@ yes: Incorporate patient and family goals, plan tapering or stopping, and monito
 no: Continue evidence-based therapy and reassess when organ function or health trajectory changes (p. 610–611)
 ```
 
-> Current practice (not the book): 5-step deprescribing screens for prescribing cascades, like a diuretic for amlodipine edema. Also reconcile medications at every care transition.
+> Current practice (not the book): A 5-step deprescribing protocol lists every drug and its reason, weighs the patient's overall risk of drug harm, judges each drug's benefit against harm, stops first the drugs with the lowest benefit-harm ratio and least withdrawal risk, then tapers and monitors — Scott et al., *JAMA Intern Med*, 2015.
 
 ### Appraising limited clinical trial evidence
 
-Single-disease clinical trials routinely exclude older adults with MCC. **The average trial participant has half the chronic conditions of the average primary care patient.** Proactive retention, missing-data methods, lifespan inclusion policies, and multivariate risk prediction broaden applicability, yet trial evidence remains scarce. The AGS Expert Panel on the Care of Older Adults with Multimorbidity proposes five appraisal questions:
+Single-disease clinical trials routinely exclude older adults with MCC. **The average trial participant has half the chronic conditions of the average primary care patient.** Proactive retention, missing-data methods, lifespan inclusion policies, and multivariate risk prediction broaden applicability, yet trial evidence remains scarce. The AGS Expert Panel on the Care of Older Adults with Multimorbidity proposes several appraisal questions:
 
 - **Applicability and effect modification:** Were older adults with MCC included? Did conditions like CKD reduce benefit or increase harm?
-- **Patient-important outcomes:** Does the study measure stroke requiring hospitalization or breathlessness-limited walking distance? Surrogate markers like low-density lipoprotein (LDL) or forced expiratory volume in 1 second (FEV1) are less meaningful.
+- **Evidence quality and patient-important outcomes:** How strong is the evidence, and does the study measure stroke requiring hospitalization or breathlessness-limited walking distance? Surrogate markers like low-density lipoprotein (LDL) or forced expiratory volume in 1 second (FEV1) are less meaningful.
 - **Harms, interactions, cost, and burden:** Were adverse effects adequately reported? How does the drug interact with current therapies, financial cost, and regimen complexity?
-- **ARR versus RRR:** Lowering risk from 2% to 1% equals 1% ARR and 50% RRR. Focusing on relative risk reduction (RRR) overestimates benefit, so anchor decisions in absolute risk reduction (ARR) and competing risks.
-- **Time to benefit and harm:** Preventive drugs needing 5 years may not help patients with shorter survival. Meanwhile, drug harms and treatment workload begin immediately.
+- **Absolute versus relative risk:** Lowering risk from 2% to 1% equals a 1% absolute risk reduction (ARR) and a 50% relative risk reduction (RRR). Focusing on the RRR overestimates benefit, and multiple conditions can change baseline risk, so anchor decisions in the ARR.
+- **Time to benefit and harm:** If a treatment needs 5 years to benefit and the patient is unlikely to live that long, starting it may not help. Time to harm is the matching interval until an adverse effect appears.
 
 ### Care coordination across multiple clinicians
 
-Managing MCC typically involves multiple clinicians across specialties. Coordination needs rise rapidly as the number of providers grows. Scattered care in an episodic, single-disease system increases **unnecessary tests and procedures**. It also increases patient harm and logistical burden for families.
+Managing MCC typically involves multiple clinicians across specialties. Coordination needs rise as the number of providers grows. Scattered care in an episodic, single-disease system increases **unnecessary tests and procedures**. It also increases patient harm and logistical burden for families.
 
 Primary care clinicians face time and administrative limits when coordinating specialist care. Health systems increasingly use **care or case managers**, typically nurses or social workers, to support coordination and self-management. Evidence for these programs is mixed, though some improve outcomes and lower costs. In practice, clearly assign who follows tests, monitors side effects, and adjusts shared regimens.
 
@@ -193,7 +192,7 @@ Primary care clinicians face time and administrative limits when coordinating sp
 
 Most daily care for older adults with MCC comes from **informal caregivers**, meaning unpaid family or friends. Almost half of caregivers also assist with health tasks like coordinating visits and managing medications. Because help is often bidirectional with active recipient involvement, clinicians increasingly use the term "care partners."
 
-Caregiving has a dual impact. Caregivers face higher burden and worse quality of life. Recipients gain **better medication adherence, healthier behaviors, and fewer emergency visits**. Nearly half of caregivers were never asked during routine visits if they needed help managing care. Clinicians often hesitate because balancing caregiver engagement with patient privacy and autonomy feels uncertain.
+Caregiving has a dual impact. Caregiving is associated with higher burden and worse quality of life for the caregiver. Having a caregiver is associated with **better medication adherence, healthier behaviors, and fewer emergency visits** for the recipient. Almost half of caregivers were not asked during routine visits whether they needed help managing care. Clinicians often hesitate because balancing caregiver engagement with patient privacy and autonomy feels uncertain.
 
 Follow three practical steps to partner effectively with caregivers:
 
@@ -273,16 +272,19 @@ Programs succeed best when integrated into existing health systems and targeted 
 
 | Number | What it means | Asked? |
 | --- | --- | --- |
+| 1 in 3 | Adults worldwide with more than one chronic condition | — |
 | ≥ 1 year | Minimum duration defining a chronic condition (ongoing care or ADL limit) | — |
 | ≥ 2 conditions | Diagnostic threshold defining multiple chronic conditions (MCC) | — |
 | > 4 drugs | Medication count threshold where injurious fall risk increases | — |
 | > 5 / ≥ 5 drugs | Polypharmacy (~50% of adults ≥ 65 take > 5; up to 91% in long-term care take ≥ 5) | — |
+| 20%–79% | Older adults taking at least one potentially inappropriate medication | — |
 | 10 questions | Medication Appropriateness Index (MAI) structured review items | — |
 | 12 drugs / 19 doses | Regimen from applying single-disease guidelines to 5 chronic conditions | — |
 | 2–3 years | Antihypertensive treatment lag time to clinical benefit | — |
 | ~10 years | Estimated lag time to clinical benefit for many cancer screenings | — |
 | 1–2, 2–5, 6–10, 10+ years | Prognostic time horizons for weighing treatment lag time | — |
 | 1% ARR (50% RRR) | 2% to 1% risk drop; use ARR over RRR in decisions | — |
+| ~40%; 2 hours | Older adults reporting treatment burden; daily hours on health tasks (and per visit) | — |
 
 <p class="section-sources">Sources: <a href="?chapter=41#p605">Hazzard pp. 605–614</a></p>
 
@@ -325,7 +327,7 @@ No past-exam questions are currently linked to this chapter.
 
 <details class="study-self-check" data-check-key="41s:5"><summary>What are time to benefit and time to harm, and how do they guide prescribing?</summary>
 
-<strong>Intervals until meaningful benefit or adverse effect appear</strong>; avoid starting treatments when time to benefit (e.g. 5 years) exceeds likely life expectancy. (pp. 611–613)
+<strong>Intervals until meaningful benefit or adverse effect appear</strong>; starting a treatment may not help when its time to benefit (e.g. 5 years) exceeds likely life expectancy. (pp. 611–613)
 
 </details>
 
@@ -379,7 +381,7 @@ No past-exam questions are currently linked to this chapter.
 
 <details class="study-self-check" data-check-key="41s:14"><summary>How should clinicians partner with informal caregivers or care partners in multiple chronic conditions?</summary>
 
-<strong>Identify caregivers, assess capacity and needs, and connect to services</strong> while respecting privacy and autonomy, since almost half assist unasked. (p. 612)
+<strong>Identify caregivers, assess capacity and needs, and connect to services</strong> while respecting privacy and autonomy; almost half of caregivers help with health tasks, yet almost half are not asked whether they need help. (p. 612)
 
 </details>
 

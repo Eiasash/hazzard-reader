@@ -8,7 +8,7 @@ Gynecologic problems in older women are common and often go unspoken: lifetime r
 
 ### History: start with bleeding and pain
 
-The gynecologic history targets cancer and infection risk, symptom interpretation, and quality of life. Lifetime risk of a gynecologic cancer excluding breast cancer exceeds **5%**. On every new visit, ask at minimum about vaginal bleeding and pelvic or vulvovaginal pain. These symptoms signal urgent disease.
+The gynecologic history targets cancer and infection risk, symptom interpretation, and quality of life. Lifetime risk of a gynecologic cancer excluding breast cancer exceeds **5%**. On every new visit, ask at minimum about vaginal bleeding and pelvic or vulvovaginal pain. These are the symptoms most likely to signal an urgent problem.
 
 Record the indication for every prior operation and whether pain, prolapse, or incontinence resolved. Clarify lifetime hormonal exposure, family cancer history, and cancer screening since age **55**. Ask whether a prior hysterectomy was total or supracervical, because many women do not know. The answer alters the physical examination, screening plan, and bleeding workup.
 
@@ -19,7 +19,7 @@ Record the indication for every prior operation and whether pain, prolapse, or i
 - Urinary and bowel habits
 - Sexual health and family malignancies
 
-Diethylstilbestrol (DES) was synthesized in 1938. Clinicians prescribed it worldwide to 5 to 10 million pregnant women through the early 1980s. Breast cancer risk rises in both exposed mothers and daughters exposed in utero, known as DES daughters. In DES daughters, vaginal clear cell adenocarcinoma and cervical neoplasia risk continues into the fifth decade.
+Diethylstilbestrol (DES) was synthesized in 1938. An estimated 5 to 10 million pregnant women worldwide took it, in some European countries until the early 1980s. Breast cancer risk rises in both exposed mothers and daughters exposed in utero, known as DES daughters. In DES daughters, vaginal clear cell adenocarcinoma and cervical neoplasia risk continues into the fifth decade.
 
 ### The gynecologic examination
 
@@ -35,9 +35,9 @@ In moderate or severe cognitive impairment, combine patient reports with caregiv
 - Clothing staining or perineal discomfort
 - Stool habits and sexual behaviors
 
-Annual external inspection is useful, alongside an initial internal examination. Reserve later internal exams for new symptoms or suspected fecal impaction. Use an appropriately sized speculum to limit discomfort. Apply topical lidocaine at the posterior introitus, or apply it liberally in cognitively impaired women.
+Annual external inspection is probably useful, and an initial internal examination may also be worthwhile. Reserve later internal exams for new symptoms or suspected fecal impaction. Use an appropriately sized speculum to limit discomfort. Apply topical lidocaine at the posterior introitus, or apply it liberally in cognitively impaired women.
 
-<a href="?chapter=36#book-figure-36-1">Figure 36-1</a> illustrates a common cross-system mimic. Always rule out fecal impaction during a difficult vaginal examination, because a large impaction compresses the urethra and bladder. Women with new urinary symptoms and abdominal discomfort need evaluation for impaction rather than repeated empiric antibiotics.
+<a href="?chapter=36#book-figure-36-1">Figure 36-1</a> illustrates a common cross-system mimic. Always rule out fecal impaction during a difficult vaginal examination, because a large impaction compresses the urethra and bladder. Impaction can cause urinary symptoms as well as abdominal discomfort; treat it and look for its underlying cause.
 
 <p class="section-sources">Sources: <a href="?chapter=36#p527">Hazzard pp. 527–529, 536–537</a>.</p>
 
@@ -47,7 +47,7 @@ Annual external inspection is useful, alongside an initial internal examination.
 
 Begin clinical breast examination by inspecting for asymmetry, erythema, swelling, and nipple or areolar bulging or retraction. Palpate the axillary, supraclavicular, and infraclavicular lymph nodes. Document any lump by size, clock-face position from the areolar border, consistency, and character.
 
-**Clinical examination alone cannot distinguish benign from malignant or solid from cystic masses.** Age is a consistent risk factor for malignancy. Refer every discrete lump to a breast specialist with diagnostic mammography and ultrasound. If a woman reports a lump neither of you can palpate, refer or reassess in 2 months.
+**Clinical examination alone cannot distinguish benign from malignant or solid from cystic masses.** Age is a consistent risk factor for malignancy. Refer every discrete lump to a breast specialist with diagnostic mammography and ultrasound. If you cannot feel a lump the woman found, obtain further consultation; if both of you agree nothing is palpable now, reassess in 2 months.
 
 ### Breast pain
 
@@ -84,7 +84,7 @@ Smoking, diabetes, and rheumatoid arthritis predispose to breast abscesses, usua
 
 **Strictly gynecologic causes of acute or chronic pelvic pain are uncommon in older women except with advanced malignancy.** After menopause, the ovaries shrink to almond size and rarely form painful cysts or undergo torsion. Benign ovarian cysts usually remain asymptomatic until they grow large. Gynecologic cancer more often causes vague abdominal or pelvic fullness than pain.
 
-Older women rarely develop chronic pelvic pain lasting **6 months or more**. Nongynecologic causes are far likelier:
+Older women rarely have the chronic pelvic pain (**6 months or more**) typical of the reproductive years; chronic pain more often comes from the gastrointestinal and musculoskeletal systems. For acute pain, a nongynecologic cause is likelier than gynecologic infection or neoplasm:
 
 - Constipation or diverticulitis
 - Herpes zoster
@@ -94,7 +94,7 @@ Older women rarely develop chronic pelvic pain lasting **6 months or more**. Non
 
 Evaluate the abdomen, low back, and hips alongside the pelvis. Pelvic organ prolapse (POP) or synthetic mesh repairs can also produce chronic pain.
 
-Myofascial pain with lower abdominal trigger points causes **30%** of chronic abdominal pain and often mimics visceral disease. A positive Carnett test shows increased point tenderness when tensing the abdominal wall during a partial sit-up. This finding supports an abdominal-wall source without fully excluding internal pathology. Treating trigger points first helps clarify the diagnosis.
+Myofascial pain with lower abdominal trigger points occurs in **30%** of patients with chronic abdominal pain and often mimics visceral disease. A positive Carnett test shows increased point tenderness when tensing the abdominal wall during a partial sit-up. This finding supports an abdominal-wall source without fully excluding internal pathology. Treating trigger points first helps clarify the diagnosis.
 
 First examine the abdomen, back, bony pelvis, and hips. Next, perform a slow pelvic exam from external structures to the urethra, bladder, and pelvic floor muscles. With abdominal tenderness, assess cervical, uterine, and adnexal tenderness vaginally before adding abdominal palpation. Repeat the exam at follow-up if unclear, and consider bladder pain syndrome, also called interstitial cystitis (IC).
 
@@ -104,7 +104,7 @@ First examine the abdomen, back, bony pelvis, and hips. Next, perform a slow pel
 
 ### Examining the vulva
 
-<a href="?chapter=36#book-figure-36-2">Figure 36-2</a> maps the vulvar landmarks, including a chronically inflamed urethral caruncle. Advanced age and estrogen loss commonly diminish vulvar architecture, especially the labia minora. Cherry angiomas and epithelial inclusion cysts are benign, whereas asymmetrical pigmented lesions merit biopsy or close follow-up.
+<a href="?chapter=36#book-figure-36-2">Figure 36-2</a> maps the vulvar landmarks, including a chronically inflamed urethral caruncle. Advanced age and estrogen loss may diminish vulvar architecture, especially the labia minora. Cherry angiomas and epithelial inclusion cysts are benign, whereas asymmetrical pigmented lesions merit biopsy or close follow-up.
 
 Office vulvar punch biopsies under local anesthesia are simple and rarely become infected. An asymptomatic Bartholin cyst without a palpable mass needs no referral. Rare Bartholin gland cancers do occur in postmenopausal women. Drain and biopsy any symptomatic cyst or abscess, and consider full excision if symptoms persist.
 
@@ -112,7 +112,7 @@ Office vulvar punch biopsies under local anesthesia are simple and rarely become
 
 Benign vulvar disorders fall into three groups: infections, neoplasms, and dermatoses. Warmth, moisture, and friction alter their appearance. **Estrogen deficiency increases susceptibility to trauma and secondary infection, but it is not a primary cause of vulvar disorders.**
 
-<a href="?chapter=36#book-table-36-2">Table 36-2</a> classifies vulvar dermatoses by histologic pattern. This comes from the 2006 International Society for the Study of Vulvovaginal Disease (ISSVD) system. Histologic diagnosis prevents indefinite empiric therapy for nonspecific burning.
+<a href="?chapter=36#book-table-36-2">Table 36-2</a> classifies vulvar dermatoses by histologic pattern. This comes from the 2006 International Society for the Study of Vulvovaginal Disease (ISSVD) system. Recognizing its limits, the ISSVD has since built an approach that reaches accurate diagnoses from clinical observation alone.
 
 **Vulvar skin disorders grouped by histologic pattern**
 
@@ -127,15 +127,21 @@ Benign vulvar disorders fall into three groups: infections, neoplasms, and derma
 | Granulomatous | Crohn disease; Melkersson-Rosenthal syndrome |
 | Vasculopathic | Aphthous ulcers; Behçet disease; plasma cell vulvitis |
 
+**How to read the vulvar dermatosis patterns**
+
+- **Rows are biopsy patterns, not diagnoses:** the pathologist reports a pattern; the right column lists the conditions that produce it.
+- **One disease can sit in two rows:** lichen sclerosus is both lichenoid and dermal sclerosis; lichen simplex chronicus may be primary or sit on top of another dermatosis.
+- **Use:** biopsy a persistent or atypical lesion and read the pattern with the clinical picture, since histology alone has limits.
+
 ### Lichen simplex chronicus
 
-Lichen simplex chronicus appears in later adult life with hyperkeratotic, scaling plaques. Chronic scratching drives severe pruritus. Up to **75%** of patients have an atopic history, and it arises alone or atop another dermatosis. Diagnose clinically and use biopsy or culture to exclude lichen sclerosus (LS) or candidiasis.
+Lichen simplex chronicus appears in later adult life with hyperkeratotic, scaling plaques. Chronic scratching and irritation bring it on, and it itches severely. Up to **75%** of patients have an atopic history, and it arises alone or atop another dermatosis. Diagnose clinically and use biopsy or culture to exclude lichen sclerosus (LS) or candidiasis.
 
 First-line care treats any underlying dermatosis and breaks the itch-scratch cycle with topical corticosteroids. Add antifungal ointment if yeast is suspected. Advise keeping the vulva dry and avoiding strong soaps, perfumes, and detergents.
 
 ### Lichen sclerosus
 
-LS is a chronic inflammatory, likely autoimmune dermatosis peaking after menopause alongside other autoimmune conditions. Classic lesions are **porcelain-white papules and plaques**, often with ecchymosis, purpura, or a perianal figure-of-eight. Advanced scarring causes labial fusion, clitoral hood phimosis, fissures, and introital narrowing.
+LS is a chronic inflammatory, possibly autoimmune dermatosis peaking after menopause alongside other autoimmune conditions. Classic lesions are **porcelain-white papules and plaques**, often with ecchymosis, purpura, or a perianal figure-of-eight. Advanced scarring causes labial fusion, clitoral hood phimosis, fissures, and introital narrowing.
 
 **Because malignant potential may reach 4% to 5%, confirm LS by biopsy and inspect at least annually.** Cancer develops as squamous cell carcinoma (SCC), often via differentiated vulvar intraepithelial neoplasia (VIN). Promptly biopsy any new lump, induration, or persistent ulcer even in established LS.
 
@@ -145,7 +151,7 @@ Hazzard's regimen uses moderate-strength topical glucocorticoids for at least 4 
 
 ### Lichen planus, psoriasis, and other dermatoses
 
-About **20% to 25%** of women with oral lichen planus have vulvovaginal lesions. Erosive lichen planus causes pain, discharge, labial agglutination, or rarely vaginal obliteration, and may underlie desquamative inflammatory vaginitis. Confirm by biopsy to exclude malignancy and treat with topical or systemic corticosteroids or immunomodulators. Ultrapotent topical steroids are first-line for erosive disease.
+About **20% to 25%** of women with oral lichen planus have vulvovaginal lesions. Erosive lichen planus causes pain, discharge, labial agglutination, or rarely vaginal obliteration, and may underlie desquamative inflammatory vaginitis. Confirm by biopsy to exclude malignancy and treat with topical or systemic corticosteroids or immunomodulators.
 
 **Genital psoriasis lacks silvery scale and forms sharply demarcated, moist erythematous plaques.** Patients typically have a personal or family history of plaque psoriasis. This distinguishes it from white LS plaques and painful lichen planus erosions. Other differential diagnoses include these conditions:
 
@@ -155,7 +161,7 @@ About **20% to 25%** of women with oral lichen planus have vulvovaginal lesions.
 
 ### Genital ulcers and herpes
 
-Herpes simplex virus (HSV) is the leading sexually transmitted cause of genital ulcers. **Immunosuppression and very advanced age predispose to HSV without sexual contact and to S3-dermatome herpes zoster.** Primary HSV causes lymphadenopathy, discharge, dysuria, and painful labial or cervical ulcers. By contrast, S3 zoster can inhibit detrusor contraction and cause urinary retention.
+Herpes simplex virus (HSV) is the leading sexually transmitted cause of genital ulcers. **Immunosuppression and very advanced age predispose to HSV without sexual contact and to S3-dermatome herpes zoster.** Primary HSV causes lymphadenopathy, vaginal discharge, urinary frequency and urgency, and painful labial or cervical ulcers. By contrast, S3 zoster can inhibit detrusor contraction and cause urinary retention.
 
 Antiviral agents speed lesion healing. Also consider syphilis, autoimmune or blistering dermatoses, and ulcerated neoplasia in older women.
 
@@ -163,27 +169,27 @@ Antiviral agents speed lesion healing. Also consider syphilis, autoimmune or bli
 
 Vulvar carcinoma represents under 5% of female genital tract cancers. Average age at diagnosis is 68.7 years, with 70% occurring after age 60. SCC accounts for **90%** of cases and commonly presents as vulvar burning or pruritus.
 
-VIN refers only to high-grade precursors along two pathways. Human papillomavirus (HPV)-associated VIN affects younger women, links mainly to HPV 16, and progresses slowly. **HPV-independent (differentiated) VIN affects older women and arises from chronic inflammation in LS or lichen planus.** This differentiated pathway progresses rapidly to invasive SCC.
+VIN refers only to high-grade precursors along two pathways. Human papillomavirus (HPV)-associated VIN affects younger women, links mainly to HPV 16, and progresses slowly. **HPV-independent (differentiated) VIN affects older women and arises from chronic inflammation in LS or lichen planus.** This differentiated pathway is more likely to progress rapidly to invasive SCC.
 
 > Current practice (not the book): HPV-associated VIN is now termed vulvar high-grade squamous intraepithelial lesion (HSIL), which can regress. Differentiated lesions occur mainly in older women and carry higher malignant potential.
 
 Vulvar cancer is surgically staged. **Lymph node metastasis is the strongest prognostic factor.** Five-year survival drops from 91% when nodes are negative to 57% when positive.
 
-Vulvar melanoma comprises 5% to 10% of vulvar malignancies and predominantly affects older White women. It carries a 5-year survival under 50% and requires wide local excision with sentinel lymph node biopsy.
+Vulvar melanoma comprises 5% to 10% of vulvar malignancies and often affects older women, more commonly White women. It carries a 5-year survival under 50% and requires wide local excision with sentinel lymph node biopsy.
 
 ### Vulvar pain and vulvodynia
 
 Inspect the perineum from mons pubis to anus for architectural loss, fissures, ulcers, or erythema. Cotton-swab palpation of the hymenal remnants, posterior fourchette, and Skene glands localizes tenderness better than digital palpation.
 
-The 2015 ISSVD classifies vulvar pain into pain from a specific disorder or vulvodynia. **Vulvodynia is vulvar pain lasting at least 3 months without an identifiable cause.** Vulvodynia has a lifetime prevalence of 10% to 16% and is more common in older women. By contrast, localized provoked vestibulodynia is not linked to aging or atrophy.
+The 2015 ISSVD classifies vulvar pain into pain from a specific disorder or vulvodynia. **Vulvodynia is vulvar pain lasting at least 3 months without an identifiable cause.** Vulvodynia has an estimated lifetime prevalence of 10% to 16% and is more common in older women. By contrast, localized provoked vestibulodynia is not linked to aging or atrophy.
 
 First exclude infection, dermatitis, genitourinary syndrome, and postherpetic neuralgia. Then offer multimodal therapy tailored to pain mechanisms:
 
-- First-line behavioral and physical care (European guidance): pelvic floor physical therapy, cognitive behavioral therapy, and sexual therapy
-- Neuropathic medications: serotonin-norepinephrine modulators, low-dose tricyclic antidepressants, gabapentin, pregabalin, or carbamazepine
-- Topical options: vaginal estrogen for atrophy, or trials of lidocaine or steroids
+- Behavioral and physical care, chosen by the pain's features: pelvic floor physical therapy, cognitive behavioral therapy, couples' or sexual therapy
+- Neuropathic medications (limited evidence): serotonin-norepinephrine modulating antidepressants or low-dose tricyclic antidepressants, with gabapentin, pregabalin, or carbamazepine as adjuncts
+- Topical options: vaginal estrogen for atrophy, or trials of lidocaine or steroids (rarely lasting benefit)
 
-Vaginal pain without intercourse is rare unless sexually active. **Presumed atrophic vaginitis unresponsive to estrogen frequently masks an unrecognized vulvar disorder.** Persistent vaginal pain without intercourse should prompt evaluation of the pelvic floor muscles, urinary tract, and gastrointestinal tract.
+The vagina is rarely an isolated source of pain unless the woman is sexually active. **Presumed atrophic vaginitis unresponsive to estrogen frequently masks an unrecognized vulvar disorder.** Persistent vaginal pain without intercourse should prompt evaluation of the pelvic floor muscles, urinary tract, and gastrointestinal tract.
 
 <p class="section-sources">Sources: <a href="?chapter=36#p531">Hazzard pp. 531–534</a>; <a href="https://pubmed.ncbi.nlm.nih.gov/26942352/">ISSVD terminology, 2015</a>.</p>
 
@@ -209,7 +215,7 @@ Hypoestrogenism thins the vaginal mucosa, reduces secretions, and effaces rugae.
 
 Atrophic vaginitis is diagnosed clinically from typical symptoms and examination signs. Symptoms include dryness, burning, dyspareunia, and irritative voiding. Signs include pale, smooth, shiny mucosa with petechiae or telangiectasias.
 
-A cytologic maturation index shows **60% to 100%** parabasal cells, though it is unnecessary for diagnosis. Estrogen receptors also line the bladder and urethra. Transvaginal estrogen helps prevent recurrent UTIs and relieves dysuria and urgency.
+A cytologic maturation index shows **60% to 100%** parabasal cells, though it is unnecessary for diagnosis. Estrogen receptors also line the bladder and urethra. Estrogen has long been a mainstay for urinary symptoms, and transvaginal estrogen has a role in preventing recurrent UTIs.
 
 ### Local vaginal hormone therapy
 
@@ -227,15 +233,21 @@ A cytologic maturation index shows **60% to 100%** parabasal cells, though it is
 | Higher (can reach premenopausal levels) | CEE cream ≥1 g or estradiol cream 100 mcg/g at ≥0.5 g | Estradiol cream daily 2 weeks, then twice weekly |
 | Non-estrogen local steroid | Vaginal dehydroepiandrosterone (DHEA, prasterone) 6.5 mg (0.5%) | 1 insert daily |
 
+**How to read the vaginal estrogen tiers**
+
+- **Tier = serum estradiol reached:** low stays under 20 pg/mL (the postmenopausal range); moderate exceeds it intermittently; higher can intermittently reach premenopausal levels.
+- **Grams, not product, set the tier:** the same conjugated estrogen cream is moderate at 0.5 g and higher at 1 g or more; the larger approved cream doses may raise systemic absorption.
+- **Trap:** the 7.5-microgram ring is local; Femring is a systemic estrogen ring.
+
 > Current practice (not the book): The 2-mg estradiol ring releases about 7.5 micrograms daily for 90 days. That is a daily release rate, not a 90-day total dose.
 
 **With low-dose local regimens, progestins and routine endometrial surveillance are unnecessary.** However, individual absorption varies, and any brown or red discharge requires endometrial evaluation. Systemic exposure is low rather than zero, and systemic therapy decisions are weighed separately.
 
 ### After breast cancer, and alternatives to estrogen
 
-**Women with a history of breast cancer should try nonhormonal therapies first.** Oral estrogen is contraindicated during breast cancer treatment. Women on aromatase inhibitors risk systemic estradiol spikes with vaginal estrogen and warrant oncology consultation. For severe atrophy after breast cancer, consult an oncologist and choose the lowest-absorption preparation if estrogen is used.
+**Women with a history of breast cancer should try nonhormonal therapies first.** Oral estrogen is contraindicated during breast cancer treatment. Women on aromatase inhibitors may reach undesirably high, premenopausal estrogen levels, so take extra care and consult oncology before and during any estrogen treatment. For severe atrophy after breast cancer, consult an oncologist and choose the lowest-absorption preparation if estrogen is used.
 
-Ospemifene is an oral selective estrogen receptor modulator (SERM) effective for dyspareunia due to atrophy. It causes bothersome vasomotor symptoms in **10%** of users and raises venous thromboembolism, endometrial cancer, and cardiovascular risks. Ospemifene is contraindicated in known, suspected, or past breast cancer. Regular moisturizers, coital lubricants, and frequent sexual activity often relieve mild symptoms.
+Ospemifene is an oral selective estrogen receptor modulator (SERM) effective for dyspareunia due to atrophy. It causes bothersome vasomotor symptoms in **10%** of users. Its risks and contraindications resemble estrogen's, including venous thromboembolism, though the book reports neutral effects on the endometrium and cardiovascular system. Ospemifene is contraindicated in known, suspected, or past breast cancer. Regular moisturizers, coital lubricants, and frequent sexual activity often relieve mild symptoms.
 
 > Current practice (not the book): When over-the-counter options fail for bothersome GSM, prescription options are recommended. Use low-dose vaginal estrogen, vaginal prasterone (DHEA 6.5 mg daily), or oral ospemifene.
 
@@ -262,9 +274,7 @@ In older women, the squamocolumnar junction usually recedes into the endocervica
 
 In Hazzard, cervical cancer is the fourth most common cancer in women worldwide. About **87%** of deaths occur in less-developed regions lacking screening. Incidence and case fatality rise with age, mainly among unscreened or under-screened women.
 
-> Current practice (not the book): Cervical cancer is now the fifth most common cancer in women globally. Roughly 604,000 new cases and 280,000 deaths occurred in 2024.
-
-Three-fourths of cervical cancers are SCC, whereas adenocarcinoma, adenosquamous, and clear cell carcinomas carry higher mortality. Only half to two-thirds of cervical cancers in older women are HPV-associated. Postcoital bleeding may occur early without pain. Treatment relies on radical hysterectomy for early stages or chemoradiation for locally advanced disease.
+Three-fourths of cervical cancers are SCC, whereas adenocarcinoma, adenosquamous, and clear cell carcinomas carry higher mortality. Only half to two-thirds of cervical cancers in older women are HPV-associated. Postcoital bleeding may occur early without pain. Radical hysterectomy is the primary treatment for early-stage disease; radiation treats locally advanced disease, serves as adjunctive therapy or replaces surgery when it is not an option, and joins chemotherapy for palliation.
 
 ### When to stop screening
 
@@ -320,7 +330,7 @@ Endometrial cancer is the most common gynecologic malignancy in developed nation
 
 Type II cancers, including clear cell and papillary serous, behave far more aggressively. **Papillary serous carcinoma accounts for only 10% of uterine cancers but causes 40% of uterine cancer deaths.**
 
-Autosomal dominant Lynch syndrome, from germline mismatch-repair mutations, causes 2% to 5% of endometrial cancers. Endometrial disease is often the first presentation. Hazzard noted systematic clinical or molecular screening for Lynch syndrome.
+Autosomal dominant Lynch syndrome, from germline mismatch-repair mutations, causes 2% to 5% of endometrial cancers. Endometrial disease is often the first presentation. The book quotes the 2014 Society of Gynecologic Oncology statement: every woman with endometrial cancer should have systematic clinical screening for Lynch syndrome (personal and family history) and/or molecular screening, molecular being preferred where resources allow.
 
 > Current practice (not the book): International Federation of Gynecology and Obstetrics (FIGO) 2023 staging adds molecular classification and mismatch-repair testing. Sentinel node mapping replaces lymphadenectomy, which does not improve outcomes.
 
@@ -395,7 +405,7 @@ Most epithelial ovarian malignancies appear to arise in the fallopian tube or en
 
 ACOG recommends incidental bilateral salpingectomy when feasible. Older women already routinely undergo bilateral salpingo-oophorectomy during abdominal hysterectomy.
 
-Most women with ovarian cancer warrant surgery, even at advanced age, for staging and optimal debulking. **Initial surgery by a gynecologic oncologist improves survival compared with partial surgery by a general gynecologist requiring reoperation.**
+Most women with ovarian cancer warrant surgery, even at advanced age, for staging and optimal debulking. **Outcomes are better on average when a gynecologic oncologist performs the initial surgery; a first partial operation followed by a second to finish staging is associated with worse outcomes.**
 
 > Current practice (not the book): Germline *BRCA1/2* testing is recommended for all epithelial ovarian cancers. Maintenance oral poly-ADP ribose polymerase (PARP) inhibitors (niraparib, olaparib, rucaparib) after platinum chemotherapy improve survival.
 
@@ -436,7 +446,7 @@ Decisions about systemic HT and low-dose local vaginal estrogen are separate. Ri
 
 ### Stopping hormone therapy and nonhormonal options
 
-Four randomized trials totaling fewer than **300 women** compared abrupt cessation with gradual tapering. Tapering regimens lasted 2 weeks, 4 weeks, 4 months, or 6 months. Overall discontinuation rates were similar, though abrupt stopping caused worse symptoms. Roughly half tolerate sudden cessation with clinical support for up to 3 years.
+Four randomized trials totaling fewer than **300 women** compared abrupt cessation with gradual tapering. Tapering regimens lasted 2 weeks, 4 weeks, 4 months, or 6 months. Overall discontinuation rates were similar, though abrupt stopping caused worse symptoms. Roughly half tolerate sudden cessation, doing better with ongoing clinical support for up to 3 years.
 
 Unless urgent cessation is needed, taper systemic HT gradually. Lower the dose every few months and eventually drop one weekly dose per month.
 
@@ -492,6 +502,11 @@ Several mechanical and tissue factors weaken pelvic support. Major risk factors 
 | Apical or procidentia | Uterus or post-hysterectomy vaginal cuff | Follows cardinal or uterosacral ligament loss; complete eversion can kink ureters |
 | Rectal prolapse | Rectum through anal sphincter | Causes pain, bleeding, incontinence, or constipation; check reducibility to prevent necrosis and refer to surgery |
 
+**How to read the prolapse types**
+
+- **Name it by the part that bulges:** anterior wall = cystocele (bladder); posterior wall = rectocele (rectum); apex = enterocele (small bowel), uterine prolapse or vault prolapse; rectal prolapse comes through the anus, not the vagina.
+- **Traps:** enterocele is the only true hernia; hydronephrosis is rare and comes from ureteral kinking in complete prolapse.
+
 When hydronephrosis is suspected in complete prolapse, check blood urea nitrogen, serum creatinine, and renal ultrasound. Severe apical or anterior prolapse can kink the ureters and threaten renal function.
 
 ### Examination and grading
@@ -500,11 +515,18 @@ When hydronephrosis is suspected in complete prolapse, check blood urea nitrogen
 
 Have the woman cough, perform a Valsalva maneuver, and stand if possible. Record the leading edge relative to the hymen and check for mucosal ulcers. Also obtain postvoid residual volume and urinalysis.
 
-The Baden-Walker system grades prolapse relative to the vaginal midpoint and introitus. The Pelvic Organ Prolapse Quantification (POP-Q) system measures nine landmarks against the hymenal ring (<a href="?chapter=36#book-figure-36-7">Figure 36-7</a>). Documenting specific compartments makes follow-up and surgical referral far more accurate:
+The Baden-Walker system grades prolapse relative to the vaginal midpoint and introitus. The Pelvic Organ Prolapse Quantification (POP-Q) system measures nine landmarks against the hymenal ring (<a href="?chapter=36#book-figure-36-7">Figure 36-7</a>). Documenting each compartment helps surgical planning and following progress over time:
 
 - Anterior wall (Aa, Ba) and posterior wall (Ap, Bp)
 - Cervix or cuff (C) and posterior fornix (D)
 - Genital hiatus (gh), perineal body (pb), and total vaginal length (tvl)
+
+**How to read prolapse grading**
+
+- **Reference line:** the hymenal ring marks the introitus; record the leading edge at rest and with cough, Valsalva, or standing.
+- **Baden-Walker:** asks whether the prolapse passes the vaginal midpoint, then the introitus; beyond the introitus it is more likely to cause symptoms and responds less to pelvic floor exercises.
+- **POP-Q grid:** a three-by-three record of the anterior wall (Aa, Ba) and cervix or cuff (C); genital hiatus, perineal body, and total vaginal length; posterior wall (Ap, Bp) and posterior fornix (D). A wide hiatus and a short vagina predict pessary failure.
+- **Stages:** the chapter uses stage II–III (ring pessary) and stage IV (Gellhorn) without defining the numbered stages.
 
 ### Observation, referral, and local care
 
@@ -524,7 +546,7 @@ Pessaries require regular monitoring for local and urinary side effects. Watch c
 - Rare fistula formation
 - Unmasked stress urinary incontinence once prolapse is reduced
 
-**Women unable to remove and clean a pessary need close follow-up within 1 to 3 months.** This is especially important with mobility or cognitive impairment. Add vaginal estrogen cream to protect the mucosa.
+**Women who cannot remove and clean a pessary themselves, often less mobile or cognitively impaired, may need very close follow-up within 1 to 3 months.** Tailor follow-up to tissue health, pessary type, and living situation. Add vaginal estrogen cream to protect the mucosa.
 
 > Current practice (not the book): Remove pessaries at least every 6 months to prevent complications. Women unable to manage self-care due to physical or cognitive impairment need clinic follow-up every 6 months.
 
@@ -537,7 +559,7 @@ Surgery is tailored to the prolapsing compartment and sexual goals. Reconstructi
 - Uterosacral or sacrospinous ligament fixation
 - Sacrocolpopexy, which carries mesh erosion risk
 
-**Colpocleisis** closes the vagina in frail women not desiring intercourse. It offers high satisfaction and low regret.
+**Colpocleisis** closes the vagina in frail women not desiring intercourse. In carefully selected women, satisfaction is high and regret is low.
 
 Treat rectal prolapse surgically by reduction, fixation, or excision. Prescribe bowel regimens to prevent constipation and straining after every POP repair. Counsel patients that reducing prolapse can unmask stress urinary incontinence.
 
@@ -565,16 +587,16 @@ Treat rectal prolapse surgically by reduction, fixation, or excision. Prescribe 
 | 7.5 mcg/day | Estradiol 2-mg vaginal ring release for 90 days | — |
 | <20 pg/mL | Serum estradiol ceiling on low-dose vaginal therapy (≈ 73 pmol/L, calculated) | — |
 | Age ≥65 | Stop cervical screening only if low-risk with 3 consecutive negative Pap or 2 negative cotests/10 yr (latest ≤5 yr) | — |
-| ≥25 years | Continue cervical screening after CIN 2+ (annual indefinitely if HIV) | — |
+| ≥25 years | Continue cervical screening after cervical intraepithelial neoplasia (CIN) 2+ (annual indefinitely if HIV) | — |
 | ≤4 mm | Endometrial stripe cutoff for ultrasound alone (one low-risk bleed) | — |
 | <4 cm³ | Average postmenopausal ovarian volume | — |
-| 3–6 months | Usual repeat TVUS and CA-125 for asymptomatic simple cyst <10 cm with normal CA-125 | — |
+| 3–6 months | Usual repeat transvaginal ultrasound and CA-125 for asymptomatic simple cyst <10 cm with normal CA-125 | — |
 | ≥10 cm | Ovarian cyst urgent referral threshold (or complex/high CA-125) | — |
 | 12 months | Amenorrhea defining menopause (postmenopausal estradiol usually <20 pg/mL, FSH most often >70 mU/mL) | — |
-| ≥60 yr / >10 yr | Threshold for starting systemic HT with higher absolute risk (current practice; Hazzard: >65 yr contraindicated) | — |
+| ≥60 yr / >10 yr | Starting systemic hormone therapy at or after these carries higher absolute risk (current practice; Hazzard: starting after 65 contraindicated) | — |
 | ~6%–9% | Malignancy risk in urethral diverticulum | — |
 | 1–3 months | Close pessary follow-up that less mobile or cognitively impaired patients may need | — |
-| 6 months | Maximum interval between pessary removal and inspection | — |
+| 6 months | Maximum interval between pessary removal and inspection (current practice, not the book) | — |
 
 <p class="section-sources">Sources: <a href="?chapter=36#p527">Hazzard pp. 527–545</a></p>
 
@@ -659,7 +681,7 @@ No past-exam questions are currently linked to this chapter.
 
 <details class="study-self-check" data-check-key="36s:12"><summary>What distinction does the book make about systemic hormone use after 65?</summary>
 
-<strong>New starts are contraindicated, while earlier therapy may continue individually</strong>; starting after 60 or over 10 years postmenopause worsens benefit-risk, requiring periodic reassessment. (p. 540)
+<strong>New starts are contraindicated, while earlier therapy may continue individually</strong> at the lowest effective dose, never for disease prevention; current practice instead individualizes starts after 60 or over 10 years past menopause. (p. 540)
 
 </details>
 
@@ -677,7 +699,7 @@ No past-exam questions are currently linked to this chapter.
 
 <details class="study-self-check" data-check-key="36s:15"><summary>Who may need closer follow-up after pessary fitting?</summary>
 
-<strong>Those with limited mobility, impaired cognition, or poor self-care</strong> (higher complication risk); reassess in 1–3 months and remove at least every 6 months. (p. 545)
+<strong>Those with limited mobility, impaired cognition, or poor self-care</strong> (higher complication risk); may need review within 1–3 months (current practice: remove at least every 6 months). (p. 545)
 
 </details>
 
@@ -737,7 +759,7 @@ No past-exam questions are currently linked to this chapter.
 
 <details class="study-self-check" data-check-key="36s:25"><summary>Which nonhormonal drugs treat vasomotor symptoms?</summary>
 
-<strong>Paroxetine mesylate, fezolinetant, gabapentin, and clonidine</strong>; paroxetine and fezolinetant are approved, clonidine evidence is inconsistent, and side effects limit older-adult use. (p. 540)
+<strong>The book names paroxetine, clonidine, and gabapentin</strong>, each with significant side effects in older adults; current practice adds fezolinetant and finds clonidine evidence inconsistent. (p. 540)
 
 </details>
 
