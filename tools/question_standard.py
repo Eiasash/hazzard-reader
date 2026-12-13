@@ -44,8 +44,7 @@ def no_us(text: str) -> bool:
     return not US.search(text)
 
 
-# In source citations a numbered page may be shared by the whole explanation.
-# Never treat a number in a dose, age, journal year or study title as a page.
+# Page numbers belong only on the final reference, never in the teaching text.
 LETTERS = ("ABCDEFGHIJ", "אבגדהוזחטי")
 REFERENCE_LABELS = ("Reference", "אסמכתא")
 HEBREW = re.compile(r"[א-ת]")
@@ -57,6 +56,7 @@ CURRENT = ("Current practice", "נוהג עדכני", "פרקטיקה עדכני
 LOCATOR = re.compile(
     r"(?<!\w)(?:pp?\.|pages?|§{1,2}|sections?|articles?|recommendations?|tables?|figures?|"
     r"עמ[׳'״.]?|עמודים|סעיפים?|סעיף|תקנה|טבלה)\s*[A-Z]?\d+(?:[.:-]\d+)*(?:[–-]\d+)?", re.I)
+PAGE = re.compile(r"(?<!\w)(?:pp?\.|pages?\b|עמודים|עמוד|עמ[׳'״.]?)\s*[A-Z]?\d+", re.I)
 SOURCE_IN_STEM = re.compile(
     r"\b(?:Hazzard|Harrison|Ham['’]s|Kaplan|USMLE|the book|(?:the|this) chapter|according to|Beers|"
     r"(?:table|figure|chapter|ch\.)\s*\d+)\b|לפי הספר|לפי הפרק|על פי הספר|הריסון|האזרד", re.I)
@@ -65,8 +65,8 @@ SOURCE_TALK = re.compile(
     r"according to (?:the )?(?:book|chapter|text|source|key)|full text unavailable|exam (?:also )?accepts)\b"
     r"|לפי הספר|המפתח הרשמי|לפי המפתח", re.I)
 LETTER_TALK = re.compile(
-    r"\b(?i:option|answer|choice|response)s?\s+(?:(?i:is|are)\s+)?[A-J]\b"
-    r"|(?<![\w)])\([A-Jא-י]\)(?!\w)|(?:אפשרות|תשובה|חלופה)\s+[א-י]\b")
+    r"\b(?i:options?|answers?|choices?|responses?)\s+(?:(?i:is|are)\s+)?[A-Jא-י]\b"
+    r"|(?<![\w)])\([A-Jא-י]\)(?!\w)|(?:אפשרות|תשובה|חלופה)\s+(?:הנכונה\s+)?(?:היא\s+)?[א-יA-J]\b")
 SYMBOL = re.compile(r"[<>≤≥~≈×±]|(?<![A-Za-z])\d+(?:\.\d+)?\s?[xX]\b|\bvs\.?(?=\s)")
 US_UNITS = re.compile(
     r"(?:\d\s*(?:°\s*F\b|fahrenheit|lbs?\.?\b|pounds?\b|oz\b|ounces?\b|inches\b|"
@@ -212,6 +212,10 @@ ABSOLUTE = re.compile(
     r"\b(?:always|never|only|all|none|must|exclusively|regardless|impossible|every patient)\b"
     r"|(?:^|\s)(?:תמיד|לעולם|אף פעם|בשום|אסור בכל|בכל מקרה|לחלוטין|אך ורק)\b", re.I)
 HEDGE = re.compile(r"\b(?:may|can|usually|often|generally|some|might|typically)\b|בדרך כלל|לרוב|עשוי|ייתכן|לפעמים|עלול", re.I)
+SELF_REASON = re.compile(
+    r",\s*(?:as\s+(?!(?:far|soon|needed|required|appropriate|tolerated|well|long|part)\b)"
+    r"|since\s+(?!\d)|for\s+this\s+reason\b)|\bbecause\b|"
+    r"(?:^|\s)(?:כי|שכן|משום|מפני|כיוון|מכיוון|מאחר)\s", re.I)
 GIVEAWAY = re.compile(
     r"before (?:evaluating|investigating|medical|clinical|assessing|precipitant)|"
     r"prioritize (?:sedation|mood treatment) before|defer .{0,80} evaluation until|"
@@ -263,8 +267,6 @@ def choice_rules(q):
         faults.add("choices.longest-key")
     if numbers[key] > max(numbers[i] for i in others):
         faults.add("choices.numeric-key")
-    if any(ABSOLUTE.search(t) for t in opts):
-        faults.add("choices.absolute")
     if HEDGE.search(opts[key]) and not any(HEDGE.search(opts[i]) for i in others):
         faults.add("choices.hedge")
     if any(GIVEAWAY.search(t) for t in opts):
@@ -356,23 +358,6 @@ def names_distractor(q, trap):
     return max(overlap[i] for i in wrong) > max(overlap[i] for i in q["accepted"])
 
 
-def shared_locator(reference):
-    """One source and one page can also name a table, figure or subsection on that page."""
-    if re.search(r";\s*(?!pp?\.\s|§|עמ[׳'״.]?|tables?|figures?|sections?)\D", reference, re.I):
-        return False
-    matches = list(LOCATOR.finditer(reference))
-    pages = [m for m in matches if re.match(r"(?:pp?\.|pages?|עמ)", m.group(), re.I)]
-    if len(pages) > 1 or not pages and len(matches) != 1:
-        return False
-    single = (pages or matches)[0]
-    # A table number like 58-2 identifies one table. A page range or list
-    # like pp. 22, 48 still requires a pointer next to each deciding fact.
-    if not re.match(r"(?:tables?|figures?|טבלה)", single.group(), re.I):
-        if re.search(r"\d[-–]\d", single.group()):
-            return False
-    return not re.match(r"\s*[,;]\s*\d", reference[single.end():])
-
-
 def explanation_rules(q, reference=None):
     """Run every teaching test for every live item, official papers included."""
     bad = set()
@@ -453,8 +438,6 @@ def explanation_rules(q, reference=None):
         bad.add("blocks")
     if "blocks" in bad or any(not teaches(r) for r in reasons):
         bad.add("teaching")
-    if "blocks" in bad or not shared_locator(ref) and any(not LOCATOR.search(r) for r in reasons):
-        bad.add("block-locator")
     for reason in reasons:
         if not re.match(r"""^[^\w]*[A-Zא-ת0-9]""", reason):
             bad.add("capital")
@@ -476,9 +459,10 @@ def explanation_rules(q, reference=None):
             bad.add("trap-spacing")
     for i in notes:
         note = lines[i].partition(":")[2].strip()
-        if not note or not lines[i].startswith(KEY_NOTE[he]) or not LOCATOR.search(note):
+        if not note or not lines[i].startswith(KEY_NOTE[he]):
             bad.add("key-note")
-        if q["kind"] == "practice" and not he and "Hazzard" not in note:
+        if q["kind"] == "practice" and not he and (
+                "Hazzard" not in note or not re.search(r"Hazzard[^;]*?(?:pp?\.|pages?)\s*\d", ref, re.I)):
             bad.add("key-note")
     for i in updates:
         if not re.search(r"\b(?:19|20)\d{2}\b", lines[i]):
@@ -486,6 +470,8 @@ def explanation_rules(q, reference=None):
 
     prose = "\n".join(body)
     all_text = "\n".join(authored)
+    if PAGE.search("\n".join(line for line in authored if not REFERENCE.match(line))):
+        bad.add("body-page")
     if (language(prose) == "he") != he:
         bad.add("language-yearbook" if q.get("sourceType") == "Yearbook" else "language-he" if he else "language-en")
     if SOURCE_TALK.search(prose):
@@ -509,6 +495,14 @@ def item_rules(q, reference=None):
     rules = explanation_rules(q, reference)
     if q["kind"] == "practice":
         material = "\n".join([q["q"], *q["o"]])
+        key = q["o"][q["c"]]
+        others = [option for i, option in enumerate(q["o"]) if i != q["c"]]
+        if SELF_REASON.search(key) and not any(SELF_REASON.search(t) for t in others):
+            rules.add("choices.key-reason")
+        if ABSOLUTE.search(key):
+            rules.add("choices.absolute")
+        elif any(ABSOLUTE.search(t) for t in others):
+            rules.add("choices.distractor-absolute")
         if not all(o.strip() for o in q["o"]):
             rules.add("choices.empty")
         if SOURCE_IN_STEM.search(material):

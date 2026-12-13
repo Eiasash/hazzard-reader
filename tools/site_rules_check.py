@@ -293,7 +293,95 @@ def _views(page, size):
     return faults
 
 
-def _browser(root):
+
+# Exercise the two actual render paths: answer buttons and explanation headings.
+# Compare their DOM text literally, including invisible bidi marks. A pending
+# source header can still be rendered correctly, so no ID is skipped here.
+_HEADING_BATCH = r"""(questions, start) => {
+  const m = HazzardMCQ, host = document.createElement('div'), failures = [];
+  let count = 0, shuffled = 0;
+  for (const q of questions.slice(start, start + 120)) {
+    const order = m.optionOrder(q);
+    if (order.some((index, n) => index !== n)) shuffled++;
+    host.innerHTML = m.optionRowsHTML({q, order}) + m.explanationSection(q, order);
+    const section = host.querySelector('.mcq-explanation');
+    m.finishExplanation(section, q, order);
+    const buttons = host.querySelectorAll('.mcq-option[data-option]');
+    const blocks = section.querySelectorAll('.mcq-option-explanation');
+    if (buttons.length !== q.o.length || blocks.length !== q.o.length ||
+        order.length !== q.o.length || new Set(order).size !== q.o.length) {
+      failures.push(q.id + ' option coverage');
+      continue;
+    }
+    for (const [position, index] of order.entries()) {
+      const button = buttons[position], block = blocks[position];
+      const heading = block.querySelector('.mcq-option-lead:not(.answer-option-original),.answer-option-alias');
+      const icon = heading?.querySelector('.mcq-explanation-icon');
+      const letter = icon?.nextElementSibling, name = letter?.nextElementSibling;
+      const label = button.querySelector('.mcq-letter')?.textContent;
+      // The Markdown wrapper leaves a newline outside a lone paragraph.
+      // Read the paragraph itself without stripping any marks or punctuation.
+      const choice = button.querySelector('.mcq-mixed');
+      const expected = (choice?.querySelector(':scope > p:only-child') || choice)?.textContent;
+      const reason = block.querySelector('.mcq-option-rationale');
+      const issue = button.dataset.option !== String(index) || block.dataset.optionIndex !== String(index) ? 'order' :
+          !name || !expected || name.textContent !== expected ? 'choice text' :
+          !label || letter.textContent !== label + '.' || label !== m.questionScript(q).letters[position] ? 'letter' :
+          icon.textContent !== (q.accepted.includes(index) ? '\u2713' : '\u2717') ? 'mark' :
+          heading.dir !== 'auto' ? 'direction' :
+          !reason?.textContent.trim() ? 'missing rationale' : '';
+      if (issue) failures.push(q.id + ' option ' + (position + 1) + ' ' + issue);
+      count++;
+    }
+  }
+  return {count, shuffled, failures};
+}"""
+
+
+def _headings(page, root):
+    page.goto(page.url.split("?", 1)[0] + "?chapter=bank&browse=1&kind=past")
+    page.locator("#mcqViewport .directory-question").first.wait_for()
+    bank = json.loads((root / "data/mcq/all.json").read_text(encoding="utf-8"))
+    expected = {q["id"]: len(q["o"]) for q in bank if
+                not q.get("retired") and q.get("optionRationales") and q.get("explanationParts")}
+    questions = page.evaluate_handle("""async () => (await HazzardQuestionData.full())
+        .filter(q => !q.retired && q.optionRationales?.length && q.explanationParts?.length)""")
+    served = questions.evaluate("qs => qs.map(q => [q.id, q.o.length])")
+    if not expected or len(served) != len(expected) or dict(served) != expected:
+        return ["HEADINGS structured served IDs or option counts differ from the canonical bank"]
+    count = shuffled = 0
+    failures = []
+    for start in range(0, len(served), 120):
+        result = questions.evaluate(_HEADING_BATCH, start)
+        failures.extend("HEADINGS " + f for f in result["failures"])
+        count += result["count"]
+        shuffled += result["shuffled"]
+    if count != sum(expected.values()) or not shuffled:
+        failures.append("HEADINGS incomplete option coverage or no shuffled questions")
+    print(f"Rendered {count} headings on {len(served)} served items, {shuffled} shuffled, {len(failures)} findings",
+          flush=True)
+    return failures
+
+
+def rendered_headings_required(root, base_ref):
+    """A new rule, bank or renderer must show that every structured item still renders."""
+    if not base_ref:
+        return False
+    files = ["data/mcq/all.json", "tools/question_standard.py", "tools/site_rules_check.py",
+             "tools/site_rules_fixture.js", "js/question-explanation.js", "js/mcq.js",
+             "js/mcq-view.js", "js/chapter-content.js", "js/reader-markdown.js",
+             "js/exam-simulation.js", "js/question-data.js", "tools/generate_question_data.py"]
+    diff = subprocess.run(["git", "diff", "--no-ext-diff", "--name-only", base_ref, "--", *files],
+                          cwd=root, check=True, capture_output=True, encoding="utf-8")
+    return bool(diff.stdout.strip())
+
+
+def check_rendered_headings(root=ROOT):
+    """Run just the rendered-bank check for external vetting."""
+    return _browser(Path(root).resolve(), headings=True, headings_only=True)
+
+
+def _browser(root, *, headings=False, headings_only=False):
     from playwright.sync_api import sync_playwright
 
     faults = []
@@ -304,7 +392,10 @@ def _browser(root):
         Thread(target=server.serve_forever, daemon=True).start()
         try:
             browser = pw.chromium.launch(channel="chrome", headless=True)
-            for case in ("counts", "small", "medium"):
+            cases = [] if headings_only else ["counts", "small", "medium"]
+            if headings:
+                cases.append("headings")
+            for case in cases:
                 page = browser.new_page(viewport={"width": 360, "height": 700}, device_scale_factor=3,
                                         is_mobile=True, has_touch=True, color_scheme="light", service_workers="block")
                 page.set_default_timeout(10000)
@@ -312,7 +403,9 @@ def _browser(root):
                 try:
                     page.goto(f"http://127.0.0.1:{server.server_port}/?stats=1")
                     page.locator("#stats-overview").wait_for()
-                    if case == "counts":
+                    if case == "headings":
+                        faults.extend(_headings(page, root))
+                    elif case == "counts":
                         faults.extend(page.evaluate(fixture))
                     else:
                         faults.extend(_views(page, case))
@@ -326,7 +419,7 @@ def _browser(root):
     return faults
 
 
-def check(root=ROOT, *, browser=True, base_ref=None):
+def check(root=ROOT, *, browser=True, base_ref=None, rendered_headings=None):
     """Return all findings. Missing files, invalid input and unavailable checks fail closed."""
     root = Path(root).resolve()
     faults = []
@@ -334,7 +427,8 @@ def check(root=ROOT, *, browser=True, base_ref=None):
         faults.extend(_code(root, base_ref))
         faults.extend(_teaching(root))
         if browser:
-            faults.extend(_browser(root))
+            required = rendered_headings_required(root, base_ref)
+            faults.extend(_browser(root, headings=required or bool(rendered_headings)))
     except Exception as exc:
         faults.append(f"Could not finish site rules ({type(exc).__name__}) {exc}")
     return faults
@@ -345,8 +439,12 @@ def main():
     parser.add_argument("--root", type=Path, default=ROOT)
     parser.add_argument("--base-ref", help="also check added owner signatures against this Git ref")
     parser.add_argument("--source-only", action="store_true", help="build stage only, skips Chrome and counting fixtures")
+    parser.add_argument("--rendered-headings", action="store_true", help="force full structured-bank heading checks")
     args = parser.parse_args()
-    faults = check(args.root, browser=not args.source_only, base_ref=args.base_ref)
+    if args.source_only and args.rendered_headings:
+        parser.error("--rendered-headings requires Chrome")
+    faults = check(args.root, browser=not args.source_only, base_ref=args.base_ref,
+                   rendered_headings=args.rendered_headings)
     for line in faults:
         print(line)
     scope = "source" if args.source_only else "source, counts and Chrome"
