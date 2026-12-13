@@ -103,7 +103,7 @@ body:has(#mcqViewport.asked-practice:not([hidden])) #chapterHeader .chapter-head
 #readerSectionOutline .reader-section-link bdi {flex:1 1 auto;min-width:0}
 #readerSectionOutline button.is-active {background:var(--accent-soft);color:var(--accent)}
 .panel-resizer {position:absolute;right:0;top:0;bottom:0;width:8px;cursor:col-resize;touch-action:none}
-#readerSectionOutline .panel-resizer {left:0;right:auto}
+#chapterCompanion .panel-resizer {left:0;right:auto}
 .panel-resizer:is(:focus-visible,:hover) {background:var(--accent-soft)}
 body #panel[open][data-primary=true] .settings-controls {
   display:grid;grid-template-columns:max-content minmax(0,1fr);gap:8px 12px;align-items:center;margin:0;

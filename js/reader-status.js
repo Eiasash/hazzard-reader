@@ -158,8 +158,6 @@
         const name=again.querySelector('span');
         if(name.textContent!==label)name.textContent=label;
         setFlag(again, 'disabled', downloadSize===null);
-        const description=downloadSize===null?label:'Download the offline copy again'+downloadSize;
-        if(again.getAttribute('aria-label')!==description)again.setAttribute('aria-label',description);
         setFlag(again, 'hidden', action!=='Download again');
         setFlag(download, 'hidden', action!=='Download'&&action!=='Retry');
         if(!download.hidden&&download.dataset.label!==action){
