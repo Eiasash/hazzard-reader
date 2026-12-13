@@ -15960,20 +15960,20 @@
     "id": "mcq-07fe2e1a5ab3a4dfc9a75e19",
     "sourceIndex": 204,
     "kind": "practice",
-    "q": "A 79-year-old woman started sertraline 4 months ago for depression with poor appetite. Her mood and sleep have improved, but her weight has fallen from 60 to 56 kg over the same period, and her daughter says she leaves most of her meals. Which next step fits best?",
+    "q": "A 79-year-old woman started sertraline 4 months ago for depression with poor appetite. Her mood and sleep have improved, but her weight has fallen from 60 to 56 kg, and her daughter says she now leaves the meat and bread and eats only soup. On examination her upper dental plate is loose and rubs a sore on her gum. Which next step fits best?",
     "o": [
-      "Lower the sertraline dose and reweigh in a month",
-      "Switch to mirtazapine to promote weight gain",
-      "Confirm the loss and work up its causes",
-      "Reassure her and reweigh in 6 months"
+      "Lower the sertraline dose, then reweigh in a month",
+      "Switch to mirtazapine, then reweigh in a month",
+      "Refer for denture repair, then reweigh in a month",
+      "Reassure her, then reweigh in 6 months"
     ],
     "c": 2,
     "accepted": [
       2
     ],
     "t": "Hazzard",
-    "explanation": "**A fall from 60 to 56 kg, about 7% in 4 months, is a potentially serious loss that calls for confirming it and working through intake and its causes, not adjusting one drug blindly.**\n\n**A. Lower the sertraline dose and reweigh in a month.** Drugs are one branch of the anorexia work-up, and lowering one empirically skips the evaluation of intake and the other causes.\n**B. Switch to mirtazapine to promote weight gain.** Mirtazapine causes more weight gain than selective serotonin reuptake inhibitors, but it has no clear advantage over other antidepressants when weight loss is prominent, and switching skips the search for a cause.\n**C. Confirm the loss and work up its causes.** The algorithm confirms the weight loss, asks whether caloric intake is adequate and then works through access, oral and swallowing problems, depression, drugs and disease.\n**D. Reassure her and reweigh in 6 months.** Weight loss of 5% or more over 6 to 12 months is linked to higher morbidity and mortality and is the degree of loss that should prompt investigation.\n\nTrap: Lowering the sertraline dose tempts because antidepressants can blunt appetite, but her mood has improved and the loss needs a full evaluation of intake and causes.\n\nReference · Hazzard 8e, pp. 424–425, 427, 429, Figure 30-8.",
-    "ref": "Hazzard 8e, pp. 424–425, 427, 429, Figure 30-8",
+    "explanation": "**Weight loss in an older adult calls for a search for its cause, and a loose denture rubbing a sore explains why she avoids foods that need chewing; poor dentition is a recognized cause of inadequate intake.** A fall from 60 to 56 kg is about 7% in 4 months.\n\n**A. Lower the sertraline dose, then reweigh in a month.** Her mood has improved on sertraline, which is first-line and may improve appetite by lifting depression, and her choice of soft food points to her mouth rather than the drug.\n**B. Switch to mirtazapine, then reweigh in a month.** Mirtazapine has no clear advantage over other antidepressants when weight loss is prominent, and switching an antidepressant that has worked leaves her painful denture untreated.\n**C. Refer for denture repair, then reweigh in a month.** Poor dentition and oral health are physiologic causes of inadequate nutrition, which is why a careful oral examination is part of the assessment, and a well-fitting denture lets her chew again.\n**D. Reassure her, then reweigh in 6 months.** Weight loss of 5% or more over 6 to 12 months is linked to higher morbidity and mortality, and she has lost about 7% in 4 months.\n\nTrap: Lowering the sertraline dose tempts because antidepressants can blunt appetite, but her mood has improved and her soft-food choice points to the loose denture.\n\nReference · Hazzard 8e, pp. 409, 422, 424, 429, Table 30-1.",
+    "ref": "Hazzard 8e, pp. 409, 422, 424, 429, Table 30-1",
     "images": [],
     "topic": 7,
     "law": false,
@@ -15987,43 +15987,43 @@
       "release": "v733",
       "route": "fix78-harden",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 30",
-      "locator": "pp. 424–425, 427, 429, Figure 30-8",
+      "locator": "pp. 409, 422, 424, 429, Table 30-1",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-13T23:56:58+02:00"
+      "changedAt": "2026-12-14T00:25:00+02:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Lower the sertraline dose and reweigh in a month.** Drugs are one branch of the anorexia work-up, and lowering one empirically skips the evaluation of intake and the other causes."
+          "body": ". Lower the sertraline dose, then reweigh in a month.** Her mood has improved on sertraline, which is first-line and may improve appetite by lifting depression, and her choice of soft food points to her mouth rather than the drug."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Switch to mirtazapine to promote weight gain.** Mirtazapine causes more weight gain than selective serotonin reuptake inhibitors, but it has no clear advantage over other antidepressants when weight loss is prominent, and switching skips the search for a cause."
+          "body": ". Switch to mirtazapine, then reweigh in a month.** Mirtazapine has no clear advantage over other antidepressants when weight loss is prominent, and switching an antidepressant that has worked leaves her painful denture untreated."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Confirm the loss and work up its causes.** The algorithm confirms the weight loss, asks whether caloric intake is adequate and then works through access, oral and swallowing problems, depression, drugs and disease."
+          "body": ". Refer for denture repair, then reweigh in a month.** Poor dentition and oral health are physiologic causes of inadequate nutrition, which is why a careful oral examination is part of the assessment, and a well-fitting denture lets her chew again."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Reassure her and reweigh in 6 months.** Weight loss of 5% or more over 6 to 12 months is linked to higher morbidity and mortality and is the degree of loss that should prompt investigation."
+          "body": ". Reassure her, then reweigh in 6 months.** Weight loss of 5% or more over 6 to 12 months is linked to higher morbidity and mortality, and she has lost about 7% in 4 months."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**A fall from 60 to 56 kg, about 7% in 4 months, is a potentially serious loss that calls for confirming it and working through intake and its causes, not adjusting one drug blindly.**\n"
+        "text": "**Weight loss in an older adult calls for a search for its cause, and a loose denture rubbing a sore explains why she avoids foods that need chewing; poor dentition is a recognized cause of inadequate intake.** A fall from 60 to 56 kg is about 7% in 4 months.\n"
       },
       {
         "options": [
@@ -16046,7 +16046,7 @@
         ]
       },
       {
-        "text": "\nTrap: Lowering the sertraline dose tempts because antidepressants can blunt appetite, but her mood has improved and the loss needs a full evaluation of intake and causes.\n\nReference · Hazzard 8e, pp. 424–425, 427, 429, Figure 30-8."
+        "text": "\nTrap: Lowering the sertraline dose tempts because antidepressants can blunt appetite, but her mood has improved and her soft-food choice points to the loose denture.\n\nReference · Hazzard 8e, pp. 409, 422, 424, 429, Table 30-1."
       }
     ],
     "content_changed": true
@@ -18276,20 +18276,20 @@
     "id": "mcq-2af37f8ea0870e86fe1d9bb2",
     "sourceIndex": 229,
     "kind": "practice",
-    "q": "An 81-year-old man arrives 90 minutes after sudden numbness and slight clumsiness of his right hand began. He can still write, button his shirt and walk normally, and his National Institutes of Health Stroke Scale (NIHSS) score is 2. Noncontrast head computed tomography is normal and he has had a stable course since arrival. Which acute treatment is recommended?",
+    "q": "An 81-year-old man arrives 90 minutes after sudden numbness and slight clumsiness of his right hand began. He can still write, button his shirt and walk normally, his National Institutes of Health Stroke Scale (NIHSS) score is 2, and his electrocardiogram shows sinus rhythm. Noncontrast head computed tomography is normal and he has had a stable course since arrival. Which acute treatment is recommended?",
     "o": [
-      "Aspirin with clopidogrel for 21 days, without alteplase",
       "Intravenous alteplase now, then aspirin after 24 hours",
       "Aspirin with clopidogrel for 90 days, without alteplase",
-      "Aspirin with ticagrelor for 30 days, without alteplase"
+      "Heparin infusion bridged to warfarin, without alteplase",
+      "Aspirin with clopidogrel for 21 days, without alteplase"
     ],
-    "c": 0,
+    "c": 3,
     "accepted": [
-      0
+      3
     ],
     "t": "Hazzard",
-    "explanation": "**A minor stroke whose deficit does not interfere with daily life is not treated with thrombolysis; dual antiplatelet therapy with aspirin and clopidogrel, started within 24 hours and given for 21 days, is recommended.** Its benefit is greatest in the first 30 days, while bleeding risk builds after the first week.\n\n**A. Aspirin with clopidogrel for 21 days, without alteplase.** After a high-risk transient ischemic attack or minor stroke without thrombolysis, aspirin with clopidogrel begun within 24 hours for 21 days cut recurrent stroke by 32% without a significant rise in bleeding.\n**B. Intravenous alteplase now, then aspirin after 24 hours.** Alteplase showed no benefit over aspirin for deficits that do not interfere with daily life, and thrombolysis is not recommended for such nondisabling strokes.\n**C. Aspirin with clopidogrel for 90 days, without alteplase.** A 90-day course of the same combination raised major hemorrhage, with its benefit concentrated in the first 30 days and bleeding risk building after a week.\n**D. Aspirin with ticagrelor for 30 days, without alteplase.** Aspirin with ticagrelor for 30 days raised major hemorrhage, including fatal and intracranial bleeding.\n\nTrap: Intravenous alteplase now tempts because he arrived well within the treatment window, but his deficit does not interfere with daily life, and thrombolysis showed no benefit over aspirin for nondisabling stroke.\n\nReference · Hazzard 8e, pp. 967–968, 971.",
-    "ref": "Hazzard 8e, pp. 967–968, 971",
+    "explanation": "**A minor stroke whose deficit does not interfere with daily life is not treated with thrombolysis; dual antiplatelet therapy with aspirin and clopidogrel, started within 24 hours and given for 21 days, is recommended.** Its benefit is greatest in the first 30 days, while bleeding risk builds after the first week.\n\n**A. Intravenous alteplase now, then aspirin after 24 hours.** Alteplase showed no benefit over aspirin for deficits that do not interfere with daily life, and thrombolysis is not recommended for such nondisabling strokes.\n**B. Aspirin with clopidogrel for 90 days, without alteplase.** A 90-day course of the same combination raised major hemorrhage, with its benefit concentrated in the first 30 days and bleeding risk building after a week.\n**C. Heparin infusion bridged to warfarin, without alteplase.** Anticoagulation is standard when a cardiac embolic source such as atrial fibrillation is definite, and he is in sinus rhythm; across stroke subtypes warfarin did not lower stroke risk compared with aspirin.\n**D. Aspirin with clopidogrel for 21 days, without alteplase.** After a high-risk transient ischemic attack or minor stroke without thrombolysis, aspirin with clopidogrel begun within 24 hours for 21 days cut recurrent stroke by 32% without a significant rise in bleeding.\n\nTrap: Intravenous alteplase now tempts because he arrived well within the treatment window, but his deficit does not interfere with daily life, and thrombolysis showed no benefit over aspirin for nondisabling stroke.\n\nReference · Hazzard 8e, pp. 961, 967–968, 971, 974, Table 62-1.",
+    "ref": "Hazzard 8e, pp. 961, 967–968, 971, 974, Table 62-1",
     "images": [],
     "topic": 20,
     "law": false,
@@ -18300,37 +18300,37 @@
       "release": "v733",
       "route": "fix78-harden",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 62",
-      "locator": "pp. 967–968, 971",
+      "locator": "pp. 961, 967–968, 971, 974, Table 62-1",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-13T23:56:58+02:00"
+      "changedAt": "2026-12-14T00:25:00+02:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Aspirin with clopidogrel for 21 days, without alteplase.** After a high-risk transient ischemic attack or minor stroke without thrombolysis, aspirin with clopidogrel begun within 24 hours for 21 days cut recurrent stroke by 32% without a significant rise in bleeding."
-        }
-      ],
-      [
-        {
-          "prefix": "**",
-          "sourceLabel": "B",
           "body": ". Intravenous alteplase now, then aspirin after 24 hours.** Alteplase showed no benefit over aspirin for deficits that do not interfere with daily life, and thrombolysis is not recommended for such nondisabling strokes."
         }
       ],
       [
         {
           "prefix": "**",
-          "sourceLabel": "C",
+          "sourceLabel": "B",
           "body": ". Aspirin with clopidogrel for 90 days, without alteplase.** A 90-day course of the same combination raised major hemorrhage, with its benefit concentrated in the first 30 days and bleeding risk building after a week."
         }
       ],
       [
         {
           "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Heparin infusion bridged to warfarin, without alteplase.** Anticoagulation is standard when a cardiac embolic source such as atrial fibrillation is definite, and he is in sinus rhythm; across stroke subtypes warfarin did not lower stroke risk compared with aspirin."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Aspirin with ticagrelor for 30 days, without alteplase.** Aspirin with ticagrelor for 30 days raised major hemorrhage, including fatal and intracranial bleeding."
+          "body": ". Aspirin with clopidogrel for 21 days, without alteplase.** After a high-risk transient ischemic attack or minor stroke without thrombolysis, aspirin with clopidogrel begun within 24 hours for 21 days cut recurrent stroke by 32% without a significant rise in bleeding."
         }
       ]
     ],
@@ -18359,7 +18359,7 @@
         ]
       },
       {
-        "text": "\nTrap: Intravenous alteplase now tempts because he arrived well within the treatment window, but his deficit does not interfere with daily life, and thrombolysis showed no benefit over aspirin for nondisabling stroke.\n\nReference · Hazzard 8e, pp. 967–968, 971."
+        "text": "\nTrap: Intravenous alteplase now tempts because he arrived well within the treatment window, but his deficit does not interfere with daily life, and thrombolysis showed no benefit over aspirin for nondisabling stroke.\n\nReference · Hazzard 8e, pp. 961, 967–968, 971, 974, Table 62-1."
       }
     ],
     "content_changed": true
@@ -30352,7 +30352,7 @@
       2
     ],
     "t": "Hazzard",
-    "explanation": "**Recent hospitalization is the most common risk factor in patients presenting with a first venous thromboembolism, ahead of obesity and inherited thrombophilia.** Incidence reaches about 7 per 1000 persons over age 70, and one or more risk factors are usually identifiable.\n\n**A. Obesity, with a body mass index of 31.** Obesity is among the additional known risk factors, but recent hospitalization is the most common one in a first episode.\n**B. Former smoking, stopped 20 years ago.** Smoking that stopped 20 years ago is not among the usual clinical risk factors for venous thromboembolism, whereas recent hospitalization is the commonest.\n**C. Her recent hospital admission.** Recent hospitalization is the most common risk factor identified in patients presenting with a first venous thromboembolism.\n**D. A sister with deep vein thrombosis.** Inherited thrombophilias are among the less common risk factors, whereas recent hospitalization is the most common.\n\nTrap: A sister with deep vein thrombosis tempts toward an inherited thrombophilia, but inherited thrombophilias are uncommon risk factors; recent hospitalization is the commonest.\n\nReference · Hazzard 8e, p. 1515.",
+    "explanation": "**Recent hospitalization is the most common risk factor in patients presenting with a first venous thromboembolism, ahead of obesity and inherited thrombophilia.** Incidence rises with age, and one or more risk factors are usually identifiable, accumulating with additive risk in older adults.\n\n**A. Obesity, with a body mass index of 31.** Obesity is among the additional known risk factors, but recent hospitalization is the most common one in a first episode.\n**B. Former smoking, stopped 20 years ago.** Smoking that stopped 20 years ago is not among the usual clinical risk factors for venous thromboembolism, whereas recent hospitalization is the commonest.\n**C. Her recent hospital admission.** Recent hospitalization is the most common risk factor identified in patients presenting with a first venous thromboembolism.\n**D. A sister with deep vein thrombosis.** Inherited thrombophilias are among the less common risk factors, whereas recent hospitalization is the most common.\n\nTrap: A sister with deep vein thrombosis tempts toward an inherited thrombophilia, but inherited thrombophilias are uncommon risk factors; recent hospitalization is the commonest.\n\nReference · Hazzard 8e, p. 1515.",
     "ref": "Hazzard 8e, p. 1515",
     "images": [],
     "topic": 39,
@@ -30366,7 +30366,7 @@
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 96",
       "locator": "p. 1515",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-13T23:56:58+02:00"
+      "changedAt": "2026-12-14T00:25:00+02:00"
     },
     "optionRationales": [
       [
@@ -30400,7 +30400,7 @@
     ],
     "explanationParts": [
       {
-        "text": "**Recent hospitalization is the most common risk factor in patients presenting with a first venous thromboembolism, ahead of obesity and inherited thrombophilia.** Incidence reaches about 7 per 1000 persons over age 70, and one or more risk factors are usually identifiable.\n"
+        "text": "**Recent hospitalization is the most common risk factor in patients presenting with a first venous thromboembolism, ahead of obesity and inherited thrombophilia.** Incidence rises with age, and one or more risk factors are usually identifiable, accumulating with additive risk in older adults.\n"
       },
       {
         "options": [
@@ -39317,7 +39317,7 @@
       1
     ],
     "t": "NICE NG31",
-    "explanation": "**Antimuscarinic drugs for noisy respiratory secretions in the dying can take up to 12 hours to work, so the drug is changed or stopped only if distress persists after 12 hours.** Those at the bedside are reassured that the noise is unlikely to cause the dying person discomfort.\n\n**A. Switch now to hyoscine hydrobromide.** Changing the drug is considered only when secretions still cause distress after 12 hours, and hyoscine hydrobromide carries a particular risk of delirium, agitation and excessive sedation.\n**B. Continue it and review at 12 hours.** Glycopyrronium may need up to 12 hours to become effective, so at 3 hours it is continued with checks every 4 to 12 hours, and her son is reassured that the noise is unlikely to be causing her discomfort.\n**C. Start nasal oxygen at 2 L per minute.** Oxygen is offered only to people with known or suspected symptomatic hypoxaemia, and her saturation is 95%.\n**D. Order a chest radiograph for pneumonia.** Investigations unlikely to change care are avoided in the last days of life, and a radiograph would not alter the management of noisy secretions.\n\nTrap: Switching now to hyoscine hydrobromide tempts because the noise persists, but these drugs can take up to 12 hours to work, so judging failure at 3 hours is premature.\n\nReference · NICE NG31, Care of dying adults in the last days of life (2015), recommendations 1.1.2, 1.1.4, 1.5.16 and 1.5.29–1.5.33.",
+    "explanation": "**Antimuscarinic drugs for noisy respiratory secretions in the dying can take up to 12 hours to work, so the drug is changed or stopped only if distress persists after 12 hours.** Those at the bedside are reassured that the noise is unlikely to cause the dying person discomfort.\n\n**A. Switch now to hyoscine hydrobromide.** Changing the drug is considered only when secretions still cause distress after 12 hours, and hyoscine hydrobromide carries a particular risk of delirium, agitation and excessive sedation.\n**B. Continue it and review at 12 hours.** Glycopyrronium may need up to 12 hours to become effective, so at 3 hours it is continued with checks every 4 to 12 hours, and her son is reassured that the noise is unlikely to be causing her discomfort.\n**C. Start nasal oxygen at 2 L per minute.** Oxygen is offered only to people with known or suspected symptomatic hypoxemia, and her saturation is 95%.\n**D. Order a chest radiograph for pneumonia.** Investigations unlikely to change care are avoided in the last days of life, and a radiograph would not alter the management of noisy secretions.\n\nTrap: Switching now to hyoscine hydrobromide tempts because the noise persists, but these drugs can take up to 12 hours to work, so judging failure at 3 hours is premature.\n\nReference · NICE NG31, Care of dying adults in the last days of life (2015), recommendations 1.1.2, 1.1.4, 1.5.16 and 1.5.29–1.5.33.",
     "ref": "NICE NG31, Care of dying adults in the last days of life (2015), recommendations 1.1.2, 1.1.4, 1.5.16 and 1.5.29–1.5.33",
     "images": [],
     "topic": 28,
@@ -39344,7 +39344,7 @@
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Start nasal oxygen at 2 L per minute.** Oxygen is offered only to people with known or suspected symptomatic hypoxaemia, and her saturation is 95%."
+          "body": ". Start nasal oxygen at 2 L per minute.** Oxygen is offered only to people with known or suspected symptomatic hypoxemia, and her saturation is 95%."
         }
       ],
       [
@@ -39390,7 +39390,7 @@
       "source": "NICE NG31, Care of dying adults in the last days of life (2015)",
       "locator": "recommendations 1.1.2, 1.1.4, 1.5.16, 1.5.29–1.5.33",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-13T23:56:58+02:00"
+      "changedAt": "2026-12-14T00:25:00+02:00"
     }
   },
   {
@@ -60534,17 +60534,17 @@
     "kind": "practice",
     "q": "An 81-year-old woman, independent and with few comorbidities, had emergency resection of an obstructing sigmoid colon cancer. The tumor invades through the muscle wall, 0 of 16 lymph nodes contain tumor, and scans show no metastases. What is the most appropriate plan after recovery?",
     "o": [
-      "Adjuvant chemotherapy as for node-positive disease",
-      "Postoperative chemoradiation to lower local recurrence",
-      "Surveillance alone as for uncomplicated disease",
-      "Adjuvant chemotherapy considered as high-risk stage II"
+      "Adjuvant chemotherapy, as for node-positive stage 3 disease",
+      "Postoperative chemoradiation, as for invasive rectal cancer",
+      "Surveillance alone, as for stage II disease without risk features",
+      "Adjuvant chemotherapy, as for high-risk stage II disease"
     ],
     "c": 3,
     "accepted": [
       3
     ],
     "t": "Hazzard",
-    "explanation": "**A node-negative colon cancer that presented with obstruction is high-risk stage II disease, for which adjuvant chemotherapy is often given although benefit in stage II has not been proven prospectively.** Obstruction, perforation and invasion of adjacent organs are the high-risk features, and such cancers are included in many randomized adjuvant trials.\n\n**A. Adjuvant chemotherapy as for node-positive disease.** Node-positive staging requires tumor in regional lymph nodes, so obstruction makes a node-negative cancer high-risk but leaves it in stage II.\n**B. Postoperative chemoradiation to lower local recurrence.** Chemoradiation is used for deeply invasive or node-positive rectal cancer, whereas a sigmoid colon cancer is treated with systemic chemotherapy.\n**C. Surveillance alone as for uncomplicated disease.** Surveillance alone suits stage II disease without high-risk features, because benefit there has not been shown prospectively, and obstruction removes her from that group.\n**D. Adjuvant chemotherapy considered as high-risk stage II.** Presentation with obstruction marks a stage II cancer as high risk for recurrence, and such cancers are often treated by medical oncologists.\n\nTrap: Treating her as node-positive disease tempts because obstruction signals danger, but node-positive staging requires tumor in regional nodes; obstruction makes her high-risk stage II.\n\nReference · Hazzard 8e, pp. 1440–1442.",
+    "explanation": "**A node-negative colon cancer that presented with obstruction is high-risk stage II disease, for which adjuvant chemotherapy is often given although benefit in stage II has not been proven prospectively.** Obstruction, perforation and invasion of adjacent organs are the high-risk features, and such cancers are included in many randomized adjuvant trials.\n\n**A. Adjuvant chemotherapy, as for node-positive stage 3 disease.** Node-positive staging requires tumor in regional lymph nodes, so obstruction makes a node-negative cancer high-risk but leaves it in stage II.\n**B. Postoperative chemoradiation, as for invasive rectal cancer.** Chemoradiation is used for deeply invasive or node-positive rectal cancer, whereas a sigmoid colon cancer is treated with systemic chemotherapy.\n**C. Surveillance alone, as for stage II disease without risk features.** Surveillance alone suits stage II disease without high-risk features, because benefit there has not been shown prospectively, and obstruction removes her from that group.\n**D. Adjuvant chemotherapy, as for high-risk stage II disease.** Presentation with obstruction marks a stage II cancer as high risk for recurrence, and such cancers are often treated by medical oncologists and included in adjuvant trials.\n\nTrap: Treating her as node-positive disease tempts because obstruction signals danger, but node-positive staging requires tumor in regional nodes; obstruction makes her high-risk stage II.\n\nReference · Hazzard 8e, pp. 1440–1442.",
     "ref": "Hazzard 8e, pp. 1440–1442",
     "images": [],
     "topic": 26,
@@ -60558,35 +60558,35 @@
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 92",
       "locator": "pp. 1440–1442",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-13T23:56:58+02:00"
+      "changedAt": "2026-12-14T00:25:00+02:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Adjuvant chemotherapy as for node-positive disease.** Node-positive staging requires tumor in regional lymph nodes, so obstruction makes a node-negative cancer high-risk but leaves it in stage II."
+          "body": ". Adjuvant chemotherapy, as for node-positive stage 3 disease.** Node-positive staging requires tumor in regional lymph nodes, so obstruction makes a node-negative cancer high-risk but leaves it in stage II."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Postoperative chemoradiation to lower local recurrence.** Chemoradiation is used for deeply invasive or node-positive rectal cancer, whereas a sigmoid colon cancer is treated with systemic chemotherapy."
+          "body": ". Postoperative chemoradiation, as for invasive rectal cancer.** Chemoradiation is used for deeply invasive or node-positive rectal cancer, whereas a sigmoid colon cancer is treated with systemic chemotherapy."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Surveillance alone as for uncomplicated disease.** Surveillance alone suits stage II disease without high-risk features, because benefit there has not been shown prospectively, and obstruction removes her from that group."
+          "body": ". Surveillance alone, as for stage II disease without risk features.** Surveillance alone suits stage II disease without high-risk features, because benefit there has not been shown prospectively, and obstruction removes her from that group."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Adjuvant chemotherapy considered as high-risk stage II.** Presentation with obstruction marks a stage II cancer as high risk for recurrence, and such cancers are often treated by medical oncologists."
+          "body": ". Adjuvant chemotherapy, as for high-risk stage II disease.** Presentation with obstruction marks a stage II cancer as high risk for recurrence, and such cancers are often treated by medical oncologists and included in adjuvant trials."
         }
       ]
     ],
@@ -60624,19 +60624,19 @@
     "id": "mcq-a6e42955f20d321f07e130dd",
     "sourceIndex": 802,
     "kind": "practice",
-    "q": "An 83-year-old man who lives independently has a localized rectal cancer, and elective radical resection is planned. He has read that operative mortality at 80 or older was 8% against 4% in younger patients and asks whether his age makes the planned operation too risky. What should he be told?",
+    "q": "An 83-year-old man who lives independently and walks daily has a localized rectal cancer found on colonoscopy for bleeding. His surgeon proposes a planned radical resection, but his family wants to avoid surgery because of his age. Which plan is most appropriate?",
     "o": [
-      "Elective mortality is near 4%, close to younger patients",
-      "Elective mortality is near 8%, double that of younger patients",
-      "Cancer-specific 5-year survival is lower than in younger patients",
-      "Overall 5-year survival equals that of younger patients"
+      "Surgery now, as elective risk matches younger adults",
+      "Resection if obstruction develops, avoiding surgery until then",
+      "Radiation alone, as operative mortality doubles after age 80",
+      "Supportive care, as cancer-specific survival is lower after 80"
     ],
     "c": 0,
     "accepted": [
       0
     ],
     "t": "Hazzard",
-    "explanation": "**In patients 80 or older having rectal resection, the higher overall operative mortality, 8% against 4%, included emergency operations; among elective operations mortality was nearly identical at 3% to 4%.** Five-year cancer-specific survival was comparable, while overall survival was lower in the older group.\n\n**A. Elective mortality is near 4%, close to younger patients.** Among elective operations, operative mortality was nearly identical in older and younger patients, at 3% to 4%.\n**B. Elective mortality is near 8%, double that of younger patients.** The 8% figure was overall operative mortality with emergencies included, and even that difference was not statistically significant.\n**C. Cancer-specific 5-year survival is lower than in younger patients.** Five-year cancer-specific survival was comparable between patients 80 or older and younger patients.\n**D. Overall 5-year survival equals that of younger patients.** Five-year overall survival was greater in younger patients, although cancer-specific survival was comparable.\n\nTrap: Elective mortality near 8% tempts because 8% is the figure he read, but it included emergency operations; elective mortality was nearly identical at 3% to 4%.\n\nReference · Hazzard 8e, p. 1440.",
+    "explanation": "**In patients 80 or older having rectal resection, overall operative mortality of 8% against 4% in younger patients was not statistically significant, and among elective operations mortality was nearly identical at 3% to 4%.** Five-year cancer-specific survival was comparable, while overall survival was lower in the older group.\n\n**A. Surgery now, as elective risk matches younger adults.** Among elective operations, operative mortality was nearly identical in older and younger patients, at 3% to 4%, so a fit 83-year-old should not be denied planned surgery for age.\n**B. Resection if obstruction develops, avoiding surgery until then.** The near-identical 3% to 4% mortality held for elective operations, so waiting for obstruction gives up the setting in which his risk matches that of younger patients.\n**C. Radiation alone, as operative mortality doubles after age 80.** The 8% against 4% difference was overall operative mortality and not statistically significant, and among elective operations the risk was nearly identical to younger patients.\n**D. Supportive care, as cancer-specific survival is lower after 80.** Five-year cancer-specific survival was comparable between patients 80 or older and younger patients, so age alone does not justify forgoing curative treatment.\n\nTrap: Radiation alone because operative mortality doubles after 80 tempts, but the 8% against 4% gap was overall and not significant; elective mortality was nearly identical at 3% to 4%.\n\nReference · Hazzard 8e, p. 1440.",
     "ref": "Hazzard 8e, p. 1440",
     "images": [],
     "topic": 26,
@@ -60650,41 +60650,41 @@
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 92",
       "locator": "p. 1440",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-13T23:56:58+02:00"
+      "changedAt": "2026-12-14T00:25:00+02:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Elective mortality is near 4%, close to younger patients.** Among elective operations, operative mortality was nearly identical in older and younger patients, at 3% to 4%."
+          "body": ". Surgery now, as elective risk matches younger adults.** Among elective operations, operative mortality was nearly identical in older and younger patients, at 3% to 4%, so a fit 83-year-old should not be denied planned surgery for age."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Elective mortality is near 8%, double that of younger patients.** The 8% figure was overall operative mortality with emergencies included, and even that difference was not statistically significant."
+          "body": ". Resection if obstruction develops, avoiding surgery until then.** The near-identical 3% to 4% mortality held for elective operations, so waiting for obstruction gives up the setting in which his risk matches that of younger patients."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Cancer-specific 5-year survival is lower than in younger patients.** Five-year cancer-specific survival was comparable between patients 80 or older and younger patients."
+          "body": ". Radiation alone, as operative mortality doubles after age 80.** The 8% against 4% difference was overall operative mortality and not statistically significant, and among elective operations the risk was nearly identical to younger patients."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Overall 5-year survival equals that of younger patients.** Five-year overall survival was greater in younger patients, although cancer-specific survival was comparable."
+          "body": ". Supportive care, as cancer-specific survival is lower after 80.** Five-year cancer-specific survival was comparable between patients 80 or older and younger patients, so age alone does not justify forgoing curative treatment."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**In patients 80 or older having rectal resection, the higher overall operative mortality, 8% against 4%, included emergency operations; among elective operations mortality was nearly identical at 3% to 4%.** Five-year cancer-specific survival was comparable, while overall survival was lower in the older group.\n"
+        "text": "**In patients 80 or older having rectal resection, overall operative mortality of 8% against 4% in younger patients was not statistically significant, and among elective operations mortality was nearly identical at 3% to 4%.** Five-year cancer-specific survival was comparable, while overall survival was lower in the older group.\n"
       },
       {
         "options": [
@@ -60707,7 +60707,7 @@
         ]
       },
       {
-        "text": "\nTrap: Elective mortality near 8% tempts because 8% is the figure he read, but it included emergency operations; elective mortality was nearly identical at 3% to 4%.\n\nReference · Hazzard 8e, p. 1440."
+        "text": "\nTrap: Radiation alone because operative mortality doubles after 80 tempts, but the 8% against 4% gap was overall and not significant; elective mortality was nearly identical at 3% to 4%.\n\nReference · Hazzard 8e, p. 1440."
       }
     ],
     "content_changed": true
@@ -60912,7 +60912,7 @@
       3
     ],
     "t": "Hazzard",
-    "explanation": "**Screening prevents colorectal cancer by removing adenomas before they become malignant over 5 to 10 years, so stopping is reasonable when life expectancy is shorter than that.** Life expectancy should be adjusted for chronic disease and function, for example with a prognostic tool such as ePrognosis.\n\n**A. Colonoscopy, as advanced neoplasia is commonest at his age.** Advanced neoplasia is indeed most frequent in the oldest, but a polyp found now would need 5 to 10 years to become a cancer, beyond his expected survival.\n**B. Fecal occult blood testing, as it avoids bowel preparation.** Fecal occult blood testing has false-positive rates of 86% to 98%, each leading to colonoscopy, and its benefit still depends on surviving the years a polyp needs to become cancer.\n**C. Sigmoidoscopy, as it reaches most tumors at his age.** Older adults more often have proximal tumors, which lie beyond the view of a flexible sigmoidoscopy.\n**D. Stopping screening, as polyps take years to turn malignant.** Adenomas take 5 to 10 years to transform into cancer, so removing them offers little to a man expected to live about 2 years.\n\nTrap: Colonoscopy because advanced neoplasia peaks with age tempts, as that risk is truly highest in the oldest, but a polyp takes 5 to 10 years to become cancer, longer than his estimated 2 years.\n\nReference · Hazzard 8e, pp. 1439–1440.",
+    "explanation": "**Screening prevents colorectal cancer by removing adenomas before they become malignant over 5 to 10 years, so stopping is reasonable when life expectancy is shorter than that.** Life expectancy should be adjusted for chronic disease and function, for example with a prognostic tool such as ePrognosis.\n\n**A. Colonoscopy, as advanced neoplasia is commonest at his age.** Advanced neoplasia is indeed most frequent in the oldest, but a polyp found now would need 5 to 10 years to become a cancer, beyond his expected survival.\n**B. Fecal occult blood testing, as it avoids bowel preparation.** Between 86% and 98% of positive fecal occult blood tests are false positives, each still leading to colonoscopy, and the benefit depends on surviving the years a polyp needs to become cancer.\n**C. Sigmoidoscopy, as it reaches most tumors at his age.** Older adults more often have proximal tumors, which lie beyond the view of a flexible sigmoidoscopy.\n**D. Stopping screening, as polyps take years to turn malignant.** Adenomas take 5 to 10 years to transform into cancer, so removing them offers little to a man expected to live about 2 years.\n\nTrap: Colonoscopy because advanced neoplasia peaks with age tempts, as that risk is truly highest in the oldest, but a polyp takes 5 to 10 years to become cancer, longer than his estimated 2 years.\n\nReference · Hazzard 8e, pp. 1439–1440.",
     "ref": "Hazzard 8e, pp. 1439–1440",
     "images": [],
     "topic": 26,
@@ -60926,7 +60926,7 @@
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 92",
       "locator": "pp. 1439–1440",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-13T23:56:58+02:00"
+      "changedAt": "2026-12-14T00:25:00+02:00"
     },
     "optionRationales": [
       [
@@ -60940,7 +60940,7 @@
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Fecal occult blood testing, as it avoids bowel preparation.** Fecal occult blood testing has false-positive rates of 86% to 98%, each leading to colonoscopy, and its benefit still depends on surviving the years a polyp needs to become cancer."
+          "body": ". Fecal occult blood testing, as it avoids bowel preparation.** Between 86% and 98% of positive fecal occult blood tests are false positives, each still leading to colonoscopy, and the benefit depends on surviving the years a polyp needs to become cancer."
         }
       ],
       [
@@ -68131,19 +68131,19 @@
     "id": "mcq-a536a1ab14ec9f13c82502d7",
     "sourceIndex": 883,
     "kind": "practice",
-    "q": "A 69-year-old man with type 2 diabetes had a myocardial infarction last year. His body mass index is 29, his diet is heavy in fried food, sausages and salami, and he wants dietary advice to cut his risk of another event. Which change is most appropriate?",
+    "q": "A 69-year-old man with type 2 diabetes had a myocardial infarction last year. His body mass index is 29, he cooks with butter and eats processed meats most days, and he wants dietary advice to cut his risk of another event. Which change is most appropriate?",
     "o": [
-      "Replace the fish in his meals with fish-oil capsules",
-      "Cut total fat below 10% of energy with fat-free products",
-      "Swap animal fat and cured meat for olive oil, nuts, fish",
-      "Add daily vitamin E and beta-carotene to his diet"
+      "Keep his usual meals and add daily fish-oil capsules",
+      "Cut fat below 10% of energy using fat-free products",
+      "Swap cured meat and butter for fish and olive oil",
+      "Replace butter with partially hydrogenated margarine"
     ],
     "c": 2,
     "accepted": [
       2
     ],
     "t": "Hazzard",
-    "explanation": "**A Mediterranean-style pattern, favoring olive oil, nuts and fish over red and processed meat, reduced major cardiovascular events in people at high risk; total fat should not fall below 10% of energy.**\n\n**A. Replace the fish in his meals with fish-oil capsules.** There is inadequate evidence that fish-oil supplements give the benefits of eating fish, and high-dose omega-3 supplements have produced mixed but generally negative cardiovascular results.\n**B. Cut total fat below 10% of energy with fat-free products.** Fat intake should not fall below 10% of total energy, to absorb fat-soluble vitamins and meet essential fatty acid needs, and the gain comes from changing fat type rather than total fat.\n**C. Swap animal fat and cured meat for olive oil, nuts, fish.** The Mediterranean-style diet promotes olive oil, tree nuts, peanuts, fatty fish and seafood and discourages red and processed meat, and it reduced major cardiovascular events in high-risk people.\n**D. Add daily vitamin E and beta-carotene to his diet.** Supplemental beta-carotene and vitamin E were linked to increased morbidity or mortality, and high-dose vitamin E to hemorrhagic stroke.\n\nTrap: Cutting fat below 10% of energy tempts as heart-healthy, but fat should not fall that low, and the benefit comes from changing the type of fat rather than the total.\n\nReference · Hazzard 8e, pp. 415–416, 421.",
+    "explanation": "**A Mediterranean-style pattern, favoring olive oil, nuts and fish over red and processed meat, reduced major cardiovascular events in people at high risk; the gain comes from changing the type of fat rather than the total.**\n\n**A. Keep his usual meals and add daily fish-oil capsules.** There is inadequate evidence that fish-oil supplements give the benefits of eating fish, and keeping his usual meals leaves the processed meat and butter unchanged.\n**B. Cut fat below 10% of energy using fat-free products.** Fat intake should not fall below 10% of total energy, to absorb fat-soluble vitamins and meet essential fatty acid needs, and the gain comes from changing fat type rather than total fat.\n**C. Swap cured meat and butter for fish and olive oil.** Replacing animal fat and processed meat with fish and olive oil raises unsaturated over saturated fat, and this pattern reduced major cardiovascular events in high-risk people.\n**D. Replace butter with partially hydrogenated margarine.** Partially hydrogenated fats are rich in trans fatty acids, which may harm lipid metabolism, so natural vegetable oils are preferred to them.\n\nTrap: Cutting fat below 10% of energy tempts as heart-healthy, but fat should not fall that low, and the benefit comes from changing the type of fat rather than the total.\n\nReference · Hazzard 8e, pp. 415–416, 421.",
     "ref": "Hazzard 8e, pp. 415–416, 421",
     "images": [],
     "topic": 9,
@@ -68157,41 +68157,41 @@
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 30",
       "locator": "pp. 415–416, 421",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-13T23:56:58+02:00"
+      "changedAt": "2026-12-14T00:25:00+02:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Replace the fish in his meals with fish-oil capsules.** There is inadequate evidence that fish-oil supplements give the benefits of eating fish, and high-dose omega-3 supplements have produced mixed but generally negative cardiovascular results."
+          "body": ". Keep his usual meals and add daily fish-oil capsules.** There is inadequate evidence that fish-oil supplements give the benefits of eating fish, and keeping his usual meals leaves the processed meat and butter unchanged."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Cut total fat below 10% of energy with fat-free products.** Fat intake should not fall below 10% of total energy, to absorb fat-soluble vitamins and meet essential fatty acid needs, and the gain comes from changing fat type rather than total fat."
+          "body": ". Cut fat below 10% of energy using fat-free products.** Fat intake should not fall below 10% of total energy, to absorb fat-soluble vitamins and meet essential fatty acid needs, and the gain comes from changing fat type rather than total fat."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Swap animal fat and cured meat for olive oil, nuts, fish.** The Mediterranean-style diet promotes olive oil, tree nuts, peanuts, fatty fish and seafood and discourages red and processed meat, and it reduced major cardiovascular events in high-risk people."
+          "body": ". Swap cured meat and butter for fish and olive oil.** Replacing animal fat and processed meat with fish and olive oil raises unsaturated over saturated fat, and this pattern reduced major cardiovascular events in high-risk people."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Add daily vitamin E and beta-carotene to his diet.** Supplemental beta-carotene and vitamin E were linked to increased morbidity or mortality, and high-dose vitamin E to hemorrhagic stroke."
+          "body": ". Replace butter with partially hydrogenated margarine.** Partially hydrogenated fats are rich in trans fatty acids, which may harm lipid metabolism, so natural vegetable oils are preferred to them."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**A Mediterranean-style pattern, favoring olive oil, nuts and fish over red and processed meat, reduced major cardiovascular events in people at high risk; total fat should not fall below 10% of energy.**\n"
+        "text": "**A Mediterranean-style pattern, favoring olive oil, nuts and fish over red and processed meat, reduced major cardiovascular events in people at high risk; the gain comes from changing the type of fat rather than the total.**\n"
       },
       {
         "options": [
@@ -68328,7 +68328,7 @@
       3
     ],
     "t": "Hazzard",
-    "explanation": "**Bereavement is associated with loss of appetite and eating alone with lower energy intake, while company raises intake; because undernutrition is very difficult to reverse, early intervention comes first, even at a stable 61 kg.**\n\n**A. Add an oral supplement drink with each meal.** Supplements are given between rather than with meals, because with meals they reduce food eaten at mealtime, and they leave her eating alone.\n**B. Reweigh her in 3 months and act once she loses 5%.** Protein and energy undernutrition are very difficult to reverse, so waiting for a 5% loss gives up the advantage of prevention and early intervention.\n**C. Start an appetite stimulant such as megestrol.** Megestrol has not been shown effective in older adults, raises the risks of thrombosis, fluid retention and death, and is a medication to avoid.\n**D. Arrange shared meals now to ease her isolation.** Company at meals is a listed strategy to improve intake, and the presence of family and close friends leads to greater nutrient intake.\n\nTrap: Reweighing in 3 months tempts while her weight is stable, but undernutrition is hard to reverse, so her isolation is addressed before weight falls.\n\nReference · Hazzard 8e, pp. 410, 421, 427–428.",
+    "explanation": "**Bereavement is associated with loss of appetite and eating alone with lower energy intake, while company raises intake; because undernutrition is very difficult to reverse, early intervention comes first, even at a stable 61 kg.**\n\n**A. Add an oral supplement drink with each meal.** Supplements are given between rather than with meals, because with meals they reduce food eaten at mealtime, and they leave her eating alone.\n**B. Reweigh her in 3 months and act once she loses 5%.** Protein and energy undernutrition are very difficult to reverse, so waiting for a 5% loss gives up the advantage of prevention and early intervention.\n**C. Start an appetite stimulant such as megestrol.** Megestrol has not been shown effective in older adults, raises the risks of thrombosis, fluid retention and death, and is a medication to avoid.\n**D. Arrange shared meals now to ease her isolation.** Eating with family and close friends leads to greater nutrient intake, so shared meals answer both her lost appetite after bereavement and the lower intake of eating alone.\n\nTrap: Reweighing in 3 months tempts while her weight is stable, but undernutrition is hard to reverse, so her isolation is addressed before weight falls.\n\nReference · Hazzard 8e, pp. 410, 421, 427–428.",
     "ref": "Hazzard 8e, pp. 410, 421, 427–428",
     "images": [],
     "topic": 9,
@@ -68342,7 +68342,7 @@
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 30",
       "locator": "pp. 410, 421, 427–428",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-13T23:56:58+02:00"
+      "changedAt": "2026-12-14T00:25:00+02:00"
     },
     "optionRationales": [
       [
@@ -68370,7 +68370,7 @@
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Arrange shared meals now to ease her isolation.** Company at meals is a listed strategy to improve intake, and the presence of family and close friends leads to greater nutrient intake."
+          "body": ". Arrange shared meals now to ease her isolation.** Eating with family and close friends leads to greater nutrient intake, so shared meals answer both her lost appetite after bereavement and the lower intake of eating alone."
         }
       ]
     ],
@@ -75793,7 +75793,7 @@
       1
     ],
     "t": "Hazzard",
-    "explanation": "**His loss of 5 kg from 74 kg, about 7%, comes from missed and unappealing meals, so the plan is frequent small meals and snacks with minimized restrictions, fortified preferred foods and help or company at meals.**\n\n**A. One large evening meal kept under strict carbohydrate limits.** One large meal under tighter limits cuts both the frequency and the appeal of eating, the opposite of frequent small meals with minimized restrictions.\n**B. Small, frequent meals and snacks with fewer restrictions.** Frequent small meals and snacks, preferred fortified foods, company or feeding assistance and minimal dietary restrictions are the listed strategies to raise oral intake.\n**C. A supplement drink with lunch and dinner each day.** Supplements are given between rather than with meals, because taken with meals they reduce food eaten at mealtime.\n**D. Gastrostomy feeding to secure his daily calories.** Tube feeding is considered for patients who cannot meet their needs by mouth, and he swallows normally, so strategies to improve oral intake come first.\n\nTrap: One large evening meal under strict carbohydrate limits tempts as tidy diabetic control, but restrictions and fewer meals are what cut his intake.\n\nReference · Hazzard 8e, pp. 427–429, Table 30-11.",
+    "explanation": "**His loss of 5 kg from 74 kg, about 7%, comes from missed and unappealing meals, so the plan is frequent small meals and snacks with minimized restrictions, fortified preferred foods and help or company at meals.**\n\n**A. One large evening meal kept under strict carbohydrate limits.** One large meal under tighter limits cuts both the frequency and the appeal of eating, the opposite of frequent small meals with minimized restrictions.\n**B. Small, frequent meals and snacks with fewer restrictions.** Frequent small meals and snacks make up for the lunch he forgets, and minimizing dietary restrictions makes food appealing again, so both raise his oral intake.\n**C. A supplement drink with lunch and dinner each day.** Supplements are given between rather than with meals, because taken with meals they reduce food eaten at mealtime.\n**D. Gastrostomy feeding to secure his daily calories.** Tube feeding is considered for patients who cannot meet their needs by mouth, and he swallows normally, so strategies to improve oral intake come first.\n\nTrap: One large evening meal under strict carbohydrate limits tempts as tidy diabetic control, but restrictions and fewer meals are what cut his intake.\n\nReference · Hazzard 8e, pp. 427–429, Table 30-11.",
     "ref": "Hazzard 8e, pp. 427–429, Table 30-11",
     "images": [],
     "topic": 9,
@@ -75807,7 +75807,7 @@
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 30",
       "locator": "pp. 427–429, Table 30-11",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-13T23:56:58+02:00"
+      "changedAt": "2026-12-14T00:25:00+02:00"
     },
     "optionRationales": [
       [
@@ -75821,7 +75821,7 @@
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Small, frequent meals and snacks with fewer restrictions.** Frequent small meals and snacks, preferred fortified foods, company or feeding assistance and minimal dietary restrictions are the listed strategies to raise oral intake."
+          "body": ". Small, frequent meals and snacks with fewer restrictions.** Frequent small meals and snacks make up for the lunch he forgets, and minimizing dietary restrictions makes food appealing again, so both raise his oral intake."
         }
       ],
       [
@@ -76069,7 +76069,7 @@
       2
     ],
     "t": "Hazzard",
-    "explanation": "**A fall from 60 to 56.4 kg, 6% in 3 months, signals a potentially serious problem, and in a woman with good access who eats by herself the cause is isolation at meals, answered by company rather than delivery.**\n\n**A. A daily oral supplement drink between meals.** Supplements add calories between meals but leave her eating by herself, so they do not address the cause of her low intake.\n**B. Home delivery of hot meals on weekdays.** Meals on wheels answer inadequate access to food, and she still walks well and shops for herself.\n**C. Shared lunches at a senior center.** Eating alone is linked to lower energy intake, while the presence of family and close friends raises intake, and company at meals is a listed strategy.\n**D. A trial of an appetite stimulant drug.** Appetite stimulants have not been shown effective in older adults and may cause serious side effects.\n\nTrap: Home delivery of hot meals tempts as nutrition support for someone living by herself, but it addresses access, which she already has, not company.\n\nReference · Hazzard 8e, pp. 410, 422, 427–428, Figure 30-8.",
+    "explanation": "**A fall from 60 to 56.4 kg, 6% in 3 months, signals a potentially serious problem, and in a woman with good access who eats by herself the cause is isolation at meals, answered by company rather than delivery.**\n\n**A. A daily oral supplement drink between meals.** Supplements add calories between meals but leave her eating by herself, so they do not address the cause of her low intake.\n**B. Home delivery of hot meals on weekdays.** Meals on wheels answer inadequate access to food, and she still walks well and shops for herself.\n**C. Shared lunches at a senior center.** Eating alone is linked to lower energy intake, while the presence of family and close friends raises it, so shared lunches treat the isolation behind her loss.\n**D. A trial of an appetite stimulant drug.** Appetite stimulants have not been shown effective in older adults and may cause serious side effects.\n\nTrap: Home delivery of hot meals tempts as nutrition support for someone living by herself, but it addresses access, which she already has, not company.\n\nReference · Hazzard 8e, pp. 410, 422, 427–428, Figure 30-8.",
     "ref": "Hazzard 8e, pp. 410, 422, 427–428, Figure 30-8",
     "images": [],
     "topic": 9,
@@ -76083,7 +76083,7 @@
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 30",
       "locator": "pp. 410, 422, 427–428, Figure 30-8",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-13T23:56:58+02:00"
+      "changedAt": "2026-12-14T00:25:00+02:00"
     },
     "optionRationales": [
       [
@@ -76104,7 +76104,7 @@
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Shared lunches at a senior center.** Eating alone is linked to lower energy intake, while the presence of family and close friends raises intake, and company at meals is a listed strategy."
+          "body": ". Shared lunches at a senior center.** Eating alone is linked to lower energy intake, while the presence of family and close friends raises it, so shared lunches treat the isolation behind her loss."
         }
       ],
       [
@@ -106606,20 +106606,20 @@
     "id": "mcq-d79e697a99be4c891a2d61d9",
     "sourceIndex": 1301,
     "kind": "practice",
-    "q": "An 82-year-old woman with advanced heart failure and recurrent admissions says that remaining at home matters to her. The team starts a goals-of-care and advance care planning conversation. What is the central purpose of this process?",
+    "q": "An 84-year-old man with advanced heart failure has had three admissions in 6 months and is going home tomorrow. He is alert and follows his care closely but has never talked about future treatment. His son asks the team to wait before raising it, fearing it will take away his father's hope. What should the physician do?",
     "o": [
-      "Create a plan organized around the usual life-prolongation target for heart failure",
-      "Create a plan implementing the full drug protocol for each separate chronic disease",
-      "Create a plan aligning treatments with her values and preferences",
-      "Create a plan delivering the greatest treatment intensity available in her home"
+      "Wait until he is referred for hospice care",
+      "Wait, as the talk may take away his hope",
+      "Begin a goals-of-care talk before discharge",
+      "Hold the talk with his son, to spare him distress"
     ],
     "c": 2,
     "accepted": [
       2
     ],
     "t": "Hazzard",
-    "explanation": "**Advance care planning is an ongoing series of conversations in which a person understands and shares her values, goals and preferences, so that recommended treatments can be aligned with them.** It is revisited as priorities change and does not increase anxiety or take away hope.\n\n**A. Create a plan organized around the usual life-prolongation target for heart failure.** A standard life-prolongation target for heart failure ignores her stated priority of staying home, and the plan follows her preferences rather than a disease goal.\n**B. Create a plan implementing the full drug protocol for each separate chronic disease.** Care for multimorbidity starts from patient preferences and weighs prognosis and the feasibility of treatment, rather than applying the full protocol of every disease.\n**C. Create a plan aligning treatments with her values and preferences.** Advance care planning draws out her values, goals and preferences, such as remaining at home, and builds a plan in which each recommended treatment fits them.\n**D. Create a plan delivering the greatest treatment intensity available in her home.** Treatment intensity is set by her goals, not by what the home setting can deliver, and the most intensive care available may conflict with what she wants.\n\nTrap: The full drug protocol for each chronic disease tempts as thorough care, but multimorbidity care weighs prognosis and feasibility, and advance care planning shapes treatment to her values.\n\nReference · Hazzard 8e, pp. 1049, 1052.",
-    "ref": "Hazzard 8e, pp. 1049, 1052",
+    "explanation": "**Advance care planning is a series of conversations in which a person shares his values, goals and preferences so treatment can follow them; it suits any stage of illness and does not increase anxiety or take away hope.** Repeated admissions with advanced heart failure make the conversation pressing.\n\n**A. Wait until he is referred for hospice care.** Advance care planning conversations are appropriate at any time in an older adult's life, and waiting for hospice leaves the decisions of his next admissions unplanned.\n**B. Wait, as the talk may take away his hope.** Advance care planning does not increase anxiety or lead to loss of hope, so his son's fear is not a reason to wait.\n**C. Begin a goals-of-care talk before discharge.** He is alert and able to share his own values, goals and preferences, so starting now lets the plan align recommended treatments with them and be revisited as his priorities change.\n**D. Hold the talk with his son, to spare him distress.** Advance care planning supports the person himself in understanding and sharing his values, and a capable adult can state them and name a proxy, while the process also reduces surrogate distress.\n\nTrap: Waiting because the talk may take away his hope tempts as kindness, but advance care planning does not increase anxiety or take away hope.\n\nReference · Hazzard 8e, p. 1052.",
+    "ref": "Hazzard 8e, p. 1052",
     "images": [],
     "topic": 28,
     "law": false,
@@ -106628,46 +106628,46 @@
     "sourceType": "Hazzard practice",
     "topics": [],
     "sourceChecked": {
-      "release": "v675",
-      "route": "source-review",
-      "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed.",
+      "release": "v733",
+      "route": "fix78-harden",
+      "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 67",
       "locator": "p. 1052",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-12T23:00:46+02:00"
+      "changedAt": "2026-12-14T00:25:00+02:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Create a plan organized around the usual life-prolongation target for heart failure.** A standard life-prolongation target for heart failure ignores her stated priority of staying home, and the plan follows her preferences rather than a disease goal."
+          "body": ". Wait until he is referred for hospice care.** Advance care planning conversations are appropriate at any time in an older adult's life, and waiting for hospice leaves the decisions of his next admissions unplanned."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Create a plan implementing the full drug protocol for each separate chronic disease.** Care for multimorbidity starts from patient preferences and weighs prognosis and the feasibility of treatment, rather than applying the full protocol of every disease."
+          "body": ". Wait, as the talk may take away his hope.** Advance care planning does not increase anxiety or lead to loss of hope, so his son's fear is not a reason to wait."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Create a plan aligning treatments with her values and preferences.** Advance care planning draws out her values, goals and preferences, such as remaining at home, and builds a plan in which each recommended treatment fits them."
+          "body": ". Begin a goals-of-care talk before discharge.** He is alert and able to share his own values, goals and preferences, so starting now lets the plan align recommended treatments with them and be revisited as his priorities change."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Create a plan delivering the greatest treatment intensity available in her home.** Treatment intensity is set by her goals, not by what the home setting can deliver, and the most intensive care available may conflict with what she wants."
+          "body": ". Hold the talk with his son, to spare him distress.** Advance care planning supports the person himself in understanding and sharing his values, and a capable adult can state them and name a proxy, while the process also reduces surrogate distress."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Advance care planning is an ongoing series of conversations in which a person understands and shares her values, goals and preferences, so that recommended treatments can be aligned with them.** It is revisited as priorities change and does not increase anxiety or take away hope.\n"
+        "text": "**Advance care planning is a series of conversations in which a person shares his values, goals and preferences so treatment can follow them; it suits any stage of illness and does not increase anxiety or take away hope.** Repeated admissions with advanced heart failure make the conversation pressing.\n"
       },
       {
         "options": [
@@ -106690,9 +106690,10 @@
         ]
       },
       {
-        "text": "\nTrap: The full drug protocol for each chronic disease tempts as thorough care, but multimorbidity care weighs prognosis and feasibility, and advance care planning shapes treatment to her values.\n\nReference · Hazzard 8e, pp. 1049, 1052."
+        "text": "\nTrap: Waiting because the talk may take away his hope tempts as kindness, but advance care planning does not increase anxiety or take away hope.\n\nReference · Hazzard 8e, p. 1052."
       }
-    ]
+    ],
+    "content_changed": true
   },
   {
     "id": "mcq-b9983e94a22844d943f2d0f4",
@@ -108814,20 +108815,20 @@
     "id": "mcq-37ffbd6331f4321f3228f86b",
     "sourceIndex": 1325,
     "kind": "practice",
-    "q": "A 78-year-old woman with chronic obstructive pulmonary disease is breathless at rest despite maximal inhaled therapy and pulmonary rehabilitation, and she asks about morphine. Her estimated glomerular filtration rate is 24 mL/min/1.73 m², and her oxygen saturation is 93% on room air. Which morphine risk does her kidney result add?",
+    "q": "A 78-year-old woman with chronic obstructive pulmonary disease is breathless at rest despite maximal inhaled therapy and pulmonary rehabilitation. She has never taken an opioid, is calm but worn out by the breathlessness, has an estimated glomerular filtration rate of 24 mL/min/1.73 m² and an oxygen saturation of 93% on room air. She agrees to a trial of oral morphine. Which starting regimen is most appropriate?",
     "o": [
-      "Hypercapnia from a blunted central drive to breathe",
-      "Duller thinking and slower mental processing",
-      "Constipation from slowed gut transit",
-      "Myoclonus and pain from a retained metabolite"
+      "Immediate-release morphine 10 mg every 4 hours",
+      "Extended-release morphine twice daily from the start",
+      "Immediate-release morphine with lorazepam each dose",
+      "Low-dose immediate-release morphine, titrated slowly"
     ],
     "c": 3,
     "accepted": [
       3
     ],
     "t": "Hazzard",
-    "explanation": "**An estimated glomerular filtration rate of 24 mL/min/1.73 m² means renal insufficiency, in which morphine-3-glucuronide accumulates and causes neurotoxicity with hyperalgesia, allodynia and myoclonus.** Constipation and duller thinking come with opioids whatever the kidney function.\n\n**A. Hypercapnia from a blunted central drive to breathe.** Low-dose opioids reduce the sensitivity of the central respiratory center, which is how they ease dyspnea, and this effect does not depend on kidney function.\n**B. Duller thinking and slower mental processing.** Decreased mental functioning is associated with opioids in older adults generally, not specifically with reduced kidney function.\n**C. Constipation from slowed gut transit.** Constipation is expected with any opioid and is prevented by starting a bowel stimulant routinely, whatever the kidney function.\n**D. Myoclonus and pain from a retained metabolite.** Morphine-3-glucuronide builds up in renal insufficiency and causes hyperalgesia, allodynia and myoclonus, a risk raised by her filtration rate of 24.\n\nTrap: Hypercapnia from a blunted drive tempts because she has lung disease, but that concern does not come from her kidney result; the retained metabolite does.\n\nReference · Hazzard 8e, pp. 1074–1075; Harrison 22e, p. 83.",
-    "ref": "Hazzard 8e, pp. 1074–1075; Harrison 22e, p. 83",
+    "explanation": "**At an estimated glomerular filtration rate of 24 mL/min/1.73 m², morphine clearance falls and its glucuronide metabolites may accumulate, so an opioid-naive patient starts low-dose immediate-release morphine and is titrated slowly.** Accumulation brings sedation and respiratory depression, and morphine-3-glucuronide adds neurotoxicity with myoclonus and allodynia.\n\n**A. Immediate-release morphine 10 mg every 4 hours.** Ten milligrams every 4 to 6 hours is the usual starting dose, but in kidney failure morphine clearance falls and its metabolites may build up, so she needs a lower start.\n**B. Extended-release morphine twice daily from the start.** Extended-release morphine should be avoided in opioid-naive patients such as her, and in kidney failure dosing must start low and rise slowly.\n**C. Immediate-release morphine with lorazepam each dose.** Benzodiazepines and opioids should not be taken together in older adults, because a benzodiazepine adds sedation and raises the risk of opioid respiratory depression, and she is calm rather than anxious.\n**D. Low-dose immediate-release morphine, titrated slowly.** Kidney failure lowers morphine clearance and may let morphine-3-glucuronide and morphine-6-glucuronide accumulate, so dosing starts below usual and rises slowly while sedation, breathing and jerks are watched.\n\nTrap: Immediate-release morphine 10 mg every 4 hours tempts as the standard opioid start, but at her filtration rate the drug and its metabolites accumulate, raising sedation, respiratory depression and neurotoxicity.\n\nReference · Hazzard 8e, pp. 1060–1062, 1065, 1074, Table 68-6; MS Contin prescribing information 2026, sections 8.7 and 12.3.",
+    "ref": "Hazzard 8e, pp. 1060–1062, 1065, 1074, Table 68-6; MS Contin prescribing information 2026, sections 8.7 and 12.3",
     "images": [],
     "topic": 28,
     "law": false,
@@ -108837,44 +108838,44 @@
     "sourceChecked": {
       "release": "v733",
       "route": "fix78-harden",
-      "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 69",
-      "locator": "pp. 1074–1075",
+      "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 69 and Ch. 68",
+      "locator": "pp. 1060–1062, 1065, 1074, Table 68-6",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-13T23:56:58+02:00"
+      "changedAt": "2026-12-14T00:25:00+02:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Hypercapnia from a blunted central drive to breathe.** Low-dose opioids reduce the sensitivity of the central respiratory center, which is how they ease dyspnea, and this effect does not depend on kidney function."
+          "body": ". Immediate-release morphine 10 mg every 4 hours.** Ten milligrams every 4 to 6 hours is the usual starting dose, but in kidney failure morphine clearance falls and its metabolites may build up, so she needs a lower start."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Duller thinking and slower mental processing.** Decreased mental functioning is associated with opioids in older adults generally, not specifically with reduced kidney function."
+          "body": ". Extended-release morphine twice daily from the start.** Extended-release morphine should be avoided in opioid-naive patients such as her, and in kidney failure dosing must start low and rise slowly."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Constipation from slowed gut transit.** Constipation is expected with any opioid and is prevented by starting a bowel stimulant routinely, whatever the kidney function."
+          "body": ". Immediate-release morphine with lorazepam each dose.** Benzodiazepines and opioids should not be taken together in older adults, because a benzodiazepine adds sedation and raises the risk of opioid respiratory depression, and she is calm rather than anxious."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Myoclonus and pain from a retained metabolite.** Morphine-3-glucuronide builds up in renal insufficiency and causes hyperalgesia, allodynia and myoclonus, a risk raised by her filtration rate of 24."
+          "body": ". Low-dose immediate-release morphine, titrated slowly.** Kidney failure lowers morphine clearance and may let morphine-3-glucuronide and morphine-6-glucuronide accumulate, so dosing starts below usual and rises slowly while sedation, breathing and jerks are watched."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**An estimated glomerular filtration rate of 24 mL/min/1.73 m² means renal insufficiency, in which morphine-3-glucuronide accumulates and causes neurotoxicity with hyperalgesia, allodynia and myoclonus.** Constipation and duller thinking come with opioids whatever the kidney function.\n"
+        "text": "**At an estimated glomerular filtration rate of 24 mL/min/1.73 m², morphine clearance falls and its glucuronide metabolites may accumulate, so an opioid-naive patient starts low-dose immediate-release morphine and is titrated slowly.** Accumulation brings sedation and respiratory depression, and morphine-3-glucuronide adds neurotoxicity with myoclonus and allodynia.\n"
       },
       {
         "options": [
@@ -108897,7 +108898,7 @@
         ]
       },
       {
-        "text": "\nTrap: Hypercapnia from a blunted drive tempts because she has lung disease, but that concern does not come from her kidney result; the retained metabolite does.\n\nReference · Hazzard 8e, pp. 1074–1075; Harrison 22e, p. 83."
+        "text": "\nTrap: Immediate-release morphine 10 mg every 4 hours tempts as the standard opioid start, but at her filtration rate the drug and its metabolites accumulate, raising sedation, respiratory depression and neurotoxicity.\n\nReference · Hazzard 8e, pp. 1060–1062, 1065, 1074, Table 68-6; MS Contin prescribing information 2026, sections 8.7 and 12.3."
       }
     ],
     "content_changed": true
@@ -139516,19 +139517,19 @@
     "id": "mcq-9c9604cbc9064e79ada26fe7",
     "sourceIndex": 1657,
     "kind": "practice",
-    "q": "A care-home resident with dementia and behavioral problems is assessed for possible pain. What is the first step in an empiric stepwise pain-treatment protocol?",
+    "q": "An 87-year-old nursing home resident with advanced dementia and knee osteoarthritis has become agitated over 2 weeks, resisting care and calling out when she is turned. She cannot describe pain, has no fever, her urine test is normal and her drugs are unchanged. Staff ask for medication. Which plan should be tried first?",
     "o": [
-      "Begin an initial therapeutic trial of acetaminophen",
-      "Begin an initial therapeutic trial of an antipsychotic",
-      "Begin an initial therapeutic trial of an opioid",
-      "Wait for a detailed verbal description of the pain"
+      "Scheduled acetaminophen, adding an opioid if behaviors persist",
+      "A low-dose antipsychotic, adding acetaminophen if behaviors persist",
+      "A scheduled opioid, adding acetaminophen if behaviors persist",
+      "No analgesic, adding one once she reports pain in words"
     ],
     "c": 0,
     "accepted": [
       0
     ],
     "t": "Hazzard",
-    "explanation": "**In care-home residents with dementia and behavioral problems, an empiric stepwise pain protocol starts with acetaminophen and adds opioids only for nonresponders.** In a cluster randomized trial this reduced behavioral symptoms, and most residents needed only the first step.\n\n**A. Begin an initial therapeutic trial of acetaminophen.** Acetaminophen is the first step: most residents in the stepwise trial were treated with it alone, and their behavioral symptoms decreased.\n**B. Begin an initial therapeutic trial of an antipsychotic.** Antipsychotics are recommended against as first-line treatment for behavioral and psychological symptoms of dementia.\n**C. Begin an initial therapeutic trial of an opioid.** Opioids are the second step, tried for residents whose behaviors do not respond to acetaminophen.\n**D. Wait for a detailed verbal description of the pain.** The protocol treats pain empirically because a resident with dementia often cannot describe it, and observational pain scales guide assessment instead.\n\nTrap: An antipsychotic tempts because it targets the behavior directly, but antipsychotics are not first-line for behavioral symptoms, and pain treatment with acetaminophen comes first.\n\nReference · Hazzard 8e, p. 1048.",
+    "explanation": "**In a resident with dementia whose behaviors may express pain, an empiric stepwise protocol starts with acetaminophen and adds opioids only for nonresponders; in a cluster randomized trial this reduced behavioral symptoms.** Most residents needed only the first step.\n\n**A. Scheduled acetaminophen, adding an opioid if behaviors persist.** Acetaminophen is the first step of the empiric protocol, most residents were treated with it alone, and their behavioral symptoms decreased.\n**B. A low-dose antipsychotic, adding acetaminophen if behaviors persist.** Antipsychotics are recommended against as first-line treatment for behavioral and psychological symptoms of dementia, and her calling out when turned points to pain.\n**C. A scheduled opioid, adding acetaminophen if behaviors persist.** Opioids are the second step, tried for residents whose behaviors do not respond to acetaminophen.\n**D. No analgesic, adding one once she reports pain in words.** With advanced dementia she cannot describe pain, so treatment is empiric, and an observational scale such as the Pain Assessment in Advanced Dementia (PAINAD) scale guides assessment.\n\nTrap: A low-dose antipsychotic tempts because it targets the agitation directly, but antipsychotics are not first-line for behavioral symptoms, and treating pain with acetaminophen comes first.\n\nReference · Hazzard 8e, p. 1048.",
     "ref": "Hazzard 8e, p. 1048",
     "images": [],
     "topic": 14,
@@ -139537,46 +139538,46 @@
     "chapterTitle": "PALLIATIVE CARE AND SPECIAL MANAGEMENT ISSUES",
     "sourceType": "Hazzard practice",
     "sourceChecked": {
-      "release": "v675",
-      "route": "source-review",
-      "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed.",
+      "release": "v733",
+      "route": "fix78-harden",
+      "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 67",
       "locator": "p. 1048",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-12T23:00:46+02:00"
+      "changedAt": "2026-12-14T00:25:00+02:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Begin an initial therapeutic trial of acetaminophen.** Acetaminophen is the first step: most residents in the stepwise trial were treated with it alone, and their behavioral symptoms decreased."
+          "body": ". Scheduled acetaminophen, adding an opioid if behaviors persist.** Acetaminophen is the first step of the empiric protocol, most residents were treated with it alone, and their behavioral symptoms decreased."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Begin an initial therapeutic trial of an antipsychotic.** Antipsychotics are recommended against as first-line treatment for behavioral and psychological symptoms of dementia."
+          "body": ". A low-dose antipsychotic, adding acetaminophen if behaviors persist.** Antipsychotics are recommended against as first-line treatment for behavioral and psychological symptoms of dementia, and her calling out when turned points to pain."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Begin an initial therapeutic trial of an opioid.** Opioids are the second step, tried for residents whose behaviors do not respond to acetaminophen."
+          "body": ". A scheduled opioid, adding acetaminophen if behaviors persist.** Opioids are the second step, tried for residents whose behaviors do not respond to acetaminophen."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Wait for a detailed verbal description of the pain.** The protocol treats pain empirically because a resident with dementia often cannot describe it, and observational pain scales guide assessment instead."
+          "body": ". No analgesic, adding one once she reports pain in words.** With advanced dementia she cannot describe pain, so treatment is empiric, and an observational scale such as the Pain Assessment in Advanced Dementia (PAINAD) scale guides assessment."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**In care-home residents with dementia and behavioral problems, an empiric stepwise pain protocol starts with acetaminophen and adds opioids only for nonresponders.** In a cluster randomized trial this reduced behavioral symptoms, and most residents needed only the first step.\n"
+        "text": "**In a resident with dementia whose behaviors may express pain, an empiric stepwise protocol starts with acetaminophen and adds opioids only for nonresponders; in a cluster randomized trial this reduced behavioral symptoms.** Most residents needed only the first step.\n"
       },
       {
         "options": [
@@ -139599,7 +139600,7 @@
         ]
       },
       {
-        "text": "\nTrap: An antipsychotic tempts because it targets the behavior directly, but antipsychotics are not first-line for behavioral symptoms, and pain treatment with acetaminophen comes first.\n\nReference · Hazzard 8e, p. 1048."
+        "text": "\nTrap: A low-dose antipsychotic tempts because it targets the agitation directly, but antipsychotics are not first-line for behavioral symptoms, and treating pain with acetaminophen comes first.\n\nReference · Hazzard 8e, p. 1048."
       }
     ],
     "content_changed": true
@@ -144584,20 +144585,20 @@
     "id": "mcq-cc60194c383b30f3b2a91823",
     "sourceIndex": 1712,
     "kind": "practice",
-    "q": "A patient with lung cancer and decompensated heart failure values both disease-directed treatment and time with her grandchildren. Which conversation should guide the choice among reasonable options?",
+    "q": "A 77-year-old woman with metastatic lung cancer and heart failure is offered second-line chemotherapy that needs a weekly infusion far from home. She wants to fight the cancer but also to spend her remaining good days with her grandchildren, and her daughter asks the physician simply to choose for her. What should the physician do next?",
     "o": [
-      "Ask which disease-specific protocol offers the greatest intensity",
-      "Ask which specialist should have the final decision",
-      "Ask relatives to select the plan before reviewing trade-offs",
-      "Ask which benefits and burdens matter most to the patient"
+      "Advise chemotherapy, since cancer control is her stated aim",
+      "Ask her what matters most, since her two goals conflict",
+      "Let the oncologist decide, since the regimen is specialist care",
+      "Let her daughter decide, since the daughter has asked to"
     ],
-    "c": 3,
+    "c": 1,
     "accepted": [
-      3
+      1
     ],
     "t": "Hazzard",
-    "explanation": "**When reasonable options trade disease control against time and function, the choice follows what matters most to the patient, so the conversation asks which benefits and burdens she values.** Care for older adults with several conditions starts from patient preferences, and her goals are the foundation of the recommendation.\n\n**A. Ask which disease-specific protocol offers the greatest intensity.** Intensity is a means rather than a goal, and in older adults with diminished reserve the potential for harm from interventions is substantially greater.\n**B. Ask which specialist should have the final decision.** Specialists inform the options, but the recommendation is built on her own goals, elicited by asking what matters most to her.\n**C. Ask relatives to select the plan before reviewing trade-offs.** She can state her own values, so asking relatives to choose before the trade-offs are reviewed with her bypasses her preferences.\n**D. Ask which benefits and burdens matter most to the patient.** Asking what matters most and which treatments would not be acceptable reveals her values, so the recommendation can match them.\n\nTrap: Asking which specialist should decide tempts as expert-led care, but the recommendation rests on her own goals, which the benefits-and-burdens question elicits.\n\nReference · Hazzard 8e, pp. 1045, 1052–1053, Table 67-5.",
-    "ref": "Hazzard 8e, pp. 1045, 1052–1053, Table 67-5",
+    "explanation": "**When reasonable options trade disease control against time and function, the recommendation follows what matters most to the patient, so the physician asks her which benefits and burdens she values.** Care for older adults with several conditions starts from patient preferences.\n\n**A. Advise chemotherapy, since cancer control is her stated aim.** She named two goals that pull apart, and in older adults with diminished reserve the potential for harm from interventions is substantially greater, so disease control alone cannot set the plan.\n**B. Ask her what matters most, since her two goals conflict.** Asking what matters most and which treatments would not be acceptable reveals her values, and her goals are the foundation of the recommendation.\n**C. Let the oncologist decide, since the regimen is specialist care.** Specialists inform the options, but the recommendation is built on her own goals, elicited by asking what matters most to her.\n**D. Let her daughter decide, since the daughter has asked to.** She can state her own values, so handing the choice to her daughter before the trade-offs are reviewed with her bypasses her preferences.\n\nTrap: Letting the oncologist decide tempts as expert-led care, but the recommendation rests on her own goals, which asking what matters most draws out.\n\nReference · Hazzard 8e, pp. 1045, 1047, 1049, 1052–1053, Table 67-5.",
+    "ref": "Hazzard 8e, pp. 1045, 1047, 1049, 1052–1053, Table 67-5",
     "images": [],
     "topic": 29,
     "law": false,
@@ -144605,12 +144606,12 @@
     "chapterTitle": "PALLIATIVE CARE AND SPECIAL MANAGEMENT ISSUES",
     "sourceType": "Hazzard practice",
     "sourceChecked": {
-      "release": "v678",
-      "route": "source-review",
-      "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed.",
-      "locator": "p. 1049; pp. 1052–1053, Table 67-5",
+      "release": "v733",
+      "route": "fix78-harden",
+      "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 67",
+      "locator": "pp. 1045, 1047, 1049, 1052–1053, Table 67-5",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-12T23:00:46+02:00"
+      "changedAt": "2026-12-14T00:25:00+02:00"
     },
     "content_changed": true,
     "optionRationales": [
@@ -144618,34 +144619,34 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Ask which disease-specific protocol offers the greatest intensity.** Intensity is a means rather than a goal, and in older adults with diminished reserve the potential for harm from interventions is substantially greater."
+          "body": ". Advise chemotherapy, since cancer control is her stated aim.** She named two goals that pull apart, and in older adults with diminished reserve the potential for harm from interventions is substantially greater, so disease control alone cannot set the plan."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Ask which specialist should have the final decision.** Specialists inform the options, but the recommendation is built on her own goals, elicited by asking what matters most to her."
+          "body": ". Ask her what matters most, since her two goals conflict.** Asking what matters most and which treatments would not be acceptable reveals her values, and her goals are the foundation of the recommendation."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Ask relatives to select the plan before reviewing trade-offs.** She can state her own values, so asking relatives to choose before the trade-offs are reviewed with her bypasses her preferences."
+          "body": ". Let the oncologist decide, since the regimen is specialist care.** Specialists inform the options, but the recommendation is built on her own goals, elicited by asking what matters most to her."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Ask which benefits and burdens matter most to the patient.** Asking what matters most and which treatments would not be acceptable reveals her values, so the recommendation can match them."
+          "body": ". Let her daughter decide, since the daughter has asked to.** She can state her own values, so handing the choice to her daughter before the trade-offs are reviewed with her bypasses her preferences."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**When reasonable options trade disease control against time and function, the choice follows what matters most to the patient, so the conversation asks which benefits and burdens she values.** Care for older adults with several conditions starts from patient preferences, and her goals are the foundation of the recommendation.\n"
+        "text": "**When reasonable options trade disease control against time and function, the recommendation follows what matters most to the patient, so the physician asks her which benefits and burdens she values.** Care for older adults with several conditions starts from patient preferences.\n"
       },
       {
         "options": [
@@ -144668,7 +144669,7 @@
         ]
       },
       {
-        "text": "\nTrap: Asking which specialist should decide tempts as expert-led care, but the recommendation rests on her own goals, which the benefits-and-burdens question elicits.\n\nReference · Hazzard 8e, pp. 1045, 1052–1053, Table 67-5."
+        "text": "\nTrap: Letting the oncologist decide tempts as expert-led care, but the recommendation rests on her own goals, which asking what matters most draws out.\n\nReference · Hazzard 8e, pp. 1045, 1047, 1049, 1052–1053, Table 67-5."
       }
     ]
   },
@@ -145243,7 +145244,7 @@
       1
     ],
     "t": "Hazzard",
-    "explanation": "**Valve replacement is offered when remaining life expectancy is at least 1 year; with severe frailty, dementia and goals that avoid procedures, palliative medical care is the fitting choice.** Medical management gives temporary symptom relief without prolonging life but avoids periprocedural stroke, pacemaker and vascular complications.\n\n**A. Transcatheter replacement, given its lower stroke and bleeding rates.** The transcatheter route does have lower postoperative stroke and major bleeding rates than surgery, but that compares procedures and ignores his limited life expectancy and goals.\n**B. Drug therapy to ease his symptoms, forgoing any procedure.** Palliative care is considered for limited life expectancy, severe frailty or dementia and goals that avoid futile procedures, and it spares him periprocedural harms.\n**C. Surgical replacement, given its lower risk of repeat intervention.** Surgical replacement is favoured for a longer life expectancy with no or few frailty markers, the opposite of his profile.\n**D. Defer any decision until psychiatric review excludes depression.** His wish for comfort and a home death is a goal of care to be honoured, and nothing in his history points to depression.\n\nTrap: Transcatheter replacement tempts because it has lower stroke and bleeding rates than surgery, but with severe frailty, dementia and limited life expectancy, palliative care fits him better.\n\nReference · Hazzard 8e, pp. 1151–1153, Table 75-3.",
+    "explanation": "**Valve replacement is offered when remaining life expectancy is at least 1 year; with severe frailty, dementia and goals that avoid procedures, palliative medical care is the fitting choice.** Medical management gives temporary symptom relief without prolonging life but avoids periprocedural stroke, pacemaker and vascular complications.\n\n**A. Transcatheter replacement, given its lower stroke and bleeding rates.** The transcatheter route does have lower postoperative stroke and major bleeding rates than surgery, but that compares procedures and ignores his limited life expectancy and goals.\n**B. Drug therapy to ease his symptoms, forgoing any procedure.** Palliative care is considered for limited life expectancy, severe frailty or dementia and goals that avoid futile procedures, and it spares him periprocedural harms.\n**C. Surgical replacement, given its lower risk of repeat intervention.** Surgical replacement is favored for a longer life expectancy with no or few frailty markers, the opposite of his profile.\n**D. Defer any decision until psychiatric review excludes depression.** His wish for comfort and a home death is a goal of care to be honored, and nothing in his history points to depression.\n\nTrap: Transcatheter replacement tempts because it has lower stroke and bleeding rates than surgery, but with severe frailty, dementia and limited life expectancy, palliative care fits him better.\n\nReference · Hazzard 8e, pp. 1151–1153, Table 75-3.",
     "ref": "Hazzard 8e, pp. 1151–1153, Table 75-3",
     "images": [],
     "topic": 28,
@@ -145258,7 +145259,7 @@
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 75",
       "locator": "pp. 1151–1153, Table 75-3",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-13T23:56:58+02:00"
+      "changedAt": "2026-12-14T00:25:00+02:00"
     },
     "optionRationales": [
       [
@@ -145279,14 +145280,14 @@
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Surgical replacement, given its lower risk of repeat intervention.** Surgical replacement is favoured for a longer life expectancy with no or few frailty markers, the opposite of his profile."
+          "body": ". Surgical replacement, given its lower risk of repeat intervention.** Surgical replacement is favored for a longer life expectancy with no or few frailty markers, the opposite of his profile."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Defer any decision until psychiatric review excludes depression.** His wish for comfort and a home death is a goal of care to be honoured, and nothing in his history points to depression."
+          "body": ". Defer any decision until psychiatric review excludes depression.** His wish for comfort and a home death is a goal of care to be honored, and nothing in his history points to depression."
         }
       ]
     ],
@@ -163129,17 +163130,17 @@
     "kind": "practice",
     "q": "An 84-year-old woman with metastatic breast cancer is admitted with pneumonia. She says that what matters most to her is staying independent and returning to her own home. She asks whether she should have resuscitation if her heart stops in hospital. After reflecting her goals back to her and asking permission, which recommendation should her physician make?",
     "o": [
-      "Allow a natural death; about 7 in 100 older adults reach home",
-      "Attempt resuscitation; about 17 in 100 older adults reach home",
-      "Attempt resuscitation; her cancer leaves the outcome unchanged",
-      "Give no recommendation; the choice should rest with her"
+      "Allow a natural death, as few go home after resuscitation",
+      "Attempt resuscitation, as most older adults survive to discharge",
+      "Attempt resuscitation, as metastatic cancer does not worsen outcome",
+      "Give no recommendation, as the choice should rest with her alone"
     ],
     "c": 0,
     "accepted": [
       0
     ],
     "t": "Hazzard",
-    "explanation": "**When her goal is independence at home, the recommendation weighs how rarely in-hospital resuscitation achieves it: in adults over 65, 17% survive to discharge and 7% go home.** Metastatic cancer worsens these outcomes, so allowing a natural death is recommended, after asking permission.\n\n**A. Allow a natural death; about 7 in 100 older adults reach home.** Only about 7% of older adults given in-hospital resuscitation are discharged home, and metastatic cancer worsens the outcome, so it is unlikely to serve her goal.\n**B. Attempt resuscitation; about 17 in 100 older adults reach home.** About 17% survive to hospital discharge, but only 7% are discharged home, so this figure overstates her chance of reaching the goal she named.\n**C. Attempt resuscitation; her cancer leaves the outcome unchanged.** Serious conditions such as metastatic cancer, sepsis or multiple organ failure are associated with worse resuscitation outcomes, lowering her chance further.\n**D. Give no recommendation; the choice should rest with her.** After asking permission, the physician makes a recommendation aligned with her stated goals; withholding it leaves her to weigh outcomes she may not know.\n\nTrap: Attempting resuscitation because 17 in 100 reach home tempts, but 17% is survival to discharge; only 7% of older adults are discharged home.\n\nReference · Hazzard 8e, pp. 1052–1053, Table 67-5.",
+    "explanation": "**When her goal is independence at home, the recommendation weighs how rarely in-hospital resuscitation achieves it: few older adults survive to discharge and fewer still go home.** Metastatic cancer worsens these outcomes, so allowing a natural death is recommended, after asking permission.\n\n**A. Allow a natural death, as few go home after resuscitation.** Only a small minority of older adults given in-hospital resuscitation are discharged home, and metastatic cancer worsens the outcome, so it is unlikely to serve her goal.\n**B. Attempt resuscitation, as most older adults survive to discharge.** Only a minority of older adults survive in-hospital resuscitation to discharge, and fewer still return home, so it rarely reaches the goal she named.\n**C. Attempt resuscitation, as metastatic cancer does not worsen outcome.** Serious conditions such as metastatic cancer, sepsis or multiple organ failure are associated with worse resuscitation outcomes, lowering her chance further.\n**D. Give no recommendation, as the choice should rest with her alone.** After asking permission, the physician makes a recommendation aligned with her stated goals; withholding it leaves her to weigh outcomes she may not know.\n\nTrap: Attempting resuscitation because most older adults survive to discharge tempts, but only a minority survive to discharge and fewer still go home.\n\nReference · Hazzard 8e, pp. 1052–1053, Table 67-5.",
     "ref": "Hazzard 8e, pp. 1052–1053, Table 67-5",
     "images": [],
     "topic": 28,
@@ -163154,41 +163155,41 @@
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 67",
       "locator": "pp. 1052–1053, Table 67-5",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-13T23:56:58+02:00"
+      "changedAt": "2026-12-14T00:25:00+02:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Allow a natural death; about 7 in 100 older adults reach home.** Only about 7% of older adults given in-hospital resuscitation are discharged home, and metastatic cancer worsens the outcome, so it is unlikely to serve her goal."
+          "body": ". Allow a natural death, as few go home after resuscitation.** Only a small minority of older adults given in-hospital resuscitation are discharged home, and metastatic cancer worsens the outcome, so it is unlikely to serve her goal."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Attempt resuscitation; about 17 in 100 older adults reach home.** About 17% survive to hospital discharge, but only 7% are discharged home, so this figure overstates her chance of reaching the goal she named."
+          "body": ". Attempt resuscitation, as most older adults survive to discharge.** Only a minority of older adults survive in-hospital resuscitation to discharge, and fewer still return home, so it rarely reaches the goal she named."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Attempt resuscitation; her cancer leaves the outcome unchanged.** Serious conditions such as metastatic cancer, sepsis or multiple organ failure are associated with worse resuscitation outcomes, lowering her chance further."
+          "body": ". Attempt resuscitation, as metastatic cancer does not worsen outcome.** Serious conditions such as metastatic cancer, sepsis or multiple organ failure are associated with worse resuscitation outcomes, lowering her chance further."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Give no recommendation; the choice should rest with her.** After asking permission, the physician makes a recommendation aligned with her stated goals; withholding it leaves her to weigh outcomes she may not know."
+          "body": ". Give no recommendation, as the choice should rest with her alone.** After asking permission, the physician makes a recommendation aligned with her stated goals; withholding it leaves her to weigh outcomes she may not know."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**When her goal is independence at home, the recommendation weighs how rarely in-hospital resuscitation achieves it: in adults over 65, 17% survive to discharge and 7% go home.** Metastatic cancer worsens these outcomes, so allowing a natural death is recommended, after asking permission.\n"
+        "text": "**When her goal is independence at home, the recommendation weighs how rarely in-hospital resuscitation achieves it: few older adults survive to discharge and fewer still go home.** Metastatic cancer worsens these outcomes, so allowing a natural death is recommended, after asking permission.\n"
       },
       {
         "options": [
@@ -163211,7 +163212,7 @@
         ]
       },
       {
-        "text": "\nTrap: Attempting resuscitation because 17 in 100 reach home tempts, but 17% is survival to discharge; only 7% of older adults are discharged home.\n\nReference · Hazzard 8e, pp. 1052–1053, Table 67-5."
+        "text": "\nTrap: Attempting resuscitation because most older adults survive to discharge tempts, but only a minority survive to discharge and fewer still go home.\n\nReference · Hazzard 8e, pp. 1052–1053, Table 67-5."
       }
     ],
     "content_changed": true
@@ -164983,7 +164984,7 @@
       3
     ],
     "t": "Hazzard",
-    "explanation": "**Nutrition alone has never been shown to rebuild muscle or strength in frail older people after weight loss; progressive resistance training with up to 1.6 g/kg of protein daily may work best.** Even 1 to 2 weeks of bed rest causes noticeable loss of muscle mass and strength.\n\n**A. Oxandrolone with a high-protein, high-energy diet.** Oxandrolone is contraindicated in breast cancer and can cause hepatitis, hirsutism and fluid retention.\n**B. Protein up to 1.6 g/kg a day, starting exercise once weight returns.** Nutrition alone has never repleted muscle or strength in frail older people after recent weight loss, so delaying exercise wastes the recovery period.\n**C. 40 kcal/kg a day of energy while she rests at home.** Overfeeding does not prevent the muscle atrophy of inactivity, and the excess energy is converted to fat.\n**D. Progressive resistance training with protein up to 1.6 g/kg a day.** Combining progressive resistance training with a high-protein diet of up to 1.6 g/kg a day may be the most effective way to improve muscle mass.\n\nTrap: Protein first with exercise once weight returns tempts as rebuilding before loading, but nutrition alone has never restored muscle or strength in frail older people.\n\nReference · Hazzard 8e, pp. 407, 429.",
+    "explanation": "**Nutrition alone has never been shown to rebuild muscle or strength in frail older people after weight loss; progressive resistance training with up to 1.6 g/kg of protein daily may work best.** Even 1 to 2 weeks of bed rest causes noticeable loss of muscle mass and strength.\n\n**A. Oxandrolone with a high-protein, high-energy diet.** Oxandrolone is contraindicated in patients with breast or prostate cancer, and it can cause hepatitis, hirsutism and fluid retention.\n**B. Protein up to 1.6 g/kg a day, starting exercise once weight returns.** Nutrition alone has never repleted muscle or strength in frail older people after recent weight loss, so delaying exercise wastes the recovery period.\n**C. 40 kcal/kg a day of energy while she rests at home.** Overfeeding does not prevent the muscle atrophy of inactivity, and the excess energy is converted to fat.\n**D. Progressive resistance training with protein up to 1.6 g/kg a day.** Combining progressive resistance training with a high-protein diet of up to 1.6 g/kg a day may be the most effective way to improve muscle mass.\n\nTrap: Protein first with exercise once weight returns tempts as rebuilding before loading, but nutrition alone has never restored muscle or strength in frail older people.\n\nReference · Hazzard 8e, pp. 407, 429.",
     "ref": "Hazzard 8e, pp. 407, 429",
     "images": [],
     "topic": 26,
@@ -164997,14 +164998,14 @@
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 30",
       "locator": "pp. 407, 429",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-13T23:56:58+02:00"
+      "changedAt": "2026-12-14T00:25:00+02:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Oxandrolone with a high-protein, high-energy diet.** Oxandrolone is contraindicated in breast cancer and can cause hepatitis, hirsutism and fluid retention."
+          "body": ". Oxandrolone with a high-protein, high-energy diet.** Oxandrolone is contraindicated in patients with breast or prostate cancer, and it can cause hepatitis, hirsutism and fluid retention."
         }
       ],
       [
@@ -168469,11 +168470,11 @@
     "id": "mcq-6c1c6cc334fb14a3e8dd85c5",
     "sourceIndex": 1973,
     "kind": "practice",
-    "q": "An 80-year-old woman who lives independently had complete resection of a sigmoid colon cancer that reached the subserosa (T3), with 2 of 16 lymph nodes positive (N1) and no metastases on staging. Oxaliplatin-based adjuvant chemotherapy is planned, and she worries about nerve damage. What treatment duration is most appropriate?",
+    "q": "An 80-year-old woman who lives independently had complete resection of a sigmoid colon cancer that reached the subserosa (T3), with 2 of 16 lymph nodes positive (N1) and clear staging scans, which makes it low-risk stage 3 disease. Adjuvant capecitabine and oxaliplatin (CAPOX) is planned, and she worries about nerve damage. What treatment duration is most appropriate?",
     "o": [
       "6 months, as her tumor stage calls for the full course",
-      "6 months, as 3 months gave lower 5-year survival",
-      "3 months, as survival at 5 years matched 6 months",
+      "6 months, as 3 months fell short of noninferiority",
+      "3 months, as this regimen's survival matched 6 months",
       "3 months, as age-specific trial data favor it"
     ],
     "c": 2,
@@ -168481,8 +168482,8 @@
       2
     ],
     "t": "Hazzard",
-    "explanation": "**For resected stage III (lymph node-positive) colon cancer, 3 months of oxaliplatin-based adjuvant chemotherapy gave 5-year overall survival similar to 6 months, 82.4% against 82.8%, while many oncologists keep 6 months for T4 or N2 disease.** The shorter course suits older adults by reducing toxicity and helping them complete planned therapy, although age-specific data are not yet published.\n\n**A. 6 months, as her tumor stage calls for the full course.** Many oncologists keep the 6-month course for T4 or N2 disease, and her tumor, T3 with 2 positive nodes, is neither.\n**B. 6 months, as 3 months gave lower 5-year survival.** Survival was not lower with 3 months, at 82.4% against 82.8% at 5 years, so the shorter course is noninferior.\n**C. 3 months, as survival at 5 years matched 6 months.** In a pooled analysis of six trials, 5-year overall survival was 82.4% with 3 months and 82.8% with 6 months, establishing noninferiority of the shorter course.\n**D. 3 months, as age-specific trial data favor it.** Age-specific data from the duration trials have not yet been published, so the case for 3 months rests on overall noninferiority and lower toxicity.\n\nTrap: Three months because age-specific data favor it tempts with the right duration, but those data are not yet published; the case rests on equal overall survival and less toxicity.\n\nReference · Hazzard 8e, p. 1441.",
-    "ref": "Hazzard 8e, p. 1441",
+    "explanation": "**For low-risk stage 3 colon cancer treated with capecitabine and oxaliplatin (CAPOX), 3 months of adjuvant therapy gave 5-year overall survival similar to 6 months, 82.1% against 81.2%, with less nerve toxicity.** The 6-month course is kept for T4 or N2 disease.\n\n**A. 6 months, as her tumor stage calls for the full course.** Many oncologists keep the 6-month course for T4 or N2 disease, and her tumor, T3 with 2 positive nodes, is neither.\n**B. 6 months, as 3 months fell short of noninferiority.** Noninferiority of 3 months was not confirmed across all regimens, but the 5-year difference was only 0.4%, and with CAPOX survival was 82.1% after 3 months against 81.2% after 6 months.\n**C. 3 months, as this regimen's survival matched 6 months.** With CAPOX, 5-year overall survival was 82.1% after 3 months and 81.2% after 6 months, and a shorter course lowers toxicity and helps older adults complete planned therapy.\n**D. 3 months, as age-specific trial data favor it.** Age-specific data from the duration trials have not yet been published, so the case for 3 months rests on similar survival with CAPOX and lower toxicity.\n\nTrap: Six months because 3 months fell short of noninferiority tempts, since across all regimens it did, but with CAPOX survival after 3 months matched 6 months, and her T3 N1 tumor is low risk.\n\nReference · Hazzard 8e, p. 1441; André T et al., Lancet Oncol 2020;21:1620–1629.",
+    "ref": "Hazzard 8e, p. 1441; André T et al., Lancet Oncol 2020;21:1620–1629",
     "images": [],
     "topic": 26,
     "law": false,
@@ -168492,10 +168493,10 @@
     "sourceChecked": {
       "release": "v733",
       "route": "fix78-harden",
-      "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 92",
-      "locator": "p. 1441",
+      "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 92; André T et al., Lancet Oncol 2020",
+      "locator": "p. 1441; abstract, Findings and Interpretation",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-13T23:56:58+02:00"
+      "changedAt": "2026-12-14T00:25:00+02:00"
     },
     "content_changed": true,
     "optionRationales": [
@@ -168510,27 +168511,27 @@
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". 6 months, as 3 months gave lower 5-year survival.** Survival was not lower with 3 months, at 82.4% against 82.8% at 5 years, so the shorter course is noninferior."
+          "body": ". 6 months, as 3 months fell short of noninferiority.** Noninferiority of 3 months was not confirmed across all regimens, but the 5-year difference was only 0.4%, and with CAPOX survival was 82.1% after 3 months against 81.2% after 6 months."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". 3 months, as survival at 5 years matched 6 months.** In a pooled analysis of six trials, 5-year overall survival was 82.4% with 3 months and 82.8% with 6 months, establishing noninferiority of the shorter course."
+          "body": ". 3 months, as this regimen's survival matched 6 months.** With CAPOX, 5-year overall survival was 82.1% after 3 months and 81.2% after 6 months, and a shorter course lowers toxicity and helps older adults complete planned therapy."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". 3 months, as age-specific trial data favor it.** Age-specific data from the duration trials have not yet been published, so the case for 3 months rests on overall noninferiority and lower toxicity."
+          "body": ". 3 months, as age-specific trial data favor it.** Age-specific data from the duration trials have not yet been published, so the case for 3 months rests on similar survival with CAPOX and lower toxicity."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**For resected stage III (lymph node-positive) colon cancer, 3 months of oxaliplatin-based adjuvant chemotherapy gave 5-year overall survival similar to 6 months, 82.4% against 82.8%, while many oncologists keep 6 months for T4 or N2 disease.** The shorter course suits older adults by reducing toxicity and helping them complete planned therapy, although age-specific data are not yet published.\n"
+        "text": "**For low-risk stage 3 colon cancer treated with capecitabine and oxaliplatin (CAPOX), 3 months of adjuvant therapy gave 5-year overall survival similar to 6 months, 82.1% against 81.2%, with less nerve toxicity.** The 6-month course is kept for T4 or N2 disease.\n"
       },
       {
         "options": [
@@ -168553,7 +168554,7 @@
         ]
       },
       {
-        "text": "\nTrap: Three months because age-specific data favor it tempts with the right duration, but those data are not yet published; the case rests on equal overall survival and less toxicity.\n\nReference · Hazzard 8e, p. 1441."
+        "text": "\nTrap: Six months because 3 months fell short of noninferiority tempts, since across all regimens it did, but with CAPOX survival after 3 months matched 6 months, and her T3 N1 tumor is low risk.\n\nReference · Hazzard 8e, p. 1441; André T et al., Lancet Oncol 2020;21:1620–1629."
       }
     ]
   },
@@ -168561,19 +168562,19 @@
     "id": "mcq-06ca38fae66a4965da4e01c2",
     "sourceIndex": 1974,
     "kind": "practice",
-    "q": "An 80-year-old woman with metastatic gastric cancer lives alone, needs help with shopping and has chronic kidney disease (creatinine clearance 35 mL/min). The platinum-based combination proposed was tested in trials that reported no results by age. How should the treatment choice be approached?",
+    "q": "An 80-year-old woman with metastatic gastric cancer lives alone, needs help with shopping and has a creatinine clearance of 35 mL/min. She wants treatment if she can tolerate it. Which plan is most appropriate?",
     "o": [
-      "Base the choice on her age and the tumor histology",
-      "Defer oncology referral until a palliative care plan is set",
-      "Give the combination at full dose and duration",
-      "Weigh its toxicity against her comorbidity and function"
+      "A platinum combination at full dose, as trials enrolled older adults",
+      "No chemotherapy, as her age alone predicts poor tolerance",
+      "Oncology referral deferred, as palliative care should come first",
+      "A single agent, as she is frail with reduced kidney function"
     ],
     "c": 3,
     "accepted": [
       3
     ],
     "t": "Hazzard",
-    "explanation": "**When efficacy data specific to older adults are lacking, the choice should weigh each regimen's toxicities against the patient's comorbidities, functional status and social support, with early oncology referral.** In gastric cancer, single agents are less toxic than platinum-based combinations, and platinum must be dosed carefully because its renal clearance falls with age.\n\n**A. Base the choice on her age and the tumor histology.** Chronological age and histology leave out the comorbidity, function and social support that decide how well she will tolerate toxic treatment.\n**B. Defer oncology referral until a palliative care plan is set.** Early referral to an oncologist is advised to help with the decision, rather than referral after other plans are fixed.\n**C. Give the combination at full dose and duration.** Platinum-based combinations are more toxic than single agents, and platinum needs careful dosing because renal platinum clearance declines with age.\n**D. Weigh its toxicity against her comorbidity and function.** Without age-specific efficacy data, attention goes to the treatment's toxicities weighed against her comorbidities, function and social support.\n\nTrap: Full-dose combination therapy tempts because no older-adult data exist to justify changes, but platinum clearance falls with age and combinations are more toxic than single agents.\n\nReference · Hazzard 8e, pp. 1435, 1447.",
+    "explanation": "**When efficacy data specific to older adults are lacking, the choice weighs each regimen's toxicity against comorbidity, function and social support; in gastric cancer single agents are less toxic than platinum combinations and may suit older adults better.** Platinum clearance by the kidneys declines with age.\n\n**A. A platinum combination at full dose, as trials enrolled older adults.** Combination trials included adults 65 or older without analyzing response or toxicity in them, and platinum combinations are more toxic than single agents and need careful dosing as kidney clearance falls.\n**B. No chemotherapy, as her age alone predicts poor tolerance.** In a pooled analysis of advanced esophagogastric cancer, age did not predict survival, response or severe toxicity, so age alone does not rule treatment out.\n**C. Oncology referral deferred, as palliative care should come first.** Early referral to an oncologist is advised to help with the decision, rather than referral after other plans are fixed.\n**D. A single agent, as she is frail with reduced kidney function.** Single-agent therapy causes less toxicity than platinum combinations and may be better suited to older adults, fitting her frailty and reduced kidney function.\n\nTrap: A full-dose platinum combination tempts because trials enrolled older adults, but they were not analyzed by age, and platinum clearance falls with age.\n\nReference · Hazzard 8e, pp. 1435, 1447.",
     "ref": "Hazzard 8e, pp. 1435, 1447",
     "images": [],
     "topic": 28,
@@ -168587,41 +168588,41 @@
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 92",
       "locator": "pp. 1435, 1447",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-13T23:56:58+02:00"
+      "changedAt": "2026-12-14T00:25:00+02:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Base the choice on her age and the tumor histology.** Chronological age and histology leave out the comorbidity, function and social support that decide how well she will tolerate toxic treatment."
+          "body": ". A platinum combination at full dose, as trials enrolled older adults.** Combination trials included adults 65 or older without analyzing response or toxicity in them, and platinum combinations are more toxic than single agents and need careful dosing as kidney clearance falls."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Defer oncology referral until a palliative care plan is set.** Early referral to an oncologist is advised to help with the decision, rather than referral after other plans are fixed."
+          "body": ". No chemotherapy, as her age alone predicts poor tolerance.** In a pooled analysis of advanced esophagogastric cancer, age did not predict survival, response or severe toxicity, so age alone does not rule treatment out."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Give the combination at full dose and duration.** Platinum-based combinations are more toxic than single agents, and platinum needs careful dosing because renal platinum clearance declines with age."
+          "body": ". Oncology referral deferred, as palliative care should come first.** Early referral to an oncologist is advised to help with the decision, rather than referral after other plans are fixed."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Weigh its toxicity against her comorbidity and function.** Without age-specific efficacy data, attention goes to the treatment's toxicities weighed against her comorbidities, function and social support."
+          "body": ". A single agent, as she is frail with reduced kidney function.** Single-agent therapy causes less toxicity than platinum combinations and may be better suited to older adults, fitting her frailty and reduced kidney function."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**When efficacy data specific to older adults are lacking, the choice should weigh each regimen's toxicities against the patient's comorbidities, functional status and social support, with early oncology referral.** In gastric cancer, single agents are less toxic than platinum-based combinations, and platinum must be dosed carefully because its renal clearance falls with age.\n"
+        "text": "**When efficacy data specific to older adults are lacking, the choice weighs each regimen's toxicity against comorbidity, function and social support; in gastric cancer single agents are less toxic than platinum combinations and may suit older adults better.** Platinum clearance by the kidneys declines with age.\n"
       },
       {
         "options": [
@@ -168644,7 +168645,7 @@
         ]
       },
       {
-        "text": "\nTrap: Full-dose combination therapy tempts because no older-adult data exist to justify changes, but platinum clearance falls with age and combinations are more toxic than single agents.\n\nReference · Hazzard 8e, pp. 1435, 1447."
+        "text": "\nTrap: A full-dose platinum combination tempts because trials enrolled older adults, but they were not analyzed by age, and platinum clearance falls with age.\n\nReference · Hazzard 8e, pp. 1435, 1447."
       }
     ],
     "content_changed": true
@@ -168837,7 +168838,7 @@
     "id": "mcq-47d7e6a20d24afe3ad835297",
     "sourceIndex": 1977,
     "kind": "practice",
-    "q": "An 82-year-old woman with metastatic colorectal cancer, independent and with normal kidney function, prefers tablets at home to clinic infusions. Her oncologist suggests capecitabine instead of fluorouracil infusions with leucovorin, and she asks whether the tablets mean a weaker treatment. How should she be counselled?",
+    "q": "An 82-year-old woman with metastatic colorectal cancer, independent and with normal kidney function, prefers tablets at home to clinic infusions. Her oncologist suggests capecitabine instead of fluorouracil infusions with leucovorin, and she asks whether the tablets mean a weaker treatment. How should she be counseled?",
     "o": [
       "Lower efficacy, accepted for the ease of oral dosing",
       "Similar efficacy to monthly intravenous fluorouracil",
@@ -168863,7 +168864,7 @@
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 92",
       "locator": "p. 1443",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-13T23:56:58+02:00"
+      "changedAt": "2026-12-14T00:25:00+02:00"
     },
     "optionRationales": [
       [
@@ -176415,7 +176416,7 @@
     "id": "mcq-df8cad7b04fb2c606cfc60df",
     "sourceIndex": 2059,
     "kind": "practice",
-    "q": "A 79-year-old woman in hospital has an acute pulmonary embolism with blood pressure 132/78 mm Hg and oxygen saturation 95% on air. Her creatinine clearance is 22 mL/min, and 6 weeks ago she had a bleeding duodenal ulcer, now healed. Which initial anticoagulant regimen is best?",
+    "q": "A 79-year-old woman in hospital has an acute pulmonary embolism with blood pressure 132/78 mm Hg and oxygen saturation 95% on air. Her creatinine clearance is 12 mL/min, and 6 weeks ago she had a bleeding duodenal ulcer, now healed. Which initial anticoagulant regimen is best?",
     "o": [
       "Rivaroxaban 15 mg twice daily for 21 days, then 20 mg daily",
       "Dabigatran 150 mg twice daily after 5 days of parenteral therapy",
@@ -176427,8 +176428,8 @@
       3
     ],
     "t": "Hazzard",
-    "explanation": "**Unfractionated heparin suits renal insufficiency and high bleeding risk where rapid reversal may be needed; with a creatinine clearance of 22 mL/min, rivaroxaban and dabigatran are avoided.** It is given as an 80 U/kg bolus and an 18 U/kg/h infusion, checked every 6 hours until stable, and reversed with protamine.\n\n**A. Rivaroxaban 15 mg twice daily for 21 days, then 20 mg daily.** Rivaroxaban is avoided at a creatinine clearance below 30 mL/min, and hers is 22 mL/min.\n**B. Dabigatran 150 mg twice daily after 5 days of parenteral therapy.** Dabigatran is avoided below a creatinine clearance of 30 mL/min and also needs 5 days of parenteral anticoagulation first.\n**C. Warfarin alone, started at once without a heparin overlap.** Warfarin has a delayed effect and is overlapped with a parenteral anticoagulant for at least 5 days and until the international normalized ratio exceeds 2.0 for 24 hours.\n**D. Intravenous unfractionated heparin, 80 U/kg bolus then 18 U/kg/h.** Intravenous unfractionated heparin suits renal insufficiency and recent bleeding, can be stopped and reversed with protamine, and is monitored every 6 hours until stable.\n\nTrap: Rivaroxaban tempts because it starts without a parenteral lead-in, but it is avoided below a creatinine clearance of 30 mL/min.\n\nReference · Hazzard 8e, pp. 1520, 1522, Table 96-7.",
-    "ref": "Hazzard 8e, pp. 1520, 1522, Table 96-7",
+    "explanation": "**Unfractionated heparin suits renal insufficiency and high bleeding risk where rapid reversal may be needed; with a creatinine clearance of 12 mL/min, rivaroxaban and dabigatran are avoided.** It is given as an 80 U/kg bolus and an 18 U/kg/h infusion, checked every 6 hours until stable, and reversed with protamine.\n\n**A. Rivaroxaban 15 mg twice daily for 21 days, then 20 mg daily.** Rivaroxaban is avoided for venous thromboembolism treatment in severe kidney failure, and her creatinine clearance of 12 mL/min is below every threshold for its use.\n**B. Dabigatran 150 mg twice daily after 5 days of parenteral therapy.** Dabigatran is avoided below a creatinine clearance of 30 mL/min and also needs 5 days of parenteral anticoagulation first.\n**C. Warfarin alone, started at once without a heparin overlap.** Warfarin has a delayed effect and is overlapped with a parenteral anticoagulant for at least 5 days and until the international normalized ratio exceeds 2.0 for 24 hours.\n**D. Intravenous unfractionated heparin, 80 U/kg bolus then 18 U/kg/h.** Intravenous unfractionated heparin suits renal insufficiency and recent bleeding, can be stopped and reversed with protamine, and is monitored every 6 hours until stable.\n\nTrap: Rivaroxaban tempts because it starts without a parenteral lead-in, but at a creatinine clearance of 12 mL/min it is avoided.\n\nCurrent practice (not the book): The rivaroxaban label now avoids it for venous thromboembolism treatment only below a creatinine clearance of 15 mL/min, where the exam edition sets the cutoff at 30 mL/min (Xarelto prescribing information, 2026).\n\nReference · Hazzard 8e, pp. 1520, 1522, Table 96-7; Xarelto prescribing information 2026, section 2.",
+    "ref": "Hazzard 8e, pp. 1520, 1522, Table 96-7; Xarelto prescribing information 2026, section 2",
     "images": [],
     "topic": 4,
     "law": false,
@@ -176441,14 +176442,14 @@
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 96",
       "locator": "pp. 1520, 1522, Table 96-7",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-13T23:56:58+02:00"
+      "changedAt": "2026-12-14T00:25:00+02:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Rivaroxaban 15 mg twice daily for 21 days, then 20 mg daily.** Rivaroxaban is avoided at a creatinine clearance below 30 mL/min, and hers is 22 mL/min."
+          "body": ". Rivaroxaban 15 mg twice daily for 21 days, then 20 mg daily.** Rivaroxaban is avoided for venous thromboembolism treatment in severe kidney failure, and her creatinine clearance of 12 mL/min is below every threshold for its use."
         }
       ],
       [
@@ -176475,7 +176476,7 @@
     ],
     "explanationParts": [
       {
-        "text": "**Unfractionated heparin suits renal insufficiency and high bleeding risk where rapid reversal may be needed; with a creatinine clearance of 22 mL/min, rivaroxaban and dabigatran are avoided.** It is given as an 80 U/kg bolus and an 18 U/kg/h infusion, checked every 6 hours until stable, and reversed with protamine.\n"
+        "text": "**Unfractionated heparin suits renal insufficiency and high bleeding risk where rapid reversal may be needed; with a creatinine clearance of 12 mL/min, rivaroxaban and dabigatran are avoided.** It is given as an 80 U/kg bolus and an 18 U/kg/h infusion, checked every 6 hours until stable, and reversed with protamine.\n"
       },
       {
         "options": [
@@ -176498,7 +176499,7 @@
         ]
       },
       {
-        "text": "\nTrap: Rivaroxaban tempts because it starts without a parenteral lead-in, but it is avoided below a creatinine clearance of 30 mL/min.\n\nReference · Hazzard 8e, pp. 1520, 1522, Table 96-7."
+        "text": "\nTrap: Rivaroxaban tempts because it starts without a parenteral lead-in, but at a creatinine clearance of 12 mL/min it is avoided.\n\nCurrent practice (not the book): The rivaroxaban label now avoids it for venous thromboembolism treatment only below a creatinine clearance of 15 mL/min, where the exam edition sets the cutoff at 30 mL/min (Xarelto prescribing information, 2026).\n\nReference · Hazzard 8e, pp. 1520, 1522, Table 96-7; Xarelto prescribing information 2026, section 2."
       }
     ],
     "content_changed": true
@@ -192709,7 +192710,7 @@
       3
     ],
     "t": "2022-Jun-Subspec",
-    "explanation": "**The ABCD2 score rates short-term stroke risk after a transient ischemic attack, and the 62-year-old with diabetes, raised presenting pressure and 1 hour of unilateral weakness scores highest, 7 points.** Age 60 or older, presenting blood pressure above 140/90 mm Hg and diabetes score 1 each; unilateral weakness scores 2 and isolated speech disturbance 1; 60 minutes or more scores 2 and 10 to 59 minutes 1; 4 or more is high risk.\n\n**A. בן 70, ברקע יתר לחץ דם, מחלת לב איסכמית, לחץ דם 138/88, שבמהלך האירוע הייתה לו הפרעה בדיבור ללא חולשת צד שחלפה לאחר 50 דקות.** Age, an isolated speech disturbance and 50 minutes give 3 points in all, since a presenting pressure of 138/88 mm Hg and a past history of hypertension or heart disease add nothing.\n**B. בן 62, ברקע מחלת ריאות חסימתית, סוכרת ולחץ דם, לחצי דם 148/90, שבמהלך האירוע הייתה לו חולשה קלה בצד ימין שחלפה לאחר שעה.** Age, a presenting systolic pressure above 140 mm Hg, unilateral weakness, 60 minutes and diabetes give 7 points, the top of the scale, with about a 22% 3-month stroke risk.\n**C. בן 75, ברקע מחלת ריאות כרונית, יתר לחץ דם, מחלת לב איסכמית, לחצי דם 150/80, שבמהלך האירוע הייתה לו הפרעה בדיבור שחלפה לאחר 30 דקות.** Age, a systolic pressure of 150 mm Hg, speech disturbance without weakness and 30 minutes give 4 points, about an 8% 3-month stroke risk.\n**D. בן 90, ברקע יתר לחץ דם, לחצי דם 130/70, שבמהלך האירוע הייתה לו חולשה קלה מצד שמאל שחלפה אחרי שעתיים.** Age, unilateral weakness and 2 hours give 5 points, about a 12% 3-month stroke risk, since a pressure of 130/70 mm Hg and no diabetes add nothing.\n\nTrap: The 90-year-old with 2 hours of weakness tempts because great age seems the main risk, but age scores 1 point at any age over 60, so without diabetes or raised pressure he reaches 5, below 7.\n\nKey note: The ABCD2 table gives the 90-year-old 5 points, about a 12% 3-month stroke risk, whereas the 62-year-old scores 7, about 22%, or 6 if a 1-hour attack is placed in the 10 to 59 minute band, so the scale does not rank the two as equal.\n\nReference · Hazzard 8e, p. 957; Harrison 22e, Ch. 438, p. 3448, Table 438-5.",
+    "explanation": "**The ABCD2 score rates short-term stroke risk after a transient ischemic attack, and the 62-year-old with diabetes, raised presenting pressure and 1 hour of unilateral weakness scores highest, 7 points.** Age 60 or older, presenting blood pressure above 140/90 mm Hg and diabetes score 1 each; unilateral weakness scores 2 and isolated speech disturbance 1; 60 minutes or more scores 2 and 10 to 59 minutes 1; 4 or more is high risk.\n\n**A. בן 70, ברקע יתר לחץ דם, מחלת לב איסכמית, לחץ דם 138/88, שבמהלך האירוע הייתה לו הפרעה בדיבור ללא חולשת צד שחלפה לאחר 50 דקות.** Age, an isolated speech disturbance and 50 minutes give 3 points in all, since a presenting pressure of 138/88 mm Hg and a past history of hypertension or heart disease add nothing.\n**B. בן 62, ברקע מחלת ריאות חסימתית, סוכרת ולחץ דם, לחצי דם 148/90, שבמהלך האירוע הייתה לו חולשה קלה בצד ימין שחלפה לאחר שעה.** Age, a presenting systolic pressure above 140 mm Hg, unilateral weakness, 60 minutes and diabetes give 7 points, the top of the scale, with about a 22% 3-month stroke risk.\n**C. בן 75, ברקע מחלת ריאות כרונית, יתר לחץ דם, מחלת לב איסכמית, לחצי דם 150/80, שבמהלך האירוע הייתה לו הפרעה בדיבור שחלפה לאחר 30 דקות.** Age, a systolic pressure of 150 mm Hg, speech disturbance without weakness and 30 minutes give 4 points, about an 8% 3-month stroke risk.\n**D. בן 90, ברקע יתר לחץ דם, לחצי דם 130/70, שבמהלך האירוע הייתה לו חולשה קלה מצד שמאל שחלפה אחרי שעתיים.** Age, unilateral weakness and 2 hours give 5 points, about a 12% 3-month stroke risk, since a pressure of 130/70 mm Hg and no diabetes add nothing.\n\nTrap: The 90-year-old with 2 hours of weakness tempts because great age seems the main risk, but age scores 1 point at any age over 60, so without diabetes or raised pressure he reaches 5, below 7.\n\nReference · Hazzard 8e, p. 957; Harrison 22e, Ch. 438, p. 3448, Table 438-5.",
     "ref": "Harrison · p. 3087 · Table 420.5",
     "images": [],
     "topic": 20,
@@ -192781,7 +192782,7 @@
         ]
       },
       {
-        "text": "\nTrap: The 90-year-old with 2 hours of weakness tempts because great age seems the main risk, but age scores 1 point at any age over 60, so without diabetes or raised pressure he reaches 5, below 7.\n\nKey note: The ABCD2 table gives the 90-year-old 5 points, about a 12% 3-month stroke risk, whereas the 62-year-old scores 7, about 22%, or 6 if a 1-hour attack is placed in the 10 to 59 minute band, so the scale does not rank the two as equal.\n\nReference · Hazzard 8e, p. 957; Harrison 22e, Ch. 438, p. 3448, Table 438-5."
+        "text": "\nTrap: The 90-year-old with 2 hours of weakness tempts because great age seems the main risk, but age scores 1 point at any age over 60, so without diabetes or raised pressure he reaches 5, below 7.\n\nReference · Hazzard 8e, p. 957; Harrison 22e, Ch. 438, p. 3448, Table 438-5."
       }
     ],
     "sourceOptionOrder": true
@@ -194133,7 +194134,7 @@
       2
     ],
     "t": "2023-Jun-Subspec",
-    "explanation": "**Telegraphic, effortful speech with intact comprehension and poor repetition is nonfluent (Broca) aphasia, from a posterior-inferior frontal stroke in the left middle cerebral artery territory.** Aphasias are classified by fluency, comprehension and repetition, and superior-division infarcts pair expressive aphasia with contralateral weakness.\n\n**A. FLUENT APHASIA.** Fluent (Wernicke) aphasia has fluent speech with poor comprehension, whereas he follows commands and speaks in effortful fragments.\n**B. CONDUCTION APHASIA.** Conduction aphasia shares good comprehension and poor repetition but keeps speech fluent, unlike his telegraphic output.\n**C. NON FLUENT APHASIA.** Nonfluent, telegraphic speech with good comprehension and poor repetition defines Broca aphasia, and his right arm weakness fits a left superior-division infarct.\n**D. ANOMIC APHASIA.** Anomic aphasia is a mild nonfluent aphasia of word-finding difficulty, far milder than his telegraphic output with failed repetition.\n\nTrap: Conduction aphasia tempts because comprehension is intact and repetition fails, but its speech is fluent, whereas his is telegraphic and effortful.\n\nReference · Stroke Rehabilitation Clinician Handbook 2020, Module 1, pp. 11–13; Hazzard 8e, p. 958.",
+    "explanation": "**Telegraphic, effortful speech with intact comprehension and poor repetition is nonfluent (Broca) aphasia, from a posterior-inferior frontal stroke in the left middle cerebral artery territory.** Aphasias are classified by fluency, comprehension and repetition, and superior-division infarcts pair expressive aphasia with contralateral weakness.\n\n**A. FLUENT APHASIA.** Fluent (Wernicke) aphasia has fluent speech with poor comprehension, whereas he follows commands and speaks in effortful fragments.\n**B. CONDUCTION APHASIA.** Conduction aphasia shares good comprehension and poor repetition but keeps speech fluent, unlike his telegraphic output.\n**C. NON FLUENT APHASIA.** Nonfluent, telegraphic speech with good comprehension and poor repetition defines Broca aphasia, and his right arm weakness fits a left superior-division infarct.\n**D. ANOMIC APHASIA.** Anomic aphasia is a fluent aphasia that keeps comprehension and repetition intact and impairs naming and word finding, whereas he speaks in effortful fragments and cannot repeat.\n\nTrap: Conduction aphasia tempts because comprehension is intact and repetition fails, but its speech is fluent, whereas his is telegraphic and effortful.\n\nReference · Stroke Rehabilitation Clinician Handbook 2020, Module 1, pp. 11–13; Harrison 22e, Ch. 32, pp. 201–202, Table 32-1; Hazzard 8e, p. 958.",
     "ref": "Stroke Rehabilitation Clinician Handbook 2020 · p. 12",
     "images": [],
     "topic": 20,
@@ -194172,7 +194173,7 @@
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". ANOMIC APHASIA.** Anomic aphasia is a mild nonfluent aphasia of word-finding difficulty, far milder than his telegraphic output with failed repetition."
+          "body": ". ANOMIC APHASIA.** Anomic aphasia is a fluent aphasia that keeps comprehension and repetition intact and impairs naming and word finding, whereas he speaks in effortful fragments and cannot repeat."
         }
       ]
     ],
@@ -194201,7 +194202,7 @@
         ]
       },
       {
-        "text": "\nTrap: Conduction aphasia tempts because comprehension is intact and repetition fails, but its speech is fluent, whereas his is telegraphic and effortful.\n\nReference · Stroke Rehabilitation Clinician Handbook 2020, Module 1, pp. 11–13; Hazzard 8e, p. 958."
+        "text": "\nTrap: Conduction aphasia tempts because comprehension is intact and repetition fails, but its speech is fluent, whereas his is telegraphic and effortful.\n\nReference · Stroke Rehabilitation Clinician Handbook 2020, Module 1, pp. 11–13; Harrison 22e, Ch. 32, pp. 201–202, Table 32-1; Hazzard 8e, p. 958."
       }
     ]
   },
@@ -195240,7 +195241,7 @@
       2
     ],
     "t": "2023-Jun-Subspec",
-    "explanation": "**Gait instability, incontinence and memory decline weeks after subarachnoid hemorrhage point to delayed hydrocephalus; once computed tomography excludes a new bleed, lumbar puncture with drainage of cerebrospinal fluid tests it.** Delayed hydrocephalus appears days to weeks after the hemorrhage and may need a ventriculoperitoneal shunt.\n\n**A. טיפול ב-DONEPEZIL.** Donepezil treats Alzheimer disease, but his memory decline is part of a hydrocephalus triad with gait and bladder disturbance after hemorrhage, which needs drainage of cerebrospinal fluid.\n**B. טיפול ב-LEVODOPA.** Normal pressure hydrocephalus responds poorly to levodopa, a feature that separates it from Parkinson disease.\n**C. LUMBAR PUNCTURE.** Removing 30 to 50 mL of cerebrospinal fluid by lumbar puncture can bring transient improvement in gait or cognition, and evaluation around lumbar drainage is the most reliable guide to shunting.\n**D. בדיקת EEG.** An electroencephalogram records cortical electrical activity to look for seizures and cannot show the disturbed absorption of cerebrospinal fluid behind his triad.\n\nTrap: Donepezil treatment (טיפול ב-DONEPEZIL) tempts because memory is declining, but the memory loss comes with gait instability and incontinence after hemorrhage, the triad of hydrocephalus that needs drainage.\n\nReference · Hazzard 8e, pp. 940, 978; Harrison 22e, Ch. 442, p. 3483.",
+    "explanation": "**Gait instability, incontinence and memory decline weeks after subarachnoid hemorrhage point to delayed hydrocephalus; once computed tomography excludes a new bleed, lumbar puncture with drainage of cerebrospinal fluid tests it.** Delayed hydrocephalus appears days to weeks after the hemorrhage and may need a ventriculoperitoneal shunt.\n\n**A. טיפול ב-DONEPEZIL.** Donepezil treats Alzheimer disease, but his memory decline is part of a hydrocephalus triad with gait and bladder disturbance after hemorrhage, which needs drainage of cerebrospinal fluid.\n**B. טיפול ב-LEVODOPA.** Normal pressure hydrocephalus responds poorly to levodopa, a feature that separates it from Parkinson disease.\n**C. LUMBAR PUNCTURE.** Removing 30 to 50 mL of cerebrospinal fluid by lumbar puncture can bring transient improvement in gait or cognition, and evaluation around lumbar drainage is the most reliable guide to shunting.\n**D. בדיקת EEG.** An electroencephalogram records cortical electrical activity to look for seizures and cannot show the disturbed absorption of cerebrospinal fluid behind his triad.\n\nTrap: טיפול ב-DONEPEZIL מפתה בגלל ירידת הזיכרון, אבל ירידת הזיכרון מופיעה יחד עם קשיי הליכה ובעיות בשליטה על סוגרים שבועות אחרי דימום תת-עכבישי, השלישייה של הידרוצפלוס שמחייבת ניקוז של נוזל השדרה.\n\nReference · Hazzard 8e, pp. 940, 978; Harrison 22e, Ch. 442, p. 3483.",
     "ref": "Hazzard 8e · p. 978",
     "images": [],
     "topic": 20,
@@ -195309,7 +195310,7 @@
         ]
       },
       {
-        "text": "\nTrap: Donepezil treatment (טיפול ב-DONEPEZIL) tempts because memory is declining, but the memory loss comes with gait instability and incontinence after hemorrhage, the triad of hydrocephalus that needs drainage.\n\nReference · Hazzard 8e, pp. 940, 978; Harrison 22e, Ch. 442, p. 3483."
+        "text": "\nTrap: טיפול ב-DONEPEZIL מפתה בגלל ירידת הזיכרון, אבל ירידת הזיכרון מופיעה יחד עם קשיי הליכה ובעיות בשליטה על סוגרים שבועות אחרי דימום תת-עכבישי, השלישייה של הידרוצפלוס שמחייבת ניקוז של נוזל השדרה.\n\nReference · Hazzard 8e, pp. 940, 978; Harrison 22e, Ch. 442, p. 3483."
       }
     ]
   },
@@ -204297,7 +204298,7 @@
       1
     ],
     "t": "2024-May-Subspec",
-    "explanation": "**In older adults, seizures arise mainly from cerebrovascular disease, trauma, tumors and degenerative disease such as Alzheimer disease, and acute seizures within 24 hours of stroke are more common after hemorrhagic than ischemic stroke.** Cerebrovascular disease may account for about 50% of new epilepsy after age 65, and chronic seizures follow all forms of stroke.\n\n**A. פרכוסים אקוטיים שכיחים יותר בזמן שבץ מוחי דימומי לעומת שבץ איסכמי.** Acute poststroke seizures, within the first 24 hours, are more common after hemorrhagic than after ischemic stroke.\n**B. דמנציה על רקע אלצהיימר מהווה גורם סיכון להופעת פרכוסים.** Alzheimer disease and other degenerative brain diseases are listed causes of seizures in older adults, so this statement is also true.\n**C. פרכוסים כרוניים שכיחים יותר לאחר שבץ מוחי איסכמי לעומת שבץ מוחי דימומי.** Chronic seizures appear months to years after the stroke and are associated with all forms of stroke, so ischemic stroke does not carry the higher rate.\n**D. היפרקלמיה מהווה גורם סיכון להופעת פרכוסים.** Hyperkalemia is an emergency through its effects on the heart, and its clinical features are arrhythmias and ascending paralysis rather than seizures.\n\nTrap: Chronic seizures after ischemic stroke tempt because ischemic stroke is commoner, but late seizures follow all forms of stroke; it is acute seizures that are more frequent after hemorrhage.\n\nReference · Harrison 22e, Ch. 436, pp. 3413–3414, Table 436-4, and Ch. 56, p. 359.",
+    "explanation": "**In older adults, seizures arise mainly from cerebrovascular disease, trauma, tumors and degenerative disease, and acute seizures within 24 hours of stroke are more common after hemorrhagic than ischemic stroke.** Cerebrovascular disease may account for about 50% of new epilepsy after age 65, and chronic seizures follow all forms of stroke.\n\n**A. פרכוסים אקוטיים שכיחים יותר בזמן שבץ מוחי דימומי לעומת שבץ איסכמי.** Acute poststroke seizures, within the first 24 hours, are more common after hemorrhagic than after ischemic stroke.\n**B. דמנציה על רקע אלצהיימר מהווה גורם סיכון להופעת פרכוסים.** Alzheimer disease and other degenerative brain diseases sit beside cerebrovascular disease, trauma and tumors among the causes of seizures in older adults.\n**C. פרכוסים כרוניים שכיחים יותר לאחר שבץ מוחי איסכמי לעומת שבץ מוחי דימומי.** Chronic seizures appear months to years after the stroke and are associated with all forms of stroke, so ischemic stroke does not carry the higher rate.\n**D. היפרקלמיה מהווה גורם סיכון להופעת פרכוסים.** Hyperkalemia is an emergency through its effects on the heart, and its clinical features are arrhythmias and ascending paralysis rather than seizures.\n\nTrap: Chronic seizures after ischemic stroke tempt because ischemic stroke is commoner, but late seizures follow all forms of stroke; it is acute seizures that are more frequent after hemorrhage.\n\nKey note: The seizure-causes table gives degenerative disease such as Alzheimer disease as a cause of seizures in older adults, so the dementia statement is true as well. The answer key after appeals accepts it beside the hemorrhagic-stroke statement.\n\nReference · Harrison 22e, Ch. 436, pp. 3413–3414, Table 436-4, and Ch. 56, p. 359.",
     "ref": "Harrison · ch. 425 · pp. 3310 · Harrison 425-4",
     "images": [],
     "topic": 20,
@@ -204331,7 +204332,7 @@
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". דמנציה על רקע אלצהיימר מהווה גורם סיכון להופעת פרכוסים.** Alzheimer disease and other degenerative brain diseases are listed causes of seizures in older adults, so this statement is also true."
+          "body": ". דמנציה על רקע אלצהיימר מהווה גורם סיכון להופעת פרכוסים.** Alzheimer disease and other degenerative brain diseases sit beside cerebrovascular disease, trauma and tumors among the causes of seizures in older adults."
         }
       ],
       [
@@ -204351,7 +204352,7 @@
     ],
     "explanationParts": [
       {
-        "text": "**In older adults, seizures arise mainly from cerebrovascular disease, trauma, tumors and degenerative disease such as Alzheimer disease, and acute seizures within 24 hours of stroke are more common after hemorrhagic than ischemic stroke.** Cerebrovascular disease may account for about 50% of new epilepsy after age 65, and chronic seizures follow all forms of stroke.\n"
+        "text": "**In older adults, seizures arise mainly from cerebrovascular disease, trauma, tumors and degenerative disease, and acute seizures within 24 hours of stroke are more common after hemorrhagic than ischemic stroke.** Cerebrovascular disease may account for about 50% of new epilepsy after age 65, and chronic seizures follow all forms of stroke.\n"
       },
       {
         "options": [
@@ -204374,7 +204375,7 @@
         ]
       },
       {
-        "text": "\nTrap: Chronic seizures after ischemic stroke tempt because ischemic stroke is commoner, but late seizures follow all forms of stroke; it is acute seizures that are more frequent after hemorrhage.\n\nReference · Harrison 22e, Ch. 436, pp. 3413–3414, Table 436-4, and Ch. 56, p. 359."
+        "text": "\nTrap: Chronic seizures after ischemic stroke tempt because ischemic stroke is commoner, but late seizures follow all forms of stroke; it is acute seizures that are more frequent after hemorrhage.\n\nKey note: The seizure-causes table gives degenerative disease such as Alzheimer disease as a cause of seizures in older adults, so the dementia statement is true as well. The answer key after appeals accepts it beside the hemorrhagic-stroke statement.\n\nReference · Harrison 22e, Ch. 436, pp. 3413–3414, Table 436-4, and Ch. 56, p. 359."
       }
     ],
     "sourceOptionOrder": true
@@ -219833,7 +219834,7 @@
       3
     ],
     "t": "2024-Sep-Subspec",
-    "explanation": "**At a body mass index of 19.2, a low serum albumin would mark inflammation and a higher risk of undernutrition, illness and death, while a recent weight history shows whether her low weight is new.** A weight loss of 5% in 3 months signals a serious problem.\n\n**A. בדיקת דם לרמת אלבומין.** A persistently low albumin, without liver, heart, kidney or gut protein loss, probably reflects ongoing inflammation and marks risk of undernutrition, illness and death.\n**B. בדיקת דם לרמת פר-אלבומין.** With a half-life of 2 to 3 days, prealbumin tracks the adequacy of nutrition support; failure to rise by at least 20 mg/L in a week signals inadequate intake or inflammation.\n**C. למדוד היקף שרירי ידיים.** Muscle loss is one of the clinical characteristics of malnutrition, which needs at least two, but a single arm measurement cannot show whether her low weight is recent.\n**D. לברר לגבי ירידה במשקל לאחרונה.** A careful weight history is a core part of the nutrition screen, and a loss of 5% in 3 months or 10% over 6 months to 3 years signals a potentially serious problem.\n\nTrap: Prealbumin tempts as a sharper nutritional marker than albumin, but its short half-life suits monitoring nutrition support rather than this first assessment.\n\nKey note: Hazzard calls a careful weight history possibly the most important component of the nutrition screen and gives a random serum albumin low sensitivity and specificity as a nutritional indicator, so its text favors asking about recent weight loss rather than measuring albumin.\n\nReference · Hazzard 8e, pp. 422–424.",
+    "explanation": "**At a body mass index of 19.2, a serum albumin completes her nutrition assessment: without liver, heart, kidney or gut protein loss, a persistently low level marks ongoing inflammation and risk of undernutrition, illness and death.**\n\n**A. בדיקת דם לרמת אלבומין.** A persistently low albumin, without liver, heart, kidney or gut protein loss, probably reflects ongoing inflammation and marks a patient at risk of undernutrition and of higher morbidity and mortality.\n**B. בדיקת דם לרמת פר-אלבומין.** With a half-life of 2 to 3 days, prealbumin tracks the adequacy of nutrition support; failure to rise by at least 20 mg/L in a week signals inadequate intake or inflammation.\n**C. למדוד היקף שרירי ידיים.** Muscle loss is one of the clinical characteristics of malnutrition, which needs at least two, so a single arm measurement cannot complete the assessment.\n**D. לברר לגבי ירידה במשקל לאחרונה.** A weight history rests on the patient's own account, which is often inaccurate, so it needs prior recorded weights, whereas the albumin is a measured risk marker available now.\n\nTrap: Prealbumin tempts as a sharper nutritional marker than albumin, but its short half-life suits monitoring nutrition support rather than this first assessment.\n\nKey note: The chapter calls a careful weight history possibly the most important component of the nutrition screen and gives a random serum albumin low sensitivity and specificity, so it favors asking about recent weight loss. The answer key after appeals accepts that choice too.\n\nReference · Hazzard 8e, pp. 422–424.",
     "ref": "Hazzard 8e · p. 424",
     "images": [],
     "topic": 9,
@@ -219863,7 +219864,7 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". בדיקת דם לרמת אלבומין.** A persistently low albumin, without liver, heart, kidney or gut protein loss, probably reflects ongoing inflammation and marks risk of undernutrition, illness and death."
+          "body": ". בדיקת דם לרמת אלבומין.** A persistently low albumin, without liver, heart, kidney or gut protein loss, probably reflects ongoing inflammation and marks a patient at risk of undernutrition and of higher morbidity and mortality."
         }
       ],
       [
@@ -219877,20 +219878,20 @@
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". למדוד היקף שרירי ידיים.** Muscle loss is one of the clinical characteristics of malnutrition, which needs at least two, but a single arm measurement cannot show whether her low weight is recent."
+          "body": ". למדוד היקף שרירי ידיים.** Muscle loss is one of the clinical characteristics of malnutrition, which needs at least two, so a single arm measurement cannot complete the assessment."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". לברר לגבי ירידה במשקל לאחרונה.** A careful weight history is a core part of the nutrition screen, and a loss of 5% in 3 months or 10% over 6 months to 3 years signals a potentially serious problem."
+          "body": ". לברר לגבי ירידה במשקל לאחרונה.** A weight history rests on the patient's own account, which is often inaccurate, so it needs prior recorded weights, whereas the albumin is a measured risk marker available now."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**At a body mass index of 19.2, a low serum albumin would mark inflammation and a higher risk of undernutrition, illness and death, while a recent weight history shows whether her low weight is new.** A weight loss of 5% in 3 months signals a serious problem.\n"
+        "text": "**At a body mass index of 19.2, a serum albumin completes her nutrition assessment: without liver, heart, kidney or gut protein loss, a persistently low level marks ongoing inflammation and risk of undernutrition, illness and death.**\n"
       },
       {
         "options": [
@@ -219913,7 +219914,7 @@
         ]
       },
       {
-        "text": "\nTrap: Prealbumin tempts as a sharper nutritional marker than albumin, but its short half-life suits monitoring nutrition support rather than this first assessment.\n\nKey note: Hazzard calls a careful weight history possibly the most important component of the nutrition screen and gives a random serum albumin low sensitivity and specificity as a nutritional indicator, so its text favors asking about recent weight loss rather than measuring albumin.\n\nReference · Hazzard 8e, pp. 422–424."
+        "text": "\nTrap: Prealbumin tempts as a sharper nutritional marker than albumin, but its short half-life suits monitoring nutrition support rather than this first assessment.\n\nKey note: The chapter calls a careful weight history possibly the most important component of the nutrition screen and gives a random serum albumin low sensitivity and specificity, so it favors asking about recent weight loss. The answer key after appeals accepts that choice too.\n\nReference · Hazzard 8e, pp. 422–424."
       }
     ],
     "sourceOptionOrder": true
@@ -262787,7 +262788,7 @@
       2
     ],
     "t": "Hazzard",
-    "explanation": "**Older adults are disproportionately underrepresented in the clinical trials from which treatment standards are derived, so estimates of benefit and toxicity for them are less certain.** Barriers include restrictive eligibility criteria, provider bias, limited patient and caregiver knowledge, social determinants of health and caregiver burden.\n\n**A. Older adults are enrolled in proportion to their cancer rates.** Older adults make up a far smaller share of cancer trial participants than of patients diagnosed with cancer.\n**B. Treatment standards were derived mainly from trials of older adults.** Treatments for these cancers were developed primarily in younger adults, the reverse of this claim.\n**C. Older adults are underrepresented in the trials behind standards.** Treatment standards come from trials in which older adults are underrepresented, leaving limited guidance on benefit and toxicity at her age.\n**D. Colon tumors in older adults differ in their mutation profile.** The distribution and prognostic effect of age did not differ by tumor mutation status, so tumor biology does not explain the gap in evidence.\n\nTrap: Enrolment in proportion to cancer rates tempts as the fair design trials aim for, but older adults are a far smaller share of trial participants than of patients diagnosed.\n\nReference · Hazzard 8e, pp. 1435–1436, 1444.",
+    "explanation": "**Older adults are disproportionately underrepresented in the clinical trials from which treatment standards are derived, so estimates of benefit and toxicity for them are less certain.** Barriers include restrictive eligibility criteria, provider bias, limited patient and caregiver knowledge, social determinants of health and caregiver burden.\n\n**A. Older adults are enrolled in proportion to their cancer rates.** Older adults make up a far smaller share of cancer trial participants than of patients diagnosed with cancer.\n**B. Treatment standards were derived mainly from trials of older adults.** Treatments for these cancers were developed primarily in younger adults, the reverse of this claim.\n**C. Older adults are underrepresented in the trials behind standards.** Treatment standards come from trials in which older adults are underrepresented, leaving limited guidance on benefit and toxicity at her age.\n**D. Colon tumors in older adults differ in their mutation profile.** The distribution and prognostic effect of age did not differ by tumor mutation status, so tumor biology does not explain the gap in evidence.\n\nTrap: Enrollment in proportion to cancer rates tempts as the fair design trials aim for, but older adults are a far smaller share of trial participants than of patients diagnosed.\n\nReference · Hazzard 8e, pp. 1435–1436, 1444.",
     "ref": "Hazzard 8e, pp. 1435–1436, 1444",
     "images": [],
     "topic": 26,
@@ -262852,7 +262853,7 @@
         ]
       },
       {
-        "text": "\nTrap: Enrolment in proportion to cancer rates tempts as the fair design trials aim for, but older adults are a far smaller share of trial participants than of patients diagnosed.\n\nReference · Hazzard 8e, pp. 1435–1436, 1444."
+        "text": "\nTrap: Enrollment in proportion to cancer rates tempts as the fair design trials aim for, but older adults are a far smaller share of trial participants than of patients diagnosed.\n\nReference · Hazzard 8e, pp. 1435–1436, 1444."
       }
     ],
     "sourceChecked": {
@@ -262861,7 +262862,7 @@
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 92",
       "locator": "pp. 1435–1436, 1444",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-13T23:56:58+02:00"
+      "changedAt": "2026-12-14T00:25:00+02:00"
     },
     "content_changed": true
   },
@@ -263245,19 +263246,19 @@
     "id": "mcq-279699f705a7b77a9d432713",
     "sourceIndex": 4843,
     "kind": "practice",
-    "q": "A 78-year-old woman who is fit and independent, with treated hypertension as her one chronic condition, has had a stage 3 colon cancer resected. Her oncologist plans adjuvant fluoropyrimidine therapy and asks whether to add oxaliplatin. How should the oxaliplatin decision be framed?",
+    "q": "A 78-year-old woman with type 2 diabetes, painful diabetic neuropathy in both feet and a fall last winter has had a stage 3 colon cancer resected. Adjuvant fluoropyrimidine therapy is planned, and her oncologist asks whether to add oxaliplatin. Which decision is best?",
     "o": [
-      "Add it, since older subgroups gained survival from it",
-      "Add it, since its neuropathy is milder in older patients",
-      "Skip chemotherapy, since adjuvant benefit fades with age",
-      "Weigh it, since older subgroups showed no added survival"
+      "Add oxaliplatin, since older subgroups gained survival",
+      "Add oxaliplatin, since its neuropathy is milder with age",
+      "Give no chemotherapy, since benefit fades with age",
+      "Omit oxaliplatin, since its nerve harm outweighs gain"
     ],
     "c": 3,
     "accepted": [
       3
     ],
     "t": "Hazzard",
-    "explanation": "**In older adults, adding oxaliplatin to fluoropyrimidine adjuvant therapy has no proven survival benefit, so it is weighed case by case and considered for fit adults with minimal comorbidities.** Subgroups aged 70 to 75 in one trial and 70 or older in another showed no added survival, and a pooled analysis of seven adjuvant trials showed no disease-free or overall survival benefit in older adults.\n\n**A. Add it, since older subgroups gained survival from it.** The older subgroups showed no survival advantage from adding oxaliplatin, although the fluoropyrimidine benefit persisted.\n**B. Add it, since its neuropathy is milder in older patients.** Oxaliplatin neuropathy is a particular hazard in older adults, raising the risk of falls and limiting function.\n**C. Skip chemotherapy, since adjuvant benefit fades with age.** Postoperative chemotherapy in stage 3 colon cancer gives older adults the same clinical benefit as younger ones, so fluoropyrimidine therapy should not be dropped for age.\n**D. Weigh it, since older subgroups showed no added survival.** Several older-subgroup and pooled analyses found no added survival from oxaliplatin, so it is considered for fit adults with minimal comorbidities and weighed against its toxicity.\n\nTrap: Adding it because older subgroups gained survival tempts as trial support, but those subgroups showed no survival advantage from oxaliplatin.\n\nReference · Hazzard 8e, p. 1441.",
+    "explanation": "**In older adults, adding oxaliplatin to fluoropyrimidine adjuvant therapy has no proven survival benefit, so it is kept for fit adults with minimal comorbidities; her neuropathy and falls make its nerve toxicity a real hazard.** Subgroups aged 70 to 75 in one trial and 70 or older in another showed no added survival.\n\n**A. Add oxaliplatin, since older subgroups gained survival.** The older subgroups showed no survival advantage from adding oxaliplatin, although the fluoropyrimidine benefit persisted.\n**B. Add oxaliplatin, since its neuropathy is milder with age.** Oxaliplatin neuropathy is a particular hazard in older adults, raising the risk of falls and limiting function, and she already has neuropathy and a fall.\n**C. Give no chemotherapy, since benefit fades with age.** Postoperative chemotherapy in stage 3 colon cancer gives older adults the same clinical benefit as younger ones, so fluoropyrimidine therapy should not be dropped for age.\n**D. Omit oxaliplatin, since its nerve harm outweighs gain.** Older-subgroup and pooled analyses found no added survival from oxaliplatin, and with existing neuropathy and a fall she is not the fit adult with minimal comorbidities for whom it is considered.\n\nTrap: Adding oxaliplatin because older subgroups gained survival tempts as trial support, but those subgroups showed no survival advantage from oxaliplatin.\n\nReference · Hazzard 8e, p. 1441.",
     "ref": "Hazzard 8e, p. 1441",
     "images": [],
     "topic": 26,
@@ -263272,34 +263273,34 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Add it, since older subgroups gained survival from it.** The older subgroups showed no survival advantage from adding oxaliplatin, although the fluoropyrimidine benefit persisted."
+          "body": ". Add oxaliplatin, since older subgroups gained survival.** The older subgroups showed no survival advantage from adding oxaliplatin, although the fluoropyrimidine benefit persisted."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Add it, since its neuropathy is milder in older patients.** Oxaliplatin neuropathy is a particular hazard in older adults, raising the risk of falls and limiting function."
+          "body": ". Add oxaliplatin, since its neuropathy is milder with age.** Oxaliplatin neuropathy is a particular hazard in older adults, raising the risk of falls and limiting function, and she already has neuropathy and a fall."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Skip chemotherapy, since adjuvant benefit fades with age.** Postoperative chemotherapy in stage 3 colon cancer gives older adults the same clinical benefit as younger ones, so fluoropyrimidine therapy should not be dropped for age."
+          "body": ". Give no chemotherapy, since benefit fades with age.** Postoperative chemotherapy in stage 3 colon cancer gives older adults the same clinical benefit as younger ones, so fluoropyrimidine therapy should not be dropped for age."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Weigh it, since older subgroups showed no added survival.** Several older-subgroup and pooled analyses found no added survival from oxaliplatin, so it is considered for fit adults with minimal comorbidities and weighed against its toxicity."
+          "body": ". Omit oxaliplatin, since its nerve harm outweighs gain.** Older-subgroup and pooled analyses found no added survival from oxaliplatin, and with existing neuropathy and a fall she is not the fit adult with minimal comorbidities for whom it is considered."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**In older adults, adding oxaliplatin to fluoropyrimidine adjuvant therapy has no proven survival benefit, so it is weighed case by case and considered for fit adults with minimal comorbidities.** Subgroups aged 70 to 75 in one trial and 70 or older in another showed no added survival, and a pooled analysis of seven adjuvant trials showed no disease-free or overall survival benefit in older adults.\n"
+        "text": "**In older adults, adding oxaliplatin to fluoropyrimidine adjuvant therapy has no proven survival benefit, so it is kept for fit adults with minimal comorbidities; her neuropathy and falls make its nerve toxicity a real hazard.** Subgroups aged 70 to 75 in one trial and 70 or older in another showed no added survival.\n"
       },
       {
         "options": [
@@ -263322,7 +263323,7 @@
         ]
       },
       {
-        "text": "\nTrap: Adding it because older subgroups gained survival tempts as trial support, but those subgroups showed no survival advantage from oxaliplatin.\n\nReference · Hazzard 8e, p. 1441."
+        "text": "\nTrap: Adding oxaliplatin because older subgroups gained survival tempts as trial support, but those subgroups showed no survival advantage from oxaliplatin.\n\nReference · Hazzard 8e, p. 1441."
       }
     ],
     "sourceChecked": {
@@ -263331,7 +263332,7 @@
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 92",
       "locator": "p. 1441",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-13T23:56:58+02:00"
+      "changedAt": "2026-12-14T00:25:00+02:00"
     },
     "content_changed": true
   },
