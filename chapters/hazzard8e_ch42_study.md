@@ -40,9 +40,11 @@ The **Fried physical phenotype** scores **5 criteria (0–5)**: **≥3 = frail**
 
 ## Deficit accumulation and clinical scales
 
-**Frailty Index (FI / Rockwood):** proportion of accumulated deficits (**deficits present ÷ total considered**; 70 items in the original index, the number may vary, spanning diseases, symptoms, signs and function); universal **ceiling ~0.7**.
+**Frailty Index (FI / Rockwood):** proportion of accumulated deficits (**deficits present ÷ total considered**; 70 items in the original index, the number may vary, but at least 30–40 deficits are needed; spanning diseases, symptoms, signs and function); universal **ceiling ~0.7**.
 
 **Clinical Frailty Scale (CFS):** clinician judgment of **baseline dependence** (not age, living alone, or rollator use). Tiers: **1–3** fit/managing well; **4** vulnerable; **5** mildly frail (**IADL** help); **6** moderately frail (**outside, housework, bathing, minimal dressing — IADL + ADL**); **7** severely frail (complete personal-care dependence, stable); v2.0 adds **8** very severely frail and **9** terminally ill (<6 mo).
+
+> Current practice (not the book): Score the CFS on the person's baseline about 2 weeks before the acute illness, asking someone who knows them if the patient cannot say — Clinical Frailty Scale v2.0 guidance (Rockwood, Dalhousie University), 2020.
 
 **Frailty scales and screening instruments (Table 42-3)**
 
@@ -57,11 +59,11 @@ The **Fried physical phenotype** scores **5 criteria (0–5)**: **≥3 = frail**
 
 **How to read frailty scales and screening instruments**
 
-- **Continuous ratio vs bedside judgment:** **Frailty Index (FI)** divides deficits present by deficits considered (ceiling **~0.7**); **CFS (1–9)** judges baseline dependence (1–3 fit, 4 vulnerable, 5 IADLs, 6 IADL + bathing/dressing, 7 total care stable, 8 end-of-life, 9 terminal <6 mo).
+- **Continuous ratio vs bedside judgment:** **Frailty Index (FI)** divides deficits present by deficits considered (at least 30–40 deficits; ceiling **~0.7**); **CFS (1–9)** judges baseline dependence 2 weeks before the acute illness (1–3 fit, 4 vulnerable, 5 IADLs, 6 IADL + bathing/dressing, 7 total care stable, 8 end-of-life, 9 terminal <6 mo).
 - **No-equipment self-report screens:** **FRAIL ≥3/5** works by interview/phone; **VES-13 ≥3/10** screens community/oncology vulnerability.
 - **Performance & multidomain clinic screens:** **Edmonton (0–17)** includes clock draw and TUG; **Gill** flags 3-m walk >10 s or chair stand.
 
-<p class="section-sources">Sources: <a href="?chapter=42#p620">Hazzard p. 620–623</a>, <a href="?chapter=42#book-table-42-3">Table 42-3</a>; <a href="?chapter=8#p124">Ch. 8 p. 124</a>, <a href="?chapter=8#book-figure-8-2">Figure 8-2</a>; <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC4084863/">Morley et al. (2013)</a></p>
+<p class="section-sources">Sources: <a href="?chapter=42#p620">Hazzard p. 620–623</a>, <a href="?chapter=42#book-table-42-3">Table 42-3</a>; <a href="?chapter=8#p124">Ch. 8 p. 124</a>, <a href="?chapter=8#book-figure-8-2">Figure 8-2</a>; <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC4084863/">Morley et al. (2013)</a>; Searle et al., BMC Geriatrics, 2008 (30–40 deficits); Clinical Frailty Scale guidance, Dalhousie University, 2020</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-9f480bcc831187d54db7aa64,mcq-427dd5d1617e80e5e1500067,mcq-2f9b0a4a271f750ea9bfb769">Asked 3x · 2026, 2025, 2024</a></p>
 
 ## Biology, energetics and epidemiology
@@ -81,7 +83,7 @@ Three complementary models explain frailty: **deficit accumulation**, the **Frie
 
 - **Surgery & TAVI:** frailty raises **postoperative pneumonia, delirium, urinary tract infection, length of stay, institutionalization, and mortality**; match preoperative frailty tool to available clinical data.
 - **Chronic kidney disease (CKD) & dialysis:** frailty is **~2×** more common; **exam trap:** frail CKD patients are often **started on dialysis at higher estimated glomerular filtration rate (eGFR) without proven survival or functional benefit**.
-- **Cardiovascular, human immunodeficiency virus (HIV), liver & oncology:** **~3×** frailty in cardiovascular disease; **5%–20%** even in younger adults with HIV (higher with **CD4 <350**, further with **<100**); in liver-transplant candidates the Model for End-Stage Liver Disease (**MELD**) predicts posttransplant outcomes only **>35**, and in one study of 487 patients Fried frailty predicted quality of life better than MELD; in cancer, the physical phenotype helps estimate chemotherapy toxicity.
+- **Cardiovascular, human immunodeficiency virus (HIV), liver & oncology:** **~3×** frailty in cardiovascular disease; **5%–20%** even in younger adults with HIV (higher with **CD4 <350**, further with **<100**); in liver-transplant candidates the Model for End-Stage Liver Disease (**MELD**) score predicts death on the waiting list, but outcomes after transplant only at scores **>35**; in one study of 487 candidates, Fried frailty reflected quality of life better than MELD; in cancer, the physical phenotype helps estimate chemotherapy toxicity.
 
 <p class="section-sources">Sources: <a href="?chapter=42#p620">Hazzard p. 620</a>, <a href="?chapter=42#p626">p. 626–629</a>, <a href="?chapter=42#book-table-42-4">Table 42-4</a>.</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-d50163430af0b0650aca37fe,mcq-709d9ab5d0c401eb1452d6ac,mcq-672a2233d40478f8ffec6636">Asked 3x · 2024, 2022, 2020</a></p>
