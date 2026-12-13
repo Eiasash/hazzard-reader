@@ -89,7 +89,6 @@ window.HazzardStudyHome = (() => {
       meter('homeAnswered',null,0);meter('homePractice',null,0);
       card.querySelector('#homeCoverageLine').previousElementSibling.hidden=true;
       card.querySelector('.home-ring').hidden=true;
-      card.setAttribute('aria-label',['Reading progress',...completed].join(', '));
       card.hidden=false;
     }
     return completed;
@@ -147,8 +146,6 @@ window.HazzardStudyHome = (() => {
           caption.append(count);
         }
         element('homeArc').setAttribute('stroke-dasharray',(accuracy.enough?accuracy.percent:0)+' 100');
-        card.setAttribute('aria-label',['Progress: '+answered+' of '+total.toLocaleString('en-GB')+' exam questions',counts.practice.answered+' of '+counts.practice.total.toLocaleString('en-GB')+' practice questions',
-          ...(accuracy.enough?[accuracy.percent+'% right first time']:[]),...completed].join(', '));
       }
     }
     if(!total){
@@ -156,7 +153,6 @@ window.HazzardStudyHome = (() => {
       card.querySelector('#homeCoverageLine').previousElementSibling.hidden=true;
       card.querySelector('.home-ring').hidden=true;
       card.hidden=!completed.length;
-      card.setAttribute('aria-label',['Reading progress',...completed].join(', '));
     }
     element('homeRetry').hidden = stores.review.ok && stores.log.ok && answered != null && !!reading;
   }
