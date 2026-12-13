@@ -180,12 +180,12 @@ Exercise testing clarifies equivocal symptoms, though it inconsistently predicts
 
 - **Severe AR cutoffs:** jet/LVOT width **≥65%**, vena contracta **≥0.6 cm**, regurgitant volume **≥60 mL/beat**, regurgitant fraction **≥50%**, or EROA **≥30 mm²**.
 - **Mild vs Moderate:** mild sits below 25% jet width / 0.3 cm VC / 30 mL / 30% RF / 10 mm² EROA; moderate spans the intermediate values.
-- **Clinical traps:** avoid **beta-blockers** first-line for HTN in AR (bradycardia prolongs diastole), and **IABP and isometric exercise are contraindicated**.
+- **Hypertension in aortic regurgitation (p. 1155)** — Because they slow the heart rate, **beta-blockers are not first-line treatment for hypertension** in this setting, although they may benefit patients with left ventricular dysfunction.
 - **Memory hook:** severe AR is "the **sixes**": vena contracta **0.6** cm, volume **60** mL, jet **65**%; then **half** the stroke leaks back (fraction 50%) through an orifice of **30** mm².
 
 ### Medical therapy and surveillance
 
-Vasodilators reduce afterload in nonsurgical candidates, preoperative optimization, or asymptomatic hypertension with normal LV function. They are not indicated in normotensive asymptomatic patients with normal LV function. **Beta-blockers are not first-line** for hypertension in AI because bradycardia prolongs diastole, though they may help LV dysfunction.
+Vasodilators reduce afterload in nonsurgical candidates, preoperative optimization, or asymptomatic hypertension with normal LV function. They are not indicated in normotensive asymptomatic patients with normal LV function. Evaluate patients for surgery if symptoms or ventricular dysfunction develop (pages 1154–1155).
 
 Asymptomatic patients with normal LV function may exercise safely after prudent exercise testing. Isometric exercises and intra-aortic balloon counterpulsation (IABP) are contraindicated.
 
