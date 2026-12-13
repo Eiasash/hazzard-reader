@@ -8,7 +8,7 @@ Normal-range serum creatinine can hide severely reduced filtration in an older a
 
 ### Epidemiology and core clinical principles
 
-End-stage kidney disease (ESKD) is predominantly a disorder of older adults.
+End-stage kidney disease (ESKD) is predominantly a disorder of older adults. Incidence rises steeply with age and peaks in the 80-to-84 group. Rates at ages 20 to 44 stay flat.
 
 Rising use of kidney replacement therapy (KRT) reflects two trends. Greater willingness to treat older adults and longer survival into old age drive growth. Five clinical principles anchor geriatric renal care:
 
@@ -138,7 +138,12 @@ Exam trap: eGFR 51 mL/min/1.73 m² is stage 3A (45–59), not stage 2 (60–89).
 
 ### Proteinuria is not normal aging
 
-**Sustained proteinuria is never a normal feature of human aging** and requires a full evaluation. By contrast, aging rats develop proteinuria spontaneously, which limits rodent tubular aging models.
+**Sustained proteinuria is never a normal feature of human aging** and requires a full evaluation. Healthy adults excrete under 150 mg/24 h. By contrast, aging rats develop proteinuria spontaneously, which limits rodent tubular aging models.
+
+Two benign proteinuria patterns do not reflect intrinsic glomerular aging:
+
+- Transient proteinuria (<1 g/24 h with fever, exercise, or heart failure)
+- Orthostatic proteinuria
 
 ### Tubular function and acute kidney injury
 
@@ -150,7 +155,7 @@ Declining glucose and amino acid transport parallels nephron loss rather than in
 
 > Current practice (not the book): Intravenous (IV) iodinated contrast AKI risk was historically overstated. Give prophylactic IV normal saline for AKI or eGFR <30 mL/min/1.73 m² not on dialysis. Consider saline at eGFR 30–44 in high-risk patients. — ACR/NKF contrast consensus, 2020.
 
-<p class="section-sources">Sources: <a href="?chapter=82#p1269">Hazzard pp. 1269–1270</a>; <a href="?chapter=82#book-table-82-1">Tables 82-1</a> and <a href="?chapter=82#book-table-82-2">82-2</a></p>
+<p class="section-sources">Sources: <a href="?chapter=82#p1269">Hazzard pp. 1269–1270</a>; <a href="?chapter=82#book-table-82-1">Tables 82-1</a> and <a href="?chapter=82#book-table-82-2">82-2</a>; normal limit and benign patterns: Harrison 22e, ch. 55 and p. 2414</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-379839aaebec0e3a1494bbd7,mcq-9d2304f27d614fa4907fbfd2,mcq-03e515ea1394f1b7d0176064,mcq-644ec3dbed6cc9d59591d245,mcq-ed04f987b65bb44e392ebaeb">Asked 5x · 2025, 2024, 2023, 2022, 2020</a></p>
 
 ## Potassium homeostasis: hypokalemia and hyperkalemia
@@ -181,9 +186,9 @@ Many patients remain asymptomatic, while others develop systemic features and el
 - Proximal muscle weakness and intestinal ileus
 - Cardiac arrhythmias, polyuria, and fatigue
 - Coexisting sodium or acid–base disorders
-- Hypomagnesemia
+- Hypomagnesemia (which blocks potassium repletion until magnesium is corrected)
 
-Electrocardiogram (ECG) changes are most marked below 2.7 mmol/L, and amiodarone can mimic them. Look for **broad flat T waves, ST-segment depression, prominent U waves, and apparent QT or QU prolongation** (Harrison 22e, pp. 356, 1874–1875; not in Hazzard).
+Electrocardiogram (ECG) changes are most marked below 2.7 mmol/L, and amiodarone can mimic them. Look for **broad flat T waves, ST-segment depression, prominent U waves, and apparent QT or QU prolongation**.
 
 ### Diagnosing and treating hypokalemia
 
@@ -272,7 +277,7 @@ Hyperkalemia in hospitalized patients (up to) | 10% | p. 1271
 Hypokalemia in hospitalized patients | 21% | p. 1270
 ```
 
-<p class="section-sources">Sources: <a href="?chapter=82#p1270">Hazzard pp. 1270–1271</a></p>
+<p class="section-sources">Sources: <a href="?chapter=82#p1270">Hazzard pp. 1270–1271</a>; ECG changes and magnesium: Harrison 22e, pp. 356, 1874–1875</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-a1aa8dc766d2c3afb2e30713,mcq-f7f1da57f641c281b8dd1d40,mcq-8af38ea7cc6ef7cd16c20dde,mcq-03e515ea1394f1b7d0176064">Asked 4x · 2024, 2023</a></p>
 
 ## Structural, genetic, and environmental mechanisms of kidney aging
@@ -368,7 +373,7 @@ Crucially, **recipients of older-donor kidneys still fare better on average than
 
 Many transplant centers routinely offer transplantation to otherwise healthy older candidates. This commonly includes patients in their late sixties and early seventies.
 
-<p class="section-sources">Sources: <a href="?chapter=82#p1275">Hazzard pp. 1275–1276</a>; <a href="?chapter=82#book-table-82-3">Table 82-3</a></p>
+<p class="section-sources">Sources: <a href="?chapter=82#p1275">Hazzard pp. 1275–1276</a></p>
 
 ## Book quirks
 
@@ -379,7 +384,7 @@ Many transplant centers routinely offer transplantation to otherwise healthy old
 
 | Measure | Value | Page / Asked |
 | --- | --- | --- |
-| Chronic kidney disease (CKD) duration & stages 1–3 | ≥3 months; stage 1: ≥90 (book Table 82-1 misprints >90) and stage 2: 60–89 — both require kidney damage (e.g., proteinuria); 3A: 45–59, 3B: 30–44 mL/min/1.73 m² | [p. 1269](?chapter=82#p1269) · 2025 |
+| Chronic kidney disease (CKD) duration & stages 1–3 | ≥3 months; stage 1: ≥90 and stage 2: 60–89 — both require kidney damage (e.g., proteinuria); 3A: 45–59, 3B: 30–44 mL/min/1.73 m² | [p. 1269](?chapter=82#p1269) · 2025 |
 | Renal blood flow & resistance | Falls ~10%/decade (600→300 mL/min/1.73 m² by 9th decade); afferent and efferent resistance rise | [p. 1268](?chapter=82#p1268) · 2024, 2022, 2020 |
 | Kidney mass & cortex | Declines after 4th decade, chiefly cortex with relative medullary sparing | [p. 1271](?chapter=82#p1271) · 2024, 2022, 2020 |
 | Hypokalemia cutoff & rate | Serum potassium (K) <3.5 mmol/L (mEq/L); up to 5% of older adults, 21% of inpatients | [p. 1270](?chapter=82#p1270) · 2024, 2023 |
@@ -399,7 +404,7 @@ Many transplant centers routinely offer transplantation to otherwise healthy old
 | Dialysis risk & CKD care | 4–5× mortality, 10× cardiovascular risk on dialysis; systolic blood pressure <120 mm Hg with angiotensin-converting enzyme (ACE) inhibitor or angiotensin receptor blocker; sodium–glucose cotransporter-2 (SGLT2) inhibitor in diabetic CKD; avoid aminoglycosides, NSAIDs, contrast | [p. 1275](?chapter=82#p1275) |
 | Transplant in older adults | Older-donor grafts outperform dialysis on average; routinely offered in late 60s–early 70s if healthy | [p. 1275](?chapter=82#p1275), [p. 1276](?chapter=82#p1276) |
 
-<p class="section-sources">Sources: <a href="?chapter=82#p1267">Hazzard pp. 1267–1276</a>; <a href="?chapter=82#book-figure-82-1">Figures 82-1</a> and <a href="?chapter=82#book-figure-82-2">82-2</a>; <a href="?chapter=82#book-table-82-1">Tables 82-1</a>, <a href="?chapter=82#book-table-82-2">82-2</a>, and <a href="?chapter=82#book-table-82-3">82-3</a></p>
+<p class="section-sources">Sources: <a href="?chapter=82#p1267">Hazzard pp. 1267–1276</a>; <a href="?chapter=82#book-figure-82-1">Figures 82-1</a> and <a href="?chapter=82#book-figure-82-2">82-2</a>; <a href="?chapter=82#book-table-82-1">Tables 82-1</a> and <a href="?chapter=82#book-table-82-2">82-2</a></p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-379839aaebec0e3a1494bbd7,mcq-a1aa8dc766d2c3afb2e30713,mcq-9d2304f27d614fa4907fbfd2,mcq-f7f1da57f641c281b8dd1d40,mcq-8af38ea7cc6ef7cd16c20dde,mcq-03e515ea1394f1b7d0176064,mcq-644ec3dbed6cc9d59591d245,mcq-ed04f987b65bb44e392ebaeb,mcq-3000a3b52a1c7be7af13bd6b">Asked 9x · 2025, 2024, 2023, 2022, 2020</a></p>
 
 ## Israeli context
@@ -471,7 +476,7 @@ Past-exam questions linked to this chapter (9):
 
 <details class="study-self-check" data-check-key="82s:recall-7"><summary>Is proteinuria a normal feature of human kidney aging, when should a patient be referred to nephrology, and what benign exceptions exist?</summary>
 
-<strong>No; proteinuria is always pathological and needs a full work-up; refer at stage 4 CKD (15–29 mL/min/1.73 m²)</strong> for complications and replacement-therapy planning. (<a href="?chapter=82#p1269">p. 1269</a>)
+<strong>No; sustained proteinuria needs a full work-up; transient (&lt;1 g/24 h) or orthostatic is benign; refer at stage 4 CKD (15–29 mL/min/1.73 m²)</strong> for complications and replacement-therapy planning. (<a href="?chapter=82#p1269">p. 1269</a>)
 
 </details>
 

@@ -163,7 +163,7 @@ The incidence of adrenal insufficiency is about 100 per 100,000 adults aged 65 y
 
 Prolonged corticosteroids cause **hypothalamic-pituitary-adrenal (HPA) axis suppression**, the commonest etiology, typically unmasked by abrupt withdrawal. Autoimmune adrenalitis and tuberculosis rarely present de novo in late life. Bilateral adrenal hemorrhage may be more common in older adults on systemic anticoagulants. Always ask about any steroid stopped within the past year and unexplained hypotension while anticoagulated.
 
-Definitive testing uses intramuscular (IM) or intravenous (IV) corticotropin (cosyntropin) stimulation. Peak serum cortisol at 30 to 60 minutes should exceed **18 µg/dL** (about 500 nmol/L). Note that Hazzard prints "18 mg/dL", a unit misprint reproduced on exams. Remember the exam trap: urinary cortisol and dexamethasone test for excess, whereas only ACTH stimulation confirms deficiency.
+Definitive testing uses intramuscular (IM) or intravenous (IV) corticotropin (cosyntropin) stimulation. Peak serum cortisol at 30 to 60 minutes should exceed **18 µg/dL** (about 500 nmol/L). Remember the exam trap: urinary cortisol and dexamethasone test for excess, whereas only ACTH stimulation confirms deficiency.
 
 ### Replacement, sick-day rules, and adrenal crisis
 
@@ -179,7 +179,7 @@ Standard replacement is oral hydrocortisone 15 to 20 mg daily. Give 20 mg once d
 
 For primary adrenal insufficiency, Hazzard adds fludrocortisone only if hypotension or hyperkalemia persists despite adequate glucocorticoid.
 
-> Current practice (not the book): Suspect adrenal crisis in unexplained hypotension, collapse, or shock, for example after surgery or trauma in a chronic steroid user. Give **hydrocortisone 100 mg IV or IM** at once with rapid 0.9% saline, then 200 mg over 24 hours, without delaying treatment for tests — European Society of Endocrinology/Endocrine Society glucocorticoid-induced adrenal insufficiency guideline, 2024; Harrison 22e, p. 3069, 2025.
+> Current practice (not the book): Suspect adrenal crisis in unexplained hypotension, collapse, or shock, for example after surgery or trauma in a chronic steroid user. Give **hydrocortisone 100 mg IV or IM** at once with rapid 0.9% saline, then 200 mg over 24 hours, without delaying treatment for tests — Harrison 22e, p. 3069, 2025; European Society of Endocrinology/Endocrine Society glucocorticoid-induced adrenal insufficiency guideline, 2024.
 
 > Current practice (not the book): Double hydrocortisone above 38 °C and triple above 39 °C. Start fludrocortisone at 50 to 100 µg daily for primary adrenal insufficiency with confirmed aldosterone deficiency — Endocrine Society primary adrenal insufficiency guideline, 2016.
 
@@ -311,9 +311,9 @@ Baseline hematocrit above 50% is a pre-treatment caution. **Above 54% during the
 
 Universal ovarian failure causes rapid BMD loss during the **first 3 to 5 years** after menopause. BMD decline slows after that initial window. Ask women aged 65 years or older about prior fragility fractures and family fracture history. Also ask about historical height loss of 10 cm (4 in) or more, and assess overall fracture risk.
 
-> Current practice (not the book): Bone Health and Osteoporosis Foundation guidance triggers vertebral imaging at historical height loss of 4 cm (1.5 in) or more, a lower threshold than the book's 10 cm — Bone Health and Osteoporosis Foundation clinician's guide, 2022.
+> Current practice (not the book): Image the spine at a historical height loss of **4 cm or more**, a lower threshold than 10 cm — UK National Osteoporosis Guideline Group (NOGG), 2022.
 
-<p class="section-sources">Sources: <a href="?chapter=97#p1533">Hazzard p. 1533–1536</a>; <a href="?chapter=97#book-table-97-4">Table 97-4</a>; <a href="?chapter=97#book-table-97-5">Table 97-5</a>; <a href="?chapter=97#book-table-97-6">Table 97-6</a>; <a href="?chapter=97#book-table-97-7">Table 97-7</a>; <a href="?chapter=36#p540">ch. 36 p. 540</a>; <a href="?chapter=51#p769">ch. 51 p. 769</a></p>
+<p class="section-sources">Sources: <a href="?chapter=97#p1533">Hazzard p. 1533–1536</a>; <a href="?chapter=97#book-table-97-4">Table 97-4</a>; <a href="?chapter=97#book-table-97-5">Table 97-5</a>; <a href="?chapter=97#book-table-97-6">Table 97-6</a>; <a href="?chapter=97#book-table-97-7">Table 97-7</a>; <a href="?chapter=36#p540">ch. 36 p. 540</a>; <a href="?chapter=51#p769">ch. 51 p. 769</a>; <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC8979902/">UK National Osteoporosis Guideline Group (NOGG)</a></p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;q=mcq-f4c9254576a742f22bfe7d34">Asked 1x · 2025</a></p>
 
 ## Calcium homeostasis and primary hyperparathyroidism
@@ -358,7 +358,7 @@ Watch the inpatient exam trap in hypercalcemia with renal failure. When PTH is s
 - **Any one domain triggers surgery:** serum calcium **>1 mg/dL above the upper limit of normal (ULN)** (or symptoms), **DXA T-score ≤−2.5** (Hazzard <−2.5) or vertebral fracture, or renal criteria (**creatinine clearance (CrCl) <60 mL/min**, stones, or 24-h urine calcium **>400 mg** in Hazzard / **>300 mg men or >250 mg women** in 2022 workshop; also age <50).
 - **Exam trap:** **osteopenia alone (e.g., T-score −2.1)** without vertebral fracture does **not** meet skeletal surgical criteria; suppressed PTH with hypercalcemia points to malignancy (e.g., myeloma), not hyperparathyroidism.
 
-> Current practice (not the book): Current surgical thresholds are 24-hour urine calcium >300 mg/day in men or >250 mg/day in women. They also set bone T-score ≤ −2.5 and add age under 50 years — Fifth International Workshop (Bilezikian), 2022, as tabulated in a Diagnostics review, 2026.
+> Current practice (not the book): Current surgical thresholds are 24-hour urine calcium >300 mg/day in men or >250 mg/day in women. They also set bone T-score ≤ −2.5 and add age under 50 years — Fifth International Workshop on primary hyperparathyroidism (Bilezikian et al.), 2022.
 
 Referral to an **experienced parathyroid surgeon** is the single most important determinant of surgical success. Cinacalcet lowers calcium, though tolerance is often poor. Neither cinacalcet nor bisphosphonates have proven fracture reduction here.
 
@@ -373,7 +373,7 @@ yes: PTH-dependent: check 24-h urine Ca/Cr and 25-OH vitamin D -> for confirmed 
 no: Suppressed PTH (non-parathyroid hypercalcemia): evaluate for malignancy, multiple myeloma, vitamin D/calcitriol excess, or culprit drugs (p. 1538)
 ```
 
-<p class="section-sources">Sources: <a href="?chapter=97#p1536">Hazzard p. 1536–1539</a>; <a href="?chapter=97#book-figure-97-1">Figure 97-1</a>; <a href="?chapter=97#book-table-97-8">Table 97-8</a>; <a href="?chapter=97#book-table-97-9">Table 97-9</a>; <a href="?chapter=97#book-table-97-10">Table 97-10</a></p>
+<p class="section-sources">Sources: <a href="?chapter=97#p1536">Hazzard p. 1536–1539</a>; <a href="?chapter=97#book-figure-97-1">Figure 97-1</a>; <a href="?chapter=97#book-table-97-8">Table 97-8</a>; <a href="?chapter=97#book-table-97-9">Table 97-9</a>; <a href="?chapter=97#book-table-97-10">Table 97-10</a>; <a href="https://doi.org/10.1002/jbmr.4677">Fifth International Workshop on primary hyperparathyroidism (Bilezikian et al.)</a></p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-474c586de9e8dcfbda4ad496,mcq-22e94436a9815853eed097a3,mcq-d0fbd7b7469793665d39657d,mcq-dda6ac411f9ab187b0ed6d34,mcq-cbefe6f6ea86d7a584e4cf49">Asked 5x · 2025, 2024, 2023</a></p>
 
 ## Vitamin D deficiency
@@ -490,6 +490,7 @@ Proximal tibia and humerus (approx.) | 30% | p. 1541
 ## Book quirks
 
 - Key Clinical Point 1 misprints the testosterone blood-draw window as 7 AM to 10 PM instead of morning samples on two or more days (p1526).
+- Hazzard prints the peak cortisol cutoff after corticotropin stimulation as 18 mg/dL instead of 18 µg/dL, and exam questions repeat the wrong unit (p1531).
 - Body text states that parathyroid hormone decreases urinary phosphate excretion, contradicting Figure 97-1, which correctly shows increased phosphate excretion (p1536).
 - The corrected total calcium formula misprints serum albumin units as g/L instead of g/dL (p1538).
 - Body text states that phosphate increases renal conversion of 25-hydroxyvitamin D to 1,25-dihydroxyvitamin D, whereas Figure 97-1 indicates low phosphate induces this step (p1539).
@@ -506,7 +507,7 @@ Proximal tibia and humerus (approx.) | 30% | p. 1541
 | Paget bone pain | Develops in 40% (constant aching worse with weight-bearing and at night; most asymptomatic) | [p. 1541](?chapter=97#p1541) · 2024 |
 | Adrenal sick-day / intramuscular (IM) kit | Fever ≥38.6 °C (101.5 °F): triple daily hydrocortisone (60 mg/d) for 3 d (seek care if >3 d); 100 mg IM if vomiting/unable orally (annual kit) | [p. 1531](?chapter=97#p1531), [p. 1532](?chapter=97#p1532) · 2023 |
 | Adrenal replacement dose | Oral hydrocortisone 15–20 mg/d (20 mg AM, or 15 mg AM + 5 mg lunch; avoid evening) | [p. 1531](?chapter=97#p1531) · 2023 |
-| Corticotropin (ACTH) stimulation peak | Normal cortisol >18 µg/dL (~500 nmol/L) at 30–60 min (book misprints 18 mg/dL) | [p. 1531](?chapter=97#p1531) · 2023, 2020 |
+| Corticotropin (ACTH) stimulation peak | Normal cortisol >18 µg/dL (~500 nmol/L) at 30–60 min | [p. 1531](?chapter=97#p1531) · 2023, 2020 |
 | Upper thyroid-stimulating hormone (TSH) (≥80 y) | Higher (e.g., 7–8 mIU/L) | [p. 1526](?chapter=97#p1526) |
 | Hyperprolactinemia cutoffs | Mild 20–50 ng/mL (repeat 15 min sitting, check TSH/drugs); modest 50–250 (refer); >250 (virtually all large prolactinoma) | [p. 1528](?chapter=97#p1528) |
 | Pituitary incidentaloma / deficit | ~10%–20% incidental; ≥1 cm macro: test axes, magnetic resonance imaging (MRI) every 1–2 y; hypopituitarism = ≥2 hormones (<0.5/100,000/y) | [p. 1528](?chapter=97#p1528), [p. 1529](?chapter=97#p1529) |

@@ -5038,7 +5038,7 @@
             "items": []
           }
         ],
-        "source": "Hazzard 8e, Table 27-4, p377, 380–381; Harrison 22e, pp. 3905–3908; Lee 1999; Mangano et al., J Cardiovasc Dev Dis 2026 (2024 AHA/ACC)",
+        "source": "Hazzard 8e, Table 27-4, p377, 380–381; Harrison 22e, pp. 3905–3908; Lee 1999; ESC noncardiac surgery guideline 2022; AHA/ACC 2024",
         "tested": [
           {
             "sitting": "2021-Dec",
@@ -5193,7 +5193,7 @@
             "items": []
           }
         ],
-        "source": "Hazzard 8e, p379–380; AABB 2023; Evered et al., BJA 2018; Mangano et al., 2026",
+        "source": "Hazzard 8e, p379–380; AABB 2023; Evered et al., BJA 2018; ESC noncardiac surgery guideline 2022",
         "tested": [],
         "revisionGroup": "Postoperative complications"
       },
@@ -5227,7 +5227,7 @@
             "items": []
           }
         ],
-        "source": "Not in Hazzard Ch. 27: Harrison 22e, pp. 944, 953, 3908; Hazzard 8e, p. 1522; Columbo 2018; Mangano 2026; Jardiance label; Lavon 2022",
+        "source": "Harrison 22e, pp. 944, 953, 3908; Hazzard 8e, p. 1522; Columbo 2018; AHA/ACC 2024; Jardiance label; Lavon 2022",
         "tested": [
           {
             "sitting": "2022-Jun",
@@ -9015,7 +9015,7 @@
             "title": "",
             "items": [
               "Favour an early implantable loop recorder over a 24-hour Holter in unexplained syncope, and measure postural blood pressure during the activities that preceded the event.",
-              "Exam (2021, not in Hazzard): amiodarone, levofloxacin, and escitalopram prolong the QT interval; rivaroxaban does not."
+              "Exam (2021): amiodarone, levofloxacin, and escitalopram prolong the QT interval; rivaroxaban does not."
             ]
           }
         ],
@@ -9066,7 +9066,7 @@
             "title": "",
             "items": [
               "Exam (2024): first review and reduce culprit drugs; head-up sleeping at 30 to 45 degrees (cautiously in frailty) helps orthostatic hypotension; reserve drugs for severe orthostatic or postprandial hypotension.",
-              "Replace walking bifocals with separate glasses, avoid prolonged vestibular suppressants, and use supervised vestibular rehabilitation and Epley repositioning (current guidance drops the book's 24 to 48 hours of postural restriction)."
+              "Replace walking bifocals with separate glasses, avoid prolonged vestibular suppressants, and use supervised vestibular rehabilitation and Epley repositioning (no postural restriction afterwards in current practice)."
             ]
           }
         ],
@@ -10321,7 +10321,7 @@
             ]
           }
         ],
-        "source": "Hazzard 8e, p768; BHOF Clinician's Guide, 2022",
+        "source": "Hazzard 8e, p768; LeBoff et al., Osteoporos Int, 2022",
         "tested": [
           {
             "sitting": "2023-Jun",
@@ -10366,11 +10366,11 @@
           {
             "title": "",
             "items": [
-              "Trap: FRAX may underestimate risk in frequent fallers; current FRAXplus can adjust for prior-year falls."
+              "Trap: FRAX may underestimate risk in frequent fallers; current FRAXplus can adjust for prior-year falls. Treat osteopenia at 10-year risk ≥20% major or ≥3% hip."
             ]
           }
         ],
-        "source": "Hazzard 8e, pp769–771; FRAXplus 2026",
+        "source": "Hazzard 8e, pp769–771; FRAXplus 2026; LeBoff et al., Osteoporos Int, 2022",
         "tested": [
           {
             "sitting": "2022-Jun",
@@ -10457,11 +10457,11 @@
           {
             "title": "",
             "items": [
-              "Traps: do not stop denosumab without a follow-on antiresorptive (current guidance); do not combine teriparatide with a bisphosphonate."
+              "Traps: stopping denosumab can trigger multiple rebound vertebral fractures, so switch to another antiresorptive first; do not combine teriparatide with a bisphosphonate."
             ]
           }
         ],
-        "source": "Hazzard 8e, pp776–777; BHOF Clinician's Guide, 2022; Prolia prescribing information, 2026",
+        "source": "Hazzard 8e, pp776–777; NOGG guideline, 2022",
         "tested": [
           {
             "sitting": "2024-May",
@@ -10483,13 +10483,13 @@
       },
       {
         "title": "ONJ AFF and holidays",
-        "mnemonic": "Exposed Jaw 8 weeks; Thigh pain gets a Film; Holidays Hold Bisphosphonates only",
+        "mnemonic": "Exposed Jaw 8 weeks; Thigh pain films Both legs; Holidays Hold Bisphosphonates only",
         "page": "776–777",
         "groups": [
           {
             "title": "",
             "items": [
-              "Traps: a dental checkup should not delay treatment; thigh or groin pain on an antiresorptive needs a femur x-ray."
+              "Traps: a dental checkup should not delay treatment; thigh or groin pain on an antiresorptive needs x-rays of both femurs."
             ]
           }
         ],
@@ -10836,12 +10836,12 @@
             "title": "",
             "items": [
               "Exam link (2020): walking with a walker before the fall is not a reason to avoid surgery.",
-              "Exam link (2022): the 24-hour mortality benefit is observational; without surgery, bed rest goes with more deaths.",
+              "Exam link (2022): the 24-hour mortality benefit is observational; without surgery, bed rest carries 3.8 times the odds of death at 30 days.",
               "Trap: the 6-hour target of the HIP ATTACK trial did not lower 90-day mortality or major complications."
             ]
           }
         ],
-        "source": "Hazzard 8e, p795, 797; Bhandari & Swiontkowski, NEJM 2017; HIP ATTACK, Lancet 2020; AAOS 2021",
+        "source": "Hazzard 8e, p795, 797; Bhandari & Swiontkowski, NEJM 2017; Jain, Int Orthop 2003; HIP ATTACK, Lancet 2020; AAOS 2021",
         "tested": [
           {
             "sitting": "2020",
@@ -10972,7 +10972,7 @@
       {
         "title": "Barthel vs FIM",
         "mnemonic": "Barthel = Body can do; FIM = Family burden of care.",
-        "page": "Not from Hazzard (Cournan 2011, pp. 111–117)",
+        "page": "Cournan 2011, pp. 111–117",
         "groups": [
           {
             "title": "",
@@ -10982,7 +10982,7 @@
             ]
           }
         ],
-        "source": "Cournan M, Rehabil Nurs 2011; FIM training manual 2012 (not from Hazzard)",
+        "source": "Cournan M, Rehabil Nurs 2011; FIM training manual 2012",
         "tested": [
           {
             "sitting": "2021-Dec",
@@ -18037,11 +18037,11 @@
           {
             "title": "",
             "items": [
-              "Trap: proteinuria in an older adult is always pathological and needs a full work-up; rat aging studies mislead here."
+              "Trap: sustained proteinuria in an older adult is never normal aging and needs a full work-up (transient or orthostatic is benign); rat aging studies mislead here."
             ]
           }
         ],
-        "source": "Hazzard 8e, Chapter 82, pp1269–1270",
+        "source": "Hazzard 8e, Chapter 82, pp1269–1270; Harrison 22e, p2414",
         "tested": [
           {
             "sitting": "2023-Jun",
@@ -18212,7 +18212,7 @@
             "title": "",
             "items": [
               "Exam 2020: normal kidney aging brings higher renal vascular resistance and lower renal blood flow (Ch. 82).",
-              "Exam 2020 (physiology, not in Hazzard): creatinine 0.8 → 1.5 mg/dL (71 → 133 µmol/L) costs more GFR than 3 → 5.5 mg/dL, because GFR falls hyperbolically as creatinine rises."
+              "Exam 2020: creatinine 0.8 → 1.5 mg/dL (71 → 133 µmol/L) costs more GFR than 3 → 5.5 mg/dL, because GFR falls hyperbolically as creatinine rises."
             ]
           }
         ],
@@ -18256,7 +18256,7 @@
             "title": "",
             "items": [
               "Exam 2026: advanced cirrhosis suggests prerenal AKI; a prolonged seizure (myoglobin) is intrinsic and fecal impaction is postrenal.",
-              "Exam 2024 trap: Table 83-1 files acute cardiac failure from malignant hypertension as prerenal, yet the exam key took it as intrinsic (arteriolar injury); hepatorenal syndrome, hemolytic–uremic syndrome and hypercalcemia are intrinsic."
+              "Exam 2024 trap: malignant hypertension itself is intrinsic (arteriolar injury), although acute cardiac failure from it is listed as prerenal; hepatorenal syndrome, hemolytic–uremic syndrome and hypercalcemia are intrinsic."
             ]
           }
         ],
@@ -18277,7 +18277,7 @@
       },
       {
         "title": "AKI drugs and dialysis triggers",
-        "mnemonic": "AEIOU, not the creatinine: Acidosis, Electrolytes (potassium), Intoxication (classic mnemonic, not Hazzard), Overload, Uremia.",
+        "mnemonic": "AEIOU, not the creatinine: Acidosis, Electrolytes (potassium), Intoxication, Overload, Uremia.",
         "page": "1282–1283",
         "groups": [
           {
@@ -18475,7 +18475,7 @@
           {
             "title": "",
             "items": [
-              "Israel (not Hazzard): a competent patient may refuse dialysis (Patient's Rights Act 1996, section 13); under the Dying Patient Act 2005, not renewing a cyclic treatment such as hemodialysis is allowed, but stopping continuous treatment that may cause death is not."
+              "Israel: a competent patient may refuse dialysis (Patient's Rights Act 1996, section 13); under the Dying Patient Act 2005, not renewing a cyclic treatment such as hemodialysis is allowed, but stopping continuous treatment that may cause death is not."
             ]
           }
         ],
@@ -21556,7 +21556,7 @@
             "title": "",
             "items": [
               "Exam trap (2026): even prednisone 5 mg daily needs a sick-day increase; Hazzard exempts only doses above 10 mg prednisone or 1 mg dexamethasone (current guidance: minor illness only).",
-              "Exam trap (2022): unexplained shock after surgery or trauma in a chronic steroid user suggests adrenal crisis: hydrocortisone 100 mg intravenous (IV) or IM at once, then 200 mg over 24 hours (current guidance, not the book)."
+              "Exam trap (2022): unexplained shock after surgery or trauma in a chronic steroid user suggests adrenal crisis: hydrocortisone 100 mg intravenous (IV) or IM at once, then 200 mg over 24 hours."
             ]
           }
         ],
@@ -22613,7 +22613,7 @@
           {
             "title": "",
             "items": [
-              "Exam link (2024): before biologics, screen for latent tuberculosis (skin test or interferon-gamma release assay plus chest radiograph) and hepatitis B."
+              "Exam link (2024): before biologics, screen for latent tuberculosis (skin test or interferon-gamma release assay plus chest radiograph) and hepatitis B; treat latent tuberculosis at least 1 month first."
             ]
           }
         ],
@@ -22707,7 +22707,7 @@
             ]
           }
         ],
-        "source": "Hazzard 8e, Chapter 101, Tables 101-10 and 101-11, p1624–1628; Actemra FDA label",
+        "source": "Hazzard 8e, Chapter 101, Tables 101-10 and 101-11, p1624–1628; RECOVERY, Lancet 2021",
         "revisionGroup": "Drug-induced lupus"
       }
     ],
@@ -23239,7 +23239,7 @@
             ]
           }
         ],
-        "source": "Hazzard 8e, pp1671, 1673; Harrison 22e Ch. 133; SSC 2026; AHA 2026 IE Wallet Card",
+        "source": "Hazzard 8e, pp1671, 1673; Harrison 22e Ch. 133; SSC 2026; ESC endocarditis guideline 2023",
         "revisionGroup": "Sepsis and infective endocarditis"
       },
       {
@@ -23291,7 +23291,7 @@
             ]
           }
         ],
-        "source": "Hazzard 8e, Table 104-1, pp1672–1673, 1675; Harrison 22e Ch. 139; IDSA/SHEA 2021; AGA 2026",
+        "source": "Hazzard 8e, Table 104-1, pp1672–1673, 1675; Harrison 22e Ch. 139; IDSA/SHEA 2021; ESCMID 2021",
         "tested": [
           {
             "sitting": "2020",

@@ -81,35 +81,33 @@ Structural heart lesions, arrhythmias, and noncardiac conditions all contribute.
 - **Reflex vs orthostatic:** reflex (vasovagal, situational, carotid sinus) often lacks a prodrome in older adults; orthostatic follows standing, meals, or preload-lowering drugs.
 - **Mimics rule:** focal neurologic deficits, seizures, or recovery requiring oxygen/glucose exclude true syncope.
 
-> Current practice (not the book): Current guidelines group syncope into reflex (vasovagal, situational, carotid sinus), orthostatic hypotension, and cardiac. Seizures, stroke, transient ischemic attack, hypoglycemia, and hypoxemia are non-syncopal mimics — 2018 European Society of Cardiology syncope guideline, as summarised in a J Clin Med review, 2026.
+> Current practice (not the book): Current guidelines group syncope into reflex (vasovagal, situational, carotid sinus), orthostatic hypotension, and cardiac. Seizures, stroke, transient ischemic attack, hypoglycemia, and hypoxemia are non-syncopal mimics — European Society of Cardiology (ESC) syncope guideline, 2018.
 
 ### Orthostatic hypotension and offending drugs
 
 **Orthostatic hypotension (OH)** is a blood pressure drop on standing from supine or sitting. Threshold is systolic BP (SBP) drop ≥20 mm Hg or diastolic BP (DBP) drop ≥10 mm Hg. Either threshold alone establishes OH. Average two supine readings over 5 minutes, then recheck immediately and at 1 and 3 minutes upright.
 
-**Diagnostic patterns and thresholds for orthostatic hypotension (current practice, not the book)**
+**Diagnostic patterns and thresholds for orthostatic hypotension**
 
 | OH pattern | Diagnostic threshold or timing | Key clinical feature |
 | --- | --- | --- |
-| Baseline supine hypertension | Systolic drop ≥30 mm Hg | Higher threshold commonly used |
+| Baseline supine hypertension | Drop ≥30/≥15 mm Hg | Higher threshold needed |
 | Delayed OH | Drop appears after 3 minutes | Missed on brief standing |
-| Initial OH | Transient drop immediately on standing | Symptoms within a few steps of standing |
+| Initial OH | Fall >40 systolic or >20 mm Hg diastolic within 15 seconds | Rapid transient drop; symptoms within a few steps |
 | Neurogenic OH | Heart-rate rise to systolic drop ratio <0.5 beats/min per mm Hg | Weakness, falls, coat-hanger pain, platypnea |
 
 **How to read orthostatic hypotension (OH) diagnostic patterns**
 
-- **Classic vs supine hypertension:** standard OH is SBP drop **≥20** or DBP drop **≥10 mm Hg** within 3 minutes (either alone suffices); baseline supine hypertension commonly raises the systolic threshold to **≥30 mm Hg**.
-- **Timing variants:** **initial OH** is a transient drop immediately on standing; **delayed OH** appears **after 3 minutes** and is missed by brief standing checks.
+- **Classic vs supine hypertension:** standard OH is SBP drop **≥20** or DBP drop **≥10 mm Hg** within 3 minutes (either alone suffices); baseline supine hypertension raises the threshold to **≥30/≥15 mm Hg**.
+- **Timing variants:** **initial OH** is a transient fall of **>40 systolic or >20 mm Hg diastolic within 15 seconds** of standing; **delayed OH** appears **after 3 minutes** and is missed by brief standing checks.
 - **Neurogenic OH trigger:** blunted upright heart-rate rise (heart-rate/SBP ratio **<0.5**) with coat-hanger pain, weakness, or platypnea separates autonomic failure from volume depletion.
-
-> Current practice (not the book): The supine-hypertension, initial, delayed, and neurogenic patterns come from current consensus; Hazzard gives only the ≥20/≥10 mm Hg definition — Wieling, Lancet Neurol, 2022; American Heart Association statement on orthostatic hypotension and supine hypertension, 2024.
 
 Neurogenic OH presents with weakness, falls, coat-hanger pain, or platypnea. Non-neurogenic causes span seven common conditions:
 
 - Volume loss, medications, and deconditioning
 - Adrenal insufficiency, chronic hypertension, cardiac outflow obstruction, and severe varicose veins
 
-**Acute gastrointestinal (GI) hemorrhage** is a cause of OH, and GI bleeding warrants admission (pp. 668, 673). Exam trap (2022): syncope on a nonsteroidal anti-inflammatory drug (NSAID) with blood urea nitrogen (BUN) high out of proportion to creatinine suggests upper GI bleeding (Harrison 22e, p. 2381), so examine the rectum for melena.
+In **acute gastrointestinal (GI) hemorrhage**, postural hypotension precedes hemoglobin drops because whole blood is lost. Nonsteroidal anti-inflammatory drugs (NSAIDs) are a common culprit. Disproportionately high blood urea nitrogen (BUN) with normal creatinine points to upper GI bleeding. Always perform a digital rectal examination for melena. GI bleeding warrants admission.
 
 Baroreflex blunting gives older adults partial functional beta-blockade. Adding an alpha-1 blocker such as terazosin, doxazosin, or tamsulosin can therefore precipitate OH and syncope. The combination of alpha- and beta-blockade is especially dangerous. Common offending **medications** include:
 
@@ -150,15 +148,15 @@ CSH means asystole **≥3 seconds**, an SBP drop >50 mm Hg, or both. Reproducing
 
 Older adults often forget losing consciousness and present with unwitnessed falls or head injuries. Orientation usually returns quickly after syncope. Brief myoclonic jerks from hypoperfusion can still mimic a **generalized seizure**.
 
-**Clinical features distinguishing syncope from generalized seizure (Harrison 22e, Table 436-7)**
+**Clinical features distinguishing syncope from generalized seizure**
 
 | Feature | Syncope | Generalized seizure |
 | --- | --- | --- |
-| Motor activity | Brief jerks (never >15 seconds) | Sustained tonic-clonic (30–60 seconds) |
+| Motor activity | Brief jerks (usually <15 seconds) | Sustained tonic-clonic (30–60 seconds) |
 | Post-event recovery | Rapid (<5 minutes disorientation) | Postictal confusion and sleepiness (minutes to hours) |
 | Associated clues | Pallor, diaphoresis, upright posture, meal or pain trigger | Aura, cyanosis, muscle soreness, occasional tongue biting |
 
-<p class="section-sources">Sources: <a href="?chapter=45#p665">Hazzard pp. 665–673</a> · <a href="?chapter=45#p667">Table 45-1 (p. 667)</a> · <a href="?chapter=76#p1195">ch. 76 p. 1195</a> · ESC Syncope Guideline 2018 · Harrison 22e, Table 436-7 (p. 3419), p. 2381 · Wieling, Lancet Neurol, 2022 · American Heart Association statement on orthostatic hypotension and supine hypertension, 2024.</p>
+<p class="section-sources">Sources: <a href="?chapter=45#p665">Hazzard pp. 665–673</a> · <a href="?chapter=45#p667">Table 45-1 (p. 667)</a> · <a href="?chapter=76#p1195">ch. 76 p. 1195</a> · ESC Syncope Guideline 2018 · Harrison 22e, Table 436-7 (p. 3419), p. 2381 · initial OH: <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC8437071/">Tran et al., Age Ageing, 2021</a> · Wieling, Lancet Neurol, 2022 · supine-hypertension threshold: <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC13414255/">Blitshteyn et al., Front Neurol, 2026</a> · American Heart Association statement on orthostatic hypotension and supine hypertension, 2024 · <a href="https://doi.org/10.1093/eurheartj/ehy037">European Society of Cardiology (ESC) syncope guideline</a>.</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-6391efa1061274125cfe4d1b,mcq-4c5e3d0b0dc72c3a12baa7a7,mcq-66fec28ab46cb543ad7d9cf3,mcq-7e29198920ca95a14795d359,mcq-34ff8f5428c6552af1c3341b">Asked 5x · 2026, 2024, 2023, 2022</a></p>
 
 ## Dizziness: subtypes, timing, pathophysiology, and causes
@@ -167,7 +165,7 @@ Older adults often forget losing consciousness and present with unwitnessed fall
 
 Dizziness has four subtypes: **vertigo**, presyncope, disequilibrium, and nonspecific dizziness. Vertigo is a spinning sensation from imbalanced inner ear, brainstem, or cerebellar vestibular signals. Common causes are benign paroxysmal positional vertigo (BPPV), cerebrovascular disease, acute labyrinthitis, and post-viral vestibular neuronitis.
 
-**Presyncope** signals impending loss of consciousness from diffuse cerebral hypoperfusion. Disequilibrium is unsteadiness felt in the legs or trunk rather than the head. It stems from stroke, neuropathy, sensory loss, deconditioning, or cerebellar disease. Vague dizziness lasting ≥3 months, worse upright or in busy visual scenes, is persistent postural-perceptual dizziness (PPPD) (not in Hazzard; Harrison 22e, p. 165).
+**Presyncope** signals impending loss of consciousness from diffuse cerebral hypoperfusion. Disequilibrium is unsteadiness felt in the legs or trunk rather than the head. It stems from stroke, neuropathy, sensory loss, deconditioning, or cerebellar disease. Vague dizziness lasting ≥3 months, worse upright or in busy visual scenes, is persistent postural-perceptual dizziness (PPPD).
 
 **Four clinical dizziness subtypes**
 
@@ -252,7 +250,7 @@ About **10%** of ED syncope patients suffer a serious outcome within 7 to 30 day
 - **Admit ≥24 h if any row triggers:** exertional/supine syncope, heart failure, murmur, family SCD, persistent hypotension, hematocrit <30%, ACS, prolonged QT, HR/AF <40/min, sinus pauses, VT, Brugada, or device dysfunction.
 - **Low-risk discharge vs social safety:** uncomplicated reflex or orthostatic syncope can go home after hydration/observation, unless syncope is recurrent or the patient lives alone without help.
 
-Exam trap (2021; not in Hazzard): watch for **drug-induced QT prolongation** causing torsades de pointes when QT-prolonging drugs combine. Direct oral anticoagulants such as rivaroxaban do not prolong the QT interval. High-risk QT-prolonging culprits include six common medication groups:
+Watch for **drug-induced QT prolongation** causing torsades de pointes when QT-prolonging drugs combine. Direct oral anticoagulants such as rivaroxaban do not prolong the QT interval. High-risk QT-prolonging culprits include six common medication groups:
 
 - Amiodarone, fluoroquinolones (such as levofloxacin), and macrolides
 - Antipsychotics, tricyclic antidepressants, and citalopram or escitalopram (over age 65, maximum 20 mg/day citalopram and 10 mg/day escitalopram — Medicines and Healthcare products Regulatory Agency, 2011)
@@ -302,7 +300,7 @@ Use HINTS only for continuous acute vestibular syndrome (AVS), not for brief pos
 
 Posterior-canal BPPV produces torsional-upbeating nystagmus after a 1 to 5 second latency. The nystagmus lasts 10 to 20 seconds (<1 minute) and fatigues with repeat testing. Perform a supine roll test when the Dix-Hallpike shows horizontal or no nystagmus (American Academy of Otolaryngology–Head and Neck Surgery BPPV guideline, 2017).
 
-**Peripheral versus central vertigo exam and HINTS findings (Harrison 22e, Table 24-1; GRACE-3, 2023)**
+**Peripheral versus central vertigo exam and HINTS findings**
 
 | Feature | Peripheral lesion | Central lesion |
 | --- | --- | --- |
@@ -357,25 +355,25 @@ Reserve medications for disabling orthostatic or postprandial hypotension that p
 | Medication | Typical dose | Clinical caveats |
 | --- | --- | --- |
 | Midodrine | 2.5 to 10 mg three times daily | Approved for OH; last dose 3 to 4 hours before bed (current guidance) |
-| Droxidopa | 100 to 600 mg three times daily | Not in Hazzard; approved norepinephrine precursor, monitor supine hypertension |
+| Droxidopa | 100 to 600 mg three times daily | Norepinephrine precursor; not approved in Israel or Europe; monitor supine hypertension |
 | Fludrocortisone | 0.1 to 0.5 mg/day | Volume expander; monitor supine hypertension and hypokalemia |
-| Pyridostigmine | 30 to 60 mg two or three times daily | Not in Hazzard; modest upright benefit without raising supine pressure |
-| Morning caffeine | 250 mg (book: 2 cups brewed, about 480 mL) | For severe orthostatic or postprandial hypotension |
-| Octreotide | 50 micrograms subcutaneously 30 minutes pre-meal *[sic — the book, p675, prints 50 mg; its cited study used 50 micrograms]* | Small single-dose study only (Jansen, 1989), not a routine regimen |
+| Pyridostigmine | 30 to 60 mg two or three times daily | Modest upright benefit without raising supine pressure |
+| Morning caffeine | 250 mg (2 cups brewed, about 480 mL) | For severe orthostatic or postprandial hypotension |
+| Octreotide | 50 micrograms subcutaneously 30 minutes pre-meal | Small single-dose study only (Jansen, 1989), not a routine regimen |
 
-> Current practice (not the book): Midodrine and droxidopa are the only approved agents and are short-acting and safer than fludrocortisone; give the last dose 3 to 4 hours before bed. Fludrocortisone is dosed 0.05 to 0.2 mg/day (no benefit above 0.2 mg) and is contraindicated in heart failure — Wieling, Lancet Neurol, 2022; American Heart Association statement on orthostatic hypotension and supine hypertension, 2024.
+> Current practice (not the book): Midodrine is the usual first drug. It is short-acting and safer than fludrocortisone; give the last dose 3 to 4 hours before bed. Droxidopa acts similarly but is not approved in Israel or Europe. Fludrocortisone is dosed 0.05 to 0.2 mg/day (no benefit above 0.2 mg) and is contraindicated in heart failure — Wieling, Lancet Neurol, 2022; American Heart Association statement on orthostatic hypotension and supine hypertension, 2024.
 
 ### Carotid sinus syndrome and cardiac syncope
 
-For symptomatic cardioinhibitory CSS, **dual-chamber pacing** is the treatment of choice and abolishes syncope in 85% to 90% of patients. Current guidance targets adults over 40 with severe, unpredictable syncope (2018 European Society of Cardiology guideline, via J Clin Med review, 2026); vasodepressor drops may persist. Midodrine helped in one small vasodepressor CSS trial, while surgery is reserved for refractory cases.
+For symptomatic cardioinhibitory CSS, **dual-chamber pacing** is the treatment of choice and abolishes syncope in 85% to 90% of patients. Current guidance targets adults over 40 with severe, unpredictable syncope (European Society of Cardiology, 2018); vasodepressor drops may persist. Midodrine helped in one small vasodepressor CSS trial, while surgery is reserved for refractory cases.
 
 Pacing is the treatment of choice for symptomatic AV block and sick sinus syndrome and may be appropriate even in frail older adults if it can prevent falls or syncope. Empirical pacing may help unexplained syncope with **bifascicular block**, especially when supine, exertional, or unheralded.
 
 Treat SVT and VT with antiarrhythmic drugs or catheter ablation. An **implantable cardioverter-defibrillator (ICD)** is advised for VT syncope with ejection fraction (EF) <35%. Other ICD indications include prior MI with syncope or inducible VT on EPS. Also consider an ICD when EF >35% fails drugs and ablation.
 
-> Current practice (not the book): Prior myocardial infarction alone does not justify an implantable cardioverter-defibrillator. Unexplained post-infarction syncope requires inducible sustained ventricular tachycardia on electrophysiologic study or EF ≤35% — American College of Cardiology ventricular arrhythmia guideline tool, 2018.
+> Current practice (not the book): Prior myocardial infarction alone does not justify an implantable cardioverter-defibrillator. Unexplained post-infarction syncope requires inducible sustained ventricular tachycardia on electrophysiologic study or EF ≤35% — European Society of Cardiology (ESC) ventricular arrhythmia guideline, 2022.
 
-<p class="section-sources">Sources: <a href="?chapter=45#p665">Hazzard p. 665</a> · <a href="?chapter=45#p675">p. 675</a> · <a href="https://doi.org/10.1093/eurheartj/ehy037">ESC Syncope Guideline 2018</a> · Wieling, Lancet Neurol, 2022 · American Heart Association statement on orthostatic hypotension and supine hypertension, 2024 · Jansen, 1989 · American College of Cardiology tool, 2018</p>
+<p class="section-sources">Sources: <a href="?chapter=45#p665">Hazzard p. 665</a> · <a href="?chapter=45#p675">p. 675</a> · <a href="https://doi.org/10.1093/eurheartj/ehy037">ESC Syncope Guideline 2018</a> · Wieling, Lancet Neurol, 2022 · American Heart Association statement on orthostatic hypotension and supine hypertension, 2024 · Jansen, 1989 · ESC ventricular arrhythmia guideline, 2022 · <a href="https://doi.org/10.1093/eurheartj/ehac262">European Society of Cardiology (ESC) ventricular arrhythmia guideline</a></p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-b83da14732e3306ed9970cce,mcq-10be7c951b2f4755be8289f0">Asked 2x · 2024</a></p>
 
 ## Management of dizziness
@@ -398,9 +396,9 @@ Treat posterior-canal BPPV with the **Epley canalith repositioning procedure**. 
 
 ![Figure 45-2: The Epley canalith repositioning procedure for BPPV (p. 676)](hazzard8e_ch45_figure45-2.webp)
 
-> Current practice (not the book): Postural restrictions after a canalith repositioning procedure are not recommended, vestibular suppressants should not be used routinely for BPPV, and patients are reassessed within 1 month — American Academy of Otolaryngology–Head and Neck Surgery BPPV guideline, 2017.
+> Current practice (not the book): Hold each Epley position **at least 30 seconds** without a mastoid vibrator. Postural restrictions after a canalith repositioning procedure are not recommended, vestibular suppressants should not be used routinely for BPPV, and patients are reassessed within 1 month — American Academy of Otolaryngology–Head and Neck Surgery BPPV guideline, 2017.
 
-Treat Ménière disease with a low-salt diet, adding diuretics, glucocorticoids, or intratympanic gentamicin in recalcitrant cases (Harrison 22e, p. 247; Hazzard covers only surgery). Reserve **surgery** (labyrinthectomy, neurectomy, sac decompression, or canal occlusion) for refractory vertigo or cerebellopontine angle tumors.
+Treat Ménière disease with a low-salt diet, adding diuretics, glucocorticoids, or intratympanic gentamicin in recalcitrant cases. Reserve **surgery** (labyrinthectomy, neurectomy, sac decompression, or canal occlusion) for refractory vertigo or cerebellopontine angle tumors.
 
 **Dizziness therapies, indications, and key clinical rules**
 
@@ -410,7 +408,7 @@ Treat Ménière disease with a low-salt diet, adding diuretics, glucocorticoids,
 | Vestibular suppressants | Brief acute vertigo | Avoid prolonged use; may impair compensation |
 | Vestibular rehabilitation | Chronic dizziness or cervical | Improves after 6 to 8 weeks |
 | Epley maneuver | Posterior-canal BPPV | Moves otoconia into utricle |
-| Low-salt diet (Harrison) | Ménière disease | Diuretics, glucocorticoids, or intratympanic gentamicin if recalcitrant |
+| Low-salt diet | Ménière disease | Diuretics, glucocorticoids, or intratympanic gentamicin if recalcitrant |
 
 <p class="section-sources">Sources: <a href="?chapter=45#p675">Hazzard pp. 675–676</a> · <a href="?chapter=45#p676">Figure 45-2 (p. 676)</a> · Harrison 22e, pp. 165, 247 · American Academy of Otolaryngology–Head and Neck Surgery BPPV guideline, 2017 · American Geriatrics Society Beers Criteria, 2023</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;q=mcq-96ca17572f1dc65de0f78ebe">Asked 1x · 2021</a></p>
@@ -447,9 +445,9 @@ Treat Ménière disease with a low-salt diet, adding diuretics, glucocorticoids,
 | Electrophysiologic study (EPS) target | Sinus bradycardia ≤50/min, bifascicular block, inducible ventricular tachycardia (VT) after myocardial infarction, hypotensive supraventricular tachycardia | [p. 672](?chapter=45#p672) |
 | ED risk and admission cutoffs | ~10% serious 7–30 day event; admit acute hematocrit <30%, persistent bradycardia/slow AF <40/min, long QT, Brugada, VT, or ≥24 h if recurrent/alone | [p. 673](?chapter=45#p673) |
 | Dix-Hallpike maneuver (BPPV) | 45° head turn, 1–5 s latency, 10–20 s torsional nystagmus/vertigo, fatigues | [p. 673](?chapter=45#p673), [p. 674](?chapter=45#p674) |
-| Severe OH/PPH drugs | Midodrine 2.5–10 mg three times daily; fludrocortisone 0.1–0.5 mg/day; morning caffeine 250 mg (480 mL); octreotide 50 micrograms subcutaneously 30 min pre-meal (misprinted 50 mg; non-routine) | [p. 675](?chapter=45#p675) |
+| Severe OH/PPH drugs | Midodrine 2.5–10 mg three times daily; fludrocortisone 0.1–0.5 mg/day; morning caffeine 250 mg (480 mL); octreotide 50 micrograms subcutaneously 30 min pre-meal (non-routine) | [p. 675](?chapter=45#p675) |
 | CSS pacing and VT defibrillator | Dual-chamber pacing abolishes syncope in 85%–90% (cardioinhibitory CSS); implantable cardioverter-defibrillator (ICD) if VT syncope with EF <35% (or prior MI/inducible VT; consider EF >35% if refractory) | [p. 675](?chapter=45#p675) |
-| Vestibular rehab and Epley maneuver | Rehab usually improves in 6–8 wk; Epley: 5 positions (45° turns, ~20° chin down), hold 10–15 s with vibrator, avoid lying flat 24–48 h, repeat weekly | [p. 676](?chapter=45#p676) |
+| Vestibular rehab and Epley maneuver | Rehab usually improves in 6–8 wk; Epley: 5 positions (45° turns, ~20° chin down), hold 10–15 s with vibrator, avoid lying flat 24–48 h, repeat weekly (current practice: hold ≥30 s, no vibrator, no posture limits) | [p. 676](?chapter=45#p676) |
 
 <p class="section-sources">Sources: <a href="?chapter=45#p665">Hazzard pp. 665–676</a> · <a href="?chapter=45#p667">Table 45-1</a> · <a href="?chapter=45#p674">Figure 45-1</a> · <a href="?chapter=45#p676">Figure 45-2</a></p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-6391efa1061274125cfe4d1b,mcq-4c5e3d0b0dc72c3a12baa7a7,mcq-b83da14732e3306ed9970cce,mcq-66fec28ab46cb543ad7d9cf3,mcq-10be7c951b2f4755be8289f0,mcq-7e29198920ca95a14795d359,mcq-34ff8f5428c6552af1c3341b,mcq-96ca17572f1dc65de0f78ebe,mcq-1dfbf73e2dc873a06712d01b">Asked 9x · 2026, 2024, 2023, 2022, 2021</a></p>
