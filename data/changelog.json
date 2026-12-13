@@ -2,10 +2,17 @@
   "schema": 1,
   "releases": [
     {
-      "version": "v709",
+      "version": "v708",
       "date": "2026-12-13",
       "changes": [
-        "Behavioural symptoms of dementia questions: 15 past-exam explanations and 27 practice questions rewritten so every choice explains why it is right or wrong."
+        " Frailty questions: 17 past-exam explanations and 20 practice questions rewritten so every choice explains why it is right or wrong."
+      ]
+    },
+    {
+      "version": "v707",
+      "date": "2026-12-13",
+      "changes": [
+        "Delirium practice questions: 27 more rewritten so every choice explains why it is right or wrong."
       ]
     },
     {
