@@ -2,6 +2,13 @@
   "schema": 1,
   "releases": [
     {
+      "version": "v701",
+      "date": "2026-12-13",
+      "changes": [
+        "Every explanation's choice headings now repeat the exact choice text as shown, across all chapters, law and articles; 79 Harrison review explanations also gained their reference line (and 7 a trap line)."
+      ]
+    },
+    {
       "version": "v699",
       "date": "2026-12-13",
       "changes": [
