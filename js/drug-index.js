@@ -102,7 +102,7 @@ window.HazzardDrugs = (() => {
         if (value) url.searchParams.set(key, value); else url.searchParams.delete(key);
       }
       copy.dataset.drugRoute=routeKey(url.searchParams);
-      history.replaceState(history.state, '', url);
+      HazzardScreenResume.keep({},url);
     }
     const scroller=document.getElementById('readerScroll');
     function rememberDetails(row){
@@ -114,7 +114,7 @@ window.HazzardDrugs = (() => {
       const scrollTop=scroller.scrollTop;
       const openSummaries=[...body.querySelectorAll('details[open] > summary')].map(summaryKey);
       const expandedPassages=!!body.querySelector('.drug-more-passages[aria-expanded="true"]');
-      history.replaceState({...history.state,hazzardReaderY:scrollTop,hazzardDrugState:{drugId:row.dataset.drugId,openSummaries,expandedPassages,scrollTop}},'');
+      HazzardScreenResume.keep({hazzardReaderY:scrollTop,hazzardDrugState:{drugId:row.dataset.drugId,openSummaries,expandedPassages,scrollTop}});
     }
     function rememberOpenDrug(){
       const id=new URL(location.href).searchParams.get('drug');

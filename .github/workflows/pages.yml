@@ -70,7 +70,7 @@ jobs:
               (out / rel).parent.mkdir(parents=True, exist_ok=True)
               (out / rel).write_bytes(data)
 
-          forbidden = ('CLAUDE.md', 'HISTORY.md', 'AGENTS.md', 'README.md', 'tools', 'data/mcq/all.json', 'data/mcq/official-overrides.json')
+          forbidden = ('CLAUDE.md', 'AGENTS.md', 'README.md', 'tools', 'data/mcq/all.json', 'data/mcq/official-overrides.json')
           for f in forbidden:
               assert not (out / f).exists(), f"Non-runtime path leaked into artifact: {f}"
           print(f"Staged {len(manifest['files']) + 2} runtime files and {len(manifest.get('packs', []))} packs for {sw_ver}")
