@@ -171,16 +171,17 @@
       performance:{navigationMs:Object.fromEntries(fields.map(k=>[k,round(nav?.[k])])),...metrics}};
   }
   async function capture(){
-    const out=basic(),reg=await safely(()=>sw?.getRegistration());
+    const out={records:null,...basic()},reg=await safely(()=>sw?.getRegistration());
     const [controlling,waiting,installing]=await Promise.all([sw?.controller,reg?.waiting,reg?.installing].map(workerInfo));
     out.workers={controlling,waiting,installing};
     if(controlling?.version)await H.release(controlling.version,'observed controller');
-    const previous=await safely(()=>readJSON(KEY));
-    const legacy=(Array.isArray(previous?.entries)?previous.entries:[]).filter(Boolean).map(e=>({at:numericTime(Date.parse(e.at)),source:['warn','error','rejection'].includes(e.level)?e.level:'legacy',type:'Legacy event'}));
+    // Old localStorage log entries have no build association. Leave that
+    // device data untouched and report only the retained diagnostics database.
+    out.records=await safely(H.totals);
     const [events,history,cache,db,estimate,persisted,chapterCounts]=await Promise.all([
       safely(()=>H.rows('errors')),safely(()=>H.rows('releases')),safely(()=>cacheStats(waiting?.version)),safely(snapshots),
       safely(()=>navigator.storage.estimate()),safely(()=>navigator.storage.persisted()),safely(counts)]);
-    out.errors=Array.isArray(events)?legacy.concat(events).sort((a,b)=>String(a.at).localeCompare(String(b.at))).slice(-200):events;
+    out.errors=Array.isArray(events)?events.sort((a,b)=>String(a.at).localeCompare(String(b.at))).slice(-200):events;
     out.updateHistory=Array.isArray(history)?history.map(e=>({version:validVersion(e.version),at:numericTime(Date.parse(e.at))})).sort((a,b)=>String(a.at).localeCompare(String(b.at))).slice(-40):history;
     out.updateTimeline=await safely(H.timeline);
     out.lastUpdateError=await safely(H.lastUpdateError);
@@ -226,7 +227,18 @@
     const section=document.getElementById('readerDebug');if(!section)return;
     section.insertAdjacentHTML('beforeend','<div class="debug-actions"><button type="button" data-debug="copy">Copy</button><button type="button" data-debug="save">Save as file</button><button type="button" data-debug="clear">Clear log</button></div><p role="status">Up to 64 KiB. Includes recent screens, actions and timings. No answers, notes or typed text.</p><textarea aria-label="Select diagnostics to copy" readonly hidden></textarea><pre></pre>');
     const status=section.querySelector('[role=status]'),pre=section.querySelector('pre'),area=section.querySelector('textarea');
-    HazzardDebug.show=()=>{pre.textContent=JSON.stringify(basic(),null,2);};
+    const summary=document.createElement('p');summary.className='meta';
+    status.before(summary);
+    function describe(records){
+      summary.textContent=records&&!records.unavailable?
+        records.errors+(records.errors===1?' error':' errors')+' · '+records.releases+(records.releases===1?' release':' releases')+
+          ' · '+records.updateEvents+(records.updateEvents===1?' update event':' update events'):'';
+    }
+    HazzardDebug.show=async()=>{
+      await H.release(window.HazzardRelease?.version);
+      const records=await safely(H.totals);
+      describe(records);pre.textContent=JSON.stringify({records,...basic()},null,2);
+    };
     let busy=false;
     section.addEventListener('click',async event=>{
       const action=event.target.closest('[data-debug]')?.dataset.debug;if(!action||busy)return;
@@ -234,9 +246,10 @@
       try{
         if(action==='clear'){await H.clear();localStorage.removeItem(KEY);HazzardDebug.clearSamples();
           area.hidden=true;area.value='';pre.textContent='';
-          status.textContent='Log cleared.';return}
+          describe(await safely(H.totals));status.textContent='Log cleared.';return}
         area.hidden=true;area.value='';status.textContent='Measuring cached files…';
-        const json=serialize(await capture());
+        const report=await capture();describe(report.records);
+        const json=serialize(report);
         pre.textContent=JSON.stringify(JSON.parse(json),null,2);
         if(action==='copy'){
           try{await navigator.clipboard.writeText(json);status.textContent='Copied.'}
