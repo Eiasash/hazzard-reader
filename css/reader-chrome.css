@@ -92,8 +92,8 @@ body #mcqViewport .sim-duration input[type=number] {display:inline-block;width:6
 
 /* Every disclosure has the same marker, with the closed direction set on its own summary. */
 body :is(#reader #copy,#panel,#library,#mcqViewport,#statsViewport,#flashcardView,.reader-standalone)
-  details:not(.changed-questions,.book-note-entry)>summary:not([hidden]),
-#desk details:not(.changed-questions)>summary:not([hidden]) {
+  details:not(.book-note-entry)>summary:not([hidden]),
+#desk details>summary:not([hidden]) {
   --fold-angle:-45deg;
   position:relative;list-style:none;padding-inline-start:max(20px,1.35em);
   &::-webkit-details-marker {display:none}

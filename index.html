@@ -311,7 +311,7 @@ window.HazzardBootFailure=error=>{
   }
 };
 </script>
-<template id="readerBoot"><script src="js/reader-app.js?release=v704" integrity="sha256-m8qcQ6/cNuA6MTGCgjPqpn4abvER3n9/j5mSavU46iw="></script></template>
+<template id="readerBoot"><script src="js/reader-app.js?release=v705" integrity="sha256-m8qcQ6/cNuA6MTGCgjPqpn4abvER3n9/j5mSavU46iw="></script></template>
 <script>
 {
   const spec=document.querySelector('#readerBoot').content.firstElementChild;
@@ -691,9 +691,6 @@ body.finding #findToggle,#findBar [hidden]{display:none!important}
 #panel .nb-group h3{font:600 var(--type-control)/1.3 var(--ui);margin:calc(6px * var(--fs,1)) 0 calc(2px * var(--fs,1))}
 #panel .notebook-backup{margin-top:calc(6px * var(--fs,1));padding-top:calc(6px * var(--fs,1))}
 
-.changed-questions summary{cursor:pointer;min-height:44px;padding:10px 4px;font:600 var(--type-control)/1.5 var(--ui)}
-.changed-questions p{font:400 var(--type-label)/1.5 var(--ui);color:var(--muted)}
-.changed-questions .rows a{display:flex;align-items:center;min-height:44px;padding:6px 4px;box-sizing:border-box}
 
  :root{--study-fs:var(--fs,1)}
 /* v90: equal-width icon + label navigation, with status on the icons. */
@@ -887,7 +884,7 @@ body:has(#reader:not([hidden])):not(:has(#panel[open],#statsViewport)) #chapterH
   <form class="settings-exam-date" novalidate><label for="examDateInput">Exam date</label><small id="examDatePurpose" class="exam-date-purpose">Sets your daily study pace.</small><input id="examDateInput" type="text" inputmode="numeric" autocomplete="off" maxlength="10" placeholder="DD/MM/YYYY" aria-describedby="examDateNote examDatePurpose"><button type="button" id="examDateClear" class="quiet" hidden>Clear</button><p class="meta" id="examDateNote"></p><button type="submit" id="examDateSave" class="primary" hidden>Save</button></form>
 
 
-<div id="releaseStatus" hidden></div><section id="readerDebug" class="settings-group" hidden><small id="settingsVersion">Version v704</small></section>
+<div id="releaseStatus" hidden></div><section id="readerDebug" class="settings-group" hidden><small id="settingsVersion">Version v705</small></section>
 
 <p id="offlineReady" class="meta" role="status" hidden></p>
 
