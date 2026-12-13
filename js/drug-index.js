@@ -393,8 +393,8 @@ window.HazzardDrugs = (() => {
       if(drag.y<rect.top)letters.scrollTop-=12;
       if(drag.y>=rect.bottom)letters.scrollTop+=12;
       const y=Math.max(rect.top+1,Math.min(rect.bottom-1,drag.y));
-      const rowHeight=letters.firstElementChild?.offsetHeight;
-      const button=rowHeight&&letters.children[Math.floor((y-rect.top+letters.scrollTop)/rowHeight)];
+      const x=Math.max(rect.left+1,Math.min(rect.right-1,drag.x));
+      const button=document.elementFromPoint(x,y)?.closest('#drugLetters [data-letter]');
       if(button&&button.dataset.letter!==drag.letter){
         drag.letter=button.dataset.letter;
         bubble.textContent=drag.letter;bubble.hidden=false;
@@ -406,12 +406,12 @@ window.HazzardDrugs = (() => {
       if(!event.isPrimary||event.button!==0)return;
       event.preventDefault();
       letters.setPointerCapture(event.pointerId);
-      drag={id:event.pointerId,y:event.clientY,letter:null};
+      drag={id:event.pointerId,x:event.clientX,y:event.clientY,letter:null};
       followLetter();
     });
     letters.addEventListener('pointermove',event=>{
       if(drag?.id!==event.pointerId)return;
-      drag.y=event.clientY;
+      drag.x=event.clientX;drag.y=event.clientY;
       if(!letterFrame)followLetter();
     });
     letters.addEventListener('pointerup',event=>{
@@ -458,6 +458,10 @@ window.HazzardDrugs = (() => {
       for(const letter of sortedLetters){
         const jump=el('button',letter);jump.type='button';jump.dataset.letter=letter;jump.setAttribute('aria-label','Jump to '+letter);jumps.append(jump);
       }
+      // Keep the alphabet in reading order down each column, with full-size touch cells.
+      const columns=groups.size>13?2:1;
+      panel.style.setProperty('--letter-columns',columns);
+      letters.style.setProperty('--letter-rows',Math.ceil(groups.size/columns)||1);
       letters.replaceChildren(jumps);rail.hidden=groups.size<2;
       status.textContent=matches.length+(matches.length===1?' entry':' entries');
       if(!matches.length){results.replaceChildren(el('p','No matching drug or class.'));return;}

@@ -10,7 +10,7 @@ window.HazzardQuestionSearch = (() => {
     const titleId='questionSearchTitle-'+(++instance);screen.querySelector('h2').id=titleId;screen.setAttribute('aria-labelledby',titleId);
     host.after(screen);
     const input=screen.querySelector('input[type=search]'),scope=screen.querySelector('select'),results=screen.querySelector('.question-search-results'),status=screen.querySelector('[role=status]');
-    for(const [id,label] of [['current','Current results'],['all','All questions'],['past','All past exams'],['practice','All book questions']])scope.add(new Option(label,id));
+    for(const [id,label] of [['current','Current results'],['all','All questions'],['past','All past exams'],['practice','All practice questions']])scope.add(new Option(label,id));
     screen.querySelector('.question-search-help').textContent=allowAll?'Searches stems, options and explanations.':'Current paper only · stems and options. No explanations or answer keys.';
     const indexed=new Map();
     let serial=0,restoring=false,timer,groups={};

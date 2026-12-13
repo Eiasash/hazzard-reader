@@ -91,8 +91,10 @@ body :is(#reader #copy,#panel #cramBody,#panel #revisionCards,#tableViewer)
 }
 body :is(#reader #copy,#panel #cramBody,#panel #revisionCards,#tableViewer)
   :is(a.reading-asked,.exam-evidence>button.exam-count-toggle) {
-  display:inline-block;vertical-align:baseline;min-inline-size:0!important;min-block-size:0!important;min-height:0;
-  width:auto;height:auto;margin:0;margin-inline-start:.35em;padding:0 .45em;border:0;border-radius:999px;background:var(--soft);
+  display:inline-flex;align-items:center;justify-content:center;vertical-align:middle;box-sizing:border-box;
+  min-inline-size:var(--tap-min,44px)!important;min-block-size:var(--tap-min,44px)!important;
+  width:auto;height:auto;margin:0;margin-inline-start:.35em;padding:0 .45em;
+  border:solid transparent;border-width:10px 0;border-radius:12px/22px;background:var(--soft) padding-box;
   color:var(--muted);font:500 var(--type-small)/1.35 var(--ui)!important;text-decoration:none;white-space:nowrap;
 }
 body :is(#reader #copy,#panel #cramBody,#panel #revisionCards,#tableViewer)
@@ -148,7 +150,7 @@ body #panel[open][data-primary=true][data-current-pane=tools] [data-pane=tools]
 }
 body :is(#mcqViewport,#statsViewport,#reader,#library,#flashcardView,#panel)
   :is(.choice-chips,.sim-nav-filters,.collection-head nav,#sizeChoices,#fontChoices,#themeChoices) :is(button,a) {
-  box-sizing:border-box;flex:0 0 auto;inline-size:auto;max-inline-size:100%;min-inline-size:44px;
+  box-sizing:border-box;flex:0 0 auto;inline-size:auto;max-inline-size:100%;min-inline-size:var(--tap-min,44px)!important;
   min-block-size:var(--tap-min,44px)!important;min-height:0;padding:0 6px;border:0;border-radius:0;
   background:none;box-shadow:none;color:var(--muted);font:400 var(--type-control)/1.2 var(--ui);
   white-space:nowrap;overflow-wrap:normal;word-break:normal;
