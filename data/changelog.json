@@ -2,10 +2,24 @@
   "schema": 1,
   "releases": [
     {
-      "version": "v715",
+      "version": "v717",
       "date": "2026-12-13",
       "changes": [
         "Delirium practice questions: the last 23 of the chapter rewritten so every choice explains why it is right or wrong."
+      ]
+    },
+    {
+      "version": "v716",
+      "date": "2026-12-13",
+      "changes": [
+        "Chapter"
+      ]
+    },
+    {
+      "version": "v715",
+      "date": "2026-12-13",
+      "changes": [
+        "Chapter"
       ]
     },
     {
