@@ -50526,17 +50526,17 @@
     "kind": "practice",
     "q": "A 79-year-old man with mild Alzheimer dementia attends a community exercise group twice a week. He forgets the routine between sessions, becomes frustrated when he falls behind, and his attendance is dropping. He brightens when the instructor plays old songs. Which change is most likely to keep him attending?",
     "o": [
-      "A fixed printed routine and a distance quota checked each session",
-      "Music in class, an upbeat leader and praise for his progress",
-      "Faster progression so that he catches up with the rest of the group",
-      "Home sessions alone from a video, away from group comparison"
+      "A printed routine with a weekly distance target to work toward",
+      "Music in class, an upbeat leader and praise for each gain",
+      "A faster class with fitter members to motivate him to keep up",
+      "A home video program so that he can exercise at his own pace"
     ],
     "c": 1,
     "accepted": [
       1
     ],
     "t": "Hazzard",
-    "explanation": "**Exercise dropout falls with enthusiastic leadership, regular personalized feedback and praise, family support, flexible self-set time goals, slow progression and distraction techniques such as music.** Recidivism in exercise programs is high at any age.\n\n**A. A fixed printed routine and a distance quota checked each session.** Fixed routines and distance quotas run against flexible, self-set time goals, and quotas he cannot meet feed his frustration.\n**B. Music in class, an upbeat leader and praise for his progress.** Music as distraction, enthusiastic leadership and personalized praise are among the listed ways to reduce exercise dropout.\n**C. Faster progression so that he catches up with the rest of the group.** Faster progression raises frustration and injury risk, whereas slow progression is one of the measures that reduce dropout.\n**D. Home sessions alone from a video, away from group comparison.** Exercising alone loses the leadership, feedback and social support that keep people exercising.\n\nTrap: A fixed printed routine tempts for a man who forgets, but adherence depends on enthusiastic leadership, praise and distraction such as music rather than fixed quotas.\n\nReference · Hazzard 8e, p. 814.",
+    "explanation": "**Exercise dropout falls with slow progression, enthusiastic leadership, regular personalized feedback and praise, family support, flexible self-set time goals and distraction such as music.** Lifestyle change is hard to keep up at any age, and dropout from exercise programs is high.\n\n**A. A printed routine with a weekly distance target to work toward.** A distance target is the opposite of the flexible, self-set time goals that reduce dropout, and a target he keeps missing would add to his frustration.\n**B. Music in class, an upbeat leader and praise for each gain.** Music as a distraction, enthusiastic leadership and personalized praise each reduce exercise dropout, and none of them asks him to remember a routine.\n**C. A faster class with fitter members to motivate him to keep up.** Keeping up with fitter members means faster progression, which adds to his frustration and raises early injury risk, whereas slow progression reduces dropout.\n**D. A home video program so that he can exercise at his own pace.** Exercising alone from a video removes the enthusiastic leadership and personalized feedback that reduce dropout, and he already struggles to recall the routine.\n\nTrap: A printed routine with a distance target tempts for a man who forgets, but distance targets run against the flexible time goals that reduce dropout; music, an enthusiastic leader and praise keep him coming.\n\nReference · Hazzard 8e, p. 814.",
     "ref": "Hazzard 8e, p. 814",
     "images": [],
     "topic": 36,
@@ -50551,41 +50551,41 @@
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 54",
       "locator": "p. 814",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-13T21:46:13+00:00"
+      "changedAt": "2026-12-13T22:19:53+00:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". A fixed printed routine and a distance quota checked each session.** Fixed routines and distance quotas run against flexible, self-set time goals, and quotas he cannot meet feed his frustration."
+          "body": ". A printed routine with a weekly distance target to work toward.** A distance target is the opposite of the flexible, self-set time goals that reduce dropout, and a target he keeps missing would add to his frustration."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Music in class, an upbeat leader and praise for his progress.** Music as distraction, enthusiastic leadership and personalized praise are among the listed ways to reduce exercise dropout."
+          "body": ". Music in class, an upbeat leader and praise for each gain.** Music as a distraction, enthusiastic leadership and personalized praise each reduce exercise dropout, and none of them asks him to remember a routine."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Faster progression so that he catches up with the rest of the group.** Faster progression raises frustration and injury risk, whereas slow progression is one of the measures that reduce dropout."
+          "body": ". A faster class with fitter members to motivate him to keep up.** Keeping up with fitter members means faster progression, which adds to his frustration and raises early injury risk, whereas slow progression reduces dropout."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Home sessions alone from a video, away from group comparison.** Exercising alone loses the leadership, feedback and social support that keep people exercising."
+          "body": ". A home video program so that he can exercise at his own pace.** Exercising alone from a video removes the enthusiastic leadership and personalized feedback that reduce dropout, and he already struggles to recall the routine."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Exercise dropout falls with enthusiastic leadership, regular personalized feedback and praise, family support, flexible self-set time goals, slow progression and distraction techniques such as music.** Recidivism in exercise programs is high at any age.\n"
+        "text": "**Exercise dropout falls with slow progression, enthusiastic leadership, regular personalized feedback and praise, family support, flexible self-set time goals and distraction such as music.** Lifestyle change is hard to keep up at any age, and dropout from exercise programs is high.\n"
       },
       {
         "options": [
@@ -50608,7 +50608,7 @@
         ]
       },
       {
-        "text": "\nTrap: A fixed printed routine tempts for a man who forgets, but adherence depends on enthusiastic leadership, praise and distraction such as music rather than fixed quotas.\n\nReference · Hazzard 8e, p. 814."
+        "text": "\nTrap: A printed routine with a distance target tempts for a man who forgets, but distance targets run against the flexible time goals that reduce dropout; music, an enthusiastic leader and praise keep him coming.\n\nReference · Hazzard 8e, p. 814."
       }
     ],
     "content_changed": true
@@ -52663,7 +52663,7 @@
       1
     ],
     "t": "Hazzard",
-    "explanation": "**Genital lichen sclerosus is treated first with an ultrapotent or potent topical steroid, typically clobetasol propionate 0.05% ointment once daily and then tapered, with emollients alongside.** Topical calcineurin inhibitors are second line, and estrogen has little or no effect.\n\n**A. Hydrocortisone 1% cream applied twice daily.** Hydrocortisone 1% is a mild steroid suited to mild dermatitis, too weak for lichen sclerosus, which needs a potent or ultrapotent steroid.\n**B. Clobetasol propionate 0.05% ointment once daily.** Ultrapotent or potent topical steroids such as clobetasol are the gold standard for genital lichen sclerosus, with emollients alongside.\n**C. Estradiol 0.01% cream applied to the vulva nightly.** Estrogen has little or no effect on lichen sclerosus, though a cream can serve as an emollient.\n**D. Tacrolimus 0.1% ointment applied twice daily.** Topical calcineurin inhibitors such as tacrolimus are second-line treatment, used when steroids fail or are not tolerated.\n\nTrap: Estradiol cream tempts for itching in a postmenopausal woman, but estrogen has little or no effect on lichen sclerosus; a potent steroid treats it.\n\nKey note: Hazzard describes moderate-strength topical glucocorticoids for at least 4 weeks, then tapering, whereas current European guidelines make ultrapotent or potent steroids such as clobetasol propionate the first-line treatment.\n\nCurrent practice: Ultrapotent or potent topical corticosteroids, such as clobetasol propionate 0.05% ointment once daily, are the gold standard for genital lichen sclerosus, with emollients; calcineurin inhibitors are second line (EuroGuiDerm lichen sclerosus guideline, 2024; European guideline for vulval conditions, 2022).\n\nReference · Hazzard 8e, p. 532; EuroGuiDerm guideline on lichen sclerosus, J Eur Acad Dermatol Venereol 2024;38:1874–1909; European guideline for the management of vulval conditions, J Eur Acad Dermatol Venereol 2022;36:952–972.",
+    "explanation": "**Genital lichen sclerosus is treated first with an ultrapotent or potent topical steroid, typically clobetasol propionate 0.05% ointment once daily and then tapered, with emollients alongside.** Topical calcineurin inhibitors are second line, and estrogen has little or no effect.\n\n**A. Hydrocortisone 1% cream applied twice daily.** Hydrocortisone 1% is a mild steroid suited to mild dermatitis, too weak for lichen sclerosus, which needs a potent or ultrapotent steroid.\n**B. Clobetasol propionate 0.05% ointment once daily.** Ultrapotent or potent topical steroids such as clobetasol are the gold standard for genital lichen sclerosus, with emollients alongside.\n**C. Estradiol 0.01% cream applied to the vulva nightly.** Estrogen has little or no effect on lichen sclerosus, though a cream can serve as an emollient.\n**D. Tacrolimus 0.1% ointment applied twice daily.** Topical calcineurin inhibitors such as tacrolimus are second-line treatment, used when steroids fail or are not tolerated.\n\nTrap: Estradiol cream tempts for itching in a postmenopausal woman, but estrogen has little or no effect on lichen sclerosus; a potent steroid treats it.\n\nKey note: Hazzard describes moderate-strength topical glucocorticoids for at least 4 weeks, then tapering, whereas current European guidelines make ultrapotent or potent steroids such as clobetasol propionate the first-line treatment.\n\nReference · Hazzard 8e, p. 532; EuroGuiDerm guideline on lichen sclerosus, J Eur Acad Dermatol Venereol 2024;38:1874–1909; European guideline for the management of vulval conditions, J Eur Acad Dermatol Venereol 2022;36:952–972.",
     "ref": "Hazzard 8e, p. 532; EuroGuiDerm guideline on lichen sclerosus, J Eur Acad Dermatol Venereol 2024;38:1874–1909; European guideline for the management of vulval conditions, J Eur Acad Dermatol Venereol 2022;36:952–972",
     "images": [],
     "topic": 11,
@@ -52677,7 +52677,7 @@
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 36; EuroGuiDerm guideline on lichen sclerosus, 2024; European guideline for the management of vulval conditions, 2022",
       "locator": "p. 532",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-13T21:46:13+00:00"
+      "changedAt": "2026-12-13T22:19:53+00:00"
     },
     "optionRationales": [
       [
@@ -52734,7 +52734,7 @@
         ]
       },
       {
-        "text": "\nTrap: Estradiol cream tempts for itching in a postmenopausal woman, but estrogen has little or no effect on lichen sclerosus; a potent steroid treats it.\n\nKey note: Hazzard describes moderate-strength topical glucocorticoids for at least 4 weeks, then tapering, whereas current European guidelines make ultrapotent or potent steroids such as clobetasol propionate the first-line treatment.\n\nCurrent practice: Ultrapotent or potent topical corticosteroids, such as clobetasol propionate 0.05% ointment once daily, are the gold standard for genital lichen sclerosus, with emollients; calcineurin inhibitors are second line (EuroGuiDerm lichen sclerosus guideline, 2024; European guideline for vulval conditions, 2022).\n\nReference · Hazzard 8e, p. 532; EuroGuiDerm guideline on lichen sclerosus, J Eur Acad Dermatol Venereol 2024;38:1874–1909; European guideline for the management of vulval conditions, J Eur Acad Dermatol Venereol 2022;36:952–972."
+        "text": "\nTrap: Estradiol cream tempts for itching in a postmenopausal woman, but estrogen has little or no effect on lichen sclerosus; a potent steroid treats it.\n\nKey note: Hazzard describes moderate-strength topical glucocorticoids for at least 4 weeks, then tapering, whereas current European guidelines make ultrapotent or potent steroids such as clobetasol propionate the first-line treatment.\n\nReference · Hazzard 8e, p. 532; EuroGuiDerm guideline on lichen sclerosus, J Eur Acad Dermatol Venereol 2024;38:1874–1909; European guideline for the management of vulval conditions, J Eur Acad Dermatol Venereol 2022;36:952–972."
       }
     ],
     "content_changed": true
@@ -53481,7 +53481,7 @@
     "id": "mcq-fb0b583c505e379bc2b0e148",
     "sourceIndex": 725,
     "kind": "practice",
-    "q": "A 70-year-old man arrives at the emergency department at 06:00 with 40 minutes of chest pressure; his blood pressure is 142/86 mm Hg and the electrocardiogram shows ST depression. At 22:00 he took his erectile dysfunction tablet, which he takes on an empty stomach since a fatty dinner once delayed its effect. Which nitrate plan is appropriate?",
+    "q": "A 70-year-old man arrives at the emergency department at 06:00 with 40 minutes of chest pressure; his blood pressure is 142/86 mm Hg and the electrocardiogram shows ST depression. At 22:00 he took his erectile dysfunction tablet, which usually gives his vision a faint blue tinge for a few hours. Which nitrate plan is appropriate?",
     "o": [
       "Avoid nitrates until 6 hours after the tablet",
       "Avoid nitrates until 12 hours after the tablet",
@@ -53493,7 +53493,7 @@
       2
     ],
     "t": "Hazzard",
-    "explanation": "**Phosphodiesterase-5 inhibitors interact with nitrates, which are avoided for 24 hours after sildenafil or vardenafil, 48 hours after tadalafil and 12 hours after avanafil.** A tablet taken on an empty stomach because fat delays it is sildenafil or vardenafil.\n\n**A. Avoid nitrates until 6 hours after the tablet.** Eight hours after his dose a 6-hour wait would allow nitrates now, but sildenafil and vardenafil need a 24-hour gap.\n**B. Avoid nitrates until 12 hours after the tablet.** Twelve hours is the gap for avanafil, whose absorption food does not delay, whereas his food-sensitive tablet is sildenafil or vardenafil.\n**C. Avoid nitrates until 24 hours after the tablet.** Absorption delayed by fatty meals identifies sildenafil or vardenafil, after which nitrates are avoided for 24 hours.\n**D. Avoid nitrates until 48 hours after the tablet.** The 48-hour gap belongs to tadalafil, whose absorption food does not significantly affect.\n\nTrap: Avoiding nitrates until 48 hours tempts as the safest wait, but that gap is for tadalafil, and food delaying his tablet marks sildenafil or vardenafil, which need 24 hours.\n\nReference · Hazzard 8e, p. 552; 2025 ACC/AHA/ACEP/NAEMSP/SCAI Guideline for the Management of Patients With Acute Coronary Syndromes, Circulation 2025, Table 6.",
+    "explanation": "**Phosphodiesterase-5 inhibitors interact with nitrates, which are avoided for 24 hours after sildenafil or vardenafil, 48 hours after tadalafil and 12 hours after avanafil.** A blue tinge to vision comes from the cross-reactivity of sildenafil and vardenafil with phosphodiesterase-6, so his tablet is one of these two.\n\n**A. Avoid nitrates until 6 hours after the tablet.** Eight hours after his dose a 6-hour wait would allow nitrates now, but his blue-tinged vision marks sildenafil or vardenafil, which need a 24-hour gap.\n**B. Avoid nitrates until 12 hours after the tablet.** Twelve hours is the gap for avanafil, but a blue tinge to vision reflects the phosphodiesterase-6 cross-reactivity of sildenafil and vardenafil, which need 24 hours.\n**C. Avoid nitrates until 24 hours after the tablet.** A blue tinge to vision reflects the phosphodiesterase-6 cross-reactivity of sildenafil and vardenafil, after which nitrates are avoided for 24 hours.\n**D. Avoid nitrates until 48 hours after the tablet.** The 48-hour gap belongs to long-acting tadalafil, whereas his blue-tinged vision marks sildenafil or vardenafil, which need 24 hours.\n\nTrap: Avoiding nitrates until 48 hours tempts as the safest wait, but that gap is for tadalafil, and his blue-tinged vision marks sildenafil or vardenafil, which need 24 hours.\n\nReference · Hazzard 8e, p. 552; 2025 ACC/AHA/ACEP/NAEMSP/SCAI Guideline for the Management of Patients With Acute Coronary Syndromes, Circulation 2025, Table 6.",
     "ref": "Hazzard 8e, p. 552; 2025 ACC/AHA/ACEP/NAEMSP/SCAI Guideline for the Management of Patients With Acute Coronary Syndromes, Circulation 2025, Table 6",
     "images": [],
     "topic": 17,
@@ -53507,41 +53507,41 @@
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 37; 2025 ACC/AHA/ACEP/NAEMSP/SCAI acute coronary syndromes guideline",
       "locator": "p. 552; 2025 acute coronary syndromes guideline, Table 6",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-13T21:46:13+00:00"
+      "changedAt": "2026-12-13T22:19:53+00:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Avoid nitrates until 6 hours after the tablet.** Eight hours after his dose a 6-hour wait would allow nitrates now, but sildenafil and vardenafil need a 24-hour gap."
+          "body": ". Avoid nitrates until 6 hours after the tablet.** Eight hours after his dose a 6-hour wait would allow nitrates now, but his blue-tinged vision marks sildenafil or vardenafil, which need a 24-hour gap."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Avoid nitrates until 12 hours after the tablet.** Twelve hours is the gap for avanafil, whose absorption food does not delay, whereas his food-sensitive tablet is sildenafil or vardenafil."
+          "body": ". Avoid nitrates until 12 hours after the tablet.** Twelve hours is the gap for avanafil, but a blue tinge to vision reflects the phosphodiesterase-6 cross-reactivity of sildenafil and vardenafil, which need 24 hours."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Avoid nitrates until 24 hours after the tablet.** Absorption delayed by fatty meals identifies sildenafil or vardenafil, after which nitrates are avoided for 24 hours."
+          "body": ". Avoid nitrates until 24 hours after the tablet.** A blue tinge to vision reflects the phosphodiesterase-6 cross-reactivity of sildenafil and vardenafil, after which nitrates are avoided for 24 hours."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Avoid nitrates until 48 hours after the tablet.** The 48-hour gap belongs to tadalafil, whose absorption food does not significantly affect."
+          "body": ". Avoid nitrates until 48 hours after the tablet.** The 48-hour gap belongs to long-acting tadalafil, whereas his blue-tinged vision marks sildenafil or vardenafil, which need 24 hours."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Phosphodiesterase-5 inhibitors interact with nitrates, which are avoided for 24 hours after sildenafil or vardenafil, 48 hours after tadalafil and 12 hours after avanafil.** A tablet taken on an empty stomach because fat delays it is sildenafil or vardenafil.\n"
+        "text": "**Phosphodiesterase-5 inhibitors interact with nitrates, which are avoided for 24 hours after sildenafil or vardenafil, 48 hours after tadalafil and 12 hours after avanafil.** A blue tinge to vision comes from the cross-reactivity of sildenafil and vardenafil with phosphodiesterase-6, so his tablet is one of these two.\n"
       },
       {
         "options": [
@@ -53564,7 +53564,7 @@
         ]
       },
       {
-        "text": "\nTrap: Avoiding nitrates until 48 hours tempts as the safest wait, but that gap is for tadalafil, and food delaying his tablet marks sildenafil or vardenafil, which need 24 hours.\n\nReference · Hazzard 8e, p. 552; 2025 ACC/AHA/ACEP/NAEMSP/SCAI Guideline for the Management of Patients With Acute Coronary Syndromes, Circulation 2025, Table 6."
+        "text": "\nTrap: Avoiding nitrates until 48 hours tempts as the safest wait, but that gap is for tadalafil, and his blue-tinged vision marks sildenafil or vardenafil, which need 24 hours.\n\nReference · Hazzard 8e, p. 552; 2025 ACC/AHA/ACEP/NAEMSP/SCAI Guideline for the Management of Patients With Acute Coronary Syndromes, Circulation 2025, Table 6."
       }
     ],
     "content_changed": true
@@ -62205,7 +62205,7 @@
       3
     ],
     "t": "Hazzard",
-    "explanation": "**After complete resection of epidermal growth factor receptor (EGFR)-mutant non-small-cell lung cancer, adjuvant osimertinib for 3 years, with or without prior chemotherapy, cut the risk of recurrence or death by 83%.** Median disease-free survival was not reached with osimertinib, against 20.4 months with placebo, so molecular testing matters at every stage.\n\n**A. Durvalumab infusions every 2 weeks for 12 months.** Durvalumab for 12 months is consolidation after concurrent chemoradiation for unresectable disease, not adjuvant treatment after resection.\n**B. Two more cycles of the adjuvant carboplatin doublet.** Adjuvant chemotherapy is given for no more than four cycles, and more cycles add toxicity without targeting her EGFR mutation.\n**C. Surveillance chest imaging every 6 months for 2 years.** Surveillance alone forgoes a targeted drug that cut recurrence or death by 83% in resected EGFR-mutant disease.\n**D. Oral osimertinib once daily for 3 years.** Osimertinib for 3 years after resection and chemotherapy targets her exon 19 deletion and sharply lowers recurrence.\n\nTrap: Durvalumab every 2 weeks for 12 months tempts as another consolidation after standard therapy, but it follows chemoradiation for unresectable disease; after resection of EGFR-mutant cancer, osimertinib for 3 years is the targeted adjuvant.\n\nCurrent practice: Adjuvant osimertinib has since also shown an overall survival benefit and is approved for resected stage IB to IIIA EGFR-mutant non-small-cell lung cancer (Harrison 22e, 2025); at the time it was taught as debated because no overall survival benefit had been shown.\n\nReference · Hazzard 8e, pp. 1426–1427; Harrison 22e, pp. 624–625.",
+    "explanation": "**After complete resection of epidermal growth factor receptor (EGFR)-mutant non-small-cell lung cancer, 3 years of adjuvant osimertinib, with or without prior chemotherapy, cut the risk of recurrence or death by 83% in stage II to IIIA (resected locally advanced) disease.** In that group median disease-free survival was not reached with osimertinib, against 20.4 months with placebo, so molecular testing matters at every stage.\n\n**A. Durvalumab infusions every 2 weeks for 12 months.** Durvalumab for 12 months is consolidation after concurrent chemoradiation for unresectable disease, not adjuvant treatment after resection.\n**B. Two more cycles of the adjuvant carboplatin doublet.** Adjuvant chemotherapy is given for no more than four cycles, and more cycles add toxicity without targeting her EGFR mutation.\n**C. Surveillance chest imaging every 6 months for 2 years.** Surveillance alone forgoes a targeted drug that cut recurrence or death by 83% in resected stage II to IIIA EGFR-mutant disease.\n**D. Oral osimertinib once daily for 3 years.** Osimertinib for 3 years after resection and chemotherapy targets her exon 19 deletion and sharply lowers recurrence.\n\nTrap: Durvalumab every 2 weeks for 12 months tempts as another consolidation after standard therapy, but it follows chemoradiation for unresectable disease; after resection of EGFR-mutant cancer, osimertinib for 3 years is the targeted adjuvant.\n\nCurrent practice: By 2025 adjuvant osimertinib had also shown an overall survival benefit and was approved for resected stage IB to IIIA EGFR-mutant non-small-cell lung cancer.\n\nReference · Hazzard 8e, pp. 1426–1427; Harrison 22e, pp. 624–625.",
     "ref": "Hazzard 8e, pp. 1426–1427; Harrison 22e, pp. 624–625",
     "images": [],
     "topic": 26,
@@ -62219,7 +62219,7 @@
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 91; Harrison's Principles of Internal Medicine, 22nd ed.",
       "locator": "Hazzard pp. 1426–1427; Harrison pp. 624–625",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-13T21:46:13+00:00"
+      "changedAt": "2026-12-13T22:21:26+00:00"
     },
     "optionRationales": [
       [
@@ -62240,7 +62240,7 @@
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Surveillance chest imaging every 6 months for 2 years.** Surveillance alone forgoes a targeted drug that cut recurrence or death by 83% in resected EGFR-mutant disease."
+          "body": ". Surveillance chest imaging every 6 months for 2 years.** Surveillance alone forgoes a targeted drug that cut recurrence or death by 83% in resected stage II to IIIA EGFR-mutant disease."
         }
       ],
       [
@@ -62253,7 +62253,7 @@
     ],
     "explanationParts": [
       {
-        "text": "**After complete resection of epidermal growth factor receptor (EGFR)-mutant non-small-cell lung cancer, adjuvant osimertinib for 3 years, with or without prior chemotherapy, cut the risk of recurrence or death by 83%.** Median disease-free survival was not reached with osimertinib, against 20.4 months with placebo, so molecular testing matters at every stage.\n"
+        "text": "**After complete resection of epidermal growth factor receptor (EGFR)-mutant non-small-cell lung cancer, 3 years of adjuvant osimertinib, with or without prior chemotherapy, cut the risk of recurrence or death by 83% in stage II to IIIA (resected locally advanced) disease.** In that group median disease-free survival was not reached with osimertinib, against 20.4 months with placebo, so molecular testing matters at every stage.\n"
       },
       {
         "options": [
@@ -62276,7 +62276,7 @@
         ]
       },
       {
-        "text": "\nTrap: Durvalumab every 2 weeks for 12 months tempts as another consolidation after standard therapy, but it follows chemoradiation for unresectable disease; after resection of EGFR-mutant cancer, osimertinib for 3 years is the targeted adjuvant.\n\nCurrent practice: Adjuvant osimertinib has since also shown an overall survival benefit and is approved for resected stage IB to IIIA EGFR-mutant non-small-cell lung cancer (Harrison 22e, 2025); at the time it was taught as debated because no overall survival benefit had been shown.\n\nReference · Hazzard 8e, pp. 1426–1427; Harrison 22e, pp. 624–625."
+        "text": "\nTrap: Durvalumab every 2 weeks for 12 months tempts as another consolidation after standard therapy, but it follows chemoradiation for unresectable disease; after resection of EGFR-mutant cancer, osimertinib for 3 years is the targeted adjuvant.\n\nCurrent practice: By 2025 adjuvant osimertinib had also shown an overall survival benefit and was approved for resected stage IB to IIIA EGFR-mutant non-small-cell lung cancer.\n\nReference · Hazzard 8e, pp. 1426–1427; Harrison 22e, pp. 624–625."
       }
     ],
     "content_changed": true
@@ -62760,7 +62760,7 @@
       1
     ],
     "t": "Hazzard",
-    "explanation": "**Non-small-cell lung cancer invading the chest wall with limited or no nodal spread is assessed for surgical resection, which improves local control; most stage III (locally advanced) disease instead has mediastinal nodes that preclude upfront surgery.** Accurate mediastinal staging therefore comes first.\n\n**A. Definitive concurrent chemoradiation for locally advanced disease.** Definitive chemoradiation is used when mediastinal nodal disease precludes upfront surgery, but his mediastinal nodes are clear.\n**B. Surgical evaluation for en bloc resection with the chest wall.** Chest wall invasion with spread limited to a hilar node is assessed for resection, because resection improves local control.\n**C. Palliative radiotherapy to the chest wall with immunotherapy.** Palliative treatment abandons cure for a resectable tumor with clear mediastinal nodes and no distant spread.\n**D. Stereotactic body radiotherapy to the primary tumor alone.** Stereotactic radiotherapy is for small, medically inoperable early-stage tumors, not a bulky tumor invading the chest wall in a patient fit for surgery.\n\nTrap: Definitive concurrent chemoradiation tempts because the disease is locally advanced, but chest wall invasion without mediastinal nodes is assessed for resection, which improves local control.\n\nCurrent practice: For resectable stage IB to IIIA non-small-cell lung cancer, three cycles of neoadjuvant nivolumab with chemotherapy before surgery now give better event-free survival than chemotherapy alone and are approved (Harrison 22e, 2025); at the time, preoperative chemotherapy alone was taught as no better than postoperative chemotherapy.\n\nReference · Hazzard 8e, pp. 1424, 1426; Harrison 22e, pp. 623, 625.",
+    "explanation": "**Non-small-cell lung cancer invading the chest wall with limited or no nodal spread is assessed for surgical resection, which improves local control; most stage III (locally advanced) disease instead has mediastinal nodes that preclude upfront surgery.** Accurate mediastinal staging therefore comes first.\n\n**A. Definitive concurrent chemoradiation for locally advanced disease.** Definitive chemoradiation is used when mediastinal nodal disease precludes upfront surgery, but his mediastinal nodes are clear.\n**B. Surgical evaluation for en bloc resection with the chest wall.** Chest wall invasion with spread limited to a hilar node is assessed for resection, because resection improves local control.\n**C. Palliative radiotherapy to the chest wall with immunotherapy.** Palliative treatment abandons cure for a resectable tumor with clear mediastinal nodes and no distant spread.\n**D. Stereotactic body radiotherapy to the primary tumor alone.** Stereotactic radiotherapy is for small, medically inoperable early-stage tumors, not a bulky tumor invading the chest wall in a patient fit for surgery.\n\nTrap: Definitive concurrent chemoradiation tempts because the disease is locally advanced, but chest wall invasion without mediastinal nodes is assessed for resection, which improves local control.\n\nCurrent practice: By 2025 three cycles of neoadjuvant nivolumab with chemotherapy before surgery were approved for resectable stage IB to IIIA non-small-cell lung cancer, with better event-free survival than chemotherapy alone.\n\nReference · Hazzard 8e, pp. 1424, 1426; Harrison 22e, pp. 623, 625.",
     "ref": "Hazzard 8e, pp. 1424, 1426; Harrison 22e, pp. 623, 625",
     "images": [],
     "topic": 26,
@@ -62775,7 +62775,7 @@
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 91; Harrison's Principles of Internal Medicine, 22nd ed.",
       "locator": "Hazzard pp. 1424, 1426; Harrison pp. 623, 625",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-13T21:46:13+00:00"
+      "changedAt": "2026-12-13T22:19:53+00:00"
     },
     "optionRationales": [
       [
@@ -62832,7 +62832,7 @@
         ]
       },
       {
-        "text": "\nTrap: Definitive concurrent chemoradiation tempts because the disease is locally advanced, but chest wall invasion without mediastinal nodes is assessed for resection, which improves local control.\n\nCurrent practice: For resectable stage IB to IIIA non-small-cell lung cancer, three cycles of neoadjuvant nivolumab with chemotherapy before surgery now give better event-free survival than chemotherapy alone and are approved (Harrison 22e, 2025); at the time, preoperative chemotherapy alone was taught as no better than postoperative chemotherapy.\n\nReference · Hazzard 8e, pp. 1424, 1426; Harrison 22e, pp. 623, 625."
+        "text": "\nTrap: Definitive concurrent chemoradiation tempts because the disease is locally advanced, but chest wall invasion without mediastinal nodes is assessed for resection, which improves local control.\n\nCurrent practice: By 2025 three cycles of neoadjuvant nivolumab with chemotherapy before surgery were approved for resectable stage IB to IIIA non-small-cell lung cancer, with better event-free survival than chemotherapy alone.\n\nReference · Hazzard 8e, pp. 1424, 1426; Harrison 22e, pp. 623, 625."
       }
     ],
     "content_changed": true
@@ -62853,7 +62853,7 @@
       2
     ],
     "t": "Hazzard",
-    "explanation": "**Annual low-dose computed tomography (LDCT) screening is advised from age 50 to 80 for people with at least 20 pack-years who still smoke or quit within the past 15 years; her 25 pack-years and 10 years since quitting qualify.** Older adults have more false-positive scans, so the decision is shared and stops when life expectancy or fitness for surgery falls.\n\n**A. Not eligible: it requires 30 pack-years within 15 years of quitting.** The 30-pack-year threshold is the superseded 2013 criterion; the current threshold is 20 pack-years, which she exceeds.\n**B. Not eligible: screening stops at age 70, even after 25 pack-years.** Screening continues to age 80 and stops earlier only once 15 years have passed since quitting or a health problem limits life expectancy or fitness for surgery.\n**C. Eligible: 25 pack-years and quit within the past 15 years.** At 72 with 25 pack-years, 10 years since quitting and fitness for surgery, she meets every current criterion for annual LDCT.\n**D. Eligible: one scan every 3 years until 15 years after quitting.** Screening of eligible people is annual low-dose computed tomography, not a scan every 3 years, and it continues until 15 years have passed since quitting.\n\nTrap: Requiring 30 pack-years tempts because it was the long-taught threshold, but the 2021 update lowered it to 20 pack-years and the starting age to 50.\n\nCurrent practice: Annual low-dose computed tomography is now advised from age 50 to 80 with at least 20 pack-years for people who smoke or quit within 15 years, stopping after 15 years without smoking or when health limits life expectancy or curative surgery (US Preventive Services Task Force, 2021); the 2013 criteria taught then required age 55 to 80 and at least 30 pack-years, under which she would not qualify.\n\nReference · US Preventive Services Task Force, Screening for Lung Cancer, JAMA 2021;325(10):962–970; Hazzard 8e, p. 1422; Harrison 22e, p. 618.",
+    "explanation": "**Annual low-dose computed tomography (LDCT) screening is advised from age 50 to 80 for people with at least 20 pack-years who still smoke or quit within the past 15 years; her 25 pack-years and 10 years since quitting qualify.** Older adults have more false-positive scans, so the decision is shared and stops when life expectancy or fitness for surgery falls.\n\n**A. Not eligible: it requires 30 pack-years within 15 years of quitting.** Screening now starts at 20 pack-years, not 30, so her 25 pack-years with 10 years since quitting qualify her.\n**B. Not eligible: screening stops at age 70, even after 25 pack-years.** Screening continues to age 80 and stops earlier only once 15 years have passed since quitting or a health problem limits life expectancy or fitness for surgery.\n**C. Eligible: 25 pack-years and quit within the past 15 years.** At 72 with 25 pack-years, 10 years since quitting and fitness for surgery, she meets every current criterion for annual LDCT.\n**D. Eligible: one scan every 3 years until 15 years after quitting.** Screening of eligible people is annual low-dose computed tomography, not a scan every 3 years, and it continues until 15 years have passed since quitting.\n\nTrap: Requiring 30 pack-years tempts because it was the long-taught threshold, but the current threshold is 20 pack-years, with screening from age 50.\n\nCurrent practice: Annual low-dose computed tomography is now advised from age 50 to 80 with at least 20 pack-years for people who smoke or quit within 15 years, stopping after 15 years without smoking or when health limits life expectancy or curative surgery (US Preventive Services Task Force, 2021); the earlier 2013 criteria required age 55 to 80 and at least 30 pack-years, under which she would not qualify.\n\nReference · US Preventive Services Task Force, Screening for Lung Cancer, JAMA 2021;325(10):962–970; Hazzard 8e, p. 1422; Harrison 22e, p. 618.",
     "ref": "US Preventive Services Task Force, Screening for Lung Cancer, JAMA 2021;325(10):962–970; Hazzard 8e, p. 1422; Harrison 22e, p. 618",
     "images": [],
     "topic": 26,
@@ -62867,14 +62867,14 @@
       "source": "US Preventive Services Task Force 2021 lung cancer screening recommendation; Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 91; Harrison's Principles of Internal Medicine, 22nd ed.",
       "locator": "USPSTF 2021 recommendation statement; Hazzard p. 1422; Harrison p. 618",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-13T21:53:35+00:00"
+      "changedAt": "2026-12-13T22:19:53+00:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Not eligible: it requires 30 pack-years within 15 years of quitting.** The 30-pack-year threshold is the superseded 2013 criterion; the current threshold is 20 pack-years, which she exceeds."
+          "body": ". Not eligible: it requires 30 pack-years within 15 years of quitting.** Screening now starts at 20 pack-years, not 30, so her 25 pack-years with 10 years since quitting qualify her."
         }
       ],
       [
@@ -62924,7 +62924,7 @@
         ]
       },
       {
-        "text": "\nTrap: Requiring 30 pack-years tempts because it was the long-taught threshold, but the 2021 update lowered it to 20 pack-years and the starting age to 50.\n\nCurrent practice: Annual low-dose computed tomography is now advised from age 50 to 80 with at least 20 pack-years for people who smoke or quit within 15 years, stopping after 15 years without smoking or when health limits life expectancy or curative surgery (US Preventive Services Task Force, 2021); the 2013 criteria taught then required age 55 to 80 and at least 30 pack-years, under which she would not qualify.\n\nReference · US Preventive Services Task Force, Screening for Lung Cancer, JAMA 2021;325(10):962–970; Hazzard 8e, p. 1422; Harrison 22e, p. 618."
+        "text": "\nTrap: Requiring 30 pack-years tempts because it was the long-taught threshold, but the current threshold is 20 pack-years, with screening from age 50.\n\nCurrent practice: Annual low-dose computed tomography is now advised from age 50 to 80 with at least 20 pack-years for people who smoke or quit within 15 years, stopping after 15 years without smoking or when health limits life expectancy or curative surgery (US Preventive Services Task Force, 2021); the earlier 2013 criteria required age 55 to 80 and at least 30 pack-years, under which she would not qualify.\n\nReference · US Preventive Services Task Force, Screening for Lung Cancer, JAMA 2021;325(10):962–970; Hazzard 8e, p. 1422; Harrison 22e, p. 618."
       }
     ],
     "content_changed": true
@@ -67188,20 +67188,20 @@
     "id": "mcq-5ca0fc3396c3cd00ab34b99b",
     "sourceIndex": 873,
     "kind": "practice",
-    "q": "A geroscience team studies a blood marker in adults aged 65 or older. It tracks age and long-term mortality, links to several age-related conditions, shifts with treatment, and its shifts track later risk of disability and death. The team now wants to meet the final validation criterion, mediation of an effective treatment's effect. What must exist first?",
+    "q": "Investigators plan a 1-year trial of a repurposed drug in 300 adults aged 70 or older with multimorbidity. To avoid a 6-year follow-up, they propose a blood marker as the primary endpoint in place of disability and death. In cohorts the marker tracks age and mortality, links to several age-related conditions, shifts with treatment, and its shifts track later disability and death. Should the marker replace the clinical endpoint?",
     "o": [
-      "An accepted trial outcome and a treatment proven to change it",
-      "A second cohort replicating its link with long-term mortality",
-      "Agreement between laboratories testing identical samples",
-      "A panel combining it with five other circulating markers"
+      "No: no treatment has been proven to change aging outcomes through it",
+      "Yes: its changes already track later disability and death in cohorts",
+      "Yes, provided two laboratories agree on assays of identical samples",
+      "No: it should first be combined into a panel with other blood markers"
     ],
     "c": 0,
     "accepted": [
       0
     ],
     "t": "Hazzard",
-    "explanation": "**The final criterion, evidence of mediation in the context of effective interventions, first needs an accepted outcome for a geroscience trial and an intervention proven to change the risk of that outcome.** Aging outcome trials are still in progress.\n\n**A. An accepted trial outcome and a treatment proven to change it.** Mediation can be tested only when an accepted outcome exists and an intervention is proven to change its risk, so that the marker change can be shown to carry the effect.\n**B. A second cohort replicating its link with long-term mortality.** Replicating the mortality link strengthens an early baseline criterion but cannot show that changing the marker changes outcomes.\n**C. Agreement between laboratories testing identical samples.** Agreement between laboratories is analytical quality, which matters for any assay but does not supply an effective intervention.\n**D. A panel combining it with five other circulating markers.** A panel examines several aging pathways together, yet it faces the same need for an effective intervention before mediation can be shown.\n\nTrap: Replicating the link with long-term mortality in a second cohort tempts as stronger evidence, but observational associations cannot show that a treatment-induced change means benefit.\n\nReference · Hazzard 8e, p. 602.",
-    "ref": "Hazzard 8e, p. 602",
+    "explanation": "**A marker can replace clinical outcomes in an aging trial only once it is shown to carry an effective treatment's benefit, which first needs an accepted aging outcome and a treatment proven to change its risk.** Aging outcome trials are still in progress, so the trial keeps disability and death as endpoints; low-density lipoprotein cholesterol, by contrast, can stand in because lowering it lowers heart disease risk.\n\n**A. No: no treatment has been proven to change aging outcomes through it.** A marker can be shown to carry a treatment's benefit only once an accepted outcome and an intervention proven to change its risk exist, and aging outcome trials are still in progress.\n**B. Yes: its changes already track later disability and death in cohorts.** Changes that track later risk in cohorts are observational and cannot show that a change caused by treatment will bring benefit.\n**C. Yes, provided two laboratories agree on assays of identical samples.** Agreement between laboratories is assay quality, which matters for any marker but does not show that changing it changes outcomes.\n**D. No: it should first be combined into a panel with other blood markers.** A panel examines several aging pathways together, but it needs the same proven intervention before it can replace clinical outcomes.\n\nTrap: Using the marker because its changes track later disability and death tempts, but that link is observational; until a treatment proven to change aging outcomes is shown to act through it, it cannot replace them.\n\nReference · Hazzard 8e, p. 602, Table 40-5.",
+    "ref": "Hazzard 8e, p. 602, Table 40-5",
     "images": [],
     "topic": 0,
     "law": false,
@@ -67212,43 +67212,43 @@
       "release": "v733",
       "route": "fix78-harden",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 40",
-      "locator": "p. 602",
+      "locator": "p. 602, Table 40-5",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-13T21:46:13+00:00"
+      "changedAt": "2026-12-13T22:23:32+00:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". An accepted trial outcome and a treatment proven to change it.** Mediation can be tested only when an accepted outcome exists and an intervention is proven to change its risk, so that the marker change can be shown to carry the effect."
+          "body": ". No: no treatment has been proven to change aging outcomes through it.** A marker can be shown to carry a treatment's benefit only once an accepted outcome and an intervention proven to change its risk exist, and aging outcome trials are still in progress."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". A second cohort replicating its link with long-term mortality.** Replicating the mortality link strengthens an early baseline criterion but cannot show that changing the marker changes outcomes."
+          "body": ". Yes: its changes already track later disability and death in cohorts.** Changes that track later risk in cohorts are observational and cannot show that a change caused by treatment will bring benefit."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Agreement between laboratories testing identical samples.** Agreement between laboratories is analytical quality, which matters for any assay but does not supply an effective intervention."
+          "body": ". Yes, provided two laboratories agree on assays of identical samples.** Agreement between laboratories is assay quality, which matters for any marker but does not show that changing it changes outcomes."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". A panel combining it with five other circulating markers.** A panel examines several aging pathways together, yet it faces the same need for an effective intervention before mediation can be shown."
+          "body": ". No: it should first be combined into a panel with other blood markers.** A panel examines several aging pathways together, but it needs the same proven intervention before it can replace clinical outcomes."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**The final criterion, evidence of mediation in the context of effective interventions, first needs an accepted outcome for a geroscience trial and an intervention proven to change the risk of that outcome.** Aging outcome trials are still in progress.\n"
+        "text": "**A marker can replace clinical outcomes in an aging trial only once it is shown to carry an effective treatment's benefit, which first needs an accepted aging outcome and a treatment proven to change its risk.** Aging outcome trials are still in progress, so the trial keeps disability and death as endpoints; low-density lipoprotein cholesterol, by contrast, can stand in because lowering it lowers heart disease risk.\n"
       },
       {
         "options": [
@@ -67271,7 +67271,7 @@
         ]
       },
       {
-        "text": "\nTrap: Replicating the link with long-term mortality in a second cohort tempts as stronger evidence, but observational associations cannot show that a treatment-induced change means benefit.\n\nReference · Hazzard 8e, p. 602."
+        "text": "\nTrap: Using the marker because its changes track later disability and death tempts, but that link is observational; until a treatment proven to change aging outcomes is shown to act through it, it cannot replace them.\n\nReference · Hazzard 8e, p. 602, Table 40-5."
       }
     ],
     "content_changed": true
@@ -68495,7 +68495,7 @@
       0
     ],
     "t": "Hazzard",
-    "explanation": "**Short bouts and longer continuous sessions of physical activity are equally effective for reducing coronary heart disease risk when total energy expended is similar, and even low to moderate activity lowers cardiovascular mortality risk.** Three 10-minute walks at one pace expend about the same energy as one 30-minute walk.\n\n**A. Comparable coronary benefit, total energy expended being similar.** Three 10-minute walks at one pace match one 30-minute walk in energy, and equal energy gives an equal reduction in coronary risk.\n**B. Less coronary benefit, as sessions under 20 minutes add little.** Short bouts and continuous sessions are equally effective for coronary risk at similar total energy, so 10-minute walks are not discounted.\n**C. More coronary benefit, as repeated bouts raise the total energy use.** The total energy is the same in both plans rather than greater, so the coronary benefit is comparable rather than larger.\n**D. Benefit requires vigorous pace, as moderate effort adds little.** Even low to moderate activity reduces cardiovascular mortality risk, with no added protection from more vigorous activity.\n\nTrap: Less coronary benefit from short walks tempts because a continuous session seems more like real exercise, but at similar total energy short bouts and long sessions are equally effective.\n\nReference · Hazzard 8e, p. 807.",
+    "explanation": "**Short bouts and longer continuous sessions of physical activity are equally effective for reducing coronary heart disease risk when total energy expended is similar, and even low to moderate activity can lower cardiovascular mortality risk.** Three 10-minute walks at one pace expend about the same energy as one 30-minute walk.\n\n**A. Comparable coronary benefit, total energy expended being similar.** Three 10-minute walks at one pace match one 30-minute walk in energy, and equal energy gives an equal reduction in coronary risk.\n**B. Less coronary benefit, as sessions under 20 minutes add little.** Short bouts and continuous sessions are equally effective for coronary risk at similar total energy, so 10-minute walks are not discounted.\n**C. More coronary benefit, as repeated bouts raise the total energy use.** The total energy is the same in both plans rather than greater, so the coronary benefit is comparable rather than larger.\n**D. Benefit requires vigorous pace, as moderate effort adds little.** Even low to moderate activity can reduce cardiovascular mortality risk, and although some studies show a dose response, more vigorous activity gives no additional protection.\n\nTrap: Less coronary benefit from short walks tempts because a continuous session seems more like real exercise, but at similar total energy short bouts and long sessions are equally effective.\n\nReference · Hazzard 8e, p. 807.",
     "ref": "Hazzard 8e, p. 807",
     "images": [],
     "topic": 44,
@@ -68509,7 +68509,7 @@
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 54",
       "locator": "p. 807",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-13T21:46:13+00:00"
+      "changedAt": "2026-12-13T22:19:53+00:00"
     },
     "optionRationales": [
       [
@@ -68537,13 +68537,13 @@
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Benefit requires vigorous pace, as moderate effort adds little.** Even low to moderate activity reduces cardiovascular mortality risk, with no added protection from more vigorous activity."
+          "body": ". Benefit requires vigorous pace, as moderate effort adds little.** Even low to moderate activity can reduce cardiovascular mortality risk, and although some studies show a dose response, more vigorous activity gives no additional protection."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Short bouts and longer continuous sessions of physical activity are equally effective for reducing coronary heart disease risk when total energy expended is similar, and even low to moderate activity lowers cardiovascular mortality risk.** Three 10-minute walks at one pace expend about the same energy as one 30-minute walk.\n"
+        "text": "**Short bouts and longer continuous sessions of physical activity are equally effective for reducing coronary heart disease risk when total energy expended is similar, and even low to moderate activity can lower cardiovascular mortality risk.** Three 10-minute walks at one pace expend about the same energy as one 30-minute walk.\n"
       },
       {
         "options": [
@@ -91930,7 +91930,7 @@
       3
     ],
     "t": "Hazzard",
-    "explanation": "**Treatment burden, the strain of managing medicines, visits and self-care tasks, is met by reviewing every treatment against the patient's priorities and stopping care that is harmful, burdensome or misaligned with them.** About 40% of older adults report some treatment burden, and patients and caregivers spend about 2 hours a day on health care tasks.\n\n**A. Arrange home nursing so that his current regimen continues as prescribed.** Help to keep the same regimen going leaves the treatment burden on him and his wife unchanged, and that burden itself drives nonadherence.\n**B. Ask each specialist to simplify the drugs for their own organ system.** Organ-by-organ simplification stays disease-centric; when plans conflict, clinicians focus on his priorities instead of individual diseases.\n**C. Add a pill organizer and pharmacist calls to improve his adherence.** Better adherence to a burdensome regimen does not reduce the burden of 12 medicines, five specialists and daily glucose checks.\n**D. Review every treatment with them and stop what does not serve his goals.** Care that is harmful, burdensome or misaligned with his priorities is stopped, which reduces the burden while serving what matters most to him.\n\nTrap: Asking each specialist to simplify the drugs for their own organ tempts as efficient, but organ-by-organ changes stay disease-centric; the whole plan is aligned around his priorities.\n\nReference · Hazzard 8e, p. 613.",
+    "explanation": "**Treatment burden, the strain of managing medicines, visits and self-care tasks, is met by reviewing every treatment against the patient's priorities and stopping care that is harmful, burdensome or misaligned with them.** Treatment burden is common in older adults with multiple chronic conditions, takes much of their and their caregivers' time, and increases the risk of nonadherence.\n\n**A. Arrange home nursing so that his current regimen continues as prescribed.** Help to keep the same regimen going leaves the treatment burden on him and his wife unchanged, and that burden itself drives nonadherence.\n**B. Ask each specialist to simplify the drugs for their own organ system.** Organ-by-organ simplification stays disease-centric; when plans conflict, clinicians focus on his priorities instead of individual diseases.\n**C. Add a pill organizer and pharmacist calls to improve his adherence.** Better adherence to a burdensome regimen does not reduce the burden of 12 medicines, five specialists and daily glucose checks.\n**D. Review every treatment with them and stop what does not serve his goals.** Care that is harmful, burdensome or misaligned with his priorities is stopped, which reduces the burden while serving what matters most to him.\n\nTrap: Asking each specialist to simplify the drugs for their own organ tempts as efficient, but organ-by-organ changes stay disease-centric; the whole plan is aligned around his priorities.\n\nReference · Hazzard 8e, p. 613.",
     "ref": "Hazzard 8e, p. 613",
     "images": [],
     "topic": 2,
@@ -91944,7 +91944,7 @@
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 41",
       "locator": "p. 613",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-13T21:46:13+00:00"
+      "changedAt": "2026-12-13T22:19:53+00:00"
     },
     "optionRationales": [
       [
@@ -91978,7 +91978,7 @@
     ],
     "explanationParts": [
       {
-        "text": "**Treatment burden, the strain of managing medicines, visits and self-care tasks, is met by reviewing every treatment against the patient's priorities and stopping care that is harmful, burdensome or misaligned with them.** About 40% of older adults report some treatment burden, and patients and caregivers spend about 2 hours a day on health care tasks.\n"
+        "text": "**Treatment burden, the strain of managing medicines, visits and self-care tasks, is met by reviewing every treatment against the patient's priorities and stopping care that is harmful, burdensome or misaligned with them.** Treatment burden is common in older adults with multiple chronic conditions, takes much of their and their caregivers' time, and increases the risk of nonadherence.\n"
       },
       {
         "options": [
@@ -103536,20 +103536,20 @@
     "id": "mcq-a914460692189469abae8fce",
     "sourceIndex": 1268,
     "kind": "practice",
-    "q": "A 79-year-old man with prostate cancer received androgen deprivation with a gonadotropin-releasing hormone agonist, during which his testosterone was 20 ng/dL and he lost sexual desire and erections. Eleven months after stopping, his morning testosterone is 160 ng/dL, still below the young-adult range, yet his desire and erections have largely returned. Which threshold best explains his recovery?",
+    "q": "A 78-year-old man is on intermittent androgen deprivation for biochemically recurrent prostate cancer. During the last injection cycle his testosterone was 20 ng/dL and he lost sexual desire and erections. Ten months into the current break his prostate-specific antigen is 0.6 ng/mL, his morning testosterone has recovered to 160 ng/dL and his desire has returned, but his erections remain too soft for intercourse. He takes no nitrates. Which step fits best?",
     "o": [
-      "Sexual function needs a level of at least 300 ng/dL",
-      "Desire and erections fall significantly once below 100 ng/dL",
-      "Desire and erections fall significantly once below 200 ng/dL",
-      "Sexual function needs a level between 500 and 800 ng/dL"
+      "Testosterone gel to raise his level into the normal range",
+      "An oral phosphodiesterase-5 inhibitor before intercourse",
+      "Waiting for his testosterone to recover above 200 ng/dL",
+      "Intracavernous alprostadil injections before intercourse"
     ],
     "c": 1,
     "accepted": [
       1
     ],
     "t": "Hazzard",
-    "explanation": "**Sexual desire and erectile function fall slightly below a testosterone of 200 ng/dL but significantly only below 100 ng/dL, so the level needed to maintain sexual function is relatively low.** Castration-range levels from androgen deprivation reduce libido, sexual activity and erections.\n\n**A. Sexual function needs a level of at least 300 ng/dL.** A level of 300 ng/dL or less was an entry criterion for hypogonadism in treatment studies, not the point at which sexual function fails.\n**B. Desire and erections fall significantly once below 100 ng/dL.** Desire and erections were not reduced significantly until testosterone fell below 100 ng/dL, so his 160 ng/dL preserves them.\n**C. Desire and erections fall significantly once below 200 ng/dL.** Below 200 ng/dL desire and erections fall only slightly, and his recovery at 160 ng/dL fits the lower 100 ng/dL threshold.\n**D. Sexual function needs a level between 500 and 800 ng/dL.** That range was a treatment target for testosterone dosing in older hypogonadal men, far above the level needed for sexual function.\n\nTrap: The 200 ng/dL threshold tempts because desire and erections start to fall below it, but the fall is only slight until testosterone drops below 100 ng/dL.\n\nReference · Hazzard 8e, pp. 552–553, 1534.",
-    "ref": "Hazzard 8e, pp. 552–553, 1534",
+    "explanation": "**Sexual desire and erections are kept down to relatively low testosterone levels, falling slightly below 200 ng/dL but significantly only below 100 ng/dL, so at 160 ng/dL his erectile dysfunction is treated with an oral phosphodiesterase-5 inhibitor.** These inhibitors are the usual first-line treatment because they are effective, easy to use and generally well tolerated, and they are contraindicated with nitrates.\n\n**A. Testosterone gel to raise his level into the normal range.** Testosterone is contraindicated in active prostate cancer, which it might stimulate, and his returned desire at 160 ng/dL suggests that his level is not what limits his erections.\n**B. An oral phosphodiesterase-5 inhibitor before intercourse.** An oral phosphodiesterase-5 inhibitor is the usual first-line treatment for erectile dysfunction, and at 160 ng/dL his testosterone is above the level at which erections fall significantly.\n**C. Waiting for his testosterone to recover above 200 ng/dL.** Below 200 ng/dL desire and erections fall only slightly, and only below 100 ng/dL do they fall significantly, so waiting for a higher level delays effective treatment.\n**D. Intracavernous alprostadil injections before intercourse.** Intracavernous injections work but can cause local pain, penile fibrosis and prolonged erections, so they follow an oral phosphodiesterase-5 inhibitor rather than come first.\n\nTrap: Waiting for testosterone to recover above 200 ng/dL tempts because his level is still below the normal range, but erections fall significantly only below 100 ng/dL; an oral phosphodiesterase-5 inhibitor treats him now.\n\nReference · Hazzard 8e, pp. 551–552, 1534.",
+    "ref": "Hazzard 8e, pp. 551–552, 1534",
     "images": [],
     "topic": 43,
     "law": false,
@@ -103560,43 +103560,43 @@
       "release": "v733",
       "route": "fix78-harden",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 37 and Ch. 97",
-      "locator": "pp. 552–553; p. 1534",
+      "locator": "pp. 551–552; p. 1534",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-13T21:46:13+00:00"
+      "changedAt": "2026-12-13T22:19:53+00:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Sexual function needs a level of at least 300 ng/dL.** A level of 300 ng/dL or less was an entry criterion for hypogonadism in treatment studies, not the point at which sexual function fails."
+          "body": ". Testosterone gel to raise his level into the normal range.** Testosterone is contraindicated in active prostate cancer, which it might stimulate, and his returned desire at 160 ng/dL suggests that his level is not what limits his erections."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Desire and erections fall significantly once below 100 ng/dL.** Desire and erections were not reduced significantly until testosterone fell below 100 ng/dL, so his 160 ng/dL preserves them."
+          "body": ". An oral phosphodiesterase-5 inhibitor before intercourse.** An oral phosphodiesterase-5 inhibitor is the usual first-line treatment for erectile dysfunction, and at 160 ng/dL his testosterone is above the level at which erections fall significantly."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Desire and erections fall significantly once below 200 ng/dL.** Below 200 ng/dL desire and erections fall only slightly, and his recovery at 160 ng/dL fits the lower 100 ng/dL threshold."
+          "body": ". Waiting for his testosterone to recover above 200 ng/dL.** Below 200 ng/dL desire and erections fall only slightly, and only below 100 ng/dL do they fall significantly, so waiting for a higher level delays effective treatment."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Sexual function needs a level between 500 and 800 ng/dL.** That range was a treatment target for testosterone dosing in older hypogonadal men, far above the level needed for sexual function."
+          "body": ". Intracavernous alprostadil injections before intercourse.** Intracavernous injections work but can cause local pain, penile fibrosis and prolonged erections, so they follow an oral phosphodiesterase-5 inhibitor rather than come first."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Sexual desire and erectile function fall slightly below a testosterone of 200 ng/dL but significantly only below 100 ng/dL, so the level needed to maintain sexual function is relatively low.** Castration-range levels from androgen deprivation reduce libido, sexual activity and erections.\n"
+        "text": "**Sexual desire and erections are kept down to relatively low testosterone levels, falling slightly below 200 ng/dL but significantly only below 100 ng/dL, so at 160 ng/dL his erectile dysfunction is treated with an oral phosphodiesterase-5 inhibitor.** These inhibitors are the usual first-line treatment because they are effective, easy to use and generally well tolerated, and they are contraindicated with nitrates.\n"
       },
       {
         "options": [
@@ -103619,7 +103619,7 @@
         ]
       },
       {
-        "text": "\nTrap: The 200 ng/dL threshold tempts because desire and erections start to fall below it, but the fall is only slight until testosterone drops below 100 ng/dL.\n\nReference · Hazzard 8e, pp. 552–553, 1534."
+        "text": "\nTrap: Waiting for testosterone to recover above 200 ng/dL tempts because his level is still below the normal range, but erections fall significantly only below 100 ng/dL; an oral phosphodiesterase-5 inhibitor treats him now.\n\nReference · Hazzard 8e, pp. 551–552, 1534."
       }
     ],
     "content_changed": true
@@ -166719,7 +166719,7 @@
       0
     ],
     "t": "Hazzard",
-    "explanation": "**For metastatic non-small-cell lung cancer with a sensitizing epidermal growth factor receptor (EGFR) mutation, first-line osimertinib outperforms first-generation inhibitors in progression-free and overall survival and works against central nervous system metastases.** Median overall survival was 38.6 against 31.8 months, about 46% of patients were 65 or older, and osimertinib is better tolerated than first-generation inhibitors.\n\n**A. Osimertinib, a third-generation EGFR inhibitor.** Osimertinib improved progression-free and overall survival over first-generation inhibitors and is effective in brain metastases, with better tolerability in older adults.\n**B. Gefitinib, a first-generation EGFR inhibitor.** Gefitinib, a first-generation inhibitor, gave shorter survival than osimertinib, and older adults on first-generation drugs need more dose reductions.\n**C. Afatinib, a second-generation EGFR inhibitor.** Afatinib is a second-generation inhibitor, whereas osimertinib, which also blocks the T790M resistance mutation, is the approved first-line standard.\n**D. Pembrolizumab with carboplatin plus pemetrexed.** Immunotherapy with chemotherapy is first-line for tumors without an actionable mutation, whereas an EGFR mutation calls for a targeted inhibitor first.\n\nTrap: Gefitinib tempts as an established oral EGFR inhibitor, but osimertinib gave longer survival, controls brain metastases and is better tolerated in older adults.\n\nCurrent practice: Osimertinib combined with platinum-pemetrexed chemotherapy is now also used first-line, with longer progression-free survival than osimertinib alone (Harrison 22e, 2025); osimertinib alone was the first-line standard taught then.\n\nReference · Hazzard 8e, pp. 1427–1428, Table 91-2; Harrison 22e, p. 627.",
+    "explanation": "**For metastatic non-small-cell lung cancer with a sensitizing epidermal growth factor receptor (EGFR) mutation, first-line osimertinib outperforms first-generation inhibitors in progression-free and overall survival and works against central nervous system metastases.** Median overall survival was 38.6 against 31.8 months, about 46% of patients were 65 or older, and osimertinib is better tolerated than first-generation inhibitors.\n\n**A. Osimertinib, a third-generation EGFR inhibitor.** Osimertinib improved progression-free and overall survival over first-generation inhibitors and is effective in brain metastases, with better tolerability in older adults.\n**B. Gefitinib, a first-generation EGFR inhibitor.** Gefitinib, a first-generation inhibitor, gave shorter survival than osimertinib, and older adults on first-generation drugs need more dose reductions.\n**C. Afatinib, a second-generation EGFR inhibitor.** Afatinib is a second-generation inhibitor, whereas osimertinib, which also blocks the T790M resistance mutation, is the approved first-line standard.\n**D. Pembrolizumab with carboplatin plus pemetrexed.** Immunotherapy with chemotherapy is first-line for tumors without an actionable mutation, whereas an EGFR mutation calls for a targeted inhibitor first.\n\nTrap: Gefitinib tempts as an established oral EGFR inhibitor, but osimertinib gave longer survival, controls brain metastases and is better tolerated in older adults.\n\nCurrent practice: By 2025 osimertinib combined with platinum-based chemotherapy was gaining use first-line, with longer progression-free survival than osimertinib alone.\n\nReference · Hazzard 8e, pp. 1427–1428, Table 91-2; Harrison 22e, p. 627.",
     "ref": "Hazzard 8e, pp. 1427–1428, Table 91-2; Harrison 22e, p. 627",
     "images": [],
     "topic": 26,
@@ -166733,7 +166733,7 @@
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 91; Harrison's Principles of Internal Medicine, 22nd ed.",
       "locator": "Hazzard pp. 1427–1428, Table 91-2; Harrison p. 627",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-13T21:46:13+00:00"
+      "changedAt": "2026-12-13T22:19:53+00:00"
     },
     "optionRationales": [
       [
@@ -166790,7 +166790,7 @@
         ]
       },
       {
-        "text": "\nTrap: Gefitinib tempts as an established oral EGFR inhibitor, but osimertinib gave longer survival, controls brain metastases and is better tolerated in older adults.\n\nCurrent practice: Osimertinib combined with platinum-pemetrexed chemotherapy is now also used first-line, with longer progression-free survival than osimertinib alone (Harrison 22e, 2025); osimertinib alone was the first-line standard taught then.\n\nReference · Hazzard 8e, pp. 1427–1428, Table 91-2; Harrison 22e, p. 627."
+        "text": "\nTrap: Gefitinib tempts as an established oral EGFR inhibitor, but osimertinib gave longer survival, controls brain metastases and is better tolerated in older adults.\n\nCurrent practice: By 2025 osimertinib combined with platinum-based chemotherapy was gaining use first-line, with longer progression-free survival than osimertinib alone.\n\nReference · Hazzard 8e, pp. 1427–1428, Table 91-2; Harrison 22e, p. 627."
       }
     ],
     "content_changed": true
@@ -167455,7 +167455,7 @@
       0
     ],
     "t": "Hazzard",
-    "explanation": "**In limited-stage small-cell lung cancer, prophylactic cranial irradiation (PCI) after a good response gives about a 5.4% 3-year survival gain, and adults aged 70 to 80 may still benefit but face more adverse effects.** Whole-brain radiation carries late neurocognitive effects, and subclinical mild cognitive impairment at baseline may raise that risk.\n\n**A. It may extend survival, but his cognitive decline raises its risk.** Limited-stage disease still gains survival from PCI at 70 to 80, but his baseline cognitive impairment may raise the risk of late neurocognitive harm.\n**B. It shortens survival in limited-stage disease and should be declined.** The survival harm from PCI was reported in extensive-stage disease followed with brain imaging, whereas in limited-stage disease PCI improves survival.\n**C. Hippocampal sparing with memantine can remove the cognitive risk.** Hippocampal sparing and memantine have shown only initial promise in whole-brain radiation for known metastases and do not remove the risk.\n**D. At his age it can no longer give any survival benefit.** Adults aged 70 to 80 with limited-stage disease may still derive a survival advantage from PCI, so age alone does not exclude benefit.\n\nTrap: That PCI shortens survival tempts because harm has been reported, but that was in extensive-stage disease; in limited-stage disease PCI improves survival at the cost of neurocognitive risk.\n\nReference · Hazzard 8e, pp. 1431–1432.",
+    "explanation": "**In limited-stage small-cell lung cancer, prophylactic cranial irradiation (PCI) after a good response gives about a 5.4% 3-year survival gain, and adults aged 70 to 80 may still benefit but face more adverse effects.** Whole-brain radiation carries late neurocognitive effects, and subclinical mild cognitive impairment at baseline may raise that risk.\n\n**A. It may extend survival, but his cognitive decline raises its risk.** Limited-stage disease still gains survival from PCI at 70 to 80, but his baseline cognitive impairment may raise the risk of late neurocognitive harm.\n**B. It shortens survival in limited-stage disease and should be declined.** In extensive-stage disease followed with brain imaging, PCI was associated with a detrimental effect on survival, leaving its role there controversial, whereas in limited-stage disease PCI improves survival.\n**C. Hippocampal sparing with memantine can remove the cognitive risk.** Hippocampal sparing and memantine have shown only initial promise in whole-brain radiation for known metastases and do not remove the risk.\n**D. At his age it can no longer give any survival benefit.** Adults aged 70 to 80 with limited-stage disease may still derive a survival advantage from PCI, so age alone does not exclude benefit.\n\nTrap: That PCI shortens survival tempts because it was associated with worse survival in extensive-stage disease followed with brain imaging, where its role is controversial; in limited-stage disease PCI improves survival at the cost of neurocognitive risk.\n\nReference · Hazzard 8e, pp. 1431–1432.",
     "ref": "Hazzard 8e, pp. 1431–1432",
     "images": [],
     "topic": 26,
@@ -167469,7 +167469,7 @@
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 91",
       "locator": "pp. 1431–1432",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-13T21:46:13+00:00"
+      "changedAt": "2026-12-13T22:19:53+00:00"
     },
     "optionRationales": [
       [
@@ -167483,7 +167483,7 @@
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". It shortens survival in limited-stage disease and should be declined.** The survival harm from PCI was reported in extensive-stage disease followed with brain imaging, whereas in limited-stage disease PCI improves survival."
+          "body": ". It shortens survival in limited-stage disease and should be declined.** In extensive-stage disease followed with brain imaging, PCI was associated with a detrimental effect on survival, leaving its role there controversial, whereas in limited-stage disease PCI improves survival."
         }
       ],
       [
@@ -167526,7 +167526,7 @@
         ]
       },
       {
-        "text": "\nTrap: That PCI shortens survival tempts because harm has been reported, but that was in extensive-stage disease; in limited-stage disease PCI improves survival at the cost of neurocognitive risk.\n\nReference · Hazzard 8e, pp. 1431–1432."
+        "text": "\nTrap: That PCI shortens survival tempts because it was associated with worse survival in extensive-stage disease followed with brain imaging, where its role is controversial; in limited-stage disease PCI improves survival at the cost of neurocognitive risk.\n\nReference · Hazzard 8e, pp. 1431–1432."
       }
     ],
     "content_changed": true
@@ -167638,7 +167638,7 @@
       1
     ],
     "t": "Hazzard",
-    "explanation": "**With an anaplastic lymphoma kinase (ALK) rearrangement, a targeted inhibitor comes first whatever the PD-L1 level or smoking history; alectinib beat crizotinib, with median progression-free survival of 34.8 against 10.9 months.** Targeting the alteration gives better disease control, quality of life and progression-free survival than standard chemotherapy.\n\n**A. Pembrolizumab alone for PD-L1 above 50 percent.** Single-agent pembrolizumab is for high PD-L1 tumors without an actionable alteration, and his ALK rearrangement calls for a targeted inhibitor.\n**B. Alectinib, a second-generation ALK inhibitor.** Alectinib gave longer progression-free survival than crizotinib, 34.8 against 10.9 months, with the benefit kept in patients aged 65 or older.\n**C. Crizotinib, a first-generation ALK inhibitor.** Crizotinib is the first-generation comparator that alectinib and brigatinib outperformed in progression-free survival.\n**D. Carboplatin and pemetrexed with pembrolizumab.** Chemotherapy with immunotherapy is for tumors without an actionable alteration, whereas targeting ALK gives better disease control and quality of life.\n\nTrap: Pembrolizumab alone tempts because PD-L1 exceeds 50%, but that applies to tumors without an actionable alteration; an ALK rearrangement calls for a targeted inhibitor first.\n\nCurrent practice: Lorlatinib, a third-generation ALK inhibitor, is now also approved first-line, and its hyperlipidemia, weight gain and cognitive effects matter in older adults (Harrison 22e, 2025); alectinib and brigatinib were the first-line options taught then.\n\nReference · Hazzard 8e, pp. 1427–1428, Table 91-2; Harrison 22e, p. 628.",
+    "explanation": "**With an anaplastic lymphoma kinase (ALK) rearrangement, a targeted inhibitor comes first whatever the PD-L1 level or smoking history; alectinib beat crizotinib, with median progression-free survival of 34.8 against 10.9 months.** Targeting the alteration gives better disease control, quality of life and progression-free survival than standard chemotherapy.\n\n**A. Pembrolizumab alone for PD-L1 above 50 percent.** Single-agent pembrolizumab is for high PD-L1 tumors without an actionable alteration, and his ALK rearrangement calls for a targeted inhibitor.\n**B. Alectinib, a second-generation ALK inhibitor.** Alectinib gave longer progression-free survival than crizotinib, 34.8 against 10.9 months, with the benefit kept in patients aged 65 or older.\n**C. Crizotinib, a first-generation ALK inhibitor.** Crizotinib is the first-generation comparator that alectinib and brigatinib outperformed in progression-free survival.\n**D. Carboplatin and pemetrexed with pembrolizumab.** Chemotherapy with immunotherapy is for tumors without an actionable alteration, whereas targeting ALK gives better disease control and quality of life.\n\nTrap: Pembrolizumab alone tempts because PD-L1 exceeds 50%, but that applies to tumors without an actionable alteration; an ALK rearrangement calls for a targeted inhibitor first.\n\nCurrent practice: By 2025 lorlatinib, a third-generation ALK inhibitor, was also approved first-line; its adverse effects may include hyperlipidemia, weight gain and cognitive effects.\n\nReference · Hazzard 8e, pp. 1427–1428, Table 91-2; Harrison 22e, p. 628.",
     "ref": "Hazzard 8e, pp. 1427–1428, Table 91-2; Harrison 22e, p. 628",
     "images": [],
     "topic": 26,
@@ -167652,7 +167652,7 @@
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 91; Harrison's Principles of Internal Medicine, 22nd ed.",
       "locator": "Hazzard pp. 1427–1428, Table 91-2; Harrison p. 628",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-13T21:46:13+00:00"
+      "changedAt": "2026-12-13T22:19:53+00:00"
     },
     "optionRationales": [
       [
@@ -167709,7 +167709,7 @@
         ]
       },
       {
-        "text": "\nTrap: Pembrolizumab alone tempts because PD-L1 exceeds 50%, but that applies to tumors without an actionable alteration; an ALK rearrangement calls for a targeted inhibitor first.\n\nCurrent practice: Lorlatinib, a third-generation ALK inhibitor, is now also approved first-line, and its hyperlipidemia, weight gain and cognitive effects matter in older adults (Harrison 22e, 2025); alectinib and brigatinib were the first-line options taught then.\n\nReference · Hazzard 8e, pp. 1427–1428, Table 91-2; Harrison 22e, p. 628."
+        "text": "\nTrap: Pembrolizumab alone tempts because PD-L1 exceeds 50%, but that applies to tumors without an actionable alteration; an ALK rearrangement calls for a targeted inhibitor first.\n\nCurrent practice: By 2025 lorlatinib, a third-generation ALK inhibitor, was also approved first-line; its adverse effects may include hyperlipidemia, weight gain and cognitive effects.\n\nReference · Hazzard 8e, pp. 1427–1428, Table 91-2; Harrison 22e, p. 628."
       }
     ],
     "content_changed": true
@@ -167914,7 +167914,7 @@
       2
     ],
     "t": "Hazzard",
-    "explanation": "**Osimertinib's listed adverse effects include a prolonged QT interval, pneumonitis and cardiomyopathy, so a patient with hypokalemia, itself a QT-prolonging factor, needs a baseline electrocardiogram and potassium correction before starting.** Its other listed effects include dry skin, diarrhea, lymphopenia and thrombocytopenia.\n\n**A. Audiometry for hearing loss before treatment.** Hearing impairment is a reason to avoid cisplatin, not osimertinib, whose listed adverse effects include a prolonged QT interval.\n**B. Thyroid function tests for immune thyroiditis.** Thyroiditis is an immune-related effect of checkpoint inhibitors, whereas osimertinib's listed effects include QT prolongation, cardiomyopathy and pneumonitis.\n**C. Electrocardiogram and potassium correction.** Osimertinib lists a prolonged QT interval among its adverse effects, and hypokalemia adds to that risk, so an electrocardiogram and potassium repair come first.\n**D. Nerve conduction studies for baseline neuropathy.** Neuropathic pain is typical of taxane regimens, not osimertinib, whose listed effects include dry skin, diarrhea and QT prolongation.\n\nTrap: Thyroid function tests tempt because endocrine effects are common with modern cancer drugs, but thyroiditis belongs to checkpoint inhibitors; osimertinib's warning is QT prolongation, which her hypokalemia amplifies.\n\nReference · Hazzard 8e, pp. 1427–1428, 1433, Table 91-2; Harrison 22e, pp. 624, 1913.",
+    "explanation": "**Osimertinib can prolong the QT interval and cause pneumonitis and cardiomyopathy, so a patient with hypokalemia, itself a QT-prolonging factor, needs a baseline electrocardiogram and potassium correction before starting.** Its other common adverse effects are dry skin, diarrhea, lymphopenia and thrombocytopenia.\n\n**A. Audiometry for hearing loss before treatment.** Hearing impairment is a reason to avoid cisplatin, not osimertinib, whose cardiac risk is a prolonged QT interval.\n**B. Thyroid function tests for immune thyroiditis.** Thyroiditis is an immune-related effect of checkpoint inhibitors, whereas osimertinib's serious risks are QT prolongation, cardiomyopathy and pneumonitis.\n**C. Electrocardiogram and potassium correction.** Osimertinib can prolong the QT interval, and hypokalemia adds to that risk, so an electrocardiogram and potassium repair come first.\n**D. Nerve conduction studies for baseline neuropathy.** Neuropathic pain is typical of taxane regimens, not osimertinib, whose common effects are dry skin, diarrhea and QT prolongation.\n\nTrap: Thyroid function tests tempt because endocrine effects are common with modern cancer drugs, but thyroiditis belongs to checkpoint inhibitors; osimertinib can prolong the QT interval, which her hypokalemia amplifies.\n\nReference · Hazzard 8e, pp. 1427–1428, 1433, Table 91-2; Harrison 22e, pp. 624, 1913.",
     "ref": "Hazzard 8e, pp. 1427–1428, 1433, Table 91-2; Harrison 22e, pp. 624, 1913",
     "images": [],
     "topic": 8,
@@ -167928,41 +167928,41 @@
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 91; Harrison's Principles of Internal Medicine, 22nd ed.",
       "locator": "Hazzard pp. 1427–1428, 1433, Table 91-2; Harrison pp. 624, 1913",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-13T21:46:13+00:00"
+      "changedAt": "2026-12-13T22:19:53+00:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Audiometry for hearing loss before treatment.** Hearing impairment is a reason to avoid cisplatin, not osimertinib, whose listed adverse effects include a prolonged QT interval."
+          "body": ". Audiometry for hearing loss before treatment.** Hearing impairment is a reason to avoid cisplatin, not osimertinib, whose cardiac risk is a prolonged QT interval."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Thyroid function tests for immune thyroiditis.** Thyroiditis is an immune-related effect of checkpoint inhibitors, whereas osimertinib's listed effects include QT prolongation, cardiomyopathy and pneumonitis."
+          "body": ". Thyroid function tests for immune thyroiditis.** Thyroiditis is an immune-related effect of checkpoint inhibitors, whereas osimertinib's serious risks are QT prolongation, cardiomyopathy and pneumonitis."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Electrocardiogram and potassium correction.** Osimertinib lists a prolonged QT interval among its adverse effects, and hypokalemia adds to that risk, so an electrocardiogram and potassium repair come first."
+          "body": ". Electrocardiogram and potassium correction.** Osimertinib can prolong the QT interval, and hypokalemia adds to that risk, so an electrocardiogram and potassium repair come first."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Nerve conduction studies for baseline neuropathy.** Neuropathic pain is typical of taxane regimens, not osimertinib, whose listed effects include dry skin, diarrhea and QT prolongation."
+          "body": ". Nerve conduction studies for baseline neuropathy.** Neuropathic pain is typical of taxane regimens, not osimertinib, whose common effects are dry skin, diarrhea and QT prolongation."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Osimertinib's listed adverse effects include a prolonged QT interval, pneumonitis and cardiomyopathy, so a patient with hypokalemia, itself a QT-prolonging factor, needs a baseline electrocardiogram and potassium correction before starting.** Its other listed effects include dry skin, diarrhea, lymphopenia and thrombocytopenia.\n"
+        "text": "**Osimertinib can prolong the QT interval and cause pneumonitis and cardiomyopathy, so a patient with hypokalemia, itself a QT-prolonging factor, needs a baseline electrocardiogram and potassium correction before starting.** Its other common adverse effects are dry skin, diarrhea, lymphopenia and thrombocytopenia.\n"
       },
       {
         "options": [
@@ -167985,7 +167985,7 @@
         ]
       },
       {
-        "text": "\nTrap: Thyroid function tests tempt because endocrine effects are common with modern cancer drugs, but thyroiditis belongs to checkpoint inhibitors; osimertinib's warning is QT prolongation, which her hypokalemia amplifies.\n\nReference · Hazzard 8e, pp. 1427–1428, 1433, Table 91-2; Harrison 22e, pp. 624, 1913."
+        "text": "\nTrap: Thyroid function tests tempt because endocrine effects are common with modern cancer drugs, but thyroiditis belongs to checkpoint inhibitors; osimertinib can prolong the QT interval, which her hypokalemia amplifies.\n\nReference · Hazzard 8e, pp. 1427–1428, 1433, Table 91-2; Harrison 22e, pp. 624, 1913."
       }
     ],
     "content_changed": true
@@ -201067,7 +201067,7 @@
       3
     ],
     "t": "2023-Jun-Subspec",
-    "explanation": "**רופא שיש לו יסוד סביר לחשוד בעבירה בחסרת ישע בידי האחראי עליה חייב לדווח בהקדם לפקיד סעד או למשטרה, ושחרורה מבית החולים נעשה בעצה אחת עם פקיד הסעד.** דמנציה שבגללה אינה יכולה לדאוג לבריאותה עושה אותה לחסרת ישע, ובנה הבגיר המתגורר עמה הוא אחראי עליה; אי־נטילת התרופות והיעדרותו מהמחלקה מקימים חשד סביר להזנחה.\n\n**א. יש למנות עבורה אפוטרופוס שידאג לכל צרכיה.** מינוי אפוטרופוס הוא הליך בבית המשפט שאינו מעניק הגנה מיידית ואינו פוטר מחובת הדיווח; פקיד הסעד הוא המוסמך לפנות לבית המשפט להגנת חוסה גם בניגוד לרצונו.\n**ב. לקבל את הסכמתה לפנות לפקידת סעד.** חובת הדיווח של רופא על חשד לעבירה בחסרת ישע קבועה בחוק ואינה מותנית בהסכמתה; הסכמת הנפגעת נדרשת לצילום הפגיעות ולהודעה לשירותי הרווחה בתיאום עמה.\n**ג. לכבד את רצונה של המטופלת ולשחררה לביתה.** שחרור לביתה לפי בקשתה מחזיר חסרת ישע לאחראי החשוד בהזנחתה, ואילו שחרור במצב כזה נעשה רק בעצה אחת עם פקיד סעד ועם הצוות המטפל.\n**ד. לדווח לפקידת סעד ולא לשחרר עד למציאת פתרון הולם.** חשד סביר להזנחת חסרת ישע בידי בנה המטפל מחייב דיווח בהקדם לפקיד סעד, ושחרורה נדחה עד שפקיד הסעד והצוות המטפל מתאמים פתרון בטוח.\n\nמלכודת: כיבוד רצונה של המטופלת ושחרורה לביתה מפתים כביטוי לאוטונומיה, אך היא חסרת ישע החשודה כנפגעת הזנחה בידי האחראי עליה, ולכן השחרור מחייב דיווח ותיאום עם פקיד סעד.\n\nאסמכתא · חוק העונשין, התשל״ז–1977, סעיפים 368א ו־368ד; חוזר המנהל הכללי של משרד הבריאות 22/03 (נוהל טיפול בזקנים נפגעי התעמרות), סעיפים 1.1, 8.6 ו־10.1–10.2, עמ׳ 2, 6; חוק ההגנה על חוסים, התשכ״ו–1966, סעיף 4.",
+    "explanation": "**רופא שיש לו יסוד סביר לחשוד בעבירה בחסרת ישע בידי האחראי עליה חייב לדווח בהקדם לפקיד סעד או למשטרה, ושחרורה מבית החולים נעשה בעצה אחת עם פקיד הסעד.** דמנציה שבגללה אינה יכולה לדאוג לבריאותה עושה אותה לחסרת ישע, ובנה הבגיר המתגורר עמה הוא אחראי עליה; אי־נטילת התרופות והיעדרותו מהמחלקה מקימים חשד סביר להזנחה.\n\n**א. יש למנות עבורה אפוטרופוס שידאג לכל צרכיה.** מינוי אפוטרופוס הוא הליך בבית המשפט שאינו מעניק הגנה מיידית ואינו פוטר מחובת הדיווח; פקיד הסעד הוא המוסמך לפנות לבית המשפט להגנת חוסה גם בניגוד לרצונו.\n**ב. לקבל את הסכמתה לפנות לפקידת סעד.** כחסרת ישע, שבגלל הדמנציה אינה יכולה לדאוג לבריאותה ולשלומה, החוק מחייב את הרופא לדווח על החשד בהקדם לפקיד סעד או למשטרה, וחובה זו אינה מותנית בהסכמתה; לכן מדווחים גם בלי הסכמתה ואף בניגוד לרצונה.\n**ג. לכבד את רצונה של המטופלת ולשחררה לביתה.** שחרור לביתה לפי בקשתה מחזיר חסרת ישע לאחראי החשוד בהזנחתה, ואילו שחרור במצב כזה נעשה רק בעצה אחת עם פקיד סעד ועם הצוות המטפל.\n**ד. לדווח לפקידת סעד ולא לשחרר עד למציאת פתרון הולם.** חשד סביר להזנחת חסרת ישע בידי בנה המטפל מחייב דיווח בהקדם לפקיד סעד, ושחרורה נדחה עד שפקיד הסעד והצוות המטפל מתאמים פתרון בטוח.\n\nמלכודת: כיבוד רצונה של המטופלת ושחרורה לביתה מפתים כביטוי לאוטונומיה, אך היא חסרת ישע החשודה כנפגעת הזנחה בידי האחראי עליה, ולכן השחרור מחייב דיווח ותיאום עם פקיד סעד.\n\nאסמכתא · חוק העונשין, התשל״ז–1977, סעיפים 368א ו־368ד; חוזר המנהל הכללי של משרד הבריאות 22/03 (נוהל טיפול בזקנים נפגעי התעמרות), סעיפים 1.1, 8.6 ו־10.1–10.2, עמ׳ 2, 6; חוק ההגנה על חוסים, התשכ״ו–1966, סעיף 4.",
     "ref": "נוהל טיפול בזקנים נפגעי התעמרות",
     "images": [],
     "topic": 30,
@@ -201091,7 +201091,7 @@
         {
           "prefix": "**",
           "sourceLabel": "ב",
-          "body": ". לקבל את הסכמתה לפנות לפקידת סעד.** חובת הדיווח של רופא על חשד לעבירה בחסרת ישע קבועה בחוק ואינה מותנית בהסכמתה; הסכמת הנפגעת נדרשת לצילום הפגיעות ולהודעה לשירותי הרווחה בתיאום עמה."
+          "body": ". לקבל את הסכמתה לפנות לפקידת סעד.** כחסרת ישע, שבגלל הדמנציה אינה יכולה לדאוג לבריאותה ולשלומה, החוק מחייב את הרופא לדווח על החשד בהקדם לפקיד סעד או למשטרה, וחובה זו אינה מותנית בהסכמתה; לכן מדווחים גם בלי הסכמתה ואף בניגוד לרצונה."
         }
       ],
       [
@@ -369331,20 +369331,20 @@
     "id": "mcq-97b9ebf3db4ec4406a36972f",
     "sourceIndex": 6869,
     "kind": "practice",
-    "q": "A 52-year-old man from the most deprived decile of a Scottish city has type 2 diabetes, chronic obstructive pulmonary disease and depression, while his brother of the same age in an affluent suburb has no diagnoses. A public health team is projecting multimorbidity by deprivation level to plan services. Which pattern should the projection assume?",
+    "q": "A primary care practice in a deprived neighborhood runs a proactive multimorbidity review program from age 65. A 53-year-old unemployed man there has type 2 diabetes, chronic obstructive pulmonary disease and heart failure, and he often misses visits. The practice nurse asks whether he can join the program now. Which response fits best?",
     "o": [
-      "Onset about 10 to 15 years later in deprived areas, offset by early deaths",
-      "Onset 10 to 15 years earlier, with mental disorders especially linked",
-      "The same age at onset, with the gap first appearing after age 70",
-      "Onset 2 to 3 years earlier, with the gap widening into the ninth decade"
+      "Wait until 65, as the deprivation gap in multimorbidity opens after age 60",
+      "Offer it now, as deprivation brings multimorbidity 10 to 15 years earlier",
+      "Wait until 65, as early deaths among poorer people close the gap by then",
+      "Refer him to a separate specialist clinic for each condition instead"
     ],
     "c": 1,
     "accepted": [
       1
     ],
     "t": "Hazzard",
-    "explanation": "**In Scotland, people in the poorest areas developed multimorbidity 10 to 15 years earlier than those in the most affluent, and low socioeconomic status was particularly linked to mental health disorders co-occurring with multiple chronic conditions.** The gap begins in the second decade of life and disappears in the eighth, perhaps through survival bias.\n\n**A. Onset about 10 to 15 years later in deprived areas, offset by early deaths.** Multimorbidity came 10 to 15 years earlier, not later, in deprived areas; early deaths only close the gap in the eighth decade.\n**B. Onset 10 to 15 years earlier, with mental disorders especially linked.** Onset was 10 to 15 years earlier in the poorest areas, and low socioeconomic status was particularly linked to co-occurring mental health disorders.\n**C. The same age at onset, with the gap first appearing after age 70.** The disparity begins in the second decade of life, so it is present long before age 70.\n**D. Onset 2 to 3 years earlier, with the gap widening into the ninth decade.** The gap is 10 to 15 years rather than 2 to 3, and it disappears in the eighth decade instead of widening.\n\nTrap: Onset 10 to 15 years later tempts because poorer people die younger, but survival bias only closes the gap in the eighth decade; onset comes earlier in deprived areas.\n\nReference · Hazzard 8e, p. 607.",
-    "ref": "Hazzard 8e, p. 607",
+    "explanation": "**In Scotland, people in the poorest areas developed multimorbidity on average 10 to 15 years earlier than those in the most affluent, so a deprived man of 53 with three chronic conditions already needs a multimorbidity review.** The gap by deprivation begins in the second decade of life and disappears in the eighth, perhaps through survival bias.\n\n**A. Wait until 65, as the deprivation gap in multimorbidity opens after age 60.** The gap by deprivation begins in the second decade of life, so an age rule of 65 leaves his early multimorbidity without the review.\n**B. Offer it now, as deprivation brings multimorbidity 10 to 15 years earlier.** Multimorbidity arrives 10 to 15 years earlier with deprivation, so at 53 with three chronic conditions he already has the needs the program serves.\n**C. Wait until 65, as early deaths among poorer people close the gap by then.** The gap disappears only in the eighth decade, perhaps through survival bias, so it is still present at 65, and he already has three conditions now.\n**D. Refer him to a separate specialist clinic for each condition instead.** Care scattered across specialists raises the risk of unnecessary tests and procedures and adds burden, which a coordinated review avoids.\n\nTrap: Waiting until 65 tempts as a fair age rule, but the deprivation gap opens in the second decade of life and multimorbidity comes 10 to 15 years earlier, so he needs the review now.\n\nReference · Hazzard 8e, pp. 607, 612.",
+    "ref": "Hazzard 8e, pp. 607, 612",
     "images": [],
     "topic": 2,
     "law": false,
@@ -369355,43 +369355,43 @@
       "release": "v733",
       "route": "fix78-harden",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 41",
-      "locator": "p. 607",
+      "locator": "pp. 607, 612",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-13T21:46:13+00:00"
+      "changedAt": "2026-12-13T22:21:26+00:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Onset about 10 to 15 years later in deprived areas, offset by early deaths.** Multimorbidity came 10 to 15 years earlier, not later, in deprived areas; early deaths only close the gap in the eighth decade."
+          "body": ". Wait until 65, as the deprivation gap in multimorbidity opens after age 60.** The gap by deprivation begins in the second decade of life, so an age rule of 65 leaves his early multimorbidity without the review."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Onset 10 to 15 years earlier, with mental disorders especially linked.** Onset was 10 to 15 years earlier in the poorest areas, and low socioeconomic status was particularly linked to co-occurring mental health disorders."
+          "body": ". Offer it now, as deprivation brings multimorbidity 10 to 15 years earlier.** Multimorbidity arrives 10 to 15 years earlier with deprivation, so at 53 with three chronic conditions he already has the needs the program serves."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". The same age at onset, with the gap first appearing after age 70.** The disparity begins in the second decade of life, so it is present long before age 70."
+          "body": ". Wait until 65, as early deaths among poorer people close the gap by then.** The gap disappears only in the eighth decade, perhaps through survival bias, so it is still present at 65, and he already has three conditions now."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Onset 2 to 3 years earlier, with the gap widening into the ninth decade.** The gap is 10 to 15 years rather than 2 to 3, and it disappears in the eighth decade instead of widening."
+          "body": ". Refer him to a separate specialist clinic for each condition instead.** Care scattered across specialists raises the risk of unnecessary tests and procedures and adds burden, which a coordinated review avoids."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**In Scotland, people in the poorest areas developed multimorbidity 10 to 15 years earlier than those in the most affluent, and low socioeconomic status was particularly linked to mental health disorders co-occurring with multiple chronic conditions.** The gap begins in the second decade of life and disappears in the eighth, perhaps through survival bias.\n"
+        "text": "**In Scotland, people in the poorest areas developed multimorbidity on average 10 to 15 years earlier than those in the most affluent, so a deprived man of 53 with three chronic conditions already needs a multimorbidity review.** The gap by deprivation begins in the second decade of life and disappears in the eighth, perhaps through survival bias.\n"
       },
       {
         "options": [
@@ -369414,7 +369414,7 @@
         ]
       },
       {
-        "text": "\nTrap: Onset 10 to 15 years later tempts because poorer people die younger, but survival bias only closes the gap in the eighth decade; onset comes earlier in deprived areas.\n\nReference · Hazzard 8e, p. 607."
+        "text": "\nTrap: Waiting until 65 tempts as a fair age rule, but the deprivation gap opens in the second decade of life and multimorbidity comes 10 to 15 years earlier, so he needs the review now.\n\nReference · Hazzard 8e, pp. 607, 612."
       }
     ],
     "content_changed": true
@@ -369423,19 +369423,19 @@
     "id": "mcq-8e99070c98d7ce62c865f623",
     "sourceIndex": 6870,
     "kind": "practice",
-    "q": "A community geriatric clinic has one place in a home-based rehabilitation and support program and must choose among four patients, each aged 66 with two chronic conditions of similar duration. Which patient is expected to have the worst quality of life and disability scores?",
+    "q": "A 71-year-old woman with hypertension, stable angina and mild asthma has withdrawn from her usual activities over 6 months. Her blood pressure is 146/86 mm Hg, angina comes only when she hurries uphill about twice a month, and she uses her reliever inhaler about once a week. On most days of those months she has worried about falling ill, felt tense and restless and slept poorly, and she now avoids going out alone. Which step is most likely to improve her quality of life and disability?",
     "o": [
-      "A man with angina and long-standing hypertension",
-      "A woman with both obstructive lung disease and asthma",
-      "A woman with anxiety and a past stroke",
-      "A man with asthma and complete tooth loss"
+      "Intensify her antihypertensive treatment to a lower target",
+      "Add a long-acting bronchodilator to her asthma treatment",
+      "Start treatment for her generalized anxiety disorder",
+      "Arrange an exercise stress test to evaluate her angina"
     ],
     "c": 2,
     "accepted": [
       2
     ],
     "t": "Hazzard",
-    "explanation": "**Among 10 common chronic conditions in Spanish adults over 50, depression, anxiety and stroke had the greatest impact on quality of life and disability, and hypertension the least.** Chronic obstructive pulmonary disease (COPD) and asthma overlap in symptoms, so having both has not been shown to worsen quality of life beyond either alone.\n\n**A. A man with angina and long-standing hypertension.** Hypertension had the least impact on quality of life and disability, and angina is not among the three conditions with the greatest impact.\n**B. A woman with both obstructive lung disease and asthma.** Because COPD and asthma share symptoms, the pair has not been shown to worsen quality of life beyond one condition.\n**C. A woman with anxiety and a past stroke.** Anxiety and stroke are two of the three conditions with the greatest impact, and women reported worse disability from anxiety than men.\n**D. A man with asthma and complete tooth loss.** Men reported worse disability than women for tooth loss and asthma, but neither ranks with depression, anxiety or stroke.\n\nTrap: Obstructive lung disease with asthma tempts as a heavy respiratory pair, but overlapping symptoms mean the pair has not been shown to worsen quality of life beyond one condition.\n\nReference · Hazzard 8e, p. 608.",
+    "explanation": "**In adults over 50, depression, anxiety and stroke had the greatest impact on quality of life and disability among common chronic conditions, and hypertension the least; women reported worse disability from anxiety and angina than men.** Limitations grow with the number of chronic conditions, but some conditions have a larger impact than others.\n\n**A. Intensify her antihypertensive treatment to a lower target.** Hypertension had the least impact on quality of life and disability of the common chronic conditions, so lowering her pressure further does not address what keeps her at home.\n**B. Add a long-acting bronchodilator to her asthma treatment.** Her asthma needs a reliever only about once a week and is not what keeps her at home, whereas anxiety has one of the greatest impacts on quality of life and disability.\n**C. Start treatment for her generalized anxiety disorder.** Worry on most days for 6 months with restlessness and poor sleep points to generalized anxiety disorder, one of the conditions with the greatest impact on quality of life and disability, and it is what keeps her at home.\n**D. Arrange an exercise stress test to evaluate her angina.** Her angina is stable and infrequent; although women report worse disability from angina than men, her withdrawal comes from worry, and anxiety has a greater impact.\n\nTrap: An exercise stress test tempts because angina sounds the most serious diagnosis, but her angina is stable and infrequent; anxiety, one of the conditions with the greatest impact on quality of life and disability, is what keeps her at home.\n\nReference · Hazzard 8e, p. 608.",
     "ref": "Hazzard 8e, p. 608",
     "images": [],
     "topic": 2,
@@ -369449,41 +369449,41 @@
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 41",
       "locator": "p. 608",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-13T21:46:13+00:00"
+      "changedAt": "2026-12-13T22:20:59+00:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". A man with angina and long-standing hypertension.** Hypertension had the least impact on quality of life and disability, and angina is not among the three conditions with the greatest impact."
+          "body": ". Intensify her antihypertensive treatment to a lower target.** Hypertension had the least impact on quality of life and disability of the common chronic conditions, so lowering her pressure further does not address what keeps her at home."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". A woman with both obstructive lung disease and asthma.** Because COPD and asthma share symptoms, the pair has not been shown to worsen quality of life beyond one condition."
+          "body": ". Add a long-acting bronchodilator to her asthma treatment.** Her asthma needs a reliever only about once a week and is not what keeps her at home, whereas anxiety has one of the greatest impacts on quality of life and disability."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". A woman with anxiety and a past stroke.** Anxiety and stroke are two of the three conditions with the greatest impact, and women reported worse disability from anxiety than men."
+          "body": ". Start treatment for her generalized anxiety disorder.** Worry on most days for 6 months with restlessness and poor sleep points to generalized anxiety disorder, one of the conditions with the greatest impact on quality of life and disability, and it is what keeps her at home."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". A man with asthma and complete tooth loss.** Men reported worse disability than women for tooth loss and asthma, but neither ranks with depression, anxiety or stroke."
+          "body": ". Arrange an exercise stress test to evaluate her angina.** Her angina is stable and infrequent; although women report worse disability from angina than men, her withdrawal comes from worry, and anxiety has a greater impact."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Among 10 common chronic conditions in Spanish adults over 50, depression, anxiety and stroke had the greatest impact on quality of life and disability, and hypertension the least.** Chronic obstructive pulmonary disease (COPD) and asthma overlap in symptoms, so having both has not been shown to worsen quality of life beyond either alone.\n"
+        "text": "**In adults over 50, depression, anxiety and stroke had the greatest impact on quality of life and disability among common chronic conditions, and hypertension the least; women reported worse disability from anxiety and angina than men.** Limitations grow with the number of chronic conditions, but some conditions have a larger impact than others.\n"
       },
       {
         "options": [
@@ -369506,7 +369506,7 @@
         ]
       },
       {
-        "text": "\nTrap: Obstructive lung disease with asthma tempts as a heavy respiratory pair, but overlapping symptoms mean the pair has not been shown to worsen quality of life beyond one condition.\n\nReference · Hazzard 8e, p. 608."
+        "text": "\nTrap: An exercise stress test tempts because angina sounds the most serious diagnosis, but her angina is stable and infrequent; anxiety, one of the conditions with the greatest impact on quality of life and disability, is what keeps her at home.\n\nReference · Hazzard 8e, p. 608."
       }
     ],
     "content_changed": true
@@ -369711,7 +369711,7 @@
       1
     ],
     "t": "Hazzard",
-    "explanation": "**When clinicians disagree, collaborative negotiation focused on the patient's priorities rather than individual diseases is advised, and caregivers are identified and their needs assessed.** Almost half of caregivers help with health care tasks such as visits and medicines, and almost half are not asked in routine encounters whether they need help.\n\n**A. Defer to the cardiologist, as heart failure drives his admissions.** Deferring to one organ specialist keeps care disease-centric; differing views are resolved by focusing on his priorities instead of individual diseases.\n**B. Negotiate a plan around his priority and assess his wife's needs.** Collaborative negotiation defines the issue around a common goal, his wish to stay out of hospital, and assessing his wife's needs supports an often overlooked caregiver.\n**C. Ask his wife to pick one plan, since she manages his medicines.** Handing the conflict to his wife shifts a clinical disagreement onto her, whereas clinicians align their plans around his priorities with the family as participants.\n**D. Follow both disease guidelines and add home nursing for monitoring.** Stacking disease guidelines adds treatment burden and leaves the conflict unresolved, because the two dose plans pull in opposite directions.\n\nTrap: Deferring to the cardiologist tempts because heart failure drives his admissions, but settling the conflict by organ stays disease-centric; the plan is negotiated around his priority.\n\nReference · Hazzard 8e, pp. 612–613.",
+    "explanation": "**When clinicians disagree, collaborative negotiation focused on the patient's priorities rather than individual diseases is advised, and caregivers are identified and their needs assessed.** Many caregivers help with health care tasks such as visits and medicines, yet they are often not asked in routine encounters whether they need help.\n\n**A. Defer to the cardiologist, as heart failure drives his admissions.** Deferring to one organ specialist keeps care disease-centric; differing views are resolved by focusing on his priorities instead of individual diseases.\n**B. Negotiate a plan around his priority and assess his wife's needs.** Collaborative negotiation defines the issue around a common goal, his wish to stay out of hospital, and assessing his wife's needs supports an often overlooked caregiver.\n**C. Ask his wife to pick one plan, since she manages his medicines.** Handing the conflict to his wife shifts a clinical disagreement onto her, whereas clinicians align their plans around his priorities with the family as participants.\n**D. Follow both disease guidelines and add home nursing for monitoring.** Stacking disease guidelines adds treatment burden and leaves the conflict unresolved, because the two dose plans pull in opposite directions.\n\nTrap: Deferring to the cardiologist tempts because heart failure drives his admissions, but settling the conflict by organ stays disease-centric; the plan is negotiated around his priority.\n\nReference · Hazzard 8e, pp. 612–613.",
     "ref": "Hazzard 8e, pp. 612–613",
     "images": [],
     "topic": 2,
@@ -369725,7 +369725,7 @@
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 41",
       "locator": "pp. 612–613",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-13T21:46:13+00:00"
+      "changedAt": "2026-12-13T22:19:53+00:00"
     },
     "optionRationales": [
       [
@@ -369759,7 +369759,7 @@
     ],
     "explanationParts": [
       {
-        "text": "**When clinicians disagree, collaborative negotiation focused on the patient's priorities rather than individual diseases is advised, and caregivers are identified and their needs assessed.** Almost half of caregivers help with health care tasks such as visits and medicines, and almost half are not asked in routine encounters whether they need help.\n"
+        "text": "**When clinicians disagree, collaborative negotiation focused on the patient's priorities rather than individual diseases is advised, and caregivers are identified and their needs assessed.** Many caregivers help with health care tasks such as visits and medicines, yet they are often not asked in routine encounters whether they need help.\n"
       },
       {
         "options": [
