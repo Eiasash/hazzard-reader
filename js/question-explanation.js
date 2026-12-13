@@ -546,5 +546,18 @@ window.HazzardCreateQuestionExplanation=({isProseRange, proseWalker, questionScr
     });
     box.prepend(answer);return finish();
   }
-  return {explanationText, summaryPassage, sourceLinkLabel, revealAnswerMark, answerOverview, explanationReviewHTML, explanationHTML};
+  // The one explanation block of every question screen (Today, sets, the bank, a timed test's answers, a past paper's
+  // review, a retired or held-out question opened from Notebook) and of every language: the section, then its layout
+  // (answerOverview: choice blocks with ticks and crosses, Trap, Key note, Current practice, Sources) and the Chapter
+  // summary line, with his answer highlights when asked.
+  function explanationSection(q,order=optionOrder(q)){
+    return '<section class="mcq-explanation" dir="auto" lang="'+questionScript({q:q.explanation}).lang+'"><div class="mcq-mixed" dir="auto">'+
+      explanationHTML(q,order)+'</div>'+explanationReviewHTML(q)+'</section>';
+  }
+  function finishExplanation(section,q,order,{accepted=q.accepted||[q.c],summary='',highlights=false}={}){
+    if(!section)return;
+    answerOverview(section,q,order,accepted);summaryPassage(section,summary);
+    if(highlights)window.HazzardAnswerHighlights?.attach(section,q,order);
+  }
+  return {explanationText, summaryPassage, sourceLinkLabel, revealAnswerMark, answerOverview, explanationReviewHTML, explanationHTML, explanationSection, finishExplanation};
 };

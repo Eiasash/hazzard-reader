@@ -234,7 +234,7 @@ window.HazzardReview = (() => {
     const ids=[...new Set((rawIds||[]).map(HazzardMCQ.currentId))].filter(idOK).slice(0,50);
     const position=Math.max(0,Math.min(Number.isInteger(rawPos)?rawPos:0,ids.length));
     const extra=batch.extra===true?{extra:true}:{};
-    try{history.replaceState({...history.state,hazzardDueQueue:{day:batchDay,ids,position,scope:scope||'today',...extra}},'');}catch{}
+    try{HazzardScreenResume.keep({hazzardDueQueue:{day:batchDay,ids,position,scope:scope||'today',...extra}});}catch{}
     if(!ids.length)return;
     try{
       const v=read();

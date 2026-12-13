@@ -367,7 +367,7 @@
           render();
           return;
         }
-        if (fellBack) try { history.replaceState({...history.state, hazzardUpdateFallback: true}, ''); } catch {}
+        if (fellBack) try { HazzardScreenResume.keep({hazzardUpdateFallback: true}); } catch {}
         location.reload();
       } catch (error) {
         HazzardHealth.error('update activation',error);

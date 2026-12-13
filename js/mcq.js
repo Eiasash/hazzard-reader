@@ -58,13 +58,12 @@ window.HazzardMCQ = (() => {
   const topicName = name => topicNames.get(name) || name;
   const KEY = 'hazzard-mcq-v1';
   let activeTrack='Subspec';
-  const track=()=>activeTrack;
   function sessionURL(ids){
     const url=new URL(location.href);url.search='';url.hash='';
     url.searchParams.set('chapter','bank');url.searchParams.set('session',ids.map(currentId).join(','));
     return url.pathname+url.search;
   }
-  // A practice set over these questions: HazzardPracticeDirectory.startSet draws it (unanswered, fresh order) when it opens.
+  // A practice set over these questions: the picker (pick 'set') draws it (unanswered, fresh order) when it opens.
   function setURL(ids,title=''){return sessionURL(ids)+'&set=1'+(title?'&setTitle='+encodeURIComponent(title):'');}
   // A question opened by tapping a row in a list (a chapter's Questions list, the Questions screen, Notebook, Saved
   // questions, search results) is not a set he started: header and phone Back return to that list. A started set
@@ -148,9 +147,9 @@ window.HazzardMCQ = (() => {
   }
   // The one Saved questions list (the Saved screen, the Practice card's count, Weak spots): saved, or a legacy Unsure flag,
   // and still served.
-  function savedQuestions(items){
-    const review=HazzardReview.read().items,saved=readSaved().questions;
-    return items.filter(q=>isSaved(q.id,saved,review)&&!q.retired&&!excluded(q.id)&&!bad(q.id)&&!standoutHidden(q.id));
+  function savedQuestions(items,includeHidden=false){
+    const review=HazzardReview.read().items,saved=readSaved().questions,serve=servable(includeHidden);
+    return items.filter(q=>isSaved(currentId(q.id),saved,review)&&serve(q));
   }
   // Questions saved on the study day (Israeli date), newest first: [{id,at}]. Saved and then unsaved drops out.
   function savedOn(day=HazzardReview.day()){
@@ -182,7 +181,7 @@ window.HazzardMCQ = (() => {
     mountQuestionTools(page);
      const heading=page.querySelector('.mcq-topic-label,.sim-tools');
     if(heading){
-      heading.after(...page.querySelectorAll('.mcq-revision-status,.mcq-bad-status'));
+      heading.after(...page.querySelectorAll('.mcq-revision-status'));
       const question=heading.closest('[data-bank-id]');
       if(question&&!page.querySelector('.review-session .review-progress')){
         const clock=page.querySelector('.paper-progress [data-mock-clock]');
@@ -232,7 +231,7 @@ window.HazzardMCQ = (() => {
       document.querySelectorAll('.mcq-revision-status').forEach(node=>node.remove());
     });
   }
-  function revisionStatus(){return badStatus()+(revisionNotice?'<p class="meta mcq-revision-status" role="status">'+escape(revisionNotice)+(revisionUndo?' <button data-revision="undo">Undo</button>':'')+'</p>':'');}
+  function revisionStatus(){return (revisionNotice?'<p class="meta mcq-revision-status" role="status">'+escape(revisionNotice)+(revisionUndo?' <button data-revision="undo">Undo</button>':'')+'</p>':'');}
   document.addEventListener('click',event=>{
     const button=event.target.closest('[data-revision]');if(!button||button.disabled)return;
     try{
@@ -279,23 +278,6 @@ window.HazzardMCQ = (() => {
   function readBad(){const value=HazzardStorage.readProtected(BAD_KEY,emptyBad);if(!validBad(value))throw Error('Unavailable store: '+BAD_KEY);return mergeBad(emptyBad(),value);}
   function badItems(){try{return readBad().items;}catch{return {};}}
   function bad(id){return !!badItems()[currentId(id)]?.bad;}
-  let badUndo=null,badNotice='';
-
-  function badStatus(){return badNotice?'<p class="meta mcq-bad-status" role="status">'+escape(badNotice)+(badUndo?' <button data-bad-undo>Undo</button>':'')+'</p>':'';}
-  document.addEventListener('click',event=>{
-    const button=event.target.closest('[data-bad],[data-bad-undo]');if(!button)return;
-    try{const value=readBad();let id,next;
-      if(button.hasAttribute('data-bad-undo')){if(!badUndo)return;id=badUndo.id;if(value.items[id]?.at!==badUndo.at)throw Error('Flag changed in another tab.');next=true;}
-      else{id=currentId(button.dataset.bad);next=!value.items[id]?.bad;}
-      const at=Math.max(Date.now(),(value.items[id]?.at||0)+1);value.items[id]={bad:next,at};HazzardStorage.setItem(BAD_KEY,JSON.stringify(value));
-      if(readBad().items[id]?.at!==at)throw Error('Flag not saved.');badUndo=next?null:{id,at};badNotice=next?'Flagged bad.':'Question unflagged.';
-    }catch(error){badNotice='Bad flag could not be saved. '+error.message;}
-    HazzardTransient.arm('.mcq-bad-status',()=>{
-      badNotice='';badUndo=null;
-      document.querySelectorAll('.mcq-bad-status').forEach(node=>node.remove());
-    });
-    dispatchEvent(new Event('hazzard-bad-change'));
-  });
   function logAction(q,kind='answer',eventId=crypto.randomUUID(),at=Date.now()){
     if(kind==='answer'&&!eventId.includes(':'))eventId='outside:'+eventId;
     try{const before=currentAnswers(rawValue(KEY,validStore,()=>({version:1,answers:{}})).answers)[currentId(q.id)];return {id:currentId(q.id),entry:[Math.floor(at/60000),'u',kind==='answer'&&!(before?.checked===true&&Number.isInteger(before.selected))?1:0,eventId,kind,false]};}catch{return null;}
@@ -325,7 +307,6 @@ window.HazzardMCQ = (() => {
       :'The answer could not be fully restored. Free storage and check the saved question before retrying.';
   }
   function persistedAnswer(id,a){try{const actual=currentAnswers(readStore(false).answers)[currentId(id)];return actual?.at===a.at&&actual?.checked===a.checked&&actual?.selected===a.selected;}catch{return false;}}
-  function removeLog(action){if(!action)return;appendLog({...action,entry:[...action.entry.slice(0,5),true]});}
 
   const SYSTEM_KEY='hazzard-mcq-israeli-system-v1';
   const VIEW_KEY='hazzard-mcq-view-v1';
@@ -388,7 +369,6 @@ window.HazzardMCQ = (() => {
   for(const id of ["pq-64bbb64fddb70eea", "pq-dc13c51df95e9a1d", "pq-cb14bd17ee05e7b4", "pq-ae821b7a55192bb9", "pq-e41790f43737ac03"])RETIRED_IDS.add(id);
 const retired=id=>RETIRED_IDS.has(currentId(id));
   const STANDOUT_IDS=new Set(["mcq-06a15a9053f355094b929a71","mcq-200f8271168f1ad2caf96ecd","mcq-7b70f07311595f68ed7aa9ea","mcq-8e03aa83677e26959c3ac715","mcq-d3b0cdb450de242399ac74be"]);
-  const STANDOUT_CHAPTER_COUNTS={"27":1,"31":1,"67":1,"88":1,"law":1};
   for(const id of RETIRED_IDS)STANDOUT_IDS.delete(id);
   const SETTINGS_KEY='hazzard-practice-settings-v1',PLACE_KEY='hazzard-practice-place-v1';
   const settingNames=['includeStandout','shufflePastOptions','generatedSelected','drillSelected'];
@@ -398,17 +378,11 @@ const retired=id=>RETIRED_IDS.has(currentId(id));
   function readSettings(){return settingsFromRaw(localStorage.getItem(SETTINGS_KEY))||defaultPracticeSettings();}
   const mergeSettings=(a,b)=>!validSettings(a)?b:!validSettings(b)||a.at>=b.at?a:b;
   let {includeStandout,shufflePastOptions}=readSettings();
-  const standoutCount=chapter=>includeStandout?0:(STANDOUT_CHAPTER_COUNTS[chapter]||0);
   const standoutHidden=id=>!includeStandout&&STANDOUT_IDS.has(currentId(id));
   function refreshSettings(){
     ({includeStandout,shufflePastOptions}=readSettings());
     dispatchEvent(new Event('hazzard-practice-settings-change'));
     dispatchEvent(new Event('hazzard-review-change'));
-  }
-  function changeSetting(key,value){
-    const settings=readSettings();settings[key]=value;settings.at=Math.max(Date.now(),settings.at+1);
-    try{HazzardStorage.setItem(SETTINGS_KEY,JSON.stringify(settings));refreshSettings();}
-    catch{HazzardHealth.error('test options',Error('Test options could not be saved.'));}
   }
   addEventListener('storage',e=>{if(e.key===SETTINGS_KEY||e.key===null)refreshSettings();});
   const practiceScreens=['bank','review','saved','saved-practice','flags','missed','changed','mock','simulation'];
@@ -492,8 +466,9 @@ const retired=id=>RETIRED_IDS.has(currentId(id));
   const answerOverview=(...args)=>questionExplanationAPI().answerOverview(...args);
   const explanationReviewHTML=(...args)=>questionExplanationAPI().explanationReviewHTML(...args);
   const explanationHTML=(...args)=>questionExplanationAPI().explanationHTML(...args);
+  const explanationSection=(...args)=>questionExplanationAPI().explanationSection(...args);
+  const finishExplanation=(...args)=>questionExplanationAPI().finishExplanation(...args);
   const PRACTICE_LABEL='Book questions';
-  const LAW_NOTE='Questions on Israeli law, health systems and ethics.';
   const normalizeSource=value=>['system','Law & ethics','Israeli law & system','Israeli law & ethics'].includes(value)?'law':value;
   const record = value => value !== null && typeof value === 'object' && !Array.isArray(value);
   function validStore(value) {
@@ -513,10 +488,8 @@ const retired=id=>RETIRED_IDS.has(currentId(id));
   function validFlags(value){
     return record(value)&&value.version===1&&record(value.flags)&&record(value.lawTopics)&&Array.isArray(value.lawTopics.ids)&&new Set(value.lawTopics.ids).size===value.lawTopics.ids.length&&value.lawTopics.ids.every(t=>LAW_TOPICS.includes(t))&&Number.isFinite(value.lawTopics.at)&&Object.entries(value.flags).every(([id,f])=>/^(?:mcq-[a-f0-9]{24}|pq-[a-f0-9]{16})$/.test(id)&&record(f)&&typeof f.hidden==='boolean'&&Number.isFinite(f.at)&&Array.isArray(f.scopes)&&f.scopes.length>0&&new Set(f.scopes).size===f.scopes.length&&f.scopes.every(s=>/^(?:topic:\d{1,3}|source:(?:past|practice|law|articles)|chapter:(?:\d+|law|articles)|mock)$/.test(s)));
   }
-  function readFlags(){const value=HazzardStorage.readProtected(FLAGS_KEY,()=>({version:1,flags:{},lawTopics:{ids:[],at:0}}));if(!validFlags(value))throw Error('Unreadable personal topic flags');return value;}
   function mergeFlags(current,incoming){const flags={...incoming.flags};for(const[id,f]of Object.entries(current.flags))if(!flags[id]||f.at>=flags[id].at)flags[id]=f;return{version:1,flags,lawTopics:current.lawTopics.at>=incoming.lawTopics.at?current.lawTopics:incoming.lawTopics};}
   function validSystem(value){return record(value)&&value.version===1&&typeof value.selected==='boolean'&&Number.isFinite(value.at)&&record(value.flags)&&Object.entries(value.flags).every(([id,f])=>/^(?:mcq-[a-f0-9]{24}|pq-[a-f0-9]{16})$/.test(id)&&record(f)&&typeof f.hidden==='boolean'&&Number.isFinite(f.at));}
-  function readSystem(){const value=HazzardStorage.readProtected(SYSTEM_KEY,()=>({version:1,selected:false,at:0,flags:{}}));if(!validSystem(value))throw Error('Unreadable Israeli law & system choices');return value;}
   function mergeSystem(current,incoming){const flags={...incoming.flags};for(const[id,f]of Object.entries(current.flags))if(!flags[id]||f.at>=flags[id].at)flags[id]=f;const newest=current.at>=incoming.at?current:incoming;return{version:1,selected:newest.selected,at:newest.at,flags};}
   let catalogPromise;
   const escape = value => String(value).replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
@@ -923,7 +896,6 @@ const retired=id=>RETIRED_IDS.has(currentId(id));
   }
   function readPaper(){const value=HazzardStorage.readProtected(PAPER_KEY,()=>null);if(value===null)return null;if(!validPaper(value))throw Error('Unreadable saved MCQ paper');return {...value,settings:{...value.settings,topic:value.settings.topic||'all',year:choicesOf(value.settings.year),level:[...new Set(choicesOf(value.settings.level).filter(v=>v!=='unspecified').map(v=>v==='Basic'?'Subspec':v))],sources:[...new Set(value.settings.sources.map(normalizeSource))]}};}
   const testAnswerCount=paper=>Object.values(paper.answers).filter(a=>a.selected!=null).length;
-  const hasTestAnswers=paper=>testAnswerCount(paper)>0;
   function mergePaperAnswers(a={},b={}){
     const out={...a};
     for(const [id,ans] of Object.entries(b)){
@@ -1011,49 +983,60 @@ const retired=id=>RETIRED_IDS.has(currentId(id));
     }
     return result;
   }
-  function drawTodayNew(candidates,count,day,run,{answered,weakIds,weakRank},weakSlots=Math.round(count/2)){
+  // Today's new questions and Next questions (Eias 13.12): subspecialty past papers first; the weak half (one question
+  // from each weak topic in turn, weakest first) keeps its share; the rest is drawn by chapter, weighted by the chapter's
+  // share of past exam questions (manifest.json examShares, so high-yield chapters come up most) and spread across
+  // chapters; basic-track papers only once the subspecialty ones run low (fewer left than the set needs).
+  function drawTodayNew(candidates,count,day,run,{weakIds,weakRank,shares={}},weakSlots=Math.round(count/2)){
     const seed=todaySeed(day,run);
     const random=seededRandom(seed),selected=[],picked=new Map();
+    const known=Object.values(shares).filter(n=>n>0),floor=known.length?Math.min(...known)/2:1;
+    const share=chapter=>shares[chapter]>0?shares[chapter]:floor;
     const take=(pool,n)=>{
       const groups=new Map();
       for(const q of pool){
-        const group=groups.get(q.topic)||[];
-        group.push(q);groups.set(q.topic,group);
+        const key=String(q.chapter??''),group=groups.get(key)||[];
+        group.push(q);groups.set(key,group);
       }
       while(n>0&&groups.size){
-        const weights=[...groups.keys()].map(topic=>({topic,weight:1/(1+(answered[topic]||0)+2*(picked.get(topic)||0))}));
+        const weights=[...groups.keys()].map(chapter=>({chapter,weight:share(chapter)/(1+2*(picked.get(chapter)||0))}));
         let ticket=random()*weights.reduce((sum,row)=>sum+row.weight,0);
-        const {topic}=weights.find(row=>(ticket-=row.weight)<0)||weights.at(-1);
-        const group=groups.get(topic);
+        const {chapter}=weights.find(row=>(ticket-=row.weight)<0)||weights.at(-1);
+        const group=groups.get(chapter);
         selected.push(group.splice(Math.floor(random()*group.length),1)[0]);
-        picked.set(topic,(picked.get(topic)||0)+1);
-        if(!group.length)groups.delete(topic);
+        picked.set(chapter,(picked.get(chapter)||0)+1);
+        if(!group.length)groups.delete(chapter);
         n--;
       }
     };
-    const weak=candidates.filter(q=>weakIds.has(currentId(q.id)));
-    // The weak half: one question from each weak topic in turn, weakest topic first, a seeded pick inside each.
-    const byRank=new Map();
-    for(const q of weak){const rank=weakRank?.get(currentId(q.id))??0,group=byRank.get(rank)||[];group.push(q);byRank.set(rank,group);}
-    const ranks=[...byRank.keys()].sort((a,b)=>a-b);
-    for(let n=Math.min(weakSlots,count);n>0&&ranks.some(rank=>byRank.get(rank).length);){
-      for(const rank of ranks){
-        const group=byRank.get(rank);if(n<=0||!group.length)continue;
-        const q=group.splice(Math.floor(random()*group.length),1)[0];
-        selected.push(q);picked.set(q.topic,(picked.get(q.topic)||0)+1);n--;
+    const draw=(pool,n)=>{
+      const weak=pool.filter(q=>weakIds.has(currentId(q.id)));
+      // The weak half: one question from each weak topic in turn, weakest topic first, a seeded pick inside each.
+      const byRank=new Map();
+      for(const q of weak){const rank=weakRank?.get(currentId(q.id))??0,group=byRank.get(rank)||[];group.push(q);byRank.set(rank,group);}
+      const ranks=[...byRank.keys()].sort((a,b)=>a-b),start=selected.length;
+      for(let left=Math.min(weakSlots,n);left>0&&ranks.some(rank=>byRank.get(rank).length);){
+        for(const rank of ranks){
+          const group=byRank.get(rank);if(left<=0||!group.length)continue;
+          const q=group.splice(Math.floor(random()*group.length),1)[0];
+          selected.push(q);picked.set(String(q.chapter??''),(picked.get(String(q.chapter??''))||0)+1);left--;
+        }
       }
-    }
-    take(candidates.filter(q=>!weakIds.has(currentId(q.id))),count-selected.length);
-    const chosen=new Set(selected);
-    take(weak.filter(q=>!chosen.has(q)),count-selected.length);
+      weakSlots=Math.max(0,weakSlots-(selected.length-start));
+      take(pool.filter(q=>!weakIds.has(currentId(q.id))),n-(selected.length-start));
+      const chosen=new Set(selected);
+      take(weak.filter(q=>!chosen.has(q)),n-(selected.length-start));
+    };
+    const basic=q=>q.kind==='past'&&/-Basic$/.test(q.t||'');
+    draw(candidates.filter(q=>!basic(q)),count);
+    if(selected.length<count)draw(candidates.filter(basic),count-selected.length);
     return shuffledBank(selected,seed,false).map(q=>currentId(q.id));
   }
   let initialReloadURL=performance.getEntriesByType('navigation')[0]?.type==='reload'?location.href:null;
     function todayQuestions(items,batch,session=history.state?.todaySession){
     const byId=new Map(items.map(q=>[currentId(q.id),q]));
     const answers=currentAnswers(rawValue(KEY,validStore,()=>({version:1,answers:{}})).answers);
-    const flagged=readBad().items;
-    const available=q=>q&&!q.retired&&!retired(q.id)&&!flagged[currentId(q.id)]?.bad&&!excluded(q.id)&&!standoutHidden(q.id);
+    const available=servable();
     const fullDue=HazzardReview.catalogDue(items),alreadyDue=new Set(fullDue.map(currentId));
     const attempted=new Set(),ownedNew=new Set(),ownedDue=new Set(),outside=new Set();
     // v559 used plain UUIDs. Match those attempts to answers saved in that day's Today session.
@@ -1124,6 +1107,65 @@ const retired=id=>RETIRED_IDS.has(currentId(id));
     if(ids.length&&!writeCursor('next',{day,ids}))throw Error('The new set could not be saved. Try again.');
     return {scope:'today',day,ids,position:0,answers:{},extra:true,next:true,at:Date.now()};
   }
+  // A question a set may serve: not retired, not flagged bad, not excluded (P005), not held out of practice. One read of
+  // the bad flags per call.
+  function servable(includeHidden=false){
+    const flags=badItems();
+    return q=>!!q&&!q.retired&&!retired(q.id)&&!flags[currentId(q.id)]?.bad&&!excluded(q.id)&&(includeHidden||!standoutHidden(q.id));
+  }
+  // The questions with no recorded answer (answered, the rule every count uses), in list order. answers: a Map or an object.
+  function unanswered(rows,answers){return rows.filter(q=>!answered(q,answers instanceof Map?answers.get(q.id):answers?.[q.id]));}
+  // A set's questions not answered right: stateOf gives this sitting's answer; with the attempt log, a question's first try
+  // decides (a later right answer does not hide a first-try miss).
+  function misses(list,stateOf,{log=null,accepted=q=>q.accepted||[q.c]}={}){
+    return list.filter(q=>{
+      const answer=stateOf(q),first=log?.[q.id]?.find(entry=>entry[4]==='answer'&&entry[2]===1&&!entry[5]);
+      return !answer?.checked||(first?first[1]!=='c':!accepted(q).includes(answer.selected));
+    });
+  }
+  // The one question-set picker: every set is a kind with its options, and every kind uses the same rules (servable,
+  // answered, the seeded draw, shuffle). Returns ids, or a review batch for the review kinds.
+  const pickers={
+    // Today's new questions (and Next questions): drawTodayNew over never-attempted past questions.
+    todayNew:({candidates,count,day,run,topics,weakSlots})=>drawTodayNew(candidates,count,day,run,topics,weakSlots),
+    // Today's reviews: the due questions, topics interleaved, in the day's seeded order.
+    todayReviews:({questions,day,run,previous})=>drawTodayReviews(questions,day,run,previous),
+    // Today's review batch for the day (the run's own list after Start today again).
+    todayBatch:({items,session})=>dailyReviewBatch(items,session),
+    // Next questions: up to 30 never-attempted questions, never one of the last Next set.
+    next:({items,topics})=>drawNext(items,topics),
+    // Clear overdue: every overdue review, yesterday's misses first, then oldest due.
+    overdue:({items})=>HazzardReview.overdueBatch(items),
+    // A review queue kept from an older release (Review, Review more).
+    review:({items,official=false,more=false})=>more?HazzardReview.nextBatch(items,official):HazzardReview.todayBatch(items,official),
+    // Start questions, a chapter's Questions tab, Asked links, Progress rows, the weak-topic mix and Weak spots: the
+    // unanswered ones, or all of them for Redo these, in a fresh random order each start; size caps the set.
+    set:({rows,answers,redo=false,size=0})=>{
+      const open=redo?rows:unanswered(rows,answers),ids=shuffle(open).map(q=>q.id);
+      return {ids:size>0?ids.slice(0,size):ids,open:redo?null:open.length};
+    },
+    // Review mistakes and a test's Retry missed: the set's misses, in the set's order.
+    mistakes:({list,stateOf,log,accepted})=>misses(list,stateOf,{log,accepted}).map(q=>q.id),
+    // Saved questions: saved (or a legacy Unsure flag) and servable; source order, or a seeded shuffle.
+    saved:({items,order='source',seed,includeHidden=false})=>{
+      const list=savedQuestions(items,includeHidden);
+      return order==='shuffled'?shuffledBank(list,seed,false):list.sort((a,b)=>Number(generated(a))-Number(generated(b))||a.t.localeCompare(b.t)||a.topic-b.topic||a.sourceIndex-b.sourceIndex);
+    },
+    // Create a test: size questions from the builder's pool, one per decision group, in a fresh order.
+    test:({pool,size})=>onePerDecision(shuffle(pool)).slice(0,size).map(q=>q.id)
+  };
+  function pick(kind,options){return pickers[kind](options);}
+  // Today's answers (the Israeli study day): the questions answered today in any mode, split into new (first answers)
+  // and reviews (answered before). Home's today line and Progress read it.
+  function answeredToday(day=HazzardReview.day()){
+    const fresh=new Set(),again=new Set();
+    for(const [raw,entries] of Object.entries(rawValue(LOG_KEY,validLog,emptyLog).items)){
+      const id=currentId(raw);
+      for(const e of entries)if(e[4]==='answer'&&!e[5]&&HazzardReview.day(e[0]*60000)===day)(e[2]===1?fresh:again).add(id);
+    }
+    for(const id of fresh)again.delete(id);
+    return {answered:fresh.size+again.size,new:fresh.size,reviews:again.size};
+  }
   let todayCatalog,todayProgressStamp,todayProgressValue;
   function publishTodayProgress(items=todayCatalog){
     if(!items)return null;
@@ -1143,7 +1185,7 @@ const retired=id=>RETIRED_IDS.has(currentId(id));
       // Right first time in today's run, the same rule as the finish screen.
       const right=doneIds.filter(id=>{const q=daily.byId.get(id),a=HazzardChanged.priorAnswer(q,answerFor(id));return !!a&&(q.accepted||[q.c]).includes(a.selected);}).length;
       const total=due.size+ownedNew.length+Math.min(daily.quota,daily.candidates.length);
-      todayProgressValue={day:stamp[0],done,right,total,left:total-done,answered:daily.answered,overdue:HazzardReview.overdueSet(items).length};
+      todayProgressValue={day:stamp[0],done,right,total,left:total-done,answered:answeredToday(stamp[0]).answered,overdue:HazzardReview.overdueSet(items).length};
       todayCatalog=items;todayProgressStamp=stamp;
     }
     dispatchEvent(new CustomEvent('hazzard-today-progress',{detail:todayProgressValue}));
@@ -1232,23 +1274,21 @@ const retired=id=>RETIRED_IDS.has(currentId(id));
   }
   function mount(options){return HazzardMCQView(options,viewDependencies);}
   const viewDependencies={
-    EXCLUDED_NOTE,FLAGS_KEY,GENERATED_FLAGS_KEY,KEY,LOG_KEY,PAPER_KEY,PLACE_KEY,SAVED_KEY,
-    SYSTEM_KEY,VIEW_KEY,answerOverview,appendLog,bad,badItems,badStatus,changeSetting,
-    chapterLabel,choicesOf,clearFailedErrorNote,crossHint,showCrossed,optionRowsHTML,crossouts,currentAnswers,currentId,defaultSettings,
-    mountQuestionControls,drillTier,emptyLog,escape,excluded,explanationHTML,explanationReviewHTML,failedNotes,
-    generated,generatedFlags,includeStandout,isAnnulledOfficial,isSaved,json,loadAliases,logAction,
-    matchesLevel,matchesYear,membership,mergeLog,mergePaperAnswers,mergeStore,migrateSaved,newSeed,
-    normalizeSource,onePerDecision,openPreview,optionOrder,persistedAnswer,plainText,practiceURL,preload,
-    preview,proseWalker,questionImageHTML,questionNotes,questionScript,rawValue,readBad,readCursors,
-    readFlags,readPaper,readPracticePlace,readSaved,savedQuestions,savedOn,readSettings,readStore,readSystem,rememberPractice,
-    removeLog,retired,revealAnswerMark,revisionButtons,revisionStatus,rich,rollbackAnswer,savedContent,
-    sessionURL,shuffle,shuffledBank,sourceLabel,sourceLinkLabel,sourceTitle,standoutHidden,stemHTML,
-    summaryPassage,testAnswerCount,testEligible,CURSORS_KEY,todaySession,resetReviewBatch,dailyReviewBatch,todayQuestions,drawTodayNew,drawTodayReviews,nextPool,drawNext,NEXT_SIZE,publishTodayProgress,topicChoicesOf,topicName,validLog,validTestLength,
-    validView,writeCursor,
+    EXCLUDED_NOTE,KEY,LOG_KEY,PAPER_KEY,PLACE_KEY,SAVED_KEY,VIEW_KEY,appendLog,bad,badItems,chapterLabel,choicesOf,
+    clearFailedErrorNote,crossHint,showCrossed,optionRowsHTML,crossouts,currentAnswers,currentId,defaultSettings,
+    mountQuestionControls,drillTier,emptyLog,escape,excluded,failedNotes,generated,includeStandout,isAnnulledOfficial,
+    json,loadAliases,logAction,matchesLevel,matchesYear,membership,mergeLog,mergePaperAnswers,mergeStore,migrateSaved,
+    newSeed,normalizeSource,onePerDecision,openPreview,optionOrder,persistedAnswer,plainText,practiceURL,preload,
+    preview,proseWalker,questionImageHTML,questionNotes,questionScript,rawValue,readPaper,readPracticePlace,readSaved,
+    savedQuestions,savedOn,readSettings,readStore,rememberPractice,retired,revealAnswerMark,revisionButtons,
+    revisionStatus,rollbackAnswer,savedContent,sessionURL,shuffle,shuffledBank,sourceLabel,sourceLinkLabel,sourceTitle,
+    standoutHidden,stemHTML,summaryPassage,testAnswerCount,testEligible,CURSORS_KEY,todaySession,resetReviewBatch,
+    todayQuestions,nextPool,NEXT_SIZE,publishTodayProgress,topicChoicesOf,topicName,validLog,validTestLength,validView,
+    writeCursor,pick,servable,explanationSection,finishExplanation,
     get activeTrack(){return activeTrack;},set activeTrack(value){activeTrack=value;},
     get initialReloadURL(){return initialReloadURL;},set initialReloadURL(value){initialReloadURL=value;}
   };
-  return {answered,shuffle,topicName,questionNotes,overdueLine,sourceLinkLabel,summaryPassage,chapterLabel,crossHint,showCrossed,optionRowsHTML,answerOverview,publishTodayProgress,CURSORS_KEY,get failedErrorNoteIds(){return [...failedNotes.keys()]},get failedErrorDrafts(){return Object.fromEntries([...failedNotes].filter(([,draft])=>draft))},clearFailedErrorNote,questionScript,track,sessionURL,setURL,openedFromList,openPreview,LOG_KEY,BAD_KEY,emptyLog,emptyBad,validLog,validBad,mergeLog,mergeBad,readBad,bad,badItems,rawValue,currentAnswers,logAction,appendLog,persistedAnswer,retired,sourceTitle,SETTINGS_KEY,PLACE_KEY,validPracticePlace,validSettings,defaultPracticeSettings,settingsFromRaw,readSettings,mergeSettings,refreshSettings,readPracticePlace,rememberPractice,practiceURL,SAVED_KEY,emptySaved,validSaved,mergeSaved,readSaved,setSaved,savedQuestions,savedOn,revisionButtons,revisionStatus,mountQuestionControls,optionOrder,linkedOptions,explanationText,explanationHTML,explanationReviewHTML,excluded,standoutHidden,standoutCount,EXCLUDED_NOTE,rich,stemHTML,questionImageHTML,membership,readStore,sourceLabel,KEY,PAPER_KEY,FLAGS_KEY,GENERATED_FLAGS_KEY,validGeneratedFlags,SYSTEM_KEY,VIEW_KEY,validView,mergeView,MIGRATION_KEY,loadAliases,migrateSaved,migrateValue,currentId,validSystem,mergeSystem,validStore,validPaper,validFlags,mergeStore,mergePaper,mergeFlags,readPaper,loadIndex,preload,mount};
+  return {answered,answeredToday,pick,servable,unanswered,shuffle,topicName,questionNotes,overdueLine,sourceLinkLabel,summaryPassage,chapterLabel,crossHint,showCrossed,optionRowsHTML,answerOverview,publishTodayProgress,CURSORS_KEY,get failedErrorNoteIds(){return [...failedNotes.keys()]},get failedErrorDrafts(){return Object.fromEntries([...failedNotes].filter(([,draft])=>draft))},clearFailedErrorNote,questionScript,sessionURL,setURL,openedFromList,openPreview,LOG_KEY,BAD_KEY,emptyLog,emptyBad,validLog,validBad,mergeLog,mergeBad,readBad,bad,badItems,rawValue,currentAnswers,logAction,appendLog,persistedAnswer,retired,sourceTitle,SETTINGS_KEY,PLACE_KEY,validPracticePlace,validSettings,defaultPracticeSettings,settingsFromRaw,readSettings,mergeSettings,refreshSettings,readPracticePlace,rememberPractice,practiceURL,SAVED_KEY,emptySaved,validSaved,mergeSaved,readSaved,setSaved,savedQuestions,savedOn,revisionButtons,revisionStatus,mountQuestionControls,optionOrder,linkedOptions,explanationText,explanationHTML,explanationReviewHTML,explanationSection,finishExplanation,excluded,standoutHidden,EXCLUDED_NOTE,rich,stemHTML,questionImageHTML,membership,readStore,sourceLabel,KEY,PAPER_KEY,FLAGS_KEY,GENERATED_FLAGS_KEY,validGeneratedFlags,SYSTEM_KEY,VIEW_KEY,validView,mergeView,MIGRATION_KEY,loadAliases,migrateSaved,migrateValue,currentId,validSystem,mergeSystem,validStore,validPaper,validFlags,mergeStore,mergePaper,mergeFlags,readPaper,loadIndex,preload,mount};
 })();
 
 /* Answer-key anchors share the reader's range renderer and toolbar. Chapter
