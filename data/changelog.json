@@ -2,6 +2,20 @@
   "schema": 1,
   "releases": [
     {
+      "version": "v696",
+      "date": "2026-12-13",
+      "changes": [
+        "Resume and Back keep your place. Today keeps its score after review. Repeat past exams, open Harrison tables and follow corrected source links."
+      ]
+    },
+    {
+      "version": "v693",
+      "date": "2026-12-13",
+      "changes": [
+        "31 questions on behavioral symptoms of dementia are now full clinical cases that turn on the book's own rules and numbers, with every choice named exactly as shown in the explanation."
+      ]
+    },
+    {
       "version": "v692",
       "date": "2026-12-13",
       "changes": [
