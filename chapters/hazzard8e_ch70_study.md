@@ -12,17 +12,7 @@ Palliative care improves **quality of life (QOL)** in serious illness by relievi
 
 ### Aging trajectories and clinical epidemiology
 
-Across older populations, **80%** have at least one chronic condition, and 50% have at least two. Among community-dwelling older adults, roughly 15% are frail and 45% are prefrail. Frailty prevalence rises steeply with age. Both geriatrics and palliative care target the sickest 5% at highest risk.
-
-```chart
-type: bar
-title: Older-adult morbidity and frailty prevalence (%)
-At least one chronic condition | 80% | p. 1078
-At least two chronic conditions | 50% | p. 1078
-Community-dwelling prefrail | 45% | p. 1078
-Community-dwelling frail (approximately) | 15% | p. 1078
-Highest-risk sickest target group | 5% | p. 1079
-```
+Most older adults live with **at least one chronic condition**, and many with two or more. A substantial share of community-dwelling older adults are frail or prefrail. Frailty prevalence rises steeply with age. In Israel, only about 11 of the 20.2 (men) or 23.0 (women) years of life expected at 65 are healthy years (Central Bureau of Statistics [CBS] press release 344/2026, data 2025). Both geriatrics and palliative care target the sickest 5% at highest risk.
 
 Unlike younger patients with one sudden illness, frail older adults face prolonged, fluctuating functional and cognitive decline. Acute exacerbations punctuate this course and drive nonlinear transitions across home, hospital, rehabilitation, and nursing facilities. Five longitudinal pillars support these trajectories:
 
@@ -50,19 +40,19 @@ An ideal continuum tracks patients across all care intensities, anchoring pallia
 
 Frailty causes gradual multidimensional vulnerability rather than clear single-organ terminal decline. This makes prognosis uncertain over a longer horizon. A high-yield upstream step is structured **polypharmacy review and deprescribing**. Retain symptom-relieving QOL drugs, taper futile preventive or burdensome agents, and document the rationale for downstream prescribers.
 
-<p class="section-sources">Sources: <a href="?chapter=70#p1077">Hazzard p. 1077–1080</a>, <a href="?chapter=70#p1086">p. 1086</a>.</p>
+<p class="section-sources">Sources: <a href="?chapter=70#p1077">Hazzard p. 1077–1080</a>, <a href="?chapter=70#p1086">p. 1086</a>; CBS press release 344/2026.</p>
 
 ## Palliative care in the acute care setting
 
 ### Inpatient teams and outcomes
 
-Inpatient palliative care expanded over the past 20 years because **up to 50%** of adult deaths occur in hospitals. Teams include physicians, nurses, social workers, and chaplains. They deliver symptom control, prognostic guidance, family support, and community linkage.
+Inpatient palliative care has advanced more than in any other setting over the past 20 years, and it matters because **up to 50%** of adult deaths occur in hospitals. Teams include physicians, nurses, social workers, and chaplains. They deliver symptom control, prognostic guidance, family support, and community linkage.
 
 Compared with usual care, inpatient consultation improves quality, satisfaction, and discharge transitions. It also lowers laboratory testing, imaging use, and hospital costs. Consultation reduces intensive care unit (ICU) admissions and shortens ICU length of stay (LOS), especially among hospitalized decedents.
 
 ### How older inpatients differ from younger patients
 
-Inpatient consultation patterns vary sharply with age. Goals clarification is never the sole need in the oldest patients. Clinicians must still screen actively for pain, dyspnea, and agitation.
+Inpatient consultation patterns vary sharply with age. Goals clarification should not crowd out symptom care in older patients, who are offered fewer pain and symptom interventions. Clinicians must still screen actively for pain and other symptoms.
 
 **Inpatient palliative care referrals by patient age group**
 
@@ -87,7 +77,7 @@ Upstream integration targets three hospital interfaces. Each setting pairs early
 
 ### Inpatient palliative care consultation triggers
 
-For inpatients with **life-threatening or life-limiting illness**, teams apply a two-stage Center to Advance Palliative Care (CAPC) screen. Difficult-to-control symptoms mean true refractoriness. An opioid prescription or delirium diagnosis alone does not prove uncontrolled distress.
+For inpatients with **life-threatening or life-limiting illness**, primary teams apply the two-stage screen in Figure 70-3. Difficult-to-control physical or psychological symptoms are a trigger on any day. The 2024 exam keyed pain needing opioids and also accepted delirium and a same-problem readmission a month earlier.
 
 **Palliative care consultation triggers by hospital day**
 
@@ -97,7 +87,12 @@ For inpatients with **life-threatening or life-limiting illness**, teams apply a
 | **Admission day 1 only** | **>1 admission** for the same reason in recent months; complex home environment or care transition; failure to thrive (functional decline, anorexia, weight loss) |
 | **Subsequent hospital days only** | ICU LOS **>7 days**; clarification of goals of care or resuscitation preference; assistance with prognostication |
 
-> **Current practice (not the book):** Original Center to Advance Palliative Care consensus criteria set a stricter cutoff. The ICU length-of-stay trigger is **7 days or more (≥7 days)**.
+**How to read the inpatient palliative care consultation triggers**
+
+- **Entry and threshold:** the screen applies only to inpatients with a life-threatening or life-limiting illness; any one box on the day it applies prompts a consultation request. (p. 1082)
+- **Which day:** the surprise question and difficult-to-control symptoms count every day; repeat same-reason admission, a complex home or transition, and failure to thrive are judged on admission; an ICU stay over 7 days, goals or resuscitation questions, and help with prognosis apply on later days. (p. 1082)
+
+> **Current practice (not the book):** The original Center to Advance Palliative Care (CAPC) consensus criteria use an inclusive cutoff: the ICU length-of-stay trigger is **7 days or more (≥7 days)** — Weissman and Meier, J Palliat Med, 2011 (unread on this PC).
 
 **Chronological age alone is never a consultation trigger.** A trigger does not imply imminent death or require stopping disease-directed therapy. It flags unmet palliative needs while the team treats reversible illness and prepares clear outpatient handovers.
 
@@ -116,9 +111,9 @@ no: Deliver primary palliative care and rescreen on subsequent days for surprise
 
 ### Community vulnerability and delivery models
 
-Many older adults with complex illness live and die in the community. Family caregivers deliver most of their direct care. Over **50%** of women aged ≥85 years live alone. Roughly 21% of community-dwelling older adults are partly or completely homebound.
+Many older adults with complex illness live and die in the community. Family caregivers deliver most of their direct care. In Israel, about **24%** of people aged 65 or older live alone, including about 32% of women (CBS press release 344/2026, data 2025). Many community-dwelling older adults are partly or completely homebound.
 
-Homebound older adults are mostly older, female, and lower income. They carry high dementia and hospitalization burdens despite poor ambulatory access. Home-dwelling adults with dementia suffer more bothersome pain, dyspnea, and mood symptoms than residential peers.
+Homebound older adults tend to be older, female, and lower income. They carry high dementia and hospitalization burdens despite poor ambulatory access. Growing evidence suggests that home-dwelling adults with dementia have more bothersome pain, dyspnea, and mood symptoms than residential peers.
 
 **Community palliative care delivery models by care setting**
 
@@ -135,7 +130,7 @@ For mobile patients, clinics build early relationships, link primary with specia
 - Affiliation and embedded versus stand-alone design
 - Consultative role and homebound continuity
 
-Outpatient clinics cut hospital days and enhance care quality. Trials show gains across six clinical domains:
+Patients seen in clinics alongside usual care have fewer hospital and skilled nursing facility days. Studies associate clinic care with gains across six clinical domains:
 
 - Symptom control and performance status
 - Patient satisfaction and caregiver outcomes
@@ -152,17 +147,17 @@ Access to outpatient clinics remains limited. Four operational barriers restrict
 - Palliative staffing shortages
 - Reliance on clinician referrals
 
-> **Current practice (not the book):** 2024 ASCO guidelines extend early referral to hematologic cancers, phase I trials, and caregivers. Noncancer trials show fewer emergency visits (20% vs 24%) and hospitalizations (38% vs 42%).
+> **Current practice (not the book):** 2024 American Society of Clinical Oncology (ASCO) guidelines extend early referral to hematologic cancers, phase I trials, and caregivers. Noncancer trials show fewer emergency visits (20% vs 24%) and hospitalizations (38% vs 42%) — Sanders et al., ASCO guideline, 2024; Quinn et al., JAMA, 2020 (both unread on this PC).
 
-<p class="section-sources">Sources: <a href="?chapter=70#p1082">Hazzard p. 1082–1084</a>; Kluger et al. <em>JAMA Neurol</em> 2020.</p>
+<p class="section-sources">Sources: <a href="?chapter=70#p1082">Hazzard p. 1082–1084</a>; Kluger et al. <em>JAMA Neurol</em> 2020; CBS press release 344/2026.</p>
 
 ## Home-based palliative care
 
 ### Target population and ideal model
 
-Many homebound older adults with serious illness have intensive symptom and ACP needs without meeting hospice criteria. Completely homebound older adults carry an approximately **40% 2-year mortality** (40.3% vs 21.3% semihomebound and 5.8% nonhomebound). This rate marks severe population vulnerability rather than an individual survival prediction.
+Many homebound older adults with serious illness have intensive symptom and ACP needs without meeting hospice criteria. Completely homebound older adults carry an approximately **40% 2-year mortality**. This rate marks severe population vulnerability rather than an individual survival prediction.
 
-The ideal model mirrors hospice using a **six-discipline interdisciplinary team (IDT)**: physician, nurse, social worker, chaplain, aide, and pharmacist. Pairing this care with longitudinal home-based geriatric care helps prevent recurrent exacerbations in frailty and dementia. Core home-based services span seven domains:
+The ideal model mirrors hospice using a **six-discipline interdisciplinary team (IDT)**: physician, nurse, social worker, chaplain, aide, and pharmacist. Integrating it with longitudinal home-based primary or geriatric care especially helps families facing long, unpredictable trajectories with frequent exacerbations, as in frailty and dementia. Core home-based services span seven domains:
 
 - Symptom control and medication simplification
 - Goals-of-care support and hospice transition
@@ -175,8 +170,8 @@ Community-dwelling older adult with serious illness, multimorbidity, or advancin
 Able to attend ambulatory clinic with preserved function or adequate assistance (p. 1083)?
 yes: Enroll in outpatient palliative care clinic alongside primary and specialty care (p. 1083)
 no: Link via bridge program to home-based interdisciplinary palliative care with 24/7 crisis access, or facility palliative consult in LTC (p. 1083, p. 1084, p. 1085)
-Life expectancy ≤6 months with goals aligned with hospice care (p. 1085)?
-yes: Refer early to hospice to avoid late enrollment and short stays (p. 1085)
+Advanced incurable illness with goals aligned with hospice care (p. 1085)?
+yes: Refer early to hospice (in Israel, the health fund's home hospice under Ministry of Health circular 30/2009) to avoid late enrollment and short stays (p. 1085)
 no: Continue concurrent geriatric and palliative care with reassessment across transitions (p. 1080, p. 1084)
 ```
 
@@ -197,16 +192,16 @@ Widespread adoption still faces four systemic obstacles. Funding and workforce g
 
 ### Long-term care (LTC) facilities: epidemiology, outcomes, and barriers
 
-Roughly **25%** of deaths in adults older than 65 occur in nursing homes. That share is projected to reach 40% by 2030 as the frail population triples or quadruples over 30 years. Residents often suffer uncontrolled symptoms, depression, existential suffering, and adjustment distress. Even so, hospice is frequently the only specialty palliative service available.
+In Israel, about **4%** of people aged 65 or older (about 54,000) live in institutions, two-thirds of them in nursing homes and sheltered housing (CBS press release 344/2026, data 2025). Israel's 65+ population is projected to grow from about 1.32 million to about 2.12 million by 2045 (same source). Residents often suffer uncontrolled symptoms, depression, existential suffering, and adjustment distress. Even so, hospice is frequently the only specialty palliative service available.
 
-Palliative consultation in LTC reduces end-of-life hospitalizations. Upstream consults cut overall hospitalizations and reduce burdensome late transitions by **almost 50%**. Examples include ED visits within 30 days of death or hospice admission within 3 days of death.
+Residents who receive palliative consultation have fewer end-of-life hospitalizations. Those consulted further upstream have fewer overall hospitalizations and **almost 50%** fewer burdensome late transitions. Examples include ED visits within 30 days of death or hospice admission within 3 days of death.
 
 Several systemic barriers impede palliative delivery in nursing homes. Four factors commonly block timely comfort-focused care:
 
 - Noncancer prognostic uncertainty
 - Unclarified preferences for acute hospital transfers
 - High facility staff turnover
-- Incentives favoring intravenous hydration or feeding tubes over comfort care
+- A restorative focus favoring intravenous hydration or feeding tubes over comfort care
 
 ### Nursing-home guidelines and delivery models
 
@@ -218,11 +213,9 @@ Several systemic barriers impede palliative delivery in nursing homes. Four fact
 
 ### Hospice philosophy and the late-referral problem
 
-Hospice delivers holistic physical, emotional, spiritual, and planning care for life-limiting illness. Traditional eligibility requires a **≤6-month** prognosis and home delivery. Because bedside staffing varies across providers, clarify daily responsibilities expected from family caregivers.
+Hospice delivers holistic physical, emotional, spiritual, and planning care for life-limiting illness. In Israel, the health funds must provide it within the health basket, including a dedicated home palliative service available **24 hours a day**, for advanced incurable cancer and noncancer illness (Ministry of Health circular 30/2009). Services vary; larger hospice organizations can offer 24-hour physician staffing, ethics committees, and standardized symptom assessment.
 
-Treating palliative care and hospice as identical blocks upstream palliation and delays referral until death nears. Hazzard reports a **median hospice stay of 18 days**. Over half enroll for ≤30 days, and 28% die within the first 7 days. Shifting eligibility from rigid survival cutoffs toward patient vulnerability, alongside disease-modifying care, enables longer holistic support.
-
-> **Current practice (not the book):** Meta-analysis shows no overall survival gain (hazard ratio 0.90). Cardiovascular disease (29%) now exceeds cancer (25%) and neurocognitive disease (24%). Median stay is 17 days, with 5.3-fold clinician survival overestimation.
+Treating palliative care and hospice as identical blocks upstream palliation and delays referral until death nears. As a result, **hospice stays are often short**. Many patients enroll only in their last weeks, and a sizeable share die within the first week. Basing access on vulnerability rather than rigid survival cutoffs, alongside disease-modifying care, may allow longer holistic support.
 
 ### Israeli Dying Patient Law (2005)
 
@@ -235,10 +228,10 @@ In Israel, end-of-life decisions follow the **Dying Patient Law (2005)**. The la
 | **Dying patient** | Incurable illness with life expectancy **≤6 months** despite medical treatment |
 | **Final-stage patient** | Multiorgan failure with life expectancy **≤2 weeks** |
 | **Palliative symptom relief (section 23)** | Mandated to relieve pain and suffering even if it carries reasonable risk to the patient's life |
-| **Prohibited vs permitted actions** | Prohibits active euthanasia, assisted suicide, and stopping continuous treatment (such as mechanical ventilation); permits withholding new treatment and non-renewal of cyclic treatment |
+| **Prohibited vs permitted actions** | Prohibits active euthanasia, assisted suicide, and stopping continuous treatment (such as mechanical ventilation); permits, in line with the patient's wishes, withholding treatment and not renewing cyclic treatment or continuous treatment that stopped unintentionally |
 | **Advance directives and proxy** | Valid for **5 years** and renewable |
 
-<p class="section-sources">Sources: <a href="?chapter=70#p1084">Hazzard p. 1084–1086</a>; Miller et al. 2016.</p>
+<p class="section-sources">Sources: <a href="?chapter=70#p1084">Hazzard p. 1084–1086</a>; Miller et al. 2016; CBS press release 344/2026; Ministry of Health circular 30/2009; Dying Patient Act 2005 (sections 8, 19–23, 34, 39).</p>
 
 ## Book quirks
 
@@ -248,18 +241,12 @@ In Israel, end-of-life decisions follow the **Dying Patient Law (2005)**. The la
 
 | Number | What it means | Asked? |
 | :--- | :--- | :--- |
-| Day 1 | Inpatient admission day for initial palliative screening triggers | 2024 |
-| 12 months | Surprise question prognosis horizon ("No" triggers consult) | 2024 |
-| >1 | Same-reason admissions in recent months (Day-1 trigger) | 2024 |
-| >7 days (≥7 days) | ICU length of stay triggering subsequent-day consult | — |
-| ≤6 months | Hospice prognosis eligibility (and Dying Patient Law cutoff) | — |
-| ≤2 weeks | Final-stage prognosis cutoff (Israeli Dying Patient Law) | — |
-| 5 years | Advance directives validity period (Israeli Dying Patient Law) | — |
-| 6 disciplines, 24/7 | Ideal home-based palliative team and round-the-clock access | — |
-| 18 days | Median hospice stay (>50% enrolled ≤30d; 28% die ≤7d) | — |
+| Day 1 | Inpatient admission day for the first palliative screening triggers | 2024 |
+| 12 months | Surprise question horizon ("No" triggers a consult) | 2024 |
+| >1 | Same-reason admissions in recent months (day-1 trigger) | 2024 |
+| >7 days | Intensive care unit (ICU) stay triggering a later-day consult (Center to Advance Palliative Care criteria: ≥7 days) | — |
 | ~40% | Two-year mortality in completely homebound older adults | — |
 | ~5% | Sickest older adults targeted by palliative and geriatric care | — |
-| ≥80 years | More likely referred for dementia and less often included in goals talks (impaired capacity) | — |
 
 <p class="section-sources">Sources: <a href="?chapter=70#p1077">Hazzard pp. 1077–1086</a></p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;q=mcq-a4591cf08e389264496b6571">Asked 1x · 2024</a></p>
@@ -268,7 +255,7 @@ In Israel, end-of-life decisions follow the **Dying Patient Law (2005)**. The la
 
 **חוק החולה הנוטה למות, תשס"ו-2005.** החוק הישראלי מגדיר **חולה הנוטה למות** (סעיף 8(א)) כמטופל הסובל מבעיה רפואית חשוכת מרפא שתוחלת חייו, אף אם יינתן לו טיפול רפואי, **אינה עולה על שישה חודשים**, ו**חולה בשלב סופי** (סעיף 8(ב)) כמי שכשלו בו כמה מערכות חיוניות ותוחלת חייו אינה עולה על **שבועיים**. סעיף 23 קובע חובה מפורשת על הרופא האחראי לפעול להקלה מרבית על כאבו וסבלו של חולה הנוטה למות באמצעים תרופתיים (לרבות משככי כאבים), פסיכולוגיים, סיעודיים וסביבתיים — **אף אם הדבר כרוך בסיכון סביר לחייו** — וכן לדאוג לרווחת בני משפחתו. החוק אוסר המתה במעשה (סעיף 19), סיוע להתאבדות (סעיף 20), והפסקת טיפול רפואי רציף (סעיף 21), אך מתיר הימנעות מחידוש טיפול מחזורי או טיפול רציף שנפסק שלא במכוון בהתאם לרצון החולה. פרק ה' (סעיפים 30–44) מאפשר לכל בגיר כשיר להפקיד **הנחיות רפואיות מקדימות** ו/או למנות **מיופה כוח** (בכתב בפני שני עדים לאחר קבלת מידע רפואי), בתוקף של **5 שנים** (ניתנים להארכה לתקופות נוספות של עד 5 שנים) וניתנים לרישום במאגר המידע של משרד הבריאות. לפירוט מלא ראו [חוק החולה הנוטה למות (2005)](?chapter=laws&lawCard=ima-2026-04#law-card-ima-2026-04).
 
-**חוזר מנכ"ל משרד הבריאות 30/2009 ("הפעלת שירות פליאטיבי (הוספיס) בקהילה, בבית חולים כללי ובמוסד סיעודי", 12.7.2009).** החוזר מאמץ רשמית את הגדרת ארגון הבריאות העולמי (WHO) לטיפול פליאטיבי — גישה שניתנת ליישום מוקדם לצד טיפולים מאריכי חיים, ואינה מכוונת להחיש או לדחות מוות. השירות הפליאטיבי מעוגן ב**סל השירותים** (התוספת השנייה לחוק ביטוח בריאות ממלכתי) באחריות **קופות החולים**, המחויבות להפעיל **מערך פליאטיבי ייעודי לבית המטופל הזמין 24 שעות ביממה** (הוספיס בית) ושירותי ייעוץ פליאטיבי בכל מחוז. בבתי חולים כלליים וגריאטריים נדרשים שירות אשפוזי, שירות אמבולטורי (אשפוז יום ומרפאות חוץ) וייעוץ פליאטיבי, עם **צוות ייעודי רב-מקצועי** הכולל לפחות **רופא, אחות, פסיכולוג ועובדת סוציאלית**. גם **מוסדות סיעודיים ושיקומיים** מחויבים להערכת כאב, מענה פיזי ופסיכולוגי, אספקת משככי כאבים כולל אופיואידים ושימוש בשירותי ייעוץ, ובמחלקות לסיעוד מורכב נדרשת הכשרת הצוות בטיפול פליאטיבי. אוכלוסיית היעד (סעיף 6) אינה מוגבלת לחולי סרטן (בכל שלב עם מצוקה גופנית או נפשית ניכרת), אלא כוללת גם אי-ספיקת לב, ריאות, כבד או כליות סופנית, שבץ מוחי קשה, מחלת עצבים ניוונית מתקדמת (לרבות דמנציה מתקדמת), וחולים מחוסרי הכרה.
+**חוזר מנכ"ל משרד הבריאות 30/2009 ("הפעלת שירות פליאטיבי (הוספיס) בקהילה, בבית חולים כללי ובמוסד סיעודי", 12.7.2009).** החוזר מאמץ רשמית את הגדרת ארגון הבריאות העולמי (WHO) לטיפול פליאטיבי — גישה שניתנת ליישום מוקדם לצד טיפולים מאריכי חיים, ואינה מכוונת להחיש או לדחות מוות. השירות הפליאטיבי מעוגן ב**סל השירותים** (התוספת השנייה לחוק ביטוח בריאות ממלכתי) באחריות **קופות החולים**, המחויבות להפעיל **מערך פליאטיבי ייעודי לבית המטופל הזמין 24 שעות ביממה** (הוספיס בית) ושירותי ייעוץ פליאטיבי בכל מחוז. בבתי חולים כלליים וגריאטריים נדרשים שירות אשפוזי, שירות אמבולטורי (אשפוז יום ומרפאות חוץ) וייעוץ פליאטיבי, עם **צוות ייעודי רב-מקצועי** הכולל לפחות **רופא, אחות, פסיכולוג ועובדת סוציאלית**. גם **מוסדות סיעודיים ושיקומיים** מחויבים להערכת כאב, מענה פיזי ופסיכולוגי, אספקת משככי כאבים כולל אופיואידים ושימוש בשירותי ייעוץ, ובמחלקות לסיעוד מורכב נדרשת הכשרת הצוות בטיפול פליאטיבי. אוכלוסיית היעד (סעיף 6) אינה מוגבלת לחולי סרטן (בכל שלב עם מצוקה גופנית או נפשית ניכרת), אלא כוללת גם אי-ספיקת לב, ריאות, כבד או כליות סופנית, שבץ מוחי קשה, מחלת עצבים ניוונית מתקדמת, וחולים מחוסרי הכרה.
 
 ## Test yourself
 

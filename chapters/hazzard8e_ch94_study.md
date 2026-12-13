@@ -2,7 +2,7 @@
 
 # Aging of the Hematopoietic System and Anemia
 
-Aging remodels hematopoietic stem cells (HSCs) and their bone marrow microenvironment, blunting stress-induced blood production, promoting clonal hematopoiesis, and driving immunosenescence. Because normal aging alone does not lower baseline hemoglobin, anemia in an older adult always warrants a structured evaluation for treatable nutritional, inflammatory, renal, and marrow causes before individualized therapy.
+Aging remodels hematopoietic stem cells (HSCs) and their bone marrow microenvironment, blunting stress-induced blood production, promoting clonal hematopoiesis, and driving immunosenescence. Because normal aging alone does not lower baseline hemoglobin, anemia in an older adult warrants a structured evaluation for treatable nutritional, inflammatory, renal, and marrow causes before individualized therapy.
 
 ## Hallmarks of the aged hematopoietic system
 
@@ -20,11 +20,11 @@ Adult hematopoiesis occurs in the bone marrow, where rare, largely quiescent hem
 
 Older human transplant donors do not increase delayed engraftment or prolonged cytopenia. However, competitive transplantation assays show reduced repopulating capacity in aged HSCs. Genetic labeling shows that HSCs undergo only **4 lifetime self-renewal divisions** before entering dormancy. They lose regenerative potential upon a 5th division.
 
-Downstream progenitors sustain baseline blood counts. Clinically significant cytopenia from aged HSC dysfunction therefore appears mainly under bone marrow stress. Most older adults with chronic anemia have an identifiable underlying cause. Only a minority of unexplained anemia stems from HSC decline alone.
+Downstream progenitors sustain baseline blood counts. Clinically significant cytopenia from aged HSC dysfunction therefore probably appears only under bone marrow stress. Most older adults with chronic anemia have an identifiable underlying cause. Only a minority of unexplained anemia is likely to stem from HSC decline alone.
 
 ### Clonal hematopoiesis of indeterminate potential
 
-Somatic mutations accumulate in long-lived HSCs. Rare leukemia-driver mutations confer a selective growth advantage. Considered a "first hit" for malignancy, **clonal hematopoiesis of indeterminate potential (CHIP)** increases myeloid malignancy risk 10-fold. CHIP also associates with four systemic outcomes:
+Somatic mutations accumulate in long-lived HSCs. Rare leukemia-driver mutations confer a selective growth advantage. Considered a "first hit" for malignancy, **clonal hematopoiesis of indeterminate potential (CHIP)** carries a 10-fold higher relative risk of myeloid malignancy. CHIP also associates with four systemic outcomes:
 
 - Cardiovascular disease (CVD)
 - Chronic obstructive pulmonary disease (COPD)
@@ -40,7 +40,7 @@ title: Clonal hematopoiesis (CHIP) prevalence across older decades (%)
 90s | 20% | p. 1475
 ```
 
-> **Current practice (not the book):** WHO 2022 defines CHIP by myeloid driver mutations without cytopenia. Variant allele fraction (VAF) must be ≥2%, or ≥4% for X-linked genes in males. Clonal cytopenia of undetermined significance (CCUS) applies when unexplained cytopenia coexists.
+> **Current practice (not the book):** The World Health Organization (WHO) 2022 classification defines CHIP by myeloid driver mutations without cytopenia. Variant allele fraction (VAF) must be ≥2%, or ≥4% for X-linked genes in males. Clonal cytopenia of undetermined significance (CCUS) applies when unexplained cytopenia coexists — WHO myeloid classification, 5th edition (Khoury et al.), 2022.
 
 ### Myeloid skewing and immunosenescence
 
@@ -68,9 +68,9 @@ Aged HSCs undergo progressive cell-intrinsic deterioration. Five key intracellul
 
 ### DNA damage and epigenetic drift
 
-Cells rely on the DNA damage response (DDR) for repair, cell-cycle arrest, senescence, and apoptosis. Although DDR-deficient mice age prematurely, aged HSCs repair DNA as effectively as young HSCs. Induced pluripotent stem cell (iPSC) reprogramming rejuvenates aged HSCs. **Most functional decline is epigenetic** rather than permanent DNA damage.
+Cells rely on the DNA damage response (DDR) for repair, cell-cycle arrest, senescence, and apoptosis. Although DDR-deficient mice age prematurely, aged HSCs repair DNA as effectively as young HSCs. Induced pluripotent stem cell (iPSC) reprogramming rejuvenates aged HSCs. **Most functional decline is likely epigenetic** rather than permanent DNA damage.
 
-Aged HSCs upregulate platelet and myeloid genes while repressing lymphopoietic genes. DNA methyltransferases (DNMTs) methylate cytosine at cytosine–phosphate–guanine (CpG) sites to 5-methylcytosine (5mC). Unlike cytosine deamination to uracil, 5mC deamination yields thymine and escapes repair. This creates **C-to-T transitions**, the commonest single-nucleotide mutation in aging HSCs.
+Aged HSCs upregulate platelet and myeloid genes while repressing lymphopoietic genes. DNA methyltransferases (DNMTs) methylate cytosine at cytosine–phosphate–guanine (CpG) sites to 5-methylcytosine (5mC). Unlike cytosine deamination to uracil, 5mC deamination yields thymine, which can escape repair. This creates **C-to-T transitions**, the commonest single-nucleotide mutation in aging HSCs.
 
 Unlike global hypomethylation in most tissues, aged HSCs show local hyper- and hypomethylation. CpG methylation clocks track chronological age and predict mortality. They also detect accelerated aging in Down syndrome and chronic human immunodeficiency virus (HIV) infection.
 
@@ -87,7 +87,7 @@ Key signaling shifts in aged HSCs are reversible experimentally. However, Hazzar
 | Pathway or factor | Age-related change | Functional consequence or experimental reversal |
 | --- | --- | --- |
 | Wnt5a and Cdc42 | Shifts to noncanonical Wnt signaling | Loss of cell polarity; reversed by Cdc42 inhibitor CASIN |
-| AF1q (from AML t(1;11)(q21;q23)) | Bimodal rise in early and aged HSCs | Activates Notch and phosphatidylinositide 3-kinase (PI3K)/Akt at threonine 308 (Thr308) via platelet-derived growth factor receptor (PDGFR) and platelet-derived growth factor (PDGF)-BB |
+| AF1q (from AML t(1;11)(q21;q23)) | Bimodal rise in early and aged HSCs | Activates Notch and phosphatidylinositide 3-kinase (PI3K)/Akt (protein kinase B) at threonine 308 (Thr308) via platelet-derived growth factor receptor (PDGFR) and platelet-derived growth factor (PDGF)-BB |
 | SPEC1 | Shares bidirectional promoter with AF1q | Binds Cdc42 and inhibits c-Jun N-terminal kinase (JNK) |
 
 <p class="section-sources">Sources: <a href="?chapter=94#p1473">Hazzard p. 1473</a>, <a href="?chapter=94#p1476">1476</a>–<a href="?chapter=94#p1478">1478</a>.</p>
@@ -104,9 +104,9 @@ Niche **mesenchymal stromal cells (MSCs)** secrete quiescence factors. They diff
 
 ### Sympathetic remodeling and inflammaging
 
-Sympathetic tone rises universally with age. Marrow noradrenaline drives myeloid skewing via β-adrenergic receptors. **Inflammaging** is a chronic, low-grade inflammatory state triggered by noxious stimuli or chronic infections.
+Sympathetic tone rises universally with age. Marrow noradrenaline can drive myeloid skewing via β-adrenergic receptors. **Inflammaging** is a chronic, low-grade inflammatory state triggered by noxious stimuli or chronic infections.
 
-Chronic viral infections also accelerate marrow dysfunction, CVD, and neurodegeneration. Key viral drivers include:
+Inflammaging may contribute to marrow dysfunction, CVD, and neurodegeneration, and chronic viral infections can trigger it. Key viral drivers include:
 
 - Cytomegalovirus (CMV)
 - Epstein–Barr virus (EBV)
@@ -137,9 +137,9 @@ Aging reshapes every intrinsic and niche feature. The table below contrasts youn
 
 ### Burden and hemoglobin stability with normal aging
 
-The WHO defines anemia as hemoglobin <13 g/dL (<130 g/L) in men and <12 g/dL (<120 g/L) in nonpregnant women. These adult cutoffs were retained in 2024 with smoking and altitude adjustments. In community-dwelling adults, anemia affects over 10% at age ≥65 years and over 20% at age ≥85 years. Prevalence reaches 40%–50% in hospitalized or institutionalized cohorts.
+The WHO defines anemia as hemoglobin <13 g/dL (<130 g/L) in men and <12 g/dL (<120 g/L) in nonpregnant women. The WHO's 2024 guideline retained these adult cutoffs, with adjustments for smoking and altitude. In community-dwelling adults, anemia affects over 10% at age ≥65 years and over 20% at age ≥85 years.
 
-Even mild anemia worsens late-life outcomes. It increases the risk of multiple complications:
+Even mild anemia is associated with worse late-life outcomes. It is linked to a higher risk of multiple complications:
 
 - Mortality and hospitalization
 - Falls and impaired physical performance
@@ -150,13 +150,13 @@ Even mild anemia worsens late-life outcomes. It increases the risk of multiple c
 
 ### Acute postoperative blood loss
 
-<span id="ch94s-postoperative"></span>Acute bleeding stresses limited aged marrow reserve. Acute hemorrhage unfolds in three phases:
+<span id="ch94s-postoperative"></span>Acute bleeding stresses limited aged marrow reserve. Acute hemorrhage unfolds in three phases (Harrison 22e):
 
 - Initial hypovolemia with stable hemoglobin
 - Hemodilution from extravascular fluid shifts and intravenous (IV) fluids
 - Marrow recovery with reticulocytosis
 
-Iron deficiency develops only when bleeding is protracted. After hip-fracture surgery, mean hemoglobin falls by **2.8 ± 1.6 g/dL**. At the nadir, 93.0% of patients become anemic.
+Iron deficiency develops only when bleeding is protracted. In one hip-fracture cohort (Halm et al., 2004), mean hemoglobin fell by **2.8 ± 1.6 g/dL** after surgery. At the postoperative nadir, 93.0% were anemic (hemoglobin <12 g/dL).
 
 Isolated normocytic anemia right after hip fixation points to postoperative blood loss. For example, hemoglobin may be 8.5 g/dL with a mean corpuscular volume (MCV) of 88 fL. Normal ferritin, iron, vitamin B12, folate, leukocytes, and platelets support this diagnosis. A continuing hemoglobin drop warrants evaluating ongoing hemorrhage.
 
@@ -173,7 +173,7 @@ Cause distributions vary across cohorts. Roughly one-third to nearly half of lat
 | Anemia of chronic inflammation (ACI) | 6%–20% | IL-6–driven hepcidin; high or normal ferritin |
 | Myelodysplastic syndrome (MDS) | 9%–16% | Progressive macrocytic anemia, dysplastic neutrophils, cytopenias |
 | Folate or vitamin B12 deficiency | 0%–14% | Borderline B12 needs methylmalonic acid (MMA) and homocysteine |
-| Chronic kidney disease (CKD) | 4%–8% | Relative EPO deficiency; nearly universal when estimated glomerular filtration rate (eGFR) <30 mL/min/1.73 m² |
+| Chronic kidney disease (CKD) | 4%–8% | Relative EPO deficiency; almost always present when estimated glomerular filtration rate (eGFR) <30 mL/min/1.73 m² (Harrison 22e) |
 | Malignant hematologic disorder | 0%–2% | Requires bone marrow biopsy |
 
 <span id="ch94s-iron-restriction"></span>**Anemia of inflammation.** Proinflammatory IL-6 induces hepatic hepcidin, which degrades ferroportin and traps iron in macrophages and enterocytes. Concurrently, tumor necrosis factor-α (TNF-α) and interferon-γ (IFN-γ) suppress EPO synthesis and marrow responsiveness.
@@ -203,43 +203,43 @@ Hazzard structures anemia evaluation into two laboratory tiers. Bone marrow samp
 | Tier | Required tests | Clinical role |
 | --- | --- | --- |
 | Tier 1 (initial) | Complete blood count (CBC) with differential, reticulocytes, ferritin, iron studies, creatinine, vitamin B12, red blood cell (RBC) folate, thyroid and liver tests | Rules out iron/nutritional deficiency, CKD, thyroid, and liver disease |
-| Tier 2 (further) | EPO level, copper, zinc, CRP, lactate dehydrogenase (LDH), haptoglobin, Coombs test if hemolysis suspected, serum protein electrophoresis | Targets rarer causes when Tier 1 is nonrevealing |
+| Tier 2 (further) | EPO level, copper, zinc, CRP, lactate dehydrogenase (LDH), haptoglobin, serum protein electrophoresis | Targets rarer causes when Tier 1 is nonrevealing |
 | Bone marrow aspiration and biopsy | Morphology, cytogenetics, molecular testing | Mandatory whenever MDS or leukemia is suspected |
 
 Reticulocytes measure marrow output, whereas MCV reflects average cell size. MCV often stays normal in early iron deficiency, acute bleeding, inflammation, or CKD.
 
-**Never omit nutritional testing simply because CKD is present.** Check MMA and homocysteine when vitamin B12 levels (normal 160–1000 pg/mL) are borderline. Note that MMA is also elevated in renal failure.
+**CKD does not exempt a patient from Tier 1 nutritional testing.** Check MMA and homocysteine when vitamin B12 levels are borderline. Note that MMA is also elevated in renal failure.
 
 **Algorithm — tiered diagnostic workup of anemia in older adults (p. 1480)**
 
 ```flow
-Confirm anemia (Hb <13 g/dL men, <12 g/dL women); do not attribute to normal aging alone (p. 1479) -> Tier 1 labs: CBC with differential, reticulocytes, ferritin, iron studies, creatinine, B12, RBC folate, thyroid and liver tests (p. 1480)
+Confirm anemia (hemoglobin <13 g/dL men, <12 g/dL women); do not attribute to normal aging alone (p. 1479) -> Tier 1 labs: CBC with differential, reticulocytes, ferritin, iron studies, creatinine, B12, RBC folate, thyroid and liver tests (p. 1480)
 Underlying cause identified on Tier 1 testing (p. 1480)?
 yes: Treat iron, nutritional, renal, inflammatory, thyroid, or liver cause (p. 1480)
 no: Tier 2 labs: EPO, copper, zinc, CRP, LDH, haptoglobin, serum electrophoresis; mandatory bone marrow biopsy if MDS or leukemia suspected (p. 1480)
 ```
 
-> **Current practice (not the book):** Diagnose iron deficiency at ferritin <45 ng/mL, or <100 ng/mL (TSAT <20%) in inflammation. Perform bidirectional gastrointestinal endoscopy for new IDA in older adults. Use oral vitamin B12 (1000–2000 µg/day) even in pernicious anemia.
+> **Current practice (not the book):** Diagnose iron deficiency at ferritin <30 ng/mL, or at ferritin <100 ng/mL with TSAT <20% in inflammation or chronic disease. Investigate further, including endoscopy, when anemia fails to respond to iron or falls quickly — Israeli Medical Association (IMA) iron-deficiency guideline, 2025.
 
 ### Management
 
 **Age-adjusted, quality-of-life-centered care** tailors every regimen to comorbidities, side effects, and practical treatment burden. For a frail older adult, even a weekly clinic visit for an injection can markedly impair quality of life.
 
-Oral iron (30–80 mg/day elemental iron) suffices for most patients with IDA. Oral doses raise hepcidin for up to 24 hours and reduce next-day absorption. Give **iron salts every other day**, whereas sucrosomial iron is taken once daily.
+Oral iron suffices for most patients with IDA; the IMA doses 30–80 mg/day of elemental iron. Oral doses raise hepcidin for up to 24 hours and reduce next-day absorption. Hazzard generally prefers every-other-day dosing; per the IMA, give **iron salts every other day**, whereas sucrosomial iron is taken once daily.
 
-IV iron is effective when oral iron causes intolerance or fails. First check adherence, malabsorption, and ongoing blood loss. Hazzard lists iron sucrose, ferric gluconate, and ferric carboxymaltose, though repeated high-dose ferric carboxymaltose can cause hypophosphatemia. The Israeli Medical Association (IMA) advises avoiding IV iron during active infection.
+IV iron is effective when oral iron causes intolerance or fails. First check adherence, malabsorption, and ongoing blood loss. Hazzard lists iron sucrose, ferric gluconate, and ferric carboxymaltose as generally well tolerated, though the IMA warns that ferric carboxymaltose can cause hypophosphatemia. The IMA advises avoiding IV iron during active infection.
 
 ### Erythropoiesis-stimulating agents and renal anemia
 
 **Erythropoiesis-stimulating agents (ESAs)** are widely used in end-stage renal disease (ESRD)-related anemia and MDS with moderate-to-severe anemia. Evidence in other anemias, including UAE, remains limited.
 
-<span id="ch94s-stable-renal"></span>**Renal EPO-deficiency anemia** becomes nearly universal once eGFR falls below 30 mL/min/1.73 m². Consider a 92-year-old woman hospitalized with pneumonia, native aortic stenosis, and creatinine 1.9 mg/dL. Her LDH (275 U/L), vitamin B12, and folate are normal, with ferritin 648 ng/mL and low iron.
+<span id="ch94s-stable-renal"></span>**Renal EPO-deficiency anemia** is almost always present once eGFR falls below 30 mL/min/1.73 m² (Harrison 22e). Consider a 92-year-old woman hospitalized with pneumonia, native aortic stenosis, and creatinine 1.9 mg/dL. Her LDH (275 U/L), vitamin B12, and folate are normal, with ferritin 648 ng/mL and low iron.
 
 These findings indicate renal anemia rather than prosthetic-valve hemolysis. Clinically, confirm chronic kidney impairment and resolve acute infection before starting an ESA.
 
-Conversely, monitor an asymptomatic older man with stable CKD. With creatinine 2.1 mg/dL, hemoglobin 11.1 g/dL, and ferritin 354 ng/mL, neither ESA nor IV iron is indicated. Hemoglobin exceeds the initiation range and ferritin is replete. In nondialysis CKD, start iron at ferritin <100 ng/mL with TSAT <40%, or 100 to <300 ng/mL with TSAT <25%.
+Conversely, monitor an asymptomatic older man with stable CKD. With creatinine 2.1 mg/dL, hemoglobin 11.1 g/dL, and ferritin 354 ng/mL, neither ESA nor IV iron is indicated. Hemoglobin exceeds the initiation range and ferritin is replete. Kidney Disease: Improving Global Outcomes (KDIGO) 2026 suggests starting iron in nondialysis CKD at ferritin <100 ng/mL with TSAT <40%, or 100 to <300 ng/mL with TSAT <25%.
 
-> **Current practice (not the book):** Correct iron before starting an ESA in CKD. Initiate ESAs at hemoglobin 8.5–10.0 g/dL and target <11.5 g/dL. First-line luspatercept outperforms epoetin alfa in lower-risk MDS (59% vs 31% response).
+> **Current practice (not the book):** Correct iron before starting an ESA in CKD. For most people, initiate ESAs at hemoglobin 8.5–10.0 g/dL and target <11.5 g/dL. In ESA-naive, transfusion-dependent lower-risk MDS, luspatercept outperformed epoetin alfa (59% vs 31% response) — KDIGO, 2026; COMMANDS trial (Platzbecker et al.), 2023.
 
 ### Red-cell transfusion
 
@@ -254,9 +254,9 @@ AABB transfusion cutoff with end-organ ischemia | 8 | p. 1480
 AABB transfusion cutoff in general population | 7 | p. 1480
 ```
 
-> **Current practice (not the book):** AABB 2023 recommends <7 g/dL generally. Cutoffs are <7.5 g/dL for cardiac surgery and <8 g/dL for orthopedic surgery or CVD. AABB 2025 conditionally suggests <10 g/dL in acute myocardial infarction (AMI).
+> **Current practice (not the book):** AABB 2023 recommends <7 g/dL generally. Clinicians may choose <7.5 g/dL for cardiac surgery and <8 g/dL for orthopedic surgery or preexisting CVD. AABB 2025 conditionally suggests <10 g/dL in acute myocardial infarction (AMI) — Carson et al., JAMA, 2023; Pagano et al., Ann Intern Med, 2025.
 
-<p class="section-sources">Sources: <a href="?chapter=94#p1474">Hazzard p. 1474</a>, <a href="?chapter=94#p1479">1479</a>–<a href="?chapter=94#p1480">1480</a></p>
+<p class="section-sources">Sources: <a href="?chapter=94#p1474">Hazzard p. 1474</a>, <a href="?chapter=94#p1479">1479</a>–<a href="?chapter=94#p1480">1480</a>; Harrison 22e pp. 450, 807; Halm et al. 2004; KDIGO 2026; IMA 2025</p>
 
 ## Book quirks
 
@@ -268,15 +268,22 @@ AABB transfusion cutoff in general population | 7 | p. 1480
 
 | Number | What it means | Asked? |
 | --- | --- | --- |
-| eGFR <30 mL/min/1.73 m² | Renal EPO deficiency anemia almost always present below this threshold | 2024 |
-| Ferritin <100 ng/mL; TSAT <40% | Iron threshold in nondialysis CKD after excluding B12 and folate | 2022 |
-| Hb <13 g/dL (men); <12 g/dL (women) | WHO anemia cutoff; normal aging alone does not lower hemoglobin | — |
-| Ferritin <45 ng/mL | Iron deficiency (<100 ng/mL or TSAT <20% in inflammation); bidirectional endoscopy | — |
-| 30–80 mg/day | Elemental oral iron; alternate days (hepcidin rises up to 24 h) | — |
-| Hb <7 g/dL; <8 g/dL | Red-cell transfusion threshold: general vs ischemia; avoid asymptomatic hemolysis | — |
-| 34%–44% | Older-adult anemia classified as unexplained anemia of elderly (UAE) | — |
-| VAF ≥2% | CHIP threshold (≥4% X-linked males); 10-fold myeloid malignancy risk | — |
-| 15% (70s); 20% (90s) | CHIP prevalence by decade; baseline lymphopenia affects ~25% of elderly | — |
+| Estimated glomerular filtration rate (eGFR) <30 mL/min/1.73 m² | Renal erythropoietin (EPO)-deficiency anemia almost always present (Harrison 22e) | 2024 |
+| Ferritin <100 ng/mL with transferrin saturation (TSAT) <40%, or 100–<300 with TSAT <25% | Kidney Disease: Improving Global Outcomes (KDIGO) 2026: start iron in nondialysis chronic kidney disease (CKD) | 2022 |
+| Hemoglobin (Hb) <13 g/dL (men); <12 g/dL (women) | World Health Organization (WHO) anemia cutoff, unchanged by healthy aging | — |
+| Ferritin <30 ng/mL | Iron deficiency (Israeli Medical Association, IMA, 2025); <100 with TSAT <20% in inflammation | 2020 |
+| 30–80 mg/day | Elemental oral iron (IMA); hepcidin stays up for 24 h, so salts every other day | — |
+| Hb <7 g/dL; <8 g/dL | Transfusion threshold in Hazzard (Association for the Advancement of Blood & Biotherapies, AABB): general; end-organ ischemia | — |
+| 34%–44% | Older-adult anemia classified as unexplained anemia of the elderly (UAE) | — |
+| Variant allele fraction (VAF) ≥2% | Clonal hematopoiesis of indeterminate potential (CHIP), WHO 2022 (≥4% X-linked genes in males); 10-fold relative risk of myeloid malignancy | — |
+| 15% (70s); 20% (90s) | CHIP prevalence; ~25% of older adults are lymphopenic, an independent mortality risk | — |
+| 4; 5th | Lifetime self-renewal divisions of a hematopoietic stem cell (HSC); regenerative potential lost on the 5th | — |
+| 65; 70 years | Median diagnosis age: acute myeloid leukemia (AML); myelodysplastic syndrome (MDS) | — |
+| >10% (≥65 y); >20% (≥85 y) | Community anemia prevalence | — |
+| 2.8 ± 1.6 g/dL; 93% | Hb drop after hip-fracture surgery; anemic at nadir (Halm 2004) | 2022 |
+| 12–20%; 6–20%; 9–16%; 4–8% | Share of late-life anemia: iron deficiency; inflammation; MDS; CKD | — |
+| 8.5–10.0; <11.5 g/dL | KDIGO: Hb to start an erythropoiesis-stimulating agent (ESA); maintenance target | — |
+| <7.5; <8; <10 g/dL | AABB 2023: cardiac surgery; orthopedic surgery or cardiovascular disease. AABB 2025: acute myocardial infarction | — |
 
 <p class="section-sources">Sources: <a href="?chapter=94#p1473">Hazzard pp. 1473–1480</a></p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-5967f5970f29d909cde6fe19,mcq-e3641c7ad953ca3a3d403746,mcq-b64b2a93425c5569d9a155e6,mcq-e8b485ecde3675dc9786a734">Asked 4x · 2024, 2022, 2020</a></p>
@@ -385,7 +392,7 @@ Avoid intravenous iron <strong>during active infection</strong>, as exogenous ir
 
 <details class="study-self-check" data-check-key="94s:recall-15"><summary>What serum ferritin thresholds diagnose iron deficiency in uncomplicated older adults versus inflammatory states, heart failure, or CKD?</summary>
 
-<strong>Ferritin <45 ng/mL (45–70 µg/L older adults)</strong> diagnoses uncomplicated deficiency; chronic inflammation, heart failure, or CKD requires <100 ng/mL or TSAT <20%. (<a href="?chapter=94#p1480">p. 1480</a>)
+<strong>Ferritin <30 ng/mL</strong> diagnoses uncomplicated deficiency; chronic inflammation, heart failure, or CKD uses <100 ng/mL with TSAT <20% (Israeli Medical Association guideline, 2025; not in Hazzard). Hazzard lists ferritin in the first-tier anemia work-up but gives no cut-off (<a href="?chapter=94#p1480">p. 1480</a>).
 
 </details>
 
