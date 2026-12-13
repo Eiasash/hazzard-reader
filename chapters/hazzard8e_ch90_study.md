@@ -10,7 +10,7 @@ Prostate cancer is the most common noncutaneous cancer in men, but far more men 
 
 Prostate cancer is the most common noncutaneous cancer in men. It is also a leading cause of cancer death. Risk rises exponentially with age, and the median age at presentation is 66 years.
 
-In Israel in 2022 it was the most common cancer in men aged 65 and older, at 483 new cases per 100,000, highest at ages 70 to 79 (606 per 100,000 at 70–74 and 597 at 75–79) — Brookdale, Persons 65+ in Israel Statistical Yearbook 2025, Table 2.13 (Israel National Cancer Registry).
+Men over 65 account for more than half of all diagnoses and 90% of prostate cancer deaths. In Israel in 2022 it was the most common cancer in men aged 65 and older, at 483 new cases per 100,000, highest at ages 70 to 79 (606 per 100,000 at 70–74 and 597 at 75–79) — Brookdale, Persons 65+ in Israel Statistical Yearbook 2025, Table 2.13 (Israel National Cancer Registry).
 
 **The only undisputed risk factors are older age, African-American race, and a positive family history.** African-American men have a higher incidence than any other racial or ethnic group. They are also more likely than White men to be diagnosed with and to die of prostate cancer.
 
@@ -20,7 +20,7 @@ About 10% of prostate cancers are hereditary. Hereditary tumors appear 6 to 7 ye
 
 Germline variants in BRCA1, BRCA2, HOXB13, or ATM identify high-risk families. Up to 6% of unselected patients carry BRCA1 or BRCA2 variants. The IMPACT trial stands for Identification of Men With a Genetic Predisposition to Prostate Cancer. Only BRCA2 carriers showed higher incidence, younger onset, and more clinically significant tumors.
 
-Ask about family history at the first visit, even when a man has no urinary symptoms. In the 2023 American Urological Association (AUA)/Society of Urologic Oncology (SUO) guideline, two or more affected first-degree relatives carry a four-fold relative risk.
+Ask about family history at the first visit, even when a man has no urinary symptoms. One affected first-degree relative raises risk 2.5-fold, and two or more raise it further; risk is greatest when relatives were diagnosed before 65 (Harrison 22e, p. 695).
 
 ### Diet, lifestyle and other exposures
 
@@ -86,8 +86,10 @@ Screening age limits never apply to symptomatic patients. Check PSA as part of t
 - Bone pain
 - Hypercalcemia
 - Symptomatic pelvic lymphadenopathy
+- New neurologic signs (possible spinal cord compression from metastases)
+- An abnormal prostate examination
 
-<p class="section-sources">Sources: <a href="?chapter=90#p1411">Hazzard p. 1411–1412</a>, <a href="?chapter=90#p1416">p. 1416</a></p>
+<p class="section-sources">Sources: <a href="?chapter=90#p1411">Hazzard p. 1411–1412</a>, <a href="?chapter=90#p1416">p. 1416</a> (cord compression; an abnormal DRE leads to biopsy).</p>
 
 ## PSA, biopsy and Gleason grading
 
@@ -207,7 +209,7 @@ Hazzard specifies 70 to 75 Gy in 35 to 41 fractions for low risk. Intermediate a
 
 ### Brachytherapy
 
-Brachytherapy implants radioactive iodine-125 or palladium-103 seeds in a single procedure under general anesthesia. As monotherapy, it fits low-risk disease with a prostate smaller than 60 g. Intermediate-risk patients often add 40 to 50 Gy of EBRT, while high-risk patients are poor candidates.
+Brachytherapy implants radioactive iodine-125 or palladium-103 seeds in a single procedure under general anesthesia. As monotherapy, it fits low-risk disease with a prostate smaller than 60 g. Intermediate-risk patients often add 40 to 50 Gy of EBRT, while high-risk patients are poor candidates. Irritative urinary symptoms (frequency, urgency) can persist for several months, and complications are more frequent after a prior transurethral resection of the prostate (TURP) (Harrison 22e, p. 700).
 
 > Current practice (not the book): EBRT combined with a brachytherapy boost plus ADT is an option for unfavorable intermediate- and high-risk disease — AUA/ASTRO localized prostate cancer guideline, 2022.
 
@@ -221,7 +223,7 @@ No definitive randomized trials prove one local modality superior. A 2991-patien
 | --- | --- | --- |
 | Radical prostatectomy | Single surgery; requires pelvic surgical fitness | Primary risk is urinary incontinence (varies by surgeon); impotence up to 50% |
 | External beam radiation therapy | Daily visits for 8 to 9 weeks (conventional) | Short-term bladder irritation, rare incontinence, bowel dysfunction, delayed impotence (up to 50%) |
-| Brachytherapy | Single procedure under general anesthesia; prostate < 60 g | Impotence up to 50% |
+| Brachytherapy | Single procedure under general anesthesia; prostate < 60 g | Months of urinary frequency/urgency; more complications after prior TURP; impotence up to 50% |
 
 <p class="section-sources">Sources: <a href="?chapter=90#p1414">Hazzard p. 1414–1415</a></p>
 
@@ -281,6 +283,8 @@ Early salvage EBRT cures 20% to 25% of men with local recurrence after RP. Men w
 
 A normal neurologic examination must never delay a definitive study, preferably MRI or CT myelography. Start corticosteroids on clinical suspicion and continue them until compression is ruled out.
 
+> Current practice (not the book): Image the whole spine with MRI (CT myelography if MRI is impossible); plain radiographs and bone scans may show bone metastases but cannot reliably show epidural tumor. Give dexamethasone 10 mg intravenously before imaging when compression is suspected, then 4 mg every 6 hours until radiotherapy or surgery — Harrison 22e, pp. 725, 3562.
+
 A positive bone scan with pain in a weight-bearing bone requires plain radiographs to evaluate an impending pathologic fracture. Keep the patient non-weight-bearing and obtain immediate orthopedic surgical and radiation oncology consultations.
 
 **Algorithm — urgent bone emergencies in advanced prostate cancer (p. 1416)**
@@ -292,7 +296,7 @@ yes: Start corticosteroids immediately and obtain urgent spine MRI or CT myelogr
 no: Painful weight-bearing bone scan lesion, obtain plain x-ray for impending pathologic fracture, enforce non-weight-bearing, and obtain urgent surgical and radiation consults (p. 1416)
 ```
 
-<p class="section-sources">Sources: <a href="?chapter=90#p1416">Hazzard p. 1416</a>, <a href="?chapter=90#p1418">p. 1418–1419</a></p>
+<p class="section-sources">Sources: <a href="?chapter=90#p1416">Hazzard p. 1416</a>, <a href="?chapter=90#p1418">p. 1418–1419</a>; Harrison 22e, pp. 725, 3562.</p>
 
 ## Hormonal therapy for advanced disease
 
@@ -325,12 +329,14 @@ Intermittent ADT matched continuous therapy for overall survival in two trials. 
 
 ### Adverse effects and bone health on ADT
 
-ADT causes vasomotor, sexual, metabolic, and bone adverse effects. Breast enlargement can be curtailed, though not reversed, by a few electron-beam treatments under the areola. Common adverse effects of ADT include:
+ADT causes vasomotor, sexual, metabolic, musculoskeletal, and neurocognitive adverse effects. Breast enlargement can be curtailed, though not reversed, by a few electron-beam treatments under the areola. Common adverse effects of ADT include:
 
 - Hot flashes and insomnia
 - Decreased libido and erectile dysfunction
 - Weight gain or fluid retention, diabetes, and cardiovascular events
 - Breast enlargement or nipple tenderness
+- Fatigue, weakness, and cognitive or mood changes, including depression (Harrison 22e, p. 701)
+- Muscle loss and anemia (Harrison 22e, p. 701)
 
 Antiandrogens require liver function monitoring at 1 month and every 3 months thereafter. Estrogens fell out of favor due to thromboembolism and myocardial infarction.
 
@@ -358,19 +364,19 @@ Docetaxel was the first chemotherapy proven to prolong survival in CRPC and rema
 | --- | --- | --- |
 | Abiraterone (+ prednisone) | Irreversible CYP17 inhibitor; improves survival and delays skeletal-related events (SREs) | Mineralocorticoid excess: edema (31%), hypokalemia (17%), hypertension (10%); liver and cardiac monitoring |
 | Enzalutamide | Androgen-receptor antagonist given without prednisone; improves survival | Fatigue, headache, hot flashes; seizures in ~1% (use with caution in seizure disorder) |
-| Radium-223 | Bone-seeking alpha emitter for bone metastases; +3.6 months median survival in one trial | Delays first SRE and improves pain; adding it to abiraterone plus prednisone gave more fractures without benefit |
+| Radium-223 | Bone-seeking alpha emitter for symptomatic bone metastases without known visceral metastases; +3.6 months median survival in one trial | Delays first SRE and improves pain; adding it to abiraterone plus prednisone gave more fractures without benefit |
 | Sipuleucel-T | Autologous cellular immunotherapy for asymptomatic or minimally symptomatic mCRPC; +4.1 months survival | Three leukapheresis infusions; prolongs survival without lowering PSA or changing progression-free survival |
 | Poly (ADP-ribose) polymerase (PARP) inhibitors | Olaparib for homologous recombination repair (HRR)-mutated mCRPC; rucaparib for BRCA-mutated disease | Anemia, nausea, decreased appetite, fatigue |
 
 > Current practice (not the book): Lutetium-177 vipivotide tetraxetan prolongs survival in PSMA-positive mCRPC. PARP-inhibitor combinations (olaparib with abiraterone, or talazoparib with enzalutamide) are also approved options — Harrison 22e, p. 703, 2025; EAU prostate cancer guideline, 2026.
 
-<p class="section-sources">Sources: <a href="?chapter=90#p1417">Hazzard p. 1417–1418</a></p>
+<p class="section-sources">Sources: <a href="?chapter=90#p1417">Hazzard p. 1417–1418</a>; radium-223 indication: Xofigo EU summary of product characteristics.</p>
 
 ## Bone-targeting agents: zoledronic acid and denosumab
 
-**Of the bisphosphonates tested in advanced prostate cancer, only zoledronic acid is proven effective against bone metastases.** Denosumab proved noninferior to zoledronic acid for preventing skeletal-related events in mCRPC. Skeletal-related events include pathologic fracture, spinal cord compression, and bone radiation or surgery. Pamidronate lacks this evidence, so it is not a preferred substitute in renal failure.
+**Of the bisphosphonates tested in advanced prostate cancer, only zoledronic acid is proven effective against bone metastases.** In the head-to-head trial in mCRPC, denosumab was superior to zoledronic acid in delaying the first skeletal-related event (20.7 vs 17.1 months; hazard ratio 0.82); Hazzard reports it only as noninferior. Neither agent prolongs survival: overall survival was similar in that trial, and both act on bone rather than on the tumor. Skeletal-related events include pathologic fracture, spinal cord compression, and bone radiation or surgery. Pamidronate lacks this evidence, so it is not a preferred substitute in renal failure.
 
-In the Cancer and Leukemia Group B (CALGB) 90202 trial, early zoledronic acid failed in castration-sensitive disease (Smith, J Clin Oncol 2014; not in Hazzard). It did not delay the first skeletal-related event. Separate four goals clearly:
+In the Cancer and Leukemia Group B (CALGB) 90202 trial, early zoledronic acid failed in castration-sensitive disease (Smith, J Clin Oncol 2014). It did not delay the first skeletal-related event. Separate four goals clearly:
 
 - Osteoporosis prevention during ADT
 - Skeletal-related event (SRE) reduction in mCRPC
@@ -387,11 +393,9 @@ In the Cancer and Leukemia Group B (CALGB) 90202 trial, early zoledronic acid fa
 | Supportive measures | Hold for creatinine rise ≥ 0.5 mg/dL (44 µmol/L) or ≥ 1.0 mg/dL (88 µmol/L) if baseline abnormal; daily calcium 500 mg, vitamin D 400 IU | Correct hypocalcemia first; give calcium and vitamin D; monitor calcium closely in early weeks |
 | Osteonecrosis of the jaw | ~1% in head-to-head trial; dental exam before starting | ~2% in head-to-head trial; avoid invasive dental procedures |
 
-Doses, renal rules, trial medians and jaw rates in this table come from the drug labels and the head-to-head trial (Fizazi, Lancet 2011), not Hazzard. Hazzard calls denosumab safe in renal insufficiency (see Book quirks).
-
 > Current practice (not the book): Neither agent is safe without renal safeguards. Reduce the zoledronic acid dose at creatinine clearance 60 mL/min or less and avoid it in severe renal impairment. Denosumab can cause severe, sometimes fatal hypocalcemia, most often below 30 mL/min or on dialysis, so monitor calcium closely; in prostate cancer, zoledronic acid is labelled after progression on hormonal therapy — zoledronic acid (4 mg) and Xgeva labels.
 
-<p class="section-sources">Sources: <a href="?chapter=90#p1416">Hazzard p. 1416–1419</a></p>
+<p class="section-sources">Sources: <a href="?chapter=90#p1416">Hazzard p. 1416–1419</a>; table doses, renal rules, trial medians and jaw rates: zoledronic acid (4 mg) and Xgeva labels and the head-to-head trial (Fizazi et al., <em>Lancet</em> 2011); Harrison 22e, p. 703.</p>
 
 ## Pain control, palliative radiation and radioisotopes
 
@@ -431,7 +435,7 @@ Systemic radioisotopes palliate widespread painful bone metastases refractory to
 | Testosterone < 50 ng/dL (1.7 nmol/L) | Castrate level defining castration-resistant prostate cancer | — |
 | 500 mg / 400 IU | Hazzard's daily calcium / vitamin D on ADT (current practice: 1,000–1,200 mg / 800–1,000 IU) | — |
 | 2%–3% per year | Hip and spine bone density loss early on ADT | — |
-| < 30 mL/min | Creatinine clearance below which zoledronic acid is avoided and denosumab risks severe hypocalcemia (labels; Hazzard calls denosumab safe) | — |
+| < 30 mL/min | Creatinine clearance below which zoledronic acid is avoided and denosumab risks severe hypocalcemia (drug labels) | — |
 | 1–10 fractions | Palliative radiation for bone pain; 80%–90% get durable relief | — |
 
 <p class="section-sources">Sources: <a href="?chapter=90#p1409">Hazzard pp. 1409–1419</a></p>
@@ -523,7 +527,7 @@ Weigh <strong>life expectancy, comorbidities, tumor risk, and patient preference
 
 <details class="study-self-check" data-check-key="90s:13"><summary>What does denosumab target, and what outcome did the comparison assess?</summary>
 
-<strong>RANK ligand; skeletal-related event prevention</strong> in metastatic castration-resistant disease; noninferior to zoledronic acid, delaying first events longer with similar survival. (<a href="?chapter=90#p1418">p. 1418</a>)
+<strong>RANK ligand; skeletal-related event prevention</strong> in metastatic castration-resistant disease; superior to zoledronic acid in delaying the first event (Hazzard says noninferior), with similar survival. (<a href="?chapter=90#p1418">p. 1418</a>; Fizazi, Lancet 2011)
 
 </details>
 

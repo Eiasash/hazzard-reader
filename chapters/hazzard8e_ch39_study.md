@@ -165,7 +165,7 @@ Immediate care removes excess clothing, cools the skin, and supports circulation
 
 Standing reduces venous return, normally offset by higher heart rate and vascular tone. Stiff ventricles or blunted baroreceptors reduce tolerance for meals, fluid loss, or vasodilators. Meals change blood pressure negligibly in most healthy older adults, yet frail patients may develop postprandial hypotension with confusion or syncope.
 
-Significant **orthostatic hypotension** is uncommon in healthy aging and warrants searching for drugs, depletion, or disease. Classic orthostatic hypotension is a sustained ≥20 mm Hg systolic or ≥10 mm Hg diastolic drop within 3 minutes of standing (Hazzard Table 77-1, p. 1193). In hypertension, some recommend a ≥30 mm Hg systolic threshold (American Heart Association statement, 2024).
+Significant **orthostatic hypotension** is uncommon in healthy aging and warrants searching for drugs, depletion, or disease. Classic orthostatic hypotension is a sustained ≥20 mm Hg systolic or ≥10 mm Hg diastolic drop within 3 minutes of standing (Hazzard Table 77-1, p. 1193). In patients with supine hypertension, a ≥30 mm Hg systolic fall is commonly used to define orthostatic hypotension (2011 international consensus statement, as applied in Wieling et al., Lancet Neurol 2022).
 
 > Current practice (not the book): Cool classic heatstroke with water spray, fans, and ice packs to neck, axillae, and groin. Stop at 38–39°C; ice-water immersion is best established for young exertional heatstroke — Harrison 22e, p. 3775, 2025.
 
@@ -181,7 +181,7 @@ Hyponatremia is a serum sodium **below 135 mmol/L**; the European hyponatraemia 
 
 First verify true hypotonicity, since hyperglycemia pulls water outward and lowers measured sodium despite high osmolality. Hazzard adds **1.5 mmol/L** sodium per 100 mg/dL (5.6 mmol/L) glucose above 100 mg/dL. Harrison 22e uses a correction factor of 1.6 to 2.4 mmol/L. Hyperlipidemia or hyperproteinemia causes apparent hyponatremia with normal osmolality, so treat the underlying cause directly.
 
-Next assess renal diluting capacity using urine osmolality or specific gravity plus volume status. Most patients show inappropriately high urine osmolality, an inability to excrete free water that points to antidiuretic hormone (ADH) excess. By contrast, **urine osmolality ≤100 mOsm/kg** indicates suppressed ADH (European guideline 2014; Hazzard gives no cut-off).
+Next assess renal diluting capacity using urine osmolality or specific gravity plus volume status. Most patients show inappropriately high urine osmolality, an inability to excrete free water that points to antidiuretic hormone (ADH) excess. By contrast, **urine osmolality ≤100 mOsm/kg** indicates suppressed ADH (European hyponatraemia guideline, 2014).
 
 Suppressed ADH reflects water excess or low solute intake, as in tea-and-toast diets or beer potomania. A patient on a selective serotonin reuptake inhibitor (SSRI) with very dilute urine has water excess, not SIADH.
 

@@ -34,7 +34,7 @@ Neoplasia unfolds through **initiation** (the first genetic hit) and promotion (
 | Altered carcinogen susceptibility | Animal and carcinogen-metabolism data conflict, while aging human lymphocytes show increased radiation-induced cell-cycle arrest and chromosomal damage. |
 | Decreased deoxyribonucleic acid (DNA) repair | Reduced DNA repair after carcinogens and radiation parallels rising karyotype abnormalities in aged normal cells and neoplasia. |
 | Oncogene and tumor-suppressor shifts | Limited in vitro and mouse evidence shows proto-oncogene amplification and higher *c-myc* transcripts; age-related tumor-suppressor loss-of-function mutations may play a key role. |
-| Telomere shortening and instability | Telomere attrition drives chromosomal fusion and oncogenic or suppressor mutations; Hazzard cites functional decline beginning at age **30** at about **1% per year**. |
+| Telomere shortening and instability | Telomere attrition drives chromosomal fusion and oncogenic or suppressor mutations; in Hazzard, telomeres shorten by about **1% per year** from age **30**. |
 | Cellular senescence and microenvironment | Senescent cells accumulate after oxidative, genotoxic, or oncogene stress and acquire a **senescence-associated secretory phenotype (SASP)** secreting interleukin (IL)-1, IL-6, heregulin, and matrix metalloproteinase-3 (MMP-3). |
 | Decreased immune surveillance (immunosenescence) | Animal models show impaired tumor rejection and T-cell decline linked to melanoma, whereas human evidence remains mainly circumstantial because severe-immunodeficiency tumors differ from aging cancers. |
 
@@ -148,7 +148,7 @@ A complete evaluation spans eight core CGA domains. These cover:
 
 | Brief CGA screen | Cutoffs and triggers | Format and time |
 | --- | --- | --- |
-| **Geriatric-8 (G8)** | 0–14 = risk profile; >14 = no risk (total 17) | Interview; 2–3 minutes (sensitivity 85%, specificity 65% in Bellera 2012, not in the book) |
+| **Geriatric-8 (G8)** | 0–14 = risk profile; >14 = no risk (total 17) | Interview; 2–3 minutes (sensitivity 85%, specificity 65% in Bellera 2012) |
 | **Groningen Frailty Indicator (GFI)** | 4–15 = risk profile; 0–3 = no risk (total 15) | Screening tests on patient |
 | **Vulnerable Elders Survey 13 (VES-13)** | 3–10 = vulnerable; 0–2 = not vulnerable (total 10) | Self-report and interview; <5 minutes |
 | **Senior Adult Oncology Program 2 (SAOP2)** | 1 positive item triggers specialist consult; multiple trigger multidisciplinary team (MDT) | Self-report plus staff-administered final page |
@@ -364,7 +364,7 @@ Treat reversible intake barriers before starting appetite stimulants. Common rev
 - Gastritis and oral candidiasis.
 - Constipation, pain, and nausea.
 
-> Current practice (not the book): For cancer anorexia without depression, mirtazapine 15 mg nightly was no better than placebo for appetite — Hunter et al., J Pain Symptom Manage 2021.
+> Current practice (not the book): For cancer anorexia, clinicians may offer low-dose olanzapine (2.5 mg once nightly in the largest trial) to improve appetite and weight; it is the first-line agent — ASCO cancer cachexia guideline update, 2023; Harrison 22e, p. 509. In patients without depression, mirtazapine 15 mg nightly was no better than placebo for appetite — Hunter et al., J Pain Symptom Manage 2021.
 
 Near the end of life, educate families early about artificial nutrition. **Intravenous fluids, total parenteral nutrition (TPN), and tube feedings do not prolong life** in dying patients. Adverse effects of artificial hydration and feeding in dying patients can include pulmonary congestion, pneumonia, edema, and inflammatory pain. Natural dehydration and ketosis correlate with analgesia, while xerostomia responds to oral swabs or ice chips.
 
@@ -382,7 +382,7 @@ Older patients depend heavily on informal family caregivers. Across the Organisa
 
 Caregivers are often older themselves. Nearly **40%** report comorbidities and fair or poor health, plus worse anxiety, depression, and health behaviors. Caregiver burden is associated with higher patient all-cause mortality, hospitalizations, and inappropriate end-of-life care.
 
-<p class="section-sources">Sources: <a href="?chapter=88#p1391">Hazzard pp1391–1393</a>; <a href="?chapter=60#p930">Ch. 60 p930</a>; <a href="?chapter=81#p1263">Ch. 81 p1263</a></p>
+<p class="section-sources">Sources: <a href="?chapter=88#p1391">Hazzard pp1391–1393</a>; <a href="?chapter=60#p930">Ch. 60 p930</a>; <a href="?chapter=81#p1263">Ch. 81 p1263</a>; ASCO cancer cachexia guideline update (Roeland et al., <em>J Clin Oncol</em> 2023); Harrison 22e, p. 509; Hunter et al., <em>J Pain Symptom Manage</em> 2021</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-1d48795cfd7c82a0d2603459,mcq-3f018bbcbb31f1f29b15dfb4,mcq-765f7737231c2578f2a85a38">Asked 3x · 2025, 2024</a></p>
 
 ## Book quirks
@@ -466,7 +466,7 @@ Related organ-specific oncology past-exam questions:
 
 <details class="study-self-check" data-check-key="88s:recall-2"><summary>How can loss of telomere function promote malignancy, and when does telomere shortening actually begin?</summary>
 
-<strong>Telomere loss drives instability; Hazzard dates functional decline from age 30 at about 1% a year</strong>, as unprotected ends cause oncogenic or tumor-suppressor mutations (newer data show shortening from early childhood — Frenck 1998). (<a href="?chapter=88#p1383">p. 1383</a>)
+<strong>Telomeres shorten as cells age (in Hazzard, by about 1% a year from age 30), and the loss drives genetic instability</strong>, as unprotected ends cause oncogenic or tumor-suppressor mutations (newer data show shortening from early childhood — Frenck 1998). (<a href="?chapter=88#p1383">p. 1383</a>)
 
 </details>
 
@@ -530,9 +530,9 @@ Related organ-specific oncology past-exam questions:
 
 </details>
 
-<details class="study-self-check" data-check-key="88s:recall-13"><summary>Which drugs fit refractory advanced-cancer nausea, cancer depression with cardiac disease/BPH/glaucoma, and depression with poor appetite and sleep?</summary>
+<details class="study-self-check" data-check-key="88s:recall-13"><summary>Which drugs fit refractory advanced-cancer nausea, cancer depression with cardiac disease/BPH/glaucoma, depression with poor appetite and sleep, and anorexia without depression?</summary>
 
-<strong>Haloperidol (nausea), an SSRI such as sertraline or citalopram (depression), mirtazapine (mood, appetite and sleep together),</strong> sparing tricyclic cardiac, prostate and glaucoma harm; Beers 2023 adds: avoid paroxetine. (<a href="?chapter=88#p1391">pp. 1391–1392</a>)
+<strong>Haloperidol (nausea), an SSRI such as sertraline or citalopram (depression), mirtazapine (mood, appetite and sleep together), and low-dose olanzapine 2.5 mg nightly for anorexia without depression,</strong> sparing tricyclic cardiac, prostate and glaucoma harm; Beers 2023 adds: avoid paroxetine. (<a href="?chapter=88#p1391">pp. 1391–1392</a>; olanzapine: ASCO 2023)
 
 </details>
 

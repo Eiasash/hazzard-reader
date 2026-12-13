@@ -139,7 +139,7 @@ Antacids and alginic acid relieve mild nonerosive symptoms but do not achieve PP
 
 Prokinetics did not heal esophagitis better than placebo (relative risk 0.71, 95% confidence interval [CI] 0.46–1.10). Treatment therefore relies on acid suppression.
 
-> Current practice (not the book): Metoclopramide carries a boxed warning for potentially irreversible tardive dyskinesia, with risk rising with treatment duration and cumulative dose; the US label caps reflux treatment at 12 weeks.
+> Current practice (not the book): Metoclopramide risks irreversible tardive dyskinesia with cumulative exposure, a particular danger in older adults. The Israeli Ministry of Health Pramin label and the European Medicines Agency limit it to short-term use of up to 5 days (adults: at most 10 mg three times daily), and not for chronic reflux, dyspepsia, or gastroparesis — EMA, 2013. The US label's 12-week cap for reflux is more permissive.
 
 **PPIs heal erosive esophagitis more effectively than histamine-2 receptor antagonists (H2RAs).** Across 34 trials (1314 participants), PPIs beat placebo for empiric heartburn relief (relative risk 0.37, 95% CI 0.32–0.44). They also outperformed placebo in endoscopy-negative disease (relative risk 0.71, 95% CI 0.65–0.78).
 
@@ -199,7 +199,7 @@ Laparoscopic fundoplication has lowered surgical morbidity and mortality in olde
 
 > Current practice (not the book): For Barrett esophagus with high-grade dysplasia, guidelines endorse endoscopic mucosal ablation rather than esophagectomy, which carries 3%–10% mortality; Barrett metaplasia progresses to cancer at 0.1%–0.3% per year.
 
-<p class="section-sources">Sources: <a href="?chapter=85#p1315">Hazzard p. 1315–1316, 1318–1324</a> (Key Clinical Points 1 and 4, Figures 85-4 to 85-9, Table 85-4).</p>
+<p class="section-sources">Sources: <a href="?chapter=85#p1315">Hazzard p. 1315–1316, 1318–1324</a> (Key Clinical Points 1 and 4, Figures 85-4 to 85-9, Table 85-4); metoclopramide: European Medicines Agency referral, 2013.</p>
 
 ## Long-term PPI safety
 
@@ -252,7 +252,7 @@ Treating *H. pylori* heals over **95%** of ulcers and improves symptoms in over 
 
 NSAID ulcer risk rises linearly with age and peaks with disability, comorbidity, and polypharmacy. Among over 3000 older patients undergoing endoscopy, NSAID or aspirin users had more ulcers than nonusers. Gastric ulcers occurred in **20% vs 7.5%**, and duodenal ulcers in 21% vs 12%. Acute use carried higher odds than chronic use (gastric ulcer odds ratio 4.47 vs 2.80; duodenal 2.39 vs 1.68).
 
-NSAIDs and aspirin inhibit cyclooxygenase-1 (COX-1) mucosal defense. They also block thromboxane A2 platelet function, increasing bleeding risk. High-acid/base-ratio NSAIDs can also cause direct surface injury, and slow cytochrome P450 2C9 (CYP2C9) metabolism may increase toxicity. No NSAID has an absolutely safe profile.
+NSAIDs and aspirin inhibit cyclooxygenase-1 (COX-1) mucosal defense. They also block thromboxane A2 platelet function, increasing bleeding risk. High-acid/base-ratio NSAIDs can also cause direct surface injury, and slow cytochrome P450 2C9 (CYP2C9) metabolism may increase toxicity. No NSAID has an absolutely safe profile, and neither enteric coating nor absent pain ensures mucosal protection: enteric-coated or buffered preparations still cause ulcers, and over 80% of serious NSAID complications have no preceding dyspepsia (Harrison 22e, p. 2521).
 
 ### Presentation
 
@@ -264,7 +264,7 @@ Diagnosis is often delayed in older adults because comorbidities and drugs mask 
 
 Barium or gastrografin radiography is second-line for motility disorders, strictures, or fistulas. It is contraindicated in bleeding, severe vomiting, or suspected perforation.
 
-<p class="section-sources">Sources: <a href="?chapter=85#p1315">Hazzard p. 1315, 1324–1327</a> (Key Clinical Point 2, Figures 85-11, 85-12, 85-15, and 85-16).</p>
+<p class="section-sources">Sources: <a href="?chapter=85#p1315">Hazzard p. 1315, 1324–1327</a> (Key Clinical Point 2, Figures 85-11, 85-12, 85-15, and 85-16); Harrison 22e, p. 2521.</p>
 
 ## H. pylori: testing and confirming cure
 
@@ -482,11 +482,11 @@ no: Avoid routine 24-hour second-look endoscopy and plan ulcer prevention (p. 13
 
 For NOAC-related UGIB, the book withholds the anticoagulant and delays endoscopy. In severe bleeding, the book adds urgent endoscopy and targeted reversal. Give **idarucizumab** for dabigatran or andexanet alfa for factor Xa inhibitors (rivaroxaban, apixaban, edoxaban).
 
-> Current practice (not the book): In December 2025 the US Food and Drug Administration judged andexanet alfa's thromboembolic risks to outweigh its benefits, and its US sales ended.
+> Current practice (not the book): For urgent reversal of a factor Xa inhibitor in life-threatening bleeding, use four-factor prothrombin complex concentrate (25–50 units/kg) — Harrison 22e, p. 954. Andexanet alfa's thromboembolic risks are now judged to outweigh its benefits (2025).
 
 > Current practice (not the book): Against routine prothrombin complex concentrate (PCC), idarucizumab, or andexanet alfa in GI bleeding on direct oral anticoagulants; reserve selective reversal for life-threatening bleeding within 24 hours of drug intake.
 
-<p class="section-sources">Sources: <a href="?chapter=85#p1333">Hazzard p. 1333–1334</a> (Figure 85-20, Table 85-8).</p>
+<p class="section-sources">Sources: <a href="?chapter=85#p1333">Hazzard p. 1333–1334</a> (Figure 85-20, Table 85-8); Harrison 22e, p. 954; andexanet alfa safety communication, December 2025.</p>
 
 ## Variceal bleeding
 

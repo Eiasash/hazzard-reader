@@ -49,7 +49,7 @@ During community peaks, fever and cough raise diagnostic probability. Still, nur
 
 | Diagnostic test | Hazzard grade & accuracy | Clinical limitation |
 | :--- | :--- | :--- |
-| **Reverse transcription–polymerase chain reaction (RT-PCR)** | Optimal (`+++`); **>95%** sensitive and specific | Most promising test, though not every laboratory runs it daily |
+| **Reverse transcription–polymerase chain reaction (RT-PCR)** | Optimal (`+++`); **>95%** sensitive and specific | Preferred test (Hazzard: "most promising"), though not every laboratory runs it daily |
 | **Rapid enzyme-linked immunosorbent assay (ELISA) / enzyme immunoassay (EIA)** | Fair (`+`); sensitivity **as low as 20%** | Negative rapid antigen test does not rule out influenza |
 | **Direct fluorescent antigen (DFA) / immunofluorescence assay (IFA)** | Fair (`+`); monoclonal antibody detection | Returns results within hours; lower sensitivity than RT-PCR |
 | **Viral culture** | Good (`++`); the traditional method | Moderate accuracy and delayed turnaround |
@@ -101,7 +101,7 @@ A 2014 review of 35 studies across 15 countries quantified **vaccine effectivene
 | **MF59-adjuvanted inactivated** | Standard antigen plus MF59 adjuvant | Higher immunogenicity; observationally associated with fewer influenza, pneumonia, and cardiovascular hospitalizations |
 | **Recombinant vaccine** | Recombinant hemagglutinin | Hazzard: "shows promise"; one trial (Dunkle 2017) cut RT-PCR-confirmed **influenza-like illness (ILI)** by **30%** vs standard dose in adults ≥50 years |
 
-> Current practice (not the book): From age 65, US Centers for Disease Control and Prevention (CDC) 2026–27 guidance preferentially recommends high-dose, adjuvanted, or recombinant influenza vaccine over standard-dose vaccine.
+> Current practice (not the book): Israel uses trivalent seasonal influenza vaccines. The Ministry of Health recommends an age- and medical-history-appropriate vaccine for everyone from 6 months; from age 65, standard-dose or high-dose inactivated vaccine, and high-dose vaccine reduces illness, hospitalization, complications, and death compared with standard dose from age 65 — Ministry of Health immunization guide: influenza vaccines, August 2026.
 
 ### Long-term care outbreaks and community transmission
 
@@ -113,13 +113,13 @@ Nursing-home outbreaks are characteristically **explosive**, and at least one st
 
 In one LTC randomized controlled trial (RCT), influenza risk was **3% with zanamivir versus 8% with rimantadine** (*p* = 0.038). Crucially, four cluster-RCTs show that immunizing healthcare workers reduces mortality in LTC residents.
 
-> Current practice (not the book): In a long-term care outbreak, give antiviral chemoprophylaxis to exposed residents regardless of vaccination for 14 days, continuing at least 7 days after symptom onset in the last case; consider it for unvaccinated staff (Infectious Diseases Society of America [IDSA] 2019).
+> Current practice (not the book): For nursing-home outbreaks (two or more cases, one laboratory-confirmed), Israeli Ministry of Health guidance advises oseltamivir prophylaxis. Cover residents and unvaccinated staff for at least 7 days and until 7 days after the last case. The Infectious Diseases Society of America (2019) similarly advises prophylaxis for exposed residents regardless of vaccination, for 14 days and at least 7 days after symptom onset in the last case.
 
 Observational data suggest school-aged children play an important role in household and community spread. In one surveillance study, children were about twice as likely as adults to acquire and shed influenza. Studies documented **54% infection** in Seattle epidemics, >33% virus isolation in Tecumseh, and 14-fold higher influenza B serology.
 
 Vaccinating **86%** of children in Tecumseh, a town of 7,500 residents, cut adult influenza by one-third. Japan's school program from 1962 to 1994 lowered excess mortality until rates rebounded after cessation. However, randomized trial proof that childhood vaccination prevents older-adult influenza remains limited.
 
-<p class="section-sources">Sources: <a href="?chapter=108#p1733">Hazzard 8e pp. 1733–1736</a>; <a href="?chapter=105#p1681">Ch. 105 p. 1681</a>, <a href="?chapter=105#p1683">p. 1683</a>, <a href="?chapter=105#p1689">p. 1689</a>; Harrison 22e pp. 1533, 1546–1550; IDSA influenza guideline 2019; oseltamivir and baloxavir prescribing information 2025; Dunkle et al. <em>N Engl J Med</em> 2017; US CDC influenza vaccine guidance 2026–27.</p>
+<p class="section-sources">Sources: <a href="?chapter=108#p1733">Hazzard 8e pp. 1733–1736</a>; <a href="?chapter=105#p1681">Ch. 105 p. 1681</a>, <a href="?chapter=105#p1683">p. 1683</a>, <a href="?chapter=105#p1689">p. 1689</a>; Harrison 22e pp. 1533, 1546–1550; IDSA influenza guideline 2019; oseltamivir and baloxavir prescribing information 2025; Dunkle et al. <em>N Engl J Med</em> 2017; Ministry of Health immunization guide: influenza vaccines, August 2026.</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-64640bac662198d1ca08d8b2,mcq-fd87e9c1bd94354816599257">Asked 2x · 2024, 2023</a></p>
 
 ## Respiratory syncytial virus
@@ -167,9 +167,9 @@ Management in older adults is **mainly supportive**, because influenza antiviral
 
 Hazzard states there are **no licensed RSV vaccines**, so prevention in the textbook relies on isolation and hygiene. Newer clinical guidelines now offer immunization for older adults.
 
-> Current practice (not the book): US CDC (2026) recommends a single, non-annual RSV vaccine dose for all adults 75 years or older and for adults aged 50–74 at increased risk of severe RSV, such as those with chronic heart or lung disease.
+> Current practice (not the book): Israel's Ministry of Health advises a single RSV vaccine dose (Arexvy or Abrysvo) from age 60 by shared decision between doctor and patient. Chronic lung, heart, liver, kidney, hematologic, or neurologic disease, diabetes, moderate-to-severe immune suppression, advanced age or frailty, and institutional residence support vaccinating; adults aged 18–59 at increased risk are also eligible. The vaccine is not in the health basket — Ministry of Health immunization guide: RSV vaccines, August 2026; Medical Directorate circular 9/2026.
 
-<p class="section-sources">Sources: <a href="?chapter=108#p1733">Hazzard 8e pp. 1733–1737</a>; Falsey et al. <em>N Engl J Med</em> 2005; Ellis et al. <em>J Am Geriatr Soc</em> 2003; Walsh et al. <em>J Infect Dis</em> 2007; US CDC RSV vaccine guidance 2026.</p>
+<p class="section-sources">Sources: <a href="?chapter=108#p1733">Hazzard 8e pp. 1733–1737</a>; Falsey et al. <em>N Engl J Med</em> 2005; Ellis et al. <em>J Am Geriatr Soc</em> 2003; Walsh et al. <em>J Infect Dis</em> 2007; Ministry of Health immunization guide: RSV vaccines, August 2026; Medical Directorate circular 9/2026.</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-79f5aabcf9100a6621351cea,mcq-b0f7ab1d00cb03ea73d29af6">Asked 2x · 2026, 2024</a></p>
 
 ## Other respiratory viruses
@@ -304,7 +304,7 @@ Hazzard describes early vaccine candidates showing **>90% effectiveness**. Messe
 | eGFR 30–<60; <30 mL/min | Nirmatrelvir–ritonavir by estimated glomerular filtration rate (eGFR): 150/100 mg twice daily; 300/100 day 1 then 150/100 once daily | — |
 | ≤7 d; 200 mg d1, 100 mg/d | Remdesivir IV COVID-19 (3 d outpatient; no renal adjustment) | — |
 | 4× antigen (≥65 y) | High-dose annual influenza vaccine improves outcomes in older adults | — |
-| ≥75 y | RSV single dose for all (US CDC 2026; 50–74 if at risk); Israeli COVID-19 schedule 2 doses a year, 6 months apart (also ≥65 in institutions) | — |
+| ≥60 y (1 dose); ≥75 y (2/y) | Israel: single RSV vaccine dose from 60 by shared decision (18–59 if at risk); COVID-19 2 doses a year, 6 months apart, from 75 (also ≥65 in institutions) | — |
 
 <p class="section-sources">Sources: <a href="?chapter=108#p1733">Hazzard pp. 1733–1740</a></p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-79f5aabcf9100a6621351cea,mcq-64640bac662198d1ca08d8b2,mcq-b0f7ab1d00cb03ea73d29af6,mcq-f297a4ae2b83c4e68890a250,mcq-fd87e9c1bd94354816599257">Asked 5x · 2026, 2024, 2023</a></p>
@@ -375,7 +375,7 @@ Start within <strong>48 hours of symptom onset</strong> to curb severity (treat 
 
 <details class="study-self-check" data-check-key="108s:recall-9"><summary>Which clinical features help distinguish RSV from influenza in older adults, and how do current adult RSV vaccine recommendations differ from Hazzard?</summary>
 
-RSV shows <strong>less fever and more wheezing</strong> (on examination 82% vs 68% in Walsh 2007); Hazzard lists no licensed vaccine, whereas US CDC (2026) gives one non-annual dose to all adults 75 or older and to those aged 50–74 at increased risk. (<a href="?chapter=108#p1737">p. 1737</a>)
+RSV shows <strong>less fever and more wheezing</strong> (on examination 82% vs 68% in Walsh 2007); Hazzard lists no licensed vaccine, whereas Israel's Ministry of Health (2026) now advises one dose from age 60 by shared decision, especially with chronic heart or lung disease, frailty, or institutional residence. (<a href="?chapter=108#p1737">p. 1737</a>; Ministry of Health, 2026)
 
 </details>
 

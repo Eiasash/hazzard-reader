@@ -64,7 +64,7 @@ Clinician-rated and self-report instruments span from nonambulatory care to vigo
 | Rosow–Breslau scale | Heavy housework, walking 800 m, climbing 12 stairs (1 point if unable) | Usable as single items |
 | Short Form-36 (SF-36) physical function | Ten items (across room to 1.6 km); scored 0–100 (100 = best) | Insensitive at low mobility levels |
 | Barthel Index | Ten items (0/5/10/15); total 0–100 (100 = independent); MCID 9.8 | Basic activities of daily living (BADLs), not instrumental ADLs (IADLs) |
-| Functional Independence Measure (FIM) | Items printed as scored 0 (unable to perform) to 7 *[sic — FIM levels run 1–7 over 18 items (total 18–126); 0 only codes an activity that did not occur — IRF-PAI training manual, 2012]* | Measures inpatient rehab disability, not fall risk |
+| Functional Independence Measure (FIM) | 18 items scored 1–7 (total 18–126); 7 = complete independence | Measures inpatient rehab disability, not fall risk |
 
 *Note: MCID = minimal clinically important difference.*
 
@@ -103,8 +103,6 @@ TUG evaluates functional mobility rather than BADLs. Times between 20 and 30 s e
 
 ### Bedside focused mobility assessment
 
-*Not from Hazzard: this screen follows the NEJM mobility-assessment video (James, Schwartz, and Orkaby, 2021) and the CDC STEADI chair-stand norms. Neither has been read on this PC; only the authors' NEJM reply has.*
-
 A rapid bedside screen uses three validated tests, each taking under 2 minutes. Equipment includes a stopwatch, a wheelless chair, and an 8-m corridor. Patients wear regular footwear, glasses, and their usual assistive devices.
 
 Use caution in orthostatic hypotension, and avoid testing in three situations:
@@ -129,7 +127,7 @@ Fear of falling, poor attention, low confidence, and activity avoidance independ
 | --- | --- | --- |
 | Falls Efficacy Scale (FES) | 10 items rated 1–10; total `>80` signals fall risk | **Higher = worse** |
 | Activities-Specific Balance and Confidence Scale (ABC) | 16 items rated 0–100 (100 = full confidence) | **Higher = better** |
-| Modified Gait Efficacy Scale (mGES) | Printed as 7 items rated 1–10 *[sic — the published mGES has 10 items (total 10–100); that source was not read on this PC]* | **Higher = better** |
+| Modified Gait Efficacy Scale (mGES) | 10 items rated 1–10 (total 10–100) | **Higher = better** |
 | Digit Symbol Substitution Test (DSST) | Attention and processing speed (0–100) | **Higher = better** |
 
 **How to read balance confidence and fear-of-falling scales**
@@ -140,7 +138,7 @@ Fear of falling, poor attention, low confidence, and activity avoidance independ
 
 > **Current practice (not the book):** World Falls Guidelines (2022) recommend the 16-item Falls Efficacy Scale–International (FES-I) or 7-item Short FES-I. FES-I totals 16–64 (low 16–19, moderate 20–27, high 28–64); Short FES-I totals 7–28 (high 14–28).
 
-<p class="section-sources">Sources: <a href="?chapter=50#p742">Hazzard p. 742–745</a>, <a href="?chapter=50#p750">750</a>; <a href="?chapter=49#p735">Ch 49 p. 735–736</a>; Perera et al. <em>JAGS</em> 2006.</p>
+<p class="section-sources">Sources: <a href="?chapter=50#p742">Hazzard p. 742–745</a>, <a href="?chapter=50#p750">750</a>; <a href="?chapter=49#p735">Ch 49 p. 735–736</a>; Perera et al. <em>JAGS</em> 2006; bedside screen: James, Schwartz and Orkaby, <em>N Engl J Med</em> 2021 (mobility-assessment video); mGES: Newell et al. <em>Phys Ther</em> 2012; FIM scoring: IRF-PAI training manual, 2012.</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;q=mcq-04264ad2870fe33fb2ff62e0">Asked 1x · 2023</a></p>
 
 ## Epidemiology, prognosis, and consequences of immobility
@@ -166,7 +164,7 @@ Over the past decade, basic mobility disability declined in adults aged >85. Art
 
 Difficulty walking 2 km or climbing one flight of stairs doubles 8-year mortality. Mortality risk rises even further with physical inactivity. Even without self-reported limits, gait speed `<1.0 m/s` increases mortality risk.
 
-A `0.1 m/s` decline over 1 year doubles 5-year mortality. Conversely, a `0.1 m/s` improvement over 1 year lowers 8-year mortality by 40%. In a pooled analysis of over 30,000 community-dwelling older adults, each `0.1 m/s` faster gait was associated with 13% lower mortality *[sic — the pooled analysis (Studenski, JAMA 2011) reported 12% (hazard ratio [HR] 0.88), as its authors restate in NEJM 2021]*.
+A `0.1 m/s` decline over 1 year doubles 5-year mortality. Conversely, a `0.1 m/s` improvement over 1 year lowers 8-year mortality by 40%. In a pooled analysis of 34,485 community-dwelling older adults, each `0.1 m/s` faster gait was associated with 12% lower mortality (hazard ratio [HR] 0.88).
 
 Poor performance in nondisabled adults >70 predicts incident activities of daily living (ADLs) and mobility disability. It also predicts nursing home placement and doubles 4-year hospitalization risk, mainly for:
 
@@ -402,9 +400,9 @@ Determine care level and setting, and implement a mobilization plan. Train famil
 | TUG 25 s (>20 s) | Timed Up and Go (TUG) past the 20-s community threshold: predicts mobility disability; 20–30 s warrants evaluation | 2025 |
 | TUG <10 s / <20 s / >30 s | Normal / able to move in the community / needs help (rise, walk 3 m, turn, return, sit) | 2025 |
 | SPPB 0–12 | Short Physical Performance Battery (SPPB: 4-m walk, 5 chair rises, 3 balance stances) grades sarcopenia | 2024 |
-| 30 s; <2 min | Bedside screen (not the book): 30-second chair stand, 4-stage balance, 4-m gait speed, each under 2 min | 2023 |
+| 30 s; <2 min | Bedside screen (NEJM 2021): 30-second chair stand, 4-stage balance, 4-m gait speed, each under 2 min | 2023 |
 | Gait <1.0 m/s | Predicts disability and death; >1.2 m/s desired; <0.6 slow, <0.4 very slow | — |
-| Gait <0.8 m/s; TUG >15 s | Fall-risk cutoffs (World Falls Guidelines 2022, not the book) | — |
+| Gait <0.8 m/s; TUG >15 s | Fall-risk cutoffs (World Falls Guidelines 2022) | — |
 | 0.1 m/s in 1 yr | Decline doubles 5-year mortality; gain cuts 8-year mortality 40% | — |
 | SPPB <10 / ≤8 | Disability risk / low performance (sarcopenia severity, EWGSOP2); meaningful change 0.5 small, 1.0 substantial | — |
 | 6-min walk ≥300 m | Community ambulation (>450–500 m tests vigorous reserve); meaningful change 20 / 50 m | — |
@@ -460,7 +458,7 @@ Determine care level and setting, and implement a mobilization plan. Train famil
 
 <details class="study-self-check" data-check-key="50s:5"><summary>What does a TUG time between 20 and 30 seconds signify?</summary>
 
-<strong>Exceeds &lt;20 s community mobility without &gt;30 s dependence</strong>; also meets outside cutoffs (not the book: fall risk ≥12 s CDC STEADI, &gt;15 s World Falls; severe sarcopenia ≥20 s EWGSOP2), warranting sub-task assessment. (<a href="?chapter=50#p744">p. 744</a>)
+<strong>Exceeds &lt;20 s community mobility without &gt;30 s dependence</strong>; it also exceeds current cutoffs (fall risk &gt;15 s, World Falls Guidelines 2022; severe sarcopenia ≥20 s, EWGSOP2), warranting sub-task assessment. (<a href="?chapter=50#p744">p. 744</a>)
 
 </details>
 
