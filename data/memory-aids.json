@@ -10154,12 +10154,12 @@
           {
             "title": "",
             "items": [
-              "Exam 2023 (picture): arms crossed, repeated stands for 30 seconds = chair stand test; one rise then a 3-m walk and turn = TUG (not the book).",
+              "Exam 2023 (picture): arms crossed, repeated stands for 30 seconds = 30-second chair stand test (bedside screen, NEJM 2021); one rise then a 3-m walk and turn = TUG.",
               "Fear of falling can worsen disability even with intact strength; one yes/no question screens it (p. 745)."
             ]
           }
         ],
-        "source": "Hazzard 8e, p745; NEJM mobility-assessment video 2021 (not read on this PC)",
+        "source": "Hazzard 8e, p745; NEJM mobility-assessment video 2021",
         "tested": [
           {
             "sitting": "2023-Jun",
@@ -15977,7 +15977,7 @@
       },
       {
         "title": "Antiplatelet and antithrombotic coronary therapy",
-        "mnemonic": "Prasugrel's three Ps: Past stroke, Past 75, Puny weight; ticagrelor's bleeding warning has no age.",
+        "mnemonic": "Prasugrel's three Ps: Past stroke, Past 75, Puny weight; ticagrelor seems safe past 75.",
         "page": "1139–1140",
         "groups": [
           {
@@ -15989,7 +15989,7 @@
             ]
           }
         ],
-        "source": "Hazzard 8e, p1139–1140; FDA labels prasugrel 2022, ticagrelor 2024",
+        "source": "Hazzard 8e, p1139–1140; ESC acute coronary syndrome guideline 2023; POPular AGE, Lancet 2020",
         "tested": [
           {
             "sitting": "2024-May",
@@ -16881,7 +16881,7 @@
             ]
           }
         ],
-        "source": "Hazzard 8e, p1210–1211; 2024 ACC/AHA PAD Guideline; Israeli Society for Vascular Surgery",
+        "source": "Hazzard 8e, p1210–1211; ESC peripheral arterial and aortic diseases guideline 2024; 2024 American PAD guideline; Israeli Society for Vascular Surgery",
         "revisionGroup": "Peripheral arterial disease"
       },
       {
@@ -16898,7 +16898,7 @@
             ]
           }
         ],
-        "source": "Hazzard 8e, p1211; 2024 ACC/AHA PAD Guideline; 2026 ACC/AHA Dyslipidemia Guideline",
+        "source": "Hazzard 8e, p1211; ESC peripheral arterial and aortic diseases guideline 2024; cilostazol EU product information 2013; Hazzard 8e, Chapter 74, p1141",
         "tested": [
           {
             "sitting": "2024-May",
@@ -19016,7 +19016,7 @@
             ]
           }
         ],
-        "source": "Hazzard 8e, Table 85-4, Figures 85-4 to 85-9, p1315–1324; ACG GERD guideline 2022; AGA PPI deprescribing update 2022; FDA Reglan label 2026; Harrison 22e, pp. 301, 2511",
+        "source": "Hazzard 8e, Table 85-4, Figures 85-4 to 85-9, p1315–1324; ACG GERD guideline 2022; AGA PPI deprescribing update 2022; European Medicines Agency metoclopramide referral 2013; Harrison 22e, pp. 301, 2511",
         "revisionGroup": "Treating reflux and choosing acid suppression"
       },
       {
@@ -20326,7 +20326,7 @@
           {
             "title": "",
             "items": [
-              "Exam answer: zoledronic acid is the only bisphosphonate proven for prostate bone metastases; denosumab works too; pamidronate is not the renal-failure fallback.",
+              "Exam answer: zoledronic acid is the only bisphosphonate proven for prostate bone metastases; denosumab delays the first skeletal event even longer; neither prolongs survival; pamidronate is not the renal-failure fallback.",
               "Hazzard calls denosumab safe in renal insufficiency; the label warns of severe hypocalcemia at creatinine clearance below 30 mL/min."
             ]
           }
@@ -20914,7 +20914,7 @@
       },
       {
         "title": "Advanced keratinocyte therapy and follow-up",
-        "mnemonic": "Hedgehog pills are for basal cell only: vismodegib for metastatic or locally advanced, sonidegib for locally advanced only (FDA label).",
+        "mnemonic": "Hedgehog pills are for basal cell only: vismodegib for metastatic or locally advanced, sonidegib for locally advanced only.",
         "page": "1462–1463",
         "groups": [
           {
@@ -20925,7 +20925,7 @@
             ]
           }
         ],
-        "source": "Hazzard 8e, p1462–1463; FDA labels (Erivedge, Odomzo)",
+        "source": "Hazzard 8e, p1462–1463; product labels (Erivedge, Odomzo)",
         "tested": [
           {
             "sitting": "2023-Jun",
@@ -20966,7 +20966,7 @@
           {
             "title": "",
             "items": [
-              "Biopsy by full-thickness excision with 2-mm margins (or deep saucerization); wide-excision margins then grow with Breslow depth (Key numbers; NCCN via Harrison 22e).",
+              "Biopsy by full-thickness excision with 2-mm margins (or deep saucerization); wide-excision margins then grow with Breslow depth (Key numbers; NCCN; Harrison 22e).",
               "Lentigo maligna spreads down hair follicles beyond what is visible: 5-mm margins often leave tumor, so use margin-controlled excision; fit adults aged 75 or older still benefit from sentinel node biopsy."
             ]
           }
@@ -24436,13 +24436,13 @@
           {
             "title": "",
             "items": [
-              "Exam (2023): eye pain and blurred vision on day 4 without new vesicles still get oral antivirals plus ophthalmology.",
+              "Exam (2023): eye pain and blurred vision on day 4 without new vesicles still get oral antivirals plus urgent ophthalmology.",
               "Exam (2022): zoster in untreated chronic lymphocytic leukemia gets IV acyclovir, not oral valacyclovir.",
               "Topical antivirals do not work at any stage."
             ]
           }
         ],
-        "source": "Hazzard 8e, Chapter 107, Table 107-1, p1727; Harrison 22e, pp852, 1486, 1506–1507; IDSA skin and soft-tissue infection guideline, 2014; acyclovir injection, oral acyclovir and valacyclovir labels",
+        "source": "Hazzard 8e, Chapter 107, Table 107-1, p1727; Harrison 22e, pp852, 1486, 1506–1507; acyclovir injection, oral acyclovir and valacyclovir labels",
         "tested": [
           {
             "sitting": "2022-Jun",
@@ -24622,7 +24622,7 @@
             ]
           }
         ],
-        "source": "Hazzard 8e, Chapter 108, p1733, 1735; Harrison 22e, p1005, 1533, 1546, 1548–1549; WHO 2023; CDC 2026–27",
+        "source": "Hazzard 8e, Chapter 108, p1733, 1735; Harrison 22e, p1005, 1533, 1546, 1548–1549; WHO 2023; Ministry of Health immunization guide: influenza vaccines, August 2026",
         "revisionGroup": "Influenza — Prevention, Outbreaks & Antivirals"
       },
       {
@@ -24639,7 +24639,7 @@
             ]
           }
         ],
-        "source": "Hazzard 8e, Chapter 108, p1734–1735; Harrison 22e, p1488; IDSA 2019",
+        "source": "Hazzard 8e, Chapter 108, p1734–1735; Harrison 22e, p1488; Israeli Ministry of Health outbreak guidance; IDSA 2019",
         "revisionGroup": "Influenza — Prevention, Outbreaks & Antivirals"
       },
       {
@@ -24733,7 +24733,7 @@
             ]
           }
         ],
-        "source": "Hazzard 8e, Chapter 108, p1733, 1735, 1737; Harrison 22e, p1488–1489, 1533, 1537; Walsh, J Infect Dis 2007; CDC RSV adult guidance 2026",
+        "source": "Hazzard 8e, Chapter 108, p1733, 1735, 1737; Harrison 22e, p1488–1489, 1533, 1537; Walsh, J Infect Dis 2007; Ministry of Health immunization guide: RSV vaccines, August 2026",
         "revisionGroup": "RSV"
       },
       {
@@ -24804,7 +24804,7 @@
             "items": [
               "Nasopharyngeal RT-PCR leads; antigen tests are faster but less sensitive, and serology has no role in acute diagnosis.",
               "Dexamethasone lowers mortality only in patients needing oxygen or ventilation.",
-              "Hazzard predates outpatient nirmatrelvir–ritonavir and remdesivir; check ritonavir drug interactions."
+              "Current practice: early outpatient nirmatrelvir–ritonavir or remdesivir for high-risk older adults; check ritonavir drug interactions."
             ]
           }
         ],

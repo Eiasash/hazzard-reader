@@ -15272,7 +15272,7 @@
     "id": "ch108-study-recall-9",
     "chapter": "108",
     "front": "Which clinical features help distinguish RSV from influenza in older adults, and how do current adult RSV vaccine recommendations differ from Hazzard?",
-    "back": "RSV shows less fever and more wheezing (on examination 82% vs 68% in Walsh 2007); Hazzard lists no licensed vaccine, whereas US CDC (2026) gives one non-annual dose to all adults 75 or older and to those aged 50–74 at increased risk. (p. 1737)",
+    "back": "RSV shows less fever and more wheezing (on examination 82% vs 68% in Walsh 2007); Hazzard lists no licensed vaccine, whereas Israel's Ministry of Health (2026) now advises one dose from age 60 by shared decision, especially with chronic heart or lung disease, frailty, or institutional residence. (p. 1737; Ministry of Health, 2026)",
     "questionIds": [],
     "recallKeys": [
       "108s:recall-9"
@@ -16351,7 +16351,7 @@
     "id": "ch88-study-recall-2",
     "chapter": "88",
     "front": "How can loss of telomere function promote malignancy, and when does telomere shortening actually begin?",
-    "back": "Telomere loss drives instability; Hazzard dates functional decline from age 30 at about 1% a year, as unprotected ends cause oncogenic or tumor-suppressor mutations (newer data show shortening from early childhood — Frenck 1998). (p. 1383)",
+    "back": "Telomeres shorten as cells age (in Hazzard, by about 1% a year from age 30), and the loss drives genetic instability, as unprotected ends cause oncogenic or tumor-suppressor mutations (newer data show shortening from early childhood — Frenck 1998). (p. 1383)",
     "questionIds": [],
     "recallKeys": [
       "88s:recall-2"
@@ -16493,8 +16493,8 @@
   {
     "id": "ch88-study-recall-13",
     "chapter": "88",
-    "front": "Which drugs fit refractory advanced-cancer nausea, cancer depression with cardiac disease/BPH/glaucoma, and depression with poor appetite and sleep?",
-    "back": "Haloperidol (nausea), an SSRI such as sertraline or citalopram (depression), mirtazapine (mood, appetite and sleep together), sparing tricyclic cardiac, prostate and glaucoma harm; Beers 2023 adds: avoid paroxetine. (pp. 1391–1392)",
+    "front": "Which drugs fit refractory advanced-cancer nausea, cancer depression with cardiac disease/BPH/glaucoma, depression with poor appetite and sleep, and anorexia without depression?",
+    "back": "Haloperidol (nausea), an SSRI such as sertraline or citalopram (depression), mirtazapine (mood, appetite and sleep together), and low-dose olanzapine 2.5 mg nightly for anorexia without depression, sparing tricyclic cardiac, prostate and glaucoma harm; Beers 2023 adds: avoid paroxetine. (pp. 1391–1392; olanzapine: ASCO 2023)",
     "questionIds": [],
     "recallKeys": [
       "88s:recall-13"
@@ -18553,7 +18553,7 @@
     "id": "ch50-study-5",
     "chapter": "50",
     "front": "What does a TUG time between 20 and 30 seconds signify?",
-    "back": "Exceeds <20 s community mobility without >30 s dependence; also meets outside cutoffs (not the book: fall risk ≥12 s CDC STEADI, >15 s World Falls; severe sarcopenia ≥20 s EWGSOP2), warranting sub-task assessment. (p. 744)",
+    "back": "Exceeds <20 s community mobility without >30 s dependence; it also exceeds current cutoffs (fall risk >15 s, World Falls Guidelines 2022; severe sarcopenia ≥20 s, EWGSOP2), warranting sub-task assessment. (p. 744)",
     "questionIds": [],
     "recallKeys": [
       "50s:5"
@@ -19608,7 +19608,7 @@
     "id": "ch74-study-recall-3",
     "chapter": "74",
     "front": "How does the boxed warning for prasugrel differ from ticagrelor, and what did POPular AGE show in older NSTE-ACS patients?",
-    "back": "Prasugrel: boxed warning at ≥75y, prior stroke, or low body mass index; ticagrelor seems safe at ≥75y (labels: prasugrel contraindicated after stroke/TIA, consider 5 mg if <60 kg; ticagrelor's bleeding warning has no age cutoff). POPular AGE (≥70y, not the book): clopidogrel cut bleeding (18% vs 24%), noninferior. (p. 1140)",
+    "back": "Prasugrel: boxed warning at ≥75y, prior stroke, or low body mass index; ticagrelor seems safe at ≥75y (ESC 2023: prior stroke contraindicates prasugrel; 5 mg if <60 kg, or at ≥75y if it must be used). POPular AGE (≥70y, Lancet 2020): clopidogrel cut bleeding (18% vs 24%), noninferior. (p. 1140)",
     "questionIds": [],
     "recallKeys": [
       "74s:recall-3"
@@ -19621,7 +19621,7 @@
     "id": "ch74-study-recall-4",
     "chapter": "74",
     "front": "What does Hazzard teach about statins at age ≥75 for secondary versus primary prevention, and what did STAREE add?",
-    "back": "Secondary prevention: moderate-intensity statins cut events at ≥75y; continue a tolerated high-intensity statin. Primary prevention >75y: no significant benefit in CTT (RR 0.92, 0.73–1.16), Class IIb at LDL-C 1.8–4.9 mmol/L, time to benefit ≥2.5y. STAREE (≥70y, atorvastatin 40 mg; NEJM 2026, not the book): MACE HR 0.70, no longer disability-free survival. (pp. 1141–1142)",
+    "back": "Secondary prevention: moderate-intensity statins cut events at ≥75y; continue a tolerated high-intensity statin. Primary prevention >75y: no significant benefit in CTT (RR 0.92, 0.73–1.16), Class IIb at LDL-C 1.8–4.9 mmol/L, time to benefit ≥2.5y. STAREE (≥70y, atorvastatin 40 mg; NEJM 2026): MACE HR 0.70, but it did not prolong disability-free survival. (pp. 1141–1142)",
     "questionIds": [],
     "recallKeys": [
       "74s:recall-4"
@@ -19633,8 +19633,8 @@
   {
     "id": "ch74-study-recall-5",
     "chapter": "74",
-    "front": "What are the major Class 1 and Class 2a updates in the 2025 ACC/AHA ACS Guideline relevant to older adults?",
-    "back": "Class 1: transradial access, complete multivessel revascularization, IVUS/OCT, non-statin if LDL-C ≥1.8 mmol/L (70 mg/dL), ticagrelor monotherapy ≥1mo (cuts bleeding); Class 2a: Impella CP in STEMI shock — 2025 ACC/AHA ACS guideline, not the book. (p. 1145)",
+    "front": "What does the ESC 2023 acute coronary syndrome guideline recommend on access, revascularization, and lipids for older adults?",
+    "back": "Radial access preferred; complete revascularization in STEMI with multivessel disease (culprit only in shock); intravascular imaging should be considered; LDL-C <1.4 mmol/L (55 mg/dL) with ≥50% fall, adding ezetimibe then a PCSK9 inhibitor; routine balloon pump not recommended in shock; shorter DAPT or clopidogrel de-escalation cuts bleeding. (ESC 2023; p. 1145)",
     "questionIds": [],
     "recallKeys": [
       "74s:recall-5"
@@ -19712,7 +19712,7 @@
     "id": "ch74-study-recall-11",
     "chapter": "74",
     "front": "What enoxaparin dose adjustment applies to STEMI patients aged ≥75 years who receive fibrinolysis?",
-    "back": "Omit IV bolus; give 0.75 mg/kg SC q12h (max 75 mg first 2 doses), or 1 mg/kg SC daily if CrCl <30 mL/min — 2025 ACC/AHA ACS guideline, not the book; Hazzard warns that renal clearance invites LMWH overdosing and bleeding. (p. 1140)",
+    "back": "Omit IV bolus; give 0.75 mg/kg SC q12h (max 75 mg first 2 doses), or 1 mg/kg SC daily if CrCl <30 mL/min (enoxaparin EU summary of product characteristics; ESC 2023); Hazzard warns that renal clearance invites LMWH overdosing and bleeding. (p. 1140)",
     "questionIds": [],
     "recallKeys": [
       "74s:recall-11"
@@ -19738,7 +19738,7 @@
     "id": "ch74-study-recall-13",
     "chapter": "74",
     "front": "What did TACTICS-TIMI 18 versus SENIOR-RITA show for early invasive management in older NSTEMI patients?",
-    "back": "TACTICS-TIMI 18 (≤48h) cut 30-day death/MI by 44% (≥65y) and 56% (>75y); SENIOR-RITA (≥75y, 4.1y; not the book) was neutral (25.6% vs 26.3%) with fewer MIs/revascularizations. (p. 1144)",
+    "back": "TACTICS-TIMI 18 (≤48h) cut 30-day death/MI by 44% (≥65y) and 56% (>75y); SENIOR-RITA (≥75y, 4.1y; current practice) was neutral (25.6% vs 26.3%) with fewer MIs/revascularizations. (p. 1144)",
     "questionIds": [],
     "recallKeys": [
       "74s:recall-13"
@@ -21038,7 +21038,7 @@
     "id": "ch107-study-17",
     "chapter": "107",
     "front": "Why is oral valacyclovir wrong for disseminated zoster in an immunocompromised host?",
-    "back": "Efficacy and safety are unestablished for disseminated or immunocompromised zoster; reserve oral therapy for mild transient immunosuppression or step-down after IV acyclovir. (Table 107-1, p. 1727; IDSA 2014; valacyclovir label)",
+    "back": "Efficacy and safety are unestablished for disseminated or immunocompromised zoster; reserve oral therapy for mild or low-risk immune compromise, or step-down after starting with IV acyclovir. (Table 107-1, p. 1727; Harrison 22e, p. 1507; valacyclovir label)",
     "questionIds": [],
     "recallKeys": [
       "107s:17"
@@ -21051,7 +21051,7 @@
     "id": "ch107-study-18",
     "chapter": "107",
     "front": "What is the recombinant zoster vaccine recommendation for immunocompromised adults today?",
-    "back": "Two doses for immunocompromised adults, in Israel's basket from age 18 (CDC: from 19), with the second dose 1–2 months after the first when protection is needed before immunosuppression; Hazzard predates this and gives no formal recommendation. (Ministry of Health, 2025; CDC, 2024; p. 1730)",
+    "back": "Two doses for immunocompromised adults, in Israel's basket from age 18, with the second dose 1–2 months after the first when protection is needed before immunosuppression. (Ministry of Health, 2025; Shingrix EU summary of product characteristics; p. 1730)",
     "questionIds": [],
     "recallKeys": [
       "107s:18"
@@ -21063,8 +21063,8 @@
   {
     "id": "ch107-study-19",
     "chapter": "107",
-    "front": "What efficacy did RZV show by age, and what does the book's efficacy chart misprint?",
-    "back": "96.6% (50–59), 97.4% (60–69), 91.3% (70–79), and 91.4% (≥80); the book's Figure 107-4 prints 97.2% and 96.6% for the two youngest groups. (pp. 1728–1729; Shingrix label, 2026)",
+    "front": "What efficacy did RZV show by age?",
+    "back": "96.6% (50–59), 97.4% (60–69), 91.3% (70–79), and 91.4% (≥80); the adjuvanted vaccine keeps >91% protection even in the oldest groups, despite age-related immunosenescence. (pp. 1728–1729; Shingrix EU summary of product characteristics)",
     "questionIds": [],
     "recallKeys": [
       "107s:19"
@@ -21364,7 +21364,7 @@
     "id": "ch93-study-recall-14",
     "chapter": "93",
     "front": "What proportion of melanomas arise de novo versus from preexisting nevi, and what are the standard wide-excision margins by Breslow depth?",
-    "back": "~Two-thirds arise de novo, one-third from nevi; margins: 0.5–1.0 cm (in situ), 1 cm (≤1.0 mm), 1–2 cm (>1.0–2.0 mm), 2 cm (>2.0 mm). (p. 1464; margins from NCCN via Harrison 22e, p. 603)",
+    "back": "~Two-thirds arise de novo, one-third from nevi; margins: 0.5–1.0 cm (in situ), 1 cm (≤1.0 mm), 1–2 cm (>1.0–2.0 mm), 2 cm (>2.0 mm). (p. 1464; margins: NCCN; Harrison 22e, p. 603)",
     "questionIds": [],
     "recallKeys": [
       "93s:recall-14"
@@ -21403,7 +21403,7 @@
     "id": "ch78-study-recall-2",
     "chapter": "78",
     "front": "What are the resting ABI categories, what do you measure if ABI exceeds 1.40, and what is the major contraindication to cilostazol?",
-    "back": "ABI ≤0.90 abnormal, 0.91–0.99 borderline, 1.00–1.40 normal, >1.40 noncompressible (toe-brachial index ≤0.70); cilostazol is contraindicated in any heart failure (PDE-III inhibitor; ≤50% walking gain). (ACC/AHA PAD guideline, 2024; Hazzard advises only caution in heart failure, p. 1211)",
+    "back": "ABI ≤0.90 confirms PAD (0.91–0.99 borderline, 1.00–1.40 normal), >1.40 noncompressible (toe-brachial index ≤0.70); cilostazol is contraindicated in congestive heart failure (PDE-III inhibitor; ≤50% walking gain). (ESC 2024; cilostazol EU product information; Hazzard advises only caution in heart failure, p. 1211)",
     "questionIds": [],
     "recallKeys": [
       "78s:recall-2"
@@ -21429,7 +21429,7 @@
     "id": "ch78-study-recall-4",
     "chapter": "78",
     "front": "What are the surveillance intervals and elective repair thresholds for an asymptomatic AAA, and what overrides routine surveillance?",
-    "back": "Surveil 3.0–3.9 cm every 3 years, 4.0–4.9 cm yearly, 5.0–5.4 cm every 6 months; repair >5.5 cm (men), >5.0 cm (women) or growth >0.5 cm in 6 months; any possibly related symptom prompts repeat imaging (ACC/AHA 2022 scans women 6-monthly from 4.5 cm). (p. 1215)",
+    "back": "Surveil 3.0–3.9 cm every 3 years, 4.0–4.9 cm yearly, 5.0–5.4 cm every 6 months; repair >5.5 cm (men), >5.0 cm (women) or growth >0.5 cm in 6 months; any possibly related symptom prompts repeat imaging (ESC 2024 repairs at ≥5.5 cm in men and ≥5.0 cm in women; the 2022 American aortic guideline scans women 6-monthly from 4.5 cm). (p. 1215)",
     "questionIds": [],
     "recallKeys": [
       "78s:recall-4"
@@ -22199,7 +22199,7 @@
     "id": "ch90-study-13",
     "chapter": "90",
     "front": "What does denosumab target, and what outcome did the comparison assess?",
-    "back": "RANK ligand; skeletal-related event prevention in metastatic castration-resistant disease; noninferior to zoledronic acid, delaying first events longer with similar survival. (p. 1418)",
+    "back": "RANK ligand; skeletal-related event prevention in metastatic castration-resistant disease; superior to zoledronic acid in delaying the first event (Hazzard says noninferior), with similar survival. (p. 1418; Fizazi, Lancet 2011)",
     "questionIds": [],
     "recallKeys": [
       "90s:13"

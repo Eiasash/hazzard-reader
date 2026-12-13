@@ -40,9 +40,9 @@ Most risk factors carry relative risks from 1.1 to over 4. One affected first-de
 
 The commonest hereditary mutations affect breast cancer genes 1 and 2 (BRCA1 and BRCA2) and PALB2. Rarer mutations involve ATM, TP53, PTEN, and CHEK2. Genetic, hormonal, and environmental modifiers influence penetrance.
 
-> Current practice (not the book): The American Society of Clinical Oncology (ASCO) and the Society of Surgical Oncology recommend considering germline testing for breast cancer diagnosed before 65. Older patients are offered testing for Ashkenazi Jewish ancestry, multiple or triple-negative breast cancers, or a close relative with early-onset, male, ovarian, pancreatic, or metastatic prostate cancer — Harrison 22e, pp. 633–634.
+> Current practice (not the book): Offer BRCA1/2 germline testing to every patient newly diagnosed with breast cancer at 65 or younger. Older patients are offered testing for Ashkenazi Jewish ancestry, multiple or triple-negative breast cancers, eligibility for poly(ADP-ribose) polymerase (PARP) inhibitor therapy, or a close relative with early-onset, male, ovarian, pancreatic, or metastatic prostate cancer — American Society of Clinical Oncology–Society of Surgical Oncology guideline (Bedrosian et al., J Clin Oncol 2024); Harrison 22e, pp. 633–634.
 
-<p class="section-sources">Sources: <a href="?chapter=89#p1395">Hazzard p. 1395–1396</a>; Harrison 22e, pp. 633–634 (relative risks, gene share, germline testing), p. 3145 (hormone therapy).</p>
+<p class="section-sources">Sources: <a href="?chapter=89#p1395">Hazzard p. 1395–1396</a>; Harrison 22e, pp. 633–634 (relative risks, gene share, germline testing), p. 3145 (hormone therapy); Bedrosian et al., <em>J Clin Oncol</em> 2024 (germline testing age).</p>
 
 ## Histology and tumor biology in older women
 

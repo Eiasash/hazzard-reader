@@ -212,6 +212,8 @@ Both symptoms severely impair sleep, bathing, and dressing. Ask specifically whe
 
 Eye pain or blurred vision with a forehead or facial rash signals **ocular involvement**, which requires ophthalmology consultation.
 
+> Current practice (not the book): Vesicles on the tip or side of the nose (**Hutchinson sign**, nasociliary branch of V1) predict ophthalmic zoster and an urgent threat to sight. Refer ophthalmic zoster to an ophthalmologist urgently — Harrison 22e, pp. 224, 1506–1507.
+
 ### Other cranial and motor nerves
 
 Third-division trigeminal (V3) zoster affects the mandible and mouth. Cranial nerves IX and X involvement produces pharyngeal or laryngeal lesions. **Ramsay Hunt syndrome** (cranial nerves VII and VIII) combines facial palsy with ear or palatal vesicles. It can also cause tinnitus, vertigo, deafness, and imbalance.
@@ -253,7 +255,7 @@ Severe immune compromise requires **IV acyclovir 10 mg/kg every 8 hours** for 7 
 
 ### Severe immune compromise and disseminated zoster
 
-Transplant recipients, cancer patients (especially lymphoproliferative), and disseminated zoster start **IV acyclovir 10 mg/kg every 8 hours** to curb visceral spread (Harrison 22e). The valacyclovir label states that efficacy and safety are not established in immunocompromised patients. Reserve oral therapy for mild disease with transient immunosuppression or to complete treatment after response to IV acyclovir (IDSA 2014).
+Transplant recipients, cancer patients (especially lymphoproliferative), and disseminated zoster start **IV acyclovir 10 mg/kg every 8 hours** to curb visceral spread (Harrison 22e). The valacyclovir label states that efficacy and safety are not established in immunocompromised patients. Reserve oral therapy for mild or low-risk immune compromise, or to complete treatment after starting with IV acyclovir (Harrison 22e).
 
 **Chronic lymphocytic leukemia (CLL)** impairs immunity even without treatment: T-cell dysfunction, and hypogammaglobulinemia in about 85% at some time in the disease (Harrison 22e, p. 852). Without antiviral therapy, about 40% of patients with Hodgkin or non-Hodgkin lymphoma and zoster develop cutaneous dissemination, which raises the risk of pneumonitis, meningoencephalitis, or hepatitis (Harrison 22e, p. 1506).
 
@@ -265,7 +267,7 @@ Infuse **IV acyclovir 10 mg/kg over 1 hour every 8 hours** with adequate hydrati
 
 Acyclovir and valacyclovir undergo renal clearance, so excessive doses cause **nephrotoxicity and neurotoxicity** in older adults. Neurotoxicity presents as agitation, confusion, or hallucinations. Adjust the dosing interval to kidney function and verify the patient can manage five-times-daily dosing.
 
-**Herpes zoster antiviral dosing adjusted by kidney function (drug labels, not the book)**
+**Herpes zoster antiviral dosing adjusted by kidney function (drug labels)**
 
 | Drug | Creatinine clearance (mL/min or mL/min/1.73 m²) | Zoster regimen |
 | :--- | :--- | :--- |
@@ -286,7 +288,7 @@ yes: Start IV acyclovir 10 mg/kg every 8 hours for 7 to 10 days with renal adjus
 no: Start oral acyclovir 800 mg five times daily, valacyclovir 1 g every 8 hours, or famciclovir 500 mg every 8 hours for 7 days (7 to 10 days in mild compromise) within 72 hours, or even beyond 72 hours for ophthalmic zoster or ongoing new vesicles; add urgent ophthalmology for ocular signs (p. 1727–1728)
 ```
 
-<p class="section-sources">Sources: <a href="?chapter=107#p1725">Hazzard p. 1725</a>, <a href="?chapter=107#p1727">1727–1728</a>; Harrison 22e, pp. 852, 1486, 1506–1507; IDSA skin and soft-tissue infection guideline, 2014; acyclovir injection, oral acyclovir and valacyclovir labels</p>
+<p class="section-sources">Sources: <a href="?chapter=107#p1725">Hazzard p. 1725</a>, <a href="?chapter=107#p1727">1727–1728</a>; Harrison 22e, pp. 224, 852, 1486, 1506–1507; acyclovir injection, oral acyclovir and valacyclovir labels</p>
 
 ## Pain: analgesics, corticosteroids and adjuvants
 
@@ -349,7 +351,7 @@ Counsel patients that most symptoms (pain, myalgia, fatigue, headache, chills, f
 
 Reconstitute lyophilized gE with liquid adjuvant and inject **0.5 mL intramuscularly (IM)**. Give two doses 2 to 6 months apart, and never restart the series if a dose is late. Do not screen for prior varicella or zoster before vaccination. RZV can be coadministered with influenza, pneumococcal, and tetanus-diphtheria-acellular pertussis (Tdap) vaccines.
 
-> Current practice (not the book): Israel's Ministry of Health recommends two RZV doses above age 50; the health basket covers it from age 65, or from 18 for immunocompromised people, with a co-payment — Ministry of Health, shingles vaccine page, 2025. For adults who are or will be immunosuppressed, the second dose can be given 1–2 months after the first — CDC, 2024.
+> Current practice (not the book): Israel's Ministry of Health recommends two RZV doses above age 50; the health basket covers it from age 65, or from 18 for immunocompromised people, with a co-payment — Ministry of Health, shingles vaccine page, 2025. For adults who are or may become immunosuppressed and need a shorter schedule, the second dose can be given 1–2 months after the first — Shingrix EU summary of product characteristics (EMA).
 
 ### Immunocompromised adults
 
@@ -392,12 +394,12 @@ Hematopoietic stem cell transplant (prospective) | 68% | p. 1730
 | 10 mg/kg IV q8h × 7–10 d | IV acyclovir for severe immunocompromise/disseminated (≈ 700 mg for 70 kg, calculated) | 2022 |
 | ≥90 days | Pain duration after rash onset defining postherpetic neuralgia (PHN) | 2021 |
 | 2 doses, 2–6 mo apart | Recombinant zoster vaccine (RZV) schedule from age ≥50 yr | 2020 |
-| Age 13–64 / 15–65 yr | One-time HIV screening (two US panels; another extends to 75); test at any age for indicator conditions | — |
+| Age 13–15 to 64–65 yr | One-time routine HIV screening in Hazzard (up to 75 in one recommendation); test at any age for indicator conditions | — |
 | ~5–7 days | HIV-1 RNA polymerase chain reaction (PCR) detects acute HIV earlier than p24 antigen | — |
 | >500 cells/µL | Target CD4+ count on antiretroviral therapy (ART; start at any CD4) | — |
 | ~6 mo / ≥12 mo | Viral load / CD4 check interval once suppressed 6–12 mo (>350–500 cells/µL) | — |
 | Age 50 yr | Clinical HIV aging onset (~5 yr biologically older; screen bone/frailty) | — |
-| Age 40–75 yr | Pitavastatin 4 mg in HIV at low-to-moderate cardiovascular risk: hazard ratio 0.65 for major events (REPRIEVE 2023, not the book) | — |
+| Age 40–75 yr | Pitavastatin 4 mg in HIV at low-to-moderate cardiovascular risk: hazard ratio 0.65 for major events (REPRIEVE 2023) | — |
 | >800% | Atorvastatin exposure rise with protease inhibitors (avoid co-administration) | — |
 | 1 g q8h / 500 mg q8h | Oral valacyclovir / famciclovir × 7 d (7–10 d mild compromise) | — |
 | CrCl 30–49 / 10–25 mL/min | Creatinine clearance (CrCl) cutoffs for valacyclovir q12h / oral acyclovir q8h (labels) | — |
@@ -526,19 +528,19 @@ Hematopoietic stem cell transplant (prospective) | 68% | p. 1730
 
 <details class="study-self-check" data-check-key="107s:17"><summary>Why is oral valacyclovir wrong for disseminated zoster in an immunocompromised host?</summary>
 
-<strong>Efficacy and safety are unestablished for disseminated or immunocompromised zoster</strong>; reserve oral therapy for mild transient immunosuppression or step-down after IV acyclovir. (Table 107-1, p. 1727; IDSA 2014; valacyclovir label)
+<strong>Efficacy and safety are unestablished for disseminated or immunocompromised zoster</strong>; reserve oral therapy for mild or low-risk immune compromise, or step-down after starting with IV acyclovir. (Table 107-1, p. 1727; Harrison 22e, p. 1507; valacyclovir label)
 
 </details>
 
 <details class="study-self-check" data-check-key="107s:18"><summary>What is the recombinant zoster vaccine recommendation for immunocompromised adults today?</summary>
 
-<strong>Two doses for immunocompromised adults, in Israel's basket from age 18 (CDC: from 19)</strong>, with the second dose 1–2 months after the first when protection is needed before immunosuppression; Hazzard predates this and gives no formal recommendation. (Ministry of Health, 2025; CDC, 2024; <a href="?chapter=107#p1730">p. 1730</a>)
+<strong>Two doses for immunocompromised adults, in Israel's basket from age 18</strong>, with the second dose 1–2 months after the first when protection is needed before immunosuppression. (Ministry of Health, 2025; Shingrix EU summary of product characteristics; <a href="?chapter=107#p1730">p. 1730</a>)
 
 </details>
 
-<details class="study-self-check" data-check-key="107s:19"><summary>What efficacy did RZV show by age, and what does the book's efficacy chart misprint?</summary>
+<details class="study-self-check" data-check-key="107s:19"><summary>What efficacy did RZV show by age?</summary>
 
-<strong>96.6% (50–59), 97.4% (60–69), 91.3% (70–79), and 91.4% (≥80)</strong>; the book's Figure 107-4 prints 97.2% and 96.6% for the two youngest groups. (pp. 1728–1729; Shingrix label, 2026)
+<strong>96.6% (50–59), 97.4% (60–69), 91.3% (70–79), and 91.4% (≥80)</strong>; the adjuvanted vaccine keeps >91% protection even in the oldest groups, despite age-related immunosenescence. (pp. 1728–1729; Shingrix EU summary of product characteristics)
 
 </details>
 

@@ -55,7 +55,7 @@ no: Suspect neuropathy (prolonged MUAPs), myasthenia gravis, or sporadic IBM (as
 
 ## Idiopathic inflammatory myopathies
 
-Idiopathic inflammatory myopathies (IIMs) are the most common cause of primary myopathy in older adults. The **2017 European League Against Rheumatism (EULAR)/American College of Rheumatology (ACR) criteria** combine up to 16 clinical, serologic, and biopsy variables. The score gives a probability graded definite, probable, or possible; Hazzard prints no cutoffs. The 2017 criteria paper sets definite IIM at 90% or greater, probable at 55% or greater (the recommended minimum to classify), and possible at 50% to under 55% (Lundberg, Ann Rheum Dis 2017).
+Idiopathic inflammatory myopathies (IIMs) are the most common cause of primary myopathy in older adults. The **2017 European League Against Rheumatism (EULAR)/American College of Rheumatology (ACR) criteria** combine up to 16 clinical, serologic, and biopsy variables. The score gives a probability of IIM: definite at 90% or greater, probable at 55% or greater (the recommended minimum to classify), and possible at 50% to under 55% (Lundberg, Ann Rheum Dis 2017).
 
 ### Dermatomyositis and myositis-specific autoantibodies
 
@@ -79,7 +79,7 @@ Classic **dermatomyositis (DM)** causes subacute symmetric proximal weakness, el
 
 **Biopsy and malignancy in DM.** Capillary injury with membrane attack complex (MAC) deposition around small vessels is the earliest biopsy finding. Biopsy also shows perifascicular atrophy and perimysial or perivascular CD4+ T-cell inflammation. Hazzard calls increased major histocompatibility complex (MHC) class I expression pathognomonic for polymyositis (PM) and DM. About 15% of adult DM patients, especially past age 40, have or later develop a cancer, notably ovarian, lung, pancreatic, stomach, or colorectal; complete sex-specific routine screening and investigate any abnormal sign or symptom.
 
-> Current practice (not the book): DM infiltrates hold mainly macrophages, B cells, and plasmacytoid dendritic cells. Perifascicular atrophy appears in perhaps only half, whereas myxovirus resistance protein A (MxA) staining is more sensitive and highly specific — Harrison 22e, 2025.
+> Current practice (not the book): DM infiltrates hold mainly macrophages, B cells, and plasmacytoid dendritic cells. Perifascicular atrophy appears in perhaps only half, whereas myxovirus resistance protein A (MxA) staining is more sensitive and highly specific. MHC class I is also raised in other inflammatory myopathies (necrotizing myopathy, antisynthetase syndrome, inclusion body myositis), so MxA is the more specific stain — Harrison 22e, 2025.
 
 ### Polymyositis, immune-mediated necrotizing myopathy, and antisynthetase syndrome
 
@@ -189,6 +189,8 @@ Persistent weakness or hyperCKemia after stopping a statin signals another myopa
 
 **Immune checkpoint inhibitors (ICIs)** include three antibody classes. Myositis was the most common neuromuscular immune-related adverse event in a multicenter cancer registry, with concomitant myocarditis in 32%. The registry also recorded isolated myocarditis, myasthenia gravis, PMR, neuroradiculopathy, and asymptomatic CK elevation.
 
+> Current practice (not the book): In ICI myositis, always screen for myocarditis (troponin, ECG) and for myasthenia overlap (ptosis, diplopia, bulbar weakness; acetylcholine receptor antibodies), and hold the ICI; most patients also need glucocorticoids or intravenous immunoglobulin — Harrison 22e, 2025.
+
 - **Anti-programmed cell death receptor 1 (PD-1):** nivolumab, pembrolizumab, cemiplimab, dostarlimab.
 - **Anti-programmed cell death ligand 1 (PD-L1):** atezolizumab, avelumab, durvalumab.
 - **Anti-cytotoxic T-lymphocyte-associated protein 4 (CTLA-4):** ipilimumab.
@@ -273,6 +275,8 @@ Two independent pathways drive GCA inflammation. The **interleukin-17 (IL-17)/T 
 ### Clinical features
 
 GCA causes ischemic, constitutional, and large-vessel symptoms. Large-vessel vasculitis occurs in 25%; aortic involvement can cause aneurysm and possibly rupture, usually years after onset when the disease seems inactive.
+
+> Current practice (not the book): People with GCA are about 18 times more likely than the general population to develop a thoracic aortic aneurysm — Harrison 22e, 2025.
 
 - **Cranial and ischemic:** headache (65%), jaw claudication (45%), visual disturbance (30%), and permanent visual loss (10%–15%).
 - **Other claudication and respiratory:** swallowing (8%), tongue (6%), or limb claudication (4%), plus cough or sore throat (4%).
@@ -384,7 +388,7 @@ Obtain temporal artery biopsy (minimum 1 cm, preferably >2 cm) ideally within 1 
 | 6 mo (up to 4 yr) | Median statin myopathy onset; resolves 2–3 mo after stopping | 2020 |
 | >10× upper limit of normal | CK level at which to stop the statin | — |
 | >6% (<6% normal) | 24-hour urine creatinuria in corticosteroid myopathy (normal CK) | — |
-| ≤12× normal (~20% normal) | CK in most sporadic inclusion body myositis (most common inflammatory myopathy >50 yr; men 2–3×) | — |
+| CK ≤12× ULN; normal in ~20% | Sporadic inclusion body myositis, most patients (most common inflammatory myopathy >50 yr; men 2–3×) | — |
 | 32% | Immune checkpoint inhibitor myositis with concomitant myocarditis | — |
 | 6%–10% (90% statin >50 yr) | Anti-3-hydroxy-3-methylglutaryl-coenzyme A reductase (anti-HMGCR) necrotizing myopathy among inflammatory myopathies; screen it and seronegative cases for cancer | — |
 | 5%–10% | Anti-signal recognition particle (anti-SRP) necrotizing myopathy (high CK, dysphagia); screen all for myocarditis | — |
