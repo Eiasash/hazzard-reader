@@ -181,7 +181,9 @@ window.HazzardStats=(()=>{
   // The progress lines of Home and Progress, one count (measure): past-exam and practice questions answered at least once,
   // and today's answers split into new and reviews.
   function progressCounts(m){
-    const coverage=officialCoverage(m),practice=m.measure(m.all.filter(q=>q.kind==='practice'&&!M().excluded(q.id)&&m.eligible(q)));
+    // The practice line needs only how many are answered (HazzardMCQ.answered), not first-try results: Home stays as fast as before.
+    const coverage=officialCoverage(m),pool=m.all.filter(q=>q.kind==='practice'&&!M().excluded(q.id)&&m.eligible(q));
+    const practice={total:pool.length,answered:pool.filter(q=>m.live.has(q.id)&&m.answered(q)).length};
     let today=null;try{today=M().answeredToday();}catch{}
     return {coverage,past:m.measure(coverage.available),practice,today};
   }
