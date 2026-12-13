@@ -38,7 +38,7 @@ Measure function at the exact level where difficulty occurs. Impaired balance or
 
 Begin with the denominator when interpreting demographic change. An older population can grow in absolute numbers without increasing its share of the total population. **Population aging** means the age distribution itself shifts upward as fertility falls and survival improves.
 
-In Table 2-1, the share aged 65+ rose from 4.1% around 1900 to about 12% around 2000. Always separate observed past counts from projections built on demographic assumptions. Rapid drops in mortality and fertility can age a country within a few generations. This leaves less time to build long-term care (LTC) services.
+In Israel, people aged 65+ were about 4% of residents at the state's founding, and their share has since more than tripled (Central Bureau of Statistics (CBS) 2026; current figures in the Israel section). Always separate observed past counts from projections built on demographic assumptions. Rapid drops in mortality and fertility can age a country within a few generations. This leaves less time to build long-term care (LTC) services.
 
 Global aging varies widely by region (Figure 2-1). Europe holds 9 of the 10 oldest countries, while Japan ranks first. Europe's share aged 65+ will rise from 16.3% in 2010 to 27.9% in 2050. Europe also has the lowest fertility at 1.6 children per woman.
 
@@ -48,25 +48,17 @@ Africa has the lowest older share, rising from 3.4% in 2010 to 6.7% in 2050. Its
 
 Figure 2-2 illustrates **rectangularization of the survival curve**. Combined early-life and late-life health gains allow more people to reach old age:
 - Early-life gains from sanitation, antimicrobials, and vaccines
-- Later-life reductions in smoking, cardiovascular disease, and cancer
+- Later-life gains from less smoking and better treatment of cardiovascular disease and cancer
 
 Several forces threaten these survival gains. Obesity, health inequities, and coronavirus disease 2019 (COVID-19) all slow progress. Living longer also does not guarantee fewer years lived with disease.
 
-**Male and female life expectancy at key age benchmarks**
-
-| Age Benchmark | Males (2017) | Females (2017) |
-| --- | --- | --- |
-| At birth | 76 years | 81 years |
-| At age 65 (remaining) | 18 years | 21 years |
-| At age 85 (remaining) | 5.9 years | 7 years |
-
-Life expectancy at a given age is conditional on surviving to that age (Table 2-2). Subtracting 85 from life expectancy at birth gives a nonsensical answer. An 85-year-old has already survived earlier mortality risks. These figures are population averages that vary widely with health and social conditions.
+Life expectancy at a given age is conditional on surviving to that age (Table 2-2). Subtracting 85 from life expectancy at birth gives a nonsensical answer. An 85-year-old has already survived earlier mortality risks, so survivors to old age have a higher expected age at death than newborns of the same year. These figures are population averages that vary widely with health and social conditions.
 
 ### Extreme longevity and compression of morbidity
 
 Extreme longevity studies require validated age records and an appropriate birth-cohort comparison. In the New England Centenarian Study, centenarian siblings were 8 to 17 times more likely to reach 100. Heritability was estimated at 0.33 to 0.48.
 
-Polymorphisms in **Apolipoprotein E (APOE)** and FOXO3 associate consistently with extreme longevity. By contrast, geographic clusters such as Sardinia lack a validated causal explanation.
+Polymorphisms in **Apolipoprotein E (APOE)** and forkhead box O3 (FOXO3) associate consistently with extreme longevity. By contrast, geographic clusters such as Sardinia lack a validated causal explanation.
 
 Fries's **compression of morbidity** hypothesis proposes expanding health span so illness compresses near death. Data near the human lifespan limit support this, though general-population compression remains debated. Most centenarians remain disability-free until their 90s. Supercentenarians aged 105+ show markedly less disability and disease than those dying younger.
 
@@ -85,25 +77,25 @@ yes: Identify a period effect driven by a calendar-time event such as a pandemic
 no: Distinguish an age effect (rising with growing older in every cohort) from a birth-cohort effect (differing by birth year and shared early-life exposures) (p. 26–27)
 ```
 
-Figures 2-4 and 2-5 show shifting sex and marital patterns in older populations. Older men are far more likely to be married. Older women are more likely to be widowed and living alone, with narrower sex ratios among the oldest-old. Remember that a group's population share never measures individual disease risk.
+Figure 2-4 shows shifting sex patterns in older populations. Older men are far more likely to be married. Older women are more likely to be widowed and living alone, and women outnumber men more with each older age band. In Israel, women are 55.4% of those aged 65+, 57.6% of those 75+ and 61.6% of those 85+ (CBS, end-2025). Remember that a group's population share never measures individual disease risk.
 
-The **dependency ratio** counts people aged 0 to 14 plus 65+ per 100 adults aged 15 to 64. It rose from 49 in 2010 to 54 in 2019, yet ignores older workers and wealth. In Organization for Economic Cooperation and Development (OECD) countries, male working life also shifted. Men averaged 46 working and 1 retired year in 1960, versus 36 and 14 in 2005.
+The **dependency ratio** counts people aged 0 to 14 plus 65+ per 100 adults aged 15 to 64. It ignores older workers and wealth. In Organization for Economic Cooperation and Development (OECD) countries, male working life also shifted. Men averaged 46 working and 1 retired year in 1960, versus 36 and 14 in 2005.
 
 ### Rates, counts and rankings in mortality and morbidity
 
 Cause-of-death statistics separate mortality rates from proportional mortality. A rate uses the full population at risk as its denominator. Proportional mortality uses only total deaths. Thus, one cause can gain a larger share simply because another cause declined.
 
-Figure 2-6 separates age-specific mortality rates, and Figure 2-7 shows cancer mortality by time and sex. From 1935 to 2017, overall mortality fell 21%, dropping 60% at ages 65 to 74 and 40% at 85+. **Alzheimer disease** mortality surges from below 1 per 100,000 before age 65 to 350 at 80 to 84. Unintentional accidents also shift from midlife vehicle crashes to falls in the oldest-old.
+Figure 2-6 separates age-specific mortality rates, and Figure 2-7 shows cancer mortality by time and sex. Mortality rates fell over the past century, most of all in older adults; in Israel, 83.3% of all deaths in 2025 were at age 65+ (CBS 2026). **Alzheimer disease** mortality shows the steepest rise with age, from very low rates before 65. Accidents are the only leading cause without a consistent age gradient, shifting from midlife vehicle crashes to falls in the oldest-old.
 
 For chronic disease, distinguish incidence from prevalence and survival duration. Effective treatment prolongs survival and raises prevalence even when incidence falls. Conversely, underdiagnosis or institutional exclusion lowers recorded rates. Hypertension remains the most common chronic condition in claims-based surveys.
 
-**Multimorbidity** counts coexisting chronic conditions without assigning an index disease. Comorbidity relates conditions to one primary illness. In 2018 data, 64% of adults aged 65+ had multiple chronic conditions versus 33% at ages 45 to 64. Figure 2-8 tracks chronic disease accumulation across groups, reflecting lifelong exposures and care access.
+**Multimorbidity** counts coexisting chronic conditions without assigning an index disease. Comorbidity relates conditions to one primary illness. Most older adults have multiple chronic conditions, and multimorbidity accelerates in later life. Figure 2-8 tracks chronic disease accumulation across groups, reflecting lifelong exposures and care access.
 
 ### What service and prescription data can and cannot show
 
-About two-thirds of adults aged 65+ take at least three prescription drugs, and 40% take five or more (Figure 2-9). High medication counts reflect disease burden and signal interaction risks. However, high counts alone do not prove inappropriate prescribing. **Deprescribing** is the planned, supervised reduction or stopping of drugs when harms exceed benefits.
+The number of prescription drugs used rises with age, and many older adults take five or more (Figure 2-9). High medication counts reflect disease burden and signal interaction risks. However, high counts alone do not prove inappropriate prescribing. **Deprescribing** is the planned, supervised reduction or stopping of drugs when harms exceed benefits.
 
-Service tables count visits rather than unique patients. High average visit rates can therefore mask subgroups facing access barriers. Outpatient visits peak at ages 75+ with 547 visits per 100 persons yearly (Table 2-5). That compares with 465 visits at ages 65 to 74, with 54% addressing chronic problems.
+Service tables count visits rather than unique patients. High average visit rates can therefore mask subgroups facing access barriers. Outpatient visit rates are highest at ages 75+ (Table 2-5). A larger share of their visits addresses chronic problems than in any younger group.
 
 Leading outpatient diagnoses (Table 2-5):
 - Hypertension
@@ -112,29 +104,21 @@ Leading outpatient diagnoses (Table 2-5):
 - Diabetes
 - Cancer
 
-**Leading hospitalization causes and rates in adults aged 65+**
+Heart disease is the leading cause of hospitalization at age 65+, and heart failure is its largest subtype because it recurs (Table 2-6). Cerebrovascular disease, pneumonia, cancer, fractures, osteoarthritis, septicemia and urinary tract infection follow.
 
-| Leading Hospitalization Cause (65+, Table 2-6) | Rate per 10,000 / Year | Notable Subtype or Context |
-| --- | --- | --- |
-| Heart disease (#1) | 582 | Heart failure is top subtype (178) |
-| Cerebrovascular disease & pneumonia | 164 and 153 | Acute vascular and infectious admissions |
-| Malignant neoplasms & fractures | 146 and 145 | Femur neck fractures account for 64 |
-| Osteoarthritis & septicemia | 141 and 129 | Elective joint disease and severe infection |
-| Urinary tract infection, chronic bronchitis, psychoses | 104, 98, and 52 | First-listed diagnosis only |
-
-Figures 2-10 and 2-11 contrast cardiovascular prevalence with cancer incidence. **Cardiovascular disease (CVD)** rises sharply with age. Coronary heart disease (CHD) exceeds 30% in men and 25% in women aged 80 and older. Most cancers rise with age, though four common tumors plateau or decline in the oldest-old:
+Figures 2-10 and 2-11 contrast cardiovascular prevalence with cancer incidence. **Cardiovascular disease (CVD)** rises sharply with age. Coronary heart disease (CHD) shows the steepest rise of the three in both sexes. Most cancers rise with age, though four common tumors plateau or decline in the oldest-old:
 - Prostate cancer
 - Breast cancer
 - Uterine cancer
 - Lung cancer
 
-Mortality and hospital admissions omit major non-fatal conditions. Vision and hearing loss more than double after age 80 compared with the 70s. Untreated sensory loss impairs communication and mobility without becoming a primary hospital diagnosis. It restricts participation even though glasses or hearing aids could help many older adults.
+Mortality and hospital admissions omit major non-fatal conditions. Vision and hearing loss keep rising with age and are far more common after 80 than in the 70s. Untreated sensory loss impairs communication and mobility without becoming a primary hospital diagnosis. It restricts participation even though glasses or hearing aids could help many older adults.
 
 ### Measuring function and following transitions
 
 Self-reported function depends on exact survey wording. Having difficulty bathing, needing assistance, and avoiding bathing represent distinct states. IADLs also add cognitive and environmental demands beyond basic ADLs. Pair self-report with direct performance testing, and ask about existing equipment or help.
 
-The **Short Physical Performance Battery (SPPB)** tests standing balance, a 4-meter walk, and repeated chair rises. Objective dismobility means gait speed below 0.6 meters per second (m/s) or inability to walk 400 meters. Adapted environments can preserve independence despite low capacity. Therefore, assess impairment, task limitation, and reliance on help separately.
+The **Short Physical Performance Battery (SPPB)** tests standing balance, a 4-meter walk, and repeated chair rises. Some experts define dismobility as a measured gait speed below 0.6 meters per second (m/s) or inability to walk 400 meters. Adapted environments can preserve independence despite low capacity. Therefore, assess impairment, task limitation, and reliance on help separately.
 
 Figure 2-13 separates prevalent mobility disability from incidence and recovery. Here mobility disability means inability to walk 800 meters or climb stairs. Women have higher prevalence than men mainly because disabled women have lower 1-year mortality. They also have slightly lower recovery, rather than large differences in incidence.
 
@@ -146,12 +130,12 @@ Disability is dynamic rather than one-way. Death is a competing outcome rather t
 
 ### Disablement model and last-year trajectories
 
-The **Verbrugge and Jette disablement process model** traces how pathology progresses through impairment and functional limitation to disability. Personal and environmental modifiers shape every step. Pooled surveys from 2000 to 2008 showed stable disability at ages 65 to 84. Disability rose at 55 to 64 and fell at 85+, reflecting improved oldest-old care alongside obesity and inactivity.
+The **Verbrugge and Jette disablement process model** traces how pathology progresses through impairment and functional limitation to disability. Personal and environmental modifiers shape every step. Disability prevalence fell over several decades, but the decline appears to have slowed or stopped around 2000. This likely reflects better care of the oldest old offset by rising obesity and inactivity.
 
 **Algorithm — disablement process and dynamic disability transitions (p. 33–34, 36–40)**
 
 ```flow
-Pathology or chronic disease (p. 36) -> Body-system impairment (p. 36) -> Functional limitation such as gait speed below 0.6 m/s (p. 33–34, 36)
+Pathology or chronic disease (p. 36) -> Body-system impairment (p. 36) -> Functional limitation such as slow gait or difficulty kneeling (p. 33–34, 36)
 Modified by personal and environmental factors, does ADL or IADL disability develop (p. 36–37)?
 yes: Reassess longitudinally across dynamic transitions of recovery, persistent impairment, further decline, or death (p. 36–37)
 no: Sustain independence with physical activity, risk-factor control, and supportive environments (p. 36, 38–40)
@@ -159,13 +143,18 @@ no: Sustain independence with physical activity, risk-factor control, and suppor
 
 **Functional decline trajectories in the last year of life**
 
-| Last-Year-of-Life Trajectory (Fig. 2-14) | Onset and Course | Planning Implication |
-| --- | --- | --- |
-| Persistent severe | Longstanding severe ADL dependence | Ongoing long-term support needs |
-| Progressive | Gradual step-by-step functional decline | Escalating home or institutional care |
-| Accelerated | Rapid worsening in final months | Timely palliative transition |
-| Catastrophic | Sudden severe onset, such as stroke | Acute rehabilitation or hospice shift |
-| No disability | Intact daily function until death | Minimal prior ADL support needed |
+| Last-Year-of-Life Trajectory (Fig. 2-14) | Onset and Course |
+| --- | --- |
+| Persistent severe | Longstanding severe ADL dependence |
+| Progressive | Gradual step-by-step functional decline |
+| Accelerated | Rapid worsening in final months |
+| Catastrophic | Sudden severe onset, such as stroke |
+| No disability | Intact daily function until death |
+
+**How to read the last-year trajectories**
+
+- Each row is one course of disability over the 12 months before death; Figure 2-14 plots its severity as the mean number of activities of daily living (ADLs) with disability, month by month.
+- Match the patient's course over time (onset and speed of decline), not a single severity score.
 
 The Precipitating Events Project used monthly assessments in adults aged 70+ (Figure 2-14). It identified those five distinct disability trajectories in the last year of life. The 2014 **Lifestyle Interventions and Independence for Elders (LIFE)** trial tested structured exercise in at-risk older adults. Aerobic, resistance, and flexibility training cut major mobility disability by ~20% over 2.6 years.
 
@@ -194,7 +183,7 @@ Different measurements often capture sequential stages on one causal pathway rat
 
 ### Behavior, socioeconomic resources and environment
 
-Table 2-7 compares behavioral factors between middle-aged and older adults in 2018. Everyday smoking fell from 13% at ages 45 to 64 to 6.3% at ages 65+. Former smoking rose from 26% to 40%. Because these are cross-sectional survivor comparisons, differences reflect quitting, cohort history, and differential mortality alongside age.
+Table 2-7 compares behavioral factors between middle-aged and older adults. Older adults report less current smoking and binge drinking, but more former smoking, routine checkups and immunization. Because these are cross-sectional survivor comparisons, differences reflect quitting, cohort history, and differential mortality alongside age.
 
 Education, income, neighborhood safety, and social networks strongly shape health behaviors and residual disability. Recommending outdoor walking fails when sidewalks are unsafe or transport is unaffordable. Conversely, accessible housing reduces disability for the same physical impairment.
 
@@ -228,7 +217,7 @@ Racial and ethnic comparisons reflect lifelong exposures, migration histories, a
 
 ### תוחלת חיים, תמותה, מוגבלות תפקודית, גמלת סיעוד ותאונות דרכים
 
-בדירוג העולמי לשנת 2023 מובילה מונקו בתוחלת החיים בלידה (86.4 שנים). ישראל מדורגת במקום ה־29 עם 82.4 שנים באומדן האו״ם. בישראל הגיעה תוחלת החיים בלידה בשנת 2023 ל־85.7 שנים בנשים ול־81.7 בגברים. בשנת 2022 היו הערכים 84.8 ו־80.7 שנים, פער יציב של כ־**4 שנים** לטובת הנשים.
+בדירוג העולמי לשנת 2023 מובילה מונקו בתוחלת החיים בלידה (86.4 שנים). ישראל מדורגת במקום ה־29 עם 82.4 שנים באומדן האו״ם. בישראל הגיעה תוחלת החיים בלידה בשנת 2025 ל־85.9 שנים בנשים ול־81.4 בגברים (למ״ס 2026). בשנת 2022 היו הערכים 84.8 ו־80.7 שנים, פער יציב של כ־**4 שנים** לטובת הנשים.
 
 בגיל 65 הייתה תוחלת החיים הנותרת בשנת 2025 כ־20.2 שנים לגברים וכ־23.0 שנים לנשים. בשנים 2018–2022 היא עמדה על 19.4 ו־22.0 שנים. לפיכך, אישה בת 65 צפויה לחיות בממוצע עד גיל **87**. מספר שנות החיים הבריאות בגיל 65 בשנת 2025 עמד על 11.7 לגברים ו־11.0 לנשים.
 
@@ -238,7 +227,7 @@ Racial and ethnic comparisons reflect lifelong exposures, migration histories, a
 | --- | --- | --- |
 | סיבות פטירה (65+) | שאתות ממאירות במקום הראשון | חלקן של מחלות לב וכלי דם ושל דמנציה עולה עם הגיל |
 | קושי רב בהליכה או במדרגות | 20.7% (65–74) ו־37.4% (75+) ב־2022–2024 | ב־2020–2022: 19% (65–74) ו־37% (75+, מעל 30%) |
-| זכאות לגמלת סיעוד | 362,119 זכאים בסוף 2023; 75.2% מבני 85+ | מעל 50% מבני 85+ מקבלים (79% נשים, 69% גברים) |
+| זכאות לגמלת סיעוד | כ־392,000 מקבלים בסוף 2025 (362,119 זכאים בסוף 2023); 75.2% מבני 85+ | מעל 50% מבני 85+ מקבלים (79% נשים, 69% גברים) |
 | תאונות דרכים | בני 65+ הם ~12.8% מהאוכלוסייה | מהווים 21% מההרוגים ו־19% מהפצועים קשה |
 
 ### שימוש בשירותי בריאות: מיון, אשפוז כללי וקופות חולים
@@ -266,34 +255,33 @@ Racial and ethnic comparisons reflect lifelong exposures, migration histories, a
 | קופת חולים מאוחדת | 9.9% (10% באינפוגרפיקה) | 10.5% מבני 65+ |
 | קופת חולים לאומית | 12.3% (12% באינפוגרפיקה) | 7.1% מבני 65+ |
 
-<p class="section-sources">Sources: <a href="https://brookdale.jdc.org.il/wp-content/uploads/2025/02/shnaton-2024-internet.pdf">ברוקדייל 2024 (לוחות 2.21–2.35, עמ׳ 37, 133–135)</a>; <a href="https://brookdale.jdc.org.il/wp-content/uploads/2025/12/Chapter2_2025.pdf">ברוקדייל 2025 (פרק 2, לוחות 2.8, 2.16)</a>; <a href="https://brookdale.jdc.org.il/publication/statistical-abstract-elderly-israel-2025/">ברוקדייל 2025 (לוחות 4.5–4.7)</a>; <a href="https://www.cbs.gov.il/he/mediarelease/DocLib/2026/344/11_26_344b.pdf">למ״ס 2026 (עמ׳ 1–5)</a></p>
+<p class="section-sources">Sources: <a href="https://brookdale.jdc.org.il/wp-content/uploads/2025/02/shnaton-2024-internet.pdf">ברוקדייל 2024 (לוחות 2.21–2.35, עמ׳ 37, 133–135)</a>; <a href="https://brookdale.jdc.org.il/wp-content/uploads/2025/12/Chapter2_2025.pdf">ברוקדייל 2025 (פרק 2, לוחות 2.8, 2.16)</a>; <a href="https://brookdale.jdc.org.il/publication/statistical-abstract-elderly-israel-2025/">ברוקדייל 2025 (לוחות 4.5–4.7)</a>; <a href="https://www.cbs.gov.il/he/mediarelease/DocLib/2026/344/11_26_344b.pdf">למ״ס 2026 (עמ׳ 1–5)</a>; <a href="https://library.mevaker.gov.il/sites/DigitalLibrary/Documents/2026/Population-Aging/2026-Population-Aging-102.pdf">מבקר המדינה 2026 (גמלת סיעוד)</a></p>
 
 ## Book quirks
 
-- Figure 2-7 shows cancer mortality exceeding 500 deaths per 100,000 in men aged 75 and older in 1990, whereas the chapter text misprints the unit as per million (p. 29–30).
-- The text reports that about two-thirds of adults aged 65 or older used at least three prescription drugs and 40% used at least five, whereas Figure 2-9 prints 68% and 41% (p. 32).
+- Figure 2-7 plots cancer mortality per 100,000, whereas the chapter text misprints the unit for the same peak in men aged 75 and older as per million (p. 29–30).
 
 ## Key numbers
 
 | Number | What it means | Asked? |
 | --- | --- | --- |
-| 22.0 yr (to age 87) | Remaining life expectancy, Israeli women at age 65 (men 19.4 yr) | 2026 |
-| ~2.5x | ED visit rate at 85+ vs 65–74; 22.2% repeat within 1 mo | 2026 |
+| 22.0 yr (to age 87) | Remaining life expectancy, Israeli women at age 65, 2018–2022 (men 19.4 yr); 23.0 and 20.2 yr in 2025 | 2026 |
+| ~2.5x | Emergency department (ED) visit rate at 85+ vs 65–74 (2022); 22.2% are repeat visits within a month of discharge | 2026 |
 | 23.3% | Share of all Israeli ED visits by adults aged 65+ | 2026 |
 | 86.4 yr vs 82.4 yr | Life expectancy at birth: Monaco (#1) vs Israel (#29) | 2025 |
-| 38.2% (>1/3) | General hospital admissions aged 65+ (triple 12.4% population share) | 2024 |
+| 38.2% (>1/3) | General hospital admissions aged 65+ in 2022, triple their 12.4% population share (38.8% in 2023) | 2024 |
 | 27.0% → 19.7% → 17.3% | Income-supplement receipt (2005, 2018, 2024; men 67+, women 62+) | 2024, 2021 |
-| ~4 yr (84.8 vs 80.7 yr) | Female-over-male life expectancy gap at birth in Israel | 2023 |
-| >30% (37%) | Adults aged 75+ with severe difficulty walking or climbing stairs | 2023 |
-| >50% (79% W, 69% M) | Adults aged 85+ receiving National Insurance LTC benefits | 2022 |
+| ~4 yr (84.8 vs 80.7 yr) | Female-over-male life expectancy gap at birth in Israel, 2022 (85.9 vs 81.4 yr in 2025) | 2023 |
+| >30% (37%) | Adults aged 75+ with severe difficulty walking or climbing stairs, 2020–2022 (37.4% in 2022–2024) | 2023 |
+| >50% (79% women, 69% men) | Adults aged 85+ receiving the National Insurance long-term care (LTC) benefit | 2022 |
 | 5.9% | Adults aged 85+ living in long-term care institutions | 2022 |
 | 21% deaths / 19% severe | 65+ share of traffic casualties vs ~12.8% population share | 2021 |
-| 30% (30.2%) | Older adults (65+) registered in municipal social services | 2020 |
-| 26% → 34% (by 2035) | Share of 65+ cohort aged 80+ (internal aging) | 2020 |
+| 30% (30.2%) | Older adults (65+) registered in municipal social services, 2015 | 2020 |
+| 26% (2015) → 34% (2035) | Share of 65+ cohort aged 80+ (internal aging) | 2020 |
 | 12% couple / 5% single | 65+ living with children (48.9% couple only, 23.1% alone) | 2020 |
-| <0.6 m/s (or unable to walk 400 m) | Proposed dismobility cutoff (some experts); SPPB uses 4 m walk | — |
-| ~20% reduction (2.6 yr) | Major mobility disability risk cut by structured exercise in at-risk older adults (LIFE trial) | — |
-| 21.8% (rising) | Older-adult (65+) employment rose (21.8% in 2025) as income-supplement receipt fell | 2021 |
+| <0.6 m/s (or unable to walk 400 m) | Proposed dismobility cutoff (some experts); the Short Physical Performance Battery (SPPB) uses a 4 m walk | — |
+| ~20% reduction (2.6 yr) | Major mobility disability risk cut by structured exercise in at-risk older adults (Lifestyle Interventions and Independence for Elders (LIFE) trial) | — |
+| 21.8% (rising) | Labor force participation at 65+ in 2025, rising as income-supplement receipt fell | 2021 |
 
 <p class="section-sources">Sources: <a href="?chapter=2#p23">Hazzard pp. 23–44</a></p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-180704b480f1812b1672abc2,mcq-c67df43fb4f95364375f911d,mcq-d2ff40cf73dadddd2214f235,mcq-e5e171a0f9f64094a50ab544,mcq-53129c84f608ac807da5bc14,mcq-6e0a38035542e644273558de,mcq-6bdf0a9ecbc4429ad722fe0c,mcq-6f21fad051c4bdf45e220b18,mcq-dc794bb08255721e56f05ae8,mcq-b43997ccbaf4ab24fb543218,mcq-265a3f4cda33cedc748cb1e7,mcq-c94fa29e4b2ba5f1c341cbc1,mcq-ba59a9ce44a01ad7c2566471">Asked 13x · 2026, 2025, 2024, 2023, 2022, 2021, 2020</a></p>
@@ -332,9 +320,9 @@ Racial and ethnic comparisons reflect lifelong exposures, migration histories, a
 
 <details><summary>Answer</summary>Comorbidity is considered relative to an index disease. Multimorbidity describes multiple conditions without designating one as primary. (p. 31)</details>
 
-**9. What age contrast in US multiple chronic conditions did the chapter report for 2018?**
+**9. How can a comorbidity change treatment of the index disease?**
 
-<details><summary>Answer</summary><strong>64%</strong> among adults 65 or older, compared with <strong>33%</strong> among adults 45–64. (p. 31)</details>
+<details><summary>Answer</summary>It can make a standard therapy unsuitable, such as a diuretic for hypertension in a patient with gout. (p. 31)</details>
 
 **10. Why can shopping reveal difficulty before a person needs help dressing?**
 

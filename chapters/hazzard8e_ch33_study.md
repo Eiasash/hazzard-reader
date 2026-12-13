@@ -8,11 +8,7 @@ Age-related vision loss climbs sharply after age 75 and compromises reading, mob
 
 ### Prevalence with aging
 
-Visual impairment rises steeply after **75 years** of age. One population report found vision loss in 4.8% of all people. Among adults aged 50 years and older, that rate reached 10%.
-
-Survey data showed significant visual impairment in 5.5% of adults aged 18 to 44. Rates rose to roughly 12% at ages 45 to 74, and exceeded 15% at age 75 and older.
-
-Adults aged 80 and older form 48% of visually impaired or blind adults aged 40 and older. That share is projected to reach 63% by 2050. After age 85, **1 in 4** older adults are visually impaired. Without assistive devices and rehabilitation, they cannot read, drive, recognize faces, or manage daily tasks.
+Visual impairment rises steeply after **75 years** of age, and its prevalence is projected to keep rising. After age 85, **1 in 4** older adults are visually impaired. Without assistive devices and rehabilitation, they cannot read, drive, recognize faces, or manage daily tasks.
 
 ### Functional burden and hospital outcomes
 
@@ -31,7 +27,7 @@ Vision loss ranks **third** among chronic causes of needing help with activities
 | Getting outside | 3× as likely |
 | Preparing a meal | 3× as likely |
 
-Visually impaired older adults face communication barriers and complete fewer preventive screenings. Hospital outcomes also worsen, with four main consequences:
+Visually impaired older adults face communication barriers and complete fewer preventive screenings. Their hospital outcomes are also worse, in four main ways:
 - Longer hospital stays
 - Higher readmission rates
 - Higher post-discharge costs
@@ -39,9 +35,9 @@ Visually impaired older adults face communication barriers and complete fewer pr
 
 Most visually impaired older adults still retain **useful vision**. Early detection and timely low-vision rehabilitation reduce disability and depression.
 
-> **Current practice (not the book):** The 2024 *Lancet* Commission added uncorrected visual impairment as a modifiable dementia risk (attributable fraction 2%, relative risk 1.47). Cataract extraction lowers dementia risk (hazard ratio 0.71).
+> **Current practice (not the book):** The 2024 *Lancet* Commission added uncorrected visual impairment as a modifiable dementia risk (relative risk 1.47). In one cohort it cites, cataract extraction was associated with lower dementia risk (hazard ratio 0.71) — Livingston et al., *Lancet* Commission, 2024.
 
-<p class="section-sources">Sources: <a href="?chapter=33#p469">Hazzard p. 469–470</a></p>
+<p class="section-sources">Sources: <a href="?chapter=33#p469">Hazzard p. 469–470</a>; Livingston et al. 2024 (Lancet Commission)</p>
 
 ## Normal age-related visual changes and spectacles
 
@@ -75,11 +71,11 @@ Healthy aging alters focus, contrast sensitivity, glare recovery, adaptation, co
 |---|---|---|
 | Presbyopia (from ~age 45) | Lens loses flexibility and ciliary muscles lose tone, impairing near focus | Plus (converging/convex) optical additions in reading glasses, bifocals, or contacts |
 | Low-contrast acuity loss | Steep acuity drop in dim light despite preserved high-contrast acuity | Increase task lighting 2–3× and boost target contrast |
-| Glare sensitivity | Media scatter causes discomfort, slow recovery (headlights, flashes), and crashes | Outdoors: sun lenses, hats, visors, umbrellas; indoors: tinted lenses may help |
+| Glare sensitivity | Media scatter causes discomfort and slow recovery (headlights, flashes); linked to crashes | Outdoors: sun lenses, hats, visors, umbrellas; indoors: tinted lenses may help |
 | Slowed light/dark adaptation | Brief functional blindness during bright-to-dim shifts risks falls and shuffling | Wear sunglasses outdoors, remove indoors, and **wait before walking** |
 | Color discrimination loss | Lens yellowing and miosis blur darks (navy/black/brown), pill pastels, and blue–green–violet | Use directional daylight lamps or match colors near a sunny window |
 | Narrowed attentional field | Slower selective/divided attention; links to driving crashes and mobility deficits | Specialized visual attention training (not widely available) |
-| Slower visual reading rate | Speed drops up to one-third even at `6/9` (`20/30`), though accuracy stays intact | Optimize lighting, contrast, and typography (font, size, spacing, line length) |
+| Slower visual reading rate | Speed drops up to one-third even at `6/9` (`20/30`), though accuracy can stay intact | Optimize lighting, contrast, and typography (font, size, spacing, line length) |
 
 ### Multifocal spectacles and falls
 
@@ -87,9 +83,9 @@ Bifocals and varifocals place near-vision power in the lower visual field. As ad
 
 Multifocal wearers are **twice as likely** to fall as single-focus wearers (adjusted odds ratio 2.29). Trips over outdoor step edges are especially common. Chin-tucking to look over the segment also worsens postural instability. Evaluate fall-prone older adults for separate near and distance glasses.
 
-> **Current practice (not the book):** In VISIBLE (*n*=606), single-vision distance glasses cut falls by 40% in outdoor walkers. The incidence rate ratio was 0.60, but outdoor falls rose in frail indoor wearers.
+> **Current practice (not the book):** In VISIBLE (*n*=606), single-vision distance glasses did not reduce falls overall, but cut falls by 40% in regular outdoor walkers (pre-planned subgroup). The incidence rate ratio was 0.60, but outdoor falls rose in people with little outdoor activity — Haran et al., BMJ 2010.
 
-<p class="section-sources">Sources: <a href="?chapter=33#p470">Hazzard p. 470–472</a></p>
+<p class="section-sources">Sources: <a href="?chapter=33#p470">Hazzard p. 470–472</a>; Lord et al. 2002 (odds ratio); Haran et al. 2010 (VISIBLE)</p>
 
 ## Prevalent age-related causes of visual impairment
 
@@ -105,7 +101,7 @@ Ocular disease accounts for most chronic vision loss in older adults. Four prima
 
 AMD causes metamorphopsia (wavy distortion of straight lines), relative scotomas, and dense central scotomas. Patients lose acuity, contrast sensitivity, and color vision. Print reading, depth perception, and facial recognition become difficult, often causing social withdrawal.
 
-With bilateral central scotomas, patients typically adopt an eccentric **preferred retinal locus (PRL)** for fixation. They often remain unaware that a scotoma is present.
+With bilateral central scotomas, patients typically adopt an eccentric **preferred retinal locus (PRL)** for fixation. They may not be aware that a scotoma is present.
 
 In diabetic retinopathy, macular edema blurs foveal vision. Retinal hemorrhages and laser photocoagulation create scattered central, midperipheral, and peripheral scotomas. Retinal detachment causes large field losses, and progression can cause total blindness.
 
@@ -138,9 +134,9 @@ Brain injury also causes higher-order cortical deficits beyond field cuts. These
 
 Undetected visual deficits often make patients fail visual cognitive or motor tests. Those failures can mask their true rehabilitation potential.
 
-> **Current practice (not the book):** Age-Related Eye Disease Study 2 (AREDS2) uses lutein/zeaxanthin over beta-carotene for dry AMD. Faricimab and aflibercept 8 mg allow 12–16 week wet AMD dosing. Complement inhibitors slow geographic atrophy without visual gain.
+> **Current practice (not the book):** Age-Related Eye Disease Study 2 (AREDS2) uses lutein/zeaxanthin over beta-carotene for intermediate AMD. Faricimab and aflibercept 8 mg allow 12–16 week wet AMD dosing. Complement inhibitors slow geographic atrophy without visual gain — Chew et al., AREDS2 report 28, 2022; Heier et al. (TENAYA and LUCERNE), 2022; Lanzetta et al. (PULSAR), 2024; Heier et al. (OAKS and DERBY), 2023; Khanani et al. (GATHER2), 2023.
 
-<p class="section-sources">Sources: <a href="?chapter=33#p470">Hazzard p. 470</a>, <a href="?chapter=33#p473">473–474</a></p>
+<p class="section-sources">Sources: <a href="?chapter=33#p470">Hazzard p. 470</a>, <a href="?chapter=33#p473">473–474</a>; AREDS2 report 28 (2022); TENAYA/LUCERNE 2022; PULSAR 2024; OAKS/DERBY and GATHER2 2023</p>
 
 ## Geriatrician's role, referral criteria, and assessments
 
@@ -157,7 +153,7 @@ Once medical or surgical eye care begins, the geriatrician coordinates timely lo
 | Goal setting | **Low-Vision Visual Functioning Questionnaire-20 (VFQ-20)**: 20 tasks rated 1 (no difficulty) to 4 (impossible), 5 = nonvisual nonperformance; scored using usual devices |
 | Psychosocial support | Screen for adjustment disorder and depression, reinforce contrast and lighting tips, explain lighting-related variability, and refer to support groups |
 
-Patients benefit from rehabilitation when better-eye acuity is **`<6/15` (`<20/50`)**. Refer even with intact acuity if field loss, low contrast, glare, delayed dark adaptation, or TBI impairs function. Cataract candidates with macular disease also benefit from preoperative low-vision training. Preoperative rehabilitation improves postoperative performance and satisfaction.
+Patients are likely to benefit from rehabilitation when better-eye acuity is **`<6/15` (`<20/50`)**. Refer even with intact acuity if field loss, low contrast, glare, delayed dark adaptation, or TBI impairs function. Cataract candidates with macular disease may also benefit from preoperative low-vision training. Preoperative rehabilitation improves postoperative performance and satisfaction.
 
 **Algorithm — geriatrician low-vision screening and dual referral (p. 475)**
 
@@ -168,7 +164,7 @@ yes: Ensure medical or surgical eye care, then refer to BOTH low-vision eye spec
 no: Reassure on normal aging changes; advise 2 to 3 times brighter lighting, higher contrast, sun lenses, and separate single-vision glasses if fall-prone (p. 471–472)
 ```
 
-> **Current practice (not the book):** American Academy of Ophthalmology (AAO) 2022 guidelines advise rehabilitation below 6/12 (20/40) acuity or disabling contrast/field loss. Israel's Ministry of Health advises biennial eye exams.
+> **Current practice (not the book):** Israel's Ministry of Health advises an eye examination every two years to detect eye disease such as glaucoma, cataract and tumors — Israeli Ministry of Health, periodic checkups in older age page, 2026.
 
 ### Pre-exam history and clinic accommodations
 
@@ -183,7 +179,7 @@ A pre-visit telephone interview clarifies task-specific goals before the appoint
 
 The specialist exam assesses refraction, eye health, acuities, visual fields, color, contrast, glare, and optical devices. Eye health checks use retinoscopy, tonometry, slit-lamp biomicroscopy, ophthalmoscopy, and ophthalmometry. Careful refraction and updated spectacles alone often yield major functional gains.
 
-Visual impairment affects up to **50%** of nursing home residents, yet referrals lag sharply. Only 25% of eligible residents were referred, regardless of complaints. Across 19 facilities, only 11% had an eye exam in the prior 2 years. Roughly 70% of older adults needing long-term care (LTC) live with family caregivers who also need education.
+Visual impairment affects up to **50%** of nursing home residents, yet referrals lag sharply. One study found only 25% of eligible residents referred, and another found referral unrelated to vision complaints. Across 19 facilities, only 11% had an eye exam in the prior 2 years. In Israel, 95% of care-dependent older adults are cared for at home (State Comptroller, 2026), so family caregivers also need education.
 
 ### Functional visual assessment
 
@@ -207,7 +203,7 @@ Specialists also teach nonvisual strategies whenever vision becomes unsafe or in
 
 ### Learning principles, safety, and ergonomics
 
-Rehabilitation applies **andragogy** (adult learning principles) because device adoption depends closely on instructional intensity. Specialized therapy achieves better functional gains than optical prescription alone. Clinicians should loan devices for a home trial before finalizing prescriptions.
+Rehabilitation applies **andragogy** (adult learning principles), and successful device use depends on instructional intensity. Specialized therapy achieves better functional gains than optical prescription alone. Clinicians should loan devices for a home trial before finalizing prescriptions.
 
 Magnification can provoke nausea, dizziness, and motion sickness, raising fall risk if unaddressed. Patients must never walk while viewing through monoculars or binoculars. Spectacle-mounted binoculars for television are strictly for seated use.
 
@@ -222,7 +218,7 @@ In cognitive decline, include **reducing caregiver burden** as a rehabilitation 
 
 ### Low-vision device categories
 
-The six main categories of low-vision aids match optical properties to daily tasks. Choose the simplest device that meets the patient's goal.
+The six main categories of low-vision aids match optical properties to daily tasks. Devices are chosen for the patient's goals, and most people need instruction and practice to use them.
 
 **Low-vision magnification aids, examples, and clinical uses**
 
@@ -260,7 +256,7 @@ Fluent readers (≥70 words/min) after rehabilitation | 41% | p. 482
 Fluent readers (≥70 words/min) at 3-year follow-up | 48% | p. 482
 ```
 
-In macular loss, a PRL below the scotoma supports faster reading. Macular atrophy size is the main limiting factor. Reading speed also depends on visual span and acuity or contrast reserves. Word accuracy and comprehension remain near normal.
+In another study of macular loss, a PRL below the scotoma went with faster reading. Macular atrophy size is the main limiting factor. Reading speed also depends on visual span and acuity or contrast reserves. Word accuracy and comprehension can remain near normal.
 
 <p class="section-sources">Sources: <a href="?chapter=33#p478">Hazzard p. 478–482</a></p>
 
@@ -283,7 +279,7 @@ Manage shadows deliberately around stairs and walkways. A triangular shadow at a
 | Halogen | Brighter, bluer spectrum | May require filtering; caution regarding blue-light hazard (fair skin/light irises) |
 | Neodymium oxide (full-spectrum) | Less ultraviolet/infrared, sharp drop in yellow | Gives vivid true colors and higher contrast |
 
-Objective reading performance does not differ across bulb types. Let **informed reader preference** guide bulb selection. Avoid abrupt bright-to-dim transitions between rooms. For severe field loss, lightweight long-battery portable lamps ("night-hunter" lights) prevent functional blindness in dim light.
+In one study, objective reading performance did not differ across bulb types. Let **informed reader preference** guide bulb selection. Avoid abrupt bright-to-dim transitions between rooms. For severe field loss, lightweight long-battery portable lamps ("night-hunter" lights) prevent functional blindness in dim light.
 
 ### Contrast, organization, and nonvisual cues
 
@@ -316,11 +312,11 @@ Never rush orientation in an unfamiliar room, and repeat instructions as needed.
 
 ### Adaptation theories and family support
 
-Two adaptation theories guide the timing of vision rehabilitation. **Loss theory** states that patients must first grieve their sighted identity before rehabilitation succeeds. In contrast, stereotype or confidence theory holds that rehabilitation itself reduces stigma-driven anxiety and depression. Attempting to "pass" as sighted causes social friction (missing familiar faces) and hazards like falls or burns.
+Two adaptation theories guide the timing of vision rehabilitation. **Loss theory** states that patients must first grieve their sighted identity before rehabilitation succeeds. In contrast, stereotype or confidence theory holds that rehabilitation itself reduces stigma-driven anxiety and depression. Attempting to "pass" as sighted can cause social friction (missing familiar faces) and hazards like falls or burns.
 
 Supportive family or caregivers are the **single strongest predictor** of continued device use 1 to 2 years after prescription. This finding comes from a veteran cohort of older men with AMD.
 
-Educating relatives explains confusing behaviors, such as spotting a coin on the floor yet hitting a half-open door. That mismatch reflects peripheral field loss. Support groups, short-term counseling, and assertiveness training further reduce depression and improve life satisfaction.
+Educating relatives explains confusing behaviors, such as spotting a coin on the floor yet hitting a half-open door. That mismatch reflects peripheral field loss. Support groups and short-term counseling help coping, and assertiveness training reduces depression and improves life satisfaction.
 
 ### Palliative care and bedside stability
 
@@ -349,7 +345,7 @@ For the **Human Guide** technique, ask the patient's preferred side first. Touch
 
 - Hazzard p. 471 misprints presbyopia correction as "plus in a concave lens"; a near addition supplies positive converging (convex) power, whereas a concave lens is diverging.
 - Hazzard p. 474 misprints that cataract surgery removes "either the entire lens or the posterior portion"; standard phacoemulsification removes the opaque nucleus and cortex while preserving the posterior capsule to support the intraocular lens.
-- Hazzard p. 474 defines glaucoma as "an increase in intraocular pressure," whereas clinically it is a progressive optic neuropathy in which roughly one-third of open-angle cases have normal intraocular pressure.
+- Hazzard p. 474 defines glaucoma as "an increase in intraocular pressure," whereas clinically it is a progressive optic neuropathy that can occur with normal intraocular pressure.
 
 ## Key numbers
 
@@ -360,15 +356,15 @@ For the **Human Guide** technique, ask the patient's preferred side first. Touch
 | 6/9 vs 6/48 | Median age-82 acuity (n = 900): high-contrast (6/9) vs low-contrast with glare (6/48) | — |
 | 2–3x | Extra illumination older adults need versus younger adults | — |
 | ~6/12 | Acuity target required to read standard newsprint | — |
-| ≥70 words/min | Fluent reading speed target after low-vision rehabilitation | — |
-| OR 2.29 | Multifocal glasses more than double fall risk | — |
-| 40% reduction | All-fall drop with single-vision distance glasses in regular outdoor walkers (increased outdoor falls in frail indoor wearers) | — |
+| ≥70 words/min | Fluent-reader threshold in a Swedish low-vision rehabilitation study | — |
+| Odds ratio 2.29 | Multifocal glasses more than double fall risk (Lord 2002) | — |
+| 40% fewer falls | Single-vision distance glasses in regular outdoor walkers (VISIBLE subgroup; no overall effect; more outdoor falls with little outdoor activity) | — |
 | 20%–40% | Stroke patients with visual disorders; screen with perimetry | — |
 | 1 in 4 (>85 yr) | Visual impairment prevalence after age 85 (rises after 75) | — |
 | Up to 50% | Long-term care residents visually impaired (one study estimated only 25% of eligible residents referred) | — |
 | 1–2 years | Post-prescription device-use window most strongly predicted by caregiver support (in one study) | — |
 
-<p class="section-sources">Sources: <a href="?chapter=33#p469">Hazzard pp. 469–485</a></p>
+<p class="section-sources">Sources: <a href="?chapter=33#p469">Hazzard pp. 469–485</a>; Lord et al. 2002; Haran et al. 2010</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;q=mcq-e1d465c64af524a488a79aac">Asked 1x · 2020</a></p>
 
 ## Israeli context
