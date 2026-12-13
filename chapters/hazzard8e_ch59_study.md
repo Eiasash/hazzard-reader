@@ -6,24 +6,24 @@ Confirm cognitive decline from baseline and test whether daily independence rema
 
 ## Epidemiology, risk factors and biology
 
-**Age** is the strongest risk factor for Alzheimer disease (AD), with late-onset disease (>65 yr) exceeding **95%** of cases and global dementia prevalence reaching 5%–9% above age 60 and 35% at ≥90 yr (>50% of AD brains show mixed pathology; >44–55 million affected worldwide; Israel: 1,316,700 residents ≥65 yr, 13.3%).
+**Age** is the strongest risk factor for Alzheimer disease (AD), with late-onset disease (>65 yr) exceeding **95%** of cases and age-adjusted global dementia prevalence of 5%–9% above age 60 (>44 million affected worldwide; Israel: 1,316,700 residents ≥65 yr, 13.3% — Central Bureau of Statistics, end-2025; diagnosed dementia in 8.4% of those ≥65 and 32.5% of those ≥85 — Brookdale yearbook 2025, Ministry of Health data for 2019, an underestimate because many cases go undiagnosed).
 
-Younger-onset AD (<65 yr) includes autosomal dominant familial AD (**1%–5%** of cases; typical onset late 40s–early 50s). PSEN1 accounts for 78% of familial AD mutations. APOE ε4: one copy increases AD risk fourfold, two copies 12-fold.
+Younger-onset AD (<65 yr) includes autosomal dominant familial AD (**1%–5%** of cases; typical onset late 40s–early 50s). PSEN1 accounts for 78% of familial AD mutations (PSEN1: presenilin 1). APOE ε4: one copy increases AD risk fourfold, two copies 12-fold (APOE: apolipoprotein E).
 
 <div hidden data-study-aid="Familial AD genes" data-reader-metadata="study-aid"></div>
 
 | Gene | Chromosome | Clinical role |
 |---|---|---|
 | **PSEN1** | Chr 14 | **78%** of familial AD mutations (most common) |
-| **APP** | Chr 21 | ~**18%** of familial cases; extra dosage drives AD in Down syndrome |
-| **PSEN2** | Chr 1 | ~**4%** of familial cases |
+| **APP** (amyloid precursor protein) | Chr 21 | ~**18%** of familial cases; extra dosage drives AD in Down syndrome |
+| **PSEN2** (presenilin 2) | Chr 1 | ~**4%** of familial cases |
 | **APOE** | Chr 19 | Only established late-onset susceptibility gene (ε4 raises risk 4×/12×; ε2 protective; neither necessary nor sufficient—avoid routine testing) |
 
-Hazzard notes that about **one-third of Alzheimer disease (AD) cases** worldwide might be attributable to potentially modifiable risk factors (p. 896). For **all-cause dementia** (population-attributable fraction — a population-level estimate, not an individual treatment effect), the **2024 Lancet Commission** estimates **45%** across **14 modifiable factors** (up from ~40% across 12 factors in 2020), with midlife **hearing loss (7%)** and **high LDL cholesterol (7%)** tied for the largest 2024 share (2020 led by hearing loss at 8.2%). Having >3 vascular risks (midlife hypertension, high cholesterol, diabetes, obesity, inactivity) accelerates decline, especially in *APOE* ε4 carriers. Moderate TBI doubles AD risk and severe TBI with loss of consciousness quadruples it; >30% of AD patients develop depression. Across life: early-life low education; midlife hearing loss, high LDL, depression, TBI, inactivity, diabetes, smoking, hypertension, obesity, alcohol >21 units/wk; late-life social isolation, air pollution, uncorrected vision loss. Risk stays modifiable across *APOE* ε4 genotypes (including late-life smoking cessation).
+Hazzard notes that about **one-third of Alzheimer disease (AD) cases** worldwide might be attributable to potentially modifiable risk factors (p. 896). For **all-cause dementia** (population-attributable fraction — a population-level estimate, not an individual treatment effect), the **2024 Lancet Commission** estimates **45%** across **14 modifiable factors** (up from ~40% across 12 factors in 2020), with midlife **hearing loss (7%)** and **high low-density lipoprotein (LDL) cholesterol (7%)** tied for the largest 2024 share (2020 led by hearing loss at 8.2%). In one cohort of patients with AD (Lee, 2020), having >3 vascular risks (midlife hypertension, high cholesterol, diabetes, obesity, inactivity) accelerated decline, mainly in *APOE* ε4 carriers. In World War II veterans, moderate traumatic brain injury (TBI) doubled AD risk and severe TBI with loss of consciousness quadrupled it; >30% of AD patients develop depression. Across life: early-life low education; midlife hearing loss, high LDL, depression, TBI, inactivity, diabetes, smoking, hypertension, obesity, alcohol >21 units/wk; late-life social isolation, air pollution, uncorrected vision loss. Risk stays modifiable across *APOE* ε4 genotypes (including late-life smoking cessation).
 
-> Current practice (not the book): The 2024 Lancet Commission estimates a **45%** population-attributable fraction for **all-cause dementia** across 14 modifiable factors, adding midlife high LDL and late-life uncorrected vision loss; risk stays modifiable across *APOE* ε4 genotypes.
+> Current practice (not the book): The 2024 Lancet Commission estimates a **45%** population-attributable fraction for **all-cause dementia** across 14 modifiable factors, adding midlife high LDL and late-life uncorrected vision loss; risk stays modifiable across *APOE* ε4 genotypes — Livingston et al., Lancet Commission on dementia, 2024.
 
-**Neuropathology:** Direct neuronal and synaptic loss causes dementia (heaviest in hippocampus, posterior cingulate, corpus callosum), while 10%–30% of clinically diagnosed patients lack AD pathology. Hallmarks are extracellular **Aβ plaques**, intraneuronal **tau neurofibrillary tangles**, and coexisting **cerebral amyloid angiopathy (80%–90%** of AD brains; lobar hemorrhage/microbleeds). Toxic Aβ generation requires **β-secretase (BACE1, rate-limiting)** then γ-secretase, whereas α-secretase cleavage prevents Aβ formation.
+**Neuropathology:** Direct neuronal and synaptic loss causes dementia (heaviest in hippocampus, posterior cingulate, corpus callosum), while 10%–30% of clinically diagnosed patients lack AD pathology. Hallmarks are extracellular **amyloid-β (Aβ) plaques**, intraneuronal **tau neurofibrillary tangles**, and coexisting **cerebral amyloid angiopathy (80%–90%** of AD brains; lobar hemorrhage/microbleeds). Toxic Aβ generation requires **β-secretase (BACE1, rate-limiting)** then γ-secretase, whereas α-secretase cleavage prevents Aβ formation.
 
 <p class="section-sources">Sources: <a href="?chapter=59#p893">Hazzard pp. 893–901</a>, <a href="?chapter=59#p906">pp. 906–908</a>; Livingston et al. Lancet 2020.</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-4bec111cf773419535c13cb7,mcq-68133d1fcd7810143b5b5659,mcq-6983d574baa602f3d7b1fc45,mcq-2a6291bad9a3b4e07c81b32e,mcq-d174954cc165e4a4bf4cb9e3,mcq-187eadc07d0f6464af5a1c18,mcq-cae00a287bb5d67f443b04bb,mcq-f1b068fb860ad775dde65af8,mcq-2ef61450ff3feeb769b59483,mcq-7c85e40d5ccc8aaa1481c211,mcq-41b2b9e9aed4c3e21ea1a031">Asked 11x · 2025, 2024, 2023, 2022, 2021, 2020</a></p>
@@ -34,9 +34,9 @@ Hazzard notes that about **one-third of Alzheimer disease (AD) cases** worldwide
 
 | State | Objective cognition | Daily independence |
 |---|---|---|
-| Normal aging / SCD | Normal for age (SCD: perceived decline, normal tests) | Fully intact |
-| **MCI** | Impaired in **≥1 domain** (affects 15%–20%; converts **12%–15%/yr**; amnestic→AD) | **Preserved** (may take longer or use lists) |
-| **All-cause dementia** | NIA-AA: **≥2 of 5 domains** (DSM-5: ≥1 of 6; DSM-5 AD requires memory/learning) | **Lost** (interferes with usual activities; excludes delirium/psychiatric) |
+| Normal aging / subjective cognitive decline (SCD) | Normal for age (SCD: perceived decline, normal tests) | Fully intact |
+| **Mild cognitive impairment (MCI)** | Impaired in **≥1 domain** (affects up to 15%–20%; converts **12%–15%/yr**; amnestic→AD) | **Preserved** (may take longer or use lists) |
+| **All-cause dementia** | National Institute on Aging–Alzheimer's Association (NIA-AA): **≥2 of 5 domains** (Diagnostic and Statistical Manual of Mental Disorders [DSM-5]: ≥1 of 6; DSM-5 AD requires memory/learning) | **Lost** (interferes with usual activities; excludes delirium/psychiatric) |
 | **Probable AD** | Insidious months-to-years worsening, amnestic or nonamnestic | Interferes with activities; competing causes excluded |
 
 **How to read normal aging, MCI, and dementia stages**
@@ -52,26 +52,26 @@ Classic AD begins with recent memory loss (often unrecognized by the patient); n
 
 ## Assessment, differential diagnosis and biomarkers
 
-Do not routinely screen asymptomatic adults. When concern arises, conduct **separate patient and informant interviews**, interpret scores against **age- and education-adjusted norms** (refer high-baseline adults with normal screens but functional loss for formal neuropsychology), and remember that **MoCA abstraction** tests similarities (e.g., apple and orange). Brief screens (<5 min): Mini-Cog, MIS, GPCOG; broader tools (5–10 min): MMSE, MoCA, SLUMS; informant: GPCOG-I, AD8, IQCODE; mood: GDS-SF.
+Routine screening of asymptomatic older adults remains controversial (insufficient outcome evidence). When concern arises, conduct **separate patient and informant interviews**, interpret scores against **age- and education-adjusted norms** (refer high-baseline adults with normal screens but functional loss for formal neuropsychology), and remember that **Montreal Cognitive Assessment (MoCA) abstraction** tests similarities (e.g., apple and orange). Brief screens (<5 min): Mini-Cog, Memory Impairment Screen (MIS), General Practitioner Assessment of Cognition (GPCOG); broader tools (5–10 min): Mini-Mental State Examination (MMSE), MoCA, Saint Louis University Mental Status (SLUMS); informant: GPCOG informant questionnaire, Eight-Item Interview to Differentiate Aging and Dementia (AD8), Informant Questionnaire on Cognitive Decline in the Elderly (IQCODE); mood: Geriatric Depression Scale–Short Form (GDS-SF).
 
-Screen reversible causes (anticholinergic/sedating drugs, depression, hearing loss/cerumen, alcohol, OSA/CPAP, vascular disease, delirium).
-- **Routine labs:** B12, folate, TSH, 25-OH vitamin D, CBC, metabolic panel, LFTs (add HIV, syphilis, thiamine selectively).
-- **Routine neuroimaging:** Noncontrast head CT or MRI for all documented impairment (MRI better shows lacunes; add MRA for bruits/sudden change, EEG for seizures/CJD).
+Screen reversible causes (anticholinergic/sedating drugs, depression, hearing loss/cerumen, alcohol, obstructive sleep apnea (OSA) and continuous positive airway pressure (CPAP) use, vascular disease, delirium).
+- **Routine labs:** B12, folate, thyroid-stimulating hormone, 25-OH vitamin D, complete blood count, metabolic panel, liver enzymes (add HIV, syphilis, thiamine selectively).
+- **Routine neuroimaging:** Noncontrast head CT or MRI for all documented impairment (MRI better shows lacunes; add magnetic resonance angiography (MRA) for bruits/sudden change, electroencephalography (EEG) for seizures/Creutzfeldt–Jakob disease).
 
 **Dementia subtype comparison (AD, VCID, DLB, FTD)**
 
 | Subtype | Course & leading domain | Key clues |
 |---|---|---|
 | **AD** | Insidious; recent memory (or language/visuospatial/executive) | Behavioral changes/sundowning later |
-| **Vascular (VCID)** | Acute/stepwise or gradual subcortical attention/executive slowing; encoding/retrieval memory deficit | **VasCog-2-WSO 2025:** MCI 1–2 SD (IADLs intact), VaD ≥2 SD (loss of independence); needs clinical + imaging (**≥2 non-brainstem lacunes**, 1 strategic/confluent WMH Fazekas 2–3, multiple/strategic infarcts, or ICH) |
-| **DLB** | Progressive fluctuating attention/alertness; visuospatial/executive | Recurrent visual hallucinations, parkinsonism, RBD, falls/syncope, neuroleptic sensitivity |
-| **FTD** | Insidious early behavioral or language loss; memory/visuospatial spared | Disinhibition, apathy, empathy loss, perseveration, hyperorality |
+| **Vascular cognitive impairment and dementia (VCID)** | Acute/stepwise or gradual subcortical attention/executive slowing; encoding/retrieval memory deficit | **VasCog-2-WSO 2025** (International Society for Vascular Behavioural and Cognitive Disorders with the World Stroke Organization): MCI 1–2 standard deviations (SD) below norms (instrumental activities of daily living [IADLs] intact), vascular dementia (VaD) ≥2 SD (loss of independence); needs clinical + imaging (**≥2 non-brainstem lacunes**, 1 strategic/confluent white matter hyperintensity [WMH] Fazekas 2–3, multiple/strategic infarcts, or intracerebral hemorrhage [ICH]) |
+| **Dementia with Lewy bodies (DLB)** | Progressive fluctuating attention/alertness; visuospatial/executive | Recurrent visual hallucinations, parkinsonism, rapid eye movement sleep behavior disorder (RBD), falls/syncope, neuroleptic sensitivity |
+| **Frontotemporal dementia (FTD)** | Insidious early behavioral or language loss; memory/visuospatial spared | Disinhibition, apathy, empathy loss, perseveration, hyperorality |
 
 **How to read dementia subtypes**
 
 - **AD vs FTD:** AD starts insidiously with **recent memory** (or language/visuospatial/executive variants); FTD starts early with **behavior or language** changes (disinhibition, apathy, hyperorality) while sparing memory/visuospatial skills.
 - **DLB core clues:** fluctuating attention/alertness, recurrent visual hallucinations, parkinsonism, RBD, falls/syncope, and severe **neuroleptic sensitivity**.
-- **VCID (VasCog-2-WSO 2025) & mixed trap:** requires both clinical deficit (MCI 1–2 SD with intact IADLs; VaD ≥2 SD with lost independence) AND neuroimaging (≥2 non-brainstem lacunes, Fazekas 2–3, or infarcts/ICH); when vascular criteria coexist with positive AD biomarkers (CSF/plasma p-tau181, p-tau217, Aβ42:40, amyloid PET, or a causal AD mutation/*APOE* ε4 homozygosity — not a single ε4 allele), diagnose **mixed dementia**.
+- **VCID (VasCog-2-WSO 2025) & mixed trap:** requires both clinical deficit (MCI 1–2 SD with intact IADLs; VaD ≥2 SD with lost independence) AND neuroimaging (≥2 non-brainstem lacunes, Fazekas 2–3, or infarcts/ICH); when vascular criteria coexist with positive AD biomarkers (cerebrospinal fluid [CSF] or plasma phosphorylated tau [p-tau181, p-tau217], Aβ42:40, amyloid positron emission tomography [PET], or a causal AD mutation/*APOE* ε4 homozygosity — not a single ε4 allele), diagnose **mixed dementia**.
 
 > Current practice (not the book): VasCog-2-WSO 2025 requires both clinical and imaging proof, drops gait/urinary symptoms as nonspecific, and no longer excludes major depression.
 
@@ -79,9 +79,9 @@ Screen reversible causes (anticholinergic/sedating drugs, depression, hearing lo
 
 | Biomarker framework | Diagnostic rule | Cognitively normal + biomarkers |
 |---|---|---|
-| **2018 AT(N)** | Amyloid (**low CSF Aβ42** or amyloid PET) + Tau (**high p-tau**) | N markers (t-tau, NfL, atrophy) are nonspecific; FDG-PET separates AD from FTD/DLB |
-| **2024 AA** | Abnormal **Core 1** (amyloid PET, CSF ratios, or **plasma p-tau217**; Core 2 tau PET/MTBR-tau243 stages) | **Stage 1** biological AD; Stage 0 = deterministic mutation; **Stage 2** = transitional decline, normal tests; **Stage 3** = MCI (impaired tests, independent); Stages 4–6 = mild/mod/severe dementia |
-| **2024 IWG** | **Clinical phenotype + positive CSF/PET** required | **Asymptomatic at risk** (NOT AD), except **presymptomatic AD**: Down syndrome, *APP/PSEN1/PSEN2*, *APOE* ε4/ε4 + *SORL1*, or amyloid + neocortical tau PET |
+| **2018 AT(N)** (amyloid, tau, neurodegeneration) | Amyloid (**low CSF Aβ42** or amyloid PET) + Tau (**high p-tau**) | N markers (total tau, neurofilament light [NfL], atrophy) are nonspecific; fluorodeoxyglucose (FDG) PET separates AD from FTD/DLB |
+| **2024 AA** (Alzheimer's Association) | Abnormal **Core 1** (amyloid PET, CSF ratios, or **plasma p-tau217**; Core 2 tau PET/microtubule-binding-region tau 243 [MTBR-tau243] stages) | **Stage 1** biological AD; Stage 0 = deterministic mutation; **Stage 2** = transitional decline, normal tests; **Stage 3** = MCI (impaired tests, independent); Stages 4–6 = mild/mod/severe dementia |
+| **2024 IWG** (International Working Group) | **Clinical phenotype + positive CSF/PET** required | **Asymptomatic at risk** (NOT AD), except **presymptomatic AD**: Down syndrome, *APP/PSEN1/PSEN2*, *APOE* ε4/ε4 + *SORL1*, or amyloid + neocortical tau PET |
 
 **How to read AD biomarker frameworks (AT(N), AA 2024, IWG 2024)**
 
@@ -89,7 +89,7 @@ Screen reversible causes (anticholinergic/sedating drugs, depression, hearing lo
 - **2024 AA biological staging (Stages 0–6):** abnormal **Core 1** biomarkers (amyloid PET, CSF ratios, or **plasma p-tau217**) define biological AD even without symptoms — **Stage 0** (deterministic gene), **Stage 1** (biomarker only), **Stage 2** (transitional decline, normal tests), **Stage 3** (MCI: impaired tests, independent), **Stages 4–6** (mild/mod/severe dementia).
 - **2024 IWG split & exam trap:** IWG requires **symptoms + biomarkers** and calls cognitively normal amyloid-positive adults **asymptomatic at risk** (not AD), reserving **presymptomatic AD** for Down syndrome, *APP/PSEN1/PSEN2*, *APOE* ε4/ε4 + *SORL1*, or amyloid + neocortical tau PET.
 
-2025 AA blood-test accuracy: triage ≥90% sens / ≥75% spec (confirm with PET/CSF); replacement ≥90% / ≥90%.
+2025 AA blood-test accuracy: triage ≥90% sensitivity / ≥75% specificity (confirm with PET/CSF); replacement ≥90% / ≥90%.
 
 > Current practice (not the book): Validated plasma p-tau217 and Core 1 tests define biological AD (2024 AA), whereas 2024 IWG requires symptoms plus biomarkers.
 
@@ -98,53 +98,31 @@ Screen reversible causes (anticholinergic/sedating drugs, depression, hearing lo
 
 ## Treatment and risk reduction
 
-Disclose the diagnosis honestly using the term "Alzheimer disease." **AChEIs** are first-line in AD dementia (and DLB; rivastigmine also approved for PDD): **18%–48%** may improve cognitively while most plateau or decline more slowly. Take **with food** to ease GI upset (altering dosing schedule may ease sleep disturbances), titrate every 2–6 wk, and **deprescribe** for bradycardia, AV block, syncope, or unintentional weight loss. **Exam trap:** Avoid AChEIs for MCI (not shown to delay progression) or FTD (may worsen agitation).
+Disclose the diagnosis honestly using the term "Alzheimer disease." **Acetylcholinesterase inhibitors (AChEIs)** are the mainstay of therapy in AD dementia (and DLB; rivastigmine also approved for Parkinson disease dementia): **18%–48%** may improve cognitively while most plateau or decline more slowly. Take **with food** to ease GI upset (altering dosing schedule may ease sleep disturbances), titrate every 2–6 wk, and **deprescribe** for bradycardia, atrioventricular (AV) block, syncope, or unintentional weight loss. **Exam trap:** Avoid AChEIs for MCI (not shown to delay progression) or FTD (may worsen agitation).
 
 | Drug | Stage & dosing | Key cautions / renal caps |
 |---|---|---|
-| **Donepezil** | Mild–severe AD: 5→10 mg/d (23 mg severe after 3 mo) | Bradycardia, AV block, syncope, insomnia, nausea; never crush 23 mg |
-| **Galantamine** | Mild–mod AD: IR 4–12 mg BID or ER 8–24 mg/d | With meals; max **16 mg** if CrCl 9–59 mL/min; avoid <9 |
+| **Donepezil** | Mild–severe AD: 5→10 mg/d (23 mg moderate–severe after 3 mo on 10 mg) | Bradycardia, AV block, syncope, insomnia, nausea; never crush 23 mg |
+| **Galantamine** | Mild–mod AD: immediate-release (IR) 4–12 mg BID or extended-release (ER) 8–24 mg/d | With meals; max **16 mg** if creatinine clearance (CrCl) 9–59 mL/min; avoid <9 |
 | **Rivastigmine** | Oral 1.5–6 mg BID; patch 4.6→9.5→13.3 mg/24 h (mild–severe) | <6 mg oral → 4.6 patch; 6–12 mg → 9.5 patch |
-| **Memantine** | Mod–severe AD: IR 10 mg BID or ER 28 mg/d (NMDA antagonist) | Headache, dizziness, confusion; CrCl **5–29 mL/min** cap **IR 5 mg BID / ER 14 mg/d**; combo not superior to monotherapy; first-line if AChEI intolerant |
+| **Memantine** | Mod–severe AD: IR 10 mg BID or ER 28 mg/d (N-methyl-D-aspartate [NMDA] antagonist) | Headache, dizziness, confusion; CrCl **5–29 mL/min** cap **IR 5 mg BID / ER 14 mg/d**; combo not superior to monotherapy; may be first-line if AChEI-intolerant |
 
-**Anti-amyloid antibodies** (confirm amyloid + *APOE* ε4 genotyping; serial MRIs; avoid on anticoagulants or high microbleeds): **lecanemab** slowed 18-mo CDR-SB by **0.45 pts** (ARIA-E 12.6% vs 1.7%, infusion reactions 26.4%); **donanemab** slowed 76-wk iADRS by **22.3%** / 2.92 pts (ARIA-E 24.0% vs 2.1%); aducanumab was discontinued in 2024.
+**Anti-amyloid antibodies** (confirm amyloid + *APOE* ε4 genotyping; serial MRIs; avoid on anticoagulants or high microbleeds): **lecanemab** slowed 18-mo Clinical Dementia Rating–Sum of Boxes (CDR-SB) by **0.45 pts** (amyloid-related imaging abnormalities with edema [ARIA-E] 12.6% vs 1.7%, infusion reactions 26.4%); **donanemab** slowed 76-wk integrated Alzheimer's Disease Rating Scale (iADRS) by **22.3%** / 2.92 pts (ARIA-E 24.0% vs 2.1%); aducanumab was discontinued in 2024.
 
-> Current practice (not the book): Aducanumab was discontinued in 2024; lecanemab and donanemab modestly slow early amyloid-confirmed AD with *APOE* ε4 counseling and serial MRI ARIA monitoring.
+> Current practice (not the book): Lecanemab and donanemab slow cognitive decline in early amyloid-confirmed AD; Europe licenses them only for people with one or no *APOE* ε4 copy, after genotyping, with serial MRI monitoring for amyloid-related imaging abnormalities (ARIA) — European Medicines Agency, 2026.
 
-**Behavior, safety & prevention:** Use activities tailored to **intact domains** and **DICE** before drugs (avoid benzodiazepines, Z-drugs, valproate, carbamazepine, trazodone; risperidone leads antipsychotic evidence while quetiapine lacks efficacy). Arrange **24-hour supervision** once emergency judgment fails; report to Marvad only when cognition impairs actual driving. SPRINT-MIND: systolic goal 120 mm Hg versus 140 mm Hg gave a 19% reduction in incident MCI (probable dementia non-significant). Treating **hypertension** (systolic ≤130 from age 40) is the only trial-backed preventive drug strategy; midlife hearing aids, smoking cessation, and helmets are recommended, whereas late-life statins, aspirin, calorie restriction, and intensive glycemic control lack dementia-prevention proof.
+**Behavior, safety & prevention:** Use activities tailored to **intact domains** and **DICE** (Describe, Investigate, Create, Evaluate) before drugs unless agitation threatens safety (avoid benzodiazepines, Z-drugs, valproate, carbamazepine, trazodone; risperidone leads antipsychotic evidence while quetiapine lacks efficacy). Arrange **24-hour supervision** once emergency judgment fails; report to the Medical Institute for Road Safety (Marvad) only when cognition impairs actual driving. SPRINT-MIND: systolic goal 120 mm Hg versus 140 mm Hg gave a 19% reduction in incident MCI (probable dementia non-significant; SPRINT-MIND: Systolic Blood Pressure Intervention Trial–Memory and Cognition in Decreased Hypertension). Treating **hypertension** (systolic ≤130 from age 40) is the only trial-backed preventive drug strategy; midlife hearing aids, smoking cessation, and helmets are recommended, whereas late-life statins, aspirin, calorie restriction, and intensive glycemic control lack dementia-prevention proof.
 
-> Current practice (not the book): Trials support treating hypertension to ≤130 mm Hg from age 40 and hearing aids in higher-risk adults; late-life statins, aspirin, and intensive glycemic control lack dementia-prevention proof.
+> Current practice (not the book): Trials support treating hypertension to ≤130 mm Hg from age 40 and hearing aids in higher-risk adults; late-life statins and aspirin lack dementia-prevention proof — Livingston et al., Lancet Commission on dementia, 2024.
 
 <p class="section-sources">Sources: <a href="?chapter=59#p905">Hazzard p. 905</a>, <a href="?chapter=59#p910">pp. 910–916</a> (<a href="?chapter=59#p913">p. 913</a>, <a href="?chapter=59#book-table-59-7">Table 59-7</a>); <a href="?chapter=laws#law-card-ima-2026-13">MoH driving circular</a></p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-987cf6b109f3fe9f8d976b83,mcq-26ba0a6e4969ec4edfbd0987,mcq-333c6cc4d497b022ec3bf4c1,mcq-be30faa89f4f223edef3ac59,mcq-f7dd1def9d494cc738077131,mcq-dfce84d3a202c484afe8b6bc,mcq-d867a75a5001c634eaea9903,mcq-4de2f99d12c0f96618a8056a,mcq-432e69e7294ba1333bbb87f6,mcq-dcd1c4f9584716e2e478c212,mcq-08e57c41fba38974834cfcc7,mcq-141fb224311d4c71ea10eacd,mcq-b779bb4d9377055ce33a959e,mcq-aa26bdef996a98dd1c649114,mcq-825df84a1ac736a4d39649d1,mcq-0971fea2ad0a50b32c98cc69">Asked 16x · 2026, 2025, 2024, 2023, 2022, 2021, 2020</a></p>
 
 ## Advanced dementia and goals of care
 
-Advanced dementia (GDS 7) brings minimal speech, inability to walk or recognize family, incontinence, and total ADL dependence; median survival is **1.3 years** (6-mo mortality after pneumonia 50%). Leading complications: **eating problems (86%)**, febrile episodes (53%), and **pneumonia (41%)**.
+Advanced dementia (Global Deterioration Scale stage 7) brings minimal speech, inability to walk or recognize family, incontinence, and total dependence in activities of daily living; median survival is **1.3 years** (6-mo mortality after pneumonia 50%). Leading complications: **eating problems (86%)**, febrile episodes (53%), and **pneumonia (41%)**.
 
-**6-month hospice prognosis** requires **both** **FAST ≥7c** (unable to walk independently, plus all losses 6a–7c) **AND ≥1 past-year complication**: aspiration pneumonia, pyelonephritis/upper UTI, septicemia, multiple stage 3–4 pressure ulcers, recurrent fever after antibiotics, or severe eating problems (tube-fed: **>10% weight loss/6 mo** or **albumin <2.5 g/dL**). **Exam trap:** FAST 6b, uncomplicated cellulitis, or low MMSE alone never qualifies; hospice criteria have poor AUC (0.55 vs ADEPT 0.68), so offer palliation by goals.
-
-- **Feeding:** Use **one-on-one hand feeding** and modified textures; **avoid feeding tubes** (no survival, aspiration, or ulcer benefit; increase pressure ulcers, restraints, and ED visits; Israeli law discourages PEG in acute illness or final 2 weeks).
-- **Infections & deprescribing:** Antibiotics for pneumonia lengthened mean survival by **273 days** across PO/IM/IV routes but **increased discomfort** (67% MDR colonization; never treat asymptomatic bacteriuria). **Stop AChEIs and memantine** once meaningful interaction or self-care ends, and use DNH orders when aligned with comfort goals.
-
-<p class="section-sources">Sources: <a href="?chapter=59#p901">Hazzard p. 901</a>, <a href="?chapter=59#p916">pp. 916–917</a>; <a href="?chapter=articles#law-card-cited-mitchell-advanced-dementia-2015">Mitchell, NEJM 2015</a>; <a href="?chapter=laws#law-card-ima-2026-05">Israel Dying Patient Law PEG guidance</a></p>
-<p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-7f8661f001992e760b345025,mcq-99b3495842400fac1e566ca7,mcq-22ad374d60860dc3b36fced5,mcq-afc59f4904977cff5ceae519,mcq-14495b2b993ed80a455dcf47">Asked 5x · 2024, 2022, 2021, 2020</a></p>
-
-## Book quirks
-
-- Framingham summary reports 55% of *APOE* ε4 homozygotes developed AD by age 85, whereas the original study set age 80.
-- The biomarker table places phosphorylated tau under neurodegeneration rather than tau pathology and omits biomarker directions.
-
-## Key numbers
-
-| Measure | Value | Page / Asked |
-|---|---|---|
-| MCI vs dementia | MCI: approximately 12% to 15% progress each year to AD or other dementia; NIA-AA dementia ≥2 of 5 domains impairing function (DSM-5 ≥1) | [p. 907](?chapter=59#p907), [p. 895](?chapter=59#p895) · 2026, 2021 |
-| AA 2024 & VasCog-2 | AA Stage 2 (decline, expected scores) vs Stage 3 (impaired), both independent; VasCog-2: ≥2 non-brainstem lacunes or Fazekas 2–3 (MCI 1–2 SD, dementia ≥2 SD) | AA 2024; VasCog-2 2025 · 2026 |
-| Modifiable risk & BP | ~1/3 of AD cases worldwide (Hazzard p. 896); 45% population-attributable fraction of all-cause dementia across 14 factors (Lancet 2024; hearing loss 7% tied with high LDL); SPRINT-MIND: systolic BP goal 120 vs 140 mm Hg cut incident MCI 19% | [p. 896](?chapter=59#p896), [p. 915](?chapter=59#p915); Lancet 2024 · 2026, 2025, 2023 |
-| Donepezil & memantine | Donepezil 5→10 mg/d (23 mg mod–severe; never crush 23 mg); memantine IR 10 mg BID / ER 28 mg/d (CrCl 5–29 mL/min: IR 5 mg BID / ER 14 mg/d; headache; combo not superior) | [p. 911](?chapter=59#p911), [p. 912](?chapter=59#p912), [p. 913](?chapter=59#p913), [p. 914](?chapter=59#p914) · 2026–2020 |
-| Lecanemab & familial AD | Lecanemab slowed 18-mo CDR-SB 0.45 pts (ARIA-E 12.6%, ARIA-H 17.3%); familial AD (<65 yr) 1%–5% (*PSEN1* 78%, *APP* chr 21 ~18%, *PSEN2* ~4%); >95% late-onset | [p. 897](?chapter=59#p897), [p. 898](?chapter=59#p898); Clarity AD 2023 · 2025–2022 |
-| 6-mo hospice & advanced | FAST ≥7c + ≥1 past-year event (aspiration pneumonia, pyelonephritis, sepsis, ≥2 stage 3–4 ulcers, recurrent fever, or tube-fed >10% 6-mo loss / albumin <2.5 g/dL); eating problems 86%, pneumonia 41%, median survival 1.3 yr | Mitchell NEJM 2015 · 2024, 2022, 2020 |
+**6-month hospice prognosis** requires **both** **Functional Assessment Staging (FAST) ≥7c** (unable to walk independently, plus all losses 6a–7c) **AND ≥1 past-year complication**: aspiration pneumonia, pyelonephritis/upper urinary tract infection, septicemia, multiple stage 3–4 pressure ulcers, recurrent fever after antibiotics, or severe eating problems (tube-fed: **>10% weight loss/6 mo** or **albumin <2.5 g/dL**). **Exam trap:** FAST 6b, uncomplicated cellulitis, or low MMSE alone does not qualify; hospice criteria predict poorly (area under the curve 0.55 vs 0.68 for the Advanced Dementia Prognostic Tool), so offer palliation by goals.
 
 **FAST stages (Reisberg) — not in Hazzard**
 
@@ -175,14 +153,35 @@ Advanced dementia (GDS 7) brings minimal speech, inability to walk or recognize 
 - **Stages 6a–6e:** basic ADLs are lost in order — **dress** (6a) → **bathe** (6b) → **toilet** mechanics (6c) → **urine** (6d) → **stool** (6e).
 - **Stages 7a–7f:** **few words** (7a, ≤6/day) → **one word** (7b) → **walk** (7c, **hospice line**) → **sit** (7d) → **smile** (7e) → **head** (7f).
 
-**Hospice 6-month prognosis (Mitchell, *NEJM* 2015):** FAST stage 7 with **7c** reached (all earlier 6a–7c losses present in order: unable to dress, bathe, or ambulate without assistance, intermittent or constant urinary and fecal incontinence, ≤6 intelligible words/day) **plus ≥1 complication in the past 12 months** (aspiration pneumonia, pyelonephritis/upper UTI, septicemia, multiple stage 3–4 pressure ulcers, recurrent fever after antibiotics, or insufficient food/fluid intake to sustain life — in tube-fed patients, >10% weight loss over 6 months or serum albumin <2.5 g/dL).
+- **Feeding:** Use **one-on-one hand feeding** and modified textures; **avoid feeding tubes** (no survival, aspiration, or ulcer benefit; increase pressure ulcers, restraints, and emergency department visits; Israeli law discourages percutaneous endoscopic gastrostomy (PEG) in acute illness or final 2 weeks).
+- **Infections & deprescribing:** Antibiotics for pneumonia lengthened mean survival by **273 days** across oral, intramuscular, and intravenous routes but **increased discomfort** (67% multidrug-resistant organism colonization; never treat asymptomatic bacteriuria). **Consider stopping AChEIs and memantine** once meaningful interaction or self-care ends, and use do-not-hospitalize orders when aligned with comfort goals.
+
+<p class="section-sources">Sources: <a href="?chapter=59#p901">Hazzard p. 901</a>, <a href="?chapter=59#p916">pp. 916–917</a>; <a href="?chapter=articles#law-card-cited-mitchell-advanced-dementia-2015">Mitchell, NEJM 2015</a>; <a href="?chapter=laws#law-card-ima-2026-05">Israel Dying Patient Law PEG guidance</a></p>
+<p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-7f8661f001992e760b345025,mcq-99b3495842400fac1e566ca7,mcq-22ad374d60860dc3b36fced5,mcq-afc59f4904977cff5ceae519,mcq-14495b2b993ed80a455dcf47">Asked 5x · 2024, 2022, 2021, 2020</a></p>
+
+## Book quirks
+
+- Framingham summary reports 55% of *APOE* ε4 homozygotes developed AD by age 85, whereas the original study set age 80.
+- The biomarker table places phosphorylated tau under neurodegeneration rather than tau pathology and omits biomarker directions.
+- The text advises raising cholinesterase-inhibitor doses about every 2 months (p. 911), whereas Table 59-7 steps them every 2–6 weeks.
+
+## Key numbers
+
+| Measure | Value | Page / Asked |
+|---|---|---|
+| MCI vs dementia | MCI: approximately 12% to 15% progress each year to AD or other dementia (MCI: mild cognitive impairment; AD: Alzheimer disease); National Institute on Aging–Alzheimer's Association (NIA-AA) dementia ≥2 of 5 domains impairing function (Diagnostic and Statistical Manual of Mental Disorders [DSM-5] ≥1) | [p. 907](?chapter=59#p907), [p. 895](?chapter=59#p895) · 2026, 2021 |
+| AA 2024 & VasCog-2 | Alzheimer's Association (AA) Stage 2 (decline, expected scores) vs Stage 3 (impaired), both independent; VasCog-2 vascular criteria: ≥2 non-brainstem lacunes or Fazekas 2–3 (MCI 1–2 standard deviations [SD], dementia ≥2 SD) | AA 2024; VasCog-2 2025 · 2026 |
+| Modifiable risk & BP | ~1/3 of AD cases worldwide (Hazzard p. 896); 45% population-attributable fraction of all-cause dementia across 14 factors (Lancet 2024; hearing loss 7% tied with high low-density lipoprotein [LDL]); SPRINT-MIND: systolic BP goal 120 vs 140 mm Hg cut incident MCI 19% (SPRINT-MIND: Systolic Blood Pressure Intervention Trial–Memory and Cognition in Decreased Hypertension; BP: blood pressure) | [p. 896](?chapter=59#p896), [p. 915](?chapter=59#p915); Lancet 2024 · 2026, 2025, 2023 |
+| Donepezil & memantine | Donepezil 5→10 mg/d (23 mg mod–severe; never crush 23 mg); memantine immediate-release (IR) 10 mg twice daily / extended-release (ER) 28 mg/d (creatinine clearance 5–29 mL/min: IR 5 mg twice daily / ER 14 mg/d; headache; combo not superior) | [p. 911](?chapter=59#p911), [p. 912](?chapter=59#p912), [p. 913](?chapter=59#p913), [p. 914](?chapter=59#p914) · 2026–2020 |
+| Lecanemab & familial AD | Lecanemab slowed 18-mo Clinical Dementia Rating–Sum of Boxes 0.45 pts (amyloid-related imaging abnormalities: edema [ARIA-E] 12.6%, hemorrhage [ARIA-H] 17.3%); familial AD (<65 yr) 1%–5% (*PSEN1* [presenilin 1] 78%, *APP* [amyloid precursor protein] chromosome 21 ~18%, *PSEN2* [presenilin 2] ~4%); >95% late-onset | [p. 897](?chapter=59#p897), [p. 898](?chapter=59#p898); Clarity AD 2023 · 2025–2022 |
+| 6-mo hospice & advanced | Functional Assessment Staging (FAST) ≥7c + ≥1 past-year event (aspiration pneumonia, pyelonephritis, sepsis, ≥2 stage 3–4 ulcers, recurrent fever, or tube-fed >10% 6-mo loss / albumin <2.5 g/dL); eating problems 86%, pneumonia 41%, median survival 1.3 yr | Mitchell NEJM 2015 · 2024, 2022, 2020 |
 
 <p class="section-sources">Sources: <a href="?chapter=59#p893">Hazzard pp. 893–916</a> (<a href="?chapter=59#p895">pp. 895–898</a>, <a href="?chapter=59#p903">p. 903</a>, <a href="?chapter=59#p907">p. 907</a>, <a href="?chapter=59#p911">pp. 911–916</a>).</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-987cf6b109f3fe9f8d976b83,mcq-969d468917902ea022b54f50,mcq-a1dae018a6c6f55cc5b317e8,mcq-a27bfbe9359d6d1da40dbdc6,mcq-5df16a1d0d61c7ad67f08df6,mcq-892f3ac99385c931f627310d,mcq-6512e0a92fe1fe2be71f47ee,mcq-50913261c9d08f2875dc46ce,mcq-26ba0a6e4969ec4edfbd0987,mcq-333c6cc4d497b022ec3bf4c1,mcq-4bec111cf773419535c13cb7,mcq-be30faa89f4f223edef3ac59,mcq-f7dd1def9d494cc738077131,mcq-7f8661f001992e760b345025,mcq-e571d83442c0d0404eb7e495,mcq-68133d1fcd7810143b5b5659,mcq-dfce84d3a202c484afe8b6bc,mcq-6983d574baa602f3d7b1fc45,mcq-99b3495842400fac1e566ca7,mcq-d867a75a5001c634eaea9903,mcq-4de2f99d12c0f96618a8056a,mcq-2a6291bad9a3b4e07c81b32e,mcq-d174954cc165e4a4bf4cb9e3,mcq-432e69e7294ba1333bbb87f6,mcq-4dff765078655193f686e847,mcq-187eadc07d0f6464af5a1c18,mcq-cae00a287bb5d67f443b04bb,mcq-22ad374d60860dc3b36fced5,mcq-dcd1c4f9584716e2e478c212,mcq-910c7b9e34f0328d4580d477,mcq-f1b068fb860ad775dde65af8,mcq-08e57c41fba38974834cfcc7,mcq-1c4533a4cd0e8662d06d60b3,mcq-a68f3e9d6b27e3350372761f,mcq-141fb224311d4c71ea10eacd,mcq-afc59f4904977cff5ceae519,mcq-2ef61450ff3feeb769b59483,mcq-7c85e40d5ccc8aaa1481c211,mcq-a0fa9b557074f9332ce13a1b,mcq-b779bb4d9377055ce33a959e,mcq-98ec853f03c4ddcd93ba163a,mcq-aa26bdef996a98dd1c649114,mcq-41b2b9e9aed4c3e21ea1a031,mcq-825df84a1ac736a4d39649d1,mcq-6d95836c1f971f2123c4f768,mcq-14495b2b993ed80a455dcf47,mcq-0971fea2ad0a50b32c98cc69">Asked 47x · 2026, 2025, 2024, 2023, 2022, 2021, 2020</a></p>
 
 ## Israeli context
 
-<p dir="rtl"><strong>החלטות רפואיות:</strong> תומך החלטות שומר את ההחלטה בידי המטופל; <strong>ייפוי כוח מתמשך</strong> מופעל בהודעה לאפוטרופוס הכללי (ובמקרה דחוף חריג — בהצגת המסמך, התחייבות לאישור מיידי ותיעוד). <strong>מקבל החלטות זמני</strong> (תיקון 16): מומחה קובע דחיפות ואי־כשרות; סדר קדימויות בן/בת זוג → ילד → הורה → אח; תקף עד 6 חודשים. <strong>נהיגה:</strong> מדווחים למרב״ד בסיכון ממשי ומתעדים (אינו פוסל מיד); דמנציה &lt;65 היא &lt;2% מהמקרים בישראל.</p>
+<p dir="rtl"><strong>החלטות רפואיות:</strong> תומך החלטות שומר את ההחלטה בידי המטופל; <strong>ייפוי כוח מתמשך</strong> מופעל בהודעה לאפוטרופוס הכללי (ובמקרה דחוף חריג — בהצגת המסמך, התחייבות לאישור מיידי ותיעוד). <strong>מקבל החלטות זמני</strong> (תיקון 16): מומחה קובע דחיפות ואי־כשרות; סדר קדימויות בן/בת זוג → ילד → הורה → אח; תקף עד 6 חודשים. <strong>נהיגה:</strong> מדווחים למרב״ד בסיכון ממשי ומתעדים (אינו פוסל מיד); בני 45–64 הם כ־4% מחולי הדמנציה המאובחנים בני 45 ומעלה (3,799 מתוך 97,534; ברוקדייל, שנתון 2025, לוח 2.15, נתוני 2019).</p>
 
 <p class="section-sources" dir="rtl">מקורות: <a href="https://me.health.gov.il/older-adult/services-rights/before-saying-goodbye/guardianship/">משרד הבריאות — אפוטרופסות</a>; <a href="https://www.gov.il/BlobFolder/generalpage/info_210823/he/medical%20directors.pdf">ייפוי כוח דחוף</a>; <a href="https://emda.org.il/wp-content/uploads/2024/04/%D7%9E%D7%A7%D7%91%D7%9C-%D7%94%D7%97%D7%9C%D7%98%D7%95%D7%AA-%D7%96%D7%9E%D7%A0%D7%99-%D7%9C%D7%A2%D7%A0%D7%99%D7%99%D7%A0%D7%99%D7%9D-%D7%A8%D7%A4%D7%95%D7%90%D7%99%D7%99%D7%9D.pdf">מקבל החלטות זמני</a>; <a href="https://www.gov.il/BlobFolder/policy/mk06-2023/he/files_circulars_mk_mk06_2023.pdf">חוזר 6/2023</a>; <a href="https://brookdale.jdc.org.il/publication/dealing-with-early-onset-dementia/">ברוקדייל, 2024</a>.</p>
 
