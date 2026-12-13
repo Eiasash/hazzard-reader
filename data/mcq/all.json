@@ -184880,7 +184880,7 @@
       1
     ],
     "t": "2022-Jun-Subspec",
-    "explanation": "**Count age, blood urea nitrogen and either component of low blood pressure separately. Three findings qualify here.**\n\n**A. 2.** Age 66 and blood urea nitrogen of 32 mg/dL already give two points. This count omits the diastolic pressure.\n**B. 3.** Diastolic pressure of 54 mm Hg adds the third point even though systolic pressure is above 90.\n**C. 4.** A respiratory rate of 25/min falls below the 30/min threshold.\n**D. 5.** The patient is alert and also lacks the respiratory rate criterion.\n\nTrap: The systolic pressure of 96 can make two seem sufficient if the diastolic reading is missed.\n\nReference · Hazzard 8e, ch. 105, AccessMedicine p. 15, Table 105-4 (printed p. 1686).",
+    "explanation": "**Count age, blood urea nitrogen and either component of low blood pressure separately. Three findings qualify here.**\n\n**A. 2.** Age 66 and blood urea nitrogen of 32 mg/dL already give two points. This count omits the diastolic pressure.\n**B. 3.** Diastolic pressure of 54 mm Hg adds the third point even though systolic pressure is above 90.\n**C. 4.** A respiratory rate of 25/min falls below the 30/min threshold.\n**D. 5.** The patient is alert and also lacks the respiratory rate criterion.\n\nTrap: The systolic pressure of 96 can make two seem sufficient if the diastolic reading is missed.\n\nKey note: The key also accepts two. All three qualifying findings are present.\n\nReference · Hazzard 8e, ch. 105, AccessMedicine p. 15, Table 105-4 (printed p. 1686).",
     "ref": "Hazzard 7e · p. 1964 · Table 126-4",
     "images": [
       "data/mcq/images/c80dc855623bd10b5c73.png"
@@ -184958,7 +184958,7 @@
         ]
       },
       {
-        "text": "\nTrap: The systolic pressure of 96 can make two seem sufficient if the diastolic reading is missed.\n\nReference · Hazzard 8e, ch. 105, AccessMedicine p. 15, Table 105-4 (printed p. 1686)."
+        "text": "\nTrap: The systolic pressure of 96 can make two seem sufficient if the diastolic reading is missed.\n\nKey note: The key also accepts two. All three qualifying findings are present.\n\nReference · Hazzard 8e, ch. 105, AccessMedicine p. 15, Table 105-4 (printed p. 1686)."
       }
     ]
   },
