@@ -437,7 +437,8 @@ function notebookAnswerRow(item,chapter,q){
     const current=readJSON(BOOKMARK_KEY,[]).find(same);
     if(!current){notebookStatus('This bookmark is no longer saved.');return;}
     rememberNotebookRow(li,ch,String(current.at),'place');
-     if(isTable&&/^(?:\d+s?|laws?|articles|bank)$/.test(new URLSearchParams(current.route).get('chapter'))){
+     const tableChapter=isTable&&new URLSearchParams(current.route).get('chapter');
+     if(tableChapter==='bank'||HazzardStorage.readingChapterId(tableChapter)){
        const url=new URL('?'+current.route+'#table-at-'+current.tableId,location.href);
        router.go(url.href).then(()=>{
          if(location.href!==url.href)return;
