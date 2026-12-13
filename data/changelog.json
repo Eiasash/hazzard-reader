@@ -2,10 +2,31 @@
   "schema": 1,
   "releases": [
     {
-      "version": "v724",
+      "version": "v727",
       "date": "2026-12-13",
       "changes": [
         "Pressure injury practice questions: 30 rewritten so every choice explains why it is right or wrong, with answer positions spread evenly."
+      ]
+    },
+    {
+      "version": "v723",
+      "date": "2026-12-13",
+      "changes": [
+        "Dementia past-exam explanations: all 42 rewritten so every choice explains why it is right or wrong."
+      ]
+    },
+    {
+      "version": "v722",
+      "date": "2026-12-13",
+      "changes": [
+        "Incontinence questions: 20 past-exam explanations and 22 practice questions rewritten so every choice explains why it is right or wrong."
+      ]
+    },
+    {
+      "version": "v718",
+      "date": "2026-12-13",
+      "changes": [
+        "Delirium practice questions: the last 23 of the chapter rewritten so every choice explains why it is right or wrong."
       ]
     },
     {
