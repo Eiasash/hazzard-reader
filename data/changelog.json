@@ -2,6 +2,13 @@
   "schema": 1,
   "releases": [
     {
+      "version": "v733",
+      "date": "2026-12-14",
+      "changes": [
+        "Questions for Emergency Department Care, Respiratory System and Selected Pulmonary Disorders, Hematologic Malignancies and Plasma Cell Disorders, Medication Prescribing and De-Prescribing: rewritten so every choice explains why it is right or wrong."
+      ]
+    },
+    {
       "version": "v732",
       "date": "2026-12-13",
       "changes": [
