@@ -1,0 +1,780 @@
+"""Question-bank standard. Pure checks are shared by the release generator, vet and push."""
+from __future__ import annotations
+
+import argparse
+import json
+import os
+import re
+import subprocess
+import sys
+from collections import Counter, defaultdict
+from datetime import datetime, timezone
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parents[1]
+BANK = "data/mcq/all.json"
+PENDING = "data/mcq/standard-pending.json"
+TRAP_EXEMPT = {
+    "mcq-1b9947447ef263b529e44bd0",  # 2020, Q62
+    "mcq-3d120d60b44ebbce0e55c23d",  # 2024 May basic, Q117
+}
+
+# "US" alone can mean ultrasound. The name of a clinical task force is not a
+# claim about the population of the United States.
+US = re.compile(
+    r"\b(?:Medicare|Medicaid|CMS|NHANES|NSHAP|NSQIP(?!\s+(?:Surgical Risk Calculator|MICA)\b)|SEER|Medigap|CHIP coverage|"
+    r"Social Security Administration|Veterans (?:Health Administration|Affairs) (?:coverage|benefits))\b"
+    r"|\b(?:United States\b|U\.S\.A?\.?(?!\w)|USA\b)(?![\s-]+Preventive Services)"
+    r"|\b(?:in|across|throughout|from) the US\b(?![\s-]+Preventive Services)"
+    r"|\b(?:US|(?<!African )(?<!African-)(?<!Native )(?<!North )(?<!Latin )(?<!South )American)"
+    r"[\s-]+(?:adults|population|health[\s-]*care (?:system|coverage)|cohorts?|"
+    r"patients|data|decedents|deaths|census|residents|women|men|veterans|hospitals|nursing homes|"
+    r"mortality|insurance|coverage|services|health plans|beneficiaries|reimbursement|statistics|"
+    r"rates|life expectancy|prevalence|incidence|only)\b"
+    r"|ארה[\"״׳']?ב|ארצות הברית|מדיקייר|מדיקאיד",
+    re.IGNORECASE,
+)
+
+
+def us_hits(text: str) -> list[str]:
+    return [match.group() for match in US.finditer(text)]
+
+
+def no_us(text: str) -> bool:
+    return not US.search(text)
+
+
+# Page numbers belong only on the final reference, never in the teaching text.
+LETTERS = ("ABCDEFGHIJ", "אבגדהוזחטי")
+REFERENCE_LABELS = ("Reference", "אסמכתא")
+HEBREW = re.compile(r"[א-ת]")
+REFERENCE = re.compile(r"^(Reference|אסמכתא|מקור) · (.+)$")
+HEADING = re.compile(r"^\*\*([A-Jא-י])\. (.*?)\*\*(.*)$")
+TRAP = ("Trap:", "מלכודת:")
+KEY_NOTE = ("Key note:", "הערת מפתח:")
+CURRENT = ("Current practice", "נוהג עדכני", "פרקטיקה עדכנית")
+LOCATOR = re.compile(
+    r"(?<!\w)(?:pp?\.|pages?|§{1,2}|sections?|articles?|recommendations?|tables?|figures?|"
+    r"עמ[׳'״.]?|עמודים|סעיפים?|סעיף|תקנה|טבלה)\s*[A-Z]?\d+(?:[.:-]\d+)*(?:[–-]\d+)?", re.I)
+PAGE = re.compile(r"(?<!\w)(?:pp?\.|pages?\b|עמודים|עמוד|עמ[׳'״.]?)\s*[A-Z]?\d+", re.I)
+SOURCE_IN_STEM = re.compile(
+    r"\b(?:Hazzard|Harrison|Ham['’]s|Kaplan|USMLE|the book|(?:the|this) chapter|according to|Beers|"
+    r"(?:table|figure|chapter|ch\.)\s*\d+)\b|לפי הספר|לפי הפרק|על פי הספר|הריסון|האזרד", re.I)
+SOURCE_TALK = re.compile(
+    r"\b(?:Hazzard|Harrison|Ham['’]s|the book|the chapter|official key|answer key|the source|"
+    r"according to (?:the )?(?:book|chapter|text|source|key)|full text unavailable|exam (?:also )?accepts)\b"
+    r"|לפי הספר|המפתח הרשמי|לפי המפתח", re.I)
+LETTER_TALK = re.compile(
+    r"\b(?i:options?|answers?|choices?|responses?)\s+(?:(?i:is|are)\s+)?[A-Jא-י]\b"
+    r"|(?<![\w)])\([A-Jא-י]\)(?!\w)|(?:אפשרות|תשובה|חלופה)\s+(?:הנכונה\s+)?(?:היא\s+)?[א-יA-J]\b")
+SYMBOL = re.compile(r"[<>≤≥~≈×±]|(?<![A-Za-z])\d+(?:\.\d+)?\s?[xX]\b|\bvs\.?(?=\s)")
+US_UNITS = re.compile(
+    r"(?:\d\s*(?:°\s*F\b|fahrenheit|lbs?\.?\b|pounds?\b|oz\b|ounces?\b|inches\b|"
+    r"feet\b|ft\b|miles?\b|gallons?\b)|\d+\s*(?:['′])\s*\d+\s*[\"″])", re.I)
+ABBREVIATION = re.compile(r"\b[A-Z]{3,7}\b")
+# Units, technical notation, and words often set in uppercase in English.
+NOT_ABBREVIATIONS = set("MOL MMOL MCG AND NOT ALL EXCEPT TRUE FALSE".split())
+
+
+def source_language(q, reference=None):
+    """Infer the language from the underlying source, never the published explanation."""
+    if q.get("sourceType") in {"Law", "Circular", "Procedure", "Yearbook"}:
+        return "he"
+    source = " ".join(str(x or "") for x in (
+        q.get("t"), q.get("ref"), (q.get("sourceChecked") or {}).get("source"),
+        (reference or {}).get("reference")))
+    if re.search(r"\b(?:Israeli law|Israel(?:i)? Ministry of Health|MoH (?:circular|procedure))\b"
+                 r"|משרד הבריאות|חוזר מינהל|חוק החולה|חוק הכשרות", source, re.I):
+        return "he"
+    # A chapter/collection flag alone does not turn an English textbook into Israeli law.
+    return "en"
+
+
+def language(text):
+    return "he" if len(HEBREW.findall(text)) > len(re.findall("[a-zA-Z]", text)) else "en"
+
+
+def header(letter, option):
+    """The option is literal. Its existing full stop, if present, closes the header."""
+    return "**" + letter + ". " + option + ("" if option.endswith(".") else ".") + "**"
+
+
+def words(text):
+    return re.findall(r"[^\W_]+(?:[.'’־-][^\W_]+)*", text.lower())
+
+
+COMMON = set(
+    "who what which where when likely first most cause therapy next best change only these those option this "
+    "patient patients clinical care finding treatment management older after before common adult daily with into "
+    "than that while have from woman year years history more under should following their other same there "
+    "effective medical hospital pressure taking cause appropriate normal disease symptoms problem medication "
+    "של אל עם את אך או לכן אין יש היא הוא מה איזה איזו לפני אחרי לא נכון יותר אשר בין טיפול טיפולי".split())
+
+
+def terms(text):
+    return {w[:5] for w in words(text) if (len(w) >= 4 or (HEBREW.search(w) and len(w) >= 3)
+                                        or w.isnumeric()) and w not in COMMON}
+
+
+def sentence_count(text):
+    # Count terminal marks, excluding common locators and decimals.
+    text = LOCATOR.sub("", text)
+    text = re.sub(r"\b(?:Dr|Mr|Ms|Mrs|e\.g|i\.e|vs|etc|a\.m|p\.m)\.", "", text)
+    return len(re.findall(r"""[.!?]+['"’”)]*(?=\s|$)""", text))
+
+
+def unexplained(text):
+    """Conservative first-use screen. A reader still checks names, links and short forms."""
+    seen = set()
+    for match in ABBREVIATION.finditer(text):
+        code = match.group()
+        if code in seen or code in NOT_ABBREVIATIONS:
+            continue
+        seen.add(code)
+        # Full name followed by (ABC), or ABC (full name).
+        before, after = text[:match.start()], text[match.end():]
+        if re.search(r"(?:[A-Za-zא-ת-]{2,}\s+){2,}\($", before[-120:]):
+            continue
+        if re.match(r"\s*\([A-Za-zא-ת-]{2,}\s+[A-Za-zא-ת-]{2,}", after):
+            continue
+        return code
+    return None
+
+
+# Meaning screen, calibrated against real short and long reasons. A count alone is
+# never sufficient. Remove citations first, so a page number cannot rescue a stub.
+EMPTY_REASON = re.compile(
+    r"^(?:(?:this|that|it|these) (?:is|are|was|were|follows?|matches?|fits?|illustrates?|reflects?) "
+    r"(?:exactly |simply )?(?:what |(?:the |a |an )?(?:human |clinical |right |best )?"
+    r"(?:evidence|reason|problem|rule|answer|point|key|finding|fact|definition|correct|cause|trap|"
+    r"mechanism|distinction|recommendation|rationale|approach|choice|option|next step|immediate plan)\b)"
+    r"|(?:population )?studies hint at the opposite\b|(?:not )?(?:the )?(?:wrong|correct|right|best) "
+    r"(?:answer|choice|option)\b|(?:זו|זה|זוהי|זהו) (?:התשובה|ההמלצה|הסיבה|האפשרות|הבחירה)\b)", re.I)
+FACT = re.compile(
+    r"\d|\b(?:because|whereas|unlike|rather than|instead of|therefore|hence|thus|below|above|"
+    r"unless|requires?|defined?|indicat(?:es?|ed)|contraindicat\w+|raises?|reduces?|decreases?|increases?|"
+    r"worsen\w*|causes?|prevents?|predicts?|avoids?|triggers?|relieves?|excludes?|inhibits?|"
+    r"improves?|damages?|exceeds?|produces?|distinguishes?|impairs?|limits?|protects?|"
+    r"addresses?|is for|depends on|can lead|can cause|only if|compared with|instead|"
+    r"recur\w*|resolve\w*|is a form of|is not a component of|needs? multiple)\b|,\s*not\b"
+    r"|(?:\bכי\b|משום|מכיוון|כאשר|בניגוד|ולכן|מחייב|בנוכחות|חובה|אינה מקנה|אינו מקנה|"
+    r"לעומת|מעלה|מוריד|מפחית|גורם|מונע|אסור|רק כש|אלא|חלה על|אינו מסוגל|נועד לטיפול)", re.I)
+
+
+def teaches(reason):
+    text = re.sub(r"\s+", " ", LOCATOR.sub("", reason)).strip(" \t().*")
+    n = len(text.split())
+    if not text or n <= 2 or re.search(r"\b(?:is often more appropriate|without the risks of other drugs)$", text, re.I):
+        return False
+    if EMPTY_REASON.match(text) and (n <= 11 or not FACT.search(text)):
+        return False
+    if re.match(r"^(?:this|that|it|these|not the|not a|זו|זהו|זוהי|אלה|אלו)\b", text, re.I) and n <= 6:
+        return False
+    if n < 12 and not FACT.search(text):
+        # A named clinical relationship or a contrast may be concise and specific.
+        return bool(n >= 5 and re.search(
+            r"\b(?:without|despite|describe[sd]?|needs?|uses?|measures?|suggests?|confirms?|"
+            r"manifests?|ineffective|failed|unproven|typically|after|before|risk of|associated with|"
+            r"protective|characteristic|presents?|precede[sd]?|not .+ but)\b"
+            r"|(?:ולא|כאשר|חובת|היעדר|עם תחילת|מותר|כשאין|בהיעדר|מונעת|מבחין)", text, re.I))
+    return True
+
+
+AGE = re.compile(
+    r"\b\d{1,3}[- ](?:years?[- ]old|y[/ ]?o)\b|\b(?:aged?|age of)\s*\d+\b|"
+    r"\b(?:man|woman|patient),?\s+\d{2,3}\b|(?:ב?[הל]?ב[ןת])\s*[-־]?\s*\d{1,3}\b", re.I)
+SETTING = re.compile(
+    r"\b(?:clinic|ward|hospital\w*|admitted|outpatient|inpatient|home|emergency department|"
+    r"long-term care|rehab\w*|facility|hospice|surgery|postoperative|consultation|"
+    r"resident|patient|caregiver|intubated|on dialysis|follow-up|nursing)\b|"
+    r"מאושפז|אשפוז|מחלקה|בית אבות|בקופה|במוסד|בקהילה|במרפאה|מטופל|בדייר|בחדר מיון|בבית", re.I)
+FINDING = re.compile(
+    r"\d|\b(?:new|taking|takes|started|receives|history|exam\w*|has|reports|known|presents|"
+    r"shows?|finds?|reveals?|found|remains|after|abnormal|unable|difficulty|develop\w*|"
+    r"denies|progressive|worsening|decline|falls?|pain|loss|risk|intoleran\w*|"
+    r"positive|negative|on [a-z]+ therapy|with [a-z-]+ [a-z-]+)\b|"
+    r"סובל|עם |יש |לאחר|ברקע|בבדיק|אובח|נמצא|מסרב|חשד|מתקשה|זקוק|ירידה|לוקה|נקבע|נוטל|מבקש", re.I)
+ASK = re.compile(
+    r"\b(?:what|which|how|when|who|why|where|should|would|recommend|choose|select|most likely)\b"
+    r"|(?:^|\s)(?:מה|מהו|מהי|מתי|מהם|מי|ממי|כיצד|איך|איזה|איזו|אילו|האם|למי|באיזה)\b", re.I)
+RECALL = re.compile(
+    r"\b(?:by definition|definition of|defined as|what (?:does|do) .* stand for|"
+    r"which (?:description|definition|pair of|listed .{0,28} belongs to)|"
+    r"what (?:percentage|proportion|fraction) of|in what proportion|which intervention achieved this|"
+    r"which (?:of the following )?(?:statement|option)s? (?:about .{0,40} )?(?:is|are) (?:true|false|correct))\b"
+    r"|^(?:what is (?!the .{0,30}(?:step|treatment|management|approach|action|strategy|test))"
+    r"[\w -]{1,30}\?|which .{0,36} belongs to)|מהי ההגדרה|מה פירוש|מה נכון לגבי|מה קובע חוק", re.I)
+NEGATIVE_ASK = re.compile(r"\b(?:not|except|least|incorrect|false|never)\b|(?:^|\s)(?:לא|אינו|אינה|מלבד|חוץ|שגוי|שגויה)\b", re.I)
+EXCLUDES = re.compile(
+    r"\b(?:no|not|without|denies|denied|never|nor|free of|excluded|ruled out|negative for)\b"
+    r"|(?:^|\s)(?:ללא|אין|שולל|שוללת|נשלל|לא נמצאו)\s", re.I)
+ABSOLUTE = re.compile(
+    r"\b(?:always|never|only|all|none|must|exclusively|regardless|impossible|every patient)\b"
+    r"|(?:^|\s)(?:תמיד|לעולם|אף פעם|בשום|אסור בכל|בכל מקרה|לחלוטין|אך ורק)\b", re.I)
+HEDGE = re.compile(r"\b(?:may|can|usually|often|generally|some|might|typically)\b|בדרך כלל|לרוב|עשוי|ייתכן|לפעמים|עלול", re.I)
+SELF_REASON = re.compile(
+    r",\s*(?:as\s+(?!(?:far|soon|needed|required|appropriate|tolerated|well|long|part)\b)"
+    r"|since\s+(?!\d)|for\s+this\s+reason\b)|\bbecause\b|"
+    r"(?:^|\s)(?:כי|שכן|משום|מפני|כיוון|מכיוון|מאחר)\s", re.I)
+GIVEAWAY = re.compile(
+    r"before (?:evaluating|investigating|medical|clinical|assessing|precipitant)|"
+    r"prioritize (?:sedation|mood treatment) before|defer .{0,80} evaluation until|"
+    r"makes people more alert|increase ibuprofen to permit|function is preserved despite|"
+    r"without (?:any )?(?:clinical|medical|diagnostic) (?:evaluation|assessment)|"
+    r"(?:all|none) of the above|כל התשובות נכונות|אף תשובה", re.I)
+CONTRAST = re.compile(r"\b(?:mild|severe|before|after|prior to|following|קל|קלה|חמור|חמורה|קשה|לפני|אחרי|לאחר)\b", re.I)
+NUMBER = re.compile(r"\d+(?:[.,]\d+)?")
+DETAIL = re.compile(
+    r"\b(?:cut[- ]?off|threshold|criterion|criteria|percentile|ratio|stage \w|table [\dA-Z]|"
+    r"dose|duration|interval|score|target|range|timing|maximum|minimum|frequency)\b"
+    r"|סף|לפחות|לכל היותר|מינון|תדירות|טווח|תקופה|קריטריו", re.I)
+
+
+def stem_rules(stem):
+    """Screen for interpretable case data and an actual decision, independent of the options."""
+    faults = set()
+    clauses = re.split(r"(?<=[.!?])\s+", stem.strip())
+    ask = clauses[-1]
+    # A bare age in a query is not an observation.
+    case = " ".join(clauses[:-1]) or stem
+    context = AGE.search(case) or SETTING.search(case)
+    if not context or not FINDING.search(AGE.sub("", case)):
+        faults.add("stem.case")
+    if not ASK.search(ask) or "?" not in ask:
+        faults.add("stem.decision")
+    if RECALL.search(ask) or (not context and ASK.match(stem.strip())):
+        faults.add("stem.recall")
+    if NEGATIVE_ASK.search(ask):
+        faults.add("stem.negative")
+    if len(stem.split()) < (16 if language(stem) == "he" else 22):
+        faults.add("stem.short")
+    return faults
+
+
+def choice_rules(q):
+    stem, opts, key = q["q"], q["o"], q["c"]
+    faults = set()
+    if len(opts) not in {4, 5} or q.get("accepted") != [key]:
+        faults.add("choices.single-best")
+    if len(set(t.strip().casefold() for t in opts)) != len(opts):
+        faults.add("choices.duplicate")
+    length = [len(t.strip()) for t in opts]
+    numbers = [len(NUMBER.findall(t)) for t in opts]
+    others = [i for i in range(len(opts)) if i != key]
+    if max(length) > 1.5 * min(length):
+        faults.add("choices.length")
+    if length[key] > max(length[i] for i in others):
+        faults.add("choices.longest-key")
+    if numbers[key] > max(numbers[i] for i in others):
+        faults.add("choices.numeric-key")
+    if HEDGE.search(opts[key]) and not any(HEDGE.search(opts[i]) for i in others):
+        faults.add("choices.hedge")
+    if any(GIVEAWAY.search(t) for t in opts):
+        faults.add("choices.giveaway")
+    similar = [CONTRAST.sub("#", t.casefold()).strip() for t in opts]
+    if any("#" in t and similar.count(t) > 1 for t in similar):
+        faults.add("choices.pair")
+    # Parallel clauses that all recur most often can reveal the key by convergence.
+    parts = [{v.strip().lower() for v in re.split(r",|;| and |\+| with | ו-", t)
+              if len(v.strip()) >= 4} for t in opts]
+    if len(parts[key]) > 1 and sum(len(ps) > 1 for ps in parts) >= 3:
+        counts = Counter(v for ps in parts for v in ps)
+        top = max(counts.values())
+        if top > 1 and all(counts[v] == top for v in parts[key]):
+            faults.add("choices.convergence")
+    article = re.search(r"\b(a|an)\s*\??$", stem, re.I)
+    if article:
+        fits = [bool(re.match("[aeiou]", t.strip(), re.I)) == (article[1].lower() == "an") for t in opts]
+        if fits[key] and sum(fits) == 1:
+            faults.add("choices.grammar")
+    opt_terms = [terms(t) for t in opts]
+    if any(len(t.strip()) >= 5 and re.search(r"(?<!\w)" + re.escape(t.strip()) + r"(?!\w)", stem, re.I)
+           for t in opts):
+        faults.add("stem.names-choice")
+    negative = set()
+    for match in EXCLUDES.finditer(stem):
+        clause = re.split(r"[.;:?!]", stem[match.end():], maxsplit=1)[0]
+        negative.update(terms(clause))
+    negative -= {"other", "patie", "older", "daily", "recen", "chang", "sympt", "signs", "histo",
+                 "drugs", "medic", "treat", "anyth", "night", "since", "still", "chann", "longe",
+                 "speci", "clear", "known", "their", "there", "prima"}
+    if any(negative & opt_terms[i] for i in others):
+        faults.add("stem.rules-out-choice")
+    shared = terms(stem) & opt_terms[key] - set().union(*(opt_terms[i] for i in others))
+    if any(not w.isnumeric() and len(w) >= 5 for w in shared):
+        faults.add("stem.echo")
+    return faults
+
+
+def precise(q):
+    """Proxy for the chapter/batch target. Ignore age, dates in citations and dosing in distractors alone."""
+    without_age = AGE.sub("", q["q"])
+    answer = q["o"][q["c"]]
+    concept = q.get("explanation", "").split("\n", 1)[0]
+    return bool(NUMBER.search(answer) or DETAIL.search(without_age + " " + answer)
+                or NUMBER.search(without_age) and NUMBER.search(concept))
+
+
+def rendered_lines(q):
+    """Reassemble precisely what the reader consumes, retaining order and directional marks."""
+    labels = []
+    text = []
+    slots = q["optionRationales"]
+    if len(slots) != len(q["o"]) or any(len(rs) != 1 for rs in slots):
+        raise ValueError("expected one rationale per option")
+    for part in q["explanationParts"]:
+        if "text" in part:
+            text.append(part["text"])
+        else:
+            for i, j in part["options"]:
+                r = slots[i][j]
+                labels.append((i, j))
+                text.append(r["prefix"] + r["sourceLabel"] + r["body"])
+    if labels != [(i, 0) for i in range(len(slots))]:
+        raise ValueError("rationale order or coverage")
+    return "\n".join(text)
+
+
+def option_blocks(q):
+    """Yield the option index and its reason from the authored display blocks."""
+    for line in q.get("explanation", "").splitlines():
+        match = HEADING.match(line)
+        if match:
+            idx = next(alphabet.index(match[1]) for alphabet in LETTERS if match[1] in alphabet)
+            yield idx, match[3].strip()
+
+
+def names_distractor(q, trap):
+    """A non-generic cue shared with a distractor must distinguish it from the key."""
+    wrong = [i for i in range(len(q["o"])) if i not in q["accepted"]]
+    if not wrong:
+        return True  # No rejected option in an all-accepted sitting. Review the tempting error by hand.
+    # Source-language prose often translates the immutable Hebrew choices.
+    # A lexical match across scripts cannot establish which one was named.
+    if language(" ".join(q["o"])) != language(trap):
+        return True
+    name = terms(re.split(r"\btempt|מפת|,\s*but\b", trap, maxsplit=1, flags=re.I)[0])
+    overlap = [len(name & terms(t)) for t in q["o"]]
+    return max(overlap[i] for i in wrong) > max(overlap[i] for i in q["accepted"])
+
+
+def explanation_rules(q, reference=None):
+    """Run every teaching test for every live item, official papers included."""
+    bad = set()
+    text, opts = q.get("explanation", ""), q["o"]
+    lines = text.splitlines()
+    he = source_language(q, reference) == "he"
+    opening = re.match(r"^\*\*(.+?)\*\*", text)
+    if not opening or not 1 <= sentence_count(opening[1]) <= 2 or len(opening[1].split()) > 40:
+        bad.add("opening")
+    if text.count("**") % 2:
+        bad.add("bold")
+    if not q.get("optionRationales") or not q.get("explanationParts"):
+        bad.add("blocks")
+    else:
+        try:
+            if rendered_lines(q) != text:
+                bad.add("rendered-copy")
+        except (KeyError, ValueError, IndexError, TypeError):
+            bad.add("rendered-copy")
+
+    refs = [(i, REFERENCE.match(line)) for i, line in enumerate(lines) if REFERENCE.match(line)]
+    ref = refs[-1][1][2] if refs else ""
+    if len(refs) != 1 or refs[0][0] != len(lines) - 1 or not LOCATOR.search(ref):
+        bad.add("reference")
+    if refs and refs[-1][1][1] != REFERENCE_LABELS[he]:
+        bad.add("reference-label")
+    if q["kind"] == "practice" and ref:
+        title = q.get("t", "")
+        # A mixed citation may legitimately list a second source. Match the
+        # named item source, not the bare presence of some other textbook.
+        named = re.search(r"\b(?:Hazzard|Harrison|Beers|NICE|Precedex|4AT|AMT4)\b", title, re.I)
+        if not title.strip() or (named and named[0].casefold() not in ref.casefold()):
+            bad.add("source-field")
+    cited = ref if q["kind"] == "past" else " ".join(
+        (ref, q.get("ref", ""), q.get("t", ""), (q.get("sourceChecked") or {}).get("source", "")))
+    if re.search(r"\b(?:UpToDate|GRS)\b", cited, re.I):
+        bad.add("forbidden-source")
+
+    letters, reasons, body, section_order = [], [], [], []
+    blocks_at, traps, notes, updates = [], [], [], []
+    # Only byte-identical official choice quotations are exempt. Keeping the rest
+    # of the same line ensures a US claim after the header is still checked.
+    authored = []
+    for i, line in enumerate(lines):
+        if not line.strip():
+            continue
+        block = HEADING.match(line)
+        if block:
+            label, value, reason = block.groups()
+            exact = len(letters) < len(opts) and line.startswith(header(label, opts[len(letters)]))
+            if not exact:
+                bad.add("header")
+            letters.append(label)
+            blocks_at.append(i)
+            section_order.append(1)
+            reasons.append(reason.strip())
+            body.append(reason)
+            authored.append(reason if q["kind"] == "past" and exact else line)
+            continue
+        authored.append(line)
+        if line.startswith(TRAP):
+            traps.append(i)
+            section_order.append(2)
+            body.append(line)
+        elif line.startswith(KEY_NOTE):
+            notes.append(i)
+            section_order.append(3)
+        elif line.startswith(CURRENT):
+            updates.append(i)
+            section_order.append(4)
+        elif REFERENCE.match(line):
+            section_order.append(5)
+        else:
+            body.append(line)
+            section_order.append(0)
+
+    if len(opts) != len(letters) or "".join(letters) not in [alphabet[:len(opts)] for alphabet in LETTERS]:
+        bad.add("blocks")
+    if "blocks" in bad or any(not teaches(r) for r in reasons):
+        bad.add("teaching")
+    for reason in reasons:
+        if not re.match(r"""^[^\w]*[A-Zא-ת0-9]""", reason):
+            bad.add("capital")
+        if not 1 <= sentence_count(reason) <= 2 or not re.search(r"""[.!?]['"’”)]*$""", reason):
+            bad.add("sentences")
+    if blocks_at and blocks_at[-1] - blocks_at[0] + 1 != len(blocks_at):
+        bad.add("block-spacing")
+    if section_order != sorted(section_order) or len(notes) > 1 or len(updates) > 1:
+        bad.add("order")
+    if (len(traps) != 1 and q["id"] not in TRAP_EXEMPT) or len(traps) > 1:
+        bad.add("trap")
+    for i in traps:
+        trap = lines[i].partition(":")[2].strip()
+        if not lines[i].startswith(TRAP[he]):
+            bad.add("trap-label")
+        if not trap or not names_distractor(q, trap) or not teaches(trap):
+            bad.add("trap-content")
+        if i + 1 >= len(lines) or lines[i + 1].strip():
+            bad.add("trap-spacing")
+    for i in notes:
+        note = lines[i].partition(":")[2].strip()
+        if not note or not lines[i].startswith(KEY_NOTE[he]):
+            bad.add("key-note")
+        if q["kind"] == "practice" and not he and (
+                "Hazzard" not in note or not re.search(r"Hazzard[^;]*?(?:pp?\.|pages?)\s*\d", ref, re.I)):
+            bad.add("key-note")
+    for i in updates:
+        if not re.search(r"\b(?:19|20)\d{2}\b", lines[i]):
+            bad.add("current-practice")
+
+    prose = "\n".join(body)
+    all_text = "\n".join(authored)
+    if PAGE.search("\n".join(line for line in authored if not REFERENCE.match(line))):
+        bad.add("body-page")
+    if (language(prose) == "he") != he:
+        bad.add("language-yearbook" if q.get("sourceType") == "Yearbook" else "language-he" if he else "language-en")
+    if SOURCE_TALK.search(prose):
+        bad.add("source-talk")
+    if LETTER_TALK.search(prose + "\n" + "\n".join(lines[i] for i in notes + updates)):
+        bad.add("fixed-letter")
+    if US.search(all_text):
+        bad.add("us")
+    if SYMBOL.search(prose):
+        bad.add("relations")
+    if US_UNITS.search(all_text):
+        bad.add("units")
+    if unexplained(prose):
+        bad.add("abbreviation")
+    return {"explanation." + rule for rule in bad}
+
+
+def item_rules(q, reference=None):
+    if q.get("retired"):
+        return set()
+    rules = explanation_rules(q, reference)
+    if q["kind"] == "practice":
+        material = "\n".join([q["q"], *q["o"]])
+        key = q["o"][q["c"]]
+        others = [option for i, option in enumerate(q["o"]) if i != q["c"]]
+        if SELF_REASON.search(key) and not any(SELF_REASON.search(t) for t in others):
+            rules.add("choices.key-reason")
+        if ABSOLUTE.search(key):
+            rules.add("choices.absolute")
+        elif any(ABSOLUTE.search(t) for t in others):
+            rules.add("choices.distractor-absolute")
+        if not all(o.strip() for o in q["o"]):
+            rules.add("choices.empty")
+        if SOURCE_IN_STEM.search(material):
+            rules.add("stem.source")
+        if US.search(material):
+            rules.add("choices.us")
+        if US_UNITS.search(material):
+            rules.add("choices.units")
+        if SYMBOL.search(material):
+            rules.add("choices.relations")
+        if unexplained(material):
+            rules.add("stem.abbreviation")
+        if (language(material) == "he") != (source_language(q, reference) == "he"):
+            rules.add("stem.language")
+        # Published review items remain in the format check but outside the case rewrite.
+        if not published(q):
+            rules.update(stem_rules(q["q"]))
+            rules.update(choice_rules(q))
+    return rules
+
+
+def published(q):
+    return q.get("source") == "harrison-rq" or q.get("t", "").startswith("Harrison 22e")
+
+
+def groups(bank):
+    pools = defaultdict(list)
+    for q in bank:
+        if q["kind"] == "practice" and not q.get("retired") and not published(q):
+            pools[str(q["chapter"])].append(q)
+    return pools
+
+
+def aggregate_rules(batch, *, chapter):
+    """The case mix is a chapter target. A contributed batch must not hide a key cluster."""
+    bad = set()
+    n = len(batch)
+    if n >= 8 and sum(map(precise, batch)) < n // 3:
+        bad.add("numeric-detail")
+    for width in {len(q["o"]) for q in batch}:
+        keys = Counter(q["c"] for q in batch if len(q["o"]) == width)
+        count = sum(keys.values())
+        limit = (4 * count + 9) // 10
+        if count >= 8 and max(keys.values()) > limit:
+            bad.add("key-cluster")
+        if not chapter and max(keys.values()) - min(keys[i] for i in range(width)) > 1:
+            bad.add("key-balance")
+    return bad
+
+
+def read_json(path):
+    return json.loads(Path(path).read_text(encoding="utf-8"))
+
+
+def load_bank(root):
+    bank = read_json(Path(root) / BANK)
+    validate_bank(bank)
+    return bank
+
+
+def validate_bank(bank):
+    if not isinstance(bank, list) or not bank:
+        raise ValueError("Missing or empty question bank")
+    seen = set()
+    for q in bank:
+        qid = q["id"]
+        if qid in seen:
+            raise ValueError("Duplicate question ID " + qid)
+        seen.add(qid)
+        if q.get("kind") not in {"past", "practice"}:
+            raise ValueError(f"{qid}: invalid kind")
+        if q.get("retired"):
+            continue
+        options = q.get("o")
+        if (not isinstance(options, list) or len(options) < 2 or len(options) > 10
+                or not all(isinstance(o, str) for o in options)
+                or not isinstance(q.get("q"), str) or not q["q"].strip()
+                or not isinstance(q.get("explanation"), str)
+                or not isinstance(q.get("accepted"), list) or not q["accepted"]
+                or type(q.get("c")) is not int or q.get("c") not in q["accepted"]
+                or any(type(i) is not int or not 0 <= i < len(options) for i in q["accepted"])):
+            raise ValueError(f"{qid}: invalid question, options, explanation or answer")
+        if q["kind"] == "past" and ("sourceChecked" in q or "content_changed" in q):
+            raise ValueError(f"{qid}: official question has practice revision metadata")
+
+
+def scan(bank, refs):
+    by_rule = defaultdict(set)
+    for q in bank:
+        for rule in item_rules(q, refs.get(q["id"])):
+            by_rule[rule].add(q["id"])
+    for pool in groups(bank).values():
+        for rule in aggregate_rules(pool, chapter=True):
+            by_rule["chapter." + rule].update(q["id"] for q in pool)
+    return {rule: sorted(ids) for rule, ids in sorted(by_rule.items())}
+
+
+REFERENCES = "data/mcq/exam-references.json"
+
+
+def findings(root=ROOT):
+    """All current faults, including pending ones. Explanation checks start with 'explanation.'."""
+    root = Path(root)
+    return scan(load_bank(root), read_json(root / REFERENCES)["questions"])
+
+
+EXPLANATION = frozenset({"explanation", "explanationParts", "optionRationales"})
+WORDING = frozenset({"q", "o", "c", "accepted"})
+
+
+def changed_fields(a, b):
+    # Distinguish absence from null and true from 1.
+    return {k for k in a.keys() | b.keys() if k not in a or k not in b
+            or json.dumps(a[k], sort_keys=True) != json.dumps(b[k], sort_keys=True)}
+
+
+def revision_errors(previous, q):
+    problems = []
+    sc = q.get("sourceChecked") or {}
+    if q.get("content_changed") is not True or not isinstance(sc, dict) or any(
+            not isinstance(sc.get(k), str) or not sc[k].strip()
+            for k in ("source", "locator", "release", "changedAt", "outcome")):
+        return ["wording requires content_changed and complete sourceChecked metadata"]
+    if sc["outcome"] != "VERIFIED":
+        problems.append("a new active revision needs verified source evidence")
+    try:
+        dt = datetime.fromisoformat(sc["changedAt"].replace("Z", "+00:00"))
+        if dt.tzinfo is None or dt >= datetime.now(timezone.utc):
+            problems.append("changedAt must be timezone-aware and in the past")
+        prior = (previous.get("sourceChecked") or {}).get("changedAt")
+        if prior and dt <= datetime.fromisoformat(prior.replace("Z", "+00:00")):
+            problems.append("the revised wording needs a later changedAt")
+    except (ValueError, TypeError):
+        problems.append("invalid changedAt")
+    return problems
+
+
+def compare(old, bank, observed):
+    """The ID sequence and official content are invariants, never pending exceptions."""
+    issues = []
+    if [q["id"] for q in old] != [q["id"] for q in bank]:
+        issues.append("question IDs or order changed")
+    previous = {q["id"]: q for q in old}
+    revised = []
+    edited = defaultdict(set)
+    for q in bank:
+        qid = q["id"]
+        former = previous.get(qid)
+        if not former or (q["kind"] != "past" and q == former):
+            continue
+        fields = changed_fields(former, q)
+        if not fields:
+            continue
+        if q["kind"] != former["kind"]:
+            issues.append(f"{qid}: question kind changed")
+        if former["kind"] == "past" or q["kind"] == "past":
+            if fields - EXPLANATION:
+                issues.append(f"{qid}: official question changed {sorted(fields - EXPLANATION)}")
+        if q.get("retired"):
+            continue
+        if fields & EXPLANATION:
+            edited[qid].add("explanation")
+        if q["kind"] == "practice" and (fields & WORDING or former.get("retired")):
+            edited[qid].update(("stem", "choices"))
+            issues.extend(f"{qid}: {msg}" for msg in revision_errors(former, q))
+            if not published(q):
+                revised.append(q)
+        if q["kind"] == "practice" and fields & {"chapter", "topic"}:
+            issues.append(f"{qid}: practice chapter or topic changed")
+    for rule, ids in observed.items():
+        for qid in set(edited).intersection(ids):
+            if rule.split(".", 1)[0] in edited[qid]:
+                issues.append(f"{qid}: revised field still fails {rule}")
+    for name, group in [("release", revised), *groups(revised).items()]:
+        for rule in sorted(aggregate_rules(group, chapter=False)):
+            issues.append(f"{name}: changed practice batch fails {rule} ({len(group)} questions)")
+    return issues
+
+
+def get_base(root, base_root, base_ref):
+    if not base_root and not base_ref:
+        base_root = os.environ.get("READER_BASE_DIR")
+    if base_root and base_ref:
+        raise ValueError("choose either a base tree or a git revision")
+    if base_root:
+        other = Path(base_root)
+        if other.resolve() == root.resolve():
+            raise ValueError("--base-root must be independent of the candidate")
+        load = lambda path: read_json(other / path)
+        has_pending = (other / PENDING).is_file()
+    else:
+        def git(*args, optional=False):
+            result = subprocess.run(["git", "-C", str(root), *args], stdout=subprocess.PIPE,
+                                    stderr=subprocess.PIPE, check=False)
+            if result.returncode and not optional:
+                raise ValueError(result.stderr.decode("utf-8", "replace").strip() or "git base unavailable")
+            return None if result.returncode else result.stdout
+        if not base_ref:
+            if not (root / ".git").exists():
+                raise ValueError("No git history. Supply --base-root or READER_BASE_DIR pointing to the unmodified base tree.")
+            base_ref = ("origin/main" if git("rev-parse", "--verify", "origin/main^{commit}", optional=True)
+                        else "HEAD")
+        rev = git("rev-parse", "--verify", "--end-of-options", base_ref + "^{commit}").decode().strip()
+        load = lambda path: json.loads(git("show", rev + ":" + path).decode("utf-8"))
+        has_pending = bool(git("ls-tree", "--name-only", rev, "--", PENDING))
+    return load(BANK), load(PENDING) if has_pending else None, load(REFERENCES)["questions"]
+
+
+def pending_map(raw):
+    if not isinstance(raw, dict) or not all(
+            isinstance(ids, list) and ids and all(isinstance(k, str) for k in ids) and ids == sorted(set(ids))
+            for ids in raw.values()):
+        raise ValueError(f"{PENDING} must map each rule to sorted, unique IDs")
+    return raw
+
+
+def difference(left, right, problem):
+    return [f"{qid}: {problem} {rule}" for rule, ids in left.items()
+            for qid in sorted(set(ids).difference(right.get(rule, ())))]
+
+
+def check(root=ROOT, *, base_root=None, base_ref=None, write_pending=False):
+    root = Path(root)
+    bank = load_bank(root)
+    refs = read_json(root / REFERENCES)["questions"]
+    observed = scan(bank, refs)
+    issues = []
+    base = get_base(root, base_root, base_ref)
+    old, previous, old_refs = base
+    validate_bank(old)
+    issues.extend(compare(old, bank, observed))
+    # First deployment: derive the ceiling from the trusted base, never
+    # from a candidate-provided pending file.
+    if previous is None:
+        previous = observed if old == bank and old_refs == refs else scan(old, old_refs)
+    previous = pending_map(previous)
+    issues.extend(difference(observed, previous, "new violation of"))
+    if write_pending:
+        if not issues:
+            (root / PENDING).write_text(json.dumps(observed, indent=2, ensure_ascii=False) + "\n",
+                                        encoding="utf-8", newline="\n")
+        return issues
+    saved = pending_map(read_json(root / PENDING))
+    issues.extend(difference(observed, saved, "unlisted violation of"))
+    issues.extend(difference(saved, observed, "remove resolved or unrecognized pending entry for"))
+    return issues
+
+
+def main():
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("--root", type=Path, default=ROOT)
+    base = parser.add_mutually_exclusive_group()
+    base.add_argument("--base-root", type=Path)
+    base.add_argument("--base-ref")
+    parser.add_argument("--write-pending", action="store_true",
+                        help="remove resolved failures after checking the base ceiling")
+    args = parser.parse_args()
+    try:
+        issues = check(**vars(args))
+    except (OSError, ValueError, TypeError, KeyError, IndexError) as exc:
+        print(f"Question standard could not run: {exc}", file=sys.stderr)
+        print("FAIL")
+        return 1
+    if issues:
+        for issue in issues[:50]:
+            print(issue)
+        print(f"FAIL ({len(issues)} issues)")
+        return 1
+    print(f"Question standard: {len(load_bank(args.root))} records, no new rule/ID pairs")
+    print("PASS")
+    return 0
+
+
+if __name__ == "__main__":
+    raise SystemExit(main())

@@ -3,8 +3,10 @@ import json
 import re
 from pathlib import Path
 if __package__:
+    from . import question_standard
     from .build_exam_references import build as build_exam_references
 else:
+    import question_standard
     from build_exam_references import build as build_exam_references
 ROOT = Path(__file__).resolve().parents[1]
 FIELDS = set('id sourceIndex kind q c accepted t topic topics law chapter source sourceLine examNumber retired mockEligible content_changed suppliedArticle'.split())
@@ -89,6 +91,11 @@ def clean_question(question):
 
 
 def generate(root=ROOT):
+    # Check the source bank before sanitising paths or writing any release output.
+    faults = question_standard.check(root)
+    if faults:
+        raise ValueError(f'Question standard failed ({len(faults)}):\n' + '\n'.join(faults[:30]))
+    print('Question standard PASS')
     all_questions = [clean_question(q) for q in json.loads((root / 'data/mcq/all.json').read_text(encoding='utf-8'))]
     # The save validator runs before fetch; derive its exact Basic sitting IDs here.
     sittings = json.loads((root / 'data/mcq/exam-catalog.json').read_text(encoding='utf-8')).get('basicSittings', {})
@@ -160,8 +167,7 @@ def editorial_inputs(chapter=None):
         fields = ('id', 'kind', 'q', 'o', 'c', 'accepted', 't', 'examNumber', 'ref', 'images',
                   'sourceType', 'chapter', 'bookChapter', 'retired')
         item = {key: question[key] for key in fields if key in question}
-        published = question.get('explanation') or ''
-        item['explanationLanguage'] = 'he' if len(re.findall('[א-ת]', published)) > len(re.findall('[A-Za-z]', published)) else 'en'
+        item['explanationLanguage'] = question_standard.source_language(question, reference)
         item['effectiveChapter'] = assignment
         item['examReference'] = {k: reference[k] for k in ('edition', 'reference', 'chapters', 'pages', 'tables', 'status', 'source', 'sitting', 'number') if k in reference}
         checked = question.get('sourceChecked') or {}

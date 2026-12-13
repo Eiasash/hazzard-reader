@@ -1,6 +1,6 @@
 /* Release status is transient UI only; it never writes notebook data. */
 (() => {
-  const VERSION = 'v704', RELEASED = '13.12.2026';
+  const VERSION = 'v705', RELEASED = '13.12.2026';
   window.HazzardRelease = Object.freeze({version:VERSION});
   function isSlowNet() {
     const conn = navigator.connection;
@@ -93,7 +93,12 @@
     document.addEventListener('reader-route-ready',rememberPriorities);
     addEventListener('storage',event=>{if(event.key==='hazzard-place-v1')rememberPriorities();});
     addEventListener('hazzard-notebook-restored',rememberPriorities);
-    window.HazzardOfflineProgress=()=>({version:progressVersion,percent:progress,state:detail.dataset.status,...metrics});
+    // Download metrics are transient. After Update or an offline reload the
+    // controller can verify the complete copy without sending progress events.
+    window.HazzardOfflineProgress=()=>({
+      version:progressVersion,percent:progress,state:detail.dataset.status,...metrics,
+      readyToRead:complete||metrics?.readyToRead===true
+    });
     const versions=new WeakMap();
     const switched=(worker=sw?.controller)=>versions.has(worker)&&versions.get(worker)!==VERSION;
     const trace=async(phase,details)=>{
