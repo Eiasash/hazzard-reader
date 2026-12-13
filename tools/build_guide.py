@@ -186,10 +186,10 @@ def steps(page, url):
     page.locator(first_numbers).first.wait_for()
     page.locator(first_numbers).first.evaluate("e=>e.scrollIntoView({block:'center'})")
     settle(page, 300)
-    key_controls='#study-key-numbers .table-actions'
+    key_controls='#study-key-numbers .reading-table-frame'
     page.locator(key_controls).first.scroll_into_view_if_needed()
     yield ('Review key numbers',
-           'Revision opens with Key numbers and Memory hooks expanded when available. Tap Open table to enlarge a reference, or tap its bookmark icon to save it in Notebook.',
+           'Tables start closed. Tap a title to see the rows here, Full screen to enlarge the table, or the bookmark to save it in Notebook.',
            HEIGHT, [box(page, key_controls)], [])
 
     yield ('Create a test or sit a past exam',
@@ -252,14 +252,14 @@ def steps(page, url):
     page.locator('#copy .open-table:visible').first.click()
     page.locator('#tableViewer[open]').wait_for()
     yield ('Compare values in a table',
-           'Tap Open table. Cards is the phone view; choose Grid to compare columns. Fit and the zoom buttons appear in Grid. Bookmark the table for Notebook or tap Close to return.',
+           'Tap Full screen. Cards is the phone view. Choose Grid to compare columns. Fit and the zoom buttons appear in Grid. Bookmark the table for Notebook or tap Close to return.',
            640,[box(page,'#tableViewer .table-views'),box(page,'#tableViewer .table-close')],[])
 
     go('?chapter=59&chapterTop=1')
-    page.locator('#copy img[alt^="Table"]:visible').first.click()
+    page.locator('#copy .open-printed-table:visible').first.click()
     page.locator('#imageZoom.printed-table-viewer[open]').wait_for()
     yield ('Read a printed table',
-           'Tap the printed table to enlarge it. Pan to read it, tap Fit for an overview or Actual size for the original scale. The bookmark and Close controls are at the top.',
+           'Tap Full screen beside a printed table to enlarge it. Pan to read it, tap Fit for an overview or Actual size for the original scale. The bookmark and Close controls are at the top.',
            440,[box(page,'#imageZoom .table-zoom-controls'),box(page,'#imageZoom .zoom-close')],[])
 
     go('?tab=chapters')
@@ -341,6 +341,7 @@ img{display:block;width:100%;height:auto}
 <link rel="stylesheet" href="css/reader-chrome.css">
 <link rel="stylesheet" href="css/reader-sections.css">
 <link rel="stylesheet" href="css/content-blocks.css">
+<script defer src="js/reading-companion.js"></script>
 <script src="js/standalone-display.js"></script>
 </head><body class="reader-standalone">
 <header id="chapterHeader"><a id="navBack" href="./?home=1" aria-label="Back to Home"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m15 4-8 8 8 8"/></svg></a><div class="nav-page-title"><h1>Reader guide</h1></div><button type="button" id="guideSectionsButton" aria-label="Sections" title="Sections" aria-haspopup="dialog" aria-controls="guideSections"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 6h11M9 12h11M9 18h11M4 6h.01M4 12h.01M4 18h.01"/></svg></button></header>

@@ -50,7 +50,7 @@ window.HazzardSimulation = (() => {
     const normal=HazzardMCQ.readStore(false),existing=HazzardMCQ.currentAnswers(normal.answers),answers={};
     for(const [id,a] of Object.entries(s.commit.answers)){
       const canonical=HazzardMCQ.currentId(id),prior=existing[canonical];
-      if(attempted.has(canonical)&&a.checked&&!prior?.checked&&prior?.selected==null)answers[id]=a;
+      if(attempted.has(canonical)&&a.checked&&(!prior||prior.at<a.at))answers[id]=a;
     }
     if(Object.keys(answers).length){
       const incoming=HazzardMCQ.migrateValue(HazzardMCQ.KEY,{version:1,answers});
@@ -59,7 +59,10 @@ window.HazzardSimulation = (() => {
     for(const action of s.commit.logs||[])if(attempted.has(HazzardMCQ.currentId(action.id)))HazzardMCQ.appendLog(action);
     const reviewItems=Object.fromEntries(Object.entries(s.commit.review.items).filter(([id])=>attempted.has(HazzardMCQ.currentId(id))));
     if(Object.keys(reviewItems).length)HazzardReview.write(HazzardReview.merge(HazzardReview.read(),{...s.commit.review,items:reviewItems}));
-    s.status='submitted';s.at=Math.max(Date.now(),s.at+1);v.at=s.at;return write(v);
+    s.status='submitted';s.at=Math.max(Date.now(),s.at+1);v.at=s.at;
+    write(v);
+    if(attempted.size)HazzardMCQ.gradesSaved(answers);
+    return v;
   }
   async function submit(automatic=false,expectedAttempt=null){
     let v=read(),s=v.session;

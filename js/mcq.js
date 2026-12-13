@@ -920,6 +920,15 @@ const retired=id=>RETIRED_IDS.has(currentId(id));
   // The one answered rule: a recorded answer, also one given before the question was reworded (it still counts; the
   // question itself opens blank, HazzardChanged.priorAnswer). Counts, ticks and practice sets use it.
   const answered=(q,answer)=>{const a=HazzardChanged.priorAnswer(q,answer);return a?.checked===true||a?.olderVersion===true;};
+  // For counts and scores only. Never put the selected option of an earlier wording on today's question.
+  function standing(q,raw,entries){
+    const a=HazzardChanged.priorAnswer(q,raw);
+    if(!a?.olderVersion)return a;
+    const log=entries??rawValue(LOG_KEY,validLog,emptyLog).items[currentId(q.id)]??[];
+    const minute=Math.floor(a.at/60000);
+    const grade=log.findLast(e=>e[4]==='answer'&&!e[5]&&e[0]<=minute);
+    return {...a,checked:true,right:grade?grade[1]==='c':q.accepted.includes(a.selected)};
+  }
   function shuffle(items){const result=[...items];for(let i=result.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[result[i],result[j]]=[result[j],result[i]]}return result;}
   const decisionGroups = [
     ['mcq-13a6c8cd041ebb025c0829f4', 'mcq-2a0e19fa9b6faf6858428b34'],
@@ -1040,39 +1049,34 @@ const retired=id=>RETIRED_IDS.has(currentId(id));
     return shuffledBank(selected,seed,false).map(q=>currentId(q.id));
   }
   let initialReloadURL=performance.getEntriesByType('navigation')[0]?.type==='reload'?location.href:null;
-    function todayQuestions(items,batch,session=history.state?.todaySession){
+  function todayQuestions(items,batch,session=history.state?.todaySession){
     const byId=new Map(items.map(q=>[currentId(q.id),q]));
     const answers=currentAnswers(rawValue(KEY,validStore,()=>({version:1,answers:{}})).answers);
     const available=servable();
     const fullDue=HazzardReview.catalogDue(items),alreadyDue=new Set(fullDue.map(currentId));
-    const attempted=new Set(),ownedNew=new Set(),ownedDue=new Set(),outside=new Set();
-    // v559 used plain UUIDs. Match those attempts to answers saved in that day's Today session.
+    const ownedNew=new Set(),ownedDue=new Set();
     const oldSession=session?.day===batch.day?session:null;
     const run=oldSession?.run;
     const newAttempt='today:new:'+(run?run+':':'');
     const reviewAttempt='today:review:'+(run?run+':':'');
     const oldNew=new Set((oldSession?.newIds||[]).map(currentId));
     const earlier=new Set((oldSession?.earlierNewIds||[]).map(currentId));
-    const matchesMinute=(answer,minute)=>answer?.checked&&Math.floor(answer.at/60000)===minute;
-    const log=rawValue(LOG_KEY,validLog,emptyLog);
-    for(const [rawId,entries] of Object.entries(log.items)){
-      const id=currentId(rawId);
-      for(const entry of entries){
-        if(entry[4]!=='answer')continue;
-        if(entry[5]&&oldNew.has(id))continue; // An undone answer can stay in its current set.
-        attempted.add(id);
-        if(entry[5])continue;
-        if(HazzardReview.day(entry[0]*60000)!==batch.day)continue;
-        if(entry[3].startsWith(newAttempt))ownedNew.add(id);
-        else if(entry[3].startsWith(reviewAttempt)||batch.extra&&entry[3].startsWith('today:bonus:'))ownedDue.add(id);
-        else if(oldSession&&!run&&!entry[3].includes(':')&&oldNew.has(id)&&matchesMinute(oldSession.answers?.[rawId]||oldSession.answers?.[id],entry[0]))ownedNew.add(id);
-        else if(oldSession&&!run&&!entry[3].includes(':')&&matchesMinute(batch.answers[id],entry[0]))ownedDue.add(id);
-        else outside.add(id);
-      }
-    }
-    const answered=new Set([...outside,...ownedNew,...ownedDue]).size;
-    // An extra batch has its own progress. Earlier Today answers still count on Home.
     const fixedReviews=!batch.extra&&Array.isArray(oldSession?.reviewIds)?oldSession.reviewIds:null;
+    const scheduled=new Set((fixedReviews??batch.ids).map(currentId));
+    // The device set fixes the slots. A matching grade from any screen fills its slot once.
+    // After Start today again, earlier grades from today must not prefill the new run.
+    const {attempted,undone,today,counts}=dayAttempts(batch.day);
+    for(const [id,entries] of today){
+      if((!run&&scheduled.has(id))||entries.some(e=>e[3].startsWith(reviewAttempt)))ownedDue.add(id);
+      else if(oldNew.has(id)||entries.some(e=>e[3].startsWith(newAttempt)))ownedNew.add(id);
+    }
+    // Another window can receive the grade before the log entry. Keep the assigned slot
+    // throughout the save instead of replacing it with a new draw between storage events.
+    for(const id of oldNew){
+      const q=byId.get(id),a=answers[id];
+      if(q&&answered(q,a)&&HazzardReview.day(a.at)===batch.day)ownedNew.add(id);
+    }
+    if(run)for(const id of scheduled)if(oldSession.answers?.[id]?.checked)ownedDue.add(id);
     const dueCount=batch.extra?batch.ids.length:oldSession?.dueLimit??HazzardReview.dailySize();
     // Reviews cleared in the Overdue set count as Today's, up to the day's review slots.
     const completedDue=batch.extra?new Set(batch.ids.map(currentId).filter(id=>ownedDue.has(id))):fixedReviews?ownedDue:new Set([...ownedDue].slice(0,dueCount));
@@ -1085,14 +1089,15 @@ const retired=id=>RETIRED_IDS.has(currentId(id));
     // New: never answered in any mode (no answer, log entry, review record or unsubmitted test choice).
     const candidates=items.filter(q=>{
       const id=currentId(q.id);
-      return q.kind==='past'&&available(q)&&!alreadyDue.has(id)&&!include.has(id)&&!earlier.has(id)&&!attempted.has(id)&&!answers[id]?.checked&&answers[id]?.selected==null&&!elsewhere.has(id);
+      return q.kind==='past'&&available(q)&&!alreadyDue.has(id)&&!include.has(id)&&!earlier.has(id)&&!attempted.has(id)&&
+        (oldNew.has(id)||!undone.has(id)&&!elsewhere.has(id))&&!answered(q,answers[id])&&answers[id]?.selected==null;
     });
     // Another practice attempt can replace the bank answer. Keep this run's own
     // choices for both its question screens and its score on every Today card.
     const answerFor=id=>batch.answers[id]?.checked?batch.answers[id]:
       oldSession?.answers?.[id]?.checked?oldSession.answers[id]:answers[id];
     const newCount=run?oldSession.size-dueIds.length:10;
-    return {byId,answerFor,available,candidates,quota:batch.extra?0:Math.max(0,newCount-ownedNew.size),ownedNew:batch.extra?new Set():ownedNew,ownedDue:completedDue,outside,answered,dueIds,pendingDue};
+    return {byId,answerFor,available,candidates,quota:batch.extra?0:Math.max(0,newCount-ownedNew.size),ownedNew:batch.extra?new Set():ownedNew,ownedDue:completedDue,dueIds,counts};
   }
   // Attempts kept outside the answer record and its log: a graded review record (an undone first answer leaves an
   // ungraded one), and the choices of a timed test or a past-paper sitting not yet submitted.
@@ -1131,7 +1136,10 @@ const retired=id=>RETIRED_IDS.has(currentId(id));
   function misses(list,stateOf,{log=null,accepted=q=>q.accepted||[q.c]}={}){
     return list.filter(q=>{
       const answer=stateOf(q),first=log?.[q.id]?.find(entry=>entry[4]==='answer'&&entry[2]===1&&!entry[5]);
-      return !answer?.checked||(first?first[1]!=='c':!accepted(q).includes(answer.selected));
+      if(!answered(q,answer))return true;
+      if(first)return first[1]!=='c';
+      const grade=standing(q,answer);
+      return !(grade.right??accepted(q).includes(grade.selected));
     });
   }
   // The one question-set picker: every set is a kind with its options, and every kind uses the same rules (servable,
@@ -1166,16 +1174,47 @@ const retired=id=>RETIRED_IDS.has(currentId(id));
     test:({pool,size})=>onePerDecision(shuffle(pool)).slice(0,size).map(q=>q.id)
   };
   function pick(kind,options){return pickers[kind](options);}
-  // Today's answers (the Israeli study day): the questions answered today in any mode, split into new (first answers)
-  // and reviews (answered before). Home's today line and Progress read it.
-  function answeredToday(day=HazzardReview.day()){
-    const fresh=new Set(),again=new Set();
-    for(const [raw,entries] of Object.entries(rawValue(LOG_KEY,validLog,emptyLog).items)){
-      const id=currentId(raw);
-      for(const e of entries)if(e[4]==='answer'&&!e[5]&&HazzardReview.day(e[0]*60000)===day)(e[2]===1?fresh:again).add(id);
+  // Count a committed attempt once by event ID. Repeating a question adds a review, never another first answer.
+  // All practice today, Progress and the day's set read the same Israeli-day entries.
+  let attemptsCache;
+  function dayAttempts(day){
+    const log=rawValue(LOG_KEY,validLog,emptyLog);
+    if(attemptsCache?.log===log&&attemptsCache.day===day&&attemptsCache.aliases===aliases)return attemptsCache;
+    const today=new Map(),attempted=new Set(),undone=new Set(),fresh=new Set();
+    let n=0;
+    for(const [id,entries] of Object.entries(mergeLog(emptyLog(),log).items)){
+      for(const e of entries){
+        if(e[4]!=='answer')continue;
+        if(e[5]){undone.add(id);continue;}
+        attempted.add(id);
+        if(HazzardReview.day(e[0]*60000)!==day)continue;
+        if(!today.has(id))today.set(id,[]);
+        today.get(id).push(e);
+        if(e[2]===1)fresh.add(id);
+        n++;
+      }
     }
-    for(const id of fresh)again.delete(id);
-    return {answered:fresh.size+again.size,new:fresh.size,reviews:again.size};
+    return attemptsCache={log,day,aliases,today,attempted,undone,counts:{answered:n,new:fresh.size,reviews:n-fresh.size}};
+  }
+  const answeredToday=(day=HazzardReview.day())=>dayAttempts(day).counts;
+  function attemptsLabel({answered:n,new:fresh,reviews}){
+    return 'All practice today · '+n+(n===1?' attempt':' attempts')+' · '+fresh+' new, '+reviews+(reviews===1?' review':' reviews');
+  }
+  // Publish only after the answer, attempt and schedule have all committed. A restarted set
+  // keeps its own answers, including a matching grade from another screen after the restart.
+  function gradesSaved(grades){
+    const session=todaySession(null);
+    if(session){
+      let changed=false;
+      for(const [raw,a] of Object.entries(grades)){
+        const id=currentId(raw);
+        if(!a?.checked||session.answers?.[id]?.checked||
+          !(session.newIds?.includes(id)||session.run&&session.reviewIds?.includes(id)))continue;
+        (session.answers??={})[id]=a;changed=true;
+      }
+      if(changed)writeCursor('today',session);
+    }
+    dispatchEvent(new Event('hazzard-answers-saved'));
   }
   let todayCatalog,todayProgressStamp,todayProgressValue;
   function publishTodayProgress(items=todayCatalog){
@@ -1188,15 +1227,13 @@ const retired=id=>RETIRED_IDS.has(currentId(id));
       const daily=todayQuestions(items,batch,session);
       const due=new Set(daily.dueIds);
       const ownedNew=[...daily.ownedNew].filter(id=>!due.has(id)&&daily.available(daily.byId.get(id)));
-      const checked=(id,answer)=>HazzardChanged.priorAnswer(daily.byId.get(id),answer)?.checked===true;
       const {answerFor}=daily;
-      const doneIds=[...ownedNew.filter(id=>checked(id,answerFor(id))),
-        ...daily.dueIds.filter(id=>daily.ownedDue.has(id)&&checked(id,answerFor(id)))];
-      const done=doneIds.length;
-      // Right first time in today's run, the same rule as the finish screen.
-      const right=doneIds.filter(id=>{const q=daily.byId.get(id),a=HazzardChanged.priorAnswer(q,answerFor(id));return !!a&&(q.accepted||[q.c]).includes(a.selected);}).length;
+      const completed=[...ownedNew,...daily.dueIds.filter(id=>daily.ownedDue.has(id))].map(id=>daily.byId.get(id))
+        .filter(q=>answered(q,answerFor(q.id)));
+      const done=completed.length;
+      const right=done-misses(completed,q=>answerFor(q.id)).length;
       const total=due.size+ownedNew.length+Math.min(daily.quota,daily.candidates.length);
-      todayProgressValue={day:stamp[0],done,right,total,left:total-done,answered:answeredToday(stamp[0]).answered,overdue:HazzardReview.overdueSet(items).length};
+      todayProgressValue={day:stamp[0],done,right,total,left:total-done,...daily.counts,overdue:HazzardReview.overdueSet(items).length};
       todayCatalog=items;todayProgressStamp=stamp;
     }
     dispatchEvent(new CustomEvent('hazzard-today-progress',{detail:todayProgressValue}));
@@ -1299,7 +1336,7 @@ const retired=id=>RETIRED_IDS.has(currentId(id));
     get activeTrack(){return activeTrack;},set activeTrack(value){activeTrack=value;},
     get initialReloadURL(){return initialReloadURL;},set initialReloadURL(value){initialReloadURL=value;}
   };
-  return {answered,answeredToday,pick,servable,unanswered,shuffle,topicName,questionNotes,overdueLine,sourceLinkLabel,summaryPassage,chapterLabel,crossHint,showCrossed,optionRowsHTML,answerOverview,publishTodayProgress,CURSORS_KEY,get failedErrorNoteIds(){return [...failedNotes.keys()]},get failedErrorDrafts(){return Object.fromEntries([...failedNotes].filter(([,draft])=>draft))},clearFailedErrorNote,questionScript,sessionURL,setURL,openedFromList,openPreview,LOG_KEY,BAD_KEY,emptyLog,emptyBad,validLog,validBad,mergeLog,mergeBad,readBad,bad,badItems,rawValue,currentAnswers,logAction,appendLog,persistedAnswer,retired,sourceTitle,SETTINGS_KEY,PLACE_KEY,validPracticePlace,validSettings,defaultPracticeSettings,settingsFromRaw,readSettings,mergeSettings,refreshSettings,readPracticePlace,rememberPractice,practiceURL,SAVED_KEY,emptySaved,validSaved,mergeSaved,readSaved,setSaved,savedQuestions,savedOn,revisionButtons,revisionStatus,mountQuestionControls,optionOrder,linkedOptions,explanationText,explanationHTML,explanationReviewHTML,explanationSection,finishExplanation,excluded,standoutHidden,EXCLUDED_NOTE,rich,stemHTML,questionImageHTML,membership,readStore,sourceLabel,KEY,PAPER_KEY,FLAGS_KEY,GENERATED_FLAGS_KEY,validGeneratedFlags,SYSTEM_KEY,VIEW_KEY,validView,mergeView,MIGRATION_KEY,loadAliases,migrateSaved,migrateValue,currentId,validSystem,mergeSystem,validStore,validPaper,validFlags,mergeStore,mergePaper,mergeFlags,readPaper,loadIndex,preload,mount};
+  return {answered,standing,answeredToday,attemptsLabel,gradesSaved,pick,servable,unanswered,shuffle,topicName,questionNotes,overdueLine,sourceLinkLabel,summaryPassage,chapterLabel,crossHint,showCrossed,optionRowsHTML,answerOverview,publishTodayProgress,CURSORS_KEY,get failedErrorNoteIds(){return [...failedNotes.keys()]},get failedErrorDrafts(){return Object.fromEntries([...failedNotes].filter(([,draft])=>draft))},clearFailedErrorNote,questionScript,sessionURL,setURL,openedFromList,openPreview,LOG_KEY,BAD_KEY,emptyLog,emptyBad,validLog,validBad,mergeLog,mergeBad,readBad,bad,badItems,rawValue,currentAnswers,logAction,appendLog,persistedAnswer,retired,sourceTitle,SETTINGS_KEY,PLACE_KEY,validPracticePlace,validSettings,defaultPracticeSettings,settingsFromRaw,readSettings,mergeSettings,refreshSettings,readPracticePlace,rememberPractice,practiceURL,SAVED_KEY,emptySaved,validSaved,mergeSaved,readSaved,setSaved,savedQuestions,savedOn,revisionButtons,revisionStatus,mountQuestionControls,optionOrder,linkedOptions,explanationText,explanationHTML,explanationReviewHTML,explanationSection,finishExplanation,excluded,standoutHidden,EXCLUDED_NOTE,rich,stemHTML,questionImageHTML,membership,readStore,sourceLabel,KEY,PAPER_KEY,FLAGS_KEY,GENERATED_FLAGS_KEY,validGeneratedFlags,SYSTEM_KEY,VIEW_KEY,validView,mergeView,MIGRATION_KEY,loadAliases,migrateSaved,migrateValue,currentId,validSystem,mergeSystem,validStore,validPaper,validFlags,mergeStore,mergePaper,mergeFlags,readPaper,loadIndex,preload,mount};
 })();
 
 /* Answer-key anchors share the reader's range renderer and toolbar. Chapter

@@ -152,7 +152,6 @@ window.HazzardCram = (() => {
           window.HazzardStudyPage?.linkifyCitations?.(el, chapter, {allowCram: true});
           window.HazzardChapterContent?.wrapInlineCitations?.(el,{studySources:true});
           HazzardReading.limitBold(el);HazzardReading.sourceSections(el);
-          for(const list of [...el.querySelectorAll('ul,ol')])HazzardReading.tableFor(list,chapter==='law');
         }
         window.HazzardStudyPage?.decorateAbbreviations?.(el, chapter, {allowMetadata: true});
       }
@@ -216,13 +215,6 @@ window.HazzardCram = (() => {
     if (location.hash === '#chapter-cram') panel.open = true;
     return panel;
   }
-  function rankText(r) {
-    if (r.total === undefined) return '';
-    if (!r.total) return 'No official questions';
-    const exam = r.total + (r.total === 1 ? ' exam question' : ' exam questions');
-    if (!r.answered) return exam + ' · not tried yet';
-    return exam + ' · ' + HazzardStats.firstTry(r).label;
-  }
   function section(title, body, id) { return '<section class="cram-section" id="cram-' + id + '"><h2>' + title + '</h2>' + body + '</section>'; }
   async function render(pane, snap = null) {
     const mine = ++ticket, body = pane.querySelector('#cramBody'), countdown = pane.querySelector('#cramCountdown');
@@ -232,7 +224,7 @@ window.HazzardCram = (() => {
     body.innerHTML='<p class="meta" role="status">Loading Key numbers…</p>';
     const [lawRes,numRes,aidRes,manifestRes]=await Promise.allSettled([lawCards(),keyNumbers(),HazzardMemoryAids.load(),manifest()]);
     if (mine !== ticket) return;
-    let rows = null, statusText = 'Chapter summaries could not load. Reconnect and open again.';
+    let rows = null;
     if (numRes.status === 'fulfilled' && aidRes.status === 'fulfilled' && manifestRes.status === 'fulfilled') {
       const numbers = numRes.value, aids = aidRes.value.chapters || {};
       const titles = new Map(manifestRes.value.chapters.filter(c => c.kind === 'chapter').map(c => [String(c.number), c.title]));
@@ -240,16 +232,15 @@ window.HazzardCram = (() => {
       const shareOrder = (manifestRes.value.examShareOrder || manifestRes.value.examYieldOrder || []).map(String);
       const allowed = new Set([...listed, 'law']);
       const ids = [...shareOrder.filter(id => allowed.has(id)), ...[...listed].filter(id => !shareOrder.includes(id)).sort((a, b) => a - b), ...(shareOrder.includes('law') ? [] : ['law'])];
-      let order, note = 'weakest first (5+ answers) by first-try score and exam share; untried and under-5 chapters follow by share of past exam questions (2023–26 cited pages, 2020–22 chapter label), highest first; chapters off the 2026 syllabus come last.';
+      let order;
       try { order = await HazzardStats.cramOrder(ids); }
-      catch { order = ids.map(id => ({id})); note = 'by share of past exam questions (2023–26 cited pages, 2020–22 chapter label), chapters off the 2026 syllabus last (your answers could not be read).'; }
+      catch { order = ids.map(id => ({id})); }
       if (mine !== ticket) return;
       // Chapters off the 2026 syllabus come last, as in Chapters' Most marks lost.
       const offSyllabus = r => Number(!!window.HazzardElectiveChapters?.has(r.id));
       rows = [...order].sort((a, b) => offSyllabus(a) - offSyllabus(b)).map(r => ({...r, title: r.id === 'law' ? 'Israeli law' : titles.get(r.id) || 'Chapter ' + r.id, row: numbers.get(r.id), aids: aids[r.id + 's'] || []}));
-      statusText = (rows.length - 1) + ' chapters and Israeli law, ' + note;
     }
-    if(!rows){body.textContent=statusText;return;}
+    if(!rows){body.textContent='Chapter summaries could not load. Reconnect and open again.';return;}
     function card(r){
       const title=r.id==='law'?r.title:r.id+' · '+r.title,score=HazzardStats.firstTry(r);
       const progress=score.enough?score.percent+'% right first time':(r.answered?r.answered+' answered':'');
