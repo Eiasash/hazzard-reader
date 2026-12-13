@@ -186415,7 +186415,7 @@
       0
     ],
     "t": "2022-Jun-Subspec",
-    "explanation": "**Chronic constipation is an early nonmotor feature of Parkinson disease, arising from Lewy body changes in the enteric nerves.**\n\n**A. Constipation.** Constipation from enteric Lewy body pathology is a nonmotor feature and can precede the motor signs.\n**B. Dysphagia.** Dysphagia is an axial motor feature, together with hypophonia and postural instability, and often resists dopaminergic treatment.\n**C. Drooling.** Drooling follows reduced swallowing of saliva and is grouped with the motor features in the motor and nonmotor table used here.\n**D. Masked facies (hypomimia).** Loss of facial expression is a motor sign of bradykinesia affecting the face, rather than a nonmotor feature.\n\nTrap: Drooling sounds autonomic, but it is grouped with the motor features, whereas constipation is the nonmotor one.\n\nKey note: The chapter lists drooling among the early nonmotor features of Parkinson disease, whereas Harrison's Table 446-1 groups drooling with the other motor features; only constipation was credited.\n\nReference · Hazzard 8e, ch. 61, pp. 939, 942; Harrison 22e, p. 3494, Table 446-1.",
+    "explanation": "**Chronic constipation is an early nonmotor feature of Parkinson disease, arising from Lewy body changes in the enteric nerves.**\n\n**A. Constipation.** Constipation from enteric Lewy body pathology is a nonmotor feature and can precede the motor signs.\n**B. Dysphagia.** Dysphagia is an axial motor feature, together with hypophonia and postural instability, and often resists dopaminergic treatment.\n**C. Drooling.** Drooling follows reduced swallowing of saliva, a motor problem of the mouth and throat, so it is grouped with the motor features.\n**D. Masked facies (hypomimia).** Loss of facial expression is a motor sign of bradykinesia affecting the face, rather than a nonmotor feature.\n\nTrap: Drooling sounds autonomic, but it is grouped with the motor features, whereas constipation is the nonmotor one.\n\nKey note: Hazzard lists both chronic constipation and drooling among the early nonmotor features of Parkinson disease; Harrison 22e Table 446-1 groups drooling with the motor features.\n\nReference · Hazzard 8e, ch. 61, pp. 939, 942; Harrison 22e, p. 3494, Table 446-1.",
     "ref": "Harrison · p. 3120 · Table 427-1",
     "images": [],
     "topic": 40,
@@ -186446,7 +186446,7 @@
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Drooling.** Drooling follows reduced swallowing of saliva and is grouped with the motor features in the motor and nonmotor table used here."
+          "body": ". Drooling.** Drooling follows reduced swallowing of saliva, a motor problem of the mouth and throat, so it is grouped with the motor features."
         }
       ],
       [
@@ -186482,7 +186482,7 @@
         ]
       },
       {
-        "text": "\nTrap: Drooling sounds autonomic, but it is grouped with the motor features, whereas constipation is the nonmotor one.\n\nKey note: The chapter lists drooling among the early nonmotor features of Parkinson disease, whereas Harrison's Table 446-1 groups drooling with the other motor features; only constipation was credited.\n\nReference · Hazzard 8e, ch. 61, pp. 939, 942; Harrison 22e, p. 3494, Table 446-1."
+        "text": "\nTrap: Drooling sounds autonomic, but it is grouped with the motor features, whereas constipation is the nonmotor one.\n\nKey note: Hazzard lists both chronic constipation and drooling among the early nonmotor features of Parkinson disease; Harrison 22e Table 446-1 groups drooling with the motor features.\n\nReference · Hazzard 8e, ch. 61, pp. 939, 942; Harrison 22e, p. 3494, Table 446-1."
       }
     ]
   },
@@ -218953,7 +218953,7 @@
       1
     ],
     "t": "2024-Sep-Subspec",
-    "explanation": "**Melatonin can be tried for rapid eye movement sleep behavior disorder in Parkinson disease, alone or with clonazepam, although it is less effective than clonazepam.**\n\n**A. הוכח כמשפר קושי להירדם, נדודי שינה וקושי לשמור על שינה רצופה למטופלים עם דמנציה.** A Cochrane review found low-certainty evidence that melatonin up to 10 mg may have little or no effect on sleep in dementia.\n**B. יכול לעזור בטיפול של הפרעת התנהגות שמתרחשת בעת חלום (RBD) למטופלים עם מחלת פרקינסון.** Melatonin may be tried first for dream enactment behavior in Parkinson disease and can be combined with clonazepam.\n**C. בנזודיאזפינים מעלים רמת מלטונין אנדוגני, לכן טיפול משולב מומלץ ביותר לשיפור השינה.** Melatonin is combined with clonazepam for dream enactment because each treats it, rather than because benzodiazepines raise melatonin.\n**D. הפסקה מהירה גורמת לתסמונת גמילה.** Even the melatonin-receptor agonist ramelteon shows no significant rebound insomnia or withdrawal on stopping, so withdrawal is not expected.\n\nTrap: Melatonin for insomnia in dementia is tempting because it is widely used, but evidence there is weak, whereas it may help dream enactment.\n\nReference · Hazzard 8e, ch. 44, p. 660, and ch. 60, p. 931, and ch. 61, p. 947.",
+    "explanation": "**Melatonin can be tried for rapid eye movement sleep behavior disorder in Parkinson disease, alone or with clonazepam, although it is less effective than clonazepam.**\n\n**A. הוכח כמשפר קושי להירדם, נדודי שינה וקושי לשמור על שינה רצופה למטופלים עם דמנציה.** Low-certainty evidence shows that melatonin up to 10 mg may have little or no effect on sleep in dementia.\n**B. יכול לעזור בטיפול של הפרעת התנהגות שמתרחשת בעת חלום (RBD) למטופלים עם מחלת פרקינסון.** Melatonin may be tried first for dream enactment behavior in Parkinson disease and can be combined with clonazepam.\n**C. בנזודיאזפינים מעלים רמת מלטונין אנדוגני, לכן טיפול משולב מומלץ ביותר לשיפור השינה.** Melatonin is combined with clonazepam for dream enactment because each treats it, rather than because benzodiazepines raise melatonin.\n**D. הפסקה מהירה גורמת לתסמונת גמילה.** Even the melatonin-receptor agonist ramelteon shows no significant rebound insomnia or withdrawal on stopping, so withdrawal is not expected.\n\nTrap: Melatonin for insomnia in dementia is tempting because it is widely used, but evidence there is weak, whereas it may help dream enactment.\n\nReference · Hazzard 8e, ch. 44, p. 660, and ch. 60, p. 931, and ch. 61, p. 947.",
     "ref": "Hazzard 8e · p. 947",
     "images": [],
     "topic": 13,
@@ -218971,7 +218971,7 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". הוכח כמשפר קושי להירדם, נדודי שינה וקושי לשמור על שינה רצופה למטופלים עם דמנציה.** A Cochrane review found low-certainty evidence that melatonin up to 10 mg may have little or no effect on sleep in dementia."
+          "body": ". הוכח כמשפר קושי להירדם, נדודי שינה וקושי לשמור על שינה רצופה למטופלים עם דמנציה.** Low-certainty evidence shows that melatonin up to 10 mg may have little or no effect on sleep in dementia."
         }
       ],
       [
