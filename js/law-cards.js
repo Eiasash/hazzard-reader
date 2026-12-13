@@ -249,7 +249,6 @@ window.HazzardLawCards = (() => {
     const list=document.createElement('ul');for(const text of new Set(card.bullets)){
       if(!text.trim())continue;
       const li=document.createElement('li');
-      const priorPlain=text.replace(/<cite class="study-locator">[\s\S]*?<\/cite>/g,'').replace(/\s+/g,' ').trim();
       for(const part of text.split(/(<cite class="study-locator">[^<]+<\/cite>)/g)){
         if(!part)continue;
         if(part.startsWith('<cite class="study-locator">')){
@@ -264,8 +263,6 @@ window.HazzardLawCards = (() => {
         }
       }
       HazzardChapterContent.isolateMixedText(li);
-      const nextPlain=[...li.childNodes].filter(n=>!(n.nodeType===1&&n.matches('cite.study-locator,[data-reader-metadata]'))).map(n=>n.textContent).join('').replace(/\s+/g,' ').trim();
-      if(isClinical&&priorPlain&&nextPlain&&priorPlain!==nextPlain)li.dataset.priorBullet=priorPlain;
       list.append(li);
     }
     section.append(list);
@@ -307,19 +304,6 @@ window.HazzardLawCards = (() => {
       details.append(list);
     });
     return details;
-  }
-  function bulletAliases(copy,chapter='articles'){
-    const out=[];
-    for(const li of copy.querySelectorAll('.law-lesson li[data-prior-bullet]')){
-      const unitId=li.dataset.unit||li.querySelector('[data-unit]')?.dataset.unit;
-      const oldStr=li.dataset.priorBullet;
-      const cur=[...li.childNodes].filter(n=>!(n.nodeType===1&&n.matches('[data-reader-metadata]'))).map(n=>n.textContent).join('').replace(/\s+/g,' ').trim();
-      if(!unitId||!cur||oldStr===cur)continue;
-      let pre=0;while(pre<oldStr.length&&pre<cur.length&&oldStr[pre]===cur[pre])pre++;
-      let suf=0;while(suf<oldStr.length-pre&&suf<cur.length-pre&&oldStr[oldStr.length-1-suf]===cur[cur.length-1-suf])suf++;
-      out.push({chapter,id:unitId,old:oldStr,new:cur,edits:[[pre,oldStr.length-suf,pre,cur.length-suf]]});
-    }
-    return out;
   }
   let cachedArticleCorpus=null;
   async function matchesClinicalText(quote){
@@ -404,5 +388,5 @@ window.HazzardLawCards = (() => {
     });
   }
 
-  return {searchHarrison, decorate, questionLinks, isolateLocators, bulletAliases, matchesClinicalText};
+  return {searchHarrison, decorate, questionLinks, isolateLocators, matchesClinicalText};
 })();
