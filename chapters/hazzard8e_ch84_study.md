@@ -2,11 +2,11 @@
 
 # Aging of the Gastrointestinal System and Selected Lower GI Disorders
 
-The aging gut keeps most of its secretory and absorptive reserve, but colonic motility, gut immunity, drug metabolism and visceral sensation change, so older adults get more constipation, diverticular disease, C. difficile infection, ischemia and lower GI bleeding, and they often present with less pain and tenderness than the disease deserves. The organizing idea of the chapter is that a mild-looking older abdomen does not exclude perforation, ischemia or colitis, and that new symptoms are disease until proved otherwise, never "just aging".
+The aging gut keeps most of its secretory and absorptive reserve, but colonic motility, gut immunity, drug metabolism and visceral sensation change, so older adults get more constipation, diverticular disease, C. difficile infection, ischemia and lower gastrointestinal (GI) bleeding, and they often present with less pain and tenderness than the disease deserves. The organizing idea of the chapter is that a mild-looking older abdomen does not exclude perforation, ischemia or colitis, and that new symptoms are disease until proved otherwise, never "just aging".
 
 ## Aging of the gastrointestinal tract
 
-**Why it matters.** Visceral sensitivity declines with age. Older patients with gastrointestinal (GI) perforation or colitis may lack guarding or marked tenderness. Clinicians can therefore underestimate ischemia or perforation. Diverticulitis behaves similarly, often showing reduced rebound tenderness and a normal white blood cell (WBC) count.
+**Why it matters.** Visceral sensitivity declines with age. Older patients with gastrointestinal (GI) perforation or colitis may lack guarding or marked tenderness. Clinicians can therefore underestimate ischemia or perforation. Diverticulitis behaves similarly and may show reduced rebound tenderness and a normal white blood cell (WBC) count.
 
 ### What aging changes and what it spares
 
@@ -14,7 +14,7 @@ The aging gut keeps most of its secretory and absorptive reserve, but colonic mo
 
 Physiologic aging alters several GI functions (<a href="?chapter=84#book-figure-84-1">Figure 84-1</a>). Key age-related shifts include:
 - Weakened oropharyngeal coordination and upper esophageal motility.
-- Lower esophageal sphincter pressures and slower stomach liquid emptying.
+- Reduced lower esophageal sphincter pressure and slower gastric emptying of liquids.
 - Reduced gastric cytoprotection and pancreatic exocrine secretion.
 - Thinned internal anal sphincter and impaired colonic motility.
 - Impaired gut immunity, altered GI drug metabolism, and increased cholelithiasis.
@@ -72,7 +72,7 @@ Advanced age does not contraindicate endoscopy. Elective and emergency colonosco
 
 ### Other tests
 
-Unsedated endoscopic ultrasound evaluates the rectal wall, anal sphincters, and pelvic floor in fecal incontinence. It also stages rectal cancer using fine-needle aspiration. **Wireless capsule endoscopy** finds small-bowel angioectasias and ulcers in obscure bleeding or iron-deficiency anemia. However, it cannot biopsy or treat lesions.
+Unsedated endoscopic ultrasound evaluates the rectal wall, anal sphincters, and pelvic floor in fecal incontinence. It also stages rectal cancer and allows fine-needle aspiration. **Wireless capsule endoscopy** finds small-bowel angioectasias and ulcers in obscure bleeding or iron-deficiency anemia. However, it cannot biopsy or treat lesions.
 
 Computed tomography (CT) colonography detects polyps larger than 5 mm at rates similar to colonoscopy. Barium enema visualizes strictures, fistulas, or mucosal lesions. Positive findings on either test still require colonoscopy for biopsy or lesion removal.
 
@@ -102,7 +102,7 @@ Diverticulitis occurs when stool obstructs a diverticular neck, causing microper
 
 > Current practice (not the book): Perform colonoscopy 6 to 8 weeks after complicated diverticulitis or a first uncomplicated episode resolves. Skip it if high-quality colonoscopy occurred within the past year.
 
-**Admission thresholds should be low** because older adults face high dehydration and complication risks. Hospitalize patients with severe pain, nausea, or vomiting. Immunocompetent patients with mild uncomplicated disease tolerating clear fluids can undergo close outpatient care without routine antibiotics. Most patients improve within 48 to 72 hours.
+**Admission thresholds should be low** because older adults face high dehydration and complication risks. Patients with severe pain, nausea, or vomiting often need hospitalization. Immunocompetent patients with mild uncomplicated disease tolerating clear fluids can undergo close outpatient care without routine antibiotics. Most patients improve within 48 to 72 hours.
 
 > Current practice (not the book): Give antibiotics in uncomplicated diverticulitis for frailty, comorbidities, vomiting, refractory symptoms, or immunocompromise. Also treat if C-reactive protein exceeds 140 mg/L or white blood cells exceed 15 × 10⁹/L.
 
@@ -110,7 +110,7 @@ Diverticulitis occurs when stool obstructs a diverticular neck, causing microper
 
 ### Diverticular hemorrhage
 
-Hemorrhage affects 3% to 5% of diverticulosis patients, causing 30% to 40% of significant lower GI bleeds. Brisk, painless bleeding usually arises in the **right colon** from vasa recta rupture over a dome. Hazzard notes 70% to 80% spontaneous cessation with 22% to 38% rebleeding. Recent series report 90% or higher cessation and roughly 15% rebleeding over 4 to 5 years.
+Hemorrhage affects 3% to 5% of diverticulosis patients, causing 30% to 40% of significant lower GI bleeds with a confirmed source. Brisk, painless bleeding usually arises in the **right colon** from vasa recta rupture over a dome. Hazzard notes 70% to 80% spontaneous cessation with 22% to 38% rebleeding. Recent series (Harrison 22e) report 90% or higher cessation and rebleeding as low as about 15% over 4 to 5 years.
 
 Initial care prioritizes intravenous fluids and blood products. Once stabilized, patients undergo colonoscopy after rapid purge to diagnose and treat active bleeding. Tagged red blood cell scintigraphy or CT angiography localizes recurrent bleeding for transcatheter intervention.
 
@@ -122,7 +122,7 @@ Consider surgery for refractory bleeding, instability, or transfusion over **3 u
 
 Diarrhea is less common than constipation in older adults yet causes substantial morbidity. Acute diarrhea lasts less than **2 weeks**. It usually stems from viral or bacterial infection, medications, drug interactions, or supplements. Chronic diarrhea lasts longer than 2 weeks and generally reflects superimposed disease rather than aging.
 
-Postinfectious urgency resembling diarrhea-predominant IBS can persist for weeks or months, worsened by reduced rectal compliance. Always screen for fecal impaction and review motility-altering drugs instead of blaming normal aging. Common chronic causes include:
+Postinfectious urgency resembling diarrhea-predominant IBS can persist for weeks or months; age-related loss of rectal compliance may contribute. Always screen for fecal impaction and review motility-altering drugs instead of blaming normal aging. Common chronic causes include:
 - Fecal impaction and medications.
 - IBS, microscopic colitis, and IBD.
 - Obstructing colon cancer and lymphoma.
@@ -173,15 +173,15 @@ Fecal microbiota transplantation works well after a failed **6- to 8-week** vanc
 - Three or more mild-to-moderate episodes after failed tapering.
 - Two or more hospitalizations.
 - Moderate disease unresponsive after 1 week.
-- Severe disease unresponsive within 48 hours.
+- Possibly severe, even fulminant, disease unresponsive after 48 hours.
 
 **Algorithm — treatment and recurrence management of C. difficile colitis (p. 1304–1305)**
 
 ```flow
 Stop offending antibiotics whenever possible and confirm C. difficile colitis (p. 1305)
 Severe or fulminant disease (very ill, hypotension, shock, ileus, or toxic megacolon) (p. 1304, p. 1305)?
-yes: Give oral vancomycin 500 mg QID plus IV metronidazole 500 mg q8h (use vancomycin retention enema if oral route unavailable; never IV vancomycin) (p. 1305)
-no: Give oral vancomycin 125 mg QID or oral fidaxomicin 200 mg BID for 10 days (higher older-adult failure with metronidazole) (p. 1305)
+yes: Give oral vancomycin 500 mg four times daily plus intravenous metronidazole 500 mg every 8 hours (use vancomycin retention enema if oral route unavailable; never intravenous vancomycin) (p. 1305)
+no: Give oral vancomycin 125 mg four times daily or oral fidaxomicin 200 mg twice daily for 10 days (higher older-adult failure with metronidazole) (p. 1305)
 Recurrent colitis (relapse usually within 28 days) or refractory infection (p. 1305)?
 yes: Retreat first recurrence with initial antibiotic, use prolonged vancomycin taper for second relapse, and consider fecal microbiota transplantation if taper fails or severe disease is refractory (p. 1305)
 no: Complete 10-day course and avoid reflexive antibiotics or unproven probiotics (p. 1304, p. 1305)
@@ -197,7 +197,7 @@ Hazzard presents bezlotoxumab, a monoclonal antibody against toxin B, for refrac
 
 ## Microscopic colitis
 
-Microscopic colitis encompasses lymphocytic colitis and collagenous colitis. Both cause chronic watery diarrhea with histologic inflammation despite normal endoscopic and radiologic findings. **Collagenous colitis** features a thickened subepithelial collagen band and predominates in women (about 9:1). Both peak in the sixth to eighth decades, whereas lymphocytic colitis affects sexes nearly equally.
+Microscopic colitis encompasses lymphocytic colitis and collagenous colitis. Both cause chronic watery diarrhea with histologic inflammation despite normal endoscopic and radiologic findings. **Collagenous colitis** features a thickened subepithelial collagen band and predominates in women (about 9:1 in Harrison 22e). Hazzard gives both a strong female predominance, peaking in the sixth to eighth decades; Harrison 22e finds lymphocytic colitis nearly equal between sexes.
 
 Patients report months to years of watery diarrhea and crampy pain relieved by fasting. Smoking, nonsteroidal anti-inflammatory drugs (NSAIDs), and acid suppressants are frequent associations. Exam, fecal occult blood, and colonoscopy are typically normal, so **colonic biopsies** establish the diagnosis. Exclude stool cultures, ova and parasites, and *Clostridioides difficile* toxin, plus celiac disease in lymphocytic colitis.
 
@@ -242,7 +242,7 @@ Flexible sigmoidoscopy with biopsy usually suffices for diagnosis (<a href="?cha
 
 ### Drugs and their limits in older adults
 
-Medical therapy follows the same principles across ages, tailored for toxicity (<a href="?chapter=84#book-table-84-10">Table 84-10</a>). Topical aminosalicylates treat distal UC, though older patients struggling with enemas or suppositories may require oral therapy.
+Medical therapy follows the same principles across ages, tailored for toxicity (<a href="?chapter=84#book-table-84-10">Table 84-10</a>). Topical aminosalicylates treat distal UC, though distal disease in older patients can be refractory to topical therapy and may require oral therapy.
 
 **Inflammatory bowel disease medications, dosing, and older-adult cautions**
 
@@ -261,13 +261,13 @@ Integrin antagonists, interleukin antagonists, and Janus kinase inhibitors treat
 
 ### Surgery
 
-Older adults tolerate ileal or ileocolonic Crohn resection well with low recurrence rates. Debilitated patients with extensive Crohn colitis benefit from initial subtotal colectomy with ileostomy before proctocolectomy.
+Older adults tolerate ileal or ileocolonic Crohn resection well with low recurrence rates. Debilitated patients with extensive Crohn colitis benefit from initial subtotal colectomy with ileostomy; a later proctocolectomy may be unnecessary if the rectum is spared.
 
 For refractory, fulminant, steroid-dependent, or dysplastic UC, **total proctocolectomy** is curative. Conventional ileostomy is generally preferred over ileal pouch-anal anastomosis because sphincter function often falters with age. Any retained rectal stump after subtotal colectomy requires ongoing cancer surveillance.
 
 ### Colorectal cancer surveillance
 
-Long-standing colonic IBD triples early and missed colorectal cancer (CRC) compared with non-IBD peers. Crohn colitis carries risk equal to extensive UC. In UC, cumulative CRC risk rises from **2% after 10 years to 18% after 30 years**. Current estimates place colitis cancer risk at 1.5 to 2 times the general population.
+Long-standing colonic IBD raises early and missed colorectal cancer (CRC) up to threefold compared with non-IBD peers. Crohn colitis is believed to carry a risk equal to UC. In UC, cumulative CRC risk rises from **2% after 10 years to 18% after 30 years**. Current estimates place colitis cancer risk at 1.5 to 2 times the general population.
 
 ```chart
 type: line
@@ -307,7 +307,7 @@ The sigmoid colon is affected in 50% to 60% of cases and the rectum in under 10%
 
 ### Imaging and endoscopy
 
-For sudden pain and bloody diarrhea, obtain abdominal and pelvic CT with oral and intravenous contrast per ACG guidelines. Look for wall thickening, thumbprinting, or pneumatosis. Obtain urgent multiphasic CT angiography and surgical advice if severe inflammation, renal impairment, or instability suggests mesenteric ischemia.
+For sudden pain and bloody diarrhea, obtain abdominal and pelvic CT with oral and intravenous contrast per the American College of Gastroenterology (ACG) 2015 guidelines. Look for wall thickening, thumbprinting, or pneumatosis. Obtain urgent multiphasic CT angiography and surgical advice if severe wall changes, laboratory inflammation, renal impairment, or instability suggest acute mesenteric ischemia.
 
 Defer colonoscopy acutely to avoid perforation. Perform gentle examination with minimal insufflation at **24 to 48 hours**, when mucosal blebs and ulceration are visible.
 
@@ -326,7 +326,7 @@ Guidelines stratify CI into mild, moderate, or severe disease (<a href="?chapter
 **How to read colon ischemia severity stages (Table 84-13)**
 
 - **Mild:** segmental non-isolated-right colitis with **zero** moderate risk factors → observation and supportive care alone.
-- **Moderate (1–3 risk factors):** SBP <90, HR >100, male sex, pain without bleeding, BUN >20, Hb <12, LDH >350, Na <136, WBC >15, or ulceration → volume resuscitation, broad-spectrum antibiotics, and surgical consult.
+- **Moderate (1–3 risk factors):** systolic pressure <90 mm Hg, heart rate >100/min, male sex, pain without bleeding, BUN >20 mg/dL, hemoglobin <12 g/dL, LDH >350 U/L, sodium <136 mmol/L, WBC >15 × 10⁹/L, or ulceration → volume resuscitation, broad-spectrum antibiotics, and surgical consult.
 - **Severe (>3 moderate criteria OR any red flag):** peritoneal signs, pneumatosis, portal venous gas, gangrene, pancolitis, or **isolated right colon ischemia** → emergent surgery consult, ICU, and antibiotics (**avoid systemic steroids**, which raise perforation risk).
 - **Memory hook:** "**None, up to three, more than three**": no risk factor is mild, 1–3 moderate, more than 3 (or a red flag such as peritonitis, gas in the bowel wall, gangrene, pancolitis or right-sided ischemia) severe.
 
@@ -338,7 +338,7 @@ Core treatment includes bowel rest, cardiac optimization, serial monitoring, and
 
 ### Mechanical obstruction
 
-Most colonic obstructions in older adults are mechanical. **Megacolon** means a cecal diameter of 12 cm or greater. At that size, wall tension and the risk of ischemia and perforation are highest. Common mechanical causes include:
+Most colonic obstructions in older adults are mechanical. **Megacolon** means a cecal diameter of 12 cm or greater. The cecum, with the colon's largest radius, has the highest wall tension and is most prone to ischemia and perforation. Common mechanical causes include:
 - Malignancy and volvulus.
 - Stricture and adhesions.
 - Fecal impaction and intussusception.
@@ -365,13 +365,13 @@ Patients failing medical therapy may undergo careful colonoscopic decompression 
 **Algorithm — acute colonic pseudo-obstruction (Ogilvie syndrome) management (p. 1310–1311)**
 
 ```flow
-Postoperative or severely ill older adult with marked distention and colonic dilation: exclude mechanical obstruction (volvulus, tumor, stricture, impaction; note rectal gas) and measure cecal diameter (≥12 cm defines megacolon) (p. 1310) -> Start conservative therapy: bowel rest, IV hydration, stop offending drugs, and correct hypoxemia, hypovolemia, and electrolyte deficits (p. 1311)
+Postoperative or severely ill older adult with marked distention and colonic dilation: exclude mechanical obstruction (volvulus, tumor, stricture, impaction; note rectal gas) and measure cecal diameter (≥12 cm defines megacolon) (p. 1310) -> Start conservative therapy: bowel rest, intravenous hydration, stop offending drugs, and correct hypoxemia, hypovolemia, and electrolyte deficits (p. 1311)
 Colonic dilation persists despite conservative therapy (p. 1311)?
-yes: Give neostigmine 1-2 mg IV or SC if no absolute contraindications (repeat once if needed), then careful colonoscopic decompression or surgical cecostomy if still refractory (p. 1311)
+yes: Give neostigmine 1-2 mg intravenously or subcutaneously if no absolute contraindications (repeat once if needed), then careful colonoscopic decompression or surgical cecostomy if still refractory (p. 1311)
 no: Continue conservative support and treat underlying illness (most recover, though overall in-hospital mortality approaches 30%) (p. 1311)
 ```
 
-<p class="section-sources">Sources: <a href="?chapter=84#p1310">Hazzard p. 1310–1311</a></p>
+<p class="section-sources">Sources: <a href="?chapter=84#p1310">Hazzard p. 1310–1311</a>; <a href="?chapter=87#p1361">Ch. 87, pp. 1361–1362</a></p>
 
 ## Lower gastrointestinal bleeding
 
@@ -407,28 +407,29 @@ Bleeding is painless and often chronic, though occasionally brisk. Endoscopic op
 - The vancomycin retention enema dose for fulminant Clostridioides difficile infection is misprinted as "100 mg" instead of 500 mg (p. 1305).
 - Table 84-10 misprints glucose-6-phosphate dehydrogenase (G6PD) as "glucose-6-phosphatase dehydrogenase" (p. 1307).
 - Table 84-9 states that ulcerative colitis depth is mucosal (p. 1306), whereas the text describes it as involving the mucosa and submucosa (p. 1308).
+- Table 84-8 lists "sulfadiazine" among other anti-inflammatory drugs for microscopic colitis (p. 1306); the aminosalicylate meant is presumably sulfasalazine, which this Summary names.
 - Table 84-13 for moderate colon ischemia misprints serum sodium as "> 136 mEq/L" (should be < 136 mmol/L), omits a comparison sign on the white blood cell row ("15 cells/mm³"), and misspells pneumatosis (p. 1311).
 
 ## Key numbers
 
 | Number | What it means | Asked? |
 |---|---|---|
-| 8–10 years | UC duration after onset to start surveillance colonoscopy | 2024 |
-| 1–3 years | UC surveillance colonoscopy interval until life expectancy <10 years | 2024 |
+| 8–10 years | Ulcerative colitis (UC) or Crohn colitis: onset to first surveillance colonoscopy | 2024 |
+| 1–3 years | Surveillance colonoscopy interval in long-standing colitis | 2024 |
 | 2% at 10 y; 18% at 30 y | Cumulative colorectal cancer risk in ulcerative colitis | 2024 |
-| ≥10 cm (≥12 cm) | Ogilvie syndrome cecal dilation (megacolon cutoff; ~30% mortality) | — |
-| 1–2 mg IV/SC | Neostigmine for Ogilvie syndrome (2 mg over 3–5 min; atropine ready) | — |
-| 48–72 hours | Diverticulitis improvement window (surgery if failed; colonoscopy 6–8 wk) | — |
-| >3 units / 24 h | Diverticular bleed: may need surgery (70%–80% stop spontaneously) | — |
-| ≥0.5 vs >0.1 mL/min | Lower GI bleed detection rate: angiography vs scintigraphy | — |
-| >20:1 | BUN-to-creatinine ratio suggesting upper GI bleed (~12% of presumed lower GI bleeds) | — |
-| ≤3 vs >3 criteria | Moderate vs severe colon ischemia (SBP <90, HR >100, Hb <12) | — |
+| ≥10 cm (≥12 cm) | Ogilvie syndrome cecal dilation (≥12 cm = megacolon); in-hospital mortality ~30% | — |
+| 1–2 mg | Neostigmine, intravenous or subcutaneous, for refractory Ogilvie syndrome | — |
+| 48–72 hours | Diverticulitis improvement window; surgery if no response by 72 hours | — |
+| >3 units / 24 h | Diverticular bleed transfusion that may call for surgery (70%–80% stop spontaneously) | — |
+| ≥0.5 vs >0.1 mL/min | Lower gastrointestinal (GI) bleed rate seen by angiography vs red-cell scan | — |
+| >20:1 | Blood urea nitrogen-to-creatinine ratio suggesting an upper source (~12% of presumed lower GI bleeds) | — |
+| 1–3 vs >3 criteria | Moderate vs severe colon ischemia (systolic pressure <90 mm Hg, pulse >100, hemoglobin <12 g/dL) | — |
 | <24 hours | Colon ischemia pain precedes bloody diarrhea (>90% spares rectum) | — |
-| 125 mg QID × 10 d | Initial *C. difficile* oral vancomycin (or fidaxomicin 200 mg BID) | — |
-| 500 mg QID + 500 mg q8h | Fulminant *C. difficile*: oral vancomycin + IV metronidazole | — |
+| 125 mg 4×/day, 10 days | Initial *Clostridioides difficile*: oral vancomycin (or fidaxomicin 200 mg twice daily) | — |
+| 500 mg 4×/day + 500 mg 8-hourly | Very ill *C. difficile*: oral vancomycin + intravenous metronidazole | — |
 | 9 mg/day | Oral budesonide first-line dose for microscopic colitis | — |
-| 4–6 g/d; ≤4.8 g/d | IBD sulfasalazine (check G6PD) and mesalamine; prednisone ≤60 mg/day | — |
-| 3 mg/kg; 5–10 mg/kg | IBD azathioprine and infliximab (avoid anti-TNF in NYHA III–IV HF) | — |
+| 4–6 g/d; ≤4.8 g/d | Inflammatory bowel disease (IBD): sulfasalazine and mesalamine; prednisone ≤60 mg/day | — |
+| 3 mg/kg; 5–10 mg/kg | IBD: azathioprine and infliximab (anti-tumor necrosis factor; not in class III–IV heart failure) | — |
 
 <p class="section-sources">Sources: <a href="?chapter=84#p1299">Hazzard pp. 1299–1313</a></p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-93ccedd90799481334f485da,mcq-e4acb3e9acd387f3ab55774a">Asked 2x · 2024, 2023</a></p>
@@ -440,11 +441,11 @@ Bleeding is painless and often chronic, though occasionally brisk. Endoscopic op
 - **בידוד והיגיינת ידיים (סעיפים 3–4, 6):** אין לאשפז חולה משלשל עם *Clostridioides difficile* בחדר משותף עם מטופלים ללא הזיהום; נדרש חדר עם **שירותים צמודים ייעודיים**. בהיגיינת ידיים **יש להעדיף רחיצה במים זורמים וסבון אנטימיקרוביאלי על פני חיטוי אלכוהולי** (וחובה ברחיצה ביציאה מהבידוד). מפסיקים בידוד רק לאחר **48 שעות לפחות** מחלוף השלשול (ומבודדים מחדש בכל הישנות קלינית בתוך **חודשיים**).
 - **ניקוי סביבתי ודיווח (סעיפים 5, 7):** ניקוי שגרתי של החדר ונקודות מגע תכוף ב**תמיסת כלור 2,000 חל״מ**, ושירותים/מקלחת (לפחות פעם במשמרת) וניקוי טרמינלי ב**כלור 5,000 חל״מ**. כל בית חולים מעביר דיווח חודשי פרטני למשרד הבריאות.
 
-**מעקב לאחר דם סמוי חיובי בצואה (QICH, נתוני 2025).** שיעור המבוטחים בעלי בדיקת דם סמוי חיובית שעברו קולונוסקופיה בתוך **180 יום** עמד בישראל ב־2025 על **65.6%** ארצית (שקף 95).
+**מעקב לאחר דם סמוי חיובי בצואה (התוכנית הלאומית למדדי איכות ברפואת הקהילה, QICH, נתוני 2025).** שיעור המבוטחים בעלי בדיקת דם סמוי חיובית שעברו קולונוסקופיה בתוך **180 יום** עמד בישראל ב־2025 על **65.6%** ארצית (שקף 95).
 
-**Israeli clinical cohorts in lower GI disease (elderly-onset IBD and FMT for CDI).**
-- **Elderly-onset IBD (epi-IIRN nationwide Israeli cohort, 2005–2020):** Across all four Israeli HMOs (**2,826** patients diagnosed with IBD at age **≥65** matched to non-IBD older controls and 11,304 adult-onset IBD patients), overall mortality (`292.3` vs `291.2` per 1,000 person-years) and age-related complications (pneumonia, fractures, bacteremia, venous thromboembolism) did **not** differ from non-IBD peers. Compared with adult-onset IBD, older-onset patients had lower exposure to thiopurines (`aHR 0.44`) and anti-TNF agents (`aHR 0.37`), **higher abdominal surgery risk** in both Crohn disease (`aHR 1.23`) and ulcerative colitis (`aHR 1.51`), and lower perianal surgery risk in Crohn disease (`HR 0.27`) ([Clin Gastroenterol Hepatol, 2025](https://pubmed.ncbi.nlm.nih.gov/40089251/)).
-- **Fecal microbiota transplantation (FMT) for recurrent/refractory CDI:** In Israel's national five-center cohort (**111** FMTs, median age **70 years**, IQR 53–82), overall 2-month cure was **87.4%** with similar efficacy across colonoscopy (45%), capsules (33%), and upper-GI routes (22%); severe CDI (`OR 0.14`) and inpatient FMT (`OR 0.19`) predicted lower success ([World J Gastroenterol, 2018](https://pubmed.ncbi.nlm.nih.gov/30598584/)).
+**Israeli clinical cohorts in lower GI disease (elderly-onset IBD and fecal microbiota transplantation for C. difficile infection).**
+- **Elderly-onset IBD (epi-IIRN, the epidemiology group of the Israeli IBD Research Nucleus, nationwide cohort, 2005–2020):** Across all four Israeli health funds (HMOs) (**2,826** patients diagnosed with IBD at age **≥65** matched to non-IBD older controls and 11,304 adult-onset IBD patients), overall mortality (`292.3` vs `291.2` per 1,000 person-years) and age-related complications (pneumonia, fractures, bacteremia, venous thromboembolism) did **not** differ from non-IBD peers. Compared with adult-onset IBD, older-onset patients had lower exposure to thiopurines (adjusted hazard ratio, `aHR 0.44`) and anti-TNF agents (`aHR 0.37`), **higher abdominal surgery risk** in both Crohn disease (`aHR 1.23`) and ulcerative colitis (`aHR 1.51`), and lower perianal surgery risk in Crohn disease (hazard ratio, `HR 0.27`) ([Clin Gastroenterol Hepatol, 2025](https://pubmed.ncbi.nlm.nih.gov/40089251/)).
+- **Fecal microbiota transplantation (FMT) for recurrent/refractory C. difficile infection (CDI):** In Israel's national five-center cohort (**111** FMTs, median age **70 years**, interquartile range 53–82), overall 2-month cure was **87.4%** with similar efficacy across colonoscopy (45%), capsules (33%), and upper-GI routes (22%); severe CDI (odds ratio, `OR 0.14`) and inpatient FMT (`OR 0.19`) predicted lower success ([World J Gastroenterol, 2018](https://pubmed.ncbi.nlm.nih.gov/30598584/)).
 
 <p class="section-sources">מקורות: <a href="https://www.gov.il/BlobFolder/policy/mr15-2022/he/files_regulation_National_Center_for_Infection_Control_mr15-2022-n2.4.pdf">משרד הבריאות, נספח 2.4 לחוזר מינהל רפואה 15/2022 (08.03.2022), סעיפים 2–7</a> · <a href="https://israelhealthindicators.org/wp-content/uploads/2026/11/Quality-Indicators-in-Community-Healthcare-2025.pdf">QICH — דוח נתוני 2025 (נובמבר 2026), שקף 95</a> · <a href="https://pubmed.ncbi.nlm.nih.gov/40089251/">Clin Gastroenterol Hepatol 2025 (PMID:40089251)</a> · <a href="https://pubmed.ncbi.nlm.nih.gov/30598584/">World J Gastroenterol 2018 (PMID:30598584)</a></p>
 

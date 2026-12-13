@@ -24256,7 +24256,7 @@
     "id": "ch94-study-recall-15",
     "chapter": "94",
     "front": "What serum ferritin thresholds diagnose iron deficiency in uncomplicated older adults versus inflammatory states, heart failure, or CKD?",
-    "back": "Ferritin <45 ng/mL (45–70 µg/L older adults) diagnoses uncomplicated deficiency; chronic inflammation, heart failure, or CKD requires <100 ng/mL or TSAT <20%. (p. 1480)",
+    "back": "Ferritin <30 ng/mL diagnoses uncomplicated deficiency; chronic inflammation, heart failure, or CKD uses <100 ng/mL with TSAT <20% (Israeli Medical Association guideline, 2025; not in Hazzard). Hazzard lists ferritin in the first-tier anemia work-up but gives no cut-off (p. 1480).",
     "questionIds": [],
     "recallKeys": [
       "94s:recall-15"

@@ -8,11 +8,11 @@ The liver and pancreas sustain baseline resting function remarkably well into ad
 
 ### Morphology and resting function
 
-Normal aging alters liver structure and perfusion without changing routine baseline laboratory tests. Body-surface-adjusted liver volume stays unchanged. However, tagged albumin scans show reduced **functional hepatocyte volume** and 35% to 40% lower hepatic blood flow. Lower cardiovascular output, reduced splanchnic perfusion, and higher portal resistance drive this decline.
+Normal aging alters liver structure and perfusion without changing routine baseline laboratory tests. Body-surface-adjusted liver volume stays unchanged. However, tagged albumin scans show reduced **functional hepatocyte volume**, and hepatic blood flow falls by approximately 35% to 40%. Lower cardiovascular output, reduced splanchnic perfusion, and higher portal resistance likely drive this decline.
 
 Microscopically, hepatocytes and mitochondria enlarge while decreasing in total number. Lipofuscin accumulates as smooth endoplasmic reticulum (SER) concentration, telomere length, and microsomal enzyme activity fall. Resting synthetic reserve remains strong. Older deceased-donor livers are transplanted successfully (<a href="?chapter=86#book-table-86-1">Table 86-1</a>).
 
-**Aminotransferases, bilirubin, alkaline phosphatase, gamma-glutamyl transpeptidase (GGT), and coagulation factors remain unchanged with age.** Serum albumin declines slightly within the normal range, whereas cholesterol and triglycerides rise as low-density lipoprotein (LDL) clearance slows. Abnormal enzymes, jaundice, coagulopathy, or marked hypoalbuminemia therefore always indicate disease rather than normal aging. However, normal resting tests never guarantee surgical or toxic reserve.
+**Aminotransferases, bilirubin, alkaline phosphatase, gamma-glutamyl transpeptidase (GGT), and coagulation factors remain unchanged with age.** Serum albumin declines slightly within the normal range, whereas cholesterol and triglycerides rise as low-density lipoprotein (LDL) clearance slows. Abnormal enzymes, jaundice, coagulopathy, or marked hypoalbuminemia therefore point to disease rather than normal aging. However, normal resting tests do not guarantee surgical or toxic reserve.
 
 ### Drug metabolism and reduced regenerative capacity
 
@@ -29,7 +29,7 @@ In contrast, cytosolic phase II conjugation with polar ligands stays unaffected 
 | Statins | Atorvastatin, lovastatin, simvastatin |
 | Antiseizure and antipsychotic agents | Carbamazepine, phenytoin; clozapine, olanzapine |
 | Immunomodulators and anti-infectives | Corticosteroids, cyclosporine, tacrolimus, human immunodeficiency virus (HIV) protease inhibitors |
-| Other narrow-window drugs | Sildenafil, tadalafil, vardenafil, theophylline, warfarin |
+| Other drugs | Sildenafil, tadalafil, vardenafil, theophylline, warfarin |
 
 Start hepatically cleared drugs **30% to 40% lower** than middle-aged doses and titrate slowly. Do this even when baseline liver tests are normal. Aging also slows hepatic regeneration, raising partial-resection mortality and worsening viral, acetaminophen, and amoxicillin–clavulanate hepatotoxicity.
 
@@ -41,23 +41,23 @@ Start hepatically cleared drugs **30% to 40% lower** than middle-aged doses and 
 
 Alcohol-related and non-alcohol-related fatty liver diseases lead end-stage liver disease in older adults in developed countries. **Nonalcoholic fatty liver disease (NAFLD)** requires more than 5% hepatic steatosis on imaging or histology after excluding secondary causes. Nonalcoholic steatohepatitis (NASH) adds lobular inflammation and hepatocyte injury.
 
-Metabolic syndrome drives most cases. Key drivers include hypertension, insulin resistance, central adiposity, high body mass index (BMI), and dyslipidemia. Older patients have higher rates of **steatohepatitis and advanced fibrosis** than younger cohorts.
+Patients with metabolic syndrome are at high risk. Its components are hypertension, insulin resistance, central adiposity, high body mass index (BMI), and dyslipidemia. In one multicenter study, older NAFLD patients had higher rates of **steatohepatitis and advanced fibrosis** than younger patients.
 
 ### Diagnosis, treatment, and prognosis
 
 Patients usually present like younger adults, with incidental steatosis on imaging or mild aminotransferase elevation. Diagnosis first excludes heavy alcohol intake, hepatotoxic medications, viral hepatitis, and metabolic disorders. Visible steatosis does not reflect fibrosis, so stage fibrosis with the Fibrosis-4 (FIB-4) score and elastography.
 
-Treatment targets patients with NASH fibrosis. **Weight loss exceeding 10%** improves insulin sensitivity, normalizes liver tests, and may reverse fibrosis. Bariatric surgery suits selected patients. In frail older adults, balance weight loss carefully against sarcopenia and nutritional reserve.
+Treatment targets patients with NASH fibrosis. **Weight loss exceeding 10%** improves insulin sensitivity and liver tests, and may reverse fibrosis (not yet shown unequivocally). Bariatric surgery suits selected patients. In frail older adults, balance weight loss carefully against sarcopenia and nutritional reserve.
 
-Simple NAFLD usually stays benign, whereas NASH can progress to cirrhosis, portal hypertension, liver failure, and **hepatocellular carcinoma (HCC)**. Because HCC occasionally arises in noncirrhotic NASH, NASH cirrhosis is a major transplant indication, especially in women.
+Simple NAFLD usually stays benign, whereas NASH can progress to cirrhosis, portal hypertension, liver failure, and **hepatocellular carcinoma (HCC)**. HCC occasionally arises even in noncirrhotic NASH, and NASH cirrhosis has become a major liver-transplant indication.
 
-> Current practice (not the book): NAFLD and NASH are now termed metabolic dysfunction-associated steatotic liver disease (MASLD) and steatohepatitis (MASH). Higher alcohol intake defines MetALD. Statins are safe in MASLD, including compensated cirrhosis, and cut cardiovascular risk.
+> Current practice (not the book): NAFLD and NASH are now termed metabolic dysfunction-associated steatotic liver disease (MASLD) and steatohepatitis (MASH). MASLD with higher alcohol intake is termed metabolic dysfunction and alcohol-associated liver disease (MetALD). Statins are safe in MASLD, including compensated cirrhosis, and cut cardiovascular risk.
 
 ### Alcohol-associated liver disease and alcohol use disorder
 
 **Alcohol-associated liver disease (ALD)** spans steatosis, cirrhosis, portal hypertension, liver failure, and HCC. Unlike NAFLD, ALD can also cause alcoholic hepatitis (AH). This acute syndrome of jaundice and systemic inflammation risks acute-on-chronic liver failure and death.
 
-Almost 50% of adults over 65 years and nearly 25% over 85 years drink alcohol. **Alcohol use disorder (AUD)** affects 1% to 3% of older adults overall. Rates reach up to 30% in older medical inpatients and up to 50% in psychiatric inpatients. Routine Alcohol Use Disorders Identification Test (AUDIT and AUDIT-C) screening improves detection without overlooking coexisting liver injury.
+Almost 50% of adults over 65 years and nearly 25% over 85 years drink alcohol. **Alcohol use disorder (AUD)** affects 1% to 3% of older adults overall. Rates reach up to 30% in older medical inpatients and up to 50% in psychiatric inpatients. Routine Alcohol Use Disorders Identification Test (AUDIT and AUDIT-C) screening greatly improves recognition of AUD, which these settings often miss.
 
 **Abstinence from alcohol** is the cornerstone of ALD therapy, yet formal addiction treatment is rarely offered. Sustained abstinence yields marked hepatic recovery, even after ascites or variceal hemorrhage. Brief corticosteroids offer modest short-term benefit in severe AH. Overall, ALD remains the leading indication for liver transplantation in North America and Europe.
 
@@ -84,7 +84,7 @@ Hepatitis B virus (HBV) is a parenterally transmitted deoxyribonucleic acid (DNA
 | Isolated anti-hepatitis B core antibody (anti-HBc) | Prior HBV exposure |
 | Both anti-HBc and anti-HBs | Resolved past infection with immunity |
 
-Before immunosuppressive or anticancer therapy, screen for HBV reactivation risk. Antiviral prophylaxis is **strongly recommended** at high reactivation risk and conditionally recommended at moderate risk. Low-risk patients can be monitored every 1 to 3 months with quantitative HBV DNA and alanine aminotransferase (ALT).
+Before immunosuppressive or anticancer therapy, screen for HBV reactivation risk. Antiviral prophylaxis is **strongly recommended** at high reactivation risk and conditionally recommended at moderate risk. Low-risk patients can be monitored every 1 to 3 months with quantitative HBV DNA and alanine aminotransferase (ALT). This paragraph is not from Hazzard (American Gastroenterological Association reactivation guideline, 2025; unread on this PC).
 
 Because vaccine seroconversion declines with age, older adults may require an **additional HBV vaccine dose**. Specialist care relies on quantitative HBV DNA to guide antiviral therapy (<a href="?chapter=86#book-table-86-4">Table 86-4</a>).
 
@@ -92,7 +92,7 @@ Because vaccine seroconversion declines with age, older adults may require an **
 
 ### Hepatitis C
 
-**Hepatitis C virus (HCV)** is a blood-borne RNA virus infecting roughly 71 million people globally. Among infected patients, 50% to 80% develop chronic infection. Screen older adults with past intravenous or intranasal drug use or blood products received before 1992. Older patients suffer faster fibrosis progression, higher viral loads, and substantially higher HCC risk than younger adults.
+**Hepatitis C virus (HCV)** is a blood-borne RNA virus infecting roughly 71 million people globally. Among infected patients, 50% to 80% develop chronic infection. Screen older adults for HCV, especially those with past intravenous or intranasal drug use or blood products received before 1992. Older patients suffer faster fibrosis progression, higher viral loads, and substantially higher HCC risk than younger adults.
 
 Diagnosis uses anti-HCV antibody, with HCV RNA testing when suspicion stays high despite negative antibody (<a href="?chapter=86#book-table-86-4">Table 86-4</a>). Oral **direct-acting antivirals (DAAs)** eradicate HCV in over 90% of patients, often in 8 weeks. Cirrhosis blunts this response, and drug interactions require careful review. Crucially, HCV cure in established cirrhosis lowers but does not eliminate HCC risk, so surveillance must continue.
 
@@ -112,11 +112,11 @@ Presentation is typically nonspecific or subclinical, showing only abnormal live
 
 | Drug | Injury pattern | Key clinical features |
 |---|---|---|
-| Acetaminophen | Zone 3 hepatocellular necrosis (Figure 86-1C) | Fatal at **15–25 g**; thiol therapy within **12 hours** prevents major injury |
+| Acetaminophen | Zone 3 hepatocellular necrosis (Figure 86-1C) | Fatal at **15–25 g**; thiol therapy within **12 hours** often prevents major injury |
 | Isoniazid | Hepatocellular necrosis (Figure 86-1D) | Hepatitis in **21/1000** (**5%–10%** fatal); ALT rises **10%–36%** in first **10 weeks**; second to acetaminophen for liver transplantation (LT) |
 | Methotrexate | Macrovesicular steatosis, periportal fibrosis (Figure 86-1A) | Requires regular LFT monitoring and alcohol avoidance |
 | Amiodarone | Phospholipidosis | Abnormal LFTs in **15%–80%**; injury can progress even after stopping |
-| Valproate, tetracyclines | Microvesicular steatosis (Figure 86-1B) | Reflects mitochondrial injury; mixed necrosis rare with newer oral tetracyclines |
+| Valproate, tetracyclines | Microvesicular steatosis (Figure 86-1B); tetracyclines also necrosis | Reflects mitochondrial injury; tetracycline toxicity rare with newer oral forms |
 | Tamoxifen | Mixed cholestasis, peliosis hepatis, steatosis | Steatosis develops in **30%** of women |
 | Amoxicillin–clavulanate | Cholestatic | Low per-user risk, yet frequent cause from heavy prescribing |
 | Trimethoprim–sulfamethoxazole (TMP-sulfa), antifungals | Cholestatic | Griseofulvin, terbinafine, ketoconazole toxicity worsened by alcohol |
@@ -135,7 +135,7 @@ Pruritus and fatigue overlap across autoimmune liver disorders, yet duct targets
 
 Many patients are asymptomatic with isolated alkaline phosphatase elevation. Others develop pruritus, lassitude, and fat-soluble vitamin malabsorption that raises osteoporosis risk.
 
-Because antimitochondrial M2 antibody (AMA-M2) is highly sensitive and specific, liver biopsy is rarely needed in typical cholestatic cases. First-line therapy pairs pruritus control, fat-soluble vitamin repletion, and **ursodeoxycholic acid (UDCA)** to arrest progression. Selected nonresponders may receive obeticholic acid, which worsens pruritus and is contraindicated in decompensated liver failure. Liver transplantation remains the ultimate option.
+Because antimitochondrial M2 antibody (AMA-M2) is highly sensitive and specific, liver biopsy is rarely needed in typical cholestatic cases. Treatment pairs pruritus control, fat-soluble vitamin repletion, and **ursodeoxycholic acid (UDCA)** to arrest progression. A small minority may benefit from adding obeticholic acid, which worsens pruritus and is contraindicated in decompensated liver failure. Liver transplantation remains the ultimate option.
 
 ### Autoimmune hepatitis
 
@@ -155,15 +155,15 @@ Older patients present with pruritus, high alkaline phosphatase, and later hyper
 1. Control symptoms, particularly cholestatic pruritus.
 2. Recognize and treat episodic ascending cholangitis promptly.
 3. Dilate and stent dominant biliary strictures endoscopically, which develop in roughly 50% of patients.
-4. Survey dominant strictures for cholangiocarcinoma annually with magnetic resonance imaging (MRI) or MRCP. Diagnostic tissue options include cytology, ERCP biopsy, cholangioscopy, or endoscopic ultrasound (EUS) with fine-needle aspiration (FNA).
+4. Survey for cholangiocarcinoma, which mostly arises in dominant strictures; no guideline sets the interval, but annual magnetic resonance imaging (MRI) or MRCP is a good option. Diagnostic tissue options include cytology, ERCP biopsy, cholangioscopy, or endoscopic ultrasound (EUS) with fine-needle aspiration (FNA).
 
 <p class="section-sources">Sources: <a href="?chapter=86#p1342">Hazzard p. 1342–1343</a></p>
 
 ## Living with chronic liver disease and cirrhosis
 
-Cirrhosis simultaneously impairs hepatic perfusion, metabolism, and bile secretion. Patients surviving past age 70 often face **frailty, sarcopenia, and fatigue**. Chronic kidney disease and chronic obstructive pulmonary disease (COPD) frequently coexist. Portal resistance initially stays silent with varices, splenomegaly, and thrombocytopenia before ascites or portal hypertensive hydrothorax triggers clinical decompensation.
+Cirrhosis simultaneously impairs hepatic perfusion, metabolism, and bile secretion. Patients surviving past age 70 often face **frailty, sarcopenia, and fatigue**. Coexisting kidney impairment or chronic obstructive pulmonary disease (COPD) makes decompensation harder to manage. Portal resistance initially stays silent with varices, splenomegaly, and thrombocytopenia before ascites or portal hypertensive hydrothorax triggers clinical decompensation.
 
-Subsequent decompensating events include hepatic encephalopathy (HE), variceal hemorrhage, and bleeding from portal hypertensive gastropathy. Care starts with a **frank discussion of prognosis and goals** while halting ongoing alcohol or metabolic injury. Avoid prolonged fasting and address sarcopenia proactively.
+Subsequent decompensating events include hepatic encephalopathy (HE), variceal hemorrhage, and bleeding from portal hypertensive gastropathy. Care starts with a **frank discussion of prognosis and goals** while halting ongoing alcohol or metabolic injury. Advancing cirrhosis also erodes muscle mass.
 
 > Current practice (not the book): Hepatology guidance recommends formal frailty assessment in cirrhosis. Prevent sarcopenia by avoiding prolonged fasting with small, frequent meals and a late-evening snack.
 
@@ -173,7 +173,7 @@ Recurrent ascites or hepatic hydrothorax causes pain, dyspnea, immobility, and s
 
 Intermittent large-volume paracentesis adds travel burden, discomfort, and infection risk. Reserve indwelling intraperitoneal catheters strictly for comfort-directed care during the final few weeks of life.
 
-Hepatic encephalopathy fluctuates unpredictably, complicating dementia evaluation and often requiring cessation of driving. **Every new HE episode demands an active search for triggers.** Check for hemorrhage, electrolyte imbalance, sedatives, occult intracranial bleeding, or infection such as SBP. Verify actual lactulose intake and address taste, loose stools, and incontinence before escalating doses.
+Hepatic encephalopathy fluctuates unpredictably, complicating dementia evaluation and often requiring cessation of driving. **Every new HE episode demands an active search for triggers.** Check for hemorrhage, electrolyte imbalance, sedatives, occult intracranial bleeding, or infection such as SBP. Verify actual lactulose intake, since its taste, loose stools, flatulence, and fecal incontinence lead many patients to stop it.
 
 ### Transplantation and palliative care
 
@@ -185,17 +185,17 @@ Frail patients with recurrent ascites or HE may eventually require skilled nursi
 
 ### Hepatocellular carcinoma
 
-In Western Europe and North America, HCC typically arises in cirrhotic older adults, tying prognosis to hepatic reserve. Hazzard recommends **semiannual (every 6 months) liver ultrasound plus serum alpha-fetoprotein (AFP)** surveillance while detection remains clinically actionable. Suspicious lesions require dedicated diagnostic staging separate from surveillance screening.
+In Western Europe and North America, HCC typically arises in cirrhotic older adults, tying prognosis to hepatic reserve. While calling it controversial, Hazzard recommends **semiannual (every 6 months) liver ultrasound plus serum alpha-fetoprotein (AFP)** surveillance until clinical judgment suggests it lacks utility. Suspicious lesions require dedicated diagnostic staging separate from surveillance screening.
 
-**Age alone does not preclude HCC therapy.** Resection, transplantation, radiofrequency ablation (RFA), transarterial chemoembolization (TACE), yttrium-90 radioembolization, and systemic therapy achieve outcomes comparable to younger cohorts. Carefully balance tumor control against liver failure in well-selected older adults.
+**Age alone does not preclude HCC therapy.** Resection, transplantation, radiofrequency ablation (RFA), transarterial chemoembolization (TACE), yttrium-90 radioembolization, and systemic therapy appear to carry morbidity and mortality similar to those in younger patients. Carefully balance tumor control against liver failure in well-selected older adults.
 
 > Current practice (not the book): HCC surveillance excludes Child–Pugh class C non-transplant candidates and includes high-risk noncirrhotic HBV carriers. First-line unresectable therapy uses atezolizumab plus bevacizumab (after endoscopic variceal screening) or durvalumab plus tremelimumab.
 
 ### Cholangiocarcinoma and gallbladder cancer
 
-Cholangiocarcinoma arises de novo or in PSC, presenting on surveillance or with cholangitis and biliary obstruction. Tumors are **hypocellular and encased in desmoid scar**, leaving only a minority eligible for curative Whipple surgery or transplantation.
+Cholangiocarcinoma arises de novo or in PSC, presenting on surveillance or with cholangitis and biliary obstruction. Tumors are **hypocellular and encased in desmoid scar**, making diagnosis difficult, and only a minority respond to curative Whipple surgery or to transplantation after radio- and chemotherapy.
 
-Gallbladder cancer occurs mainly in older adults, presents late, and carries a poor prognosis, especially with distant spread. Roughly **80%** of patients have cholelithiasis, yet benign gallstones alone are too common to serve as a cancer marker. Prophylactic cholecystectomy may be considered for porcelain gallbladder, polyps 1 cm or larger, or pancreatobiliary duct junction anomalies.
+Gallbladder cancer occurs mainly in older adults, presents late, and carries a poor prognosis, especially with distant spread. Roughly **80%** of patients have a history of cholelithiasis, and chronic gallstone inflammation is thought to induce metaplasia. Prophylactic cholecystectomy is controversial but may benefit patients with porcelain gallbladder, polyps 1 cm or larger, or a congenital pancreatobiliary duct junction defect.
 
 <p class="section-sources">Sources: <a href="?chapter=86#p1344">Hazzard p. 1344</a></p>
 
@@ -203,7 +203,7 @@ Gallbladder cancer occurs mainly in older adults, presents late, and carries a p
 
 ### Cholelithiasis and choledocholithiasis
 
-Gallstone risk rises with age, female sex, obesity, dyslipidemia, rapid weight loss, medications, and ethnicity (<a href="?chapter=86#book-table-86-5">Table 86-5</a>). Estrogen increases biliary cholesterol secretion, driving prevalence in the ninth decade to **38% in women and 22% in men**. Most stones remain asymptomatic, though biliary colic, cholecystitis, and gallbladder cancer pose serious risks in comorbid older adults.
+Gallstone risk rises with age, female sex, obesity, dyslipidemia, rapid weight loss, medications, and ethnicity (<a href="?chapter=86#book-table-86-5">Table 86-5</a>). By the ninth decade, prevalence reaches **38% in women and 22% in men**; estrogen-driven biliary cholesterol excretion explains the female excess. Most stones remain asymptomatic, though biliary colic, cholecystitis, and gallbladder cancer pose serious risks in comorbid older adults.
 
 Migrating stones can obstruct the common bile duct (CBD), causing epigastric or right upper quadrant (RUQ) pain. Other features include nausea, pruritus, dark urine, and acholic stools. Complications include obstructive jaundice, liver abscess, acute pancreatitis, and **ascending cholangitis (Charcot triad: pain, jaundice, and fever)**. Remember that CBD dilatation alone does not prove obstruction because normal aging and prior cholecystectomy also widen the duct.
 
@@ -211,7 +211,7 @@ Migrating stones can obstruct the common bile duct (CBD), causing epigastric or 
 
 Older adults account for **50% to 70%** of acute cholecystitis cases. Prolonged cystic-duct obstruction causes gallbladder ischemia, inflammation, gangrene, or perforation. Acalculous cholecystitis causes 5% to 10% of cases in debilitated or vasculopathic patients. Absence of stones makes diagnosis easy to miss.
 
-Classic disease produces continuous RUQ or epigastric pain with fever, chills, nausea, and vomiting. **More than 50% of older patients lack fever, nausea, or vomiting.** Even with gangrene or perforation, 33% lack these symptoms, and severe pain may also be absent. Chronic cholecystitis stems from recurrent stone irritation and is definitively cured by elective cholecystectomy.
+Classic disease produces continuous RUQ or epigastric pain with fever, chills, nausea, and vomiting. **More than 50% of older patients lack fever, nausea, or vomiting.** Even with gangrene or perforation, 33% lack these symptoms, and severe pain may also be absent. Chronic cholecystitis stems from recurrent stone irritation, and elective cholecystectomy is the treatment of choice.
 
 ### Biliary imaging and endoscopic therapy
 
@@ -221,18 +221,18 @@ For acute cholecystitis, **transabdominal ultrasound** is first-line, detecting 
 
 | Modality | CBD stone sensitivity / specificity | Role and key limitation |
 |---|---|---|
-| Ultrasound | **20%–38%** / **80%–100%** | Inexpensive initial test; negative scan never excludes CBD stones |
-| Computed tomography (CT) | **50%–88%** / **84%–98%** | Detects complications or alternative causes; often misses stones **<5 mm** |
+| Ultrasound | **20%–38%** / **80%–100%** | Inexpensive initial test; a negative scan does not exclude CBD stones |
+| Computed tomography (CT) | **50%–88%** / **84%–98%** | Easy for the patient but expensive and nontherapeutic; often misses stones **<5 mm** |
 | MRCP | **57%–100%** / **93%–97%** | High-accuracy noninvasive imaging; limited by cost and claustrophobia |
 | EUS | **94%** / **95%** | Confirms uncertain CBD stones; requires upper-endoscopy sedation |
 | ERCP | **57%–100%** / **73%–100%** | Therapeutic sphincterotomy, stone extraction, and stenting; pancreatitis risk (<a href="?chapter=86#book-figure-86-2">Figure 86-2</a>) |
 | Percutaneous transhepatic cholangiography (PTC) | N/A | Therapeutic alternative; bleeding and pain risks without dilated ducts |
 
-**ERCP is safe at advanced age.** Complication rates stay similar above age 80 (6.8% vs 5.1%) and age 90 (6.3% vs 8.4%). The American Society of Gastrointestinal Endoscopy (ASGE) does not list age as an independent risk factor for post-ERCP complications. However, symptomatic CBD stone recurrence rises after age 80 (20% vs 4% at ≤50 years).
+**ERCP is safe at advanced age.** In one study, therapeutic ERCP complications were 6.8% above age 80 vs 5.1% below; in another, 6.3% above age 90 vs 8.4% at ages 70 to 89. The American Society of Gastrointestinal Endoscopy (ASGE) does not list advanced age as an independent risk factor for post-ERCP pancreatitis, infection, or bleeding. However, symptomatic CBD stone recurrence rises after age 80 (20% vs 4% at ≤50 years).
 
 ### Treatment of gallstones and acute cholecystitis
 
-Asymptomatic gallstones need no treatment because their natural history is benign. Treat acute cholecystitis promptly with intravenous (IV) fluids, antibiotics, analgesia, and source control. For fit candidates, **early same-admission laparoscopic cholecystectomy** outperforms delayed surgery. Compared with open surgery (chief risk: biliary trauma), laparoscopy offers less pain, shorter stays, and lower cost.
+Asymptomatic gallstones need no treatment because their natural history is benign. Treat acute cholecystitis promptly with intravenous (IV) fluids, antibiotics, analgesia, and source control. For fit candidates, **early same-admission laparoscopic cholecystectomy** outperforms delayed surgery. Compared with open surgery, laparoscopy offers less pain, shorter stays, and lower cost; its complications often involve biliary trauma.
 
 General anesthesia is unsafe in frail, cardiopulmonary-unstable patients. Examples include a bedbound 92-year-old with advanced dementia developing atrial fibrillation and pulmonary congestion despite IV fluids and antibiotics. **Percutaneous cholecystostomy (gallbladder drainage)** provides nonoperative source control, including in acalculous cholecystitis, as a bridge or definitive therapy. For patients declining surgery, ursodiol dissolves cholesterol stones only, with at least 50% recurrence.
 
@@ -262,11 +262,11 @@ Duodenal enterokinase converts inactive trypsinogen into **trypsin**, which acti
 
 ### Aging and the pancreas
 
-Normal aging alters pancreatic composition and stimulated output without impairing baseline digestion (<a href="?chapter=86#book-table-86-7">Table 86-7</a>). After the seventh decade, **fat and fibrosis increase while pancreatic weight decreases**. CT volume plateaus from ages 20 to 60 (72.4 ± 25.8 cm³), then drops as fat rises. Unlike aging, obesity expands both parenchyma and fat.
+Normal aging alters pancreatic composition and stimulated output without impairing baseline digestion (<a href="?chapter=86#book-table-86-7">Table 86-7</a>). After the seventh decade, **fat and fibrosis increase while pancreatic weight decreases**. In one CT study (Saisho et al., Clin Anat 2007, not Hazzard; unread on this PC), volume plateaus from ages 20 to 60 (72.4 ± 25.8 cm³), then drops as fat rises. In that study, obesity, unlike aging, expanded both parenchyma and fat.
 
-Maximal secretin- and CCK-stimulated juice volume rises until the fifth decade and then declines. Bicarbonate output falls after the fourth decade. Endoscopic retrograde cholangiopancreatography shows mild main-duct widening in the head and body, without elevated sphincter of Oddi pressure. Despite these shifts, **clinically apparent exocrine deficiency is rare in healthy older adults**, so steatorrhea always warrants workup.
+Maximal secretin- and CCK-stimulated juice volume rises until the fifth decade and then declines. Bicarbonate output falls after the fourth decade. Endoscopic retrograde cholangiopancreatography studies show slight duct widening in the head and body but not the tail; the book describes no rise in sphincter of Oddi pressure (a 2022 exam distractor). Despite these shifts, **clinically apparent exocrine deficiency is rare in healthy older adults**, so steatorrhea warrants a search for disease.
 
-Alcoholic pancreatitis occurs mainly in middle age. In contrast, gallstone pancreatitis, pancreatic adenocarcinoma, and incidental pancreatic lesions rise sharply with age.
+Alcoholic pancreatitis occurs mainly in middle age. In contrast, gallstone pancreatitis and pancreatic adenocarcinoma rise with age, and incidental pancreatic lesions are now often found on imaging.
 
 <p class="section-sources">Sources: <a href="?chapter=86#p1347">Hazzard p. 1347–1348</a></p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;q=mcq-7d142f5429d687f80e6f9eef">Asked 1x · 2022</a></p>
@@ -277,7 +277,7 @@ Alcoholic pancreatitis occurs mainly in middle age. In contrast, gallstone pancr
 
 All causes of **acute pancreatitis (AP)** converge on premature intra-acinar trypsin activation (<a href="?chapter=86#book-table-86-8">Table 86-8</a>). Gallstones and alcohol predominate overall, yet in older adults without stones or heavy drinking, suspect underlying malignancy. Measure triglycerides on admission before bowel rest and IV fluids lower levels rapidly. Also review medications, hypercalcemia, trauma, and post-ERCP triggers.
 
-AP presents clinically with epigastric pain radiating to the back, nausea, and vomiting. Diagnosis requires **amylase or lipase at least 3 times the upper limit of normal**. Lipase is more sensitive and stays elevated longer. Imaging confirms etiology or complications rather than uncomplicated disease.
+AP presents clinically with epigastric pain radiating to the back, nausea, and vomiting. Diagnosis is clinical, supported by **amylase or lipase at least 3 times the upper limit of normal (ULN)**. Lipase is more sensitive and stays elevated longer. Imaging confirms etiology or complications rather than uncomplicated disease.
 
 Severity ranges from mild (no organ failure) to moderate (transient failure) and severe (persistent organ failure). Roughly **20%** develop severe necrotizing pancreatitis, and overall mortality is 5%, worsened by cardiopulmonary comorbidity. Ranson, Acute Physiology and Chronic Health Evaluation (APACHE), Glasgow, and Balthazar CT scores stratify risk.
 
@@ -315,15 +315,15 @@ Manage the classic triad of **pain, malabsorption, and diabetes** with pancreati
 
 ### Pancreatic adenocarcinoma and neuroendocrine tumors
 
-Pancreatic adenocarcinoma is the most lethal human cancer. Roughly 87% are diagnosed over age 55 (median age 72), with a 5% book 5-year survival. Genetically, 85% carry activating *K-ras* (*KRAS*) mutations and 95% have inactivated *p16* tumor suppressors. Because **more than 70% arise in the pancreatic head**, obstructive jaundice, gastric outlet obstruction, and pain are common.
+Pancreatic adenocarcinoma carries a dismal prognosis, with little progress in mortality over recent decades. Roughly 87% are diagnosed over age 55 (median age 72), with 5% overall 5-year survival. Genetically, 85% carry activating *K-ras* (*KRAS*) mutations and 95% have inactivated *p16* tumor suppressors. Because **more than 70% arise in the pancreatic head**, obstructive jaundice, gastric outlet obstruction, and pain are common.
 
-Only **~15% lack vascular invasion or distant metastases** at diagnosis and qualify for resection, achieving ~20% 5-year survival. Staging with CT and EUS is therefore essential. Evaluate pancreatic neuroendocrine tumors with EUS and FNA, resecting appropriate lesions. Exceptionally, multiple endocrine neoplasia type 1 (MEN-1) typically causes multifocal tumors.
+Only **~15% lack vascular invasion or distant metastases** at diagnosis and qualify for resection, achieving ~20% 5-year survival. Staging with CT and EUS is therefore essential. Evaluate pancreatic neuroendocrine tumors with EUS and FNA, resecting appropriate lesions. Multiple endocrine neoplasia type 1 (MEN-1) is the exception, because its pancreatic lesions are often multifocal.
 
-> Current practice (not the book): Five-year survival has risen to 13% (~500,000 global diagnoses yearly; 90%–95% KRAS mutations). International consensus reserves annual MRI/MRCP or EUS surveillance for selected high-risk familial or germline-mutation cohorts.
+> Current practice (not the book): About 500,000 people are diagnosed worldwide each year, and 90%–95% of tumors carry KRAS mutations. International consensus reserves annual MRI/MRCP or EUS surveillance for selected high-risk familial or germline-mutation cohorts.
 
 ### Pancreatic cysts
 
-**Incidental pancreatic cysts appear on 1% of abdominal CT scans** (<a href="?chapter=86#book-figure-86-4">Figure 86-4</a>). ASGE advises cross-sectional imaging and surgical-fitness review regardless of cyst size (<a href="?chapter=86#book-table-86-9">Table 86-9</a>). Perform EUS with FNA to measure cyst cytology, carcinoembryonic antigen (CEA), and amylase.
+**Incidental pancreatic cysts appear on 1% of abdominal CT scans** (<a href="?chapter=86#book-figure-86-4">Figure 86-4</a>). ASGE advises diagnostic evaluation regardless of cyst size, because even incidental cysts may be malignant or premalignant (<a href="?chapter=86#book-table-86-9">Table 86-9</a>). Perform EUS with FNA to measure cyst cytology, carcinoembryonic antigen (CEA), and amylase.
 
 **Pancreatic cyst fluid findings, malignancy risk, and management**
 
@@ -333,6 +333,12 @@ Only **~15% lack vascular invasion or distant metastases** at diagnosis and qual
 | Serous cystadenoma (SCN) | Glycogen-rich cells; amylase **<250 U/L**, CEA **<10 ng/mL** | Extremely low; **~30%** of neoplasms, central scar, women **>70 yr** |
 | Mucinous cystic neoplasm (MCN) | Mucin cells ± dysplasia; amylase **<250 U/L**, CEA **>192 ng/mL** | **Up to 20%**; peripheral calcification, no duct link; **resect** if fit |
 | Intraductal papillary mucinous neoplasm (IPMN) | Mucin cells ± dysplasia; amylase **<250 U/L**, CEA **>192 ng/mL** | **50%** main-duct (**resect**) vs **10%** branch-duct (resect or monitor); communicates with duct |
+
+**How to read pancreatic cyst fluid analysis**
+
+- **First split, cyst amylase:** above 250 U/L points to a pseudocyst (after pancreatitis, no malignant potential); all three cystic neoplasms run below 250 U/L. (p. 1350)
+- **Second split, carcinoembryonic antigen (CEA):** below 10 ng/mL with glycogen-containing cells means serous cystadenoma (extremely low risk); above 192 ng/mL with mucin-producing cells means a mucinous lesion, MCN or IPMN. (p. 1350)
+- **Then imaging and fitness:** MCN shows peripheral calcification without duct communication, IPMN communicates with the duct; resect MCN and main-duct IPMN in patients fit for surgery, while branch-duct IPMN often suits serial imaging. (p. 1350)
 
 ```chart
 type: bar
@@ -347,46 +353,41 @@ Pseudocyst (amylase > 250 U/L, drain only if symptomatic) | 0% | p. 1350
 
 ## Book quirks
 
-- On p. 1345, the prose prints MRCP sensitivity for choledocholithiasis as 73%–100%, whereas Table 86-6 lists 57%–100%.
+- On p. 1345, the prose prints MRCP specificity for common bile duct stones as 73%–100%, whereas Table 86-6 lists 93%–97% (73%–100% is the table's ERCP specificity); both give MRCP sensitivity as 57%–100%.
 - On p. 1349, Hazzard prints 'severe' gallstone pancreatitis for same-admission cholecystectomy, whereas current guidelines apply this timing to mild biliary pancreatitis and defer intervention in stable necrosis.
 
 ## Key numbers
 
 | Number | What it means | Asked? |
 |---|---|---|
-| 20–60 yr | Pancreatic CT volume plateaus before declining afterward | 2022 |
+| 20–60 yr | Pancreatic computed tomography (CT) volume plateau before it declines (Saisho 2007 CT study, not Hazzard) | 2022 |
 | After 7th decade | Pancreas develops fat, fibrosis, and reduced gland weight | 2022 |
 | After 4th / 5th decade | Stimulated bicarbonate (4th) and juice volume (5th) decline | 2022 |
 | 30%–40% | Starting dose reduction for drugs heavily metabolized by the liver | — |
-| 35%–40% | Normal aging reduction in liver blood flow | — |
-| Up to 50% | Aging drop in phase I CYP450 metabolism | — |
-| >5% | Hepatic steatosis cutoff defining fatty liver disease | — |
-| >10% | Weight loss improving insulin sensitivity and liver tests in NASH (may reverse fibrosis) | — |
-| Every 6 mo | Liver ultrasound and alpha-fetoprotein surveillance in cirrhosis | — |
-| 15–25 g | Fatal acetaminophen overdose threshold | — |
-| ≤12 h | Thiol antidote window for acetaminophen toxicity | — |
-| Annual | Suggested MRI/MRCP cholangiocarcinoma surveillance option in PSC (no established guideline) | — |
-| >70 yr | Age above which TIPS is more hazardous in cirrhosis (and comorbidities often preclude liver transplant) | — |
-| >50% | Older patients with acute cholecystitis presenting without fever, nausea, or vomiting | — |
-| 20%–38% vs 94% | CBD stone sensitivity: ultrasound vs endoscopic ultrasound | — |
-| 57%–100% | MRCP sensitivity for common bile duct stones | — |
-| >80 yr | Therapeutic ERCP complication rate 6.8% in one study (vs 5.1% if <80 yr); symptomatic CBD stone recurrence 20% | — |
-| ≥3× ULN | Lipase or amylase cutoff for acute pancreatitis | — |
-| 24–48 h | Early feeding window in mild acute pancreatitis | — |
-| <250 U/L | Pancreatic cyst amylase typical of SCN, MCN, or IPMN (vs >250 U/L in pseudocyst) | — |
-| <10 ng/mL | Cyst CEA cutoff favoring serous cystadenoma | — |
-| >192 ng/mL | Cyst CEA cutoff suggesting mucinous neoplasm or IPMN | — |
-| Up to 20% / 50% | Malignancy risk in mucinous cyst vs main-duct IPMN | — |
+| ~35%–40% | Normal aging reduction in liver blood flow | — |
+| Up to 50% | Aging drop in phase I cytochrome P450 drug metabolism | — |
+| 15–25 g | Fatal acetaminophen dose | — |
+| ≤12 h | Thiol antidote window that often prevents serious acetaminophen toxicity | — |
+| Annual | Magnetic resonance imaging or cholangiopancreatography (MRI/MRCP) for cholangiocarcinoma in primary sclerosing cholangitis: a good option, no established guideline | — |
+| >70 yr | Transjugular intrahepatic portosystemic shunt (TIPS) more hazardous; comorbidities often preclude liver transplant | — |
+| 20%–38% vs 94% | Common bile duct (CBD) stone sensitivity: ultrasound vs endoscopic ultrasound | — |
+| 57%–100% | MRCP sensitivity for CBD stones | — |
+| >80 yr | Endoscopic retrograde cholangiopancreatography (ERCP) complications 6.8% in one study (vs 5.1% below 80); symptomatic CBD stone recurrence 20% (vs 4% at ≤50 yr) | — |
+| ≥3× ULN | Amylase or lipase level typical of acute pancreatitis (ULN, upper limit of normal) | — |
+| <250 U/L | Cyst amylase in serous cystadenoma (SCN), mucinous cystic neoplasm (MCN), and intraductal papillary mucinous neoplasm (IPMN) (vs >250 U/L in pseudocyst) | — |
+| <10 ng/mL | Cyst carcinoembryonic antigen (CEA) favoring SCN | — |
+| >192 ng/mL | Cyst CEA suggesting MCN or IPMN | — |
+| Up to 20% / 50% / 10% | Malignancy risk: MCN / main-duct IPMN / branch-duct IPMN | — |
 
 <p class="section-sources">Sources: <a href="?chapter=86#p1337">Hazzard pp. 1337–1350</a></p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-7d142f5429d687f80e6f9eef,mcq-79233eb27b6824ea7b609f8d">Asked 2x · 2022, 2021</a></p>
 
 ## Israeli context
 
-**Israel's National Program for Hepatitis C Elimination (launched 2021).** Israel's Ministry of Health launched a nationwide HCV elimination program in **2021** in collaboration with all four HMOs, combining targeted screening of defined high-risk cohorts, **reflex HCV RNA PCR** testing on positive serology, simplified workup, a national registry, and **universal Healthcare Basket coverage for direct-acting antivirals (DAAs)** (with estimated general-population HCV seroprevalence ~**1.96%**) ([Emerg Infect Dis, 2024](https://pubmed.ncbi.nlm.nih.gov/39320161/)).
+**Israel's National Program for Hepatitis C Elimination (launched 2021).** Israel's Ministry of Health launched a nationwide HCV elimination program in **2021** in collaboration with all four health maintenance organizations (HMOs), combining targeted screening of defined high-risk cohorts, **reflex HCV RNA polymerase chain reaction (PCR)** testing on positive serology, simplified workup, a national registry, and **universal Healthcare Basket coverage for direct-acting antivirals (DAAs)** (with estimated general-population HCV seroprevalence ~**1.96%**) ([Emerg Infect Dis, 2024](https://pubmed.ncbi.nlm.nih.gov/39320161/)).
 - **Key Israeli screening risk groups relevant to older adults:** Immigrants from the **former Soviet Union** (a large geriatric cohort in Israel), recipients of **blood transfusions before 1992** (when routine Israeli blood-bank HCV screening began), persons who inject drugs, patients with HIV or HBV coinfection, and persons who underwent invasive procedures lacking universal bloodborne precautions ([Emerg Infect Dis, 2024](https://pubmed.ncbi.nlm.nih.gov/39320161/)).
 - **National cascade outcomes (through May 2023):** Of **865,382** at-risk Israelis identified, **555,083 (64.3%)** completed serology and **24,361 (4.4%)** tested anti-HCV positive. Among 20,928 seropositives tested for RNA, **13,379 (63.9%)** were viremic; **10,711 (80%)** received DAA therapy, and **4,618 of 4,786 (96.5%)** with post-treatment RNA testing achieved sustained virologic response (SVR), at an estimated direct program cost of **₪14,426** per cured patient ([Emerg Infect Dis, 2024](https://pubmed.ncbi.nlm.nih.gov/39320161/)).
-- **Historical linkage gap now addressed by reflex testing:** Prior to the national program, a Maccabi cohort (2009–2020; 2,809 newly anti-HCV-positive adults) showed **94.4%** eventually underwent PCR (**50.4%** viremic), but with a median **3.9-year** delay from positive antibody to PCR — illustrating why reflex PCR and QICH tracking of antiviral treatment among HCV RNA–positive insureds (QICH 2025, slide 5) are clinically crucial ([Adv Ther, 2025](https://pubmed.ncbi.nlm.nih.gov/39912989/)).
+- **Historical linkage gap now addressed by reflex testing:** Prior to the national program, a Maccabi cohort (2009–2020; 2,809 newly anti-HCV-positive adults) showed **94.4%** eventually underwent PCR (**50.4%** viremic), but with a median **3.9-year** delay from positive antibody to PCR — illustrating why reflex PCR and Quality Indicators in Community Healthcare (QICH) tracking of antiviral treatment among HCV RNA–positive insureds (QICH 2025, slide 5) are clinically crucial ([Adv Ther, 2025](https://pubmed.ncbi.nlm.nih.gov/39912989/)).
 
 | Israel HCV Elimination Program metric (through May 2023) | Value (Emerg Infect Dis 2024) |
 |---|---|

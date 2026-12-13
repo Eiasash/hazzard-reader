@@ -30,7 +30,7 @@ By contrast, wolves keep clear lenses for a decade. In ancestral humans, surviva
 
 | Model | Survival Effect | Pathologies Delayed |
 |---|---|---|
-| Caloric restriction (CR; 60% of voluntary intake) | ~40% longer lifespan across >12 species | Neoplasia, immune senescence, cartilage loss, and cognitive/endocrine decline across gut, lymphocytes, neurons, lens, and collagen |
+| Caloric restriction (CR; 60% of voluntary intake) | ~40% longer rodent lifespan; repeated in >12 species | Neoplasia, immune senescence, cartilage loss, and cognitive/endocrine decline across gut, lymphocytes, neurons, lens, and collagen |
 | Ames and Snell dwarf mice (growth hormone [GH] deficiency) | >40% longer mean and maximal lifespan | Kidney pathology, arthritis, cancer, immune senescence, collagen cross-linking, cataracts, and cognitive decline |
 
 Ames dwarf mice carry a pituitary defect impairing GH, thyrotropin, and prolactin. This tissue synchrony reflects shared damage-slowing mechanisms across organs, not a developmental "clock." Three core tenets follow:
@@ -39,9 +39,9 @@ Ames dwarf mice carry a pituitary defect impairing GH, thyrotropin, and prolacti
 - Mammalian aging rate can slow.
 - Age-related disease pace tracks the aging rate.
 
-Studies in budding yeast (*Saccharomyces cerevisiae*), roundworms (*Caenorhabditis elegans*), and fruit flies (*Drosophila melanogaster*) found conserved longevity pathways. To judge a geroscience claim, separate higher median survival from extended late-life survival. Higher median survival can reflect preventing one early fatal tumor, whereas true slowed aging delays multi-organ pathology. Measuring a molecular marker in a young animal never proves slowed aging.
+Studies in budding yeast (*Saccharomyces cerevisiae*), roundworms (*Caenorhabditis elegans*), and fruit flies (*Drosophila melanogaster*) found conserved longevity pathways. To judge a geroscience claim, separate higher median survival from extended late-life survival. Higher median survival may reflect only less cancer, a common cause of death in inbred mice, whereas true slowed aging delays multi-organ pathology. The key comparison is between young or middle-aged adults known to age at different rates, not between young and old donors.
 
-<p class="section-sources">Sources: <a href="?chapter=1#p3">Hazzard pp. 3–5</a>, <a href="?chapter=1#p16">16–18</a></p>
+<p class="section-sources">Sources: <a href="?chapter=1#p3">Hazzard pp. 3–5</a>, <a href="?chapter=1#p15">15</a></p>
 
 ## Dietary restriction in animals and humans
 
@@ -51,17 +51,17 @@ In mice (median lifespan ~28 months), restriction works when started at weaning 
 
 ### Primates and human evidence
 
-In rhesus monkeys, reduced food intake delays many aging and disease indices. However, monkey lifespan results differed between studies. Disagreements likely stemmed from diet composition, overly rich control diets, and veterinary care differences.
+In rhesus monkeys, reduced food intake delays many aging and disease indices. However, monkey lifespan results differed between studies. Disagreements may have stemmed from diet composition, overly rich control diets, and veterinary care differences.
 
 In humans, dietary restriction (DR) strongly improves blood pressure, lipids, and cardiovascular risk. Whether DR without malnutrition extends human lifespan remains unknown, although population studies suggest benefit. **Current data do not justify prescribing food or protein restriction** to older patients for longevity.
 
-> **Current practice (not the book):** The Comprehensive Assessment of Long-Term Effects of Reducing Intake of Energy (CALERIE) trial tested 11.9% calorie restriction over 2 years. It improved cardiometabolic risk factors in non-obese adults without measuring survival.
+> **Current practice (not the book):** The Comprehensive Assessment of Long-Term Effects of Reducing Intake of Energy (CALERIE) trial reached 11.9% calorie restriction over 2 years (target 25%). It improved cardiometabolic risk factors in average-weight adults without measuring survival. — Harrison 22e, p. 3875, 2025.
 
 ### Proposed mechanisms
 
-How DR works remains **unproven**. In invertebrates, DR alters stress resistance, mitochondrial respiration, and protein synthesis, partly via nutrient perception. In rodents, leanness and lower global metabolism do not explain the benefit. Liver mitochondrial respiration and electron transport efficiency rise, while reactive oxygen species (ROS) damage falls.
+How DR works remains **unproven**. In invertebrates, DR alters stress resistance, mitochondrial respiration, and protein synthesis, partly via nutrient perception. In rodents, leanness and lower global metabolism do not fully explain the benefit. Mitochondrial respiration rises in some tissues and electron transport efficiency rises, while reactive oxygen species (ROS) damage falls in tissues such as liver.
 
-DR delays structural and functional decline across nearly all organs. It even prolongs life in lupus-prone or tumor-prone mouse strains. Proposed rodent mechanisms include:
+DR delays structural and functional decline across nearly all organs. It also tends to prolong life in lupus-prone or tumor-prone mouse strains. Proposed rodent mechanisms include:
 
 - Nutrient signaling and altered protein metabolism
 - Stress resistance and lower inflammation
@@ -71,11 +71,11 @@ DR delays structural and functional decline across nearly all organs. It even pr
 
 ## Macronutrient balance and methionine restriction
 
-Early restriction studies cut all food together and credited fewer calories. Dietary-landscape studies in flies and mice proved that **macronutrient balance**, not calories, drives lifespan (<a href="?chapter=1#book-figure-1-1">Figure 1-1</a>). Across 25 sugar-yeast diets in flies, isocaloric diets yielded widely different lifespans, and imbalance shortened life. Low-protein diets relative to other macronutrients produce the longest animal lifespan, so DR largely replaced caloric restriction.
+Early restriction studies cut all food together and credited fewer calories. Dietary-landscape studies in flies and mice suggest that **macronutrient balance**, not calories, primarily drives lifespan (<a href="?chapter=1#book-figure-1-1">Figure 1-1</a>). Across 25 sugar-yeast diets in flies, isocaloric diets yielded widely different lifespans, and imbalance shortened life. Low-protein diets relative to other macronutrients commonly produce the longest animal lifespan, so the term DR largely replaced caloric restriction.
 
-**Methionine restriction (MR)** extends rat lifespan by 40%, with a smaller gain in mice. It works even when started at 12 months, equivalent to a 35-year-old human. MR rats are not calorically restricted and eat more calories per gram of lean mass than controls. Pair-fed controls eating calorie-matched standard chow gain far less extra lifespan.
+**Methionine restriction (MR)** extends rat lifespan by 40%, with a smaller gain in mice. In mice it works even when started well into adulthood, roughly a 35-year-old human. MR rats are not calorically restricted and eat more calories per gram of lean mass than controls. Pair-fed controls eating calorie-matched standard chow gain far less extra lifespan.
 
-Brief food or protein restriction before ischemia, surgery, or chemotherapy also improves rodent outcomes. Do not translate low-protein or low-methionine diets into clinical prescriptions for older adults. Proposed MR mechanisms include:
+Brief food or protein restriction before ischemia, surgery, or chemotherapy also improves rodent outcomes. Whether these short-term benefits share the pathways of long-term DR is not yet clear. Proposed MR mechanisms include:
 
 - Altered protein translation and DNA methylation
 - Glutathione shifts, hydrogen sulfide production, and stress hormesis
@@ -105,7 +105,7 @@ Whether GH loss itself or lower hepatic IGF-1 drives longevity remains uncertain
 
 **Early-life hormonal and nutritional programming** permanently shapes adult aging (<a href="?chapter=1#book-figure-1-4">Figure 1-4</a>). Daily GH injections given to Ames dwarf mice starting at 2 weeks abolish their longevity. These injections also erase cellular stress resistance and low hypothalamic inflammation.
 
-By contrast, GH started at 4 weeks leaves longevity intact. Conversely, normal mice in crowded litters deprived of milk for 3 weeks have lower weaning IGF-1. They live 10% to 20% longer, yet neither finding supports restricting human child growth or adult stature.
+By contrast, GH started at 4 weeks leaves longevity intact. Conversely, normal mice in crowded litters deprived of milk for 3 weeks have lower weaning IGF-1. They live 10% to 20% longer, suggesting early-life nutrients and hormones may set lasting late-life mortality risk.
 
 <p class="section-sources">Sources: <a href="?chapter=1#p7">Hazzard pp. 7–11</a>, <a href="?chapter=1#p16">16</a></p>
 
@@ -113,7 +113,7 @@ By contrast, GH started at 4 weeks leaves longevity intact. Conversely, normal m
 
 The amino acid-sensing **target of rapamycin (TOR)** pathway interacts closely with insulin/IGF signaling (<a href="?chapter=1#book-figure-1-5">Figure 1-5</a>). It coordinates protein translation, cell size, stress responses, and glucose handling in response to nutrients and hormones. Downregulating TOR extends lifespan in yeast, worms, and flies, while rapamycin extends life in invertebrates and rodents.
 
-Mammalian TOR (mTOR) forms two complexes. Normally, mTOR complex 1 (mTORC1) blocks autophagy and drives translation via 4EBP1 and S6K1. Inhibiting mTORC1 links most closely to longevity, though mTOR complex 2 (mTORC2) may also contribute. Because TOR and insulin/IGF pathways overlap, DR does not necessarily act solely through TOR.
+Mammalian TOR (mTOR) forms two complexes. Normally, mTOR complex 1 (mTORC1) blocks autophagy and drives translation via 4E-binding protein 1 (4EBP1) and S6 kinase 1 (S6K1). Inhibiting mTORC1 links most closely to longevity, though mTOR complex 2 (mTORC2) may also contribute. Because TOR and insulin/IGF pathways overlap, DR does not necessarily act solely through TOR.
 
 **Proteostasis** maintains protein translation, folding, repair, and turnover, while autophagy degrades damaged proteins and organelles in lysosomes. Intact autophagy is required for nearly all lifespan-extending interventions in invertebrates. In mice, overexpressing ATG5 extends lifespan and improves old-age neuromuscular and glucose function. Rapamycin and dwarf mutants also boost autophagy.
 
@@ -139,9 +139,9 @@ Mammals have seven sirtuins with distinct locations, including three inside the 
 | Sirtuin / Agent | Mouse Intervention | Longevity & Metabolic Effect |
 |---|---|---|
 | SIRT1 | Whole-body overexpression | Does not extend lifespan; protects against metabolic dysfunction and some neoplasia |
-| SIRT1 | Brain-specific overexpression (BRASTO) | Extends mouse lifespan |
+| SIRT1 | Brain-specific overexpression | Extends mouse lifespan |
 | SIRT6 | Whole-body overexpression | Extends lifespan in male mice; improves metabolic homeostasis and genomic stability |
-| Resveratrol | Small-molecule activator | Improves outcomes on high-fat diets; direct SIRT1 versus adenosine monophosphate–activated protein kinase (AMPK) action remains debated |
+| Resveratrol | Small-molecule activator | Some benefit, mainly with high-fat feeding; direct SIRT1 versus adenosine monophosphate–activated protein kinase (AMPK) action remains debated |
 
 <p class="section-sources">Sources: <a href="?chapter=1#p9">Hazzard pp. 9–10</a>, <a href="?chapter=1#p12">12</a>, <a href="?chapter=1#p19">19</a>.</p>
 
@@ -152,17 +152,17 @@ Mammals have seven sirtuins with distinct locations, including three inside the 
 - **Worms and flies:** FoxO pathways protect against oxidants, heat, heavy metals, irradiation, neurodegeneration, and cardiac stress.
 - **Dwarf and GHR-KO fibroblasts:** Cells resist cadmium, hydrogen peroxide, heat, ultraviolet light, alkylating agents, and paraquat.
 
-Fibroblasts from long-lived rodents and bats tolerate higher hydrogen peroxide median lethal doses (LD50) (<a href="?chapter=1#book-figure-1-6">Figure 1-6</a>). They also accumulate fewer protein carbonyls. These cells express high mitochondrial antioxidant enzymes and protein-degrading complexes. Still, in vitro stress resistance alone never proves slowed organismal aging without delayed multi-organ pathology.
+Fibroblasts from long-lived rodents and bats tolerate higher hydrogen peroxide median lethal doses (LD50) (<a href="?chapter=1#book-figure-1-6">Figure 1-6</a>). They also accumulate fewer protein carbonyls. These cells express high mitochondrial antioxidant enzymes and protein-degrading complexes. This suggests aging-rate differences may stem partly from stress-resistance pathways, though many questions remain unanswered.
 
 ### Genome maintenance
 
-DNA lesions, mutations, and aneuploidy increase with age in mice and humans. Overexpressing mitotic checkpoint protein **BUBR1** preserves euploidy, prevents cancer, and extends mouse lifespan. SIRT6 overexpression also extends male mouse lifespan.
+DNA lesions, mutations, and aneuploidy increase with age in mice and humans. Overexpressing mitotic checkpoint protein **BUBR1** preserves euploidy, protects against cancer, and extends mouse lifespan. SIRT6 overexpression also extends male mouse lifespan.
 
-Severe early DNA-repair defects shorten survival. However, early death proves "accelerated aging" only when it mirrors normal aging's tissue pattern.
+Evidence that DNA damage drives aging beyond cancer remains modest. Early death suggests "accelerated aging" only when it mirrors normal aging's tissue pattern.
 
 ### The reactive oxygen species (ROS) controversy
 
-Experimental evidence refutes a simple oxidative-damage model of aging. Many mouse mutations impairing ROS defenses do not alter lifespan or late-life pathology. Antioxidants do not extend mouse or human lifespan and can raise mortality in some settings. The sole noted exception is **mitochondrial catalase** overexpression, which extends mouse lifespan and improves late-life health.
+Experimental evidence leaves a simple oxidative-damage model of aging controversial. Many mouse mutations impairing ROS defenses do not alter lifespan or late-life pathology. Antioxidants do not extend mouse or human lifespan and can raise mortality in some settings. The sole noted exception is **mitochondrial catalase** overexpression, which extends mouse lifespan and improves late-life health.
 
 <p class="section-sources">Sources: <a href="?chapter=1#p10">Hazzard pp. 10–14</a>, <a href="?chapter=1#p20">20</a>.</p>
 
@@ -192,13 +192,13 @@ Rodent telomere biology diverges from humans. Mice carry much longer telomeres t
 
 ### Senescent cells and senolytics
 
-Early counts of senescent cells below 0.1% in old donors have been revised upward. In vitro, senescent cells secrete inflammatory cytokines and enzymes that may promote tumors and tissue dysfunction. Rising **p16/INK4a** in aging stem cells limits bone marrow, brain, and pancreas renewal as an anticancer trade-off. Human *p16/INK4a* variants link to type 2 diabetes, coronary disease, and frailty.
+Early counts of senescent cells below 0.1% in old donors have been revised upward. In vitro, senescent cells secrete inflammatory cytokines and enzymes that may promote tumors and tissue dysfunction. Rising **p16/INK4a** in aging stem cells limits bone marrow, brain, and pancreas renewal, possibly as an anticancer trade-off. Human *p16/INK4a* variants link to type 2 diabetes, coronary disease, and frailty.
 
-Deleting senescent cells genetically or with senolytic drugs delays pathology in adult mice. Human efficacy and safety remain unproven while trials proceed in osteoarthritis and Alzheimer disease. Moreover, replicative senescence cannot explain parallel aging in nondividing neurons or collagen.
+Senescent cells can be deleted genetically in adult mice, and senolytic drugs are under study. Human efficacy and safety remain unproven while trials proceed in osteoarthritis and Alzheimer disease. Short telomeres can also impair mitochondria, so damaged telomeres might act even in largely postmitotic tissues such as liver.
 
-> **Current practice (not the book):** Aging biology now recognizes 12 hallmarks, adding disabled macroautophagy, chronic inflammation, and dysbiosis to the 2013 framework. Experimental senolytics include dasatinib, quercetin, and fisetin. Fibroblast growth factor 21 mediates protein-restriction benefits.
+> **Current practice (not the book):** Aging biology now recognizes 12 hallmarks, adding disabled macroautophagy, chronic inflammation, and dysbiosis to the 2013 framework. Experimental senolytics include dasatinib, quercetin, and fisetin. Protein restriction raises fibroblast growth factor 21, whose overexpression extends mouse lifespan. — Harrison 22e, pp. 3871–3873, 2025.
 
-<p class="section-sources">Sources: <a href="?chapter=1#p4">Hazzard pp. 4–5</a>, <a href="?chapter=1#p13">13–14</a></p>
+<p class="section-sources">Sources: <a href="?chapter=1#p13">Hazzard pp. 13–14</a></p>
 
 ## Genetic background, body size and tissue signaling
 
@@ -217,7 +217,7 @@ Tall stature tracks lower cardiovascular mortality (<a href="?chapter=1#book-tab
 - Colorectal, esophageal, and hematopoietic cancers
 - Breast, ovarian, and prostate cancers
 
-Limited data link shorter mature adult height with centenarian status. Supporting the GH/IGF-1 mechanism, Ecuadorian individuals with Laron dwarfism have genetic GH-receptor deficiency. They have very low IGF-1 and IGF-2 and rarely develop adult-onset diabetes or die of cancer.
+Limited data link shorter mature adult height with centenarian status. Supporting the GH/IGF-1 mechanism, Ecuadorian individuals with Laron dwarfism have genetic GH-receptor deficiency. They have very low IGF-1 and IGF-2 and were much less likely to develop adult-onset diabetes or die of cancer.
 
 ### Sensory systems and inter-tissue signaling
 
@@ -233,8 +233,8 @@ The **Interventions Testing Program (ITP)** evaluates three to six agents yearly
 
 | Agent | Mechanism / Chow Dose | Mouse Lifespan & Health Effect |
 |---|---|---|
-| Rapamycin | mTOR inhibitor; 4.7, 14, or 42 mg/kg food from 9 months (<a href="?chapter=1#book-figure-1-9">Figure 1-9</a>) | Up to 26% longer lifespan in both sexes (23% male, 26% female median); works in young or older adults; delays tendon aging and 4 late-life pathologies |
-| Acarbose | Blunts postprandial glucose surges; 1,000 mg/kg food from 4 months (<a href="?chapter=1#book-figure-1-9">Figure 1-9</a>) | Increases male lifespan by 22% (5% median in females); remains effective when started in midlife |
+| Rapamycin | mTOR inhibitor; 4.7, 14, or 42 mg/kg food from 9 months (<a href="?chapter=1#book-figure-1-9">Figure 1-9</a>) | Up to 26% longer lifespan in both sexes at the highest dose tested; works in young or older adults; delays tendon aging and 4 late-life pathologies |
+| Acarbose | Blunts postprandial glucose surges; 1,000 mg/kg food from 4 months (<a href="?chapter=1#book-figure-1-9">Figure 1-9</a>) | Increases male lifespan by 22% (smaller but significant female gain); remains effective when started in midlife |
 | Canagliflozin | Sodium–glucose cotransporter 2 (SGLT2) inhibitor | Extends male median lifespan by 14%; no benefit in females |
 | 17-α-Estradiol | Nonfeminizing estrogen isoform | Increases male lifespan by 19% even when started in midlife; no benefit in females |
 | Nordihydroguaiaretic acid (NDGA) | Antioxidant and anti-inflammatory agent | Extends lifespan in males only |
@@ -249,9 +249,9 @@ Acarbose, males (smaller female gain) | 22% | p. 17
 Canagliflozin, males median only | 14% | p. 17
 ```
 
-Rapamycin, acarbose, 17-α-estradiol, and low-methionine diets all extend mouse lifespan even when started well into the second third of life. Because ITP mice rarely develop diabetes and die mostly of cancer, acarbose and canagliflozin highlight transient glucose surges in aging. In older humans, the mTOR inhibitor everolimus improved influenza vaccine responses by about 20%.
+Rapamycin, acarbose, 17-α-estradiol, and low-methionine diets all extend mouse lifespan even when started well into the second third of life. Because ITP mice rarely develop diabetes and die mostly of cancer, acarbose and canagliflozin highlight transient glucose surges in aging. In older humans, pharmacologic mTOR inhibition improved influenza vaccine responses.
 
-> **Current practice (not the book):** Rapamycin causes immunosuppression and dyslipidemia in humans, metformin (Targeting Aging with Metformin trial) and spermidine remain under study, and no drug is proven to slow human aging.
+> **Current practice (not the book):** Rapamycin's human use is limited by immunosuppression, impaired wound healing, proteinuria, and hypercholesterolemia, metformin and spermidine remain under study, and no drug is proven to slow human aging. — Harrison 22e, pp. 3872, 3876, 2025.
 
 <p class="section-sources">Sources: <a href="?chapter=1#p17">Hazzard pp. 17–19</a>, <a href="?chapter=1#p21">21</a></p>
 
@@ -263,9 +263,7 @@ Genetic factors explain only **15% to 20%** of human lifespan variation. Genetic
 
 Candidate-gene studies in long-lived people found enriched variants near **FOXO3A, apolipoprotein E (APOE), and SIRT3**. Across whole-genome screens of hundreds of thousands of variants, however, only APOE replicated across multiple studies. Differing longevity definitions, ethnic backgrounds, living conditions, small samples, and imperfect controls hinder replication.
 
-> **Current practice (not the book):** Only apolipoprotein E (APOE) and FOXO3 associate with human longevity across independent studies. In genome-wide screens, only the APOE locus consistently replicated.
-
-Centenarians carry fewer risk alleles for heart disease, Alzheimer disease, stroke, and common cancers. Thus, enriched loci largely represent disease-resistance genes. Never equate centenarian candidate-gene enrichment with individual lifespan prediction. A stronger phenotype would track 70-year-olds free of chronic disease with intact:
+Centenarians carry fewer risk alleles for heart disease, Alzheimer disease, stroke, and common cancers. Thus, enriched loci largely represent disease-resistance genes. Larger samples cannot fix this; the field needs a phenotype richer than age at death. A stronger phenotype would track 70-year-olds free of chronic disease with intact:
 
 - Vision and hearing
 - Cognition and strength
@@ -290,7 +288,7 @@ In **Werner syndrome**, rare mesenchymal tumors occur ~100-fold more often, whil
 
 ### Demographic payoff and trial design
 
-Counterfactual modeling using 1985 mortality rates (<a href="?chapter=1#book-figure-1-11">Figure 1-11</a>) shows that eliminating one disease leaves competing deaths intact. Reproducing rodent DR or MR yields a **10-fold gain** in mean remaining life expectancy at age 50. That gain exceeds curing cancer or myocardial infarction, assuming a rodent-sized human effect rather than observed proof.
+Counterfactual modeling (<a href="?chapter=1#book-figure-1-11">Figure 1-11</a>) shows that eliminating one disease leaves competing deaths intact. Reproducing rodent DR or MR in humans would yield a **10-fold** larger gain in mean life expectancy than curing cancer or myocardial infarction. This assumes a rodent-sized human effect rather than observed proof.
 
 Testing lifespan from youth takes decades. Older-adult trials can track age-related diseases or markers over 5 to 10 years. Examples include a metformin multi-disease trial and a rapamycin study in pet dogs.
 
@@ -298,7 +296,7 @@ Testing lifespan from youth takes decades. Older-adult trials can track age-rela
 
 Marketed "nutritional supplements" bypass drug regulation. No evidence shows that **melatonin, dehydroepiandrosterone (DHEA), resveratrol, or homeopathic remedies** slow or reverse human aging. Translational gerontology aims to extend healthy lifespan, not terminal dementia or pain.
 
-Every intervention extending rodent lifespan also lengthens healthspan. Societal adjustments will parallel those after vaccines, insulin, smoking cessation, and adjuvant chemotherapy.
+Every intervention extending rodent lifespan also lengthens healthspan. Longer healthy lives would need economic and retirement adjustments, as after falling child mortality, yet such fears have not made insulin, vaccines, smoking cessation, or adjuvant chemotherapy seem unethical.
 
 <p class="section-sources">Sources: <a href="?chapter=1#p20">Hazzard pp. 20–22</a>.</p>
 
@@ -316,34 +314,33 @@ Several past-exam questions filed under Chapter 1 come from organ-system chapter
 | System | Normal Aging Changes & Key Distinctions |
 |---|---|
 | Water and salt | Baseline and hyperosmolar antidiuretic hormone (ADH, arginine vasopressin) rise, but renal ADH responsiveness and concentrating ability drop; renin, aldosterone, and thirst fall, promoting salt wasting, dehydration, and hypernatremia. |
-| Drug handling | Absorption is unchanged; higher body fat raises lipid-soluble drug (e.g. benzodiazepine) volume of distribution; hepatic phase I metabolism (not phase II) and renal clearance decline. |
+| Drug handling | Absorption is largely unchanged; higher body fat raises lipid-soluble drug (e.g. benzodiazepine) volume of distribution; hepatic phase I metabolism (not phase II) and renal clearance decline. |
 | Heart and vessels | Left ventricular mass is unchanged, cavity shrinks with sigmoid septum, left atrium dilates, valves calcify, coronary arteries dilate/calcify, and ~75% of sinoatrial pacemaker cells are lost; 90% of healthy 80-year-olds have mild central valvular regurgitation; electrocardiogram (ECG) PR, QRS, and QT lengthen with left axis deviation; arterial stiffness widens pulse pressure; atherosclerosis is disease, whereas Mönckeberg medial calcification probably reflects aging. |
-| Cognition and social life | Vocabulary, comprehension, and syntax stay preserved while spontaneous word finding and verbal fluency decline; social networks shrink but keep close partners; older adults tend to revise initial social judgments less readily (though one study found no age difference). |
+| Cognition and social life | Vocabulary, comprehension, and syntax stay preserved while spontaneous word finding and verbal fluency decline; social networks shrink but keep close partners; older adults can still revise a first impression when given contradictory information (exam explanation citing Hess and Pullen, 1994). |
 | Brain protection | Physical exercise (preserving brain volume and neurogenesis), intellectual activity, a modestly lower-calorie diet rich in fruit and vegetables, and treating hypertension, diabetes, and hypercholesterolemia protect the aging brain. |
 | Immunity | Basal interleukin-6 (IL-6) and tumor necrosis factor-α (TNF-α) rise; neutrophil chemotaxis and phagocytosis fall; naïve T cells decline while memory-phenotype T cells expand proportionally. |
 | Lung | Loss of elastic recoil causes air trapping, raising residual volume (RV) and functional residual capacity (FRC); total lung capacity (TLC) stays unchanged or falls slightly; diffusing capacity for carbon monoxide (DLCO) declines. |
 | Kidney | About 30% of older adults have no decline in glomerular filtration rate (GFR); most lose ~10% per decade after age 40; afferent and efferent arteriolar resistance both rise; proteinuria is always pathologic. |
 | Pancreas | Fat, fibrosis, and lower weight appear after age 70; bicarbonate output falls after age 40; maximal secretin–cholecystokinin (CCK) output rises until age 50 then falls; duct widens slightly; overt exocrine insufficiency is rare without disease. |
-| Skin | Postmenopausal estrogen loss removes nearly one-third of skin collagen in 5 years and ~2.1%/year over the next 15 years; dry, cracked, itchy leg skin (asteatotic eczema) responds to moisturizers and avoiding irritants. |
+| Skin | Estrogen loss may remove about 30% of skin collagen in the first 5 years after menopause (exam explanation citing Medicine Today 2024, not Hazzard); dry, cracked, itchy leg skin (asteatotic eczema) responds to moisturizers and avoiding irritants. |
 
 <p class="section-sources">Sources: Hazzard 8e, pp. 50–51, 56, 68, 302, 513, 586, 666, 848 (Table 56-4), 855, 1116, 1120–1121, 1131, 1237–1238 (Table 81-1), 1267–1269, 1270, 1296, 1300, 1338, 1348 (Table 86-7), 1530, 1533.</p>
 
 ## Book quirks
 
 - Figure 1-4 caption prints "an 8-week period" for early growth hormone injections in Ames dwarf mice, whereas the underlying study treated mice for 6 weeks (ages 2 to 8 weeks) (Hazzard p. 10).
-- Text on p. 8 mistakenly lists "diminished hypothalamic inflammation" among traits shared with controls after early growth hormone injections, whereas p. 16 notes that injections reverse it.
+- Text on p. 8 mistakenly lists "diminished hypothalamic inflammation" among traits shared with controls after early growth hormone injections, whereas p. 16 says long-lived mice have lower hypothalamic inflammation, so GH-injected dwarfs should lose that trait.
 
 ## Key numbers
 
 | Number | What it means | Asked? |
 |---|---|---|
-| 15%–20% | Human lifespan variation explained by genetics (only APOE replicates genome-wide) | — |
+| 15%–20% | Human lifespan variation explained by genetics | — |
 | ~50–60 years | Delay of major late-life diseases by evolved human genome alleles | — |
-| 11.9% | Calorie restriction in human CALERIE trial; improved cardiometabolic risk | — |
 | 5–10 years | Possible follow-up for agents active in already-old adults (disease/marker endpoints; lifespan trials take decades) | — |
-| ~10-fold (age 50) | Projected mean remaining life expectancy gain from rodent-scale aging delay vs eliminating cancer or MI | — |
+| ~10-fold | Larger life-expectancy gain from rodent-scale aging delay than from eliminating cancer or myocardial infarction (model at age 50) | — |
 | ~100-fold | Increased mesenchymal tumor risk in Werner syndrome | — |
-| 60% intake (up to ~40% gain) | Rodent caloric/dietary restriction lifespan extension (MR rats also live ~40% longer without calorie cut); human effect unknown | — |
+| 60% intake, ~40% longer | Rodent caloric restriction lifespan gain; human effect unknown | — |
 | ~90% | Cancers with active telomerase | — |
 
 <p class="section-sources">Sources: <a href="?chapter=1#p3">Hazzard pp. 3–21</a></p>

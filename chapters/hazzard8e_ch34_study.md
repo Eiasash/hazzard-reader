@@ -8,13 +8,13 @@ Study summary of Chapter 34; the book and the full chapter are the reference.
 
 - Why a family history matters and what a clinic screen can tell you — [September 2024 Q30](?chapter=34#ch34-heritability). Family history is relevant even when loss is first noticed late in life.
 - Which Hebrew word loses the most distinctive consonant cues in high-frequency loss — [June 2025 Q26](?chapter=34#exam-p495-mcq-ca570710752bad38efb708ba). High-frequency loss particularly affects consonant discrimination.
-- When poor speech understanding despite well-fitted hearing aids warrants a cochlear implant evaluation — [June 2026 Q39](?chapter=34#ch34-implant-referral). A four-frequency pure-tone average (PTA4) of **60 decibels (dB) or higher** with inadequate aided speech understanding warrants referral to a cochlear implant center.
+- When poor speech understanding despite well-fitted hearing aids warrants a cochlear implant evaluation — [June 2026 Q39](?chapter=34#ch34-implant-referral). In Lin's NEJM review (not Hazzard), a four-frequency pure-tone average (PTA4) of **60 decibels (dB) or higher** with inadequate aided speech understanding warrants referral to a cochlear implant center.
 
 <p class="section-sources">Sources: <a href="?chapter=34#p495">Hazzard p. 495</a></p>
 
 ## Family history and assessment
 
-<span id="ch34-study-genetics" data-exam-ids="mcq-db9b505b636e803c1bb580ce" data-reader-metadata="exam"></span>Family studies show closer hearing thresholds in blood relatives than in spouses, estimating **about 55% heritability**. Genetic susceptibility is stronger in women and for flat loss, though population heritability cannot assign an individual's loss to genes. Age-related hearing loss (ARHL) is polygenic with no single major determining gene.
+<span id="ch34-study-genetics" data-exam-ids="mcq-db9b505b636e803c1bb580ce" data-reader-metadata="exam"></span>Family studies show closer hearing thresholds in blood relatives than in spouses, estimating **about 55% heritability**. Family history appeared more predictive in women and for flat loss, though population heritability cannot assign an individual's loss to genes. Age-related hearing loss (ARHL) is highly polygenic, probably with no single major determining gene.
 
 Deficits begin subtly in the late 30s to early 40s in men, and women match men in later decades. Inherited vulnerability interacts with diabetes, vascular disease, noise, and ototoxic drugs. Aminoglycosides such as streptomycin, gentamicin, and kanamycin destroy hair cells from base to apex, mimicking sensorineural presbycusis.
 
@@ -22,9 +22,9 @@ Ask whether speech becomes unintelligible in groups and whether the patient avoi
 
 Bedside screening uses a whispered-voice test or audioscope, and otoscopy checks for obstructing cerumen. Pure-tone audiometry measures thresholds across frequencies up to **8000 hertz (Hz)** to separate sensorineural from conductive loss. A clinic screen alone cannot define the degree or type of impairment.
 
-> Current practice (not the book): Sudden sensorineural hearing loss warrants urgent otolaryngology (ENT) evaluation within 3 days for early glucocorticoids; also refer for ear drainage, abnormal otoscopy, unremitting tinnitus, vertigo, or fluctuating or asymmetric loss.
+> Current practice (not the book): Sudden sensorineural hearing loss warrants urgent otolaryngology (ENT) evaluation, ideally within 3 days, because early glucocorticoids may improve recovery; also refer for ear drainage, abnormal otoscopy, unremitting tinnitus, vertigo, or fluctuating or asymmetric loss — Lin, N Engl J Med, 2024.
 
-<p class="section-sources">Sources: <a href="?chapter=34#p489">Hazzard Ch. 34 pp. 489–491, 493</a>; <a href="?chapter=45#p673">Ch. 45 p. 673</a></p>
+<p class="section-sources">Sources: <a href="?chapter=34#p489">Hazzard Ch. 34 pp. 489–491, 493, 495</a>; <a href="?chapter=45#p673">Ch. 45 p. 673</a></p>
 
 ## Recognizing speech in noise
 
@@ -38,7 +38,7 @@ Audiograms plot frequency from 250 to 8000 Hz horizontally and decibel intensity
 
 Figure 34-5 contrasts three classic audiogram patterns. Panel A shows bilateral sloping high-frequency loss, and panel B shows a flat loss. Panel C shows a unilateral notch from noise exposure.
 
-Two listeners with identical pure-tone thresholds can differ sharply in noisy rooms. The QuickSIN test measures the signal-to-noise advantage needed over background speech. Speaking more slowly in a quieter room immediately improves understanding.
+Two listeners with identical pure-tone thresholds can differ sharply in noisy rooms. The Quick Speech-in-Noise (QuickSIN) test measures the signal-to-noise advantage needed over background speech. Speaking more slowly in a quieter room may improve understanding.
 
 <p class="section-sources">Sources: <a href="?chapter=34#p494">Hazzard pp. 494–497, Table 34-2, Fig. 34-5</a></p>
 
@@ -46,21 +46,19 @@ Two listeners with identical pure-tone thresholds can differ sharply in noisy ro
 
 <span id="ch34-study-implant" data-practice-ids="mcq-4c92ab23f4ca6e471480cf69" data-reader-metadata="exam"></span>Individually fitted digital hearing aids are the main rehabilitation option, yet uptake remains low. About half of eligible older adults never try an aid, and only **10%–30%** continue wearing one. Compliance stays near 15% even where aids are free, showing that cost is not the only barrier.
 
-A digital hearing aid delivers frequency-specific amplification to surviving sensory cells. Figure 34-6 shows improved thresholds up to about 3000 Hz, with limited recovery at the highest frequencies. When aids no longer provide adequate benefit, cochlear implants bypass damaged hair cells to stimulate the auditory nerve directly.
+A digital hearing aid delivers frequency-specific amplification to surviving sensory cells. Figure 34-6 shows improved thresholds up to about 3000 Hz, with no rescue of the highest-frequency thresholds. When aids no longer provide adequate benefit, cochlear implants bypass damaged hair cells to stimulate the auditory nerve directly.
 
-> Current practice (not the book): Refer adults with a four-frequency pure-tone average (PTA4: mean at 500, 1000, 2000, and 4000 Hz) of 60 dB or higher in either ear and inadequate aided speech comprehension for cochlear implant evaluation.
+> Current practice (not the book): Refer adults with a four-frequency pure-tone average (PTA4: mean at 500, 1000, 2000, and 4000 Hz) of generally 60 dB or higher in either ear and inadequate aided speech comprehension for cochlear implant evaluation — Lin, N Engl J Med, 2024.
 
 Hazzard cites cochlear implant benefit when sentence recognition falls **below 60%** in the poorer ear in quiet or noise. That percent-correct score differs from pure-tone decibel thresholds. Post-implant understanding requires practice and depends on neural function and cognition, not chronological age alone.
 
 **Algorithm — presbycusis evaluation and auditory rehabilitation (p. 493)**
 
 ```flow
-Speech-in-noise difficulty and HHIE-S screen (p. 493) -> Perform otoscopy (clear cerumen impaction) plus pure-tone audiometry (250 to 8000 Hz), tympanometry, acoustic reflex, and word recognition, excluding asymmetric retrocochlear loss (p. 493) -> Fit tailored digital hearing aid (improves acuity up to ~3000 Hz) (p. 499) -> Poorer-ear sentence recognition <60% in quiet or noise despite aids (p. 499)?
+Speech-in-noise difficulty and HHIE-S screen (p. 493) -> Perform pure-tone audiometry (250 to 8000 Hz), tympanometry, acoustic reflex, and word recognition (p. 493) -> Fit tailored digital hearing aid (improves acuity up to ~3000 Hz) (p. 499) -> Poorer-ear sentence recognition <60% in quiet or noise despite aids (p. 499)?
 yes: Refer for cochlear implant evaluation to stimulate the auditory nerve electrically (p. 499)
 no: Optimize aid fit and compliance, use QuickSIN, slow speech, and reduce background noise (p. 497)
 ```
-
-> Current practice (not the book): Over-the-counter (OTC) hearing aids suit adults with mild-to-moderate loss (PTA4 ≤60 dB) without clinician fitting; severe, sudden, unilateral, or red-flag loss still requires clinical evaluation and prescription devices.
 
 <p class="section-sources">Sources: <a href="?chapter=34#p499">Hazzard pp. 499–500, Fig. 34-6</a></p>
 
@@ -68,11 +66,11 @@ no: Optimize aid fit and compliance, use QuickSIN, slow speech, and reduce backg
 
 The human cochlea averages **33 millimeters (mm)** across 2.5 turns. It encodes high frequencies at the base and low frequencies at the apex. Outer hair cells sharpen and amplify vibration, while inner hair cells signal auditory nerve fibers. The stria vascularis maintains the ionic gradient that powers transduction.
 
-Basal hair-cell loss produces a sloping audiogram. In contrast, strial failure elevates thresholds across all frequencies. Neural or synaptic loss impairs speech discrimination even when tone detection seems intact. Overlapping pathologies cause **mixed ARHL** in roughly 25% of cases.
+Basal hair-cell loss produces a sloping audiogram. In contrast, strial failure elevates thresholds across all frequencies. Neural or synaptic loss impairs speech discrimination even when tone detection seems intact. Overlapping pathologies may cause **mixed ARHL** in roughly 25% of cases.
 
 Observational studies link hearing loss to faster cognitive decline. One cohort reported a **24% higher risk** of cognitive loss. Retrospective data also associated hearing-aid use with delayed dementia diagnoses and fewer falls. Still, the nature and direction of this relationship remain uncertain.
 
-> Current practice (not the book): The ACHIEVE trial showed no overall 3-year cognitive benefit. Slower decline appeared only in higher-risk participants. Offer hearing care for communication, not dementia prevention.
+> Current practice (not the book): The ACHIEVE trial showed no overall 3-year cognitive benefit. Slower decline appeared only in higher-risk participants, in a prespecified sensitivity analysis. Offer hearing care chiefly for communication; any dementia-prevention benefit remains unproven — Lin, N Engl J Med, 2024.
 
 <p class="section-sources">Sources: <a href="?chapter=34#p492">Hazzard pp. 492–497, 500, Figs. 34-1–34-5</a></p>
 
@@ -80,9 +78,9 @@ Observational studies link hearing loss to faster cognitive decline. One cohort 
 
 Permanent hair-cell loss limits spontaneous recovery. In mice, seemingly transient noise exposure can leave lasting synaptic injury, and strains lose hearing at different ages. Candidate mechanisms include oxidative stress, mitochondrial injury, and microvascular change, though animal models differ from human aging.
 
-Practical prevention focuses on reducing avoidable noise, smoking, and ototoxic exposures. Although estrogen appeared protective and progesterone detrimental in observational cochlear studies, systemic hormone therapy carries serious vascular and cancer risks. Vitamin supplements, antioxidants, and hair-cell regeneration have **no established clinical role** in routine presbycusis care.
+Practical prevention focuses on reducing avoidable noise, smoking, and ototoxic exposures. Although estrogen therapy appeared protective and progesterone replacement detrimental in postmenopausal women, systemic hormone therapy carries serious vascular and cancer risks. Vitamin supplements, antioxidants, and hair-cell regeneration have **no established clinical role** in routine presbycusis care.
 
-<p class="section-sources">Sources: <a href="?chapter=34#p491">Hazzard pp. 491, 497–501</a></p>
+<p class="section-sources">Sources: <a href="?chapter=34#p491">Hazzard pp. 490–491, 497–501</a></p>
 
 ## Age-Related Hearing Loss (Lin, NEJM 2024) — not from Hazzard
 
@@ -96,7 +94,7 @@ Multiple demographic and vascular exposures accelerate cochlear hair-cell injury
 - Noise exposure and smoking
 - Diabetes and hypertension
 
-The 2020 Lancet Commission on Dementia named mid- and late-life hearing loss the largest modifiable dementia risk factor. It accounts for **8% of cases**. Proposed pathways include greater cognitive load, brain atrophy, and social isolation.
+The 2020 Lancet Commission on Dementia named mid- and late-life hearing loss the largest potentially modifiable dementia risk factor. It accounts for **8% of cases**. Proposed pathways include greater cognitive load, brain atrophy, and social isolation.
 
 **Speech perception components and common causes of impairment**
 
@@ -116,7 +114,7 @@ Initial primary-care evaluation targets treatable conductive causes. Common exam
 - Unremitting tinnitus or vertigo
 - Fluctuating, asymmetric, or sudden hearing loss
 
-**Sudden sensorineural hearing loss (SNHL)** has an annual incidence of 1 in 10,000. Most affected patients are aged 40 years or older. It presents as acute, painless, unilateral near-complete loss of hearing and speech comprehension. Urgent otolaryngology evaluation within 3 days is needed because early glucocorticoids may improve recovery.
+**Sudden sensorineural hearing loss (SNHL)** has an annual incidence of 1 in 10,000. Most affected patients are aged 40 years or older. It presents as acute, painless, unilateral near-complete loss of hearing and speech comprehension. Urgent otolaryngology evaluation, ideally within 3 days, is needed because early glucocorticoids may improve recovery.
 
 Bedside whispered-voice and finger-rub tests show widely varying accuracy. Routine asymptomatic screening also lacks sufficient evidence. Formal audiometry evaluates thresholds from 125 to 8000 Hz.
 
@@ -128,7 +126,7 @@ The World Health Organization (WHO) grades hearing by the **four-frequency pure-
 |---|---|---|
 | <20 dB | Normal | No significant difficulty |
 | 20 to <35 dB | Mild | May struggle in background noise |
-| 35 to <50 dB | Moderate | Difficulty in quiet and background noise |
+| 35 to <50 dB | Moderate | May struggle in quiet; difficulty in background noise |
 | 50 to <65 dB | Moderately severe | Hears raised voices; struggles with conversation |
 | 65 to <80 dB | Severe | Does not hear most conversational speech |
 | 80 to <95 dB | Profound | Conversational speech cannot be heard |
@@ -136,25 +134,25 @@ The World Health Organization (WHO) grades hearing by the **four-frequency pure-
 
 **How to read WHO PTA4 hearing loss grades**
 
-- **15-dB ladder (better ear):** **<20 dB** normal, **20–<35** mild (trouble in noise), **35–<50** moderate (trouble in quiet & noise), **50–<65** moderately severe (hears raised voices), **65–<80** severe (misses most speech), **80–<95** profound, **≥95 dB** complete.
+- **15-dB ladder (better ear):** **<20 dB** normal, **20–<35** mild (trouble in noise), **35–<50** moderate (may struggle in quiet; trouble in noise), **50–<65** moderately severe (hears raised voices), **65–<80** severe (misses most speech), **80–<95** profound, **≥95 dB** complete.
 - **How PTA4 is calculated:** averages pure-tone thresholds across four frequencies (**500, 1000, 2000, and 4000 Hz**) in the **better ear**.
 
 ### Management by PTA4 range, hearing technologies, and ACHIEVE trial outcomes
 
-No therapy restores lost cochlear hair cells, and device uptake remains low. Fewer than 20% of eligible adults use hearing aids. Fewer than 5% receive cochlear implants. Barriers include stigma, cost, limited access, and incomplete peripheral sound restoration.
+No therapy restores lost cochlear hair cells, and device uptake remains low. Only a minority of eligible adults use hearing aids. Far fewer receive cochlear implants. Barriers include stigma, cost, limited access, and incomplete peripheral sound restoration.
 
 **Hearing loss interventions by PTA4 severity range**
 
 | PTA4 range | Intervention | Key clinical notes |
 |---|---|---|
 | Any PTA4 | Protection and communication tools | Lower volume, earplugs, face-to-face at arm's length, internet calls, closed captions |
-| Generally ≤60 dB (10–60 dB) | Over-the-counter (OTC) hearing aids | Covers 90%–95% of persons with loss; no clinician fitting required |
+| Generally ≤60 dB (10–60 dB) | Over-the-counter (OTC) hearing aids | For perceived mild-to-moderate loss; no clinician fitting required |
 | 20 to 90 dB | Prescription hearing aids | Higher output and custom programming via audiologist |
 | **≥60 dB** in one or both ears | Cochlear implant evaluation | Refer when well-fitted aids fail; ~2-hour outpatient surgery, 6–12 months acclimatization |
 
 **How to read hearing loss interventions by PTA4**
 
-- **≤60 dB (mild-to-moderate):** over-the-counter (OTC) hearing aids cover 90%–95% of adults with hearing loss without clinician fitting; communication strategies apply at any PTA4.
+- **≤60 dB (mild-to-moderate):** over-the-counter (OTC) hearing aids, sold without clinician fitting; communication strategies apply at any PTA4.
 - **20–90 dB:** prescription audiologist-fitted hearing aids offer higher output and custom programming.
 - **≥60 dB referral threshold:** refer for **cochlear implant evaluation** in either ear once well-fitted hearing aids fail.
 
@@ -170,7 +168,7 @@ Results differed in a prespecified analysis of higher-risk participants. In that
 
 - Presbycusis is heterogeneous peripheral and central auditory dysfunction. It usually begins at high frequencies and enters the speech range.
 - Significant loss affects about **44%** in their sixties, 66% at ages 70–79, and 90% after age 80. Onset begins in the late 30s to early 40s in men.
-- Heritability is about 55%, interacting with noise, ototoxic drugs, smoking, diabetes, and vascular disease. Mixed pathology accounts for roughly 25% of cases.
+- Heritability is about 55%, interacting with noise, ototoxic drugs, smoking, diabetes, and vascular disease. Mixed pathology may account for roughly 25% of cases.
 
 ```chart
 type: bar
@@ -190,7 +188,7 @@ title: Prevalence of significant age-related hearing loss by age (%)
 ### Management
 
 - Digital hearing aids tailored to the audiogram improve hearing and speech discrimination. However, they do not regenerate cochlear hair cells.
-- About half of eligible older adults never try a hearing aid. Only **10%–30%** continue regular use, falling to ~15% even when free.
+- About half of eligible older adults never try a hearing aid. Only **10%–30%** continue regular use, with compliance near 15% whether aids are paid for or free.
 - Cochlear implants bypass damaged sensory cells to stimulate the auditory nerve directly. Hazzard cites benefit when poorer-ear sentence scores fall below 60%.
 
 ### Reading an audiogram alongside the history
@@ -246,7 +244,7 @@ In Figure 34-5, panel A (62-year-old man) slopes bilaterally at high frequencies
 
 Start with the patient's real-world communication problem, such as thinking others mumble or avoiding dinners. Ask about onset, ear asymmetry, noise exposure, and ototoxic drugs. Even an audiogram labeled "normal for age" can leave disabling functional loss that merits rehabilitation.
 
-> Current practice (not the book): Examine the ear canal and tympanic membrane for cerumen impaction before attributing loss to age.
+> Current practice (not the book): Examine the ear canal and tympanic membrane for cerumen impaction before attributing loss to age — Lin, N Engl J Med, 2024.
 
 Match each diagnostic test to the clinical question. Word-recognition and speech-in-noise scores often diverge from pure-tone thresholds without inconsistency.
 - Pure-tone audiometry maps frequency thresholds.
@@ -254,7 +252,7 @@ Match each diagnostic test to the clinical question. Word-recognition and speech
 - Otoacoustic emissions assess outer hair cells.
 - Auditory brainstem responses evaluate neural transmission.
 
-Central auditory processing adds a temporal demand. Rapid speech requires parsing brief sounds and holding context in working memory. Slower speech and less background noise improve immediate comprehension. Use hearing-adapted instructions during cognitive screening when hearing is impaired.
+Central auditory processing adds a temporal demand. Rapid speech requires parsing brief sounds and holding context in working memory. Slower speech and less background noise may improve immediate comprehension. Use hearing-adapted instructions during cognitive screening when hearing is impaired.
 
 ### Risks, models and the limits of prevention evidence
 
@@ -262,11 +260,11 @@ Heritability estimates describe population variance rather than a single patient
 
 Animal models illuminate distinct mechanisms but do not settle human treatment. Gerbils model strial blood-flow decline, whereas mouse strains vary in sensory-loss onset. Mice also show permanent synaptic injury after transient threshold shifts. Oxidative and mitochondrial changes are documented associations, not proof that antioxidants prevent presbycusis.
 
-Prevention evidence remains limited. In a Dutch trial, **3 years of folic acid** slightly helped low-frequency thresholds without halting high-frequency presbycusis. Cochlear estrogen appeared protective and progesterone detrimental, yet systemic hormone therapy carries serious vascular and cancer risks. Reducing noise and ototoxins remains the actionable step.
+Prevention evidence remains limited. In a Dutch trial, **3 years of folic acid** slightly helped low-frequency thresholds without halting high-frequency presbycusis. Estrogen therapy appeared protective and progesterone replacement detrimental in postmenopausal women, yet systemic hormone therapy carries serious vascular and cancer risks. Reducing noise and ototoxins remains the actionable step.
 
 ### Evaluate benefit from amplification, then the need for a different device
 
-Figure 34-6 plots unaided versus aided thresholds in one listener. It shows near-normal recovery through **about 3000 Hz** with little gain at higher frequencies. Amplification targets frequencies that still retain functional sensory cells. Reassess real-world goals like conversation, telephone use, and alarms because nonuse often reflects poor fit.
+Figure 34-6 plots unaided versus aided thresholds in one listener. It shows near-normal recovery through **about 3000 Hz** with no rescue of higher-frequency thresholds. Amplification targets frequencies that still retain functional sensory cells. Reassess real-world goals like conversation, telephone use, and alarms because many users stop after short use.
 
 When well-fitted aids leave speech unintelligible, consider cochlear implantation. An implant converts sound into electrical pulses delivered to the auditory nerve. Outcomes depend on neural survival, cognition, and rehabilitation training. Poorer-ear sentence percentage and decibel PTA4 are distinct metrics; inadequate aided speech warrants implant evaluation.
 
@@ -304,17 +302,16 @@ Improved hearing supports immediate communication, safety, and participation reg
 
 | Number | What it means | Asked? |
 |---|---|---|
-| 70 dB PTA4 (better ear) | Severe loss; refer for cochlear implant if aids fail | 2026 |
-| 500, 1000, 2000, 4000 Hz | Four frequencies averaged in PTA4 speech-range score | 2026 |
-| 65–<80 dB PTA4 | WHO severe hearing loss; most quiet speech missed | 2026 |
+| Four-frequency pure-tone average (PTA4) ≥60 decibels (dB); sentence score <60% | Cochlear implant evaluation once well-fitted aids fail: Lin uses PTA4, Hazzard the poorer-ear sentence score (a 70-dB PTA4 qualifies) | 2026 |
+| 500, 1000, 2000, 4000 hertz (Hz) | Four frequencies averaged in PTA4 speech-range score | 2026 |
+| 65–<80 dB PTA4 | World Health Organization (WHO) severe hearing loss; does not hear most conversational speech | 2026 |
 | 3000–8000 Hz | Voiceless consonants (/f, k, s, t, th/), lost first | 2025 |
 | 1000–2000 Hz | Core speech frequencies (/sh/); quiet conversation relies here | 2025 |
 | ~55% (>50%) | Heritability of age-related hearing loss in older adults | 2024 |
-| Within 3 days | Refer sudden sensorineural loss to ENT for glucocorticoids | — |
+| Ideally within 3 days | Refer sudden sensorineural loss to otolaryngology for early glucocorticoids (Lin) | — |
 | 0–25; 25–30; ≥70 dB | Hazzard audiogram (250–8000 Hz): normal; mild; speech inaudible | — |
 | <20; 20–<35; 35–<50; 50–<65 dB | WHO PTA4: normal; mild; moderate; moderately severe | — |
 | ≥80 dB PTA4 | WHO profound or complete hearing loss (better ear) | — |
-| PTA4 ≥60 dB; <60% sentence | Cochlear implant candidacy (or poorer-ear sentence score) | — |
 | 500–750 Hz | Vowel frequencies, preserved longer than high-frequency consonants | — |
 | 85 dB (8 h); 100 dB (≤15 min); 140 dB (<1 s) | Safe noise limits (85, 100 dB); hearing deficit at 140 dB (conversation 50–60 dB) | — |
 | ~44% (60s); 66% (70s); 90% (>80 yr) | Significant hearing loss prevalence by age; ~25% may have mixed pathology | — |
