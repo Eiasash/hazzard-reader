@@ -1809,7 +1809,7 @@
       3
     ],
     "t": "2020-Subspec",
-    "explanation": "**Pressure can injure deeper tissue before there is visible loss of skin. The color and its persistence after pressure relief point to injury beneath the surface.**\n\n**A. STAGE 2.** Superficial skin loss or a blister would be expected.\n**B. STAGE 3.** This requires full-thickness skin loss with exposed fat.\n**C. UNSTAGABLE.** Slough or eschar must obscure the depth of an open injury.\n**D. SUSPECTED DEEP TISSUE INJURY.** The brown-purple area remains visible after unloading and the skin over it is intact, consistent with deep tissue injury.\n\nTrap: An unseen wound base may suggest unstageable injury, but intact skin differs from an open wound obscured by slough.\n\nReference · Hazzard 8e, ch. 46, AccessMedicine p. 15.",
+    "explanation": "**Purple or maroon intact skin over an area exposed to intense pressure about 48 hours earlier is a deep tissue pressure injury.** The muscle beneath is damaged first, while the skin stays alive for a time.\n\n**A. STAGE 2.** Stage 2 is an open wound exposing the dermis, whereas his skin over the discolored area is intact.\n**B. STAGE 3.** Stage 3 is full-thickness skin loss exposing fat, which requires an open wound that he does not have.\n**C. UNSTAGABLE.** Unstageable describes an open full-thickness wound whose base is hidden by slough or eschar, rather than intact skin.\n**D. SUSPECTED DEEP TISSUE INJURY.** Intact brown-purple skin that does not blanch after surgery fits deep tissue injury, because muscle is destroyed before the skin.\n\nTrap: An unstagable label is tempting because the depth cannot be seen, but it requires an open wound covered by slough or eschar, whereas this skin is intact.\n\nReference · Hazzard 8e, ch. 46, pp. 686–687.",
     "ref": "Hazzard 7e · p. 788 · Table 52-1",
     "images": [
       "data/mcq/images/42a4cbc8e274fcbfab5b.png"
@@ -1834,34 +1834,34 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". STAGE 2.** Superficial skin loss or a blister would be expected."
+          "body": ". STAGE 2.** Stage 2 is an open wound exposing the dermis, whereas his skin over the discolored area is intact."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". STAGE 3.** This requires full-thickness skin loss with exposed fat."
+          "body": ". STAGE 3.** Stage 3 is full-thickness skin loss exposing fat, which requires an open wound that he does not have."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". UNSTAGABLE.** Slough or eschar must obscure the depth of an open injury."
+          "body": ". UNSTAGABLE.** Unstageable describes an open full-thickness wound whose base is hidden by slough or eschar, rather than intact skin."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". SUSPECTED DEEP TISSUE INJURY.** The brown-purple area remains visible after unloading and the skin over it is intact, consistent with deep tissue injury."
+          "body": ". SUSPECTED DEEP TISSUE INJURY.** Intact brown-purple skin that does not blanch after surgery fits deep tissue injury, because muscle is destroyed before the skin."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Pressure can injure deeper tissue before there is visible loss of skin. The color and its persistence after pressure relief point to injury beneath the surface.**\n"
+        "text": "**Purple or maroon intact skin over an area exposed to intense pressure about 48 hours earlier is a deep tissue pressure injury.** The muscle beneath is damaged first, while the skin stays alive for a time.\n"
       },
       {
         "options": [
@@ -1884,7 +1884,7 @@
         ]
       },
       {
-        "text": "\nTrap: An unseen wound base may suggest unstageable injury, but intact skin differs from an open wound obscured by slough.\n\nReference · Hazzard 8e, ch. 46, AccessMedicine p. 15."
+        "text": "\nTrap: An unstagable label is tempting because the depth cannot be seen, but it requires an open wound covered by slough or eschar, whereas this skin is intact.\n\nReference · Hazzard 8e, ch. 46, pp. 686–687."
       }
     ]
   },
@@ -6123,7 +6123,7 @@
       1
     ],
     "t": "2020-Subspec",
-    "explanation": "**An energy-rich, protein-rich oral diet supports pressure injury healing when oral intake is feasible.**\n\n**A. תוספת טיפול בויטמינים A,E,D ו-K.** Vitamin supplementation alone does not supply energy and protein for repair.\n**B. כלכלה פומית עשירת אנרגיה וחלבון.** Oral intake is preferred when feasible. Daily intakes of 30–35 kcal/kg and 1.3–1.5 g protein/kg have improved healing.\n**C. תוספת אבץ וויטמינים מקבוצה B.** Micronutrients can be components of enriched supplements but alone do not replace adequate food intake.\n**D. כלכלה אנטרלית בזונדה.** Tube feeding has not consistently improved healing and can cause complications.\n\nTrap: Tube feeding seems to guarantee nutritional delivery, but the route itself has not consistently improved wound healing.\n\nReference · Hazzard 8e, ch. 46, AccessMedicine p. 19.",
+    "explanation": "**Providing 30 to 35 kcal/kg of energy and 1.3 to 1.5 g/kg of protein daily, preferably by mouth, significantly improves pressure injury healing.**\n\n**A. תוספת טיפול בויטמינים A,E,D ו-K.** No evidence supports extra vitamins for healing when there is no specific deficiency, and they supply no energy or protein.\n**B. כלכלה פומית עשירת אנרגיה וחלבון.** An oral diet rich in energy and protein is the preferred route and the intervention shown to improve healing.\n**C. תוספת אבץ וויטמינים מקבוצה B.** Zinc helps as part of high-energy, high-protein supplements, but micronutrients alone do not replace energy and protein.\n**D. כלכלה אנטרלית בזונדה.** Tube feeding has not consistently improved healing and carries complications such as aspiration pneumonia and death.\n\nTrap: Tube feeding seems to guarantee delivery, but it has not consistently improved healing, whereas oral energy and protein have.\n\nReference · Hazzard 8e, ch. 46, p. 692.",
     "ref": "Hazzard 7e · p. 796",
     "images": [],
     "topic": 10,
@@ -6146,34 +6146,34 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". תוספת טיפול בויטמינים A,E,D ו-K.** Vitamin supplementation alone does not supply energy and protein for repair."
+          "body": ". תוספת טיפול בויטמינים A,E,D ו-K.** No evidence supports extra vitamins for healing when there is no specific deficiency, and they supply no energy or protein."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". כלכלה פומית עשירת אנרגיה וחלבון.** Oral intake is preferred when feasible. Daily intakes of 30–35 kcal/kg and 1.3–1.5 g protein/kg have improved healing."
+          "body": ". כלכלה פומית עשירת אנרגיה וחלבון.** An oral diet rich in energy and protein is the preferred route and the intervention shown to improve healing."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". תוספת אבץ וויטמינים מקבוצה B.** Micronutrients can be components of enriched supplements but alone do not replace adequate food intake."
+          "body": ". תוספת אבץ וויטמינים מקבוצה B.** Zinc helps as part of high-energy, high-protein supplements, but micronutrients alone do not replace energy and protein."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". כלכלה אנטרלית בזונדה.** Tube feeding has not consistently improved healing and can cause complications."
+          "body": ". כלכלה אנטרלית בזונדה.** Tube feeding has not consistently improved healing and carries complications such as aspiration pneumonia and death."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**An energy-rich, protein-rich oral diet supports pressure injury healing when oral intake is feasible.**\n"
+        "text": "**Providing 30 to 35 kcal/kg of energy and 1.3 to 1.5 g/kg of protein daily, preferably by mouth, significantly improves pressure injury healing.**\n"
       },
       {
         "options": [
@@ -6196,7 +6196,7 @@
         ]
       },
       {
-        "text": "\nTrap: Tube feeding seems to guarantee nutritional delivery, but the route itself has not consistently improved wound healing.\n\nReference · Hazzard 8e, ch. 46, AccessMedicine p. 19."
+        "text": "\nTrap: Tube feeding seems to guarantee delivery, but it has not consistently improved healing, whereas oral energy and protein have.\n\nReference · Hazzard 8e, ch. 46, p. 692."
       }
     ],
     "sourceOptionOrder": true
@@ -13833,7 +13833,7 @@
       1
     ],
     "t": "2021-Dec-Subspec",
-    "explanation": "**Cellulitis with leukocytosis around a deep pressure injury can warrant broad systemic treatment even without fever.**\n\n**A. טיפול מקומי בפצע בלבד. אין צורך בטיפול אנטיביוטי.** Inflammation extending beyond the wound requires systemic assessment and treatment.\n**B. אנטיביוטיקה רחבת טווח.** A deep, clinically infected injury may contain several organisms. Cover likely pathogens while obtaining representative cultures.\n**C. טיפול אנטיביוטי סיסטמי מותאם לרגישות החיידקים שצמחו.** A surface swab can identify colonizers while missing deeper pathogens.\n**D. הטיפול ב VAC (לחץ שלילי) הוא טיפול הבחירה בפצע מזוהם.** It can aid wound management after debridement but cannot treat spreading infection alone.\n\nTrap: A swab with two named organisms makes targeted therapy appealing before the deeper pathogens are known.\n\nReference · Hazzard 8e, ch. 46, AccessMedicine pp. 26–27, 29–30.",
+    "explanation": "**Spreading cellulitis around a deep pressure injury with leukocytosis needs systemic antibiotics, and broad coverage of gram-positive cocci, gram-negative rods and anaerobes is used pending reliable cultures.**\n\n**A. טיפול מקומי בפצע בלבד. אין צורך בטיפול אנטיביוטי.** Cellulitis spreading beyond the wound with a white count of 13,000 is an indication for systemic antibiotics, not local care alone.\n**B. אנטיביוטיקה רחבת טווח.** Deep pressure injuries are usually polymicrobial, so broad coverage is started while a tissue specimen is obtained.\n**C. טיפול אנטיביוטי סיסטמי מותאם לרגישות החיידקים שצמחו.** A surface swab shows surface contamination rather than the organisms in the tissue, so it should not guide treatment alone.\n**D. הטיפול ב VAC (לחץ שלילי) הוא טיפול הבחירה בפצע מזוהם.** Negative pressure therapy is an adjunct that reduces wound volume after debridement, and it does not treat spreading infection.\n\nTrap: Targeting the two swab organisms is tempting, but a surface swab shows contamination rather than the tissue pathogens, so broad coverage comes first.\n\nReference · Hazzard 8e, ch. 46, pp. 695, 697.",
     "ref": "Hazzard 7e · p. 793-794",
     "images": [],
     "topic": 10,
@@ -13857,34 +13857,34 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". טיפול מקומי בפצע בלבד. אין צורך בטיפול אנטיביוטי.** Inflammation extending beyond the wound requires systemic assessment and treatment."
+          "body": ". טיפול מקומי בפצע בלבד. אין צורך בטיפול אנטיביוטי.** Cellulitis spreading beyond the wound with a white count of 13,000 is an indication for systemic antibiotics, not local care alone."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". אנטיביוטיקה רחבת טווח.** A deep, clinically infected injury may contain several organisms. Cover likely pathogens while obtaining representative cultures."
+          "body": ". אנטיביוטיקה רחבת טווח.** Deep pressure injuries are usually polymicrobial, so broad coverage is started while a tissue specimen is obtained."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". טיפול אנטיביוטי סיסטמי מותאם לרגישות החיידקים שצמחו.** A surface swab can identify colonizers while missing deeper pathogens."
+          "body": ". טיפול אנטיביוטי סיסטמי מותאם לרגישות החיידקים שצמחו.** A surface swab shows surface contamination rather than the organisms in the tissue, so it should not guide treatment alone."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". הטיפול ב VAC (לחץ שלילי) הוא טיפול הבחירה בפצע מזוהם.** It can aid wound management after debridement but cannot treat spreading infection alone."
+          "body": ". הטיפול ב VAC (לחץ שלילי) הוא טיפול הבחירה בפצע מזוהם.** Negative pressure therapy is an adjunct that reduces wound volume after debridement, and it does not treat spreading infection."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Cellulitis with leukocytosis around a deep pressure injury can warrant broad systemic treatment even without fever.**\n"
+        "text": "**Spreading cellulitis around a deep pressure injury with leukocytosis needs systemic antibiotics, and broad coverage of gram-positive cocci, gram-negative rods and anaerobes is used pending reliable cultures.**\n"
       },
       {
         "options": [
@@ -13907,7 +13907,7 @@
         ]
       },
       {
-        "text": "\nTrap: A swab with two named organisms makes targeted therapy appealing before the deeper pathogens are known.\n\nReference · Hazzard 8e, ch. 46, AccessMedicine pp. 26–27, 29–30."
+        "text": "\nTrap: Targeting the two swab organisms is tempting, but a surface swab shows contamination rather than the tissue pathogens, so broad coverage comes first.\n\nReference · Hazzard 8e, ch. 46, pp. 695, 697."
       }
     ]
   },
@@ -104875,12 +104875,12 @@
     "sourceType": "Hazzard practice",
     "topics": [],
     "sourceChecked": {
-      "release": "v726",
+      "release": "v727",
       "route": "fix78-harden",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 47",
       "locator": "ch. 47, pp. 705, 707",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-13T17:40:42+00:00"
+      "changedAt": "2026-12-13T17:46:34+00:00"
     },
     "optionRationales": [
       [
@@ -105152,12 +105152,12 @@
     "chapterTitle": "Incontinence",
     "sourceType": "Hazzard practice",
     "sourceChecked": {
-      "release": "v726",
+      "release": "v727",
       "route": "fix78-harden",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 47",
       "locator": "ch. 47, Table 47-11",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-13T17:40:42+00:00"
+      "changedAt": "2026-12-13T17:46:34+00:00"
     },
     "optionRationales": [
       [
@@ -105800,12 +105800,12 @@
       50
     ],
     "sourceChecked": {
-      "release": "v726",
+      "release": "v727",
       "route": "fix78-harden",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 47",
       "locator": "ch. 47, pp. 702–703, 709, Table 47-3",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-13T17:40:42+00:00"
+      "changedAt": "2026-12-13T17:46:34+00:00"
     },
     "optionRationales": [
       [
@@ -114317,12 +114317,12 @@
     "chapterTitle": "Incontinence",
     "sourceType": "Hazzard practice",
     "sourceChecked": {
-      "release": "v726",
+      "release": "v727",
       "route": "fix78-harden",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 47",
       "locator": "ch. 47, Table 47-10",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-13T17:40:42+00:00"
+      "changedAt": "2026-12-13T17:46:34+00:00"
     },
     "optionRationales": [
       [
@@ -114504,12 +114504,12 @@
     "chapterTitle": "Incontinence",
     "sourceType": "Hazzard practice",
     "sourceChecked": {
-      "release": "v726",
+      "release": "v727",
       "route": "fix78-harden",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 47",
       "locator": "ch. 47",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-13T17:40:42+00:00"
+      "changedAt": "2026-12-13T17:46:34+00:00"
     },
     "optionRationales": [
       [
@@ -114596,12 +114596,12 @@
     "chapterTitle": "Incontinence",
     "sourceType": "Hazzard practice",
     "sourceChecked": {
-      "release": "v726",
+      "release": "v727",
       "route": "fix78-harden",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 47",
       "locator": "ch. 47, pp. 713–714, Table 47-12",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-13T17:40:42+00:00"
+      "changedAt": "2026-12-13T17:46:34+00:00"
     },
     "optionRationales": [
       [
@@ -114781,12 +114781,12 @@
     "chapterTitle": "Incontinence",
     "sourceType": "Hazzard practice",
     "sourceChecked": {
-      "release": "v726",
+      "release": "v727",
       "route": "fix78-harden",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 47",
       "locator": "ch. 47, Table 47-13",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-13T17:40:42+00:00"
+      "changedAt": "2026-12-13T17:46:34+00:00"
     },
     "optionRationales": [
       [
@@ -114965,12 +114965,12 @@
     "chapterTitle": "Incontinence",
     "sourceType": "Hazzard practice",
     "sourceChecked": {
-      "release": "v726",
+      "release": "v727",
       "route": "fix78-harden",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 47",
       "locator": "ch. 47, pp. 712, 714, Table 47-12",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-13T17:40:42+00:00"
+      "changedAt": "2026-12-13T17:46:34+00:00"
     },
     "optionRationales": [
       [
@@ -122273,12 +122273,12 @@
       48
     ],
     "sourceChecked": {
-      "release": "v726",
+      "release": "v727",
       "route": "fix78-harden",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 47",
       "locator": "ch. 47, Table 47-4",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-13T17:40:42+00:00"
+      "changedAt": "2026-12-13T17:46:34+00:00"
     },
     "optionRationales": [
       [
@@ -124117,12 +124117,12 @@
     "chapterTitle": "Incontinence",
     "sourceType": "Hazzard practice",
     "sourceChecked": {
-      "release": "v726",
+      "release": "v727",
       "route": "fix78-harden",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 47",
       "locator": "ch. 47, Table 47-10",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-13T17:40:42+00:00"
+      "changedAt": "2026-12-13T17:46:34+00:00"
     },
     "optionRationales": [
       [
@@ -128000,12 +128000,12 @@
     "chapterTitle": "Incontinence",
     "sourceType": "Hazzard practice",
     "sourceChecked": {
-      "release": "v726",
+      "release": "v727",
       "route": "fix78-harden",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 47",
       "locator": "ch. 47, Table 47-10",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-13T17:40:42+00:00"
+      "changedAt": "2026-12-13T17:46:34+00:00"
     },
     "optionRationales": [
       [
@@ -177731,7 +177731,7 @@
       3
     ],
     "t": "2020-Subspec",
-    "explanation": "**A deteriorating deep pressure injury with fever warrants empirical coverage for several groups of bacteria.**\n\n**A. מתן טיפול אנטיביוטי בהתאם לבדיקת מטוש (SWAB) ממוגלה שיוצאת מהפצע.** Surface drainage may reflect colonization. Obtain a representative specimen.\n**B. מתן טיפול אנטיביוטי ראשוני המכסה זיהום ב- PSEUDOMONAS AUROGINOSA.** One organism alone would not account for the range of potential pathogens.\n**C. מתן טיפול אנטיביוטי ב- CEFAMEZIN היעיל בטיפול בחיידקי עור כמו STREPTOCOCUS ו- STAPHILOCOCUS.** Skin flora coverage alone misses important gram-negative and anaerobic causes.\n**D. מתן טיפול אנטיביוטי אמפירי רחב טווח.** Suspected systemic infection warrants coverage of gram-positive cocci, gram-negative rods and anaerobes pending cultures.\n\nTrap: Visible pus makes a drainage swab seem definitive, although the organisms at the surface may differ from those in tissue.\n\nReference · Hazzard 8e, ch. 46, AccessMedicine pp. 26–27, 30.",
+    "explanation": "**Fever with increasing drainage and redness from a stage 4 pressure injury suggests systemic infection, which is treated with empirical broad coverage of gram-positive cocci, gram-negative rods and anaerobes.**\n\n**A. מתן טיפול אנטיביוטי בהתאם לבדיקת מטוש (SWAB) ממוגלה שיוצאת מהפצע.** A swab of drainage shows surface contamination rather than tissue organisms, so it should not decide the antibiotics.\n**B. מתן טיפול אנטיביוטי ראשוני המכסה זיהום ב- PSEUDOMONAS AUROGINOSA.** Covering one gram-negative organism misses the gram-positive cocci and anaerobes that also cause these infections.\n**C. מתן טיפול אנטיביוטי ב- CEFAMEZIN היעיל בטיפול בחיידקי עור כמו STREPTOCOCUS ו- STAPHILOCOCUS.** Cefazolin covers streptococci and staphylococci but misses the gram-negative rods and anaerobes needed in suspected bacteremia.\n**D. מתן טיפול אנטיביוטי אמפירי רחב טווח.** Because sepsis from pressure injuries carries high mortality, broad coverage is given pending culture results.\n\nTrap: A swab of the visible pus is tempting as a quick guide, but drainage cultures show surface contamination, whereas fever calls for broad empirical cover.\n\nReference · Hazzard 8e, ch. 46, pp. 695, 697.",
     "ref": "Hazzard 7e · p. 793",
     "images": [],
     "topic": 10,
@@ -177754,34 +177754,34 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". מתן טיפול אנטיביוטי בהתאם לבדיקת מטוש (SWAB) ממוגלה שיוצאת מהפצע.** Surface drainage may reflect colonization. Obtain a representative specimen."
+          "body": ". מתן טיפול אנטיביוטי בהתאם לבדיקת מטוש (SWAB) ממוגלה שיוצאת מהפצע.** A swab of drainage shows surface contamination rather than tissue organisms, so it should not decide the antibiotics."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". מתן טיפול אנטיביוטי ראשוני המכסה זיהום ב- PSEUDOMONAS AUROGINOSA.** One organism alone would not account for the range of potential pathogens."
+          "body": ". מתן טיפול אנטיביוטי ראשוני המכסה זיהום ב- PSEUDOMONAS AUROGINOSA.** Covering one gram-negative organism misses the gram-positive cocci and anaerobes that also cause these infections."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". מתן טיפול אנטיביוטי ב- CEFAMEZIN היעיל בטיפול בחיידקי עור כמו STREPTOCOCUS ו- STAPHILOCOCUS.** Skin flora coverage alone misses important gram-negative and anaerobic causes."
+          "body": ". מתן טיפול אנטיביוטי ב- CEFAMEZIN היעיל בטיפול בחיידקי עור כמו STREPTOCOCUS ו- STAPHILOCOCUS.** Cefazolin covers streptococci and staphylococci but misses the gram-negative rods and anaerobes needed in suspected bacteremia."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". מתן טיפול אנטיביוטי אמפירי רחב טווח.** Suspected systemic infection warrants coverage of gram-positive cocci, gram-negative rods and anaerobes pending cultures."
+          "body": ". מתן טיפול אנטיביוטי אמפירי רחב טווח.** Because sepsis from pressure injuries carries high mortality, broad coverage is given pending culture results."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**A deteriorating deep pressure injury with fever warrants empirical coverage for several groups of bacteria.**\n"
+        "text": "**Fever with increasing drainage and redness from a stage 4 pressure injury suggests systemic infection, which is treated with empirical broad coverage of gram-positive cocci, gram-negative rods and anaerobes.**\n"
       },
       {
         "options": [
@@ -177804,7 +177804,7 @@
         ]
       },
       {
-        "text": "\nTrap: Visible pus makes a drainage swab seem definitive, although the organisms at the surface may differ from those in tissue.\n\nReference · Hazzard 8e, ch. 46, AccessMedicine pp. 26–27, 30."
+        "text": "\nTrap: A swab of the visible pus is tempting as a quick guide, but drainage cultures show surface contamination, whereas fever calls for broad empirical cover.\n\nReference · Hazzard 8e, ch. 46, pp. 695, 697."
       }
     ]
   },
@@ -179795,7 +179795,7 @@
       1
     ],
     "t": "2021-Dec-Subspec",
-    "explanation": "**A clean healing pressure injury can be irrigated gently with normal saline.**\n\n**A. מי חמצן 3%.** Peroxide can damage fibroblasts and should be avoided in open wounds.\n**B. תמיסת NaCl 0.9%.** Normal saline is a physiologic option for gentle cleansing of an already clean wound.\n**C. מים מינרלים סטריליים.** Sterility alone gives no advantage over a physiologic irrigant here.\n**D. Polydin 10%.** Antiseptic treatment can harm healing tissue and is unnecessary for routine cleansing of a clean wound.\n\nTrap: Peroxide produces visible bubbling, but that does not demonstrate a benefit to healing tissue.\n\nReference · Hazzard 8e, ch. 46, AccessMedicine pp. 20–21, 30–31.",
+    "explanation": "**A clean, healing pressure injury is cleansed with gentle force and a physiologic solution such as normal saline.** Hydrogen peroxide is not used on open wounds.\n\n**A. מי חמצן 3%.** Hydrogen peroxide should not be used on open wounds because it is toxic to fibroblasts and impairs healing.\n**B. תמיסת NaCl 0.9%.** For clean wounds, less force and physiologic solutions such as normal saline are used, which spares healing tissue.\n**C. מים מינרלים סטריליים.** Water has no antiseptic properties and is not physiologic, so sterility alone adds nothing over saline.\n**D. Polydin 10%.** Povidone-iodine should not be used on clean and healing wounds because it is toxic to fibroblasts.\n\nTrap: Hydrogen peroxide is tempting because it bubbles and looks active, but it is toxic to fibroblasts, whereas saline suits a clean wound.\n\nReference · Hazzard 8e, ch. 46, pp. 692–693, 697.",
     "ref": "Hazzard 7e · p. 792",
     "images": [
       "data/mcq/images/cb304736ad8827905bd5.png"
@@ -179821,34 +179821,34 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". מי חמצן 3%.** Peroxide can damage fibroblasts and should be avoided in open wounds."
+          "body": ". מי חמצן 3%.** Hydrogen peroxide should not be used on open wounds because it is toxic to fibroblasts and impairs healing."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". תמיסת NaCl 0.9%.** Normal saline is a physiologic option for gentle cleansing of an already clean wound."
+          "body": ". תמיסת NaCl 0.9%.** For clean wounds, less force and physiologic solutions such as normal saline are used, which spares healing tissue."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". מים מינרלים סטריליים.** Sterility alone gives no advantage over a physiologic irrigant here."
+          "body": ". מים מינרלים סטריליים.** Water has no antiseptic properties and is not physiologic, so sterility alone adds nothing over saline."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Polydin 10%.** Antiseptic treatment can harm healing tissue and is unnecessary for routine cleansing of a clean wound."
+          "body": ". Polydin 10%.** Povidone-iodine should not be used on clean and healing wounds because it is toxic to fibroblasts."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**A clean healing pressure injury can be irrigated gently with normal saline.**\n"
+        "text": "**A clean, healing pressure injury is cleansed with gentle force and a physiologic solution such as normal saline.** Hydrogen peroxide is not used on open wounds.\n"
       },
       {
         "options": [
@@ -179871,7 +179871,7 @@
         ]
       },
       {
-        "text": "\nTrap: Peroxide produces visible bubbling, but that does not demonstrate a benefit to healing tissue.\n\nReference · Hazzard 8e, ch. 46, AccessMedicine pp. 20–21, 30–31."
+        "text": "\nTrap: Hydrogen peroxide is tempting because it bubbles and looks active, but it is toxic to fibroblasts, whereas saline suits a clean wound.\n\nReference · Hazzard 8e, ch. 46, pp. 692–693, 697."
       }
     ]
   },
@@ -193261,7 +193261,7 @@
       3
     ],
     "t": "2022-Jun-Subspec",
-    "explanation": "**Complex nursing care combines lasting dependence with additional skilled medical or nursing needs. A deep pressure wound is the concern in the dependent patient with paraplegia.**\n\n**א. בן 88, מרותק למיטה, ניזון דרך גסטרוסטום, נושא קתטר בדרכי השתן.** These devices alone do not establish an additional qualifying need for intensive monitoring or treatment.\n**ב. בן 93, היה עצמאי בביתו, כעת מרותק למיטה לאחר ניתוח LAPAROTOMY.** The loss of mobility may be temporary. Assess postoperative recovery and rehabilitation potential before assigning permanent status.\n**ג. בן 72, מונשם דרך טרכיאוסטום.** Mechanical ventilation requires assessment for a dedicated respiratory setting. Routine tracheostomy care alone is a different situation.\n**ד. בן 78, פאראפלג, סובל מפצע לחץ UNSTAGABLE בסאקרום.** This wound needs skilled assessment. The explicit qualifying pressure injuries are stages 3 and 4, so the hidden depth still needs clarification.\n\nTrap: The gastrostomy and catheter make dependence very visible. The decision turns on the extra clinical care required beyond ordinary nursing.\n\nKey note: The credited wound is unstageable. The admission criteria explicitly name stages 3 and 4, so this description alone does not confirm eligibility.\n\nReference · Israel Ministry of Health, Medical Administration Circular 4/2010, PDF pp. 2–3, §§4–5 and procedure 0.2.1, PDF pp. 3–4 and Hazzard 8e, ch. 46, AccessMedicine p. 15.",
+    "explanation": "**אשפוז בסיעוד מורכב מחייב מטופל סיעודי באופן קבוע, ובנוסף מצב רפואי מהרשימה בחוזר, כגון פצע לחץ בדרגה 3 עד 4.** פצע שאינו ניתן לדירוג הוא ככל הנראה פצע בעובי מלא, כלומר דרגה 3 או 4.\n\n**א. בן 88, מרותק למיטה, ניזון דרך גסטרוסטום, נושא קתטר בדרכי השתן.** מטופל סיעודי שכל צרכיו הם הזנה בגסטרוסטום וקתטר הוא סיעודי לא מורכב, ולכן אינו מתאים לסיעוד מורכב.\n**ב. בן 93, היה עצמאי בביתו, כעת מרותק למיטה לאחר ניתוח LAPAROTOMY.** הוא היה עצמאי עד הניתוח, ולכן אינו סיעודי באופן קבוע, ומטופל עם פוטנציאל שיקום אינו מתאים לסיעוד מורכב.\n**ג. בן 72, מונשם דרך טרכיאוסטום.** מטופל הזקוק להנשמה ממושכת דרך מכשיר אינו מתאים לסיעוד מורכב, בניגוד לטיפול בטרכאוסטומיה ללא הנשמה.\n**ד. בן 78, פאראפלג, סובל מפצע לחץ UNSTAGABLE בסאקרום.** השיתוק הופך אותו לסיעודי באופן קבוע, ופצע שאינו ניתן לדירוג הוא בעובי מלא, ולכן עומד בתנאי פצע הלחץ.\n\nמלכודת: גסטרוסטום מפתה כסימן לתלות קשה, אך זהו טיפול סיעודי רגיל, כי נדרש בנוסף מצב רפואי מהרשימה כגון פצע לחץ עמוק.\n\nאסמכתא · Hazzard 8e, ch. 46, p. 687; Israel Ministry of Health, Medical Administration Circular 4/2010, PDF pp. 2–3, sections 4–5.",
     "ref": "משרד הבריאות — בחירת מוסד האשפוז המתאים לקשיש",
     "images": [],
     "topic": 10,
@@ -193278,34 +193278,34 @@
         {
           "prefix": "**",
           "sourceLabel": "א",
-          "body": ". בן 88, מרותק למיטה, ניזון דרך גסטרוסטום, נושא קתטר בדרכי השתן.** These devices alone do not establish an additional qualifying need for intensive monitoring or treatment."
+          "body": ". בן 88, מרותק למיטה, ניזון דרך גסטרוסטום, נושא קתטר בדרכי השתן.** מטופל סיעודי שכל צרכיו הם הזנה בגסטרוסטום וקתטר הוא סיעודי לא מורכב, ולכן אינו מתאים לסיעוד מורכב."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "ב",
-          "body": ". בן 93, היה עצמאי בביתו, כעת מרותק למיטה לאחר ניתוח LAPAROTOMY.** The loss of mobility may be temporary. Assess postoperative recovery and rehabilitation potential before assigning permanent status."
+          "body": ". בן 93, היה עצמאי בביתו, כעת מרותק למיטה לאחר ניתוח LAPAROTOMY.** הוא היה עצמאי עד הניתוח, ולכן אינו סיעודי באופן קבוע, ומטופל עם פוטנציאל שיקום אינו מתאים לסיעוד מורכב."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "ג",
-          "body": ". בן 72, מונשם דרך טרכיאוסטום.** Mechanical ventilation requires assessment for a dedicated respiratory setting. Routine tracheostomy care alone is a different situation."
+          "body": ". בן 72, מונשם דרך טרכיאוסטום.** מטופל הזקוק להנשמה ממושכת דרך מכשיר אינו מתאים לסיעוד מורכב, בניגוד לטיפול בטרכאוסטומיה ללא הנשמה."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "ד",
-          "body": ". בן 78, פאראפלג, סובל מפצע לחץ UNSTAGABLE בסאקרום.** This wound needs skilled assessment. The explicit qualifying pressure injuries are stages 3 and 4, so the hidden depth still needs clarification."
+          "body": ". בן 78, פאראפלג, סובל מפצע לחץ UNSTAGABLE בסאקרום.** השיתוק הופך אותו לסיעודי באופן קבוע, ופצע שאינו ניתן לדירוג הוא בעובי מלא, ולכן עומד בתנאי פצע הלחץ."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Complex nursing care combines lasting dependence with additional skilled medical or nursing needs. A deep pressure wound is the concern in the dependent patient with paraplegia.**\n"
+        "text": "**אשפוז בסיעוד מורכב מחייב מטופל סיעודי באופן קבוע, ובנוסף מצב רפואי מהרשימה בחוזר, כגון פצע לחץ בדרגה 3 עד 4.** פצע שאינו ניתן לדירוג הוא ככל הנראה פצע בעובי מלא, כלומר דרגה 3 או 4.\n"
       },
       {
         "options": [
@@ -193328,7 +193328,7 @@
         ]
       },
       {
-        "text": "\nTrap: The gastrostomy and catheter make dependence very visible. The decision turns on the extra clinical care required beyond ordinary nursing.\n\nKey note: The credited wound is unstageable. The admission criteria explicitly name stages 3 and 4, so this description alone does not confirm eligibility.\n\nReference · Israel Ministry of Health, Medical Administration Circular 4/2010, PDF pp. 2–3, §§4–5 and procedure 0.2.1, PDF pp. 3–4 and Hazzard 8e, ch. 46, AccessMedicine p. 15."
+        "text": "\nמלכודת: גסטרוסטום מפתה כסימן לתלות קשה, אך זהו טיפול סיעודי רגיל, כי נדרש בנוסף מצב רפואי מהרשימה כגון פצע לחץ עמוק.\n\nאסמכתא · Hazzard 8e, ch. 46, p. 687; Israel Ministry of Health, Medical Administration Circular 4/2010, PDF pp. 2–3, sections 4–5."
       }
     ]
   },
@@ -196662,7 +196662,7 @@
       3
     ],
     "t": "2023-Jun-Subspec",
-    "explanation": "**White macerated wound edges from excess exudate require switching to a highly absorbent dressing.** Autolytic debridement retains moisture for macrophages and enzymes to clear nonviable tissue faster than dry gauze. However, moisture-retentive dressings must match drainage volume using foams, alginates, or hydrofibers.\n\n**A. הטרייה כירורגית של הרקמה הלבנה ושימוש מקומי במשחה סטרואידלית.** Softened white edges represent overhydrated macerated skin rather than necrotic slough needing surgical debridement.\n**B. אפליקציה של METRONIDAZOLE מרוסק על השוליים וכיסוי בחבישה משנית.** Topical metronidazole reduces foul wound odor when debridement fails, without absorbing excess exudate.\n**C. טיפול בהרטבות NaCl מספר פעמים ביום.** Frequent saline soaks worsen edge maceration and strip fragile healing tissue during gauze changes.\n**D. שימוש בחבישה בעלת כושר ספיגה גדול.** Foams, alginates, and hydrofibers absorb excess exudate while preserving safe wound-bed moisture (p. 693).\n\nTrap: White macerated wound rims reflect excess moisture, not necrotic slough needing debridement.",
+    "explanation": "**White, softened edges after weeks of moisture-retaining dressings reflect maceration from too much fluid, so the dressing is changed to one that absorbs heavily.** Foams and alginates absorb moderate to large drainage.\n\n**A. הטרייה כירורגית של הרקמה הלבנה ושימוש מקומי במשחה סטרואידלית.** Macerated edges are overhydrated skin rather than necrotic tissue, so excising them and applying a steroid treats the wrong problem.\n**B. אפליקציה של METRONIDAZOLE מרוסק על השוליים וכיסוי בחבישה משנית.** Metronidazole placed in the wound controls odor, and it does not absorb the excess fluid that softens the edges.\n**C. טיפול בהרטבות NaCl מספר פעמים ביום.** Repeated saline soaks add more moisture to edges already damaged by fluid, and wet gauze can strip healing tissue.\n**D. שימוש בחבישה בעלת כושר ספיגה גדול.** A dressing that absorbs moderate to large drainage removes the excess fluid while keeping the wound bed moist.\n\nTrap: Excising the white tissue is tempting because it looks like slough, but the edges are macerated from excess fluid, whereas absorption treats them.\n\nReference · Hazzard 8e, ch. 46, pp. 694, 696, 698, Table 46-2.",
     "ref": "Hazzard 8e · p. 693",
     "images": [
       "data/mcq/images/2023-jun-q32-ima.png"
@@ -196694,34 +196694,34 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". הטרייה כירורגית של הרקמה הלבנה ושימוש מקומי במשחה סטרואידלית.** Softened white edges represent overhydrated macerated skin rather than necrotic slough needing surgical debridement."
+          "body": ". הטרייה כירורגית של הרקמה הלבנה ושימוש מקומי במשחה סטרואידלית.** Macerated edges are overhydrated skin rather than necrotic tissue, so excising them and applying a steroid treats the wrong problem."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". אפליקציה של METRONIDAZOLE מרוסק על השוליים וכיסוי בחבישה משנית.** Topical metronidazole reduces foul wound odor when debridement fails, without absorbing excess exudate."
+          "body": ". אפליקציה של METRONIDAZOLE מרוסק על השוליים וכיסוי בחבישה משנית.** Metronidazole placed in the wound controls odor, and it does not absorb the excess fluid that softens the edges."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". טיפול בהרטבות NaCl מספר פעמים ביום.** Frequent saline soaks worsen edge maceration and strip fragile healing tissue during gauze changes."
+          "body": ". טיפול בהרטבות NaCl מספר פעמים ביום.** Repeated saline soaks add more moisture to edges already damaged by fluid, and wet gauze can strip healing tissue."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". שימוש בחבישה בעלת כושר ספיגה גדול.** Foams, alginates, and hydrofibers absorb excess exudate while preserving safe wound-bed moisture (p. 693)."
+          "body": ". שימוש בחבישה בעלת כושר ספיגה גדול.** A dressing that absorbs moderate to large drainage removes the excess fluid while keeping the wound bed moist."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**White macerated wound edges from excess exudate require switching to a highly absorbent dressing.** Autolytic debridement retains moisture for macrophages and enzymes to clear nonviable tissue faster than dry gauze. However, moisture-retentive dressings must match drainage volume using foams, alginates, or hydrofibers.\n"
+        "text": "**White, softened edges after weeks of moisture-retaining dressings reflect maceration from too much fluid, so the dressing is changed to one that absorbs heavily.** Foams and alginates absorb moderate to large drainage.\n"
       },
       {
         "options": [
@@ -196744,7 +196744,7 @@
         ]
       },
       {
-        "text": "\nTrap: White macerated wound rims reflect excess moisture, not necrotic slough needing debridement."
+        "text": "\nTrap: Excising the white tissue is tempting because it looks like slough, but the edges are macerated from excess fluid, whereas absorption treats them.\n\nReference · Hazzard 8e, ch. 46, pp. 694, 696, 698, Table 46-2."
       }
     ]
   },
@@ -199375,7 +199375,7 @@
       1
     ],
     "t": "2023-Jun-Subspec",
-    "explanation": "**Occlusive moist dressings promote autolytic debridement by letting macrophages and enzymes digest limited necrosis.** This conservative method works slower than sharp debridement and suits stagnant, non-infected wounds with adequate blood perfusion. Extensive necrosis is also a contraindication.\n\n**A. פצע עם זיהום פעיל.** Untreated wound infection contraindicates occlusive autolytic dressings and requires prompt sharp debridement instead.\n**B. פצע עם רקמה נמקית חלקית.** Limited necrosis without infection lets trapped wound enzymes and macrophages digest dead tissue (p. 696).\n**C. פצע עם תעלות וכיסים.** Deep undermining and sinus tracts contraindicate autolytic dressings and require sharp debridement with cavity fillers.\n**D. פצע באנשים עם כשל חיסוני.** Compromised immunity contraindicates autolytic debridement because impaired host cells cannot safely manage closed moist wounds.\n\nTrap: Applying occlusive dressings over infected or tunneled wounds risks severe worsening.",
+    "explanation": "**Occlusive moist dressings allow autolytic debridement, in which the wound's own macrophages and enzymes digest limited necrotic tissue.** It is contraindicated with untreated infection, extensive necrosis, undermining and sinus tracts, and compromised immunity.\n\n**A. פצע עם זיהום פעיל.** Untreated infection is a contraindication to autolytic debridement, because sealing it under an occlusive dressing allows it to spread.\n**B. פצע עם רקמה נמקית חלקית.** Limited necrotic tissue without infection is what autolysis handles, although it is slower than other methods.\n**C. פצע עם תעלות וכיסים.** Large wounds with undermining and sinus tracts are a contraindication to autolytic debridement.\n**D. פצע באנשים עם כשל חיסוני.** Compromised immunity is a contraindication, because autolysis depends on the patient's own macrophages and enzymes.\n\nTrap: The infected wound is tempting because moist dressings help healing, but untreated infection contraindicates autolytic debridement, whereas limited necrosis suits it.\n\nReference · Hazzard 8e, ch. 46, p. 696.",
     "ref": "Hazzard 8e · p. 696",
     "images": [],
     "topic": 10,
@@ -199401,34 +199401,34 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". פצע עם זיהום פעיל.** Untreated wound infection contraindicates occlusive autolytic dressings and requires prompt sharp debridement instead."
+          "body": ". פצע עם זיהום פעיל.** Untreated infection is a contraindication to autolytic debridement, because sealing it under an occlusive dressing allows it to spread."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". פצע עם רקמה נמקית חלקית.** Limited necrosis without infection lets trapped wound enzymes and macrophages digest dead tissue (p. 696)."
+          "body": ". פצע עם רקמה נמקית חלקית.** Limited necrotic tissue without infection is what autolysis handles, although it is slower than other methods."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". פצע עם תעלות וכיסים.** Deep undermining and sinus tracts contraindicate autolytic dressings and require sharp debridement with cavity fillers."
+          "body": ". פצע עם תעלות וכיסים.** Large wounds with undermining and sinus tracts are a contraindication to autolytic debridement."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". פצע באנשים עם כשל חיסוני.** Compromised immunity contraindicates autolytic debridement because impaired host cells cannot safely manage closed moist wounds."
+          "body": ". פצע באנשים עם כשל חיסוני.** Compromised immunity is a contraindication, because autolysis depends on the patient's own macrophages and enzymes."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Occlusive moist dressings promote autolytic debridement by letting macrophages and enzymes digest limited necrosis.** This conservative method works slower than sharp debridement and suits stagnant, non-infected wounds with adequate blood perfusion. Extensive necrosis is also a contraindication.\n"
+        "text": "**Occlusive moist dressings allow autolytic debridement, in which the wound's own macrophages and enzymes digest limited necrotic tissue.** It is contraindicated with untreated infection, extensive necrosis, undermining and sinus tracts, and compromised immunity.\n"
       },
       {
         "options": [
@@ -199451,7 +199451,7 @@
         ]
       },
       {
-        "text": "\nTrap: Applying occlusive dressings over infected or tunneled wounds risks severe worsening."
+        "text": "\nTrap: The infected wound is tempting because moist dressings help healing, but untreated infection contraindicates autolytic debridement, whereas limited necrosis suits it.\n\nReference · Hazzard 8e, ch. 46, p. 696."
       }
     ]
   },
@@ -203365,7 +203365,7 @@
       2
     ],
     "t": "2024-May-Subspec",
-    "explanation": "**Deep pressure injury infection requires bone biopsy before targeted systemic antibiotics and debridement.** Infection is a common cause of a nonhealing pressure injury; rising pain, warmth, erythema and a raised CRP point to it despite a normal temperature and white count. Surface swabs show only surface contamination.\n\n**A. המשך טיפול נוכחי ומעקב קליני.** A wound that is not healing, with worsening pain and inflammation, needs evaluation for infection.\n**B. הטריית רקמה נמקית שטחית, ולאחר מכן להשתמש ב- VAC.** Negative-pressure therapy after superficial debridement fails to eradicate deep infected calcaneal bone.\n**C. לקחת דגימת עצם לתרבית, להתחיל טיפול אנטיביוטי רחב טווח תוך ורידי.** The diagnosis of osteomyelitis is best made by MRI and bone biopsy with cultures, which then guide antibiotics (p. 695).\n**D. מעבר לטיפול בחבישות מתקדמות.** Advanced wound dressings manage surface moisture but cannot penetrate calcaneal osteomyelitis and delay antibiotics.\n\nTrap: Normal temperature and leukocyte counts do not exclude underlying calcaneal osteomyelitis.",
+    "explanation": "**A heel pressure injury that will not heal, with increasing pain, warmth, redness and a raised C-reactive protein, suggests deep infection and osteomyelitis.** Diagnosis rests on imaging and bone biopsy with cultures, and treatment combines debridement with antibiotics.\n\n**A. המשך טיפול נוכחי ומעקב קליני.** A wound that has not healed in 6 weeks with rising pain and inflammation needs evaluation for infection rather than more of the same.\n**B. הטריית רקמה נמקית שטחית, ולאחר מכן להשתמש ב- VAC.** Superficial debridement leaves infected bone untreated, and negative pressure therapy only reduces wound volume as an adjunct.\n**C. לקחת דגימת עצם לתרבית, להתחיל טיפול אנטיביוטי רחב טווח תוך ורידי.** Bone biopsy with cultures confirms osteomyelitis and guides therapy, while intravenous antibiotics are started for the deep infection.\n**D. מעבר לטיפול בחבישות מתקדמות.** A different dressing manages the wound surface but does not treat infection of the underlying bone.\n\nTrap: The normal temperature and white count tempt continued observation, but pain, warmth and a raised marker in a nonhealing wound point to osteomyelitis.\n\nReference · Hazzard 8e, ch. 46, pp. 695, 697.",
     "ref": "Hazzard 8e · p. 695",
     "images": [
       "data/mcq/images/2024-may-q8-source.png"
@@ -203392,34 +203392,34 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". המשך טיפול נוכחי ומעקב קליני.** A wound that is not healing, with worsening pain and inflammation, needs evaluation for infection."
+          "body": ". המשך טיפול נוכחי ומעקב קליני.** A wound that has not healed in 6 weeks with rising pain and inflammation needs evaluation for infection rather than more of the same."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". הטריית רקמה נמקית שטחית, ולאחר מכן להשתמש ב- VAC.** Negative-pressure therapy after superficial debridement fails to eradicate deep infected calcaneal bone."
+          "body": ". הטריית רקמה נמקית שטחית, ולאחר מכן להשתמש ב- VAC.** Superficial debridement leaves infected bone untreated, and negative pressure therapy only reduces wound volume as an adjunct."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". לקחת דגימת עצם לתרבית, להתחיל טיפול אנטיביוטי רחב טווח תוך ורידי.** The diagnosis of osteomyelitis is best made by MRI and bone biopsy with cultures, which then guide antibiotics (p. 695)."
+          "body": ". לקחת דגימת עצם לתרבית, להתחיל טיפול אנטיביוטי רחב טווח תוך ורידי.** Bone biopsy with cultures confirms osteomyelitis and guides therapy, while intravenous antibiotics are started for the deep infection."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". מעבר לטיפול בחבישות מתקדמות.** Advanced wound dressings manage surface moisture but cannot penetrate calcaneal osteomyelitis and delay antibiotics."
+          "body": ". מעבר לטיפול בחבישות מתקדמות.** A different dressing manages the wound surface but does not treat infection of the underlying bone."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Deep pressure injury infection requires bone biopsy before targeted systemic antibiotics and debridement.** Infection is a common cause of a nonhealing pressure injury; rising pain, warmth, erythema and a raised CRP point to it despite a normal temperature and white count. Surface swabs show only surface contamination.\n"
+        "text": "**A heel pressure injury that will not heal, with increasing pain, warmth, redness and a raised C-reactive protein, suggests deep infection and osteomyelitis.** Diagnosis rests on imaging and bone biopsy with cultures, and treatment combines debridement with antibiotics.\n"
       },
       {
         "options": [
@@ -203442,7 +203442,7 @@
         ]
       },
       {
-        "text": "\nTrap: Normal temperature and leukocyte counts do not exclude underlying calcaneal osteomyelitis."
+        "text": "\nTrap: The normal temperature and white count tempt continued observation, but pain, warmth and a raised marker in a nonhealing wound point to osteomyelitis.\n\nReference · Hazzard 8e, ch. 46, pp. 695, 697."
       }
     ]
   },
@@ -204582,7 +204582,7 @@
       3
     ],
     "t": "2024-May-Subspec",
-    "explanation": "**Deep, heavily draining wounds with cavities require an absorbent alginate filler under a secondary dressing.** Dressing choice matches exudate volume and wound depth. Alginates absorb heavy exudate, pack dead space without trauma on removal, and are avoided in dry wounds.\n\n**A. חבישת HYDROCOLLOID.** Hydrocolloids handle only low-to-moderate exudate and cannot pack deep cavities.\n**B. חבישת דבש.** Medical-grade honey provides antimicrobial activity against bioburden and wound biofilm. Honey dressings neither absorb heavy drainage nor fill deep cavities.\n**C. חבישת HYDROGEL.** Hydrogels add moisture to dry wounds to promote autolytic debridement.\n**D. חבישת ALGINATE.** Alginate absorbs heavy exudate while maintaining a moist wound bed (p. 693-694). Alginate rope fills deep cavities and lifts out without trauma.\n\nTrap: Hydrocolloid is a familiar moist dressing, but it handles only low-to-moderate exudate and cannot pack deep cavities; alginate absorbs heavy drainage and fills dead space.",
+    "explanation": "**Alginates absorb moderate to large amounts of drainage and fill cavities, pockets and undermining, so they suit a deep, heavily draining wound.** They need a secondary dressing to hold them in place.\n\n**A. חבישת HYDROCOLLOID.** Hydrocolloids absorb only low to moderate fluid and are not indicated for heavy drainage, so they cannot manage this wound.\n**B. חבישת דבש.** Medical-grade honey slows new biofilm formation, but it neither absorbs heavy drainage nor fills a deep cavity.\n**C. חבישת HYDROGEL.** Hydrogels have a high water content and absorb only low to moderate drainage, so they add moisture rather than remove it.\n**D. חבישת ALGINATE.** Alginates absorb moderate to large drainage and fill cavities and pockets, which matches a deep wound with heavy exudate.\n\nTrap: Hydrocolloid is tempting as the familiar moist dressing, but it absorbs only low to moderate fluid, whereas alginate absorbs heavy drainage and fills cavities.\n\nReference · Hazzard 8e, ch. 46, pp. 693, 695, Table 46-2.",
     "ref": "Hazzard 8e · p. 693-694 · Table 46-2",
     "images": [],
     "topic": 10,
@@ -204610,34 +204610,34 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". חבישת HYDROCOLLOID.** Hydrocolloids handle only low-to-moderate exudate and cannot pack deep cavities."
+          "body": ". חבישת HYDROCOLLOID.** Hydrocolloids absorb only low to moderate fluid and are not indicated for heavy drainage, so they cannot manage this wound."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". חבישת דבש.** Medical-grade honey provides antimicrobial activity against bioburden and wound biofilm. Honey dressings neither absorb heavy drainage nor fill deep cavities."
+          "body": ". חבישת דבש.** Medical-grade honey slows new biofilm formation, but it neither absorbs heavy drainage nor fills a deep cavity."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". חבישת HYDROGEL.** Hydrogels add moisture to dry wounds to promote autolytic debridement."
+          "body": ". חבישת HYDROGEL.** Hydrogels have a high water content and absorb only low to moderate drainage, so they add moisture rather than remove it."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". חבישת ALGINATE.** Alginate absorbs heavy exudate while maintaining a moist wound bed (p. 693-694). Alginate rope fills deep cavities and lifts out without trauma."
+          "body": ". חבישת ALGINATE.** Alginates absorb moderate to large drainage and fill cavities and pockets, which matches a deep wound with heavy exudate."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Deep, heavily draining wounds with cavities require an absorbent alginate filler under a secondary dressing.** Dressing choice matches exudate volume and wound depth. Alginates absorb heavy exudate, pack dead space without trauma on removal, and are avoided in dry wounds.\n"
+        "text": "**Alginates absorb moderate to large amounts of drainage and fill cavities, pockets and undermining, so they suit a deep, heavily draining wound.** They need a secondary dressing to hold them in place.\n"
       },
       {
         "options": [
@@ -204660,7 +204660,7 @@
         ]
       },
       {
-        "text": "\nTrap: Hydrocolloid is a familiar moist dressing, but it handles only low-to-moderate exudate and cannot pack deep cavities; alginate absorbs heavy drainage and fills dead space."
+        "text": "\nTrap: Hydrocolloid is tempting as the familiar moist dressing, but it absorbs only low to moderate fluid, whereas alginate absorbs heavy drainage and fills cavities.\n\nReference · Hazzard 8e, ch. 46, pp. 693, 695, Table 46-2."
       }
     ]
   },
@@ -210635,7 +210635,7 @@
       3
     ],
     "t": "2024-May-Subspec",
-    "explanation": "**Pressure injury healing requires 1.3 to 1.5 g/kg of protein daily alongside adequate calories.** For a 60-kg patient, 30 to 35 kcal/kg and 1.5 g/kg protein provide 78 to 90 g of protein daily. Weight loss impairs repair.\n\n**A. ויטמין C 1000 מ\"ג ליום.** Supplemental vitamin C lacks proven wound-healing benefit without a specific deficiency.\n**B. ויטמין E 200 מ\"ג ליום.** Vitamin E shows no proven healing benefit when no deficiency exists. Single vitamins cannot replace protein and energy repletion during weight loss.\n**C. LEUCIN 400 מ\"ג ליום.** A 0.4-g amino acid dose supplies only a fraction of needed protein.\n**D. חלבון 90 גר' ליום.** At 60 kg, 90 g equals 1.5 g/kg at the target ceiling (p. 692).\n\nTrap: Vitamin C is the classic wound-healing vitamin, but without a deficiency it brings no proven benefit; this underweight patient needs protein, 1.5 g/kg or 90 g daily.",
+    "explanation": "**Healing a pressure injury needs 1.3 to 1.5 g/kg of protein and 30 to 35 kcal/kg daily, so a 60 kg patient who is losing weight needs about 78 to 90 g of protein.**\n\n**A. ויטמין C 1000 מ\"ג ליום.** No evidence supports supplemental vitamin C for healing when there is no specific deficiency.\n**B. ויטמין E 200 מ\"ג ליום.** No evidence supports supplemental vitamin E for healing without a deficiency, and it does not replace protein and energy.\n**C. LEUCIN 400 מ\"ג ליום.** A 400 mg dose of one amino acid supplies a tiny fraction of the 78 to 90 g of protein he needs each day.\n**D. חלבון 90 גר' ליום.** At 60 kg, 90 g a day equals 1.5 g/kg, the upper end of the protein intake shown to improve healing.\n\nTrap: Vitamin C is tempting as the classic healing vitamin, but without a deficiency it brings no proven benefit, whereas protein at 1.5 g/kg does.\n\nReference · Hazzard 8e, ch. 46, p. 692.",
     "ref": "Hazzard 8e · p. 692",
     "images": [],
     "topic": 10,
@@ -210653,34 +210653,34 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". ויטמין C 1000 מ\"ג ליום.** Supplemental vitamin C lacks proven wound-healing benefit without a specific deficiency."
+          "body": ". ויטמין C 1000 מ\"ג ליום.** No evidence supports supplemental vitamin C for healing when there is no specific deficiency."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". ויטמין E 200 מ\"ג ליום.** Vitamin E shows no proven healing benefit when no deficiency exists. Single vitamins cannot replace protein and energy repletion during weight loss."
+          "body": ". ויטמין E 200 מ\"ג ליום.** No evidence supports supplemental vitamin E for healing without a deficiency, and it does not replace protein and energy."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". LEUCIN 400 מ\"ג ליום.** A 0.4-g amino acid dose supplies only a fraction of needed protein."
+          "body": ". LEUCIN 400 מ\"ג ליום.** A 400 mg dose of one amino acid supplies a tiny fraction of the 78 to 90 g of protein he needs each day."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". חלבון 90 גר' ליום.** At 60 kg, 90 g equals 1.5 g/kg at the target ceiling (p. 692)."
+          "body": ". חלבון 90 גר' ליום.** At 60 kg, 90 g a day equals 1.5 g/kg, the upper end of the protein intake shown to improve healing."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Pressure injury healing requires 1.3 to 1.5 g/kg of protein daily alongside adequate calories.** For a 60-kg patient, 30 to 35 kcal/kg and 1.5 g/kg protein provide 78 to 90 g of protein daily. Weight loss impairs repair.\n"
+        "text": "**Healing a pressure injury needs 1.3 to 1.5 g/kg of protein and 30 to 35 kcal/kg daily, so a 60 kg patient who is losing weight needs about 78 to 90 g of protein.**\n"
       },
       {
         "options": [
@@ -210703,7 +210703,7 @@
         ]
       },
       {
-        "text": "\nTrap: Vitamin C is the classic wound-healing vitamin, but without a deficiency it brings no proven benefit; this underweight patient needs protein, 1.5 g/kg or 90 g daily."
+        "text": "\nTrap: Vitamin C is tempting as the classic healing vitamin, but without a deficiency it brings no proven benefit, whereas protein at 1.5 g/kg does.\n\nReference · Hazzard 8e, ch. 46, p. 692."
       }
     ],
     "sourceOptionOrder": true
@@ -211292,7 +211292,7 @@
       1
     ],
     "t": "2024-May-Subspec",
-    "explanation": "**Stable, dry black eschar on an ischemic heel must never be debrided.** Without adequate arterial perfusion, an excised wound cannot heal and risks deeper infection or necrosis. Debride only if the eschar turns wet, boggy, fluctuant, or develops spreading erythema or sepsis.\n\n**A. הטרייה לצורך הפחתה בריח או כדי לנקז כיסי מוגלה מהפצע.** Controlling foul odor or draining purulent pockets is a standard debridement indication once perfusion suffices.\n**B. הטרייה של קרוסטה שחורה (ESCHAR) בעקב בחולה עם מחלת כלי דם היקפית.** Stable heel eschar in PAD provides biological cover where impaired perfusion prevents healing (p. 696).\n**C. הטרייה כירורגית לאזור נמקי נרחב.** Extensive necrotic tissue in a well-perfused bed is a primary indication for rapid surgical debridement.\n**D. הטרייה של פצע בעכוז המכוסה בחלקו בשכבת SLOUGH.** Yellow slough on a well-perfused buttock wound impedes healing and warrants gentle non-surgical debridement.\n\nTrap: Debriding dry ischemic eschar creates an open nonhealing ulcer vulnerable to deep infection.",
+    "explanation": "**Debridement needs adequate perfusion, so stable eschar on an ischemic limb is not debrided.** Without arterial supply the debrided wound cannot heal.\n\n**A. הטרייה לצורך הפחתה בריח או כדי לנקז כיסי מוגלה מהפצע.** Debridement may be done to control odor or to unroof the wound and drain pockets of pus, so this is an accepted reason.\n**B. הטרייה של קרוסטה שחורה (ESCHAR) בעקב בחולה עם מחלת כלי דם היקפית.** Stable eschar on an ischemic limb is left in place, because without arterial supply the wound cannot heal after debridement.\n**C. הטרייה כירורגית לאזור נמקי נרחב.** Surgical or sharp debridement is recommended for extensive necrosis or when a clean wound bed is needed quickly.\n**D. הטרייה של פצע בעכוז המכוסה בחלקו בשכבת SLOUGH.** Slough on a wound that is not acutely infected is removed with conservative autolytic or enzymatic debridement.\n\nTrap: Removing black heel eschar is tempting because necrosis usually needs debridement, but stable eschar on an ischemic limb is left, since the wound cannot heal.\n\nReference · Hazzard 8e, ch. 46, pp. 695–696.",
     "ref": "Hazzard 8e · p. 696",
     "images": [],
     "topic": 10,
@@ -211310,34 +211310,34 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". הטרייה לצורך הפחתה בריח או כדי לנקז כיסי מוגלה מהפצע.** Controlling foul odor or draining purulent pockets is a standard debridement indication once perfusion suffices."
+          "body": ". הטרייה לצורך הפחתה בריח או כדי לנקז כיסי מוגלה מהפצע.** Debridement may be done to control odor or to unroof the wound and drain pockets of pus, so this is an accepted reason."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". הטרייה של קרוסטה שחורה (ESCHAR) בעקב בחולה עם מחלת כלי דם היקפית.** Stable heel eschar in PAD provides biological cover where impaired perfusion prevents healing (p. 696)."
+          "body": ". הטרייה של קרוסטה שחורה (ESCHAR) בעקב בחולה עם מחלת כלי דם היקפית.** Stable eschar on an ischemic limb is left in place, because without arterial supply the wound cannot heal after debridement."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". הטרייה כירורגית לאזור נמקי נרחב.** Extensive necrotic tissue in a well-perfused bed is a primary indication for rapid surgical debridement."
+          "body": ". הטרייה כירורגית לאזור נמקי נרחב.** Surgical or sharp debridement is recommended for extensive necrosis or when a clean wound bed is needed quickly."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". הטרייה של פצע בעכוז המכוסה בחלקו בשכבת SLOUGH.** Yellow slough on a well-perfused buttock wound impedes healing and warrants gentle non-surgical debridement."
+          "body": ". הטרייה של פצע בעכוז המכוסה בחלקו בשכבת SLOUGH.** Slough on a wound that is not acutely infected is removed with conservative autolytic or enzymatic debridement."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Stable, dry black eschar on an ischemic heel must never be debrided.** Without adequate arterial perfusion, an excised wound cannot heal and risks deeper infection or necrosis. Debride only if the eschar turns wet, boggy, fluctuant, or develops spreading erythema or sepsis.\n"
+        "text": "**Debridement needs adequate perfusion, so stable eschar on an ischemic limb is not debrided.** Without arterial supply the debrided wound cannot heal.\n"
       },
       {
         "options": [
@@ -211360,7 +211360,7 @@
         ]
       },
       {
-        "text": "\nTrap: Debriding dry ischemic eschar creates an open nonhealing ulcer vulnerable to deep infection."
+        "text": "\nTrap: Removing black heel eschar is tempting because necrosis usually needs debridement, but stable eschar on an ischemic limb is left, since the wound cannot heal.\n\nReference · Hazzard 8e, ch. 46, pp. 695–696."
       }
     ]
   },
@@ -214437,7 +214437,7 @@
       3
     ],
     "t": "2024-Sep-Subspec",
-    "explanation": "**Dry, stable ischemic foot eschar is managed with offloading, vascular assessment, and close monitoring.** Without adequate arterial perfusion, a debrided wound cannot heal, so stable eschar remains intact unless infection develops. Each listed intervention applies only under specific vascular or infectious wound conditions.\n\n**A. הטריה כירורגית.** Surgical debridement applies after revascularization or when eschar turns wet with sepsis or cellulitis (p. 696).\n**B. אנטיביוטיקה סיסטמית רחבת טווח.** Systemic antibiotics treat wound sepsis, spreading cellulitis, or osteomyelitis, not uninfected dry stable eschar (p. 696).\n**C. הפחתת לחץ ומעקב.** Offloading, protection, vascular assessment, and close monitoring form standard care for dry ischemic eschar (p. 696).\n**D. גרב אלסטית.** Elastic compression treats venous ulcers with normal flow, requiring arterial assessment first in PAD (p. 696).\n\nTrap: Debriding or compressing dry ischemic eschar prematurely prevents healing without adequate arterial flow.",
+    "explanation": "**Wounds on a foot with peripheral arterial disease need a vascular assessment before debridement, because debridement helps only when arterial supply can support healing.**\n\n**A. הטריה כירורגית.** Surgical debridement suits extensive necrosis or infection, but on an ischemic foot it follows a vascular assessment that shows adequate supply.\n**B. אנטיביוטיקה סיסטמית רחבת טווח.** Systemic antibiotics are indicated for sepsis, cellulitis or osteomyelitis, which must be present to justify them.\n**C. הפחתת לחץ ומעקב.** Keeping pressure off the foot and following the wound fits stable ischemic wounds, because their eschar is not debrided.\n**D. גרב אלסטית.** A stocking neither offloads the foot nor improves arterial supply, whereas the ischemic wound needs offloading and vascular assessment.\n\nTrap: The elastic stocking is tempting as a routine leg-wound measure, but it does not offload the foot, whereas arterial disease needs vascular assessment first.\n\nReference · Hazzard 8e, ch. 46, pp. 696–697.",
     "ref": "Hazzard 8e · p. 696",
     "images": [
       "data/mcq/images/0fa467406a322d565887.png"
@@ -214460,34 +214460,34 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". הטריה כירורגית.** Surgical debridement applies after revascularization or when eschar turns wet with sepsis or cellulitis (p. 696)."
+          "body": ". הטריה כירורגית.** Surgical debridement suits extensive necrosis or infection, but on an ischemic foot it follows a vascular assessment that shows adequate supply."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". אנטיביוטיקה סיסטמית רחבת טווח.** Systemic antibiotics treat wound sepsis, spreading cellulitis, or osteomyelitis, not uninfected dry stable eschar (p. 696)."
+          "body": ". אנטיביוטיקה סיסטמית רחבת טווח.** Systemic antibiotics are indicated for sepsis, cellulitis or osteomyelitis, which must be present to justify them."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". הפחתת לחץ ומעקב.** Offloading, protection, vascular assessment, and close monitoring form standard care for dry ischemic eschar (p. 696)."
+          "body": ". הפחתת לחץ ומעקב.** Keeping pressure off the foot and following the wound fits stable ischemic wounds, because their eschar is not debrided."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". גרב אלסטית.** Elastic compression treats venous ulcers with normal flow, requiring arterial assessment first in PAD (p. 696)."
+          "body": ". גרב אלסטית.** A stocking neither offloads the foot nor improves arterial supply, whereas the ischemic wound needs offloading and vascular assessment."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Dry, stable ischemic foot eschar is managed with offloading, vascular assessment, and close monitoring.** Without adequate arterial perfusion, a debrided wound cannot heal, so stable eschar remains intact unless infection develops. Each listed intervention applies only under specific vascular or infectious wound conditions.\n"
+        "text": "**Wounds on a foot with peripheral arterial disease need a vascular assessment before debridement, because debridement helps only when arterial supply can support healing.**\n"
       },
       {
         "options": [
@@ -214510,7 +214510,7 @@
         ]
       },
       {
-        "text": "\nTrap: Debriding or compressing dry ischemic eschar prematurely prevents healing without adequate arterial flow."
+        "text": "\nTrap: The elastic stocking is tempting as a routine leg-wound measure, but it does not offload the foot, whereas arterial disease needs vascular assessment first.\n\nReference · Hazzard 8e, ch. 46, pp. 696–697."
       }
     ]
   },
@@ -215851,7 +215851,7 @@
       3
     ],
     "t": "2024-Sep-Subspec",
-    "explanation": "**Immobile bedbound patients require zero heel pressure using calf pillows or suspension boots.** Repositioning every 2 to 3 hours in 30-degree side-lying positions and keeping head-of-bed elevation as low as safely possible minimize sacral shear. After severe stroke with leg immobility, protecting the heels prevents pressure ulcers.\n\n**A. הצוות נדרש לשינויי תנוחה יזומים במיטה אחת למשמרת של 8 שעות.** Turning every 8 hours is inadequate because bedbound patients need full turns every 2–3 hours.\n**B. יש להקפיד על הגבהת זווית מיטה ל- 30 מעלות רוב שעות היום.** Keeping the head of bed at 30° increases sacral shear instead of staying minimally elevated.\n**C. במהלך הורדה לישיבה בכסא או כורסא יש להקפיד על הגבלה פיזית למניעת החלקה.** Physical restraints never prevent pressure injuries or sliding, unlike footrests, 90° hip flexion, and cushions.\n**D. בשכיבה יש למנוע לחץ בעקבים ולשמור אותם \"צפים\" באוויר על ידי כרית או אביזר אחר.** Supporting the calf lifts heels off the mattress to eliminate focal heel pressure (p. 683-684).\n\nTrap: Maintaining 30° head elevation all day increases sacral shear and pressure injury.",
+    "explanation": "**A patient who cannot move his legs needs his heels floated off the bed with a pillow under the calf or a suspension device.** Turning every 2 to 3 hours and keeping the head of the bed low complete the plan.\n\n**A. הצוות נדרש לשינויי תנוחה יזומים במיטה אחת למשמרת של 8 שעות.** Turning once in 8 hours is too infrequent, because the recommended interval for a full change of position is every 2 to 3 hours.\n**B. יש להקפיד על הגבהת זווית מיטה ל- 30 מעלות רוב שעות היום.** Raising the head of the bed for most of the day increases shear on the sacrum, so it is kept at the lowest safe elevation.\n**C. במהלך הורדה לישיבה בכסא או כורסא יש להקפיד על הגבלה פיזית למניעת החלקה.** Sliding in a chair is prevented with footstools, foot pedals and 90-degree hip flexion, rather than by physical restraint.\n**D. בשכיבה יש למנוע לחץ בעקבים ולשמור אותם \"צפים\" באוויר על ידי כרית או אביזר אחר.** Elevating the calf with a pillow or suspension device lifts the heel so that it bears no pressure at all.\n\nTrap: Raising the head of the bed to 30 degrees is tempting because it is often taught, but it increases sacral shear, whereas floating the heels removes their pressure.\n\nReference · Hazzard 8e, ch. 46, pp. 683–684.",
     "ref": "Hazzard 8e · p. 683-684",
     "images": [],
     "topic": 10,
@@ -215869,34 +215869,34 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". הצוות נדרש לשינויי תנוחה יזומים במיטה אחת למשמרת של 8 שעות.** Turning every 8 hours is inadequate because bedbound patients need full turns every 2–3 hours."
+          "body": ". הצוות נדרש לשינויי תנוחה יזומים במיטה אחת למשמרת של 8 שעות.** Turning once in 8 hours is too infrequent, because the recommended interval for a full change of position is every 2 to 3 hours."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". יש להקפיד על הגבהת זווית מיטה ל- 30 מעלות רוב שעות היום.** Keeping the head of bed at 30° increases sacral shear instead of staying minimally elevated."
+          "body": ". יש להקפיד על הגבהת זווית מיטה ל- 30 מעלות רוב שעות היום.** Raising the head of the bed for most of the day increases shear on the sacrum, so it is kept at the lowest safe elevation."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". במהלך הורדה לישיבה בכסא או כורסא יש להקפיד על הגבלה פיזית למניעת החלקה.** Physical restraints never prevent pressure injuries or sliding, unlike footrests, 90° hip flexion, and cushions."
+          "body": ". במהלך הורדה לישיבה בכסא או כורסא יש להקפיד על הגבלה פיזית למניעת החלקה.** Sliding in a chair is prevented with footstools, foot pedals and 90-degree hip flexion, rather than by physical restraint."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". בשכיבה יש למנוע לחץ בעקבים ולשמור אותם \"צפים\" באוויר על ידי כרית או אביזר אחר.** Supporting the calf lifts heels off the mattress to eliminate focal heel pressure (p. 683-684)."
+          "body": ". בשכיבה יש למנוע לחץ בעקבים ולשמור אותם \"צפים\" באוויר על ידי כרית או אביזר אחר.** Elevating the calf with a pillow or suspension device lifts the heel so that it bears no pressure at all."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Immobile bedbound patients require zero heel pressure using calf pillows or suspension boots.** Repositioning every 2 to 3 hours in 30-degree side-lying positions and keeping head-of-bed elevation as low as safely possible minimize sacral shear. After severe stroke with leg immobility, protecting the heels prevents pressure ulcers.\n"
+        "text": "**A patient who cannot move his legs needs his heels floated off the bed with a pillow under the calf or a suspension device.** Turning every 2 to 3 hours and keeping the head of the bed low complete the plan.\n"
       },
       {
         "options": [
@@ -215919,7 +215919,7 @@
         ]
       },
       {
-        "text": "\nTrap: Maintaining 30° head elevation all day increases sacral shear and pressure injury."
+        "text": "\nTrap: Raising the head of the bed to 30 degrees is tempting because it is often taught, but it increases sacral shear, whereas floating the heels removes their pressure.\n\nReference · Hazzard 8e, ch. 46, pp. 683–684."
       }
     ]
   },
@@ -216488,7 +216488,7 @@
       1
     ],
     "t": "2024-Sep-Subspec",
-    "explanation": "**Shallow low-exudate pressure injuries require moisture-retaining dressings like hydrocolloids or hydrogels.** Moist wounds re-epithelialize up to 40% faster than wounds left open to air. Highly absorptive alginates and hydrofibers are reserved for deep wounds with moderate to heavy drainage.\n\n**A. Hydrocolloids – כגון Granuflex.** Hydrocolloid wafers absorb light fluid, support autolysis, and block bacteria (p. 693-694).\n**B. Hydrogels - כגון Hydrogel.** Hydrogels have a high water content and keep low-exudate wound beds moist (p. 694).\n**C. Alginates – כגון Kaltostat.** Alginates absorb moderate to heavy exudate and pack deep wound cavities.\n**D. Hydrofibers – כגון Aquacel.** Hydrofibers absorb moderate to heavy exudate beneath a secondary dressing. High absorbency suits heavily draining wounds rather than shallow dry injuries.\n\nTrap: Alginate is the familiar advanced dressing, but it is meant for heavy exudate and deep cavities; a shallow, low-exudate injury needs moisture from a hydrocolloid or hydrogel.",
+    "explanation": "**Hydrocolloids and hydrogels absorb low to moderate drainage and keep a shallow wound moist, whereas alginates and hydrofibers absorb moderate to large amounts.** Moist healing re-epithelializes up to 40% faster than leaving a wound open to air.\n\n**A. Hydrocolloids – כגון Granuflex.** Hydrocolloids absorb low to moderate fluid, support autolysis and act as a bacterial barrier for a shallow, lightly draining wound.\n**B. Hydrogels - כגון Hydrogel.** Hydrogels have a high water content and absorb low to moderate drainage, adding moisture to a shallow wound.\n**C. Alginates – כגון Kaltostat.** Alginates absorb moderate to large drainage and fill cavities, which would dry a shallow, lightly draining wound.\n**D. Hydrofibers – כגון Aquacel.** Hydrofibers absorb moderate to large drainage under a secondary dressing, which suits heavily draining wounds rather than this one.\n\nTrap: Alginate is tempting as an advanced dressing, but it absorbs heavy drainage and fills cavities, whereas a shallow wound needs moisture kept in.\n\nReference · Hazzard 8e, ch. 46, pp. 693–694, Table 46-2.",
     "ref": "Hazzard 8e · p. 693-694 · Table 46-2",
     "images": [
       "data/mcq/images/b39c7482761c0fea3274.png"
@@ -216521,34 +216521,34 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Hydrocolloids – כגון Granuflex.** Hydrocolloid wafers absorb light fluid, support autolysis, and block bacteria (p. 693-694)."
+          "body": ". Hydrocolloids – כגון Granuflex.** Hydrocolloids absorb low to moderate fluid, support autolysis and act as a bacterial barrier for a shallow, lightly draining wound."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Hydrogels - כגון Hydrogel.** Hydrogels have a high water content and keep low-exudate wound beds moist (p. 694)."
+          "body": ". Hydrogels - כגון Hydrogel.** Hydrogels have a high water content and absorb low to moderate drainage, adding moisture to a shallow wound."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Alginates – כגון Kaltostat.** Alginates absorb moderate to heavy exudate and pack deep wound cavities."
+          "body": ". Alginates – כגון Kaltostat.** Alginates absorb moderate to large drainage and fill cavities, which would dry a shallow, lightly draining wound."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Hydrofibers – כגון Aquacel.** Hydrofibers absorb moderate to heavy exudate beneath a secondary dressing. High absorbency suits heavily draining wounds rather than shallow dry injuries."
+          "body": ". Hydrofibers – כגון Aquacel.** Hydrofibers absorb moderate to large drainage under a secondary dressing, which suits heavily draining wounds rather than this one."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Shallow low-exudate pressure injuries require moisture-retaining dressings like hydrocolloids or hydrogels.** Moist wounds re-epithelialize up to 40% faster than wounds left open to air. Highly absorptive alginates and hydrofibers are reserved for deep wounds with moderate to heavy drainage.\n"
+        "text": "**Hydrocolloids and hydrogels absorb low to moderate drainage and keep a shallow wound moist, whereas alginates and hydrofibers absorb moderate to large amounts.** Moist healing re-epithelializes up to 40% faster than leaving a wound open to air.\n"
       },
       {
         "options": [
@@ -216571,7 +216571,7 @@
         ]
       },
       {
-        "text": "\nTrap: Alginate is the familiar advanced dressing, but it is meant for heavy exudate and deep cavities; a shallow, low-exudate injury needs moisture from a hydrocolloid or hydrogel."
+        "text": "\nTrap: Alginate is tempting as an advanced dressing, but it absorbs heavy drainage and fills cavities, whereas a shallow wound needs moisture kept in.\n\nReference · Hazzard 8e, ch. 46, pp. 693–694, Table 46-2."
       }
     ]
   },
@@ -217659,7 +217659,7 @@
       2
     ],
     "t": "2024-Sep-Subspec",
-    "explanation": "**Heavily draining infected stage 4 pressure injuries require an absorptive antimicrobial dressing like silver alginate.** Alginate absorbs heavy exudate and fills cavities, while ionic silver reduces bioburden and inhibits biofilm reformation. Systemic antibiotics address accompanying cellulitis or osteomyelitis while local wound care controls ongoing drainage.\n\n**A. טיפול ב- VACUM (לחץ שלילי).** Standard suction therapy suits clean granulating wounds and inadequately manages actively draining purulent infection.\n**B. חבישת Hydrocolloid.** Hydrocolloid wafers absorb minimal fluid and belong on shallow clean wounds rather than infected cavities.\n**C. חבישת Allginate עם יוני כסף.** Alginate absorbs heavy exudate and fills cavities, and silver is one of the preferred antiseptics that reduce bioburden in full-thickness pressure injuries (p. 697).\n**D. חבישה עם פד גזה יבש עם Polydine.** Dry gauze strips healing tissue during removal, and povidone-iodine is toxic to regenerating fibroblasts.\n\nTrap: Avoid occlusive hydrocolloids or dry gauze on deeply infected, heavily draining pressure wounds.",
+    "explanation": "**A debrided stage 4 wound with heavy purulent drainage needs an absorbent dressing usable on infected wounds, such as alginate, with silver as a preferred antiseptic.**\n\n**A. טיפול ב- VACUM (לחץ שלילי).** Negative pressure therapy is an adjunct whose main effect is reducing wound volume, whereas this wound first needs its heavy pus absorbed.\n**B. חבישת Hydrocolloid.** Hydrocolloids absorb only low to moderate fluid and are not indicated for heavy drainage or infected cavities.\n**C. חבישת Allginate עם יוני כסף.** Alginate absorbs heavy drainage and can be used on infected wounds, and silver reduces bioburden in full-thickness injuries.\n**D. חבישה עם פד גזה יבש עם Polydine.** Dry gauze is inferior to moist dressings and strips tissue when removed, and povidone-iodine is toxic to fibroblasts.\n\nTrap: Negative pressure therapy is tempting after debridement, but its main effect is reducing wound volume, whereas heavy purulent drainage needs absorption.\n\nReference · Hazzard 8e, ch. 46, pp. 693–694, 697, Table 46-2.",
     "ref": "Hazzard 8e · p. 696",
     "images": [],
     "topic": 10,
@@ -217688,34 +217688,34 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". טיפול ב- VACUM (לחץ שלילי).** Standard suction therapy suits clean granulating wounds and inadequately manages actively draining purulent infection."
+          "body": ". טיפול ב- VACUM (לחץ שלילי).** Negative pressure therapy is an adjunct whose main effect is reducing wound volume, whereas this wound first needs its heavy pus absorbed."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". חבישת Hydrocolloid.** Hydrocolloid wafers absorb minimal fluid and belong on shallow clean wounds rather than infected cavities."
+          "body": ". חבישת Hydrocolloid.** Hydrocolloids absorb only low to moderate fluid and are not indicated for heavy drainage or infected cavities."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". חבישת Allginate עם יוני כסף.** Alginate absorbs heavy exudate and fills cavities, and silver is one of the preferred antiseptics that reduce bioburden in full-thickness pressure injuries (p. 697)."
+          "body": ". חבישת Allginate עם יוני כסף.** Alginate absorbs heavy drainage and can be used on infected wounds, and silver reduces bioburden in full-thickness injuries."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". חבישה עם פד גזה יבש עם Polydine.** Dry gauze strips healing tissue during removal, and povidone-iodine is toxic to regenerating fibroblasts."
+          "body": ". חבישה עם פד גזה יבש עם Polydine.** Dry gauze is inferior to moist dressings and strips tissue when removed, and povidone-iodine is toxic to fibroblasts."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Heavily draining infected stage 4 pressure injuries require an absorptive antimicrobial dressing like silver alginate.** Alginate absorbs heavy exudate and fills cavities, while ionic silver reduces bioburden and inhibits biofilm reformation. Systemic antibiotics address accompanying cellulitis or osteomyelitis while local wound care controls ongoing drainage.\n"
+        "text": "**A debrided stage 4 wound with heavy purulent drainage needs an absorbent dressing usable on infected wounds, such as alginate, with silver as a preferred antiseptic.**\n"
       },
       {
         "options": [
@@ -217738,7 +217738,7 @@
         ]
       },
       {
-        "text": "\nTrap: Avoid occlusive hydrocolloids or dry gauze on deeply infected, heavily draining pressure wounds."
+        "text": "\nTrap: Negative pressure therapy is tempting after debridement, but its main effect is reducing wound volume, whereas heavy purulent drainage needs absorption.\n\nReference · Hazzard 8e, ch. 46, pp. 693–694, 697, Table 46-2."
       }
     ]
   },
@@ -218868,7 +218868,7 @@
       0
     ],
     "t": "2024-Sep-Subspec",
-    "explanation": "**Surgical debridement is indicated for infected pressure injuries with purulent discharge, cellulitis, or sepsis.** Sharp excision rapidly removes devitalized tissue and drains purulent pockets alongside systemic antibiotics. Adequate arterial perfusion is required, whereas stagnant uninfected wounds suit slower autolytic or enzymatic methods.\n\n**A. סימני זיהום פעיל בפצע לחץ דרגה 3 עם הפרשה מוגלתית.** Sharp debridement rapidly removes necrotic tissue, unroofs purulent pockets, and defines infection extent (p. 695).\n**B. פצע איסכמי עם נמק יבש נרחב.** Ischemic wounds without arterial perfusion cannot heal after debridement, leaving dry eschar intact until revascularization.\n**C. פצע לחץ unstageable, ללא סימני זיהום, אך עם רקמת פיברין רבה על פני מיטת הפצע.** Stagnant uninfected wounds with fibrin slough respond better to slower autolytic, enzymatic, or monofilament debridement.\n**D. פצעי לחץ מרובים במטופל עם כשל רב מערכתי.** Repeated surgical debridement is avoided in multiorgan failure, shifting care toward comfort unless draining pus.\n\nTrap: Never sharply debride dry ischemic eschar before restoring arterial perfusion unless infected.",
+    "explanation": "**Surgical debridement is indicated for advancing cellulitis, sepsis, or when the extent of undermining and tracts is unknown, and it also drains pockets of pus.**\n\n**A. סימני זיהום פעיל בפצע לחץ דרגה 3 עם הפרשה מוגלתית.** Active infection with purulent discharge needs rapid surgical debridement to remove infected tissue and unroof the pus.\n**B. פצע איסכמי עם נמק יבש נרחב.** Stable eschar on an ischemic limb is not debrided, because the wound cannot heal without arterial supply.\n**C. פצע לחץ unstageable, ללא סימני זיהום, אך עם רקמת פיברין רבה על פני מיטת הפצע.** A wound that is not acutely infected but stagnant suits conservative autolytic or enzymatic debridement rather than surgery.\n**D. פצעי לחץ מרובים במטופל עם כשל רב מערכתי.** Patients at the end of life should not be repeatedly debrided when healing is not possible.\n\nTrap: Extensive dry necrosis is tempting because necrosis usually needs debridement, but on an ischemic limb it is left, whereas infection calls for surgery.\n\nReference · Hazzard 8e, ch. 46, p. 696.",
     "ref": "Hazzard 8e · p. 695",
     "images": [],
     "topic": 10,
@@ -218886,34 +218886,34 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". סימני זיהום פעיל בפצע לחץ דרגה 3 עם הפרשה מוגלתית.** Sharp debridement rapidly removes necrotic tissue, unroofs purulent pockets, and defines infection extent (p. 695)."
+          "body": ". סימני זיהום פעיל בפצע לחץ דרגה 3 עם הפרשה מוגלתית.** Active infection with purulent discharge needs rapid surgical debridement to remove infected tissue and unroof the pus."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". פצע איסכמי עם נמק יבש נרחב.** Ischemic wounds without arterial perfusion cannot heal after debridement, leaving dry eschar intact until revascularization."
+          "body": ". פצע איסכמי עם נמק יבש נרחב.** Stable eschar on an ischemic limb is not debrided, because the wound cannot heal without arterial supply."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". פצע לחץ unstageable, ללא סימני זיהום, אך עם רקמת פיברין רבה על פני מיטת הפצע.** Stagnant uninfected wounds with fibrin slough respond better to slower autolytic, enzymatic, or monofilament debridement."
+          "body": ". פצע לחץ unstageable, ללא סימני זיהום, אך עם רקמת פיברין רבה על פני מיטת הפצע.** A wound that is not acutely infected but stagnant suits conservative autolytic or enzymatic debridement rather than surgery."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". פצעי לחץ מרובים במטופל עם כשל רב מערכתי.** Repeated surgical debridement is avoided in multiorgan failure, shifting care toward comfort unless draining pus."
+          "body": ". פצעי לחץ מרובים במטופל עם כשל רב מערכתי.** Patients at the end of life should not be repeatedly debrided when healing is not possible."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Surgical debridement is indicated for infected pressure injuries with purulent discharge, cellulitis, or sepsis.** Sharp excision rapidly removes devitalized tissue and drains purulent pockets alongside systemic antibiotics. Adequate arterial perfusion is required, whereas stagnant uninfected wounds suit slower autolytic or enzymatic methods.\n"
+        "text": "**Surgical debridement is indicated for advancing cellulitis, sepsis, or when the extent of undermining and tracts is unknown, and it also drains pockets of pus.**\n"
       },
       {
         "options": [
@@ -218936,7 +218936,7 @@
         ]
       },
       {
-        "text": "\nTrap: Never sharply debride dry ischemic eschar before restoring arterial perfusion unless infected."
+        "text": "\nTrap: Extensive dry necrosis is tempting because necrosis usually needs debridement, but on an ischemic limb it is left, whereas infection calls for surgery.\n\nReference · Hazzard 8e, ch. 46, p. 696."
       }
     ]
   },
@@ -221258,12 +221258,12 @@
     "chapterTitle": "Incontinence",
     "sourceType": "Hazzard practice",
     "sourceChecked": {
-      "release": "v726",
+      "release": "v727",
       "route": "fix78-harden",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 47 and 99",
       "locator": "ch. 47, Table 47-15; ch. 99, Table 99-11",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-13T17:40:42+00:00"
+      "changedAt": "2026-12-13T17:46:34+00:00"
     },
     "optionRationales": [
       [
@@ -221350,12 +221350,12 @@
     "chapterTitle": "Incontinence",
     "sourceType": "Hazzard practice",
     "sourceChecked": {
-      "release": "v726",
+      "release": "v727",
       "route": "fix78-harden",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 47",
       "locator": "ch. 47",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-13T17:40:42+00:00"
+      "changedAt": "2026-12-13T17:46:34+00:00"
     },
     "optionRationales": [
       [
@@ -221442,12 +221442,12 @@
     "chapterTitle": "Incontinence",
     "sourceType": "Hazzard practice",
     "sourceChecked": {
-      "release": "v726",
+      "release": "v727",
       "route": "fix78-harden",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 47 and 99",
       "locator": "ch. 47, Table 47-4; ch. 99, Table 99-11",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-13T17:40:42+00:00"
+      "changedAt": "2026-12-13T17:46:34+00:00"
     },
     "optionRationales": [
       [
@@ -221902,12 +221902,12 @@
     "chapterTitle": "Incontinence",
     "sourceType": "Hazzard practice",
     "sourceChecked": {
-      "release": "v726",
+      "release": "v727",
       "route": "fix78-harden",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 47",
       "locator": "ch. 47, p. 716, Table 47-15",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-13T17:40:42+00:00"
+      "changedAt": "2026-12-13T17:46:34+00:00"
     },
     "content_changed": true,
     "optionRationales": [
@@ -227625,7 +227625,7 @@
       3
     ],
     "t": "2026-Jun-Subspec",
-    "explanation": "**Surgical or sharp debridement is recommended for extensive necrosis or when a clean wound bed is needed quickly.** Debridement removes devitalized tissue, lowers the risk of infection and promotes granulation; it is done only when the wound has adequate perfusion.\n\n**A. מכנית.** One of the five methods, but not the one the guidelines name for extensive necrosis with signs of infection.\n**B. אנזימטית.** A conservative method, recommended for wounds that are not acutely infected but stagnant in healing (p. 696).\n**C. אוטוליטית.** A conservative method, recommended for wounds that are not acutely infected but stagnant in healing (p. 696).\n**D. כירורגית.** A large wound with much necrotic tissue, marked surrounding erythema and raised inflammatory markers needs a clean wound bed quickly: surgical or sharp debridement (p. 695).\n\nTrap: Autolytic and enzymatic methods are gentler, but they are for stagnant wounds that are not acutely infected.\n\nReference · Hazzard 8e, pp. 679, 689, 694–697, Figure 46-2. Wound Healing Society pressure ulcer guidelines, 2023 update, Guideline 4.4.",
+    "explanation": "**Surgical or sharp debridement is recommended for extensive necrosis or when a clean wound bed is needed quickly.** Debridement removes dead tissue, lowers infection risk and promotes granulation when perfusion is adequate.\n\n**A. מכנית.** Wet-to-dry mechanical debridement removes viable tissue, is painful and is not recommended in clinical practice guidelines.\n**B. אנזימטית.** Enzymatic debridement is a conservative method for wounds that are not acutely infected but stagnant, which is not her situation.\n**C. אוטוליטית.** Autolytic debridement is the slowest method and is contraindicated with extensive necrotic tissue or untreated infection.\n**D. כירורגית.** A large wound with extensive necrosis, surrounding redness and rising inflammatory markers needs a clean bed quickly, which surgery achieves.\n\nTrap: Autolytic and enzymatic methods are tempting as gentler options, but they suit stagnant wounds without acute infection, whereas extensive necrosis needs surgery.\n\nReference · Hazzard 8e, ch. 46, pp. 695–696.",
     "ref": "Hazzard 8e · ch. 46 · p. 695",
     "images": [
       "data/mcq/images/geri_2026_q7.webp"
@@ -227645,34 +227645,34 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". מכנית.** One of the five methods, but not the one the guidelines name for extensive necrosis with signs of infection."
+          "body": ". מכנית.** Wet-to-dry mechanical debridement removes viable tissue, is painful and is not recommended in clinical practice guidelines."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". אנזימטית.** A conservative method, recommended for wounds that are not acutely infected but stagnant in healing (p. 696)."
+          "body": ". אנזימטית.** Enzymatic debridement is a conservative method for wounds that are not acutely infected but stagnant, which is not her situation."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". אוטוליטית.** A conservative method, recommended for wounds that are not acutely infected but stagnant in healing (p. 696)."
+          "body": ". אוטוליטית.** Autolytic debridement is the slowest method and is contraindicated with extensive necrotic tissue or untreated infection."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". כירורגית.** A large wound with much necrotic tissue, marked surrounding erythema and raised inflammatory markers needs a clean wound bed quickly: surgical or sharp debridement (p. 695)."
+          "body": ". כירורגית.** A large wound with extensive necrosis, surrounding redness and rising inflammatory markers needs a clean bed quickly, which surgery achieves."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Surgical or sharp debridement is recommended for extensive necrosis or when a clean wound bed is needed quickly.** Debridement removes devitalized tissue, lowers the risk of infection and promotes granulation; it is done only when the wound has adequate perfusion.\n"
+        "text": "**Surgical or sharp debridement is recommended for extensive necrosis or when a clean wound bed is needed quickly.** Debridement removes dead tissue, lowers infection risk and promotes granulation when perfusion is adequate.\n"
       },
       {
         "options": [
@@ -227695,10 +227695,7 @@
         ]
       },
       {
-        "text": "\nTrap: Autolytic and enzymatic methods are gentler, but they are for stagnant wounds that are not acutely infected."
-      },
-      {
-        "text": "\nReference · Hazzard 8e, pp. 679, 689, 694–697, Figure 46-2. Wound Healing Society pressure ulcer guidelines, 2023 update, Guideline 4.4."
+        "text": "\nTrap: Autolytic and enzymatic methods are tempting as gentler options, but they suit stagnant wounds without acute infection, whereas extensive necrosis needs surgery.\n\nReference · Hazzard 8e, ch. 46, pp. 695–696."
       }
     ]
   },
@@ -233032,7 +233029,7 @@
       1
     ],
     "t": "2026-Jun-Subspec",
-    "explanation": "**Keeping the wound bed moist and covered with a nonadherent moisture-retentive dressing such as a hydrogel relieves pressure-injury pain by cooling the wound bed, reducing dressing-change frequency, and lifting off without tissue trauma.** Most patients with pressure injuries experience pain at rest and especially during dressing changes, with stage 3 and 4 injuries causing more frequent and severe pain than stage 2 wounds. Hydrogels (along with hydrocolloids, alginates, polymeric membrane foams, and soft silicone dressings) protect exposed nerve endings, suit low-to-moderate drainage, and can also serve as a carrier for topical anesthetics or topical opioids in severe wound pain.\n\n**A. NEGATIVE PRESSURE WOUND THERAPY (VAC).** Vacuum-assisted closure removes third-space edema and reduces cavity volume as an adjunct after debridement for refractory granulation or heavy exudate, not for pain control, and foam changes can be painful.\n**B. חבישה שומרת לחות כגון Hydrogel.** High-water-content hydrogels cool painful tissue, prevent desiccation of exposed dermal and subcutaneous nerve endings, detach without reinjury, and allow less frequent dressing changes.\n**C. חבישה עם Povidone Iodine (Polydine).** Povidone-iodine is cytotoxic to fibroblasts and should not be used as topical therapy on clean or healing pressure injuries; when antisepsis is needed, cadexomer iodine, silver, medical-grade honey, or PHMB is preferred.\n**D. חבישה עם פחם.** Activated charcoal dressings are used to adsorb foul odor in malodorous wounds rather than to cool the wound bed or relieve pressure-injury pain.\n\nTrap: Advanced or specialty dressings like VAC and charcoal sound high-tier for a stage 3 ulcer, yet simple moisture-retentive nonadherent hydrogels are the specific dressing class that cools and relieves wound pain.\n\nReference · Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 46, pp. 694, 697, Table 46-2; Wound Healing Society Pressure Ulcer Guidelines, 2023 Update, Guideline 8.10.",
+    "explanation": "**Pressure-injury pain is reduced by keeping the wound bed moist and covered with nonadherent dressings such as hydrogels, which need fewer changes and cause less trauma on removal.**\n\n**A. NEGATIVE PRESSURE WOUND THERAPY (VAC).** Negative pressure therapy is an adjunct that reduces wound volume after debridement, rather than a dressing for pain relief.\n**B. חבישה שומרת לחות כגון Hydrogel.** Hydrogels keep the wound moist, have a cooling effect that may relieve pain, and come off without reinjury.\n**C. חבישה עם Povidone Iodine (Polydine).** Povidone-iodine should not be used on clean and healing wounds, because it is toxic to fibroblasts and impairs healing.\n**D. חבישה עם פחם.** A charcoal layer is an add-on to absorbent foam dressings, rather than one of the moist dressings that reduce pain at changes.\n\nTrap: Negative pressure therapy is tempting as the advanced option for a stage 3 wound, but it reduces wound volume, whereas a moist hydrogel relieves pain.\n\nReference · Hazzard 8e, ch. 46, pp. 694, 697, Table 46-2.",
     "ref": "Hazzard 8e · p. 697",
     "images": [],
     "topic": 10,
@@ -233050,34 +233047,34 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". NEGATIVE PRESSURE WOUND THERAPY (VAC).** Vacuum-assisted closure removes third-space edema and reduces cavity volume as an adjunct after debridement for refractory granulation or heavy exudate, not for pain control, and foam changes can be painful."
+          "body": ". NEGATIVE PRESSURE WOUND THERAPY (VAC).** Negative pressure therapy is an adjunct that reduces wound volume after debridement, rather than a dressing for pain relief."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". חבישה שומרת לחות כגון Hydrogel.** High-water-content hydrogels cool painful tissue, prevent desiccation of exposed dermal and subcutaneous nerve endings, detach without reinjury, and allow less frequent dressing changes."
+          "body": ". חבישה שומרת לחות כגון Hydrogel.** Hydrogels keep the wound moist, have a cooling effect that may relieve pain, and come off without reinjury."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". חבישה עם Povidone Iodine (Polydine).** Povidone-iodine is cytotoxic to fibroblasts and should not be used as topical therapy on clean or healing pressure injuries; when antisepsis is needed, cadexomer iodine, silver, medical-grade honey, or PHMB is preferred."
+          "body": ". חבישה עם Povidone Iodine (Polydine).** Povidone-iodine should not be used on clean and healing wounds, because it is toxic to fibroblasts and impairs healing."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". חבישה עם פחם.** Activated charcoal dressings are used to adsorb foul odor in malodorous wounds rather than to cool the wound bed or relieve pressure-injury pain."
+          "body": ". חבישה עם פחם.** A charcoal layer is an add-on to absorbent foam dressings, rather than one of the moist dressings that reduce pain at changes."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Keeping the wound bed moist and covered with a nonadherent moisture-retentive dressing such as a hydrogel relieves pressure-injury pain by cooling the wound bed, reducing dressing-change frequency, and lifting off without tissue trauma.** Most patients with pressure injuries experience pain at rest and especially during dressing changes, with stage 3 and 4 injuries causing more frequent and severe pain than stage 2 wounds. Hydrogels (along with hydrocolloids, alginates, polymeric membrane foams, and soft silicone dressings) protect exposed nerve endings, suit low-to-moderate drainage, and can also serve as a carrier for topical anesthetics or topical opioids in severe wound pain.\n"
+        "text": "**Pressure-injury pain is reduced by keeping the wound bed moist and covered with nonadherent dressings such as hydrogels, which need fewer changes and cause less trauma on removal.**\n"
       },
       {
         "options": [
@@ -233100,7 +233097,7 @@
         ]
       },
       {
-        "text": "\nTrap: Advanced or specialty dressings like VAC and charcoal sound high-tier for a stage 3 ulcer, yet simple moisture-retentive nonadherent hydrogels are the specific dressing class that cools and relieves wound pain.\n\nReference · Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 46, pp. 694, 697, Table 46-2; Wound Healing Society Pressure Ulcer Guidelines, 2023 Update, Guideline 8.10."
+        "text": "\nTrap: Negative pressure therapy is tempting as the advanced option for a stage 3 wound, but it reduces wound volume, whereas a moist hydrogel relieves pain.\n\nReference · Hazzard 8e, ch. 46, pp. 694, 697, Table 46-2."
       }
     ]
   },
@@ -237887,7 +237884,7 @@
       0
     ],
     "t": "2025-Jun-Subspec",
-    "explanation": "**Active pressure-redistributing surfaces accelerate healing of stage 3 pressure injuries in immobile patients.** Dynamic alternating-pressure mattresses cyclically inflate and deflate air cells to offload tissue when turning fails.\n\n**A. שימוש במזרון דינמי.** Alternating air cells continuously offload buttock pressure in immobile stroke patients, aiding healing (p. 698).\n**B. טיפול בחמצן היפרבארי.** Hyperbaric oxygen is reserved for chronic refractory osteomyelitis or failing flaps, not uncomplicated pressure ulcers.\n**C. תוספת טיפול בוויטמינים A,E,C IRON.** Supplemental vitamins and iron do not accelerate wound healing unless an underlying deficiency exists.\n**D. אנטיביוטיקה סיסטמית.** Systemic antibiotics treat cellulitis, osteomyelitis, or sepsis rather than routine uninfected stage 3 pressure injuries.\n\nTrap: Uncomplicated stage 3 pressure ulcers require offloading surfaces rather than empiric systemic antibiotics.\n\nReference · Hazzard 8e, pp. 684, 689–690, 692, 695, 697. Harrison 22e, p. 3762. WHS pressure ulcer guidelines, 2023 update, 1.1, 1.4–1.6, 2.5, 6.3.",
+    "explanation": "**Pressure must be reduced for a pressure injury to heal, and active support surfaces, which alternate air cells, are used when frequent repositioning is not possible.** Air-fluidized and low-air-loss beds aid healing of full-thickness injuries.\n\n**A. שימוש במזרון דינמי.** An active mattress shifts the areas of support so that deformation is not sustained, which offloads the wound and aids healing.\n**B. טיפול בחמצן היפרבארי.** Hyperbaric oxygen is an adjunct for chronic refractory osteomyelitis or failing flaps, rather than for an uncomplicated stage 3 wound.\n**C. תוספת טיפול בוויטמינים A,E,C IRON.** No evidence supports vitamins A, E, C or iron for healing when there is no specific deficiency.\n**D. אנטיביוטיקה סיסטמית.** Systemic antibiotics are indicated for sepsis, cellulitis or osteomyelitis, which are not described here.\n\nTrap: Hyperbaric oxygen is tempting as an advanced healing treatment, but it is an adjunct for refractory osteomyelitis, whereas offloading heals the wound.\n\nReference · Hazzard 8e, ch. 46, pp. 684, 692, 695.",
     "ref": "Hazzard 8e · p. 698",
     "images": [],
     "topic": 10,
@@ -237905,34 +237902,34 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". שימוש במזרון דינמי.** Alternating air cells continuously offload buttock pressure in immobile stroke patients, aiding healing (p. 698)."
+          "body": ". שימוש במזרון דינמי.** An active mattress shifts the areas of support so that deformation is not sustained, which offloads the wound and aids healing."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". טיפול בחמצן היפרבארי.** Hyperbaric oxygen is reserved for chronic refractory osteomyelitis or failing flaps, not uncomplicated pressure ulcers."
+          "body": ". טיפול בחמצן היפרבארי.** Hyperbaric oxygen is an adjunct for chronic refractory osteomyelitis or failing flaps, rather than for an uncomplicated stage 3 wound."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". תוספת טיפול בוויטמינים A,E,C IRON.** Supplemental vitamins and iron do not accelerate wound healing unless an underlying deficiency exists."
+          "body": ". תוספת טיפול בוויטמינים A,E,C IRON.** No evidence supports vitamins A, E, C or iron for healing when there is no specific deficiency."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". אנטיביוטיקה סיסטמית.** Systemic antibiotics treat cellulitis, osteomyelitis, or sepsis rather than routine uninfected stage 3 pressure injuries."
+          "body": ". אנטיביוטיקה סיסטמית.** Systemic antibiotics are indicated for sepsis, cellulitis or osteomyelitis, which are not described here."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Active pressure-redistributing surfaces accelerate healing of stage 3 pressure injuries in immobile patients.** Dynamic alternating-pressure mattresses cyclically inflate and deflate air cells to offload tissue when turning fails.\n"
+        "text": "**Pressure must be reduced for a pressure injury to heal, and active support surfaces, which alternate air cells, are used when frequent repositioning is not possible.** Air-fluidized and low-air-loss beds aid healing of full-thickness injuries.\n"
       },
       {
         "options": [
@@ -237955,10 +237952,7 @@
         ]
       },
       {
-        "text": "\nTrap: Uncomplicated stage 3 pressure ulcers require offloading surfaces rather than empiric systemic antibiotics."
-      },
-      {
-        "text": "\nReference · Hazzard 8e, pp. 684, 689–690, 692, 695, 697. Harrison 22e, p. 3762. WHS pressure ulcer guidelines, 2023 update, 1.1, 1.4–1.6, 2.5, 6.3."
+        "text": "\nTrap: Hyperbaric oxygen is tempting as an advanced healing treatment, but it is an adjunct for refractory osteomyelitis, whereas offloading heals the wound.\n\nReference · Hazzard 8e, ch. 46, pp. 684, 692, 695."
       }
     ],
     "sourceOptionOrder": true
@@ -240202,7 +240196,7 @@
       3
     ],
     "t": "2025-Jun-Subspec",
-    "explanation": "**Heavily exuding pressure injuries require silver hydrofiber dressings to absorb drainage and reduce bioburden.** Hydrofiber pads gel upon absorbing heavy exudate, supporting autolytic debridement and protecting surrounding skin.\n\n**A. POVIDONE IODINE (POLYDINE).** Liquid povidone-iodine cannot absorb heavy pressure ulcer drainage. Povidone-iodine solutions are not preferred antiseptic dressings because povidone-iodine damages healthy fibroblasts.\n**B. מדבקת HYDROCOLLOID.** Hydrocolloid wafers lack adequate absorptive capacity for heavily exuding pressure injuries. Hydrocolloid dressings suit clean, shallow wounds with only minimal or moderate exudate.\n**C. משחה אנטיביוטית מקומית.** Topical antibiotic ointments absorb no exudate in draining full-thickness pressure wounds. Clinicians favor absorptive antiseptic dressings over topical antibiotics for heavy wound drainage.\n**D. HYDROFIBER עם יוני כסף.** Silver hydrofiber absorbs heavy exudate into a protective moist wound gel (p. 693-694). Ionic silver within the hydrofiber dressing lowers bacterial bioburden and inhibits biofilm formation.\n\nTrap: A hydrocolloid is a standard pressure-ulcer dressing, but it lacks the capacity for heavy exudate; a heavily draining wound needs absorptive silver hydrofiber.",
+    "explanation": "**A heavily draining pressure injury needs an absorptive dressing, and hydrofibers absorb moderate to large drainage while silver reduces the bioburden.**\n\n**A. POVIDONE IODINE (POLYDINE).** Povidone-iodine absorbs no drainage and should not be used on healing wounds, because it is toxic to fibroblasts.\n**B. מדבקת HYDROCOLLOID.** Hydrocolloids absorb only low to moderate fluid and are not indicated for heavy drainage.\n**C. משחה אנטיביוטית מקומית.** An antibiotic ointment absorbs no drainage, whereas the preferred antiseptics in full-thickness injuries are dressings such as silver.\n**D. HYDROFIBER עם יוני כסף.** A hydrofiber absorbs moderate to large drainage, and silver is a preferred antiseptic that reduces bioburden in the wound bed.\n\nTrap: Povidone iodine is tempting as a familiar antiseptic, but it absorbs no drainage and harms fibroblasts, whereas silver hydrofiber absorbs heavy drainage.\n\nReference · Hazzard 8e, ch. 46, pp. 693–694, 697, Table 46-2.",
     "ref": "Hazzard 8e · p. 693-694 · Table 46-2",
     "images": [
       "data/mcq/images/1cbfaf8786dffa65e153.png"
@@ -240222,34 +240216,34 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". POVIDONE IODINE (POLYDINE).** Liquid povidone-iodine cannot absorb heavy pressure ulcer drainage. Povidone-iodine solutions are not preferred antiseptic dressings because povidone-iodine damages healthy fibroblasts."
+          "body": ". POVIDONE IODINE (POLYDINE).** Povidone-iodine absorbs no drainage and should not be used on healing wounds, because it is toxic to fibroblasts."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". מדבקת HYDROCOLLOID.** Hydrocolloid wafers lack adequate absorptive capacity for heavily exuding pressure injuries. Hydrocolloid dressings suit clean, shallow wounds with only minimal or moderate exudate."
+          "body": ". מדבקת HYDROCOLLOID.** Hydrocolloids absorb only low to moderate fluid and are not indicated for heavy drainage."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". משחה אנטיביוטית מקומית.** Topical antibiotic ointments absorb no exudate in draining full-thickness pressure wounds. Clinicians favor absorptive antiseptic dressings over topical antibiotics for heavy wound drainage."
+          "body": ". משחה אנטיביוטית מקומית.** An antibiotic ointment absorbs no drainage, whereas the preferred antiseptics in full-thickness injuries are dressings such as silver."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". HYDROFIBER עם יוני כסף.** Silver hydrofiber absorbs heavy exudate into a protective moist wound gel (p. 693-694). Ionic silver within the hydrofiber dressing lowers bacterial bioburden and inhibits biofilm formation."
+          "body": ". HYDROFIBER עם יוני כסף.** A hydrofiber absorbs moderate to large drainage, and silver is a preferred antiseptic that reduces bioburden in the wound bed."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Heavily exuding pressure injuries require silver hydrofiber dressings to absorb drainage and reduce bioburden.** Hydrofiber pads gel upon absorbing heavy exudate, supporting autolytic debridement and protecting surrounding skin.\n"
+        "text": "**A heavily draining pressure injury needs an absorptive dressing, and hydrofibers absorb moderate to large drainage while silver reduces the bioburden.**\n"
       },
       {
         "options": [
@@ -240272,7 +240266,7 @@
         ]
       },
       {
-        "text": "\nTrap: A hydrocolloid is a standard pressure-ulcer dressing, but it lacks the capacity for heavy exudate; a heavily draining wound needs absorptive silver hydrofiber."
+        "text": "\nTrap: Povidone iodine is tempting as a familiar antiseptic, but it absorbs no drainage and harms fibroblasts, whereas silver hydrofiber absorbs heavy drainage.\n\nReference · Hazzard 8e, ch. 46, pp. 693–694, 697, Table 46-2."
       }
     ]
   },
@@ -244586,7 +244580,7 @@
       3
     ],
     "t": "2025-Jun-Subspec",
-    "explanation": "**Constipation is the one not listed among tube-feeding complications; weight loss, aspiration pneumonia and death are, and the formulas cause diarrhea.** Oral nutrition remains preferred whenever reasonably possible, even for patients with pressure injuries. Enteral tubes neither protect the airway from oropharyngeal aspiration nor guarantee weight maintenance.\n\n**A. עצירות.** Constipation is not among the listed complications; tube-feeding formulas contribute to diarrhea instead (p. 692).\n**B. תמותה.** Death is among the major complications seen more often with tube feeding than with an oral diet (p. 692).\n**C. דלקת ריאות.** Aspiration pneumonia is a recognized major complication (p. 692).\n**D. ירידה במשקל.** Weight loss is a recognized major complication (p. 692).\n\nTrap: Tube feeding is meant to prevent weight loss and aspiration, yet both are listed among its complications; the bowel effect of the formulas is diarrhea, not constipation.",
+    "explanation": "**Tube feeding in pressure-injury patients brings complications such as weight loss, aspiration pneumonia, tube displacement and death, and its formulas contribute to diarrhea rather than constipation.**\n\n**A. עצירות.** Constipation is not among the listed complications, because tube-feeding formulas contribute to diarrhea instead.\n**B. תמותה.** Death is among the major complications seen more often with tube feeding than with an oral diet.\n**C. דלקת ריאות.** Aspiration pneumonia is a listed major complication, because a tube does not protect against aspiration.\n**D. ירידה במשקל.** Weight loss is a listed major complication, even though tube feeding is meant to prevent it.\n\nTrap: Weight loss is tempting as the outcome tube feeding prevents, but it is a listed complication, whereas the formulas cause diarrhea.\n\nReference · Hazzard 8e, ch. 46, p. 692.",
     "ref": "Hazzard 8e · p. 692",
     "images": [],
     "topic": 9,
@@ -244607,34 +244601,34 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". עצירות.** Constipation is not among the listed complications; tube-feeding formulas contribute to diarrhea instead (p. 692)."
+          "body": ". עצירות.** Constipation is not among the listed complications, because tube-feeding formulas contribute to diarrhea instead."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". תמותה.** Death is among the major complications seen more often with tube feeding than with an oral diet (p. 692)."
+          "body": ". תמותה.** Death is among the major complications seen more often with tube feeding than with an oral diet."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". דלקת ריאות.** Aspiration pneumonia is a recognized major complication (p. 692)."
+          "body": ". דלקת ריאות.** Aspiration pneumonia is a listed major complication, because a tube does not protect against aspiration."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". ירידה במשקל.** Weight loss is a recognized major complication (p. 692)."
+          "body": ". ירידה במשקל.** Weight loss is a listed major complication, even though tube feeding is meant to prevent it."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Constipation is the one not listed among tube-feeding complications; weight loss, aspiration pneumonia and death are, and the formulas cause diarrhea.** Oral nutrition remains preferred whenever reasonably possible, even for patients with pressure injuries. Enteral tubes neither protect the airway from oropharyngeal aspiration nor guarantee weight maintenance.\n"
+        "text": "**Tube feeding in pressure-injury patients brings complications such as weight loss, aspiration pneumonia, tube displacement and death, and its formulas contribute to diarrhea rather than constipation.**\n"
       },
       {
         "options": [
@@ -244657,7 +244651,7 @@
         ]
       },
       {
-        "text": "\nTrap: Tube feeding is meant to prevent weight loss and aspiration, yet both are listed among its complications; the bowel effect of the formulas is diarrhea, not constipation."
+        "text": "\nTrap: Weight loss is tempting as the outcome tube feeding prevents, but it is a listed complication, whereas the formulas cause diarrhea.\n\nReference · Hazzard 8e, ch. 46, p. 692."
       }
     ]
   },
@@ -249523,12 +249517,12 @@
     "source": "drill",
     "drillNumber": 1,
     "sourceChecked": {
-      "release": "v726",
+      "release": "v727",
       "route": "fix78-harden",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 47",
       "locator": "ch. 47, pp. 704, 707, 709",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-13T17:40:42+00:00"
+      "changedAt": "2026-12-13T17:46:34+00:00"
     },
     "content_changed": true,
     "optionRationales": [
@@ -249711,12 +249705,12 @@
     "source": "drill",
     "drillNumber": 4,
     "sourceChecked": {
-      "release": "v726",
+      "release": "v727",
       "route": "fix78-harden",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 47",
       "locator": "ch. 47, pp. 701, 703–704",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-13T17:40:42+00:00"
+      "changedAt": "2026-12-13T17:46:34+00:00"
     },
     "optionRationales": [
       [
@@ -249899,12 +249893,12 @@
     "source": "drill",
     "drillNumber": 10,
     "sourceChecked": {
-      "release": "v726",
+      "release": "v727",
       "route": "fix78-harden",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 47",
       "locator": "ch. 47",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-13T17:40:42+00:00"
+      "changedAt": "2026-12-13T17:46:34+00:00"
     },
     "optionRationales": [
       [
