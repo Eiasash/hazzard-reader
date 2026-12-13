@@ -61,6 +61,22 @@ self.HazzardHealth = (() => {
     try{return context?.()||{};}catch{return {};}
   }
   const reasons=['Wrong offline file list','Missing offline file','Invalid offline file','Hash mismatch','Update incomplete','Offline repair timed out','Offline repair cancelled','Update did not activate','Update download timed out','Offline download interrupted','Failed to fetch','Failed to register a ServiceWorker','Release changed','Download failed','Network request failed','HTTP error','ResizeObserver loop','Script error','An offline download is already running in another tab'];
+  // Only worker install errors carry messages. Keep known browser/installer
+  // diagnostics, never arbitrary exception strings or request parameters.
+  const installMessages=[...reasons,'Invalid offline pack','Incomplete offline pack index',
+    'Invalid packed length','Invalid unpacked length','Incomplete offline pack','Offline pack index mismatch',
+    'Missing offline file list','Unexpected end of JSON input','Failed to execute',
+    'NetworkError when attempting to fetch resource.','Load failed','The operation was aborted.'];
+  function installMessage(text){
+    if(typeof text!=='string')return;
+    const message=text.trim();
+    if(/^(?:self\.)?HazzardHealth(?:\.(?:trace|frames|pathOnly|release|error))? is (?:not a function|not defined)$/u.test(message))return message;
+    const known=installMessages.find(m=>message===m||message.startsWith(m+':')||message.startsWith(m+' '));
+    if(known==='Failed to execute'){
+      return /^Failed to execute '[a-zA-Z]+' on '(?:Cache|CacheStorage|Response|Request|ServiceWorkerGlobalScope|IDBDatabase)'/u.exec(message)?.[0];
+    }
+    return known;
+  }
   function details(data){
     const out={};
     for(const key of ['route','tab','action','via'])if(label(data[key]))out[key]=data[key];
@@ -69,6 +85,11 @@ self.HazzardHealth = (() => {
     for(const key of ['online','ready','hidden'])if(typeof data[key]==='boolean')out[key]=data[key];
     if(typeof data.cache==='string'&&/^hazzard-shell-v\d+-sources(?:-alternate)?$/.test(data.cache))out.cache=data.cache;
     if(data.path)out.path=pathOnly(data.path);
+    if(data.frameSource==='handler')out.frameSource='handler';
+    if(data.source==='update install'){
+      const message=installMessage(data.message);
+      if(message)out.message=message;
+    }
     if(reasons.includes(data.reason))out.reason=data.reason;
     if(Array.isArray(data.before)){
       out.before=data.before.slice(-6).filter(e=>e&&label(e.route)&&label(e.tab)&&label(e.action)&&label(e.type))
@@ -132,7 +153,7 @@ self.HazzardHealth = (() => {
   async function error(source,e,extra={}){
     const message=typeof e?.message==='string'?e.message:'';
     const reason=reasons.find(code=>message.startsWith(code));
-    const row=cleanError({at:now(),source,type:errorType(e),version:self.HazzardRelease?.version,online:navigator.onLine,
+    const row=cleanError({at:now(),source,message,type:errorType(e),version:self.HazzardRelease?.version,online:navigator.onLine,
       hidden:self.document?.hidden,...current(),reason,frames:frames(e?.stack),...extra});
     await storage(row);
     const log=write('errors',s=>{
