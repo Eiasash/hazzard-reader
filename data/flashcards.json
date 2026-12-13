@@ -15220,14 +15220,14 @@
     "id": "ch108-study-recall-5",
     "chapter": "108",
     "front": "Why is a negative rapid antigen test insufficient to rule out influenza in an older adult, and what test should be used instead?",
-    "back": "Use RT-PCR (>90%–95% sensitive, >95% specific); rapid antigen sensitivity can be as low as 20%, failing to rule out influenza. (pp. 1734–1735)",
+    "back": "Use RT-PCR (>90%–95% sensitive, >95% specific); rapid antigen sensitivity can be as low as 20%, failing to rule out influenza. (pp. 1733, 1735)",
     "questionIds": [],
     "recallKeys": [
       "108s:recall-5"
     ],
     "fromRecall": true,
-    "anchor": "p1734",
-    "page": 1734
+    "anchor": "p1733",
+    "page": 1733
   },
   {
     "id": "ch108-study-recall-6",
@@ -15259,21 +15259,20 @@
     "id": "ch108-study-recall-8",
     "chapter": "108",
     "front": "Within what time window do neuraminidase inhibitors (zanamivir and oseltamivir) reduce clinical severity when used as treatment, and what is their approximate prophylactic effectiveness?",
-    "back": "Start within 48 hours of symptom onset to curb severity (treat severe illness regardless of duration); prophylactic effectiveness is ~70%–90%. (p. 1689)",
+    "back": "Start within 48 hours of symptom onset to curb severity (treat severe illness regardless of duration); prophylactic effectiveness is ~70%–90%. (p. 1736; Ch. 105 p. 1689)",
     "questionIds": [],
     "recallKeys": [
       "108s:recall-8"
     ],
     "fromRecall": true,
-    "anchor": "p1689",
-    "page": 1689,
-    "readChapter": "105"
+    "anchor": "p1736",
+    "page": 1736
   },
   {
     "id": "ch108-study-recall-9",
     "chapter": "108",
     "front": "Which clinical features help distinguish RSV from influenza in older adults, and how do current adult RSV vaccine recommendations differ from Hazzard?",
-    "back": "RSV shows less fever, more wheezing (82% vs 68%); once unlicensed, a single non-annual vaccine now targets all ≥75 and high-risk 50–74. (p. 1737)",
+    "back": "RSV shows less fever and more wheezing (on examination 82% vs 68% in Walsh 2007); Hazzard lists no licensed vaccine, whereas US CDC (2026) gives one non-annual dose to all adults 75 or older and to those aged 50–74 at increased risk. (p. 1737)",
     "questionIds": [],
     "recallKeys": [
       "108s:recall-9"
@@ -15299,7 +15298,7 @@
     "id": "ch108-study-recall-11",
     "chapter": "108",
     "front": "In the Rochester prospective cohorts (Falsey 2005), what proportion of high-risk adults (chronic heart or lung disease) developed RSV, and what fraction were hospitalized?",
-    "back": "10% (56/540; 4%–10% annually) developed RSV, and 16% were hospitalized; chronic heart or lung disease conferred risk regardless of age ≥65. (p. 1737)",
+    "back": "10% (56/540; 4%–10% annually) developed RSV, and 16% were hospitalized; chronic heart or lung disease conferred risk regardless of age ≥65. (p. 1737; Falsey 2005)",
     "questionIds": [],
     "recallKeys": [
       "108s:recall-11"
@@ -16352,7 +16351,7 @@
     "id": "ch88-study-recall-2",
     "chapter": "88",
     "front": "How can loss of telomere function promote malignancy, and when does telomere shortening actually begin?",
-    "back": "Telomere loss drives instability and begins at birth (15–20 kb; >1 kb/year early), as unprotected ends cause oncogenic or tumor-suppressor mutations. (p. 1383)",
+    "back": "Telomere loss drives instability; Hazzard dates functional decline from age 30 at about 1% a year, as unprotected ends cause oncogenic or tumor-suppressor mutations (newer data show shortening from early childhood — Frenck 1998). (p. 1383)",
     "questionIds": [],
     "recallKeys": [
       "88s:recall-2"
@@ -16365,7 +16364,7 @@
     "id": "ch88-study-recall-3",
     "chapter": "88",
     "front": "Why is cellular senescence called \"antagonistically pleiotropic,\" and what life-expectancy and time-to-benefit thresholds guide cancer screening?",
-    "back": "Senescence halts early tumors yet SASP fuels late cancer; screen only if life expectancy exceeds time to benefit (~10 yr mammography/CRC, >10 yr PSA). (p. 1383)",
+    "back": "Senescence halts early tumors yet SASP fuels late cancer; screen only if life expectancy exceeds time to benefit (~10 yr mammography/colorectal, >10 yr PSA). (p. 1383; Ch. 11 pp. 161–164)",
     "questionIds": [],
     "recallKeys": [
       "88s:recall-3"
@@ -16494,8 +16493,8 @@
   {
     "id": "ch88-study-recall-13",
     "chapter": "88",
-    "front": "Which drugs are preferred for refractory advanced-cancer nausea, cancer depression with cardiac disease/BPH/glaucoma, and depressed versus non-depressed cancer anorexia?",
-    "back": "Haloperidol (nausea), sertraline/citalopram (depression), mirtazapine (depressed), olanzapine 2.5 mg nightly (non-depressed anorexia), avoiding paroxetine and anticholinergic cardiac/BPH/glaucoma harm. (p. 1391)",
+    "front": "Which drugs fit refractory advanced-cancer nausea, cancer depression with cardiac disease/BPH/glaucoma, and depression with poor appetite and sleep?",
+    "back": "Haloperidol (nausea), an SSRI such as sertraline or citalopram (depression), mirtazapine (mood, appetite and sleep together), sparing tricyclic cardiac, prostate and glaucoma harm; Beers 2023 adds: avoid paroxetine. (pp. 1391–1392)",
     "questionIds": [],
     "recallKeys": [
       "88s:recall-13"
@@ -16521,7 +16520,7 @@
     "id": "ch88-study-recall-15",
     "chapter": "88",
     "front": "What accelerated-aging outcomes affect older cancer survivors, and how does caregiver burden impact patients and caregivers?",
-    "back": "Frailty, MI/CHF, disability, second cancers, poorer QoL; caregiver burden raises patient mortality, hospitalizations, and caregiver comorbidities (nearly 40%) and depression. (p. 1393)",
+    "back": "Frailty, MI/CHF, disability, second cancers, poorer QoL; caregiver burden is linked to higher patient mortality and hospitalizations, while caregivers carry comorbidities (nearly 40%) and depression. (p. 1393)",
     "questionIds": [],
     "recallKeys": [
       "88s:recall-15"
@@ -18528,7 +18527,7 @@
     "id": "ch50-study-3",
     "chapter": "50",
     "front": "How do you interpret an SPPB score below 10, and what change is meaningful?",
-    "back": "<10 flags disability risk; 0.5 (small)/1.0 (substantial) changes are meaningful; EWGSOP2 ≤8 defines low performance (severe sarcopenia with low strength and muscle quantity/quality). (p. 743)",
+    "back": "<10 flags disability risk; 0.5 (small)/1.0 (substantial) changes are meaningful; EWGSOP2 (ch. 49, not this chapter) uses ≤8 for low performance (severe sarcopenia with low strength and muscle quantity/quality). (p. 743)",
     "questionIds": [],
     "recallKeys": [
       "50s:3"
@@ -18554,7 +18553,7 @@
     "id": "ch50-study-5",
     "chapter": "50",
     "front": "What does a TUG time between 20 and 30 seconds signify?",
-    "back": "Exceeds <20 s community mobility without >30 s dependence; meets fall-risk (≥12 s, >15 s) and severe-sarcopenia (≥20 s) cutoffs, warranting sub-task assessment. (p. 744)",
+    "back": "Exceeds <20 s community mobility without >30 s dependence; also meets outside cutoffs (not the book: fall risk ≥12 s CDC STEADI, >15 s World Falls; severe sarcopenia ≥20 s EWGSOP2), warranting sub-task assessment. (p. 744)",
     "questionIds": [],
     "recallKeys": [
       "50s:5"
@@ -18580,7 +18579,7 @@
     "id": "ch50-study-7",
     "chapter": "50",
     "front": "How is the long-distance corridor walk (LDCW) scored and interpreted?",
-    "back": "Record 2-minute distance and 400-m time on a 20-m course; each extra minute carries a 52% higher mobility-disability rate (HR 1.52), reflecting endurance reserve. (p. 744)",
+    "back": "Record 2-minute distance and 400-m time on a 20-m course; each extra minute is associated with a 52% higher mobility-disability rate, reflecting endurance reserve. (p. 744)",
     "questionIds": [],
     "recallKeys": [
       "50s:7"
@@ -18658,7 +18657,7 @@
     "id": "ch50-study-13",
     "chapter": "50",
     "front": "Which tasks can uncover subclinical loss of mobility reserve when usual walking appears normal?",
-    "back": "30-s single-foot stand, tandem walk, 6-min >450–500 m, dual-tasking, obstacles, curved paths, and gait variability challenge reserve to unmask subclinical deficits. (p. 749)",
+    "back": "30-s single-foot stand, tandem walk, 6-min >450–500 m, dual-tasking, obstacles, curved paths, and gait variability challenge reserve to unmask subclinical deficits. (p. 749, p. 751)",
     "questionIds": [],
     "recallKeys": [
       "50s:13"
@@ -19609,7 +19608,7 @@
     "id": "ch74-study-recall-3",
     "chapter": "74",
     "front": "How does the boxed warning for prasugrel differ from ticagrelor, and what did POPular AGE show in older NSTE-ACS patients?",
-    "back": "Prasugrel contraindicated in stroke/TIA, discouraged ≥75y (5 mg/d DM/MI) or <60 kg; ticagrelor unrestricted. POPular AGE (≥70y): clopidogrel cut bleeding (18% vs 24%), noninferior. (p. 1140)",
+    "back": "Prasugrel: boxed warning at ≥75y, prior stroke, or low body mass index; ticagrelor seems safe at ≥75y (labels: prasugrel contraindicated after stroke/TIA, consider 5 mg if <60 kg; ticagrelor's bleeding warning has no age cutoff). POPular AGE (≥70y, not the book): clopidogrel cut bleeding (18% vs 24%), noninferior. (p. 1140)",
     "questionIds": [],
     "recallKeys": [
       "74s:recall-3"
@@ -19621,8 +19620,8 @@
   {
     "id": "ch74-study-recall-4",
     "chapter": "74",
-    "front": "What are the 2026 ACC/AHA Dyslipidemia LDL-C goals and key older-adult updates from 2025–2026 guidelines and STAREE?",
-    "back": "LDL-C <55/<70/<100 mg/dL (very high-risk, ASCVD/HeFH, severe); PREVENT-ASCVD, Lp(a), statin >75y (≥2.5y); SCORE2-OP, bempedoic acid; STAREE (atorvastatin 40mg): MACE HR 0.70, no disability-free survival. (p. 1141)",
+    "front": "What does Hazzard teach about statins at age ≥75 for secondary versus primary prevention, and what did STAREE add?",
+    "back": "Secondary prevention: moderate-intensity statins cut events at ≥75y; continue a tolerated high-intensity statin. Primary prevention >75y: no significant benefit in CTT (RR 0.92, 0.73–1.16), Class IIb at LDL-C 1.8–4.9 mmol/L, time to benefit ≥2.5y. STAREE (≥70y, atorvastatin 40 mg; NEJM 2026, not the book): MACE HR 0.70, no longer disability-free survival. (pp. 1141–1142)",
     "questionIds": [],
     "recallKeys": [
       "74s:recall-4"
@@ -19635,7 +19634,7 @@
     "id": "ch74-study-recall-5",
     "chapter": "74",
     "front": "What are the major Class 1 and Class 2a updates in the 2025 ACC/AHA ACS Guideline relevant to older adults?",
-    "back": "Class 1: transradial access, complete multivessel revascularization, IVUS/OCT, non-statin if LDL-C ≥70mg/dL, ticagrelor monotherapy ≥1mo (cuts bleeding); Class 2a: Impella CP in STEMI shock. (p. 1145)",
+    "back": "Class 1: transradial access, complete multivessel revascularization, IVUS/OCT, non-statin if LDL-C ≥1.8 mmol/L (70 mg/dL), ticagrelor monotherapy ≥1mo (cuts bleeding); Class 2a: Impella CP in STEMI shock — 2025 ACC/AHA ACS guideline, not the book. (p. 1145)",
     "questionIds": [],
     "recallKeys": [
       "74s:recall-5"
@@ -19648,14 +19647,14 @@
     "id": "ch74-study-recall-6",
     "chapter": "74",
     "front": "Why must creatinine clearance be calculated in every ACS patient aged ≥75 years, and what did GRACE show about renal decline?",
-    "back": "Low muscle mass makes creatinine misleading; CrCl guides renal dosing (enoxaparin daily if <30 mL/min). GRACE: every 10-mL/min drop equaled +10y age for mortality. (p. 1140)",
+    "back": "Low muscle mass makes creatinine misleading; CrCl guides renal dosing. GRACE: every 10-mL/min drop equaled +10y age for in-hospital mortality. (p. 1147)",
     "questionIds": [],
     "recallKeys": [
       "74s:recall-6"
     ],
     "fromRecall": true,
-    "anchor": "p1140",
-    "page": 1140
+    "anchor": "p1147",
+    "page": 1147
   },
   {
     "id": "ch74-study-recall-7",
@@ -19674,7 +19673,7 @@
     "id": "ch74-study-recall-8",
     "chapter": "74",
     "front": "Why do older adults delay seeking emergency care for myocardial infarction?",
-    "back": "Angina perception takes >2× longer (>70y) and dyspnea/atypical symptoms predominate, so over two-thirds aged >65y miss the 6-hour emergency care window. (p. 1136)",
+    "back": "Angina perception takes >2× longer (>70y) and anginal equivalents (dyspnea, fatigue) are often misread as aging, so over two-thirds aged >65y miss the 6-hour emergency care window. (p. 1136)",
     "questionIds": [],
     "recallKeys": [
       "74s:recall-8"
@@ -19712,8 +19711,8 @@
   {
     "id": "ch74-study-recall-11",
     "chapter": "74",
-    "front": "What enoxaparin dose adjustment applies to STEMI patients aged ≥75 years?",
-    "back": "Omit IV bolus; give 0.75 mg/kg SC q12h (max 75 mg first 2 doses), or 1 mg/kg SC daily if CrCl <30 mL/min. (p. 1140)",
+    "front": "What enoxaparin dose adjustment applies to STEMI patients aged ≥75 years who receive fibrinolysis?",
+    "back": "Omit IV bolus; give 0.75 mg/kg SC q12h (max 75 mg first 2 doses), or 1 mg/kg SC daily if CrCl <30 mL/min — 2025 ACC/AHA ACS guideline, not the book; Hazzard warns that renal clearance invites LMWH overdosing and bleeding. (p. 1140)",
     "questionIds": [],
     "recallKeys": [
       "74s:recall-11"
@@ -19739,7 +19738,7 @@
     "id": "ch74-study-recall-13",
     "chapter": "74",
     "front": "What did TACTICS-TIMI 18 versus SENIOR-RITA show for early invasive management in older NSTEMI patients?",
-    "back": "TACTICS-TIMI 18 (≤48h) cut 30-day death/MI by 44% (≥65y) and 56% (>75y); SENIOR-RITA (≥75y, 4.1y) was neutral (25.6% vs 26.3%) with fewer MIs/revascularizations. (p. 1144)",
+    "back": "TACTICS-TIMI 18 (≤48h) cut 30-day death/MI by 44% (≥65y) and 56% (>75y); SENIOR-RITA (≥75y, 4.1y; not the book) was neutral (25.6% vs 26.3%) with fewer MIs/revascularizations. (p. 1144)",
     "questionIds": [],
     "recallKeys": [
       "74s:recall-13"
@@ -19752,14 +19751,14 @@
     "id": "ch74-study-recall-14",
     "chapter": "74",
     "front": "Which stable ischemic heart disease indications favor CABG, and what did ISCHEMIA show?",
-    "back": "CABG: left main CAD, LVEF <35% (viable), or diabetic multivessel disease; ISCHEMIA (LVEF ≥35%) showed no mortality/CV benefit over medical therapy, but relieved angina. (p. 1144)",
+    "back": "CABG: left main CAD, LVEF <35% (viable), or diabetic multivessel disease; ISCHEMIA (LVEF ≥35%) showed no mortality/CV benefit over medical therapy, but relieved angina. (p. 1138, p. 1144)",
     "questionIds": [],
     "recallKeys": [
       "74s:recall-14"
     ],
     "fromRecall": true,
-    "anchor": "p1144",
-    "page": 1144
+    "anchor": "p1138",
+    "page": 1138
   },
   {
     "id": "ch74-study-recall-15",
@@ -19778,7 +19777,7 @@
     "id": "ch89-study-recall-1",
     "chapter": "89",
     "front": "When should screening mammography be considered in women aged 75 and older?",
-    "back": "Screen annually or biennially if life expectancy exceeds 10 years; at 5 to 10 years, mortality benefit is unlikely, so use shared decision-making. (p. 1397)",
+    "back": "Screen annually or biennially if life expectancy is at least 10 years; at 5 to 10 years, mortality benefit is unlikely, so use shared decision-making. (p. 1397)",
     "questionIds": [],
     "recallKeys": [
       "89s:recall-1"
@@ -19817,7 +19816,7 @@
     "id": "ch89-study-recall-4",
     "chapter": "89",
     "front": "In which older women is it generally acceptable to omit axillary assessment?",
-    "back": "Women ≥70 with ≤2 cm, clinically node-negative, ER+ cancer taking ≥5 years endocrine therapy (or conserved postmenopausal ≥50, negative ultrasound, grade 1–2, HR+/HER2−). (p. 1400)",
+    "back": "Women ≥70 with ≤2 cm, clinically node-negative, ER+ cancer taking ≥5 years endocrine therapy (ASCO 2025 adds: breast conservation, postmenopausal ≥50, negative axillary ultrasound, grade 1–2, HR+/HER2−). (p. 1400)",
     "questionIds": [],
     "recallKeys": [
       "89s:recall-4"
@@ -19869,7 +19868,7 @@
     "id": "ch89-study-recall-8",
     "chapter": "89",
     "front": "What are the listed toxicities of trastuzumab, and how is the heart monitored?",
-    "back": "Cardiomyopathy and infusion reactions; assess left ventricular ejection fraction before starting and regularly (every 3 months) during treatment, most carefully after anthracyclines. (p. 1404)",
+    "back": "Cardiomyopathy and infusion reactions; cardiac toxicity is commonest after anthracyclines; the label adds ejection fraction checks before starting and every 3 months. (p. 1404)",
     "questionIds": [],
     "recallKeys": [
       "89s:recall-8"
@@ -19947,7 +19946,7 @@
     "id": "ch89-study-recall-14",
     "chapter": "89",
     "front": "A man with ER-positive breast cancer cannot take tamoxifen because of a previous pulmonary embolism. What adjuvant endocrine therapy fits?",
-    "back": "An aromatase inhibitor plus gonadal suppression (GnRH agonist or antagonist); an AI alone is insufficient, and tamoxifen remains preferred when it can be given. (p. 1406)",
+    "back": "An aromatase inhibitor plus gonadal suppression (GnRH agonist or antagonist) per ASCO 2020; an aromatase inhibitor alone is insufficient, and Hazzard keeps tamoxifen as the preferred agent when it can be given. (p. 1406)",
     "questionIds": [],
     "recallKeys": [
       "89s:recall-14"
@@ -21052,7 +21051,7 @@
     "id": "ch107-study-18",
     "chapter": "107",
     "front": "What is the recombinant zoster vaccine recommendation for immunocompromised adults today?",
-    "back": "Two doses 2–6 months apart from age 18 for high-risk immunocompromised adults (or ≥50 routinely), shortened to 4 weeks pre-immunosuppression to build timely protection. (p. 1730)",
+    "back": "Two doses for immunocompromised adults, in Israel's basket from age 18 (CDC: from 19), with the second dose 1–2 months after the first when protection is needed before immunosuppression; Hazzard predates this and gives no formal recommendation. (Ministry of Health, 2025; CDC, 2024; p. 1730)",
     "questionIds": [],
     "recallKeys": [
       "107s:18"
@@ -21065,7 +21064,7 @@
     "id": "ch107-study-19",
     "chapter": "107",
     "front": "What efficacy did RZV show by age, and what does the book's efficacy chart misprint?",
-    "back": "96.6% (50–59), 97.4% (60–69), 91.3% (70–79), and 91.4% (≥80); the adjuvanted vaccine preserves >91% protection even despite age-related immunosenescence. (pp. 1728–1729; Shingrix label, 2026)",
+    "back": "96.6% (50–59), 97.4% (60–69), 91.3% (70–79), and 91.4% (≥80); the book's Figure 107-4 prints 97.2% and 96.6% for the two youngest groups. (pp. 1728–1729; Shingrix label, 2026)",
     "questionIds": [],
     "recallKeys": [
       "107s:19"
@@ -21365,7 +21364,7 @@
     "id": "ch93-study-recall-14",
     "chapter": "93",
     "front": "What proportion of melanomas arise de novo versus from preexisting nevi, and what are the standard wide-excision margins by Breslow depth?",
-    "back": "~Two-thirds arise de novo, one-third from nevi; margins: 0.5–1.0 cm (in situ), 1 cm (≤1.0 mm), 1–2 cm (>1.0–2.0 mm), 2 cm (>2.0 mm). (p. 1464)",
+    "back": "~Two-thirds arise de novo, one-third from nevi; margins: 0.5–1.0 cm (in situ), 1 cm (≤1.0 mm), 1–2 cm (>1.0–2.0 mm), 2 cm (>2.0 mm). (p. 1464; margins from NCCN via Harrison 22e, p. 603)",
     "questionIds": [],
     "recallKeys": [
       "93s:recall-14"
@@ -21378,7 +21377,7 @@
     "id": "ch93-study-recall-15",
     "chapter": "93",
     "front": "What virus is found in 80% of Merkel cell carcinomas, and how common is occult nodal metastasis even in small primary lesions?",
-    "back": "Merkel cell polyomavirus (MCPyV) occurs in 8 of 10 cases; even small primaries carry ≥15%–20% occult regional nodal spread (25% SLN positivity), warranting SLNB. (p. 1469)",
+    "back": "Merkel cell polyomavirus (MCPyV) occurs in 8 of 10 cases; even small primaries carry ≥15%–20% occult regional nodal spread (25% SLN positivity in Harrison 22e, p. 606), warranting SLNB. (pp. 1469–1470)",
     "questionIds": [],
     "recallKeys": [
       "93s:recall-15"
@@ -21404,14 +21403,14 @@
     "id": "ch78-study-recall-2",
     "chapter": "78",
     "front": "What are the resting ABI categories, what do you measure if ABI exceeds 1.40, and what is the major contraindication to cilostazol?",
-    "back": "ABI ≤0.90 abnormal, 0.91–0.99 borderline, 1.00–1.40 normal, >1.40 noncompressible (toe-brachial index ≤0.70); cilostazol is contraindicated in any heart failure (PDE-III inhibitor; ≤50% walking gain). (p. 1210)",
+    "back": "ABI ≤0.90 abnormal, 0.91–0.99 borderline, 1.00–1.40 normal, >1.40 noncompressible (toe-brachial index ≤0.70); cilostazol is contraindicated in any heart failure (PDE-III inhibitor; ≤50% walking gain). (ACC/AHA PAD guideline, 2024; Hazzard advises only caution in heart failure, p. 1211)",
     "questionIds": [],
     "recallKeys": [
       "78s:recall-2"
     ],
     "fromRecall": true,
-    "anchor": "p1210",
-    "page": 1210
+    "anchor": "p1211",
+    "page": 1211
   },
   {
     "id": "ch78-study-recall-3",
@@ -21430,7 +21429,7 @@
     "id": "ch78-study-recall-4",
     "chapter": "78",
     "front": "What are the surveillance intervals and elective repair thresholds for an asymptomatic AAA, and what overrides routine surveillance?",
-    "back": "Surveil 3.0–3.9 cm q3y, 4.0–4.9/4.0–4.4 q12mo, 5.0–5.4/≥4.5 q6mo (men/women, ACC/AHA); repair ≥5.5/≥5.0 or ≥0.5 cm/6mo; symptoms require prompt imaging (rupture risk). (p. 1215)",
+    "back": "Surveil 3.0–3.9 cm every 3 years, 4.0–4.9 cm yearly, 5.0–5.4 cm every 6 months; repair >5.5 cm (men), >5.0 cm (women) or growth >0.5 cm in 6 months; any possibly related symptom prompts repeat imaging (ACC/AHA 2022 scans women 6-monthly from 4.5 cm). (p. 1215)",
     "questionIds": [],
     "recallKeys": [
       "78s:recall-4"
@@ -21443,7 +21442,7 @@
     "id": "ch78-study-recall-5",
     "chapter": "78",
     "front": "What reflux duration is significant on venous duplex, and how should a venous stasis ulcer with superficial reflux be treated?",
-    "back": "Reflux ≥0.5 s is significant; confirm arterial perfusion, apply 30–40 mm Hg compression, elevation, and early endovenous ablation, speeding healing and extending ulcer-free time. (p. 1217)",
+    "back": "Reflux ≥0.5 s is significant; confirm arterial perfusion, apply compression and elevation, and offer early endovenous ablation, speeding healing and extending ulcer-free time. (p. 1217)",
     "questionIds": [],
     "recallKeys": [
       "78s:recall-5"
@@ -21534,7 +21533,7 @@
     "id": "ch78-study-recall-12",
     "chapter": "78",
     "front": "How does annual AAA rupture risk escalate from <4 cm to ≥7 cm?",
-    "back": "Annual rupture risk: <4 cm 0%–0.5%, 4.0–4.9 cm 0.5%–1.5%, 5.0–5.9 cm 1%–11%, 6.0–6.9 cm 11%–22%, ≥7.0 cm 30%/yr as wall tension escalates exponentially. (p. 1215)",
+    "back": "Annual rupture risk: <4 cm 0%–0.5%, 4.0–4.9 cm 0.5%–1.5%, 5.0–5.9 cm 1%–11%, 6.0–6.9 cm 11%–22%, >7.0 cm 30%/yr as wall tension escalates exponentially. (p. 1215)",
     "questionIds": [],
     "recallKeys": [
       "78s:recall-12"
@@ -21547,7 +21546,7 @@
     "id": "ch78-study-recall-13",
     "chapter": "78",
     "front": "How do elective versus ruptured AAA operative mortality and EVAR versus open repair compare?",
-    "back": "Elective mortality ~1%–2% vs 45%–50% ruptured; EVAR (>90% suitable) cuts 30-day mortality, gains 6–8-wk recovery (similar long-term survival/QoL); surveil endoleaks (1-mo CT, annual DUS). (p. 1215)",
+    "back": "Elective mortality ~1%–2% vs 45%–50% ruptured; EVAR (>90% suitable) cuts 30-day mortality, gains 6–8-wk recovery (similar long-term survival and quality of life); Hazzard prefers duplex follow-up whenever feasible. (p. 1215; Harrison 22e, p. 2169 for the rupture figure)",
     "questionIds": [],
     "recallKeys": [
       "78s:recall-13"
@@ -21573,7 +21572,7 @@
     "id": "ch78-study-recall-15",
     "chapter": "78",
     "front": "What graduated compression pressures are prescribed for varicose veins versus venous ulcers, and what must be verified first?",
-    "back": "20–30 mm Hg for varicose veins, 30–40 mm Hg for active ulcers (~90% heal); verify arterial perfusion (pulses/ABI) first to prevent ischemia. (p. 1217)",
+    "back": "20–30 mm Hg for varicose veins, 30–40 mm Hg for active ulcers (~90% heal); verify arterial perfusion (pulses/ABI) first to prevent ischemia. (Harrison 22e, p. 2181 for the pressures; p. 1217)",
     "questionIds": [],
     "recallKeys": [
       "78s:recall-15"
@@ -22070,7 +22069,7 @@
     "id": "ch90-study-3",
     "chapter": "90",
     "front": "How do active surveillance and watchful waiting differ?",
-    "back": "Active surveillance uses scheduled testing for curative intent (PSA, exam, MRI, biopsy); watchful waiting omits testing and palliates symptoms if they develop. (p. 1414)",
+    "back": "Active surveillance uses scheduled testing for curative intent (PSA, rectal exam, biopsy); watchful waiting omits testing and palliates symptoms if they develop. (p. 1414)",
     "questionIds": [],
     "recallKeys": [
       "90s:3"
@@ -22135,7 +22134,7 @@
     "id": "ch90-study-8",
     "chapter": "90",
     "front": "What is the therapeutic aim of ADT in advanced hormone-sensitive disease?",
-    "back": "Suppress testosterone-driven tumor growth via medical or surgical castration to palliate symptoms; fit metastatic patients add an androgen-receptor pathway inhibitor. (p. 1416)",
+    "back": "Suppress testosterone-driven tumor growth via medical or surgical castration to palliate symptoms; current practice adds an androgen-receptor pathway inhibitor in fit metastatic patients. (p. 1416)",
     "questionIds": [],
     "recallKeys": [
       "90s:8"
@@ -22148,7 +22147,7 @@
     "id": "ch90-study-9",
     "chapter": "90",
     "front": "Why cover an LHRH agonist with an antiandrogen in metastatic disease?",
-    "back": "Prevent flare from initial testosterone surge (7–10 days prior, 30+ days total); use degarelix, relugolix, or orchiectomy if cord compression or obstruction impends. (p. 1416)",
+    "back": "Prevent flare from initial testosterone surge (7–10 days prior, 30+ days total); current practice uses an LHRH antagonist (degarelix, relugolix) or orchiectomy if cord compression or obstruction impends. (p. 1416)",
     "questionIds": [],
     "recallKeys": [
       "90s:9"
@@ -22239,7 +22238,7 @@
     "id": "ch90-study-16",
     "chapter": "90",
     "front": "Can denosumab be given safely to a man with bone metastases and a creatinine clearance below 30 mL/min?",
-    "back": "No; CrCl below 30 mL/min risks severe, fatal hypocalcemia (also dialysis). If used, correct hypocalcemia first, supplement calcium/vitamin D, and monitor calcium early. (p. 1418)",
+    "back": "Hazzard says it can be used safely in renal insufficiency, but the label warns that creatinine clearance below 30 mL/min risks severe, fatal hypocalcemia (also dialysis). If used, correct hypocalcemia first, supplement calcium/vitamin D, and monitor calcium early. (p. 1418)",
     "questionIds": [],
     "recallKeys": [
       "90s:16"
@@ -24295,7 +24294,7 @@
     "id": "ch100-study-recall-3",
     "chapter": "100",
     "front": "How do you distinguish corticosteroid myopathy from active inflammatory myositis relapse, and how is colchicine myopathy prevented?",
-    "back": "Steroid myopathy has normal CK, noninflammatory EMG, type II/IIb atrophy, 24-h creatinuria >6%; prevent colchicine vacuolar myopathy (microtubule disruption) via renal dose adjustment. (p. 1597)",
+    "back": "Steroid myopathy has normal CK, noninflammatory EMG, type II/IIb atrophy, 24-h creatinuria >6%; prevent colchicine vacuolar myopathy (microtubule disruption) via renal dose adjustment. (pp. 1597–1598)",
     "questionIds": [],
     "recallKeys": [
       "100s:recall-3"
@@ -24308,7 +24307,7 @@
     "id": "ch100-study-recall-4",
     "chapter": "100",
     "front": "How do the 2025 EULAR recommendations differentiate starting glucocorticoids and adjunctive therapy in suspected PMR versus GCA?",
-    "back": "Start glucocorticoids immediately in suspected GCA (40–60 mg/day; IV if vision threatened), vs delaying PMR until confirmed (15–25 mg/day); add tocilizumab/sarilumab or upadacitinib (GCA). (p. 1601)",
+    "back": "Start glucocorticoids immediately in suspected GCA (40–60 mg/day; IV if vision threatened), vs delaying PMR until confirmed in most (15–25 mg/day); add an IL-6 receptor inhibitor (PMR, GCA) or upadacitinib (GCA). Hazzard itself gives PMR 12.5–25 mg/day and GCA 1 mg/kg. (pp. 1601, 1605)",
     "questionIds": [],
     "recallKeys": [
       "100s:recall-4"
@@ -24360,7 +24359,7 @@
     "id": "ch100-study-recall-8",
     "chapter": "100",
     "front": "How do anti-Jo-1 versus anti-PL-7/PL-12 differ in antisynthetase syndrome (ASyS)?",
-    "back": "Anti-Jo-1 (15%–20% of IIMs) causes more prominent myositis, whereas anti-PL-7/PL-12 cause more prevalent, severe ILD, lowering 5-year survival (~90% vs 75% non-Jo-1). (p. 1592)",
+    "back": "Anti-Jo-1 (15%–20% of IIMs) causes more prominent myositis, whereas anti-PL-7/PL-12 cause more prevalent, severe ILD, and coexisting ILD worsens survival. (pp. 1592–1594)",
     "questionIds": [],
     "recallKeys": [
       "100s:recall-8"
@@ -24399,7 +24398,7 @@
     "id": "ch100-study-recall-11",
     "chapter": "100",
     "front": "How do hypothyroid and hyperthyroid myopathy differ on serum CK, and what distinguishes oculopharyngeal muscular dystrophy (OPMD)?",
-    "back": "Hypothyroid myopathy usually raises CK (pseudomyotonia), whereas hyperthyroid CK is paradoxically normal/minimal; AD OPMD (PABPN1, 5th–6th decade) causes ptosis/dysphagia before limb weakness. (pp. 1596–1597)",
+    "back": "Hypothyroid myopathy usually raises CK (pseudomyotonia), whereas hyperthyroid CK is paradoxically normal/minimal; autosomal dominant OPMD (PABPN1, 5th–6th decade) causes ptosis/dysphagia before limb weakness. (pp. 1596, 1599)",
     "questionIds": [],
     "recallKeys": [
       "100s:recall-11"
@@ -24425,7 +24424,7 @@
     "id": "ch100-study-recall-13",
     "chapter": "100",
     "front": "What are the mandatory entry criteria and score thresholds of the 2012 EULAR/ACR PMR classification criteria?",
-    "back": "Mandatory: age ≥50, bilateral shoulder aching, abnormal ESR/CRP; ≥4/6 (no US) or ≥5/8 (US) (stiffness >45min +2, hip +1, RF/CCP− +2, other-joints− +1). (pp. 1601–1602)",
+    "back": "Mandatory: age ≥50, bilateral shoulder aching, abnormal ESR/CRP; ≥4/6 (no ultrasound) or ≥5/8 (with ultrasound) (stiffness >45min +2, hip +1, RF/CCP− +2, other-joints− +1). (pp. 1601–1602)",
     "questionIds": [],
     "recallKeys": [
       "100s:recall-13"
@@ -24451,7 +24450,7 @@
     "id": "ch100-study-recall-15",
     "chapter": "100",
     "front": "What are the 1990 ACR GCA criteria, what temporal artery biopsy length is needed, and how do standard initial steroids differ from dosing for active visual symptoms?",
-    "back": "≥3/5: age ≥50, new headache, TA tenderness/low pulse, ESR ≥50, abnormal biopsy (≥1cm/>2cm ideal); prednisone 1mg/kg (40–60mg/d) vs IV methylprednisolone 15mg/kg (1,000mg/d) for visual symptoms. (pp. 1604–1605)",
+    "back": "≥3/5: age ≥50, new headache, temporal artery tenderness/low pulse, ESR ≥50, abnormal biopsy (≥1cm/>2cm ideal); prednisone 1mg/kg (40–60mg/d) vs IV methylprednisolone 15mg/kg (1,000mg/d) for visual symptoms. (pp. 1604–1605)",
     "questionIds": [],
     "recallKeys": [
       "100s:recall-15"
