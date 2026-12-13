@@ -114,7 +114,7 @@ Update rules and measurable checks in the same change. Keep one supported tool p
 
 Fast mode: build, check once, deploy. No new guards, sweeps, review rounds or checker agents unless the reader asks; state the time cost before proposing any extra check.
 
-**Stop before merge.** Send the reader matched 360 px phone images for every claimed fix, live on the left and candidate on the right. The release owner verifies the exact head. Merge only after the reader has explicitly said to proceed.
+**Stop before merge.** Send the reader matched 360 px phone images for every claimed fix, live on the left and candidate on the right. The release owner verifies the exact head. Question batches (question data and their generated files only) merge on the release owner's own read of every changed item once the images are sent and saved in `Downloads\Claude outputs`; code, checker and rule changes merge only after the reader has explicitly said to proceed (Eias's ruling, 13.12.2026). Harrison review practice items are skipped for now.
 
 ## Verification
 
