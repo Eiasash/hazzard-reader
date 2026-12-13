@@ -24,7 +24,7 @@ Synovial T-cell activation drives pannus formation, localized osteoporosis, bony
 
 ### Classification and serology
 
-The 2010 American College of Rheumatology/European League Against Rheumatism (ACR/EULAR) criteria enable earlier diagnosis without late erosions or nodules. Entry requires **at least 1 joint** with definite clinical synovitis. Synovitis must not be better explained by systemic lupus erythematosus (SLE), psoriatic arthritis, or crystal arthritis. Joint pain or positive serology without objective swelling never qualifies.
+The 2010 American College of Rheumatology/European League Against Rheumatism (ACR/EULAR) criteria enable earlier diagnosis without late erosions or nodules. Entry requires **at least 1 joint** with definite clinical synovitis. Synovitis must not be better explained by systemic lupus erythematosus (SLE), psoriatic arthritis, or crystal arthritis. Joint pain or positive serology without objective swelling does not qualify.
 
 **Rheumatoid arthritis classification criteria and point scoring**
 
@@ -43,7 +43,7 @@ The 2010 American College of Rheumatology/European League Against Rheumatism (AC
 
 **How to read 2010 ACR/EULAR rheumatoid arthritis scoring (0–10)**
 
-- **Mandatory entry gate & cutoff:** requires **≥1 joint with definite clinical synovitis** not better explained by another disease (pain or positive serology without swelling **never** qualifies); a total of **≥6/10** classifies definite RA.
+- **Mandatory entry gate & cutoff:** requires **≥1 joint with definite clinical synovitis** not better explained by another disease (pain or positive serology without swelling does **not** qualify); a total of **≥6/10** classifies definite RA.
 - **Point drivers:** small joints weigh much heavier than large joints (>10 joints with ≥1 small = **5 pts**), and high-positive RF or ACPA (>3× ULN = **3 pts**) plus abnormal CRP/ESR (1 pt) and duration ≥6 weeks (1 pt) quickly cross 6.
 - **Geriatric caveat:** validation cohorts averaged age 46–58; **anti-CCP** stays stable with normal aging (unlike RF) and reaches 88%–96% specificity.
 
@@ -53,7 +53,7 @@ Weighted equally with rheumatoid factor (RF), **anti-cyclic citrullinated peptid
 
 ### Geriatric evaluation and laboratory testing
 
-Older adults often report stiffness rather than pain. Assess cognition, function, social support, falls, continence, and sensory loss at baseline. Family history is less informative in late-onset RA. Key geriatric mimics include:
+Assess cognition, function, social support, falls, continence, and sensory loss at baseline. Family history is less informative in late-onset RA. Key geriatric mimics include:
 
 - **Rheumatic mimics:** polymyalgia rheumatica (PMR), inflammatory osteoarthritis, crystal arthritis, malignancy-associated arthritis, and late-onset spondyloarthropathy.
 - **Systemic mimics:** hypothyroidism, hyperparathyroidism, diabetic cheiroarthropathy, amyloidosis, and edematous scleroderma.
@@ -61,11 +61,11 @@ Older adults often report stiffness rather than pain. Assess cognition, function
 
 **Class IV functional status** limits self-care, vocational, and avocational tasks. Its survival matches multivessel coronary artery disease or stage IV Hodgkin lymphoma. Composite tools include Disease Activity Score in 28 Joints, Clinical and Simplified Disease Activity Indices, and Health Assessment Questionnaire.
 
-Baseline tests include a complete blood count, liver and renal panels, RF, anti-CCP, ESR, and CRP. Markedly elevated RF warrants checking for cryoglobulinemia. Antinuclear antibody (ANA)-positive or sicca presentations suggest severe disease or secondary Sjögren syndrome. Track activity with **ESR or CRP** over serial RF or anti-CCP, as newer biomarker panels lack proven value.
+Baseline tests include a complete blood count, liver and renal panels, RF, anti-CCP, ESR, and CRP. Markedly elevated RF warrants checking for cryoglobulinemia. Antinuclear antibody (ANA)-positive or sicca presentations suggest severe disease or secondary Sjögren syndrome. Track activity with **ESR or CRP** rather than changes in RF titer; newer biomarker panels only complement clinical judgment and are unproven in older patients.
 
 ### Radiographic evaluation
 
-Patients with RA lasting over 10 years risk **atlantoaxial (C1–C2) instability**. Obtain cervical films before endotracheal intubation, because neck extension can compress the brainstem or spinal cord. RA rarely affects the thoracic or lumbar spine.
+Patients with RA lasting over 10 years risk **atlantoaxial (C1–C2) instability**. Obtain cervical films before endotracheal intubation, because neck extension can compress the brainstem or spinal cord.
 
 ![Figure 101-3: Radiographic atlantoaxial subluxation, bare-area erosions, and advanced hand rheumatoid arthritis (p. 1612)](hazzard8e_ch101_figure101-3.webp)
 
@@ -73,7 +73,7 @@ Early radiographs show periarticular osteoporosis and bare-area erosions. Isolat
 
 ### Extra-articular disease
 
-Extra-articular disease reflects chronic seropositive RA rather than late onset itself. It especially affects older men with high RF. Subcutaneous **rheumatoid nodules** occur over pressure points in up to 40% of seropositive White patients. They do not track disease activity and may enlarge during methotrexate therapy.
+Subcutaneous **rheumatoid nodules** occur over pressure points in up to 40% of seropositive White patients. They do not track disease activity and may enlarge during methotrexate therapy.
 
 **Extra-articular rheumatoid arthritis features and clinical patterns**
 
@@ -127,7 +127,7 @@ Modern RA care uses early **treat-to-target** therapy aiming for clinical remiss
 
 Disease-modifying antirheumatic drugs (DMARDs) divide into conventional synthetic (csDMARDs), biologic (bDMARDs), and targeted synthetic (tsDMARDs) classes. In DMARD-naive moderate-to-high activity RA, 2021 ACR guidelines strongly prefer **methotrexate monotherapy** without glucocorticoids. Start methotrexate orally and switch subcutaneously if needed. In low activity, prefer hydroxychloroquine over other csDMARDs, sulfasalazine over methotrexate, and methotrexate over leflunomide.
 
-> Current practice (not the book): The 2025 European Alliance of Associations for Rheumatology update favors initial methotrexate with short-term bridging glucocorticoids. It adds a biologic after 3 to 6 months if needed.
+> Current practice (not the book): The 2025 European Alliance of Associations for Rheumatology (EULAR) update favors initial methotrexate with short-term bridging glucocorticoids. It adds a biologic after 3 to 6 months if needed — EULAR RA recommendations (Smolen et al.), 2026.
 
 If maximally tolerated methotrexate fails, add a bDMARD or tsDMARD rather than oral triple therapy. Oral triple therapy combines methotrexate, hydroxychloroquine, and sulfasalazine. When one biologic fails, guidelines advise switching mechanism classes. After **at least 6 months** at target, continue full therapy rather than reducing or stopping drugs.
 
@@ -145,9 +145,9 @@ Comorbidities guide targeted drug choices in older adults. In **New York Heart A
 
 - **Subcutaneous nodules, mild stable lung disease, or uncomplicated fatty liver:** prefer methotrexate.
 - **Lymphoproliferative disorders:** prefer rituximab.
-- **Nontuberculous mycobacterial (NTM) lung disease:** prefer abatacept.
+- **Nontuberculous mycobacterial (NTM) lung disease:** add a csDMARD rather than a bDMARD or tsDMARD; if a biologic is needed, prefer abatacept.
 - **Hepatitis B virus (HBV) infection:** give antiviral prophylaxis.
-- **Serious infection within 12 months:** add a csDMARD rather than starting glucocorticoids.
+- **Serious infection within 12 months:** add a csDMARD rather than a bDMARD or tsDMARD, and avoid starting or escalating glucocorticoids.
 
 ### Conventional, biologic, and targeted DMARDs
 
@@ -157,30 +157,26 @@ Biologics act within weeks across seropositive and seronegative RA and may relie
 
 | Agent or class | Mechanism and dosing | Key toxicities and cautions |
 | :--- | :--- | :--- |
-| Methotrexate | Dihydrofolic acid reductase inhibitor (oral, subcutaneous, intramuscular with folic acid) | Cytopenia, hepatotoxicity, pneumonitis, oral ulcers, avoid if estimated glomerular filtration rate (eGFR) ≤30 mL/min |
+| Methotrexate | Dihydrofolic acid reductase inhibitor (oral, subcutaneous, intramuscular with folic acid) | Cytopenia, hepatotoxicity, pneumonitis, oral ulcers |
 | Hydroxychloroquine | Antimalarial (5 mg/kg/day) | Retinal toxicity, QT prolongation, avoid in macular degeneration or dense cataracts |
-| Sulfasalazine | Conventional synthetic DMARD | Leukopenia, gastrointestinal upset, rash, check glucose-6-phosphate dehydrogenase (G6PD), avoid in sulfa allergy |
+| Sulfasalazine | Conventional synthetic DMARD | Leukopenia, gastrointestinal upset, rash, avoid in sulfa allergy |
 | Leflunomide | Pyrimidine synthesis inhibitor (14-day half-life) | Diarrhea, reversible alopecia, elevated transaminases, requires cholestyramine washout |
 | TNF inhibitors (etanercept, infliximab, adalimumab, certolizumab pegol, golimumab) | Subcutaneous or intravenous TNF blockade | Serious, fungal, tuberculosis (TB), and NTM infections, NYHA class III/IV heart failure, rare demyelination |
 | Abatacept | Cytotoxic T-lymphocyte antigen 4 fusion blocking CD28–CD80/86 | Infections, maltose falsely elevates some glucometers |
 | Anakinra | Daily subcutaneous IL-1 receptor antagonist | Injection-site reactions, infections, renal dose adjustment |
-| Tocilizumab | Humanized anti-IL-6 receptor antibody | Elevated low-density lipoprotein cholesterol, neutropenia, thrombocytopenia, transaminitis, bowel perforation |
+| Tocilizumab | Humanized anti-IL-6 receptor antibody | Elevated low-density lipoprotein cholesterol, neutropenia, thrombocytopenia, transaminitis, bowel perforation (Hazzard's cell is blank; tocilizumab FDA label) |
 | Rituximab | Chimeric anti-CD20 (pair with methotrexate) | Infections, HBV reactivation, blunted vaccines, rare progressive multifocal leukoencephalopathy |
 | JAK inhibitors (tofacitinib, baricitinib, upadacitinib) | Oral targeted synthetic DMARDs | Elevated lipids, herpes zoster, infections, gastrointestinal perforation |
 
 Avoid tocilizumab in diverticulitis because of bowel perforation risk. **Rituximab** treats refractory RA, rheumatoid vasculitis, RA-interstitial lung disease, and hepatitis C virus cryoglobulinemia. Because rituximab depletes B cells and immunoglobulins, consider *Pneumocystis jirovecii* prophylaxis.
 
-> Current practice (not the book): Cap hydroxychloroquine at ≤5 mg/kg/day actual weight (<400 mg/day in severe obesity). Obtain baseline retinal imaging and start early annual screening in high-risk or older patients.
-
-> Current practice (not the book): Tofacitinib raised major cardiovascular events and cancer versus TNF inhibitors in ORAL Surveillance. Israeli safety guidance reserves baricitinib for adults ≥65 years lacking suitable alternatives.
+> Current practice (not the book): Tofacitinib raised major adverse cardiovascular events versus TNF inhibitors in RA patients aged 50 or older with a cardiovascular risk factor (ORAL Surveillance) — Xeljanz (tofacitinib) FDA label, read 2026.
 
 ### Pre-biologic screening, biologic safety, and comorbidities
 
-Older adults with RA experience higher overall and serious infection rates. Before anticytokine therapy, screen all patients for **latent TB**. Use a Mantoux tuberculin skin test or interferon-gamma release assay plus a chest radiograph. Treat latent TB at least 1 month before anti-TNF therapy, and screen for HBV before anti-TNF or rituximab.
+Older adults with RA experience higher overall and serious infection rates. Before anticytokine therapy, screen all patients for **latent TB**. Use a Mantoux tuberculin skin test or interferon-gamma release assay plus a chest radiograph. Screen for HBV before anti-TNF or rituximab.
 
 Limit annual TB rescreening to high-exposure settings. One older meta-analysis cited in Hazzard reported a fourfold malignancy rate with TNF inhibitors.
-
-> Current practice (not the book): Bongartz et al. reported a pooled odds ratio of 3.3 (not fourfold) in short-term trials. Large registries consider TNF-inhibitor cancer risk controversial rather than established.
 
 Apply the **CONSIDER** checklist before initiating biologic therapy. It structures baseline screening, atypical infection vigilance, and end-of-life tailoring.
 
@@ -197,7 +193,7 @@ Apply the **CONSIDER** checklist before initiating biologic therapy. It structur
 | **E**valuate | Monitor patients closely during treatment |
 | **R**emaining lifespan | Favor steroids or rapid biologics with home monitoring near end of life |
 
-**Cardiovascular disease** is the leading cause of death in autoimmune disorders. Myocardial infarction prognosis in RA resembles diabetes. Prevent osteoporosis with calcium, vitamin D, and antiresorptives, assessing fracture risk if taking ≥2.5 mg/day steroids past 3 months. Multimorbidity reduces remission in older adults, whereas smoking cessation lowers activity and may delay seropositive RA.
+**Cardiovascular disease** is the leading cause of death in autoimmune disorders. Assess fracture risk in anyone taking glucocorticoids ≥2.5 mg/day (American College of Rheumatology glucocorticoid-induced osteoporosis guideline, 2022). Smoking cessation is associated with lower RA activity and may delay seropositive RA.
 
 ### Glucocorticoids and immunizations
 
@@ -211,19 +207,19 @@ Continuous use for 6 months | 46% | p. 1618
 Continuous use for 3 years | 100% | p. 1618
 ```
 
-Intra-articular injections help avoid systemic flares in diabetes, osteoporosis, or heart failure. Nighttime time-release prednisone relieves morning stiffness. Whether older DMARD-treated patients with chronic lung disease need *Pneumocystis jirovecii* prophylaxis remains unclear.
+Intra-articular steroid injections may be safer than oral glucocorticoids in poorly controlled diabetes, severe osteoporosis, or heart failure. Nighttime time-release prednisone relieves morning stiffness. Whether older DMARD-treated patients with chronic lung disease need *Pneumocystis jirovecii* prophylaxis remains unclear.
 
-Vaccinate ideally before DMARDs or biologics, especially rituximab. Active RA, biologics, prednisone, and hydroxychloroquine all raise herpes zoster risk. Hazzard recommends 13-valent pneumococcal conjugate vaccine (PCV13) over 23-valent pneumococcal polysaccharide vaccine (PPSV23) alone. Follow these key vaccine rules:
+Vaccinate ideally before DMARDs or biologics, especially rituximab. Active RA, biologics, prednisone, and hydroxychloroquine all raise herpes zoster risk. Hazzard recommends the 13-valent pneumococcal conjugate vaccine (PCV13) for those who have not received it. Follow these key vaccine rules:
 
-- **Seasonal influenza:** vaccinate and **hold methotrexate for 2 weeks** if disease activity permits, or vaccinate immediately if active.
+- **Seasonal influenza:** vaccinate and **hold methotrexate for 2 weeks** afterward if disease activity permits; this may improve the vaccine response.
 - **Tetanus after rituximab:** give passive tetanus immunoglobulin instead of tetanus toxoid if rituximab was used within 24 weeks.
 - **Live vaccines:** avoid all live vaccines during biologic therapy.
 
-> Current practice (not the book): Israel replaced PCV13 with single-dose 20-valent pneumococcal conjugate vaccine (PCV20) for adults ≥65 and immunosuppressed ≥18 years. Give it ideally ≥2 weeks pre-therapy or ≥1 year after PCV13 or PPSV23.
+> Current practice (not the book): Israel replaced PCV13 with single-dose 20-valent pneumococcal conjugate vaccine (PCV20) for adults ≥65 and immunosuppressed ≥18 years. Give it ideally ≥2 weeks pre-therapy or ≥1 year after PCV13 or the 23-valent pneumococcal polysaccharide vaccine (PPSV23) — Ministry of Health pneumococcal vaccine guide, 2025.
 
-> Current practice (not the book): Israel's Ministry of Health recommends two recombinant zoster vaccine doses separated by 2 to 6 months. Start at age 18 for specified immunocompromising conditions or treatments.
+> Current practice (not the book): Israel's Ministry of Health offers the two-dose recombinant zoster vaccine from age 18 to immunosuppressed adults; the label spaces the doses 2 to 6 months apart — Ministry of Health shingles vaccine page; Shingrix FDA label, 2026.
 
-<p class="section-sources">Sources: <a href="?chapter=101#p1613">Hazzard pp. 1613–1619</a>; <a href="?chapter=101#book-table-101-4">Table 101-4</a>; <a href="?chapter=101#book-table-101-5">Table 101-5</a>; <a href="?chapter=101#book-table-101-6">Table 101-6</a>; George et al. Ann Intern Med 2020.</p>
+<p class="section-sources">Sources: <a href="?chapter=101#p1613">Hazzard pp. 1613–1619</a>; <a href="?chapter=101#book-table-101-4">Table 101-4</a>; <a href="?chapter=101#book-table-101-5">Table 101-5</a>; <a href="?chapter=101#book-table-101-6">Table 101-6</a>; George et al. Ann Intern Med 2020 (not read); ACR glucocorticoid-induced osteoporosis guideline 2022; EULAR RA 2026; Xeljanz FDA label; Ministry of Health pneumococcal guide 2025 and shingles vaccine page.</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-089f5e7bee6ff0439beb7058,mcq-1e0a386f06ead1859e01f5c4">Asked 2x · 2024</a></p>
 
 ## Systemic lupus erythematosus and late-onset lupus
@@ -267,7 +263,7 @@ Glomerulonephritis | 24% | p. 1621
 
 The 2019 EULAR/ACR classification criteria are unvalidated in LOL. They require an **ANA titer ≥1:80** plus clinical, renal, immunologic, and complement domains. Low-titer ANA appears in up to one-third of older adults, giving poor specificity. Specific anti-double-stranded DNA (31% to 86%) and anti-Smith (0% to 24%) antibodies are often negative.
 
-> Current practice (not the book): Table 101-7 omits weighted scoring (≥10 points plus ≥1 clinical criterion; class III or IV nephritis alone scores 10). It also limits neuropsychiatric disease to delirium, psychosis, or seizures and excludes peritonitis.
+> Current practice (not the book): Table 101-7 omits the weighting: after the ANA ≥1:80 entry criterion, items score 2 to 10 points and ≥10 points classifies SLE — EULAR/ACR SLE criteria (Aringer et al.), 2019.
 
 Long-term antimalarials are foundational, using compounded **quinacrine** if hydroxychloroquine is precluded. Avoid nonsteroidal anti-inflammatory drugs (NSAIDs) in renal lupus. Reserve systemic steroids for severe disease, giving intravenous methylprednisolone 1 g/day up to 3 days in fulminant flares. Do not withhold cyclophosphamide, mycophenolate mofetil, azathioprine, or rituximab for major organ disease.
 
@@ -277,9 +273,9 @@ Overall cancer risk may be lower in LOL, except for non-Hodgkin lymphoma (NHL). 
 - **Voclosporin:** oral calcineurin inhibitor for lupus nephritis.
 - **Anifrolumab:** anti-type I interferon receptor therapy for extrarenal SLE.
 
-> Current practice (not the book): Advise hydroxychloroquine ≤5 mg/kg/day actual weight unless contraindicated and keep glucocorticoids ≤5 mg/day or off. Use early triple therapy with renin-angiotensin blockade in lupus nephritis.
+> Current practice (not the book): Give hydroxychloroquine 5 mg/kg actual body weight daily to all patients with lupus and keep maintenance glucocorticoids ≤5 mg/day or off. For active lupus nephritis, anchor on glucocorticoids with mycophenolate or low-dose intravenous cyclophosphamide, and consider adding belimumab or a calcineurin inhibitor — EULAR SLE recommendations (Fanouriakis et al.), 2024.
 
-<p class="section-sources">Sources: <a href="?chapter=101#p1619">Hazzard pp. 1619–1622</a>; <a href="?chapter=101#book-table-101-7">Table 101-7</a>; <a href="?chapter=101#book-table-101-8">Table 101-8</a>; <a href="?chapter=101#book-figure-101-4">Figure 101-4</a></p>
+<p class="section-sources">Sources: <a href="?chapter=101#p1619">Hazzard pp. 1619–1622</a>; <a href="?chapter=101#book-table-101-7">Table 101-7</a>; <a href="?chapter=101#book-table-101-8">Table 101-8</a>; <a href="?chapter=101#book-figure-101-4">Figure 101-4</a>; EULAR/ACR SLE criteria 2019; EULAR SLE recommendations 2024</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;q=mcq-5bd556826b1d81bb1416aceb">Asked 1x · 2023</a></p>
 
 ## Sjögren syndrome
@@ -301,7 +297,7 @@ Roughly 60% of patients develop **extraglandular disease**, most often nonerosiv
 - **Endocrine:** autoimmune thyroid disease in 13% to 45%.
 - **Renal (~10%):** interstitial nephritis, renal tubular acidosis, glomerulonephritis, and kidney stones.
 
-> Current practice (not the book): Proximal renal tubular acidosis with Fanconi syndrome occurs. However, distal (type 1) renal tubular acidosis is the classic, more frequent defect in Sjögren nephritis.
+> Current practice (not the book): Proximal renal tubular acidosis with Fanconi syndrome occurs. However, distal (type 1) renal tubular acidosis is the defect classically associated with Sjögren disease, as Hazzard's own Table 101-9 lists — British Society for Rheumatology Sjögren guideline, 2025.
 
 Objective diagnosis combines sicca testing with autoimmunity. Serology characteristically shows polyclonal hypergammaglobulinemia. Typical autoantibodies include ANA (>75%), RF (>66%), anti-Ro (70%), and anti-La (40%).
 
@@ -320,13 +316,13 @@ Objective diagnosis combines sicca testing with autoimmunity. Serology character
 - **Classification threshold:** **≥4 points** across the 5 objective items classifies Sjögren syndrome.
 - **3-point anchors vs 1-point sicca tests:** **anti-SSA/Ro positivity (3 pts)** and **minor salivary gland biopsy focus score ≥1/4 mm² (3 pts)** carry the main weight — either anchor plus just **one** 1-point test (Schirmer ≤5 mm/5 min, unstimulated saliva ≤0.1 mL/min, or ocular staining ≥5) reaches **4 points**.
 
-> Current practice (not the book): The 2016 classification criteria use inclusive cutoffs. They cover Schirmer ≤5 mm/5 min, focus score ≥1/4 mm², unstimulated saliva ≤0.1 mL/min, and total score ≥4.
+> Current practice (not the book): The 2016 classification criteria use inclusive cutoffs. They cover Schirmer ≤5 mm/5 min, focus score ≥1/4 mm², unstimulated saliva ≤0.1 mL/min, and total score ≥4 — ACR/EULAR Sjögren criteria (Shiboski et al.), 2017.
 
 ### Management and lymphoma risk
 
-Dry-eye care uses **preservative-free artificial tears**, topical low-dose cyclosporine, and silicone or cautery punctal occlusion. Soft contact lenses help keratitis filamentosa, alongside night goggles. Oral muscarinic agonists such as pilocarpine 5 mg or cevimeline 30 mg stimulate saliva. Ophthalmic pilocarpine drops treat glaucoma, not dry eye.
+Dry-eye care uses **preservative-free artificial tears**, topical low-dose cyclosporine, and silicone or cautery punctal occlusion. Soft contact lenses help keratitis filamentosa, alongside night goggles. Oral muscarinic agonists such as pilocarpine or cevimeline may help dry mouth.
 
-Dry-mouth care uses humidification, smoking cessation, fluoride care, sugar-free gum, and prolonged nystatin for candidiasis. Artificial saliva rarely helps, and stopping anticholinergic drugs is essential. **Anti-TNF agents are not recommended** for dry eyes or sicca in primary Sjögren, because trials were negative.
+Dry-mouth care uses humidification, smoking cessation, fluoride care, sugar-free gum, and prolonged nystatin for candidiasis. Artificial saliva rarely helps, and stopping anticholinergic drugs is essential. **Anti-TNF agents are not recommended** for sicca symptoms in primary Sjögren (Sjögren's Syndrome Foundation, 2016).
 
 **Sjögren syndrome management by clinical target**
 
@@ -339,7 +335,7 @@ Dry-mouth care uses humidification, smoking cessation, fluoride care, sugar-free
 
 Sjögren carries the highest lymphoma risk among autoimmune diseases, historically 44 times controls. Chronic B-cell stimulation with t(14;18) often drives extranodal marginal zone lymphoma. A monoclonal IgM spike followed by hypogammaglobulinemia and disappearing autoantibodies signals malignant transformation.
 
-<p class="section-sources">Sources: <a href="?chapter=101#p1622">Hazzard pp. 1622–1624</a>, <a href="?chapter=101#p1626">p. 1626</a>; <a href="?chapter=101#book-table-101-9">Table 101-9</a></p>
+<p class="section-sources">Sources: <a href="?chapter=101#p1622">Hazzard pp. 1622–1624</a>, <a href="?chapter=101#p1626">p. 1626</a>; <a href="?chapter=101#book-table-101-9">Table 101-9</a>; ACR/EULAR Sjögren criteria 2017; BSR Sjögren guideline 2025</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;q=mcq-dc6cb801b618efb366d202a9">Asked 1x · 2026</a></p>
 
 ## Drug-induced lupus
@@ -366,7 +362,7 @@ Classic DIL is milder than idiopathic SLE, with infrequent renal, neuropsychiatr
 
 ### Metastatic arthritis and paraneoplastic syndromes
 
-Extensive **occult malignancy** screening is not recommended without worsening nocturnal back pain, fever, or weight loss. Metastatic lung or breast arthritis usually targets two to five large joints like knees or hips. Multiple myeloma causes lytic lesions and light-chain amyloidosis in 15% of patients. It produces symmetric small-joint arthritis and the classic shoulder pad sign.
+Extensive **occult malignancy** screening is not recommended without worsening nocturnal back pain, fever, or weight loss. Metastatic lung or breast arthritis is usually mono- or oligoarticular (up to five joints), most often large joints such as knees or hips. Multiple myeloma causes lytic lesions and light-chain amyloidosis in 15% of patients. It produces symmetric small-joint arthritis and the classic shoulder pad sign.
 
 **Paraneoplastic rheumatic syndromes and cancer associations**
 
@@ -411,7 +407,7 @@ Up to half of women taking aromatase inhibitors develop arthralgias. Taxanes cau
 
 Global Rheumatology Alliance data link older age, multimorbidity, and **high-dose glucocorticoids** to worse COVID-19 hospitalization and survival outcomes. Prioritize nonlive messenger RNA (mRNA) vaccines over viral-vector vaccines, which risk thrombosis with thrombocytopenia. Give a third primary dose at least 28 days later in immunosuppressed patients.
 
-> Current practice (not the book): COVID-19 symptoms usually start 2 to 14 days after exposure, not later. Trials (RECOVERY, REMAP-CAP) proved tocilizumab improves survival in hypoxic or critical disease, whereas hydroxychloroquine failed.
+> Current practice (not the book): In the RECOVERY trial, tocilizumab lowered 28-day mortality in hospitalized COVID-19 patients, and it is approved for those on systemic corticosteroids who need oxygen or ventilation — Actemra (tocilizumab) FDA label, read 2026.
 
 **Peri-vaccination timing for immunomodulators in rheumatic disease**
 
@@ -427,7 +423,7 @@ Global Rheumatology Alliance data link older age, multimorbidity, and **high-dos
 
 Continue **hydroxychloroquine** uninterrupted around vaccination. Hold acetaminophen or NSAIDs only during the 24 hours before injection. Hold conventional or targeted immunosuppressants for 1 to 2 weeks post-vaccine only when disease stability permits.
 
-<p class="section-sources">Sources: <a href="?chapter=101#p1627">Hazzard pp. 1627–1628</a>; <a href="?chapter=101#book-table-101-11">Table 101-11</a></p>
+<p class="section-sources">Sources: <a href="?chapter=101#p1627">Hazzard pp. 1627–1628</a>; <a href="?chapter=101#book-table-101-11">Table 101-11</a>; Actemra FDA label</p>
 
 ## Book quirks
 
@@ -452,12 +448,12 @@ Continue **hydroxychloroquine** uninterrupted around vaccination. Hold acetamino
 | Measure | Value | Page / Asked |
 | :--- | :--- | :--- |
 | Methotrexate after flu vaccine | Hold 2 weeks post-vaccine if RA activity permits | [p. 1619](?chapter=101#p1619) · 2024 |
-| Anti-cyclic citrullinated peptide (anti-CCP) | 70%–78% sensitivity (= immunoglobulin M RF); 88%–96% specificity (>RF); age-stable | [p. 1608](?chapter=101#p1608) · 2024 |
-| 2010 RA classification criteria | ≥1 synovitic joint (no better explanation) + ≥6/10 points (American College of Rheumatology/European League Against Rheumatism [ACR/EULAR]; untested >60 years) | [p. 1607](?chapter=101#p1607), [p. 1608](?chapter=101#p1608) · 2024 |
-| 2010 ACR/EULAR point weights | Joints 0/1/2/3/5 (1 large, 2–10 large, 1–3 small, 4–10 small, >10); serology 0/2/3; C-reactive protein/ESR 1; ≥6 weeks 1 | [p. 1608](?chapter=101#p1608) · 2024 |
+| Anti-cyclic citrullinated peptide (anti-CCP) | 70%–78% sensitivity (= immunoglobulin M rheumatoid factor [RF]); 88%–96% specificity (>RF); age-stable | [p. 1608](?chapter=101#p1608) · 2024 |
+| 2010 rheumatoid arthritis (RA) classification criteria | ≥1 synovitic joint (no better explanation) + ≥6/10 points (American College of Rheumatology/European League Against Rheumatism [ACR/EULAR]; untested >60 years) | [p. 1607](?chapter=101#p1607), [p. 1608](?chapter=101#p1608) · 2024 |
+| 2010 ACR/EULAR point weights | Joints 0/1/2/3/5 (1 large, 2–10 large, 1–3 small, 4–10 small, >10); serology 0/2/3; C-reactive protein/erythrocyte sedimentation rate (ESR) 1; ≥6 weeks 1 | [p. 1608](?chapter=101#p1608) · 2024 |
 | Classical RF in normal aging | Rises >60 years; reaches 30% by age 90 | [p. 1610](?chapter=101#p1610) · 2024 |
-| LORA presentation | Onset >60 years; ~1:1 ratio; acute 2–6 large proximal joints | [p. 1610](?chapter=101#p1610) · 2023 |
-| LOL onset and share | Onset >55 years (~10% of systemic lupus erythematosus) | [p. 1619](?chapter=101#p1619) · 2023 |
+| Late-onset RA (LORA) presentation | Onset >60 years; ~1:1 ratio; acute 2–6 large proximal joints | [p. 1610](?chapter=101#p1610) · 2023 |
+| Late-onset lupus (LOL) onset and share | Onset >55 years (~10% of systemic lupus erythematosus) | [p. 1619](?chapter=101#p1619) · 2023 |
 | LOL ratio and excess features | ~4:1 female (vs 9:1 younger); cytopenias 45%, interstitial pneumonitis 41%, serositis 32% | [p. 1621](?chapter=101#p1621) · 2023 |
 | RA prevalence and ratio | ~0.8% Western (0.2%–0.3% East Asia, Greece, Africa; up to 7% indigenous); 2–3:1 female (~5% women >55 years) | [p. 1608](?chapter=101#p1608) |
 | Inflammatory synovial fluid | 2,000–20,000 white blood cells/µL (printed /mL) | [p. 1608](?chapter=101#p1608) |
@@ -466,7 +462,7 @@ Continue **hydroxychloroquine** uninterrupted around vaccination. Hold acetamino
 | Atlantoaxial (C1–C2) instability | RA >10 years; cervical radiographs pre-intubation | [p. 1612](?chapter=101#p1612) |
 | RA nodules and serositis | Nodules up to 40% (seropositive White patients); pleuritis/pericarditis 20%–30% | [p. 1613](?chapter=101#p1613) |
 | Hydroxychloroquine and leflunomide | Hydroxychloroquine 5 mg/kg/day (annual optical coherence tomography); leflunomide 14-day half-life (cholestyramine washout) | [p. 1614](?chapter=101#p1614) |
-| Disease-modifying antirheumatic drugs | Continue ≥6 months at target; avoid biologics if serious infection within 12 months; avoid anti-TNF in class III–IV heart failure | [p. 1616](?chapter=101#p1616) |
+| Disease-modifying antirheumatic drugs | Continue ≥6 months at target; serious infection within 12 months: add a conventional DMARD rather than a biologic; avoid anti-tumor necrosis factor (TNF) in class III–IV heart failure | [p. 1616](?chapter=101#p1616) |
 | Glucocorticoid infection risk | Short-term <3 months; prednisolone 5 mg/day serious infection +30% (3 months), +46% (6 months), +100% (3 years) | [p. 1618](?chapter=101#p1618) |
 | Tetanus after rituximab | Tetanus immunoglobulin if rituximab within prior 24 weeks | [p. 1619](?chapter=101#p1619) |
 | Lupus entry and aging ANA | ANA ≥1:80 (fever >38.3 °C, proteinuria >0.5 g/day); low-titer ANA may occur in up to 1/3 older adults; LOL anti-double-stranded DNA 31%–86%, anti-Smith 0%–24% | [p. 1620](?chapter=101#p1620) |
@@ -542,7 +538,7 @@ Continue **hydroxychloroquine** uninterrupted around vaccination. Hold acetamino
 
 <details class="study-self-check" data-check-key="101s:recall-7"><summary>Which mandatory infection screens must precede anticytokine (anti-TNF) and rituximab therapy in RA?</summary>
 
-<strong>Latent TB (TST/IGRA, CXR) before anti-TNF; viral hepatitis (especially HBV) before anti-TNF/rituximab</strong>—treat latent TB ≥1 month first to prevent reactivation. (<a href="?chapter=101#p1614">p. 1614</a>)
+<strong>Latent TB (TST/IGRA, CXR) before anti-TNF; viral hepatitis (especially HBV) before anti-TNF/rituximab</strong>. (<a href="?chapter=101#p1614">p. 1614</a>)
 
 </details>
 
@@ -584,7 +580,7 @@ Continue **hydroxychloroquine** uninterrupted around vaccination. Hold acetamino
 
 <details class="study-self-check" data-check-key="101s:recall-13"><summary>Which biologic class is NOT recommended for sicca symptoms in primary Sjögren syndrome, and what are the mainstays of dry-eye care?</summary>
 
-<strong>No anti-TNF; use preservative-free artificial tears, low-dose topical cyclosporine, punctal occlusion</strong> because anti-TNF trials failed (stop anticholinergics; use pilocarpine/cevimeline for dry mouth). (<a href="?chapter=101#p1623">p. 1623</a>)
+<strong>No anti-TNF; use preservative-free artificial tears, low-dose topical cyclosporine, punctal occlusion</strong> as the 2016 Sjögren's Syndrome Foundation guidance advises (stop anticholinergics; use pilocarpine/cevimeline for dry mouth). (<a href="?chapter=101#p1623">p. 1623</a>)
 
 </details>
 
