@@ -6,7 +6,7 @@ Confirm cognitive decline from baseline and test whether daily independence rema
 
 ## Epidemiology, risk factors and biology
 
-**Age** is the strongest risk factor for Alzheimer disease (AD), with late-onset disease (>65 yr) exceeding **95%** of cases and age-adjusted global dementia prevalence of 5%–9% above age 60 (>44 million affected worldwide; Israel: 1,316,700 residents ≥65 yr, 13.3% — Central Bureau of Statistics, end-2025; diagnosed dementia in 8.4% of those ≥65 and 32.5% of those ≥85 — Brookdale yearbook 2025, Ministry of Health data for 2019, an underestimate because many cases go undiagnosed).
+**Age** is the strongest risk factor for Alzheimer disease (AD), with late-onset disease (>65 yr) exceeding **95%** of cases and age-adjusted global dementia prevalence of 5%–9% above age 60 (>44 million affected worldwide; Israel: 1,316,700 residents ≥65 yr, 13.3% — Central Bureau of Statistics, end-2025; diagnosed dementia in 8.4% of those ≥65 and 32.5% of those ≥85 — Brookdale yearbook 2025, Ministry of Health data for 2019, an underestimate because many cases go undiagnosed). Mixed pathology is the rule rather than the exception: in older people, more than half of dementias have more than one cause.
 
 Younger-onset AD (<65 yr) includes autosomal dominant familial AD (**1%–5%** of cases; typical onset late 40s–early 50s). PSEN1 accounts for 78% of familial AD mutations (PSEN1: presenilin 1). APOE ε4: one copy increases AD risk fourfold, two copies 12-fold (APOE: apolipoprotein E).
 
@@ -25,7 +25,7 @@ Hazzard notes that about **one-third of Alzheimer disease (AD) cases** worldwide
 
 **Neuropathology:** Direct neuronal and synaptic loss causes dementia (heaviest in hippocampus, posterior cingulate, corpus callosum), while 10%–30% of clinically diagnosed patients lack AD pathology. Hallmarks are extracellular **amyloid-β (Aβ) plaques**, intraneuronal **tau neurofibrillary tangles**, and coexisting **cerebral amyloid angiopathy (80%–90%** of AD brains; lobar hemorrhage/microbleeds). Toxic Aβ generation requires **β-secretase (BACE1, rate-limiting)** then γ-secretase, whereas α-secretase cleavage prevents Aβ formation.
 
-<p class="section-sources">Sources: <a href="?chapter=59#p893">Hazzard pp. 893–901</a>, <a href="?chapter=59#p906">pp. 906–908</a>; Livingston et al. Lancet 2020.</p>
+<p class="section-sources">Sources: <a href="?chapter=59#p893">Hazzard pp. 893–901</a>, <a href="?chapter=59#p906">pp. 906–908</a>; Livingston et al. Lancet 2020; Harrison 22e, p. 3489.</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-4bec111cf773419535c13cb7,mcq-68133d1fcd7810143b5b5659,mcq-6983d574baa602f3d7b1fc45,mcq-2a6291bad9a3b4e07c81b32e,mcq-d174954cc165e4a4bf4cb9e3,mcq-187eadc07d0f6464af5a1c18,mcq-cae00a287bb5d67f443b04bb,mcq-f1b068fb860ad775dde65af8,mcq-2ef61450ff3feeb769b59483,mcq-7c85e40d5ccc8aaa1481c211,mcq-41b2b9e9aed4c3e21ea1a031">Asked 11x · 2025, 2024, 2023, 2022, 2021, 2020</a></p>
 
 ## Clinical features and mild cognitive impairment
