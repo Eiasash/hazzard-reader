@@ -14829,7 +14829,7 @@
             "items": [
               "Tricyclics (amitriptyline, nortriptyline) work at low doses but bring anticholinergic confusion, urinary retention, constipation and tachycardia: avoid in older adults.",
               "Carbamazepine or oxcarbazepine: check sodium, drug levels, complete blood count, liver and renal tests; consider human leukocyte antigen (HLA)-B*15:02 and HLA-A*31:01 screening; carbamazepine induces cytochrome P450 (watch warfarin).",
-              "Avoid opioids with gabapentinoids or benzodiazepines. The hook's kidney cutoffs are current guidance, not the book."
+              "Avoid opioids with gabapentinoids or benzodiazepines. The kidney cutoffs in the hook come from the 2023 Beers Criteria."
             ]
           }
         ],
@@ -17685,13 +17685,13 @@
       },
       {
         "title": "GOLD COPD grades (1–4) & ABE",
-        "mnemonic": "The book stops at 50; the GOLD report adds a floor at 30 and sorts patients by flares into A, B, and E.",
+        "mnemonic": "GOLD FEV₁ steps 80–50–30: 1 ≥80%, 2 50–79%, 3 30–49%, 4 <30%; Group E = ≥1 moderate/severe flare last year (else A or B).",
         "page": "1244",
         "groups": [
           {
             "title": "",
             "items": [
-              "Not the book: GOLD splits severe into grade 3 (30%–49%) and grade 4 (below 30%), and places anyone with at least one moderate or severe flare last year in Group E (otherwise A or B)."
+              "GOLD grades post-bronchodilator FEV₁ as grade 1 ≥80%, grade 2 50%–79%, grade 3 30%–49% and grade 4 below 30% (very severe); Table 81-5 prints only three bands (≥80%, 50%–79%, <50%). Anyone with at least one moderate or severe flare last year is Group E (otherwise A or B)."
             ]
           }
         ],
@@ -17814,7 +17814,7 @@
           {
             "title": "",
             "items": [
-              "Five A's: Ask, Advise, Assess, Assist, Arrange. Exam answers follow the book's 13-valent then 23-valent pair; Israel now gives one 20-valent conjugate dose from 65 (Ministry of Health, 2025)."
+              "Five A's: Ask, Advise, Assess, Assist, Arrange. Hazzard gives 13-valent then 23-valent once; Israel now gives one 20-valent conjugate dose from 65 (Ministry of Health, 2025)."
             ]
           }
         ],
@@ -19461,7 +19461,7 @@
             "title": "",
             "items": [
               "Sequence: nothing by mouth, flatus tube and potassium plus magnesium correction, then neostigmine unless a relative contraindication (recent myocardial infarction, asthma, bradycardia, beta-blockers) applies, then endoscopic decompression, then polyethylene glycol against recurrence.",
-              "Current guidance (not the book): perforation risk rises beyond a cecum of 10 to 12 centimeters or 6 days of distension."
+              "Ischemia and perforation risk rises beyond a cecum of 10 to 12 centimeters or 6 days of distension (ASGE guideline, 2020)."
             ]
           }
         ],

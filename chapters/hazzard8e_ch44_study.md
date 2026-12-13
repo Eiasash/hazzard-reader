@@ -183,9 +183,9 @@ Address reversible triggers before escalating drugs. Follow these nonpharmacolog
 
 ```flow
 Evening leg urge relieved by movement: diagnose RLS clinically and check serum ferritin (p. 652)
-Serum ferritin <75 µg/L (IV iron evidence up to <300 µg/L in moderate-to-severe RLS)? (p. 652)
-yes: Start iron replacement (reserve IV iron for malabsorption) (p. 652)
-no: Consider α2δ ligand first-line or cautious dopamine agonist (p. 652)
+Serum ferritin <75 µg/L? (p. 652)
+yes: Start iron replacement; IV iron is usually reserved for malabsorption (p. 652)
+no: Consider α2δ ligand first-line or cautious dopamine agonist; newer evidence supports IV iron in moderate-to-severe RLS with ferritin <300 µg/L (p. 652)
 Augmentation on dopamine agonist (earlier onset or upper-body spread)? (p. 652)
 yes: Switch medication class (preferred) and switch SSRI/SNRI to bupropion (p. 653)
 no: Continue lowest effective dose plus exercise and trigger avoidance (p. 653)

@@ -299,7 +299,7 @@ Mixed AD and VaD pathology affects **20% to 40%** of dementia patients, amplifyi
 
 **Frontotemporal lobar degeneration (FTLD)** begins in the late 50s to early 60s, ranking second under age 65. Gradual behavioral or language decline spares memory early. Yet up to 75% of pathologically confirmed cases appear to meet clinical criteria for probable AD, and some subtypes are misdiagnosed early as psychiatric illness.
 
-Almost half of FTLD cases show tau inclusions. Others involve transactive response DNA-binding protein 43 (TDP-43) or fused in sarcoma (FUS, under 10%). Roughly 30% to 40% of cases are linked to mutations (Harrison 22e, p. 3486, puts autosomal dominant inheritance at only 10% to 20%), involving:
+Almost half of FTLD cases show tau inclusions. Others involve transactive response DNA-binding protein 43 (TDP-43) or fused in sarcoma (FUS, under 10%). Roughly 30% to 40% of cases are linked to mutations (p. 873), involving:
 
 - Granulin (*GRN*)
 - Microtubule-associated protein tau (*MAPT*)
@@ -307,7 +307,7 @@ Almost half of FTLD cases show tau inclusions. Others involve transactive respon
 
 ### Behavioral variant FTD and primary progressive aphasia
 
-Behavioral variant frontotemporal dementia (bvFTD) accounts for 50% to 60% of FTLD. Probable bvFTD adds functional decline plus disproportionate frontal or temporal involvement on imaging, or a pathogenic mutation. Early **MMSE** scores often stay normal, so rely on informant history plus set-shifting, fluency, and abstraction tests. Diagnosis requires at least three of six features:
+Behavioral variant frontotemporal dementia (bvFTD) accounts for 50% to 60% of FTLD. Probable bvFTD adds functional decline with frontal or temporal imaging atrophy; pathology or a mutation proves definite disease. Early **MMSE** scores often stay normal, so rely on informant history plus set-shifting, fluency, and abstraction tests. Diagnosis requires at least three of six features:
 
 - Disinhibition and apathy
 - Lost empathy and compulsions
@@ -347,7 +347,7 @@ Limbic-predominant age-related TDP-43 encephalopathy (LATE) mimics amnestic AD. 
 ```flow
 Insidious behavioral, language, or atypical motor decline around age 60: evaluate for frontotemporal lobar degeneration (FTLD) spectrum syndromes (p. 873)
 Is progressive behavioral/personality change the dominant early syndrome (rather than isolated primary progressive aphasia or an FTLD movement disorder) (pp. 873–874)?
-yes: Behavioral-variant FTD: disinhibition, apathy, lost empathy, compulsions, and hyperorality define possible bvFTD -> frontotemporal imaging atrophy or pathogenic mutation defines probable bvFTD (p. 873)
+yes: Behavioral-variant FTD: disinhibition, apathy, lost empathy, compulsions, and hyperorality define possible bvFTD -> functional decline with frontotemporal imaging atrophy defines probable bvFTD; pathology or a pathogenic mutation defines definite disease (p. 873)
 no: Classify language or movement FTLD syndrome: isolated early language loss is PPA — labored agrammatic PNFA (tau), lost word meaning semantic dementia (TDP-43), or word-finding pauses + poor sentence repetition + intact single words logopenic PPA; early falls + vertical gaze palsy suggests PSP; asymmetric apraxia + alien limb suggests CBS (pp. 873–874)
 ```
 
@@ -419,6 +419,7 @@ Cognitive test gain at 5 years (under 10%) | 10% | p. 876
 - Chapter prose states cholinesterase inhibitors are labeled only for early-to-moderate Alzheimer disease, whereas donepezil and the rivastigmine patch include severe disease (p. 870).
 - Under the 1-year rule, the text writes "motor symptoms occurring after the onset of dementia (or within one year of motor symptom onset)" rather than dementia occurring within 1 year of motor onset (p. 870).
 - Chapter prose counts a pathogenic mutation toward probable behavioral variant frontotemporal dementia, whereas the 2011 international consensus criteria (Rascovsky) class histopathology or a pathogenic mutation as definite frontotemporal lobar degeneration (p. 873).
+- Chapter prose links roughly 30% to 40% of FTLD cases to genetic mutations, whereas Harrison 22e (p. 3486) puts autosomal dominant inheritance at 10% to 20% (p. 873).
 - The opening sentence under prion diseases states they result from prion protein gene mutations and polymorphisms, contradicting the next sentence that cases can also be sporadic or infectious (p. 876).
 
 ## Key numbers

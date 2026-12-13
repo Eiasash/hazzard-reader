@@ -128,13 +128,13 @@ Age-adjusted criteria use the lower limit of normal (LLN, 5th percentile) or GLI
 
 | Diagnostic standard | Obstruction cutoff | Severity bands and older-adult performance |
 |---|---|---|
-| GOLD fixed | Post-bronchodilator FEV₁/FVC <0.70 | Percent predicted ≥80%, 50%–79%, <50% (37.7% labeled) |
+| GOLD fixed | Post-bronchodilator FEV₁/FVC <0.70 | Percent predicted ≥80%, 50%–79%, 30%–49%, <30% (37.7% labeled) |
 | ATS/ERS LLN | FEV₁/FVC <5th percentile | Legacy ≥70%, 50%–69%, <50% (stops at age 80, 19.2% labeled) |
 | GLI Z-score | FEV₁/FVC Z-score <−1.64 | Z ≥−1.64 mild, −1.64 to −2.55 moderate, <−2.55 severe (15.4% labeled) |
 
 **How to read COPD spirometry diagnostic standards (Table 81-5)**
 
-- **GOLD fixed (<0.70):** grades FEV₁ % predicted in **80–50 steps** (≥80% mild, 50%–79% moderate, <50% severe), but over-labels **37.7%** of older adults (mostly healthy never-smokers).
+- **GOLD fixed (<0.70):** grades FEV₁ % predicted in **80–50–30 steps** (≥80% mild, 50%–79% moderate, 30%–49% severe, <30% very severe), but over-labels **37.7%** of older adults (mostly healthy never-smokers).
 - **Age-adjusted LLN & GLI Z-score:** **GLI Z-score <−1.64** works up to age 95 (15.4% labeled; severe **<−2.55**) and better predicts symptoms, frailty, hospitalization, and death; ATS/ERS LLN stops at age 80.
 - **Exam trap (pseudo-normalization):** kyphosis, scoliosis, obesity, or respiratory muscle weakness lowers FVC, artificially **raising FEV₁/FVC** and masking true COPD.
 
@@ -276,7 +276,7 @@ Annual influenza vaccination cuts exacerbations. At age ≥65, the high-dose qua
 
 The textbook schedule gives the **13-valent conjugate vaccine (PCV13) followed once by the 23-valent polysaccharide vaccine (PPSV23)** after age 65, 6 to 12 months apart per Chapter 11, without repeating every 5 years. Skip *Haemophilus influenzae* type b vaccination for COPD alone.
 
-> Current practice (not the book): In Israel, one 20-valent conjugate (PCV20) dose is given to everyone ≥65 and to adults ≥18 with chronic airway disease including COPD — Ministry of Health pneumococcal vaccines guide, May 2025. GOLD favors PCV20 or PCV21 and one respiratory syncytial virus (RSV) vaccine dose for all adults ≥75 and those 50 to 74 with chronic heart or lung disease — GOLD 2027 Report.
+> Current practice (not the book): Israel recommends annual influenza vaccine (standard or high-dose at ≥65). Give one 20-valent conjugate (PCV20) dose to everyone ≥65 and to adults ≥18 with chronic airway disease including COPD. Discuss one respiratory syncytial virus (RSV) vaccine dose from age 60 (≥18 high risk, including COPD); adult RSV vaccines are outside the health basket — Ministry of Health influenza vaccines guide, August 2026; pneumococcal vaccines guide, May 2025; RSV vaccines guide, August 2026; winter preparedness circular 9/2026. GOLD favors PCV20 or PCV21 and one respiratory syncytial virus (RSV) vaccine dose for all adults ≥75 and those 50 to 74 with chronic heart or lung disease — GOLD 2027 Report.
 
 Smoking cessation slows lung decline and cuts exacerbations and mortality at **any age**, with young-adult quit rates. Use the 5 A's (Ask, Advise, Assess, Assist, Arrange) with medication at every visit. Offer hospitalized smokers nicotine replacement therapy (NRT) as needed to prevent withdrawal.
 
@@ -382,11 +382,11 @@ Diagnosis is clinical, so always rule out acute mimics. Targeted tests also guid
 
 - **Cardiopulmonary mimics:** Rule out pneumonia, pulmonary embolism, heart failure, and tracheobronchomalacia.
 - **Systemic mimics:** Rule out sepsis and anemia.
-- **Viral testing:** Obtain direct fluorescent antibody (DFA) or polymerase chain reaction (PCR) testing during flu season. Always treat influenza and severe acute respiratory syndrome coronavirus 2 (SARS-CoV-2) as causative. Otherwise a positive viral PCR does not prove causality, since stable patients can test positive.
+- **Viral testing:** Obtain direct fluorescent antibody (DFA) or polymerase chain reaction (PCR) testing during flu season so antiviral therapy can start. Always treat influenza and severe acute respiratory syndrome coronavirus 2 (SARS-CoV-2) as causative. Otherwise a positive viral PCR does not prove causality, since stable patients can test positive.
 - **Sputum cultures:** Skip routine cultures in uncomplicated flares. Reserve cultures for failed outpatient therapy or *Pseudomonas* risk (admission ≤3 months, ≥4 antibiotic courses/year, or severe obstruction).
 - **Biomarkers:** C-reactive protein (CRP) may help guide antibiotics. Procalcitonin is discouraged due to poor sensitivity in bronchitis and worse intensive care unit (ICU) outcomes.
 
-> Current practice (not the book): Hospitalized winter exacerbations call for molecular influenza testing and immediate empiric oseltamivir. GOLD 2027 defines flare onset over up to 14 days and grades severity using clinical Rome criteria — IDSA influenza guideline, 2019; GOLD 2027 Report.
+> Current practice (not the book): GOLD 2027 defines flare onset over up to 14 days and grades severity using clinical Rome criteria — GOLD 2027 Report.
 
 ### Acute pharmacologic management
 
@@ -420,7 +420,7 @@ Cover MRSA, *Pseudomonas*, and resistant gram-negatives in high-risk patients. R
 
 ### Oxygen, ventilation, discharge, and COVID-19
 
-Titrate oxygen to arterial oxygen saturation (SaO₂) >88% while watching for CO₂ retention. Start NPPV for impending hypercapnic failure (less effective with pneumonia), and use high-flow nasal oxygen post-extubation.
+Titrate oxygen to arterial oxygen saturation (SaO₂) >88% while watching for CO₂ retention. Do not withhold oxygen from a hypoxemic patient for fear of CO₂ retention. Start NPPV for impending hypercapnic failure (less effective with pneumonia), and use high-flow nasal oxygen post-extubation.
 
 Reserve intubation for severe failure aligned with care goals. Before discharge, arrange essential follow-up and transition steps:
 
@@ -428,7 +428,7 @@ Reserve intubation for severe failure aligned with care goals. Before discharge,
 - **Home support and devices:** Assess home oxygen or NIV, streamline inhalers, and involve pharmacist medication reconciliation.
 - **Goals of care:** Complete or update advance care planning.
 
-> Current practice (not the book): Give antibiotics for 5 to 7 days (≤5 days in outpatients) and prefer NIV over high-flow nasal therapy in hypercapnic failure — GOLD 2027 Report.
+> Current practice (not the book): Give antibiotics for 5 to 7 days (≤5 days in outpatients). Target acute oxygen saturation of 88% to 92% (Harrison 22e, p. 2259) and prefer NIV over high-flow nasal therapy in hypercapnic failure — GOLD 2027 Report.
 
 Coronavirus disease 2019 (COVID-19) does not clearly raise SARS-CoV-2 acquisition in COPD. However, infection increases hospitalization, ICU admission, respiratory failure, and possibly death. Continue baseline inhalers, monitor oxygenation, treat COVID-19 per guidance, and give messenger RNA (mRNA) vaccines.
 
@@ -469,7 +469,7 @@ Respiratory symptoms affect up to 98% of patients with advanced COPD. Yet measur
 | Anorexia (67%), nausea | Exclude constipation or obstruction, fortify diet | Mirtazapine if depressed, haloperidol after ondansetron/metoclopramide fail |
 | Pain (54%, text 20%–70%) | Treat musculoskeletal or chest discomfort | Acetaminophen, NSAIDs, or opioids (always add laxative) |
 | Fatigue (68%), constipation (44%) | Pacing, hydration, caregiver support | Prophylactic bowel regimen with any daily opioid |
-| Sleep (40%), mood (>90%) | Cognitive-behavioral therapy, CPAP/nocturnal O₂ | Antidepressants; benzodiazepines for anxiety and judicious hypnotics (trazodone, Z-drugs), with monitoring |
+| Sleep (40%), mood (>90%) | Cognitive-behavioral therapy, CPAP/nocturnal O₂ | Antidepressants; benzodiazepines and hypnotics only for refractory anxiety or insomnia in advanced disease, after non-drug measures, with close monitoring |
 
 ### Pharmacologic cautions
 
@@ -477,7 +477,7 @@ Early trials support oral sustained-release **morphine 10 to 30 mg** for refract
 
 For refractory nausea, exclude constipation or obstruction first, then use haloperidol after ondansetron and metoclopramide fail. Treat pain with acetaminophen or nonsteroidal anti-inflammatory drugs (NSAIDs).
 
-*Exam trap:* **Benzodiazepines do not reliably relieve dyspnea** and raise respiratory-failure risk alongside opioids. The book still lists benzodiazepines for anxiety and judicious Z-drugs (eszopiclone, zaleplon, zolpidem) for insomnia under close monitoring; add cognitive-behavioral therapy and relaxation techniques.
+*Exam trap:* **Benzodiazepines do not reliably relieve dyspnea** and raise respiratory-failure risk alongside opioids. Reserve them and hypnotics (including Z-drugs: eszopiclone, zaleplon, zolpidem) for refractory anxiety or insomnia in advanced disease, with close monitoring. Prefer cognitive-behavioral therapy and relaxation techniques first.
 
 > Current practice (not the book): A 2022 trial tested regular low-dose morphine (8 or 16 mg/day). It did not ease severe breathlessness versus placebo. The 2023 Beers Criteria strongly avoid benzodiazepines and Z-drugs in older adults.
 
@@ -534,7 +534,7 @@ Sleep disturbances | 40% | p. 1263
 | Chronic bronchitis & bronchiectasis | Cough/sputum ≥3 mo/yr × 2 yr; bronchiectasis in up to 30% | [p. 1239](?chapter=81#p1239) |
 | Extrapulmonary burden | Frailty ~2-fold; muscle dysfunction ~30%; sarcopenia ~22% (up to 63% nursing homes); ~40% left ventricular dysfunction if ventilated | [p. 1241](?chapter=81#p1241) |
 | Multimorbidity & flare deaths | Mean 3.7 conditions, 35 prescriptions/yr; autopsies (n = 43): heart failure 37%, pneumonia 28%, pulmonary embolism 21%, respiratory failure 14% | [p. 1247](?chapter=81#p1247) |
-| GLI & GOLD severity grades | GLI FEV₁ Z-score: ≥−1.64 mild, −1.64 to −2.55 moderate, <−2.55 severe; GOLD FEV₁ ≥80% mild, 50%–79% moderate, <50% severe | [p. 1244](?chapter=81#p1244) |
+| GLI & GOLD severity grades | GLI FEV₁ Z-score: ≥−1.64 mild, −1.64 to −2.55 moderate, <−2.55 severe; GOLD FEV₁ ≥80% mild, 50%–79% moderate, 30%–49% severe, <30% very severe | [p. 1244](?chapter=81#p1244) |
 | Phenotype & alpha-1-antitrypsin cutoffs | Flares ≥2/yr; overlap ≥10 pack-yr; eosinophils >200–300/µL; suspect deficiency ≤45 yr, treat <11 µmol/L (≥18 yr) | [p. 1246](?chapter=81#p1246) |
 | Inhaler adherence & delivery | Nonadherence 50%–60%; lung delivery: soft-mist 40%–60%, DPI 10%–40%, pressurized metered-dose 10%–20% | [p. 1255](?chapter=81#p1255) |
 | ICS add-on & long-acting bronchodilator watch | Add ICS ≥300/µL (nearly 40% eosinophilic in one cohort; >2 flares/yr survival benefit); cardiac watch 30 d after starting a long-acting β₂-agonist (LABA) or muscarinic antagonist (LAMA) | [p. 1253](?chapter=81#p1253) |

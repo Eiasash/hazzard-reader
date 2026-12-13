@@ -276,7 +276,7 @@ Large, often substernal goiters can narrow the trachea, causing dyspnea or wheez
 
 Thyroid cancer incidence rises with age, peaking at ages 65 to 69. Tumors arise mainly from follicular cells (papillary, follicular, anaplastic) or C-cells (medullary). Papillary carcinoma predominates, though older adults show more multicentric disease and recurrence.
 
-**Prognosis** is excellent and improving, though 5-year survival falls somewhat from age 75.
+**Prognosis** is excellent and improving, though 5-year survival falls somewhat from age 75 (p. 1556).
 
 **Surgery** by an experienced surgeon is primary therapy for differentiated cancer at any age. Hazzard offers lobectomy for 1 to 4 cm intrathyroidal tumors. High-risk cases get TSH suppression with β-blockers and bisphosphonates, while low-risk disease targets lower-normal TSH. Radioactive iodine ablates residual disease in selected cases (recombinant TSH allows scanning without withdrawal hypothyroidism), and multitargeted kinase inhibitors treat radioiodine-refractory metastases.
 
