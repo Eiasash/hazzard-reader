@@ -355364,7 +355364,7 @@
     "source": "harrison-rq",
     "sourceLine": "Harrison 22e review question · Harrison ch. 448, Amyotrophic Lateral Sclerosis and Other Motor Neuron Diseases",
     "ref": "Harrison 22e review question · Harrison ch. 448, Amyotrophic Lateral Sclerosis and Other Motor Neuron Diseases",
-    "explanation": "**Asymmetric distal leg weakness with morning cramps, tongue fasciculations and brisk reflexes combines lower and upper motor neuron signs, the picture of amyotrophic lateral sclerosis, whose hallmark is death of both anterior horn cells and corticospinal neurons.** Sensory, bladder and cognitive functions are preserved even late.\n\n**A. Degeneration of the corticospinal tracts.** Degeneration of the corticospinal tracts explains his brisk reflexes, but alone it cannot explain tongue fasciculations and wasting, which need lower motor neuron loss.\n**B. Demyelinating plaques.** Demyelinating plaques of multiple sclerosis lie in the central nervous system and do not produce the fasciculations and wasting of lower motor neuron death.\n**C. Loss of anterior horn cells in the spinal cord.** Loss of anterior horn cells explains his fasciculations, cramps and distal weakness, but it does not account for the hyperactive reflexes, which need upper motor neuron loss.\n**D. Loss of large pyramidal cells in the precentral gyrus.** Selective loss of large pyramidal cells in the precentral gyrus is the lesion of primary lateral sclerosis, in which fasciculations and amyotrophy are absent.\n**E. Lymphocytic infiltrate of spinal roots and nerves.** Lymphocytic infiltration of nerves marks inflammatory demyelinating neuropathy such as Guillain-Barré syndrome, which causes areflexic paralysis rather than brisk reflexes and fasciculations.\n**F. A and C.** Both lesions are present, because amyotrophic lateral sclerosis destroys anterior horn cells and the corticospinal neurons whose tracts degenerate, giving his mixed signs.\n\nTrap: Loss of large pyramidal cells in the precentral gyrus tempts as the cortical lesion, but that selective upper motor neuron loss marks primary lateral sclerosis, which lacks fasciculations and wasting.\n\nReference · Harrison 22e, Ch. 448, pp. 3519, 3521, 3525; Ch. 458, p. 3617, Table 458-1; Ch. 455, p. 3577.",
+    "explanation": "**The answer is F.** *(Chap. 448)* This patient is presenting with amyotrophic lateral sclerosis (ALS), a common motor neuron disease with an incidence of 1–3 per 100,000 population and prevalence of 3–5 per 100,000 population. ALS is responsible for about 1 in 1000 deaths in North America and Western Europe. This progressive disease has no curative treatment at this time, and it leads to disability and death due to respiratory failure within 3–5 years after diagnosis. The pathologic hallmark of ALS is loss or death of both upper and lower motor neurons. The upper motor neuron loss can be demonstrated by degeneration of the corticospinal tracts typically originating in layer five of the motor cortex and descending downward via the pyramidal tract to synapse with the lower motor neurons both directly and indirectly via interneurons. The lower motor neuron disease is manifested by death of anterior horn cells in the spinal cord and brainstem, which can lead to bulbar symptoms. Clinically, this leads to the classic findings of both upper and lower motor neuron disease in ALS. The most common presenting symptom in ALS is asymmetric weakness of insidious onset that is most prominent in the lower extremities. Muscle wasting and atrophy may be prominent. A detailed history can elicit cramping with volitional movements, such as stretching, which is most common in the early morning hours. Fasciculations may be identified. When the muscles of the hands are involved, extensor weakness is more common than flexor weakness. Bulbar symptoms include difficulty with chewing, swallowing, and movements of the face and tongue. Upper motor neuron symptoms may lead to spasticity with increased deep tendon reflexes. However, even in late stages of the disease, sensory and cognitive functions are preserved.",
     "images": [],
     "topic": 56,
     "law": false,
@@ -355375,87 +355375,7 @@
     "harrisonChapters": [
       448
     ],
-    "harrisonChapter": 448,
-    "explanationParts": [
-      {
-        "text": "**Asymmetric distal leg weakness with morning cramps, tongue fasciculations and brisk reflexes combines lower and upper motor neuron signs, the picture of amyotrophic lateral sclerosis, whose hallmark is death of both anterior horn cells and corticospinal neurons.** Sensory, bladder and cognitive functions are preserved even late.\n"
-      },
-      {
-        "options": [
-          [
-            0,
-            0
-          ],
-          [
-            1,
-            0
-          ],
-          [
-            2,
-            0
-          ],
-          [
-            3,
-            0
-          ],
-          [
-            4,
-            0
-          ],
-          [
-            5,
-            0
-          ]
-        ]
-      },
-      {
-        "text": "\nTrap: Loss of large pyramidal cells in the precentral gyrus tempts as the cortical lesion, but that selective upper motor neuron loss marks primary lateral sclerosis, which lacks fasciculations and wasting.\n\nReference · Harrison 22e, Ch. 448, pp. 3519, 3521, 3525; Ch. 458, p. 3617, Table 458-1; Ch. 455, p. 3577."
-      }
-    ],
-    "optionRationales": [
-      [
-        {
-          "prefix": "**",
-          "sourceLabel": "A",
-          "body": ". Degeneration of the corticospinal tracts.** Degeneration of the corticospinal tracts explains his brisk reflexes, but alone it cannot explain tongue fasciculations and wasting, which need lower motor neuron loss."
-        }
-      ],
-      [
-        {
-          "prefix": "**",
-          "sourceLabel": "B",
-          "body": ". Demyelinating plaques.** Demyelinating plaques of multiple sclerosis lie in the central nervous system and do not produce the fasciculations and wasting of lower motor neuron death."
-        }
-      ],
-      [
-        {
-          "prefix": "**",
-          "sourceLabel": "C",
-          "body": ". Loss of anterior horn cells in the spinal cord.** Loss of anterior horn cells explains his fasciculations, cramps and distal weakness, but it does not account for the hyperactive reflexes, which need upper motor neuron loss."
-        }
-      ],
-      [
-        {
-          "prefix": "**",
-          "sourceLabel": "D",
-          "body": ". Loss of large pyramidal cells in the precentral gyrus.** Selective loss of large pyramidal cells in the precentral gyrus is the lesion of primary lateral sclerosis, in which fasciculations and amyotrophy are absent."
-        }
-      ],
-      [
-        {
-          "prefix": "**",
-          "sourceLabel": "E",
-          "body": ". Lymphocytic infiltrate of spinal roots and nerves.** Lymphocytic infiltration of nerves marks inflammatory demyelinating neuropathy such as Guillain-Barré syndrome, which causes areflexic paralysis rather than brisk reflexes and fasciculations."
-        }
-      ],
-      [
-        {
-          "prefix": "**",
-          "sourceLabel": "F",
-          "body": ". A and C.** Both lesions are present, because amyotrophic lateral sclerosis destroys anterior horn cells and the corticospinal neurons whose tracts degenerate, giving his mixed signs."
-        }
-      ]
-    ]
+    "harrisonChapter": 448
   },
   {
     "id": "pq-ba69cd44b5747d55",
