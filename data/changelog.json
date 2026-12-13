@@ -2,6 +2,13 @@
   "schema": 1,
   "releases": [
     {
+      "version": "v704",
+      "date": "2026-12-13",
+      "changes": [
+        "Updates now load the matching offline helper, even when the previous one is still cached."
+      ]
+    },
+    {
       "version": "v703",
       "date": "2026-12-13",
       "changes": [
