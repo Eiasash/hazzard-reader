@@ -17076,20 +17076,20 @@
     "id": "mcq-e178afc89a241666af2a9a09",
     "sourceIndex": 216,
     "kind": "practice",
-    "q": "A 72-year-old man admitted with a COPD exacerbation develops a stage 2 sacral pressure injury on day 3. He breathes most easily semi-upright on his back and rolls back onto the sacrum soon after each turn. What should the plan include?",
+    "q": "A 72-year-old man admitted with an exacerbation of chronic obstructive pulmonary disease develops a stage 2 sacral pressure injury on day 3. He breathes most easily semi-upright on his back and rolls back onto the sacrum soon after each turn. What should the plan include?",
     "o": [
-      "Let him lie on his back with a hydrocolloid on the wound",
       "Keep turning him side to side and add a mattress overlay",
+      "Let him lie on his back with a hydrocolloid on the wound",
       "Sit him at 45 degrees on his back to ease his breathing",
       "Stop turning and rely on an alternating air mattress"
     ],
-    "c": 1,
+    "c": 0,
     "accepted": [
-      1
+      0
     ],
     "t": "Hazzard",
-    "explanation": "**Pressure must be reduced for a pressure injury to heal: for a sacral wound, side-to-side turning with the sacrum free of pressure is ideal; if he will not stay off it, an upgraded mattress or overlay adds immersion but does not replace turning.**\n\n**A. Let him lie on his back with a hydrocolloid on the wound.** The dressing protects the surface, but the wound will not heal while he lies on it.\n**B. Keep turning him side to side and add a mattress overlay.** Turning stays the basis, and the overlay adds immersion when he rolls back.\n**C. Sit him at 45 degrees on his back to ease his breathing.** Head elevation adds shear on the sacrum; it is kept as low as his breathing allows.\n**D. Stop turning and rely on an alternating air mattress.** A mattress or overlay adds immersion but does not replace turning.\n\nTrap: Stopping turning and relying on an alternating air mattress tempts because powered surfaces shift pressure, but support surfaces do not replace turning off a sacral wound.\n\nReference · Hazzard 8e, pp. 683, 690.",
-    "ref": "Hazzard 8e, pp. 683, 690",
+    "explanation": "**A sacral pressure injury heals only when pressure is reduced, so side-to-side turning with the sacrum free of pressure is ideal.** If he will not stay off it, an overlay adds immersion but does not replace turning.\n\n**A. Keep turning him side to side and add a mattress overlay.** Turning keeps the sacrum free of pressure, and an overlay adds immersion that reduces pressure when he rolls back.\n**B. Let him lie on his back with a hydrocolloid on the wound.** A dressing protects the surface, but the wound cannot heal while he lies on it, because pressure must be reduced.\n**C. Sit him at 45 degrees on his back to ease his breathing.** Raising the head of the bed increases shear on the sacrum, so it is kept as low as his breathing allows.\n**D. Stop turning and rely on an alternating air mattress.** A better mattress or overlay adds immersion but does not replace turning off a sacral wound.\n\nTrap: Relying on an alternating air mattress is tempting because powered surfaces shift pressure, but support surfaces do not replace turning.\n\nReference · Hazzard 8e, ch. 46, pp. 684, 690.",
+    "ref": "Hazzard 8e, ch. 46, pp. 684, 690",
     "images": [],
     "topic": 10,
     "law": false,
@@ -17097,46 +17097,46 @@
     "chapterTitle": "Pressure Injuries",
     "sourceType": "Hazzard practice",
     "sourceChecked": {
-      "release": "v697",
+      "release": "v730",
       "route": "fix78-harden",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 46",
-      "locator": "pp. 683, 690",
+      "locator": "ch. 46",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-13T12:00:00+02:00"
+      "changedAt": "2026-12-13T18:37:04+00:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Let him lie on his back with a hydrocolloid on the wound.** The dressing protects the surface, but the wound will not heal while he lies on it."
+          "body": ". Keep turning him side to side and add a mattress overlay.** Turning keeps the sacrum free of pressure, and an overlay adds immersion that reduces pressure when he rolls back."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Keep turning him side to side and add a mattress overlay.** Turning stays the basis, and the overlay adds immersion when he rolls back."
+          "body": ". Let him lie on his back with a hydrocolloid on the wound.** A dressing protects the surface, but the wound cannot heal while he lies on it, because pressure must be reduced."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Sit him at 45 degrees on his back to ease his breathing.** Head elevation adds shear on the sacrum; it is kept as low as his breathing allows."
+          "body": ". Sit him at 45 degrees on his back to ease his breathing.** Raising the head of the bed increases shear on the sacrum, so it is kept as low as his breathing allows."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Stop turning and rely on an alternating air mattress.** A mattress or overlay adds immersion but does not replace turning."
+          "body": ". Stop turning and rely on an alternating air mattress.** A better mattress or overlay adds immersion but does not replace turning off a sacral wound."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Pressure must be reduced for a pressure injury to heal: for a sacral wound, side-to-side turning with the sacrum free of pressure is ideal; if he will not stay off it, an upgraded mattress or overlay adds immersion but does not replace turning.**\n"
+        "text": "**A sacral pressure injury heals only when pressure is reduced, so side-to-side turning with the sacrum free of pressure is ideal.** If he will not stay off it, an overlay adds immersion but does not replace turning.\n"
       },
       {
         "options": [
@@ -17159,7 +17159,7 @@
         ]
       },
       {
-        "text": "\nTrap: Stopping turning and relying on an alternating air mattress tempts because powered surfaces shift pressure, but support surfaces do not replace turning off a sacral wound.\n\nReference · Hazzard 8e, pp. 683, 690."
+        "text": "\nTrap: Relying on an alternating air mattress is tempting because powered surfaces shift pressure, but support surfaces do not replace turning.\n\nReference · Hazzard 8e, ch. 46, pp. 684, 690."
       }
     ],
     "sourceOptionOrder": true,
@@ -26095,17 +26095,17 @@
     "q": "An 84-year-old woman has a stage 2 heel pressure injury from rubbing her heels on the sheets. After 2 weeks of a foam dressing and heel off-loading, its size and drainage are unchanged, with no sign of infection. Her daughter was told stage 2 wounds have 60 days to heal. What is the right step now?",
     "o": [
       "Continue, since stage 2 wounds may take up to 60 days",
-      "Reconsider the plan now, after 2 weeks without healing",
       "Wait 4 more weeks before making any change in the plan",
+      "Reconsider the plan now, after 2 weeks without healing",
       "Restage it as a stage 3 because it has failed to heal"
     ],
-    "c": 1,
+    "c": 2,
     "accepted": [
-      1
+      2
     ],
     "t": "Hazzard",
-    "explanation": "**Healing is reviewed about weekly, and a good practice is to reconsider the treatment if the wound shows no sign of healing in 2 weeks; properly treated stage 2 wounds should heal in 2 to 4 weeks, and at most within 60 days.**\n\n**A. Continue, since stage 2 wounds may take up to 60 days.** Sixty days is the outer limit for stage 2 healing, not a reason to keep an unchanged plan.\n**B. Reconsider the plan now, after 2 weeks without healing.** No sign of healing after 2 weeks is the point to reconsider the treatment.\n**C. Wait 4 more weeks before making any change in the plan.** Waiting longer delays a change that is already due.\n**D. Restage it as a stage 3 because it has failed to heal.** An injury is not restaged unless deeper tissue becomes exposed.\n\nTrap: Continuing because stage 2 wounds may take up to 60 days tempts as the daughter's figure, but 60 days is the outer limit, and an unchanged wound at 2 weeks calls for a new plan.\n\nReference · Hazzard 8e, pp. 679–680, 686–687, 689.",
-    "ref": "Hazzard 8e, pp. 679–680, 686–687, 689",
+    "explanation": "**A good practice is to reconsider treatment when a wound shows no sign of healing in 2 weeks.** Properly treated stage 2 wounds should heal in 2 to 4 weeks and at most within 60 days.\n\n**A. Continue, since stage 2 wounds may take up to 60 days.** Sixty days is the outer limit for stage 2 healing rather than a reason to keep a plan that is not working.\n**B. Wait 4 more weeks before making any change in the plan.** Waiting longer delays a change that is already due, because the wound is unchanged after 2 weeks.\n**C. Reconsider the plan now, after 2 weeks without healing.** No sign of healing after 2 weeks is the point at which the treatment is reconsidered.\n**D. Restage it as a stage 3 because it has failed to heal.** An injury is not restaged unless deeper tissue becomes exposed, so failure to heal does not change its stage.\n\nTrap: Continuing up to 60 days is tempting because the daughter was given that figure, but it is the outer limit, whereas an unchanged wound at 2 weeks needs a new plan.\n\nReference · Hazzard 8e, ch. 46, pp. 680, 686, 689.",
+    "ref": "Hazzard 8e, ch. 46, pp. 680, 686, 689",
     "images": [],
     "topic": 10,
     "law": false,
@@ -26113,46 +26113,46 @@
     "chapterTitle": "Pressure Injuries",
     "sourceType": "Hazzard practice",
     "sourceChecked": {
-      "release": "v697",
+      "release": "v730",
       "route": "fix78-harden",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 46",
-      "locator": "pp. 679–680, 686–687, 689",
+      "locator": "ch. 46, pp. 680, 686, 689",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-13T12:00:00+02:00"
+      "changedAt": "2026-12-13T18:37:04+00:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Continue, since stage 2 wounds may take up to 60 days.** Sixty days is the outer limit for stage 2 healing, not a reason to keep an unchanged plan."
+          "body": ". Continue, since stage 2 wounds may take up to 60 days.** Sixty days is the outer limit for stage 2 healing rather than a reason to keep a plan that is not working."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Reconsider the plan now, after 2 weeks without healing.** No sign of healing after 2 weeks is the point to reconsider the treatment."
+          "body": ". Wait 4 more weeks before making any change in the plan.** Waiting longer delays a change that is already due, because the wound is unchanged after 2 weeks."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Wait 4 more weeks before making any change in the plan.** Waiting longer delays a change that is already due."
+          "body": ". Reconsider the plan now, after 2 weeks without healing.** No sign of healing after 2 weeks is the point at which the treatment is reconsidered."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Restage it as a stage 3 because it has failed to heal.** An injury is not restaged unless deeper tissue becomes exposed."
+          "body": ". Restage it as a stage 3 because it has failed to heal.** An injury is not restaged unless deeper tissue becomes exposed, so failure to heal does not change its stage."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Healing is reviewed about weekly, and a good practice is to reconsider the treatment if the wound shows no sign of healing in 2 weeks; properly treated stage 2 wounds should heal in 2 to 4 weeks, and at most within 60 days.**\n"
+        "text": "**A good practice is to reconsider treatment when a wound shows no sign of healing in 2 weeks.** Properly treated stage 2 wounds should heal in 2 to 4 weeks and at most within 60 days.\n"
       },
       {
         "options": [
@@ -26175,7 +26175,7 @@
         ]
       },
       {
-        "text": "\nTrap: Continuing because stage 2 wounds may take up to 60 days tempts as the daughter's figure, but 60 days is the outer limit, and an unchanged wound at 2 weeks calls for a new plan.\n\nReference · Hazzard 8e, pp. 679–680, 686–687, 689."
+        "text": "\nTrap: Continuing up to 60 days is tempting because the daughter was given that figure, but it is the outer limit, whereas an unchanged wound at 2 weeks needs a new plan.\n\nReference · Hazzard 8e, ch. 46, pp. 680, 686, 689."
       }
     ],
     "content_changed": true
@@ -26187,17 +26187,17 @@
     "q": "Bed sensors on a geriatric ward count spontaneous body movements at night. An 86-year-old woman recovering from pneumonia, continent and eating well, averages 15 movements a night; a 79-year-old man with incontinence and poor intake averages 60. Who is at higher risk, and why?",
     "o": [
       "The man, because incontinence and poor intake drive risk",
-      "The woman, as 20 or fewer movements carried a 90% injury rate",
       "Both equally, since risk depends on the Braden total alone",
-      "The man, as more than 50 movements wear the skin by friction"
+      "The man, as more than 50 movements wear the skin by friction",
+      "The woman, because so few movements mark her immobility"
     ],
-    "c": 1,
+    "c": 3,
     "accepted": [
-      1
+      3
     ],
     "t": "Hazzard",
-    "explanation": "**Severely restricted mobility is the most important risk factor in all populations and a necessary condition for pressure injury: in a study of geriatric patients, none with more than 50 movements a night developed one, whereas 90% with 20 or fewer did.**\n\n**A. The man, because incontinence and poor intake drive risk.** Moisture and malnutrition lower tissue tolerance, but immobility is the necessary condition.\n**B. The woman, as 20 or fewer movements carried a 90% injury rate.** Her 15 movements fall in the group in which 90% developed a pressure injury.\n**C. Both equally, since risk depends on the Braden total alone.** The Braden scale guides targeted prevention but does not replace the mobility finding.\n**D. The man, as more than 50 movements wear the skin by friction.** More than 50 movements a night protected every patient in the study.\n\nTrap: The man, because incontinence and poor intake drive risk, tempts because both lower tissue tolerance, but restricted mobility is the necessary condition, and he moves often.\n\nReference · Hazzard 8e, p. 682.",
-    "ref": "Hazzard 8e, p. 682",
+    "explanation": "**Severely restricted mobility is the most important risk factor and a necessary condition for pressure injury.** In one study none with more than 50 movements a night developed one, whereas 90% with 20 or fewer did.\n\n**A. The man, because incontinence and poor intake drive risk.** Moisture and poor nutrition lower tissue tolerance, but restricted mobility is the necessary condition, and he moves often.\n**B. Both equally, since risk depends on the Braden total alone.** The Braden scale targets prevention to specific risk factors, but it does not override the movement finding.\n**C. The man, as more than 50 movements wear the skin by friction.** More than 50 movements a night protected every patient in the study rather than wearing the skin.\n**D. The woman, because so few movements mark her immobility.** Her 15 movements fall in the group with 20 or fewer, in which 90% developed a pressure injury.\n\nTrap: The man with incontinence and poor intake is tempting because both lower tissue tolerance, but restricted mobility is the necessary condition, whereas he moves 60 times a night.\n\nReference · Hazzard 8e, ch. 46, pp. 682–683.",
+    "ref": "Hazzard 8e, ch. 46, pp. 682–683",
     "images": [],
     "topic": 10,
     "law": false,
@@ -26205,46 +26205,46 @@
     "chapterTitle": "Pressure Injuries",
     "sourceType": "Hazzard practice",
     "sourceChecked": {
-      "release": "v697",
+      "release": "v730",
       "route": "fix78-harden",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 46",
-      "locator": "p. 682",
+      "locator": "ch. 46",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-13T12:00:00+02:00"
+      "changedAt": "2026-12-13T18:37:04+00:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". The man, because incontinence and poor intake drive risk.** Moisture and malnutrition lower tissue tolerance, but immobility is the necessary condition."
+          "body": ". The man, because incontinence and poor intake drive risk.** Moisture and poor nutrition lower tissue tolerance, but restricted mobility is the necessary condition, and he moves often."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". The woman, as 20 or fewer movements carried a 90% injury rate.** Her 15 movements fall in the group in which 90% developed a pressure injury."
+          "body": ". Both equally, since risk depends on the Braden total alone.** The Braden scale targets prevention to specific risk factors, but it does not override the movement finding."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Both equally, since risk depends on the Braden total alone.** The Braden scale guides targeted prevention but does not replace the mobility finding."
+          "body": ". The man, as more than 50 movements wear the skin by friction.** More than 50 movements a night protected every patient in the study rather than wearing the skin."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". The man, as more than 50 movements wear the skin by friction.** More than 50 movements a night protected every patient in the study."
+          "body": ". The woman, because so few movements mark her immobility.** Her 15 movements fall in the group with 20 or fewer, in which 90% developed a pressure injury."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Severely restricted mobility is the most important risk factor in all populations and a necessary condition for pressure injury: in a study of geriatric patients, none with more than 50 movements a night developed one, whereas 90% with 20 or fewer did.**\n"
+        "text": "**Severely restricted mobility is the most important risk factor and a necessary condition for pressure injury.** In one study none with more than 50 movements a night developed one, whereas 90% with 20 or fewer did.\n"
       },
       {
         "options": [
@@ -26267,7 +26267,7 @@
         ]
       },
       {
-        "text": "\nTrap: The man, because incontinence and poor intake drive risk, tempts because both lower tissue tolerance, but restricted mobility is the necessary condition, and he moves often.\n\nReference · Hazzard 8e, p. 682."
+        "text": "\nTrap: The man with incontinence and poor intake is tempting because both lower tissue tolerance, but restricted mobility is the necessary condition, whereas he moves 60 times a night.\n\nReference · Hazzard 8e, ch. 46, pp. 682–683."
       }
     ],
     "content_changed": true
@@ -35325,7 +35325,7 @@
     "id": "mcq-b73262804959fc6937caaaf4",
     "sourceIndex": 528,
     "kind": "practice",
-    "q": "A sacral pressure injury was staged 4 at admission, with the sacrum visible. Three months later the bone is covered, red granulation fills the bed to the level of the fat, and the wound is half its first size. How should it now be recorded?",
+    "q": "In a nursing home, an 84-year-old woman's sacral pressure injury was staged 4 at admission, with the sacrum visible. Three months later the bone is covered, red granulation fills the bed to the level of the fat, and the wound is half its first size. How should it now be recorded?",
     "o": [
       "Stage 3, as fat-level tissue is what now shows",
       "Stage 4, as a healing wound keeps its stage",
@@ -35337,8 +35337,8 @@
       1
     ],
     "t": "Hazzard",
-    "explanation": "**The stage is set at the first assessment by the deepest tissue involved, and the injury is not restaged unless deeper layers become exposed; healing full-thickness wounds fill with granulation tissue and only appear to be stage 3.**\n\n**A. Stage 3, as fat-level tissue is what now shows.** Healing wounds fill with granulation and look like stage 3, but the stage is not reversed.\n**B. Stage 4, as a healing wound keeps its stage.** The deepest tissue at first assessment sets the stage, and it is not restaged downward.\n**C. Stage 2, as the wound has partly closed.** Stage 2 is partial thickness; partial closure does not change the stage.\n**D. Unstageable, as granulation hides the bone.** Unstageable means slough or eschar hides the base, not granulation tissue.\n\nTrap: Stage 3, as fat-level tissue is what now shows, tempts because the bed looks like stage 3, but a healing injury is not restaged downward.\n\nReference · Hazzard 8e, pp. 686–687, Figure 46-1.",
-    "ref": "Hazzard 8e, pp. 686–687, Figure 46-1",
+    "explanation": "**The stage is set at the first assessment by the deepest tissue involved, and it is not restaged unless deeper layers become exposed.** Healing full-thickness wounds fill with granulation and only appear to be stage 3.\n\n**A. Stage 3, as fat-level tissue is what now shows.** Healing wounds fill with granulation and look like stage 3, but the stage is not reversed as they heal.\n**B. Stage 4, as a healing wound keeps its stage.** The deepest tissue at the first assessment set the stage, and a healing injury is not restaged downward.\n**C. Stage 2, as the wound has partly closed.** Stage 2 is a partial-thickness wound, so partial closure of a full-thickness injury does not make it stage 2.\n**D. Unstageable, as granulation hides the bone.** Unstageable means slough or eschar hides the base, rather than healthy granulation covering the bone.\n\nTrap: Recording stage 3 is tempting because the bed now looks like fat-level tissue, but a healing injury keeps its first stage.\n\nReference · Hazzard 8e, ch. 46, p. 686.",
+    "ref": "Hazzard 8e, ch. 46, p. 686",
     "images": [],
     "topic": 10,
     "law": false,
@@ -35346,46 +35346,46 @@
     "chapterTitle": "Pressure Injuries",
     "sourceType": "Hazzard practice",
     "sourceChecked": {
-      "release": "v697",
+      "release": "v730",
       "route": "fix78-harden",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 46",
-      "locator": "pp. 686–687, Figure 46-1",
+      "locator": "ch. 46, p. 686",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-13T12:00:00+02:00"
+      "changedAt": "2026-12-13T18:37:04+00:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Stage 3, as fat-level tissue is what now shows.** Healing wounds fill with granulation and look like stage 3, but the stage is not reversed."
+          "body": ". Stage 3, as fat-level tissue is what now shows.** Healing wounds fill with granulation and look like stage 3, but the stage is not reversed as they heal."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Stage 4, as a healing wound keeps its stage.** The deepest tissue at first assessment sets the stage, and it is not restaged downward."
+          "body": ". Stage 4, as a healing wound keeps its stage.** The deepest tissue at the first assessment set the stage, and a healing injury is not restaged downward."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Stage 2, as the wound has partly closed.** Stage 2 is partial thickness; partial closure does not change the stage."
+          "body": ". Stage 2, as the wound has partly closed.** Stage 2 is a partial-thickness wound, so partial closure of a full-thickness injury does not make it stage 2."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Unstageable, as granulation hides the bone.** Unstageable means slough or eschar hides the base, not granulation tissue."
+          "body": ". Unstageable, as granulation hides the bone.** Unstageable means slough or eschar hides the base, rather than healthy granulation covering the bone."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**The stage is set at the first assessment by the deepest tissue involved, and the injury is not restaged unless deeper layers become exposed; healing full-thickness wounds fill with granulation tissue and only appear to be stage 3.**\n"
+        "text": "**The stage is set at the first assessment by the deepest tissue involved, and it is not restaged unless deeper layers become exposed.** Healing full-thickness wounds fill with granulation and only appear to be stage 3.\n"
       },
       {
         "options": [
@@ -35408,7 +35408,7 @@
         ]
       },
       {
-        "text": "\nTrap: Stage 3, as fat-level tissue is what now shows, tempts because the bed looks like stage 3, but a healing injury is not restaged downward.\n\nReference · Hazzard 8e, pp. 686–687, Figure 46-1."
+        "text": "\nTrap: Recording stage 3 is tempting because the bed now looks like fat-level tissue, but a healing injury keeps its first stage.\n\nReference · Hazzard 8e, ch. 46, p. 686."
       }
     ],
     "content_changed": true
@@ -35419,18 +35419,18 @@
     "kind": "practice",
     "q": "A nursing home puts all residents at moderate or high risk on high-density foam mattresses. The night staff propose turning them every 4 hours instead of every 2, to protect sleep. What does the trial evidence in such residents show?",
     "o": [
+      "Rates did not differ with the turning interval",
       "Rates fell steadily the more often residents were turned",
-      "Rates did not differ between 2-, 3- and 4-hourly turning",
       "High-risk residents needed 2-hourly turning at night",
       "Four-hourly turning tripled the rate of new injuries"
     ],
-    "c": 1,
+    "c": 0,
     "accepted": [
-      1
+      0
     ],
     "t": "Hazzard",
-    "explanation": "**In a randomized trial of 942 nursing home residents at moderate or high risk on high-density foam mattresses, turning every 2, 3, or 4 hours gave no significant difference in pressure injury incidence, with no difference between risk groups.** The usual interval is every 2 to 3 hours, set by patient and surface.\n\n**A. Rates fell steadily the more often residents were turned.** Incidence was 2.5% at 2 hours, 0.6% at 3 hours, and 3.1% at 4 hours, with no significant trend.\n**B. Rates did not differ between 2-, 3- and 4-hourly turning.** The trial found no significant difference among the three schedules.\n**C. High-risk residents needed 2-hourly turning at night.** The trial found no difference between high- and moderate-risk residents.\n**D. Four-hourly turning tripled the rate of new injuries.** The 3.1% at 4 hours did not differ significantly from the 2.5% at 2 hours.\n\nTrap: Four-hourly turning tripling the rate tempts because 3.1% looks far above 0.6%, but the differences among the schedules were not significant.\n\nReference · Hazzard 8e, pp. 683–684.",
-    "ref": "Hazzard 8e, pp. 683–684",
+    "explanation": "**In a trial of 942 nursing home residents on high-density foam, turning every 2, 3 or 4 hours gave no significant difference in pressure injury incidence.** Risk group made no difference either.\n\n**A. Rates did not differ with the turning interval.** The trial found no significant difference in incidence among the 2-, 3- and 4-hourly schedules.\n**B. Rates fell steadily the more often residents were turned.** Incidence was 2.5% at 2 hours, 0.6% at 3 hours and 3.1% at 4 hours, so there was no steady trend.\n**C. High-risk residents needed 2-hourly turning at night.** The trial found no difference in rates between high- and moderate-risk residents.\n**D. Four-hourly turning tripled the rate of new injuries.** The 3.1% at 4 hours did not differ significantly from the 2.5% at 2 hours.\n\nTrap: Four-hourly turning tripling the rate is tempting because 3.1% looks far above 0.6%, but the differences among schedules were not significant.\n\nReference · Hazzard 8e, ch. 46, pp. 683–684.",
+    "ref": "Hazzard 8e, ch. 46, pp. 683–684",
     "images": [],
     "topic": 10,
     "law": false,
@@ -35438,33 +35438,33 @@
     "chapterTitle": "Pressure Injuries",
     "sourceType": "Hazzard practice",
     "sourceChecked": {
-      "release": "v697",
+      "release": "v730",
       "route": "fix78-harden",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 46",
-      "locator": "pp. 683–684",
+      "locator": "ch. 46",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-13T12:00:00+02:00"
+      "changedAt": "2026-12-13T18:37:04+00:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Rates fell steadily the more often residents were turned.** Incidence was 2.5% at 2 hours, 0.6% at 3 hours, and 3.1% at 4 hours, with no significant trend."
+          "body": ". Rates did not differ with the turning interval.** The trial found no significant difference in incidence among the 2-, 3- and 4-hourly schedules."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Rates did not differ between 2-, 3- and 4-hourly turning.** The trial found no significant difference among the three schedules."
+          "body": ". Rates fell steadily the more often residents were turned.** Incidence was 2.5% at 2 hours, 0.6% at 3 hours and 3.1% at 4 hours, so there was no steady trend."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". High-risk residents needed 2-hourly turning at night.** The trial found no difference between high- and moderate-risk residents."
+          "body": ". High-risk residents needed 2-hourly turning at night.** The trial found no difference in rates between high- and moderate-risk residents."
         }
       ],
       [
@@ -35477,7 +35477,7 @@
     ],
     "explanationParts": [
       {
-        "text": "**In a randomized trial of 942 nursing home residents at moderate or high risk on high-density foam mattresses, turning every 2, 3, or 4 hours gave no significant difference in pressure injury incidence, with no difference between risk groups.** The usual interval is every 2 to 3 hours, set by patient and surface.\n"
+        "text": "**In a trial of 942 nursing home residents on high-density foam, turning every 2, 3 or 4 hours gave no significant difference in pressure injury incidence.** Risk group made no difference either.\n"
       },
       {
         "options": [
@@ -35500,7 +35500,7 @@
         ]
       },
       {
-        "text": "\nTrap: Four-hourly turning tripling the rate tempts because 3.1% looks far above 0.6%, but the differences among the schedules were not significant.\n\nReference · Hazzard 8e, pp. 683–684."
+        "text": "\nTrap: Four-hourly turning tripling the rate is tempting because 3.1% looks far above 0.6%, but the differences among schedules were not significant.\n\nReference · Hazzard 8e, ch. 46, pp. 683–684."
       }
     ],
     "content_changed": true
@@ -35509,20 +35509,20 @@
     "id": "mcq-3f5e94cfb742e5dbffbcb894",
     "sourceIndex": 530,
     "kind": "practice",
-    "q": "A frail 88-year-old woman lay on the floor overnight and was admitted 2 days ago. Today the skin over her sacrum is intact but maroon, and a blood-filled blister is forming. Her son asks what to expect. What is the likely course?",
+    "q": "A frail 88-year-old woman lay on the floor overnight and was admitted 2 days ago. Today the skin over her sacrum is intact but maroon, and a blood-filled blister is forming. Her son asks what to expect. Which course should he be told to expect?",
     "o": [
       "Steady fading over 1 to 3 weeks, as with nonblanchable redness",
-      "The skin sloughs to reveal deeper damage, then eschar forms",
       "A shallow, moist pink wound that heals within 2 to 4 weeks",
+      "The skin sloughs to reveal deeper damage, then eschar forms",
       "No change, provided pressure on the area is not resumed"
     ],
-    "c": 1,
+    "c": 2,
     "accepted": [
-      1
+      2
     ],
     "t": "Hazzard",
-    "explanation": "**A deep tissue pressure injury appears as purple or maroon intact skin about 48 hours after intense pressure; the muscle was destroyed first, the skin later lyses off to reveal the damage, eschar usually forms, and surgical debridement is often needed.**\n\n**A. Steady fading over 1 to 3 weeks, as with nonblanchable redness.** Fading over 1 to 3 weeks describes stage 1, not a maroon area over damaged muscle.\n**B. The skin sloughs to reveal deeper damage, then eschar forms.** The skin lyses off and the deeper damage becomes apparent, usually with eschar.\n**C. A shallow, moist pink wound that heals within 2 to 4 weeks.** A shallow pink wound healing in 2 to 4 weeks is stage 2.\n**D. No change, provided pressure on the area is not resumed.** The muscle damage is already done, so the injury evolves even with the pressure off.\n\nTrap: Steady fading over 1 to 3 weeks tempts because the skin is still intact, but maroon intact skin over damaged muscle evolves into deeper loss, often with eschar.\n\nReference · Hazzard 8e, pp. 686–687, Figure 46-1.",
-    "ref": "Hazzard 8e, pp. 686–687, Figure 46-1",
+    "explanation": "**Maroon intact skin after intense pressure is a deep tissue injury: the muscle was destroyed first, the skin later lyses off to reveal the damage, and eschar usually forms.**\n\n**A. Steady fading over 1 to 3 weeks, as with nonblanchable redness.** Fading over 1 to 3 weeks describes stage 1 redness rather than maroon skin over destroyed muscle.\n**B. A shallow, moist pink wound that heals within 2 to 4 weeks.** A shallow pink wound healing in 2 to 4 weeks describes stage 2, which is partial thickness.\n**C. The skin sloughs to reveal deeper damage, then eschar forms.** The skin lyses off and the deeper damage becomes apparent, usually with eschar and often needing surgical debridement.\n**D. No change, provided pressure on the area is not resumed.** The muscle damage is already done, so the injury evolves even when the pressure stays off.\n\nTrap: Steady fading over weeks is tempting because the skin is still intact, but maroon skin over damaged muscle evolves into deeper loss.\n\nReference · Hazzard 8e, ch. 46, p. 686.",
+    "ref": "Hazzard 8e, ch. 46, p. 686",
     "images": [],
     "topic": 10,
     "law": false,
@@ -35530,46 +35530,46 @@
     "chapterTitle": "Pressure Injuries",
     "sourceType": "Hazzard practice",
     "sourceChecked": {
-      "release": "v697",
+      "release": "v730",
       "route": "fix78-harden",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 46",
-      "locator": "pp. 686–687, Figure 46-1",
+      "locator": "ch. 46, p. 686",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-13T12:00:00+02:00"
+      "changedAt": "2026-12-13T18:37:04+00:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Steady fading over 1 to 3 weeks, as with nonblanchable redness.** Fading over 1 to 3 weeks describes stage 1, not a maroon area over damaged muscle."
+          "body": ". Steady fading over 1 to 3 weeks, as with nonblanchable redness.** Fading over 1 to 3 weeks describes stage 1 redness rather than maroon skin over destroyed muscle."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". The skin sloughs to reveal deeper damage, then eschar forms.** The skin lyses off and the deeper damage becomes apparent, usually with eschar."
+          "body": ". A shallow, moist pink wound that heals within 2 to 4 weeks.** A shallow pink wound healing in 2 to 4 weeks describes stage 2, which is partial thickness."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". A shallow, moist pink wound that heals within 2 to 4 weeks.** A shallow pink wound healing in 2 to 4 weeks is stage 2."
+          "body": ". The skin sloughs to reveal deeper damage, then eschar forms.** The skin lyses off and the deeper damage becomes apparent, usually with eschar and often needing surgical debridement."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". No change, provided pressure on the area is not resumed.** The muscle damage is already done, so the injury evolves even with the pressure off."
+          "body": ". No change, provided pressure on the area is not resumed.** The muscle damage is already done, so the injury evolves even when the pressure stays off."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**A deep tissue pressure injury appears as purple or maroon intact skin about 48 hours after intense pressure; the muscle was destroyed first, the skin later lyses off to reveal the damage, eschar usually forms, and surgical debridement is often needed.**\n"
+        "text": "**Maroon intact skin after intense pressure is a deep tissue injury: the muscle was destroyed first, the skin later lyses off to reveal the damage, and eschar usually forms.**\n"
       },
       {
         "options": [
@@ -35592,7 +35592,7 @@
         ]
       },
       {
-        "text": "\nTrap: Steady fading over 1 to 3 weeks tempts because the skin is still intact, but maroon intact skin over damaged muscle evolves into deeper loss, often with eschar.\n\nReference · Hazzard 8e, pp. 686–687, Figure 46-1."
+        "text": "\nTrap: Steady fading over weeks is tempting because the skin is still intact, but maroon skin over damaged muscle evolves into deeper loss.\n\nReference · Hazzard 8e, ch. 46, p. 686."
       }
     ],
     "content_changed": true
@@ -35604,17 +35604,17 @@
     "q": "A 79-year-old man lay on a hard floor for 6 hours after a hip fracture; on day 1 his sacral skin looks normal. Laboratory work on muscle explains why deep injury may already exist. Which finding is it?",
     "o": [
       "Muscle damage needs at least 12 hours of moderate pressure",
-      "Two hours of strain above 50% irreversibly damages muscle",
       "Skin gives way first under the same sustained load",
-      "Muscle cells withstand deformation up to 80% without injury"
+      "Muscle cells withstand deformation up to 80% without injury",
+      "Two hours of strain above 50% irreversibly damages muscle"
     ],
-    "c": 1,
+    "c": 3,
     "accepted": [
-      1
+      3
     ],
     "t": "Hazzard",
-    "explanation": "**Pressure injury starts as mechanical injury to muscle cell membranes: single muscle cells consistently rupture at deformations above 80%, and 2 hours of sustained strain above 50% causes irreversible damage to whole muscle.** Ischemic muscle is more sensitive still, and skin can look normal over it.\n\n**A. Muscle damage needs at least 12 hours of moderate pressure.** Irreversible muscle damage was seen after only 2 hours of sustained strain.\n**B. Two hours of strain above 50% irreversibly damages muscle.** Two hours above 50% strain irreversibly damaged whole muscle.\n**C. Skin gives way first under the same sustained load.** Muscle, metabolically active, fails first; skin can stay intact over destroyed muscle.\n**D. Muscle cells withstand deformation up to 80% without injury.** Deformations above 80% consistently ruptured single muscle cell membranes, and whole muscle fails at lower strain.\n\nTrap: Muscle cells withstanding deformation up to 80% tempts because 80% is the figure for rupture of single cells, but whole muscle is irreversibly damaged at strains above 50% held for 2 hours.\n\nReference · Hazzard 8e, pp. 680–681.",
-    "ref": "Hazzard 8e, pp. 680–681",
+    "explanation": "**Single muscle cells rupture at deformations above 80%, and 2 hours of sustained strain above 50% irreversibly damages whole muscle.** Ischemic muscle is more sensitive still, and the skin can look normal over it.\n\n**A. Muscle damage needs at least 12 hours of moderate pressure.** Irreversible muscle damage was seen after only 2 hours of sustained strain, far less than 12 hours.\n**B. Skin gives way first under the same sustained load.** Metabolically active muscle fails first, so the skin can stay intact over destroyed muscle.\n**C. Muscle cells withstand deformation up to 80% without injury.** Deformations above 80% ruptured single cells, whereas whole muscle failed at strains above 50% held for 2 hours.\n**D. Two hours of strain above 50% irreversibly damages muscle.** Two hours of strain above 50% irreversibly damaged whole muscle, so his 6 hours on the floor are enough.\n\nTrap: Muscle withstanding deformation up to 80% is tempting because 80% is the rupture figure for single cells, but whole muscle fails at strains above 50%.\n\nReference · Hazzard 8e, ch. 46, p. 681.",
+    "ref": "Hazzard 8e, ch. 46, p. 681",
     "images": [],
     "topic": 10,
     "law": false,
@@ -35622,46 +35622,46 @@
     "chapterTitle": "Pressure Injuries",
     "sourceType": "Hazzard practice",
     "sourceChecked": {
-      "release": "v697",
+      "release": "v730",
       "route": "fix78-harden",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 46",
-      "locator": "pp. 680–681",
+      "locator": "ch. 46",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-13T12:00:00+02:00"
+      "changedAt": "2026-12-13T18:37:04+00:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Muscle damage needs at least 12 hours of moderate pressure.** Irreversible muscle damage was seen after only 2 hours of sustained strain."
+          "body": ". Muscle damage needs at least 12 hours of moderate pressure.** Irreversible muscle damage was seen after only 2 hours of sustained strain, far less than 12 hours."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Two hours of strain above 50% irreversibly damages muscle.** Two hours above 50% strain irreversibly damaged whole muscle."
+          "body": ". Skin gives way first under the same sustained load.** Metabolically active muscle fails first, so the skin can stay intact over destroyed muscle."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Skin gives way first under the same sustained load.** Muscle, metabolically active, fails first; skin can stay intact over destroyed muscle."
+          "body": ". Muscle cells withstand deformation up to 80% without injury.** Deformations above 80% ruptured single cells, whereas whole muscle failed at strains above 50% held for 2 hours."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Muscle cells withstand deformation up to 80% without injury.** Deformations above 80% consistently ruptured single muscle cell membranes, and whole muscle fails at lower strain."
+          "body": ". Two hours of strain above 50% irreversibly damages muscle.** Two hours of strain above 50% irreversibly damaged whole muscle, so his 6 hours on the floor are enough."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Pressure injury starts as mechanical injury to muscle cell membranes: single muscle cells consistently rupture at deformations above 80%, and 2 hours of sustained strain above 50% causes irreversible damage to whole muscle.** Ischemic muscle is more sensitive still, and skin can look normal over it.\n"
+        "text": "**Single muscle cells rupture at deformations above 80%, and 2 hours of sustained strain above 50% irreversibly damages whole muscle.** Ischemic muscle is more sensitive still, and the skin can look normal over it.\n"
       },
       {
         "options": [
@@ -35684,7 +35684,7 @@
         ]
       },
       {
-        "text": "\nTrap: Muscle cells withstanding deformation up to 80% tempts because 80% is the figure for rupture of single cells, but whole muscle is irreversibly damaged at strains above 50% held for 2 hours.\n\nReference · Hazzard 8e, pp. 680–681."
+        "text": "\nTrap: Muscle withstanding deformation up to 80% is tempting because 80% is the rupture figure for single cells, but whole muscle fails at strains above 50%.\n\nReference · Hazzard 8e, ch. 46, p. 681."
       }
     ],
     "content_changed": true
@@ -35705,8 +35705,8 @@
       1
     ],
     "t": "Hazzard",
-    "explanation": "**Risk is reassessed at intervals set by how likely the patient's condition is to change: every shift in acute hospitals, weekly for 4 weeks then every other week in home health, and weekly for the first 4 weeks then quarterly in nursing homes.**\n\n**A. Every shift, as on an acute hospital ward.** Every-shift reassessment is the acute hospital interval.\n**B. Weekly for 4 weeks, then quarterly.** Nursing home residents are reassessed weekly for the first 4 weeks, then quarterly, and whenever their condition changes.\n**C. Weekly for 4 weeks, then every other week.** Weekly then every other week is the home health schedule.\n**D. Once a month for as long as she is a resident.** Monthly reassessment matches no setting's recommended schedule.\n\nTrap: Weekly for 4 weeks, then every other week, tempts because it shares the first month, but that is the home health schedule; nursing homes move to quarterly.\n\nReference · Hazzard 8e, p. 683.",
-    "ref": "Hazzard 8e, p. 683",
+    "explanation": "**Risk reassessment follows how likely the condition is to change: every shift in hospitals, and in nursing homes weekly for the first 4 weeks, then quarterly.**\n\n**A. Every shift, as on an acute hospital ward.** Reassessment every shift is the acute hospital interval, where a patient's condition changes quickly.\n**B. Weekly for 4 weeks, then quarterly.** Nursing home residents are reassessed weekly for the first 4 weeks, then quarterly, and whenever their condition changes.\n**C. Weekly for 4 weeks, then every other week.** Weekly and then every other week is the home health schedule rather than the nursing home one.\n**D. Once a month for as long as she is a resident.** Monthly reassessment matches no setting's recommended schedule, because the first 4 weeks need weekly checks.\n\nTrap: Weekly and then every other week is tempting because it shares the first month, but it is the home health schedule, whereas nursing homes move to quarterly.\n\nReference · Hazzard 8e, ch. 46, p. 683.",
+    "ref": "Hazzard 8e, ch. 46, p. 683",
     "images": [],
     "topic": 10,
     "law": false,
@@ -35726,7 +35726,7 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Every shift, as on an acute hospital ward.** Every-shift reassessment is the acute hospital interval."
+          "body": ". Every shift, as on an acute hospital ward.** Reassessment every shift is the acute hospital interval, where a patient's condition changes quickly."
         }
       ],
       [
@@ -35740,20 +35740,20 @@
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Weekly for 4 weeks, then every other week.** Weekly then every other week is the home health schedule."
+          "body": ". Weekly for 4 weeks, then every other week.** Weekly and then every other week is the home health schedule rather than the nursing home one."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Once a month for as long as she is a resident.** Monthly reassessment matches no setting's recommended schedule."
+          "body": ". Once a month for as long as she is a resident.** Monthly reassessment matches no setting's recommended schedule, because the first 4 weeks need weekly checks."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Risk is reassessed at intervals set by how likely the patient's condition is to change: every shift in acute hospitals, weekly for 4 weeks then every other week in home health, and weekly for the first 4 weeks then quarterly in nursing homes.**\n"
+        "text": "**Risk reassessment follows how likely the condition is to change: every shift in hospitals, and in nursing homes weekly for the first 4 weeks, then quarterly.**\n"
       },
       {
         "options": [
@@ -35776,7 +35776,7 @@
         ]
       },
       {
-        "text": "\nTrap: Weekly for 4 weeks, then every other week, tempts because it shares the first month, but that is the home health schedule; nursing homes move to quarterly.\n\nReference · Hazzard 8e, p. 683."
+        "text": "\nTrap: Weekly and then every other week is tempting because it shares the first month, but it is the home health schedule, whereas nursing homes move to quarterly.\n\nReference · Hazzard 8e, ch. 46, p. 683."
       }
     ],
     "content_changed": true
@@ -35785,20 +35785,20 @@
     "id": "mcq-1adb6772dae7443482a4a8f2",
     "sourceIndex": 533,
     "kind": "practice",
-    "q": "An 80-year-old man has a stage 4 sacral pressure injury; MRI and bone biopsy confirm osteomyelitis, with Staphylococcus aureus and anaerobes. He is not septic. Which plan matches the recommended management?",
+    "q": "An 80-year-old man has a stage 4 sacral pressure injury; magnetic resonance imaging and bone biopsy confirm osteomyelitis, with Staphylococcus aureus and anaerobes. He is not septic. Which plan matches the recommended management?",
     "o": [
-      "Six weeks of IV antibiotics, with no surgery",
       "Debride the infected bone and give antibiotics",
+      "Six weeks of intravenous antibiotics, with no surgery",
       "Hyperbaric oxygen as the first-line treatment",
       "Topical antiseptic dressings until the bone heals"
     ],
-    "c": 1,
+    "c": 0,
     "accepted": [
-      1
+      0
     ],
     "t": "Hazzard",
-    "explanation": "**Osteomyelitis is reported in 32% of stage 4 pressure injuries; it is usually polymicrobial, and management is surgical debridement of infected bone with antibiotics, whose duration varies with the depth of infection.** Hyperbaric oxygen is an adjunct for chronic refractory osteomyelitis.\n\n**A. Six weeks of IV antibiotics, with no surgery.** Antibiotics alone leave infected bone, and cortical infection may not need a full 6 weeks.\n**B. Debride the infected bone and give antibiotics.** Debridement of infected bone with antibiotics is the management of pressure-injury osteomyelitis.\n**C. Hyperbaric oxygen as the first-line treatment.** Hyperbaric oxygen is an adjunct for refractory disease, with poor results in advanced pressure injuries.\n**D. Topical antiseptic dressings until the bone heals.** Topical antiseptics reduce surface bioburden but do not treat bone infection.\n\nTrap: Six weeks of IV antibiotics with no surgery tempts as the familiar bone-infection course, but infected bone under a pressure injury is debrided, and the duration varies with depth.\n\nReference · Hazzard 8e, pp. 694–695.",
-    "ref": "Hazzard 8e, pp. 694–695",
+    "explanation": "**Osteomyelitis complicates about 32% of stage 4 pressure injuries, and its management is surgical debridement of infected bone with antibiotics.** Hyperbaric oxygen is an adjunct for refractory disease.\n\n**A. Debride the infected bone and give antibiotics.** Debridement of infected bone combined with antibiotics is the management of osteomyelitis under a pressure injury.\n**B. Six weeks of intravenous antibiotics, with no surgery.** Antibiotics alone leave infected bone in place, and infection limited to cortical bone may not need a full 6 weeks.\n**C. Hyperbaric oxygen as the first-line treatment.** Hyperbaric oxygen is an adjunct for chronic refractory osteomyelitis, with poor results in advanced pressure injuries.\n**D. Topical antiseptic dressings until the bone heals.** Topical antiseptics reduce surface bioburden but do not reach infected bone beneath the wound.\n\nTrap: Six weeks of intravenous antibiotics is tempting as the familiar bone-infection course, but infected bone under a pressure injury is debrided as well.\n\nReference · Hazzard 8e, ch. 46, p. 695.",
+    "ref": "Hazzard 8e, ch. 46, p. 695",
     "images": [],
     "topic": 10,
     "law": false,
@@ -35806,46 +35806,46 @@
     "chapterTitle": "Pressure Injuries",
     "sourceType": "Hazzard practice",
     "sourceChecked": {
-      "release": "v697",
+      "release": "v730",
       "route": "fix78-harden",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 46",
-      "locator": "pp. 694–695",
+      "locator": "ch. 46",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-13T12:00:00+02:00"
+      "changedAt": "2026-12-13T18:37:04+00:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Six weeks of IV antibiotics, with no surgery.** Antibiotics alone leave infected bone, and cortical infection may not need a full 6 weeks."
+          "body": ". Debride the infected bone and give antibiotics.** Debridement of infected bone combined with antibiotics is the management of osteomyelitis under a pressure injury."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Debride the infected bone and give antibiotics.** Debridement of infected bone with antibiotics is the management of pressure-injury osteomyelitis."
+          "body": ". Six weeks of intravenous antibiotics, with no surgery.** Antibiotics alone leave infected bone in place, and infection limited to cortical bone may not need a full 6 weeks."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Hyperbaric oxygen as the first-line treatment.** Hyperbaric oxygen is an adjunct for refractory disease, with poor results in advanced pressure injuries."
+          "body": ". Hyperbaric oxygen as the first-line treatment.** Hyperbaric oxygen is an adjunct for chronic refractory osteomyelitis, with poor results in advanced pressure injuries."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Topical antiseptic dressings until the bone heals.** Topical antiseptics reduce surface bioburden but do not treat bone infection."
+          "body": ". Topical antiseptic dressings until the bone heals.** Topical antiseptics reduce surface bioburden but do not reach infected bone beneath the wound."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Osteomyelitis is reported in 32% of stage 4 pressure injuries; it is usually polymicrobial, and management is surgical debridement of infected bone with antibiotics, whose duration varies with the depth of infection.** Hyperbaric oxygen is an adjunct for chronic refractory osteomyelitis.\n"
+        "text": "**Osteomyelitis complicates about 32% of stage 4 pressure injuries, and its management is surgical debridement of infected bone with antibiotics.** Hyperbaric oxygen is an adjunct for refractory disease.\n"
       },
       {
         "options": [
@@ -35868,7 +35868,7 @@
         ]
       },
       {
-        "text": "\nTrap: Six weeks of IV antibiotics with no surgery tempts as the familiar bone-infection course, but infected bone under a pressure injury is debrided, and the duration varies with depth.\n\nReference · Hazzard 8e, pp. 694–695."
+        "text": "\nTrap: Six weeks of intravenous antibiotics is tempting as the familiar bone-infection course, but infected bone under a pressure injury is debrided as well.\n\nReference · Hazzard 8e, ch. 46, p. 695."
       }
     ],
     "content_changed": true
@@ -35880,17 +35880,17 @@
     "q": "A clean, shallow stage 2 sacral pressure injury is dressed with saline wet-to-dry gauze changed twice daily. The patient winces at each change, and the bed bleeds slightly as the gauze comes off. What should replace it?",
     "o": [
       "Dry gauze changed once a day, to cut the pain",
-      "A hydrocolloid or foam left for 3 to 5 days",
       "Wet-to-moist gauze changed three times a day",
+      "A foam or hydrocolloid changed every few days",
       "Leaving the wound open to air to form a scab"
     ],
-    "c": 1,
+    "c": 2,
     "accepted": [
-      1
+      2
     ],
     "t": "Hazzard",
-    "explanation": "**Moist wound healing lets wounds re-epithelialize up to 40% faster than wounds left open to air; semi-occlusive hydrocolloid and foam dressings improve healing of stage 2 wounds and are changed every 3 to 5 days, while gauze debridement removes viable tissue.**\n\n**A. Dry gauze changed once a day, to cut the pain.** Any form of dry gauze is replaced by moisture-retentive dressings.\n**B. A hydrocolloid or foam left for 3 to 5 days.** Semi-occlusive dressings left 3 to 5 days let wound fluid gather and epithelium migrate.\n**C. Wet-to-moist gauze changed three times a day.** Wet-to-moist gauze is mechanical debridement, which traumatizes new tissue and is not recommended.\n**D. Leaving the wound open to air to form a scab.** Wounds left open to air heal more slowly than moist wounds.\n\nTrap: Wet-to-moist gauze tempts as a gentler version of the same dressing, but gauze debridement removes viable tissue, causes pain, and is not recommended.\n\nReference · Hazzard 8e, pp. 692–693, 696.",
-    "ref": "Hazzard 8e, pp. 692–693, 696",
+    "explanation": "**Moist wound healing re-epithelializes wounds up to 40% faster than leaving them open to air.** Hydrocolloid and foam dressings improve stage 2 healing and are changed every 3 to 5 days.\n\n**A. Dry gauze changed once a day, to cut the pain.** Any form of dry gauze is replaced by moisture-retaining dressings, because gauze removes healing tissue when changed.\n**B. Wet-to-moist gauze changed three times a day.** Wet-to-moist gauze is mechanical debridement, which traumatizes new tissue and is not recommended in guidelines.\n**C. A foam or hydrocolloid changed every few days.** Semi-occlusive dressings left 3 to 5 days let wound fluid gather so that epithelium can migrate.\n**D. Leaving the wound open to air to form a scab.** Wounds left open to air heal more slowly than moist wounds, so a scab delays closure.\n\nTrap: Wet-to-moist gauze is tempting as a gentler version of the same dressing, but gauze debridement removes viable tissue and is not recommended.\n\nReference · Hazzard 8e, ch. 46, pp. 693, 696.",
+    "ref": "Hazzard 8e, ch. 46, pp. 693, 696",
     "images": [],
     "topic": 10,
     "law": false,
@@ -35898,46 +35898,46 @@
     "chapterTitle": "Pressure Injuries",
     "sourceType": "Hazzard practice",
     "sourceChecked": {
-      "release": "v697",
+      "release": "v730",
       "route": "fix78-harden",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 46",
-      "locator": "pp. 692–693, 696",
+      "locator": "ch. 46, pp. 693, 696",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-13T12:00:00+02:00"
+      "changedAt": "2026-12-13T18:37:04+00:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Dry gauze changed once a day, to cut the pain.** Any form of dry gauze is replaced by moisture-retentive dressings."
+          "body": ". Dry gauze changed once a day, to cut the pain.** Any form of dry gauze is replaced by moisture-retaining dressings, because gauze removes healing tissue when changed."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". A hydrocolloid or foam left for 3 to 5 days.** Semi-occlusive dressings left 3 to 5 days let wound fluid gather and epithelium migrate."
+          "body": ". Wet-to-moist gauze changed three times a day.** Wet-to-moist gauze is mechanical debridement, which traumatizes new tissue and is not recommended in guidelines."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Wet-to-moist gauze changed three times a day.** Wet-to-moist gauze is mechanical debridement, which traumatizes new tissue and is not recommended."
+          "body": ". A foam or hydrocolloid changed every few days.** Semi-occlusive dressings left 3 to 5 days let wound fluid gather so that epithelium can migrate."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Leaving the wound open to air to form a scab.** Wounds left open to air heal more slowly than moist wounds."
+          "body": ". Leaving the wound open to air to form a scab.** Wounds left open to air heal more slowly than moist wounds, so a scab delays closure."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Moist wound healing lets wounds re-epithelialize up to 40% faster than wounds left open to air; semi-occlusive hydrocolloid and foam dressings improve healing of stage 2 wounds and are changed every 3 to 5 days, while gauze debridement removes viable tissue.**\n"
+        "text": "**Moist wound healing re-epithelializes wounds up to 40% faster than leaving them open to air.** Hydrocolloid and foam dressings improve stage 2 healing and are changed every 3 to 5 days.\n"
       },
       {
         "options": [
@@ -35960,7 +35960,7 @@
         ]
       },
       {
-        "text": "\nTrap: Wet-to-moist gauze tempts as a gentler version of the same dressing, but gauze debridement removes viable tissue, causes pain, and is not recommended.\n\nReference · Hazzard 8e, pp. 692–693, 696."
+        "text": "\nTrap: Wet-to-moist gauze is tempting as a gentler version of the same dressing, but gauze debridement removes viable tissue and is not recommended.\n\nReference · Hazzard 8e, ch. 46, pp. 693, 696."
       }
     ],
     "content_changed": true
@@ -35972,17 +35972,17 @@
     "q": "An 83-year-old nursing home resident on warfarin for atrial fibrillation has a stage 3 sacral injury with yellow slough over half the bed. The wound shows no infection but has stalled for a month. Which debridement method fits best?",
     "o": [
       "Bedside sharp debridement of the slough this week",
-      "Enzymatic debridement with collagenase ointment",
       "Wet-to-dry gauze changed three times a day",
-      "Maggot therapy as the fastest first choice"
+      "Maggot therapy as the fastest first choice",
+      "Enzymatic debridement with collagenase ointment"
     ],
-    "c": 1,
+    "c": 3,
     "accepted": [
-      1
+      3
     ],
     "t": "Hazzard",
-    "explanation": "**Sharp debridement suits extensive necrosis or a need for a quickly clean bed, while conservative autolytic or enzymatic methods suit stagnant wounds that are not acutely infected; anticoagulant therapy is a relative contraindication to sharp debridement.** Enzymatic debridement is faster than autolysis.\n\n**A. Bedside sharp debridement of the slough this week.** Anticoagulant therapy is a relative contraindication, and a stagnant uninfected wound does not need the fastest method.\n**B. Enzymatic debridement with collagenase ointment.** Enzymatic debridement suits a stagnant, uninfected wound and is faster than autolysis.\n**C. Wet-to-dry gauze changed three times a day.** Wet-to-dry gauze removes viable tissue, causes pain, and is not recommended.\n**D. Maggot therapy as the fastest first choice.** Surgical debridement is the fastest method, and biosurgery may not be acceptable or available.\n\nTrap: Bedside sharp debridement of the slough tempts as the quickest way to clean the bed, but she is anticoagulated and the wound is stagnant rather than infected, so an enzymatic method fits.\n\nReference · Hazzard 8e, pp. 695–696.",
-    "ref": "Hazzard 8e, pp. 695–696",
+    "explanation": "**Conservative autolytic or enzymatic debridement suits stagnant wounds that are not acutely infected, and anticoagulant therapy is a relative contraindication to sharp debridement.**\n\n**A. Bedside sharp debridement of the slough this week.** Anticoagulant therapy is a relative contraindication, and a stagnant uninfected wound does not need the fastest method.\n**B. Wet-to-dry gauze changed three times a day.** Wet-to-dry gauze removes viable tissue, causes pain and is not recommended in clinical practice guidelines.\n**C. Maggot therapy as the fastest first choice.** Surgical debridement is the fastest method, whereas biosurgery may not be acceptable to all patients or available.\n**D. Enzymatic debridement with collagenase ointment.** Enzymatic debridement suits a stagnant, uninfected wound and works faster than autolysis without a blade.\n\nTrap: Sharp debridement at the bedside is tempting as the quickest way to clean the bed, but she is anticoagulated and the wound is stagnant rather than infected.\n\nReference · Hazzard 8e, ch. 46, p. 696.",
+    "ref": "Hazzard 8e, ch. 46, p. 696",
     "images": [],
     "topic": 10,
     "law": false,
@@ -35990,12 +35990,12 @@
     "chapterTitle": "Pressure Injuries",
     "sourceType": "Hazzard practice",
     "sourceChecked": {
-      "release": "v697",
+      "release": "v730",
       "route": "fix78-harden",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 46",
-      "locator": "pp. 695–696",
+      "locator": "ch. 46, p. 696",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-13T12:00:00+02:00"
+      "changedAt": "2026-12-13T18:37:04+00:00"
     },
     "optionRationales": [
       [
@@ -36009,27 +36009,27 @@
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Enzymatic debridement with collagenase ointment.** Enzymatic debridement suits a stagnant, uninfected wound and is faster than autolysis."
+          "body": ". Wet-to-dry gauze changed three times a day.** Wet-to-dry gauze removes viable tissue, causes pain and is not recommended in clinical practice guidelines."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Wet-to-dry gauze changed three times a day.** Wet-to-dry gauze removes viable tissue, causes pain, and is not recommended."
+          "body": ". Maggot therapy as the fastest first choice.** Surgical debridement is the fastest method, whereas biosurgery may not be acceptable to all patients or available."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Maggot therapy as the fastest first choice.** Surgical debridement is the fastest method, and biosurgery may not be acceptable or available."
+          "body": ". Enzymatic debridement with collagenase ointment.** Enzymatic debridement suits a stagnant, uninfected wound and works faster than autolysis without a blade."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Sharp debridement suits extensive necrosis or a need for a quickly clean bed, while conservative autolytic or enzymatic methods suit stagnant wounds that are not acutely infected; anticoagulant therapy is a relative contraindication to sharp debridement.** Enzymatic debridement is faster than autolysis.\n"
+        "text": "**Conservative autolytic or enzymatic debridement suits stagnant wounds that are not acutely infected, and anticoagulant therapy is a relative contraindication to sharp debridement.**\n"
       },
       {
         "options": [
@@ -36052,7 +36052,7 @@
         ]
       },
       {
-        "text": "\nTrap: Bedside sharp debridement of the slough tempts as the quickest way to clean the bed, but she is anticoagulated and the wound is stagnant rather than infected, so an enzymatic method fits.\n\nReference · Hazzard 8e, pp. 695–696."
+        "text": "\nTrap: Sharp debridement at the bedside is tempting as the quickest way to clean the bed, but she is anticoagulated and the wound is stagnant rather than infected.\n\nReference · Hazzard 8e, ch. 46, p. 696."
       }
     ],
     "content_changed": true
@@ -181295,18 +181295,18 @@
     "kind": "practice",
     "q": "A ward uses a 4-inch viscoelastic foam mattress as standard. A 77-year-old woman after a stroke cannot turn herself, and night staffing means she cannot be repositioned often. Which surface fits her?",
     "o": [
-      "The standard foam mattress, with 2-hourly turns",
       "An alternating air mattress, an active surface",
+      "The standard foam mattress, with 2-hourly turns",
       "A nonpowered foam overlay, a reactive surface",
       "The foam mattress plus sacral massage each shift"
     ],
-    "c": 1,
+    "c": 0,
     "accepted": [
-      1
+      0
     ],
     "t": "Hazzard",
-    "explanation": "**A 4-inch viscoelastic foam mattress is adequate for a patient who can self-turn and move the legs; active powered surfaces, which inflate and deflate air cells to shift support, are recommended for higher-risk people when frequent repositioning is not possible.**\n\n**A. The standard foam mattress, with 2-hourly turns.** Standard foam suits patients who can turn themselves, and she cannot be turned often.\n**B. An alternating air mattress, an active surface.** An active surface shifts support periodically, the recommended choice when frequent repositioning is not possible.\n**C. A nonpowered foam overlay, a reactive surface.** Reactive surfaces only change load distribution in response to weight; an active surface is recommended when turning cannot be frequent.\n**D. The foam mattress plus sacral massage each shift.** Massage of reddened areas can further impair perfusion and is avoided.\n\nTrap: A nonpowered foam overlay tempts as an upgrade to the mattress, but a reactive surface only responds to load; an active surface is recommended when frequent repositioning is not possible.\n\nReference · Hazzard 8e, pp. 684–685.",
-    "ref": "Hazzard 8e, pp. 684–685",
+    "explanation": "**A standard foam mattress suits patients who can turn themselves, whereas active powered surfaces are recommended for higher-risk people when frequent repositioning is not possible.**\n\n**A. An alternating air mattress, an active surface.** An active surface shifts the areas of support periodically, which is the recommended choice when turning cannot be frequent.\n**B. The standard foam mattress, with 2-hourly turns.** Standard foam suits patients who can self-turn and move their legs, and she cannot be turned often.\n**C. A nonpowered foam overlay, a reactive surface.** A reactive surface only redistributes load in response to weight, whereas she needs support that shifts by itself.\n**D. The foam mattress plus sacral massage each shift.** Massaging reddened areas can further impair perfusion to the tissues, so it is avoided.\n\nTrap: A nonpowered foam overlay is tempting as an upgrade, but a reactive surface only responds to load, whereas an active surface is recommended here.\n\nReference · Hazzard 8e, ch. 46, pp. 684–685.",
+    "ref": "Hazzard 8e, ch. 46, pp. 684–685",
     "images": [],
     "topic": 10,
     "law": false,
@@ -181314,46 +181314,46 @@
     "chapterTitle": "Pressure Injuries",
     "sourceType": "Hazzard practice",
     "sourceChecked": {
-      "release": "v697",
+      "release": "v730",
       "route": "fix78-harden",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 46",
-      "locator": "pp. 684–685",
+      "locator": "ch. 46",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-13T12:00:00+02:00"
+      "changedAt": "2026-12-13T18:37:04+00:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". The standard foam mattress, with 2-hourly turns.** Standard foam suits patients who can turn themselves, and she cannot be turned often."
+          "body": ". An alternating air mattress, an active surface.** An active surface shifts the areas of support periodically, which is the recommended choice when turning cannot be frequent."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". An alternating air mattress, an active surface.** An active surface shifts support periodically, the recommended choice when frequent repositioning is not possible."
+          "body": ". The standard foam mattress, with 2-hourly turns.** Standard foam suits patients who can self-turn and move their legs, and she cannot be turned often."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". A nonpowered foam overlay, a reactive surface.** Reactive surfaces only change load distribution in response to weight; an active surface is recommended when turning cannot be frequent."
+          "body": ". A nonpowered foam overlay, a reactive surface.** A reactive surface only redistributes load in response to weight, whereas she needs support that shifts by itself."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". The foam mattress plus sacral massage each shift.** Massage of reddened areas can further impair perfusion and is avoided."
+          "body": ". The foam mattress plus sacral massage each shift.** Massaging reddened areas can further impair perfusion to the tissues, so it is avoided."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**A 4-inch viscoelastic foam mattress is adequate for a patient who can self-turn and move the legs; active powered surfaces, which inflate and deflate air cells to shift support, are recommended for higher-risk people when frequent repositioning is not possible.**\n"
+        "text": "**A standard foam mattress suits patients who can turn themselves, whereas active powered surfaces are recommended for higher-risk people when frequent repositioning is not possible.**\n"
       },
       {
         "options": [
@@ -181376,7 +181376,7 @@
         ]
       },
       {
-        "text": "\nTrap: A nonpowered foam overlay tempts as an upgrade to the mattress, but a reactive surface only responds to load; an active surface is recommended when frequent repositioning is not possible.\n\nReference · Hazzard 8e, pp. 684–685."
+        "text": "\nTrap: A nonpowered foam overlay is tempting as an upgrade, but a reactive surface only responds to load, whereas an active surface is recommended here.\n\nReference · Hazzard 8e, ch. 46, pp. 684–685."
       }
     ],
     "content_changed": true
@@ -181388,17 +181388,17 @@
     "q": "An 81-year-old man from a nursing home has a temperature of 39.2 °C, hypotension, and a foul sacral pressure injury with black necrosis, spreading redness, and tracts whose depth cannot be probed. Blood cultures are drawn. What should be done next?",
     "o": [
       "Autolytic debridement with oral cephalexin",
-      "Surgical debridement and broad IV antibiotics",
       "Collagenase ointment and vancomycin alone",
+      "Surgical debridement and broad antibiotics",
       "A wound swab first, then matched antibiotics"
     ],
-    "c": 1,
+    "c": 2,
     "accepted": [
-      1
+      2
     ],
     "t": "Hazzard",
-    "explanation": "**A pressure injury is surgically debrided when the patient is septic from it, cellulitis is advancing, or tunneling cannot be determined; with suspected bacteremia, broad cover of aerobic gram-negative rods, gram-positive cocci, and anaerobes starts pending cultures.**\n\n**A. Autolytic debridement with oral cephalexin.** Autolytic debridement is contraindicated with untreated infection, extensive necrosis, or sinus tracts, and oral therapy is too little for sepsis.\n**B. Surgical debridement and broad IV antibiotics.** Sepsis from the wound with undetermined tunneling calls for surgical debridement and broad empiric cover.\n**C. Collagenase ointment and vancomycin alone.** Enzymatic debridement is for stagnant wounds, and vancomycin alone misses gram-negative and anaerobic organisms.\n**D. A wound swab first, then matched antibiotics.** Surface swabs show only contamination, and antibiotics should not wait in suspected bacteremia.\n\nTrap: Autolytic debridement with oral cephalexin tempts as a gentle start in a frail man, but autolysis is contraindicated in untreated infection and extensive necrosis, and sepsis needs surgical debridement.\n\nReference · Hazzard 8e, pp. 694–697.",
-    "ref": "Hazzard 8e, pp. 694–697",
+    "explanation": "**A pressure injury is surgically debrided when the patient is septic from it, cellulitis advances or tunneling cannot be determined.** Suspected bacteremia needs broad cover pending cultures.\n\n**A. Autolytic debridement with oral cephalexin.** Autolytic debridement is contraindicated with untreated infection, extensive necrosis or sinus tracts, and oral therapy is too little for sepsis.\n**B. Collagenase ointment and vancomycin alone.** Enzymatic debridement is for stagnant wounds, and vancomycin alone misses gram-negative rods and anaerobes.\n**C. Surgical debridement and broad antibiotics.** Sepsis from the wound with tracts of unknown depth calls for surgical debridement and broad cover of gram-negative, gram-positive and anaerobic organisms.\n**D. A wound swab first, then matched antibiotics.** Surface swabs show only contamination, and antibiotics should not wait when bacteremia is suspected.\n\nTrap: Autolytic debridement with oral cephalexin is tempting as a gentle start, but autolysis is contraindicated in untreated infection, whereas sepsis needs surgery.\n\nReference · Hazzard 8e, ch. 46, pp. 695–697.",
+    "ref": "Hazzard 8e, ch. 46, pp. 695–697",
     "images": [],
     "topic": 10,
     "law": false,
@@ -181406,46 +181406,46 @@
     "chapterTitle": "Pressure Injuries",
     "sourceType": "Hazzard practice",
     "sourceChecked": {
-      "release": "v697",
+      "release": "v730",
       "route": "fix78-harden",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 46",
-      "locator": "pp. 694–697",
+      "locator": "ch. 46",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-13T12:00:00+02:00"
+      "changedAt": "2026-12-13T18:37:04+00:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Autolytic debridement with oral cephalexin.** Autolytic debridement is contraindicated with untreated infection, extensive necrosis, or sinus tracts, and oral therapy is too little for sepsis."
+          "body": ". Autolytic debridement with oral cephalexin.** Autolytic debridement is contraindicated with untreated infection, extensive necrosis or sinus tracts, and oral therapy is too little for sepsis."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Surgical debridement and broad IV antibiotics.** Sepsis from the wound with undetermined tunneling calls for surgical debridement and broad empiric cover."
+          "body": ". Collagenase ointment and vancomycin alone.** Enzymatic debridement is for stagnant wounds, and vancomycin alone misses gram-negative rods and anaerobes."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Collagenase ointment and vancomycin alone.** Enzymatic debridement is for stagnant wounds, and vancomycin alone misses gram-negative and anaerobic organisms."
+          "body": ". Surgical debridement and broad antibiotics.** Sepsis from the wound with tracts of unknown depth calls for surgical debridement and broad cover of gram-negative, gram-positive and anaerobic organisms."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". A wound swab first, then matched antibiotics.** Surface swabs show only contamination, and antibiotics should not wait in suspected bacteremia."
+          "body": ". A wound swab first, then matched antibiotics.** Surface swabs show only contamination, and antibiotics should not wait when bacteremia is suspected."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**A pressure injury is surgically debrided when the patient is septic from it, cellulitis is advancing, or tunneling cannot be determined; with suspected bacteremia, broad cover of aerobic gram-negative rods, gram-positive cocci, and anaerobes starts pending cultures.**\n"
+        "text": "**A pressure injury is surgically debrided when the patient is septic from it, cellulitis advances or tunneling cannot be determined.** Suspected bacteremia needs broad cover pending cultures.\n"
       },
       {
         "options": [
@@ -181468,7 +181468,7 @@
         ]
       },
       {
-        "text": "\nTrap: Autolytic debridement with oral cephalexin tempts as a gentle start in a frail man, but autolysis is contraindicated in untreated infection and extensive necrosis, and sepsis needs surgical debridement.\n\nReference · Hazzard 8e, pp. 694–697."
+        "text": "\nTrap: Autolytic debridement with oral cephalexin is tempting as a gentle start, but autolysis is contraindicated in untreated infection, whereas sepsis needs surgery.\n\nReference · Hazzard 8e, ch. 46, pp. 695–697."
       }
     ],
     "content_changed": true
@@ -181480,17 +181480,17 @@
     "q": "A 90-year-old nursing home resident with a stage 3 pressure injury, diet-controlled diabetes, and heart failure is on a low-salt diabetic diet. She eats half of each meal and has lost 3 kg in a month, saying the food is tasteless. What is the best first step?",
     "o": [
       "Megestrol acetate to stimulate her appetite",
-      "Liberalize the diet restrictions with a dietitian",
       "A nasogastric tube to meet her full needs",
-      "Vitamins A, C, and E with zinc to aid healing"
+      "Vitamins A, C, and E with zinc to aid healing",
+      "Relax her diet limits with a dietitian"
     ],
-    "c": 1,
+    "c": 3,
     "accepted": [
-      1
+      3
     ],
     "t": "Hazzard",
-    "explanation": "**Feeding by mouth is preferred, and when needs cannot be met orally, dietary restrictions that cut food and fluid intake should be revised or liberalized, ideally by a registered dietitian.** Megestrol has never been shown effective in older people, and tube feeding adds complications.\n\n**A. Megestrol acetate to stimulate her appetite.** Megestrol has never been shown effective in older patients and has steroidal side effects.\n**B. Liberalize the diet restrictions with a dietitian.** Restrictions that cut her intake are relaxed first, by a dietitian where possible.\n**C. A nasogastric tube to meet her full needs.** Tube feeding has not consistently helped pressure injuries and brings more major complications.\n**D. Vitamins A, C, and E with zinc to aid healing.** Vitamins and minerals have no evidence for healing without a specific deficiency.\n\nTrap: Megestrol acetate to stimulate her appetite tempts because she is not hungry, but it has never been shown effective in older patients; a liberalized diet comes first.\n\nReference · Hazzard 8e, pp. 685, 692.",
-    "ref": "Hazzard 8e, pp. 685, 692",
+    "explanation": "**Feeding by mouth is preferred, and dietary restrictions that cut food and fluid intake should be revised or liberalized, ideally by a dietitian.** Megestrol has never been shown effective in older people.\n\n**A. Megestrol acetate to stimulate her appetite.** Megestrol has never been shown to be effective in older patients or nursing home residents and has steroidal side effects.\n**B. A nasogastric tube to meet her full needs.** Tube feeding has not consistently helped pressure injuries and brings more major complications than an oral diet.\n**C. Vitamins A, C, and E with zinc to aid healing.** No evidence supports supplemental vitamins or minerals for healing without a specific deficiency.\n**D. Relax her diet limits with a dietitian.** Restrictions that cut her intake are relaxed first, managed by a registered dietitian where possible.\n\nTrap: Megestrol is tempting because she is not hungry, but it has never been shown effective in older patients, whereas a liberalized diet comes first.\n\nReference · Hazzard 8e, ch. 46, pp. 685, 692.",
+    "ref": "Hazzard 8e, ch. 46, pp. 685, 692",
     "images": [],
     "topic": 10,
     "law": false,
@@ -181499,46 +181499,46 @@
     "sourceType": "Hazzard practice",
     "topics": [],
     "sourceChecked": {
-      "release": "v697",
+      "release": "v730",
       "route": "fix78-harden",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 46",
-      "locator": "pp. 685, 692",
+      "locator": "ch. 46",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-13T12:00:00+02:00"
+      "changedAt": "2026-12-13T18:37:04+00:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Megestrol acetate to stimulate her appetite.** Megestrol has never been shown effective in older patients and has steroidal side effects."
+          "body": ". Megestrol acetate to stimulate her appetite.** Megestrol has never been shown to be effective in older patients or nursing home residents and has steroidal side effects."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Liberalize the diet restrictions with a dietitian.** Restrictions that cut her intake are relaxed first, by a dietitian where possible."
+          "body": ". A nasogastric tube to meet her full needs.** Tube feeding has not consistently helped pressure injuries and brings more major complications than an oral diet."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". A nasogastric tube to meet her full needs.** Tube feeding has not consistently helped pressure injuries and brings more major complications."
+          "body": ". Vitamins A, C, and E with zinc to aid healing.** No evidence supports supplemental vitamins or minerals for healing without a specific deficiency."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Vitamins A, C, and E with zinc to aid healing.** Vitamins and minerals have no evidence for healing without a specific deficiency."
+          "body": ". Relax her diet limits with a dietitian.** Restrictions that cut her intake are relaxed first, managed by a registered dietitian where possible."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Feeding by mouth is preferred, and when needs cannot be met orally, dietary restrictions that cut food and fluid intake should be revised or liberalized, ideally by a registered dietitian.** Megestrol has never been shown effective in older people, and tube feeding adds complications.\n"
+        "text": "**Feeding by mouth is preferred, and dietary restrictions that cut food and fluid intake should be revised or liberalized, ideally by a dietitian.** Megestrol has never been shown effective in older people.\n"
       },
       {
         "options": [
@@ -181561,7 +181561,7 @@
         ]
       },
       {
-        "text": "\nTrap: Megestrol acetate to stimulate her appetite tempts because she is not hungry, but it has never been shown effective in older patients; a liberalized diet comes first.\n\nReference · Hazzard 8e, pp. 685, 692."
+        "text": "\nTrap: Megestrol is tempting because she is not hungry, but it has never been shown effective in older patients, whereas a liberalized diet comes first.\n\nReference · Hazzard 8e, ch. 46, pp. 685, 692."
       }
     ],
     "content_changed": true
@@ -181570,10 +181570,10 @@
     "id": "mcq-717f7c02f5ae5ffcf92f0b9e",
     "sourceIndex": 2431,
     "kind": "practice",
-    "q": "An 85-year-old man has a stage 4 sacral pressure injury that has stayed the same size for 6 weeks. The probe touches rough bone. A surface swab grew Proteus and MRSA, and the plain film shows cortical irregularity. What is the next step?",
+    "q": "An 85-year-old man has a stage 4 sacral pressure injury that has stayed the same size for 6 weeks. The probe touches rough bone. A surface swab grew Proteus and methicillin-resistant Staphylococcus aureus, and the plain film shows cortical irregularity. What is the next step?",
     "o": [
       "Six weeks of antibiotics aimed at the swab organisms",
-      "MRI and bone biopsy with culture to confirm infection",
+      "Magnetic resonance imaging and a bone biopsy",
       "Repeat the swab with Levine's technique, then decide",
       "Hyperbaric oxygen to treat the probable osteomyelitis"
     ],
@@ -181582,8 +181582,8 @@
       1
     ],
     "t": "Hazzard",
-    "explanation": "**Palpable rough or visible bone is the strongest sign of osteomyelitis in a nonhealing stage 4 injury; a plain film suggests it, but MRI and bone biopsy with cultures make the diagnosis, as surface cultures show only contamination.**\n\n**A. Six weeks of antibiotics aimed at the swab organisms.** Surface swabs show contamination, not the bone organisms.\n**B. MRI and bone biopsy with culture to confirm infection.** MRI and bone biopsy with culture are the best way to make the diagnosis.\n**C. Repeat the swab with Levine's technique, then decide.** Levine's technique samples wound fluid, not bone.\n**D. Hyperbaric oxygen to treat the probable osteomyelitis.** Hyperbaric oxygen is an adjunct for chronic refractory osteomyelitis, not the next step.\n\nTrap: Six weeks of antibiotics aimed at the swab organisms tempts because the film and probe suggest osteomyelitis, but surface swabs show only contamination, and bone biopsy guides treatment.\n\nReference · Hazzard 8e, pp. 687, 694–695.",
-    "ref": "Hazzard 8e, pp. 687, 694–695",
+    "explanation": "**Palpable rough or visible bone is the strongest sign of osteomyelitis, and a plain film suggests it, but the diagnosis is best made by magnetic resonance imaging and bone biopsy with cultures.**\n\n**A. Six weeks of antibiotics aimed at the swab organisms.** Surface swabs show contamination rather than the organisms in the bone, so they should not set 6 weeks of therapy.\n**B. Magnetic resonance imaging and a bone biopsy.** Magnetic resonance imaging with a bone biopsy and culture makes the final diagnosis and identifies the bone organisms.\n**C. Repeat the swab with Levine's technique, then decide.** Levine's technique draws wound fluid for culture, which still does not sample the bone.\n**D. Hyperbaric oxygen to treat the probable osteomyelitis.** Hyperbaric oxygen is an adjunct for chronic refractory osteomyelitis rather than the next step before diagnosis.\n\nTrap: Antibiotics aimed at the swab organisms are tempting because the film and probe suggest osteomyelitis, but surface swabs show contamination, whereas bone biopsy guides treatment.\n\nReference · Hazzard 8e, ch. 46, p. 695.",
+    "ref": "Hazzard 8e, ch. 46, p. 695",
     "images": [],
     "topic": 10,
     "law": false,
@@ -181592,46 +181592,46 @@
     "sourceType": "Hazzard practice",
     "topics": [],
     "sourceChecked": {
-      "release": "v697",
+      "release": "v730",
       "route": "fix78-harden",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 46",
-      "locator": "pp. 687, 694–695",
+      "locator": "ch. 46",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-13T12:00:00+02:00"
+      "changedAt": "2026-12-13T18:37:04+00:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Six weeks of antibiotics aimed at the swab organisms.** Surface swabs show contamination, not the bone organisms."
+          "body": ". Six weeks of antibiotics aimed at the swab organisms.** Surface swabs show contamination rather than the organisms in the bone, so they should not set 6 weeks of therapy."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". MRI and bone biopsy with culture to confirm infection.** MRI and bone biopsy with culture are the best way to make the diagnosis."
+          "body": ". Magnetic resonance imaging and a bone biopsy.** Magnetic resonance imaging with a bone biopsy and culture makes the final diagnosis and identifies the bone organisms."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Repeat the swab with Levine's technique, then decide.** Levine's technique samples wound fluid, not bone."
+          "body": ". Repeat the swab with Levine's technique, then decide.** Levine's technique draws wound fluid for culture, which still does not sample the bone."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Hyperbaric oxygen to treat the probable osteomyelitis.** Hyperbaric oxygen is an adjunct for chronic refractory osteomyelitis, not the next step."
+          "body": ". Hyperbaric oxygen to treat the probable osteomyelitis.** Hyperbaric oxygen is an adjunct for chronic refractory osteomyelitis rather than the next step before diagnosis."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Palpable rough or visible bone is the strongest sign of osteomyelitis in a nonhealing stage 4 injury; a plain film suggests it, but MRI and bone biopsy with cultures make the diagnosis, as surface cultures show only contamination.**\n"
+        "text": "**Palpable rough or visible bone is the strongest sign of osteomyelitis, and a plain film suggests it, but the diagnosis is best made by magnetic resonance imaging and bone biopsy with cultures.**\n"
       },
       {
         "options": [
@@ -181654,7 +181654,7 @@
         ]
       },
       {
-        "text": "\nTrap: Six weeks of antibiotics aimed at the swab organisms tempts because the film and probe suggest osteomyelitis, but surface swabs show only contamination, and bone biopsy guides treatment.\n\nReference · Hazzard 8e, pp. 687, 694–695."
+        "text": "\nTrap: Antibiotics aimed at the swab organisms are tempting because the film and probe suggest osteomyelitis, but surface swabs show contamination, whereas bone biopsy guides treatment.\n\nReference · Hazzard 8e, ch. 46, p. 695."
       }
     ],
     "content_changed": true
@@ -181665,18 +181665,18 @@
     "kind": "practice",
     "q": "An 80-year-old bedbound woman has a heel pressure injury covered by dry, adherent, intact black eschar, with no redness, swelling, or drainage. Her pedal pulses are weak. Which plan fits?",
     "o": [
-      "Sharp debridement to stage the wound by its depth",
       "Leave the eschar; use a heel off-loading device",
+      "Sharp debridement to stage the wound by its depth",
       "Leave the eschar; float the heel on two pillows",
       "Collagenase ointment to soften the eschar first"
     ],
-    "c": 1,
+    "c": 0,
     "accepted": [
-      1
+      0
     ],
     "t": "Hazzard",
-    "explanation": "**Stable eschar (dry, adherent, intact, without erythema or fluctuance) on the heel or an ischemic limb is not removed, since without arterial supply the wound cannot heal; a heel pressure injury is managed with a heel off-loading device, not pillows.**\n\n**A. Sharp debridement to stage the wound by its depth.** Stable heel eschar on a poorly perfused limb is left in place, and the injury is recorded as unstageable.\n**B. Leave the eschar; use a heel off-loading device.** Stable eschar stays, and a heel off-loading device keeps pressure off reliably.\n**C. Leave the eschar; float the heel on two pillows.** Pillows collapse under the leg or get kicked off, so they are not used for a heel injury.\n**D. Collagenase ointment to soften the eschar first.** Enzymatic debridement removes the stable eschar that should stay.\n\nTrap: Floating the heel on two pillows tempts because pillows lift heels in prevention, but for an existing heel injury pillows are unreliable and a heel off-loading device is used.\n\nReference · Hazzard 8e, pp. 687, 690, 696, Figure 46-1.",
-    "ref": "Hazzard 8e, pp. 687, 690, 696, Figure 46-1",
+    "explanation": "**Stable eschar on an ischemic limb is not debrided, because without arterial supply the wound cannot heal.** A heel pressure injury is managed with a heel off-loading device rather than pillows.\n\n**A. Leave the eschar; use a heel off-loading device.** Stable eschar stays in place, and a heel off-loading device keeps pressure off the heel reliably.\n**B. Sharp debridement to stage the wound by its depth.** Stable heel eschar on a poorly perfused limb is left in place, so staging is not a reason to remove it.\n**C. Leave the eschar; float the heel on two pillows.** Pillows are unreliable, because they collapse under the leg or get kicked off the bed.\n**D. Collagenase ointment to soften the eschar first.** Enzymatic debridement is still debridement, which removes the stable eschar that should stay on an ischemic heel.\n\nTrap: Floating the heel on two pillows is tempting because pillows lift heels in prevention, but for an existing heel injury pillows are unreliable.\n\nReference · Hazzard 8e, ch. 46, pp. 690, 696.",
+    "ref": "Hazzard 8e, ch. 46, pp. 690, 696",
     "images": [],
     "topic": 10,
     "law": false,
@@ -181685,46 +181685,46 @@
     "sourceType": "Hazzard practice",
     "topics": [],
     "sourceChecked": {
-      "release": "v697",
+      "release": "v730",
       "route": "fix78-harden",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 46",
-      "locator": "pp. 687, 690, 696, Figure 46-1",
+      "locator": "ch. 46",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-13T12:00:00+02:00"
+      "changedAt": "2026-12-13T18:37:04+00:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Sharp debridement to stage the wound by its depth.** Stable heel eschar on a poorly perfused limb is left in place, and the injury is recorded as unstageable."
+          "body": ". Leave the eschar; use a heel off-loading device.** Stable eschar stays in place, and a heel off-loading device keeps pressure off the heel reliably."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Leave the eschar; use a heel off-loading device.** Stable eschar stays, and a heel off-loading device keeps pressure off reliably."
+          "body": ". Sharp debridement to stage the wound by its depth.** Stable heel eschar on a poorly perfused limb is left in place, so staging is not a reason to remove it."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Leave the eschar; float the heel on two pillows.** Pillows collapse under the leg or get kicked off, so they are not used for a heel injury."
+          "body": ". Leave the eschar; float the heel on two pillows.** Pillows are unreliable, because they collapse under the leg or get kicked off the bed."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Collagenase ointment to soften the eschar first.** Enzymatic debridement removes the stable eschar that should stay."
+          "body": ". Collagenase ointment to soften the eschar first.** Enzymatic debridement is still debridement, which removes the stable eschar that should stay on an ischemic heel."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Stable eschar (dry, adherent, intact, without erythema or fluctuance) on the heel or an ischemic limb is not removed, since without arterial supply the wound cannot heal; a heel pressure injury is managed with a heel off-loading device, not pillows.**\n"
+        "text": "**Stable eschar on an ischemic limb is not debrided, because without arterial supply the wound cannot heal.** A heel pressure injury is managed with a heel off-loading device rather than pillows.\n"
       },
       {
         "options": [
@@ -181747,7 +181747,7 @@
         ]
       },
       {
-        "text": "\nTrap: Floating the heel on two pillows tempts because pillows lift heels in prevention, but for an existing heel injury pillows are unreliable and a heel off-loading device is used.\n\nReference · Hazzard 8e, pp. 687, 690, 696, Figure 46-1."
+        "text": "\nTrap: Floating the heel on two pillows is tempting because pillows lift heels in prevention, but for an existing heel injury pillows are unreliable.\n\nReference · Hazzard 8e, ch. 46, pp. 690, 696."
       }
     ],
     "content_changed": true
@@ -181760,7 +181760,7 @@
     "o": [
       "A transparent film dressing, to see the wound",
       "A hydrocolloid wafer left for 3 to 5 days",
-      "A polyurethane foam dressing, highly absorptive",
+      "A highly absorptive polyurethane foam",
       "An amorphous hydrogel under a secondary cover"
     ],
     "c": 2,
@@ -181768,8 +181768,8 @@
       2
     ],
     "t": "Hazzard",
-    "explanation": "**Dressings are matched to exudate: transparent films suit minimal exudate, hydrocolloids and hydrogels absorb low to moderate fluid, and foams, alginates, and hydrofibers absorb moderate to large amounts, with alginates also filling cavities.**\n\n**A. A transparent film dressing, to see the wound.** Films do not absorb drainage and are not indicated for moderate to heavy exudate.\n**B. A hydrocolloid wafer left for 3 to 5 days.** Hydrocolloids absorb only low to moderate fluid and are not for heavy exudate.\n**C. A polyurethane foam dressing, highly absorptive.** Foams absorb moderate to large amounts and suit a shallow, heavily draining wound.\n**D. An amorphous hydrogel under a secondary cover.** Hydrogels have a high water content and absorb only low to moderate drainage; they can macerate the skin around a wet wound.\n\nTrap: A hydrocolloid wafer left for 3 to 5 days tempts because hydrocolloids improve stage 2 healing, but they absorb only low to moderate fluid and fail with heavy drainage.\n\nReference · Hazzard 8e, pp. 692–694, Table 46-2.",
-    "ref": "Hazzard 8e, pp. 692–694, Table 46-2",
+    "explanation": "**Dressings are matched to drainage: hydrocolloids and hydrogels absorb low to moderate fluid, whereas foams, alginates and hydrofibers absorb moderate to large amounts.**\n\n**A. A transparent film dressing, to see the wound.** Films do not absorb drainage and are not indicated for moderate to heavy exudate.\n**B. A hydrocolloid wafer left for 3 to 5 days.** Hydrocolloids absorb only low to moderate fluid and are not indicated for heavy exudate.\n**C. A highly absorptive polyurethane foam.** Foams absorb moderate to large amounts without needing a cavity, so they suit a shallow, heavily draining wound.\n**D. An amorphous hydrogel under a secondary cover.** Hydrogels have a high water content and absorb only low to moderate drainage, and they can macerate the surrounding skin.\n\nTrap: A hydrocolloid wafer is tempting because hydrocolloids improve stage 2 healing, but they absorb only low to moderate fluid, whereas this wound drains heavily.\n\nReference · Hazzard 8e, ch. 46, pp. 693–694, Table 46-2.",
+    "ref": "Hazzard 8e, ch. 46, pp. 693–694, Table 46-2",
     "images": [],
     "topic": 10,
     "law": false,
@@ -181777,12 +181777,12 @@
     "chapterTitle": "Pressure Injuries",
     "sourceType": "Hazzard practice",
     "sourceChecked": {
-      "release": "v697",
+      "release": "v730",
       "route": "fix78-harden",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 46",
-      "locator": "pp. 692–694, Table 46-2",
+      "locator": "ch. 46, Table 46-2",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-13T12:00:00+02:00"
+      "changedAt": "2026-12-13T18:37:04+00:00"
     },
     "optionRationales": [
       [
@@ -181796,27 +181796,27 @@
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". A hydrocolloid wafer left for 3 to 5 days.** Hydrocolloids absorb only low to moderate fluid and are not for heavy exudate."
+          "body": ". A hydrocolloid wafer left for 3 to 5 days.** Hydrocolloids absorb only low to moderate fluid and are not indicated for heavy exudate."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". A polyurethane foam dressing, highly absorptive.** Foams absorb moderate to large amounts and suit a shallow, heavily draining wound."
+          "body": ". A highly absorptive polyurethane foam.** Foams absorb moderate to large amounts without needing a cavity, so they suit a shallow, heavily draining wound."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". An amorphous hydrogel under a secondary cover.** Hydrogels have a high water content and absorb only low to moderate drainage; they can macerate the skin around a wet wound."
+          "body": ". An amorphous hydrogel under a secondary cover.** Hydrogels have a high water content and absorb only low to moderate drainage, and they can macerate the surrounding skin."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Dressings are matched to exudate: transparent films suit minimal exudate, hydrocolloids and hydrogels absorb low to moderate fluid, and foams, alginates, and hydrofibers absorb moderate to large amounts, with alginates also filling cavities.**\n"
+        "text": "**Dressings are matched to drainage: hydrocolloids and hydrogels absorb low to moderate fluid, whereas foams, alginates and hydrofibers absorb moderate to large amounts.**\n"
       },
       {
         "options": [
@@ -181839,7 +181839,7 @@
         ]
       },
       {
-        "text": "\nTrap: A hydrocolloid wafer left for 3 to 5 days tempts because hydrocolloids improve stage 2 healing, but they absorb only low to moderate fluid and fail with heavy drainage.\n\nReference · Hazzard 8e, pp. 692–694, Table 46-2."
+        "text": "\nTrap: A hydrocolloid wafer is tempting because hydrocolloids improve stage 2 healing, but they absorb only low to moderate fluid, whereas this wound drains heavily.\n\nReference · Hazzard 8e, ch. 46, pp. 693–694, Table 46-2."
       }
     ],
     "content_changed": true
@@ -181851,17 +181851,17 @@
     "q": "An 88-year-old man with metastatic cancer and weeks to live has a large stage 4 sacral pressure injury with foul drainage; his family avoids the room, and he cries out when turned. Which plan fits palliative wound care?",
     "o": [
       "Repeated sharp debridement to remove the odor source",
-      "Metronidazole on the ulcer and analgesia before turns",
       "Stop turning and remove the support surface",
-      "Twice-daily povidone-iodine gauze changes"
+      "Twice-daily povidone-iodine gauze changes",
+      "Topical metronidazole and analgesia before turns"
     ],
-    "c": 1,
+    "c": 3,
     "accepted": [
-      1
+      3
     ],
     "t": "Hazzard",
-    "explanation": "**Palliative care aims at comfort without intent to heal: metronidazole in the wound treats odor, highly absorptive dressings reduce changes, pain control is a priority, and analgesia 30 to 40 minutes before repositioning helps.**\n\n**A. Repeated sharp debridement to remove the odor source.** Patients at the end of life should not be repeatedly debrided when healing is not possible.\n**B. Metronidazole on the ulcer and analgesia before turns.** Topical metronidazole controls odor, and analgesia 30 to 40 minutes before turns eases movement pain.\n**C. Stop turning and remove the support surface.** Support surfaces and repositioning continue, with time frames lengthened to ease the burden.\n**D. Twice-daily povidone-iodine gauze changes.** Frequent changes add pain; highly absorptive dressings are used to reduce their number.\n\nTrap: Stopping turning and removing the support surface tempts as a way to spare him pain, but prevention continues in palliative care, with longer intervals and analgesia before turns.\n\nReference · Hazzard 8e, pp. 696–698.",
-    "ref": "Hazzard 8e, pp. 696–698",
+    "explanation": "**Palliative wound care aims at comfort without intent to heal: metronidazole in the wound treats odor, and analgesia 30 to 40 minutes before repositioning eases pain.**\n\n**A. Repeated sharp debridement to remove the odor source.** Patients at the end of life should not be repeatedly debrided when healing is not possible.\n**B. Stop turning and remove the support surface.** Support surfaces and repositioning continue in palliative care, with time frames lengthened to ease the burden.\n**C. Twice-daily povidone-iodine gauze changes.** Frequent changes add pain, whereas highly absorptive dressings are used to reduce their number.\n**D. Topical metronidazole and analgesia before turns.** Metronidazole placed in the wound controls odor, and analgesia 30 to 40 minutes before turns eases movement pain.\n\nTrap: Stopping turning is tempting as a way to spare him pain, but prevention continues in palliative care, with longer intervals and analgesia before turns.\n\nReference · Hazzard 8e, ch. 46, pp. 696, 698.",
+    "ref": "Hazzard 8e, ch. 46, pp. 696, 698",
     "images": [],
     "topic": 10,
     "law": false,
@@ -181869,12 +181869,12 @@
     "chapterTitle": "Pressure Injuries",
     "sourceType": "Hazzard practice",
     "sourceChecked": {
-      "release": "v697",
+      "release": "v730",
       "route": "fix78-harden",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 46",
-      "locator": "pp. 696–698",
+      "locator": "ch. 46",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-13T12:00:00+02:00"
+      "changedAt": "2026-12-13T18:37:04+00:00"
     },
     "optionRationales": [
       [
@@ -181888,27 +181888,27 @@
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Metronidazole on the ulcer and analgesia before turns.** Topical metronidazole controls odor, and analgesia 30 to 40 minutes before turns eases movement pain."
+          "body": ". Stop turning and remove the support surface.** Support surfaces and repositioning continue in palliative care, with time frames lengthened to ease the burden."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Stop turning and remove the support surface.** Support surfaces and repositioning continue, with time frames lengthened to ease the burden."
+          "body": ". Twice-daily povidone-iodine gauze changes.** Frequent changes add pain, whereas highly absorptive dressings are used to reduce their number."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Twice-daily povidone-iodine gauze changes.** Frequent changes add pain; highly absorptive dressings are used to reduce their number."
+          "body": ". Topical metronidazole and analgesia before turns.** Metronidazole placed in the wound controls odor, and analgesia 30 to 40 minutes before turns eases movement pain."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Palliative care aims at comfort without intent to heal: metronidazole in the wound treats odor, highly absorptive dressings reduce changes, pain control is a priority, and analgesia 30 to 40 minutes before repositioning helps.**\n"
+        "text": "**Palliative wound care aims at comfort without intent to heal: metronidazole in the wound treats odor, and analgesia 30 to 40 minutes before repositioning eases pain.**\n"
       },
       {
         "options": [
@@ -181931,7 +181931,7 @@
         ]
       },
       {
-        "text": "\nTrap: Stopping turning and removing the support surface tempts as a way to spare him pain, but prevention continues in palliative care, with longer intervals and analgesia before turns.\n\nReference · Hazzard 8e, pp. 696–698."
+        "text": "\nTrap: Stopping turning is tempting as a way to spare him pain, but prevention continues in palliative care, with longer intervals and analgesia before turns.\n\nReference · Hazzard 8e, ch. 46, pp. 696, 698."
       }
     ],
     "content_changed": true
@@ -181952,8 +181952,8 @@
       1
     ],
     "t": "Hazzard",
-    "explanation": "**The second screen lists high-risk groups so that support surfaces can be ready on arrival, including people older than 65 having surgery expected to last 3 hours or longer, transport times over 1 hour, admission from a nursing home, and age above 75.**\n\n**A. A 74-year-old for a 2-hour hernia repair.** Two hours is below the 3-hour surgical threshold, and 74 is below the age criterion of 75.\n**B. A 70-year-old for a 3-hour hip replacement.** Over 65 with surgery expected to last 3 hours or longer meets the criterion.\n**C. A 72-year-old with a 40-minute ambulance transfer.** Transport counts only when it exceeds 1 hour.\n**D. A 73-year-old admitted from home for observation.** Admission from home for observation at 73 meets none of the listed criteria.\n\nTrap: The 72-year-old with a 40-minute ambulance transfer tempts because transport time is a criterion, but only transfers over 1 hour count.\n\nReference · Hazzard 8e, p. 682.",
-    "ref": "Hazzard 8e, p. 682",
+    "explanation": "**High-risk screening lists people older than 65 having surgery expected to last 3 hours or longer, transport over 1 hour, admission from a nursing home and age above 75.**\n\n**A. A 74-year-old for a 2-hour hernia repair.** Two hours is below the 3-hour surgical threshold, and 74 is below the age criterion of 75.\n**B. A 70-year-old for a 3-hour hip replacement.** Being older than 65 with surgery expected to last 3 hours or longer meets the screening criterion.\n**C. A 72-year-old with a 40-minute ambulance transfer.** Transport counts only when it lasts more than 1 hour, so 40 minutes does not qualify.\n**D. A 73-year-old admitted from home for observation.** Admission from home for observation at 73 meets none of the listed criteria.\n\nTrap: The 40-minute ambulance transfer is tempting because transport time is a criterion, but only transfers over 1 hour count.\n\nReference · Hazzard 8e, ch. 46, p. 682.",
+    "ref": "Hazzard 8e, ch. 46, p. 682",
     "images": [],
     "topic": 10,
     "law": false,
@@ -181980,14 +181980,14 @@
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". A 70-year-old for a 3-hour hip replacement.** Over 65 with surgery expected to last 3 hours or longer meets the criterion."
+          "body": ". A 70-year-old for a 3-hour hip replacement.** Being older than 65 with surgery expected to last 3 hours or longer meets the screening criterion."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". A 72-year-old with a 40-minute ambulance transfer.** Transport counts only when it exceeds 1 hour."
+          "body": ". A 72-year-old with a 40-minute ambulance transfer.** Transport counts only when it lasts more than 1 hour, so 40 minutes does not qualify."
         }
       ],
       [
@@ -182000,7 +182000,7 @@
     ],
     "explanationParts": [
       {
-        "text": "**The second screen lists high-risk groups so that support surfaces can be ready on arrival, including people older than 65 having surgery expected to last 3 hours or longer, transport times over 1 hour, admission from a nursing home, and age above 75.**\n"
+        "text": "**High-risk screening lists people older than 65 having surgery expected to last 3 hours or longer, transport over 1 hour, admission from a nursing home and age above 75.**\n"
       },
       {
         "options": [
@@ -182023,7 +182023,7 @@
         ]
       },
       {
-        "text": "\nTrap: The 72-year-old with a 40-minute ambulance transfer tempts because transport time is a criterion, but only transfers over 1 hour count.\n\nReference · Hazzard 8e, p. 682."
+        "text": "\nTrap: The 40-minute ambulance transfer is tempting because transport time is a criterion, but only transfers over 1 hour count.\n\nReference · Hazzard 8e, ch. 46, p. 682."
       }
     ],
     "content_changed": true
@@ -182032,20 +182032,20 @@
     "id": "mcq-1904407ac923c5e35093bc75",
     "sourceIndex": 2436,
     "kind": "practice",
-    "q": "A 90-year-old woman's sacral pressure injury is assessed for the first time. Most of the bed is covered by yellow slough, but at one edge a tendon is clearly exposed. How should it be staged?",
+    "q": "A 90-year-old woman in hospital has her sacral pressure injury assessed for the first time. On examination most of the bed is covered by yellow slough, but at one edge a tendon is clearly exposed. How should it be staged?",
     "o": [
-      "Unstageable, as slough covers most of the bed",
       "Stage 4, from the deepest tissue visible",
+      "Unstageable, as slough covers most of the bed",
       "Stage 3, as no bone is visible in the wound",
       "Deep tissue injury, until the slough is removed"
     ],
-    "c": 1,
+    "c": 0,
     "accepted": [
-      1
+      0
     ],
     "t": "Hazzard",
-    "explanation": "**When several tissue types are present, a pressure injury is staged to the highest level of damage, which dictates treatment; exposed tendon, muscle, or bone makes it stage 4, while unstageable means the depth cannot be seen.**\n\n**A. Unstageable, as slough covers most of the bed.** The exposed tendon already shows the depth, so the wound is not unstageable.\n**B. Stage 4, from the deepest tissue visible.** The deepest visible tissue, the tendon, makes it stage 4.\n**C. Stage 3, as no bone is visible in the wound.** Stage 4 needs any of bone, muscle, tendon, ligament, or cartilage, not bone alone.\n**D. Deep tissue injury, until the slough is removed.** Deep tissue injury is purple or maroon skin over damaged tissue, not an open wound with slough.\n\nTrap: Unstageable, as slough covers most of the bed, tempts because slough usually hides the depth, but the exposed tendon shows full-thickness loss to stage 4.\n\nReference · Hazzard 8e, pp. 686–687, Figure 46-1.",
-    "ref": "Hazzard 8e, pp. 686–687, Figure 46-1",
+    "explanation": "**A wound with several tissue types is staged to the highest level of damage, and exposed tendon, muscle or bone makes it stage 4.**\n\n**A. Stage 4, from the deepest tissue visible.** The deepest visible tissue, the tendon, sets the stage, because it dictates the treatment needed.\n**B. Unstageable, as slough covers most of the bed.** Unstageable means slough or eschar hides the depth, whereas the exposed tendon already shows it.\n**C. Stage 3, as no bone is visible in the wound.** Stage 4 needs exposed bone, muscle, tendon, ligament or cartilage, so bone is not required.\n**D. Deep tissue injury, until the slough is removed.** Deep tissue injury is purple or maroon intact skin rather than an open wound with slough.\n\nTrap: Unstageable is tempting because slough usually hides the depth, but the exposed tendon shows full-thickness loss, which is stage 4.\n\nReference · Hazzard 8e, ch. 46, p. 686.",
+    "ref": "Hazzard 8e, ch. 46, p. 686",
     "images": [],
     "topic": 10,
     "law": false,
@@ -182053,46 +182053,46 @@
     "chapterTitle": "Pressure Injuries",
     "sourceType": "Hazzard practice",
     "sourceChecked": {
-      "release": "v697",
+      "release": "v730",
       "route": "fix78-harden",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 46",
-      "locator": "pp. 686–687, Figure 46-1",
+      "locator": "ch. 46, p. 686",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-13T12:00:00+02:00"
+      "changedAt": "2026-12-13T18:37:04+00:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Unstageable, as slough covers most of the bed.** The exposed tendon already shows the depth, so the wound is not unstageable."
+          "body": ". Stage 4, from the deepest tissue visible.** The deepest visible tissue, the tendon, sets the stage, because it dictates the treatment needed."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Stage 4, from the deepest tissue visible.** The deepest visible tissue, the tendon, makes it stage 4."
+          "body": ". Unstageable, as slough covers most of the bed.** Unstageable means slough or eschar hides the depth, whereas the exposed tendon already shows it."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Stage 3, as no bone is visible in the wound.** Stage 4 needs any of bone, muscle, tendon, ligament, or cartilage, not bone alone."
+          "body": ". Stage 3, as no bone is visible in the wound.** Stage 4 needs exposed bone, muscle, tendon, ligament or cartilage, so bone is not required."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Deep tissue injury, until the slough is removed.** Deep tissue injury is purple or maroon skin over damaged tissue, not an open wound with slough."
+          "body": ". Deep tissue injury, until the slough is removed.** Deep tissue injury is purple or maroon intact skin rather than an open wound with slough."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**When several tissue types are present, a pressure injury is staged to the highest level of damage, which dictates treatment; exposed tendon, muscle, or bone makes it stage 4, while unstageable means the depth cannot be seen.**\n"
+        "text": "**A wound with several tissue types is staged to the highest level of damage, and exposed tendon, muscle or bone makes it stage 4.**\n"
       },
       {
         "options": [
@@ -182115,7 +182115,7 @@
         ]
       },
       {
-        "text": "\nTrap: Unstageable, as slough covers most of the bed, tempts because slough usually hides the depth, but the exposed tendon shows full-thickness loss to stage 4.\n\nReference · Hazzard 8e, pp. 686–687, Figure 46-1."
+        "text": "\nTrap: Unstageable is tempting because slough usually hides the depth, but the exposed tendon shows full-thickness loss, which is stage 4.\n\nReference · Hazzard 8e, ch. 46, p. 686."
       }
     ],
     "content_changed": true
@@ -182127,17 +182127,17 @@
     "q": "A 76-year-old man at risk of pressure injury now sits out in a chair most of the day after a stroke; his arms are strong and his thinking is clear. How should his seated time be managed?",
     "o": [
       "Reposition every 2 to 3 hours, as when in bed",
-      "Hourly moves, with weight shifts every 15 minutes",
       "Pull him up in the chair every 2 hours",
-      "Reposition every 4 hours if on a gel cushion"
+      "Moves hourly, shifting weight every 15 minutes",
+      "Reposition every 4 hours if he sits on a gel cushion"
     ],
-    "c": 1,
+    "c": 2,
     "accepted": [
-      1
+      2
     ],
     "t": "Hazzard",
-    "explanation": "**People at risk should avoid uninterrupted sitting and be repositioned every hour in a chair, because erect sitting puts extremely high pressure on the ischial tuberosities; those able should shift weight every 15 minutes.** In bed, the interval is every 2 to 3 hours.\n\n**A. Reposition every 2 to 3 hours, as when in bed.** Two to 3 hours is the bed interval; sitting loads the ischial tuberosities more.\n**B. Hourly moves, with weight shifts every 15 minutes.** Hourly repositioning with weight shifts every 15 minutes fits a capable seated patient.\n**C. Pull him up in the chair every 2 hours.** Pulling patients up in the chair adds shear; standing and reseating is preferred.\n**D. Reposition every 4 hours if on a gel cushion.** Sitting needs hourly repositioning; a cushion does not stretch the interval to 4 hours.\n\nTrap: Repositioning every 2 to 3 hours, as when in bed, tempts because it is the familiar turning interval, but sitting loads the ischial tuberosities more and needs hourly moves.\n\nReference · Hazzard 8e, p. 684.",
-    "ref": "Hazzard 8e, p. 684",
+    "explanation": "**People at risk should avoid uninterrupted sitting and be repositioned every hour in a chair, and those able should shift weight every 15 minutes.** Erect sitting loads the ischial tuberosities heavily.\n\n**A. Reposition every 2 to 3 hours, as when in bed.** Two to 3 hours is the bed interval, whereas sitting puts extremely high pressure on the ischial tuberosities.\n**B. Pull him up in the chair every 2 hours.** Pulling patients up in the chair adds shear and injures staff, so standing and reseating is preferred.\n**C. Moves hourly, shifting weight every 15 minutes.** Hourly repositioning with weight shifts every 15 minutes fits a seated patient able to move himself.\n**D. Reposition every 4 hours if he sits on a gel cushion.** A cushion does not stretch the seated interval to 4 hours, because sitting needs hourly repositioning.\n\nTrap: Repositioning every 2 to 3 hours is tempting because it is the familiar turning interval, but sitting loads the ischial tuberosities more and needs hourly moves.\n\nReference · Hazzard 8e, ch. 46, p. 684.",
+    "ref": "Hazzard 8e, ch. 46, p. 684",
     "images": [],
     "topic": 10,
     "law": false,
@@ -182145,46 +182145,46 @@
     "chapterTitle": "Pressure Injuries",
     "sourceType": "Hazzard practice",
     "sourceChecked": {
-      "release": "v697",
+      "release": "v730",
       "route": "fix78-harden",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 46",
-      "locator": "p. 684",
+      "locator": "ch. 46",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-13T12:00:00+02:00"
+      "changedAt": "2026-12-13T18:37:04+00:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Reposition every 2 to 3 hours, as when in bed.** Two to 3 hours is the bed interval; sitting loads the ischial tuberosities more."
+          "body": ". Reposition every 2 to 3 hours, as when in bed.** Two to 3 hours is the bed interval, whereas sitting puts extremely high pressure on the ischial tuberosities."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Hourly moves, with weight shifts every 15 minutes.** Hourly repositioning with weight shifts every 15 minutes fits a capable seated patient."
+          "body": ". Pull him up in the chair every 2 hours.** Pulling patients up in the chair adds shear and injures staff, so standing and reseating is preferred."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Pull him up in the chair every 2 hours.** Pulling patients up in the chair adds shear; standing and reseating is preferred."
+          "body": ". Moves hourly, shifting weight every 15 minutes.** Hourly repositioning with weight shifts every 15 minutes fits a seated patient able to move himself."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Reposition every 4 hours if on a gel cushion.** Sitting needs hourly repositioning; a cushion does not stretch the interval to 4 hours."
+          "body": ". Reposition every 4 hours if he sits on a gel cushion.** A cushion does not stretch the seated interval to 4 hours, because sitting needs hourly repositioning."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**People at risk should avoid uninterrupted sitting and be repositioned every hour in a chair, because erect sitting puts extremely high pressure on the ischial tuberosities; those able should shift weight every 15 minutes.** In bed, the interval is every 2 to 3 hours.\n"
+        "text": "**People at risk should avoid uninterrupted sitting and be repositioned every hour in a chair, and those able should shift weight every 15 minutes.** Erect sitting loads the ischial tuberosities heavily.\n"
       },
       {
         "options": [
@@ -182207,7 +182207,7 @@
         ]
       },
       {
-        "text": "\nTrap: Repositioning every 2 to 3 hours, as when in bed, tempts because it is the familiar turning interval, but sitting loads the ischial tuberosities more and needs hourly moves.\n\nReference · Hazzard 8e, p. 684."
+        "text": "\nTrap: Repositioning every 2 to 3 hours is tempting because it is the familiar turning interval, but sitting loads the ischial tuberosities more and needs hourly moves.\n\nReference · Hazzard 8e, ch. 46, p. 684."
       }
     ],
     "content_changed": true
@@ -182219,17 +182219,17 @@
     "q": "A 77-year-old man has a stage 4 sacral pressure injury, now clean, with a deep cavity, an undermined pocket, and heavy drainage. Which primary dressing fits best?",
     "o": [
       "A hydrocolloid wafer sealed over the cavity",
-      "Alginate rope in the cavity, under a cover",
       "An amorphous hydrogel filling the cavity",
-      "A transparent film to keep the cavity moist"
+      "A transparent film to keep the cavity moist",
+      "Alginate rope in the cavity, under a cover"
     ],
-    "c": 1,
+    "c": 3,
     "accepted": [
-      1
+      3
     ],
     "t": "Hazzard",
-    "explanation": "**Alginates, calcium–sodium salts of alginic acid from seaweed, absorb moderate to large exudate, fill cavities, pockets, and undermining, and need a secondary dressing; they should not be used on wounds with low exudate, where they dry out.**\n\n**A. A hydrocolloid wafer sealed over the cavity.** Hydrocolloids absorb only low to moderate fluid and do not fill a deep cavity.\n**B. Alginate rope in the cavity, under a cover.** Alginate fills the cavity and pocket and absorbs heavy drainage, under a secondary dressing.\n**C. An amorphous hydrogel filling the cavity.** Hydrogels have a high water content and absorb only low to moderate drainage, so they do not suit heavy drainage.\n**D. A transparent film to keep the cavity moist.** Films do not absorb and are not indicated for moderate to heavy exudate.\n\nTrap: An amorphous hydrogel filling the cavity tempts because it also fills spaces, but it absorbs little; heavy drainage in a cavity calls for alginate.\n\nReference · Hazzard 8e, pp. 693–694, Table 46-2.",
-    "ref": "Hazzard 8e, pp. 693–694, Table 46-2",
+    "explanation": "**Alginates absorb moderate to large drainage and fill cavities, pockets and undermining, and they need a secondary dressing.**\n\n**A. A hydrocolloid wafer sealed over the cavity.** Hydrocolloids absorb only low to moderate fluid, and a wafer sealed over the top does not fill a deep cavity.\n**B. An amorphous hydrogel filling the cavity.** Hydrogels have a high water content and absorb only low to moderate drainage, so they do not suit heavy drainage.\n**C. A transparent film to keep the cavity moist.** Films do not absorb drainage and are not indicated for moderate to heavy exudate.\n**D. Alginate rope in the cavity, under a cover.** Alginate fills the cavity and pocket and absorbs heavy drainage, held by a secondary dressing.\n\nTrap: An amorphous hydrogel is tempting because it also fills spaces, but it absorbs little, whereas heavy drainage in a cavity calls for alginate.\n\nReference · Hazzard 8e, ch. 46, pp. 693–694, Table 46-2.",
+    "ref": "Hazzard 8e, ch. 46, pp. 693–694, Table 46-2",
     "images": [],
     "topic": 10,
     "law": false,
@@ -182238,46 +182238,46 @@
     "sourceType": "Hazzard practice",
     "topics": [],
     "sourceChecked": {
-      "release": "v697",
+      "release": "v730",
       "route": "fix78-harden",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 46",
-      "locator": "pp. 693–694, Table 46-2",
+      "locator": "ch. 46, Table 46-2",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-13T12:00:00+02:00"
+      "changedAt": "2026-12-13T18:37:04+00:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". A hydrocolloid wafer sealed over the cavity.** Hydrocolloids absorb only low to moderate fluid and do not fill a deep cavity."
+          "body": ". A hydrocolloid wafer sealed over the cavity.** Hydrocolloids absorb only low to moderate fluid, and a wafer sealed over the top does not fill a deep cavity."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Alginate rope in the cavity, under a cover.** Alginate fills the cavity and pocket and absorbs heavy drainage, under a secondary dressing."
-        }
-      ],
-      [
-        {
-          "prefix": "**",
-          "sourceLabel": "C",
           "body": ". An amorphous hydrogel filling the cavity.** Hydrogels have a high water content and absorb only low to moderate drainage, so they do not suit heavy drainage."
         }
       ],
       [
         {
           "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". A transparent film to keep the cavity moist.** Films do not absorb drainage and are not indicated for moderate to heavy exudate."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
           "sourceLabel": "D",
-          "body": ". A transparent film to keep the cavity moist.** Films do not absorb and are not indicated for moderate to heavy exudate."
+          "body": ". Alginate rope in the cavity, under a cover.** Alginate fills the cavity and pocket and absorbs heavy drainage, held by a secondary dressing."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Alginates, calcium–sodium salts of alginic acid from seaweed, absorb moderate to large exudate, fill cavities, pockets, and undermining, and need a secondary dressing; they should not be used on wounds with low exudate, where they dry out.**\n"
+        "text": "**Alginates absorb moderate to large drainage and fill cavities, pockets and undermining, and they need a secondary dressing.**\n"
       },
       {
         "options": [
@@ -182300,7 +182300,7 @@
         ]
       },
       {
-        "text": "\nTrap: An amorphous hydrogel filling the cavity tempts because it also fills spaces, but it absorbs little; heavy drainage in a cavity calls for alginate.\n\nReference · Hazzard 8e, pp. 693–694, Table 46-2."
+        "text": "\nTrap: An amorphous hydrogel is tempting because it also fills spaces, but it absorbs little, whereas heavy drainage in a cavity calls for alginate.\n\nReference · Hazzard 8e, ch. 46, pp. 693–694, Table 46-2."
       }
     ],
     "content_changed": true
@@ -182401,10 +182401,10 @@
     "id": "mcq-226cec57f8af00dfe499988d",
     "sourceIndex": 2440,
     "kind": "practice",
-    "q": "A 75-year-old resident with vascular dementia has a stage 3 trochanteric pressure injury. He weighs 60 kg (BMI 20) and lost 4.5 kg last month. Advanced dressings are in use. Which daily intake target supports healing?",
+    "q": "A 75-year-old resident with vascular dementia has a stage 3 trochanteric pressure injury. He weighs 60 kg (body mass index 20) and lost 4.5 kg last month. Advanced dressings are in use. Which daily intake target supports healing?",
     "o": [
       "About 48 g protein, 1200 kcal a day",
-      "78 to 90 g protein, 1800 to 2100 kcal",
+      "About 85 g protein, 2000 kcal a day",
       "About 120 g protein, 2400 kcal a day",
       "Vitamin C 1000 mg added to his diet"
     ],
@@ -182413,8 +182413,8 @@
       1
     ],
     "t": "Hazzard",
-    "explanation": "**Providing 30 to 35 kcal/kg and 1.3 to 1.5 g/kg of protein daily significantly improves pressure-injury healing; for 60 kg that is 1800 to 2100 kcal and 78 to 90 g of protein.** Vitamins such as C have no evidence without a deficiency.\n\n**A. About 48 g protein, 1200 kcal a day.** That is 0.8 g/kg and 20 kcal/kg, short of the healing targets.\n**B. 78 to 90 g protein, 1800 to 2100 kcal.** 1.3 to 1.5 g/kg and 30 to 35 kcal/kg give these figures for 60 kg.\n**C. About 120 g protein, 2400 kcal a day.** That is 2 g/kg and 40 kcal/kg, above the targets for an older adult who is not critically ill.\n**D. Vitamin C 1000 mg added to his diet.** Supplemental vitamin C has no evidence for healing without a specific deficiency.\n\nTrap: Vitamin C 1000 mg added to his diet tempts as a familiar wound supplement, but supplemental vitamins have no evidence without a deficiency, while energy and protein targets do.\n\nReference · Hazzard 8e, p. 692.",
-    "ref": "Hazzard 8e, p. 692",
+    "explanation": "**Providing 30 to 35 kcal/kg and 1.3 to 1.5 g/kg of protein daily improves healing, which for 60 kg is 1800 to 2100 kcal and 78 to 90 g of protein.**\n\n**A. About 48 g protein, 1200 kcal a day.** That is 0.8 g/kg and 20 kcal/kg, which falls short of the intake shown to improve healing.\n**B. About 85 g protein, 2000 kcal a day.** About 1.4 g/kg of protein and 33 kcal/kg lie within the healing targets for his 60 kg.\n**C. About 120 g protein, 2400 kcal a day.** That is 2 g/kg and 40 kcal/kg, which exceeds the targets shown to improve healing.\n**D. Vitamin C 1000 mg added to his diet.** Supplemental vitamin C has no evidence for healing without a specific deficiency, and it supplies no protein.\n\nTrap: Vitamin C is tempting as a familiar wound supplement, but it has no evidence without a deficiency, whereas energy and protein targets do.\n\nReference · Hazzard 8e, ch. 46, p. 692.",
+    "ref": "Hazzard 8e, ch. 46, p. 692",
     "images": [],
     "topic": 10,
     "law": false,
@@ -182422,46 +182422,46 @@
     "chapterTitle": "Pressure Injuries",
     "sourceType": "Hazzard practice",
     "sourceChecked": {
-      "release": "v697",
+      "release": "v730",
       "route": "fix78-harden",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 46",
-      "locator": "p. 692",
+      "locator": "ch. 46",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-13T12:00:00+02:00"
+      "changedAt": "2026-12-13T18:37:04+00:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". About 48 g protein, 1200 kcal a day.** That is 0.8 g/kg and 20 kcal/kg, short of the healing targets."
+          "body": ". About 48 g protein, 1200 kcal a day.** That is 0.8 g/kg and 20 kcal/kg, which falls short of the intake shown to improve healing."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". 78 to 90 g protein, 1800 to 2100 kcal.** 1.3 to 1.5 g/kg and 30 to 35 kcal/kg give these figures for 60 kg."
+          "body": ". About 85 g protein, 2000 kcal a day.** About 1.4 g/kg of protein and 33 kcal/kg lie within the healing targets for his 60 kg."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". About 120 g protein, 2400 kcal a day.** That is 2 g/kg and 40 kcal/kg, above the targets for an older adult who is not critically ill."
+          "body": ". About 120 g protein, 2400 kcal a day.** That is 2 g/kg and 40 kcal/kg, which exceeds the targets shown to improve healing."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Vitamin C 1000 mg added to his diet.** Supplemental vitamin C has no evidence for healing without a specific deficiency."
+          "body": ". Vitamin C 1000 mg added to his diet.** Supplemental vitamin C has no evidence for healing without a specific deficiency, and it supplies no protein."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Providing 30 to 35 kcal/kg and 1.3 to 1.5 g/kg of protein daily significantly improves pressure-injury healing; for 60 kg that is 1800 to 2100 kcal and 78 to 90 g of protein.** Vitamins such as C have no evidence without a deficiency.\n"
+        "text": "**Providing 30 to 35 kcal/kg and 1.3 to 1.5 g/kg of protein daily improves healing, which for 60 kg is 1800 to 2100 kcal and 78 to 90 g of protein.**\n"
       },
       {
         "options": [
@@ -182484,7 +182484,7 @@
         ]
       },
       {
-        "text": "\nTrap: Vitamin C 1000 mg added to his diet tempts as a familiar wound supplement, but supplemental vitamins have no evidence without a deficiency, while energy and protein targets do.\n\nReference · Hazzard 8e, p. 692."
+        "text": "\nTrap: Vitamin C is tempting as a familiar wound supplement, but it has no evidence without a deficiency, whereas energy and protein targets do.\n\nReference · Hazzard 8e, ch. 46, p. 692."
       }
     ],
     "content_changed": true
@@ -182496,17 +182496,17 @@
     "q": "An 82-year-old man with diabetes and calf claudication has a heel pressure injury covered by dry, stable eschar, without pus, fluctuance, or sepsis. The wound team wants to debride it to see its depth. What comes first?",
     "o": [
       "Sharp debridement, as staging needs the base seen",
-      "A vascular assessment of arterial supply to the foot",
       "Collagenase ointment, as a gentler form of debridement",
+      "A vascular assessment of arterial supply to the foot",
       "Negative pressure therapy over the eschar to start healing"
     ],
-    "c": 1,
+    "c": 2,
     "accepted": [
-      1
+      2
     ],
     "t": "Hazzard",
-    "explanation": "**Debridement is done only with adequate perfusion, so a vascular assessment precedes debridement of a lower-extremity pressure injury; stable eschar on an ischemic limb is not debrided, since without arterial supply the wound cannot heal.**\n\n**A. Sharp debridement, as staging needs the base seen.** Staging is not a reason to remove stable heel eschar before perfusion is known.\n**B. A vascular assessment of arterial supply to the foot.** Arterial supply decides whether a debrided heel can heal, so it is assessed first.\n**C. Collagenase ointment, as a gentler form of debridement.** Enzymatic debridement is still debridement and needs adequate perfusion first.\n**D. Negative pressure therapy over the eschar to start healing.** Negative pressure therapy is for wounds free of necrotic tissue, after debridement.\n\nTrap: Collagenase ointment as a gentler form of debridement tempts because it avoids a blade, but any debridement needs adequate perfusion, which is checked first.\n\nReference · Hazzard 8e, pp. 696–697.",
-    "ref": "Hazzard 8e, pp. 696–697",
+    "explanation": "**Debridement is done only with adequate perfusion, so a vascular assessment precedes debridement of a lower-limb pressure injury.** Stable eschar on an ischemic limb is not debrided.\n\n**A. Sharp debridement, as staging needs the base seen.** Staging is not a reason to remove stable heel eschar before the arterial supply is known.\n**B. Collagenase ointment, as a gentler form of debridement.** Enzymatic debridement is still debridement, so it also needs adequate perfusion to be confirmed first.\n**C. A vascular assessment of arterial supply to the foot.** Arterial supply decides whether a debrided heel can heal, so it is assessed before any debridement.\n**D. Negative pressure therapy over the eschar to start healing.** Negative pressure therapy is intended for wounds free of necrotic tissue, so it follows debridement.\n\nTrap: Collagenase ointment is tempting because it avoids a blade, but any debridement needs adequate perfusion, which is checked first.\n\nReference · Hazzard 8e, ch. 46, pp. 696–697.",
+    "ref": "Hazzard 8e, ch. 46, pp. 696–697",
     "images": [],
     "topic": 10,
     "law": false,
@@ -182514,46 +182514,46 @@
     "chapterTitle": "Pressure Injuries",
     "sourceType": "Hazzard practice",
     "sourceChecked": {
-      "release": "v697",
+      "release": "v730",
       "route": "fix78-harden",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 46",
-      "locator": "pp. 696–697",
+      "locator": "ch. 46",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-13T12:00:00+02:00"
+      "changedAt": "2026-12-13T18:37:04+00:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Sharp debridement, as staging needs the base seen.** Staging is not a reason to remove stable heel eschar before perfusion is known."
+          "body": ". Sharp debridement, as staging needs the base seen.** Staging is not a reason to remove stable heel eschar before the arterial supply is known."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". A vascular assessment of arterial supply to the foot.** Arterial supply decides whether a debrided heel can heal, so it is assessed first."
+          "body": ". Collagenase ointment, as a gentler form of debridement.** Enzymatic debridement is still debridement, so it also needs adequate perfusion to be confirmed first."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Collagenase ointment, as a gentler form of debridement.** Enzymatic debridement is still debridement and needs adequate perfusion first."
+          "body": ". A vascular assessment of arterial supply to the foot.** Arterial supply decides whether a debrided heel can heal, so it is assessed before any debridement."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Negative pressure therapy over the eschar to start healing.** Negative pressure therapy is for wounds free of necrotic tissue, after debridement."
+          "body": ". Negative pressure therapy over the eschar to start healing.** Negative pressure therapy is intended for wounds free of necrotic tissue, so it follows debridement."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Debridement is done only with adequate perfusion, so a vascular assessment precedes debridement of a lower-extremity pressure injury; stable eschar on an ischemic limb is not debrided, since without arterial supply the wound cannot heal.**\n"
+        "text": "**Debridement is done only with adequate perfusion, so a vascular assessment precedes debridement of a lower-limb pressure injury.** Stable eschar on an ischemic limb is not debrided.\n"
       },
       {
         "options": [
@@ -182576,7 +182576,7 @@
         ]
       },
       {
-        "text": "\nTrap: Collagenase ointment as a gentler form of debridement tempts because it avoids a blade, but any debridement needs adequate perfusion, which is checked first.\n\nReference · Hazzard 8e, pp. 696–697."
+        "text": "\nTrap: Collagenase ointment is tempting because it avoids a blade, but any debridement needs adequate perfusion, which is checked first.\n\nReference · Hazzard 8e, ch. 46, pp. 696–697."
       }
     ],
     "content_changed": true
@@ -248669,17 +248669,17 @@
     "q": "A 74-year-old intubated man in intensive care has a pressure injury on his lower lip mucosa where the endotracheal tube rests, with a shallow ulcer. How should it be recorded?",
     "o": [
       "Stage 2, as the ulcer is shallow and moist",
-      "A mucous membrane lesion, which is not staged",
       "Stage 3, as the mucosa has lost full thickness",
-      "Unstageable, until the tube can be removed"
+      "Unstageable, until the tube can be removed",
+      "A mucous membrane lesion, which is not staged"
     ],
-    "c": 1,
+    "c": 3,
     "accepted": [
-      1
+      3
     ],
     "t": "Hazzard",
-    "explanation": "**Medical devices such as endotracheal and nasogastric tubes cause many pressure injuries; those on mucous membranes cannot be staged with the pressure-injury system, because mucosal anatomy differs from skin.** Location alone should not decide the cause.\n\n**A. Stage 2, as the ulcer is shallow and moist.** The staging system is built on skin layers, which mucosa lacks.\n**B. A mucous membrane lesion, which is not staged.** Mucous membrane pressure injuries are recorded as such and not staged.\n**C. Stage 3, as the mucosa has lost full thickness.** Full-thickness stages describe skin and fat, not mucosa.\n**D. Unstageable, until the tube can be removed.** Unstageable applies to skin wounds hidden by slough or eschar.\n\nTrap: Stage 2, as the ulcer is shallow and moist, tempts because it looks like a partial-thickness wound, but mucosal injuries are not staged.\n\nReference · Hazzard 8e, pp. 679, 687.",
-    "ref": "Hazzard 8e, pp. 679, 687",
+    "explanation": "**Pressure injuries on mucous membranes, often from tubes, cannot be staged with the pressure-injury system, because mucosal anatomy differs from skin.**\n\n**A. Stage 2, as the ulcer is shallow and moist.** The staging system is built on skin layers, which mucosa lacks, so a shallow mucosal ulcer is not stage 2.\n**B. Stage 3, as the mucosa has lost full thickness.** Full-thickness stages describe loss of skin to fat, which does not apply to mucosa.\n**C. Unstageable, until the tube can be removed.** Unstageable applies to skin wounds whose base is hidden by slough or eschar, rather than to mucosa.\n**D. A mucous membrane lesion, which is not staged.** Mucous membrane pressure injuries are recorded as such and are not staged, because the anatomy differs.\n\nTrap: Stage 2 is tempting because the ulcer looks like a shallow partial-thickness wound, but mucosal injuries are not staged.\n\nReference · Hazzard 8e, ch. 46, p. 687.",
+    "ref": "Hazzard 8e, ch. 46, p. 687",
     "images": [],
     "topic": 10,
     "law": false,
@@ -248689,46 +248689,46 @@
     "source": "drill",
     "drillNumber": 2,
     "sourceChecked": {
-      "release": "v697",
+      "release": "v730",
       "route": "fix78-harden",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 46",
-      "locator": "pp. 679, 687",
+      "locator": "ch. 46",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-13T12:00:00+02:00"
+      "changedAt": "2026-12-13T18:37:04+00:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Stage 2, as the ulcer is shallow and moist.** The staging system is built on skin layers, which mucosa lacks."
+          "body": ". Stage 2, as the ulcer is shallow and moist.** The staging system is built on skin layers, which mucosa lacks, so a shallow mucosal ulcer is not stage 2."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". A mucous membrane lesion, which is not staged.** Mucous membrane pressure injuries are recorded as such and not staged."
+          "body": ". Stage 3, as the mucosa has lost full thickness.** Full-thickness stages describe loss of skin to fat, which does not apply to mucosa."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Stage 3, as the mucosa has lost full thickness.** Full-thickness stages describe skin and fat, not mucosa."
+          "body": ". Unstageable, until the tube can be removed.** Unstageable applies to skin wounds whose base is hidden by slough or eschar, rather than to mucosa."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Unstageable, until the tube can be removed.** Unstageable applies to skin wounds hidden by slough or eschar."
+          "body": ". A mucous membrane lesion, which is not staged.** Mucous membrane pressure injuries are recorded as such and are not staged, because the anatomy differs."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Medical devices such as endotracheal and nasogastric tubes cause many pressure injuries; those on mucous membranes cannot be staged with the pressure-injury system, because mucosal anatomy differs from skin.** Location alone should not decide the cause.\n"
+        "text": "**Pressure injuries on mucous membranes, often from tubes, cannot be staged with the pressure-injury system, because mucosal anatomy differs from skin.**\n"
       },
       {
         "options": [
@@ -248751,7 +248751,7 @@
         ]
       },
       {
-        "text": "\nTrap: Stage 2, as the ulcer is shallow and moist, tempts because it looks like a partial-thickness wound, but mucosal injuries are not staged.\n\nReference · Hazzard 8e, pp. 679, 687."
+        "text": "\nTrap: Stage 2 is tempting because the ulcer looks like a shallow partial-thickness wound, but mucosal injuries are not staged.\n\nReference · Hazzard 8e, ch. 46, p. 687."
       }
     ],
     "content_changed": true
@@ -248850,7 +248850,7 @@
     "q": "A 70-year-old man with paraplegia had a stage 4 sacral pressure injury that closed with scar a year ago. He now wants to sit in his wheelchair all day. What explains his higher risk at the old site?",
     "o": [
       "Scar regains full strength after a year of closure",
-      "Scar reaches only about 40% of native tensile strength",
+      "Scar reaches about 40% of native tensile strength",
       "Scar has about 80% of the strength of normal skin",
       "Healed scar resists pressure better than normal skin"
     ],
@@ -248859,8 +248859,8 @@
       1
     ],
     "t": "Hazzard",
-    "explanation": "**Previous full-thickness injury that has closed with scar is at higher risk from pressure and shear, because scar never regains the strength of native tissue and has about 40% of its tensile strength.** A prior pressure injury, especially with spinal cord injury, puts a patient on the high-risk list.\n\n**A. Scar regains full strength after a year of closure.** Scar never acquires the strength of native tissue.\n**B. Scar reaches only about 40% of native tensile strength.** At about 40% of native tensile strength, the scar tolerates pressure and shear poorly.\n**C. Scar has about 80% of the strength of normal skin.** The figure is about 40%, not 80%.\n**D. Healed scar resists pressure better than normal skin.** Scar is weaker than native tissue, not stronger.\n\nTrap: Scar having about 80% of the strength of normal skin tempts as a plausible near-normal figure, but scar reaches only about 40%, so the old site breaks down easily.\n\nReference · Hazzard 8e, pp. 681–682.",
-    "ref": "Hazzard 8e, pp. 681–682",
+    "explanation": "**Scar from a previous full-thickness injury never regains the strength of native tissue, reaching about 40% of its tensile strength, so the old site breaks down more easily.**\n\n**A. Scar regains full strength after a year of closure.** Scar never acquires the strength of native tissue, however long ago the wound closed.\n**B. Scar reaches about 40% of native tensile strength.** At about 40% of native tensile strength, the scar tolerates pressure and shear poorly.\n**C. Scar has about 80% of the strength of normal skin.** The figure is about 40%, so 80% overstates how strong the scar is.\n**D. Healed scar resists pressure better than normal skin.** Scar is weaker than native tissue, which is why a prior pressure injury raises risk.\n\nTrap: Scar at about 80% of normal strength is tempting as a plausible near-normal figure, but scar reaches about 40%, so the old site breaks down.\n\nReference · Hazzard 8e, ch. 46, p. 682.",
+    "ref": "Hazzard 8e, ch. 46, p. 682",
     "images": [],
     "topic": 10,
     "law": false,
@@ -248874,34 +248874,34 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Scar regains full strength after a year of closure.** Scar never acquires the strength of native tissue."
+          "body": ". Scar regains full strength after a year of closure.** Scar never acquires the strength of native tissue, however long ago the wound closed."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Scar reaches only about 40% of native tensile strength.** At about 40% of native tensile strength, the scar tolerates pressure and shear poorly."
+          "body": ". Scar reaches about 40% of native tensile strength.** At about 40% of native tensile strength, the scar tolerates pressure and shear poorly."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Scar has about 80% of the strength of normal skin.** The figure is about 40%, not 80%."
+          "body": ". Scar has about 80% of the strength of normal skin.** The figure is about 40%, so 80% overstates how strong the scar is."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Healed scar resists pressure better than normal skin.** Scar is weaker than native tissue, not stronger."
+          "body": ". Healed scar resists pressure better than normal skin.** Scar is weaker than native tissue, which is why a prior pressure injury raises risk."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Previous full-thickness injury that has closed with scar is at higher risk from pressure and shear, because scar never regains the strength of native tissue and has about 40% of its tensile strength.** A prior pressure injury, especially with spinal cord injury, puts a patient on the high-risk list.\n"
+        "text": "**Scar from a previous full-thickness injury never regains the strength of native tissue, reaching about 40% of its tensile strength, so the old site breaks down more easily.**\n"
       },
       {
         "options": [
@@ -248924,16 +248924,16 @@
         ]
       },
       {
-        "text": "\nTrap: Scar having about 80% of the strength of normal skin tempts as a plausible near-normal figure, but scar reaches only about 40%, so the old site breaks down easily.\n\nReference · Hazzard 8e, pp. 681–682."
+        "text": "\nTrap: Scar at about 80% of normal strength is tempting as a plausible near-normal figure, but scar reaches about 40%, so the old site breaks down.\n\nReference · Hazzard 8e, ch. 46, p. 682."
       }
     ],
     "sourceChecked": {
-      "release": "v697",
+      "release": "v730",
       "route": "fix78-harden",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 46",
-      "locator": "pp. 681–682",
+      "locator": "ch. 46, p. 682",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-13T12:00:00+02:00"
+      "changedAt": "2026-12-13T18:37:04+00:00"
     },
     "content_changed": true
   },
@@ -248943,18 +248943,18 @@
     "kind": "practice",
     "q": "A nursing home resident has a patch of blanchable redness over the sacrum after a long afternoon in bed. A thermal camera shows the patch is 1.5 degrees colder than the skin around it. What should staff do?",
     "o": [
-      "Recheck next week, as blanchable redness is reversible",
       "Offload it now, as cool redness foretold ulceration",
+      "Recheck next week, as blanchable redness is reversible",
       "Massage the area to restore its circulation",
       "Record a stage 1 injury and cover it with film"
     ],
-    "c": 1,
+    "c": 0,
     "accepted": [
-      1
+      0
     ],
     "t": "Hazzard",
-    "explanation": "**In a nursing home thermography study, areas of blanchable erythema with cooler skin temperatures were more likely to develop necrotic ulcers within 7 days; blanchable erythema is not staged, but it marks tissue reacting to pressure.** Reddened areas are not massaged.\n\n**A. Recheck next week, as blanchable redness is reversible.** Blanchable redness is often reversible, but cool redness predicted necrosis within a week.\n**B. Offload it now, as cool redness foretold ulceration.** Cool blanchable redness is the warning sign, so pressure is taken off now.\n**C. Massage the area to restore its circulation.** Massage can further impair perfusion and is avoided.\n**D. Record a stage 1 injury and cover it with film.** Stage 1 is nonblanchable; blanchable redness is not given a stage.\n\nTrap: Rechecking next week because blanchable redness is reversible tempts because it blanches, but cool blanchable redness predicted necrotic ulcers within 7 days.\n\nReference · Hazzard 8e, pp. 685–686.",
-    "ref": "Hazzard 8e, pp. 685–686",
+    "explanation": "**In a nursing home thermography study, blanchable redness with cooler skin was more likely to become a necrotic ulcer within 7 days.** Reddened areas are not massaged.\n\n**A. Offload it now, as cool redness foretold ulceration.** Cool blanchable redness is the warning sign of coming necrosis, so pressure is taken off now.\n**B. Recheck next week, as blanchable redness is reversible.** Blanchable redness is often reversible, but cool redness predicted necrotic ulcers within 7 days.\n**C. Massage the area to restore its circulation.** Massage can further impair perfusion to the tissues, so reddened areas are not massaged.\n**D. Record a stage 1 injury and cover it with film.** Stage 1 is nonblanchable redness, so blanchable redness is not given a stage.\n\nTrap: Rechecking next week is tempting because blanchable redness is reversible, but cool blanchable redness predicted necrotic ulcers within 7 days.\n\nReference · Hazzard 8e, ch. 46, pp. 685–686.",
+    "ref": "Hazzard 8e, ch. 46, pp. 685–686",
     "images": [],
     "topic": 10,
     "law": false,
@@ -248964,46 +248964,46 @@
     "source": "drill",
     "drillNumber": 5,
     "sourceChecked": {
-      "release": "v697",
+      "release": "v730",
       "route": "fix78-harden",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 46",
-      "locator": "pp. 685–686",
+      "locator": "ch. 46",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-13T12:00:00+02:00"
+      "changedAt": "2026-12-13T18:37:04+00:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Recheck next week, as blanchable redness is reversible.** Blanchable redness is often reversible, but cool redness predicted necrosis within a week."
+          "body": ". Offload it now, as cool redness foretold ulceration.** Cool blanchable redness is the warning sign of coming necrosis, so pressure is taken off now."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Offload it now, as cool redness foretold ulceration.** Cool blanchable redness is the warning sign, so pressure is taken off now."
+          "body": ". Recheck next week, as blanchable redness is reversible.** Blanchable redness is often reversible, but cool redness predicted necrotic ulcers within 7 days."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Massage the area to restore its circulation.** Massage can further impair perfusion and is avoided."
+          "body": ". Massage the area to restore its circulation.** Massage can further impair perfusion to the tissues, so reddened areas are not massaged."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Record a stage 1 injury and cover it with film.** Stage 1 is nonblanchable; blanchable redness is not given a stage."
+          "body": ". Record a stage 1 injury and cover it with film.** Stage 1 is nonblanchable redness, so blanchable redness is not given a stage."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**In a nursing home thermography study, areas of blanchable erythema with cooler skin temperatures were more likely to develop necrotic ulcers within 7 days; blanchable erythema is not staged, but it marks tissue reacting to pressure.** Reddened areas are not massaged.\n"
+        "text": "**In a nursing home thermography study, blanchable redness with cooler skin was more likely to become a necrotic ulcer within 7 days.** Reddened areas are not massaged.\n"
       },
       {
         "options": [
@@ -249026,7 +249026,7 @@
         ]
       },
       {
-        "text": "\nTrap: Rechecking next week because blanchable redness is reversible tempts because it blanches, but cool blanchable redness predicted necrotic ulcers within 7 days.\n\nReference · Hazzard 8e, pp. 685–686."
+        "text": "\nTrap: Rechecking next week is tempting because blanchable redness is reversible, but cool blanchable redness predicted necrotic ulcers within 7 days.\n\nReference · Hazzard 8e, ch. 46, pp. 685–686."
       }
     ],
     "content_changed": true
@@ -249038,7 +249038,7 @@
     "q": "A 78-year-old woman was freed after lying 10 hours on a bathroom floor. Her sacral skin looked normal at admission, but over the next days, while kept off the area, it became red, swollen, and then purple. Her daughter asks how it can worsen once the pressure is gone. What explains it?",
     "o": [
       "Pressure damage stops once the load is removed",
-      "Reperfusion releases free radicals that add injury",
+      "Reperfusion releases radicals that add injury",
       "Friction from the bedsheets caused the new damage",
       "The redness reflects a new infection in the skin"
     ],
@@ -249047,8 +249047,8 @@
       1
     ],
     "t": "Hazzard",
-    "explanation": "**When prolonged pressure is relieved, the damage does not end: reperfused tissue releases oxygen free radicals that cause new endothelial damage, and inflammation and edema can precede visible breakdown by 2 to 7 days.**\n\n**A. Pressure damage stops once the load is removed.** Damage continues after pressure relief, through reperfusion injury.\n**B. Reperfusion releases free radicals that add injury.** Superoxide, hydroxyl radicals, and hydrogen peroxide released on reperfusion injure the endothelium.\n**C. Friction from the bedsheets caused the new damage.** Friction damages only the upper skin layers and is not a true cause of pressure injury.\n**D. The redness reflects a new infection in the skin.** An evolving purple area after a long lie fits pressure and reperfusion injury, not infection.\n\nTrap: Friction from the bedsheets tempts as a cause of new skin damage in bed, but friction is superficial; the deep damage evolves from the long lie through reperfusion injury.\n\nReference · Hazzard 8e, pp. 680–681.",
-    "ref": "Hazzard 8e, pp. 680–681",
+    "explanation": "**When prolonged pressure is relieved, reperfused tissue releases oxygen free radicals that cause new endothelial damage.** Inflammation and edema can precede visible breakdown by 2 to 7 days.\n\n**A. Pressure damage stops once the load is removed.** Damage continues after the pressure is relieved, through reperfusion injury of the tissue.\n**B. Reperfusion releases radicals that add injury.** Superoxide, hydroxyl radicals and hydrogen peroxide released on reperfusion injure the endothelium.\n**C. Friction from the bedsheets caused the new damage.** Friction damages only the upper skin layers and is not considered a true cause of pressure injury.\n**D. The redness reflects a new infection in the skin.** An evolving purple area after a long lie fits pressure and reperfusion injury rather than infection.\n\nTrap: Friction from the bedsheets is tempting as a cause of new damage in bed, but friction is superficial, whereas the deep damage evolves through reperfusion.\n\nReference · Hazzard 8e, ch. 46, p. 681.",
+    "ref": "Hazzard 8e, ch. 46, p. 681",
     "images": [],
     "topic": 10,
     "law": false,
@@ -249058,46 +249058,46 @@
     "source": "drill",
     "drillNumber": 6,
     "sourceChecked": {
-      "release": "v697",
+      "release": "v730",
       "route": "fix78-harden",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 46",
-      "locator": "pp. 680–681",
+      "locator": "ch. 46, p. 681",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-13T12:00:00+02:00"
+      "changedAt": "2026-12-13T18:37:04+00:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Pressure damage stops once the load is removed.** Damage continues after pressure relief, through reperfusion injury."
+          "body": ". Pressure damage stops once the load is removed.** Damage continues after the pressure is relieved, through reperfusion injury of the tissue."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Reperfusion releases free radicals that add injury.** Superoxide, hydroxyl radicals, and hydrogen peroxide released on reperfusion injure the endothelium."
+          "body": ". Reperfusion releases radicals that add injury.** Superoxide, hydroxyl radicals and hydrogen peroxide released on reperfusion injure the endothelium."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Friction from the bedsheets caused the new damage.** Friction damages only the upper skin layers and is not a true cause of pressure injury."
+          "body": ". Friction from the bedsheets caused the new damage.** Friction damages only the upper skin layers and is not considered a true cause of pressure injury."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". The redness reflects a new infection in the skin.** An evolving purple area after a long lie fits pressure and reperfusion injury, not infection."
+          "body": ". The redness reflects a new infection in the skin.** An evolving purple area after a long lie fits pressure and reperfusion injury rather than infection."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**When prolonged pressure is relieved, the damage does not end: reperfused tissue releases oxygen free radicals that cause new endothelial damage, and inflammation and edema can precede visible breakdown by 2 to 7 days.**\n"
+        "text": "**When prolonged pressure is relieved, reperfused tissue releases oxygen free radicals that cause new endothelial damage.** Inflammation and edema can precede visible breakdown by 2 to 7 days.\n"
       },
       {
         "options": [
@@ -249120,7 +249120,7 @@
         ]
       },
       {
-        "text": "\nTrap: Friction from the bedsheets tempts as a cause of new skin damage in bed, but friction is superficial; the deep damage evolves from the long lie through reperfusion injury.\n\nReference · Hazzard 8e, pp. 680–681."
+        "text": "\nTrap: Friction from the bedsheets is tempting as a cause of new damage in bed, but friction is superficial, whereas the deep damage evolves through reperfusion.\n\nReference · Hazzard 8e, ch. 46, p. 681."
       }
     ],
     "content_changed": true
@@ -249216,7 +249216,7 @@
     "id": "mcq-27f42bd3893f5bfa6ac52a5e",
     "sourceIndex": 4693,
     "kind": "practice",
-    "q": "An intensive care unit wants one added measure to prevent sacral and heel pressure injuries in ventilated older patients, already on scheduled turning and suitable mattresses. Which has trial evidence of benefit?",
+    "q": "On an intensive care ward, ventilated older patients already receive scheduled turning and suitable mattresses, yet sacral and heel pressure injuries still develop. The team wants one added measure. Which has trial evidence of benefit?",
     "o": [
       "Heel and elbow protector boots in bed and chair",
       "Silicone foam dressings over sacrum and heels",
@@ -249228,8 +249228,8 @@
       1
     ],
     "t": "Hazzard",
-    "explanation": "**Prophylactic silicone foam dressings over bony prominences cut heel pressure injuries from 12% to 3% and sacral ones from 5% to 1% in critical care patients, with a number needed to treat of 10.**\n\n**A. Heel and elbow protector boots in bed and chair.** Heel, ankle, and elbow protectors help against friction but do nothing to relieve pressure.\n**B. Silicone foam dressings over sacrum and heels.** They cut heel and sacral injuries in critical care, with a number needed to treat of 10.\n**C. Massage of reddened bony areas at each turn.** Massage of reddened areas can further impair perfusion.\n**D. Vitamin C and zinc supplements each day.** Vitamin and mineral supplements are given for poor intake or suspected deficiency, not to every patient as prevention.\n\nTrap: Heel and elbow protector boots tempt because they cover the heels, but protectors only reduce friction and do nothing to relieve pressure.\n\nReference · Hazzard 8e, pp. 685–686.",
-    "ref": "Hazzard 8e, pp. 685–686",
+    "explanation": "**Prophylactic silicone foam dressings cut heel pressure injuries from 12% to 3% and sacral ones from 5% to 1% in critical care, with a number needed to treat of 10.**\n\n**A. Heel and elbow protector boots in bed and chair.** Heel, ankle and elbow protectors help against friction but do nothing to reduce or relieve pressure.\n**B. Silicone foam dressings over sacrum and heels.** Silicone foam dressings cut heel and sacral injuries in critical care, with a number needed to treat of 10.\n**C. Massage of reddened bony areas at each turn.** Massage of reddened areas can further impair perfusion, so it is avoided rather than added.\n**D. Vitamin C and zinc supplements each day.** Vitamins and minerals are given for poor intake or suspected deficiency rather than to every patient as prevention.\n\nTrap: Protector boots are tempting because they cover the heels, but protectors only reduce friction, whereas silicone foam dressings cut injuries.\n\nReference · Hazzard 8e, ch. 46, p. 685.",
+    "ref": "Hazzard 8e, ch. 46, p. 685",
     "images": [],
     "topic": 10,
     "law": false,
@@ -249239,46 +249239,46 @@
     "source": "drill",
     "drillNumber": 9,
     "sourceChecked": {
-      "release": "v697",
+      "release": "v730",
       "route": "fix78-harden",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 46",
-      "locator": "pp. 685–686",
+      "locator": "ch. 46, p. 685",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-13T12:00:00+02:00"
+      "changedAt": "2026-12-13T18:37:04+00:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Heel and elbow protector boots in bed and chair.** Heel, ankle, and elbow protectors help against friction but do nothing to relieve pressure."
+          "body": ". Heel and elbow protector boots in bed and chair.** Heel, ankle and elbow protectors help against friction but do nothing to reduce or relieve pressure."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Silicone foam dressings over sacrum and heels.** They cut heel and sacral injuries in critical care, with a number needed to treat of 10."
+          "body": ". Silicone foam dressings over sacrum and heels.** Silicone foam dressings cut heel and sacral injuries in critical care, with a number needed to treat of 10."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Massage of reddened bony areas at each turn.** Massage of reddened areas can further impair perfusion."
+          "body": ". Massage of reddened bony areas at each turn.** Massage of reddened areas can further impair perfusion, so it is avoided rather than added."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Vitamin C and zinc supplements each day.** Vitamin and mineral supplements are given for poor intake or suspected deficiency, not to every patient as prevention."
+          "body": ". Vitamin C and zinc supplements each day.** Vitamins and minerals are given for poor intake or suspected deficiency rather than to every patient as prevention."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Prophylactic silicone foam dressings over bony prominences cut heel pressure injuries from 12% to 3% and sacral ones from 5% to 1% in critical care patients, with a number needed to treat of 10.**\n"
+        "text": "**Prophylactic silicone foam dressings cut heel pressure injuries from 12% to 3% and sacral ones from 5% to 1% in critical care, with a number needed to treat of 10.**\n"
       },
       {
         "options": [
@@ -249301,7 +249301,7 @@
         ]
       },
       {
-        "text": "\nTrap: Heel and elbow protector boots tempt because they cover the heels, but protectors only reduce friction and do nothing to relieve pressure.\n\nReference · Hazzard 8e, pp. 685–686."
+        "text": "\nTrap: Protector boots are tempting because they cover the heels, but protectors only reduce friction, whereas silicone foam dressings cut injuries.\n\nReference · Hazzard 8e, ch. 46, p. 685."
       }
     ],
     "content_changed": true
@@ -249397,7 +249397,7 @@
     "id": "mcq-bd175f8f5331733c4720b315",
     "sourceIndex": 4695,
     "kind": "practice",
-    "q": "A stage 3 pressure injury has been treated for 3 weeks with collagenase ointment, yet the slough is unchanged. At each change the nurse cleanses with Betadine solution and applies collagenase under a gauze cover. What most likely explains the failure?",
+    "q": "In a nursing home, an 86-year-old woman's stage 3 pressure injury has been treated for 3 weeks with collagenase ointment, yet the slough is unchanged. At each change the nurse cleanses with Betadine solution and applies collagenase under a gauze cover. What most likely explains the failure?",
     "o": [
       "Collagenase needs sharp debridement first to act",
       "Its iodine content inhibits the enzyme",
@@ -249409,8 +249409,8 @@
       1
     ],
     "t": "Hazzard",
-    "explanation": "**Iodine inhibits the activity of collagenase, and nanocrystalline silver can be inhibited when combined with it; package inserts list which dressing materials are safe with collagenase.** Enzymatic debridement is commonly used after sharp debridement.\n\n**A. Collagenase needs sharp debridement first to act.** Enzymatic debridement often follows sharp debridement, but it acts on necrotic tissue directly.\n**B. Its iodine content inhibits the enzyme.** Betadine is povidone-iodine, and iodine inhibits collagenase, which explains the unchanged slough.\n**C. Gauze over collagenase inactivates the enzyme.** Gauze is not named as an inhibitor; iodine and silver are.\n**D. Slough needs 6 weeks of enzyme before it lifts.** Enzymatic ointments act faster than autolysis, and an unchanged wound at 2 weeks calls for review.\n\nTrap: Collagenase needing sharp debridement first tempts because the two are often combined, but the iodine in the cleanser is what inhibits the enzyme.\n\nReference · Hazzard 8e, pp. 689, 692–693, 696.",
-    "ref": "Hazzard 8e, pp. 689, 692–693, 696",
+    "explanation": "**Iodine inhibits the activity of collagenase, and silver can also be inhibited in combination with it.** Package inserts list which dressing materials are safe with collagenase.\n\n**A. Collagenase needs sharp debridement first to act.** Enzymatic debridement often follows sharp debridement, but collagenase acts on necrotic tissue directly.\n**B. Its iodine content inhibits the enzyme.** Betadine is povidone-iodine, and iodine inhibits collagenase, which explains the unchanged slough.\n**C. Gauze over collagenase inactivates the enzyme.** Gauze is not named as an inhibitor of collagenase, whereas iodine and silver are.\n**D. Slough needs 6 weeks of enzyme before it lifts.** Enzymatic ointments act faster than autolysis, and an unchanged wound at 2 weeks already calls for review.\n\nTrap: Collagenase needing sharp debridement first is tempting because the two are often combined, but the iodine in the cleanser is what inhibits it.\n\nReference · Hazzard 8e, ch. 46, pp. 689, 692, 696.",
+    "ref": "Hazzard 8e, ch. 46, pp. 689, 692, 696",
     "images": [],
     "topic": 10,
     "law": false,
@@ -249420,19 +249420,19 @@
     "source": "drill",
     "drillNumber": 14,
     "sourceChecked": {
-      "release": "v697",
+      "release": "v730",
       "route": "fix78-harden",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 46",
-      "locator": "pp. 689, 692–693, 696",
+      "locator": "ch. 46",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-13T12:00:00+02:00"
+      "changedAt": "2026-12-13T18:37:04+00:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Collagenase needs sharp debridement first to act.** Enzymatic debridement often follows sharp debridement, but it acts on necrotic tissue directly."
+          "body": ". Collagenase needs sharp debridement first to act.** Enzymatic debridement often follows sharp debridement, but collagenase acts on necrotic tissue directly."
         }
       ],
       [
@@ -249446,20 +249446,20 @@
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Gauze over collagenase inactivates the enzyme.** Gauze is not named as an inhibitor; iodine and silver are."
+          "body": ". Gauze over collagenase inactivates the enzyme.** Gauze is not named as an inhibitor of collagenase, whereas iodine and silver are."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Slough needs 6 weeks of enzyme before it lifts.** Enzymatic ointments act faster than autolysis, and an unchanged wound at 2 weeks calls for review."
+          "body": ". Slough needs 6 weeks of enzyme before it lifts.** Enzymatic ointments act faster than autolysis, and an unchanged wound at 2 weeks already calls for review."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Iodine inhibits the activity of collagenase, and nanocrystalline silver can be inhibited when combined with it; package inserts list which dressing materials are safe with collagenase.** Enzymatic debridement is commonly used after sharp debridement.\n"
+        "text": "**Iodine inhibits the activity of collagenase, and silver can also be inhibited in combination with it.** Package inserts list which dressing materials are safe with collagenase.\n"
       },
       {
         "options": [
@@ -249482,7 +249482,7 @@
         ]
       },
       {
-        "text": "\nTrap: Collagenase needing sharp debridement first tempts because the two are often combined, but the iodine in the cleanser is what inhibits the enzyme.\n\nReference · Hazzard 8e, pp. 689, 692–693, 696."
+        "text": "\nTrap: Collagenase needing sharp debridement first is tempting because the two are often combined, but the iodine in the cleanser is what inhibits it.\n\nReference · Hazzard 8e, ch. 46, pp. 689, 692, 696."
       }
     ],
     "content_changed": true
