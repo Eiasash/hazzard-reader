@@ -2,6 +2,13 @@
   "schema": 1,
   "releases": [
     {
+      "version": "v681",
+      "date": "2026-12-13",
+      "changes": [
+        "Hardened 45 clinical-vignette practice questions in Chapter 58 (Delirium) with balanced choices and landmark acute-cognition evidence."
+      ]
+    },
+    {
       "version": "v680",
       "date": "2026-12-13",
       "changes": [
