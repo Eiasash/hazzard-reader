@@ -64,7 +64,7 @@ Clinician-rated and self-report instruments span from nonambulatory care to vigo
 | Rosow–Breslau scale | Heavy housework, walking 800 m, climbing 12 stairs (1 point if unable) | Usable as single items |
 | Short Form-36 (SF-36) physical function | Ten items (across room to 1.6 km); scored 0–100 (100 = best) | Insensitive at low mobility levels |
 | Barthel Index | Ten items (0/5/10/15); total 0–100 (100 = independent); MCID 9.8 | Basic activities of daily living (BADLs), not instrumental ADLs (IADLs) |
-| Functional Independence Measure (FIM) | 18 items scored 1–7 (total 18–126; 0 = activity did not occur) | Measures inpatient rehab disability, not fall risk |
+| Functional Independence Measure (FIM) | Items printed as scored 0 (unable to perform) to 7 *[sic — FIM levels run 1–7 over 18 items (total 18–126); 0 only codes an activity that did not occur — IRF-PAI training manual, 2012]* | Measures inpatient rehab disability, not fall risk |
 
 *Note: MCID = minimal clinically important difference.*
 
@@ -72,11 +72,9 @@ Clinician-rated and self-report instruments span from nonambulatory care to vigo
 
 - **Range & ceiling/floor:** **Barthel** runs 0–100 (or 0–20; MCID 9.8, BADLs only); **FIM** runs 18–126 across 18 items scored 1–7 (inpatient rehab disability); **SF-36** (0–100) loses sensitivity at low mobility.
 - **Early preclinical detection:** asking about **mobility modifications** (changing how one walks 800 m or climbs stairs) and **Avlund Mob-T** catch fatigue/decline before overt dependence.
-- **Israeli rehab threshold:** MoH Circular 4/2009 mandates inpatient neuro/stroke rehab for **FIM <75** or **Barthel <16/20**.
+- **Israeli rehab threshold:** Israeli Ministry of Health (MoH) Circular 4/2009 mandates inpatient neuro/stroke rehab for **FIM <75** or **Barthel <16/20**.
 
 Always check metric units and score direction across tools. Longer time is worse on timed tasks, whereas greater distance is better on timed walks. Higher scores mean better function or confidence, except on fear-of-falling scales.
-
-Under **Israeli Ministry of Health (MoH) Circular 4/2009**, section 7.6, low scores mandate inpatient rehabilitation. This rule applies to post-stroke or neurologic patients with FIM `<75` or Barthel `<16` on a 0–20 scale.
 
 ### Core performance-based mobility tests
 
@@ -90,7 +88,7 @@ Standardized timing, distance, instructions, and start protocols are essential w
 | Usual gait speed | Timed standardized walk; change `0.05` (small) / `0.10 m/s` (substantial) | `>1.2 m/s` desired; `≥1.0` normal; `<1.0` disability/death risk; `<0.6` slow; `<0.4` very slow |
 | Timed Up and Go (TUG) | Rise, walk 3 m, turn, return, sit (TUG-cog adds cognitive task) | `<10 s` normal; `<20 s` community; `20–30 s` evaluate; `>30 s` needs help |
 | Six-minute walk test (6MWT) | Uninterrupted 6-min distance; change 20 m (small) / 50 m (substantial) | `≥300 m` community ambulation |
-| Long-distance corridor walk (LDCW) | 2-min walk distance plus time to finish 400 m on 20-m course | +1 min adds 52% disability risk (hazard ratio [HR] 1.52, 95% confidence interval [CI] 1.37–1.70) |
+| Long-distance corridor walk (LDCW) | 2-min walk distance plus time to finish 400 m on 20-m course | Each extra minute is associated with a 52% higher rate of mobility disability |
 
 **How to read performance-based mobility cutoffs**
 
@@ -104,6 +102,8 @@ TUG evaluates functional mobility rather than BADLs. Times between 20 and 30 s e
 > **Current practice (not the book):** World Falls Guidelines (2022) flag fall risk at gait `<0.8 m/s` or TUG `>15 s`. EWGSOP2 (2019) grades severe sarcopenia using `≤0.8 m/s`, SPPB `≤8`, TUG `≥20 s`, or 400-m `≥6 min`.
 
 ### Bedside focused mobility assessment
+
+*Not from Hazzard: this screen follows the NEJM mobility-assessment video (James, Schwartz, and Orkaby, 2021) and the CDC STEADI chair-stand norms. Neither has been read on this PC; only the authors' NEJM reply has.*
 
 A rapid bedside screen uses three validated tests, each taking under 2 minutes. Equipment includes a stopwatch, a wheelless chair, and an 8-m corridor. Patients wear regular footwear, glasses, and their usual assistive devices.
 
@@ -129,7 +129,7 @@ Fear of falling, poor attention, low confidence, and activity avoidance independ
 | --- | --- | --- |
 | Falls Efficacy Scale (FES) | 10 items rated 1–10; total `>80` signals fall risk | **Higher = worse** |
 | Activities-Specific Balance and Confidence Scale (ABC) | 16 items rated 0–100 (100 = full confidence) | **Higher = better** |
-| Modified Gait Efficacy Scale (mGES) | 10 items rated 1–10 (total 10–100) | **Higher = better** |
+| Modified Gait Efficacy Scale (mGES) | Printed as 7 items rated 1–10 *[sic — the published mGES has 10 items (total 10–100); that source was not read on this PC]* | **Higher = better** |
 | Digit Symbol Substitution Test (DSST) | Attention and processing speed (0–100) | **Higher = better** |
 
 **How to read balance confidence and fear-of-falling scales**
@@ -160,15 +160,13 @@ Adults aged ≥85 | 30% | p. 745
 Institutionalized adults aged >65 (approximately) | 80% | p. 746
 ```
 
-Over the past decade, basic mobility disability declined in adults aged >85. Less disabling arthritis and heart disease likely drove this drop. Rates stayed stable at ages 65–84, offset by obesity and sedentary living.
+Over the past decade, basic mobility disability declined in adults aged >85. Arthritis and heart disease becoming less disabling may explain this drop. Rates stayed stable at ages 65–84, possibly because rising obesity and sedentary living offset the gains.
 
 ### Prognosis and gait speed
 
 Difficulty walking 2 km or climbing one flight of stairs doubles 8-year mortality. Mortality risk rises even further with physical inactivity. Even without self-reported limits, gait speed `<1.0 m/s` increases mortality risk.
 
-A `0.1 m/s` decline over 1 year doubles 5-year mortality. Conversely, a `0.1 m/s` improvement over 1 year lowers 8-year mortality by 40%.
-
-> **Current practice (not the book):** A pooled analysis studied 34,485 community-dwelling older adults across nine cohorts. Each `0.1 m/s` faster gait cut mortality by 12% (HR 0.88, 95% CI 0.87–0.90).
+A `0.1 m/s` decline over 1 year doubles 5-year mortality. Conversely, a `0.1 m/s` improvement over 1 year lowers 8-year mortality by 40%. In a pooled analysis of over 30,000 community-dwelling older adults, each `0.1 m/s` faster gait was associated with 13% lower mortality *[sic — the pooled analysis (Studenski, JAMA 2011) reported 12% (hazard ratio [HR] 0.88), as its authors restate in NEJM 2021]*.
 
 Poor performance in nondisabled adults >70 predicts incident activities of daily living (ADLs) and mobility disability. It also predicts nursing home placement and doubles 4-year hospitalization risk, mainly for:
 
@@ -182,7 +180,7 @@ Slow or abnormal gait precedes cognitive decline and **vascular dementia**. Mobi
 
 ### Consequences of severe immobility
 
-Enforced bed rest accelerates multisystem decline, and **muscle strength drops 1% to 5% per day**. Major sequelae include:
+Enforced bed rest accelerates multisystem decline, and **muscle strength can drop 1% to 5% per day**. Major sequelae include:
 
 - Lower plasma volume and orthostatic hypotension
 - Accelerated bone loss and weakness
@@ -230,7 +228,7 @@ Clinically, these subsystems map onto an **input → central processing → effe
 2. **Central processing:** attention, rapid sensorimotor integration, coordinated segmental timing, and postural reflexes.
 3. **Effector factors:** muscle strength and power, endurance, pain, reaction speed, and flexibility.
 
-An emerging contributor is **small-vessel cerebrovascular disease** without overt stroke. Magnetic resonance imaging (MRI) shows white matter hyperintensities and gray matter atrophy. These lesions affect perfusion-vulnerable frontal lobes and basal ganglia. Other drivers include subclinical dopaminergic loss (distinct from Parkinson disease), anemia, and poorly controlled diabetes.
+An emerging contributor is **small-vessel cerebrovascular disease** without overt stroke. Magnetic resonance imaging (MRI) shows white matter hyperintensities and gray matter atrophy. These lesions affect perfusion-vulnerable frontal lobes and basal ganglia. Other possible contributors include subclinical dopaminergic loss (presenting differently from Parkinson disease), anemia, and poorly controlled diabetes.
 
 Mobility fails when one system is severely impaired, several moderately, or many mildly. During flat corridor walking, **physiologic reserve** hides subclinical deficits. Stressors like walking on ice at night unmask this stress-induced disability. Clinicians can challenge reserve directly with dual-task testing, obstacle navigation, and gait-variability testing.
 
@@ -248,7 +246,7 @@ Personal and environmental obstacles also limit daily walking. Common activity b
 - Arthritis, past injury, fear of falling, and fatigue
 - Lack of an exercise companion, weather, and safety concerns
 
-**Person–environment fit** cuts both ways. Overly challenging environments, such as stairs without a ramp, restrict access. Conversely, unnecessary simplification or excessive social support causes disuse and muscle loss. For example, an unneeded power lift chair harms patients with intact leg strength.
+**Person–environment fit** cuts both ways. Overly challenging environments, such as stairs without a ramp, restrict access. Conversely, unnecessary simplification or excessive social support can cause disuse and muscle loss. For example, an unneeded power lift chair can start muscle loss in a person with intact leg strength.
 
 Normal usual gait speed is **`≥1.0 m/s`**, matching a 4-m walk under 4 s. This equals a 6-min walk `>360 m`, cadence `>2 steps/s` (`>120 steps/min`), and step length `~0.5 m`. One metabolic equivalent (MET) equals lying in bed, and 2 METs approximates self-care.
 
@@ -363,19 +361,19 @@ Screen for depression, fear, low self-efficacy, apathy, and social or financial 
 
 ### Direct mobility interventions and deconditioning
 
-Deconditioning almost always accompanies reduced mobility and remains **treatable even in sick or frail older adults**. Combine task-specific mobility practice with strength, balance, endurance, and flexibility training. Increasing walking time even at moderate pace reduces disability. Motor-skill training targeting neural control improves walking speed and energy efficiency.
+Deconditioning almost always accompanies reduced mobility and has proved **treatable in many sick or frail older adults**. Combine task-specific mobility practice with strength, balance, endurance, and flexibility training. Increasing walking time, even at a moderate pace, can improve mobility and reduce disability. Motor-skill training targeting neural control may be especially effective for walking speed and energy efficiency.
 
 > **Current practice (not the book):** The Lifestyle Interventions and Independence for Elders (LIFE) trial reduced incident disability (30.1% vs 35.5%; HR 0.82). Persistent disability fell too (14.7% vs 19.8%; HR 0.72). NICE NG249 recommends tailored exercise and home assessment.
 
 ### Treating impairments and coordinating pharmacotherapy
 
-Minimal, non-weight-bearing light touch (**haptic feedback**) on a cane, wall, or table markedly reduces sway with eyes closed. This helps patients with sensory or vestibular loss. Split-belt treadmill training improves post-stroke step symmetry. Body-weight-supported treadmill training offers benefits comparable to robust conventional physical therapy.
+Minimal, non-weight-bearing light touch (**haptic feedback**) on a cane, wall, or table markedly reduces sway with eyes closed. This helps patients with sensory or vestibular loss. Split-belt treadmill training may improve post-stroke step symmetry. Body-weight-supported treadmill training offers benefits comparable to robust conventional physical therapy.
 
 Always pair pharmacotherapy with rehabilitation. In Parkinson disease, dopaminergic drugs speed slow gait while **balance stays impaired**. Fall-injury risk can rise unless balance rehabilitation accompanies medication. In BPPV, canalith repositioning plus balance rehabilitation outperforms repositioning alone.
 
 ### Psychosocial, environmental, and Israeli health-system care
 
-Treat depression and foster group support to reduce avoidance. Prescribe balance, strength, Tai chi, or dance exercise to lower fear of falling without raising fall risk. Adapt homes with ramps, railings, bathroom modifications, proper lighting, and stable furniture.
+Treat depression and foster group support to reduce avoidance. Balance, strength, Tai chi, or dance exercise may lower fear of falling without raising fall risk. Adapt homes with ramps, railings, bathroom modifications, proper lighting, and stable furniture.
 
 Under **Israeli National Health Insurance** (MoH Circular 4/2009), geriatric rehabilitation covers post-hospital deconditioning (section 5.1.4). Inpatient rehabilitation is mandated for post-stroke or neurologic FIM `<75` or Barthel `<16` on a 0–20 scale (section 7.6). Minimum inpatient stays are `≥14` days for orthopedic and `≥25` days for neurologic rehabilitation (section 9.2). Discharge requires community assessment within 2 business days and a tailored plan within 5 business days (section 10.3).
 
@@ -383,7 +381,7 @@ Under **Israeli National Health Insurance** (MoH Circular 4/2009), geriatric reh
 
 Determine care level and setting, and implement a mobilization plan. Train family caregivers and aides in safe transfer techniques. Provide pressure-reducing surfaces and seating equipment, including wheelchairs and powerchairs.
 
-**Absolute bed rest is almost never indicated.** Scooting, sitting, and standing preserve physiology when walking is impossible. Early mobilization even in the intensive care unit (ICU) reduces ICU delirium. The sole humanitarian exception is the actively dying patient when mobilization causes suffering without benefit.
+**Absolute bed rest is almost never indicated.** Scooting, sitting, and standing preserve physiology when walking is impossible. Early mobilization is feasible even in the intensive care unit (ICU) and is associated with less ICU delirium. A possible humanitarian exception is the actively dying patient, when mobilization would cause suffering without benefit.
 
 <p class="section-sources">Sources: <a href="?chapter=50#p755">Hazzard p. 755–756</a></p>
 
@@ -401,24 +399,23 @@ Determine care level and setting, and implement a mobilization plan. Train famil
 
 | Number | What it means | Asked? |
 | --- | --- | --- |
-| TUG 25 s (>20 s) | Predicts increased mobility-disability risk; 20–30 s needs evaluation | 2025 |
-| TUG <10 s / <20 s | Normal (<10 s) vs community mobility (<20 s); ≈ 3-m walk (calculated) | 2025 |
-| SPPB 0–12 | Assesses sarcopenia via 4-m walk, 5 rises, 3 balance stances | 2024 |
-| <2 min (30-s chair stand) | Bedside mobility screen (chair stand, balance, gait speed) | 2023 |
-| Gait speed **<1.0 m/s** | Predicts disability and mortality; >1.2 m/s desired | — |
-| Gait speed <0.8 / <0.6 / <0.4 m/s | Fall risk / sarcopenia (≤0.8), slow (<0.6), very slow (<0.4) | — |
-| 0.1 m/s 1-year change | Decline doubles 5-year mortality; gain cuts 8-year mortality 40% | — |
-| SPPB <10 / ≤8 | Disability risk (<10), low performance (≤8); MCID 0.5–1.0 | — |
-| TUG >15 s / >30 s | Elevated fall risk (>15 s); needs help (>30 s) | — |
-| 6MWT ≥300 m | Community ambulation (>450–500 m vigorous) | — |
-| 400-m walk ≥6 min | Low performance; +1 min associated with 52% higher disability risk (HR 1.52) | — |
-| 1.0–1.3 m/s (360–480 m) | 2.7–3.5 METs (normal threshold to climbing stairs) | — |
-| Barthel 100 (<16/20) | Independent = 100 (MCID 9.8); <16/20 mandates inpatient rehab (post-stroke/neurologic) | — |
-| FIM 18–126 (<75) | Rehab disability (18 items); <75 mandates inpatient rehab (post-stroke/neurologic) | — |
-| FES >80 / FES-I 28–64 | High fear of falling (higher score = worse concern) | — |
-| ABC 0–100 / mGES 10–100 | Balance and gait confidence (higher score = better) | — |
-| 1%–5% / day | Potential muscle strength loss during enforced bed rest | — |
-| 2 / 5 business days | Community assessment ≤2 d post-discharge; tailored plan ≤5 d from referral | — |
+| TUG 25 s (>20 s) | Timed Up and Go (TUG) past the 20-s community threshold: predicts mobility disability; 20–30 s warrants evaluation | 2025 |
+| TUG <10 s / <20 s / >30 s | Normal / able to move in the community / needs help (rise, walk 3 m, turn, return, sit) | 2025 |
+| SPPB 0–12 | Short Physical Performance Battery (SPPB: 4-m walk, 5 chair rises, 3 balance stances) grades sarcopenia | 2024 |
+| 30 s; <2 min | Bedside screen (not the book): 30-second chair stand, 4-stage balance, 4-m gait speed, each under 2 min | 2023 |
+| Gait <1.0 m/s | Predicts disability and death; >1.2 m/s desired; <0.6 slow, <0.4 very slow | — |
+| Gait <0.8 m/s; TUG >15 s | Fall-risk cutoffs (World Falls Guidelines 2022, not the book) | — |
+| 0.1 m/s in 1 yr | Decline doubles 5-year mortality; gain cuts 8-year mortality 40% | — |
+| SPPB <10 / ≤8 | Disability risk / low performance (sarcopenia severity, EWGSOP2); meaningful change 0.5 small, 1.0 substantial | — |
+| 6-min walk ≥300 m | Community ambulation (>450–500 m tests vigorous reserve); meaningful change 20 / 50 m | — |
+| 400 m: +1 min | Each extra minute on the long-distance corridor walk: 52% higher rate of mobility disability | — |
+| 1.0 m/s = 360 m | Normal speed, 2.7 metabolic equivalents (METs); 0.67 m/s self-care (<2 METs) up to 1.3 m/s stairs (3.5 METs) | — |
+| Barthel 0–100 | Basic (not instrumental) activities of daily living; minimal clinically important difference 9.8 | — |
+| FIM <75 / Barthel <16 | Israel: post-stroke or neurologic patient goes to inpatient rehabilitation (Functional Independence Measure; Ministry of Health Circular 4/2009) | — |
+| FES >80 | Falls Efficacy Scale: higher = more fear; FES-International high concern 28–64 | — |
+| ABC 0–100 / mGES 10–100 | Activities-specific Balance Confidence and Modified Gait Efficacy Scale: higher = better | — |
+| 1%–5% / day | Muscle strength that can be lost on enforced bed rest | — |
+| 14 / 25 days; 2 / 5 days | Israel: minimum inpatient orthopedic / neurologic rehabilitation; community assessment within 2 working days of discharge, plan within 5 | — |
 
 <p class="section-sources">Sources: <a href="?chapter=50#p743">Hazzard pp. 743–756</a></p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-0e7c860e8f2e9076d408c9f1,mcq-e04066f84a3a95a8b9aab699,mcq-7025f4162f1dd6a89f317d36,mcq-04264ad2870fe33fb2ff62e0">Asked 4x · 2025, 2024, 2023</a></p>
@@ -451,7 +448,7 @@ Determine care level and setting, and implement a mobilization plan. Train famil
 
 <details class="study-self-check" data-check-key="50s:3"><summary>How do you interpret an SPPB score below 10, and what change is meaningful?</summary>
 
-<strong>&lt;10 flags disability risk; 0.5 (small)/1.0 (substantial) changes are meaningful</strong>; EWGSOP2 ≤8 defines low performance (severe sarcopenia with low strength and muscle quantity/quality). (<a href="?chapter=50#p743">p. 743</a>)
+<strong>&lt;10 flags disability risk; 0.5 (small)/1.0 (substantial) changes are meaningful</strong>; EWGSOP2 (ch. 49, not this chapter) uses ≤8 for low performance (severe sarcopenia with low strength and muscle quantity/quality). (<a href="?chapter=50#p743">p. 743</a>)
 
 </details>
 
@@ -463,7 +460,7 @@ Determine care level and setting, and implement a mobilization plan. Train famil
 
 <details class="study-self-check" data-check-key="50s:5"><summary>What does a TUG time between 20 and 30 seconds signify?</summary>
 
-<strong>Exceeds &lt;20 s community mobility without &gt;30 s dependence</strong>; meets fall-risk (≥12 s, &gt;15 s) and severe-sarcopenia (≥20 s) cutoffs, warranting sub-task assessment. (<a href="?chapter=50#p744">p. 744</a>)
+<strong>Exceeds &lt;20 s community mobility without &gt;30 s dependence</strong>; also meets outside cutoffs (not the book: fall risk ≥12 s CDC STEADI, &gt;15 s World Falls; severe sarcopenia ≥20 s EWGSOP2), warranting sub-task assessment. (<a href="?chapter=50#p744">p. 744</a>)
 
 </details>
 
@@ -475,7 +472,7 @@ Determine care level and setting, and implement a mobilization plan. Train famil
 
 <details class="study-self-check" data-check-key="50s:7"><summary>How is the long-distance corridor walk (LDCW) scored and interpreted?</summary>
 
-<strong>Record 2-minute distance and 400-m time on a 20-m course</strong>; each extra minute carries a 52% higher mobility-disability rate (HR 1.52), reflecting endurance reserve. (<a href="?chapter=50#p744">p. 744</a>)
+<strong>Record 2-minute distance and 400-m time on a 20-m course</strong>; each extra minute is associated with a 52% higher mobility-disability rate, reflecting endurance reserve. (<a href="?chapter=50#p744">p. 744</a>)
 
 </details>
 
@@ -511,7 +508,7 @@ Determine care level and setting, and implement a mobilization plan. Train famil
 
 <details class="study-self-check" data-check-key="50s:13"><summary>Which tasks can uncover subclinical loss of mobility reserve when usual walking appears normal?</summary>
 
-<strong>30-s single-foot stand, tandem walk, 6-min &gt;450–500 m, dual-tasking</strong>, obstacles, curved paths, and gait variability challenge reserve to unmask subclinical deficits. (<a href="?chapter=50#p749">p. 749</a>)
+<strong>30-s single-foot stand, tandem walk, 6-min &gt;450–500 m, dual-tasking</strong>, obstacles, curved paths, and gait variability challenge reserve to unmask subclinical deficits. (<a href="?chapter=50#p749">p. 749</a>, <a href="?chapter=50#p751">p. 751</a>)
 
 </details>
 

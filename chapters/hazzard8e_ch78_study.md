@@ -8,10 +8,10 @@ Peripheral vascular disease (PVD) is primarily a disease of aging strongly linke
 
 ### Epidemiology, presentation, and differential diagnosis
 
-Lower-extremity peripheral arterial disease (PAD) narrows arteries from the infrarenal aorta to the tibial vessels. It affects **15% to 20%** of older adults, with an average patient age of 70 years. Major risk factors mirror coronary artery disease (CAD):
+Lower-extremity peripheral arterial disease (PAD) narrows arteries from the infrarenal aorta to the tibial vessels. It affects **15% to 20%** of adults over 70, and patients seeking treatment average about 70 years. Major risk factors mirror coronary artery disease (CAD):
 
 - Traditional risks: smoking, older age, male sex, and family history
-- Comorbid drivers: diabetes, hypertension, hypercholesterolemia, and renal insufficiency
+- Comorbid drivers (Harrison 22e, p. 2172): diabetes, hypertension, hypercholesterolemia, and renal insufficiency
 
 Classic claudication causes calf or buttock cramping at a fixed distance. Standing still eases pain within 10 minutes. However, fewer than half of older adults with documented PAD and leg symptoms report classic claudication. Neurogenic claudication from lumbar spinal stenosis and hip or knee osteoarthritis (OA) often coexist and mimic PAD.
 
@@ -19,8 +19,8 @@ Classic claudication causes calf or buttock cramping at a fixed distance. Standi
 
 | Condition | Pain & onset | Relief & key clues |
 | :--- | :--- | :--- |
-| Vascular claudication | Calf or buttock cramping at a fixed distance (150–300 m) | Eases within 10 min of standing still (calf pain + standing relief: positive likelihood ratio [PLR] 20) |
-| Neurogenic claudication (spinal stenosis) | Calves, posterior thighs, or buttocks at a variable distance | Takes 15 min to hours; eases sitting or leaning over a walker (PLR 13) |
+| Vascular claudication | Calf or buttock cramping at a fixed distance (2–3 blocks, about 150–300 m) | Eases within 10 min of standing still (calf pain + standing relief: positive likelihood ratio [PLR] 20, Nadeau 2013) |
+| Neurogenic claudication (spinal stenosis) | Calves, posterior thighs, or buttocks at a variable distance | Takes 15 min to hours; eases sitting or leaning over a walker (PLR 13 for the full pattern, Nadeau 2013) |
 | Hip or knee osteoarthritis (OA) | Localized to the affected joint; fluctuates through the day | Responds to analgesics; lacks fixed exertional ischemia pattern |
 
 Progression from claudication to rest pain, tissue loss, or amputation is low. Reassure patients that amputation is unlikely with nonoperative care. Among adults over 55 with PAD, 50% are asymptomatic, 40% have claudication, and 10% have critical ischemia.
@@ -29,23 +29,23 @@ At 5 years, **73%** of claudication limbs stay stable, 16% worsen, 7% need bypas
 
 ### Examination, ankle-brachial index, and vascular imaging
 
-Inspect the feet for painful distal ischemic lesions and hair loss on the toes and distal ankles. Palpate the femoral, popliteal, dorsalis pedis, and posterior tibial pulses. In suspected acute or severe ischemia, including new rest pain after bypass, **document neuromotor foot function promptly**. Limb viability depends on nerve and muscle function rather than pulses alone.
+Inspect the feet for painful distal ischemic lesions and hair loss on the toes and distal ankles. Palpate the femoral, popliteal, dorsalis pedis, and posterior tibial pulses. In suspected acute or severe ischemia, **document neuromotor foot function promptly**. Limb viability depends on nerve and muscle function rather than pulses alone.
 
 The initial bedside test is the **ankle-brachial index (ABI)**, measured with a blood pressure cuff and handheld Doppler. Divide the highest ankle systolic blood pressure (SBP) on each side by the highest brachial SBP. Noninvasive duplex ultrasonography (DUS), computed tomographic angiography (CTA), or magnetic resonance angiography (MRA) precedes intervention. Invasive digital subtraction angiography (DSA) is reserved for planned revascularization.
 
-> Current practice (not the book): Resting ABI is abnormal (≤0.90), borderline (0.91–0.99), or normal (1.00–1.40). Values >1.40 in diabetes or chronic kidney disease (CKD) need toe-brachial index (TBI) ≤0.70. Avoid CTA, MRA, or catheter angiography unless intervening.
+> Current practice (not the book): Resting ABI is abnormal (≤0.90), borderline (0.91–0.99), normal (1.00–1.40), or noncompressible (>1.40, as in diabetes or chronic kidney disease [CKD]); then measure the toe-brachial index (TBI), abnormal at ≤0.70. Do not order CTA, MRA, or catheter angiography only for anatomy when revascularization is not being considered — American College of Cardiology/American Heart Association (ACC/AHA) PAD guideline, 2024.
 
 ### Lifestyle, exercise, pharmacologic, and lipid-lowering therapy
 
-The two core initial strategies in PAD are **smoking cessation** and continued ambulation. Stopping smoking stabilizes disease progression, keeps amputation risk very low, and often improves walking distance. Combine behavioral counseling with varenicline, bupropion, or nicotine replacement.
+The two core initial strategies in PAD are **smoking cessation** and continued ambulation. Stopping smoking stabilizes disease progression, keeps amputation risk very low, and often improves walking distance. Combine behavioral counseling with varenicline, bupropion, or nicotine replacement (ACC/AHA 2024).
 
-**Supervised exercise therapy** is first-line care for claudication. Walk beyond pain onset, rest until pain resolves, and repeat for 30 minutes three times weekly. Guidelines specify 30 to 45 minutes for 12 weeks, lengthening walking distance by 50% to 200% without muscle injury. Gains reflect skeletal muscle metabolic and endothelial adaptations rather than collaterals alone.
+**Supervised exercise therapy** is first-line care for claudication. Walk beyond pain onset, rest until pain resolves, and repeat for 30 minutes three times weekly. Guidelines specify sessions of 30 to 45 minutes, at least three times weekly for at least 12 weeks (ACC/AHA 2024). Walking distance lengthens by 50% to 200% without muscle injury, which Hazzard attributes to collateral vessel formation.
 
-Systemic therapy pairs an antiplatelet agent with a high-intensity statin to reduce cardiovascular events. Antiplatelets add minimal walking gain. For persistent claudication, **cilostazol**, a phosphodiesterase III (PDE-III) inhibitor, increases walking distance by up to 50%. In type 2 diabetes, glucagon-like peptide-1 (GLP-1) receptor agonists and sodium-glucose cotransporter-2 (SGLT2) inhibitors also cut cardiovascular events.
+Systemic therapy pairs an antiplatelet agent with a high-intensity statin to reduce cardiovascular events. Antiplatelets add minimal walking gain. For persistent claudication, **cilostazol**, a phosphodiesterase III (PDE-III) inhibitor, increases walking distance by up to 50%. In type 2 diabetes, glucagon-like peptide-1 (GLP-1) receptor agonists and sodium-glucose cotransporter-2 (SGLT2) inhibitors also cut cardiovascular events (ACC/AHA 2024).
 
-Established atherosclerotic cardiovascular disease (ASCVD), including PAD or prior MI with stenting, warrants **statin therapy** regardless of age. Diabetes at ages 40 to 75 also warrants at least moderate-intensity statin therapy regardless of glycemic control. Past age 75 without established ASCVD, primary-prevention evidence is insufficient. Starting a statin then becomes a shared decision weighing life expectancy and pill burden.
+Established atherosclerotic cardiovascular disease (ASCVD), including PAD or prior MI with stenting, warrants **statin therapy** regardless of age. Diabetes at ages 40 to 75 also warrants at least moderate-intensity statin therapy regardless of glycemic control. Past age 75 without established ASCVD, primary-prevention evidence is insufficient. Starting a statin then becomes a shared decision weighing life expectancy and pill burden (American Diabetes Association Standards of Care 2026, section 10; not in Hazzard).
 
-> Current practice (not the book): Cilostazol is contraindicated in any heart failure. In symptomatic PAD without high bleeding risk, rivaroxaban 2.5 mg twice daily plus aspirin cuts cardiovascular and limb events. Full-dose oral anticoagulation alone causes bleeding harm.
+> Current practice (not the book): Cilostazol is contraindicated in heart failure of any severity (Hazzard advises caution). In symptomatic PAD without high bleeding risk, rivaroxaban 2.5 mg twice daily plus low-dose aspirin cuts cardiovascular and limb events. Full-intensity oral anticoagulation without another indication is harmful — ACC/AHA PAD guideline, 2024.
 
 ### Endovascular and open surgical revascularization
 
@@ -56,7 +56,7 @@ Short focal stenoses respond well to angioplasty and stenting. Long occlusions d
 - Thrombosis or distal embolization
 - Arterial dissection or vessel rupture
 
-**Open surgical bypass** uses a prosthetic or autogenous vein conduit. It remains the durability gold standard for ulceration or gangrene, despite higher morbidity and mortality. In high-risk patients with pain or infection, primary amputation may better restore comfort and mobility. Additive surgical risks include:
+**Open surgical bypass** uses a prosthetic or autogenous vein conduit. It remains the durability gold standard for ulceration or gangrene, despite higher morbidity and mortality. In high-risk patients, primary amputation may be the preferable way to treat pain and infection. Additive surgical risks include:
 
 - Age >80 years
 - Renal failure
@@ -80,15 +80,15 @@ yes: Noninvasive imaging (DUS, CTA, MRA), endovascular first or open bypass (p. 
 no: Continue medical and exercise therapy, consider cilostazol (p. 1211)
 ```
 
-<p class="section-sources">Sources: <a href="?chapter=78#p1209">Hazzard pp. 1209–1212</a></p>
+<p class="section-sources">Sources: <a href="?chapter=78#p1209">Hazzard pp. 1209–1212</a>; ACC/AHA PAD guideline, 2024; Harrison 22e, p. 2172; Nadeau et al., Can J Surg 2013; American Diabetes Association Standards of Care 2026</p>
 
 ## Carotid artery stenosis
 
 ### Epidemiology and clinical presentation
 
-Carotid atherosclerosis develops mainly at the carotid bifurcation and proximal internal carotid artery (ICA). Plaque rupture or thromboembolism causes frontal and middle cerebral ischemic stroke. Stroke is a leading cause of death, with **80% ischemic** and 20% hemorrhagic in Hazzard (~85% ischemic globally).
+Carotid atherosclerosis develops mainly at the carotid bifurcation and proximal internal carotid artery (ICA). Plaque rupture or thromboembolism causes frontal and middle cerebral ischemic stroke. Stroke is a leading cause of death, with **80% ischemic** and 20% hemorrhagic in Hazzard (~85% ischemic in Harrison 22e).
 
-Carotid atheroembolism causes 20% to 30% of all ischemic strokes. At age ≥80, asymptomatic >50% stenosis affects 7.5% of men and 5.0% of women. At that age, asymptomatic >70% stenosis affects 3.1% of men and 0.9% of women.
+Carotid atheroembolism causes 20% to 30% of all ischemic strokes. At age ≥80, asymptomatic moderate stenosis affects 7.5% and severe stenosis 3.1% in Hazzard. The European Society for Vascular Surgery (ESVS) 2023 guideline gives these as the figures for men (>50% and >70%), with 5.0% and 0.9% in women.
 
 **Symptomatic carotid stenosis** requires focal ischemia in the territory of a ≥50% stenotic carotid artery. Typical carotid-territory features include:
 
@@ -97,7 +97,7 @@ Carotid atheroembolism causes 20% to 30% of all ischemic strokes. At age ≥80, 
 - Ipsilateral amaurosis fugax (consider ophthalmic exam for Hollenhorst plaques)
 - Carotid-territory transient ischemic attack (TIA) or stroke
 
-Events within 3 months carry the highest stroke risk, peaking in days 7 to 14. North American Symptomatic Carotid Endarterectomy Trial (NASCET) criteria extend this window to 6 months. Non-hemispheric symptoms are atypical for carotid disease and include:
+Amaurosis fugax, TIA, or stroke within the past 3 months carries greater stroke risk, and recurrence is most likely in the first 2 weeks (ESVS 2023). The North American Symptomatic Carotid Endarterectomy Trial (NASCET) counted symptoms within 6 months as recent. Non-hemispheric symptoms are atypical for carotid disease and include:
 
 - Generalized weakness, nausea, or vomiting
 - Vertigo, ataxia, or diplopia
@@ -118,25 +118,16 @@ Every patient needs **maximal medical therapy**, and continued smoking nearly do
 - Blood pressure control
 - Smoking cessation
 
-Hazzard targets systolic blood pressure <120 mm Hg. European Society for Vascular Surgery (ESVS) 2023 guidelines advise <140/<80 mm Hg at age ≥65. Avoid rapid acute blood pressure lowering.
+Hazzard cites new data for systolic blood pressure <120 mm Hg. ESVS 2023 quotes the European hypertension target of <140/<80 mm Hg for non-diabetic patients aged ≥65.
 
 Because procedural benefit accrues over years, candidates require **>5 years** (at least 4 to 5 years) of anticipated survival. Frail older adults undergoing carotid artery stenting (CAS) face high competing multi-year mortality. Risk is especially high with symptoms or renal failure.
-
-**Mortality rates after carotid stenting by symptom status**
-
-| Years after CAS | Asymptomatic mortality | Symptomatic mortality |
-| :--- | :--- | :--- |
-| 1 year | 6.20% | 10.00% |
-| 2 years | 13.10% | 18.80% |
-| 3 years | 19.80% | 27.10% |
-| 4 years | 27.90% | 36.30% |
 
 **Carotid artery stenosis management by severity and symptoms**
 
 | Stenosis severity | Clinical status | Management |
 | :--- | :--- | :--- |
 | <50% | Symptomatic or asymptomatic | Medical therapy alone |
-| 50%–69% | Symptomatic | Careful risk-benefit review; CEA only at low-risk centers |
+| 50%–69% | Symptomatic | Careful risk-benefit review; carotid endarterectomy (CEA) only at low-risk centers |
 | ≥70% (70%–99%) | Symptomatic | Revascularize at experienced centers if life expectancy >5 years |
 | >70% to 80% | Asymptomatic | Consider CEA if life expectancy >5 years and center risk is low |
 
@@ -156,7 +147,7 @@ no: Continue medical therapy, individualize symptomatic 50% to 69% stenosis at e
 
 ### Revascularization procedures and outcomes
 
-**Carotid endarterectomy (CEA)** is the gold standard over transfemoral CAS in older adults. Age thresholds favoring CEA are >80 years in Hazzard and ≥70 years in ESVS 2023. Aortic arch calcification drives embolic stroke during transfemoral CAS. At age ≥80, 30-day death or stroke is 5.5% with CEA versus 12.4% with CAS (hazard ratio 2.43).
+**Carotid endarterectomy (CEA)** is the gold standard over transfemoral CAS in older adults. Age thresholds favoring CEA are >80 years in Hazzard and ≥70 years in ESVS 2023. Aortic arch calcification drives embolic stroke during transfemoral CAS. In symptomatic trial patients aged ≥80, 30-day death or stroke was 5.5% with CEA versus 12.4% with CAS (hazard ratio 2.43; ESVS 2023).
 
 Transfemoral CAS carries higher stroke risk in older adults. Hazzard reserves CAS for selected high-risk indications:
 
@@ -164,23 +155,23 @@ Transfemoral CAS carries higher stroke risk in older adults. Hazzard reserves CA
 - Contralateral vocal cord palsy
 - Significant CAD or CHF
 
-**Transcarotid artery revascularization (TCAR)** uses a small neck incision and dynamic flow reversal to bypass the aortic arch. No head-to-head randomized controlled trials (RCTs) compare TCAR with CEA. CEA carries higher MI and transient cranial nerve injury rates, whereas transfemoral CAS carries higher perioperative stroke.
+**Transcarotid artery revascularization (TCAR)** uses a small neck incision and dynamic flow reversal to bypass the aortic arch. Hazzard credits it with the lowest perioperative stroke risk of any procedure, but no randomized controlled trials (RCTs) have evaluated TCAR (ESVS 2023). CEA carries higher MI and transient cranial nerve injury rates, whereas transfemoral CAS carries higher perioperative stroke.
 
 Continue antiplatelet therapy perioperatively across carotid procedures. Accepted 30-day stroke-and-death limits are **<3% (ESVS ≤3%)** for asymptomatic and <6% for symptomatic patients.
 
-> Current practice (not the book): In asymptomatic ≥70% stenosis, adding stenting cut 4-year stroke/death (2.8% vs 6.0%, *P* = 0.02). Endarterectomy was nonsignificant vs medical therapy (3.7% vs 5.3%, *P* = 0.24). Procedures were not compared directly.
+> Current practice (not the book): In asymptomatic ≥70% stenosis, adding stenting to intensive medical therapy cut the 4-year primary outcome (periprocedural stroke or death, then ipsilateral stroke: 2.8% vs 6.0%, *P* = 0.02). Endarterectomy was nonsignificant vs medical therapy (3.7% vs 5.3%, *P* = 0.24). Procedures were not compared directly — CREST-2 (Brott et al., N Engl J Med 2026).
 
-> Current practice (not the book): For recently symptomatic 50%–99% stenosis, revascularize promptly, preferably within 14 days. Endarterectomy is preferred over transfemoral stenting within 14 days and at age ≥70 years.
+> Current practice (not the book): For recently symptomatic 50%–99% stenosis, revascularize promptly, preferably within 14 days. Endarterectomy is preferred over transfemoral stenting within 14 days and at age ≥70 years — ESVS 2023.
 
-<p class="section-sources">Sources: <a href="?chapter=78#p1212">Hazzard pp. 1212–1214</a></p>
+<p class="section-sources">Sources: <a href="?chapter=78#p1212">Hazzard pp. 1212–1214</a>; ESVS 2023; CREST-2 (N Engl J Med 2026); Harrison 22e, p. 3429</p>
 
 ## Abdominal aortic aneurysm
 
 ### Definition, epidemiology, pathophysiology, and risk factors
 
-An **abdominal aortic aneurysm (AAA)** is a dilation exceeding 50% of normal diameter (>3.0 cm). About 95% of AAAs affect the infrarenal aorta. Population prevalence is 1% to 3%, with incidence >3-fold higher in Caucasians.
+An **abdominal aortic aneurysm (AAA)** is a dilation exceeding 50% of normal diameter (generally >3.0 cm in men). About 95% of AAAs affect the infrarenal aorta. Population prevalence is 1% to 3%, with incidence >3-fold higher in Caucasians.
 
-Men present from age 65, with a 2:1 male-to-female ratio below 80 that equalizes above 80. Over 95% have a smoking history, driving medial inflammation and degradation by matrix metalloproteinases (MMPs).
+Men present from age 65, with a 2:1 male-to-female ratio below 80 that equalizes above 80. Over 95% have a smoking history, which is thought to trigger medial inflammation and wall degradation by matrix metalloproteinases (MMPs).
 
 **Abdominal aortic aneurysm risk factors by disease stage**
 
@@ -194,9 +185,9 @@ Men present from age 65, with a 2:1 male-to-female ratio below 80 that equalizes
 
 Most AAAs stay asymptomatic until rapid expansion or rupture causes severe back-radiating abdominal pain or a pulsatile mass. Abdominal palpation detects **76%** of AAAs >5 cm but only 29% of those 3.0 to 3.9 cm. Obesity lowers examination sensitivity further.
 
-**Abdominal ultrasound** is the preferred screening and surveillance test, cutting AAA mortality by 35% to 42% in men ≥65. Noncontrast computed tomography (CT) or magnetic resonance imaging (MRI) measures size when obesity limits ultrasound. CTA maps the full aorta for repair planning. Hazzard screens ever-smoking men >65, men >55 with family history, and women at 65 with either risk.
+**Abdominal ultrasound** is the preferred screening and surveillance test; screening men ≥65 reduces AAA-related mortality (odds ratio 0.65 in a meta-analysis of randomized trials, ACC/AHA 2022). Noncontrast computed tomography (CT) or magnetic resonance imaging (MRI) measures size when obesity limits ultrasound. CTA maps the full aorta for repair planning. Hazzard screens ever-smoking men >65, men >55 with family history, and women at 65 with either risk.
 
-The 2022 American College of Cardiology / American Heart Association (ACC/AHA) guideline gives Class I screening support. It advises screening ever-smoking men ≥65 and adults ≥65 with a first-degree relative. Screening ever-smoking women ≥65 is reasonable (Class IIa).
+The 2022 ACC/AHA aortic guideline gives Class I screening support. It advises screening ever-smoking men ≥65 and adults ≥65 with a first-degree relative. Screening ever-smoking women ≥65 is reasonable (Class IIa).
 
 In Israel, the **basic health basket** covers one-time ultrasound for men aged 65 to 74 who ever smoked. The Israeli Society for Vascular Surgery (Israeli Medical Association [IMA]) also advises referring first-degree relatives.
 
@@ -215,12 +206,12 @@ AAAs grow an average of 0.1 to 0.4 cm/year under Society for Vascular Surgery (S
 **How to read AAA surveillance intervals**
 
 - **Shortening schedule:** **3.0–3.9 cm** → every **3 years**; **4.0–4.9 cm** → every **12 months**; **5.0–5.4 cm** → every **6 months**.
-- **Immediate override:** **any new symptoms** possibly linked to the AAA mandate urgent repeat imaging regardless of the scheduled interval; elective repair triggers at **>5.5 cm (men)**, **>5.0 cm (women)**, or growth **>0.5 cm/6 mo (≥1.0 cm/yr)**.
+- **Immediate override:** **any new symptoms** possibly linked to the AAA mandate urgent repeat imaging regardless of the scheduled interval; elective repair triggers at **>5.5 cm (men)**, **>5.0 cm (women)**, or growth **>0.5 cm/6 mo**.
 - **Memory hook:** the AAA clock speeds up as it grows: **3** cm every **3** years, **4** cm every year, **5** cm every **6** months, and **5.5** cm (men) means repair.
 
-Medical therapy targets smoking cessation, blood pressure (**<130/<80 mm Hg**), lipids, and diabetes, adding antiplatelets and statins when indicated. Exercise and transient blood pressure spikes do not cause rupture. Encourage aerobic activities like walking, jogging, cycling, and swimming. Neither beta-blockers nor doxycycline slows small-AAA growth or prevents rupture.
+Medical therapy targets smoking cessation, blood pressure (**<130/<80 mm Hg** per ACC/AHA 2022; Hazzard says follow accepted guidelines), lipids, and diabetes, adding antiplatelets and statins when indicated. Exercise and transient blood pressure spikes do not cause rupture. Encourage aerobic activities like walking, jogging, cycling, and swimming. Neither beta-blockers nor doxycycline slows small-AAA growth or prevents rupture.
 
-**Maximum AAA diameter** governs rupture risk and repair timing. Hazzard advises elective repair in good-risk candidates at >5.5 cm in men or >5.0 cm in women. Rapid growth >0.50 cm in 6 months (or ≥1.0 cm/year) also warrants repair. Elective repair mortality is ~1% to 2% for endovascular or open surgery, versus 45% to 50% for ruptured AAA.
+**Maximum AAA diameter** governs rupture risk and repair timing. Hazzard advises elective repair in good-risk candidates at >5.5 cm in men or >5.0 cm in women. Rapid growth >0.50 cm in 6 months also warrants repair. Elective repair mortality is ~1% to 2% for endovascular or open surgery, versus 45% to 50% for emergency operation after rupture (Harrison 22e, p. 2169).
 
 **Annual abdominal aortic aneurysm rupture risk by diameter**
 
@@ -230,12 +221,12 @@ Medical therapy targets smoking cessation, blood pressure (**<130/<80 mm Hg**), 
 | 4.0 to 4.9 cm | 0.5% to 1.5% |
 | 5.0 to 5.9 cm | 1% to 11% |
 | 6.0 to 6.9 cm | 11% to 22% |
-| ≥7.0 cm | 30% |
+| >7.0 cm | 30% |
 
 **How to read AAA yearly rupture risk by diameter**
 
 - **Low risk (<5.0 cm):** annual rupture risk stays **0%–0.5%** (<4.0 cm) and **0.5%–1.5%** (4.0–4.9 cm), below elective repair risk (~1%–2%).
-- **Inflection & high risk (≥5.0 cm):** risk jumps to **1%–11%** at 5.0–5.9 cm, **11%–22%** at 6.0–6.9 cm, and **30%/year** at **≥7.0 cm** (ruptured AAA mortality is 45%–50%).
+- **Inflection & high risk (≥5.0 cm):** risk jumps to **1%–11%** at 5.0–5.9 cm, **11%–22%** at 6.0–6.9 cm, and **30%/year** above **7.0 cm** (emergency repair after rupture carries 45%–50% mortality).
 
 ```chart
 type: bar
@@ -253,9 +244,9 @@ title: Upper-bound annual AAA rupture risk by diameter (%)
 - Renal artery involvement
 - Complex pelvic vessels
 
-> Current practice (not the book): Surveillance becomes 6-monthly at ≥4.5 cm in women and ≥5.0 cm in men. Repair uses inclusive cutoffs (≥5.5 cm men, ≥5.0 cm women, ≥0.5 cm/6 months). Post-EVAR, obtain 1-month CT then annual duplex.
+> Current practice (not the book): Surveillance becomes 6-monthly at ≥4.5 cm in women and ≥5.0 cm in men. Repair uses inclusive cutoffs (≥5.5 cm men, ≥5.0 cm women, ≥0.5 cm/6 months). Post-EVAR, obtain 1-month CT then annual duplex — ACC/AHA aortic disease guideline, 2022.
 
-<p class="section-sources">Sources: <a href="?chapter=78#p1214">Hazzard pp. 1214–1216</a></p>
+<p class="section-sources">Sources: <a href="?chapter=78#p1214">Hazzard pp. 1214–1216</a>; ACC/AHA aortic disease guideline, 2022; Harrison 22e, p. 2169</p>
 
 ## Chronic venous insufficiency
 
@@ -267,19 +258,19 @@ Sustained distal venous hypertension usually reflects incompetent saphenofemoral
 
 Elevated hydrostatic pressure causes edema, microangiopathy, and **permanent malleolar hyperpigmentation** from hemosiderin (extravasated red blood cells [RBCs]). It also causes lipodermatosclerosis (woody subcutaneous fibrosis), stasis dermatitis, and venous ulcers. Leg heaviness and swelling improve overnight when lying flat. Symptoms worsen through the day with dependency, prolonged sitting, or recliner sleeping.
 
-Classic gaiter-distribution skin changes and varicosities typically spare the forefeet, distinguishing venous stasis from lymphedema. Disease severity is graded by Clinical, Etiologic, Anatomic, Pathophysiologic (CEAP) classes C0–C6. Exclude spinal stenosis, CHF, and post-arthroplasty lymphatic edema. Ask specifically about prior DVT, superficial thrombophlebitis, and vein trauma.
+Classic gaiter-distribution skin changes and varicosities typically spare the forefeet, distinguishing venous stasis from lymphedema. Disease severity is graded by Clinical, Etiologic, Anatomic, Pathophysiologic (CEAP) classes C0–C6 (Harrison 22e, p. 2181; not in Hazzard). Exclude spinal stenosis, CHF, and post-arthroplasty lymphatic edema. Ask specifically about prior DVT, superficial thrombophlebitis, and vein trauma.
 
 ### Diagnostic evaluation and management
 
-**Duplex ultrasonography** is the gold standard for initial CVI evaluation. It assesses vein caliber, obstruction, and valve competence. Superficial venous reflux ≥0.5 seconds is diagnostic.
+**Duplex ultrasonography** is the gold standard for initial CVI evaluation. It assesses vein caliber, obstruction, and valve competence. Superficial venous reflux ≥0.5 seconds is considered significant.
 
 Obtain CT venography if proximal obstruction is suspected, such as May-Thurner syndrome or extrinsic tumor compression. Reserve invasive venography for planned intervention and venous plethysmography for specialist assessment.
 
-Noninvasive care relies on leg elevation when sitting and **graduated compression therapy** (stockings, elastic wraps, or Unna boots). Use 20 to 30 mm Hg for varicose veins and 30 to 40 mm Hg for active ulcers. With good adherence and normal perfusion, 90% of venous ulcers heal. Always verify pulses or ABI/TBI before strong compression to avoid ischemic skin injury.
+Noninvasive care relies on leg elevation when sitting and **graduated compression therapy** (stockings, elastic wraps, or Unna boots). Use 20 to 30 mm Hg for simple varicose veins and 30 to 40 mm Hg for ulcers (Harrison 22e, p. 2181; not in Hazzard). With good adherence and normal perfusion, 90% of venous ulcers heal. Always verify pulses or ABI/TBI before strong compression to avoid ischemic skin injury.
 
 Minimally invasive office ablation (sclerotherapy, chemical sealing, or thermal obliteration) has largely replaced stripping for superficial saphenous incompetence. In the Early Venous Reflux Ablation (EVRA) trial, **early endovenous ablation** healed venous ulcers faster than deferred ablation. Both groups received compression therapy.
 
-**EVRA trial outcomes for early versus deferred venous ablation**
+**EVRA trial outcomes for early versus deferred venous ablation (Gohel et al., N Engl J Med 2018; not in Hazzard)**
 
 | EVRA trial outcome | Early vs deferred ablation |
 | :--- | :--- |
@@ -287,7 +278,7 @@ Minimally invasive office ablation (sclerotherapy, chemical sealing, or thermal 
 | Healing rate at 24 weeks | 85.6% vs 76.3% |
 | Ulcer-free time at 1 year | 306 vs 278 days |
 
-<p class="section-sources">Sources: <a href="?chapter=78#p1210">Hazzard pp. 1210, 1216–1217</a></p>
+<p class="section-sources">Sources: <a href="?chapter=78#p1210">Hazzard pp. 1210, 1216–1217</a>; Harrison 22e, p. 2181; EVRA (N Engl J Med 2018)</p>
 
 ## Book quirks
 
@@ -306,23 +297,23 @@ Minimally invasive office ablation (sclerotherapy, chemical sealing, or thermal 
 | :--- | :--- | :--- |
 | ≤10 min | Vascular claudication relief after standing still | 2024, 2021 |
 | 30 min, 3×/wk | Supervised exercise walking past pain onset | 2024, 2021 |
-| ≥50% | Symptomatic ICA stenosis cutoff; medical therapy if frail | 2023 |
+| ≥50% | Symptomatic internal carotid artery (ICA) stenosis cutoff; medical therapy if frail | 2023 |
 | 40–75 yr | Diabetes age range requiring at least moderate-intensity statin | 2022 |
-| >75 yr | Primary-prevention statin uncertain; treat established PAD any age | 2022 |
-| 80% (>70%–80%) | Asymptomatic ICA stenosis for CEA in fit patients | 2021 |
-| **≤0.90** | Abnormal resting ABI (0.91–0.99 borderline; 1.00–1.40 normal) | — |
-| >1.40 / ≤0.70 | Noncompressible ABI (>1.40); check TBI (abnormal ≤0.70) | — |
+| >75 yr | Primary-prevention statin uncertain; treat established peripheral arterial disease (PAD) at any age | 2022 |
+| 80% (>70%–80%) | Asymptomatic ICA stenosis for carotid endarterectomy (CEA) in fit patients | 2021 |
+| **≤0.90** | Abnormal resting ankle-brachial index (ABI) (0.91–0.99 borderline; 1.00–1.40 normal) | — |
+| >1.40 / ≤0.70 | Noncompressible ABI (>1.40); check toe-brachial index (abnormal ≤0.70) | — |
 | ≈ 150–300 m (calculated) | Common fixed walking distance triggering vascular claudication (2–3 blocks) | — |
 | 15 min–hours | Neurogenic claudication relief time (improves leaning forward) | — |
-| ≤14 days | Target CEA timing for symptomatic ≥70% ICA stenosis | — |
+| ≤14 days | Target revascularization timing after carotid symptoms (European Society for Vascular Surgery [ESVS] 2023) | — |
 | >5 yr | Minimum life expectancy needed for carotid revascularization | — |
 | >80 yr (ESVS ≥70 yr) | Prefer CEA over transfemoral carotid stenting (CAS) | — |
 | <3% / <6% | Max 30-day stroke/death limit (asymptomatic / symptomatic CEA) | — |
-| >3.0 cm | Infrarenal AAA diagnostic diameter threshold | — |
-| ≥5.5 cm / ≥5.0 cm | AAA elective repair diameter (men / women) or symptomatic | — |
-| ≥0.5 cm/6 mo; ≥1.0 cm/yr | Rapid AAA growth rate prompting elective repair | — |
-| 3 yr / 1 yr / 6 mo | AAA ultrasound: 3.0–3.9 / 4.0–4.9 / 5.0–5.4 cm (≥4.5 women) | — |
-| 1 mo / annual | Post-EVAR follow-up: 1-month CT, then annual DUS if no endoleak/sac growth | — |
+| >3.0 cm | Infrarenal abdominal aortic aneurysm (AAA) diagnostic diameter threshold (men) | — |
+| >5.5 cm / >5.0 cm | AAA elective repair diameter (men / women) or symptomatic | — |
+| >0.5 cm/6 mo | Rapid AAA growth prompting elective repair | — |
+| 3 yr / 1 yr / 6 mo | AAA ultrasound: 3.0–3.9 / 4.0–4.9 / 5.0–5.4 cm (women 6-monthly from 4.5 cm in the 2022 American aortic guideline) | — |
+| 1 mo / annual | After endovascular repair: 1-month computed tomography, then annual duplex if no endoleak or sac growth (2022 American aortic guideline) | — |
 | ≥0.5 s | Superficial venous reflux threshold on duplex ultrasound | — |
 | 20–40 mm Hg | Venous compression pressure after confirming arterial perfusion | — |
 
@@ -355,7 +346,7 @@ Minimally invasive office ablation (sclerotherapy, chemical sealing, or thermal 
 
 <details class="study-self-check" data-check-key="78s:recall-2"><summary>What are the resting ABI categories, what do you measure if ABI exceeds 1.40, and what is the major contraindication to cilostazol?</summary>
 
-<strong>ABI ≤0.90 abnormal, 0.91–0.99 borderline, 1.00–1.40 normal, >1.40 noncompressible (toe-brachial index ≤0.70); cilostazol is contraindicated in any heart failure</strong> (PDE-III inhibitor; ≤50% walking gain). (<a href="?chapter=78#p1210">p. 1210</a>)
+<strong>ABI ≤0.90 abnormal, 0.91–0.99 borderline, 1.00–1.40 normal, >1.40 noncompressible (toe-brachial index ≤0.70); cilostazol is contraindicated in any heart failure</strong> (PDE-III inhibitor; ≤50% walking gain). (ACC/AHA PAD guideline, 2024; Hazzard advises only caution in heart failure, <a href="?chapter=78#p1211">p. 1211</a>)
 
 </details>
 
@@ -371,7 +362,7 @@ Minimally invasive office ablation (sclerotherapy, chemical sealing, or thermal 
 
 <details class="study-self-check" data-check-key="78s:recall-4"><summary>What are the surveillance intervals and elective repair thresholds for an asymptomatic AAA, and what overrides routine surveillance?</summary>
 
-<strong>Surveil 3.0–3.9 cm q3y, 4.0–4.9/4.0–4.4 q12mo, 5.0–5.4/≥4.5 q6mo (men/women, ACC/AHA); repair ≥5.5/≥5.0 or ≥0.5 cm/6mo</strong>; symptoms require prompt imaging (rupture risk). (<a href="?chapter=78#p1215">p. 1215</a>)
+<strong>Surveil 3.0–3.9 cm every 3 years, 4.0–4.9 cm yearly, 5.0–5.4 cm every 6 months; repair >5.5 cm (men), >5.0 cm (women) or growth >0.5 cm in 6 months</strong>; any possibly related symptom prompts repeat imaging (ACC/AHA 2022 scans women 6-monthly from 4.5 cm). (<a href="?chapter=78#p1215">p. 1215</a>)
 
 </details>
 
@@ -379,7 +370,7 @@ Minimally invasive office ablation (sclerotherapy, chemical sealing, or thermal 
 
 <details class="study-self-check" data-check-key="78s:recall-5"><summary>What reflux duration is significant on venous duplex, and how should a venous stasis ulcer with superficial reflux be treated?</summary>
 
-<strong>Reflux ≥0.5 s is significant; confirm arterial perfusion, apply 30–40 mm Hg compression, elevation, and early endovenous ablation</strong>, speeding healing and extending ulcer-free time. (<a href="?chapter=78#p1217">p. 1217</a>)
+<strong>Reflux ≥0.5 s is significant; confirm arterial perfusion, apply compression and elevation, and offer early endovenous ablation</strong>, speeding healing and extending ulcer-free time. (<a href="?chapter=78#p1217">p. 1217</a>)
 
 </details>
 
@@ -421,13 +412,13 @@ Minimally invasive office ablation (sclerotherapy, chemical sealing, or thermal 
 
 <details class="study-self-check" data-check-key="78s:recall-12"><summary>How does annual AAA rupture risk escalate from &lt;4 cm to ≥7 cm?</summary>
 
-<strong>Annual rupture risk: <4 cm 0%–0.5%, 4.0–4.9 cm 0.5%–1.5%, 5.0–5.9 cm 1%–11%, 6.0–6.9 cm 11%–22%, ≥7.0 cm 30%/yr</strong> as wall tension escalates exponentially. (<a href="?chapter=78#p1215">p. 1215</a>)
+<strong>Annual rupture risk: <4 cm 0%–0.5%, 4.0–4.9 cm 0.5%–1.5%, 5.0–5.9 cm 1%–11%, 6.0–6.9 cm 11%–22%, >7.0 cm 30%/yr</strong> as wall tension escalates exponentially. (<a href="?chapter=78#p1215">p. 1215</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="78s:recall-13"><summary>How do elective versus ruptured AAA operative mortality and EVAR versus open repair compare?</summary>
 
-<strong>Elective mortality ~1%–2% vs 45%–50% ruptured; EVAR (>90% suitable) cuts 30-day mortality, gains 6–8-wk recovery</strong> (similar long-term survival/QoL); surveil endoleaks (1-mo CT, annual DUS). (<a href="?chapter=78#p1215">p. 1215</a>)
+<strong>Elective mortality ~1%–2% vs 45%–50% ruptured; EVAR (>90% suitable) cuts 30-day mortality, gains 6–8-wk recovery</strong> (similar long-term survival and quality of life); Hazzard prefers duplex follow-up whenever feasible. (<a href="?chapter=78#p1215">p. 1215</a>; Harrison 22e, p. 2169 for the rupture figure)
 
 </details>
 
@@ -439,7 +430,7 @@ Minimally invasive office ablation (sclerotherapy, chemical sealing, or thermal 
 
 <details class="study-self-check" data-check-key="78s:recall-15"><summary>What graduated compression pressures are prescribed for varicose veins versus venous ulcers, and what must be verified first?</summary>
 
-<strong>20–30 mm Hg for varicose veins, 30–40 mm Hg for active ulcers (~90% heal); verify arterial perfusion (pulses/ABI) first</strong> to prevent ischemia. (<a href="?chapter=78#p1217">p. 1217</a>)
+<strong>20–30 mm Hg for varicose veins, 30–40 mm Hg for active ulcers (~90% heal); verify arterial perfusion (pulses/ABI) first</strong> to prevent ischemia. (Harrison 22e, p. 2181 for the pressures; <a href="?chapter=78#p1217">p. 1217</a>)
 
 </details>
 

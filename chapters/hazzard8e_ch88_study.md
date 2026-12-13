@@ -8,11 +8,11 @@ Cancer is primarily a disease of older adults, yet chronological age alone canno
 
 ### Epidemiology, survival, and care barriers
 
-Age is the single most important risk factor for developing cancer. According to the Israeli Ministry of Health (MoH), about **60%** of cancers occur after age 65. Age-specific incidence and mortality rise across the lifespan.
+Age is the single most important risk factor for developing cancer. According to the Israeli Ministry of Health (MoH), about **60%** of cancers occur after age 65 (MoH, "Cancer in older women and men" page, 09.10.2024). Age-specific incidence and mortality rise across the lifespan.
 
 At age 85 and older, incidence growth slows and dips slightly versus ages 80 to 84 years. That dip may reflect a survivor effect, while mortality keeps rising. **Five-year survival** declines with age for most cancers.
 
-Lower physiologic reserve and care barriers explain much of this gap. Key drivers include:
+Hazzard offers possible explanations for this gap, including lower physiologic reserve and care barriers:
 
 - Altered tumor natural history, comorbidities, and lower physiologic reserve.
 - Physician reluctance to treat aggressively and access barriers.
@@ -30,7 +30,7 @@ Neoplasia unfolds through **initiation** (the first genetic hit) and promotion (
 
 | Mechanism | Role in aging and cancer |
 | --- | --- |
-| Longer carcinogenic exposure | Aging provides time for multistep mutations; latency from a mutated cell to a detectable tumor spans **10% to 30%** of maximum lifespan (from years to over 100 years). |
+| Longer carcinogenic exposure | Aging provides time for multistep mutations; latency from a mutated cell to a detectable tumor is estimated at about **10% to 30%** of a species' maximum lifespan (from a few years to over 100 years). |
 | Altered carcinogen susceptibility | Animal and carcinogen-metabolism data conflict, while aging human lymphocytes show increased radiation-induced cell-cycle arrest and chromosomal damage. |
 | Decreased deoxyribonucleic acid (DNA) repair | Reduced DNA repair after carcinogens and radiation parallels rising karyotype abnormalities in aged normal cells and neoplasia. |
 | Oncogene and tumor-suppressor shifts | Limited in vitro and mouse evidence shows proto-oncogene amplification and higher *c-myc* transcripts; age-related tumor-suppressor loss-of-function mutations may play a key role. |
@@ -38,7 +38,7 @@ Neoplasia unfolds through **initiation** (the first genetic hit) and promotion (
 | Cellular senescence and microenvironment | Senescent cells accumulate after oxidative, genotoxic, or oncogene stress and acquire a **senescence-associated secretory phenotype (SASP)** secreting interleukin (IL)-1, IL-6, heregulin, and matrix metalloproteinase-3 (MMP-3). |
 | Decreased immune surveillance (immunosenescence) | Animal models show impaired tumor rejection and T-cell decline linked to melanoma, whereas human evidence remains mainly circumstantial because severe-immunodeficiency tumors differ from aging cancers. |
 
-> Current practice (not the book): Human telomeres measure 15–20 kilobase pairs at birth and shorten with each cell division. Rapid attrition (>1 kilobase/year) occurs at ages 5–48 months, plateaus to young adulthood, and slows thereafter.
+> Current practice (not the book): Leukocyte telomeres shorten from early childhood: they lose more than 1 kilobase a year in young children, plateau from about age 4 to young adulthood, then shorten gradually — Frenck et al., PNAS 1998.
 
 Senescence is **antagonistically pleiotropic**. It suppresses cancer through reproductive years yet promotes tumors later in life, making senolytic drugs an active study area. Overall cancer susceptibility reflects cumulative insults crossing a declining host-resistance threshold. These insults include free radicals, viruses, and apoptosis-gene loss.
 
@@ -50,22 +50,24 @@ Senescence is **antagonistically pleiotropic**. It suppresses cancer through rep
 
 Older adults experience both **underscreening** and overscreening. Mammography and Papanicolaou (Pap) tests are underused in certain minority groups. They are also underused among people in poverty or without high school completion. Conversely, routine screening often continues despite under 5-year life expectancy or severe nursing-home disability.
 
-Overscreening causes net harm from diagnostic cascades and overtreatment. Offer screening only when life expectancy exceeds the test's **time to benefit**. That threshold is about 10 years for mammography and colorectal screening, and over 10 years for prostate-specific antigen (PSA) screening. In Israel at age 65, women have 23.0 remaining years and men have 20.2 years.
+Overscreening causes net harm from diagnostic cascades and overtreatment. Offer screening only when life expectancy exceeds the test's **time to benefit**. That threshold is about 10 years for mammography and colorectal screening, and over 10 years for prostate-specific antigen (PSA) screening. In Israel at age 65, women have 23.0 remaining years and men have 20.2 years (Central Bureau of Statistics [CBS] press release 344/2026, data 2025).
 
 **Israeli Ministry of Health cancer screening guidelines**
 
 | Cancer type | Israeli MoH screening guidance |
 | --- | --- |
 | Breast | Biennial mammography at ages **50–74** for average-risk women |
-| Colorectal | Annual fecal occult blood testing (FOBT) at ages **50–74**; refer positive tests for colonoscopy |
-| Lung | Annual low-dose computed tomography (LDCT) at ages **60–74** with ≥20 pack-years (current smoker or quit within 15 years); repeat in 2 years after negative Lung-RADS 1 |
+| Colorectal | Annual fecal occult blood testing (FOBT) from age **50 to 75**; refer positive tests for colonoscopy |
+| Lung | Low-dose computed tomography (LDCT) for high-risk current and former heavy smokers: in the health basket at ages 65–74 from September 2025, expanding to **60–74** in 2026 |
 | Prostate | No routine population PSA screening; discuss individual and family risk, potential benefit, and biopsy or overtreatment harms before testing |
+
+Sources: MoH older-adult periodic checkups page (2026); TIGAR pilot report, Lung Cancer 2026.
 
 ### Initial presentation and diagnostic delay
 
-Most older adults do not delay appreciably after noticing cancer symptoms. In **800** patients over age 65, 29% were asymptomatic at detection and 48% presented within 2 months. However, 19% delayed at least 12 weeks and 7.4% delayed at least 1 year. Older women face higher breast cancer risk and more often delay presentation.
+Most older adults do not delay appreciably after noticing cancer symptoms. In one study of **800** patients over age 65, 29% were asymptomatic at detection and 48% presented within 2 months. However, 19% delayed at least 12 weeks and 7.4% delayed at least 1 year. Older women face higher breast cancer risk and more often delay presentation.
 
-Clinicians also cause delay by attributing anorexia, weight loss, functional decline, or anemia to comorbidities or psychosocial shifts. Match diagnostic intensity to individual medical status rather than chronological age. Evaluate an active, previously well 80-year-old aggressively. Temper invasive testing in a severely demented, bedbound patient with end-stage organ failure.
+Clinicians may also delay diagnosis by attributing anorexia, weight loss, functional decline, or anemia to comorbidities or psychosocial shifts. Match diagnostic intensity to individual medical status rather than chronological age. Evaluate an active, previously well 80-year-old aggressively. Temper invasive testing in a severely demented, bedbound patient with end-stage organ failure.
 
 ### Tumor-specific biological behavior and older-adult leukemia
 
@@ -84,7 +86,7 @@ Stage at presentation shows no uniform direction across malignancies. Likewise, 
 
 **Acute myelogenous leukemia (AML)** carries a much poorer prognosis in older adults. Lower tolerance for induction chemotherapy pairs with intrinsically chemoresistant leukemia biology:
 
-- High incidence of poor-prognosis karyotypes (**5q−, 7q−**; adverse risk in the European LeukemiaNet [ELN] classification).
+- High incidence of poor-prognosis karyotypes (**5q−, 7q−**).
 - High frequency of antecedent **myelodysplastic syndrome (MDS)** or another prior hematologic disorder.
 - Increased expression of chemoresistance proteins such as multidrug resistance protein 1 (MDR1).
 - Reduced leukemic blast propensity to apoptosis after standard cytarabine and daunorubicin induction.
@@ -121,7 +123,7 @@ No single biological marker or panel measures physiologic age with enough sensit
 
 ### Comprehensive geriatric assessment and triage screens
 
-Multidimensional **comprehensive geriatric assessment (CGA)** is the gold standard before systemic therapy. It is recommended by the American Society of Clinical Oncology (ASCO), NCCN, and the International Society of Geriatric Oncology (SIOG). In Israel, dedicated oncogeriatric clinics serve patients older than 70 years.
+Multidimensional **comprehensive geriatric assessment (CGA)** is the gold standard before systemic therapy. It is recommended by the American Society of Clinical Oncology (ASCO), NCCN, and the International Society of Geriatric Oncology (SIOG). In Israel, oncogeriatric clinics such as the one at Tel Aviv Sourasky Medical Center (Ichilov) serve patients older than 70 years.
 
 Israeli Ministry of Health guidance includes CGA in the health basket. Eligible referral triggers include:
 
@@ -130,9 +132,9 @@ Israeli Ministry of Health guidance includes CGA in the health basket. Eligible 
 - Six or more regular medications.
 - Recurrent hospitalizations.
 
-> Current practice (not the book): The 2023 ASCO guideline recommends GA-guided management (GAM) for adults aged ≥65 on systemic therapy. It pairs geriatric assessment with the streamlined Practical Geriatric Assessment (PGA).
+> Current practice (not the book): The 2023 ASCO guideline recommends geriatric assessment (GA)-guided management (GAM) for adults aged ≥65 on systemic therapy who have GA-identified deficits, and offers the Practical Geriatric Assessment (PGA) as one option — Dale et al., J Clin Oncol 2023.
 
-Traditional **Eastern Cooperative Oncology Group (ECOG)** performance status (0 = perfect health to 5 = death) alone is insufficient. CGA uncovers falls, cognitive impairment, malnutrition, polypharmacy, comorbidities, and social gaps despite good ECOG scores. In CALGB 360401, a mostly self-reported CGA with 3 clinician items took a median of 22 minutes. Notably, 87% completed self-report unassisted.
+Traditional **Eastern Cooperative Oncology Group (ECOG)** performance status (0 = perfect health to 5 = death) alone is insufficient. CGA uncovers falls, cognitive impairment, malnutrition, polypharmacy, comorbidities, and social gaps despite good ECOG scores. In Cancer and Leukemia Group B (CALGB) 360401, a mostly self-reported CGA with 3 clinician items took a median of 22 minutes. Notably, 87% completed self-report unassisted.
 
 A complete evaluation spans eight core CGA domains. These cover:
 
@@ -146,7 +148,7 @@ A complete evaluation spans eight core CGA domains. These cover:
 
 | Brief CGA screen | Cutoffs and triggers | Format and time |
 | --- | --- | --- |
-| **Geriatric-8 (G8)** | 0–14 = risk profile; >14 = no risk (total 17) | Interview; 2–3 minutes (sensitivity 85%, specificity 65%) |
+| **Geriatric-8 (G8)** | 0–14 = risk profile; >14 = no risk (total 17) | Interview; 2–3 minutes (sensitivity 85%, specificity 65% in Bellera 2012, not in the book) |
 | **Groningen Frailty Indicator (GFI)** | 4–15 = risk profile; 0–3 = no risk (total 15) | Screening tests on patient |
 | **Vulnerable Elders Survey 13 (VES-13)** | 3–10 = vulnerable; 0–2 = not vulnerable (total 10) | Self-report and interview; <5 minutes |
 | **Senior Adult Oncology Program 2 (SAOP2)** | 1 positive item triggers specialist consult; multiple trigger multidisciplinary team (MDT) | Self-report plus staff-administered final page |
@@ -156,7 +158,7 @@ A complete evaluation spans eight core CGA domains. These cover:
 
 - **Score-direction alert:** on **G8 (0–17)**, **lower is worse** (**≤14** = risk profile; >14 = no risk), whereas on **GFI (0–15)** and **VES-13 (0–10)**, **higher is worse** (**GFI ≥4**; **VES-13 ≥3** = vulnerable).
 - **Domain-trigger tools:** **SAOP2** triggers specialist/MDT referral from ≥1 positive item; **aCGA** triggers full scales for GDS ≥2, any ADL/IADL deficit, or MMSE subset ≤6.
-- **Decision rule:** these brief screens flag vulnerability for full CGA, whereas separate toxicity calculators (CARG/CRASH) estimate chemotherapy toxicity.
+- **Decision rule:** these brief screens flag vulnerability for full CGA, whereas separate toxicity calculators (Cancer and Aging Research Group [CARG] and Chemotherapy Risk Assessment Scale for High-Age Patients [CRASH]) estimate chemotherapy toxicity.
 - **Memory hook:** **G8** is the one where **G**oing low is bad (14 or less flags risk); on the GFI and VES-13 a **high** score is bad.
 
 ### Toxicity calculators and intervention trials
@@ -194,8 +196,8 @@ The **CARG-BC** score sums 8 weighted predictors for severe toxicity. Each predi
 
 Delivering raw CGA results without acting on deficits does not reduce toxicity. Two landmark **randomized controlled trials (RCTs)** proved CGA-guided management lowers serious chemotherapy toxicity:
 
-- **GAP70+:** Community oncologists received CGA findings and tailored plans for adults aged ≥70 with advanced cancer and ≥1 impairment. Over 3 months, grade 3–5 toxicity fell from **71% to 51%**, with fewer falls.
-- **GAIN:** Adults aged ≥65 starting solid-tumor chemotherapy received multidisciplinary CGA-driven interventions versus raw CGA alone. Grade ≥3 toxicity fell by **10.1 percentage points** (50.5% vs 60.6%), and advance directive completion rose (28.4% vs 13.3%).
+- **GAP70+ (Geriatric Assessment for Patients 70 and older):** Community oncologists received CGA findings and tailored plans for adults aged ≥70 with advanced cancer and ≥1 impairment. Over 3 months, grade 3–5 toxicity fell from **71% to 51%**, with fewer falls.
+- **GAIN (Geriatric Assessment-Driven Intervention):** Adults aged ≥65 starting solid-tumor chemotherapy received multidisciplinary CGA-driven interventions versus raw CGA alone. Grade ≥3 toxicity fell by **10.1 percentage points** (50.5% vs 60.6%), and advance directive completion rose (28.4% vs 13.3%).
 
 **Workflow — geriatric oncology screening and CGA-guided management (pp. 1387–1391)**
 
@@ -221,7 +223,7 @@ Despite proven benefit, CGA uptake faces practical obstacles. Key implementation
 
 **Surgery** carries prolonged hospitalization and rehabilitation in older adults. Comorbidities, lower reserve, and aging impair every wound-healing phase. These drivers include blunted inflammation and proliferation, altered collagen, sensory neuron loss, diabetes, and vascular disease.
 
-Emergency surgery sharply increases complications. Preventive elective surgery, such as hemicolectomy in advanced colorectal cancer to prevent obstruction or perforation, may be preferable. American Geriatrics Society (AGS) and American College of Surgeons (ACS) guidelines apply. CGA with surgical comanagement lowers 90-day postoperative mortality (4.3% vs 8.9% at age ≥75).
+Emergency surgery sharply increases complications. Preventive elective surgery, such as hemicolectomy in advanced colorectal cancer to prevent obstruction or perforation, may be preferable. American Geriatrics Society (AGS) and American College of Surgeons (ACS) guidelines apply. Geriatric comanagement can improve 90-day postoperative mortality; in one retrospective cohort aged ≥75, adjusted 90-day mortality was 4.3% vs 8.9%.
 
 **Radiation therapy (RT)** serves curative, palliative, or adjunctive goals. SIOG guidelines recommend baseline comorbidity and geriatric assessment before treatment. Normal-tissue radiation effects may increase by 10% to 15% in older adults.
 
@@ -268,7 +270,7 @@ Common adverse effects of ADT span multiple systems. Monitor patients for:
 - Metabolic and cardiovascular risk.
 - Anemia and memory decline.
 
-> Current practice (not the book): Observational data link ADT with higher Alzheimer disease (13.1% vs 9.4%) and dementia (21.6% vs 15.8%). Counsel older men and monitor cognition from baseline.
+> Current practice (not the book): In a large observational cohort, ADT was associated with a later diagnosis of Alzheimer disease and dementia. Counsel older men and monitor cognition from baseline — Jayadevappa et al., JAMA Netw Open 2019.
 
 ### Oral targeted therapies
 
@@ -278,21 +280,21 @@ Common adverse effects of ADT span multiple systems. Monitor patients for:
 - Mammalian target of rapamycin (mTOR) inhibitors.
 - Human epidermal growth factor receptor 2 (HER2)-targeted agents and BRAF-targeted drugs.
 
-Polypharmacy creates substantial **cytochrome P450 (CYP450)** interaction risks. In one study, drug interactions reduced imatinib cytogenetic response in older chronic myeloid leukemia (CML) patients. Despite better overall safety than parenteral chemotherapy, older adults experience more dose reductions and discontinuations.
+Polypharmacy creates substantial **cytochrome P450 (CYP450)** interaction risks. In one study, comorbidities and polypharmacy affected imatinib cytogenetic response in older chronic myeloid leukemia (CML) patients. Despite better overall safety than parenteral chemotherapy, older adults experience more dose reductions and discontinuations.
 
 ### Immunotherapy and hematopoietic stem cell transplantation
 
-**Immune checkpoint inhibitors (ICIs)** reactivate antitumor T-cell killing and can achieve durable survival. Common agents include pembrolizumab, nivolumab, ipilimumab, and atezolizumab. Immune-related adverse events (irAEs) can involve almost any organ. Examples include colitis, pneumonitis, hepatitis, rash, thyroiditis, arthritis, myocarditis, and hypophysitis.
+**Immune checkpoint inhibitors (ICIs)** reactivate antitumor T-cell killing and can achieve durable survival in some patients. Common agents include pembrolizumab, nivolumab, ipilimumab, and atezolizumab. Immune-related adverse events (irAEs) can involve almost any organ. Examples include colitis, pneumonitis, hepatitis, rash, thyroiditis, arthritis, myocarditis, and hypophysitis.
 
 Severe irAEs require high-dose systemic corticosteroids and often hospitalization. Older adults have equivalent grade ≥3 irAE rates. However, they show worse **overall survival (OS)** after severe events, possibly from poor tolerance of high-dose steroids and hospitalization.
 
-> Current practice (not the book): Among 673 adults with advanced cancer, grade ≥3 irAE rates matched across ages. Improved overall survival occurred only below age 70 (hazard ratio [HR] 0.33 vs 0.94).
+> Current practice (not the book): Among 673 adults with advanced cancer, grade ≥3 irAE rates matched across ages. After grade ≥3 irAEs, overall survival improved only below age 70 (hazard ratio [HR] 0.33 vs 0.94) — Johns et al., J Geriatr Oncol 2021.
 
 Allogeneic **hematopoietic stem cell transplantation (HSCT)** was historically restricted to patients under age 50. By contrast, autologous HSCT for lymphoma and myeloma fits selected adults older than 70 years.
 
 **Reduced-intensity conditioning (RIC)** lowers transplant-related mortality and removes rigid age barriers. CGA and comorbidity scores guide eligibility. Older human leukocyte antigen (HLA)-matched sibling donors yield slightly fewer stem cells. Delirium occurs in up to 50% of allogeneic HSCT recipients.
 
-<p class="section-sources">Sources: <a href="?chapter=88#p1388">Hazzard pp1388–1391</a>; <a href="?chapter=90#p1416">Ch. 90 pp1416–1417</a>; Shahrokni et al. JAMA Netw Open 2020.</p>
+<p class="section-sources">Sources: <a href="?chapter=88#p1388">Hazzard pp1388–1391</a>; <a href="?chapter=90#p1416">Ch. 90 pp1416–1417</a>; Harrison 22e, pp. 701–702 (ADT response and adverse effects); Shahrokni et al. JAMA Netw Open 2020.</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;q=mcq-6ae30a391bf09c01f274cc21">Asked 1x · 2022</a></p>
 
 ## Palliative care, survivorship, and caregivers
@@ -301,9 +303,9 @@ Allogeneic **hematopoietic stem cell transplantation (HSCT)** was historically r
 
 **Palliative care** relieves cancer- and treatment-related symptoms alongside active therapy. It improves quality of life (QOL) for patients and caregivers. Older adults often underreport symptoms. In the book's cited oncology data, routine early symptom assessment and intervention can improve overall survival by around 5 months (book: "upwards of 5 months") without changing anticancer therapy.
 
-> Current practice (not the book): The 2024 ASCO guideline advises early interdisciplinary palliative care alongside active therapy. This applies to advanced solid tumors and hematologic malignancies, plus caregiver support.
+> Current practice (not the book): The 2024 ASCO guideline advises early interdisciplinary palliative care alongside active therapy. This applies to advanced solid tumors and hematologic malignancies, plus caregiver support — Sanders et al., J Clin Oncol 2024.
 
-Uncontrolled **nausea and vomiting** disrupt chemotherapy and rapidly precipitate dehydration and acute kidney injury. Nonpharmacologic care includes hydration, avoiding food odors, and smaller frequent meals. Offer cooler clear beverages and saltier rather than sweet low-fat foods. Give preventive antiemetics for chemotherapy, emetogenic oral drugs, site-dependent RT, and surgery, using corticosteroids across four receptor classes.
+Uncontrolled **nausea and vomiting** disrupt chemotherapy and rapidly precipitate dehydration and acute kidney injury. Nonpharmacologic care includes hydration, avoiding food odors, and smaller frequent meals. Offer cooler clear beverages and saltier rather than sweet low-fat foods. Antiemetics are routinely given for chemotherapy, many oral targeted drugs, RT depending on site, and surgery; corticosteroids are a useful adjunct to most regimens built on the four classes below.
 
 **Antiemetic drug classes, agents, and clinical notes**
 
@@ -314,7 +316,7 @@ Uncontrolled **nausea and vomiting** disrupt chemotherapy and rapidly precipitat
 | Benzodiazepines | Lorazepam | Adjunct for anticipatory or refractory nausea |
 | Serotonin (5-HT₃) antagonists | Ondansetron, **palonosetron**, dolasetron | Pooled analysis (171 adults ≥65): single intravenous (IV) palonosetron beat ondansetron and dolasetron |
 
-> Current practice (not the book): For non-chemotherapy nausea, metoclopramide and haloperidol are first-line, with olanzapine or methotrimeprazine second-line. Highly emetogenic chemotherapy adds neurokinin-1 (NK₁) antagonists and olanzapine.
+> Current practice (not the book): For nausea and vomiting in advanced cancer, metoclopramide and haloperidol are first-line, with methotrimeprazine or olanzapine second-line — Multinational Association of Supportive Care in Cancer (MASCC) guideline, 2021. Highly emetogenic chemotherapy adds neurokinin-1 (NK₁) antagonists and olanzapine — Harrison 22e, p. 509.
 
 Always prevent and treat **constipation** and severe obstipation using stool softeners and laxatives. Risk is highest with vincristine, vinblastine, thalidomide, and opioids.
 
@@ -330,7 +332,7 @@ Always prevent and treat **constipation** and severe obstipation using stool sof
 
 Increasing **physical activity and exercise** is among the most effective treatments. Psychosocial support, sleep therapy, and acupuncture also help. Hazzard also notes antidepressants, modafinil, corticosteroids, and methylphenidate.
 
-> Current practice (not the book): The 2024 ASCO and Society for Integrative Oncology (SIO) guideline advises exercise, CBT, and mindfulness. It rejects modafinil, L-carnitine, or antidepressants for fatigue alone, limiting steroids to end of life.
+> Current practice (not the book): The 2024 ASCO and Society for Integrative Oncology (SIO) guideline advises exercise, cognitive behavioral therapy (CBT), and mindfulness. It rejects modafinil, L-carnitine, or antidepressants for fatigue alone, limiting steroids to end of life — Bower et al., J Clin Oncol 2024.
 
 ### Depression, anorexia, cachexia, and end-of-life nutrition
 
@@ -344,7 +346,7 @@ Increasing **physical activity and exercise** is among the most effective treatm
 | Second-line | **Mirtazapine**, venlafaxine, bupropion | In depressed cancer patients, mirtazapine treats mood, appetite, and sleep in one drug with minimal side effects |
 | Third-line | Nortriptyline, desipramine; monoamine oxidase inhibitors (MAOIs) | Tricyclics reserved for severe melancholic depression (poorly tolerated); MAOIs limited by dietary and drug restrictions |
 
-> Current practice (not the book): Avoid paroxetine in older adults, even though Hazzard lists it. It causes strong anticholinergic effects, sedation, and orthostatic hypotension.
+> Current practice (not the book): Avoid paroxetine in older adults, even though Hazzard lists it. It causes strong anticholinergic effects, sedation, and orthostatic hypotension — AGS Beers Criteria, 2023.
 
 **Algorithm — evaluating and treating depression in older adults with cancer (p. 1392)**
 
@@ -355,18 +357,18 @@ yes: Start a first-line SSRI, or consider second-line mirtazapine when addressin
 no: Start a first-line SSRI (such as sertraline or citalopram), preferred over tricyclics in ischemic heart disease, conduction defects, BPH, or uncontrolled glaucoma (p. 1392)
 ```
 
-**Cancer cachexia** causes protein–calorie malnutrition, weight loss, and muscle wasting. It occurs most often in lung, pancreatic, and upper gastrointestinal tumors. It is less common in breast or lower gastrointestinal cancers. Hazzard lists oral corticosteroids, megestrol acetate, dronabinol, mirtazapine, olanzapine, and omega-3 fatty acids as studied appetite stimulants.
+**Cancer cachexia** causes protein–calorie malnutrition, weight loss, and muscle wasting. It occurs most often in lung, pancreatic, and upper gastrointestinal tumors. It is less common in breast or lower gastrointestinal cancers. Hazzard lists oral corticosteroids, megestrol acetate, dronabinol, mirtazapine, olanzapine, and omega-3 fatty acids as appetite stimulants tried in trials that were not specific to older patients.
 
 Treat reversible intake barriers before starting appetite stimulants. Common reversible causes include:
 
 - Gastritis and oral candidiasis.
 - Constipation, pain, and nausea.
 
-> Current practice (not the book): For anorexia without depression, mirtazapine 15 mg nightly showed no benefit over placebo. Low-dose olanzapine (2.5 mg nightly) is first-line pharmacotherapy.
+> Current practice (not the book): For cancer anorexia without depression, mirtazapine 15 mg nightly was no better than placebo for appetite — Hunter et al., J Pain Symptom Manage 2021.
 
-Near the end of life, educate families early about artificial nutrition. **Intravenous fluids, total parenteral nutrition (TPN), and tube feedings do not prolong life** in dying patients. Artificial hydration and feeding worsen pulmonary congestion, pneumonia, edema, and inflammatory pain. Natural dehydration and ketosis correlate with analgesia, while xerostomia responds to oral swabs or ice chips.
+Near the end of life, educate families early about artificial nutrition. **Intravenous fluids, total parenteral nutrition (TPN), and tube feedings do not prolong life** in dying patients. Adverse effects of artificial hydration and feeding in dying patients can include pulmonary congestion, pneumonia, edema, and inflammatory pain. Natural dehydration and ketosis correlate with analgesia, while xerostomia responds to oral swabs or ice chips.
 
-> Current practice (not the book): End-of-life dehydration can also cause cracked lips or oral candidiasis and may exacerbate opioid-induced delirium.
+> Current practice (not the book): End-of-life dehydration can also cause cracked lips or oral candidiasis and may exacerbate opioid-induced delirium — Harrison 22e, pp. 85, 91.
 
 ### Cancer survivorship and informal caregivers
 
@@ -376,9 +378,9 @@ Older adults represent a rapidly expanding share of cancer survivors. Cancer and
 - Myocardial infarction and congestive heart failure.
 - Second malignancies, organ late effects, and worse physical and mental HRQOL.
 
-Older patients depend heavily on informal family caregivers. Across the Organisation for Economic Co-operation and Development (OECD), about 70% of care-dependent older adults live at home. In Israel, that share reaches 95%.
+Older patients depend heavily on informal family caregivers. Across the Organisation for Economic Co-operation and Development (OECD), about 70% of care-dependent older adults are cared for at home. In Israel, that share reaches 95% (State Comptroller, special report on population aging, June 2026).
 
-Caregivers are often older themselves. Nearly **40%** report comorbidities and fair or poor health, plus worse anxiety, depression, and health behaviors. Crucially, caregiver burden raises patient all-cause mortality, hospitalizations, and inappropriate end-of-life care.
+Caregivers are often older themselves. Nearly **40%** report comorbidities and fair or poor health, plus worse anxiety, depression, and health behaviors. Caregiver burden is associated with higher patient all-cause mortality, hospitalizations, and inappropriate end-of-life care.
 
 <p class="section-sources">Sources: <a href="?chapter=88#p1391">Hazzard pp1391–1393</a>; <a href="?chapter=60#p930">Ch. 60 p930</a>; <a href="?chapter=81#p1263">Ch. 81 p1263</a></p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-1d48795cfd7c82a0d2603459,mcq-3f018bbcbb31f1f29b15dfb4,mcq-765f7737231c2578f2a85a38">Asked 3x · 2025, 2024</a></p>
@@ -401,19 +403,19 @@ Caregivers are often older themselves. Nearly **40%** report comorbidities and f
 | --- | --- | --- |
 | 17%–25% | Cancer depression prevalence (highest in lung cancer, older age) | 2025, 2024 |
 | 5q−, 7q− | Poor-prognosis AML karyotypes in older adults (with antecedent MDS) | 2025 |
-| 18–24 months | Typical first-line ADT response in metastatic prostate cancer (not curative) | 2022 |
-| 60%–70% / >50% | ADT PSA normalization (60–70%) and measurable regression (>50%) | 2022 |
-| **~10 y / >10 y** | Screening time to benefit: breast/CRC (~10 y), PSA (>10 y) | 2022 |
-| 0.4%–0.5%/year | Annual progression of Barrett esophagus to esophageal adenocarcinoma | 2021 |
-| 2.5-fold | Prostate cancer risk with 1 first-degree relative (greatest if relative <65 y) | 2020 |
-| ~10% | Hereditary prostate cancers (BRCA1/2, HOXB13, ATM) | 2020 |
+| 18–24 months | Typical first-line ADT response in metastatic prostate cancer (not curative; Ch. 90) | 2022 |
+| 60%–70% / >50% | ADT PSA normalization (60–70%) and measurable regression (>50%) (Harrison 22e) | 2022 |
+| **~10 y / >10 y** | Screening time to benefit: breast and colorectal (~10 y), PSA (>10 y) (Ch. 11) | 2022 |
+| 0.4%–0.5%/year | Annual progression of Barrett esophagus to esophageal adenocarcinoma (Harrison 22e) | 2021 |
+| 2.5-fold | Prostate cancer risk with 1 first-degree relative (greatest if relative <65 y) (Harrison 22e) | 2020 |
+| ~10% | Hereditary prostate cancers (BRCA1/2, HOXB13, ATM) (Ch. 90) | 2020 |
 | <5 years | Life expectancy where routine cancer screening is unlikely to benefit and may cause net harm | — |
 | G8 ≤14 / 17 | Positive brief screen needing full CGA (2–3 min) | — |
 | GFI ≥4 / 15 | Groningen Frailty Indicator positive screen needing full CGA | — |
 | VES-13 ≥3 / 10 | Vulnerable Elders Survey positive screen needing full CGA | — |
-| aCGA GDS ≥2; cog ≤6 | Triggers full GDS, full ADL/IADL (any deficit), or full MMSE | — |
+| aCGA GDS ≥2; cognitive ≤6 | Triggers full GDS, full ADL/IADL (any deficit), or full MMSE | — |
 | CARG 0–5 / 6–9 / 10–19 | Age ≥65 y grade 3–5 chemo toxicity: 30% / 52% / 83% | — |
-| CRASH 7%/33% vs 100%/93% | Age ≥70 y low vs high heme/nonheme severe chemo toxicity | — |
+| CRASH 7%/33% vs 100%/93% | Age ≥70 y low vs high risk: hematologic/nonhematologic severe chemotherapy toxicity | — |
 | −20% / −10.1% | Severe toxicity drop with CGA-guided action (GAP70+ / GAIN) | — |
 | +10%–15% | Possible enhancement of normal-tissue radiation effects in older adults | — |
 | 4–6 months | Hormonal therapy plus EBRT in intermediate-risk prostate cancer | — |
@@ -428,7 +430,7 @@ Caregivers are often older themselves. Nearly **40%** report comorbidities and f
 | Nearly 40% | Older cancer caregivers with comorbidities and fair/poor health | — |
 | Haloperidol (D₂) | Non-obstructive cancer nausea refractory to ondansetron and metoclopramide | 2024 |
 
-<p class="section-sources">Sources: <a href="?chapter=88#p1381">Hazzard pp. 1381–1393</a></p>
+<p class="section-sources">Sources: <a href="?chapter=88#p1381">Hazzard pp. 1381–1393</a>; <a href="?chapter=11#p158">Ch. 11</a>; <a href="?chapter=90#p1409">Ch. 90</a>; Harrison 22e, pp. 642, 695, 702</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-1d48795cfd7c82a0d2603459,mcq-68050a5cca6b5c86ca5a1754,mcq-3f018bbcbb31f1f29b15dfb4,mcq-765f7737231c2578f2a85a38,mcq-6ae30a391bf09c01f274cc21,mcq-ad6d7a87fc32ca548731a09f,mcq-7edac86c45eaf0d742915980,mcq-b6010174acb8db2434926ba0">Asked 8x · 2025, 2024, 2022, 2021, 2020</a></p>
 
 ## Israeli context
@@ -464,13 +466,13 @@ Related organ-specific oncology past-exam questions:
 
 <details class="study-self-check" data-check-key="88s:recall-2"><summary>How can loss of telomere function promote malignancy, and when does telomere shortening actually begin?</summary>
 
-<strong>Telomere loss drives instability and begins at birth</strong> (15–20 kb; >1 kb/year early), as unprotected ends cause oncogenic or tumor-suppressor mutations. (<a href="?chapter=88#p1383">p. 1383</a>)
+<strong>Telomere loss drives instability; Hazzard dates functional decline from age 30 at about 1% a year</strong>, as unprotected ends cause oncogenic or tumor-suppressor mutations (newer data show shortening from early childhood — Frenck 1998). (<a href="?chapter=88#p1383">p. 1383</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="88s:recall-3"><summary>Why is cellular senescence called "antagonistically pleiotropic," and what life-expectancy and time-to-benefit thresholds guide cancer screening?</summary>
 
-<strong>Senescence halts early tumors yet SASP fuels late cancer;</strong> screen only if life expectancy exceeds time to benefit (~10 yr mammography/CRC, >10 yr PSA). (<a href="?chapter=88#p1383">p. 1383</a>)
+<strong>Senescence halts early tumors yet SASP fuels late cancer;</strong> screen only if life expectancy exceeds time to benefit (~10 yr mammography/colorectal, >10 yr PSA). (<a href="?chapter=88#p1383">p. 1383</a>; <a href="?chapter=11#p161">Ch. 11 pp. 161–164</a>)
 
 </details>
 
@@ -528,9 +530,9 @@ Related organ-specific oncology past-exam questions:
 
 </details>
 
-<details class="study-self-check" data-check-key="88s:recall-13"><summary>Which drugs are preferred for refractory advanced-cancer nausea, cancer depression with cardiac disease/BPH/glaucoma, and depressed versus non-depressed cancer anorexia?</summary>
+<details class="study-self-check" data-check-key="88s:recall-13"><summary>Which drugs fit refractory advanced-cancer nausea, cancer depression with cardiac disease/BPH/glaucoma, and depression with poor appetite and sleep?</summary>
 
-<strong>Haloperidol (nausea), sertraline/citalopram (depression), mirtazapine (depressed), olanzapine 2.5 mg nightly (non-depressed anorexia),</strong> avoiding paroxetine and anticholinergic cardiac/BPH/glaucoma harm. (<a href="?chapter=88#p1391">p. 1391</a>)
+<strong>Haloperidol (nausea), an SSRI such as sertraline or citalopram (depression), mirtazapine (mood, appetite and sleep together),</strong> sparing tricyclic cardiac, prostate and glaucoma harm; Beers 2023 adds: avoid paroxetine. (<a href="?chapter=88#p1391">pp. 1391–1392</a>)
 
 </details>
 
@@ -542,7 +544,7 @@ Related organ-specific oncology past-exam questions:
 
 <details class="study-self-check" data-check-key="88s:recall-15"><summary>What accelerated-aging outcomes affect older cancer survivors, and how does caregiver burden impact patients and caregivers?</summary>
 
-<strong>Frailty, MI/CHF, disability, second cancers, poorer QoL; caregiver burden raises patient mortality,</strong> hospitalizations, and caregiver comorbidities (nearly 40%) and depression. (<a href="?chapter=88#p1393">p. 1393</a>)
+<strong>Frailty, MI/CHF, disability, second cancers, poorer QoL; caregiver burden is linked to higher patient mortality</strong> and hospitalizations, while caregivers carry comorbidities (nearly 40%) and depression. (<a href="?chapter=88#p1393">p. 1393</a>)
 
 </details>
 

@@ -10,11 +10,9 @@ Prostate cancer is the most common noncutaneous cancer in men, but far more men 
 
 Prostate cancer is the most common noncutaneous cancer in men. It is also a leading cause of cancer death. Risk rises exponentially with age, and the median age at presentation is 66 years.
 
-Men over 65 account for more than half of all diagnoses. They also account for 90% of prostate cancer deaths. Older age increases tumor detection, yet competing illnesses often determine survival.
+In Israel in 2022 it was the most common cancer in men aged 65 and older, at 483 new cases per 100,000, highest at ages 70 to 79 (606 per 100,000 at 70–74 and 597 at 75–79) — Brookdale, Persons 65+ in Israel Statistical Yearbook 2025, Table 2.13 (Israel National Cancer Registry).
 
-**The only undisputed risk factors are older age, African-American race, and a positive family history.** African-American men have a higher incidence than any other racial or ethnic group. They also present at a more advanced stage with higher-grade disease when matched for age.
-
-Lifetime diagnosis risk is 20.6% in African-American men versus 17.6% in White men. Lifetime risk of death is 4.7% versus 2.8%.
+**The only undisputed risk factors are older age, African-American race, and a positive family history.** African-American men have a higher incidence than any other racial or ethnic group. They are also more likely than White men to be diagnosed with and to die of prostate cancer.
 
 ### Hereditary and familial risk
 
@@ -22,11 +20,11 @@ About 10% of prostate cancers are hereditary. Hereditary tumors appear 6 to 7 ye
 
 Germline variants in BRCA1, BRCA2, HOXB13, or ATM identify high-risk families. Up to 6% of unselected patients carry BRCA1 or BRCA2 variants. The IMPACT trial stands for Identification of Men With a Genetic Predisposition to Prostate Cancer. Only BRCA2 carriers showed higher incidence, younger onset, and more clinically significant tumors.
 
-Ask about family history at the first visit. Ask even when a man has no urinary symptoms. One affected first-degree relative raises risk 2.5-fold. Two or more affected relatives or diagnosis before age 65 raise risk further.
+Ask about family history at the first visit, even when a man has no urinary symptoms. In the 2023 American Urological Association (AUA)/Society of Urologic Oncology (SUO) guideline, two or more affected first-degree relatives carry a four-fold relative risk.
 
 ### Diet, lifestyle and other exposures
 
-Evidence remains inconsistent for dietary, hormonal, inflammatory, infectious, and occupational factors. Disease is more common in Western and northern European countries. Migration from Asia raises risk alongside dietary shifts and higher prostate-specific antigen (PSA) screening.
+Evidence remains inconsistent for dietary, hormonal, inflammatory, infectious, and occupational factors. Disease is more common in Western and northern European countries. Asian men who migrate to the West and switch from a low-fat to a high-fat diet show rising risk.
 
 - **Protective diet:** High tomato intake lowered risk by 10% to 20% in a 21-study meta-analysis, especially cooked tomatoes. Fish, green tea, and soy may also protect.
 - **Higher-risk diet:** Total fat, saturated fat, alpha-linolenic acid, and cooked red meat are linked to higher risk.
@@ -40,9 +38,9 @@ Evidence remains inconsistent for dietary, hormonal, inflammatory, infectious, a
 
 **No drug or food supplement is approved for prostate cancer prevention.** Both 5-alpha-reductase inhibitors and antioxidant supplements failed to gain chemoprevention approval. Trials showed either higher high-grade cancer rates or no benefit.
 
-Finasteride and dutasteride block 5-alpha-reductase, the enzyme converting testosterone to dihydrotestosterone. Finasteride was tested in PCPT, and dutasteride in the Reduction by Dutasteride of Prostate Cancer Events (REDUCE) trial. Both randomized placebo-controlled trials reduced overall diagnoses, mostly low-risk tumors. Yet both showed an apparent increase in high-grade cancers.
+Finasteride and dutasteride block 5-alpha-reductase, the enzyme converting testosterone to dihydrotestosterone. Finasteride was tested in PCPT, and dutasteride in the Reduction by Dutasteride of Prostate Cancer Events (REDUCE) trial. Both randomized placebo-controlled trials reduced overall diagnoses. Yet both showed an apparent increase in high-grade cancers.
 
-Regulators warn against using 5-alpha-reductase inhibitors for prevention. In PCPT, Gleason 8 to 10 tumors occurred in 1.8% on finasteride versus 1.1% on placebo.
+Regulators therefore warn that 5-alpha-reductase inhibitors may increase the risk of more serious prostate cancers. They are not approved for prevention.
 
 The Selenium and Vitamin E Cancer Prevention Trial (SELECT) tested selenium and vitamin E in healthy men. Investigators stopped the trial early in 2008 after interim analysis showed no benefit, alone or combined. By 2011, extended follow-up showed significantly more prostate cancers with vitamin E alone than with placebo.
 
@@ -60,11 +58,11 @@ More localized tumors and longer survival from diagnosis do not prove screening 
 
 ### Randomized screening trials
 
-In the PLCO trial, over 76,000 men aged 55 to 74 received annual screening or usual care. PLCO stands for Prostate, Lung, Colorectal, and Ovarian Cancer. Screened men had 22% more diagnoses at 7 years, with no mortality difference at 7 or 10 years. At nearly 17 years, mortality remained unchanged (relative risk 0.93), despite more low-grade and fewer high-grade cancers.
+In the PLCO trial, over 76,000 men aged 55 to 74 received annual screening or usual care. PLCO stands for Prostate, Lung, Colorectal, and Ovarian Cancer. Screened men had 22% more diagnoses at 7 years, with no mortality difference at 7 or 10 years. At a median of nearly 17 years, prostate cancer mortality still did not differ (rate ratio 0.93), with more Gleason 2–6 and fewer Gleason 8–10 cancers in the screened arm (extended follow-up, Pinsky, BJU Int 2019).
 
 The European Randomized Study of Screening for Prostate Cancer (ERSPC) enrolled over 180,000 men aged 50 to 74. At 13 years, screening cut prostate cancer mortality by 20% relative risk without lowering all-cause mortality. Preventing one death required 742 invitations.
 
-At 23 years in ages 55 to 69, ERSPC mortality fell 13% (rate ratio 0.87). This prevented one death per 456 men invited and 12 diagnosed. In the CAP trial, one PSA test at ages 50 to 69 did not lower 10-year mortality. CAP stands for Cluster Randomized Trial of PSA Testing for Prostate Cancer.
+At a median of 23 years in the core group aged 55 to 69, ERSPC prostate cancer mortality was 13% lower (rate ratio 0.87). This prevented one death per 456 men invited and per 12 men diagnosed (23-year update, Roobol, N Engl J Med 2025). In the CAP trial, one PSA test at ages 50 to 69 did not lower 10-year mortality. CAP stands for Cluster Randomized Trial of PSA Testing for Prostate Cancer.
 
 Stopping screening at age 69 instead of 74 was modeled to cut lives saved by 27%. At the same time, stopping at 69 halves overdiagnosis. Systematic screening also causes less overdiagnosis and lower cancer mortality than opportunistic testing.
 
@@ -74,28 +72,26 @@ Stopping screening at age 69 instead of 74 was modeled to cut lives saved by 27%
 
 <a href="?chapter=90#book-table-90-1">Table 90-1</a>
 
-Israel's Ministry of Health (MoH) advises against routine population PSA screening. A man and his physician may decide together using personal and family history. Hazzard's table compares earlier organizational policies, which excluded men at elevated genetic or racial risk.
+The Israeli Ministry of Health (MoH) list of periodic checks for older adults does not include PSA, so there is no routine population PSA screening (see the Israeli context block). Hazzard's table compares earlier organizational policies, which excluded men at elevated genetic or racial risk.
 
-- **American Urological Association (AUA) 2018:** Shared decision-making at ages 55 to 69, preferring intervals of 2 or more years. Avoid screening above age 70 if life expectancy is under 10 to 15 years.
+- **AUA 2018:** Shared decision-making at ages 55 to 69, preferring intervals of 2 or more years. Avoid screening above age 70 if life expectancy is under 10 to 15 years.
 - **National Comprehensive Cancer Network (NCCN):** Offer PSA testing after age 75 only in very healthy men with minimal comorbidity. Aim to catch aggressive tumors.
 
-> Current practice (not the book): AUA/Society of Urologic Oncology (SUO) advise PSA screening every 2 to 4 years at ages 50–69. Offer baseline testing at 40–45 for high-risk men, and stop by health rather than age 70.
+> Current practice (not the book): AUA/SUO advise PSA screening every 2 to 4 years at ages 50–69. Offer baseline testing at 40–45 for high-risk men, and stop by health rather than age 70.
 
 **Screening requires an active discussion of health and treatment goals.** Tell men with a life expectancy below 10 to 15 years that screening may offer no benefit. Encourage screening in younger African-American men, men with a family history, and BRCA2 carriers. Before ordering a test, confirm whether the man would accept a biopsy or curative therapy.
 
-Screening age limits never apply to symptomatic patients. Order a prompt PSA test and diagnostic workup for any man with these findings:
+Screening age limits never apply to symptomatic patients. Check PSA as part of the initial evaluation of any man with these findings, because hormonal therapy can bring significant improvement:
 
 - Bone pain
 - Hypercalcemia
 - Symptomatic pelvic lymphadenopathy
-- New neurologic signs
-- An abnormal prostate examination
 
 <p class="section-sources">Sources: <a href="?chapter=90#p1411">Hazzard p. 1411–1412</a>, <a href="?chapter=90#p1416">p. 1416</a></p>
 
 ## PSA, biopsy and Gleason grading
 
-PSA is prostate-specific rather than cancer-specific, so BPH, inflammation, and infection also elevate it. At the 4 ng/mL cutoff, 15% of men with normal PSA harbor cancer, and 2% have high-grade disease. No PSA value lowers cancer risk to zero. PSA detects earlier and smaller tumors than DRE, which lacks validation as a standalone screening test.
+PSA is prostate-specific rather than cancer-specific, so BPH, inflammation, and infection also elevate it. At the 4 ng/mL cutoff, 15% of men with normal PSA harbor cancer, and 2% have high-grade disease. No PSA value lowers cancer risk to zero. PSA is more sensitive than DRE, detecting more cancers at an earlier stage and smaller size.
 
 When total PSA is 4 to 10 ng/mL, a lower free-to-total PSA ratio points toward cancer. Evaluate a rapid PSA doubling time even when the value stays below 4 ng/mL. A PSA velocity of 2 ng/mL or more in the year before surgery predicts biochemical recurrence. It also predicts cancer-specific death and overall mortality.
 
@@ -120,7 +116,7 @@ An abnormal PSA or DRE leads to a transrectal or transperineal ultrasound-guided
 **How to read prostate cancer Grade Groups (1–5) and Gleason scores**
 
 - **Indolent vs high-grade ladder:** **Group 1** = Gleason ≤6 (lowest score reported today is 6, never 2–5); **Group 4** = Gleason 8; **Group 5** = Gleason 9–10.
-- **Critical exam split (Gleason 7):** **Group 2 (3 + 4 = 7)** has a much better prognosis than **Group 3 (4 + 3 = 7)** because the **first (primary) pattern** drives prognosis.
+- **Critical exam split (Gleason 7):** **Group 2 (3 + 4 = 7)** has a better prognosis than **Group 3 (4 + 3 = 7)** because the **first (primary) pattern** drives prognosis.
 
 <p class="section-sources">Sources: <a href="?chapter=90#p1412">Hazzard p. 1412–1413</a></p>
 
@@ -141,11 +137,11 @@ Risk stratification combines clinical T stage, grade group, PSA, and biopsy core
 | High | T3a, grade group 4–5, or PSA > 20 ng/mL | Bone scan and pelvic/abdominal imaging |
 | Very high | T3b–T4, primary Gleason pattern 5, or > 4 cores with grade group 4–5 | Bone scan and pelvic/abdominal imaging |
 
-**How to read prostate cancer risk groups (Table 90-2)**
+**How to read prostate cancer risk groups**
 
 - **Very low / Low (Grade Group 1, PSA <10, T1–T2a):** no staging imaging needed (very low further requires T1c, <3 positive cores ≤50%, PSA density <0.15).
-- **Favorable vs Unfavorable intermediate:** favorable has **1** intermediate factor (T2b–T2c, GG 2, or PSA 10–20) with **<50%** positive cores; **2–3 factors**, **GG 3 (4+3)**, or **≥50% positive cores** pushes into unfavorable intermediate.
-- **High / Very high & imaging update:** T3a, GG 4–5, or PSA >20 defines high risk (T3b–T4, primary Gleason 5, or >4 GG 4–5 cores = very high); current practice omits routine CT/bone scan in low/intermediate risk and uses **PSMA PET/CT** for **GG ≥3**.
+- **Favorable vs Unfavorable intermediate:** favorable has **1** intermediate factor (T2b–T2c, grade group 2, or PSA 10–20) with **<50%** positive cores; **2–3 factors**, **grade group 3 (4 + 3)**, or **≥50% positive cores** pushes into unfavorable intermediate.
+- **High / Very high:** T3a, grade group 4–5, or PSA >20 defines high risk (T3b–T4, primary Gleason 5, or >4 cores of grade group 4–5 = very high); both get a bone scan plus pelvic and abdominal imaging.
 
 > Current practice (not the book): Omit routine CT and bone scans in asymptomatic low- or intermediate-risk disease. Use PSMA PET/CT as state-of-the-art staging for grade group 3 or higher.
 
@@ -162,7 +158,7 @@ Biochemical recurrence after local therapy may be cured with salvage radiation, 
 ```flow
 Biopsy-confirmed prostate cancer: stratify risk by T stage, grade group, PSA, and positive cores, and weigh life expectancy, comorbidities, and preferences (p. 1412)
 Very-low or low-risk localized disease (p. 1414)?
-yes: Prefer active surveillance (scheduled PSA, DRE, and repeat biopsy for curative intent) or watchful waiting (limited life expectancy), or offer local therapy (RP, EBRT, or brachytherapy if prostate <60 g) by patient preference (pp. 1414–1415)
+yes: Offer active surveillance (scheduled PSA, DRE, and repeat biopsy for curative intent) or watchful waiting (limited life expectancy), or local therapy (radical prostatectomy [RP], external beam radiation therapy [EBRT], or brachytherapy if prostate <60 g) by patient preference (pp. 1414–1415)
 no: Intermediate- to very-high-risk disease, stage appropriately and treat with RP (life expectancy >10 y) or EBRT plus ADT (4 to 6 mo intermediate, 2 to 3 y high risk); consider watchful waiting in asymptomatic high-risk men only if life expectancy ≤5 y (p. 1414)
 ```
 
@@ -172,7 +168,7 @@ no: Intermediate- to very-high-risk disease, stage appropriately and treat with 
 
 **Observation encompasses two distinct strategies with different goals and monitoring intensity.** Watchful waiting defers treatment until symptoms arise and aims for palliation without routine surveillance. Active surveillance monitors closely with the intent to deliver curative therapy if the tumor progresses.
 
-In one randomized trial, watchful waiting until symptoms shortened survival and increased complications. Because PSA detects cancer 5 to 15 years earlier than DRE, T1c tumors often achieve over 20-year disease-specific survival. In 300 men (mean age 72) with localized disease, 15-year survival matched between deferred and immediate treatment. Delaying therapy until symptoms causes more of these complications:
+A later study found longer overall survival with immediate treatment and more complications when treatment was deferred until symptoms. Because PSA detects cancer 5 to 15 years earlier than DRE, T1c tumors managed by watchful waiting may have better than 20-year disease-specific survival. In 300 men (mean age 72) with localized disease, 15-year survival matched between deferred and immediate treatment. Delaying therapy until symptoms causes more of these complications:
 
 - Bone pain
 - Pathologic fractures
@@ -183,7 +179,7 @@ Hazzard cites earlier AUA guidance using a 5-year life expectancy threshold for 
 
 > Current practice (not the book): AUA and American Society for Radiation Oncology (ASTRO) advise watchful waiting for asymptomatic men with limited life expectancy. Judge life expectancy individually rather than by a 5-year threshold.
 
-For active surveillance, Hazzard describes PSA checks every 3 months, DRE every 6 months, and yearly repeat biopsy. Progression is signaled by PSA doubling time under 3 years, primary Gleason 4 or 5, or more positive cores. Careful monitoring carries a small risk of missing cure, yet remains a practical compromise for low-risk disease.
+For active surveillance, Hazzard describes PSA checks every 3 months, DRE every 6 months, and repeat biopsy as PSA and DRE warrant, as often as yearly. Progression is signaled by PSA doubling time under 3 years, primary Gleason 4 or 5, or more positive cores. Careful monitoring carries a small risk of missing cure, yet remains a practical compromise for low-risk disease.
 
 > Current practice (not the book): Active surveillance is preferred for low-risk disease. Check PSA at most every 6 months, DRE every 1 to 2 years, and use mpMRI for periodic biopsies.
 
@@ -193,7 +189,7 @@ For active surveillance, Hazzard describes PSA checks every 3 months, DRE every 
 
 ### Radical prostatectomy
 
-Radical prostatectomy (RP) removes the prostate and seminal vesicles. **It suits men with organ-confined disease, a life expectancy over 10 years, and no surgical contraindication.** Outcomes improve with high-volume surgeons. Robotic and laparoscopic approaches match open surgery in cancer control, continence, and erectile recovery.
+Radical prostatectomy (RP) removes the prostate and seminal vesicles. **It suits men with organ-confined disease, a life expectancy over 10 years, and no surgical contraindication.** Outcomes improve with high-volume surgeons. In experienced hands, robotic and laparoscopic approaches are comparable to open surgery and may involve less morbidity.
 
 Neoadjuvant hormonal therapy before RP offers no benefit. RP provides full gland pathology, upgrading nearly 50% of biopsy Gleason 6 cancers to Gleason 7 or higher. Always weigh baseline continence and sexual function before surgery.
 
@@ -205,17 +201,19 @@ Hazzard specifies 70 to 75 Gy in 35 to 41 fractions for low risk. Intermediate a
 
 > Current practice (not the book): Give dose-escalated (> 78 Gy) or hypofractionated EBRT (5–26 fractions). Omit ADT in low or favorable intermediate risk, give 4–6 months for unfavorable intermediate, and 18–36 months for high risk.
 
-**Relative contraindications to EBRT are active collagen vascular disease, inflammatory bowel disease, and microvascular damage from hypertension or diabetes.** Adjacent bowel vulnerability makes inflammatory bowel disease a key factor against EBRT, though individualized decisions remain possible. In contemporary series, late grade 3 or worse bowel toxicity stayed below 5% in all but one study.
+**Relative contraindications to EBRT are active collagen vascular disease, inflammatory bowel disease, and microvascular damage from hypertension or diabetes.**
+
+> Current practice (not the book): In a systematic review of 12 retrospective studies (194 men with inflammatory bowel disease, mostly brachytherapy-based treatment), late grade 3 or worse bowel toxicity stayed below 5% in all but one study — Trotta, Pract Radiat Oncol 2023.
 
 ### Brachytherapy
 
-Brachytherapy implants radioactive iodine-125 or palladium-103 seeds in a single procedure under general anesthesia. As monotherapy, it fits low-risk disease with a prostate smaller than 60 g. Intermediate-risk patients often add 40 to 50 Gy of EBRT, while high-risk patients are poor candidates. Irritative urinary symptoms can persist for months, and complications rise after prior transurethral resection of the prostate (TURP).
+Brachytherapy implants radioactive iodine-125 or palladium-103 seeds in a single procedure under general anesthesia. As monotherapy, it fits low-risk disease with a prostate smaller than 60 g. Intermediate-risk patients often add 40 to 50 Gy of EBRT, while high-risk patients are poor candidates.
 
 > Current practice (not the book): EBRT combined with a brachytherapy boost plus ADT is an option for unfavorable intermediate- and high-risk disease.
 
 ### Choosing among local treatments
 
-No definitive randomized trials prove one local modality superior. A 2991-patient review showed similar 5-year biochemical relapse-free survival across all three treatments. Choice therefore hinges on surgical fitness, treatment logistics, and expected toxicity. Primary care physicians often refer patients to both urology and radiation oncology to compare options.
+No definitive randomized trials prove one local modality superior. A 2991-patient review showed similar 5-year biochemical relapse-free survival across all three treatments. Choice therefore hinges on surgical fitness, treatment logistics, and expected toxicity. Primary care physicians may refer patients to both urology and radiation oncology to compare options.
 
 **Local prostate cancer treatments and adverse effects**
 
@@ -223,23 +221,23 @@ No definitive randomized trials prove one local modality superior. A 2991-patien
 | --- | --- | --- |
 | Radical prostatectomy | Single surgery; requires pelvic surgical fitness | Primary risk is urinary incontinence (varies by surgeon); impotence up to 50% |
 | External beam radiation therapy | Daily visits for 8 to 9 weeks (conventional) | Short-term bladder irritation, rare incontinence, bowel dysfunction, delayed impotence (up to 50%) |
-| Brachytherapy | Single outpatient anesthesia procedure; prostate < 60 g | Months of urinary frequency/urgency; impotence up to 50% |
+| Brachytherapy | Single procedure under general anesthesia; prostate < 60 g | Impotence up to 50% |
 
 <p class="section-sources">Sources: <a href="?chapter=90#p1414">Hazzard p. 1414–1415</a></p>
 
 ## Primary androgen deprivation and adjuvant therapy
 
-Some men with unfavorable features or aversion to local therapy choose primary hormonal therapy. This occurred in 12.5% of men in a large outcomes cohort. However, primary ADT offers no cure and lacks strong outcome evidence.
+Some men with unfavorable features or aversion to local therapy choose primary hormonal therapy. However, primary ADT offers no chance of cure, and evidence on its outcomes is scant.
 
-The European Association of Urology (EAU) discourages ADT monotherapy in asymptomatic men. EAU reserves it for locally advanced disease with one of these features:
+The European Association of Urology (EAU) discourages ADT monotherapy in asymptomatic men. EAU reserves it for locally advanced disease in men unwilling or unable to have any local treatment, with one of these features:
 
 - PSA doubling time under 12 months plus PSA above 50 ng/mL
 - Poor differentiation
 - Troublesome local symptoms
 
-There is no standard adjuvant chemotherapy after local therapy. Adjuvant ADT is standard alongside EBRT for high-risk and selected intermediate-risk disease, meaning unfavorable intermediate today. After RP, adjuvant ADT is used only for node-positive disease.
+There is no standard adjuvant chemotherapy after local therapy. Hazzard calls adjuvant ADT standard alongside EBRT for intermediate- and high-risk disease; current practice limits it to unfavorable intermediate risk among intermediate-risk men. After RP, adjuvant ADT is used only for node-positive disease.
 
-After complete RP, PSA should become undetectable within about 6 weeks. A persistently detectable PSA signals residual cancer. It warrants salvage EBRT, with or without ADT, or ADT alone.
+After RP, PSA should fall to an undetectable level. A persistently detectable PSA signals residual cancer. It warrants evaluation for salvage EBRT, with or without ADT, or ADT alone.
 
 <p class="section-sources">Sources: <a href="?chapter=90#p1415">Hazzard p. 1415</a></p>
 
@@ -266,7 +264,7 @@ Within 9 years | 96% | p. 1415
 
 **Timing and PSA kinetics distinguish local relapse from occult metastases.** Local recurrence typically emerges 1 to 3 years after therapy with a slowly rising PSA or new DRE finding. Relapse within 6 months points to pre-existing metastatic disease unlikely to respond to local salvage.
 
-A PSA doubling time of 3 months or less predicts prostate cancer death. A doubling time of 14 months or longer carries low risk. PSMA or fluciclovine PET/CT can localize low-volume relapse if results guide care.
+A PSA doubling time of 3 months or less predicts prostate cancer death after either RP or EBRT. The 2019 EAU imaging guidelines recommend PSMA PET/CT early after initial treatment if the result will change management.
 
 Early salvage EBRT cures 20% to 25% of men with local recurrence after RP. Men who relapse after definitive EBRT are candidates for ADT, observation, or selected salvage prostatectomy. Favorable predictors for salvage EBRT after RP include:
 
@@ -281,9 +279,9 @@ Early salvage EBRT cures 20% to 25% of men with local recurrence after RP. Men w
 
 **Suspect spinal cord compression in any man with prostate cancer and new back pain.** Severe back pain typically precedes neurologic signs by weeks or months. Ask directly about leg weakness, gait changes, sensory loss, and bladder or bowel dysfunction.
 
-A normal neurologic examination must never delay definitive spinal imaging. Whole-spine MRI is preferred over CT myelography, because plain radiographs and bone scans cannot reliably show epidural tumor. Start corticosteroids on clinical suspicion, typically dexamethasone 10 mg intravenously before imaging, and continue until compression is ruled out.
+A normal neurologic examination must never delay a definitive study, preferably MRI or CT myelography. Start corticosteroids on clinical suspicion and continue them until compression is ruled out.
 
-A positive bone scan with pain in a weight-bearing bone requires plain radiographs to evaluate an impending pathologic fracture. Keep the patient non-weight-bearing and obtain immediate orthopedic surgical and radiation oncology consultations. Begin analgesia promptly, recognizing that opioid pain relief does not make weight-bearing safe.
+A positive bone scan with pain in a weight-bearing bone requires plain radiographs to evaluate an impending pathologic fracture. Keep the patient non-weight-bearing and obtain immediate orthopedic surgical and radiation oncology consultations.
 
 **Algorithm — urgent bone emergencies in advanced prostate cancer (p. 1416)**
 
@@ -319,7 +317,7 @@ An LHRH agonist causes an initial testosterone flare that can worsen bone pain, 
 
 Orchiectomy is an underused outpatient option with minimal morbidity. It gave better perceived sexual function than agonists in one cohort. The first ADT response typically lasts 18 to 24 months, or longer in biochemical relapse alone. LHRH agonists usually continue during later therapies.
 
-Intermittent ADT matched continuous therapy for overall survival in two trials. However, it remains unproven alongside newer hormonal agents in metastatic disease.
+Intermittent ADT matched continuous therapy for overall survival in two trials. Quality-of-life indicators were better with intermittent therapy in one trial.
 
 ### Metastatic hormone-sensitive disease
 
@@ -327,16 +325,16 @@ Intermittent ADT matched continuous therapy for overall survival in two trials. 
 
 ### Adverse effects and bone health on ADT
 
-ADT causes systemic metabolic, sexual, musculoskeletal, and neurocognitive adverse effects. Gynecomastia or nipple tenderness can be curtailed early with brief subareolar electron-beam radiation. Common adverse effects of ADT include:
+ADT causes vasomotor, sexual, metabolic, and bone adverse effects. Breast enlargement can be curtailed, though not reversed, by a few electron-beam treatments under the areola. Common adverse effects of ADT include:
 
-- Hot flashes, insomnia, fatigue, and cognitive or mood changes
+- Hot flashes and insomnia
 - Decreased libido and erectile dysfunction
-- Weight gain, diabetes, and cardiovascular events
-- Muscle loss and anemia
+- Weight gain or fluid retention, diabetes, and cardiovascular events
+- Breast enlargement or nipple tenderness
 
 Antiandrogens require liver function monitoring at 1 month and every 3 months thereafter. Estrogens fell out of favor due to thromboembolism and myocardial infarction.
 
-ADT accelerates bone loss by 2% to 3% yearly at the hip and spine and raises fracture risk. Separate osteoporosis prevention from metastatic skeletal-event therapy. Hazzard advises daily calcium 500 mg, vitamin D 400 international units (IU), and bone mineral density (BMD) testing. Hazzard also recommends oral bisphosphonates for osteopenia or osteoporosis.
+ADT accelerates bone loss by 2% to 3% yearly at the hip and spine and raises fracture risk. Separate osteoporosis prevention from metastatic skeletal-event therapy. Hazzard advises daily calcium 500 mg, vitamin D 400 international units (IU), and bone mineral density (BMD) testing. Hazzard also advises considering oral bisphosphonates for osteopenia or osteoporosis.
 
 > Current practice (not the book): Assess BMD and Fracture Risk Assessment Tool (FRAX). Give 1000–1200 mg/day calcium (1200 mg at 71+) and 800–1000 IU/day vitamin D. Add a bisphosphonate or denosumab 60 mg 6-monthly for high risk.
 
@@ -352,17 +350,17 @@ For men on combined androgen blockade, withdraw the antiandrogen first, though r
 
 ### Chemotherapy
 
-Docetaxel was the first chemotherapy proven to prolong survival in CRPC and remains first-line chemotherapy. Mitoxantrone with prednisone palliates bone pain without improving survival. Cabazitaxel, a semisynthetic taxane, supplanted mitoxantrone after improving survival post-docetaxel and now serves as third-line therapy. Taxanes cause sensory peripheral neuropathy.
+Docetaxel was the first chemotherapy proven to prolong survival in CRPC and remains first-line chemotherapy. Mitoxantrone with prednisone palliates bone pain without improving survival. Cabazitaxel, a semisynthetic taxane, improved survival over mitoxantrone after docetaxel and replaced it as second-line chemotherapy; mitoxantrone is now third-line.
 
 ### Radium-223, sipuleucel-T and PARP inhibitors
 
 | Agent | Role in metastatic CRPC (mCRPC) | Key toxicities and caveats |
 | --- | --- | --- |
 | Abiraterone (+ prednisone) | Irreversible CYP17 inhibitor; improves survival and delays skeletal-related events (SREs) | Mineralocorticoid excess: edema (31%), hypokalemia (17%), hypertension (10%); liver and cardiac monitoring |
-| Enzalutamide | Androgen-receptor antagonist given without prednisone; improves survival | Fatigue, headache, hot flashes; seizures in ~1% (0.6% across trials, 2.2% if predisposed; stop permanently) |
-| Radium-223 | Bone-seeking alpha emitter for symptomatic bone metastases without visceral disease; +3.6 months survival | Delays first SRE; never combine with abiraterone plus prednisone due to excess fractures |
+| Enzalutamide | Androgen-receptor antagonist given without prednisone; improves survival | Fatigue, headache, hot flashes; seizures in ~1% (use with caution in seizure disorder) |
+| Radium-223 | Bone-seeking alpha emitter for bone metastases; +3.6 months median survival in one trial | Delays first SRE and improves pain; adding it to abiraterone plus prednisone gave more fractures without benefit |
 | Sipuleucel-T | Autologous cellular immunotherapy for asymptomatic or minimally symptomatic mCRPC; +4.1 months survival | Three leukapheresis infusions; prolongs survival without lowering PSA or changing progression-free survival |
-| Poly (ADP-ribose) polymerase (PARP) inhibitors | Olaparib for homologous recombination repair (HRR)-mutated mCRPC; rucaparib for BRCA-mutated disease | Anemia, nausea, decreased appetite, fatigue; combinations (olaparib + abiraterone, talazoparib + enzalutamide) also approved |
+| Poly (ADP-ribose) polymerase (PARP) inhibitors | Olaparib for homologous recombination repair (HRR)-mutated mCRPC; rucaparib for BRCA-mutated disease | Anemia, nausea, decreased appetite, fatigue |
 
 > Current practice (not the book): Lutetium-177 vipivotide tetraxetan prolongs survival in PSMA-positive mCRPC. PARP-inhibitor combinations (olaparib with abiraterone, or talazoparib with enzalutamide) are also approved options.
 
@@ -370,9 +368,9 @@ Docetaxel was the first chemotherapy proven to prolong survival in CRPC and rema
 
 ## Bone-targeting agents: zoledronic acid and denosumab
 
-**Of the bisphosphonates tested in advanced prostate cancer, only zoledronic acid is proven effective against bone metastases.** Both zoledronic acid and denosumab reduce skeletal-related events in mCRPC with bone metastases without lowering PSA. Skeletal-related events include pathologic fracture, spinal cord compression, and bone radiation or surgery. Neither agent alters survival, and pamidronate is not a preferred substitute in renal failure.
+**Of the bisphosphonates tested in advanced prostate cancer, only zoledronic acid is proven effective against bone metastases.** Denosumab proved noninferior to zoledronic acid for preventing skeletal-related events in mCRPC. Skeletal-related events include pathologic fracture, spinal cord compression, and bone radiation or surgery. Pamidronate lacks this evidence, so it is not a preferred substitute in renal failure.
 
-In the Cancer and Leukemia Group B (CALGB) 90202 trial, early zoledronic acid failed in castration-sensitive disease. It did not reduce skeletal-related events. Separate four goals clearly:
+In the Cancer and Leukemia Group B (CALGB) 90202 trial, early zoledronic acid failed in castration-sensitive disease (Smith, J Clin Oncol 2014; not in Hazzard). It did not delay the first skeletal-related event. Separate four goals clearly:
 
 - Osteoporosis prevention during ADT
 - Skeletal-related event (SRE) reduction in mCRPC
@@ -389,6 +387,8 @@ In the Cancer and Leukemia Group B (CALGB) 90202 trial, early zoledronic acid fa
 | Supportive measures | Hold for creatinine rise ≥ 0.5 mg/dL (44 µmol/L) or ≥ 1.0 mg/dL (88 µmol/L) if baseline abnormal; daily calcium 500 mg, vitamin D 400 IU | Correct hypocalcemia first; give calcium and vitamin D; monitor calcium closely in early weeks |
 | Osteonecrosis of the jaw | ~1% in head-to-head trial; dental exam before starting | ~2% in head-to-head trial; avoid invasive dental procedures |
 
+Doses, renal rules, trial medians and jaw rates in this table come from the drug labels and the head-to-head trial (Fizazi, Lancet 2011), not Hazzard. Hazzard calls denosumab safe in renal insufficiency (see Book quirks).
+
 > Current practice (not the book): Neither agent is safe without renal safeguards. Dose-adjust or avoid zoledronic acid below 60 or 30 mL/min. Avoid or closely supervise denosumab below 30 mL/min for fatal hypocalcemia, and reserve zoledronic acid for mCRPC.
 
 <p class="section-sources">Sources: <a href="?chapter=90#p1416">Hazzard p. 1416–1419</a></p>
@@ -397,7 +397,7 @@ In the Cancer and Leukemia Group B (CALGB) 90202 trial, early zoledronic acid fa
 
 **Bone metastases cause frequent, severe pain in advanced prostate cancer and require close monitoring.** Nonsteroidal anti-inflammatory drugs (NSAIDs) and opioids, alone or combined, control bone pain effectively. Start older men on low opioid doses, titrate carefully, and prevent constipation aggressively with scheduled laxatives.
 
-Refer men with one or two severely painful sites, or neurologic compromise, for palliative EBRT. Courses of 1 to 10 fractions give durable pain relief in 80% to 90% of patients. Relief can start within 48 hours, while maximal benefit takes up to 2 weeks after treatment ends.
+Refer men with one or two severely painful sites, poorly controlled by opioids or needing unacceptably high doses, for palliative EBRT, which also helps prevent impending pathologic fracture. Courses of 1 to 10 fractions give durable pain relief in 80% to 90% of patients. Relief can start within 48 hours, while maximal benefit takes up to 2 weeks after treatment ends.
 
 Systemic radioisotopes palliate widespread painful bone metastases refractory to opioids or chemotherapy. The beta emitters strontium-89 and samarium-153 relieve pain without extending survival, causing significant myelosuppression and thrombocytopenia. In contrast, the alpha emitter radium-223 delivers higher energy over a shorter range. It improves pain and prolongs survival in mCRPC with fewer hematologic side effects.
 
@@ -417,22 +417,22 @@ Systemic radioisotopes palliate widespread painful bone metastases refractory to
 
 | Number | What it means | Asked? |
 | --- | --- | --- |
-| > 10–15 years | Minimum life expectancy for shared PSA screening decision | — |
-| PSA 4 ng/mL | Classic screening cutoff; 15% below cutoff still harbor cancer | — |
-| Gleason < 6 | Scores below 6 are no longer assigned | — |
-| PSA < 10 ng/mL; < 3 cores | Very low risk (with T1c, grade group 1, ≤ 50%/core) | — |
-| < 0.15 ng/mL/cc | PSA density cutoff for very-low-risk prostate cancer | — |
-| PSA > 20 ng/mL | High-risk cutoff (or T3a+, grade group 4–5) | — |
-| PSA ≥ q6 mo | Active surveillance PSA interval (no more often than q6 mo; DRE every 1–2 years) | — |
-| PSA ≥ 0.2 ng/mL | Biochemical recurrence threshold after prostatectomy (if rising) | — |
-| ≥ 2 ng/mL above nadir | Biochemical recurrence threshold after external beam radiotherapy | — |
-| 4–6 mo / 18–36 mo | EBRT + ADT duration: unfavorable intermediate / high risk | — |
-| Testosterone < 50 ng/dL | Castrate level defining castration-resistant prostate cancer (CRPC) | — |
-| 1000–1200 mg / 800–1000 IU | Daily calcium and vitamin D during ADT | — |
-| Denosumab 60 mg q6 mo | High-fracture-risk osteoporosis prophylaxis during ADT (or bisphosphonate) | — |
-| Denosumab 120 mg q4 wk | CRPC bone-metastasis dose; severe/fatal hypocalcemia risk if eGFR < 30 mL/min | — |
-| eGFR < 30 mL/min | Avoid zoledronic acid (adjust dose at 30–60 mL/min) | — |
-| 1–10 fractions | Palliative EBRT for bone pain (80–90% pain relief) | — |
+| 10–15 years | Life expectancy below which prostate-specific antigen (PSA) screening may not benefit | — |
+| PSA 4 ng/mL | Usual cutoff; 15% of men below it still have cancer (2% high-grade) | — |
+| 3 + 4 vs 4 + 3 | Both Gleason 7: grade group 2 vs 3; the primary pattern drives prognosis | — |
+| PSA < 10 ng/mL; < 3 cores | Very low risk (with T1c, grade group 1, ≤ 50% cancer per core) | — |
+| < 0.15 ng/mL/cc | PSA density cutoff for very low risk | — |
+| PSA > 20 ng/mL | High risk (or T3a, grade group 4–5) | — |
+| PSA every 3 mo, rectal exam every 6 mo | Hazzard's active surveillance schedule (current practice: PSA no more than 6-monthly, rectal exam every 1–2 years) | — |
+| PSA ≥ 0.2 ng/mL | Biochemical recurrence after prostatectomy (rising on ≥ 2 tests) | — |
+| ≥ 2 ng/mL above nadir | Biochemical recurrence after external beam radiation therapy (EBRT) | — |
+| 4–6 mo / 2–3 yr | Androgen deprivation therapy (ADT) with EBRT: intermediate / high risk (current practice: unfavorable intermediate only; 18–36 mo for high risk) | — |
+| ≤ 3 mo | PSA doubling time after recurrence that predicts prostate cancer death | — |
+| Testosterone < 50 ng/dL (1.7 nmol/L) | Castrate level defining castration-resistant prostate cancer | — |
+| 500 mg / 400 IU | Hazzard's daily calcium / vitamin D on ADT (current practice: 1,000–1,200 mg / 800–1,000 IU) | — |
+| 2%–3% per year | Hip and spine bone density loss early on ADT | — |
+| < 30 mL/min | Creatinine clearance below which zoledronic acid is avoided and denosumab risks severe hypocalcemia (labels; Hazzard calls denosumab safe) | — |
+| 1–10 fractions | Palliative radiation for bone pain; 80%–90% get durable relief | — |
 
 <p class="section-sources">Sources: <a href="?chapter=90#p1409">Hazzard pp. 1409–1419</a></p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-e1679665a965ea90eade835b,mcq-ac3eccdcd0b272b7e74ac6e3,mcq-44ec5232c3b70be5ec3546a8,mcq-b6010174acb8db2434926ba0">Asked 4x · 2024, 2023, 2021, 2020</a></p>
@@ -463,7 +463,7 @@ Weigh <strong>life expectancy, comorbidities, tumor risk, and patient preference
 
 <details class="study-self-check" data-check-key="90s:3"><summary>How do active surveillance and watchful waiting differ?</summary>
 
-<strong>Active surveillance uses scheduled testing for curative intent</strong> (PSA, exam, MRI, biopsy); watchful waiting omits testing and palliates symptoms if they develop. (<a href="?chapter=90#p1414">p. 1414</a>)
+<strong>Active surveillance uses scheduled testing for curative intent</strong> (PSA, rectal exam, biopsy); watchful waiting omits testing and palliates symptoms if they develop. (<a href="?chapter=90#p1414">p. 1414</a>)
 
 </details>
 
@@ -493,13 +493,13 @@ Weigh <strong>life expectancy, comorbidities, tumor risk, and patient preference
 
 <details class="study-self-check" data-check-key="90s:8"><summary>What is the therapeutic aim of ADT in advanced hormone-sensitive disease?</summary>
 
-<strong>Suppress testosterone-driven tumor growth</strong> via medical or surgical castration to palliate symptoms; fit metastatic patients add an androgen-receptor pathway inhibitor. (<a href="?chapter=90#p1416">p. 1416</a>)
+<strong>Suppress testosterone-driven tumor growth</strong> via medical or surgical castration to palliate symptoms; current practice adds an androgen-receptor pathway inhibitor in fit metastatic patients. (<a href="?chapter=90#p1416">p. 1416</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="90s:9"><summary>Why cover an LHRH agonist with an antiandrogen in metastatic disease?</summary>
 
-<strong>Prevent flare from initial testosterone surge</strong> (7–10 days prior, 30+ days total); use degarelix, relugolix, or orchiectomy if cord compression or obstruction impends. (<a href="?chapter=90#p1416">p. 1416</a>)
+<strong>Prevent flare from initial testosterone surge</strong> (7–10 days prior, 30+ days total); current practice uses an LHRH antagonist (degarelix, relugolix) or orchiectomy if cord compression or obstruction impends. (<a href="?chapter=90#p1416">p. 1416</a>)
 
 </details>
 
@@ -541,7 +541,7 @@ Weigh <strong>life expectancy, comorbidities, tumor risk, and patient preference
 
 <details class="study-self-check" data-check-key="90s:16"><summary>Can denosumab be given safely to a man with bone metastases and a creatinine clearance below 30 mL/min?</summary>
 
-<strong>No; CrCl below 30 mL/min risks severe, fatal hypocalcemia</strong> (also dialysis). If used, correct hypocalcemia first, supplement calcium/vitamin D, and monitor calcium early. (<a href="?chapter=90#p1418">p. 1418</a>)
+<strong>Hazzard says it can be used safely in renal insufficiency, but the label warns that creatinine clearance below 30 mL/min risks severe, fatal hypocalcemia</strong> (also dialysis). If used, correct hypocalcemia first, supplement calcium/vitamin D, and monitor calcium early. (<a href="?chapter=90#p1418">p. 1418</a>)
 
 </details>
 
