@@ -15871,20 +15871,20 @@
     "id": "mcq-30c82a2cc97c7930197d674a",
     "sourceIndex": 203,
     "kind": "practice",
-    "q": "In the physical frailty phenotype, a person meeting three or more of five criteria is frail. What underlying process does this model propose?",
+    "q": "An 84-year-old woman living at home has slowed her walking, has a weak grip on dynamometry, has cut back her activity, and says she is exhausted most days. Her weight has been stable over the past year. Under the Fried phenotype, how is she classified?",
     "o": [
-      "Accumulation of illnesses, symptoms and laboratory abnormalities",
-      "Disability in daily activities caused by chronic disease",
-      "Dysregulated stress-response systems with lost homeostatic capacity",
-      "Multimorbidity graded by the number of chronic diseases"
+      "Frail, as she meets four of the five criteria",
+      "Prefrail, as part of the phenotype is present",
+      "Not frail, as unintentional weight loss is required",
+      "Not classifiable without several chronic diseases"
     ],
-    "c": 2,
+    "c": 0,
     "accepted": [
-      2
+      0
     ],
     "t": "Hazzard",
-    "explanation": "**The phenotype model developed in the Cardiovascular Health Study sees frailty as dysregulation of the stress-response systems responsible for resilience, leading to loss of homeostatic capacity and increased susceptibility to stress.** Its five criteria are biomarkers of that syndrome rather than an exhaustive list.\n\n**A. Accumulated illnesses and abnormalities.** Counting illnesses, signs, symptoms and laboratory abnormalities is the deficit-accumulation (Frailty Index) approach.\n**B. Disability from chronic disease.** Frailty and disability are defined so that they do not overlap; disability is an outcome.\n**C. Dysregulated stress response.** Stress-response dysregulation with lost homeostasis is the mechanism the phenotype model proposes.\n**D. Graded multimorbidity.** Frailty cannot be exhaustively defined by multimorbidity, although chronic disease can cause a secondary phenotype.\n\nTrap: Accumulated illnesses and abnormalities tempt as a frailty model, but that is the deficit-accumulation Frailty Index; the phenotype proposes stress-response dysregulation.\n\nReference · Hazzard 8e, Ch. 42, pp. 617, 619–620.",
-    "ref": "Hazzard Ch 42 — FRAILTY",
+    "explanation": "**The physical frailty phenotype counts five criteria: unintentional weight loss, weak grip, exhaustion, slow walking, and low activity; three or more define frailty, one or two prefrailty, and none robustness, so no single criterion is required.**\n\n**A. Frail, as she meets four of the five criteria.** Slowness, weakness, low activity, and exhaustion are four of the five criteria.\n**B. Prefrail, as part of the phenotype is present.** Prefrailty is one or two criteria; she meets four.\n**C. Not frail, as unintentional weight loss is required.** No single criterion is mandatory; any three of five suffice.\n**D. Not classifiable without several chronic diseases.** The phenotype is defined by its five criteria, not by disease count.\n\nTrap: Not frail because unintentional weight loss is required tempts because weight loss heads the list, but any three of the five criteria define frailty, and she meets four.\n\nReference · Hazzard 8e, pp. 619–621, Tables 42-2 and 42-3.",
+    "ref": "Hazzard 8e, pp. 619–621, Tables 42-2 and 42-3",
     "images": [],
     "topic": 3,
     "law": false,
@@ -15892,46 +15892,46 @@
     "chapterTitle": "Frailty",
     "sourceType": "Hazzard practice",
     "sourceChecked": {
-      "release": "v678",
-      "route": "fix70a-book-check",
+      "release": "v700",
+      "route": "fix78-harden",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 42",
-      "locator": "pp. 619–620",
+      "locator": "pp. 619–621, Tables 42-2 and 42-3",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-12T22:40:00+02:00"
+      "changedAt": "2026-12-13T12:00:00+02:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Accumulated illnesses and abnormalities.** Counting illnesses, signs, symptoms and laboratory abnormalities is the deficit-accumulation (Frailty Index) approach."
+          "body": ". Frail, as she meets four of the five criteria.** Slowness, weakness, low activity, and exhaustion are four of the five criteria."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Disability from chronic disease.** Frailty and disability are defined so that they do not overlap; disability is an outcome."
+          "body": ". Prefrail, as part of the phenotype is present.** Prefrailty is one or two criteria; she meets four."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Dysregulated stress response.** Stress-response dysregulation with lost homeostasis is the mechanism the phenotype model proposes."
+          "body": ". Not frail, as unintentional weight loss is required.** No single criterion is mandatory; any three of five suffice."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Graded multimorbidity.** Frailty cannot be exhaustively defined by multimorbidity, although chronic disease can cause a secondary phenotype."
+          "body": ". Not classifiable without several chronic diseases.** The phenotype is defined by its five criteria, not by disease count."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**The phenotype model developed in the Cardiovascular Health Study sees frailty as dysregulation of the stress-response systems responsible for resilience, leading to loss of homeostatic capacity and increased susceptibility to stress.** Its five criteria are biomarkers of that syndrome rather than an exhaustive list.\n"
+        "text": "**The physical frailty phenotype counts five criteria: unintentional weight loss, weak grip, exhaustion, slow walking, and low activity; three or more define frailty, one or two prefrailty, and none robustness, so no single criterion is required.**\n"
       },
       {
         "options": [
@@ -15954,7 +15954,7 @@
         ]
       },
       {
-        "text": "\nTrap: Accumulated illnesses and abnormalities tempt as a frailty model, but that is the deficit-accumulation Frailty Index; the phenotype proposes stress-response dysregulation.\n\nReference · Hazzard 8e, Ch. 42, pp. 617, 619–620."
+        "text": "\nTrap: Not frail because unintentional weight loss is required tempts because weight loss heads the list, but any three of the five criteria define frailty, and she meets four.\n\nReference · Hazzard 8e, pp. 619–621, Tables 42-2 and 42-3."
       }
     ],
     "content_changed": true
@@ -35235,20 +35235,20 @@
     "id": "mcq-b908f69d4209b7df1626ff41",
     "sourceIndex": 527,
     "kind": "practice",
-    "q": "An 80-year-old man with no chronic disease or disability has raised serum IL-6 and TNF-alpha. What does the term inflammaging describe?",
+    "q": "An 80-year-old man who is healthy, independent, and free of cardiovascular risk factors has raised serum IL-6 and TNF-alpha on a research panel, with normal C-reactive protein, a normal examination, and a normal urinalysis and chest radiograph. How should these findings be understood?",
     "o": [
-      "A chronic, mild proinflammatory state of aging",
-      "An acute, severe response to bacterial infection",
-      "A recurrent allergic response to repeated allergens",
-      "A gradual fall in inflammatory cytokines with age"
+      "An occult infection that needs a source search",
+      "Inflammaging, present even in people free of disease",
+      "A sign of active autoimmune disease needing treatment",
+      "Laboratory noise, as cytokines fall with age"
     ],
-    "c": 0,
+    "c": 1,
     "accepted": [
-      0
+      1
     ],
     "t": "Hazzard",
-    "explanation": "**Inflammaging is the chronic, mild proinflammatory state of aging, shown by raised serum cytokines such as IL-6 and TNF-alpha, and it is present even in people free of disease, disability and cardiovascular risk factors.** These biomarkers independently predict chronic disease, disability, hospitalization and death.\n\n**A. Chronic mild proinflammatory state.** A chronic, mild rise in proinflammatory cytokines defines inflammaging.\n**B. Acute response to infection.** Inflammaging is chronic and mild, and the same state blunts immune responses to infection.\n**C. Allergic response.** Inflammaging is not an allergic response.\n**D. Falling cytokines.** Proinflammatory cytokines rise, not fall, with aging.\n\nTrap: An acute response to infection tempts because cytokines are involved, but inflammaging is chronic and mild, present even without disease.\n\nReference · Hazzard 8e, Ch. 42, pp. 618, 624.",
-    "ref": "Hazzard 8e (marked) · pp.624, 1386",
+    "explanation": "**A chronic, mild proinflammatory state with raised IL-6 and TNF-alpha, called inflammaging, is a pervasive feature of aging and frailty, present even in people free of disease, disability, and cardiovascular risk factors, and higher levels predict adverse outcomes.**\n\n**A. An occult infection that needs a source search.** Inflammaging occurs without infection; there is no clinical sign of one.\n**B. Inflammaging, present even in people free of disease.** Mildly raised cytokines without disease are the proinflammatory signature of aging.\n**C. A sign of active autoimmune disease needing treatment.** Nothing in his history points to autoimmunity; the pattern is age-related.\n**D. Laboratory noise, as cytokines fall with age.** Proinflammatory cytokines rise, not fall, with age.\n\nTrap: An occult infection tempts because raised cytokines suggest inflammation, but inflammaging is a mild proinflammatory state present even in disease-free older people.\n\nReference · Hazzard 8e, pp. 618, 624.",
+    "ref": "Hazzard 8e, pp. 618, 624",
     "images": [],
     "topic": 0,
     "law": false,
@@ -35256,48 +35256,47 @@
     "chapterTitle": "Frailty",
     "sourceType": "Hazzard practice",
     "topics": [],
-    "label": "Source: Hazzard 8e (marked) · pp.624, 1386",
     "sourceChecked": {
-      "release": "v678",
-      "route": "fix70a-book-check",
+      "release": "v700",
+      "route": "fix78-harden",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 42",
       "locator": "pp. 618, 624",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-12T22:40:00+02:00"
+      "changedAt": "2026-12-13T12:00:00+02:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Chronic mild proinflammatory state.** A chronic, mild rise in proinflammatory cytokines defines inflammaging."
+          "body": ". An occult infection that needs a source search.** Inflammaging occurs without infection; there is no clinical sign of one."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Acute response to infection.** Inflammaging is chronic and mild, and the same state blunts immune responses to infection."
+          "body": ". Inflammaging, present even in people free of disease.** Mildly raised cytokines without disease are the proinflammatory signature of aging."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Allergic response.** Inflammaging is not an allergic response."
+          "body": ". A sign of active autoimmune disease needing treatment.** Nothing in his history points to autoimmunity; the pattern is age-related."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Falling cytokines.** Proinflammatory cytokines rise, not fall, with aging."
+          "body": ". Laboratory noise, as cytokines fall with age.** Proinflammatory cytokines rise, not fall, with age."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Inflammaging is the chronic, mild proinflammatory state of aging, shown by raised serum cytokines such as IL-6 and TNF-alpha, and it is present even in people free of disease, disability and cardiovascular risk factors.** These biomarkers independently predict chronic disease, disability, hospitalization and death.\n"
+        "text": "**A chronic, mild proinflammatory state with raised IL-6 and TNF-alpha, called inflammaging, is a pervasive feature of aging and frailty, present even in people free of disease, disability, and cardiovascular risk factors, and higher levels predict adverse outcomes.**\n"
       },
       {
         "options": [
@@ -35320,7 +35319,7 @@
         ]
       },
       {
-        "text": "\nTrap: An acute response to infection tempts because cytokines are involved, but inflammaging is chronic and mild, present even without disease.\n\nReference · Hazzard 8e, Ch. 42, pp. 618, 624."
+        "text": "\nTrap: An occult infection tempts because raised cytokines suggest inflammation, but inflammaging is a mild proinflammatory state present even in disease-free older people.\n\nReference · Hazzard 8e, pp. 618, 624."
       }
     ],
     "content_changed": true
@@ -49138,20 +49137,20 @@
     "id": "mcq-b2952aa21770b352a5cbc44b",
     "sourceIndex": 678,
     "kind": "practice",
-    "q": "A 75-year-old woman with COPD, osteoporosis and depression has not returned to her baseline 2 months after pneumonia. She remains weak, eats poorly and now needs a walker. Which concept best explains her incomplete recovery?",
+    "q": "A 75-year-old woman with COPD, osteoporosis, and depression had pneumonia 2 months ago. The infection cleared, but she remains weak, eats poorly, and now needs a walker; her lung function is back to baseline. What best explains her course?",
     "o": [
-      "The number of her chronic diagnoses",
-      "Temporary deconditioning from bed rest",
-      "Exhausted reserve and impaired resilience",
-      "Progression of her chronic lung disease"
+      "Ongoing deconditioning that will resolve within weeks",
+      "A worsening of her COPD that the tests have missed",
+      "Lost reserve and resilience, with incomplete recovery",
+      "The number of her diagnoses, which sets her pace"
     ],
     "c": 2,
     "accepted": [
       2
     ],
     "t": "Hazzard",
-    "explanation": "**Frailty shows clinically as reduced functional reserve, impaired resilience to stress, and delayed, incomplete recovery after homeostatic perturbations.** Frailty occurs when the mechanisms of resilience are exhausted, so recovery from even small stresses declines.\n\n**A. Number of diagnoses.** Frailty cannot be exhaustively defined by multimorbidity.\n**B. Temporary deconditioning.** Persistent decline 2 months later fits loss of resilience rather than a short-lived effect of bed rest.\n**C. Exhausted reserve and resilience.** Delayed and incomplete recovery after a stressor is the core dynamic feature of frailty.\n**D. Lung disease progression.** One organ's disease does not explain decline across strength, appetite and mobility.\n\nTrap: Temporary deconditioning from bed rest tempts after pneumonia, but persisting decline 2 months later fits exhausted reserve and impaired resilience.\n\nReference · Hazzard 8e, Ch. 42, pp. 616–618, Table 42-1.",
-    "ref": "Hazzard 8e (marked) · pp. 618–619, Frailty phenotype",
+    "explanation": "**Frailty is characterized by reduced functional reserve, impaired resilience to stresses, and delayed, incomplete recovery after a homeostatic perturbation; it occurs when the mechanisms of resilience are exhausted and the capacity to recover from even minor stresses declines.**\n\n**A. Ongoing deconditioning that will resolve within weeks.** Simple deconditioning does not explain incomplete recovery 2 months on with normal lung function.\n**B. A worsening of her COPD that the tests have missed.** Her lung function is back to baseline.\n**C. Lost reserve and resilience, with incomplete recovery.** Delayed, incomplete recovery after a stressor is the hallmark of frailty.\n**D. The number of her diagnoses, which sets her pace.** Frailty evolves independently of disease counts.\n\nTrap: Ongoing deconditioning tempts because she was ill and immobile, but delayed, incomplete recovery 2 months on reflects exhausted reserve and resilience.\n\nReference · Hazzard 8e, pp. 616–617, Table 42-1.",
+    "ref": "Hazzard 8e, pp. 616–617, Table 42-1",
     "images": [],
     "topic": 3,
     "law": false,
@@ -49159,48 +49158,47 @@
     "chapterTitle": "Frailty",
     "sourceType": "Hazzard practice",
     "topics": [],
-    "label": "Source: Hazzard 8e · pp. 617–619, Figure 42-1",
     "sourceChecked": {
-      "release": "v678",
-      "route": "fix70a-book-check",
+      "release": "v700",
+      "route": "fix78-harden",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 42",
-      "locator": "pp. 616–618, Table 42-1",
+      "locator": "pp. 616–617, Table 42-1",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-12T22:40:00+02:00"
+      "changedAt": "2026-12-13T12:00:00+02:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Number of diagnoses.** Frailty cannot be exhaustively defined by multimorbidity."
+          "body": ". Ongoing deconditioning that will resolve within weeks.** Simple deconditioning does not explain incomplete recovery 2 months on with normal lung function."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Temporary deconditioning.** Persistent decline 2 months later fits loss of resilience rather than a short-lived effect of bed rest."
+          "body": ". A worsening of her COPD that the tests have missed.** Her lung function is back to baseline."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Exhausted reserve and resilience.** Delayed and incomplete recovery after a stressor is the core dynamic feature of frailty."
+          "body": ". Lost reserve and resilience, with incomplete recovery.** Delayed, incomplete recovery after a stressor is the hallmark of frailty."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Lung disease progression.** One organ's disease does not explain decline across strength, appetite and mobility."
+          "body": ". The number of her diagnoses, which sets her pace.** Frailty evolves independently of disease counts."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Frailty shows clinically as reduced functional reserve, impaired resilience to stress, and delayed, incomplete recovery after homeostatic perturbations.** Frailty occurs when the mechanisms of resilience are exhausted, so recovery from even small stresses declines.\n"
+        "text": "**Frailty is characterized by reduced functional reserve, impaired resilience to stresses, and delayed, incomplete recovery after a homeostatic perturbation; it occurs when the mechanisms of resilience are exhausted and the capacity to recover from even minor stresses declines.**\n"
       },
       {
         "options": [
@@ -49223,7 +49221,7 @@
         ]
       },
       {
-        "text": "\nTrap: Temporary deconditioning from bed rest tempts after pneumonia, but persisting decline 2 months later fits exhausted reserve and impaired resilience.\n\nReference · Hazzard 8e, Ch. 42, pp. 616–618, Table 42-1."
+        "text": "\nTrap: Ongoing deconditioning tempts because she was ill and immobile, but delayed, incomplete recovery 2 months on reflects exhausted reserve and resilience.\n\nReference · Hazzard 8e, pp. 616–617, Table 42-1."
       }
     ],
     "content_changed": true
@@ -49324,20 +49322,20 @@
     "id": "mcq-b02034474131921b67085132",
     "sourceIndex": 680,
     "kind": "practice",
-    "q": "An 85-year-old woman with heart failure, diabetes and arthritis is seen after a fall. She has lost weight unintentionally, walks slowly, has a weak grip and has become confused. Which findings count toward the physical frailty phenotype?",
+    "q": "An 85-year-old woman weighing 62 kg has lost 4 kg unintentionally over the past year. Her grip strength is in the lowest 20% for her sex and BMI, and her 15-ft walking time is in the slowest 20%. She denies exhaustion, and her activity is average for her age. How does she classify?",
     "o": [
-      "Heart failure, diabetes and arthritis",
-      "Her new confusion",
-      "Weight loss, slow walking and weak grip",
-      "The fall and her unsteadiness"
+      "Frail, as weight loss, weakness, and slowness make three",
+      "Robust, as two physical criteria do not define frailty",
+      "Frail, as any weight loss counts at her age",
+      "Prefrail, as the 4-kg loss is below the weight criterion"
     ],
-    "c": 2,
+    "c": 3,
     "accepted": [
-      2
+      3
     ],
     "t": "Hazzard",
-    "explanation": "**The physical frailty phenotype has five criteria: unintentional weight loss, weakness (grip), exhaustion, slowness (walking time) and low activity; three or more define frailty.** Her weight loss, slow walking and weak grip already make three.\n\n**A. Chronic diseases.** Diagnoses are not phenotype criteria.\n**B. Confusion.** The phenotype lacks a specific cognitive dimension, one of its recognised drawbacks.\n**C. Weight loss, slowness, weakness.** These are three of the five criteria.\n**D. Fall and unsteadiness.** Falls and gait disorders are downstream geriatric syndromes, not criteria.\n\nTrap: Her new confusion tempts as a sign of frailty, but the physical phenotype has no cognitive criterion; weight loss, slowness and weak grip are criteria.\n\nReference · Hazzard 8e, Ch. 42, pp. 619–620, 624, Table 42-2.",
-    "ref": "Hazzard Ch 42 — FRAILTY",
+    "explanation": "**The phenotype's weight criterion is more than 10 lb (about 4.5 kg) lost unintentionally in the prior year; with weakness and slowness alone she meets two criteria, which define prefrailty, while three or more define frailty.**\n\n**A. Frail, as weight loss, weakness, and slowness make three.** Her 4-kg loss, about 8.8 lb, does not reach the more than 10 lb criterion.\n**B. Robust, as two physical criteria do not define frailty.** Robust means no criteria; two define prefrailty.\n**C. Frail, as any weight loss counts at her age.** The criterion is more than 10 lb in a year, not any loss.\n**D. Prefrail, as the 4-kg loss is below the weight criterion.** Weakness and slowness are two criteria, which is prefrailty.\n\nTrap: Frail, as weight loss, weakness, and slowness make three, tempts because she has lost weight, but 4 kg is below the more than 10 lb threshold.\n\nReference · Hazzard 8e, pp. 619–621, Tables 42-2 and 42-3.",
+    "ref": "Hazzard 8e, pp. 619–621, Tables 42-2 and 42-3",
     "images": [],
     "topic": 3,
     "law": false,
@@ -49345,46 +49343,46 @@
     "chapterTitle": "Frailty",
     "sourceType": "Hazzard practice",
     "sourceChecked": {
-      "release": "v678",
-      "route": "fix70a-book-check",
+      "release": "v700",
+      "route": "fix78-harden",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 42",
-      "locator": "pp. 619–620, Table 42-2",
+      "locator": "pp. 619–621, Tables 42-2 and 42-3",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-12T22:40:00+02:00"
+      "changedAt": "2026-12-13T12:00:00+02:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Chronic diseases.** Diagnoses are not phenotype criteria."
+          "body": ". Frail, as weight loss, weakness, and slowness make three.** Her 4-kg loss, about 8.8 lb, does not reach the more than 10 lb criterion."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Confusion.** The phenotype lacks a specific cognitive dimension, one of its recognised drawbacks."
+          "body": ". Robust, as two physical criteria do not define frailty.** Robust means no criteria; two define prefrailty."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Weight loss, slowness, weakness.** These are three of the five criteria."
+          "body": ". Frail, as any weight loss counts at her age.** The criterion is more than 10 lb in a year, not any loss."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Fall and unsteadiness.** Falls and gait disorders are downstream geriatric syndromes, not criteria."
+          "body": ". Prefrail, as the 4-kg loss is below the weight criterion.** Weakness and slowness are two criteria, which is prefrailty."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**The physical frailty phenotype has five criteria: unintentional weight loss, weakness (grip), exhaustion, slowness (walking time) and low activity; three or more define frailty.** Her weight loss, slow walking and weak grip already make three.\n"
+        "text": "**The phenotype's weight criterion is more than 10 lb (about 4.5 kg) lost unintentionally in the prior year; with weakness and slowness alone she meets two criteria, which define prefrailty, while three or more define frailty.**\n"
       },
       {
         "options": [
@@ -49407,7 +49405,7 @@
         ]
       },
       {
-        "text": "\nTrap: Her new confusion tempts as a sign of frailty, but the physical phenotype has no cognitive criterion; weight loss, slowness and weak grip are criteria.\n\nReference · Hazzard 8e, Ch. 42, pp. 619–620, 624, Table 42-2."
+        "text": "\nTrap: Frail, as weight loss, weakness, and slowness make three, tempts because she has lost weight, but 4 kg is below the more than 10 lb threshold.\n\nReference · Hazzard 8e, pp. 619–621, Tables 42-2 and 42-3."
       }
     ],
     "content_changed": true
@@ -49416,20 +49414,20 @@
     "id": "mcq-0d9c67b9956bfdeaad3acc11",
     "sourceIndex": 681,
     "kind": "practice",
-    "q": "A 72-year-old man with well-controlled hypertension, diabetes and coronary disease has become less active, lost weight and slowed, with low muscle mass. Which biological association underlies his frailty?",
+    "q": "A 78-year-old man is being scored for the Fried phenotype. He walks briefly twice a week and gardens lightly, about 350 kcal a week of activity; his grip is in the lowest 20%. A 79-year-old woman records about 300 kcal a week. Which of them meets the low-activity criterion?",
     "o": [
-      "Chronic inflammation with better recovery from stress",
-      "Reduced inflammation with accumulating damage",
-      "Chronic inflammation with damage and failing resilience",
-      "Reduced inflammation with greater physiologic reserve"
+      "Him only, as the male cut-off is 383 kcal a week",
+      "Both, as each is under 400 kcal a week",
+      "Her only, as the female cut-off is 350 kcal a week",
+      "Neither, as the cut-off is 200 kcal a week for both"
     ],
-    "c": 2,
+    "c": 0,
     "accepted": [
-      2
+      0
     ],
     "t": "Hazzard",
-    "explanation": "**The failing of resilience and the accumulation of damage in frailty are associated with a chronic proinflammatory state.** Higher proinflammatory biomarkers go with loss of reserve and function, and some cytokines damage tissues over time.\n\n**A. Inflammation with better recovery.** Inflammation goes with loss of reserve, not better recovery.\n**B. Reduced inflammation with damage.** Inflammatory markers are raised, not reduced.\n**C. Inflammation, damage, failing resilience.** This is the association described for frailty.\n**D. Reduced inflammation, more reserve.** Both directions are reversed.\n\nTrap: Chronic inflammation with better recovery tempts because the inflammation part is right, but inflammation goes with loss of reserve, not better recovery.\n\nReference · Hazzard 8e, Ch. 42, pp. 616, 618, 624.",
-    "ref": "Hazzard Ch 42 — FRAILTY",
+    "explanation": "**The phenotype's low-activity criterion is the lowest 20% of weekly energy expenditure: under 383 kcal a week for men and under 270 kcal a week for women.**\n\n**A. Him only, as the male cut-off is 383 kcal a week.** His 350 kcal is below 383 for men, while her 300 is above 270 for women.\n**B. Both, as each is under 400 kcal a week.** Her 300 kcal is above the female cut-off of 270.\n**C. Her only, as the female cut-off is 350 kcal a week.** The female cut-off is 270, not 350, and he meets the male one.\n**D. Neither, as the cut-off is 200 kcal a week for both.** The cut-offs differ by sex and are 383 and 270.\n\nTrap: Both, as each is under 400 kcal a week, tempts as a single round threshold, but the cut-offs differ by sex: 383 for men and 270 for women.\n\nReference · Hazzard 8e, p. 620, Table 42-2.",
+    "ref": "Hazzard 8e, p. 620, Table 42-2",
     "images": [],
     "topic": 3,
     "law": false,
@@ -49440,46 +49438,46 @@
       47
     ],
     "sourceChecked": {
-      "release": "v678",
-      "route": "fix70a-book-check",
+      "release": "v700",
+      "route": "fix78-harden",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 42",
-      "locator": "pp. 616, 624",
+      "locator": "p. 620, Table 42-2",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-12T22:40:00+02:00"
+      "changedAt": "2026-12-13T12:00:00+02:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Inflammation with better recovery.** Inflammation goes with loss of reserve, not better recovery."
+          "body": ". Him only, as the male cut-off is 383 kcal a week.** His 350 kcal is below 383 for men, while her 300 is above 270 for women."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Reduced inflammation with damage.** Inflammatory markers are raised, not reduced."
+          "body": ". Both, as each is under 400 kcal a week.** Her 300 kcal is above the female cut-off of 270."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Inflammation, damage, failing resilience.** This is the association described for frailty."
+          "body": ". Her only, as the female cut-off is 350 kcal a week.** The female cut-off is 270, not 350, and he meets the male one."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Reduced inflammation, more reserve.** Both directions are reversed."
+          "body": ". Neither, as the cut-off is 200 kcal a week for both.** The cut-offs differ by sex and are 383 and 270."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**The failing of resilience and the accumulation of damage in frailty are associated with a chronic proinflammatory state.** Higher proinflammatory biomarkers go with loss of reserve and function, and some cytokines damage tissues over time.\n"
+        "text": "**The phenotype's low-activity criterion is the lowest 20% of weekly energy expenditure: under 383 kcal a week for men and under 270 kcal a week for women.**\n"
       },
       {
         "options": [
@@ -49502,7 +49500,7 @@
         ]
       },
       {
-        "text": "\nTrap: Chronic inflammation with better recovery tempts because the inflammation part is right, but inflammation goes with loss of reserve, not better recovery.\n\nReference · Hazzard 8e, Ch. 42, pp. 616, 618, 624."
+        "text": "\nTrap: Both, as each is under 400 kcal a week, tempts as a single round threshold, but the cut-offs differ by sex: 383 for men and 270 for women.\n\nReference · Hazzard 8e, p. 620, Table 42-2."
       }
     ],
     "content_changed": true
@@ -49511,20 +49509,20 @@
     "id": "mcq-cd1e5b9e55753699940d9d75",
     "sourceIndex": 682,
     "kind": "practice",
-    "q": "A 68-year-old woman with heart failure, COPD and osteoarthritis is referred because she appears frail, and her physician wants help with prognosis and treatment planning. What should guide the assessment?",
+    "q": "A 76-year-old man's only phenotype finding is a grip strength in the lowest 20% for his sex and BMI; his weight, gait speed, energy, and activity are normal. His family asks whether he is frail. What is accurate?",
     "o": [
-      "The number of her diagnoses as the measure of prognosis",
-      "Her functional status as prognosis beyond disease status",
-      "A biomarker panel in place of clinical assessment",
-      "Cognitive screening as a stand-in for physical function"
+      "Frail, as weakness is the core of the syndrome",
+      "Prefrail, as one or two criteria are present",
+      "Robust, as one criterion carries no risk",
+      "Frail, as low grip alone predicts disability"
     ],
     "c": 1,
     "accepted": [
       1
     ],
     "t": "Hazzard",
-    "explanation": "**Health status in older patients is best measured by the ability to function, and functional status gives prognostic information on many adverse outcomes independent of disease status.** Even minor declines in physical function predict health care use, disability progression and death better than organ-specific measures.\n\n**A. Number of diagnoses.** A diagnosis is not enough to infer prognosis or the response to treatment.\n**B. Functional status.** Function adds prognosis beyond disease-specific assessment.\n**C. Biomarker panel.** Experts found little agreement on laboratory biomarkers for diagnosing frailty.\n**D. Cognitive screening.** Cognitive and physical function are separate domains, both important.\n\nTrap: The number of diagnoses tempts as a measure of prognosis, but function predicts adverse outcomes independent of disease status.\n\nReference · Hazzard 8e, Ch. 42, pp. 616–617.",
-    "ref": "Hazzard Ch 42 — FRAILTY",
+    "explanation": "**Frailty is a multisystem syndrome: one criterion alone may be a risk factor but is not frailty; on the phenotype scale, 1 to 2 criteria are intermediate or prefrail and 3 or more frail.**\n\n**A. Frail, as weakness is the core of the syndrome.** One criterion is not frailty, which needs at least three.\n**B. Prefrail, as one or two criteria are present.** One criterion places him in the intermediate or prefrail range of 1 to 2.\n**C. Robust, as one criterion carries no risk.** Robust means no criteria; one criterion may still be a risk factor.\n**D. Frail, as low grip alone predicts disability.** A single finding is not the multisystem syndrome of frailty.\n\nTrap: Robust, as one criterion carries no risk, tempts because one finding seems minor, but a single criterion may be a risk factor and places him in the prefrail range.\n\nReference · Hazzard 8e, pp. 619–621, Tables 42-2 and 42-3.",
+    "ref": "Hazzard 8e, pp. 619–621, Tables 42-2 and 42-3",
     "images": [],
     "topic": 3,
     "law": false,
@@ -49532,46 +49530,46 @@
     "chapterTitle": "Frailty",
     "sourceType": "Hazzard practice",
     "sourceChecked": {
-      "release": "v678",
-      "route": "fix70a-book-check",
+      "release": "v700",
+      "route": "fix78-harden",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 42",
-      "locator": "pp. 616–617",
+      "locator": "pp. 619–621, Tables 42-2 and 42-3",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-12T22:40:00+02:00"
+      "changedAt": "2026-12-13T12:00:00+02:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Number of diagnoses.** A diagnosis is not enough to infer prognosis or the response to treatment."
+          "body": ". Frail, as weakness is the core of the syndrome.** One criterion is not frailty, which needs at least three."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Functional status.** Function adds prognosis beyond disease-specific assessment."
+          "body": ". Prefrail, as one or two criteria are present.** One criterion places him in the intermediate or prefrail range of 1 to 2."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Biomarker panel.** Experts found little agreement on laboratory biomarkers for diagnosing frailty."
+          "body": ". Robust, as one criterion carries no risk.** Robust means no criteria; one criterion may still be a risk factor."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Cognitive screening.** Cognitive and physical function are separate domains, both important."
+          "body": ". Frail, as low grip alone predicts disability.** A single finding is not the multisystem syndrome of frailty."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Health status in older patients is best measured by the ability to function, and functional status gives prognostic information on many adverse outcomes independent of disease status.** Even minor declines in physical function predict health care use, disability progression and death better than organ-specific measures.\n"
+        "text": "**Frailty is a multisystem syndrome: one criterion alone may be a risk factor but is not frailty; on the phenotype scale, 1 to 2 criteria are intermediate or prefrail and 3 or more frail.**\n"
       },
       {
         "options": [
@@ -49594,7 +49592,7 @@
         ]
       },
       {
-        "text": "\nTrap: The number of diagnoses tempts as a measure of prognosis, but function predicts adverse outcomes independent of disease status.\n\nReference · Hazzard 8e, Ch. 42, pp. 616–617."
+        "text": "\nTrap: Robust, as one criterion carries no risk, tempts because one finding seems minor, but a single criterion may be a risk factor and places him in the prefrail range.\n\nReference · Hazzard 8e, pp. 619–621, Tables 42-2 and 42-3."
       }
     ],
     "content_changed": true
@@ -49603,20 +49601,20 @@
     "id": "mcq-74e2cad216a2756c12498a40",
     "sourceIndex": 683,
     "kind": "practice",
-    "q": "An 80-year-old man with several chronic diseases needs prolonged rehabilitation after pneumonia, although the infection has resolved. His family asks why recovery is so hard. Which description captures his frailty?",
+    "q": "In a clinic, a 79-year-old woman walks back and forth over a 10-ft course in 12 seconds but stands from a chair without using her arms. A 77-year-old man walks the course in 8 seconds but cannot rise from the chair. How does the Gill measure grade them?",
     "o": [
-      "His count of chronic diseases",
-      "His new dependence in self-care",
-      "His reduced reserve and resilience to stress",
-      "His loss of muscle mass and grip strength"
+      "Her severely frail by gait; him not frail by gait speed",
+      "Both severely frail, as any failure marks severe frailty",
+      "Both moderately frail, each failing one of the two tests",
+      "Neither frail, as both criteria are needed for frailty"
     ],
     "c": 2,
     "accepted": [
       2
     ],
     "t": "Hazzard",
-    "explanation": "**Frailty is a medical syndrome of diminished strength, endurance and physiologic function that increases vulnerability to dependency or death; people become frail when their residual resilience can no longer cope.** Consensus holds that frailty is not defined by sarcopenia or multimorbidity alone and does not overlap with disability.\n\n**A. Count of diseases.** Frailty cannot be exhaustively defined by multimorbidity.\n**B. Dependence in self-care.** Frailty and disability are defined so that they do not overlap.\n**C. Reduced reserve and resilience.** Decreased reserve and impaired response to stress define frailty.\n**D. Muscle loss.** Frailty cannot be exhaustively defined by sarcopenia.\n\nTrap: Loss of muscle mass and grip strength tempts because sarcopenia is part of frailty, but frailty is reduced reserve and resilience and cannot be defined by sarcopenia.\n\nReference · Hazzard 8e, Ch. 42, pp. 616–618, Table 42-1.",
-    "ref": "Hazzard 8e (marked) · pp. 618–619, Frailty and resilience",
+    "explanation": "**The Gill measure uses rapid gait over a 10-ft course and back and a chair stand: moderately frail if the walk takes more than 10 seconds or the person cannot stand from the chair, and severely frail if both criteria are met.**\n\n**A. Her severely frail by gait; him not frail by gait speed.** Her single failure is moderate, and his chair failure also counts.\n**B. Both severely frail, as any failure marks severe frailty.** Severe frailty needs both criteria.\n**C. Both moderately frail, each failing one of the two tests.** Each fails one test: her walk exceeds 10 seconds; he cannot stand from the chair.\n**D. Neither frail, as both criteria are needed for frailty.** One criterion grades moderate frailty; both grade severe.\n\nTrap: Neither frail, as both criteria are needed, tempts because two tests are named, but one failure grades moderate frailty; both are needed only for severe.\n\nReference · Hazzard 8e, p. 621, Table 42-3.",
+    "ref": "Hazzard 8e, p. 621, Table 42-3",
     "images": [],
     "topic": 3,
     "law": false,
@@ -49624,48 +49622,47 @@
     "chapterTitle": "Frailty",
     "sourceType": "Hazzard practice",
     "topics": [],
-    "label": "Source: Hazzard 8e · pp. 617–618, Table 42-1",
     "sourceChecked": {
-      "release": "v678",
-      "route": "fix70a-book-check",
+      "release": "v700",
+      "route": "fix78-harden",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 42",
-      "locator": "pp. 616–618",
+      "locator": "p. 621, Table 42-3",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-12T22:40:00+02:00"
+      "changedAt": "2026-12-13T12:00:00+02:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Count of diseases.** Frailty cannot be exhaustively defined by multimorbidity."
+          "body": ". Her severely frail by gait; him not frail by gait speed.** Her single failure is moderate, and his chair failure also counts."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Dependence in self-care.** Frailty and disability are defined so that they do not overlap."
+          "body": ". Both severely frail, as any failure marks severe frailty.** Severe frailty needs both criteria."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Reduced reserve and resilience.** Decreased reserve and impaired response to stress define frailty."
+          "body": ". Both moderately frail, each failing one of the two tests.** Each fails one test: her walk exceeds 10 seconds; he cannot stand from the chair."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Muscle loss.** Frailty cannot be exhaustively defined by sarcopenia."
+          "body": ". Neither frail, as both criteria are needed for frailty.** One criterion grades moderate frailty; both grade severe."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Frailty is a medical syndrome of diminished strength, endurance and physiologic function that increases vulnerability to dependency or death; people become frail when their residual resilience can no longer cope.** Consensus holds that frailty is not defined by sarcopenia or multimorbidity alone and does not overlap with disability.\n"
+        "text": "**The Gill measure uses rapid gait over a 10-ft course and back and a chair stand: moderately frail if the walk takes more than 10 seconds or the person cannot stand from the chair, and severely frail if both criteria are met.**\n"
       },
       {
         "options": [
@@ -49688,7 +49685,7 @@
         ]
       },
       {
-        "text": "\nTrap: Loss of muscle mass and grip strength tempts because sarcopenia is part of frailty, but frailty is reduced reserve and resilience and cannot be defined by sarcopenia.\n\nReference · Hazzard 8e, Ch. 42, pp. 616–618, Table 42-1."
+        "text": "\nTrap: Neither frail, as both criteria are needed, tempts because two tests are named, but one failure grades moderate frailty; both are needed only for severe.\n\nReference · Hazzard 8e, p. 621, Table 42-3."
       }
     ],
     "content_changed": true
@@ -49697,20 +49694,20 @@
     "id": "mcq-1c1d22553b1e9359cd9cf5c0",
     "sourceIndex": 684,
     "kind": "practice",
-    "q": "A 77-year-old woman with stable diabetes, hypertension and mild heart failure has slowed over 18 months, lost 4 kg unintentionally and now uses a cane. Her medicines and laboratory tests are unchanged. Which concept of frailty fits?",
+    "q": "A geriatric team builds a Frailty Index from 40 health deficits. A 77-year-old woman has 10 of them, and an 84-year-old man has 30. How should the indices be read?",
     "o": [
-      "The cumulative burden of her chronic diseases",
-      "Susceptibility arising from accelerated aging",
-      "Established disability in daily activities",
-      "Age-related loss of muscle mass and strength"
+      "10 and 30, as the index is the deficit count",
+      "0.10 and 0.30, as each deficit is worth 0.01",
+      "0.25 and 0.75, with no upper limit to the index",
+      "0.25 and 0.75, though above about 0.7 is rare"
     ],
-    "c": 1,
+    "c": 3,
     "accepted": [
-      1
+      3
     ],
     "t": "Hazzard",
-    "explanation": "**Frailty can be seen as the final common outcome of accelerated aging processes: a state of susceptibility related to diseases that evolves independently of them.** Her decline while her diseases stay stable fits that view.\n\n**A. Disease burden.** Frailty cannot be exhaustively defined by multimorbidity.\n**B. Accelerated aging.** Frailty as a common outcome of accelerated aging explains decline despite stable diseases.\n**C. Established disability.** Disability is kept separate from frailty and is one of its outcomes.\n**D. Muscle loss.** Frailty cannot be exhaustively defined by sarcopenia.\n\nTrap: The cumulative burden of her diseases tempts, but her diseases are stable while she declines; frailty as accelerated aging evolves independently of them.\n\nReference · Hazzard 8e, Ch. 42, pp. 616–618, 623–624.",
-    "ref": "Hazzard Ch 42 — FRAILTY",
+    "explanation": "**The Frailty Index is the proportion of deficits present among those considered, so 10 of 40 gives 0.25; it correlates strongly with mortality and shows a universal limit to its rise at about 0.7, and at least 30 to 40 deficits are recommended.**\n\n**A. 10 and 30, as the index is the deficit count.** The index is a ratio of deficits present to deficits considered, not a count.\n**B. 0.10 and 0.30, as each deficit is worth 0.01.** Each deficit counts as one of 40, not as 0.01.\n**C. 0.25 and 0.75, with no upper limit to the index.** The index shows a universal limit to its increase at about 0.7.\n**D. 0.25 and 0.75, though above about 0.7 is rare.** The ratios are right, and the index has a universal limit near 0.7, so 0.75 is beyond the usual range.\n\nTrap: 0.25 and 0.75 with no upper limit tempts because the arithmetic is right, but the index has a universal limit near 0.7, so a value of 0.75 is beyond the range usually seen.\n\nReference · Hazzard 8e, pp. 621–623, Table 42-3; Searle et al., BMC Geriatr 2008;8:24.",
+    "ref": "Hazzard 8e, pp. 621–623, Table 42-3; Searle et al., BMC Geriatr 2008;8:24",
     "images": [],
     "topic": 3,
     "law": false,
@@ -49718,46 +49715,46 @@
     "chapterTitle": "Frailty",
     "sourceType": "Hazzard practice",
     "sourceChecked": {
-      "release": "v678",
-      "route": "fix70a-book-check",
-      "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 42",
-      "locator": "pp. 616–617, 623",
+      "release": "v700",
+      "route": "fix78-harden",
+      "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 42; Searle SD et al., BMC Geriatr 2008 (standard procedure for a frailty index)",
+      "locator": "pp. 621–623, Table 42-3; Searle 2008",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-12T22:40:00+02:00"
+      "changedAt": "2026-12-13T12:00:00+02:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Disease burden.** Frailty cannot be exhaustively defined by multimorbidity."
+          "body": ". 10 and 30, as the index is the deficit count.** The index is a ratio of deficits present to deficits considered, not a count."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Accelerated aging.** Frailty as a common outcome of accelerated aging explains decline despite stable diseases."
+          "body": ". 0.10 and 0.30, as each deficit is worth 0.01.** Each deficit counts as one of 40, not as 0.01."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Established disability.** Disability is kept separate from frailty and is one of its outcomes."
+          "body": ". 0.25 and 0.75, with no upper limit to the index.** The index shows a universal limit to its increase at about 0.7."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Muscle loss.** Frailty cannot be exhaustively defined by sarcopenia."
+          "body": ". 0.25 and 0.75, though above about 0.7 is rare.** The ratios are right, and the index has a universal limit near 0.7, so 0.75 is beyond the usual range."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Frailty can be seen as the final common outcome of accelerated aging processes: a state of susceptibility related to diseases that evolves independently of them.** Her decline while her diseases stay stable fits that view.\n"
+        "text": "**The Frailty Index is the proportion of deficits present among those considered, so 10 of 40 gives 0.25; it correlates strongly with mortality and shows a universal limit to its rise at about 0.7, and at least 30 to 40 deficits are recommended.**\n"
       },
       {
         "options": [
@@ -49780,7 +49777,7 @@
         ]
       },
       {
-        "text": "\nTrap: The cumulative burden of her diseases tempts, but her diseases are stable while she declines; frailty as accelerated aging evolves independently of them.\n\nReference · Hazzard 8e, Ch. 42, pp. 616–618, 623–624."
+        "text": "\nTrap: 0.25 and 0.75 with no upper limit tempts because the arithmetic is right, but the index has a universal limit near 0.7, so a value of 0.75 is beyond the range usually seen.\n\nReference · Hazzard 8e, pp. 621–623, Table 42-3; Searle et al., BMC Geriatr 2008;8:24."
       }
     ],
     "content_changed": true
@@ -109014,20 +109011,20 @@
     "id": "mcq-80f80447923ccdae3ce03cfa",
     "sourceIndex": 1327,
     "kind": "practice",
-    "q": "An 81-year-old woman with unintentional weight loss, weak grip and slow walking is evaluated for frailty. How does the phenotype model explain her frailty?",
+    "q": "An 81-year-old woman is frail by the phenotype, with exhaustion as one of her criteria. She takes eight medicines and has lost 3 kg. A comprehensive care plan is being drawn up. Which causes of her exhaustion should the plan look for, under the ICFSR guideline?",
     "o": [
-      "As a central appetite disorder alone",
-      "As a count of chronic diagnoses",
-      "As dependence in bathing and dressing",
-      "As dysregulated stress-response systems"
+      "Depression, anemia, hypotension, thyroid, and B12",
+      "Sleep apnea, heart failure, and a chronic infection",
+      "Low testosterone, growth hormone, and vitamin D",
+      "No search, as exhaustion reflects aging in frailty"
     ],
-    "c": 3,
+    "c": 0,
     "accepted": [
-      3
+      0
     ],
     "t": "Hazzard",
-    "explanation": "**In the phenotype model, frailty results from dysregulation of the stress-response systems responsible for resilience, with loss of homeostatic capacity.** Its criteria are milestones of a vicious cycle of declining energetics: undernutrition, sarcopenia, lower metabolic rate, slowing and less activity.\n\n**A. Appetite disorder alone.** Anorexia of aging is one part of the cycle, not the whole explanation.\n**B. Count of diagnoses.** Counting problems is the deficit-accumulation approach.\n**C. Dependence in self-care.** Dependence is disability, an outcome kept separate from frailty.\n**D. Stress-response dysregulation.** The phenotype model sees frailty as dysregulated stress-response systems that lose homeostatic reserve; her weight loss, weak grip and slow gait are milestones of the resulting cycle of declining energetics.\n\nTrap: A count of chronic diagnoses is a recognized frailty measure, but it is the deficit-accumulation model, not the phenotype model.\n\nReference · Hazzard 8e, Ch. 42, pp. 618–620, Figure 42-2.",
-    "ref": "Hazzard Ch 42 — FRAILTY",
+    "explanation": "**The ICFSR guideline recommends that a frailty care plan systematically address polypharmacy, sarcopenia, treatable causes of weight loss, and the causes of exhaustion: depression, anemia, hypotension, hypothyroidism, and vitamin B12 deficiency.**\n\n**A. Depression, anemia, hypotension, thyroid, and B12.** These are the causes of exhaustion the care plan should address.\n**B. Sleep apnea, heart failure, and a chronic infection.** These may matter, but the named causes are depression, anemia, hypotension, hypothyroidism, and B12 deficiency.\n**C. Low testosterone, growth hormone, and vitamin D.** Pharmacological treatment, hormones included, is not recommended for frailty.\n**D. No search, as exhaustion reflects aging in frailty.** Exhaustion has treatable causes that the plan should address.\n\nTrap: Low testosterone, growth hormone, and vitamin D tempt because hormonal decline seems to fit frailty, but drug treatment is not recommended, and the named causes are depression, anemia, hypotension, hypothyroidism, and B12 deficiency.\n\nReference · Dent et al., J Nutr Health Aging 2019, ICFSR Recommendations 3 and 10; Hazzard 8e, pp. 619–620.",
+    "ref": "Dent et al., J Nutr Health Aging 2019, ICFSR Recommendations 3 and 10; Hazzard 8e, pp. 619–620",
     "images": [],
     "topic": 3,
     "law": false,
@@ -109038,46 +109035,46 @@
       47
     ],
     "sourceChecked": {
-      "release": "v675",
-      "route": "fix70a-book-check",
-      "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 42",
-      "locator": "pp. 618–619",
+      "release": "v700",
+      "route": "fix78-harden",
+      "source": "Dent E et al., Physical frailty: ICFSR international clinical practice guidelines, J Nutr Health Aging 2019; Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 42",
+      "locator": "ICFSR 2019 Recommendations 3 and 10; Hazzard pp. 619–620",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-12T22:40:00+02:00"
+      "changedAt": "2026-12-13T12:00:00+02:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Appetite disorder alone.** Anorexia of aging is one part of the cycle, not the whole explanation."
+          "body": ". Depression, anemia, hypotension, thyroid, and B12.** These are the causes of exhaustion the care plan should address."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Count of diagnoses.** Counting problems is the deficit-accumulation approach."
+          "body": ". Sleep apnea, heart failure, and a chronic infection.** These may matter, but the named causes are depression, anemia, hypotension, hypothyroidism, and B12 deficiency."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Dependence in self-care.** Dependence is disability, an outcome kept separate from frailty."
+          "body": ". Low testosterone, growth hormone, and vitamin D.** Pharmacological treatment, hormones included, is not recommended for frailty."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Stress-response dysregulation.** The phenotype model sees frailty as dysregulated stress-response systems that lose homeostatic reserve; her weight loss, weak grip and slow gait are milestones of the resulting cycle of declining energetics."
+          "body": ". No search, as exhaustion reflects aging in frailty.** Exhaustion has treatable causes that the plan should address."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**In the phenotype model, frailty results from dysregulation of the stress-response systems responsible for resilience, with loss of homeostatic capacity.** Its criteria are milestones of a vicious cycle of declining energetics: undernutrition, sarcopenia, lower metabolic rate, slowing and less activity.\n"
+        "text": "**The ICFSR guideline recommends that a frailty care plan systematically address polypharmacy, sarcopenia, treatable causes of weight loss, and the causes of exhaustion: depression, anemia, hypotension, hypothyroidism, and vitamin B12 deficiency.**\n"
       },
       {
         "options": [
@@ -109100,7 +109097,7 @@
         ]
       },
       {
-        "text": "\nTrap: A count of chronic diagnoses is a recognized frailty measure, but it is the deficit-accumulation model, not the phenotype model.\n\nReference · Hazzard 8e, Ch. 42, pp. 618–620, Figure 42-2."
+        "text": "\nTrap: Low testosterone, growth hormone, and vitamin D tempt because hormonal decline seems to fit frailty, but drug treatment is not recommended, and the named causes are depression, anemia, hypotension, hypothyroidism, and B12 deficiency.\n\nReference · Dent et al., J Nutr Health Aging 2019, ICFSR Recommendations 3 and 10; Hazzard 8e, pp. 619–620."
       }
     ],
     "content_changed": true
@@ -118001,20 +117998,20 @@
     "id": "mcq-1de979eb6f87a866165b9192",
     "sourceIndex": 1424,
     "kind": "practice",
-    "q": "An 86-year-old man with coronary disease is being considered for an invasive cardiac procedure. His ejection fraction, coronary anatomy and kidney function are known, but his overall vulnerability has not been assessed. What does a frailty assessment add?",
+    "q": "An 86-year-old man is being considered for elective colectomy for an early cancer. His heart, lung, and kidney tests are acceptable, but he meets four frailty phenotype criteria. His daughter asks what his frailty adds to the surgical risk picture. What is accurate?",
     "o": [
-      "Prognosis after the procedure to guide individual care",
-      "A cardiac severity score that replaces organ testing",
-      "A diagnosis count that replaces functional review",
-      "Formal clearance based on walking independently"
+      "Little, once organ function tests are acceptable",
+      "Higher risk of complications, institution, and death",
+      "A higher risk of wound infection alone",
+      "Higher mortality, but no effect on discharge setting"
     ],
-    "c": 0,
+    "c": 1,
     "accepted": [
-      0
+      1
     ],
     "t": "Hazzard",
-    "explanation": "**Traditional risk assessment rests on comorbid conditions or single organ systems and does not estimate individual physiologic reserve; frailty assessment fills that gap.** In cardiovascular disease it is most useful for counseling on prognosis after a procedure and planning personalized care.\n\n**A. Prognosis to guide care.** Frailty predicts complications, institutional discharge and mortality, which informs counseling and planning.\n**B. Replaces organ testing.** Frailty adds to organ-specific assessment; it does not replace it.\n**C. Diagnosis count.** A diagnosis count does not capture physiologic reserve.\n**D. Clearance by walking.** Frailty assessment informs counseling rather than granting clearance.\n\nTrap: Formal clearance based on walking independently tempts as a practical use, but frailty assessment informs prognosis and planning rather than granting clearance.\n\nReference · Hazzard 8e, Ch. 42, pp. 616, 626–628.",
-    "ref": "Hazzard Ch 42 — FRAILTY",
+    "explanation": "**Frailty identifies surgical candidates far more likely to have postoperative complications such as pneumonia, delirium, and urinary infection, prolonged stays, discharge to nursing homes or long-term care, and higher mortality, so its assessment informs counseling and planning.**\n\n**A. Little, once organ function tests are acceptable.** Frailty adds risk beyond organ function tests.\n**B. Higher risk of complications, institution, and death.** Frail patients have more complications, longer stays, more institutional discharge, and higher mortality.\n**C. A higher risk of wound infection alone.** The added risks include pneumonia, delirium, urinary infection, and more.\n**D. Higher mortality, but no effect on discharge setting.** Frailty also predicts discharge to nursing homes or long-term care.\n\nTrap: Little, once organ tests are acceptable, tempts because the usual work-up looks reassuring, but frailty predicts complications, institutional discharge, and death beyond organ testing.\n\nReference · Hazzard 8e, pp. 627–629.",
+    "ref": "Hazzard 8e, pp. 627–629",
     "images": [],
     "topic": 3,
     "law": false,
@@ -118022,46 +118019,46 @@
     "chapterTitle": "Frailty",
     "sourceType": "Hazzard practice",
     "sourceChecked": {
-      "release": "v678",
-      "route": "fix70a-book-check",
+      "release": "v700",
+      "route": "fix78-harden",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 42",
-      "locator": "pp. 627–628",
+      "locator": "pp. 627–629",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-12T22:40:00+02:00"
+      "changedAt": "2026-12-13T12:00:00+02:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Prognosis to guide care.** Frailty predicts complications, institutional discharge and mortality, which informs counseling and planning."
+          "body": ". Little, once organ function tests are acceptable.** Frailty adds risk beyond organ function tests."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Replaces organ testing.** Frailty adds to organ-specific assessment; it does not replace it."
+          "body": ". Higher risk of complications, institution, and death.** Frail patients have more complications, longer stays, more institutional discharge, and higher mortality."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Diagnosis count.** A diagnosis count does not capture physiologic reserve."
+          "body": ". A higher risk of wound infection alone.** The added risks include pneumonia, delirium, urinary infection, and more."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Clearance by walking.** Frailty assessment informs counseling rather than granting clearance."
+          "body": ". Higher mortality, but no effect on discharge setting.** Frailty also predicts discharge to nursing homes or long-term care."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Traditional risk assessment rests on comorbid conditions or single organ systems and does not estimate individual physiologic reserve; frailty assessment fills that gap.** In cardiovascular disease it is most useful for counseling on prognosis after a procedure and planning personalized care.\n"
+        "text": "**Frailty identifies surgical candidates far more likely to have postoperative complications such as pneumonia, delirium, and urinary infection, prolonged stays, discharge to nursing homes or long-term care, and higher mortality, so its assessment informs counseling and planning.**\n"
       },
       {
         "options": [
@@ -118084,7 +118081,7 @@
         ]
       },
       {
-        "text": "\nTrap: Formal clearance based on walking independently tempts as a practical use, but frailty assessment informs prognosis and planning rather than granting clearance.\n\nReference · Hazzard 8e, Ch. 42, pp. 616, 626–628."
+        "text": "\nTrap: Little, once organ tests are acceptable, tempts because the usual work-up looks reassuring, but frailty predicts complications, institutional discharge, and death beyond organ testing.\n\nReference · Hazzard 8e, pp. 627–629."
       }
     ],
     "content_changed": true
@@ -119489,20 +119486,20 @@
     "id": "mcq-bc24e7f8e5a730eac8743b21",
     "sourceIndex": 1440,
     "kind": "practice",
-    "q": "An 86-year-old woman has fallen four times in 3 months. Her BMI is 18, her grip is weak, her gait is slow and her albumin is 3.0 g/dL. Which additional finding would meet a third phenotype criterion for frailty?",
+    "q": "An 86-year-old woman has fallen four times in 3 months. Her BMI is 18, her grip is weak, her gait is slow, and her albumin is 3.0 g/dL. Which additional finding would meet a third phenotype criterion for frailty?",
     "o": [
-      "Unintentional loss of over 10 lb in the past year",
-      "A 25 mm Hg fall in systolic pressure on standing",
       "Difficulty bathing and dressing over the past year",
-      "Three more falls during the day in 6 months"
+      "A 25 mm Hg fall in systolic pressure on standing",
+      "Unintentional loss of more than 10 lb in the past year",
+      "Three more falls in the daytime over 6 months"
     ],
-    "c": 0,
+    "c": 2,
     "accepted": [
-      0
+      2
     ],
     "t": "Hazzard",
-    "explanation": "**Three or more of the five phenotype criteria define frailty: unintentional weight loss of more than 10 lb in the prior year, weak grip, self-reported exhaustion, slow walking and low activity.** Weak grip and slow gait give her two, so documented weight loss would make three.\n\n**A. Weight loss over 10 lb.** Unintentional loss of more than 10 lb in the prior year is the weight-loss criterion.\n**B. Orthostatic fall.** Impaired orthostatic hemodynamics is a sign of autonomic dysfunction, not a criterion.\n**C. Difficulty bathing and dressing.** Dependence in daily activities is disability, not a criterion.\n**D. More falls.** Falls are a downstream geriatric syndrome, not a criterion.\n\nTrap: A low BMI or albumin is not the criterion; the criterion is unintentional weight loss over the past year.\n\nReference · Hazzard 8e, Ch. 42, pp. 618–620, 624, Table 42-2.",
-    "ref": "Hazzard 8e (marked) · pp.619–620, Table 42-2",
+    "explanation": "**The phenotype counts unintentional weight loss of more than 10 lb in the prior year, weak grip, exhaustion, slow walking, and low activity; falls, low BMI, low albumin, orthostasis, and disability are not among the criteria.**\n\n**A. Difficulty bathing and dressing over the past year.** Disability is an outcome of frailty, not a phenotype criterion.\n**B. A 25 mm Hg fall in systolic pressure on standing.** Orthostatic hypotension is not a phenotype criterion.\n**C. Unintentional loss of more than 10 lb in the past year.** More than 10 lb lost unintentionally in a year is a phenotype criterion.\n**D. Three more falls in the daytime over 6 months.** Falls are not among the five criteria.\n\nTrap: Three more daytime falls tempt because falls dominate her story, but falls are not a phenotype criterion; weight loss of more than 10 lb is.\n\nReference · Hazzard 8e, pp. 619–620, Table 42-2.",
+    "ref": "Hazzard 8e, pp. 619–620, Table 42-2",
     "images": [],
     "topic": 3,
     "law": false,
@@ -119510,48 +119507,47 @@
     "chapterTitle": "Frailty",
     "sourceType": "Hazzard practice",
     "topics": [],
-    "label": "Source: Hazzard 8e (marked) · pp.619–620, Table 42-2",
     "sourceChecked": {
-      "release": "v672",
-      "route": "fix70a-book-check",
+      "release": "v700",
+      "route": "fix78-harden",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 42",
-      "locator": "p. 620, Table 42-2",
+      "locator": "pp. 619–620, Table 42-2",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-12T22:40:00+02:00"
+      "changedAt": "2026-12-13T12:00:00+02:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Weight loss over 10 lb.** Unintentional loss of more than 10 lb in the prior year is the weight-loss criterion."
+          "body": ". Difficulty bathing and dressing over the past year.** Disability is an outcome of frailty, not a phenotype criterion."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Orthostatic fall.** Impaired orthostatic hemodynamics is a sign of autonomic dysfunction, not a criterion."
+          "body": ". A 25 mm Hg fall in systolic pressure on standing.** Orthostatic hypotension is not a phenotype criterion."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Difficulty bathing and dressing.** Dependence in daily activities is disability, not a criterion."
+          "body": ". Unintentional loss of more than 10 lb in the past year.** More than 10 lb lost unintentionally in a year is a phenotype criterion."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". More falls.** Falls are a downstream geriatric syndrome, not a criterion."
+          "body": ". Three more falls in the daytime over 6 months.** Falls are not among the five criteria."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Three or more of the five phenotype criteria define frailty: unintentional weight loss of more than 10 lb in the prior year, weak grip, self-reported exhaustion, slow walking and low activity.** Weak grip and slow gait give her two, so documented weight loss would make three.\n"
+        "text": "**The phenotype counts unintentional weight loss of more than 10 lb in the prior year, weak grip, exhaustion, slow walking, and low activity; falls, low BMI, low albumin, orthostasis, and disability are not among the criteria.**\n"
       },
       {
         "options": [
@@ -119574,7 +119570,7 @@
         ]
       },
       {
-        "text": "\nTrap: A low BMI or albumin is not the criterion; the criterion is unintentional weight loss over the past year.\n\nReference · Hazzard 8e, Ch. 42, pp. 618–620, 624, Table 42-2."
+        "text": "\nTrap: Three more daytime falls tempt because falls dominate her story, but falls are not a phenotype criterion; weight loss of more than 10 lb is.\n\nReference · Hazzard 8e, pp. 619–620, Table 42-2."
       }
     ],
     "content_changed": true
@@ -162866,20 +162862,20 @@
     "id": "mcq-c49291f4ec6d557db5a215f2",
     "sourceIndex": 1912,
     "kind": "practice",
-    "q": "A 76-year-old man meets the phenotype criteria for exhaustion and slow walking. Which additional finding belongs to the phenotype and would make him frail?",
+    "q": "A 79-year-old woman is frail by the phenotype. Her weight is stable, her vitamin D is 34 ng/mL, and her testosterone and thyroid tests are normal. Her son asks which treatment the frailty guidelines recommend first. What is the answer?",
     "o": [
-      "Inability to stand from a chair without his arms",
-      "Unintended loss of over 10 lb in the past year",
-      "More than five chronic illnesses",
-      "Daily help needed with bathing and dressing"
+      "Vitamin D 2000 IU a day for frailty itself",
+      "A protein supplement, as frail adults need one",
+      "A trial of testosterone gel to rebuild muscle mass",
+      "A multicomponent exercise program with resistance work"
     ],
-    "c": 1,
+    "c": 3,
     "accepted": [
-      1
+      3
     ],
     "t": "Hazzard",
-    "explanation": "**The phenotype counts five criteria (unintentional weight loss, weakness, exhaustion, slowness and low activity), and three make a person frail.** Items from other frailty tools or from disability measures do not count toward it.\n\n**A. Chair stand.** A chair-stand item belongs to the Gill Frailty Measure.\n**B. Weight loss over 10 lb.** Unintentional loss of more than 10 lb in the prior year is a phenotype criterion.\n**C. More than five illnesses.** More than five illnesses is an item of the FRAIL scale.\n**D. Help with bathing and dressing.** Dependence in daily activities is disability, kept separate from frailty.\n\nTrap: Inability to stand from a chair tempts as a sign of weakness, but that item belongs to the Gill measure; the phenotype criterion is unintended weight loss over 10 lb.\n\nReference · Hazzard 8e, Ch. 42, pp. 617, 619–622, Tables 42-2 and 42-3.",
-    "ref": "Hazzard Ch 42 — FRAILTY",
+    "explanation": "**The ICFSR guideline strongly recommends a multicomponent physical activity program for older people with frailty; protein or calorie supplements are considered when weight loss or undernutrition is diagnosed, vitamin D only for deficiency, and current drugs are not recommended for frailty.**\n\n**A. Vitamin D 2000 IU a day for frailty itself.** Vitamin D is not recommended for frailty without deficiency; hers is normal.\n**B. A protein supplement, as frail adults need one.** Supplementation is considered when weight loss or undernutrition is present; her weight is stable.\n**C. A trial of testosterone gel to rebuild muscle mass.** Pharmacological treatment is not recommended for frailty.\n**D. A multicomponent exercise program with resistance work.** A multicomponent physical activity program is the strong recommendation.\n\nTrap: Vitamin D 2000 IU a day tempts because it is widely given to frail older adults, but it is not recommended for frailty unless deficiency is present.\n\nReference · Dent et al., J Nutr Health Aging 2019, ICFSR Recommendations 5, 7, 10, 11; Hazzard 8e, p. 629.",
+    "ref": "Dent et al., J Nutr Health Aging 2019, ICFSR Recommendations 5, 7, 10, 11; Hazzard 8e, p. 629",
     "images": [],
     "topic": 3,
     "law": false,
@@ -162887,46 +162883,46 @@
     "chapterTitle": "Frailty",
     "sourceType": "Hazzard practice",
     "sourceChecked": {
-      "release": "v678",
-      "route": "fix70a-book-check",
-      "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 42",
-      "locator": "pp. 620–622, Tables 42-2 and 42-3",
+      "release": "v700",
+      "route": "fix78-harden",
+      "source": "Dent E et al., Physical frailty: ICFSR international clinical practice guidelines, J Nutr Health Aging 2019; Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 42",
+      "locator": "ICFSR 2019 Recommendations 5, 7, 10, 11; Hazzard p. 629",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-12T22:40:00+02:00"
+      "changedAt": "2026-12-13T12:00:00+02:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Chair stand.** A chair-stand item belongs to the Gill Frailty Measure."
+          "body": ". Vitamin D 2000 IU a day for frailty itself.** Vitamin D is not recommended for frailty without deficiency; hers is normal."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Weight loss over 10 lb.** Unintentional loss of more than 10 lb in the prior year is a phenotype criterion."
+          "body": ". A protein supplement, as frail adults need one.** Supplementation is considered when weight loss or undernutrition is present; her weight is stable."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". More than five illnesses.** More than five illnesses is an item of the FRAIL scale."
+          "body": ". A trial of testosterone gel to rebuild muscle mass.** Pharmacological treatment is not recommended for frailty."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Help with bathing and dressing.** Dependence in daily activities is disability, kept separate from frailty."
+          "body": ". A multicomponent exercise program with resistance work.** A multicomponent physical activity program is the strong recommendation."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**The phenotype counts five criteria (unintentional weight loss, weakness, exhaustion, slowness and low activity), and three make a person frail.** Items from other frailty tools or from disability measures do not count toward it.\n"
+        "text": "**The ICFSR guideline strongly recommends a multicomponent physical activity program for older people with frailty; protein or calorie supplements are considered when weight loss or undernutrition is diagnosed, vitamin D only for deficiency, and current drugs are not recommended for frailty.**\n"
       },
       {
         "options": [
@@ -162949,7 +162945,7 @@
         ]
       },
       {
-        "text": "\nTrap: Inability to stand from a chair tempts as a sign of weakness, but that item belongs to the Gill measure; the phenotype criterion is unintended weight loss over 10 lb.\n\nReference · Hazzard 8e, Ch. 42, pp. 617, 619–622, Tables 42-2 and 42-3."
+        "text": "\nTrap: Vitamin D 2000 IU a day tempts because it is widely given to frail older adults, but it is not recommended for frailty unless deficiency is present.\n\nReference · Dent et al., J Nutr Health Aging 2019, ICFSR Recommendations 5, 7, 10, 11; Hazzard 8e, p. 629."
       }
     ],
     "content_changed": true
@@ -251273,20 +251269,20 @@
     "id": "mcq-0455ddd0fbd88a1d8794fc36",
     "sourceIndex": 4714,
     "kind": "practice",
-    "q": "How is the Frailty Index calculated?",
+    "q": "An 82-year-old woman is admitted with pneumonia, bedbound and needing help with all care. Two weeks ago she lived alone, walked outdoors with a cane, shopped with help, and needed no help with personal care, though she felt slowed up. The ward rates her Clinical Frailty Scale. Which approach and score fit?",
     "o": [
-      "Counting the five criteria of the physical phenotype",
-      "Assigning one of seven categories by clinical judgment",
-      "Dividing deficits present by the deficits considered",
-      "Scoring nine domains in a structured evaluation"
+      "Score her baseline before the illness: about 5",
+      "Score today's state: 7, as she is fully dependent",
+      "Score today's state: 8, as she is acutely ill",
+      "Defer any score until she has fully recovered"
     ],
-    "c": 2,
+    "c": 0,
     "accepted": [
-      2
+      0
     ],
     "t": "Hazzard",
-    "explanation": "**The Frailty Index is the ratio of the deficits present in a person to the total number of deficits considered, an unweighted proportion.** It rises nonlinearly with age toward a limit near 0.7 and correlates strongly with mortality.\n\n**A. Five phenotype criteria.** Counting five physical criteria is the physical frailty phenotype.\n**B. Seven categories.** Seven categories by clinical judgment is the Clinical Frailty Scale.\n**C. Deficits present over considered.** This ratio is the Frailty Index.\n**D. Nine domains.** Nine domains scored 0–17 is the Edmonton Frail Scale.\n\nTrap: Counting five phenotype criteria tempts as a frailty count, but the Frailty Index is the ratio of deficits present to deficits considered.\n\nReference · Hazzard 8e, Ch. 42, pp. 620–623, Table 42-3.",
-    "ref": "Hazzard 8e Ch 42 · p620, p623",
+    "explanation": "**When a person is acutely unwell, the Clinical Frailty Scale scores how they were 2 weeks earlier, not today; mild frailty (CFS 5) means evident slowing and help with higher-order tasks such as shopping, while CFS 7 is complete dependence for personal care.**\n\n**A. Score her baseline before the illness: about 5.** Help with shopping and evident slowing, without personal-care help, is mild frailty at baseline.\n**B. Score today's state: 7, as she is fully dependent.** Acute illness is not scored; her baseline 2 weeks ago is.\n**C. Score today's state: 8, as she is acutely ill.** Level 8 is for people approaching the end of life; scoring uses her baseline.\n**D. Defer any score until she has fully recovered.** The scale is rated now, from the baseline history.\n\nTrap: Scoring today's state as 7 tempts because she is fully dependent now, but the CFS rates the baseline 2 weeks before acute illness.\n\nKey note: Hazzard 8e (p. 623) describes the Clinical Frailty Scale as a seven-category tool; the 2020 version 2.0 has nine levels and instructs rating the baseline 2 weeks before an acute illness.\n\nReference · Rockwood et al., Clinical Frailty Scale v2.0 and Top Tips, Dalhousie University 2020; Hazzard 8e, pp. 621–623, Table 42-3.",
+    "ref": "Rockwood et al., Clinical Frailty Scale v2.0 and Top Tips, Dalhousie University 2020; Hazzard 8e, pp. 621–623, Table 42-3",
     "images": [],
     "topic": 3,
     "law": false,
@@ -251296,46 +251292,46 @@
     "source": "drill",
     "drillNumber": 5,
     "sourceChecked": {
-      "release": "v678",
-      "route": "fix70a-book-check",
-      "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 42",
-      "locator": "pp. 620–623, Table 42-3",
+      "release": "v700",
+      "route": "fix78-harden",
+      "source": "Rockwood K et al., Clinical Frailty Scale version 2.0 and Top Tips (Dalhousie University, 2020); Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 42",
+      "locator": "CFS v2.0 Top Tips (2020); Hazzard pp. 621–623, Table 42-3",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-12T22:40:00+02:00"
+      "changedAt": "2026-12-13T12:00:00+02:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Five phenotype criteria.** Counting five physical criteria is the physical frailty phenotype."
+          "body": ". Score her baseline before the illness: about 5.** Help with shopping and evident slowing, without personal-care help, is mild frailty at baseline."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Seven categories.** Seven categories by clinical judgment is the Clinical Frailty Scale."
+          "body": ". Score today's state: 7, as she is fully dependent.** Acute illness is not scored; her baseline 2 weeks ago is."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Deficits present over considered.** This ratio is the Frailty Index."
+          "body": ". Score today's state: 8, as she is acutely ill.** Level 8 is for people approaching the end of life; scoring uses her baseline."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Nine domains.** Nine domains scored 0–17 is the Edmonton Frail Scale."
+          "body": ". Defer any score until she has fully recovered.** The scale is rated now, from the baseline history."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**The Frailty Index is the ratio of the deficits present in a person to the total number of deficits considered, an unweighted proportion.** It rises nonlinearly with age toward a limit near 0.7 and correlates strongly with mortality.\n"
+        "text": "**When a person is acutely unwell, the Clinical Frailty Scale scores how they were 2 weeks earlier, not today; mild frailty (CFS 5) means evident slowing and help with higher-order tasks such as shopping, while CFS 7 is complete dependence for personal care.**\n"
       },
       {
         "options": [
@@ -251358,7 +251354,7 @@
         ]
       },
       {
-        "text": "\nTrap: Counting five phenotype criteria tempts as a frailty count, but the Frailty Index is the ratio of deficits present to deficits considered.\n\nReference · Hazzard 8e, Ch. 42, pp. 620–623, Table 42-3."
+        "text": "\nTrap: Scoring today's state as 7 tempts because she is fully dependent now, but the CFS rates the baseline 2 weeks before acute illness.\n\nKey note: Hazzard 8e (p. 623) describes the Clinical Frailty Scale as a seven-category tool; the 2020 version 2.0 has nine levels and instructs rating the baseline 2 weeks before an acute illness.\n\nReference · Rockwood et al., Clinical Frailty Scale v2.0 and Top Tips, Dalhousie University 2020; Hazzard 8e, pp. 621–623, Table 42-3."
       }
     ],
     "content_changed": true
@@ -251367,20 +251363,20 @@
     "id": "mcq-6eed0d03806d69f3a013331f",
     "sourceIndex": 4715,
     "kind": "practice",
-    "q": "In the deficit-accumulation approach, what does the Frailty Index express?",
+    "q": "A research nurse builds a Frailty Index for a clinic from 12 items covering mobility, mood, and continence. A colleague objects. Which standard does the index miss?",
     "o": [
-      "The proportion of considered deficits that are present",
-      "The absolute number of deficits across systems",
-      "The particular combination of deficits present",
-      "A severity-weighted score for each chronic illness"
+      "Each deficit should be weighted by its severity",
+      "At least 30 to 40 deficits should be included",
+      "The deficits should come from one organ system",
+      "The index should use the five phenotype criteria"
     ],
-    "c": 0,
+    "c": 1,
     "accepted": [
-      0
+      1
     ],
     "t": "Hazzard",
-    "explanation": "**The Frailty Index expresses the proportion of all potential deficits considered that are present, rather than their specific nature or combination.** It treats deficits as equal and counts them unweighted.\n\n**A. Proportion present.** The ratio of deficits present to deficits considered is the index.\n**B. Absolute number.** The index is a ratio, not a raw count.\n**C. Specific combination.** The specific nature or combination of deficits is not what it expresses.\n**D. Severity weighting.** The index is an unweighted count that assumes deficits are equal.\n\nTrap: The absolute number of deficits tempts as a count of damage, but the index is a proportion of the deficits considered.\n\nReference · Hazzard 8e, Ch. 42, pp. 620, 623.",
-    "ref": "Hazzard 8e Ch 42 · p623",
+    "explanation": "**The Frailty Index is the proportion of deficits present among those considered, with deficits treated as equal; it predicts death, institutionalization, and worsening health strongly when at least 30 variables are included, and 30 to 40 deficits are recommended.**\n\n**A. Each deficit should be weighted by its severity.** The index assumes equality of deficits, which does not limit its predictive value.\n**B. At least 30 to 40 deficits should be included.** Twelve items fall well short of the recommended 30 to 40 deficits.\n**C. The deficits should come from one organ system.** Deficits span many systems; that breadth is the point of the index.\n**D. The index should use the five phenotype criteria.** The phenotype is a separate model; the index counts deficits across health.\n\nTrap: Weighting each deficit by severity tempts because deficits differ in importance, but the index treats deficits as equal; its flaw here is too few items.\n\nReference · Hazzard 8e, pp. 621–623, Table 42-3; Searle et al., BMC Geriatr 2008;8:24.",
+    "ref": "Hazzard 8e, pp. 621–623, Table 42-3; Searle et al., BMC Geriatr 2008;8:24",
     "images": [],
     "topic": 3,
     "law": false,
@@ -251390,46 +251386,46 @@
     "source": "drill",
     "drillNumber": 6,
     "sourceChecked": {
-      "release": "v678",
-      "route": "fix70a-book-check",
-      "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 42",
-      "locator": "p. 623",
+      "release": "v700",
+      "route": "fix78-harden",
+      "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 42; Searle SD et al., BMC Geriatr 2008 (standard procedure for a frailty index)",
+      "locator": "pp. 621–623, Table 42-3; Searle 2008",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-12T22:40:00+02:00"
+      "changedAt": "2026-12-13T12:00:00+02:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Proportion present.** The ratio of deficits present to deficits considered is the index."
+          "body": ". Each deficit should be weighted by its severity.** The index assumes equality of deficits, which does not limit its predictive value."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Absolute number.** The index is a ratio, not a raw count."
+          "body": ". At least 30 to 40 deficits should be included.** Twelve items fall well short of the recommended 30 to 40 deficits."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Specific combination.** The specific nature or combination of deficits is not what it expresses."
+          "body": ". The deficits should come from one organ system.** Deficits span many systems; that breadth is the point of the index."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Severity weighting.** The index is an unweighted count that assumes deficits are equal."
+          "body": ". The index should use the five phenotype criteria.** The phenotype is a separate model; the index counts deficits across health."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**The Frailty Index expresses the proportion of all potential deficits considered that are present, rather than their specific nature or combination.** It treats deficits as equal and counts them unweighted.\n"
+        "text": "**The Frailty Index is the proportion of deficits present among those considered, with deficits treated as equal; it predicts death, institutionalization, and worsening health strongly when at least 30 variables are included, and 30 to 40 deficits are recommended.**\n"
       },
       {
         "options": [
@@ -251452,7 +251448,7 @@
         ]
       },
       {
-        "text": "\nTrap: The absolute number of deficits tempts as a count of damage, but the index is a proportion of the deficits considered.\n\nReference · Hazzard 8e, Ch. 42, pp. 620, 623."
+        "text": "\nTrap: Weighting each deficit by severity tempts because deficits differ in importance, but the index treats deficits as equal; its flaw here is too few items.\n\nReference · Hazzard 8e, pp. 621–623, Table 42-3; Searle et al., BMC Geriatr 2008;8:24."
       }
     ],
     "content_changed": true
@@ -251461,20 +251457,20 @@
     "id": "mcq-bd0f0052aa882a252622a349",
     "sourceIndex": 4716,
     "kind": "practice",
-    "q": "Which statement describes the Clinical Frailty Scale?",
+    "q": "An 88-year-old man in a care home uses a wheelchair and is completely dependent for bathing, dressing, and toileting after a stroke, but he has been medically stable for a year and is not thought to be near death. Which Clinical Frailty Scale level fits?",
     "o": [
-      "It grades frailty in seven categories from the clinician's overall impression",
-      "It is the ratio of deficits present to deficits considered",
-      "It covers physical function, leaving out cognition and disability",
-      "It scores nine domains and was built for clinicians without geriatric training"
+      "5, mildly frail",
+      "6, moderately frail",
+      "7, severely frail",
+      "9, terminally ill"
     ],
-    "c": 0,
+    "c": 2,
     "accepted": [
-      0
+      2
     ],
     "t": "Hazzard",
-    "explanation": "**The Clinical Frailty Scale is a simpler, seven-category scale based on the clinician's overall impression, with predictive power similar to the Frailty Index for institutionalization and death.** It mixes comorbidity, cognitive impairment and disability, which other groups keep separate.\n\n**A. Seven categories by impression.** A clinician's global judgment from very fit to severely frail is the scale.\n**B. Ratio of deficits.** The ratio of deficits is the Frailty Index.\n**C. Physical function only.** The scale mixes comorbidity, cognitive impairment and disability.\n**D. Nine domains.** Nine domains for clinicians without specialized training is the Edmonton Frail Scale.\n\nTrap: Scoring nine domains for clinicians without geriatric training tempts as a simple bedside tool, but that is the Edmonton Frail Scale.\n\nReference · Hazzard 8e, Ch. 42, pp. 621–623, Table 42-3.",
-    "ref": "Hazzard 8e Ch 42 · p623",
+    "explanation": "**Clinical Frailty Scale level 7 (severely frail) is complete dependence for personal care while stable and not at high risk of dying within about 6 months; level 8 is approaching the end of life, and level 9 is terminal illness.**\n\n**A. 5, mildly frail.** Mild frailty involves help with higher-order tasks, not complete personal-care dependence.\n**B. 6, moderately frail.** Moderate frailty needs help outside and with bathing but not complete dependence.\n**C. 7, severely frail.** Complete dependence for personal care while stable is severe frailty.\n**D. 9, terminally ill.** Terminally ill applies to a life expectancy under 6 months; he is stable.\n\nTrap: Level 6, moderately frail, tempts because he can still sit in his chair, but complete dependence for personal care while stable is level 7.\n\nReference · Rockwood et al., Clinical Frailty Scale v2.0, Dalhousie University 2020; Hazzard 8e, pp. 621–623, Table 42-3.",
+    "ref": "Rockwood et al., Clinical Frailty Scale v2.0, Dalhousie University 2020; Hazzard 8e, pp. 621–623, Table 42-3",
     "images": [],
     "topic": 3,
     "law": false,
@@ -251484,46 +251480,46 @@
     "source": "drill",
     "drillNumber": 7,
     "sourceChecked": {
-      "release": "v678",
-      "route": "fix70a-book-check",
-      "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 42",
-      "locator": "pp. 621, 623, Table 42-3",
+      "release": "v700",
+      "route": "fix78-harden",
+      "source": "Rockwood K et al., Clinical Frailty Scale version 2.0 and Top Tips (Dalhousie University, 2020); Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 42",
+      "locator": "CFS v2.0 (2020); Hazzard pp. 621–623, Table 42-3",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-12T22:40:00+02:00"
+      "changedAt": "2026-12-13T12:00:00+02:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Seven categories by impression.** A clinician's global judgment from very fit to severely frail is the scale."
+          "body": ". 5, mildly frail.** Mild frailty involves help with higher-order tasks, not complete personal-care dependence."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Ratio of deficits.** The ratio of deficits is the Frailty Index."
+          "body": ". 6, moderately frail.** Moderate frailty needs help outside and with bathing but not complete dependence."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Physical function only.** The scale mixes comorbidity, cognitive impairment and disability."
+          "body": ". 7, severely frail.** Complete dependence for personal care while stable is severe frailty."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Nine domains.** Nine domains for clinicians without specialized training is the Edmonton Frail Scale."
+          "body": ". 9, terminally ill.** Terminally ill applies to a life expectancy under 6 months; he is stable."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**The Clinical Frailty Scale is a simpler, seven-category scale based on the clinician's overall impression, with predictive power similar to the Frailty Index for institutionalization and death.** It mixes comorbidity, cognitive impairment and disability, which other groups keep separate.\n"
+        "text": "**Clinical Frailty Scale level 7 (severely frail) is complete dependence for personal care while stable and not at high risk of dying within about 6 months; level 8 is approaching the end of life, and level 9 is terminal illness.**\n"
       },
       {
         "options": [
@@ -251546,7 +251542,7 @@
         ]
       },
       {
-        "text": "\nTrap: Scoring nine domains for clinicians without geriatric training tempts as a simple bedside tool, but that is the Edmonton Frail Scale.\n\nReference · Hazzard 8e, Ch. 42, pp. 621–623, Table 42-3."
+        "text": "\nTrap: Level 6, moderately frail, tempts because he can still sit in his chair, but complete dependence for personal care while stable is level 7.\n\nReference · Rockwood et al., Clinical Frailty Scale v2.0, Dalhousie University 2020; Hazzard 8e, pp. 621–623, Table 42-3."
       }
     ],
     "content_changed": true
@@ -251555,20 +251551,20 @@
     "id": "mcq-a06f2f2499492064230c8ca0",
     "sourceIndex": 4717,
     "kind": "practice",
-    "q": "Which description fits the Edmonton Frail Scale?",
+    "q": "A family physician, trained in general practice, wants a quick frailty tool that also covers cognition, mood, medicines, nutrition, and continence. Which tool fits, and how is it scored?",
     "o": [
-      "A cognitive test that scores frailty from memory testing",
-      "A specialist instrument for geriatric consultation clinics",
-      "A five-item physical phenotype of strength, speed and energy",
-      "A nine-domain tool organised like a geriatric assessment"
+      "The Fried phenotype, scored 0 to 5 on physical items",
+      "The Gill measure, two timed physical tests",
+      "The Frailty Index, 30 or more deficits as a ratio",
+      "The Edmonton Frail Scale, nine domains scored 0 to 17"
     ],
     "c": 3,
     "accepted": [
       3
     ],
     "t": "Hazzard",
-    "explanation": "**The Edmonton Frail Scale assesses nine domains (cognition, general health, functional independence, social support, medication use, nutrition, mood, continence and functional performance) organised like a comprehensive geriatric assessment.** It was built for clinicians with limited time who may lack specialized geriatric training and scores 0 to 17.\n\n**A. Cognitive test.** Cognition is only one of its nine domains.\n**B. Specialist instrument.** It was developed for clinicians without specialized geriatric training.\n**C. Five-item phenotype.** Five physical criteria describe the frailty phenotype.\n**D. Nine-domain tool.** Nine domains consistent with a comprehensive geriatric assessment define it.\n\nTrap: A specialist instrument for geriatric clinics tempts because its domains mirror a geriatric assessment, but it was built for clinicians without specialized training.\n\nReference · Hazzard 8e, Ch. 42, pp. 620–621, 623, Table 42-3.",
-    "ref": "Hazzard 8e Ch 42 · p623",
+    "explanation": "**The Edmonton Frail Scale was developed for clinicians with limited time and no specialized geriatric training; it covers nine domains (cognition, general health, functional independence, social support, medication use, nutrition, mood, continence, and functional performance), scored 0 to 17.**\n\n**A. The Fried phenotype, scored 0 to 5 on physical items.** It is purely physical and does not cover cognition, mood, or continence.\n**B. The Gill measure, two timed physical tests.** It uses only gait and chair-stand tests.\n**C. The Frailty Index, 30 or more deficits as a ratio.** It needs 30 to 40 deficits, which is unwieldy for a quick clinic tool.\n**D. The Edmonton Frail Scale, nine domains scored 0 to 17.** Nine domains, including cognition, mood, medicines, nutrition, and continence, scored 0 to 17, for busy non-specialists.\n\nTrap: The Frailty Index tempts because it is the most comprehensive measure, but it is unwieldy in practice; the Edmonton scale is built for busy clinicians.\n\nReference · Hazzard 8e, pp. 621–623, Table 42-3.",
+    "ref": "Hazzard 8e, pp. 621–623, Table 42-3",
     "images": [],
     "topic": 3,
     "law": false,
@@ -251578,46 +251574,46 @@
     "source": "drill",
     "drillNumber": 8,
     "sourceChecked": {
-      "release": "v678",
-      "route": "fix70a-book-check",
+      "release": "v700",
+      "route": "fix78-harden",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 42",
-      "locator": "p. 623, Table 42-3",
+      "locator": "pp. 621–623, Table 42-3",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-12T22:40:00+02:00"
+      "changedAt": "2026-12-13T12:00:00+02:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Cognitive test.** Cognition is only one of its nine domains."
+          "body": ". The Fried phenotype, scored 0 to 5 on physical items.** It is purely physical and does not cover cognition, mood, or continence."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Specialist instrument.** It was developed for clinicians without specialized geriatric training."
+          "body": ". The Gill measure, two timed physical tests.** It uses only gait and chair-stand tests."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Five-item phenotype.** Five physical criteria describe the frailty phenotype."
+          "body": ". The Frailty Index, 30 or more deficits as a ratio.** It needs 30 to 40 deficits, which is unwieldy for a quick clinic tool."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Nine-domain tool.** Nine domains consistent with a comprehensive geriatric assessment define it."
+          "body": ". The Edmonton Frail Scale, nine domains scored 0 to 17.** Nine domains, including cognition, mood, medicines, nutrition, and continence, scored 0 to 17, for busy non-specialists."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**The Edmonton Frail Scale assesses nine domains (cognition, general health, functional independence, social support, medication use, nutrition, mood, continence and functional performance) organised like a comprehensive geriatric assessment.** It was built for clinicians with limited time who may lack specialized geriatric training and scores 0 to 17.\n"
+        "text": "**The Edmonton Frail Scale was developed for clinicians with limited time and no specialized geriatric training; it covers nine domains (cognition, general health, functional independence, social support, medication use, nutrition, mood, continence, and functional performance), scored 0 to 17.**\n"
       },
       {
         "options": [
@@ -251640,7 +251636,7 @@
         ]
       },
       {
-        "text": "\nTrap: A specialist instrument for geriatric clinics tempts because its domains mirror a geriatric assessment, but it was built for clinicians without specialized training.\n\nReference · Hazzard 8e, Ch. 42, pp. 620–621, 623, Table 42-3."
+        "text": "\nTrap: The Frailty Index tempts because it is the most comprehensive measure, but it is unwieldy in practice; the Edmonton scale is built for busy clinicians.\n\nReference · Hazzard 8e, pp. 621–623, Table 42-3."
       }
     ],
     "content_changed": true
@@ -251649,20 +251645,20 @@
     "id": "mcq-0fdff73e3a9bc14b8b0602a6",
     "sourceIndex": 4718,
     "kind": "practice",
-    "q": "A 79-year-old woman is physically frail and has mild cognitive impairment (CDR 0.5) without dementia. Which term fits her combination?",
+    "q": "Four older adults, each with a recent Clinical Dementia Rating and a frailty phenotype assessment, are reviewed at a memory clinic case conference to decide who should enter a cognitive frailty study. Which one meets the criteria for cognitive frailty?",
     "o": [
-      "Physical frailty with an established dementia",
-      "Mild cognitive impairment without physical frailty",
-      "Cognitive frailty",
-      "Dementia without physical frailty"
+      "Physically frail, with mild cognitive impairment (CDR 0.5)",
+      "Physically robust, with mild cognitive impairment (CDR 0.5)",
+      "Physically frail, with Alzheimer dementia (CDR 1)",
+      "Physically frail, with a recent stroke and CDR 0.5"
     ],
-    "c": 2,
+    "c": 0,
     "accepted": [
-      2
+      0
     ],
     "t": "Hazzard",
-    "explanation": "**Cognitive frailty is the simultaneous presence of physical frailty and mild cognitive impairment (Clinical Dementia Rating 0.5), with Alzheimer disease and other dementias excluded.** Frailty also raises the risk of future cognitive decline and dementia.\n\n**A. Frailty with dementia.** A dementia diagnosis excludes cognitive frailty.\n**B. MCI without frailty.** Physical frailty is a required component.\n**C. Cognitive frailty.** Physical frailty plus MCI without dementia is the definition.\n**D. Dementia without frailty.** It lacks physical frailty and includes an excluding dementia.\n\nTrap: Physical frailty with established dementia tempts as a combination of both, but a dementia diagnosis excludes cognitive frailty, which needs MCI.\n\nReference · Hazzard 8e, Ch. 42, p. 627.",
-    "ref": "Hazzard 8e Ch 42 · p627",
+    "explanation": "**Cognitive frailty is the combination of physical frailty and mild cognitive impairment (Clinical Dementia Rating 0.5), with Alzheimer disease, other dementias, and underlying neurologic conditions excluded.**\n\n**A. Physically frail, with mild cognitive impairment (CDR 0.5).** Physical frailty with CDR 0.5 and no dementia meets the definition.\n**B. Physically robust, with mild cognitive impairment (CDR 0.5).** Cognitive frailty needs physical frailty.\n**C. Physically frail, with Alzheimer dementia (CDR 1).** Dementia excludes cognitive frailty.\n**D. Physically frail, with a recent stroke and CDR 0.5.** An underlying neurologic condition excludes cognitive frailty.\n\nTrap: Physical frailty after a recent stroke with CDR 0.5 tempts because both parts seem present, but an underlying neurologic condition excludes cognitive frailty.\n\nReference · Hazzard 8e, p. 627.",
+    "ref": "Hazzard 8e, p. 627",
     "images": [],
     "topic": 3,
     "law": false,
@@ -251672,46 +251668,46 @@
     "source": "drill",
     "drillNumber": 9,
     "sourceChecked": {
-      "release": "v678",
-      "route": "fix70a-book-check",
+      "release": "v700",
+      "route": "fix78-harden",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 42",
       "locator": "p. 627",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-12T22:40:00+02:00"
+      "changedAt": "2026-12-13T12:00:00+02:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Frailty with dementia.** A dementia diagnosis excludes cognitive frailty."
+          "body": ". Physically frail, with mild cognitive impairment (CDR 0.5).** Physical frailty with CDR 0.5 and no dementia meets the definition."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". MCI without frailty.** Physical frailty is a required component."
+          "body": ". Physically robust, with mild cognitive impairment (CDR 0.5).** Cognitive frailty needs physical frailty."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Cognitive frailty.** Physical frailty plus MCI without dementia is the definition."
+          "body": ". Physically frail, with Alzheimer dementia (CDR 1).** Dementia excludes cognitive frailty."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Dementia without frailty.** It lacks physical frailty and includes an excluding dementia."
+          "body": ". Physically frail, with a recent stroke and CDR 0.5.** An underlying neurologic condition excludes cognitive frailty."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Cognitive frailty is the simultaneous presence of physical frailty and mild cognitive impairment (Clinical Dementia Rating 0.5), with Alzheimer disease and other dementias excluded.** Frailty also raises the risk of future cognitive decline and dementia.\n"
+        "text": "**Cognitive frailty is the combination of physical frailty and mild cognitive impairment (Clinical Dementia Rating 0.5), with Alzheimer disease, other dementias, and underlying neurologic conditions excluded.**\n"
       },
       {
         "options": [
@@ -251734,7 +251730,7 @@
         ]
       },
       {
-        "text": "\nTrap: Physical frailty with established dementia tempts as a combination of both, but a dementia diagnosis excludes cognitive frailty, which needs MCI.\n\nReference · Hazzard 8e, Ch. 42, p. 627."
+        "text": "\nTrap: Physical frailty after a recent stroke with CDR 0.5 tempts because both parts seem present, but an underlying neurologic condition excludes cognitive frailty.\n\nReference · Hazzard 8e, p. 627."
       }
     ],
     "content_changed": true
@@ -251743,20 +251739,20 @@
     "id": "mcq-b873bb5b1df46aca06bbca1b",
     "sourceIndex": 4719,
     "kind": "practice",
-    "q": "A 74-year-old prefrail woman asks how frailty usually changes over the years. Which pattern of transitions between phenotype states is reported?",
+    "q": "A 74-year-old woman is prefrail. She asks how frailty states usually change over the next few years. What does the evidence show?",
     "o": [
-      "Improvement is more common, and frail-to-nonfrail return is rare",
-      "Improvement is more common, and frail-to-nonfrail return is common",
-      "Worsening is more common, and frail-to-nonfrail return is rare",
-      "Worsening is more common, and frail-to-nonfrail return is common"
+      "Most people stay in the same state for many years",
+      "Most shift state within 4.5 years; worsening is likelier",
+      "Worsening is more common, and return from frail is common",
+      "Improvement is more common than worsening after 70"
     ],
-    "c": 2,
+    "c": 1,
     "accepted": [
-      2
+      1
     ],
     "t": "Hazzard",
-    "explanation": "**Nearly 60% of people older than 70 make at least one transition between nonfrail, prefrail and frail states over 4.5 years; moves to greater frailty are more common, and moving from frail to nonfrail is very unlikely.** Because frailty moves through states gradually, there is an opportunity for prevention.\n\n**A. Improvement, rare return.** Worsening, not improvement, is the more common direction.\n**B. Improvement, common return.** Both halves are reversed.\n**C. Worsening, rare return.** Nearly 60% of people over 70 change frailty state within 4.5 years, most often toward greater frailty, and return from frail to nonfrail is very unlikely, so prevention targets the prefrail.\n**D. Worsening, common return.** Return from frail to nonfrail is very unlikely.\n\nTrap: Worsening with common return tempts because transitions are frequent, but moving from frail back to nonfrail is very unlikely.\n\nReference · Hazzard 8e, Ch. 42, pp. 626–627.",
-    "ref": "Hazzard 8e Ch 42 · p626",
+    "explanation": "**Using the Fried definition, nearly 60% of people older than 70 make at least one transition between the three frailty states over 4.5 years; moves to greater frailty are more common than to lesser frailty, and return from frail to nonfrail is very unlikely.**\n\n**A. Most people stay in the same state for many years.** Nearly 60% change state at least once over 4.5 years.\n**B. Most shift state within 4.5 years; worsening is likelier.** Nearly 60% transition, more often toward greater frailty.\n**C. Worsening is more common, and return from frail is common.** Transition from frail to nonfrail is very unlikely.\n**D. Improvement is more common than worsening after 70.** Transitions toward greater frailty are more common.\n\nTrap: Worsening more common with frequent return from frail tempts because frailty is dynamic, but transition from frail back to nonfrail is very unlikely.\n\nReference · Hazzard 8e, pp. 625–626.",
+    "ref": "Hazzard 8e, pp. 625–626",
     "images": [],
     "topic": 3,
     "law": false,
@@ -251766,46 +251762,46 @@
     "source": "drill",
     "drillNumber": 12,
     "sourceChecked": {
-      "release": "v675",
-      "route": "fix70a-book-check",
+      "release": "v700",
+      "route": "fix78-harden",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 42",
-      "locator": "pp. 626–627",
+      "locator": "pp. 625–626",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-12T22:40:00+02:00"
+      "changedAt": "2026-12-13T12:00:00+02:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Improvement, rare return.** Worsening, not improvement, is the more common direction."
+          "body": ". Most people stay in the same state for many years.** Nearly 60% change state at least once over 4.5 years."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Improvement, common return.** Both halves are reversed."
+          "body": ". Most shift state within 4.5 years; worsening is likelier.** Nearly 60% transition, more often toward greater frailty."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Worsening, rare return.** Nearly 60% of people over 70 change frailty state within 4.5 years, most often toward greater frailty, and return from frail to nonfrail is very unlikely, so prevention targets the prefrail."
+          "body": ". Worsening is more common, and return from frail is common.** Transition from frail to nonfrail is very unlikely."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Worsening, common return.** Return from frail to nonfrail is very unlikely."
+          "body": ". Improvement is more common than worsening after 70.** Transitions toward greater frailty are more common."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Nearly 60% of people older than 70 make at least one transition between nonfrail, prefrail and frail states over 4.5 years; moves to greater frailty are more common, and moving from frail to nonfrail is very unlikely.** Because frailty moves through states gradually, there is an opportunity for prevention.\n"
+        "text": "**Using the Fried definition, nearly 60% of people older than 70 make at least one transition between the three frailty states over 4.5 years; moves to greater frailty are more common than to lesser frailty, and return from frail to nonfrail is very unlikely.**\n"
       },
       {
         "options": [
@@ -251828,7 +251824,7 @@
         ]
       },
       {
-        "text": "\nTrap: Worsening with common return tempts because transitions are frequent, but moving from frail back to nonfrail is very unlikely.\n\nReference · Hazzard 8e, Ch. 42, pp. 626–627."
+        "text": "\nTrap: Worsening more common with frequent return from frail tempts because frailty is dynamic, but transition from frail back to nonfrail is very unlikely.\n\nReference · Hazzard 8e, pp. 625–626."
       }
     ],
     "content_changed": true
@@ -251837,20 +251833,20 @@
     "id": "mcq-e1c101998a9937cc6c4f62c5",
     "sourceIndex": 4720,
     "kind": "practice",
-    "q": "A 70-year-old man with end-stage liver disease is referred for transplantation. What should the evaluation of his likely benefit include?",
+    "q": "A primary care practice wants a frailty policy for its patients aged 65 and over. Under the ICFSR guideline, what should the policy be?",
     "o": [
-      "His MELD score as the predictor of post-transplant outcome",
-      "His MELD score as the best predictor of quality of life",
-      "A risk assessment that covers independence and quality of life",
-      "Reassurance that older donor organs do as well as younger ones"
+      "No screening, as it has not shown cost-effectiveness",
+      "Full geriatric assessment of every patient aged 65 and over",
+      "Opportunistic screening with a validated rapid tool",
+      "Screening reserved for after a fall or admission"
     ],
     "c": 2,
     "accepted": [
       2
     ],
     "t": "Hazzard",
-    "explanation": "**For older transplant candidates, a comprehensive risk assessment based on predictors stronger than age, and covering end points such as independence and quality of life, is needed to weigh risk against benefit.** In one study, Fried frailty indicated quality of life better than liver disease severity by MELD.\n\n**A. MELD for post-transplant outcome.** MELD predicts waitlist mortality and predicts post-transplant outcomes only at scores above 35.\n**B. MELD for quality of life.** Frailty indicated quality of life better than MELD.\n**C. Independence and quality of life.** These end points belong in the comprehensive assessment.\n**D. Older donor organs.** Older donor organs have been associated with inferior long-term outcomes, such as graft loss.\n\nTrap: His MELD score tempts as the standard liver measure, but it predicts waitlist mortality and post-transplant outcome only above 35.\n\nReference · Hazzard 8e, Ch. 42, pp. 628–629.",
-    "ref": "Hazzard 8e Ch 42 · p629",
+    "explanation": "**The ICFSR guideline recommends that all adults aged 65 and over be offered opportunistic screening for frailty with a simple, validated rapid tool, with clinical assessment of frailty for those who screen positive.**\n\n**A. No screening, as it has not shown cost-effectiveness.** The guideline recommends opportunistic screening, despite doubts about systematic proactive screening.\n**B. Full geriatric assessment of every patient aged 65 and over.** Full clinical assessment follows a positive screen.\n**C. Opportunistic screening with a validated rapid tool.** All adults 65 and over should be offered opportunistic screening with a validated tool.\n**D. Screening reserved for after a fall or admission.** Screening is offered opportunistically, not only after a fall or admission.\n\nTrap: No screening, as it has not shown cost-effectiveness, tempts because proactive screening was judged unlikely to be cost-effective, but the guideline still recommends opportunistic screening of all adults 65 and over.\n\nReference · Dent et al., J Nutr Health Aging 2019, ICFSR Recommendations 1 and 2; Hazzard 8e, p. 616.",
+    "ref": "Dent et al., J Nutr Health Aging 2019, ICFSR Recommendations 1 and 2; Hazzard 8e, p. 616",
     "images": [],
     "topic": 3,
     "law": false,
@@ -251860,46 +251856,46 @@
     "source": "drill",
     "drillNumber": 13,
     "sourceChecked": {
-      "release": "v678",
-      "route": "fix70a-book-check",
-      "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 42",
-      "locator": "pp. 628–629",
+      "release": "v700",
+      "route": "fix78-harden",
+      "source": "Dent E et al., Physical frailty: ICFSR international clinical practice guidelines, J Nutr Health Aging 2019; Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 42",
+      "locator": "ICFSR 2019 Recommendations 1 and 2; Hazzard p. 616",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-12T22:40:00+02:00"
+      "changedAt": "2026-12-13T12:00:00+02:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". MELD for post-transplant outcome.** MELD predicts waitlist mortality and predicts post-transplant outcomes only at scores above 35."
+          "body": ". No screening, as it has not shown cost-effectiveness.** The guideline recommends opportunistic screening, despite doubts about systematic proactive screening."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". MELD for quality of life.** Frailty indicated quality of life better than MELD."
+          "body": ". Full geriatric assessment of every patient aged 65 and over.** Full clinical assessment follows a positive screen."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Independence and quality of life.** These end points belong in the comprehensive assessment."
+          "body": ". Opportunistic screening with a validated rapid tool.** All adults 65 and over should be offered opportunistic screening with a validated tool."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Older donor organs.** Older donor organs have been associated with inferior long-term outcomes, such as graft loss."
+          "body": ". Screening reserved for after a fall or admission.** Screening is offered opportunistically, not only after a fall or admission."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**For older transplant candidates, a comprehensive risk assessment based on predictors stronger than age, and covering end points such as independence and quality of life, is needed to weigh risk against benefit.** In one study, Fried frailty indicated quality of life better than liver disease severity by MELD.\n"
+        "text": "**The ICFSR guideline recommends that all adults aged 65 and over be offered opportunistic screening for frailty with a simple, validated rapid tool, with clinical assessment of frailty for those who screen positive.**\n"
       },
       {
         "options": [
@@ -251922,7 +251918,7 @@
         ]
       },
       {
-        "text": "\nTrap: His MELD score tempts as the standard liver measure, but it predicts waitlist mortality and post-transplant outcome only above 35.\n\nReference · Hazzard 8e, Ch. 42, pp. 628–629."
+        "text": "\nTrap: No screening, as it has not shown cost-effectiveness, tempts because proactive screening was judged unlikely to be cost-effective, but the guideline still recommends opportunistic screening of all adults 65 and over.\n\nReference · Dent et al., J Nutr Health Aging 2019, ICFSR Recommendations 1 and 2; Hazzard 8e, p. 616."
       }
     ],
     "content_changed": true
@@ -251931,20 +251927,20 @@
     "id": "mcq-25e4fe27c7b411eb023f5473",
     "sourceIndex": 4721,
     "kind": "practice",
-    "q": "An older woman with heart failure is considering a cardiac procedure, and her frailty is being assessed. How should the result be used?",
+    "q": "A 72-year-old man is prefrail, with slow gait and low activity; he is otherwise well and has no weight loss. He asks whether anything can keep him from becoming frail. What is recommended?",
     "o": [
-      "To identify whether the procedure is contraindicated",
-      "After recovery, to judge her need for rehabilitation",
-      "To counsel her on prognosis and plan her care",
-      "It is not needed, since cardiac scores predict risk better"
+      "Nothing until he becomes frail, as prefrailty is benign",
+      "Protein supplements, as they prevent frailty",
+      "Vitamin D, as it prevents progression to frailty",
+      "A multicomponent exercise program, as prevention"
     ],
-    "c": 2,
+    "c": 3,
     "accepted": [
-      2
+      3
     ],
     "t": "Hazzard",
-    "explanation": "**Frailty is about three times more prevalent in people with cardiovascular disease, and its assessment is most relevant when counseling older patients on their prognosis after a procedure.** The aim is to plan personalized management and improve the likelihood of good outcomes.\n\n**A. Contraindication.** The assessment informs counseling and planning rather than ruling the procedure in or out.\n**B. After recovery.** Its value is before the procedure, when prognosis is discussed.\n**C. Counsel and plan.** Prognostic counseling and personalized planning are its stated use.\n**D. Cardiac scores instead.** Traditional risk measures are organ-based and do not estimate individual physiologic reserve.\n\nTrap: Identifying a contraindication tempts as the purpose of a risk test, but frailty assessment informs prognostic counseling and planning.\n\nReference · Hazzard 8e, Ch. 42, pp. 627–628, Table 42-4.",
-    "ref": "Hazzard 8e Ch 42 · p628",
+    "explanation": "**The ICFSR guideline strongly recommends a multicomponent physical activity program for older people with frailty and for those with prefrailty as a preventive measure; protein supplements are considered with weight loss or undernutrition, and vitamin D only for deficiency.**\n\n**A. Nothing until he becomes frail, as prefrailty is benign.** Prefrail people are offered a multicomponent program as prevention.\n**B. Protein supplements, as they prevent frailty.** Supplements are considered with weight loss or undernutrition, which he lacks.\n**C. Vitamin D, as it prevents progression to frailty.** Vitamin D is not recommended for frailty without deficiency.\n**D. A multicomponent exercise program, as prevention.** Multicomponent physical activity is recommended for prefrailty as prevention.\n\nTrap: Nothing until he becomes frail tempts because prefrailty seems benign, but the guideline offers a multicomponent activity program to prefrail people as prevention.\n\nReference · Dent et al., J Nutr Health Aging 2019, ICFSR Recommendations 5, 7, 11; Hazzard 8e, pp. 620–621.",
+    "ref": "Dent et al., J Nutr Health Aging 2019, ICFSR Recommendations 5, 7, 11; Hazzard 8e, pp. 620–621",
     "images": [],
     "topic": 3,
     "law": false,
@@ -251954,46 +251950,46 @@
     "source": "drill",
     "drillNumber": 15,
     "sourceChecked": {
-      "release": "v678",
-      "route": "fix70a-book-check",
-      "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 42",
-      "locator": "p. 628, Table 42-4",
+      "release": "v700",
+      "route": "fix78-harden",
+      "source": "Dent E et al., Physical frailty: ICFSR international clinical practice guidelines, J Nutr Health Aging 2019; Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 42",
+      "locator": "ICFSR 2019 Recommendations 5, 7, 11; Hazzard pp. 620–621",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-12T22:40:00+02:00"
+      "changedAt": "2026-12-13T12:00:00+02:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Contraindication.** The assessment informs counseling and planning rather than ruling the procedure in or out."
+          "body": ". Nothing until he becomes frail, as prefrailty is benign.** Prefrail people are offered a multicomponent program as prevention."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". After recovery.** Its value is before the procedure, when prognosis is discussed."
+          "body": ". Protein supplements, as they prevent frailty.** Supplements are considered with weight loss or undernutrition, which he lacks."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Counsel and plan.** Prognostic counseling and personalized planning are its stated use."
+          "body": ". Vitamin D, as it prevents progression to frailty.** Vitamin D is not recommended for frailty without deficiency."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Cardiac scores instead.** Traditional risk measures are organ-based and do not estimate individual physiologic reserve."
+          "body": ". A multicomponent exercise program, as prevention.** Multicomponent physical activity is recommended for prefrailty as prevention."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Frailty is about three times more prevalent in people with cardiovascular disease, and its assessment is most relevant when counseling older patients on their prognosis after a procedure.** The aim is to plan personalized management and improve the likelihood of good outcomes.\n"
+        "text": "**The ICFSR guideline strongly recommends a multicomponent physical activity program for older people with frailty and for those with prefrailty as a preventive measure; protein supplements are considered with weight loss or undernutrition, and vitamin D only for deficiency.**\n"
       },
       {
         "options": [
@@ -252016,7 +252012,7 @@
         ]
       },
       {
-        "text": "\nTrap: Identifying a contraindication tempts as the purpose of a risk test, but frailty assessment informs prognostic counseling and planning.\n\nReference · Hazzard 8e, Ch. 42, pp. 627–628, Table 42-4."
+        "text": "\nTrap: Nothing until he becomes frail tempts because prefrailty seems benign, but the guideline offers a multicomponent activity program to prefrail people as prevention.\n\nReference · Dent et al., J Nutr Health Aging 2019, ICFSR Recommendations 5, 7, 11; Hazzard 8e, pp. 620–621."
       }
     ],
     "content_changed": true
