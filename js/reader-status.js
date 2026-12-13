@@ -1,6 +1,6 @@
 /* Release status is transient UI only; it never writes notebook data. */
 (() => {
-  const VERSION = 'v695', RELEASED = '13.12.2026';
+  const VERSION = 'v696', RELEASED = '13.12.2026';
   window.HazzardRelease = Object.freeze({version:VERSION});
   function isSlowNet() {
     const conn = navigator.connection;
@@ -158,8 +158,6 @@
         const name=again.querySelector('span');
         if(name.textContent!==label)name.textContent=label;
         setFlag(again, 'disabled', downloadSize===null);
-        const description=downloadSize===null?label:'Download the offline copy again'+downloadSize;
-        if(again.getAttribute('aria-label')!==description)again.setAttribute('aria-label',description);
         setFlag(again, 'hidden', action!=='Download again');
         setFlag(download, 'hidden', action!=='Download'&&action!=='Retry');
         if(!download.hidden&&download.dataset.label!==action){

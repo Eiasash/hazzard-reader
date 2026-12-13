@@ -221,7 +221,7 @@ window.HazzardEvidence = (() => {
   }
   const badgeSources=new WeakMap();
   const askedLabel=count=>'Asked \u00d7'+count;
-  const askedDescription=count=>count+' exam question'+(count===1?'':'s');
+  const askedDescription=count=>askedLabel(count)+' \u00b7 '+count+' exam question'+(count===1?'':'s');
   const badgeEntries=badge=>badgeSources.get(badge)?.entries;
   function askedBadge(entries,description,anchor,prefix='Asked',relations,pageInfo){
     const badge=document.createElement('span');badge.className='exam-evidence exam-links exam-count';
@@ -786,7 +786,11 @@ window.HazzardEvidence = (() => {
     const ranges=[],pageSet=new Set();
     const pageListRe=new RegExp(String.raw`(?:\bpp?\.?\s*(?=\d)|\bpages?\s+(?=\d)|\u05e2\u05de[\u05f3']?\s*(?=\d)|\u05e2\u05de\u05d5\u05d3(?:\u05d9\u05dd)?\s+(?=\d))((?:`+HazzardChapterContent.PAGE_LIST+String.raw`)(?:\s+and\s+\d+(?:\s*[\u2013-]\s*\d+)?)?)`,'giu');
     const chapterFor=p=>{const entry=tocChapters.find(c=>Number(c.start)<=p&&p<=Number(c.end));return entry?String(entry.chapter):null;};
+    // AccessMedicine numbers restart in every chapter PDF. Only a separately identified printed page
+    // can index the reader. Keep the named chapters and objects even when there is no printed page.
+    const chapterPDF=/\bAccessMedicine\b/i.test(clause);
     for(const m of stripped.matchAll(pageListRe)){
+      if(chapterPDF&&!/\bprinted\s*$/i.test(stripped.slice(0,m.index)))continue;
       for(const seg of m[1].split(/,|\band\b/i)){
         const ds=[...seg.matchAll(/\d+/g)].map(x=>Number(x[0]));
         if(!ds.length)continue;
@@ -797,16 +801,17 @@ window.HazzardEvidence = (() => {
         for(let p=a;p<=b;p++)pageSet.add(p);
       }
     }
-    const chMatch=clause.match(/(?:\bCh(?:apter)?\.?\s*|\u05e4\u05e8\u05e7\s*)(\d{1,3})\b/i);
-    const explicitChapter=chMatch&&Number(chMatch[1])>=1&&Number(chMatch[1])<=108?String(Number(chMatch[1])):null;
+    const chapters=[...new Set([...clause.matchAll(/(?:\bCh(?:apter)?\.?\s*|\u05e4\u05e8\u05e7\s*)(\d{1,3})\b/gi)]
+      .map(m=>Number(m[1])).filter(n=>n>=1&&n<=108).map(String))];
+    const explicitChapter=chapters[0]||null;
     const firstRange=ranges[0]||null;
     const firstPage=firstRange?firstRange.start:0;
     const firstChapter=firstRange?.chapter||objects[0]?.chapter||explicitChapter||null;
     if(!ranges.length&&!objects.length&&!explicitChapter)return null;
-    return {ranges,pageSet,objects,explicitChapter,firstPage,firstChapter};
+    return {ranges,pageSet,objects,explicitChapter,firstPage,firstChapter,pdfChapters:chapterPDF?chapters:[]};
   }
   function resolveReferenceTarget(q,ref,tocChapters=[],practiceFallback=null){
-    const parsed=parseHazzardReference(q?.explanation||'',tocChapters);
+    const parsed=parseHazzardReference(q?.explanation||'',tocChapters)||practiceFallback?.support||null;
     const hasNonHazzardRefLine=!parsed&&/^(?:Reference|\u05d0\u05e1\u05de\u05db\u05ea\u05d0)\s*\u00b7\s*/mu.test(q?.explanation||'');
     const mkPageHref=p=>pageURL(p);
     const findIn=(list,pred)=>list?.find(p=>p.available&&pred(p))||null;
@@ -932,7 +937,10 @@ window.HazzardEvidence = (() => {
         pushExtra('?chapter='+encodeURIComponent(t.chapter)+'&examBack=1#'+encodeURIComponent(t.anchor),'Teaching passage · '+t.label,'teaching',Number(t.page||0));
       }
     }
-    const refLinkHref=hasNonHazzardRefLine?'':readHref;
+    for(const ch of parsed?.pdfChapters||[]){
+      if(ch!==readChapter)pushExtra('?chapter='+ch+'&examBack=1&chapterTop=1','Read chapter '+ch,'chapter');
+    }
+    const refLinkHref=hasNonHazzardRefLine||practiceFallback?.support?'':readHref;
     return {readHref,refLinkHref,readChapter,readPage,readAnchor,readLabel,isBookPage,isChapterOnly,hasRelatedTeaching,parsed,extraReadLinks};
   }
   // The Harrison chapters that have a Summary of their own (manifest "H<n>s").
@@ -958,7 +966,8 @@ window.HazzardEvidence = (() => {
       const sp=passages[chapter],page=(readPage&&sp.p?.has(readPage)?readPage:pages.find(p=>sp.p?.has(p)))||readPage||0;
       return '?chapter='+encodeURIComponent(chapter+'s')+'&examBack=1&studyQ='+encodeURIComponent(id)+(page?'&studyP='+page:'')+'#study-target';
     }
-    const own=[q.harrisonChapter,...(q.harrisonChapters||[])].filter(n=>n!=null).map(n=>'H'+n+'s').find(n=>harrison.has(n));
+    const assigned=String(q.chapter||'').match(/^ima-harrison-\d+e-ch(\d+)$/)?.[1];
+    const own=[q.harrisonChapter,...(q.harrisonChapters||[]),assigned].filter(n=>n!=null).map(n=>'H'+n+'s').find(n=>harrison.has(n));
     return own?'?chapter='+own+'&examBack=1':'';
   }
   return {summaryPages,summaryTarget,askedBadge,askedLabel,askedDescription,badgeEntries,cloneTableControls,syncCaseLabels,sittingLabel,sittingDate,load,forChapter,preload:references,references,parseHazzardReference,priorEditionAsides,splitReferenceLine,linkifyReferenceParagraph,resolveReferenceTarget,label,questionURL,pageURL,openPage,decorate,addPassages,backControl,studyIds,counts,citationLine,isRebuilt};

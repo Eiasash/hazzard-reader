@@ -23,7 +23,7 @@ from playwright.sync_api import sync_playwright
 ROOT = Path(__file__).resolve().parents[1]
 CHROME = 'C:/Program Files/Google/Chrome/Application/chrome.exe'
 WIDTH, HEIGHT, SCALE = 360, 644, 2  # his phone
-LIMIT = 38_000          # bytes per picture
+LIMIT = 35_000          # bytes per picture
 MARK = '#d9480f'
 
 
@@ -309,6 +309,7 @@ PAGE = '''<!doctype html>
 <html lang="en"><head><meta charset="utf-8">
 <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self'; font-src 'self'; base-uri 'none'; form-action 'none'">
 <meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="Learn how to study chapters, answer exam questions, review flashcards and back up your Hazzard Reader notebook.">
 <title>Reader guide \u2014 Hazzard Reader</title>
 <link rel="icon" href="icons/hazzard-192.png">
 <link rel="preload" href="fonts/noto-sans-latin-400.woff2" as="font" type="font/woff2" crossorigin>
@@ -413,12 +414,17 @@ def main():
     server.shutdown()
     body=''.join(section+'</section>\n' for section in sections.values())
     page_html = PAGE.replace('%(contents)s',''.join(contents)).replace('%(steps)s',body)
-    total=sum(len(data) for data in pictures.values())+len(page_html.encode('utf-8'))
+    # A partial refresh still ships every referenced image. Count shared images once.
+    assets = set(re.findall(r'src="(guide/[^"]+\.webp)"', page_html))
+    total = len(page_html.encode('utf-8')) + sum(
+        len(pictures[name]) if name in pictures else (ROOT / name).stat().st_size
+        for name in assets)
+    assert assets and set(pictures) <= assets, 'Guide capture missing from the page'
     assert total<1_350_000,'the two guide themes are over 1.35 MB'
     for name,data in pictures.items():
         (ROOT/name).write_bytes(data)
     (ROOT / 'guide.html').write_text(page_html, encoding='utf-8', newline='\n')
-    print('guide.html %d bytes; generated %d bytes in %d pictures' % (len(page_html.encode('utf-8')), total, len(pictures)))
+    print('guide.html %d bytes; total %d bytes in %d pictures' % (len(page_html.encode('utf-8')), total, len(assets)))
 
 
 def capture(page, name, height, targets):

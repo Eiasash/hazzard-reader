@@ -1087,8 +1087,12 @@ const retired=id=>RETIRED_IDS.has(currentId(id));
       const id=currentId(q.id);
       return q.kind==='past'&&available(q)&&!alreadyDue.has(id)&&!include.has(id)&&!earlier.has(id)&&!attempted.has(id)&&!answers[id]?.checked&&answers[id]?.selected==null&&!elsewhere.has(id);
     });
+    // Another practice attempt can replace the bank answer. Keep this run's own
+    // choices for both its question screens and its score on every Today card.
+    const answerFor=id=>batch.answers[id]?.checked?batch.answers[id]:
+      oldSession?.answers?.[id]?.checked?oldSession.answers[id]:answers[id];
     const newCount=run?oldSession.size-dueIds.length:10;
-    return {byId,answers,available,candidates,quota:batch.extra?0:Math.max(0,newCount-ownedNew.size),ownedNew:batch.extra?new Set():ownedNew,ownedDue:completedDue,outside,answered,dueIds,pendingDue};
+    return {byId,answerFor,available,candidates,quota:batch.extra?0:Math.max(0,newCount-ownedNew.size),ownedNew:batch.extra?new Set():ownedNew,ownedDue:completedDue,outside,answered,dueIds,pendingDue};
   }
   // Attempts kept outside the answer record and its log: a graded review record (an undone first answer leaves an
   // ungraded one), and the choices of a timed test or a past-paper sitting not yet submitted.
@@ -1185,8 +1189,8 @@ const retired=id=>RETIRED_IDS.has(currentId(id));
       const due=new Set(daily.dueIds);
       const ownedNew=[...daily.ownedNew].filter(id=>!due.has(id)&&daily.available(daily.byId.get(id)));
       const checked=(id,answer)=>HazzardChanged.priorAnswer(daily.byId.get(id),answer)?.checked===true;
-      const answerFor=id=>due.has(id)&&batch.answers[id]?.checked?batch.answers[id]:daily.answers[id];
-      const doneIds=[...ownedNew.filter(id=>checked(id,daily.answers[id])),
+      const {answerFor}=daily;
+      const doneIds=[...ownedNew.filter(id=>checked(id,answerFor(id))),
         ...daily.dueIds.filter(id=>daily.ownedDue.has(id)&&checked(id,answerFor(id)))];
       const done=doneIds.length;
       // Right first time in today's run, the same rule as the finish screen.
@@ -1289,7 +1293,7 @@ const retired=id=>RETIRED_IDS.has(currentId(id));
     preview,proseWalker,questionImageHTML,questionNotes,questionScript,rawValue,readPaper,readPracticePlace,readSaved,
     savedQuestions,savedOn,readSettings,readStore,rememberPractice,retired,revealAnswerMark,revisionButtons,
     revisionStatus,rollbackAnswer,savedContent,sessionURL,shuffle,shuffledBank,sourceLabel,sourceLinkLabel,sourceTitle,
-    standoutHidden,stemHTML,summaryPassage,testAnswerCount,testEligible,CURSORS_KEY,todaySession,resetReviewBatch,
+    standoutHidden,stemHTML,testAnswerCount,testEligible,CURSORS_KEY,todaySession,resetReviewBatch,
     todayQuestions,nextPool,NEXT_SIZE,publishTodayProgress,topicChoicesOf,topicName,validLog,validTestLength,validView,
     writeCursor,pick,servable,explanationSection,finishExplanation,
     get activeTrack(){return activeTrack;},set activeTrack(value){activeTrack=value;},

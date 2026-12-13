@@ -1037,7 +1037,7 @@ window.HazzardReading = (() => {
         if(session(link)===session(chapterLink))link.remove();
         else if(link.textContent===chapterLink.textContent&&!link.closest('.memory-hook')){
           const label=link.closest('.study-numbers')?'Key numbers questions':link.closest('.study-cram')?'Memory hooks questions':'Section questions';
-          link.setAttribute('aria-label',label+' · '+(link.getAttribute('aria-label')||link.textContent));
+          link.setAttribute('aria-label',(link.getAttribute('aria-label')||link.textContent)+' · '+label);
         }
       }
       for(const footer of footers)

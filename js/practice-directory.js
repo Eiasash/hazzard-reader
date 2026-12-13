@@ -3,7 +3,9 @@ window.HazzardPracticeDirectory = (() => {
   const PAGE = 20;
   const NO_TOPICS = 'none';
   const kinds = [['past','Past exams'],['practice','Practice questions']];
-  const clean = value => String(value || '').replace(/<[^>]*>/g, ' ').replace(/\(\.([א-ת])/gu, '($1').replace(/(^|[^א-ת])([בהוכלמש]{1,2})(\d+%|[A-Za-z]{3,})/gu, '$1$2 $3').replace(/\s+/g, ' ').trim();
+  // Rows and their search text are plain text. Keep lab comparisons such as "<100 ... >40".
+  const clean = value => String(value || '').replace(/<\/?[a-z][\w-]*(?:\s[^<>]*)?\/?>/gi, ' ')
+    .replace(/(\*{1,3})([^*\n]+?)\1/g, '$2').replace(/\(\.([א-ת])/gu, '($1').replace(/(^|[^א-ת])([בהוכלמש]{1,2})(\d+%|[A-Za-z]{3,})/gu, '$1$2 $3').replace(/\s+/g, ' ').trim();
   const yieldSlice = () => new Promise(resolve => setTimeout(resolve, 0));
   const heading = q => HazzardMCQ.sourceLabel(q);
   let optionsRequest,optionText,prepSerial=0;
@@ -126,6 +128,7 @@ window.HazzardPracticeDirectory = (() => {
     }
     const date=key=>key==='practice'?0:HazzardEvidence.sittingDate(key);
     const groups=[...map].sort(([a],[b])=>date(b)-date(a)||b.localeCompare(a));
+    const initial=[];
     host.classList.add('question-sittings');
     host.replaceChildren(...groups.map(([key,items],index)=>{
       const details=element('details','question-sitting'),label=key==='practice'?'Practice':sittingName(key);
@@ -155,7 +158,7 @@ window.HazzardPracticeDirectory = (() => {
         }finally{busy=false;more.disabled=false;}
       }
       details.addEventListener('toggle',()=>{
-        if(!group.isConnected)return;
+        if(!group.isConnected||saved.open===details.open)return;
         saved.open=details.open;state[key]=saved;remember();
         if(details.open)show(saved.limit);
       });
@@ -165,9 +168,11 @@ window.HazzardPracticeDirectory = (() => {
         saved.limit=rendered;state[key]=saved;remember();
         first.querySelector('.directory-question')?.focus({preventScroll:true});
       };
-      if(standalone)queueMicrotask(()=>show(saved.limit));
+      if(standalone||saved.open)initial.push(()=>show(saved.limit));
       return group;
     }));
+    // Saved and Search restore scroll only after all previously open groups have rows.
+    return Promise.all(initial.map(load=>load()));
   }
   function filterState(params,prior={},defaults={}){
     const input=params.get('kind')||params.get('source')||prior.kind||defaults.kind||'all';
@@ -342,8 +347,8 @@ window.HazzardPracticeDirectory = (() => {
     more.type='button';more.hidden=true;
     host.replaceChildren(entries,more);
     let count=0;
-    async function append(){
-      const batch=questions.slice(count,count+limit);
+    async function append(size){
+      const batch=questions.slice(count,count+size);
       more.disabled=true;
       try{
         if(prepare)await prepare(batch);
@@ -355,8 +360,8 @@ window.HazzardPracticeDirectory = (() => {
         more.hidden=false;more.textContent='Try again';
       }finally{more.disabled=false;}
     }
-    more.onclick=append;
-    append();
+    more.onclick=()=>append(PAGE);
+    return append(limit);
   }
   function restoreFilters(chapter,params,prior){
     const state=filterState(params,prior||{});
@@ -373,8 +378,12 @@ window.HazzardPracticeDirectory = (() => {
   }
   function mount(host, rows, {chapter, topics, members, answers, saved, canTime, signal}) {
     const routeKey='questions:'+chapter,params=new URL(location.href).searchParams;
-    const prior=HazzardScreenResume.get(routeKey)||history.state?.hazzardDirectory||history.state?.hazzardSnapshot?.mcq?.directory||{};
-    const selection=restoreFilters(chapter,params,prior);
+    // The link sets the initial filters. Back and reload restore this visit, including
+    // a source changed after opening the link and rows revealed by Show more.
+    const entry=history.state?.hazzardTrail?.id;
+    const visit=history.state?.hazzardDirectory||history.state?.hazzardSnapshot?.mcq?.directory;
+    const prior=visit||HazzardScreenResume.get(routeKey)||{};
+    const selection=restoreFilters(chapter,visit?new URLSearchParams():params,prior);
     let interacted=false;
     const page=element('div','mcq-page practice-directory'),results=element('div','directory-results');
     const status=element('p','directory-count');status.setAttribute('role','status');
@@ -392,8 +401,9 @@ window.HazzardPracticeDirectory = (() => {
     page.append(filters.form,status,results,tools);host.replaceChildren(page);
     function remember(){
       if(signal.aborted||!interacted)return;
-      const state={...selection,scroll:host.scrollTop};
+      const state={...selection,scroll:host.scrollTop,limit:results.querySelector('.directory-list')?.childElementCount||PAGE};
       HazzardScreenResume.set(routeKey,state);
+      if(history.state?.hazzardTrail?.id===entry)HazzardScreenResume.keep({hazzardDirectory:state});
     }
     // A row opens its question in list order; Start questions starts the filter's practice set (HazzardMCQ.pick 'set').
     function questionURL(q){
@@ -425,7 +435,8 @@ window.HazzardPracticeDirectory = (() => {
         time.href=writeFilters(new URL('?chapter=mock&n=20',location.href),selection).href;
         time.hidden=chapter!=='bank'||!shown.some(canTime);
       }
-      list(results,shown,{current:()=>ticket===drawTurn&&!signal.aborted,prepare:async batch=>{
+      const limit=ticket===1&&Number.isInteger(prior.limit)?Math.max(PAGE,prior.limit):PAGE;
+      await list(results,shown,{limit,current:()=>ticket===drawTurn&&!signal.aborted,prepare:async batch=>{
         if(batch.some(q=>q.q==null)){addStems(batch,await startStems());await fullStems(batch);}
       },renderRow:q=>row(q,{href:questionURL(q),answer:HazzardChanged.priorAnswer(q,answers.get(q.id)),saved:saved.questions[q.id]?.saved})});
     }

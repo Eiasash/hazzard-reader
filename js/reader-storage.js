@@ -14,6 +14,8 @@ window.HazzardStorage = (() => {
   keys.add(HazzardExamAttempts.KEY);
   keys.add(HazzardFlashcardStore.KEY);
   keys.add(HazzardPlan.KEY);
+  // The reader, saved places, table routes and removals accept the same chapter IDs.
+  const readingChapterId=id=>/^(?:\d+s?|H\d+s|laws?|articles)$/.test(id);
   const highlightKey=key=>typeof key==='string'&&key.startsWith('stage-a-highlights-v1:')&&!key.includes('-unreadable-');
   const owns=key=>typeof key==='string'&&(keys.has(key)||highlightKey(key));
   const isRecord=value=>value!==null&&typeof value==='object'&&!Array.isArray(value);
@@ -25,7 +27,7 @@ window.HazzardStorage = (() => {
   const REMOVALS_KEY='hazzard-removals-v1',REMOVALS_MAX=5000,REMOVALS_AGE=365*86400000;
   const emptyRemovals=()=>({version:1,bookmarks:{},generatedFlags:{},highlights:{}});
   const removalTimes=v=>isRecord(v)&&Object.values(v).every(at=>Number.isFinite(at)&&at>=0);
-  function validRemovals(v){return isRecord(v)&&v.version===1&&Object.keys(v).every(k=>['version','bookmarks','generatedFlags','highlights'].includes(k))&&removalTimes(v.bookmarks)&&removalTimes(v.generatedFlags)&&isRecord(v.highlights)&&Object.entries(v.highlights).every(([chapter,entries])=>/^(?:\d+s?|laws?|articles|mock|bank)$/.test(chapter)&&removalTimes(entries)&&Object.keys(entries).every(k=>/^m:u\d+$/.test(k)||k.startsWith('r:')));}
+  function validRemovals(v){return isRecord(v)&&v.version===1&&Object.keys(v).every(k=>['version','bookmarks','generatedFlags','highlights'].includes(k))&&removalTimes(v.bookmarks)&&removalTimes(v.generatedFlags)&&isRecord(v.highlights)&&Object.entries(v.highlights).every(([chapter,entries])=>(readingChapterId(chapter)||chapter==='mock'||chapter==='bank')&&removalTimes(entries)&&Object.keys(entries).every(k=>/^m:u\d+$/.test(k)||k.startsWith('r:')));}
   const bookmarkSignature=b=>JSON.stringify(b.kind==='table'?['table',b.route,b.tableId]:[b.chapter,b.unit??null,b.snippet??null,b.ratio]);
   const rangeSignature=m=>'r:'+JSON.stringify([m.text,m.prefix||'',m.suffix||'']);
   const addTime=m=>Number.isFinite(m?.at)?m.at:0;
@@ -86,11 +88,11 @@ window.HazzardStorage = (() => {
     valid=isRecord(value)&&value.version===1&&value.chapterId===key.slice('stage-a-highlights-v1:'.length)&&isRecord(value.marks)&&Object.entries(value.marks).every(([id,m])=>/^u\d+$/.test(id)&&validHighlight(m))
       &&(value.history===undefined||Array.isArray(value.history)&&value.history.every(m=>/^u\d+$/.test(m.id)&&validHighlight(m)))
       &&(value.ranges===undefined||isRecord(value.ranges)&&Object.entries(value.ranges).every(([id,m])=>/^r[\w-]*$/.test(id)&&validHighlight(m)&&(m.prefix===undefined||typeof m.prefix==='string')&&(m.suffix===undefined||typeof m.suffix==='string')));
-  }else if(key===PLACE_KEY)valid=isRecord(value)&&(value.chapters===undefined||isRecord(value.chapters)&&Object.entries(value.chapters).every(([id,p])=>/^(?:\d+s?|laws?|articles|drugs|cram|mock|bank)$/.test(id)&&place(p)))&&(value.last==null||place(value.last));
+  }else if(key===PLACE_KEY)valid=isRecord(value)&&(value.chapters===undefined||isRecord(value.chapters)&&Object.entries(value.chapters).every(([id,p])=>(readingChapterId(id)||/^(?:drugs|cram|mock|bank)$/.test(id))&&place(p)))&&(value.last==null||place(value.last));
   else if(key===BOOKMARK_KEY)valid=Array.isArray(value)&&value.every(b=>b?.kind==='table'
-    ? isRecord(b)&&typeof b.chapter==='string'&&/^(?:\d+|law|articles|unassigned)$/.test(b.chapter)&&
+    ? isRecord(b)&&typeof b.chapter==='string'&&/^(?:\d+|H\d+s|law|articles|unassigned)$/.test(b.chapter)&&
       typeof b.title==='string'&&b.title.trim().length>0&&Number.isFinite(b.at)&&
-      typeof b.route==='string'&&/^(?:chapter=(?:\d+s?|laws?|articles)(?:&lawCard=[\w-]+)?|chapter=bank&(?:q|concept)=[\w-]+)$/.test(b.route)&&
+      typeof b.route==='string'&&/^(?:chapter=(?:\d+s?|laws?|articles)(?:&lawCard=[\w-]+)?|chapter=H\d+s|chapter=bank&(?:q|concept)=[\w-]+)$/.test(b.route)&&
       typeof b.tableId==='string'&&/^(?:table|scan|stem|private)-[a-z0-9]+-\d+$/.test(b.tableId)
     : place(b));
   else if(key===MOCK_KEY)valid=progress(value)&&stringList(value.ids);
@@ -660,5 +662,5 @@ window.HazzardStorage = (() => {
   });
   // One store's state without re-checking every other store (a question redraw only needs its own place).
   const blocked=key=>protect(key);
-  return {archivedValues,colours,normalizePlaces,mergePlaces,removals,preserveUnreadable,readProtected,readStudy,invalidateStudyValues,blockedKeys,blocked,storeLabel:key=>protectedStore(key)?.label||key,recoveryHTML,startFresh,restoreSnapshot,requestPersistence,ready,readyOrTimeout,persistence,status,setError,get snapshotsAvailable(){return db!==null;},setItem,removeItem,snapshot,flush:()=>turnCapture?turnCapture.then(()=>tail):tail,validate:validateNotebookValue,owns};
+  return {readingChapterId,archivedValues,colours,normalizePlaces,mergePlaces,removals,preserveUnreadable,readProtected,readStudy,invalidateStudyValues,blockedKeys,blocked,storeLabel:key=>protectedStore(key)?.label||key,recoveryHTML,startFresh,restoreSnapshot,requestPersistence,ready,readyOrTimeout,persistence,status,setError,get snapshotsAvailable(){return db!==null;},setItem,removeItem,snapshot,flush:()=>turnCapture?turnCapture.then(()=>tail):tail,validate:validateNotebookValue,owns};
 })();
