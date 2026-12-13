@@ -2,6 +2,13 @@
   "schema": 1,
   "releases": [
     {
+      "version": "v737",
+      "date": "2026-12-14",
+      "changes": [
+        "Summary and Revision fixes: law block and chapters 58, 59, 47, 46, 61, 63, 99, 60, 65, 42 and 55"
+      ]
+    },
+    {
       "version": "v736",
       "date": "2026-12-14",
       "changes": [
