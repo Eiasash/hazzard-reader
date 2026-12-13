@@ -2,6 +2,13 @@
   "schema": 1,
   "releases": [
     {
+      "version": "v718",
+      "date": "2026-12-13",
+      "changes": [
+        " Chapter 55 rehabilitation: 53 questions rewritten to the question standard."
+      ]
+    },
+    {
       "version": "v712",
       "date": "2026-12-13",
       "changes": [
