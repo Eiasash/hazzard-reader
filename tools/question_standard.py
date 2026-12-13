@@ -358,7 +358,90 @@ def names_distractor(q, trap):
     return max(overlap[i] for i in wrong) > max(overlap[i] for i in q["accepted"])
 
 
-def explanation_rules(q, reference=None):
+# A scoring announcement is not a clinical discrepancy. Look for both the
+# competing claim and a basis for it; a reader must still verify either claim.
+NOTE_EVIDENCE = re.compile(
+    r"\b(?:Hazzard|Harrison|book|text(?:book)?|chapter|ch\.|table|guidelines?|criteria|"
+    r"recommendations?|trial|study|scale|edition|source|prescribing information|label|"
+    r"standards?|row|passage|version|guidance|misprint\w*|erratum|printed)\b|"
+    r"הספר|בטבלה|פרק|בהנחיות|המקור|הקריטריונים|במחקר|בהוראות|טעות דפוס", re.I)
+NOTE_CONTRAST = re.compile(
+    r"\b(?:but|whereas|although|instead|yet|while|rather than|unlike|contradict\w*|"
+    r"conflict\w*|disagree\w*|differs?|misprint\w*|incorrectly|versus|no longer|"
+    r"by contrast|in contrast|inconsistent|wrongly|contrary to)\b|,\s+not\b|"
+    r"אבל|לעומת|ואילו|בניגוד|סותר|סתירה|בעוד|שגיאת|טעות דפוס", re.I)
+NOTE_SCORING = re.compile(
+    r"\b(?:the (?:official |final )?key|(?:also )?accept(?:s|ed)|credit(?:s|ed)?|scoring)\b"
+    r"|המפתח|התקבלו|התקבלה|זיכתה|ניקוד", re.I)
+NOTE_CLAIM = re.compile(
+    r"\b(?:says?|states?|describes?|lists?|prints?|defines?|recommends?|reports?|requires?|"
+    r"advises?|identif(?:y|ies)|supports?|gives?|excludes?|specif(?:y|ies)|classif(?:y|ies)|puts?)\b"
+    r"|מצוין|מתאר|מגדיר|נכתב|ממליץ|קובע|מחייב", re.I)
+
+
+def states_conflict(note):
+    if not NOTE_EVIDENCE.search(note):
+        return False
+    if NOTE_CONTRAST.search(note):
+        return True
+    # Two distinct statements can disagree without an explicit "but".
+    claims = re.split(r"[.;]\s+", PAGE.sub("", note))
+    # A named statement of what the source teaches must be separate from
+    # the account of how credit was assigned or what the other source teaches.
+    evidence = [i for i, s in enumerate(claims) if NOTE_EVIDENCE.search(s)]
+    scoring = [i for i, s in enumerate(claims) if NOTE_SCORING.search(s)]
+    return (any(NOTE_CLAIM.search(claims[i]) and any(i != j for j in scoring) for i in evidence)
+            or len(evidence) >= 2 and any(NOTE_CLAIM.search(s) for s in claims))
+
+
+# Identify attribution in teaching prose. The immutable option heading, the
+# final citation, source conflicts and current-practice box stay separate.
+ATTRIBUTION = re.compile(
+    r"\b(?:Cochrane|et al\b|the (?:official |final |answer )?key (?:accepts?|credits?|gives?|lists?)|"
+    r"(?:the|this) (?:table|text|article|paper|guideline|source|passage|authors?) "
+    r"(?:used|cited|quoted|shown|above|below|here|says?|states?|lists?|recommends?|"
+    r"reports?|found|concludes?|shows?|showed|describes?|according)|"
+    r"(?:according to|as (?:described|reported|shown|stated) in) (?:the |this )?"
+    r"(?:article|paper|review|table|guidelines?|study|trial|authors?)|"
+    r"(?:table|figure|chapter)\s+\d+(?:[-.]\d+)?\s+(?:shows?|gives?|supports?|lists?|states?|reports?))\b"
+    r"|לפי (?:הטבלה|המאמר|המחקר|המקור)|הטבלה (?:כאן|שבה|מציינת)|המפתח (?:מקבל|מזכה)", re.I)
+BYLINE = re.compile(
+    r"\b(?:[A-Z][a-z]+(?:[A-Z][a-z]+)?(?: (?:and|&) [A-Z][a-z]+)?"
+    r"(?: \((?:19|20)\d{2}\))? (?:reported|reports|writes?|wrote|describes?|described|"
+    r"concluded|found|demonstrated|showed|argues?|proposed)|"
+    r"(?:[A-Z][a-z]+ and [A-Z][a-z]+|[A-Z][a-z]+['’]s) (?:article|study|paper|review)|"
+    r"(?!(?:ICU|MRI|PET|EEG|ECG|EP|IPF|RCT|BMD|CT|III|II|ICD|PPI|GET)\b)[A-Z][A-Z0-9-]{2,}(?: [IVX]+)? (?:study|trials?|review))\b")
+CITED_AUTHOR = re.compile(
+    r"(?:^|[.;:]\s+)([A-Z][a-zA-Z'’\-]{2,}(?: (?:and|&) [A-Z][a-zA-Z'’\-]+)?)"
+    r"(?: [A-Z]{1,3})?(?: et al\.?)?,\s+(?=[A-Z])")
+TITLE = re.compile(r"(?:^|[;,]\s+)([A-Z][^,;\n]{15,130})(?=[,;]|$)")
+
+
+def body_attribution(prose, reference):
+    mention = re.search(
+        r"\b(?:[Aa]ccording to|[Rr]eported by|[Aa]s described by|(?:article|review|study|paper) by) "
+        r"[A-Z][a-zA-Z-]{2,}(?=[,;.]| (?:and|et al|\(\d{4}\)))", prose)
+    if mention:
+        return mention[0]
+    match = ATTRIBUTION.search(prose)
+    if match:
+        return match[0]
+    for match in BYLINE.finditer(prose):
+        phrase = match[0]
+        if not re.match(r"(?:[A-Z]{3,}|.* (?:and|&) |.*['’]s |.*\(\d{4}\))", phrase):
+            if phrase.split()[0] not in CITED_AUTHOR.findall(reference):
+                continue
+        return phrase
+    for name in CITED_AUTHOR.findall(reference):
+        if re.search(r"\b" + re.escape(name) + r"\b", prose):
+            return name
+    for title in TITLE.findall(reference):
+        if len(title.split()) >= 4 and title.casefold() in prose.casefold():
+            return title
+    return None
+
+
+def explanation_rules(q, reference=None, *, revision=True):
     """Run every teaching test for every live item, official papers included."""
     bad = set()
     text, opts = q.get("explanation", ""), q["o"]
@@ -457,9 +540,12 @@ def explanation_rules(q, reference=None):
             bad.add("trap-content")
         if i + 1 >= len(lines) or lines[i + 1].strip():
             bad.add("trap-spacing")
+    if revision and any(any(prefix in line for prefix in KEY_NOTE) and not line.startswith(KEY_NOTE)
+                        for line in lines):
+        bad.add("key-note")
     for i in notes:
         note = lines[i].partition(":")[2].strip()
-        if not note or not lines[i].startswith(KEY_NOTE[he]):
+        if not note or not lines[i].startswith(KEY_NOTE[he]) or (revision and not states_conflict(note)):
             bad.add("key-note")
         if q["kind"] == "practice" and not he and (
                 "Hazzard" not in note or not re.search(r"Hazzard[^;]*?(?:pp?\.|pages?)\s*\d", ref, re.I)):
@@ -474,7 +560,7 @@ def explanation_rules(q, reference=None):
         bad.add("body-page")
     if (language(prose) == "he") != he:
         bad.add("language-yearbook" if q.get("sourceType") == "Yearbook" else "language-he" if he else "language-en")
-    if SOURCE_TALK.search(prose):
+    if SOURCE_TALK.search(prose) or (revision and body_attribution(prose, ref)):
         bad.add("source-talk")
     if LETTER_TALK.search(prose + "\n" + "\n".join(lines[i] for i in notes + updates)):
         bad.add("fixed-letter")
@@ -489,10 +575,10 @@ def explanation_rules(q, reference=None):
     return {"explanation." + rule for rule in bad}
 
 
-def item_rules(q, reference=None):
+def item_rules(q, reference=None, *, revision=True):
     if q.get("retired"):
         return set()
-    rules = explanation_rules(q, reference)
+    rules = explanation_rules(q, reference, revision=revision)
     if q["kind"] == "practice":
         material = "\n".join([q["q"], *q["o"]])
         key = q["o"][q["c"]]
@@ -589,10 +675,16 @@ def validate_bank(bank):
             raise ValueError(f"{qid}: official question has practice revision metadata")
 
 
-def scan(bank, refs):
+def scan(bank, refs, *, previous=()):
     by_rule = defaultdict(set)
+    # A full inventory (no previous bank) measures every item. The release
+    # ratchet must leave existing entries unchanged until edited: admitting
+    # extra rule/ID pairs to the pending file would weaken its ceiling.
+    prior = {q["id"]: q for q in previous if not q.get("retired")}
     for q in bank:
-        for rule in item_rules(q, refs.get(q["id"])):
+        before = prior.get(q["id"])
+        revision = before is None or any(before.get(k) != q.get(k) for k in EXPLANATION)
+        for rule in item_rules(q, refs.get(q["id"]), revision=revision):
             by_rule[rule].add(q["id"])
     for pool in groups(bank).values():
         for rule in aggregate_rules(pool, chapter=True):
@@ -728,16 +820,15 @@ def check(root=ROOT, *, base_root=None, base_ref=None, write_pending=False):
     root = Path(root)
     bank = load_bank(root)
     refs = read_json(root / REFERENCES)["questions"]
-    observed = scan(bank, refs)
-    issues = []
-    base = get_base(root, base_root, base_ref)
-    old, previous, old_refs = base
+    old, previous, old_refs = get_base(root, base_root, base_ref)
     validate_bank(old)
+    observed = scan(bank, refs, previous=old)
+    issues = []
     issues.extend(compare(old, bank, observed))
     # First deployment: derive the ceiling from the trusted base, never
     # from a candidate-provided pending file.
     if previous is None:
-        previous = observed if old == bank and old_refs == refs else scan(old, old_refs)
+        previous = observed if old == bank and old_refs == refs else scan(old, old_refs, previous=old)
     previous = pending_map(previous)
     issues.extend(difference(observed, previous, "new violation of"))
     if write_pending:

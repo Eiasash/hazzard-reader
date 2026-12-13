@@ -2,6 +2,13 @@
   "schema": 1,
   "releases": [
     {
+      "version": "v732",
+      "date": "2026-12-13",
+      "changes": [
+        "Weak-topic practice follows your selected sources. Keep Prev and Next visible on long questions, open the right reading passage and see which highlights changed."
+      ]
+    },
+    {
       "version": "v731",
       "date": "2026-12-13",
       "changes": [

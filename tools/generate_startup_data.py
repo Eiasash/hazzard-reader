@@ -71,7 +71,7 @@ def _extract_study_passages(src, manifest, toc_chapters, positions):
         body = re.split(r"\n##\s+Past-exam questions|\nPast-exam questions linked to this chapter", md, maxsplit=1)[0]
         # Only teaching text the full Summary shows is a passage (findStudyTarget lands on nothing else): "Test yourself"
         # only links back to questions, and Key numbers and the memory hooks show only on Revision.
-        body = re.sub(r"\n## (?:Test yourself|Key numbers)[ \t]*\n.*?(?=\n## |\n<h2\b|<nav\b[^>]*\bchapter-nav\b|\Z)", "\n", body, flags=re.S)
+        body = re.sub(r"\n## (?:Test yourself|Key numbers|Past[ -]exam questions)[ \t]*\n.*?(?=\n## |\n<h2\b|<nav\b[^>]*\bchapter-nav\b|\Z)", "\n", body, flags=re.S)
         qids = {positions[qid] for qid in re.findall(r"mcq-[a-f0-9]{24}", body) if qid in positions}
         pages = set()
         # A section's Sources line is a bare page list (the layout moves it into the section's Sources fold), not a passage.

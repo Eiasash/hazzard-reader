@@ -878,7 +878,8 @@ window.HazzardStudyPage = (() => {
           }
           return false;
         }
-        for(const pm of el.textContent.matchAll(/\b(?:pages?\s+|pp?\.?\s*)(?=\d)([\d\s,–-]+)/gi)){
+        // A numeric label on the next chart row is not the end of this page range.
+        for(const pm of el.textContent.matchAll(/\b(?:pages?\s+|pp?\.?\s*)(?=\d)([\d \t\u00a0,–-]+)/gi)){
           for(const seg of pm[1].split(',')){
             const ds=[...seg.matchAll(/\d+/g)].map(x=>Number(x[0]));
             if(ds.length&&ds[0]<=p&&p<=(ds.length>1?ds[1]:ds[0]))return true;
@@ -898,6 +899,17 @@ window.HazzardStudyPage = (() => {
       // layout hides.
       const wrap=(el,wide)=>{
         if(!el)return null;
+        if(el.matches('.reading-asked')){
+          const title=el.closest('.reading-table-frame')?.querySelector('details.reading-table > summary');
+          if(title)return title;
+        }
+        // Authored stand-alone markers prefix their teaching block. Markdown
+        // wraps the marker in an empty paragraph, which has no visible line.
+        const marker=el.matches('span[data-exam-ids],span[data-practice-ids]')?el.closest('p'):null;
+        if(marker&&!marker.textContent.trim()&&marker.children.length===1){
+          const block=marker.nextElementSibling;
+          if(block?.matches('p,ul,ol,h2,h3,h4,figure,.table-wrap'))return block;
+        }
         const aid=el.closest('.memory-aid');
         if(aid){
           const li=el.closest('li');
@@ -956,7 +968,8 @@ window.HazzardStudyPage = (() => {
       const mode=copy.dataset.summaryMode,hiddenHere=mode==='quick'?'[data-reading-full-only]':mode==='full'?'[data-reading-quick-only]':null;
       // Shown: on screen, or inside a fold that reveal opens.
       const here=el=>el&&!(hiddenHere&&el.closest(hiddenHere));
-      const shown=el=>!el.closest('.reading-source-former,.reading-page-choice')&&(el.getClientRects().length||el.closest('details'));
+      const shown=el=>!el.closest('[hidden],.reading-source-former,.reading-tested-former,.reading-page-choice,.study-question-row,.study-test,.chapter-exam-membership')&&
+        (el.getBoundingClientRect().height>0||el.closest('details:not([open])'));
       return found.find(el=>here(el)&&shown(el))||null;
     }
     return {mount, applyTopicOrder, reveal, indexBookObjects, structured, hasNumbers, israelHeading, prepareWording, needsPriorWording, decorateAbbreviations, hideAbbrTip, linkifyCitations, findStudyTarget};

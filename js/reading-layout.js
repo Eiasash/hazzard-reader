@@ -797,8 +797,11 @@ window.HazzardReading = (() => {
         !node.closest('[hidden],.reading-source-former,.reading-tested-former,table')&&
         !node.matches('p:has(>.reading-source-former:only-child)'));
       if(!host)continue;
+      // A table caption may already have moved into its title bar. Keep the
+      // question link on the same visible frame, outside the toggle itself.
+      const frame=host.closest('[data-table-heading-copy]')?.nextElementSibling;
       if(footer.id){link.id=footer.id;footer.removeAttribute('id');}
-      host.append(link);return;
+      (frame?.matches('.reading-table-frame')?frame:host).append(link);return;
     }
   }
   function separateSourceItems(row){
