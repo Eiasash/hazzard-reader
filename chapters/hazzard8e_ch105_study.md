@@ -185,9 +185,9 @@ CURB-65 scores confusion, urea, respiratory rate, blood pressure, and age 65 or 
 - Social support
 - Oral intake and medication adherence
 
-![Figure 105-1: Pneumonia Severity Index calculation and 30-day mortality risk classes (p. 1684)](hazzard8e_ch105_figure105-1.webp)
+![Figure 105-1: Risk factors for multidrug-resistant organisms in pneumonia (p. 1684)](hazzard8e_ch105_figure105-1.webp)
 
-![Figure 105-2: Pneumonia severity assessment by clinical situation, biomarkers, and prognostic scales (p. 1686)](hazzard8e_ch105_figure105-2.webp)
+![Figure 105-2: Pneumonia Severity Index scoring and 30-day mortality by risk class (p. 1686)](hazzard8e_ch105_figure105-2.webp)
 
 **Pneumonia severity scores, thresholds, and care settings**
 
