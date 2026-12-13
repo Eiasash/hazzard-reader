@@ -2,6 +2,13 @@
   "schema": 1,
   "releases": [
     {
+      "version": "v681",
+      "date": "2026-12-13",
+      "changes": [
+        "Explanations no longer cite the Geriatrics Review Syllabus: each point now rests on the book or a named guideline. Sources moved out of explanation text, missing trap lines added, and one back-pain explanation corrected."
+      ]
+    },
+    {
       "version": "v680",
       "date": "2026-12-13",
       "changes": [
