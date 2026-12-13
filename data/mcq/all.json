@@ -290933,7 +290933,7 @@
     "suppliedArticle": false,
     "explanationIncomplete": false,
     "images": [],
-    "explanation": "**Back pain worsening at night is a red flag requiring prompt evaluation.** Nocturnal or rest-unrelieved pain raises suspicion for spinal malignancy, vertebral osteomyelitis, or discitis. Mechanical low back pain typically improves with rest.\n\n**A. Pain that worsens with movement.** Movement-provoked pain typifies benign mechanical disorders such as strain or facet osteoarthritis.\n**B. Age below 70.** Reversed: the red flag is age above 70 years (Table 17-1).\n**C. Pain that worsens at night.** Nocturnal or rest-unrelieved pain strongly suggests spinal malignancy or vertebral infection.\n**D. Pain lasting more than two weeks.** Duration alone is not among the red flags; pain at rest or at night is (Table 17-1).\n\nTrap: Pain lasting over two weeks sounds worrying, but duration alone is not a red flag; pain that worsens at night or at rest is.",
+    "explanation": "**Back pain worsening at night is a red flag requiring prompt evaluation.** Nocturnal or rest-unrelieved pain raises suspicion for spinal malignancy, vertebral osteomyelitis, or discitis. Mechanical low back pain typically improves with rest.\n\n**A. Pain that worsens with movement.** Movement-provoked pain typifies benign mechanical disorders such as strain or facet osteoarthritis.\n**B. Age below 70.** Reversed: older age, not younger, is the red flag (above 70 in one red-flag list, above 50 in another).\n**C. Pain that worsens at night.** Nocturnal or rest-unrelieved pain strongly suggests spinal malignancy or vertebral infection.\n**D. Pain lasting more than two weeks.** Two weeks is too short to count: the duration red flag is symptoms lasting more than 6 weeks.\n\nTrap: Pain lasting over two weeks sounds worrying, but the duration red flag starts at 6 weeks; pain that worsens at night or at rest is the red flag here.\n\nReference · Hazzard 8e, p. 1636, Table 102-7. Harrison 22e, p. 126, Table 18-4.",
     "optionRationales": [
       [
         {
@@ -290946,7 +290946,7 @@
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Age below 70.** Reversed: the red flag is age above 70 years (Table 17-1)."
+          "body": ". Age below 70.** Reversed: older age, not younger, is the red flag (above 70 in one red-flag list, above 50 in another)."
         }
       ],
       [
@@ -290960,7 +290960,7 @@
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Pain lasting more than two weeks.** Duration alone is not among the red flags; pain at rest or at night is (Table 17-1)."
+          "body": ". Pain lasting more than two weeks.** Two weeks is too short to count: the duration red flag is symptoms lasting more than 6 weeks."
         }
       ]
     ],
@@ -290989,7 +290989,7 @@
         ]
       },
       {
-        "text": "\nTrap: Pain lasting over two weeks sounds worrying, but duration alone is not a red flag; pain that worsens at night or at rest is."
+        "text": "\nTrap: Pain lasting over two weeks sounds worrying, but the duration red flag starts at 6 weeks; pain that worsens at night or at rest is the red flag here.\n\nReference · Hazzard 8e, p. 1636, Table 102-7. Harrison 22e, p. 126, Table 18-4."
       }
     ]
   },
