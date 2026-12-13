@@ -23242,7 +23242,7 @@
       0
     ],
     "t": "Hazzard",
-    "explanation": "**Adult day care brings an older person by transport to a centre for supervised activities and basic medical monitoring for several hours a day, 1 to 7 days a week, while he keeps living at home.** In Israel, the Ministry of Health (2023) advises families of people with dementia to consider regular day centres, arranged through the local authority welfare department.\n\n**A. Adult day care on workdays, including transport to the centre.** It covers the hours he is alone with supervision, transport and basic medical monitoring, and he returns to his daughter's home each evening.\n**B. Skilled home nursing visits twice a week to supervise his tablets.** Skilled home care is by definition part-time and intermittent, so two visits a week leave him unsupervised with the gas for most of each working day.\n**C. An assisted living apartment with personal care staff on site.** Assisted living is apartment-style living with care on site, which means moving out of the home where he wants to keep sleeping.\n**D. Home-based primary care visits from a doctor and a nurse.** Home-based primary care serves older adults who have difficulty getting to a medical office; it brings medical visits, not daytime supervision.\n\nTrap: Skilled home nursing visits tempt because his tablets are missed, but they are intermittent and cannot supervise him through the working day.\n\nReference · Hazzard 8e, pp. 238, 240, 242, Table 17-1; Ministry of Health (Israel), dementia behaviour changes page, 2023.",
+    "explanation": "**Adult day care brings an older person by transport to a centre for supervised activities and basic medical monitoring for several hours a day, 1 to 7 days a week, while he keeps living at home.** In Israel, regular day centres are a recommended option for people with dementia, and the local authority welfare department can advise families on what is available.\n\n**A. Adult day care on workdays, including transport to the centre.** It covers the hours he is alone with supervision, transport and basic medical monitoring, and he returns to his daughter's home each evening.\n**B. Skilled home nursing visits twice a week to supervise his tablets.** Skilled home care is by definition part-time and intermittent, so two visits a week leave him unsupervised with the gas for most of each working day.\n**C. An assisted living apartment with personal care staff on site.** Assisted living is apartment-style living with care on site, which means moving out of the home where he wants to keep sleeping.\n**D. Home-based primary care visits from a doctor and a nurse.** Home-based primary care serves older adults who have difficulty getting to a medical office; it brings medical visits, not daytime supervision.\n\nTrap: Skilled home nursing visits tempt because his tablets are missed, but they are intermittent and cannot supervise him through the working day.\n\nReference · Hazzard 8e, pp. 238, 240, 242, Table 17-1; Ministry of Health (Israel), dementia behaviour changes page, 2023.",
     "ref": "Hazzard 8e, pp. 238, 240, 242, Table 17-1; Ministry of Health (Israel), dementia behaviour changes page, 2023",
     "images": [],
     "topic": 35,
@@ -23256,7 +23256,7 @@
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 17; Ministry of Health (Israel), Dementia: behaviour changes, 2023",
       "locator": "Hazzard pp. 238, 240, 242, Table 17-1; Ministry of Health dementia behaviour changes page (2023)",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-13T21:43:50+00:00"
+      "changedAt": "2026-12-13T22:14:35+00:00"
     },
     "optionRationales": [
       [
@@ -23290,7 +23290,7 @@
     ],
     "explanationParts": [
       {
-        "text": "**Adult day care brings an older person by transport to a centre for supervised activities and basic medical monitoring for several hours a day, 1 to 7 days a week, while he keeps living at home.** In Israel, the Ministry of Health (2023) advises families of people with dementia to consider regular day centres, arranged through the local authority welfare department.\n"
+        "text": "**Adult day care brings an older person by transport to a centre for supervised activities and basic medical monitoring for several hours a day, 1 to 7 days a week, while he keeps living at home.** In Israel, regular day centres are a recommended option for people with dementia, and the local authority welfare department can advise families on what is available.\n"
       },
       {
         "options": [
@@ -30071,7 +30071,7 @@
       0
     ],
     "t": "Hazzard",
-    "explanation": "**For postoperative nausea in an older patient, ondansetron 4 mg intravenously every 6 hours is a listed choice, while anticholinergic antiemetics and dexamethasone, especially above 4 mg, are avoided because they add to delirium risk.** Haloperidol is listed only at 0.5 to 1 mg every 6 hours.\n\n**A. Ondansetron 4 mg intravenously every 6 hours.** Ondansetron 4 mg intravenously every 6 hours is among the antiemetics listed for older surgical patients.\n**B. Dexamethasone 8 mg intravenously as one dose.** Dexamethasone is avoided, especially in doses above 4 mg, because steroids raise the risk of delirium.\n**C. Promethazine 12.5 mg intravenously every 6 hours.** Promethazine is an anticholinergic, which adds over-sedation and central anticholinergic effects, including delirium.\n**D. Haloperidol 2 mg intravenously every 4 hours.** Haloperidol is listed at 0.5 to 1 mg every 6 hours, and antipsychotics are used cautiously because they raise delirium risk.\n\nTrap: Haloperidol 2 mg every 4 hours tempts because haloperidol is a listed antiemetic, but the listed dose is 0.5 to 1 mg every 6 hours and antipsychotics add to delirium risk.\n\nReference · Hazzard 8e, p. 392, Table 28-4.",
+    "explanation": "**For postoperative nausea in an older patient, ondansetron 4 mg intravenously every 6 hours avoids the anticholinergic, steroid and antipsychotic effects that add to delirium risk; dexamethasone, especially above 4 mg, is avoided.** If haloperidol is used, the dose is 0.5 to 1 mg every 6 hours.\n\n**A. Ondansetron 4 mg intravenously every 6 hours.** Ondansetron is neither anticholinergic nor a steroid or antipsychotic, so at 4 mg intravenously every 6 hours it treats her nausea without adding to her delirium risk.\n**B. Dexamethasone 8 mg intravenously as one dose.** Dexamethasone is avoided, especially in doses above 4 mg, because steroids raise the risk of delirium.\n**C. Promethazine 12.5 mg intravenously every 6 hours.** Promethazine is an anticholinergic, which adds over-sedation and central anticholinergic effects, including delirium.\n**D. Haloperidol 2 mg intravenously every 4 hours.** Antipsychotics raise the risk of delirium, and 2 mg every 4 hours is well above the 0.5 to 1 mg every 6 hours used when haloperidol is needed in older patients.\n\nTrap: Haloperidol 2 mg every 4 hours tempts because haloperidol does treat nausea, but antipsychotics add to delirium risk, and this dose is far above the 0.5 to 1 mg every 6 hours used in older patients.\n\nReference · Hazzard 8e, p. 392, Table 28-4.",
     "ref": "Hazzard 8e, p. 392, Table 28-4",
     "images": [],
     "topic": 28,
@@ -30085,14 +30085,14 @@
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 28",
       "locator": "p. 392, Table 28-4",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-13T21:43:50+00:00"
+      "changedAt": "2026-12-13T22:14:35+00:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Ondansetron 4 mg intravenously every 6 hours.** Ondansetron 4 mg intravenously every 6 hours is among the antiemetics listed for older surgical patients."
+          "body": ". Ondansetron 4 mg intravenously every 6 hours.** Ondansetron is neither anticholinergic nor a steroid or antipsychotic, so at 4 mg intravenously every 6 hours it treats her nausea without adding to her delirium risk."
         }
       ],
       [
@@ -30113,13 +30113,13 @@
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Haloperidol 2 mg intravenously every 4 hours.** Haloperidol is listed at 0.5 to 1 mg every 6 hours, and antipsychotics are used cautiously because they raise delirium risk."
+          "body": ". Haloperidol 2 mg intravenously every 4 hours.** Antipsychotics raise the risk of delirium, and 2 mg every 4 hours is well above the 0.5 to 1 mg every 6 hours used when haloperidol is needed in older patients."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**For postoperative nausea in an older patient, ondansetron 4 mg intravenously every 6 hours is a listed choice, while anticholinergic antiemetics and dexamethasone, especially above 4 mg, are avoided because they add to delirium risk.** Haloperidol is listed only at 0.5 to 1 mg every 6 hours.\n"
+        "text": "**For postoperative nausea in an older patient, ondansetron 4 mg intravenously every 6 hours avoids the anticholinergic, steroid and antipsychotic effects that add to delirium risk; dexamethasone, especially above 4 mg, is avoided.** If haloperidol is used, the dose is 0.5 to 1 mg every 6 hours.\n"
       },
       {
         "options": [
@@ -30142,7 +30142,7 @@
         ]
       },
       {
-        "text": "\nTrap: Haloperidol 2 mg every 4 hours tempts because haloperidol is a listed antiemetic, but the listed dose is 0.5 to 1 mg every 6 hours and antipsychotics add to delirium risk.\n\nReference · Hazzard 8e, p. 392, Table 28-4."
+        "text": "\nTrap: Haloperidol 2 mg every 4 hours tempts because haloperidol does treat nausea, but antipsychotics add to delirium risk, and this dose is far above the 0.5 to 1 mg every 6 hours used in older patients.\n\nReference · Hazzard 8e, p. 392, Table 28-4."
       }
     ],
     "content_changed": true
@@ -109565,7 +109565,7 @@
     "id": "mcq-6334045bcaf8296d2a9bfc3f",
     "sourceIndex": 1333,
     "kind": "practice",
-    "q": "An 83-year-old woman with heart failure and mild Alzheimer disease lives with her son, who works days. Her diuretic dose is adjusted each morning to her weight, she needs her noon tablets handed to her, and she enjoys company. A neighbour suggests the senior club she could attend on weekdays. What should her geriatrician advise?",
+    "q": "An 83-year-old woman with heart failure and mild Alzheimer disease lives with her son, who works days. He weighs her each morning and adjusts her diuretic before he leaves, but she needs her noon tablets handed to her, and she enjoys company. A neighbour suggests the senior club she could attend on weekdays. What should her geriatrician advise?",
     "o": [
       "Social adult day care at the club, offering company and meals",
       "Adult foster care with a family who would give her tablets",
@@ -109577,7 +109577,7 @@
       3
     ],
     "t": "Hazzard",
-    "explanation": "**Medical adult day care adds medication administration and basic monitoring to supervised group activities, whereas social day care is limited to social interaction; both let her keep living with her son.** In Israel, the Ministry of Health (2023) advises families of people with dementia to consider regular day centres, arranged through the local authority welfare department.\n\n**A. Social adult day care at the club, offering company and meals.** Social day care is limited to social interaction, so nobody there gives her noon tablets or checks her weight for the diuretic dose.\n**B. Adult foster care with a family who would give her tablets.** Adult foster care means moving in with a foster family, which she does not need while she lives safely with her son.\n**C. Sheltered housing with congregate meals and a social worker.** Sheltered housing is senior apartments with social services such as congregate meals, so it means moving and still leaves her medicines unmanaged.\n**D. Medical adult day care that gives medicines and monitors her.** Medical day care includes medication administration and basic monitoring, which covers her noon tablets and weight-guided diuretic while her son works.\n\nTrap: Social adult day care at the club tempts because she enjoys company, but it is limited to social interaction and cannot give her medicines or monitor her weight.\n\nReference · Hazzard 8e, p. 240, Table 17-1; Ministry of Health (Israel), dementia behaviour changes page, 2023.",
+    "explanation": "**Medical adult day care adds medication administration and basic monitoring to supervised group activities, whereas social day care is limited to social interaction; both let her keep living with her son.** In Israel, regular day centres are a recommended option for people with dementia, and the local authority welfare department can advise families on what is available.\n\n**A. Social adult day care at the club, offering company and meals.** Social day care is limited to social interaction, so nobody there would give her noon tablets or keep basic watch on her heart failure.\n**B. Adult foster care with a family who would give her tablets.** Adult foster care means moving in with a foster family, which she does not need while she lives safely with her son.\n**C. Sheltered housing with congregate meals and a social worker.** Sheltered housing is senior apartments with social services such as congregate meals, so it means moving and still leaves her medicines unmanaged.\n**D. Medical adult day care that gives medicines and monitors her.** Medical day care includes medication administration and basic monitoring, which covers her noon tablets while her son works; he still handles the morning weight and diuretic at home.\n\nTrap: Social adult day care at the club tempts because she enjoys company, but it is limited to social interaction and cannot give her noon tablets or monitor her.\n\nReference · Hazzard 8e, p. 240, Table 17-1; Ministry of Health (Israel), dementia behaviour changes page, 2023.",
     "ref": "Hazzard 8e, p. 240, Table 17-1; Ministry of Health (Israel), dementia behaviour changes page, 2023",
     "images": [],
     "topic": 3,
@@ -109594,14 +109594,14 @@
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 17; Ministry of Health (Israel), Dementia: behaviour changes, 2023",
       "locator": "Hazzard p. 240, Table 17-1; Ministry of Health dementia behaviour changes page (2023)",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-13T21:43:50+00:00"
+      "changedAt": "2026-12-13T22:14:35+00:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Social adult day care at the club, offering company and meals.** Social day care is limited to social interaction, so nobody there gives her noon tablets or checks her weight for the diuretic dose."
+          "body": ". Social adult day care at the club, offering company and meals.** Social day care is limited to social interaction, so nobody there would give her noon tablets or keep basic watch on her heart failure."
         }
       ],
       [
@@ -109622,13 +109622,13 @@
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Medical adult day care that gives medicines and monitors her.** Medical day care includes medication administration and basic monitoring, which covers her noon tablets and weight-guided diuretic while her son works."
+          "body": ". Medical adult day care that gives medicines and monitors her.** Medical day care includes medication administration and basic monitoring, which covers her noon tablets while her son works; he still handles the morning weight and diuretic at home."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Medical adult day care adds medication administration and basic monitoring to supervised group activities, whereas social day care is limited to social interaction; both let her keep living with her son.** In Israel, the Ministry of Health (2023) advises families of people with dementia to consider regular day centres, arranged through the local authority welfare department.\n"
+        "text": "**Medical adult day care adds medication administration and basic monitoring to supervised group activities, whereas social day care is limited to social interaction; both let her keep living with her son.** In Israel, regular day centres are a recommended option for people with dementia, and the local authority welfare department can advise families on what is available.\n"
       },
       {
         "options": [
@@ -109651,7 +109651,7 @@
         ]
       },
       {
-        "text": "\nTrap: Social adult day care at the club tempts because she enjoys company, but it is limited to social interaction and cannot give her medicines or monitor her weight.\n\nReference · Hazzard 8e, p. 240, Table 17-1; Ministry of Health (Israel), dementia behaviour changes page, 2023."
+        "text": "\nTrap: Social adult day care at the club tempts because she enjoys company, but it is limited to social interaction and cannot give her noon tablets or monitor her.\n\nReference · Hazzard 8e, p. 240, Table 17-1; Ministry of Health (Israel), dementia behaviour changes page, 2023."
       }
     ],
     "content_changed": true
@@ -184976,7 +184976,7 @@
       3
     ],
     "t": "2025-Jun-Subspec",
-    "explanation": "**ייפוי כוח רפואי יכול שייחתם בפני בעל מקצוע, כלומר רופא מורשה, עובד סוציאלי, פסיכולוג או אח מוסמך, או בפני עורך דין; ייפוי כוח מתמשך הכולל ענייני רכוש נחתם בפני עורך דין שעבר הכשרה.** הגדלת ערמונית ויתר לחץ דם מאוזן אינם פוגעים בכשירותו, ולכן שני המסלולים פתוחים לו.\n\n**א. לחתום על ייפוי כוח רפואי על ידי רופא ועובדת סוציאלית.** רופא מורשה ועובד סוציאלי הם שניהם בעלי מקצוע המוסמכים לאשר ייפוי כוח רפואי, ודי בחתימה בפני אחד מהם.\n**ב. לחתום על ייפוי כוח מתמשך מלא (רפואי ורכוש) על ידי גריאטר מומחה.** רופא, גם מומחה בגריאטריה, מוסמך לאשר ייפוי כוח רפואי בלבד, וייפוי כוח מתמשך הכולל ענייני רכוש נחתם בפני עורך דין שעבר הכשרה.\n**ג. לחתום על ייפוי כוח לרכוש על ידי פקיד בכיר בבנק.** פקיד בנק אינו נמנה עם בעלי המקצוע שבחוק, וייפוי כוח מתמשך לענייני רכוש נחתם בפני עורך דין שעבר הכשרה.\n**ד. לחתום על ייפוי כוח רפואי על ידי אחות מומחית קלינית בגריאטריה.** אח או אחות מוסמכים נמנים עם בעלי המקצוע שבחוק, ולכן אחות מומחית קלינית בגריאטריה מוסמכת לאשר ייפוי כוח רפואי.\n\nמלכודת: גריאטר מומחה מפתה כמי שמוסמך לכל ייפוי כוח, אך רופא מאשר ייפוי כוח רפואי בלבד, וענייני רכוש מחייבים עורך דין שעבר הכשרה.\n\nאסמכתא · חוק הכשרות המשפטית והאפוטרופסות, התשכ\"ב-1962, סעיפים 32יד(א), 32טו(א).",
+    "explanation": "**ייפוי כוח רפואי יכול שייחתם בפני בעל מקצוע שבחוק, כמו רופא מורשה או עובד סוציאלי, או בפני עורך דין; ייפוי כוח מתמשך הכולל ענייני רכוש נחתם בפני עורך דין שעבר הכשרה.** הגדלת ערמונית ויתר לחץ דם מאוזן אינם פוגעים בכשירותו, ולכן שני המסלולים פתוחים לו.\n\n**א. לחתום על ייפוי כוח רפואי על ידי רופא ועובדת סוציאלית.** רופא מורשה ועובד סוציאלי הם שניהם בעלי מקצוע המוסמכים לאשר ייפוי כוח רפואי, ודי בחתימה בפני אחד מהם.\n**ב. לחתום על ייפוי כוח מתמשך מלא (רפואי ורכוש) על ידי גריאטר מומחה.** רופא, גם מומחה בגריאטריה, מוסמך לאשר ייפוי כוח רפואי בלבד, וייפוי כוח מתמשך הכולל ענייני רכוש נחתם בפני עורך דין שעבר הכשרה.\n**ג. לחתום על ייפוי כוח לרכוש על ידי פקיד בכיר בבנק.** פקיד בנק אינו נמנה עם בעלי המקצוע שבחוק, וייפוי כוח מתמשך לענייני רכוש נחתם בפני עורך דין שעבר הכשרה.\n**ד. לחתום על ייפוי כוח רפואי על ידי אחות מומחית קלינית בגריאטריה.** מסלול המפתח הוא חתימה בפני רופא ועובדת סוציאלית, ששניהם מנויים בחוק בשמם, ואילו התואר מומחית קלינית בגריאטריה אינו מופיע ברשימת בעלי המקצוע שבחוק.\n\nמלכודת: גריאטר מומחה מפתה כמי שמוסמך לכל ייפוי כוח, אך רופא מאשר ייפוי כוח רפואי בלבד, וענייני רכוש מחייבים עורך דין שעבר הכשרה.\n\nהערת מפתח: בהוראות החוק מנויים ארבעה בעלי מקצוע שבפניהם ניתן לחתום על ייפוי כוח רפואי: רופא מורשה, עובד סוציאלי, פסיכולוג רשום ואח או אחות מוסמכים; אחות מומחית קלינית בגריאטריה היא אחות מוסמכת, ולכן גם חתימה בפניה תקפה, בעוד המפתח המקורי היה רופא ועובדת סוציאלית, ותשובה זו התקבלה כנכונה גם היא לאחר ערעור.\n\nאסמכתא · חוק הכשרות המשפטית והאפוטרופסות, התשכ\"ב-1962, סעיפים 32יד(א), 32טו(א).",
     "ref": "IMA: חוק (law; title not specified in the reference row)",
     "images": [],
     "topic": 32,
@@ -185026,13 +185026,13 @@
         {
           "prefix": "**",
           "sourceLabel": "ד",
-          "body": ". לחתום על ייפוי כוח רפואי על ידי אחות מומחית קלינית בגריאטריה.** אח או אחות מוסמכים נמנים עם בעלי המקצוע שבחוק, ולכן אחות מומחית קלינית בגריאטריה מוסמכת לאשר ייפוי כוח רפואי."
+          "body": ". לחתום על ייפוי כוח רפואי על ידי אחות מומחית קלינית בגריאטריה.** מסלול המפתח הוא חתימה בפני רופא ועובדת סוציאלית, ששניהם מנויים בחוק בשמם, ואילו התואר מומחית קלינית בגריאטריה אינו מופיע ברשימת בעלי המקצוע שבחוק."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**ייפוי כוח רפואי יכול שייחתם בפני בעל מקצוע, כלומר רופא מורשה, עובד סוציאלי, פסיכולוג או אח מוסמך, או בפני עורך דין; ייפוי כוח מתמשך הכולל ענייני רכוש נחתם בפני עורך דין שעבר הכשרה.** הגדלת ערמונית ויתר לחץ דם מאוזן אינם פוגעים בכשירותו, ולכן שני המסלולים פתוחים לו.\n"
+        "text": "**ייפוי כוח רפואי יכול שייחתם בפני בעל מקצוע שבחוק, כמו רופא מורשה או עובד סוציאלי, או בפני עורך דין; ייפוי כוח מתמשך הכולל ענייני רכוש נחתם בפני עורך דין שעבר הכשרה.** הגדלת ערמונית ויתר לחץ דם מאוזן אינם פוגעים בכשירותו, ולכן שני המסלולים פתוחים לו.\n"
       },
       {
         "options": [
@@ -185055,7 +185055,7 @@
         ]
       },
       {
-        "text": "\nמלכודת: גריאטר מומחה מפתה כמי שמוסמך לכל ייפוי כוח, אך רופא מאשר ייפוי כוח רפואי בלבד, וענייני רכוש מחייבים עורך דין שעבר הכשרה.\n\nאסמכתא · חוק הכשרות המשפטית והאפוטרופסות, התשכ\"ב-1962, סעיפים 32יד(א), 32טו(א)."
+        "text": "\nמלכודת: גריאטר מומחה מפתה כמי שמוסמך לכל ייפוי כוח, אך רופא מאשר ייפוי כוח רפואי בלבד, וענייני רכוש מחייבים עורך דין שעבר הכשרה.\n\nהערת מפתח: בהוראות החוק מנויים ארבעה בעלי מקצוע שבפניהם ניתן לחתום על ייפוי כוח רפואי: רופא מורשה, עובד סוציאלי, פסיכולוג רשום ואח או אחות מוסמכים; אחות מומחית קלינית בגריאטריה היא אחות מוסמכת, ולכן גם חתימה בפניה תקפה, בעוד המפתח המקורי היה רופא ועובדת סוציאלית, ותשובה זו התקבלה כנכונה גם היא לאחר ערעור.\n\nאסמכתא · חוק הכשרות המשפטית והאפוטרופסות, התשכ\"ב-1962, סעיפים 32יד(א), 32טו(א)."
       }
     ],
     "sourceOptionOrder": true
@@ -231067,7 +231067,7 @@
       2
     ],
     "t": "2026-Jun-Subspec",
-    "explanation": "**כשנדרש טיפול דחוף ומיופה כוח מתמשך טרם קיבל אישור כניסה לתוקף, ניתן לקבל את הסכמתו לפני האישור, אם הציג את ייפוי הכוח והתחייב לפעול בהקדם מול האפוטרופוס הכללי.** הרופאים צריכים להתרשם שהמטופל אינו יכול לתת הסכמה מדעת, ועותק ייפוי הכוח וההתחייבות מתועדים ברשומה הרפואית.\n\n**א. החתמת שלושה רופאים.** הסכמת שלושה רופאים נועדה למצב חירום רפואי שבו לא ניתן לקבל הסכמה, וכאן הניתוח מתוכנן למחר ויש מיופה כוח זמין להסכים.\n**ב. מינוי אשתו כאפוטרופוס והחתמתה.** בית המשפט לא ימנה אפוטרופוס לבגיר שהפקיד ייפוי כוח מתמשך באותם עניינים, אלא אם ייפוי הכוח בוטל או שנדרש אפוטרופוס נוסף.\n**ג. שליחת בקשה להפעלת ייפוי הכוח והחתמת אשתו.** במקרה דחוף האישה מציגה את ייפוי הכוח ומתחייבת לפעול בהקדם מול האפוטרופוס הכללי, והסכמתה מתקבלת עוד לפני אישור הכניסה לתוקף, שניתן בדרך כלל תוך 3 ימי עסקים.\n**ד. מינוי אשתו כמקבלת החלטות זמנית והחתמתה.** מאז 2024 אישור מקבל החלטות זמני ניתן דווקא לאדם ששמו פורט בייפוי כוח מתמשך שטרם נכנס לתוקף, כך שגם מסלול זה מוביל לחתימת האישה, בתהליך של עובד סוציאלי ואישור מנהל המוסד.\n\nמלכודת: החתמת שלושה רופאים מפתה כפתרון למצב דחוף, אך היא נועדה למצב חירום שבו לא ניתן לקבל הסכמה, וכאן יש מיופה כוח זמין.\n\nהערת מפתח: בהוראות חוק זכויות החולה, סעיף 14ב(ה) (תיקון 16, 2024), ייפוי כוח מתמשך שהופקד וטרם נכנס לתוקף מקנה את אישור מקבל ההחלטות הזמני לאדם ששמו פורט בו, ומכתב חטיבת הרפואה מפברואר 2024 מורה להפעיל ייפוי כוח לעניינים רפואיים שהופקד תחילה באישור מיופה הכוח כמקבל החלטות זמני; לכן גם מינוי האישה כמקבלת החלטות זמנית הוא מסלול חוקי, בעוד השאלה נשענת על ההנחיה המשותפת מאוגוסט 2023.\n\nאסמכתא · הנחיה משותפת של הלשכה המשפטית במשרד הבריאות והאפוטרופוס הכללי, הפעלת ייפוי כוח מתמשך בביה״ח במקרים דחופים ללא אישור כניסה לתוקף, 7.8.2023, עמ' 1–2; חוק הכשרות המשפטית והאפוטרופסות, סעיפים 32י, 32יט, 33א(ג); חוק זכויות החולה, סעיפים 14ב(ה), 15(3); מכתב חטיבת הרפואה, מקבל החלטות זמני לעניינים רפואיים, 15.02.2024, סעיף 4ב.",
+    "explanation": "**כשנדרש טיפול דחוף ומיופה כוח מתמשך טרם קיבל אישור כניסה לתוקף, ניתן לקבל את הסכמתו לפני האישור, אם הציג את ייפוי הכוח והתחייב לפעול בהקדם מול האפוטרופוס הכללי.** הרופאים צריכים להתרשם שהמטופל אינו יכול לתת הסכמה מדעת, ועותק ייפוי הכוח וההתחייבות מתועדים ברשומה הרפואית.\n\n**א. החתמת שלושה רופאים.** הסכמת שלושה רופאים נועדה למצב חירום רפואי שבו לא ניתן לקבל הסכמה, וכאן הניתוח מתוכנן למחר ויש מיופה כוח זמין להסכים.\n**ב. מינוי אשתו כאפוטרופוס והחתמתה.** בית המשפט לא ימנה אפוטרופוס לבגיר שהפקיד ייפוי כוח מתמשך באותם עניינים, אלא אם ייפוי הכוח בוטל או שנדרש אפוטרופוס נוסף.\n**ג. שליחת בקשה להפעלת ייפוי הכוח והחתמת אשתו.** במקרה דחוף האישה מציגה את ייפוי הכוח ומתחייבת לפעול בהקדם מול האפוטרופוס הכללי, והסכמתה מתקבלת עוד לפני אישור הכניסה לתוקף, שניתן בדרך כלל תוך 3 ימי עסקים.\n**ד. מינוי אשתו כמקבלת החלטות זמנית והחתמתה.** האישה כבר מיופת כוח מתמשך, ולכן מסלול המפתח מפעיל את ייפוי הכוח שבידה: היא מציגה אותו, מתחייבת לפעול מול האפוטרופוס הכללי וחותמת כמיופת כוח, בלי הליך אישור נפרד דרך העובד הסוציאלי במוסד.\n\nמלכודת: החתמת שלושה רופאים מפתה כפתרון למצב דחוף, אך היא נועדה למצב חירום שבו לא ניתן לקבל הסכמה, וכאן יש מיופה כוח זמין.\n\nהערת מפתח: בהוראות חוק זכויות החולה, סעיף 14ב(ה) (תיקון 16, 2024), ייפוי כוח מתמשך שהופקד וטרם נכנס לתוקף מקנה את אישור מקבל ההחלטות הזמני לאדם ששמו פורט בו, ומכתב חטיבת הרפואה מפברואר 2024 מורה להפעיל ייפוי כוח לעניינים רפואיים שהופקד תחילה באישור מיופה הכוח כמקבל החלטות זמני; לכן גם מינוי האישה כמקבלת החלטות זמנית הוא מסלול חוקי, בעוד השאלה נשענת על ההנחיה המשותפת מאוגוסט 2023.\n\nאסמכתא · הנחיה משותפת של הלשכה המשפטית במשרד הבריאות והאפוטרופוס הכללי, הפעלת ייפוי כוח מתמשך בביה״ח במקרים דחופים ללא אישור כניסה לתוקף, 7.8.2023, עמ' 1–2; חוק הכשרות המשפטית והאפוטרופסות, סעיפים 32י, 32יט, 33א(ג); חוק זכויות החולה, סעיפים 14ב(ה), 15(3); מכתב חטיבת הרפואה, מקבל החלטות זמני לעניינים רפואיים, 15.02.2024, סעיף 4ב.",
     "ref": "חוזר משרד הבריאות — הפעלת ייפוי כוח מתמשך",
     "images": [],
     "topic": 32,
@@ -231105,7 +231105,7 @@
         {
           "prefix": "**",
           "sourceLabel": "ד",
-          "body": ". מינוי אשתו כמקבלת החלטות זמנית והחתמתה.** מאז 2024 אישור מקבל החלטות זמני ניתן דווקא לאדם ששמו פורט בייפוי כוח מתמשך שטרם נכנס לתוקף, כך שגם מסלול זה מוביל לחתימת האישה, בתהליך של עובד סוציאלי ואישור מנהל המוסד."
+          "body": ". מינוי אשתו כמקבלת החלטות זמנית והחתמתה.** האישה כבר מיופת כוח מתמשך, ולכן מסלול המפתח מפעיל את ייפוי הכוח שבידה: היא מציגה אותו, מתחייבת לפעול מול האפוטרופוס הכללי וחותמת כמיופת כוח, בלי הליך אישור נפרד דרך העובד הסוציאלי במוסד."
         }
       ]
     ],
@@ -366140,7 +366140,7 @@
       2
     ],
     "t": "Hazzard",
-    "explanation": "**When fear of revealing personal problems keeps a carer from a support group, the social worker's linkage role is to help her realise that families coping with dementia face similar problems and reactions.** In Israel, dementia organisations run support groups and counselling for family members (Ministry of Health, 2023).\n\n**A. Give her the group's schedule and a list of local services.** Information solves a lack of knowledge of services, but she already knows of the group, and her barrier is fear of exposure.\n**B. Arrange respite care so that she has time to take part.** Respite solves a lack of time, but her daughter already offers to sit with him, so time is not what keeps her away.\n**C. Help her see that other families face the same problems.** Showing her that other families coping with dementia face similar problems and reactions overcomes the fear of revealing personal problems.\n**D. Refer her for individual therapy for caregiver depression.** Nothing in her account points to depression; her refusal reflects a fear of exposure that linkage work addresses directly.\n\nTrap: Arranging respite care tempts because carers of people with dementia often lack time, but her daughter already covers him, and the barrier is her fear of strangers hearing about his behaviour.\n\nReference · Hazzard 8e, p. 278; Ministry of Health (Israel), dementia behaviour changes page, 2023.",
+    "explanation": "**When fear of revealing personal problems keeps a carer from a support group, the social worker's linkage role is to help her realise that families coping with dementia face similar problems and reactions.** In Israel, dementia organisations run support groups and counselling for family members.\n\n**A. Give her the group's schedule and a list of local services.** Information solves a lack of knowledge of services, but she already knows of the group, and her barrier is fear of exposure.\n**B. Arrange respite care so that she has time to take part.** Respite solves a lack of time, but her daughter already offers to sit with him, so time is not what keeps her away.\n**C. Help her see that other families face the same problems.** Showing her that other families coping with dementia face similar problems and reactions overcomes the fear of revealing personal problems.\n**D. Refer her for individual therapy for caregiver depression.** Nothing in her account points to depression; her refusal reflects a fear of exposure that linkage work addresses directly.\n\nTrap: Arranging respite care tempts because carers of people with dementia often lack time, but her daughter already covers him, and the barrier is her fear of strangers hearing about his behaviour.\n\nReference · Hazzard 8e, p. 278; Ministry of Health (Israel), dementia behaviour changes page, 2023.",
     "ref": "Hazzard 8e, p. 278; Ministry of Health (Israel), dementia behaviour changes page, 2023",
     "images": [],
     "topic": 45,
@@ -366154,7 +366154,7 @@
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 20; Ministry of Health (Israel), Dementia: behaviour changes, 2023",
       "locator": "Hazzard p. 278; Ministry of Health dementia behaviour changes page (2023)",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-13T21:43:50+00:00"
+      "changedAt": "2026-12-13T22:14:35+00:00"
     },
     "optionRationales": [
       [
@@ -366188,7 +366188,7 @@
     ],
     "explanationParts": [
       {
-        "text": "**When fear of revealing personal problems keeps a carer from a support group, the social worker's linkage role is to help her realise that families coping with dementia face similar problems and reactions.** In Israel, dementia organisations run support groups and counselling for family members (Ministry of Health, 2023).\n"
+        "text": "**When fear of revealing personal problems keeps a carer from a support group, the social worker's linkage role is to help her realise that families coping with dementia face similar problems and reactions.** In Israel, dementia organisations run support groups and counselling for family members.\n"
       },
       {
         "options": [
@@ -366312,19 +366312,19 @@
     "id": "mcq-0a187a5d060ccb81c0045d39",
     "sourceIndex": 6836,
     "kind": "practice",
-    "q": "A 79-year-old man with advanced cancer enters hospice. How do the timing and scope of the hospice social worker's role differ from purely medical end-of-life care?",
+    "q": "A 79-year-old man with metastatic lung cancer died at home under hospice care last week. His 76-year-old wife cries daily and sleeps poorly, and his two sons, who argued at his bedside over stopping his fluids, no longer speak. The hospice nurse asks whether the team still has a role with the family. What should the hospice social worker offer?",
     "o": [
-      "From hospice entry through the family's bereavement",
-      "From loss of capacity until the moment of death",
-      "Funeral paperwork, with directives and conflict left to chaplains",
-      "Residential hospices, not hospitals or private homes"
+      "A referral to her family doctor for a sleeping tablet",
+      "Help with funeral arrangements, as hospice care ended at his death",
+      "Grief counselling for her and help for the sons to reconcile",
+      "A chaplain's visit, as grief and the family rift are spiritual"
     ],
-    "c": 0,
+    "c": 2,
     "accepted": [
-      0
+      2
     ],
     "t": "Hazzard",
-    "explanation": "**Hospice social work begins when the patient enters hospice or palliative care and continues with the family after death, through grief counselling, support groups and formal ceremonies.** Along the way social workers address psychological, spiritual, social, financial and cultural needs and help families in discord communicate.\n\n**A. From hospice entry through the family's bereavement.** Social work starts at hospice entry and continues after death with grief support to families, friends and caregivers.\n**B. From loss of capacity until the moment of death.** Work starts at entry, when social workers assess readiness for palliative care, rather than at loss of capacity, and it continues past death.\n**C. Funeral paperwork, with directives and conflict left to chaplains.** Social workers do arrange funeral plans, but they also help families in discord communicate and help complete forms such as advance directives.\n**D. Residential hospices, not hospitals or private homes.** Hospice social workers practise in hospitals, nursing homes, assisted living, outpatient practices, residential hospices and patients' own homes.\n\nTrap: Ending at the moment of death tempts because medical care stops there, but hospice social work continues with the family through bereavement.\n\nReference · Hazzard 8e, p. 281.",
+    "explanation": "**Hospice social work begins when the patient enters hospice or palliative care and continues with the family after death, through grief counselling, support groups and formal ceremonies.** As counsellor, the social worker addresses the family's psychological, emotional and spiritual needs and helps families in discord communicate and reconcile relationships.\n\n**A. A referral to her family doctor for a sleeping tablet.** Her crying and poor sleep follow his death last week, and the hospice's grief support addresses that loss directly rather than its symptoms alone.\n**B. Help with funeral arrangements, as hospice care ended at his death.** Funeral planning is one social work task, but the work continues with families and loved ones after the death, including grief support.\n**C. Grief counselling for her and help for the sons to reconcile.** Grief support to families continues after the death through counselling and support groups, and the social worker helps families in discord communicate and reconcile relationships.\n**D. A chaplain's visit, as grief and the family rift are spiritual.** The social worker as counsellor addresses the family's psychological, emotional and spiritual needs and helps reconcile relationships, so the rift is not left to a chaplain.\n\nTrap: Help with funeral arrangements tempts because hospice care seems to end with the patient's death, but hospice social work continues with the family through bereavement.\n\nReference · Hazzard 8e, p. 281.",
     "ref": "Hazzard 8e, p. 281",
     "images": [],
     "topic": 28,
@@ -366333,46 +366333,46 @@
     "chapterTitle": "The Role of Social Workers",
     "sourceType": "Hazzard practice",
     "sourceChecked": {
-      "release": "v680",
-      "route": "fix77-book-check",
+      "release": "v733",
+      "route": "fix78-harden",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 20",
       "locator": "p. 281",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-13T00:12:13+00:00"
+      "changedAt": "2026-12-13T22:14:35+00:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". From hospice entry through the family's bereavement.** Social work starts at hospice entry and continues after death with grief support to families, friends and caregivers."
+          "body": ". A referral to her family doctor for a sleeping tablet.** Her crying and poor sleep follow his death last week, and the hospice's grief support addresses that loss directly rather than its symptoms alone."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". From loss of capacity until the moment of death.** Work starts at entry, when social workers assess readiness for palliative care, rather than at loss of capacity, and it continues past death."
+          "body": ". Help with funeral arrangements, as hospice care ended at his death.** Funeral planning is one social work task, but the work continues with families and loved ones after the death, including grief support."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Funeral paperwork, with directives and conflict left to chaplains.** Social workers do arrange funeral plans, but they also help families in discord communicate and help complete forms such as advance directives."
+          "body": ". Grief counselling for her and help for the sons to reconcile.** Grief support to families continues after the death through counselling and support groups, and the social worker helps families in discord communicate and reconcile relationships."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Residential hospices, not hospitals or private homes.** Hospice social workers practise in hospitals, nursing homes, assisted living, outpatient practices, residential hospices and patients' own homes."
+          "body": ". A chaplain's visit, as grief and the family rift are spiritual.** The social worker as counsellor addresses the family's psychological, emotional and spiritual needs and helps reconcile relationships, so the rift is not left to a chaplain."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Hospice social work begins when the patient enters hospice or palliative care and continues with the family after death, through grief counselling, support groups and formal ceremonies.** Along the way social workers address psychological, spiritual, social, financial and cultural needs and help families in discord communicate.\n"
+        "text": "**Hospice social work begins when the patient enters hospice or palliative care and continues with the family after death, through grief counselling, support groups and formal ceremonies.** As counsellor, the social worker addresses the family's psychological, emotional and spiritual needs and helps families in discord communicate and reconcile relationships.\n"
       },
       {
         "options": [
@@ -366395,7 +366395,7 @@
         ]
       },
       {
-        "text": "\nTrap: Ending at the moment of death tempts because medical care stops there, but hospice social work continues with the family through bereavement.\n\nReference · Hazzard 8e, p. 281."
+        "text": "\nTrap: Help with funeral arrangements tempts because hospice care seems to end with the patient's death, but hospice social work continues with the family through bereavement.\n\nReference · Hazzard 8e, p. 281."
       }
     ],
     "content_changed": true
@@ -366406,17 +366406,17 @@
     "kind": "practice",
     "q": "An 80-year-old gay man who lived openly with his partner for decades enters a long-term care facility, stops mentioning his relationship and avoids routine preventive care. What explains this and guides social work?",
     "o": [
-      "He lacks informal support, so guardianship is arranged on admission",
-      "Fear of discrimination pushes him back into concealment and delays care",
-      "Transgender and cisgender elders have identical health risks here",
-      "Legal protections are uniform, so concealment signals cognitive decline"
+      "Loss of his informal support on leaving home",
+      "Early cognitive decline unmasked by the move",
+      "Adjustment depression after the move into care",
+      "Fear of discrimination by health providers"
     ],
-    "c": 1,
+    "c": 3,
     "accepted": [
-      1
+      3
     ],
     "t": "Hazzard",
-    "explanation": "**Fear of discrimination by health providers leads many older lesbian, gay, bisexual and transgender (LGBT) adults who were once open to return to the \"closet\" on entering long-term care, and to avoid care unless necessary.** Discrimination and delayed care bring more disability, mental distress, excessive drinking and poorer physical health.\n\n**A. He lacks informal support, so guardianship is arranged on admission.** Many older LGBT adults have extensive support networks of partners and friends, and concealment reflects fear, not the incapacity that would call for guardianship.\n**B. Fear of discrimination pushes him back into concealment and delays care.** Fear of discriminatory treatment drives many older LGBT adults back into concealment in long-term care and keeps them from seeking care until it is unavoidable.\n**C. Transgender and cisgender elders have identical health risks here.** Transgender older adults have a higher risk of poor physical health, disability, depressive symptoms and stress than cisgender peers.\n**D. Legal protections are uniform, so concealment signals cognitive decline.** Legal protection is often ambiguous and still changing, and his concealment follows fear of mistreatment rather than cognitive decline.\n\nTrap: Cognitive decline tempts as the reason for his change after admission, but fear of discrimination explains the return to concealment and the avoided care.\n\nReference · Hazzard 8e, pp. 282–283.",
+    "explanation": "**Fear of discrimination by health providers leads many older lesbian, gay, bisexual and transgender (LGBT) adults who were once open to return to the \"closet\" on entering long-term care, and to avoid care unless necessary.** Discrimination and delayed care bring more disability, mental distress, excessive drinking and poorer physical health.\n\n**A. Loss of his informal support on leaving home.** Many older LGBT adults have extensive support networks of partners and friends, and lost support would not explain hiding a relationship he once lived openly.\n**B. Early cognitive decline unmasked by the move.** Nothing points to memory or functional loss; hiding a lifelong relationship on entering care follows fear of mistreatment rather than cognitive decline.\n**C. Adjustment depression after the move into care.** His withdrawal is selective, hiding only the relationship and avoiding care, which is the return to concealment that fear of discrimination produces on entering long-term care.\n**D. Fear of discrimination by health providers.** Fear of discriminatory treatment drives many older LGBT adults back into concealment in long-term care and keeps them from seeking care until it is unavoidable.\n\nTrap: Early cognitive decline tempts as the reason for his change after admission, but fear of discrimination explains the return to concealment and the avoided care.\n\nReference · Hazzard 8e, pp. 282–283.",
     "ref": "Hazzard 8e, pp. 282–283",
     "images": [],
     "topic": 45,
@@ -366425,40 +366425,40 @@
     "chapterTitle": "The Role of Social Workers",
     "sourceType": "Hazzard practice",
     "sourceChecked": {
-      "release": "v680",
-      "route": "fix77-book-check",
+      "release": "v733",
+      "route": "fix78-harden",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 20",
-      "locator": "p. 282",
+      "locator": "pp. 282–283",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-13T00:12:13+00:00"
+      "changedAt": "2026-12-13T22:14:35+00:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". He lacks informal support, so guardianship is arranged on admission.** Many older LGBT adults have extensive support networks of partners and friends, and concealment reflects fear, not the incapacity that would call for guardianship."
+          "body": ". Loss of his informal support on leaving home.** Many older LGBT adults have extensive support networks of partners and friends, and lost support would not explain hiding a relationship he once lived openly."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Fear of discrimination pushes him back into concealment and delays care.** Fear of discriminatory treatment drives many older LGBT adults back into concealment in long-term care and keeps them from seeking care until it is unavoidable."
+          "body": ". Early cognitive decline unmasked by the move.** Nothing points to memory or functional loss; hiding a lifelong relationship on entering care follows fear of mistreatment rather than cognitive decline."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Transgender and cisgender elders have identical health risks here.** Transgender older adults have a higher risk of poor physical health, disability, depressive symptoms and stress than cisgender peers."
+          "body": ". Adjustment depression after the move into care.** His withdrawal is selective, hiding only the relationship and avoiding care, which is the return to concealment that fear of discrimination produces on entering long-term care."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Legal protections are uniform, so concealment signals cognitive decline.** Legal protection is often ambiguous and still changing, and his concealment follows fear of mistreatment rather than cognitive decline."
+          "body": ". Fear of discrimination by health providers.** Fear of discriminatory treatment drives many older LGBT adults back into concealment in long-term care and keeps them from seeking care until it is unavoidable."
         }
       ]
     ],
@@ -366487,7 +366487,7 @@
         ]
       },
       {
-        "text": "\nTrap: Cognitive decline tempts as the reason for his change after admission, but fear of discrimination explains the return to concealment and the avoided care.\n\nReference · Hazzard 8e, pp. 282–283."
+        "text": "\nTrap: Early cognitive decline tempts as the reason for his change after admission, but fear of discrimination explains the return to concealment and the avoided care.\n\nReference · Hazzard 8e, pp. 282–283."
       }
     ],
     "content_changed": true
@@ -366600,7 +366600,7 @@
       3
     ],
     "t": "Hazzard",
-    "explanation": "**Substance misuse in older adults is often missed because its signs are taken for depression or dementia; combined opioid and benzodiazepine use raises the risk of falls and car crashes.** Living alone, chronic pain and widowhood are risk factors, and substance use disorder affects about 4% of older adults.\n\n**A. Start an antidepressant for grief-related depression.** Treating presumed depression leaves the sedating opioid and benzodiazepine, the likelier cause of his falls and crash, in place.\n**B. Refer him to a memory clinic for early dementia.** Cognitive slowing from misused sedatives is often taken for dementia, so a memory work-up first misses the drugs behind his falls.\n**C. Switch oxycodone to a regular anti-inflammatory drug.** Serious adverse effects of nonsteroidal anti-inflammatory drugs are common in older adults, which is why many with chronic pain use opioids instead.\n**D. Assess his combined opioid and benzodiazepine use.** Simultaneous opioid and benzodiazepine use raises the risk of falls and car crashes, and he has risk factors: living alone, chronic pain and widowhood.\n\nTrap: Starting an antidepressant tempts because he is a recent widower who seems slow, but substance misuse is often mistaken for depression, and his opioid and benzodiazepine use better explains the falls.\n\nReference · Hazzard 8e, pp. 284–285, Table 20-5.",
+    "explanation": "**Substance misuse in older adults is often missed because its signs are taken for depression or dementia; combined opioid and benzodiazepine use raises the risk of falls and car crashes.** Social isolation, living alone, chronic pain and losses such as widowhood are risk factors.\n\n**A. Start an antidepressant for grief-related depression.** Treating presumed depression leaves the sedating opioid and benzodiazepine, the likelier cause of his falls and crash, in place.\n**B. Refer him to a memory clinic for early dementia.** Cognitive slowing from misused sedatives is often taken for dementia, so a memory work-up first misses the drugs behind his falls.\n**C. Switch oxycodone to a regular anti-inflammatory drug.** A painkiller swap leaves the nightly lorazepam and the combined sedative use behind his falls unexamined, and regular anti-inflammatory drugs add their own common serious adverse effects in older adults.\n**D. Assess his combined opioid and benzodiazepine use.** Simultaneous opioid and benzodiazepine use raises the risk of falls and car crashes, and he has risk factors: living alone, chronic pain and widowhood.\n\nTrap: Starting an antidepressant tempts because he is a recent widower who seems slow, but substance misuse is often mistaken for depression, and his opioid and benzodiazepine use better explains the falls.\n\nReference · Hazzard 8e, pp. 284–285, Table 20-5.",
     "ref": "Hazzard 8e, pp. 284–285, Table 20-5",
     "images": [],
     "topic": 45,
@@ -366614,7 +366614,7 @@
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 20",
       "locator": "pp. 284–285, Table 20-5",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-13T21:43:50+00:00"
+      "changedAt": "2026-12-13T22:14:35+00:00"
     },
     "optionRationales": [
       [
@@ -366635,7 +366635,7 @@
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Switch oxycodone to a regular anti-inflammatory drug.** Serious adverse effects of nonsteroidal anti-inflammatory drugs are common in older adults, which is why many with chronic pain use opioids instead."
+          "body": ". Switch oxycodone to a regular anti-inflammatory drug.** A painkiller swap leaves the nightly lorazepam and the combined sedative use behind his falls unexamined, and regular anti-inflammatory drugs add their own common serious adverse effects in older adults."
         }
       ],
       [
@@ -366648,7 +366648,7 @@
     ],
     "explanationParts": [
       {
-        "text": "**Substance misuse in older adults is often missed because its signs are taken for depression or dementia; combined opioid and benzodiazepine use raises the risk of falls and car crashes.** Living alone, chronic pain and widowhood are risk factors, and substance use disorder affects about 4% of older adults.\n"
+        "text": "**Substance misuse in older adults is often missed because its signs are taken for depression or dementia; combined opioid and benzodiazepine use raises the risk of falls and car crashes.** Social isolation, living alone, chronic pain and losses such as widowhood are risk factors.\n"
       },
       {
         "options": [
@@ -367336,7 +367336,7 @@
       3
     ],
     "t": "Hazzard",
-    "explanation": "**About half of patients using complementary approaches do not tell their clinicians, often because no one asks, so the medication history should ask specifically about herbs and dietary supplements.** Supplement use is common in older adults, and drug–supplement interactions add to the harm of polypharmacy.\n\n**A. Accept her answer, as most patients volunteer supplement use.** About half of users do not disclose complementary approaches to their clinicians, so a general question misses much of it.\n**B. Rely on the pharmacy printout as her complete medication list.** A prescription record captures prescriptions, while supplements, commonly taken by older adults, need their own question.\n**C. Ask her pharmacist to reconcile her seven prescriptions.** Reconciling prescriptions is useful but leaves out supplements, and about half of prescription-drug users also take them regularly.\n**D. Ask her by name about herbs, vitamins and other supplements.** Asking about natural products during the medication history is part of the integrative health history and uncovers drug–supplement interactions.\n\nTrap: Accepting her answer tempts because she was asked about other medicines, but about half of people using complementary approaches do not disclose them unless asked directly.\n\nReference · Hazzard 8e, pp. 331–332, Table 24-1.",
+    "explanation": "**Many patients using complementary approaches do not tell their clinicians, often because no one asks, so the medication history should ask specifically about herbs and dietary supplements.** Supplement use is common in older adults, and drug–supplement interactions add to the harm of polypharmacy.\n\n**A. Accept her answer, as most patients volunteer supplement use.** Many users do not disclose complementary approaches to their clinicians unless asked, so a general question misses much of it.\n**B. Rely on the pharmacy printout as her complete medication list.** A prescription record captures prescriptions, while supplements, commonly taken by older adults, need their own question.\n**C. Ask her pharmacist to reconcile her seven prescriptions.** Reconciling prescriptions is useful but leaves out supplements, whose interactions with her prescriptions also have to be weighed.\n**D. Ask her by name about herbs, vitamins and other supplements.** Asking about natural products during the medication history is part of the integrative health history and uncovers drug–supplement interactions.\n\nTrap: Accepting her answer tempts because she was asked about other medicines, but many people using complementary approaches do not disclose them unless asked directly.\n\nReference · Hazzard 8e, pp. 331–332, Table 24-1.",
     "ref": "Hazzard 8e, pp. 331–332, Table 24-1",
     "images": [],
     "topic": 8,
@@ -367350,14 +367350,14 @@
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 24",
       "locator": "pp. 331–332, Table 24-1",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-13T21:43:50+00:00"
+      "changedAt": "2026-12-13T22:14:35+00:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Accept her answer, as most patients volunteer supplement use.** About half of users do not disclose complementary approaches to their clinicians, so a general question misses much of it."
+          "body": ". Accept her answer, as most patients volunteer supplement use.** Many users do not disclose complementary approaches to their clinicians unless asked, so a general question misses much of it."
         }
       ],
       [
@@ -367371,7 +367371,7 @@
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Ask her pharmacist to reconcile her seven prescriptions.** Reconciling prescriptions is useful but leaves out supplements, and about half of prescription-drug users also take them regularly."
+          "body": ". Ask her pharmacist to reconcile her seven prescriptions.** Reconciling prescriptions is useful but leaves out supplements, whose interactions with her prescriptions also have to be weighed."
         }
       ],
       [
@@ -367384,7 +367384,7 @@
     ],
     "explanationParts": [
       {
-        "text": "**About half of patients using complementary approaches do not tell their clinicians, often because no one asks, so the medication history should ask specifically about herbs and dietary supplements.** Supplement use is common in older adults, and drug–supplement interactions add to the harm of polypharmacy.\n"
+        "text": "**Many patients using complementary approaches do not tell their clinicians, often because no one asks, so the medication history should ask specifically about herbs and dietary supplements.** Supplement use is common in older adults, and drug–supplement interactions add to the harm of polypharmacy.\n"
       },
       {
         "options": [
@@ -367407,7 +367407,7 @@
         ]
       },
       {
-        "text": "\nTrap: Accepting her answer tempts because she was asked about other medicines, but about half of people using complementary approaches do not disclose them unless asked directly.\n\nReference · Hazzard 8e, pp. 331–332, Table 24-1."
+        "text": "\nTrap: Accepting her answer tempts because she was asked about other medicines, but many people using complementary approaches do not disclose them unless asked directly.\n\nReference · Hazzard 8e, pp. 331–332, Table 24-1."
       }
     ],
     "content_changed": true
@@ -368520,19 +368520,19 @@
     "id": "mcq-fb2e6ab4bc516c4e52c1001d",
     "sourceIndex": 6860,
     "kind": "practice",
-    "q": "A clinic adopts Patient Priorities Care for older adults with multiple chronic conditions. What are its two parts of 'patient priorities', and what did its trial show against usual care?",
+    "q": "An 82-year-old woman with heart failure, type 2 diabetes, osteoarthritis and chronic kidney disease takes 11 medicines and sees four specialists. She tells her family doctor that what matters most is walking to her granddaughter's flat each afternoon, and that she will not take more tablets or injections. Her glycated haemoglobin is 7.9%, above her diabetes clinic's target. What should her family doctor do?",
     "o": [
-      "Outcome goals and care preferences; lower treatment burden and more deprescribing",
-      "Advance directives and hospice dates; care limited to inpatient palliative consults",
-      "Budgets and caregiver availability; no change in burden or medicines",
-      "Biomarkers and guideline targets; more testing and specialist visits"
+      "Add a specialist visit for each condition to coordinate care",
+      "Intensify treatment to reach each disease's guideline targets",
+      "Refer her to palliative care to limit further treatment",
+      "Plan care around her goal and stop drugs not serving it"
     ],
-    "c": 0,
+    "c": 3,
     "accepted": [
-      0
+      3
     ],
     "t": "Hazzard",
-    "explanation": "**Patient Priorities Care aligns treatment with each person's health outcome goals and health care preferences; against usual care it reduced treatment burden and increased deprescribing, with an odds ratio of 2.05.**\n\n**A. Outcome goals and care preferences; lower treatment burden and more deprescribing.** Patient priorities are outcome goals and care preferences, and in a nonrandomized trial in primary care and cardiology treatment burden fell and deprescribing roughly doubled in odds.\n**B. Advance directives and hospice dates; care limited to inpatient palliative consults.** The approach serves older adults with multiple chronic conditions in primary and specialty care, aligning ongoing treatment rather than limiting care to inpatient palliative consults.\n**C. Budgets and caregiver availability; no change in burden or medicines.** Budgets and caregiver availability are not its two components, and the trial found less treatment burden and more deprescribing rather than an unchanged regimen.\n**D. Biomarkers and guideline targets; more testing and specialist visits.** Clinicians align treatment with the person's priorities rather than disease endpoints, which reduced burdensome care instead of adding tests and visits.\n\nTrap: Biomarkers and guideline targets tempt as structured goals, but the approach replaces disease endpoints with the person's own priorities.\n\nReference · Hazzard 8e, pp. 356, 358–359.",
+    "explanation": "**Patient Priorities Care aligns treatment with a person's health outcome goals and care preferences rather than disease endpoints; against usual care it reduced treatment burden and increased deprescribing (odds ratio 2.05).**\n\n**A. Add a specialist visit for each condition to coordinate care.** Extra visits add to the burden she already carries, whereas aligning care with her priorities reduced treatment burden.\n**B. Intensify treatment to reach each disease's guideline targets.** Chasing each disease's target adds the tablets or injections she will not take; care is aligned with her priorities rather than with disease endpoints.\n**C. Refer her to palliative care to limit further treatment.** She is not asking to limit care; aligning care with her priorities can recommend a wider range of care, including home and community services.\n**D. Plan care around her goal and stop drugs not serving it.** Her outcome goal and her refusal of more tablets set the plan, and aligning care this way reduced treatment burden and roughly doubled the odds of deprescribing against usual care.\n\nTrap: Intensifying treatment to each disease's targets tempts because her glycated haemoglobin is above target, but that adds care she will not accept; her priorities, not disease endpoints, set the plan.\n\nReference · Hazzard 8e, pp. 356, 358–359.",
     "ref": "Hazzard 8e, pp. 356, 358–359",
     "images": [],
     "topic": 2,
@@ -368541,46 +368541,46 @@
     "chapterTitle": "Patient-Centered Management of Chronic Diseases",
     "sourceType": "Hazzard practice",
     "sourceChecked": {
-      "release": "v680",
-      "route": "fix77-book-check",
+      "release": "v733",
+      "route": "fix78-harden",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 25",
-      "locator": "pp. 356, 359",
+      "locator": "pp. 356, 358–359",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-13T00:12:13+00:00"
+      "changedAt": "2026-12-13T22:14:35+00:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Outcome goals and care preferences; lower treatment burden and more deprescribing.** Patient priorities are outcome goals and care preferences, and in a nonrandomized trial in primary care and cardiology treatment burden fell and deprescribing roughly doubled in odds."
+          "body": ". Add a specialist visit for each condition to coordinate care.** Extra visits add to the burden she already carries, whereas aligning care with her priorities reduced treatment burden."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Advance directives and hospice dates; care limited to inpatient palliative consults.** The approach serves older adults with multiple chronic conditions in primary and specialty care, aligning ongoing treatment rather than limiting care to inpatient palliative consults."
+          "body": ". Intensify treatment to reach each disease's guideline targets.** Chasing each disease's target adds the tablets or injections she will not take; care is aligned with her priorities rather than with disease endpoints."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Budgets and caregiver availability; no change in burden or medicines.** Budgets and caregiver availability are not its two components, and the trial found less treatment burden and more deprescribing rather than an unchanged regimen."
+          "body": ". Refer her to palliative care to limit further treatment.** She is not asking to limit care; aligning care with her priorities can recommend a wider range of care, including home and community services."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Biomarkers and guideline targets; more testing and specialist visits.** Clinicians align treatment with the person's priorities rather than disease endpoints, which reduced burdensome care instead of adding tests and visits."
+          "body": ". Plan care around her goal and stop drugs not serving it.** Her outcome goal and her refusal of more tablets set the plan, and aligning care this way reduced treatment burden and roughly doubled the odds of deprescribing against usual care."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Patient Priorities Care aligns treatment with each person's health outcome goals and health care preferences; against usual care it reduced treatment burden and increased deprescribing, with an odds ratio of 2.05.**\n"
+        "text": "**Patient Priorities Care aligns treatment with a person's health outcome goals and care preferences rather than disease endpoints; against usual care it reduced treatment burden and increased deprescribing (odds ratio 2.05).**\n"
       },
       {
         "options": [
@@ -368603,7 +368603,7 @@
         ]
       },
       {
-        "text": "\nTrap: Biomarkers and guideline targets tempt as structured goals, but the approach replaces disease endpoints with the person's own priorities.\n\nReference · Hazzard 8e, pp. 356, 358–359."
+        "text": "\nTrap: Intensifying treatment to each disease's targets tempts because her glycated haemoglobin is above target, but that adds care she will not accept; her priorities, not disease endpoints, set the plan.\n\nReference · Hazzard 8e, pp. 356, 358–359."
       }
     ],
     "content_changed": true
@@ -368612,19 +368612,19 @@
     "id": "mcq-f556595337dab9b80a0af6b5",
     "sourceIndex": 6861,
     "kind": "practice",
-    "q": "In a large national study of common elective operations in adults 65 and older, which geriatric events were commonest, and which hospital factor improved outcomes of high-risk surgery?",
+    "q": "An 81-year-old woman who lives alone and manages independently is admitted for an elective total knee replacement. She takes amlodipine and has no history of confusion. On the morning after surgery the ward nurse asks which geriatric event the team should screen for most closely. What should the team prioritise?",
     "o": [
-      "Pressure ulcers in both age groups; more geriatric experience lengthened stays",
-      "Dehydration at 65+ and delirium at 75+; a higher geriatric share lowered deaths",
-      "Delirium at 65+ (10.3%) and failure to thrive at 75+; procedure type made no difference",
-      "Falls at 65+ and pressure ulcers at 75+; lower surgical volume improved survival"
+      "Postoperative dehydration",
+      "Postoperative delirium",
+      "A new pressure ulcer",
+      "A fall with a fracture"
     ],
     "c": 1,
     "accepted": [
       1
     ],
     "t": "Hazzard",
-    "explanation": "**Among adults 65 and older having common elective operations, 2.4% had a geriatric event; dehydration (1.1%) was the commonest, and at 75 and older delirium (1.7%).** In high-risk surgery, hospitals doing a higher proportion of such operations on older patients had lower mortality and shorter stays.\n\n**A. Pressure ulcers in both age groups; more geriatric experience lengthened stays.** Dehydration and delirium led, and a higher share of older patients in high-risk surgery went with shorter, not longer, stays.\n**B. Dehydration at 65+ and delirium at 75+; a higher geriatric share lowered deaths.** Dehydration (1.1%) led at 65 and older, delirium (1.7%) at 75 and older, and a higher geriatric proportion went with lower mortality.\n**C. Delirium at 65+ (10.3%) and failure to thrive at 75+; procedure type made no difference.** The 10.3% figure was the event rate after aortic valve replacement, and rates varied by procedure from 1.0% to 10.3%.\n**D. Falls at 65+ and pressure ulcers at 75+; lower surgical volume improved survival.** Falls were not the commonest event, and higher volume and proportion of high-risk geriatric surgery went with better outcomes.\n\nTrap: Failure to thrive at 75 and older with no difference by procedure type tempts because failure to thrive is a recognised geriatric event, but delirium led at 75 and older and rates ranged from 1.0% to 10.3% by procedure.\n\nReference · Hazzard 8e, p. 400.",
+    "explanation": "**After common elective operations, geriatric events become more frequent with age; dehydration is the commonest across adults 65 and older, but delirium is the commonest from 75 onwards.** Rates also vary by operation, and hospitals doing a higher proportion of high-risk operations on older patients had lower mortality and shorter stays.\n\n**A. Postoperative dehydration.** Dehydration was the commonest geriatric event across all adults 65 and older, but from 75 onwards delirium led, and she is 81.\n**B. Postoperative delirium.** Geriatric events rose with age, and in patients 75 and older delirium was the commonest, so at 81 she needs delirium screening most.\n**C. A new pressure ulcer.** Pressure ulcers are a recognised geriatric event after surgery but were not the commonest in either age group; delirium led from 75 onwards.\n**D. A fall with a fracture.** Falls or fractures count among geriatric events but were not the commonest in either age group; at 81, delirium was.\n\nTrap: Postoperative dehydration tempts because it was the commonest geriatric event across all adults 65 and older, but in patients 75 and older delirium led.\n\nReference · Hazzard 8e, p. 400.",
     "ref": "Hazzard 8e, p. 400",
     "images": [],
     "topic": 38,
@@ -368633,46 +368633,46 @@
     "chapterTitle": "Surgical Quality and Outcomes",
     "sourceType": "Hazzard practice",
     "sourceChecked": {
-      "release": "v680",
-      "route": "fix77-book-check",
+      "release": "v733",
+      "route": "fix78-harden",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 29",
       "locator": "p. 400",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-13T00:12:13+00:00"
+      "changedAt": "2026-12-13T22:14:35+00:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Pressure ulcers in both age groups; more geriatric experience lengthened stays.** Dehydration and delirium led, and a higher share of older patients in high-risk surgery went with shorter, not longer, stays."
+          "body": ". Postoperative dehydration.** Dehydration was the commonest geriatric event across all adults 65 and older, but from 75 onwards delirium led, and she is 81."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Dehydration at 65+ and delirium at 75+; a higher geriatric share lowered deaths.** Dehydration (1.1%) led at 65 and older, delirium (1.7%) at 75 and older, and a higher geriatric proportion went with lower mortality."
+          "body": ". Postoperative delirium.** Geriatric events rose with age, and in patients 75 and older delirium was the commonest, so at 81 she needs delirium screening most."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Delirium at 65+ (10.3%) and failure to thrive at 75+; procedure type made no difference.** The 10.3% figure was the event rate after aortic valve replacement, and rates varied by procedure from 1.0% to 10.3%."
+          "body": ". A new pressure ulcer.** Pressure ulcers are a recognised geriatric event after surgery but were not the commonest in either age group; delirium led from 75 onwards."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Falls at 65+ and pressure ulcers at 75+; lower surgical volume improved survival.** Falls were not the commonest event, and higher volume and proportion of high-risk geriatric surgery went with better outcomes."
+          "body": ". A fall with a fracture.** Falls or fractures count among geriatric events but were not the commonest in either age group; at 81, delirium was."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Among adults 65 and older having common elective operations, 2.4% had a geriatric event; dehydration (1.1%) was the commonest, and at 75 and older delirium (1.7%).** In high-risk surgery, hospitals doing a higher proportion of such operations on older patients had lower mortality and shorter stays.\n"
+        "text": "**After common elective operations, geriatric events become more frequent with age; dehydration is the commonest across adults 65 and older, but delirium is the commonest from 75 onwards.** Rates also vary by operation, and hospitals doing a higher proportion of high-risk operations on older patients had lower mortality and shorter stays.\n"
       },
       {
         "options": [
@@ -368695,7 +368695,7 @@
         ]
       },
       {
-        "text": "\nTrap: Failure to thrive at 75 and older with no difference by procedure type tempts because failure to thrive is a recognised geriatric event, but delirium led at 75 and older and rates ranged from 1.0% to 10.3% by procedure.\n\nReference · Hazzard 8e, p. 400."
+        "text": "\nTrap: Postoperative dehydration tempts because it was the commonest geriatric event across all adults 65 and older, but in patients 75 and older delirium led.\n\nReference · Hazzard 8e, p. 400."
       }
     ],
     "content_changed": true
@@ -368796,19 +368796,19 @@
     "id": "mcq-bde73315aa0256a83557b4c9",
     "sourceIndex": 6863,
     "kind": "practice",
-    "q": "In a cohort of community-living older adults followed after major surgery, which two factors predicted recovery of function by 6 months, and what most drove decline over the following year?",
+    "q": "A 77-year-old woman who lived independently and was not frail had an elective total hip replacement 6 weeks ago and still needs help with bathing. She has obesity, takes sertraline for depressive symptoms and wears hearing aids. Her daughter asks what would most threaten her recovery of function over the coming year. What should her geriatrician tell her?",
     "o": [
-      "Emergency surgery and younger age; obesity and hearing loss drove decline",
-      "Everyone recovered by 6 months; later readmissions had no effect",
-      "Few comorbidities and male sex; depression outweighed later admissions",
-      "Elective surgery and nonfrailty; intervening illnesses drove decline"
+      "An intervening illness or injury",
+      "Her ongoing depressive symptoms",
+      "Her bilateral hearing impairment",
+      "Her obesity and reduced stamina"
     ],
-    "c": 3,
+    "c": 0,
     "accepted": [
-      3
+      0
     ],
     "t": "Hazzard",
-    "explanation": "**After major surgery in community-living older adults, an elective operation and being nonfrail predicted recovery of function by 6 months; over the next year, intervening illnesses and injuries were more closely tied to decline than chronic conditions.** Of those with initial disability, 65.4% recovered by 6 months, 28.6% had not and 6% had died.\n\n**A. Emergency surgery and younger age; obesity and hearing loss drove decline.** Elective, not emergency, surgery predicted recovery (hazard ratio 1.72), and obesity and hearing loss mattered less than intervening illness.\n**B. Everyone recovered by 6 months; later readmissions had no effect.** 65.4% recovered by 6 months, 28.6% had not and 6% had died, and readmissions were associated with delayed functional recovery.\n**C. Few comorbidities and male sex; depression outweighed later admissions.** The predictors were elective surgery and nonfrailty, and depressive symptoms mattered less than intervening illnesses and injuries.\n**D. Elective surgery and nonfrailty; intervening illnesses drove decline.** Elective surgery (hazard ratio 1.72) and being nonfrail (hazard ratio 1.60) predicted recovery, and intervening illnesses and injuries drove later decline.\n\nTrap: Few comorbidities and male sex tempt as classic predictors, but recovery tracked an elective operation and nonfrailty, and later decline tracked intervening illnesses rather than depression.\n\nReference · Hazzard 8e, p. 401.",
+    "explanation": "**After major surgery in older adults, intervening illnesses and injuries leading to hospital care, emergency visits or restricted activity were more closely tied to functional decline than chronic conditions, obesity, depressive symptoms or hearing impairment.** An elective operation and being nonfrail favoured recovery to the presurgery level, and readmissions delayed it.\n\n**A. An intervening illness or injury.** Illnesses and injuries leading to hospitalization, an emergency visit or restricted activity were common in the year after surgery and most closely tied to decline, and readmissions delayed recovery.\n**B. Her ongoing depressive symptoms.** Depressive symptoms were less closely tied to functional decline than illnesses or injuries leading to hospital care or restricted activity.\n**C. Her bilateral hearing impairment.** Hearing impairment, like other chronic conditions, was less closely tied to decline than an intervening illness or injury.\n**D. Her obesity and reduced stamina.** Obesity is a traditional risk factor that was less closely tied to decline than intervening illness, and her elective operation and nonfrail state favour recovery.\n\nTrap: Her ongoing depressive symptoms tempt because she is on sertraline for them, but in the year after surgery intervening illnesses and injuries were more closely tied to decline than depressive symptoms.\n\nReference · Hazzard 8e, p. 401.",
     "ref": "Hazzard 8e, p. 401",
     "images": [],
     "topic": 38,
@@ -368817,46 +368817,46 @@
     "chapterTitle": "Surgical Quality and Outcomes",
     "sourceType": "Hazzard practice",
     "sourceChecked": {
-      "release": "v680",
-      "route": "fix77-book-check",
+      "release": "v733",
+      "route": "fix78-harden",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 29",
       "locator": "p. 401",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-13T00:12:13+00:00"
+      "changedAt": "2026-12-13T22:14:35+00:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Emergency surgery and younger age; obesity and hearing loss drove decline.** Elective, not emergency, surgery predicted recovery (hazard ratio 1.72), and obesity and hearing loss mattered less than intervening illness."
+          "body": ". An intervening illness or injury.** Illnesses and injuries leading to hospitalization, an emergency visit or restricted activity were common in the year after surgery and most closely tied to decline, and readmissions delayed recovery."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Everyone recovered by 6 months; later readmissions had no effect.** 65.4% recovered by 6 months, 28.6% had not and 6% had died, and readmissions were associated with delayed functional recovery."
+          "body": ". Her ongoing depressive symptoms.** Depressive symptoms were less closely tied to functional decline than illnesses or injuries leading to hospital care or restricted activity."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Few comorbidities and male sex; depression outweighed later admissions.** The predictors were elective surgery and nonfrailty, and depressive symptoms mattered less than intervening illnesses and injuries."
+          "body": ". Her bilateral hearing impairment.** Hearing impairment, like other chronic conditions, was less closely tied to decline than an intervening illness or injury."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Elective surgery and nonfrailty; intervening illnesses drove decline.** Elective surgery (hazard ratio 1.72) and being nonfrail (hazard ratio 1.60) predicted recovery, and intervening illnesses and injuries drove later decline."
+          "body": ". Her obesity and reduced stamina.** Obesity is a traditional risk factor that was less closely tied to decline than intervening illness, and her elective operation and nonfrail state favour recovery."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**After major surgery in community-living older adults, an elective operation and being nonfrail predicted recovery of function by 6 months; over the next year, intervening illnesses and injuries were more closely tied to decline than chronic conditions.** Of those with initial disability, 65.4% recovered by 6 months, 28.6% had not and 6% had died.\n"
+        "text": "**After major surgery in older adults, intervening illnesses and injuries leading to hospital care, emergency visits or restricted activity were more closely tied to functional decline than chronic conditions, obesity, depressive symptoms or hearing impairment.** An elective operation and being nonfrail favoured recovery to the presurgery level, and readmissions delayed it.\n"
       },
       {
         "options": [
@@ -368879,7 +368879,7 @@
         ]
       },
       {
-        "text": "\nTrap: Few comorbidities and male sex tempt as classic predictors, but recovery tracked an elective operation and nonfrailty, and later decline tracked intervening illnesses rather than depression.\n\nReference · Hazzard 8e, p. 401."
+        "text": "\nTrap: Her ongoing depressive symptoms tempt because she is on sertraline for them, but in the year after surgery intervening illnesses and injuries were more closely tied to decline than depressive symptoms.\n\nReference · Hazzard 8e, p. 401."
       }
     ],
     "content_changed": true
@@ -368984,7 +368984,7 @@
     "o": [
       "It lengthens stay but leaves discharge destination unchanged",
       "It affects her course mainly if a major complication follows",
-      "It raises her risk of cognitive dysfunction at 6 months",
+      "It clears within 2 days and leaves her outcomes unchanged",
       "It lengthens stay and raises 30-day readmission on its own"
     ],
     "c": 3,
@@ -368992,7 +368992,7 @@
       3
     ],
     "t": "Hazzard",
-    "explanation": "**Postoperative delirium without a major complication still prolonged length of stay (relative risk 1.9) and raised institutional discharge (1.5) and 30-day readmission (2.3), an impact comparable to a major complication.** It is preventable in up to 40% of patients.\n\n**A. It lengthens stay but leaves discharge destination unchanged.** Delirium alone also raised institutional discharge, with a relative risk of 1.5.\n**B. It affects her course mainly if a major complication follows.** Delirium alone worsened stay, institutional discharge and readmission; with a major complication as well, outcomes were worst.\n**C. It raises her risk of cognitive dysfunction at 6 months.** Delirium raised the risk of postoperative cognitive dysfunction at 1 month but showed no association at 2 or 6 months.\n**D. It lengthens stay and raises 30-day readmission on its own.** Delirium without a major complication prolonged stay (relative risk 1.9) and raised 30-day readmission (relative risk 2.3).\n\nTrap: Mattering mainly if a major complication follows tempts because complications seem the real threat, but delirium alone prolonged stay and raised institutional discharge and readmission.\n\nReference · Hazzard 8e, p. 402.",
+    "explanation": "**Postoperative delirium without a major complication still prolonged length of stay (relative risk 1.9) and raised institutional discharge (1.5) and 30-day readmission (2.3), an impact comparable to a major complication.** It is preventable in up to 40% of patients.\n\n**A. It lengthens stay but leaves discharge destination unchanged.** Delirium alone also raised institutional discharge, with a relative risk of 1.5.\n**B. It affects her course mainly if a major complication follows.** Delirium alone worsened stay, institutional discharge and readmission; with a major complication as well, outcomes were worst.\n**C. It clears within 2 days and leaves her outcomes unchanged.** Even without a major complication, delirium prolonged stay (relative risk 1.9) and raised institutional discharge (1.5), so her outcomes do change.\n**D. It lengthens stay and raises 30-day readmission on its own.** Delirium without a major complication prolonged stay (relative risk 1.9) and raised 30-day readmission (relative risk 2.3).\n\nTrap: Mattering mainly if a major complication follows tempts because complications seem the real threat, but delirium alone prolonged stay and raised institutional discharge and readmission.\n\nReference · Hazzard 8e, p. 402.",
     "ref": "Hazzard 8e, p. 402",
     "images": [],
     "topic": 5,
@@ -369006,7 +369006,7 @@
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 29",
       "locator": "p. 402",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-13T21:43:50+00:00"
+      "changedAt": "2026-12-13T22:14:35+00:00"
     },
     "optionRationales": [
       [
@@ -369027,7 +369027,7 @@
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". It raises her risk of cognitive dysfunction at 6 months.** Delirium raised the risk of postoperative cognitive dysfunction at 1 month but showed no association at 2 or 6 months."
+          "body": ". It clears within 2 days and leaves her outcomes unchanged.** Even without a major complication, delirium prolonged stay (relative risk 1.9) and raised institutional discharge (1.5), so her outcomes do change."
         }
       ],
       [
@@ -369074,17 +369074,17 @@
     "kind": "practice",
     "q": "An 80-year-old man with rectal cancer is scheduled for an abdominoperineal resection expected to need about 5 hours of anesthesia. He lives independently, but his Mini-Mental State Examination result before surgery is 24 of 30, below what is expected for his education. His wife asks about the chance that his thinking will be worse 3 months after surgery. Which estimate best fits?",
     "o": [
-      "About 12%, as for older cancer surgery patients overall",
-      "About 18%, the rate for advanced age or major surgery",
-      "About 37%, given his age, long surgery and lower score",
-      "About 53%, since most patients decline by 3 months"
+      "About 12%",
+      "About 18%",
+      "About 37%",
+      "About 53%"
     ],
     "c": 2,
     "accepted": [
       2
     ],
     "t": "Hazzard",
-    "explanation": "**After cancer surgery in patients 65 or older, 12% had cognitive decline at 3 months; age over 75 or anesthesia over 210 minutes raised it to 18%, and a lower preoperative cognitive score as well raised it to 37%.** 53% improved their scores.\n\n**A. About 12%, as for older cancer surgery patients overall.** 12% is the overall rate; his age, long anesthesia and lower preoperative score place him in the 37% group.\n**B. About 18%, the rate for advanced age or major surgery.** 18% applies to advanced age or major surgery alone; adding a lower preoperative score raised the rate to 37%.\n**C. About 37%, given his age, long surgery and lower score.** He is over 75, his anesthesia will exceed 210 minutes and his preoperative score is low, the combination with a 37% rate of decline.\n**D. About 53%, since most patients decline by 3 months.** 53% is the share whose cognitive scores improved at 3 months, not the share that declined.\n\nTrap: About 53%, since most patients decline, tempts because 53% is a quoted figure, but that is the share whose scores improved; decline in his risk group was 37%.\n\nReference · Hazzard 8e, p. 402.",
+    "explanation": "**After cancer surgery in patients 65 or older, 12% had cognitive decline at 3 months; age over 75 or anesthesia over 210 minutes raised it to 18%, and a lower preoperative cognitive score as well raised it to 37%.** 53% improved their scores.\n\n**A. About 12%.** 12% is the overall rate; his age, long anesthesia and lower preoperative score place him in the 37% group.\n**B. About 18%.** 18% applies to advanced age or major surgery alone; adding a lower preoperative score raised the rate to 37%.\n**C. About 37%.** He is over 75, his anesthesia will exceed 210 minutes and his preoperative score is low, the combination with a 37% rate of decline.\n**D. About 53%.** 53% is the share whose cognitive scores improved at 3 months, not the share that declined.\n\nTrap: About 18% tempts because his age and the long anesthesia each fit that group, but his lower preoperative score raises his risk further, to 37%.\n\nReference · Hazzard 8e, p. 402.",
     "ref": "Hazzard 8e, p. 402",
     "images": [],
     "topic": 38,
@@ -369098,35 +369098,35 @@
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 29",
       "locator": "p. 402",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-13T21:43:50+00:00"
+      "changedAt": "2026-12-13T22:14:35+00:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". About 12%, as for older cancer surgery patients overall.** 12% is the overall rate; his age, long anesthesia and lower preoperative score place him in the 37% group."
+          "body": ". About 12%.** 12% is the overall rate; his age, long anesthesia and lower preoperative score place him in the 37% group."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". About 18%, the rate for advanced age or major surgery.** 18% applies to advanced age or major surgery alone; adding a lower preoperative score raised the rate to 37%."
+          "body": ". About 18%.** 18% applies to advanced age or major surgery alone; adding a lower preoperative score raised the rate to 37%."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". About 37%, given his age, long surgery and lower score.** He is over 75, his anesthesia will exceed 210 minutes and his preoperative score is low, the combination with a 37% rate of decline."
+          "body": ". About 37%.** He is over 75, his anesthesia will exceed 210 minutes and his preoperative score is low, the combination with a 37% rate of decline."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". About 53%, since most patients decline by 3 months.** 53% is the share whose cognitive scores improved at 3 months, not the share that declined."
+          "body": ". About 53%.** 53% is the share whose cognitive scores improved at 3 months, not the share that declined."
         }
       ]
     ],
@@ -369155,7 +369155,7 @@
         ]
       },
       {
-        "text": "\nTrap: About 53%, since most patients decline, tempts because 53% is a quoted figure, but that is the share whose scores improved; decline in his risk group was 37%.\n\nReference · Hazzard 8e, p. 402."
+        "text": "\nTrap: About 18% tempts because his age and the long anesthesia each fit that group, but his lower preoperative score raises his risk further, to 37%.\n\nReference · Hazzard 8e, p. 402."
       }
     ],
     "content_changed": true
