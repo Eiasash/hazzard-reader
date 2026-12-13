@@ -28,8 +28,10 @@ window.HazzardReading = (() => {
   }
   let pastSittings;
   function sittings(){
-    return pastSittings||=(HazzardStudyHome.catalog().then(rows=>new Map(rows.filter(q=>q.kind==='past').map(q=>[q.id,q.t])))
-      .catch(error=>{pastSittings=null;throw error;}));
+    const fromHome=()=>HazzardStudyHome.catalog().then(rows=>new Map(rows.filter(q=>q.kind==='past').map(q=>[q.id,q.t])));
+    return pastSittings||=(window.HazzardEarlyFetch?.has('data/home-question-summary.json')?fromHome():
+      HazzardEvidence.readerIndex().then(data=>new Map(Object.entries(data.years))).catch(fromHome))
+      .catch(error=>{pastSittings=null;throw error;});
   }
   function labelAsked(link,ids,byId){
     const years=[...new Set(ids.map(id=>byId.get(id)?.slice(0,4)).filter(Boolean))].sort().reverse().join(', ');

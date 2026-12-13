@@ -85,9 +85,13 @@ function resumeExamClock(){
 resumeExamClock();
 addEventListener('storage',event=>{if(event.key===HazzardExamAttempts.KEY)resumeExamClock();});
 // One best-effort request per document load; refusal must never block reading.
+// Snapshot completion is frequent while reading. Rewriting even identical hidden
+// labels makes Chrome reconsider the document's :has() rules during a swipe.
+function setStatusText(node,value){if(node.textContent!==value)node.textContent=value;}
+function setStatusHidden(node,value){if(node.hidden!==value)node.hidden=value;}
 async function refreshStorageProtection(){
   const status=HazzardStorage.status;
-  $('#keepOnPhone').hidden=status.persisted===true||typeof navigator.storage?.persist!=='function';
+  setStatusHidden($('#keepOnPhone'),status.persisted===true||typeof navigator.storage?.persist!=='function');
 }
 $('#keepOnPhone').onclick=async()=>{
   const ok=await HazzardStorage.requestPersistence();await refreshStorageProtection();
@@ -100,14 +104,14 @@ let dismissedRecovery='';
 function readerRecovery(){
   const blocked=HazzardStorage.blockedKeys(),keys=blocked.join('|'),html=HazzardStorage.recoveryHTML(true,blocked);
   const host=$('#readerRecovery'),warning=$('#notebookBackupWarning');
-  warning.hidden=!blocked.length;
+  setStatusHidden(warning,!blocked.length);
   const issue=blocked.length?HazzardStorage.storeLabel(blocked[0]):'';
-  warning.querySelector('span').textContent=issue?issue+' needs recovery.':'';
-  warning.querySelector('button').textContent=issue?'Recover '+issue:'Open backup settings';
-  $('#backupOverview').textContent=issue?issue+' needs recovery.':HazzardStorage.status.error?'Check your saved notebook.':'Saved on this phone';
-  $('#backupOverview').hidden=!issue&&!HazzardStorage.status.error;
+  setStatusText(warning.querySelector('span'),issue?issue+' needs recovery.':'');
+  setStatusText(warning.querySelector('button'),issue?'Recover '+issue:'Open backup settings');
+  setStatusText($('#backupOverview'),issue?issue+' needs recovery.':HazzardStorage.status.error?'Check your saved notebook.':'Saved on this phone');
+  setStatusHidden($('#backupOverview'),!issue&&!HazzardStorage.status.error);
   if(!keys)dismissedRecovery='';
-  host.hidden=!html||keys===dismissedRecovery;
+  setStatusHidden(host,!html||keys===dismissedRecovery);
   if(!host.hidden&&host.dataset.content!==html){
     host.dataset.content=html;host.innerHTML='<button type="button" id="dismissRecovery">Dismiss</button>'+html;
     host.querySelector('button').onclick=()=>{dismissedRecovery=keys;host.hidden=true;};
@@ -471,6 +475,12 @@ function openChapter(chapter,opts={}){
 const readerScroll=$('#readerScroll');
 const readerActions=document.createElement('div');
 readerActions.id='readerActions';readerScroll.after(readerActions);
+// Keep the node mounted. Inserting it during a swipe invalidates styles on
+// the whole chapter through document-level :has() rules.
+const readingResume=document.createElement('span');
+readingResume.id='resumeNotice';readingResume.setAttribute('role','status');
+readingResume.textContent='Back where you left off.';readerActions.append(readingResume);
+let clearResumeNotice=()=>{};
 const sizes=['small','medium','large'];
 const markColours=HazzardStorage.colours;
 
@@ -1040,7 +1050,7 @@ let liveNotebookPlace=null;
 function renderScreen(state,snap=null){
   delete document.documentElement.dataset.initialHome;
   if(state?.hazzardPane==='notebook'&&currentView==='reader'&&!$('#reader').hidden&&readingPage&&!copy.dataset.notLoaded&&!mcq?.active)liveNotebookPlace=currentPlace();
-  $('#resumeNotice')?.remove();
+  clearResumeNotice();
   scrollIntentUntil=0;
   if(state?.hazzardStats){hidePanel();return renderStatistics(state.hazzardPane,snap);}
   closeStatistics();
@@ -3992,23 +4002,29 @@ function storedSheetFields(p){
 function showResumeNotice(){
    if(history.state?.readerResumeNotice===cid)return;
   history.replaceState({...history.state,readerResumeNotice:cid},'');
-  const text=document.createElement('span');text.id='resumeNotice';text.setAttribute('role','status');text.textContent='Back where you left off.';
-   document.getElementById('resumeNotice')?.remove();
+  clearResumeNotice();
    if(cid==='drugs'){
+     const text=readingResume.cloneNode(true);text.removeAttribute('id');
+     clearResumeNotice=()=>text.remove();
      text.className='drug-resume-notice';
      copy.querySelector('#drugResults')?.before(text);
      return;
    }
   // Only when the restore moved the page well away from where it opens; it sits in the reading bar, never over text.
-  setTimeout(()=>{
+  let timer=setTimeout(()=>{
     if(history.state?.readerResumeNotice!==cid||currentView!=='reader'||readerScroll.scrollTop<readerScroll.clientHeight)return;
-    const edge=$('#readerActions #edgeSections');
-    if(edge)edge.after(text);else readerActions.append(text);
-    const drop=()=>{text.remove();readerScroll.removeEventListener('scroll',onScroll);};
-    const from=readerScroll.scrollTop,onScroll=()=>{if(Math.abs(readerScroll.scrollTop-from)>readerScroll.clientHeight/2)drop();};
-    text.addEventListener('click',drop);readerScroll.addEventListener('scroll',onScroll,{passive:true});
-    setTimeout(drop,4000);
+    const from=readerScroll.scrollTop;
+    const onScroll=()=>{if(Math.abs(readerScroll.scrollTop-from)>readerScroll.clientHeight/2)drop();};
+    const drop=()=>{
+      clearTimeout(timer);
+      readerActions.classList.remove('show-resume');readingResume.onclick=null;
+      readerScroll.removeEventListener('scroll',onScroll);
+    };
+    readerActions.classList.add('show-resume');readingResume.onclick=clearResumeNotice=drop;
+    readerScroll.addEventListener('scroll',onScroll,{passive:true});
+    timer=setTimeout(drop,4000);
   },160);
+  clearResumeNotice=()=>clearTimeout(timer);
 }
 let notebookArrivalTimer,arrivalParts=[];
 function showNotebookArrival(parts,snippet=''){
@@ -4389,8 +4405,8 @@ document.addEventListener('reader-question-navigation',()=>{syncTrailButtons();i
     const reading=target===readerScroll;
     fastScroll.classList.toggle('reading-scroll-tools',reading);
     fastScroll.classList.toggle('notebook-scroll-tools',target?.dataset.pane==='notebook');
-    if(!m){fastScroll.hidden=true;fastScroll.classList.remove('is-visible');return;}
-    fastScroll.hidden=false;
+    setStatusHidden(fastScroll,!m);
+    if(!m){fastScroll.classList.remove('is-visible');return;}
     const trackH=reading?0:fastScrollTrack.clientHeight;
     if(trackH>0){
       const thumbH=Math.max(44,Math.min(trackH*0.5,Math.round(trackH*(m.viewH/m.scrollH))));

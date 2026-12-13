@@ -90,6 +90,17 @@ window.HazzardLawCards = (() => {
     });
     if(rtl)HazzardChapterContent.formatHebrewReferences(node);
   }
+  const lessons=new Map();
+  function readingCards(chapter){
+    if(promise)return promise;
+    if(!lessons.has(chapter)){
+      const path='data/reader-cards/'+chapter+'.json';
+      const request=window.HazzardEarlyFetch?.get(path)||fetch(path);
+      window.HazzardEarlyFetch?.delete(path);
+      lessons.set(chapter,request.then(r=>r.ok?r.json():read()).catch(()=>{lessons.delete(chapter);return read();}));
+    }
+    return lessons.get(chapter);
+  }
   function read() {
     return promise ||= Promise.all(['data/law-cards.json','data/law-card-layout.json'].map(path=>fetch(path).then(response => {
       if (!response.ok) throw Error('Law cards unavailable. Reconnect and retry.');
@@ -269,7 +280,7 @@ window.HazzardLawCards = (() => {
     const he=primaryDir(card.studyTitle||card.title)==='rtl';
     const isValveGuideline=['valve-esc-eacts-2025','valve-acc-aha-2020'].includes(card.id);
     if(isValveGuideline&&card.id==='valve-acc-aha-2020'){
-      window.HazzardStudyHome?.libraryStats().then(({evidence})=>{
+      window.HazzardEvidence?.forChapter('75').then(evidence=>{
         const valveChapter=new Set(evidence.currentChapters['75']);
         const ids=card.questions.filter(q=>q.sitting!=='Practice'&&valveChapter.has(q.id)).map(q=>q.id);
         if(!ids.length)return;
@@ -328,7 +339,9 @@ window.HazzardLawCards = (() => {
         if(visible&&!link.getAttribute('aria-label').includes(visible))link.setAttribute('aria-label',visible);
       }
     }
-    const data=await read(),articleSet=new Set(data.articles.cards),all=[...data.cards,...data.articles.cards],byId=new Map(all.map(c=>[c.id,c]));
+    const quotes=[...Object.values(saved?.ranges||{}),...Object.values(saved?.marks||{})].map(m=>m.text?.trim()).filter(Boolean);
+    const data=await (cid==='articles'&&(selected||quotes.length)?read():readingCards(cid));
+    const articleSet=new Set(data.articles.cards),all=[...data.cards,...data.articles.cards],byId=new Map(all.map(c=>[c.id,c]));
     let requested=byId.get(selected);if(requested?.companionOf)requested=byId.get(requested.companionOf);
     const clinical=c=>isHarrisonCard(c)||!!c.articleItem||articleSet.has(c);
     const wrap=document.createElement('div');wrap.className='law-lessons';copy.dataset.lawSource=selected;
@@ -343,7 +356,6 @@ window.HazzardLawCards = (() => {
       const orderedArticles=data.articles.cards.filter(c=>!isHarrisonCard(c)).sort((a,b)=>(a.articleItem??999)-(b.articleItem??999));
       const harrison=[...byId.values()].filter(c=>teaches(c)&&isHarrisonCard(c));
       const focus=requested&&teaches(requested)&&isHarrisonCard(requested)?requested:null;
-      const quotes=[...Object.values(saved?.ranges||{}),...Object.values(saved?.marks||{})].map(m=>m.text?.trim()).filter(Boolean);
       for(const card of [...orderedArticles,...harrison]){
         if(!teaches(card))continue;
         const isH=isHarrisonCard(card);
