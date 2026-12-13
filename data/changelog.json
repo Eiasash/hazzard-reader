@@ -2,10 +2,24 @@
   "schema": 1,
   "releases": [
     {
-      "version": "v715",
+      "version": "v716",
       "date": "2026-12-13",
       "changes": [
         "Dementia past-exam explanations: all 42 rewritten so every choice explains why it is right or wrong."
+      ]
+    },
+    {
+      "version": "v715",
+      "date": "2026-12-13",
+      "changes": [
+        "Chapter"
+      ]
+    },
+    {
+      "version": "v714",
+      "date": "2026-12-13",
+      "changes": [
+        "Chapter"
       ]
     },
     {
