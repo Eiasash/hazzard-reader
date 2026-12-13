@@ -154,6 +154,13 @@ paths.update(re.findall(r'<script\b[^>]*\bsrc="(js/[^"?#]+\.js)"', html, re.I))
 paths.add('js/reader-app.js')
 paths.update(re.findall(r'<link\b[^>]*\bhref="(css/[^"?#]+\.css)"', html, re.I))
 paths.update(re.findall(r'(?:src|data-src)="(chapters/[^"?#]+\.(?:png|jpe?g|gif|svg|webp))"', html, re.I))
+# Validate the generated reader before publishing packs. Push and vet also run
+# the browser checks against the exact release commit.
+from site_rules_check import check as check_site
+faults = check_site(ROOT, browser=False)
+if faults:
+    raise ValueError(f'Site rules failed ({len(faults)}):\n' + '\n'.join(faults[:30]))
+print('Site rules (source) PASS')
 from offline_packs import build as build_offline_packs, remove_replaced, replace_generated
 asset_list = ROOT / 'asset-list.json'
 previous_packs = json.loads(asset_list.read_bytes()).get('packs', []) if asset_list.exists() else []

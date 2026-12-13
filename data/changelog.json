@@ -2,6 +2,13 @@
   "schema": 1,
   "releases": [
     {
+      "version": "v705",
+      "date": "2026-12-13",
+      "changes": [
+        "Diagnostics now shows when the offline reader is ready after an update. Release checks cover question quality, progress and layout."
+      ]
+    },
+    {
       "version": "v704",
       "date": "2026-12-13",
       "changes": [
