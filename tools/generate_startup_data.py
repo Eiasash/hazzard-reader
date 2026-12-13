@@ -169,7 +169,6 @@ def generate(out, paths):
     compact = {"questions": [[q["id"], 1 if q["kind"] == "past" else 0, q["accepted"], int(bool(q.get("retired"))) + 2 * int(bool(q.get("content_changed")))] for q in catalog],
                "chapters": chapters, "sittings": {positions[k]: v["sitting"] for k, v in evidence["questions"].items() if k in positions},
                "law": [positions[k] for k in collections["israeliLawEthics"]["ids"] if k in positions]}
-    aliases = json.loads((src / "data/highlight-aliases.json").read_bytes())
     for chapter, membership in evidence["study"].items():
         if not chapter.isdigit():
             continue
@@ -185,7 +184,6 @@ def generate(out, paths):
                   "questions": {qid: record for qid, record in evidence["questions"].items() if qid in ids}}
         # The chapter Questions directory needs the stems already covered by its visible teaching.
         subset["directoryStems"] = {qid: catalog[positions[qid]]["q"] for qid in current if qid in positions}
-        subset["highlightAliases"] = [a for a in aliases if a["chapter"] in (chapter, chapter + "s")]
         path = f"data/reader-references/{chapter}.json"
         (out / path).parent.mkdir(parents=True, exist_ok=True)
         (out / path).write_text(json.dumps(subset, ensure_ascii=False, separators=(",", ":")), encoding="utf-8", newline="\n")

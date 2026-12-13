@@ -2,6 +2,13 @@
   "schema": 1,
   "releases": [
     {
+      "version": "v696",
+      "date": "2026-12-13",
+      "changes": [
+        "Resume and Back keep your place. Today keeps its score after review. Repeat past exams, open Harrison tables and follow corrected source links."
+      ]
+    },
+    {
       "version": "v695",
       "date": "2026-12-13",
       "changes": [
