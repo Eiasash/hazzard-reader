@@ -139,7 +139,7 @@ Antacids and alginic acid relieve mild nonerosive symptoms but do not achieve PP
 
 Prokinetics did not heal esophagitis better than placebo (relative risk 0.71, 95% confidence interval [CI] 0.46–1.10). Treatment therefore relies on acid suppression.
 
-> Current practice (not the book): Metoclopramide risks irreversible tardive dyskinesia with cumulative exposure, a particular danger in older adults. The Israeli Ministry of Health Pramin label and the European Medicines Agency limit it to short-term use of up to 5 days (adults: at most 10 mg three times daily), and not for chronic reflux, dyspepsia, or gastroparesis — EMA, 2013. The US label's 12-week cap for reflux is more permissive.
+> Current practice (not the book): Metoclopramide risks irreversible tardive dyskinesia with cumulative exposure, a particular danger in older adults. The Israeli Ministry of Health Pramin label generally limits adult use to 5 days outside diabetic gastroparesis and diagnostic procedures. The European Medicines Agency (EMA, 2013) also sets a 5-day limit (at most 10 mg three times daily) and no longer licenses it for chronic reflux, dyspepsia, or gastroparesis. The US label's 12-week cap for reflux is more permissive.
 
 **PPIs heal erosive esophagitis more effectively than histamine-2 receptor antagonists (H2RAs).** Across 34 trials (1314 participants), PPIs beat placebo for empiric heartburn relief (relative risk 0.37, 95% CI 0.32–0.44). They also outperformed placebo in endoscopy-negative disease (relative risk 0.71, 95% CI 0.65–0.78).
 
@@ -482,9 +482,9 @@ no: Avoid routine 24-hour second-look endoscopy and plan ulcer prevention (p. 13
 
 For NOAC-related UGIB, the book withholds the anticoagulant and delays endoscopy. In severe bleeding, the book adds urgent endoscopy and targeted reversal. Give **idarucizumab** for dabigatran or andexanet alfa for factor Xa inhibitors (rivaroxaban, apixaban, edoxaban).
 
-> Current practice (not the book): For urgent reversal of a factor Xa inhibitor in life-threatening bleeding, use four-factor prothrombin complex concentrate (25–50 units/kg) — Harrison 22e, p. 954. Andexanet alfa's thromboembolic risks are now judged to outweigh its benefits (2025).
+> Current practice (not the book): For urgent reversal of a factor Xa inhibitor in life-threatening bleeding, use four-factor prothrombin complex concentrate (PCC; 25–50 units/kg) — Harrison 22e, p. 954. Andexanet alfa's thromboembolic risks are now judged to outweigh its benefits (2025).
 
-> Current practice (not the book): Against routine prothrombin complex concentrate (PCC), idarucizumab, or andexanet alfa in GI bleeding on direct oral anticoagulants; reserve selective reversal for life-threatening bleeding within 24 hours of drug intake.
+> Current practice (not the book): Do not routinely give PCC, idarucizumab, or andexanet alfa for GI bleeding on direct oral anticoagulants. Reserve reversal for life-threatening bleeding within 24 hours of the last dose — American College of Gastroenterology–Canadian Association of Gastroenterology guideline, 2022.
 
 <p class="section-sources">Sources: <a href="?chapter=85#p1333">Hazzard p. 1333–1334</a> (Figure 85-20, Table 85-8); Harrison 22e, p. 954; andexanet alfa safety communication, December 2025.</p>
 

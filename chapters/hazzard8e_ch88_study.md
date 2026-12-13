@@ -364,7 +364,7 @@ Treat reversible intake barriers before starting appetite stimulants. Common rev
 - Gastritis and oral candidiasis.
 - Constipation, pain, and nausea.
 
-> Current practice (not the book): For cancer anorexia, clinicians may offer low-dose olanzapine (2.5 mg once nightly in the largest trial) to improve appetite and weight; it is the first-line agent — ASCO cancer cachexia guideline update, 2023; Harrison 22e, p. 509. In patients without depression, mirtazapine 15 mg nightly was no better than placebo for appetite — Hunter et al., J Pain Symptom Manage 2021.
+> Current practice (not the book): For cancer anorexia, clinicians may offer low-dose olanzapine (2.5 mg once nightly in the largest trial) to improve appetite and weight; it is the first-line agent — ASCO cancer cachexia guideline update, 2023 (Harrison 22e, p. 509). In patients without depression, mirtazapine 15 mg nightly was no better than placebo for appetite — Hunter et al., J Pain Symptom Manage 2021.
 
 Near the end of life, educate families early about artificial nutrition. **Intravenous fluids, total parenteral nutrition (TPN), and tube feedings do not prolong life** in dying patients. Adverse effects of artificial hydration and feeding in dying patients can include pulmonary congestion, pneumonia, edema, and inflammatory pain. Natural dehydration and ketosis correlate with analgesia, while xerostomia responds to oral swabs or ice chips.
 

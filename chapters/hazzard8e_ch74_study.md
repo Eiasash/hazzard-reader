@@ -135,7 +135,7 @@ The Prospective Multicenter Imaging Study for Evaluation of Chest Pain (PROMISE)
 
 Avoid routine repeat stress testing without symptom change within **2 years of PCI or 5 years of CABG**. Diagnostic catheterization at age ≥75 carries <0.2% mortality and <0.5% serious adverse events.
 
-> Current practice (not the book): AHA/ACC and ESC guidelines favor CCTA or stress imaging over exercise ECG. Calcification limits CCTA; 10-year PROMISE mortality matched.
+> Current practice (not the book): ESC and AHA/ACC guidelines favor CCTA or stress imaging over exercise ECG. Calcification limits CCTA; 10-year PROMISE mortality matched.
 
 <p class="section-sources">Sources: <a href="?chapter=74#p1137">Hazzard pp. 1137–1139</a></p>
 

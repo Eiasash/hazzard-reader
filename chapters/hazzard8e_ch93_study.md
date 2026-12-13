@@ -207,7 +207,7 @@ Four major melanoma subtypes occur. They differ in sun-damage pattern, growth ph
 
 | Subtype (% of cases) | Typical presentation | Key clinical feature |
 | --- | --- | --- |
-| Superficial spreading (60%–70%) | Irregular pigmented plaque with color/contour variation and possible white/pink regression | Low cumulative sun damage; grows horizontally first, but dermal invasion can occur even at ≤6 mm, so diameter alone is insensitive (p. 1464) |
+| Superficial spreading (60%–70%) | Irregular pigmented plaque with color/contour variation and possible white/pink regression | Low cumulative sun damage; grows horizontally first, but dermal invasion can occur even at ≤6 mm (Abbasi, Arch Dermatol 2008), so diameter alone is insensitive (p. 1464) |
 | Lentigo maligna (10%–15%) | Slowly enlarging brown-black macule on sun-damaged head/neck in older adults | High cumulative sun damage; subclinical spread down hair follicles beyond visible margins |
 | Nodular (15%–30%) | Uniformly colored, regular-bordered raised nodule that may ulcerate rapidly | Minimal radial phase, early vertical growth; lacks classic ABCDE clues; worse prognosis |
 | Acral lentiginous (2%–8% White; 35%–60% skin of color) | Lesions on palms, soles, digits, or nail beds | Subungual melanoma forms an irregular longitudinal nail streak from the proximal fold |
@@ -238,7 +238,7 @@ Noninvasive lentigo maligna has nonsurgical options when surgery is unsuitable. 
 
 Radiolabeled colloid and blue dye locate the **sentinel lymph node (SLN)** during wide excision. Sentinel lymph node biopsy (SLNB) carries 5%–10% complications (infection, seroma, lymphedema) yet remains appropriate in fit adults aged ≥75. Hazzard cites older AJCC 7th-edition criteria (>1 mm, or 0.76–1.0 mm with high-risk features). It also cites routine completion lymph node dissection (CLND).
 
-> Current practice (not the book): AJCC 8th edition drops mitotic rate; T1b is 0.8–1.0 mm or <0.8 mm ulcerated. NCCN recommends SLNB for tumors >1 mm or ulcerated T1 and considers it at 5%–10% nodal risk (such as 0.75–1.0 mm). Nodal ultrasound surveillance replaces routine completion lymphadenectomy — AJCC 8th edition, 2017; MSLT-II trial, 2017; Harrison 22e, p. 603, 2025.
+> Current practice (not the book): AJCC 8th edition drops mitotic rate; T1b is 0.8–1.0 mm or <0.8 mm ulcerated. NCCN recommends SLNB for tumors >1 mm or ulcerated T1 and considers it at 5%–10% nodal risk (such as 0.75–1.0 mm). Nodal ultrasound surveillance replaces routine completion lymphadenectomy — AJCC 8th edition, 2017; MSLT-II trial, 2017 (Harrison 22e, p. 603).
 
 **Algorithm — melanoma biopsy and sentinel lymph node staging (p. 1467)**
 
@@ -264,7 +264,7 @@ Asymptomatic **stage I melanoma** requires no routine lab screening. Also skip r
 
 Imaging in asymptomatic stage III is discretionary. Stage IV requires tissue confirmation when feasible, full staging imaging, and serum lactate dehydrogenase (LDH).
 
-<p class="section-sources">Sources: <a href="?chapter=93#p1463">Hazzard p. 1463–1469</a>; Harrison 22e, pp. 601, 603.</p>
+<p class="section-sources">Sources: <a href="?chapter=93#p1463">Hazzard p. 1463–1469</a>; Harrison 22e, pp. 601, 603; Abbasi et al., <em>Arch Dermatol</em> 2008.</p>
 
 ## Merkel cell carcinoma
 
@@ -276,7 +276,7 @@ Under AJCC 8th edition, **stage I** is local disease with a primary ≤2 cm. Sta
 
 Even small primaries carry ≥15%–20% risk of occult nodal spread. Localized care combines wide excision with RT to the tumor bed and nodes. Nonsurgical patients receive RT alone.
 
-> Current practice (not the book): Checkpoint inhibitors (avelumab, pembrolizumab, retifanlimab) replace chemotherapy first-line in advanced MCC, and sentinel node biopsy is recommended for clinically node-negative patients fit for radical treatment — ESMO-EURACAN MCC guideline, 2024; Harrison 22e, p. 609, 2025.
+> Current practice (not the book): Checkpoint inhibitors (avelumab, pembrolizumab, retifanlimab) replace chemotherapy first-line in advanced MCC, and sentinel node biopsy is recommended for clinically node-negative patients fit for radical treatment — ESMO-EURACAN MCC guideline, 2024 (Harrison 22e, p. 609).
 
 <p class="section-sources">Sources: <a href="?chapter=93#p1469">Hazzard p. 1469–1470</a></p>
 

@@ -261,7 +261,7 @@ Transplant recipients, cancer patients (especially lymphoproliferative), and dis
 
 Infuse **IV acyclovir 10 mg/kg over 1 hour every 8 hours** with adequate hydration, never as a bolus (acyclovir injection label). This equals 700 mg for a 70 kg adult. Dose obese patients on ideal body weight. Adjust the dosing interval by creatinine clearance (CrCl), and involve a specialist for progressive or visceral disease.
 
-> Current practice (not the book): The acyclovir injection label gives 10 mg/kg every 8 hours for 7 days for zoster in immunocompromised patients. Foscarnet causes nephrotoxicity in up to one-third of patients; saline before and after each dose reduces it — acyclovir injection label, 2025; Harrison 22e, p. 1486.
+> Current practice (not the book): The acyclovir injection label gives 10 mg/kg every 8 hours for 7 days for zoster in immunocompromised patients. Foscarnet causes nephrotoxicity in up to one-third of patients; saline before and after each dose reduces it — acyclovir injection label, 2025 (Harrison 22e, p. 1486).
 
 ### Oral dosing and the kidneys
 
