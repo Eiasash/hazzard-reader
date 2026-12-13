@@ -62661,14 +62661,14 @@
       "Omit it: no survival gain and more heart and lung toxicity",
       "Give it: it adds 3-year disease-free survival in N2 disease",
       "Give it: it lowers distant spread enough to omit chemotherapy",
-      "Give it: the survival gain is largest in patients over 70"
+      "Omit it: chest radiotherapy is too risky from age 70 on"
     ],
     "c": 0,
     "accepted": [
       0
     ],
     "t": "Hazzard",
-    "explanation": "**When resection upstages non-small-cell lung cancer to stage IIIA (locally advanced) through mediastinal N2 nodes with clear margins, routine postoperative radiotherapy is not given: it raised cardiopulmonary toxicity without improving 3-year disease-free or overall survival.** It is still considered for a positive surgical margin.\n\n**A. Omit it: no survival gain and more heart and lung toxicity.** Postoperative radiotherapy after N2 upstaging raised cardiopulmonary toxicity without improving 3-year disease-free or overall survival, and her margins are clear.\n**B. Give it: it adds 3-year disease-free survival in N2 disease.** No 3-year disease-free survival advantage was shown after N2 upstaging, while cardiopulmonary toxicity rose.\n**C. Give it: it lowers distant spread enough to omit chemotherapy.** Postoperative radiotherapy gave no disease-free survival gain, so it cannot replace adjuvant chemotherapy for node-positive disease.\n**D. Give it: the survival gain is largest in patients over 70.** No 3-year overall survival advantage was shown after N2 upstaging, so there is no survival gain at any age to set against the added cardiopulmonary toxicity.\n\nTrap: Giving it for 3-year disease-free survival in N2 disease tempts because nodal spread suggests local risk, but postoperative radiotherapy showed no disease-free or overall survival gain and more cardiopulmonary toxicity.\n\nReference · Hazzard 8e, p. 1426; Harrison 22e, p. 626.",
+    "explanation": "**When resection upstages non-small-cell lung cancer to stage IIIA (locally advanced) through mediastinal N2 nodes with clear margins, routine postoperative radiotherapy is not given: it raised cardiopulmonary toxicity without improving 3-year disease-free or overall survival.** It is still considered for a positive surgical margin.\n\n**A. Omit it: no survival gain and more heart and lung toxicity.** Postoperative radiotherapy after N2 upstaging raised cardiopulmonary toxicity without improving 3-year disease-free or overall survival, and her margins are clear.\n**B. Give it: it adds 3-year disease-free survival in N2 disease.** No 3-year disease-free survival advantage was shown after N2 upstaging, while cardiopulmonary toxicity rose.\n**C. Give it: it lowers distant spread enough to omit chemotherapy.** Postoperative radiotherapy gave no disease-free survival gain, so it cannot replace adjuvant chemotherapy for node-positive disease.\n**D. Omit it: chest radiotherapy is too risky from age 70 on.** Age alone does not bar chest radiotherapy, since the benefit of concurrent chemoradiation can still be seen in select older adults; it is omitted here because after N2 upstaging it adds toxicity without survival gain.\n\nTrap: Giving it for 3-year disease-free survival in N2 disease tempts because nodal spread suggests local risk, but postoperative radiotherapy showed no disease-free or overall survival gain and more cardiopulmonary toxicity.\n\nReference · Hazzard 8e, p. 1426; Harrison 22e, p. 626.",
     "ref": "Hazzard 8e, p. 1426; Harrison 22e, p. 626",
     "images": [],
     "topic": 26,
@@ -62682,7 +62682,7 @@
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 91; Harrison's Principles of Internal Medicine, 22nd ed.",
       "locator": "Hazzard p. 1426; Harrison p. 626",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-13T21:46:13+00:00"
+      "changedAt": "2026-12-13T21:53:35+00:00"
     },
     "optionRationales": [
       [
@@ -62710,7 +62710,7 @@
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Give it: the survival gain is largest in patients over 70.** No 3-year overall survival advantage was shown after N2 upstaging, so there is no survival gain at any age to set against the added cardiopulmonary toxicity."
+          "body": ". Omit it: chest radiotherapy is too risky from age 70 on.** Age alone does not bar chest radiotherapy, since the benefit of concurrent chemoradiation can still be seen in select older adults; it is omitted here because after N2 upstaging it adds toxicity without survival gain."
         }
       ]
     ],
@@ -62846,14 +62846,14 @@
       "Not eligible: it requires 30 pack-years within 15 years of quitting",
       "Not eligible: screening stops at age 70, even after 25 pack-years",
       "Eligible: 25 pack-years and quit within the past 15 years",
-      "Not eligible: she quit over 5 years ago, so 25 pack-years no longer count"
+      "Eligible: one scan every 3 years until 15 years after quitting"
     ],
     "c": 2,
     "accepted": [
       2
     ],
     "t": "Hazzard",
-    "explanation": "**Annual low-dose computed tomography (LDCT) screening is advised from age 50 to 80 for people with at least 20 pack-years who still smoke or quit within the past 15 years; her 25 pack-years and 10 years since quitting qualify.** Older adults have more false-positive scans, so the decision is shared and stops when life expectancy or fitness for surgery falls.\n\n**A. Not eligible: it requires 30 pack-years within 15 years of quitting.** The 30-pack-year threshold is the superseded 2013 criterion; the current threshold is 20 pack-years, which she exceeds.\n**B. Not eligible: screening stops at age 70, even after 25 pack-years.** Screening continues to age 80 and stops earlier only once 15 years have passed since quitting or a health problem limits life expectancy or fitness for surgery.\n**C. Eligible: 25 pack-years and quit within the past 15 years.** At 72 with 25 pack-years, 10 years since quitting and fitness for surgery, she meets every current criterion for annual LDCT.\n**D. Not eligible: she quit over 5 years ago, so 25 pack-years no longer count.** Screening stops once a person has not smoked for 15 years, so 10 years since quitting still qualifies.\n\nTrap: Requiring 30 pack-years tempts because it was the long-taught threshold, but the 2021 update lowered it to 20 pack-years and the starting age to 50.\n\nCurrent practice: Annual low-dose computed tomography is now advised from age 50 to 80 with at least 20 pack-years for people who smoke or quit within 15 years, stopping after 15 years without smoking or when health limits life expectancy or curative surgery (US Preventive Services Task Force, 2021); the 2013 criteria taught then required age 55 to 80 and at least 30 pack-years, under which she would not qualify.\n\nReference · US Preventive Services Task Force, Screening for Lung Cancer, JAMA 2021;325(10):962–970; Hazzard 8e, p. 1422; Harrison 22e, p. 618.",
+    "explanation": "**Annual low-dose computed tomography (LDCT) screening is advised from age 50 to 80 for people with at least 20 pack-years who still smoke or quit within the past 15 years; her 25 pack-years and 10 years since quitting qualify.** Older adults have more false-positive scans, so the decision is shared and stops when life expectancy or fitness for surgery falls.\n\n**A. Not eligible: it requires 30 pack-years within 15 years of quitting.** The 30-pack-year threshold is the superseded 2013 criterion; the current threshold is 20 pack-years, which she exceeds.\n**B. Not eligible: screening stops at age 70, even after 25 pack-years.** Screening continues to age 80 and stops earlier only once 15 years have passed since quitting or a health problem limits life expectancy or fitness for surgery.\n**C. Eligible: 25 pack-years and quit within the past 15 years.** At 72 with 25 pack-years, 10 years since quitting and fitness for surgery, she meets every current criterion for annual LDCT.\n**D. Eligible: one scan every 3 years until 15 years after quitting.** Screening of eligible people is annual low-dose computed tomography, not a scan every 3 years, and it continues until 15 years have passed since quitting.\n\nTrap: Requiring 30 pack-years tempts because it was the long-taught threshold, but the 2021 update lowered it to 20 pack-years and the starting age to 50.\n\nCurrent practice: Annual low-dose computed tomography is now advised from age 50 to 80 with at least 20 pack-years for people who smoke or quit within 15 years, stopping after 15 years without smoking or when health limits life expectancy or curative surgery (US Preventive Services Task Force, 2021); the 2013 criteria taught then required age 55 to 80 and at least 30 pack-years, under which she would not qualify.\n\nReference · US Preventive Services Task Force, Screening for Lung Cancer, JAMA 2021;325(10):962–970; Hazzard 8e, p. 1422; Harrison 22e, p. 618.",
     "ref": "US Preventive Services Task Force, Screening for Lung Cancer, JAMA 2021;325(10):962–970; Hazzard 8e, p. 1422; Harrison 22e, p. 618",
     "images": [],
     "topic": 26,
@@ -62867,7 +62867,7 @@
       "source": "US Preventive Services Task Force 2021 lung cancer screening recommendation; Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 91; Harrison's Principles of Internal Medicine, 22nd ed.",
       "locator": "USPSTF 2021 recommendation statement; Hazzard p. 1422; Harrison p. 618",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-13T21:46:13+00:00"
+      "changedAt": "2026-12-13T21:53:35+00:00"
     },
     "optionRationales": [
       [
@@ -62895,7 +62895,7 @@
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Not eligible: she quit over 5 years ago, so 25 pack-years no longer count.** Screening stops once a person has not smoked for 15 years, so 10 years since quitting still qualifies."
+          "body": ". Eligible: one scan every 3 years until 15 years after quitting.** Screening of eligible people is annual low-dose computed tomography, not a scan every 3 years, and it continues until 15 years have passed since quitting."
         }
       ]
     ],
@@ -67007,7 +67007,7 @@
     "q": "A healthy 72-year-old man at a clinic visit shows an advertisement for an over-the-counter supplement sold through a private longevity clinic. It claims to target an aging pathway, and the only evidence cited is longer survival in mice. He asks whether to start it. What should the physician advise?",
     "o": [
       "Start it; mouse survival gains predict benefit in people",
-      "Start it once a laboratory confirms capsule purity and dose",
+      "Wait for a laboratory report confirming capsule purity and dose",
       "Wait for controlled human trials showing benefit and safety",
       "Start it under the clinic's supervision with blood tests"
     ],
@@ -67016,7 +67016,7 @@
       2
     ],
     "t": "Hazzard",
-    "explanation": "**A plausible link to aging mechanisms does not make an intervention effective or risk-free, and an unregulated clinic is not a controlled trial; most investigational drugs fail.** In a mouse testing program, 7 of 26 drugs extended lifespan, and older adults are at greater risk of harm from misused medications.\n\n**A. Start it; mouse survival gains predict benefit in people.** Animal lifespan gains show a plausible mechanism, but most investigational drugs and therapies fail in people.\n**B. Start it once a laboratory confirms capsule purity and dose.** Purity testing shows what the capsule contains, not whether it is effective or safe for an older adult.\n**C. Wait for controlled human trials showing benefit and safety.** Carefully controlled, regulated trials are what establish benefit and safety, and older adults are at greater risk of harm from misused medications.\n**D. Start it under the clinic's supervision with blood tests.** An unregulated clinic is not a controlled trial, so its monitoring cannot show that the supplement works.\n\nTrap: Starting it on mouse survival gains tempts because the pathway is real, but a plausible aging mechanism does not make an intervention effective or risk-free.\n\nReference · Hazzard 8e, pp. 593–594, 598, 602–603.",
+    "explanation": "**A plausible link to aging mechanisms does not make an intervention effective or risk-free, and an unregulated clinic is not a controlled trial; most investigational drugs fail.** In a mouse testing program, 7 of 26 drugs extended lifespan, and older adults are at greater risk of harm from misused medications.\n\n**A. Start it; mouse survival gains predict benefit in people.** Animal lifespan gains show a plausible mechanism, but most investigational drugs and therapies fail in people.\n**B. Wait for a laboratory report confirming capsule purity and dose.** Purity testing shows what the capsule contains, not whether it is effective or safe for an older adult.\n**C. Wait for controlled human trials showing benefit and safety.** Carefully controlled, regulated trials are what establish benefit and safety, and older adults are at greater risk of harm from misused medications.\n**D. Start it under the clinic's supervision with blood tests.** An unregulated clinic is not a controlled trial, so its monitoring cannot show that the supplement works.\n\nTrap: Starting it on mouse survival gains tempts because the pathway is real, but a plausible aging mechanism does not make an intervention effective or risk-free.\n\nReference · Hazzard 8e, pp. 593–594, 598, 602–603.",
     "ref": "Hazzard 8e, pp. 593–594, 598, 602–603",
     "images": [],
     "topic": 0,
@@ -67030,7 +67030,7 @@
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 40",
       "locator": "pp. 593–594, 598, 602–603",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-13T21:46:13+00:00"
+      "changedAt": "2026-12-13T21:53:35+00:00"
     },
     "optionRationales": [
       [
@@ -67044,7 +67044,7 @@
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Start it once a laboratory confirms capsule purity and dose.** Purity testing shows what the capsule contains, not whether it is effective or safe for an older adult."
+          "body": ". Wait for a laboratory report confirming capsule purity and dose.** Purity testing shows what the capsule contains, not whether it is effective or safe for an older adult."
         }
       ],
       [
@@ -67376,7 +67376,7 @@
     "q": "A 77-year-old woman with a body mass index of 18 kg/m2 has lost 4 kg over 6 months and walks more slowly. She read that a 2-year randomized trial of 25% calorie restriction in nonobese adults slowed the advance of a calculated physiologic age, and she asks to start the same diet. What should the physician advise?",
     "o": [
       "Cut her intake by 25% for 2 years, matching the trial",
-      "Cut her intake by 10%, a gentler form of the trial regimen",
+      "Hold off the full 25% and begin with a 10% cut instead",
       "Hold off dieting and assess the cause of her weight loss",
       "Cut her intake by 40%, the cut that extended rodent lifespan"
     ],
@@ -67385,7 +67385,7 @@
       2
     ],
     "t": "Hazzard",
-    "explanation": "**A 2-year trial of 25% calorie restriction in nonobese adults was safe and slowed calculated physiologic age, but restriction benefits were shown without malnutrition, and a marker change is not proven clinical benefit.** In rodents, restriction without malnutrition extended lifespan by up to 40%.\n\n**A. Cut her intake by 25% for 2 years, matching the trial.** That regimen slowed a marker score in nonobese adults rather than proving clinical benefit, and restriction benefits came without malnutrition, which her weight loss already threatens.\n**B. Cut her intake by 10%, a gentler form of the trial regimen.** A smaller cut still restricts intake in someone already losing weight, while animal benefits came from restriction without malnutrition.\n**C. Hold off dieting and assess the cause of her weight loss.** Her low body mass index and unintended weight loss point to undernutrition, the opposite of restriction without malnutrition, and older adults are at greater risk of harm from unproven interventions.\n**D. Cut her intake by 40%, the cut that extended rodent lifespan.** Forty percent was the gain in rodent lifespan, not the size of the cut, and those rodents were restricted without malnutrition.\n\nTrap: Cutting her intake by 25% for 2 years tempts because it copies the trial, but that trial enrolled nonobese adults and showed a marker change, not proven benefit for an underweight woman losing weight.\n\nReference · Hazzard 8e, pp. 593–594, 599, 602–603.",
+    "explanation": "**A 2-year trial of 25% calorie restriction in nonobese adults was safe and slowed calculated physiologic age, but restriction benefits were shown without malnutrition, and a marker change is not proven clinical benefit.** In rodents, restriction without malnutrition extended lifespan by up to 40%.\n\n**A. Cut her intake by 25% for 2 years, matching the trial.** That regimen slowed a marker score in nonobese adults rather than proving clinical benefit, and restriction benefits came without malnutrition, which her weight loss already threatens.\n**B. Hold off the full 25% and begin with a 10% cut instead.** A smaller cut still restricts intake in someone already losing weight, while animal benefits came from restriction without malnutrition.\n**C. Hold off dieting and assess the cause of her weight loss.** Her low body mass index and unintended weight loss point to undernutrition, the opposite of restriction without malnutrition, and older adults are at greater risk of harm from unproven interventions.\n**D. Cut her intake by 40%, the cut that extended rodent lifespan.** Forty percent was the gain in rodent lifespan, not the size of the cut, and those rodents were restricted without malnutrition.\n\nTrap: Cutting her intake by 25% for 2 years tempts because it copies the trial, but that trial enrolled nonobese adults and showed a marker change, not proven benefit for an underweight woman losing weight.\n\nReference · Hazzard 8e, pp. 593–594, 599, 602–603.",
     "ref": "Hazzard 8e, pp. 593–594, 599, 602–603",
     "images": [],
     "topic": 0,
@@ -67399,7 +67399,7 @@
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 40",
       "locator": "pp. 593–594, 599, 602–603",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-13T21:46:13+00:00"
+      "changedAt": "2026-12-13T21:53:35+00:00"
     },
     "optionRationales": [
       [
@@ -67413,7 +67413,7 @@
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Cut her intake by 10%, a gentler form of the trial regimen.** A smaller cut still restricts intake in someone already losing weight, while animal benefits came from restriction without malnutrition."
+          "body": ". Hold off the full 25% and begin with a 10% cut instead.** A smaller cut still restricts intake in someone already losing weight, while animal benefits came from restriction without malnutrition."
         }
       ],
       [
