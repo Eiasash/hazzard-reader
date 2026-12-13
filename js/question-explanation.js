@@ -465,6 +465,10 @@ window.HazzardCreateQuestionExplanation=({isProseRange, proseWalker, questionScr
       box.append(block);
     }
     flush();
+    // The same alphabet that labels the displayed choices also governs each
+    // explanation heading, including the sixth and later options.
+    const choiceLabels=questionScript(q).letters.slice(0,order.length);
+    const choicePrefix=new RegExp('^['+choiceLabels+'][.)](?=\\s|$)','u');
     const finish=()=>{
       if(q.explanation?.includes('^'))superscripts(box);
       HazzardChapterContent.decorateBlocks(box);
@@ -474,7 +478,8 @@ window.HazzardCreateQuestionExplanation=({isProseRange, proseWalker, questionScr
         const content=document.createElement('div');content.className='mcq-option-reason';
         content.append(...block.childNodes);
         const lead=content.querySelector('p:first-child > strong:first-child, :scope > strong:first-child');
-        if(lead&&/^[A-Eא-ה][.)](?:\s|$)/u.test(lead.textContent.trim())){
+        const letter=lead?.textContent.trim().match(choicePrefix)?.[0];
+        if(letter){
           // An LTR run can contain the bold tail of a Hebrew choice AND the start
           // of the English reason. Move only its leading bold fragments into the
           // heading. Leave the normal text and any later emphasis in the reason.
@@ -488,7 +493,6 @@ window.HazzardCreateQuestionExplanation=({isProseRange, proseWalker, questionScr
             part.remove();
           }
           const sourceIndex=Number(block.dataset.optionIndex),original=lead.textContent.trim();
-          const letter=original.match(/^[A-Eא-ה][.)]/u)[0];
           const option=document.createElement('div');option.innerHTML=rich(q.o[sourceIndex]||'');
           const actual=option.textContent.trim().replace(/\s+/g,' ');
           // The old wording is an anchor for previous highlights only. Display
@@ -514,7 +518,7 @@ window.HazzardCreateQuestionExplanation=({isProseRange, proseWalker, questionScr
           lead.prepend(icon);
           block.append(content);
         }else{
-          block.dir=answerDirection(content.textContent.replace(/^\s*[A-Eא-ה][.)]\s*/u,''));
+          block.dir=answerDirection(content.textContent.trimStart().replace(choicePrefix,''));
           block.append(icon,content);
         }
       }
