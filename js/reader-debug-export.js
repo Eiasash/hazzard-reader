@@ -50,33 +50,27 @@
     }
     for(const b of read('hazzard-bookmarks-v1')||[])chapter(b.chapter).bookmarks++;
     const lookup=new Map();
+    const qrows=id=>[...(lookup.get(HazzardMCQ.currentId(id))||['unassigned'])].map(chapter);
     const mapping=await safely(async()=>{
-      const res=await fetch('data/home-question-summary.json');
-      if(!res.ok)throw Error();
-      const {questions,chapters}=await res.json();
-      for(const [id,indices] of Object.entries(chapters)){
-        for(const i of indices){
-          const q=questions[i]?.[0];if(!q)continue;
-          if(!lookup.has(q))lookup.set(q,new Set());lookup.get(q).add(id);
+      const [{catalog,evidence}]=await Promise.all([HazzardStudyHome.reviewContext(),HazzardMCQ.loadAliases()]);
+      for(const [id,questions] of Object.entries(evidence.currentChapters)){
+        for(const question of questions){
+          if(!lookup.has(question))lookup.set(question,new Set());
+          lookup.get(question).add(id);
         }
       }
+      const {answers}=HazzardMCQ.readStore();
+      for(const q of catalog)if(HazzardMCQ.answered(q,answers[q.id]))qrows(q.id).forEach(r=>r.answered++);
       return 'available';
     });
-    const qrows=id=>[...(lookup.get(window.HazzardMCQ?.currentId(id)||id)||['unassigned'])].map(chapter);
-    const answers=read('hazzard-mcq-v1')?.answers||{};
-    const checked=window.HazzardMCQ?.currentAnswers(answers)||answers;
-    for(const [id,a] of Object.entries(checked))if(a.checked)qrows(id).forEach(r=>r.answered++);
     for(const m of values(read('hazzard-answer-highlights-v1')?.items))qrows(m.questionId).forEach(r=>mark(r,m));
     for(const [id,entry] of Object.entries(read('hazzard-study-plan-v1')?.errors||{}))if(entry?.rule?.trim())qrows(id).forEach(r=>r.notes++);
     const flags=new Set();
-    for(const [id,f] of Object.entries(read('hazzard-mcq-bad-v1')?.items||{}))if(f.bad)flags.add(id);
+    for(const [id,f] of Object.entries(read(HazzardMCQ.BAD_KEY)?.items||{}))if(f.bad)flags.add(id);
     for(const f of read('hazzard-generated-flags-v1')||[])flags.add(f.id);
     flags.forEach(id=>qrows(id).forEach(r=>r.flags++));
-    const reviews=read('hazzard-mcq-review-v1');
     const dueState=await safely(()=>{
-      if(!reviews)return 'available';
-      if(!window.HazzardReview)throw Error();
-      for(const id of HazzardReview.due(reviews))qrows(id).forEach(r=>r.due++);
+      for(const id of HazzardReview.due())qrows(id).forEach(r=>r.due++);
       return 'available';
     });
     return {chapters:rows,questionMapping:mapping,dueState,unreadableKeys:invalid};
