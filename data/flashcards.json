@@ -10630,7 +10630,7 @@
     "id": "ch43-study-recall-4",
     "chapter": "43",
     "front": "Which medication patterns carry strong evidence for falls, and how does antihypertensive timing affect fall risk?",
-    "back": "Psychoactives and ≥4 drugs (3 stars): benzodiazepines, antidepressants, antipsychotics (2–3× falls, 2× hip fracture); antihypertensive risk rises ≤24 hours after start/dose change. (p. 634)",
+    "back": "Psychoactives and ≥4 drugs (3 stars): benzodiazepines, antidepressants, antipsychotics (2–3× falls, 2× hip fracture); antihypertensive risk rises ≤24 hours after start/dose change. (pp. 634–636)",
     "questionIds": [],
     "recallKeys": [
       "43s:recall-4"
@@ -10643,14 +10643,14 @@
     "id": "ch43-study-recall-5",
     "chapter": "43",
     "front": "Why is a carotid bruit not a strong-evidence fall risk factor, and which carotid-sinus condition benefits from cardiac pacing?",
-    "back": "Carotid bruit reflects stenosis; pacing treats cardioinhibitory carotid sinus hypersensitivity, cutting drop attacks, syncope, and falls (3 studies) in this reflex disorder. (p. 635)",
+    "back": "Carotid bruit reflects stenosis; pacing treats cardioinhibitory carotid sinus hypersensitivity, cutting drop attacks, syncope, and falls (3 studies) in this reflex disorder. (p. 641)",
     "questionIds": [],
     "recallKeys": [
       "43s:recall-5"
     ],
     "fromRecall": true,
-    "anchor": "p635",
-    "page": 635
+    "anchor": "p641",
+    "page": 641
   },
   {
     "id": "ch43-study-recall-6",
@@ -10721,7 +10721,7 @@
     "id": "ch43-study-recall-11",
     "chapter": "43",
     "front": "What are the protocols and impairment thresholds for the Alternate Step Test, Sit to Stand Test, and Short Physical Performance Battery?",
-    "back": "Alternate Step: 8 steps onto 18cm (≥10s); Sit to Stand: 5 fast chair rises (≥12s); SPPB: balance, rises, gait (0–4 each, max 12). (p. 637)",
+    "back": "Alternate Step: 8 steps onto 18cm (>10s); Sit to Stand: 5 fast chair rises (>12s); SPPB: balance, rises, gait (0–4 each, max 12). (p. 637)",
     "questionIds": [],
     "recallKeys": [
       "43s:recall-11"
@@ -10773,7 +10773,7 @@
     "id": "ch43-study-recall-15",
     "chapter": "43",
     "front": "Compare the fall-prevention evidence for drug withdrawal alone, vitamin D by setting, occupational therapy home safety, podiatry, cognitive-behavioral therapy, and multifactorial delivery.",
-    "back": "OT (-21%; -39% high-risk), podiatry (-23%), and direct multifactorial (-23%) work; drug withdrawal (RR 0.98), CBT, community vitamin D fail (may help deficient RACF). (p. 639)",
+    "back": "OT (-21%; -39% high-risk), podiatry (-23%), and direct multifactorial (-23%) work; drug withdrawal (RR 0.98), CBT, community vitamin D fail (may help deficient RACF). (pp. 639–641)",
     "questionIds": [],
     "recallKeys": [
       "43s:recall-15"
@@ -10864,7 +10864,7 @@
     "id": "ch44-study-recall-7",
     "chapter": "44",
     "front": "What iron threshold guides RLS supplementation, which drug class is now favored first-line, and is magnesium a recommended treatment?",
-    "back": "Ferritin ≤75 µg/L (IV 75–100; TSAT <20%), α2δ ligands, no magnesium; iron corrects brain deficiency while α2δ ligands avoid dopaminergic augmentation. (p. 652)",
+    "back": "Ferritin ≤75 µg/L (IV 75–100; transferrin saturation <20%), α2δ ligands, no magnesium; iron corrects brain deficiency while α2δ ligands avoid dopaminergic augmentation. (p. 652)",
     "questionIds": [],
     "recallKeys": [
       "44s:recall-7"
@@ -12554,7 +12554,7 @@
     "id": "ch87-study-recall-3",
     "chapter": "87",
     "front": "Which age-related colonic structural, neural, and hormonal changes predispose older adults to constipation?",
-    "back": "Left-colonic collagen, reduced inhibitory innervation, and >60 beta-endorphin binding (with earlier female circular-muscle changes and fewer ACh/NO neurons) slow propulsion. (p. 1356)",
+    "back": "Left-colonic collagen, reduced inhibitory innervation, and >60 beta-endorphin binding (with earlier female circular-muscle changes and fewer acetylcholine and nitric oxide neurons) slow propulsion. (p. 1356)",
     "questionIds": [],
     "recallKeys": [
       "87s:recall-3"
@@ -12580,7 +12580,7 @@
     "id": "ch87-study-recall-5",
     "chapter": "87",
     "front": "How prolonged is total gut transit time in bedridden or institutionalized older adults with constipation, versus normal?",
-    "back": "6 to >14 days (bedridden/institutionalized) vs <72 hours normally (4–9 days if ambulatory), because severe immobility slows colonic propulsion. (p. 1356)",
+    "back": "6 to >14 days (bedridden/institutionalized) vs <72 hours normally (4–9 days in constipated older adults), because severe immobility slows colonic propulsion. (p. 1356)",
     "questionIds": [],
     "recallKeys": [
       "87s:recall-5"
@@ -12593,7 +12593,7 @@
     "id": "ch87-study-recall-6",
     "chapter": "87",
     "front": "Which medication class has Level 1 constipation evidence, and how does black coffee compare with constipating drugs?",
-    "back": "Anticholinergics have sole Level 1 evidence; black coffee boosts motility within 4 minutes (decaf too, not hot water); verapamil/nifedipine and iron >325 mg/day constipate. (p. 1358)",
+    "back": "Anticholinergics have sole Level 1 evidence; black coffee boosts motility within 4 minutes (decaf too, not hot water); verapamil/nifedipine and oral iron constipate (no absorption gain above 325 mg/day). (p. 1358)",
     "questionIds": [],
     "recallKeys": [
       "87s:recall-6"
@@ -12710,7 +12710,7 @@
     "id": "ch87-study-recall-15",
     "chapter": "87",
     "front": "Which enemas and suppositories are safest or forbidden in older adults, and how is refractory opioid-induced constipation managed?",
-    "back": "Tap-water enemas and glycerin (then bisacodyl) suppositories are safest; never soapsuds or CKD phosphate enemas; refractory OIC adds PAMORAs (naldemedine/naloxegol/methylnaltrexone; alvimopan postoperative ileus). (p. 1376)",
+    "back": "Tap-water enemas and glycerin (then bisacodyl) suppositories are safest; never soapsuds or CKD phosphate enemas; refractory opioid-induced constipation adds PAMORAs (naldemedine/naloxegol/methylnaltrexone; alvimopan postoperative ileus). (p. 1376)",
     "questionIds": [],
     "recallKeys": [
       "87s:recall-15"
@@ -13517,7 +13517,7 @@
     "id": "ch57-study-recall-2",
     "chapter": "57",
     "front": "Which aspect of attention holds up well with normal aging, and which may decline?",
-    "back": "Sustained and primary attention hold up; divided attention may decline once sensory and speed changes are controlled; marked impairment is abnormal. (p. 854)",
+    "back": "Sustained attention (once speed and sensory changes are controlled) and primary span hold up; divided attention may decline; pronounced impairment is not typical of normal aging. (p. 854)",
     "questionIds": [],
     "recallKeys": [
       "57s:recall-2"
@@ -13530,14 +13530,14 @@
     "id": "ch57-study-recall-3",
     "chapter": "57",
     "front": "Which memory systems remain preserved in normal aging, and how does new learning change?",
-    "back": "Remote, sensory, procedural, and semantic memory hold; new acquisition slows with lower total recall, though 15–30-minute retention stays stable. (p. 854)",
+    "back": "Remote, sensory, procedural, and semantic memory hold; new acquisition slows with lower total recall, though 15–30-minute retention stays stable. (p. 855)",
     "questionIds": [],
     "recallKeys": [
       "57s:recall-3"
     ],
     "fromRecall": true,
-    "anchor": "p854",
-    "page": 854
+    "anchor": "p855",
+    "page": 855
   },
   {
     "id": "ch57-study-recall-4",
@@ -13582,7 +13582,7 @@
     "id": "ch57-study-recall-8",
     "chapter": "57",
     "front": "What fraction of patients diagnosed with MCI progress to Alzheimer disease, over what time frame, and what fraction may revert to normal?",
-    "back": "80% progress in 5–8 years while 15%–40% revert to normal; MCI converts at 10%–15% yearly versus 1%–2% in the general population. (p. 869)",
+    "back": "80% progress in 5–8 years while up to 15%–40% may revert to normal; MCI converts at 10%–15% yearly versus 1%–2% in the general population. (p. 869)",
     "questionIds": [],
     "recallKeys": [
       "57s:recall-8"
@@ -13647,7 +13647,7 @@
     "id": "ch57-study-recall-10",
     "chapter": "57",
     "front": "What distinguishes mixed vascular/Alzheimer dementia, LATE, and syphilitic dementia in prevalence, presentation, and treatment response?",
-    "back": "Mixed (20%–40%) resembles vascular dementia; LATE (>20%–50%, 80+) mimics Alzheimer; syphilitic (5–25 years) causes psychosis, ataxia, strokes with limited IV penicillin response. (p. 872)",
+    "back": "Mixed (20%–40%) resembles vascular dementia; LATE (5%–50% of autopsies, 80+) mimics Alzheimer; syphilitic (5–25 years) causes psychosis, ataxia, strokes with limited IV penicillin response. (p. 872)",
     "questionIds": [],
     "recallKeys": [
       "57s:recall-10"
@@ -13712,7 +13712,7 @@
     "id": "ch68-study-recall-3",
     "chapter": "68",
     "front": "How does normal aging affect pain thresholds and pain tolerance?",
-    "back": "Thresholds rise slightly (especially heat), while tolerance stays unchanged; these subtle shifts matter little clinically compared with sensory or cognitive impairment. (p. 1057)",
+    "back": "Sensitivity to low-intensity pain may fall (especially heat), with no strong effect on tolerance; these subtle shifts matter little clinically compared with sensory or cognitive impairment. (p. 1057)",
     "questionIds": [],
     "recallKeys": [
       "68s:recall-3"
@@ -13738,20 +13738,20 @@
     "id": "ch68-study-recall-5",
     "chapter": "68",
     "front": "Which unidimensional pain scale should be avoided in older adults, and which work in cognitive impairment?",
-    "back": "Avoid Visual Analog Scale; use IPT or CAS (both need vision), or PAINAD in severe dementia, because VAS has high failure rates. (p. 1058)",
+    "back": "Avoid Visual Analog Scale; use IPT or CAS (both need vision), or PAINAD in severe dementia, because VAS has high failure rates. (p. 1059)",
     "questionIds": [],
     "recallKeys": [
       "68s:recall-5"
     ],
     "fromRecall": true,
-    "anchor": "p1058",
-    "page": 1058
+    "anchor": "p1059",
+    "page": 1059
   },
   {
     "id": "ch68-study-recall-6",
     "chapter": "68",
     "front": "How do physical exam findings differentiate periarticular bursitis from intra-articular arthritis?",
-    "back": "Bursitis spares passive motion; arthritis restricts active and passive. Periarticular disease causes focal tenderness, whereas intra-articular disease causes effusion and diffuse pain. (p. 1058)",
+    "back": "Bursitis spares passive motion; arthritis restricts active and passive. Periarticular disease causes focal tenderness, whereas intra-articular disease causes effusion and diffuse pain. (Harrison 22e, p. 2938; Hazzard's examination steps: p. 1058)",
     "questionIds": [],
     "recallKeys": [
       "68s:recall-6"
@@ -13764,7 +13764,7 @@
     "id": "ch68-study-recall-7",
     "chapter": "68",
     "front": "What starting dose, formulation, and follow-up schedule apply when initiating opioids in older adults?",
-    "back": "Start immediate-release at 25%–50% younger dose; avoid extended-release/fentanyl if naive, give laxatives, reassess 1–4 weeks then every 3 months, offering naloxone at ≥50 MME/day. (p. 1060)",
+    "back": "Start immediate-release at 25%–50% younger dose; avoid extended-release/fentanyl if naive, give laxatives, reassess 1–4 weeks then every 3 months, weighing risks above 50 and avoiding above 90 MME/day. (p. 1060)",
     "questionIds": [],
     "recallKeys": [
       "68s:recall-7"
@@ -13842,14 +13842,14 @@
     "id": "ch68-study-recall-13",
     "chapter": "68",
     "front": "What baseline and follow-up laboratory tests are recommended when starting carbamazepine or oxcarbazepine?",
-    "back": "Check sodium, CBC with differential, drug levels, and liver/renal function to detect hyponatremia or marrow suppression; monitor early sedation and warfarin/lithium interactions. (p. 1063)",
+    "back": "Check sodium, CBC with differential, drug levels, and liver/renal function to detect hyponatremia or marrow suppression; monitor early sedation and warfarin/lithium interactions. (p. 1065)",
     "questionIds": [],
     "recallKeys": [
       "68s:recall-13"
     ],
     "fromRecall": true,
-    "anchor": "p1063",
-    "page": 1063
+    "anchor": "p1065",
+    "page": 1065
   },
   {
     "id": "ch68-study-recall-14",
@@ -13933,7 +13933,7 @@
     "id": "ch81-study-recall-5",
     "chapter": "81",
     "front": "What blood eosinophil thresholds guide adding or withdrawing an inhaled corticosteroid, and what level raises pneumonia risk?",
-    "back": "Add ICS at ≥300 cells/µL (frequent exacerbations); withdraw below 300, especially below 100 cells/µL, where pneumonia risk rises with minimal ICS benefit. (p. 1253)",
+    "back": "Add ICS at ≥300 cells/µL (frequent exacerbations); withdraw below 300, especially below 100 cells/µL, where pneumonia risk is greatest. (pp. 1253–1254)",
     "questionIds": [],
     "recallKeys": [
       "81s:recall-5"
@@ -13972,14 +13972,14 @@
     "id": "ch81-study-recall-9",
     "chapter": "81",
     "front": "At what prednisone-equivalent dose does delirium risk rise during a COPD exacerbation, and what shorter course matched a 7–14 day taper?",
-    "back": "Delirium rises above 60 mg/day; 5-day oral prednisone 40 mg/day was noninferior to a 7–14 day taper and shortened hospital stay. (p. 1236)",
+    "back": "Delirium rises above 60 mg/day; 5-day oral prednisone 40 mg/day was noninferior to a 7–14 day taper and shortened hospital stay. (p. 1261)",
     "questionIds": [],
     "recallKeys": [
       "81s:recall-9"
     ],
     "fromRecall": true,
-    "anchor": "p1236",
-    "page": 1236
+    "anchor": "p1261",
+    "page": 1261
   },
   {
     "id": "ch81-study-recall-10",
@@ -13998,7 +13998,7 @@
     "id": "ch81-study-recall-11",
     "chapter": "81",
     "front": "What PaO₂ and SpO₂ thresholds indicate daily long-term oxygen therapy, and how many hours per day are required for survival benefit?",
-    "back": "PaO₂ ≤55 mm Hg (SpO₂ ≤88%), or ≤59 (≤89%) with cor pulmonale, pulmonary hypertension, or hematocrit above 55%; give ≥15–16 hours/day for survival. (p. 1256)",
+    "back": "PaO₂ ≤55 mm Hg (SpO₂ ≤88%), or ≤59 (≤89%) with cor pulmonale, pulmonary hypertension, or hematocrit above 55%; give at least 16 hours/day for survival. (p. 1256)",
     "questionIds": [],
     "recallKeys": [
       "81s:recall-11"
@@ -14011,7 +14011,7 @@
     "id": "ch81-study-recall-12",
     "chapter": "81",
     "front": "Which lung-function and emphysema-distribution findings identify patients at high mortality risk from surgical lung volume reduction?",
-    "back": "FEV₁ ≤20% predicted plus homogeneous emphysema or DLCO ≤20% predicted contraindicates volume-reduction surgery due to high early mortality (16% at 30 days). (p. 1258)",
+    "back": "FEV₁ ≤20% predicted plus homogeneous emphysema or DLCO ≤20% predicted contraindicates volume-reduction surgery due to high early mortality (16% at 30 days in the NETT trial). (p. 1258)",
     "questionIds": [],
     "recallKeys": [
       "81s:recall-12"
@@ -14063,7 +14063,7 @@
     "id": "ch81-study-recall-16",
     "chapter": "81",
     "front": "Which local and systemic adverse effects are linked to long-term inhaled corticosteroids, and how do falls and upper gastrointestinal bleeding fit?",
-    "back": "Local: dysphonia, candidiasis; systemic: pneumonia (1.2–1.6-fold), bruising, cataracts, bone loss (above 1000 µg/day fluticasone-equivalent); falls rise indirectly (bone/vision); upper GI bleeding is unrelated. (p. 1251)",
+    "back": "Local: dysphonia, candidiasis; systemic: pneumonia (1.2–1.6-fold), bruising, cataracts, bone loss (above 1000 µg/day fluticasone-equivalent); falls rise indirectly (bone/vision); upper GI bleeding is unrelated. (pp. 1251, 1253–1254)",
     "questionIds": [],
     "recallKeys": [
       "81s:recall-16"
@@ -14375,7 +14375,7 @@
     "id": "ch98-study-recall-9",
     "chapter": "98",
     "front": "What levothyroxine dosing approach is recommended for a 70-year-old with cardiac disease starting hypothyroidism treatment, when should TSH be rechecked, and what is the target after age 80?",
-    "back": "Start low (25–50 μg, or 12.5–25 μg in CAD); recheck 6–8 weeks; target 4–6 mU/L (>80) to reach steady state safely. (p. 1552)",
+    "back": "Start low (25–50 μg; ATA 2014: 12.5–25 μg in known CAD); recheck 6–8 weeks; target 4–6 mU/L (>80) to reach steady state safely. (p. 1552)",
     "questionIds": [],
     "recallKeys": [
       "98s:recall-9"
@@ -14700,14 +14700,14 @@
     "id": "ch102-study-recall-7",
     "chapter": "102",
     "front": "How do treadmill and stationary bicycle tests—and bedside standing-still relief—separate neurogenic from vascular claudication?",
-    "back": "Neurogenic: worse on treadmill/standing, relieved cycling; vascular: persists on both, easing promptly standing still, as cycling flexion widens the canal. (p. 1632)",
+    "back": "Neurogenic: worse on treadmill/standing, relieved cycling; vascular: persists on both, easing promptly standing still, as cycling flexion widens the canal. (p. 1636)",
     "questionIds": [],
     "recallKeys": [
       "102s:recall-7"
     ],
     "fromRecall": true,
-    "anchor": "p1632",
-    "page": 1632
+    "anchor": "p1636",
+    "page": 1636
   },
   {
     "id": "ch102-study-recall-8",
@@ -14764,7 +14764,7 @@
   {
     "id": "ch102-study-recall-13",
     "chapter": "102",
-    "front": "Why are complete bed rest and long-term bracing avoided in acute osteoporotic VCF, what is calcitonin's duration, and how does ASBMR 2019 view vertebral augmentation?",
+    "front": "Why are complete bed rest and long-term bracing avoided in acute osteoporotic VCF, what is calcitonin's duration, and how does the American Society for Bone and Mineral Research (ASBMR) 2019 view vertebral augmentation?",
     "back": "Avoided for immobility, weakness, disuse osteoporosis; calcitonin 2–4 wk; ASBMR 2019 opposes routine augmentation (no vertebroplasty benefit; insufficient kyphoplasty data). (p. 1638)",
     "questionIds": [],
     "recallKeys": [
@@ -14986,7 +14986,7 @@
     "id": "ch105-study-recall-1",
     "chapter": "105",
     "front": "Which host and medication factors increase microaspiration risk in older adults, and which drug class is protective?",
-    "back": "Male sex, dementia, COPD, antipsychotics, and PPIs increase microaspiration; ACE inhibitors protect by stimulating the cough reflex. (p. 1680)",
+    "back": "Male sex, dementia, COPD, antipsychotics, and PPIs increase microaspiration; ACE inhibitors may protect by stimulating the cough reflex. (p. 1680)",
     "questionIds": [],
     "recallKeys": [
       "105s:recall-1"
@@ -14999,7 +14999,7 @@
     "id": "ch105-study-recall-2",
     "chapter": "105",
     "front": "What four items make up the Shorr multidrug-resistant organism (MDRO) risk score, and what does a score of zero mean?",
-    "back": "Recent hospitalization (4 pts), long-term care (3), hemodialysis (2), critical illness (1); score 0 gives 84% NPV, making MDROs unlikely. (p. 1682)",
+    "back": "Recent hospitalization (4 pts), long-term care (3), hemodialysis (2), critical illness (1); score 0 gives 84% negative predictive value, making MDROs unlikely. (p. 1682)",
     "questionIds": [],
     "recallKeys": [
       "105s:recall-2"
@@ -15012,7 +15012,7 @@
     "id": "ch105-study-recall-3",
     "chapter": "105",
     "front": "Which patient risk factors predict extended-spectrum β-lactamase (ESBL)–producing Enterobacteriaceae in pneumonia, and what ESBL rate was found in European Klebsiella surveillance?",
-    "back": "Prior antibiotics, hemodialysis, long-term indwelling urinary catheter, long-stay residence, recent hospitalization, diabetes, recurrent UTIs; 35% of European Klebsiella isolates produce ESBL. (p. 1682)",
+    "back": "Prior antibiotics, hemodialysis, long-term indwelling urinary catheter, long-stay residence, recent hospitalization, diabetes, recurrent urinary tract infections; 35% of European Klebsiella isolates produce ESBL. (p. 1682)",
     "questionIds": [],
     "recallKeys": [
       "105s:recall-3"
@@ -15064,7 +15064,7 @@
     "id": "ch105-study-recall-8",
     "chapter": "105",
     "front": "What vital-sign and clinical criteria define readiness for hospital discharge, and by what day do most patients stabilize?",
-    "back": "HR <100, RR <24, axillary T <37.2°C, SBP >90, SpO₂ >90%, baseline awareness, oral intake; most stabilize by day 3–4 (7 if frail). (p. 1687)",
+    "back": "Heart rate <100, respiratory rate <24, axillary temperature <37.2 °C, SBP >90, SpO₂ >90%, baseline awareness, oral intake; most stabilize by day 3–4 (7 if frail). (p. 1687)",
     "questionIds": [],
     "recallKeys": [
       "105s:recall-8"
@@ -15090,7 +15090,7 @@
     "id": "ch105-study-recall-10",
     "chapter": "105",
     "front": "What duration of antibiotic therapy is sufficient for most older adults with pneumonia, and when should it be extended?",
-    "back": "5–7 days suffices (<5, min 3 if stable); extend for Legionella, resistant gram-negatives, MRSA, fever >72 h, &gtstability, inadequate coverage, or complications. (p. 1690)",
+    "back": "5–7 days suffices; extend for Legionella, resistant gram-negatives, MRSA, fever >72 h, more than one instability criterion, inadequate coverage, or complications. (p. 1690)",
     "questionIds": [],
     "recallKeys": [
       "105s:recall-10"
@@ -15103,7 +15103,7 @@
     "id": "ch105-study-recall-11",
     "chapter": "105",
     "front": "What pneumococcal vaccine sequence does Hazzard give for adults aged 65 and older, what oral/medication measures reduce aspiration risk, and why are fluoroquinolones avoided if tuberculosis is suspected?",
-    "back": "PCV13 then PPSV23 ≥8 weeks (or PCV20); daily oral care, avoid antipsychotics/sedatives, justify PPIs, consider ACE inhibitors; tuberculostatic fluoroquinolones delay TB diagnosis. (p. 1690)",
+    "back": "PCV13 then PPSV23 ≥8 weeks (Israel now gives a single PCV20 dose); daily oral care, avoid antipsychotics/sedatives, justify PPIs, consider ACE inhibitors; tuberculostatic fluoroquinolones delay TB diagnosis. (p. 1690)",
     "questionIds": [],
     "recallKeys": [
       "105s:recall-11"
@@ -15116,7 +15116,7 @@
     "id": "ch105-study-recall-12",
     "chapter": "105",
     "front": "Roughly what fraction of the world's population is estimated to be infected with Mycobacterium tuberculosis, and what is the bimodal age pattern of tuberculosis incidence?",
-    "back": "About 25% (>1.7 billion); peaks at 15–35 and >65 years, reflecting young-adult transmission and older-adult reactivation from waning immunity. (p. 1691)",
+    "back": "About 25% (>1.7 billion); peaks at 15–35 and >65 years, the later peak reflecting age-related immune decline. (p. 1691)",
     "questionIds": [],
     "recallKeys": [
       "105s:recall-12"
@@ -15767,7 +15767,7 @@
     "id": "ch76-study-recall-17",
     "chapter": "76",
     "front": "Why are heart failure incidence and prevalence rising despite falling coronary and stroke mortality, and what Doppler filling pattern signals advanced disease rather than normal aging?",
-    "back": "Improved survival (60% lower stroke mortality) and aging expand HF; restrictive Doppler (tall narrow E, rapid deceleration, A <50% E) marks high diastolic pressure. (pp. 1165–1166)",
+    "back": "Improved survival (60% lower stroke mortality) and aging expand HF; restrictive Doppler (tall narrow E, rapid deceleration, A <50% E) marks high diastolic pressure. (pp. 1165–1170)",
     "questionIds": [],
     "recallKeys": [
       "76s:recall-17"
@@ -15780,7 +15780,7 @@
     "id": "ch76-study-recall-3",
     "chapter": "76",
     "front": "What are the four principal age-related cardiovascular changes that predispose older adults to heart failure?",
-    "back": "Beta-receptor desensitization, arterial stiffness, impaired relaxation, mitochondrial ATP deficit raise HF risk as afterload rises and atrial contraction supplies 30%–40% of EDV. (pp. 1167–1170)",
+    "back": "Beta-receptor desensitization, arterial stiffness, impaired relaxation, mitochondrial ATP deficit raise HF risk as afterload rises and atrial contraction supplies up to 30%–40% of end-diastolic volume. (pp. 1167–1170)",
     "questionIds": [],
     "recallKeys": [
       "76s:recall-3"
@@ -15806,7 +15806,7 @@
     "id": "ch76-study-recall-5",
     "chapter": "76",
     "front": "How common is wild-type transthyretin cardiac amyloidosis in hospitalized older adults with thickened-wall HFpEF, what classic extracardiac clue points to it, and what did tafamidis achieve in ATTR-ACT?",
-    "back": "13% prevalence (wall >12 mm; bilateral carpal tunnel); tafamidis (80 mg meglumine, 61 mg free acid) cut mortality 29.5% vs 42.9%, CV hospitalizations 32%. (p. 1171)",
+    "back": "13% prevalence (wall >12 mm; bilateral carpal tunnel); tafamidis (80 mg meglumine, 61 mg free acid) cut mortality 29.5% vs 42.9%, CV hospitalizations 32%. (pp. 1171, 1188)",
     "questionIds": [],
     "recallKeys": [
       "76s:recall-5"
@@ -15819,7 +15819,7 @@
     "id": "ch76-study-recall-6",
     "chapter": "76",
     "front": "Which physical examination findings are highly specific for heart failure in older adults, and which bedside findings favor HFpEF over HFrEF?",
-    "back": "Pulsus alternans, S3, and JVD (abdominojugular reflux) are specific; HFpEF favors age >70, female, hypertension, preserved PMI, S4, LVH, absent JVD and edema. (p. 1173)",
+    "back": "Pulsus alternans, S3, and JVD (abdominojugular reflux) are specific; HFpEF favors age >70, female, hypertension, preserved PMI, S4, LVH, absent JVD and edema. (pp. 1173–1175)",
     "questionIds": [],
     "recallKeys": [
       "76s:recall-6"
@@ -15897,7 +15897,7 @@
     "id": "ch76-study-recall-12",
     "chapter": "76",
     "front": "What serum digoxin target range may be associated with better survival in HFrEF, and what did the overall DIG trial show for mortality and hospitalizations?",
-    "back": "0.5–0.9 ng/mL associates with better survival; DIG cut HF hospitalizations 28% with neutral mortality (34.8% vs 35.1%), and toxicity occurs at therapeutic levels. (pp. 1182–1183)",
+    "back": "0.5–0.9 ng/mL may be associated with better survival; DIG cut HF hospitalizations 28% with neutral mortality (34.8% vs 35.1%), and toxicity occurs at therapeutic levels. (pp. 1182–1183)",
     "questionIds": [],
     "recallKeys": [
       "76s:recall-12"
@@ -15923,7 +15923,7 @@
     "id": "ch76-study-recall-14",
     "chapter": "76",
     "front": "What did EMPEROR-Preserved show for empagliflozin in HFpEF, and which two foundational drug classes now carry Class I recommendations across all symptomatic HF in the 2026 ESC guideline?",
-    "back": "Empagliflozin cut CV death/hospitalization (HR 0.79, 0.69–0.90; EF >40%) via fewer HF admissions regardless of diabetes; ESC 2026 gives Class I to SGLT2i, MRA. (p. 1185)",
+    "back": "Empagliflozin cut CV death/hospitalization (HR 0.79, 0.69–0.90; EF >40%) via fewer HF admissions regardless of diabetes; ESC 2026 gives Class I to SGLT2i, MRA. (pp. 1185, 1188)",
     "questionIds": [],
     "recallKeys": [
       "76s:recall-14"
