@@ -9,6 +9,13 @@
       ]
     },
     {
+      "version": "v700",
+      "date": "2026-12-13",
+      "changes": [
+        "39 questions on major depression and frailty are now board-level clinical cases that turn on the book's thresholds and the ICFSR and Clinical Frailty Scale guidance, with choices balanced across A to D."
+      ]
+    },
+    {
       "version": "v699",
       "date": "2026-12-13",
       "changes": [
