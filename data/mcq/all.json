@@ -16801,68 +16801,67 @@
     "id": "mcq-a070b3da0b69e66b2db89e22",
     "sourceIndex": 213,
     "kind": "practice",
-    "q": "A 71-year-old man presents with cognitive decline, visual hallucinations, slow shuffling gait, and frequent falls. He also acts out dreams during REM sleep. Which dementia syndrome is most consistent with this combination?",
+    "q": "A 72-year-old retired architect has 6 months of decline: some days he is muddled and misses appointments, other days he helps in the family business normally. He has fallen four times, feels low since retiring, and since being stopped by police for driving the wrong way he believes he is being followed. His wife says he has shouted and kicked in his sleep for years. MoCA is 19 with poor attention and executive scores. Which finding is a core clinical feature for his likely diagnosis?",
     "o": [
-      "Alzheimer disease",
-      "Multiple system atrophy",
-      "Dementia with Lewy bodies",
-      "Behavioral-variant frontotemporal dementia"
+      "Paranoid delusions about the police",
+      "Four falls in the past six months",
+      "Swings in alertness from day to day",
+      "Low mood since he retired 2 years ago"
     ],
     "c": 2,
     "accepted": [
       2
     ],
     "t": "Hazzard",
-    "explanation": "**Dementia with Lewy bodies combines cognitive decline with core features of fluctuation, recurrent visual hallucinations, spontaneous parkinsonism and REM sleep behavior disorder; falls are a supportive feature.** RBD occurs in 85% of DLB cases.\n\n**A. Alzheimer disease.** It presents with progressive episodic memory loss; early hallucinations and parkinsonism point elsewhere.\n**B. Multiple system atrophy.** MSA brings autonomic and cerebellar features, and significant cognitive impairment is not typical early.\n**C. Dementia with Lewy bodies.** Hallucinations, parkinsonism and dream enactment with cognitive decline fit.\n**D. Behavioral-variant FTD.** It presents with personality change, apathy and hyperorality, not visual hallucinations and RBD.\n\nTrap: Multiple system atrophy tempts because it combines parkinsonism with dream enactment, but significant early dementia with visual hallucinations points to Lewy body dementia.\n\nReference · Hazzard 8e, pp. 983–984, 986, 993, Tables 63-3 and 63-5.",
-    "ref": "Hazzard 8e (marked) · p. 983",
+    "explanation": "**The core clinical features of dementia with Lewy bodies are fluctuating cognition with variations in attention and alertness, recurrent visual hallucinations, REM sleep behavior disorder, and spontaneous parkinsonism; falls, delusions, and depression are supportive features.** REM sleep behavior disorder occurs in 85% of DLB cases.\n\n**A. Paranoid delusions about the police.** Delusions are supportive, not core, features.\n**B. Four falls in the past six months.** Falls and syncope are supportive features.\n**C. Swings in alertness from day to day.** Marked swings in attention and function from day to day are a core feature, alongside his years of dream enactment.\n**D. Low mood since he retired 2 years ago.** Depression is supportive, not core.\n\nTrap: Repeated falls tempt because they dominate his story, but falls are a supportive feature of dementia with Lewy bodies; fluctuation is core.\n\nReference · Hazzard 8e, pp. 983–984, Table 63-3.",
+    "ref": "Hazzard 8e, pp. 983–984, Table 63-3",
     "images": [],
     "topic": 6,
     "law": false,
     "chapter": "63",
     "chapterTitle": "Other Neurodegenerative Disorders",
     "sourceType": "Hazzard practice",
-    "label": "Source: Hazzard 8e (marked) · p. 983",
     "sourceChecked": {
-      "release": "v678",
-      "route": "source-review",
-      "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed.",
-      "locator": "pp. 983–984, 986, Tables 63-3 and 63-5",
+      "release": "v695",
+      "route": "fix78-harden",
+      "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 63; McKeith IG et al., Neurology 2017 (fourth DLB consensus)",
+      "locator": "pp. 983–984, Table 63-3",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-12T22:36:21+02:00"
+      "changedAt": "2026-12-13T12:00:00+02:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Alzheimer disease.** It presents with progressive episodic memory loss; early hallucinations and parkinsonism point elsewhere."
+          "body": ". Paranoid delusions about the police.** Delusions are supportive, not core, features."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Multiple system atrophy.** MSA brings autonomic and cerebellar features, and significant cognitive impairment is not typical early."
+          "body": ". Four falls in the past six months.** Falls and syncope are supportive features."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Dementia with Lewy bodies.** Hallucinations, parkinsonism and dream enactment with cognitive decline fit."
+          "body": ". Swings in alertness from day to day.** Marked swings in attention and function from day to day are a core feature, alongside his years of dream enactment."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Behavioral-variant FTD.** It presents with personality change, apathy and hyperorality, not visual hallucinations and RBD."
+          "body": ". Low mood since he retired 2 years ago.** Depression is supportive, not core."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Dementia with Lewy bodies combines cognitive decline with core features of fluctuation, recurrent visual hallucinations, spontaneous parkinsonism and REM sleep behavior disorder; falls are a supportive feature.** RBD occurs in 85% of DLB cases.\n"
+        "text": "**The core clinical features of dementia with Lewy bodies are fluctuating cognition with variations in attention and alertness, recurrent visual hallucinations, REM sleep behavior disorder, and spontaneous parkinsonism; falls, delusions, and depression are supportive features.** REM sleep behavior disorder occurs in 85% of DLB cases.\n"
       },
       {
         "options": [
@@ -16885,7 +16884,7 @@
         ]
       },
       {
-        "text": "\nTrap: Multiple system atrophy tempts because it combines parkinsonism with dream enactment, but significant early dementia with visual hallucinations points to Lewy body dementia.\n\nReference · Hazzard 8e, pp. 983–984, 986, 993, Tables 63-3 and 63-5."
+        "text": "\nTrap: Repeated falls tempt because they dominate his story, but falls are a supportive feature of dementia with Lewy bodies; fluctuation is core.\n\nReference · Hazzard 8e, pp. 983–984, Table 63-3."
       }
     ],
     "content_changed": true
@@ -46902,20 +46901,20 @@
     "id": "mcq-5b321318cff0af6d45fb810f",
     "sourceIndex": 654,
     "kind": "practice",
-    "q": "Three weeks after a ground-level fall with minimal head impact, an 82-year-old man develops subacute cognitive decline. Which statement about this presentation is correct?",
+    "q": "An 82-year-old man on apixaban for atrial fibrillation slipped in the kitchen 3 weeks ago and bumped his head lightly on a cupboard; he did not lose consciousness. Over the past 10 days he has become slow, forgetful, and less steady, and he has a mild headache. He has no fever, and his blood tests are normal. What is the next step?",
     "o": [
-      "A subdural hematoma is a common fall complication that can follow even a trivial blow.",
-      "Subdural hematoma in older adults usually follows penetrating rather than closed trauma.",
-      "Post-traumatic epilepsy follows more than half of closed head injuries.",
-      "Chronic traumatic encephalopathy explains decline weeks after a single fall."
+      "Start donepezil for a newly evident dementia",
+      "Noncontrast head CT for a subdural hematoma",
+      "An EEG for nonconvulsive seizures after head injury",
+      "Reassure the family, since a light bump rarely causes harm"
     ],
-    "c": 0,
+    "c": 1,
     "accepted": [
-      0
+      1
     ],
     "t": "Hazzard",
-    "explanation": "**Subdural hematoma is a common complication of falls in older adults and can explain subacute cognitive change even after incidents with minimal impact on the head.** Head injury and subdural hematoma are risk factors for further cognitive decline and epilepsy.\n\n**A. Subdural after minimal impact.** This is the explanation to look for.\n**B. Penetrating trauma.** Older people typically have nonpenetrating head injury, most often from falls.\n**C. Epilepsy in more than 50%.** That figure applies to penetrating head injury.\n**D. CTE after one fall.** Chronic traumatic encephalopathy follows repeated head blows, not a single fall weeks earlier.\n\nTrap: Chronic traumatic encephalopathy tempts as the head-injury dementia, but it follows repeated blows; subacute decline after one fall points to a subdural hematoma.\n\nReference · Hazzard 8e, p. 994.",
-    "ref": "Hazzard Ch 63 — OTHER NEURODEGENERATIVE DISORDERS",
+    "explanation": "**Subdural hematoma is a common complication of falls in older adults and can explain subacute cognitive change even after incidents with minimal impact on the head.** Head injury and subdural hematoma are also risk factors for further cognitive decline and epilepsy.\n\n**A. Start donepezil for a newly evident dementia.** A subacute decline weeks after a fall is not new dementia until a subdural hematoma is excluded.\n**B. Noncontrast head CT for a subdural hematoma.** Subacute decline after a minor head bump, on an anticoagulant, needs imaging for subdural hematoma.\n**C. An EEG for nonconvulsive seizures after head injury.** Seizures can follow head injury, but the structural cause is sought first.\n**D. Reassure the family, since a light bump rarely causes harm.** Even minimal impact can cause a subdural hematoma in older adults.\n\nTrap: Reassuring the family that a light bump rarely causes harm tempts because he never lost consciousness, but subdural hematoma follows even minimal-impact falls in older adults.\n\nReference · Hazzard 8e, p. 994.",
+    "ref": "Hazzard 8e, p. 994",
     "images": [],
     "topic": 39,
     "law": false,
@@ -46923,46 +46922,46 @@
     "chapterTitle": "Other Neurodegenerative Disorders",
     "sourceType": "Hazzard practice",
     "sourceChecked": {
-      "release": "v678",
-      "route": "source-review",
-      "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed.",
+      "release": "v695",
+      "route": "fix78-harden",
+      "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 63",
       "locator": "p. 994",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-12T22:36:21+02:00"
+      "changedAt": "2026-12-13T12:00:00+02:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Subdural after minimal impact.** This is the explanation to look for."
+          "body": ". Start donepezil for a newly evident dementia.** A subacute decline weeks after a fall is not new dementia until a subdural hematoma is excluded."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Penetrating trauma.** Older people typically have nonpenetrating head injury, most often from falls."
+          "body": ". Noncontrast head CT for a subdural hematoma.** Subacute decline after a minor head bump, on an anticoagulant, needs imaging for subdural hematoma."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Epilepsy in more than 50%.** That figure applies to penetrating head injury."
+          "body": ". An EEG for nonconvulsive seizures after head injury.** Seizures can follow head injury, but the structural cause is sought first."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". CTE after one fall.** Chronic traumatic encephalopathy follows repeated head blows, not a single fall weeks earlier."
+          "body": ". Reassure the family, since a light bump rarely causes harm.** Even minimal impact can cause a subdural hematoma in older adults."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Subdural hematoma is a common complication of falls in older adults and can explain subacute cognitive change even after incidents with minimal impact on the head.** Head injury and subdural hematoma are risk factors for further cognitive decline and epilepsy.\n"
+        "text": "**Subdural hematoma is a common complication of falls in older adults and can explain subacute cognitive change even after incidents with minimal impact on the head.** Head injury and subdural hematoma are also risk factors for further cognitive decline and epilepsy.\n"
       },
       {
         "options": [
@@ -46985,7 +46984,7 @@
         ]
       },
       {
-        "text": "\nTrap: Chronic traumatic encephalopathy tempts as the head-injury dementia, but it follows repeated blows; subacute decline after one fall points to a subdural hematoma.\n\nReference · Hazzard 8e, p. 994."
+        "text": "\nTrap: Reassuring the family that a light bump rarely causes harm tempts because he never lost consciousness, but subdural hematoma follows even minimal-impact falls in older adults.\n\nReference · Hazzard 8e, p. 994."
       }
     ],
     "content_changed": true
@@ -132226,20 +132225,20 @@
     "id": "mcq-def61e8caade30d13b59cd2e",
     "sourceIndex": 1578,
     "kind": "practice",
-    "q": "A 78-year-old man with behavioral-variant frontotemporal dementia has worsening compulsive sweet-taking and disinhibited behavior at his nursing facility, without delusions or hallucinations. His MMSE score is 22/30. Which pharmacologic approach is appropriate for these behavioral symptoms?",
+    "q": "A 66-year-old man with behavioral-variant frontotemporal dementia in a care home eats sweets compulsively, hoards sugar packets, and makes tactless remarks; he has no delusions or hallucinations and is not aggressive. His MMSE is 22. Staff ask for a drug. Which approach fits?",
     "o": [
-      "An SSRI targeting the cravings and compulsions",
-      "A cholinesterase inhibitor for disinhibition and agitation",
-      "An atypical neuroleptic as primary therapy for sweet cravings",
-      "An anti-tau monoclonal antibody to slow clinical progression"
+      "An SSRI for the carbohydrate craving and compulsions",
+      "Donepezil, to slow his decline and calm the behavior",
+      "Low-dose quetiapine as the main treatment for the cravings",
+      "Memantine at the moderate-dementia dose for the compulsions"
     ],
     "c": 0,
     "accepted": [
       0
     ],
     "t": "Hazzard",
-    "explanation": "**There are no disease-modifying therapies for frontotemporal dementia; SSRIs may help behavioral symptoms such as carbohydrate craving and compulsions.** Atypical neuroleptics are considered only for problematic delusions, and cholinesterase inhibitors can aggravate agitation.\n\n**A. SSRI.** It targets the craving and compulsive behavior.\n**B. Cholinesterase inhibitor.** There is no theoretical basis for it in FTD, and it can aggravate agitation.\n**C. Atypical neuroleptic.** These are kept for problematic delusions, which he does not have.\n**D. Anti-tau antibody.** Anti-tau antibodies have shown efficacy only in animal models.\n\nTrap: A cholinesterase inhibitor tempts as the standard dementia drug, but it has no basis in frontotemporal dementia and can worsen agitation.\n\nReference · Hazzard 8e, p. 991.",
-    "ref": "Hazzard Ch 63 — OTHER NEURODEGENERATIVE DISORDERS",
+    "explanation": "**There are no disease-modifying therapies for frontotemporal dementia; SSRIs may help behavioral symptoms such as carbohydrate craving and compulsions, atypical neuroleptics are considered if delusions are problematic, and cholinesterase inhibitors have no theoretical basis and can aggravate agitation.**\n\n**A. An SSRI for the carbohydrate craving and compulsions.** It targets the craving and compulsions without the risks of other drugs.\n**B. Donepezil, to slow his decline and calm the behavior.** Cholinesterase inhibitors have no basis in FTD and can aggravate agitation.\n**C. Low-dose quetiapine as the main treatment for the cravings.** Atypical neuroleptics are kept for problematic delusions, which he does not have.\n**D. Memantine at the moderate-dementia dose for the compulsions.** Memantine is an Alzheimer drug with no role named for FTD behaviors.\n\nTrap: Donepezil to slow his decline tempts because it is the familiar dementia drug, but in frontotemporal dementia cholinesterase inhibitors have no theoretical basis and can aggravate agitation.\n\nReference · Hazzard 8e, p. 991.",
+    "ref": "Hazzard 8e, p. 991",
     "images": [],
     "topic": 6,
     "law": false,
@@ -132250,46 +132249,46 @@
       49
     ],
     "sourceChecked": {
-      "release": "v678",
-      "route": "source-review",
-      "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed.",
+      "release": "v695",
+      "route": "fix78-harden",
+      "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 63",
       "locator": "p. 991",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-12T22:36:21+02:00"
+      "changedAt": "2026-12-13T12:00:00+02:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". SSRI.** It targets the craving and compulsive behavior."
+          "body": ". An SSRI for the carbohydrate craving and compulsions.** It targets the craving and compulsions without the risks of other drugs."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Cholinesterase inhibitor.** There is no theoretical basis for it in FTD, and it can aggravate agitation."
+          "body": ". Donepezil, to slow his decline and calm the behavior.** Cholinesterase inhibitors have no basis in FTD and can aggravate agitation."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Atypical neuroleptic.** These are kept for problematic delusions, which he does not have."
+          "body": ". Low-dose quetiapine as the main treatment for the cravings.** Atypical neuroleptics are kept for problematic delusions, which he does not have."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Anti-tau antibody.** Anti-tau antibodies have shown efficacy only in animal models."
+          "body": ". Memantine at the moderate-dementia dose for the compulsions.** Memantine is an Alzheimer drug with no role named for FTD behaviors."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**There are no disease-modifying therapies for frontotemporal dementia; SSRIs may help behavioral symptoms such as carbohydrate craving and compulsions.** Atypical neuroleptics are considered only for problematic delusions, and cholinesterase inhibitors can aggravate agitation.\n"
+        "text": "**There are no disease-modifying therapies for frontotemporal dementia; SSRIs may help behavioral symptoms such as carbohydrate craving and compulsions, atypical neuroleptics are considered if delusions are problematic, and cholinesterase inhibitors have no theoretical basis and can aggravate agitation.**\n"
       },
       {
         "options": [
@@ -132312,7 +132311,7 @@
         ]
       },
       {
-        "text": "\nTrap: A cholinesterase inhibitor tempts as the standard dementia drug, but it has no basis in frontotemporal dementia and can worsen agitation.\n\nReference · Hazzard 8e, p. 991."
+        "text": "\nTrap: Donepezil to slow his decline tempts because it is the familiar dementia drug, but in frontotemporal dementia cholinesterase inhibitors have no theoretical basis and can aggravate agitation.\n\nReference · Hazzard 8e, p. 991."
       }
     ],
     "content_changed": true
@@ -132321,68 +132320,67 @@
     "id": "mcq-929be238bcf157c5e795b077",
     "sourceIndex": 1579,
     "kind": "practice",
-    "q": "An 81-year-old woman has progressive word-finding difficulty and trouble naming familiar objects. Her speech is fluent and grammatically intact with preserved repetition, but she substitutes nonspecific words such as \"stuff\" and \"things\" and fails to recognize familiar objects even when told their names. MRI shows asymmetric left anterior temporal atrophy. Which syndrome best fits this presentation?",
+    "q": "An 81-year-old woman has progressive word-finding difficulty. Her speech is fluent and grammatical, she repeats long sentences accurately, but she calls a comb 'that thing for the hair' and, shown a corkscrew, cannot say what it is for even when told its name. Which syndrome fits, and what separates it from the logopenic variant?",
     "o": [
-      "Logopenic variant primary progressive aphasia",
-      "Semantic variant primary progressive aphasia",
-      "Nonfluent variant primary progressive aphasia",
-      "Behavioral variant frontotemporal dementia"
+      "Logopenic variant, as word-finding pauses dominate her speech",
+      "Semantic variant, as word meaning is lost while repetition is spared",
+      "Nonfluent variant, as naming is impaired with effortful speech",
+      "Semantic variant, as repetition is lost while meaning is spared"
     ],
     "c": 1,
     "accepted": [
       1
     ],
     "t": "Hazzard",
-    "explanation": "**Semantic variant primary progressive aphasia has fluent, grammatical speech with loss of word and object meaning: patients use nonspecific words such as 'stuff' and 'things' and fail to recognize objects even when given the name.** Repetition is preserved, and the left anterior temporal lobe is atrophic.\n\n**A. Logopenic variant.** It has slow speech with impaired repetition and phonologic errors, usually from Alzheimer pathology.\n**B. Semantic variant.** Fluent speech with lost word and object meaning and anterior temporal atrophy fits.\n**C. Nonfluent variant.** It has effortful, agrammatic speech with preserved word meaning.\n**D. Behavioral-variant FTD.** It presents with personality and behavior change, not a primary loss of meaning.\n\nTrap: Logopenic variant tempts as another fluent-ish aphasia, but it has slow speech with poor repetition; loss of word and object meaning with anterior temporal atrophy is the semantic variant.\n\nReference · Hazzard 8e, pp. 987–988, 993, Table 63-5.",
-    "ref": "Hazzard 8e (marked) · p. 988",
+    "explanation": "**Semantic variant primary progressive aphasia has fluent, grammatical speech with loss of word and object meaning and preserved repetition; the logopenic variant impairs word retrieval and repetition with phonologic errors and is usually Alzheimer pathology.** The nonfluent variant brings apraxic, agrammatic speech.\n\n**A. Logopenic variant, as word-finding pauses dominate her speech.** Logopenic aphasia impairs repetition; she repeats long sentences accurately.\n**B. Semantic variant, as word meaning is lost while repetition is spared.** Loss of object meaning even when told the name, with spared repetition, is semantic variant.\n**C. Nonfluent variant, as naming is impaired with effortful speech.** Her speech is fluent and grammatical, not effortful or agrammatic.\n**D. Semantic variant, as repetition is lost while meaning is spared.** The variant is right but the reason is reversed: repetition is spared and meaning lost.\n\nTrap: The logopenic variant tempts because word-finding pauses are its hallmark, but it impairs repetition; her spared repetition with lost object meaning is semantic variant.\n\nReference · Hazzard 8e, pp. 987–988, 993, Table 63-5.",
+    "ref": "Hazzard 8e, pp. 987–988, 993, Table 63-5",
     "images": [],
     "topic": 6,
     "law": false,
     "chapter": "63",
     "chapterTitle": "Other Neurodegenerative Disorders",
     "sourceType": "Hazzard practice",
-    "label": "Source: Hazzard 8e (marked) · p. 988",
     "sourceChecked": {
-      "release": "v678",
-      "route": "source-review",
-      "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed.",
-      "locator": "pp. 987–988, Table 63-5",
+      "release": "v695",
+      "route": "fix78-harden",
+      "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 63",
+      "locator": "pp. 987–988, 993, Table 63-5",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-12T22:36:21+02:00"
+      "changedAt": "2026-12-13T12:00:00+02:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Logopenic variant.** It has slow speech with impaired repetition and phonologic errors, usually from Alzheimer pathology."
+          "body": ". Logopenic variant, as word-finding pauses dominate her speech.** Logopenic aphasia impairs repetition; she repeats long sentences accurately."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Semantic variant.** Fluent speech with lost word and object meaning and anterior temporal atrophy fits."
+          "body": ". Semantic variant, as word meaning is lost while repetition is spared.** Loss of object meaning even when told the name, with spared repetition, is semantic variant."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Nonfluent variant.** It has effortful, agrammatic speech with preserved word meaning."
+          "body": ". Nonfluent variant, as naming is impaired with effortful speech.** Her speech is fluent and grammatical, not effortful or agrammatic."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Behavioral-variant FTD.** It presents with personality and behavior change, not a primary loss of meaning."
+          "body": ". Semantic variant, as repetition is lost while meaning is spared.** The variant is right but the reason is reversed: repetition is spared and meaning lost."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Semantic variant primary progressive aphasia has fluent, grammatical speech with loss of word and object meaning: patients use nonspecific words such as 'stuff' and 'things' and fail to recognize objects even when given the name.** Repetition is preserved, and the left anterior temporal lobe is atrophic.\n"
+        "text": "**Semantic variant primary progressive aphasia has fluent, grammatical speech with loss of word and object meaning and preserved repetition; the logopenic variant impairs word retrieval and repetition with phonologic errors and is usually Alzheimer pathology.** The nonfluent variant brings apraxic, agrammatic speech.\n"
       },
       {
         "options": [
@@ -132405,7 +132403,7 @@
         ]
       },
       {
-        "text": "\nTrap: Logopenic variant tempts as another fluent-ish aphasia, but it has slow speech with poor repetition; loss of word and object meaning with anterior temporal atrophy is the semantic variant.\n\nReference · Hazzard 8e, pp. 987–988, 993, Table 63-5."
+        "text": "\nTrap: The logopenic variant tempts because word-finding pauses are its hallmark, but it impairs repetition; her spared repetition with lost object meaning is semantic variant.\n\nReference · Hazzard 8e, pp. 987–988, 993, Table 63-5."
       }
     ],
     "content_changed": true
@@ -132784,20 +132782,20 @@
     "id": "mcq-d231028640e60e85e399886e",
     "sourceIndex": 1584,
     "kind": "practice",
-    "q": "A 79-year-old woman has progressive aphasia with fluent speech, loss of word meaning, and surface dyslexia. Sentence repetition is relatively preserved. Which imaging pattern supports semantic variant primary progressive aphasia?",
+    "q": "A 74-year-old woman has 2 years of slow speech with long word-finding pauses and phonologic errors; she cannot repeat sentences longer than a few words, though she understands single words well. Her grammar is intact. Which imaging pattern and underlying pathology are expected?",
     "o": [
-      "Predominant atrophy of the left inferior frontal gyrus",
-      "Perirolandic atrophy involving the adjacent cerebral cortex",
-      "Dorsal midbrain atrophy with enlargement of the third ventricle",
-      "Predominant atrophy of the left anterior temporal lobe"
+      "Left anterior temporal atrophy; TDP-43 type C",
+      "Left inferior frontal gyrus atrophy; tau",
+      "Left temporoparietal atrophy; amyloid and tau",
+      "Dorsal midbrain atrophy, dilated third ventricle; tau"
     ],
-    "c": 3,
+    "c": 2,
     "accepted": [
-      3
+      2
     ],
     "t": "Hazzard",
-    "explanation": "**Each progressive aphasia has a typical atrophy pattern: semantic variant the left anterior temporal lobe, nonfluent variant the left inferior frontal gyrus, and logopenic variant the left posterior temporal and inferior parietal regions.**\n\n**A. Left inferior frontal gyrus.** Left inferior frontal atrophy goes with nonfluent variant PPA: effortful, agrammatic speech, not the fluent loss of word meaning described here.\n**B. Perirolandic atrophy.** Perirolandic atrophy is the imaging pattern of corticobasal syndrome (asymmetric parkinsonism, dystonia, alien limb), a motor syndrome rather than a fluent aphasia.\n**C. Dorsal midbrain atrophy.** Dorsal midbrain atrophy with a dilated third ventricle, the hummingbird sign, belongs to progressive supranuclear palsy with early falls and impaired vertical gaze.\n**D. Left anterior temporal lobe.** Loss of word and object meaning with surface dyslexia and preserved repetition is semantic variant PPA, whose atrophy is predominantly in the left anterior temporal lobe.\n\nTrap: Left inferior frontal atrophy is the PPA pattern most people remember, but it belongs to the nonfluent variant; semantic loss with surface dyslexia is anterior temporal.\n\nReference · Hazzard 8e, p. 993, Table 63-5.",
-    "ref": "Hazzard Ch 63 — OTHER NEURODEGENERATIVE DISORDERS",
+    "explanation": "**The logopenic variant of primary progressive aphasia impairs word retrieval and repetition with phonologic errors and short-term phonologic memory deficits; it shows left posterior superior and middle temporal and inferior parietal atrophy and is usually a language presentation of Alzheimer disease.**\n\n**A. Left anterior temporal atrophy; TDP-43 type C.** That pattern is the semantic variant, with lost word meaning and spared repetition.\n**B. Left inferior frontal gyrus atrophy; tau.** That is the nonfluent variant, with apraxic, agrammatic speech.\n**C. Left temporoparietal atrophy; amyloid and tau.** Impaired repetition with phonologic errors is the logopenic variant, usually Alzheimer pathology.\n**D. Dorsal midbrain atrophy, dilated third ventricle; tau.** The hummingbird pattern belongs to progressive supranuclear palsy.\n\nTrap: Left anterior temporal atrophy with TDP-43 tempts because the semantic variant is the best-known aphasia, but her impaired repetition with spared word meaning is the logopenic variant.\n\nReference · Hazzard 8e, pp. 987–988, 993, Table 63-5.",
+    "ref": "Hazzard 8e, pp. 987–988, 993, Table 63-5",
     "images": [],
     "topic": 6,
     "law": false,
@@ -132805,46 +132803,46 @@
     "chapterTitle": "Other Neurodegenerative Disorders",
     "sourceType": "Hazzard practice",
     "sourceChecked": {
-      "release": "v675",
-      "route": "source-review",
-      "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed.",
-      "locator": "p. 993, Table 63-5",
+      "release": "v695",
+      "route": "fix78-harden",
+      "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 63",
+      "locator": "pp. 987–988, 993, Table 63-5",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-12T22:36:21+02:00"
+      "changedAt": "2026-12-13T12:00:00+02:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Left inferior frontal gyrus.** Left inferior frontal atrophy goes with nonfluent variant PPA: effortful, agrammatic speech, not the fluent loss of word meaning described here."
+          "body": ". Left anterior temporal atrophy; TDP-43 type C.** That pattern is the semantic variant, with lost word meaning and spared repetition."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Perirolandic atrophy.** Perirolandic atrophy is the imaging pattern of corticobasal syndrome (asymmetric parkinsonism, dystonia, alien limb), a motor syndrome rather than a fluent aphasia."
+          "body": ". Left inferior frontal gyrus atrophy; tau.** That is the nonfluent variant, with apraxic, agrammatic speech."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Dorsal midbrain atrophy.** Dorsal midbrain atrophy with a dilated third ventricle, the hummingbird sign, belongs to progressive supranuclear palsy with early falls and impaired vertical gaze."
+          "body": ". Left temporoparietal atrophy; amyloid and tau.** Impaired repetition with phonologic errors is the logopenic variant, usually Alzheimer pathology."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Left anterior temporal lobe.** Loss of word and object meaning with surface dyslexia and preserved repetition is semantic variant PPA, whose atrophy is predominantly in the left anterior temporal lobe."
+          "body": ". Dorsal midbrain atrophy, dilated third ventricle; tau.** The hummingbird pattern belongs to progressive supranuclear palsy."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Each progressive aphasia has a typical atrophy pattern: semantic variant the left anterior temporal lobe, nonfluent variant the left inferior frontal gyrus, and logopenic variant the left posterior temporal and inferior parietal regions.**\n"
+        "text": "**The logopenic variant of primary progressive aphasia impairs word retrieval and repetition with phonologic errors and short-term phonologic memory deficits; it shows left posterior superior and middle temporal and inferior parietal atrophy and is usually a language presentation of Alzheimer disease.**\n"
       },
       {
         "options": [
@@ -132867,28 +132865,29 @@
         ]
       },
       {
-        "text": "\nTrap: Left inferior frontal atrophy is the PPA pattern most people remember, but it belongs to the nonfluent variant; semantic loss with surface dyslexia is anterior temporal.\n\nReference · Hazzard 8e, p. 993, Table 63-5."
+        "text": "\nTrap: Left anterior temporal atrophy with TDP-43 tempts because the semantic variant is the best-known aphasia, but her impaired repetition with spared word meaning is the logopenic variant.\n\nReference · Hazzard 8e, pp. 987–988, 993, Table 63-5."
       }
-    ]
+    ],
+    "content_changed": true
   },
   {
     "id": "mcq-cd96f9e234e81cf6b90a0ca6",
     "sourceIndex": 1585,
     "kind": "practice",
-    "q": "An older man with progressive limb weakness, bulbar dysarthria, and mixed upper and lower motor neuron signs is diagnosed with amyotrophic lateral sclerosis by EMG. Which effect does riluzole have in this disease?",
+    "q": "A 74-year-old man is diagnosed with amyotrophic lateral sclerosis after EMG; he has arm weakness and early bulbar slurring but walks independently. His daughter asks how the disease usually runs and what the specific drug offers. Which statement is accurate?",
     "o": [
-      "Extends survival and delays the need for ventilation support",
-      "Reverses lower motor neuron atrophy and fasciculations",
-      "Prevents progression of comorbid frontotemporal dementia",
-      "Eliminates pseudobulbar crying and laughing episodes"
+      "About half survive 10 years; riluzole halts progression in most",
+      "About half survive 3 years; riluzole extends survival and delays ventilation",
+      "Most stabilize after 2 years; riluzole reverses muscle wasting",
+      "About half survive 3 years; riluzole treats the frontotemporal dementia"
     ],
-    "c": 0,
+    "c": 1,
     "accepted": [
-      0
+      1
     ],
     "t": "Hazzard",
-    "explanation": "**ALS is relentlessly progressive, with only 50% survival at 3 years; riluzole, FDA approved for ALS, extends survival and delays the need for ventilation support.** Otherwise treatment targets symptoms and quality of life.\n\n**A. Longer survival, later ventilation.** Riluzole is the approved drug for ALS because it extends survival and delays ventilation support, in a disease with only 50% survival at 3 years and death mostly from aspiration or respiratory failure.\n**B. Reverses atrophy.** Riluzole does not reverse lower motor neuron loss.\n**C. Prevents FTD progression.** It is not a treatment for the associated frontotemporal dementia.\n**D. Eliminates pseudobulbar affect.** Riluzole does not treat pseudobulbar crying and laughing.\n\nTrap: Reversing atrophy and fasciculations is what a disease drug would ideally do, but riluzole only extends survival and delays ventilation.\n\nReference · Hazzard 8e, p. 991.",
-    "ref": "Hazzard Ch 63 — OTHER NEURODEGENERATIVE DISORDERS",
+    "explanation": "**ALS is relentlessly progressive, with only 50% survival at 3 years, and aspiration or respiratory failure is the commonest cause of death; riluzole extends survival and delays the need for ventilation support.** Care is otherwise multidisciplinary and symptomatic.\n\n**A. About half survive 10 years; riluzole halts progression in most.** Survival is about 50% at 3 years, and riluzole slows rather than halts the disease.\n**B. About half survive 3 years; riluzole extends survival and delays ventilation.** Both the prognosis and the drug's effect are correct.\n**C. Most stabilize after 2 years; riluzole reverses muscle wasting.** The course is relentlessly progressive, and riluzole does not reverse atrophy.\n**D. About half survive 3 years; riluzole treats the frontotemporal dementia.** Riluzole's benefit is survival and delayed ventilation, not the dementia.\n\nTrap: Riluzole halting progression tempts as the hope of a specific drug, but it extends survival and delays ventilation in a disease with about 50% survival at 3 years.\n\nReference · Hazzard 8e, p. 991.",
+    "ref": "Hazzard 8e, p. 991",
     "images": [],
     "topic": 42,
     "topics": [
@@ -132899,46 +132898,46 @@
     "chapterTitle": "Other Neurodegenerative Disorders",
     "sourceType": "Hazzard practice",
     "sourceChecked": {
-      "release": "v675",
-      "route": "source-review",
-      "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed.",
+      "release": "v695",
+      "route": "fix78-harden",
+      "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 63",
       "locator": "p. 991",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-12T22:36:21+02:00"
+      "changedAt": "2026-12-13T12:00:00+02:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Longer survival, later ventilation.** Riluzole is the approved drug for ALS because it extends survival and delays ventilation support, in a disease with only 50% survival at 3 years and death mostly from aspiration or respiratory failure."
+          "body": ". About half survive 10 years; riluzole halts progression in most.** Survival is about 50% at 3 years, and riluzole slows rather than halts the disease."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Reverses atrophy.** Riluzole does not reverse lower motor neuron loss."
+          "body": ". About half survive 3 years; riluzole extends survival and delays ventilation.** Both the prognosis and the drug's effect are correct."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Prevents FTD progression.** It is not a treatment for the associated frontotemporal dementia."
+          "body": ". Most stabilize after 2 years; riluzole reverses muscle wasting.** The course is relentlessly progressive, and riluzole does not reverse atrophy."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Eliminates pseudobulbar affect.** Riluzole does not treat pseudobulbar crying and laughing."
+          "body": ". About half survive 3 years; riluzole treats the frontotemporal dementia.** Riluzole's benefit is survival and delayed ventilation, not the dementia."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**ALS is relentlessly progressive, with only 50% survival at 3 years; riluzole, FDA approved for ALS, extends survival and delays the need for ventilation support.** Otherwise treatment targets symptoms and quality of life.\n"
+        "text": "**ALS is relentlessly progressive, with only 50% survival at 3 years, and aspiration or respiratory failure is the commonest cause of death; riluzole extends survival and delays the need for ventilation support.** Care is otherwise multidisciplinary and symptomatic.\n"
       },
       {
         "options": [
@@ -132961,7 +132960,7 @@
         ]
       },
       {
-        "text": "\nTrap: Reversing atrophy and fasciculations is what a disease drug would ideally do, but riluzole only extends survival and delays ventilation.\n\nReference · Hazzard 8e, p. 991."
+        "text": "\nTrap: Riluzole halting progression tempts as the hope of a specific drug, but it extends survival and delays ventilation in a disease with about 50% survival at 3 years.\n\nReference · Hazzard 8e, p. 991."
       }
     ],
     "content_changed": true
@@ -133155,20 +133154,20 @@
     "id": "mcq-c1177cc032062edbcaba35ad",
     "sourceIndex": 1588,
     "kind": "practice",
-    "q": "A 75-year-old woman with behavioral-variant frontotemporal dementia is referred for genetic counseling. Several relatives have FTD, ALS, or both. Which gene is the major cause of familial FTD, ALS, and FTD-ALS?",
+    "q": "A 62-year-old woman with behavioral-variant frontotemporal dementia is referred for genetic counseling. Her father died of ALS at 64 and her aunt had both personality change and limb weakness. Which gene is the major cause of this family pattern?",
     "o": [
-      "A variant of the C9orf72 gene",
-      "A variant of the MAPT gene",
-      "A variant of the GRN gene",
-      "A variant of the VCP gene"
+      "A repeat expansion in C9orf72",
+      "A mutation in MAPT, the tau gene",
+      "A mutation in the progranulin gene",
+      "A mutation in the valosin (VCP) gene"
     ],
     "c": 0,
     "accepted": [
       0
     ],
     "t": "Hazzard",
-    "explanation": "**A hexanucleotide repeat expansion in C9orf72, discovered in 2011, is the major cause of familial FTD, ALS and FTD-ALS.** Both syndromes can emerge in the same patient.\n\n**A. C9orf72.** It is the major cause of familial FTD, ALS and FTD-ALS.\n**B. MAPT.** Tau mutations cause familial FTD with parkinsonism (FTDP-17).\n**C. GRN.** Progranulin mutations cause up to 25% of familial FTD; the gene tied to ALS as well is C9orf72.\n**D. VCP.** It causes a rare syndrome of inclusion body myopathy, Paget disease of bone and FTD.\n\nTrap: GRN tempts because progranulin is a common cause of familial FTD, but the gene that links FTD with ALS is C9orf72.\n\nReference · Hazzard 8e, pp. 990–991.",
-    "ref": "Hazzard 8e (marked) · p.990",
+    "explanation": "**A large hexanucleotide repeat expansion in C9orf72, discovered in 2011, is the major cause of familial FTD, ALS, and FTD-ALS; onset is typically in the sixth decade.** MAPT mutations, found in 1998, cause familial FTD with tau pathology.\n\n**A. A repeat expansion in C9orf72.** FTD and ALS in one family, even in one person, is its pattern.\n**B. A mutation in MAPT, the tau gene.** MAPT mutations cause familial FTD with tau pathology, not the FTD-ALS pattern.\n**C. A mutation in the progranulin gene.** Progranulin mutations go with TDP-43 type A FTD and autoimmunity, not ALS.\n**D. A mutation in the valosin (VCP) gene.** Valosin mutations are rare and associated with TDP type D.\n\nTrap: A mutation in MAPT, the tau gene, tempts because it was the first familial FTD gene, but FTD and ALS together in a family point to C9orf72.\n\nReference · Hazzard 8e, p. 990.",
+    "ref": "Hazzard 8e, p. 990",
     "images": [],
     "topic": 6,
     "law": false,
@@ -133178,48 +133177,47 @@
     "topics": [
       56
     ],
-    "label": "Source: Hazzard 8e (marked) · p.990",
     "sourceChecked": {
-      "release": "v678",
-      "route": "source-review",
-      "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed.",
+      "release": "v695",
+      "route": "fix78-harden",
+      "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 63",
       "locator": "p. 990",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-12T22:36:21+02:00"
+      "changedAt": "2026-12-13T12:00:00+02:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". C9orf72.** It is the major cause of familial FTD, ALS and FTD-ALS."
+          "body": ". A repeat expansion in C9orf72.** FTD and ALS in one family, even in one person, is its pattern."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". MAPT.** Tau mutations cause familial FTD with parkinsonism (FTDP-17)."
+          "body": ". A mutation in MAPT, the tau gene.** MAPT mutations cause familial FTD with tau pathology, not the FTD-ALS pattern."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". GRN.** Progranulin mutations cause up to 25% of familial FTD; the gene tied to ALS as well is C9orf72."
+          "body": ". A mutation in the progranulin gene.** Progranulin mutations go with TDP-43 type A FTD and autoimmunity, not ALS."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". VCP.** It causes a rare syndrome of inclusion body myopathy, Paget disease of bone and FTD."
+          "body": ". A mutation in the valosin (VCP) gene.** Valosin mutations are rare and associated with TDP type D."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**A hexanucleotide repeat expansion in C9orf72, discovered in 2011, is the major cause of familial FTD, ALS and FTD-ALS.** Both syndromes can emerge in the same patient.\n"
+        "text": "**A large hexanucleotide repeat expansion in C9orf72, discovered in 2011, is the major cause of familial FTD, ALS, and FTD-ALS; onset is typically in the sixth decade.** MAPT mutations, found in 1998, cause familial FTD with tau pathology.\n"
       },
       {
         "options": [
@@ -133242,7 +133240,7 @@
         ]
       },
       {
-        "text": "\nTrap: GRN tempts because progranulin is a common cause of familial FTD, but the gene that links FTD with ALS is C9orf72.\n\nReference · Hazzard 8e, pp. 990–991."
+        "text": "\nTrap: A mutation in MAPT, the tau gene, tempts because it was the first familial FTD gene, but FTD and ALS together in a family point to C9orf72.\n\nReference · Hazzard 8e, p. 990."
       }
     ],
     "content_changed": true
@@ -133438,20 +133436,20 @@
     "id": "mcq-19cb2ed05f8aa844824c810d",
     "sourceIndex": 1591,
     "kind": "practice",
-    "q": "An 81-year-old man has a year of progressive, effortful, telegraphic speech with grammatical errors. Single-word comprehension is preserved. He has mild right-arm weakness, and MRI shows left frontal atrophy involving the inferior frontal region. His wife reports a diagnosis of depression two years ago after social withdrawal and loss of interest in golf. The language syndrome suggests nonfluent variant primary progressive aphasia. Which additional finding would specifically suggest an associated corticobasal syndrome?",
+    "q": "An 81-year-old man has a year of effortful, halting speech with grammatical errors and distorted sounds; single-word comprehension is preserved. MRI shows left inferior frontal atrophy. Over the next year, which new finding would point specifically to corticobasal syndrome as his underlying disorder?",
     "o": [
-      "Vertical gaze palsy with early backward falls",
-      "Asymmetric parkinsonism with upper-limb dystonia",
-      "Fasciculations with spasticity and hyperreflexia",
-      "Cerebellar ataxia with orthostatic hypotension"
+      "Downward gaze palsy with backward falls in the first year",
+      "An asymmetric rigid arm with dystonia and an alien-limb phenomenon",
+      "Fasciculations with spasticity and hyperreflexia in the legs",
+      "Cerebellar ataxia with orthostatic hypotension and stridor"
     ],
     "c": 1,
     "accepted": [
       1
     ],
     "t": "Hazzard",
-    "explanation": "**Patients presenting with nonfluent variant PPA may go on to develop features of PSP, corticobasal syndrome or even ALS.** Corticobasal syndrome brings asymmetric parkinsonism, rigidity and limb dystonia and an alien limb.\n\n**A. Vertical gaze palsy and backward falls.** Impaired vertical gaze with early falls and axial rigidity is progressive supranuclear palsy, the other tauopathy that can follow nonfluent PPA, not corticobasal syndrome.\n**B. Asymmetric parkinsonism with arm dystonia.** This suggests corticobasal syndrome.\n**C. Fasciculations with spasticity.** Mixed upper and lower motor neuron signs suggest ALS.\n**D. Ataxia with orthostatic hypotension.** These suggest multiple system atrophy.\n\nTrap: Vertical gaze palsy with backward falls is also a tauopathy that follows nonfluent PPA, but it signals PSP; asymmetric parkinsonism with dystonia signals CBS.\n\nReference · Hazzard 8e, pp. 987, 991, 993, Table 63-5.",
-    "ref": "Hazzard Ch 63 — OTHER NEURODEGENERATIVE DISORDERS",
+    "explanation": "**Patients presenting with nonfluent variant primary progressive aphasia may go on to develop features of progressive supranuclear palsy, corticobasal degeneration, or amyotrophic lateral sclerosis; corticobasal syndrome brings asymmetric parkinsonism, rigidity, dystonia, and an alien limb.** Motor signs help predict the pathology.\n\n**A. Downward gaze palsy with backward falls in the first year.** These would point to progressive supranuclear palsy.\n**B. An asymmetric rigid arm with dystonia and an alien-limb phenomenon.** These are the features of corticobasal syndrome.\n**C. Fasciculations with spasticity and hyperreflexia in the legs.** Mixed upper and lower motor neuron signs point to ALS.\n**D. Cerebellar ataxia with orthostatic hypotension and stridor.** These point to multiple system atrophy, which is not a nonfluent-aphasia outcome.\n\nTrap: Downgaze palsy with early falls tempts because PSP also follows nonfluent aphasia, but it points to PSP; the alien limb with asymmetric dystonia points to corticobasal syndrome.\n\nReference · Hazzard 8e, pp. 987, 991, 993, Table 63-5.",
+    "ref": "Hazzard 8e, pp. 987, 991, 993, Table 63-5",
     "images": [],
     "topic": 6,
     "law": false,
@@ -133459,46 +133457,46 @@
     "chapterTitle": "Other Neurodegenerative Disorders",
     "sourceType": "Hazzard practice",
     "sourceChecked": {
-      "release": "v675",
-      "route": "source-review",
-      "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed.",
-      "locator": "pp. 987–988, 991, Table 63-5",
+      "release": "v695",
+      "route": "fix78-harden",
+      "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 63",
+      "locator": "pp. 987, 991, 993, Table 63-5",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-12T22:36:21+02:00"
+      "changedAt": "2026-12-13T12:00:00+02:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Vertical gaze palsy and backward falls.** Impaired vertical gaze with early falls and axial rigidity is progressive supranuclear palsy, the other tauopathy that can follow nonfluent PPA, not corticobasal syndrome."
+          "body": ". Downward gaze palsy with backward falls in the first year.** These would point to progressive supranuclear palsy."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Asymmetric parkinsonism with arm dystonia.** This suggests corticobasal syndrome."
+          "body": ". An asymmetric rigid arm with dystonia and an alien-limb phenomenon.** These are the features of corticobasal syndrome."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Fasciculations with spasticity.** Mixed upper and lower motor neuron signs suggest ALS."
+          "body": ". Fasciculations with spasticity and hyperreflexia in the legs.** Mixed upper and lower motor neuron signs point to ALS."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Ataxia with orthostatic hypotension.** These suggest multiple system atrophy."
+          "body": ". Cerebellar ataxia with orthostatic hypotension and stridor.** These point to multiple system atrophy, which is not a nonfluent-aphasia outcome."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Patients presenting with nonfluent variant PPA may go on to develop features of PSP, corticobasal syndrome or even ALS.** Corticobasal syndrome brings asymmetric parkinsonism, rigidity and limb dystonia and an alien limb.\n"
+        "text": "**Patients presenting with nonfluent variant primary progressive aphasia may go on to develop features of progressive supranuclear palsy, corticobasal degeneration, or amyotrophic lateral sclerosis; corticobasal syndrome brings asymmetric parkinsonism, rigidity, dystonia, and an alien limb.** Motor signs help predict the pathology.\n"
       },
       {
         "options": [
@@ -133521,7 +133519,7 @@
         ]
       },
       {
-        "text": "\nTrap: Vertical gaze palsy with backward falls is also a tauopathy that follows nonfluent PPA, but it signals PSP; asymmetric parkinsonism with dystonia signals CBS.\n\nReference · Hazzard 8e, pp. 987, 991, 993, Table 63-5."
+        "text": "\nTrap: Downgaze palsy with early falls tempts because PSP also follows nonfluent aphasia, but it points to PSP; the alien limb with asymmetric dystonia points to corticobasal syndrome.\n\nReference · Hazzard 8e, pp. 987, 991, 993, Table 63-5."
       }
     ],
     "content_changed": true
@@ -133714,20 +133712,20 @@
     "id": "mcq-e342561cb1cc43ebb250c076",
     "sourceIndex": 1594,
     "kind": "practice",
-    "q": "An 84-year-old woman with mild Alzheimer disease, reduced bone mineral density, and multiple daily medications develops new complex partial seizures. Which statement regarding antiseizure therapy is correct?",
+    "q": "An 84-year-old woman with mild Alzheimer disease, osteoporosis, and atrial fibrillation on warfarin develops complex partial seizures. She takes eight medicines. Which antiseizure drug suits her best?",
     "o": [
-      "Lamotrigine, levetiracetam, lacosamide and oxcarbazepine suit older adults, with few interactions.",
-      "Antiseizure treatment in Alzheimer disease reliably slows the rate of underlying dementia progression.",
-      "Hepatic and renal function determine drug selection, whereas cardiac conduction status is not a factor.",
-      "Antiseizure therapy is withheld in mild Alzheimer disease, since AD-related seizures arise in late stages."
+      "Phenytoin, a long-established, inexpensive first choice",
+      "Carbamazepine, the classic drug for focal seizures",
+      "Levetiracetam, with few drug interactions",
+      "Valproate, which needs no blood monitoring"
     ],
-    "c": 0,
+    "c": 2,
     "accepted": [
-      0
+      2
     ],
     "t": "Hazzard",
-    "explanation": "**Epilepsy treatment in older adults is chosen for few side effects (cognitive dysfunction, lower bone density, dizziness) and few drug interactions, in light of hepatic, renal and cardiac conduction disease.** Suitable agents include lamotrigine, levetiracetam, lacosamide and oxcarbazepine.\n\n**A. Lamotrigine, levetiracetam, lacosamide, oxcarbazepine.** These suit older adults.\n**B. Slows dementia.** It is unclear whether treating seizures alters Alzheimer progression.\n**C. Cardiac conduction irrelevant.** Conduction abnormalities are part of the choice.\n**D. Seizures only in late AD.** Seizures can appear when cognitive symptoms are mild or even absent.\n\nTrap: That seizures arise only in late Alzheimer disease tempts as common teaching, but they can appear when cognitive symptoms are mild or even absent, and are treated.\n\nReference · Hazzard 8e, p. 994.",
-    "ref": "Hazzard Ch 63 — OTHER NEURODEGENERATIVE DISORDERS",
+    "explanation": "**Antiseizure drugs for older adults should have minimal side effects (cognitive dysfunction, lower bone density, dizziness) and few drug interactions, with attention to hepatic, renal, and cardiac conduction disease; suitable agents include lamotrigine, levetiracetam, lacosamide, and oxcarbazepine.**\n\n**A. Phenytoin, a long-established, inexpensive first choice.** It interacts with many drugs, warfarin included, and lowers bone density.\n**B. Carbamazepine, the classic drug for focal seizures.** It is an enzyme inducer with many interactions and causes hyponatremia.\n**C. Levetiracetam, with few drug interactions.** It is among the suitable agents, with few interactions in a woman on warfarin and eight drugs.\n**D. Valproate, which needs no blood monitoring.** It is not among the suitable agents named, and it interacts and needs monitoring.\n\nTrap: Carbamazepine, the classic drug for focal seizures, tempts, but its enzyme induction and interactions with warfarin make a listed agent such as levetiracetam the better choice.\n\nReference · Hazzard 8e, p. 994; p. 930.",
+    "ref": "Hazzard 8e, p. 994; p. 930",
     "images": [],
     "topic": 39,
     "law": false,
@@ -133735,46 +133733,46 @@
     "chapterTitle": "Other Neurodegenerative Disorders",
     "sourceType": "Hazzard practice",
     "sourceChecked": {
-      "release": "v678",
-      "route": "source-review",
-      "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed.",
-      "locator": "p. 994",
+      "release": "v695",
+      "route": "fix78-harden",
+      "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 63 and Ch. 60",
+      "locator": "p. 994; Ch. 60, p. 930",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-12T22:36:21+02:00"
+      "changedAt": "2026-12-13T12:00:00+02:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Lamotrigine, levetiracetam, lacosamide, oxcarbazepine.** These suit older adults."
+          "body": ". Phenytoin, a long-established, inexpensive first choice.** It interacts with many drugs, warfarin included, and lowers bone density."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Slows dementia.** It is unclear whether treating seizures alters Alzheimer progression."
+          "body": ". Carbamazepine, the classic drug for focal seizures.** It is an enzyme inducer with many interactions and causes hyponatremia."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Cardiac conduction irrelevant.** Conduction abnormalities are part of the choice."
+          "body": ". Levetiracetam, with few drug interactions.** It is among the suitable agents, with few interactions in a woman on warfarin and eight drugs."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Seizures only in late AD.** Seizures can appear when cognitive symptoms are mild or even absent."
+          "body": ". Valproate, which needs no blood monitoring.** It is not among the suitable agents named, and it interacts and needs monitoring."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Epilepsy treatment in older adults is chosen for few side effects (cognitive dysfunction, lower bone density, dizziness) and few drug interactions, in light of hepatic, renal and cardiac conduction disease.** Suitable agents include lamotrigine, levetiracetam, lacosamide and oxcarbazepine.\n"
+        "text": "**Antiseizure drugs for older adults should have minimal side effects (cognitive dysfunction, lower bone density, dizziness) and few drug interactions, with attention to hepatic, renal, and cardiac conduction disease; suitable agents include lamotrigine, levetiracetam, lacosamide, and oxcarbazepine.**\n"
       },
       {
         "options": [
@@ -133797,7 +133795,7 @@
         ]
       },
       {
-        "text": "\nTrap: That seizures arise only in late Alzheimer disease tempts as common teaching, but they can appear when cognitive symptoms are mild or even absent, and are treated.\n\nReference · Hazzard 8e, p. 994."
+        "text": "\nTrap: Carbamazepine, the classic drug for focal seizures, tempts, but its enzyme induction and interactions with warfarin make a listed agent such as levetiracetam the better choice.\n\nReference · Hazzard 8e, p. 994; p. 930."
       }
     ],
     "content_changed": true
@@ -134173,20 +134171,20 @@
     "id": "mcq-53fb716cbc9e94216b939adf",
     "sourceIndex": 1599,
     "kind": "practice",
-    "q": "A 78-year-old woman sustains a nonpenetrating head injury in a fall. Loss of consciousness lasts 10 minutes, posttraumatic amnesia lasts 3 hours, and the initial GCS is 14. How is the injury classified?",
+    "q": "A 78-year-old woman falls down three stairs. She is unconscious for about 10 minutes, cannot remember the 3 hours after the fall, and on arrival her eyes open to speech, she is confused, and she localizes pain, for a Glasgow Coma Scale of 12. CT shows no bleed. How is the injury classified?",
     "o": [
-      "Mild traumatic brain injury, also termed concussion",
-      "Moderate traumatic brain injury by severity classification",
-      "Severe traumatic brain injury by severity classification",
-      "Penetrating traumatic brain injury through the dura mater"
+      "Mild injury, since amnesia lasted under 24 hours",
+      "Moderate injury, by her level of consciousness",
+      "Severe injury, given 10 minutes unconscious",
+      "Mild injury, since she woke within 30 minutes"
     ],
-    "c": 0,
+    "c": 1,
     "accepted": [
-      0
+      1
     ],
     "t": "Hazzard",
-    "explanation": "**Mild traumatic brain injury, synonymous with concussion, is head injury with less than 30 minutes of loss of consciousness, less than 24 hours of posttraumatic amnesia and an initial GCS of 13 to 15.** GCS 9–12 is moderate and below 9 severe.\n\n**A. Mild TBI, concussion.** Every value falls in the mild range.\n**B. Moderate TBI.** That needs a GCS of 9 to 12.\n**C. Severe TBI.** That needs a GCS below 9.\n**D. Penetrating injury.** The injury is nonpenetrating; the dura is not breached.\n\nTrap: Moderate TBI tempts because 10 minutes of unconsciousness sounds serious, but moderate injury needs a GCS of 9 to 12; every value here is in the mild range.\n\nReference · Hazzard 8e, pp. 994–995.",
-    "ref": "Hazzard Ch 63 — OTHER NEURODEGENERATIVE DISORDERS",
+    "explanation": "**Severity of head injury is defined by the Glasgow Coma Scale: 13 to 15 mild, 9 to 12 moderate, and below 9 severe.** Mild injury, or concussion, also needs less than 30 minutes of unconsciousness and less than 24 hours of posttraumatic amnesia.\n\n**A. Mild injury, since amnesia lasted under 24 hours.** Her amnesia is short, but a GCS of 12 is below the 13 needed for mild injury.\n**B. Moderate injury, by her level of consciousness.** A GCS of 12 falls in the 9 to 12 range of moderate injury.\n**C. Severe injury, given 10 minutes unconscious.** Severe injury is a GCS below 9, whatever the duration of unconsciousness.\n**D. Mild injury, since she woke within 30 minutes.** All three criteria must fit for mild injury; the GCS of 12 does not.\n\nTrap: Mild injury, since she woke within 30 minutes, tempts because both durations fit, but a GCS of 12 places the injury in the moderate range.\n\nReference · Hazzard 8e, pp. 994–995.",
+    "ref": "Hazzard 8e, pp. 994–995",
     "images": [],
     "topic": 39,
     "law": false,
@@ -134194,46 +134192,46 @@
     "chapterTitle": "Other Neurodegenerative Disorders",
     "sourceType": "Hazzard practice",
     "sourceChecked": {
-      "release": "v678",
-      "route": "source-review",
-      "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed.",
+      "release": "v695",
+      "route": "fix78-harden",
+      "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 63",
       "locator": "pp. 994–995",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-12T22:36:21+02:00"
+      "changedAt": "2026-12-13T12:00:00+02:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Mild TBI, concussion.** Every value falls in the mild range."
+          "body": ". Mild injury, since amnesia lasted under 24 hours.** Her amnesia is short, but a GCS of 12 is below the 13 needed for mild injury."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Moderate TBI.** That needs a GCS of 9 to 12."
+          "body": ". Moderate injury, by her level of consciousness.** A GCS of 12 falls in the 9 to 12 range of moderate injury."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Severe TBI.** That needs a GCS below 9."
+          "body": ". Severe injury, given 10 minutes unconscious.** Severe injury is a GCS below 9, whatever the duration of unconsciousness."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Penetrating injury.** The injury is nonpenetrating; the dura is not breached."
+          "body": ". Mild injury, since she woke within 30 minutes.** All three criteria must fit for mild injury; the GCS of 12 does not."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Mild traumatic brain injury, synonymous with concussion, is head injury with less than 30 minutes of loss of consciousness, less than 24 hours of posttraumatic amnesia and an initial GCS of 13 to 15.** GCS 9–12 is moderate and below 9 severe.\n"
+        "text": "**Severity of head injury is defined by the Glasgow Coma Scale: 13 to 15 mild, 9 to 12 moderate, and below 9 severe.** Mild injury, or concussion, also needs less than 30 minutes of unconsciousness and less than 24 hours of posttraumatic amnesia.\n"
       },
       {
         "options": [
@@ -134256,9 +134254,10 @@
         ]
       },
       {
-        "text": "\nTrap: Moderate TBI tempts because 10 minutes of unconsciousness sounds serious, but moderate injury needs a GCS of 9 to 12; every value here is in the mild range.\n\nReference · Hazzard 8e, pp. 994–995."
+        "text": "\nTrap: Mild injury, since she woke within 30 minutes, tempts because both durations fit, but a GCS of 12 places the injury in the moderate range.\n\nReference · Hazzard 8e, pp. 994–995."
       }
-    ]
+    ],
+    "content_changed": true
   },
   {
     "id": "mcq-8a96f6dc4fc2a4b4a03b9cba",
@@ -136200,20 +136199,20 @@
     "id": "mcq-fed6f1d217902c34dafe6e04",
     "sourceIndex": 1621,
     "kind": "practice",
-    "q": "A 78-year-old man gradually develops changes in personality and social judgment, and behavioral-variant frontotemporal dementia is being considered. Which early clinical profile best supports this diagnosis?",
+    "q": "Four patients aged 58 to 66 are assessed for behavioral-variant frontotemporal dementia under the international research criteria. Which one meets the threshold for possible bvFTD?",
     "o": [
-      "Prominent episodic memory loss with relatively preserved social conduct",
-      "Early disinhibition and apathy with relatively spared visuospatial skills",
-      "Early perceptual impairment with relatively preserved impulse control",
-      "Prominent visuospatial decline with relatively intact executive function"
+      "Early apathy and episodic memory loss, with poor clock drawing",
+      "Early disinhibition, new hyperorality, and loss of empathy for family",
+      "Early repetitive hand-rubbing, with prominent visual hallucinations",
+      "Early social withdrawal and depressed mood, with intact executive tests"
     ],
     "c": 1,
     "accepted": [
       1
     ],
     "t": "Hazzard",
-    "explanation": "**Possible bvFTD needs three of six features: early disinhibition, early apathy, early loss of sympathy or empathy, early repetitive motor behaviors, early hyperorality and frontal executive deficits with relative sparing of visuospatial abilities.**\n\n**A. Memory loss with preserved conduct.** This points to Alzheimer disease.\n**B. Disinhibition and apathy, visuospatial skills spared.** Early disinhibition and apathy are two of the six bvFTD features, and executive deficits with relative sparing of visuospatial skills fit frontal rather than posterior disease.\n**C. Perceptual impairment, impulse control kept.** Preserved behavior argues against bvFTD.\n**D. Visuospatial decline, executive function intact.** This reverses the bvFTD pattern.\n\nTrap: Prominent episodic memory loss is what most dementias look like early, but that profile points to Alzheimer disease; bvFTD starts with behavior and spares visuospatial skills.\n\nReference · Hazzard 8e, pp. 982, 987.",
-    "ref": "Hazzard Ch 63 — OTHER NEURODEGENERATIVE DISORDERS",
+    "explanation": "**Possible bvFTD requires three of six features: early disinhibition, early apathy, early loss of sympathy or empathy, early repetitive motor behaviors, early hyperorality, and frontal executive deficits with relative sparing of visuospatial abilities.** Probable bvFTD adds functional decline and typical imaging.\n\n**A. Early apathy and episodic memory loss, with poor clock drawing.** Apathy is one feature; amnesia and visuospatial failure point away from bvFTD.\n**B. Early disinhibition, new hyperorality, and loss of empathy for family.** Three of the six features meet the threshold for possible bvFTD.\n**C. Early repetitive hand-rubbing, with prominent visual hallucinations.** One feature, and prominent hallucinations suggest a Lewy body disorder.\n**D. Early social withdrawal and depressed mood, with intact executive tests.** These suggest depression; with intact executive function, no criterion is clearly met.\n\nTrap: Early apathy with memory loss tempts because apathy is a criterion, but one feature is not enough, and prominent amnesia with visuospatial failure points away from bvFTD.\n\nReference · Hazzard 8e, pp. 982, 987.",
+    "ref": "Hazzard 8e, pp. 982, 987",
     "images": [],
     "topic": 6,
     "law": false,
@@ -136221,46 +136220,46 @@
     "chapterTitle": "Other Neurodegenerative Disorders",
     "sourceType": "Hazzard practice",
     "sourceChecked": {
-      "release": "v675",
-      "route": "source-review",
-      "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed.",
-      "locator": "p. 982; p. 987",
+      "release": "v695",
+      "route": "fix78-harden",
+      "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 63; Rascovsky K et al., Brain 2011",
+      "locator": "pp. 982, 987",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-12T22:36:21+02:00"
+      "changedAt": "2026-12-13T12:00:00+02:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Memory loss with preserved conduct.** This points to Alzheimer disease."
+          "body": ". Early apathy and episodic memory loss, with poor clock drawing.** Apathy is one feature; amnesia and visuospatial failure point away from bvFTD."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Disinhibition and apathy, visuospatial skills spared.** Early disinhibition and apathy are two of the six bvFTD features, and executive deficits with relative sparing of visuospatial skills fit frontal rather than posterior disease."
+          "body": ". Early disinhibition, new hyperorality, and loss of empathy for family.** Three of the six features meet the threshold for possible bvFTD."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Perceptual impairment, impulse control kept.** Preserved behavior argues against bvFTD."
+          "body": ". Early repetitive hand-rubbing, with prominent visual hallucinations.** One feature, and prominent hallucinations suggest a Lewy body disorder."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Visuospatial decline, executive function intact.** This reverses the bvFTD pattern."
+          "body": ". Early social withdrawal and depressed mood, with intact executive tests.** These suggest depression; with intact executive function, no criterion is clearly met."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Possible bvFTD needs three of six features: early disinhibition, early apathy, early loss of sympathy or empathy, early repetitive motor behaviors, early hyperorality and frontal executive deficits with relative sparing of visuospatial abilities.**\n"
+        "text": "**Possible bvFTD requires three of six features: early disinhibition, early apathy, early loss of sympathy or empathy, early repetitive motor behaviors, early hyperorality, and frontal executive deficits with relative sparing of visuospatial abilities.** Probable bvFTD adds functional decline and typical imaging.\n"
       },
       {
         "options": [
@@ -136283,7 +136282,7 @@
         ]
       },
       {
-        "text": "\nTrap: Prominent episodic memory loss is what most dementias look like early, but that profile points to Alzheimer disease; bvFTD starts with behavior and spares visuospatial skills.\n\nReference · Hazzard 8e, pp. 982, 987."
+        "text": "\nTrap: Early apathy with memory loss tempts because apathy is a criterion, but one feature is not enough, and prominent amnesia with visuospatial failure points away from bvFTD.\n\nReference · Hazzard 8e, pp. 982, 987."
       }
     ],
     "content_changed": true
@@ -137488,20 +137487,20 @@
     "id": "mcq-bb6e805087c5876543ba01e2",
     "sourceIndex": 1635,
     "kind": "practice",
-    "q": "A person with dementia with Lewy bodies has recovered from a severe reaction to haloperidol. The patient is now stable but still has recurrent visual hallucinations. Which drug trial is most appropriate?",
+    "q": "An 80-year-old man with dementia with Lewy bodies was given haloperidol in the emergency department for agitation and became rigid and unresponsive for 2 days. He has recovered, but he still sees people in his room most evenings and is distressed by them; his fluctuations continue. His MMSE is 18. Which treatment should be tried first?",
     "o": [
-      "A low-dose risperidone trial",
-      "A bedtime clonazepam trial",
-      "A cholinesterase inhibitor trial",
-      "A carbidopa-levodopa trial"
+      "Risperidone 0.25 mg, as an atypical is gentler than haloperidol",
+      "Clonazepam at bedtime for the evening visions",
+      "A cholinesterase inhibitor such as rivastigmine",
+      "Carbidopa-levodopa to correct his dopamine deficit"
     ],
     "c": 2,
     "accepted": [
       2
     ],
     "t": "Hazzard",
-    "explanation": "**Patients with DLB should be tried on cholinesterase inhibitors, often with responses greater than in Alzheimer disease, including frequent reduction or elimination of hallucinations.** Neuroleptic sensitivity is a feature of DLB, and atypical neuroleptics are considered only for intolerable behavioral disturbance.\n\n**A. Low-dose risperidone.** After a severe neuroleptic reaction, another antipsychotic is a last resort.\n**B. Bedtime clonazepam.** Clonazepam treats severe REM sleep behavior disorder, not hallucinations.\n**C. Cholinesterase inhibitor.** It often reduces or eliminates the hallucinations.\n**D. Carbidopa-levodopa.** Levodopa is added for parkinsonism once hallucinations are stabilized.\n\nTrap: A carbidopa-levodopa trial tempts because Lewy body dementia includes parkinsonism, but levodopa can worsen hallucinations; a cholinesterase inhibitor often reduces them.\n\nReference · Hazzard 8e, pp. 983–984.",
-    "ref": "Hazzard Ch 63 — OTHER NEURODEGENERATIVE DISORDERS",
+    "explanation": "**Patients with dementia with Lewy bodies should be tried on cholinesterase inhibitors, with responses often greater than in Alzheimer disease, including reduction or elimination of hallucinations; neuroleptic sensitivity is a feature of DLB and a risk factor for higher mortality.** Atypical neuroleptics are considered only for intolerable behavioral disturbance.\n\n**A. Risperidone 0.25 mg, as an atypical is gentler than haloperidol.** Neuroleptic sensitivity applies to atypical drugs too, and he has already had a severe reaction.\n**B. Clonazepam at bedtime for the evening visions.** Clonazepam treats dream enactment, not waking hallucinations, and adds sedation.\n**C. A cholinesterase inhibitor such as rivastigmine.** Patients with DLB respond robustly, often with fewer hallucinations.\n**D. Carbidopa-levodopa to correct his dopamine deficit.** Dopaminergic drugs can worsen hallucinations.\n\nTrap: Risperidone 0.25 mg as a gentler atypical tempts, but neuroleptic sensitivity in DLB is not confined to haloperidol, and a cholinesterase inhibitor often clears the hallucinations.\n\nReference · Hazzard 8e, pp. 983–984.",
+    "ref": "Hazzard 8e, pp. 983–984",
     "images": [],
     "topic": 6,
     "law": false,
@@ -137509,46 +137508,46 @@
     "chapterTitle": "Other Neurodegenerative Disorders",
     "sourceType": "Hazzard practice",
     "sourceChecked": {
-      "release": "v678",
-      "route": "source-review",
-      "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed.",
+      "release": "v695",
+      "route": "fix78-harden",
+      "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 63",
       "locator": "pp. 983–984",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-12T22:36:21+02:00"
+      "changedAt": "2026-12-13T12:00:00+02:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Low-dose risperidone.** After a severe neuroleptic reaction, another antipsychotic is a last resort."
+          "body": ". Risperidone 0.25 mg, as an atypical is gentler than haloperidol.** Neuroleptic sensitivity applies to atypical drugs too, and he has already had a severe reaction."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Bedtime clonazepam.** Clonazepam treats severe REM sleep behavior disorder, not hallucinations."
+          "body": ". Clonazepam at bedtime for the evening visions.** Clonazepam treats dream enactment, not waking hallucinations, and adds sedation."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Cholinesterase inhibitor.** It often reduces or eliminates the hallucinations."
+          "body": ". A cholinesterase inhibitor such as rivastigmine.** Patients with DLB respond robustly, often with fewer hallucinations."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Carbidopa-levodopa.** Levodopa is added for parkinsonism once hallucinations are stabilized."
+          "body": ". Carbidopa-levodopa to correct his dopamine deficit.** Dopaminergic drugs can worsen hallucinations."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Patients with DLB should be tried on cholinesterase inhibitors, often with responses greater than in Alzheimer disease, including frequent reduction or elimination of hallucinations.** Neuroleptic sensitivity is a feature of DLB, and atypical neuroleptics are considered only for intolerable behavioral disturbance.\n"
+        "text": "**Patients with dementia with Lewy bodies should be tried on cholinesterase inhibitors, with responses often greater than in Alzheimer disease, including reduction or elimination of hallucinations; neuroleptic sensitivity is a feature of DLB and a risk factor for higher mortality.** Atypical neuroleptics are considered only for intolerable behavioral disturbance.\n"
       },
       {
         "options": [
@@ -137571,7 +137570,7 @@
         ]
       },
       {
-        "text": "\nTrap: A carbidopa-levodopa trial tempts because Lewy body dementia includes parkinsonism, but levodopa can worsen hallucinations; a cholinesterase inhibitor often reduces them.\n\nReference · Hazzard 8e, pp. 983–984."
+        "text": "\nTrap: Risperidone 0.25 mg as a gentler atypical tempts, but neuroleptic sensitivity in DLB is not confined to haloperidol, and a cholinesterase inhibitor often clears the hallucinations.\n\nReference · Hazzard 8e, pp. 983–984."
       }
     ],
     "content_changed": true
@@ -256897,20 +256896,20 @@
     "id": "mcq-79ebe6600cedbb9346542170",
     "sourceIndex": 4774,
     "kind": "practice",
-    "q": "In the current consensus criteria for clinically established multiple system atrophy, what minimum systolic blood-pressure fall within three minutes of standing defines neurogenic orthostatic hypotension when the heart-rate response is blunted?",
+    "q": "A 66-year-old man with 2 years of cerebellar ataxia, urinary urgency, and erectile dysfunction has a tilt test: within 3 minutes his systolic pressure falls from 132 to 108 mm Hg and his diastolic from 80 to 68 mm Hg, while his heart rate rises from 70 to 74/min. No drugs affect his heart rate, and he has no diabetes. Does this meet the current MDS definition of neurogenic orthostatic hypotension for clinically established MSA?",
     "o": [
-      "A fall of 10 mmHg",
-      "A fall of 20 mmHg",
-      "A fall of 30 mmHg",
-      "A fall of 40 mmHg"
+      "No, because the systolic fall has to reach 30 mm Hg",
+      "Yes, as 20 mm Hg with a blunted pulse rise suffices",
+      "No, because his diastolic fall is under 15 mm Hg",
+      "Yes, if the fall persists beyond 10 minutes"
     ],
     "c": 1,
     "accepted": [
       1
     ],
     "t": "Hazzard",
-    "explanation": "**Neurogenic orthostatic hypotension is a systolic fall of at least 20 mm Hg (usually with a diastolic fall of at least 10 mm Hg) and a blunted heart-rate rise, within 3 minutes of standing for clinically established MSA.** Older criteria required a 30 mm Hg systolic fall, though in practice a 20 mm Hg fall without an appropriate heart-rate rise was already thought significant.\n\n**A. 10 mm Hg.** This is the accompanying diastolic fall, not the systolic threshold.\n**B. 20 mm Hg.** The current MSA criteria accept a systolic fall of at least 20 mm Hg within 3 minutes of standing with a blunted heart-rate rise, the level already treated as significant in practice.\n**C. 30 mm Hg.** A 30 mm Hg systolic fall was the older MSA requirement; the current criteria lowered it to 20 mm Hg with a blunted heart-rate response.\n**D. 40 mm Hg.** No orthostatic definition uses 40 mm Hg; requiring it would miss most patients with neurogenic orthostatic hypotension, whose threshold is a 20 mm Hg systolic fall.\n\nTrap: A fall of 30 mm Hg was the older MSA requirement and is still widely quoted, but the current criteria accept 20 mm Hg with a blunted heart-rate rise.\n\nReference · Wenning GK et al., Mov Disord 2022, MDS criteria for MSA. Hazzard 8e, p. 986.",
-    "ref": "Hazzard 8e Ch 63 · p986",
+    "explanation": "**Under the 2022 MDS criteria, neurogenic orthostatic hypotension for clinically established MSA is a systolic fall of at least 20 mm Hg, usually with a diastolic fall of at least 10 mm Hg, and a blunted heart-rate response, within 3 minutes of standing or tilt.** For clinically probable MSA the window is 10 minutes.\n\n**A. No, because the systolic fall has to reach 30 mm Hg.** That was the older threshold; the 2022 criteria use 20 mm Hg with a blunted heart-rate rise.\n**B. Yes, as 20 mm Hg with a blunted pulse rise suffices.** His 24 mm Hg systolic fall within 3 minutes, with a rise of only 4 beats, meets the definition.\n**C. No, because his diastolic fall is under 15 mm Hg.** The usual diastolic fall is 10 mm Hg; his is 12.\n**D. Yes, if the fall persists beyond 10 minutes.** The 10-minute window applies to clinically probable MSA; for clinically established MSA it is 3 minutes.\n\nTrap: Requiring a 30 mm Hg systolic fall tempts because older criteria used it, but the 2022 MDS criteria use 20 mm Hg with a blunted heart-rate response.\n\nKey note: Hazzard 8e (p. 986) gives a 30 mm Hg systolic fall as the criterion, adding that in practice a 20 mm Hg systolic or 10 mm Hg diastolic fall without a heart-rate rise is thought significant; the 2022 MDS criteria adopt 20 mm Hg.\n\nReference · Wenning GK et al., Mov Disord 2022;37:1131–1148, MDS MSA criteria; Hazzard 8e, p. 986.",
+    "ref": "Wenning GK et al., Mov Disord 2022;37:1131–1148, MDS MSA criteria; Hazzard 8e, p. 986",
     "images": [],
     "topic": 6,
     "law": false,
@@ -256924,34 +256923,34 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". 10 mm Hg.** This is the accompanying diastolic fall, not the systolic threshold."
+          "body": ". No, because the systolic fall has to reach 30 mm Hg.** That was the older threshold; the 2022 criteria use 20 mm Hg with a blunted heart-rate rise."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". 20 mm Hg.** The current MSA criteria accept a systolic fall of at least 20 mm Hg within 3 minutes of standing with a blunted heart-rate rise, the level already treated as significant in practice."
+          "body": ". Yes, as 20 mm Hg with a blunted pulse rise suffices.** His 24 mm Hg systolic fall within 3 minutes, with a rise of only 4 beats, meets the definition."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". 30 mm Hg.** A 30 mm Hg systolic fall was the older MSA requirement; the current criteria lowered it to 20 mm Hg with a blunted heart-rate response."
+          "body": ". No, because his diastolic fall is under 15 mm Hg.** The usual diastolic fall is 10 mm Hg; his is 12."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". 40 mm Hg.** No orthostatic definition uses 40 mm Hg; requiring it would miss most patients with neurogenic orthostatic hypotension, whose threshold is a 20 mm Hg systolic fall."
+          "body": ". Yes, if the fall persists beyond 10 minutes.** The 10-minute window applies to clinically probable MSA; for clinically established MSA it is 3 minutes."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Neurogenic orthostatic hypotension is a systolic fall of at least 20 mm Hg (usually with a diastolic fall of at least 10 mm Hg) and a blunted heart-rate rise, within 3 minutes of standing for clinically established MSA.** Older criteria required a 30 mm Hg systolic fall, though in practice a 20 mm Hg fall without an appropriate heart-rate rise was already thought significant.\n"
+        "text": "**Under the 2022 MDS criteria, neurogenic orthostatic hypotension for clinically established MSA is a systolic fall of at least 20 mm Hg, usually with a diastolic fall of at least 10 mm Hg, and a blunted heart-rate response, within 3 minutes of standing or tilt.** For clinically probable MSA the window is 10 minutes.\n"
       },
       {
         "options": [
@@ -256974,16 +256973,16 @@
         ]
       },
       {
-        "text": "\nTrap: A fall of 30 mm Hg was the older MSA requirement and is still widely quoted, but the current criteria accept 20 mm Hg with a blunted heart-rate rise.\n\nReference · Wenning GK et al., Mov Disord 2022, MDS criteria for MSA. Hazzard 8e, p. 986."
+        "text": "\nTrap: Requiring a 30 mm Hg systolic fall tempts because older criteria used it, but the 2022 MDS criteria use 20 mm Hg with a blunted heart-rate response.\n\nKey note: Hazzard 8e (p. 986) gives a 30 mm Hg systolic fall as the criterion, adding that in practice a 20 mm Hg systolic or 10 mm Hg diastolic fall without a heart-rate rise is thought significant; the 2022 MDS criteria adopt 20 mm Hg.\n\nReference · Wenning GK et al., Mov Disord 2022;37:1131–1148, MDS MSA criteria; Hazzard 8e, p. 986."
       }
     ],
     "sourceChecked": {
-      "release": "v675",
-      "route": "source-review",
-      "source": "Wenning GK et al., The Movement Disorder Society Criteria for the Diagnosis of Multiple System Atrophy, Mov Disord 2022",
-      "locator": "Cardiovascular autonomic failure, neurogenic OH definition; Hazzard 8e, p. 986",
+      "release": "v695",
+      "route": "fix78-harden",
+      "source": "Wenning GK et al., The Movement Disorder Society criteria for the diagnosis of multiple system atrophy, Mov Disord 2022;37:1131–1148; Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 63",
+      "locator": "MDS 2022 criteria, neurogenic orthostatic hypotension; Hazzard p. 986",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-12T22:36:21+02:00"
+      "changedAt": "2026-12-13T12:00:00+02:00"
     },
     "content_changed": true
   },
@@ -256991,20 +256990,20 @@
     "id": "mcq-f1cc13450fbfa60b3cef2c3c",
     "sourceIndex": 4775,
     "kind": "practice",
-    "q": "A 72-year-old man has had three years of orthostatic hypotension, urinary incontinence, gait ataxia, and jerky, slurred speech. Which characteristic, though nonspecific, imaging sign has been described in this disorder?",
+    "q": "A 72-year-old man has 3 years of orthostatic dizziness, urinary incontinence, a wide-based unsteady gait, and slurred, jerky speech; he has no tremor and his eye movements are full. Which MRI sign has been described in his likely disorder, and how reliable is it?",
     "o": [
-      "Hot cross bun sign",
-      "Hummingbird sign",
-      "Cingulate island sign",
-      "Knife-edge atrophy"
+      "The pontine 'hot cross bun' sign; it lacks sensitivity",
+      "The midbrain 'hummingbird' sign; it is pathognomonic",
+      "The 'cingulate island' sign; it is highly specific",
+      "Knife-edge frontotemporal atrophy; it is diagnostic"
     ],
     "c": 0,
     "accepted": [
       0
     ],
     "t": "Hazzard",
-    "explanation": "**A characteristic 'hot cross bun' sign in the pons and middle cerebellar peduncles has been described in multiple system atrophy; it lacks sensitivity and is sometimes seen in Parkinson disease.** Orthostasis, urinary incontinence, ataxia and jerky dysarthria fit cerebellar MSA.\n\n**A. Hot cross bun.** The hot cross bun sign in the pons and middle cerebellar peduncles has been described in MSA, which fits his autonomic failure with cerebellar ataxia, though it is insensitive and also seen in Parkinson disease.\n**B. Hummingbird.** Dorsal midbrain atrophy belongs to PSP.\n**C. Cingulate island.** Spared posterior cingulate perfusion belongs to DLB.\n**D. Knife-edge atrophy.** Severe frontal and temporal atrophy belongs to FTLD.\n\nTrap: The hummingbird sign is the other brainstem atrophy sign examiners pair with it, but it belongs to PSP; autonomic failure with cerebellar ataxia is MSA.\n\nReference · Hazzard 8e, pp. 984, 986, 993, Table 63-5.",
-    "ref": "Hazzard 8e Ch 63 · p986",
+    "explanation": "**Cerebellar multiple system atrophy combines autonomic failure with ataxia and ataxic speech; a 'hot cross bun' sign in the pons and middle cerebellar peduncles has been described, but it lacks sensitivity and is sometimes seen in Parkinson disease.**\n\n**A. The pontine 'hot cross bun' sign; it lacks sensitivity.** It fits cerebellar MSA but lacks sensitivity, so a normal scan does not exclude it.\n**B. The midbrain 'hummingbird' sign; it is pathognomonic.** Dorsal midbrain atrophy belongs to progressive supranuclear palsy, and his eye movements are full.\n**C. The 'cingulate island' sign; it is highly specific.** Spared posterior cingulate perfusion is a highly specific DLB sign on SPECT, not this disorder.\n**D. Knife-edge frontotemporal atrophy; it is diagnostic.** Frontotemporal atrophy belongs to frontotemporal dementia.\n\nTrap: The cingulate island sign tempts because it is called highly specific, but it belongs to dementia with Lewy bodies; his autonomic failure with ataxia is cerebellar MSA.\n\nReference · Hazzard 8e, pp. 984, 986, 993, Table 63-5.",
+    "ref": "Hazzard 8e, pp. 984, 986, 993, Table 63-5",
     "images": [],
     "topic": 6,
     "law": false,
@@ -257018,34 +257017,34 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Hot cross bun.** The hot cross bun sign in the pons and middle cerebellar peduncles has been described in MSA, which fits his autonomic failure with cerebellar ataxia, though it is insensitive and also seen in Parkinson disease."
+          "body": ". The pontine 'hot cross bun' sign; it lacks sensitivity.** It fits cerebellar MSA but lacks sensitivity, so a normal scan does not exclude it."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Hummingbird.** Dorsal midbrain atrophy belongs to PSP."
+          "body": ". The midbrain 'hummingbird' sign; it is pathognomonic.** Dorsal midbrain atrophy belongs to progressive supranuclear palsy, and his eye movements are full."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Cingulate island.** Spared posterior cingulate perfusion belongs to DLB."
+          "body": ". The 'cingulate island' sign; it is highly specific.** Spared posterior cingulate perfusion is a highly specific DLB sign on SPECT, not this disorder."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Knife-edge atrophy.** Severe frontal and temporal atrophy belongs to FTLD."
+          "body": ". Knife-edge frontotemporal atrophy; it is diagnostic.** Frontotemporal atrophy belongs to frontotemporal dementia."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**A characteristic 'hot cross bun' sign in the pons and middle cerebellar peduncles has been described in multiple system atrophy; it lacks sensitivity and is sometimes seen in Parkinson disease.** Orthostasis, urinary incontinence, ataxia and jerky dysarthria fit cerebellar MSA.\n"
+        "text": "**Cerebellar multiple system atrophy combines autonomic failure with ataxia and ataxic speech; a 'hot cross bun' sign in the pons and middle cerebellar peduncles has been described, but it lacks sensitivity and is sometimes seen in Parkinson disease.**\n"
       },
       {
         "options": [
@@ -257068,16 +257067,16 @@
         ]
       },
       {
-        "text": "\nTrap: The hummingbird sign is the other brainstem atrophy sign examiners pair with it, but it belongs to PSP; autonomic failure with cerebellar ataxia is MSA.\n\nReference · Hazzard 8e, pp. 984, 986, 993, Table 63-5."
+        "text": "\nTrap: The cingulate island sign tempts because it is called highly specific, but it belongs to dementia with Lewy bodies; his autonomic failure with ataxia is cerebellar MSA.\n\nReference · Hazzard 8e, pp. 984, 986, 993, Table 63-5."
       }
     ],
     "sourceChecked": {
-      "release": "v675",
-      "route": "source-review",
-      "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed.",
-      "locator": "p. 986; p. 984; p. 993, Table 63-5",
+      "release": "v695",
+      "route": "fix78-harden",
+      "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 63",
+      "locator": "pp. 984, 986, 993, Table 63-5",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-12T22:36:21+02:00"
+      "changedAt": "2026-12-13T12:00:00+02:00"
     },
     "content_changed": true
   },
@@ -257085,20 +257084,20 @@
     "id": "mcq-47d08ffa501e75a45ba8faa6",
     "sourceIndex": 4776,
     "kind": "practice",
-    "q": "An older adult has predominant progressive behavior and personality changes with relatively few episodic memory or perceptual complaints. Which interpretation is correct?",
+    "q": "A 64-year-old accountant has 2 years of disinhibited remarks, loss of empathy for his wife, compulsive eating, and poor planning, with intact drawing. Testing also shows moderate episodic memory loss. His GP thinks the memory loss rules out frontotemporal dementia and points to Alzheimer disease. How should the findings be interpreted?",
     "o": [
-      "The pattern localizes primarily to the occipital and parietal cortices",
-      "The pattern localizes to the frontal or anterior temporal lobes",
-      "The absence of episodic amnesia makes neurodegenerative disease unlikely",
-      "The presence of episodic memory loss excludes the diagnosis of bvFTD"
+      "Alzheimer disease, as the memory loss excludes bvFTD",
+      "bvFTD, as memory loss does not exclude it",
+      "A parietal-occipital process, given the amnesia",
+      "A psychiatric cause, as amnesia is not severe"
     ],
     "c": 1,
     "accepted": [
       1
     ],
     "t": "Hazzard",
-    "explanation": "**Predominant behavior and personality change without episodic memory or perceptual complaints localizes disease to the frontal or anterior temporal lobes, although memory loss does not rule out bvFTD.**\n\n**A. Occipital and parietal.** Posterior disease brings perceptual and visuospatial deficits.\n**B. Frontal or anterior temporal.** Behaviour and personality change with few episodic memory or perceptual complaints localizes to the frontal or anterior temporal lobes, the territory of frontotemporal dementia.\n**C. Neurodegeneration unlikely.** A behavioral presentation without amnesia suggests FTD.\n**D. Memory loss excludes bvFTD.** Memory loss does not rule it out.\n\nTrap: Ruling out neurodegeneration because memory is spared tempts if dementia is equated with amnesia, but behavioral change without amnesia is the frontotemporal pattern.\n\nReference · Hazzard 8e, pp. 982, 987.",
-    "ref": "Hazzard 8e Ch 63 · p982",
+    "explanation": "**Predominant behavior and personality change localizes disease to the frontal or anterior temporal lobes, and bvFTD is the most common cause of dementia before 60; episodic memory loss does not rule out bvFTD.** He meets several of the six features.\n\n**A. Alzheimer disease, as the memory loss excludes bvFTD.** Memory loss can occur in bvFTD and does not exclude it.\n**B. bvFTD, as memory loss does not exclude it.** His behavior, empathy loss, hyperorality, and executive deficits with spared drawing localize to the frontal and temporal lobes and fit bvFTD despite the memory loss.\n**C. A parietal-occipital process, given the amnesia.** Posterior disease brings visuospatial and perceptual deficits; his drawing is intact.\n**D. A psychiatric cause, as amnesia is not severe.** Progressive behavioral change over 2 years in his sixties is a typical neurodegenerative presentation.\n\nTrap: Alzheimer disease because the memory loss excludes bvFTD tempts as the GP's reading, but memory loss does not rule out bvFTD when the behavioral criteria are met.\n\nReference · Hazzard 8e, pp. 982, 987.",
+    "ref": "Hazzard 8e, pp. 982, 987",
     "images": [],
     "topic": 6,
     "law": false,
@@ -257108,46 +257107,46 @@
     "source": "drill",
     "drillNumber": 6,
     "sourceChecked": {
-      "release": "v675",
-      "route": "source-review",
-      "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed.",
-      "locator": "p. 982",
+      "release": "v695",
+      "route": "fix78-harden",
+      "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 63",
+      "locator": "pp. 982, 987",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-12T22:36:21+02:00"
+      "changedAt": "2026-12-13T12:00:00+02:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Occipital and parietal.** Posterior disease brings perceptual and visuospatial deficits."
+          "body": ". Alzheimer disease, as the memory loss excludes bvFTD.** Memory loss can occur in bvFTD and does not exclude it."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Frontal or anterior temporal.** Behaviour and personality change with few episodic memory or perceptual complaints localizes to the frontal or anterior temporal lobes, the territory of frontotemporal dementia."
+          "body": ". bvFTD, as memory loss does not exclude it.** His behavior, empathy loss, hyperorality, and executive deficits with spared drawing localize to the frontal and temporal lobes and fit bvFTD despite the memory loss."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Neurodegeneration unlikely.** A behavioral presentation without amnesia suggests FTD."
+          "body": ". A parietal-occipital process, given the amnesia.** Posterior disease brings visuospatial and perceptual deficits; his drawing is intact."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Memory loss excludes bvFTD.** Memory loss does not rule it out."
+          "body": ". A psychiatric cause, as amnesia is not severe.** Progressive behavioral change over 2 years in his sixties is a typical neurodegenerative presentation."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Predominant behavior and personality change without episodic memory or perceptual complaints localizes disease to the frontal or anterior temporal lobes, although memory loss does not rule out bvFTD.**\n"
+        "text": "**Predominant behavior and personality change localizes disease to the frontal or anterior temporal lobes, and bvFTD is the most common cause of dementia before 60; episodic memory loss does not rule out bvFTD.** He meets several of the six features.\n"
       },
       {
         "options": [
@@ -257170,7 +257169,7 @@
         ]
       },
       {
-        "text": "\nTrap: Ruling out neurodegeneration because memory is spared tempts if dementia is equated with amnesia, but behavioral change without amnesia is the frontotemporal pattern.\n\nReference · Hazzard 8e, pp. 982, 987."
+        "text": "\nTrap: Alzheimer disease because the memory loss excludes bvFTD tempts as the GP's reading, but memory loss does not rule out bvFTD when the behavioral criteria are met.\n\nReference · Hazzard 8e, pp. 982, 987."
       }
     ],
     "content_changed": true
@@ -257179,20 +257178,20 @@
     "id": "mcq-f8e0859aaeffa8d21512a809",
     "sourceIndex": 4777,
     "kind": "practice",
-    "q": "Which early clinical profile should most strongly raise suspicion for behavioral-variant frontotemporal dementia?",
+    "q": "A 57-year-old engineer has a year of tactless comments, overspending, and new obsessions with sweets, and his work has collapsed; his memory for recent events is fair and he drives without getting lost. His father had Alzheimer disease at 80. His family asks which dementia is most likely at his age. What should they be told?",
     "o": [
-      "Early loss of empathy, hyperorality, and executive dysfunction with relatively preserved episodic memory",
-      "Isolated progressive language impairment lasting two years with relatively preserved memory and behavior",
-      "Slowed speech output, impaired phrase repetition, and prominent deficits in short-term phonologic memory",
-      "Prominent early episodic memory loss alongside early deficits in calculations and visuospatial skills"
+      "Alzheimer disease, the commonest dementia at any age",
+      "Frontotemporal dementia, the commonest before 60",
+      "Lewy body dementia, as compulsions mark synuclein disease",
+      "Vascular dementia, as small strokes change personality"
     ],
-    "c": 0,
+    "c": 1,
     "accepted": [
-      0
+      1
     ],
     "t": "Hazzard",
-    "explanation": "**bvFTD is suggested by early changes in social conduct, loss of sympathy and empathy, repetitive behaviors or hyperorality, and executive deficits without prominent amnesia or posterior features such as calculation and visuospatial problems.**\n\n**A. Empathy loss, hyperorality, executive deficits.** Early loss of empathy and hyperorality are two of the six bvFTD features, and executive deficits with relatively preserved episodic memory point to frontal rather than hippocampal disease.\n**B. Isolated language deficit for two years.** This defines primary progressive aphasia.\n**C. Slow speech, poor repetition, phonologic memory.** Slow speech, failed repetition of longer phrases and short-term phonologic memory deficits describe logopenic PPA, usually a language presentation of Alzheimer disease.\n**D. Episodic memory loss with calculation and visuospatial deficits.** This points to Alzheimer disease.\n\nTrap: Isolated language impairment for two years is also a frontotemporal syndrome, but it defines primary progressive aphasia, not behavioral-variant FTD.\n\nReference · Hazzard 8e, pp. 982, 987.",
-    "ref": "Hazzard 8e Ch 63 · p987",
+    "explanation": "**Behavioral-variant frontotemporal dementia is the most common cause of dementia in patients younger than 60, and behavioral or personality change is its common presenting symptom.** His profile fits several of the six criteria.\n\n**A. Alzheimer disease, the commonest dementia at any age.** Alzheimer disease leads overall, but bvFTD is the most common cause before 60, and his memory is fair.\n**B. Frontotemporal dementia, the commonest before 60.** Behavior and personality change at 57 with spared memory fit the commonest dementia before 60.\n**C. Lewy body dementia, as compulsions mark synuclein disease.** DLB presents with fluctuations, hallucinations, parkinsonism, and dream enactment.\n**D. Vascular dementia, as small strokes change personality.** Nothing in his history points to stroke.\n\nTrap: Alzheimer disease tempts because it is the commonest dementia overall and his father had it, but before 60 the most common cause is bvFTD, which matches his behavior-first picture.\n\nReference · Hazzard 8e, pp. 982, 987.",
+    "ref": "Hazzard 8e, pp. 982, 987",
     "images": [],
     "topic": 6,
     "law": false,
@@ -257202,46 +257201,46 @@
     "source": "drill",
     "drillNumber": 7,
     "sourceChecked": {
-      "release": "v675",
-      "route": "source-review",
-      "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed.",
-      "locator": "p. 987; p. 982",
+      "release": "v695",
+      "route": "fix78-harden",
+      "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 63",
+      "locator": "pp. 982, 987",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-12T22:36:21+02:00"
+      "changedAt": "2026-12-13T12:00:00+02:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Empathy loss, hyperorality, executive deficits.** Early loss of empathy and hyperorality are two of the six bvFTD features, and executive deficits with relatively preserved episodic memory point to frontal rather than hippocampal disease."
+          "body": ". Alzheimer disease, the commonest dementia at any age.** Alzheimer disease leads overall, but bvFTD is the most common cause before 60, and his memory is fair."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Isolated language deficit for two years.** This defines primary progressive aphasia."
+          "body": ". Frontotemporal dementia, the commonest before 60.** Behavior and personality change at 57 with spared memory fit the commonest dementia before 60."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Slow speech, poor repetition, phonologic memory.** Slow speech, failed repetition of longer phrases and short-term phonologic memory deficits describe logopenic PPA, usually a language presentation of Alzheimer disease."
+          "body": ". Lewy body dementia, as compulsions mark synuclein disease.** DLB presents with fluctuations, hallucinations, parkinsonism, and dream enactment."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Episodic memory loss with calculation and visuospatial deficits.** This points to Alzheimer disease."
+          "body": ". Vascular dementia, as small strokes change personality.** Nothing in his history points to stroke."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**bvFTD is suggested by early changes in social conduct, loss of sympathy and empathy, repetitive behaviors or hyperorality, and executive deficits without prominent amnesia or posterior features such as calculation and visuospatial problems.**\n"
+        "text": "**Behavioral-variant frontotemporal dementia is the most common cause of dementia in patients younger than 60, and behavioral or personality change is its common presenting symptom.** His profile fits several of the six criteria.\n"
       },
       {
         "options": [
@@ -257264,7 +257263,7 @@
         ]
       },
       {
-        "text": "\nTrap: Isolated language impairment for two years is also a frontotemporal syndrome, but it defines primary progressive aphasia, not behavioral-variant FTD.\n\nReference · Hazzard 8e, pp. 982, 987."
+        "text": "\nTrap: Alzheimer disease tempts because it is the commonest dementia overall and his father had it, but before 60 the most common cause is bvFTD, which matches his behavior-first picture.\n\nReference · Hazzard 8e, pp. 982, 987."
       }
     ],
     "content_changed": true
@@ -257273,20 +257272,20 @@
     "id": "mcq-45faa3f3aed45862274c9663",
     "sourceIndex": 4778,
     "kind": "practice",
-    "q": "A 68-year-old woman has two years of fluent, grammatically correct speech with growing loss of word and object meaning. She mispronounces irregularly spelled words such as \"pint,\" and MRI shows asymmetric left anterior temporal atrophy. Which pathology is most often found at autopsy in this syndrome?",
+    "q": "A 68-year-old woman has 2 years of fluent, grammatical speech with growing loss of word and object meaning. Reading aloud, she pronounces 'pint' to rhyme with 'mint' and 'heir' as 'hair'. MRI shows asymmetric left anterior temporal atrophy. Which pathology is most often found in this syndrome?",
     "o": [
       "Tau inclusions of corticobasal degeneration",
-      "Amyloid β plaques with tau tangles",
-      "TDP-43 type C inclusions",
-      "Fused in sarcoma (FUS) protein aggregates"
+      "Amyloid plaques with neurofibrillary tangles",
+      "TDP-43 type C inclusions, tau-negative",
+      "TDP-43 type B, as in motor neuron disease"
     ],
     "c": 2,
     "accepted": [
       2
     ],
     "t": "Hazzard",
-    "explanation": "**Semantic variant PPA, with fluent grammatical speech, loss of word meaning and surface dyslexia (mispronouncing words such as 'pint'), usually shows TDP-43 type C–positive, tau-negative inclusions at autopsy.**\n\n**A. CBD tau.** Tau pathology with CBD is most common in the nonfluent variant.\n**B. Amyloid and tau.** Alzheimer pathology underlies the logopenic variant.\n**C. TDP-43 type C.** Semantic variant PPA usually shows TDP-43 type C-positive, tau-negative inclusions at autopsy; its cause is unknown and it is rarely familial.\n**D. FUS.** FUS aggregates are found in fewer than 10% of FTLD cases.\n\nTrap: Tau inclusions are a common FTLD pathology, but they go with the nonfluent variant; semantic variant usually shows TDP-43 type C.\n\nReference · Hazzard 8e, pp. 987–988, 993, Table 63-5.",
-    "ref": "Hazzard 8e Ch 63 · p988",
+    "explanation": "**Semantic variant primary progressive aphasia, with fluent speech, loss of word meaning, and surface dyslexia (mispronouncing irregular words such as 'pint' and 'heir'), is associated with TDP-43 type C pathology.** Type B is linked to motor neuron disease and C9orf72.\n\n**A. Tau inclusions of corticobasal degeneration.** Tau pathology underlies the nonfluent variant and corticobasal syndrome.\n**B. Amyloid plaques with neurofibrillary tangles.** Alzheimer pathology underlies the logopenic variant.\n**C. TDP-43 type C inclusions, tau-negative.** Surface dyslexia with lost word meaning is semantic variant, the TDP-C syndrome.\n**D. TDP-43 type B, as in motor neuron disease.** Type B goes with motor neuron disease and C9orf72 FTD-ALS.\n\nTrap: TDP-43 type B, as in motor neuron disease, tempts because it is also a TDP-43 subtype, but type B goes with FTD-ALS; the semantic variant is type C.\n\nReference · Hazzard 8e, pp. 988–990, 993, Table 63-5.",
+    "ref": "Hazzard 8e, pp. 988–990, 993, Table 63-5",
     "images": [],
     "topic": 6,
     "law": false,
@@ -257300,34 +257299,34 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". CBD tau.** Tau pathology with CBD is most common in the nonfluent variant."
+          "body": ". Tau inclusions of corticobasal degeneration.** Tau pathology underlies the nonfluent variant and corticobasal syndrome."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Amyloid and tau.** Alzheimer pathology underlies the logopenic variant."
+          "body": ". Amyloid plaques with neurofibrillary tangles.** Alzheimer pathology underlies the logopenic variant."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". TDP-43 type C.** Semantic variant PPA usually shows TDP-43 type C-positive, tau-negative inclusions at autopsy; its cause is unknown and it is rarely familial."
+          "body": ". TDP-43 type C inclusions, tau-negative.** Surface dyslexia with lost word meaning is semantic variant, the TDP-C syndrome."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". FUS.** FUS aggregates are found in fewer than 10% of FTLD cases."
+          "body": ". TDP-43 type B, as in motor neuron disease.** Type B goes with motor neuron disease and C9orf72 FTD-ALS."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Semantic variant PPA, with fluent grammatical speech, loss of word meaning and surface dyslexia (mispronouncing words such as 'pint'), usually shows TDP-43 type C–positive, tau-negative inclusions at autopsy.**\n"
+        "text": "**Semantic variant primary progressive aphasia, with fluent speech, loss of word meaning, and surface dyslexia (mispronouncing irregular words such as 'pint' and 'heir'), is associated with TDP-43 type C pathology.** Type B is linked to motor neuron disease and C9orf72.\n"
       },
       {
         "options": [
@@ -257350,17 +257349,17 @@
         ]
       },
       {
-        "text": "\nTrap: Tau inclusions are a common FTLD pathology, but they go with the nonfluent variant; semantic variant usually shows TDP-43 type C.\n\nReference · Hazzard 8e, pp. 987–988, 993, Table 63-5."
+        "text": "\nTrap: TDP-43 type B, as in motor neuron disease, tempts because it is also a TDP-43 subtype, but type B goes with FTD-ALS; the semantic variant is type C.\n\nReference · Hazzard 8e, pp. 988–990, 993, Table 63-5."
       }
     ],
     "sourceOptionOrder": true,
     "sourceChecked": {
-      "release": "v675",
-      "route": "source-review",
-      "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed.",
-      "locator": "p. 988; p. 993, Table 63-5",
+      "release": "v695",
+      "route": "fix78-harden",
+      "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 63",
+      "locator": "pp. 988–990, 993, Table 63-5",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-12T22:36:21+02:00"
+      "changedAt": "2026-12-13T12:00:00+02:00"
     },
     "content_changed": true
   },
@@ -257368,20 +257367,20 @@
     "id": "mcq-06f30c939a733cf53bdaa2b1",
     "sourceIndex": 4779,
     "kind": "practice",
-    "q": "What gene mutation, discovered in 2011, is the major cause of familial FTD, ALS, and FTD-ALS?",
+    "q": "A 58-year-old man with behavioral-variant frontotemporal dementia develops fasciculations and arm wasting; genetic testing shows a C9orf72 repeat expansion. His family asks what the brain changes are and how the mutation causes them. Which statement is accurate?",
     "o": [
-      "VCP (valosin-containing protein)",
-      "Progranulin",
-      "C9orf72",
-      "MAPT"
+      "TDP-43 type B; toxic RNA and dipeptides",
+      "Tau inclusions; faulty microtubule binding",
+      "TDP-43 type C; loss of progranulin",
+      "Amyloid plaques; excess precursor protein"
     ],
-    "c": 2,
+    "c": 0,
     "accepted": [
-      2
+      0
     ],
     "t": "Hazzard",
-    "explanation": "**The C9orf72 mutation, discovered in 2011, is the major cause of familial FTD, ALS and FTD-ALS; a large hexanucleotide repeat expansion leads to RNA overproduction and toxic dipeptides.**\n\n**A. VCP.** It is a rare cause of inclusion body myopathy with Paget disease and FTD.\n**B. Progranulin.** It causes up to 25% of familial FTD, discovered in 2006.\n**C. C9orf72.** This is the 2011 discovery and major cause.\n**D. MAPT.** The tau mutation, found in 1998, causes FTD with parkinsonism.\n\nTrap: Progranulin tempts as a major familial FTD gene, but it was found in 2006 and does not cause ALS; C9orf72, found in 2011, causes both.\n\nReference · Hazzard 8e, p. 990.",
-    "ref": "Hazzard 8e Ch 63 · p990",
+    "explanation": "**The C9orf72 expansion, the major cause of familial FTD-ALS, lies in an intron, leading to RNA overproduction and dipeptides generated in a non-ATG manner, and it often shows TDP-43 type B changes, the subtype associated with motor neuron disease.**\n\n**A. TDP-43 type B; toxic RNA and dipeptides.** Both the pathology and the mechanism fit C9orf72 FTD-ALS.\n**B. Tau inclusions; faulty microtubule binding.** Tau pathology goes with MAPT mutations.\n**C. TDP-43 type C; loss of progranulin.** Type C is the semantic-variant pattern, and progranulin mutations go with type A.\n**D. Amyloid plaques; excess precursor protein.** Amyloid pathology is Alzheimer disease.\n\nTrap: TDP-43 type C with progranulin loss tempts because it is also a TDP subtype, but type C is the semantic-variant pattern; C9orf72 FTD-ALS shows type B.\n\nReference · Hazzard 8e, pp. 989–990.",
+    "ref": "Hazzard 8e, pp. 989–990",
     "images": [],
     "topic": 6,
     "topics": [
@@ -257398,34 +257397,34 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". VCP.** It is a rare cause of inclusion body myopathy with Paget disease and FTD."
+          "body": ". TDP-43 type B; toxic RNA and dipeptides.** Both the pathology and the mechanism fit C9orf72 FTD-ALS."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Progranulin.** It causes up to 25% of familial FTD, discovered in 2006."
+          "body": ". Tau inclusions; faulty microtubule binding.** Tau pathology goes with MAPT mutations."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". C9orf72.** This is the 2011 discovery and major cause."
+          "body": ". TDP-43 type C; loss of progranulin.** Type C is the semantic-variant pattern, and progranulin mutations go with type A."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". MAPT.** The tau mutation, found in 1998, causes FTD with parkinsonism."
+          "body": ". Amyloid plaques; excess precursor protein.** Amyloid pathology is Alzheimer disease."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**The C9orf72 mutation, discovered in 2011, is the major cause of familial FTD, ALS and FTD-ALS; a large hexanucleotide repeat expansion leads to RNA overproduction and toxic dipeptides.**\n"
+        "text": "**The C9orf72 expansion, the major cause of familial FTD-ALS, lies in an intron, leading to RNA overproduction and dipeptides generated in a non-ATG manner, and it often shows TDP-43 type B changes, the subtype associated with motor neuron disease.**\n"
       },
       {
         "options": [
@@ -257448,16 +257447,16 @@
         ]
       },
       {
-        "text": "\nTrap: Progranulin tempts as a major familial FTD gene, but it was found in 2006 and does not cause ALS; C9orf72, found in 2011, causes both.\n\nReference · Hazzard 8e, p. 990."
+        "text": "\nTrap: TDP-43 type C with progranulin loss tempts because it is also a TDP subtype, but type C is the semantic-variant pattern; C9orf72 FTD-ALS shows type B.\n\nReference · Hazzard 8e, pp. 989–990."
       }
     ],
     "sourceChecked": {
-      "release": "v678",
-      "route": "source-review",
-      "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed.",
-      "locator": "p. 990",
+      "release": "v695",
+      "route": "fix78-harden",
+      "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 63",
+      "locator": "pp. 989–990",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-12T22:36:21+02:00"
+      "changedAt": "2026-12-13T12:00:00+02:00"
     },
     "content_changed": true
   },
@@ -257465,20 +257464,20 @@
     "id": "mcq-27e316127dcfe899105c52d9",
     "sourceIndex": 4780,
     "kind": "practice",
-    "q": "A 70-year-old man has a year of tripping, clumsy fine finger movements, and new slurred speech. Examination shows thenar atrophy with fasciculations together with spasticity and hyperreflexia, and EMG confirms the diagnosis. Which drug has the FDA approved because it extends survival and delays the need for ventilation support in this disease?",
+    "q": "A 70-year-old man has a year of tripping, clumsy fingers, and new slurred speech. He has thenar wasting with fasciculations, together with spastic legs and brisk reflexes; sensation is normal and there is no neck pain. Which test confirms the diagnosis, and what is the leading cause of death in this disease?",
     "o": [
-      "Riluzole",
-      "Donepezil",
-      "Carbidopa-levodopa",
-      "Memantine"
+      "Cervical MRI; cord compression from spondylosis",
+      "EMG; aspiration or respiratory failure",
+      "Nerve conduction alone; autonomic failure",
+      "Muscle biopsy; cardiac arrhythmia"
     ],
-    "c": 0,
+    "c": 1,
     "accepted": [
-      0
+      1
     ],
     "t": "Hazzard",
-    "explanation": "**ALS shows mixed upper motor neuron signs (spasticity, hyperreflexia) and lower motor neuron signs (thenar atrophy, fasciculations), with EMG diagnostic.** Riluzole is FDA approved because it extends survival and delays the need for ventilation support.\n\n**A. Riluzole.** It is the approved drug for ALS.\n**B. Donepezil.** It treats dementia, not motor neuron disease.\n**C. Carbidopa-levodopa.** Carbidopa-levodopa replaces dopamine in parkinsonism; mixed upper and lower motor neuron signs on EMG are ALS, where it has no role.\n**D. Memantine.** It treats Alzheimer disease.\n\nTrap: Carbidopa-levodopa is the reflex answer for a slowly progressive motor disease, but mixed upper and lower motor neuron signs on EMG mean ALS, treated with riluzole.\n\nReference · Hazzard 8e, p. 991.",
-    "ref": "Hazzard 8e Ch 63 · p991",
+    "explanation": "**Amyotrophic lateral sclerosis brings mixed upper motor neuron signs (spasticity, hyperreflexia) and lower motor neuron signs (atrophy, fasciculations); EMG is diagnostic, and aspiration or respiratory failure is the most common cause of death.** Evaluation also rules out alternative causes.\n\n**A. Cervical MRI; cord compression from spondylosis.** Imaging helps exclude other causes, but mixed signs with bulbar involvement and fasciculations point to ALS, which EMG confirms.\n**B. EMG; aspiration or respiratory failure.** EMG is diagnostic, and aspiration or respiratory failure causes most deaths.\n**C. Nerve conduction alone; autonomic failure.** Autonomic failure is not the leading cause of death in ALS.\n**D. Muscle biopsy; cardiac arrhythmia.** Neither is the diagnostic test nor the usual cause of death.\n\nTrap: Cervical MRI for spondylotic compression tempts because myelopathy mixes upper and lower signs, but bulbar slurring is above the neck, and EMG confirms ALS.\n\nReference · Hazzard 8e, p. 991.",
+    "ref": "Hazzard 8e, p. 991",
     "images": [],
     "topic": 6,
     "topics": [
@@ -257495,34 +257494,34 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Riluzole.** It is the approved drug for ALS."
+          "body": ". Cervical MRI; cord compression from spondylosis.** Imaging helps exclude other causes, but mixed signs with bulbar involvement and fasciculations point to ALS, which EMG confirms."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Donepezil.** It treats dementia, not motor neuron disease."
+          "body": ". EMG; aspiration or respiratory failure.** EMG is diagnostic, and aspiration or respiratory failure causes most deaths."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Carbidopa-levodopa.** Carbidopa-levodopa replaces dopamine in parkinsonism; mixed upper and lower motor neuron signs on EMG are ALS, where it has no role."
+          "body": ". Nerve conduction alone; autonomic failure.** Autonomic failure is not the leading cause of death in ALS."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Memantine.** It treats Alzheimer disease."
+          "body": ". Muscle biopsy; cardiac arrhythmia.** Neither is the diagnostic test nor the usual cause of death."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**ALS shows mixed upper motor neuron signs (spasticity, hyperreflexia) and lower motor neuron signs (thenar atrophy, fasciculations), with EMG diagnostic.** Riluzole is FDA approved because it extends survival and delays the need for ventilation support.\n"
+        "text": "**Amyotrophic lateral sclerosis brings mixed upper motor neuron signs (spasticity, hyperreflexia) and lower motor neuron signs (atrophy, fasciculations); EMG is diagnostic, and aspiration or respiratory failure is the most common cause of death.** Evaluation also rules out alternative causes.\n"
       },
       {
         "options": [
@@ -257545,16 +257544,16 @@
         ]
       },
       {
-        "text": "\nTrap: Carbidopa-levodopa is the reflex answer for a slowly progressive motor disease, but mixed upper and lower motor neuron signs on EMG mean ALS, treated with riluzole.\n\nReference · Hazzard 8e, p. 991."
+        "text": "\nTrap: Cervical MRI for spondylotic compression tempts because myelopathy mixes upper and lower signs, but bulbar slurring is above the neck, and EMG confirms ALS.\n\nReference · Hazzard 8e, p. 991."
       }
     ],
     "sourceChecked": {
-      "release": "v675",
-      "route": "source-review",
-      "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed.",
+      "release": "v695",
+      "route": "fix78-harden",
+      "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 63",
       "locator": "p. 991",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-12T22:36:21+02:00"
+      "changedAt": "2026-12-13T12:00:00+02:00"
     },
     "content_changed": true
   },
@@ -257562,20 +257561,20 @@
     "id": "mcq-974196f3bcdd34eefee5e9fb",
     "sourceIndex": 4781,
     "kind": "practice",
-    "q": "An older adult has early gait impairment and backward falls suggesting progressive supranuclear palsy. Which eye-movement finding most specifically supports this diagnosis early in the disease?",
+    "q": "A 71-year-old woman has had repeated unprovoked backward falls for 18 months, stiff neck and trunk, and slowed thinking with apathy. She cannot look down voluntarily, yet when the examiner flexes and extends her head her eyes move fully downward. Her limb tremor is absent. Which interpretation fits?",
     "o": [
-      "Mild upward gaze limitation with normal voluntary downward gaze",
-      "Horizontal saccadic latency with normal velocity and intact vertical gaze",
-      "Downward gaze palsy with a preserved vertical oculocephalic reflex",
-      "Vertical gaze palsy accompanied by early loss of the oculocephalic reflex"
+      "Normal aging, as vertical gaze narrows with age",
+      "A supranuclear downgaze palsy, the hallmark of PSP",
+      "A nuclear palsy, though the reflex is still intact",
+      "Parkinson disease with late backward falls"
     ],
-    "c": 2,
+    "c": 1,
     "accepted": [
-      2
+      1
     ],
     "t": "Hazzard",
-    "explanation": "**Vertical supranuclear gaze palsy is critical to the diagnosis of PSP; downward gaze palsy is more specific because mild upward limitation is normal with aging.** The vertical oculocephalic reflex is preserved early despite the gaze palsy.\n\n**A. Mild upward limitation.** Mild upward limitation is normal with aging.\n**B. Horizontal saccadic latency.** Horizontal saccadic latency with normal velocity is typical of corticobasal degeneration.\n**C. Downward palsy, reflex preserved.** Mild upward limitation occurs with normal aging, so downward gaze palsy is the specific sign, and a preserved oculocephalic reflex shows the palsy is supranuclear.\n**D. Early loss of the reflex.** The oculocephalic reflex is preserved early in PSP.\n\nTrap: Early loss of the oculocephalic reflex sounds like more severe gaze disease, but the reflex is preserved in PSP because the palsy is supranuclear.\n\nReference · Hazzard 8e, pp. 982, 992.",
-    "ref": "Hazzard 8e Ch 63 · p992",
+    "explanation": "**Vertical supranuclear gaze palsy is the hallmark of progressive supranuclear palsy; downward gaze palsy is more specific than upward because mild upward limitation is normal with aging, and the vertical oculocephalic reflex is preserved early.** Repeated unprovoked falls within 3 years are a core feature in the 2017 MDS criteria.\n\n**A. Normal aging, as vertical gaze narrows with age.** Mild upward limitation is normal with age; loss of voluntary downgaze is not.\n**B. A supranuclear downgaze palsy, the hallmark of PSP.** Absent voluntary downgaze with a preserved oculocephalic reflex is supranuclear, the PSP hallmark.\n**C. A nuclear palsy, though the reflex is still intact.** A preserved oculocephalic reflex shows the palsy is supranuclear, as expected early in PSP.\n**D. Parkinson disease with late backward falls.** Loss of voluntary downgaze is not a feature of Parkinson disease, and her falls began early.\n\nTrap: Normal aging, as vertical gaze narrows with age, tempts, but that applies to upward gaze; loss of voluntary downgaze is specific for PSP.\n\nReference · Hazzard 8e, pp. 982, 992; Hoglinger GU et al., Mov Disord 2017, MDS PSP criteria, Table 2.",
+    "ref": "Hazzard 8e, pp. 982, 992; Hoglinger GU et al., Mov Disord 2017, MDS PSP criteria, Table 2",
     "images": [],
     "topic": 6,
     "law": false,
@@ -257585,46 +257584,46 @@
     "source": "drill",
     "drillNumber": 14,
     "sourceChecked": {
-      "release": "v675",
-      "route": "source-review",
-      "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed.",
-      "locator": "p. 992; p. 982",
+      "release": "v695",
+      "route": "fix78-harden",
+      "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 63; Hoglinger GU et al., Mov Disord 2017 (MDS PSP criteria)",
+      "locator": "pp. 982, 992; MDS 2017 Table 2",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-12T22:36:21+02:00"
+      "changedAt": "2026-12-13T12:00:00+02:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Mild upward limitation.** Mild upward limitation is normal with aging."
+          "body": ". Normal aging, as vertical gaze narrows with age.** Mild upward limitation is normal with age; loss of voluntary downgaze is not."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Horizontal saccadic latency.** Horizontal saccadic latency with normal velocity is typical of corticobasal degeneration."
+          "body": ". A supranuclear downgaze palsy, the hallmark of PSP.** Absent voluntary downgaze with a preserved oculocephalic reflex is supranuclear, the PSP hallmark."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Downward palsy, reflex preserved.** Mild upward limitation occurs with normal aging, so downward gaze palsy is the specific sign, and a preserved oculocephalic reflex shows the palsy is supranuclear."
+          "body": ". A nuclear palsy, though the reflex is still intact.** A preserved oculocephalic reflex shows the palsy is supranuclear, as expected early in PSP."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Early loss of the reflex.** The oculocephalic reflex is preserved early in PSP."
+          "body": ". Parkinson disease with late backward falls.** Loss of voluntary downgaze is not a feature of Parkinson disease, and her falls began early."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Vertical supranuclear gaze palsy is critical to the diagnosis of PSP; downward gaze palsy is more specific because mild upward limitation is normal with aging.** The vertical oculocephalic reflex is preserved early despite the gaze palsy.\n"
+        "text": "**Vertical supranuclear gaze palsy is the hallmark of progressive supranuclear palsy; downward gaze palsy is more specific than upward because mild upward limitation is normal with aging, and the vertical oculocephalic reflex is preserved early.** Repeated unprovoked falls within 3 years are a core feature in the 2017 MDS criteria.\n"
       },
       {
         "options": [
@@ -257647,7 +257646,7 @@
         ]
       },
       {
-        "text": "\nTrap: Early loss of the oculocephalic reflex sounds like more severe gaze disease, but the reflex is preserved in PSP because the palsy is supranuclear.\n\nReference · Hazzard 8e, pp. 982, 992."
+        "text": "\nTrap: Normal aging, as vertical gaze narrows with age, tempts, but that applies to upward gaze; loss of voluntary downgaze is specific for PSP.\n\nReference · Hazzard 8e, pp. 982, 992; Hoglinger GU et al., Mov Disord 2017, MDS PSP criteria, Table 2."
       }
     ],
     "content_changed": true
@@ -257656,20 +257655,20 @@
     "id": "mcq-47cb073e7ec63afa3fecf5b9",
     "sourceIndex": 4782,
     "kind": "practice",
-    "q": "An 80-year-old woman with mild cognitive impairment develops new-onset seizures after a spontaneous cortical (lobar) hemorrhage, and MRI shows additional cortical microbleeds. Which underlying pathology is most closely associated with this hemorrhage pattern?",
+    "q": "An 80-year-old woman with mild cognitive impairment and well-controlled hypertension has a first seizure. CT shows a right parietal lobar hemorrhage, and MRI shows several small cortical microbleeds. Which underlying cause is most likely, and why?",
     "o": [
-      "Hypertensive arteriopathy",
-      "Cerebral amyloid angiopathy",
-      "Septic endocarditis emboli",
-      "Intracranial tumor metastasis"
+      "Hypertensive arteriopathy, the commonest bleeding cause",
+      "Cerebral amyloid angiopathy, by the bleed's location",
+      "Metastatic tumor, a common seizure cause in old age",
+      "Septic emboli, which cause many small bleeds"
     ],
     "c": 1,
     "accepted": [
       1
     ],
     "t": "Hazzard",
-    "explanation": "**Cortical (lobar) hemorrhages commonly occur in cerebral amyloid angiopathy, amyloid deposition in small vessels of the brain and meninges; CAA predisposes to microbleeds and larger hemorrhages, and strokes are common causes of seizures in older adults.** Hypertension mainly causes deep hemorrhages.\n\n**A. Hypertensive arteriopathy.** Hypertension causes hemorrhages in deep brain structures.\n**B. Cerebral amyloid angiopathy.** Lobar hemorrhage with cortical microbleeds fits.\n**C. Septic emboli.** These follow endocarditis and do not explain lobar bleeding with microbleeds.\n**D. Metastasis.** Tumors cause seizures but not this hemorrhage pattern.\n\nTrap: Hypertensive arteriopathy tempts as the commonest cause of intracerebral hemorrhage, but it bleeds in deep structures; lobar hemorrhage with cortical microbleeds points to amyloid angiopathy.\n\nReference · Hazzard 8e, pp. 993–994.",
-    "ref": "Hazzard 8e Ch 63 · p994",
+    "explanation": "**Cortical, lobar hemorrhages commonly occur in cerebral amyloid angiopathy, in which amyloid deposits in small vessels of the brain and leptomeninges predispose to microbleeds and larger hemorrhages; hypertension mainly causes deep hemorrhages.** Strokes are common causes of seizures in older adults.\n\n**A. Hypertensive arteriopathy, the commonest bleeding cause.** Hypertension usually causes deep hemorrhages, not lobar ones with cortical microbleeds.\n**B. Cerebral amyloid angiopathy, by the bleed's location.** Lobar hemorrhage with cortical microbleeds in an older adult with cognitive impairment fits it.\n**C. Metastatic tumor, a common seizure cause in old age.** Tumors cause seizures, but the imaging shows a lobar bleed with microbleeds, not a mass.\n**D. Septic emboli, which cause many small bleeds.** She has no fever or source.\n\nTrap: Hypertensive arteriopathy tempts because hypertension is a common cause of brain hemorrhage, but it causes deep bleeds; lobar bleeding with cortical microbleeds points to amyloid angiopathy.\n\nReference · Hazzard 8e, pp. 993–994.",
+    "ref": "Hazzard 8e, pp. 993–994",
     "images": [],
     "topic": 6,
     "law": false,
@@ -257679,12 +257678,12 @@
     "source": "drill",
     "drillNumber": 15,
     "sourceChecked": {
-      "release": "v678",
-      "route": "source-review",
-      "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed.",
-      "locator": "p. 994",
+      "release": "v695",
+      "route": "fix78-harden",
+      "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 63",
+      "locator": "pp. 993–994",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-12T22:36:21+02:00"
+      "changedAt": "2026-12-13T12:00:00+02:00"
     },
     "content_changed": true,
     "optionRationales": [
@@ -257692,34 +257691,34 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Hypertensive arteriopathy.** Hypertension causes hemorrhages in deep brain structures."
+          "body": ". Hypertensive arteriopathy, the commonest bleeding cause.** Hypertension usually causes deep hemorrhages, not lobar ones with cortical microbleeds."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Cerebral amyloid angiopathy.** Lobar hemorrhage with cortical microbleeds fits."
+          "body": ". Cerebral amyloid angiopathy, by the bleed's location.** Lobar hemorrhage with cortical microbleeds in an older adult with cognitive impairment fits it."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Septic emboli.** These follow endocarditis and do not explain lobar bleeding with microbleeds."
+          "body": ". Metastatic tumor, a common seizure cause in old age.** Tumors cause seizures, but the imaging shows a lobar bleed with microbleeds, not a mass."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Metastasis.** Tumors cause seizures but not this hemorrhage pattern."
+          "body": ". Septic emboli, which cause many small bleeds.** She has no fever or source."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Cortical (lobar) hemorrhages commonly occur in cerebral amyloid angiopathy, amyloid deposition in small vessels of the brain and meninges; CAA predisposes to microbleeds and larger hemorrhages, and strokes are common causes of seizures in older adults.** Hypertension mainly causes deep hemorrhages.\n"
+        "text": "**Cortical, lobar hemorrhages commonly occur in cerebral amyloid angiopathy, in which amyloid deposits in small vessels of the brain and leptomeninges predispose to microbleeds and larger hemorrhages; hypertension mainly causes deep hemorrhages.** Strokes are common causes of seizures in older adults.\n"
       },
       {
         "options": [
@@ -257742,7 +257741,7 @@
         ]
       },
       {
-        "text": "\nTrap: Hypertensive arteriopathy tempts as the commonest cause of intracerebral hemorrhage, but it bleeds in deep structures; lobar hemorrhage with cortical microbleeds points to amyloid angiopathy.\n\nReference · Hazzard 8e, pp. 993–994."
+        "text": "\nTrap: Hypertensive arteriopathy tempts because hypertension is a common cause of brain hemorrhage, but it causes deep bleeds; lobar bleeding with cortical microbleeds points to amyloid angiopathy.\n\nReference · Hazzard 8e, pp. 993–994."
       }
     ]
   },
