@@ -2,10 +2,31 @@
   "schema": 1,
   "releases": [
     {
-      "version": "v733",
-      "date": "2026-12-13",
+      "version": "v736",
+      "date": "2026-12-14",
       "changes": [
         "Questions for Thyroid Diseases, Valvular Heart Disease, Sleep Disorders, Back Pain and Spinal Stenosis: rewritten so every choice explains why it is right or wrong."
+      ]
+    },
+    {
+      "version": "v735",
+      "date": "2026-12-14",
+      "changes": [
+        "Chapters 32, 36, 37, 40, 41, 48, 54, 71 and 91: 91 questions to the question standard"
+      ]
+    },
+    {
+      "version": "v734",
+      "date": "2026-12-14",
+      "changes": [
+        "Chapters 17, 18, 20, 21, 24, 25, 26, 28 and 29: 70 questions to the question standard"
+      ]
+    },
+    {
+      "version": "v733",
+      "date": "2026-12-14",
+      "changes": [
+        "Chapters 84, 11, 64, 70, 72, 94, 3, 35, 33, 66 and 8: 140 questions to the question standard; vaccine lines follow the Israeli Ministry schedule"
       ]
     },
     {
