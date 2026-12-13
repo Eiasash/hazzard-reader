@@ -2,6 +2,13 @@
   "schema": 1,
   "releases": [
     {
+      "version": "v683",
+      "date": "2026-12-13",
+      "changes": [
+        "Harder Delirium practice questions: 45 Chapter 58 items are now full clinical cases with evenly matched choices, each fact checked against the book or the cited study."
+      ]
+    },
+    {
       "version": "v682",
       "date": "2026-12-13",
       "changes": [
