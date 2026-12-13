@@ -2,6 +2,13 @@
   "schema": 1,
   "releases": [
     {
+      "version": "v694",
+      "date": "2026-12-13",
+      "changes": [
+        "39 Parkinson disease practice questions are now board-level clinical cases that turn on the book's thresholds, criteria and drug details, with every choice named exactly as shown."
+      ]
+    },
+    {
       "version": "v693",
       "date": "2026-12-13",
       "changes": [
