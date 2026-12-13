@@ -26,7 +26,7 @@ A foundational geriatric rule guides clinical assessment. **Virtually any new sy
 
 ### Care settings and undisclosed supplements
 
-Older adults carry markedly higher risk of ADEs requiring outpatient, emergency department (ED), or hospital care. In nursing homes, ADE incidence approaches **10 per 100 resident-months**. This figure is conservative because preventable events are strictly defined.
+Older adults carry markedly higher risk of ADEs requiring outpatient, emergency department (ED), or hospital care. In nursing homes, ADE incidence approaches **10 per 100 resident-months**. This figure is probably conservative because preventable events were strictly defined.
 
 Older adults frequently take herbal products and supplements, such as ginseng, *Ginkgo biloba* extract, and glucosamine. In one survey, **almost 75%** of patients did not tell their physician about unconventional therapies.
 
@@ -90,16 +90,16 @@ Created in 1991, the Beers Criteria were updated in 2019 by 13 American Geriatri
 | --- | --- | --- |
 | **Anticoagulants & antiplatelets** | Avoid starting **warfarin** for nonvalvular atrial fibrillation (NVAF) or venous thromboembolism (VTE); avoid **rivaroxaban** for long-term NVAF/VTE; avoid primary-prevention **aspirin**; caution with dabigatran, prasugrel, and ticagrelor (especially ≥75 years; consider prasugrel 5 mg) | Prefer **apixaban**; continue stable warfarin if international normalized ratio (INR) time in therapeutic range (TTR) >70%; once-daily rivaroxaban adherence exception; keep aspirin for secondary prevention |
 | **Cardiovascular drugs** | Avoid **clonidine** and central alpha-agonists (e.g. guanfacine) first-line for hypertension; avoid nonselective alpha-1 blockers (doxazosin, prazosin, terazosin) for hypertension, immediate-release nifedipine, first-line amiodarone for atrial fibrillation (unless heart failure or marked left ventricular hypertrophy), and **digoxin** first-line or **>0.125 mg daily** | Use caution when withdrawing digoxin in heart failure with reduced ejection fraction (HFrEF) |
-| **Diabetes & endocrine** | Avoid **all sulfonylureas** (glipizide, gliclazide, glimepiride, glyburide); avoid **sliding-scale insulin** without basal insulin; avoid desmopressin for nocturia, systemic estrogens, and **megestrol** for weight loss (1 in 12 gains weight 23 dies) | Maximize metformin, then sodium-glucose cotransporter-2 (SGLT2) inhibitors (watch month-1 urogenital infections and euglycemic ketoacidosis), glucagon-like peptide-1 (GLP-1) agonists, or dipeptidyl peptidase-4 (DPP-4) inhibitors; use basal insulin; low-dose vaginal estrogen for urinary tract infection (UTI) prevention; feeding support for weight loss (mirtazapine only if depressed) |
-| **CNS, sleep & anticholinergics** | Avoid first-generation antihistamines (diphenhydramine, hydroxyzine, doxylamine, meclizine, promethazine), anticholinergic antidepressants (amitriptyline, nortriptyline, imipramine, clomipramine, desipramine, **doxepin >6 mg/day**, paroxetine), benztropine, trihexyphenidyl, **all benzodiazepines**, Z-drugs (zolpidem, eszopiclone, zaleplon), barbiturates, and skeletal muscle relaxants (SMRs; cyclobenzaprine, methocarbamol, carisoprodol, orphenadrine); caution with bladder antimuscarinics (**oxybutynin** highest cognitive risk) | Diphenhydramine only for severe allergy; second/third-generation antihistamines (fexofenadine); benzodiazepine exceptions (seizures, rapid eye movement [REM] sleep behavior disorder, withdrawal, severe generalized anxiety, anesthesia); baclofen/tizanidine for spasticity; cognitive behavioral therapy for insomnia (CBT-I) first-line, then low-dose doxepin (3–6 mg), orexin antagonists (daridorexant, lemborexant, suvorexant), or ramelteon (insufficient evidence for trazodone, mirtazapine, melatonin); beta-3 agonists for overactive bladder; escitalopram, sertraline, venlafaxine, duloxetine, buspirone, or pregabalin for anxiety |
+| **Diabetes & endocrine** | Avoid **all sulfonylureas** (glipizide, gliclazide, glimepiride, glyburide); avoid **sliding-scale insulin** without basal insulin; avoid desmopressin for nocturia, systemic estrogens, and **megestrol** for weight loss (minimal weight effect; raises thrombotic events and possibly death) | Maximize metformin, then sodium-glucose cotransporter-2 (SGLT2) inhibitors (watch month-1 urogenital infections and euglycemic ketoacidosis), glucagon-like peptide-1 (GLP-1) agonists, or dipeptidyl peptidase-4 (DPP-4) inhibitors; use basal insulin; low-dose vaginal estrogen for urinary tract infection (UTI) prevention; feeding support for weight loss (mirtazapine only if depressed) |
+| **Central nervous system (CNS), sleep & anticholinergics** | Avoid first-generation antihistamines (diphenhydramine, hydroxyzine, doxylamine, meclizine, promethazine), anticholinergic antidepressants (amitriptyline, nortriptyline, imipramine, clomipramine, desipramine, **doxepin >6 mg/day**, paroxetine), benztropine, trihexyphenidyl, **all benzodiazepines**, Z-drugs (zolpidem, eszopiclone, zaleplon), barbiturates, and skeletal muscle relaxants (SMRs; cyclobenzaprine, methocarbamol, carisoprodol, orphenadrine); caution with bladder antimuscarinics (**oxybutynin** highest cognitive risk) | Diphenhydramine only for severe allergy; second/third-generation antihistamines (fexofenadine); benzodiazepine exceptions (seizures, rapid eye movement [REM] sleep behavior disorder, withdrawal, severe generalized anxiety, anesthesia); baclofen/tizanidine for spasticity; cognitive behavioral therapy for insomnia (CBT-I) first-line, then low-dose doxepin (3–6 mg), orexin antagonists (daridorexant, lemborexant, suvorexant), or ramelteon (insufficient evidence for trazodone, mirtazapine, melatonin); beta-3 agonists for overactive bladder; escitalopram, sertraline, venlafaxine, duloxetine, buspirone, or pregabalin for anxiety |
 | **Antipsychotics** | Avoid except for approved uses: schizophrenia, **bipolar disorder**, Parkinson disease psychosis, adjunctive major depression, or short-term antiemetics (dementia-independent mortality risk added 2023) | For behavioral and psychological symptoms of dementia (BPSD) or delirium, use only if nonpharmacologic care (e.g. AGS CoCare: Hospital Elder Life Program [HELP]) fails and substantial harm threatens; in dementia with Lewy bodies (DLB) and Parkinson disease, avoid metoclopramide, prochlorperazine, promethazine, and all antipsychotics except **clozapine, pimavanserin, and quetiapine** |
 | **Gastrointestinal & pain** | Avoid scheduled **proton pump inhibitors (PPIs) >8 weeks** without high-risk/maintenance indication; avoid metoclopramide (>12 weeks except gastroparesis), chronic oral non-cyclooxygenase-2 (COX-2)-selective nonsteroidal anti-inflammatory drugs (NSAIDs) (or short-term with steroids/anticoagulants/antiplatelets), indomethacin, ketorolac, meperidine, and oral mineral oil | PPI exceptions: chronic NSAIDs/corticosteroids, erosive esophagitis, Barrett esophagus, hypersecretion, failed taper or histamine-2 receptor antagonist (H2RA); use PPI or misoprostol gastroprotection if NSAIDs unavoidable; lifestyle measures, alginate (2-hour drug separation), and nighttime H2RAs for gastroesophageal reflux disease (GERD) |
 
 **How to read AGS Beers high-risk drug classes**
 
 - **2023 major shifts:** avoid starting **warfarin** and avoid long-term **rivaroxaban** (prefer apixaban; continue stable warfarin if TTR >70%); avoid **all sulfonylureas** and **primary-prevention aspirin**; avoid scheduled **PPIs >8 weeks** without a maintenance indication.
-- **CNS & antipsychotic rule:** avoid benzodiazepines, Z-drugs, 1st-gen antihistamines, paroxetine, doxepin >6 mg/d, and SMRs; in Parkinson disease/DLB, only **clozapine, pimavanserin, and quetiapine** are acceptable antipsychotics.
-- **Cardiovascular caps:** avoid digoxin first-line or **>0.125 mg/day**, clonidine, peripheral alpha-1 blockers for HTN, and immediate-release nifedipine.
+- **CNS & antipsychotic rule:** avoid benzodiazepines, Z-drugs, first-generation antihistamines, paroxetine, doxepin >6 mg/d, and SMRs; in Parkinson disease/DLB, only **clozapine, pimavanserin, and quetiapine** are acceptable antipsychotics.
+- **Cardiovascular caps:** avoid digoxin first-line or **>0.125 mg/day**, clonidine, peripheral alpha-1 blockers for hypertension, and immediate-release nifedipine.
 
 **Clozapine** carries agranulocytosis risk and requires weekly blood draws for the first 6 months. Olanzapine and quetiapine become anticholinergic at higher doses. Typical antipsychotics, such as haloperidol, carry high extrapyramidal symptom (EPS) risk. Additional clozapine harms include:
 
@@ -136,9 +136,9 @@ Continue long-term PPI therapy when a definitive high-risk indication exists. Ke
 
 **How to read Beers condition, interaction, and renal rules**
 
-- **Drug–disease rules:** avoid NSAIDs/pioglitazone/dronedarone in symptomatic HF; avoid **all opioids**, steroids, H2RAs, anticholinergics, and benzos in delirium; avoid CNS-active drugs after falls/fractures.
-- **High-risk combinations:** avoid **≥3 CNS-active drugs**, opioids + benzos/gabapentinoids, ≥2 anticholinergics, and ≥2 RAS inhibitors (or + K-sparing diuretic) in CKD ≥3a.
-- **Renal thresholds & 2023 trap:** avoid **baclofen** at eGFR <60, and avoid nitrofurantoin, dabigatran, NSAIDs, and ER tramadol at CrCl **<30 mL/min**; **apixaban** CrCl <25 restriction was **removed** in 2023.
+- **Drug–disease rules:** avoid NSAIDs/pioglitazone/dronedarone in symptomatic heart failure; avoid **all opioids**, steroids, H2RAs, anticholinergics, and benzodiazepines in delirium; avoid CNS-active drugs after falls/fractures.
+- **High-risk combinations:** avoid **≥3 CNS-active drugs**, opioids + benzodiazepines/gabapentinoids, ≥2 anticholinergics, and ≥2 RAS inhibitors (or + potassium-sparing diuretic) in CKD ≥3a.
+- **Renal thresholds & 2023 trap:** avoid **baclofen** at eGFR <60, and avoid nitrofurantoin, dabigatran, NSAIDs, and extended-release tramadol at CrCl **<30 mL/min**; **apixaban** CrCl <25 restriction was **removed** in 2023.
 
 ### STOPP/START and anticholinergic burden
 
@@ -146,7 +146,7 @@ Developed in Ireland in 2008, STOPP flags drug interactions, fall-risk drugs, an
 
 STOPP version 2 (2015) includes 80 criteria plus Section A rules against unindicated, prolonged, or duplicate drugs. Version 3 (2023) grew **66.7%** from version 2's 114 criteria. It now totals 190 criteria: 133 STOPP and 57 START.
 
-Assessing **cumulative anticholinergic burden** predicts confusion, urinary retention, and constipation better than single-drug checks. The Drug Burden Index (DBI) is widely used in community studies. Higher Anticholinergic Risk Scale (ARS) scores correlate with falls, confusion, dry mouth, and constipation in care homes and hospitals.
+Assessing **cumulative anticholinergic burden** predicts confusion, urinary retention, and constipation better than single-drug checks. The Drug Burden Index (DBI) is widely used in community studies. The Anticholinergic Risk Scale (ARS) is used more in care homes and hospitals; in one primary care study, higher ARS scores were linked to falls, confusion, dry mouth, and constipation.
 
 ### High-risk ADE classes and drug-induced lupus
 
@@ -159,7 +159,7 @@ Over 100 medications have been implicated in DIL. Alongside hydralazine and proc
 - Antihypertensives and antiarrhythmics: methyldopa, quinidine
 - Antiseizure and psychiatric drugs: carbamazepine, phenytoin, chlorpromazine
 - Anti-infectives and anti-inflammatory agents: isoniazid, minocycline, sulfasalazine, penicillamine
-- Biologics: tumor necrosis factor (TNF) antagonists and interferon-alpha
+- Also linked, though not among the strongest: tumor necrosis factor (TNF) antagonists and interferon-alpha (autoantibodies are common; clinical lupus is uncommon)
 
 <p class="section-sources">Sources: <a href="?chapter=22#p303">Hazzard pp. 303–304</a> (Table 22-1), <a href="?chapter=60#p928">Ch. 60 p. 928</a> (Table 60-8), <a href="?chapter=83#p1287">Ch. 83 p. 1287</a>, <a href="?chapter=85#p1322">Ch. 85 pp. 1322–1323</a>, <a href="?chapter=101#p1624">Ch. 101 pp. 1624–1625</a></p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-1003c2e78dcf195a31c9d5a2,mcq-a542a3a627e208dabd1e6265,mcq-2d928ababba95770cc9cd5c7,mcq-5148c45e20a14edc6b3c205b,mcq-55806966640834d88ff96fbd,mcq-13327a29535d18ffb684c32a,mcq-d9dad11b70ff02c71e9f53e4,mcq-96e73d093ad671f5ad7ae40e">Asked 8x · 2026, 2025, 2022, 2021, 2020</a></p>
@@ -211,7 +211,7 @@ Optimal prescribing balances avoiding inappropriate drugs ("errors of commission
 
 Underuse means failing to start an effective therapy with a favorable benefit-to-risk ratio. This gap is often obscured because randomized controlled trials (RCTs) underrepresent frail older adults. The **START criteria** detect prescribing omissions in 23% of primary care patients. Omissions reach 42%–66% in hospitalized older adults and 42%–44% in nursing-home residents.
 
-Disease-specific guidelines also document underuse across several common conditions. These guidelines omit life expectancy and lag time to benefit. Documented underuse conditions include:
+Disease-specific guidelines also document underuse across several common conditions. Most of these guidelines omit life expectancy and lag time to benefit. Documented underuse conditions include:
 
 - Heart failure and myocardial infarction
 - Osteoporotic fractures
@@ -229,7 +229,7 @@ The **Holmes framework** balances polypharmacy across four practical domains. Cl
 
 In advanced dementia, quality of life leads care decisions. Deprescribing preventive agents such as statins reduces pill burden, interactions, and ADEs. A trial in patients with **≤1 year** life expectancy tested statin withdrawal. Stopping statins improved quality of life without increasing cardiovascular events.
 
-In SPRINT (2015), a **systolic blood pressure (SBP) target <120 mm Hg** reduced all-cause mortality in high-risk adults aged ≥75 years. SPRINT excluded diabetes, prior stroke, heart failure, and standing SBP <110 mm Hg. Intensifying antihypertensives during hospitalization is hazardous and can precipitate syncope and falls.
+In SPRINT (Systolic Blood Pressure Intervention Trial, 2015), a **systolic blood pressure (SBP) target <120 mm Hg** reduced all-cause mortality in high-risk adults aged ≥75 years. SPRINT excluded diabetes, prior stroke, heart failure, and standing SBP <110 mm Hg. Intensifying antihypertensives during hospitalization is hazardous and can precipitate syncope and falls.
 
 Applying `<120 mm Hg` broadly without assessing frailty risks harm. Exercise caution below **140 mm Hg** in five patient groups:
 
@@ -247,7 +247,7 @@ Long-term care (LTC) residents are disproportionately older women, adults of adv
 
 Antipsychotic prescribing varies sharply across nursing homes. Highest-prescribing facilities show **more than double** the rates and threefold higher dispensing odds regardless of indication. Both conventional and atypical antipsychotics raise mortality in dementia-related behavioral disorders. Reserve them strictly for clear risk of harm, and reassess often to taper toward nonpharmacologic care.
 
-A 9-month study across two academic LTC facilities in Ontario and Connecticut examined 815 ADEs. Over 40% of all events (N = 318) and **70%** of fatal or life-threatening ADEs were preventable. Confusion, oversedation, delirium, and bleeding were the commonest preventable presentations.
+A 9-month study across two academic LTC facilities in Ontario and Connecticut examined 815 ADEs. In that study 318 of the 815 events (39%) were preventable; extrapolating from it, more than 40% of all ADEs and **70%** of fatal or life-threatening ADEs may be preventable. Confusion, oversedation, delirium, and bleeding were the commonest preventable presentations.
 
 **Drug classes driving long-term care adverse events**
 
@@ -274,9 +274,9 @@ Errors occurred chiefly at ordering and monitoring rather than dispensing or adm
 
 Clinical trials routinely exclude older adults, particularly women, frail patients, and multimorbid adults. This exclusion limits guideline applicability. A review of guidelines for nine chronic diseases found major gaps. Those guidelines failed to address multimorbidity, medication burden, patient goals, or preferences.
 
-Single-disease guidelines create heavy polypharmacy for a hypothetical 79-year-old with five conditions. Those conditions are osteoporosis, osteoarthritis, type 2 diabetes, hypertension, and COPD. Following every guideline yields **12 medications**, often at excessive doses for older women.
+Single-disease guidelines create heavy polypharmacy for a hypothetical 79-year-old with five conditions. Those conditions are osteoporosis, osteoarthritis, type 2 diabetes, hypertension, and COPD. Following every guideline yields **12 medications**, possibly at inappropriately high doses, particularly for older women.
 
-Trials exclude older adults through explicit age cutoffs or implicit criteria. Implicit criteria target function, cognition, polypharmacy, cardiac comorbidity, and reduced life expectancy. Screening costs, timelines, and clinician bias also restrict enrollment. As a result, trials omit key patient outcomes such as mobility and quality of life.
+Trials exclude older adults through explicit age cutoffs or implicit criteria. Implicit criteria target function, cognition, polypharmacy, cardiac comorbidity, and reduced life expectancy. Screening costs, timelines, and clinician bias also restrict enrollment. These trials also usually lacked geriatric outcomes such as function, mobility, and quality of life.
 
 ### Pharmacoepidemiology and sex differences
 
@@ -297,11 +297,11 @@ Clinically, SGLT2 inhibitors appear less effective against major adverse cardiac
 
 ## Practical barriers, medication reconciliation, nonpharmacologic care, and deprescribing
 
-High out-of-pocket costs cause multimorbid older adults in fair-to-poor health to skip doses or leave prescriptions unfilled. In Israel, **Ministry of Health (MoH)** discounts cover citizens aged ≥72 years and old-age pension recipients with income supplements. Health maintenance organization (HMO)-specific rules appear on the Kol Habriut portal. Recommended low-dose strengths, such as low-dose thiazides and lower female doses, are often unavailable commercially.
+High out-of-pocket costs cause multimorbid older adults in fair-to-poor health to skip doses or leave prescriptions unfilled. In Israel, **Ministry of Health (MoH)** discounts cover citizens aged ≥72 years and old-age pension recipients with income supplements. Health maintenance organization (HMO)-specific rules appear on the Kol Habriut portal. Recommended low-dose strengths, such as low-dose thiazides and lower female doses, may not be manufactured or available.
 
 ### Medication review and reconciliation
 
-Regular **medication review** improves prescribing quality, though RCT effects on drug counts and costs vary. Direct consulting pharmacist–patient contact outperforms physician-only notes. Patients often resist tapering psychoactive medications.
+Regular **medication review** is required, but RCTs report mixed results, with few significant changes in drug use or costs. Direct consulting pharmacist–patient contact appeared more effective than recommendations sent only to the physician. In one intervention study, patients resisted reducing medications, particularly psychoactive drugs.
 
 **Medication reconciliation** records each drug's name, dose, frequency, and route. It follows five core steps:
 
@@ -311,13 +311,13 @@ Regular **medication review** improves prescribing quality, though RCT effects o
 - Make clinical decisions.
 - Share the updated list.
 
-Care transitions carry high risk for medication harm. Medication changes caused ADEs in **20%** of hospital-to-nursing-home transfers. Among 325 older adults discharged home, 25% suffered ADEs, and half were preventable. Pre-surgical pharmacy-technician histories cut potential ADEs by 80% within 3 months.
+Care transitions carry high risk for medication harm. Medication changes caused ADEs in **20%** of hospital-to-nursing-home transfers. Among 325 older adults discharged home, 25% suffered ADEs, and half were preventable. At one hospital, pharmacy-technician medication histories before surgery cut potential ADEs by 80% within 3 months.
 
 ### Nonpharmacologic care and deprescribing
 
 Always attempt **nonpharmacologic care** before starting drugs with serious harms. For osteoarthritis, start with gentle exercise and weight reduction. Use topical NSAIDs or acetaminophen before oral NSAIDs.
 
-Topical diclofenac gel is strongly recommended for knee and hand osteoarthritis. Both 2026 American College of Rheumatology (ACR) and 2025 AGS guidelines endorse it. Alternatives to opioids include capsaicin, lidocaine, SNRIs, or gabapentinoids. For BPSD, prioritize caregiver education, problem-solving training, and trigger-targeted nighttime routines.
+Topical diclofenac gel is strongly recommended for knee and hand osteoarthritis. Both 2026 American College of Rheumatology (ACR) and 2025 AGS guidelines endorse it. For neuropathic pain, AGS 2025 suggests SNRIs or gabapentinoids instead of tricyclic antidepressants; topical capsaicin or lidocaine suit either pain type. For BPSD, prioritize caregiver education, problem-solving training, and trigger-targeted nighttime routines.
 
 ### Deprescribing evidence and pitfalls
 
@@ -365,7 +365,7 @@ Individualized HbA1c targets reflect health status and life expectancy. The **20
 | Patient health tier | AGS target | 2026 ADA standard |
 | --- | --- | --- |
 | **Healthy older adults** | **7%–7.5%** | **<7.0%–7.5%** (<53–58 mmol/mol) |
-| **Moderate comorbidity / complex health** (life expectancy <10 years, multiple chronic illnesses, ≥2 ADL impairments, or mild-to-moderate cognitive impairment) | **7.5%–8%** | **<8.0%** (<64 mmol/mol) |
+| **Moderate comorbidity / complex health** (life expectancy <10 years, multiple chronic illnesses, ≥2 activities of daily living (ADL) impairments, or mild-to-moderate cognitive impairment) | **7.5%–8%** | **<8.0%** (<64 mmol/mol) |
 | **Multiple comorbidities / very complex or LTC** | **8%–9%** | Avoid HbA1c reliance; prevent hypoglycemia and symptomatic hyperglycemia |
 
 **How to read glycemic targets by health tier**
@@ -374,7 +374,7 @@ Individualized HbA1c targets reflect health status and life expectancy. The **20
 - **Complex / moderate comorbidity tier:** relax to **7.5%–8%** (ADA <8.0%) when life expectancy is <10 years, ≥2 ADL limits, or mild-to-moderate cognitive impairment exist.
 - **Very complex / LTC tier:** AGS allows **8%–9%**, and 2026 ADA drops reliance on HbA1c altogether to prioritize avoiding hypoglycemia and symptomatic hyperglycemia.
 
-**AGS Choosing Wisely** advises avoiding first-line antipsychotics, megestrol, and benzodiazepines, which can more than double crashes, falls, and hip fractures. Alongside glycemic de-intensification, it sets six further restraint benchmarks:
+**AGS Choosing Wisely** advises avoiding first-line antipsychotics and megestrol, and avoiding benzodiazepines and other sedative-hypnotics, which can more than double crashes, falls, and hip fractures. Alongside glycemic de-intensification, it sets six further restraint benchmarks:
 
 - **Feeding tubes in advanced dementia:** Offer careful oral assisted hand-feeding instead of percutaneous tubes. Tubes increase agitation, physical or chemical restraints, and pressure ulcers.
 - **Asymptomatic bacteriuria:** Do not treat without specific urinary symptoms. Screen and treat only before urologic procedures expecting mucosal bleeding.
@@ -396,26 +396,26 @@ Individualized HbA1c targets reflect health status and life expectancy. The **20
 
 | Number | What it means | Asked? |
 | --- | --- | --- |
-| >8 weeks | Scheduled PPI limit unless high-risk indication (Beers) | 2022 |
+| >8 weeks | Scheduled proton pump inhibitor (PPI) limit unless high-risk indication (Beers) | 2022 |
 | >200 mg/day | Hydralazine dose with highest drug-induced lupus risk | 2022 |
-| ≥1 year (~2×) | PPI duration raising fracture risk; ~2× *C. difficile* risk | 2022 |
-| Weekly × 6 mo | Clozapine CBC monitoring (1%–2% agranulocytosis risk) | 2021 |
-| <500 / 500–999 /µL | Severe / moderate neutropenia ANC cutoffs (mild 1,000–1,499/µL) | 2021 |
-| ~1/3 | Advanced dementia patients developing dysphagia (prefer hand feeding) | 2020 |
+| ≥1 year (~2×) | PPI duration raising fracture risk; ~2× *Clostridioides difficile* risk | 2022 |
+| Weekly × 6 mo | Clozapine blood counts in the first 6 months (agranulocytosis in about 1%–2%) | 2021 |
+| <500 / 500–999 /µL | Severe / moderate neutropenia by absolute neutrophil count (ANC) (mild 1,000–1,499/µL; standard grading, not in Hazzard) | 2021 |
+| ~1/3 | Advanced dementia patients developing dysphagia (2020 exam stem, not in Hazzard); prefer careful hand feeding | 2020 |
 | >0.125 mg/day | Digoxin dose limit to avoid per Beers Criteria | — |
-| ≥3 CNS-active drugs | Beers threshold to avoid (falls and fracture risk) | — |
+| ≥3 CNS-active drugs | Beers threshold of central nervous system (CNS)-active drugs to avoid (falls and fracture risk) | — |
 | ≤6 mg/day | Maximum doxepin dose allowed for insomnia (Beers) | — |
 | >70% TTR | Warfarin time in therapeutic range to consider continuing | — |
-| eGFR <60 mL/min | Renal cutoff to avoid baclofen (encephalopathy risk) | — |
-| CrCl <30 mL/min | Cutoff to avoid NSAIDs, nitrofurantoin, dabigatran, K-sparing diuretics | — |
-| <120 mm Hg SBP | Intensive BP target benefiting fit adults aged ≥75 years | — |
-| <140 mm Hg SBP | Lower BP cautiously if age >80, frail, or orthostatic | — |
-| 7.0%–7.5% HbA1c | Glycemic target for healthy older adults | — |
-| <8.0% / 8%–9% HbA1c | Complex-adult target; relaxed range (avoid HbA1c in LTC) | — |
+| eGFR <60 mL/min | Estimated glomerular filtration rate (eGFR) cutoff to avoid baclofen (encephalopathy risk) | — |
+| CrCl <30 mL/min | Creatinine clearance (CrCl) cutoff to avoid nonsteroidal anti-inflammatory drugs (NSAIDs), nitrofurantoin, dabigatran, potassium-sparing diuretics | — |
+| <120 mm Hg SBP | Intensive systolic blood pressure (SBP) target that lowered all-cause death in high-cardiovascular-risk adults aged ≥75 years | — |
+| <140 mm Hg SBP | Lower blood pressure cautiously if age >80, frail, or orthostatic | — |
+| 7.0%–7.5% HbA1c | Hemoglobin A1c (HbA1c) target for healthy older adults | — |
+| <8.0% / 8%–9% HbA1c | Complex-adult target; relaxed range (avoid relying on HbA1c in long-term care) | — |
 | 12 weeks | Cholinesterase inhibitor trial period before reassessing response | — |
 | 90 days | Typical antipsychotic or clozapine window raising anti-Parkinson starts >5-fold | — |
 | <10 years | Life expectancy below which cancer screening is discouraged | — |
-| ≥9 medications/day | Daily drug burden in nearly half of LTC residents | — |
+| ≥9 medications/day | Daily drug burden in nearly half of long-term care residents | — |
 | Weight loss | Stop appetite-suppressing drugs first; avoid megestrol and prefer hand feeding in advanced dementia | 2020 |
 
 <p class="section-sources">Sources: <a href="?chapter=22#p301">Hazzard pp. 301–315</a></p>

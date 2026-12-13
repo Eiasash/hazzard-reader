@@ -18,9 +18,9 @@ Isolated acute evaluation (<a href="?chapter=15#book-figure-15-1">Figure 15-1A</
 - Emotional status
 - Bioethical considerations
 
-The Geriatric Emergency Department Guidelines underpin Geriatric Emergency Department Accreditation (GEDA). The American College of Emergency Physicians (ACEP) launched GEDA in 2018. The program has accredited nearly 300 emergency departments worldwide. Accreditation requires hospital-wide quality improvement and transdisciplinary coordination.
+The Geriatric Emergency Department Guidelines underpin Geriatric Emergency Department Accreditation (GEDA). The American College of Emergency Physicians (ACEP) launched GEDA in 2018. The program has accredited nearly 300 emergency departments worldwide. Accreditation requires hospital-wide quality improvement that often needs transdisciplinary coordination.
 
-ACEP and the American Geriatrics Society (AGS) endorse GEDA. The Emergency Nurses Association (ENA) and Society for Academic Emergency Medicine (SAEM) also endorse it. The Geriatric Emergency Department Collaborative (GEDC) provides a shared learning network. *Silver Book II* synthesizes multidisciplinary acute-care practices.
+ACEP and the American Geriatrics Society (AGS) endorsed the Geriatric Emergency Department Guidelines in 2013. The Society for Academic Emergency Medicine (SAEM) also endorsed them, and the Emergency Nurses Association (ENA) co-issued them (Rosenberg et al. 2014). The Geriatric Emergency Department Collaborative (GEDC) provides a shared learning network. *Silver Book II* synthesizes multidisciplinary acute-care practices.
 
 ### Acute workload and GEDA requirements
 
@@ -35,13 +35,11 @@ National Israeli utilization data highlight the growing geriatric workload in ac
 | Share of general hospital admissions ≥65 years (2023) | **38.8%** (**44.0%** in internal medicine) |
 | Longest inpatient lengths of stay | Bone marrow transplantation, acute geriatrics, coronavirus disease 2019 (COVID-19) intensive care unit (ICU) |
 
-> Current practice (not the book): Geriatric Emergency Department Guidelines 2.0 gives conditional delirium-screening recommendations. The 2025 American Psychiatric Association guideline favors nonpharmacologic prevention and advises against routine antipsychotics.
-
 <a id="p208"></a>
 
 A geriatric-friendly room alone is inadequate. **Continuing medical education (CME), matched interdisciplinary staffing, and syndrome-specific protocols matter more than physical space.**
 
-Under GEDA, case discussions about a new drug or device do not qualify as geriatric CME. Age-neutral catheter policies only qualify when adapted to geriatric targets (<a href="?chapter=15#book-table-15-2">Table 15-2</a>). Matched staffing includes round-the-clock geriatric pharmacist access. Table 15-2 targets seven geriatric syndromes:
+Under GEDA, case discussions about a new drug or device do not qualify as geriatric CME. Age-neutral catheter policies would not necessarily qualify unless adapted to geriatric targets (<a href="?chapter=15#book-table-15-2">Table 15-2</a>). When the quality effort targets medication safety, a pharmacist with geriatric expertise in the ED or available round-the-clock is encouraged. Table 15-2 targets seven geriatric syndromes:
 
 - Delirium
 - Dementia
@@ -51,15 +49,15 @@ Under GEDA, case discussions about a new drug or device do not qualify as geriat
 - Medication safety
 - Vulnerability
 
-<p class="section-sources">Sources: <a href="?chapter=15#p207">Hazzard p. 207–208</a></p>
+<p class="section-sources">Sources: <a href="?chapter=15#p207">Hazzard p. 207–208</a>; Rosenberg et al. 2014 (Geriatric Emergency Department Guidelines).</p>
 
 ## Delirium and cognitive screening
 
 ### A quiet patient after a fracture
 
-A previously independent patient who becomes quiet, distractible, and slow to respond may have **hypoactive delirium**. Ask someone who knows the patient about symptom onset and daily fluctuations. Between 6% and 38% of ED adults older than 65 years have prevalent or incident delirium. Rates exceed 50% in ICUs (up to 75%–82%) and end-of-life care (50%–83%).
+A previously independent patient who becomes quiet, distractible, and slow to respond may have **hypoactive delirium**. Ask someone who knows the patient about symptom onset and daily fluctuations. Between 6% and 38% of ED adults older than 65 years have prevalent or incident delirium. Other settings run higher: incidence up to 82% in ICUs and up to 83% of patients at the end of life (Hazzard Ch 58, p. 880).
 
-Hypoactive delirium is more common than hyperactive delirium in older ED patients. Clinicians recognize hypoactive delirium far less often. Symptoms often persist for weeks to months despite an acute trigger. ED delirium predicts prolonged hospital stays, cognitive and functional decline, and **post-hospital depression**.
+Hypoactive delirium is more common than hyperactive delirium in older ED patients. Clinicians recognize hypoactive delirium far less often. Delirium is a transient symptom triggered by an acute stressor or physiological insult. ED delirium is associated with prolonged hospital stays, cognitive and functional decline, and **post-hospital depression**.
 
 <a id="p209"></a>
 
@@ -69,7 +67,7 @@ Clinician judgment alone misses delirium. Over 20 ED delirium tools exist. The c
 
 | Target | Modifications | Clinical goal |
 | --- | --- | --- |
-| Fall risk | Non-skid floors, hallway handrails, **aisle lighting**, bedside commode | Prevent falls (avoid loose mats) |
+| Fall risk | Non-skid floors, hallway handrails, **aisle lighting**, bedside commode | Prevent falls |
 | Delirium risk | Soundproof curtains; large-faced clocks, signage, staff boards; skylights or **diurnal lighting** | Cut noise, aid orientation, support sleep |
 | Comfort and communication | Portable hearing-assist devices; reclining chairs or padded stretchers | Aid hearing, cut pressure injury and delirium |
 
@@ -89,9 +87,9 @@ Separate baseline vulnerability from acute triggers. Dementia, sensory loss, and
 
 <a id="p210"></a>
 
-A validated two-step ED protocol starts with the **Delirium Triage Screen (DTS)**. The DTS rules out delirium rapidly (98.0% sensitivity, negative likelihood ratio 0.04). The DTS is positive if RASS is not 0 or "LUNCH" backward has over 1 error. Positive screens proceed to bCAM to rule in delirium (95.8%–96.9% specificity, positive likelihood ratio 19.9–25.2).
+A validated two-step ED protocol starts with the **Delirium Triage Screen (DTS)**. The DTS rules out delirium rapidly (98.0% sensitivity, negative likelihood ratio 0.04). The DTS is positive if RASS is not 0 or "LUNCH" backward has over 1 error. Positive screens proceed to bCAM to rule in delirium (95.8%–96.9% specificity, positive likelihood ratio 19.9–25.2; Han et al. 2013, not in Hazzard).
 
-The validated **bCAM** (<a href="?chapter=15#book-figure-15-2">Figure 15-2</a>) takes about 2 minutes across four steps. If Step II has 0 or 1 error, bCAM is negative regardless of RASS.
+The validated **bCAM** (<a href="?chapter=15#book-figure-15-2">Figure 15-2</a>) takes about 2 minutes across four steps. If Step II has 0 or 1 error, bCAM is negative; Step III follows more than 1 error or a patient too agitated or sedated to test.
 
 - **Step I:** Acute onset or fluctuating mental status is required.
 - **Step II:** Patient recites months backward from December to July; over 1 error or unable is positive.
@@ -119,21 +117,19 @@ The validated **bCAM** (<a href="?chapter=15#book-figure-15-2">Figure 15-2</a>) 
 - **Exam traps:** mild sleepiness clearing in **<10 seconds** scores 0 (not 4); patient name is **not** an AMT4 item; ≥2 AMT4 errors (2 pts) + <7 months backward (1 pt) = **3 points** (cognitive impairment band, not ≥4 delirium).
 - **Memory hook:** **4AT**: **4** or more means delirium is possible, and either "4-point" item (alertness, acute change) reaches it alone; **bCAM** follows the CAM order "**A**cute, **I**nattention, then **C**onsciousness or **T**hinking".
 
-A 4AT score of **4 or higher** indicates possible delirium with or without cognitive impairment. Scores of 1 to 3 suggest possible cognitive impairment. A score of 0 makes delirium or severe cognitive impairment unlikely unless item [4] is incomplete.
-
-On the 4AT, two or more AMT4 errors (2 points) plus under 7 months backward (1 point) yields **3 points**. Mild drowsiness still requires checking whether it clears under 10 seconds (0 vs 4 points).
-
 ### RASS, CAM, and transition barriers
 
 Confusion Assessment Method (CAM) diagnosis requires acute fluctuation and inattention plus disorganized thinking or altered consciousness. Without baseline history, CAM is incomplete. On Ultra-Brief CAM (UB-CAM), failing the Ultra-Brief 2-Item Screener (UB-2) triggers 3-Minute Diagnostic CAM (3D-CAM).
 
 The 10-level **RASS** takes 30 to 60 seconds. Scores span from +4 (combative) through 0 (alert and calm) to −5 (unarousable). Score −1 (drowsy) holds eye contact for 10 seconds or more; −2 (light sedation) holds under 10 seconds. Other levels are +1 restless, +2 agitated, +3 very agitated, −3 moderate sedation, and −4 deep sedation.
 
-In older ED patients, RASS ≠ 0 yields 82%–84% sensitivity and 85%–88% specificity. Thresholds >+1 or <−1 reach ~99% specificity, with 16%–22% sensitivity and positive likelihood ratio 19.6–57.0.
+In older ED patients, RASS ≠ 0 yields 82%–84% sensitivity and 85%–88% specificity. Thresholds >+1 or <−1 reach ~99% specificity, with 16%–22% sensitivity and positive likelihood ratio 19.6–57.0 (Han et al. 2015, not in Hazzard).
 
 <a id="p211"></a>
 
-Discharging untreated delirium invites return ED visits. Guidelines fail without implementation science, and inpatient teams often use different scales requiring clear handoffs. ED-specific evidence for interventions like diurnal lighting and reorientation (<a href="?chapter=15#book-table-15-1">Table 15-1</a>) also remains limited.
+Discharging untreated delirium invites return ED visits. Guidelines fail without implementation science, and inpatient teams often use different scales requiring clear handoffs. Interventions like diurnal lighting and reorientation (<a href="?chapter=15#book-table-15-1">Table 15-1</a>) remain untested in ED settings.
+
+> Current practice (not the book): Geriatric Emergency Department Guidelines 2.0 gives conditional delirium-screening recommendations. The 2025 American Psychiatric Association guideline favors nonpharmacologic prevention and advises against routine antipsychotics.
 
 ### What AMT4 measures and ED dementia screening
 
@@ -141,7 +137,7 @@ Discharging untreated delirium invites return ED visits. Guidelines fail without
 
 **AMT4** asks four orientation items: age, date of birth, place (hospital or building name), and current year. Patient name is not an AMT4 item; name and address only assist 4AT alertness. They appear in 4AT, ED dementia screening (any error = high risk), and the Senior Aid screen. They do *not* appear in depression or suicide screening.
 
-After excluding delirium, **31%** of ED patients older than 65 years show possible cognitive dysfunction (range 12%–43%). Cognitive impairment links to longer ED stays, falls, admissions, and return visits. Three brief ED dementia screens are favored (<a href="?chapter=15#book-figure-15-3">Figure 15-3</a>):
+After excluding delirium, **31%** of ED patients older than 65 years show possible cognitive dysfunction (range 12%–43% in one meta-analysis, Carpenter et al. 2019). Cognitive impairment links to longer ED stays, falls, admissions, and return visits. Three brief ED dementia screens are favored (<a href="?chapter=15#book-figure-15-3">Figure 15-3</a>):
 
 **Brief emergency department cognitive screens and cutoff thresholds**
 
@@ -153,13 +149,13 @@ After excluding delirium, **31%** of ED patients older than 65 years show possib
 
 **How to read ED cognitive screens**
 
-- **Positive thresholds:** **cAD8 ≥2** (8 informant questions on multi-year change), **AMT4 <4** (any error on age, DOB, place, year), or **O3DY any error** flags high cognitive risk.
+- **Positive thresholds:** **cAD8 ≥2** (8 informant questions on multi-year change), **AMT4 <4** (any error on age, date of birth, place, year), or **O3DY any error** flags high cognitive risk.
 - **When to pick informant vs bedside:** use cAD8 when the patient is uncooperative or highly educated (AMT4 and O3DY yield false negatives in high education).
 - **Clinical rule:** exclude delirium first; positive ED screens are **not diagnostic** of dementia and should trigger safe discharge planning and outpatient follow-up rather than reflexive admission.
 
 <a id="p213"></a>
 
-Performance tests like AMT4 and O3DY often give false-negative results in highly educated adults. Asking a reliable informant to complete the cAD8 captures baseline decline over years. **ED dementia screens are not diagnostic** against the Mini-Mental State Examination (MMSE). Positive likelihood ratios are 1 to 4 (AMT4 pooled 7.69), and negative ratios are 0.17 to 0.39.
+Performance tests like AMT4 and O3DY often give false-negative results in highly educated adults. Asking a reliable informant to complete the cAD8 captures baseline decline over years. **ED dementia screens are not diagnostic** against the Mini-Mental State Examination (MMSE). Most have positive likelihood ratios of 1 to 4 (AMT4 pooled 7.69 in one meta-analysis, Carpenter et al. 2019) and negative ratios of 0.17 to 0.39.
 
 Reflexive hospital admission is probably inappropriate for medically stable patients. Instead, verify discharge comprehension, adjust care transitions, and arrange outpatient evaluation.
 
@@ -204,7 +200,7 @@ Israeli Penal Law section 368ד(ב) and Ministry of Health circulars mandate rep
 
 When mistreatment causes harm requiring hospitalization, **admit the patient for at least 24 hours** or enact immediate protection. Mandatory reporting applies alongside admission. Discharge only after consulting the welfare officer and treating team. A guardian's refusal signature never overrides protection, and absent trauma never excludes neglect.
 
-> Current practice (not the book): In a three-center ED study (N = 916), the Senior Aid Tool showed 94.1% sensitivity and 84.3% specificity. Against an expert panel, 95% confidence intervals were 71.3%–99.9% and 76.0%–90.6%.
+> Current practice (not the book): In a three-center ED study (N = 916), the Senior Aid Tool showed 94.1% sensitivity and 84.3% specificity. Against an expert panel, 95% confidence intervals were 71.3%–99.9% and 76.0%–90.6% — Platts-Mills et al., Ann Emerg Med 2020.
 
 ### Falls: epidemiology, biomechanics, and randomized trials
 
@@ -239,7 +235,7 @@ Falls are **multifactorial** and cannot be reduced to a single abnormal cognitiv
 | --- | --- | --- |
 | **Strategies to Reduce Injuries and Develop Confidence in Elders (STRIDE)** | Primary-care cluster randomized trial (N = 5,451, ≥70 years); nurse-led multifactorial prevention | Did **not** prevent first serious fall injury (hazard ratio [HR] 0.92, 95% confidence interval [CI] 0.80–1.06) |
 | **IMPROveFALL** | Multicenter ED randomized trial (N = 612); stand-alone withdrawal of fall-risk drugs | Did **not** reduce falls at 12 months (HR 1.17; 35% withdrawal failure) |
-| **GAPcare** | Two-center ED randomized trial (N = 110); brief ED physical therapy plus pharmacy consult | Reduced 6-month **all-cause** (incidence rate ratio [IRR] 0.47) and **fall-related** (IRR 0.34) ED revisits; hospitalizations unchanged |
+| **GAPcare** | Two-center ED randomized trial (N = 110); brief ED physical therapy plus pharmacy consult | Reduced 6-month **all-cause** (incidence rate ratio [IRR] 0.47) and **fall-related** (IRR 0.34) ED revisits; hospitalizations not significantly reduced |
 
 Effective secondary fall prevention connects multiple teams with shared decision-making (<a href="?chapter=15#book-figure-15-6">Figure 15-6</a>). Sustainable programs rely on local champions and accessible follow-up resources:
 
@@ -247,7 +243,7 @@ Effective secondary fall prevention connects multiple teams with shared decision
 - Physical therapy and pharmacy
 - Primary care and home modification
 
-<p class="section-sources">Sources: <a href="?chapter=15#p213">Hazzard p. 213–216</a>; Platts-Mills et al. <em>Ann Emerg Med</em> 2020 (Senior Aid validation); Israeli Penal Law s. 368ד(ב) and Ministry of Health Safeguarding Circular (s. 1.2, 8–10); Bhasin et al. 2020 (STRIDE).</p>
+<p class="section-sources">Sources: <a href="?chapter=15#p213">Hazzard p. 213–216</a>; Platts-Mills et al. <em>Ann Emerg Med</em> 2020 (Senior Aid validation); Israeli Penal Law s. 368ד(ב) and Ministry of Health Safeguarding Circular (s. 1.2, 8–10); Bhasin et al. 2020 (STRIDE); Boyé et al. 2017 (IMPROveFALL); Goldberg et al. 2020 (GAPcare).</p>
 
 ## Functional vulnerability, frailty, and medication safety
 
@@ -261,7 +257,7 @@ Establish premorbid function across ADLs, mobility, and caregiving support, then
 - Identification of Seniors at Risk (ISAR), Rowland, and Runciman
 - Silver Code, Triage Risk Screening Tool (TRST), and Variables Indicative of Placement (VIP)
 
-Generic tools fail to separate high- or low-risk subsets for return visits, decline, institutionalization, or death. A meta-analysis across ISAR, TRST, and VIP found poor discrimination (positive likelihood ratios 0.98–1.40; negative 0.53–1.11). The **Clinical Frailty Scale (CFS)**, derived in 2005 and ED-validated in 2020, reliably predicts 30-day mortality. Its effect on return visits or functional decline remains undetermined.
+Generic tools fail to separate high- or low-risk subsets for return visits, decline, institutionalization, or death. A meta-analysis across ISAR, TRST, and VIP found poor discrimination (positive likelihood ratios 0.98–1.40; negative 0.53–1.11). The **Clinical Frailty Scale (CFS)**, derived in 2005 and ED-validated in 2020, appears to predict 30-day mortality feasibly, accurately, and reliably. Its effect on return visits or functional decline remains undetermined.
 
 **Emergency department frailty and vulnerability screening tools compared**
 
@@ -273,7 +269,7 @@ Generic tools fail to separate high- or low-risk subsets for return visits, decl
 
 **How to read ED frailty and vulnerability screens**
 
-- **ISAR and TRST (≥2):** fast checklist screens (ISAR >3 drugs; TRST ≥5 drugs), but meta-analysis shows poor discrimination (LR+ 0.98–1.40) for return visits, decline, or death.
+- **ISAR and TRST (≥2):** fast checklist screens (ISAR >3 drugs; TRST ≥5 drugs), but meta-analysis shows poor discrimination (positive likelihood ratio 0.98–1.40) for return visits, decline, or death.
 - **CFS (≥5 = frail):** 9-point clinical judgment scale with strong 30-day mortality discrimination (AUC 0.81), though impact on return visits remains unproven.
 - **Decision rule:** do not rely on generic ED risk scores alone to gate care — pair baseline frailty judgment with universal delirium/fall bundles.
 - **Memory hook:** a likelihood ratio near **1** tells you nothing: the ED vulnerability tools sit at **1 to 1.5**, so "**one** means **none**".
@@ -282,11 +278,11 @@ Option 1 (<a href="?chapter=15#book-figure-15-7">Figure 15-7</a>) pauses new too
 
 ### Medication safety and EQUiPPED
 
-> Current practice (not the book): The 2023 American Geriatrics Society (AGS) Beers Criteria replaced the 2019 edition. The 2025 AGS update added clinical alternatives to potentially inappropriate medications.
-
 <a id="p218"></a>
 
-Beers Criteria were built primarily for outpatient and long-term care prescribing. Short-duration ED prescriptions carry a less tested risk–benefit profile.
+Beers Criteria were built primarily for outpatient and long-term care prescribing. Short-duration ED prescriptions may carry a unique, relatively untested risk–benefit profile.
+
+> Current practice (not the book): The 2023 American Geriatrics Society (AGS) Beers Criteria replaced the 2019 edition. The 2025 AGS update added clinical alternatives to potentially inappropriate medications.
 
 **Enhancing Quality of Provider Practices for Older Adults in the Emergency Department (EQUiPPED)** combines education, provider feedback, and electronic decision support. Across multicenter EDs, it achieved sustained 1-year reductions in potentially inappropriate medication (PIM) prescribing. Screen for drug effects, interactions, and hypoglycemic or antihypertensive overtreatment. Share any ED deprescribing decisions with the usual physician.
 
@@ -300,7 +296,7 @@ no: Apply targeted delirium and fall safety measures rather than relying on gene
 Use an ED observation unit or transitional care nurse when extra testing, consults, or transition planning are needed (pp. 218–219)
 ```
 
-<p class="section-sources">Sources: <a href="?chapter=15#p214">Hazzard p. 214</a>, <a href="?chapter=15#p217">p. 217–218</a>; Carpenter et al. 2015 (ISAR/TRST/VIP meta-analysis); Rockwood et al. 2005 and <a href="https://pubmed.ncbi.nlm.nih.gov/32336486/">Kaeppeli et al. 2020 (CFS)</a></p>
+<p class="section-sources">Sources: <a href="?chapter=15#p214">Hazzard p. 214</a>, <a href="?chapter=15#p217">p. 217–218</a>; Carpenter et al. 2015 (ISAR/TRST/VIP meta-analysis); McCusker et al. 1999 (ISAR); Meldon et al. 2003 (TRST); Rockwood et al. 2005 and <a href="https://pubmed.ncbi.nlm.nih.gov/32336486/">Kaeppeli et al. 2020 (CFS)</a></p>
 
 ## Geriatric emergency care alternatives
 
@@ -312,13 +308,13 @@ Improving emergency care for older adults does not require building a dedicated 
 
 | Model | Core role | Key data & operational caveats |
 | --- | --- | --- |
-| **ED observation unit** | **Short-stay pre-admission** unit to assess treatment response, finish tests/consults (physical therapy, pharmacy, geriatrics), and plan transitions; *not* prolonged rehabilitation or custodial care | Adults ≥65 account for **>30%** of observation admissions (**30.6%** vs 19.7% of ED visits); **35.6%** admitted overall, **47.5%** at ≥85 years |
+| **ED observation unit** | **Option to hospital admission**: time to evaluate treatment response, obtain more tests or consultations, and plan care transitions | Adults >65 already account for **>30%** of observation-unit admissions, out of proportion to their share of ED visits |
 | **Transitional care nurses (TCNs)** | Coordinate safe discharge and post-ED transitions | Reduced admissions and readmissions in two observational studies across three hospitals, while increasing **72-hour** ED return visits (+1.4% to +1.5% at two sites) |
 | **Geriatric emergency medicine (GEM) nurses** | Perform targeted geriatric screening and coordination | Require extra training; appear to increase geriatric syndrome screening rates |
 | **Volunteer "geriatric technicians"** | Support basic comfort, mobility, and orientation tasks | Require continuous onboarding, quality control, and clinician leadership (two large academic centers) |
 | **Site opinion leader & emerging tech** | Lead local CME/quality improvement; explore prehospital telemedicine, tablet delirium screens, and machine learning | Prehospital telemedicine can evaluate stable long-term care, rehabilitation, homebound, or rural patients before ED transfer; largely untested |
 
-<p class="section-sources">Sources: <a href="?chapter=15#p218">Hazzard p. 218–220</a>; Southerland et al. 2019 (ED observation unit).</p>
+<p class="section-sources">Sources: <a href="?chapter=15#p218">Hazzard p. 218–220</a>; Hwang et al. 2018 (transitional care nurses, 72-hour returns).</p>
 
 ## Book quirks
 
@@ -336,29 +332,29 @@ Improving emergency care for older adults does not require building a dedicated 
 
 | Number | What it means | Asked? |
 | --- | --- | --- |
-| ≥24 h | Minimum admission for suspected abuse/neglect needing inpatient care (Israel MoH) | 2026 |
-| ~2.5× | ED visit rate at age ≥85 vs 65–74 (Israel) | 2026 |
+| ≥24 h | Minimum admission for suspected abuse/neglect needing inpatient care (Israeli Ministry of Health) | 2026 |
+| ~2.5× | Emergency department (ED) visit rate at age ≥85 vs 65–74 (Israel) | 2026 |
 | 23.3% | Share of all ED visits by adults ≥65 (Israel) | 2026 |
 | 22.2% | ED visits (≥65) returning within 1 month (Israel) | 2026 |
-| <4 (≥1 error) | AMT4 positive ED dementia screen (4 orientation items) | 2024, 2023 |
-| ≥4 (of 12) | 4AT possible delirium; 1–3 possible cognitive impairment | 2024, 2023 |
+| <4 (≥1 error) | Abbreviated Mental Test-4 (AMT4) positive ED dementia screen (4 orientation items) | 2024, 2023 |
+| ≥4 (of 12) | 4 'A's Test (4AT) possible delirium; 1–3 possible cognitive impairment | 2024, 2023 |
 | <10 s | 4AT alertness: mild sleepiness clearing quickly scores 0 | 2024, 2023 |
 | 1–2 min | 4AT rapid delirium and cognitive screening duration | 2024, 2023 |
 | 6%–38% | Delirium prevalence or incidence in ED patients >65 | 2023 |
-| 6 items (>3 drugs) | ISAR functional-decline screen and polypharmacy item threshold | 2020 |
+| 6 items (>3 drugs) | Identification of Seniors at Risk (ISAR) screen and its polypharmacy item threshold | 2020 |
 | 2 wk / 24 h | 4AT item 4 window for acute change (scores 4) | — |
-| RASS ≠ 0 or >1 error | DTS positive ("LUNCH" backward); 98% sensitivity rules out delirium | — |
-| >1 error (Dec–Jul) | bCAM Step II positive; 95.8%–96.9% specificity rules in | — |
+| RASS ≠ 0 or >1 error | Delirium Triage Screen (DTS) positive (Richmond Agitation-Sedation Scale [RASS] ≠ 0 or >1 error on "LUNCH" backward); 98% sensitivity rules out delirium | — |
+| >1 error (Dec–Jul) | Brief Confusion Assessment Method (bCAM) Step II positive; 95.8%–96.9% specificity rules in | — |
 | −1 vs −2 (10 s) | RASS drowsy (eye contact ≥10 s) vs light sedation | — |
 | >+1 or <−1 | RASS ~99% specificity for delirium (≠0: 82%–84% sensitivity) | — |
-| ≥2 | Caregiver-administered AD8 (cAD8) positive dementia screen | — |
+| ≥2 | Caregiver-administered Alzheimer's Disease-8 (cAD8) positive dementia screen | — |
 | 6 questions (6 mo) | Senior Aid Tool elder-abuse screen (+ AMT4); 94.1% sensitivity | — |
-| ≥2 (5 items, ≥5 drugs) | TRST risk cutoff; ISAR/TRST/VIP LR+ only 0.98–1.40 | — |
-| CFS ≥5 | Clinical Frailty Scale frailty cutoff; CFS appears to predict 30-day mortality (AUC 0.81) | — |
+| ≥2 (5 items, ≥5 drugs) | Triage Risk Screening Tool (TRST) risk cutoff; ISAR/TRST/Variables Indicative of Placement positive likelihood ratio only 0.98–1.40 | — |
+| CFS ≥5 | Clinical Frailty Scale frailty cutoff; CFS appears to predict 30-day mortality (area under the curve 0.81) | — |
 | 25% | Trauma admissions occurring in adults >65 | — |
 | 33% (>65); 50% (>80) | Annual fall incidence in community-dwelling older adults | — |
 | 36%–50% | 1-year recurrent fall, ED revisit, or death after an ED fall visit | — |
-| CAM (2 core + 1) | Requires acute fluctuating course and inattention; disorientation alone cannot diagnose delirium | 2024 |
+| CAM (2 core + 1) | Confusion Assessment Method (CAM) requires acute fluctuating course and inattention; disorientation alone cannot diagnose delirium | 2024 |
 
 <p class="section-sources">Sources: <a href="?chapter=15#p207">Hazzard pp. 207–219</a></p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-be0342d1614ce894a9a67d87,mcq-632ba530eb4611e16d60adfe,mcq-c67df43fb4f95364375f911d,mcq-e3a98b6ee3b58c73a12e6ed4,mcq-8c8695c6e0e9292f086c2501,mcq-b345342fb42d42167d25ca2b,mcq-c040b7a76725684cad927088,mcq-65c8bffe42c22e000a778db8">Asked 8x · 2026, 2024, 2023, 2020</a></p>
