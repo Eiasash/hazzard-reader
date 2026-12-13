@@ -253,9 +253,6 @@ body #reader #copy :is(ul,ol):is(:dir(rtl),:has(>li[dir=rtl]:first-child)){paddi
 body>#markUndoToast:not([hidden]){top:calc(var(--vv-top,0px) + var(--active-header-height,52px) + 6px);bottom:auto}
 body #notebookChapterList .nb-quote {text-decoration:none}
 body #chapterRows{height:auto;max-height:none;overflow:visible}
-
-#statsViewport .stats-donut-small {margin:.2em 0}
-#statsViewport .stats-donut-small svg{width:74px;height:74px}
 #statsViewport .stats-arc{animation:home-ring-entry .7s ease-out}
 #statsViewport a.topic-performance-row{display:grid;grid-template-columns:minmax(0,1fr);gap:3px;width:100%;padding:9px 0;border-bottom:1px solid var(--rule);text-decoration:none}
 #statsViewport .topic-performance-row>span{color:var(--ink);font-weight:600}

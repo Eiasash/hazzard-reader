@@ -99,18 +99,6 @@ window.HazzardChanged = (() => {
     'mcq-efb709ce7d9951952073fc93',
   ]) optionalThrough.set(id, Date.parse('2026-11-30T07:00:00+00:00'));
   const wordingOnly = (id, changedAt) => changedAt <= (optionalThrough.get(id) ?? 0);
-  function pending(entries, answers, optional = false) {
-    const latest = new Map();
-    for (const entry of entries) {
-      const at = Date.parse(entry.changedAt);
-      if (!Number.isFinite(at)) throw Error('Updated question date unavailable');
-      if (!latest.has(entry.id) || at > latest.get(entry.id).at) latest.set(entry.id, {...entry, at});
-    }
-    return [...latest.values()].filter(q => {
-      const answer = answers[q.id];
-      return wordingOnly(q.id, q.at) === optional && !!(answer?.checked && Number.isInteger(answer.selected) && Number.isFinite(answer.at) && answer.at < q.at);
-    }).sort((a,b)=>a.label.localeCompare(b.label,'en',{numeric:true}));
-  }
   const reorderedKeys = new Map([
     ['mcq-0350f0f5e0b6e07d6e9aa92a',1],
     ['mcq-caddbeea0c2ddb05d26e2f22',0],
@@ -139,15 +127,5 @@ window.HazzardChanged = (() => {
       return data;
     }).catch(error => { data = null; loading = null; throw error; });
   }
-  function answers() {
-    const value = JSON.parse(localStorage.getItem(HazzardMCQ.KEY) || '{"answers":{}}');
-    if (!value.answers || typeof value.answers !== 'object' || Array.isArray(value.answers)) throw Error('Answers unavailable');
-    const result = {};
-    for (const [id, answer] of Object.entries(value.answers)) {
-      const canonical = HazzardMCQ.currentId(id);
-      if (!result[canonical] || (answer?.at ?? -1) > (result[canonical]?.at ?? -1)) result[canonical] = answer;
-    }
-    return result;
-  }
-  return {legacy, pending, priorAnswer, wordingOnly, load, answers};
+  return {legacy, priorAnswer, wordingOnly, load};
 })();

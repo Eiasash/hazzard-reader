@@ -269,31 +269,6 @@ window.HazzardReview = (() => {
       }
     }catch(error){HazzardHealth.error('review batch save',error);}
   }
-  function batchStatus(all, official=false, now=Date.now()){
-    const today=day(now),cap=dailySize();
-    const allDue=catalogDue(all,now),allDueSet=new Set(allDue);
-    const dueIds=official?officialDue(all,now):allDue,dueSet=new Set(dueIds);
-    const v=canonical(HazzardMCQ.rawValue(KEY,valid,empty));
-    if(v.batch?.day===today&&Array.isArray(v.batch.ids)&&v.batch.ids.length>0){
-      if(!official){
-        const doneToday=v.batch.ids.filter(id=>v.batch.answers[id]?.checked||!dueSet.has(id)).length;
-        const remainingInBatch=v.batch.ids.filter(id=>!v.batch.answers[id]?.checked&&dueSet.has(id)).length;
-        const completedToday=remainingInBatch===0&&doneToday>0;
-        return {cap,totalDue:dueIds.length,doneToday,remainingToday:completedToday?0:remainingInBatch,completedToday};
-      }
-      const pastSet=new Set(all.filter(q=>q.kind==='past').map(q=>HazzardMCQ.currentId(q.id)));
-      const allDoneToday=v.batch.ids.filter(id=>v.batch.answers[id]?.checked||!allDueSet.has(id)).length;
-      const officialDoneToday=v.batch.ids.filter(id=>pastSet.has(id)&&(v.batch.answers[id]?.checked||!dueSet.has(id))).length;
-      const slotsLeft=Math.max(0,cap-allDoneToday);
-      const remaining=Math.min(slotsLeft,dueIds.length);
-      const completedToday=remaining===0&&(officialDoneToday>0||allDoneToday>=cap);
-      return {cap,totalDue:dueIds.length,doneToday:officialDoneToday,remainingToday:remaining,completedToday};
-    }
-    return {cap,totalDue:dueIds.length,doneToday:0,remainingToday:Math.min(cap,dueIds.length),completedToday:false};
-  }
-  function remainingToday(all, official=false, now=Date.now()){
-    return batchStatus(all,official,now).remainingToday;
-  }
   function nextDueDate(all, official=false, now=Date.now()){
     let v;
     try{
@@ -316,40 +291,5 @@ window.HazzardReview = (() => {
     }
     return earliest;
   }
-  function todaysMistakes(all, now=Date.now()){
-    const today=day(now);
-    const byId=new Map();
-    for(const q of all){
-      const id=HazzardMCQ.currentId(q.id);
-      if(!q.retired&&!HazzardMCQ.retired(id)&&!HazzardMCQ.bad(id)&&!HazzardMCQ.excluded(id)&&!HazzardMCQ.standoutHidden(id))byId.set(id,q);
-    }
-    const wrong=new Map(),corrected=new Set();
-    try{
-      const saved=HazzardMCQ.rawValue(HazzardMCQ.KEY,HazzardMCQ.validStore,()=>({version:1,answers:{}}));
-      for(const [id,stored] of Object.entries(HazzardMCQ.currentAnswers(saved.answers))){
-        const q=byId.get(id);
-        if(!q)continue;
-        const a=HazzardChanged.priorAnswer(q,stored);
-        if(!a?.checked)continue;
-        if(!Number.isFinite(a.at)||day(a.at)!==today)continue;
-        const accepted=q.accepted||[q.c];
-        if(!accepted.includes(a.selected))wrong.set(id,a.at);
-        else corrected.add(id);
-      }
-    }catch{}
-    try{
-      const log=HazzardMCQ.rawValue(HazzardMCQ.LOG_KEY,HazzardMCQ.validLog,HazzardMCQ.emptyLog);
-      for(const [rawId,entries] of Object.entries(log.items)){
-        const id=HazzardMCQ.currentId(rawId),q=byId.get(id);
-        if(!q||!Array.isArray(entries))continue;
-        const todayAnswers=entries.filter(e=>!e[5]&&e[4]==='answer'&&Number.isFinite(e[0])&&day(e[0]*60000)===today);
-        if(!todayAnswers.length)continue;
-        const latest=todayAnswers[todayAnswers.length-1];
-        if(latest[1]==='w')wrong.set(id,Math.max(wrong.get(id)||0,latest[0]*60000));
-        else if(latest[1]==='c'&&!wrong.has(id))corrected.add(id);
-      }
-    }catch{}
-    return [...wrong.entries()].filter(([id])=>!corrected.has(id)||wrong.has(id)).sort((a,b)=>b[1]-a[1]).map(([id])=>id);
-  }
-  return {KEY,STEPS,advance,day,plus,blank,withGradeTime,valid,canonical,read,merge,write,due,isDue,effectiveDue,dailySize,catalogDue,officialDue,todayBatch,nextBatch,overdueSet,overdueBatch,rememberToday,batchStatus,remainingToday,nextDueDate,todaysMistakes,result,set};
+  return {KEY,STEPS,advance,day,plus,blank,withGradeTime,valid,canonical,read,merge,write,due,isDue,effectiveDue,dailySize,catalogDue,officialDue,todayBatch,nextBatch,overdueSet,overdueBatch,rememberToday,nextDueDate,result,set};
 })();

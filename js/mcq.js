@@ -986,12 +986,13 @@ const retired=id=>RETIRED_IDS.has(currentId(id));
   // Today's new questions and Next questions (Eias 13.12): subspecialty past papers first; the weak half (one question
   // from each weak topic in turn, weakest first) keeps its share; the rest is drawn by chapter, weighted by the chapter's
   // share of past exam questions (manifest.json examShares, so high-yield chapters come up most) and spread across
-  // chapters; basic-track papers only once the subspecialty ones run low (fewer left than the set needs).
+  // chapters (a required article's question takes the articles block's share); basic-track papers only once the subspecialty
+  // ones run low (fewer left than the set needs).
   function drawTodayNew(candidates,count,day,run,{weakIds,weakRank,shares={}},weakSlots=Math.round(count/2)){
     const seed=todaySeed(day,run);
     const random=seededRandom(seed),selected=[],picked=new Map();
     const known=Object.values(shares).filter(n=>n>0),floor=known.length?Math.min(...known)/2:1;
-    const share=chapter=>shares[chapter]>0?shares[chapter]:floor;
+    const share=chapter=>shares[chapter]>0?shares[chapter]:/^ima-/.test(chapter)&&shares.articles>0?shares.articles:floor;
     const take=(pool,n)=>{
       const groups=new Map();
       for(const q of pool){
