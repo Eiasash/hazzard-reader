@@ -83766,18 +83766,18 @@
     "kind": "practice",
     "q": "Four older patients with major depression, each with a Patient Health Questionnaire-9 score between 14 and 16 and none with a prior attempt, are seen in one geriatric clinic on the same afternoon. Weighing the risk factors for suicide in later life, which patient carries the highest risk?",
     "o": [
-      "A 78-year-old woman living with her daughter, with insomnia",
-      "A 79-year-old woman caring for her husband with dementia",
-      "A 76-year-old married woman with diabetes and arthritis",
-      "An 80-year-old widower living alone, in uncontrolled pain"
+      "A 78-year-old married man who drinks heavily, close to his wife and sons",
+      "A 79-year-old widow who drinks heavily and lives alone, seeing no one",
+      "A 76-year-old woman living with her son and his family, in uncontrolled hip pain",
+      "An 80-year-old widower living alone, seeing no one, in uncontrolled pain"
     ],
     "c": 3,
     "accepted": [
       3
     ],
     "t": "Hazzard",
-    "explanation": "**Male gender, social isolation, substance abuse and uncontrolled pain, especially in older men, raise suicide risk, so a widower living alone in uncontrolled pain carries the highest risk.** The quality of social supports is the most important factor in judging whether others can help a patient with suicidal ideation.\n\n**A. A 78-year-old woman living with her daughter, with insomnia.** Her insomnia matters, but she lives with family and lacks male gender, isolation and uncontrolled pain, the factors most tied to suicide here.\n**B. A 79-year-old woman caring for her husband with dementia.** Caring for a spouse with dementia is a real burden that calls for support and respite, but she is a woman who is not isolated and has no uncontrolled pain.\n**C. A 76-year-old married woman with diabetes and arthritis.** Diabetes and arthritis add burden, but she is a married woman without reported uncontrolled pain or isolation, so her profile carries fewer of the listed factors.\n**D. An 80-year-old widower living alone, in uncontrolled pain.** He combines male gender, social isolation after widowhood, and uncontrolled pain, which is a risk factor for completed suicide particularly in older men.\n\nTrap: The woman caring for her husband with dementia tempts because caregiver burden is a real stressor, but she lacks male gender, isolation and uncontrolled pain, which the widower combines.\n\nReference · Hazzard 8e, pp. 1014, 1018.",
-    "ref": "Hazzard 8e, pp. 1014, 1018",
+    "explanation": "**Male gender, social isolation and substance abuse raise suicide risk, and uncontrolled pain is a risk factor for completed suicide particularly in older men, so an isolated widower in uncontrolled pain carries the highest risk.** The quality of social supports is the most important factor in judging whether others can help a patient with suicidal ideation.\n\n**A. A 78-year-old married man who drinks heavily, close to his wife and sons.** He carries male gender and substance abuse, but he lives with close family, and the quality of social supports decides whether others can help, so his risk sits below the isolated widower in pain.\n**B. A 79-year-old widow who drinks heavily and lives alone, seeing no one.** Heavy drinking and living alone with no contact add substance abuse and social isolation, but she lacks male gender and uncontrolled pain, the factor tied to completed suicide particularly in older men.\n**C. A 76-year-old woman living with her son and his family, in uncontrolled hip pain.** Uncontrolled pain is a significant factor in suicidal ideation, but its link to completed suicide is strongest in older men, and she is a woman supported by family, so she carries a single listed factor.\n**D. An 80-year-old widower living alone, seeing no one, in uncontrolled pain.** He combines male gender, social isolation after widowhood with no contact, and uncontrolled pain, a risk factor for completed suicide particularly in older men, which is the heaviest combination here.\n\nTrap: The widow who drinks heavily and lives alone tempts because she carries two listed factors, substance abuse and isolation, but the widower adds male gender to isolation and uncontrolled pain, which weighs most in older men.\n\nReference · Hazzard 8e, pp. 1009, 1018.",
+    "ref": "Hazzard 8e, pp. 1009, 1018",
     "images": [],
     "topic": 7,
     "law": false,
@@ -83788,43 +83788,43 @@
       "release": "v707",
       "route": "fix78-harden",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 65",
-      "locator": "pp. 1014, 1018",
+      "locator": "pp. 1009, 1018",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-13T17:08:00+02:00"
+      "changedAt": "2026-12-13T17:30:00+02:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". A 78-year-old woman living with her daughter, with insomnia.** Her insomnia matters, but she lives with family and lacks male gender, isolation and uncontrolled pain, the factors most tied to suicide here."
+          "body": ". A 78-year-old married man who drinks heavily, close to his wife and sons.** He carries male gender and substance abuse, but he lives with close family, and the quality of social supports decides whether others can help, so his risk sits below the isolated widower in pain."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". A 79-year-old woman caring for her husband with dementia.** Caring for a spouse with dementia is a real burden that calls for support and respite, but she is a woman who is not isolated and has no uncontrolled pain."
+          "body": ". A 79-year-old widow who drinks heavily and lives alone, seeing no one.** Heavy drinking and living alone with no contact add substance abuse and social isolation, but she lacks male gender and uncontrolled pain, the factor tied to completed suicide particularly in older men."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". A 76-year-old married woman with diabetes and arthritis.** Diabetes and arthritis add burden, but she is a married woman without reported uncontrolled pain or isolation, so her profile carries fewer of the listed factors."
+          "body": ". A 76-year-old woman living with her son and his family, in uncontrolled hip pain.** Uncontrolled pain is a significant factor in suicidal ideation, but its link to completed suicide is strongest in older men, and she is a woman supported by family, so she carries a single listed factor."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". An 80-year-old widower living alone, in uncontrolled pain.** He combines male gender, social isolation after widowhood, and uncontrolled pain, which is a risk factor for completed suicide particularly in older men."
+          "body": ". An 80-year-old widower living alone, seeing no one, in uncontrolled pain.** He combines male gender, social isolation after widowhood with no contact, and uncontrolled pain, a risk factor for completed suicide particularly in older men, which is the heaviest combination here."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Male gender, social isolation, substance abuse and uncontrolled pain, especially in older men, raise suicide risk, so a widower living alone in uncontrolled pain carries the highest risk.** The quality of social supports is the most important factor in judging whether others can help a patient with suicidal ideation.\n"
+        "text": "**Male gender, social isolation and substance abuse raise suicide risk, and uncontrolled pain is a risk factor for completed suicide particularly in older men, so an isolated widower in uncontrolled pain carries the highest risk.** The quality of social supports is the most important factor in judging whether others can help a patient with suicidal ideation.\n"
       },
       {
         "options": [
@@ -83847,7 +83847,7 @@
         ]
       },
       {
-        "text": "\nTrap: The woman caring for her husband with dementia tempts because caregiver burden is a real stressor, but she lacks male gender, isolation and uncontrolled pain, which the widower combines.\n\nReference · Hazzard 8e, pp. 1014, 1018."
+        "text": "\nTrap: The widow who drinks heavily and lives alone tempts because she carries two listed factors, substance abuse and isolation, but the widower adds male gender to isolation and uncontrolled pain, which weighs most in older men.\n\nReference · Hazzard 8e, pp. 1009, 1018."
       }
     ],
     "content_changed": true
