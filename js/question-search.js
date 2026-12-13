@@ -68,7 +68,7 @@ window.HazzardQuestionSearch = (() => {
     const terms=[query.toLowerCase(),...query.toLowerCase().split(/\s+/)].filter(Boolean);
     for(const term of terms){
       for(const el of host.querySelectorAll('.mcq-stem,.mcq-option .mcq-mixed,.mcq-explanation p,.mcq-explanation li,.mcq-explanation td,.mcq-option-rationale')){
-        if(el.closest('[hidden],.answer-source-original,.answer-option-original,.reading-source-former')||!el.textContent.toLowerCase().includes(term))continue;
+        if(el.closest('[hidden],.answer-source-original,.reading-source-former')||!el.textContent.toLowerCase().includes(term))continue;
         const walker=document.createTreeWalker(el,NodeFilter.SHOW_TEXT);
         const nodes=[];let text='',node;
         while(node=walker.nextNode()){
