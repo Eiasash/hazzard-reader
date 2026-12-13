@@ -5,7 +5,14 @@
       "version": "v702",
       "date": "2026-12-13",
       "changes": [
-        "The explanations of the 38 official exam questions on major depression and frailty now follow the canonical layout: a bold key point, one block per choice headed by its exact text, a trap, a key note where the book differs from the key, and one reference line."
+        "The explanations of the 38 official exam questions on major depression and frailty now follow the canonical layout: a bold key point, one block per choice headed by its exact text, a trap, a key note where the book differs from the key, and one reference line. Retired practice questions opened by link now head each choice with its exact text too."
+      ]
+    },
+    {
+      "version": "v701",
+      "date": "2026-12-13",
+      "changes": [
+        "Every explanation's choice headings now repeat the exact choice text as shown, across all chapters, law and articles; 79 Harrison review explanations also gained their reference line (and 7 a trap line)."
       ]
     },
     {
