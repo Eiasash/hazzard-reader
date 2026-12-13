@@ -185,7 +185,7 @@ Prealbumin (transthyretin, half-life 2–3 days) falls after 3 to 5 days of low 
 - Muscle loss or subcutaneous fat loss
 - Fluid accumulation or reduced handgrip strength
 
-**Diagnostic thresholds for mild-to-moderate and severe protein-energy malnutrition**
+**Findings that suggest mild-to-moderate or severe protein-energy malnutrition (pages 425 and 427)**
 
 | Protein-energy malnutrition (PEM) marker | Mild-to-moderate PEM | Severe PEM |
 | --- | --- | --- |
@@ -194,11 +194,11 @@ Prealbumin (transthyretin, half-life 2–3 days) falls after 3 to 5 days of low 
 | Serum transferrin | 1.5–2.0 g/L (150–200 mg/dL) | < 1 g/L (100 mg/dL) |
 | Total lymphocytes | 800–1200/µL | < 800/µL |
 
-**How to read PEM severity thresholds (Table 30-8) and GLIM**
+**How to read the protein-energy malnutrition patterns on pp. 425 and 427**
 
-- **Mild-to-moderate PEM:** 85%–90% of premorbid weight (10%–15% loss), albumin **2.5–3.0 g/dL** (25–30 g/L), transferrin 1.5–2.0 g/L, or lymphocytes 800–1200/µL.
-- **Severe PEM:** **>20% weight loss**, albumin **<2.1 g/dL** (<21 g/L), transferrin <1 g/L, or lymphocytes <800/µL.
-- **Current GLIM rule & caveat:** GLIM pairs ≥1 phenotypic criterion (weight loss, low BMI [<22 moderate, <20 severe at age ≥70], low muscle) with ≥1 etiologic criterion (low intake or inflammation); remember inflammation lowers serum albumin independently of starvation.
+- **Diagnosis (Table 30-8, p. 424)** — Look for at least two of the six clinical features listed above the comparison table.
+- **Severity (pp. 425, 427)** — Read the findings in each column together as a clinical pattern because the chapter gives no definitive severity criteria.
+- **Laboratory values** — Inflammation can lower albumin independently of intake, so interpret these results alongside the dietary history and examination (pp. 423–425).
 
 > Current practice (not the book): GLIM requires one phenotypic (weight loss, low BMI, low muscle) and one etiologic criterion (low intake, inflammation). At 70+, BMI < 22 is moderate; < 20 is severe.
 
