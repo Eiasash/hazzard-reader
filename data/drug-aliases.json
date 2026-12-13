@@ -67743,11 +67743,6 @@
           "quote": "enoxaparin"
         },
         {
-          "id": "mcq-d7379922f12176eafcb6759f",
-          "evidenceField": "explanation",
-          "quote": "enoxaparin"
-        },
-        {
           "id": "mcq-0bc3f87851eec6c1dbe14f6a",
           "evidenceField": "option[1]",
           "quote": "enoxaparin"
@@ -77747,11 +77742,6 @@
         {
           "id": "mcq-132a584ddad9368452ee348c",
           "evidenceField": "option[0]",
-          "quote": "sodium chloride"
-        },
-        {
-          "id": "mcq-f0cf190da9e686f97d19c9b9",
-          "evidenceField": "explanation",
           "quote": "sodium chloride"
         },
         {
