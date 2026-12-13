@@ -269,7 +269,7 @@ window.HazzardFlashcards = (() => {
       sourceURL.search = new URLSearchParams({chapter: sourceChapter, cardSource: card.id});sourceURL.hash='';
       if(card.questionId)sourceURL.search = new URLSearchParams({chapter:'bank',q:card.questionId,answerHighlight:card.anchor});
       else{
-        sourceURL.hash=card.anchor;
+        sourceURL.hash=card.anchor||(card.page?'p'+card.page:'');
         if(card.source?.lawCard)sourceURL.searchParams.set('lawCard',card.source.lawCard);
       }
       source.href = sourceURL.href;

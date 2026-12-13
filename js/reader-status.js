@@ -1,6 +1,6 @@
 /* Release status is transient UI only; it never writes notebook data. */
 (() => {
-  const VERSION = 'v731', RELEASED = '13.12.2026';
+  const VERSION = 'v732', RELEASED = '13.12.2026';
   window.HazzardRelease = Object.freeze({version:VERSION});
   function isSlowNet() {
     const conn = navigator.connection;
@@ -97,7 +97,7 @@
     // controller can verify the complete copy without sending progress events.
     window.HazzardOfflineProgress=()=>({
       version:progressVersion,percent:progress,state:detail.dataset.status,...metrics,
-      readyToRead:complete||metrics?.readyToRead===true
+      readyToRead:complete||otherCopyReady||(rebuilding&&metrics?.readyToRead===true)
     });
     const versions=new WeakMap();
     const switched=(worker=sw?.controller)=>versions.has(worker)&&versions.get(worker)!==VERSION;
@@ -116,12 +116,12 @@
       const offline=document.getElementById('readerConnection');
       if(offline){
         setFlag(offline, 'hidden', navigator.onLine);
-        const message=complete||otherCopyReady?'Offline · everything saved on this phone':'Offline';
+        const message=complete||otherCopyReady?'Offline · everything saved on this phone':'Offline · Some content may be unavailable';
         if(!offline.hidden&&offline.textContent!==message)offline.textContent=message;
       }
       const incoming=versions.get(waiting());
-       const progressText=metrics?.readyToRead && progress!==null?'Reader opens offline · Downloading remaining content ('+progress+'%)':
-         progress?'Downloading content for offline use ('+progress+'%)':'Preparing offline copy';
+      const progressText=progress===null?'Preparing offline copy':
+        (complete||otherCopyReady||rebuilding&&metrics?.readyToRead?'Updating offline copy':'Stay online to finish downloading')+' ('+progress+'%)';
       let state, text;
       if (applying) { state = 'waiting'; text = applyPhase === 'downloading' ? (progress ? 'Update downloading · ' + progress + '%' : 'Update downloading…') : 'Saving before update…'; }
       else if (waiting()) { state = 'waiting'; text = saveError ? 'Save failed - tap to retry' : updateError ? (navigator.onLine ? 'Update downloading - tap again in a moment' : 'Update incomplete - reconnect to update') : switched()&&!registration?.waiting&&!otherCopyReady?'Reader updated · tap to reload': 'New version'+(incoming?' '+incoming:'')+' ready · tap to update'; }

@@ -78,6 +78,7 @@ function notebookHeading(root,index,start){
   }
   return null;
 }
+const changedQuoteLabel='Text changed since you highlighted';
 function notebookPlacements(root,units,items){
   const index=bookTextIndex(root),anchored=new Map([...root.querySelectorAll('[data-mark-key]')].map(n=>[n.dataset.markKey,n]));
   const ranges=new Map();
@@ -122,7 +123,7 @@ function notebookPlacements(root,units,items){
     groups.get(pos.group).push({...pos.mark,number:pos.mark.number||null});
   }
   const sections=[...groups].map(([h,marks])=>({heading:h?HazzardChapterContent.headingLabel(h.textContent.trim().replace(/\s+/g,' '),root.dataset.chapterId):'Chapter opening',marks}));
-  if(unplaced.length)sections.push({heading:'Text changed since you highlighted',marks:unplaced.map(item=>({...item,unplaced:true})),unplaced:true});
+  if(unplaced.length)sections.push({heading:changedQuoteLabel,marks:unplaced.map(item=>({...item,unplaced:true})),unplaced:true});
   return sections;
 }
 async function notebookSections(ch,items){
@@ -378,10 +379,10 @@ function notebookRefresh(){
 addEventListener('hazzard-answer-highlights-change',()=>{notebookPlacedAnswers=null;notebookRefresh();});
 for(const ev of ['hazzard-saved-change','hazzard-review-change','hazzard-practice-settings-change'])addEventListener(ev,notebookRefresh);
 addEventListener('storage',e=>{if(!e.key||e.key===HazzardAnswerHighlights.KEY){notebookPlacedAnswers=null;}if(!e.key||[HazzardAnswerHighlights.KEY,HazzardMCQ.SAVED_KEY,HazzardReview.KEY,HazzardMCQ.BAD_KEY,HazzardMCQ.SETTINGS_KEY].includes(e.key)||e.key.startsWith('stage-a-highlights-v1:'))notebookRefresh();});
-function notebookAnswerRow(item,chapter,q){
+function notebookAnswerRow(item,chapter){
   const li=notebookElement('li','nb-item nb-highlight nb-answer-highlight'),text=notebookElement('span','nb-answer-text nb-quote-text');
   const href=HazzardEvidence.questionURL(item.questionId)+'&answerHighlight='+encodeURIComponent(item.id);
-  const unplaced=item.unplaced||!q||q.retired;
+  const unplaced=item.unplaced;
   const go=unplaced?notebookElement('button','nb-quote'):notebookQuoteLink(href,
     ()=>{rememberNotebookRow(li,chapter,item.id,'answer');router.go(href);});
   li.dataset.answerHighlight=item.id;if(markColours.includes(item.colour))li.style.setProperty('--quote-colour','var(--hl-'+item.colour+')');
@@ -530,9 +531,19 @@ function notebookQuestionBlock(record,group,onCountChange=()=>{}){
     paintError();errorRow.append(note,clearBtn);block.append(errorRow);
   }
   if(marks.length){
-    const list=notebookElement('ul','rows nb-answer-rows');
-    for(const mark of marks)list.append(notebookAnswerRow(mark,group,q));
-    block.append(list);
+    // Keep original quotes and notes under the question, but distinguish the
+    // ones that no longer have a passage to open, including in search results.
+    const placed=[],changed=[];
+    for(const mark of marks){
+      const unplaced=!!(mark.unplaced||!q||q.retired);
+      (unplaced?changed:placed).push(notebookAnswerRow({...mark,unplaced},group));
+    }
+    for(const rows of [placed,changed]){
+      if(!rows.length)continue;
+      if(rows===changed)block.append(notebookElement('h3','nb-section-name',changedQuoteLabel));
+      const list=notebookElement('ul','rows nb-answer-rows');
+      list.append(...rows);block.append(list);
+    }
   }
   return block;
 }

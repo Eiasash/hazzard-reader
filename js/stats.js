@@ -318,12 +318,12 @@ window.HazzardStats=(()=>{
       first.map(row).join('')+'<details class="stats-more"><summary>Show all topics</summary>'+
       (hasWeakTopics?'<a class="quiet" href="#" data-weak-drill>Practice a mix of weak topics</a>':'')+remaining.map(row).join('')+'</details></details>';
   }
-  // A practice set of 20 official subspecialty questions from the three top-ranked weak topics (the picker draws them, HazzardMCQ.pick 'set').
+  // The ranked rows already contain the selected sources and track. The shared picker draws the set.
   async function weakDrillURL(){
     const data=await files(),m=model(data);if(!m.ready)throw Error('The question record is unavailable.');
     const top=rankedWeak(data,m).slice(0,3);
-    const ids=[...new Set(top.flatMap(r=>r.list.filter(q=>q.kind==='past'&&q.t.endsWith('-Subspec')&&!M().excluded(q.id)).map(q=>q.id)))];
-    if(!ids.length)throw Error('No official questions are left in your weakest topics.');
+    const ids=[...new Set(top.flatMap(r=>r.list.map(q=>q.id)))];
+    if(!ids.length)throw Error('No questions are left in your weakest topics.');
     return M().setURL(ids)+'&setSize=20&weakDrill=1&weakTopics='+encodeURIComponent(top.map(r=>r.name).join(' · '));
   }
   // Capture phase: the router must not first follow the Practice link's own href.
