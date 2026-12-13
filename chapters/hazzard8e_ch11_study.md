@@ -167,12 +167,12 @@ Stopping statins may be reasonable with frailty, multimorbidity, functional decl
 
 Immunization offers a favorable near-term risk–benefit balance compared with cancer screening. Hazzard highlights **influenza**, pneumococcal, and zoster vaccination as routine age-based priorities for older adults.
 
-Unlike those age-based vaccines, **meningococcal vaccination** in adults depends on specific risks or exposures. Routine adolescent schedules use quadrivalent serogroup A, C, W, and Y (MenACWY) at ages 11–18. Serogroup B (MenB) targets ages 16–23. Adult indications include:
+Unlike those age-based vaccines, **meningococcal vaccination** in adults depends on specific risks or exposures. Adult indications include:
 
-- Functional or anatomic asplenia
+- Asplenia, including before elective splenectomy
 - Complement deficiency or complement-inhibitor therapy
 - Human immunodeficiency virus (HIV) infection
-- Laboratory exposure, outbreaks, or travel to hyperendemic areas
+- Laboratory work with *Neisseria meningitidis*, contact with a case or an outbreak, or travel to epidemic areas
 
 ### Pneumococcal vaccination
 
@@ -210,7 +210,7 @@ With RZV, any injection-site pain occurred in 78% and myalgia or fatigue in 45%,
 
 ### Respiratory syncytial virus vaccine (not in the book)
 
-> Current practice (not the book): Israel advises shared decision-making for one respiratory syncytial virus (RSV) dose from age 60. Prioritize chronic heart or lung disease, and include high-risk adults aged 18–59.
+> Current practice (not the book): Israel advises shared decision-making for one respiratory syncytial virus (RSV) dose from age 60. Prioritize chronic heart or lung disease, and include high-risk adults aged 18–59 — Ministry of Health immunization guide: RSV vaccines, August 2026.
 
 **Adult immunization schedules: Hazzard vs Israeli guidelines**
 
@@ -221,9 +221,9 @@ With RZV, any injection-site pain occurred in 78% and myalgia or fatigue in 45%,
 | Tetanus / Pertussis | 1 Tdap ≥65 if none since 19, then Td every 10 years | 1 Tdap anytime if unvaccinated, then Td/Tdap every 10 years |
 | Herpes zoster | 2 RZV doses (2–6 months apart); ZVL listed ≥60 | 2 RZV doses ≥50 (covered ≥65) or ≥18 high-risk |
 | RSV | Not in book | Shared decision ≥60; eligible 18–59 if high-risk |
-| Meningococcal | Risk-based in adults (asplenia, complement, HIV, exposure) | Risk-based |
+| Meningococcal | Not in book; risk-based in adults (asplenia, complement, HIV, exposure) | Not among the Ministry's routine vaccines for adults 65+ |
 
-<p class="section-sources">Sources: <a href="?chapter=11#p165">Hazzard p. 165</a>; <a href="?chapter=3#p60">pp. 60–61</a>, <a href="?chapter=81#p1255">1255–1256</a>, <a href="?chapter=105#p1690">1690</a>, <a href="?chapter=107#p1728">1728–1729</a>; meningococcal indications: CDC adult immunization schedule notes, 2025 (not in Hazzard)</p>
+<p class="section-sources">Sources: <a href="?chapter=11#p165">Hazzard p. 165</a>; <a href="?chapter=3#p60">pp. 60–61</a>, <a href="?chapter=81#p1255">1255–1256</a>, <a href="?chapter=105#p1690">1690</a>, <a href="?chapter=107#p1728">1728–1729</a>; meningococcal indications: Harrison 22e, pp. 482, 595, 1002, 1005, 1015–1017, 1253, 1594; Ministry of Health, recommended vaccines for older adults, 2024</p>
 
 ## Activity, nutrition and social health
 
@@ -260,7 +260,7 @@ Major depression affects 2% of adults older than 55, and 14% report depressive s
 | Domain | Screening / Tool (<a href="?chapter=11#book-table-11-3">Table 11-3</a>) | Action threshold / Target |
 | :--- | :--- | :--- |
 | Nutrition | Weight, MNA, MST, food-insecurity screen | Weight loss **≥5%** in 6–12 months; Mediterranean diet |
-| Physical activity | Frequency of walking, recreation, balance activities and sedentary time | **≥30 min** moderate on ≥5 days/week (or ≥20 min vigorous on ≥3 days) + flexibility/balance |
+| Physical activity | Frequency of walking, light sports or recreational activity, stretching or balance activities, and housework; frequency of sedentary behavior | **≥30 min** of moderate-intensity exercise 5 days a week; flexibility, stretching and balance exercise complement strength and endurance training; individualized guidance with pain, arthritis, cardiovascular disease or fall risk; start with light-intensity, low-impact activity if needed |
 | Social health | Abbreviated Berkman–Syme index; UCLA 3-item scale | Identify loneliness; address sensory or mobility barriers |
 | Depression | PHQ-2 or PHQ-9 | Positive screen triggers clinical evaluation and follow-up |
 

@@ -84,7 +84,7 @@ Hepatitis B virus (HBV) is a parenterally transmitted deoxyribonucleic acid (DNA
 | Isolated anti-hepatitis B core antibody (anti-HBc) | Prior HBV exposure |
 | Both anti-HBc and anti-HBs | Resolved past infection with immunity |
 
-Before immunosuppressive or anticancer therapy, screen for HBV reactivation risk. Antiviral prophylaxis is **strongly recommended** at high reactivation risk and conditionally recommended at moderate risk. Low-risk patients can be monitored every 1 to 3 months with quantitative HBV DNA and alanine aminotransferase (ALT). This paragraph is not from Hazzard (American Gastroenterological Association reactivation guideline, 2025; unread on this PC).
+Before chemotherapy or long-term immunosuppression, test for HBsAg and anti-HBc (with anti-HBs) to gauge HBV reactivation risk. Preemptive antiviral prophylaxis is **recommended for anyone with detectable HBsAg**, and for HBsAg-negative, anti-HBc-positive patients starting B cell–depleting therapy or stem cell transplantation. Other HBsAg-negative, anti-HBc-positive patients are usually monitored closely instead.
 
 Because vaccine seroconversion declines with age, older adults may require an **additional HBV vaccine dose**. Specialist care relies on quantitative HBV DNA to guide antiviral therapy (<a href="?chapter=86#book-table-86-4">Table 86-4</a>).
 
@@ -100,7 +100,7 @@ Diagnosis uses anti-HCV antibody, with HCV RNA testing when suspicion stays high
 
 **Hepatitis D virus (HDV)** infects only alongside HBV. Diagnosis uses HDV antigen, antibodies, and RNA, while HBV vaccination prevents infection. Hepatitis E virus (HEV) spreads fecal–orally and is most reliably detected by HEV RNA. Both HDV and chronic HEV use pegylated interferon-alpha (PEG-IFN-α), adding ribavirin for chronic HEV.
 
-<p class="section-sources">Sources: <a href="?chapter=86#p1340">Hazzard p. 1340–1341</a></p>
+<p class="section-sources">Sources: <a href="?chapter=86#p1340">Hazzard p. 1340–1341</a>; HBV reactivation: Harrison 22e, pp. 2683–2684</p>
 
 ## Drug-induced liver injury
 
@@ -165,7 +165,7 @@ Cirrhosis simultaneously impairs hepatic perfusion, metabolism, and bile secreti
 
 Subsequent decompensating events include hepatic encephalopathy (HE), variceal hemorrhage, and bleeding from portal hypertensive gastropathy. Care starts with a **frank discussion of prognosis and goals** while halting ongoing alcohol or metabolic injury. Advancing cirrhosis also erodes muscle mass.
 
-> Current practice (not the book): Hepatology guidance recommends formal frailty assessment in cirrhosis. Prevent sarcopenia by avoiding prolonged fasting with small, frequent meals and a late-evening snack.
+> Current practice (not the book): Assess sarcopenia in cirrhosis, because it strongly predicts death and complications. Prevent it by avoiding prolonged fasting, with three to five meals a day and a late-evening snack — European Society for Clinical Nutrition and Metabolism (ESPEN) liver disease guideline, 2019.
 
 ### Managing ascites and hepatic encephalopathy
 
@@ -262,13 +262,13 @@ Duodenal enterokinase converts inactive trypsinogen into **trypsin**, which acti
 
 ### Aging and the pancreas
 
-Normal aging alters pancreatic composition and stimulated output without impairing baseline digestion (<a href="?chapter=86#book-table-86-7">Table 86-7</a>). After the seventh decade, **fat and fibrosis increase while pancreatic weight decreases**. In one CT study (Saisho et al., Clin Anat 2007, not Hazzard; unread on this PC), volume plateaus from ages 20 to 60 (72.4 ± 25.8 cm³), then drops as fat rises. In that study, obesity, unlike aging, expanded both parenchyma and fat.
+Normal aging alters pancreatic composition and stimulated output without impairing baseline digestion (<a href="?chapter=86#book-table-86-7">Table 86-7</a>). After the seventh decade, **fat and fibrosis increase while pancreatic weight decreases**. In one CT study (Saisho et al., 2007), volume plateaus from ages 20 to 60 (72.4 ± 25.8 cm³), then declines while pancreatic fat rises. In that study, obesity, unlike aging, expanded both parenchyma and fat.
 
-Maximal secretin- and CCK-stimulated juice volume rises until the fifth decade and then declines. Bicarbonate output falls after the fourth decade. Endoscopic retrograde cholangiopancreatography studies show slight duct widening in the head and body but not the tail; the book describes no rise in sphincter of Oddi pressure (a 2022 exam distractor). Despite these shifts, **clinically apparent exocrine deficiency is rare in healthy older adults**, so steatorrhea warrants a search for disease.
+Maximal secretin- and CCK-stimulated juice volume rises until the fifth decade and then declines. Bicarbonate output falls after the fourth decade. Endoscopic retrograde cholangiopancreatography studies show slight duct widening in the head and body but not the tail; the book describes no rise in sphincter of Oddi pressure. Despite these shifts, **clinically apparent exocrine deficiency is rare in healthy older adults**, so steatorrhea warrants a search for disease.
 
 Alcoholic pancreatitis occurs mainly in middle age. In contrast, gallstone pancreatitis and pancreatic adenocarcinoma rise with age, and incidental pancreatic lesions are now often found on imaging.
 
-<p class="section-sources">Sources: <a href="?chapter=86#p1347">Hazzard p. 1347–1348</a></p>
+<p class="section-sources">Sources: <a href="?chapter=86#p1347">Hazzard p. 1347–1348</a>; Saisho et al., Clin Anat, 2007</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;q=mcq-7d142f5429d687f80e6f9eef">Asked 1x · 2022</a></p>
 
 ## Acute and chronic pancreatitis
@@ -277,7 +277,7 @@ Alcoholic pancreatitis occurs mainly in middle age. In contrast, gallstone pancr
 
 All causes of **acute pancreatitis (AP)** converge on premature intra-acinar trypsin activation (<a href="?chapter=86#book-table-86-8">Table 86-8</a>). Gallstones and alcohol predominate overall, yet in older adults without stones or heavy drinking, suspect underlying malignancy. Measure triglycerides on admission before bowel rest and IV fluids lower levels rapidly. Also review medications, hypercalcemia, trauma, and post-ERCP triggers.
 
-AP presents clinically with epigastric pain radiating to the back, nausea, and vomiting. Diagnosis is clinical, supported by **amylase or lipase at least 3 times the upper limit of normal (ULN)**. Lipase is more sensitive and stays elevated longer. Imaging confirms etiology or complications rather than uncomplicated disease.
+AP presents clinically with epigastric pain radiating to the back, nausea, and vomiting. It is a clinical diagnosis supported by raised serum amylase and lipase, and **levels at least 3 times the upper limit of normal (ULN)** are typical. Harrison 22e establishes the diagnosis by two of three criteria: typical epigastric pain that may radiate to the back, lipase or amylase at least 3 times ULN, and confirmatory findings on cross-sectional imaging. Lipase is more sensitive and stays elevated longer. Imaging confirms etiology or complications rather than uncomplicated disease.
 
 Severity ranges from mild (no organ failure) to moderate (transient failure) and severe (persistent organ failure). Roughly **20%** develop severe necrotizing pancreatitis, and overall mortality is 5%, worsened by cardiopulmonary comorbidity. Ranson, Acute Physiology and Chronic Health Evaluation (APACHE), Glasgow, and Balthazar CT scores stratify risk.
 
@@ -309,7 +309,7 @@ Roughly 85% experience postprandial epigastric pain, while amylase and lipase of
 
 Manage the classic triad of **pain, malabsorption, and diabetes** with pancreatic enzyme replacement, glycemic control, and analgesics. Puestow decompression treats dilated ducts.
 
-<p class="section-sources">Sources: <a href="?chapter=86#p1338">Hazzard p. 1338</a>, <a href="?chapter=86#p1348">p. 1348–1349</a></p>
+<p class="section-sources">Sources: <a href="?chapter=86#p1338">Hazzard p. 1338</a>, <a href="?chapter=86#p1348">p. 1348–1349</a>; Harrison 22e, p. 2745</p>
 
 ## Pancreatic cancer and pancreatic cysts
 
@@ -336,8 +336,8 @@ Only **~15% lack vascular invasion or distant metastases** at diagnosis and qual
 
 **How to read pancreatic cyst fluid analysis**
 
-- **First split, cyst amylase:** above 250 U/L points to a pseudocyst (after pancreatitis, no malignant potential); all three cystic neoplasms run below 250 U/L. (p. 1350)
-- **Second split, carcinoembryonic antigen (CEA):** below 10 ng/mL with glycogen-containing cells means serous cystadenoma (extremely low risk); above 192 ng/mL with mucin-producing cells means a mucinous lesion, MCN or IPMN. (p. 1350)
+- **Cyst amylase:** Table 86-9 lists above 250 U/L for a pseudocyst (after pancreatitis, no malignant potential) and below 250 U/L for serous cystadenoma, MCN and IPMN; read these as the table's typical profiles, not a strict cut-off. (p. 1350)
+- **Carcinoembryonic antigen (CEA):** below 10 ng/mL with glycogen-containing cells means serous cystadenoma (extremely low risk); above 192 ng/mL with mucin-producing cells means a mucinous lesion, MCN or IPMN. (p. 1350)
 - **Then imaging and fitness:** MCN shows peripheral calcification without duct communication, IPMN communicates with the duct; resect MCN and main-duct IPMN in patients fit for surgery, while branch-duct IPMN often suits serial imaging. (p. 1350)
 
 ```chart
@@ -360,7 +360,7 @@ Pseudocyst (amylase > 250 U/L, drain only if symptomatic) | 0% | p. 1350
 
 | Number | What it means | Asked? |
 |---|---|---|
-| 20–60 yr | Pancreatic computed tomography (CT) volume plateau before it declines (Saisho 2007 CT study, not Hazzard) | 2022 |
+| 20–60 yr | Pancreatic computed tomography (CT) volume plateau before it declines (Saisho 2007 CT study) | 2022 |
 | After 7th decade | Pancreas develops fat, fibrosis, and reduced gland weight | 2022 |
 | After 4th / 5th decade | Stimulated bicarbonate (4th) and juice volume (5th) decline | 2022 |
 | 30%–40% | Starting dose reduction for drugs heavily metabolized by the liver | — |
@@ -374,7 +374,7 @@ Pseudocyst (amylase > 250 U/L, drain only if symptomatic) | 0% | p. 1350
 | 57%–100% | MRCP sensitivity for CBD stones | — |
 | >80 yr | Endoscopic retrograde cholangiopancreatography (ERCP) complications 6.8% in one study (vs 5.1% below 80); symptomatic CBD stone recurrence 20% (vs 4% at ≤50 yr) | — |
 | ≥3× ULN | Amylase or lipase level typical of acute pancreatitis (ULN, upper limit of normal) | — |
-| <250 U/L | Cyst amylase in serous cystadenoma (SCN), mucinous cystic neoplasm (MCN), and intraductal papillary mucinous neoplasm (IPMN) (vs >250 U/L in pseudocyst) | — |
+| <250 U/L | Cyst amylase listed in Table 86-9 for serous cystadenoma (SCN), mucinous cystic neoplasm (MCN), and intraductal papillary mucinous neoplasm (IPMN) (>250 U/L for pseudocyst) | — |
 | <10 ng/mL | Cyst carcinoembryonic antigen (CEA) favoring SCN | — |
 | >192 ng/mL | Cyst CEA suggesting MCN or IPMN | — |
 | Up to 20% / 50% / 10% | Malignancy risk: MCN / main-duct IPMN / branch-duct IPMN | — |

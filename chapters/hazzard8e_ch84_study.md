@@ -173,7 +173,7 @@ Fecal microbiota transplantation works well after a failed **6- to 8-week** vanc
 - Three or more mild-to-moderate episodes after failed tapering.
 - Two or more hospitalizations.
 - Moderate disease unresponsive after 1 week.
-- Possibly severe, even fulminant, disease unresponsive after 48 hours.
+- Severe, or even fulminant, disease that has not responded to 48 hours of standard therapy.
 
 **Algorithm — treatment and recurrence management of C. difficile colitis (p. 1304–1305)**
 
@@ -197,7 +197,7 @@ Hazzard presents bezlotoxumab, a monoclonal antibody against toxin B, for refrac
 
 ## Microscopic colitis
 
-Microscopic colitis encompasses lymphocytic colitis and collagenous colitis. Both cause chronic watery diarrhea with histologic inflammation despite normal endoscopic and radiologic findings. **Collagenous colitis** features a thickened subepithelial collagen band and predominates in women (about 9:1 in Harrison 22e). Hazzard gives both a strong female predominance, peaking in the sixth to eighth decades; Harrison 22e finds lymphocytic colitis nearly equal between sexes.
+Microscopic colitis encompasses lymphocytic colitis and collagenous colitis. Both cause chronic watery diarrhea with histologic inflammation despite normal endoscopic and radiologic findings. **Collagenous colitis** features a thickened subepithelial collagen band. Both forms occur most often in the sixth to eighth decades, with a strong female predominance.
 
 Patients report months to years of watery diarrhea and crampy pain relieved by fasting. Smoking, nonsteroidal anti-inflammatory drugs (NSAIDs), and acid suppressants are frequent associations. Exam, fecal occult blood, and colonoscopy are typically normal, so **colonic biopsies** establish the diagnosis. Exclude stool cultures, ova and parasites, and *Clostridioides difficile* toxin, plus celiac disease in lymphocytic colitis.
 

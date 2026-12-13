@@ -8,9 +8,9 @@ Study summary of Chapter 34; the book and the full chapter are the reference.
 
 - Why a family history matters and what a clinic screen can tell you — [September 2024 Q30](?chapter=34#ch34-heritability). Family history is relevant even when loss is first noticed late in life.
 - Which Hebrew word loses the most distinctive consonant cues in high-frequency loss — [June 2025 Q26](?chapter=34#exam-p495-mcq-ca570710752bad38efb708ba). High-frequency loss particularly affects consonant discrimination.
-- When poor speech understanding despite well-fitted hearing aids warrants a cochlear implant evaluation — [June 2026 Q39](?chapter=34#ch34-implant-referral). In Lin's NEJM review (not Hazzard), a four-frequency pure-tone average (PTA4) of **60 decibels (dB) or higher** with inadequate aided speech understanding warrants referral to a cochlear implant center.
+- When poor speech understanding despite well-fitted hearing aids warrants a cochlear implant evaluation — [June 2026 Q39](?chapter=34#ch34-implant-referral). In Lin's review (N Engl J Med, 2024), a four-frequency pure-tone average (PTA4) of **60 decibels (dB) or higher** with inadequate aided speech understanding warrants referral to a cochlear implant center.
 
-<p class="section-sources">Sources: <a href="?chapter=34#p495">Hazzard p. 495</a></p>
+<p class="section-sources">Sources: <a href="?chapter=34#p495">Hazzard p. 495</a>; Lin, N Engl J Med, 2024</p>
 
 ## Family history and assessment
 
