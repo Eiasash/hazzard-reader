@@ -2,6 +2,13 @@
   "schema": 1,
   "releases": [
     {
+      "version": "v689",
+      "date": "2026-12-13",
+      "changes": [
+        "31 questions on behavioral symptoms of dementia are now full clinical cases that turn on the book's own rules and numbers, with explanations that teach each choice."
+      ]
+    },
+    {
       "version": "v686",
       "date": "2026-12-13",
       "changes": [
