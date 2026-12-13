@@ -103376,20 +103376,20 @@
     "id": "mcq-53f3f3dfba6cba7bd697a2fb",
     "sourceIndex": 1266,
     "kind": "practice",
-    "q": "An 84-year-old nursing-home resident with moderate dementia is on scheduled toileting every 2 hours by day and stays dry most days. At night staff wake him every 2 hours to toilet him; he is now exhausted by day and agitated at night. Which night plan is best?",
+    "q": "An 84-year-old nursing-home resident with moderate dementia needs help to reach the toilet and has daily wet episodes. A 3-day record kept by staff shows that he is wet almost every day at about 07:30, 11:00, 15:30, and 20:00, and dry between those times. He cannot keep a record himself or remember exercises. Which caregiver method fits him best?",
     "o": [
-      "Keep waking him every 2 hours to toilet him, so he stays dry",
-      "Check on him every hour or two and toilet him only when he is awake",
-      "Insert an indwelling catheter at night so that he can sleep through",
-      "Give oxybutynin at bedtime so that he does not need to void at night"
+      "Taking him to the toilet every 2 to 3 hours by the clock",
+      "A toileting schedule set from his own wet and dry pattern",
+      "Asking every 2 hours if he is wet and praising dry checks",
+      "Teaching him to suppress the urge and squeeze the pelvic floor"
     ],
     "c": 1,
     "accepted": [
       1
     ],
     "t": "Hazzard",
-    "explanation": "**Care for incontinence at night should be individualized, because routine incontinence care can be very disruptive to sleep.** Older people wake often at night, so staff can check every hour or two and prompt to toilet only when the patient is found awake.\n\n**A. Wake every 2 hours.** Routine night toileting is very disruptive to sleep, as his exhaustion and agitation show.\n**B. Check and toilet when awake.** Checking every hour or two and toileting only when he is awake individualizes night care and protects sleep.\n**C. Night catheter.** An indwelling catheter brings infection risk and is not indicated to spare staff time or improve sleep.\n**D. Bedtime oxybutynin.** An anticholinergic risks delirium and retention in dementia.\n\nTrap: Continuing the 2-hourly waking tempts because the day schedule works, but routine night care disrupts sleep; at night staff check and toilet him only when he is awake.\n\nReference · Hazzard 8e, pp. 711, 713, 715.",
-    "ref": "Hazzard 8e, pp. 711, 713, 715",
+    "explanation": "**Habit training sets a toileting schedule individually modified to the patient's own pattern of continent voids and incontinence episodes; like scheduled toileting and prompted voiding, it is caregiver-dependent and aims to prevent wetting.** His staff record already shows when he wets, so toileting can be timed just before those moments.\n\n**A. Fixed 2- to 3-hour schedule.** Scheduled toileting at fixed intervals would work, but it ignores the clear pattern his record shows.\n**B. Schedule from his pattern.** Habit training times toileting to his recorded wet episodes, which a staff record has made clear.\n**C. Prompted voiding.** Prompted voiding suits residents who can respond to prompts, and its responders are found by a 3-day trial; his record already points to timed toileting.\n**D. Urge suppression and pelvic exercises.** These patient-dependent methods need intact memory and motivation, which he lacks.\n\nTrap: Taking him to the toilet every 2 to 3 hours by the clock tempts because scheduled toileting is the usual default, but his record shows a fixed pattern, and habit training times toileting to it.\n\nReference · Hazzard 8e, pp. 709–711, Table 47-10.",
+    "ref": "Hazzard 8e, pp. 709–711, Table 47-10",
     "images": [],
     "topic": 8,
     "law": false,
@@ -103400,7 +103400,7 @@
       "release": "v685",
       "route": "fix78-harden",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 47",
-      "locator": "pp. 711, 713, 715",
+      "locator": "pp. 709–711, Table 47-10",
       "outcome": "VERIFIED",
       "changedAt": "2026-12-13T11:00:00+02:00"
     },
@@ -103409,34 +103409,34 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Wake every 2 hours.** Routine night toileting is very disruptive to sleep, as his exhaustion and agitation show."
+          "body": ". Fixed 2- to 3-hour schedule.** Scheduled toileting at fixed intervals would work, but it ignores the clear pattern his record shows."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Check and toilet when awake.** Checking every hour or two and toileting only when he is awake individualizes night care and protects sleep."
+          "body": ". Schedule from his pattern.** Habit training times toileting to his recorded wet episodes, which a staff record has made clear."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Night catheter.** An indwelling catheter brings infection risk and is not indicated to spare staff time or improve sleep."
+          "body": ". Prompted voiding.** Prompted voiding suits residents who can respond to prompts, and its responders are found by a 3-day trial; his record already points to timed toileting."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Bedtime oxybutynin.** An anticholinergic risks delirium and retention in dementia."
+          "body": ". Urge suppression and pelvic exercises.** These patient-dependent methods need intact memory and motivation, which he lacks."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Care for incontinence at night should be individualized, because routine incontinence care can be very disruptive to sleep.** Older people wake often at night, so staff can check every hour or two and prompt to toilet only when the patient is found awake.\n"
+        "text": "**Habit training sets a toileting schedule individually modified to the patient's own pattern of continent voids and incontinence episodes; like scheduled toileting and prompted voiding, it is caregiver-dependent and aims to prevent wetting.** His staff record already shows when he wets, so toileting can be timed just before those moments.\n"
       },
       {
         "options": [
@@ -103459,7 +103459,7 @@
         ]
       },
       {
-        "text": "\nTrap: Continuing the 2-hourly waking tempts because the day schedule works, but routine night care disrupts sleep; at night staff check and toilet him only when he is awake.\n\nReference · Hazzard 8e, pp. 711, 713, 715."
+        "text": "\nTrap: Taking him to the toilet every 2 to 3 hours by the clock tempts because scheduled toileting is the usual default, but his record shows a fixed pattern, and habit training times toileting to it.\n\nReference · Hazzard 8e, pp. 709–711, Table 47-10."
       }
     ],
     "content_changed": true
