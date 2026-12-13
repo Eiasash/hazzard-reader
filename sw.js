@@ -1,8 +1,13 @@
-const CACHE_VERSION = 'v703';
+const CACHE_VERSION = 'v704';
 const freshLoader = !self.registration && new URL(self.location.href).searchParams.get('fresh') === '1';
-if (!freshLoader) importScripts('./js/reader-health.js');
+// Older registrations revalidate sw.js but can reuse HTTP-cached imports.
+// The versioned URL also works on the first upgrade from those registrations.
+if (!freshLoader) importScripts('./js/reader-health.js?release=' + CACHE_VERSION);
 let activationMethod = 'last older tab closed';
-const trace=(phase,details)=>HazzardHealth.trace(phase,{version:CACHE_VERSION,...details});
+async function trace(phase,details){
+  // Optional diagnostics must never veto an install or activation.
+  try{await self.HazzardHealth?.trace?.(phase,{version:CACHE_VERSION,...details});}catch{}
+}
 function failureDetails(error){
   const details={version:CACHE_VERSION};
   if(error?.asset)details.path=HazzardHealth.pathOnly(error.asset);
@@ -18,6 +23,11 @@ async function notifyPages(message){
 }
 async function workerError(stage,error){
   const details=failureDetails(error);
+  if(stage==='update install'&&!HazzardHealth.frames?.(error?.stack)?.length){
+    // Native exceptions can omit their origin. Identify the catch site honestly.
+    details.frames=HazzardHealth.frames?.(new Error().stack);
+    details.frameSource='handler';
+  }
   const page=await notifyPages({type:'HAZZARD_SW_ERROR',at:new Date().toISOString(),stage,...details}).catch(()=>null);
   // Only a foreground reader can attribute a worker error to a user action.
   if(page){
@@ -430,7 +440,7 @@ self.addEventListener('message', event => {
       () => self.postMessage({prepared:true}), async error => {
         const nextVersion=await replacementVersion(error);
         // The page owns this failure. Send its location so a single record includes the failed download and the action.
-        const details=fresh?{status:error?.status,path:error?.asset}:{...failureDetails(error),frames:HazzardHealth.frames(error?.stack)};
+        const details=fresh?{status:error?.status,path:error?.asset}:{...failureDetails(error),frames:HazzardHealth.frames?.(error?.stack)};
         self.postMessage({nextVersion,error:error.message,name:error?.name,details});
       }).finally(()=>shared?.close());
     return;
@@ -530,7 +540,7 @@ self.addEventListener('activate', event => {
     }
     if (ready) await pruneOldCaches();
     await trace('activated',{via:activationMethod,ready});
-    await HazzardHealth.release(CACHE_VERSION,activationMethod);
+    try{await self.HazzardHealth?.release?.(CACHE_VERSION,activationMethod);}catch{}
     await self.clients.claim();
   })().catch(async e=>{await workerError('worker activate',e);throw e}));
 });
