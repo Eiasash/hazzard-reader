@@ -70,6 +70,10 @@ self.HazzardHealth = (() => {
     if(typeof data.cache==='string'&&/^hazzard-shell-v\d+-sources(?:-alternate)?$/.test(data.cache))out.cache=data.cache;
     if(data.path)out.path=pathOnly(data.path);
     if(reasons.includes(data.reason))out.reason=data.reason;
+    if(Array.isArray(data.before)){
+      out.before=data.before.slice(-6).filter(e=>e&&label(e.route)&&label(e.tab)&&label(e.action)&&label(e.type))
+        .map(e=>({at:date(e.at),route:e.route,tab:e.tab,action:e.action,type:e.type}));
+    }
     if(Array.isArray(data.frames)){
       const safe=[];
       for(const frame of data.frames.slice(0,5)){

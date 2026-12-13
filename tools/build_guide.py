@@ -186,10 +186,10 @@ def steps(page, url):
     page.locator(first_numbers).first.wait_for()
     page.locator(first_numbers).first.evaluate("e=>e.scrollIntoView({block:'center'})")
     settle(page, 300)
-    key_controls='#study-key-numbers .table-actions'
+    key_controls='#study-key-numbers .reading-table-frame'
     page.locator(key_controls).first.scroll_into_view_if_needed()
     yield ('Review key numbers',
-           'Revision opens with Key numbers and Memory hooks expanded when available. Tap Open table to enlarge a reference, or tap its bookmark icon to save it in Notebook.',
+           'Tables start closed. Tap a title to see the rows here, Full screen to enlarge the table, or the bookmark to save it in Notebook.',
            HEIGHT, [box(page, key_controls)], [])
 
     yield ('Create a test or sit a past exam',
@@ -252,14 +252,14 @@ def steps(page, url):
     page.locator('#copy .open-table:visible').first.click()
     page.locator('#tableViewer[open]').wait_for()
     yield ('Compare values in a table',
-           'Tap Open table. Cards is the phone view; choose Grid to compare columns. Fit and the zoom buttons appear in Grid. Bookmark the table for Notebook or tap Close to return.',
+           'Tap Full screen. Cards is the phone view. Choose Grid to compare columns. Fit and the zoom buttons appear in Grid. Bookmark the table for Notebook or tap Close to return.',
            640,[box(page,'#tableViewer .table-views'),box(page,'#tableViewer .table-close')],[])
 
     go('?chapter=59&chapterTop=1')
-    page.locator('#copy img[alt^="Table"]:visible').first.click()
+    page.locator('#copy .open-printed-table:visible').first.click()
     page.locator('#imageZoom.printed-table-viewer[open]').wait_for()
     yield ('Read a printed table',
-           'Tap the printed table to enlarge it. Pan to read it, tap Fit for an overview or Actual size for the original scale. The bookmark and Close controls are at the top.',
+           'Tap Full screen beside a printed table to enlarge it. Pan to read it, tap Fit for an overview or Actual size for the original scale. The bookmark and Close controls are at the top.',
            440,[box(page,'#imageZoom .table-zoom-controls'),box(page,'#imageZoom .zoom-close')],[])
 
     go('?tab=chapters')
