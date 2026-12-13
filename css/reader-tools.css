@@ -437,10 +437,8 @@ body.mark-bar-open #fastScroll, body:has(#highlightEditor:not([hidden])) #fastSc
 }
 
 /* Current chapter highlight in Chapters list. */
-#chapterRows .library-row[data-current-chapter] {
-  background: color-mix(in srgb, var(--accent-soft) 68%, transparent);
-  padding-inline: 8px 4px;
-  border-radius: 8px;
+#library #chapterRows .library-row[data-current-chapter] {
+  background:var(--accent-soft);
 }
 
 /* Notebook text search across highlights, notes, bookmarks and questions. */

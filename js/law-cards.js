@@ -101,11 +101,13 @@ window.HazzardLawCards = (() => {
     try {
       const data = await read();
       if (host.dataset.bankId !== id || !host.querySelector('.mcq-result')) return;
-      const citations = host.querySelector('.mcq-citations') || host.querySelector('details.answer-sources');
+      // A repeated citation can be hidden after it is merged into the reference line.
+      // The card itself still needs one visible destination, in both practice and exam review.
+      const citations = host.querySelector('.mcq-citations:not([hidden])') || host.querySelector('details.answer-sources');
       const he = host.querySelector('.mcq-explanation')?.lang === 'he';
       const harrisonCards = data.cards.filter(card => teaches(card) && isHarrisonCard(card) && (card.id === question?.chapter || card.questions.some(q => q.id === id)));
       if (citations) for (const card of harrisonCards.filter(card => !harrisonCards.some(other => other.id === card.id + '-cited-pages'))) {
-        if (citations.querySelector('[data-harrison-card="' + card.id + '"]')) continue;
+        if (host.querySelector('[data-harrison-card="' + card.id + '"],.answer-study-link[href$="#law-card-' + card.id + '"]')) continue;
         const line = document.createElement('p'); line.className = 'meta mcq-harrison-study'; line.dataset.harrisonCard = card.id;
         const link = document.createElement('a');
         link.href = sourceURL(card.id, true, true);
@@ -123,7 +125,7 @@ window.HazzardLawCards = (() => {
         label.dir=he?'rtl':'ltr';label.textContent=card.id.startsWith('valve-')?(he?'לקריאה':'Study'):card.articleItem?(he?'מאמר הר״י ':'IMA article ')+card.articleItem:card.imaItem?(he?'הר״י ':'IMA ')+card.imaItem:(he?'מקור מצוטט':'Cited source');
         title.dir='auto';title.textContent=card.title;link.dir=label.dir;link.lang=he?'he':'en';link.append(label,' · ',title);
 
-        const base=citations?.querySelector('.mcq-source-text');
+        const base=citations?.querySelector('.mcq-source-row:not([hidden]) .mcq-source-text');
         if(base&&!card.articleItem&&!card.imaItem&&!card.id.startsWith('valve-')&&!base.querySelector('a')){
           link.dataset.lawSource=card.id;link.replaceChildren(...base.childNodes);base.append(link);
         }else links.append(link);
@@ -247,7 +249,6 @@ window.HazzardLawCards = (() => {
     const list=document.createElement('ul');for(const text of new Set(card.bullets)){
       if(!text.trim())continue;
       const li=document.createElement('li');
-      const priorPlain=text.replace(/<cite class="study-locator">[\s\S]*?<\/cite>/g,'').replace(/\s+/g,' ').trim();
       for(const part of text.split(/(<cite class="study-locator">[^<]+<\/cite>)/g)){
         if(!part)continue;
         if(part.startsWith('<cite class="study-locator">')){
@@ -262,8 +263,6 @@ window.HazzardLawCards = (() => {
         }
       }
       HazzardChapterContent.isolateMixedText(li);
-      const nextPlain=[...li.childNodes].filter(n=>!(n.nodeType===1&&n.matches('cite.study-locator,[data-reader-metadata]'))).map(n=>n.textContent).join('').replace(/\s+/g,' ').trim();
-      if(isClinical&&priorPlain&&nextPlain&&priorPlain!==nextPlain)li.dataset.priorBullet=priorPlain;
       list.append(li);
     }
     section.append(list);
@@ -305,19 +304,6 @@ window.HazzardLawCards = (() => {
       details.append(list);
     });
     return details;
-  }
-  function bulletAliases(copy,chapter='articles'){
-    const out=[];
-    for(const li of copy.querySelectorAll('.law-lesson li[data-prior-bullet]')){
-      const unitId=li.dataset.unit||li.querySelector('[data-unit]')?.dataset.unit;
-      const oldStr=li.dataset.priorBullet;
-      const cur=[...li.childNodes].filter(n=>!(n.nodeType===1&&n.matches('[data-reader-metadata]'))).map(n=>n.textContent).join('').replace(/\s+/g,' ').trim();
-      if(!unitId||!cur||oldStr===cur)continue;
-      let pre=0;while(pre<oldStr.length&&pre<cur.length&&oldStr[pre]===cur[pre])pre++;
-      let suf=0;while(suf<oldStr.length-pre&&suf<cur.length-pre&&oldStr[oldStr.length-1-suf]===cur[cur.length-1-suf])suf++;
-      out.push({chapter,id:unitId,old:oldStr,new:cur,edits:[[pre,oldStr.length-suf,pre,cur.length-suf]]});
-    }
-    return out;
   }
   let cachedArticleCorpus=null;
   async function matchesClinicalText(quote){
@@ -402,5 +388,5 @@ window.HazzardLawCards = (() => {
     });
   }
 
-  return {searchHarrison, decorate, questionLinks, isolateLocators, bulletAliases, matchesClinicalText};
+  return {searchHarrison, decorate, questionLinks, isolateLocators, matchesClinicalText};
 })();

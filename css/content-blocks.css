@@ -8,7 +8,7 @@
   line-height:1.5;
 }
 :is(#reader #copy,#cramBody,#revisionCards,.mcq-explanation,#syllabusContent,.guide-content) li {
-  overflow-wrap:normal;
+  overflow-wrap:break-word;
 }
 :is(#syllabusContent,.guide-content) :is(p,li) {font:var(--content-text);margin-block:0 .55em}
 #syllabusContent {padding-block:8px 16px}

@@ -243,7 +243,7 @@ function revealKeptPassage(card){
     end=start+text.length;
   }else{
     // Older personal cards still have their full passage on the back.
-    const match=resolveRangeInIndex(quote,index,reader.cid,reader.unitMap,reader.highlightAliases);
+    const match=resolveRangeInIndex(quote,index,reader.cid);
     if(!match)return false;
     ({start,end}=match);
   }
