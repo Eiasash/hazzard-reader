@@ -2,6 +2,13 @@
   "schema": 1,
   "releases": [
     {
+      "version": "v710",
+      "date": "2026-12-13",
+      "changes": [
+        " Neurodegenerative disorders questions: 10 past-exam explanations and 21 practice questions rewritten so every choice explains why it is right or wrong."
+      ]
+    },
+    {
       "version": "v709",
       "date": "2026-12-13",
       "changes": [
