@@ -2,6 +2,13 @@
   "schema": 1,
   "releases": [
     {
+      "version": "v684",
+      "date": "2026-12-13",
+      "changes": [
+        "46 more delirium practice questions are now full clinical cases: choices of the same kind with no giveaway wording, and explanations that teach why each choice is right or wrong."
+      ]
+    },
+    {
       "version": "v683",
       "date": "2026-12-13",
       "changes": [

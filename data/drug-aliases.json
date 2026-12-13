@@ -70890,24 +70890,6 @@
       }
     },
     {
-      "name": "Lofexidine",
-      "class": "Drugs for substance use disorders",
-      "aliases": [],
-      "sources": [],
-      "bankOnly": true,
-      "bankSources": [
-        {
-          "id": "mcq-06c4d31c3270ec735d9e25ac",
-          "evidenceField": "explanation",
-          "quote": "lofexidine"
-        }
-      ],
-      "classSource": {
-        "label": "ATC · N07BC04",
-        "url": "https://atcddd.fhi.no/atc_ddd_index/?code=N07BC04"
-      }
-    },
-    {
       "name": "Ganciclovir",
       "class": "Antivirals",
       "aliases": [],
