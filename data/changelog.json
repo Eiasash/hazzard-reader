@@ -2,10 +2,24 @@
   "schema": 1,
   "releases": [
     {
-      "version": "v728",
+      "version": "v730",
       "date": "2026-12-13",
       "changes": [
         "Parkinson disease practice questions: 32 rewritten so every choice explains why it is right or wrong, with answer positions spread evenly."
+      ]
+    },
+    {
+      "version": "v729",
+      "date": "2026-12-13",
+      "changes": [
+        "Two Parkinson past-exam explanations read more clearly."
+      ]
+    },
+    {
+      "version": "v728",
+      "date": "2026-12-13",
+      "changes": [
+        "Parkinson disease past-exam explanations: all 29 rewritten so every choice explains why it is right or wrong."
       ]
     },
     {
