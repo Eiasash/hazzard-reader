@@ -2,6 +2,13 @@
   "schema": 1,
   "releases": [
     {
+      "version": "v695",
+      "date": "2026-12-13",
+      "changes": [
+        "21 questions on other neurodegenerative disorders (Lewy body, frontotemporal, aphasias, MSA, PSP, ALS, head injury, seizures) are now board-level clinical cases that turn on the book's criteria and numbers, with every choice named exactly as shown."
+      ]
+    },
+    {
       "version": "v692",
       "date": "2026-12-13",
       "changes": [
