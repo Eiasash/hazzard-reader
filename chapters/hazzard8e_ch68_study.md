@@ -483,7 +483,7 @@ no: Match procedure to degenerative pain generator: consider lumbar ESI for radi
 | Duloxetine | 20–60 mg/day; 4-wk taper; avoid after falls/fractures | [p. 1063](?chapter=68#p1063) · 2026, 2024 |
 | Amitriptyline, nortriptyline | 10–50 mg bedtime; **avoid** (anticholinergic toxicity, falls) | [p. 1063](?chapter=68#p1063) · 2025 |
 | Carbamazepine, oxcarbazepine | 200–400 mg 2×/day (max 1,200); 150–300 mg 2×/day (max 2,400 mg/day) | [p. 1063](?chapter=68#p1063) · 2024 |
-| Gabapentin, pregabalin | Gabapentin 100 mg bedtime, up to 900 mg 3×/day; pregabalin 25 mg bedtime, up to 75 mg 3×/day; renal contraindication printed; avoid concurrent opioids | [p. 1063](?chapter=68#p1063) · 2020 |
+| Gabapentin, pregabalin | Gabapentin 100 mg bedtime, up to 900 mg 3×/day; pregabalin 25 mg bedtime, up to 75 mg 3×/day; contraindicated in renal impairment; avoid concurrent opioids | [p. 1063](?chapter=68#p1063) · 2020 |
 | Capsaicin 0.075% cream | Thin film up to 4×/day | [p. 1064](?chapter=68#p1064) · 2020 |
 | Pain duration | Acute approx. ≤3 mo; chronic >3 mo; high-impact: 6 mo most/every-day limitation | [p. 1055](?chapter=68#p1055) |
 | Chronic pain burden | Estimated 25%–75% (higher in care homes); 60%–70% multisite; >60% multiple types | [p. 1055](?chapter=68#p1055) |

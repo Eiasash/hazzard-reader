@@ -8596,13 +8596,13 @@
       },
       {
         "title": "Timed Up and Go",
-        "mnemonic": "Timed Up and Go: Rise, Three, Turn, Return, Rest — no book cut-point.",
+        "mnemonic": "Timed Up and Go: Rise, Three, Turn, Return, Rest — no set cut-point.",
         "page": "637",
         "groups": [
           {
             "title": "",
             "items": [
-              "Exam trap: the book gives no cut-point; the 15-second threshold comes from the World Falls Guidelines (2022), not Hazzard."
+              "Exam trap: Hazzard gives no cut-point; the 15-second threshold comes from the World Falls Guidelines (2022)."
             ]
           }
         ],
@@ -19461,7 +19461,7 @@
             "title": "",
             "items": [
               "Sequence: nothing by mouth, flatus tube and potassium plus magnesium correction, then neostigmine unless a relative contraindication (recent myocardial infarction, asthma, bradycardia, beta-blockers) applies, then endoscopic decompression, then polyethylene glycol against recurrence.",
-              "Ischemia and perforation risk rises beyond a cecum of 10 to 12 centimeters or 6 days of distension (ASGE guideline, 2020)."
+              "Ischemia and perforation risk rises beyond a cecum of 10 to 12 centimeters or 6 days of distension."
             ]
           }
         ],
