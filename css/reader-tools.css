@@ -152,7 +152,7 @@ body:not(.answer-mark-bar-open):not(:has(#mcqViewport:not([hidden]),#readerUpdat
   --question-top:var(--active-header-height,48px);
 }
 body:has(#readerViewport:not([hidden]):not([inert]) #mcqViewport.question-run:not([hidden])) #chapterHeader {transition:none}
-body:has(#chapterHeader.is-collapsed):not(:has(#readerUpdateButton:not([hidden]),#highlightEditor:not([hidden]),#markBar:not([hidden]),#readerActions #edgeSections:not([hidden]))) #bottomSlot {
+body:not(:has(#readerUpdateButton:not([hidden]),#highlightEditor:not([hidden]),#markBar:not([hidden]),#readerActions #edgeSections:not([hidden]))) #bottomSlot.bars-hidden {
   visibility:hidden;
 }
 #findBar.bars-hidden {visibility:hidden;pointer-events:none}

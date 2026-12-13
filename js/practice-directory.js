@@ -180,12 +180,14 @@ window.HazzardPracticeDirectory = (() => {
       term:params.get('term')??prior.term??''
     };
   }
-  function selected(rows,{kind='all',term='',sitting='',topics=[]},chapterMembers){
+  function selected(rows,{kind='all',term='',sitting='',topics=[]},chapterMembers,showPool){
+    let pool=matches(rows,kind,term);
+    if(sitting)pool=pool.filter(q=>q.kind!=='past'||(/^\d{4}$/.test(sitting)?q.t.startsWith(sitting+'-'):q.t.replace(/-Basic$/,'-Subspec')===sitting));
+    showPool?.(pool);
     if(topics.includes(NO_TOPICS))return [];
+    if(!topics.length)return pool;
     const scopes=topics.map(id=>id.startsWith('ch:')?chapterMembers?.get(id.slice(3)):Number(id));
-    return matches(rows,kind,term).filter(q=>
-      (!sitting||q.kind!=='past'||(/^\d{4}$/.test(sitting)?q.t.startsWith(sitting+'-'):q.t.replace(/-Basic$/,'-Subspec')===sitting))&&
-      (!scopes.length||scopes.some(scope=>typeof scope==='number'?HazzardMCQ.membership(q).includes(scope):scope?.has(q.id))));
+    return pool.filter(q=>scopes.some(scope=>typeof scope==='number'?HazzardMCQ.membership(q).includes(scope):scope?.has(q.id)));
   }
   function chapterMembership(context){
     const map=new Map(Object.entries(context.evidence.currentChapters||{}).map(([id,ids])=>[id,new Set(ids)]));
@@ -228,7 +230,7 @@ window.HazzardPracticeDirectory = (() => {
     refresh();
     return types;
   }
-  function topicPicker(topics,state,onChange,counts){
+  function topicPicker(topics,state,onChange,members){
     const picker=element('div','directory-topics');
     const trigger=element('button','directory-topic-line','Topics');trigger.type='button';
     trigger.setAttribute('aria-haspopup','dialog');
@@ -258,9 +260,19 @@ window.HazzardPracticeDirectory = (() => {
       };
       return {label,checkbox,id,name,total};
     });
+    // Count the same search, sitting and sources as the results, before the topic restriction.
+    let pool=null;
+    function showCounts(){
+      if(!pool)return;
+      const ids=new Set(pool.map(q=>q.id));
+      for(const {id,total} of choices){
+        let n=0;
+        for(const q of members.get(id.slice(3))||[])if(ids.has(q))n++;
+        total.textContent=String(n);
+      }
+    }
+    function showPool(rows){pool=rows;if(sheet.open)showCounts();}
     function refresh(){
-      const shown=counts?.(state.kind);
-      if(shown)for(const {id,total} of choices)total.textContent=String(shown.get(id)??0);
       const allSelected=!state.topics.length;
       const count=state.topics.length;
       const only=topics.find(([id])=>count===1&&id===state.topics[0]);
@@ -288,39 +300,31 @@ window.HazzardPracticeDirectory = (() => {
     none.onclick=()=>change([]);
     done.onclick=()=>sheet.close();
     trigger.onclick=()=>{
-      find.value='';findTopics();sheet.showModal();done.focus({preventScroll:true});
+      find.value='';findTopics();showCounts();sheet.showModal();done.focus({preventScroll:true});
     };
     sheet.addEventListener('click',event=>{if(event.target===sheet)sheet.close();});
     list.append(empty);sheet.append(header,list);picker.append(trigger,sheet);
     refresh();
-    return {picker,refresh};
+    return {picker,refresh,showPool};
   }
   function controls(rows,state,{topics=[],members,onChange,search=false,sittings=false}){
     const form=element('div','question-filters');
-    // The bank's Topics counts follow the chosen sources.
-    const byKind=new Map(),counts=sittings&&(kind=>{
-      if(!byKind.has(kind)){
-        const ids=new Set(rows.filter(q=>kind==='all'||q.kind===kind).map(q=>q.id));
-        byKind.set(kind,new Map(topics.map(([id])=>[id,[...(members?.get(id.slice(3))||[])].filter(q=>ids.has(q)).length])));
-      }
-      return byKind.get(kind);
-    });
-    const topicList=topics.length?topicPicker(topics,state,onChange,counts||null):null;
+    const topicList=topics.length?topicPicker(topics,state,onChange,members):null;
+    const exam=sittings?element('label','directory-sitting','Exam sitting'):null;
     form.append(sourceToggle(rows,state,()=>{
-      if(sittings)select.disabled=state.kind==='practice';
+      if(exam)exam.hidden=state.kind==='practice';
       topicList?.refresh();
       onChange();
     }));
     if(topicList)form.append(topicList.picker);
     const select=element('select','directory-control');
     if(sittings){
-      const exam=element('label','directory-sitting','Exam sitting');
       const exams=[...new Set(rows.filter(q=>q.kind==='past').map(q=>q.t.replace(/-Basic$/,'-Subspec')))];
       exams.sort((a,b)=>HazzardEvidence.sittingDate(b)-HazzardEvidence.sittingDate(a));
       select.add(new Option('All sittings',''));
       for(const year of new Set(exams.map(key=>key.slice(0,4))))select.add(new Option(year,year));
       for(const sitting of exams)select.add(new Option(sittingName(sitting),sitting));
-      select.value=state.sitting;select.disabled=state.kind==='practice';
+      select.value=state.sitting;exam.hidden=state.kind==='practice';
       select.onchange=()=>{state.sitting=select.value;onChange();};
       if(exams.length){exam.append(select);form.append(exam);}
     }
@@ -331,7 +335,7 @@ window.HazzardPracticeDirectory = (() => {
       input.oninput=()=>{state.term=input.value;onChange();};
       form.append(input);
     }
-    return {form,input};
+    return {form,input,showPool:topicList?.showPool};
   }
   function list(host,questions,{renderRow,prepare,limit=PAGE,current=()=>true}){
     const entries=element('ul','directory-list'),more=element('button','directory-more','Show more questions');
@@ -415,7 +419,7 @@ window.HazzardPracticeDirectory = (() => {
       try{if(selection.term.trim())await prepareSearch(rows,selection.term);}
       catch{if(ticket===drawTurn&&!signal.aborted)status.textContent='Question text could not load. Try your search again.';return;}
       if(ticket!==drawTurn||signal.aborted)return;
-      shown=selected(rows,selection,members);
+      shown=selected(rows,selection,members,filters.showPool);
       count();
       if(shown.length){
         time.href=writeFilters(new URL('?chapter=mock&n=20',location.href),selection).href;
