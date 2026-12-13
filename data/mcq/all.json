@@ -16721,7 +16721,7 @@
       1
     ],
     "t": "AGS Beers 2023",
-    "explanation": "**Opioids with benzodiazepines are a drug–drug interaction to avoid, because concomitant use can cause profound sedation, respiratory depression, coma and death.** The exception for transitioning or reducing opioids applies to gabapentinoids, not benzodiazepines.\n\n**A. Long-acting only.** The avoidance applies to benzodiazepines as a class.\n**B. Avoid the combination.** This is the recommendation and its rationale.\n**C. Allowed during a taper.** The taper exception is written for gabapentin and pregabalin with opioids.\n**D. Z-drug instead.** Z-drugs have adverse events similar to benzodiazepines.\n\nTrap: Allowing it during an opioid taper tempts as a temporary exception, but that exception is for gabapentinoids; opioids with benzodiazepines are avoided.\n\nReference · AGS Beers Criteria 2023, Tables 2 and 5.",
+    "explanation": "**Opioids with benzodiazepines are a drug–drug interaction to avoid, because concomitant use can cause profound sedation, respiratory depression, coma and death.** The exception for transitioning or reducing opioids applies to gabapentinoids, not benzodiazepines.\n\n**A. Long-acting only.** The avoidance applies to benzodiazepines as a class.\n**B. Avoid the combination.** Opioids with benzodiazepines are avoided because together they can cause profound sedation, respiratory depression, coma and death.\n**C. Allowed during a taper.** The taper exception is written for gabapentin and pregabalin with opioids.\n**D. Z-drug instead.** Z-drugs have adverse events similar to benzodiazepines.\n\nTrap: Allowing it during an opioid taper tempts as a temporary exception, but that exception is for gabapentinoids; opioids with benzodiazepines are avoided.\n\nReference · AGS Beers Criteria 2023, Tables 2 and 5.",
     "ref": "AGS Beers Criteria 2023 — pp 2060",
     "images": [],
     "topic": 8,
@@ -16730,7 +16730,7 @@
     "chapterTitle": "MEDICATION PRESCRIBING AND DE-PRESCRIBING",
     "sourceType": "Hazzard practice",
     "sourceChecked": {
-      "release": "v678",
+      "release": "v681",
       "route": "fix70a-book-check",
       "source": "American Geriatrics Society 2023 Updated AGS Beers Criteria, J Am Geriatr Soc 2023;71(7):2052-2081",
       "locator": "Beers 2023 Tables 2 and 5",
@@ -16749,7 +16749,7 @@
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Avoid the combination.** This is the recommendation and its rationale."
+          "body": ". Avoid the combination.** Opioids with benzodiazepines are avoided because together they can cause profound sedation, respiratory depression, coma and death."
         }
       ],
       [
@@ -58058,7 +58058,7 @@
       3
     ],
     "t": "Hazzard",
-    "explanation": "**Predicting toxicity does not lower it; acting on the assessment does.** CRASH separates low risk (7% hematologic, 33% nonhematologic toxicity) from high risk (100% and 93%); in a randomized trial, multidisciplinary review of the CGA with tailored interventions reduced chemotherapy toxicity by 10% compared with sending the results to the oncologist.\n\n**A. Routine history and exam.** The CGA finds problems routine history and physical miss.\n**B. Repeat performance status.** Performance status alone is not sufficient.\n**C. Results sent, usual care.** This was the control arm, without interventions.\n**D. Team review, tailored interventions.** This is the approach that reduced toxicity.\n\nTrap: Sending the assessment results to the oncologist tempts as acting on them, but that was the control arm; team review with tailored interventions lowered toxicity.\n\nReference · Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 88, p. 1388",
+    "explanation": "**Predicting toxicity does not lower it; acting on the assessment does.** CRASH separates low risk (7% hematologic, 33% nonhematologic toxicity) from high risk (100% and 93%); in a randomized trial, multidisciplinary review of the CGA with tailored interventions reduced chemotherapy toxicity by 10% compared with sending the results to the oncologist.\n\n**A. Routine history and exam.** The CGA finds problems routine history and physical miss.\n**B. Repeat performance status.** Performance status alone is not sufficient.\n**C. Results sent, usual care.** This was the control arm, without interventions.\n**D. Team review, tailored interventions.** In the randomized trial, team review of the geriatric assessment with tailored interventions cut chemotherapy toxicity by 10% compared with sending the results to the oncologist.\n\nTrap: Sending the assessment results to the oncologist tempts as acting on them, but that was the control arm; team review with tailored interventions lowered toxicity.\n\nReference · Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 88, p. 1388",
     "ref": "Hazzard 8e (marked) · p. 1388, CRASH assessment",
     "images": [],
     "topic": 26,
@@ -58069,7 +58069,7 @@
     "topics": [],
     "label": "Source: Hazzard 8e (marked) · p. 1388, CRASH assessment",
     "sourceChecked": {
-      "release": "v678",
+      "release": "v681",
       "route": "fix70c-source-review",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed.",
       "locator": "p. 1388",
@@ -58102,7 +58102,7 @@
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Team review, tailored interventions.** This is the approach that reduced toxicity."
+          "body": ". Team review, tailored interventions.** In the randomized trial, team review of the geriatric assessment with tailored interventions cut chemotherapy toxicity by 10% compared with sending the results to the oncologist."
         }
       ]
     ],
@@ -76539,7 +76539,7 @@
       0
     ],
     "t": "AGS Beers 2023",
-    "explanation": "**Antidepressants with strong anticholinergic activity, such as amitriptyline, are to be avoided because they are highly anticholinergic, sedating and cause orthostatic hypotension.** Each of these effects can contribute to falls.\n\n**A. Anticholinergic, sedating, orthostatic.** This is the stated rationale for avoiding amitriptyline.\n**B. Stroke and mortality in dementia.** This is the rationale given for antipsychotics.\n**C. Dependence and tolerance.** This is the rationale given for barbiturates.\n**D. Lung, liver and nerve toxicity.** This is the rationale given for long-term nitrofurantoin.\n\nTrap: Stroke and mortality in dementia tempt as the dangers of a psychotropic, but that is the antipsychotic profile; amitriptyline is avoided for anticholinergic, sedating and orthostatic effects.\n\nReference · AGS Beers Criteria 2023, J Am Geriatr Soc 2023;71:2052–2081, Table 2. Hazzard 8e, Ch. 43, p. 635.",
+    "explanation": "**Antidepressants with strong anticholinergic activity, such as amitriptyline, are to be avoided because they are highly anticholinergic, sedating and cause orthostatic hypotension.** Each of these effects can contribute to falls.\n\n**A. Anticholinergic, sedating, orthostatic.** Amitriptyline is avoided because it is highly anticholinergic, sedating and causes orthostatic hypotension, each a fall risk.\n**B. Stroke and mortality in dementia.** Stroke, faster cognitive decline and higher mortality in dementia are why antipsychotics are avoided, not tricyclics.\n**C. Dependence and tolerance.** Physical dependence and tolerance to the sleep benefit are why barbiturates are avoided.\n**D. Lung, liver and nerve toxicity.** Pulmonary toxicity, hepatotoxicity and peripheral neuropathy are why long-term nitrofurantoin is avoided.\n\nTrap: Stroke and mortality in dementia tempt as the dangers of a psychotropic, but that is the antipsychotic profile; amitriptyline is avoided for anticholinergic, sedating and orthostatic effects.\n\nReference · AGS Beers Criteria 2023, J Am Geriatr Soc 2023;71:2052–2081, Table 2. Hazzard 8e, Ch. 43, p. 635.",
     "ref": "AGS Beers Criteria 2023 — pp 2059",
     "images": [],
     "topic": 4,
@@ -76548,7 +76548,7 @@
     "chapterTitle": "Falls",
     "sourceType": "Hazzard practice",
     "sourceChecked": {
-      "release": "v678",
+      "release": "v681",
       "route": "fix70a-book-check",
       "source": "American Geriatrics Society 2023 Updated AGS Beers Criteria, J Am Geriatr Soc 2023;71(7):2052-2081",
       "locator": "Beers 2023 Table 2",
@@ -76560,28 +76560,28 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Anticholinergic, sedating, orthostatic.** This is the stated rationale for avoiding amitriptyline."
+          "body": ". Anticholinergic, sedating, orthostatic.** Amitriptyline is avoided because it is highly anticholinergic, sedating and causes orthostatic hypotension, each a fall risk."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Stroke and mortality in dementia.** This is the rationale given for antipsychotics."
+          "body": ". Stroke and mortality in dementia.** Stroke, faster cognitive decline and higher mortality in dementia are why antipsychotics are avoided, not tricyclics."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Dependence and tolerance.** This is the rationale given for barbiturates."
+          "body": ". Dependence and tolerance.** Physical dependence and tolerance to the sleep benefit are why barbiturates are avoided."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Lung, liver and nerve toxicity.** This is the rationale given for long-term nitrofurantoin."
+          "body": ". Lung, liver and nerve toxicity.** Pulmonary toxicity, hepatotoxicity and peripheral neuropathy are why long-term nitrofurantoin is avoided."
         }
       ]
     ],
@@ -81931,7 +81931,7 @@
       2
     ],
     "t": "AGS Beers 2023",
-    "explanation": "**Amitriptyline is to be avoided because it is highly anticholinergic, sedating and causes orthostatic hypotension, and no neuropathic-pain exception is listed.** Only doxepin at 6 mg/day or less has a placebo-like safety profile.\n\n**A. Nortriptyline.** Nortriptyline is on the same list of strongly anticholinergic antidepressants.\n**B. Neuropathic pain exception.** No such exception is listed.\n**C. Avoid it.** This is the recommendation and its rationale.\n**D. Doxepin 25 mg.** Doxepin above 6 mg/day is itself to be avoided.\n\nTrap: Switching to nortriptyline tempts as the gentler tricyclic, but it is on the same strongly anticholinergic list.\n\nReference · AGS Beers Criteria 2023, Table 2.",
+    "explanation": "**Amitriptyline is to be avoided because it is highly anticholinergic, sedating and causes orthostatic hypotension, and no neuropathic-pain exception is listed.** Only doxepin at 6 mg/day or less has a placebo-like safety profile.\n\n**A. Nortriptyline.** Nortriptyline is on the same list of strongly anticholinergic antidepressants.\n**B. Neuropathic pain exception.** No such exception is listed.\n**C. Avoid it.** Amitriptyline is highly anticholinergic, sedating and causes orthostatic hypotension, which fits his postural drop and dizziness; no neuropathic-pain exception is listed.\n**D. Doxepin 25 mg.** Doxepin above 6 mg/day is itself to be avoided.\n\nTrap: Switching to nortriptyline tempts as the gentler tricyclic, but it is on the same strongly anticholinergic list.\n\nReference · AGS Beers Criteria 2023, Table 2.",
     "ref": "AGS Beers Criteria 2023 — pp 2059",
     "images": [],
     "topic": 8,
@@ -81940,7 +81940,7 @@
     "chapterTitle": "MEDICATION PRESCRIBING AND DE-PRESCRIBING",
     "sourceType": "Hazzard practice",
     "sourceChecked": {
-      "release": "v678",
+      "release": "v681",
       "route": "fix70a-book-check",
       "source": "American Geriatrics Society 2023 Updated AGS Beers Criteria, J Am Geriatr Soc 2023;71(7):2052-2081",
       "locator": "Beers 2023 Table 2",
@@ -81966,7 +81966,7 @@
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Avoid it.** This is the recommendation and its rationale."
+          "body": ". Avoid it.** Amitriptyline is highly anticholinergic, sedating and causes orthostatic hypotension, which fits his postural drop and dizziness; no neuropathic-pain exception is listed."
         }
       ],
       [
@@ -88910,7 +88910,7 @@
       1
     ],
     "t": "AGS Beers 2023",
-    "explanation": "**Warfarin with an SSRI increases the risk of bleeding; the combination is avoided when possible, and if used together the INR is monitored closely.**\n\n**A. Sodium, monthly INR.** SSRIs do need sodium monitoring, but the interaction calls for close INR monitoring.\n**B. Close INR monitoring.** This is the recommendation when both are needed.\n**C. Platelet counts.** Platelet counts are not the recommended monitoring.\n**D. Anti-factor Xa.** Anti-factor Xa activity does not measure the warfarin effect.\n\nTrap: Checking sodium with monthly INR tempts because SSRIs do lower sodium, but the warfarin interaction calls for close INR monitoring.\n\nReference · AGS Beers Criteria 2023, Table 5.",
+    "explanation": "**Warfarin with an SSRI increases the risk of bleeding; the combination is avoided when possible, and if used together the INR is monitored closely.**\n\n**A. Sodium, monthly INR.** SSRIs do need sodium monitoring, but the interaction calls for close INR monitoring.\n**B. Close INR monitoring.** When warfarin and an SSRI must be combined, the INR is watched closely because together they raise bleeding risk.\n**C. Platelet counts.** Platelet counts are not the recommended monitoring.\n**D. Anti-factor Xa.** Anti-factor Xa activity does not measure the warfarin effect.\n\nTrap: Checking sodium with monthly INR tempts because SSRIs do lower sodium, but the warfarin interaction calls for close INR monitoring.\n\nReference · AGS Beers Criteria 2023, Table 5.",
     "ref": "AGS Beers Criteria 2023 — pp 2071",
     "images": [],
     "topic": 8,
@@ -88919,7 +88919,7 @@
     "chapterTitle": "MEDICATION PRESCRIBING AND DE-PRESCRIBING",
     "sourceType": "Hazzard practice",
     "sourceChecked": {
-      "release": "v678",
+      "release": "v681",
       "route": "fix70a-book-check",
       "source": "American Geriatrics Society 2023 Updated AGS Beers Criteria, J Am Geriatr Soc 2023;71(7):2052-2081",
       "locator": "Beers 2023 Table 5",
@@ -88938,7 +88938,7 @@
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Close INR monitoring.** This is the recommendation when both are needed."
+          "body": ". Close INR monitoring.** When warfarin and an SSRI must be combined, the INR is watched closely because together they raise bleeding risk."
         }
       ],
       [
@@ -109484,7 +109484,7 @@
       0
     ],
     "t": "AGS Beers 2023",
-    "explanation": "**Ciprofloxacin doses used for common infections typically need reduction when creatinine clearance is below 30 mL/min, because of increased risk of CNS effects such as seizures and confusion and of tendon rupture.**\n\n**A. Reduce the dose.** This is the recommendation below 30 mL/min.\n**B. Avoid below 50.** The recommendation is reduction below 30, not avoidance.\n**C. Usual dose until 15.** Reduction starts below 30.\n**D. Usual dose with monitoring.** Monitoring does not replace the dose reduction.\n\nTrap: Avoiding it below 50 tempts as renal caution, but ciprofloxacin is dose-reduced below 30, not avoided.\n\nReference · AGS Beers Criteria 2023, Table 6.",
+    "explanation": "**Ciprofloxacin doses used for common infections typically need reduction when creatinine clearance is below 30 mL/min, because of increased risk of CNS effects such as seizures and confusion and of tendon rupture.**\n\n**A. Reduce the dose.** Below a clearance of 30 mL/min the ciprofloxacin dose is reduced, because seizures, confusion and tendon rupture become more likely.\n**B. Avoid below 50.** The recommendation is reduction below 30, not avoidance.\n**C. Usual dose until 15.** Reduction starts below 30.\n**D. Usual dose with monitoring.** Monitoring does not replace the dose reduction.\n\nTrap: Avoiding it below 50 tempts as renal caution, but ciprofloxacin is dose-reduced below 30, not avoided.\n\nReference · AGS Beers Criteria 2023, Table 6.",
     "ref": "AGS Beers Criteria 2023 — pp 2072",
     "images": [],
     "topic": 8,
@@ -109493,7 +109493,7 @@
     "chapterTitle": "MEDICATION PRESCRIBING AND DE-PRESCRIBING",
     "sourceType": "Hazzard practice",
     "sourceChecked": {
-      "release": "v678",
+      "release": "v681",
       "route": "fix70a-book-check",
       "source": "American Geriatrics Society 2023 Updated AGS Beers Criteria, J Am Geriatr Soc 2023;71(7):2052-2081",
       "locator": "Beers 2023 Table 6",
@@ -109505,7 +109505,7 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Reduce the dose.** This is the recommendation below 30 mL/min."
+          "body": ". Reduce the dose.** Below a clearance of 30 mL/min the ciprofloxacin dose is reduced, because seizures, confusion and tendon rupture become more likely."
         }
       ],
       [
@@ -119302,7 +119302,7 @@
       0
     ],
     "t": "AGS Beers 2023",
-    "explanation": "**Below a creatinine clearance of 30 mL/min, extended-release tramadol is avoided and the immediate-release dose is reduced, because of CNS adverse effects.** At the same threshold, duloxetine and all NSAIDs, including COX-2 selective agents, are avoided.\n\n**A. Avoid ER, reduce IR.** This is the recommendation below 30 mL/min.\n**B. Continue until 15.** The threshold is 30 mL/min.\n**C. Duloxetine.** Duloxetine is avoided below 30 mL/min because of gastrointestinal effects.\n**D. Celecoxib.** NSAIDs, including COX-2 selective agents, are avoided below 30 mL/min.\n\nTrap: Switching to duloxetine tempts as a non-opioid alternative, but duloxetine is also avoided below a clearance of 30 mL/min.\n\nReference · AGS Beers Criteria 2023, J Am Geriatr Soc 2023;71:2052–2081, Table 6.",
+    "explanation": "**Below a creatinine clearance of 30 mL/min, extended-release tramadol is avoided and the immediate-release dose is reduced, because of CNS adverse effects.** At the same threshold, duloxetine and all NSAIDs, including COX-2 selective agents, are avoided.\n\n**A. Avoid ER, reduce IR.** Below a clearance of 30 mL/min extended-release tramadol is avoided and the immediate-release dose reduced, because of CNS adverse effects such as her confusion.\n**B. Continue until 15.** The threshold is 30 mL/min.\n**C. Duloxetine.** Duloxetine is avoided below 30 mL/min because of gastrointestinal effects.\n**D. Celecoxib.** NSAIDs, including COX-2 selective agents, are avoided below 30 mL/min.\n\nTrap: Switching to duloxetine tempts as a non-opioid alternative, but duloxetine is also avoided below a clearance of 30 mL/min.\n\nReference · AGS Beers Criteria 2023, J Am Geriatr Soc 2023;71:2052–2081, Table 6.",
     "ref": "AGS Beers Criteria 2023 — pp 2073",
     "images": [],
     "topic": 4,
@@ -119311,7 +119311,7 @@
     "chapterTitle": "Falls",
     "sourceType": "Hazzard practice",
     "sourceChecked": {
-      "release": "v678",
+      "release": "v681",
       "route": "fix70a-book-check",
       "source": "American Geriatrics Society 2023 Updated AGS Beers Criteria, J Am Geriatr Soc 2023;71(7):2052-2081",
       "locator": "Beers 2023 Table 6",
@@ -119324,7 +119324,7 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Avoid ER, reduce IR.** This is the recommendation below 30 mL/min."
+          "body": ". Avoid ER, reduce IR.** Below a clearance of 30 mL/min extended-release tramadol is avoided and the immediate-release dose reduced, because of CNS adverse effects such as her confusion."
         }
       ],
       [
@@ -150680,7 +150680,7 @@
       2
     ],
     "t": "AGS Beers 2023",
-    "explanation": "**Gabapentin and pregabalin need a dose reduction when creatinine clearance is below 60 mL/min because of CNS adverse effects.** Baclofen, by contrast, is avoided when eGFR is below 60 mL/min because of encephalopathy.\n\n**A. Stop.** Gabapentin is dose-reduced, not avoided; avoidance below 60 applies to baclofen.\n**B. Keep until 30.** The threshold for gabapentin is 60 mL/min.\n**C. Reduce the dose.** This is the recommendation below 60 mL/min.\n**D. Pregabalin.** Pregabalin has the same dose-reduction rule below 60 mL/min.\n\nTrap: Stopping gabapentin below 60 tempts because that threshold applies, but gabapentin is dose-reduced there; avoidance below 60 applies to baclofen.\n\nReference · AGS Beers Criteria 2023, J Am Geriatr Soc 2023;71:2052–2081, Table 6.",
+    "explanation": "**Gabapentin and pregabalin need a dose reduction when creatinine clearance is below 60 mL/min because of CNS adverse effects.** Baclofen, by contrast, is avoided when eGFR is below 60 mL/min because of encephalopathy.\n\n**A. Stop.** Gabapentin is dose-reduced, not avoided; avoidance below 60 applies to baclofen.\n**B. Keep until 30.** The threshold for gabapentin is 60 mL/min.\n**C. Reduce the dose.** Gabapentin is dose-reduced once clearance is below 60 mL/min, so at 40 mL/min the dose comes down to limit CNS adverse effects.\n**D. Pregabalin.** Pregabalin has the same dose-reduction rule below 60 mL/min.\n\nTrap: Stopping gabapentin below 60 tempts because that threshold applies, but gabapentin is dose-reduced there; avoidance below 60 applies to baclofen.\n\nReference · AGS Beers Criteria 2023, J Am Geriatr Soc 2023;71:2052–2081, Table 6.",
     "ref": "AGS Beers Criteria 2023 — pp 2073",
     "images": [],
     "topic": 4,
@@ -150689,7 +150689,7 @@
     "chapterTitle": "Falls",
     "sourceType": "Hazzard practice",
     "sourceChecked": {
-      "release": "v678",
+      "release": "v681",
       "route": "fix70a-book-check",
       "source": "American Geriatrics Society 2023 Updated AGS Beers Criteria, J Am Geriatr Soc 2023;71(7):2052-2081",
       "locator": "Beers 2023 Table 6",
@@ -150715,7 +150715,7 @@
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Reduce the dose.** This is the recommendation below 60 mL/min."
+          "body": ". Reduce the dose.** Gabapentin is dose-reduced once clearance is below 60 mL/min, so at 40 mL/min the dose comes down to limit CNS adverse effects."
         }
       ],
       [
@@ -157593,7 +157593,7 @@
       1
     ],
     "t": "AGS Beers 2023",
-    "explanation": "**First-generation antihistamines are highly anticholinergic; clearance falls with age and tolerance develops when they are used as hypnotics, while confusion, constipation and other anticholinergic effects remain.**\n\n**A. Tolerance removes side effects.** Tolerance develops to the hypnotic effect, not the anticholinergic effects.\n**B. Avoid it.** This is the recommendation and its rationale.\n**C. Daytime only.** The exception concerns acute severe allergic reactions.\n**D. Doxylamine.** Doxylamine is another strongly anticholinergic antihistamine.\n\nTrap: That tolerance also removes the side effects tempts, but tolerance develops to sedation while anticholinergic harm persists.\n\nReference · AGS Beers Criteria 2023, Table 2.",
+    "explanation": "**First-generation antihistamines are highly anticholinergic; clearance falls with age and tolerance develops when they are used as hypnotics, while confusion, constipation and other anticholinergic effects remain.**\n\n**A. Tolerance removes side effects.** Tolerance develops to the hypnotic effect, not the anticholinergic effects.\n**B. Avoid it.** Diphenhydramine is avoided: tolerance develops to its hypnotic effect while confusion, constipation and other anticholinergic effects persist.\n**C. Daytime only.** The exception concerns acute severe allergic reactions.\n**D. Doxylamine.** Doxylamine is another strongly anticholinergic antihistamine.\n\nTrap: That tolerance also removes the side effects tempts, but tolerance develops to sedation while anticholinergic harm persists.\n\nReference · AGS Beers Criteria 2023, Table 2.",
     "ref": "AGS Beers Criteria 2023 — pp 2057",
     "images": [],
     "topic": 8,
@@ -157602,7 +157602,7 @@
     "chapterTitle": "MEDICATION PRESCRIBING AND DE-PRESCRIBING",
     "sourceType": "Hazzard practice",
     "sourceChecked": {
-      "release": "v678",
+      "release": "v681",
       "route": "fix70a-book-check",
       "source": "American Geriatrics Society 2023 Updated AGS Beers Criteria, J Am Geriatr Soc 2023;71(7):2052-2081",
       "locator": "Beers 2023 Table 2",
@@ -157621,7 +157621,7 @@
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Avoid it.** This is the recommendation and its rationale."
+          "body": ". Avoid it.** Diphenhydramine is avoided: tolerance develops to its hypnotic effect while confusion, constipation and other anticholinergic effects persist."
         }
       ],
       [
