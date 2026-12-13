@@ -2,6 +2,13 @@
   "schema": 1,
   "releases": [
     {
+      "version": "v724",
+      "date": "2026-12-13",
+      "changes": [
+        "Seven past-exam explanations no longer carry a note about which answers were credited."
+      ]
+    },
+    {
       "version": "v723",
       "date": "2026-12-13",
       "changes": [
